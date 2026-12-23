@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 4b61550353f9ad02
+CONTENT-HASH: 9f92771152a72b19
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:7 — "explain why a longer stopping time lowers the force" half-answers the opening question and prediction 1 — "explain how the stopping time affects the force of a collision."
-- lesson.md:131-133 — "soft buffer" while the rest of the lesson says "bumper" — use "bumper".
+- content/en/FY4/fy4-9/inquiry.json:7 — carried over: "explain why a longer stopping time lowers the force" half-answers prediction 1 — "explain how the stopping time affects the force of a collision."
 
 ## Checked
-- Delta review: the packet's diff is empty and the content hash equals the one passed before; the lesson path is unchanged.
-- Contact sheet 1 (English captures) spot-checked: first screen, simulation, theory figures, worked example and predictions are legible, nothing clipped seen.
-- The worked example stays staged, one step per stage.
+- Delta only; the rest rests on the previous PASS.
+- "buffer" is now "bumper" in the pause-and-think question and answer, matching the inquiry and simulation text; no "buffer" left.
+- Meaning, level and staging unchanged.

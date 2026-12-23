@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5b3c8049c1f1c144
+CONTENT-HASH: 0688d4a4bbfd9084
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] koe, Sijoitus lines at 390 px — units as stacked small fractions (m/s, m/s²) are dense inside nested fractions — write the unit once on the result row.
-- [Minor] fy4 koe force-plate graph (task 6 model answer) — the "+" and "−" area marks are small — enlarge to label size.
-- [Minor] task 3 rubric — "box" and "crate" are both used for the same object ("the box slows less than the truck") — use "crate" throughout; "lorry" (1 c) and "truck" (task 3) could also be one word.
+- [Minor] solutions.md, k4 “Also accepted” — “In part a a solution” reads as a doubled word — write “In part a, a solution”.
+- [Minor] koe, Sijoitus rows at 390 px (carried over) — stacked unit fractions (m/s, m/s²) are small inside nested fractions — write the unit once on the result row.
+- [Minor] k6 force-plate graph (carried over) — the “+” and “−” area marks are small — enlarge to label size.
 
 ## Checked
-- Full: the whole page at 390 px with every box open, from the built preview (scratchpad vc/koe/en-*.png), viewed as scaled column sheets: opening, multiple choice with figures, tasks, rubrics, model answers, score section.
-- Figures: graphs A–D, force diagrams A–D, F–t, tram v–t, crate diagram, force plate, a–t: labels and units present, nothing clipped.
-- Page width 390, no KaTeX errors. The task 4 c rubric and accepted item were edited after the preview was built: their new strings were rendered into the preview page in the browser (not a rebuild) and captured at 390 px (vc/inj.png). 1280 px not captured for this language.
+- Full: own 390 px captures of tasks k1–k7 with all boxes open from the en preview, viewed as column sheets; spot crops of the changed lines.
+- Figures inspected: k1 a graphs, k1 e free-body options, k1 h F–t, k2 v–t, k3 crate diagram, k6 F–t, k7 a–t (close-ups from the fi page; same drawings seen in this language's sheets).
+- Changed lines render: k2 accepted route, k3 wording, k4 a equation, k4 c criterion, k4 d prompt, k7 c given value.
+- The preview predates the last edit (13:44 UTC): the doubled k4 c phrase was checked against the current tasks.json (it occurs once) and, for fi and fi-easy, in the page with the duplicate removed; k7 d principle now reads v² = 2as in the source, the earlier passed text.
+- No KaTeX errors, page width 390 px, no figure or table past the edge. 1280 px not captured.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -73,8 +73,8 @@ The belt does not slow the passenger before the collision and does not take part
 **Formula:** $\Sigma F = ma$, $F_{\mu 0} = \mu_0 N$ and $N = mg$, so $\mu_0 m g = m a$ and $a = \mu_0 g$
 **Conversions:** The quantities are in SI units, so no conversions are needed.
 **Substitution:** $a = 0.75 \cdot 9.81\,\text{m/s}^2 = 7.358\,\text{m/s}^2$
-**Answer:** $7.4\,\text{m/s}^2$, two significant figures like the coefficient of friction $0.75$.
-**Reasonableness:** The coefficient of friction is smaller than on dry asphalt ($0.92$), so the deceleration is smaller than the $9.0\,\text{m/s}^2$ of dry asphalt. It is, however, about $2.5$ times that on snow ($\mu_0 = 0.30$ gives about $2.9\,\text{m/s}^2$), as is the ratio of the coefficients of friction, $0.75 : 0.30 = 2.5$.
+**Answer:** $7.4\,\text{m/s}^2$, two significant figures like the coefficient of static friction $0.75$.
+**Reasonableness:** The coefficient of static friction is smaller than on dry asphalt ($0.92$), so the deceleration is smaller than the $9.0\,\text{m/s}^2$ of dry asphalt. It is, however, about $2.5$ times that on snow ($\mu_0 = 0.30$ gives about $2.9\,\text{m/s}^2$), as is the ratio of the coefficients of friction, $0.75 : 0.30 = 2.5$.
 
 ## fy4-11-L2-01
 **Given:** $v_0 = 90\,\text{km/h}$, reaction time $t_\text{r} = 1.5\,\text{s}$, deceleration $a = 7.5\,\text{m/s}^2$
@@ -93,7 +93,7 @@ The belt does not slow the passenger before the collision and does not take part
 **Formula:** $\Sigma F = ma$, $F_{\mu 0} = \mu_0 N$ and $N = mg$, so $\mu_0 m g = m a$ and $a = \mu_0 g$. In addition, $s_\text{b} = \tfrac{1}{2}\,v_0\,t_\text{b}$ and $t_\text{b} = \dfrac{v_0}{a}$, so $s_\text{b} = \dfrac{v_0^2}{2a} = \dfrac{v_0^2}{2\mu_0 g}$
 **Conversions:** $100\,\text{km/h} = \dfrac{100 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 27.78\,\text{m/s}$
 **Substitution:** $s_\text{b} = \dfrac{(27.78\,\text{m/s})^2}{2 \cdot 0.30 \cdot 9.81\,\text{m/s}^2} = \dfrac{771.6\,\text{m}^2/\text{s}^2}{5.886\,\text{m/s}^2} = 131.1\,\text{m}$
-**Answer:** $130\,\text{m}$ (that is, $1.3 \cdot 10^2\,\text{m}$), two significant figures like the coefficient of friction $0.30$.
+**Answer:** $130\,\text{m}$ (that is, $1.3 \cdot 10^2\,\text{m}$), two significant figures like the coefficient of static friction $0.30$.
 **Reasonableness:** On dry asphalt ($9.0\,\text{m/s}^2$) the braking distance would be about $43\,\text{m}$. On snow the deceleration is about a third of that, so the braking distance is about three times as long, about $130\,\text{m}$. That is longer than a football pitch.
 
 ## fy4-11-L2-03
@@ -301,7 +301,7 @@ The distance can be checked with the average speed: over the whole time the aver
 **Conversions:** $v_0 = 80\,\text{km/h} = \dfrac{80}{3.6}\,\text{m/s} = 22.22\,\text{m/s}$
 **Substitution:** $s = \dfrac{(22.22\,\text{m/s})^2}{2 \cdot 0.8 \cdot 9.81\,\text{m/s}^2} = 31.5\,\text{m}$. The deceleration is $a = \mu g = 0.8 \cdot 9.81\,\text{m/s}^2 = 7.85\,\text{m/s}^2$.
 **Answer:** $s \approx 31\,\text{m}$, two significant figures as in the speed $80\,\text{km/h}$. The coefficient $0.8$ is the upper end of the MAFY table's range $0.5$–$0.8$ (table *Kitkakertoimia*), so the braking distance $31\,\text{m}$ is the shorter end of the range; at the lower end, $\mu = 0.5$, the braking distance would be $50\,\text{m}$, which is longer. The distance thus varies with the table's range far more than with the rounding.
-**Reasonableness:** A braking distance of $31\,\text{m}$ is of the order of a typical dry-road braking distance from $80\,\text{km/h}$. The deceleration $7.85\,\text{m/s}^2$ is smaller than in ABS braking on dry asphalt ($\mu \approx 0.9$), which fits locked, sliding wheels.
+**Reasonableness:** A braking distance of $31\,\text{m}$ is of the order of a typical dry-road braking distance from $80\,\text{km/h}$. The deceleration $7.85\,\text{m/s}^2$ is smaller than in ABS braking on dry asphalt ($\mu_0 \approx 0.9$), which fits locked, sliding wheels.
 
 ## fy4-11-L2-09
 **Given:** from the graph the velocity as a function of time: $v_0 = 20\,\text{m/s}$ until $t_\text{r} = 1.0\,\text{s}$, then a steady deceleration to zero at $3.5\,\text{s}$

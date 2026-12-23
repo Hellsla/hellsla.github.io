@@ -576,7 +576,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että nopeuden vaikutus on noin $4\\,\\%$ (nopeus on toisessa potenssissa tai laskemani muutos on suurempi), joten nopeuden epävarmuus vaikuttaa enemmän.",
+       "text": "Kirjoitin, että nopeuden vaikutus on noin $4\\,\\%$ eli kertoimessa noin $0{,}010$ (nopeus on toisessa potenssissa tai laskemani muutos on suurempi), joten nopeuden epävarmuus vaikuttaa enemmän.",
        "tag": "math",
        "points": 1
       },
@@ -591,7 +591,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "Opiskelija asettaa palikan päälle punnuksen, joka kaksinkertaistaa palikan massan, ja tönäisee palikan liukumaan samalla nopeudella. Ennusta, kuinka pitkän matkan palikka nyt liukuu. Perustele.",
+     "text": "Opiskelija asettaa palikan päälle punnuksen, joka kaksinkertaistaa palikan massan, ja tönäisee palikan liukumaan samalla nopeudella. Ennusta, kuinka pitkän matkan palikka nyt liukuu. Perustele ja kerro, mitä oletat kitkasta.",
      "criteria": [
       {
        "text": "Kirjoitin ennusteeksi saman liukumismatkan, noin $0{,}46\\,\\text{m}$.",

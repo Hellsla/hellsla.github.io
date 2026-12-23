@@ -78,6 +78,8 @@ Tiedosto: `content/<kieli>/FY4/koe/tasks.json`
 | en | `the box slows less than the truck` | `the crate slows less than the truck` | 1 |
 | en | `forwards relative to the bed` | `forwards relative to the flatbed` | 1 |
 
+**Toteutus (B 837):** kohdat 1–3 ja 5–11 tehty. Kohdan 7 osumaluku 2 (en, fi-easy) oli väärä: toinen osuma on k7 d, jossa $v^2 = 2as$ on oikein, joten se jätettiin ennalleen.
+
 ## 7. koe k4 a: ”Hyväksytään myös” -kohdan etumerkit
 
 Kun $a = -\mu g$, yhtälö $v^2 = 2as$ antaa negatiivisen nopeuden neliön.

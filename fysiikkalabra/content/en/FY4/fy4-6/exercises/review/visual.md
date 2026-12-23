@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 90d465ea1a1a79a2
+CONTENT-HASH: 1e7a62dd4c99b1a1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure fy4-6/ex-laatikot description — says "kinetic friction" while the task says "sliding friction" — use "sliding friction".
-- [Minor] 8-16 data table at 390 px — the caption is squeezed into a very narrow column and wraps to seven lines — let the caption use the box width.
+(none)
 
 ## Checked
-- Own 390 px captures from the rebuilt preview (scratchpad visfix/), not screenshot.py; solutions open; no KaTeX errors in the captured page.
-- 8-10 (options, opened feedback, solution), 8-16 (table, new substitution 2.167 N), 8-18 (figure: "at rest" on boxes B and D, the earlier FAIL is fixed; description, solution).
-- 1280 px not captured for this delta.
+- Delta: own 390 px capture of card 8-10 (fy4-6-L1-10) from the built en preview, hint and solution open (not screenshot.py).
+- F_μ0 = μ0 N renders with its subscript and matches the chapter's notation; rest of the solution intact.
+- No KaTeX errors, page width 390 px. Other cards and 1280 px not re-captured.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

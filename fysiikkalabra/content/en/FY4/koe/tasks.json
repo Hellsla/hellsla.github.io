@@ -358,7 +358,7 @@
        "points": 1
       },
       {
-       "text": "I drew the weight straight down and the normal force from the bed straight up.",
+       "text": "I drew the weight straight down and the normal force from the flatbed straight up.",
        "tag": "concept",
        "points": 1
       },
@@ -424,7 +424,7 @@
        "detail": "The deceleration of the truck is $5.0\\,\\text{m/s}^2$. Or the braking distances: the truck about $23\\,\\text{m}$, the crate with static friction at least about $29\\,\\text{m}$."
       },
       {
-       "text": "I compared the deceleration with the maximum from part b, or the braking distances, and wrote that static friction cannot slow the box as much as the truck.",
+       "text": "I compared the deceleration with the maximum from part b, or the braking distances, and wrote that static friction cannot slow the crate as much as the truck.",
        "tag": "transfer",
        "points": 1
       },
@@ -457,7 +457,7 @@
        "points": 1
       },
       {
-       "text": "I wrote that the box slows less than the truck and by inertia (Newton's first law) moves forwards relative to the bed, though no force pushes it.",
+       "text": "I wrote that the crate slows less than the truck and by inertia (Newton's first law) moves forwards relative to the flatbed, though no force pushes it.",
        "tag": "communication",
        "points": 1
       }
@@ -576,7 +576,7 @@
        "points": 1
       },
       {
-       "text": "I wrote that the effect of the speed is about $4\\,\\%$ (the speed is squared, or the change I calculated is larger), so the speed uncertainty matters more.",
+       "text": "I wrote that the effect of the speed is about $4\\,\\%$, or about $0.010$ in the coefficient, (the speed is squared, or the change I calculated is larger), so the speed uncertainty matters more.",
        "tag": "math",
        "points": 1
       },
@@ -591,7 +591,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "The student places a weight on the block that doubles the mass of the block, and pushes the block to slide at the same speed. Predict how far the block now slides. Justify your answer.",
+     "text": "The student places a weight on the block that doubles the mass of the block, and pushes the block to slide at the same speed. Predict how far the block now slides. Justify your answer and state what you assume about the friction.",
      "criteria": [
       {
        "text": "I wrote as my prediction the same sliding distance, about $0.46\\,\\text{m}$.",

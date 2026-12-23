@@ -104,7 +104,7 @@
   {
    "id": "fy4-11-L1-08",
    "level": 1,
-   "text": "A car brakes on a horizontal gravel-surfaced road as hard as the grip allows. The coefficient of friction between the tyres and the road is $0.75$. Air resistance is neglected. How large is the deceleration of the car?",
+   "text": "A car brakes on a horizontal gravel-surfaced road as hard as the grip allows. The coefficient of static friction between the tyres and the road is $0.75$. Air resistance is neglected. How large is the deceleration of the car?",
    "kind": [
     "reasoning"
    ],
@@ -142,7 +142,7 @@
    "id": "fy4-11-L2-02",
    "level": 2,
    "core": true,
-   "text": "A car is driving on a snowy horizontal road at $100\\,\\text{km/h}$. The coefficient of friction between the tyres and the snow is $0.30$. How long is the braking distance when the car brakes as hard as the grip allows? Air resistance is neglected.",
+   "text": "A car is driving on a snowy horizontal road at $100\\,\\text{km/h}$. The coefficient of static friction between the tyres and the snow is $0.30$. How long is the braking distance when the car brakes as hard as the grip allows? Air resistance is neglected.",
    "answer": 131.09156273727572,
    "unit": "m",
    "tolerance": 0.02

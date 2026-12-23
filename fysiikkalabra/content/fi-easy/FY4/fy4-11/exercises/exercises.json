@@ -104,7 +104,7 @@
   {
    "id": "fy4-11-L1-08",
    "level": 1,
-   "text": "Auto jarruttaa vaakasuoralla soratiellä niin lujaa kuin pito sallii. Renkaiden ja tien välinen kitkakerroin on $0{,}75$. Ilmanvastusta ei oteta huomioon. Kuinka suuri on auton hidastuvuus?",
+   "text": "Auto jarruttaa vaakasuoralla soratiellä niin lujaa kuin pito sallii. Renkaiden ja tien välinen lepokitkakerroin on $0{,}75$. Ilmanvastusta ei oteta huomioon. Kuinka suuri on auton hidastuvuus?",
    "kind": [
     "reasoning"
    ],
@@ -142,7 +142,7 @@
    "id": "fy4-11-L2-02",
    "level": 2,
    "core": true,
-   "text": "Auto ajaa nopeudella $100\\,\\text{km/h}$ vaakasuoralla tiellä, jolla on lunta. Renkaiden ja lumen välinen kitkakerroin on $0{,}30$. Auto jarruttaa niin lujaa kuin pito sallii. Kuinka pitkä on jarrutusmatka? Ilmanvastusta ei oteta huomioon.",
+   "text": "Auto ajaa nopeudella $100\\,\\text{km/h}$ vaakasuoralla tiellä, jolla on lunta. Renkaiden ja lumen välinen lepokitkakerroin on $0{,}30$. Auto jarruttaa niin lujaa kuin pito sallii. Kuinka pitkä on jarrutusmatka? Ilmanvastusta ei oteta huomioon.",
    "answer": 131.09156273727572,
    "unit": "m",
    "tolerance": 0.02

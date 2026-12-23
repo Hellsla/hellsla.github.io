@@ -157,6 +157,7 @@ Kuviossa B on keksitty voima $\overline{F}$ liikkeen suuntaan, vaikka mikään e
 
 ### Hyväksytään myös
 - Matka lasketaan kuvaajan ruutuja laskemalla. Tulos on silloin noin $75$–$77\,\text{m}$. Tällä saa c-kohdan rastin *Jaoin alueen kolmioksi …*.
+- Kohdassa c voit myös laskea matkan liikeyhtälöillä kahdessa osassa: kiihtyvä liike $0$–$8\,\text{s}$ ja tasainen liike $8$–$14\,\text{s}$. Tuloksen pitää olla noin $75$–$77\,\text{m}$. Tämä täyttää c-kohdan kaikki rastit.
 
 ## fy4-k3
 
@@ -258,7 +259,7 @@ Siksi kannattaa parantaa nopeuden mittausta. Valoportin katkaisijan pituus mitat
 - Kohdassa d ennustetaan matkan puolittuvan, koska ”painava palikka kitkaantuu enemmän”.
 
 ### Hyväksytään myös
-- Kohdassa a ratkaisu liikeyhtälöstä $-\mu mg = ma$ ja yhtälöstä $v^2 = 2as$. Tällä saa a-kohdan rastin *Kirjoitin lähtöyhtälön: kitka kuluttaa …*.
+- Kohdassa a ratkaisu liikeyhtälöstä $-\mu mg = ma$ ja yhtälöstä $0 = v^2 + 2as$. Tällä saa a-kohdan rastin *Kirjoitin lähtöyhtälön: kitka kuluttaa …*.
 - Kohdassa b epävarmuus suhteellisten epävarmuuksien summana, $2 \cdot 2\,\% + 2{,}2\,\% \approx 6\,\%$. Tällä saa b-kohdan kaikki rastit.
 - Kohdassa c voit myös verrata muuttamalla yhtä mittaustulosta kerrallaan. Nopeus muuttaa kerrointa noin $0{,}010$ ($4\,\%$) ja matka noin $0{,}005$ ($2\,\%$). Tämä täyttää c-kohdan kaksi ensimmäistä rastia.
 
@@ -450,7 +451,7 @@ Videon tarkkuutta rajoittaa kuvanopeus. Suurempi kuvanopeus pienentäisi epävar
 **Järkevyys:** Kuvaajan alle jäävä pinta-ala on nopeuden muutos. Kaaren alle jää noin $0{,}64$ kertaa sitä ympäröivän suorakulmion ala: $0{,}64 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} \cdot 0{,}0090\,\text{s} \approx 5{,}5\,\text{m/s}$. Tulos on lähes sama kuin a-kohdan nopeus.
 
 ### c)
-**Annettu:** $m = 5{,}0\,\text{kg}$, $a = 600\,\text{m/s}^2$ ylöspäin (b-kohta), $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $m = 5{,}0\,\text{kg}$, $a \approx 603\,\text{m/s}^2$ ylöspäin (b-kohdan pyöristämätön arvo), $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kypärän päämalliin kohdistama keskimääräinen voima $F$
 **Periaate:** Valitaan kappaleeksi päämalli. Siihen vaikuttavat paino $\overline{G}$ alas ja kypärän voima $\overline{F}$ ylös. Päämalli hidastuu alaspäin liikkuessaan, joten kiihtyvyys osoittaa ylös. Valitaan positiivinen suunta ylös. Silloin Newtonin II laki antaa $F - G = ma$.
 **Kaava:** $\Sigma F = ma$, $\Sigma F = F - G$ ja $G = mg$, joten $F - mg = ma \quad\Rightarrow\quad F = m\,(a + g)$

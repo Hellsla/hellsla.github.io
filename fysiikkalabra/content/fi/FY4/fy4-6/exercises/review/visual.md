@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 45da74e2510eb2a3
+CONTENT-HASH: a5827565c72c189c
 
 ## Blocking
 (none)
@@ -8,7 +8,9 @@ CONTENT-HASH: 45da74e2510eb2a3
 (none)
 
 ## Checked
-- Delta: own 390 px captures from preview of 8-10 (correct option and feedback), 8-16, 8-18 (ex-laatikot figure) and 8-22, solutions open; no KaTeX errors, width 390 px.
+- Delta: own 390 px capture of card 8-10 (fy4-6-L1-10) from the built fi preview, hint and solution open (not screenshot.py).
+- F_μ0 = μ0 N renders with its subscript and matches the chapter's notation; rest of the solution intact.
+- No KaTeX errors, page width 390 px. Other cards and 1280 px not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

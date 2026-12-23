@@ -157,6 +157,7 @@ In diagram B an invented force $\overline{F}$ has been drawn in the direction of
 
 ### Hyväksytään myös
 - The distance by counting squares of the graph, when the result is about $75$–$77\,\text{m}$. This fills the tick *I split the area …* in part c.
+- In part c, the distance from the equations of motion in two stages: uniformly accelerated motion from $0$ to $8\,\text{s}$ and uniform motion from $8$ to $14\,\text{s}$, when the result is about $75$–$77\,\text{m}$. This meets all the boxes of part c.
 
 ## fy4-k3
 
@@ -258,7 +259,7 @@ It is therefore worth improving the measurement of the speed: measure the length
 - In part d the distance is predicted to halve because the “heavy block is subject to more friction”.
 
 ### Hyväksytään myös
-- In part a a solution from the equation of motion $-\mu mg = ma$ and the equation $v^2 = 2as$. This fills the tick *I wrote the starting …* in part a.
+- In part a a solution from the equation of motion $-\mu mg = ma$ and the equation $0 = v^2 + 2as$. This fills the tick *I wrote the starting …* in part a.
 - In part b the uncertainty as a sum of relative uncertainties, $2 \cdot 2\,\% + 2.2\,\% \approx 6\,\%$. This fills all the ticks of part b.
 - In part c, a comparison by changing one measured value at a time: the speed changes the coefficient by about $0.010$ ($4\,\%$), the distance by about $0.005$ ($2\,\%$). This meets the first two boxes of part c.
 
@@ -450,7 +451,7 @@ The accuracy of the video is limited by the frame rate: a higher frame rate woul
 **Reasonableness:** The area under the graph is the change in speed. The area under the arc is about $0.64$ times the area of the rectangle around it: $0.64 \cdot 950\,\tfrac{\text{m}}{\text{s}^2} \cdot 0.0090\,\text{s} \approx 5.5\,\text{m/s}$, almost the same as the speed of part a.
 
 ### c)
-**Given:** $m = 5.0\,\text{kg}$, $a = 600\,\text{m/s}^2$ upwards (part b), $g = 9.81\,\text{m/s}^2$
+**Given:** $m = 5.0\,\text{kg}$, $a \approx 603\,\text{m/s}^2$ upwards (the unrounded value from part b), $g = 9.81\,\text{m/s}^2$
 **Find:** average force $F$ of the helmet on the headform
 **Principle:** The headform is chosen as the body. The weight $\overline{G}$ downwards and the force of the helmet $\overline{F}$ upwards act on it. The headform slows down while moving downwards, so the acceleration points up. We choose up as the positive direction, and Newton's second law gives $F - G = ma$.
 **Formula:** $\Sigma F = ma$, $\Sigma F = F - G$ and $G = mg$, so $F - mg = ma \quad\Rightarrow\quad F = m\,(a + g)$

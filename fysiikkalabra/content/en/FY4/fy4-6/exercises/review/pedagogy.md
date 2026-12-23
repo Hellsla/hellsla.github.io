@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6b83d86fc1a1e43c
+CONTENT-HASH: 1e7a62dd4c99b1a1
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json:159 (L1-10 feedback) — "4.9 is greater than 3" gives a rule never stated — say "greater than √10 ≈ 3.2".
+- content/en/FY4/fy4-6/exercises/solutions.md:165 — an earlier task still writes the maximum static friction as $F_\text{max}$ (defined there), while L1-10 now writes $F_{\mu 0}$ — align the notation when that task is next edited.
 
 ## Checked
 - Delta only; unchanged content rests on the previous PASS.
-- L1-10 feedback now shows the step from 490 N to the order of magnitude, shown only after answering.
-- The substitution now gives 2.167 / 7.36 ≈ 0.294; the rounded answer 0.29 is unchanged.
-- No captures opened.
+- L1-10 principle: $F_{\mu 0} = \mu_0 N$ matches the lesson's static friction notation; answer and steps unchanged.
+- No captures needed for a symbol change.

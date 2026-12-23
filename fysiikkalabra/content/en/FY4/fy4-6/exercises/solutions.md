@@ -447,7 +447,7 @@ akselit 0
 
 ## fy4-6-L1-10
 **Asked:** the order of magnitude of the horizontal force $F$ needed to get the refrigerator moving.
-**Principle:** The refrigerator starts to move when the pulling force exceeds the largest static friction $F_{\max} = \mu_0 N$. On a horizontal floor the normal force equals the weight, $N = mg$.
+**Principle:** The refrigerator starts to move when the pulling force exceeds the largest static friction $F_{\mu 0} = \mu_0 N$. On a horizontal floor the normal force equals the weight, $N = mg$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
 **Assumptions.** Mass $m \approx 100\,\text{kg}$ (given). Coefficient of static friction $\mu_0 \approx 0.5$ (given; a reasonable range is $0.4\ldots0.6$). Gravitational acceleration $g = 9.81\,\text{m/s}^2$. The floor is horizontal and the refrigerator is pushed horizontally.

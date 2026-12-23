@@ -407,7 +407,7 @@ akselit 0
 
 ## fy4-6-L1-10
 **Kysytty:** liikkeelle lähtöön tarvittavan vaakasuoran voiman $F$ suuruusluokka.
-**Periaate:** Jääkaappi lähtee liikkeelle, kun vetävä voima ylittää suurimman lepokitkan $F_{\max} = \mu_0 N$. Vaakasuoralla lattialla tukivoima on yhtä suuri kuin paino, $N = mg$.
+**Periaate:** Jääkaappi lähtee liikkeelle, kun vetävä voima ylittää suurimman lepokitkan $F_{\mu 0} = \mu_0 N$. Vaakasuoralla lattialla tukivoima on yhtä suuri kuin paino, $N = mg$.
 **Mallivastaus:** Arvio tehdään ensin päässä. Sen jälkeen se tarkistetaan tarkemmalla laskulla.
 
 **Oletukset.** Massa on $m \approx 100\,\text{kg}$ (annettu). Lepokitkakerroin on $\mu_0 \approx 0{,}5$ (annettu). Järkevä väli on $0{,}4\ldots0{,}6$. Putoamiskiihtyvyys on $g = 9{,}81\,\text{m/s}^2$. Lattia on vaakasuora, ja jääkaappia työnnetään vaakasuoraan.

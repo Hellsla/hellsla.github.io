@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b7153e2f740a2d74
+CONTENT-HASH: dcfb020ee7b95982
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json (fy4-6-L1-10) — suuruusluokan sääntö on kysymyksen jälkeen, joten kysymys ei ole viimeisenä — siirrä kaksi sääntölausetta ennen virkettä "Arvioi ensin päässä, ...".
+- content/fi-easy/FY4/fy4-6/exercises/solutions.md:165 — an earlier task still writes the maximum static friction as $F_\text{max}$ (defined there), while L1-10 now writes $F_{\mu 0}$ — align the notation when that task is next edited.
 
 ## Checked
-- Diff: the restored definition matches the factor 4.9, the answer 10^3 N, its feedback and the solution.
-- The earlier finding (rule "yli 3" unexplained in the task) is resolved.
-- Finnish and reading level are fine; text-only change, captures not opened.
+- Delta only; unchanged content rests on the previous PASS.
+- L1-10 principle: $F_{\mu 0} = \mu_0 N$ matches the lesson's static friction notation; answer and steps unchanged.
+- No captures needed for a symbol change.

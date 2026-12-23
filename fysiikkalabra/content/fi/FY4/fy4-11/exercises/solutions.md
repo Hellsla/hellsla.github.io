@@ -69,8 +69,8 @@ Kun $m\,\Delta v$ on vakio, pidempi aika tarkoittaa pienempää keskimääräist
 **Kaava:** $\Sigma F = ma$, $F_{\mu 0} = \mu_0 N$ ja $N = mg$, joten $\mu_0 m g = m a$ ja $a = \mu_0 g$
 **Muunnokset:** Suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = 0{,}75 \cdot 9{,}81\,\text{m/s}^2 = 7{,}358\,\text{m/s}^2$
-**Vastaus:** $7{,}4\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}75$.
-**Järkevyys:** Kitkakerroin on pienempi kuin kuivalla asfaltilla ($0{,}92$), joten hidastuvuus on pienempi kuin kuivan asfaltin $9{,}0\,\text{m/s}^2$. Se on kuitenkin noin $2{,}5$-kertainen lumeen verrattuna ($\mu_0 = 0{,}30$ antaa noin $2{,}9\,\text{m/s}^2$), kuten kitkakertoimienkin suhde $0{,}75 : 0{,}30 = 2{,}5$.
+**Vastaus:** $7{,}4\,\text{m/s}^2$, kaksi merkitsevää numeroa kuten lepokitkakertoimessa $0{,}75$.
+**Järkevyys:** Lepokitkakerroin on pienempi kuin kuivalla asfaltilla ($0{,}92$), joten hidastuvuus on pienempi kuin kuivan asfaltin $9{,}0\,\text{m/s}^2$. Se on kuitenkin noin $2{,}5$-kertainen lumeen verrattuna ($\mu_0 = 0{,}30$ antaa noin $2{,}9\,\text{m/s}^2$), kuten kitkakertoimienkin suhde $0{,}75 : 0{,}30 = 2{,}5$.
 
 ## fy4-11-L2-01
 **Annettu:** $v_0 = 90\,\text{km/h}$, reaktioaika $t_\text{r} = 1{,}5\,\text{s}$, hidastuvuus $a = 7{,}5\,\text{m/s}^2$
@@ -89,7 +89,7 @@ Kun $m\,\Delta v$ on vakio, pidempi aika tarkoittaa pienempää keskimääräist
 **Kaava:** $\Sigma F = ma$, $F_{\mu 0} = \mu_0 N$ ja $N = mg$, joten $\mu_0 m g = m a$ ja $a = \mu_0 g$. Lisäksi $s_\text{j} = \tfrac{1}{2}\,v_0\,t_\text{j}$ ja $t_\text{j} = \dfrac{v_0}{a}$, joten $s_\text{j} = \dfrac{v_0^2}{2a} = \dfrac{v_0^2}{2\mu_0 g}$
 **Muunnokset:** $100\,\text{km/h} = \dfrac{100 \cdot 1000\,\text{m}}{3600\,\text{s}} \approx 27{,}78\,\text{m/s}$
 **Sijoitus:** $s_\text{j} = \dfrac{(27{,}78\,\text{m/s})^2}{2 \cdot 0{,}30 \cdot 9{,}81\,\text{m/s}^2} = \dfrac{771{,}6\,\text{m}^2/\text{s}^2}{5{,}886\,\text{m/s}^2} = 131{,}1\,\text{m}$
-**Vastaus:** $130\,\text{m}$ (eli $1{,}3 \cdot 10^2\,\text{m}$), kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}30$.
+**Vastaus:** $130\,\text{m}$ (eli $1{,}3 \cdot 10^2\,\text{m}$), kaksi merkitsevää numeroa kuten lepokitkakertoimessa $0{,}30$.
 **Järkevyys:** Kuivalla asfaltilla ($9{,}0\,\text{m/s}^2$) jarrutusmatka olisi noin $43\,\text{m}$. Lumella hidastuvuus on noin kolmasosa, joten jarrutusmatka on noin kolminkertainen, noin $130\,\text{m}$. Se on pidempi kuin jalkapallokenttä.
 
 ## fy4-11-L2-03
@@ -281,7 +281,7 @@ d) Liikemäärän muutos on $m\,\Delta v = 80{,}0\,\text{kg} \cdot 15{,}0\,\text
 **Muunnokset:** $v_0 = 80\,\text{km/h} = \dfrac{80}{3{,}6}\,\text{m/s} = 22{,}22\,\text{m/s}$
 **Sijoitus:** $s = \dfrac{(22{,}22\,\text{m/s})^2}{2 \cdot 0{,}8 \cdot 9{,}81\,\text{m/s}^2} = 31{,}5\,\text{m}$. Hidastuvuus on $a = \mu g = 0{,}8 \cdot 9{,}81\,\text{m/s}^2 = 7{,}85\,\text{m/s}^2$.
 **Vastaus:** $s \approx 31\,\text{m}$, kaksi merkitsevää numeroa nopeuden $80\,\text{km/h}$ tarkkuudella. Kitkakerroin $0{,}8$ on MAFY-taulukon välin $0{,}5$–$0{,}8$ yläpää (taulukko *Kitkakertoimia*), joten jarrutusmatka $31\,\text{m}$ on välin lyhyempi ääripää; välin alapäällä $\mu = 0{,}5$ jarrutusmatka olisi $50\,\text{m}$, eli pidempi. Matka vaihtelee siis taulukon välin mukaan selvästi enemmän kuin laskennan pyöristys.
-**Järkevyys:** Jarrutusmatka $31\,\text{m}$ on samaa suuruusluokkaa kuin kuivan tien tyypillinen jarrutusmatka nopeudesta $80\,\text{km/h}$. Hidastuvuus $7{,}85\,\text{m/s}^2$ on pienempi kuin ABS-jarrutuksessa kuivalla asfaltilla ($\mu \approx 0{,}9$), mikä sopii liukuviin lukkiutuneisiin pyöriin.
+**Järkevyys:** Jarrutusmatka $31\,\text{m}$ on samaa suuruusluokkaa kuin kuivan tien tyypillinen jarrutusmatka nopeudesta $80\,\text{km/h}$. Hidastuvuus $7{,}85\,\text{m/s}^2$ on pienempi kuin ABS-jarrutuksessa kuivalla asfaltilla ($\mu_0 \approx 0{,}9$), mikä sopii liukuviin lukkiutuneisiin pyöriin.
 
 ## fy4-11-L2-09
 **Annettu:** kuvaajasta nopeus ajan funktiona: $v_0 = 20\,\text{m/s}$ hetkeen $t_\text{r} = 1{,}0\,\text{s}$, sitten tasainen hidastuminen nollaan hetkellä $3{,}5\,\text{s}$

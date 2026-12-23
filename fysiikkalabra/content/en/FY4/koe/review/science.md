@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 5b3c8049c1f1c144
+CONTENT-HASH: 0688d4a4bbfd9084
 
 ## Blocking
-None. The earlier finding (k4 c: the criteria did not accept the method of the hint) is fixed: criteria 1 and 2 and the accepted alternatives now take the change of one measured value at a time.
 
 ## Polish
-- k4 c, criterion 2: a student who has only the changes 0.010 and 0.005 has not written "4 %". The accepted alternative gives the point, but the criterion could say "about $4\,\%$ or $0.010$".
-- k4 a, accepted alternative: -μmg = ma with v² = 2as mixes signs; use |a| or 0 = v² + 2as.
-- k7 c: the given list has a = 600 m/s², the substitution uses 603.
-- k7 d: F in the work principle is the total stopping force, in c the force of the helmet; say so.
-- k5: the second common mistake is unclear.
-- k3 and k4 criteria say "box" and "bed" where the tasks say "crate" and "flatbed".
+- content/en/FY4/koe/solutions.md:450 (k7 b, not new) — a small speed at the end is not in itself why the acceleration is small; the foam's force is — say that the force of the foam is small at the start and the end.
+- content/en/FY4/koe/solutions.md k7 d (carried over) — F in the work principle is the net stopping force, in c the force of the helmet — say so.
+- content/en/FY4/koe/solutions.md k5 (carried over) — the second common mistake is unclear.
 
 ## Checked
-- Delta review. The committed version has the hash of the previous review (b8c91b9c9204d1e6); the only content changes since are k4 c criteria 1 and 2 and one new accepted alternative. The other tasks were not reviewed again; their results stand from that full review.
-- Recomputed from the task data: base 0.2493. Speed 1.53 or 1.47 m/s alone gives +0.0101 or -0.0099 (4.0 %); distance 0.45 or 0.47 m alone gives +0.0055 or -0.0053 (2.2 or 2.1 %). The stated 0.010 (4 %) and 0.005 (2 %) are right.
-- Both methods give the same conclusion, speed matters more, and agree with the model answer and with part b (about 6 % together).
-- Criteria of c still sum to 3 points; the numbers are the same in the three languages.
-- practice.py check OK, 120 points. No pages were rendered.
-- Hash 5b3c8049c1f1c144 at start and end.
+- The files were edited during this review: the packet has hash c01fde327e2d438a. In that version k4 c, criterion 2 had its new phrase twice, and k7 d's principle said 0 = v² + 2as (a < 0) before a = v²/(2s) > 0. Both the packet text and the present files were compared line by line; only those two lines differ, and they are now right. The verdict is for the present version.
+- All tasks, solutions and criteria read; every number recomputed in one script with own formulas, and all agree.
+- k2 c, new alternative: ½·0.95·8.0² = 30.4 m and 7.6·6.0 = 45.6 m, together 76 m, inside 75–77 m.
+- k4 a, alternative: with a = −μg, 0 = v² + 2as gives μ = v²/(2gs) = 0.249; the signs are now consistent.
+- k4 c: the speed alone changes μ by 0.010 (4 %), the distance by 0.005 (2 %). k4 d: the task now asks for the assumption that criterion 3 marks.
+- k7 c: 5.425/0.0090 = 603 m/s², F = 3063 N; 600 would give 3.0 kN, so the note on 603 is needed. k7 d: 2280 m/s², margin 7 %.
+- Osa 1: one right option in each item; every distractor's reason is right.
+- Force diagrams k1 e (A right, B–D one error each) and k3 a judged from figures.py and the Finnish captures, which are from an earlier version; the figure code is not in this diff.
+- Criteria sum to each part's points (20, 4 × 15, 2 × 20). The numbers equal the Finnish ones.
+- Hash of the present version the same before and after the comparison.

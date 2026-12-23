@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6b83d86fc1a1e43c
+CONTENT-HASH: 1e7a62dd4c99b1a1
 
 ## Blocking
 
 ## Polish
-- solutions.md:450 (L1-10) — (carried over) the symbol $F_{\max}$ — the lesson uses $F_{\mu0}$ for the largest static friction.
 
 ## Checked
-- Delta only.
-- L1-10: 490 N = 4.9·10² N and 4.9 > 3, so the order of magnitude is 10³ N. The feedback now says why, and agrees with the solution (closes the earlier note on "hundreds of newtons").
-- L2-06: μ = 2.167/7.36 = 0.294; the answer 0.29 is unchanged.
-- L2-08 figure ex-laatikot viewed as drawn by figures.py: masses, coefficients, the 30 N push and the 30° slope equal the task.
-- L2-08 recomputed: B 30 N, C 44 N, A 59 N, D 123 N. D stays at rest, since 123 N is under the maximum 149 N; B too, 30 N under 196 N.
+- Delta only: solutions.md:450 (L1-10), F_max → F_μ0 = μ₀N. The other tasks rest on the earlier review.
+- The symbol now matches the lesson's formula for maximum static friction; the text says "largest static friction", so the equality is right here (in general F_μ0 ≤ μ₀N). Closes the earlier polish note.
+- No F_max is left in the exercise files of this language.
+- L1-10 recomputed: 0.5·100·9.81 = 490 N, order of magnitude 10³ N; unchanged.
+- No number, unit, answer or tolerance changed. No captures opened (a symbol in one sentence).
 - Hash the same at the start and the end.

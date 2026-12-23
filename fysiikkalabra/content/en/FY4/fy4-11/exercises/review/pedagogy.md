@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: aa583dafede9ddbe
+CONTENT-HASH: 34d3e95a886bf484
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- solutions.md:304 fy4-11-L1-09 Järkevyys — the ABS comparison still writes $\mu \approx 0{,}9$ although the set now uses $\mu_0$ for braking with grip (the lesson's notation); write $\mu_0 \approx 0.9$.
+None.
 
 ## Checked
-- Delta review: μ replaced by μ0 (static friction) in the grip-braking solutions (L1-08, L2-02, the wet-road reasonableness, L3 stopping distances), matching the lesson's Kaava notation F_μ0 = μ0 N.
-- L1-09 (locked wheels, sliding friction) correctly keeps μ, so the two symbols now separate the two cases.
-- Numbers, derivation steps and answers unchanged; solutions remain followable.
+- Delta only; unchanged content rests on the previous PASS.
+- L1-08 and L2-02 statements and solutions now name static friction, which fits braking as hard as the grip allows; data and answers unchanged.
+- The L1-09 ABS comparison now writes $\mu_0$, resolving the earlier Polish finding; locked wheels keep $\mu$.
+- No captures needed.

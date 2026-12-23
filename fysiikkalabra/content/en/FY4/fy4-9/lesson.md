@@ -128,9 +128,9 @@ The same applies to stopping. When a moving object is stopped, the change in its
 </svg>
 
 ```pysahdy
-A cart stops against a hard and against a soft buffer. Why does the soft buffer exert a smaller force on the cart?
+A cart stops against a hard and against a soft bumper. Why does the soft bumper exert a smaller force on the cart?
 ---
-In both cases the change in momentum and the impulse are equal. The soft buffer stops the cart over a longer time, so a smaller force is enough.
+In both cases the change in momentum and the impulse are equal. The soft bumper stops the cart over a longer time, so a smaller force is enough.
 ```
 
 ### Rebounding changes momentum more than stopping

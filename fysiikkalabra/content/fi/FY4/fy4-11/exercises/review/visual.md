@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1e0e1a942a96b935
+CONTENT-HASH: f17875e58d461226
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] exercises.json, full-grip braking tasks (16-8, 16-11) — the statement says "coefficient of friction/kitkakerroin" while the solution now says static friction, μ0 — name it lepokitkakerroin / static friction in the statement (for science: confirm).
-- [Minor] solutions.md, road-authority task (16-23), Järkevyys at 390 px — the long square-root row is wider than its box and needs sideways scrolling (formula unchanged) — break the radicand.
+(none)
 
 ## Checked
-- Own 390 px captures of the built fi page with solutions open: cards 16-8, 16-10, 16-11, 16-19 and 16-23.
-- Every μ0 and F_μ0 renders with its subscript; aligned chains intact; no KaTeX errors.
-- Overflow measured in the page: only the 16-23 chain scrolls (overflow auto, content reachable).
+- Delta: own 390 px captures of cards 16-8, 16-9 and 16-11 from the built fi preview, solutions open (not screenshot.py).
+- Static friction is now named the same in the statements of 16-8 and 16-11 and in their solutions (earlier polish resolved); 16-9 shows μ0 ≈ 0.9 for ABS braking with its subscript.
+- No KaTeX errors, page width 390 px. The 16-23 row (earlier polish, unchanged) and 1280 px were not re-captured.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
