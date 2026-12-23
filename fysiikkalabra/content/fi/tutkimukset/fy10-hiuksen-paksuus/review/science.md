@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3aded6394faceb0f
+CONTENT-HASH: 2405a2d928fa181e
 
 ## Blocking
 None.
@@ -8,7 +8,5 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- The blocking item is fixed: fy5-11 is now credited with diffraction at a slit and behind a narrow obstacle, which its text teaches; fy5-12 teaches superposition and the path-difference conditions, as its `why` says.
-- fy7-13 teaches diffraction and is named correctly on the teacher page.
-- Guided box: the steepest and gentlest line method is one of the two above it.
-- Minima condition, slope lambda L/d and the uncertainty sum are correct.
+- Newest edit: reworded guided-mode sentence; the method is one of the two given above it, with the same formula for the slope's uncertainty.
+- Rest of the delta (fy5-11, fy5-12 and fy7-13 links, teacher page) was checked in round 2 and is unchanged.

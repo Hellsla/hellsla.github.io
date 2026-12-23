@@ -1,19 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: a14d22c33dd0ac56
+VERDICT: FAIL
+CONTENT-HASH: af49c99ad70d0872
 
 ## Blocking
-(none)
+- [Major] investigation.md line 172 (page-390-10, outside the delta) — the help link renders as its own block inside the "Akselit" box, leaving "Tapa on esitetty luvussa", then the link, then a lone "." on its own line: a broken sentence. NOW "Tapa on esitetty luvussa [[apua:fy3-13|Absoluuttisen nollapisteen määrittäminen]]." NEW "[[apua:fy3-13|Absoluuttisen nollapisteen määrittäminen]]" (delete "Tapa on esitetty luvussa" and the final period).
 
 ## Polish
-- [Minor] fig setup (fig-7-390, 1280 page 6) — the label "vesihaude" is white on the dark bottom of the water and touches the flask's lower edge and the basin outline — move it to the right of the flask, above the bottom edge, or place it outside the basin like the other labels.
-- [Minor] fig boyle / isokoori at 390 px — axis and line labels render small (about 0.55 scale); legible but at the lower limit — consider slightly larger label boxes.
-- [Minor] fig boyle — the line has no marked measurement range and no hint that it is the model line, not data; the description says it, the picture does not — a short label "malli" would match the isokoori figure, which does mark mittausalue and jatke.
-- [Minor] tables in Mittaa at 390 px — the empty tables' header cells are cramped (the fractions with units fill the width) — shorten the header or reduce the padding.
+- [Minor] figure `setup` — the text and equipment list now clamp the flask to a stand, but the drawing shows it unheld — add the clamp if the figure is next edited (teacher decides).
 
-## Checked
-- contact-1; fig-1 (hero), fig-3 (boyle), fig-5 (isokoori), fig-7 (setup) at 390 px (fig-2/4/6/8 are 28 px placeholders, not figures).
-- page-390-5 (theory, numbered lists), page-390-9 (setup figure, table, Mittaa), page-1280-6 (setup figure and list at laptop width).
-- Maths rendered: KaTeX in the display formulas, fractions, units with thin spaces and the decimal comma, no red source seen. Other page parts were checked only through the contact sheet.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+## Checked (delta, 2026-12-23)
+- contact-1, contact-2.
+- page-390-9 (flask hint, tables), page-390-10 (Akselit box), page-390-14 (extension hints).
+- Added equipment row, floating-flask sentence and "ruiskusarjan" read well.

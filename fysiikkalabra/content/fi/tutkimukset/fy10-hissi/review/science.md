@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b6acebb315bdc330
+CONTENT-HASH: 48b85f9fe15802d8
 
 ## Blocking
 None.
 
 ## Polish
-- "sarake voi vielä kasvaa" (matkasarake, pre-existing): with the opposite sign of the error it shrinks; "voi vielä muuttua" is exact.
+None.
 
 ## Checked (delta, 2026-12-23)
-- Axis test: the signed reading changes one way at the start of the lift and the other way when the lift stops. Correct for either axis direction.
-- Question 2 now asks for the velocity at the stop, as the Loppunopeus bullet and the extension do.
-- Simulated trip with $\delta a = \pm 0{,}02\,\text{m/s}^2$: $v/t$ at the stop returns $\delta a$ exactly, and the distance error equals $\tfrac12 |v_\text{loppu}| t_\text{loppu}$. The last-row velocity would give almost twice $\delta a$, so the new warning is needed.
-- Looked at the drift figure: $v_\text{loppu}$ is marked at the last row, as the text says.
+- Figure `ryominta`: v_loppu is now marked at the moment the lift stops (PHASES[3] = 9.0 of 10.0), as the text and the aria-label say. Picture looked at; the SVG on the page equals the figure code's output.
+- Uncertainty bullet: with a constant error of +-0.02 m/s2 and a stop at 20 s, v/t returns the error exactly and the distance error is 4.0 m = 0.5 |v| t.
+- "voi vielä muuttua": correct for either sign of the error.
+- Question 2, the axis test and the extension use the same moment and agree.

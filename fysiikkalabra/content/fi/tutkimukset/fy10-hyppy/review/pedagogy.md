@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3e7ae958a01b1134
+CONTENT-HASH: 86954175885e3144
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-- Picture viewed: both negative areas are signed, the first minus is inside the dip clear of the curve. Text, aria-label and teacher.md delta: integration to take-off is correct.
+Picture viewed: first minus now sits inside its area, clear of the curve. Line 106 wording (last crossing of the weight line) is correct.

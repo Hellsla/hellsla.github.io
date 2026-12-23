@@ -167,7 +167,7 @@ Pyöristä $\Delta n$ yhteen merkitsevään numeroon ja $n$ samaan desimaaliin.
 :::
 
 ::: tuki O
-Ohjatussa työtavassa käytä kulmakertoimen epävarmuutena jyrkimmän ja loivimman suoran menetelmää.
+Ohjatussa työtavassa arvioi kulmakertoimen epävarmuus jyrkimmän ja loivimman suoran menetelmällä.
 :::
 
 Pohdi sitten luotettavuutta konkreettisesti: mitkä olivat suurimmat epävarmuuden lähteet, olivatko ne satunnaisia vai systemaattisia, ja mihin suuntaan ne olisivat muuttaneet tulosta? Miten tulokseen vaikuttaisi, jos säde ei osuisi tarkasti tasaisen pinnan keskipisteeseen tai jos asteikon nollasuunta ei olisi tasaisen pinnan normaalin suuntainen? Millä tulokulmilla kulmat oli vaikein lukea? Miten parantaisit mittausta?

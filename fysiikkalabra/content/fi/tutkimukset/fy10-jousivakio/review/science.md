@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4dc2a9c84ea2918f
+CONTENT-HASH: 6a30731e361c5e97
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- Only two prerequisites changed. `fy5-8` teaches the spring force $F = -kx$, which the page uses as magnitudes $F = kx$. `fy5-9` teaches the period of a spring oscillator, used in the extension. Both `why` texts hold.
-- Read the page through: $F = mg$ at rest, slope $k$, swapped axes $1/k$, hanger handling, preload and $T^2 = (4\pi^2/k)m$ are correct and agree with the linked chapters.
+- Prerequisite wording "Jousivoiman laki antaa mallin ..." is correct; fy5-8 (spring force) and fy5-9 (spring oscillator) exist and were matched to their `why` texts in the previous report.
+- Page read: F = mg at rest, slope k, swapped axes 1/k, hanger handling, preload, T^2 = (4 pi^2/k) m and the relative uncertainty are correct.

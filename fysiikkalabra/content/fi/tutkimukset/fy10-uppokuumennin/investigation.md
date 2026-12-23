@@ -196,7 +196,7 @@ Kirjoita sovitetun suoran yhtälö ja vastaa:
 ::: tuki O OO
 Tarkista vastauksesi tästä.
 
-**Kuvaajan alku ja loppu.** Lämmityksen alussa kuumennin lämpenee ensin, ja vesi ja lämpömittarin lukema seuraavat viiveellä. Siksi $Q$ kasvaa aluksi hitaammin kuin myöhemmin, ja vasta sen jälkeen pisteet asettuvat suoralle. Suoraan osaan sovitettu suora leikkaa silloin pystyakselin origon alapuolella, ja aivan ensimmäiset pisteet voivat jäädä tämän suoran yläpuolelle. Viive ei muuta suoran osan kulmakerrointa. Astia kuitenkin lämpenee veden mukana koko mittauksen ajan, ja sen saama lämpö pienentää kulmakerrointa ja siis hyötysuhdetta: tässä työssä se lasketaan häviöksi. Lopussa, kun vesi on selvästi huoneilmaa lämpimämpää, häviöt kasvavat ja pisteet voivat kaartua suoran alapuolelle. Sovita suora siihen osaan, jossa pisteet ovat suoralla, ja kerro raportissa, mitkä pisteet jätit pois ja miksi.
+**Kuvaajan alku ja loppu.** Lämmityksen alussa kuumennin lämpenee ensin, ja vesi ja lämpömittarin lukema seuraavat viiveellä. Siksi $Q$ kasvaa aluksi hitaammin kuin myöhemmin, ja vasta sen jälkeen pisteet asettuvat suoralle. Kun $Q$ piirretään $E$:n funktiona, suoraan osaan sovitettu suora leikkaa silloin pystyakselin origon alapuolella, ja aivan ensimmäiset pisteet voivat jäädä tämän suoran yläpuolelle. Viive ei muuta suoran osan kulmakerrointa. Astia kuitenkin lämpenee veden mukana koko mittauksen ajan, ja sen saama lämpö pienentää kulmakerrointa ja siis hyötysuhdetta: tässä työssä se lasketaan häviöksi. Lopussa, kun vesi on selvästi huoneilmaa lämpimämpää, häviöt kasvavat ja pisteet voivat kaartua suoran alapuolelle. Sovita suora siihen osaan, jossa pisteet ovat suoralla, ja kerro raportissa, mitkä pisteet jätit pois ja miksi.
 
 **Miksi kuvaaja eikä yksi piste?** Yhdestä mittauspisteestä laskettu $\eta = Q/E$ sisältää lämmityksen alun viiveen ja yksittäisen lukeman virheen, ja viimeisessä pisteessä myös lopun suuremmat häviöt. Kulmakerroin kertoo, kuinka paljon lämpöä vesi saa jokaista lisää tuotua joulea kohden, ja kuvaaja näyttää samalla, onko suhde vakio.
 :::
@@ -247,7 +247,7 @@ Kalorimetrin tehtävä on vähentää lämmön siirtymistä ympäristöön. Tutk
 Vertaa kahdella järjestelyllä saatuja hyötysuhteita epävarmuuksineen: mahtuvatko ne toistensa epävarmuusväleihin? Päällekkäiset välit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Näkyykö ero myös siinä, missä kohdassa pisteet alkavat kaartua suoralta?
 
 ::: tuki O OO
-**Vihjeitä.** Muuta vain yhtä asiaa kerrallaan: käytä samaa veden massaa, samaa alkulämpötilaa ja samaa kuumenninta ja pidä sähkövirta samana. Muuten et tiedä, mistä mahdollinen ero johtuu. Puhtaimmin eristyksen vaikutusta voit tutkia, kun poistat vain kannen. Jos vaihdat kalorimetrin dekantterilasiin, myös astian lämpökapasiteetti muuttuu: lasin lämpenemiseen kuluu eri määrä energiaa kuin kalorimetrin sisäastian lämpenemiseen, joten koko ero ei johdu eristyksestä.
+**Vihjeitä.** Muuta vain yhtä asiaa kerrallaan: käytä samaa veden massaa, samaa alkulämpötilaa ja samaa kuumenninta ja pidä sähkövirta samana. Muuten et tiedä, mistä mahdollinen ero johtuu. Puhtaimmin eristyksen vaikutusta voit tutkia, kun poistat vain kannen. Jos vaihdat kalorimetrin dekantterilasiin, myös astian lämpökapasiteetti muuttuu: lasin lämpenemiseen kuluu eri määrä energiaa kuin kalorimetrin sisäastian lämpenemiseen, joten eristys selittää erosta vain osan.
 :::
 
 Muista turvallisuus myös laajennuksessa: kierukan on oltava koko ajan veden alla, ja lasiastia kuumenee.

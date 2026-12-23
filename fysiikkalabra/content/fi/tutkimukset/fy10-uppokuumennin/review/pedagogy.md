@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3f79c9daeb6abea1
+CONTENT-HASH: ad71ff622de030e6
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-Heating-lag wording (model and analysis boxes) agrees with a negative intercept and the teacher page; insulation hint is correct; targets fy6-6, fy6-2.
+Newest wording on the Q(E) start of graph and the insulation hint is correct.

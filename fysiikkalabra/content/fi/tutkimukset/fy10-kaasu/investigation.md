@@ -169,7 +169,7 @@ Kirjoita kummankin sovitetun suoran yhtälö ja vastaa:
 ::: tuki OO
 **Akselit.** Ruiskusarjassa valitse pystyakselille paine $p$ ja vaaka-akselille $\dfrac{1}{V}$. Kulmakerroin on tulo $pV$, jonka yksikkö on $\text{kPa} \cdot \text{ml}$, ja $1\,\text{kPa} \cdot \text{ml} = 1\,\text{mJ}$. Laske lisäksi tulo $pV$ jokaiselle mittaukselle: pysyykö se vakiona, vai muuttuuko se järjestelmällisesti tilavuuden mukana?
 
-Lasiastiasarjassa valitse pystyakselille paine $p$ ja vaaka-akselille kelvinlämpötila $T$, ja aloita vaaka-akseli nollasta, jotta näet, osuuko suoran jatke origoon. Saman voi tutkia celsiusasteikolla jatkamalla suoraa nollapaineeseen. Tapa on esitetty luvussa [[apua:fy3-13|Absoluuttisen nollapisteen määrittäminen]].
+Lasiastiasarjassa valitse pystyakselille paine $p$ ja vaaka-akselille kelvinlämpötila $T$, ja aloita vaaka-akseli nollasta, jotta näet, osuuko suoran jatke origoon. Saman voi tutkia celsiusasteikolla jatkamalla suoraa nollapaineeseen. [[apua:fy3-13|Absoluuttisen nollapisteen määrittäminen]]
 
 **Jos ruiskusarjan suora ei kulje origon kautta.** Syitä on kaksi tavallista, ja ne erottaa toisistaan vakiotermin etumerkistä.
 

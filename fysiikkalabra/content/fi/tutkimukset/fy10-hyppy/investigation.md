@@ -103,7 +103,7 @@ Tarkista kirjauksesi tästä. Valitaan positiivinen suunta ylöspäin. Hyppääj
 I = m v_0 - 0
 ```
 
-joten $v_0 = \dfrac{I}{m}$. Impulssi $I$ on se pinta-ala, joka jää voima–aika-kuvaajan ja painoa $G$ kuvaavan vaakasuoran viivan väliin. Painon yläpuolelle jäävä pinta-ala on positiivinen ja alapuolelle jäävä negatiivinen. Negatiivista pinta-alaa on kahdessa kohdassa: kyykistymisen alussa ja aivan ponnistuksen lopussa, kun voima putoaa painon alapuolelle ja edelleen nollaan. Laske pinta-ala irtoamishetkeen asti, älä vain kohtaan, jossa kuvaaja leikkaa painon viivan. Pinta-ala lasketaan mittauspisteistä summana
+joten $v_0 = \dfrac{I}{m}$. Impulssi $I$ on se pinta-ala, joka jää voima–aika-kuvaajan ja painoa $G$ kuvaavan vaakasuoran viivan väliin. Painon yläpuolelle jäävä pinta-ala on positiivinen ja alapuolelle jäävä negatiivinen. Negatiivista pinta-alaa on kahdessa kohdassa: kyykistymisen alussa ja aivan ponnistuksen lopussa, kun voima putoaa painon alapuolelle ja edelleen nollaan. Laske pinta-ala irtoamishetkeen asti, älä vain siihen, missä kuvaaja viimeksi leikkaa painon viivan. Pinta-ala lasketaan mittauspisteistä summana
 
 ```latex
 I \approx \sum (N_i - G)\cdot\Delta t

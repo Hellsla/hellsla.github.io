@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: af49c99ad70d0872
+CONTENT-HASH: 38c3c6b32491f083
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-- The setup figure (`pics/fy10/fy10-kaasu-setup.webp`) shows the flask under water with no stand or clamp, though the text now requires one; add it (teacher decides).
+- Setup figure shows no stand or clamp for the submerged flask although the text requires one (carried over from the previous report; figure unchanged, teacher decides).
 
 ## Checked (delta, 2026-12-23)
 
-- Diff (stand and clamp in equipment and text; "ruiskusarjan") against the page and teacher.md; setup image viewed.
+Delta to origin/main and the newest help-link edit at the analysis text; stand, equipment and syringe-series wording agree.

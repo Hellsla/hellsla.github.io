@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3e7ae958a01b1134
+CONTENT-HASH: 86954175885e3144
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- investigation.md line 106: the whole curve crosses the weight line again after landing, so "viimeksi" is exact only before take-off. NOW "älä vain siihen, missä kuvaaja viimeksi leikkaa painon viivan" NEW "älä vain siihen, missä kuvaaja leikkaa painon viivan viimeisen kerran ennen irtoamista". Not blocking: the same sentence sets the limit at take-off.
 
 ## Checked (delta, 2026-12-23)
-- First review of this page by this reviewer; page read in full, picture `model` viewed.
-- Text line 106: $N<G$ both at the start of the dip and at the end of the push-off, so there are two negative areas and the integration runs to take-off. Correct.
-- Figure integrated from its own curve: $v_0$ = 2.78 m/s from the net area, and $g\,t_\text{lento}/2$ = 2.78 m/s. The landing impulse is equal to it. Both negative areas and the positive one are shaded and signed correctly; the smaller first minus sign lies inside its area.
-- The aria-label, teacher.md and the figure geometry in the page agree with figures.py.
-- $v_0=gI/G$, $h=v_0^2/2g$, $h=gt^2/8$ and the uncertainty rules are correct; forces figure: $N=G$ at rest, $N>G$ with $a$ up in the push-off.
+- Figure `model`: both negative areas before take-off are shaded and signed; the smaller first minus sign sits inside its area. Picture looked at; the SVG on the page equals the figure code's output.
+- Areas from the curve (round 2, curve unchanged): -0.075 + 0.420 - 0.061 = 0.2835 = half the flight time, in units of G s.

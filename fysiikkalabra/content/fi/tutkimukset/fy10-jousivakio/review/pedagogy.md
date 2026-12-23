@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4dc2a9c84ea2918f
+CONTENT-HASH: 6a30731e361c5e97
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-Delta diff (prerequisites only): fy5-8 teaches the spring force law and spring constant, fy5-9 the spring oscillation period. No page captures opened.
+Targets fy5-8 (spring force law) and fy5-9 (oscillation period) checked against the chapters; new `why` wording.

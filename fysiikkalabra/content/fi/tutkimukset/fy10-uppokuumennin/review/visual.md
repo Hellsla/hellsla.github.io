@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c22ab0cb6503d179
+CONTENT-HASH: 3f79c9daeb6abea1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] Remaining `\ ` before units in table headers is the graph convention; nothing to change.
-- [Minor] Earlier polish otherwise unchanged.
+- [Minor] investigation.md "Kuvaajan alku ja loppu" (for science:): "origon alapuolella" holds for Q(E), not for the T(t) graph osittain ohjattu may choose. NOW "Suoraan osaan sovitettu suora leikkaa silloin pystyakselin origon alapuolella" NEW "Kun Q piirretään E:n funktiona, suoraan osaan sovitettu suora leikkaa silloin pystyakselin origon alapuolella" (Q, E as LaTeX).
+- [Minor] Laajennus Vihjeitä: "koko ero ei johdu eristyksestä" can read as "none of it". NEW "eristys selittää erosta vain osan".
+- [Minor] Same box: NOW "Puhtaimmin eristyksen vaikutusta voit tutkia, kun poistat vain kannen." NEW "Eristyksen vaikutus näkyy selvimmin erillään muista muutoksista, kun poistat vain kannen."
 
-## Checked (delta 2026-11-16)
-- Changes (redone after the KaTeX fix, new captures): `1\,\text{V} \cdot 1\,\text{A}` in Teoriaa lyhyesti (montage of page-390-5, -6) and `15\,{}^\circ\text{C}` in the guided mode of Suunnittele (page-390-7/8: renders "15 °C" with the degree sign, no red KaTeX error); pages 390-9, -10, -11 also scanned: no red source, no overflow.
-- Packet shows the captures are current for this hash; no figure changed on this branch.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+## Checked (delta, 2026-12-23)
+- Contact sheets 1-2; at 390 px page tiles 2 (prerequisites), 3, 8, 10 (start-of-graph box), 11, 13 (Laajennus), 14. Targets fy6-6 and fy6-2 (headings) match. No clipping.
