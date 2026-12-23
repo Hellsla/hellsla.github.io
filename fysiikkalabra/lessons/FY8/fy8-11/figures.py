@@ -196,6 +196,7 @@ def fuusio():
     nucleus(f, 230, 150, 1, 2, r=12, seed=4); f.tex(230, 216, r"{}^{3}\text{H}", "middle")
     f.arrow(104, 150, 150, 150, COLD, 3, 13); f.arrow(196, 150, 160, 150, COLD, 3, 13)
     f.tex(150, 86, r"\text{hylkivät}", "middle", MUTED)
+    f.tex(127, 126, r"\overline{v}", "middle", COLD); f.tex(178, 126, r"\overline{v}", "middle", COLD)
     f.line(300, 40, 300, 270, RULE, 2, "6 6")
     nucleus(f, 400, 150, 2, 2, r=12, seed=6); f.tex(400, 216, r"{}^{4}\text{He}", "middle")
     neutron(f, 540, 112, 12); f.tex(540, 78, "n", "middle")
