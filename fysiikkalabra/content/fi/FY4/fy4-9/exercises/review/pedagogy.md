@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e81f5af3f1b727c3
+CONTENT-HASH: 7156e91a98ec8121
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY4/fy4-9/exercises/exercises.json:392 — 2.5 m/s can be the full rectangle without the initial speed; the feedback does not say the rectangle is too large. — Add that the sloped ends are triangles, not full rectangles.
 
 ## Checked
-- Delta: the trapezoid area formula with named readings gives the needed tool without the result; the solution now shows the first two areas and why the interior sum works.
+- New feedback, L2-08 (900, 5.4, 5400) and L3-01 (2, 3.5, 2.25, 2.5, 48): values reproduce the errors; answer not disclosed.
+- Finnish in the changed text is correct.
+- Text-only change; captures not opened.

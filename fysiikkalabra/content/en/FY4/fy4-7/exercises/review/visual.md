@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 43138b76a16f04e1
+CONTENT-HASH: 2c1cfd343da0e9ff
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] 11-15 task text — the continuation row "+70 kg · …" sets the plus like a sign, without space — break with {}+ when next edited.
 
 ## Checked
-- Own 390 px capture of the built 11-15 with solution open: the quoted chain breaks into rows, no overflow, solution layout intact.
+- Own Playwright captures at 390 px from preview/en/fy4-7.html: both changed task cards (figure, input, longest feedback open), and a close-up of the 3.976 feedback: "g" now renders as maths.
+- All 5 new mistake values entered and checked: each shows its own feedback, no KaTeX errors, page width 390 px. The other feedbacks were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

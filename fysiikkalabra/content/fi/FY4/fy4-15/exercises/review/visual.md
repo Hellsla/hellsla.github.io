@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3e07bc1c1f6ff8cc
+CONTENT-HASH: 1759202874711a07
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta (reflow): task text of fy4-15-L2-07 (page number 13-16), rendered card with its solution open at 360, 390 and 1280 px (own element captures from the built preview).
-- Phone: the student's chain breaks before each equals or approximately sign, inside the card; nothing clipped, no KaTeX errors; numbers and units as before.
-- Desktop: the chain sets on one line after "ja teho"; the quotation and the question below are unchanged.
-- Opened solution at all three widths: aligned rows intact.
-- contact-5.png: the surrounding level 2 layout survived.
+- Own Playwright captures at 390 px from preview/fy4-15.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
+- All 7 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

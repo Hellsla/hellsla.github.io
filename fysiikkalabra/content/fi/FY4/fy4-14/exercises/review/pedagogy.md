@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c088f7f37033ec15
+CONTENT-HASH: 420fcd9d23caa5d4
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY4/fy4-14/exercises/exercises.json:164 — L2-01 is now close to the level 1 tasks that compute acceleration from a given drag; only the percentage and mass cancelling set it apart — acceptable, but a graph or two-step variant would suit level 2 better.
+None.
 
 ## Checked
-- Delta: the new L2-01 and its solution agree (a = 0,400 g = 3,92 m/s^2, diagram before equation); terminal velocity is still practised elsewhere in the set.
+- New feedback, L2-08 (735.8, 112.5, 848.2) and L3-03 (1.472, 0.975, 2.447, 0.3465): values reproduce the errors; answer not disclosed.
+- Unit m/s^2 changed to m/s² (display only).
+- Finnish in the changed text is correct.
+- Text-only change; captures not opened.

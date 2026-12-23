@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 16aa020580069eae
+CONTENT-HASH: a7efb439220284b7
 
 ## Blocking
+None.
 
 ## Polish
+- content/fi-easy/FY4/fy4-9/exercises/exercises.json:392 — 2.5 m/s can be the full rectangle without the initial speed; the feedback does not say the rectangle is too large. — Add that the sloped ends are triangles, not full rectangles.
 
 ## Checked
-- - Exercise delta since 5df19228de judged with its solution; no captures opened (text changes).
-- Giving the trapezoid area formula is suitable scaffolding in easy Finnish; the student still reads pairs, sums and applies the impulse principle.
-- The solution shows the first two trapezoids and why the sum reduces to interior points.
+- New feedback, L2-08 (900, 5.4, 5400) and L3-01 (2, 3.5, 2.25, 2.5, 48): values reproduce the errors; answer not disclosed.
+- Translated feedback matches the Finnish meaning; language is correct and plain.
+- Text-only change; captures not opened.

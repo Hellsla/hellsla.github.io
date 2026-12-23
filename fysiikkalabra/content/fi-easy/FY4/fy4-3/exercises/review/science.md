@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 298637ea9d4e8509
-Mode: delta (round 2)
+CONTENT-HASH: bd21a7014061197e
 
 ## Blocking
 
 ## Polish
-- lessons/FY4/fy4-3/figures.py:433 — still open from before: the float $\sin^2\pi > 0$ at $t = T_1$ adds noise, so the readings are not exactly 0 at $0{,}15\,\text{s}$. Test `T0 < t < T1`.
+- exercises.json (L1-03, first-law reason) — the feedback does not say that the skater starts to slide (as in the Finnish set).
 
 ## Checked
-- Hash 298637ea9d4e8509 at the start and the end. The diff changes only the L3-05 Kaava and the Sijoitus lead-in.
-- L3-05 Kaava: the mean now has its own symbols, $F_\text{ka} = (F_1 + F_2 + F_3)/3$. The step then uses the first law, $\Sigma F = F_\text{ka} - F_\text{k} = 0$, so $F_\text{k} = F_\text{ka}$. The earlier clash, where $\Sigma F$ was both a sum of readings and the net force, is gone. The fix is right.
-- Sijoitus: $F_1 + F_2 + F_3 = 3{,}4 + 3{,}5 + 3{,}3 = 10{,}2\,\text{N}$, and $10{,}2 / 3 = 3{,}40\,\text{N}$. The answer is still 3,4 N with two significant figures. The last symbolic form is what gets substituted.
-- No other number, answer, tolerance or task changed.
-- Captures opened: none. I judged from the diff, the file on disk and the packet.
+- Delta only: the diff was judged in the current file, with task, figure data and solution.
+- L1-09 recomputed from the figure's data: answer $4.0$ N; mistake $8$ = $4.0+4.0$ (both magnitudes), $0$ = $+4.0-4.0$. The feedback (the pair acts on two bodies, so it does not cancel) is the third law as the lesson states it.
+- L2-09 recomputed: $0.15-0.05=0.10$ s; mistakes $0.05$ (start time, or half the contact) and $0.15$ (end time). Both feedbacks lead to end minus start without giving the value.
+- Reasons added to L1-01 and L1-03: exactly one right in each; the weight's reaction is the lamp's pull on the Earth.
+- No mistake value lies inside the band of the right answer or of another mistake.
+- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
+- Hash bd21a7014061197e at start and end.

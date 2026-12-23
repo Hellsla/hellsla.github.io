@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 884d8aef8218d1b3
+CONTENT-HASH: 55634e03818643f3
+
 ## Blocking
 
 ## Polish
+- exercises.json:310 (L2-10 text) — the rule for the order of magnitude (nearest power of ten) is only in the solution, while the fi-easy text states it — add the sentence.
+- exercises.json:354 — “about $26$ times”: the ratio is $26.5$ — “about $27$”.
 
 ## Checked
-- Captures opened: none (text and formula changes only; judged from the files and the packet).
-- Every rewritten Formula step starts from Newton's second law $\Sigma F = ma$, writes the net force with signs along a stated positive direction, adds $G = mg$ or $a = \Delta v/\Delta t$ as a basic law, and solves for the unknown before substitution; the directions agree with each force diagram.
-- Lifts and crane: down positive $mg - T = ma \Rightarrow T = m(g - a) = 7479\,\text{N}$; up positive $T = m(g + a) = 1297.2\,\text{N}$ and $9028.2\,\text{N}$; scale $a = (N - mg)/m = -0.981\,\text{m/s}^2$; all unchanged.
-- Sled with friction only: $\Sigma F = -F_\mu$ with the direction of motion positive, $-F_\mu = m(v - v_0)/\Delta t \Rightarrow \Delta t = m(v_0 - v)/F_\mu = 6.67\,\text{s}$; signs consistent.
-- Trucks: $\Sigma F = m_1\Delta v/\Delta t_1 = 12\,500\,\text{N}$, $\Delta t_2 = m_2\Delta v/\Sigma F = 20\,\text{s}$.
-- $(F, a)$ with friction: $a = k(F - F_\mu)$ at $(F_1, a_1)$ gives $F_\mu = F_1 - a_1/k = 1.18\,\text{N}$, $m = 1/k = 2.01\,\text{kg}$; the new step is a correct derivation of the formula already used.
-- $(F, a)$ through the origin and $(1/m, a)$: $k = 1/m$ and $k = F$ follow from $\Sigma F = F$ without friction; $0.4975\,\text{kg}$ and $1.2\,\text{N}$ unchanged.
-- Elevator phases: $v_\text{max} = a_1\Delta t_1$, $a_3 = -0.75\,\text{m/s}^2$, $N = m(g + a_3) = 634.2\,\text{N}$, unchanged.
-- Paragraph splits in free-body diagrams, Principle and Model answer change no wording, number or claim.
-- answers.py run: every numeric answer agrees with exercises.json within rounding; answers, units and tolerances identical to content/fi; git diff origin/main touches no task text, answer, unit, tolerance, id or answers.py.
+- Delta only: the diff was judged in the current file, with task, figure data and solution.
+- L1-10 recomputed: $m=3.0/6.0=0.50$ kg; mistakes $1$ (cart B), $2$ ($a/\Sigma F$), $18$ ($\Sigma F\cdot a$) match their feedbacks.
+- L2-09 recomputed: $2.4/0.50=4.8$ m/s²; mistake $2.4$ is both cart B's acceleration and the force itself, and the feedback covers both; $1.2=2.4\cdot0.50$ is the inverted law.
+- L2-08 with the error on line 2: $45+9.0=54$ N and $3.0$ m/s² are the student's, $36$ N and $2.0$ m/s² the right values; only line 2 is wrong, and choices, feedback and solution agree.
+- L2-10 (train) recomputed: $1.48\cdot10^{5}$ N, range $1.27$–$1.78\cdot10^{5}$ N; wrong choices $148$, $1.48\cdot10^{4}$, $5.3\cdot10^{5}$ N round to their powers; one right choice and one right reason.
+- No mistake value lies inside the band of the right answer or of another mistake.
+- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
+- Hash 55634e03818643f3 at start and end.

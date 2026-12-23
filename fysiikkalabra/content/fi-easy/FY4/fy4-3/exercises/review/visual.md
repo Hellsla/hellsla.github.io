@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0f72db3402787bb5
+CONTENT-HASH: bd21a7014061197e
 
 ## Blocking
 
 ## Polish
-- [Minor] scripts/build.py (shared), tasks 4-1 and 4-3: "Mikä laki perustelee vastauksen?" stands above the number field, so the reason is asked before the answer. Consider placing the reason block after the check form for numeric tasks.
 
 ## Checked
-- Own 390 px captures of the 4-1 and 4-3 cards from preview/fi-easy/fy4-3.html: question and three options shown; each option chosen and Vastaa pressed, its feedback opens inside the card.
-- Correct choice locks the options; wrong choice allows one change. No clipping or horizontal overflow (measured: page 390 px).
-- review/shots/fy4-3-open-exercises-1280-1.png (4-1 with feedback and solution open).
+- Own Playwright captures at 390 px from preview/fi-easy/fy4-3.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
+- All 4 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

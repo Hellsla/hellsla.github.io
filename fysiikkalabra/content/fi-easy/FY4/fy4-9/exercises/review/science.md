@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 84dec66598eb69d3
-Mode: delta (round 2)
+CONTENT-HASH: a7efb439220284b7
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-9/exercises/solutions.md:185 (L3-04 Kaava) — "pysähtymisaika on $\Delta t_\text{e} = 25\,\text{ms}$" puts a number into the symbolic step. Naming the symbol is enough; the value belongs in Annettu or Muunnokset.
-- solutions.md:195 (L3-05 Kaava) — still open: a full stop is missing after "$v_1 = -g\,t_\text{putoaminen}$". Also say that the ball starts at rest, $v_0 = 0$.
-- solutions.md:174, 185 — still open: $\Sigma F$ here is the sum of the interior forces, not the net force.
 
 ## Checked
-- Hash 84dec66598eb69d3 at the start and the end.
-- The round 1 Blocking item is fixed. L3-04 Kaava now gives the stopping time on the rigid obstacle its own symbol: $\Delta t_\text{e}$, with $I = F_\text{ka}\,\Delta t_\text{e}$ and $F_\text{ka} = I/\Delta t_\text{e}$.
-- Sijoitus c uses $\Delta t_\text{e} = 0{,}025\,\text{s}$. $\Delta t = 10\,\text{ms}$ stays the strip width in $I = \Delta t \cdot \Sigma F$ and in Muunnokset. The last symbolic form now matches what is substituted.
-- L3-04 numbers recomputed: $981 / 70 = 14{,}01\,\text{m/s} = 50{,}45\,\text{km/h}$, $981 / 0{,}025 = 39\,240\,\text{N}$, and $981 / 0{,}100 = 9{,}81\,\text{kN}$. All unchanged.
-- The other Kaava lines start from $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, as in round 1. The signs are unchanged.
-- The packet's "$\dfrac{F\,\Delta t}{\Delta v} m$" in L2-09 c is a line-join artifact of the packet. The file (lines 244, 252) reads $m = \dfrac{F\,\Delta t}{\Delta v}$.
-- The L2-09 and L1-06 hunks only split paragraphs, word for word the same.
-- Captures opened: none. I judged from the diff, the file on disk and the packet.
+- Delta only: the diff was judged in the current file, with task, figure data and solution.
+- L2-08 recomputed: $I=5.4$ N·s, mean force $450$ N; mistakes $900$, $5.4$ and $5400$ (area in N·ms) match their feedbacks.
+- L3-01 recomputed: $I=48$ N·s, $v=3.0$ m/s; mistakes $2$ ($v_0$ left out), $3.5$ (rectangle), $2.25$ (triangle) and $48$ (impulse) match.
+- L3-01 mistake $2.5$ has two sources, $60/24$ (rectangle without $v_0$) and $1.0+36/24$ (plateau only); the two-part feedback serves both and is true in both.
+- L2-07 and L3-04: trapezoid rule and strips $0.055$ and $0.185$ N·s are right.
+- L2-10 (landing) recomputed: $p=310$ kg·m/s, $6.2\cdot10^{3}$ N, range $4.6$–$8.5\cdot10^{3}$ N; choices $62$, $620$, $6.2\cdot10^{4}$ N; floor force at $0.5$ s $1.31$ kN. The task and the model use the net force throughout.
+- No mistake value lies inside the band of the right answer or of another mistake.
+- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
+- Hash a7efb439220284b7 at start and end.

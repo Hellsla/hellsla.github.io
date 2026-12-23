@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 0f72db3402787bb5
+CONTENT-HASH: bd21a7014061197e
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- - Exercise delta since 5df19228de judged with its solution; no captures opened (text changes).
-- L1-01 and L1-03 now ask which law justifies the number; distractors are recognisable misconceptions (third-law pair vs balance, F = ma) with repairing feedback.
-- The reason step comes after the answer (two-stage), so it discloses nothing.
+- New wrong-answer feedback, L1-09 (8 N, 0 N) and L2-09 (0.05 s, 0.15 s): each value matches one recognisable error and the feedback repairs it without giving the answer.
+- Translated feedback matches the Finnish meaning; language is correct and plain.
+- Text-only change; captures not opened.

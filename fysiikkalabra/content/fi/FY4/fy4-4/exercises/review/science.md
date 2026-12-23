@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 931f99376c588dca
+CONTENT-HASH: 9d6548b6e014f9e0
 
 ## Blocking
 
 ## Polish
-- exercises.json L2-10, reason $F = mg$ feedback — "noin $26$ kertaa": the ratio is $26{,}5$; "noin $27$" would be more exact (carried over).
+- exercises.json:354 (L2-10, reason $F=mg$) — “noin $26$ kertaa”: the ratio is $26{,}5$ — “noin $27$” (carried over).
 
 ## Checked
-- Delta only: L2-08 now has its error on row 2 (friction added) instead of row 4; answers.py changes a comment only.
-- Recomputed: student's rows $45 + 9{,}0 = 54\,\text{N}$ and $54/18 = 3{,}0\,\text{m/s}^2$; correct $45 - 9{,}0 = 36\,\text{N}$ and $36/18 = 2{,}0\,\text{m/s}^2$; $G = 18 \cdot 9{,}81 = 176{,}6\,\text{N}$.
-- Exactly one row is wrong: row 1 has the right sign, row 3 is correct though unneeded, row 4 divides by the mass and only carries row 2's value. The marked choice, `answer`, all five feedbacks and the solution agree.
-- No remains of the old error (division by the weight) in the task, feedback or solution; Periaate still fits.
-- "Kitka vastustaa liikettä" is right here: the cart moves forward on a floor at rest.
-- Hash 931f99376c588dca at start and end.
+- Delta only: the diff was judged in the current file, with task, figure data and solution.
+- L1-10 recomputed: $m=3.0/6.0=0.50$ kg; mistakes $1$ (cart B), $2$ ($a/\Sigma F$), $18$ ($\Sigma F\cdot a$) match their feedbacks.
+- L2-09 recomputed: $2.4/0.50=4.8$ m/s²; mistake $2.4$ is both cart B's acceleration and the force itself, and the feedback covers both; $1.2=2.4\cdot0.50$ is the inverted law.
+- No mistake value lies inside the band of the right answer or of another mistake.
+- The new feedback and the merged fixes agree: same data, answers, tolerances and units in task, solution and answers.py (it runs).
+- Hash 9d6548b6e014f9e0 at start and end.

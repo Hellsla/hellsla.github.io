@@ -321,7 +321,7 @@
       "figure": "fy4-7/ep-kuvaaja",
       "mistakes": [
         {"value": 19.5, "feedback": "You calculated the slope of the graph. That is the weight of the object, not its mass. What is still missing?"},
-        {"value": 3.976, "feedback": "You divided the energy only by g. Potential energy also depends on the height."}
+        {"value": 3.976, "feedback": "You divided the energy only by $g$. Potential energy also depends on the height."}
       ]
     },
     {
