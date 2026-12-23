@@ -616,13 +616,9 @@ def plain_tex(s):
 def texts(html):
     """{{t:site.footer}} in a template -> the text in the language being built (lang/<lang>.json)."""
     html = re.sub(r"\{\{t:([\w.]+)\}\}", lambda m: esc(T(m.group(1))), html)
-    if grading_file():   # Työkalut in every language's footers (teacher 2026-11-08)
-        html = html.replace('<a href="tietosuoja.html">', f'<a href="{TEACHER_PAGE}">{esc(T("site.tools"))}</a><a href="tietosuoja.html">', 1)
-        # Opettajalle in every page's header and phone menu (UI audit 2026-11-10, finding 15; teacher 2026-11-11): the classroom
-        # screen and the grading page were only behind the footer's small Työkalut link. The footer link stays.
-        link = f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a>'
-        html = re.sub(r'(<a class="nav-booklets" [^>]*>[^<]*</a>)', lambda m: m.group(1) + link.replace("<a ", '<a class="nav-teacher" ', 1), html, count=1)
-        html = re.sub(r'(<li><a href="vihkot\.html">[^<]*</a></li>)', lambda m: m.group(1) + f"<li>{link}</li>", html, count=1)
+    if grading_file():   # Opettajalle in every language's footers, before Sivustosta (menu plan 2026-12-23: the header and the menu hold
+        # only Moduulit, Näin opiskelet and Materiaalit; the footer's link, Työkalut since 2026-11-08, takes the menu's name Opettajalle)
+        html = html.replace(f'<a href="{ABOUT}">', f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a><a href="{ABOUT}">', 1)
     return html
 
 
@@ -703,11 +699,9 @@ PRIVACY = "tietosuoja.html"   # Tietosuoja (teacher 2026-11-04): no student data
 
 
 def front_chrome(html):
-    """The front page's own header and footer (teacher 2026-11-03): no Moduulit link in its header, as the front page is
-    the module list (teacher 2026-11-04), and Sivustosta after Vihkot (2026-11-04); its footer is only Ruukkilabra and
-    Tietosuoja like every page's (2026-11-04). Näin opiskelet is in every page's header (templates, teacher 2026-11-08)."""
+    """The front page's own header (teacher 2026-11-03): no Moduulit link in its header, as the front page is the module
+    list (teacher 2026-11-04). Sivustosta is in every page's footer (menu plan 2026-12-23; it was in this header 2026-11-04)."""
     html = re.sub(r'<a class="nav-modules" [^>]*>[^<]*</a>', "", html, count=1)
-    html = html.replace(f'{esc(T("site.booklets"))}</a>', f'{esc(T("site.booklets"))}</a><a class="nav-about" href="{ABOUT}">{esc(T("site.about"))}</a>', 1)   # Sivustosta in the header too (teacher 2026-11-04)
     return html
 
 

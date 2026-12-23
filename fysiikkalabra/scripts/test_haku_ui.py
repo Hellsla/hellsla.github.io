@@ -110,12 +110,7 @@ with sync_playwright() as pw:
             for name in ("index.html", "haku.html"):
                 pg.goto(BASE + pre + name); pg.wait_for_load_state("networkidle")
                 check(f"{lang} {name} {w}: header on one row", (w < 360 or pg.evaluate(ONE_ROW)) and not pg.evaluate(WIDE))   # at 320 px the longer languages wrap the header, with or without the search
-                if w < 420:
-                    pg.click(".nav-menu > summary")
-                    check(f"{lang} {name} {w}: search is the menu's first row", not pg.is_visible("a.nav-search") and pg.is_visible(".nav-search-item a") and pg.eval_on_selector(".nav-list li a", "a => a.getAttribute('href')") == "haku.html")
-                    pg.click(".nav-menu > summary")
-                else:
-                    check(f"{lang} {name} {w}: the magnifier is in the header", pg.is_visible("a.nav-search"))
+                check(f"{lang} {name} {w}: the magnifier is in the header and Haku is no row of the menu (menu plan 2026-12-23)", pg.is_visible("a.nav-search") and not pg.query_selector(".nav-list a[href$='haku.html']"))
                 pg.fill("#haku-q", q); pg.wait_for_selector(ROWS)
                 check(f"{lang} {name} {w}: no sideways scroll with results", not pg.evaluate(WIDE), pg.evaluate("document.documentElement.scrollWidth"))
                 small = pg.evaluate(SMALL)

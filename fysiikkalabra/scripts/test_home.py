@@ -142,10 +142,10 @@ for lang in i18n.languages():
     expect(f"{lang}: the heading and one line under it, then the tiles",
            bool(intro) and intro.group(1) == T("site.home_h1") and intro.group(2) == T("site.home_sub") and home.find('class="catalogue"') > intro.end())
     hdr = re.search(r'<header class="top">.*?</header>', home, re.S).group(0); ftr = re.search(r'<footer class="bottom">.*?</footer>', home, re.S).group(0)
-    expect(f"{lang}: the header links Näin opiskelet and Lukuvinkit in that order, no Moduulit on the front page (teacher 2026-11-04)",
-           'nav-modules' not in hdr and re.findall(r'<nav [^>]*><a class="nav-study" href="nain-opiskelet.html">([^<]*)</a><a class="nav-reading" href="lukuvinkit.html">', hdr) == [_h.escape(T("site.study"))], hdr[-400:])
-    expect(f"{lang}: the footer is Ruukkilabra and Tietosuoja only, no Lukuvinkit or Sivustosta (teacher 2026-11-04)",
-           'href="tietoa.html"' not in ftr and 'href="lukuvinkit.html"' not in ftr and 'href="tietosuoja.html"' in ftr and "LOPS" not in ftr, ftr)
+    expect(f"{lang}: the header links Näin opiskelet and then Materiaalit, no Moduulit on the front page (teacher 2026-11-04; menu plan 2026-12-23)",
+           'nav-modules' not in hdr and re.findall(r'<nav [^>]*><a class="nav-study" href="nain-opiskelet.html">([^<]*)</a><details class="nav-more"><summary>([^<]*)</summary>', hdr) == [(_h.escape(T("site.study")), _h.escape(T("site.materials")))], hdr[-400:])
+    expect(f"{lang}: the footer is Ruukkilabra, Sivustosta and Tietosuoja, no Lukuvinkit (teacher 2026-11-04; Sivustosta moved here by the menu plan 2026-12-23)",
+           f'<a href="tietoa.html">{_h.escape(T("site.about"))}</a><a href="tietosuoja.html">' in ftr and 'href="lukuvinkit.html"' not in ftr and "LOPS" not in ftr, ftr)
     expect(f"{lang}: the footer ends with © 2026 Lauri Hellsten and the rights notice (teacher 2026-11-04, 2026-11-10)",
            ftr.endswith(f'<span class="copyright">© 2026 Lauri Hellsten</span><span class="rights">{_h.escape(T("site.rights"))}</span></footer>'), ftr)
     priv = (out / "tietosuoja.html").read_text() if (out / "tietosuoja.html").is_file() else ""
@@ -162,8 +162,9 @@ for lang in i18n.languages():
            and f'src="{"" if out == SITE else "../"}brand/kiviruukin-lukio-oikea-valkoinen.svg"' in about)
     leaks = sorted(str(f.relative_to(out)) for f in out.glob("*.html") if ('href="' + "../" * len(out.relative_to(ROOT.parent).parts) + 'index.html"') in f.read_text())
     expect(f"{lang}: no page links out of the site to the teacher's portfolio (teacher 2026-11-04)", not leaks, leaks[:5])
-    expect(f"{lang}: the front page header links Vihkot and Sivustosta after Lukuvinkit (teacher 2026-11-07)",
-           f'<a class="nav-reading" href="lukuvinkit.html">{_h.escape(T("site.reading_tips"))}</a><a class="nav-media" href="podcastit.html">{_h.escape(T("site.media_nav"))}</a><a class="nav-booklets" href="vihkot.html">{_h.escape(T("site.booklets"))}</a><a class="nav-about" href="tietoa.html">{_h.escape(T("site.about"))}</a>' in hdr, hdr[-400:])
+    expect(f"{lang}: the header's Materiaalit holds Kirjavinkit, Kuuntele ja katso and Vihkot; no Haku row, Opettajalle or Sivustosta in the header (menu plan 2026-12-23)",
+           f'<ul class="nav-list"><li><a class="nav-reading" href="lukuvinkit.html">{_h.escape(T("site.reading_tips"))}</a></li><li><a class="nav-media" href="podcastit.html">{_h.escape(T("site.media_nav"))}</a></li><li><a class="nav-booklets" href="vihkot.html">{_h.escape(T("site.booklets"))}</a></li></ul>' in hdr
+           and 'tietoa.html' not in hdr and 'tyokalut.html' not in hdr and hdr.count('haku.html') == 1 and 'class="nav-search"' in hdr, hdr[-400:])
     src = next((f for f in (ROOT / "content" / lang / "tietoa.md", ROOT / "content" / "fi" / "tietoa.md") if f.is_file()), None)
     heads = re.findall(r"^#+ (.+)$", src.read_text(), re.M) if src else []
     expect(f"{lang}: Sivustosta shows the teacher's text (content/{lang}/tietoa.md) with all its headings and bold parts",
