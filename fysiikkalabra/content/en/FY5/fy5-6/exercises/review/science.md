@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f8e8bf8137addd64
+CONTENT-HASH: 0fd9280d139201ab
 
 ## Blocking
 
 ## Polish
-- content/en/FY5/fy5-6/exercises/solutions.md:109 — L3-02 (unchanged text): the shown speeds give $7672.17 - 7671.03 = 1.14$, but 1.13 is printed (unrounded 1.1332) — show three decimals, 7672.166 and 7671.033.
-- content/en/FY5/fy5-6/exercises/solutions.md:25 — L1-03: the row $m\tfrac{v^2}{r}$ is not used, and the last row does not follow from it without $a_\text{n} = v^2/r$ — write $\gamma\tfrac{Mm}{r^2} = m a_\text{n}$ instead, as in the Principle.
+- none.
 
 ## Checked
-- The earlier blocking item is fixed: L1-12 now says "two hundred quintillion newtons", which is $2\cdot10^{20}$ N.
-- L1-12 recomputed: $1.981\cdot10^{20}$ N; distractors $1.98\cdot10^{18}$, $1.98\cdot10^{22}$ and $7.21\cdot10^{23}$ N; extremes $1.89\ldots2.05\cdot10^{20}$ N; check $mv^2/r = 1.99\cdot10^{20}$ N. One option is correct and every feedback names the right error.
-- All 23 numeric answers and L1-09 (with its three distractors) recomputed with own formulas from the task data: all agree with exercises.json, solutions.md and answers.py.
-- Formula blocks read on disk (the packet's diff shows them run together): separate aligned rows, correct algebra.
-- L2-07: 7.67 km/s at an altitude of 400 km is right (7.671).
-- L2-09: $T^2/a^3$ is −2.46 % for Neptune and spreads 0.35 % over the five planets. Calling the deviation a mismatch of the table values, not a failure of the law, is right.
-- L3-04: the three ratios differ by 1.2 %, planet d by a factor of 4.01, $T_\text{d} = 15.7$ d; c and e alone give $1.59\cdot10^{30}$ kg.
-- Figure fy5-6/radat: the English labels and description give all four distances, the shapes are to scale, and no answer is given away.
-- Hash the same at the start and the end.
+- fy5-6-L2-09 recomputed from the verified NASA values (57.9/88.0 … 778.5/4331): a³ 0.194–471.8, T² 0.00774–18.76, T²/a³ 0.0399–0.0398 (spread 0.35 %); Mercury–Mars and Jupiter within 0.2 % of the Earth. Uranus −0.33 %, Saturn −1.26 % and Neptune −2.46 % match the stated 0.3, 1.3 and 2.5 %.
+- fy5-6-L2-09 part d: T_Mars = 365.2 d·(228.0/149.6)^1.5 = 687.12 d → 687.1 d (box 687.1 d, tolerance 0.02 right); 0.02 % from 687.0 d; with 227.9 the result is 686.67 d. Slope (100; 4.0)–(400; 15.9) gives 0.040. k = 2.97·10⁻¹⁹ s²/m³ gives M = 1.99·10³⁰ kg.
+- Physics: T² = 4π²r³/(γM) is derived from the chapter's circular-orbit model, and its conditions are stated (planet mass negligible, other planets ignored). Kepler III for ellipses is right with a in place of r. Marked "Extension task." as in the Finnish.
+- The changed sig-fig reasons (L2-01 9.57·10³ km, Δv 1.13 m/s with altitudes taken as exact, Jupiter 1.90·10²⁷ kg, satellite B, 3.87/15.5 kN, star 1.59·10³⁰ kg, Moon probe 1.45 m/s²) are right and say the same as the Finnish.
+- Script comparison of fi and en: every number is identical (word order only).
+- Paragraph split (7e7a8777a9) verified text-identical: whitespace-normalised text equal, word diff shows no changed word, number or formula.
+- Hash unchanged at start and end of the re-check.
