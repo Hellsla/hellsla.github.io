@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Intensiteettitaso",
+ "variantit": {
+  "taso": {
+   "tilanne": {
+    "*": "Äänen intensiteetti mittauspaikalla on ${{I}}\\,\\text{mW/m}^2\\text{}$."
+   },
+   "kysymys": "Mikä on äänen intensiteettitaso?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I={{I}}\\,\\text{mW/m}^2$, $I_0=1{,}00\\cdot10^{-12}\\,\\text{W/m}^2$. Kysytty: intensiteettitaso $L$",
+    "**Periaate.** Intensiteettitaso vertaa intensiteettiä kuulokynnyksen intensiteettiin $I_0$ logaritmisella asteikolla.",
+    "**Kaava.** $L=10\\lg\\dfrac{I}{I_0}\\,\\text{dB}$",
+    "**Muunnokset.** Milliwatit watteiksi: $1\\,\\text{mW}=10^{-3}\\,\\text{W}$",
+    "**Sijoitus.** $L=10\\lg\\dfrac{ {{I}}\\cdot10^{-3}\\,\\text{W/m}^2 }{ 1{,}00\\cdot10^{-12}\\,\\text{W/m}^2 }\\,\\text{dB}$",
+    "**Vastaus.** $L={{a}}\\,\\text{dB}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Keskustelun taso on noin $60\\,\\text{dB}$ ja kipukynnys noin $130\\,\\text{dB}$"
+   ]
+  },
+  "intensiteetti": {
+   "tilanne": {
+    "*": "Äänen intensiteettitaso mittauspaikalla on ${{L}}\\,\\text{dB}$."
+   },
+   "kysymys": "Mikä on äänen intensiteetti?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{dB}$, $I_0=1{,}00\\cdot10^{-12}\\,\\text{W/m}^2$. Kysytty: intensiteetti $I$",
+    "**Periaate.** Intensiteettitaso vertaa intensiteettiä kuulokynnyksen intensiteettiin $I_0$ logaritmisella asteikolla.",
+    "**Kaava.** $L=10\\lg\\dfrac{I}{I_0}\\,\\text{dB}$, $I=I_0\\cdot10^{L/(10\\,\\text{dB})}$",
+    "**Muunnokset.** Lopuksi watit milliwateiksi: $1\\,\\text{W}=1000\\,\\text{mW}$",
+    "**Sijoitus.** $I=1{,}00\\cdot10^{-12}\\,\\text{W/m}^2\\cdot10^{ {{L}}/10}$",
+    "**Vastaus.** $I={{a}}\\,\\text{mW/m}^2$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Keskustelun taso on noin $60\\,\\text{dB}$ ja kipukynnys noin $130\\,\\text{dB}$"
+   ]
+  }
+ },
+ "virheet": {
+  "ei-kymmenta": "Desibeleissä logaritmi kerrotaan kymmenellä.",
+  "ln": "Kaavassa on kymmenkantainen logaritmi $\\lg$, ei luonnollinen logaritmi.",
+  "milli": "Muunna milliwatit watteiksi ennen kuin jaat luvulla $I_0$.",
+  "ilman-milli": "Kaava antaa intensiteetin yksikössä $\\text{W/m}^2$. Muunna se milliwateiksi: $1\\,\\text{W}=1000\\,\\text{mW}$."
+ }
+}

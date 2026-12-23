@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Satelliitti ympyräradalla",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "*": "Satelliitti kiertää Maata ympyrärataa ${{h}}\\,\\text{km}$ korkeudella. Maan säde on ${{R}}\\,\\text{km}$."
+   },
+   "kysymys": "Mikä on satelliitin ratanopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $h={{h}}\\,\\text{km}$, $R={{R}}\\,\\text{km}$, $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$. Kysytty: ratanopeus $v$",
+    "**Periaate.** Gravitaatiovoima on ainoa voima, ja se antaa normaalikiihtyvyyden. Radan säde on $r=R+h$",
+    "**Kaava.** $r=R+h$, $\\gamma\\dfrac{Mm}{r^2}=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\dfrac{\\gamma M}{r}}$",
+    "**Muunnokset.** Kilometrit metreiksi: $1\\,\\text{km}=1000\\,\\text{m}$",
+    "**Sijoitus.** $v=\\sqrt{\\dfrac{ 398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg} }{({{R}}+{{h}})\\cdot10^3\\,\\text{m}}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{km/s}$. Epätarkimmassa annetussa arvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Matalalla radalla satelliitti kiertää noin $8\\,\\text{km/s}$ nopeudella."
+   ],
+   "kuva_alt": "Maa, sen ympärillä ympyrärata ja satelliitti. R on Maan säde ja h radan korkeus maan pinnasta."
+  },
+  "kiertoaika": {
+   "tilanne": {
+    "*": "Satelliitti kiertää Maata ympyrärataa ${{h}}\\,\\text{km}$ korkeudella. Maan säde on ${{R}}\\,\\text{km}$."
+   },
+   "kysymys": "Kuinka kauan yksi kierros kestää?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $h={{h}}\\,\\text{km}$, $R={{R}}\\,\\text{km}$, $\\gamma M=398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}$. Kysytty: kiertoaika $T$",
+    "**Periaate.** Gravitaatiovoima on ainoa voima, ja se antaa normaalikiihtyvyyden. Radan säde on $r=R+h$",
+    "**Kaava.** $r=R+h$, $v=\\sqrt{\\dfrac{\\gamma M}{r}}$, $T=\\dfrac{2\\pi r}{v}$",
+    "**Muunnokset.** Kilometrit metreiksi: $1\\,\\text{km}=1000\\,\\text{m}$. Lopuksi $1\\,\\text{min}=60\\,\\text{s}$",
+    "**Sijoitus.** $T=2\\pi\\sqrt{\\dfrac{(({{R}}+{{h}})\\cdot10^3\\,\\text{m})^3}{ 398{,}6\\cdot10^{12}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg} }}$",
+    "**Vastaus.** $T={{a}}\\,\\text{min}$. Epätarkimmassa annetussa arvossa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Matalalla radalla yksi kierros kestää noin puolitoista tuntia."
+   ],
+   "kuva_alt": "Maa, sen ympärillä ympyrärata ja satelliitti. R on Maan säde ja h radan korkeus maan pinnasta."
+  }
+ },
+ "virheet": {
+  "ilman-r": "Radan säde mitataan Maan keskipisteestä: $r=R+h$, ei pelkkä $h$.",
+  "ilman-kaksipii": "Yhden kierroksen matka on kehän pituus $2\\pi r$."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Period",
+ "variantit": {
+  "jousi": {
+   "tilanne": {
+    "*": "A mass of ${{m}}\\,\\text{kg}$ oscillates on a spring. The spring constant is ${{k}}\\,\\text{N/m}$."
+   },
+   "kysymys": "What is the period of the oscillation?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $k={{k}}\\,\\text{N/m}$. Asked: the period $T$",
+    "**Principle.** The period of a mass on a spring depends on the mass and the spring constant, not on the amplitude.",
+    "**Formula.** $T=2\\pi\\sqrt{\\dfrac{m}{k}}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $T=2\\pi\\sqrt{\\dfrac{ {{m}}\\,\\text{kg} }{ {{k}}\\,\\text{N/m} }}$",
+    "**Answer.** $T={{a}}\\,\\text{s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** A larger mass makes the oscillation slower and a stiffer spring faster."
+   ],
+   "kuva_alt": "A block on a horizontal surface at the end of a spring fixed to a wall."
+  },
+  "heiluri": {
+   "tilanne": {
+    "*": "A pendulum has a string of length ${{l}}\\,\\text{m}$. It swings through small angles."
+   },
+   "kysymys": "What is the period of the oscillation?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $l={{l}}\\,\\text{m}$, $g=9.81\\,\\text{m/s}^2$. Asked: the period $T$",
+    "**Principle.** For small angles the period of a pendulum depends on the length of the string and on g, not on the mass.",
+    "**Formula.** $T=2\\pi\\sqrt{\\dfrac{l}{g}}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $T=2\\pi\\sqrt{\\dfrac{ {{l}}\\,\\text{m} }{ 9.81\\,\\text{m/s}^2 }}$",
+    "**Answer.** $T={{a}}\\,\\text{s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** A one-metre pendulum has a period of about $2\\,\\text{s}$, and a longer one is slower."
+   ],
+   "kuva_alt": "A pendulum: a bob hangs from a string of length l."
+  }
+ },
+ "virheet": {
+  "nurin": "The quantities under the root are the wrong way round.",
+  "ilman-juurta": "The formula has a square root.",
+  "ilman-kaksipii": "The formula has the factor $2\\pi$."
+ }
+}

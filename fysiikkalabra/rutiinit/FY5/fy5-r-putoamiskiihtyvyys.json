@@ -1,0 +1,108 @@
+{
+ "v": 1,
+ "id": "fy5-r-putoamiskiihtyvyys",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-5"
+ ],
+ "taito": "putoamiskiihtyvyys",
+ "siemen": 20261716,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "planeetta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "x": {
+     "yksikko": "1",
+     "sn": 3
+    },
+    "y": {
+     "yksikko": "1",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "planeetta",
+     "alue": {
+      "x": [
+       "1.15",
+       "8.95"
+      ],
+      "y": [
+       "1.15",
+       "2.45"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "g * x / y^2",
+    "yksikko": "m/s^2",
+    "sn": [
+     "x",
+     "y"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ei-neliota",
+     "kaava": "g * x / y"
+    },
+    {
+     "id": "nurin",
+     "kaava": "g * y^2 / x"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "planeetta",
+   "syote": {
+    "x": "4.20",
+    "y": "1.60",
+    "g": "9.81"
+   },
+   "vastaus": "16.1"
+  },
+  {
+   "variantti": "planeetta",
+   "syote": {
+    "x": "1.15",
+    "y": "2.45",
+    "g": "9.81"
+   },
+   "vastaus": "1.88"
+  },
+  {
+   "variantti": "planeetta",
+   "syote": {
+    "x": "8.95",
+    "y": "1.15",
+    "g": "9.81"
+   },
+   "vastaus": "66.4"
+  },
+  {
+   "variantti": "planeetta",
+   "syote": {
+    "x": "2.35",
+    "y": "1.25",
+    "g": "9.81"
+   },
+   "vastaus": "14.8"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Greatest speed of an oscillator",
+ "variantit": {
+  "jousi": {
+   "tilanne": {
+    "*": "A body of mass ${{m}}\\,\\text{kg}$ oscillates on a spring on a horizontal frictionless surface. The spring constant is ${{k}}\\,\\text{N/m}$ and the amplitude ${{A}}\\,\\text{cm}$."
+   },
+   "kysymys": "What is the greatest speed of the body?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Asked: the greatest speed $v$",
+    "**Principle.** Mechanical energy is conserved. At the extreme it is all potential energy of the spring and at equilibrium all kinetic energy.",
+    "**Formula.** $\\dfrac{1}{2}kA^2=\\dfrac{1}{2}mv^2$, $v=A\\sqrt{\\dfrac{k}{m}}$",
+    "**Conversions.** Amplitude to metres: $1\\,\\text{cm}=10^{-2}\\,\\text{m}$",
+    "**Substitution.** $v={{A}}\\cdot10^{-2}\\,\\text{m}\\cdot\\sqrt{\\dfrac{ {{k}}\\,\\text{N/m} }{ {{m}}\\,\\text{kg} }}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** A stiffer spring and a larger amplitude give a larger speed."
+   ]
+  }
+ },
+ "virheet": {
+  "cm": "Convert the amplitude from centimetres to metres.",
+  "ilman-juurta": "Solve for $v^2$ and take the square root.",
+  "nurin": "Under the root is $k/m$, not $m/k$."
+ }
+}

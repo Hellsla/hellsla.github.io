@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Putoamiskiihtyvyys toisella planeetalla",
+ "variantit": {
+  "planeetta": {
+   "tilanne": {
+    "*": "Planeetan massa on ${{x}}$ kertaa Maan massa ja säde ${{y}}$ kertaa Maan säde. Maan pinnalla putoamiskiihtyvyys on $9{,}81\\,\\text{m/s}^2$."
+   },
+   "kysymys": "Kuinka suuri on putoamiskiihtyvyys planeetan pinnalla?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $M_\\text{p}={{x}}\\,M$, $R_\\text{p}={{y}}\\,R$, $g=9{,}81\\,\\text{m/s}^2$. Kysytty: putoamiskiihtyvyys $g_\\text{p}$",
+    "**Periaate.** Pinnalla kappaleen paino on gravitaatiovoima, joten $g=\\gamma M/R^2$. Planeetan ja Maan suhteesta vakio $\\gamma$ supistuu pois.",
+    "**Kaava.** $g=\\gamma\\dfrac{M}{R^2}$, $g_\\text{p}=\\gamma\\dfrac{M_\\text{p}}{R_\\text{p}^2}$, $g_\\text{p}=g\\cdot\\dfrac{M_\\text{p}/M}{(R_\\text{p}/R)^2}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat yhteen.",
+    "**Sijoitus.** $g_\\text{p}=9{,}81\\,\\text{m/s}^2\\cdot\\dfrac{ {{x}} }{ {{y}}^2 }$",
+    "**Vastaus.** $g_\\text{p}={{a}}\\,\\text{m/s}^2$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Suurempi massa kasvattaa ja suurempi säde pienentää putoamiskiihtyvyyttä."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-neliota": "Säde korotetaan toiseen: $g=\\gamma M/R^2$.",
+  "nurin": "Massa kasvattaa ja säde pienentää putoamiskiihtyvyyttä. Tarkista, kumpi on osoittajassa."
+ }
+}
