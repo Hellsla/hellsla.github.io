@@ -2243,6 +2243,9 @@
       "nakyva": "näkyvä valo"
     },
     "fy8-1": {
+      "jannite": "Jarrutusjännite $U = {{u}}\\,\\text{V}$",
+      "virta": "Virta $I = {{I}}\\,\\text{nA}$",
+      "pysaytys": "Pysäytysjännite $U_\\text{s} = {{us}}\\,\\text{V}$",
       "aallonpituus": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "intensiteetti": "Intensiteetti ${{I}}\\,\\%$",
       "metalli": "Metalli",

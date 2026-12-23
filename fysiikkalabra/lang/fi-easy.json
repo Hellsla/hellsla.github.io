@@ -2071,6 +2071,9 @@
       "lukemat": "Virrat $I = {{I}}\\,\\text{A}$, $I_1 = {{I1}}\\,\\text{A}$, $I_2 = {{I2}}\\,\\text{A}$<br>Jännitteet $U_1 = {{U1}}\\,\\text{V}$, $U_2 = {{U2}}\\,\\text{V}$<br><strong>Tehot $P_1 = {{P1}}\\,\\text{W}$, $P_2 = {{P2}}\\,\\text{W}$, $P = UI = {{P}}\\,\\text{W}$</strong><br>$t = {{t}}\\,\\text{s}$, $T_1 = {{T1}}\\,{}^\\circ\\text{C}$, $T_2 = {{T2}}\\,{}^\\circ\\text{C}$"
     },
     "fy8-1": {
+      "jannite": "Jarrutusjännite $U = {{u}}\\,\\text{V}$",
+      "virta": "Virta $I = {{I}}\\,\\text{nA}$",
+      "pysaytys": "Pysäytysjännite $U_\\text{s} = {{us}}\\,\\text{V}$",
       "aallonpituus": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "intensiteetti": "Intensiteetti ${{I}}\\,\\%$",
       "metalli": "Metalli",
