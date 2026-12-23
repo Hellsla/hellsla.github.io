@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 6c64553773d6f443
+CONTENT-HASH: 27ef568223e07f2f
 
-Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); kolmas delta 0b27a439 → 10354317; muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 - Ei estäviä.
@@ -16,3 +16,4 @@ Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältö
 - s5 b: vihje osoittaa hilaa koskevaan johtopäätökseen, kuten kriteeri ja mallivastaus.
 - s7 a: kehän pituus on nyt l kaikkialla, kuten kaavassa Nl/t; 11 245 · 26 659 m/s = 0,99996c.
 - s16 d: mallivastaus vertaa ehjään putkeen ja muoviputkeen, kuten kriteeri vaatii.
+- Kolmas delta, tiivis tunnistuskaavio: generaattorin akseli on kelan tasossa ja kohtisuorassa paperiin menevää kenttää vastaan, joten vuo Φ = BA cos ωt muuttuu ja u₀ = NAB · 2πf pätee. ω-nuoli on litteä ellipsi akselin ympäri: etupuoli ylittää akselin, kärki on takapuolella, yksi yhtenäinen pyörimissuunta. Voimien suunnat (v × B, kenttä paperiin) ylös ja ympyrän keskipisteeseen, taittuminen, rajakulma ja rakoväli d ovat oikein. Kaikissa kolmessa asettelussa on samat tunnukset, kaavat ja vaihtoteksti (”vieressä” / ”Beside”), ja muu teoriasivu on ennallaan.

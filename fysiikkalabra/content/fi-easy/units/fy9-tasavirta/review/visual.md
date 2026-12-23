@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6b49daa194feb613
+CONTENT-HASH: e15ef3257003db34
 
 ## Blocking
 None.
@@ -13,6 +13,7 @@ None.
 - Tekstit: virhearvo 0,6114 (ei näkyvää tekstiä), ”runsaan sadan watin teho”ja vihjeen ”jaettuna lähdeteholla”. Vanhaa merkintää $\varepsilon$ tai $r$ ei jäänyt jaksoon.
 - Muut muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
 - Toinen delta f4a2cd24..0b27a439, vain lähdetekstistä (ei renderöintiä): virhearvo 0,5203 palautettu 0,6114:n rinnalle; palaute, desimaalierotin, $-merkinnät ja JSON kunnossa. Aiemmin kirjattu kaavion tarkastus koskee edelleen samaa kuvaa (unit.md ei muuttunut).
+- Kolmas delta 0b27a439..10354317 (tiivis asettelu, korvaa aiemman kaaviotarkastuksen): kartta (350 px), kartta-2 (702 px) ja kartta-3 (1000 px) renderöity tällä kielellä KaTeXilla ja avattu, koko sivua ei rakennettu; silmukan $E$ sekä sisäisen resistanssin kortin $R_\text{s}$, $E$, $R$ ja $I$ erottuvat, ei päällekkäisyyksiä. Nimiöiden bbox-tarkistus (päällekkäisyys, ylitys) tyhjä; `units.py figures --check` ajan tasalla; kolmen asettelun aria-label on sama ja vastaa kuvaa.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
