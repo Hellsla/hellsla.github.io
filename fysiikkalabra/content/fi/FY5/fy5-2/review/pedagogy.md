@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b59aae31de987181
+CONTENT-HASH: f5a73db47d764594
 
 ## Blocking
 
 ## Polish
-- Sim backdrop (390 px): the sand floor gradient runs into the "Voimakuvio" panel with little separation; harmless, the label stays legible.
+- content/fi/FY5/fy5-2/lesson.md:64 — the added sentence "Tapa antaa saman tuloksen kuin koko voiman varsi" compares a method with a lever arm. Suggested: "Saman tuloksen saa koko voiman varren avulla: koko voiman varsi on $r\sin\alpha$, joten $M = F \cdot r\sin\alpha$."
 
 ## Checked
-- Full review because sim.js changed; the change is graphics only. The 390 and 1280 px captures show the same texts, numbers, sliders, readout and boxes (Käyttöohje, Mallin oletukset, Laskennan selitys) as the lesson describes.
-- Tilannekuva: wood-grain plank, crate and wooden supports are recognisable and uncluttered; the xpp dashed line and the floor scale are legible; the green or red ball is not the only carrier (the readout says "lankku on tasapainossa"); the force diagram keeps red arrows with labels, drawn to one scale, and the shading adds no clutter and no answer.
-- The learning path is intact: hook, optional retrieval, two predictions refutable by koe-1 and koe-2 (min 2, locked parameters), sim, conclusion explain, worked example in 7 stages, error-spotting, own drawing, transfer, checks, exit ticket; one lesson's workload.
-- Slot goals met (both equilibrium conditions, moment point, support forces, tipping, components); feedback is gated on commitment and repairs the misconceptions (equal halves, longer arm, both grow, tips as soon as past the support).
-- The sim is meaningful to move: the support forces and the xpp change with the sliders; the model says its simplifications; values are called model values.
-- Finnish and terms (tasapaino, momenttiehto, painopiste, tukivoima) match the glossary.
+- Delta only: the two added sentences under "Momenttipisteen valinta".
+- The link from $r$ to $d$ of the previous chapter matches fy5-1's "Voiman varsi" ($d$ = distance of the point of action from the axis); it closes a possible notation jump.
+- The equivalence of the component method and the whole force's lever arm is correct at course level and helps the student check their reasoning.
+- The komponentit figure (390 px capture) shows $r$ as the distance from the hinge, as the text says; labels legible.
+- No answer disclosed before a prediction; negligible added workload; paragraph length acceptable.

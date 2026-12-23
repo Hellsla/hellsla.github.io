@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 928cd137429d842f
+CONTENT-HASH: f8c3d9ac2e3415fb
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim-390 / sim-t100-390 — the paper-coloured velocity panel under the ice has only a faint shadow edge and a lot of empty lower space at rest; harmless, optional to tighten.
-- [Minor] sim-1280 — the new shadow strip at the panel edge reads as a slight dark seam beside the boards; fine, but keep it no stronger.
+- none
 
 ## Checked
-- docs/audits/2026-12-20-sim-grafiikka-fy5/fy5-3-ennen-jalkeen.png (before/after at 360, 390, 1280 px; start, running with earlier velocities, string cut).
-- fy5-3-sim-390, fy5-3-sim-t100-390, fy5-3-sim-1280, fy5-3-sim-t25-1280: puck and stake shading, string, rimmed blue arrows, the common start dot of the vectors, the panel, readout, controls.
-- Delta covers sim.js drawing only; figures.json unchanged (teacher-approved). The shading and shadows are soft. Labels, the vector colours (blue velocity, black change) and the geometry are unchanged, and the text stays legible. No clipping, no overlap and no change to the layout.
+- Delta ("points towards the centre of the circle" in lesson.md), rendered at 390 px from the current preview, with the velocity-change figure and the "Stop and think" box below it: wording natural, vectors with overlines, figure legible, nothing clipped.
+- Contact sheet contact-1 (downscaled): layout of the opening, simulation and figures intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · language 5 · accessibility 4

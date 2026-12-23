@@ -333,8 +333,16 @@
       "type": "theory",
       "sections": [
         "Esimerkki"
+      ]
+    },
+    {
+      "id": "esimerkki-doppler",
+      "stage": "sovella",
+      "type": "theory",
+      "sections": [
+        "Syventävä esimerkki"
       ],
-      "title": "Syventävä: esimerkki",
+      "title": "Syventävä: junan äänimerkki",
       "optional": true
     },
     {

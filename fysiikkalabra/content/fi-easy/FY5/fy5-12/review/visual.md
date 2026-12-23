@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 330028742104c0ba
+CONTENT-HASH: a740a2d318c412d8
 
 ## Blocking
 
 ## Polish
-- [Minor] sim 390 px — the "poikkeama pisteessä P" caption sits tight against the lower edge of the wave field; a few pixels of space would help.
 
 ## Checked
-- Delta: only the simulation's drawing code changed (water rim shading, paths with a pale rim, shadowed sources and P, signal panel shadow, graph-paper plot area, curves with a pale rim).
-- fy5-12-sim-390 and fy5-12-sim-1280 opened: labels, paths, P, S1/S2 and the curves are legible; nothing clipped or overlapping; controls and readout intact.
-- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-12-ennen-jalkeen.png opened: all states (360, 390 and 1280 px; start, P on a nodal line, d=10 cm, d=3 cm) are better or equal after the change. Colours are unchanged, the paths read on dark and light water, and the small-amplitude trace is still visible.
-- Not opened: figures, exercises and text (unchanged).
+- Delta: one retrieval-choice feedback sentence, "parista senttimetristä noin 17 m:iin".
+- The captures do not open this feedback, so I rendered the built preview page at 390 px, chose the third option and pressed the answer button: the sentence is natural, the quantity is LaTeX, and the feedback stays inside the card with nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

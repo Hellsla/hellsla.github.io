@@ -362,7 +362,7 @@
    "mistakes": [
     {
      "value": 3.9756e-19,
-     "feedback": "Ilmoitit energian joulina. Muunna elektronivoltteiksi jakamalla elektronin varauksella: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
+     "feedback": "Ilmoitit energian jouleina. Muunna elektronivoltteiksi jakamalla elektronin varauksella: $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$."
     },
     {
      "value": 0.00248165,
@@ -397,7 +397,7 @@
    "mistakes": [
     {
      "value": 3.6846e-19,
-     "feedback": "Ilmoitit irrotustyön joulina. Kun $h$ annetaan yksikössä $\\text{eV s}$, tulos on suoraan elektronivoltteina."
+     "feedback": "Ilmoitit irrotustyön jouleina. Kun $h$ annetaan yksikössä $\\text{eV s}$, tulos on suoraan elektronivoltteina."
     },
     {
      "value": 6.61773,

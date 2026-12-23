@@ -198,7 +198,7 @@ Monen värähtelijän $(t, x)$-kuvaaja on sinikäyrä. Näin on esimerkiksi jous
 ```kaavat
 harmonisen värähtelijän paikka ajan funktiona :: x = A \sin\left(\frac{2\pi t}{T}\right) = A \sin(2\pi f t)
 ```
-Tässä $x$ on poikkeama tasapainoasemasta, $A$ amplitudi (samassa yksikössä kuin $x$), $t$ aika ($\text{s}$), $T$ jaksonaika ($\text{s}$) ja $f$ taajuus ($\text{Hz}$). Sinin argumentti eli luku, josta sini lasketaan, on radiaaneina. Aseta siksi laskin radiaanitilaan.
+Tässä $x$ on poikkeama tasapainoasemasta, $A$ amplitudi (samassa yksikössä kuin $x$), $t$ aika ($\text{s}$), $T$ jaksonaika ($\text{s}$) ja $f$ taajuus ($\text{Hz}$). Sinin argumentti $\tfrac{2\pi t}{T}$ on kulma radiaaneina. Radiaani on kulman yksikkö. Täysi kierros on $2\pi \approx 6{,}28$ radiaania eli $360^\circ$, joten yksi radiaani on noin $57{,}3^\circ$. Aseta siksi laskin radiaanitilaan (RAD). Jos laskin on astetilassa (DEG), kirjoita sama kulma asteina: $360^\circ \cdot \tfrac{t}{T}$.
 
 ### Miksi juuri $2\pi \tfrac{t}{T}$?
 Lauseke tulee ympyräliikkeestä. Piste kiertää tasaisesti vastapäivään ympyrää, jonka säde on $A$. Yksi kierros kestää ajan $T$. Piste lähtee vaakasuoran säteen oikeasta päästä, josta kulma $2\pi \tfrac{t}{T}$ mitataan. Ajassa $t$ piste kiertää osan $\tfrac{t}{T}$ kierroksesta. Koko kierros on $2\pi$ radiaania, joten säde kääntyy kulman $2\pi \tfrac{t}{T}$. Pisteen korkeus keskipisteen tasosta on silloin $A \sin\left(2\pi \tfrac{t}{T}\right)$. Pisteen korkeus värähtelee siis täsmälleen kuten värähtelijän poikkeama. Hetkellä $t = \tfrac{T}{4}$ kulma on $\tfrac{\pi}{2}$ ja $x = A$. Hetkellä $\tfrac{T}{2}$ on taas $x = 0$. Hetkellä $\tfrac{3T}{4}$ on $x = -A$ ja hetkellä $T$ jälleen $x = 0$.

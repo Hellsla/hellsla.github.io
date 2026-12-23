@@ -116,7 +116,7 @@
         "mistakes": [
           {
             "value": 92.5,
-            "feedback": "Tämä on teho kertaa tunnit, $25 \\cdot 3{,}7$. Energia saadaan watteina ja sekunteina. Tunnit on siis muutettava sekunneiksi kertomalla luvulla 3600. Lopuksi joulut muutetaan kilojouleiksi."
+            "feedback": "Tämä on teho kertaa tunnit, $25 \\cdot 3{,}7$. Energia saadaan watteina ja sekunteina. Tunnit on siis muutettava sekunneiksi kertomalla luvulla 3600. Lopuksi joulet muutetaan kilojouleiksi."
           },
           {
             "value": 5.55,

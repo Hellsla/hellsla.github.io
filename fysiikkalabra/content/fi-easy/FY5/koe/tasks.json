@@ -253,13 +253,13 @@
      ],
      "criteria": [
       {
-       "text": "Kirjoitin momenttiehdon tuen B suhteen. Mukana ovat pultin voima, laudan paino ja hyppääjän voima.",
+       "text": "Kirjoitin momenttiehdon tuen B tai takapään A suhteen. Mukana ovat kaikki voimat, jotka aiheuttavat momenttia.",
        "tag": "math",
        "points": 1,
-       "detail": "$F_\\text{A} \\cdot 1{,}2\\,\\text{m} = G \\cdot 0{,}8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2{,}8\\,\\text{m}$. Laudan paino vaikuttaa laudan keskeltä."
+       "detail": "$F_\\text{A} \\cdot 1{,}2\\,\\text{m} = G \\cdot 0{,}8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2{,}8\\,\\text{m}$. Laudan paino vaikuttaa laudan keskeltä. Tai A:n suhteen: $N \\cdot 1{,}2\\,\\text{m} = G \\cdot 2{,}0\\,\\text{m} + F_\\text{h} \\cdot 4{,}0\\,\\text{m}$."
       },
       {
-       "text": "Ratkaisin momenttiehdosta pultin voiman kirjaimilla ennen kuin sijoitin lukuarvot.",
+       "text": "Ratkaisin momenttiehdosta tuntemattoman voiman (pultin voiman tai tukivoiman) kirjaimilla ennen lukujen sijoittamista.",
        "tag": "math",
        "points": 1
       },
@@ -435,7 +435,7 @@
        "detail": "Gravitaatiovoima on satelliitin ainoa voima, ja se antaa normaalikiihtyvyyden: $\\gamma\\tfrac{Mm}{r^2} = m\\tfrac{v^2}{r}$, josta $v = \\sqrt{\\tfrac{\\gamma M}{r}}$."
       },
       {
-       "text": "Ratkaisin ratanopeuden kirjaimilla, $v = \\sqrt{\\tfrac{\\gamma M}{r}}$, ennen kuin sijoitin lukuarvot.",
+       "text": "Ratkaisin ratanopeuden kirjaimilla ennen lukujen sijoittamista ($v = \\sqrt{\\tfrac{\\gamma M}{r}}$ tai $v = \\sqrt{a_\\text{n} r}$).",
        "tag": "math",
        "points": 1
       },
@@ -684,12 +684,12 @@
      "text": "Piirrä, miten kieli värähtelee perustaajuudella ja seuraavalla ominaistaajuudella. Ominaistaajuus on taajuus, jolla kieli voi värähdellä. Merkitse kuvioihin solmut ja kuvut. Selitä aaltojen heijastumisen avulla, miksi kieli värähtelee vain tietyillä taajuuksilla.",
      "criteria": [
       {
-       "text": "Piirsin perustaajuudelle solmut päihin ja yhden kuvun keskelle. Seuraavalle ominaistaajuudelle piirsin kaksi kupua ja solmun myös keskelle.",
+       "text": "Piirsin tai kirjoitin, että perustaajuudella solmut ovat päissä ja kupu keskellä. Seuraavalla taajuudella kupuja on kaksi ja solmu on myös keskellä.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Nimesin solmut ja kuvut kumpaankin kuvioon.",
+       "text": "Nimesin solmut ja kuvut kumpaankin kuvioon. Tai kerroin niiden paikat kummallekin taajuudelle.",
        "tag": "communication",
        "points": 1
       },
@@ -792,12 +792,13 @@
      },
      "criteria": [
       {
-       "text": "Käytin tietoa, että intensiteetti on kääntäen verrannollinen etäisyyden neliöön: $\\tfrac{I_2}{I_1} = \\tfrac{1}{64}$.",
+       "text": "Käytin intensiteettien suhdetta $\\tfrac{1}{64}$. Tai käytin sääntöä: taso laskee $6\\,\\text{dB}$, kun etäisyys kaksinkertaistuu.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "equation",
+       "text": "Kirjoitin tason muutoksen lausekkeen ennen lopputuloksen laskemista ($10\\,\\text{dB} \\cdot \\lg\\tfrac{I_2}{I_1}$ tai kolme $6\\,\\text{dB}$:n askelta).",
+       "tag": "math",
        "points": 1,
        "detail": "$L_2 - L_1 = 10\\,\\text{dB} \\cdot \\lg\\tfrac{I_2}{I_1}$."
       },
@@ -870,7 +871,7 @@
      "text": "Piirrä mittaustuloksista kuvaaja, jonka kulmakerroin on äänen nopeus. Sovita pisteisiin sopiva malli.",
      "criteria": [
       {
-       "text": "Valitsin vaaka-akselille ajan $t$ ja pystyakselille äänen matkan $2d$. Silloin kulmakerroin on nopeus.",
+       "text": "Valitsin kuvaajan suureiksi ajan $t$ ja matkan ($2d$ tai $d$). Kirjoitin, miten nopeus saadaan kulmakertoimesta.",
        "tag": "transfer",
        "points": 1
       },
@@ -966,7 +967,7 @@
        "detail": "Noin $0{,}7\\,\\%$."
       },
       {
-       "text": "Laskin kaiun tason muutoksen: $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{130\\,\\text{m}}{30\\,\\text{m}}\\right)^2 \\approx 13\\,\\text{dB}$.",
+       "text": "Laskin kaiun tason muutoksen, noin $13\\,\\text{dB}$ (lausekkeesta $10\\,\\text{dB} \\cdot \\lg\\left(\\tfrac{130}{30}\\right)^2$ tai $6\\,\\text{dB}$:n säännöllä).",
        "tag": "math",
        "points": 1
       },
@@ -989,7 +990,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että pitkillä aallonpituuksilla ääni taipuu pylvään ympäri (diffraktio).",
+       "text": "Kirjoitin, että pitkät aallot taipuvat pylvään ympäri (diffraktio). Tai osoitin, että lyhyiden aaltojen hajoaminen riittää selitykseksi.",
        "tag": "concept",
        "points": 1
       },
@@ -1088,7 +1089,7 @@
      ],
      "criteria": [
       {
-       "text": "Laskin, että $103\\,\\text{dB}$ on kuusi $3\\,\\text{dB}$:n askelta toiminta-arvon yläpuolella. Puolitin vertailuajan kuusi kertaa.",
+       "text": "Määritin vertailuajan puolittamalla sen kuusi kertaa (kuusi $3\\,\\text{dB}$:n askelta) tai kaavalla $8\\,\\text{h} \\cdot 2^{(85\\,\\text{dB} - L)/(3\\,\\text{dB})}$.",
        "tag": "transfer",
        "points": 1
       },
