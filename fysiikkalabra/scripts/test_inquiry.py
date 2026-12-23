@@ -589,6 +589,13 @@ check("'ei ole virhettä' stays last", o1[-1]["text"].startswith("Laskussa ei ol
 places = {[c.get("correct", False) for c in inquiry.choice_order(opts, "fy3-2", f"q{k}")].index(True) for k in range(20)}
 check("the correct option moves from question to question", len(places) >= 3, str(places))
 
+import build   # the two staged examples of a lesson (fy5-14, teacher B 719): the second one is revealed step by step too
+_two = "".join(f"## {h}\nTehtävä.\n\n<!-- vaihe -->\n\n**Tulos.** Yksi.\n\n" for h in ("Esimerkki", "Syventävä esimerkki"))
+_html = build.staged_example(build.named_sections(build.render_md(build.example_md(_two))))
+check("`## Esimerkki` and `## Syventävä esimerkki` are both staged", _html.count('<div class="worked" data-steps="1">') == 2, _html)
+_en = build.staged_example(build.named_sections(build.render_md(_two.replace("## Syventävä esimerkki", "## Extension example {Syventävä esimerkki}"))))
+check("a second example headed in another language is staged too", _en.count('<div class="worked"') == 2 and ">Extension example</h2>" in _en, _en)
+
 r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT)
 check("pilot builds", r.returncode == 0, (r.stdout + r.stderr)[-300:])
 page_html = (ROOT / "preview/fy3-2.html").read_text()
