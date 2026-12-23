@@ -36,7 +36,8 @@ class Server(socketserver.ThreadingMixIn, http.server.HTTPServer):
 # the smallest running text and figure label, and what sticks out of the shown slide
 MEASURE = r"""() => {
   const s = document.querySelector('.slide.cur'), r = s.getBoundingClientRect(), out = [], small = [], labels = [];
-  const skip = 'aside, .sk, .badge, .eyebrow, .ans-l, .vh, .katex-mathml, .katex, .opt-k, svg, .poster-fig';   // the small-capital labels are not running text
+  const skip = 'aside, .sk, .badge, .eyebrow, .ans-l, .vh, .katex-mathml, .katex, .opt-k, svg, .poster-fig, .credit, figcaption';   // a photograph's credit line is small on purpose
+    // the small-capital labels are not running text
   for (const e of s.querySelectorAll('*')) {
     if (e.closest('aside, .vh, .katex-mathml, .poster-fig')) continue;
     const b = e.getBoundingClientRect(); if (!b.width || !b.height) continue;
@@ -67,6 +68,8 @@ def main():
             check(f"{name}: nothing from outside", not re.search(r'(?:src|href)="(?:https?:)?//', text))
         ids = re.findall(r'<[^<>]*\sid="([^"]+)"', page)
         check(f"{folder.name}: every id on the page is one of a kind (a figure used twice keeps its parts)", len(ids) == len(set(ids)), sorted({i for i in ids if ids.count(i) > 1})[:4])
+        photos = re.findall(r'<figure[^>]*\bcredited\b[^>]*>.*?</figure>', page, re.S)
+        check(f"{folder.name}: every photograph has its creator and licence on the slide", all("<figcaption>" in f for f in photos), photos[:1])
         check(f"{folder.name}: no unfilled number and no raw maths delimiter left open", "{n:" not in page)
         pencils(folder.name, deck)
         nums = ok.computed(folder, deck.get("calc"))
@@ -140,7 +143,8 @@ CONTROLS = r"""() => {
   const cv = document.createElement('canvas').getContext('2d');
   for (const e of document.querySelectorAll('#sim-root .controls select')) { const cs = getComputedStyle(e);
     cv.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
-    if (e.clientWidth && cv.measureText(e.options[e.selectedIndex].text).width > e.clientWidth - 1.2 * parseFloat(cs.fontSize)) out.push('cut SELECT ' + e.options[e.selectedIndex].text.slice(0, 25)); }
+    const under = e.nextElementSibling && e.nextElementSibling.className === 'chosen';
+    if (!under && e.clientWidth && cv.measureText(e.options[e.selectedIndex].text).width > e.clientWidth - 1.2 * parseFloat(cs.fontSize)) out.push('cut SELECT ' + e.options[e.selectedIndex].text.slice(0, 25)); }
   return out.slice(0, 4);
 }"""
 
@@ -156,7 +160,7 @@ OVERLAP = r"""() => {
   }
   for (const e of s.querySelectorAll('.kbox *')) { const b = e.getBoundingClientRect();
     if (!e.closest('svg, .katex, .vh') && b.height && (b.bottom > r.bottom + 1 || b.right > r.right + 1)) bad.push('outside ' + e.className);
-    if (!e.closest('svg, .katex, .vh') && [...e.childNodes].some(c => c.nodeType === 3 && c.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 15) tiny.push(e.textContent.slice(0, 20)); }
+    if (!e.closest('svg, .katex, .vh, .credit, figcaption') && [...e.childNodes].some(c => c.nodeType === 3 && c.textContent.trim()) && parseFloat(getComputedStyle(e).fontSize) < 15) tiny.push(e.textContent.slice(0, 20)); }
   return { bad: bad.slice(0, 4), tiny: tiny.slice(0, 4) };
 }"""
 
@@ -248,6 +252,9 @@ def browser(paths, shots):
                         check(f"{lid} slide {k + 1}: nothing outside or clipped", not m["out"], m["out"])
                         check(f"{lid} slide {k + 1}: running text at least 36 px", not m["small"], m["small"])
                         check(f"{lid} slide {k + 1}: figure labels at least as large as the running text", not m["labels"], m["labels"])
+                        if k == 0:
+                            bad = pg.evaluate("() => { const s = document.querySelector('.slide.cur .fig > .sfig'); if (!s) return 0; const r = s.getBoundingClientRect(), v = s.viewBox.baseVal; return Math.abs(r.width / r.height - v.width / v.height) > .03 ? [r.width, r.height, v.width, v.height] : 0; }")
+                            check(f"{lid}: the title's picture box is the shape of the picture (no empty bands)", not bad, bad)
                         empty = pg.evaluate(EMPTY)
                         if empty > 45: print(f"WARN {lid} slide {k + 1}: {empty} % of the sheet is empty")
                     if shots:
