@@ -17,7 +17,6 @@ new p5((p) => {
   const BLUE = [25, 113, 194], GREEN = [43, 138, 62], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], ROPE = [138, 95, 34];
   const ROPE_MODES = ['kiintea', 'vapaa'];
   let btn, selTila, selSpeed, slLam, slA, slB, cbH, lLam, lA, lB, readout, img;
-  let note, noteKey = '';
   let t = 0, phase = 0, running = false, fieldKey = '', field = null, theta = 90, AP = 100, yh = null, fh = 13, k = 1, labels = [];
 
   // --- the physics ---
@@ -71,7 +70,7 @@ new p5((p) => {
     const l3 = p.createElement('label').parent(controls); lB = p.createSpan('').parent(l3); slB = p.createSlider(0.5, 8, 4, 0.5).parent(l3);
     cbH = p.createCheckbox(__('huygens'), false).parent(controls);
     selTila.elt.addEventListener('change', newSituation);
-    note = p.createP(__('selite_koysi')).parent('sim-root').class('note');
+    p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     img = p.createImage(GW, GH);
     newSituation();
@@ -84,8 +83,6 @@ new p5((p) => {
 
   p.draw = () => {
     const S = P(), rope = isRope(S.tila), sgn = S.tila === 'kiintea' ? -1 : 1;
-    const legend = rope ? 'selite_koysi' : S.tila === 'seina' ? 'selite_seina' : 'selite_allas';   // the legend names what this situation draws
-    if (legend !== noteKey) { noteKey = legend; note.html(__(legend)); }
     const dt = Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value());
     if (running) {
       if (rope) { t += dt; if (t >= TEND) { t = TEND; running = false; } }
