@@ -5,12 +5,16 @@ CONTENT-HASH: e4870d9399e9f68c
 - None.
 
 ## Polish
-- [Minor] koe figure 6 — "balance" starts on the balance outline — move the label about 8 units right.
+- [Minor] tasks.json fy6-k7 e criteria — "battery bank" (twice); the task says "battery pack" — use "battery pack".
+- [Minor] solutions.md fy6-k7 d — "the short-circuit circuit" — "the short-circuit path".
+- [Minor] solutions.md fy6-k5 d (390 px) — breaks as "1.6 / -fold" — "makes the burning time about $1.6$ times as long".
+- [Minor] solutions.md fy6-k3 Also accepted (390 px) — stacked inline fractions collide — "$2.945\,\text{V} : 231\,\Omega$" and "$3.015\,\text{V} : 209\,\Omega$".
+- [Minor] koe fy6-k6 figure — "balance" touches the balance outline — move the label a few px right.
 
 ## Checked
-- Full review; text judged from the rendered captures at overview scale, not re-read line by line.
-- own captures of preview/en/FY6-koe.html with details and hidden parts open: figs 1–7, all 390 px tiles as overview sheets, first 1280 px tiles.
-- The only change (answer tolerance) has no visible effect; no KaTeX errors, page width 390 px.
+- Full review. Read line by line: koe tasks.json strings, solutions.md, figure texts (en).
+- Own captures of preview/en/FY6-koe.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 18), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 4) · accessibility 4

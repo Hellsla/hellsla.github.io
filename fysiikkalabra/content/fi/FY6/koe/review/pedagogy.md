@@ -5,9 +5,12 @@ CONTENT-HASH: 933216c0fc5b0ac4
 None.
 
 ## Polish
-None.
+- k5-a: "calculation" and "units_precision" have the same detail, so one result earns two points. Calculation could be "Q = 0,47 F · 4,5 V ja W = ½ · 0,47 F · (4,5 V)²".
+- Intro asks for a reasonableness check, but no rubric row awards it.
+- k3-a: the first criterion's detail already contains the second criterion.
+- k2-d prompt "Etsi virta, jolla jännitteiden summa on 6,0 V" gives away part of the method that the rubric scores.
+- k6-e criterion "hylkivät toisiaan pallojen kauimmaisille puolille" is awkward: "toisiaan hylkivät samanmerkkiset varaukset siirtyvät pallojen kauimmaisille puolille".
+- k6 setup figure: the label "vaaka" overlaps the balance's right edge.
 
 ## Checked
-- Partial re-read: git diff since the last PASS report shows one changed value in tasks.json; read in that context, not the whole packet again.
-- fy6-k7 d: tolerance 0,07 now accepts about 6 kA, which the rubric detail and the model answer already call acceptable (6,4 kA).
-- Other tasks stand as passed; no captures opened.
+Read the whole Finnish packet's brief, every task, rubric, solution, instruction and figures.py; not the answers.py code section. Captures: the seven task figures at 390 px and contact-1 only. Sections, choice rules and 120 min fit; distractors rest on real misconceptions; applied tasks give unfamiliar, data-based situations; solutions complete.
