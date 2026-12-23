@@ -330,8 +330,8 @@ pinta 0
 G 100
 N 100
 F_mu 30 oikea
-F_r 6 vasen @vasen
-F_v 10 vasen
+F_r 6 vasen kitka
+F_v 10 vasen työntö @oikea
 a oikea
 v oikea
 ```
