@@ -25,7 +25,7 @@ Vain 8.1 muuttaa vaihtotekstin totuutta. Muut ennallaan.
 
 ## 8.3 ja 8.6 (opettaja päätti toteuttaa; luonnos, ei vielä hyväksytty)
 
-Arkki: [FY8-83-86.png](FY8-83-86.png) (8.3 alkutila ja ajettu tila, 8.6 ennen ja luonnos, molemmista myös 360 px).
+Arkki: [FY8-83-85-86.png](FY8-83-85-86.png) (8.3 alkutila ja ajettu tila, 8.6 ennen ja luonnos, molemmista myös 360 px).
 
 - **8.3** (fy8-7, simulaatio): käyrä piirtyy vain suurimpaan käytettyyn pumppaustehoon asti. Se alkaa alusta, kun aine tai peilit vaihtuvat tai simulaatio nollataan. Muutetut: `sim.js`, `sim-spec.md`, `tests/sims/fy8-7.json` (3 uutta väittämää, `simState.curveTo`), käyttöohje kolmella kielellä.
 - **8.6** (fy8-12, alkukuva): kaikki neljä sädettä loppuvat ennen paperia ja lyijyn jälkeiset aallot on poistettu. Muutetut: `figures.py`, `fy8-12-hero.webp`, vaihtoteksti kolmella kielellä.
@@ -39,8 +39,27 @@ Arkki: [FY8-83-86.png](FY8-83-86.png) (8.3 alkutila ja ajettu tila, 8.6 ennen ja
 | 8.6 vaihtoteksti | en | Illustration: a table in a school physics laboratory. On the left is a shield built of lead bricks, with a small radiation source in its side. Violet and blue particles and orange wavy lines leave the source towards the right. In their way are three plates in a holder: paper, aluminium and lead; the violet particles stop at the paper, the blue ones at the aluminium, and the orange waves continue. On the right a Geiger–Müller tube is fixed to a stand, its cable leads to a counter, and the counter&#x27;s display shows spikes representing pulses. | Illustration: a table in a school physics laboratory. On the left is a shield built of lead bricks, with a small radiation source in its side. Violet and blue particles and orange wavy lines leave the source towards the right. In their way are three plates in a holder: paper, aluminium and lead. On the right a Geiger–Müller tube is fixed to a stand, its cable leads to a counter, and the counter&#x27;s display shows spikes representing pulses. |
 | 8.6 vaihtoteksti | selkosuomi | Kuvitus: koulun fysiikan laboratorion pöytä. Vasemmalla on lyijytiilistä tehty suoja. Sen kyljessä on pieni säteilylähde. Lähteestä lähtee oikealle violetteja ja sinisiä hiukkasia sekä oransseja aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy. Violetit hiukkaset pysähtyvät paperiin ja siniset alumiiniin. Oranssit aallot jatkavat eteenpäin. Oikealla on telineeseen kiinnitetty Geigerin ja Müllerin putki. Sen johto menee laskuriin. Laskurin näytössä on piikkejä, jotka kuvaavat pulsseja. | Kuvitus: koulun fysiikan laboratorion pöytä. Vasemmalla on lyijytiilistä tehty suoja. Sen kyljessä on pieni säteilylähde. Lähteestä lähtee oikealle violetteja ja sinisiä hiukkasia sekä oransseja aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy. Oikealla on telineeseen kiinnitetty Geigerin ja Müllerin putki. Sen johto menee laskuriin. Laskurin näytössä on piikkejä, jotka kuvaavat pulsseja. |
 
+## 8.5 uudestaan (luonnos haaran #1889 versiosta, commit b2e85cb97f)
+
+Edellinen 8.5-luonnos (FY8-arkki.png) oli vanhan pohjan päällä ja on hylätty. Uusi arkki: [FY8-83-85-86.png](FY8-83-85-86.png).
+
+Pohjana #1889:n kuva: ikkuna on seinän aukko, ja "ioni"-nimiö ja uudet johdot säilyvät. Beeta tulee sisään ikkuna-aukosta, ja vyöry levenee kohti lankaa ja päättyy siihen. "ioni"-nimiö siirtyi ionin oikealle puolelle.
+
+Vaihtoteksti (fi, en, selkosuomi): NYT = UUSI, sama kuin #1889:ssä.
+
+### Viimeistelijälle: otettavat 8.5:n osat
+
+Älä kopioi `lesson.md`-tiedostoja tai `figures.py`:tä kokonaan #1889:n päälle: tässä haarassa ne perustuvat mainiin, eikä niissä ole #1889:n tekstimuutoksia.
+
+- `assets/pics/fy8/fy8-12-gm.webp` (koko tiedosto)
+- `lessons/FY8/fy8-12/figures.py`: vain funktio `gm()`
+- sen jälkeen `python scripts/figures.py fy8-12` (myös `--lang en` ja `--lang fi-easy`); `figures.json`:n rivi "ioni" ja ASETTELU-rivi ovat jo #1889:ssä
+
+8.6:sta otetaan `fy8-12-hero.webp`, `figures.py`:n `hero()` ja `figures.json`:n hero-vaihtotekstit (en, fi-easy). 8.3:sta otetaan `sim.js`, `sim-spec.md`, `tests/sims/fy8-7.json` ja kolmen `inquiry.json`:n käyttöohje-rivi (ei koko tiedostoa). #1889 on muuttanut myös fy8-6:n, -11:n, -14:n ja -15:n `figures.py`:tä, joten niistäkin otetaan vain tämän työn muuttamat kohdat. Tässä työssä muutetuista WebP:istä #1889 on muuttanut vain tiedostoa `fy8-12-gm.webp`.
+
 ## Kesken ja huomioitavaa
 
 - Pienet kohdat 8.9–8.35 eivät kuuluneet tähän työhön.
-- Muutetut luvut näkyvät koontiajossa luonnoksina (draft), kunnes katselmoinnit tai hyväksyntä on kirjattu. Testejä (CI, figimage, asettelutarkistus) ei ajettu.
+- Tarkistukset 8.3, 8.5, 8.6: check_i18n (0 virhettä), figimage check FY8, figures --check ja check_layout (fy8-7, fy8-12; 360, 390, 768, 1280) läpi; test_sims fy8-7 läpi. Koontiin käytettiin nopeaa esikatseluajoa (vain lukusivut).
+- Muutetut luvut näkyvät koontiajossa luonnoksina (draft), kunnes katselmoinnit tai hyväksyntä on kirjattu. CI:tä ei ajettu.
 - Maalattujen WebP-kuvien muutokset on tehty pikseleitä muokkaamalla (uutta kuvagenerointia ei tehty). Kuvat on pakattu uudelleen häviöllisesti (laatu 92).
