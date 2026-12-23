@@ -165,7 +165,7 @@ Malli ei ole toistettu havainto, muuttumaton teoria eikä täydellinen totuus: j
 **Kaava:** $$\begin{aligned} \text{askelia} &= n_\text{suurempi} - n_\text{pienempi} \\ &= n_\text{Linnunrata} - n_\text{ihminen} \end{aligned}$$ Tässä $n$ on suuruusluokan eksponentti.
 **Muunnokset:** Ei tarvita: eksponentit ovat yksiköttömiä lukuja.
 **Sijoitus:** Ihminen $1{,}7 < 3$, joten $10^{0}\,\text{m}$. Maa $1{,}27 < 3$, joten $10^{7}\,\text{m}$. Aurinko $1{,}39 < 3$, joten $10^{9}\,\text{m}$. Linnunrata $9{,}46 > 3$, joten $10^{20+1} = 10^{21}\,\text{m}$. Siis $\text{askelia} = 21 - 0 = 21$.
-**Vastaus:** $21$, eli ihmisen ja Linnunradan suuruusluokkien välillä on $21$ suuruusluokkaa; luku on kokonaisluku, koska suuruusluokat ovat kokonaisia kymmenpotensseja. Linnunradan suuruusluokka on $10^{21}\,\text{m}$, koska kerroin $9{,}46$ on lähempänä lukua $10$ kuin lukua $1$: $9{,}46\cdot10^{20}\,\text{m}$ on lähempänä arvoa $10^{21}\,\text{m}$ kuin arvoa $10^{20}\,\text{m}$.
+**Vastaus:** $21$, eli ihmisen ja Linnunradan suuruusluokkien välillä on $21$ suuruusluokkaa; luku on kokonaisluku, koska suuruusluokat ovat kokonaisia kymmenpotensseja. Linnunradan suuruusluokka on $10^{21}\,\text{m}$, koska kerroin $9{,}46$ on yli $3$.
 **Järkevyys:** Linnunrata on noin $10^{21}\,\text{m}$ ja ihminen noin $1\,\text{m}$, joten suhde on $$\begin{aligned} &9{,}46\cdot10^{20}\,\text{m} : 1{,}7\,\text{m} \\ &\approx 5{,}6\cdot10^{20} \end{aligned}$$ eli noin $10^{21}$. Se sopii 21 askeleeseen.
 
 ## fy1-1-L2-07

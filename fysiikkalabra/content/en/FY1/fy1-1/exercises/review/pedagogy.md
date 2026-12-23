@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 51ea5c9e09ad0244
+CONTENT-HASH: 70e459e5edcd0ea8
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json, order-of-magnitude feedback for the result 7·10^5 (unchanged text): it still argues by closeness (factor 1.4 vs 7); "the factor 7 is greater than 3, so 10^6" would match the solutions.
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- Hash the same at start and end.
+Delta: only the changed order-of-magnitude justifications (factor-3 rule, B 769) and the text they touch.
+- Milky Way 9.46·10^20 m: factor above 3 gives 10^21 m; the sentence now uses the same rule as the Sijoitus step, so the duplicate distance argument is gone.
+- No answer is shown before the student commits.
