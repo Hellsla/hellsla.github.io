@@ -83,7 +83,7 @@ $I_\text{D} = 1000\,\text{V} : 25\,\text{k}\Omega = 40\,\text{mA}$
 
 Virta $I_\text{C}$ on ilmoitettu kahdella merkitsevällä numerolla kuten resistanssi $1{,}6\,\text{k}\Omega$. Virran mukaan pienimmästä suurimpaan järjestys on A, B, D, C.
 
-Jännitteen mukaan järjestys olisi eri: ensin A, sitten B ja C, joiden jännite on sama, ja viimeisenä D: tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise: tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
+Jännitteen mukaan järjestys olisi eri: ensin A, sitten B ja C, joiden jännite on sama, ja viimeisenä D. Tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise: tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
 
 Tilanteen A virta ylittää vain tuntokynnyksen. Tilanteen B virta jää näillä arvoilla alle irrottamiskynnyksen $10\,\text{mA}$, mutta kenkiä ei voi pitää sähköiskulta suojaavina: märkä lattia, vaurioitunut kenkä tai samanaikainen hanan kosketus ohittaa ne, eikä mitään virtaa voi pitää varmasti turvallisena. Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$, ja tilanteen C virta ylittää kammiovärinän vaaran rajan $50\,\text{mA}$.
 

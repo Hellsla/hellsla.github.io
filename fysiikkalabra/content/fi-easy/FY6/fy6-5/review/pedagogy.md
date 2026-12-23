@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 41308a8817749fa6
+CONTENT-HASH: f26d10e2aee89c2c
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- none
 
 ## Checked
-- batch delta review: split figure descriptions and the two-resistor sentence are clear; same data.
+batch delta review: the bird paragraph is clearer and explains valokaari at first use; consistent with the safety message.

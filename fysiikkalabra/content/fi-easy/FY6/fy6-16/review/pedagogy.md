@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 7dafc29276e72f11
+CONTENT-HASH: a79f8d931ab3d251
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- none
 
 ## Checked
-- batch delta review: prerequisite sentence and main-fuse paragraph are clear.
+batch delta review: the third goal now names the loosened joint, completes 'Tällä tunnilla opit' and stays parallel.

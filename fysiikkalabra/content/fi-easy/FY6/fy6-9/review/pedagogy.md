@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 378dc5fa37384e62
+CONTENT-HASH: 77b14978216f513b
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- none
 
 ## Checked
-- batch delta review: the capacity sentence is clearer and consistent with the tasks.
+batch delta review: the new intro question is clear plain Finnish and does not give the result away.
