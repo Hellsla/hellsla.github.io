@@ -108,11 +108,11 @@ Perustelut ja laskut: `FY14.md` (PR #1977). Kurssi on vain englanniksi, joten mu
    → "but the whole plant will draw from $110\ \text{MW}$ to $620\ \text{MW}$ of electricity and will not produce any."
    *Sama.*
 32. **fusion-debate/inquiry.json**: "Fusion is not planned to deliver electricity in time for 2030"
-   → "No public programme plans fusion electricity in time for 2030"
-   *Yksikön oma esimerkki kertoo yhtiöstä, joka lupaa sähköä 2028.*
+   → "No fusion plant has delivered electricity yet, and the public prototype (STEP) targets 2040"
+   *Vanha väite oli liian ehdoton. Tieteen katselmoija korjasi myös ehdotukseni "no public programme".*
 33. **fusion-debate/inquiry.json**: "Because fusion is not planned to deliver electricity before 2030"
-   → "Because no public programme plans fusion electricity before 2030"
-   *Sama.*
+   → "Because emissions must fall by about $45\ \%$ by 2030 and the public prototype STEP targets 2040 (card H), I think"
+   *Vanha väite oli liian ehdoton. Tieteen katselmoija korjasi myös ehdotukseni "no public programme".*
 34. **iter-video/unit.md**: "deuterium yes; tritium is bred from lithium"
    → "deuterium yes; tritium comes from fission reactors today, and a power plant must breed it from lithium"
    *ITER saa tritiumin fissioreaktoreista.*
