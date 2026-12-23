@@ -84,5 +84,6 @@
   if (document.fonts) document.fonts.ready.then(fit);
   new MutationObserver(later).observe(sim, { childList: true, subtree: true });
   sim.addEventListener('change', later);
-  setTimeout(fit, 300);
+  /* the simulation builds its picture and controls in its own time: measured again from full size once it has */
+  [300, 800, 1600].forEach(function (ms) { setTimeout(fit, ms); });
 })();
