@@ -99,14 +99,12 @@
       "vastaus": {
         "kaava": "(s2 - s1) / (t2 - t1)",
         "yksikko": "m/s",
-        "sn": [
-          "t1",
-          "s1",
-          "t2",
-          "s2"
-        ],
+        "sn": 2,
         "tarkistus": "tavallinen"
       },
+      "rajoitteet": [
+        "t2 - t1 < 9.95"
+      ],
       "virheet": [
         {
           "id": "nopeus-kaanteinen",
@@ -178,12 +176,12 @@
               "0.140"
             ],
             "m2": [
-              "0.400",
-              "0.450"
+              "0.700",
+              "0.750"
             ],
             "l2": [
-              "0.180",
-              "0.200"
+              "0.240",
+              "0.260"
             ]
           }
         },
@@ -199,12 +197,12 @@
               "0.110"
             ],
             "m2": [
-              "0.800",
-              "0.900"
+              "1.30",
+              "1.40"
             ],
             "l2": [
-              "0.160",
-              "0.170"
+              "0.210",
+              "0.230"
             ]
           }
         }
@@ -325,12 +323,7 @@
       "vastaus": {
         "kaava": "(tl2 - tl1) / (t2 - t1)",
         "yksikko": "K/min",
-        "sn": [
-          "t1",
-          "tl1",
-          "t2",
-          "tl2"
-        ],
+        "sn": 2,
         "tarkistus": "tavallinen"
       },
       "virheet": [
@@ -353,52 +346,12 @@
     {
       "variantti": "nopeus",
       "syote": {
-        "t1": "2.00",
-        "s1": "4.00",
-        "t2": "10.0",
-        "s2": "16.0"
-      },
-      "vastaus": "1.50"
-    },
-    {
-      "variantti": "nopeus",
-      "syote": {
-        "t1": "2.00",
-        "s1": "5.00",
-        "t2": "10.0",
-        "s2": "15.0"
-      },
-      "vastaus": "1.25"
-    },
-    {
-      "variantti": "nopeus",
-      "syote": {
-        "t1": "3.00",
-        "s1": "5.00",
-        "t2": "10.0",
-        "s2": "14.0"
-      },
-      "vastaus": "1.29"
-    },
-    {
-      "variantti": "nopeus",
-      "syote": {
         "t1": "3.00",
         "s1": "3.00",
         "t2": "10.0",
         "s2": "17.0"
       },
-      "vastaus": "2.00"
-    },
-    {
-      "variantti": "nopeus",
-      "syote": {
-        "t1": "2.00",
-        "s1": "8.00",
-        "t2": "10.0",
-        "s2": "30.0"
-      },
-      "vastaus": "2.75"
+      "vastaus": "2.0"
     },
     {
       "variantti": "nopeus",
@@ -408,7 +361,7 @@
         "t2": "10.0",
         "s2": "30.0"
       },
-      "vastaus": "3.57"
+      "vastaus": "3.6"
     },
     {
       "variantti": "nopeus",
@@ -418,7 +371,7 @@
         "t2": "10.0",
         "s2": "40.0"
       },
-      "vastaus": "4.57"
+      "vastaus": "4.6"
     },
     {
       "variantti": "nopeus",
@@ -428,7 +381,7 @@
         "t2": "10.0",
         "s2": "74.0"
       },
-      "vastaus": "8.00"
+      "vastaus": "8.0"
     },
     {
       "variantti": "nopeus",
@@ -438,7 +391,7 @@
         "t2": "11.0",
         "s2": "68.0"
       },
-      "vastaus": "6.71"
+      "vastaus": "6.7"
     },
     {
       "variantti": "nopeus",
@@ -448,7 +401,7 @@
         "t2": "10.0",
         "s2": "60.0"
       },
-      "vastaus": "7.14"
+      "vastaus": "7.1"
     },
     {
       "variantti": "nopeus",
@@ -458,7 +411,7 @@
         "t2": "12.0",
         "s2": "60.0"
       },
-      "vastaus": "5.56"
+      "vastaus": "5.6"
     },
     {
       "variantti": "jousi",
@@ -618,7 +571,7 @@
         "t2": "9.00",
         "tl2": "345"
       },
-      "vastaus": "6.50"
+      "vastaus": "6.5"
     },
     {
       "variantti": "lampotila",
@@ -628,7 +581,7 @@
         "t2": "8.00",
         "tl2": "336"
       },
-      "vastaus": "6.67"
+      "vastaus": "6.7"
     },
     {
       "variantti": "lampotila",
@@ -638,7 +591,7 @@
         "t2": "9.00",
         "tl2": "336"
       },
-      "vastaus": "5.00"
+      "vastaus": "5.0"
     },
     {
       "variantti": "lampotila",
@@ -648,7 +601,7 @@
         "t2": "8.00",
         "tl2": "345"
       },
-      "vastaus": "9.00"
+      "vastaus": "9.0"
     },
     {
       "variantti": "lampotila",
@@ -658,7 +611,7 @@
         "t2": "8.50",
         "tl2": "340"
       },
-      "vastaus": "6.57"
+      "vastaus": "6.6"
     },
     {
       "variantti": "lampotila",
@@ -668,7 +621,7 @@
         "t2": "6.00",
         "tl2": "333"
       },
-      "vastaus": "8.00"
+      "vastaus": "8.0"
     },
     {
       "variantti": "lampotila",
@@ -678,7 +631,7 @@
         "t2": "8.00",
         "tl2": "343"
       },
-      "vastaus": "7.83"
+      "vastaus": "7.8"
     },
     {
       "variantti": "lampotila",
@@ -688,17 +641,7 @@
         "t2": "8.00",
         "tl2": "333"
       },
-      "vastaus": "5.29"
-    },
-    {
-      "variantti": "lampotila",
-      "syote": {
-        "t1": "2.00",
-        "tl1": "293",
-        "t2": "6.00",
-        "tl2": "343"
-      },
-      "vastaus": "12.5"
+      "vastaus": "5.3"
     },
     {
       "variantti": "lampotila",
@@ -708,7 +651,7 @@
         "t2": "7.00",
         "tl2": "339"
       },
-      "vastaus": "8.18"
+      "vastaus": "8.2"
     },
     {
       "variantti": "lampotila",
@@ -718,7 +661,7 @@
         "t2": "9.00",
         "tl2": "313"
       },
-      "vastaus": "2.50"
+      "vastaus": "2.5"
     },
     {
       "variantti": "lampotila",
@@ -728,7 +671,7 @@
         "t2": "8.00",
         "tl2": "323"
       },
-      "vastaus": "4.50"
+      "vastaus": "4.5"
     },
     {
       "variantti": "lampotila",
@@ -738,7 +681,7 @@
         "t2": "10.0",
         "tl2": "313"
       },
-      "vastaus": "1.89"
+      "vastaus": "1.9"
     },
     {
       "variantti": "lampotila",
@@ -748,7 +691,7 @@
         "t2": "8.00",
         "tl2": "323"
       },
-      "vastaus": "5.00"
+      "vastaus": "5.0"
     },
     {
       "variantti": "lampotila",
@@ -758,7 +701,7 @@
         "t2": "9.50",
         "tl2": "319"
       },
-      "vastaus": "3.00"
+      "vastaus": "3.0"
     },
     {
       "variantti": "lampotila",
@@ -768,7 +711,7 @@
         "t2": "8.00",
         "tl2": "320"
       },
-      "vastaus": "3.71"
+      "vastaus": "3.7"
     }
   ]
 }

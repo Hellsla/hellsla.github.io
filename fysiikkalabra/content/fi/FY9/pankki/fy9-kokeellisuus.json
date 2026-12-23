@@ -206,6 +206,10 @@
     {
      "value": 0.4,
      "feedback": "Se on koko vaihteluväli. Epävarmuus on sen puolikas."
+    },
+    {
+     "value": 14.4,
+     "feedback": "Tämä on aikojen keskiarvo. Kysyttiin epävarmuutta, joka kuvaa tulosten hajontaa."
     }
    ],
    "ratkaisu": [
@@ -345,6 +349,10 @@
     {
      "value": 2.5,
      "feedback": "Jaoit jännitteen virralla. Tämä olisi resistanssi yksikössä $\\Omega$. Teho on jännitteen ja virran tulo."
+    },
+    {
+     "value": 0.4,
+     "feedback": "Jaoit virran jännitteellä. Teho saadaan jännitteen ja virran tulona."
     }
    ],
    "ratkaisu": [
@@ -374,6 +382,10 @@
     {
      "value": 0.22,
      "feedback": "Jaoit tehon ajalla. Energia saadaan, kun teho kerrotaan ajalla."
+    },
+    {
+     "value": 4.5,
+     "feedback": "Jaoit ajan teholla. Teho kertoo, paljonko energiaa siirtyy joka sekunti."
     }
    ],
    "ratkaisu": [
@@ -593,6 +605,10 @@
     {
      "value": 1,
      "feedback": "Se on asteikkoväli. Epävarmuus arvioidaan sen puolikkaana."
+    },
+    {
+     "value": 0.05,
+     "feedback": "Arvosi näyttää olevan senttimetreinä. Vastaus pyydettiin millimetreinä."
     }
    ],
    "ratkaisu": [
@@ -773,6 +789,10 @@
     {
      "value": 102.5,
      "feedback": "Tämä on paine lämpötilassa $+100\\,{}^\\circ\\text{C}$. Lämpötilan merkki unohtui: kun lämpötila laskee, kaasun paine pienenee."
+    },
+    {
+     "value": -27.5,
+     "feedback": "Käytit vain kulmakerrointa. Suora ei kulje origon kautta, joten lisää paine lämpötilassa $0\\,{}^\\circ\\text{C}$."
     }
    ],
    "ratkaisu": [
