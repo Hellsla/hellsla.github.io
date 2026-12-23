@@ -80,7 +80,7 @@ def pair():
     H.earth(f, "kal-pair", 160, 200, 115)
     f.circle(160, 200, 7, INK)
     f.arrow(160, 200, 300, 200, FORCE, 7, 24)
-    f.tex(236, 160, r"\overline{F}_2", "middle", FORCE, 44, 100)
+    f.tex(318, 160, r"\overline{F}_2", "middle", FORCE, 44, 100)
     f.circle(520, 200, 28, HOT, INK, 3)
     f.path("M520,173 l6,-16", stroke=INK, w=4)
     f.arrow(520, 200, 380, 200, FORCE, 7, 24)

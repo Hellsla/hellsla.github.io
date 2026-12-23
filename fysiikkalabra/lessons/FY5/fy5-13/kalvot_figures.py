@@ -41,7 +41,11 @@ def _row_labels(svg, letter):
 
 
 def superpos():
-    return _row_labels(P.superposition(), "t")
+    """The node letters a little lower, clear of the wall's lower end."""
+    svg = _row_labels(P.superposition(), "t")
+    svg, k = re.subn(r'(<foreignObject x="[\d.]+" y=")([\d.]+)("(?=[^>]*><div[^>]*>\$\\text\{S\}\$</div>))', lambda m: f"{m[1]}{float(m[2]) + 8:g}{m[3]}", svg)
+    assert k == 5, k
+    return re.sub(r'viewBox="-28 0 ([\d.]+) ([\d.]+)"', lambda m: f'viewBox="-28 0 {m[1]} {float(m[2]) + 8:g}"', svg, count=1)
 
 
 def modes():

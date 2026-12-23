@@ -179,7 +179,9 @@ def jousi():
     """The block at +A, at x = 0 and at -A: force, acceleration and velocity (the page's figure, redrawn for the slide)."""
     f = Fig("kal9-jousi", 560, "Kolme hetkeä allekkain: ääriasennoissa x = A ja x = −A voima ja kiihtyvyys osoittavat kohti tasapainoasemaa ja nopeus on nolla; tasapainoasemassa x = 0 voima on nolla ja nopeus suurin.", size=34)
     xeq, A = 330, 130
-    f.line(xeq, 20, xeq, 510, MUTED, 2, "7 6")
+    # the line of x = 0 is left open beside the lowest block, where "v = 0" stands
+    f.line(xeq, 20, xeq, 436, MUTED, 2, "7 6")
+    f.line(xeq, 488, xeq, 510, MUTED, 2, "7 6")
     for y, xb, kind in ((150, xeq + A, 1), (320, xeq, 0), (490, xeq - A, -1)):
         track(f, 50, y, 580)
         spring_h(f, 50, y, xb, 70, 56, 14, 12, 3)

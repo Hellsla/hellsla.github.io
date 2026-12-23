@@ -215,6 +215,9 @@ def graphs():
     assert len(found) == 2, len(found)
     for m in reversed(found):
         svg = svg[:m.start(1)] + f"{float(m[1]) - 32:g}" + svg[m.end(1):]
+    # and a little higher, so that it does not stand on the time / place axis
+    svg, k = re.subn(r'(<foreignObject x="[\d.]+" y=")([\d.]+)("(?=[^>]*><div[^>]*>\$A\$</div>))', lambda m: f"{m[1]}{float(m[2]) - 7:g}{m[3]}", svg)
+    assert k == 2, k
     return svg
 
 

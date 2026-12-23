@@ -61,7 +61,7 @@ def person(f, x, yf, s=1.0, coat=IRON):
 
 
 def title():
-    f = Fig("k14-title", 520, "Kaiuttimesta leviää ääniaaltoja kuulijalle, ja alla on äänen spektri: kolme piikkiä.", size=34)
+    f = Fig("k14-title", 600, "Kaiuttimesta leviää ääniaaltoja kuulijalle, ja alla on äänen spektri: kolme piikkiä.", size=34)
     sx, sy = 90, 170
     for k in range(1, 7):
         r = 52 * k
@@ -70,14 +70,14 @@ def title():
         f.path(f"M{n(x)},{n(sy - y)} A{r},{r} 0 0 1 {n(x)},{n(sy + y)}", "none", INK if k % 2 else MUTED, 5)
     speaker(f, sx, sy, 2.4)
     person(f, 530, 270, 2.0)
-    base = 485
+    base = 560
     f.arrow(60, base, 560, base, INK, 3, 16)
-    f.arrow(62, base + 1, 62, 330, INK, 3, 16)
-    for k, h in enumerate((130, 80, 45)):
+    f.arrow(62, base + 1, 62, 345, INK, 3, 16)
+    for k, h in enumerate((180, 110, 62)):
         x = 180 + 120 * k
         f.rect(x - 9, base - h, 18, h, HEAT)
     f.tex(550, base - 34, "f", "middle", INK, 36)
-    return crop(f.svg(), 20, 15, 560, 490)
+    return crop(f.svg(), 20, 5, 560, 575)
 
 
 def echo():

@@ -1,7 +1,7 @@
 """Figures only the lesson slides of fy5-2 use (scripts/oppituntikalvot.py, "kalvo/<name>"). Force diagrams with
 scripts/fbd.py, lengths to one scale in each; g = 9,81 m/s²."""
 from figlib import Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, GOOD, GOOD_LIGHT, SAND, SAND_LIGHT, SAND_DARK, GRAIN, IRON, METAL_EDGE, COLD, HOT, HOT_LIGHT, GLASS, ALUMINIUM, n
-from fbd import FBD
+from fbd import FBD, FORCE
 import herolib as H
 
 g = 9.81
@@ -46,11 +46,30 @@ def title():
     d = FBD(f, 0.5, body=(X(2), cy, 440, 2 * hh), a_dir=(0, 0))
     d.force("G", (0, -GL), (X(2), cy), kind="gravity", lab=(30, -8))
     d.force("F_k", (0, -Gk), (X(3.5), cy - hh), kind="normal", surface=0, outward=(0, -1), push=True, tex=r"\overline{F}_\text{k}", lab=(34, 10))
-    d.force("N_1", (0, N1), (X(0.5), cy + hh), kind="normal", surface=0, push=True, lab=(30, 6))
+    d.force("N_1", (0, N1), (X(0.5), cy + hh), kind="normal", surface=0, push=True, lab=(44, 8))
     d.force("N_2", (0, N2), (X(3.0), cy + hh), kind="normal", surface=0, push=True, lab=(30, 6))
     d.draw(label_size=34)
     cmark(f, X(2), cy)
     return f.svg()
+
+
+def _opt(fid, l1, l2, label):
+    """Ennuste 1's four diagrams, narrower and taller than the page's (opt-*) so that each fills its card; same ratios."""
+    f = Fig(fid, 270, label, width=240, size=30)
+    f.rect(8, 20, 224, 30, SAND_LIGHT, GRAIN, 2.5)
+    f.circle(120, 35, 6, INK)
+    f.arrow(120, 50, 120, 242, FORCE, 6, 20)
+    f.tex(136, 224, r"\overline{G}", "start", FORCE, None, 60)
+    for x, ln, name in ((34, l1, r"\overline{N}_1"), (172, l2, r"\overline{N}_2")):
+        f.arrow(x, 50 + 1.6 * ln, x, 50, FORCE, 6, 20)
+        f.tex(x + 10, 50 + 1.6 * ln - 6, name, "start", FORCE, None, 60)
+    return f.svg()
+
+
+def opt_equal(): return _opt("kal2-opteq", 60, 60, "Tukivoimat N1 ja N2 ovat yhtä pitkät, kumpikin puolet painon G nuolesta.")
+def opt_moved(): return _opt("kal2-optmoved", 35, 85, "Keskikohtaa lähempänä olevan tuen voima N2 on pidempi kuin N1; yhdessä paino G:n pituiset.")
+def opt_far(): return _opt("kal2-optfar", 85, 35, "Kauempana keskikohdasta olevan tuen voima N1 on pidempi kuin N2; yhdessä paino G:n pituiset.")
+def opt_both(): return _opt("kal2-optboth", 78, 78, "Tukivoimat ovat yhtä pitkät ja kumpikin pidempi kuin puolet painon nuolesta.")
 
 
 def pair():
@@ -188,4 +207,5 @@ def tip_c(): return _tip(3.78, "kal2-tipc")
 
 
 FIGURES = {"title": title, "pair": pair, "centre": centre, "log": log, "log-end": log_end, "log-end-fbd": log_end_fbd,
-           "cradle": cradle, "cradle-fbd": cradle_fbd, "tip-a": tip_a, "tip-b": tip_b, "tip-c": tip_c}
+           "cradle": cradle, "cradle-fbd": cradle_fbd, "tip-a": tip_a, "tip-b": tip_b, "tip-c": tip_c,
+           "opt-equal": opt_equal, "opt-moved": opt_moved, "opt-far": opt_far, "opt-both": opt_both}

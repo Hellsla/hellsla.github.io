@@ -74,7 +74,7 @@ def offset():
     f.tex(400, yeq + d / 2, r"2{,}5\,\text{cm}", "start", INK, 32, 160)
     f.arrow(105, 340, 105, 70, INK, 3.5, 16)
     f.tex(122, 80, "x", "start", INK, 36)
-    return crop(f.svg(), 75, 0, 540, 345)
+    return crop(f.svg(), 85, 0, 475, 345)
 
 
 def extremes():

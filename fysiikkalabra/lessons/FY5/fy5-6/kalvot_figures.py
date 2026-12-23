@@ -115,7 +115,7 @@ def radius():
 
 def iss():
     return _radius("kal6-iss", "ISS kiertää Maata 420 kilometrin korkeudella. Maan säde on 6371 kilometriä.",
-                   r"h = 420\,\text{km}", r"R = 6371\,\text{km}")
+                   "h", "R")
 
 
 def mass():

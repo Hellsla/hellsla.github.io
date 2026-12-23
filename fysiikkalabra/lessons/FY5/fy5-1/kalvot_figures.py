@@ -28,39 +28,39 @@ def dim(f, x0, x1, y, tex, below=True, w=200):
 
 
 def title():
-    f = Fig("kal-title", 460, "Kiintoavain mutterin ympärillä: voima vetää vartta, voiman varsi r on akselin etäisyys vaikutussuorasta, ja mutteri kiertyy vastapäivään.", size=34)
-    O, L = (130, 290), 300
+    f = Fig("kal-title", 520, "Kiintoavain mutterin ympärillä: voima vetää vartta, voiman varsi r on akselin etäisyys vaikutussuorasta, ja mutteri kiertyy vastapäivään.", size=34)
+    O, L = (130, 340), 300
     end = (O[0] + L, O[1])
     page.wrench(f, O, L + 8, 0, 30, gid="kal-title-steel")
     f.circle(end[0], end[1], 6, INK)
     def F():
-        page.force(f, end, (end[0], end[1] - 170), 8, 28)
-        f.tex(end[0] + 20, end[1] - 140, r"\overline{F}", "start", FORCE, 48)
         page.dashed(f, (end[0], end[1] + 80), (end[0], 40), MUTED, 2.5)
+        page.force(f, end, (end[0], end[1] - 230), 9, 30)
+        f.tex(end[0] + 20, end[1] - 200, r"\overline{F}", "start", FORCE, 48)
     def r():
         dim(f, O[0], end[0], O[1] + 75, "r")
     def M():
-        page.turn(f, O, 86, 25, 155, INK, 6, 26)
-        f.tex(O[0], O[1] - 130, "M", "middle", INK, 48)
+        page.turn(f, O, 110, 25, 155, INK, 7, 28)
+        f.tex(O[0], O[1] - 165, "M", "middle", INK, 48)
     step(f, "F", F); step(f, "r", r); step(f, "M", M)
-    return crop(f.svg(), 30, 30, 480, 400)
+    return crop(f.svg(), 25, 40, 490, 450)
 
 
 def _angle(al):
     def draw():
         f = Fig(f"kal-al{al}", 360, f"Avainta vedetään voimalla, joka on {al} asteen kulmassa varren jatkeeseen nähden.", size=40)
-        O, L = (110, 220), 200
+        O, L = (110, 220), 120
         end = (O[0] + L, O[1])
-        page.dashed(f, end, (end[0] + 140, end[1]), MUTED, 3)
+        page.dashed(f, end, (end[0] + 100, end[1]), MUTED, 3)
         page.wrench(f, O, L + 8, 0, 26, gid=f"kal-al{al}-steel")
-        tip = page.P(end, al, 140)
+        tip = page.P(end, al, 105)
         page.force(f, end, tip, 9, 32)
         f.circle(end[0], end[1], 7, INK)
         if al:
             a = page.P(end, 0, 52); b = page.P(end, al, 52)
             f.path(f"M{n(a[0])},{n(a[1])} A52,52 0 0 0 {n(b[0])},{n(b[1])}", "none", INK, 2.5)
-        f.tex(270, 318, r"\alpha = %d^\circ" % al, "middle", INK, 46, 260)
-        return crop(f.svg(), 68, 55, 402, 300)
+        f.tex(205, 312, r"\alpha = %d^\circ" % al, "middle", INK, 46, 270)
+        return crop(f.svg(), 68, 90, 275, 265)
     return draw
 
 

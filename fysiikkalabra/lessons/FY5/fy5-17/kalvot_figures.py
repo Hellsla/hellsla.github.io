@@ -66,18 +66,18 @@ def taajuus():
 
 
 def title():
-    f = Fig("kal-title", 460, "Ultraäänianturi iholla: sininen pulssi etenee syvälle rajapintaan, ja osa siitä palaa kaikuna.", size=34)
-    f.rect(60, 130, 480, 290, HOT_LIGHT, None, 0, 14)
+    f = Fig("kal-title", 560, "Ultraäänianturi iholla: sininen pulssi etenee syvälle rajapintaan, ja osa siitä palaa kaikuna.", size=34)
+    f.rect(60, 130, 480, 410, HOT_LIGHT, None, 0, 14)
     f.line(60, 130, 540, 130, INK, 4)
-    f.path("M60,340 Q300,305 540,340 L540,406 Q540,420 526,420 L74,420 Q60,420 60,406 Z", SAND_LIGHT, INK, 3)
+    f.path("M60,440 Q300,405 540,440 L540,526 Q540,540 526,540 L74,540 Q60,540 60,526 Z", SAND_LIGHT, INK, 3)
     probe(f, 215, 62, 170, 68)
-    for k, y in enumerate((165, 200, 235, 270)):
+    for k, y in enumerate((170, 225, 280, 335)):
         f.path(f"M{235},{y} Q275,{y + 18} 315,{y}", stroke=COLD, w=6, extra='stroke-linecap="round"')
-    f.arrow(275, 280, 275, 318, COLD, 7, 24)
-    f.arrow(385, 315, 385, 145, COLD, 4, 20)
-    f.tex(405, 230, r"\text{kaiku}", "start", COLD, 40)
-    f.tex(200, 230, r"\text{pulssi}", "end", COLD, 40)
-    return f.svg()
+    f.arrow(275, 345, 275, 416, COLD, 7, 24)
+    f.arrow(385, 415, 385, 145, COLD, 4, 20)
+    f.tex(405, 280, r"\text{kaiku}", "start", COLD, 40)
+    f.tex(200, 280, r"\text{pulssi}", "end", COLD, 40)
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="40 20 520 540"', f.svg(), count=1)
 
 
 def _opt(fid, depth_label, depth, extra=None):

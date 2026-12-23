@@ -54,7 +54,7 @@ def title():
         f.arrow(x0, y0, x0 + 100 * ix, y0 + 100 * iy, ACCEL, 7, 24)
         f.tex(x0 + 100 * ix - 4, y0 + 100 * iy + 42, r"\overline{a}_\text{n}", "middle", ACCEL, 46)
     step(f, "v", v); step(f, "a", acc)
-    return crop(f.svg(), 30, 5, 440, 470)
+    return crop(f.svg(), 30, -10, 440, 485)
 
 
 def _curve_option(fid, label, kind):
@@ -166,8 +166,8 @@ def car_curve():
     f.tex(cx - 6, cy + 40, r"\text{keskipiste}", "start", INK, 30)
     PAGE.car_top(f, cx + R, cy, 90, 82, 46)
     f.arrow(cx + R, cy - 48, cx + R, cy - 170, VELOCITY, 7, 22)
-    f.tex(cx + R - 16, cy - 186, r"54\,\text{km/h}", "end", VELOCITY, 34, 220)
-    return crop(f.svg(), 60, 30, 340, 390)
+    f.tex(cx + R + 20, cy - 130, r"54\,\text{km/h}", "start", VELOCITY, 34, 220)
+    return crop(f.svg(), 60, 30, 450, 390)
 
 
 def bump():
