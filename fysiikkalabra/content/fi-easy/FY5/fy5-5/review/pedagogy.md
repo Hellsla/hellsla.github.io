@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7a0c6617a5b14e3a
+CONTENT-HASH: 773aed6931810af5
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY5/fy5-5/inquiry.json:115 — voimanuolten mittakaava vaihtuu massan mukaan, joten Kokeessa 1 nuolet näyttävät lähes yhtä pitkiltä, vaikka voima kasvaa 83 -> 417 µN (m₂ = 2, 6, 10 t) — harkitse samaa voima-asteikkoa koko m₂-sarjalle.
-- assets/sims/fy5/fy5-5/ (capture fy5-5-sim-1280.png) — koko näytön painike peittää osan voima-asteikon yksiköstä "100 µN" 1280 px:n leveydellä — siirrä mittakaavajanoja vasemmalle tai alemmas.
-- content/fi-easy/FY5/fy5-5/inquiry.json:69 — vain oikeassa vaihtoehdossa ei ole perustelua, mikä voi vihjata vastauksen — "Kumpaankin vaikuttaa yhtä suuri voima, koska ne vetävät toisiaan vuorovaikutuksessa."
+- assets/sims/fy5/fy5-5/sim.js (picture, force arrows) — pienet voimat (esim. ennusteen 1 ja Kokeen 1 alkutila, 83,4 µN, nuoli 5,5 px; puhelimella noin 3 px) näkyvät ohuina siruina, joiden suuntaa ei erota, vaikka opiskelijaa pyydetään vertaamaan voimanuolia — piirrä lyhimmällekin nuolelle tunnistettava kärki (vähintään noin 10 px) tai kasvata voima-asteikkoa. Lukuarvot kantavat vertailun, joten koe toimii.
+- assets/sims/fy5/fy5-5/sim.js (scaleBar; capture fy5-5-sim-1280.png) — koko näytön painike peittää voima-asteikon yksikön "500 µN" 1280 px:n leveydellä — siirrä janoja vasemmalle tai alemmas.
+- content/fi-easy/FY5/fy5-5/inquiry.json:69 — ennusteen 1 oikea vaihtoehto on ainoa ilman perustelua, mikä voi vihjata vastauksen — "Kumpaankin vaikuttaa yhtä suuri voima, koska voima on niiden yhteinen vuorovaikutus."
+- content/fi-easy/FY5/fy5-5/lesson.md:120 — kentän voimakkuus merkitään syventäväksi, vaikka luvun tavoite mainitsee sen ja itsearvioinnissa kysytään "Osaan laskea gravitaatiovoiman ja gravitaatiokentän voimakkuuden" — yhtenäistä itsearviointi tai merkintä (opettajan päätös).
 
 ## Checked
-- Alun kysymys saa vastauksen (Ydinajatus, pohdi-vaihe); ennusteet ennen teoriaa.
-- Koe 1 ja koe 2 voivat kumota ennusteet; vakioidut suureet oikein; simulaatio kokeiltu kahdeksalla asetuksella.
-- Teorian kuvat kappaleiden vieressä ja luettavia 390 ja 1280 px; esimerkki vaiheittain.
-- Gravitaatiokentän voimakkuus merkitty syventäväksi (sama kuin fi-versiossa), vaikka slotin tavoite mainitsee sen; ei muutettu arviota.
-- Tarkistukset ja exit ticket testaavat ydinajatusta; harhakäsitykset saavat korjaavan palautteen.
-- Suomi selkeää, sanasto yhtenäinen; puhelinnäkymissä ei katkenneita osia.
+- Alun kysymys saa vastauksen; ennusteet tehdään ennen kokeita ja teoriaa.
+- Koe 1 ja koe 2 voivat kumota ennusteet; vakioidut suureet ovat oikein; simulaatio kokeiltu viidellä asetuksella 390 px:n leveydellä.
+- Johtopäätöksen kriteerit ovat havaittavia ja vastaavat kysymystä; työmäärä sopii yhteen tuntiin.
+- Teorian kuvat ovat kappaleidensa vieressä ja luettavia 390 ja 1280 px:llä; esimerkki etenee vaiheittain.
+- Tarkistukset ja exit ticket testaavat ydinajatusta; väärät vaihtoehdot saavat korjaavan palautteen.
+- Suomi on selkeää ja sanasto yhtenäistä; tarkastelluissa puhelinkaappauksissa ei katkenneita osia.

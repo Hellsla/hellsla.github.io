@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: cd95abbf8a7bfc62
+CONTENT-HASH: 2144b9e7160fb983
 
 ## Blocking
 None.
 
 ## Polish
-- assets/sims/fy5/fy5-5/sim.js:64 — the force scale follows the masses, so the red arrows do not change when a mass does (m2 2 t to 10 t at 4 m: 83.4 to 417 µN, same length; only the scale bar's number changes). In experiment 1 this can read as "force does not depend on mass". Say so in the experiment 1 intro, inquiry.json:124 ("the red arrows are rescaled when a mass changes: compare F in the table"), or make the scale independent of the masses.
-- itsearvio/en.json:55 — field strength is a "go further" goal (inquiry.json:9) and extension (lesson.md:120), but the self-assessment row "I can calculate the gravitational force and field strength" asks it of everyone. Limit that row to the force.
-- content/en/FY5/fy5-5 (Test and assess, matriculation exam box) — the task descriptions are in Finnish on the English page ("planeetan ja sen kuiden väliset gravitaatiovoimat"). Translate them or mark them as Finnish.
+- assets/sims/fy5/fy5-5/sim.js:65 (force scale, state of inquiry.json:120) — At 360 px in experiment 1's start state (10 t, 2 t, 4 m) each red arrow is a sliver about 2–3 px long and 7 px tall, on the boulder's centre: noticeable if looked for, direction barely readable, equality only convincing from the labels. Raising m2 is visible (about 7 px at 6 t, 12 px at 10 t), but proportionality cannot be judged by eye. Not blocking, because the labels and table carry the evidence. Fix: centre the pair (the right half of the canvas is empty) and draw forces on about twice the scale, checking r = 2 m does not clip.
+- itsearvio/en.json:55 — "I can calculate the gravitational force and field strength" includes field strength, which is extension (inquiry.json:9, lesson.md "Extension section"). Say only "gravitational force", or mark the rest as extension.
 
 ## Checked
-- Path: opening question (apple and Earth) answered in Key idea and predictions; needs only the prerequisites; slot goals covered.
-- Predictions come before evidence; experiments 1 and 2 can refute each wrong option (equal forces, quarter at double distance).
-- Simulation moved at 1280 and 390 px (masses, distance, extremes): readouts and accelerations behave as described.
-- Controlled variables locked per experiment; numbers called model values.
-- Figures sit by their paragraphs and are legible at 390 px; worked example staged in seven steps.
-- Checks and exit ticket test force change, mass against weight, structure formation; feedback repairs misconceptions.
-- Phone captures: nothing clipped. Exercise set not judged (reviewed apart).
+- 360 px render (preview, experiments 1 and 2; m2 = 2, 6, 10 t; r = 2, 3, 6, 10 m): labels unclipped, arrows equal and opposite, graph collects points, no page errors.
+- Phone arrows question: visible only barely at the start; growth is visible (first Polish item).
+- Predictions precede the investigation; both experiments can refute them, one variable each.
+- Option feedback addresses the specific misconceptions; model values are called model values.
+- Opening question answered (accelerations, theory and reflection).
+- Theory figures sit beside their paragraphs at 1280 px and are legible at 390 px.
+- Worked example staged, seven steps, followable from the prerequisites.
+- Checks and exit ticket test core ideas; workload fits one lesson with optional items marked.
