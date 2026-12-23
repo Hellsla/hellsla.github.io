@@ -256,7 +256,7 @@ I-merkki nuolen päällä ja "≥ 13.6 eV" ruudun reunalla näkyivät vain ensim
 
 ### Kuvien vaihtotekstit
 
-Opettaja hyväksyi 23.12.2026 kaksi vaihtotekstiä ruudunlukijalle (rivi B 890): `confinement-icf` ja `big-machines-hero`. Ne ovat haarassa `claude/fy14-jatko`. Näkyvä sivu ei muutu.
+Opettaja hyväksyi 23.12.2026 kaksi vaihtotekstiä ruudunlukijalle (rivi B 890): `confinement-icf` ja `big-machines-hero`. Näkyvä sivu ei muutu.
 
 ### Pienet ehdotukset kuviin, ei toteutettu
 
