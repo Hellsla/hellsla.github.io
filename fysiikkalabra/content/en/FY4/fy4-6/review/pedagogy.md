@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 37d6bdb1bd948360
+CONTENT-HASH: d9572bfa524fcc21
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta only: "moving walkway" became "conveyor belt" in the transfer task.
-- The context now fits a suitcase on an inclined belt and matches the Finnish "liukuhihna"; data and question unchanged.
-- Text-only change; captures not opened.
+- Delta only; unchanged content rests on the previous PASS.
+- inquiry.json check-2 at 22 degrees: prompt, figure forces, solution and answer 0.40 agree; sin and cos mistakes stay outside tolerance and get their own feedback.
+- Experiment 1 intro: says how to recognise sliding; shown after the predictions, and the at-rest question of prediction 1 is not answered by it.
+- Not opened: captures, simulation and the teacher-approved option pictures (the ring cue was not checked on screen).

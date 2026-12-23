@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: dcfb020ee7b95982
+CONTENT-HASH: 1d79c35a8d56bc2e
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY4/fy4-6/exercises/solutions.md:165 — an earlier task still writes the maximum static friction as $F_\text{max}$ (defined there), while L1-10 now writes $F_{\mu 0}$ — align the notation when that task is next edited.
+- content/fi-easy/FY4/fy4-6/exercises/solutions.md:165 — an earlier task still writes the maximum static friction as $F_\text{max}$ (defined there), while L1-10 writes $F_{\mu 0}$ — align the notation when that task is next edited.
 
 ## Checked
 - Delta only; unchanged content rests on the previous PASS.
-- L1-10 principle: $F_{\mu 0} = \mu_0 N$ matches the lesson's static friction notation; answer and steps unchanged.
-- No captures needed for a symbol change.
+- L2-01 new data (20 degrees, 8.0 m/s in 4.0 s): solution reproduces 0.147, steps and free-body values agree, diagram precedes equations.
+- Built page: 0.15 is accepted (step 0.01); the N = mg result 0.138 is not.
+- Level 2 still holds (acceleration, then Newton's second law); the context stays plausible.
+- No captures opened.
