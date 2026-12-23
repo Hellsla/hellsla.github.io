@@ -33,7 +33,7 @@ Numero viittaa raportin kohtaan. Alla on suomenkielinen teksti; muut kielet sano
 
 Ennen ja jälkeen: `fy9-2-kuvaluonnokset/ennen-jalkeen.png`.
 
-- **Kohta 4, kartan kaarrekortti:** nopeusnuoli on radan tangentin suuntainen ja voima osoittaa kaarteen keskipisteeseen. Kuva on viety yksikköön fy9-ympyraliike (fi, en, fi-easy). Vaihtoteksti ei muutu.
+- **Kohta 4, kartan kaarrekortti:** ei muutosta tässä haarassa. `main`-haaran uudessa tunnistuskaaviossa (B 764) nopeusnuoli on jo radan tangentin suuntainen ja voima osoittaa kaarteen keskipisteeseen. Arkin luonnos on piirretty vanhaan kaavioon ja on vanhentunut.
 - **Kohta 5, `fy5-2/hylly`:** ei tässä haarassa. Kuva on korjattu FY5:n haarassa `claude/kuvakorjaukset-fy5` (h/2 ja d/2), ja FY9:n pankki käyttää sitä. Arkin alempi luonnos on vanhentunut.
 
 ## Ei korjattu
