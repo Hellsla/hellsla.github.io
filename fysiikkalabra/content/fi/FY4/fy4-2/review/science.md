@@ -1,18 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: dac63e15f3a3c2b3
+VERDICT: PASS
+CONTENT-HASH: b681b52adf62c63b
 
 ## Blocking
-- A — inquiry.json:115 (`howto`: "pisin nuoli on aina tiellä näkyvissä") and assets/sims/fy4/fy4-2/sim.js, `road()`, the velocity arrow (`L = v / vmax * …`, drawn from the cart) — the claim is false: near the edge of the road the longest velocity arrow runs off the canvas and loses its head (seen in the browser). Width 390: v₀ = 0, a = 2, t = 6 s, which is where *Käynnistä* in Koe 1 ends (tip at about x = 654 of 600). Widths 1280 and 390: v₀ = 0, a = −2, t = 6 s, and v₀ = 6, a = −3, t = 6 s (tips at about x = −34 and −49 at 1280). — Keep the whole arrow on the canvas without changing its length ratio (move the tail near an edge, as `motion()` in the fy4-4 sim does, or shorten the common scale). Removing the claim alone leaves the cut arrow. The en and fi-easy texts make the same claim.
 
 ## Polish
-- lesson.md, "Putoamiskiihtyvyyden määrittäminen mittauksista" — (carried over) the theory fits x = At² + Bt + C but the data task uses s — say once that s is here the position measured downwards.
+- lesson.md:152 — (carried over) the theory fits x = At² + Bt + C, the data task uses s — say once that s is here the position measured downwards.
+- assets/sims/fy4/fy4-2/sim.js, `road()`/`tipLabel()` — on the wide canvas, when the velocity arrow is stopped at the left edge (v₀ = 0, a = −2, t = 6 s), its label jumps to the tail, because the margin fh·1.1 + 10 is a fraction too small — add 1–2 px.
 
 ## Checked
-- Mode: full. lesson.md, inquiry.json, exit ticket, lesson-answers.py and sim.js read in full.
-- All numbers recomputed: the worked example (9.44 s, 8.72 m/s, rejected −25.4 s), siirto 1.875 m/s², check-2 32 m, the 1 : 3 : 5 distances and every mistake value agree.
-- Own least-squares fit: A = 4.884 m/s², B = 0.126 m/s, C = 0.001 m, so a = 9.77 m/s²; residuals at most 2.4 mm.
-- Simulation: x and v equal v₀t + ½at² and v₀ + at at seven settings on both widths; the experiments isolate t; the tangent ends of Koe 3 are (1.8; 1.8) and (4.2; 16.2).
-- Choices: one right option each, and every distractor is wrong for the reason its feedback gives.
-- New opening picture measured: the arrows grow in nearly equal steps and the distances go about as 1 : 3 : 5 : 7. Earlier polish item closed.
-- Strobe picture measured: gaps 1 : 3 : 5, velocity arrows 1 : 2 : 3, acceleration arrows equal. check-tv and fall-points match their data.
+- The earlier blocking item is closed. Measured from canvas pixels: 845 settings (v₀, a, t) at each of 390 and 1280 px, 8 edge settings at 360 and 768 px; no velocity or acceleration arrow leaves the canvas, and lengths follow v and a within the pale edge of the head.
+- `howto` ("the longest arrow is always visible") is now true; near an edge the arrow slides, its length unchanged.
+- Simulation x and v equal v₀t + ½at² and v₀ + at at every setting tested; tangent, signed area and scales read in the code.
+- lesson.md, inquiry.json, exit ticket read in full.
+- Recomputed: worked example 9.44 s, 8.72 m/s, −25.4 s; take-off 1.875 m/s²; scooter 32 m; stone 4.9 m and 14.7 m.
+- Own least-squares fit: A = 4.884 m/s², B = 0.126 m/s, C = 0.001 m, so a = 9.77 m/s².
+- Experiments lock v₀ and a and vary t; the tangent ends of experiment 3 are (1.8; 1.8) and (4.2; 16.2).
+- One right option in each choice; every distractor is wrong for the reason given.
+- Captures opened: opening picture, strobe, fall-points and check-tv; they agree with their data and captions. The other lesson figures were judged from the SVG source only.
 - Hash the same at the start and the end.

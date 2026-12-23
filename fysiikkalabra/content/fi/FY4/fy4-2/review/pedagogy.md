@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: dac63e15f3a3c2b3
+CONTENT-HASH: b681b52adf62c63b
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md (figure "strobe") — the dashed divider runs through the label "hidastuva liike, kuvat 1 s välein" at 390 and 1280 px, like a strike-through. — Move the label below the line.
-- inquiry.json (exp-3 question) — the table the student has just recorded already shows v = 6,0 m/s at 3,0 s, so the tangent calculation can be skipped. — Record only x in exp-3 and show v as the comparison in the solution.
-- inquiry.json:65 (pred-1) — "koska kolmas sekunti on kolmas" is a reason no student would hold. — "Kolme kertaa pidemmän matkan, koska nopeus on kolmannen sekunnin lopussa kolminkertainen."
-- lesson.md:158 (gull photo) — it follows the free-fall fitting text and teaches nothing there. — Move it to the acceleration paragraph and say what to read from it (the spacing between the three birds), or drop it.
-- inquiry.json (interpret "putoaminen") — the slot's experimental goal (determining g) sits in the closed "Lisää tutkittavaa" box. — Consider marking it "core" so that it stays in view.
+- lesson.md (figure "strobe") — the dashed divider still cuts the top of the label "hidastuva liike, kuvat 1 s välein" at 390 px. — Move the label down.
+- inquiry.json:65 (pred-1) — no student would reason "koska kolmas sekunti on kolmas". — "Kolme kertaa pidemmän matkan, koska nopeus on kolmannen sekunnin lopussa kolminkertainen."
+- inquiry.json:280 (exp-3) — "Laske kuvaajasta lukemillasi pisteillä" although the points are given, and the recorded table already shows v = 6,0 m/s. — "Laske näiden pisteiden avulla tangentin kulmakerroin"; record only x.
+- lesson.md:158 (gull photo) — follows the fitting text and the text gives the student nothing to read from it. — Move it to the acceleration paragraph and point to the spacing of the birds.
+- inquiry.json (putoaminen) — the slot's experimental goal (determining g) sits in the closed "Lisää tutkittavaa" box. — Consider making it core.
 
 ## Checked
-- Full review (packet mode: full); captures of figures, stages, theory, example, checks and the lab view.
-- The path goes from retrieval through predictions and experiments to theory; the opening stone question is answered in theory and asked again in check-3.
-- pred-1 and pred-2 can each be refuted by their experiment; the fall data give a real fitting task.
-- The worked example has seven stages and reads well at 390 px.
-- Check-2's graph is legible, needed to answer, and not given away by the theory figures.
-- Exit ticket tests sign of acceleration, free fall and the tangent.
-- Finnish and glossary terms read well.
+- Full review: lesson text, inquiry and exit ticket read in the packet.
+- Captures: contact-1, example part 1, exp-2, exp-3, lab 1280, check-2 graph.
+- pred-1 and pred-2 are each refutable by their experiment; nothing disclosed before commitment.
+- Changed simulation: graphs, ghost carts and labelled v and a arrows read clearly at 390 and 1280 px; tangent ends match exp-3's points; negative-velocity scaling checked in code, not run.
+- Theory figures, later example stages, exit-ticket page and exercises were not opened.
