@@ -158,7 +158,7 @@
       const name = rec.paused ? T.resume : T.pause;
       pause.setAttribute('aria-label', name); pause.title = name; pause.setAttribute('aria-pressed', rec.paused ? 'true' : 'false');
     };
-    pause.addEventListener('click', () => { advance(); rec.paused = !rec.paused; rec.tick = now(); paintPause(); save(); });
+    pause.addEventListener('click', () => { advance(); rec.paused = !rec.paused; rec.tick = now(); paintPause(); tick(); });   // tick: the time it stopped at is drawn now, not at the next second (and saved)
     end.addEventListener('click', () => { if (window.confirm(T.end_confirm)) finish('user'); });
 
     // the groups of choices: chosen before answering, taken back only while the task has no answer; the clock of each task
