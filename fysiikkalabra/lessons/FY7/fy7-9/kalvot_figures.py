@@ -162,7 +162,7 @@ def _wlan(f):
 
 
 def wlan():
-    f = Fig("kal79-wlan", 400, "Langattoman verkon reititin lähettää radioaaltoja kannettavalle tietokoneelle.", size=38)
+    f = Fig("kal79-wlan", 400, "Langattoman verkon reititin lähettää mikroaaltoja kannettavalle tietokoneelle.", size=38)
     _wlan(f)
     f.line(110, 355, 495, 355, INK, 3)
     for x in (110, 495):
