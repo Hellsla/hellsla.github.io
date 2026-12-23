@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e7e3923edaa3743b
+CONTENT-HASH: 5ffc6c4c03fb8a4f
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json "Käyttöohje" — uusia vaihe-eron ja viivan etäisyyden liukuja ei esitellä, eikä katkoviivaa enää mainita. Lisää esim. "Liu'uilla voit myös siirtää katkoviivaa. Voit myös asettaa, kuinka paljon lähde S2 on jäljessä lähteestä S1."
-- [Minor] sim "Lähteiden vaihe-ero" — sanaa vaihe-ero ei selitetä S2-oppijalle. Sama lisäys selittää sen: "Vaihe-ero kertoo, kuinka paljon toinen aalto on jäljessä. Se ilmoitetaan jaksoina."
-- [Minor] sim during an experiment (exp-koe-2-390-2) — the distance and phase sliders are greyed out without the "(vakio)" note that d and x get. Add the same note.
+- [Minor] inquiry.json "Käyttöohje" (ennallaan) — vaihe-eron ja viivan etäisyyden liukuja ei esitellä, eikä sanaa vaihe-ero selitetä — lisää esim. "Liu'uilla voit myös siirtää katkoviivaa. Voit myös asettaa, kuinka paljon lähde S2 on jäljessä lähteestä S1."
 
 ## Checked
-- Delta: sim (new L and phase sliders, P movable, nodal lines) and inquiry.json sim texts.
-- Opened sim-390, stage-tutki-390-1 and -2, lab-1280, exp-koe-2-390-1 and -2.
-- Extra canvas renders at 390 px: L = 2 (d = 10) and L = 10 with phase 0.5, nodal lines on. Labels stay legible, nothing clipped.
-- "Käyttöohje", "Mallin oletukset", "Laskennan selitys" opened at 390 px: LaTeX renders, decimal comma, clear Finnish.
-- Not opened: figures, theory, exercises (unchanged).
+- Delta: one feedback sentence in inquiry.json (wavelength of audible sound, choice 3 of the recap question).
+- Own renders of that question with the feedback open, from the current preview/ at 390 and 1280 px: LaTeX renders, decimal mark correct, unit and wording read well, card layout intact, no horizontal overflow.
+- Existing captures are stale (e7e3923edaa3743b) and were not used; own renders of the current preview/ instead.
+- Not opened: figures, theory, simulation, exercises (unchanged).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,22 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: fbf0baffbb14c60f
+CONTENT-HASH: d6f6e2e4f4e0a0bf
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy5/fy5-12/sim.js:931 — in koe 2 the recommended λ = 4,0 cm records $A_\text{P}$ as "1,83e−15" mm in the student's table (rounding noise of the sum), while the feedback and the model answer say 0 mm — store tiny values as zero in simState: `AP: AP < 1e-9 ? 0 : AP`.
-- inquiry.json (simulaatio, `model`) — the new vaihe-ero slider is explained only in `calc`; with k = 0,5 the readout shows Δs/λ = 1 and $A_\text{P}$ = 0, the opposite of the lesson's rule — add one sentence: the conditions Δs = nλ and (n + ½)λ hold when the phase difference is 0.
-- lesson.md (`ehdot` figure) — displacement against time, but the horizontal axes have no $t$ — add it (carried).
-- inquiry.json (kertaus, third distractor's feedback) — "kymmeniin metreihin" overstates: at 340 m/s the audible range is about 1,7 cm–17 m — "noin 17 metriin" (carried).
-- assets/sims/fy5/fy5-12/sim.js:995 — with *Näytä solmuviivat* on, the measurement line L turns from white to black (stroke colour lost after `c.restore()`) — set the stroke again after the restore.
+- content/fi/FY5/fy5-12/inquiry.json:112 — the phase-difference slider is explained only in `calc`; at a phase difference of 0.5 the readout shows Δs/λ = 1 with $A_\text{P}$ = 0, the opposite of the lesson's rule — add "Ehdot $\Delta s = n\lambda$ ja $\Delta s = (n + \tfrac{1}{2})\lambda$ pätevät, kun vaihe-ero on 0." (carried).
+- assets/sims/fy5/fy5-12/sim.js:81 — in koe 2 at λ = 4 cm `simState.AP` is about 1.8e-15 (rounding noise), which the results table prints in that form while the texts say 0 mm — `AP: AP < 1e-9 ? 0 : AP` (carried).
+- content/fi/FY5/fy5-12/lesson.md:92 (`ehdot` figure) — displacement against time, but the horizontal axes have no $t$ — add it (carried).
+- assets/sims/fy5/fy5-12/sim.js:145 — with *Näytä solmuviivat* on, the measurement line L turns from white to black (stroke colour lost after `c.restore()`) — make the stroke take effect again after the restore (carried, not re-run).
 
 ## Checked
-- Every number recomputed with my own formulas: koe 1 (Δs 0; 0,972; 2,00; 3,02; 3,99 cm; $A_\text{P}$ 2; 0,09; 2; 0,07; 2 mm), koe 2 (ratio 2; 1; 0,5), kertaus 0,68 m, example 0,500 m; 1,25 m; 2,5, siirto 1000 Hz (mistakes 2000 and 32,9), tarkistus-2 4,0 mm. All agree.
-- Simulation run in the browser with phase differences 0; ⅛; ¼; ½; 1 and other L: $A_\text{P}$ equals $2A|\cos\pi((s_2-s_1)/\lambda+k)|$; the nodal branches $s_2-s_1=(n+½-k)\lambda$ are right and lie on the still water.
-- Both experiments started from k = 0,5, L = 5 cm: the sim returns to k = 0, L = 8,0 cm and locks both, so only the named parameter varies; the recorded rows match the texts.
-- Conditions stated: in phase, same frequency; full cancellation only with equal amplitudes; energy redistributed.
-- Figures: `kuvio` to scale (30°, 14,5°, 49° for d = 2λ), pulse directions after meeting, `matkaero` arc, photo d ≈ 3λ, Fourier 1 : ⅓ : ⅕.
-- Worked example symbolic first, rounding justified, real reasonableness check.
-- Exactly one correct option in each choice task; the feedback names the real error.
-- Scope: slot's täsmennys only, no ω; Fourier optional.
-- Exit ticket, summary, glossary and theory agree.
+- Delta only: the feedback of the third option in `kertaus` (inquiry.json:39), "parista senttimetristä noin 17 m:iin".
+- Recomputed: λ = v/f at 340 m/s gives 17 m at 20 Hz and 1.7 cm at 20 kHz, so both ends of the new range are right; this fixes the earlier polish item.
+- Same feedback: 340/500 = 0.68 m, and the unit of v·f is m/s²; the option (170 000 m) is still wrong and exactly one option is correct.
+- No other sentence in this language's lesson.md or inquiry.json states the audible wavelength range, so nothing contradicts it.
+- The rest of the lesson is as approved in the previous report; it was not recomputed here.
