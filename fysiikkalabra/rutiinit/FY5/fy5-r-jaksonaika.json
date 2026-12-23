@@ -1,0 +1,186 @@
+{
+ "v": 1,
+ "id": "fy5-r-jaksonaika",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-9"
+ ],
+ "taito": "jaksonaika",
+ "siemen": 20261714,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "jousi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-jousi.png",
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "N/m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "jousi",
+     "alue": {
+      "m": [
+       "0.110",
+       "0.950"
+      ],
+      "k": [
+       "12.0",
+       "80.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "2 * 3.141592653589793 * sqrt(m / k)",
+    "yksikko": "s",
+    "sn": [
+     "m",
+     "k"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nurin",
+     "kaava": "2 * 3.141592653589793 * sqrt(k / m)"
+    },
+    {
+     "id": "ilman-juurta",
+     "kaava": "2 * 3.141592653589793 * m / k"
+    },
+    {
+     "id": "ilman-kaksipii",
+     "kaava": "sqrt(m / k)"
+    }
+   ]
+  },
+  {
+   "id": "heiluri",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-heiluri.png",
+   "muuttujat": {
+    "l": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "heiluri",
+     "alue": {
+      "l": [
+       "0.400",
+       "9.50"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "2 * 3.141592653589793 * sqrt(l / g)",
+    "yksikko": "s",
+    "sn": [
+     "l"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nurin",
+     "kaava": "2 * 3.141592653589793 * sqrt(g / l)"
+    },
+    {
+     "id": "ilman-juurta",
+     "kaava": "2 * 3.141592653589793 * l / g"
+    },
+    {
+     "id": "ilman-kaksipii",
+     "kaava": "sqrt(l / g)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "jousi",
+   "syote": {
+    "m": "0.350",
+    "k": "28.0"
+   },
+   "vastaus": "0.702"
+  },
+  {
+   "variantti": "jousi",
+   "syote": {
+    "m": "0.110",
+    "k": "80.0"
+   },
+   "vastaus": "0.233"
+  },
+  {
+   "variantti": "jousi",
+   "syote": {
+    "m": "0.950",
+    "k": "12.0"
+   },
+   "vastaus": "1.77"
+  },
+  {
+   "variantti": "jousi",
+   "syote": {
+    "m": "0.525",
+    "k": "43.5"
+   },
+   "vastaus": "0.690"
+  },
+  {
+   "variantti": "heiluri",
+   "syote": {
+    "l": "1.65",
+    "g": "9.81"
+   },
+   "vastaus": "2.58"
+  },
+  {
+   "variantti": "heiluri",
+   "syote": {
+    "l": "0.450",
+    "g": "9.81"
+   },
+   "vastaus": "1.35"
+  },
+  {
+   "variantti": "heiluri",
+   "syote": {
+    "l": "7.25",
+    "g": "9.81"
+   },
+   "vastaus": "5.40"
+  },
+  {
+   "variantti": "heiluri",
+   "syote": {
+    "l": "4.35",
+    "g": "9.81"
+   },
+   "vastaus": "4.18"
+  }
+ ]
+}

@@ -1,0 +1,153 @@
+{
+ "v": 1,
+ "id": "fy3-r-kaasun-tila",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-9",
+  "fy3-10"
+ ],
+ "taito": "kaasun-tila",
+ "siemen": 10307,
+ "varianttia": [
+  {
+   "id": "paine",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "tz": {
+     "yksikko": "K",
+     "sn": 5,
+     "alue": [
+      "273.15",
+      "273.15"
+     ]
+    },
+    "p": {
+     "yksikko": "kPa",
+     "sn": 3,
+     "alue": [
+      "90.0",
+      "300"
+     ]
+    },
+    "va": {
+     "yksikko": "L",
+     "sn": 3,
+     "alue": [
+      "1.00",
+      "5.00"
+     ]
+    },
+    "vb": {
+     "yksikko": "L",
+     "sn": 3,
+     "alue": [
+      "0.500",
+      "4.50"
+     ]
+    },
+    "ta": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "10.0",
+      "25.0"
+     ]
+    },
+    "tb": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "40.0",
+      "150"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sylinteri"
+    },
+    {
+     "id": "ruisku"
+    },
+    {
+     "id": "kokeilu"
+    }
+   ],
+   "vastaus": {
+    "kaava": "p*va*(tb + tz)/(vb*(ta + tz))",
+    "yksikko": "kPa",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vb <= 0.9*va",
+    "vb >= 0.4*va"
+   ],
+   "virheet": [
+    {
+     "id": "celsius",
+     "kaava": "p*va*tb/(vb*ta)"
+    },
+    {
+     "id": "tilavuus",
+     "kaava": "p*vb*(tb + tz)/(va*(ta + tz))"
+    },
+    {
+     "id": "lampo",
+     "kaava": "p*va/vb"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "paine",
+   "syote": {
+    "tz": "273.15",
+    "p": "101",
+    "va": "2.50",
+    "vb": "1.80",
+    "ta": "20.0",
+    "tb": "60.0"
+   },
+   "vastaus": "159"
+  },
+  {
+   "variantti": "paine",
+   "syote": {
+    "tz": "273.15",
+    "p": "95.0",
+    "va": "1.00",
+    "vb": "0.500",
+    "ta": "10.0",
+    "tb": "40.0"
+   },
+   "vastaus": "210"
+  },
+  {
+   "variantti": "paine",
+   "syote": {
+    "tz": "273.15",
+    "p": "300",
+    "va": "5.00",
+    "vb": "3.00",
+    "ta": "25.0",
+    "tb": "150"
+   },
+   "vastaus": "710"
+  },
+  {
+   "variantti": "paine",
+   "syote": {
+    "tz": "273.15",
+    "p": "150",
+    "va": "3.20",
+    "vb": "1.50",
+    "ta": "18.0",
+    "tb": "85.0"
+   },
+   "vastaus": "394"
+  }
+ ]
+}

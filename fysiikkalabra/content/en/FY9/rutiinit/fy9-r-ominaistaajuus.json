@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Natural frequencies of strings and pipes",
+ "variantit": {
+  "om-kieli": {
+   "tilanne": {
+    "kitara": "A guitar string is fixed at both ends. The length of the string is ${{l}}\\,\\text{m}$, and a wave moves along it at ${{v}}\\,\\text{m/s}$.",
+    "viulu": "A violin string is fixed at both ends. The length of the string is ${{l}}\\,\\text{m}$, and a wave moves along it at ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the fundamental frequency of the string.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Asked: the frequency $f$.",
+    "**Principle.** The string has nodes at both ends. At the fundamental frequency half a wavelength fits on the string, so $\\lambda=2L$.",
+    "**Formula.** $f_1=\\dfrac{v}{2L}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 2\\cdot{{l}}\\,\\text{m} }$",
+    "**Answer.** $f_1={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $2Lf=2\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "om-avoin": {
+   "tilanne": {
+    "putki": "A pipe open at both ends is ${{l}}\\,\\text{m}$ long. The speed of sound in the air in the pipe is ${{v}}\\,\\text{m/s}$.",
+    "huilu": "A flute behaves like a pipe open at both ends with a length of ${{l}}\\,\\text{m}$. The speed of sound in the air inside it is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the second natural frequency of the pipe.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Asked: the frequency $f$.",
+    "**Principle.** An open pipe has antinodes at its ends. At the second natural frequency one wavelength fits in the pipe, so $\\lambda=L$.",
+    "**Formula.** $f_2=\\dfrac{2v}{2L}=\\dfrac{v}{L}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $f_2=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{l}}\\,\\text{m} }$",
+    "**Answer.** $f_2={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $f_2L={{a}}\\,\\text{Hz}\\cdot{{l}}\\,\\text{m}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "om-suljettu": {
+   "tilanne": {
+    "urku": "One end of an organ pipe is closed. The air column in it is ${{l}}\\,\\text{m}$ long, and the speed of sound is ${{v}}\\,\\text{m/s}$.",
+    "koeputki": "Someone blows across the mouth of a test tube. The air column is a pipe closed at one end with a length of ${{l}}\\,\\text{m}$. The speed of sound is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Calculate the fundamental frequency of the pipe.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Asked: the frequency $f$.",
+    "**Principle.** There is a node at the closed end and an antinode at the open end. At the fundamental frequency a quarter wavelength fits in the pipe, so $\\lambda=4L$.",
+    "**Formula.** $f_1=\\dfrac{v}{4L}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 4\\cdot{{l}}\\,\\text{m} }$",
+    "**Answer.** $f_1={{a}}\\,\\text{Hz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $4Lf=4\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "om-nelja": "The denominator $4L$ belongs to a pipe closed at one end. A string has a node at both ends.",
+  "om-yksi": "At the fundamental frequency only half a wavelength fits on the string, not a whole one.",
+  "om-perus": "This is the fundamental frequency. The second natural frequency was asked, where one wavelength fits in the pipe.",
+  "om-neljas": "The denominator $4L$ belongs to a pipe closed at one end. This pipe is open at both ends.",
+  "om-avoimena": "In a pipe closed at one end only a quarter wavelength fits at the fundamental frequency.",
+  "om-yksi-s": "This assumes a whole wavelength in the pipe. The closed end has a node and the open end an antinode."
+ }
+}

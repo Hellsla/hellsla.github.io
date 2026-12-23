@@ -1,0 +1,177 @@
+{
+ "v": 1,
+ "id": "fy7-r-nopeusvalitsin",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-2"
+ ],
+ "taito": "nopeusvalitsin",
+ "siemen": 20261706,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "nopeus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "e": {
+     "yksikko": "kV/m",
+     "sn": 3
+    },
+    "B": {
+     "yksikko": "T",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laite",
+     "alue": {
+      "e": [
+       "10.0",
+       "99.0"
+      ],
+      "B": [
+       "0.0500",
+       "0.500"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "e / B",
+    "yksikko": "km/s",
+    "sn": [
+     "e",
+     "B"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 999"
+   ],
+   "virheet": [
+    {
+     "id": "nopeus-tulo",
+     "kaava": "e * B"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-2-spectrometer.webp"
+  },
+  {
+   "id": "sahkokentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "km/s",
+     "sn": 3
+    },
+    "B": {
+     "yksikko": "T",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laite",
+     "alue": {
+      "v": [
+       "101",
+       "999"
+      ],
+      "B": [
+       "0.0500",
+       "0.500"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v * B",
+    "yksikko": "kV/m",
+    "sn": [
+     "v",
+     "B"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 500"
+   ],
+   "virheet": [
+    {
+     "id": "sahkokentta-osamaara",
+     "kaava": "v / B"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-2-spectrometer.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "e": "43.5",
+    "B": "0.150"
+   },
+   "vastaus": "290"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "e": "10.0",
+    "B": "0.499"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "e": "70.3",
+    "B": "0.0705"
+   },
+   "vastaus": "997"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "e": "44.8",
+    "B": "0.0722"
+   },
+   "vastaus": "620"
+  },
+  {
+   "variantti": "sahkokentta",
+   "syote": {
+    "v": "651",
+    "B": "0.0884"
+   },
+   "vastaus": "57.5"
+  },
+  {
+   "variantti": "sahkokentta",
+   "syote": {
+    "v": "105",
+    "B": "0.0522"
+   },
+   "vastaus": "5.48"
+  },
+  {
+   "variantti": "sahkokentta",
+   "syote": {
+    "v": "966",
+    "B": "0.499"
+   },
+   "vastaus": "482"
+  },
+  {
+   "variantti": "sahkokentta",
+   "syote": {
+    "v": "249",
+    "B": "0.0998"
+   },
+   "vastaus": "24.9"
+  }
+ ]
+}

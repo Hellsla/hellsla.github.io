@@ -634,6 +634,19 @@ def prior_html(item, md):
     return f'<li>{fact}<span class="prior-ref">{T("inquiry.prior_chapter")} {ref}</span></li>'
 
 
+def title_keys(title):
+    """The names a chapter is referred to by: its title, the part before ':' ("Aineen lämpeneminen ja jäähtyminen: Q = cmΔT"),
+    and both without a formula ("Polttoaineet ja lämpöarvo $E = Hm$", 82.3b)."""
+    full = title.strip().lower()
+    names = (full, full.split(":")[0])
+    return {" ".join(t.split()) for n in names for t in (n, re.sub(r"\$[^$]*\$", "", n))} - {""}
+
+
+def same_title(ref, title):
+    """Is `ref`, as written in a *Pohjatiedot* line, the chapter with this title?"""
+    return " ".join(ref.lower().split()) in title_keys(title)
+
+
 def chapter_href(title):
     """The page of the lesson with this title (curriculum.json), or None."""
     try:
@@ -641,8 +654,7 @@ def chapter_href(title):
         for code, mod in courses.curriculum().items():
             if code.startswith("_"): continue
             for l in mod.get("lessons", []):
-                full = l.get("title", "").strip().lower()
-                if title.lower() in (full, full.split(":")[0].strip()):   # "Aineen lämpeneminen ja jäähtyminen: Q = cmΔT"
+                if same_title(title, l.get("title", "")):
                     try: courses.find_lesson(l["id"])
                     except SystemExit: return None
                     return f'{l["id"]}.html'
@@ -655,9 +667,9 @@ def translated_href(title):
     lang = getattr(T, "lang", None)
     if not lang or lang == courses.SOURCE_LANG: return None
     for f in sorted((courses.ROOT / "content" / lang).glob("*/*/meta.json")):
-        try: full = json.loads(f.read_text(encoding="utf-8")).get("title", "").strip().lower()
+        try: full = json.loads(f.read_text(encoding="utf-8")).get("title", "")
         except Exception: continue
-        if title.lower() in (full, full.split(":")[0].strip()): return f"{f.parent.name}.html"
+        if same_title(title, full): return f"{f.parent.name}.html"
     return None
 
 

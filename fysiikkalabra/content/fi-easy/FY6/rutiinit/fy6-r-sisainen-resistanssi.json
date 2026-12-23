@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Pariston sisäinen resistanssi",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": {
+    "aa": "AA-pariston napojen jännite on ${{u1}}\\,\\text{V}$, kun virta on ${{i1}}\\,\\text{A}$. Kun virta on ${{i2}}\\,\\text{A}$, jännite on ${{u2}}\\,\\text{V}$.",
+    "yhdeksan": "9 voltin pariston napojen jännite on ${{u1}}\\,\\text{V}$, kun virta on ${{i1}}\\,\\text{A}$. Kun virta on ${{i2}}\\,\\text{A}$, jännite on ${{u2}}\\,\\text{V}$."
+   },
+   "kysymys": "Mikä on sisäinen resistanssi?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U_1={{u1}}\\,\\text{V}$, $I_1={{i1}}\\,\\text{A}$, $U_2={{u2}}\\,\\text{V}$ ja $I_2={{i2}}\\,\\text{A}$. Kysytään: $R_\\text{s}$.",
+    "**Idea.** Kun virta kasvaa, pariston napojen jännite pienenee. Syy on pariston sisäinen resistanssi.",
+    "**Kaava.** $R_\\text{s}=-\\dfrac{\\Delta U}{\\Delta I}=\\dfrac{U_1-U_2}{I_2-I_1}$",
+    "**Yksiköt.** Yksiköitä ei tarvitse muuttaa.",
+    "**Sijoita.** $R_\\text{s}=\\dfrac{ {{u1}}\\,\\text{V}-{{u2}}\\,\\text{V} }{ {{i2}}\\,\\text{A}-{{i1}}\\,\\text{A} }$",
+    "**Vastaus.** $R_\\text{s}={{a}}\\,\\Omega$. Vastauksessa on kaksi merkitsevää numeroa.",
+    "**Tarkista.** Lähdejännite on vähän suurempi kuin napajännite."
+   ]
+  },
+  "lahdejannite": {
+   "tilanne": {
+    "aa": "AA-pariston napojen jännite on ${{u1}}\\,\\text{V}$, kun virta on ${{i1}}\\,\\text{A}$. Kun virta on ${{i2}}\\,\\text{A}$, jännite on ${{u2}}\\,\\text{V}$.",
+    "yhdeksan": "9 voltin pariston napojen jännite on ${{u1}}\\,\\text{V}$, kun virta on ${{i1}}\\,\\text{A}$. Kun virta on ${{i2}}\\,\\text{A}$, jännite on ${{u2}}\\,\\text{V}$."
+   },
+   "kysymys": "Mikä on lähdejännite?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U_1={{u1}}\\,\\text{V}$, $I_1={{i1}}\\,\\text{A}$, $U_2={{u2}}\\,\\text{V}$ ja $I_2={{i2}}\\,\\text{A}$. Kysytään: $E$.",
+    "**Idea.** Kun virta kasvaa, pariston napojen jännite pienenee. Syy on pariston sisäinen resistanssi.",
+    "**Kaava.** $E=U_1+R_\\text{s}I_1=U_1+\\dfrac{U_1-U_2}{I_2-I_1}\\,I_1$",
+    "**Yksiköt.** Yksiköitä ei tarvitse muuttaa.",
+    "**Sijoita.** $E={{u1}}\\,\\text{V}+\\dfrac{({{u1}}-{{u2}})\\,\\text{V}}{({{i2}}-{{i1}})\\,\\text{A}}\\cdot {{i1}}\\,\\text{A}$",
+    "**Vastaus.** $E={{a}}\\,\\text{V}$.",
+    "**Tarkista.** Lähdejännite on vähän suurempi kuin napajännite."
+   ]
+  }
+ },
+ "virheet": {
+  "resistanssi-osamaara": "Yhden mittauksen $U:I$ on kuorman resistanssi. Käytä muutoksia: jännite-ero jaettuna virta-erolla.",
+  "resistanssi-kaanteis": "Jaa jännite-ero virta-erolla.",
+  "lahdejannite-etumerkki": "Lisää häviö napajännitteeseen: $E=U+R_\\text{s}I$."
+ }
+}

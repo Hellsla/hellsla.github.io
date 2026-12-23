@@ -1,0 +1,228 @@
+{
+ "v": 1,
+ "id": "fy6-r-etuvastus",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-14"
+ ],
+ "taito": "ledin-etuvastus",
+ "siemen": 20262312,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "resistanssi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "ud": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "I": {
+     "yksikko": "mA",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "led",
+     "alue": {
+      "U": [
+       "5.00",
+       "24.0"
+      ],
+      "ud": [
+       "1.80",
+       "3.30"
+      ],
+      "I": [
+       "5.00",
+       "25.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(U-ud)/I",
+    "yksikko": "Ω",
+    "sn": [
+     "U",
+     "ud",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "resistanssi-ei-vahennysta",
+     "kaava": "U/I*1000"
+    },
+    {
+     "id": "resistanssi-lisays",
+     "kaava": "(U+ud)/I*1000"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-etuvastus.png"
+  },
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "ud": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "R": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "led",
+     "alue": {
+      "U": [
+       "5.00",
+       "12.0"
+      ],
+      "ud": [
+       "1.80",
+       "3.30"
+      ],
+      "R": [
+       "220",
+       "999"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(U-ud)/R",
+    "yksikko": "mA",
+    "sn": [
+     "U",
+     "ud",
+     "R"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virta-ei-vahennysta",
+     "kaava": "U/R*1000"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-etuvastus.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "9.00",
+    "ud": "2.00",
+    "I": "15.0"
+   },
+   "vastaus": "467"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "5.00",
+    "ud": "3.30",
+    "I": "25.0"
+   },
+   "vastaus": "68.0"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "12.0",
+    "ud": "2.10",
+    "I": "18.0"
+   },
+   "vastaus": "550"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "5.00",
+    "ud": "1.80",
+    "I": "5.00"
+   },
+   "vastaus": "640"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "U": "24.0",
+    "ud": "3.30",
+    "I": "25.0"
+   },
+   "vastaus": "828"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "9.00",
+    "ud": "2.00",
+    "R": "470"
+   },
+   "vastaus": "14.9"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "5.00",
+    "ud": "3.30",
+    "R": "999"
+   },
+   "vastaus": "1.70"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "12.0",
+    "ud": "1.80",
+    "R": "221"
+   },
+   "vastaus": "46.2"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "6.00",
+    "ud": "2.10",
+    "R": "330"
+   },
+   "vastaus": "11.8"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "5.00",
+    "ud": "1.80",
+    "R": "220"
+   },
+   "vastaus": "14.5"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "12.0",
+    "ud": "3.30",
+    "R": "999"
+   },
+   "vastaus": "8.71"
+  }
+ ]
+}

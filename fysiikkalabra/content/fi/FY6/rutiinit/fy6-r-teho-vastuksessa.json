@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "nimi": "Vastuksen teho",
+ "variantit": {
+  "virrasta": {
+   "tilanne": "Vastuksen resistanssi on ${{R}}\\,\\Omega$, ja sen läpi kulkee ${{I}}\\,\\text{A}$ virta.",
+   "kysymys": "Mikä on vastuksen teho?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $R={{R}}\\,\\Omega$ ja $I={{I}}\\,\\text{A}$. Kysytty: teho $P$.",
+    "**Periaate.** Joulen lain mukaan vastus muuttaa sähköenergiaa sisäenergiaksi.",
+    "**Kaava.** $P=UI$ ja $U=RI$, joten $P=RI^2$.",
+    "**Muunnos.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $P={{R}}\\,\\Omega\\cdot({{I}}\\,\\text{A})^2$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Teho kasvaa virran neliön mukana: kaksinkertainen virta antaa nelinkertaisen tehon."
+   ]
+  },
+  "jannitteesta": {
+   "tilanne": "Vastuksen resistanssi on ${{R}}\\,\\Omega$, ja sen jännite on ${{U}}\\,\\text{V}$.",
+   "kysymys": "Mikä on vastuksen teho?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U={{U}}\\,\\text{V}$ ja $R={{R}}\\,\\Omega$. Kysytty: teho $P$.",
+    "**Periaate.** Teho on jännitteen ja virran tulo, ja virta saadaan Ohmin laista.",
+    "**Kaava.** $P=UI$ ja $I=\\dfrac{U}{R}$, joten $P=\\dfrac{U^2}{R}$.",
+    "**Muunnos.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $P=\\dfrac{ ({{U}}\\,\\text{V})^2 }{ {{R}}\\,\\Omega }$",
+    "**Vastaus.** $P={{a}}\\,\\text{W}$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** Samalla jännitteellä pienempi resistanssi antaa suuremman tehon."
+   ]
+  },
+  "resistanssi": {
+   "tilanne": "Lämmitysvastuksen teho on ${{P}}\\,\\text{W}$, kun sen jännite on ${{U}}\\,\\text{V}$.",
+   "kysymys": "Mikä on vastuksen resistanssi?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{W}$ ja $U={{U}}\\,\\text{V}$. Kysytty: resistanssi $R$.",
+    "**Periaate.** Teho riippuu jännitteestä ja resistanssista.",
+    "**Kaava.** $P=\\dfrac{U^2}{R}$, josta $R=\\dfrac{U^2}{P}$.",
+    "**Muunnos.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $R=\\dfrac{ ({{U}}\\,\\text{V})^2 }{ {{P}}\\,\\text{W} }$",
+    "**Vastaus.** $R={{a}}\\,\\Omega$. Lähtöarvojen mukaan vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Järkevyys.** $\\text{V}^2:\\text{W}=\\Omega$, joten yksikkö on oikea."
+   ]
+  }
+ },
+ "virheet": {
+  "virrasta-ei-nelio": "Virta jäi neliöimättä: $P=RI^2$.",
+  "jannitteesta-ei-nelio": "Tämä on virta. Jännite pitää neliöidä: $P=U^2:R$.",
+  "resistanssi-ei-nelio": "Jännite jäi neliöimättä: $R=U^2:P$.",
+  "resistanssi-vaarin": "Osamäärä on väärin päin: $R=U^2:P$."
+ }
+}

@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "nimi": "Heat of a change of state",
+ "variantit": {
+  "olomuoto-sulaminen-q": {
+   "tilanne": {
+    "jaapala": "Ice cubes with the total mass ${{m}}\\,\\text{g}$ melt at their melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "jaalohkare": "An ice block has the mass ${{m}}\\,\\text{g}$ and melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "lumi": "An ice ball of mass ${{m}}\\,\\text{g}$ melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+   },
+   "kysymys": "Calculate the heat transferred to the ice in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $s={{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$, $m={{m}}\\,\\text{g}$. Asked: the heat $Q$ in $\\text{kJ}$.",
+    "**Principle.** When a substance melts at its melting point, the heat transferred to it is directly proportional to its mass. The specific heat of fusion $s$ tells how much heat is needed to melt one kilogram. The temperature does not change during melting.",
+    "**Formula.** $Q=sm$",
+    "**Conversions.** $s$ is in $\\text{kJ/kg}$, so the mass is converted to kilograms: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, so $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$.",
+    "**Substitution.** $Q={{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}$",
+    "**Answer.** $Q={{a}}\\,\\text{kJ}$. The number of the mass has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: less than a kilogram of ice takes less than $ {{s}}\\,\\text{kJ}$, because melting one kilogram takes $ {{s}}\\,\\text{kJ}$. The answer ${{a}}\\,\\text{kJ}$ is smaller than this."
+   ]
+  },
+  "olomuoto-hoyrystyminen-q": {
+   "tilanne": {
+    "kiuas": "Water of mass ${{m}}\\,\\text{g}$ thrown on a sauna stove vaporises at its boiling point. The specific heat of vaporisation of water is $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "keitto": "Boiling water of mass ${{m}}\\,\\text{g}$ vaporises in a pot at its boiling point. The specific heat of vaporisation of water is $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "kuivuu": "Water of mass ${{m}}\\,\\text{g}$ vaporises on a hot plate at its boiling point. The specific heat of vaporisation of water is $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+   },
+   "kysymys": "Calculate the heat transferred to the water in $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$, $m={{m}}\\,\\text{g}$. Asked: the heat $Q$ in $\\text{kJ}$.",
+    "**Principle.** When a liquid vaporises at its boiling point, the heat transferred to it is directly proportional to its mass. The specific heat of vaporisation $r$ tells how much heat is needed to vaporise one kilogram. The temperature does not change during vaporisation.",
+    "**Formula.** $Q=rm$",
+    "**Conversions.** $r$ is in $\\text{kJ/kg}$, so the mass is converted to kilograms: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, so $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$.",
+    "**Substitution.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}$",
+    "**Answer.** $Q={{a}}\\,\\text{kJ}$. The number of the mass has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: less than a kilogram of water takes less than $ {{r}}\\,\\text{kJ}$. Vaporising takes far more heat than melting: the answer ${{a}}\\,\\text{kJ}$ is about $6.8$ times the heat needed to melt the same mass."
+   ]
+  },
+  "olomuoto-hoyrystyminen-mj": {
+   "tilanne": {
+    "kattila": "Water of mass ${{m}}\\,\\text{kg}$ vaporises in a steam boiler at its boiling point. The specific heat of vaporisation of water is $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "teollisuus": "Water of mass ${{m}}\\,\\text{kg}$ vaporises in an industrial evaporator at its boiling point. The specific heat of vaporisation of water is $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "pyykki": "Water of mass ${{m}}\\,\\text{kg}$ evaporates from laundry in a dryer. Assume that it vaporises at the boiling point. The specific heat of vaporisation of water is $ {{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+   },
+   "kysymys": "Calculate the heat transferred to the water in $\\text{MJ}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$, $m={{m}}\\,\\text{kg}$. Asked: the heat $Q$ in $\\text{MJ}$.",
+    "**Principle.** When a liquid vaporises at its boiling point, the heat transferred to it is directly proportional to its mass. The specific heat of vaporisation $r$ tells how much heat is needed to vaporise one kilogram. The temperature does not change during vaporisation.",
+    "**Formula.** $Q=rm$",
+    "**Conversions.** The result comes out in kilojoules. The answer is asked in megajoules: $1\\,\\text{MJ}=1000\\,\\text{kJ}$, so the kilojoules are divided by $1000$.",
+    "**Substitution.** $Q={{r}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}\\cdot{{m}}\\,\\text{kg}={{r}}\\cdot{{m}}\\,\\text{kJ}=\\dfrac{ {{r}}\\cdot{{m}} }{1000}\\,\\text{MJ}$",
+    "**Answer.** $Q={{a}}\\,\\text{MJ}$. The number of the mass has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: about $2.26\\,\\text{MJ}$ is needed per kilogram, so ${{m}}\\,\\text{kg}$ takes about ${{m}}\\cdot2.26\\,\\text{MJ}$, that is ${{a}}\\,\\text{MJ}$."
+   ]
+  },
+  "olomuoto-sulaminen-m": {
+   "tilanne": {
+    "jaahdytys": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to ice, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "jaatikko": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to an ice block, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$.",
+    "jaakaappi": "The heat ${{Q}}\\,\\text{kJ}$ is transferred to ice cubes, and the ice melts at its melting point. The specific heat of fusion of ice is $ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$."
+   },
+   "kysymys": "Calculate the mass of the ice that melts in $\\text{g}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $Q={{Q}}\\,\\text{kJ}$, $s={{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}}$. Asked: the mass $m$ in $\\text{g}$.",
+    "**Principle.** When a substance melts at its melting point, the heat transferred to it is directly proportional to its mass. The specific heat of fusion $s$ tells how much heat is needed to melt one kilogram. The temperature does not change during melting.",
+    "**Formula.** $Q=sm\\;\\Rightarrow\\;m=\\dfrac{Q}{s}$",
+    "**Conversions.** The heat and $s$ both use kilojoules, so the mass comes out in kilograms. The answer is asked in grams: $1\\,\\text{kg}=1000\\,\\text{g}$.",
+    "**Substitution.** $m=\\dfrac{ {{Q}}\\,\\text{kJ} }{ {{s}}\\,\\dfrac{\\text{kJ}}{\\text{kg}} }=\\dfrac{ {{Q}} }{ {{s}} }\\,\\text{kg}=\\dfrac{ {{Q}} }{ {{s}} }\\cdot1000\\,\\text{g}$",
+    "**Answer.** $m={{a}}\\,\\text{g}$. The number of the heat has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: each kilogram takes $ {{s}}\\,\\text{kJ}$, so the heat ${{Q}}\\,\\text{kJ}$ melts less than a kilogram. Calculated back, $sm=\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{s}}\\,\\text{kJ/kg}\\approx{{Q}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "olomuoto-sulaminen-q-ei-kilo": "The mass is still in grams. When $s$ is in $\\text{kJ/kg}$, the mass is converted to kilograms by dividing by $1000$.",
+  "olomuoto-sulaminen-q-kerroin-vaarin": "The factor $1000$ went the wrong way. Grams are converted to kilograms by dividing by $1000$, not by multiplying.",
+  "olomuoto-hoyrystyminen-q-ei-kilo": "The mass is still in grams. When $r$ is in $\\text{kJ/kg}$, the mass is converted to kilograms by dividing by $1000$.",
+  "olomuoto-hoyrystyminen-q-kerroin-vaarin": "The factor $1000$ went the wrong way. Grams are converted to kilograms by dividing by $1000$, not by multiplying.",
+  "olomuoto-hoyrystyminen-mj-ei-mega": "The result is in kilojoules. The answer is asked in megajoules, so the number is divided by $1000$: $1\\,\\text{MJ}=1000\\,\\text{kJ}$.",
+  "olomuoto-hoyrystyminen-mj-kerroin-vaarin": "The factor $1000$ went the wrong way. Kilojoules are converted to megajoules by dividing by $1000$, not by multiplying.",
+  "olomuoto-sulaminen-m-ei-grammoja": "The result is in kilograms. The answer is asked in grams, so the number is multiplied by $1000$: $1\\,\\text{kg}=1000\\,\\text{g}$.",
+  "olomuoto-sulaminen-m-kaanteinen": "The ratio is upside down. The mass is the heat divided by the specific heat of fusion, not the other way round: $m=Q/s$."
+ }
+}

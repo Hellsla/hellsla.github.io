@@ -1,0 +1,107 @@
+{
+ "v": 1,
+ "nimi": "A wave from a graph",
+ "variantit": {
+  "nopeus": {
+   "tilanne": {
+    "*": "The graph is a snapshot of a rope carrying a wave. The frequency of the wave is ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "What is the speed of the wave?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Asked: the speed $v$",
+    "**Principle.** The wavelength $\\lambda$ is the distance between two successive crests. Read it from the graph and use the wave equation.",
+    "**Formula.** $v=f\\lambda$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The units fit: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m, 2.0 m and 3.5 m."
+  },
+  "nopeus-b": {
+   "tilanne": {
+    "*": "The graph is a snapshot of a rope carrying a wave. The frequency of the wave is ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "What is the speed of the wave?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Asked: the speed $v$",
+    "**Principle.** The wavelength $\\lambda$ is the distance between two successive crests. Read it from the graph and use the wave equation.",
+    "**Formula.** $v=f\\lambda$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The units fit: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m and 2.5 m."
+  },
+  "nopeus-c": {
+   "tilanne": {
+    "*": "The graph is a snapshot of a rope carrying a wave. The frequency of the wave is ${{f}}\\,\\text{Hz}$."
+   },
+   "kysymys": "What is the speed of the wave?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{m}$, $f={{f}}\\,\\text{Hz}$. Asked: the speed $v$",
+    "**Principle.** The wavelength $\\lambda$ is the distance between two successive crests. Read it from the graph and use the wave equation.",
+    "**Formula.** $v=f\\lambda$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The units fit: $1\\,\\text{Hz}\\cdot1\\,\\text{m}=1\\,\\text{m/s}$"
+   ],
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m and 3.0 m."
+  },
+  "taajuus": {
+   "tilanne": {
+    "*": "The graph is a snapshot of a rope carrying a wave. The speed of the wave is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "What is the frequency of the wave?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Asked: the frequency $f$",
+    "**Principle.** The wavelength $\\lambda$ is the distance between two successive crests. Read it from the graph and use the wave equation.",
+    "**Formula.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The units fit: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m, 2.0 m and 3.5 m."
+  },
+  "taajuus-b": {
+   "tilanne": {
+    "*": "The graph is a snapshot of a rope carrying a wave. The speed of the wave is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "What is the frequency of the wave?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Asked: the frequency $f$",
+    "**Principle.** The wavelength $\\lambda$ is the distance between two successive crests. Read it from the graph and use the wave equation.",
+    "**Formula.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The units fit: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m and 2.5 m."
+  },
+  "taajuus-c": {
+   "tilanne": {
+    "*": "The graph is a snapshot of a rope carrying a wave. The speed of the wave is ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "What is the frequency of the wave?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Asked: the frequency $f$",
+    "**Principle.** The wavelength $\\lambda$ is the distance between two successive crests. Read it from the graph and use the wave equation.",
+    "**Formula.** $v=f\\lambda$, $f=\\dfrac{v}{\\lambda}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Answer.** $f={{a}}\\,\\text{Hz}$. The value read from the picture has two significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The units fit: $(1\\,\\text{m/s}):(1\\,\\text{m})=1\\,\\text{Hz}$"
+   ],
+   "kuva_alt": "Displacement y (cm) of the rope against position x (m) from zero to four metres, a sine wave. The crests, at a height of 4 cm, are at 0.5 m and 3.0 m."
+  }
+ },
+ "virheet": {
+  "puolikas": "The wavelength runs from a crest to the next crest. Crest to trough is only half of it.",
+  "jaettu": "The wave equation is $v=f\\lambda$: multiply the frequency by the wavelength.",
+  "kerrottu": "Solve first: $f=v/\\lambda$, the speed divided by the wavelength."
+ }
+}

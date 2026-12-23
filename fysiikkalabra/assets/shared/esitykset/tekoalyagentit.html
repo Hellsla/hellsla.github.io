@@ -1,7 +1,7 @@
 <!doctype html>
-<html lang="fi" data-kalvot="notes" data-fi-title="Funktio, LLM, agentit ja harness" data-en-title="Function, LLM, agents and harness" data-fi-description="Esitys: miten laskukone, joka kääntää luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse. Funktio, kielimalli, agentti ja harness." data-en-description="Presentation: how a calculator that turns one number into another became a system that does the work itself. Function, language model, agent and harness." data-fi-kortti="Funktiosta kielimalliin, agenttiin ja harnessiin: kuka päättää askeleet." data-en-kortti="From a function to a language model, an agent and a harness: who decides the steps." data-fi-kysymys="Mikä erottaa funktion, kielimallin, agentin ja harnessin toisistaan?" data-en-kysymys="What separates a function, a language model, an agent and a harness?" data-fi-yleisö="Opettajat ja tekoälystä kiinnostuneet" data-en-yleisö="Teachers and anyone interested in AI" data-kesto="30" data-ryhma="3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<html lang="fi" data-kalvot="notes" data-fi-title="Funktio, LLM, agentit ja harness" data-en-title="Function, LLM, agents and harness" data-fi-description="Esitys: miten laskukone, joka muuttaa luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse. Funktio, kielimalli, agentti ja harness." data-en-description="Presentation: how a calculator that turns one number into another became a system that does the work itself. Function, language model, agent and harness." data-fi-kortti="Funktiosta kielimalliin, agenttiin ja harnessiin: kuka päättää askeleet." data-en-kortti="From a function to a language model, an agent and a harness: who decides the steps." data-fi-kysymys="Mikä erottaa funktion, kielimallin, agentin ja harnessin toisistaan?" data-en-kysymys="What separates a function, a language model, an agent and a harness?" data-fi-yleisö="Opettajat ja tekoälystä kiinnostuneet" data-en-yleisö="Teachers and anyone interested in AI" data-kesto="30" data-ryhma="3"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#f7f3ec"><meta name="robots" content="noindex">
-<meta name="description" content="Esitys: miten laskukone, joka kääntää luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse. Funktio, kielimalli, agentti ja harness.">
+<meta name="description" content="Esitys: miten laskukone, joka muuttaa luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse. Funktio, kielimalli, agentti ja harness.">
 <title>Ruukkilabra | Funktio, LLM, agentit ja harness</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png">
 <link rel="stylesheet" href="kalvot.css">
@@ -84,6 +84,7 @@
 .ridedot{offset-path:path("M30 230 C90 240 120 90 190 90 C260 90 270 230 340 220 C410 210 420 60 490 70 C560 80 580 240 640 200 L670 170");offset-distance:0%}
 .notes{display:none}
 .callout{margin-top:.6em}.fig figcaption{margin-bottom:.4em}
+@media (min-width:760px){#agentit-pystyvat-yha .stairs .card:nth-child(2){padding-top:1.2em}#agentit-pystyvat-yha .stairs .card:nth-child(3){padding-top:1.6em}#agentit-pystyvat-yha .kpi{font-size:1.4em!important}#agentit-pystyvat-yha .lead{font-size:1.05em}#agentit-pystyvat-yha .callout{font-size:.82em}#agentit-pystyvat-yha .main{gap:.6em}}
 </style>
 <script>document.documentElement.className+=' js'</script>
 </head><body>
@@ -96,10 +97,10 @@
  <div class="main">
   <p class="eyebrow"><l-t lang="fi">Tekoäly selitettynä</l-t><l-t lang="en">AI explained</l-t></p>
   <h1><l-t lang="fi">Funktio + LLM<br>+ Agentit + Harness</l-t><l-t lang="en">Function + LLM<br>+ Agents + Harness</l-t></h1>
-  <p class="lead" style="max-width:34em"><l-t lang="fi">Miten laskukone, joka kääntää luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse.</l-t><l-t lang="en">How a calculator that turns one number into another became a system that does the work itself.</l-t></p>
+  <p class="lead" style="max-width:34em"><l-t lang="fi">Miten laskukone, joka muuttaa luvun toiseksi, muuttui järjestelmäksi, joka tekee työtä itse.</l-t><l-t lang="en">How a calculator that turns one number into another became a system that does the work itself.</l-t></p>
   <ul class="chips" style="margin-top:.4em"><li class=""><l-t lang="fi">Funktio</l-t><l-t lang="en">Function</l-t></li><li class="">LLM</li><li class=""><l-t lang="fi">Agentti</l-t><l-t lang="en">Agent</l-t></li><li class="">Harness</li></ul>
  </div>
- <aside class="notes"><l-t lang="fi">Neljä osaa: funktio, kielimalli (LLM), agentti ja harness. Kulkulanka: jokainen osa lisää edelliseen yhden asian.</l-t><l-t lang="en">Four parts: function, language model (LLM), agent and harness. The thread: each part adds one thing to the one before.</l-t></aside>
+ <aside class="notes"><l-t lang="fi">Neljä osaa: funktio, kielimalli (LLM), agentti ja harness. Punainen lanka: jokainen osa lisää edelliseen yhden asian.</l-t><l-t lang="en">Four parts: function, language model (LLM), agent and harness. The thread: each part adds one thing to the one before.</l-t></aside>
 </section>
 
 <!-- 2 -->
@@ -113,7 +114,7 @@
    <div class="card f" data-f="b"><h3><span class="num">3</span><l-t lang="fi">Agentti</l-t><l-t lang="en">Agent</l-t></h3><p class="small"><l-t lang="fi">Malli valitsee itse askeleet ja käyttää työkaluja.</l-t><l-t lang="en">The model chooses the steps itself and uses tools.</l-t></p></div>
    <div class="card f" data-f="b"><h3><span class="num">4</span>Harness</h3><p class="small"><l-t lang="fi">Ohjelmisto mallin ympärillä: työkalut, silmukka, muisti, rajat, valvonta.</l-t><l-t lang="en">Software around the model: tools, loop, memory, limits, oversight.</l-t></p></div>
   </div>
-  <p class="callout hotc f" data-f="c"><l-t lang="fi">Kulkulanka: kuka päättää askeleet — ihminen etukäteen vai malli itse?</l-t><l-t lang="en">The thread: who decides the steps — a person in advance, or the model itself?</l-t></p>
+  <p class="callout hotc f" data-f="c"><l-t lang="fi">Punainen lanka: kuka päättää askeleet — ihminen etukäteen vai malli itse?</l-t><l-t lang="en">The thread: who decides the steps — a person in advance, or the model itself?</l-t></p>
  </div>
  <aside class="notes"><l-t lang="fi">Esitellään neljä askelta. Jokaiseen palataan omalla kalvollaan.</l-t><l-t lang="en">The four steps are introduced; each returns on its own slide.</l-t></aside>
 </section>
@@ -188,12 +189,12 @@
 <!-- 6 -->
 <section class="slide" id="kielimalli-on-funktio">
  <p class="eyebrow"><l-t lang="fi">01 / Säännöistä malleihin</l-t><l-t lang="en">01 / From rules to models</l-t></p>
- <h2><l-t lang="fi">Kielimalli on funktio tekstistä tekstiin</l-t><l-t lang="en">A language model is a function from text to text</l-t></h2>
+ <h2><l-t lang="fi">Kielimalli on funktio tekstistä tekstiksi</l-t><l-t lang="en">A language model is a function from text to text</l-t></h2>
  <p class="lead"><l-t lang="fi">Se arvaa, mikä sana tulee seuraavaksi. Tuhansia kertoja peräkkäin.</l-t><l-t lang="en">It guesses which word comes next. Thousands of times in a row.</l-t></p>
  <div class="cols c46 top-al" style="align-items:center">
   <div class="stack">
    <ul class="chips" style="font-size:1.05em"><li class="pop" style="--i:0"><l-t lang="fi">Opettaja</l-t><l-t lang="en">The teacher</l-t></li><li class="pop" style="--i:1"><l-t lang="fi">jakoi</l-t><l-t lang="en">handed out</l-t></li><li class="pop" style="--i:2"><l-t lang="fi">kokeet</l-t><l-t lang="en">the tests</l-t></li><li class="pop" style="--i:3"><l-t lang="fi">ja</l-t><l-t lang="en">and</l-t></li><li class="pop" style="--i:4"><l-t lang="fi">oppilaat</l-t><l-t lang="en">the students</l-t></li><li class="blinkq" style="background:var(--hot-soft);border:1.5px dashed var(--hot)">?</li></ul>
-   <p class="small muted f"><l-t lang="fi">Malli lukee kaiken sanoista tähän asti ja antaa todennäköisyyden jokaiselle mahdolliselle seuraavalle sanalle. Malli ei tiedä vaan arvioi todennäköisyyksiä: sana arvotaan jakaumasta, joten sama syöte voi antaa eri vastauksen.</l-t><l-t lang="en">The model reads everything so far and gives a probability to every possible next word. The model does not know but estimates probabilities: the word is drawn from the distribution, so the same input can give a different answer.</l-t></p>
+   <p class="small muted f"><l-t lang="fi">Malli lukee koko tähänastisen tekstin ja antaa todennäköisyyden jokaiselle mahdolliselle seuraavalle sanalle. Malli ei tiedä vaan arvioi todennäköisyyksiä: sana arvotaan jakaumasta, joten sama syöte voi antaa eri vastauksen.</l-t><l-t lang="en">The model reads everything so far and gives a probability to every possible next word. The model does not know but estimates probabilities: the word is drawn from the distribution, so the same input can give a different answer.</l-t></p>
   </div>
   <figure class="fig"><svg class="dg" viewBox="0 0 520 190" role="img" aria-label="Palkit seuraavan sanan todennäköisyyksistä: 38 prosenttia, 20, 12 ja muut 30 prosenttia." data-fi-aria-label="Palkit seuraavan sanan todennäköisyyksistä: 38 prosenttia, 20, 12 ja muut 30 prosenttia." data-en-aria-label="Bars for the probabilities of the next word: 38 percent, 20, 12 and others 30 percent.">
    <g font-size="19"><text x="0" y="31"><tspan class="L" lang="fi">aloittivat</tspan><tspan class="L" lang="en">started</tspan></text><text x="0" y="81"><tspan class="L" lang="fi">olivat</tspan><tspan class="L" lang="en">were</tspan></text><text x="0" y="131"><tspan class="L" lang="fi">kirjoittivat</tspan><tspan class="L" lang="en">wrote</tspan></text><text x="0" y="181"><tspan class="L" lang="fi">muut</tspan><tspan class="L" lang="en">others</tspan></text></g>
@@ -262,7 +263,7 @@
   <p class="callout hotc f" data-f="c"><l-t lang="fi">Käyttäjä voi nyt kuvata tavoitteen omalla kielellään — ja tavoite pitää muuttaa toiminnaksi.</l-t><l-t lang="en">The user can now describe the goal in their own language — and the goal still has to be turned into action.</l-t></p>
  </div>
  <p class="src"><l-t lang="fi">Karpathy, A. (2023), viesti Twitterissä (nyk. X) 24.1.: ”The hottest new programming language is English.” Esimerkkikoodit havainnollisia.</l-t><l-t lang="en">Karpathy, A. (2023), post on Twitter (now X), 24 January: “The hottest new programming language is English.” The code examples are illustrative.</l-t></p>
- <aside class="notes"><l-t lang="fi">Jokainen uusi kerros on tuonut kirjoittamisen lähemmäs ajattelutapaa. Napsauta alhaalta ylöspäin: konekieli, assembly, ohjelmointikielet, luonnollinen kieli. Kielimallit lisäävät ylimmän kerroksen: ihminen kirjoittaa omalla kielellään.</l-t><l-t lang="en">Each new layer has brought writing closer to the way we think. Click from the bottom up: machine code, assembly, programming languages, natural language. Language models add the top layer: the person writes in their own language.</l-t></aside>
+ <aside class="notes"><l-t lang="fi">Jokainen uusi kerros on tuonut kirjoittamisen lähemmäs ajattelutapaa. Ensin kolme vanhaa kerrosta alhaalta ylöspäin: konekieli, assembly, ohjelmointikielet. Napsauta: luonnollinen kieli. Kielimallit lisäävät ylimmän kerroksen: ihminen kirjoittaa omalla kielellään.</l-t><l-t lang="en">Each new layer has brought writing closer to the way we think. First the three older layers, bottom up: machine code, assembly, programming languages. Click: natural language. Language models add the top layer: the person writes in their own language.</l-t></aside>
 </section>
 
 <!-- 10 -->
@@ -350,10 +351,10 @@
    <div class="card f" data-f="a"><p class="kpi" style="font-size:1.8em"><l-t lang="fi">minuutteja</l-t><l-t lang="en">minutes</l-t></p><h3>2023</h3><p class="small"><l-t lang="fi">Muutaman minuutin tehtävät onnistuvat.</l-t><l-t lang="en">Tasks of a few minutes succeed.</l-t></p></div>
    <div class="card f" data-f="b"><p class="kpi" style="font-size:1.8em"><l-t lang="fi">noin tunti</l-t><l-t lang="en">about an hour</l-t></p><h3><l-t lang="fi">alkuvuosi 2025</l-t><l-t lang="en">early 2025</l-t></h3><p class="small"><l-t lang="fi">Noin tunnin mittaiset tehtävät, ja kasvu on jatkunut.</l-t><l-t lang="en">Tasks about an hour long, and the growth has continued.</l-t></p></div>
   </div>
-  <p class="callout hotc f" data-f="c"><l-t lang="fi">METR:n maaliskuun 2025 arvion mukaan tehtävän pituus kaksinkertaistui <b>noin seitsemän kuukauden välein</b> (2019–2025). Luku koskee ohjelmointi- ja tutkimustehtäviä ja 50 %:n onnistumista, ei kaikkea työtä. Myöhemmät päivitykset ovat arvioineet kasvun nopeammaksi.</l-t><l-t lang="en">METR's March 2025 estimate: the task length doubled <b>about every seven months</b> (2019–2025). It covers software and research tasks and a 50 % success rate, not all work. Later updates have estimated faster growth.</l-t></p>
+  <p class="callout hotc f" data-f="c"><l-t lang="fi">METR:n maaliskuun 2025 arvion mukaan tehtävän pituus kaksinkertaistui <b>noin seitsemän kuukauden välein</b> (2019–2025). Luku koskee ohjelmointi- ja tutkimustehtäviä ja 50 %:n onnistumista, ei kaikkea työtä. Myöhemmät päivitykset ovat arvioineet kasvun nopeammaksi.</l-t><l-t lang="en">METR's March 2025 estimate: the task length doubled <b>about every seven months</b> (2019–2025). It covers software and research tasks and a 50% success rate, not all work. Later updates have estimated faster growth.</l-t></p>
  </div>
  <p class="src"><l-t lang="fi">Kwa ym. (METR, 2025), <i>Measuring AI Ability to Complete Long Tasks</i>. Mittari: tehtävän pituus ihmisen työaikana, jonka tekoäly saa valmiiksi puolessa yrityksistä METR:n ohjelmointi- ja tutkimustehtävissä.</l-t><l-t lang="en">Kwa et al. (METR, 2025), <i>Measuring AI Ability to Complete Long Tasks</i>. The measure: the length of a task, in human working time, that the AI completes in half of the attempts, on METR's software and research tasks.</l-t></p>
- <aside class="notes"><l-t lang="fi">Mittari on aika, jonka ihminen tarvitsisi tehtävään ja jonka tekoäly hoitaa puolessa tapauksista (METR). Kortit nousevat kuin portaat. Pidemmät tehtävät tarkoittavat enemmän vaiheita ja enemmän tilaisuuksia mennä pieleen. Siksi mallin ympärille tarvitaan rakenne. Tarkista METR:n tuoreimmat luvut ennen esitystä.</l-t><l-t lang="en">The measure is the time a person would need for the task, which the AI completes in half of the attempts (METR). The cards rise like stairs. Longer tasks mean more steps and more chances for things to go wrong. That is why a structure is needed around the model. Check METR's latest figures before presenting.</l-t></aside>
+ <aside class="notes"><l-t lang="fi">Mittari on aika, jonka ihminen tarvitsisi tehtävään ja jonka tekoäly hoitaa puolessa tapauksista (METR). Kortit nousevat kuin portaat. Pidemmät tehtävät tarkoittavat enemmän vaiheita ja enemmän tilaisuuksia mennä pieleen. Siksi mallin ympärille tarvitaan rakenne. Luvut vanhenevat nopeasti; päivämäärä kertoo, mistä arviosta on kyse.</l-t><l-t lang="en">The measure is the time a person would need for the task, which the AI completes in half of the attempts (METR). The cards rise like stairs. Longer tasks mean more steps and more chances for things to go wrong. That is why a structure is needed around the model. These figures age quickly; the date tells which estimate is meant.</l-t></aside>
 </section>
 
 <!-- 14 -->
@@ -373,7 +374,7 @@
    </div>
   </div>
   <div class="stack">
-   <p class="lead" style="margin:0"><l-t lang="fi">Malli ehdottaa <b>siirrot</b>. Harness tekee kaiken muun.</l-t><l-t lang="en">The model proposes the <b>moves</b>. The harness does everything else.</l-t></p>
+   <p class="lead" style="margin:0"><l-t lang="fi">Malli ehdottaa <b>siirrot</b>. Harness toteuttaa, rajaa ja kirjaa ne.</l-t><l-t lang="en">The model proposes the <b>moves</b>. The harness carries them out, limits them and logs them.</l-t></p>
    <p class="small muted"><l-t lang="fi">Sama malli voi olla varovainen tai holtiton — riippuen siitä, mikä sen ympärillä on.</l-t><l-t lang="en">The same model can be careful or reckless, depending on what surrounds it.</l-t></p>
    <p class="callout hotc f" data-f="c"><l-t lang="fi">Toimintavapaus ei tarkoita rajattomia oikeuksia.</l-t><l-t lang="en">Freedom to act does not mean unlimited rights.</l-t></p>
   </div>
@@ -422,7 +423,7 @@
  </div>
  <p class="callout hotc f" data-f="b"><l-t lang="fi">Uskottava käyttäytyminen ei vielä todista, että simulaatio vastaa todellisuutta.</l-t><l-t lang="en">Plausible behaviour does not yet prove that the simulation matches reality.</l-t></p>
  <p class="src"><l-t lang="fi">Äänestys on keksitty esimerkkiajo, ei aito äänestys eikä ennuste.</l-t><l-t lang="en">The vote is a made-up example run, not a real vote and not a forecast.</l-t></p>
- <aside class="notes"><l-t lang="fi">Mallipohjainen agentti voi tuottaa uskottavan selityksen tai simuloidun päätöksen. Äänestys on fiktiivisten delegaatioiden esimerkkiajo, ei aito äänestys eikä ennuste. Napsauta tarkistuskysymykset yksi kerrallaan.</l-t><l-t lang="en">A model-based agent can produce a plausible explanation or a simulated decision. The vote is an example run of fictional delegations, not a real vote and not a forecast. Click the checking questions one at a time.</l-t></aside>
+ <aside class="notes"><l-t lang="fi">Mallipohjainen agentti voi tuottaa uskottavan selityksen tai simuloidun päätöksen. Äänestys on fiktiivisten delegaatioiden esimerkkiajo, ei aito äänestys eikä ennuste. Napsauta: tarkistuskysymykset näkyviin ja sitten johtopäätös.</l-t><l-t lang="en">A model-based agent can produce a plausible explanation or a simulated decision. The vote is an example run of fictional delegations, not a real vote and not a forecast. Click: the checking questions appear, then the conclusion.</l-t></aside>
 </section>
 
 <!-- 17 -->
@@ -436,7 +437,7 @@
   <div class="eqrow f" data-f="b" style="margin-left:4.2em"><p class="box2 dk"><l-t lang="fi">Agentti</l-t><l-t lang="en">Agent</l-t></p><p><l-t lang="fi">LLM + työkalut + silmukka: <b>malli päättää askeleet</b></l-t><l-t lang="en">LLM + tools + loop: <b>the model decides the steps</b></l-t></p></div>
   <div class="eqrow f" data-f="c" style="margin-left:5.6em"><p class="box2 hot">Harness</p><p><l-t lang="fi">ohjelmisto mallin ympärillä: työkalut, silmukka, muisti, rajat, ihmisen hyväksyntä, valvonta</l-t><l-t lang="en">software around the model: tools, loop, memory, limits, human approval, oversight</l-t></p></div>
  </div>
- <aside class="notes"><l-t lang="fi">Kertaus portaina, napsauta askel kerrallaan. Jokainen porras lisää yhden asian. Funktiosta tulee kielimalli, kielimallille lisätään työkalut, silmukan avulla siitä tulee agentti, ja harness on koko ympäristö, joka tekee agentista turvallisemman ja hyödyllisemmän.</l-t><l-t lang="en">A recap as stairs; click one step at a time. Each step adds one thing. A function becomes a language model, the language model gets tools, a loop makes it an agent, and the harness is the whole environment that makes the agent safer and more useful.</l-t></aside>
+ <aside class="notes"><l-t lang="fi">Kertaus portaina: kaksi porrasta, taas kaksi ja lopuksi harness. Jokainen porras lisää yhden asian. Funktiosta tulee kielimalli, kielimallille lisätään työkalut, silmukan avulla siitä tulee agentti, ja harness on koko ympäristö, joka tekee agentista turvallisemman ja hyödyllisemmän.</l-t><l-t lang="en">A recap as stairs: two steps, two more, then the harness. Each step adds one thing. A function becomes a language model, the language model gets tools, a loop makes it an agent, and the harness is the whole environment that makes the agent safer and more useful.</l-t></aside>
 </section>
 
 <!-- 18 -->
