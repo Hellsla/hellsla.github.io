@@ -4,6 +4,7 @@ are the page figures' own (figures.py)."""
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, SAND_LIGHT, IRON, GLASS, COLD_LIGHT, WATER, WATER_LIGHT, METAL_EDGE, n
 from fbd import FBD, ground, FORCE
 from herolib import grad
@@ -26,7 +27,7 @@ def suunta():
     """The page's figure with more room between the word and the condition on the right, and no label broken in two."""
     svg = page.suunta()
     for word in ("venytetty", "lepopituus", "puristettu"):
-        m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{%s\})' % word, svg)
+        m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{%s\})' % re.escape(figlib.TEXTS.get(word, word)), svg)
         assert m, word
         svg = svg[:m.start(1)] + f"{float(m[1]) - 10:g}" + svg[m.end(1):]
     for cond in ("x &gt; 0", "x = 0", "x &lt; 0", "x > 0", "x < 0"):

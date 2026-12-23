@@ -1,0 +1,16 @@
+{
+ "Lankku kahden maalauspukin päällä, maalipurkki ulokkeella. Alla lankun ja purkin voimakuvio: painot alas ja tukivoimat ylös.": "A plank on two trestles, a paint tin on the overhang. Below, the free-body diagram of the plank: its weight G and the force F_k of the tin downwards, the support forces upwards.",
+ "Tukivoimat N1 ja N2 ovat yhtä pitkät, kumpikin puolet painon G nuolesta.": "The support forces N1 and N2 are equally long, each half of the arrow of the weight G.",
+ "Keskikohtaa lähempänä olevan tuen voima N2 on pidempi kuin N1; yhdessä paino G:n pituiset.": "The force N2 of the support closer to the middle is longer than N1; together they are as long as the weight G.",
+ "Kauempana keskikohdasta olevan tuen voima N1 on pidempi kuin N2; yhdessä paino G:n pituiset.": "The force N1 of the support farther from the middle is longer than N2; together they are as long as the weight G.",
+ "Tukivoimat ovat yhtä pitkät ja kumpikin pidempi kuin puolet painon nuolesta.": "The support forces are equally long and each is longer than half of the arrow of the weight.",
+ "Viivain kahdesti: samalla suoralla vastakkaiset voimat eivät kierrä; eri suorilla vaikuttavat vastakkaiset voimat kiertävät viivainta.": "A ruler twice: opposite forces on the same line do not turn it; opposite forces on different lines turn the ruler.",
+ "Lankku yhden tuen päällä kahdesti: tuki keskellä painopisteen alla, lankku pysyy vaakasuorassa; tuki sivussa, lankku kiertyy.": "A plank on one support twice: with the support in the middle, below the centre of mass, the plank stays level; with the support off to one side, the plank rotates.",
+ "pysyy vaakasuorassa": "stays level",
+ "Ikkunanpesijän lava riippuu päistään kahden pystysuoran köyden varassa talon seinän edessä. Pesijä seisoo lavalla lähellä oikeaa päätä.": "A window cleaner's platform hangs from two vertical ropes at its ends, in front of the wall of a house. The cleaner stands on the platform close to the right end.",
+ "Voimakuvio: lavaan vaikuttavat lavan paino G keskellä, pesijän voima F alas lähellä oikeaa päätä sekä köysien jännitysvoimat ylös päissä. Oikean köyden voima T2 on suurempi kuin vasemman T1.": "Free-body diagram: on the platform act its weight G in the middle, the force F of the cleaner downwards close to the right end and the tensions of the ropes upwards at the ends. The force T2 of the right rope is larger than the force T1 of the left one.",
+ "Lankku kahden tuen päällä ja laatikko oikealla puolella.": "A plank on two supports and a box on the right side.",
+ "Kaksi kantajaa kantaa 4,00 m pitkää hirttä. A on etupäässä ja B 1,00 m:n päässä takapäästä.": "Two people carry a 4.00 m long log. A is at the front end and B is 1.00 m from the back end.",
+ "Kantaja B on siirtynyt hirren takapäähän: kantajat ovat hirren päissä.": "Carrier B has moved to the back end of the log: the carriers are at the ends of the log.",
+ "Voimakuvio: hirren paino G keskeltä alas ja kantajien yhtä suuret voimat ylös päissä.": "Free-body diagram: the weight G of the log downwards from the middle and the equal forces of the carriers upwards at the ends."
+}

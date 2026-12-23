@@ -5,6 +5,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, WATER, GOOD, GLASS, ALUMINIUM, METAL_EDGE, IRON, ICE_EDGE, n
 from fbd import VELOCITY
 
@@ -71,8 +72,8 @@ def law():
 
 def rope_ends():
     svg = _page("koysi")
-    svg = _move(svg, "ennen", dy=-14, every=True)
-    for word in ("kiint", "vapaa"):
+    svg = _move(svg, figlib.TEXTS.get("ennen", "ennen"), dy=-14, every=True)
+    for word in (figlib.TEXTS.get("kiinteä pää", "kiint"), figlib.TEXTS.get("vapaa pää", "vapaa")):
         svg = _move(svg, word, dy=-14)
     return crop(svg, 0, -18, 600, 398)
 

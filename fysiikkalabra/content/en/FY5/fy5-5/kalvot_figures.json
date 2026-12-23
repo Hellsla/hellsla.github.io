@@ -1,0 +1,15 @@
+{
+ "Vaihtoehto: suurempaan lohkareeseen vaikuttava voima on suurempi.": "Option: the force on the larger boulder is larger.",
+ "Vaihtoehto: pienempään lohkareeseen vaikuttava voima on suurempi.": "Option: the force on the smaller boulder is larger.",
+ "Vaihtoehto: kumpaankin lohkareeseen vaikuttaa yhtä suuri voima.": "Option: a force of the same magnitude acts on both boulders.",
+ "Vaihtoehto: vain pienempään lohkareeseen vaikuttaa voima.": "Option: a force acts only on the smaller boulder.",
+ "Kaavakuva, ei mittakaavassa: Maa vetää omenaa voimalla F1 kohti Maata, ja omena vetää Maata yhtä suurella voimalla F2 kohti omenaa.": "Schematic, not to scale: the Earth pulls the apple with a force F1 towards the Earth, and the apple pulls the Earth with an equally large force F2 towards the apple.",
+ "Maa, sen pinnalla seisova ihminen ja korkealla Maan yläpuolella oleva satelliitti, ei mittakaavassa. Etäisyys r mitataan Maan keskipisteestä: ihmisellä r on Maan säde R, satelliitilla R plus korkeus h.": "The Earth, a person standing on its surface and a satellite high above the Earth, not to scale. The distance r is measured from the centre of the Earth: for the person r is the radius R of the Earth, for the satellite R plus the height h.",
+ "ei mittakaavassa": "not to scale",
+ "Tilannekuva: omena putoaa Maan pinnan lähellä kohti Maan keskipistettä.": "View: an apple falls near the surface of the Earth towards the centre of the Earth.",
+ "Maa, massa ": "Earth, mass ",
+ "Voimakuvio: putoavaan omenaan vaikuttaa vain paino eli Maan gravitaatiovoima alaspäin.": "Free-body diagram: only its weight, that is, the gravitational force of the Earth, acts downwards on the falling apple.",
+ "voimakuvio": "free-body diagram",
+ "Satelliitti, massa 450 kilogrammaa, 800 kilometriä Maan pinnan yläpuolella; Maan säde R ja korkeus h, ei mittakaavassa.": "A satellite of mass 450 kilograms, 800 kilometres above the surface of the Earth; the radius R of the Earth and the height h, not to scale.",
+ "Voimakuvio: satelliittiin vaikuttaa vain Maan gravitaatiovoima kohti Maan keskipistettä, kuvassa alaspäin.": "Free-body diagram: only the gravitational force of the Earth acts on the satellite, towards the centre of the Earth, downwards in the figure."
+}

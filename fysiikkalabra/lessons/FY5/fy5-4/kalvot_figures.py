@@ -4,6 +4,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, RULE, ICE, ICE_EDGE, IRON, METAL_EDGE, ALUMINIUM, GOOD_LIGHT, SAND_LIGHT, GRAIN, n
 from fbd import FBD, ground, FORCE, VELOCITY, ACCEL
 
@@ -227,7 +228,7 @@ def _label(svg, tex, **attrs):
 
 def kaarre():
     """The page's figure with its two headings higher, clear of the road."""
-    svg = _label(_label(PAGE.kaarre(), "tilannekuva", dy=-20), "voimakuvio", dy=-20)
+    svg = _label(_label(PAGE.kaarre(), figlib.TEXTS.get("tilannekuva ylhäältä", "tilannekuva"), dy=-20), figlib.TEXTS.get("voimakuvio takaa", "voimakuvio"), dy=-20)
     return crop(svg, 0, -24, 600, 404)
 
 
