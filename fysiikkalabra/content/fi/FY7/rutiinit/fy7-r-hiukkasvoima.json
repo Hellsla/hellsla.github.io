@@ -48,7 +48,7 @@
     "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Sen suuruuteen vaikuttaa vain se nopeuden osa, joka on kohtisuorassa kenttää vastaan.",
     "**Kaava.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; B=\\dfrac{F}{|q|v\\sin\\alpha}$",
     "**Muunnokset.** Ei tarvita: arvot ovat SI-yksiköissä.",
-    "**Sijoitus.** $B=\\dfrac{ {{F}}\\,\\text{N}}{qv\\cdot\\sin {{al}}^\\circ}$, missä $qv={{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}$.",
+    "**Sijoitus.** $B=\\dfrac{ {{F}}\\,\\text{N}}{qv\\cdot\\sin {{al}}^\\circ}$, missä $qv={{q}}\\,\\text{C}$ $\\cdot\\;{{v}}\\,\\text{m/s}$.",
     "**Vastaus.** $B={{a}}\\,\\text{T}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Tällainen kenttä saadaan aikaan sähkömagneetilla tai voimakkaalla kestomagneetilla."
    ]

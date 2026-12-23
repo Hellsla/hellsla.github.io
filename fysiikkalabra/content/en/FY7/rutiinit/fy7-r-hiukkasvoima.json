@@ -48,7 +48,7 @@
     "**Principle.** The magnetic force acts only on a moving charge. Its size depends only on the part of the velocity that is perpendicular to the field.",
     "**Formula.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; B=\\dfrac{F}{|q|v\\sin\\alpha}$",
     "**Conversions.** None needed: the values are in SI units.",
-    "**Substitution.** $B=\\dfrac{ {{F}}\\,\\text{N}}{qv\\cdot\\sin {{al}}^\\circ}$, where $qv={{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}$.",
+    "**Substitution.** $B=\\dfrac{ {{F}}\\,\\text{N}}{qv\\cdot\\sin {{al}}^\\circ}$, where $qv={{q}}\\,\\text{C}$ $\\cdot\\;{{v}}\\,\\text{m/s}$.",
     "**Answer.** $B={{a}}\\,\\text{T}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** Such a field can be produced with an electromagnet or a strong permanent magnet."
    ]
