@@ -224,7 +224,8 @@ def push():
         else:
             page.wavy(f, 60, y, 356, y, 40, 16, HOT, 5, 22)
         length = 180 if mirror else 90
-        f.arrow(398, y, 398 + length, y, "#c92a2a", 9, 28)
+        f.arrow(377, y, 398 + length, y, "#c92a2a", 9, 28)     # the force starts on the body it acts on
+        f.circle(377, y, 8, "#c92a2a")
     f.tex(190, 40, r"\text{musta pinta}", "middle", INK, 34, 260)
     f.tex(450, 62, r"\overline{F}", "middle", "#c92a2a", 44, 80)
     f.tex(190, 242, r"\text{peili}", "middle", INK, 34, 200)
