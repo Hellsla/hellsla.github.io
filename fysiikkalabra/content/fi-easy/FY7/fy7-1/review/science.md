@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 7e60d7966acb8376
+CONTENT-HASH: 563f23020ab31b49
 
 ## Blocking
 
 ## Polish
-- lessons/FY7/fy7-1/lesson-answers.py:856 — the comment lists θ(24 cm) = 6,2°, but the script itself gives 6,6°. No text the student reads uses this value. — Change the comment to 6,6°.
+- inquiry.json:349 — "Kulma pohjoisesta on itäkomponentin ja pohjoiskomponentin suhde": the ratio is the tangent of the angle — "Kulman tangentti on itäkomponentin ja pohjoiskomponentin suhde".
+- inquiry.json:263 — "kokonaiskentän suuntaiseksi eli kenttäviivan suuntaiseksi": in exp-1 (Earth's field on) the needle does not follow the drawn lines, which are the magnet's own — "kokonaiskentän kenttäviivan suuntaiseksi".
+- lesson.md:86 — "Kuumenna rautaa riittävän kuumaksi" reads as an instruction to heat iron to 770 °C — "Kun rauta kuumennetaan riittävän kuumaksi, noin …".
+- lesson.md:113 — the caption says each filing turns along the field but not that it becomes magnetised, which is why it turns — "Jokainen pieni rautahippu magnetoituu ja kääntyy kentän suuntaan".
 
 ## Checked
-- sim.js diff against origin/main: only the drawing changed (wood texture, gradients and shadows on the magnet and compass, the up-arrows, the needle shading). H = 400 replaces p.height in the drawing only. magnetField, model, A, C, BH, the needle dynamics, the adapter, the controls and window.simState are unchanged.
-- Before and after captures (Earth off at φ = 90°; N pole west with the grid; start state): the N half of the needle is red and points along the total field. At φ = 90° with Earth off it points west, θ = −90°. The arrowheads on the field lines point away from N, the grid needles agree with the field, and Earth's field B_h points north. Nothing in the new graphics misleads.
-- I recomputed every number in one script with my own pole-model formulas: exp-1 B_m 30,0 / 15,5 / 9,15 / 2,87 µT and θ 65,0 / 47,9 / 33,2 / 11,6°; the ratio 10,45 (answer 10,4 ± 4 %, so the readout ratio 10,3 is accepted); exp-2 θ 90 / 13,3 / −90 / 166,7 / 90°. All agree with lesson-answers.py.
-- Kaava: B_h = 14,3 µT and B_v = 50,0 µT (52 µT, 74°). The pysähdy sum 50 µT. Figure vector-sum 24,4 µT at 55°. Example B_m = 14 tan 52° = 17,9 µT, rounded to 18 µT (two significant figures, justified). Its check, B_h/cos 52° = 22,7 µT, is right.
-- virhe: 22,8 µT and 52,1°, exactly one correct option. siirto: 37,6°, with the mistakes 55,0°, 59,0° and 52,4° each matched to its error. Exit ticket: 5000 µT, about 96. kertaus: 500 m.
-- pred-1 and pred-2: each has exactly one correct option, and every distractor's feedback gives the right reason (single pole goes as 1/d², the dipole's poles cancel, like poles repel).
-- Experiments: each locks the other parameters and varies only r or φ. The simState keys Bm and theta exist.
-- check-1 (Earth's S pole of the bar-magnet model sits near the geographic north pole) and the naming note agree with the theory and the summary. check-2: the figure shows like poles with no arrows, which matches the key.
-- Ferromagnetism and domains, the Curie temperature 770 °C, and no para- or diamagnetism, as the scope note requires.
-- The sim's boxes (model, calc) state the pole model, the 14 µT Earth value, that the compass does not disturb the field, and the damping.
+- My own two-pole model, one script: exp-1 B_m 30.0 / 15.5 / 9.15 / 2.87 µT and θ 65.0 / 47.9 / 33.2 / 11.6° at 10/12/14/20 cm; ratio 10.449 (stated 10.4; readouts 10.3, inside the tolerance).
+- Exp-2: θ = 90°, 13°, −90°, 167°, 90° at φ = 0°, 45°, 90°, 135°, 180°. Each experiment locks everything except the varied parameter, and simState gives `theta` and `Bm`.
+- Worked example 17.9 → 18 µT, total 22.7 µT; components 14.3 and 50.0 µT; formula figure 24.4 µT at 55.0°; pysähdy 50 µT.
+- virhe 22.8 µT, 52.1°; siirto 37.6°, mistakes 55.0°, 59.0°, 52.4° each matched to its error; exit ticket 5000 µT, 96 times; kertaus 500 m.
+- Simulation run in the fi-easy preview: 128 states (r, φ, magnet direction, Earth on/off) match my model in B_m and θ; the needle settles at θ; no page errors.
+- The changed howto sentence is true: dragging sets r and φ (16 cm, 90°), ↑ ↓ change r by 1 cm, ← → turn φ by 15°.
+- Figures: domains, bar field (S to N inside), Earth (S near geographic north), vector sum, inclination, like poles with a zero in the gap; all agree with their texts.
+- Every choice item has exactly one correct option, and each distractor's feedback gives the right reason.
+- Pole naming agrees in theory, misconceptions, summary and check-1; every formula and number equals the standard Finnish lesson; no para- or diamagnetism.

@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 7e60d7966acb8376
+CONTENT-HASH: 563f23020ab31b49
+
 ## Blocking
+(none)
 
 ## Polish
-- Tila "Maa pois, φ = 90°" (390 px): kompassiruudukon reunaneula osuu "pohjoinen"-tekstin kohdalle kuvan oikeassa yläkulmassa. Ei estä lukemista.
-- Pysähdy-lohkon arvot 30 ja 40 µT eroavat kaavakuvan arvoista 14 ja 20 µT; yhtenäiset luvut helpottaisivat (vanha löydös).
-- Kokeen 1 numeerinen vastaus 10,4 (tarkemmat arvot) ja ratkaisun 10,3 (pyöristetyt) eroavat; toleranssi kattaa molemmat, mutta ratkaisun "noin 10" riittäisi.
+- content/fi-easy/FY7/fy7-1/lesson.md:82 — "Sen magneetin puoleinen pää on erinimisen navan kaltainen" is hard to parse. — "Jos magneetin pohjoisnapa on lähellä rautaa, raudan lähempään päähän syntyy etelänapa. Eriniminen napa vetää, joten magneetti vetää rautaa."
+- content/fi-easy/FY7/fy7-1/lesson.md:86 — "Kuumenna rautaa riittävän kuumaksi, raudalla ..." reads as an instruction to the student and repeats itself. — "Jos rauta kuumennetaan noin $770\,{}^\circ\text{C}$:n lämpötilaan, alkeisalueiden järjestys menee sekaisin ja ferromagnetismi katoaa."
+- content/fi-easy/FY7/fy7-1/inquiry.json:57,66,70 — "$2{,}9\,\mu\text{T}$:iin": the illative of "mikrotesla" is "mikroteslaan". — "$2{,}9\,\mu\text{T}$:aan" (the same in content/fi).
+- content/fi-easy/FY7/fy7-1/inquiry.json:62 — "nopeammin kuin kääntäen verrannollisesti etäisyyteen tai sen neliöön" is too heavy for plain language. — "Magneetin kenttä heikkenee hyvin nopeasti, nopeammin kuin etäisyyden neliön mukaan."
 
 ## Checked
-- Luin koko paketin: lesson.md, koko inquiry.json (hook, kertaus, 2 ennustetta, sim, kaksi koetta, johtopäätös, teoria, reflect, esimerkki, Etsi virhe, siirto, tehtävät, kolme tarkistusta), exit-ticket.json ja sim-spec. Tarkastin kuvat: kaikki simulaation tilat (jälkeen, 390 ja 1280 px) ja check-2:n kuva (luettava 360 px:ssä, ei suuntanuolia eikä napamerkintöjä, ei paljasta vastausta; ristiriidatta kuvauksen kanssa).
-- Polku: ilmiö (suunnistajan kompassi) → vektorikertaus → ennusteet, jotka kokeet voivat kumota (etäisyys: 30 → 2,9 µT; kylki: θ = −90°; r, φ, magneetti ja Maan kenttä lukittavissa, vain yksi muuttuja kerrallaan) → teoria → esimerkki (7 vaihetta) → virheenetsintä, siirto → kolme tarkistusta. Slotin tavoitteet (dipoli, ferromagnetismi, kenttä, Maa ja kompassi) katettu; para- ja diamagnetismi pois.
-- Ennusteiden väärien vaihtoehtojen palautteet korjaavat virhekäsitystä (kenttä ei ole suoraan verrannollinen, kahden navan kumoutuminen, kylki ≠ kohti keskustaa) eikä vain toista vastausta; vastaukset eivät paljastu ennen sitoutumista. Ennusteiden sanamuoto kelpaa uudelleen avattuna.
-- Virhekäsitykset: pohjoisnapa/magneettinen pohjoisnapa (check-1), katkaisu, Pythagoras vs. summa (Etsi virhe), numeeristen virheiden arvot (55,0, 59,0, 52,4) tarkistettu laskemalla.
-- Selitysten kriteerit havaittavia ja vastaavat kysymystä; mallivastaus käyttää mallin arvoja. Työmäärä noin tunti (kertaus, reflect ja Etsi virhe valinnaisia). Selkeä suomi, termit johdonmukaiset.
-- Sim: piirtomuutos ei muuta fysiikkaa, säätimiä tai tekstejä; napojen väri aina kirjaimen kanssa, neulan N sama punainen kuin magneetin N, selitykset suljettujen laatikoiden takana.
-- Hash alussa ja lopussa sama (fi-easy 7e60d7966acb8376).
+- Full packet read: lesson, inquiry sequence, exit ticket, sim-spec; hash identical at start and end.
+- Path: orienteer hook, vector retrieval, two predictions, experiments, theory, staged example, transfer and checks; slot goals covered, no more.
+- Predictions are refutable by the locked-variable experiments; wrong options get their own repairing feedback; nothing disclosed early.
+- Plain Finnish is mostly short sentences; glossary terms (magneettinen dipoli, alkeisalue, magneettivuon tiheys) are consistent.
+- Figures captured at 390 px from the preview: legible, unclipped; two-magnets figure does not reveal the answer.
+- Simulation at 390 and 1280 px: controls match the how-to; no horizontal overflow or page errors; dragging the compass to the side and far away gives a sensible reading.
+- Workload fits one lesson; exercises not judged.
