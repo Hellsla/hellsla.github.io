@@ -89,7 +89,7 @@
         "error",
         "concept"
       ],
-      "answer": "Liikemäärä ei vaadi massaa, koska fotonin liikemäärä määräytyy energiasta, ja peili saa osan siitä heijastuksessa.",
+      "answer": "Liikemäärä ei vaadi massaa, koska fotonin liikemäärä määräytyy energiasta, ja peili saa sitä heijastuksessa.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -106,7 +106,7 @@
           "feedback": "Liikemäärä säilyy aina. Kun fotonin liikemäärä kääntyy vastakkaiseksi, peili saa erotuksen. Kokonaisliikemäärä pysyy samana."
         },
         {
-          "text": "Liikemäärä ei vaadi massaa, koska fotonin liikemäärä määräytyy energiasta, ja peili saa osan siitä heijastuksessa.",
+          "text": "Liikemäärä ei vaadi massaa, koska fotonin liikemäärä määräytyy energiasta, ja peili saa sitä heijastuksessa.",
           "feedback": "Oikein: fotonin liikemäärä on sen energia jaettuna valon nopeudella. Fotonilla on siis liikemäärä ilman massaa. Heijastuksessa fotonin liikemäärä muuttuu. Liikemäärä säilyy, joten peili saa yhtä suuren liikemäärän.",
           "correct": true
         }

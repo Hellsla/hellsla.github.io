@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 78376b279ce3fdca
+CONTENT-HASH: 06d9580f40051a04
 
 ## Blocking
 
 ## Polish
-- lesson.md:186 — (unchanged from the previous report) "yhä harvempi elektroni pääsee anodille" is tied to switching the voltage on, but the number falls as the voltage is increased — write "Kun jännitettä kasvatetaan, yhä harvempi elektroni pääsee anodille".
-- lesson.md:195 — (unchanged) 0,6 eV and 3,6 eV give a ratio of six; "yli viisinkertaiseksi" is true but less exact — write "kuusinkertaiseksi".
-- lesson.md:264 — (unchanged) the summary drops the theory's condition — write "Samanvärisen valon intensiteetti määrää irtoavien elektronien määrän".
+- lesson.md:186 — "yhä harvempi elektroni pääsee anodille" is tied to switching the voltage on, but the number falls as the voltage is increased — write "Kun jännitettä kasvatetaan, yhä harvempi elektroni pääsee anodille".
+- lesson.md:251 — 0,6 eV and 3,6 eV give a ratio of six; "yli viisinkertaiseksi" is true but less exact — write "kuusinkertaiseksi".
+- lesson.md:320 — the summary drops the theory's condition — write "Samanvärisen valon intensiteetti määrää irtoavien elektronien määrän".
 
 ## Checked
-- Delta only: two experiment titles renumbered, one phrase in the koe-3 solution; no number, formula, setup or answer changed.
-- The captures' order (koe-2, koe-3, koe-1) agrees with the new titles Koe 1, Koe 2, Koe 3; inquiry.json itself stores koe-1 before koe-3.
-- No text in lesson.md, inquiry.json, exit-ticket.json or the simulation folder still refers to an experiment by an old number; "Testaa ennuste 1/2" still match the prediction titles.
-- "kuten punaisen valon kokeessa nähdään" is right: 650 nm gives 1,908 eV < 2,36 eV, so no electrons; it holds although that experiment now comes later.
-- Titles match the setups: Koe 3 locks U, λ = 650 nm and the metal and varies I; Koe 2 locks U, I = 50 % and the metal and varies λ.
-- koe-3 solution recomputed: hc = 1,9865·10⁻²⁵ J m, W = 3,781·10⁻¹⁹ J, λ₀ = 525,4 nm; E_k,max 0,025 eV at 520 nm, none at 530 nm (2,340 eV).
-- Conclusion values recomputed: 2,48 → 3,10 eV and 0,12 → 0,74 eV for 500 → 400 nm.
+- Full packet read: lesson, inquiry, lesson-answers.py, exit ticket, sim-spec, sim.js. New since the last PASS: the photocell figure and its lead sentence.
+- Photocell circuit in the rendered figure: the source's plus pole is on the cathode's side and the minus pole on the anode's side, so the voltage retards the electrons; light falls on the cathode. The alt text says the same, and that the poles are swapped on the accelerating side.
+- I–U sketch: same frequency, two powers; both curves reach zero at the same −U_s, the brighter one saturates at twice the current. Agrees with eU_s = hf − W.
+- Other figures as rendered: energy arrows 1,91 / 2,36 / 3,06 eV to scale; lines parallel, thresholds 5,7 and 10,5 · 10¹⁴ Hz, end values 4,3 and 2,3 eV.
+- Recomputed with own formulas: E(405) = 3,062 eV, E_k,max 0,702 eV; λ₀ 525,4 (Na), 285,7 (Zn), 652,6 nm (transfer); LED 2,756 eV; delay 6,9 · 10³ s; exit ticket 4,1 eV, 2,10 and 2,64 eV.
+- Experiment values: 1,908 eV at 650 nm; 0,025 eV at 520 nm, none at 530 nm; 8 and 16 electrons per second.
+- Choices: one right option each, distractor feedback right. Each experiment varies only I or λ.
+- Simulation code (read, not run): implements E = hc/λ, E_k,max = E − W and I = I_sat(1 − eU/E_k,max); the even spread of energies is stated in the model box.
 - Hash the same at start and end.
