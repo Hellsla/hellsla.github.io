@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2b53859fb239332d
+CONTENT-HASH: 630322955bd02517
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 2b53859fb239332d
 - No figure; a sketch of v, B and the angle would help.
 
 ## Checked
-Delta: split substitution fits 360 px (fi-easy capture); fi, en diffs.
+Delta: |q| in substitution matches the formula (fi, fi-easy, en diffs).
