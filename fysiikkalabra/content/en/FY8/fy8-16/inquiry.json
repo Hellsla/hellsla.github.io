@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Cosmology as an application of quantum physics and nuclear physics: the redshift of galaxies $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ from the familiar spectral lines of hydrogen, the speed at small redshift $v = cz$, the Hubble–Lemaître law $v = H_0\\,d$, which the student fits to the galaxies of the simulation, the estimate of the age $\\tfrac{1}{H_0}$, the cosmic background radiation as a consequence of the formation of atoms, the nuclei of the Big Bang and the helium fraction from fusion, the elements of stars through the binding energy curve, and dark matter and dark energy as open questions.",
+  "contribution": "Cosmology as an application of quantum physics and nuclear physics: the redshift of galaxies $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ from the familiar spectral lines of hydrogen, the speed at small redshift $v = cz$, the Hubble–Lemaître law $v = H_0\\,d$, which the student fits to the galaxies of the simulation, as an extension the estimate of the age $\\tfrac{1}{H_0}$, the cosmic background radiation as a consequence of the formation of atoms, the nuclei of the Big Bang and the helium fraction from fusion, the elements of stars through the binding energy curve, and dark matter and dark energy as open questions.",
   "learn": [
     "calculate the redshift, the recession speed and the distance of a galaxy with the Hubble–Lemaître law.",
     "explain what the redshift of galaxies and the cosmic background radiation tell about the early universe.",

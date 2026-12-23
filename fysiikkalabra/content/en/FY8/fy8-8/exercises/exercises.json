@@ -323,16 +323,16 @@
       "choices": [
         {
           "text": "Line 1: alpha decay of polonium-210",
-          "feedback": "Line 1 is correct: the mass numbers $210 = 206 + 4$ and the atomic numbers $84 = 82 + 2$. If you think the line is wrong, you may think that an alpha particle is a single particle and lowers the atomic number by only one."
+          "feedback": "Line 1 is correct: the mass numbers $210 = 206 + 4$ and the charge numbers $84 = 82 + 2$. If you think the line is wrong, you may think that an alpha particle is a single particle and lowers the atomic number by only one."
         },
         {
           "text": "Line 2: beta plus decay of carbon-11",
-          "feedback": "Line 2 is correct: the mass numbers $11 = 11 + 0$ and the atomic numbers $6 = 5 + 1$. If you think the line is wrong, you may be mixing up beta plus and beta minus decay: when a positron leaves, a proton turns into a neutron and $Z$ decreases."
+          "feedback": "Line 2 is correct: the mass numbers $11 = 11 + 0$ and the charge numbers $6 = 5 + 1$. If you think the line is wrong, you may be mixing up beta plus and beta minus decay: when a positron leaves, a proton turns into a neutron and $Z$ decreases."
         },
         {
           "text": "Line 3: beta minus decay of iodine-131",
           "correct": true,
-          "feedback": "Correct, this line is wrong: the atomic number is not conserved, because $52 + (-1) = 51$, not $53$. In beta minus decay a neutron turns into a proton, so the daughter nucleus is ${}^{131}_{54}\\text{Xe}$."
+          "feedback": "Correct, this line is wrong: the charge number is not conserved, because $52 + (-1) = 51$, not $53$. In beta minus decay a neutron turns into a proton, so the daughter nucleus is ${}^{131}_{54}\\text{Xe}$."
         },
         {
           "text": "Line 4: gamma decay of technetium-99",
@@ -340,7 +340,7 @@
         },
         {
           "text": "There is no error in the equations",
-          "feedback": "Check the atomic numbers of each line: add up the subscripts on both sides of the arrow."
+          "feedback": "Check the charge numbers of each line: add up the subscripts on both sides of the arrow."
         }
       ]
     },

@@ -133,7 +133,7 @@ $$. $\dfrac{hc}{\lambda} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{8
 ## fy8-3-L3-01
 **Annettu:** törmäävien elektronien liike-energia $12{,}5\,\text{eV}$, atomit ovat perustilassa $n = 1$, $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$
 **Kysytty:** niiden eri aallonpituuksien lukumäärä, joita virittyneet atomit voivat lähettää
-**Periaate:** Atomi voi ottaa törmäyksessä vain sellaisen energian, joka vie sen jollekin ylemmälle tasolle. Siksi selvitetään, mitkä tasot ovat enintään $12{,}5\,\text{eV}$:n päässä perustilasta. Oletetaan, että kukin atomi saa energiaa yhdestä törmäyksestä ollessaan perustilassa. Jo virittynyttä atomia uudelleen osuva elektroni voisi nostaa sen vielä korkeammalle, mutta sitä ei tässä oteta huomioon.
+**Periaate:** Atomi voi ottaa törmäyksessä vain sellaisen energian, joka vie sen jollekin ylemmälle tasolle. Siksi selvitetään, mitkä tasot ovat enintään $12{,}5\,\text{eV}$:n päässä perustilasta. Oletetaan, että kukin atomi saa energiaa yhdestä törmäyksestä ollessaan perustilassa. Jo virittyneeseen atomiin uudelleen osuva elektroni voisi nostaa sen vielä korkeammalle, mutta sitä ei tässä oteta huomioon.
 
 Viritystilasta atomi voi palata suoraan tai välitasojen kautta. Jokainen eri tasopari antaa oman aallonpituutensa.
 **Kaava:** viritysenergia $E_n - E_1 = 13{,}6\,\text{eV} - \dfrac{13{,}6\,\text{eV}}{n^2}$. Taso on saavutettavissa, jos $E_n - E_1 \leq 12{,}5\,\text{eV}$
@@ -170,7 +170,7 @@ $$. $E_4 - E_3 = -\dfrac{54{,}4\,\text{eV}}{16} + \dfrac{54{,}4\,\text{eV}}{9} =
 
 ## fy8-3-L1-06
 **Kysytty:** mikä neljästä siirtymästä $5 \to 4$, $3 \to 2$, $2 \to 1$ ja $4 \to 1$ lähettää fotonin, jonka aallonpituus on lyhin.
-**Periaate:** Fotonin energia on lähtötason ja päätason energioiden erotus. Aallonpituus on kääntäen verrannollinen energiaan, $\lambda = \tfrac{hc}{E_\text{y} - E_\text{a}}$. Lyhin aallonpituus kuuluu siis siirtymälle, jonka energiaero on suurin. Vetyatomin tasot $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$ ovat sitä tiheämmässä, mitä ylempänä ne ovat. Siksi pelkkä tason numero ei ratkaise. Erotukset ovat $E_5 - E_4 = 0{,}306\,\text{eV}$, $E_3 - E_2 = 1{,}89\,\text{eV}$, $E_2 - E_1 = 10{,}2\,\text{eV}$ ja $E_4 - E_1 = 12{,}75\,\text{eV}$.
+**Periaate:** Fotonin energia on lähtötason ja päätetason energioiden erotus. Aallonpituus on kääntäen verrannollinen energiaan, $\lambda = \tfrac{hc}{E_\text{y} - E_\text{a}}$. Lyhin aallonpituus kuuluu siis siirtymälle, jonka energiaero on suurin. Vetyatomin tasot $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$ ovat sitä tiheämmässä, mitä ylempänä ne ovat. Siksi pelkkä tason numero ei ratkaise. Erotukset ovat $E_5 - E_4 = 0{,}306\,\text{eV}$, $E_3 - E_2 = 1{,}89\,\text{eV}$, $E_2 - E_1 = 10{,}2\,\text{eV}$ ja $E_4 - E_1 = 12{,}75\,\text{eV}$.
 **Mallivastaus:** Lyhin aallonpituus syntyy siirtymässä tasolta $4$ perustilaan. Sen energiaero on neljästä suurin, ja aallonpituus on silloin noin $97{,}3\,\text{nm}$. Siirtymä ylimmältä tasolta $5$ tasolle $4$ antaa pienimmän energiaeron, koska ylätasot ovat lähellä toisiaan. Siirtymä $3 \to 2$ tuottaa näkyvää valoa. Sen aallonpituus on pitkä ultraviolettiin verrattuna. Siirtymä $2 \to 1$ päättyy myös perustilaan, mutta sen energiaero on pienempi kuin siirtymällä $4 \to 1$.
 
 ## fy8-3-L1-07
@@ -255,7 +255,7 @@ Oppilaan tulos $340\,\text{eV}$ olisi suurempi kuin atomin ionisaatioenergia $13
 
 ## fy8-3-L2-08
 **Kysytty:** miten fotonin aallonpituus muuttuu, kun vetyatomin siirtymä $4 \to 3$ (aallonpituus $\lambda_1$) vaihtuu siirtymäksi $6 \to 3$ (aallonpituus $\lambda_2$). Kysytään siis suhdetta $\lambda_2 : \lambda_1$.
-**Periaate:** Energia säilyy, joten fotonin energia on lähtötason ja päätason erotus, $\tfrac{hc}{\lambda} = E_\text{y} - E_\text{a}$. Aallonpituus on siis kääntäen verrannollinen energiaeroon. Aallonpituuksien suhde on energiaerojen käänteinen suhde. Vakiot $h$ ja $c$ supistuvat pois.
+**Periaate:** Energia säilyy, joten fotonin energia on lähtötason ja päätetason erotus, $\tfrac{hc}{\lambda} = E_\text{y} - E_\text{a}$. Aallonpituus on siis kääntäen verrannollinen energiaeroon. Aallonpituuksien suhde on energiaerojen käänteinen suhde. Vakiot $h$ ja $c$ supistuvat pois.
 **Mallivastaus:** Energiaerot ovat
 
 $E_4 - E_3 = -\tfrac{13{,}6\,\text{eV}}{16} + \tfrac{13{,}6\,\text{eV}}{9}$
@@ -319,15 +319,15 @@ Elektroni voi siirtyä vain tasolta toiselle. Siksi fotonin energia on aina jonk
 ## fy8-3-L3-04
 **Annettu:** emissioviivat $\lambda = 1876$; $1282$ ja $1094\,\text{nm}$ ($\pm 1\,\text{nm}$), $E_n = -\tfrac{13{,}6\,\text{eV}}{n^2}$, kaikki viivat päättyvät samalle tasolle, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1{,}602 \cdot 10^{-19}\,\text{J}$
 **Kysytty:** vähimmäistaajuus $f_\text{ion}$ terahertseinä, jolla fotoni ionisoi atomin siitä tasosta, jolle siirtymät päättyvät
-**Periaate:** Jokaisen viivan fotonin energia on lähtötason ja päätason energioiden erotus, $\tfrac{hc}{\lambda} = E_\text{y} - E_m$. Tässä $m$ on yhteinen päätaso. Kokeillaan päätasoa. Ylempi taso on $E_\text{y} = E_m + \tfrac{hc}{\lambda}$, ja siitä saadaan $n_\text{y} = \sqrt{\tfrac{13{,}6\,\text{eV}}{-E_\text{y}}}$. Sen on oltava kokonaisluku. Ionisaatioon tilasta $m$ tarvitaan energia $0 - E_m$, ja fotonin energia on $hf$.
+**Periaate:** Jokaisen viivan fotonin energia on lähtötason ja päätetason energioiden erotus, $\tfrac{hc}{\lambda} = E_\text{y} - E_m$. Tässä $m$ on yhteinen päätetaso. Kokeillaan päätetasoa. Ylempi taso on $E_\text{y} = E_m + \tfrac{hc}{\lambda}$, ja siitä saadaan $n_\text{y} = \sqrt{\tfrac{13{,}6\,\text{eV}}{-E_\text{y}}}$. Sen on oltava kokonaisluku. Ionisaatioon tilasta $m$ tarvitaan energia $0 - E_m$, ja fotonin energia on $hf$.
 **Kaava:** $$\begin{aligned} hf &= E_\text{y} - E_m \\ c &= f\lambda \\ \frac{hc}{\lambda} &= E_\text{y} - E_m \\ hf_\text{ion} &= 0 - E_m \\ E_m &= -\frac{13{,}6\,\text{eV}}{m^2} \\ f_\text{ion} &= \frac{13{,}6\,\text{eV}}{m^2 h} \end{aligned}$$
 **Muunnokset:** Fotonien energiat lasketaan jouleina. Ne muunnetaan elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J}$. Ionisaatioenergia muunnetaan jouleiksi kertomalla luvulla $1{,}602 \cdot 10^{-19}\,\text{J}$. Lopuksi $1\,\text{THz} = 10^{12}\,\text{Hz}$.
 **Sijoitus:** Tulo $hc = 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}$. Fotonien energiat ovat $\tfrac{hc}{\lambda} = 0{,}6610\,\text{eV}$, $0{,}9672\,\text{eV}$ ja $1{,}1335\,\text{eV}$.
 
-- Päätaso $m = 1$ (ylätaso kokonaisluku): $n_\text{y} \approx 1{,}03$; $1{,}04$ ja $1{,}04$, ei kokonaislukuja.
-- Päätaso $m = 2$: $n_\text{y} \approx 2{,}23$; $2{,}36$ ja $2{,}45$, ei kokonaislukuja.
-- Päätaso $m \geq 4$: kaikkien viivojen energioiden olisi oltava enintään $\tfrac{13{,}6\,\text{eV}}{16} = 0{,}85\,\text{eV}$, mutta suurin on $1{,}1335\,\text{eV}$.
-- Päätaso $m = 3$: $E_\text{y} = -1{,}5111\,\text{eV} + 0{,}6610\,\text{eV} = -0{,}8501\,\text{eV}$, $n_\text{y} = 4{,}00$, sitten $n_\text{y} = 5{,}00$ ja $n_\text{y} = 6{,}00$. Viivat ovat siirtymiä $4 \to 3$, $5 \to 3$ ja $6 \to 3$.
+- Päätetaso $m = 1$ (ylätaso kokonaisluku): $n_\text{y} \approx 1{,}03$; $1{,}04$ ja $1{,}04$, ei kokonaislukuja.
+- Päätetaso $m = 2$: $n_\text{y} \approx 2{,}23$; $2{,}36$ ja $2{,}45$, ei kokonaislukuja.
+- Päätetaso $m \geq 4$: kaikkien viivojen energioiden olisi oltava enintään $\tfrac{13{,}6\,\text{eV}}{16} = 0{,}85\,\text{eV}$, mutta suurin on $1{,}1335\,\text{eV}$.
+- Päätetaso $m = 3$: $E_\text{y} = -1{,}5111\,\text{eV} + 0{,}6610\,\text{eV} = -0{,}8501\,\text{eV}$, $n_\text{y} = 4{,}00$, sitten $n_\text{y} = 5{,}00$ ja $n_\text{y} = 6{,}00$. Viivat ovat siirtymiä $4 \to 3$, $5 \to 3$ ja $6 \to 3$.
 
 Ionisaatioon tilasta $3$ tarvitaan $1{,}5111\,\text{eV} = 1{,}5111 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 2{,}4209 \cdot 10^{-19}\,\text{J}$ ja $f_\text{ion} = \dfrac{2{,}4209 \cdot 10^{-19}\,\text{J}}{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 3{,}653 \cdot 10^{14}\,\text{Hz} = 365{,}3\,\text{THz}$
 **Vastaus:** $365\,\text{THz}$ eli $3{,}65 \cdot 10^{14}\,\text{Hz}$. Vastauksessa on kolme merkitsevää numeroa, kuten arvossa $13{,}6\,\text{eV}$. Aallonpituuksien epävarmuus $\pm 1\,\text{nm}$ on alle $0{,}1\,\%$. Rajaa vastaa aallonpituus $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, joka on lähi-infrapunaa.

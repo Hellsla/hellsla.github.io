@@ -128,7 +128,7 @@
       "id": "fy8-16-L2-02",
       "level": 2,
       "core": false,
-      "text": "Extension task.\n\nThe value of the Hubble constant obtained from the Planck satellite's measurements of the background radiation is $H_0 = 67.4\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Estimate the age of the universe, assuming that the speed of the expansion has stayed the same. Use $1\\,\\text{Mpc} = 3.086 \\cdot 10^{19}\\,\\text{km}$ and $1\\,\\text{a} = 3.156 \\cdot 10^{7}\\,\\text{s}$. Give the answer in the unit $10^{9}\\,\\text{a}$, that is, in billions of years.",
+      "text": "Extension task.\n\nThe value of the Hubble constant obtained from the Planck satellite's measurements of the background radiation (Planck Collaboration 2018) is $H_0 = 67.4\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$. Estimate the age of the universe, assuming that the speed of the expansion has stayed the same. Use $1\\,\\text{Mpc} = 3.086 \\cdot 10^{19}\\,\\text{km}$ and $1\\,\\text{a} = 3.156 \\cdot 10^{7}\\,\\text{s}$. Give the answer in the unit $10^{9}\\,\\text{a}$, that is, in billions of years.",
       "answer": 14.51,
       "unit": "10⁹ a",
       "tolerance": 0.02

@@ -173,7 +173,7 @@ $$
 ## fy8-7-L3-01
 **Annettu:** kromi-ionien määrä $N = 1{,}0 \cdot 10^{19}$, pumppausvalon aallonpituus $\lambda = 550\,\text{nm}$. Yksi pumppausfotoni nostaa yhden ionin ylemmälle lasertasolle. Lasersiirtymä päättyy perustilaan. $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2{,}998 \cdot 10^{8}\,\text{m/s}$
 **Kysytty:** pienin absorboituva pumppausenergia $E$ jouleina
-**Periaate:** Populaatioinversiossa ylemmällä lasertasolla on enemmän ioneja kuin alemmalla. Alempi lasertaso on perustila. Siksi ylemmälle tasolle on nostettava yli puolet ioneista eli vähintään $\tfrac{N}{2}$. Jokainen niistä tarvitsee yhden pumppausfotonin. Oletuksen mukaan ionit eivät purkaudu kesken pumppauksen.
+**Periaate:** Populaatioinversiossa ylemmällä lasertasolla on enemmän ioneja kuin alemmalla. Alempi lasertaso on perustila. Siksi ylemmälle tasolle on nostettava yli puolet ioneista. Raja-arvo on siis $\tfrac{N}{2}$. Jokainen nostettava ioni tarvitsee yhden pumppausfotonin. Oletuksen mukaan ionit eivät purkaudu kesken pumppauksen.
 **Kaava:** $$\begin{aligned} E &= \dfrac{N}{2} \cdot hf \\
 f &= \dfrac{c}{\lambda} \\
 E &= \dfrac{N}{2} \cdot \dfrac{hc}{\lambda}

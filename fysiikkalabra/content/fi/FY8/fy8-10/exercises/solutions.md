@@ -167,7 +167,7 @@ $$.
 
 \end{aligned}
 
-$$. Elektronin massa on tuhannesosia atomimassayksiköstä, joten energia on alle yksi megaelektronivoltti, kun taas ytimen sidosenergiat ovat kymmeniä megaelektronivoltteja.
+$$. Elektronin massa on tuhannesosia atomimassayksiköstä, joten energia on alle yksi megaelektronivoltti, kun taas ytimien sidosenergiat ovat megaelektronivolteista lähes kahteen tuhanteen megaelektronivolttiin.
 
 ## fy8-10-L1-08
 **Kysytty:** mitä sidosenergian nukleonia kohti suurin arvo rauta-56:lla ja nikkeli-62:lla kertoo.
@@ -851,7 +851,7 @@ Vertailua varten ydin $A = 238$: $E_\text{B} = 238 \cdot 7{,}6\,\text{MeV} = 180
 
 **Mallivastaus c):** Massaluvun $238$ ytimellä kokonaissidosenergia ($\approx 1{,}8 \cdot 10^{3}\,\text{MeV}$) on suurempi, koska siinä on lähes kaksi kertaa niin monta nukleonia. Tiiviimmin sidottu on kuitenkin massaluvun $120$ ydin, koska sen sidosenergia nukleonia kohti on suurempi ($8{,}5\,\text{MeV}$ vastaan $7{,}6\,\text{MeV}$).
 
-**Järkevyys:** Pikalasku $120 \cdot 8{,}5 \approx 100 \cdot 8 + 20 \cdot 8{,}5 \approx 1000\,\text{MeV}$ täsmää. Sidosenergia $1020\,\text{MeV}$ on sata kertaa suurempi kuin deuteronin $2{,}2\,\text{MeV}$, mikä sopii sataan kertaan suurempaan nukleonimäärään. Jos lukisi sidosenergian nukleonia kohti sellaisenaan ($8{,}5\,\text{MeV}$), unohtuisi kertoa nukleonien määrällä.
+**Järkevyys:** Pikalasku $120 \cdot 8{,}5 \approx 100 \cdot 8 + 20 \cdot 8{,}5 \approx 1000\,\text{MeV}$ täsmää. Sidosenergia $1020\,\text{MeV}$ on noin $460$ kertaa suurempi kuin deuteronin $2{,}2\,\text{MeV}$: nukleoneja on $60$ kertaa niin paljon, ja sidosenergia nukleonia kohti on lisäksi noin $7{,}7$-kertainen. Jos lukisi sidosenergian nukleonia kohti sellaisenaan ($8{,}5\,\text{MeV}$), unohtuisi kertoa nukleonien määrällä.
 
 ## fy8-10-L3-06
 **Annettu:** uraani-235-ydin halkeaa ytimiksi, joiden massaluvut ovat $118$ ja $117$; vapaita neutroneja ei huomioida; kuvaaja, jossa 32 ytimen $\tfrac{E_\text{B}}{A}$ massaluvun $A$ funktiona

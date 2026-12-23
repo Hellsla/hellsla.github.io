@@ -116,7 +116,7 @@ $$, so $e\lambda = 1.602 \cdot 10^{-19}\,\text{C} \cdot 470 \cdot 10^{-9}\,\text
 \begin{aligned}
 1240\,\text{V}\,\text{nm} : 470\,\text{nm} &\approx 2.6\,\text{V}
 \end{aligned}
-$$. The voltage is greater than that of a red LED, about $1.9\,\text{V}$, because a photon of blue light needs more energy. In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate. In the data sets of this chapter the difference is about $0.1\,\text{V}$.
+$$. The voltage is greater than that of a red LED, about $1.9\,\text{V}$, because a photon of blue light needs more energy. In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate; the difference is about $0.1\,\text{V}$.
 
 ## fy8-6-L2-02
 **Given:** peak wavelength $\lambda = 605\,\text{nm}$, threshold voltage $U_\text{k} = 1.95\,\text{V}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $e = 1.602 \cdot 10^{-19}\,\text{C}$

@@ -319,7 +319,7 @@
     {
       "id": "fy8-7-L2-08",
       "level": 2,
-      "text": "Kuvassa on yhden laserin lähettämien fotonien määrä sekunnissa aallonpituuden funktiona. Piste kuvaa laseria, jonka teho on tuntematon. Lue kuvasta pisteen aallonpituus ja fotonien määrä sekunnissa ja laske laserin teho milliwatteina ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
+      "text": "Kuvassa on pisteenä erään laserin aallonpituus ja sen sekunnissa lähettämien fotonien määrä. Laserin teho on tuntematon. Lue kuvasta pisteen aallonpituus ja fotonien määrä sekunnissa ja laske laserin teho milliwatteina ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).",
       "figure": "fy8-7/rate-task",
       "kind": [
         "graph",
@@ -362,7 +362,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Kuitulaseria pumpataan laserdiodeilla, joiden valon aallonpituus on $976\\,\\text{nm}$ ja yhteenlaskettu teho $20{,}0\\,\\text{W}$. Laser lähettää valoa aallonpituudella $1070\\,\\text{nm}$ ja sen lähtöteho on $15{,}0\\,\\text{W}$.\n\nOleta, että kaikki pumppausvalo absorboituu aineeseen ja että se osa pumppausenergiasta, joka ei lähde laservalona, muuttuu sisäenergiaksi.\n\nMääritellään kvanttihyötysuhde $\\eta_\\text{q}$ laserfotonien lukumäärän ja pumppausfotonien lukumäärän suhteeksi samana aikana ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).\n\na) Laske pumppausfotonien ja laserfotonien määrät sekunnissa.\n\nb) Laske kvanttihyötysuhde prosentteina.\n\nc) Laske aineeseen sekunnissa muuttuva lämpöteho ja sen osa, joka syntyy siitä, että laserfotonin energia on pienempi kuin pumppausfotonin energia.\n\nd) Perustele laskettujen lukujen avulla, miksi laserin energiahyötysuhde on pienempi kuin kvanttihyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
+      "text": "Kuitulaseria pumpataan laserdiodeilla, joiden valon aallonpituus on $976\\,\\text{nm}$ ja yhteenlaskettu teho $20{,}0\\,\\text{W}$. Laser lähettää valoa aallonpituudella $1070\\,\\text{nm}$ ja sen lähtöteho on $15{,}0\\,\\text{W}$.\n\nOleta, että kaikki pumppausvalo absorboituu aineeseen ja että se osa pumppausenergiasta, joka ei lähde laservalona, muuttuu sisäenergiaksi.\n\nMääritellään kvanttihyötysuhde $\\eta_\\text{q}$ laserfotonien lukumäärän ja pumppausfotonien lukumäärän suhteeksi samana aikana ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$).\n\na) Laske pumppausfotonien ja laserfotonien määrät sekunnissa.\n\nb) Laske kvanttihyötysuhde prosentteina.\n\nc) Laske aineessa syntyvä lämpöteho ja sen osa, joka syntyy siitä, että laserfotonin energia on pienempi kuin pumppausfotonin energia.\n\nd) Perustele laskettujen lukujen avulla, miksi laserin energiahyötysuhde on pienempi kuin kvanttihyötysuhde.\n\nAnna b)-kohdan tulos vastauslaatikkoon.",
       "answer": 82.2,
       "unit": "%",
       "tolerance": 0.02

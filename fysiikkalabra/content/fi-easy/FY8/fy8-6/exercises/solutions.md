@@ -6,7 +6,7 @@
 **Muunnokset:** Niitä ei tarvita: $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
 **Sijoitus:** $E = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}95\,\text{V} = 3{,}1239 \cdot 10^{-19}\,\text{J}$
 **Vastaus:** $3{,}12 \cdot 10^{-19}\,\text{J}$, kolme merkitsevää numeroa kuten jännitteessä $1{,}95\,\text{V}$.
-**Järkevyys:** Elektronivoltteina energia on täsmälleen $1{,}95\,\text{eV}$, koska $1\,\text{eV}$ on energia, jonka elektroni saa $1\,\text{V}$:n jännitteessä. Se on oranssin valon fotonin energian suuruinen: $$
+**Järkevyys:** Elektronivoltteina energia on täsmälleen $1{,}95\,\text{eV}$, koska $1\,\text{eV}$ on energia, jonka elektroni saa $1\,\text{V}$:n jännitteessä. Se on samaa suuruusluokkaa kuin oranssin valon fotonin energia: $$
 \begin{aligned}
 &1240\,\text{eV}\,\text{nm} : 605\,\text{nm} \\
 &\approx 2{,}0\,\text{eV}

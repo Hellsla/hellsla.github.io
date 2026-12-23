@@ -169,7 +169,7 @@ So a nucleus cannot be thought of as an energy store from which energy would be 
 
 \end{aligned}
 
-$$. The mass of the electron is thousandths of an atomic mass unit, so the energy is less than one megaelectronvolt, whereas the binding energies of nuclei are tens of megaelectronvolts.
+$$. The mass of the electron is thousandths of an atomic mass unit, so the energy is less than one megaelectronvolt, whereas the binding energies of nuclei range from megaelectronvolts to almost two thousand megaelectronvolts.
 
 ## fy8-10-L1-08
 **Asked:** what the greatest value of the binding energy per nucleon, at iron-56 and nickel-62, tells us.
@@ -883,7 +883,7 @@ For comparison, the nucleus $A = 238$: $E_\text{B} = 238 \cdot 7.6\,\text{MeV} =
 
 **Model answer c):** The nucleus with mass number $238$ has the greater total binding energy ($\approx 1.8 \cdot 10^{3}\,\text{MeV}$), because it has almost twice as many nucleons. The nucleus with mass number $120$ is more tightly bound, because its binding energy per nucleon is greater ($8.5\,\text{MeV}$ against $7.6\,\text{MeV}$).
 
-**Reasonableness:** The quick estimate $120 \cdot 8.5 \approx 100 \cdot 8 + 20 \cdot 8.5 \approx 1000\,\text{MeV}$ agrees. The binding energy $1020\,\text{MeV}$ is about a hundred times that of the deuteron, $2.2\,\text{MeV}$, which fits a hundred times as many nucleons. Giving the value per nucleon, $8.5\,\text{MeV}$, as the answer would mean forgetting to multiply by the number of nucleons.
+**Reasonableness:** The quick estimate $120 \cdot 8.5 \approx 100 \cdot 8 + 20 \cdot 8.5 \approx 1000\,\text{MeV}$ agrees. The binding energy $1020\,\text{MeV}$ is about $460$ times that of the deuteron, $2.2\,\text{MeV}$: there are $60$ times as many nucleons, and the binding energy per nucleon is in addition about $7.7$ times as large. Giving the value per nucleon, $8.5\,\text{MeV}$, as the answer would mean forgetting to multiply by the number of nucleons.
 
 ## fy8-10-L3-06
 **Given:** a uranium-235 nucleus splits into nuclei with mass numbers $118$ and $117$; free neutrons are ignored; a graph of $\tfrac{E_\text{B}}{A}$ of 32 nuclei as a function of the mass number $A$

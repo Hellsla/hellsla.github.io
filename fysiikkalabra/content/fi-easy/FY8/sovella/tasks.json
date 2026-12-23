@@ -436,7 +436,7 @@
           "id": "d",
           "kind": "calc",
           "points": 4,
-          "text": "Opiskelija päättelee: ”Kun lähteen nettopulssitaajuus on pienentynyt taustan suuruiseksi, lähteestä ei enää tule säteilyä. Silloin säteilyturvallisuutta ei tarvitse ajatella lähteen kauempana.” Millä etäisyydellä $r$ nettopulssitaajuus on b-kohdan mallin mukaan yhtä suuri kuin taustan pulssitaajuus? Lähteen valmistajan mukaan annosnopeus on $10\\,\\text{cm}$:n päässä lähteestä noin $3{,}0\\,\\mu\\text{Sv/h}$. Annosnopeus kertoo, kuinka suuren säteilyannoksen saa tunnissa. Ulkona Suomessa taustasäteilyn annosnopeus on tavallisesti $0{,}05$–$0{,}30\\,\\mu\\text{Sv/h}$. Arvioi opiskelijan päättelyä.",
+          "text": "Opiskelija päättelee: ”Kun lähteen nettopulssitaajuus on pienentynyt taustan suuruiseksi, lähteestä ei enää tule säteilyä. Sitä kauempana säteilyturvallisuutta ei siksi tarvitse ajatella.” Millä etäisyydellä $r$ nettopulssitaajuus on b-kohdan mallin mukaan yhtä suuri kuin taustan pulssitaajuus? Lähteen valmistajan mukaan annosnopeus on $10\\,\\text{cm}$:n päässä lähteestä noin $3{,}0\\,\\mu\\text{Sv/h}$. Annosnopeus kertoo, kuinka suuren säteilyannoksen saa tunnissa. Ulkona Suomessa taustasäteilyn annosnopeus on tavallisesti $0{,}05$–$0{,}30\\,\\mu\\text{Sv/h}$. Arvioi opiskelijan päättelyä.",
           "answer": {
             "value": 36,
             "unit": "cm",

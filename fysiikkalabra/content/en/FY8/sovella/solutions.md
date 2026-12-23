@@ -34,7 +34,7 @@ This is why the light of the gas contains only these wavelengths, that is, separ
 
 *Altitude and colours.* The first excited state, which produces the red light, decays by emitting a photon only after about $110\,\text{s}$ on average. At an altitude of $100$–$150\,\text{km}$ the air is so dense that an excited atom collides with other particles many times in a much shorter time.
 
-A collision releases the excited state: the energy is transferred to another particle, and no photon is produced.
+A collision de-excites the atom: the energy is transferred to another particle, and no photon is produced.
 
 At altitudes above $200\,\text{km}$ the air is very thin and there are few collisions, so many atoms have time to emit a red photon.
 
@@ -97,7 +97,7 @@ Atomic masses include the electrons: a plutonium atom has $94$ electrons, a uran
 **Principle:** Three things are required of a fuel: the power must not decrease much during the flight, the activity must be high in a small mass, and the radiation must be turned into internal energy inside the fuel without heavy shielding. The activity per nucleus is $\lambda = \tfrac{\ln 2}{T_{1/2}}$, so it is inversely proportional to the half-life.
 **Model answer:** *Polonium-210.* The half-life $138\,\text{d}$ is short. After a year the fraction of the power left is $\left(\tfrac{1}{2}\right)^{365.25 / 138} \approx 0.16$, about one sixth, so it is not suitable for a flight of decades.
 
-*Uranium-238.* The half-life $4.47 \cdot 10^{9}\,\text{a} : 87.7\,\text{a} \approx 5 \cdot 10^{7}$ times longer than that of plutonium-238, so the activity per nucleus is that many times smaller. Hundreds of millions of kilograms of uranium would be needed to produce the same power.
+*Uranium-238.* The half-life is $4.47 \cdot 10^{9}\,\text{a} : 87.7\,\text{a} \approx 5 \cdot 10^{7}$ times longer than that of plutonium-238, so the activity per nucleus is that many times smaller. Hundreds of millions of kilograms of uranium would be needed to produce the same power.
 
 *Cobalt-60.* The half-life is rather short, and the strong gamma radiation penetrates matter: it would require tonnes of lead shielding and would damage the electronics and instruments of the rover.
 
@@ -148,7 +148,7 @@ The result is of the same order of magnitude as the dose limit of the population
 - In part b all $4.8\,\text{kg}$ is assumed to be plutonium-238 and the oxygen is not subtracted.
 - In part c a long half-life is always considered better, even though it means a small activity.
 - In part c alpha radiation is considered harmless, even though it is very dangerous inside the body.
-- In part d the power is subtracted linearly, for example from $\tfrac{14}{87.7}$ of a half.
+- In part d the power is reduced linearly, for example by $\tfrac{14}{87.7}$ of a half.
 - In part e the absorbed dose is given in sieverts without weighting factors, or the energy is divided by the mass of the whole body, even though only the lungs are irradiated.
 
 ## fy8-s3
@@ -438,10 +438,10 @@ First we solve when their ratio is the ratio of part b, and then the time from t
 **Conversions:** Not needed.
 **Substitution:** $N_n = \dfrac{7}{8.163} = 0.8575$, $\dfrac{t}{T_{1/2}} = \dfrac{\lg \tfrac{1}{0.8575}}{\lg 2} = \dfrac{0.0668}{0.3010} = 0.222$, so $t = 0.222 \cdot 609\,\text{s} = 135\,\text{s}$ from the moment $1\,\text{s}$.
 **Answer:** Nuclei began to form about $1\,\text{s} + 135\,\text{s} \approx 140\,\text{s}$, that is, about $2\,\text{min}$ after the Big Bang. Two significant figures are enough, because the initial ratio is known only approximately.
-**Reasonableness:** Only about $14\,\%$ of the neutrons decayed, so less than one half-life passed. The result is of the order of minutes; in part d it is compared with the about three minutes of more accurate models.
+**Reasonableness:** Only about $14\,\%$ of the neutrons decayed, so less than one half-life passed. The result is of the order of minutes; in part d it is compared with the figure of about three minutes given by more accurate models.
 
 ### d)
-**Find:** whether the result of part c changes only a little if the initial ratio is $1 : 5$, what the result requires, and how it agrees with the about three minutes of more accurate models
+**Find:** whether the result of part c changes only a little if the initial ratio is $1 : 5$, what the result requires, and how it agrees with the figure of about three minutes given by more accurate models
 **Principle:** We calculate the same time with the ratio $1 : 5$: there are now $6$ nucleons for every original neutron. The sensitivity of the result tells how reliable the method is.
 **Model answer:** *Calculation.* The number of neutrons left is $N_n = \dfrac{6}{1 + 7.16} = 0.735$, so $\dfrac{t}{T_{1/2}} = \dfrac{\lg \tfrac{1}{0.735}}{\lg 2} = 0.444$ and $t = 0.444 \cdot 609\,\text{s} = 270\,\text{s}$. The nuclei would form about $271\,\text{s}$, that is, about $4.5\,\text{min}$ after the Big Bang.
 
@@ -453,7 +453,7 @@ The method gives the right order of magnitude, a few minutes, but not the exact 
 
 *Assumptions.* The result of part c requires that after the moment $1\,\text{s}$ neutrons changed into protons only in the decay of free neutrons and not in other reactions, that the nuclei formed practically at a single moment, and that almost all the neutrons ended up in helium-4.
 
-*Comparison.* According to more accurate models nuclei began to form after about three minutes. The about $2\,\text{min}$ of part c and the about $4.5\,\text{min}$ with the ratio $1 : 5$ are both of the same order of magnitude: minutes, not seconds or hours. The simple model thus gives the right order of magnitude.
+*Comparison.* According to more accurate models nuclei began to form after about three minutes. The result of part c, about $2\,\text{min}$, and the result with the ratio $1 : 5$, about $4.5\,\text{min}$, are both of the same order of magnitude: minutes, not seconds or hours. The simple model thus gives the right order of magnitude.
 
 ### Hyväksytään myös
 - Part c can be solved from the form $N = N_0 e^{-\lambda t}$, when $\lambda = \tfrac{\ln 2}{609\,\text{s}}$.

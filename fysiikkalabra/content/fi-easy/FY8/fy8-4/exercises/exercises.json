@@ -316,7 +316,7 @@
     {
       "id": "fy8-4-L2-07",
       "level": 2,
-      "text": "Oppilas laskee punaisen laserin fotonien määrän sekunnissa näin: ”Aallonpituus on $633\\,\\text{nm}$ ja teho $2{,}0\\,\\text{mW}$. Yhden fotonin energia on $hf = \\dfrac{hc}{\\lambda}$. Sijoitan aallonpituudeksi $633$ ja saan $hf = 3{,}14 \\cdot 10^{-28}\\,\\text{J}$. Fotoneja tulee sekunnissa $\\dfrac{N}{t} = \\dfrac{P}{hf} = 6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$.”\n\na) Missä oppilaan laskussa on virhe? Mistä voi päätellä jo ennen laskua, että tulos $6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$ ei voi olla oikea? Vertaa lukuun, jossa mainitaan $1\\,\\text{mW}$:n laserosoitin. Se lähettää noin $3 \\cdot 10^{15}$ fotonia sekunnissa.\n\nb) Laske fotonien määrä sekunnissa oikein.\n\nKirjoita b)-kohdan tulos vastauslaatikkoon yksikössä $10^{15}\\,\\tfrac{1}{\\text{s}}$.",
+      "text": "Oppilas laskee punaisen laserin fotonien määrän sekunnissa näin: ”Aallonpituus on $633\\,\\text{nm}$ ja teho $2{,}0\\,\\text{mW}$. Yhden fotonin energia on $hf = \\dfrac{hc}{\\lambda}$. Sijoitan aallonpituudeksi $633$ ja saan $hf = 3{,}14 \\cdot 10^{-28}\\,\\text{J}$. Fotoneja tulee sekunnissa $\\dfrac{N}{t} = \\dfrac{P}{hf} = 6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$.”\n\na) Missä oppilaan laskussa on virhe? Mistä voi päätellä jo ennen laskua, että tulos $6{,}4 \\cdot 10^{24}\\,\\tfrac{1}{\\text{s}}$ ei voi olla oikea? Vertaa $1\\,\\text{mW}$:n laserosoittimeen, joka mainitaan luvussa. Se lähettää noin $3 \\cdot 10^{15}$ fotonia sekunnissa.\n\nb) Laske fotonien määrä sekunnissa oikein.\n\nKirjoita b)-kohdan tulos vastauslaatikkoon yksikössä $10^{15}\\,\\tfrac{1}{\\text{s}}$.",
       "kind": [
         "error"
       ],

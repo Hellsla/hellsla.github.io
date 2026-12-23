@@ -203,7 +203,7 @@ $$\begin{aligned}
 ## fy8-12-L3-01
 **Annettu:** alfahiukkasen energia $E_\alpha = 5{,}49\,\text{MeV}$ ja matka $s_\alpha = 4{,}1\,\text{cm}$; beetahiukkasen energia $E_\beta = 1{,}0\,\text{MeV}$ ja matka $s_\beta = 3{,}6\,\text{m}$; ioniparin energia $W = 34\,\text{eV}$
 
-**Kysytty:** kuinka monta kertaa enemmän ioniparia senttimetrillä alfahiukkanen muodostaa kuin beetahiukkanen, eli suhde $\tfrac{n_\alpha / s_\alpha}{n_\beta / s_\beta}$
+**Kysytty:** kuinka monta kertaa enemmän ionipareja senttimetrillä alfahiukkanen muodostaa kuin beetahiukkanen, eli suhde $\tfrac{n_\alpha / s_\alpha}{n_\beta / s_\beta}$
 
 **Periaate:** Kumpikin hiukkanen luovuttaa koko energiansa ionisoimalla, joten ioniparien määrä on $n_\text{i} = \tfrac{E}{W}$. Kun ionipareja syntyy tasaisesti, niiden määrä senttimetrillä on kokonaismäärä jaettuna radan pituudella. Tämä ionisaatiotiheys kertoo, kuinka keskittyneesti hiukkanen vaurioittaa ainetta.
 
@@ -525,7 +525,7 @@ Röntgenkuvauksen fotonit ovat juuri tällä energia-alueella, joten ohutkin lyi
 
 **Kysytty:** nettopulssitaajuus $R$ paksuuden $d$ takana pulsseina minuutissa
 
-**Periaate:** Gammasäteily vaimenee tasaisesti: jokainen puoliintumispaksuuden verran ainetta puolittaa nettopulssitaajuuden. Kuvaaja näyttää nettopulssitaajuuden, joten taustasäteily on jo poissa ja vaimenemislakia voi käyttää suoraan.
+**Periaate:** Gammasäteily vaimenee eksponentiaalisesti: jokainen puoliintumispaksuuden verran ainetta puolittaa nettopulssitaajuuden. Kuvaaja näyttää nettopulssitaajuuden, joten taustasäteily on jo poissa ja vaimenemislakia voi käyttää suoraan.
 
 **Kuvaajan lukeminen:** Kuvaaja alkaa arvosta $800\,\text{pulssia/min}$ kohdassa $d = 0$. Puolet siitä, $400\,\text{pulssia/min}$, on kohdassa $d = 12\,\text{mm}$. Siis $d_{1/2} = 12\,\text{mm}$. Tarkistus: kohdassa $24\,\text{mm}$ käyrä on arvossa $200\,\text{pulssia/min}$, eli neljännes alusta.
 

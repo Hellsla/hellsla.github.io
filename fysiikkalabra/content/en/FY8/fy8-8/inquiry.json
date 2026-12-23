@@ -336,7 +336,7 @@
       "unit": "pm",
       "tolerance": 0.02,
       "hints": [
-        "The energy of a photon is $E_\\gamma = \\tfrac{hc}{\\lambda}$. Solve the wavelength.",
+        "The energy of a photon is $E_\\gamma = \\tfrac{hc}{\\lambda}$. Solve for the wavelength.",
         "First convert the energy to joules: $$\n140.5 \\cdot 1000 \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J}\n$$.",
         "$\\lambda = \\dfrac{1.9865 \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}}{2.2508 \\cdot 10^{-14}\\,\\text{J}}$."
       ],

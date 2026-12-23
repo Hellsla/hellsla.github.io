@@ -19,3 +19,6 @@ date	reviewer	from	to	base	categories
 2026-12-12	pedagogy	7a8b914c5108415b	d233223aa4298bb9	1d88fb218e42	teacher-figure
 2026-12-12	visual	7a8b914c5108415b	d233223aa4298bb9	1d88fb218e42	teacher-figure
 2026-12-19	visual	94ca2c8387d11934	565f5925b05dbbe2	68ac20c13eca	answers
+2026-12-23	science	565f5925b05dbbe2	ba4d6f58dcc154cb	1269aefee426	teacher-text
+2026-12-23	pedagogy	565f5925b05dbbe2	ba4d6f58dcc154cb	1269aefee426	teacher-text
+2026-12-23	visual	94ca2c8387d11934	ba4d6f58dcc154cb	68ac20c13eca	answers,teacher-text
