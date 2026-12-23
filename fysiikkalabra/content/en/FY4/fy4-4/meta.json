@@ -22,5 +22,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-kiihtyvyys": "The second law gives the acceleration, and from it the change in velocity $\\Delta v = a\\,\\Delta t$.",
+    "card:fy4-newtonin-ensimmainen-laki": "When the net force is zero, the acceleration is zero.",
+    "card:fy1-suoraan-verrannollisuus": "You judge from measurements whether quantities are directly or inversely proportional."
+  }
 }

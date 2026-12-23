@@ -35,5 +35,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka": "Ylös heitetyn kappaleen nousukorkeus lasketaan tällä yhtälöllä.",
+    "card:fy2-energia": "Energia muuttuu muodosta toiseen. Sen yksikkö on joule.",
+    "card:fy3-paino": "Potentiaalienergiassa tarvitaan paino $G = mg$.",
+    "math:potenssit": "Liike-energia riippuu $v^2$:stä. Nopeus lasketaan neliöjuurella."
+  }
 }

@@ -1,16 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: d50324318465ce01
+CONTENT-HASH: bd4cce2151e9babf
 
 ## Blocking
-- (none)
 
 ## Polish
-- (none)
+- [Minor] Pohjatiedot block, both widths — the Matematiikka tag wraps under the long heading, slightly indented and tight against the text — shared component: align the wrapped tag left with the usual gap.
 
 ## Checked
-- Delta: the one changed word ("Muuta lopuksi joulet kilojouleiksi").
-- Own render of the changed sentence at 360 px (preview/ build, state opened): third hint of the Sovella task "siirto"; correct Finnish plural, renders cleanly, no horizontal overflow.
-- Capture opened: review/shots/fy4-16-stage-sovella-390-2.png (stage layout; the hint itself is not in this part).
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- batch delta review: opened content/fi/FY4/fy4-16/review/shots/pohjatiedot-390.png and pohjatiedot-1280.png (new wording, Finnish, maths typesetting, readability; no clipping or overflow).

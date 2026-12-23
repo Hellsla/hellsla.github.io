@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d50324318465ce01
+CONTENT-HASH: bd4cce2151e9babf
 
 ## Blocking
-- Ei ole.
+(none)
 
 ## Polish
-- inquiry.json (pred-2, kelkka-taulukko) — the sled table is the evidence for the lesson's own Miksi question and for pred-2, but it sits in the closed "Lisää tutkittavaa" box under the lift graph; a student who skips the box has no evidence to test pred-2 or the conclusion's second half — fix: keep as is only if the box opens by default, or name the table in the lift task's neighbourhood (e.g. open the box when pred-2 is revealed).
-- inquiry.json (pysahdy "Hissi tasaisella nopeudella", pred-1, hissi-data, check-1, Yleinen virhekäsitys) — the same constant-velocity lift question is asked four to five times; trim one (e.g. the check-1 could use a decelerating lift) to keep the workload at an hour.
-- inquiry.json `siirto` hint 1 — "Ilmanvastuksen voimaa ei anneta, joten kumpi työkalu sopii?" nearly names the tool; ask only which energies change and let the student choose the tool.
-- lesson.md "Kelkkamäki" pysahdy answer "Loivassa" — correct, but compare with the theory: say "kitka tekee työn $-\mu mg x$, ja vaakamatka $x_1$ on loivassa suurempi" so the answer already uses the horizontal-distance idea the next section formalises.
-- lesson.md Ydinajatus — the first paragraph is dense (about 130 words); split after "Kuviosta nähdään, mitkä voimat vaikuttavat ja mihin suuntiin."
+- `inquiry.json` kelkka-taulukko, correct feedback — the chain is split by hand, so its first row reads "$10{,}4 + 49{,}6 = 16{,}5$". — Write one row per table line: $10{,}4 + 49{,}6 = 60{,}0$, $16{,}5 + 43{,}5 = 60{,}0$, $34{,}0 + 26{,}0 = 60{,}0$.
+- `inquiry.json` check-1 and check-3 — they nearly repeat the Teoria "Pysähdy ja mieti" questions (check-1 with the same $2{,}0\,\text{m/s}$), so they test recall. — Vary the case, e.g. a lift moving down and slowing.
+- `inquiry.json` kertaus, correct feedback — "Tässä luvussa sama periaate ratkaisee, kuinka kauas pulkat liukuvat." answers part of the opening question's choice of tool. — Delete the sentence.
+- `inquiry.json` check-2, third hint — the short expression for $N$ breaks over three rows. — $N = 55{,}0\,\text{kg}\cdot(9{,}81 - 1{,}20)\,\text{m/s}^2$.
 
 ## Checked
-- Delta: siirtotehtävän kolmannessa vihjeessä "jouleet" -> "joulet". Muoto on oikea, ohjaus ja sisältö ennallaan; vastausta ei paljasteta aiempaa enempää.
-- Numerot, symbolit ja rakenne ennallaan.
+- Pohjatiedot (curriculum.json rows): only prerequisite relations; none gives $N = m(g+a)$, which sled is faster or $x_1 + x_2 = h/\mu$ before pred-1 or pred-2.
+- Path: opening question answered in Teoria; slot goals met; draw task "Piirrä itse" and equations tasks match the fbd plan.
+- Predictions can be tested by the lift graph and the three-hill table; data labelled as example or model values.
+- Figures (captures at 390 and 1280 px): legible, beside their text, colour always with a symbol; graph readable to the needed $650\,\text{N}$.
+- Worked example staged, symbolic first; inquiry solutions complete, diagram before equations.
+- Feedback repairs named misconceptions; exit ticket tests the core ideas; workload one lesson.

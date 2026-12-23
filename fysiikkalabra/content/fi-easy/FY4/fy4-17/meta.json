@@ -31,5 +31,12 @@
       "term": "kelluminen",
       "explain": "Kappale kelluu, kun noste on yhtä suuri kuin paino ja kappale on levossa osittain veden alla."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy1-tiheys": "Massa saadaan tiheydestä ja tilavuudesta: $m = \\rho V$.",
+    "card:fy4-tasapainoehto": "Kun kappale kelluu, noste ja paino kumoavat toisensa: $\\Sigma\\overline{F} = \\overline{0}$.",
+    "card:fy4-paino": "Nostetta verrataan painoon $G = mg$.",
+    "card:fy3-hydrostaattinen-paine": "Noste syntyy, koska paine kasvaa nesteessä syvemmälle mentäessä.",
+    "card:fy4-newtonin-toinen-laki": "Irti päästetyn kappaleen kiihtyvyys saadaan liikeyhtälöstä."
+  }
 }
