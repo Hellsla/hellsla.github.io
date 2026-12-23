@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 85c62f667652642e
+CONTENT-HASH: b4c48262c5139a16
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-5/sim.js:59 — the run now stops at 12 m/s, but no text says so — add one sentence to the sim activity's `howto`, for example "Ajo päättyy, kun nopeus on 12 m/s."
+- inquiry.json:123 — "vetämällä sen kärkeä": työnnössä tartuntakohta on nuolen alkupäässä, koska nuoli päättyy kahvan kulmaan — "nuolen vapaata päätä" sopii molempiin (sama huomio kuin kierroksella 1).
 
 ## Checked
-- Sim change: the run halts at 12 m/s. Before, v stayed at 12 m/s while a > 0 was shown. Run in the browser: it stops at v = 12,0, and Käynnistä then starts again from rest; a = 4,33 m/s², G = 196, N = 146 N.
-- Recomputed: worked example 2,96 m/s², 71,8 N, T_y 45,9 N, 5,5 m/s² without friction; exp-1 at 0/30/60° N 196/146/110 N, a 5,0/4,33/2,5 m/s²; exp-2 N 246 N at 30°.
-- Recomputed: interpret 4,886 N, siirto 22,62 N, check-2 51,22 N, check-3 52 N and 148 N, and every listed mistake value.
-- Lift-off: 150 N · sin 80° = 148 N < 196 N, so N > 0 at every setting.
-- Force diagrams (theory, options, lift, find-the-error, worked example, model of check-3) seen: forces, directions, lengths and points of application right; each wrong one shows the error its feedback names.
-- One correct option per choice; feedback, exit ticket and summary agree with the theory.
+- Kierros 2: katsottiin vain muutokset kierroksen 1 FAIL-version (2789fa00b18b1e46) jälkeen; muu luku tarkistettiin kierroksella 1, eikä laskuja tai simulaatiota ajettu uudelleen.
+- lesson.md:39, kierroksen 1 esto on korjattu: "voi aiheuttaa tukivoiman ja kitkan" ei enää väitä, että jokainen kosketuspinta aiheuttaa kitkan. Lause sopii kuvaan "suunnat" ja kitkattomaan jäähän.
+- Kitkan ehtoa ei tarvitse toistaa kohdassa 2: kohta 3 sanoo, että kitka vastustaa liukumista ja että suunta tulee siitä, mihin kappale liukuu tai yrittää liukua.
+- lesson.md:39, "Ilma tai vesi voi aiheuttaa vastuksen ja nosteen": oikein, ja sopii kohdan 3 ilmanvastusta koskevaan rajaukseen.
+- Tiivistelmä ja virhekäsitykset eivät ole ristiriidassa uuden sanamuodon kanssa.
+- figures.json, hero-kuvan aria-teksti: sama kuin lesson.md:5, vastaa suomenkielistä lähdettä ja katsottua kuvaa; vanha väite matalammasta jäljestä on poissa.

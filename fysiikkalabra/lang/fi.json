@@ -687,27 +687,27 @@
       "siirra_alas": "Siirrä viimeistä pistettä alas",
       "siirra_oik": "Siirrä viimeistä pistettä oikealle"
     },
-      "thermal-insulation": {
-        "tauko": "Pause",
-        "jatka": "Resume",
-        "alusta": "Restart",
-        "materiaali": "Material",
-        "m_air": "Trapped air",
-        "m_wool": "Wool felt",
-        "m_foam": "Foam",
-        "m_sand": "Dry sand",
-        "paksuus": "Layer thickness $d = {{d}}\\,\\text{mm}$",
-        "ymparisto": "Surroundings",
-        "e_room": "Room",
-        "e_frost": "Freezer",
-        "e_moon": "Lunar night",
-        "nopeus": "Speed",
-        "hidas": "slow",
-        "normaali": "normal",
-        "nopea": "fast",
-        "lukemat": "<strong>$T = {{T}}$</strong>, $t = {{t}}$<br>$P = {{P}}\\,\\text{W}$, $Q = {{Q}}\\,\\text{kJ}$, $\\tau = {{tau}}$",
-        "jaatyy": "The model stops at $0\\,{}^\\circ\\text{C}$."
-      },
+    "thermal-insulation": {
+      "tauko": "Pause",
+      "jatka": "Resume",
+      "alusta": "Restart",
+      "materiaali": "Material",
+      "m_air": "Trapped air",
+      "m_wool": "Wool felt",
+      "m_foam": "Foam",
+      "m_sand": "Dry sand",
+      "paksuus": "Layer thickness $d = {{d}}\\,\\text{mm}$",
+      "ymparisto": "Surroundings",
+      "e_room": "Room",
+      "e_frost": "Freezer",
+      "e_moon": "Lunar night",
+      "nopeus": "Speed",
+      "hidas": "slow",
+      "normaali": "normal",
+      "nopea": "fast",
+      "lukemat": "<strong>$T = {{T}}$</strong>, $t = {{t}}$<br>$P = {{P}}\\,\\text{W}$, $Q = {{Q}}\\,\\text{kJ}$, $\\tau = {{tau}}$",
+      "jaatyy": "The model stops at $0\\,{}^\\circ\\text{C}$."
+    },
     "fy2-2": {
       "ylos": "▲ 10 kertaa enemmän",
       "alas": "▼ 10 kertaa vähemmän",
@@ -1009,7 +1009,12 @@
       "hidas_2": "$\\text{hidas}$",
       "nopea_2": "$\\text{nopea}$",
       "energia": "$\\text{energia}\\ (\\text{J})$",
-      "values": {"hidas": "hidas", "nopea": "nopea", "eristetty": "eristetty", "johtava": "johtava"}
+      "values": {
+        "hidas": "hidas",
+        "nopea": "nopea",
+        "eristetty": "eristetty",
+        "johtava": "johtava"
+      }
     },
     "fy3-6": {
       "vesi": "vesi",
@@ -1348,7 +1353,19 @@
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
-      "nopea": "nopea"
+      "nopea": "nopea",
+      "kuvio_valinta": "Voimakuvio",
+      "valmis": "valmis",
+      "rakenna": "rakenna itse",
+      "tarkista": "Tarkista",
+      "p_paino": "paino $\\overline{G}$",
+      "p_tuki": "tukivoima $\\overline{N}$",
+      "p_naru": "narun tai kahvan voima $\\overline{F}$",
+      "p_kitka": "kitka $\\overline{F}_\\mu$",
+      "p_liike": "liikevoima",
+      "k_voimat": "Kaikki kappaleeseen vaikuttavat voimat ovat mukana, eikä kuviossa ole keksittyjä voimia.",
+      "k_suunnat": "Jokainen voima osoittaa fysikaalisesti oikeaan suuntaan.",
+      "k_suuruudet": "Nuolten pituudet ovat oikeassa suhteessa, kun suuruudet tiedetään, eikä voimia ole sekoitettu komponentteihin, nopeuteen tai kiihtyvyyteen."
     },
     "fy4-12": {
       "kaynnista": "Käynnistä",
@@ -2909,7 +2926,10 @@
     "filter_reset": "Näytä kaikki",
     "filter_none": "Yksikään tutkimus ei vastaa valintoja. Muuta valintoja tai näytä kaikki.",
     "filter_count": "Näytetään {shown}/{total} tutkimusta.",
-    "row_count": {"one": "{{n}} tutkimus", "other": "{{n}} tutkimusta"},
+    "row_count": {
+      "one": "{{n}} tutkimus",
+      "other": "{{n}} tutkimusta"
+    },
     "topic_liike": "Liike ja voima",
     "topic_lampo": "Lämpö ja energia",
     "topic_aallot": "Värähtely, aallot ja valo",
@@ -2963,7 +2983,10 @@
     "optional_mark": "valinnaista lisämateriaalia",
     "chapters": "Luvut ja oppitunnit",
     "chapters_lead": "Opintojakson luvut järjestyksessä. Jokaisella luvulla on oma kysymyksensä, ja oppitunnit vastaavat siihen yhdessä.",
-    "row_units": {"one": "{{n}} oppitunti", "other": "{{n}} oppituntia"},
+    "row_units": {
+      "one": "{{n}} oppitunti",
+      "other": "{{n}} oppituntia"
+    },
     "credits": "Kuvat ja videot",
     "credit_source": "lähde",
     "sources": "Lähteet ja tarkistuspäivät",
@@ -3363,8 +3386,32 @@
     "tier_1": "Rutiini",
     "tier_2": "Perus",
     "tier_3": "YO-tyyli",
-    "heat_comp": {"concept": "Käsitteet", "math": "Laskenta", "graph": "Kuvaajat", "experiment": "Kokeellisuus", "communication": "Selittäminen", "transfer": "Soveltaminen"},
-    "heat_unit": {"fy9-koe": "Koe", "fy9-mittaaminen": "Mittaus", "fy9-kokeellisuus": "Koetyö", "fy9-energia": "Energia", "fy9-lampo": "Lämpö", "fy9-kaasut": "Kaasut", "fy9-liike": "Liike", "fy9-voimat": "Voimat", "fy9-sailymislait": "Säilymis", "fy9-ympyraliike": "Ympyrä", "fy9-aallot": "Aallot", "fy9-tasavirta": "Virta", "fy9-sahkokentta": "Kenttä", "fy9-magnetismi-valo": "Magn.", "fy9-moderni": "Moderni", "fy9-harjoituskoe": "Harjoit."},
+    "heat_comp": {
+      "concept": "Käsitteet",
+      "math": "Laskenta",
+      "graph": "Kuvaajat",
+      "experiment": "Kokeellisuus",
+      "communication": "Selittäminen",
+      "transfer": "Soveltaminen"
+    },
+    "heat_unit": {
+      "fy9-koe": "Koe",
+      "fy9-mittaaminen": "Mittaus",
+      "fy9-kokeellisuus": "Koetyö",
+      "fy9-energia": "Energia",
+      "fy9-lampo": "Lämpö",
+      "fy9-kaasut": "Kaasut",
+      "fy9-liike": "Liike",
+      "fy9-voimat": "Voimat",
+      "fy9-sailymislait": "Säilymis",
+      "fy9-ympyraliike": "Ympyrä",
+      "fy9-aallot": "Aallot",
+      "fy9-tasavirta": "Virta",
+      "fy9-sahkokentta": "Kenttä",
+      "fy9-magnetismi-valo": "Magn.",
+      "fy9-moderni": "Moderni",
+      "fy9-harjoituskoe": "Harjoit."
+    },
     "title": "Valmentaja",
     "description": "Valmentaja ehdottaa kertaustehtäviä sen mukaan, mitä olet tällä laitteella jo tehnyt.",
     "diag": "Aloita diagnoosilla",
