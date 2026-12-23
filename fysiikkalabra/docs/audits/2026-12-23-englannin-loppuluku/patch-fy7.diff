@@ -1,0 +1,537 @@
+diff --git a/fysiikkalabra/content/en/FY7/fy7-1/lesson.md b/fysiikkalabra/content/en/FY7/fy7-1/lesson.md
+index 20b682973..30648a353 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-1/lesson.md
++++ b/fysiikkalabra/content/en/FY7/fy7-1/lesson.md
+@@ -152,7 +152,7 @@ B &= \sqrt{B_1^2 + B_2^2} \\
+ where $\theta$ is the angle between the total field and the field $\overline{B}_1$.
+ 
+ ```pysahdy
+-At a place where the horizontal component of the Earth's magnetic field is $30\,\mu\text{T}$, a magnet near the compass has a horizontal field of $40\,\mu\text{T}$ perpendicular to it. What is the magnitude of the total horizontal field?
++At a place where the horizontal component of the Earth's magnetic field is $30\,\mu\text{T}$, a magnet near the compass has a horizontal field of $40\,\mu\text{T}$ perpendicular to the horizontal component of the Earth's field. What is the magnitude of the total horizontal field?
+ ---
+ The total horizontal field follows from the Pythagorean theorem: $B = \sqrt{(30\,\mu\text{T})^2 + (40\,\mu\text{T})^2} = 50\,\mu\text{T}$.
+ ```
+diff --git a/fysiikkalabra/content/en/FY7/fy7-10/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-10/exercises/solutions.md
+index 1e50bdc6c..d55edd3c0 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-10/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-10/exercises/solutions.md
+@@ -173,7 +173,7 @@
+ **Conversions:** Not needed: the angles are in degrees and the refractive indices have no unit.
+ **Substitution:** $n = \dfrac{1.00 \cdot \sin 45.0^\circ}{\sin 28.0^\circ} = 1.506$; $n_\text{max} = \dfrac{\sin 45.5^\circ}{\sin 27.5^\circ} = 1.545$; $n_\text{min} = \dfrac{\sin 44.5^\circ}{\sin 28.5^\circ} = 1.469$; $\Delta n = \dfrac{1.545 - 1.469}{2} = 0.038$
+ **Answer:** $\Delta n \approx 0.038$, two significant figures; an uncertainty is given with one or two significant figures, so the result is $n = 1.51 \pm 0.04$.
+-**Reasonableness:** The relative uncertainty is $0.038 : 1.506 = 0.025 = 2.5\,\%$. A reading of $0.5^\circ$ in the angle of refraction affects the relative value of the sine by about $1.6\,\%$ and in the angle of incidence by about $0.9\,\%$, in total about $2.5\,\%$, so the uncertainty is of the same order of magnitude. The tabulated refractive index of acrylic, $1.49$, is between $1.469$ and $1.545$.
++**Reasonableness:** The relative uncertainty is $0.038 : 1.506 = 0.025 = 2.5\,\%$. A reading uncertainty of $0.5^\circ$ in the angle of refraction affects the relative value of the sine by about $1.6\,\%$ and in the angle of incidence by about $0.9\,\%$, in total about $2.5\,\%$, so the uncertainty is of the same order of magnitude. The tabulated refractive index of acrylic, $1.49$, is between $1.469$ and $1.545$.
+ 
+ ## fy7-10-L3-04
+ **Given:** depth of the object $d = 60.0\,\text{cm}$, viewing angles $\alpha_2 = 10.0^\circ;\ 20.0^\circ;\ 30.0^\circ;\ 40.0^\circ$ and apparent depths $h' = 44.9;\ 43.8;\ 42.0;\ 39.6\,\text{cm}$, refractive index of air $n_2 = 1.00$
+@@ -194,7 +194,7 @@
+ **Conversions:** Not needed: the thicknesses are in millimetres, so $x$ is obtained in millimetres.
+ **Substitution:** a) $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 55.0^\circ}{1.52} = 0.5389$, so $\alpha_2 = 32.61^\circ$. b) $\sin\alpha_3 = \dfrac{1.00 \cdot \sin 55.0^\circ}{1.33} = 0.6159$, so $\alpha_3 = 38.02^\circ$; without the glass plate the result would be the same, because for a ray passing directly from air into water $1.00 \cdot \sin 55.0^\circ = 1.33 \cdot \sin\alpha_3$. c) $$\begin{aligned} x &= 6.0\,\text{mm} \cdot \tan 32.61^\circ \\ &+ 20.0\,\text{mm} \cdot \tan 38.02^\circ \\ &= 3.839\,\text{mm} + 15.636\,\text{mm} \\ &= 19.47\,\text{mm} \end{aligned}$$
+ **Answer:** $x \approx 19.5\,\text{mm}$, three significant figures like the angle of incidence and the refractive indices; the term of the glass ($3.8\,\text{mm}$) is small, so the $20.0\,\text{mm}$ water layer limits the accuracy of the result.
+-**Reasonableness:** If the ray travelled the whole distance of $26.0\,\text{mm}$ in the direction of the air, $55.0^\circ$, the horizontal distance would be $$\begin{aligned} &26.0\,\text{mm} \cdot \tan 55.0^\circ \\ &= 37.1\,\text{mm} \end{aligned}$$. In denser materials the ray is closer to the normal, so the distance is shorter than this, and $19.5\,\text{mm} < 37.1\,\text{mm}$. The angles $32.6^\circ < 38.0^\circ < 55.0^\circ$ are in the order of the refractive indices $1.52 > 1.33 > 1.00$.
++**Reasonableness:** If the ray crossed the whole thickness of $26.0\,\text{mm}$ in the same direction as in air, $55.0^\circ$, the horizontal distance would be $$\begin{aligned} &26.0\,\text{mm} \cdot \tan 55.0^\circ \\ &= 37.1\,\text{mm} \end{aligned}$$. In denser materials the ray is closer to the normal, so the distance is shorter than this, and $19.5\,\text{mm} < 37.1\,\text{mm}$. The angles $32.6^\circ < 38.0^\circ < 55.0^\circ$ are in the order of the refractive indices $1.52 > 1.33 > 1.00$.
+ 
+ ## fy7-10-L2-08
+ **Find:** whether there is an error in the student's calculation and on which line, when the angle of refraction of a beam continuing from the top surface of a glass cube into the air is calculated.
+diff --git a/fysiikkalabra/content/en/FY7/fy7-11/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-11/exercises/solutions.md
+index 32e980be2..8ac15a5a5 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-11/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-11/exercises/solutions.md
+@@ -42,7 +42,7 @@
+ **Given:** angle of incidence at the surface of the droplet $\alpha = 55.0^\circ$, angle of refraction $\beta = 38.0^\circ$, one reflection from the back surface of the droplet
+ **Find:** angle $\theta$ from the direction of the antisolar point in degrees
+ **Principle:** The ray turns by $\alpha - \beta$ at the point of entry, by $180^\circ - 2\beta$ at the reflection and by $\alpha - \beta$ at the point of exit. The total turning is $180^\circ + 2\alpha - 4\beta$, so the light leaves at $180^\circ$ minus the turning, measured from the direction the sunlight came from.
+-**Formula:** $$\begin{aligned} \delta_\text{k} &= (\alpha - \beta) \\ &+ (180^\circ - 2\beta) + (\alpha - \beta) \\ &= 180^\circ + 2\alpha - 4\beta \\ \theta &= 180^\circ - \delta_\text{k} \\ &= 4\beta - 2\alpha \end{aligned}$$
++**Formula:** $$\begin{aligned} \delta_\text{t} &= (\alpha - \beta) \\ &+ (180^\circ - 2\beta) + (\alpha - \beta) \\ &= 180^\circ + 2\alpha - 4\beta \\ \theta &= 180^\circ - \delta_\text{t} \\ &= 4\beta - 2\alpha \end{aligned}$$
+ **Conversions:** Not needed: the angles are in degrees.
+ **Substitution:** $\theta = 4 \cdot 38.0^\circ - 2 \cdot 55.0^\circ = 152.0^\circ - 110.0^\circ = 42.0^\circ$
+ **Answer:** $42.0^\circ$, to one decimal like the angles.
+diff --git a/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
+index 78ae571b7..78c09df03 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-14/exercises/exercises.json
+@@ -138,7 +138,7 @@
+         },
+         {
+           "text": "$d = \\dfrac{\\lambda}{n}$",
+-          "feedback": "Here the thickness of the film has been taken as the path difference only once. The wave reflected from the lower surface travels through the film back and forth, so the path difference is $2nd$, not $nd$."
++          "feedback": "Here the path difference has been taken as only one film thickness. The wave reflected from the lower surface travels through the film back and forth, so the path difference is $2nd$, not $nd$."
+         },
+         {
+           "text": "$d = \\dfrac{\\lambda}{2n}$",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md
+index 7e026d099..b738b6d7c 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-14/exercises/solutions.md
+@@ -127,7 +127,7 @@ The thickness is $1.2$ times as great, and $1.2 \cdot 532\,\text{nm}$ is $638.4\
+ 
+ ## fy7-14-L2-03
+ **Given:** refractive index of the coating $n = 1.38$, of the glass $1.52$, wavelength $\lambda = 520\,\text{nm}$, normal incidence
+-**Find:** the thickness $d$ of the second thinnest destructive coating, in nanometres
++**Find:** the thickness $d$ of the second thinnest coating giving destructive interference, in nanometres
+ **Principle:** Both reflections invert the wave ($1.00 \to 1.38 \to 1.52$), so the inversions cancel each other, and the waves weaken each other when $2nd = (k + \tfrac{1}{2})\lambda$. The thinnest coating is $k = 0$, so the second thinnest is given by $k = 1$.
+ **Formula:** $$\begin{aligned} 2nd &= (k + \tfrac{1}{2})\lambda \\ k = 1:\ 2nd &= \tfrac{3}{2}\lambda \\ d &= \frac{3\lambda}{4n} \end{aligned}$$
+ **Conversions:** Not needed: the wavelength and the thickness are both in nanometres.
+diff --git a/fysiikkalabra/content/en/FY7/fy7-14/lesson.md b/fysiikkalabra/content/en/FY7/fy7-14/lesson.md
+index 8f452427e..032240568 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-14/lesson.md
++++ b/fysiikkalabra/content/en/FY7/fy7-14/lesson.md
+@@ -358,7 +358,7 @@ Many people think that the colours of a soap bubble arise in the same way as the
+ - A reflected wave is inverted, that is, it gets a half-wavelength shift, when the light is reflected at a material of higher refractive index.
+ - A soap film in air has one shift: constructive $2nd = (k + \tfrac{1}{2})\lambda$, destructive $2nd = k\lambda$. In reflected light a very thin film therefore looks almost black.
+ - In white light a film looks colourful because some wavelengths cancel, and the colour changes with the thickness of the film.
+-- An anti-reflection coating has two shifts, and the thinnest destructive coating is $d = \lambda : (4n)$, for example $99.6\,\text{nm}$ for $\text{MgF}_2$ at a wavelength of $550\,\text{nm}$.
++- An anti-reflection coating has two shifts, and the thinnest coating giving destructive interference is $d = \lambda : (4n)$, for example $99.6\,\text{nm}$ for $\text{MgF}_2$ at a wavelength of $550\,\text{nm}$.
+ 
+ <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: after rain there is a puddle on the asphalt, with a thin film of oil on its surface. The film shows winding rings of blue, green, yellow and magenta, because the film is thicker in the middle than at the edges. The colours are calculated for an oil film on water." style="max-width:100%;font-size:24px">
+   <image href="pics/fy7/fy7-14-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>
+diff --git a/fysiikkalabra/content/en/FY7/fy7-15/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-15/exercises/exercises.json
+index b6fb611c4..615226442 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-15/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-15/exercises/exercises.json
+@@ -230,7 +230,7 @@
+     {
+       "id": "fy7-15-L2-05",
+       "level": 2,
+-      "text": "Extension task.\n\nA student investigated Malus's law with a light sensor. A polariser film was in front of the sensor, and the sensor measured the polarised light of a phone display and the background light of the room. The angle $\\theta$ is the angle between the transmission axis of the film and the polarisation direction of the display, and $E$ is the reading of the sensor in lux.\n\nPlot the reading $E$ as a function of the square of the cosine of the angle, $\\cos^2\\theta$, and fit a straight line to the points. The background light adds the same amount to every reading. Subtract the share of the background light. What is the reading that the polarised light of the display alone gives when the transmission axis of the film is aligned with the polarisation of the display?",
++      "text": "Extension task.\n\nA student investigated Malus's law with a light sensor. A polariser film was in front of the sensor, and the sensor measured the polarised light of a phone display and the background light of the room. The angle $\\theta$ is the angle between the transmission axis of the film and the polarisation direction of the display, and $E$ is the reading of the sensor in lux.\n\nPlot the reading $E$ as a function of the square of the cosine of the angle, $\\cos^2\\theta$, and fit a straight line to the points. The background light adds the same amount to every reading. Subtract the contribution of the background light. What is the reading that the polarised light of the display alone gives when the transmission axis of the film is aligned with the polarisation of the display?",
+       "kind": [
+         "data",
+         "graph",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-15/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-15/exercises/solutions.md
+index 834950a02..2cccf5898 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-15/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-15/exercises/solutions.md
+@@ -117,14 +117,14 @@ A refracted ray exists only if the angle of incidence is smaller than the critic
+ ## fy7-15-L3-03
+ **Given:** reading $E_\text{max} = 420\,\text{lx}$ when the film is aligned with the polarisation of the display; reading $E_\text{b} = 16\,\text{lx}$ when the film has been turned by $90.0^\circ$ (background light); angle of rotation $\theta = 60.0^\circ$
+ **Find:** the reading $E$ of the sensor in lux at the angle $60.0^\circ$
+-**Principle:** The reading is the sum of the share of the polarised light of the display and the background light. At $90^\circ$ no light of the display passes through, so the reading $16\,\text{lx}$ is background light alone.
++**Principle:** The reading is the sum of the contribution of the polarised light of the display and the background light. At $90^\circ$ no light of the display passes through, so the reading $16\,\text{lx}$ is background light alone.
+ 
+-The share of the light of the display is at most $E_\text{max} - E_\text{b}$, and according to Malus's law it decreases by the factor $\cos^2\theta$. The reading is proportional to the intensity, so Malus's law also applies to the reading.
++The contribution of the light of the display is at most $E_\text{max} - E_\text{b}$, and according to Malus's law it decreases by the factor $\cos^2\theta$. The reading is proportional to the intensity, so Malus's law also applies to the reading.
+ **Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{b} \\ E_0 &= E_\text{max} - E_\text{b} \\ E &= (E_\text{max} - E_\text{b}) \cos^2\theta + E_\text{b} \end{aligned}$$
+ **Conversions:** Not needed: the readings are in lux, and the angle is in degrees.
+ **Substitution:** $$\begin{aligned} E &= (420\,\text{lx} - 16\,\text{lx}) \cdot \cos^2 60.0^\circ \\ &+ 16\,\text{lx} \\ &= 404\,\text{lx} \cdot 0.250 + 16\,\text{lx} \\ &= 117\,\text{lx} \end{aligned}$$
+ **Answer:** $117\,\text{lx}$, three significant figures like the reading $420\,\text{lx}$.
+-**Reasonableness:** Without the background light the result would be $420\,\text{lx} \cdot 0.250 = 105\,\text{lx}$. The share of the background light does not change as the film is turned, so the reading must be slightly larger, as in the result. The result lies between the largest reading and the background light, as it should.
++**Reasonableness:** Without the background light the result would be $420\,\text{lx} \cdot 0.250 = 105\,\text{lx}$. The contribution of the background light does not change as the film is turned, so the reading must be slightly larger, as in the result. The result lies between the largest reading and the background light, as it should.
+ 
+ ## fy7-15-L1-06
+ **Find:** why polarised sunglasses reduce especially the glare reflected from the surface of water.
+@@ -186,7 +186,7 @@ In situation E the second polariser is crossed with the polarisation direction o
+ ## fy7-15-L2-05
+ **Given:** the measured points $(\theta;\ E)$ of the table at ten angles, of which the largest reading is $322\,\text{lx}$ at $0^\circ$ and the smallest $7\,\text{lx}$ at $90^\circ$
+ **Find:** the reading $E_0$ that the polarised light of the display alone gives when the transmission axis is aligned with the polarisation of the display, in $\text{lx}$
+-**Principle:** The light of the display is polarised, so according to Malus's law its share of the reading is $E_0 \cos^2\theta$. The background light adds the same amount $E_\text{b}$ to every reading, so the reading is $E = E_0 \cos^2\theta + E_\text{b}$.
++**Principle:** The light of the display is polarised, so according to Malus's law its contribution to the reading is $E_0 \cos^2\theta$. The background light adds the same amount $E_\text{b}$ to every reading, so the reading is $E = E_0 \cos^2\theta + E_\text{b}$.
+ 
+ When $E$ is plotted as a function of $\cos^2\theta$, the points lie on a straight line whose slope is $E_0$ and whose constant term is $E_\text{b}$.
+ **Reading the graph:** The points lie on a rising line with points on both sides of it. The angles $0^\circ$, $30^\circ$, $60^\circ$ and $90^\circ$ give the values $\cos^2\theta = 1$, $0.75$, $0.25$ and $0$.
+@@ -283,13 +283,13 @@ If the tilt is more than $33.2^\circ$, the ordinary lens would be better. Polari
+ ## fy7-15-L2-08
+ **Given:** the line in the figure, passing approximately through the points $(0;\ 15\,\text{lx})$ and $(1;\ 375\,\text{lx})$ when the horizontal axis is $\cos^2\theta$; sensor reading $E = 200\,\text{lx}$
+ **Asked:** the angle of the film $\theta$ in degrees
+-**Principle:** The light of the display is polarised, so by Malus's law its share of the reading is $E_0 \cos^2\theta$. The background light adds a constant $E_\text{t}$ to the reading, so $E = E_0 \cos^2\theta + E_\text{t}$. The constant term of the line is $E_\text{t}$ and its slope is $E_0$. The angle is found by solving $\cos^2\theta$ and taking the inverse cosine.
+-**Reading the graph:** The line starts at $\cos^2\theta = 0$ from the reading $E_\text{t} = 15\,\text{lx}$ and rises to $375\,\text{lx}$ at $\cos^2\theta = 1$, so the slope is $E_0 = 375\,\text{lx} - 15\,\text{lx} = 360\,\text{lx}$. The reading $200\,\text{lx}$ corresponds on the line to a point slightly to the right of the middle ($\cos^2\theta = 0.5$), about $\cos^2\theta = 0.51$. The value is read from the line, not from individual data points.
+-**Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \cos^2\theta &= \frac{E - E_\text{t}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{t}}{E_0}} \end{aligned}$$
++**Principle:** The light of the display is polarised, so by Malus's law its contribution to the reading is $E_0 \cos^2\theta$. The background light adds a constant $E_\text{b}$ to the reading, so $E = E_0 \cos^2\theta + E_\text{b}$. The constant term of the line is $E_\text{b}$ and its slope is $E_0$. The angle is found by solving $\cos^2\theta$ and taking the inverse cosine.
++**Reading the graph:** The line starts at $\cos^2\theta = 0$ from the reading $E_\text{b} = 15\,\text{lx}$ and rises to $375\,\text{lx}$ at $\cos^2\theta = 1$, so the slope is $E_0 = 375\,\text{lx} - 15\,\text{lx} = 360\,\text{lx}$. The reading $200\,\text{lx}$ corresponds on the line to a point slightly to the right of the middle ($\cos^2\theta = 0.5$), about $\cos^2\theta = 0.51$. The value is read from the line, not from individual data points.
++**Formula:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{b} \\ \cos^2\theta &= \frac{E - E_\text{b}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{b}}{E_0}} \end{aligned}$$
+ **Conversions:** Not needed: all readings are in lux, and $\cos^2\theta$ is a dimensionless number.
+ **Substitution:** $\cos^2\theta = \dfrac{200\,\text{lx} - 15\,\text{lx}}{360\,\text{lx}} = 0.514$ and $\theta = \cos^{-1}\sqrt{0.514} = \cos^{-1} 0.717 = 44.2^\circ$
+ **Answer:** $44^\circ$, two significant figures according to the accuracy of reading the graph. A good answer is $43\text{–}45^\circ$.
+-**Reasonableness:** The reading $200\,\text{lx}$ is close to $195\,\text{lx}$, which corresponds to $45^\circ$ ($\cos^2 45^\circ = 0.50$), so the angle must be slightly below $45^\circ$. Check: $360\,\text{lx} \cdot \cos^2 44.2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0.514 + 15\,\text{lx} = 200\,\text{lx}$.
++**Reasonableness:** The reading $200\,\text{lx}$ is close to the midpoint of the range of readings, $195\,\text{lx}$, which corresponds to $45^\circ$ ($\cos^2 45^\circ = 0.50$), so the angle must be slightly below $45^\circ$. Check: $360\,\text{lx} \cdot \cos^2 44.2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0.514 + 15\,\text{lx} = 200\,\text{lx}$.
+ 
+ ## fy7-15-L2-09
+ **Find:** why the position of a polarising filter affects the reflection in a window but hardly affects the goods behind it, and why the reflection becomes bright again after a quarter turn
+diff --git a/fysiikkalabra/content/en/FY7/fy7-15/inquiry.json b/fysiikkalabra/content/en/FY7/fy7-15/inquiry.json
+index 8c3b0f6c0..4fc30abab 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-15/inquiry.json
++++ b/fysiikkalabra/content/en/FY7/fy7-15/inquiry.json
+@@ -393,20 +393,20 @@
+         "tolerance": 0.02,
+         "hints": [
+           "Which part of the reading depends on the angle of the film, and which part is the same at all angles?",
+-          "The reading is $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$, where $E_\\text{b}$ is the share of the background light. Which parameter of the line is $E_\\text{p}$?",
++          "The reading is $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$, where $E_\\text{b}$ is the contribution of the background light. Which parameter of the line is $E_\\text{p}$?",
+           "The gradient is the change in the reading when $\\cos^2\\theta$ increases from zero to one."
+         ],
+         "mistakes": [
+           {
+             "value": 374,
+-            "feedback": "This is the reading at the angle $0^\\circ$, and it includes the background light of the room. The share of the light of the display is the gradient of the fitted line, so the constant term must be subtracted from the reading."
++            "feedback": "This is the reading at the angle $0^\\circ$, and it includes the background light of the room. The contribution of the light of the display is the gradient of the fitted line, so the constant term must be subtracted from the reading."
+           },
+           {
+             "value": 14.6,
+-            "feedback": "This is the constant term of the line, that is, the reading when $\\cos^2\\theta = 0$. It is background light of the room, which does not come from the display. The share of the light of the display is the gradient."
++            "feedback": "This is the constant term of the line, that is, the reading when $\\cos^2\\theta = 0$. It is background light of the room, which does not come from the display. The contribution of the light of the display is the gradient."
+           }
+         ],
+-        "solution": "**Given:** the line $E = A \\cos^2\\theta + B$ fitted by the program in the graph, uncertainty of the gradient $\\Delta A = 2.4\\,\\text{lx}$ and constant term $B = 14.6\\,\\text{lx}$; data points in the graph\n\n**Find:** the illuminance $E_\\text{p}$ that the polarised light of the display gives on its own when the film is aligned with the polarisation of the display, in lux\n\n**Principle:** According to Malus's law the share $\\cos^2\\theta$ of the polarised light of the display passes through the film, so the reading it gives is $E_\\text{p} \\cos^2\\theta$. The background light $E_\\text{b}$ of the room is not polarised light from the display, and it adds the same amount to every reading. The reading is therefore $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$, which as a function of $\\cos^2\\theta$ is a line with gradient $E_\\text{p}$ and constant term $E_\\text{b}$. The gradient is read from the fitted line, because the line takes all the measurements into account.\n\n**Reading the graph:** The fitted line passes approximately through the points $(0;\\ 15\\,\\text{lx})$ and $(1.0;\\ 375\\,\\text{lx})$, so the gradient is about $$\\begin{aligned} &(375\\,\\text{lx} - 15\\,\\text{lx}) : 1.0 \\\\ &= 360\\,\\text{lx} \\end{aligned}$$. The exact value calculated by the program is $A = 360.7\\,\\text{lx}$.\n\n**Formula:** $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$ and $E = A \\cos^2\\theta + B$, so $E_\\text{p} = A$\n\n**Conversions:** Not needed: $\\cos^2\\theta$ has no unit, so the unit of the gradient is the same as that of the reading, $\\text{lx}$.\n\n**Substitution:** $E_\\text{p} = A = 360.7\\,\\text{lx}$\n\n**Answer:** $E_\\text{p} \\approx 361\\,\\text{lx}$, three significant figures, because the uncertainty of the gradient, $2.4\\,\\text{lx}$, is of the order of units: $E_\\text{p} = (361 \\pm 2)\\,\\text{lx}$.\n\n**Reasonableness:** The points lie well on a line, so the light obeys Malus's law. The reading at the angle $0^\\circ$ is $374\\,\\text{lx}$, and subtracting the background light of about $15\\,\\text{lx}$ gives about $360\\,\\text{lx}$, as with the gradient. When the film is crossed with the polarisation of the display, the reading $15\\,\\text{lx}$ is almost the same as the constant term, so it is background light."
++        "solution": "**Given:** the line $E = A \\cos^2\\theta + B$ fitted by the program in the graph, uncertainty of the gradient $\\Delta A = 2.4\\,\\text{lx}$ and constant term $B = 14.6\\,\\text{lx}$; data points in the graph\n\n**Find:** the illuminance $E_\\text{p}$ that the polarised light of the display gives on its own when the film is aligned with the polarisation of the display, in lux\n\n**Principle:** According to Malus's law the share $\\cos^2\\theta$ of the polarised light of the display passes through the film, so the reading it gives is $E_\\text{p} \\cos^2\\theta$. The background light $E_\\text{b}$ of the room is not polarised light from the display, and it adds the same amount to every reading. The reading is therefore $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$, which as a function of $\\cos^2\\theta$ is a line with gradient $E_\\text{p}$ and constant term $E_\\text{b}$. The gradient is read from the fitted line, because the line takes all the measurements into account.\n\n**Reading the graph:** The fitted line passes approximately through the points $(0;\\ 15\\,\\text{lx})$ and $(1.0;\\ 375\\,\\text{lx})$, so the gradient is about $$\\begin{aligned} &(375\\,\\text{lx} - 15\\,\\text{lx}) : 1.0 \\\\ &= 360\\,\\text{lx} \\end{aligned}$$. The exact value calculated by the program is $A = 360.7\\,\\text{lx}$.\n\n**Formula:** $E = E_\\text{p} \\cos^2\\theta + E_\\text{b}$ and $E = A \\cos^2\\theta + B$, so $E_\\text{p} = A$\n\n**Conversions:** Not needed: $\\cos^2\\theta$ has no unit, so the unit of the gradient is the same as that of the reading, $\\text{lx}$.\n\n**Substitution:** $E_\\text{p} = A = 360.7\\,\\text{lx}$\n\n**Answer:** $E_\\text{p} \\approx 361\\,\\text{lx}$, three significant figures, because the uncertainty of the gradient, $2.4\\,\\text{lx}$, is a few lux: $E_\\text{p} = (361 \\pm 2)\\,\\text{lx}$.\n\n**Reasonableness:** The points lie well on a line, so the light obeys Malus's law. The reading at the angle $0^\\circ$ is $374\\,\\text{lx}$, and subtracting the background light of about $15\\,\\text{lx}$ gives about $360\\,\\text{lx}$, as with the gradient. When the film is crossed with the polarisation of the display, the reading $15\\,\\text{lx}$ is almost the same as the constant term, so it is background light."
+       },
+       "optional": true
+     },
+diff --git a/fysiikkalabra/content/en/FY7/fy7-15/lesson.md b/fysiikkalabra/content/en/FY7/fy7-15/lesson.md
+index 36fc3bbeb..916e84423 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-15/lesson.md
++++ b/fysiikkalabra/content/en/FY7/fy7-15/lesson.md
+@@ -255,7 +255,7 @@ By Malus's law $I = I_0 \cos^2\theta = 200\,\text{W/m}^2 \cdot \cos^2 60^\circ =
+ ```
+ 
+ ### Investigating Malus's law by measuring
+-Malus's law can be investigated, for example, with a phone display, whose light is polarised. A polarising film is placed in front of the display and a light sensor behind the film. The film is turned in steps of, for example, $15^\circ$, and the angle and the reading of the sensor are recorded. When the readings are plotted as a function of $\cos^2\theta$, the points should lie on a straight line. The sensor measures illuminance $E$ in lux ($\text{lx}$), which is proportional to the intensity of the light. The background light of the room raises all readings by the same amount, so the line does not pass through the origin. The constant term of the line is the share of the background light, and the gradient is the reading that the polarised light of the display alone gives when the film is aligned with the polarisation of the display. The uncertainty of the angle $\Delta\theta$ is of the order of a few degrees, because the transmission axis of the film is not known accurately. In real sets of measurements the data points do not usually lie exactly on one line because of measurement uncertainty.
++Malus's law can be investigated, for example, with a phone display, whose light is polarised. A polarising film is placed in front of the display and a light sensor behind the film. The film is turned in steps of, for example, $15^\circ$, and the angle and the reading of the sensor are recorded. When the readings are plotted as a function of $\cos^2\theta$, the points should lie on a straight line. The sensor measures illuminance $E$ in lux ($\text{lx}$), which is proportional to the intensity of the light. The background light of the room raises all readings by the same amount, so the line does not pass through the origin. The constant term of the line is the contribution of the background light, and the gradient is the reading that the polarised light of the display alone gives when the film is aligned with the polarisation of the display. The uncertainty of the angle $\Delta\theta$ is of the order of a few degrees, because the transmission axis of the film is not known accurately. In real sets of measurements the data points do not usually lie exactly on one line because of measurement uncertainty.
+ 
+ ### Brewster's law
+ When light goes from a substance with refractive index $n_1$ into a substance with refractive index $n_2$, the reflected light is completely polarised at one angle of incidence, **Brewster's angle** $\alpha_\text{B}$. The reflected and the refracted ray are then perpendicular to each other, so the angle of refraction is $\alpha_2 = 90^\circ - \alpha_\text{B}$ and $\sin\alpha_2 = \cos\alpha_\text{B}$. Substituting this into the law of refraction (chapter *Reflection and refraction of light*) gives
+diff --git a/fysiikkalabra/content/en/FY7/fy7-2/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-2/exercises/exercises.json
+index 851807d9d..7af94ec03 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-2/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-2/exercises/exercises.json
+@@ -252,7 +252,7 @@
+         },
+         {
+           "text": "The radius grows faster than the speed, so the circumference gets longer by more and a revolution takes more time.",
+-          "feedback": "The radius is directly proportional to the speed, $r \\propto v$, not steeper. Double the speed gives exactly double the radius and circumference, so the longer path exactly cancels the greater speed."
++          "feedback": "The radius is directly proportional to the speed, $r \\propto v$, and does not grow any faster than that. Double the speed gives exactly double the radius and circumference, so the longer path exactly cancels the greater speed."
+         },
+         {
+           "text": "The radius grows in the same proportion as the speed, so the circumference gets longer by the same factor and the period stays the same.",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-2/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-2/exercises/solutions.md
+index e8278fcaa..1631bfa07 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-2/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-2/exercises/solutions.md
+@@ -137,7 +137,7 @@ c) At the same speed and field $m : q = rB : v$ is proportional to the radius, s
+ 
+ The ion on path 2 has almost the same $m : q$ but the opposite charge: it can be an H$^-$ ion, in which two electrons surround the proton and the mass is practically the mass of the proton.
+ 
+-The $m : q = 2.1 \cdot 10^{-8}\,\text{kg/C}$ of the ion on path 3 is double, for example an H$_2^+$ ion, whose mass is double and charge $e$. The speed $2.0 \cdot 10^{5}\,\text{m/s}$ corresponds to an energy of about $210\,\text{eV}$ for a proton, so the ion beam travels in the vacuum chamber without collisions.
++The $m : q = 2.1 \cdot 10^{-8}\,\text{kg/C}$ of the ion on path 3 is double, for example an H$_2^+$ ion, whose mass is double and charge $e$. The speed $2.0 \cdot 10^{5}\,\text{m/s}$ corresponds to an energy of about $210\,\text{eV}$ for a proton; in the vacuum chamber the ion beam travels without collisions.
+ 
+ ## fy7-2-L2-06
+ **Given:** points of impact A, B and C at distances $d_\text{A} = 19.2\,\text{cm}$, $d_\text{B} = 20.1\,\text{cm}$ and $d_\text{C} = 20.7\,\text{cm}$, hits $N_\text{A} = 7890$, $N_\text{B} = 1000$ and $N_\text{C} = 1110$; $m_\text{A} = 24.0\,\text{u}$; the same charge, speed and field
+diff --git a/fysiikkalabra/content/en/FY7/fy7-2/figures.json b/fysiikkalabra/content/en/FY7/fy7-2/figures.json
+index 3d76d99f2..7ab40299a 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-2/figures.json
++++ b/fysiikkalabra/content/en/FY7/fy7-2/figures.json
+@@ -4,7 +4,7 @@
+  "positiivinen ": "positive ",
+  "negatiivinen ": "negative ",
+  "paperiin": "into the page",
+- "Kaavakuva: positiivinen hiukkanen kiertää ympyrärataa myötäpäivään magneettikentässä, joka osoittaa paperista ulos (vihreät pisteympyrät). Radan neljässä kohdassa sininen nopeusnuoli on radan tangentin suuntainen ja punainen magneettisen voiman nuoli osoittaa kohti ympyrän keskipistettä. Nuolet ovat joka kohdassa yhtä pitkät, koska vauhti ei muutu. Keskipisteestä rataan on piirretty säde r.": "Schematic diagram: a positive particle moves clockwise round a circular path in a magnetic field that points out of the page (green dotted circles). At four points of the path the blue velocity arrow is along the tangent of the path and the red magnetic force arrow points towards the centre of the circle. The arrows are equally long at every point, because the speed does not change. A radius r is drawn from the centre to the path.",
++ "Kaavakuva: positiivinen hiukkanen kiertää ympyrärataa myötäpäivään magneettikentässä, joka osoittaa paperista ulos (vihreät pisteympyrät). Radan neljässä kohdassa sininen nopeusnuoli on radan tangentin suuntainen ja punainen magneettisen voiman nuoli osoittaa kohti ympyrän keskipistettä. Nuolet ovat joka kohdassa yhtä pitkät, koska vauhti ei muutu. Keskipisteestä rataan on piirretty säde r.": "Schematic diagram: a positive particle moves clockwise round a circular path in a magnetic field that points out of the page (green circled dots). At four points of the path the blue velocity arrow is along the tangent of the path and the red magnetic force arrow points towards the centre of the circle. The arrows are equally long at every point, because the speed does not change. A radius r is drawn from the centre to the path.",
+  "paperista ulos": "out of the page",
+  "myötäpäivään": "clockwise",
+  "Kuvaaja mittakaavassa: ympyräradan säde r senttimetreinä hiukkasen vauhdin v funktiona, kun magneettikenttä on 0,20 teslaa. Protonin suora nousee origosta arvoon 10,4 cm vauhdilla 2,0 miljoonaa metriä sekunnissa, deuteronin suora kaksi kertaa jyrkemmin arvoon 20,9 cm. Säde on suoraan verrannollinen vauhtiin ja massaan. Kuvaaja näyttää säteen r, ei halkaisijaa 2r.": "Graph drawn to scale: the radius r of the circular path in centimetres as a function of the speed v of the particle, when the magnetic field is 0.20 tesla. The line for the proton rises from the origin to 10.4 cm at a speed of 2.0 million metres per second, and the line for the deuteron twice as steeply to 20.9 cm. The radius is directly proportional to the speed and to the mass. The graph shows the radius r, not the diameter 2r.",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-2/lesson.md b/fysiikkalabra/content/en/FY7/fy7-2/lesson.md
+index 824fb8a99..fa45c134e 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-2/lesson.md
++++ b/fysiikkalabra/content/en/FY7/fy7-2/lesson.md
+@@ -112,7 +112,7 @@ Because the magnetic force is perpendicular to the velocity at every moment, it
+ 
+ For example, a proton flying at a speed of $1.0 \cdot 10^{6}\,\text{m/s}$ perpendicular to a field of $0.20\,\text{T}$ is acted on by a force of $3.2 \cdot 10^{-14}\,\text{N}$, and it goes round a circle of radius about $5.2\,\text{cm}$. The weight of the proton, $1.6 \cdot 10^{-26}\,\text{N}$, is about $10^{12}$ times smaller, so gravity is neglected in the motion of particles.
+ 
+-<svg data-fig="circle-path" viewBox="0 0 600 360" role="img" aria-label="Schematic diagram: a positive particle moves clockwise round a circular path in a magnetic field that points out of the page (green dotted circles). At four points of the path the blue velocity arrow is along the tangent of the path and the red magnetic force arrow points towards the centre of the circle. The arrows are equally long at every point, because the speed does not change. A radius r is drawn from the centre to the path." style="max-width:100%;font-size:24px">
++<svg data-fig="circle-path" viewBox="0 0 600 360" role="img" aria-label="Schematic diagram: a positive particle moves clockwise round a circular path in a magnetic field that points out of the page (green circled dots). At four points of the path the blue velocity arrow is along the tangent of the path and the red magnetic force arrow points towards the centre of the circle. The arrows are equally long at every point, because the speed does not change. A radius r is drawn from the centre to the path." style="max-width:100%;font-size:24px">
+   <image href="pics/fy7/fy7-2-circle-path.webp" x="0" y="0" width="600" height="367.5" preserveAspectRatio="none"/>
+   <foreignObject x="238" y="187.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$r$</div></foreignObject>
+   <foreignObject x="370" y="41.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+diff --git a/fysiikkalabra/content/en/FY7/fy7-3/figures.json b/fysiikkalabra/content/en/FY7/fy7-3/figures.json
+index 772e666eb..5147dd497 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-3/figures.json
++++ b/fysiikkalabra/content/en/FY7/fy7-3/figures.json
+@@ -1,5 +1,5 @@
+ {
+- "Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä, harmaa sähkömagneetti, joka pitää ruosteista autonromua kiinni pohjassaan ja nostaa sen irti romukasan päältä. Taustalla on romukasoja ja taivas.": "Illustration: a scrapyard crane. From the end of the boom of the crane a round grey electromagnet hangs on chains; it holds a rusty scrap car by its bottom and lifts it off a heap of scrap. In the background are heaps of scrap and the sky.",
++ "Kuvitus: romuttamon nosturi. Nosturin puomin päästä riippuu ketjuissa pyöreä, harmaa sähkömagneetti, joka pitää ruosteista autonromua kiinni pohjassaan ja nostaa sen irti romukasan päältä. Taustalla on romukasoja ja taivas.": "Illustration: a scrapyard crane. From the end of the boom of the crane a round grey electromagnet hangs on chains; it holds a rusty scrap car against its underside and lifts it off a heap of scrap. In the background are heaps of scrap and the sky.",
+  "Kaavakuva, ei mittakaavassa, kaksi osaa. Vasemmalla pystysuora virtajohdin pöytälevyn läpi sivulta katsottuna: violetti nuoli osoittaa virran ylöspäin, ja johtimen ympärillä on kolme vihreää ympyränmuotoista kenttäviivaa, joiden nuolet kiertävät ylhäältä katsottuna vastapäivään. Oikealla sama tilanne ylhäältä: johdin on piste ympyrän sisällä, koska virta tulee kohti katsojaa, ja sen ympärillä on kolme samankeskistä kenttäviivaa vastapäivään. Neljä kompassia kenttäviivalla: jokaisen neulan pohjoispää, vaaleanpunainen, osoittaa kenttäviivan suuntaan.": "Schematic figure, not to scale, in two parts. On the left a vertical current-carrying wire through a table top seen from the side: a purple arrow shows the current upwards, and around the wire there are three green circular field lines whose arrows go round anticlockwise seen from above. On the right the same situation from above: the wire is a dot inside a circle, because the current comes towards the viewer, and around it there are three concentric field lines going anticlockwise. Four compasses on a field line: the north end of each needle, pink, points in the direction of the field line.",
+  "sivulta": "from the side",
+  "ylhäältä": "from above",
+@@ -13,7 +13,7 @@
+  "virta katkaistu": "current switched off",
+  "rauta": "iron",
+  "Kuvaaja mittakaavassa: suoran johtimen magneettivuon tiheys B mikrotesloina etäisyyden r funktiona senttimetreinä, kun virta on 10 A. Käyrä laskee etäisyyden kasvaessa: 1 cm:n etäisyydellä B on 200 µT, 2 cm:n etäisyydellä 100 µT ja 4 cm:n etäisyydellä 50 µT. Kun etäisyys kaksinkertaistuu, kenttä puolittuu.": "Graph to scale: the magnetic flux density B of a straight wire in microtesla as a function of the distance r in centimetres, when the current is 10 A. The curve falls as the distance grows: at a distance of 1 cm B is 200 µT, at 2 cm it is 100 µT and at 4 cm it is 50 µT. When the distance doubles, the field is halved.",
+- "Kaavakuva, ei mittakaavassa: käämi sivulta. Käämissä on N kierrosta kuparijohdinta pituudella l. Johtimen päistä kulkee virta I, joka on merkitty violetilla nuolella. Käämin sisällä vihreä nuoli osoittaa akselin suuntaan; sen merkintä B on käämin vasemmalla puolella nuolen kohdalla.": "Schematic figure, not to scale: a coil seen from the side. The coil has N turns of copper wire over a length l. A current I, marked with a purple arrow, flows from the ends of the wire. Inside the coil a green arrow points along the axis; its label B is on the left of the coil, level with the arrow.",
++ "Kaavakuva, ei mittakaavassa: käämi sivulta. Käämissä on N kierrosta kuparijohdinta pituudella l. Johtimen päistä kulkee virta I, joka on merkitty violetilla nuolella. Käämin sisällä vihreä nuoli osoittaa akselin suuntaan; sen merkintä B on käämin vasemmalla puolella nuolen kohdalla.": "Schematic figure, not to scale: a coil seen from the side. The coil has N turns of copper wire over a length l. A current I, marked with a purple arrow, flows through the ends of the wire. Inside the coil a green arrow points along the axis; its label B is on the left of the coil, level with the arrow.",
+  "kierrosta": "turns",
+  "Kuvaaja mittakaavassa: käämin keskeltä mitattu magneettivuon tiheys B millitesloina virran I funktiona ampeereina. Kuusi mittauspistettä virroilla 0; 0,5; 1,0; 1,5; 2,0 ja 2,5 A ovat lähes suoralla, ja niiden läpi on piirretty sovitettu suora. Ruudukon väli on 0,5 A ja 1 mT.": "Graph to scale: the magnetic flux density B measured at the centre of a coil, in millitesla, as a function of the current I in amperes. Six measured points at currents 0; 0.5; 1.0; 1.5; 2.0 and 2.5 A lie almost on a straight line, and a fitted line has been drawn through them. The grid spacing is 0.5 A and 1 mT.",
+  "mT": "mT",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-3/lesson.md b/fysiikkalabra/content/en/FY7/fy7-3/lesson.md
+index aa34ef7c2..dd0726b18 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-3/lesson.md
++++ b/fysiikkalabra/content/en/FY7/fy7-3/lesson.md
+@@ -2,7 +2,7 @@
+ 
+ > **Why** can the magnet of a scrapyard crane lift a tonne of scrap car into the air and drop it at the press of a button, when a fridge magnet never lets go?
+ 
+-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a scrapyard crane. From the end of the boom of the crane a round grey electromagnet hangs on chains; it holds a rusty scrap car by its bottom and lifts it off a heap of scrap. In the background are heaps of scrap and the sky." class="fig-hero" style="max-width:100%;font-size:24px">
++<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a scrapyard crane. From the end of the boom of the crane a round grey electromagnet hangs on chains; it holds a rusty scrap car against its underside and lifts it off a heap of scrap. In the background are heaps of scrap and the sky." class="fig-hero" style="max-width:100%;font-size:24px">
+   <image href="pics/fy7/fy7-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
+ </svg>
+ 
+@@ -128,7 +128,7 @@ magnetic flux density of a long solenoid :: B = \mu_0 \frac{N I}{l}
+ ```
+ where $N$ is the number of turns of the coil, $I$ the current (A) and $l$ the length of the coil (m). The field depends on the turn density $N : l$, that is, on how many turns there are per metre, and not on the thickness of the coil. The formula holds when the coil is much longer than it is wide and has only air inside it. At the ends of the coil the field is about half of its value at the centre, and an iron core makes the field many times stronger.
+ 
+-<svg data-fig="coil-dims" viewBox="0 0 600 330" role="img" aria-label="Schematic figure, not to scale: a coil seen from the side. The coil has N turns of copper wire over a length l. A current I, marked with a purple arrow, flows from the ends of the wire. Inside the coil a green arrow points along the axis; its label B is on the left of the coil, level with the arrow." style="max-width:100%;font-size:24px">
++<svg data-fig="coil-dims" viewBox="0 0 600 330" role="img" aria-label="Schematic figure, not to scale: a coil seen from the side. The coil has N turns of copper wire over a length l. A current I, marked with a purple arrow, flows through the ends of the wire. Inside the coil a green arrow points along the axis; its label B is on the left of the coil, level with the arrow." style="max-width:100%;font-size:24px">
+   <image href="pics/fy7/fy7-3-coil-dims.webp" x="0" y="1.2" width="597" height="338.3" preserveAspectRatio="none"/>
+   <foreignObject x="73" y="135.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
+   <foreignObject x="60" y="253.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+diff --git a/fysiikkalabra/content/en/FY7/fy7-4/figures.json b/fysiikkalabra/content/en/FY7/fy7-4/figures.json
+index a58c1c670..8c72e59e8 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-4/figures.json
++++ b/fysiikkalabra/content/en/FY7/fy7-4/figures.json
+@@ -1,6 +1,6 @@
+ {
+  "Kuvitus: työpöydällä on puinen kaiutin, jonka kartiosta lähtee ääniaaltoja, ja sen vieressä pöytätuuletin, jonka siivet pyörivät. Kumpaakaan ei kosketa, mutta kartio värähtelee ja siivet pyörivät, kun laitteisiin kytketään sähkövirta.": "Illustration: on a desk there is a wooden loudspeaker, from whose cone sound waves spread, and next to it a desk fan with turning blades. Nobody touches either, but the cone vibrates and the blades turn when electric current is switched on to the devices.",
+- "Kaksi periaatekuvaa, ei mittakaavassa. Vasemmalla johdin nähdään päästä päin kahden magneetin navan välissä: N-napa on ylhäällä ja S-napa alhaalla, joten magneettikenttä osoittaa alaspäin. Virta kulkee johtimessa paperiin päin, ja magneettikentän voima työntää johdinta vasemmalle, kohtisuoraan sekä virtaa että kenttää vastaan. Oikealla oikean käden sääntö: peukalo osoittaa virran suuntaan, muut sormet kentän suuntaan (vinosti piirretty nuoli tulee kohti katsojaa), ja voima osoittaa kämmenestä ulos, tässä alaspäin. Kolme nuolta ovat keskenään kohtisuorassa.": "Two schematic figures, not to scale. On the left a wire is seen end-on between the poles of two magnets: the N pole is at the top and the S pole at the bottom, so the magnetic field points downwards. The current flows into the page in the wire, and the force of the magnetic field pushes the wire to the left, perpendicular to both the current and the field. On the right the right-hand rule: the thumb points in the direction of the current, the other fingers in the direction of the field (the obliquely drawn arrow comes towards the viewer), and the force points out of the palm, here downwards. The three arrows are perpendicular to each other.",
++ "Kaksi periaatekuvaa, ei mittakaavassa. Vasemmalla johdin nähdään päästä päin kahden magneetin navan välissä: N-napa on ylhäällä ja S-napa alhaalla, joten magneettikenttä osoittaa alaspäin. Virta kulkee johtimessa paperiin päin, ja magneettikentän voima työntää johdinta vasemmalle, kohtisuoraan sekä virtaa että kenttää vastaan. Oikealla oikean käden sääntö: peukalo osoittaa virran suuntaan, muut sormet kentän suuntaan (vinosti piirretty nuoli tulee kohti katsojaa), ja voima osoittaa kämmenestä ulos, tässä alaspäin. Kolme nuolta ovat keskenään kohtisuorassa.": "Two schematic figures, not to scale. On the left a wire is seen end-on between two magnet poles: the N pole is at the top and the S pole at the bottom, so the magnetic field points downwards. The current flows into the page in the wire, and the force of the magnetic field pushes the wire to the left, perpendicular to both the current and the field. On the right the right-hand rule: the thumb points in the direction of the current, the other fingers in the direction of the field (the obliquely drawn arrow comes towards the viewer), and the force points out of the palm, here downwards. The three arrows are perpendicular to each other.",
+  "peukalo": "thumb",
+  "sormet": "fingers",
+  "kämmen": "palm",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-4/inquiry.json b/fysiikkalabra/content/en/FY7/fy7-4/inquiry.json
+index 640d23780..21970a217 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-4/inquiry.json
++++ b/fysiikkalabra/content/en/FY7/fy7-4/inquiry.json
+@@ -295,7 +295,7 @@
+         },
+         {
+           "value": 0.3,
+-          "feedback": "You calculated the force over a distance of one metre. The leads run parallel for $2.0\\,\\text{m}$, so the force on the whole parallel part is twice as large."
++          "feedback": "You calculated the force on a one-metre length. The leads run parallel for $2.0\\,\\text{m}$, so the force on the whole parallel part is twice as large."
+         }
+       ],
+       "solution": "**Given:** currents of the leads $I_1 = I_2 = 150\\,\\text{A}$ in opposite directions, length of the parallel part $l = 2.0\\,\\text{m}$, distance $r = 1.5\\,\\text{cm}$, $\\mu_0 \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$\n\n**Find:** force $F$ between the leads in newtons\n\n**Principle:** Each lead is in the magnetic field of the other. The field of the first lead circles around it, so at the second lead it is perpendicular to the lead and equally strong along the whole parallel stretch. A force $F = I_2 l B_1$ therefore acts on the second lead. The currents are in opposite directions, so the leads repel each other.\n\n**Formula:** $B_1 = \\dfrac{\\mu_0 I_1}{2\\pi r}$ and $F = I_2 l B_1$\n\n**Conversions:** $r = 1.5\\,\\text{cm} = 1.5 \\cdot 0.01\\,\\text{m} = 0.015\\,\\text{m}$\n\n**Substitution:** $B_1 = \\dfrac{4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot 150\\,\\text{A}}{2\\pi \\cdot 0.015\\,\\text{m}} = 2.0 \\cdot 10^{-3}\\,\\text{T}$ and $F = 150\\,\\text{A} \\cdot 2.0\\,\\text{m} \\cdot 2.0 \\cdot 10^{-3}\\,\\text{T} = 0.60\\,\\text{N}$\n\n**Answer:** $0.60\\,\\text{N}$, two significant figures like the distance $1.5\\,\\text{cm}$ and the length $2.0\\,\\text{m}$. The leads repel each other.\n\n**Reasonableness:** The field at the second lead is $B_1 = 2.0 \\cdot 10^{-3}\\,\\text{T}$, about $40$ times the Earth's field but small compared with a magnet. The force corresponds to the weight of an object of about $60\\,\\text{g}$, so the leads may jerk slightly when the motor starts, but they do not jump."
+diff --git a/fysiikkalabra/content/en/FY7/fy7-4/lesson.md b/fysiikkalabra/content/en/FY7/fy7-4/lesson.md
+index 2f62e8f0f..6deb14f01 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-4/lesson.md
++++ b/fysiikkalabra/content/en/FY7/fy7-4/lesson.md
+@@ -11,7 +11,7 @@
+ ### A magnetic field pushes a current-carrying wire
+ In the chapter *Charged particle in electric and magnetic fields*, a magnetic field exerted on a moving charged particle a force perpendicular to both the velocity of the particle and the field. An electric current in a wire is a motion of charges: the conduction electrons of the metal move along the wire. The magnetic field exerts a force on every moving electron, and the electrons pass it on to the metal of the wire, so the force acts on the whole wire. When a light copper wire is hung between the poles of a horseshoe magnet and a current is switched on, the wire swings sideways. Copper is not ferromagnetic, and the magnet does not attract it: the force appears only when there is a current in the wire.
+ 
+-<svg data-fig="swing" viewBox="0 0 600 360" role="img" aria-label="Two schematic figures, not to scale. On the left a wire is seen end-on between the poles of two magnets: the N pole is at the top and the S pole at the bottom, so the magnetic field points downwards. The current flows into the page in the wire, and the force of the magnetic field pushes the wire to the left, perpendicular to both the current and the field. On the right the right-hand rule: the thumb points in the direction of the current, the other fingers in the direction of the field (the obliquely drawn arrow comes towards the viewer), and the force points out of the palm, here downwards. The three arrows are perpendicular to each other." style="max-width:100%;font-size:24px">
++<svg data-fig="swing" viewBox="0 0 600 360" role="img" aria-label="Two schematic figures, not to scale. On the left a wire is seen end-on between two magnet poles: the N pole is at the top and the S pole at the bottom, so the magnetic field points downwards. The current flows into the page in the wire, and the force of the magnetic field pushes the wire to the left, perpendicular to both the current and the field. On the right the right-hand rule: the thumb points in the direction of the current, the other fingers in the direction of the field (the obliquely drawn arrow comes towards the viewer), and the force points out of the palm, here downwards. The three arrows are perpendicular to each other." style="max-width:100%;font-size:24px">
+   <image href="pics/fy7/fy7-4-swing.webp" x="1.2" y="1.2" width="597" height="366.9" preserveAspectRatio="none"/>
+   <foreignObject x="150" y="53.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{N}$</div></foreignObject>
+   <foreignObject x="150" y="281.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{S}$</div></foreignObject>
+diff --git a/fysiikkalabra/content/en/FY7/fy7-5/exercises/exercises.json b/fysiikkalabra/content/en/FY7/fy7-5/exercises/exercises.json
+index 976b81629..e625750e2 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-5/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY7/fy7-5/exercises/exercises.json
+@@ -45,7 +45,7 @@
+     {
+       "id": "fy7-5-L1-05",
+       "level": 1,
+-      "text": "An induced voltage of $12\\,\\text{mV}$ is measured between the ends of a metal rod sliding on two rails. The distance between the rails is $0.30\\,\\text{m}$, and the magnetic flux density of the field perpendicular to the plane of the rails is $0.080\\,\\text{T}$. The rod moves perpendicular to itself. How large is the speed of the rod?",
++      "text": "An induced voltage of $12\\,\\text{mV}$ is measured between the ends of a metal rod sliding on two rails. The distance between the rails is $0.30\\,\\text{m}$, and the magnetic flux density of the field perpendicular to the plane of the rails is $0.080\\,\\text{T}$. The rod moves perpendicular to its own length. How large is the speed of the rod?",
+       "answer": 0.5,
+       "unit": "m/s",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/en/FY7/fy7-5/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-5/exercises/solutions.md
+index def79c02b..d15d71fbf 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-5/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-5/exercises/solutions.md
+@@ -101,7 +101,7 @@ $$, so $|e| = 20 \cdot 7.5 \cdot 10^{-4}\,\text{Wb} : 0.20\,\text{s} = 0.075\,\t
+ ## fy7-5-L3-01
+ **Given:** speed of the train $v = 200\,\text{km/h}$, length of the axle from rail to rail $l = 1524\,\text{mm}$, vertical component of the Earth's magnetic field $B_\text{v} = 50\,\mu\text{T}$
+ **Find:** induced voltage $e$ between the ends of the axle in millivolts
+-**Principle:** The axle is a metal rod that moves horizontally, perpendicular to itself. The magnetic force on the electrons is perpendicular to the velocity and the field; a component along the axle arises only from the vertical component of the field, because the horizontal component is either parallel to the velocity or gives a vertical force.
++**Principle:** The axle is a metal rod that moves horizontally, perpendicular to its own length. The magnetic force on the electrons is perpendicular to the velocity and the field; a component along the axle arises only from the vertical component of the field, because the horizontal component is either parallel to the velocity or gives a vertical force.
+ 
+ The voltage is therefore given by $e = vB_\text{v}l$.
+ **Formula:** $e = vB_\text{v}l$
+diff --git a/fysiikkalabra/content/en/FY7/fy7-6/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-6/exercises/solutions.md
+index 6124c2048..3fd86cbda 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-6/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-6/exercises/solutions.md
+@@ -158,12 +158,12 @@ The magnet would gain kinetic energy and the ring electrical energy without anyt
+ When the product is constant, $e = \dfrac{\text{constant}}{\Delta t}$, so the voltage is inversely proportional to the time. A faster push thus induces a greater voltage.
+ 
+ ## fy7-6-L3-01
+-**Given:** mass of the magnet $m = 20\,\text{g}$, length of the tube $h = 1.00\,\text{m}$, number of drops $n = 50$, speed at the end $v = 0.15\,\text{m/s}$, mass of the tube $m_\text{p} = 0.35\,\text{kg}$, specific heat capacity of copper $c = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $g = 9.81\,\text{m/s}^2$
++**Given:** mass of the magnet $m = 20\,\text{g}$, length of the tube $h = 1.00\,\text{m}$, number of drops $n = 50$, speed at the end $v = 0.15\,\text{m/s}$, mass of the tube $m_\text{tube} = 0.35\,\text{kg}$, specific heat capacity of copper $c = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $g = 9.81\,\text{m/s}^2$
+ **Find:** the rise in temperature $\Delta T$ of the tube in kelvins
+ **Principle:** Energy is conserved. In each drop, the part of the decrease in the potential energy of the magnet that does not remain as kinetic energy is converted through the eddy currents into internal energy of the tube.
+ 
+ No heat is transferred to the surroundings, so all this energy raises the temperature of the tube, and the state of the copper does not change.
+-**Formula:** $$\begin{aligned} m g h &= \frac{m v^2}{2} + Q_1 \\ Q &= n Q_1 \\ Q &= c m_\text{p} \Delta T \\ \Delta T &= \frac{Q}{c m_\text{p}} \\ &= \frac{n \left(m g h - \frac{m v^2}{2}\right)}{c m_\text{p}} \end{aligned}$$
++**Formula:** $$\begin{aligned} m g h &= \frac{m v^2}{2} + Q_1 \\ Q &= n Q_1 \\ Q &= c m_\text{tube} \Delta T \\ \Delta T &= \frac{Q}{c m_\text{tube}} \\ &= \frac{n \left(m g h - \frac{m v^2}{2}\right)}{c m_\text{tube}} \end{aligned}$$
+ **Conversions:** $m = 20\,\text{g} = 20 \cdot 0.001\,\text{kg} = 0.020\,\text{kg}$
+ **Substitution:** $$\begin{aligned} &m g h - \tfrac{1}{2} m v^2 \\ &= 0.020\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &\cdot 1.00\,\text{m} \\ &- \tfrac{1}{2} \cdot 0.020\,\text{kg} \cdot (0.15\,\text{m/s})^2 \\ &= 0.19620\,\text{J} - 0.000225\,\text{J} \\ &= 0.195975\,\text{J} \end{aligned}$$, so $Q = 50 \cdot 0.195975\,\text{J} = 9.79875\,\text{J}$ and $\Delta T = \dfrac{9.79875\,\text{J}}{385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.35\,\text{kg}} = 0.07272\,\text{K}$
+ **Answer:** $0.073\,\text{K}$, two significant figures like the mass of the tube $0.35\,\text{kg}$ and the mass of the magnet $20\,\text{g}$.
+diff --git a/fysiikkalabra/content/en/FY7/fy7-7/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-7/exercises/solutions.md
+index 0e6d6769c..3d75c4bba 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-7/exercises/solutions.md
+@@ -244,15 +244,15 @@ The peak value of graph D is correct, but its period is $40\,\text{ms}$: the num
+ 
+ ## fy7-7-L2-08
+ **Given:** the simulation ([PhET – Faraday's Law](https://phet.colorado.edu/en/simulations/faradays-law)) with a bar magnet, a coil, a bulb and a voltmeter without numerical values; in the example of part c) the number of turns $N = 4$, the change of the flux through one turn $\Delta\Phi = 0.25\,\text{mWb}$ and the durations of the push $\Delta t_1 = 2.0\,\text{s}$ and $\Delta t_2 = 0.50\,\text{s}$
+-**Find:** a) when a voltage is induced in the coil; b) the effect of the speed and the direction of motion; c) the explanation of the observations and the magnitude of the average voltage $|e_\text{ka}|$ in millivolts for both durations; d) how the alternating voltage arises and how energy is converted in a generator
++**Find:** a) when a voltage is induced in the coil; b) the effect of the speed and the direction of motion; c) the explanation of the observations and the magnitude of the average voltage $|e_\text{avg}|$ in millivolts for both durations; d) how the alternating voltage arises and how energy is converted in a generator
+ **Principle:** By the law of induction, a voltage is produced in a coil only when the magnetic flux through the coil changes (chapter *Electromagnetic induction*). The magnitude of the voltage depends on the rate of change of the flux and on the number of turns, not on the size of the flux.
+ 
+ The meter of the simulation shows only the direction and the deflection of the needle, so the observations are qualitative and the numbers of part c) are assumptions of the task.
+ 
+ In the example the change of the flux is the same both times, so only the time taken by the change differs.
+-**Formula:** $e_\text{ka} = -N\dfrac{\Delta\Phi}{\Delta t}$, so the magnitude is $|e_\text{ka}| = \dfrac{N \cdot |\Delta\Phi|}{\Delta t}$
++**Formula:** $e_\text{avg} = -N\dfrac{\Delta\Phi}{\Delta t}$, so the magnitude is $|e_\text{avg}| = \dfrac{N \cdot |\Delta\Phi|}{\Delta t}$
+ **Conversions:** $\Delta\Phi = 0.25\,\text{mWb} = 0.25 \cdot 0.001\,\text{Wb} = 0.00025\,\text{Wb}$. The result is converted into millivolts: $1\,\text{V} = 1000\,\text{mV}$.
+-**Substitution:** Slow push: $|e_\text{ka}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{2.0\,\text{s}} = 0.00050\,\text{V} = 0.50\,\text{mV}$. Fast push: $|e_\text{ka}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{0.50\,\text{s}} = 0.0020\,\text{V} = 2.0\,\text{mV}$
++**Substitution:** Slow push: $|e_\text{avg}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{2.0\,\text{s}} = 0.00050\,\text{V} = 0.50\,\text{mV}$. Fast push: $|e_\text{avg}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{0.50\,\text{s}} = 0.0020\,\text{V} = 2.0\,\text{mV}$
+ **Part a):** The observations are the student's own. Example observations from the simulation on 16 November 2026: when the magnet is at rest, the needle is at zero and the bulb is dark.
+ 
+ This is so both far from the coil and inside the coil. The needle deflects and the bulb lights only when the magnet moves relative to the coil. A voltage is therefore induced when the magnet moves, not because the magnet is near.
+diff --git a/fysiikkalabra/content/en/FY7/fy7-8/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-8/exercises/solutions.md
+index 74c1b1368..0921ab74c 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-8/exercises/solutions.md
+@@ -204,7 +204,7 @@ Because the power is constant, the lost energy is the power loss multiplied by t
+ **Answer:** about $1.5\,\text{million €}$ a year, two significant figures like the power $200\,\text{MW}$. Justification: the transmitted power is the same, but at a higher voltage the current is smaller ($500\,\text{A}$ and not $909\,\text{A}$).
+ 
+ The power loss depends on the square of the current, so it falls to about a third even though the resistance is the same. The high voltage of the transmission grid is therefore economical.
+-**Reasonableness:** The ratio of the voltages is $400 : 220 = 1.82$, and the ratio of the losses is its square, $3.3$. Indeed, $$\begin{aligned} &4.959\,\text{MW} : 1.500\,\text{MW} \\ &= 3.3 \end{aligned}$$. The loss in option B is $$\begin{aligned} &1.5\,\text{MW} : 200\,\text{MW} \\ &= 0.75\,\% \end{aligned}$$ and in option A $2.5\,\%$, of the order of magnitude of the transmission grid.
++**Reasonableness:** The ratio of the voltages is $400 : 220 = 1.82$, and the ratio of the losses is its square, $3.3$. Indeed, $$\begin{aligned} &4.959\,\text{MW} : 1.500\,\text{MW} \\ &= 3.3 \end{aligned}$$. The loss in option B is $$\begin{aligned} &1.5\,\text{MW} : 200\,\text{MW} \\ &= 0.75\,\% \end{aligned}$$ and in option A $2.5\,\%$, of the same order of magnitude as the losses of the transmission grid.
+ 
+ ## fy7-8-L3-05
+ **Given:** the powers of the table $(P_\text{out};\ P_\text{in})$: $(0.0\,\text{kW};\ 0.6\,\text{kW})$, $(10.0\,\text{kW};\ 10.6\,\text{kW})$, $(20.0\,\text{kW};\ 20.7\,\text{kW})$, $(40.0\,\text{kW};\ 40.9\,\text{kW})$, $(60.0\,\text{kW};\ 61.3\,\text{kW})$ and $(80.0\,\text{kW};\ 81.9\,\text{kW})$, model $P_\text{h} = P_0 + a P_\text{out}^2$
+diff --git a/fysiikkalabra/content/en/FY7/fy7-8/figures.json b/fysiikkalabra/content/en/FY7/fy7-8/figures.json
+index 49926f73d..fe4721e02 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-8/figures.json
++++ b/fysiikkalabra/content/en/FY7/fy7-8/figures.json
+@@ -9,7 +9,7 @@
+  "kantaverkko": "transmission grid",
+  "sähköasema": "substation",
+  "jakeluverkko": "distribution network",
+- "muuntamo": "transformer",
++ "muuntamo": "local substation",
+  "Kuvaaja mittakaavassa: siirtojohdossa sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta prosentteina siirtojännitteen funktiona kilovoltteina, kun siirretty teho on 200 MW ja johdon resistanssi 6,0 ohmia yksinkertaistetussa kaksijohtimisessa mallissa. Käyrä laskee jyrkästi: 100 kV:lla osuus on 12 %, 200 kV:lla 3,0 % ja 400 kV:lla 0,75 %. Kun jännite kaksinkertaistuu, osuus pienenee neljäsosaan.": "Graph, to scale: the share of the transmitted power that becomes internal energy in a transmission line, as a percentage, as a function of the transmission voltage in kilovolts, when the transmitted power is 200 MW and the resistance of the line 6.0 ohms in the simplified two-wire model. The curve falls steeply: at 100 kV the share is 12 %, at 200 kV 3.0 % and at 400 kV 0.75 %. When the voltage doubles, the share falls to a quarter.",
+  "MW": "MW",
+  "Kuvitus: seinäpistorasiaan on kytketty pieni puhelimen laturi, ja sen johto vie pöydällä olevaan puhelimeen, joka latautuu.": "Illustration: a small phone charger is plugged into a wall socket, and its cable leads to a phone on a table, which is charging.",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-8/inquiry.json b/fysiikkalabra/content/en/FY7/fy7-8/inquiry.json
+index 6cb45aec9..492d685ad 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-8/inquiry.json
++++ b/fysiikkalabra/content/en/FY7/fy7-8/inquiry.json
+@@ -312,7 +312,7 @@
+       "type": "explain",
+       "title": "3. Explain: the transformer in the power grid",
+       "prompt": "Explain how a transformer changes a voltage. Also explain why the power grid uses alternating current and not direct current, when the voltage has to be changed on the way from the power plant to the home.",
+-      "model": "The alternating current in the primary coil produces in the iron core a magnetic flux that changes in time with the current. The iron core guides the flux through the secondary coil as well, and the changing flux induces an equal voltage in every turn of the secondary coil. Therefore the voltage of a coil is proportional to its number of turns, and in an ideal transformer $U_1 : U_2 = N_1 : N_2$. Power is conserved, so at the same power the current is smaller on the side with the higher voltage. Direct current produces a constant flux, which does not induce a voltage, so a transformer does not work with direct current. An alternating voltage can be raised with transformers to high voltage for the transmission, when the current and the losses $P_\\text{h} = R I^2$ are small, and lowered at the destination to the $230\\,\\text{V}$ of the sockets in homes.",
++      "model": "The alternating current in the primary coil produces in the iron core a magnetic flux that changes in time with the current. The iron core guides the flux through the secondary coil as well, and the changing flux induces an equal voltage in every turn of the secondary coil. Therefore the voltage of a coil is proportional to its number of turns, and in an ideal transformer $U_1 : U_2 = N_1 : N_2$. Power is conserved, so at the same power the current is smaller on the side with the higher voltage. Direct current produces a constant flux, which does not induce a voltage, so a transformer does not work with direct current. An alternating voltage can be raised with transformers to high voltage for the transmission, so that the current and the losses $P_\\text{h} = R I^2$ are small, and lowered at the destination to the $230\\,\\text{V}$ of the sockets in homes.",
+       "criteria": [
+         "I say that the alternating current in the primary coil produces in the iron core a changing magnetic flux that passes through the secondary coil.",
+         "I explain that the changing flux induces in the secondary coil a voltage that is proportional to the number of turns.",
+diff --git a/fysiikkalabra/content/en/FY7/fy7-8/lesson.md b/fysiikkalabra/content/en/FY7/fy7-8/lesson.md
+index 16c1a5271..827aa4edf 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-8/lesson.md
++++ b/fysiikkalabra/content/en/FY7/fy7-8/lesson.md
+@@ -51,7 +51,7 @@ A power line has resistance, and the current flowing in the line heats it: part
+   <foreignObject x="496" y="183.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{substation}$</div></foreignObject>
+   <foreignObject x="307" y="239.5" width="86" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$20\,\text{kV}$</div></foreignObject>
+   <foreignObject x="227.5" y="335.5" width="245" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{distribution network}$</div></foreignObject>
+-  <foreignObject x="141.5" y="233.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{transformer}$</div></foreignObject>
++  <foreignObject x="116.5" y="233.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{local substation}$</div></foreignObject>
+   <foreignObject x="51" y="197.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$230\,\text{V}$</div></foreignObject>
+ </svg>
+ 
+diff --git a/fysiikkalabra/content/en/FY7/fy7-9/exercises/solutions.md b/fysiikkalabra/content/en/FY7/fy7-9/exercises/solutions.md
+index 026354b6b..69de8ae37 100644
+--- a/fysiikkalabra/content/en/FY7/fy7-9/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY7/fy7-9/exercises/solutions.md
+@@ -276,7 +276,7 @@ So the justified conclusion is that at setting 4 the absolute temperature of the
+ **Part c):** Every material reflects, absorbs and transmits radiation differently at different wavelengths. An ordinary colour photograph records only visible light, as three broad bands: blue, green and red. Two targets can reflect these three bands in almost the same way and so look the same colour in the picture, although they reflect a quite different amount of invisible near-infrared radiation. The satellite measures the reflected radiation separately in each of its bands; according to the source material there are $13$ bands and the images are reflectance images. In band B08 healthy vegetation is very bright, because it reflects near-infrared radiation strongly. In band B04 it is dark, because it reflects red light weakly. Dry or diseased vegetation, bare soil and water give a quite different pair of readings in these two bands. Water, for example, is almost black in band B08. By comparing the bands, the condition of vegetation or the boundary between water and land can be told apart even where they look the same in a colour picture.
+ **Part d):** The claim is wrong. A thermal camera measures radiation that the target itself emits because of its temperature. By Wien's displacement law the radiation of ground at $300\,\text{K}$ peaks at about $9.7\,\mu\text{m}$, and a thermal camera does measure wavelengths of about $8$–$14\,\mu\text{m}$. The wavelength of band B08, $0.842\,\mu\text{m}$, is more than ten times shorter than this peak. So far on the short-wavelength side of the peak the ground itself emits practically nothing. The peak would be at band B08 only at the temperature $T = b : \lambda = 3442\,\text{K} \approx 3400\,\text{K}$. In band B08 the satellite therefore measures sunlight reflected from the ground. The Sun is so hot ($5772\,\text{K}$, peak at about $500\,\text{nm}$) that it radiates strongly at the wavelength $0.842\,\mu\text{m}$ too. The measured value tells how well the surface reflects near-infrared radiation, not the temperature of the surface. At night band B08 would not see the ground, but a thermal camera does. Only a very hot target, such as glowing lava, itself emits significantly at wavelengths this short. Measuring the temperature of the ground takes a band at about $10\,\mu\text{m}$.
+ **Answer:** $356\,\text{THz}$, that is, $3.56 \cdot 10^{14}\,\text{Hz}$, is the frequency of band B08, three significant figures like the wavelength $0.842\,\mu\text{m}$. The frequency of band B04 is $4.51 \cdot 10^{14}\,\text{Hz}$ and that of band B02 is $6.1 \cdot 10^{14}\,\text{Hz}$. The last has two significant figures, because the wavelength in the table is $0.49\,\mu\text{m}$.
+-**Reasonableness:** The frequencies of the edges of visible light, $0.75\,\mu\text{m}$ and $0.38\,\mu\text{m}$, are $4.0 \cdot 10^{14}\,\text{Hz}$ and $7.9 \cdot 10^{14}\,\text{Hz}$. The frequencies of bands B04 and B02 are in this interval and the frequency of band B08 is below it, as the division of part a) requires. The longest wavelength gives the lowest frequency, as the equation $c = f\lambda$ demands.
++**Reasonableness:** The frequencies of the edges of visible light, $0.75\,\mu\text{m}$ and $0.38\,\mu\text{m}$, are $4.0 \cdot 10^{14}\,\text{Hz}$ and $7.9 \cdot 10^{14}\,\text{Hz}$. The frequencies of bands B04 and B02 are in this interval and the frequency of band B08 is below it, as the grouping in part a) requires. The longest wavelength gives the lowest frequency, as the equation $c = f\lambda$ demands.
+ 
+ ## fy7-9-L2-11
+ **Given:** frequency $f = 3.5\,\text{GHz}$; Planck constant $h = 6.626 \cdot 10^{-34}\,\text{J} \cdot \text{s}$; speed of light $c = 3.00 \cdot 10^{8}\,\text{m/s}$; $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$; ionising takes about $10\,\text{eV}$ or more; the experts' assessments in the article ([Yle – Valheenpaljastaja: Suomalainen yritys kauppaa 5G-säteilysuojavaatteita](https://yle.fi/a/20-302064), read 16 November 2026)
+diff --git a/fysiikkalabra/content/en/FY7/koe/solutions.md b/fysiikkalabra/content/en/FY7/koe/solutions.md
+index 15ee13822..9b6b7301a 100644
+--- a/fysiikkalabra/content/en/FY7/koe/solutions.md
++++ b/fysiikkalabra/content/en/FY7/koe/solutions.md
+@@ -39,12 +39,12 @@ One tenth is obtained if the square dependence on the current is not taken into
+ The order in which microwaves and FM radio are swapped compares the frequencies the wrong way round: a lower frequency means a longer wavelength. The option in which FM radio is first lists the radiations in order of increasing frequency and not of wavelength: as the frequency increases, the wavelength decreases.
+ 
+ ### i)
+-**Justification:** Total internal reflection from the core to the cladding begins at the critical angle $\alpha_\text{r}$, for which $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, so $\sin\alpha_\text{r} = \tfrac{1.44}{1.50} = 0.96$ and $\alpha_\text{r} \approx 73.7^\circ$. At $76^\circ$ the angle is greater than the critical angle, and the light is totally reflected; at $70^\circ$ it is smaller, and some of the light is refracted into the cladding.
++**Justification:** Total internal reflection at the boundary between the core and the cladding begins at the critical angle $\alpha_\text{r}$, for which $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, so $\sin\alpha_\text{r} = \tfrac{1.44}{1.50} = 0.96$ and $\alpha_\text{r} \approx 73.7^\circ$. At $76^\circ$ the angle is greater than the critical angle, and the light is totally reflected; at $70^\circ$ it is smaller, and some of the light is refracted into the cladding.
+ 
+ Coming from the optically denser medium is a necessary but not a sufficient condition, so the claim of total reflection in both cases does not work. A smaller angle does not increase total reflection: on the contrary.
+ 
+ ### j)
+-**Justification:** When light is reflected from air onto a denser medium, the wave changes phase by half a wavelength, but at the back surface of the film (from film to air) the phase does not change. When the film is much thinner than the wavelength, the path difference is almost zero, so the waves reflected from the two surfaces are in opposite phases and cancel each other for all wavelengths: the edge is black.
++**Justification:** When light travelling in air is reflected from a denser medium, the wave changes phase by half a wavelength, but at the back surface of the film (from film to air) the phase does not change. When the film is much thinner than the wavelength, the path difference is almost zero, so the waves reflected from the two surfaces are in opposite phases and cancel each other for all wavelengths: the edge is black.
+ 
+ The film does not absorb light; the light passes through it and cancels only in the reflection. The option in which cancellation requires the thickness $\tfrac{\lambda}{2}$ is wrong: because of the one phase change, the reflection is strongest at the thickness $\tfrac{\lambda}{4n}$, and at the thickness $\tfrac{\lambda}{2n}$ the path difference $2nd = \lambda$ cancels only that one wavelength, not all of them; the edge, however, is much thinner than a wavelength.
+ 
+@@ -159,7 +159,7 @@ With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190
+ **Model answer:** The force is always perpendicular to the velocity, so it changes only the direction of the velocity. Because the magnitude of the force, $evB$, is constant and it always points towards the centre, it acts as a centripetal force and the electron moves in a circular path. A force perpendicular to the direction of motion does no work, so the kinetic energy and the magnitude of the velocity stay constant; only the accelerating voltage gives the electron energy.
+ 
+ ### Yleisiä virheitä
+-- The error of the radius, $\pm 1\,\text{mm}$, is marked as such as the error bar in the graph of the square $r^2$.
++- The error of the radius, $\pm 1\,\text{mm}$, is used unchanged as the error bar in the graph of the square $r^2$.
+ - The slope of the graph is confused with the specific charge: $e/m_\text{e}$ is $\tfrac{2}{B^2 k}$, not $k$ or $\tfrac{k B^2}{2}$.
+ - The uncertainty is estimated from one point and not from the extreme lines.
+ - It is said that the magnetic field accelerates the electron to a higher speed.
+@@ -199,7 +199,7 @@ The same is obtained from the force on the charges of the rod: $\overline{v}$ to
+ ### d)
+ **Find:** why the direction of the current cannot be the opposite and where the pulling power ends up
+ **Principle:** Conservation of energy: electrical energy cannot be created from nothing.
+-**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor heat without external work, which breaks the conservation of energy. In the real situation the magnetic force opposes the motion, so the pulling force does the work and it is changed into electrical energy.
++**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor internal energy without any external work, which breaks the conservation of energy. In the real situation the magnetic force opposes the motion, so the pulling force does the work and it is changed into electrical energy.
+ 
+ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$ is changed in the resistor into internal energy, which is transferred to the surroundings as heat, so it equals the pulling power.
+ 
+@@ -210,7 +210,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
+ - It is said that the induced current "creates energy" (d).
+ 
+ ### Hyväksytään myös
+-- In part b the direction of the current from the force on the charges, $q\overline{v} \times \overline{B}$, when the result is upwards in the rod and the justification is clear; the justification by Lenz's law is still being assessed. Earns the tick *I wrote that by Lenz's law …*, when the reasoning with Lenz’s law is also written.
++- In part b the direction of the current from the force on the charges, $q\overline{v} \times \overline{B}$, when the result is upwards in the rod and the justification is clear; the justification by Lenz's law is still assessed. Earns the tick *I wrote that by Lenz's law …*, when the reasoning with Lenz’s law is also written.
+ 
+ ## fy7-k4
+ 
+@@ -218,7 +218,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
+ **Given:** a graph of the voltage $e(t)$
+ **Find:** the peak value $e_0$, the period $T$, the frequency $f$ and the rms voltage $U$
+ **Principle:** The peak value and the period of a sinusoidal alternating voltage are read from the graph. The frequency is the reciprocal of the period, and the rms voltage is the peak value divided by $\sqrt{2}$.
+-**Reading the graph:** The top of the curve is on the grid of five volts between $15\,\text{V}$ and $20\,\text{V}$, in the middle: $e_0 = 17.5\,\text{V}$. The curve rises from zero and returns to zero at $12.5\,\text{ms}$ and completes one period at $25\,\text{ms}$: $T = 25\,\text{ms}$.
++**Reading the graph:** On the grid with five-volt squares, the top of the curve is midway between $15\,\text{V}$ and $20\,\text{V}$: $e_0 = 17.5\,\text{V}$. The curve rises from zero and returns to zero at $12.5\,\text{ms}$ and completes one period at $25\,\text{ms}$: $T = 25\,\text{ms}$.
+ **Formula:** $f = \dfrac{1}{T}$ and $U = \dfrac{e_0}{\sqrt{2}}$
+ **Conversions:** $T = 25\,\text{ms} = 0.025\,\text{s}$
+ **Substitution:** $f = \dfrac{1}{0.025\,\text{s}} = 40\,\text{Hz}$ and $U = \dfrac{17.5\,\text{V}}{\sqrt{2}} = 12.4\,\text{V}$
+diff --git a/fysiikkalabra/content/en/FY7/sovella/solutions.md b/fysiikkalabra/content/en/FY7/sovella/solutions.md
+index 6ceb5e46b..f94d0ccdb 100644
+--- a/fysiikkalabra/content/en/FY7/sovella/solutions.md
++++ b/fysiikkalabra/content/en/FY7/sovella/solutions.md
+@@ -138,7 +138,7 @@ The eddy currents heat the metal and brake the rotation in accordance with Lenz'
+ ### e)
+ **Given:** power of the light $P_\text{lamp} = 3.0\,\text{W}$, efficiency of the dynamo $\eta = 60\,\% = 0.60$, speed $v = 5.236\,\text{m/s}$ (part b) and air resistance and rolling resistance together about $10\,\text{N}$
+ **Find:** the extra braking force $F$ of the dynamo and its significance
+-**Principle:** The dynamo converts the cyclist's work into electrical energy. The light receives the fraction of the power taken by the dynamo given by the efficiency, so the power taken by the dynamo is $P_\text{lamp} : \eta$.
++**Principle:** The dynamo converts the cyclist's work into electrical energy. The efficiency gives the fraction of the dynamo's input power that reaches the light, so the power taken by the dynamo is $P_\text{lamp} : \eta$.
+ 
+ When the braking force acts on a wheel moving at speed $v$, the power of the work it does is $P = Fv$, as in an eddy-current brake.
+ **Formula:** $$\begin{aligned} \eta &= \dfrac{P_\text{lamp}}{P_\text{in}} \\ P_\text{in} &= \dfrac{P_\text{lamp}}{\eta} \\ P_\text{in} &= Fv \\ Fv &= \dfrac{P_\text{lamp}}{\eta} \\ F &= \dfrac{P_\text{lamp}}{\eta v} \end{aligned}$$
+diff --git a/fysiikkalabra/content/en/FY7/sovella/tasks.json b/fysiikkalabra/content/en/FY7/sovella/tasks.json
+index a3c57e22a..3d036d332 100644
+--- a/fysiikkalabra/content/en/FY7/sovella/tasks.json
++++ b/fysiikkalabra/content/en/FY7/sovella/tasks.json
+@@ -631,7 +631,7 @@
+               "text": "I named a reason why the pyrometer and thermocouple readings can differ and wrote which way it acts.",
+               "tag": "experiment",
+               "points": 1,
+-              "detail": "The surface cools faster than the interior of the slab, which the thermocouple measures, through radiation and the effect of the rolls and the air, so the surface may really be cooler."
++              "detail": "Through radiation and the effect of the rolls and the air, the surface cools faster than the interior of the slab, which the thermocouple measures, so the surface may really be cooler."
+             },
+             {
+               "key": "assumptions",
