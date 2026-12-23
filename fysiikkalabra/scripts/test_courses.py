@@ -31,7 +31,7 @@ if KEEP: shutil.rmtree(T, ignore_errors=True); T.mkdir(parents=True)
 for f in ("curriculum.json", "competencies.json", "glossary.json", "example-names.json", "CLAUDE.md", "NOTES.md"): shutil.copy(SRC / f, T / f)
 shutil.copytree(SRC / "itsearvio", T / "itsearvio")   # the goal statements of Itsearvio (2026-11-06)
 if (SRC / "palautukset.json").is_file(): shutil.copy(SRC / "palautukset.json", T / "palautukset.json")   # the submission links (build.py FORMS, #350), so fy3-2 builds as the real site has it
-for d in ("scripts", "templates", "content/_gold", "lang", "kortit"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__"))
+for d in ("scripts", "templates", "content/_gold", "lang", "kortit", "yo"): shutil.copytree(SRC / d, T / d, ignore=shutil.ignore_patterns("__pycache__"))
 shutil.copytree(SRC / "assets", T / "assets", ignore=shutil.ignore_patterns("fy4"))   # FY4 starts from scratch here, whatever the real project has
 c0 = json.loads((T / "curriculum.json").read_text()); c0["FY4"].pop("initialized", None)
 (T / "curriculum.json").write_text(json.dumps(c0, ensure_ascii=False, indent=2) + "\n")
@@ -142,7 +142,7 @@ ENV["CHECK_LAYOUT_NO_CLIPPED"] = "1"   # this lesson is fy3-2's text under anoth
 code, out = run("check_lesson.py", "fy4-1")
 expect("check_lesson: lint, LaTeX, build, sims, inquiry, answer positions, 360 px all ok", code == 0 and all(f"ok   {s}" in out for s in ("lint", "latex", "build", "sims", "inquiry", "answer positions", "layout 360 px")), out)
 page = (T / "preview/fy4-1.html").read_text()
-expect("the preview refers to FY4's assets by relative paths", 'src="sims/fy4/fy4-1/sim.js"' in page and 'data-base="sims/fy4/fy4-1/"' in page and 'href="sims/fy4/fy4-1/sim.css"' in page and 'src="pics/fy4/kalteva-taso.svg"' in page and "https://" not in re.sub(r'<link rel="canonical"[^>]*>|<meta property="og:(?:url|image)"[^>]*>', "", page), "")
+expect("the preview refers to FY4's assets by relative paths", 'src="sims/fy4/fy4-1/sim.js"' in page and 'data-base="sims/fy4/fy4-1/"' in page and 'href="sims/fy4/fy4-1/sim.css"' in page and 'src="pics/fy4/kalteva-taso.svg"' in page and "https://" not in re.sub(r'<link rel="canonical"[^>]*>|<meta property="og:(?:url|image)"[^>]*>|<a [^>]*href="https://(?:tiedostot|info)\.ylioppilastutkinto\.fi/[^>]*>', "", page), "")   # the YO task links of Testaa ja arvioi (47.4) are not assets
 expect("the assets are published at those paths", all((T / "preview" / p).is_file() for p in ("sims/fy4/fy4-1/sim.js", "sims/fy4/fy4-1/sim.css", "pics/fy4/kalteva-taso.svg")))
 expect("navigation is FY4's: crumbs and footer point to FY4.html", 'href="FY4.html">FY4</a>' in page and "FY3.html" not in page)
 

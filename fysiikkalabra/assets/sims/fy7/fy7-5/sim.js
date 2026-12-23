@@ -102,11 +102,7 @@ new p5((p) => {
     const { rTop, rBot } = G;
     // the field region: tinted, with crosses on an even grid (the field points into the page)
     const c = p.drawingContext;
-    c.save(); const fg = c.createLinearGradient(0, rTop, 0, rBot), fc = (al) => `rgba(${FIELDL.join(',')},${al})`;
-    fg.addColorStop(0, fc(0.34)); fg.addColorStop(0.5, fc(0.5)); fg.addColorStop(1, fc(0.34)); c.fillStyle = fg; c.fillRect(CX(0), rTop, D * PXM, rBot - rTop);
-    const eg = c.createLinearGradient(CX(0), 0, CX(D), 0);                                      // a little deeper towards the region's edges
-    eg.addColorStop(0, 'rgba(43,138,62,0.13)'); eg.addColorStop(0.12, 'rgba(43,138,62,0)'); eg.addColorStop(0.88, 'rgba(43,138,62,0)'); eg.addColorStop(1, 'rgba(43,138,62,0.13)');
-    c.fillStyle = eg; c.fillRect(CX(0), rTop, D * PXM, rBot - rTop); c.restore();
+    c.save(); c.fillStyle = `rgba(${FIELDL.join(',')},0.42)`; c.fillRect(CX(0), rTop, D * PXM, rBot - rTop); c.restore();   // one even tint: the field is uniform
     p.noFill(); p.stroke(...FIELD); p.strokeWeight(1.5 * sk); p.drawingContext.setLineDash([6, 4]);
     p.rect(CX(0), rTop, D * PXM, rBot - rTop); p.drawingContext.setLineDash([]);
     const rows = 4, dy = (rBot - rTop) / rows;

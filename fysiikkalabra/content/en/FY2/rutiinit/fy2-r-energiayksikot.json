@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Units of energy",
+ "variantit": {
+  "kwh-mj": {
+   "tilanne": {
+    "sauna": "Heating an electric sauna uses ${{E}}\\,\\text{kWh}$ of electrical energy.",
+    "varaaja": "A hot water tank uses ${{E}}\\,\\text{kWh}$ of electrical energy in a day.",
+    "sahkoauto": "${{E}}\\,\\text{kWh}$ of energy is charged into the battery of an electric car."
+   },
+   "kysymys": "How many megajoules is that?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{kWh}$. Asked: the energy $E$ in $\\text{MJ}$.",
+    "**Principle.** The amount of energy does not change, only the unit. A kilowatt hour is the energy that a $1\\,\\text{kW}$ device transforms in one hour ($E=P\\,t$).",
+    "**Formula.** $1\\,\\text{kWh}=1000\\,\\text{W}\\cdot3600\\,\\text{s}=3.6\\,\\text{MJ}$",
+    "**Conversions.** Each kilowatt hour is $3.6\\,\\text{MJ}$, so the number is multiplied by $3.6$.",
+    "**Substitution.** $E={{E}}\\cdot3.6\\,\\text{MJ}$",
+    "**Answer.** $E={{a}}\\,\\text{MJ}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** A kilowatt hour is a larger unit than a megajoule, so there are more megajoules than kilowatt hours. Back again: ${{a}}\\,\\text{MJ}:3.6\\,\\text{MJ/kWh}\\approx{{E}}\\,\\text{kWh}$."
+   ]
+  },
+  "mj-kwh": {
+   "tilanne": {
+    "ruoka": "An adult's food for one day contains ${{E}}\\,\\text{MJ}$ of chemical energy.",
+    "takka": "Wood burned in a fireplace releases ${{E}}\\,\\text{MJ}$ of energy.",
+    "auto": "The petrol used on a car trip has a chemical energy of ${{E}}\\,\\text{MJ}$."
+   },
+   "kysymys": "How many kilowatt hours is that?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{MJ}$. Asked: the energy $E$ in $\\text{kWh}$.",
+    "**Principle.** The amount of energy does not change, only the unit. A kilowatt hour is the energy that a $1\\,\\text{kW}$ device transforms in one hour ($E=P\\,t$).",
+    "**Formula.** $1\\,\\text{kWh}=1000\\,\\text{W}\\cdot3600\\,\\text{s}=3.6\\,\\text{MJ}$",
+    "**Conversions.** One kilowatt hour takes $3.6\\,\\text{MJ}$, so the number is divided by $3.6$.",
+    "**Substitution.** $E=\\dfrac{ {{E}} }{3.6}\\,\\text{kWh}$",
+    "**Answer.** $E={{a}}\\,\\text{kWh}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** A kilowatt hour is a larger unit than a megajoule, so there are fewer kilowatt hours than megajoules. Back again: ${{a}}\\,\\text{kWh}\\cdot3.6\\,\\text{MJ/kWh}\\approx{{E}}\\,\\text{MJ}$."
+   ]
+  },
+  "kj-kwh": {
+   "tilanne": {
+    "keitin": "An electric kettle transforms ${{E}}\\,\\text{kJ}$ of electrical energy while heating water.",
+    "paahdin": "A toaster transforms ${{E}}\\,\\text{kJ}$ of electrical energy while toasting bread.",
+    "kuivain": "A hair dryer transforms ${{E}}\\,\\text{kJ}$ of electrical energy while drying hair."
+   },
+   "kysymys": "How many kilowatt hours is that?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{kJ}$. Asked: the energy $E$ in $\\text{kWh}$.",
+    "**Principle.** The amount of energy does not change, only the unit. A kilowatt hour is the energy that a $1\\,\\text{kW}$ device transforms in one hour ($E=P\\,t$).",
+    "**Formula.** $1\\,\\text{kWh}=1\\,\\text{kW}\\cdot3600\\,\\text{s}=3600\\,\\text{kJ}$",
+    "**Conversions.** One kilowatt hour takes $3600\\,\\text{kJ}$, so the number is divided by $3600$.",
+    "**Substitution.** $E=\\dfrac{ {{E}} }{3600}\\,\\text{kWh}$",
+    "**Answer.** $E={{a}}\\,\\text{kWh}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** There is less than $3600\\,\\text{kJ}$ of energy, so the result must be below $1\\,\\text{kWh}$. Back again: ${{a}}\\,\\text{kWh}\\cdot3600\\,\\text{kJ/kWh}\\approx{{E}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "kwh-mj-jaettu": "The conversion went the wrong way. One kilowatt hour is $3.6\\,\\text{MJ}$, so converting to megajoules means multiplying.",
+  "kwh-mj-kilojoule": "You used the factor $3600$, which gives kilojoules. In megajoules $1\\,\\text{kWh}=3.6\\,\\text{MJ}$.",
+  "mj-kwh-kerrottu": "The conversion went the wrong way. One kilowatt hour takes $3.6\\,\\text{MJ}$, so kilowatt hours come from dividing.",
+  "mj-kwh-3600": "The number $3600$ is the energy of a kilowatt hour in kilojoules. The energy is in megajoules, so use $1\\,\\text{kWh}=3.6\\,\\text{MJ}$.",
+  "kj-kwh-kerrottu": "The conversion went the wrong way. One kilowatt hour takes $3600\\,\\text{kJ}$, so kilowatt hours come from dividing.",
+  "kj-kwh-36": "The number $3.6$ is the energy of a kilowatt hour in megajoules. The energy is in kilojoules, so use $1\\,\\text{kWh}=3600\\,\\text{kJ}$."
+ }
+}

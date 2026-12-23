@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: edab0efa77529f49
+CONTENT-HASH: 2f363035a5083de3
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json muuntaja explain model: the last sentence is stiff; "Perillä jännite lasketaan 230 V:iin. Se on kotien pistorasioiden jännite."
+(none)
 
 ## Checked
-batch delta review: the explain-task model answer no longer calls 230 V safe and names it as the voltage of home sockets; consistent with the lesson, which warns about electrical hazards; prompt and criteria unaffected.
+- Path: transformer and flux, turns ratio, power conservation, transmission loss, two predictions, controlled voltage experiment (100, 200, 400 kV; loss 24, 6.0, 1.5 MW can refute each wrong option), conclusion, staged example, transfer with mistake feedback, checks, exit ticket; both halves of the opening question are answered.
+- The only lesson change since the last pedagogy review is the simulation's internal state for an impossible transmission; nothing a student sees changes.
+- Lesson text, inquiry and exit ticket of this language read in full against the Finnish.
+- Exercises not judged (separate review).

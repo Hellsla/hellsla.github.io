@@ -302,6 +302,9 @@ in exam mode; never in an example exam or on a `choice` or `own` part (work queu
 `content/fi/units/fy9-liike`, reviewers' brief `docs/fy9/vihjeet-review-brief.md`). A course unit (scripts/units.py) can carry its own task set in this format in
 `content/<lang>/units/<id>/sovella/` (key `units/<id>`, task ids `<id>-s<n>`; FY9, docs/FY9_PLAN.md): it is reviewed
 with the unit and shown at the end of the unit page.
+A task with `"rasti": true` (work queue 50) is self-assessed with one checkbox per criterion: each criterion is then
+worth 1 point and is an observable act in the first person past (NOTES.md §9; `practice.py check` requires it, and
+for the other tasks prints how many criteria would not pass, `--warnings` lists them).
 A task of `"kind": "own"` (with one part of kind `own`) is a rubric for the student's own work, such as the FY1
 investigation report, and has no solution. `python scripts/practice.py check` (CI) checks ids, points against
 criteria, competency tags and shared keys (`competencies.json`), their texts in every language, chapter links,
