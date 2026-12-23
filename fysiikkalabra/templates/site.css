@@ -115,6 +115,9 @@ header.top nav>a.nav-search{display:inline-flex;justify-content:center;width:44p
    the third row, which opens the three under it (details.nav-sub). The magnifier is in the header at every width and
    Haku is no row of the menu; Opettajalle and Sivustosta are in the footer. */
 .nav-more{position:relative;margin:0}
+/* at 360 px the magnifier, the menu button and a long language name ("Selkeä suomi", "English"; build.py marks it data-long)
+   leave no room for the word Ruukkilabra: the mark alone is the brand there (the link keeps its name), so the header stays one row */
+@media (max-width:26.24rem){header.top:has(.lang-current[data-long]) .brand-name{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
 .nav-more>summary,.nav-sub>summary{gap:.4rem;list-style:none;cursor:pointer}
 .nav-more>summary::-webkit-details-marker,.nav-sub>summary::-webkit-details-marker{display:none}
 .nav-more>summary::before,.nav-more[open]>summary::before,.nav-sub>summary::before,.nav-sub[open]>summary::before{content:none;display:none}

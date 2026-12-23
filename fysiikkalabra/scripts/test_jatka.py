@@ -51,20 +51,20 @@ with sync_playwright() as pw:
         shown = pg.evaluate("[...document.querySelectorAll('header.top nav > a:not(.nav-search)')].filter(a => a.offsetParent).length")
         expect(f"{name} at 390 px: no loose header links, one menu button", shown == 0 and pg.is_visible(".nav-menu > summary") and pg.evaluate("(() => { const r = document.querySelector('.nav-menu > summary').getBoundingClientRect(); return r.width >= 44 && r.height >= 44 && document.querySelector('.nav-menu-t').textContent.trim().length > 2; })()"), shown)
         pg.click(".nav-menu > summary")
-        links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
+        links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && !a.closest('.nav-sub:not([open]) > ul') && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
         want = ["index.html#moduulit", "nain-opiskelet.html"]   # menu plan 2026-12-23: Moduulit, Näin opiskelet and Materiaalit; Haku is the header's magnifier, Opettajalle and Sivustosta are in the footer
         rows = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list > li')].map(li => li.firstElementChild.tagName)")
         expect(f"{name} at 390 px: the menu opens Moduulit, Näin opiskelet and Materiaalit (44 px rows), no Haku", [l.split("/")[-1] for l in links] == want and rows == ["A", "A", "DETAILS"]
                and pg.evaluate("document.querySelector('.nav-sub > summary').getBoundingClientRect().height >= 44") and pg.is_visible("header.top a.nav-search"), [links, rows])
         pg.click(".nav-sub > summary")
-        links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
+        links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && !a.closest('.nav-sub:not([open]) > ul') && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
         expect(f"{name} at 390 px: Materiaalit opens Kirjavinkit, Kuuntele ja katso and Vihkot under it", [l.split("/")[-1] for l in links] == want + ["lukuvinkit.html", "podcastit.html", "vihkot.html"], links)
         foot = pg.evaluate("[...document.querySelectorAll('footer.bottom a')].filter(a => a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href').split('/').pop())")
         expect(f"{name}: the footer links Opettajalle and Sivustosta (44 px)", "tietoa.html" in foot and "tyokalut.html" in foot and foot.index("tyokalut.html") < foot.index("tietoa.html"), foot)
         over = pg.evaluate("document.documentElement.scrollWidth > innerWidth")
         expect(f"{name} at 390 px: the open menu causes no sideways scroll", not over)
         pg.reload(); pg.wait_for_timeout(100)
-        expect(f"{name} at 390 px: after a reload the menu is closed and opens again", not pg.is_visible(".nav-list") and (pg.click(".nav-menu > summary") or pg.is_visible(".nav-list")))
+        expect(f"{name} at 390 px: after a reload the menu is closed and opens again", not pg.is_visible(".nav-menu .nav-list") and (pg.click(".nav-menu > summary") or pg.is_visible(".nav-menu .nav-list")))
         missing = [l for l in links if not (SITE / name).parent.joinpath(l.split("#")[0]).resolve().exists()]
         expect(f"{name}: every menu link leads to a page", not missing, missing)
         pg.close()
@@ -84,7 +84,7 @@ with sync_playwright() as pw:
             pg.set_viewport_size({"width": w, "height": 1000}); pg.wait_for_timeout(150)
             got = pg.evaluate("[parseFloat(getComputedStyle(document.documentElement).fontSize), document.documentElement.scrollWidth <= innerWidth, Math.round(document.querySelector('.page').getBoundingClientRect().width)]")
             expect(f"{name} at {w} px: root size {px} px, the page 80rem wide, no sideways scroll", abs(got[0] - px) < 0.06 and got[1] and abs(got[2] - min(80 * got[0], w - 32)) < 2, got)
-        pg.set_viewport_size({"width": 1440, "height": 900})
+        pg.set_viewport_size({"width": 1440, "height": 900}); pg.reload()   # a fresh page: the Materiaalit button was clicked above and would be where Tab starts from
         pg.keyboard.press("Tab")
         first = pg.evaluate("(() => { const a = document.activeElement; const r = a.getBoundingClientRect(); return [a.className, a.getAttribute('href'), r.top >= 0 && r.height > 20, !!document.querySelector('main#sisalto')]; })()")
         expect(f"{name}: the first Tab stop is the skip link, in view, to the main content", first == ["skip", "#sisalto", True, True], first)
