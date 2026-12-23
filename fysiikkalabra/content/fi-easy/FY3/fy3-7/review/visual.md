@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7b216e42f07667db
+CONTENT-HASH: 2a509818456ee037
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, Laskutehtävä solution — "aikojen erotus $15{,}0\,\text{min}$ on annettu": the difference is computed, not given — "tunnetaan kolmella numerolla".
 
 ## Checked
-- batch delta review: sim, listed figures, fig-row, theory-1280-1–4, open-ennusta/tarkista/exit, stage-selita, stage-sovella. No capture shows the opened "Etsi virhe" item: its changed text was judged from the diff (same choice/feedback component as the opened tasks seen).
+- Delta: the "find the error" feedback (inquiry.json, activity virhe), split into two inline formulas.
+- review/shots/fy3-7-stage-sovella-390-2.png: page layout intact; the card is in the closed optional box, so no review capture shows the feedback.
+- Extra read-only element captures from the built preview page, saved in the scratchpad (vis-fy37/), feedback opened: opened fieasy-390.png. The line wraps before the approximation sign, nothing is clipped, KaTeX renders, no horizontal overflow.
+- Measured at 360 and 390 px: both formulas fit the feedback box; only at 360 px the first uses the house narrow-phone size (16 px).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

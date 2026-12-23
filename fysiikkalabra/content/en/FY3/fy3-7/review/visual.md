@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b8f6d1fc17f18d53
+CONTENT-HASH: 2748c4404d72a1d0
 
 ## Blocking
 
 ## Polish
-- [Minor] for pedagogy: inquiry.json, sovella exercises lead text: the added "Use these values ..." sentence never renders (scripts/inquiry.py drops the exercises lead), so students do not see it; c, s and r are still in the theory water table. Put the values where they render if that was the fix.
 
 ## Checked
-- batch delta review: theory-1280-1..4 (triple-point text agrees with the phase diagram), open-tarkista-1280-1..5, stage-sovella-390, stage-exercises-390. The Find-the-error card (optional Example 2) is collapsed in every capture; its change was judged from the packet diff, not seen rendered.
+- Delta: the "find the error" feedback (inquiry.json, activity virhe), split into two inline formulas.
+- review/shots/fy3-7-stage-sovella-390-2.png: page layout intact; the card is in the closed optional box, so no review capture shows the feedback.
+- Extra read-only element captures from the built preview page, saved in the scratchpad (vis-fy37/), feedback opened: opened en-360.png. The line wraps before the approximation sign, nothing is clipped, KaTeX renders, no horizontal overflow.
+- Measured at 360 and 390 px: both formulas fit the feedback box; only at 360 px the first uses the house narrow-phone size (16 px).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
