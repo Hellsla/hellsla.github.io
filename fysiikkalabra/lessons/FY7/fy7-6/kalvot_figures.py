@@ -16,15 +16,29 @@ def step(f, key, draw):
     f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
 
 
+def _magnet(f, x, y, w=200, h=90):
+    """A bar magnet with its letters in the upper half, so a force arrow can start at its middle (the lower half)."""
+    f.rect(x, y, w / 2, h, SPOLE, INK, 2.5, 3)
+    f.rect(x + w / 2, y, w / 2, h, NPOLE, INK, 2.5, 3)
+    f.tex(x + w / 4, y + 27, r"\text{S}", "middle")
+    f.tex(x + 3 * w / 4, y + 27, r"\text{N}", "middle")
+
+
+def _force_from(f, x, y, x_to):
+    """A force on a magnet starts at the magnet (a dot marks the start)."""
+    f.arrow(x, y, x_to, y, FORCE, 7, 22)
+    f.circle(x, y, 7, FORCE)
+
+
 def _ring_base(f):
-    magnet_h(f, 20, 185, 200, 70)
+    _magnet(f, 70, 175)
     f.add(f'<ellipse cx="450" cy="220" rx="30" ry="140" fill="none" stroke="{COPPER}" stroke-width="9"/>')
 
 
 def _ring_v(f, approach):
-    if approach: f.arrow(50, 145, 190, 145, VEL, 7, 22)
-    else: f.arrow(190, 145, 50, 145, VEL, 7, 22)
-    f.tex(215 if approach else 225, 135, r"\overline{v}", "start", VEL, 44)
+    if approach: f.arrow(100, 145, 240, 145, VEL, 7, 22)
+    else: f.arrow(240, 145, 100, 145, VEL, 7, 22)
+    f.tex(265 if approach else 275, 135, r"\overline{v}", "start", VEL, 44)
 
 
 def _ring_current(f, approach):
@@ -38,9 +52,8 @@ def _ring_current(f, approach):
 
 
 def _ring_force(f, approach):
-    if approach: f.arrow(170, 295, 40, 295, FORCE, 7, 22)
-    else: f.arrow(60, 295, 190, 295, FORCE, 7, 22)
-    f.tex(205, 300, r"\overline{F}", "start", FORCE, 44)
+    _force_from(f, 170, 243, 30 if approach else 310)
+    f.tex(30 if approach else 290, 295, r"\overline{F}", "start", FORCE, 44)
 
 
 def title():
@@ -79,8 +92,8 @@ def what_if():
     f = Fig("kal76-whatif", 420, "Ajatuskoe: magneetti lähestyy rengasta. Entä jos rengas vetäisi sitä puoleensa?", size=40)
     _ring_base(f)
     _ring_v(f, True)
-    f.arrow(60, 295, 210, 295, FORCE, 6, 22)
-    f.tex(230, 300, r"\overline{F}\,?", "start", FORCE, 44)
+    _force_from(f, 170, 243, 320)
+    f.tex(285, 295, r"\overline{F}\,?", "start", FORCE, 44)
     return page_crop(f.svg(), 5, 60, 500, 310)
 
 
@@ -114,14 +127,16 @@ def tube():
     _vmagnet(f, cx - 20, 260, 70, 110, 36)
     def ring(y, below):
         (into if below else out)(f, cx + 115, y, 19); (out if below else into)(f, cx - 115, y, 19)
-        if below: f.arrow(cx - 20, y + 45, cx - 20, y - 50, FIELD, 6, 20)
-        else: f.arrow(cx - 20, y - 45, cx - 20, y + 50, FIELD, 6, 20)
+        if below: f.arrow(cx - 55, y + 45, cx - 55, y - 50, FIELD, 6, 20)
+        else: f.arrow(cx - 55, y - 45, cx - 55, y + 50, FIELD, 6, 20)
         f.tex(cx - 145, y, "I", "end", CURRENT, 40)
-        f.tex(cx, y, r"\overline{B}_\text{ind}", "start", FIELD, 36, 90)
+        f.tex(cx - 40, y, r"\overline{B}_\text{ind}", "start", FIELD, 36, 90)
     def forces():
+        x = cx + 3
+        f.arrow(x, 260, x, 385, FORCE, 7, 22); f.tex(x + 20, 362, r"\overline{G}", "start", FORCE, 40)
+        f.arrow(x, 260, x, 135, FORCE, 7, 22); f.tex(x + 20, 158, r"\overline{F}_\text{j}", "start", FORCE, 40)
+        f.circle(x, 260, 7, FORCE)
         x = 365
-        f.arrow(x, 260, x, 385, FORCE, 7, 22); f.tex(x + 22, 362, r"\overline{G}", "start", FORCE, 40)
-        f.arrow(x, 260, x, 135, FORCE, 7, 22); f.tex(x + 22, 160, r"\overline{F}_\text{j}", "start", FORCE, 40)
         f.arrow(x + 95, 210, x + 95, 310, VEL, 6, 20); f.tex(x + 112, 262, r"\overline{v}", "start", VEL, 40)
     step(f, "b", lambda: ring(415, True)); step(f, "a", lambda: ring(105, False)); step(f, "F", forces)
     return page_crop(f.svg(), 20, 0, 500, 520)
@@ -148,7 +163,7 @@ def rod():
         f.arrow(200, bot, 300, bot, CURRENT, 8, 28)
         f.arrow(xr, 190, xr, 110, CURRENT, 8, 28)
         f.tex(xr + 34, 135, "I", "start", CURRENT, 42)
-        f.arrow(xr - 14, 272, xr - 140, 272, FORCE, 7, 22)
+        _force_from(f, xr, 272, xr - 140)
         f.tex(xr - 165, 272, r"\overline{F}", "end", FORCE, 42)
     step(f, "k", bind); step(f, "s", cur)
     return page_crop(f.svg(), 35, 0, 560, 420)
@@ -169,7 +184,7 @@ def drop():
 
 
 def _coil(f):
-    magnet_h(f, 20, 150, 190, 70)
+    _magnet(f, 20, 140, 190, 90)
     f.rect(320, 110, 220, 150, "#f3e3d0", INK, 2.5, 10)
     for k in range(7):
         f.add(f'<ellipse cx="{340 + 30 * k}" cy="185" rx="13" ry="82" fill="none" stroke="{COPPER}" stroke-width="8"/>')
@@ -192,8 +207,8 @@ def coil_ans():
     _coil(f)
     def pole():
         f.tex(280, 185, r"\text{N}", "middle", INK, 48)
-        f.arrow(175, 265, 45, 265, FORCE, 7, 22)
-        f.tex(200, 270, r"\overline{F}", "start", FORCE, 42)
+        _force_from(f, 115, 208, 8)
+        f.tex(20, 260, r"\overline{F}", "start", FORCE, 42)
     step(f, "p", pole)
     return page_crop(f.svg(), 5, 15, 560, 370)
 

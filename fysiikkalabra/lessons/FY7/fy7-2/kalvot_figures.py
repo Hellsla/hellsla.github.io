@@ -149,6 +149,7 @@ def angle():
     f.tex(px + 260 * math.cos(a) + 18, py - 260 * math.sin(a) - 4, r"\overline{v}", "start", VEL, 46, 60)
     f.path(f"M{px + 100},{py} A100,100 0 0 0 {n(px + 100 * math.cos(a))},{n(py - 100 * math.sin(a))}", stroke=INK, w=3)
     f.tex(px + 128, py - 40, r"\alpha", "middle", INK, 46, 60)
+    f.circle(px, py, 38, "#f3b1a8", INK, 3)  # the charge the force acts on
     f.circle(px, py, 26, WHITE, FORCE, 5)
     f.line(px - 17, py - 17, px + 17, py + 17, FORCE, 5)
     f.line(px - 17, py + 17, px + 17, py - 17, FORCE, 5)
