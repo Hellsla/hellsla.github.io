@@ -146,7 +146,7 @@
       ],
       "answer": 1.86,
       "unit": "V",
-      "tolerance": 0.03,
+      "tolerance": 0.02,
       "data": {
         "caption": "Punaisen LEDin virta jännitteen funktiona",
         "columns": [

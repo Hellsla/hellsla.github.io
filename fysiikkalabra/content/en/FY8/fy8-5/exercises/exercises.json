@@ -292,7 +292,8 @@
       "figure": "fy8-5/nodes",
       "answer": 10,
       "unit": "electrons",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy8-5-L2-09",

@@ -397,7 +397,7 @@
       ],
       "answer": 12.0,
       "unit": "mm",
-      "tolerance": 0.04,
+      "tolerance": 0.02,
       "data": {
         "caption": "GM-mittarin pulssit $60\\,\\text{s}$:ssa levyjen takana",
         "columns": [
@@ -443,7 +443,7 @@
       ],
       "answer": 3.0,
       "unit": "kBq",
-      "tolerance": 0.03,
+      "tolerance": 0.02,
       "data": {
         "caption": "GM-mittarin pulssit $60\\,\\text{s}$:n jaksoissa",
         "columns": [
