@@ -51,6 +51,7 @@ with sync_playwright() as pw:
     for lang, pre in (("fi", ""), ("en", "en/"), ("fi-easy", "fi-easy/")):
         if not (SITE / pre / "fy9-koe.html").is_file(): continue
         L = json.loads((ROOT / "lang" / f"{lang}.json").read_text())["inquiry"]
+        RT = lambda n: json.loads((ROOT / "lang" / f"{lang}.json").read_text())["coach"]["right_n"].replace("{n}", str(n)).replace("{m}", "3")   # the module counts the right answers (76.5-B)
         for w, h in ((360, 740), (1280, 800)):
             tag = f"{lang} {w}px"
             c = b.new_context(viewport={"width": w, "height": h}); p = c.new_page(); errs = []; p.on("pageerror", lambda e: errs.append(str(e)))
@@ -67,7 +68,7 @@ with sync_playwright() as pw:
             acts = card(p, 1).locator(".lt-actions")
             rev = acts.locator("a.lt-revise")
             expect(f"{tag}: a wrong answer shows '{L['lt_revise']}' to the chapter of the feedback and '{L['lt_next']}'", acts.is_visible() and rev.inner_text() == L["lt_revise"] and rev.get_attribute("href") == "fy1-3.html" and acts.locator("button.lt-next").inner_text() == L["lt_next"], acts.inner_text() if acts.count() else "none")
-            expect(f"{tag}: the module counts the answer", p.locator("details.lt-mod").first.locator(".lt-count").inner_text() == "1/3")
+            expect(f"{tag}: the module counts the right answers (n/m oikein), not the answered ones", p.locator("details.lt-mod").first.locator(".lt-count").inner_text() == RT(0))
             if w == 1280:   # keyboard: Tab to the button, Enter
                 card(p, 1).locator("button.lt-next").focus(); p.keyboard.press("Enter"); p.wait_for_timeout(200)
                 expect(f"{tag}: Enter on '{L['lt_next']}' opens the next task and closes this one", p.evaluate("[...document.querySelectorAll('details.lt-mod details.opt[open] .activity')].map(e => e.id).join()") == "testi-2" and p.evaluate("document.activeElement.closest('details.opt').querySelector('.activity').id") == "testi-2")
@@ -78,7 +79,7 @@ with sync_playwright() as pw:
             expect(f"{tag}: a right answer has the next step and no revision link", card(p, 2).locator(".lt-actions a.lt-revise").count() == 0 and card(p, 2).locator(".lt-actions button.lt-next").count() == 1)
             p.reload(); p.wait_for_timeout(400)
             expect(f"{tag}: after a reload the test goes on from the first task not answered, the count kept", p.evaluate("[...document.querySelectorAll('details.lt-mod details.opt[open] .activity')].map(e => e.id).join()") == "testi-3"
-                   and p.locator("details.lt-mod").first.locator(".lt-count").inner_text() == "2/3" and card(p, 1).locator(".lt-actions a.lt-revise").count() == 1)
+                   and p.locator("details.lt-mod").first.locator(".lt-count").inner_text() == RT(1) and card(p, 1).locator(".lt-actions a.lt-revise").count() == 1)
             answer(p, 3, True)
             sm = p.locator("details.lt-mod").first.locator(".lt-sum")
             expect(f"{tag}: the module's end says what to revise (the chapter of the wrong answer) and where to go on", sm.is_visible() and L["lt_review"] in sm.inner_text() and sm.locator("a[href='fy1-3.html']").count() == 1 and sm.locator("button.lt-next").inner_text() == L["lt_next"], sm.inner_text())
@@ -95,7 +96,7 @@ with sync_playwright() as pw:
         p.evaluate("""([k, v, lk, lv]) => { localStorage.setItem(k, v); localStorage.setItem(lk, lv); }""", ["fl:fy9-koe.html:testi-1", json.dumps({"choice": 0, "text": "x", "html": "x", "why": ""}),
                    "ruukkilabra:fy9-valmentaja", json.dumps({"v": 1, "log": [["2026-11-20T18:04Z", "fy9-koe#testi-1", "a", "no", 1, 0, 0, "p"]]})])
         p.goto("about:blank"); p.goto(BASE + pre + "fy9-koe.html#testi-ohje"); p.wait_for_timeout(400)
-        expect(f"{lang}: answered under the earlier page: counted, with its revision link, and the first task not answered is open", p.locator("details.lt-mod").first.locator(".lt-count").inner_text() == "1/3"
+        expect(f"{lang}: answered under the earlier page: counted, with its revision link, and the first task not answered is open", p.locator("details.lt-mod").first.locator(".lt-count").inner_text() == RT(0)
                and card(p, 1).locator(".lt-actions a.lt-revise").count() == 1 and p.evaluate("[...document.querySelectorAll('details.lt-mod details.opt[open] .activity')].map(e => e.id).join()") == "testi-2")
         p.goto("about:blank"); p.goto(BASE + pre + "fy9-koe.html#testi-5"); p.wait_for_timeout(300)
         expect(f"{lang}: a link to one task (#testi-5) opens it", p.evaluate("document.getElementById('testi-5').closest('details.opt').open && document.getElementById('testi-5').closest('details.lt-mod').open"))
