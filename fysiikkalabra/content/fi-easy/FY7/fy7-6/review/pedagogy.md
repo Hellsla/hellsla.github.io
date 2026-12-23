@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 72ba3647b504f52b
+CONTENT-HASH: 558dfe0b3b57598e
+
 ## Blocking
 (none)
+
 ## Polish
-- inquiry.json ennuste-putket prompt — "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper-vs-aluminium ordering before the student commits — consider moving it to the feedback.
-- The extra captures are of the Finnish page only, so the canvas decimal sign on the fi-easy page was not seen.
+- lesson.md:48 — the new three-step direction section has no figure of the rails, rod, field and current (the reader must picture the loop from the earlier chapter); add a small one beside the three steps.
+- inquiry.json:49 — "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the ordering before the student commits — move it to the feedback.
+- inquiry.json:269 — "vai loittooko magneetti" is a wrong verb form — "vai loittoneeko magneetti".
+- lesson.md:16 — "Eri nimiset navat" — "Erinimiset navat".
+
 ## Checked
-- Path: prior induction chapter, hook, Ennusta (2 predictions with refuting model values), sim, two controlled experiments (kappale locked, only putki varied, min 3 and 2), explain, theory, example, transfer, checks, exit ticket; the opening question (what brakes, where energy goes) is answered by the Q bars and the conclusion model answer.
-- Predictions: each wrong option names a real misconception (magnet sticks to metal, lighter tube brakes more, copper amount matters); feedback cites the model values and repairs the idea.
-- Experiments can refute their predictions (0.45 / 4.24 / 6.68 s; 6.68 vs 0.82 s); model values are called model values, simplifications stated.
-- Sim after-change captures (390 and 1280): eddy rings, red G and F_j arrows, graph traces labelled by name (colour never alone), energy bars labelled; readable, nothing clipped; rest, running and finished states consistent with the before captures.
-- Example staged one step per stage; transfer task has three progressive hints and misconception feedback; exit ticket tests Lenz direction and laminated core.
-- Language read line by line in inquiry.json: titles, options, feedback, hints, criteria all consistent with the physics; no mistranslated experiment title.
-- Exercises not judged here (separate review).
+- Path: prior induction chapter, hook, two predictions with refuting model values, simulation, two controlled experiments, conclusion, theory, staged example, transfer, checks, exit ticket; the opening question is answered.
+- Changes since the last review read against the Finnish: the three steps are in short, clear instructions; "poikkileikkaus", air-resistance note and slit-loop howto sentences are faithful.
+- Slit-tube simulation run in the fi-easy preview; it behaves as the howto says.
+- Lesson text, inquiry and exit ticket of this language then read in full: same content and order as the Finnish, understandable.
+- Exercises not judged (separate review).

@@ -93,14 +93,14 @@ The same speed is found by first calculating the speed of A and then the time th
 **Reasonableness:** The result is close to the table value $9.81\,\text{m/s}^2$. Calculating from the first measurement by simple division, $\dfrac{9.7\,\text{m/s}}{1.0\,\text{s}} = 9.7\,\text{m/s}^2$, and from the second, $\dfrac{29.3\,\text{m/s}}{3.0\,\text{s}} = 9.8\,\text{m/s}^2$, gives almost the same, so the measurements fit a straight line through the origin.
 
 ## fy1-6-L3-01
-**Given:** two balls in a vacuum, masses $m_1 = 0.50\,\text{kg}$ and $m_2 = 4.0\,\text{kg}$, both start from rest, $t = 1.5\,\text{s}$
-**Find:** the ratio of the speeds $\dfrac{v_2}{v_1}$ (no unit)
-**Principle:** In a vacuum there is no air resistance, so both balls are in free fall. The acceleration of free fall $g$ is the same for all objects regardless of mass, so the speed of each is $g\,t$.
-**Formula:** $$\begin{aligned} v_1 &= g\,t \\ v_2 &= g\,t \\ \dfrac{v_2}{v_1} &= \dfrac{g\,t}{g\,t} \\ &= 1 \end{aligned}$$
+**Given:** two balls in a vacuum, masses $0.50\,\text{kg}$ and $4.0\,\text{kg}$, both start from rest; the heavier one starts $0.50\,\text{s}$ after the lighter one and has fallen for $t_2 = 1.5\,\text{s}$
+**Find:** the difference of the speeds $\Delta v = v_1 - v_2$ in $\text{m/s}$ (lighter $v_1$, heavier $v_2$) and whether the difference changes
+**Principle:** In a vacuum there is no air resistance, so both balls are in free fall. The acceleration of free fall $g$ does not depend on mass, so the speed of each is $g$ times the ball's own fall time. The lighter ball has fallen $0.50\,\text{s}$ longer: $t_1 = 2.0\,\text{s}$.
+**Formula:** $$\begin{aligned} \Delta v &= v_1 - v_2 \\ &= g\,t_1 - g\,t_2 \\ &= g\,(t_1 - t_2) \end{aligned}$$
 **Conversions:** The times are in seconds, and the masses are not needed in the calculation. No conversions are needed.
-**Substitution:** $v_1 = v_2 = 9.81\,\text{m/s}^2 \cdot 1.5\,\text{s} = 14.715\,\text{m/s}$, so $\dfrac{v_2}{v_1} = \dfrac{14.715\,\text{m/s}}{14.715\,\text{m/s}} = 1.0$
-**Answer:** $1.0$, that is, the speeds are equal. The ratio is exactly one, because the speed of each ball is $g\,t$ and the mass does not appear in the formula. So the result does not depend on the precision of the time $1.5\,\text{s}$.
-**Reasonableness:** If the heavier ball fell faster, mass would have to appear in the formula, but the formula $v = g\,t$ has no mass. This matches the hammer and feather experiment on the Moon, where the objects hit the ground at the same time.
+**Substitution:** $v_1 = 9.81\,\text{m/s}^2 \cdot 2.0\,\text{s} = 19.62\,\text{m/s}$ and $v_2 = 9.81\,\text{m/s}^2 \cdot 1.5\,\text{s} = 14.715\,\text{m/s}$, so $\Delta v = 4.905\,\text{m/s}$
+**Answer:** $4.9\,\text{m/s}$, two significant figures. The difference does not change as the fall continues: $t_1 - t_2$ is always $0.50\,\text{s}$, so $\Delta v = g \cdot 0.50\,\text{s}$.
+**Reasonableness:** Both speeds increase by the same amount every second, so the difference stays what it was when the heavier ball started: $9.81\,\text{m/s}^2 \cdot 0.50\,\text{s} \approx 4.9\,\text{m/s}$. Mass does not appear in the formula.
 
 ## fy1-6-L3-02
 **Given:** the planet has no atmosphere, the stone starts from rest, $v_1 = 14.8\,\text{m/s}$ at the moment $t_1 = 4.0\,\text{s}$, desired speed $v_2 = 30.0\,\text{m/s}$
@@ -231,14 +231,14 @@ The slope works, because the change in speed and the time difference do not depe
 The result is the same as the speed of the heavier ball given in the task, $19.6\,\text{m/s}$.
 
 ## fy1-6-L1-09
-**Given:** time $t = 3.0\,\text{s}$, initial speed $0$; from the table (MAFY table, Aurinkokunta, Moon) free-fall acceleration $g = 1.622\,\text{m/s}^2$
-**Find:** speed $v$ in $\text{m/s}$
+**Given:** speed $v = 4.0\,\text{m/s}$, initial speed $0$; from the table (MAFY table, Aurinkokunta, Moon) free-fall acceleration $g = 1.622\,\text{m/s}^2$
+**Find:** time $t$ in $\text{s}$
 **Principle:** There is no air resistance, so the hammer is in free fall and starts from rest. Its speed then grows steadily and $v = gt$.
-**Formula:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v}{t} \\ v &= g\,t \end{aligned}$$
+**Formula:** $$\begin{aligned} v &= g\,t \\ t &= \dfrac{v}{g} \end{aligned}$$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
-**Substitution:** $v = 1.622\,\tfrac{\text{m}}{\text{s}^2} \cdot 3.0\,\text{s} = 4.866\,\tfrac{\text{m}}{\text{s}}$
-**Answer:** $4.9\,\text{m/s}$, two significant figures as in the time $3.0\,\text{s}$. The answer is accepted within about $\pm 4\,\%$.
-**Reasonableness:** On Earth the speed would be $$\begin{aligned} &9.81\,\text{m/s}^2 \cdot 3.0\,\text{s} \\ &= 29.4\,\text{m/s} \end{aligned}$$. The Moon's free-fall acceleration is about one sixth of Earth's, so the speed is about one sixth too: $29.4\,\text{m/s} : 6 \approx 4.9\,\text{m/s}$.
+**Substitution:** $t = \dfrac{4.0\,\text{m/s}}{1.622\,\text{m/s}^2} = 2.466\,\text{s}$
+**Answer:** $2.5\,\text{s}$, two significant figures as in the speed $4.0\,\text{m/s}$. The answer is accepted within about $\pm 4\,\%$.
+**Reasonableness:** On the Moon the speed grows by about $1.6\,\text{m/s}$ every second, so in $2.5$ seconds it is about $4\,\text{m/s}$.
 
 ## fy1-6-L1-10
 **Asked:** the order of magnitude of the speed $v$ at which the pot hits the paving stones.

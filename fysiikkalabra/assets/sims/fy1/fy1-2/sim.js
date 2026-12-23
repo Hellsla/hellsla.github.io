@@ -126,6 +126,7 @@ new p5((p) => {
     });
     for (const ev of ['pointerup', 'pointercancel']) cv.addEventListener(ev, () => { dragging = false; cv.style.cursor = 'grab'; });
     cv.addEventListener('wheel', (e) => {
+      if (document.activeElement !== cv) return;   // the page scrolls past; a click or Tab gives the wheel to the picture
       e.preventDefault(); const now = performance.now();
       wheelM = now - wheelT < 250 ? Math.min(200, wheelM * 1.1) : 1; wheelT = now;
       const d = (Math.abs(e.deltaX) > Math.abs(e.deltaY) ? e.deltaX : e.deltaY) * (e.deltaMode === 1 ? 16 : 1);

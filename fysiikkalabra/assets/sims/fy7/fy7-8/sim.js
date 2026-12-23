@@ -44,7 +44,7 @@ new p5((p) => {
     readout.html(s.mahdoton
       ? __('lukemat_mahdoton', { I: tx(s.I, 0), R: tx(s.R, 1), n: nr(s.N21) })
       : __('lukemat', { Ph: mw(s.Ph), o: tx(s.osuus, s.osuus < 10 ? 2 : 1), I: tx(s.I, 0), R: tx(s.R, 1), Pp: mw(s.perille), n: nr(s.N21) }));
-    window.simState = { U: s.U, P: s.P, l: s.l, R: s.R, I: s.I, Ph: s.Ph, osuus: s.osuus, perille: s.perille, N21: s.N21, mahdoton: s.mahdoton, labels: null };
+    window.simState = { U: s.U, P: s.P, l: s.l, R: s.R, I: s.I, Ph: s.mahdoton ? null : s.Ph, osuus: s.mahdoton ? null : s.osuus, perille: s.perille, N21: s.N21, mahdoton: s.mahdoton, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw);
     const narrow = cw < 500, H = narrow ? 600 : 400;
     if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
