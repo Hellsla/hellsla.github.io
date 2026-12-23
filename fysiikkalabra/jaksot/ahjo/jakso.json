@@ -610,8 +610,8 @@
           "start": "Mittaa uuden ja käytetyn AA-pariston jännite. Kumpi on kumpi?",
           "levels": {
             "try": "Kytke LED ja 330 Ω:n vastus paristokoteloon. Mittaa jännite kytkemällä yleismittari rinnan pariston kanssa ja virta kytkemällä se sarjaan piiriin mA-alueella. Arvioi sitten pariston kesto: kapasiteetti milliampeeritunteina jaettuna virralla milliampeereina antaa tunnit. Tulos on karkea arvio, sillä pariston todellinen kapasiteetti riippuu virrasta ja lämpötilasta, ja jännite laskee pariston tyhjentyessä. Vertaa arvaustasi laskettuun arvioon.",
-            "modify": "Valitse itse laite, esimerkiksi LED, moottori tai summeri, ja mittaa sen virta eri tilanteissa.",
-            "challenge": "Mittaa virta myös moottorilla tai summerilla ja vertaa kestoarvioita. Pohdi, miksi todellinen kesto voi poiketa arviosta."
+            "modify": "Valitse itse laite, esimerkiksi LED tai summeri, ja mittaa sen virta eri tilanteissa.",
+            "challenge": "Mittaa virta myös summerilla ja vertaa kestoarvioita. Pohdi, miksi todellinen kesto voi poiketa arviosta."
           },
           "output": "Jännite- ja virtamittaukset yksiköineen ja karkea arvio siitä, kuinka monta tuntia paristo jaksaisi.",
           "output_plus": "Usean laitteen kestoarviot ja pohdinta siitä, miksi arvio ei ole tarkka ennuste.",

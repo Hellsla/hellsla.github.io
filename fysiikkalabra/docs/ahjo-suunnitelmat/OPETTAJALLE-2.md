@@ -41,8 +41,6 @@ Taulukon otsikko: **Mitä hyvä osaaminen näyttää**
 
 Turvallisen työskentelyn rivi toistaa ajokortin ja tuntien nykyiset toimintatavat; uutta turvallisuusohjetta siinä ei ole.
 
-## 3. Aamun päätös: tunnin 8 moottorimaininta
+## 3. Tunnin 8 moottorimaininta (päätetty, B 719)
 
-Tunnin 8 tasot "Muokkaa" ja "Haasta itsesi" mainitsevat yhä moottorin. Teksti on jätetty ennalleen luonnokseen. Pienen moottorin virta, varsinkin jumissa, voi ylittää mA-alueen sulakkeen. Yleismittarin ohjeesta moottori on jo pois (B 646).
-
-**Suositus:** joko ohjataan mittaamaan moottorin virta mittarin 10 A -liittimellä tai moottori poistetaan tunnilta 8.
+Opettaja päätti jättää moottorin virran mittauksen pois tunnilta 8. Muokkaa ja Haasta itsesi käyttävät LEDiä ja summeria.

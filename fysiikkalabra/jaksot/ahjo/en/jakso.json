@@ -609,8 +609,8 @@
           "start": "Measure the voltage of a new and a used AA battery. Which is which?",
           "levels": {
             "try": "Connect an LED and a 330 Ω resistor to the battery holder. Measure the voltage by connecting the multimeter in parallel with the battery and the current by connecting it in series in the circuit on the mA range. Then estimate the battery life: the capacity in milliampere-hours divided by the current in milliamperes gives the hours. The result is a rough estimate, because a battery's real capacity depends on the current and the temperature, and its voltage drops as it runs down. Compare your prediction with the calculated estimate.",
-            "modify": "Choose a device yourself, such as an LED, a motor or a buzzer, and measure its current in different situations.",
-            "challenge": "Measure the current with a motor or a buzzer too and compare the estimates. Think about why the real life can differ from the estimate."
+            "modify": "Choose a device yourself, such as an LED or a buzzer, and measure its current in different situations.",
+            "challenge": "Measure the current with a buzzer too and compare the estimates. Think about why the real life can differ from the estimate."
           },
           "output": "Voltage and current measurements with units, and a rough estimate of how many hours the battery would last.",
           "output_plus": "Estimates for several devices and a reflection on why an estimate is not an exact forecast.",
