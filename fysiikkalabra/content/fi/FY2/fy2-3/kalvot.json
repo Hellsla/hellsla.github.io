@@ -35,7 +35,7 @@
    ],
    "right": [
     {
-     "fig": "fy2-3/hero",
+     "fig": "kalvo/pair",
      "f": false
     }
    ]
@@ -111,7 +111,14 @@
     {
      "p": "**Oikea on C:** lampun teho on $180$ kertaa pienempi, joten aikaa tarvitaan $180$-kertaisesti: $15\\,\\text{h}$."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/devices",
+     "f": false
+    }
+   ],
+   "cols": "c64"
   },
   {
    "type": "muistiinpano",
@@ -157,16 +164,21 @@
     },
     {
      "p": "$1\\,\\text{kW} = 1000\\,\\text{W}$ ja $1\\,\\text{MW} = 10^{6}\\,\\text{W}$."
-    }
-   ],
-   "right": [
+    },
     {
      "p": "Olkiluoto 3:n sähköteho on noin $1600\\,\\text{MW}$, noin $800\\,000$ vedenkeittimen verran."
     },
     {
      "p": "**Teho ei kerro**, kuinka paljon energiaa yhteensä käytetään."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kettle",
+     "f": false
+    }
+   ],
+   "cols": "c64"
   },
   {
    "type": "muistiinpano",
@@ -187,7 +199,14 @@
     {
      "p": "Sähkölasku: energia ($\\text{kWh}$) · yksikköhinta."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kwh",
+     "f": false
+    }
+   ],
+   "cols": "c64"
   },
   {
    "type": "tilanne",
@@ -195,31 +214,7 @@
    "title": "Tyypillisiä tehoja",
    "left": [
     {
-     "p": "LED-lamppu $8\\,\\text{W}$",
-     "f": false
-    },
-    {
-     "p": "kannettava tietokone $50\\,\\text{W}$",
-     "f": false
-    },
-    {
-     "p": "televisio $80\\,\\text{W}$",
-     "f": false
-    },
-    {
-     "p": "jääkaappi (kompressori käy) $100\\,\\text{W}$",
-     "f": false
-    },
-    {
-     "p": "hiustenkuivain $1800\\,\\text{W}$",
-     "f": false
-    },
-    {
-     "p": "vedenkeitin $2000\\,\\text{W}$",
-     "f": false
-    },
-    {
-     "p": "sähkökiuas $8\\,\\text{kW}$",
+     "fig": "kalvo/powers",
      "f": false
     }
    ],
@@ -231,7 +226,8 @@
      "p": "Vuodessa on $8760\\,\\text{h}$."
     }
    ],
-   "notes": "Oikea teho lukee arvokilvessä. Jääkaapin teho on kompressorin käydessä."
+   "notes": "Oikea teho lukee arvokilvessä. Jääkaapin teho on kompressorin käydessä.",
+   "cols": "c64"
   },
   {
    "type": "esimerkki",
@@ -287,7 +283,14 @@
      "answer": "Noin ${n:tv_eur:2}\\,\\text{€}$ kuukaudessa"
     }
    ],
-   "notes": "Järkevyys: $1\\,\\text{kWh}$ riittää televisiolle noin $12\\,\\text{h}$:ksi, joten $120\\,\\text{h}$ on noin $10\\,\\text{kWh}$."
+   "notes": "Järkevyys: $1\\,\\text{kWh}$ riittää televisiolle noin $12\\,\\text{h}$:ksi, joten $120\\,\\text{h}$ on noin $10\\,\\text{kWh}$.",
+   "right": [
+    {
+     "fig": "kalvo/tv",
+     "f": false
+    }
+   ],
+   "cols": "c64"
   },
   {
    "type": "esimerkki",
@@ -370,7 +373,13 @@
     {
      "p": "\"Teho on $2\\,\\text{kWh}$\" on virhe: teho on watteina, energia kilowattitunteina."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/compare"
+    }
+   ],
+   "cols": "c64"
   }
  ]
 }
