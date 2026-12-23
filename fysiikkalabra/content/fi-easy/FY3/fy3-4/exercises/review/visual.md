@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 87f0fd88828001ce
+CONTENT-HASH: f1f6ab31c84e602d
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] solutions.md:240 fy3-4-L2-08 Vastaus — the answer is boxed and the text after it starts with "Eli 1500 kg/m³" — write "Toisin sanoen …" as a full sentence, or move the "eli" value after the other explanation.
 
 ## Checked
-- Delta: fy3-4-L2-08, accepted range now 1470–1590 kg/m³.
-- Captures (current for this hash): fy3-4-open-exercises-L2-1280-5, -9.
-- Range renders with LaTeX unit, one line break at the dash, nothing clipped; Järkevyys and next task intact.
+- Delta: fy3-4-L1-09 task text and solution, fy3-4-L2-09 task text; captures current for this hash.
+- Opened: open-exercises-1280-6, -7, -8 and open-exercises-L2-1280-8, -9, -10 (side by side).
+- The rule is stated in short, clear sentences; powers of ten, decimal comma and units render correctly; nothing clipped.
+- The reworded feedback of the correct L1-09 option is not open in any capture; read in the diff only.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

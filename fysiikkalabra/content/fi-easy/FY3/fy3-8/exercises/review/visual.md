@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9f598862aff5df6f
+CONTENT-HASH: 3436fa15eb42ee30
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] solutions.md:254 fy3-8-L2-07 Järkevyys — the check still uses 10,4 m while Vastaus now says 10,42 m and at least 10,5 m — use 10,42 m.
 
 ## Checked
-- Delta: fy3-8-L2-07 answer 10,5 m and Vastaus, fy3-8-L3-04 "yhden desimaalin tarkkuudella", L3-05 "kahden numeron arvoja".
-- Captures (current for this hash): open-exercises-L2-1280-9, L3-1280-6, -9; montage of all level 2 and 3 captures.
-- Aligned blocks and new sentences render, nothing clipped.
-- figures.json change (choice descriptions reworded) read from the diff history; no 390 px capture of open solutions.
+- Delta: fy3-8-L2-11 task text and "Arvio päässä"; captures current for this hash.
+- Opened: open-exercises-L2-1280-15, -16, -17 (side by side).
+- The rule is given in short sentences in usable order; exponents, decimal comma and units render legibly; the aligned calculation is intact, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
