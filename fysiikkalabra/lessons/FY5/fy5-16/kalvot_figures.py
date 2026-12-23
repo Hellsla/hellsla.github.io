@@ -202,5 +202,10 @@ def anc_cups():
     return crop(f.svg(), 80, 0, 480, 290)
 
 
-FIGURES = {"title": title, "clock-7": opt7, "clock-4": opt4, "clock-1": opt1, "clock-15": opt15, "haircells": haircells,
+def hall():
+    """The page's figure fy5-16/room without the pale fill: the background is the slide's own colour (teacher, B 825)."""
+    return re.sub(r'(<rect\b[^>]*?)fill="#eef5f9"', r'\1fill="none"', page().room())
+
+
+FIGURES = {"hall": hall, "title": title, "clock-7": opt7, "clock-4": opt4, "clock-1": opt1, "clock-15": opt15, "haircells": haircells,
            "loud": loud, "limits": limits, "drummer": drummer, "decay": decay, "transducers": transducers, "anc-mask": anc_mask, "anc-phase": anc_phase, "anc-cups": anc_cups}
