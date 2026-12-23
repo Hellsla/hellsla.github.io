@@ -1,0 +1,440 @@
+{
+ "title": "Sähkö­turvallisuus kotona ja työssä",
+ "calc": {
+  "ex_I": "(1600+900)/230"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 15",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Sulake** suojaa johtoa",
+    "**Maadoitus** ja **vikavirtasuoja**",
+    "Kehon läpi kulkeva virta $I = U : R$"
+   ],
+   "notes": "Paljasta käsitteet yksi kerrallaan. Kysy, mitä oppilaat tietävät sulakkeesta jo nyt."
+  },
+  {
+   "type": "pohdi",
+   "id": "keittio",
+   "title": "Miksi keittiön sulake laukeaa, vaikka mikään laite ei ole rikki?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-15/hero",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Monta laitetta on päällä yhtä aikaa."
+    },
+    {
+     "p": "Yhdessä ne **ylittävät sulakkeen nimellisvirran**."
+    }
+   ],
+   "notes": "Anna parien keskustella ennen paljastusta. Kuvassa yksi katkaisija on lauennut."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ryhma",
+   "title": "Sulake suojaa johtoa ylikuumenemiselta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Saman ryhmän laitteet on kytketty **rinnan**: jokaisen jännite on $230\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "Laitteiden virrat **summautuvat** ryhmäjohdossa."
+    },
+    {
+     "p": "Sulake on ryhmäjohdon alussa, joten sen läpi kulkee koko ryhmän virta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-15/ryhma",
+     "f": false
+    }
+   ],
+   "notes": "Näytä kuvasta, että koko virta I kulkee sulakkeen läpi."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Ryhmäjohdon virta",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "I = \\frac{P_1 + P_2 + P_3 + \\dots}{U}",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$I$",
+       "kokonaisvirta ($\\text{A}$)"
+      ],
+      [
+       "$P_1, P_2, \\dots$",
+       "tehot ($\\text{W}$)"
+      ],
+      [
+       "$U$",
+       "verkkojännite $230\\,\\text{V}$"
+      ]
+     ],
+     "f": false
+    },
+    {
+     "p": "Ryhmä ei ole ylikuormitettu, kun $I \\le I_\\text{s}$ (sulakkeen nimellisvirta)."
+    },
+    {
+     "p": "Tässä luvussa tarkastellaan laitteita, joiden virta ja jännite ovat samanvaiheiset, kuten lämmittäviä laitteita, tai joiden tehokerroin oletetaan likimain yhdeksi.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/limits",
+     "f": false
+    }
+   ],
+   "notes": "$230\\,\\text{V} \\cdot 10\\,\\text{A} = 2300\\,\\text{W}$ ja $230\\,\\text{V} \\cdot 16\\,\\text{A} = 3680\\,\\text{W}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "lampo",
+   "title": "Virta kasvaa kolminkertaiseksi. Entä johdon lämpöteho?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/cord",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Lämpöteho on $P = RI^2$, joten se on verrannollinen virran neliöön."
+    },
+    {
+     "p": "Teho kasvaa $3^2 = 9$-kertaiseksi."
+    },
+    {
+     "p": "Jos virta on pitkään suurempi, johto ja sen liitokset kuumenevat, eriste vaurioituu ja voi syttyä tulipalo. Sulake katkaisee virran ennen sitä."
+    }
+   ],
+   "notes": "Pyydä ennuste (3 vai 9) ennen paljastusta. Sulakkeen koko valitaan johdon mukaan: johto määrää, kuinka suuren virran sulake saa päästää läpi."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Silitysrauta ja pölynimuri",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Samaan $10\\,\\text{A}$:n sulakkeella suojattuun ryhmään on kytketty silitysrauta ($1{,}6\\,\\text{kW}$) ja pölynimuri ($0{,}90\\,\\text{kW}$). Laitteet ovat verkkojännitteessä (kuva), ja niiden tehokerroin oletetaan likimain yhdeksi.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri virta ryhmäjohdossa kulkee?",
+     "f": false
+    },
+    {
+     "p": "**b)** Ylittyykö nimellisvirta? Entä jos laitteet olisivat $16\\,\\text{A}$:n ryhmässä?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/esim",
+     "f": false
+    }
+   ],
+   "notes": "Oppilaat laskevat ensin itse."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: silitysrauta ja pölynimuri",
+   "box": "Ratkaisu",
+   "left": [
+    {
+     "p": "Laitteet ovat rinnan, joten niiden virrat summautuvat sulakkeessa.",
+     "f": false
+    },
+    {
+     "h": "a) Ryhmäjohdon virta"
+    },
+    {
+     "math": "I = \\frac{P_1 + P_2}{U}"
+    },
+    {
+     "math": "I = \\frac{1600\\,\\text{W} + 900\\,\\text{W}}{230\\,\\text{V}} = {n:ex_I:3}\\,\\text{A}"
+    },
+    {
+     "h": "b) Vertailu sulakkeeseen"
+    },
+    {
+     "p": "${n:ex_I:3}\\,\\text{A} > 10\\,\\text{A}$: ylikuorma. ${n:ex_I:3}\\,\\text{A} < 16\\,\\text{A}$: ei ylikuormaa."
+    },
+    {
+     "answer": "$I \\approx {n:ex_I:2}\\,\\text{A}$: $10\\,\\text{A}$ ylittyy, $16\\,\\text{A}$ ei."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ratk",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: laitteiden omat virrat ovat noin $7{,}0\\,\\text{A}$ ja $3{,}9\\,\\text{A}$, summa sama. Pieni ylivirta ei katkaise virtaa heti."
+  },
+  {
+   "type": "tilanne",
+   "id": "maadoitus",
+   "title": "Maadoitus ohjaa vikavirran pois ihmisestä",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-15/maadoitus",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Jos vaihejohtimen eristys rikkoutuu ja metallirunko tulee jännitteiseksi, vikavirralle muodostuu suojajohtimen kautta pienen resistanssin reitti takaisin sähkönsyöttöön."
+    },
+    {
+     "p": "Suuri vikavirta saa sulakkeen tai johdonsuojakatkaisijan katkaisemaan virran nopeasti."
+    }
+   ],
+   "notes": "Kysy ensin vasemmasta kuvasta: mitä reittiä virta kulkee? Selitys koskee Suomessa tavallista TN-järjestelmää."
+  },
+  {
+   "type": "ennusta",
+   "id": "luokat",
+   "title": "Mikä merkki kuuluu suojausluokkaan II?",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "fy6-15/merkki-3"
+      },
+      {
+       "fig": "fy6-15/merkki-1"
+      },
+      {
+       "fig": "fy6-15/merkki-2",
+       "right": true
+      }
+     ],
+     "crop": "60 10 180 180",
+     "f": false
+    },
+    {
+     "p": "**C:** luokka II, **kaksoiseristys**. A on luokka III (suojajännite), B luokka I (suojamaadoitus)."
+    }
+   ],
+   "notes": "Perustelu: luokan II laitteessa ei ole maadoitusta, vaan eristys on kaksinkertainen tai vahvistettu."
+  },
+  {
+   "type": "ennusta",
+   "id": "kumpi",
+   "title": "Ihmisen kautta maahan kulkee $0{,}1\\,\\text{A}$. Mikä katkaisee virran?",
+   "cols": "c46",
+   "left": [
+    {
+     "img": "pics/fy6/residual-current-device.webp",
+     "alt": "Vikavirtasuoja.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Ryhmässä on $10\\,\\text{A}$:n sulake ja $30\\,\\text{mA}$:n vikavirtasuoja.",
+     "f": false
+    },
+    {
+     "p": "**Vikavirtasuoja.** $0{,}1\\,\\text{A} = 100\\,\\text{mA}$ ylittää $30\\,\\text{mA}$."
+    },
+    {
+     "p": "Sulakkeelle virta on pieni: sadasosa sen nimellisvirrasta."
+    }
+   ],
+   "notes": "Yleinen virhekäsitys: sulake suojaa ihmistä. Sulake suojaa johtoja."
+  },
+  {
+   "type": "tilanne",
+   "id": "vvs",
+   "title": "Vikavirtasuoja vertaa kahta virtaa",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-15/vikavirtasuoja",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Se vertaa vaihejohtimen ja nollajohtimen virtaa."
+    },
+    {
+     "p": "Kun ero ylittää laukaisuvirran, tavallisesti $30\\,\\text{mA}$, suoja katkaisee virran sekunnin murto-osassa."
+    },
+    {
+     "p": "Vikavirtasuoja ei estä kaikkia iskuja."
+    },
+    {
+     "p": "Jos ihminen koskettaa yhtä aikaa vaihejohdinta ja nollajohdinta, virta palaa nollajohdinta pitkin, eikä vaihe- ja nollajohtimen virtojen välille synny eroa. Siksi jännitteisiin osiin ei kosketa, vaikka ryhmässä olisi vikavirtasuoja."
+    }
+   ],
+   "notes": "Kysy ensin: milloin vaihe- ja nollajohtimen virrat ovat yhtä suuret?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "keho",
+   "title": "Kehon läpi kulkeva virta",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "I = \\frac{U}{R}",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$I$",
+       "virta kehon läpi ($\\text{A}$)"
+      ],
+      [
+       "$U$",
+       "kosketusjännite ($\\text{V}$)"
+      ],
+      [
+       "$R$",
+       "koko virtatien resistanssi ($\\Omega$)"
+      ]
+     ],
+     "f": false
+    },
+    {
+     "p": "Märkä iho pienentää resistanssia, ja jo kymmenien milliampeerien virta voi olla hengenvaarallinen."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-15/vaikutukset",
+     "f": false
+    }
+   ],
+   "notes": "Märällä iholla $230\\,\\text{V} : 1\\,\\text{k}\\Omega \\approx 230\\,\\text{mA}$. Vaikutus riippuu myös virran kestosta ja reitistä sekä ihmisestä, eikä mitään virtaa voi pitää varmasti turvallisena."
+  },
+  {
+   "type": "tilanne",
+   "id": "eriste",
+   "title": "Läpilyöntilujuus ja valokaari",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/boom",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Eriste kestää sähkökenttää vain **läpilyöntilujuuteen** asti."
+    },
+    {
+     "p": "Tasaisessa kentässä eristekerros, jonka paksuus on $d$, kestää jännitteen $E_\\text{max} d$."
+    },
+    {
+     "p": "Suurjännitejohtimet ovat paljaita, ja niitä eristää ympäröivä ilma."
+    },
+    {
+     "p": "Ilman läpilyöntilujuus on noin $3\\,\\text{MV/m}$, joten johdinta ei tarvitse koskettaa saadakseen iskun: valokaari voi hypätä johtimesta lähelle tuotuun esineeseen, kuten nostokoneen puomiin, onkivapaan tai leijan naruun."
+    }
+   ],
+   "notes": "Eristeen pitää olla ehjä: halkeama, kosteus tai lika heikentää eristystä."
+  },
+  {
+   "type": "pohdi",
+   "id": "lintu",
+   "title": "Miksi lintu voi istua paljaalla johtimella?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/bird",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Jalat ovat lähes samassa potentiaalissa."
+    },
+    {
+     "p": "Linnun kautta kulkee vain erittäin pieni virta."
+    },
+    {
+     "p": "Vaara syntyy, kun keho yhdistää kaksi eri potentiaalissa olevaa kohtaa, esimerkiksi johtimen ja maan."
+    }
+   ],
+   "notes": "Vertaa: ihminen, joka koskettaa yhtä aikaa johdinta ja maata."
+  },
+  {
+   "type": "tilanne",
+   "id": "askel",
+   "title": "Askeljännite pudonneen johtimen lähellä",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-15/askel",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Ihmisen jalkojen välistä jännitettä kutsutaan **askeljännitteeksi**: se on sitä suurempi, mitä lähempänä kosketuskohtaa ollaan ja mitä pidempi askel on."
+    },
+    {
+     "p": "Pudonneen johtimen luota poistutaan lyhyin askelin jalat yhdessä tai tasajalkaa hyppien, johdinta ei lähestytä, ja vahingosta ilmoitetaan hätänumeroon $112$."
+    }
+   ],
+   "notes": "Kysy: kumman ihmisen jalkojen välillä on suurempi jännite ja miksi?"
+  },
+  {
+   "type": "tilanne",
+   "id": "toiminta",
+   "title": "Turvallinen toiminta kotona",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "fy6-15/hero",
+     "f": false,
+     "crop": "0 60 320 340"
+    }
+   ],
+   "right": [
+    {
+     "p": "Suomessa varsinaiset sähköasennustyöt kuuluvat sähköalan ammattilaisille."
+    },
+    {
+     "p": "Maallikko saa tehdä vain erikseen sallittuja vähäisiä töitä, kuten vaihtaa sulakkeen, ja vain jos hän osaa tehdä työn turvallisesti."
+    },
+    {
+     "p": "Työt tehdään aina jännitteettöminä."
+    },
+    {
+     "p": "Epävarmassa tilanteessa työ jätetään sähköalan ammattilaiselle."
+    }
+   ],
+   "notes": "Ajantasainen luettelo sallituista töistä on Tukesin verkkosivuilla."
+  }
+ ]
+}

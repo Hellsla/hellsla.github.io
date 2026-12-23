@@ -1,0 +1,453 @@
+{
+ "title": "Lähdejännite ja sisäinen resistanssi",
+ "calc": {
+  "osa": "6.0/0.50",
+  "drop": "1.58-1.45"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 8",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Lähdejännite** $E$",
+    "**Sisäinen resistanssi** ja **napajännite**",
+    "**Oikosulku** ja paristojen kytkennät"
+   ],
+   "notes": "Paljasta yksi kerrallaan: virta, sisäisen resistanssin jännite, napajännite. Kysy, mihin osa lähdejännitteestä jää."
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Miksi ajovalot himmenevät?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/fy6-8-hero.webp",
+     "alt": "Punaista autoa käynnistetään pimeänä talviaamuna, ajovalo loistaa.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Pakkasaamuna auton ajovalot palavat jo.",
+     "f": false
+    },
+    {
+     "p": "Käynnistettäessä ne **himmenevät** muutamaksi sekunniksi."
+    },
+    {
+     "p": "Akku on sama koko ajan."
+    }
+   ],
+   "notes": "Kerää selitykset ja kirjaa ne taululle. Niihin palataan viimeisellä kalvolla."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Miten napajännite muuttuu, kun virta kasvaa?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Uudesta AA-paristosta otetaan yhä suurempaa virtaa. Napojen jännite mitataan.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-flat"
+      },
+      {
+       "fig": "kalvo/opt-line-down",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-rise"
+      },
+      {
+       "fig": "kalvo/opt-cliff"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** napajännite pienenee tasaisesti. Osa lähdejännitteestä jää pariston sisälle."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkistakaa kokeella seuraavalla kalvolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "Koe 1: muuta vain kuormitusvastusta $R$",
+   "poster": "fy6-8/model",
+   "notes": "Uusi paristo, yksi paristo, kytkin kiinni. $R$ = $1{,}0$, $2{,}0$, $4{,}0$ ja $8{,}0\\,\\Omega$; merkitse pisteet. Mallin $U$: ${n:koe1-R1-U:4}$, ${n:koe1-R2-U:4}$, ${n:koe1-R4-U:4}$ ja ${n:koe1-R8-U:4}\\,\\text{V}$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "malli",
+   "title": "Pariston malli",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Paristo on **ideaalinen lähde** ja **vastus** sarjassa.",
+     "f": false
+    },
+    {
+     "p": "**Lähdejännite** $E$: energia, jonka paristo antaa varausyksikköä kohti."
+    },
+    {
+     "p": "**Sisäinen resistanssi** $R_\\text{s}$: pariston sisäosien resistanssi."
+    },
+    {
+     "p": "**Napajännite** $U$: pariston napojen välinen jännite."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circuit",
+     "f": false
+    }
+   ],
+   "notes": "Esimerkki: $1{,}5\\,\\text{V}$ tarkoittaa energiaa $1{,}5\\,\\text{J}$ jokaista coulombia kohti."
+  },
+  {
+   "type": "tilanne",
+   "id": "potentiaali",
+   "title": "Potentiaali silmukkaa kierrettäessä",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-8/potential",
+     "f": false,
+     "crop": "30 0 550 366"
+    }
+   ],
+   "right": [
+    {
+     "p": "Lähteessä potentiaali **nousee** $E$:n verran.",
+     "f": false
+    },
+    {
+     "p": "Sisäisessä resistanssissa se **laskee** $R_\\text{s} I$:n verran."
+    },
+    {
+     "p": "Ulkoiseen piiriin jää $U$."
+    },
+    {
+     "p": "Siksi paristo lämpenee, kun virta on suuri."
+    }
+   ],
+   "notes": "Energia: osa lähteen antamasta energiasta muuttuu pariston omaksi sisäenergiaksi."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaavat",
+   "title": "Napajännite ja virta",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "U = E - R_\\text{s} I",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Kuorma $R$: $E - R_\\text{s} I - R I = 0$"
+    },
+    {
+     "math": "I = \\frac{E}{R + R_\\text{s}}",
+     "f": "v"
+    },
+    {
+     "p": "Oikosulussa $R = 0$:",
+     "f": "k"
+    },
+    {
+     "math": "I_\\text{k} = \\frac{E}{R_\\text{s}}",
+     "f": "k"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circuit",
+     "f": false
+    }
+   ],
+   "notes": "Malli olettaa, että $E$ ja $R_\\text{s}$ pysyvät vakioina. Ilman virtaa $U = E$."
+  },
+  {
+   "type": "pohdi",
+   "id": "oikosulku",
+   "title": "Miksi oikosulku on vaarallinen?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lähde $6{,}0\\,\\text{V}$, $R_\\text{s} = 0{,}50\\,\\Omega$. Navat yhdistetään johtimella, jonka resistanssi on lähes nolla.",
+     "f": false
+    },
+    {
+     "answer": "$I_\\text{k} = {n:osa:2}\\,\\text{A}$",
+     "f": "a"
+    },
+    {
+     "p": "Koko teho muuttuu pariston ja johtimen sisäenergiaksi. Paristo voi vuotaa tai kuumeta vaarallisesti.",
+     "f": "b"
+    },
+    {
+     "p": "Pariston napoja ei saa yhdistää suoraan johtimella.",
+     "f": "b"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/short",
+     "f": false
+    }
+   ],
+   "notes": "Lisää: irtoparistoja ei pidetä taskussa avainten tai kolikoiden kanssa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kuvaaja",
+   "title": "Pariston $(I, U)$-kuvaaja",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Laskeva suora:",
+     "f": false
+    },
+    {
+     "p": "Pystyakselin leikkaus: $U = E$"
+    },
+    {
+     "p": "Vaaka-akselin leikkaus: $I_\\text{k}$"
+    },
+    {
+     "p": "Kulmakerroin on $-R_\\text{s}$:"
+    },
+    {
+     "math": "R_\\text{s} = -\\frac{\\Delta U}{\\Delta I}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-8/ui-graph",
+     "f": false,
+     "crop": "25 0 575 340"
+    }
+   ],
+   "notes": "Kuvan paristolla $R_\\text{s} = 0{,}60\\,\\text{V} : 2{,}0\\,\\text{A} = 0{,}30\\,\\Omega$. Oikosulkuvirtaa ei mitata: se lasketaan tai luetaan jatketulta suoralta."
+  },
+  {
+   "type": "pohdi",
+   "id": "mittari",
+   "title": "Kertooko jännitemittari, onko paristo käyttökelpoinen?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Käytetyn pariston napoihin kytketään pelkkä jännitemittari.",
+     "f": false
+    },
+    {
+     "answer": "**Ei kerro.**",
+     "f": "a"
+    },
+    {
+     "p": "Ilman virtaa $U = E$, ja $E$ voi olla lähes sama kuin uudella.",
+     "f": "a"
+    },
+    {
+     "p": "Sisäinen resistanssi on kasvanut. Se näkyy vasta **kuormitettuna**.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/open",
+     "f": false
+    }
+   ],
+   "notes": "Uudesta AA-paristosta saadaan näin noin $1{,}6\\,\\text{V}$."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "AA-pariston sisäinen resistanssi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pelkkä jännitemittari näyttää uuden AA-pariston navoissa $1{,}58\\,\\text{V}$. Kun lisäksi kytketään vastus $4{,}0\\,\\Omega$, mittari näyttää $1{,}45\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on pariston sisäinen resistanssi?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuri olisi oikosulkuvirta?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circuit",
+     "f": false
+    }
+   ],
+   "notes": "Sama esimerkki on luvun sivulla. Kysy ensin: mikä luvuista on $E$ ja mikä $U$?"
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E = 1{,}58\\,\\text{V}$, $U = 1{,}45\\,\\text{V}$, $R = 4{,}0\\,\\Omega$",
+     "f": false
+    },
+    {
+     "h": "a) Virta Ohmin laista, sitten napajännitteen yhtälö"
+    },
+    {
+     "math": "I = \\frac{U}{R} = \\frac{1{,}45\\,\\text{V}}{4{,}0\\,\\Omega} = {n:ex-I:4}\\,\\text{A}"
+    },
+    {
+     "math": "R_\\text{s} = \\frac{E - U}{I} = \\frac{1{,}58\\,\\text{V} - 1{,}45\\,\\text{V}}{{n:ex-I:4}\\,\\text{A}} = {n:ex-Rs:4}\\,\\Omega"
+    },
+    {
+     "h": "b) Oikosulussa vain $R_\\text{s}$ rajoittaa virtaa"
+    },
+    {
+     "math": "I_\\text{k} = \\frac{E}{R_\\text{s}} = \\frac{1{,}58\\,\\text{V}}{{n:ex-Rs:4}\\,\\Omega} = {n:ex-Ik:4}\\,\\text{A}"
+    },
+    {
+     "answer": "$R_\\text{s} \\approx {n:ex-Rs:2}\\,\\Omega$ ja $I_\\text{k} \\approx {n:ex-Ik:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/circuit",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: ${n:ex-Rs:4}\\,\\Omega \\cdot {n:ex-I:4}\\,\\text{A} = {n:drop:2}\\,\\text{V}$, ja $1{,}58\\,\\text{V} - {n:drop:2}\\,\\text{V} = 1{,}45\\,\\text{V}$. Kaksi merkitsevää numeroa: jännite-ero $0{,}13\\,\\text{V}$."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Mitä toinen paristo rinnalla tekee?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Toinen samanlainen paristo kytketään rinnan. Miten vastuksen jännite muuttuu?",
+     "f": false
+    },
+    {
+     "p": "**A** Kaksinkertaistuu.",
+     "f": false
+    },
+    {
+     "p": "**B** Pysyy täsmälleen samana.",
+     "f": false
+    },
+    {
+     "p": "**C** Kasvaa hieman.",
+     "f": false
+    },
+    {
+     "p": "**D** Pienenee.",
+     "f": false
+    },
+    {
+     "answer": "**C.** Sisäinen resistanssi puolittuu, $E$ ei muutu.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/parallel",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ennen paljastusta. Tarkistakaa simulaatiolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe2",
+   "title": "Koe 2: yksi, sarjaan ja rinnan",
+   "poster": "fy6-8/connections",
+   "notes": "Uusi paristo, kytkin kiinni, $R = 1{,}0\\,\\Omega$; vaihda vain kytkentää. Mallin $U$: yksi ${n:koe2-yksi-U:4}$, sarjaan ${n:koe2-sarja-U:4}$, rinnan ${n:koe2-rinnan-U:4}\\,\\text{V}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "kytkennat",
+   "title": "Paristot sarjaan ja rinnan",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Sarjaan:** lähdejännitteet ja sisäiset resistanssit summautuvat.",
+     "f": false
+    },
+    {
+     "math": "E = E_1 + E_2, \\quad R_\\text{s} = R_{\\text{s}1} + R_{\\text{s}2}",
+     "f": false
+    },
+    {
+     "p": "**Rinnan**, $n$ samanlaista: $E$ kuten yhdellä.",
+     "f": "r"
+    },
+    {
+     "math": "R_\\text{s} = \\frac{R_{\\text{s}1}}{n}",
+     "f": "r"
+    },
+    {
+     "p": "Rinnan vain samanlaisia ja yhtä täysiä paristoja."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-8/connections",
+     "f": false,
+     "crop": "55 0 535 355"
+    }
+   ],
+   "notes": "Väärin päin olevan pariston lähdejännite vähennetään, mutta sen sisäinen resistanssi lisätään muihin."
+  },
+  {
+   "type": "pohdi",
+   "id": "ajovalot",
+   "title": "Selitä nyt: miksi ajovalot himmenevät?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Käynnistysmoottori ottaa akusta satojen ampeerien virran.",
+     "f": false
+    },
+    {
+     "math": "U = E - R_\\text{s} I",
+     "main": true,
+     "f": "a"
+    },
+    {
+     "p": "$R_\\text{s} I$ on voltteja, joten napajännite laskee.",
+     "f": "a"
+    },
+    {
+     "p": "Ajovalot ovat samoissa navoissa: teho pienenee ja ne himmenevät.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/car",
+     "f": false
+    }
+   ],
+   "notes": "Palaa alun selityksiin. Pakkasella akun sisäinen resistanssi kasvaa, joten ilmiö on voimakkaampi."
+  }
+ ]
+}
