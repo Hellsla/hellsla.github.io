@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 69985ea23b8f8295
+CONTENT-HASH: 1f0a9987a4c0de9d
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta (8g): every rewritten Kaava read in the source file as aligned blocks (the packet's diff shows them flattened onto one line; the file has the `\\` row breaks).
-- L1-03, L2-02, L2-06, L2-08, L2-09: the vector sum comes first, then B² as the sum of squares for perpendicular components, then B. Each Periaate states the perpendicularity, so the step is valid.
-- L2-04: tan θ₁ = B₁/B_h and tan θ₂ = B₂/B_h, then k = B₁/B₂ with B_h cancelling. Recomputed 9,82.
-- L3-01: B̄ = B̄_h + B̄_m, then B_y = B_h + (−B_m). The sign is right for a magnet field pointing south at the side of the magnet.
-- L3-03: B_h = B cos I for each place, then the ratio. Recomputed 2,03. L3-04: B_h = B cos I, then tan θ, then θ.
-- L3-05: tan θ, B_m = B_h tan θ, k = B_m r³, then k/r₀³ = B_h and r₀ = ∛(k/B_h). The algebra is right.
-- Other changes are paragraph splits in L3-02, L1-06, L1-07 and L3-05 (Sijoitus). Their text is unchanged.
-- No answer, answers.py line or figure changed. Hash identical at start and end.
+- The packet's mode was full; the whole set was read.
+- Only the word "mikroteslina" → "mikrotesloina" in the description of figure sum-grid changed (this is the packet's "figure changed"). The drawing is unchanged: B_h = 15 µT north, B_m = 20 µT east, 12 px per µT on both axes; incl-grid ends at (15; 50) µT.
+- Recomputed all 17 numeric answers from the task data with my own script; all agree (e.g. L2-04 9.82, L2-06 70.7 µT, L3-03 2.03, L3-04 61.6°, L3-05 k = 59.1·10³ µT·cm³ and r₀ = 16.2 cm).
+- Directions: L1-05 away from N; L3-01 field at the side of the magnet points south, −11 µT; L3-05 b N pole towards the compass from the north gives a field to the south, against B_h.
+- L1-04, L1-09: poles after cutting, closed field lines and one direction per point are right. L1-06, L1-07: one correct option each, the feedback is right.
+- L3-02: domains order in the field, vanish above the Curie temperature (iron about 770 °C) and re-form in random directions: right.
+- Conditions (perpendicular fields, only the horizontal component turns the needle) are stated where used.
+- Hash 1f0a9987a4c0de9d at the start and the end.

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8fe02a904d7f4acf
+CONTENT-HASH: b4d0a53f102cee26
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md, "Amount of aluminium" (1280-1, 390-1, 360-1) — the second formula starts with `\cdot`, which KaTeX then sets as a unary sign: "10⁴ m ·150", with a word space before the dot and none after it; visible on desktop too — begin the second formula with `{}\cdot 150 \cdot …` so the dot gets operator spacing (same in the fi and fi-easy files if split alike).
+- [Minor] solutions.md line 211 (also fi and fi-easy line 193), "Amount of aluminium" — the second formula starts with `\cdot`, set as a unary sign with uneven spacing — begin it with `{}\cdot 150 \cdot …`.
 
 ## Checked
-- Delta only: the three split formulas in solutions.md against origin/main; the rest of the page was not re-inspected.
-- Given captures en-360-0, en-390-0, en-360-2, en-390-2; own captures 360-1, 390-1, 1280-0, 1280-1, 1280-2.
-- Ratio and short-circuit formulas wrap cleanly before "≈" at 360/390 px and read as one line at 1280 px; no horizontal overflow at 360, 390 or 1280 px.
+- Delta: "not converted to volts" and "long-distance transmission" (solutions.md, tasks.json).
+- Own 390 px renders of preview/en/FY7-sovella.html: the ion implanter's common mistakes, the d) conclusion and its scoring item.
+- 1280 px not re-inspected; unchanged text and figures rely on the last PASS. No KaTeX errors, page width 390 px.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4

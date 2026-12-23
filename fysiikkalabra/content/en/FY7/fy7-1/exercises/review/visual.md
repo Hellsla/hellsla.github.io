@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f08a4401ce1280bb
+CONTENT-HASH: be9af7674a8290ed
 
 ## Blocking
-- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta (changed Formula/Kaava blocks, numbers/formulas): opened current full-size captures at 1280 px in the lesson folder review/shots: open-exercises-1280-2, open-exercises-L2-1280-8, open-exercises-L3-1280-5. Formula blocks render as aligned display blocks, with equals signs in one column, readable fractions and subscripts, no clipping or overflow, no red KaTeX; the card, the Conversions block and the following Substitution blocks keep their layout. Not every capture was opened; the unopened ones show the same component with other formulas.
-- Hash identical at start and end.
+- Delta: translated sum-grid aria-label and the changed solution sentences.
+- Own 390 px renders of preview/en/fy7-1.html: sum-grid figure, the answer/reasonableness block with the doubled distance, the magnetometer solution, the pole-naming solution; aria-label read (natural English).
+- 1280 px not re-inspected; unchanged text and figures rely on the last PASS. No KaTeX errors, page width 390 px.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish (English) 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish (English) 5 · accessibility 4

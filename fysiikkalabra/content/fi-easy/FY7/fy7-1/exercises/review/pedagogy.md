@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 491e676514350911
+CONTENT-HASH: a333bc8b517c9804
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- content/fi-easy/FY7/fy7-1/exercises/solutions.md:140 — "noin $7{,}3$:nteen osaan" reads badly with a decimal — "Silloin kenttä heikkenee noin $7{,}3$-kertaisesti eikä vain puoleen."
 
 ## Checked
-- Delta (Kaava-vaihe): perusyhtälö tai peruslaki ensin, sitten johdettu kaava, symbolinen sieventäminen ja vasta sitten sijoitus; järjestys on looginen ja seurattavissa.
-- Kaavarivit ovat samat kuin suomenkielisessä, jo hyväksytyssä versiossa; muuttuneet rivit eivät muuta lukuja, yksiköitä tai vastauksia.
-- Sijoitus käyttää viimeistä symbolista muotoa; Periaate-vaihe ja Kaava-vaihe täsmäävät.
-- Selkeä suomi: ei uusia vaikeita sanoja; Mallivastausten kappalejako parantaa luettavuutta.
-- Hash sama alussa ja lopussa.
+- Delta review of the changes since the previous PASS (delta for stale reviews relayed by the launching agent); the rest was not reread.
+- "mikrotesloina", "korkea lämpötila" and the factor sentence keep the meaning, the numbers and the demand.
+- The inquiry and lesson.md changes belong to the lesson, not judged here.

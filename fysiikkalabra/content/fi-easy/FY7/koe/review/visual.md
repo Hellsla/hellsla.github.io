@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3ad8fd25e8d05656
+CONTENT-HASH: e011110d346e9b02
 
 ## Blocking
 
@@ -8,9 +8,9 @@ CONTENT-HASH: 3ad8fd25e8d05656
 - [Minor] k7 c) substitution (390 px) — the inline \tfrac fractions with units are very small (unchanged since the last review) — use \dfrac.
 
 ## Checked
-- Delta since the last PASS only; unchanged text and figures rely on it.
-- Own 390 px render of preview/fi-easy/FY7-koe.html: the k7 c scoring rows with the two-sentence quadrature addition; clear Finnish.
-- No KaTeX errors, page width 390 px in these renders.
+- Delta: the common-mistake sentence and two option/task wordings (tasks.json).
+- Own 390 px renders of preview/fi-easy/FY7-koe.html: the common-mistakes list, the copper-pipe options, the polariser task.
+- 1280 px not re-inspected; unchanged text and figures rely on the last PASS. No KaTeX errors, page width 390 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
