@@ -65,6 +65,8 @@ def main():
         for name, text in files.items():
             check(f"{name}: noindex", '<meta name="robots" content="noindex">' in text)
             check(f"{name}: nothing from outside", not re.search(r'(?:src|href)="(?:https?:)?//', text))
+        ids = re.findall(r'<[^<>]*\sid="([^"]+)"', page)
+        check(f"{folder.name}: every id on the page is one of a kind (a figure used twice keeps its parts)", len(ids) == len(set(ids)), sorted({i for i in ids if ids.count(i) > 1})[:4])
         check(f"{folder.name}: no unfilled number and no raw maths delimiter left open", "{n:" not in page)
         pencils(folder.name, deck)
         nums = ok.computed(folder, deck.get("calc"))
@@ -135,6 +137,10 @@ CONTROLS = r"""() => {
   for (const e of els) { const r = e.getBoundingClientRect(); if (!r.width || !r.height) continue;
     if (r.left < -1 || r.top < -1 || r.right > innerWidth + 1 || r.bottom > innerHeight + 1 || (e.tagName === 'BUTTON' && e.scrollWidth > e.clientWidth + 2))
       out.push(e.tagName + ' ' + (e.closest('label') || e).textContent.trim().slice(0, 20)); }
+  const cv = document.createElement('canvas').getContext('2d');
+  for (const e of document.querySelectorAll('#sim-root .controls select')) { const cs = getComputedStyle(e);
+    cv.font = cs.fontWeight + ' ' + cs.fontSize + ' ' + cs.fontFamily;
+    if (e.clientWidth && cv.measureText(e.options[e.selectedIndex].text).width > e.clientWidth - 1.2 * parseFloat(cs.fontSize)) out.push('cut SELECT ' + e.options[e.selectedIndex].text.slice(0, 25)); }
   return out.slice(0, 4);
 }"""
 
