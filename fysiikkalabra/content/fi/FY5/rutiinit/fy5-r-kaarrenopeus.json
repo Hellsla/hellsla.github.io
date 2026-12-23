@@ -16,7 +16,7 @@
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Massa supistuu pois. Liukas tie tai tiukka kaarre pienentää suurinta nopeutta."
    ],
-   "kuva_alt": "Tien kaarre ylhäältä: auto kaarella, säde r kaarteen keskipisteeseen."
+   "kuva_alt": "Tien kaarre ylhäältä: auto kaarella ja kaarteen keskipisteestä piirretty säde r."
   },
   "kmh": {
    "tilanne": {
@@ -28,11 +28,11 @@
     "**Periaate.** Lepokitka antaa autolle normaalikiihtyvyyden. Suurimmalla nopeudella lepokitka on täysin kehittynyt, ja tien tukivoima on $N=mg$",
     "**Kaava.** $\\mu_0 mg=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\mu_0 gr}$",
     "**Muunnokset.** Lopuksi $1\\,\\text{m/s}=3{,}6\\,\\text{km/h}$",
-    "**Sijoitus.** $v=\\sqrt{ {{mu}}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }$",
+    "**Sijoitus.** $v=\\sqrt{ {{mu}}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }\\cdot\\dfrac{3{,}6\\,\\text{km/h}}{1\\,\\text{m/s}}$",
     "**Vastaus.** $v={{a}}\\,\\text{km/h}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Massa supistuu pois. Liukas tie tai tiukka kaarre pienentää suurinta nopeutta."
    ],
-   "kuva_alt": "Tien kaarre ylhäältä: auto kaarella, säde r kaarteen keskipisteeseen."
+   "kuva_alt": "Tien kaarre ylhäältä: auto kaarella ja kaarteen keskipisteestä piirretty säde r."
   }
  },
  "virheet": {

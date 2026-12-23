@@ -9,7 +9,7 @@
    "kysymys": "Kuinka kaukana keskikohdasta kappale on hetkellä $t={{t}}\\,\\text{s}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $A={{A}}\\,\\text{cm}$, $T={{T}}\\,\\text{s}$, $t={{t}}\\,\\text{s}$. Kysytty: poikkeama $x$",
-    "**Periaate.** Liike alkaa keskikohdasta. Silloin paikka muuttuu kuin sinikäyrä.",
+    "**Periaate.** Liike alkaa keskikohdasta. Silloin paikan kuvaaja ajan funktiona on sinikäyrä.",
     "**Kaava.** $x=A\\sin\\left(\\dfrac{2\\pi t}{T}\\right)$",
     "**Muunnokset.** Muunnoksia ei tarvita. Laita laskin radiaanitilaan.",
     "**Laskeminen.** $x={{A}}\\,\\text{cm}\\cdot\\sin\\left(\\dfrac{2\\pi\\cdot{{t}}\\,\\text{s}}{ {{T}}\\,\\text{s} }\\right)$",

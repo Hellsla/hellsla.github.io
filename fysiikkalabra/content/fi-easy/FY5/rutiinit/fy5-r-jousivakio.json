@@ -4,7 +4,7 @@
  "variantit": {
   "punnus": {
    "tilanne": {
-    "*": "Jouseen ripustetaan punnus. Sen massa on ${{m}}\\,\\text{kg}$. Jousi venyy ${{dl}}\\,\\text{cm}$. Venymä mitataan jousen lepopituudesta (pituus ilman punnusta)."
+    "*": "Jouseen ripustetaan punnus. Sen massa on ${{m}}\\,\\text{kg}$. Jousi venyy ${{dl}}\\,\\text{cm}$. Venymä mitataan jousen lepopituudesta eli pituudesta ilman punnusta."
    },
    "kysymys": "Mikä on jousivakio (jousen jäykkyys)?",
    "ratkaisu": [
@@ -16,7 +16,7 @@
     "**Vastaus.** $k={{a}}\\,\\text{N/m}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Jäykkä jousi venyy vähän. Silloin jousivakio on suuri."
    ],
-   "kuva_alt": "Kuvassa on kaksi jousta. Toisessa roikkuu punnus m. Se on pituuden Δl verran pidempi."
+   "kuva_alt": "Kuvassa on kaksi jousta. Toisessa roikkuu punnus m. Tämä jousi on pituuden Δl verran pidempi."
   }
  },
  "virheet": {

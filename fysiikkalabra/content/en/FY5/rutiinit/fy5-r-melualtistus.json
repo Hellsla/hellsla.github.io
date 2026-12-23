@@ -14,7 +14,7 @@
     "**Conversions.** Hours to minutes: $8\\,\\text{h}=480\\,\\text{min}$",
     "**Substitution.** $t_\\text{v}=\\dfrac{480\\,\\text{min}}{2^{({{L}}-85)/3}}$",
     "**Answer.** $t_\\text{v}={{a}}\\,\\text{min}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Is it reasonable?** The time is less than eight hours because the level exceeds $85\\,\\text{dB}$"
+    "**Is it reasonable?** The time is less than eight hours because the level exceeds $85\\,\\text{dB(A)}$"
    ]
   }
  },

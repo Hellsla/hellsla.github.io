@@ -165,21 +165,21 @@ def quake_pic():
     """Ground surface: the epicentre (star), a seismometer station, the distance d and the waves."""
     m = module("fy5-9")
     f = m.Fig("rutiini-jarjistys", 200, "Kuvaaja")
-    f.rect(60, 120, 480, 50, m.SAND, m.SAND_DARK, 2)
+    f.rect(60, 60, 340, 100, m.SAND, m.SAND_DARK, 2)
     x = 110
     pts = []
     for i in range(10):
         r = 26 if i % 2 == 0 else 11
         a = math.radians(-90 + i * 36)
-        pts.append((x + r * math.cos(a), 120 + r * math.sin(a)))
+        pts.append((x + r * math.cos(a), 60 + r * math.sin(a)))
     f.path("M" + " L".join(f"{m.n(a)},{m.n(b)}" for a, b in pts) + " Z", fill=m.HEAT, stroke=m.INK, w=2)
     for r in (46, 70):
-        f.path(f"M{m.n(x - r)},120 A{r},{r} 0 0 1 {m.n(x + r)},120", stroke=m.MUTED, w=2)
-    f.rect(470, 90, 40, 30, m.ALUMINIUM, m.INK, 2, 4)
-    f.line(x, 186, 490, 186, m.INK, 2)
-    f.line(x, 176, x, 196, m.INK, 2)
-    f.line(490, 176, 490, 196, m.INK, 2)
-    f.tex(300, 148, "d", "middle")
+        f.path(f"M{m.n(x - r)},60 A{r},{r} 0 0 0 {m.n(x + r)},60", stroke=m.MUTED, w=2)
+    f.rect(330, 30, 40, 30, m.ALUMINIUM, m.INK, 2, 4)
+    f.line(x, 190, 350, 190, m.INK, 2)
+    f.line(x, 180, x, 200, m.INK, 2)
+    f.line(350, 180, 350, 200, m.INK, 2)
+    f.tex(230, 178, "d", "middle")
     return f.svg()
 
 

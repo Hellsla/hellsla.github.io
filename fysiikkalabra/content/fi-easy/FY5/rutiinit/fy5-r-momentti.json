@@ -16,7 +16,7 @@
     "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Vino voima kiertää vähemmän kuin kohtisuora voima. Siksi $M<Fd$"
    ],
-   "kuva_alt": "Kuvassa on tanko. Akseli on vasemmassa päässä. Voima F vaikuttaa oikeaan päähän kulmassa α. d on matka akselilta voimaan."
+   "kuva_alt": "Kuvassa on tanko. Akseli on vasemmassa päässä. Voima F vaikuttaa oikeaan päähän kulmassa α. d on matka akselilta voiman vaikutuspisteeseen."
   }
  },
  "virheet": {

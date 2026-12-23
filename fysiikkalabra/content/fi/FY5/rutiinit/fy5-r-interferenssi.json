@@ -16,7 +16,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $s_1={{s1}}\\,\\text{m}$, $s_2={{s2}}\\,\\text{m}$, $\\lambda={{l}}\\,\\text{m}$. Kysytty: interferenssin tyyppi.",
     "**Periaate.** Tyypin ratkaisee matkaero $\\Delta s$ aallonpituuksina.",
-    "**Kaava.** $\\Delta s=|s_1-s_2|$; vahvistava, kun $\\Delta s=n\\lambda$, ja heikentävä, kun $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$.",
+    "**Kaava.** $\\Delta s=|s_1-s_2|$; vahvistava, kun $\\Delta s=n\\lambda$, ja heikentävä, kun $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
     "**Muunnokset.** Muunnoksia ei tarvita.",
     "**Sijoitus.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
     "**Vastaus.** Interferenssi on vahvistava: osamäärä on kokonaisluku.",
@@ -38,7 +38,7 @@
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $s_1={{s1}}\\,\\text{m}$, $s_2={{s2}}\\,\\text{m}$, $\\lambda={{l}}\\,\\text{m}$. Kysytty: interferenssin tyyppi.",
     "**Periaate.** Tyypin ratkaisee matkaero $\\Delta s$ aallonpituuksina.",
-    "**Kaava.** $\\Delta s=|s_1-s_2|$; vahvistava, kun $\\Delta s=n\\lambda$, ja heikentävä, kun $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$.",
+    "**Kaava.** $\\Delta s=|s_1-s_2|$; vahvistava, kun $\\Delta s=n\\lambda$, ja heikentävä, kun $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
     "**Muunnokset.** Muunnoksia ei tarvita.",
     "**Sijoitus.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
     "**Vastaus.** Interferenssi on heikentävä: osamäärä on kokonaisluku ja puoli.",
@@ -48,6 +48,6 @@
   }
  },
  "virheet": {
-  "vaarin": "Laske matkaero ja jaa se aallonpituudella: kokonaisluku tarkoittaa vahvistavaa, puolikas heikentävää."
+  "vaarin": "Laske matkaero ja jaa se aallonpituudella: kokonaisluku tarkoittaa vahvistavaa, kokonaisluku ja puoli heikentävää."
  }
 }

@@ -11,7 +11,7 @@
     "**Annettu ja kysytty.** Annettu: $v_\\text{P}={{vP}}\\,\\text{km/s}$, $v_\\text{S}={{vS}}\\,\\text{km/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: etäisyys $d$",
     "**Periaate.** Molemmat aallot kulkevat saman matkan $d$. Hitaampi S-aalto tulee myöhemmin.",
     "**Kaava.** $\\Delta t=\\dfrac{d}{v_\\text{S}}-\\dfrac{d}{v_\\text{P}}$, $d=\\dfrac{v_\\text{P}v_\\text{S}}{v_\\text{P}-v_\\text{S}}\\,\\Delta t$",
-    "**Muunnokset.** Muunnoksia ei tarvita. Nopeus on $\\text{km/s}$, joten vastaus on kilometreinä.",
+    "**Muunnokset.** Muunnoksia ei tarvita. Nopeudet ovat yksikössä $\\text{km/s}$, joten vastaus on kilometreinä.",
     "**Laskeminen.** $d=\\dfrac{ {{vP}}\\,\\text{km/s}\\cdot{{vS}}\\,\\text{km/s} }{ {{vP}}\\,\\text{km/s}-{{vS}}\\,\\text{km/s} }\\cdot{{dt}}\\,\\text{s}$",
     "**Vastaus.** $d={{a}}\\,\\text{km}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Iso aikaero tarkoittaa, että järistys on kaukana."

@@ -9,7 +9,7 @@
    "kysymys": "Kuinka suuri on kappaleen poikkeama tasapainoasemasta hetkellä $t={{t}}\\,\\text{s}$?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $A={{A}}\\,\\text{cm}$, $T={{T}}\\,\\text{s}$, $t={{t}}\\,\\text{s}$. Kysytty: poikkeama $x$",
-    "**Periaate.** Kun liike alkaa tasapainoasemasta positiiviseen suuntaan, paikka on sinimuotoinen.",
+    "**Periaate.** Kun liike alkaa tasapainoasemasta positiiviseen suuntaan, paikka on ajan sinifunktio.",
     "**Kaava.** $x=A\\sin\\left(\\dfrac{2\\pi t}{T}\\right)$",
     "**Muunnokset.** Muunnoksia ei tarvita. Aseta laskin radiaanitilaan.",
     "**Sijoitus.** $x={{A}}\\,\\text{cm}\\cdot\\sin\\left(\\dfrac{2\\pi\\cdot{{t}}\\,\\text{s}}{ {{T}}\\,\\text{s} }\\right)$",
@@ -19,7 +19,7 @@
   }
  },
  "virheet": {
-  "asteet": "Laskin on asteina. Kaavassa $\\dfrac{2\\pi t}{T}$ kulma on radiaaneina.",
+  "asteet": "Laskin on astetilassa. Kulma $\\dfrac{2\\pi t}{T}$ on radiaaneina, joten vaihda laskin radiaanitilaan.",
   "ilman-kaksipii": "Sinin sisällä on kulma $\\dfrac{2\\pi t}{T}$, ei pelkkä $\\dfrac{t}{T}$."
  }
 }

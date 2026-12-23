@@ -28,7 +28,7 @@
     "**Periaate.** Lepokitka kääntää auton. Suurimmalla nopeudella kitka on suurimmillaan. Tien tukivoima on $N=mg$",
     "**Kaava.** $\\mu_0 mg=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\mu_0 gr}$",
     "**Muunnokset.** Lopuksi $1\\,\\text{m/s}=3{,}6\\,\\text{km/h}$",
-    "**Laskeminen.** $v=\\sqrt{ {{mu}}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }$",
+    "**Laskeminen.** $v=\\sqrt{ {{mu}}\\cdot9{,}81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }\\cdot\\dfrac{3{,}6\\,\\text{km/h}}{1\\,\\text{m/s}}$",
     "**Vastaus.** $v={{a}}\\,\\text{km/h}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Massa häviää laskusta. Liukas tie tai jyrkkä kaarre pienentää suurinta nopeutta."
    ],

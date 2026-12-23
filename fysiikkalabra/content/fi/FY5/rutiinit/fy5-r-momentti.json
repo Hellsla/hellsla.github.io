@@ -4,19 +4,19 @@
  "variantit": {
   "tanko": {
    "tilanne": {
-    "*": "Voima ${{F}}\\,\\text{N}$ vaikuttaa tangon päähän, ${{d}}\\,\\text{m}$ etäisyydellä kiertoakselista. Voima muodostaa tangon kanssa kulman $\\alpha={{al}}^\\circ$."
+    "*": "Voima ${{F}}\\,\\text{N}$ vaikuttaa tangon päähän, ${{d}}\\,\\text{m}$:n etäisyydellä kiertoakselista. Voima muodostaa tangon kanssa kulman $\\alpha={{al}}^\\circ$."
    },
    "kysymys": "Kuinka suuri on voiman momentti kiertoakselin suhteen?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $d={{d}}\\,\\text{m}$, $\\alpha={{al}}^\\circ$. Kysytty: momentti $M$",
     "**Periaate.** Voiman varsi $r$ on akselin kohtisuora etäisyys voiman vaikutussuorasta, $r=d\\sin\\alpha$",
     "**Kaava.** $M=Fr=Fd\\sin\\alpha$",
-    "**Muunnokset.** Muunnoksia ei tarvita. Laskin astetilassa.",
+    "**Muunnokset.** Muunnoksia ei tarvita. Aseta laskin astetilaan.",
     "**Sijoitus.** $M={{F}}\\,\\text{N}\\cdot{{d}}\\,\\text{m}\\cdot\\sin {{al}}^\\circ$",
     "**Vastaus.** $M={{a}}\\,\\text{Nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Vino voima vääntää vähemmän kuin kohtisuora, joten $M<Fd$"
    ],
-   "kuva_alt": "Tanko, jonka vasemmassa päässä on kiertoakseli. Voima F osoittaa tangon oikeasta päästä kulmassa α, ja d on akselin ja voiman välimatka."
+   "kuva_alt": "Tanko, jonka vasemmassa päässä on kiertoakseli. Voima F vaikuttaa tangon oikeaan päähän kulmassa α, ja d on matka akselilta voiman vaikutuspisteeseen."
   }
  },
  "virheet": {

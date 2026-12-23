@@ -4,7 +4,7 @@
  "variantit": {
   "aika": {
    "tilanne": {
-    "*": "Melutaso työntekijän korvalla on $L={{L}}\\,\\text{dB(A)}$. Ylempi toiminta-arvo $85\\,\\text{dB(A)}$ vastaa kahdeksan tunnin altistusta, ja jokainen $3\\,\\text{dB}$:n nousu puolittaa ajan."
+    "*": "Melutaso työntekijän korvan kohdalla on $L={{L}}\\,\\text{dB(A)}$. Ylempi toiminta-arvo $85\\,\\text{dB(A)}$ vastaa kahdeksan tunnin altistusta, ja jokainen $3\\,\\text{dB}$:n nousu puolittaa ajan."
    },
    "kysymys": "Kuinka pitkä on vertailuaika tällä melutasolla?",
    "ratkaisu": [
@@ -14,7 +14,7 @@
     "**Muunnokset.** Tunnit minuuteiksi: $8\\,\\text{h}=480\\,\\text{min}$",
     "**Sijoitus.** $t_\\text{v}=\\dfrac{480\\,\\text{min}}{2^{({{L}}-85)/3}}$",
     "**Vastaus.** $t_\\text{v}={{a}}\\,\\text{min}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Aika on alle kahdeksan tuntia, koska taso ylittää $85\\,\\text{dB}$"
+    "**Järkevyys.** Aika on alle kahdeksan tuntia, koska taso ylittää $85\\,\\text{dB(A)}$"
    ]
   }
  },

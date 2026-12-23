@@ -28,7 +28,7 @@
     "**Principle.** Static friction gives the car its normal acceleration. At the greatest speed the friction is fully developed, and the normal force is $N=mg$",
     "**Formula.** $\\mu_0 mg=m\\dfrac{v^2}{r}$, $v=\\sqrt{\\mu_0 gr}$",
     "**Conversions.** At the end $1\\,\\text{m/s}=3.6\\,\\text{km/h}$",
-    "**Substitution.** $v=\\sqrt{ {{mu}}\\cdot9.81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }$",
+    "**Substitution.** $v=\\sqrt{ {{mu}}\\cdot9.81\\,\\text{m/s}^2\\cdot{{r}}\\,\\text{m} }\\cdot\\dfrac{3.6\\,\\text{km/h}}{1\\,\\text{m/s}}$",
     "**Answer.** $v={{a}}\\,\\text{km/h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** The mass cancels. A slippery road or a tight curve lowers the greatest speed."
    ],

@@ -16,7 +16,7 @@
    "ratkaisu": [
     "**Given and asked.** Given: $s_1={{s1}}\\,\\text{m}$, $s_2={{s2}}\\,\\text{m}$, $\\lambda={{l}}\\,\\text{m}$. Asked: the type of interference.",
     "**Principle.** The path difference $\\Delta s$ in wavelengths decides the type.",
-    "**Formula.** $\\Delta s=|s_1-s_2|$; constructive when $\\Delta s=n\\lambda$ and destructive when $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$.",
+    "**Formula.** $\\Delta s=|s_1-s_2|$; constructive when $\\Delta s=n\\lambda$ and destructive when $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
     "**Conversions.** No unit conversions are needed.",
     "**Substitution.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
     "**Answer.** The interference is constructive: the ratio is a whole number.",
@@ -38,7 +38,7 @@
    "ratkaisu": [
     "**Given and asked.** Given: $s_1={{s1}}\\,\\text{m}$, $s_2={{s2}}\\,\\text{m}$, $\\lambda={{l}}\\,\\text{m}$. Asked: the type of interference.",
     "**Principle.** The path difference $\\Delta s$ in wavelengths decides the type.",
-    "**Formula.** $\\Delta s=|s_1-s_2|$; constructive when $\\Delta s=n\\lambda$ and destructive when $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$.",
+    "**Formula.** $\\Delta s=|s_1-s_2|$; constructive when $\\Delta s=n\\lambda$ and destructive when $\\Delta s=\\left(n+\\tfrac{1}{2}\\right)\\lambda$ ($n=0,1,2,\\dots$).",
     "**Conversions.** No unit conversions are needed.",
     "**Substitution.** $\\dfrac{\\Delta s}{\\lambda}=\\dfrac{ |{{s1}}\\,\\text{m}-{{s2}}\\,\\text{m}| }{ {{l}}\\,\\text{m} }$",
     "**Answer.** The interference is destructive: the ratio is a whole number and a half.",
@@ -48,6 +48,6 @@
   }
  },
  "virheet": {
-  "vaarin": "Compute the path difference and divide by the wavelength: a whole number means constructive, a half means destructive."
+  "vaarin": "Compute the path difference and divide by the wavelength: a whole number means constructive, a whole number and a half destructive."
  }
 }

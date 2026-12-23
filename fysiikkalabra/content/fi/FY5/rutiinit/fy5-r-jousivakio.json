@@ -16,7 +16,7 @@
     "**Vastaus.** $k={{a}}\\,\\text{N/m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Jäykkä jousi venyy vähän, joten sen jousivakio on suuri."
    ],
-   "kuva_alt": "Kaksi jousta roikkuu tuesta. Toisessa on punnus m, ja se on venynyt pituuden Δl verran enemmän."
+   "kuva_alt": "Kaksi jousta roikkuu tuesta. Toiseen on ripustettu punnus m, ja tämä jousi on venynyt pituuden Δl verran enemmän."
   }
  },
  "virheet": {

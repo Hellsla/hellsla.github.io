@@ -16,7 +16,7 @@
     "**Answer.** $M={{a}}\\,\\text{Nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Is it reasonable?** An oblique force turns less than a perpendicular one, so $M<Fd$"
    ],
-   "kuva_alt": "A bar with the axis at its left end. The force F points from the right end at the angle α; d is the distance from the axis to the force."
+   "kuva_alt": "A bar with the axis at its left end. The force F points from the right end at the angle α; d is the distance from the axis to the point where the force acts."
   }
  },
  "virheet": {

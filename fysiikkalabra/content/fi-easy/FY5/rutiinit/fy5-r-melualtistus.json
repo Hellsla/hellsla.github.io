@@ -4,9 +4,9 @@
  "variantit": {
   "aika": {
    "tilanne": {
-    "*": "Työntekijän korvan kohdalla melutaso on $L={{L}}\\,\\text{dB(A)}$. Tasolla $85\\,\\text{dB(A)}$ saa altistua kahdeksan tuntia. Kun taso nousee $3\\,\\text{dB}$, aika puolittuu."
+    "*": "Työntekijän korvan kohdalla melutaso on $L={{L}}\\,\\text{dB(A)}$. Ylempää toiminta-arvoa $85\\,\\text{dB(A)}$ vastaa kahdeksan tunnin altistus. Kun taso nousee $3\\,\\text{dB}$, sama annos kertyy puolessa ajassa."
    },
-   "kysymys": "Kuinka kauan tässä melussa saa olla (vertailuaika)?",
+   "kysymys": "Kuinka pitkä on vertailuaika, eli missä ajassa sama annos kertyy?",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{dB(A)}$, $L_0=85\\,\\text{dB(A)}$, $t_0=8\\,\\text{h}$. Kysytty: vertailuaika $t_\\text{v}$",
     "**Periaate.** Kun taso nousee $3\\,\\text{dB}$, äänen energia kaksinkertaistuu. Siksi aika puolittuu.",
@@ -14,12 +14,12 @@
     "**Muunnokset.** Muunna tunnit minuuteiksi: $8\\,\\text{h}=480\\,\\text{min}$",
     "**Laskeminen.** $t_\\text{v}=\\dfrac{480\\,\\text{min}}{2^{({{L}}-85)/3}}$",
     "**Vastaus.** $t_\\text{v}={{a}}\\,\\text{min}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Aika on alle kahdeksan tuntia, koska taso on yli $85\\,\\text{dB}$"
+    "**Onko järkevä?** Aika on alle kahdeksan tuntia, koska taso on yli $85\\,\\text{dB(A)}$"
    ]
   }
  },
  "virheet": {
   "jaettu-n": "Aika puolittuu $n$ kertaa. Jaa luvulla $2^n$, ei luvulla $n$.",
-  "ilman-askelta": "Aika puolittuu $3\\,\\text{dB}$ välein. Laske ensin $n=(L-L_0)/3\\,\\text{dB}$."
+  "ilman-askelta": "Aika puolittuu $3\\,\\text{dB}$:n välein. Laske ensin $n=(L-L_0)/3\\,\\text{dB}$."
  }
 }
