@@ -18,15 +18,23 @@
   document.addEventListener('pointerup', back, true);
   document.addEventListener('change', back, true);
 })();
-/* More controls than the frame is tall: their type shrinks (not below 60 %) until everything is in sight. */
+/* More controls than the frame is tall: their type shrinks, and if that is not enough they stand in two columns, until everything is in sight. */
 (function () {
   'use strict';
   var sim = document.getElementById('sim'), timer;
   if (!sim) return;
-  function fit() {
+  function over() { return sim.scrollHeight > sim.clientHeight + 2; }
+  function shrink(floor) {
     var k = 1;
     sim.style.setProperty('--fit', k);
-    while (innerWidth > 900 && k > 0.6 && sim.scrollHeight > sim.clientHeight + 2) sim.style.setProperty('--fit', k = Math.round(k * 100 - 5) / 100);
+    while (over() && k > floor) sim.style.setProperty('--fit', k = Math.round(k * 100 - 5) / 100);
+  }
+  function fit() {
+    sim.classList.remove('wide');
+    sim.style.setProperty('--fit', 1);
+    if (innerWidth <= 900) return;
+    shrink(0.65);
+    if (over()) { sim.classList.add('wide'); shrink(0.45); }
   }
   function later() { clearTimeout(timer); timer = setTimeout(fit, 120); }
   addEventListener('resize', later);

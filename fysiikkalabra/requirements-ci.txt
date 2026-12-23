@@ -9,3 +9,4 @@ Pillow
 playwright==1.65.0
 pypdf          # the stapling sheets of the booklets are imposed in the build (scripts/booklet_parts.py, work queue 16b, B 227)
 reportlab      # print_book.py stamps the page numbers
+axe-playwright-python   # scripts/test_axe.py: axe-core for the accessibility check of the coach (work queue 76.5-G)
