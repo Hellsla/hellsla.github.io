@@ -84,13 +84,13 @@ Tutkimuksessa *Putoamiskiihtyvyyden määrittäminen heilurin avulla* lasket jak
 
 - **Sarakkeen nimi on lausekkeessa väärin.** Lauseke antaa virheilmoituksen tai tyhjän sarakkeen. Kirjoita nimi lainausmerkkeihin täsmälleen kuten sarakkeen otsikossa.
 - **Liitetyt luvut eivät ole lukuja.** Pisteet eivät näy kuvaajassa, tai sarake on tyhjä. Syy on yleensä desimaalierotin: CSV-tiedostossa se on usein piste. Kokeile yhdellä luvulla, hyväksyykö taulukko pisteen vai pilkun, ja vaihda erotin kaikkiin lukuihin ennen liittämistä.
-- **Lasketulla sarakkeella ei ole yksikköä.** Akselin otsikosta puuttuu yksikkö. Anna yksikkö sarakkeen valikon kohdassa **Sarakkeen ominaisuudet**.
+- **Lasketulla sarakkeella ei ole yksikköä.** Akselin otsikosta puuttuu yksikkö. Anna yksikkö sarakkeen valikon kohdassa **Sarakkeen ominaisuudet**. Yksiköttömän suureen, kuten sinin tai logaritmin, yksikkökenttä jää tyhjäksi.
 - **Kulma on lausekkeessa asteina.** Sinin tai kosinin arvot ovat järjettömiä. Muunna kulma radiaaneiksi.
 - **Mitatut arvot on korvattu lasketuilla.** Laskua ei voi enää tarkistaa. Pidä mitatut arvot omissa sarakkeissaan.
 
 ## Tarkista ennen kuin jatkat
 
-- Jokaisella sarakkeella on nimi ja yksikkö.
+- Jokaisella sarakkeella on nimi ja yksikkö, ellei suure ole yksikötön, kuten sini tai logaritmi.
 - Mitatut arvot ovat muuttamattomina omissa sarakkeissaan.
 - Laskettu sarake on tarkistettu yhdeltä riviltä laskimella.
 - Koe on tallennettu, ja data on viety CSV-tiedostoksi, jos sitä tarvitaan muualla.

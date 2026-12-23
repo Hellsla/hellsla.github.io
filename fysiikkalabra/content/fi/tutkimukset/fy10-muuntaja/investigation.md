@@ -47,7 +47,7 @@ Perustele ennusteesi fysiikan avulla. Palaat siihen johtopäätöksissä.
 
 Todellinen muuntaja ei täytä näitä ehtoja täsmälleen. Tässä työssä selvität, kuinka paljon se poikkeaa mallista.
 
-**Vaihtojännite ja tehollinen arvo.** Vaihtojännite ja vaihtovirta muuttavat suuntaansa ja suuruuttaan jatkuvasti. Vaihtosuureiden mittari näyttää **tehollisen arvon**: se on valittu niin, että vastuksen keskimääräinen teho on $P = UI$, kun $U$ ja $I$ ovat tehollisia arvoja. Kytke siis yleismittari vaihtojännitteen ja vaihtovirran asetukselle.
+**Vaihtojännite ja tehollinen arvo.** Vaihtojännite ja vaihtovirta muuttavat suuntaansa ja suuruuttaan jatkuvasti. Vaihtosuureiden mittari ilmoittaa **tehollisen arvon**. Tavallinen mittari näyttää sen oikein vain, kun vaihtelu on siniaaltoa; true RMS -mittari näyttää sen oikein muulloinkin. Tehollinen arvo on valittu niin, että vastuksen keskimääräinen teho on $P = UI$, kun $U$ ja $I$ ovat tehollisia arvoja. Kytke siis yleismittari vaihtojännitteen ja vaihtovirran asetukselle.
 
 **Sähköteho ja hyötysuhde.** Vastuksen teho on sen napojen välisen jännitteen ja vastuksen läpi kulkevan sähkövirran tulo, $P = UI$. Sama pätee muihinkin laitteisiin silloin, kun jännite ja sähkövirta vaihtelevat samassa tahdissa. Jännitteen yksikkö on voltti ($\text{V}$), sähkövirran ampeeri ($\text{A}$) ja tehon watti: $1\,\text{V} \cdot 1\,\text{A} = 1\,\text{W}$. Sähkötehoa käsitellään tarkemmin moduulissa FY6. [[apua:fy2-3|Teho]] Muuntajan **hyötysuhde** on toisiopuolelta saatavan tehon $P_2$ ja ensiöpuolelle tuodun tehon $P_1$ suhde:
 
@@ -267,7 +267,7 @@ Piirrä hyötysuhde toisiopuolen tehon $P_2$ funktiona ja vastaa:
 3. Miten selität havaitsemasi muutokset muuntajan energiahäviöillä?
 
 ::: tuki O OO
-**Vihjeitä.** Muuta vain kuormaa: pidä käämiyhdistelmä ja virtalähteen asetus samoina, ja anna käämien jäähtyä mittausten välillä, jos ne lämpenevät. Mieti vastatessasi, mitkä häviöt ovat suunnilleen samat kuormasta riippumatta (rautasydämen magnetointi) ja mitkä kasvavat sähkövirran kasvaessa (käämien johtimien lämpeneminen). Muista myös, että tulo $U_1 I_1$ yliarvioi ensiöpuolen tehoa eniten silloin, kun kuormitus on pieni.
+**Vihjeitä.** Muuta vain kuormaa: pidä käämiyhdistelmä ja virtalähteen asetus samoina, ja anna käämien jäähtyä mittausten välillä, jos ne lämpenevät. Mieti vastatessasi, mitkä häviöt ovat suunnilleen samat kuormasta riippumatta (rautasydämen pyörrevirrat ja magnetoinnin suunnan kääntäminen) ja mitkä kasvavat sähkövirran kasvaessa (käämien johtimien lämpeneminen). Muista myös, että tulo $U_1 I_1$ yliarvioi ensiöpuolen tehoa eniten silloin, kun kuormitus on pieni.
 :::
 
 ## Arvioi omaa työtäsi

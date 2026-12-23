@@ -1,6 +1,7 @@
 # FY10: loppuluvun jäännökset, NYT ja UUSI (2026-12-23)
 
-Ehdotus. Sisältöä ei ole muutettu. Kaikki kohdat koskevat vain suomenkielisiä sivuja, koska näillä töillä ei ole muita kieliversioita.
+Kohdan 1 suositus A ja raportin 18 pientä kohtaa (luettelo lopussa) on hyväksytty koordinaattorin valtuutuksella B 910 (rivi B 924) ja viety
+sisältöön. Kohta 2 odottaa opettajaa. Kaikki kohdat koskevat vain suomenkielisiä sivuja, koska näillä töillä ei ole muita kieliversioita.
 Kuvat eivät muutu. Polut ovat kansiossa `fysiikkalabra/content/fi/tutkimukset/`.
 
 ## 1. Jäähtyminen: aloituslämpötila (raportin kohdan 23 jatko)
@@ -41,3 +42,14 @@ lautasen uunista, ja turvallisuuslista sallii käytön "vain opettajan luvalla j
 
 **Vaihtoehto B: vain opettaja käyttää uunia.** Silloin rivi 60 jää ennalleen, ja rivi 65, turvallisuuslista ja opettajan sivu muutetaan
 sen mukaisiksi. Tekstit kirjoitetaan, jos opettaja valitsee tämän.
+
+## 3. Raportin pienet kohdat
+
+Viety sisältöön raportin (`FY10.md`) muodossa UUSI: 13, 16, 20, 21, 22, 24, 28, 30, 32, 40, 49, 52, 58, 62, 65, 68 ja 71. Kohta 53
+(`fy10-muuntaja/investigation.md`, rivi 50) on koordinaattorin muodossa:
+
+- NYT: "Vaihtosuureiden mittari näyttää **tehollisen arvon**: se on valittu niin,"
+- UUSI: "Vaihtosuureiden mittari ilmoittaa **tehollisen arvon**. Tavallinen mittari näyttää sen oikein vain, kun vaihtelu on siniaaltoa; true RMS -mittari näyttää sen oikein muulloinkin. Tehollinen arvo on valittu niin,"
+
+Yhä tekemättä: pariston aloituskuvan johtojen värit (45), `lang/`-teksti (73, oma pull request), epävarmat kohdat 6, 56 ja 70 sekä FY10:n
+tila `planning`.
