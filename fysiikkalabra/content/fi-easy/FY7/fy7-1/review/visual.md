@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: afd14e48ba4f073d
+CONTENT-HASH: d907c6336ba5d01f
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] figures opt-needle-* at 390 px: each card is about 300 px tall with much empty space in the drawing, so the four options cannot be compared at a glance. Crop the viewBox margins and the compass–magnet gap.
-- [Minor] figures opt-needle-*: which needle end is north rests on red and a slight pointed shape; the student meets this before the simulation's note. Add to the question "Neulan punainen, kärkinen pää on pohjoispää."
-- [Minor] inquiry.json prediction feedback (carried): "nopeammin kuin kääntäen verrannollisesti etäisyyteen tai sen neliöön" is heavy for Selkeä suomi. Fix: "Jos kenttä olisi kääntäen verrannollinen etäisyyteen tai sen neliöön, se heikkenisi paljon hitaammin."
+- [Minor] lesson.md, "Aine voidaan kuumentaa hyvin kuumaksi, rauta noin 770 °C:n lämpötilaan" — the elliptical second half is hard for an S2 reader — "Aine voidaan kuumentaa hyvin kuumaksi. Raudalla raja on noin $770\,{}^\circ\text{C}$."
+- [Minor] Pohjatiedot, vectors — "Kohtisuorat lasketaan yhteen" lacks its noun — "Kohtisuorien vektorien summan suuruus lasketaan Pythagoraan lauseella."
+- [Minor] Pohjatiedot, trigonometry — the shared title says "sini ja kosini" but the text gives cos and tan; "vastainen : viereinen kateetti" — write "vastainen kateetti : viereinen kateetti" and make title and text agree.
+- [Minor] figures opt-needle-* (carried) — which needle end is north rests on colour and a slight shape — add to the question "Neulan punainen, kärkinen pää on pohjoispää."
 
 ## Checked
-- Delta: Ennuste 2 with layout "figures" and four option figures (figures.json, inquiry.json).
-- The stored fi-easy captures are stale; nothing was rebuilt. I captured the card from the existing preview/fi-easy into the scratchpad with Playwright, at 390 and 1280 px, before and after answering.
-- Opened: 390 answered, 1280 unanswered.
-- Finnish labels fit; options and figures agree; 1 column at 390, 2×2 at 1280; nothing clipped; no KaTeX errors or page overflow.
-- Aria-labels read from the built page; they match the drawings.
+- Delta: the changed Curie-temperature paragraph (stage-selita-390-2), Pohjatiedot opened at 390 px (own render), fig-10-390, top-1280.
+- contact-1 (opening, simulation, option and theory figures) and contact-3 (theory, examples, exercises): layout survived, nothing clipped.
+- The changed figure description (figures.json) read in the diff: it reads naturally.
+- Captures regenerated in a scratch copy of the project.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4
