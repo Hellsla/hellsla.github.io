@@ -8,7 +8,7 @@
 
     {"type": "ennusta", "id": "ennuste", "title": "Lämpötila kaksinkertaistuu. Missä huippu on?", "box": "Ennusta",
      "left": [
-       {"p": "Huippu = voimakkaimman säteilyn aallonpituus. Katkoviiva: $3000\\,\\text{K}$, musta: $6000\\,\\text{K}$.", "f": false},
+       {"p": "Huippu = voimakkaimman säteilyn aallonpituus. Katkoviiva: $3000\\,\\text{K}$, musta: $6000\\,\\text{K}$. Ei mittakaavassa.", "f": false},
        {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-taller"}, {"fig": "kalvo/opt-quarter"}], "f": false},
        {"p": "**B:** huipun aallonpituus puolittuu. Kuumemman kappaleen huippu on lyhyemmällä aallonpituudella."}
      ],
@@ -47,7 +47,7 @@
     {"type": "muistiinpano", "id": "spektri", "title": "Sähkömagneettinen spektri", "pen": false,
      "left": [
        {"fig": "kalvo/spektri", "f": false},
-       {"p": "Lajit eroavat vain **aallonpituudeltaan** ja taajuudeltaan. Rajat eivät ole jyrkkiä."}
+       {"p": "Lajit eroavat vain **aallonpituudeltaan** ja taajuudeltaan. Rajat eivät ole jyrkkiä. Kuva ei ole mittakaavassa."}
      ],
      "notes": "Kysy jokaisesta alueesta yksi lähde tai käyttö: antenni, mikroaaltouuni, lämpökamera, Aurinko, röntgenputki, atomiytimet."},
 
@@ -61,7 +61,7 @@
 
     {"type": "esimerkki", "id": "esim1", "title": "Langaton verkko", "box": "Esimerkki 1", "cols": "", "pen": false,
      "left": [
-       {"p": "Reititin lähettää radioaaltoja taajuudella $5{,}2\\,\\text{GHz}$. Aaltojen nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.", "f": false},
+       {"p": "Reititin lähettää mikroaaltoja taajuudella $5{,}2\\,\\text{GHz}$. Aaltojen nopeus on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.", "f": false},
        {"p": "**a)** Kuinka suuri on aallonpituus?", "f": false},
        {"p": "**b)** Kuinka kauan signaali kulkee $12\\,\\text{m}$:n matkan?", "f": false}
      ],
@@ -94,7 +94,7 @@
 
     {"type": "muistiinpano", "id": "wien", "title": "Wienin siirtymälaki", "cols": "c46", "pen": true,
      "left": [
-       {"p": "Mitä kuumempi kappale, sitä **lyhyemmällä** aallonpituudella spektrin huippu on.", "f": false},
+       {"p": "Mitä kuumempi **musta kappale**, sitä **lyhyemmällä** aallonpituudella spektrin huippu on.", "f": false},
        {"math": "\\lambda_\\text{max} T = b", "main": true},
        {"symbols": [["$\\lambda_\\text{max}$", "huippu ($\\text{m}$)"], ["$T$", "lämpötila ($\\text{K}$)"]]},
        {"math": "b = 2{,}898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}"},

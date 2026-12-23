@@ -31,9 +31,11 @@ def _option(key, label, peak):
     f.line(X(3), y0, X(3), 180, MUTED, 7, "12 8")
     f.circle(X(3), 180, 10, MUTED)
     h = 90
-    off = 14 if key == "taller" else 0
-    f.line(X(peak) + off, y0, X(peak) + off, h, INK, 8)
-    f.circle(X(peak) + off, h, 13, INK)
+    f.line(X(peak), y0, X(peak), h, INK, 8)
+    f.circle(X(peak), h, 13, INK)
+    if key == "taller":   # same wavelength: the dashed 3000 K line stays visible on top of the solid one
+        f.line(X(3), y0, X(3), 180, "#b8bfc9", 7, "12 8")
+        f.circle(X(3), 180, 10, MUTED)
     f.tex(X(3), y0 + 28, r"\lambda_0", "middle", INK, 40, 70)
     f.tex(322, y0 + 28, r"\lambda", "middle", INK, 40, 40)
     return crop(f.svg(), 0, 40, 340, 300)
@@ -139,7 +141,6 @@ def effects():
     cx, cy = 380, 460
     f.circle(cx, cy, 80, "none", MUTED, 3)
     f.circle(cx, cy, 28, ALUMINIUM, INK, 3)
-    f.circle(cx - 80, cy, 3, MUTED)
     f.circle(cx, cy + 80, 13, "#1971c2", INK, 2.5)
     f.arrow(cx + 50, cy - 50, cx + 140, cy - 92, "#1971c2", 5, 20)
     f.circle(cx + 162, cy - 102, 15, "#1971c2", INK, 2.5)
