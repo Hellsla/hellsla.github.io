@@ -169,8 +169,8 @@ def gm():
     f.rect(500, 124, 80, 46, WHITE, INK, 2.5, 6)
     f.rect(510, 132, 60, 30, COLD_LIGHT, INK, 1.5, 3)
     f.tex(540, 98, r"\text{laskuri}", "middle")
-    f.line(300, 230, 300, 290, INK, 2.5); f.line(300, 290, 540, 290, INK, 2.5); f.line(540, 290, 540, 170, INK, 2.5)
-    f.line(410, 276, 410, 304, INK, 3); f.line(420, 282, 420, 298, INK, 3)
+    f.line(300, 230, 300, 290, INK, 2.5); f.line(300, 290, 410, 290, INK, 2.5); f.line(420, 290, 540, 290, INK, 2.5); f.line(540, 290, 540, 170, INK, 2.5)
+    f.line(410, 282, 410, 298, INK, 3); f.line(420, 276, 420, 304, INK, 3)
     f.tex(300, 316, r"U \approx 500\,\text{V}", "start")
     return f.svg()
 
