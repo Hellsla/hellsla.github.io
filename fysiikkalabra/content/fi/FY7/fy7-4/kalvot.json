@@ -1,0 +1,127 @@
+{
+  "title": "Voima virtajohtimeen: sähkömoottori ja kaiutin",
+  "calc": {"sin50": "0.766044443", "e1F": "3.5*0.080*0.12*1000", "e1G": "3.5*0.080*0.12*sin50*1000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 4", "fig": "kalvo/title",
+     "keys": ["Magneettinen voima $F = IlB\\sin\\alpha$", "Suunta **oikean käden säännöllä**", "Sähkömoottori ja kaiutin"],
+     "notes": "Paljasta nuolet yksi kerrallaan: kenttä, virta, voima. Kysy ennen voimaa, mitä johtimelle tapahtuu."},
+
+    {"type": "kokeile", "id": "vaaka", "title": "Virtavaaka: mitä vaa'an lukemalle tapahtuu?", "poster": "fy7-4/swing",
+     "notes": "Magneetti on vaa'an päällä ja johdin napojen välissä. Kysy ennen kuin säädät virtaa: muuttuuko lukema, vaikka johdin ei kosketa magneettia? Säädä virtaa kumpaankin suuntaan."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Virta kytketään. Mihin voima työntää johdinta?",
+     "left": [
+       {"p": "Johdin nähdään päästä päin. Virta kulkee siinä paperista ulos.", "f": false},
+       {"options": [{"fig": "kalvo/opt-left"}, {"fig": "kalvo/opt-right"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-down"}], "f": false},
+       {"p": "**C:** ylöspäin. Voima on kohtisuorassa sekä virtaa että kenttää vastaan, ei kenttäviivojen suuntaan."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Palatkaa perusteluun oikean käden säännön jälkeen."},
+
+    {"type": "muistiinpano", "id": "voima", "pen": true, "title": "Magneettikenttä työntää virtajohdinta", "cols": "c64",
+     "left": [
+       {"p": "Sähkövirta on varausten liikettä. Kenttä kohdistaa voiman liikkuviin elektroneihin, ja ne välittävät sen johtimeen.", "f": false},
+       {"p": "Voima $\\qf{\\overline{F}}$ on **kohtisuorassa** sekä virtaa että magneettikenttää $\\overline{B}$ vastaan."},
+       {"p": "Kentän suuntaiseen johtimeen ei kohdistu voimaa."}
+     ],
+     "right": [{"fig": "kalvo/swing", "f": false}]},
+
+    {"type": "muistiinpano", "id": "saanto", "pen": true, "title": "Oikean käden sääntö", "cols": "c46",
+     "left": [
+       {"p": "**Peukalo** virran $I$ suuntaan.", "f": false},
+       {"p": "Muut **sormet** kentän $\\overline{B}$ suuntaan."},
+       {"p": "Voima $\\qf{\\overline{F}}$ osoittaa **kämmenestä ulos**."},
+       {"p": "Kun virran tai kentän suunta kääntyy, voiman suunta kääntyy."}
+     ],
+     "right": [{"fig": "kalvo/hand", "f": false}],
+     "notes": "Jokainen kokeilee omalla oikealla kädellään. Sormet ovat ojennettuina: eri sääntö kuin johtimen oman kentän koukistettujen sormien sääntö."},
+
+    {"type": "pohdi", "id": "kaanna", "title": "Virran suunta käännetään. Mihin voima osoittaa?", "cols": "c46",
+     "left": [
+       {"p": "Ylemmässä kuvassa voima osoittaa ylöspäin. Alemmassa virta on käännetty, ja kenttä on ennallaan.", "f": false},
+       {"p": "**Alaspäin.** Voiman suunta kääntyy, mutta suuruus pysyy samana.", "f": "vast"},
+       {"p": "Entä jos myös kenttä käännetään?"},
+       {"p": "Kaksi käännöstä: voima osoittaa taas **ylöspäin**."}
+     ],
+     "right": [{"fig": "kalvo/reverse", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kaava", "pen": true, "title": "Voima suoraan virtajohtimeen",
+     "left": [
+       {"math": "\\qf{F} = I l B \\sin\\alpha", "main": true, "f": false},
+       {"symbols": [["$\\qf{F}$", "voima ($\\text{N}$)"], ["$I$", "virta ($\\text{A}$)"], ["$l$", "pituus kentässä ($\\text{m}$)"], ["$B$", "vuon tiheys ($\\text{T}$)"], ["$\\alpha$", "johtimen ja kentän kulma"]]},
+       {"p": "Voimaa synnyttää vain johtimeen kohtisuora komponentti $B\\sin\\alpha$."},
+       {"p": "$\\alpha = 90^\\circ$: suurin voima. $\\alpha = 0^\\circ$: voima on nolla."},
+       {"math": "1\\,\\text{T} = 1\\,\\tfrac{\\text{N}}{\\text{A}\\cdot\\text{m}}"}
+     ],
+     "right": [{"fig": "kalvo/angle", "f": false}],
+     "notes": "Kysy: kuinka suuri voima on kulmassa $30^\\circ$ verrattuna suurimpaan? Puolet, koska $\\sin 30^\\circ = 0{,}5$."},
+
+    {"type": "esimerkki", "id": "esim1", "pen": false, "title": "Johdin magneetin navoissa", "box": "Esimerkki 1", "cols": "c64",
+     "left": [
+       {"p": "Suorasta johtimesta $8{,}0\\,\\text{cm}$ on homogeenisessa magneettikentässä, jonka magneettivuon tiheys on $0{,}12\\,\\text{T}$. Johtimessa kulkee $3{,}5\\,\\text{A}$:n virta.", "f": false},
+       {"p": "Kuinka suuri voima johtimeen kohdistuu, kun se on", "f": false},
+       {"p": "**a)** kohtisuorassa kenttää vastaan", "f": false},
+       {"p": "**b)** $50^\\circ$:n kulmassa kenttään nähden?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "pen": true, "title": "Ratkaisu: johdin magneetin navoissa", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"p": "$l = 8{,}0\\,\\text{cm} = 0{,}080\\,\\text{m}$, $\\ I = 3{,}5\\,\\text{A}$, $\\ B = 0{,}12\\,\\text{T}$", "f": false},
+       {"h": "a) Kohtisuorassa $\\sin 90^\\circ = 1$"},
+       {"math": "\\qf{F} = I l B = 3{,}5\\,\\text{A} \\cdot 0{,}080\\,\\text{m} \\cdot 0{,}12\\,\\text{T} \\approx {n:e1F:2}\\,\\text{mN}"},
+       {"h": "b) Vain komponentti $B\\sin\\alpha$ vaikuttaa"},
+       {"math": "\\qf{F} = I l B \\sin\\alpha", "main": true},
+       {"math": "\\qf{F} = 3{,}5\\,\\text{A} \\cdot 0{,}080\\,\\text{m} \\cdot 0{,}12\\,\\text{T} \\cdot \\sin 50^\\circ \\approx {n:e1G:2}\\,\\text{mN}"},
+       {"answer": "a) ${n:e1F:2}\\,\\text{mN}$, b) ${n:e1G:2}\\,\\text{mN}$"}
+     ],
+     "right": [{"fig": "kalvo/ex1s", "f": false}],
+     "notes": "Järkevyys: vinossa johtimessa voiman on oltava pienempi kuin kohtisuorassa."},
+
+    {"type": "kokeile", "id": "kulma", "title": "Käännä johdinta. Miten lukeman muutos muuttuu?", "poster": "fy7-4/angle",
+     "notes": "Aseta Virta $6{,}0\\,\\text{A}$. Kysy ennuste, ja säädä sitten Kulma $90^\\circ$ → $30^\\circ$ → $0^\\circ$. Lopuksi vaihda Magneetti tai Johdinta kentässä."},
+
+    {"type": "muistiinpano", "id": "johtimet", "pen": true, "title": "Kaksi rinnakkaista virtajohdinta", "cols": "c64",
+     "left": [
+       {"p": "Johdin 2 on johtimen 1 magneettikentässä:", "f": false},
+       {"math": "B_1 = \\frac{\\mu_0 I_1}{2\\pi r}, \\qquad \\qf{F} = I_2 l B_1", "f": "j1"},
+       {"math": "\\qf{F} = \\frac{\\mu_0 I_1 I_2 l}{2\\pi r}", "main": true},
+       {"symbols": [["$r$", "johtimien väli ($\\text{m}$)"], ["$l$", "rinnakkainen osa ($\\text{m}$)"]]},
+       {"p": "**Samansuuntaiset** virrat vetävät toisiaan puoleensa, **vastakkaissuuntaiset** hylkivät."}
+     ],
+     "right": [{"fig": "kalvo/wires", "f": false}],
+     "notes": "Suunta kahdessa vaiheessa: koukistetut sormet antavat kentän $B_1$, ojennettu käsi voiman. Johtimeen 1 kohdistuu yhtä suuri vastakkainen voima (Newtonin III laki). $\\mu_0 \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$."},
+
+    {"type": "tilanne", "id": "moottori", "title": "Tasavirtamoottori",
+     "left": [{"fig": "kalvo/loop", "f": false}, {"p": "Vastakkaissuuntaiset voimat **kääntävät** virtasilmukkaa."}],
+     "right": [{"fig": "kalvo/commutator"}, {"p": "**Kommutaattori** kääntää silmukan virran joka puolikierroksella, joten pyöriminen jatkuu samaan suuntaan."}],
+     "notes": "Kysy ennen kommutaattoria: mitä tapahtuu, kun silmukka on kohtisuorassa kenttää vastaan? Ilman kommutaattoria voimat alkaisivat kääntää silmukkaa takaisin."},
+
+    {"type": "tilanne", "id": "kaiutin", "title": "Kaiutin", "cols": "c64",
+     "left": [{"fig": "kalvo/speaker", "f": false}],
+     "right": [
+       {"p": "Raossa kenttä on **säteittäinen**, joten koko puhekelaan kohdistuu voima akselin suuntaan."},
+       {"p": "Vahvistimen **vaihtovirta** työntää kartiota vuorotellen eteen ja taakse."},
+       {"p": "Kartio värähtelee ja synnyttää ääniaallon."}
+     ],
+     "notes": "Kysy: miksi homogeeninen kenttä ei kävisi? Kelan vastakkaisiin puoliin kohdistuvat voimat kumoaisivat toisensa."},
+
+    {"type": "esimerkki", "id": "esim2", "pen": false, "title": "Kaiuttimen puhekela", "box": "Esimerkki 2", "cols": "c64",
+     "left": [
+       {"p": "Puhekelassa on $60$ kierrosta ohutta johdinta, ja kelan säde on $1{,}3\\,\\text{cm}$. Säteittäisen kentän magneettivuon tiheys raossa on $0{,}95\\,\\text{T}$, ja kenttä on kohtisuorassa johdinta vastaan.", "f": false},
+       {"p": "Kuinka suuri voima kelaan kohdistuu, kun virta on $1{,}5\\,\\text{A}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/coil", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "pen": false, "title": "Ratkaisu: kaiuttimen puhekela", "box": "Ratkaisu 2", "cols": "c64",
+     "left": [
+       {"p": "$N = 60$, $\\ r = 1{,}3\\,\\text{cm} = 0{,}013\\,\\text{m}$, $\\ B = 0{,}95\\,\\text{T}$, $\\ I = 1{,}5\\,\\text{A}$", "f": false},
+       {"p": "Joka kohdassa $\\alpha = 90^\\circ$, joten voimat summautuvat. Pituus on $N$ kehää."},
+       {"math": "\\qf{F} = I l B, \\quad l = N \\cdot 2\\pi r"},
+       {"math": "\\qf{F} = N \\cdot 2\\pi r \\cdot I B", "main": true},
+       {"math": "\\qf{F} = 60 \\cdot 2\\pi \\cdot 0{,}013\\,\\text{m} \\cdot 1{,}5\\,\\text{A} \\cdot 0{,}95\\,\\text{T} \\approx {n:ex-F:2}\\,\\text{N}"},
+       {"answer": "$\\qf{F} \\approx {n:ex-F:2}\\,\\text{N}$ kelan akselin suuntaan"}
+     ],
+     "right": [{"fig": "kalvo/speaker", "f": false}],
+     "notes": "Järkevyys: $10\\,\\text{g}$:n kartion paino on noin $0{,}1\\,\\text{N}$. Suuri voima tarvitaan, koska kartion täytyy kiihtyä edestakaisin satoja kertoja sekunnissa."}
+  ]
+}
