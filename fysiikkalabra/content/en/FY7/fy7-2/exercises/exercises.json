@@ -44,7 +44,7 @@
       "unit": "10⁻¹³ N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.204, "feedback": "You left out the angle. The force depends on the angle between the current or velocity and the field."},
+        {"value": 3.204, "feedback": "You left out the angle. The force depends on the angle between the velocity and the field."},
         {"value": 2.775, "feedback": "You used the cosine. Think about the angle at which the force is largest and at which it is zero, and pick the function to match."}
       ]
     },

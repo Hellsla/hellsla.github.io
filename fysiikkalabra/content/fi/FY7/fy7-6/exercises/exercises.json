@@ -146,7 +146,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 3, "feedback": "Tämä on induktiojännite. Kysytään virtaa: mitä resistanssista seuraa?"},
-        {"value": 0.001, "feedback": "Laskit vain yhden kierroksen jännitteen. Käämissä kierrokset ovat sarjassa."}
+        {"value": 0.001, "feedback": "Käytit vain yhden kierroksen jännitettä. Käämissä kierrokset ovat sarjassa."}
       ]
     },
     {

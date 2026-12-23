@@ -174,7 +174,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 6.366, "feedback": "Käytit tehollisarvoa huippuarvona. Kaava NBAω antaa huippuarvon."},
+        {"value": 6.366, "feedback": "Käytit tehollisarvoa huippuarvona. Kaava $NBA\\cdot 2\\pi f$ antaa huippuarvon."},
         {"value": 56.57, "feedback": "Tarkista 2π. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
       ]
     },

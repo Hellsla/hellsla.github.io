@@ -17,7 +17,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3, "feedback": "Jätit kulman huomiotta. Voima riippuu siitä, missä kulmassa virta tai nopeus on kenttään nähden."},
+        {"value": 0.3, "feedback": "Jätit kulman huomiotta. Voima riippuu siitä, missä kulmassa virta on kenttään nähden."},
         {"value": 0.2298, "feedback": "Käytit kosinia. Mieti, millä kulman arvolla voima on suurin ja millä nolla, ja valitse funktio sen mukaan."}
       ]
     },

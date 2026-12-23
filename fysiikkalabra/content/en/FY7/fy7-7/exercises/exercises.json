@@ -174,7 +174,7 @@
       "unit": "Hz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 6.366, "feedback": "You used the rms value as the peak value. The formula NBAω gives the peak value."},
+        {"value": 6.366, "feedback": "You used the rms value as the peak value. The formula $NBA\\cdot 2\\pi f$ gives the peak value."},
         {"value": 56.57, "feedback": "Check the factor 2π. The rotation frequency and the angular frequency are different quantities."}
       ]
     },
