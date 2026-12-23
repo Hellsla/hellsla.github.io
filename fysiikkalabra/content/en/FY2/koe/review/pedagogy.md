@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 05189ac7de058b96
+CONTENT-HASH: 75bca501a4df2c0c
 
 ## Blocking
 - none
@@ -17,3 +17,4 @@ CONTENT-HASH: 05189ac7de058b96
 - k7 d: natural English, same meaning as fi (same distance, about a third as much electrical as food energy); all 6 rubric points still earned.
 - k3 d rubric already says 'recent decades', matching fi's corrected model answer; no en change needed.
 - Delta B 868: the question added to k5 b ('Why is it not possible to recover all of it?') asks exactly what the 1 p criterion scores; the model answer answers it. Full exam not re-read.
+- Delta B 897: k5 b's Find/Kysytty line now adds 'and why it is not possible to recover all of it', matching the task's second question, the model answer and the 1 p criterion. Only this line re-checked.

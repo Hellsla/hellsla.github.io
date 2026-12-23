@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0202ed8401d79896
+CONTENT-HASH: 2a3c5ff7f3e67b52
 
 ## Blocking
 (none)
@@ -16,3 +16,4 @@ CONTENT-HASH: 0202ed8401d79896
 - Workload one lesson; optional items marked.
 - test_sims passes for this language.
 - No page captures exist (packet: none yet); judged from source. Figures' legibility and the simulation at 390/1280 px were not re-viewed.
+- Re-check B 905 (git show only): the model note no longer cites the lesson table and still lists every power.

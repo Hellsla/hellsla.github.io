@@ -1,12 +1,11 @@
-VERDICT: FAIL
-CONTENT-HASH: ed96b58821a8411a
+VERDICT: PASS
+CONTENT-HASH: 1dd10c3ca05d1a08
 
 ## Blocking
-- content/fi/FY2/fy2-3/inquiry.json:458 (`tarkistus-2`, mistake 13.2) — "tunteina annetun energian" names the wrong unit (energy given in hours); it is wrong and misleading, and answer 13 now shows it too. en and fi-easy say watt-hours. Replace "Jaoit tunteina annetun energian minuuteilla" with "Jaoit wattitunteina annetun energian minuuteilla".
+(none)
 
 ## Polish
 - inquiry.json `tarkistus-2` hint 1 — "jotta tulos on wateissa" — "jotta tulos on watteina".
-- inquiry.json `simulaatio` model — "luvun taulukon" powers include the 10 W lamp and 1000 W toaster, which the lesson table lacks — say "tyypillisiä pyöristettyjä arvoja" or add the rows.
 - inquiry.json `tarkistus-1` option 3 — "tulo on 1500" holds for neither device pair; an arithmetic slip, not a misconception.
 
 ## Checked
@@ -16,3 +15,4 @@ CONTENT-HASH: ed96b58821a8411a
 - Option and mistake feedback names distinct errors; checks are conceptual, explain criteria observable; workload one lesson.
 - test_inquiry (114 passed) and test_sims (fi, en, fi-easy) pass when rerun; the packet's FAIL lines are a stale checks.txt.
 - No page captures exist (packet: none yet); judged from source. Figures' legibility and the simulation at 390/1280 px were not re-viewed.
+- Re-check B 905 (git show only): the feedback now says wattitunteina (earlier blocking finding resolved); the model note no longer cites the lesson table and still lists every power.
