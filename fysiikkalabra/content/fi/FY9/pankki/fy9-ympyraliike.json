@@ -278,7 +278,7 @@
     "**Annettu ja kysytty:** $v = 12\\,\\text{m/s}$ ja $r = 36\\,\\text{m}$; kysytään $a_\\text{n}$.",
     "**Periaate:** Tasaisessa ympyräliikkeessä normaalikiihtyvyys on $a_\\text{n} = \\dfrac{v^2}{r}$ ja se osoittaa kohti radan keskipistettä.",
     "**Sijoitus:** $a_\\text{n} = \\dfrac{(12\\,\\text{m/s})^2}{36\\,\\text{m}} = 4{,}0\\,\\text{m/s}^2$.",
-    "**Järkevyys:** Kiihtyvyys on noin kolmasosa putoamiskiihtyvyydestä, mikä on tavallista jyrkähkössä kaarteessa."
+    "**Järkevyys:** Kiihtyvyys on noin $40\\,\\%$ putoamiskiihtyvyydestä, mikä on tavallista jyrkähkössä kaarteessa."
    ]
   },
   {
