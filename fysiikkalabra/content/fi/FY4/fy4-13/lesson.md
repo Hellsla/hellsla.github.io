@@ -190,7 +190,7 @@ Kysytään kiihtyvyyttä $a$ ja langan jännitysvoimaa $T$.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 &a = \frac{m_2 g}{m_1 + m_2} \\
