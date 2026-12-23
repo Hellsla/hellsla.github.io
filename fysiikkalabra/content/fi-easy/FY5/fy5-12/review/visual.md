@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 330028742104c0ba
+CONTENT-HASH: e7e3923edaa3743b
 
 ## Blocking
 
 ## Polish
-- [Minor] sim 390 px — the "poikkeama pisteessä P" caption sits tight against the lower edge of the wave field; a few pixels of space would help.
+- [Minor] inquiry.json "Käyttöohje" — uusia vaihe-eron ja viivan etäisyyden liukuja ei esitellä, eikä katkoviivaa enää mainita. Lisää esim. "Liu'uilla voit myös siirtää katkoviivaa. Voit myös asettaa, kuinka paljon lähde S2 on jäljessä lähteestä S1."
+- [Minor] sim "Lähteiden vaihe-ero" — sanaa vaihe-ero ei selitetä S2-oppijalle. Sama lisäys selittää sen: "Vaihe-ero kertoo, kuinka paljon toinen aalto on jäljessä. Se ilmoitetaan jaksoina."
+- [Minor] sim during an experiment (exp-koe-2-390-2) — the distance and phase sliders are greyed out without the "(vakio)" note that d and x get. Add the same note.
 
 ## Checked
-- Delta: only the simulation's drawing code changed (water rim shading, paths with a pale rim, shadowed sources and P, signal panel shadow, graph-paper plot area, curves with a pale rim).
-- fy5-12-sim-390 and fy5-12-sim-1280 opened: labels, paths, P, S1/S2 and the curves are legible; nothing clipped or overlapping; controls and readout intact.
-- docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-12-ennen-jalkeen.png opened: all states (360, 390 and 1280 px; start, P on a nodal line, d=10 cm, d=3 cm) are better or equal after the change. Colours are unchanged, the paths read on dark and light water, and the small-amplitude trace is still visible.
-- Not opened: figures, exercises and text (unchanged).
+- Delta: sim (new L and phase sliders, P movable, nodal lines) and inquiry.json sim texts.
+- Opened sim-390, stage-tutki-390-1 and -2, lab-1280, exp-koe-2-390-1 and -2.
+- Extra canvas renders at 390 px: L = 2 (d = 10) and L = 10 with phase 0.5, nodal lines on. Labels stay legible, nothing clipped.
+- "Käyttöohje", "Mallin oletukset", "Laskennan selitys" opened at 390 px: LaTeX renders, decimal comma, clear Finnish.
+- Not opened: figures, theory, exercises (unchanged).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
