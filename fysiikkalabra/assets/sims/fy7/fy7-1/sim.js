@@ -5,14 +5,14 @@
 // Earth's field adds its horizontal component B_h = 14 µT to the north (southern Finland), or can be left out. The
 // needle turns towards the total horizontal field (damped rotation, simulated time · speed); its settled direction θ
 // (degrees from north, + east, − west) is computed from the field. Optional: the magnet's own field lines and a grid
-// of small compasses showing the total field. The compass can be dragged or moved with the arrow keys. Every canvas text goes through lab().
+// of small compasses showing the total field. The compass can be dragged. Every canvas text goes through lab().
 new p5((p) => {
   const A = 0.04, BH = 14;                                                  // m, pole half-separation; µT, Earth's horizontal field
   const C = 30e-6 / (1 / (0.10 - A) ** 2 - 1 / (0.10 + A) ** 2);           // T·m², so that B_m(10 cm on the axis) = 30,0 µT
   const O = [300, 205], PX = 6.5, H = 400;                                  // the magnet's centre on the canvas; px per cm; the picture's height (p.height is the scaled canvas on a phone)
   const INKC = [31, 41, 51], MUTED = [107, 116, 128], GREEN = [43, 138, 62], NPOLE = [242, 166, 156], SPOLE = [208, 230, 251];
   let slR, slP, lR, lP, selM, selE, selSpeed, cbLines, cbGrid, readout, cv;
-  let labels = [], psi = 65 * Math.PI / 180, omega = 0, lines = null, linesFor = null;
+  let labels = [], psi = 65 * Math.PI / 180, omega = 0, drag = false, lines = null, linesFor = null;
 
   // the field in µT at a point (x east, y north, metres): the magnet's poles and Earth's horizontal component
   const magnetField = (x, y, s) => {
@@ -51,15 +51,25 @@ new p5((p) => {
     const lg = p.createElement('label').parent(controls); cbGrid = p.createCheckbox('', false).parent(lg); p.createSpan(__('ruudukko')).parent(lg);
     p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
-    // drag the compass (sim-embed.js flSimDrag): the pointer and the arrow keys write the sliders r and φ, which stay the
-    // truth; a slider an experiment has locked is not written (↑ ↓ change r, ← → turn φ by one step of the slider)
+    // drag the compass: the pointer sets r and φ (snapped to the sliders' steps)
+    cv.elt.style.touchAction = 'pan-y'; cv.elt.style.cursor = 'grab';
     cv.elt.setAttribute('role', 'img'); cv.elt.setAttribute('aria-label', __('kuva_alt'));
-    if (window.flSimDrag) window.flSimDrag(cv, {
-      handles: () => { const c = compassPx(model()); return [{ id: 'kompassi', x: c[0], y: c[1], r: 24 }]; },
-      params: { r: slR.elt, phi: slP.elt }, wrap: { phi: true },
-      toParams: (x, y) => ({ r: Math.hypot(x - O[0], O[1] - y) / PX, phi: Math.atan2(O[1] - y, x - O[0]) * 180 / Math.PI }),
-      keys: { ArrowUp: { r: 1 }, ArrowDown: { r: -1 }, ArrowLeft: { phi: 1 }, ArrowRight: { phi: -1 } },
+    const pt = (e) => { const b = cv.elt.getBoundingClientRect(); return [(e.clientX - b.left) / b.width * 600, (e.clientY - b.top) / b.height * H]; };
+    cv.elt.addEventListener('pointerdown', (e) => {
+      const [x, y] = pt(e), c = compassPx(model());
+      if (Math.hypot(x - c[0], y - c[1]) > 34) return;
+      drag = true; cv.elt.style.touchAction = 'none';
+      try { cv.elt.setPointerCapture(e.pointerId); } catch (err) { /* synthetic events */ }
     });
+    cv.elt.addEventListener('pointermove', (e) => {
+      if (!drag) return;
+      const [x, y] = pt(e), dx = x - O[0], dy = O[1] - y;
+      const r = Math.min(24, Math.max(10, Math.round(Math.hypot(dx, dy) / PX)));
+      const phi = ((Math.round(Math.atan2(dy, dx) * 180 / Math.PI / 15) * 15) % 360 + 360) % 360;
+      if (!slR.elt.disabled) slR.value(r); if (!slP.elt.disabled) slP.value(phi === 360 ? 0 : phi);
+    });
+    const up = () => { drag = false; cv.elt.style.touchAction = 'pan-y'; };
+    cv.elt.addEventListener('pointerup', up); cv.elt.addEventListener('pointercancel', up);
     // adapter for guided investigations (sim-embed.js): the page may set, lock and reset these parameters
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { r: { input: slR.elt, unit: 'cm' }, phi: { input: slP.elt, unit: '°' }, magneetti: { input: selM.elt, unit: '' }, maa: { input: selE.elt, unit: '' } },
