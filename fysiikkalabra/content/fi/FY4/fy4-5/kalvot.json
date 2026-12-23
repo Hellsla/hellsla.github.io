@@ -1,0 +1,378 @@
+{
+ "title": "Voimakuvio ja voimien yhteisvaikutus",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · luku 5",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Voimakuvio:** kappale ja siihen vaikuttavat voimat",
+    "Voimien **yhteisvaikutus** $\\Sigma\\overline{F}$",
+    "Liikeyhtälö $\\Sigma\\overline{F} = m\\overline{a}$ komponenteittain"
+   ],
+   "notes": "Paljasta voimat yksi kerrallaan. Kysy joka kerta ensin: mikä kappale aiheuttaa tämän voiman?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Pulkkaa vedetään vinosti ylöspäin. Kuinka suuri on tukivoima?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Jää on vaakasuora, ja pulkka pysyy sen pinnalla. Miten tukivoima $N$ vertautuu painoon $G$?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy4-5/opt-normal-equal"
+      },
+      {
+       "fig": "fy4-5/opt-normal-less",
+       "right": true
+      },
+      {
+       "fig": "fy4-5/opt-normal-more"
+      },
+      {
+       "fig": "fy4-5/opt-normal-half"
+      }
+     ],
+     "crop": "0 60 300 255",
+     "f": false
+    },
+    {
+     "p": "**B:** $N < G$. Narun voiman pystykomponentti kannattelee osan painosta."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista sitten simulaatiolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "sim",
+   "title": "Veto ja työntö: tarkista ennusteesi",
+   "poster": "kalvo/pull-push",
+   "notes": "Muuta kulmaa vedossa ja seuraa lukemaa N. Vaihda työntöön: mitä N:lle tapahtuu? Jää on kitkaton mallissa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "voimakuvio",
+   "title": "Voimakuvio",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Voimakuviossa** on vain valittu kappale suorakulmiona ja siihen vaikuttavat voimat nuolina.",
+     "f": false
+    },
+    {
+     "p": "**Tilannekuvassa** näkyy koko tilanne."
+    },
+    {
+     "p": "Nopeus ja kiihtyvyys **eivät ole voimia**."
+    },
+    {
+     "p": "**Kokonaisvoima** $\\qf{\\Sigma\\overline{F}}$ on voimien vektorisumma."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-5/tilanne",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: miksi tukivoima on tässä kuvassa painoa lyhyempi?"
+  },
+  {
+   "type": "tilanne",
+   "id": "vuorovaikutukset",
+   "title": "Etsi vuorovaikutukset",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Valitse ensin kappale: **pulkka**.",
+     "f": false
+    },
+    {
+     "p": "**Maa:** paino $\\qf{\\overline{G}}$"
+    },
+    {
+     "p": "**Lumi:** tukivoima $\\qf{\\overline{N}}$ ja kitka $\\qf{\\overline{F}_\\mu}$"
+    },
+    {
+     "p": "**Naru:** jännitysvoima $\\qf{\\overline{T}}$"
+    },
+    {
+     "p": "Pelkkä liike ei aiheuta voimaa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/interact",
+     "f": false
+    }
+   ],
+   "notes": "Teoriakalvo. Kysy ennen jokaista paljastusta: mikä vielä vaikuttaa pulkkaan?"
+  },
+  {
+   "type": "pohdi",
+   "id": "kiekko",
+   "title": "Liukuva kiekko: onko voimaa eteenpäin?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kiekko liukuu jäällä tasaisesti oikealle.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/puck",
+     "f": false
+    },
+    {
+     "p": "**Ei.** Mikään kappale ei työnnä kiekkoa eteenpäin."
+    },
+    {
+     "p": "Nopeus pysyy samana: kokonaisvoima on nolla."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/puck-fbd"
+    }
+   ],
+   "notes": "Kitka jätetään tässä huomiotta. Anna oppilaiden piirtää voimakuvio ennen paljastusta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "suunnat",
+   "title": "Voimien suunnat",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Paino** $\\qf{\\overline{G}}$: suoraan alas, keskipisteestä."
+    },
+    {
+     "p": "**Tukivoima** $\\qf{\\overline{N}}$: kohtisuoraan pinnasta poispäin."
+    },
+    {
+     "p": "**Kitka** $\\qf{\\overline{F}_\\mu}$: pinnan suuntainen."
+    },
+    {
+     "p": "**Jännitysvoima** $\\qf{\\overline{T}}$: narun suuntainen, vetää narua kohti."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/directions",
+     "f": false
+    }
+   ],
+   "notes": "Kysy jokaisesta ruudusta: mihin tukivoima osoittaa? Katto työntää alaspäin."
+  },
+  {
+   "type": "tilanne",
+   "id": "tyonto",
+   "title": "Pulkkaa työnnetään kahvasta",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/push",
+     "f": false
+    },
+    {
+     "p": "Työntö osoittaa vinosti **alaspäin**."
+    },
+    {
+     "p": "Siksi $N > G$. Jää oletetaan kitkattomaksi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/push-fbd"
+    }
+   ],
+   "notes": "Vertaa vetoon: sama voiman suuruus, eri suunta. Kysy ennen voimakuviota, mitkä voimat tulevat."
+  },
+  {
+   "type": "ennusta",
+   "id": "hissi",
+   "title": "Hissi kiihtyy ylöspäin. Mikä voimakuvio on oikein?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Kuvioissa on hississä seisovan ihmisen voimat.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy4-5/hissi-b"
+      },
+      {
+       "fig": "fy4-5/hissi-c"
+      },
+      {
+       "fig": "fy4-5/hissi-a",
+       "right": true
+      },
+      {
+       "fig": "fy4-5/hissi-d"
+      }
+     ],
+     "crop": "0 30 300 250",
+     "f": false
+    },
+    {
+     "p": "**C:** $N > G$, koska kokonaisvoima osoittaa kiihtyvyyden suuntaan eli ylös."
+    }
+   ],
+   "notes": "Pyydä perustelu myös väärille kuville: mikä niissä on pielessä?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "liikeyhtalo",
+   "title": "Liikeyhtälö komponenteittain",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "\\qf{\\Sigma\\overline{F}} = m\\qa{\\overline{a}}",
+     "main": true,
+     "f": false
+    },
+    {
+     "math": "\\Sigma F_x = ma_x, \\qquad \\Sigma F_y = ma_y"
+    },
+    {
+     "p": "Vinon voiman $F$ komponentit, kun $\\alpha$ on voiman ja $x$-akselin välinen kulma:",
+     "f": "k"
+    },
+    {
+     "math": "F_x = F\\cos\\alpha, \\qquad F_y = F\\sin\\alpha",
+     "f": "k"
+    },
+    {
+     "p": "Akselin suuntaan **positiivinen**, vastakkaiseen **negatiivinen**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/components",
+     "f": "k"
+    }
+   ],
+   "notes": "Kysy: miksi toinen akseli kannattaa valita kiihtyvyyden suuntaan?"
+  },
+  {
+   "type": "pohdi",
+   "id": "komponentit",
+   "title": "Mikä tässä voimakuviossa on vialla?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Laatikkoa vetää vain yksi naru. Kuvasta puuttuvat muut voimat.",
+     "f": false
+    },
+    {
+     "p": "Sama voima on piirretty **kahteen kertaan**. Komponentit $T_x$ ja $T_y$ korvaavat voiman $\\qf{\\overline{T}}$.",
+     "f": "v"
+    },
+    {
+     "p": "Siksi ne piirretään **katkoviivalla**.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/doubled",
+     "f": false
+    },
+    {
+     "fig": "kalvo/dashed",
+     "f": "v"
+    }
+   ],
+   "notes": "Kuvassa on vain narun voima ja sen komponentit, muut voimat on jätetty pois."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Pulkan veto lumella",
+   "box": "Esimerkki 1",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pulkkaa, jonka massa on $12\\,\\text{kg}$, vedetään vaakasuoralla lumella narulla, joka on $35^\\circ$:n kulmassa vaakatasoon nähden. Narun jännitysvoima on $80\\,\\text{N}$ ja lumen kitkavoima $30\\,\\text{N}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri on pulkan kiihtyvyys?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuri on lumen tukivoima?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example",
+     "f": false
+    }
+   ],
+   "notes": "Voimakuvio ensin itse vihkoon, sitten ratkaisu."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: pulkan veto",
+   "box": "Ratkaisu 1",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Vaakasuunta: $x$ liikkeen suuntaan"
+    },
+    {
+     "math": "T\\cos\\alpha - F_\\mu = ma \\;\\Rightarrow\\; a = \\frac{T\\cos\\alpha - F_\\mu}{m}"
+    },
+    {
+     "math": "a = \\frac{80\\,\\text{N}\\cdot\\cos 35^\\circ - 30\\,\\text{N}}{12\\,\\text{kg}} \\approx {n:ex-a:3}\\,\\text{m/s}^2"
+    },
+    {
+     "h": "b) Pystysuunta: $a_y = 0$"
+    },
+    {
+     "math": "N + T\\sin\\alpha - mg = 0 \\;\\Rightarrow\\; N = mg - T\\sin\\alpha"
+    },
+    {
+     "math": "N = 12\\,\\text{kg}\\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} - 80\\,\\text{N}\\cdot\\sin 35^\\circ \\approx {n:ex-N:3}\\,\\text{N}"
+    },
+    {
+     "answer": "$a \\approx {n:ex-a:3}\\,\\text{m/s}^2$ ja $N \\approx {n:ex-N:3}\\,\\text{N}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-fbd",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: paino on noin 118 N. Tukivoima on pienempi, koska narun pystykomponentti (noin 45,9 N) kannattelee osan."
+  },
+  {
+   "type": "pohdi",
+   "id": "kertaus",
+   "title": "Kertaus: milloin $N = G$?",
+   "left": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    },
+    {
+     "p": "Tukivoima on juuri niin suuri kuin tilanne vaatii. Pystysuuntaisen liikeyhtälön avulla se selviää aina.",
+     "f": "s"
+    }
+   ],
+   "notes": "Oppilaat päättelevät ensin N:n ja G:n järjestyksen kaikissa kolmessa. Kysy vielä: entä kiihtyvässä hississä?"
+  }
+ ]
+}

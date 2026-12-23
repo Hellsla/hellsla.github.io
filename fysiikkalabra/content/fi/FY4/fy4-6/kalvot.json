@@ -1,0 +1,126 @@
+{
+  "title": "Paino, kitka ja kalteva taso",
+  "calc": {"g": "9.81", "a0": "0.51"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 6", "fig": "kalvo/title",
+     "keys": ["**Paino** $\\overline{G}$ suoraan alas", "**Tukivoima** $\\overline{N}$ kohtisuoraan pintaa vastaan", "**Kitka** $\\overline{F}_\\mu$ pinnan suuntaisesti"],
+     "notes": "Paljasta voimat yksi kerrallaan. Kysy joka kerta ensin, mihin suuntaan nuoli osoittaa."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Lankkua kallistetaan hitaasti. Miten kitkavoima muuttuu?", "box": "Ennusta",
+     "left": [
+       {"p": "Laatikko on aluksi levossa. Mikä kuvaaja kuvaa lankun kitkavoimaa kulman $\\alpha$ kasvaessa?", "f": false},
+       {"options": [{"fig": "kalvo/opt-const"}, {"fig": "kalvo/opt-rise"}, {"fig": "kalvo/opt-drop", "right": true}, {"fig": "kalvo/opt-fall"}], "f": false},
+       {"p": "**C:** lepokitka kasvaa, kunnes laatikko lähtee liikkeelle. Sitten vaikuttaa pienempi liukukitka."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee parille. Tarkistetaan simulaatiolla."},
+
+    {"type": "kokeile", "id": "kallista", "title": "Kallista lankkua: milloin laatikko lähtee?", "poster": "kalvo/ramp",
+     "notes": "Puu puulla, $2{,}0\\,\\text{kg}$. Kasvata kulmaa vähitellen ja paina Käynnistä. Seuraa $(\\alpha, F_\\mu)$-kuvaajaa. Vaihda sitten massaa: muuttuuko rajakulma?"},
+
+    {"type": "muistiinpano", "id": "paino", "title": "Paino", "cols": "c46",
+     "left": [
+       {"p": "**Paino** $\\overline{G}$ on voima, jolla Maa vetää kappaletta. Se osoittaa aina **suoraan alas**.", "f": false},
+       {"math": "\\qf{G} = mg", "main": true},
+       {"p": "$G$ = paino ($\\text{N}$), $m$ = massa ($\\text{kg}$)", "f": "s"},
+       {"p": "$g$ = putoamiskiihtyvyys ($\\text{m/s}^2$)", "f": "s"},
+       {"p": "**Massa** on sama kaikkialla, **paino** riippuu paikasta."}
+     ],
+     "right": [{"fig": "kalvo/paino", "f": false}],
+     "notes": "$60\\,\\text{kg}$:n ihminen: Maassa noin ${n:exit-earth:2}\\,\\text{N}$, Kuussa noin ${n:exit-moon:2}\\,\\text{N}$ ($g = 1{,}62\\,\\text{m/s}^2$). Kysy: kumpi muuttuu Kuussa, massa vai paino?"},
+
+    {"type": "tilanne", "id": "mukautuu", "title": "Lepokitka mukautuu vetoon", "box": "Tilanne",
+     "left": [
+       {"p": "Sama laatikko, $N = 100\\,\\text{N}$, $\\mu_0 = 0{,}50$ ja $\\mu = 0{,}35$. Kuinka suuri kitka on?", "f": false},
+       {"fig": "kalvo/push", "f": false}
+     ],
+     "notes": "Teoriakalvo (ei kirjoiteta). Arvaus ennen jokaista paljastusta. $30\\,\\text{N}$ ja $50\\,\\text{N}$: lepokitka yhtä suuri kuin veto. $60\\,\\text{N}$: yläraja ${n:fig-Fmax:2}\\,\\text{N}$ ylittyy, liukukitka ${n:fig-Fkin:2}\\,\\text{N}$."},
+
+    {"type": "muistiinpano", "id": "kitka", "title": "Lepokitka ja liukukitka", "cols": "c46",
+     "left": [
+       {"p": "**Kitka** on pinnan suuntainen ja vastustaa pintojen **liukumista** toistensa suhteen.", "f": false},
+       {"math": "F_{\\mu 0} \\le \\mu_0 N", "main": true},
+       {"math": "F_\\mu = \\mu N", "main": true},
+       {"p": "$\\mu_0 N$ on **lähtökitka**. Yleensä $\\mu < \\mu_0$.", "f": "l"},
+       {"p": "$\\mu_0$, $\\mu$ = lepo- ja liukukitkakerroin", "f": "l"}
+     ],
+     "right": [{"fig": "fy4-6/kitka", "f": false}],
+     "notes": "Kuvaajasta: lepokitka kasvaa vedon mukana, lähtökitkan jälkeen kitka putoaa ja pysyy likimain vakiona."},
+
+    {"type": "pohdi", "id": "lava", "title": "Auto kiihtyy. Mihin kitka vaikuttaa laatikkoon?", "cols": "c64",
+     "left": [{"fig": "kalvo/truck", "f": false}, {"p": "Laatikko ei liu'u lavalla. Ilmanvastus jätetään huomiotta.", "f": false}],
+     "right": [{"fig": "kalvo/truck-fbd", "f": "k"}, {"p": "**Eteenpäin**, liikkeen suuntaan. Kitka ei aina vastusta liikettä.", "f": "k"}],
+     "notes": "Jatko: kävellessä jalka työntää maata taaksepäin, ja maan lepokitka työntää jalkaa eteenpäin."},
+
+    {"type": "muistiinpano", "id": "rinne", "title": "Paino rinteellä", "cols": "c46",
+     "left": [
+       {"p": "Jaetaan paino **komponentteihin**: $x$ rinteen suuntaan, $y$ kohtisuoraan.", "f": false},
+       {"math": "G_x = mg\\sin\\alpha", "main": true, "f": "k"},
+       {"math": "G_y = mg\\cos\\alpha", "main": true, "f": "k"},
+       {"p": "Jos kohtisuorassa vaikuttavat vain $\\overline{G}$ ja $\\overline{N}$ eikä kappale kiihdy siihen suuntaan:", "f": "n"},
+       {"math": "N = mg\\cos\\alpha", "main": true, "f": "n"}
+     ],
+     "right": [{"fig": "fy4-6/kalteva", "f": false}],
+     "notes": "Komponentit eivät ole uusia voimia. Kysy: miksi kulma $\\alpha$ löytyy myös painon ja $G_y$:n välistä?"},
+
+    {"type": "pohdi", "id": "jyrkkenee", "title": "Rinne jyrkkenee. Miksi laatikko lähtee liukumaan?",
+     "left": [
+       {"p": "Vertaa loivaa ja jyrkkää rinnettä: mitä tapahtuu komponenteille ja lähtökitkalle?", "f": false},
+       {"p": "$G_x$ **kasvaa**, mutta $G_y$, $N$ ja lähtökitka $\\mu_0 N$ **pienenevät**.", "f": "k"},
+       {"fig": "kalvo/slopes", "f": "k"}
+     ],
+     "notes": "Anna parin vastata ennen paljastusta. Laatikko lähtee, kun $G_x$ ylittää lähtökitkan."},
+
+    {"type": "tilanne", "id": "rajakulma", "title": "Rajakulma kertoo lepokitkakertoimen", "cols": "c46",
+     "left": [{"img": "pics/fy4/inclined-plane-apparatus.webp", "alt": "Kaltevan tason koelaite, jonka lankun kulmaa voi säätää.", "f": false}],
+     "right": [
+       {"fig": "kalvo/limit", "f": false},
+       {"math": "mg\\sin\\alpha_0 = \\mu_0\\,mg\\cos\\alpha_0"},
+       {"math": "\\mu_0 = \\tan\\alpha_0", "main": true}
+     ],
+     "notes": "Teoriakalvo (ei kirjoiteta). Massa supistuu. Esimerkiksi $\\alpha_0 = 27^\\circ$ antaa $\\mu_0 \\approx {n:a0:2}$."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Laatikko lastaussillalla", "box": "Esimerkki", "cols": "c46",
+     "left": [
+       {"p": "Muuttolaatikko, jonka massa on $18\\,\\text{kg}$, liukuu lastaussiltaa alas. Silta on $25^\\circ$:n kulmassa, ja $\\mu = 0{,}30$. Ilmanvastus jätetään huomiotta.", "f": false},
+       {"p": "**a)** Piirrä laatikon voimakuvio.", "f": false},
+       {"p": "**b)** Kuinka suuri on kiihtyvyys, ja kuinka suuri on kitkavoima?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex", "f": false}],
+     "notes": "Anna 5 min itse: ensin voimat, sitten akselit, vasta sitten yhtälöt."},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: laatikko lastaussillalla", "box": "Ratkaisu", "cols": "c64",
+     "left": [
+       {"h": "a) Voimakuvio ja akselit", "f": "a"},
+       {"p": "$x$ rinnettä alas, $y$ pinnasta ulos.", "f": "a"},
+       {"h": "b) Newtonin toinen laki"},
+       {"math": "x\\text{:}\\ \\ mg\\sin\\alpha - \\mu N = ma, \\quad y\\text{:}\\ \\ N = mg\\cos\\alpha"},
+       {"math": "\\qa{a} = g(\\sin\\alpha - \\mu\\cos\\alpha)", "main": true},
+       {"math": "\\qa{a} = 9{,}81\\,\\text{m/s}^2\\,(\\sin 25^\\circ - 0{,}30\\cos 25^\\circ) \\approx {n:ex-a:3}\\,\\text{m/s}^2"},
+       {"math": "F_\\mu = \\mu mg\\cos\\alpha \\approx {n:ex-Fmu:3}\\,\\text{N}"},
+       {"answer": "$\\qa{a} \\approx {n:ex-a:2}\\,\\text{m/s}^2$ alas, $F_\\mu \\approx {n:ex-Fmu:2}\\,\\text{N}$"}
+     ],
+     "right": [{"fig": "kalvo/ex-fbd", "f": "a"}],
+     "notes": "Sijoitus: $F_\\mu = 0{,}30 \\cdot 18\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot \\cos 25^\\circ$. Järkevyys: ilman kitkaa $g\\sin 25^\\circ \\approx {n:ex-a-nofriction:2}\\,\\text{m/s}^2$, ja $F_\\mu < G_x \\approx {n:ex-Gx:2}\\,\\text{N}$."},
+
+    {"type": "pohdi", "id": "liukuri", "title": "Kumpi kiihtyy enemmän, kevyt vai raskas laskija?", "cols": "c46",
+     "left": [{"img": "pics/fy4/snow-sledding.webp", "alt": "Lapsi laskee keltaisella liukurilla lumista rinnettä alas.", "f": false}],
+     "right": [
+       {"p": "Sama rinne ja sama liukuri. Ilmanvastus jätetään huomiotta.", "f": false},
+       {"p": "**Yhtä paljon.** Massa supistuu:"},
+       {"math": "\\qa{a} = g(\\sin\\alpha - \\mu\\cos\\alpha)"}
+     ],
+     "notes": "Mallin oletukset: sama $\\mu$, ei ilmanvastusta. Todellisuudessa ilmanvastus voi tehdä eron."},
+
+    {"type": "pohdi", "id": "kertaus", "title": "Totta vai tarua?", "cols": "c46",
+     "left": [{"img": "pics/fy4/fy4-6-hero.webp", "alt": "Muuttolaatikko lastaussillalla pakettiauton takana.", "f": false}],
+     "right": [
+       {"p": "**1.** Kitka on aina $\\mu N$.", "f": false},
+       {"p": "**Tarua.** Lepokitka on vain niin suuri kuin tilanne vaatii."},
+       {"p": "**2.** Rinteellä $N = mg$.", "f": false},
+       {"p": "**Tarua.** Tavallisesti $N = mg\\cos\\alpha$."},
+       {"p": "**3.** Rinteellä paino osoittaa suoraan alas.", "f": false},
+       {"p": "**Totta.**"}
+     ],
+     "notes": "Äänestys peukulla. Perustele jokainen. Kohdan 2 kaava pätee, kun kohtisuorassa vaikuttavat vain paino ja tukivoima eikä kappale kiihdy siihen suuntaan."}
+  ]
+}
