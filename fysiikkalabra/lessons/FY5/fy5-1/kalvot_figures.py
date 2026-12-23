@@ -27,11 +27,12 @@ def dim(f, x0, x1, y, tex, below=True, w=200):
     f.tex((x0 + x1) / 2, y + (32 if below else -30), tex, "middle", INK, None, w)
 
 
-def title():
-    f = Fig("kal-title", 520, "Kiintoavain mutterin ympärillä: voima vetää vartta, voiman varsi r on akselin etäisyys vaikutussuorasta, ja mutteri kiertyy vastapäivään.", size=34)
+def title(still=False):
+    """still: every part drawn at once, as the poster under the simulation (no reveal steps to click through)."""
+    f = Fig("kal-still" if still else "kal-title", 520, "Kiintoavain mutterin ympärillä: voima vetää vartta, voiman varsi r on akselin etäisyys vaikutussuorasta, ja mutteri kiertyy vastapäivään.", size=34)
     O, L = (130, 340), 300
     end = (O[0] + L, O[1])
-    page.wrench(f, O, L + 8, 0, 30, gid="kal-title-steel")
+    page.wrench(f, O, L + 8, 0, 30, gid="kal-still-steel" if still else "kal-title-steel")
     f.circle(end[0], end[1], 6, INK)
     def F():
         page.dashed(f, (end[0], end[1] + 80), (end[0], 40), MUTED, 2.5)
@@ -42,7 +43,9 @@ def title():
     def M():
         page.turn(f, O, 110, 25, 155, INK, 7, 28)
         f.tex(O[0], O[1] - 165, "M", "middle", INK, 48)
-    step(f, "F", F); step(f, "r", r); step(f, "M", M)
+    for key, draw in (("F", F), ("r", r), ("M", M)):
+        if still: draw()
+        else: step(f, key, draw)
     return crop(f.svg(), 25, 40, 490, 450)
 
 
@@ -192,7 +195,7 @@ def two_wrenches():
     return crop(f.svg(), 40, 30, 450, 470)
 
 
-FIGURES = {"title": title, "al0": _angle(0), "al30": _angle(30), "al90": _angle(90), "al150": _angle(150), "door": door, "door-arms": door_arms,
+FIGURES = {"title": title, "title-still": lambda: title(still=True), "al0": _angle(0), "al30": _angle(30), "al90": _angle(90), "al150": _angle(150), "door": door, "door-arms": door_arms,
            "perp": perp, "nut": nut_situation, "seesaw": seesaw, "seesaw-forces": seesaw_forces, "two-wrenches": two_wrenches, "suunta": suunta}
 
 

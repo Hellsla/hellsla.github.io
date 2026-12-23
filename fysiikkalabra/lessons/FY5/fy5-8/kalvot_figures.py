@@ -50,15 +50,21 @@ def pari():
     page.wall(f, 44, 196, 276)
     page.spring(f, 44, 250, y, coils=9, amp=9)
     f.circle(256, y, 6, WHITE, INK, 2.5)
-    f.arrow(256, y, 351, y, FORCE, 4, 18)
-    f.circle(256, y, 4, FORCE)
-    f.tex(307, y - 30, r"\overline{F}_\text{v}", "middle", FORCE)
-    f.tex(160, y + 54, r"\text{käsi vetää jousta}", "middle")
     page.hand(f, 470, y, -1)
-    f.arrow(470, y, 375, y, FORCE, 4, 18)
-    f.circle(470, y, 4, FORCE)
-    f.tex(421, y - 30, r"\overline{F}", "middle", FORCE)
-    f.tex(470, y + 54, r"\text{jousi vetää kättä}", "middle")
+
+    def on_spring():
+        f.arrow(256, y, 351, y, FORCE, 4, 18)
+        f.circle(256, y, 4, FORCE)
+        f.tex(307, y - 30, r"\overline{F}_\text{v}", "middle", FORCE)
+        f.tex(160, y + 54, r"\text{käsi vetää jousta}", "middle")
+
+    def on_hand():
+        f.arrow(470, y, 375, y, FORCE, 4, 18)
+        f.circle(470, y, 4, FORCE)
+        f.tex(421, y - 30, r"\overline{F}", "middle", FORCE)
+        f.tex(470, y + 54, r"\text{jousi vetää kättä}", "middle")
+
+    step(f, "v", on_spring); step(f, "j", on_hand)
     return nowrap(f.svg())
 
 

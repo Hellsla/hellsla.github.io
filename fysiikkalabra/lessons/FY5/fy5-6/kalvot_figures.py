@@ -125,10 +125,10 @@ def mass():
     page.earth_disc(f, "kal6m", cx, cy, 74)
     top, bot = cy - R, cy + R
     f.rect(cx - 10, top - 10, 20, 20, ALUMINIUM, INK, 2.5, 3)
-    f.arrow(cx + 30, top, cx + 150, top, VELOCITY, 7, 22)
+    step(f, "v", lambda: f.arrow(cx + 30, top, cx + 150, top, VELOCITY, 7, 22))
     f.tex(cx, top - 40, r"1\,\text{kg}", "middle", INK, 34, 200)
     page.satellite(f, cx, bot, 2.0)
-    f.arrow(cx - 80, bot, cx - 200, bot, VELOCITY, 7, 22)
+    step(f, "v", lambda: f.arrow(cx - 80, bot, cx - 200, bot, VELOCITY, 7, 22))
     f.tex(cx, bot + 46, r"420\,000\,\text{kg}", "middle", INK, 34, 260)
     return crop(f.svg(), 90, 14, 420, 468)
 

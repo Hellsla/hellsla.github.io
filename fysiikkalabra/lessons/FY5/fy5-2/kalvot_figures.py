@@ -70,8 +70,14 @@ def _opt(fid, l1, l2, label):
 
 
 def opt_equal(): return _opt("kal2-opteq", 60, 60, "Tukivoimat N1 ja N2 ovat yhtä pitkät, kumpikin puolet painon G nuolesta.")
-def opt_moved(): return _opt("kal2-optmoved", 35, 85, "Keskikohtaa lähempänä olevan tuen voima N2 on pidempi kuin N1; yhdessä paino G:n pituiset.")
-def opt_far(): return _opt("kal2-optfar", 85, 35, "Kauempana keskikohdasta olevan tuen voima N1 on pidempi kuin N2; yhdessä paino G:n pituiset.")
+# Arm lengths from the centre of gravity (x = 120) to the drawn forces (x = 34 and 172): 86 and 52. The lengths are G/2
+# = 60 each, so G = 120, and only N1 · 86 = N2 · 52 with N1 + N2 = 120 is in equilibrium.
+_N1 = 120 * (172 - 120) / (172 - 34)
+_N2 = 120 - _N1
+
+
+def opt_moved(): return _opt("kal2-optmoved", _N1, _N2, "Keskikohtaa lähempänä olevan tuen voima N2 on pidempi kuin N1; yhdessä paino G:n pituiset.")
+def opt_far(): return _opt("kal2-optfar", _N2, _N1, "Kauempana keskikohdasta olevan tuen voima N1 on pidempi kuin N2; yhdessä paino G:n pituiset.")
 def opt_both(): return _opt("kal2-optboth", 78, 78, "Tukivoimat ovat yhtä pitkät ja kumpikin pidempi kuin puolet painon nuolesta.")
 
 
