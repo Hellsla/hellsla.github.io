@@ -279,7 +279,7 @@ c) When the thickness of the film is much smaller than the wavelength, the path 
 
 The reflection from the upper surface has been inverted and that from the lower surface has not, so the reflected waves are in opposite phase at all wavelengths and weaken each other.
 
-All wavelengths of visible light are reflected equally, so the film looks colourless, and the reflection is small: about $2.0\,\%$, as much as from water alone, whereas in a thicker place the colour reflected most strongly is reflected about $5.8\,\%$.
+All wavelengths of visible light are reflected equally, so the film looks colourless, and the reflection is small: about $2.0\,\%$, as much as from water alone, whereas in a thicker place the colour reflected most strongly is reflected about $5.7\,\%$.
 
 The film is thus darker than the thicker, coloured place, where green is reflected almost three times as strongly. Complete cancellation does not occur, because the reflection from the air–oil interface (amplitude about $0.19$) is much stronger than that from the oil–water interface (about $0.05$).
 **Reasonableness:** Check: $2 \cdot 1.47 \cdot 360\,\text{nm} = 1058.4\,\text{nm} = 2 \cdot 529.2\,\text{nm}$. The thickness has decreased by $450\,\text{nm} - 360\,\text{nm} = 90\,\text{nm}$, and this is a quarter of the wavelength in oil, $\dfrac{529.2\,\text{nm}}{4 \cdot 1.47} = 90.0\,\text{nm}$, because the path difference decreased by half a wavelength ($2.5\lambda \to 2\lambda$). As the film thins further, the next dark point would be at $k = 1$, at the thickness $180\,\text{nm}$.

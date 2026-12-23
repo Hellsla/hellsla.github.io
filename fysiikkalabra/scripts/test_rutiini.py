@@ -1,6 +1,7 @@
 """Tests of the routine-exercise generator (scripts/rutiini.py, work queue 46.1). Usage: python scripts/test_rutiini.py [--shard i/n]
 No network, no browser. Part 1 the unit table and the parser; part 2 numbers (grid, rounding, ties, ambiguous digits);
 part 3 the good test template; part 4 three templates meant to be wrong, which the generator must reject; part 5 determinism."""
+import re
 import copy, json, pathlib, shutil, sys, tempfile
 HERE = pathlib.Path(__file__).resolve().parent
 sys.path.insert(0, str(HERE))
@@ -191,12 +192,94 @@ try:
     t = withpic("pics/testi/pieni.png"); tab, _ = cbuild(t)
     expect("a variant's picture: the table carries path, width and height read from the file", tab["variantit"][1]["kuva"] == {"src": "pics/testi/pieni.png", "w": 96, "h": 64} and "kuva" not in tab["variantit"][0], tab["variantit"][1].get("kuva"))
     expect("a WebP's size is read from its header", R.image_info(ptmp / "testi" / "w.webp") == (40, 30), R.image_info(ptmp / "testi" / "w.webp"))
+    import rutiini_sivu as RS
+    png(ptmp / "testi" / "pieni.en.png", 90, 60)
+    d0 = {"src": "pics/testi/pieni.png", "w": 96, "h": 64}
+    expect("101.1a: the English page takes <name>.en.<ext> when it exists (its own size); other languages and other pictures keep the template's",
+           RS.lang_picture(d0, "en") == {"src": "pics/testi/pieni.en.png", "w": 90, "h": 60} and RS.lang_picture(d0, "fi") == d0 and RS.lang_picture(d0, "fi-easy") == d0
+           and RS.lang_picture({"src": "pics/testi/w.webp", "w": 40, "h": 30}, "en")["src"] == "pics/testi/w.webp")
     expect("a picture over 150 KB is refused", "KB" in (raises(lambda: cbuild(withpic("pics/testi/iso.png"))) or ""))
     expect("a truecolour PNG (more than 256 colours) is refused", "paletti" in (raises(lambda: cbuild(withpic("pics/testi/truecolor.png"))) or ""))
     expect("a GIF, a missing file, another course's folder and a path outside pics/ are refused",
            all(raises(lambda r=r: cbuild(withpic(r))) for r in ("pics/testi/kuva.gif", "pics/testi/ei.png", "pics/fy1/pieni.png", "../x.png", "pieni.png")))
 finally:
     R.PICS = oldpics; shutil.rmtree(ptmp, ignore_errors=True)
+
+# ---- percent (work queue 101.1a, B 531): "%" is the generator's own unit, not a row of yksikot.json (that file is in every fingerprint) ----------
+expect("% is the factor 0.01 and dimensionless", F("%") == Fraction(1, 100) and U.dim("%") == R.Dim([0] * 6))
+expect("% takes no prefix, power or other unit", all(raises(lambda u=u: U.dim(u)) is not None for u in ("k%", "%^2", "%/s", "J/%")))
+expect("the unit table itself has no % (no fingerprint changes)", "%" not in U.atom)
+
+expect("kWh is 3.6 MJ, MWh and Wh likewise, and not a row of the table", F("kWh") == 3600000 and F("MWh") == 3600000000 and F("Wh") == 3600 and U.dim("kWh") == U.dim("J") and "Wh" not in U.atom)
+expect("g/kWh divides by the whole kWh", F("g/kWh") == Fraction(1, 1000) / 3600000)
+
+def one(mv, kaava, unit, values, sn=3, extra=None):
+    var = {"id": "p", "tyyppi": "numero", "paino": 1, "muuttujat": mv, "vastaus": {"kaava": kaava, "yksikko": unit, "sn": sn, "tarkistus": "tavallinen"}}
+    var.update(extra or {})
+    return R.make_instance(U, var, values)
+
+
+row, why = one({"a": {"yksikko": "J", "sn": 3}, "o": {"yksikko": "J", "sn": 3}}, "a / o", "%", {"a": "360", "o": "500"})
+expect("360 J of 500 J is 72.0 %", row is not None and row["a"] == "72.0", (row, why))
+
+# ---- units and sqrt (work queue 101.1b) ---------------------------------------------------------------------------------
+BASE = {"Ω": "V/A", "F": "C/V", "Wb": "V*s", "T": "Wb/m^2", "Bq": "Hz", "Gy": "J/kg", "Sv": "J/kg", "eV": "J", "Ah": "C"}
+for u_, same in BASE.items():
+    expect(f"{u_} has the dimension of {same} and is not a row of yksikot.json", U.dim(u_) == U.dim(same) and u_ not in json.loads(R.UNITS_FILE.read_text())["yksikot"], (U.dim(u_), U.dim(same)))
+    expect(f"{u_}: factor", F(u_) == {"eV": Fraction("1.602176634e-19"), "Ah": 3600}.get(u_, 1), F(u_))
+expect("prefixes: kΩ, MΩ, µF, nF, pF, mT, µT, mWb, GBq, MBq, mSv, µSv, mGy, keV, MeV, mAh", [F(u_) for u_ in ("kΩ", "MΩ", "µF", "nF", "pF", "mT", "µT", "mWb", "GBq", "MBq", "mSv", "µSv", "mGy")] ==
+       [Fraction(x) for x in ("1e3", "1e6", "1e-6", "1e-9", "1e-12", "1e-3", "1e-6", "1e-3", "1e9", "1e6", "1e-3", "1e-6", "1e-3")]
+       and F("keV") == 1000 * F("eV") and F("MeV") == 10**6 * F("eV") and F("mAh") == Fraction(36, 10))
+expect("T alone is tesla, TJ still tera-joule and t a tonne", U.dim("T") != U.dim("J") and F("TJ") == 10**12 and F("t") == 1000)
+expect("the ohm sign is the capital omega", U.dim("k\u2126") == U.dim("Ω"))
+row, why = one({"e": {"yksikko": "eV", "sn": 3}}, "e", "J", {"e": "2.00"})
+expect("2.00 eV is 3.20e-19 J", row is not None and Fraction(row["a"]) == Fraction("3.20e-19"), (row, why))
+
+row, why = one({"a": {"yksikko": "m/s^2", "sn": 3}, "r": {"yksikko": "m", "sn": 3}}, "sqrt(a*r)", "m/s", {"a": "2.00", "r": "8.00"})
+expect("sqrt of an exact square: sqrt(2.00 m/s^2 * 8.00 m) = 4.00 m/s", row is not None and row["a"] == "4.00", (row, why))
+row, why = one({"a": {"yksikko": "m/s^2", "sn": 3}, "r": {"yksikko": "m", "sn": 3}}, "sqrt(a*r)", "m/s", {"a": "1.00", "r": "2.00"})
+expect("sqrt(2) rounds to 1.41", row is not None and row["a"] == "1.41", (row, why))
+row, why = one({"a": {"yksikko": "m", "sn": 3}, "b": {"yksikko": "m", "sn": 3}}, "sqrt(a-b)*sqrt(a)", "m", {"a": "1.00", "b": "5.00"})
+expect("a negative radicand drops the instance, no build fault", row is None and why == "juuri-negatiivisesta", (row, why))
+expect("a radicand with an odd power of a unit is refused", raises(lambda: R.evaluate(R.parse_expr("sqrt(a)"), {"a": U.dim("m")}, lambda s: R.Dim([0] * 6))) is not None)
+expect("sqrt is a function only before a parenthesis; its names are found", R.names_of(R.parse_expr("sqrt(a*r)+sqrt")) == {"a", "r", "sqrt"})
+
+# ---- functions, unitless quantities, display units, large and small numbers (work queue 103.1) --------------------------
+one1 = lambda mv, k, u, v, sn=3: one(mv, k, u, v, sn)[0]
+q = lambda y, sn=3: {"yksikko": y, "sn": sn}
+for name, k, mv, u, v, want in (
+        ("sin in degrees", "m*sin(a)", {"m": q("kg"), "a": q("°")}, "kg", {"m": "2.00", "a": "30.0"}, "1.00"),
+        ("cos in degrees", "m*cos(a)", {"m": q("kg"), "a": q("°")}, "kg", {"m": "2.00", "a": "60.0"}, "1.00"),
+        ("tan in degrees", "tan(a)", {"a": q("°")}, "1", {"a": "80.0"}, "5.67"),
+        ("arcsin in degrees", "arcsin(x)", {"x": q("1")}, "°", {"x": "0.500"}, "30.0"),
+        ("arccos in degrees", "arccos(x)", {"x": q("1")}, "°", {"x": "0.500"}, "60.0"),
+        ("arctan in degrees", "arctan(x)", {"x": q("1")}, "°", {"x": "1.00"}, "45.0"),
+        ("lg of a ratio in dB", "10*lg(I/J)", {"I": q("W/m^2"), "J": q("W/m^2")}, "dB", {"I": "0.000320", "J": "0.00000000000100"}, "85.1"),
+        ("10^x", "10^(L/10)", {"L": q("dB")}, "1", {"L": "33.0"}, "2000"),
+        ("ln", "ln(x)", {"x": q("1")}, "1", {"x": "2.00"}, "0.693"),
+        ("exp", "exp(x)", {"x": q("1")}, "1", {"x": "1.00"}, "2.72"),
+        ("snt/kWh times kWh is euros", "p*E", {"p": q("snt/kWh"), "E": q("kWh")}, "€", {"p": "15.5", "E": "82.5"}, "12.8"),
+        ("megaparsec", "d", {"d": q("Mpc")}, "pc", {"d": "1.00"}, "1.00e6"),
+        ("°C keeps the number for a mixture", "(a+b)/2", {"a": q("°C"), "b": q("°C")}, "°C", {"a": "90.0", "b": "20.0"}, "55.0"),
+        ("°C plus 273.15 K is kelvins", "t+T0", {"t": q("°C"), "T0": q("K", 5)}, "K", {"t": "20.0", "T0": "273.15"}, "293")):
+    r, why = one(mv, k, u, v, extra={"kymmenpotenssit": name == "megaparsec"})
+    got = r and (R.shown(r["a"], 3) if name == "megaparsec" else r["a"])
+    if name == "10^x": expect("10^x: 33.0 dB is 2.00e3 (ambiguous zeros are still dropped below a million)", r is None and why == "monitulkintainen-vastaus", (r, why)); continue
+    expect(f"{name}: {want}", got == want, (got, why))
+for name, k, v in (("ln of a negative", "ln(x-9)", "2.00"), ("lg of zero", "lg(x-x)", "2.00"), ("arcsin above one", "arcsin(x)", "2.00"), ("tan 90", "tan(x*45)", "2.00")):
+    r, why = one({"x": q("1")}, k, "1", {"x": v})
+    expect(f"{name} drops the instance", r is None and why == "maarittelyjoukko", (r, why))
+expect("a function of a quantity with a unit is refused", raises(lambda: R.evaluate(R.parse_expr("lg(a)"), {"a": U.dim("m")}, lambda s: R.Dim([0] * 6))) is not None)
+expect("sin 180 and cos 90 are exactly zero in both ways", all(R.apply_function(n, t(x)) == 0 for n, x in (("sin", "180"), ("cos", "90")) for t in (Fraction, Decimal)))
+expect("large and small numbers are shown as powers of ten with their digits", [R.shown(x, 3) for x in ("0.000000000000000401", "0.0000120", "3100000000000000", "25000", "0.00250", "-0.000500")] ==
+       ["4.01e-16", "1.20e-5", "3.10e15", "25000", "0.00250", "-5.00e-4"])
+row, why = one({"E": q("J"), "n": q("1")}, "E*n", "J", {"E": "0.000000000000000000401", "n": "2.00"})
+expect("a tiny answer is computed", row is not None and Decimal(row["a"]) == Decimal("8.02e-19"), (row, why))
+row, why = one({"P": q("W"), "E": q("J")}, "P/E", "s^-1", {"P": "0.00150", "E": "0.000000000000000000484"}, extra={"kymmenpotenssit": True})
+expect("without kymmenpotenssit a number above a million with ambiguous zeros is dropped as before", one({"P": q("W"), "E": q("J")}, "P/E", "s^-1", {"P": "0.00150", "E": "0.000000000000000000484"})[1] == "monitulkintainen-vastaus")
+expect("a huge answer (3.10e15 /s) is kept, not dropped as ambiguous", row is not None and Decimal(row["a"]) == Decimal("3.10e15"), (row, why))
+row, why = one({"h": {"yksikko": "%", "sn": 3}, "o": {"yksikko": "J", "sn": 3}}, "h * o", "J", {"h": "72.0", "o": "500"})
+expect("72.0 % of 500 J is 360 J", row is not None and row["a"] == "360", (row, why))
 
 # ---- part 6: the review gate and the translation check (work queue 46.3, plan part 9) ---------------------------------------
 import rutiini_sivu as S, check_i18n as CI
@@ -242,6 +325,16 @@ try:
     bad = S.review_dir("TESTI", TID, tmp / "content") / "review" / "science.md"; bad.write_text("not a report\n")
     expect("a malformed report is found by verify", len(S.report_problems(tmp / "rutiinit", tmp / "content")) == 1)
 
+    # 101.1a: the layout of a long calculation
+    h = S.step_parts("**Kaava.** $P=\\dfrac{\\Delta E}{\\Delta t}\\ \\Rightarrow\\ \\Delta t=\\dfrac{\\Delta E}{P}$")[1]["h"]
+    rows = re.findall(r'<span class="eq-r">\$(.*?)\$</span>', h)
+    expect("101.1a: the row after \u21d2 keeps its result: 'P = ...' / '\u21d2 \u0394t = ...'", len(rows) == 2 and "Rightarrow" not in rows[0] and rows[1].startswith("\\Rightarrow \\Delta t=\\dfrac"), rows)
+    parts = S.step_parts("Tarkistus: $\\dfrac{589\\,\\text{kJ}}{1}\\cdot 1000\\,\\text{J/kJ}\\cdot 1000\\,\\text{J/kJ}:427\\,\\text{s}\\approx1{,}38\\,\\text{kW}$, joten sopii.")
+    expect("101.1a: the mark after a calculation goes into its last row, not under the box", parts[-1] == " joten sopii." and "\\text{kW}\\text{,}$" in parts[1]["h"], parts)
+
+    short = "**Muunnokset.** $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, joten $A=150\\cdot0{,}0001\\,\\text{m}^{2}$."
+    expect("101.1a: a formula that fits a line stays in its sentence", S.step_parts(short) == short, S.step_parts(short))
+    expect("101.1a: a formula that is the whole step still gets its box", isinstance(S.step_parts("**Sijoitus.** $A=150\\cdot0{,}0001\\,\\text{m}^{2}=0{,}0150\\,\\text{m}^{2}$.")[-1], dict))
     # translation check
     errs, notes = [], []
     CI.rutiini_text_diff(fi, fi, "x", errs); expect("identical texts pass the translation check", not errs, errs)
