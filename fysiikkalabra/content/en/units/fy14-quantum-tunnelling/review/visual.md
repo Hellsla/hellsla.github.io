@@ -1,6 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a0f3206874d2d73a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: b3948e418133d401
 
-1. Blocking: none. No stray asterisks, raw $ or \n in the built HTML (the only \n are LaTeX \nu and \neq); no horizontal overflow at 390 or 1280 px; answers open cleanly and math renders.
-2. Checked: box after the barrier figure (390 and 1280) and the de Broglie box after its formula paragraph, 390/1280.
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta review of `f811d9ee..HEAD`; captures current for the hash (stamp.txt).
+- `stage-tutki-390-1` (Taylor sentence and the figure below it) opened.
+- Own renders at 390 and 1280 px of the worked-example problem and the teacher's Apply line ("electron diffraction"), 390 viewed; no overflow or KaTeX error.
+
+## Scores
+illustrations 5 · typography 5 · Finnish (English wording) 5 · accessibility 5

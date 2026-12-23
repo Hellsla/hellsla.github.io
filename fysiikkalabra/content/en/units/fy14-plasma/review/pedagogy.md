@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3662be33d575982f
+CONTENT-HASH: 8a40c16d69a40b5e
 
 ## Blocking
 None.
 
 ## Polish
-- Two colons and a lower-case question. Suggested: "**Why is fusion still so difficult?** Add one sentence to your notebook. Which do you think is hardest to reach on Earth: temperature, density or confinement time? Give a reason."
+- Aurora distractor feedback: 'continuous spectrum' and 'spectral lines' are heavier than before for an early prediction. Suggested: 'would contain all colours, like sunlight. The aurora shows only certain sharp green and red colours of oxygen.'
 
 ## Checked
-- Diff against origin/main. Reflection line in check-explain. Answerable after the triple product; an argued opinion, with the reason required.
-- Delta review since f811d9ee: "your notes" became "your notebook" in the reflection line of one Tarkista prompt. The word is natural in context and matches the task; no new finding. No captures needed.
+- Delta review: diff f811d9ee..HEAD only. Aurora feedback in ennusta, city-lights feedback (the prompt already says 'clear nights', so the dropped comparison is not needed) and 'shines so brightly because it is enormous'.
+- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6cc8cc119510fdc1
+CONTENT-HASH: 91733fa7891620ba
 
 ## Blocking
+None.
 
 ## Polish
 - solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
 
 ## Checked
-- Hash 6cc8cc119510fdc1 at the start and the end; delta judged against the current L3-01 task, table, solution and answers.py.
-- Recomputed in one script: halving gives 150, 40, 10 (A) and 20, 100 kJ (B), greatest 150 kJ = answer (unit kJ, tolerance 2 %, unchanged in answers.py and exercises.json); η_A 50 % → 68,75 % ≈ 69 %, η_B 40 % → 65 %; rises 18,75 ≈ 19 and 25 percentage points, as the new Vastaus says; A after the change 550 + 150 + 80 + 20 = 800 kJ.
-- The added condition {'fi': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"', 'en': '"The values of both pumps cover the same running time"', 'fi-easy': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"'} is exactly the one the cross-pump comparison of kilojoules needs (my earlier Polish item, now closed, B fixed).
-- The new justification (gain in kJ per pump) matches the question the task now asks; the Kysytty line in solutions.md was changed to match, so task, solution and answer agree.
-- "Efficiency tells the useful share, not the size of a loss in joules" is right; the contrast "B gains more percentage points, A gains more useful energy because it takes in more energy" is correct physics and a fair distractor-explaining point.
-- The table data and the assumptions (input energy unchanged, the halved loss becomes useful) are unchanged; scope stays at one device's efficiency.
+- Delta: exercises.json L2-08, feedback of "Rivi 2", only "Joulut" → "Joulet"; no number, symbol or formula changed.
+- Recomputed: 2500 W · 240 s = 600 000 J = 600 kJ; 1 W · 1 s = 1 J, so the sentence about joules and watts is right.
+- Row 2 is still correctly described as right; the one wrong row is row 4 (360/600 = 0,60, not 1,67).
+- Hash 91733fa7891620ba at the start and the end.

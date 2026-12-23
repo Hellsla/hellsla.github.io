@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2c4efb7d3ab5342f
+CONTENT-HASH: d4b7a6f268c8b8dd
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-batch delta review: layout figures and four option figures added to Tarkista 1 (teacher-approved; descriptions: constant 0 °C, rise towards outside temperature, fall below 0 °C, step to outside temperature) match the option texts and the correct option's feedback (rise slowing as the difference shrinks); texts unchanged; exactly one correct option.
+- Delta: inquiry.json item kayra, feedback of the mistake 92,5, only "joulut" → "joulet"; no number, symbol or formula changed.
+- Recomputed: 25 · 3,7 = 92,5 (watt-hours, as the feedback says); 25 W · 3,7 · 3600 s = 333 000 J = 333 kJ = answer. The advice (hours to seconds, then joules to kilojoules) is right.
+- Hash d4b7a6f268c8b8dd at the start and the end.
