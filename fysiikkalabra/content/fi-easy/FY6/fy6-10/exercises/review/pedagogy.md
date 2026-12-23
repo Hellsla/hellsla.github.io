@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: edb64cc625d1f829
+CONTENT-HASH: 541078c72d7df091
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/fi-easy/FY6/fy6-10/exercises/exercises.json (10-20, correct choice feedback): "yli $3$" is loose (the limit is about 3,2) and the object is missing - "Kerroin $8{,}2$ on yli $\sqrt{10} \approx 3{,}2$, joten suuruusluokka pyöristetään ylöspäin."
+- content/fi-easy/FY6/fy6-10/exercises/exercises.json (10-20, reason 1 feedback): "eikä se vastaa mitään vaihtoehtoa" - drop the clause.
+- content/fi-easy/FY6/fy6-10/exercises/exercises.json (10-14, capture stage-exercises-390): a lone full stop starts the line after the displayed $k$ - end the sentence before the formula or keep $k$ inline.
 
 ## Checked
-- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
-- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
-- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
-- Round 2: fy6-10-L3-01 (value 0) now adds the unit check for a very small number (e.g. a result left in newtons); same meaning as the fi hint, answer not given.
-- Hash unchanged at start and end.
+- New sentence on 10-20 agrees with F = 8,2e-8 N, order 1e-7 N.
+- 10-6 option figures at 390 px: legible, each matches its own option, none marks the right one.
+- 10-18 graph: readable, charges not written, task solvable.
+- 10-19 graph: curves A and B labelled; needed readings visible, answer not shown.
+- Level 2 captures and core tasks at 390 px: no clipping.

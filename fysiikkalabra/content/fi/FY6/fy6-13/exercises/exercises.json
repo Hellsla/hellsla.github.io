@@ -194,7 +194,7 @@
         },
         {
           "text": "$10^{0}\\,\\text{J}$",
-          "feedback": "Virhe: $100\\,\\mu\\text{F}$ on muunnettu väärin, $10^{-5}\\,\\text{F}$ eikä $10^{-4}\\,\\text{F}$ (kymmenen kertaa liian pieni). Silloin $W = \\tfrac{1}{2} \\cdot 10^{-5}\\,\\text{F} \\cdot (300\\,\\text{V})^2$ eli $0{,}45\\,\\text{J}$. Muista $1\\,\\mu\\text{F} = 10^{-6}\\,\\text{F}$, joten $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
+          "feedback": "Jos sait $4{,}5\\,\\text{J}$, lasku on oikein, mutta kerroin $4{,}5$ on yli $3$, joten suuruusluokka on $10^{1}\\,\\text{J}$. Jos sait $0{,}45\\,\\text{J}$, muunsit kapasitanssin väärin: $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
         },
         {
           "text": "$10^{1}\\,\\text{J}$",

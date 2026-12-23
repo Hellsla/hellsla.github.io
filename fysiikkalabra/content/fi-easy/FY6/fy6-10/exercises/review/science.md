@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: edb64cc625d1f829
+CONTENT-HASH: 541078c72d7df091
 
 ## Blocking
 
 ## Polish
+- content/fi-easy/FY6/fy6-10/exercises/exercises.json:348 — L2-11: the rounding rule "yli 3" appears only in the feedback, not in the task text. The answer does not depend on it (8,2 rounds up by any common rule) — state the rule in the task, as fy5-3-L1-12 does.
 
 ## Checked
-- Tiiviste edb64cc625d1f829 alussa ja lopussa.
-- Rajaus: vain commitin 91f30cc2 `mistakes`-vihjeet nykyisine korjauksineen. Paketin muut erot kuuluvat pohjana olevaan pull requestiin, jonka toinen istunto arvioi; niitä ei arvioitu tässä.
-- Yksi skripti: kaikki 17 vihjearvoa, niiden tehtävät, järjestys, vastaukset ja toleranssit ovat samat kuin suomenkielisessä sarjassa, samoin näiden tehtävätekstien luvut. Suomenkielinen science-arvio laski arvot uudelleen (PASS nykyisellä tiivisteellä); tässä niitä ei laskettu uudelleen.
-- Yksikään vihjearvo ei ole hyväksytyn vastauksen alueella.
-- Jokainen palaute luettiin suomenkielisen palautteen ja tämän sarjan tehtävätekstin rinnalla: fysiikka, yksiköt ja termit pitävät ja vastaavat toisiaan.
-- L3-01 (korjattu): 0 mN; voimat ovat tässä samaan suuntaan, ja yksikkövihje sopii myös newtoneina annettuun pieneen lukuun.
-- L1-02: vakion k yksikössä on metri; arvo on senttimetrien neliöllä laskettu. L2-03: varaus siirtyy kosketuksessa ja jakautuu tasan (tehtävä sanoo pallot samanlaisiksi).
-- L3-04: 7,293 cm on varausten välissä, missä voimat ovat samaan suuntaan. L3-05: 20,44 nC käyttää vain toisen langan poikkeamaa.
+- The changed feedback of L2-11, in the context of the whole task and its solution.
+- Recomputed with $k = 8{,}988\cdot10^{9}$, $e = 1{,}602\cdot10^{-19}\,\text{C}$, $r = 5{,}3\cdot10^{-11}\,\text{m}$: $F = 8{,}21\cdot10^{-8}\,\text{N}$; the coefficient 8,2 is over 3, so $10^{-7}\,\text{N}$ is right.
+- The same rule gives the stated decade of every distractor: $8{,}2\cdot10^{-12}$ → $10^{-11}$, $8{,}2\cdot10^{-10}$ → $10^{-9}$, $8{,}2\cdot10^{-4}$ → $10^{-3}\,\text{N}$; exactly one option is correct.
+- The new sentence agrees with the task's answer and with the solution, whose range $6{,}4\ldots9{,}2\cdot10^{-8}\,\text{N}$ also rounds up.
+- The new sentence is the same as in the Finnish exercise.
+- Hash the same at the start and the end.

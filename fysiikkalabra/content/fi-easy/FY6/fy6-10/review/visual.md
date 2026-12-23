@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2c42dfb495b62892
+CONTENT-HASH: 46bce4243738271e
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim-390 — the lower edge of the new room-gradient strip ends in a faint shadow right above the graph; subtle but it makes the canvas look slightly split in two. Optional: weaken the shadow.
-- [Minor] fig-2..5 at 390 px — option-figure labels are small (carried over, teacher-approved).
+(none)
 
 ## Checked
-- Delta (sim.js, canvas drawing only): opened docs/audits/2026-12-19-sim-grafiikka-fy6/fy6-10-ennen-jalkeen.png (before/after at 360, 390, 1280 px, three states), review/shots/fy6-10-sim-390.png and fy6-10-lab-1280.png.
-- Same layout, labels, axes, ticks, units and data points before and after; no clipping or overflow. Force arrows stay red with the white edge and a sharp head; the length is still readable, and the break mark on long arrows is intact.
-- The present-reading point is now a shaded ball with a halo and is clearly distinct from the black recorded points. Spheres (shaded tint, dark rim, plus/minus signs) are still legible, the field lines and the +/- colours are unchanged, and the bench and glass stands are fine. The warm background does not reduce contrast of the labels.
-- Hash was the same at the start and at the end.
+- Delta: opened fy6-10-top-390 and fy6-10-stage-herata-390. The new hook wording ("joka ei ole varautunut") reads naturally, matches between heading question and Pohdinta, and wraps cleanly; opening illustration intact.
+- The changed model-answer sentence (equal negative charge) is hidden until an answer is given: judged from the diff/source only; its maths is unchanged.
+- Unchanged figures, simulation and exercises not re-reviewed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

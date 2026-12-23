@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7c2a48b9643ae58e
+CONTENT-HASH: 84919f4dac6d2810
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/fi/FY6/fy6-10/exercises/exercises.json:418 (fy6-10-L3-01) — a student who answers in newtons reads "Voimat eivät kumoa toisiaan" first — put the sentence "Jos sait hyvin pienen luvun, tarkista yksikkö: vastaus kysytään millinewtoneina." first
+- content/fi/FY6/fy6-10/exercises/exercises.json:348 — "Kerroin $8{,}2$ on yli $3$" ei kerro, miksi raja on 3, ja opiskelija voi odottaa rajaa 5. — "Suuruusluokassa pyöristyksen raja on noin $3$ ($\sqrt{10} \approx 3{,}2$). Kerroin $8{,}2$ ylittää sen, joten pyöristetään ylöspäin."
+- content/fi/FY6/fy6-10/exercises/solutions.md:282 — ratkaisu siirtyy arvosta $8{,}2 \cdot 10^{-8}\,\text{N}$ suuruusluokkaan $10^{-7}\,\text{N}$ sanomatta pyöristyssääntöä. — lisää sama virke Vastaus-kohtaan.
+- content/fi/FY6/fy6-10/exercises/exercises.json:360 — "eikä se vastaa mitään vaihtoehtoa" paljastaa vastauksen poissulkemalla (edellisen kierroksen huomio). — poista lauseen loppu.
 
 ## Checked
-- Commit 91f30cc2 only: 17 hints in 13 tasks; other packet differences belong to the base pull request and were not reviewed.
-- Each hint value traces to a plausible student slip that the hint addresses.
-- No hint states the answer; each points to a quantity, unit, step or relation to check.
-- No hint value is close to the accepted answer or collides with a different hint.
-- Finnish is understandable for upper secondary students.
-- Round 2: the fy6-10-L3-01 zero hint also catches answers given in newtons (within 0,02 of 0); the added unit sentence serves them.
+- Delta: the new feedback sentence is correct and in good Finnish.
+- Slope reading in solutions.md from a far point of the fitted line (11,0 mN : 2000 m^-2) is easy to follow.
+- Option figures of L1-06 read at 360 px (charges as signs, labelled rod and wool).
+- Graph figures (F-r points, pairs A and B) read in the captures; labels beside colour.

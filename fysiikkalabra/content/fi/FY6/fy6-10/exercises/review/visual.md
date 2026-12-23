@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7c2a48b9643ae58e
+CONTENT-HASH: 84919f4dac6d2810
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] exercises.json fy6-10-L1-02 (value 0,0002107) — the constant is plain text, "Vakio k" — write "Vakio $k$".
+(none)
 
 ## Checked
-- Round 2: the changed hint fy6-10-L3-01 (value 0) in the recaptured sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-10-1.png (390 px): renders, wraps without clipping or overflow, meaning clear.
-- The other hints of this set are unchanged since round 1, where all were inspected on this sheet's previous capture.
-- Scope limited by the caller to the wrong-answer hints; differences from the base pull request were not judged. Standard page captures not opened (hints do not show in them).
+- Delta: fig-11..14 and 17-390, open-exercises-L2-1280 (the 10-19 graph pages and the whole level), open-exercises-L3-1280-1..9, open-tarkista-1280-1..4, my own 390 px shots of the preview page: L2-11 with the 10^-7 N feedback opened (not in the packet captures) and the L2-05 graph-reading solution. New sentences and chain render cleanly, no clipping.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

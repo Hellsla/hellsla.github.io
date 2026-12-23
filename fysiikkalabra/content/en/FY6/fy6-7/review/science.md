@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b5300fc7e565f2a7
+CONTENT-HASH: 64bd8cd4eeaff30a
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- batch delta review: 0.060 kW x 5.0 h = 0.30 kWh; 10.8 MJ : 3.6 MJ/kWh = 3.0 kWh; P = 115 W, E = 0.23 kWh (all recomputed, sig figs right).
+- batch delta review: the mains paragraph. $P = UI$ is stated for heating devices; for motors and electronics it is called an estimate and the current can be larger than $P : U$, which is right (power factor below one). 2000 W : 230 V = 8.70 A recomputed. The paragraph agrees with the Finnish lesson and with the summary ("heating device"). The hero and kWh pictures were viewed: they show the devices and the 1 kW, 1 h, 1 kWh idea as described.

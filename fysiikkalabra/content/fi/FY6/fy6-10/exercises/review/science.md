@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7c2a48b9643ae58e
+CONTENT-HASH: 84919f4dac6d2810
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Round 2. Hash 7c2a48b9643ae58e at start and end.
-- Blocking of round 1 fixed: the L3-01 hint (value 0, fires when |v| ≤ 0.02) now also tells a student with a very small number to check the unit, so the right force left in newtons (0,00072) gets the right advice; the part about directions stays true for 0. en and fi-easy are fixed the same way.
-- Since round 1 exercises.json differs only in that one hint text; solutions.md and answers.py are unchanged. The lines below are from round 1 and still hold.
-- Scope: only commit 91f30cc2 (the `mistakes` hints). The other differences in the packet come from the base pull request, which another session reviews; not judged here.
-- All 13 tasks with hints recomputed in one script from the task data: the right answer agrees with the key, and every hint value is what the described error gives.
-- No hint window reaches the right answer or the "Lähellä" band; en and fi-easy have the same values.
-- L2-01: 0,4045 is r² = 4,04·10⁻³ m² multiplied by 100, so "neliön" is right. L3-04: 7,293 cm lies between the charges, where both forces point the same way.
-- L3-05: 20,44 nC follows from r = L sin θ instead of 2L sin θ.
+- Delta only: the L2-11 feedback, the L2-05 solution text and the figure ids the packet lists.
+- L2-11: $F = 8{,}21\cdot10^{-8}\,\text{N}$ recomputed. The coefficient 8,2 is over 3 ($\sqrt{10} \approx 3{,}2$), so rounding up to $10^{-7}\,\text{N}$ is right.
+- L2-11: the same rule gives the other choices, $8{,}2\cdot10^{-12}$ (−11), $8{,}2\cdot10^{-10}$ (−9) and $8{,}2\cdot10^{-4}$ (−3). Exactly one choice is correct.
+- L2-05: a least-squares line through the origin gives $5{,}50\cdot10^{-6}\,\text{N}\cdot\text{m}^2$; the point (2000; 11,0) lies on it and gives $5{,}5\cdot10^{-6}$ and $q = 24{,}7\,\text{nC}$. The slope is read from the fitted line, and the origin is justified.
+- pick-wool figures (code): 0, 6 minus, 6 plus and 3 plus signs against the rod's 6 minus signs; each matches its choice, and only the equal positive one conserves charge.
+- check-graph: 8,99; 5,06; 3,24; 2,25 and 1,00 mN fit 30 nC charges.
+- ex-pari: 20·20 nC² and 20·80 nC² give 4,0 mN at 3,0 cm and 6,0 cm, so the answer 80 nC holds.
+- Hash the same at the start and at the end.

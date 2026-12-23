@@ -84,7 +84,7 @@ The scale of the vertical axis starts at $3.6\,\text{V}$ so that the small decre
   <line x1="399" y1="133.5" x2="399" y2="260.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <circle cx="146.5" cy="133.5" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
   <circle cx="399" cy="260.5" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <foreignObject x="198" y="143" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta I = 0.50\,\text{A}$</span></div></foreignObject>
+  <foreignObject x="233" y="101" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta I = 0.50\,\text{A}$</span></div></foreignObject>
   <foreignObject x="411" y="182.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\Delta U = -0.60\,\text{V}$</span></div></foreignObject>
   <circle cx="96" cy="108.5" r="6.5" fill="#ffffff" stroke="#1f2933" stroke-width="2.5"/>
   <foreignObject x="112" y="72" width="130" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E = 4.60\,\text{V}$</div></foreignObject>
@@ -143,7 +143,7 @@ Warming also changes $R_\text{int}$ during the measurement (usually it makes it 
 *Conclusion.* The effect of the creep ($0.06\,\Omega$) is of the same order of magnitude as that of the scatter ($0.08\,\Omega$), so $R_\text{int}$ is about $1.1\ldots1.2\,\Omega$. The value $1.2\,\Omega$ is rather an upper limit, because the systematic error increases it.
 
 ### Hyväksytään myös
-- In part a the vertical axis of the graph may start from zero as long as the points and $E$ can be distinguished; then the line may also be extended to the horizontal axis, where $I_\text{sc} = \dfrac{E}{R_\text{int}} \approx 3.8\,\text{A}$.
+- In part a the vertical axis of the graph may start from zero as long as the points and $E$ can be distinguished; then the line may also be extended to the horizontal axis, where $I_\text{sc} = \tfrac{E}{R_\text{int}} \approx 3.8\,\text{A}$.
 - In part b a slope reading of $-1.1\ldots-1.3\,\text{V/A}$ (answer $R_\text{int}$ about $1.1\ldots1.3\,\Omega$) and a source voltage of $4.5\ldots4.7\,\text{V}$ are accepted. A fit made with a calculator or a spreadsheet is also accepted.
 - In part d the uncertainty may also be estimated by fitting the extreme lines and reading their slopes.
 
@@ -212,12 +212,12 @@ The fuse is chosen to protect the weakest part of the circuit, the cable: its ra
 The resistances of the lamps were calculated from the rated values, so the result is an estimate.
 
 ### Hyväksytään myös
-- Part a may be calculated from the rated currents of the lamps $I = \dfrac{P}{U}$ and the resistances $R = \dfrac{U}{I}$, as long as the results are the same: $2.0\,\text{A}$ and $1.0\,\text{A}$, $6.0\,\Omega$ and $12\,\Omega$.
+- Part a may be calculated from the rated currents of the lamps $I = \tfrac{P}{U}$ and the resistances $R = \tfrac{U}{I}$, as long as the results are the same: $2.0\,\text{A}$ and $1.0\,\text{A}$, $6.0\,\Omega$ and $12\,\Omega$.
 - In part b the voltage of the lamp may also be calculated directly as $U_\text{L} = R_\text{par} I = 4.0\,\Omega \cdot 2.5\,\text{A}$.
 - In part d the voltage of the lamps ($8.6\,\text{V}$) may also be calculated and it may be stated that the lamps shine dimmer than before.
 
 ### Yleisiä virheitä
-- The resistances of the lamps are calculated with the formula $R = \dfrac{P}{U}$ or $R = \dfrac{U}{P}$.
+- The resistances of the lamps are calculated with the formula $R = \tfrac{P}{U}$ or $R = \tfrac{U}{P}$.
 - The resistance of the parallel connection is calculated as the sum $6.0\,\Omega + 12\,\Omega$, or the reciprocal obtained is not converted back ($\tfrac{1}{4.0\,\Omega} = 0.25\,\text{S}$ is written as a resistance $0.25\,\Omega$).
 - The whole voltage of the battery bank, $12.0\,\text{V}$, is taken as the voltage of the lamps, and the voltage drop in the cable is forgotten.
 - In part c it is concluded that lamp A does not change at all because it is in parallel: it is forgotten that the cable is in series.
@@ -284,7 +284,7 @@ This is part of the reason why the spray widens after the nozzle.
 
 ### Hyväksytään myös
 - In part a the strength of the field may be given in the unit $\text{kV/m}$: $300\,\text{kV/m}$.
-- Part b may also be solved through the acceleration: $a = \dfrac{F}{m} = 450\,\text{m/s}^2$ and $v = \sqrt{2 a d}$, as long as the solution is based on the force of part a and the distance $0.20\,\text{m}$.
+- Part b may also be solved through the acceleration: $a = \tfrac{F}{m} = 450\,\text{m/s}^2$ and $v = \sqrt{2 a d}$, as long as the solution is based on the force of part a and the distance $0.20\,\text{m}$.
 
 ### Yleisiä virheitä
 - The potential difference $60\,\text{kV}$ is substituted in kilovolts, so the field comes out wrong by a factor of a thousand.
@@ -297,22 +297,22 @@ This is part of the reason why the spray widens after the nozzle.
 
 ### a)
 **Given:** $C = 330\,\mu\text{F}$ and $U = 300\,\text{V}$
-**Find:** the energy $E$ stored in the capacitor before the flash
+**Find:** the energy $W$ stored in the capacitor before the flash
 **Principle:** Energy is stored in a charged capacitor, because charge has been moved onto its plates against the voltage. The energy depends on the capacitance and the square of the voltage.
-**Formula:** $E = \dfrac{1}{2} C U^2$
+**Formula:** $W = \dfrac{1}{2} C U^2$
 **Conversions:** $330\,\mu\text{F} = 330 \cdot 10^{-6}\,\text{F}$
-**Substitution:** $E = \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot (300\,\text{V})^2 = \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot 90\,000\,\text{V}^2 = 14.85\,\text{J}$
-**Answer:** $E \approx 14.9\,\text{J}$ ($14.85\,\text{J}$), three significant figures, because the voltage $300\,\text{V}$ and the capacitance $330\,\mu\text{F}$ are given to three significant figures.
+**Substitution:** $W = \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot (300\,\text{V})^2 = \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot 90\,000\,\text{V}^2 = 14.85\,\text{J}$
+**Answer:** $W \approx 14.9\,\text{J}$ ($14.85\,\text{J}$), three significant figures, because the voltage $300\,\text{V}$ and the capacitance $330\,\mu\text{F}$ are given to three significant figures.
 **Reasonableness:** The energy is of the order of ten joules, as in the capacitor of a small flash unit. If this energy were used to lift an object of mass $1.0\,\text{kg}$, it would rise about $1.5\,\text{m}$.
 
 ### b)
 **Given:** $C = 330\,\mu\text{F}$, the voltage before the flash $U_1 = 300\,\text{V}$ and after it $U_2 = 220\,\text{V}$
-**Find:** the energy $\Delta E$ transferred to the flash, its fraction of the stored energy and the reason for the size of the fraction
+**Find:** the energy $\Delta W$ transferred to the flash, its fraction of the stored energy and the reason for the size of the fraction
 **Principle:** The energy transferred to the flash is the change in the energy of the capacitor: it is the energy before the flash minus the energy after the flash. The voltage is squared in the energy formula, so each energy is calculated separately; the change in voltage $\Delta U$ alone is not enough.
-**Formula:** $$\begin{aligned} E_1 &= \dfrac{1}{2} C U_1^2 \\ E_2 &= \dfrac{1}{2} C U_2^2 \\ \Delta E &= E_1 - E_2 \\ &= \dfrac{1}{2} C U_1^2 - \dfrac{1}{2} C U_2^2 \\ \text{fraction} &= \dfrac{\Delta E}{E_1} \end{aligned}$$
+**Formula:** $$\begin{aligned} W_1 &= \dfrac{1}{2} C U_1^2 \\ W_2 &= \dfrac{1}{2} C U_2^2 \\ \Delta W &= W_1 - W_2 \\ &= \dfrac{1}{2} C U_1^2 - \dfrac{1}{2} C U_2^2 \\ \text{fraction} &= \dfrac{\Delta W}{W_1} \end{aligned}$$
 **Conversions:** $330\,\mu\text{F} = 330 \cdot 10^{-6}\,\text{F}$
-**Substitution:** $E_1 = 14.85\,\text{J}$ and $$\begin{aligned} E_2 &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot (220\,\text{V})^2 \\ &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot 48\,400\,\text{V}^2 \\ &= 7.99\,\text{J} \end{aligned}$$, so $$\begin{aligned} \Delta E &= 14.85\,\text{J} - 7.99\,\text{J} \\ &= 6.86\,\text{J} \end{aligned}$$. The fraction is $\dfrac{6.86\,\text{J}}{14.85\,\text{J}} = 0.46$.
-**Answer:** The energy transferred to the flash was $\Delta E \approx 6.86\,\text{J}$, about $46.2\,\%$ of the stored energy, three significant figures as in the initial data.
+**Substitution:** $W_1 = 14.85\,\text{J}$ and $$\begin{aligned} W_2 &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot (220\,\text{V})^2 \\ &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot 48\,400\,\text{V}^2 \\ &= 7.99\,\text{J} \end{aligned}$$, so $$\begin{aligned} \Delta W &= 14.85\,\text{J} - 7.99\,\text{J} \\ &= 6.86\,\text{J} \end{aligned}$$. The fraction is $\dfrac{6.86\,\text{J}}{14.85\,\text{J}} = 0.46$.
+**Answer:** The energy transferred to the flash was $\Delta W \approx 6.86\,\text{J}$, about $46.2\,\%$ of the stored energy, three significant figures as in the initial data.
 **Reasonableness:** The voltage decreased by only $\dfrac{80\,\text{V}}{300\,\text{V}} \approx 27\,\%$, but $46.2\,\%$ of the energy was transferred, because energy is proportional to the square of the voltage: $1 - \left(\dfrac{220}{300}\right)^2 = 0.46$. The transferred energy is smaller than the initial energy, as it should be.
 
 ### c)
@@ -343,9 +343,9 @@ The current decreases as the capacitor discharges, but the initial current is en
 The calculated current is an idealised order-of-magnitude estimate and not a description of a real electric shock: the resistance of the body varies, for example with the moisture of the skin, and the current decreases as the capacitor discharges.
 
 ### Hyväksytään myös
-- In part a the energy may also be calculated with the formula $E = \dfrac{1}{2} Q U$, where $Q = C U = 0.099\,\text{C}$.
-- In part b the fraction may be calculated directly from the ratio of the voltages, $1 - \left(\dfrac{U_2}{U_1}\right)^2$.
-- In part c the result may also be calculated as the ratio of charge and time without a separate calculation of $\Delta Q$: $I = \dfrac{C\,\Delta U}{\Delta t}$.
+- In part a the energy may also be calculated with the formula $W = \tfrac{1}{2} Q U$, where $Q = C U = 0.099\,\text{C}$.
+- In part b the fraction may be calculated directly from the ratio of the voltages, $1 - \left(\tfrac{U_2}{U_1}\right)^2$.
+- In part c the result may also be calculated as the ratio of charge and time without a separate calculation of $\Delta Q$: $I = \tfrac{C\,\Delta U}{\Delta t}$.
 
 ### Yleisiä virheitä
 - The capacitance is substituted in microfarads without multiplying it by $10^{-6}$.

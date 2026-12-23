@@ -183,7 +183,7 @@ Akkuun pitää varastoida $20\,\text{kWh}$. Hyötysuhde on $0{,}90$ ja latausteh
 $t = \tfrac{W_\text{akku}}{\eta P}$. Sijoitus: $\tfrac{20\,\text{kWh}}{0{,}90 \cdot 5{,}0\,\text{kW}} \approx 4{,}4\,\text{h}$.
 ```
 
-Luvussa oletetaan, että latauslaitteen virta ja jännite ovat samanvaiheiset eli tehokerroin on likimain yksi. Silloin yksivaiheisen laitteen teho on $P = UI$. Tasaisesti kuormitetussa kolmivaihejärjestelmässä, jossa laite ottaa jokaisesta vaihejohtimesta saman virran, kokonaisteho on tässä mallissa
+Tässä luvussa latauslaitteen teho lasketaan samoin kuin tasajännitteellä. Silloin yksivaiheisen laitteen teho on $P = UI$. Tasaisesti kuormitetussa kolmivaihejärjestelmässä, jossa laite ottaa jokaisesta vaihejohtimesta saman virran, kokonaisteho on tässä mallissa
 ```latex
 P = 3UI
 ```

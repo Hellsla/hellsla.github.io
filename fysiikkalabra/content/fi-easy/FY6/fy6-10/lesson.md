@@ -1,6 +1,6 @@
 # Sähkövaraus ja Coulombin laki
 
-> **Miksi** villapaitaan hierottu ilmapallo jää kiinni seinään, vaikka seinässä ei ole sähkövarausta?
+> **Miksi** villapaitaan hierottu ilmapallo jää kiinni seinään, vaikka seinä ei ole varautunut?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: huoneen vaalea seinä, jossa sininen ilmapallo pysyy kiinni seinässä ilman teippiä, ja sen naru roikkuu alas. Vasemmalla pöydällä on muovikampa, jota kohti pienet paperisilpun palat nousevat pöydältä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

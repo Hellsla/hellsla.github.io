@@ -485,7 +485,7 @@
       "type": "choice",
       "layout": "figures",
       "title": "1. Concept",
-      "prompt": "An electron is at rest between two horizontal plates. The upper plate is positive and the lower one negative. In which directions do the electric field of the plates and the electric force on the electron point?",
+      "prompt": "An electron is released from rest between two horizontal plates. The upper plate is positive and the lower one negative. In which directions do the electric field of the plates and the electric force on the electron point?",
       "choices": [
         {
           "text": "The field points down, but the force points up towards the positive plate.",
