@@ -196,7 +196,8 @@ def extras(b, tmp, url, shots):
     folder = ROOT / "content/fi/FY3/fy3-5"
     deck = {"id": "koe", "title": "Koe", "slides": [
         {"type": "teoria", "id": "a", "title": "Pelkkää tekstiä", "left": [{"p": "Lämpö siirtyy kuumemmasta kylmempään."}, {"math": "Q = cm\\Delta T", "main": True}]},
-        {"type": "ennusta", "id": "b", "title": "Kumpi?", "left": [{"options": [{"text": "Vesi lämpenee nopeammin"}, {"text": "Öljy lämpenee nopeammin", "right": True}]}, {"p": "**B**: pienempi $c$."}]}]}
+        {"type": "ennusta", "id": "b", "title": "Kumpi?", "left": [{"options": [{"text": "Vesi lämpenee nopeammin"}, {"text": "Öljy lämpenee nopeammin", "right": True}]}, {"p": "**B**: pienempi $c$."}]},
+        {"type": "ennusta", "id": "c", "title": "Sivupalsta", "left": [{"options": [{"text": "Yksi"}, {"text": "Kaksi", "right": True}, {"text": "Kolme"}]}, {"p": "**B**."}], "right": [{"p": "Sivussa."}]}]}
     dest = pathlib.Path(tmp) / "kalvot"
     (dest / "koe.html").write_text(ok.deck_html(deck, None, "fi"))
     (dest / "fy3-5-sim.html").write_text(ok.sim_page({"title": "FY3"}, folder, ok.courses.meta_of(folder), "fi"))
@@ -214,6 +215,9 @@ def extras(b, tmp, url, shots):
     m = pg.evaluate(MEASURE); check("text options: nothing clipped, readable", not m["out"] and not m["small"], m)
     check("text options: the right card is marked on the answer's step", pg.evaluate("getComputedStyle(document.querySelector('#b li[data-right]')).boxShadow") != "none")
     if shots: pg.screenshot(path=str(pathlib.Path(shots) / "extra-ennusta.png"))
+    pg.evaluate("kalvot.show(2, true)"); pg.wait_for_timeout(600)
+    check("options beside a side column: the right card is marked on the answer's step", pg.evaluate("getComputedStyle(document.querySelector('#c li[data-right]')).boxShadow") != "none")
+    check("three cards stand in three columns", pg.evaluate("getComputedStyle(document.querySelector('#c .opts')).gridTemplateColumns.split(' ').length") == 3)
     pg.set_viewport_size({"width": 1880, "height": 975})
     pg.goto(url + "fy3-5-sim.html")
     try: pg.locator("#sim-root canvas").first.wait_for(timeout=20000); pg.wait_for_timeout(800); loaded = True
