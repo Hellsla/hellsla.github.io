@@ -28,5 +28,14 @@
  "laskuri": "laskuri",
  "Kuvaaja mittakaavassa: läpi päässeen gammasäteilyn osuus I per I nolla esteen paksuuden d funktiona, paksuus nollasta 25 millimetriin. Cesium-137:n gammasäteily, kapea säde. Lyijyssä osuus puolittuu jokaisen 5,5 millimetrin kerroksen jälkeen: 5,5 millimetrin kohdalla puolet, 11 millimetrin kohdalla neljäsosa ja 16,5 millimetrin kohdalla kahdeksasosa. Alumiinissa osuus laskee hitaasti ja on 25 millimetrin kohdalla noin 0,6.": "Kuvaaja mittakaavassa: läpi päässyt osuus gammasäteilystä, eli I jaettuna I nollalla, esteen paksuuden d funktiona. Paksuus on nollasta 25 millimetriin. Säteily on cesium-137:n gammasäteilyä, ja se on kapea säde. Lyijyssä läpi päässyt osuus puolittuu jokaisen 5,5 millimetrin kerroksen jälkeen. Kohdassa 5,5 millimetriä osuus on puolet, kohdassa 11 millimetriä neljäsosa ja kohdassa 16,5 millimetriä kahdeksasosa. Alumiinissa osuus pienenee hitaasti. Kohdassa 25 millimetriä se on noin 0,6.",
  "Kuvaaja mittakaavassa: gammasäteilyn nettopulssitaajuus pulsseina minuutissa tuntemattoman aineen levyjen takana levyjen kokonaispaksuuden d funktiona, paksuus nollasta 48 millimetriin, ruudukon väli 2 millimetriä ja 50 pulssia minuutissa. Ilman levyjä pulssitaajuus on 800 pulssia minuutissa, ja käyrä laskee yhä loivemmin.": "Kuvaaja mittakaavassa: gammasäteilyn pulssitaajuus ilman taustasäteilyä, pulsseina minuutissa. Säteily kulkee tuntemattoman aineen levyjen läpi. Vaaka-akselilla on levyjen yhteispaksuus d nollasta 48 millimetriin. Ruudukon viivat ovat 2 millimetrin välein vaakasuunnassa ja 50 pulssin välein pystysuunnassa. Ilman levyjä pulssitaajuus on 800 pulssia minuutissa. Käyrä laskee koko ajan, mutta yhä loivemmin.",
- "pulssia": "pulssia"
+ "pulssia": "pulssia",
+ "Kolme tapaa, joilla fotoni vuorovaikuttaa aineen kanssa, allekkain; periaatekuvat. Valosähköisessä absorptiossa fotoni tulee atomin elektroniin, häviää kokonaan, ja elektroni lähtee. Comptonin sironnassa fotoni tulee elektroniin, elektroni lähtee yhteen suuntaan ja pienempienerginen, pidempiaaltoinen fotoni toiseen. Parinmuodostuksessa fotoni tulee ytimen lähelle ja muuttuu elektroniksi ja positroniksi; fotonin energian on oltava vähintään 1,022 MeV.": "Kuvassa on allekkain kolme tapaa, joilla fotoni vuorovaikuttaa aineen kanssa. Kuvat ovat periaatekuvia. Valosähköisessä absorptiossa fotoni tulee atomin elektroniin ja häviää kokonaan, ja elektroni lähtee. Comptonin sironnassa fotoni tulee elektroniin. Elektroni lähtee yhteen suuntaan ja fotoni toiseen suuntaan. Lähtevällä fotonilla on pienempi energia ja pidempi aallonpituus. Parinmuodostuksessa fotoni tulee ytimen lähelle ja muuttuu elektroniksi ja positroniksi. Fotonin energian on oltava vähintään 1,022 MeV.",
+ "Valosähköinen absorptio": "Valosähköinen absorptio",
+ "fotoni": "fotoni",
+ "fotoni häviää": "fotoni häviää",
+ "Comptonin sironta": "Comptonin sironta",
+ "pienempienerginen fotoni": "pienempienerginen fotoni",
+ "Parinmuodostus": "Parinmuodostus",
+ "ydin": "ydin",
+ "MeV": "MeV"
 }

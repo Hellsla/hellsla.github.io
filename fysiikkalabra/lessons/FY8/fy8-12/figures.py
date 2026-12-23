@@ -263,8 +263,87 @@ def hero():
     return f.svg()
 
 
+# ---- the three interactions of a photon in matter (Teoria, "Fotonin kolme vuorovaikutusta aineessa")
+def tk_add_poly(f, pts, color, w=3, dash=None):
+    d = f' stroke-dasharray="{dash}"' if dash else ""
+    f.add('<polyline points="' + " ".join(f"{n(a)},{n(b)}" for a, b in pts)
+          + f'" fill="none" stroke="{color}" stroke-width="{w}" stroke-linejoin="round" stroke-linecap="round"{d}/>')
+
+
+def tk_head(f, x, y, ang, color, s=11):
+    a = math.radians(ang); u = (math.cos(a), -math.sin(a)); p = (-u[1], u[0])
+    pts = [(x + u[0] * s, y + u[1] * s), (x - u[0] * s + p[0] * s * .8, y - u[1] * s + p[1] * s * .8),
+           (x - u[0] * s - p[0] * s * .8, y - u[1] * s - p[1] * s * .8)]
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts) + " Z", color)
+
+
+def tk_photon(f, x0, y0, x1, y1, color, lam=22.0, amp=8.0):
+    """Aaltoviiva ja nuolenpää: fotoni. Pidempi lam = pienempi energia."""
+    L = math.hypot(x1 - x0, y1 - y0); u = ((x1 - x0) / L, (y1 - y0) / L); p = (-u[1], u[0])
+    end = L - 18
+    cyc = max(1, round(end / lam)); l = end / cyc
+    pts = []
+    for i in range(int(end) + 1):
+        s = min(i, end); o = amp * math.sin(2 * math.pi * s / l)
+        pts.append((x0 + u[0] * s + p[0] * o, y0 + u[1] * s + p[1] * o))
+    tk_add_poly(f, pts + [(x0 + u[0] * end, y0 + u[1] * end)], color, 3)
+    tk_head(f, x1 - u[0] * 10, y1 - u[1] * 10, math.degrees(math.atan2(-u[1], u[0])), color)
+
+
+def tk_particle(f, x, y, sign):
+    col, fill = (COLD, COLD_LIGHT) if sign == "-" else (HOT, HOT_LIGHT)
+    f.circle(x, y, 13, fill, col, 3)
+    f.line(x - 6, y, x + 6, y, INK, 3)
+    if sign == "+": f.line(x, y - 6, x, y + 6, INK, 3)
+
+
+def tk_nucleus(f, x, y):
+    for dx, dy, c in ((-9, -6, HOT_LIGHT), (8, -8, ALUMINIUM), (0, 2, HOT_LIGHT), (-8, 9, ALUMINIUM), (10, 7, HOT_LIGHT)):
+        f.circle(x + dx, y + dy, 9, c, IRON, 2)
+
+
+def vuorovaikutukset():
+    f = Fig("fy812-vuorovaikutukset", 700, "Kolme tapaa, joilla fotoni vuorovaikuttaa aineen kanssa, allekkain; periaatekuvat. "
+            "Valosähköisessä absorptiossa fotoni tulee atomin elektroniin, häviää kokonaan, ja elektroni lähtee. Comptonin "
+            "sironnassa fotoni tulee elektroniin, elektroni lähtee yhteen suuntaan ja pienempienerginen, pidempiaaltoinen "
+            "fotoni toiseen. Parinmuodostuksessa fotoni tulee ytimen lähelle ja muuttuu elektroniksi ja positroniksi; "
+            "fotonin energian on oltava vähintään 1,022 MeV.")
+
+    def title(y, t): f.tex(12, y, t, "start")
+
+    title(20, r"\text{Valosähköinen absorptio}")
+    f.circle(300, 122, 58, "#f0f1f3", IRON, 2); tk_nucleus(f, 300, 122)
+    tk_photon(f, 24, 84, 328, 84, HEAT)
+    tk_particle(f, 344, 84, "-"); f.arrow(358, 72, 460, 30 + 8, COLD, 4, 15)
+    f.tex(24, 56, r"\text{fotoni}", "start", HEAT)
+    f.tex(470, 50, r"e^-", "start", COLD)
+    f.tex(400, 158, r"\text{fotoni häviää}", "start", MUTED)
+    f.line(12, 208, 588, 208, RULE, 1.5, "6 6")
+
+    title(236, r"\text{Comptonin sironta}")
+    tk_photon(f, 24, 340, 282, 340, HEAT)
+    tk_particle(f, 300, 340, "-")
+    f.arrow(312, 350, 430, 408, COLD, 4, 15)
+    tk_photon(f, 310, 328, 480, 260, HEAT, 38)
+    f.tex(24, 310, r"\text{fotoni}", "start", HEAT)
+    f.tex(438, 420, r"e^-", "start", COLD)
+    f.tex(590, 236, r"\text{pienempienerginen fotoni}", "end", HEAT)
+    f.line(12, 448, 588, 448, RULE, 1.5, "6 6")
+
+    title(476, r"\text{Parinmuodostus}")
+    tk_nucleus(f, 300, 590)
+    tk_photon(f, 24, 568, 286, 568, HEAT)
+    f.arrow(296, 566, 440, 512, COLD, 4, 15); tk_particle(f, 458, 505, "-")
+    f.arrow(318, 576, 440, 634, HOT, 4, 15); tk_particle(f, 458, 643, "+")
+    f.tex(24, 536, r"\text{fotoni}", "start", HEAT)
+    f.tex(480, 505, r"e^-", "start", COLD); f.tex(480, 643, r"e^+", "start", HOT)
+    f.tex(300, 626, r"\text{ydin}", "middle", IRON)
+    f.tex(24, 676, r"E \geq 2 m_\text{e} c^2 = 1{,}022\,\text{MeV}", "start")
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "energia": energia, "jaljet": jaljet, "lapaisy": lapaisy, "gm": gm, "vaimeneminen": vaimeneminen,
-           "tuntematon": tuntematon}
+           "tuntematon": tuntematon, "vuorovaikutukset": vuorovaikutukset}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",
@@ -274,4 +353,5 @@ REUSE = {
     "gm": "reveals: how the GM tube works: window, gas, wire +, wall -, avalanche, counter",
     "vaimeneminen": "reveals: I/I0 = 1/2, 1/4, 1/8 at 5,5, 11 and 16,5 mm of lead; aluminium 0,6 at 25 mm",
     "tuntematon": "safe: net count rate behind an unknown material from 800 pulses/min, 0–48 mm on a 2 mm grid; d½ to be read off",
+    "vuorovaikutukset": "reveals: what goes in and comes out in the photoelectric effect, Compton scattering and pair production; 1,022 MeV",
 }

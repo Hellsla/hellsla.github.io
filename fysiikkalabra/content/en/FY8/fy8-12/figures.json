@@ -28,5 +28,14 @@
  "laskuri": "counter",
  "Kuvaaja mittakaavassa: läpi päässeen gammasäteilyn osuus I per I nolla esteen paksuuden d funktiona, paksuus nollasta 25 millimetriin. Cesium-137:n gammasäteily, kapea säde. Lyijyssä osuus puolittuu jokaisen 5,5 millimetrin kerroksen jälkeen: 5,5 millimetrin kohdalla puolet, 11 millimetrin kohdalla neljäsosa ja 16,5 millimetrin kohdalla kahdeksasosa. Alumiinissa osuus laskee hitaasti ja on 25 millimetrin kohdalla noin 0,6.": "Graph to scale: the fraction I over I zero of the gamma radiation that has got through as a function of the barrier thickness d, thickness from zero to 25 millimetres. Gamma radiation of caesium-137, narrow beam. In lead the fraction halves after every 5.5 millimetre layer: a half at 5.5 millimetres, a quarter at 11 millimetres and an eighth at 16.5 millimetres. In aluminium the fraction falls slowly and is about 0.6 at 25 millimetres.",
  "Kuvaaja mittakaavassa: gammasäteilyn nettopulssitaajuus pulsseina minuutissa tuntemattoman aineen levyjen takana levyjen kokonaispaksuuden d funktiona, paksuus nollasta 48 millimetriin, ruudukon väli 2 millimetriä ja 50 pulssia minuutissa. Ilman levyjä pulssitaajuus on 800 pulssia minuutissa, ja käyrä laskee yhä loivemmin.": "Graph to scale: the net pulse rate of gamma radiation in pulses per minute behind plates of an unknown material as a function of the total thickness d of the plates, thickness from zero to 48 millimetres, grid spacing 2 millimetres and 50 pulses per minute. Without plates the pulse rate is 800 pulses per minute, and the curve falls ever more gently.",
- "pulssia": "pulses"
+ "pulssia": "pulses",
+ "Kolme tapaa, joilla fotoni vuorovaikuttaa aineen kanssa, allekkain; periaatekuvat. Valosähköisessä absorptiossa fotoni tulee atomin elektroniin, häviää kokonaan, ja elektroni lähtee. Comptonin sironnassa fotoni tulee elektroniin, elektroni lähtee yhteen suuntaan ja pienempienerginen, pidempiaaltoinen fotoni toiseen. Parinmuodostuksessa fotoni tulee ytimen lähelle ja muuttuu elektroniksi ja positroniksi; fotonin energian on oltava vähintään 1,022 MeV.": "Three ways in which a photon interacts with matter, one below the other; schematic pictures. In photoelectric absorption the photon hits an electron of an atom and disappears completely, and the electron leaves. In Compton scattering the photon hits an electron, the electron leaves in one direction and a photon with lower energy and longer wavelength in another. In pair production the photon comes close to a nucleus and turns into an electron and a positron; the energy of the photon must be at least 1.022 MeV.",
+ "Valosähköinen absorptio": "Photoelectric absorption",
+ "fotoni": "photon",
+ "fotoni häviää": "photon disappears",
+ "Comptonin sironta": "Compton scattering",
+ "pienempienerginen fotoni": "lower-energy photon",
+ "Parinmuodostus": "Pair production",
+ "ydin": "nucleus",
+ "MeV": "MeV"
 }
