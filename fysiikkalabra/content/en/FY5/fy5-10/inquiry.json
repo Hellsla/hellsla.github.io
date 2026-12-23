@@ -374,7 +374,7 @@
       "mistakes": [
         {
           "value": 25,
-          "feedback": "You calculated the speed by dividing the wavelength by the frequency, $\\tfrac{0.60\\,\\text{m}}{2.5\\,\\text{Hz}} = 0.24\\,\\text{m/s}$. During one period of $0.40\\,\\text{s}$ the compression travels one wavelength, $0.60\\,\\text{m}$, so $v = f\\lambda = 1.5\\,\\text{m/s}$."
+          "feedback": "You calculated the speed by dividing the wavelength by the frequency, $\\tfrac{0.60\\,\\text{m}}{2.5\\,\\text{Hz}} = 0.24\\,\\text{m}\\cdot\\text{s}$, but that is not a unit of speed. During one period of $0.40\\,\\text{s}$ the compression travels one wavelength, $0.60\\,\\text{m}$, so $v = f\\lambda = 1.5\\,\\text{m/s}$."
         },
         {
           "value": 9,

@@ -374,7 +374,7 @@
       "mistakes": [
         {
           "value": 25,
-          "feedback": "Laskit nopeuden jakamalla aallonpituuden taajuudella, $\\tfrac{0{,}60\\,\\text{m}}{2{,}5\\,\\text{Hz}} = 0{,}24\\,\\text{m/s}$. Yhden jakson $0{,}40\\,\\text{s}$ aikana tihentymä etenee yhden aallonpituuden $0{,}60\\,\\text{m}$, joten $v = f\\lambda = 1{,}5\\,\\text{m/s}$."
+          "feedback": "Laskit nopeuden jakamalla aallonpituuden taajuudella, $\\tfrac{0{,}60\\,\\text{m}}{2{,}5\\,\\text{Hz}} = 0{,}24\\,\\text{m}\\cdot\\text{s}$, mutta tämän yksikkö ei ole nopeuden yksikkö m/s. Yhden jakson $0{,}40\\,\\text{s}$ aikana tihentymä etenee yhden aallonpituuden $0{,}60\\,\\text{m}$, joten $v = f\\lambda = 1{,}5\\,\\text{m/s}$."
         },
         {
           "value": 9,

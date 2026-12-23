@@ -177,7 +177,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.225, "feedback": "Tarkista, onko jälkikaiunta-ajan pudotus isompi vai pienempi kuin mitattu."}
+        {"value": 0.225, "feedback": "Katso, kuinka paljon tason pitää laskea jälkikaiunta-ajan aikana. Onko se enemmän vai vähemmän kuin mitattu pudotus?"}
       ]
     },
     {

@@ -205,7 +205,8 @@ def transducers():
     f.tex(232, 58, r"\text{kartio}", "middle")
     f.tex(146, 262, r"\text{kela}", "start")
     f.tex(126, 302, r"\text{vaihtovirta}", "middle")
-    f.tex(150, 348, r"\text{sähkö} \to \text{liike} \to \text{ääni}", "middle")
+    f.tex(150, 338, r"\text{sähkö} \to \text{liike}", "middle")
+    f.tex(150, 366, r"\to \text{ääni}", "middle")
     # microphone membrane and incoming sound
     f.rect(436, 100, 8, 140, ALUMINIUM, INK, 2, 2)
     for r in (56, 86, 116):
@@ -216,7 +217,8 @@ def transducers():
     f.tex(372, 100, r"\text{magneetti}", "middle")
     f.tex(452, 262, r"\text{kalvo}", "start")
     f.tex(426, 302, r"\text{jännite}", "middle")
-    f.tex(450, 348, r"\text{ääni} \to \text{liike} \to \text{sähkö}", "middle")
+    f.tex(450, 338, r"\text{ääni} \to \text{liike}", "middle")
+    f.tex(450, 366, r"\to \text{sähkö}", "middle")
     return f.svg()
 
 

@@ -177,7 +177,7 @@
       "unit": "s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.225, "feedback": "Check whether the reverberation-time drop is larger or smaller than the measured one."}
+        {"value": 0.225, "feedback": "Check what drop in level the reverberation time refers to. Is it larger or smaller than the measured drop?"}
       ]
     },
     {

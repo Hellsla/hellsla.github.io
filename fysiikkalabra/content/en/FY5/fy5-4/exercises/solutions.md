@@ -175,7 +175,7 @@ akselit 0
 **Conversions:** $v = 80\,\text{km/h} = \dfrac{80\cdot 1000\,\text{m}}{3600\,\text{s}} = 22.22\,\text{m/s}$
 **Substitution:** $r = \dfrac{(22.22\,\text{m/s})^2}{0.25\cdot 9.81\,\text{m/s}^2} = \dfrac{493.8\,\text{m}^2/\text{s}^2}{2.4525\,\text{m/s}^2} = 201.4\,\text{m}$
 **Answer:** $210\,\text{m}$ or $2.1 \cdot 10^{2}\,\text{m}$. The exact value is $201.4\,\text{m}$, and two significant figures match the speed $80\,\text{km/h}$ and the coefficient $0.25$. This is a smallest allowed radius, so the limit is rounded up: $200\,\text{m}$ would fall short of it.
-**Reasonableness:** The radii of the bends of country roads are hundreds of metres, so the result is believable. The radius grows with the square of the speed: for $120\,\text{km/h}$ a radius $2.25$ times as large would be needed, about $450\,\text{m}$. The mass cancelled, so the same radius is enough for all cars.
+**Reasonableness:** The radii of the bends of country roads are hundreds of metres, so the result is believable. The radius grows with the square of the speed: for $120\,\text{km/h}$ a radius $2.25$ times as large would be needed, at least $460\,\text{m}$ ($453\,\text{m}$ rounded up). The mass cancelled, so the same radius is enough for all cars.
 
 ## fy5-4-L1-06
 **Find:** what explains why the passenger is pressed against the door in the bend.

@@ -155,7 +155,7 @@ new p5((p) => {
     if (Math.abs(sc - L) > 0.45) {
       const xc = X(sc), dir = inc ? 1 : -1, y = 70;
       arrow(xc - dir * 32, y, xc + dir * 32, y, BLUE, 3);
-      lab('$v$', xc + dir * 44, y + fh * 0.36, dir > 0 ? 'l' : 'r', BLUE);
+      lab('$\\overline{v}$', xc + dir * 44, y + fh * 0.36, dir > 0 ? 'l' : 'r', BLUE);
     }
   }
 
@@ -238,7 +238,7 @@ new p5((p) => {
     // the wave arrives from the left (velocity colour)
     p.noStroke(); p.fill(255, 255, 255, 225); p.rect(12, 358, 118, 30, 5);
     arrow(22, 373, 92, 373, BLUE, 3);
-    lab('$v$', 100, 373 + fh * 0.36, 'l', BLUE);
+    lab('$\\overline{v}$', 100, 373 + fh * 0.36, 'l', BLUE);
     lab('$b$', XB - 16, YC + fh * 0.36, 'r', INKC, true);
     if (S.tila === 'rako') {
       const th = theta * Math.PI / 180;
