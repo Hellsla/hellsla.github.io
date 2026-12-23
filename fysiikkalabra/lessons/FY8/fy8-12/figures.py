@@ -150,17 +150,19 @@ def gm():
             "elektroneja, joten langan lähelle syntyy elektronivyöry. Vyöry näkyy virtapulssina, jonka laskuri laskee.")
     f.rect(120, 110, 350, 120, METAL_EDGE, INK, 3, 10)
     f.rect(132, 122, 326, 96, GLASS, None, 0, 6)
-    f.line(120, 120, 120, 220, INK, 5)                       # the thin window, drawn thick to be seen
+    f.rect(117, 137, 16, 31, GLASS, None, 0, 0)
+    f.line(123, 137, 123, 168, INK, 1.5)                     # the thin window: the wall is cut away, a foil is left
     f.line(140, 170, 520, 170, GAMMA, 2.5)                   # the wire (anode)
-    f.tex(120, 86, r"\text{ikkuna}", "middle")
+    f.tex(114, 192, r"\text{ikkuna}", "end")
     f.tex(300, 86, r"\text{metalliseinä}\ (-)", "middle")
-    f.tex(480, 196, r"\text{lanka}\ (+)", "start", GAMMA, bg=True)
-    # the beta particle, the first ion pair and the avalanche at the wire
-    f.arrow(20, 134, 192, 138, BETA, 3, 14)
-    f.tex(40, 116, r"\beta", "middle", BETA, size=28)
-    f.circle(204, 138, 5, ION, WHITE, 1.5)
-    f.path("M222,142 L204,168 L240,168 Z", HEAT_LIGHT, extra='fill-opacity="0.5"')   # the avalanche widens towards the wire
-    for x, y in ((222, 141), (218, 150), (226, 150), (214, 157), (222, 157), (230, 157), (209, 165), (218, 165), (227, 165), (235, 165)):
+    f.tex(472, 196, r"\text{lanka}\ (+)", "start", GAMMA)
+    # the beta particle comes in through the thin window; the first ion pair; the avalanche grows towards the wire
+    f.arrow(21, 151, 186, 141, BETA, 3, 14)
+    f.tex(40, 134, r"\beta", "middle", BETA, size=28)
+    f.circle(199, 140, 5, ION, WHITE, 1.5)
+    f.tex(214, 136, r"\text{ioni}", "start", ION)
+    f.path("M220,142 L199,168 L243,168 Z", HEAT_LIGHT, extra='fill-opacity="0.5"')
+    for x, y in ((220, 147), (216, 153), (224, 153), (212, 159), (220, 159), (228, 159), (207, 165), (216, 165), (225, 165), (234, 165)):
         f.circle(x, y, 3.5, BETA, WHITE, 1)
     f.tex(222, 196, r"\text{vyöry}", "middle", INK, bg=True)
     f.tex(400, 140, r"\text{kaasu}", "middle", MUTED)
@@ -169,8 +171,8 @@ def gm():
     f.rect(500, 124, 80, 46, WHITE, INK, 2.5, 6)
     f.rect(510, 132, 60, 30, COLD_LIGHT, INK, 1.5, 3)
     f.tex(540, 98, r"\text{laskuri}", "middle")
-    f.line(300, 230, 300, 290, INK, 2.5); f.line(300, 290, 540, 290, INK, 2.5); f.line(540, 290, 540, 170, INK, 2.5)
-    f.line(410, 276, 410, 304, INK, 3); f.line(420, 282, 420, 298, INK, 3)
+    f.line(300, 230, 300, 290, INK, 2.5); f.line(300, 290, 410, 290, INK, 2.5); f.line(420, 290, 582, 290, INK, 2.5); f.line(582, 290, 582, 147, INK, 2.5); f.line(582, 147, 573, 147, INK, 2.5)
+    f.line(410, 282, 410, 298, INK, 3); f.line(420, 276, 420, 304, INK, 3)
     f.tex(300, 316, r"U \approx 500\,\text{V}", "start")
     return f.svg()
 
@@ -216,8 +218,7 @@ def hero():
     a Geiger-Müller tube on a stand and its counter; radiation from the source, part of it stopped by the plates."""
     f = H.hero("fy812-hero", "Kuvitus: koulun fysiikan laboratorion pöytä. Vasemmalla lyijytiilistä kasattu suoja, jonka "
                "kyljessä on pieni säteilylähde. Lähteestä lähtee oikealle violetteja ja sinisiä hiukkasia ja oransseja "
-               "aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy; violetit hiukkaset "
-               "pysähtyvät paperiin, siniset alumiiniin, ja oranssit aallot jatkavat. Oikealla telineeseen kiinnitetty "
+               "aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy. Oikealla telineeseen kiinnitetty "
                "Geigerin ja Müllerin putki, jonka johto menee laskuriin, ja laskurin näytössä on pulsseja kuvaavia piikkejä.")
     H.tiles(f, 470, 75, RULE_LIGHT, PAPER)
     f.rect(0, 470, 1200, 130, H.grad(f, "fy812h-floor", RULE_LIGHT, RULE, y1=470, y2=600))   # the floor under the table
@@ -237,14 +238,14 @@ def hero():
     f.rect(490, 250, 10, 206, WHITE, INK, 3)
     f.rect(560, 250, 22, 206, ALUMINIUM, INK, 3)
     f.rect(620, 250, 34, 206, IRON, INK, 3)
-    # radiation from the source
-    for k, (y, kind) in enumerate(((346, "a"), (366, "b"), (386, "g"), (326, "g"))):
+    # radiation from the source, drawn only up to the first plate: what gets through is the student's prediction
+    for y, kind in ((346, "a"), (366, "b"), (386, "g"), (326, "g")):
         if kind == "a":
-            f.line(420, y, 484, y, ALPHA, 4, cap="round"); f.circle(486, y, 8, ALPHA, WHITE, 2)
+            f.line(420, y, 462, y, ALPHA, 4, cap="round"); f.circle(464, y, 8, ALPHA, WHITE, 2)
         elif kind == "b":
-            f.line(420, y, 552, y, BETA, 3, cap="round"); f.circle(554, y, 6, BETA, WHITE, 2)
+            f.line(420, y, 462, y, BETA, 3, cap="round"); f.circle(464, y, 6, BETA, WHITE, 2)
         else:
-            photon(f, 420, y, 620, y, GAMMA, 3.5, 6, 1); photon(f, 654, y, 760, y, GAMMA, 3, 6, 16)
+            photon(f, 420, y, 474, y, GAMMA, 3.5, 6, 14)
     # the GM tube on a stand
     f.rect(900, 456, 140, 14, METAL_EDGE, INK, 3, 3)
     f.rect(960, 190, 14, 266, ALUMINIUM, INK, 3)
