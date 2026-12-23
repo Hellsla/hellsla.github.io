@@ -32,7 +32,7 @@
    "left": [{"fig": "kalvo/tunnista", "f": false}],
    "notes": "Kysy ensin: mitä tehtävä pyytää: suunnitelman, tuloksen vai arvion?"},
 
-  {"type": "pohdi", "id": "virhe-resoluutio", "title": "Virhe 1: resoluutio ei ole epävarmuus", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-resoluutio", "title": "Virhe 1: kuinka tarkka mitattu aika on?", "cols": "c46",
    "left": [{"p": "Käsin käytetty kello näyttää sadasosat. Mikä on ajan epävarmuus?", "f": false},
      {"p": "**Sekunnin kymmenesosien luokkaa**, koska reaktioaika vaihtelee."},
      {"p": "Resoluutio on vain pienin näytetty askel."}],
@@ -46,7 +46,7 @@
 
     {"type": "kokeile", "id": "simulaatio", "title": "Mitä kulmakerroin ja vakiotermi kertovat?", "sim": "fy1-4", "poster": "kalvo/hero", "notes": "Valitse aineisto ja sovittakaa suora. Kysy, mitä kulmakerroin ja vakiotermi tarkoittavat tässä kokeessa."},
 
-  {"type": "pohdi", "id": "virhe-johtopaatos", "title": "Virhe 3: mittaus ei todista", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-johtopaatos", "title": "Virhe 3: onko hypoteesi todistettu?", "cols": "c46",
    "left": [{"p": "Hypoteesi: $g = 9{,}81\\,\\text{m/s}^2$. Tulos: $(9{,}7 \\pm 0{,}3)\\,\\text{m/s}^2$. Mikä on johtopäätös?", "f": false},
      {"p": "Tulos **tukee** hypoteesia mutta ei todista sitä.", "f": "x"},
      {"p": "Arvo on välin sisällä, joten ero on epävarmuutta pienempi.", "f": "x"}],
@@ -60,12 +60,12 @@
 
   {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: heilurin jaksonaika", "cols": "c64",
    "left": [{"h": "a) Keskiarvo ja vaihteluvälin puolikas"},
-     {"math": "\\bar{t} = {n:tm:4}\\,\\text{s}, \\quad \\Delta t = \\frac{14{,}35\\,\\text{s} - 14{,}19\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}"},
+     {"math": "\\bar{t} = {n:tm:4}\\,\\text{s}, \\quad \\Delta t = \\frac{14{,}35\\,\\text{s} - 14{,}19\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}", "f": "ka"},
      {"math": "t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}, \\quad \\varepsilon = \\frac{\\Delta t}{\\bar{t}} \\approx {n:eps:1}\\,\\%"},
      {"h": "b) Heilurin jaksonaika $T = 2\\pi\\sqrt{L/g}$"},
      {"math": "T = \\frac{\\bar{t}}{10} = {n:T:4}\\,\\text{s}"},
      {"math": "g = \\frac{4\\pi^2 L}{T^2} = \\frac{4\\pi^2 \\cdot 0{,}505\\,\\text{m}}{({n:T:4}\\,\\text{s})^2} \\approx {n:g:3}\\,\\text{m/s}^2"},
-     {"answer": "$t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}$ ja $g \\approx {n:g:3}\\,\\text{m/s}^2$"}],
+     {"answer": "$t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}$, $\\varepsilon \\approx {n:eps:1}\\,\\%$ ja ${g \\approx {n:g:3}\\,\\text{m/s}^2}$"}],
    "right": [{"fig": "kalvo/times", "f": false}],
    "notes": "Järkevyys: tulos on lähellä arvoa 9,81 m/s². Kymmenen heilahduksen ajoitus pienentää suhteellista epävarmuutta."},
 

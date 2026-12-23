@@ -48,13 +48,13 @@
    "left": [{"fig": "kalvo/tunnista", "f": false}],
    "notes": "Ask the class first: which word or picture in the task tells you the law?"},
 
-  {"type": "pohdi", "id": "virhe-suunta", "title": "Mistake 1: the force is not always along the field", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-suunta", "title": "Mistake 1: is the force always along the field?", "cols": "c46",
    "left": [{"p": "The field points to the right. Which way is the force on a negative charge?", "f": false},
      {"p": "**To the left.** $\\overline{F} = Q\\overline{E}$, and $Q$ is negative.", "f": "x"},
      {"p": "Field lines show the direction of the force only for a positive charge."}],
    "right": [{"fig": "kalvo/voima-q", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-nelio", "title": "Mistake 2: the distance is squared", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-nelio", "title": "Mistake 2: three times the distance", "cols": "c46",
    "left": [{"p": "The distance between the charges is tripled. How large is the force?", "f": false},
      {"p": "**One ninth** of the original, because $F \\propto \\tfrac{1}{r^2}$.", "f": "x"},
      {"p": "In the graph, $2r$ gives a quarter of the force."}],

@@ -13,5 +13,5 @@
  "oma kuvio ja yhtälö kullekin": "own diagram and equation",
  "Kiekko liukuu jäällä oikealle. Kiekkoon vaikuttavat vain paino ja tukivoima, ei voimaa eteenpäin.": "A puck slides to the right on ice. Only its weight and the normal force act on it, no force forwards.",
  "Voimakuvio kiihtyvästi ylöspäin lähtevässä hississä: tukivoima on pidempi kuin paino.": "Free-body diagram in a lift starting upwards: the normal force is longer than the weight.",
- "Voimakuvio: paino ja ilmanvastus yhtä suuret, nopeus alaspäin vakio.": "Free-body diagram: the weight and air resistance are equal and the velocity downwards is constant."
+ "Putoajan voimakuvio: ilmanvastus on aluksi painoa pienempi ja kasvaa lopulta painon suuruiseksi.": "Free-body diagram of a falling body: the air resistance is at first smaller than the weight and finally grows as large as the weight."
 }

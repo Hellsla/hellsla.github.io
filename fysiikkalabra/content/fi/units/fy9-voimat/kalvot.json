@@ -54,7 +54,7 @@
      {"p": "Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat."}],
    "right": [{"fig": "kalvo/car-trailer", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-tuki", "title": "Virhe 3: $N = mg$ ei päde aina", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-tuki", "title": "Virhe 3: onko $N$ aina $mg$?", "cols": "c46",
    "left": [{"p": "Matkustaja seisoo hississä, joka lähtee ylöspäin. Miten lattian tukivoima ja matkustajan paino vertautuvat?", "f": false},
      {"p": "**$N > mg$**, koska kokonaisvoiman pitää osoittaa ylöspäin.", "f": "v"},
      {"math": "N - mg = ma \\;\\Rightarrow\\; N = m(g + a)"},
@@ -82,7 +82,7 @@
    "left": [{"p": "Laskuvarjohyppääjä putoaa. Ilmanvastus kasvaa nopeuden kasvaessa. Mitä kiihtyvyydelle tapahtuu?", "f": false},
      {"p": "Kiihtyvyys pienenee, koska kokonaisvoima pienenee:", "f": "v"},
      {"math": "\\Sigma F = mg - F_\\text{v}", "f": "v"},
-     {"p": "Kun $F_\\text{v} = mg$, kiihtyvyys on nolla ja nopeus on **rajanopeus**."}],
+     {"p": "Kun $F_\\text{v} = mg$, kiihtyvyys on nolla ja nopeus on **rajanopeus**.", "f": "t"}],
    "right": [{"fig": "kalvo/net-zero", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",

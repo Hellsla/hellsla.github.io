@@ -35,7 +35,7 @@
      {"math": "f_n = n\\,\\frac{v}{4L}, \\quad n = 1, 3, 5, \\ldots", "main": true}],
    "right": [{"fig": "kalvo/seisova", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Missä ovat solmut ja kuvut?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "Vaihda tilanne kielestä putkeen. Kysy ennen säätöä, millä taajuudella seuraava seisova aalto syntyy."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Missä ovat solmut ja kuvut?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "Aseta ensin $f = 100\\,\\text{Hz}$ ($f_1$). Kysy, millä taajuudella seuraava seisova aalto syntyy ($200\\,\\text{Hz}$). Vaihda sitten tilanne putkeen."},
 
   {"type": "teoria", "id": "aani", "title": "Ääni: voimakkuus ja Doppler", "cols": "c46",
    "left": [{"p": "Ääni on **pitkittäinen paineaalto**.", "f": false},
@@ -57,13 +57,13 @@
      {"p": "Lue aina ensin akselin nimi."}],
    "right": [{"fig": "kalvo/kuvaajat", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-taajuus", "title": "Virhe 2: taajuus ei muutu rajapinnalla", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-taajuus", "title": "Virhe 2: mikä muuttuu rajapinnalla?", "cols": "c46",
    "left": [{"p": "Ääni siirtyy ilmasta veteen. Mikä muuttuu: $f$, $v$ vai $\\lambda$?", "f": false},
      {"p": "**Nopeus ja aallonpituus muuttuvat**, taajuus säilyy, koska lähde määrää sen.", "f": "x"},
      {"p": "Vedessä ääni etenee nopeammin, joten $\\lambda = \\tfrac{v}{f}$ kasvaa."}],
    "right": [{"fig": "kalvo/aineet", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-kaiku", "title": "Virhe 3: kaiku kulkee matkan kahdesti", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-kaiku", "title": "Virhe 3: kuinka kaukana kallio on?", "cols": "c46",
    "left": [{"p": "Huuto ja kaiku erottaa aika $t$. Kuinka kaukana kallio on?", "f": false},
      {"math": "d = \\frac{vt}{2}", "main": true, "f": "x"},
      {"p": "Ääni kulkee **sinne ja takaisin**, siis matkan $2d$."}],
@@ -85,7 +85,7 @@
    "right": [{"fig": "kalvo/jousi", "f": false}],
    "notes": "Suurin nopeus on tasapainoasemassa, missä koko värähtelyenergia on liike-energiaa."},
 
-  {"type": "pohdi", "id": "putki", "title": "Miksi täyttyvän koeputken sävel nousee?", "cols": "c46",
+  {"type": "pohdi", "id": "putki", "title": "Mitä täyttyvän koeputken sävelelle käy?", "cols": "c46",
    "left": [{"p": "Koeputken suulle puhalletaan. Kun vettä lisätään, sävel muuttuu. Kumpaan suuntaan ja miksi?", "f": false},
      {"p": "**Sävel nousee.** Ilmapatsas lyhenee, joten siihen mahtuu lyhyempi aalto.", "f": "x"},
      {"p": "Koeputki on likimain toisesta päästä suljettu putki: $f_1 = \\tfrac{v}{4L}$, joten $L$ pienenee ja $f_1$ kasvaa."}],

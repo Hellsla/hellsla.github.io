@@ -167,7 +167,7 @@
   {
    "type": "pohdi",
    "id": "virhe-voima",
-   "title": "Virhe 1: voima ei osoita kentän suuntaan",
+   "title": "Virhe 1: mihin suuntaan voima osoittaa?",
    "cols": "c46",
    "left": [
     {

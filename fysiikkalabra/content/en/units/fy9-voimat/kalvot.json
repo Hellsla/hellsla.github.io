@@ -223,7 +223,7 @@
   {
    "type": "pohdi",
    "id": "virhe-tuki",
-   "title": "Mistake 3: $N = mg$ does not always hold",
+   "title": "Mistake 3: is $N$ always $mg$?",
    "cols": "c46",
    "left": [
     {
@@ -327,7 +327,7 @@
      "p": "The acceleration decreases, because $\\Sigma F = mg - F_\\text{v}$ decreases.", "f": "v"
     },
     {
-     "p": "When $F_\\text{v} = mg$, the acceleration is zero and the speed is the **terminal velocity**.", "f": "v"
+     "p": "When $F_\\text{v} = mg$, the acceleration is zero and the speed is the **terminal velocity**.", "f": "t"
     }
    ],
    "right": [

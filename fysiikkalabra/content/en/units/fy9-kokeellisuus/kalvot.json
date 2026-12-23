@@ -153,7 +153,7 @@
   {
    "type": "pohdi",
    "id": "virhe-resoluutio",
-   "title": "Mistake 1: resolution is not uncertainty",
+   "title": "Mistake 1: how accurate is the measured time?",
    "cols": "c46",
    "left": [
     {
@@ -205,7 +205,7 @@
   {
    "type": "pohdi",
    "id": "virhe-johtopaatos",
-   "title": "Mistake 3: a measurement does not prove",
+   "title": "Mistake 3: has the hypothesis been proven?",
    "cols": "c46",
    "left": [
     {
@@ -265,7 +265,7 @@
      "h": "a) Mean and half of the range"
     },
     {
-     "math": "\\bar{t} = {n:tm:4}\\,\\text{s}, \\quad \\Delta t = \\frac{14.35\\,\\text{s} - 14.19\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}"
+     "math": "\\bar{t} = {n:tm:4}\\,\\text{s}, \\quad \\Delta t = \\frac{14.35\\,\\text{s} - 14.19\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}", "f": "ka"
     },
     {
      "math": "t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}, \\quad \\varepsilon = \\frac{\\Delta t}{\\bar{t}} \\approx {n:eps:1}\\,\\%"
@@ -280,7 +280,7 @@
      "math": "g = \\frac{4\\pi^2 L}{T^2} = \\frac{4\\pi^2 \\cdot 0.505\\,\\text{m}}{({n:T:4}\\,\\text{s})^2} \\approx {n:g:3}\\,\\text{m/s}^2"
     },
     {
-     "answer": "$t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}$ and $g \\approx {n:g:3}\\,\\text{m/s}^2$"
+     "answer": "$t = ({n:tm:4} \\pm {n:dt:1})\\,\\text{s}$, $\\varepsilon \\approx {n:eps:1}\\,\\%$ and ${g \\approx {n:g:3}\\,\\text{m/s}^2}$"
     }
    ],
    "right": [

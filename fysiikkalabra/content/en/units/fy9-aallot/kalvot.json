@@ -35,7 +35,7 @@
      {"math": "f_n = n\\,\\frac{v}{4L}, \\quad n = 1, 3, 5, \\ldots", "main": true}],
    "right": [{"fig": "kalvo/seisova", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Where are the nodes and antinodes?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "Switch from the string to a tube. Before adjusting, ask at which frequency the next standing wave appears."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Where are the nodes and antinodes?", "sim": "fy5-13", "poster": "kalvo/hero", "notes": "First set $f = 100\\,\\text{Hz}$ ($f_1$). Ask at which frequency the next standing wave appears ($200\\,\\text{Hz}$). Then switch to a tube."},
 
   {"type": "teoria", "id": "aani", "title": "Sound: loudness and Doppler", "cols": "c46",
    "left": [{"p": "Sound is a **longitudinal pressure wave**.", "f": false},
@@ -57,13 +57,13 @@
      {"p": "Always read the axis label first."}],
    "right": [{"fig": "kalvo/kuvaajat", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-taajuus", "title": "Mistake 2: frequency does not change at a boundary", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-taajuus", "title": "Mistake 2: what changes at a boundary?", "cols": "c46",
    "left": [{"p": "Sound passes from air into water. What changes: $f$, $v$ or $\\lambda$?", "f": false},
      {"p": "**The speed and the wavelength change**; the frequency stays the same because the source sets it.", "f": "x"},
      {"p": "Sound travels faster in water, so $\\lambda = \\tfrac{v}{f}$ grows."}],
    "right": [{"fig": "kalvo/aineet", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-kaiku", "title": "Mistake 3: an echo covers the distance twice", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-kaiku", "title": "Mistake 3: how far away is the cliff?", "cols": "c46",
    "left": [{"p": "A shout and its echo are separated by the time $t$. How far is the cliff?", "f": false},
      {"math": "d = \\frac{vt}{2}", "main": true, "f": "x"},
      {"p": "Sound goes **there and back**, a distance of $2d$."}],
@@ -85,7 +85,7 @@
    "right": [{"fig": "kalvo/jousi", "f": false}],
    "notes": "The speed is greatest at the equilibrium position, where all the energy of the oscillation is kinetic."},
 
-  {"type": "pohdi", "id": "putki", "title": "Why does the pitch of a filling test tube rise?", "cols": "c46",
+  {"type": "pohdi", "id": "putki", "title": "What happens to the pitch of a filling test tube?", "cols": "c46",
    "left": [{"p": "You blow across the mouth of a test tube. As water is added, the note changes. Which way, and why?", "f": false},
      {"p": "**The pitch rises.** The air column gets shorter, so a shorter wave fits in it.", "f": "x"},
      {"p": "The test tube is roughly a tube closed at one end: $f_1 = \\tfrac{v}{4L}$, so $L$ decreases and $f_1$ increases."}],

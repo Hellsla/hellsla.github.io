@@ -51,13 +51,13 @@
    "left": [{"fig": "kalvo/tunnista", "f": false}],
    "notes": "Ensin kytkentä: mitä on sarjassa ja mitä rinnan. Sen jälkeen lait."},
 
-  {"type": "pohdi", "id": "virhe-virta", "title": "Virhe 1: virta ei kulu", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-virta", "title": "Virhe 1: kuluuko virta lampussa?", "cols": "c46",
    "left": [{"p": "Mittari $\\text{A}_1$ näyttää $0{,}30\\,\\text{A}$. Mitä $\\text{A}_2$ näyttää lampun jälkeen?", "f": false},
      {"p": "**Saman virran**, $0{,}30\\,\\text{A}$.", "f": "x"},
      {"p": "Lampussa muuttuu **energia**, ei virta."}],
    "right": [{"fig": "kalvo/virta", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-jannite", "title": "Virhe 2: koko jännite ei ole yhden vastuksen yli", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-jannite", "title": "Virhe 2: mikä on vastuksen jännite?", "cols": "c46",
    "left": [{"p": "Kuinka suuri jännite on $40\\,\\Omega$:n vastuksen yli?", "f": false},
      {"p": "**$8{,}0\\,\\text{V}$**, ei $12\\,\\text{V}$.", "f": "x"},
      {"p": "Laske ensin virta: $I = \\tfrac{12\\,\\text{V}}{60\\,\\Omega} = 0{,}20\\,\\text{A}$, sitten $U_2 = R_2 I$."}],

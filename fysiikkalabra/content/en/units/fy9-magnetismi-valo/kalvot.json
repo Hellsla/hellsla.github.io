@@ -167,7 +167,7 @@
   {
    "type": "pohdi",
    "id": "virhe-voima",
-   "title": "Mistake 1: the force does not point along the field",
+   "title": "Mistake 1: which way does the force point?",
    "cols": "c46",
    "left": [
     {

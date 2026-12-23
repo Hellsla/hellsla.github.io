@@ -51,13 +51,13 @@
    "left": [{"fig": "kalvo/tunnista", "f": false}],
    "notes": "First the circuit: what is in series and what in parallel. Then the laws."},
 
-  {"type": "pohdi", "id": "virhe-virta", "title": "Mistake 1: current is not used up", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-virta", "title": "Mistake 1: is current used up in the lamp?", "cols": "c46",
    "left": [{"p": "Ammeter $\\text{A}_1$ reads $0.30\\,\\text{A}$. What does $\\text{A}_2$ read after the lamp?", "f": false},
      {"p": "**The same current**, $0.30\\,\\text{A}$.", "f": "x"},
      {"p": "The lamp converts **energy**, not current."}],
    "right": [{"fig": "kalvo/virta", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-jannite", "title": "Mistake 2: one resistor does not get the whole voltage", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-jannite", "title": "Mistake 2: what is the voltage across the resistor?", "cols": "c46",
    "left": [{"p": "How large is the voltage across the $40\\,\\Omega$ resistor?", "f": false},
      {"p": "**$8.0\\,\\text{V}$**, not $12\\,\\text{V}$.", "f": "x"},
      {"p": "First find the current: $I = \\tfrac{12\\,\\text{V}}{60\\,\\Omega} = 0.20\\,\\text{A}$, then $U_2 = R_2 I$."}],
