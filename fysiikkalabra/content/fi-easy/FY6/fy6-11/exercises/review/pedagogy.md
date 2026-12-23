@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1be1a9d226924b41
+CONTENT-HASH: 71699ca0a6dca766
 
 ## Blocking
 (none)
@@ -8,5 +8,6 @@ CONTENT-HASH: 1be1a9d226924b41
 (none)
 
 ## Checked
-- Delta only (packet diff).
-- L1-09 now explains breakdown strength before asking for the lookup; answer not disclosed.
+- Delta only: the order-of-magnitude definition sentences in L1-10.
+- The new rule matches the model solution (15 kV, factor 1,5 is under 3, so 10^4 V) and the keyed option.
+- The wording is clear easy Finnish and does not disclose the answer.
