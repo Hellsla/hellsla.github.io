@@ -2264,6 +2264,10 @@ main.kr-team{max-width:68rem}
 .ahjo-step{padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;background:#fff}
 .ahjo-step h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem;margin:0 0 .3rem;font-size:1.125rem;font-weight:900}
 .ahjo-step p{margin:0;line-height:1.5}
+.ahjo-step .ahjo-own-decide{margin:.5rem 0 0}
+.ahjo-lteacher{margin-bottom:1.5rem}
+@media (min-width:700px){#arviointi .kr-table tbody th{min-width:10rem}}
+.ahjo-predict{margin:0 0 .9rem;padding:.7rem 1rem;border-left:4px solid var(--kr-pink);background:var(--kr-pink-soft);border-radius:0 12px 12px 0;line-height:1.5}
 .ahjo-step .ahjo-level-n{font:600 var(--fs-small)/1.3 var(--ahjo-text);color:var(--ink-2)}
 .ahjo-step-3{border-style:dashed;background:var(--bg-tint)}
 .ahjo-done .ahjo-done-row{margin:0 0 .4rem}
