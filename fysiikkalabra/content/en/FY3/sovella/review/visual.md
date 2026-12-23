@@ -5,13 +5,17 @@ CONTENT-HASH: 084b999868939624
 - none
 
 ## Polish
-- [Minor] solutions.md fy3-s1-graph at 390 px — the labels are small and the blue dashed line through the 40 and 60 min points lies almost wholly under the orange curve — enlarge the labels and extend the blue line a little past the data.
+- [Minor] 2b model answer — "the water boils only at about 117 °C" reads as a translation — "the water does not boil until about 117 °C".
+- [Minor] 2b model answer — "Food cooks when…" starts on a new line inside a paragraph — join it, or make a real paragraph break.
+- [Minor] 2d answer — starts with lower-case "about 3 %" — "About".
+- [Minor] rubrics — "Calculates…" and "I wrote…" mix two voices in one card — use one (shared criteria; for the teacher).
+- [Minor] 1a graph — the secant is labelled 0.43 K/min, the text has 0.425 and the rubric 0.42 — align (for science).
 
 ## Checked
-- Own Playwright captures of preview/en/FY3-sovella.html with solutions opened (no rebuild), 390 and 1280 px: opening with the new lead sentence, the pressure cooker task and table, the rewritten Reasonableness paragraph.
-- Graph fig-sov-390-0.
-- Whole page: no horizontal overflow, KaTeX errors, raw dollar signs or script errors at either width.
-- Focused on the changes since the previous PASS; the other tiles were not re-read.
+- Own Playwright captures of preview/en/FY3-sovella.html, all details opened, no rebuild: every full-page tile at 390 px (three tasks, tables, graph, model answers, rubrics, footer).
+- Every 1280 px tile at reduced scale (my crop cut the left edge), plus uncropped frames of the opening and graph.
+- Solar graph: axes, units, points, curve and tangent legible.
+- No horizontal overflow, KaTeX errors, raw dollar signs or script errors. Figure enlargement not tested.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English prose) 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 5
