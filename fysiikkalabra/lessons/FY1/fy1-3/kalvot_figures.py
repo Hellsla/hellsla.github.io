@@ -26,12 +26,13 @@ def errors():
             "systemaattinen virhe siirtää tiiviin ryhmän oikean arvon oikealle puolelle.", size=32)
     X = lambda t: 40 + (t - 2.2) * 1000
     for y, name, ts, col in ((150, "satunnaisvirhe", (2.29, 2.33, 2.36, 2.38, 2.40, 2.43, 2.45, 2.48, 2.50, 2.52), COLD),
-                             (380, "systemaattinen virhe", (2.55, 2.56, 2.57, 2.58, 2.58, 2.59, 2.60, 2.61, 2.62, 2.63), HEAT)):
+                             (380, "systemaattinen virhe", (2.54, 2.55, 2.56, 2.57, 2.58, 2.59, 2.60, 2.61, 2.62, 2.63), HEAT)):
         f.tex(20, y - 120, rf"\text{{{name}}}", "start", INK, 34, 420)
         f.line(20, y, 580, y, INK, 3)
         for t in ts: f.circle(X(t), y, 9, col, WHITE, 2)
         f.line(X(2.40), y - 50, X(2.40), y + 24, GOOD, 4, "8 6")
         for t in (2.3, 2.5): f.line(X(t), y, X(t), y + 12, INK, 2); f.tex(X(t), y + 40, rf"{t:.1f}".replace(".", "{,}") + r"\,\text{s}", "middle", MUTED, 30, 130)
+    f.tex(X(2.40), 308, r"\text{oikea arvo}", "middle", GOOD, 30, 220)
     f.tex(X(2.40), 78, r"\text{oikea arvo}", "middle", GOOD, 30, 220)
     return f.svg()
 
@@ -39,7 +40,7 @@ def errors():
 def range_():
     f = Fig("kal-range", 420, "Kuusi mittaustulosta aika-akselilla: suurin ja pienin tulos rajaavat vaihteluvälin, keskiarvo on keskellä ja virhearvio on vaihteluvälin puolikas.", size=34)
     f.arrow(20, 250, 580, 250, INK, 3, 16)
-    xs = (100, 200, 250, 340, 390, 500)
+    xs = (100, 200, 250, 360, 390, 500)
     for x in xs: f.circle(x, 250, 11, COLD, WHITE, 2)
     mean = sum(xs) / 6
     f.line(mean, 180, mean, 280, GOOD, 4)
@@ -155,7 +156,7 @@ def outlier():
 
 def shifted():
     f = Fig("kal-shift", 320, "Koko pisteryhmä on siirtynyt oikean arvon vasemmalle puolelle: systemaattinen virhe.", size=34)
-    X = _dots(f, 200, 0, 10, (2.6, 3, 3, 3.4, 3.8))
+    X = _dots(f, 200, 0, 10, (2.4,) * 5 + (2.9,) * 5 + (3.4,) * 5 + (3.9,) * 5)
     f.line(X(6.5), 80, X(6.5), 220, GOOD, 5, "10 8")
     _t(f, X(6.5), 50, "oikea arvo", GOOD, 34, 240); _t(f, X(3.2), 270, "kaikki tulokset", INK, 34, 320)
     return f.svg()
@@ -164,7 +165,7 @@ def shifted():
 def targets():
     f = Fig("kal-targets", 640, "Neljä maalitaulua: osumat tiiviisti keskellä, tiiviisti sivussa, hajallaan keskikohdan ympärillä ja hajallaan sivussa.", size=34)
     tight, wide = ((0, 0), (8, 6), (-7, 4), (4, -8), (-5, -6)), ((0, 0), (44, 30), (-40, 22), (24, -46), (-30, -34))
-    for k, (name, pts, dx) in enumerate((("tarkka ja oikea", tight, 0), ("tarkka, sivussa", tight, 48), ("hajanainen, oikea", wide, 0), ("hajanainen, sivussa", wide, 34))):
+    for k, (name, pts, dx) in enumerate((("toistettava ja oikea", tight, 0), ("toistettava, ei oikea", tight, 48), ("oikea, ei toistettava", wide, 0), ("ei kumpaakaan", wide, 34))):
         cx, cy = 150 + (k % 2) * 300, 130 + (k // 2) * 320
         for r, col in ((110, WHITE), (74, COLD_LIGHT), (38, WHITE)):
             f.circle(cx, cy, r, col, INK, 3)
@@ -175,21 +176,24 @@ def targets():
 
 
 def relative():
-    f = Fig("kal-rel", 380, "Sama 0,5 mm:n epävarmuus on pieni metrin mittauksessa ja suuri millimetrin paksuisessa langassa.", size=34)
-    _ruler(f, 30, 60, 540, 20, 50)
-    _m(f, 300, 160, r"1\,\text{m} \pm 0{,}5\,\text{mm}: \ \text{pieni}", GOOD, 34, 520)
-    f.line(30, 250, 570, 250, IRON, 26)
-    _m(f, 300, 320, r"\text{lanka } 1\,\text{mm} \pm 0{,}5\,\text{mm}: \ \text{suuri}", HEAT, 34, 560)
+    f = Fig("kal-rel", 420, "Sama 0,5 mm:n epävarmuus on 0,05 % metrin mittauksessa ja 50 % millimetrin paksuisen langan mittauksessa. Ei mittakaavassa.", size=34)
+    _ruler(f, 30, 40, 540, 20, 50)
+    _m(f, 300, 140, r"1\,\text{m} \pm 0{,}5\,\text{mm}: \ \varepsilon = 0{,}05\,\%", GOOD, 34, 540)
+    f.line(30, 240, 520, 240, IRON, 26)
+    f.line(548, 227, 548, 253, INK, 4); f.line(536, 227, 560, 227, INK, 4); f.line(536, 253, 560, 253, INK, 4)
+    _m(f, 300, 310, r"\text{paksuus } 1\,\text{mm} \pm 0{,}5\,\text{mm}: \ \varepsilon = 50\,\%", HEAT, 32, 590)
+    _t(f, 300, 390, "ei mittakaavassa", MUTED, 30, 300)
     return f.svg()
 
 
 def sixtimes():
-    f = Fig("kal-six", 340, "Kuusi ajanottoa 3,07–3,31 s akselilla; keskiarvo 3,18 s ja vaihteluvälin puolikas 0,12 s.", size=34)
+    f = Fig("kal-six", 360, "Kuusi ajanottoa 3,07–3,31 s akselilla; keskiarvo 3,18 s ja vaihteluvälin puolikas 0,12 s.", size=34)
     X = _dots(f, 210, 3.0, 3.4, (3.12, 3.25, 3.07, 3.31, 3.19, 3.15), step=0.1, fmt="{:.1f}")
     f.line(X(19.09 / 6), 120, X(19.09 / 6), 222, GOOD, 5)
     _m(f, X(19.09 / 6), 92, r"\bar{t}", GOOD, 40, 60)
-    f.line(X(3.07), 280, X(3.31), 280, HEAT, 4); f.line(X(3.07), 268, X(3.07), 292, HEAT, 4); f.line(X(3.31), 268, X(3.31), 292, HEAT, 4)
-    _m(f, X(3.19), 320, r"2\,\Delta t", HEAT, 34, 120)
+    f.line(X(3.07), 298, X(3.31), 298, HEAT, 4); f.line(X(3.07), 286, X(3.07), 310, HEAT, 4); f.line(X(3.31), 286, X(3.31), 310, HEAT, 4)
+    _m(f, X(3.19), 338, r"2\,\Delta t", HEAT, 34, 120)
+    _m(f, 560, 160, r"t\ (\text{s})", INK, 32, 110)
     return f.svg()
 
 
@@ -208,10 +212,10 @@ def half_step():
     _ruler(f, 60, 130, 480, 4, 70)
     for i in range(5):
         _m(f, 60 + i * 120, 236, str(i), INK, 34, 80)
-    f.arrow(330, 56, 330, 124, HEAT, 5, 18)
+    f.line(300, 104, 360, 104, HEAT, 5); f.line(300, 90, 300, 118, HEAT, 5); f.line(360, 90, 360, 118, HEAT, 5)
     f.line(180, 280, 300, 280, INK, 4); f.line(180, 266, 180, 294, INK, 4); f.line(300, 266, 300, 294, INK, 4)
     _m(f, 240, 318, r"d = 1\,\text{mm}", INK, 32, 220)
-    _m(f, 430, 40, r"\Delta x = 0{,}5\,\text{mm}", HEAT, 34, 260)
+    _m(f, 330, 48, r"\Delta x = 0{,}5\,\text{mm}", HEAT, 34, 260)
     return f.svg()
 
 

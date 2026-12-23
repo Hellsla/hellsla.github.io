@@ -71,10 +71,10 @@ def free_fall():
 def same_fall():
     f = Fig("kal-same", 520, "Kaksi teräspalloa, 1 kg ja 5 kg, putoavat ilman ilmanvastusta yhtä aikaa: ne ovat joka hetki samalla korkeudella.", size=34)
     for y, t in ((90, "0"), (172.5, "1"), (420, "2")):
-        f.line(60, y, 560, y, RULE, 3, "10 8")
+        f.line(84, y, 560, y, RULE, 3, "10 8")
         f.tex(20, y, rf"{t}\,\text{{s}}", "start", INK, 34, 70)
         f.circle(220, y, 20, IRON, INK, 3); f.circle(420, y, 34, IRON, INK, 3)
-    f.tex(220, 34, r"1\,\text{kg}", "middle", INK, 34, 120); f.tex(420, 34, r"5\,\text{kg}", "middle", INK, 34, 120)
+    f.tex(220, 24, r"1\,\text{kg}", "middle", INK, 34, 120); f.tex(420, 24, r"5\,\text{kg}", "middle", INK, 34, 120)
     return f.svg()
 
 
@@ -144,31 +144,33 @@ def moon_drop():
     f = Fig("kal-moondrop", 480, "Kuun pinta: vasara ja höyhen pudotetaan yhtä aikaa samalta korkeudelta.", size=34)
     f.path("M0,400 Q300,370 600,400 L600,460 L0,460 Z", ALUMINIUM, INK, 3)
     f.rect(130, 110, 90, 46, IRON, INK, 3, 6); f.line(175, 156, 175, 240, IRON, 14)
-    f.path("M420,90 q60,40 10,150 q-60,-60 -10,-150 Z", WHITE, INK, 3); f.line(428, 120, 432, 250, INK, 2)
+    f.path("M420,90 q60,40 10,150 q-60,-60 -10,-150 Z", WHITE, INK, 3); f.line(428, 120, 431, 238, INK, 2)
     f.arrow(175, 270, 175, 340, HEAT, 6, 22); f.arrow(428, 270, 428, 340, HEAT, 6, 22)
     _t(f, 175, 70, "vasara", INK, 34, 180); _t(f, 428, 50, "höyhen", INK, 34, 180)
     return f.svg()
 
 
 def drag():
-    f = Fig("kal-drag", 500, "Ilmassa höyheneen ja vasaraan vaikuttaa paino alas ja ilmanvastus ylös; höyhenellä vastus on painoon verrattuna suuri.", size=34)
+    f = Fig("kal-drag", 540, "Ilmassa vasaraan ja höyheneen vaikuttaa paino alas ja ilmanvastus ylös; höyhenellä vastus on painoon verrattuna suuri. Nuolet eivät ole mittakaavassa.", size=34)
     f.rect(120, 190, 90, 46, IRON, INK, 3, 6); f.line(165, 236, 165, 300, IRON, 14)
     f.path("M420,160 q60,40 10,150 q-60,-60 -10,-150 Z", WHITE, INK, 3)
-    f.arrow(165, 320, 165, 440, HEAT, 8, 26); f.arrow(165, 180, 165, 140, COLD, 8, 22)
+    f.arrow(165, 320, 165, 440, HEAT, 8, 26); f.arrow(165, 180, 165, 156, COLD, 8, 14)
     f.arrow(428, 320, 428, 380, HEAT, 8, 22); f.arrow(428, 150, 428, 100, COLD, 8, 22)
-    _t(f, 165, 484, "vasara", INK, 34, 180); _t(f, 428, 484, "höyhen", INK, 34, 180)
-    _t(f, 300, 50, "sininen: ilmanvastus", COLD, 30, 420)
+    _t(f, 165, 120, "ilmanvastus", COLD, 32, 260); _t(f, 428, 60, "ilmanvastus", COLD, 32, 260)
+    _t(f, 245, 400, "paino", HEAT, 32, 130); _t(f, 505, 360, "paino", HEAT, 32, 130)
+    _t(f, 165, 480, "vasara", INK, 34, 180); _t(f, 428, 480, "höyhen", INK, 34, 180)
+    _t(f, 300, 522, "nuolet eivät mittakaavassa", MUTED, 30, 520)
     return f.svg()
 
 
 def speeds():
-    f = Fig("kal-speeds", 470, "Nopeuden nuoli pitenee joka sekunti yhtä paljon: 9,81, 19,6 ja 29,4 m/s.", size=34)
-    for i, (t, v, lab) in enumerate((("1", 110, r"9{,}81"), ("2", 220, r"19{,}6"), ("3", 330, r"29{,}4"))):
-        y = 90 + i * 140
-        f.circle(70, y, 24, IRON, INK, 3)
-        f.arrow(110, y, 110 + v, y, COLD, 10, 30)
-        _m(f, 70, y - 52, rf"{t}\,\text{{s}}", INK, 32, 90)
-        _m(f, 450, y - 46, lab + r"\,\text{m/s}", COLD, 32, 200)
+    f = Fig("kal-speeds", 500, "Putoavan pallon nopeusnuoli osoittaa alas ja pitenee joka sekunti yhtä paljon: 9,81, 19,6 ja 29,4 m/s.", size=34)
+    for i, (t, v, lab) in enumerate((("1", 90, r"9{,}81"), ("2", 180, r"19{,}6"), ("3", 270, r"29{,}4"))):
+        x = 100 + i * 200
+        _m(f, x, 34, rf"{t}\,\text{{s}}", INK, 34, 100)
+        f.circle(x, 100, 26, IRON, INK, 3)
+        f.arrow(x, 134, x, 134 + v, COLD, 10, 30)
+        _m(f, x, 450, lab + r"\,\text{m/s}", COLD, 34, 196)
     return f.svg()
 
 
@@ -188,7 +190,7 @@ def bridge():
     f.path("M0,405 q75,-18 150,0 t150,0 t150,0 t150,0 V470 H0 Z", COLD_LIGHT, COLD, 3)
     f.circle(380, 120, 24, IRON, INK, 3); f.arrow(380, 170, 380, 360, HEAT, 6, 24)
     _m(f, 410, 260, r"t = 1{,}5\,\text{s}", INK, 38, 190, "start")
-    _m(f, 410, 120, r"v_0 = 0", INK, 36, 170, "start")
+    _m(f, 420, 120, r"\text{levosta}", INK, 36, 170, "start")
     return f.svg()
 
 

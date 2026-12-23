@@ -193,9 +193,9 @@ def three_six():
 
 def up_down():
     f = Fig("kal-ud", 470, "Paikka ajan funktiona: positiiviseen suuntaan suora nousee, vastakkaiseen suuntaan se laskee.", size=34)
-    a = _Ax(f, (0, 6), (0, 6), [2, 4], [2, 4], r"t", r"s")
+    a = _Ax(f, (0, 6), (0, 6), [2, 4], [2, 4], r"t\ (\text{s})", r"s\ (\text{m})")
     a.line([(0, 1), (5.5, 5)], COLD, 5); a.line([(0, 5.5), (5.5, 1.5)], HEAT, 5)
-    _m(f, a.X(4.6), a.Y(5.7), r"v > 0", COLD, 36, 130); _m(f, a.X(4.6), a.Y(0.7), r"v < 0", HEAT, 36, 130)
+    _m(f, a.X(5.0), a.Y(5.8), r"v > 0", COLD, 36, 130); _m(f, a.X(5.0), a.Y(0.7), r"v < 0", HEAT, 36, 130)
     return f.svg()
 
 
@@ -219,13 +219,13 @@ def car90():
 
 
 def compare():
-    f = Fig("kal-cmp", 420, "Voyager 2:n etäisyys Auringosta ja Maasta: Maa kiertää Aurinkoa, joten etäisyys Maasta vaihtelee.", size=34)
-    f.circle(90, 210, 34, HEAT); f.circle(90, 210, 90, "none", MUTED, 3); f.circle(180, 210, 13, COLD, WHITE, 2)
-    f.circle(0 + 90, 120, 13, COLD_LIGHT, COLD, 3)
+    f = Fig("kal-cmp", 440, "Voyager 2:n etäisyys Auringosta ja Maasta. Tässä Maa on Auringon takana luotaimesta katsoen, joten etäisyys Maasta on suurempi. Ei mittakaavassa.", size=34)
+    f.circle(170, 210, 90, "none", MUTED, 3); f.circle(170, 210, 34, HEAT); f.circle(92, 165, 13, COLD, WHITE, 2)
     f.path("M510,190 h40 v40 h-40 Z", SAND_LIGHT, INK, 3)
-    f.line(124, 210, 500, 210, INK, 4, "12 9"); f.line(195, 212, 500, 220, COLD, 3, "6 6")
-    _t(f, 90, 345, "Maan rata", INK, 34, 220); _t(f, 525, 280, "luotain", INK, 34, 160)
-    _m(f, 330, 176, r"\text{Auringosta}", INK, 32, 240); _m(f, 330, 262, r"\text{Maasta}", COLD, 32, 200)
+    f.line(204, 214, 500, 214, INK, 4, "12 9"); f.line(105, 165, 510, 196, COLD, 4, "6 6")
+    _t(f, 170, 340, "Maan rata", INK, 34, 220); _t(f, 525, 280, "luotain", INK, 34, 150)
+    _m(f, 350, 256, r"\text{Auringosta}", INK, 32, 240); _m(f, 350, 134, r"\text{Maasta}", COLD, 32, 200)
+    _t(f, 340, 410, "ei mittakaavassa", MUTED, 30, 300)
     return f.svg()
 
 

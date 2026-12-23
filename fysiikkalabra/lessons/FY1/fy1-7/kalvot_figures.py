@@ -82,8 +82,8 @@ def graph():
     f.tex(a.X(24.6), a.Y(188), r"\text{rauta}", "start", INK, 32, 120, True)
     f.tex(a.X(24.6), a.Y(65), r"\text{alumiini}", "start", HEAT, 32, 150, True)
     f.tex(a.X(24.6), a.Y(24), r"\text{vesi}", "start", COLD, 32, 100, True)
-    f.tex(a.X(15), a.Y(78.7) + 30, r"\Delta V = 10\,\text{cm}^3", "middle", INK, 28, 210, True)
-    f.tex(a.X(20) + 14, a.Y(118), r"\Delta m \approx 79\,\text{g}", "start", INK, 28, 200, True)
+    f.tex(a.X(15), a.Y(78.7) + 30, r"\Delta V", "middle", INK, 30, 56, True)
+    f.tex(a.X(20) + 14, a.Y(118), r"\Delta m", "start", INK, 30, 70, True)
     return f.svg()
 
 
@@ -93,6 +93,7 @@ def container():
     a.line([(0, 45), (95, 140)], INK, 4)
     f.circle(a.X(0), a.Y(45), 10, HEAT, WHITE, 2)
     f.tex(a.X(0) + 18, a.Y(45) + 30, r"m_0", "start", HEAT, 36, 70)
+    f.tex(a.X(0) - 14, a.Y(0), r"0", "end", INK, 30, 40)
     return f.svg()
 
 
@@ -114,13 +115,13 @@ def displacement():
 
 def bar():
     f = Fig("kal-bar", 380, "Rautapalkki, jonka pituus on 1,20 m ja neliön muotoisen poikkileikkauksen sivu 4,0 cm. Ei mittakaavassa.", size=34)
-    f.path("M40,150 l60,-50 h460 l-60,50 Z", IRON, INK, 3)
-    f.path("M500,150 l60,-50 v80 l-60,50 Z", IRON, INK, 3)
-    f.rect(40, 150, 460, 80, IRON, INK, 3, 0)
-    f.line(40, 270, 500, 270, INK, 3); f.line(40, 256, 40, 284, INK, 3); f.line(500, 256, 500, 284, INK, 3)
-    f.tex(270, 310, r"L = 1{,}20\,\text{m}", "middle", INK, 36, 280)
-    f.tex(470, 54, r"a = 4{,}0\,\text{cm}", "middle", INK, 36, 260)
-    f.tex(270, 350, r"\text{ei mittakaavassa}", "middle", MUTED, 30, 300)
+    f.path("M20,150 l60,-50 h340 l-60,50 Z", IRON, INK, 3)
+    f.path("M360,150 l60,-50 v80 l-60,50 Z", IRON, INK, 3)
+    f.rect(20, 150, 340, 80, IRON, INK, 3, 0)
+    f.line(20, 270, 360, 270, INK, 3); f.line(20, 256, 20, 284, INK, 3); f.line(360, 256, 360, 284, INK, 3)
+    f.tex(190, 310, r"L = 1{,}20\,\text{m}", "middle", INK, 36, 280)
+    f.tex(428, 140, r"a = 4{,}0\,\text{cm}", "start", INK, 29, 172)
+    f.tex(190, 350, r"\text{ei mittakaavassa}", "middle", MUTED, 30, 300)
     return f.svg()
 
 
@@ -185,32 +186,50 @@ def m_rho_v():
 
 
 def units():
-    f = Fig("kal-units", 440, "Pieni 1 cm³ kuutio ja suuri 1 dm³ kuutio: 1 dm³ on 1000 cm³.", size=34)
-    f.path("M250,130 l50,-50 h200 l-50,50 Z", COLD_LIGHT, COLD, 4); f.path("M450,130 l50,-50 v200 l-50,50 Z", COLD_LIGHT, COLD, 4)
-    f.rect(250, 130, 200, 200, COLD_LIGHT, COLD, 4, 0)
-    f.rect(70, 310, 20, 20, HEAT, INK, 2, 0)
-    _m(f, 80, 380, r"1\,\text{cm}^3", INK, 34, 180); _m(f, 350, 380, r"1\,\text{dm}^3 = 1\,\text{l}", INK, 34, 320)
-    _m(f, 130, 60, r"1000 \cdot", HEAT, 40, 200)
+    f = Fig("kal-units", 440, "Pieni 1 cm³ kuutio ja suuri 1 dm³ kuutio: 1000 kertaa 1 cm³ on 1 dm³.", size=34)
+    f.path("M250,140 l50,-50 h200 l-50,50 Z", COLD_LIGHT, COLD, 4); f.path("M450,140 l50,-50 v200 l-50,50 Z", COLD_LIGHT, COLD, 4)
+    f.rect(250, 140, 200, 200, COLD_LIGHT, COLD, 4, 0)
+    f.path("M70,320 l6,-6 h20 l-6,6 Z", HEAT, INK, 2); f.path("M90,320 l6,-6 v20 l-6,6 Z", HEAT, INK, 2); f.rect(70, 320, 20, 20, HEAT, INK, 2, 0)
+    _m(f, 85, 390, r"1\,\text{cm}^3", INK, 34, 160); _m(f, 350, 390, r"1\,\text{dm}^3 = 1\,\text{l}", INK, 34, 320)
+    _m(f, 300, 40, r"1000 \cdot 1\,\text{cm}^3 = 1\,\text{dm}^3", HEAT, 36, 520)
     return f.svg()
 
 
 def densities():
-    f = Fig("kal-dens", 520, "Tiheyksien pylväät yksikössä kg/m³: mänty 500, vesi 1000, alumiini 2700, rauta 7870, kulta 19 300.", size=34)
-    for i, (name, v, col) in enumerate((("mänty", 500, SAND_LIGHT), ("vesi", 1000, COLD_LIGHT), ("alumiini", 2700, ALUMINIUM), ("rauta", 7870, IRON), ("kulta", 19300, HEAT_LIGHT))):
+    f = Fig("kal-dens", 550, "Tiheyksien pylväät yksikössä kg/m³: mänty 500, vesi 1000, alumiini 2700, rauta 7870, kulta 19 300.", size=34)
+    for i, (name, v, col) in enumerate((("mänty (noin)", 500, SAND_LIGHT), ("vesi", 1000, COLD_LIGHT), ("alumiini", 2700, ALUMINIUM), ("rauta", 7870, IRON), ("kulta", 19300, HEAT_LIGHT))):
         y = 30 + i * 96
-        _t(f, 150, y + 34, name, INK, 32, 150, "end")
-        f.rect(165, y + 8, max(8, v * 300 / 19300), 52, col, INK, 3, 4)
-        _m(f, 175 + v * 300 / 19300, y + 34, f"{v:,}".replace(",", r"\,"), INK, 30, 130, "start")
+        _t(f, 205, y + 34, name, INK, 30, 205, "end")
+        f.rect(218, y + 8, max(8, v * 260 / 19300), 52, col, INK, 3, 4)
+        _m(f, 228 + v * 260 / 19300, y + 34, (f"{v:,}".replace(",", r"\,") if v >= 10000 else str(v)), INK, 30, 130, "start")
+    _t(f, 360, 512, "tiheys (kg/m³)", MUTED, 30, 320)
     return f.svg()
 
 
 def two_sizes():
-    f = Fig("kal-two-sizes", 400, "Pieni ja suuri rautapala: massa on erisuuri, tiheys sama.", size=34)
-    for x, s in ((60, 90), (320, 180)):
-        f.path(f"M{x},{300 - s} l30,-30 h{s} l-30,30 Z", IRON, INK, 3); f.path(f"M{x + s},{300 - s} l30,-30 v{s} l-30,30 Z", IRON, INK, 3)
+    f = Fig("kal-two-sizes", 400, "Pieni ja suuri rautakuutio: massa on erisuuri, tiheys sama.", size=34)
+    for x, s in ((60, 90), (310, 180)):
+        d = s // 3
+        f.path(f"M{x},{300 - s} l{d},-{d} h{s} l-{d},{d} Z", IRON, INK, 3); f.path(f"M{x + s},{300 - s} l{d},-{d} v{s} l-{d},{d} Z", IRON, INK, 3)
         f.rect(x, 300 - s, s, s, IRON, INK, 3, 0)
-    _t(f, 120, 370, "pieni", INK, 36, 180); _t(f, 430, 370, "suuri", INK, 36, 180)
+    _t(f, 120, 370, "pieni", INK, 36, 180); _t(f, 420, 370, "suuri", INK, 36, 180)
     return f.svg()
 
 
 FIGURES.update({"m-rho-v": m_rho_v, "units": units, "densities": densities, "two-sizes": two_sizes})
+
+
+def graph3():
+    f = Fig("kal-mv3", 500, "Massa tilavuuden funktiona raudalle, alumiinille ja vedelle. Raudan suoralla tilavuuden kolminkertaistuessa 5:stä 15 cm³:iin massa kolminkertaistuu 39 g:sta 118 g:aan.", size=32)
+    a = _Ax(f, (0, 34), (0, 200), [5, 10, 15, 20, 30], [50, 100, 150, 200], r"V\ (\text{cm}^3)", r"m\ (\text{g})", h=500)
+    a.line([(0, 0), (24, 24)], COLD, 5)
+    a.line([(0, 0), (24, 64.8)], HEAT, 5)
+    a.line([(0, 0), (24, 188.9)], IRON, 5)
+    a.points([(5, 39.35), (15, 118.05)], IRON)
+    f.tex(a.X(24.6), a.Y(188), r"\text{rauta}", "start", INK, 32, 120, True)
+    f.tex(a.X(24.6), a.Y(65), r"\text{alumiini}", "start", HEAT, 32, 150, True)
+    f.tex(a.X(24.6), a.Y(24), r"\text{vesi}", "start", COLD, 32, 100, True)
+    return f.svg()
+
+
+FIGURES.update({"graph3": graph3})

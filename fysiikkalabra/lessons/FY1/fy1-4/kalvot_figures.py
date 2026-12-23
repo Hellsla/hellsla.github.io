@@ -77,8 +77,8 @@ def fit():
     a.line(cart, HEAT, 3, "10 8")
     a.line([(0, 0), (7, 3.5)], INK, 4)
     a.points(cart)
-    f.line(238, 302, 288, 302, INK, 4); f.tex(300, 302, r"\text{sovitettu suora}", "start", INK, 30, 280)
-    f.line(238, 344, 288, 344, HEAT, 3, "10 8"); f.tex(300, 344, r"\text{murtoviiva: ei näin}", "start", HEAT, 30, 320)
+    f.line(120, 96, 160, 96, INK, 4); f.tex(172, 96, r"\text{sovitettu suora}", "start", INK, 30, 280)
+    f.line(120, 136, 160, 136, HEAT, 3, "10 8"); f.tex(172, 136, r"\text{murtoviiva: ei näin}", "start", HEAT, 30, 320)
     return f.svg()
 
 
@@ -90,7 +90,7 @@ def proportion():
     f.circle(a.X(0), a.Y(2), 10, HEAT, WHITE, 2)
     f.tex(a.X(0) + 16, a.Y(2) - 28, r"b", "start", HEAT, 34, 40)
     f.tex(a.X(5.0), a.Y(6.35), r"b = 0", "end", COLD, 34, 120, True)
-    f.tex(a.X(5.4), a.Y(3.75), r"b \ne 0", "middle", HEAT, 34, 120, True)
+    f.tex(a.X(5.4), a.Y(3.4), r"b \ne 0", "middle", HEAT, 34, 120, True)
     return f.svg()
 
 
@@ -119,7 +119,7 @@ def slope():
     a.points([(2, 2), (8, 5)])
     f.tex(a.X(5), a.Y(2) + 28, r"\Delta x", "middle", INK, 34, 90, True)
     f.tex(a.X(8) + 14, a.Y(3.5), r"\Delta y", "start", INK, 34, 80)
-    f.tex(a.X(0) + 14, a.Y(1) - 26, r"b", "start", HEAT, 34, 40)
+    f.tex(a.X(0) + 20, a.Y(1) + 26, r"b", "start", HEAT, 34, 40)
     f.tex(a.X(2) - 10, a.Y(2) - 30, r"P_1", "end", COLD, 34, 60)
     f.tex(a.X(8) - 16, a.Y(5) - 26, r"P_2", "end", COLD, 34, 60)
     return f.svg()
@@ -131,7 +131,7 @@ def signs():
     a.line([(0, 1), (6.5, 6)], COLD, 5)
     a.line([(0, 6), (6.5, 1.5)], HEAT, 5)
     f.tex(a.X(5.0), a.Y(6.3), r"k > 0", "end", COLD, 34, 140, True)
-    f.tex(a.X(5.6), a.Y(1.0), r"k < 0", "middle", HEAT, 34, 140, True)
+    f.tex(a.X(5.6), a.Y(0.6), r"k < 0", "middle", HEAT, 34, 140, True)
     return f.svg()
 
 
@@ -148,7 +148,7 @@ def _kettle(fid, label, fitted):
             cx, cy = a.X(t), a.Y(T)
             f.line(cx - 13, cy - 13, cx + 13, cy + 13, HEAT, 5); f.line(cx - 13, cy + 13, cx + 13, cy - 13, HEAT, 5)
             f.tex(a.X(t) + dx, a.Y(T) + dy, name, "start", HEAT, 34, 40)
-        f.tex(a.X(2.5) + 8, a.y0 - 24, r"2{,}5\,\text{min}", "start", GOOD, 30, 170, True)
+        f.tex(a.X(2.5) + 8, a.Y(6), r"2{,}5\,\text{min}", "start", GOOD, 30, 170, False)
     return f.svg()
 
 
@@ -231,7 +231,7 @@ def one_far():
 
 def two_points():
     f = Fig("kal-two", 470, "Matka-aikakuvaaja: suora kulkee pisteiden (2,0 s; 3,0 m) ja (6,0 s; 11,0 m) kautta.", size=34)
-    a = _Ax(f, (0, 7), (0, 14), [2, 4, 6], [3, 7, 11], r"t\ (\text{s})", r"s\ (\text{m})")
+    a = _Ax(f, (0, 7), (0, 14), [2, 4, 6], [4, 8, 12], r"t\ (\text{s})", r"s\ (\text{m})")
     a.line([(1.2, 1.4), (6.6, 12.2)], INK, 4)
     a.points([(2, 3), (6, 11)])
     return f.svg()

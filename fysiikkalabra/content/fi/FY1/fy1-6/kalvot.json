@@ -21,7 +21,7 @@
 
     {"type": "kokeile", "id": "simulaatio", "title": "Pudota kaksi kappaletta", "poster": "kalvo/same-fall", "notes": "Aseta massat 1,0 kg ja 5,0 kg. Vertaa ensin tyhjiössä, sitten ilmassa. Kysy ennen pudotusta: kumpi ehtii ensin?"},
 
-    {"type": "pohdi", "id": "pysahdy-ei-levosta", "title": "Entä kun kappale ei lähde levosta?", "left": [{"p": "Alaspäin liikkuvan kappaleen nopeus on $5{,}0\\,\\text{m/s}$. Mikä on nopeus $2{,}0\\,\\text{s}$ myöhemmin, kun ilmanvastusta ei ole?", "f": false}, {"p": "$\\Delta v = g\\,\\Delta t \\approx 19{,}6\\,\\text{m/s}$"}, {"p": "Nopeus on noin $25\\,\\text{m/s}$. Kappaleen **ei tarvitse** lähteä levosta."}], "right": [{"fig": "kalvo/vt5", "f": false}], "cols": "c46"},
+    {"type": "pohdi", "id": "pysahdy-ei-levosta", "title": "Entä kun kappale ei lähde levosta?", "left": [{"p": "Alaspäin liikkuvan kappaleen nopeus on $5{,}0\\,\\text{m/s}$. Mikä on nopeus $2{,}0\\,\\text{s}$ myöhemmin, kun ilmanvastusta ei ole?", "f": false}, {"p": "$\\Delta v = g\\,\\Delta t \\approx 19{,}6\\,\\text{m/s}$"}, {"p": "Nopeus on noin $25\\,\\text{m/s}$. Kappaleen **ei tarvitse** lähteä levosta."}], "right": [{"fig": "kalvo/vt5"}], "cols": "c46"},
 
     {"type": "esimerkki", "id": "esim1", "title": "Kivi sillalta", "box": "Esimerkki", "left": [{"p": "Kivi pudotetaan levosta sillalta, ja se osuu veteen $1{,}5\\,\\text{s}$ myöhemmin.", "f": false}, {"p": "Mikä on kiven nopeus veteen osuessa yksiköissä $\\text{m/s}$ ja $\\text{km/h}$? Ilmanvastus jätetään huomiotta.", "f": false}], "right": [{"fig": "kalvo/bridge", "f": false}], "cols": "c46", "pen": false},
 
@@ -29,6 +29,6 @@
 
     {"type": "tilanne", "id": "pomppu", "title": "Kuvien välit paljastavat kiihtyvyyden", "cols": "c64", "left": [{"img": "pics/fy1/bouncing-ball-strobe.webp", "alt": "Pomppivan keltaisen pallon kuvat yhtä pitkin aikavälein; alaosissa kuvat ovat kauempana toisistaan.", "f": false}], "right": [{"p": "Kuvat on otettu **yhtä pitkin aikavälein**."}, {"p": "Pudotessaan pallo **kiihtyy**, joten kuvien välit kasvavat."}]},
 
-    {"type": "pohdi", "id": "virhekasitys", "title": "Putoaako raskas nopeammin ilman ilmanvastusta?", "left": [{"p": "Entä onko $g = 9{,}81\\,\\text{m/s}^2$ nopeus?", "f": false}, {"p": "**Ei kumpikaan.** Ilman ilmanvastusta kaikilla kappaleilla on sama $g$."}, {"p": "$g$ kertoo, kuinka paljon nopeus kasvaa **joka sekunti**. Nopeus itse on $g\\,t$."}], "right": [{"fig": "kalvo/same-fall", "f": false}], "cols": "c46"}
+    {"type": "pohdi", "id": "virhekasitys", "title": "Putoaako raskas nopeammin ilman ilmanvastusta?", "left": [{"p": "Entä onko $g = 9{,}81\\,\\text{m/s}^2$ nopeus?", "f": false}, {"p": "**Ei kumpikaan.** Ilman ilmanvastusta kaikilla kappaleilla on sama $g$."}, {"p": "$g$ kertoo, kuinka paljon nopeus kasvaa **joka sekunti**. Levosta lähteneen kappaleen nopeus on $g\\,t$."}], "right": [{"fig": "kalvo/same-fall", "f": false}], "cols": "c46"}
   ]
 }

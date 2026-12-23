@@ -49,7 +49,7 @@ def title():
     label = re.search(r'aria-label="[^"]*"', art).group(0)
     body = art[art.index(">") + 1:art.rindex("</svg>")]
     return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#f6f1e6"/>'
-            f'<rect y="600" width="1200" height="534" fill="#e9c98a"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
+            f'<rect y="600" width="1200" height="534" fill="#e9c98a"/><svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="hidden">{body}</svg></svg>')
 
 
 def setup():
@@ -82,6 +82,7 @@ def uncertainty():
     f.tex(a.X(1) + 16, a.Y(21), r"20\,\%", "start", INK, 32, 110, True)
     f.tex(a.X(4) + 6, a.Y(8.6), r"5{,}0\,\%", "start", INK, 32, 130, True)
     f.tex(a.X(10), a.Y(8.6), r"2{,}0\,\%", "middle", INK, 32, 130, True)
+    f.tex(a.X(6.5), a.Y(1.3), r"\varepsilon \le 5\,\%", "middle", GOOD, 30, 170)
     return f.svg()
 
 
@@ -146,9 +147,9 @@ def cycle():
 
 def hypothesis():
     f = Fig("kal-hyp", 470, "Ennuste: matka on suoraan verrannollinen aikaan, suora origon kautta.", size=34)
-    a = _Ax(f, (0, 6), (0, 3), [2, 4], [1, 2], r"t", r"s")
+    a = _Ax(f, (0, 6), (0, 3), [2, 4], [1, 2], r"t\ (\text{s})", r"s\ (\text{m})")
     a.line([(0, 0), (5.5, 2.75)], COLD, 5)
-    _m(f, a.X(2.2), a.Y(2.3), r"s = vt", COLD, 40, 200)
+    f.tex(a.X(2.2), a.Y(2.3), r"s = vt", "middle", COLD, 40, 200, True)
     return f.svg()
 
 
@@ -172,7 +173,7 @@ def checklist():
 
 
 def notebook():
-    f = Fig("kal-note", 420, "Mittauspöytäkirjan taulukko: matka ja kolme aikaa, huomio.", size=34)
+    f = Fig("kal-note", 420, "Mittauspöytäkirjan taulukko: matka ja kolme mitattua aikaa.", size=34)
     rows = ((r"s\ (\text{m})", r"t_1\ (\text{s})", r"t_2\ (\text{s})", r"t_3\ (\text{s})"),
             ("0{,}50", "1{,}3", "1{,}1", "1{,}4"), ("1{,}00", "2{,}5", "2{,}3", "2{,}6"), ("1{,}50", "3{,}7", "3{,}5", "3{,}6"))
     for i, row in enumerate(rows):
@@ -195,11 +196,41 @@ def report():
 
 def mismatch():
     f = Fig("kal-miss", 470, "Mittauspisteet eivät asetu ennustetun suoran viereen vaan kaartuvat: hypoteesi ei saa tukea.", size=34)
-    a = _Ax(f, (0, 6), (0, 3), [2, 4], [1, 2], r"t", r"s")
+    a = _Ax(f, (0, 6), (0, 3), [2, 4], [1, 2], r"t\ (\text{s})", r"s\ (\text{m})")
     a.line([(0, 0), (5.5, 2.75)], MUTED, 4, "10 8")
     a.points([(1, 0.2), (2, 0.5), (3, 0.95), (4, 1.6), (5, 2.55)], HEAT)
-    _t(f, a.X(2), a.Y(2.3), "ennuste", MUTED, 32, 180)
+    f.tex(a.X(2), a.Y(2.3), r"\text{ennuste}", "middle", MUTED, 32, 180, True)
     return f.svg()
 
 
 FIGURES.update({"cycle": cycle, "hypothesis": hypothesis, "battery": battery, "checklist": checklist, "notebook": notebook, "report": report, "mismatch": mismatch})
+
+
+def uncertainty2():
+    f = Fig("kal-eps2", 500, "Suhteellinen epävarmuus ajan funktiona, kun ajan epävarmuus on 0,2 s: 2,0 % tai pienempi, kun aika on vähintään 10 s.", size=32)
+    a = _Ax(f, (0, 11), (0, 25), [2, 4, 6, 8, 10], [5, 10, 15, 20], r"t\ (\text{s})", r"\varepsilon\ (\%)", h=500)
+    f.rect(a.X(10), a.Y(2), a.X(11) - a.X(10), a.Y(0) - a.Y(2), GOOD_LIGHT, None, 0, 0)
+    a.line([(t / 10, 20 / (t / 10)) for t in range(8, 111, 2)], INK, 4)
+    a.points([(10, 2)])
+    f.tex(a.X(10), a.Y(8.6), r"2{,}0\,\%", "middle", INK, 32, 130, True)
+    f.tex(a.X(7), a.Y(21), r"\varepsilon \le 2{,}0\,\%", "middle", GOOD, 34, 220)
+    f.tex(a.X(7), a.Y(17), r"t \ge 10\,\text{s}", "middle", GOOD, 34, 220)
+    return f.svg()
+
+
+def setup_q():
+    f = Fig("kal-setup-q", 430, "Leluauto ajaa lähtöviivalta maaliviivalle nopeudella 0,42 m/s; ajan epävarmuus on 0,2 s ja lyhintä matkaa kysytään.", size=34)
+    f.line(20, 230, 580, 230, INK, 4)
+    for x in (80, 500): f.line(x, 120, x, 230, INK, 4, "10 8")
+    f.path("M100,190 h80 l-6,24 h-68 Z", HEAT, INK, 3)
+    f.circle(116, 218, 14, INK); f.circle(164, 218, 14, INK)
+    f.arrow(200, 190, 290, 190, COLD, 6, 22)
+    f.tex(330, 160, r"v = 0{,}42\,\text{m/s}", "middle", COLD, 34, 250)
+    f.line(80, 290, 500, 290, INK, 3); f.line(80, 274, 80, 306, INK, 3); f.line(500, 274, 500, 306, INK, 3)
+    f.tex(290, 334, r"s_\text{min} = \text{?}", "middle", INK, 36, 300)
+    f.circle(300, 66, 46, WHITE, INK, 5); f.line(300, 66, 300, 32, INK, 5); f.line(300, 66, 326, 82, HEAT, 5); f.circle(300, 66, 6, INK)
+    f.tex(290, 394, r"\Delta t = 0{,}2\,\text{s}", "middle", INK, 34, 300)
+    return f.svg()
+
+
+FIGURES.update({"uncertainty2": uncertainty2, "setup-q": setup_q})

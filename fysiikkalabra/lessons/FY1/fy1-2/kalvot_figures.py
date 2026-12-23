@@ -27,7 +27,7 @@ def quantity():
     f.path("M60,66 L78,58 V74 Z", INK)
     f.rect(110, 44, 392, 44, HEAT_LIGHT, INK, 3)
     f.rect(502, 44, 38, 44, ALUMINIUM, INK, 3, 8)
-    f.rect(40, 106, 520, 72, SAND_LIGHT, INK, 3, 6)
+    f.rect(40, 106, 535, 72, SAND_LIGHT, INK, 3, 6)
     for i in range(121):
         x = 60 + 4 * i
         f.line(x, 106, x, 106 + (28 if i % 10 == 0 else 17 if i % 5 == 0 else 9), INK, 2.5 if i % 10 == 0 else 1.5)
@@ -73,8 +73,8 @@ def prefixes():
 def scales():
     f = Fig("kal-s", 560, "Jokaiselle mittakaavalle oma yksikkö: femtometri, nanometri, mikrometri, kilometri, astronominen yksikkö ja valovuosi.", size=34)
     rows = [("atomiydin", r"1\,\text{fm} = 10^{-15}\,\text{m}"), ("atomi", r"1\,\text{nm} = 10^{-9}\,\text{m}"),
-            ("punasolu", r"1\,\mu\text{m} = 10^{-6}\,\text{m}"), ("Maa", r"1\,\text{km} = 10^{3}\,\text{m}"),
-            ("planeettojen radat", r"1\,\text{AU} \approx 1{,}5\cdot10^{11}\,\text{m}"), ("tähtien välit", r"\text{valovuosi} \approx 9{,}46\cdot10^{15}\,\text{m}")]
+            ("punasolu", r"1\,\text{µm} = 10^{-6}\,\text{m}"), ("Maa", r"1\,\text{km} = 10^{3}\,\text{m}"),
+            ("planeettojen radat", r"1\,\text{AU} \approx 1{,}5\cdot10^{11}\,\text{m}"), ("tähtien välit", r"1\,\text{valovuosi} \approx 9{,}46\cdot10^{15}\,\text{m}")]
     for k, (name, unit) in enumerate(rows):
         y = 48 + k * 92
         if k % 2 == 0: f.rect(0, y - 45, 600, 90, ICE, None, 0, 12)
@@ -148,20 +148,21 @@ def _ruler(f, x, y, w, n, h=46, labels=()):
 
 
 def voyager_rulers():
-    f = Fig("kal-voyr", 440, "Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakoväli on eri tiheä.", size=34)
+    f = Fig("kal-voyr", 480, "Aurinko, Voyager 2 ja sama matka kolmella viivaimella, joiden jakoväli on eri tiheä.", size=34)
     f.circle(50, 70, 34, HEAT); f.path("M520,55 h34 v30 h-34 Z", SAND_LIGHT, INK, 3); f.path("M520,58 q-22,12 0,24 Z", WHITE, INK, 3)
     f.line(96, 70, 490, 70, INK, 4, "12 9")
     _t(f, 90, 140, "Aurinko", INK, 30, 160); _t(f, 505, 140, "Voyager 2", INK, 30, 190)
     for k, n in enumerate((4, 10, 40)):
         _ruler(f, 50, 190 + k * 80, 500, n)
+    _t(f, 300, 456, "ei mittakaavassa", MUTED, 30, 300)
     return f.svg()
 
 
 def metre():
-    f = Fig("kal-metre", 330, "Viivain: 2,5 m on 2500 mm.", size=34)
+    f = Fig("kal-metre", 330, "Viivain, jonka pituus on 2,5 m.", size=34)
     _ruler(f, 30, 110, 540, 25, 60, ((0, "0"), (0.4, "1\\,\\text{m}"), (0.8, "2\\,\\text{m}")))
     f.line(30, 70, 570, 70, HEAT, 5); f.line(30, 56, 30, 84, HEAT, 5); f.line(570, 56, 570, 84, HEAT, 5)
-    _m(f, 300, 30, r"2{,}5\,\text{m} = 2500\,\text{mm}", HEAT, 38, 480)
+    _m(f, 300, 30, r"2{,}5\,\text{m} = \text{?}\,\text{mm}", HEAT, 38, 480)
     _t(f, 300, 270, "millimetri on metrin tuhannesosa", MUTED, 30, 560)
     return f.svg()
 
@@ -173,6 +174,7 @@ def ladder():
         f.rect(x, y, 110, 70, COLD_LIGHT, COLD, 3, 10); _m(f, x + 55, y + 36, rf"\text{{{u}}}", INK, 36, 100)
         if s:
             f.arrow(x - 40, y - 40, x + 20, y - 4, INK, 4, 14); _m(f, x + 45, y - 70, rf"\cdot {s}", HEAT, 32, 130)
+    _t(f, 220, 400, "lukuarvo kerrotaan", HEAT, 30, 400)
     return f.svg()
 
 

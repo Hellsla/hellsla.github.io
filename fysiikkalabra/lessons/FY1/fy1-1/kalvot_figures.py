@@ -19,7 +19,7 @@ def title():
     body = art[art.index(">") + 1:art.rindex("</svg>")]
     again = re.sub(r'(id="|url\(#|href="#)', r'\1b-', body)   # the second copy gets ids of its own
     return (f'<svg data-style="house" viewBox="0 0 600 615" role="img" {label}><rect width="600" height="615" fill="#f6f1e6"/>'
-            f'<svg x="0" y="10" width="600" height="232" viewBox="6 150 762 300">{body}</svg>'
+            f'<svg x="0" y="10" width="600" height="232" viewBox="6 150 783 300">{body}</svg>'
             f'<svg x="120" y="245" width="360" height="360" viewBox="788 106 388 388">{again}</svg></svg>')
 
 
@@ -42,7 +42,7 @@ def axis():
     f = Fig("kal-axis", 604, "Pystyakseli kymmenpotensseina: protoni 10 potenssiin −15 metriä, vetyatomi −10, ihminen 0, Maa 7, Linnunrata 21 ja havaittava maailmankaikkeus 27.", size=32)
     x = 130
     Y = lambda e: 540 - (e + 15) * 12
-    f.arrow(x, 560, x, 22, INK, 3, 16)
+    f.arrow(x, 560, x, 4, INK, 3, 16)
     for e, name, size in ((-15, "protoni", "10^{-15}"), (-10, "vetyatomi", "10^{-10}"), (0, "ihminen", "10^{0}"), (7, "Maa", "10^{7}"),
                           (21, "Linnunrata", "10^{21}"), (27, "havaittava maailmankaikkeus", "10^{27}")):
         y = Y(e)
@@ -55,7 +55,7 @@ def axis():
 
 def matter():
     page = _page()
-    f = Fig("kal-matter", 600, "Aineen rakenne ylhäältä alas, ei mittakaavassa: vesimolekyyli, atomi, ydin, protoni ja neutroni sekä kvarkki. Elektroni on erillinen haara suoraan atomista.", size=32)
+    f = Fig("kal-matter", 640, "Aineen rakenne ylhäältä alas, ei mittakaavassa: vesimolekyyli, atomi, ydin, protoni ja neutroni sekä kvarkki. Elektroni on erillinen haara suoraan atomista.", size=32)
     xi, ys = 70, [62, 180, 298, 416, 534]
     for y in ys[:-1]:
         f.arrow(xi, y + 45, xi, y + 72, MUTED, 3, 12)
@@ -75,6 +75,7 @@ def matter():
     for (name, size), y in zip(rows, ys):
         f.tex(150, y - 20, rf"\text{{{name}}}", "start", INK, 32)
         f.tex(150, y + 24, size, "start", COLD, 32, 440)
+    f.tex(340, 618, r"\text{ei mittakaavassa}", "middle", MUTED, 30, 320)
     return f.svg()
 
 
@@ -99,7 +100,7 @@ def stadium():
 
 def address():
     f = Fig("kal-address", 560, "Maan osoite sisäkkäisinä laatikoina, ei mittakaavassa: havaittava maailmankaikkeus, Virgon superjoukko, Paikallinen ryhmä, "
-            "Linnunrata, Aurinkokunta sekä Maa ja Kuu.", size=30)
+            "Linnunrata, planeettojen alue sekä Maa ja Kuu.", size=30)
     levels = [("havaittava maailmankaikkeus", "10^{27}", WHITE), ("Virgon superjoukko", "10^{24}", GLASS), ("Paikallinen ryhmä", "10^{23}", COLD_LIGHT),
               ("Linnunrata", "10^{21}", ICE), ("planeettojen alue", "10^{13}", HEAT_LIGHT), ("Maa ja Kuu", "10^{9}", WHITE)]
     step = 88
@@ -113,7 +114,7 @@ def address():
 
 
 def objects():
-    f = Fig("kal-objects", 560, "Tähtitieteellisiä kohteita pienimmästä suurimpaan: neutronitähti, Maa, Aurinko, musta aukko, Orionin sumu ja Linnunrata.", size=32)
+    f = Fig("kal-objects", 600, "Tähtitieteellisiä kohteita pienimmästä suurimpaan: neutronitähti, Maa, Aurinko, musta aukko, Orionin sumu ja Linnunrata. Kuvakkeet eivät ole mittakaavassa.", size=32)
     rows = [("neutronitähti", r"2\cdot10^{4}"), ("planeetta: Maa", r"1{,}3\cdot10^{7}"), ("tähti: Aurinko", r"1{,}4\cdot10^{9}"),
             ("musta aukko", r"2{,}5\cdot10^{10}"), ("Orionin sumu", r"2\cdot10^{17}"), ("galaksi: Linnunrata", r"10^{21}")]
     for i, (name, size) in enumerate(rows):
@@ -134,6 +135,7 @@ def objects():
         else:
             f.tex(104, y, rf"\text{{{name}}}", "start", INK, 32)
         f.tex(590, y, size + r"\,\text{m}", "end", MUTED, 32, 220)
+    f.tex(300, 578, r"\text{kuvakkeet eivät ole mittakaavassa}", "middle", MUTED, 30, 560)
     return f.svg()
 
 
@@ -147,7 +149,7 @@ def forces():
     f.add(f'<ellipse cx="135" cy="160" rx="100" ry="58" fill="none" stroke="{MUTED}" stroke-width="2" stroke-dasharray="7 6"/>')
     f.circle(135, 160, 26, HEAT_LIGHT, HEAT, 3); f.circle(235, 160, 14, WATER, INK, 2.5)
     f.arrow(218, 160, 170, 160, HOT, 6, 18)
-    f.tex(195, 126, r"\overline{F}", "middle", HOT, 34, 40)
+    f.tex(195, 190, r"\overline{F}", "middle", HOT, 34, 40)
     f.tex(150, 250, r"\text{Maa ja Aurinko}", "middle", MUTED, 28, 290)
     # electromagnetic
     f.circle(385, 150, 28, HOT, INK, 2.5); f.tex(385, 150, "+", "middle", WHITE, 34, 40)
@@ -163,7 +165,7 @@ def forces():
     f.arrow(387, 430, 430, 430, INK, 4, 15)
     f.circle(464, 430, 26, HOT, INK, 2.5); f.tex(464, 430, r"\text{p}", "middle", WHITE, 30, 40)
     f.arrow(488, 414, 528, 385, COLD, 4, 15); f.circle(540, 376, 12, COLD, INK, 2)
-    f.tex(562, 374, r"\text{e}^-", "start", INK, 28, 36)
+    f.tex(554, 374, r"\text{e}^-", "start", INK, 28, 36)
     f.add(f'<line x1="488" y1="446" x2="530" y2="476" stroke="{MUTED}" stroke-width="3" stroke-dasharray="6 5"/>')
     f.tex(552, 486, r"\bar{\nu}", "middle", MUTED, 30, 36)
     f.tex(450, 525, r"\beta^{-}\text{-hajoaminen}", "middle", MUTED, 28, 290)
@@ -221,13 +223,14 @@ def _ruler(f, x, y, w, n, h=46, labels=()):
 
 
 def powers():
-    f = Fig("kal-pow", 440, "Kaksi pientä pituutta kymmenpotenssimuodossa: protonin halkaisija 1,7·10⁻¹⁵ m ja Planckin pituus 1,6·10⁻³⁵ m.", size=34)
+    f = Fig("kal-pow", 480, "Kaksi pientä pituutta kymmenpotenssimuodossa: protonin halkaisija 1,7·10⁻¹⁵ m ja Planckin pituus 1,6·10⁻³⁵ m. Ei mittakaavassa.", size=34)
     f.circle(300, 90, 62, HEAT_LIGHT, HEAT, 4)
     _t(f, 300, 190, "protoni")
     _m(f, 300, 240, r"1{,}7\cdot10^{-15}\,\text{m}", INK, 40, 420)
     f.circle(300, 310, 7, INK)
     _t(f, 300, 356, "Planckin pituus (laskettu)", INK, 34, 560)
     _m(f, 300, 408, r"1{,}6\cdot10^{-35}\,\text{m}", INK, 40, 420)
+    _t(f, 300, 456, "ei mittakaavassa", MUTED, 30, 300)
     return f.svg()
 
 
@@ -250,18 +253,20 @@ def atom():
     f.circle(470, 210, 80, HEAT_LIGHT, HEAT, 4)
     f.line(207, 204, 420, 148, MUTED, 3, "8 6"); f.line(207, 216, 420, 272, MUTED, 3, "8 6")
     _t(f, 200, 416, "vetyatomi"); _t(f, 470, 330, "protoni", INK, 34, 200)
-    _t(f, 400, 34, "ei mittakaavassa", MUTED, 30, 390)
+    _t(f, 450, 438, "ei mittakaavassa", MUTED, 30, 300)
     return f.svg()
 
 
 def lightyear():
-    f = Fig("kal-ly", 420, "Tähti neljän valovuoden päässä Maasta; valo kulkee matkan neljässä vuodessa.", size=34)
+    f = Fig("kal-ly", 460, "Tähti neljän valovuoden päässä Maasta; valo kulkee matkan neljässä vuodessa.", size=34)
     f.circle(80, 200, 36, COLD, WHITE, 3)
     f.path("M520,150 l14,36 h38 l-30,23 l12,37 l-34,-22 l-34,22 l12,-37 l-30,-23 h38 Z", HEAT, INK, 3)
     f.arrow(500, 200, 130, 200, HEAT, 5, 22)
     _t(f, 80, 280, "Maa", INK, 34, 140); _t(f, 520, 290, "tähti", INK, 34, 140)
     f.line(80, 340, 520, 340, INK, 4); f.line(80, 326, 80, 354, INK, 4); f.line(520, 326, 520, 354, INK, 4)
     _m(f, 300, 386, r"4\ \text{valovuotta}", INK, 36, 340)
+    _t(f, 310, 160, "valo", HEAT, 34, 140)
+    _t(f, 300, 436, "ei mittakaavassa", MUTED, 30, 300)
     return f.svg()
 
 
