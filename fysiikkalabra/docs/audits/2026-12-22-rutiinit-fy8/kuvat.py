@@ -10,7 +10,8 @@ from PIL import Image, ImageChops
 from playwright.sync_api import sync_playwright
 
 SCALE = 1.5   # the SVG is 600 px wide on the page, 900 px in the file
-PICS = [("fy8-3/levels-task", "rutiini-tasot"), ("fy8-6/ryhma", "rutiini-led"), ("fy8-13/vaimennus", "rutiini-betoni")]
+PICS = [("fy8-3/levels-task", "rutiini-tasot"), ("fy8-6/ryhma", "rutiini-led"), ("fy8-13/vaimennus", "rutiini-betoni"),
+        ("fy8-14/fdg", "rutiini-fdg"), ("fy8-12/tuntematon", "rutiini-vaimennus"), ("fy8-16/hubble-t", "rutiini-hubble")]
 
 
 def svg(figure, lang):
@@ -31,6 +32,8 @@ def main():
         jobs = []
         for figure, out in PICS:
             fi, en = svg(figure, None), svg(figure, "en")
+            if figure == "fy8-12/tuntematon":   # the axis of the lesson figure names only the unit; the routine picture also names the quantity
+                fi, en = (t.replace(r"$\text{%s}\ /\ \text{min}$" % w, r"$I\ (\text{%s}/\text{min})$" % w) for t, w in ((fi, "pulssia"), (en, "pulses")))
             jobs += [(out, fi)] + ([(out + ".en", en)] if en != fi else [])
         for out, drawing in jobs:
             css = (ROOT / "templates/site.css").read_text()
