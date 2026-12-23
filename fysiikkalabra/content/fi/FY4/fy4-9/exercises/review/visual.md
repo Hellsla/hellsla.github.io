@@ -6,9 +6,8 @@ CONTENT-HASH: 7156e91a98ec8121
 ## Polish
 
 ## Checked
-- Own Playwright captures at 390 px from preview/fy4-9.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 8 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Packet mode delta with no changed line; hash equals the passed version. Captures regenerated from the built preview.
+- Opened: fy4-9-open-exercises-L2-1280-1, -2, -3.png: solution cards, chains and answer boxes intact, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

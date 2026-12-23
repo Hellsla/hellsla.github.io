@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 2d1c11fb002800a3
+CONTENT-HASH: b5d49c8c68677db0
 
 ## Blocking
 
 ## Polish
-Carried over (text unchanged):
-- solutions.md:392, fy4-s3 d, Periaate — "vain, kun siihen vaikuttaa voima (Newtonin ensimmäinen laki)" — the law speaks of a non-zero total force: "kokonaisvoima".
-- solutions.md:378, fy4-s3 b, Järkevyys — "Noin $40\,\%$ siitä kuluu peltien rutistumiseen" — the energy is not used up: "muuttuu sisäenergiaksi, kun pellit rutistuvat".
+- fy4-s3 d, Principle — a velocity changes "only when a force acts" — "only when the net force is not zero".
+- fy4-s3 e — the computed value is called a lower limit; that holds only for the one assumption named — name it in the same sentence.
+- fy4-s3 b — the energy "goes into crumpling the metal" — say that it becomes internal energy.
 
 ## Checked
-- Delta only: one comma in the Annettu line of fy4-s1 c, after $g = 9{,}81\,\text{m/s}^2$. A git diff against the commit of the previous report shows no other change in tasks.json, solutions.md, answers.py or figures.py.
-- The line now lists four separate data: the angle, $g$, the graph of part a and the mass. Values and units are unchanged and right.
-- They are what the solution uses, and the mass is said not to be needed. Recomputed: $\mu_\text{A} = 0{,}0301$ and $\mu_\text{B} = 0{,}0449$, as in the solution ($0{,}030$ and $0{,}045$) and answers.py.
-- answers.py runs and gives the same values.
-- Everything else stands on the previous PASS. Captures: none opened.
-- Hash 2d1c11fb002800a3 at the start and the end.
+- Tasks, solutions, rubrics and answers.py read; numbers compared with the Finnish version: no differences.
+- Own script, fy4-s1: a₀ = 0.449 m/s², μ = 0.030, 0.045 and 0.024, and the accepted ranges. All agree.
+- Own script, the other tasks: 17.2 N, 29.1 N, 13.57 m/s, 13.64 m/s = 49.1 km/h, 4455 N = 6.7mg. All agree.
+- Friction during the collision has an impulse of 2605 N·s, 11 %: leaving it out is stated and reasonable.
+- Rubric points add up in every part: 3+3+5+3+5, 3+4+3+4 and 4+4+3+3+2.
+- The new first-person criteria ask only what the task asks and the solution shows. The accepted calculator fit and μ from 0.022 to 0.026 are right.
+- Each alternative under the accepted methods is valid, and it says which criterion it fills.
+- Figures viewed as drawn by figures.py: lines, forces and momentum arrows agree with the tasks. Every source note says that the data are calculated from models or made up.
+- Scope: FY4 motion, forces, friction and momentum, with energy from FY2; no later physics.
+- Hash the same at the start and the end.

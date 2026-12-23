@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: 43bd0ce5e456c5f0
+VERDICT: FAIL
+CONTENT-HASH: 6b83d86fc1a1e43c
 
 ## Blocking
+- [Major] 8-18 (fy4-6-L2-08), figure fy4-6/ex-laatikot — panels B and D are labelled "levossa" in Finnish on the English page — an English reader cannot tell that boxes B and D are at rest, which decides the friction type, from the picture — add "levossa": "at rest" to content/en/FY4/fy4-6/figures.json (the label comes from lessons/FY4/fy4-6/figures.py lines 402 and 414) and rebuild.
 
 ## Polish
+(none)
 
 ## Checked
-- Own Playwright captures at 390 px from preview/en/fy4-6.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 4 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Delta: own 390 px captures from preview of 8-10 (correct option and feedback), 8-16, 8-18 (ex-laatikot figure) and 8-22, solutions open; no KaTeX errors, width 390 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 3 · typography 5 · Finnish 4 · accessibility 4

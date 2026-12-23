@@ -16,3 +16,4 @@ CONTENT-HASH: 55634e03818643f3
 - No mistake value lies inside the band of the right answer or of another mistake.
 - Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
 - Hash 55634e03818643f3 at start and end.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the judgement above stands; nothing was judged again.

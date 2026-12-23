@@ -571,12 +571,12 @@
      "text": "Kumman mittauksen epävarmuus, nopeuden vai matkan, vaikuttaa tulokseen enemmän? Ehdota, miten tämän mittauksen tarkkuutta voisi parantaa. Vihje: Laske, kuinka paljon kerroin muuttuu, kun muutat vain toista mittaustulosta.",
      "criteria": [
       {
-       "text": "Vertasin suhteellisia epävarmuuksia: nopeuden $2\\,\\%$ ja matkan noin $2\\,\\%$.",
+       "text": "Vertasin suhteellisia epävarmuuksia (nopeuden $2\\,\\%$ ja matkan noin $2\\,\\%$) tai laskin, kuinka paljon kerroin muuttuu, kun vain toinen mittaustulos muuttuu (nopeus noin $0{,}010$, matka noin $0{,}005$).",
        "tag": "experiment",
        "points": 1
       },
       {
-       "text": "Kirjoitin, että nopeus on toisessa potenssissa, joten sen vaikutus on noin $4\\,\\%$ ja nopeuden epävarmuus vaikuttaa enemmän.",
+       "text": "Kirjoitin, että nopeuden vaikutus on noin $4\\,\\%$ (nopeus on toisessa potenssissa tai laskemani muutos on suurempi), joten nopeuden epävarmuus vaikuttaa enemmän.",
        "tag": "math",
        "points": 1
       },

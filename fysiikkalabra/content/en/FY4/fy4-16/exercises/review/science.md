@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0a36c9043842e157
+CONTENT-HASH: 3e6d1a47b9e6c3cd
 
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-16/exercises/solutions.md:482 (fy4-16-L2-09, Answer) — "because the result is a difference of forces" does not say why a difference costs a figure — optional: "because the difference of the forces, about $39\,\text{N}$, is known to only two figures".
+- L2-09: the reason "because the result is a difference of forces" does not say why that costs a figure (optional).
 
 ## Checked
-- Hash the same at the start and the end. Delta only: the Answer line of fy4-16-L2-09.
-- Recomputed: (550 − 588.6) N : 60.0 kg = −0.643 m/s², direction down while the lift slows on its way up.
-- Two figures are justified: 1 N in the reading taken from the graph moves the result by 0.017 m/s² (0.627–0.660), so the third figure is not known.
-- The key 0.6433 with tolerance 2 % accepts 0.64 (0.5 % away).
-- The reasonableness line still fits: the reading is 6.6 % (about 7 %) below the weight and 0.643 : 9.81 = 0.066.
+- Delta: `mistakes`, the L3 sledge principle and the wording around the L2-09 answer.
+- L2-09: (588.6 - 550)/60 = 0.643 m/s²; mistakes 9.167 (N/m) and 38.6 (net force) match their feedback.
+- L3-02: a = 1.143 m/s² for 2.0 s gives 2.29 m/s; mistakes 1.143, 3.43 (axis time 3.0 s) and 17.33 (N/m times 2) are right.
+- Sledge: L = 16.33 m; at that greatest length it stops 5.0 m before the fence (d = 20.0 m), as the text now says.
+- L1-05 figure: not to scale is stated, only the coefficient 0.15 and the angle symbol are shown; answer 8.53° cannot be read from it.
+- Hash 3e6d1a47b9e6c3cd at start and end.

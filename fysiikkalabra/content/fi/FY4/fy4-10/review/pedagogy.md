@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 33133281aa0f2b10
+CONTENT-HASH: 123a56dff3d093b4
 
 ## Blocking
 (none)
@@ -8,4 +8,5 @@ CONTENT-HASH: 33133281aa0f2b10
 (none)
 
 ## Checked
-- batch delta review: changed Pohjatiedot rows checked against the predictions; "osa ... voi muuttua" is correct also for elastic collisions; no prediction disclosed.
+- Delta review: the only change is the feedback of the 'both conserved' conclusion option; it now compares E_k' with the initial 0.072 J, which makes the comparison explicit and repairs the misconception.
+- Nothing disclosed earlier than before (the feedback is gated on commitment).

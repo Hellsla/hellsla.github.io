@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 33133281aa0f2b10
+CONTENT-HASH: 123a56dff3d093b4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: "some of the kinetic energy can turn into" covers elastic and inelastic collisions; the earlier "lost" wording is gone; en and fi-easy say the same as fi.
+- Delta only: the feedback of one wrong option in the tape experiment.
+- Recomputed (m1 = 0.40 kg, v = 0.60 m/s, m2 = 0.20/0.40/0.60 kg): E_k = 0.072 J before; 0.048, 0.036 and 0.0288 J after. The range 0.029–0.048 J is right.
+- The new wording compares the column E_k' with the initial value, which is the right comparison; past tense for "before the collision" is consistent.
+- The option stays wrong and the feedback names the right reason: momentum is conserved, kinetic energy is not.

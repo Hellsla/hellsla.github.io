@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f559bda9f1faf8b0
+CONTENT-HASH: 1850b7fef6d55780
 
 ## Blocking
 
 ## Polish
-- exercises.json:304 (L2-11) — the rule for the order of magnitude is not in the text (carried over, optional).
+- L2-11: the order-of-magnitude rule used is not in the text (optional).
 
 ## Checked
-- Delta only: the diff was judged in the current file, with task, figure data and solution.
-- L2-09 recomputed: $0.511\cdot120=61.32$ MWh; mistakes $61320$ (kWh), $2.555$ (five days as the time) and $511$ (power) match their feedbacks.
-- L2-10 recomputed: $1637/1017=1.610$; mistakes $2.37$ (cube), $1.333$ (speeds), $620$ (difference) match.
-- L2-10 mistake $0.6213$ is the inverse ratio; its band also catches the relative increase $620/1017=0.610$, and the feedback is true for both.
-- No mistake value lies inside the band of the right answer or of another mistake.
-- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
-- Hash f559bda9f1faf8b0 at start and end.
+- Delta: L2-09 and L2-10 keys, tolerances, solutions; answers.py agrees.
+- L2-09: 0.51 MW times 120 h = 61.2, answer 61 MWh; reading 511 kW gives 61.32 and is accepted (5 %).
+- L2-10: 1640/1020 = 1.608, answer 1.6; 1637/1017 = 1.610 is accepted.
+- Two significant figures suit a graph reading; the reason given is right.
+- Cubic model (12/9)³ = 2.37 differs because the curve bends towards rated power 1650 kW.
+- Mistakes 61320, 2.555, 511, 2.37, 1.333, 0.6213, 620 match their feedback and lie outside the tolerances.
+- Hash 1850b7fef6d55780 at start and end.

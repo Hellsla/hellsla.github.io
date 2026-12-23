@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bbf2c2624de1e256
+CONTENT-HASH: e4d70c4b4c8c13bd
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: one feedback sentence of L2-09 (mistake 3.976), judged with its task, figure data and solution.
-- Recomputed: $39/9.81=3.976$, so the value does come from dividing the energy by $g$ alone; the feedback names that error correctly.
-- "putoamiskiihtyvyys" is the right name for $g$ and the term the brief's lesson uses.
-- The hint is right: $m=E_\text{p}/(gh)$, so the height is what is missing; $39/(9.81\cdot2.0)=1.99\approx2.0$ kg.
-- The feedback does not give the answer away; 3.976 is outside the band of the right answer (2.0) and of the other mistake (19.5).
-- The diff changes no answer, tolerance, unit or mistake value.
-- Hash bbf2c2624de1e256 at start and end.
+- Delta only: three places in the solutions; the fi-easy figure text now gives the axis end 6.5 m/s, as drawn.
+- L1: ½·1200·20.0² = 240 kJ; the speed 20.0 m/s has three figures and limits the result, so "three" is right (1200 kg counts as four by the guardrails).
+- Lorry and car: 40.0·√10 = 126.5 km/h, 741 kJ both; "slightly over" the motorway speed of 120 km/h is right, the old "well over" was not.
+- Bouncing ball, second zero level: 0.058·9.81 = 0.56898 N; 0.2845 → 0.284 J, −0.330 J, difference −0.6145 → −0.614 J.
+- It now equals the 0.614 J of the first zero level, which is the point of the task; the answer 0.61 J is unchanged.
+- No answer, unit or tolerance changed.

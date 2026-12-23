@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 06ba6f297e70e37e
+CONTENT-HASH: 6e3c61587debd4aa
 
 ## Blocking
 
 ## Polish
-- solutions.md (L1-04, Formula) — the step ends with "From the graph $t$ is also read directly…" after the derived formula, so the graph reading the task asks for comes second — say first that $t$ is read at the intersection, then give $x_\text{A} = x_\text{B}$ as the calculation check that the substitution performs.
+- L3-04: the margin 33 m is computed from the unrounded 267 m, while the answer now says 270 m; one word could say so (optional).
 
 ## Checked
-- Hash 06ba6f297e70e37e at start and end; only solutions.md changed; no answer, tolerance, task or id changed.
-- Captures: none opened; judged from the text and the packet's diff.
-- Uniform-motion meetings (L1-01, L1-02, L1-05, L2-01, L2-02, L2-03, L2-05, L1-07): each now starts from $x = x_0 + vt$, writes both positions, sets $x_\text{A} = x_\text{B}$ and solves symbolically; final forms unchanged.
-- L1-01, L1-04, L2-04: substitutions now put the signed $v_\text{B}$ into $v_\text{A} - v_\text{B}$ ($2.0 - (-3.0)$, $6.0 - (-2.0)$, as L2-03 already did), consistent with the symbolic form; results 4.0, 5.0, 3.75 s unchanged.
-- L2-04: $s = x_\text{B} - x_\text{A}$, $t = (x_{0\text{B}} - s)/(v_\text{A} - v_\text{B}) = 30/8.0 = 3.75\,\text{s}$ right.
-- Accelerated meetings (L3-01, L3-02, L3-03, L2-06, L3-05): $x = x_0 + v_0 t + \tfrac12 at^2$ from rest; quadratics and the chosen roots right (L3-01 smaller root 2.0 s with $x_{0\text{R}} = -8.0\,\text{m}$).
-- L3-02: $s_\text{min} = -x_{0\text{R}} - v^2/(2a)$ re-derived at $t = v/a$; $20 - 16 = 4.0\,\text{m}$, now substituted into the last symbolic form.
-- L2-07: $s = v_\text{A}t - \tfrac12 a_\text{B}t^2$, maximum at $t = v_\text{A}/a_\text{B} = 6.0\,\text{s}$, $s_\text{max} = \tfrac12 t v_\text{A} = 36\,\text{m}$ right.
-- L3-04: relative advance $\tfrac12 at^2$ from $x_\text{c} - x_\text{T}$; unchanged numbers.
-- Paragraph splits (L1-06, L1-08, L2-08, L3-04, L3-05) move no claim; no "higher line means ahead" wording introduced.
+- Delta: L3-04 answer and its rounding reason (fi-easy also the principle).
+- L3-04 recomputed: relative distance 27 m, t = 6.0 s, car 147 m, oncoming car 120 m, sum 267 m.
+- 270 m is a lower limit rounded up, so it stays on the safe side; key 267 with 2 % accepts 270.
+- End speed 29 m/s = 104 km/h; 33 m at 49 m/s is about 0.7 s.
+- The needed gain is gap + truck + car; the three languages agree.
+- Hash 6e3c61587debd4aa at start and end.

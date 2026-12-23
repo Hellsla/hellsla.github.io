@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3dea3a64af53de13
+CONTENT-HASH: 9c8cc433b91c3687
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 3dea3a64af53de13
 (none)
 
 ## Checked
-- batch delta review: changed Pohjatiedot rows checked against the predictions; the Potenssit row no longer states the cube law; pred-1 and pred-2 stay open. Figures unchanged since round 1.
+- Delta: the explain criterion now says 'noin kahdeksankertaiseksi' and quotes the table's 8.9, which is observable and fair to the data.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f559bda9f1faf8b0
+CONTENT-HASH: 1850b7fef6d55780
 
 ## Blocking
 
 ## Polish
+- [Minor] exercises.json, task 13-18 wrong-unit feedback — "megawatt hours" but the task says "megawatt-hours" — use the hyphen.
 
 ## Checked
-- Own Playwright captures at 390 px from preview/en/fy4-15.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 7 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/15-en-*.png).
+- Tasks 13-10, 13-18, 13-19 and 13-25: new values and wording (solve for), answer chips agree, graphs and table legible.
+- 1280 px not re-captured for this delta.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

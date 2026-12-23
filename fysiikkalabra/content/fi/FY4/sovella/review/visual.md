@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4b3334cd5dff7d4b
+CONTENT-HASH: 83acefea854d6012
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fy4-s1 c, Vastaus (page-390-6) — vain $\mu_\text{A}$ on vastauslaatikossa, ja $\mu_\text{B}$ alkaa irrallisena virkkeenä ”Ja …”. Kirjoita: ”**Vastaus:** voiteiden liukukitkakertoimet ovat $\mu_\text{A} \approx 0{,}030$ ja $\mu_\text{B} \approx 0{,}045$.”
-- [Minor] fy4-s1 b ja fy4-s3 e, Mallivastaus (page-390-4, -30) — luettelot näkyvät tekstinä ”- Paino …”, eivät luettelomerkkeinä. Lisää tyhjä rivi ennen luetteloa tai korjaa jaettu renderöinti.
-- [Minor] fig-2 (fy4-s1-fbd) 390 px — nimi $\overline{G}_x$ on suorakulmion reunan ja kulman päällä. Siirrä nimeä oikealle.
-- [Minor] fig-1 (fy4-s1-graph) — hetken $t = 0$ lukurengas peittää osan pystyakselin luvusta $2$, eikä renkaita selitetä kuvauksen ulkopuolella. Pienennä rengasta tai mainitse ”Kuvaajan lukeminen” -kohdassa rengastetut pisteet.
+- [Minor] solutions (task 1 b, task 3 e) — lists written with "- " show as hyphen lines, not list bullets — use real markdown lists.
+- [Minor] "Pisteytä oma vastauksesi · enintään 19 p" (also 14 p, 16 p) wraps between number and p at 390 px — join with a non-breaking space.
+- [Minor] task 1 b model figure (skier) — the label G_x sits on the box outline — move it outward.
+- [Minor] "Hyväksytään myös" quoted tick names end in "…." — drop the final period after the ellipsis.
 
 ## Checked
-- fig-1…fig-5 390 px (yhteiskuva ja fig-2 erikseen): kaksi kuvaajaa, tilannekuva ja voimakuviot, törmäyskuva; akselit, yksiköt, värit ja katkoviivat kunnossa.
-- contact-1, -2, -3, -7, -8 (koko sivu 390 ja 1280 px, kaikki laatikot auki).
-- page-390-4, -6, -30 täydessä koossa: mallivastaukset, Sijoitus-rivit; ei leikkautumista.
+- Own 390 px tiles c1–c3, c5 (current captures also made with screenshot.py); every box open, all three tasks, marking lists and model answers; the five figures at 390 px; 1280 px opening and graph from preview. No KaTeX errors, width 390 px.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

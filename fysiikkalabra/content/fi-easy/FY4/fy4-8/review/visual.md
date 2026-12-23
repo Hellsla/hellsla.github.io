@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7dd1d88fbe3ffdc1
+CONTENT-HASH: 5f2d6410921f4e7b
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, Yleinen virhekäsitys — carried over, not re-checked: several misconceptions in one paragraph — start new paragraphs at "Kolmas virhe" and "Neljäs virhe".
+- [Minor] figure "tyo", first panel at 390 px — the v label touches the velocity arrowhead — move the label a few px right.
+- [Minor] lesson.md, Yleinen virhekäsitys — carried over, not re-checked: several misconceptions in one paragraph.
 
 ## Checked
-- Delta: commit bf6e2e4f03 text changes for this lesson and language.
-- fy4-8-stage-tutki-390-1: new simulation lead; no left/right wording remains (previous finding resolved), layout intact, nothing clipped.
+- New fy4-8-tyo picture captured at 390 px from the built page: arrows, forces (red), velocity (blue) and captions legible, matches its description.
+- fy4-8-intro-1280.png (changed learning goal reads well); fy4-8-fig-row-1280.png.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

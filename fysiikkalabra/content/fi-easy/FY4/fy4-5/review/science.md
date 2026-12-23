@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: b4c48262c5139a16
+CONTENT-HASH: 1d960db08c84f55e
 
 ## Blocking
 
 ## Polish
-- inquiry.json:123 — "vetämällä sen kärkeä": työnnössä tartuntakohta on nuolen alkupäässä, koska nuoli päättyy kahvan kulmaan — "nuolen vapaata päätä" sopii molempiin (sama huomio kuin kierroksella 1).
+- lesson.md, the same sentence as fi lesson.md:78 — says every exam asks for this, but only some exams were checked — "yleensä" or "näissä kokeissa".
+- inquiry.json, simulation instructions — "vetämällä sen kärkeä": in a push the grip is at the tail — "nuolen vapaata päätä".
+- Simulation, model box — it does not say that the moving ground stops speeding up at 12 m/s and the v arrow stops growing at about 5.5 m/s while the printed v goes on — add one sentence.
 
 ## Checked
-- Kierros 2: katsottiin vain muutokset kierroksen 1 FAIL-version (2789fa00b18b1e46) jälkeen; muu luku tarkistettiin kierroksella 1, eikä laskuja tai simulaatiota ajettu uudelleen.
-- lesson.md:39, kierroksen 1 esto on korjattu: "voi aiheuttaa tukivoiman ja kitkan" ei enää väitä, että jokainen kosketuspinta aiheuttaa kitkan. Lause sopii kuvaan "suunnat" ja kitkattomaan jäähän.
-- Kitkan ehtoa ei tarvitse toistaa kohdassa 2: kohta 3 sanoo, että kitka vastustaa liukumista ja että suunta tulee siitä, mihin kappale liukuu tai yrittää liukua.
-- lesson.md:39, "Ilma tai vesi voi aiheuttaa vastuksen ja nosteen": oikein, ja sopii kohdan 3 ilmanvastusta koskevaan rajaukseen.
-- Tiivistelmä ja virhekäsitykset eivät ole ristiriidassa uuden sanamuodon kanssa.
-- figures.json, hero-kuvan aria-teksti: sama kuin lesson.md:5, vastaa suomenkielistä lähdettä ja katsottua kuvaa; vanha väite matalammasta jäljestä on poissa.
+- Full review: lesson, inquiry, exit ticket, sim-spec and sim.js read. Numbers compared with the Finnish version: no differences.
+- Own script: example a = 2.96 m/s², N = 71.8 N. Transfer tasks and checks: 4.89, 22.6, 51.2, 52.0 and 147.7 N; the mistake values match their feedback. All agree.
+- Experiments: N = 196.2/146.2/109.6 N (pull) and 196.2/246.2/282.8 N (push); a = 5.0/4.33/2.5 m/s². Only the angle varies, and simState gives these keys.
+- Condition: at the largest setting (150 N, 80°, 20 kg) N = 48.5 N > 0, so the box never lifts off.
+- The simulation was judged from its code, not run. Its build mode rejects a "force of motion", friction on the smooth floor and wrong directions or lengths.
+- Predictions, options and checks: exactly one is correct in each, and the feedback is right.
+- Figures viewed: the pictures of hero, tilanne, suunnat and komponentit, and the drawings of figures.py. Forces, contact points and directions are right; each wrong option shows the error its task means.
+- Solution diagrams rendered from their specs: they agree with the motion, and components are dashed.
+- No screenshots of the finished page were opened.
+- Hash the same at the start and the end.

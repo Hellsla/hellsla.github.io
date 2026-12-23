@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 69c1872481df565b
+CONTENT-HASH: 45da74e2510eb2a3
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:159 (L1-10, palaute) — sääntö "kerroin yli 3" jää perustelematta — "Kerroin 4,9 on suurempi kuin √10 ≈ 3,2, joten …".
 
 ## Checked
-- New feedback, L2-03 (4.673, 5.35) and L2-09 (1.679, 2.625): values reproduce the named errors; answer not disclosed.
-- Finnish in the changed text is correct.
-- Text-only change; captures not opened.
+- Delta only; unchanged content rests on the previous PASS.
+- L1-10 feedback now shows the step from 490 N to the order of magnitude, shown only after answering.
+- The substitution now gives 2.167 / 7.36 ≈ 0.294; the rounded answer 0.29 is unchanged.
+- No captures opened.

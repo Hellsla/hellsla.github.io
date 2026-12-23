@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5cf29ac211883f96
+CONTENT-HASH: c36b6d1456810001
 
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-8/exercises/exercises.json (fy4-8-L1-10, correct-choice feedback; still open, not part of this change) — "by the energy principle" while the solution names conservation of mechanical energy — "by conservation of mechanical energy".
 
 ## Checked
-- Hash the same at the start and the end. Delta only: two lines of fy4-8-L2-05 and the reasonableness check of the pedestrian and car task (d).
-- Slope recomputed: 5.86 : 0.30 = 19.533 m/s², so 19.53 is right; half of it is 9.767 → 9.77 m/s². The old 19.5 would have given 9.75, so the chain now agrees with its own result.
-- Answer 9.8 m/s² (two figures, as the heights), 0.44 % below 9.81: "less than one percent" holds. The key 9.77 with tolerance 4 % accepts both.
-- Stopping distance recomputed: 7716 J : 29 430 N = 0.262 m; 37.5 times the weight; a = 368 m/s².
-- Seat-belt sentence: comparing 0.26 m with the give of a belt alone is reasonable in magnitude. It also removes a conflict with part e), where the crumpling front, belt and airbag together give 1.0 m (7.7 kN).
+- Delta only: mistake hints of L2-08 and L2-09 and the direction of friction in L2-09.
+- Friction "opposite to the motion" is right; the old "against the slope" could be read as the wrong direction. Constant magnitude is stated, so W = −Fs holds.
+- L2-08 recomputed with m = 0.50 kg from the graph: (9.0 − 4.0)/(0.50·9.81) = 1.02 m → 1.0 m.
+- L2-08 mistakes: 1.835 = 9.0/(mg), the turning height; 0.8155 = 4.0/(mg), one speed; 0.2039 = (6.0 − 4.0)²/(2g); 0.5097 = 5.0/g, mass left out. Each hint names that error.
+- L2-09 recomputed: (40 − 25)/6.0 = 2.5 N. Mistakes 40/6.0 = 6.667, 25/6.0 = 4.167 and 15 (the energy in J) match their hints.
+- No mistake value lies in the band of the answer or of another mistake; no answer, unit or tolerance changed.

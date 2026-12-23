@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1759202874711a07
+CONTENT-HASH: b99d568ac0d1d6f3
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Own Playwright captures at 390 px from preview/fy4-15.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 7 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/15-fi-*.png).
+- Tasks 13-6 (choice feedback), 13-18 and 13-19: new values about 510 kW, 61 MWh, ratio 1,6, answer chips agree, graphs legible, no clipping.
+- 1280 px not re-captured for this delta.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -436,7 +436,7 @@
               "points": 1
             },
             {
-              "text": "I wrote that the change in speed is the same but a flexible seat back lengthens the time $\\Delta t$, so the average force $F_\\text{ka} = m\\,\\Delta v : \\Delta t$ decreases.",
+              "text": "I wrote that the change in speed is the same but a flexible seat back lengthens the time $\\Delta t$, so the average force $F_\\text{avg} = m\\,\\Delta v : \\Delta t$ decreases.",
               "tag": "communication",
               "points": 1
             }

@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0a36c9043842e157
+CONTENT-HASH: 3e6d1a47b9e6c3cd
 
 ## Blocking
 (none)
 
 ## Polish
-- exercises/solutions.md:482: "because the result is a difference of forces" is terse. Fix: "the net force 550 N - 588.6 N = -39 N has two significant figures".
+(none)
 
 ## Checked
-- The answer 0.64 m/s^2 is within tolerance of the stored 0.6433 (0.02); the unrounded 0.643 stays in the substitution and check, which a student can follow.
+- Delta: new mistake feedback on the two lift tasks; each value is a plausible slip and repairs it without giving the answer.
+- Sled solution now states the sled stops 5.0 m before the fence, which matches the given condition.

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bd21a7014061197e
+CONTENT-HASH: f32ac561dc3aba95
 
 ## Blocking
 
 ## Polish
-- exercises.json (L1-03, first-law reason) — the feedback does not say that the skater starts to slide (as in the Finnish set).
+- exercises.json (L1-03, first-law reason) — (carried over) the feedback does not say that the skater starts to move — add it.
 
 ## Checked
-- Delta only: the diff was judged in the current file, with task, figure data and solution.
-- L1-09 recomputed from the figure's data: answer $4.0$ N; mistake $8$ = $4.0+4.0$ (both magnitudes), $0$ = $+4.0-4.0$. The feedback (the pair acts on two bodies, so it does not cancel) is the third law as the lesson states it.
-- L2-09 recomputed: $0.15-0.05=0.10$ s; mistakes $0.05$ (start time, or half the contact) and $0.15$ (end time). Both feedbacks lead to end minus start without giving the value.
-- Reasons added to L1-01 and L1-03: exactly one right in each; the weight's reaction is the lamp's pull on the Earth.
-- No mistake value lies inside the band of the right answer or of another mistake.
-- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
-- Hash bd21a7014061197e at start and end.
+- Delta only, judged from the source; no captures were opened.
+- L2-06 b: the task now states that the cart goes on at the same velocity. The table ends at 5.0 s and the distance is asked for 6.0 s, so the condition was needed. Recomputed: mean 3.00/6 = 0.500 m/s, s = 3.0 m.
+- L3-05 a: the net force is zero from the instant t = 4.0 s; the table agrees (0.70, 0.71, 0.70 m/s). Friction 10.2/3 = 3.4 N.
+- L1-09 reasonableness: equal magnitudes by the third law, whatever the masses. Right.
+- Board task (90 N): the force on the skater points away from the board; the drawn diagram agrees.
+- Hash the same at the start and the end.

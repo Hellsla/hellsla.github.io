@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 43bd0ce5e456c5f0
+CONTENT-HASH: 6b83d86fc1a1e43c
 
 ## Blocking
 
 ## Polish
-- exercises.json:159 (L1-10, right choice) — “hundreds of newtons” beside the key $10^{3}$ N looks like a contradiction — add “$4.9$ is above $3$, so it rounds up” (carried over).
+- solutions.md:450 (L1-10) — (carried over) the symbol $F_{\max}$ — the lesson uses $F_{\mu0}$ for the largest static friction.
 
 ## Checked
-- Delta only: the diff was judged in the current file, with task, figure data and solution.
-- L2-03 recomputed: least-squares slope through the origin $0.2145$; mistakes $4.673=1/0.214$ and $5.35$ (friction read at $25$ N) match their feedbacks.
-- L2-09 recomputed: $a=\mu g=2.10$ m/s²; mistakes $1.679=0.214\cdot0.80\cdot9.81$ N (friction force) and $2.625=2.1/0.80$ (friction of the $10$ N point instead of $N=mg=7.85$ N). The hint names the right repair.
-- No mistake value lies inside the band of the right answer or of another mistake.
-- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
-- Hash 43bd0ce5e456c5f0 at start and end.
+- Delta only.
+- L1-10: 490 N = 4.9·10² N and 4.9 > 3, so the order of magnitude is 10³ N. The feedback now says why, and agrees with the solution (closes the earlier note on "hundreds of newtons").
+- L2-06: μ = 2.167/7.36 = 0.294; the answer 0.29 is unchanged.
+- L2-08 figure ex-laatikot viewed as drawn by figures.py: masses, coefficients, the 30 N push and the 30° slope equal the task.
+- L2-08 recomputed: B 30 N, C 44 N, A 59 N, D 123 N. D stays at rest, since 123 N is under the maximum 149 N; B too, 30 N under 196 N.
+- Hash the same at the start and the end.

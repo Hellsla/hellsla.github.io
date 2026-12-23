@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f559bda9f1faf8b0
+CONTENT-HASH: 1850b7fef6d55780
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/en/FY4/fy4-15/exercises/exercises.json:298 — 0.6213 is the inverted ratio 1017/1637, but the feedback warns against using the difference. — Say: the ratio is the wrong way round; divide the later power by the earlier one (in the language of the file).
+- content/en/FY4/fy4-15/exercises/solutions.md, fy4-15-L2-10 — the readings are written 1020 and 1640 kW but justified as 'about two figures' — say the readings are accurate to about 20 kW, so the ratio is given to two figures.
 
 ## Checked
-- New feedback, L2-09 (61320, 2.555, 511) and L2-10 (2.37, 1.333, 0.6213, 620): values reproduce errors; answer not disclosed.
-- Translated feedback matches the Finnish meaning; language is correct and plain.
-- Text-only change; captures not opened.
+- Delta: graph-reading tasks now 61 MWh and 1.6 with tolerance 0.05, which accepts reasonable readings.
+- Solutions use the same rounded readings and explain the precision.
+- Mistake feedback (unit, time unit, power instead of energy, cube ratio, speed ratio, difference) does not overlap the answers and repairs the step.

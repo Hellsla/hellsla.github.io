@@ -260,6 +260,7 @@ It is therefore worth improving the measurement of the speed: measure the length
 ### Hyväksytään myös
 - In part a a solution from the equation of motion $-\mu mg = ma$ and the equation $v^2 = 2as$. This fills the tick *I wrote the starting …* in part a.
 - In part b the uncertainty as a sum of relative uncertainties, $2 \cdot 2\,\% + 2.2\,\% \approx 6\,\%$. This fills all the ticks of part b.
+- In part c, a comparison by changing one measured value at a time: the speed changes the coefficient by about $0.010$ ($4\,\%$), the distance by about $0.005$ ($2\,\%$). This meets the first two boxes of part c.
 
 ## fy4-k5
 

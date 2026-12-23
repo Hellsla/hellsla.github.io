@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 473b5957be6f6950
+CONTENT-HASH: f6668d295dcde763
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-8/exercises/exercises.json (fy4-8-L1-10, correct-choice feedback; still open, not part of this change) — "energiaperiaatteen mukaan" while the solution says "mekaaninen energia säilyy" — "mekaanisen energian säilymislain mukaan".
 
 ## Checked
-- Hash the same at the start and the end. Delta only: two lines of the pendulum task (L2-05) and the reasonableness check of the stopping-distance task.
-- Slope recomputed: 5,86 : 0,30 = 19,533 m/s², so 19,53 is right; half of it is 9,767 → 9,77 m/s². The old 19,5 would have given 9,75.
-- Answer 9,8 m/s², 0,44 % below 9,81: "alle prosentin" holds. The single measurement gives 9,68 m/s² as written.
-- Stopping distance recomputed: 7716 J : 29 430 N = 0,262 m; 37,5 times the weight; 368 m/s²; four times the force at 100 km/h (12 000 kg) gives the same distance.
-- Seat-belt sentence: comparing 0,26 m with the give of a belt alone is reasonable in magnitude. It says the same as the English version.
+- Delta only: mistake hints of L2-08 and L2-09 and the direction of friction in L2-09.
+- Friction "opposite to the motion" is right; the old "against the slope" could be read as the wrong direction. Constant magnitude is stated, so W = −Fs holds.
+- L2-08 recomputed with m = 0.50 kg from the graph: (9.0 − 4.0)/(0.50·9.81) = 1.02 m → 1.0 m.
+- L2-08 mistakes: 1.835 = 9.0/(mg), the turning height; 0.8155 = 4.0/(mg), one speed; 0.2039 = (6.0 − 4.0)²/(2g); 0.5097 = 5.0/g, mass left out. Each hint names that error.
+- L2-09 recomputed: (40 − 25)/6.0 = 2.5 N. Mistakes 40/6.0 = 6.667, 25/6.0 = 4.167 and 15 (the energy in J) match their hints.
+- No mistake value lies in the band of the answer or of another mistake; no answer, unit or tolerance changed.

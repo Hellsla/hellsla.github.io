@@ -2,13 +2,14 @@ VERDICT: PASS
 CONTENT-HASH: c1640a31126cb4f2
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md free-fall fit vs inquiry.json experiment — the theory writes $x = At^2 + Bt + C$, the experiment (now consistently, hint included) $s$ — carried over; optionally say once that s is the distance fallen.
+- [Minor] sim boxes (untouched) — "Assumptions of the model and explanation" sits above a separate "Assumptions of the model" — rename or merge.
 
 ## Checked
-- Delta: commit bf6e2e4f03 text changes for this lesson and language.
-- stage-level element capture at 390 px (own, from preview): the opened hint of the fit task, now s = s_0 + v_0 t + ½at²; KaTeX renders, wraps cleanly, matches s in the prompt.
+- Delta with no changed lines; fresh captures at this hash (--no-motion).
+- contact-1 (opening, sim, figures 1-10). Layout intact, nothing clipped; decimal point in figures.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

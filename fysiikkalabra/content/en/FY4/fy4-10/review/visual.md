@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c59a9d59463b639e
+CONTENT-HASH: 5ded4123f2dd8138
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] inquiry.json, changed feedback at 390 px — the range "0.029–0.048 J" breaks after the dash — keep the range together if edited again.
 
 ## Checked
-- Own 390 px captures of the built page with everything open: the re-broken v' chain in the task, its choices, feedback and the card around it; the fraction and the ≈ row read cleanly, nothing clipped.
-- Delta is inquiry.json line breaks only.
+- en: the changed experiment feedback opened by answering the question at 390 px (own capture).
+- fy4-10-intro-1280.png (review/shots); Pohjatiedot / Prior knowledge opened at 390 px.
+- Text reads naturally, maths renders, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

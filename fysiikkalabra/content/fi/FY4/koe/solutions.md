@@ -260,6 +260,7 @@ Siksi kannattaa parantaa nopeuden mittausta: mitataan valoportin katkaisijan pit
 ### Hyväksytään myös
 - Kohdassa a ratkaisu liikeyhtälöstä $-\mu mg = ma$ ja yhtälöstä $v^2 = 2as$. Täyttää a-kohdan rastin *Kirjoitin lähtöyhtälön, jossa kitka …*.
 - Kohdassa b epävarmuus suhteellisten epävarmuuksien summana, $2 \cdot 2\,\% + 2{,}2\,\% \approx 6\,\%$. Täyttää b-kohdan kaikki rastit.
+- Kohdassa c vertailu muuttamalla yhtä mittaustulosta kerrallaan: nopeus muuttaa kerrointa noin $0{,}010$ ($4\,\%$), matka noin $0{,}005$ ($2\,\%$). Täyttää c-kohdan kaksi ensimmäistä rastia.
 
 ## fy4-k5
 

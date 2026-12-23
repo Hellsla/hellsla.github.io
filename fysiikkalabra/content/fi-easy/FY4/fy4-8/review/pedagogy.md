@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 7dd1d88fbe3ffdc1
+CONTENT-HASH: 5f2d6410921f4e7b
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Delta only; unchanged content rests on the previous PASS.
-- No captures opened: text-only change.
-- The simulation intro no longer states left/right positions, so it is true on phone and desktop; it still names the snapshot, measuring posts and energy bars.
-- The how-to reads on from it; no answer disclosed.
+- Delta review: the first learning goal now asks when mechanical energy is conserved and what it changes into; it completes its heading and matches the lesson's energy-conversion content.
+- No prediction or answer disclosed.

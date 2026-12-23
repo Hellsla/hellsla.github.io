@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 4b3334cd5dff7d4b
+CONTENT-HASH: 83acefea854d6012
 
 ## Blocking
 
 ## Polish
-- solutions.md fy4-s3 e) — "eli laskettu arvo on alaraja" holds for this one assumption only; the next two items can lower $v_\text{B}$. Fix: "tämän oletuksen osalta laskettu arvo on alaraja" (carried over).
-- solutions.md fy4-s3 b) Kaava — a display block followed by ", josta …" reads oddly; end the sentence and start "Siitä ratkaistaan $v_\text{B} = …$" (carried over).
+- fy4-s3 d, Principle — a velocity changes "only when a force acts" — "only when the net force is not zero".
+- fy4-s3 e — the computed value is called a lower limit; that holds only for the one assumption named — name it in the same sentence.
+- fy4-s3 b — the energy "goes into crumpling the metal" — say that it becomes internal energy.
 
 ## Checked
-- The change since the last PASS is one sentence in the intro of tasks.json: "Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\,\text{m/s}^2$." Tasks, criteria, solutions and answers.py are unchanged.
-- The value and unit are the house value; every solution that uses $g$ (s1 c and e, s2 a–c, s3 a, c and e) uses $9{,}81\,\text{m/s}^2$, so the intro and the solutions agree.
-- The sentence names no law or model, so the choice of model stays with the student.
-- Main answers recomputed with $g = 9{,}81\,\text{m/s}^2$: $\mu_\text{A} = 0{,}030$, $\mu_\text{B} = 0{,}045$, without drag $0{,}024$; $17{,}2\,\text{m/s}$; $29{,}1\,\text{N}$; $13{,}6\,\text{m/s}$; $v' = 7{,}86\,\text{m/s}$, $v_\text{B} = 13{,}64\,\text{m/s} = 49{,}1\,\text{km/h}$; $4455\,\text{N} = 6{,}7\,mg$. All agree with answers.py and the solutions.
-- No captures opened.
-- Hash 4b3334cd5dff7d4b at start and end.
+- Tasks, solutions, rubrics and answers.py read.
+- Own script, fy4-s1: a₀ = 0.449 m/s², μ = 0.030, 0.045 and 0.024, and the accepted ranges. All agree.
+- Own script, the other tasks: 17.2 N, 29.1 N, 13.57 m/s, 13.64 m/s = 49.1 km/h, 4455 N = 6.7mg. All agree.
+- Friction during the collision has an impulse of 2605 N·s, 11 %: leaving it out is stated and reasonable.
+- Rubric points add up in every part: 3+3+5+3+5, 3+4+3+4 and 4+4+3+3+2.
+- The new first-person criteria ask only what the task asks and the solution shows. The accepted calculator fit and μ from 0.022 to 0.026 are right.
+- Each alternative under the accepted methods is valid, and it says which criterion it fills.
+- Figures viewed as drawn by figures.py: lines, forces and momentum arrows agree with the tasks. Every source note says that the data are calculated from models or made up.
+- Scope: FY4 motion, forces, friction and momentum, with energy from FY2; no later physics.
+- Hash the same at the start and the end.

@@ -12,3 +12,4 @@ CONTENT-HASH: 9abfc886ffdf5873
 - Own least-squares fit of the nine points: A = 4.884 m/s², B = 0.126 m/s, C = 0.001 m, so a = 9.77 m/s²; the mistake values 4.88 and 10.4 also agree.
 - Only the delta was judged, from the source; the packet has no screenshots and none were opened. The rest stands on the previous PASS.
 - Hash the same at the start and the end.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the judgement above stands; nothing was judged again.

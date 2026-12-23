@@ -1,22 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: ea3a0d1b18152fb5
+CONTENT-HASH: 57f2505c02454dd2
 
 ## Blocking
-None.
+None. The earlier finding (k4 c: the criteria did not accept the method of the hint) is fixed: criteria 1 and 2 and the accepted alternatives now take the change of one measured value at a time.
 
 ## Polish
-- fy4-k3 c and d solutions: the original's "lähtökitka" is written as "jonka lepokitka voi enintään antaa" and "lepokitkan suurin arvo". The physics is right, but the term named in fy4-k1 f is not used again. Prefer "lähtökitka".
-- fy4-k3 a solution: "Kitka vastustaa tätä liukumista" (original: liukumistaipumusta). The crate does not slide; "Kitka estää tämän liukumisen" is exact.
-- fy4-k1 j: "keskimääräisen voiman" now shares its wording with the correct option, a small cue. Acceptable.
-- fy4-k7 text: "pään muotoiseen painoon" uses "paino" for an object, although paino is a force in this exam. Use "kappaleeseen".
-- fy4-k4 text and c rubric: a body passes through a light gate ("läpi"), not past it ("ohi").
-- fy4-k7 c: "vaikuttaa päämalliin kypärästä" is unclear; "Kuinka suurella keskimääräisellä voimalla kypärä vaikuttaa päämalliin" keeps the meaning.
+- k4 c, criterion 2: a student who has only the changes 0.010 and 0.005 has not written "4 %". The accepted alternative gives the point, but the criterion could say "about $4\,\%$ or $0.010$".
+- k4 a, accepted alternative: -μmg = ma with v² = 2as mixes signs; use |a| or 0 = v² + 2as.
+- k7 c: the given list has a = 600 m/s², the substitution uses 603.
+- k7 d: F in the work principle is the total stopping force, in c the force of the helmet; say so.
+- k5: the second common mistake is unclear.
+- k4: the block goes "läpi", not "ohi", the light gate.
 
 ## Checked
-- Delta review of one approved correction (B 535), fy4-k6 b model answer: "noin hetkestä 0,33 s alkaen" is now "0,34 s". The version at HEAD hashes to 79d5ec3f18be64e4, the version passed earlier, and the diff shows only this number changed.
-- Recomputed: the straight line from 1100 N (0,30 s) to 600 N (0,35 s) crosses 687 N at 0,341 s. The smooth curve drawn in the solution figure crosses the weight line at about 0,342 s. Both round to 0,34 s.
-- The notation `$0{,}34\,\text{s}$` is right, and the Finnish and English versions have the same value.
-- No other mention of the crossing time in tasks.json, the criteria, answers.py, the figure or the common mistakes, so nothing contradicts it. The other 0,34 values in fy4-k6 are heights in metres.
-- Recomputed fy4-k6 c and d from the table: area 447 N·s, v = 2,46 m/s, h = 0,31 m; they do not use the crossing time.
-- The findings of the earlier full review of the other tasks stand; they were not reviewed again.
-- practice.py check FY4/koe: OK in all three languages. Hash the same at the start and the end.
+- Delta review. The committed version has the hash of the previous review (e5dd04de8bb7dcd1); the only content changes since are k4 c criteria 1 and 2 and one new accepted alternative. The other tasks were not reviewed again; their results stand from that full review.
+- Recomputed from the task data: base 0.2493. Speed 1.53 or 1.47 m/s alone gives +0.0101 or -0.0099 (4.0 %); distance 0.45 or 0.47 m alone gives +0.0055 or -0.0053 (2.2 or 2.1 %). The stated 0.010 (4 %) and 0.005 (2 %) are right.
+- Both methods give the same conclusion, speed matters more, and agree with the model answer and with part b (about 6 % together).
+- Criteria of c still sum to 3 points; the numbers are the same in the three languages.
+- practice.py check OK, 120 points. No pages were rendered.
+- Hash 57f2505c02454dd2 at start and end.

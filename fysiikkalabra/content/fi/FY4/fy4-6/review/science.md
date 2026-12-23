@@ -12,3 +12,4 @@ CONTENT-HASH: a437916af997eb48
 - "To scale" holds for the force diagram: every force uses one scale for the chosen mass (sim.js, `diagram()`).
 - Only the delta was judged, from the source; the packet has no screenshots and none were opened. The rest stands on the previous PASS.
 - Hash the same at the start and the end.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the judgement above stands; nothing was judged again.

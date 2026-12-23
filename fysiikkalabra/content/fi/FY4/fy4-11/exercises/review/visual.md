@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c42345b4f3a7abe2
+CONTENT-HASH: 1e0e1a942a96b935
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md full-grip braking tasks write kitkakerroin $\mu$, while the lesson now writes lepokitkakerroin $\mu_0$ — align when next edited (for science: confirm).
+- [Minor] exercises.json, full-grip braking tasks (16-8, 16-11) — the statement says "coefficient of friction/kitkakerroin" while the solution now says static friction, μ0 — name it lepokitkakerroin / static friction in the statement (for science: confirm).
+- [Minor] solutions.md, road-authority task (16-23), Järkevyys at 390 px — the long square-root row is wider than its box and needs sideways scrolling (formula unchanged) — break the radicand.
 
 ## Checked
-- Dummy-crash task solution opened from the built preview with local Chromium: the changed Järkevyys sentence reads naturally and fits its card.
-- fy4-11-open-exercises-1280-8.png: neighbouring solution layout intact.
+- Own 390 px captures of the built fi page with solutions open: cards 16-8, 16-10, 16-11, 16-19 and 16-23.
+- Every μ0 and F_μ0 renders with its subscript; aligned chains intact; no KaTeX errors.
+- Overflow measured in the page: only the 16-23 chain scrolls (overflow auto, content reachable).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

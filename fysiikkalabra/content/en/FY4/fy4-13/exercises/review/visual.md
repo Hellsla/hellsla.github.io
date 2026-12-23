@@ -1,17 +1,17 @@
-VERDICT: PASS
-CONTENT-HASH: 9a55099de436c29c
+VERDICT: FAIL
+CONTENT-HASH: d0a4b5e5e07db54a
 
 ## Blocking
-None.
+- [Major] fy4-13/ex-kaksi-koetta (task 7-16), English page — the figure labels read "koe 1" and "koe 2" (lessons/FY4/fy4-13/figures.py, scene labels) — Finnish words in the English figure that the task text calls the first and second experiment — add "koe 1"/"koe 2" translations to content/en/FY4/fy4-13/figures.json.
+- [Major] fy4-13/ex-kaksi-koetta and fy4-13/ex-atwood, preview/en/fy4-13.html — the figures' aria-labels are the Finnish descriptions ("Kaksi koetta vierekkäin…", "Katosta riippuvan väkipyörän…") — a screen-reader user of the English page gets no usable description of an essential figure — add the English descriptions to content/en/FY4/fy4-13/figures.json.
 
 ## Polish
-- [Minor] solutions.md, every new Kaava opener ("Newton's second law ... $\Sigma F = ma$. $T = ma$, ...") — a sentence ends on a bare formula and the next sentence begins with another formula, so in the capture "$\Sigma F = 0$. $T - mg = 0$" reads as "0.T"; a connective ("so", "and for this body") between them would remove the ambiguity.
-- [Minor] solutions.md, wheel task (Kaava) — "For the wheel $\Sigma F = 0$, so, $F_\text{axle} - 2T = 0$" has a stray comma after "so".
-- [Minor] solutions.md — the same opener sentence ("Newton's second law for each body separately ... with the positive direction along the motion") is repeated word for word in about fifteen tasks; correct, but mechanical when read in a row.
+- [Minor] solutions.md, task 7-18 Substitution at 390 px — the chain for T breaks with a lone "T" on the first line and "· 9.81 m/s²" on its own line — use \dfrac{2 m_1 m_2}{m_1+m_2}\,g as one step or a separate line for the masses.
 
 ## Checked
-- Opened (en, 1280 px, solutions open) fy4-13-open-exercises-1280-5 (body at rest, Kaava with the new law) and fy4-13-open-exercises-L2-1280-4 (two sleds, free-body diagrams and Kaava region); read every changed Kaava line in the diff.
-- Layout survived: short Kaava paragraphs sit well above the 120-word limit, substitution rows stay aligned, free-body diagrams unchanged and readable, no clipped text or red KaTeX. Hash rechecked at end.
+- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/13-en-*.png).
+- Tasks 7-12, 7-16, 7-17, 7-18, 7-22 and 7-23; figure aria-labels compared between preview/fi and preview/en.
+- 1280 px not re-captured for this delta.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 2

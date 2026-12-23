@@ -1,28 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 968b3b4deebcf585
-
-Mode: delta review (task 88.4b, approved correction B 535) since the version passed with hash 17a087b5bcb5663a.
+CONTENT-HASH: 5b3c8049c1f1c144
 
 ## Blocking
-None.
+None. The earlier finding (k4 c: the criteria did not accept the method of the hint) is fixed: criteria 1 and 2 and the accepted alternatives now take the change of one measured value at a time.
 
 ## Polish
-From earlier rounds; none affects an answer or a rubric.
-- fy4-k4 c question: "Which measurement affects the result more, the uncertainty of the speed or that of the distance?" compares a measurement with an uncertainty. Better: "Which uncertainty affects the result more, that of the speed or that of the distance?"
-- fy4-k5 d question: "the forces the wagons exerted on each other during coupling with each other" is hard to parse.
-- fy4-k5, second common mistake: the wording does not say what the mistake is (nor does the Finnish).
+- k4 c, criterion 2: a student who has only the changes 0.010 and 0.005 has not written "4 %". The accepted alternative gives the point, but the criterion could say "about $4\,\%$ or $0.010$".
+- k4 a, accepted alternative: -μmg = ma with v² = 2as mixes signs; use |a| or 0 = v² + 2as.
+- k7 c: the given list has a = 600 m/s², the substitution uses 603.
+- k7 d: F in the work principle is the total stopping force, in c the force of the helmet; say so.
+- k5: the second common mistake is unclear.
+- k3 and k4 criteria say "box" and "bed" where the tasks say "crate" and "flatbed".
 
 ## Checked
-Delta (this round):
-- `git diff` against HEAD and against the kielipariteetti branch: the only change in the English exam is fy4-k6 b, 0.33 s -> 0.34 s. LaTeX, unit and sentence are intact; the Finnish solution has the same value.
-- Recomputed: 1100 N at 0.30 s to 600 N at 0.35 s crosses 687 N at 0.341 s; the drawn curve crosses the weight line at about 0.342 s. The earlier Polish item on this is resolved.
-- No other mention of the crossing time in tasks.json, solutions.md or figures.json; the rubric and the answers of parts c-e do not use it. `practice.py check FY4/koe`: OK (fi, en, fi-easy).
-
-From the earlier full review (round 2), text otherwise unchanged:
-- By script, fi against en: same structure, points, `correct` indices, answers, units, tolerances, numbers and formulas.
-- Criteria points add up in every part; maximum 20 + 30 + 20 = 70. `practice.py check FY4/koe --lang en`: OK.
-- All 19 calculated parts (k2–k7) recomputed with own formulas: all agree with tasks.json within tolerance.
-- Part 1: exactly one correct option each; the distractor explanations are right.
-- Friction terms: static, maximum (fully developed) static and sliding friction are used correctly; "at most mu_0 N" is kept. Energy becomes internal energy, never heat.
-- `\text{}` subscripts: A, B, k, p, max and min agree; before/after, peak and plate occur only in solutions.md and are consistent there.
-- Figure descriptions: physics, values and force directions match the Finnish. Judged from code and text; the pages were not rendered.
+- Delta review. The committed version has the hash of the previous review (b8c91b9c9204d1e6); the only content changes since are k4 c criteria 1 and 2 and one new accepted alternative. The other tasks were not reviewed again; their results stand from that full review.
+- Recomputed from the task data: base 0.2493. Speed 1.53 or 1.47 m/s alone gives +0.0101 or -0.0099 (4.0 %); distance 0.45 or 0.47 m alone gives +0.0055 or -0.0053 (2.2 or 2.1 %). The stated 0.010 (4 %) and 0.005 (2 %) are right.
+- Both methods give the same conclusion, speed matters more, and agree with the model answer and with part b (about 6 % together).
+- Criteria of c still sum to 3 points; the numbers are the same in the three languages.
+- practice.py check OK, 120 points. No pages were rendered.
+- Hash 5b3c8049c1f1c144 at start and end.

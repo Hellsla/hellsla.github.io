@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 546057632176effd
+CONTENT-HASH: a1a478e4a14ac0fe
 
 ## Blocking
+(none)
 
 ## Polish
+- [Minor] 4-23 Vastaus a) — "siitä alkaen, kun … eli hetkestä t = 4,0 s alkaen" repeats "alkaen" — "… eli hetkestä $t = 4{,}0\,\text{s}$ lähtien."
 
 ## Checked
-- Own Playwright captures at 390 px from preview/fy4-3.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 4 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Delta: own 390 px captures from preview of 4-15 (L2-06), 4-3 (L1-03), 4-23 (L3-05), 4-9 (L1-09), every solution open; no KaTeX errors, width 390 px. Wider layouts not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

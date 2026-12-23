@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 37c0d2a9eb9abc3a
+CONTENT-HASH: 92497ff3a926d55f
 
 ## Blocking
 
 ## Polish
-- [Minor] L2 ship task solution, Sijoitus row: "\approx 4901,96" still carries six figures before the answer; "\approx 4{,}90 \cdot 10^3" would match the Vastaus row.
+- [Minor] exercises.json, task 9-14 — options end without a period although the feedback and other tasks' options mix both — punctuate the four options alike.
 
 ## Checked
-- Delta: the changed Sijoitus row (= to \approx) in open-exercises-L2-1280-3. The \approx aligns under the = of the chain, no clipping, and the surrounding solution and the graph task 9-12 are intact.
+- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/17-fi-*.png).
+- Tasks 9-4, 9-6, 9-7, 9-12, 9-13 and 9-14: new air-temperature wording, buoyancy diagrams, table, graph, new wrong-answer feedback and draught feedback; no red KaTeX, no clipping.
+- 1280 px not re-captured for this delta.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

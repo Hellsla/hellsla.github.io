@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b6570b9b135dad24
+CONTENT-HASH: 4b61550353f9ad02
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- fy4-9-stage-selita-390-4 and -5, theory-1280-3.
-- Delta: "at least as large as" reads naturally; the average-force paragraph, its formula card and the figure below it (390 px) keep their layout.
+- en: new hero captured at 390 px (element and top of page) and fy4-9-intro-1280.png; source picture viewed at 1200 px.
+- Back towards the bar, body arched, head past it, dashed path onto the mat: matches the new description.
+- Pohjatiedot / Prior knowledge opened at 390 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

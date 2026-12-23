@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 25b50b21b3607076
+CONTENT-HASH: 2f2d745df532a5da
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- New feedback, L2-08 (9, 4, 10 J) and L2-09 (19.5, 3.976 kg): arithmetic and named error agree; answer not disclosed.
-- Finnish in the changed text is correct.
-- Text-only change; captures not opened.
+- Delta review: significant-figure justification in L1 (240 kJ) now rests on the speed 20,0 m/s, a clearer rule for the student than the two-digit reading of 1200 kg.
+- L3 reasonableness: 'slightly over motorway speed' matches 126 km/h.
+- Energy check: 0,56898 N times 0,50 m = 0,284 J; -0,330 - 0,284 = -0,614 J; the rounding chain is now followable. No task or answer changed.

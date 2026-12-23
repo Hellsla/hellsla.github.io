@@ -2,15 +2,15 @@ VERDICT: PASS
 CONTENT-HASH: 32d944b17e8bef16
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md free-fall fit vs inquiry.json experiment — the theory writes $x = At^2 + Bt + C$, the experiment (now consistently, hint included) $s$ — carried over; say once that s is the distance fallen.
-- [Minor] inquiry.json numeric prompt — "Laske kuvaajasta lukemillasi pisteillä …" is stiff (untouched) — "Laske tangentin kulmakerroin kuvaajasta lukemiesi pisteiden avulla."
-- [Minor] lesson.md worked example — "(m, m/s, m/s²)" is plain text (untouched) — set in LaTeX at the next edit.
+- [Minor] inquiry.json free-fall fit task — "Vastaa yksikössä m/s²." and the worked example's "(m, m/s, m/s²)" are plain text (untouched) — set in LaTeX at the next edit.
+- [Minor] theory/experiment — the fit is written with $s$ in the experiment — say once that $s$ is the distance fallen.
 
 ## Checked
-- Delta: commit bf6e2e4f03 text changes for this lesson and language.
-- stage-level element capture at 390 px (own, from preview): the opened hint of the fit task, now s = s_0 + v_0 t + ½at²; KaTeX renders, wraps cleanly, matches s in the prompt.
+- Delta with no changed lines; fresh captures at this hash (--no-motion).
+- contact-1, contact-2 (figures, opening, sim, worked example, stages); fy4-2-fig-3-390. Layout intact, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

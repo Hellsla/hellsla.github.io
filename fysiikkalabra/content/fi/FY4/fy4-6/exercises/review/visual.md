@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 69c1872481df565b
+CONTENT-HASH: 45da74e2510eb2a3
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Own Playwright captures at 390 px from preview/fy4-6.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 4 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Delta: own 390 px captures from preview of 8-10 (correct option and feedback), 8-16, 8-18 (ex-laatikot figure) and 8-22, solutions open; no KaTeX errors, width 390 px.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

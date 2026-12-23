@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2d1c11fb002800a3
+CONTENT-HASH: b5d49c8c68677db0
 
 ## Blocking
 (none)
 
 ## Polish
-(none for the changed line)
+- [Minor] solutions (task 1 b, task 3 e) — lists written with "- " show as hyphen lines, not list bullets — use real markdown lists.
+- [Minor] "Pisteytä oma vastauksesi · enintään 19 p" (also 14 p, 16 p) wraps between number and p at 390 px — join with a non-breaking space.
+- [Minor] task 1 b model figure (skier) — the label G_x sits on the box outline — move it outward.
+- [Minor] "Hyväksytään myös" quoted tick names end in "…." — drop the final period after the ellipsis.
 
 ## Checked
-- Delta by the caller's instruction: only the changed line was judged (fy4-s1 c, Annettu: comma added after the value of g), not the rest of the page.
-- Built preview/fi-easy/FY4-sovella.html with boxes open and captured that line at 390 px: the list of given quantities now separates correctly, units in KaTeX.
-- Also opened the collision figure at 390 px: intact. No KaTeX errors, no horizontal overflow.
+- screenshot.py cannot capture a translated Sovella set, so own 390 px tiles c1–c6 of preview/fi-easy; every box open, all three tasks, marking lists and model answers; the five figures at 390 px; 1280 px opening and graph from preview. No KaTeX errors, width 390 px.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

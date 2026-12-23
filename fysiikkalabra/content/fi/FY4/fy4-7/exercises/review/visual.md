@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 25b50b21b3607076
+CONTENT-HASH: 2f2d745df532a5da
 
 ## Blocking
 
 ## Polish
+- [Minor] solutions.md, tennis-ball task (11-23) d) — uses 0,56898 N while a) shows 0,569 N, with no word about the unrounded value — add "pyöristämättömällä arvolla" / "with the unrounded value".
 
 ## Checked
-- Own Playwright captures at 390 px from preview/fy4-7.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 5 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Own 390 px captures of the built fi page with solutions open: cards 11-1, 11-20 and 11-23 (all three changed places).
+- New significant-figure sentence, "slightly over motorway speed" clause and the aligned E0′, E4′ rows render cleanly, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 420fcd9d23caa5d4
+VERDICT: FAIL
+CONTENT-HASH: 3348b7b82f9049ba
 
 ## Blocking
+- [Major] solutions.md, tasks 10-8 and 10-21, Voimakuvio — F_v is `@ylä työntö`, so the arrow starts below the box, runs through it and ends at the top surface; the text beside it says it starts at the top surface and points up, and the figure reads as a push from below — the diagram contradicts the very point of the change (drag acts on the parachute) — remove the push style: `F_v 1500 ylös @ylä` and `F_v 2239 ylös @ylä` without `työntö`, then check the labels.
 
 ## Polish
+- [Minor] solutions.md, task 10-21 Substitution at 390 px — F_v breaks inside the parentheses ("(9,81 m/s²" / "+ 17,5 m/s²)") — put a = −17,5 m/s² first and keep the bracket on one line.
 
 ## Checked
-- Own Playwright captures at 390 px from preview/fy4-14.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 7 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/14-fi-*.png).
+- Tasks 10-8, 10-10 and 10-21: a = 0.400 · g renders; both skydiver diagrams inspected at full size.
+- 1280 px not re-captured for this delta.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 2 · typography 4 · Finnish 4 · accessibility 4

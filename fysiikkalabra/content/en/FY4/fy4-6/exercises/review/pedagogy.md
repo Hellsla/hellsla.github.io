@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 43bd0ce5e456c5f0
+CONTENT-HASH: 6b83d86fc1a1e43c
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json:159 (L1-10 feedback) — "4.9 is greater than 3" gives a rule never stated — say "greater than √10 ≈ 3.2".
 
 ## Checked
-- New feedback, L2-03 (4.673, 5.35) and L2-09 (1.679, 2.625): values reproduce the named errors; answer not disclosed.
-- Translated feedback matches the Finnish meaning; language is correct and plain.
-- Added figure-description translation in figures.json matches the Finnish data.
-- Text-only change; captures not opened.
+- Delta only; unchanged content rests on the previous PASS.
+- L1-10 feedback now shows the step from 490 N to the order of magnitude, shown only after answering.
+- The substitution now gives 2.167 / 7.36 ≈ 0.294; the rounded answer 0.29 is unchanged.
+- No captures opened.

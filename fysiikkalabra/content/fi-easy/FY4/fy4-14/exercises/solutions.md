@@ -225,7 +225,7 @@ a alas
 **Voimakuvio:** Hyppääjä on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee yläpinnasta ylös, koska se vaikuttaa pääosin varjoon. Se on painoa pidempi. Nopeus alas merkitään erikseen kuvion viereen.
 ```voimakuvio
 G 588,6
-F_v 1500 ylös työntö @ylä
+F_v 1500 ylös @ylä
 a ylös
 v alas
 ```
@@ -285,7 +285,7 @@ Väite, että kokonaisvoima osoittaa alas, koska liike on alas, sekoittaa voiman
 **Voimakuvio:** Hyppääjä on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee yläpinnasta ylös, koska se vaikuttaa pääosin varjoon. Se on selvästi painoa pidempi. Nopeus alas merkitään erikseen kuvion viereen.
 ```voimakuvio
 G 804,4
-F_v 2239 ylös työntö @ylä
+F_v 2239 ylös @ylä
 a ylös
 v alas
 ```

@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5c11e97c45021bc9
+CONTENT-HASH: af8740b5a1122c62
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- L2-09: $(550 - 588{,}6)/60{,}0 = -0{,}643\,\text{m/s}^2$; the difference $38{,}6\,\text{N}$ comes from a reading to the nearest newton, so $0{,}64\,\text{m/s}^2$ with two figures is right, and the reason now names the difference. The answer 0,6433 with its tolerance accepts 0,64.
-- The rounding rule agrees with the lesson's matching lift task.
-- Delta review of the diff only; hash the same at start and end.
+- Delta: `mistakes`, the L3 sledge principle and the wording around the L2-09 answer.
+- L2-09: (588.6 - 550)/60 = 0.643 m/s²; mistakes 9.167 (N/m) and 38.6 (net force) match their feedback.
+- L3-02: a = 1.143 m/s² for 2.0 s gives 2.29 m/s; mistakes 1.143, 3.43 (axis time 3.0 s) and 17.33 (N/m times 2) are right.
+- Sledge: L = 16.33 m; at that greatest length it stops 5.0 m before the fence (d = 20.0 m), as the text now says.
+- L1-05 figure: not to scale is stated, only the coefficient 0.15 and the angle symbol are shown; answer 8.53° cannot be read from it.
+- Hash af8740b5a1122c62 at start and end.

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e11d561c1bdd9c57
+CONTENT-HASH: 6bc352e7eeec7b8e
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/en/FY4/fy4-17/inquiry.json:95 — 'a lighter one less' speaks of weight, not density — 'a less dense one less'.
+(none)
 
 ## Checked
-- Delta only; unchanged content rests on the previous PASS.
-- No captures opened: text-only change.
-- Reasonableness check now states that 0.300 m³ of water has a mass of 300 kg, replacing the rough 'a third of a cubic metre weighs' phrase; the step is followable.
+- Delta: the wood-absorbs-water feedback now says plainly that in the model the cube takes in no water.
+- It still addresses the chosen misconception with the buoyancy and weight comparison.

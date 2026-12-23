@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a2ddcd6343e1a5b8
+CONTENT-HASH: 304a8a21e0882d98
 
 ## Blocking
+None.
 
 ## Polish
-- `exercises/exercises.json:240` (L2-06) — Repeats the lesson's "Etsi virhe" situation (sliding, slowing box with an invented forward force), and L1-06 uses it again. — Change the situation, e.g. a ball thrown upwards.
-- `exercises/exercises.json:309` (L3-02) — A two-step $a = \Delta v/\Delta t$, $F = ma$ task is level 2 rather than "haastava". — Swap levels or add a part that asks for judgement.
-- `exercises/exercises.json:137` (L1-09) — The options appear on the page labelled C, D, A, B. — Name the options so that the shown order is A–D.
+- exercises.json:244 (L2-06) — toistaa oppitunnin Etsi virhe -tilanteen (liukuva laatikko, keksitty eteenpäin vievä voima), samoin L1-06 — vaihda tilanne, esimerkiksi ylös heitetty pallo.
+- exercises.json:320 (L3-02) — kaksivaiheinen a = Δv/Δt ja F = ma on tason 2 tehtävä — lisää arviointia vaativa kohta tai vaihda taso.
+- exercises.json:131 (L1-09) — vaihtoehtojen nimet A–D: varmista kuvakaappauksesta, että ne näkyvät sivulla tässä järjestyksessä (edellisessä katselmoinnissa C, D, A, B).
 
 ## Checked
-- L1-04's reason now rests on constant velocity ($a_y = 0$), not rest.
-- Level counts meet the FY4 minimums.
+- Level counts meet the FY4 minimums; none repeats the worked sled example.
 - Data tasks (L2-05, L2-07, L3-04, L3-05) make the student act on measurements.
 - Draw tasks (L2-01, L3-01) show the model diagram only in the solution.
 - Solutions put the force diagram before the equations and can be followed step by step.
-- Choice feedback addresses each distractor's misconception.
+- Choice feedback names each distractor's misconception.
+- Figure descriptions carry the needed values without stating the answer.
+- No captures in the packet: phone layout of the exercises not judged by eye.

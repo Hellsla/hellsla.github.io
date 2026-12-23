@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a2ddcd6343e1a5b8
+CONTENT-HASH: 304a8a21e0882d98
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions 6-2x figures (6-14, 6-16) — component labels carry vector bars and, in 6-14, an italic B ($\overline{F}_{By}$) beside the upright $F_\text{B}$ of the text and force label — use $\text{B}$ in the component subscripts.
-- [Minor] solutions 6-14, 6-16, 6-21 — degrees written with a gap ("60 °", source `60\,{}^\circ`) while 6-5, 6-10, 6-12 set "30°" — use `^\circ` throughout.
-- [Minor] 6-9 (L1-09) options — shown in the order C, D, A, B, so lettered diagrams read out of sequence — keep lettered options in A–D order.
-- [Minor] Kaava of 6-4 (also 6-1, 6-3, 6-20) — "joten … joten" twice in one sentence — "Ihmisen nopeus on vakio, joten $a_y = 0$ ja $N - mg = 0$. Siis $N = mg$".
+- [Minor] L2-05, L2-07, L3-04 — degrees written as $60\,{}^\circ$ render "60 °" with a gap, unlike $30^\circ$ elsewhere — write $60^\circ$.
+- [Minor] 6-18 solution figure (lift scene) — the label N̄ touches the box edge and the box is very narrow at 390 px — widen the box or move the label.
 
 ## Checked
-- Full mode; 6-4 solution (Periaate, Voimakuvio, figure, Kaava, Sijoitus, Vastaus, Järkevyys) read in captures open-exercises-1280-3/-4: clear.
-- open-exercises-1280-1…8; L2-1280-1, -2, -3, -5, -8, -9; L3-1280-1, -4, -6, -9; contact-7, -8 for the remaining L2/L3 pages.
-- Phone: stage-exercises-390-1, -2 (tasks closed). Opened solutions were inspected at 1280 px; 390 px layout rests on the packet's passing layout check.
-- Task and solution figures: nothing clipped or misleading seen.
+- contact-5…8 (all three levels, every solution open, 1280 px).
+- Own 390 px captures of the diagrams of 6-3, 6-7, 6-12, 6-14, 6-16, 6-18, 6-20, 6-21: nothing clipped, forces red, v blue, a orange.
+- All task texts, options and feedback read in exercises.json.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

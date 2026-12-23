@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 254239f26e91cde1
+CONTENT-HASH: aa583dafede9ddbe
 
 ## Blocking
 
 ## Polish
-- solutions.md:220 (L3-03) — "if $d$ plus the front car's stopping point reaches the rear car's stopping point" adds a distance to a point — "if the gap $d$ plus the front car's braking distance is at least the rear car's stopping distance; in the limiting case $d + s_1 = s_2$".
-- solutions.md (L2-10, Formula) — the collision-speed expression still stands after the part d sentence about $\mu$ (carried from my earlier report) — move it to the part c derivation.
+- content/en/FY4/fy4-11/exercises/solutions.md:304 (L1-09, reasonableness) — ABS braking on dry asphalt is still written $\mu \approx 0.9$, though it is static friction like the values now renamed — $\mu_0 \approx 0.9$.
+- content/en/FY4/fy4-11/exercises/exercises.json:107 and 145 (L1-08, L2-02) — the task says only "coefficient of friction", the solution's Given says coefficient of static friction — the same term in the task.
+- content/en/FY4/fy4-11/exercises/solutions.md:256–257 (not new) — the speed at the obstacle is 51.5 km/h with unrounded values, so "about 51" comes from the rounded 14.3 m/s — "about 52", or leave as the approximation it is.
 
 ## Checked
-- Hash 254239f26e91cde1 at start and end; only solutions.md changed; no answer, tolerance, task or id changed.
-- Captures: none opened; judged from the text and the packet's diff.
-- Braking-distance tasks (L2-01, L2-02, L2-04, L2-05, L2-07, L3-01, L3-03, L3-04, L1-09): each now derives $s_\text{b} = v_0^2/(2a)$ from $s_\text{b} = \tfrac12 v_0 t_\text{b}$ and $t_\text{b} = v_0/a$ before using it; correct for constant deceleration to rest.
-- Friction tasks (L1-08, L2-02, L1-09): $\Sigma F = ma$, $F_\mu = \mu N$, $N = mg$ give $a = \mu g$; horizontal road stated.
-- Impulse tasks (L1-04, L2-03, L2-06, L3-06): $I = F\Delta t$, $p = mv$, $I = \Delta p$ first; L2-06 slope $= m\Delta v$, $v_0 = \Delta v$ because the final speed is zero, right.
-- L3-02: now simplified to $F_\text{avg} = mv_0^2/(2s)$ before substitution; recomputed $70.0 \cdot 13.89^2 / 1.200 = 11\,253\,\text{N}$, answer unchanged.
-- L1-09: direct substitution into $v_0^2/(2\mu g)$ recomputed $31.46\,\text{m}$; answer unchanged.
-- L3-05: $\Sigma F = ma$ with $a = \Delta v/\Delta t$ gives the same average force as the impulse principle; consistent.
-- L2-09: earlier polish fixed ($s_\text{b}$, $t_\text{b}$ now used).
-- L3-01 and L3-03 derivations follow to the unchanged final forms; L3-03's claim that the gap is smallest when the rear car stops holds (front car always slower).
+- Delta only: μ → μ₀ and F_μ → F_μ0 in the grip-limited braking tasks, "highway speed", and the reason in the crash-test check.
+- Model: braking as hard as the grip allows without sliding is maximum static friction, F_μ0 = μ₀N, as the lesson's derivation says. The change is right.
+- The locked-wheel task L1-09 keeps μ and F_μ (sliding friction), also right.
+- Recomputed: 0.75·9.81 = 7.36 m/s²; 131.1 m; 0.30·9.81 = 2.94 m/s²; 5.1/9.81 = 0.52; 9/9.81 = 0.92; 1.5/9.81 = 0.15; 186.8 m; collision speed 69 km/h. All agree.
+- Derivation: μ₀mg = ma gives a = μ₀g and s = v₀²/(2μ₀g) on a horizontal road without air resistance; both conditions stand in the tasks.
+- Crash-test check: the mean 6.6 m/s is below 7.5 m/s because the speed falls from 15.0 to 5.6 m/s in the first half; the new reason is true, the old one was not sufficient.
+- No answer, unit or tolerance changed.

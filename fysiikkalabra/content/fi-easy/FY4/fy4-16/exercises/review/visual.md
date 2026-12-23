@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6370d19b2c91da23
+CONTENT-HASH: bcc6e3c17e7d951e
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: only the Vastaus of the lift braking task (17-17, fy4-16-L2-09) changed.
-- Own 390 px capture of that card from the built preview with the solution open: graph, aligned Sijoitus, the answer 0,64 m/s² with its direction and the reason for two figures, Järkevyys. No clipping; LaTeX quantities and layout intact.
-- Hash run at the start and end: unchanged.
+- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/16-fi-easy-*.png).
+- Tasks 17-5, 17-17, 17-19 and 17-21: new wrong-answer feedback, lift graphs, sled diagrams and the new fence sentence (5,0 m before the fence); aligned rows, no clipping.
+- 1280 px not re-captured for this delta.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

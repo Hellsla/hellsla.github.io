@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 249c2007967552e7
+CONTENT-HASH: 0a74be1135176bd6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- L2-05: $5{,}86 : 0{,}30 = 19{,}53\,\text{m/s}^2$ and $g = 9{,}77\,\text{m/s}^2$; the intermediate value now gives the stated result (the least-squares slope through the origin is 19,53 too).
-- Stopping distance: $s = m_\text{i}v^2/(2F) = 0{,}262\,\text{m}$; comparing it with the seat belt's give alone is a plausible order of magnitude, and dropping the crumple zone removes an overclaim. $37{,}5\,g$ unchanged.
-- Delta review of the diff only; hash the same at start and end.
+- Delta only: mistake hints of L2-08 and L2-09 and the direction of friction in L2-09.
+- Friction "opposite to the motion" is right; the old "against the slope" could be read as the wrong direction. Constant magnitude is stated, so W = −Fs holds.
+- L2-08 recomputed with m = 0.50 kg from the graph: (9.0 − 4.0)/(0.50·9.81) = 1.02 m → 1.0 m.
+- L2-08 mistakes: 1.835 = 9.0/(mg), the turning height; 0.8155 = 4.0/(mg), one speed; 0.2039 = (6.0 − 4.0)²/(2g); 0.5097 = 5.0/g, mass left out. Each hint names that error.
+- L2-09 recomputed: (40 − 25)/6.0 = 2.5 N. Mistakes 40/6.0 = 6.667, 25/6.0 = 4.167 and 15 (the energy in J) match their hints.
+- No mistake value lies in the band of the answer or of another mistake; no answer, unit or tolerance changed.

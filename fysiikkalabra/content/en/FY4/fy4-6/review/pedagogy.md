@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1c9a2060959507aa
+CONTENT-HASH: 37d6bdb1bd948360
 
 ## Blocking
 None.
@@ -8,7 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta only; unchanged content rests on the previous PASS.
-- No captures opened: text-only change.
-- The simulation intro no longer states left/right positions, so it is true on phone and desktop; it still names snapshot, friction graph and free-body diagram.
-- The how-to that follows reads on from it; nothing is disclosed before the predictions are tested.
+- Delta only: "moving walkway" became "conveyor belt" in the transfer task.
+- The context now fits a suitcase on an inclined belt and matches the Finnish "liukuhihna"; data and question unchanged.
+- Text-only change; captures not opened.

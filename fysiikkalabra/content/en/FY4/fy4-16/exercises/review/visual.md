@@ -1,15 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 0a36c9043842e157
+VERDICT: FAIL
+CONTENT-HASH: 3e6d1a47b9e6c3cd
 
 ## Blocking
-(none)
+- [Major] fy4-16/ex-pulkka (task 17-5), English page — the figure label reads "tasainen nopeus" — the given condition (constant speed) is in Finnish on the English page — add the translation "constant speed" to content/en/FY4/fy4-16/figures.json.
+- [Major] fy4-16/ex-pulkka, preview/en/fy4-16.html — the aria-label is the Finnish description ("Pulkka, jossa istuu lapsi…") — a screen-reader user gets no usable description — add the English description to content/en/FY4/fy4-16/figures.json.
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: exercise L2-09 Answer. Opened fy4-16-open-exercises-L2-1280-12 (answer chip, full solution, aligned substitution, new "0.64 m/s²" sentence, reasonableness).
-- Units in LaTeX, decimal point, chain unchanged and aligned, nothing clipped; the chip and the Answer agree.
+- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/16-en-*.png).
+- Tasks 17-5, 17-17, 17-19 and 17-21: new wrong-answer feedback, lift graphs, sled diagrams and the new fence sentence (5.0 m before the fence); aligned rows, no clipping. Aria-labels compared between preview/fi and preview/en.
+- 1280 px not re-captured for this delta.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 2

@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5cf29ac211883f96
+CONTENT-HASH: c36b6d1456810001
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Own 390 px renders of the built en page (details open): pendulum graph solution (L2-05, given to reading the graph, and the $g = 19.53 : 2$ substitution block), the seat-belt reasonableness sentence of L2-10.
-- Delta: $19.53\,\text{m/s}^2$ and the aligned substitution render cleanly, not clipped; the shortened sentence reads naturally.
+- Own 390 px captures of the built en page: cards 12-18 and 12-19 (changed statement) with solutions open.
+- All 7 new mistake values entered and checked: each shows its own feedback inside the card; no KaTeX errors, page width 390 px.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

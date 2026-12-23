@@ -1,23 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 968b3b4deebcf585
+CONTENT-HASH: 5b3c8049c1f1c144
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] tasks.json fy4-k5 d — "the forces the wagons exerted on each other during coupling with each other" is a literal carry-over and doubled — "Compare the changes in the speeds of the wagons, and the forces the wagons exerted on each other during coupling. Explain the difference with Newton's laws."
-- [Minor] fy4-k6 d/e, "rise height" — unidiomatic English — "height of the rise" or "jump height", one term throughout.
-- [Minor] solutions.md k7 b/c/d — 600 vs 603 vs 613 m/s^2 come from the Finnish original unchanged and are explained only in d; a half-sentence in b ("rounded, 603") would help. (for science: check the rounding story.)
-- [Minor] Section headings "Yleisiä virheitä" and "Hyväksytään myös" stay Finnish in the English solutions.md. This is the structural key the build maps, as in the FY1 example, so it is not a defect if the page translates them.
+- [Minor] koe, Sijoitus lines at 390 px — units as stacked small fractions (m/s, m/s²) are dense inside nested fractions — write the unit once on the result row.
+- [Minor] fy4 koe force-plate graph (task 6 model answer) — the "+" and "−" area marks are small — enlarge to label size.
+- [Minor] task 3 rubric — "box" and "crate" are both used for the same object ("the box slows less than the truck") — use "crate" throughout; "lorry" (1 c) and "truck" (task 3) could also be one word.
 
 ## Checked
-- Content was edited during the review (packet hash 67c6b9b62b932e59); I re-ran the maths comparison and checks on the new hash. Read the packet, tasks.json (all 7 tasks), solutions.md (all tasks) and figures.json of the translation.
-- Compared tasks.json with the Finnish original key by key: same structure, points, answers and tolerances.
-- Compared all 436 maths fragments of solutions.md with the Finnish after {,} to "."; only word subscripts differ (before/after, plate, peak) and one reordering of two fragments.
-- English maths has the decimal point, \cdot and a colon for division; there is no ×, ÷ or plain-text quantity outside alt text. All 8 figure descriptions are translated and accurate, and figure colours follow the convention.
-- practice.py check FY4/koe and check_i18n.py: 0 errors.
-- Not opened: screenshots (the tool captures only Finnish). I judged the figures from the Finnish preview/FY4-koe.html labels (all LaTeX, no Finnish words) and from the English SVG source in solutions.md.
-- Delta (88.4b): solutions.md k6 b "0.33" -> "0.34" with $\,\text{s}$ unchanged; diff is that one line only. Consistent with the table (1100 N at 0.30 s, 600 N at 0.35 s; 687 N crossed at 0.341 s); no other mention or figure contradicts it. practice.py check FY4/koe: OK.
+- Full: the whole page at 390 px with every box open, from the built preview (scratchpad vc/koe/en-*.png), viewed as scaled column sheets: opening, multiple choice with figures, tasks, rubrics, model answers, score section.
+- Figures: graphs A–D, force diagrams A–D, F–t, tram v–t, crate diagram, force plate, a–t: labels and units present, nothing clipped.
+- Page width 390, no KaTeX errors. The task 4 c rubric and accepted item were edited after the preview was built: their new strings were rendered into the preview page in the browser (not a rebuild) and captured at 390 px (vc/inj.png). 1280 px not captured for this language.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English) 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

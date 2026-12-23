@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3f2530cab9b6de31
+CONTENT-HASH: 8b6d4e84803feca3
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- New feedback, L2-08 (735.8, 112.5, 848.2) and L3-03 (1.472, 0.975, 2.447, 0.3465): values reproduce the errors; answer not disclosed.
-- Unit m/s^2 changed to m/s² (display only).
-- Translated feedback matches the Finnish meaning; language is correct and plain.
-- Text-only change; captures not opened.
+- Delta: in the two opened-parachute tasks the air resistance now starts from the top surface, with the reason stated; text and diagram code agree.
+- Skydivers without an open parachute keep the arrow at the bottom surface, so the difference is meaningful.
+- The diagram still comes before any equation.
+- '0.400 · g' is clearer than '0.400 g'.

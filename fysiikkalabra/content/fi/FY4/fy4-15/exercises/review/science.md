@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: eaaea679449e715d
+CONTENT-HASH: b99d568ac0d1d6f3
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-15/exercises/solutions.md:281, 288, 294 (L2-11) — carried over, text unchanged: the lesson calls the undisturbed wind's power $P_\text{tuuli}$, the solution calls it $P$ — write $P_\text{tuuli} = \tfrac12\rho A v^3$ to keep it apart from the electric power.
+- L2-11 uses both P and P_tuuli; one symbol would be clearer.
 
 ## Checked
-- Delta only: the feedback of the first option of L1-06 ("jokaisesta vesikilogrammasta saatava energia kasvaa"). The corrected case form leaves the physics as it was.
-- The feedback is right: $Q$ is the same, so the mass per second $\rho Q$ is the same, and the energy per kilogram $gh$ doubles with $h$. Recomputed power ratio for $h \to 2h$: $2{,}0$.
-- It agrees with the correct option, the feedback of the other three options and the brief ($P = \eta\rho Qgh$).
-- Exactly one option of L1-06 is correct; the first option is still wrong, because the task fixes the flow rate.
-- answers.py runs; no number in the set changed.
-- Everything else stands on the previous PASS.
-- Hash eaaea679449e715d at the start and the end.
+- Delta: L2-09 and L2-10 keys, tolerances, solutions; answers.py agrees.
+- L2-09: 0.51 MW times 120 h = 61.2, answer 61 MWh; reading 511 kW gives 61.32 and is accepted (5 %).
+- L2-10: 1640/1020 = 1.608, answer 1.6; 1637/1017 = 1.610 is accepted.
+- Two significant figures suit a graph reading; the reason given is right.
+- Cubic model (12/9)³ = 2.37 differs because the curve bends towards rated power 1650 kW.
+- Mistakes 61320, 2.555, 511, 2.37, 1.333, 0.6213, 620 match their feedback and lie outside the tolerances.
+- Hash b99d568ac0d1d6f3 at start and end.

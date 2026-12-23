@@ -251,7 +251,7 @@ The student added the air resistance to the weight, as if it pointed down with t
 **Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface up, because it acts mainly on the parachute, longer than the weight. The velocity down is marked separately next to the diagram.
 ```voimakuvio
 G 588,6
-F_v 1500 ylös työntö @ylä
+F_v 1500 ylös @ylä
 a ylös
 v alas
 ```
@@ -315,7 +315,7 @@ The claim that the net force would be zero all the time contradicts the changing
 **Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the top surface up, because it acts mainly on the parachute, clearly longer than the weight. The velocity down is marked separately next to the diagram.
 ```voimakuvio
 G 804,4
-F_v 2239 ylös työntö @ylä
+F_v 2239 ylös @ylä
 a ylös
 v alas
 ```
