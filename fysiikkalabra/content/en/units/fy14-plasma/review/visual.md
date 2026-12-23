@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1540063fd06ca2a3
+CONTENT-HASH: 591f9a65f25c12c9
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] unit.md (misconception box) — "Both parts are wrong." is followed at once by "In each cubic metre a fusion plasma does produce more", which reads at first as a contradiction — "Both conclusions are wrong. It is true that in each cubic metre a fusion plasma produces more: ..."
+- none
 
 ## Checked
-- Delta review of `git diff origin/main HEAD` for this unit, not a full review. Fresh preview built from the current tree (English only, into the session scratchpad), served locally; changed places shown with details and feedback opened, at 390 and 1280 px. No KaTeX error, raw LaTeX, horizontal overflow or clipping. 
-- Viewed: model answer and its checklist line, the error-spotting prompt (both `{}\cdot` formulas, correct spacing) with its feedbacks, the misconception box, the headline model answer.
+- Delta review of the figure change in commit 81d865dcc only, not a full review. Fresh English build of the current tree (session scratchpad), served locally; the figures captured with their labels at 360 and 1280 px and compared with the approved drafts in `uudet-versiot/`. No KaTeX error, horizontal overflow or missing picture file.
+- Figure `ionisation` matches the draft: no electron arrow heads for a proton, the two edge electrons sit inside the box, labels unchanged and readable.
 
 ## Scores (delta; unchanged content not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4
