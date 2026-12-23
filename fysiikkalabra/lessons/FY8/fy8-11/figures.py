@@ -47,7 +47,7 @@ def sidosenergia():
             "hiili-12 7,7, rauta-56 8,8, krypton-92 8,5, barium-141 8,3 ja uraani-235 7,6 megaelektronivolttia. Käyrä "
             "nousee jyrkästi kevyillä ytimillä, on korkeimmillaan raudan kohdalla ja laskee loivasti raskaita ytimiä kohti. "
             "Vasemmalla nuoli kevyistä ytimistä viistosti oikealle ylöspäin kohti huippua: fuusio. Oikealla nuoli uraanista "
-            "viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio. Käyrältä luettuna E_B/A on massaluvulla 60 noin 8,8, 100: 8,7, 150: 8,3, 200: 7,9 ja 240: 7,6 megaelektronivolttia.")
+            "viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio.")
     ax = Axes(f, (96, 318), (500, 72), x=(0, 240), y=(0, 10), xticks=[40, 80, 120, 160, 200, 240], yticks=[2, 4, 6, 8, 10],
               xlabel="A", ylabel=r"E_\text{B}/A\ (\text{MeV})")
     ax.curve(semf, 16, 240, HEAT_LIGHT, 3)
@@ -68,7 +68,7 @@ def sidosenergia_read():
     f = Fig("fy811-bpnr", 380, "Kuvaaja mittakaavassa: ytimen sidosenergia nukleonia kohti megaelektronivoltteina "
             "massaluvun funktiona, massaluku 20:stä 240:een, pystyakseli 7,0:sta 9,0:aan. Ruudukon väli on vaakasuunnassa "
             "10 ja pystysuunnassa 0,1 megaelektronivolttia. Käyrä on korkeimmillaan noin massaluvun 60 kohdalla ja laskee "
-            "loivasti raskaita ytimiä kohti. Pystyakselissa on katkosmerkki, koska akseli ei ala nollasta.")
+            "loivasti raskaita ytimiä kohti. Pystyakselissa on katkosmerkki, koska akseli ei ala nollasta. Käyrältä luettuna E_B/A on massaluvulla 60 noin 8,8, 100: 8,7, 150: 8,3, 200: 7,9 ja 240: 7,6 megaelektronivolttia.")
     ax = Axes(f, (96, 318), (500, 72), x=(20, 240), y=(7.0, 9.0), xticks=list(range(30, 241, 10)),
               yticks=[7.0 + 0.1 * k for k in range(1, 21)], xlabel="A", ylabel=r"E_\text{B}/A\ (\text{MeV})",
               xfmt=lambda v: fi(v) if v % 40 == 0 else "", yfmt=lambda v: fi(round(v, 1)) if abs(v * 2 - round(v * 2)) < 1e-9 else "",
