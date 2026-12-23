@@ -1,23 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: cb7e2d4144de9629
+CONTENT-HASH: 78376b279ce3fdca
 
 ## Blocking
 
 ## Polish
-- lesson.md:186 — "yhä harvempi elektroni pääsee anodille" is tied to switching the voltage on, but the number falls as the voltage is increased — write "Kun jännitettä kasvatetaan, yhä harvempi elektroni pääsee anodille".
-- lesson.md:195 — the numbers shown, 0,6 eV and 3,6 eV, give a ratio of six; "yli viisinkertaiseksi" is true but less exact — write "kuusinkertaiseksi".
-- lesson.md:264 — the summary drops the condition the theory states ("Samanvärisellä valolla") — write "Samanvärisen valon intensiteetti määrää irtoavien elektronien määrän".
-- assets/sims/fy8/fy8-1/sim.js:110 — about 14 % of the electrons drift past the collector and vanish inside the tube even at U = 0, while the reading is the full saturation current — use a smaller launch angle, or keep the electrons between the plates.
-- inquiry.json:109 — the model box does not say that the current reading is scaled to the model (20 nA at 100 %, the same at every irrottava aallonpituus) — add one sentence.
+- lesson.md:186 — (unchanged from the previous report) "yhä harvempi elektroni pääsee anodille" is tied to switching the voltage on, but the number falls as the voltage is increased — write "Kun jännitettä kasvatetaan, yhä harvempi elektroni pääsee anodille".
+- lesson.md:195 — (unchanged) 0,6 eV and 3,6 eV give a ratio of six; "yli viisinkertaiseksi" is true but less exact — write "kuusinkertaiseksi".
+- lesson.md:264 — (unchanged) the summary drops the theory's condition — write "Samanvärisen valon intensiteetti määrää irtoavien elektronien määrän".
 
 ## Checked
-- All numbers of the theory, worked example, experiments, checks, transfer task and exit ticket recomputed with own formulas: all agree (Na 525,4 nm, Zn 285,7 nm, 405 nm gives 0,702 eV, 450 nm gives 2,756 eV, 1,90 eV gives 652,6 nm, waiting time 6,9·10³ s).
-- Numeric mistakes (5,71·10¹⁴, 4,59·10¹⁴, 1,05·10⁻¹⁶, 4,41·10⁻¹⁹) follow from the errors they name.
-- Simulation run in Chromium: koe 1 n = 8/16/40 with E_k,max 0,70 eV; koe 2 n = 0; koe 3 1,77/0,74/0,12/0,02 eV, electrons at 525 nm, none at 530 nm.
-- Retarding voltage in the same run (405 nm, 50 %): 10,0 nA at 0 V, 5,0 nA at 0,35 V, 0 nA at 0,75 V; U_s = 0,70 V. In a separate copy of the motion code no electron reaches the collector above U_s.
-- Each experiment locks the voltage, the metal and the other light parameter, so only the named one varies.
-- Choices: exactly one correct each; feedback physics right.
-- Graph to scale: thresholds 5,71 and 10,5·10¹⁴ Hz, end values 4,26 and 2,28 eV, slope triangle on the sodium line; energy diagram lengths match 1,91/2,36/3,06 eV.
-- Stopping voltage: eU_s = hf − W, slope h/e, zero at f₀; contact potential left out (C).
-- Simplifications disclosed: every energetic photon frees an electron, intensity means photon rate, even energy spread.
-- Scope and UV-C safety text fit; hash the same at start and end.
+- Delta only: two experiment titles renumbered, one phrase in the koe-3 solution; no number, formula, setup or answer changed.
+- The captures' order (koe-2, koe-3, koe-1) agrees with the new titles Koe 1, Koe 2, Koe 3; inquiry.json itself stores koe-1 before koe-3.
+- No text in lesson.md, inquiry.json, exit-ticket.json or the simulation folder still refers to an experiment by an old number; "Testaa ennuste 1/2" still match the prediction titles.
+- "kuten punaisen valon kokeessa nähdään" is right: 650 nm gives 1,908 eV < 2,36 eV, so no electrons; it holds although that experiment now comes later.
+- Titles match the setups: Koe 3 locks U, λ = 650 nm and the metal and varies I; Koe 2 locks U, I = 50 % and the metal and varies λ.
+- koe-3 solution recomputed: hc = 1,9865·10⁻²⁵ J m, W = 3,781·10⁻¹⁹ J, λ₀ = 525,4 nm; E_k,max 0,025 eV at 520 nm, none at 530 nm (2,340 eV).
+- Conclusion values recomputed: 2,48 → 3,10 eV and 0,12 → 0,74 eV for 500 → 400 nm.
+- Hash the same at start and end.

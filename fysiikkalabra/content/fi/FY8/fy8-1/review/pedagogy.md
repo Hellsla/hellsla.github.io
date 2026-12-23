@@ -1,19 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: cb7e2d4144de9629
+CONTENT-HASH: 78376b279ce3fdca
 
 ## Blocking
 
 ## Polish
-- inquiry.json:168 (also :221, :285) — The page shows Koe 1, Koe 3, then Koe 2 inside "Lisää tutkittavaa", and the Koe 3 solution says "kuten punaisella valolla kokeessa 2 nähtiin" about an experiment the student has probably not done. — Title the wavelength experiment "Koe 2: vain aallonpituus muuttuu" and the red one "Koe 3: punainen valo, vain intensiteetti muuttuu"; write "kuten punaisen valon kokeessa nähdään".
-- inquiry.json:285 — "**Kuvaajan lukeminen:**" heads the reading of a table. — "**Taulukon lukeminen:**".
-- inquiry.json:417 — "vähemmän kuin suuritehoisella UV-lampulla" compares with a lamp the task does not have. — "UV-C-lampulla elektroneja irtoaa siis melko vähän, mutta niitä irtoaa."
+- content/fi/FY8/fy8-1/inquiry.json:285 — "**Kuvaajan lukeminen:**" heads the reading of a table. — "**Taulukon lukeminen:**".
 
 ## Checked
-- Round-1 finding fixed: the visible pair is now the violet intensity prediction and its experiment, which the opening does not disclose; koe-3 stays in view.
-- Predictions precede theory; experiments lock controlled parameters and can refute within the model; values are labelled as model values.
-- Slot goals covered without extras; the opening question is answered.
-- Theory figures sit beside their paragraphs at 1280 px and are legible at 390 px; colour is labelled.
-- Worked example is staged and followable.
-- Choice feedback repairs misconceptions; exit ticket tests photon energy and frequency versus intensity.
-- Simulation controls, readout and text boxes usable at 390 and 1280 px.
-- Workload fits one lesson.
+- Retitled experiments read in page order: Koe 1 and Koe 2 visible, Koe 3 under "Lisää tutkittavaa" (1280 px capture).
+- "Testaa ennuste 1/2" intros and both predictions' reveal targets (by id) still match the right experiments.
+- The solution's "punaisen valon kokeessa nähdään" no longer cites a number or assumes the optional experiment was done.
+- No other numbered experiment reference in inquiry.json or lesson.md is left stale.
