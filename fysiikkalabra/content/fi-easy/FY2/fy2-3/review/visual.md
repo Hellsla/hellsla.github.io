@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2ce2deed1bc1b212
+CONTENT-HASH: 73937c1e8300246b
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- (none)
+- none
 
 ## Checked
-batch delta review: the diff only adds Pysähdy ja mieti blocks; opened fy2-1 stage-selita-390-2 and theory-1280-1 and fy2-3 theory-1280-2 (block style, KaTeX maths, Vastaus details, spacing and placement are consistent and clean at both widths); the other lessons' blocks use the same component and the source holds no markdown or plain-quantity problems; figures unchanged and not re-opened.
+- Delta, own captures: simulation model note at 390 px (no longer cites the chapter table; lays out cleanly); 13 gives the new "wattitunteina" feedback; it wraps cleanly.
+- 390 px: figures hero, bars, graph, kwh with their adjoining paragraphs; no clipping or overflow. Simulation in the viewport (390 px).
+- Not re-read: remaining theory changes since the last report; exercises have their own review.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
