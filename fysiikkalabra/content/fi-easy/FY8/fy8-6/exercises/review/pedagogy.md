@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c2d8ce627ad2431f
+CONTENT-HASH: ab6c45fcfdff63b9
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy8-6-L2-07 tolerance 0.03 to 0.05 (relative); the model answer 0,06 eV (4 % from 0.0625) is now accepted.
-- Read the Selkeä suomi L2-07 solution: short sentences, stepwise from peak and half-maximum points to the rounded answer, with the reason for one figure and a reasonableness check.
+- Delta: the fy8-6-L1-04 mistake feedback now names h and c; in the 360 px preview it renders in KaTeX with correct partitives and points to the unit of energy without giving the answer.
+- L3-01 and L3-04 text (and the same word in the L3-01 solution diff): only a word joiner in "Pro -ohjelma"; the two task cards read normally at 360 px.
