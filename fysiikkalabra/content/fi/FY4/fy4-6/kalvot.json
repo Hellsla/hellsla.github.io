@@ -8,7 +8,7 @@
 
     {"type": "ennusta", "id": "ennuste", "title": "Lankkua kallistetaan hitaasti. Miten kitkavoima muuttuu?", "box": "Ennusta",
      "left": [
-       {"p": "Laatikko on aluksi levossa. Mikä kuvaaja kuvaa lankun kitkavoimaa kulman $\\alpha$ kasvaessa?", "f": false},
+       {"p": "Laatikko on aluksi levossa ja lähtee lopulta liukumaan. Mikä kuvaaja kuvaa lankun kitkavoimaa kulman $\\alpha$ kasvaessa?", "f": false},
        {"options": [{"fig": "kalvo/opt-const"}, {"fig": "kalvo/opt-rise"}, {"fig": "kalvo/opt-drop", "right": true}, {"fig": "kalvo/opt-fall"}], "f": false},
        {"p": "**C:** lepokitka kasvaa, kunnes laatikko lähtee liikkeelle. Sitten vaikuttaa pienempi liukukitka."}
      ],
@@ -26,11 +26,11 @@
        {"p": "**Massa** on sama kaikkialla, **paino** riippuu paikasta."}
      ],
      "right": [{"fig": "kalvo/paino", "f": false}],
-     "notes": "$60\\,\\text{kg}$:n ihminen: Maassa noin ${n:exit-earth:2}\\,\\text{N}$, Kuussa noin ${n:exit-moon:2}\\,\\text{N}$ ($g = 1{,}62\\,\\text{m/s}^2$). Kysy: kumpi muuttuu Kuussa, massa vai paino?"},
+     "notes": "$60\\,\\text{kg}$:n ihminen: Maassa noin ${n:exit-earth:2}\\,\\text{N}$, Kuussa noin ${n:exit-moon:2}\\,\\text{N}$ ($g = 1{,}62\\,\\text{m/s}^2$). Kuussa vetää Kuu. Kysy: kumpi muuttuu Kuussa, massa vai paino?"},
 
     {"type": "tilanne", "id": "mukautuu", "title": "Lepokitka mukautuu vetoon", "box": "Tilanne",
      "left": [
-       {"p": "Sama laatikko, $N = 100\\,\\text{N}$, $\\mu_0 = 0{,}50$ ja $\\mu = 0{,}35$. Kuinka suuri kitka on?", "f": false},
+       {"p": "Sama laatikko, aluksi levossa. $N = 100\\,\\text{N}$, $\\mu_0 = 0{,}50$ ja $\\mu = 0{,}35$. Kuinka suuri kitka on?", "f": false},
        {"fig": "kalvo/push", "f": false}
      ],
      "notes": "Teoriakalvo (ei kirjoiteta). Arvaus ennen jokaista paljastusta. $30\\,\\text{N}$ ja $50\\,\\text{N}$: lepokitka yhtä suuri kuin veto. $60\\,\\text{N}$: yläraja ${n:fig-Fmax:2}\\,\\text{N}$ ylittyy, liukukitka ${n:fig-Fkin:2}\\,\\text{N}$."},
@@ -71,7 +71,7 @@
      "notes": "Anna parin vastata ennen paljastusta. Laatikko lähtee, kun $G_x$ ylittää lähtökitkan."},
 
     {"type": "tilanne", "id": "rajakulma", "title": "Rajakulma kertoo lepokitkakertoimen", "cols": "c46",
-     "left": [{"img": "pics/fy4/inclined-plane-apparatus.webp", "alt": "Kaltevan tason koelaite, jonka lankun kulmaa voi säätää.", "f": false}],
+     "left": [{"fig": "kalvo/ramp0", "f": false}],
      "right": [
        {"fig": "kalvo/limit", "f": false},
        {"math": "mg\\sin\\alpha_0 = \\mu_0\\,mg\\cos\\alpha_0"},
@@ -97,7 +97,7 @@
        {"math": "\\qa{a} = g(\\sin\\alpha - \\mu\\cos\\alpha)", "main": true},
        {"math": "\\qa{a} = 9{,}81\\,\\text{m/s}^2\\,(\\sin 25^\\circ - 0{,}30\\cos 25^\\circ) \\approx {n:ex-a:3}\\,\\text{m/s}^2"},
        {"math": "F_\\mu = \\mu mg\\cos\\alpha \\approx {n:ex-Fmu:3}\\,\\text{N}"},
-       {"answer": "$\\qa{a} \\approx {n:ex-a:2}\\,\\text{m/s}^2$ alas, $F_\\mu \\approx {n:ex-Fmu:2}\\,\\text{N}$"}
+       {"answer": "$\\qa{a} \\approx {n:ex-a:2}\\,\\text{m/s}^2$ rinnettä alas, $F_\\mu \\approx {n:ex-Fmu:2}\\,\\text{N}$"}
      ],
      "right": [{"fig": "kalvo/ex-fbd", "f": "a"}],
      "notes": "Sijoitus: $F_\\mu = 0{,}30 \\cdot 18\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot \\cos 25^\\circ$. Järkevyys: ilman kitkaa $g\\sin 25^\\circ \\approx {n:ex-a-nofriction:2}\\,\\text{m/s}^2$, ja $F_\\mu < G_x \\approx {n:ex-Gx:2}\\,\\text{N}$."},

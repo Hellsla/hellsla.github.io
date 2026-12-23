@@ -20,7 +20,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Jää on vaakasuora, ja pulkka pysyy sen pinnalla. Miten tukivoima $N$ vertautuu painoon $G$?",
+     "p": "Jää on vaakasuora ja kitkaton, ja pulkka pysyy sen pinnalla. Mikä kuvio on oikein? Nuolet ovat mittakaavassa.",
      "f": false
     },
     {
@@ -43,7 +43,7 @@
      "f": false
     },
     {
-     "p": "**B:** $N < G$. Narun voiman pystykomponentti kannattelee osan painosta."
+     "p": "**B:** $N < G$. Naru kantaa painosta vain pystykomponenttinsa verran, ei puolta (D)."
     }
    ],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista sitten simulaatiolla."
@@ -121,7 +121,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Kiekko liukuu jäällä tasaisesti oikealle.",
+     "p": "Kiekko liukuu tasaisesti oikealle. Jää oletetaan kitkattomaksi.",
      "f": false
     },
     {
@@ -277,7 +277,7 @@
      "f": "v"
     },
     {
-     "p": "Siksi ne piirretään **katkoviivalla**.",
+     "p": "Komponentit piirretään **katkoviivalla**, jotta niitä ei sekoiteta voimiin.",
      "f": "v"
     }
    ],
@@ -368,7 +368,7 @@
      "f": false
     },
     {
-     "p": "Tukivoima on juuri niin suuri kuin tilanne vaatii. Pystysuuntaisen liikeyhtälön avulla se selviää aina.",
+     "p": "Tukivoima on juuri niin suuri kuin tilanne vaatii. Vaakasuoralla pinnalla se selviää pystysuuntaisesta liikeyhtälöstä. Jää oletetaan kitkattomaksi.",
      "f": "s"
     }
    ],

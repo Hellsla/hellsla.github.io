@@ -48,9 +48,9 @@ def title():
     return _view(f.svg(), 110, 0, 470, 500)
 
 
-def ramp():
+def ramp(fid="kal46-ramp", sym=r"\alpha"):
     """Situation picture for the simulation and the friction slide: a box at rest on a plank, angle alpha, no forces."""
-    f = Fig("kal46-ramp", 340, "Tilannekuva: laatikko on levossa lankulla, jonka toinen pää on nostettu tolpan varaan kulmaan alfa.", size=38)
+    f = Fig(fid, 340, "Tilannekuva: laatikko on levossa lankulla, jonka toinen pää on nostettu tolpan varaan kulmaan alfa.", size=38)
     x0, y0, deg = 60, 280, 26.0
     ground(f, 30, 570, 292)
     x1, y1 = P.plank(f, x0, y0, 460, deg)
@@ -58,7 +58,7 @@ def ramp():
     P.box_on_slope(f, x0, y0, 280, 130, 90, deg)
     f.line(x0, y0, x0 + 190, y0, MUTED, 2, "6 6")
     arc(f, x0, y0, 120, deg)
-    f.tex(x0 + 160, y0 - 28, r"\alpha", "middle", INK, 38, 60)
+    f.tex(x0 + 160, y0 - 28, sym, "middle", INK, 38, 80)
     return f.svg()
 
 
@@ -107,13 +107,13 @@ def paino():
 
 def push():
     """The lesson's model surface (N = 100 N, mu0 = 0,50, mu = 0,35) pulled with 30 N, 50 N and 60 N."""
-    f = Fig("kal46-push", 400, "Kolme voimakuviota: sama laatikko, tukivoima 100 newtonia, vetona 30, 50 ja 60 newtonia. Kitka on ensin 30, sitten 50 "
+    f = Fig("kal46-push", 450, "Kolme voimakuviota: sama laatikko, tukivoima 100 newtonia, vetona 30, 50 ja 60 newtonia. Kitka on ensin 30, sitten 50 "
             "ja lopuksi liukuvassa laatikossa 35 newtonia.", size=34, width=1200)
     for i, (F, Fmu, a) in enumerate(((30, 30, 0), (50, 50, 0), (60, 35, 1))):
-        cx, cy, w, h = 200 + 400 * i, 170, 120, 76
+        cx, cy, w, h = 200 + 400 * i, 215, 120, 76
         d = FBD(f, 1.35, body=(cx, cy, w, h), a_dir=(a, 0))
-        d.force("G", (0, -90), (cx, cy), "gravity", lab=(28, -6))
-        d.force("N", (0, 90), (cx + 30, cy + h / 2), "normal", surface=0, lab=(30, 6))
+        d.force("G", (0, -100), (cx, cy), "gravity", lab=(28, -6))
+        d.force("N", (0, 100), (cx + 30, cy + h / 2), "normal", surface=0, lab=(30, 6))
         d.force("F", (F, 0), (cx + w / 2, cy), "applied", lab=(6, -30))
         d.force("F_mu", (-Fmu, 0), (cx - w / 2, cy + h / 2), "friction", surface=0, lab=(4, 30))
         assert not d.conventions() + d.check()
@@ -122,10 +122,10 @@ def push():
             if x["sym"] != "F_mu": d._arrow(x, True, 36)
         f.add(f'<g class="f" data-f="k{i}">')
         d._arrow(d.forces[-1], True, 36)
-        f.tex(cx, 345, rf"F_\mu = {Fmu}\,\text{{N}}" + ("" if not a else r"\ \text{(liukuu)}"), "middle", FORCE, 34, 340)
+        f.tex(cx, 415, rf"F_\mu = {Fmu}\,\text{{N}}" + ("" if not a else r"\ \text{(liukuu)}"), "middle", FORCE, 34, 340)
         f.add("</g>")
         f.tex(cx, 26, rf"F = {F}\,\text{{N}}", "middle", INK, 38, 240)
-    for x in (400, 800): f.line(x, 30, x, 355, RULE, 2, "8 8")
+    for x in (400, 800): f.line(x, 30, x, 425, RULE, 2, "8 8")
     return f.svg()
 
 
@@ -157,25 +157,29 @@ def truck_fbd():
     return _view(f.svg(), 30, 20, 280, 340)
 
 
-def _slope_rest(f, cx, cy, deg, G=130.0, s=1.0, gx=(-30, 0)):
+def _slope_rest(f, cx, cy, deg, G=130.0, s=1.0, gx=(-30, 0), mu=None):
+    """At rest (friction = G x), or sliding down with kinetic friction mu N when mu is given."""
     th = math.radians(deg); w, h = 100, 66
     t, nrm, bc, up, down, face = P.slope_frame(cx, cy, w, h, deg)
-    d = FBD(f, s, body=(cx, cy, w, h, deg), a_dir=(0, 0))
+    d = FBD(f, s, body=(cx, cy, w, h, deg), a_dir=(0, 0) if mu is None else (-t[0], -t[1]))
+    Fmu = G * math.sin(th) if mu is None else mu * G * math.cos(th)
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(-20, 18))
     d.force("N", (G * math.cos(th) * nrm[0], G * math.cos(th) * nrm[1]), (bc[0] + 18 * t[0], bc[1] - 18 * t[1]), "normal", surface=deg, lab=(-16, -12))
-    d.force("F_mu", (G * math.sin(th) * t[0], G * math.sin(th) * t[1]), up, "friction", surface=deg, lab=(22, -6))
+    d.force("F_mu", (Fmu * t[0], Fmu * t[1]), up, "friction", surface=deg, lab=(22, -6))
     d.component("G_x", "G", (-t[0], -t[1]), lab=gx)
     d.component("G_y", "G", (t[1], -t[0]), lab=(30, 4))
     d.draw()
+    if mu is not None:
+        d.motion(r"\overline{a}", (-t[0], -t[1]), (cx - 90, cy - 60), 80, lab=(-24, -6))
 
 
 def slopes():
     """The same box on a gentle and on a steep slope, one scale."""
-    f = Fig("kal46-slopes", 490, "Kaksi voimakuviota samassa mittakaavassa: loivalla rinteellä komponentti G x on lyhyt ja G y pitkä, jyrkällä "
-            "rinteellä G x on pidempi ja G y ja tukivoima lyhyempiä.", size=34, width=900)
+    f = Fig("kal46-slopes", 490, "Kaksi voimakuviota samassa mittakaavassa. Loivalla rinteellä laatikko on levossa: kitka on yhtä suuri kuin G x. Jyrkällä "
+            "rinteellä laatikko liukuu: G x on kitkaa pidempi, G y ja tukivoima ovat lyhyempiä, ja kiihtyvyys osoittaa rinnettä alas.", size=34, width=900)
     for cx, deg in ((230, 15.0), (670, 40.0)):
-        _slope_rest(f, cx, 190, deg, 185.0, gx=(-50, -24) if deg < 20 else (-24, 6))
-        f.tex(cx, 432, rf"\alpha = {deg:.0f}^\circ", "middle", INK, 40, 180)
+        _slope_rest(f, cx, 190, deg, 185.0, gx=(-50, -24) if deg < 20 else (-24, 6), mu=None if deg < 20 else 0.35)
+        f.tex(cx, 440, rf"\alpha = {deg:.0f}^\circ\text{{, {'levossa' if deg < 20 else 'liukuu'}}}", "middle", INK, 36, 400)
     f.line(450, 20, 450, 440, RULE, 2, "8 8")
     return f.svg()
 
@@ -227,10 +231,9 @@ def ex_situation():
     arc(f, x0, y0, 120, deg)
     f.tex(x0 + 172, y0 - 26, r"25^\circ", "middle", INK, 36, 110)
     vx, vy = 140, 170
-    f.arrow(vx, vy, vx - 90 * math.cos(t), vy + 90 * math.sin(t), VELOCITY, 4, 16)
-    f.tex(vx - 20, vy - 14, r"\overline{v}", "middle", VELOCITY, 40)
+    FBD(f, 1).motion(r"\overline{v}", (-math.cos(t), -math.sin(t)), (vx, vy), 90, lab=(70, -52))
     return f.svg()
 
 
-FIGURES = {"title": title, "ramp": ramp, "opt-const": opt_const, "opt-rise": opt_rise, "opt-drop": opt_drop, "opt-fall": opt_fall,
+FIGURES = {"title": title, "ramp": ramp, "ramp0": lambda: ramp("kal46-ramp0", r"\alpha_0"), "opt-const": opt_const, "opt-rise": opt_rise, "opt-drop": opt_drop, "opt-fall": opt_fall,
            "paino": paino, "push": push, "truck": truck, "truck-fbd": truck_fbd, "slopes": slopes, "limit": limit_fbd, "ex": ex_situation, "ex-fbd": ex_fbd}

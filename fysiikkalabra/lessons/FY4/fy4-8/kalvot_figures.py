@@ -19,7 +19,7 @@ def step(f, key, draw):
 
 class Valley:
     """A valley track: two circular ramps (radius r, up to th radians) and a level floor between bl and br at height bot."""
-    def __init__(self, bl, br, bot, r, th=1.25):
+    def __init__(self, bl, br, bot, r, th=1.4):
         self.bl, self.br, self.bot, self.r, self.th = bl, br, bot, r, th
 
     def pt(self, side, th):
@@ -50,6 +50,17 @@ def _car(f, v, side, h, L=52, hh=23, body=HOT):
     return x, y
 
 
+def _empty_car(f, v, h, L, hh, body):
+    """The page's car without its riders, on the left ramp at height h."""
+    th = v.at(h); (x, y), c, s = v.pt(-1, th), math.cos(-th), math.sin(-th)
+    def P(u, w): return (x + u * c + w * s, y - u * s + w * c)
+    for u in (-L * 0.3, L * 0.3):
+        f.circle(*P(u, -hh * 0.22), hh * 0.24, INK)
+    pts = [P(-L / 2, -hh * 0.35), P(L / 2, -hh * 0.35), P(L / 2, -hh * 1.3), P(-L / 2, -hh * 1.3)]
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts) + " Z", body, INK, 2)
+    return x, y
+
+
 def _dim_h(f, x, y1, y2, label, size=36):
     """A vertical dimension from y1 (top) down to y2, the label left of it."""
     f.line(x, y1, x, y2, INK, 2.5)
@@ -68,7 +79,7 @@ def valley_bars():
 def title():
     f = Fig("kal48-title", 560, "Vuoristoradan vaunu laaksossa: huipulla potentiaalienergiaa, pohjalla liike-energiaa. "
             "Vastusvoimien työ pienentää mekaanista energiaa.", size=38)
-    v = Valley(240, 360, 290, 210, 1.22)
+    v = Valley(240, 360, 290, 210)
     v.draw(f, 320)
     h = 150
     x, y = _car(f, v, -1, h)
@@ -82,7 +93,8 @@ def title():
         f.rect(250, 390, 90, 120, COLD); f.tex(295, 540, r"E_\text{k}", "middle", COLD, 42)
     def three():
         f.rect(430, 420, 90, 90, COLD); f.rect(430, 390, 90, 30, HEAT)
-        f.tex(475, 540, r"W", "middle", HEAT, 42)
+        f.tex(475, 540, r"E_\text{k}", "middle", COLD, 42)
+        f.tex(556, 405, r"|W|", "middle", HEAT, 40, 80)
     step(f, "a", one); step(f, "b", two); step(f, "c", three)
     f.line(40, 510, 560, 510, INK, 3)
     return f.svg()
@@ -107,7 +119,7 @@ def masses():
     for dy, m, body in ((0, "400", HOT), (260, "800", "#8c2f7a")):
         v = Valley(280, 370, 210 + dy, 170)
         v.draw(f, 232 + dy)
-        x, y = _car(f, v, -1, 120, 56, 24, body)
+        x, y = _empty_car(f, v, 120, 56, 24, body) if m == "400" else _car(f, v, -1, 120, 56, 24, body)
         f.line(70, y, x, y, MUTED, 2, "8 7")
         _dim_h(f, 90, y, 210 + dy, r"10\,\text{m}", 30)
         f.tex(325, 90 + dy, m + r"\,\text{kg}", "middle", INK, 36, 220)
@@ -136,7 +148,7 @@ def hills():
             "korkean mäen huipulle. Siellä sen nopeus on vaakasuoraan oikealle.", size=34)
     base = 390
     def hy(x):
-        k = [(90, 90), (290, 370), (460, 258), (590, 330)]
+        k = [(90, 90), (290, 370), (460, 270), (590, 330)]
         for (a, ya), (b, yb) in zip(k, k[1:]):
             if a <= x <= b:
                 return ya + (yb - ya) * (1 - math.cos(math.pi * (x - a) / (b - a))) / 2
@@ -146,14 +158,14 @@ def hills():
     f.path("M" + " L".join(f"{x},{n(hy(x) + 3)}" for x in xs), "none", IRON, 8)
     f.line(20, base, 590, base, INK, 3)
     page.car(f, 104, hy(104), -math.atan((hy(114) - hy(94)) / 20), 52, 23)
-    page.car(f, 460, 258, 0, 52, 23)
-    f.arrow(490, 210, 585, 210, VELOCITY, 6, 20); f.tex(532, 176, r"v = \,?", "middle", VELOCITY, 36, 200)
+    page.car(f, 460, 270, 0, 52, 23)
+    f.arrow(490, 222, 585, 222, VELOCITY, 6, 20); f.tex(532, 188, r"v = \,?", "middle", VELOCITY, 36, 200)
     _dim_h(f, 62, 90, base, r"", 30)
     f.tex(16, 30, r"15\,\text{m}", "start", INK, 34, 150)
     f.line(62, 90, 90, 90, MUTED, 2, "6 5")
-    f.line(460, 262, 460, base, INK, 2.5)
-    f.path("M460,262 l-7,14 h14 Z", INK); f.path(f"M460,{base} l-7,-14 h14 Z", INK)
-    f.tex(474, 340, r"6{,}0\,\text{m}", "start", INK, 34, 130)
+    f.line(460, 274, 460, base, INK, 2.5)
+    f.path("M460,274 l-7,14 h14 Z", INK); f.path(f"M460,{base} l-7,-14 h14 Z", INK)
+    f.tex(474, 346, r"6{,}0\,\text{m}", "start", INK, 34, 130)
     return f.svg()
 
 
@@ -207,28 +219,30 @@ def _sled(f):
 
 
 def sled_fbd():
-    f = Fig("kal48-sledfbd", 460, "Voimakuvio: pulkkaan vaikuttavat paino G suoraan alas, rinteen tukivoima N kohtisuoraan "
-            "rinnettä vastaan sekä kitka F_μ ja ilmanvastus F_i rinnettä ylöspäin.", size=36)
+    f = Fig("kal48-sledfbd", 900, "Voimakuvio: pulkkaan vaikuttavat paino G suoraan alas, rinteen tukivoima N kohtisuoraan "
+            "rinnettä vastaan sekä kitka F_μ ja ilmanvastus F_v rinnettä ylöspäin.", size=54)
     a = math.radians(20)
-    cx, cy, w, h = 290, 190, 170, 80
+    cx, cy, w, h = 300, 400, 250, 130
     ux, uy = math.cos(a), math.sin(a)                 # down the slope in figure coordinates
     nx, ny = math.sin(a), -math.cos(a)                # out of the surface
     def P(u, v): return (cx + u * ux + v * nx, cy + u * uy + v * ny)
-    f.line(*P(-230, -h / 2), *P(230, -h / 2), MUTED, 2, "8 7")
-    d = FBD(f, scale=1.8, body=(cx, cy, w, h, -20), a_dir=(math.cos(a), -math.sin(a)))
-    G, mu = 100, 0.17
+    f.line(*P(-240, -h / 2), *P(260, -h / 2), MUTED, 3, "12 10")
+    d = FBD(f, scale=3.4, body=(cx, cy, w, h, -20), a_dir=(math.cos(a), -math.sin(a)))
+    G, mu, air = 100, 0.095, 6.5
     N = G * math.cos(a)
-    d.force("G", (0, -G), (cx, cy), kind="gravity", lab=(34, -6))
-    d.force("N", (N * math.sin(a), N * math.cos(a)), P(40, -h / 2), kind="normal", surface=-20,
-            outward=(math.sin(a), math.cos(a)), lab=(34, 4))
     fr = mu * N
+    d.force("G", (0, -G), (cx, cy), kind="gravity", lab=(48, -10))
+    d.force("N", (N * math.sin(a), N * math.cos(a)), P(60, -h / 2), kind="normal", surface=-20,
+            outward=(math.sin(a), math.cos(a)), lab=(48, 6))
     d.force("F_mu", (-fr * math.cos(a), fr * math.sin(a)), P(-w / 2, -h / 2), kind="friction", surface=-20,
-            outward=(math.sin(a), math.cos(a)), lab=(-22, 30))
-    air = 15                                          # air resistance, against the velocity
-    d.force("F_i", (-air * math.cos(a), air * math.sin(a)), P(-w / 2, 0), kind="drag", v_rel=(math.cos(a), -math.sin(a)),
-            tex=r"\overline{F}_\text{i}", lab=(-24, -26))
+            outward=(math.sin(a), math.cos(a)), lab=(-30, 46))
+    d.force("F_v", (-air * math.cos(a), air * math.sin(a)), P(-w / 2, 0), kind="drag", v_rel=(math.cos(a), -math.sin(a)),
+            tex=r"\overline{F}_\text{v}", lab=(-34, -38))
+    # heavier strokes: the figure is tall, so it is drawn smaller than the others
+    plain = f.arrow
+    f.arrow = lambda x1, y1, x2, y2, color, w, head: plain(x1, y1, x2, y2, color, 6, 19)
     d.draw()
-    return re.sub(r'viewBox="[^"]*"', 'viewBox="55 20 480 370"', f.svg(), count=1)
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="40 60 530 700"', f.svg(), count=1)
 
 
 def work():
@@ -255,7 +269,7 @@ def work():
 
 def signs():
     f = Fig("kal48-signs", 620, "Kolme tilannetta. Ylimpänä ketjuhissi vetää vaunua ylämäkeen: muiden voimien työ on positiivinen. "
-            "Keskellä auto jarruttaa: työ on negatiivinen. Alimpana vaunu rullaa kitkattomassa laaksossa: työ on nolla.", size=38)
+            "Keskellä auto jarruttaa: työ on negatiivinen. Alimpana vaunu rullaa laaksossa ilman vastusvoimia: työ on nolla.", size=38)
     # chain lift
     f.line(30, 190, 330, 60, IRON, 8)
     for k in range(9):
@@ -279,7 +293,7 @@ def signs():
     d = [v.pt(-1, 1 - i / 20) for i in range(21)] + [v.pt(1, i / 20) for i in range(21)]
     f.path("M" + " L".join(f"{n(a)},{n(b + 3)}" for a, b in d), "none", IRON, 8)
     _car(f, v, -1, 45, 56, 24)
-    f.tex(470, 470, r"\text{ei kitkaa}", "middle", INK, 36, 240)
+    f.tex(470, 470, r"\text{ei vastusvoimia}", "middle", INK, 36, 300)
     f.tex(470, 530, r"W = 0", "middle", INK, 40, 220)
     return f.svg()
 
