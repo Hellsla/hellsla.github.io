@@ -107,6 +107,73 @@ Sähköenergia laskutetaan kilowattitunteina (kWh). Yksi kilowattitunti on energ
 ```
 Kilowattitunti on siis energian yksikkö, ei tehon. Kaava $E = P\,t$ antaa suoraan kilowattitunteja, kun teho on kilowatteina ja aika tunteina. Silloin $\text{kW} \cdot \text{h} = \text{kWh}$.
 
+Kuvassa suorakulmion pinta-ala on energia. Pienitehoinen laite voi käyttää pitkässä ajassa yhtä paljon energiaa kuin suuritehoinen laite lyhyessä ajassa.
+
+<svg data-fig="kwh" viewBox="0 0 600 620" role="img" aria-label="Kaksi (t, P)-kuvaajaa samassa mittakaavassa. Ylemmässä 2 kW:n teho vaikuttaa puoli tuntia: suorakulmio on kapea ja korkea. Alemmassa 0,1 kW:n teho vaikuttaa kymmenen tuntia: suorakulmio on leveä ja matala. Molempien pinta-ala on 1 kWh." style="max-width:100%;font-size:24px">
+  <line x1="164" y1="260" x2="164" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="260" x2="248" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="332" y1="260" x2="332" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="416" y1="260" x2="416" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="500" y1="260" x2="500" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="160" x2="500" y2="160" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="60" x2="500" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="79" y1="260" x2="514" y2="260" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,260 L513,266 L513,254 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="261" x2="80" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,34 L86,47 L74,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="164" y1="260" x2="164" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="154" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="248" y1="260" x2="248" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="238" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="332" y1="260" x2="332" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="322" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="416" y1="260" x2="416" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="406" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="500" y1="260" x2="500" y2="267" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="483.5" y="269.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="73" y1="160" x2="80" y2="160" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="145.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="73" y1="60" x2="80" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="45.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <foreignObject x="50" y="265.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="245.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="70" y="3.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P\ (\text{kW})$</div></foreignObject>
+  <rect x="80" y="60" width="21" height="200" fill="#ffc078" stroke="#e8590c" stroke-width="2"/>
+  <foreignObject x="207" y="105.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2\,\text{kW} \cdot 0{,}5\,\text{h} = 1\,\text{kWh}$</span></div></foreignObject>
+  <line x1="206" y1="140" x2="105" y2="160" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="164" y1="570" x2="164" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="570" x2="248" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="332" y1="570" x2="332" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="416" y1="570" x2="416" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="500" y1="570" x2="500" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="470" x2="500" y2="470" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="80" y1="370" x2="500" y2="370" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="79" y1="570" x2="514" y2="570" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,570 L513,576 L513,564 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="571" x2="80" y2="356" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M80,344 L86,357 L74,357 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="164" y1="570" x2="164" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="154" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="248" y1="570" x2="248" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="238" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="332" y1="570" x2="332" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="322" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="416" y1="570" x2="416" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="406" y="579.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="500" y1="570" x2="500" y2="577" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="483.5" y="579.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="73" y1="470" x2="80" y2="470" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="455.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$1$</div></foreignObject>
+  <line x1="73" y1="370" x2="80" y2="370" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="48" y="355.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <foreignObject x="50" y="575.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="532" y="555.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{h})$</div></foreignObject>
+  <foreignObject x="70" y="313.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P\ (\text{kW})$</div></foreignObject>
+  <rect x="80" y="560" width="420" height="10" fill="#ffc078" stroke="#e8590c" stroke-width="2"/>
+  <foreignObject x="201" y="415.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$0{,}1\,\text{kW} \cdot 10\,\text{h} = 1\,\text{kWh}$</span></div></foreignObject>
+  <line x1="206" y1="450" x2="206" y2="556" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+</svg>
+
 ```pysahdy
 Laite, jonka teho on $2\,\text{kW}$, on päällä kolme tuntia. Montako kilowattituntia sähkölaskuun tulee?
 ---

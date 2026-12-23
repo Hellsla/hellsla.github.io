@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fe81605247093c83
+CONTENT-HASH: b95e42bc25253cb1
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] solutions.md fy4-4-L2-10, Reasonableness: "about $15$ tonnes" and "$400$-tonne train" are numbers with a unit written as a word; set as $15\,\text{t}$ and $400\,\text{t}$.
-- [Minor] Conversions block: the first row starts with the quantity and the "=" is aligned a little differently from the "≈" row; acceptable, but aligning on the relation signs would read better.
+- [Minor] solutions.md fy4-4-L2-10, Reasonableness (unchanged text) — "15 tonnes", "400-tonne" are units written as words — use $15\,\text{t}$, $400\,\text{t}$.
 
 ## Checked
-- Delta: opened fy4-4-open-exercises-L2-1280-13.png and -14.png (new task L2-10: choices, reasons, feedback, conversions, estimate, closer calculation, answer, reasonableness). Display rows wrap and align; units LaTeX; no clipping. No figure shown by the task.
+- Delta: the changed sentence(s) in the worked solution fy4-4-L2-10. English changed sentences read naturally.
+- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
+- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

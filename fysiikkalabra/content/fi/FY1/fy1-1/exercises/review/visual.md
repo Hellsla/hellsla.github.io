@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1a0b5a057d0d1bcc
+CONTENT-HASH: 9e34f2433aad407c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-1-L1-11 — options fit 360 px; round 1 fixes (10^4 and 10^8 feedback) verified.
+- [Minor] solutions.md fy1-1-L2-06, answer block — the Milky Way is still justified by "closer to 10 than to 1", while Principle now uses the threshold 3 — justify with "the factor is greater than 3" (for science: the glossary's definition still says "nearest power of ten").
 
 ## Checked
-- fy1-1-open-exercises-1280-9, -10 (L1-11 feedback open, full solution). Rest from the deterministic 360 px check; options are short.
+- Delta: the changed sentence(s) in the worked solution fy1-1-L2-06. Finnish changed sentences read naturally.
+- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
+- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

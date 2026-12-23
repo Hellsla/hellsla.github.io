@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 94a3473fbdb31621
-SCOPE: delta added-exercise from d78f2368cbfbb8e4 base 59cea5741c08
+CONTENT-HASH: 39ed6e1f5e0af79b
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- [Minor] solutions.md fy3-4-L1-09, Mallivastaus — perustelee yhä "lähempänä arvoa 10^7 kuin arvoa 10^6", ei Periaate-kohdan säännöllä — kirjoita "kerroin $9{,}81$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{Pa}$".
 
 ## Checked
-- Delta: fy3-4-L2-09 (open-exercises-L2-1280-10, -11): question, options, reasons with feedback, solution blocks.
-- Judged: p = F/A, F = pA, units, ranges, Järkevyys block; nothing clipped; set still reads as one.
+- Delta: the changed sentence(s) in the worked solution fy3-4-L1-09. Easy-Finnish sentences are short and clear.
+- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
+- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

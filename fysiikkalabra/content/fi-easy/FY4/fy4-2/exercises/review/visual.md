@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4c585b219f97b49c
+CONTENT-HASH: 489440206c0e071f
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-- Delta round 2: changed feedback and solution text of the order-of-magnitude task. Opened fy4-2-open-exercises-1280-8 (task, answer box, Järkevyys block at 1280 px); changed feedback source read: LaTeX units with thin spaces, decimal comma, no clipping, layout intact. Hash unchanged at the end.
+- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy4-2-L1-10 (teacher-approved wording B 588).
+- Looked at: fi-easy-fy4-2-L1-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

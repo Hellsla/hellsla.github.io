@@ -1126,7 +1126,7 @@
         "fy3-10",
         "fy3-9"
       ],
-      "text": "Olohuoneen ilman lämpötila on $20\\,{}^\\circ\\text{C}$ ja suhteellinen kosteus on $70\\,\\%$. Huoneen tilavuus on $40\\,\\text{m}^3$. Huoneeseen tuodaan juomalasi, jonka pinta on $10\\,{}^\\circ\\text{C}$. Kylläisen vesihöyryn arvot ovat MAFY-taulukoista. Paine on lämpötilassa $10\\,{}^\\circ\\text{C}$ $1{,}227\\,\\text{kPa}$ ja lämpötilassa $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$. Tiheys on lämpötilassa $10\\,{}^\\circ\\text{C}$ $9{,}41\\,\\text{g/m}^3$. Vesihöyryn moolimassa on $18{,}0\\,\\text{g/mol}$ ja kaasuvakio on $R = 8{,}31\\,\\text{J/(mol K)}$. Vesihöyry käyttäytyy kuin ideaalikaasu.",
+      "text": "Olohuoneen ilman lämpötila on $20{,}0\\,{}^\\circ\\text{C}$ ja suhteellinen kosteus on $70{,}0\\,\\%$. Huoneen tilavuus on $40{,}0\\,\\text{m}^3$. Huoneeseen tuodaan juomalasi, jonka pinta on $10{,}0\\,{}^\\circ\\text{C}$. Kylläisen vesihöyryn arvot ovat MAFY-taulukoista. Paine on lämpötilassa $10\\,{}^\\circ\\text{C}$ $1{,}227\\,\\text{kPa}$ ja lämpötilassa $20\\,{}^\\circ\\text{C}$ $2{,}339\\,\\text{kPa}$. Tiheys on lämpötilassa $10\\,{}^\\circ\\text{C}$ $9{,}41\\,\\text{g/m}^3$. Vesihöyryn moolimassa on $18{,}0\\,\\text{g/mol}$ ja kaasuvakio on $R = 8{,}31\\,\\text{J/(mol K)}$. Vesihöyry käyttäytyy kuin ideaalikaasu.",
       "parts": [
         {
           "id": "a",

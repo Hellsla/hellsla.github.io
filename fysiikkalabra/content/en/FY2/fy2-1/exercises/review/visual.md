@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ca2195fd373612f9
-SCOPE: delta added-exercise from bb80515a60a9b5f8 base 16be6589b711
+CONTENT-HASH: 77a767338c00728f
 
 ## Blocking
 - none
@@ -9,8 +8,7 @@ SCOPE: delta added-exercise from bb80515a60a9b5f8 base 16be6589b711
 - none
 
 ## Checked
-- Delta: fy2-1-L1-11, 1280 px with every solution open (fy2-1-open-exercises-1280-10.png); question card, choices, reasons, feedback, solution blocks and the rest of the set's layout survived.
-- KaTeX clean, units upright with thin space, chain and answer box read well, Reasonableness present; English fluent.
+- Delta: L1-11 feedback, "about 60 million joules" (no capture: a short in-line text change that cannot affect layout; judged from the diff).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

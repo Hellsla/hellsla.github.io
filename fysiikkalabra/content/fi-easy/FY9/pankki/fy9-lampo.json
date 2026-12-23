@@ -54,6 +54,10 @@
         {
           "value": 350.15,
           "feedback": "Lisäsit $273{,}15$. Celsiusasteisiin pääsee vähentämällä."
+        },
+        {
+          "value": 196.1,
+          "feedback": "Vähensit väärin päin. Aloita yhtälöstä $T = \\theta + 273{,}15$ ja ratkaise $\\theta$."
         }
       ],
       "ratkaisu": [
@@ -808,6 +812,10 @@
         {
           "value": 40,
           "feedback": "Se on lämpötilojen keskiarvo. Massat ovat erisuuret, joten suurempi massa vaikuttaa enemmän."
+        },
+        {
+          "value": 44,
+          "feedback": "Massat ovat vaihtaneet paikkaa. Tarkista, kumpi massa on kuumaa vettä."
         }
       ],
       "ratkaisu": [

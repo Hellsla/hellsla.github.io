@@ -155,7 +155,7 @@ The slope is not the total energy, because the total energy is read from the hei
 **Conversions:** $3.6\,\text{MJ} = 3.6 \cdot 10^{6}\,\text{J}$ and $2.0\,\text{min} = 2.0 \cdot 60\,\text{s} = 120\,\text{s}$. Finally $1\,\text{W} = 10^{-3}\,\text{kW}$.
 **Substitution:** $P = \dfrac{3.6 \cdot 10^{6}\,\text{J}}{120\,\text{s}} = 30\,000\,\text{J/s} = 30\,000\,\text{W} = 30\,000 \cdot 10^{-3}\,\text{kW} = 30\,\text{kW}$
 **Answer:** $30\,\text{kW}$, two significant figures as in the given data.
-**Reasonableness:** With rounded numbers $4\,\text{MJ} : 100\,\text{s} = 40\,\text{kW}$, so the result is of the right order of magnitude. The power is tens of times the power of a kettle, which suits the motor of an electric car or a small machine.
+**Reasonableness:** With rounded numbers $4\,\text{MJ} : 100\,\text{s} = 40\,\text{kW}$, so the result is of the right order of magnitude. The power is about 15 times the power of a kettle ($2\,\text{kW}$), which suits the motor of an electric car or a small machine.
 
 ## fy2-3-L2-05
 **Given:** the appliances in the table: fridge $100\,\text{W}$ and $8.0\,\text{h}$, television $80\,\text{W}$ and $3.5\,\text{h}$, laptop $50\,\text{W}$ and $6.0\,\text{h}$, kettle $2000\,\text{W}$ and $0.20\,\text{h}$, hair dryer $1800\,\text{W}$ and $0.10\,\text{h}$
@@ -291,14 +291,14 @@ $$.
 When the time is halved and the energy stays the same, the power doubles. The power is not halved, because the time is in the denominator and not a factor. It does not stay the same, because power describes the rate of the transformation and not the energy alone. It does not quadruple, because the time was halved only once.
 
 ## fy2-3-L1-09
-**Given:** power $P = 5.0\,\text{hp}$ and time $\Delta t = 30\,\text{min}$; from the table (MAFY table, unit conversions, power, horsepower) $1\,\text{hp} = 735.5\,\text{W}$ (metric horsepower)
+**Given:** power $P = 5.0\,\text{hv}$ and time $\Delta t = 30\,\text{min}$; from the table (MAFY table, unit conversions, power, horsepower) $1\,\text{hv} = 735.5\,\text{W}$ (metric horsepower)
 **Asked:** the mechanical energy $\Delta E$ the motor delivers, in megajoules
 **Principle:** Power tells how much energy is converted per second. When the power is steady, the energy converted is power times time. Power and time must first be converted to SI units, watts and seconds.
 **Formula:** $P = \dfrac{\Delta E}{\Delta t}$, so $\Delta E = P\,\Delta t$
 **Conversions:** $P = 5.0 \cdot 735.5\,\text{W} = 3677.5\,\text{W}$ and $\Delta t = 30 \cdot 60\,\text{s} = 1800\,\text{s}$. Finally $1\,\text{MJ} = 10^{6}\,\text{J}$.
 **Substitution:** $\Delta E = 3677.5\,\text{W} \cdot 1800\,\text{s} = 6\,619\,500\,\text{J} \approx 6.6\,\text{MJ}$
 **Answer:** The motor delivers about $6.6\,\text{MJ}$ of mechanical energy. The value $735.5\,\text{W}$ of the horsepower is from the MAFY table (unit conversions); tables differ slightly, and an answer within about $\pm 4\,\%$ is accepted.
-**Reasonableness:** A rough estimate: $3.7\,\text{kW} \cdot 1800\,\text{s} \approx 6.7\,\text{MJ}$. The power is about $3.7\,\text{kW}$, a little more than a kettle, and in half an hour about $1.8\,\text{kWh}$ is converted, which is a sensible amount.
+**Reasonableness:** A rough estimate: $3.7\,\text{kW} \cdot 1800\,\text{s} \approx 6.7\,\text{MJ}$. The power is about $3.7\,\text{kW}$, almost twice the power of a kettle, and in half an hour about $1.8\,\text{kWh}$ is converted, which is a sensible amount.
 
 ## fy2-3-L1-10
 **Given:** points read from the graph: line A passes through $(40\,\text{s};\ 60\,\text{kJ})$ and $(80\,\text{s};\ 120\,\text{kJ})$, line B through $(0\,\text{s};\ 0\,\text{kJ})$ and $(80\,\text{s};\ 40\,\text{kJ})$
@@ -313,7 +313,7 @@ When the time is halved and the energy stays the same, the power doubles. The po
 ## fy2-3-L3-06
 **Given:** power $P = 2.0\,\text{kW}$ and time $\Delta t = 4\,\text{h}$ (the time is set by the task and exact), market price $h = -5.0\,\text{snt/kWh}$ and comparison price $+15\,\text{snt/kWh}$.
 
-From the article (Yle, 16.8.2023, accessed 16.11.2026): the price can fall below zero if there is more production than consumption; the sales margin of Vaasan sähkö, for example, is $0.41\,\text{snt/kWh}$, and Vaasan sähkö treats a negative hourly price as zero.
+From the article (Yle, 16 August 2023, accessed 16 November 2026): the price can fall below zero if there is more production than consumption; the sales margin of Vaasan sähkö, for example, is $0.41\,\text{snt/kWh}$, and Vaasan sähkö treats a negative hourly price as zero.
 **Find:** a) when the price can be negative; b) the energy $E$ and the cost $C$ in $\text{snt}$; c) the comparison with the price $+15\,\text{snt/kWh}$ and why a negative price is not free electricity; d) the effect of storage and of timing consumption
 **Principle:** An appliance at a steady power uses the energy $E = P\,\Delta t$, and the cost is the energy times the price per unit of energy, $C = h E$. The price is given per kilowatt-hour, so the energy is calculated in kilowatt-hours.
 **Formula:** $E = P\,\Delta t$ and $C = h E$, so $C = h\,P\,\Delta t$.
@@ -330,7 +330,7 @@ $$\begin{aligned} C &= 15\,\text{snt/kWh} \cdot 8.0\,\text{kWh} \\ &= 120\,\text
 
 For Vaasan sähkö the energy part is zero, and the sales margin is:
 
-$$\begin{aligned} C_\text{väl} &= 0.41\,\text{snt/kWh} \cdot 8.0\,\text{kWh} \\ &= 3.28\,\text{snt} \end{aligned}$$
+$$\begin{aligned} C_\text{margin} &= 0.41\,\text{snt/kWh} \cdot 8.0\,\text{kWh} \\ &= 3.28\,\text{snt} \end{aligned}$$
 **Answer:** b) $E = 8.0\,\text{kWh}$ and $C = -40\,\text{snt} = -0.40\,€$, two significant figures as in the power $2.0\,\text{kW}$ and the price $-5.0\,\text{snt/kWh}$; four hours is exact. The minus sign means that the bill gets a credit.
 
 In addition: a) According to the article the exchange price can fall below zero when more electricity is produced than consumed, for example when a lot of electricity is on offer and consumption is small. Then the producer has to pay for the electricity to be taken from the grid.

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 026d34095e3dfc3d
-SCOPE: delta added-exercise from df73c75bc2bebbf9 base 16be6589b711
+CONTENT-HASH: 26594d93c09e54c0
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json, fy2-1-L1-11, feedback of the correct option — "60 million" is right, but the step from 6·10^7 J to the option 10^8 J is now said only in solutions.md — "noin 60 miljoonaa joulea. Kerroin 6 on yli 3, joten suuruusluokka on 10^8 J." (C).
 
 ## Checked
-- Hash 026d34095e3dfc3d at the start and the end (`--exercises --lang fi-easy`).
-- Delta only: fy2-1-L1-11 (new) in exercises.json, solutions.md and answers.py.
-- Recomputed in one script with my own E = Hm: 4 logs of 1,0 kg give 6,48·10^7 J, so the order of magnitude is 10^8 J. The 0,8 and 1,5 kg extremes give 5,2·10^7 and 9,7·10^7 J, also 10^8. The mantissa is not near the boundary (3 or √10).
-- Distractors: kJ/kg gives 6,5·10^4 J → 10^5; one log gives 1,6·10^7 J → 10^7; 10 kg logs give 6,5·10^8 J → 10^9. Exactly one option is correct, and each feedback names its own error with the right number.
-- H = 16,2 MJ/kg (MAFY, dry wood) is given in the task, and the solution uses the same value. A log of about 1 kg is realistic.
-- Järkevyys: 64,8 MJ / 43,4 MJ/kg = 1,49 kg of petrol is right.
-- FY2 wording: chemical energy is turned into lämpöenergia, with no "lämmöksi". Scope stays in FY2 (E = Hm, no FY3 content).
+- Delta judged: the L1-11 feedback and the L3 nuclear power plant answer (b).
+- Recomputed: 4 · 1,0 kg · 16,2 MJ/kg = 64,8 MJ = 6,5·10^7 J, so "about 60 million joules" is right; the old "a hundred million" was not.
+- The key 10^8 J still holds: the factor 6,5 is above 3, as the solution says. Exactly one correct option; the solution gives the same 6·10^7 J.
+- L3 (b): about a third becomes electrical energy, so about two thirds end as thermal energy in the sea and surroundings; right, and energy is conserved.
+- Hash 26594d93c09e54c0 at the start and at the end.

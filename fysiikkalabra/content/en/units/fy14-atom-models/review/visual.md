@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 78a054c0ea3a0bab
+CONTENT-HASH: 1cb6f9e91ca98631
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] opening, the two Ennusta feedbacks and check question 1 — a student does not know what a "reflector" is here, after text about thin foils — e.g. "a platinum plate used as a reflector".
+- [Minor] inquiry.json (red-line solution; an hc feedback) — a formula that now opens with \cdot gets unary spacing ("J·s ·2.998", the dot hugs the number) — put an empty group before the operator that opens the second formula: `$ {}\cdot 2.998 …$`.
 
 ## Checked
-- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
-- Viewed: opening paragraph with "platinum reflector"; the check prompt and feedbacks were located and measured, the prompt judged from the diff. 390 px page width, no KaTeX error.
+- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
+- Five feedback/solution boxes (390 and 1280) and the teacher's Fast pairs line (390); no KaTeX error or horizontal overflow.
 
-## Scores
+## Scores (not re-judged)
 illustrations 5 · typography 5 · Finnish (English wording) 4 · accessibility 5

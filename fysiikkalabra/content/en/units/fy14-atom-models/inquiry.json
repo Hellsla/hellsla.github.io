@@ -143,7 +143,7 @@
     {
      "text": "violet light of wavelength $410\\ \\text{nm}$",
      "correct": true,
-     "feedback": "Right. The shortest wavelength means the highest frequency, so the largest photon energy: $hc/\\lambda = 1240\\ \\text{eV} \\cdot \\text{nm} : 410\\ \\text{nm} \\approx 3.0\\ \\text{eV}$."
+     "feedback": "Right. The shortest wavelength means the highest frequency, so the largest photon energy: $hc/\\lambda = 1240\\ \\text{eV} \\cdot \\text{nm} : 410\\ \\text{nm}$ $\\approx 3.0\\ \\text{eV}$."
     },
     {
      "text": "red light of wavelength $656\\ \\text{nm}$",
@@ -188,7 +188,7 @@
       "feedback": "You calculated $\\lambda/(hc)$, upside down. The energy is $E = hc/\\lambda$: a longer wavelength gives a smaller energy."
      }
     ],
-    "solution": "**Given:** $\\lambda = 656.3\\ \\text{nm}$, $hc = 1240\\ \\text{eV} \\cdot \\text{nm}$ (that is, $6.626 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s} \\cdot 2.998 \\cdot 10^{8}\\ \\text{m/s}$ in electronvolts and nanometres). Find the photon energy $E$.\n\n**Principle:** Light of one wavelength consists of photons with the same energy $E = hf$; with $f = c/\\lambda$ this is $E = hc/\\lambda$.\n\n**Formula:** $E = hc/\\lambda$.\n\n**Unit conversions:** None: $hc$ is in $\\text{eV} \\cdot \\text{nm}$ and $\\lambda$ in nanometres, so the result is in electronvolts.\n\n**Substitution:** $E = 1240\\ \\text{eV} \\cdot \\text{nm} : 656.3\\ \\text{nm} = 1.889\\ \\text{eV}$.\n\n**Answer:** $E \\approx 1.89\\ \\text{eV}$. Three significant figures, like $hc$.\n\n**Reasonableness:** Visible photons have $1.7\\text{–}3.3\\ \\text{eV}$, and red ones are at the low end: $1.89\\ \\text{eV}$ fits. In joules: $1.889\\ \\text{eV} \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J/eV} = 3.03 \\cdot 10^{-19}\\ \\text{J}$."
+    "solution": "**Given:** $\\lambda = 656.3\\ \\text{nm}$, $hc = 1240\\ \\text{eV} \\cdot \\text{nm}$ (that is, $6.626 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}$ $\\cdot 2.998 \\cdot 10^{8}\\ \\text{m/s}$ in electronvolts and nanometres). Find the photon energy $E$.\n\n**Principle:** Light of one wavelength consists of photons with the same energy $E = hf$; with $f = c/\\lambda$ this is $E = hc/\\lambda$.\n\n**Formula:** $E = hc/\\lambda$.\n\n**Unit conversions:** None: $hc$ is in $\\text{eV} \\cdot \\text{nm}$ and $\\lambda$ in nanometres, so the result is in electronvolts.\n\n**Substitution:** $E = 1240\\ \\text{eV} \\cdot \\text{nm} : 656.3\\ \\text{nm} = 1.889\\ \\text{eV}$.\n\n**Answer:** $E \\approx 1.89\\ \\text{eV}$. Three significant figures, like $hc$.\n\n**Reasonableness:** Visible photons have $1.7\\text{–}3.3\\ \\text{eV}$, and red ones are at the low end: $1.89\\ \\text{eV}$ fits. In joules: $1.889\\ \\text{eV} \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J/eV} = 3.03 \\cdot 10^{-19}\\ \\text{J}$."
    }
   },
   {
@@ -347,7 +347,7 @@
     {
      "text": "The photon energy is $E_3 - E_1$, not one level.",
      "correct": true,
-     "feedback": "Right. $E_3 - E_1 = -1.51\\ \\text{eV} - (-13.6\\ \\text{eV}) = 12.1\\ \\text{eV}$, so $\\lambda = 1240\\ \\text{eV} \\cdot \\text{nm} : 12.1\\ \\text{eV} \\approx 103\\ \\text{nm}$, ultraviolet. A jump to the ground state is a big jump."
+     "feedback": "Right. $E_3 - E_1$ $= -1.51\\ \\text{eV} - (-13.6\\ \\text{eV})$ $= 12.1\\ \\text{eV}$, so $\\lambda = 1240\\ \\text{eV} \\cdot \\text{nm} : 12.1\\ \\text{eV}$ $\\approx 103\\ \\text{nm}$, ultraviolet. A jump to the ground state is a big jump."
     },
     {
      "text": "The level energy should be $13.6\\ \\text{eV} \\cdot 3^2$, not divided.",
@@ -355,7 +355,7 @@
     },
     {
      "text": "The value $hc = 1240\\ \\text{eV} \\cdot \\text{nm}$ is wrong for this.",
-     "feedback": "$hc = 6.626 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s} \\cdot 2.998 \\cdot 10^{8}\\ \\text{m/s} = 1240\\ \\text{eV} \\cdot \\text{nm}$ is right. The error is in the energy: one level alone is not the photon energy."
+     "feedback": "$hc = 6.626 \\cdot 10^{-34}\\ \\text{J} \\cdot \\text{s}$ $\\cdot 2.998 \\cdot 10^{8}\\ \\text{m/s}$ $= 1240\\ \\text{eV} \\cdot \\text{nm}$ is right. The error is in the energy: one level alone is not the photon energy."
     },
     {
      "text": "There is no error; the line is in the infrared.",
@@ -415,7 +415,7 @@
     {
      "text": "from $n = 4$ to $n = 3$",
      "correct": true,
-     "feedback": "Right. The levels crowd together at the top, so this jump is the smallest: $-0.85\\ \\text{eV} - (-1.51\\ \\text{eV}) = 0.66\\ \\text{eV}$. The smallest energy gives the longest wavelength, about $1880\\ \\text{nm}$, in the infrared."
+     "feedback": "Right. The levels crowd together at the top, so this jump is the smallest: $-0.85\\ \\text{eV} - (-1.51\\ \\text{eV})$ $= 0.66\\ \\text{eV}$. The smallest energy gives the longest wavelength, about $1880\\ \\text{nm}$, in the infrared."
     },
     {
      "text": "from $n = 4$ to $n = 2$",

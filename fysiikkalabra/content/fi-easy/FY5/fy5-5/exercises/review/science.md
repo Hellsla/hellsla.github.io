@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a45736261bc2d590
+CONTENT-HASH: 6b516f7900757ba8
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-light delta review (teacher 2026-11-07): git diff origin/main of exercises/ and answers.py (one task text), not a full review: L3-04 history corrected (Cavendish found Earth's density; today M from g with known γ); recomputed M = 5.97e24 kg, ρ = 5.51e3 kg/m³, answer unchanged.
+- Scope: only the changed definition of the order of magnitude in fy5-5-L2-10 was reviewed (a power of ten; a factor over 3 takes the next larger one). The rest of the set was not reviewed again; older Polish items are carried over.
+- L2-10: g = γM/R² = 1.62 m/s², factor 1.6 < 3 → 10^0 m/s², as keyed. Wrong options: 0.016 → 10^-2, 162 → 10^2, 1.6·10^6 → 10^6. Extremes 1.4…1.7 m/s² stay 10^0.
+- The task's choices, feedback and its solution were read against the rule: no contradiction in any value or in the keyed answer.

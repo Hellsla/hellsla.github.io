@@ -158,20 +158,20 @@
    "stage": "tutki",
    "type": "choice",
    "title": "Ennusta: magneetti kupariputkessa",
-   "prompt": "Neodyymimagneetti pudotetaan pystysuoraan $1{,}00\\,\\text{m}$:n pituiseen kupariputkeen. Magneetti ei tartu kupariin. Mitä tapahtuu? Entä jos putken seinässä on pitkittäinen rako?",
+   "prompt": "Neodyymimagneetti pudotetaan pystysuoraan $1{,}00\\,\\text{m}$:n pituiseen kupariputkeen. Magneetti ei tartu kupariin. Mitä tapahtuu?",
    "choices": [
     {
      "text": "Magneetti putoaa lähes vapaasti kuin muoviputkessa, koska se ei tartu kupariin eikä kupari ole magneettista.",
      "feedback": "Magneettinen vetovoima ei ole syy, mutta kupari johtaa sähköä. Putoava magneetti muuttaa putken seinän läpi kulkevaa vuota, joten seinään indusoituu jännite ja pyörrevirtoja. Lenzin lain mukaan virtojen kenttä vastustaa vuon muutosta ja jarruttaa magneettia. Kertaa luvussa *Lenzin laki ja pyörrevirrat*."
     },
     {
-     "text": "Magneetti hidastuu, koska pyörrevirrat jarruttavat sitä; rako katkaisee virtojen reitin, joten raollisessa putkessa jarrutus on paljon pienempi.",
+     "text": "Magneetti putoaa paljon hitaammin kuin muoviputkessa, koska pyörrevirrat jarruttavat sitä.",
      "correct": true,
-     "feedback": "Oikein. Muuttuva vuo indusoi seinään pyörrevirtoja, ja Lenzin lain mukaan niiden kenttä vastustaa muutosta eli jarruttaa magneettia. Rako estää virtaa kiertämästä putken ympäri, joten raollisessa putkessa jarrutus jää pieneksi. Seuraava aineisto kertoo, kuinka paljon."
+     "feedback": "Oikein. Muuttuva vuo indusoi seinään pyörrevirtoja, ja Lenzin lain mukaan niiden kenttä vastustaa muutosta eli jarruttaa magneettia. Seuraava aineisto kertoo, kuinka paljon."
     },
     {
-     "text": "Magneetti hidastuu yhtä paljon raollisessa ja ehjässä putkessa, koska rako on vain kapea kaista seinässä.",
-     "feedback": "Pyörrevirta kiertää koko putken ympäri, ja kapeakin rako katkaisee sen reitin. Silloin virta ei pääse kiertämään, ja siihen perustuva jarrutus heikkenee paljon. Kertaa luvussa *Lenzin laki ja pyörrevirrat*."
+     "text": "Magneetti pysähtyy putkeen, koska pyörrevirrat kumoavat sen painon.",
+     "feedback": "Paikallaan olevan magneetin vuo seinässä ei muutu, joten pyörrevirtoja ei synny eikä mikään jarruta. Magneetti ei siis voi pysähtyä putkeen."
     }
    ]
   },
@@ -179,10 +179,10 @@
    "id": "aineisto",
    "stage": "tutki",
    "type": "interpret",
-   "title": "Magneetti neljässä putkessa",
+   "title": "Magneetti kolmessa putkessa",
    "source": "example",
    "source_note": "Keksitty esimerkki: muoviputken aika on laskettu vapaasta pudotuksesta, ja metalliputkien ajat ovat koulukokeiden suuruusluokkaa.",
-   "text": "Fysiikan tunnilla sama $12{,}0\\,\\text{g}$:n neodyymimagneetti pudotettiin neljään pystysuoraan putkeen, joiden pituus on $1{,}00\\,\\text{m}$. Putkien halkaisijat ovat samat, eikä magneetti tartu yhteenkään niistä. Putoamisaika luettiin puhelimen hidastetusta videosta.\n\n| Putki | $t\\ (\\text{s})$ |\n|---|---|\n| muovi | $0{,}46$ |\n| alumiini | $3{,}4$ |\n| kupari | $6{,}3$ |\n| kupari, jossa pitkittäinen rako | $0{,}62$ |\n\nPohdi ensin, miksi metalliputket hidastavat magneettia, vaikka se ei tartu niihin, ja miksi rako muuttaa tuloksen. Vastaa alla kupariputken luvulla. Mallivastauksessa verrataan kaikkia putkia.",
+   "text": "Fysiikan tunnilla sama $12{,}0\\,\\text{g}$:n neodyymimagneetti pudotettiin kolmeen pystysuoraan putkeen, joiden pituus on $1{,}00\\,\\text{m}$. Putkien halkaisijat ovat samat, eikä magneetti tartu yhteenkään niistä. Putoamisaika luettiin puhelimen hidastetusta videosta.\n\n| Putki | $t\\ (\\text{s})$ |\n|---|---|\n| muovi | $0{,}46$ |\n| alumiini | $3{,}4$ |\n| kupari | $6{,}3$ |\n\nPohdi ensin, miksi metalliputket hidastavat magneettia, vaikka se ei tartu niihin. Vastaa alla kupariputken luvulla. Mallivastauksessa verrataan kaikkia putkia.",
    "question": {
     "type": "numeric",
     "prompt": "Millä teholla magneetin potentiaalienergiaa muuttuu kupariputken sisäenergiaksi? Vastaa milliwatteina.",
@@ -208,7 +208,7 @@
       "feedback": "Tämä on teho watteina. Vastaa milliwatteina: $1\\,\\text{W} = 1000\\,\\text{mW}$."
      }
     ],
-    "solution": "**Annettu:** magneetin massa $m = 12{,}0\\,\\text{g}$, putken pituus $h = 1{,}00\\,\\text{m}$, kupariputken putoamisaika $t = 6{,}3\\,\\text{s}$, $g = 9{,}81\\,\\text{m/s}^2$; oletus: jarruttava voima kasvaa vauhdin mukana, joten vauhti asettuu lähes vakioksi koko matkaksi\n\n**Kysytty:** teho $P$, jolla potentiaalienergiaa muuttuu kupariputken sisäenergiaksi, yksikössä $\\text{mW}$\n\n**Periaate:** Putoava magneetti muuttaa putken läpi kulkevaa magneettivuota, joten metalliputkeen syntyy pyörrevirtoja. Lenzin lain mukaan niiden kenttä vastustaa muutosta ja jarruttaa magneettia, ja virrat lämmittävät putkea (luku *Lenzin laki ja pyörrevirrat*). Jarruttava voima kasvaa vauhdin mukana, joten pitkässä putkessa vauhti asettuu lähes vakioksi. Silloin Newtonin ensimmäisen lain mukaan jarruttava voima on yhtä suuri kuin paino, ja liike-energia ei muutu: koko potentiaalienergian väheneminen muuttuu sisäenergiaksi. Teho on voima kertaa vauhti.\n\n**Kaava:** $v = \\dfrac{h}{t}$, $F = mg$ ja $P = Fv = \\dfrac{mgh}{t}$\n\n**Muunnokset:** $12{,}0\\,\\text{g} = 12{,}0 \\cdot 0{,}001\\,\\text{kg} = 0{,}0120\\,\\text{kg}$ ja lopuksi $1\\,\\text{W} = 1000\\,\\text{mW}$\n\n**Sijoitus:** $v = \\dfrac{1{,}00\\,\\text{m}}{6{,}3\\,\\text{s}} = 0{,}159\\,\\text{m/s}$, joten $P = 0{,}0120\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 0{,}159\\,\\tfrac{\\text{m}}{\\text{s}} = 0{,}01869\\,\\text{W} = 18{,}69\\,\\text{mW}$\n\n**Vastaus:** $P \\approx 19\\,\\text{mW}$, kaksi merkitsevää numeroa kuten putoamisaika $6{,}3\\,\\text{s}$.\n\n**Järkevyys:** Muoviputki ei jarruta: vapaan pudotuksen aika on $\\sqrt{\\tfrac{2h}{g}} = \\sqrt{\\tfrac{2 \\cdot 1{,}00\\,\\text{m}}{9{,}81\\,\\text{m/s}^2}} \\approx 0{,}45\\,\\text{s}$, sama kuin mitattu $0{,}46\\,\\text{s}$.\n\nKuparin resistiivisyys on pienempi kuin alumiinin, joten pyörrevirrat ja jarrutus ovat voimakkaampia. Alumiiniputkessa teho on $\\tfrac{0{,}0120\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}}{3{,}4\\,\\text{s}} \\approx 35\\,\\text{mW}$, suurempi, koska sama energia muuttuu lyhyemmässä ajassa.\n\nRako katkaisee putken ympäri kiertävien virtojen reitin, joten jarrutus jää pieneksi. Kupariputken lopussa liike-energiaa on vain $\\tfrac12 \\cdot 0{,}0120\\,\\text{kg} \\cdot (0{,}159\\,\\text{m/s})^2 \\approx 0{,}15\\,\\text{mJ}$, kun potentiaalienergiaa vapautui $118\\,\\text{mJ}$."
+    "solution": "**Annettu:** magneetin massa $m = 12{,}0\\,\\text{g}$, putken pituus $h = 1{,}00\\,\\text{m}$, kupariputken putoamisaika $t = 6{,}3\\,\\text{s}$, $g = 9{,}81\\,\\text{m/s}^2$; oletus: jarruttava voima kasvaa vauhdin mukana, joten vauhti asettuu lähes vakioksi koko matkaksi\n\n**Kysytty:** teho $P$, jolla potentiaalienergiaa muuttuu kupariputken sisäenergiaksi, yksikössä $\\text{mW}$\n\n**Periaate:** Putoava magneetti muuttaa putken läpi kulkevaa magneettivuota, joten metalliputkeen syntyy pyörrevirtoja. Lenzin lain mukaan niiden kenttä vastustaa muutosta ja jarruttaa magneettia, ja virrat lämmittävät putkea (luku *Lenzin laki ja pyörrevirrat*). Jarruttava voima kasvaa vauhdin mukana, joten pitkässä putkessa vauhti asettuu lähes vakioksi. Silloin Newtonin ensimmäisen lain mukaan jarruttava voima on yhtä suuri kuin paino, ja liike-energia ei muutu: koko potentiaalienergian väheneminen muuttuu sisäenergiaksi. Teho on voima kertaa vauhti.\n\n**Kaava:** $v = \\dfrac{h}{t}$, $F = mg$ ja $P = Fv = \\dfrac{mgh}{t}$\n\n**Muunnokset:** $12{,}0\\,\\text{g} = 12{,}0 \\cdot 0{,}001\\,\\text{kg} = 0{,}0120\\,\\text{kg}$ ja lopuksi $1\\,\\text{W} = 1000\\,\\text{mW}$\n\n**Sijoitus:** $v = \\dfrac{1{,}00\\,\\text{m}}{6{,}3\\,\\text{s}} = 0{,}159\\,\\text{m/s}$, joten $P = 0{,}0120\\,\\text{kg} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 0{,}159\\,\\tfrac{\\text{m}}{\\text{s}} = 0{,}01869\\,\\text{W} = 18{,}69\\,\\text{mW}$\n\n**Vastaus:** $P \\approx 19\\,\\text{mW}$, kaksi merkitsevää numeroa kuten putoamisaika $6{,}3\\,\\text{s}$.\n\n**Järkevyys:** Muoviputki ei jarruta: vapaan pudotuksen aika on $\\sqrt{\\tfrac{2h}{g}} = \\sqrt{\\tfrac{2 \\cdot 1{,}00\\,\\text{m}}{9{,}81\\,\\text{m/s}^2}} \\approx 0{,}45\\,\\text{s}$, sama kuin mitattu $0{,}46\\,\\text{s}$.\n\nKuparin resistiivisyys on pienempi kuin alumiinin, joten pyörrevirrat ja jarrutus ovat voimakkaampia. Alumiiniputkessa teho on $\\tfrac{0{,}0120\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}00\\,\\text{m}}{3{,}4\\,\\text{s}} \\approx 35\\,\\text{mW}$, suurempi, koska sama energia muuttuu lyhyemmässä ajassa.\n\nKupariputken lopussa liike-energiaa on vain $\\tfrac12 \\cdot 0{,}0120\\,\\text{kg} \\cdot (0{,}159\\,\\text{m/s})^2 \\approx 0{,}15\\,\\text{mJ}$, kun potentiaalienergiaa vapautui $118\\,\\text{mJ}$."
    }
   },
   {

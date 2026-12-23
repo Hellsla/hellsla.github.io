@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f727f415cfbce5e0
-SCOPE: delta added-exercise from 7d6056c4e601e793 base 16be6589b711
+CONTENT-HASH: c4300d1baec76166
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Hash f727f415cfbce5e0 at the start and the end (`--exercises --lang fi-easy`).
-- Delta only: fy2-2-L1-12 (new) in exercises.json, solutions.md and answers.py.
-- Recomputed in one script: 2000 kcal · 1000 · 4,1868 J = 8,37·10^6 J, so the order of magnitude is 10^7 J. The 1800 and 2500 kcal extremes give 7,5·10^6 and 1,05·10^7 J, also 10^7.
-- Distractors: kcal read as cal gives 8,4·10^3 J → 10^4; kcal read as kJ gives 2,0·10^6 J → 10^6; kilo read as mega without 4,19 gives 2,0·10^9 J → 10^9. Exactly one option is correct, and each feedback is right.
-- 1 cal = 4,1868 J (MAFY) is the same value as in L1-10. The task defines the order of magnitude as the nearest power of ten, so the "kerroin > 3" rule is consistent with it.
-- The Järkevyys comparison with the lesson's "päivän ruoka noin 10 MJ" is consistent. The food energy is presented as energy the body takes from food, not as a heating value (guardrail kept).
+- Delta judged: the first option's feedback in L1-12, and one sentence in each of three solutions (the breakfast sum, the snack bar, the tea water). The rest was not reviewed again.
+- L1-12 feedback: 2000 cal = 8,4 kJ, less than the phone battery's 54 kJ (15 Wh). The old comparison was vaguer; the new one is right.
+- L1-12 key with the stated rule: 8,37·10^6 J, factor 8,4 > 3, so 10^7 J. For 1800…2500 kcal: 7,5·10^6…1,05·10^7 J, the same order of magnitude.
+- Breakfast sum: 0,85 MJ and 1200 kJ "eivät ole samassa yksikössä" is right. The old "samaa kokoluokkaa" was wrong, since 850 kJ and 1200 kJ are close in size.
+- Snack bar: 180 000 · 4,1868 J = 753,6 kJ; the ±4 % sentence keeps its meaning.
+- Tea water: 0,25 kg · 4,19 kJ/(kg·°C) · 80…85 °C = 84…89 kJ, about 90 kJ. The added "huoneenlämmöstä" states the needed starting temperature.
