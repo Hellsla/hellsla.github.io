@@ -2648,12 +2648,12 @@
           ],
           "criteria": [
             {
-              "text": "Predicts that the falling time is clearly shorter than in the intact tube and close to free fall, because the slit cuts the rings of the eddy currents.",
+              "text": "Predicts that the falling time becomes somewhat shorter but stays clearly longer than in free fall, because the currents can still circulate in the wall.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Justifies that without a closed path the current cannot circulate around the ring, so the eddy currents are weak and the drag force is small.",
+              "text": "Justifies that the slit stops the current from circulating all the way around the tube, but the current closes above and below the magnet along the edges of the slit, so the drag force decreases only somewhat.",
               "tag": "concept",
               "points": 1
             },
@@ -2663,7 +2663,7 @@
               "points": 1
             },
             {
-              "text": "States that the prediction can be tested by measuring the falling time and comparing it with the intact tube; the real falling time is still slightly over $0.45\\,\\text{s}$ in the slit tube.",
+              "text": "States that the prediction can be tested by measuring the falling time in the slit tube and comparing it with the times in the intact tube and the plastic tube.",
               "tag": "experiment",
               "points": 1
             }

@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 41986d3b04e94744
-
-Kierros 2 (delta). Muutetut kohdat p-12, p-18 ja p-28 tarkistettu fi, en ja fi-easy: LaTeX (`\,\%`, `1 \cdot 10 \cdot 10`, `1{,}5\,\text{kW}`), desimaalipilkku/piste ja pyöristyslause ovat kunnossa ja kolme kieltä vastaavat toisiaan. JSON jäsentyy. Kuvaosuus 11/28 (39 %), yli 25 %.
+CONTENT-HASH: dc94180a4d9031d0
 
 ## Blocking
-(ei mitään)
+None.
 
 ## Polish
-(ei mitään)
+None.
+
+## Checked
+- Combined bank after the merge: staged diff of fi, en and fi-easy (the new mistake feedback for p-8, p-13, p-22, p-23, p-28) and the fi p-1 sentence.
+- Language, LaTeX and decimal comma/point read in the source; no problems.
+- No captures opened in this re-check. The feedback layout rests on the merged branch's own visual review (PASS at 95bd24f62724e367, 390 px captures); p-1 is a plain-text change.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

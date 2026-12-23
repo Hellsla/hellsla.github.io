@@ -327,7 +327,7 @@
    "choices": [
     {
      "text": "$Q = 1.5$",
-     "feedback": "You divided the heating by the fusion power. $Q = P_\\text{fusion} / P_\\text{heating} = 16\\ \\text{MW} : 24\\ \\text{MW}$."
+     "feedback": "You divided the heating by the fusion power. $Q = P_\\text{fusion} / P_\\text{heating}$ $= 16\\ \\text{MW} : 24\\ \\text{MW}$."
     },
     {
      "text": "$Q = 0.67$",
