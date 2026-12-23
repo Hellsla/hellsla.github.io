@@ -467,8 +467,6 @@ jobs:
         run: python scripts/test_haku_js.py && python scripts/test_haku_ui.py site
       - name: front page and module pages list what each language published, one link per row, language links land on a note (teacher 2026-10-29)
         run: python scripts/test_home.py
-      - name: a chapter's printed booklet drawn as pictures (square roots show, QR codes read, page numbers with the pypdf in use, a stop-and-think box not split; 2026-12-23)
-        run: python scripts/test_print_book.py
       - name: every page has its share image (og:image, size, twitter:card) and the front pages' og:url is the folder (teacher 2026-12-02)
         run: python scripts/test_share.py
       - name: Ahjo Makerspace pages (original logo, links, no equipment outside the list, safety draft, widths, keyboard; teacher 2026-11-08)

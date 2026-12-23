@@ -8,7 +8,7 @@ booklets/booklets.json records each part's chapters, pages, sheets, size and dat
 Finnish ones where it has none of its own.
   python scripts/booklets.py        check that booklets.json and the PDFs agree
 """
-import contextlib, fcntl, json, hashlib, sys, pathlib, shutil, tempfile, html as _h
+import json, hashlib, sys, pathlib, shutil, html as _h
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 import korjaukset
@@ -35,14 +35,6 @@ def _save(idx):
                                                                           kv[1]["lang"], kv[1].get("part", 0)))), ensure_ascii=False, indent=1) + "\n")
 
 
-@contextlib.contextmanager
-def _lock():
-    """One writer of booklets.json at a time: publish_booklets.py runs several print_book.py --publish together."""
-    with open(pathlib.Path(tempfile.gettempdir()) / "fysiikkalabra-booklets.lock", "w") as fh:
-        fcntl.flock(fh, fcntl.LOCK_EX)
-        yield
-
-
 def name(course, lang, part):
     return f"{course}-{lang}-osa{part}.pdf"
 
@@ -50,15 +42,14 @@ def name(course, lang, part):
 def forget(course, lang):
     """Removes every published part (and any whole-course book of the earlier kind) of a course and language."""
     DIR.mkdir(exist_ok=True)
-    with _lock():
-        idx = load()
-        for key in [k for k, e in idx.items() if e["course"] == course and e["lang"] == lang]:
-            del idx[key]
-        for f in DIR.glob(f"{course}-{lang}.pdf"):
-            f.unlink()
-        for f in DIR.glob(f"{course}-{lang}-osa*.pdf"):
-            f.unlink()
-        _save(idx)
+    idx = load()
+    for key in [k for k, e in idx.items() if e["course"] == course and e["lang"] == lang]:
+        del idx[key]
+    for f in DIR.glob(f"{course}-{lang}.pdf"):
+        f.unlink()
+    for f in DIR.glob(f"{course}-{lang}-osa*.pdf"):
+        f.unlink()
+    _save(idx)
 
 
 def record(course, lang, part, parts, first, last, a5, pages, max_sheets, date):
@@ -66,13 +57,12 @@ def record(course, lang, part, parts, first, last, a5, pages, max_sheets, date):
     DIR.mkdir(exist_ok=True)
     d5 = DIR / name(course, lang, part)
     d5.write_bytes(pathlib.Path(a5).read_bytes())
-    with _lock():
-        idx = load()
-        idx[f"{course}-{lang}-osa{part}"] = {"course": course, "lang": lang, "part": part, "parts": parts, "first": first, "last": last,
-                                             "pages": pages, "sheets": pages // 4, "max_sheets": max_sheets,
-                                             "bytes": d5.stat().st_size, "date": date,
-                                             "version": korjaukset.current_version()}   # the edition's PDF version, 2027 or 2027.<n> (work queue 45a)
-        _save(idx)
+    idx = load()
+    idx[f"{course}-{lang}-osa{part}"] = {"course": course, "lang": lang, "part": part, "parts": parts, "first": first, "last": last,
+                                         "pages": pages, "sheets": pages // 4, "max_sheets": max_sheets,
+                                         "bytes": d5.stat().st_size, "date": date,
+                                         "version": korjaukset.current_version()}   # the edition's PDF version, 2027 or 2027.<n> (work queue 45a)
+    _save(idx)
     return d5
 
 
