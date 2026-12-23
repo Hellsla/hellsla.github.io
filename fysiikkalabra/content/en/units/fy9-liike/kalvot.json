@@ -212,7 +212,7 @@
      "p": "**$g = 9.81\\,\\text{m/s}^2$ downwards**, during the whole flight."
     },
     {
-     "p": "In a throw straight up the velocity is momentarily zero at the top, but it keeps changing all the time."
+     "p": "At the highest point only the vertical component of the velocity, $v_y$, is zero. The horizontal velocity stays the same."
     }
    ],
    "right": [

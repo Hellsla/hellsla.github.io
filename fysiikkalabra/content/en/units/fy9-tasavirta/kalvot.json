@@ -80,7 +80,7 @@
      {"math": "\\frac{1}{R_{23}} = \\frac{1}{10\\,\\Omega} + \\frac{1}{15\\,\\Omega} \\ \\Rightarrow \\ R_{23} = {n:Rp:2}\\,\\Omega"},
      {"math": "R = 4.0\\,\\Omega + {n:Rp:2}\\,\\Omega = {n:R:2}\\,\\Omega"},
      {"math": "I = \\frac{U}{R} = \\frac{18\\,\\text{V}}{{n:R:2}\\,\\Omega} = {n:I:2}\\,\\text{A}", "main": true},
-     {"h": "b) Parallel branches share the voltage"},
+     {"h": "b) Parallel branches have the same voltage"},
      {"math": "U_{23} = R_{23}I = {n:Up:3}\\,\\text{V}"},
      {"math": "I_2 = \\frac{U_{23}}{10\\,\\Omega} \\approx {n:I2:2}\\,\\text{A}"},
      {"answer": "$I = {n:I:2}\\,\\text{A}$ and $I_2 \\approx {n:I2:2}\\,\\text{A}$"}],
@@ -94,7 +94,7 @@
    "right": [{"fig": "kalvo/mokki", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Summary", "cols": "c46",
-   "left": [{"list": ["First work out the **circuit**.", "**Series:** same current. **Parallel:** same voltage.", "Current is not used up, energy is converted.", "$P = UI$ always holds.", "The terminal voltage of a battery falls when more current is drawn from it."]}],
+   "left": [{"list": ["First work out the **connection**.", "**Series:** same current. **Parallel:** same voltage.", "Current is not used up, energy is converted.", "$P = UI$ always holds.", "The terminal voltage of a battery falls when more current is drawn from it."]}],
    "right": [{"fig": "kalvo/kytkennat", "f": false}]}
  ]
 }

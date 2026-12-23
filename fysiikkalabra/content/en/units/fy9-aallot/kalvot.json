@@ -41,7 +41,7 @@
    "left": [{"p": "Sound is a **longitudinal pressure wave**.", "f": false},
      {"math": "L = 10\\lg\\left(\\frac{I}{I_0}\\right)\\text{dB}, \\quad I = \\frac{P}{A}", "main": true},
      {"p": "Point source: $A = 4\\pi r^2$. Two equally loud independent sources: about $+3\\,\\text{dB}$."},
-     {"p": "A changing distance changes the pitch heard."},
+     {"p": "When the distance changes, $f \\neq f_0$."},
      {"math": "f = f_0\\,\\frac{v}{v \\mp v_\\text{L}}", "f": "d"},
      {"p": "Upper sign: source approaching.", "f": "d"}],
    "right": [{"fig": "kalvo/doppler", "f": false}]},
@@ -59,7 +59,7 @@
 
   {"type": "pohdi", "id": "virhe-taajuus", "title": "Mistake 2: frequency does not change at a boundary", "cols": "c46",
    "left": [{"p": "Sound passes from air into water. What changes: $f$, $v$ or $\\lambda$?", "f": false},
-     {"p": "**The speed and the wavelength change**; the frequency stays because the source sets it.", "f": "x"},
+     {"p": "**The speed and the wavelength change**; the frequency stays the same because the source sets it.", "f": "x"},
      {"p": "Sound travels faster in water, so $\\lambda = \\tfrac{v}{f}$ grows."}],
    "right": [{"fig": "kalvo/aineet", "f": false}]},
 

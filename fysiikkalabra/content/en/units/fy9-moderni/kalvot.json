@@ -34,7 +34,7 @@
        "text": "More red light"
       },
       {
-       "text": "Shine it for longer"
+       "text": "Longer exposure"
       },
       {
        "text": "Dim UV light",
@@ -131,7 +131,7 @@
     }, {"p": "The attenuation law applies to gamma rays and X-rays."},
     {
      "p": "Protection against radiation uses **time**, **distance** and **shielding**."
-    }, {"symbols": [["$\\dot{H}$", "dose rate ($\\text{Sv/h}$)"]]}
+    }, {"symbols": [["$\\dot{H}$", "dose rate $(\\text{Sv/h})$"]]}
    ],
    "right": [
     {
@@ -180,7 +180,7 @@
   {
    "type": "pohdi",
    "id": "virhe-puoli",
-   "title": "Mistake 2: two half-lives do not decay everything",
+   "title": "Mistake 2: not everything has decayed after two half-lives",
    "cols": "c46",
    "left": [
     {
@@ -212,7 +212,7 @@
      "f": false
     },
     {
-     "p": "It falls to **a quarter**, because the radiation spreads over four times the area of a sphere."
+     "p": "It falls to **a quarter**, because the radiation spreads over a sphere with four times the surface area."
     },
     {
      "math": "\\dot{H}_2 = \\dot{H}_1 \\left(\\frac{r_1}{r_2}\\right)^2",

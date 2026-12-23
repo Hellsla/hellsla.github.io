@@ -28,7 +28,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "A group times a cart five times and calculates the mean.",
+     "p": "A group times a trolley five times and calculates the mean.",
      "f": false
     },
     {
@@ -201,7 +201,7 @@
    ]
   },
 
-    {"type": "kokeile", "id": "simulaatio", "title": "What do the slope and the intercept tell?", "sim": "fy1-4", "poster": "kalvo/hero", "notes": "Choose a data set and fit a line. Ask what the slope and the intercept mean in this experiment."},
+    {"type": "kokeile", "id": "simulaatio", "title": "What do the slope and the constant term tell you?", "sim": "fy1-4", "poster": "kalvo/hero", "notes": "Choose a data set and fit a line. Ask what the slope and the constant term (the intercept) mean in this experiment."},
   {
    "type": "pohdi",
    "id": "virhe-johtopaatos",
@@ -324,7 +324,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Different volumes of water are weighed in a beaker. The line does not pass through the origin. What follows?",
+     "p": "Different volumes of water are weighed in a beaker. The line does not pass through the origin. What can you conclude?",
      "f": false
     },
     {

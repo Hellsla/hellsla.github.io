@@ -30,8 +30,8 @@
   {"type": "teoria", "id": "kondensaattori", "title": "The capacitor", "cols": "c46",
    "left": [{"math": "Q = CU, \\quad W = \\tfrac{1}{2}CU^2", "main": true, "f": false},
      {"math": "C = \\varepsilon_0 \\varepsilon_\\text{r}\\frac{A}{d}"},
-     {"p": "**Connected** to the source: the voltage stays."},
-     {"p": "**Disconnected:** the charge stays."},
+     {"p": "**Connected** to the source: the voltage stays the same."},
+     {"p": "**Disconnected:** the charge stays the same."},
      {"p": "Breakdown when $E$ exceeds the dielectric strength: $U_\\text{max} = E_\\text{max} d$."}],
    "right": [{"fig": "kalvo/konde", "f": false}]},
 
@@ -91,7 +91,7 @@
    "right": [{"fig": "kalvo/kipina", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Summary", "cols": "c46",
-   "left": [{"list": ["**Force:** $F = QE$, direction from the sign of the charge.", "**Energy:** $W = QU$, from rest $\\tfrac{1}{2}mv^2 = |Q|U$.", "**Capacitor:** connected $U$, disconnected $Q$ stays.", "Between the plates the field is uniform.", "$U = Ed$ only in a uniform field."]}],
+   "left": [{"list": ["**Force:** $F = QE$, direction from the sign of the charge.", "**Energy:** $W = QU$, from rest $\\tfrac{1}{2}mv^2 = |Q|U$.", "**Capacitor:** connected, $U$ stays the same; disconnected, $Q$ does.", "Between the plates the field is uniform.", "$U = Ed$ only in a uniform field."]}],
    "right": [{"fig": "kalvo/konde", "f": false}]}
  ]
 }
