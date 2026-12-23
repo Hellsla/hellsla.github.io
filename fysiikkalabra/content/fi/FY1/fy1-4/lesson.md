@@ -252,7 +252,7 @@ missä $y$ on pystyakselin suure, $x$ vaaka-akselin suure, $k$ kulmakerroin ja $
 ```kaavat
 kulmakerroin :: k = \frac{\Delta y}{\Delta x} = \frac{y_2 - y_1}{x_2 - x_1}
 ```
-missä $\Delta y$ on pisteiden välinen $y$:n muutos ja $\Delta x$ niiden välinen $x$:n muutos. Kulmakertoimen yksikkö on $y$:n yksikkö jaettuna $x$:n yksiköllä: jos $y$ on metreinä ja $x$ sekunteina, $k$:n yksikkö on $\text{m/s}$.
+missä $\Delta y$ on pisteiden välinen $y$:n muutos ja $\Delta x$ niiden välinen $x$:n muutos. Kreikkalainen kirjain $\Delta$ (delta) suureen edessä tarkoittaa tästä eteenpäin yleensä **muutosta**: loppuarvo miinus alkuarvo, esimerkiksi $\Delta x = x_2 - x_1$. Luvussa *Mittaaminen ja mittauksen luotettavuus* sama merkki tarkoitti virhearviota. Merkityksen tunnistaa yhteydestä: virhearvio on tuloksen perässä merkin $\pm$ jälkeen, muutos lasketaan kahden arvon erotuksena. Kulmakertoimen yksikkö on $y$:n yksikkö jaettuna $x$:n yksiköllä: jos $y$ on metreinä ja $x$ sekunteina, $k$:n yksikkö on $\text{m/s}$.
 
 <svg data-fig="slope" data-style="house" viewBox="0 0 600 350" role="img" aria-label="Kaavakuva mittakaavassa: suora y = kx + b, jonka kulmakerroin on 0,5 ja vakiotermi 1. Suora leikkaa y-akselin kohdassa y = b = 1. Suoralta on valittu kaksi kaukana toisistaan olevaa pistettä P₁ = (2, 2) ja P₂ = (8, 5). Kulmakolmion vaakasivu on Δx = x₂ − x₁ = 6 ja pystysivu Δy = y₂ − y₁ = 3, joten kulmakerroin on k = Δy/Δx = 0,5." style="max-width:100%;font-size:24px">
   <line x1="179" y1="300" x2="179" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
