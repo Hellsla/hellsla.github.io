@@ -60,7 +60,7 @@ $n = \tfrac{6{,}0 \cdot 10^{4}\,\text{eV}}{12{,}6\,\text{eV}} \approx 4761{,}9$.
 ```
 
 ### Ionisaatio siirtää säteilyn energiaa aineeseen
-Ionisoiva hiukkanen ei yleensä menetä energiaansa kerralla. Se irrottaa matkallaan elektronin toisensa perään. Ilmassa yksi ionipari vie keskimäärin energian $W \approx 34\,\text{eV}$. Tässä luvussa tunnus $W$ on energia, jonka yksi ionipari vaatii. Se ei ole irrotustyö, kuten luvussa *Valosähköinen ilmiö ja fotoni*. Se on enemmän kuin molekyylien ionisaatioenergia, koska osa energiasta kuluu molekyylien virittämiseen eli energiatilan nostamiseen. Osa jää myös irronneiden elektronien liike-energiaksi. Siitä osa kuluu myöhemmin uusiin ionisaatioihin, mutta hitaimmat elektronit eivät enää pysty ionisoimaan, vaan niiden energia jää aineen sisäenergiaksi. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on
+Ionisoiva hiukkanen ei yleensä menetä energiaansa kerralla. Se irrottaa matkallaan elektronin toisensa perään. Ilmassa yksi ionipari vie keskimäärin energian $W \approx 34\,\text{eV}$. Tässä luvussa tunnus $W$ on energia, jonka yksi ionipari vaatii. Se ei ole irrotustyö, kuten luvussa *Valosähköinen ilmiö ja fotoni*. Tämä $34\,\text{eV}$ on enemmän kuin molekyylien ionisaatioenergia, koska osa energiasta kuluu molekyylien virittämiseen eli energiatilan nostamiseen. Osa jää myös irronneiden elektronien liike-energiaksi. Siitä osa kuluu myöhemmin uusiin ionisaatioihin, mutta hitaimmat elektronit eivät enää pysty ionisoimaan, vaan niiden energia jää aineen sisäenergiaksi. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on
 ```latex
 n_\text{i} = \frac{E}{W}
 ```
