@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 84919f4dac6d2810
+CONTENT-HASH: faa67adc4eee7c81
 
 ## Blocking
 (none)
@@ -8,7 +8,7 @@ CONTENT-HASH: 84919f4dac6d2810
 (none)
 
 ## Checked
-- Delta: fig-11..14 and 17-390, open-exercises-L2-1280 (the 10-19 graph pages and the whole level), open-exercises-L3-1280-1..9, open-tarkista-1280-1..4, my own 390 px shots of the preview page: L2-11 with the 10^-7 N feedback opened (not in the packet captures) and the L2-05 graph-reading solution. New sentences and chain render cleanly, no clipping.
+- Delta (commit ca2e056400): own 360 px captures of preview fy6-10.html, L1-02 feedback for value 0.0002107 and L2-01 feedback for 0.4045; k renders as maths, no clipping. Earlier findings on unchanged text stand.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

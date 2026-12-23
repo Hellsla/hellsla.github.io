@@ -1,13 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 5d4486bce82a7cf5
+VERDICT: PASS
+CONTENT-HASH: ac986b9fbac46e51
 
 ## Blocking
-- [Major] exercises/exercises.json line 21, mistake feedback of fy6-10-L1-02 (value 0.0002107) — "Check the unit of the distance. The constant k contains the metre." shows the symbol k as plain text in new student text — NOTES §1 blocks a plain symbol — write "The constant $k$ contains the metre." (mistake feedback renders maths).
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-Own 390 px captures of the current preview/en page, answers, solutions and option feedback opened: fy6-10-L1-02, L2-01, L2-11, L3-01, with mistake values typed into the fields of L1-02, L2-01 and L3-01. The other added mistake texts were read in the diff.
+- Delta (commit ca2e056400): own 360 px captures of preview en/fy6-10.html, L1-02 feedback for value 0.0002107 and L2-01 feedback for 0.4045; the earlier Major (plain k) is fixed. Earlier findings on unchanged text stand.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
