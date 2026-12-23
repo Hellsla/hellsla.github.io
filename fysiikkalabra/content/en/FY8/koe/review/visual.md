@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e7d5ffebf033b223
+CONTENT-HASH: c48cafba78995ba8
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md line 375 and tasks.json line 367 (task 3) — "A smooth, curve that is concave up" has a stray comma — "A smooth curve that is concave up".
-- [Minor] task 4 self-assessment at 360 px — the mass-defect equation and "28.3 MeV > 2.2 MeV + 8.5 MeV" are set visibly smaller than the other maths — split each at a relation or operator instead of shrinking.
+- [Minor] FY8/koe task 2 c graph at 360 px — the two-panel figure is scaled to about 240 px wide and its labels are very small — draw the panels larger on a phone.
+- [Minor] solutions.md / tasks.json task 3 a — "A smooth, curve that is concave up" has a stray comma (also in the marking list) — "A smooth curve that is concave up".
+- [Minor] solutions.md 1 b — "The threshold frequency 5.6·10^14 is a frequency" lacks the unit — add Hz.
 - [Minor] task 3 model answer b, Substitution — "N0/2 = 800/2" writes the division with a slash — use a colon or a fraction.
-- [Minor] lang/en.json, exam score note — "listed under Skills from chapters" differs from the heading "Skills from the chapters:" — use the same words.
+- [Minor] lang/en.json exam score note — "Skills from chapters" differs from the heading "Skills from the chapters:" — use the same words.
 
 ## Checked
-- Full: top-360, top-1280, all five figures at 360 (fig0–fig4), the steepest/shallowest figure at 1280.
-- All seven tasks at 360 px with model answers, marking lists, common mistakes and accepted alternatives open (slices of fy8-k1…k7).
-- Task 6 at 1280 px, the exam score section and footer at 1280 px, a zoom of task 4's marking list.
-- No clipping, KaTeX errors or horizontal overflow; graph points, error bars, fitted lines and extrapolation are distinct.
+- Own Playwright captures of preview/en/FY8-koe.html, all details open: 360 px pair-00…pair-32 (all), 1280 px col-00…col-50 (all), each viewed.
+- All seven tasks, model answers, marking lists, every graph, common mistakes, accepted alternatives, exam score and footer.
+- Changed text in task 5 b ("Unless the photon ionises…") reads correctly in marking list, principle and answer.
+- No clipping, horizontal overflow (scrollWidth = viewport) or KaTeX errors at either width.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

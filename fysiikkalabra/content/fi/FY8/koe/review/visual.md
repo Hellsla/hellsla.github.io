@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 16f856358324453b
+CONTENT-HASH: 11340ebbda04904b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure "fy8-k2-lines" at 360 px — the two-panel graph is only about 240 px wide, so its labels are tiny — enlarge its text.
-- [Minor] solutions.md 1 b — "Kynnystaajuus $5{,}6 \cdot 10^{14}$" lacks the unit (older line) — add $\text{Hz}$.
-- [Minor] solutions.md 2 d — "leikkaa pystyakselin alapuolelta"; "Hyväksytään myös": "ääriviivat" — "leikkaa pystyakselin origon alapuolella"; "äärisuorat".
-- [Minor] fluorine task intro — "ja siitä kuljetetaan sairaalaan" — "ja se kuljetetaan sieltä sairaalaan".
+- [Minor] task 2 c two-panel graph at 360 px — about 240 px wide, labels tiny — enlarge its text.
+- [Minor] solutions.md 1 b — "Kynnystaajuus $5{,}6 \cdot 10^{14}$" lacks the unit — add $\text{Hz}$.
+- [Minor] task 7 intro — "ja siitä kuljetetaan sairaalaan" is ungrammatical — "ja se kuljetetaan sieltä sairaalaan".
+- [Minor] task 2 d — "leikkaa pystyakselin alapuolelta"; "Hyväksytään myös": "ääriviivat" — "leikkaa pystyakselin origon alapuolella"; "äärisuorat".
 - [Minor] for science: solutions.md 5 a and 5 b use different ranges for visible light — use one.
 
 ## Checked
-- Own captures of preview/FY8-koe.html with details open: whole page as a contact overview at 1280 px; read at full size the opening, question 1 b, the task 2 graphs and solution, the decay graph and the ln R graph.
-- All five graphs as element captures at 360 px (four opened): axes, units, ticks, error bars and extrapolation agree with the text.
-- tasks.json and solutions.md read in the packet. No page overflow at 360 px, no KaTeX errors.
+- Own captures of preview/FY8-koe.html with all details open, full size, the whole page in segments at 360 px and at 1280 px (content column): all seven tasks, model answers, marking lists, common mistakes, accepted alternatives, all graphs, score section.
+- Changed 5 b condition (principle, answer, marking list) read at both widths.
+- No clipping or horizontal overflow, no KaTeX errors.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

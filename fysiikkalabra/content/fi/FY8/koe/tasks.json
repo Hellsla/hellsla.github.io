@@ -687,7 +687,7 @@
      },
      "criteria": [
       {
-       "text": "Kirjoitin, että atomi absorboi vain fotonin, jonka energia on täsmälleen kahden tason erotus.",
+       "text": "Kirjoitin, että atomi absorboi vain fotonin, jonka energia on täsmälleen kahden tason erotus, ellei fotoni ionisoi atomia.",
        "tag": "concept",
        "points": 1
       },

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bf709b3c79be776c
+CONTENT-HASH: c1ca43baedeec8d6
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
-- Calcium K line at 417.0 nm: z = 23.6/393.4 = 0.059990 (below the chapter's limit 0.1, so v = cz holds), v = 17 985 km/s, d = 256.9 Mpc, answer 260 Mpc to two figures as in H0. Tolerance 1 % accepts 257 and 260.
-- Mistakes 242.4 (divided by 417.0 nm), 256 900 (c in m/s) and 17 985 (the speed) recomputed: right.
-- Reasonableness: 6 %, 18 000 : 70 ≈ 260, about 2.5 times the distance of Coma (100 Mpc): right.
-- Changed items compared with the Finnish text mechanically: the same numbers in the changed tasks, hints, feedback and solutions.
+- Delta review: the packet read in full, and the changed feedback judged inside its whole question (recap on absorption lines) and against the Finnish text. The rest of the lesson was not reviewed again and stands on the earlier PASS.
+- "An ionising photon can have any large enough energy" is right: every energy above the ionisation energy will do, so ionisation gives a continuous absorption and no narrow lines. The old wording lacked the lower limit.
+- The rest of the feedback holds: the lines come from transitions between levels, where the photon energy must equal the difference.
+- The option is still a wrong answer to the question asked, and exactly one option is correct.
+- The Finnish sentence says the same ("mikä tahansa riittävän suuri energia").
+- meta.json: the diff gives only a teacher-approved text change; the current file was read, and its values (13.6 eV; fusion releases energy up to iron and nickel) are right.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bcaa8360645c2cc7
+CONTENT-HASH: d1c6b6445b246a92
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json, protactinium solution, Reasonableness — "half of it, 188, falls, when the background is also subtracted …, between the times" is convoluted — "Subtracting the background from the table values too, the count falls to half, 188, between 60 s (211 − 5 = 206) and 80 s (165 − 5 = 160), that is, at about 68 s."
+(none)
 
 ## Checked
-- Delta (one Reasonableness passage: added word and repaired maths delimiters), opened solution at 360 and 1280 px.
-- Both bracketed subtractions and the times render as maths, wrap cleanly, no stray dollar signs; answer box and surrounding layout intact; no horizontal overflow.
+- Delta (figure `aktiivisuus`: curve readings added to its description). Own captures of preview/en/fy8-9.html: calculation task 3 (read the half-life) at 1280 px with hints and solution open; the figure at 390 px; exercise 9-19 at 390 and 1280 px.
+- The English description read from the DOM; graph unchanged, legible, no KaTeX errors or page overflow (390, 1280).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

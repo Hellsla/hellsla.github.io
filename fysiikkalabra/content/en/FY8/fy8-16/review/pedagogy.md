@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bf709b3c79be776c
+CONTENT-HASH: c1ca43baedeec8d6
 
 ## Blocking
 
 ## Polish
+- lesson.md:3 — older than this change, outside this delta, for the teacher: the lead "and the more so the farther away the galaxy is" leaves only one plausible option in Prediction 1. In a full review I would class it as Blocking (answer disclosed before the student acts). — End the lead at "shifted towards red?"
 
 ## Checked
-- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
-- Calcium K transfer now uses 417.0 nm (z about 0.06, within the lesson's small-redshift limit z < 0.1); hints, mistake values and solution agree. The rounded answer 260 Mpc is accepted by the page's 2 % rule.
+- Delta only: the changed feedback sentence ("any large enough energy") is correct English and repairs the misconception.
+- The meta.json line in the diff is marked as teacher-approved text; its content is not shown and was not judged.
+- For the known disclosure: lesson lead, hook and Prediction 1 (text; no captures opened).
+- Rest of the lesson rests on the earlier PASS; not re-read.

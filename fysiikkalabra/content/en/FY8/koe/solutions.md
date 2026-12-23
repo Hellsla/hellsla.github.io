@@ -479,11 +479,11 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 ### b)
 **Given:** hydrogen gas in the ground state $n = 1$
 **Find:** why there are no absorption lines in the region of visible light, and the longest wavelength that is absorbed
-**Principle:** An atom absorbs a photon only if the energy of the photon is exactly the energy difference of some allowed pair of levels. For an atom in the ground state the smallest possible absorption of energy is the transition $1 \to 2$.
+**Principle:** Unless the photon ionises it, an atom absorbs a photon only if the energy of the photon is exactly the energy difference of some allowed pair of levels. For an atom in the ground state the smallest possible absorption of energy is the transition $1 \to 2$.
 **Formula:** $$\begin{aligned} E &= E_2 - E_1 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E_2 - E_1} \end{aligned}$$
 **Conversions:** $E_2 - E_1 = -3.4\,\text{eV} + 13.6\,\text{eV} = 10.2\,\text{eV} = 1.634 \cdot 10^{-18}\,\text{J}$
 **Substitution:** First $$\begin{aligned} hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\ &= 1.986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Then $\lambda = \dfrac{hc}{E_2 - E_1} = \dfrac{1.986 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.634 \cdot 10^{-18}\,\text{J}} \approx 1.216 \cdot 10^{-7}\,\text{m}$
-**Answer:** Hydrogen in the ground state absorbs only photons whose energy exactly matches a transition to a higher level. The smallest such energy is $10.2\,\text{eV}$ (the transition $1 \to 2$). The energies of photons of visible light are about $1.7\text{–}3.3\,\text{eV}$, so they are not enough to take the atom from the ground state to any higher level, and no absorption lines are formed in cold hydrogen gas in the visible region. The longest wavelength that is absorbed is about $122\,\text{nm}$, that is, ultraviolet.
+**Answer:** Unless the photon ionises the atom, hydrogen in the ground state absorbs only photons whose energy exactly matches a transition to a higher level. The smallest such energy is $10.2\,\text{eV}$ (the transition $1 \to 2$). The energies of photons of visible light are about $1.7\text{–}3.3\,\text{eV}$, so they are not enough to take the atom from the ground state to any higher level, and no absorption lines are formed in cold hydrogen gas in the visible region. The longest wavelength that is absorbed is about $122\,\text{nm}$, that is, ultraviolet.
 **Reasonableness:** The result is the first line of the Lyman series, in the ultraviolet. The visible Balmer lines require the atom to be already in the excited state $n = 2$, which happens only in a hot gas.
 
 ### c)

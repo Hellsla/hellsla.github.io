@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f59e2d612fb8f167
+CONTENT-HASH: 92e9c64b8d84287f
 
 ## Blocking
 
 ## Polish
+- lesson.md:3 — older than this change, outside this delta, for the teacher: the lead "ja sitä enemmän, mitä kauempana galaksi on" leaves only one plausible option in Ennuste 1. In a full review I would class it as Blocking (answer disclosed before the student acts). — Lead: "Miksi kaukaisten galaksien spektriviivat ovat siirtyneet punaiseen päin?"
 
 ## Checked
-- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
-- Calcium K transfer now uses 417.0 nm (z about 0.06, within the lesson's small-redshift limit z < 0.1); hints, mistake values and solution agree. The rounded answer 260 Mpc is accepted by the page's 2 % rule.
+- Delta only: the changed feedback sentence is plain, correct selkosuomi and repairs the misconception.
+- For the known disclosure: lesson lead, hook and Ennuste 1 (text; no captures opened).
+- Rest of the lesson rests on the earlier PASS; not re-read.

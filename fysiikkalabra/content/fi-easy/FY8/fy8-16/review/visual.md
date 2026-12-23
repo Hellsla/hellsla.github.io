@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f59e2d612fb8f167
+CONTENT-HASH: 92e9c64b8d84287f
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta, own captures of the built fi-easy page at 390 and 1280 px: Pohjatiedot box; calcium-line transfer task with hints and solution (417,0 nm, 260 Mpc) and wrong-value feedback (c in m/s); year-conversion feedback (365,25, 390 px).
-- Binding-energy figure at 390 px.
-- No KaTeX errors, page width 390/1280.
+- Delta (one option feedback). Own captures of preview/fi-easy/fy8-16.html at 390 and 1280 px: the hydrogen absorption question with the ionisation option chosen and answered, feedback open.
+- Short, clear sentences; the card wraps cleanly, no KaTeX errors or page overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

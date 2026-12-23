@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f56bf6e35ec278fb
+CONTENT-HASH: aba17d7605404f0e
 
 ## Blocking
-(none)
 
 ## Polish
-- k2 c, tasks.json — the tolerance 0.33 means 0,40–0,80 · 10⁻³⁴ J s, while "Hyväksytään myös" accepts 0,5–0,8; the lower ends differ (carried).
-- k3 d, solutions.md — Kysytty does not mention the comparison with √N that the task asks for; the answer makes it (carried).
+- solutions.md, k1 c — "absorboivat vain fotoneja, joiden energia on täsmälleen…" has no ionisation condition, while k5 b now has it. It holds in the item's setting (white light cannot ionise a cold gas), so it is no error — optionally add the same words.
+- tasks.json, k2 c — the tolerance 0.33 means 0.40–0.80 · 10⁻³⁴ J s, while "Hyväksytään myös" accepts 0.5–0.8 (carried).
+- solutions.md, k3 d — Kysytty does not mention the comparison with √N that the task asks for; the answer makes it (carried).
 
 ## Checked
-- Every line that differs from the fi exam read; data, answers, options and points are the same as in fi.
-- The change since the last PASS is the figure `fy8-k2-lines` in the solution of k2 c: own search of all lines inside the error bars gives intercepts −0,32 V and +0,11 V, as drawn and as its alt text says (figure viewed on the fi page).
-- Recomputed from the task data: k1 3,71·10⁻¹⁹ J, 5,4, 2,74 V, 20 h, 5·10⁷; k2 6,8 ± 0,6 · 10⁻³⁴ J s; k3 3,18 min, 0,218 1/min, 30,5, 3,5 %; k4 28,3 and 7,07 MeV, 17,59 MeV, 3,37·10¹⁴ J/kg.
-- k5 656,5 nm, 121,6 nm, 2,80 eV; k6 7,9 1/s, 0,1137 1/mm, 6,10 mm, 31,4 mm, 3,9 %; k7 0,321, 1540 MBq, 511 keV, 2,43 pm, 5,32 mSv, 2,7 TBq.
-- Added explanations of terms (stopping voltage, work function, threshold voltage, weighting factor, effective dose, plasma) are right for the level and do not give an answer away.
-- The shortened criteria still match what the tasks ask and the solutions show; practice.py check OK, 120 points.
-- Made-up data are said to be made up. Hash the same at the start and the end.
+- Every line of the packet read, also the passages equal to the Finnish exam; docs/physics-guardrails.md read. Hash the same at the start and the end.
+- The change, k5 b: the condition "ellei fotoni ionisoi atomia" is right in the criterion, Periaate and Vastaus. Ionising from the ground state needs 13.6 eV (at most 91 nm), so 122 nm stays the longest absorbed wavelength.
+- The task data are the Finnish exam's, so one own script covers both. k1: 3.71e-19 J, 5.4, 2.74 V, 20 h, 5e7; one correct option in each item.
+- k2: 6.81e-34 J s, Δh 0.60e-34, intercepts −0.32 and +0.11 V. k3: 3.18 min, 0.218 1/min, 30.5, 3.5 %.
+- k4: 28.30, 7.07, 17.59 MeV, 3.37e14 J/kg. k5: 656.5 nm, 121.6 nm, 2.80 eV.
+- k6: 7.9 1/s, 0.1137 1/mm, 6.10 mm, 31.4 mm, 3.9 %. k7: 0.321, 1540 MBq, 511 keV, 2.43 pm, 5.32 mSv, 2.7 TBq.
+- The added term explanations (stopping voltage, work function, doses, annihilation, plasma) suit the level and give no answer away.
+- Rubric sums match every part, 120 points; criteria match the tasks and solutions.
+- Figures judged from figures.py; images not opened this time.

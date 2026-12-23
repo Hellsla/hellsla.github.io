@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 24d46756fa1c1f8a
+CONTENT-HASH: dde71977b898ff29
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] content/fi/FY8/fy8-16/lesson.md, figure `alkuaineet` — the label reads "neutronisieppaus tähdissä, …" while the paragraph and the aria-label say "punaisissa jättiläistähdissä" — use the same wording if the label has room (for example "jättiläistähdissä, supernovissa ja").
+(none)
 
 ## Checked
-- Delta. Own captures at 390 and 1280 px: siirto task with hints and solution opened (417,0 nm, 260 Mpc), feedback for 242,4, ratio virhe feedback with 365,25, binding-energy figure.
-- review/shots/fig-9-390 and theory-1280-3 (changed supernova paragraph beside the figure); Pohjatiedot box and the nucleosynthesis paragraph at 390 px.
-- No KaTeX errors, page width 390/1280.
+- Delta (one option feedback). Own captures of preview/fy8-16.html at 390 and 1280 px: the hydrogen absorption question with the ionisation option chosen and answered, feedback open.
+- New sentence reads well; the card wraps cleanly, no KaTeX errors or page overflow.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -687,7 +687,7 @@
      },
      "criteria": [
       {
-       "text": "I wrote that an atom absorbs only a photon whose energy is exactly the difference of two levels.",
+       "text": "I wrote that an atom absorbs only a photon whose energy is exactly the difference of two levels, unless the photon ionises the atom.",
        "tag": "concept",
        "points": 1
       },
