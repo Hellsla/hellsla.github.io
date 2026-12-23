@@ -115,6 +115,7 @@ Vain keuhkot säteilytetään, joten efektiivinen annos saadaan keuhkojen kudoks
 - b-kohdassa hajoamisvakion voi laskea vuosissa ja muuttaa vasta lopuksi sekunteihin. Massan voi laskea myös ainemäärän avulla moolimassasta $238\,\tfrac{\text{g}}{\text{mol}}$. Vastaukseksi hyväksytään $3{,}5\,\text{kg}$. Täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 - d-kohdassa voi käyttää muotoa $P = P_0 e^{-\lambda t}$. Täyttää rastin *Kirjoitin, että teho on verrannollinen aktiivisuuteen …*.
 - e-kohdassa hajoamisen energiaksi hyväksytään myös alfahiukkasen liike-energia, noin $5{,}5\,\text{MeV}$. Silloin annos on noin $0{,}56\,\text{mSv}$. Täyttää rastit *Kirjoitin, että alfahiukkaset pysähtyvät keuhkoon. Laskin …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
+- c-kohdassa koboltti-60:n voi hylätä myös puoliintumisajan perusteella. Puoliintumisaika on $5{,}27\,\text{a}$, joten $20$ vuodessa tehosta on jäljellä noin $7\,\%$. Täyttää rastin *Hylkäsin koboltti-60:n …*.
 
 ### Yleisiä virheitä
 - a-kohdassa elektronien massat vähennetään atomimassoista erikseen, mutta vain toiselta puolelta.

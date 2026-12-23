@@ -1,5 +1,5 @@
 {
-  "intro": "Five tasks bring the module together: photons and the energy levels of an atom, radioactive decay and its energy, measuring radiation and radiation safety, elementary particles and the early universe, and fission and nuclear power. In each one you decide which models fit the situation and justify your choice.",
+  "intro": "Five tasks bring the module together: photons and the energy levels of an atom, radioactive decay and its energy, measuring radiation and radiation safety, elementary particles and the early universe, and fission and nuclear power. In each one you decide which models fit the situation and justify your choice. In calculation tasks, also assess briefly whether the result is reasonable.",
   "tasks": [
     {
       "id": "fy8-s1",
@@ -422,7 +422,7 @@
           "id": "c",
           "kind": "word",
           "points": 3,
-          "text": "Estimate the uncertainty of the net count rates at $2.0\\,\\text{cm}$ and $20\\,\\text{cm}$. Which measuring point is more uncertain and why? How could the measurement be improved?",
+          "text": "Estimate the uncertainty of the net count rates at $2.0\\,\\text{cm}$ and $20\\,\\text{cm}$. Name one other source of uncertainty besides random variation. How could the measurement of the far points and of the near points be improved?",
           "criteria": [
             {
               "key": "uncertainty",
@@ -546,7 +546,7 @@
               "text": "I rounded the answer to the precision of the data.",
               "tag": "math",
               "points": 1,
-              "detail": "About $7.2$ protons per neutron."
+              "detail": "About $7.2$ (also $7.16$) protons per neutron."
             },
             {
               "key": "assumptions",

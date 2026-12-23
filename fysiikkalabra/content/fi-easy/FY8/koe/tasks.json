@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin. Aiheita ovat valosähköinen ilmiö ja fotoni, spektrit ja atomin energiatasot, vetyatomi, kvanttimekaaninen atomimalli, LED ja laser, atomiydin ja radioaktiivinen hajoaminen, hajoamislaki, sidosenergia, fissio ja fuusio, ionisoiva säteily ja säteilyannokset, säteily lääketieteessä sekä standardimalli. Tarvittaessa voit käyttää näitä arvoja. Planckin vakio on $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$. Valon nopeus on $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, joten $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Atomimassayksikkö on $1\\,\\text{u} = 931{,}5\\,\\text{MeV}/c^2$ eli $1\\,\\text{u} = 1{,}6605 \\cdot 10^{-27}\\,\\text{kg}$. Vetyatomin energiatasot ovat $E_n = -13{,}6\\,\\text{eV} / n^2$. Laskin ja taulukkolaskenta ovat sallittuja. Sama virhe vähentää pisteitä vain kerran. Jos jatkat väärällä välituloksella mutta lasket loput oikein, saat loppuvaiheista pisteet.",
+ "intro": "Koe kattaa koko moduulin. Aiheita ovat valosähköinen ilmiö ja fotoni, spektrit ja atomin energiatasot, vetyatomi, kvanttimekaaninen atomimalli, LED ja laser, atomiydin ja radioaktiivinen hajoaminen, hajoamislaki, sidosenergia, fissio ja fuusio, ionisoiva säteily ja säteilyannokset, säteily lääketieteessä sekä standardimalli. Tarvittaessa voit käyttää näitä arvoja. Planckin vakio on $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$. Valon nopeus on $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$. Alkeisvaraus on $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$, joten $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Atomimassayksikkö on $1\\,\\text{u} = 931{,}5\\,\\text{MeV}/c^2$ eli $1\\,\\text{u} = 1{,}6605 \\cdot 10^{-27}\\,\\text{kg}$. Vetyatomin energiatasot ovat $E_n = -13{,}6\\,\\text{eV} / n^2$. Laskin ja taulukkolaskenta ovat sallittuja. Sama virhe vähentää pisteitä vain kerran. Jos jatkat väärällä välituloksella mutta lasket loput oikein, saat loppuvaiheista pisteet. Arvioi laskutehtävissä myös lyhyesti, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -274,7 +274,7 @@
      "answer": {
       "value": 6e-35,
       "unit": "J s",
-      "tolerance": 0.2
+      "tolerance": 0.33
      },
      "criteria": [
       {
@@ -337,7 +337,7 @@
    "title": "Lyhytikäisen näytteen hajoaminen",
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia.",
-   "text": "Opiskelija seurasi lyhytikäisen radioaktiivisen näytteen hajoamista Geiger-mittarilla. Mittari rekisteröi suuren osan näytteen lähettämistä hiukkasista. Opiskelija laski jokaisen minuutin alussa $30\\,\\text{s}$:n aikana rekisteröityjen pulssien lukumäärän $N$. Taustasäteilyn osuus on merkityksetön.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
+   "text": "Opiskelija seurasi lyhytikäisen radioaktiivisen näytteen hajoamista Geiger-mittarilla. Mittari rekisteröi suuren osan näytteen lähettämistä hiukkasista. Opiskelija laski taulukon hetkistä alkaen $30\\,\\text{s}$:n aikana rekisteröityjen pulssien lukumäärän $N$. Taustasäteilyn osuus on merkityksetön.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
    "parts": [
     {
      "id": "a",
@@ -444,7 +444,7 @@
      "id": "d",
      "kind": "calc",
      "points": 3,
-     "text": "Ensimmäinen mittaus $N = 803$ on satunnaismuuttuja. Sen hajonta on likimain $\\sqrt{N}$. Laske sen suhteellinen epävarmuus prosentteina. Selitä myös, miksi pisteet eivät ole täsmälleen käyrällä, vaikka hajoamislaki pätee.",
+     "text": "Ensimmäinen mittaus $N = 803$ on satunnaismuuttuja. Sen hajonta on likimain $\\sqrt{N}$. Laske sen suhteellinen epävarmuus prosentteina. Vertaa pisteiden poikkeamia käyrästä hajontaan $\\sqrt{N}$. Selitä myös, miksi pisteet eivät ole täsmälleen käyrällä, vaikka hajoamislaki pätee.",
      "answer": {
       "value": 3.5,
       "unit": "%",
@@ -606,7 +606,7 @@
        "points": 1
       },
       {
-       "text": "Kirjoitin, että lopussa massa on pienempi. Massaero vapautuu energiana.",
+       "text": "Kirjoitin, että lopussa massa on pienempi tai kokonaissidosenergia suurempi ($28{,}3\\,\\text{MeV} > 2{,}2\\,\\text{MeV} + 8{,}5\\,\\text{MeV}$). Erotus vapautuu energiana.",
        "tag": "concept",
        "points": 1
       },
@@ -981,7 +981,7 @@
      "id": "a",
      "kind": "calc",
      "points": 3,
-     "text": "Kuinka suuri osa fluori-18-ytimistä on jäljellä, kun kuljetuksessa on kulunut $3{,}0\\,\\text{h}$?",
+     "text": "Kuinka suuri osa kuljetuksen alussa olleista fluori-18-ytimistä on jäljellä, kun kuljetuksessa on kulunut $3{,}0\\,\\text{h}$?",
      "answer": {
       "value": 0.321,
       "unit": "",

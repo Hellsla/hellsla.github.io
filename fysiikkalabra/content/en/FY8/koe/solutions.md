@@ -185,7 +185,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 - In part c another justified way of forming the extreme lines (for example by drawing) earns the same points when the lines pass inside all the error bars. Earns the tick *I drew the steepest and the …*.
 - In part d another justified source of error (for example the zero error of the meter or the voltage drop of the protective resistor), provided the direction of its effect is correctly justified. Earns the ticks *I named a source of error …* and *I wrote how the error affects …*.
 - In part b the slope of the least-squares line; the result $6.5\text{–}7.1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I read the slope or other …*.
-- In part c an estimate of the uncertainty in another justified way, when the result is $0.5\text{–}1.0 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I calculated the uncertainty as half …*.
+- In part c an estimate of the uncertainty in another justified way, when the result is $0.5\text{–}0.8 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I calculated the uncertainty as half …*.
 - In part d a justified remark that the deviation is within the measurement uncertainty: the steepest and the shallowest line of part c cross the vertical axis on different sides of the origin, so a line through the origin also fits the error bars. It earns the same points. Earns the ticks *I named a source of error …* and *I wrote how the error affects …*.
 
 ## fy8-k3
@@ -374,7 +374,7 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 **Principle:** When an atom moves from an upper energy level to a lower one, it emits a photon whose energy is the energy difference of the levels. The energy and the wavelength of a photon are related by the equation $E = hf = \tfrac{hc}{\lambda}$.
 **Formula:** $$\begin{aligned} E &= E_3 - E_2 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E} \end{aligned}$$
 **Conversions:** $$\begin{aligned} 1.889\,\text{eV} &= 1.889 \cdot 1.602 \cdot 10^{-19}\,\text{J} \\ &= 3.026 \cdot 10^{-19}\,\text{J} \end{aligned}$$
-**Substitution:** $E = -\dfrac{13.6\,\text{eV}}{9} - \left(-\dfrac{13.6\,\text{eV}}{4}\right) = 1.889\,\text{eV}$. First $$\begin{aligned} hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\ &= 1.986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Then $\lambda = \dfrac{hc}{E} = \dfrac{1.986 \cdot 10^{-25}\,\text{J}\,\text{m}}{3.026 \cdot 10^{-19}\,\text{J}} \approx 6.565 \cdot 10^{-7}\,\text{m}$
+**Substitution:** $E = -\dfrac{13.6\,\text{eV}}{9} - \left(-\dfrac{13.6\,\text{eV}}{4}\right) = 1.889\,\text{eV}$. First $$\begin{aligned} hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2.998 \cdot 10^{8}\,\text{m/s} \\ &= 1.986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Then $\lambda = \dfrac{hc}{E} = \dfrac{1.986 \cdot 10^{-25}\,\text{J}\,\text{m}}{3.026 \cdot 10^{-19}\,\text{J}} \approx 6.56 \cdot 10^{-7}\,\text{m}$
 **Answer:** The wavelength of the photon is about $656\,\text{nm}$, so the light is visible red light.
 **Reasonableness:** The wavelengths of visible light are $400\text{–}700\,\text{nm}$, and $656\,\text{nm}$ is the red line H$\alpha$ of the Balmer series of hydrogen.
 

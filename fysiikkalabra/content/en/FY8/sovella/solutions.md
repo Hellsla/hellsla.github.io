@@ -141,6 +141,7 @@ The result is of the same order of magnitude as the dose limit of the population
 - In part b the decay constant can be calculated in years and converted to seconds only at the end, and the mass can be calculated using the amount of substance from the molar mass $238\,\tfrac{\text{g}}{\text{mol}}$; $3.5\,\text{kg}$ is accepted as the answer. Earns the ticks *I wrote the starting equation and …* and *I wrote the unit in the …*.
 - In part d the form $P = P_0 e^{-\lambda t}$ can be used. Earns the tick *I wrote that the thermal power …*.
 - In part e the kinetic energy of the alpha particle, about $5.5\,\text{MeV}$, is also accepted as the energy of the decay, in which case the dose is about $0.56\,\text{mSv}$. Earns the ticks *I wrote that the alpha particles …* and *I wrote the unit in the …*.
+- In part c cobalt-60 can also be rejected because of its half-life $5.27\,\text{a}$: in $20$ years about $7\,\%$ of the power is left. Earns the tick *I rejected cobalt-60 …*.
 
 ### Yleisiä virheitä
 - In part a the masses of the electrons are subtracted from the atomic masses separately from only one side.

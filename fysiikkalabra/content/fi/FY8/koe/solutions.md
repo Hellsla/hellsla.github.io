@@ -185,7 +185,7 @@ Yksi syy on, että LEDin valo on leveä spektri ja LED alkaa tuottaa valoa energ
 - Kohdassa c muu perusteltu tapa muodostaa ääriviivat (esimerkiksi piirtäen) ansaitsee samat pisteet, kun viivat kulkevat kaikkien virhepalkkien sisällä. Täyttää rastin *Piirsin jyrkimmän ja loivimman suoran, jotka …*.
 - Kohdassa d muu perusteltu virhelähde (esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö) kunhan sen vaikutuksen suunta on oikein perusteltu. Täyttää rastit *Nimesin virhelähteen ja kirjoitin, siirtääkö se …* ja *Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen …*.
 - Kohdassa b pienimmän neliösumman suoran kulmakerroin; tulos $6{,}5\text{–}7{,}1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Luin kulmakertoimen tai muun suureen kuvaajalta …*.
-- Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}1{,}0 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Laskin epävarmuudeksi ääriarvojen eron puolikkaan*.
+- Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}0{,}8 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Laskin epävarmuudeksi ääriarvojen eron puolikkaan*.
 - Kohdassa d perusteltu huomio, että poikkeama mahtuu mittausepävarmuuteen: c-kohdan jyrkin ja loivin suora leikkaavat pystyakselin origon eri puolilla, joten myös origon kautta kulkeva suora sopii virhepalkkeihin. Se ansaitsee samat pisteet. Täyttää rastit *Nimesin virhelähteen ja kirjoitin, siirtääkö se …* ja *Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen …*.
 
 ## fy8-k3
@@ -374,7 +374,7 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 **Periaate:** Kun atomi siirtyy ylemmältä energiatasolta alemmalle, se lähettää fotonin, jonka energia on tasojen energiaero. Fotonin energia ja aallonpituus liittyvät yhtälöllä $E = hf = \tfrac{hc}{\lambda}$.
 **Kaava:** $$\begin{aligned} E &= E_3 - E_2 \\ E &= hf \\ c &= f\lambda \\ \lambda &= \dfrac{c}{f} = \dfrac{hc}{E} \end{aligned}$$
 **Muunnokset:** $$\begin{aligned} 1{,}889\,\text{eV} &= 1{,}889 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} \\ &= 3{,}026 \cdot 10^{-19}\,\text{J} \end{aligned}$$
-**Sijoitus:** $E = -\dfrac{13{,}6\,\text{eV}}{9} - \left(-\dfrac{13{,}6\,\text{eV}}{4}\right) = 1{,}889\,\text{eV}$. Ensin $$\begin{aligned} hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\ &= 1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Sitten $\lambda = \dfrac{hc}{E} = \dfrac{1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m}}{3{,}026 \cdot 10^{-19}\,\text{J}} \approx 6{,}565 \cdot 10^{-7}\,\text{m}$
+**Sijoitus:** $E = -\dfrac{13{,}6\,\text{eV}}{9} - \left(-\dfrac{13{,}6\,\text{eV}}{4}\right) = 1{,}889\,\text{eV}$. Ensin $$\begin{aligned} hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot 2{,}998 \cdot 10^{8}\,\text{m/s} \\ &= 1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m} \end{aligned}$$. Sitten $\lambda = \dfrac{hc}{E} = \dfrac{1{,}986 \cdot 10^{-25}\,\text{J}\,\text{m}}{3{,}026 \cdot 10^{-19}\,\text{J}} \approx 6{,}56 \cdot 10^{-7}\,\text{m}$
 **Vastaus:** Fotonin aallonpituus on noin $656\,\text{nm}$, eli valo on näkyvää punaista valoa.
 **Järkevyys:** Näkyvän valon aallonpituudet ovat $400\text{–}700\,\text{nm}$, ja $656\,\text{nm}$ on vedyn Balmerin sarjan punainen viiva H$\alpha$.
 

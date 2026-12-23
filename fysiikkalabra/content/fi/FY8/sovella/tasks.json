@@ -1,5 +1,5 @@
 {
- "intro": "Viisi tehtävää kokoaa moduulin: fotonit ja atomin energiatasot, radioaktiivinen hajoaminen ja sen energia, säteilyn mittaaminen ja säteilyturvallisuus, perushiukkaset ja varhainen maailmankaikkeus sekä fissio ja ydinvoima. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi.",
+ "intro": "Viisi tehtävää kokoaa moduulin: fotonit ja atomin energiatasot, radioaktiivinen hajoaminen ja sen energia, säteilyn mittaaminen ja säteilyturvallisuus, perushiukkaset ja varhainen maailmankaikkeus sekä fissio ja ydinvoima. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "tasks": [
   {
    "id": "fy8-s1",
@@ -422,7 +422,7 @@
      "id": "c",
      "kind": "word",
      "points": 3,
-     "text": "Arvioi $2{,}0\\,\\text{cm}$:n ja $20\\,\\text{cm}$:n nettopulssitaajuuksien epävarmuus. Kumpi mittauspiste on epävarmempi ja miksi? Miten mittausta voisi parantaa?",
+     "text": "Arvioi $2{,}0\\,\\text{cm}$:n ja $20\\,\\text{cm}$:n nettopulssitaajuuksien epävarmuus. Nimeä satunnaisvaihtelun lisäksi toinen epävarmuuden syy. Miten kaukaisten ja lähellä olevien pisteiden mittausta voisi parantaa?",
      "criteria": [
       {
        "key": "uncertainty",
@@ -546,7 +546,7 @@
        "text": "Pyöristin vastauksen lähtötietojen tarkkuuden mukaan.",
        "tag": "math",
        "points": 1,
-       "detail": "Noin $7{,}2$ protonia neutronia kohti."
+       "detail": "Noin $7{,}2$ (myös $7{,}16$) protonia neutronia kohti."
       },
       {
        "key": "assumptions",

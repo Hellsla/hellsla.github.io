@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: the photoelectric effect and the photon, spectra and the energy levels of an atom, the hydrogen atom, the quantum mechanical model of the atom, the LED and the laser, the atomic nucleus and radioactive decay, the law of radioactive decay, binding energy, fission and fusion, ionising radiation and radiation doses, radiation in medicine, and the Standard Model. If needed, use these values: the Planck constant $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, the speed of light $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ (so $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$) and the atomic mass unit $1\\,\\text{u} = 931.5\\,\\text{MeV}/c^2$, that is, $1\\,\\text{u} = 1.6605 \\cdot 10^{-27}\\,\\text{kg}$. The energy levels of the hydrogen atom are $E_n = -13.6\\,\\text{eV} / n^2$. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: the photoelectric effect and the photon, spectra and the energy levels of an atom, the hydrogen atom, the quantum mechanical model of the atom, the LED and the laser, the atomic nucleus and radioactive decay, the law of radioactive decay, binding energy, fission and fusion, ionising radiation and radiation doses, radiation in medicine, and the Standard Model. If needed, use these values: the Planck constant $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, the speed of light $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ (so $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$) and the atomic mass unit $1\\,\\text{u} = 931.5\\,\\text{MeV}/c^2$, that is, $1\\,\\text{u} = 1.6605 \\cdot 10^{-27}\\,\\text{kg}$. The energy levels of the hydrogen atom are $E_n = -13.6\\,\\text{eV} / n^2$. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps. In calculation tasks, also assess briefly whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -274,7 +274,7 @@
      "answer": {
       "value": 6e-35,
       "unit": "J s",
-      "tolerance": 0.2
+      "tolerance": 0.33
      },
      "criteria": [
       {
@@ -337,7 +337,7 @@
    "title": "Decay of a short-lived sample",
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
-   "text": "A student followed the decay of a short-lived radioactive sample with a Geiger counter, which registers a large fraction of the particles emitted by the sample. At the beginning of every minute the student counted the number $N$ of pulses registered during $30\\,\\text{s}$. The contribution of background radiation is negligible.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
+   "text": "A student followed the decay of a short-lived radioactive sample with a Geiger counter, which registers a large fraction of the particles emitted by the sample. Starting at the times in the table, the student counted the number $N$ of pulses registered during $30\\,\\text{s}$. The contribution of background radiation is negligible.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
    "parts": [
     {
      "id": "a",
@@ -444,7 +444,7 @@
      "id": "d",
      "kind": "calc",
      "points": 3,
-     "text": "The first measurement $N = 803$ is a random variable whose standard deviation is approximately $\\sqrt{N}$. Calculate its relative uncertainty as a percentage and explain why the points are not exactly on the curve even though the law of decay holds.",
+     "text": "The first measurement $N = 803$ is a random variable whose standard deviation is approximately $\\sqrt{N}$. Calculate its relative uncertainty as a percentage. Compare the deviations of the points from the curve with the standard deviation $\\sqrt{N}$ and explain why the points are not exactly on the curve even though the law of decay holds.",
      "answer": {
       "value": 3.5,
       "unit": "%",
@@ -606,7 +606,7 @@
        "points": 1
       },
       {
-       "text": "I wrote that the final state therefore has less mass and the difference is released as energy.",
+       "text": "I wrote that the final state therefore has less mass, or a greater total binding energy ($28.3\\,\\text{MeV} > 2.2\\,\\text{MeV} + 8.5\\,\\text{MeV}$), and the difference is released as energy.",
        "tag": "concept",
        "points": 1
       },
@@ -981,7 +981,7 @@
      "id": "a",
      "kind": "calc",
      "points": 3,
-     "text": "What fraction of the fluorine-18 nuclei remains when $3.0\\,\\text{h}$ of transport has passed?",
+     "text": "What fraction of the fluorine-18 nuclei present at the start of the transport remains when $3.0\\,\\text{h}$ of transport has passed?",
      "answer": {
       "value": 0.321,
       "unit": "",
