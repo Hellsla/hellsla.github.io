@@ -263,7 +263,7 @@ def opt_loss_01():
 
 
 def opt_loss_4():
-    return _loss_option("fy27-ol4", _LOSS + "Häviön nuoli on ohut: noin kaksikymmenttäviidesosa syötetystä energiasta.", 0.04)
+    return _loss_option("fy27-ol4", _LOSS + "Häviön nuoli on ohut: noin kaksikymmentäviidesosa syötetystä energiasta.", 0.04)
 
 
 def opt_loss_25():

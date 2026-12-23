@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d2480b75acb16991
+CONTENT-HASH: ec13be23da301546
 
 ## Blocking
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: added exit-ticket task (heat value plus efficiency, 1,4 · 10^2 MJ, reason asked) is clear, one step harder than task 1 and builds on fy2-4; teacher-approved text not re-judged.
+- The split Pohjatiedot item gives two self-contained items (joule; 1 kWh = 3,6 MJ), each with its chapter reference; no content lost.
+- The kWh hint later in inquiry.json still agrees with the new item (luku *Teho*).

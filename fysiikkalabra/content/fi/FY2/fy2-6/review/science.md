@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ef0f001ee43375f5
+CONTENT-HASH: 6dd11a72a33fe132
 
 ## Blocking
 None.
@@ -8,4 +8,8 @@ None.
 None.
 
 ## Checked
-- batch delta review: the new exit question is answered by the unchanged model answer: wind power is weather-dependent, production must match consumption at every moment, so adjustable production is needed however many turbines there are. Teacher-approved text changes were not shown and not judged.
+- Delta: feedback of two options of the prediction in inquiry.json, and one inflection in lesson.md ("tuhat kertaa suurempi").
+- The Tutki stage has a table, not bars, so "Vertaa lukuja taulukossa" is right. The table gives nuclear 31, wind 20,2 and hydro 14,1 TWh, which supports both feedbacks.
+- Exactly one option is correct (nuclear power).
+- "Tuhat kertaa suurempi" changes no claim; the axis statement (one step = tenfold) is unchanged.
+- Hash 6dd11a72a33fe132 at the start and at the end.

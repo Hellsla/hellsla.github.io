@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c3029e06f5a5bbca
+CONTENT-HASH: 2cebd03595221588
 
 ## Blocking
 None.
@@ -14,3 +14,4 @@ None.
 - 110 MW and 620 MW are unchanged; iter.org was not opened, so they were not verified again.
 - Fix review (working tree after commit 2206b2a3): the 80 % share is gone from the source title in `unit.json` too, and no file of the unit has it any more; 110 MW and 620 MW are unchanged. The earlier Polish item is resolved.
 - Merge delta (3f43e997) against the version passed above (e2188d8dda2504e9): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+- Delta 42feddc1..HEAD (C4). 4 K = -269.15 C and 4.5 K = -268.65 C, so "at about -269 C" is right and "colder than" was not. It agrees with the rest of the unit.

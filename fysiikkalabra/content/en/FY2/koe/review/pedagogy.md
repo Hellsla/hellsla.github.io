@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 0adc12bb231bdc39
+CONTENT-HASH: 31dc88066c50e38c
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- tasks.json fy2-k7-d — criteria 2 and 3 reward the same idea (how food and electricity are produced); merge them or give the third point to a separate idea.
-- tasks.json fy2-k7-b — the reasonableness criterion "About five bananas" is just the answer; ask for a comparison such as with the daily food energy of about $10\,\text{MJ}$, as in the solution.
-- tasks.json fy2-k2-d — a point is tied to "About $4.3\,\text{kWh}$" although the question asks for no number; give the point for naming heat in the charger, cables and battery.
-- tasks.json fy2-k6 table — write the column heads as times ("03:00", "09:00", "18:00"); "at $3$" reads badly.
+- tasks.json fy2-k7-d — 'whole chain' (2 p) and 'production decides emissions' (1 p) reward nearly the same idea — merge or separate them.
+- tasks.json fy2-k2-d — a point is tied to about 4.3 kWh although no number is asked — give it for naming the heat in charger, cables and battery.
+- tasks.json fy2-k7-b — the reasonableness criterion 'About five bananas' only repeats the answer — ask for a comparison.
+- solutions.md fy2-k1 j — radiation balance model and effective radiation temperature are beyond FY2 — use plain wording.
+- tasks.json:763 — 'at $3$' reads badly as a column head — write '03:00'.
 
 ## Checked
-- Structure and points match the guideline: 10 items, four 15 p tasks (choose two), two 20 p tasks (choose one), maximum 70; fits 120 minutes.
-- Chapter spread fy2-1 to fy2-8; distractors are real errors; no demanding part names its formula.
-- Parts rise from accessible to judgement; k6 and k7 differ in kind and end with evaluation.
-- Solutions are staged, principles explained, tolerances accept the rounded answers; common mistakes are realistic.
-- k4 graph, uncertainty and data-reading parts are answerable from the given data.
-- Full exam in the packet read; practice.py check OK. Page captures not opened.
+- Judged as a delta on the last passed state (8fcb847) plus the packet.
+- k1 a and b options: parallel wording, one error per distractor, keys (indices 1 and 0) still correct.
+- k4: uncertainty now stated for June, July and September only, which are exactly the readings part e uses; solution matches.
+- k4 skill links now include fy1-3 for experiment.

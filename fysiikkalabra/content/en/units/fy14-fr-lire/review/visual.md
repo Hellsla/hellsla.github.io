@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 42e7da3d69870421
+CONTENT-HASH: afcf804355617738
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] Stop-and-think box — French words (finlandais, réacteur) upright while body text italicises them (carried over, optional).
+- [Minor] Stop-and-think box — French words upright while body text italicises them (carried over, optional).
 
 ## Checked
-- Delta f811d9ee..HEAD: teacher note only (the 2025 record is marked as surpassed on 10 December 2026).
-- Capture opened (current): contact-2 (#24 shows the revised teacher note; examples, checks and sources intact).
-- No clipping or overflow; student text unchanged and not re-judged.
+- Delta `HEAD~1..HEAD` (622ebf2e); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
+- Viewed: the "Since February 2025" line under the matching task (wraps cleanly, clear against the text's date). Polish item concerns unchanged text and is carried over. No KaTeX error or horizontal overflow.
 
 ## Scores
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 4

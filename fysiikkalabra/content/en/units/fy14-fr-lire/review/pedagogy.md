@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 42e7da3d69870421
+CONTENT-HASH: afcf804355617738
 
 ## Blocking
 None.
@@ -10,3 +10,6 @@ None.
 ## Checked
 - Earlier delta: Stop and think box (one idea, answerable from the list, nothing disclosed).
 - Delta f811d9ee..HEAD: teacher.md only (notes that 1,337 s was surpassed by 2,322 s). The student reading stays a dated 2025 news text; its tasks and model answers are unchanged.
+- Delta 42feddc1..HEAD: an English 'Since then' line (2 322 s, December 2026) follows the French news text. The text stays a dated 2025 reading; the tasks can still be done from it.
+- Delta cd2200dd: the 'Since then' line moved out of Step 1, so it no longer precedes the gist question (that part of the Polish is resolved). Step 3 answers are unaffected.
+- Delta 622ebf2e: 'Since February 2025' gives the closing line of Step 2 a clear time reference (that Polish resolved).

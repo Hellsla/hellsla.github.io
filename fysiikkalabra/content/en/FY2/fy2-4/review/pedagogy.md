@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: bbf1d5cb7e28ea9b
+CONTENT-HASH: 4ea3764b0920b225
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- batch delta review: the third hint no longer gives the finished quotient and now sends the student to their own table, with a check; heater feedback ("wires inside the room") is more precise and consistent.
+- Prediction options (60, 30, 5 %) are now similar in length; each keeps one reason a student can argue.
+- Feedback still repairs the matching misconception; nothing is disclosed before the choice.

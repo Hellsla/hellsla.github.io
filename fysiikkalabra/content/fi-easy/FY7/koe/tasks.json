@@ -151,12 +151,12 @@
      "id": "i",
      "kind": "choice",
      "points": 2,
-     "text": "Valokuidun ydin on lasia, ja sen taitekerroin on $1{,}50$. Ydintä ympäröivän vaipan taitekerroin on $1{,}44$. Ytimessä kulkevan valon säde osuu ytimen ja vaipan rajapintaan ensin kulmassa $70^\\circ$ ja sitten kulmassa $76^\\circ$ rajapinnan normaaliin nähden. Mikä väite pitää paikkansa?",
+     "text": "Valokuidun ydin on lasia, ja sen taitekerroin on $1{,}50$. Ydintä ympäröivän kuoren taitekerroin on $1{,}44$. Ytimessä kulkevan valon säde osuu ytimen ja kuoren rajapintaan ensin kulmassa $70^\\circ$ ja sitten kulmassa $76^\\circ$ rajapinnan normaaliin nähden. Mikä väite pitää paikkansa?",
      "options": [
-      "Kulmassa $70^\\circ$ valo heijastuu kokonaan, koska kulma on pienempi. Kulmassa $76^\\circ$ osa valosta kulkee vaippaan.",
-      "Kummassakaan tapauksessa ei synny kokonaisheijastusta, koska vaipan taitekerroin on suurempi kuin ilman.",
-      "Molemmissa tapauksissa valo heijastuu kokonaan, koska ydin on optisesti tiheämpi kuin vaippa.",
-      "Kulmassa $76^\\circ$ valo heijastuu kokonaan. Kulmassa $70^\\circ$ osa valosta kulkee vaippaan."
+      "Kulmassa $70^\\circ$ valo heijastuu kokonaan, koska kulma on pienempi. Kulmassa $76^\\circ$ osa valosta kulkee kuoreen.",
+      "Kummassakaan tapauksessa ei synny kokonaisheijastusta, koska kuoren taitekerroin on suurempi kuin ilman.",
+      "Molemmissa tapauksissa valo heijastuu kokonaan, koska ydin on optisesti tiheämpi kuin kuori.",
+      "Kulmassa $76^\\circ$ valo heijastuu kokonaan. Kulmassa $70^\\circ$ osa valosta kulkee kuoreen."
      ],
      "correct": 3,
      "tag": "concept"
@@ -199,13 +199,13 @@
    "title": "Elektronisuihku magneettikentässä",
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia.",
-   "text": "Opiskelija tutki elektronisuihkua tyhjiöputkessa. Elektronit lähtevät levosta ja kiihtyvät jännitteellä $U$. Sen jälkeen ne tulevat tasaiseen magneettikenttään. Kentän vuontiheys eli voimakkuus on $B = 0{,}80\\,\\text{mT}$. Kenttä on kohtisuorassa elektronien nopeutta vastaan.\n\nSuihku kiertää ympyrärataa. Opiskelija mittasi radan säteen $r$ suihkun jäljestä. Säteen mittauksen epävarmuus on $\\pm 1\\,\\text{mm}$. Jännite tunnetaan tarkasti. Opiskelija ei tunne elektronin ominaisvarausta $e / m_\\text{e}$. Ominaisvaraus on varaus jaettuna massalla.\n\n| $U\\ (\\text{V})$ | $80$ | $120$ | $160$ | $200$ | $240$ |\n|---|---|---|---|---|---|\n| $r\\ (\\text{mm})$ | $38$ | $46$ | $54$ | $59$ | $66$ |",
+   "text": "Opiskelija tutki elektronisuihkua tyhjiöputkessa. Elektronit lähtevät levosta ja kiihtyvät jännitteellä $U$. Sen jälkeen ne tulevat tasaiseen magneettikenttään. Kentän magneettivuon tiheys eli voimakkuus on $B = 0{,}80\\,\\text{mT}$. Kenttä on kohtisuorassa elektronien nopeutta vastaan.\n\nSuihku kiertää ympyrärataa. Opiskelija mittasi radan säteen $r$ suihkun jäljestä. Säteen mittauksen epävarmuus on $\\pm 1\\,\\text{mm}$. Jännite tunnetaan tarkasti. Opiskelija ei tunne elektronin ominaisvarausta $e / m_\\text{e}$. Ominaisvaraus on varaus jaettuna massalla.\n\n| $U\\ (\\text{V})$ | $80$ | $120$ | $160$ | $200$ | $240$ |\n|---|---|---|---|---|---|\n| $r\\ (\\text{mm})$ | $38$ | $46$ | $54$ | $59$ | $66$ |",
    "parts": [
     {
      "id": "a",
      "kind": "graph",
      "points": 5,
-     "text": "Laske $r^2$ ja piirrä $(U, r^2)$-kuvaaja virhepalkkeineen. Sovita pisteisiin suora.",
+     "text": "Laske $r^2$ ja piirrä $(U, r^2)$-kuvaaja virhepalkkeineen. Neliön epävarmuus saadaan säteen epävarmuudesta: $\\Delta(r^2) \\approx 2r\\,\\Delta r$. Sovita pisteisiin suora.",
      "criteria": [
       {
        "text": "Laskee neliöt oikein: $r^2 \\approx 1{,}44$, $2{,}12$, $2{,}92$, $3{,}48$ ja $4{,}36 \\cdot 10^{-3}\\,\\text{m}^2$.",
@@ -318,7 +318,7 @@
    "title": "Liukuva sauva kiskoilla",
    "source": "example",
    "source_note": "Tilanne ja arvot on keksitty esimerkiksi.",
-   "text": "Kaksi vaakasuoraa johdekiskoa on $0{,}30\\,\\text{m}$:n päässä toisistaan. Kiskojen vasempaan päähän on kytketty vastus, jonka resistanssi on $0{,}60\\,\\Omega$. Kiskojen päällä on johdesauva. Se liukuu kitkatta oikealle vakionopeudella $2{,}5\\,\\text{m/s}$. Sauva pysyy koko ajan kohtisuorassa kiskoja vastaan. Tasainen magneettikenttä osoittaa kohtisuoraan paperin tasoon sisään. Kentän vuontiheys on $0{,}40\\,\\text{T}$. Kiskojen ja sauvan resistanssit ovat niin pieniä vastukseen verrattuna, ettei niillä ole merkitystä.",
+   "text": "Kaksi vaakasuoraa johdekiskoa on $0{,}30\\,\\text{m}$:n päässä toisistaan. Kiskojen vasempaan päähän on kytketty vastus, jonka resistanssi on $0{,}60\\,\\Omega$. Kiskojen päällä on johdesauva. Se liukuu kitkatta oikealle vakionopeudella $2{,}5\\,\\text{m/s}$. Sauva pysyy koko ajan kohtisuorassa kiskoja vastaan. Tasainen magneettikenttä osoittaa kohtisuoraan paperin tasoon sisään. Kentän magneettivuon tiheys on $0{,}40\\,\\text{T}$. Kiskojen ja sauvan resistanssit ovat niin pieniä vastukseen verrattuna, ettei niillä ole merkitystä.",
    "parts": [
     {
      "id": "a",
@@ -499,7 +499,7 @@
      "id": "b",
      "kind": "calc",
      "points": 3,
-     "text": "Laske magneettikentän vuontiheys $B$.",
+     "text": "Laske magneettikentän magneettivuon tiheys $B$.",
      "answer": {
       "value": 0.0516,
       "unit": "T",
@@ -604,7 +604,7 @@
      "id": "a",
      "kind": "calc",
      "points": 3,
-     "text": "Määritä hilaväli kertalukua $k = 1$ olevan maksimin avulla. Hilaväli on kahden vierekkäisen raon välinen etäisyys.",
+     "text": "Määritä hilavakio kertalukua $k = 1$ olevan maksimin avulla. Hilavakio on kahden vierekkäisen raon välinen etäisyys.",
      "answer": {
       "value": 3.33e-06,
       "unit": "m",
@@ -631,7 +631,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Laske hilaväli jokaisen kertaluvun maksimista. Arvioi, miten lukemaepävarmuus vaikuttaa kuhunkin tulokseen. Anna hilaväli parhaana arviona. Päättele, mikä kertaluku antaa luotettavimman tuloksen.",
+     "text": "Laske hilavakio jokaisen kertaluvun maksimista. Arvioi, miten lukemaepävarmuus vaikuttaa kuhunkin tulokseen. Anna hilavakio parhaana arviona. Päättele, mikä kertaluku antaa luotettavimman tuloksen.",
      "answer": {
       "value": 3.33e-06,
       "unit": "m",
@@ -641,12 +641,12 @@
       {
        "key": "uncertainty",
        "points": 2,
-       "detail": "Kun $x$:ää siirretään $\\pm 2\\,\\text{mm}$, hilavälin epävarmuudeksi tulee noin $\\pm 27$, $\\pm 12$ ja $\\pm 6\\,\\text{nm}$. Suhteellisesti se on $0{,}8\\,\\%$, $0{,}4\\,\\%$ ja $0{,}2\\,\\%$."
+       "detail": "Kun $x$:ää siirretään $\\pm 2\\,\\text{mm}$, hilavakion epävarmuudeksi tulee noin $\\pm 27$, $\\pm 12$ ja $\\pm 6\\,\\text{nm}$. Suhteellisesti se on $0{,}8\\,\\%$, $0{,}4\\,\\%$ ja $0{,}2\\,\\%$."
       },
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Hilavälit ovat $3{,}327$, $3{,}347$ ja $3{,}321\\,\\mu\\text{m}$. Keskiarvo on $3{,}33\\,\\mu\\text{m}$ eli noin $300$ viivaa millimetriä kohti."
+       "detail": "Hilavakiot ovat $3{,}327$, $3{,}347$ ja $3{,}321\\,\\mu\\text{m}$. Keskiarvo on $3{,}33\\,\\mu\\text{m}$ eli noin $300$ viivaa millimetriä kohti."
       },
       {
        "key": "conclusion",
@@ -981,7 +981,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Arvioi satunnaisen epävarmuuden. Lämpötilan $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) ja aallonpituuden $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) yhdistelmä on noin $2$–$3\\,\\%$."
+       "detail": "Arvioi satunnaisen epävarmuuden. Lämpötilan $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) ja aallonpituuden $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) summa on noin $3$–$3{,}5\\,\\%$."
       },
       {
        "key": "error_sources",

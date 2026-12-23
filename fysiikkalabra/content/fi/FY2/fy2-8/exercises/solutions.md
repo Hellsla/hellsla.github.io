@@ -383,5 +383,5 @@ Pelkkä voimalaitoksen päästö aliarvioisi siis puhtaiden tuotantotapojen pä�
 
 e) Väite ei pidä. Taulukossa on vain kaksi vuotta, $2000$ ja $2025$, joten se osoittaa kokonaismuutoksen mutta ei sitä, mitä välivuosina tapahtui.
 
-Kehitys on voinut olla tasaista, mutta myös äkillistä esimerkiksi uuden voimalan tai sään (tuuli, vesi) mukaan, ja päästökerroin on voinut kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin jokainen vuosi, jotka sivu näyttää. Luku koskee lisäksi vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
+Kehitys on voinut olla tasaista, mutta myös äkillistä esimerkiksi uuden voimalan tai sään (tuuli, vesi) mukaan, ja päästökerroin on voinut kasvaa joinakin vuosina. Tasaisuuden osoittamiseen tarvittaisiin kaikki vuodet, jotka sivu näyttää. Luku koskee lisäksi vain sähköä, ei kaikkea energiankäyttöä, esimerkiksi liikennettä ja lämmitystä.
 

@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ef0f001ee43375f5
+CONTENT-HASH: 6dd11a72a33fe132
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] exit-ticket.json item 1 (open-exit-1280) — the two required words run into the sentence — set them off: "Käytä sanoja *sääriippuvainen* ja *säädettävä*." (or quote them).
+- none
 
 ## Checked
-batch delta review: all figure captures at 390, fig-row-1280, open-exit-1280
+- 390 px: the electricity-source prediction with its four figure options and the reworded hydro feedback ("Vertaa lukuja Tutki-vaiheen taulukossa"), no overflow.
+- contact-1 (opening, option figures, flow diagram, bar graph, power scale): layout intact.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

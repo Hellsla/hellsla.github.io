@@ -126,7 +126,7 @@
     {
       "id": "fy6-11-L1-10",
       "level": 1,
-      "text": "Kun riisut villapaidan pimeässä, kipinä hyppää ilman läpi noin $5\\,\\text{mm}$:n matkan. MAFY-taulukon mukaan ilma pettää ja kipinä syntyy, kun kenttä on noin $3{,}0\\,\\text{kV/mm}$. Arvioi ensin päässä, minkä suuruusluokan jännite kipinään tarvitaan. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Kun riisut villapaidan pimeässä, kipinä hyppää ilman läpi noin $5\\,\\text{mm}$:n matkan. MAFY-taulukon mukaan ilma pettää ja kipinä syntyy, kun kenttä on noin $3{,}0\\,\\text{kV/mm}$. Arvioi ensin päässä, minkä suuruusluokan jännite kipinään tarvitaan. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

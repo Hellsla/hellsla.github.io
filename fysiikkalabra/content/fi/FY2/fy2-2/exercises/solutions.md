@@ -187,7 +187,7 @@ $$ ja $E = s \cdot E_\text{km}$, josta $s = E : E_\text{km}$
 ## fy2-2-L2-06
 **Annettu:** aamupala $0{,}85\,\text{MJ}$, lounas $1200\,\text{kJ}$ ja välipala $450\,\text{kJ}$; oppilaan tulos $1650{,}85\,\text{kJ}$
 **Kysytty:** oppilaan virhe ja oikea energia $E$ megajouleina
-**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin, joten $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samaa kokoluokkaa, vaikka niiden lukuarvot yhdistetään. Oppilas laski lukuarvot yhteen ja liitti summaan yhden yksikön.
+**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin, joten $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä, vaikka niiden lukuarvot yhdistetään. Oppilas laski lukuarvot yhteen ja liitti summaan yhden yksikön.
 **Kaava:** $$\begin{aligned} E &= E_\text{aamu} + E_\text{lounas} \\
 &+ E_\text{väli}
 \end{aligned}

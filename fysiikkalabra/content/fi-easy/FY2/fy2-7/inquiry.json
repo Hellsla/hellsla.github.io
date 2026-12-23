@@ -283,7 +283,7 @@
       "hints": [
         "Akku on varasto: se siirtää energiaa ajassa. Mikä on varastoon viety ja mikä takaisin saatu energia?",
         "Energia ei katoa, joten häviö on viety energia miinus takaisin saatu energia: $12{,}0\\,\\text{kWh} - 10{,}2\\,\\text{kWh}$.",
-        "Osuus lasketaan viedystä energiasta: $1{,}8\\,\\text{kWh} : 12{,}0\\,\\text{kWh}$, Kerro lopuksi tulos sadalla, niin saat prosentin."
+        "Osuus lasketaan viedystä energiasta: $1{,}8\\,\\text{kWh} : 12{,}0\\,\\text{kWh}$. Kerro lopuksi tulos sadalla, niin saat prosentin."
       ],
       "mistakes": [
         {
@@ -342,20 +342,20 @@
       "prompt": "Sähköverkossa häviää $4\\,\\%$ verkkoon syötetystä sähköenergiasta. Tämä osa ei tule käyttäjille asti. Mitä tälle energialle tapahtuu?",
       "choices": [
         {
-          "text": "Se muuttuu johtimissa lämmöksi. Lämpö siirtyy ympäröivään ilmaan.",
+          "text": "Se lämmittää johtimia ja ympäröivää ilmaa.",
           "correct": true,
           "feedback": "Oikein. Sähkövirta lämmittää johtimia, ja lämpö siirtyy ympäristöön. Energia ei katoa: syötetty energia on perille tulevan energian ja ympäristöön siirtyneen lämmön summa."
         },
         {
-          "text": "Se katoaa matkalla, koska sitä ei saada perille asti.",
+          "text": "Se katoaa matkalla eikä päädy mihinkään.",
           "feedback": "Energia ei katoa. Häviö tarkoittaa, että osa sähköenergiasta muuttuu johtimissa lämmöksi. Lämpö siirtyy ympäristöön. Siksi sitä ei voi käyttää pistorasiassa. Perille tuleva energia ja lämpö ovat yhteensä yhtä suuret kuin syötetty energia."
         },
         {
-          "text": "Se jää johtimiin varastoon ja palaa verkkoon myöhemmin.",
+          "text": "Se varastoituu johtimiin myöhempää varten.",
           "feedback": "Johtimet eivät varastoi sähköenergiaa. Häviöksi laskettu energia muuttuu johtimissa lämmöksi. Lämpö siirtyy ympäröivään ilmaan, eikä sitä saada takaisin sähköksi."
         },
         {
-          "text": "Se palaa voimalaitokselle käyttämättä jääneenä sähkönä.",
+          "text": "Se palaa käyttämättömänä voimalaitokselle.",
           "feedback": "Häviö ei ole käyttämättä jäänyttä sähköä, joka palaisi voimalaitokselle. Häviö syntyy, kun virta kulkee johtimissa ja lämmittää niitä. Tämä lämpö siirtyy ympäristöön."
         }
       ]

@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 08de6dd3c5425fd4
+CONTENT-HASH: 367cfc84357b7832
 
 ## Blocking
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-batch delta review: hint 3 no longer gives numbers, matches the E_o/E_h table columns and keeps the student acting; heater feedback wording clear.
+- Prediction 2 options shortened and parallel; 5 % is no longer the obviously longest answer.
+- Each reason remains arguable before the evidence; feedback still matches its option.

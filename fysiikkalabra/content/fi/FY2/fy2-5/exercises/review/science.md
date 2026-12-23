@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f0e1ded5f6bf0492
+CONTENT-HASH: 4969eabe7e823409
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md L3-05 Sijoitus — the difference is shown as 3429 kg - 2491 kg = 938 kg, but the unrounded masses the task tells the student to use give 937,2 kg (as the answers.py comment says); write ≈ 937 kg. The answer 940 kg is unaffected (carried by the old text, not caused by this diff).
+None.
 
 ## Checked
-- Delta: L1-04 (new task), L1-06 (three distractors), L3-05 (part c removed, d is now c), answers.py.
-- L1-04: equal energy gives m = 43 · 1,0 / 10 = 4,3 kg; solved symbolically first, two figures right, the check 10 · 4,3 = 43 MJ is real; answer, unit, tolerance and answers.py agree.
-- L1-06: the three shortened distractors stay false and their feedback fits; one correct option.
-- L3-05 recomputed: 3428,6 / 2491,3 / 985,2 kg, difference 937,2 kg → 940 kg; 40,6 : 15 = 2,7.
-- L3-05: task, Kysytty, Muunnokset, Sijoitus, answers a–c and Järkevyys have no leftover of the removed 75 % part.
-- Hash f0e1ded5f6bf0492 at the start and at the end.
+- Delta: the correct option and `answer` of fy2-5-L1-06, its Mallivastaus, and the task text of L2-04.
+- L1-06: "Kilogrammasta bensiiniä vapautuu 43 MJ" keeps the meaning (one kilogram); `answer`, option and model answer agree. The three distractors are false; exactly one option is correct.
+- L2-04: dropping "liikkumiseen" changes no data; 48 MJ / (0,25 · 43 MJ/kg) = 4,47 kg → 4,5 kg, as the answer and solution say.
+- Hash 4969eabe7e823409 at the start and at the end.

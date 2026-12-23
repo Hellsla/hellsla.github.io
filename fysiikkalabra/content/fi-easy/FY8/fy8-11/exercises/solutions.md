@@ -602,7 +602,7 @@ Siksi hiiltä tarvitaan noin $2{,}8$ miljoonaa kertaa enemmän massaa kuin uraan
 
 **Vastaus:** $160\,\text{MeV}$. Lukemat ovat ruudukon tarkkuudella, joten tulos on arvio. Sen epävarmuus on noin $\pm 20\,\text{MeV}$. Kaksi merkitsevää numeroa riittää.
 
-**Järkevyys:** Uraani-235:llä sidosenergia nukleonia kohti kasvaa noin $0{,}9\,\text{MeV}$. Silloin $0{,}9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, mikä on lähellä arvoa $200\,\text{MeV}$. Kevyemmällä ytimellä kasvu on pienempi, ja energiaa vapautuu vähän vähemmän. Energia on positiivinen ja miljoonien elektronivolttien luokkaa, kuten ydinreaktioissa.
+**Järkevyys:** Oletetaan, että uraani-235:n jakautuessa ei vapautuisi neutroneja. Silloin sidosenergia nukleonia kohti kasvaisi noin $0{,}9\,\text{MeV}$. Silloin $0{,}9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, mikä on lähellä arvoa $200\,\text{MeV}$. Kevyemmällä ytimellä kasvu on pienempi, ja energiaa vapautuu vähän vähemmän. Energia on positiivinen ja miljoonien elektronivolttien luokkaa, kuten ydinreaktioissa.
 
 ## fy8-11-L3-06
 **Annettu:** kuvaaja aktiivisuudesta ajan funktiona, alkuaktiivisuus $A_0 = 720\,\text{kBq}$, tavoite $A = 0{,}1\,\%\,A_0$

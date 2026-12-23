@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3e256f18a2810abd
+CONTENT-HASH: 5dc3c9bbe05bc884
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta: fy2-4-stage-exercises-390-1/2 (4-6 with the changed choice; wraps cleanly, 100 % set as maths), fy2-4-open-exercises-1280-3..5 (layout). Changed feedback is closed in the captures: judged from the diff.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L2-07 card (all five reworded options with feedback).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

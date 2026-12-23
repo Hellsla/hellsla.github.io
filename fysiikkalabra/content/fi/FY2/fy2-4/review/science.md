@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 08de6dd3c5425fd4
+CONTENT-HASH: 367cfc84357b7832
 
 ## Blocking
 None.
@@ -8,4 +8,8 @@ None.
 None.
 
 ## Checked
-- batch delta review: hint 3 leads to the same ratio on every row, 450 : 600 = 0,75, as the answer 75 % needs; the radiator feedback now limits the useful heating to wiring in the room (previous Polish done), and about 100 % stays the right efficiency.
+- Delta: three option texts of Ennuste 2 (incandescent lamp) in inquiry.json.
+- Exactly one option is correct: about 5 %, because the hot filament gives mostly heat. The reason is the right mechanism and agrees with its feedback (2 W light, 38 W heat of 40 W).
+- 60 % would mean 24 W and 16 W, as the feedback says; 30 % is the model's value for the LED lamp. Both shortened reasons stay false.
+- Options, figures and feedback still match one to one.
+- Hash 367cfc84357b7832 at the start and at the end.

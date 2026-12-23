@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 34090325d36b9e6a
+CONTENT-HASH: 1afbbb3811a72e38
 
 ## Blocking
 None.
@@ -8,5 +8,7 @@ None.
 None.
 
 ## Checked
-- batch delta review: current as charge per second (A) and voltage as energy carried per amount of charge (V) are right at this level, and the same power with a higher voltage needs a smaller current; 'muuttuu lämmöksi, lämpö siirtyy ympäristöön' is now the same in theory, misconception, summary, options and exit ticket and agrees with the standard Finnish chapter. The guardrail against 'lämmöksi' covers FY3–FY9, and FY2's scope has no internal energy, so it is no finding here.
+- Loss question: the new key (the loss heats the conductors and the surrounding air) is right and agrees with its feedback and the summary; the three shortened distractors (disappears, is stored in the conductors, returns to the plant) are false and their feedback fits. Exactly one correct option.
+- Hint: punctuation only; 12,0 - 10,2 = 1,8 kWh and 1,8 : 12,0 = 15 %.
+- Figure opt-loss-4: the loss arrow is 0,04 of the input width, 1/25 as its description says.
 - Hash the same at the start and the end.

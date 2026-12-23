@@ -239,25 +239,25 @@
         "concept",
         "reasoning"
       ],
-      "answer": "The efficiency of motor B is greater: it turns $80\\,\\%$ of the power taken into useful power, motor A only $75\\,\\%$.",
+      "answer": "The efficiency of motor B is greater, because its losses are a smaller share of the power taken.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "The efficiency of motor B is greater: it turns $80\\,\\%$ of the power taken into useful power, motor A only $75\\,\\%$.",
+          "text": "The efficiency of motor B is greater, because its losses are a smaller share of the power taken.",
           "feedback": "Correct: $\\eta_\\text{B} = \\dfrac{400\\,\\text{W}}{500\\,\\text{W}} = 0.80$ and $\\eta_\\text{A} = \\dfrac{1.5\\,\\text{kW}}{2.0\\,\\text{kW}} = 0.75$. Efficiency compares the useful power with the power taken; it does not tell how large the power is.",
           "correct": true
         },
         {
-          "text": "The efficiency of motor A is greater, because it gives a greater useful power.",
+          "text": "The efficiency of motor A is greater, because the useful power it gives is many times that of B.",
           "feedback": "A greater useful power does not mean a greater efficiency. Efficiency is the share of the useful power in the power taken, and A also takes much more power."
         },
         {
-          "text": "The efficiencies of the motors are the same, because the loss power of both is $0.5\\,\\text{kW}$.",
+          "text": "The efficiencies of the motors are equally great, because the loss power of each motor is $0.5\\,\\text{kW}$.",
           "feedback": "The loss powers are $2.0\\,\\text{kW} - 1.5\\,\\text{kW} = 0.5\\,\\text{kW}$ and $500\\,\\text{W} - 400\\,\\text{W} = 100\\,\\text{W}$, which are not the same. Besides, the efficiency is decided by the share of the loss in the power taken, not by the size of the loss."
         },
         {
-          "text": "The efficiencies cannot be compared, because the powers of the motors are different.",
+          "text": "The efficiencies of the motors cannot be compared, because the powers they take are quite different.",
           "feedback": "Efficiency is a ratio, so the efficiencies of devices of different sizes can be compared. That is exactly why a ratio is useful."
         }
       ]
@@ -265,7 +265,7 @@
     {
       "id": "fy2-4-L2-08",
       "level": 2,
-      "text": "An electric motor takes power $2.5\\,\\text{kW}$ steadily from the mains and runs for $4.0\\,\\text{min}$. During that time it gives kinetic energy $360\\,\\text{kJ}$. A student calculated the efficiency of the motor like this:\n\nLine 1: power $P_\\text{o} = 2.5\\,\\text{kW} = 2500\\,\\text{W}$ and time $t = 4.0\\,\\text{min} = 240\\,\\text{s}$.\n\nLine 2: energy taken $E_\\text{o} = P_\\text{o} \\cdot t$, so $E_\\text{o} = 2500\\,\\text{W} \\cdot 240\\,\\text{s}$, which gives $E_\\text{o} = 600\\,\\text{kJ}$.\n\nLine 3: loss energy $E_\\text{h} = E_\\text{o} - E_\\text{a}$, so $E_\\text{h} = 600\\,\\text{kJ} - 360\\,\\text{kJ}$, which gives $E_\\text{h} = 240\\,\\text{kJ}$.\n\nLine 4: efficiency $\\eta = E_\\text{o} : E_\\text{a}$, so $\\eta = 600\\,\\text{kJ} : 360\\,\\text{kJ}$, which gives $\\eta = 1.67 = 167\\,\\%$.\n\nWhich line is wrong?",
+      "text": "An electric motor steadily takes a power of $2.5\\,\\text{kW}$ from the mains and runs for $4.0\\,\\text{min}$. During that time it gives $360\\,\\text{kJ}$ of kinetic energy. A student calculated the efficiency of the motor like this:\n\nLine 1: power $P_\\text{o} = 2.5\\,\\text{kW} = 2500\\,\\text{W}$ and time $t = 4.0\\,\\text{min} = 240\\,\\text{s}$.\n\nLine 2: energy taken $E_\\text{o} = P_\\text{o} \\cdot t$, so $E_\\text{o} = 2500\\,\\text{W} \\cdot 240\\,\\text{s}$, which gives $E_\\text{o} = 600\\,\\text{kJ}$.\n\nLine 3: loss energy $E_\\text{h} = E_\\text{o} - E_\\text{a}$, so $E_\\text{h} = 600\\,\\text{kJ} - 360\\,\\text{kJ}$, which gives $E_\\text{h} = 240\\,\\text{kJ}$.\n\nLine 4: efficiency $\\eta = E_\\text{o} : E_\\text{a}$, so $\\eta = 600\\,\\text{kJ} : 360\\,\\text{kJ}$, which gives $\\eta = 1.67 = 167\\,\\%$.\n\nWhich line is wrong?",
       "kind": [
         "error",
         "reasoning"

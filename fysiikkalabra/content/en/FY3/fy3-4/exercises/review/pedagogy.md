@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 665c64711341df5f
-SCOPE: delta added-exercise from 6df7b6af9a2bf282 base 7c23a78e2fbb
+CONTENT-HASH: df3c5326e240cc62
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- fy3-4-L2-09: the question sentence comes first and the definition of order of magnitude last; put the definition before and end with the question as its own sentence.
-- fy3-4-L2-09 is a single step p = F/A like L1-01 and the L2 level is mostly data and graphs; acceptable as the estimation task, but it sits at the easy end of Level 2.
+- solutions.md fy3-4-L1-09: the closing sentence still argues by distance (9.81·10^6 is closer to 10^7 than to 10^6), not by the factor-3 rule now stated in Principle; write that 9.81 is greater than 3, so the order of magnitude is 10^7 Pa (same result).
+
 ## Checked
-- Choices: each distractor is a real error (area unit, area taken as 1 m², F = p/A), feedback names it and the numbers check (10 N, 1.01e5 N, 1.0e7).
-- Reasons: four distinct reasonings, wrong ones are plausible; the 'air is light' one is answered with the pressure value.
-- Solution: unit conversion, symbolic formula, estimate, exact value, extremes and a physical sanity check (about 100 kg weight, forces cancel); a student can follow it.
-- Fits the slot (p = F/A, atmospheric pressure) and does not repeat the lesson example.
-- Delta: only the added exercise judged; the rest is as passed. Captures not opened (judged from the packet's JSON and solution).
+Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
+- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
+- L1-09 (9.81·10^6 Pa gives 10^7 Pa) agrees with the rule.
+- Hash the same at start and end.

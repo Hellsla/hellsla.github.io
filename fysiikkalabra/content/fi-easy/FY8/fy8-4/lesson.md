@@ -96,6 +96,13 @@ fotonin liikemäärä :: p = \frac{E}{c} = \frac{h}{\lambda}
 ```
 Kaavassa $p$ on fotonin liikemäärä ($\text{kg}\cdot\text{m/s}$), $E = hf = \tfrac{hc}{\lambda}$ on fotonin energia ($\text{J}$), $c = 2{,}998 \cdot 10^8\,\text{m/s}$ on valon nopeus, $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$ on Planckin vakio ja $\lambda$ on aallonpituus ($\text{m}$). Yksikkö täsmää: $\tfrac{\text{J}\,\text{s}}{\text{m}} = \tfrac{\text{kg}\cdot\text{m}^2/\text{s}^2 \cdot \text{s}}{\text{m}} = \text{kg}\cdot\text{m/s}$. Näkyvän valon fotonin liikemäärä on pieni. Aallonpituudella $500\,\text{nm}$ se on ${1{,}3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}}$. Röntgenfotonin aallonpituus on $0{,}0711\,\text{nm}$. Sen liikemäärä on noin $7000$-kertainen, ${9{,}3 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}}$. Lyhyt aallonpituus tarkoittaa siis suurta energiaa ja suurta liikemäärää.
 
+### Valo työntää pintaa
+Fotonilla on liikemäärä. Siksi valo kohdistaa voiman pintaan, johon se osuu. Voima on liikemäärän muutos aikayksikössä (luku *Liikemäärä ja impulssi*). Olkoon pintaan osuvan valon teho $P$. Silloin pintaan tulee sekunnissa energia $P$. Sen mukana tulee liikemäärä $\tfrac{P}{c}$, koska jokaiselle fotonille $p = \tfrac{E}{c}$. Valon absorboiva pinta ottaa tämän liikemäärän vastaan. Siksi valon voima on
+```latex
+F = \frac{P}{c}
+```
+missä $F$ on valon pintaan kohdistama voima ($\text{N}$), $P$ pintaan osuvan valon teho ($\text{W}$) ja $c$ valon nopeus. Ajatellaan, että valo osuu peiliin kohtisuoraan ja peili heijastaa kaiken valon. Silloin fotoni palaa suoraan takaisin. Sen liikemäärä muuttuu arvosta $p$ arvoon $-p$. Muutos on siis $2p$, ja voima on kaksinkertainen, $F = \tfrac{2P}{c}$. Voima on pieni. $1{,}0\,\text{W}$:n lasersäde työntää mustaa pintaa voimalla $\tfrac{1{,}0\,\text{W}}{2{,}998 \cdot 10^8\,\text{m/s}} \approx 3{,}3 \cdot 10^{-9}\,\text{N}$.
+
 ```pysahdy
 Fotonin A aallonpituus on puolet fotonin B aallonpituudesta. Kumman liikemäärä on suurempi? Kuinka monta kertaa suurempi?
 ---

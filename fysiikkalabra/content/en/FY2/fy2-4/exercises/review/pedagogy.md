@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 967cbee231501d67
+CONTENT-HASH: 461755be508f81a0
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- L1-06: the new distractor (conservation, so efficiency always exactly 100 %) is a real misconception, clearly wrong, and its feedback repairs it; one correct choice remains, matching `answer`.
-- L1-06: the removed distractor leaves four distinct options; level and brief unchanged.
-- Figure change is teacher-approved.
+- Efficiency comparison: correct reason (smaller share of losses: 20 % vs 25 %) no longer gives away the values; the student has to compute them.
+- Distractors (larger useful power, equal loss power, cannot compare) keep one error each, and their feedback fits.
+- L2-08 task text: same data, clearer sentences.

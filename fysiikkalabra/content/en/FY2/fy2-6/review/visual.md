@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bc498b9b67e813c2
+CONTENT-HASH: 1093b260c6e00fbb
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: fig-1..8,11..14-390, fig-row-1280, open-exit-1280 (reworded question).
+- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: Predict 1 card (picture options, the two changed feedback texts).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

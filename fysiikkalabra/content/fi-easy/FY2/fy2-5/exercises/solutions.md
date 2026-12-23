@@ -135,7 +135,7 @@ $$. Hyötysuhteella $35\,\%$ saadaan $35\,\%$ siitä eli $35\,\text{MW}$. Se on 
 ## fy2-5-L1-06
 **Kysytty:** mitä bensiinin lämpöarvo $H = 43\,\tfrac{\text{MJ}}{\text{kg}}$ kertoo
 **Periaate:** Lämpöarvo kertoo, kuinka paljon energiaa vapautuu, kun polttoainetta palaa yksi massayksikkö. Siksi sen yksikkö $\text{MJ/kg}$ on energia jaettuna massalla. Lämpöarvo ei ole lämpötila. Energiaa ei myöskään synny tyhjästä: kemiallinen energia muuttuu lämmöksi ja valoksi.
-**Mallivastaus:** Yhdestä kilogrammasta bensiiniä vapautuu palaessa energiaa $43\,\text{MJ}$. Kahdesta kilogrammasta vapautuu kaksi kertaa niin paljon: $$
+**Mallivastaus:** Kilogrammasta bensiiniä vapautuu palaessa energiaa $43\,\text{MJ}$. Kahdesta kilogrammasta vapautuu kaksi kertaa niin paljon: $$
 \begin{aligned}
 E &= Hm \\
 &= 43\,\tfrac{\text{MJ}}{\text{kg}} \cdot 2{,}0\,\text{kg} \\
@@ -272,7 +272,7 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 **Kaava:** $E = Hm$
 **Muunnokset:** Ei tarvita: massa on kilogrammoina ja lämpöarvo on megajouleina kilogrammaa kohti.
 **Sijoitus:** $E = 26{,}7\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}50\,\text{kg} = 13{,}35\,\text{MJ}$
-**Vastaus:** $E \approx 13\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}50\,\text{kg}$. Lämpöarvo $26{,}7\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja). Eri taulukoiden arvot eroavat vähän. Vastaus kelpaa, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** $E \approx 13\,\text{MJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}50\,\text{kg}$. Lämpöarvo $26{,}7\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja). Eri taulukoiden arvot eroavat vähän. Vastaus kelpaa noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Etanolin lämpöarvo on noin kaksi kolmasosaa bensiinin lämpöarvosta $43\,\tfrac{\text{MJ}}{\text{kg}}$. Arvio: $25\,\tfrac{\text{MJ}}{\text{kg}} \cdot 0{,}5\,\text{kg} \approx 12\,\text{MJ}$. Tulos on oikeaa suuruusluokkaa.
 
 ## fy2-5-L2-09

@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9733a0a1bb4032cf
+CONTENT-HASH: 6a539ceb756cfc2e
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- content/fi-easy/FY2/fy2-5/inquiry.json:12 — sama luku on tässä "Teho" ja viimeisessä kohdassa "Teho: P = ΔE/Δt" — käytä molemmissa samaa muotoa.
 
 ## Checked
-- batch delta review: new exit-ticket item 2 (boiler efficiency, pellets) links to Hyötysuhde and the lesson's 'vapautunut energia ei ole hyötyenergia'; answer and rounding consistent. Teacher-approved texts not judged.
+- Jaetut kohdat (joule; 1 kWh = 3,6 MJ) ovat lyhyempiä ja selkeämpiä, molemmissa on lukuviittaus, eikä sisältöä puutu.
+- Myöhempi kWh-vihje vastaa uutta kohtaa.

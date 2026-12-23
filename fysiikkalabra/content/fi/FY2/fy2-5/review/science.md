@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d2480b75acb16991
+CONTENT-HASH: ec13be23da301546
 
 ## Blocking
 None.
 
 ## Polish
-- exit-ticket.json, item 2 answer: "Loppu siirtyy savukaasujen mukana ympäristöön" names the only loss path; part of the loss also leaves through the boiler's surfaces. Write "pääosin savukaasujen mukana" (C).
+None.
 
 ## Checked
-- batch delta review: exit ticket 2 recomputed, 17 · 10 = 170 MJ, · 0,85 = 144,5 MJ, rounded to 1,4 · 10^2 MJ (two figures); lesson-answers.py matches. Teacher-approved text changes were not shown in the packet and not judged.
+- Delta: The "prior" item is split in two with nothing lost: the joule is credited to its own chapter and 1 kWh = 3.6 MJ to the chapter on power, where it is derived (1000 W · 3600 s).
+- Hash the same at the start and the end.

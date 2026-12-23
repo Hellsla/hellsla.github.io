@@ -50,7 +50,7 @@
       "kind": [
         "concept"
       ],
-      "answer": "When one kilogram of petrol burns, an energy of $43\\,\\text{MJ}$ is released.",
+      "answer": "Burning one kilogram of petrol releases $43\\,\\text{MJ}$ of energy.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -60,14 +60,14 @@
         },
         {
           "text": "To obtain one megajoule, $43\\,\\text{kg}$ of petrol has to be burned.",
-          "feedback": "The interpretation is the wrong way round: one kilogram releases $43\\,\\text{MJ}$, not $43\\,\\text{kg}$ one megajoule."
+          "feedback": "The interpretation is the wrong way round: one kilogram releases $43\\,\\text{MJ}$; it is not the case that $43\\,\\text{kg}$ releases one megajoule."
         },
         {
           "text": "Burning a kilogram creates $43\\,\\text{MJ}$ of energy that did not exist before.",
           "feedback": "Energy is not created from nothing. The chemical energy of petrol is transformed into heat and light when it burns."
         },
         {
-          "text": "When one kilogram of petrol burns, an energy of $43\\,\\text{MJ}$ is released.",
+          "text": "Burning one kilogram of petrol releases $43\\,\\text{MJ}$ of energy.",
           "correct": true,
           "feedback": "Correct: the heat of combustion is the energy released per unit of mass, so $1.0\\,\\text{kg}$ of petrol releases $43\\,\\text{MJ}$ and $E = Hm$."
         }
@@ -110,7 +110,7 @@
     {
       "id": "fy2-5-L1-10",
       "level": 1,
-      "text": "The petrol tank of a passenger car holds about $50\\,\\textsf{l}$. The density of petrol is about $0.75\\,\\text{kg/l}$ and its heating value is $H = 43.4\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (MAFY). The energy released in burning is $E = Hm$. Estimate in your head the order of magnitude of the energy released when a full tank of petrol burns. The order of magnitude is the nearest power of ten.",
+      "text": "The petrol tank of a passenger car holds about $50\\,\\textsf{l}$. The density of petrol is about $0.75\\,\\text{kg/l}$ and its heating value is $H = 43.4\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (MAFY). The energy released in burning is $E = Hm$. Estimate in your head the order of magnitude of the energy released when a full tank of petrol burns. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.",
       "kind": [
         "model",
         "reasoning"
@@ -177,7 +177,7 @@
       "id": "fy2-5-L2-05",
       "level": 2,
       "core": true,
-      "text": "The table gives example data on the effective heat of combustion of firewood at different moisture contents. Heating a sauna requires an energy of $200\\,\\text{MJ}$ released from firewood.\n\nUsing the heats of combustion in the table, calculate the mass of wood needed when the moisture content is $20\\,\\%$ and when it is $40\\,\\%$. How many kilograms more moist ($40\\,\\%$) wood is needed than air-dried ($20\\,\\%$) wood? Give the answer in kilograms.",
+      "text": "The table gives example data on the net heat of combustion of firewood at different moisture contents. Heating a sauna requires an energy of $200\\,\\text{MJ}$ released from firewood.\n\nUsing the heats of combustion in the table, calculate the mass of wood needed when the moisture content is $20\\,\\%$ and when it is $40\\,\\%$. How many kilograms more moist ($40\\,\\%$) wood is needed than air-dried ($20\\,\\%$) wood? Give the answer in kilograms.",
       "kind": [
         "data",
         "reasoning"
@@ -186,7 +186,7 @@
       "unit": "kg",
       "tolerance": 0.02,
       "data": {
-        "caption": "Effective heat of combustion of firewood by moisture content",
+        "caption": "Net heat of combustion of firewood by moisture content",
         "columns": [
           "Moisture content $(\\%)$",
           "$H\\,(\\text{MJ/kg})$"

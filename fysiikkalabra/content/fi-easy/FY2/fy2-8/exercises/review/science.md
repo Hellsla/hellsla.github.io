@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 369400c24fedf7b4
+CONTENT-HASH: 7b82765edae03c9d
 
 ## Blocking
-None.
 
 ## Polish
-- solutions.md:143 (L1-06) — still says 'säteilytasapainomalli' and 'efektiivinen', while the option's feedback now explains the -18 °C in plain words; use the same wording.
-- exercises.json, fy2-8-L2-12 — carried, if not yet changed: 'noin puolitoista tonnia' for 1,7 t and 'tuhat tonnia' for 1700 t.
+- solutions.md, fy2-8-L1-06 — carried, not rechecked in this delta: "säteilytasapainomalli" and "efektiivinen" could use the plain words of the option's feedback (C).
 
 ## Checked
-- L1-08 (new task) recomputed: 820 · 1 / 12 = 68,3, 68 kWh; symbolic first; answers.py 68,33; check 12 · 68 = 816 g is right. Both factors are lifecycle values from the lesson's table.
-- L1-06: the distractors (reflect, absorb all, produce energy) are each false and their feedback still fits; the -18 °C now has both assumptions stated.
-- L2 task on Fingrid data: dropping the factor 55 is right, a lifecycle value and an estimate that is not lifecycle-based give no exact ratio; 820 · 10 = 8200 g.
-- Teacher-approved figures were not judged.
-- Hash the same at the start and the end.
+- Delta judged: the order-of-magnitude rule and the four reasons in L2-12. The rest was not reviewed again.
+- L2-12 recomputed: 72 000 MJ / (0,90 · 47 MJ/kg) = 1702 kg; factor 1,7 < 3, so 10^3 kg = key. Extremes 1,2·10^3…2,3·10^3 kg keep the same order of magnitude.
+- Wrong options under the same rule: 142 kg → 10^2, 1,7·10^4 → 10^4, 1,7·10^6 → 10^6. They agree with their feedback; one option is correct.
+- Reasons: the right one now gives m = E_hyöty/(ηH), the same formula as the solution. The three others are wrong.
+- Feedback numbers recomputed: 3,8·10^6 MJ²/kg; 1379 kg gives 16 200 kWh; 50 kg gives 588 kWh, about 3 % of 20 000 kWh.

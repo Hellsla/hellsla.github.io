@@ -149,7 +149,7 @@
     {
       "id": "fy2-2-L1-12",
       "level": 1,
-      "text": "Ravinnon energia ilmoitetaan pakkauksissa usein kilokaloreina. Aikuinen saa ruoasta energiaa vuorokaudessa noin $2000\\,\\text{kcal}$. Kalorin ja joulen suhde on $1\\,\\text{cal} = 4{,}1868\\,\\text{J}$ (MAFY) ja $1\\,\\text{kcal} = 1000\\,\\text{cal}$. Arvioi ensin päässä, kuinka suuri tämä energia on jouleina. Valitse sopiva suuruusluokka. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Ravinnon energia ilmoitetaan pakkauksissa usein kilokaloreina. Aikuinen saa ruoasta energiaa vuorokaudessa noin $2000\\,\\text{kcal}$. Kalorin ja joulen suhde on $1\\,\\text{cal} = 4{,}1868\\,\\text{J}$ (MAFY) ja $1\\,\\text{kcal} = 1000\\,\\text{cal}$. Arvioi ensin päässä, kuinka suuri tämä energia on jouleina. Valitse sopiva suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -160,7 +160,7 @@
       "choices": [
         {
           "text": "$10^{4}\\,\\text{J}$",
-          "feedback": "Virhe: kilokalori luettiin kaloriksi, jolloin kerroin $1000$ unohtui. Silloin $2000\\,\\text{cal}$ antaa vain $E \\approx 8{,}4\\cdot10^{3}\\,\\text{J}$. Päivän ruoka ei vastaa edes yhtä pientä akkua."
+          "feedback": "Virhe: kilokalori luettiin kaloriksi, jolloin kerroin $1000$ unohtui. Silloin $2000\\,\\text{cal}$ antaa vain $E \\approx 8{,}4\\cdot10^{3}\\,\\text{J}$. Se on vähemmän kuin puhelimen akun energia ($54\\,\\text{kJ}$). Siksi tulos on aivan liian pieni päivän ruoaksi."
         },
         {
           "text": "$10^{6}\\,\\text{J}$",

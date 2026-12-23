@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 559ee81fb7194da8
-SCOPE: delta added-exercise from 4412137b13cd28c7 base 7c23a78e2fbb
+CONTENT-HASH: d5b69a8b3b378ff9
 
 ## Blocking
-
+- none
 
 ## Polish
-- [Minor] fy4-4-L2-10 — ei huomautuksia, ratkaisu ja kaavat selkeät.
+- none
 
 ## Checked
-- Delta: uusi suuruusluokkatehtävä fy4-4-L2-10: tehtävän teksti ja vaihtoehtojen palautteet lähteestä, avoin ratkaisu kuvasta fy4-4-open-exercises-L2-1280-14 (1280 px): KSM-lohkot, aligned-ketju, Vastaus ja Järkevyys ehjät, yksiköt ja suuruusluokat LaTeXina, ei leikkautumista; ei kuvia.
+- Delta: the changed sentence(s) in the worked solution fy4-4-L2-10. Finnish changed sentences read naturally.
+- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
+- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

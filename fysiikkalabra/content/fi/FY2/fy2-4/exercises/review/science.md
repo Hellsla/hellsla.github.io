@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e8ae6e1e2b5d6fc1
+CONTENT-HASH: 2a5f31b6da40a5aa
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md L3-03 Vastaus — the rounding reason names 240 J (three significant figures); the limiting data are the two-figure ones; name those (carried from the previous report, outside this diff).
+None.
 
 ## Checked
-- Delta: exercises.json L1-06, one distractor and its feedback; no answer or number elsewhere changed.
-- New distractor ("aina tasan 100 %") is false: conservation gives E_o = E_a + E_h, so the efficiency is below 100 % whenever there are losses. The feedback says so, and "yleensä" leaves room for a heater's near 100 %.
-- "Mahdoton on vain yli 100 %" agrees with the correct option's E_a ≤ E_o and the lesson's upper limit.
-- Exactly one option is correct; the other two distractors are unchanged and false.
-- Hash e8ae6e1e2b5d6fc1 at the start and at the end.
+- Delta: answer and options of fy2-4-L2-07 (motors A and B).
+- Recomputed: efficiencies 0,75 (A) and 0,80 (B); loss shares 25 % and 20 %. The correct option's reason (smaller share of losses) is right and follows from E_o = E_a + E_h.
+- "A, because its useful power is many times B's": the premise is true (1500 W and 400 W), the conclusion false; the feedback says why.
+- "Equal, both lose 0,5 kW": false, the losses are 0,5 kW and 100 W. "Cannot be compared": false, a ratio has no size.
+- Exactly one option is correct; `answer` is identical to the correct option, and its feedback still gives both ratios.
+- Hash 2a5f31b6da40a5aa at the start and at the end.

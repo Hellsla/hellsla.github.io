@@ -1,9 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 08de6dd3c5425fd4
+CONTENT-HASH: 367cfc84357b7832
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-batch delta review: fig-1..5, 10, 11-390, sim-390, fig-row-1280, open-exit-1280
+- 390 px: the incandescent-lamp prediction with all four figure options (three reworded); text wraps above the Sankey figures, labels legible, no overflow.
+- contact-1 (opening, figures, sim, first stages): layout intact.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

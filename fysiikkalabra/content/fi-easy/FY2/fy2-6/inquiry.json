@@ -54,7 +54,7 @@
         {
           "text": "Tuulivoima, koska uusia tuulivoimaloita on rakennettu paljon.",
           "figure": "fy2-6/opt-wind",
-          "feedback": "Tuulivoima oli toiseksi suurin, ja sen osuus kasvaa nopeasti. Se ei kuitenkaan ollut suurin. Vertaa pylväitä Tutki-vaiheen taulukossa."
+          "feedback": "Tuulivoima oli toiseksi suurin, ja sen osuus kasvaa nopeasti. Se ei kuitenkaan ollut suurin. Vertaa lukuja Tutki-vaiheen taulukossa."
         },
         {
           "text": "Ydinvoima, koska se käy tasaisesti lähes koko vuoden.",
@@ -65,7 +65,7 @@
         {
           "text": "Vesivoima, koska Suomessa on paljon jokia ja järviä.",
           "figure": "fy2-6/opt-hydro",
-          "feedback": "Vesivoima tuottaa paljon sähköä. Suomen joet ovat kuitenkin melko tasaisia ja alavia, joten vesivoiman osuus jää pienemmäksi kuin ydinvoiman ja tuulivoiman. Vertaa pylväitä Tutki-vaiheessa."
+          "feedback": "Vesivoima tuottaa paljon sähköä. Suomen joet ovat kuitenkin melko tasaisia ja alavia, joten vesivoiman osuus jää pienemmäksi kuin ydinvoiman ja tuulivoiman. Vertaa lukuja Tutki-vaiheen taulukossa."
         },
         {
           "text": "Fossiiliset polttoaineet, koska ne ovat halpoja ja helposti kuljetettavia.",
