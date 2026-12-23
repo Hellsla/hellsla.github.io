@@ -76,7 +76,7 @@
      "right": [{"fig": "kalvo/graph", "f": false}],
      "notes": "Kysy ennen paljastusta, millainen jännitekuvaaja on. Jännite ei riipu vuon suuruudesta vaan siitä, kuinka jyrkästi vuo muuttuu."},
 
-    {"type": "kokeile", "id": "vauhti", "title": "Kaksinkertainen vauhti. Mitä jännitteelle ja sen kestolle käy?", "poster": "kalvo/graph",
+    {"type": "kokeile", "id": "vauhti", "title": "Vauhti $0{,}10 \\to 0{,}20\\,\\text{m/s}$. Mitä jännitteelle ja sen kestolle käy?", "poster": "kalvo/graph",
      "notes": "Aja vauhdilla $0{,}10\\,\\text{m/s}$ ja $0{,}20\\,\\text{m/s}$; kysy ennuste ensin. Jännite kaksinkertaistuu ja kesto puolittuu. Kokeile sitten Kierroksia $5$ ja $20$."},
 
     {"type": "esimerkki", "id": "esim1", "pen": false, "title": "Heikkenevä sähkömagneetti", "box": "Esimerkki 1", "cols": "c64",

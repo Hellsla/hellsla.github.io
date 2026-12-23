@@ -14,7 +14,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vertaa sitten simulaatioon."},
 
-    {"type": "kokeile", "id": "kokeile-sade", "title": "Laser astelevyllä", "poster": "fy7-10/interface",
+    {"type": "kokeile", "id": "kokeile-sade", "title": "Laser astelevyllä: $\\alpha_1 = 40^\\circ$, ilma → vesi", "poster": "fy7-10/interface",
      "notes": "Ilma yläpuolella, vesi alapuolella, tulokulma $40^\\circ$: lue $\\beta$ ja $\\alpha_2$. Vaihda alapuolen aine timantiksi ja vertaa."},
 
     {"type": "muistiinpano", "id": "rajapinta", "title": "Säde, rajapinta ja normaali", "cols": "c46", "pen": true,
@@ -73,7 +73,7 @@
      ],
      "right": [{"fig": "kalvo/directions", "f": false}]},
 
-    {"type": "kokeile", "id": "kaksinkertainen", "title": "Kaksinkertaista tulokulma. Kaksinkertaistuuko taitekulma?", "poster": "fy7-10/interface",
+    {"type": "kokeile", "id": "kaksinkertainen", "title": "$\\alpha_1 = 30^\\circ \\to 60^\\circ$. Kaksinkertaistuuko taitekulma?", "poster": "fy7-10/interface",
      "notes": "Ennuste ensin. Ilma → vesi: $30^\\circ$ antaa ${n:koe1-a2-30:3}^\\circ$, $60^\\circ$ antaa ${n:koe1-a2-60:3}^\\circ$ eikä kaksinkertaista."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Laser altaan veteen", "box": "Esimerkki 1", "cols": "c46", "pen": false,

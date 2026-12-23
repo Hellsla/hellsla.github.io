@@ -14,7 +14,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kuvissa värien erot on liioiteltu. Tarkista seuraavalla kalvolla."},
 
-    {"type": "kokeile", "id": "prisma", "title": "Valkoinen valo prismassa", "poster": "fy7-11/prism",
+    {"type": "kokeile", "id": "prisma", "title": "Kruunulasi, $\\alpha_1 = 50^\\circ$: muuta huippukulmaa $A$", "poster": "fy7-11/prism",
      "notes": "Aine kruunulasi, tulokulma $50^\\circ$. Muuta huippukulmaa: mitä värien erolle tapahtuu?"},
 
     {"type": "muistiinpano", "id": "dispersio", "title": "Dispersio", "cols": "c46", "pen": true,
@@ -82,7 +82,7 @@
      "right": [{"fig": "kalvo/prism-angles", "crop": "20 0 560 336", "f": false}],
      "notes": "Ikkunalasin pinnat ovat yhdensuuntaiset, prisman vinot: siksi prisma levittää värit näkyviin."},
 
-    {"type": "kokeile", "id": "aine", "title": "Missä aineessa värit erkanevat eniten?", "poster": "fy7-11/prism",
+    {"type": "kokeile", "id": "aine", "title": "$A = 60^\\circ$, $\\alpha_1 = 50^\\circ$: missä aineessa värit erkanevat eniten?", "poster": "fy7-11/prism",
      "notes": "Pidä $A = 60^\\circ$ ja $\\alpha_1 = 50^\\circ$. Ennustakaa, sitten vaihda ainetta: kruunulasi, flinttilasi, vesi."},
 
     {"type": "esimerkki", "id": "esim2", "title": "Sininen valo vedessä", "box": "Esimerkki 2", "cols": "c46", "pen": false,

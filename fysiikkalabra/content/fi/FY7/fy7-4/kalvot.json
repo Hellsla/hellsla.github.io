@@ -6,7 +6,7 @@
      "keys": ["Magneettinen voima $F = IlB\\sin\\alpha$", "Suunta **oikean käden säännöllä**", "Sähkömoottori ja kaiutin"],
      "notes": "Paljasta nuolet yksi kerrallaan: kenttä, virta, voima. Kysy ennen voimaa, mitä johtimelle tapahtuu."},
 
-    {"type": "kokeile", "id": "vaaka", "title": "Virtavaaka: mitä vaa'an lukemalle tapahtuu?", "poster": "fy7-4/swing",
+    {"type": "kokeile", "id": "vaaka", "title": "Säädä virtaa $I$. Mitä vaa'an lukemalle tapahtuu?", "poster": "fy7-4/swing",
      "notes": "Magneetti on vaa'an päällä ja johdin napojen välissä. Kysy ennen kuin säädät virtaa: muuttuuko lukema, vaikka johdin ei kosketa magneettia? Säädä virtaa kumpaankin suuntaan."},
 
     {"type": "ennusta", "id": "ennuste", "title": "Virta kytketään. Mihin voima työntää johdinta?",
@@ -79,7 +79,7 @@
      "right": [{"fig": "kalvo/ex1s", "f": false}],
      "notes": "Järkevyys: vinossa johtimessa voiman on oltava pienempi kuin kohtisuorassa."},
 
-    {"type": "kokeile", "id": "kulma", "title": "Käännä johdinta. Miten lukeman muutos muuttuu?", "poster": "fy7-4/angle",
+    {"type": "kokeile", "id": "kulma", "title": "$I = 6{,}0\\,\\text{A}$: kulma $90^\\circ \\to 30^\\circ \\to 0^\\circ$. Miten lukema muuttuu?", "poster": "fy7-4/angle",
      "notes": "Aseta Virta $6{,}0\\,\\text{A}$. Kysy ennuste, ja säädä sitten Kulma $90^\\circ$ → $30^\\circ$ → $0^\\circ$. Lopuksi vaihda Magneetti tai Johdinta kentässä."},
 
     {"type": "muistiinpano", "id": "johtimet", "pen": true, "title": "Kaksi rinnakkaista virtajohdinta", "cols": "c64",

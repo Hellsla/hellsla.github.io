@@ -6,7 +6,7 @@
 
     {"type": "ennusta", "id": "ennuste", "title": "Hila vaihtuu tiheämpään. Mihin pisteet menevät?", "box": "Ennusta", "left": [{"p": "Viivoja on millimetrillä $300$:n sijaan $450$. Laser ($650\\,\\text{nm}$) ja varjostimen etäisyys pysyvät samoina.", "f": false}, {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b"}, {"fig": "kalvo/opt-c", "right": true}, {"fig": "kalvo/opt-d"}], "f": false}, {"p": "**C:** tiheämmässä hilassa raot ovat lähempänä toisiaan, ja maksimit ovat suuremmissa kulmissa."}], "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista seuraavalla kalvolla simulaatiossa."},
 
-    {"type": "kokeile", "id": "simu", "title": "Vaihda viivatiheyttä. Minne pisteet siirtyvät?", "poster": "fy7-13/setup", "notes": "Liukusäätimet: viivatiheys 100–1000 viivaa/mm, aallonpituus 400–700 nm, varjostimen etäisyys 0,50–2,00 m. Muuta ensin vain viivatiheyttä."},
+    {"type": "kokeile", "id": "simu", "title": "$300 \\to 450$ viivaa/mm, $\\lambda = 650\\,\\text{nm}$. Minne pisteet siirtyvät?", "poster": "fy7-13/setup", "notes": "Liukusäätimet: viivatiheys 100–1000 viivaa/mm, aallonpituus 400–700 nm, varjostimen etäisyys 0,50–2,00 m. Muuta ensin vain viivatiheyttä."},
 
     {"type": "muistiinpano", "id": "diffraktio", "title": "Diffraktio ja interferenssi", "cols": "c46", "pen": true, "left": [{"p": "**Diffraktio:** raon läpi kulkenut valo leviää myös varjoon jääviin suuntiin.", "f": false}, {"p": "Mitä **kapeampi** rako, sitä **laajemmalle** valo leviää."}, {"p": "**Interferenssi:** aallot vahvistavat tai heikentävät toisiaan."}, {"p": "Pysyvä kuvio vaatii **koherentit** lähteet: sama taajuus ja pysyvä vaihe-ero."}], "right": [{"fig": "fy7-13/slit", "f": false, "crop": "0 8 600 348"}], "notes": "Kahden tavallisen lampun vaihe-ero vaihtelee satunnaisesti: näkyy vain tasainen valaistus. Laserin valo on koherenttia."},
 
@@ -28,7 +28,7 @@
 
     {"type": "pohdi", "id": "valkoinen", "title": "Kumpi poikkeaa enemmän, punainen vai sininen?", "cols": "c46", "left": [{"p": "Hilaan osuu valkoista valoa: punaista on $650\\,\\text{nm}$ ja sinistä $450\\,\\text{nm}$. Perustele.", "f": false}, {"p": "**Punainen.** $d\\sin\\theta = k\\lambda$: pidempi $\\lambda$ vaatii suuremman kulman.", "f": "a"}, {"p": "Keskimaksimi on valkoinen, sen sivuilla valo hajoaa **spektriksi**.", "f": "a"}, {"p": "Prismassa järjestys on päinvastainen.", "f": "a"}], "right": [{"fig": "kalvo/white-q", "f": false}]},
 
-    {"type": "kokeile", "id": "aallonpituus", "title": "Vaihda aallonpituutta. Mikä väri poikkeaa eniten?", "poster": "fy7-13/white", "notes": "Pidä viivatiheys $300$ viivaa/mm ja varjostin $1{,}00\\,\\text{m}$:n päässä. Vertaa arvoja $450$ ja $650\\,\\text{nm}$."},
+    {"type": "kokeile", "id": "aallonpituus", "title": "$300$ viivaa/mm, $\\lambda = 450$ ja $650\\,\\text{nm}$. Mikä poikkeaa enemmän?", "poster": "fy7-13/white", "notes": "Pidä viivatiheys $300$ viivaa/mm ja varjostin $1{,}00\\,\\text{m}$:n päässä. Vertaa arvoja $450$ ja $650\\,\\text{nm}$."},
 
     {"type": "tilanne", "id": "cd", "title": "CD-levy on heijastushila", "cols": "c64", "left": [{"fig": "fy7-13/scene", "f": false, "crop": "20 24 556 336"}], "right": [{"p": "Raidan vierekkäiset kierrokset ovat $1{,}6\\,\\mu\\text{m}$:n päässä toisistaan.", "f": false}, {"p": "Heijastuneet aallot interferoivat."}, {"p": "Kukin aallonpituus vahvistuu **omassa suunnassaan**: levyllä näkyy värejä."}], "notes": "DVD-levyllä raitaväli on $0{,}74\\,\\mu\\text{m}$. Kysy: kumpi levy hajottaa värit laajemmalle? Heijastuvaa lasersädettä ei suunnata silmiin."}
   ]

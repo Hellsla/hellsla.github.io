@@ -14,7 +14,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkista seuraavan kalvon simulaatiossa."},
 
-    {"type": "kokeile", "id": "kierros", "title": "Kierrä kompassia magneetin ympäri", "poster": "fy7-1/bar-field",
+    {"type": "kokeile", "id": "kierros", "title": "Maan kenttä pois, $\\varphi = 90^\\circ$: kierrä kompassia", "poster": "fy7-1/bar-field",
      "notes": "Valitse Maan kenttä: pois ja Suunta φ = 90°. Vedä sitten kompassia magneetin ympäri. Näytä kompassiruudukko."},
 
     {"type": "muistiinpano", "id": "navat", "title": "Magneetin navat", "cols": "c37", "pen": true,
@@ -127,7 +127,7 @@
      "right": [{"fig": "kalvo/incl-sol", "f": false}],
      "notes": "Järkevyys: kenttä on jyrkästi alaspäin, joten pystykomponentti on lähes koko kenttä."},
 
-    {"type": "kokeile", "id": "etaisyys", "title": "Kaksinkertainen etäisyys. Mitä kentälle käy?", "poster": "fy7-1/vector-sum",
+    {"type": "kokeile", "id": "etaisyys", "title": "$r = 10 \\to 20\\,\\text{cm}$. Mitä kentälle käy?", "poster": "fy7-1/vector-sum",
      "notes": "Pyydä ennuste ensin: puolet, neljäsosa vai vähemmän? Pidä Suunta φ = 0° ja muuta Etäisyys r: $10\\,\\text{cm}$ → $20\\,\\text{cm}$. Lue $B_\\text{m}$: $30{,}0 \\to 2{,}9\\,\\mu\\text{T}$."},
 
     {"type": "pohdi", "id": "poikkeama", "title": "Miksi neula ei näytä täsmälleen pohjoiseen?",

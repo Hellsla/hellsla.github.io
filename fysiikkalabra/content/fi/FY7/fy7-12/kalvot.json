@@ -6,7 +6,7 @@
      "keys": ["**Rajakulma** $\\alpha_\\text{r}$", "**Kokonaisheijastuminen**", "**Valokuitu** ja valopulssit"],
      "notes": "Herätä: Itämeren pohjassa kulkee merikaapeli Helsingistä Rostockiin. Mikä pitää valon läpinäkyvän lasikuidun sisällä?"},
 
-    {"type": "kokeile", "id": "laser", "title": "Kasvata laserin kulmaa θ. Milloin valoa vuotaa?", "poster": "fy7-12/fibre",
+    {"type": "kokeile", "id": "laser", "title": "$n_2 = 1{,}46$: kasvata kulmaa $\\theta$. Milloin valoa vuotaa?", "poster": "fy7-12/fibre",
      "notes": "Pidä $n_2 = 1{,}46$ (kuorilasi). Kysy ennuste ennen kuin liikutat kulman $\\theta$ säädintä. Raja on $14^\\circ$:n ja $15^\\circ$:n välissä."},
 
     {"type": "tilanne", "id": "vedesta", "title": "Vedestä ilmaan", "cols": "c46",
@@ -86,7 +86,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testataan seuraavaksi simulaatiolla."},
 
-    {"type": "kokeile", "id": "aine", "title": "Kulma θ = 30°. Vaihda ympäröivää ainetta.", "poster": "fy7-12/fibre",
+    {"type": "kokeile", "id": "aine", "title": "$\\theta = 30^\\circ$: $n_2 = 1{,}00$, $1{,}33$ ja $1{,}46$. Milloin valoa vuotaa?", "poster": "fy7-12/fibre",
      "notes": "Aseta $\\theta = 30^\\circ$. Muuta $n_2$: $1{,}00$ (ilma), $1{,}33$ (vesi), $1{,}46$ (kuorilasi). Milloin valoa alkaa vuotaa?"},
 
     {"type": "teoria", "id": "kulkuaika", "title": "Valopulssin kulkuaika", "cols": "c46", "pen": false,

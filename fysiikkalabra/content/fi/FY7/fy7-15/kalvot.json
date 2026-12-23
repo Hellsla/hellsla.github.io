@@ -56,7 +56,7 @@
   {
    "type": "kokeile",
    "id": "kokeile-kulma",
-   "title": "Kierrä analysaattoria ja seuraa varjostinta",
+   "title": "Kaksi polarisaattoria, $\\theta_1 = 0^\\circ$: kierrä analysaattoria",
    "poster": "fy7-15/graph",
    "notes": "Polarisaattoreita: kaksi. Aseta θ1 = 0° ja säädä analysaattoria (θ3) 0°, 30°, 45°, 60°, 90°. Kierrä lopuksi P1:tä: muuttuuko lukema I1?"
   },

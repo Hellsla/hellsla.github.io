@@ -72,11 +72,11 @@ def turns():
     f.path("M464,%s H530 M464,%s H530" % (n(c), n(d)), "none", INK, 3)
     for x, y in ((70, a), (70, b), (530, c), (530, d)): f.circle(x, y, 7, WHITE, INK, 3)
     f.tex(70, 195, r"U_1", "middle", INK, 42)
-    f.tex(530, 195, r"U_2", "middle", INK, 42)
+    f.tex(558, 195, r"U_2", "middle", INK, 42)
     f.tex(130, 370, r"N_1 = 8", "middle", INK, 36, 190)
     f.tex(470, 370, r"N_2 = 4", "middle", INK, 36, 190)
     f.tex(300, 440, r"\text{joka kierroksessa jännite } u", "middle", INK, 34, 520)
-    return f.svg().replace('viewBox="0 0 600 480"', 'viewBox="30 40 540 425"')
+    return f.svg().replace('viewBox="0 0 600 480"', 'viewBox="30 40 560 425"')
 
 
 def power():

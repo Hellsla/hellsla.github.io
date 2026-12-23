@@ -14,7 +14,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Mallissa molempien käämien säde on $20\\,\\text{mm}$. Tarkista sitten simulaatiolla."},
 
-    {"type": "kokeile", "id": "lataus-sim", "title": "Nosta puhelinta. Mitä kenttäviivoille käy?", "poster": "fy7-16/charger",
+    {"type": "kokeile", "id": "lataus-sim", "title": "$z = 3 \\to 20\\,\\text{mm}$. Mitä kenttäviivoille käy?", "poster": "fy7-16/charger",
      "notes": "Säädä käämien etäisyyttä $z$: $3 \\to 20\\,\\text{mm}$. Säädä sitten lähetinkäämin sädettä $R_1$, kun $z = 20\\,\\text{mm}$."},
 
     {"type": "muistiinpano", "id": "ilmiot", "title": "Kolme laitetta, kaksi ilmiötä", "pen": true, "cols": "c46",

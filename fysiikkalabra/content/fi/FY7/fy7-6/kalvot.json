@@ -145,6 +145,7 @@
        {"p": "Umpinaisessa sydämessä kiertäisivät **suuret pyörrevirrat**, jotka kuumentaisivat sitä."},
        {"p": "Eristetyissä levyissä virrat jäävät **pieniksi**, joten energiaa hukkaantuu vähemmän."}
      ],
-     "right": [{"fig": "fy7-6/core", "crop": "34 2 548 336", "f": false}]}
+     "right": [{"fig": "fy7-6/core", "crop": "34 2 548 336", "f": false}],
+     "notes": "Kuvan virran suunta on hetkeltä, jolloin paperiin suuntautuva kenttä kasvaa."}
   ]
 }

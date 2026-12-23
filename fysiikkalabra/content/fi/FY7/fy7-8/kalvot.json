@@ -87,7 +87,7 @@
      "right": [{"fig": "kalvo/substation-tall", "f": false}],
      "notes": "Järkevyys: jännite laskee, joten ensiössä on enemmän kierroksia ja pienempi virta. Kummankin puolen teho on noin 9,0 MW."},
 
-    {"type": "kokeile", "id": "siirto", "title": "Säädä siirtojännitettä. Mitä häviöteholle tapahtuu?", "poster": "fy7-8/grid",
+    {"type": "kokeile", "id": "siirto", "title": "$U = 400 \\to 200 \\to 100\\,\\text{kV}$. Mitä häviöteholle tapahtuu?", "poster": "fy7-8/grid",
      "notes": "Alussa U = 400 kV, P = 200 MW, johdon pituus 150 km. Kysy ennuste ennen säätöä: 400 kV → 200 kV → 100 kV. Häviöteho on 1,5 → 6,0 → 24 MW."},
 
     {"type": "muistiinpano", "id": "haviot", "title": "Siirtojohdon häviöteho", "cols": "c46", "pen": true,
