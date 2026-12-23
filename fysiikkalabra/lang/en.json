@@ -2425,6 +2425,7 @@
       "vari": "colour"
     },
     "fy7-13": {
+      "values": {"hila": "grating"},
       "raot": "Slits",
       "kaksi": "double slit",
       "yksi": "single slit",
