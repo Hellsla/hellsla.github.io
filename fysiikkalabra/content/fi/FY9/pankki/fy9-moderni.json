@@ -407,7 +407,7 @@
    "ratkaisu": [
     "**Kuvasta:** Suora alkaa vaaka-akselilta taajuudella $f_0 \\approx 5{,}6 \\cdot 10^{14}\\,\\text{Hz}$.",
     "**Periaate:** Rajataajuudella fotonin energia on juuri irrotustyö: $W = hf_0$.",
-    "**Sijoitus:** $W = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5{,}6 \\cdot 10^{14}\\,\\text{Hz} = 2{,}30\\,\\text{eV}$.",
+    "**Sijoitus:** $W = 4{,}136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5{,}6 \\cdot 10^{14}\\,\\text{Hz} = 2{,}32\\,\\text{eV}$.",
     "**Järkevyys:** Alkalimetallien irrotustyö on noin $2 \\ldots 3\\,\\text{eV}$. Tulos sopii tähän."
    ]
   },
@@ -711,14 +711,14 @@
      "feedback": "Unohdit taajuuden tehon $10^{14}$. Taajuusero on $2{,}4 \\cdot 10^{14}\\,\\text{Hz}$, ei $2{,}4\\,\\text{Hz}$."
     },
     {
-     "value": 6.408,
-     "feedback": "Käytit pelkkää toista pistettä. Sovitettu suora ei kulje aivan origon kautta, koska $eU_\\text{k} \\approx hf$ on likimääräinen malli. Vain kulmakerroin antaa $\\dfrac{h}{e}$, ja se saadaan kahden pisteen erotuksesta."
+     "value": 6.269,
+     "feedback": "Käytit vain yhtä pistettä. Sovitettu suora ei kulje aivan origon kautta, koska $eU_\\text{k} \\approx hf$ on likimääräinen malli. Vain kulmakerroin antaa $\\dfrac{h}{e}$, ja se saadaan kahden pisteen erotuksesta."
     }
    ],
    "ratkaisu": [
     "**Kuvasta:** Suoran kulmakerroin on $k = \\dfrac{\\Delta U_\\text{k}}{\\Delta f} = \\dfrac{2{,}80\\,\\text{V} - 1{,}80\\,\\text{V}}{7{,}0 \\cdot 10^{14}\\,\\text{Hz} - 4{,}6 \\cdot 10^{14}\\,\\text{Hz}} = 4{,}17 \\cdot 10^{-15}\\,\\text{V s}$.",
     "**Periaate:** Mallin $eU_\\text{k} \\approx hf$ mukaan $U_\\text{k}$ kasvaa taajuuden mukana kulmakertoimella $k = \\dfrac{h}{e}$, joten $h = ek$. Sovitteen pieni vakiotermi ei vaikuta kulmakertoimeen.",
-    "**Sijoitus:** $h = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4{,}17 \\cdot 10^{-15}\\,\\text{V s} = 6{,}67 \\cdot 10^{-34}\\,\\text{J s}$.",
+    "**Sijoitus:** $h = 1{,}602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4{,}17 \\cdot 10^{-15}\\,\\text{V s} = 6{,}68 \\cdot 10^{-34}\\,\\text{J s}$.",
     "**Järkevyys:** Tulos poikkeaa taulukkoarvosta $6{,}626 \\cdot 10^{-34}\\,\\text{J s}$ alle prosentin. Mittaus onnistui hyvin."
    ]
   },
@@ -954,7 +954,7 @@
    "choices": [
     {
      "text": "Noin $1\\,\\text{m}$",
-     "feedback": "Ytimen ja atomin kokosuhde on $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, ei $100$. Atomi olisi satoja kertoja tätä suurempi."
+     "feedback": "Ytimen ja atomin kokosuhde on $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, ei $100$. Atomi olisi sata kertaa tätä suurempi."
     },
     {
      "text": "Noin $100\\,\\text{m}$",

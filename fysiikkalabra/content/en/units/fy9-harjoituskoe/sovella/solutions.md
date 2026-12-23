@@ -162,7 +162,7 @@ $$ and $\dfrac{\Delta L}{L_0} = \dfrac{-3.62 \cdot 10^{-4}\,\text{m}}{1.31\,\tex
 **Principle:** The nodes and antinodes of the standing wave are set by the ends of the pipe: at a closed end the air cannot move, so there is a node there, and at an open end there is an antinode.
 **Model answer:** The stopped pipe has a node at its closed end and an antinode at its open end, so in the fundamental mode the length of the pipe is only a quarter of a wavelength: $\lambda_1 = 4L$. The fundamental frequency is $f_1 = \tfrac{v}{4L} = \tfrac{343.2\,\text{m/s}}{4 \cdot 1.31\,\text{m}} \approx 65.5\,\text{Hz}$, half the fundamental frequency of the open pipe, so the note is an octave lower.
 
-In addition, a stopped pipe can produce only the odd multiples of the fundamental frequency, $3f_1, 5f_1, \ldots$ ($197\,\text{Hz}$, $328\,\text{Hz}$, …), because there must always be a node at the closed end. An open pipe produces all the multiples. That is why the timbre of the stopped pipe is different: softer and more hollow-sounding.
+In addition, a stopped pipe can produce only the odd multiples of the fundamental frequency, $3f_1, 5f_1, \ldots$ ($196\,\text{Hz}$, $327\,\text{Hz}$, …), because there must always be a node at the closed end. An open pipe produces all the multiples. That is why the timbre of the stopped pipe is different: softer and more hollow-sounding.
 
 ### Yleisiä virheitä
 - In part a a quarter wavelength is used for the open pipe, which makes the frequency $65.5\,\text{Hz}$.

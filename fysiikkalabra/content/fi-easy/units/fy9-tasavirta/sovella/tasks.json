@@ -484,7 +484,7 @@
           "text": "Taskulampun lampun resistanssi on $3{,}6\\,\\Omega$, kun lamppu palaa. Kuinka suuri teho lamppuun siirtyy? Kuinka suuri osa paristojen lähdetehosta $EI$ se on?",
           "hints": [
             "Lamppu ja paristojen sisäinen resistanssi ovat samassa silmukassa. Mikä on silloin piirin kokonaisresistanssi?",
-            "Virta on $I = \\dfrac{E}{R + R_\\text{s}}$. Lampun teho on $P = RI^2$ ja paristojen lähdeteho on $EI$. Osuus on lampun teho jaettuna lähdetehona.",
+            "Virta on $I = \\dfrac{E}{R + R_\\text{s}}$. Lampun teho on $P = RI^2$ ja paristojen lähdeteho on $EI$. Osuus on lampun teho jaettuna lähdeteholla.",
             "Laske ensin virta $I$ b-kohdan arvoilla. Laske sitten lampun teho ja lähdeteho erikseen ja jaa ne."
           ],
           "answer": {

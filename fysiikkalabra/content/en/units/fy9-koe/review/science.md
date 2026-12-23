@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3cdbb20d29217efb
+CONTENT-HASH: f76246cd2d7f0198
 
-Delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); toinen delta f4a2cd24 → 0b27a439; muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
 ## Checked
-- s2 d: graph_read merged into error_sources (2 p) + conclusion (1 p) = 3; matches model answer (intercept about 0.4 ohm, series contact resistance, systematic, slope unchanged).
-- s3 c: new reasonableness criterion (1 p) matches the solution's check (31 425 J / 600 s is about 52 W, tens of watts; P = 1.45 W, 1.5 W). Criteria 1+1+1+1 = 4.
-- s4 c: uncertainty folded into error_sources (2 p) + suggestions (1 p) = 3; 0.001/0.054 = 1.9 %, about 2 %, matches the solution.
-- Part sums equal task points and every task totals 15 (computed from the JSON).
-- Translations are consistent with fi in all three languages.
+- s2 a: kulmakerroin 2,49 Ω/m · 0,2…1,2 m = 0,50…2,99 Ω eli noin 0,5–3 Ω. Kuparilla (1/29) 0,017–0,10 Ω.
+- Kosketusresistanssi on d-kohdan vakiotermi, noin 0,4 Ω; vanha ”selvästi suurempi” ei pitänyt paikkaansa lyhyimmällä langalla. Ratkaisu, pisteytys, periaate ja vihjeet sanovat saman.
+- Muuttuneiden rivien luvut ja väitteet vastaavat suomenkielistä lähdettä.
+- Toinen delta: s2 a: ”suurempi kuin kosketusresistanssi” pitää paikkansa koko välillä: lyhinkin lanka 0,50 Ω > vakiotermi noin 0,4 Ω. ”Selvästi suurempi” koskee vain mittarin erotuskykyä (0,01 Ω). Ratkaisu ja pisteytys sanovat saman.

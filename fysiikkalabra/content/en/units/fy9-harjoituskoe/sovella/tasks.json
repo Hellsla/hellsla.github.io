@@ -1274,7 +1274,7 @@
           "id": "a",
           "kind": "graph",
           "points": 6,
-          "text": "Present the measurements as a graph and fit a model to them.",
+          "text": "Present the measurements as a graph and fit a model to them. Extend the model on the graph to a depth of $6.0\\,\\text{km}$ and state what the constants of the fit mean.",
           "criteria": [
             {
               "key": "graph_axes",
