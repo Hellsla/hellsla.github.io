@@ -3,6 +3,7 @@
   "calc": {"rum_r": "0.46/2", "wheel_r": "40/2", "wheel_T": "2*pi*40/2/0.35", "wheel_C": "2*pi*40/2"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY5 · luku 3", "fig": "kalvo/title",
+   "cover": {"img": "pics/fy5/playground-carousel.webp", "alt": "Punainen leikkipuiston karuselli.", "credit": "Kuva: Reda Kerbouche, CC BY-SA 4.0"},
      "keys": ["Nopeus radan **tangentin** suuntaan", "Kierrosaika $T$ ja pyörimistaajuus $f$", "Ratanopeus $v$"],
      "notes": "Paljasta nuolet yksi kerrallaan: nopeus, voima, kiihtyvyys. Kysy joka kerta ensin, mihin suuntaan nuoli osoittaa."},
 
@@ -54,14 +55,14 @@
 
     {"type": "muistiinpano", "id": "ratanopeus", "title": "Kierrosaika ja ratanopeus",
      "left": [
-       {"p": "**Kierrosaika** $T$ on yhden kierroksen aika.", "f": false},
+       {"p": "**Kierrosaika** $T$ (luvun nimessä *jaksonaika*) on yhden kierroksen aika.", "f": false},
        {"p": "**Pyörimistaajuus** kertoo kierrosten määrän aikayksikössä:"},
        {"math": "f = \\frac{1}{T}", "f": "f1"},
        {"p": "Yhdellä kierroksella kuljetaan kehän pituus $2\\pi r$ ajassa $T$:"},
-       {"math": "\\qv{v} = \\frac{2\\pi r}{T} = 2\\pi r f", "f": "f2"},
+       {"math": "\\qv{v} = \\frac{2\\pi r}{T} = 2\\pi r f", "main": true, "f": "f2"},
        {"symbols": [["$\\qv{v}$", "ratanopeus ($\\text{m/s}$)"], ["$r$", "radan säde ($\\text{m}$)"], ["$T$", "kierrosaika ($\\text{s}$)"], ["$f$", "pyörimistaajuus ($\\tfrac{1}{\\text{s}}$)"]], "f": "f2"}
      ],
-     "right": [{"fig": "fy5-3/two-radii", "f": "f2"}]},
+     "right": [{"fig": "fy5-3/two-radii", "crop": "74 30 494 322", "f": "f2"}]},
 
     {"type": "pohdi", "id": "reunalla", "title": "Eetu keskellä, Aino reunalla: kumman ratanopeus on suurempi?",
      "left": [
@@ -82,11 +83,11 @@
 
     {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: linkoava pesukone", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
-       {"p": "$d = 46\\,\\text{cm} = 0{,}46\\,\\text{m}$, $\\ f = 1200\\,\\tfrac{1}{\\text{min}} = \\dfrac{1200}{60\\,\\text{s}} = 20\\,\\tfrac{1}{\\text{s}}$", "f": false},
+       {"p": "$d = 46\\,\\text{cm} = 0{,}46\\,\\text{m}$", "f": false}, {"p": "$f = 1200\\,\\tfrac{1}{\\text{min}} = \\dfrac{1200}{60\\,\\text{s}} = 20\\,\\tfrac{1}{\\text{s}}$", "f": false},
        {"h": "a) Kierrosaika on taajuuden käänteisluku"},
        {"math": "T = \\frac{1}{f} = \\frac{1}{20\\,\\tfrac{1}{\\text{s}}} = {n:ex-T:2}\\,\\text{s}"},
        {"h": "b) Sukka on tasaisessa ympyräliikkeessä"},
-       {"math": "\\qv{v} = 2\\pi r f, \\quad r = \\tfrac{d}{2} \\;\\Rightarrow\\; \\qv{v} = \\pi d f"},
+       {"math": "\\qv{v} = 2\\pi r f, \\quad r = \\tfrac{d}{2} \\;\\Rightarrow\\; \\qv{v} = \\pi d f", "main": true},
        {"math": "\\qv{v} = \\pi \\cdot 0{,}46\\,\\text{m} \\cdot 20\\,\\tfrac{1}{\\text{s}} = {n:ex-v:3}\\,\\text{m/s}"},
        {"answer": "$T = {n:ex-T:2}\\,\\text{s}$ ja $\\qv{v} \\approx {n:ex-v:2}\\,\\text{m/s}$"}
      ],

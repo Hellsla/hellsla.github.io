@@ -28,7 +28,7 @@ KINDS = {"title": ("", "", True), "kokeile": ("kokeile", "Kokeile", False), "enn
 PEN_NAME = "Kirjoita vihkoon"
 ICONS = {
     # the pen: a tilted fountain pen with its nib, drawn here (no emoji)
-    "pen": '<path d="M27 3 L37 13 L17 33 L7 33 L7 23 Z" fill="currentColor"/><path d="M7 33 L4 37 L11 36 Z" fill="currentColor"/><path d="M22 9 L31 18" stroke="var(--surface)" stroke-width="2.4" fill="none"/><path d="M9 31 L16 24" stroke="var(--surface)" stroke-width="2" fill="none"/><circle cx="17" cy="23" r="2.2" fill="var(--surface)"/>',
+    "pen": '<g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g>',
     "kokeile": '<circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/>',
     "ennusta": '<circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/>',
     "muisti": '<path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
@@ -105,6 +105,7 @@ class Figures:
 
 
 INLINE = re.compile(r"\*\*(.+?)\*\*")
+ITALIC = re.compile(r"(?<![\*\w])\*(\w+)\*(?![\*\w])")
 
 
 GLUED = re.compile(r"(\$[^$]+\$(?:[:;,.!?][^\s<]*)+)")   # a formula keeps its punctuation or case ending on its line
@@ -112,7 +113,7 @@ GLUED = re.compile(r"(\$[^$]+\$(?:[:;,.!?][^\s<]*)+)")   # a formula keeps its p
 
 def md(text):
     """Text with $…$ maths and **bold**; the rest is escaped (maths is typeset in the page by KaTeX)."""
-    return GLUED.sub(r'<span class="nw">\1</span>', INLINE.sub(r"<b>\1</b>", html.escape(text, quote=False)))
+    return GLUED.sub(r'<span class="nw">\1</span>', ITALIC.sub(r"<i>\1</i>", INLINE.sub(r"<b>\1</b>", html.escape(text, quote=False))))
 
 
 def f_attr(b, default=True):
@@ -127,11 +128,11 @@ def block(b, figs, in_list=False):
     add = lambda cls: (at.replace('class="f', f'class="{cls} f') if at else f' class="{cls}"')
     if "p" in b: return f"<p{at}>{md(b['p'])}</p>"
     if "h" in b: return f'<p{add("h")}>{md(b["h"])}</p>'
-    if "math" in b: return f'<div{add("math")}>$${html.escape(b["math"], quote=False)}$$</div>'
+    if "math" in b: return f'<div{add("math main" if b.get("main") else "math")}>$${html.escape(b["math"], quote=False)}$$</div>'
     if "answer" in b: return f'<div{add("ans")}><span class="ans-l">Vastaus</span> <span class="ul2">{md(b["answer"])}</span></div>'
     if "symbols" in b: return f'<dl{add("sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v)}</dd></div>" for k, v in b["symbols"]) + "</dl>"
     if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
-    if "fig" in b: return f'<figure{add("fig")}>{figs(b["fig"])}</figure>'
+    if "fig" in b: return f'<figure{add("fig")}>{re.sub(r'viewBox="[^"]*"', 'viewBox="' + b["crop"] + '"', figs(b["fig"]), count=1) if "crop" in b else figs(b["fig"])}</figure>'
     if "img" in b: return f'<figure{add("fig photo")}><img src="../{html.escape(b["img"])}" alt="{html.escape(b["alt"])}"></figure>'
     if "options" in b:
         out = []
@@ -140,6 +141,30 @@ def block(b, figs, in_list=False):
             out.append(f'<li{right}><span class="opt-k">{"ABCD"[i]}</span>{figs(o["fig"])}</li>')
         return '<ol class="opts">' + "".join(out) + "</ol>"
     raise ValueError(f"unknown block {sorted(b)}")
+
+
+STEP = re.compile(r"^([a-z])\) ")
+
+
+def stack(blocks, figs):
+    """A column; a subheading "a) …" opens a step that holds what follows it up to the next step or the answer."""
+    out, open_step = [], False
+    for b in blocks:
+        m = STEP.match(b.get("h", ""))
+        if open_step and (m or "answer" in b): out.append("</div>"); open_step = False
+        if m:
+            out.append(f'<div class="step"><span class="sk" aria-hidden="true">{m[1]}</span>'); open_step = True
+            b = {**b, "h": b["h"][m.end():]}
+        out.append(block(b, figs))
+    return "".join(out) + ("</div>" if open_step else "")
+
+
+def cover(s):
+    """The title's photograph (shown only by the style that uses it), with its licence."""
+    c = s.get("cover")
+    if not c: return ""
+    return (f'<figure class="cover"><img src="../{html.escape(c["img"])}" alt="{html.escape(c["alt"])}">'
+            f'<figcaption>{html.escape(c["credit"])}</figcaption></figure>')
 
 
 def slide(n, s, figs, deck):
@@ -154,14 +179,14 @@ def slide(n, s, figs, deck):
         keys = "".join(f"<li>{md(k)}</li>" for k in s["keys"])
         return (f'<section class="slide dark k-title" id="{sid}"><div class="title-grid"><div><p class="eyebrow">{md(s["eyebrow"])}</p>'
                 f'<h1>{md(deck["title"])}</h1><ul class="keys">{keys}</ul><p class="penline">{icon("pen", PEN_NAME)}<span>= {PEN_NAME.lower()}</span></p></div>'
-                f'<figure class="fig">{figs(s["fig"])}</figure></div>{notes}</section>')
+                f'<figure class="fig">{figs(s["fig"])}</figure>{cover(s)}</div>{notes}</section>')
     if kind == "kokeile":
         head = (f'<header class="kh"><span class="badge">{icon("kokeile")}{html.escape(name)}</span>' + (f"<h2>{md(s['title'])}</h2>" if s.get("title") else f'<h2 class="vh">Simulaatio</h2>') + "</header>")
         src = f'{deck["id"]}-sim.html'
         return (f'<section class="slide k-kokeile{"" if s.get("title") else " bare"}" id="{sid}">{head}<div class="simbox">'
                 f'<figure class="poster-fig">{figs(s["poster"])}</figure><iframe data-src="{src}" title="{html.escape(s.get("title") or "Simulaatio")}"></iframe></div>{notes}</section>')
-    left = "".join(block(b, figs) for b in s.get("left", []))
-    right = "".join(block(b, figs) for b in s.get("right", []))
+    left = stack(s.get("left", []), figs)
+    right = stack(s.get("right", []), figs)
     cols = f'<div class="cols {s.get("cols", "")}"><div class="stack">{left}</div>' + (f'<div class="stack side">{right}</div>' if right else "") + "</div>"
     if not right: cols = f'<div class="stack one">{left}</div>'
     head = (f'<header class="bh"><span class="badge">{icon(cls if cls in ICONS else "muisti")}{html.escape(name)}</span><h2>{md(s["title"])}</h2>{pen_svg}</header>')

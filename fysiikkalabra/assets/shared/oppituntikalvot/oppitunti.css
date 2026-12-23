@@ -32,9 +32,9 @@
 .slide p{margin:0 0 .3em;line-height:1.28}
 .h{font:700 .92em/1.2 var(--sans);color:var(--c);margin:.25em 0 0!important}
 .math{margin:0}
-.sym{margin:.1em 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 .8em;font-size:.9em}
+.sym{margin:.1em 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 .8em;font-size:.95em}
 .sym div{display:flex;gap:.45em;align-items:baseline}.sym dt{font-weight:700}.sym dd{margin:0}
-.ans{margin-top:.2em;font-weight:700}.ans-l{font:800 .74em/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-right:.5em}
+.ans{margin-top:.2em;font-weight:700}.ans-l{font:800 .82em/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-right:.5em}
 .ul2{text-decoration:underline double var(--c);text-underline-offset:.28em;text-decoration-thickness:.07em}
 .ul2 .katex{border-bottom:.14em double var(--c);padding-bottom:.08em}
 /* pictures sit on light paper whatever the theme: their labels are dark ink */
@@ -97,3 +97,14 @@
 
 .notes{display:none}
 .nw{white-space:nowrap}
+@media (max-width:759px){
+ .bh{flex-wrap:wrap}.bh h2{flex:1 0 100%}
+}
+.cover{display:none}
+.ul2{text-decoration:none}
+.step{position:relative;padding-left:1.7em;display:flex;flex-direction:column;gap:.3em}
+.step::before{content:"";position:absolute;left:.6em;top:1.5em;bottom:.1em;width:.09em;background:var(--c);opacity:.45}
+.sk{position:absolute;left:0;top:0;width:1.35em;height:1.35em;border-radius:50%;background:var(--c);color:var(--surface);font:800 .9em/1.5em var(--sans);text-align:center}
+.step .h{margin:0!important}
+.js .f{transition:opacity .2s ease}
+@media (prefers-reduced-motion:reduce){.js .f{transition:none}}

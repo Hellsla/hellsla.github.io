@@ -1,6 +1,7 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures and
 force diagrams (scripts/fbd.py): velocity blue, force red, acceleration orange; path and radius ink or muted."""
 import math
+import re
 from figlib import Fig, INK, MUTED, WHITE, RULE, ICE, ICE_EDGE, IRON, METAL_EDGE, ALUMINIUM, SAND, SAND_LIGHT, GOOD_LIGHT, COLD_LIGHT, n
 from fbd import FBD, FORCE, VELOCITY, ACCEL
 
@@ -20,14 +21,19 @@ def step(f, key, draw):
     f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
 
 
+def crop(svg, x, y, w, h):
+    """The same drawing with less empty paper around it, so it stands larger on the slide."""
+    return re.sub(r'viewBox="[^"]*"', f'viewBox="{x} {y} {w} {h}"', svg, count=1)
+
+
 def title():
-    f = Fig("kal-title", 460, "Kappale ympyräradalla: nopeus tangentin suuntaan, kokonaisvoima ja kiihtyvyys kohti keskipistettä.", size=34)
+    f = Fig("kal-title", 460, "Kappale ympyräradalla: nopeus tangentin suuntaan, kokonaisvoima ja kiihtyvyys kohti keskipistettä.", size=28)
     cx, cy, R = 250, 250, 165
     circle_path(f, cx, cy, R)
     f.circle(cx, cy, 7, INK)
     px, py = pos(cx, cy, R, 30)
     f.line(cx, cy, px, py, MUTED, 2.5)
-    f.tex(cx + 0.36 * (px - cx) - 8, cy + 0.36 * (py - cy) - 28, "r", "middle")
+    f.tex(cx + 28, cy - 42, "r", "middle")
     f.circle(px, py, 17, INK)
     ux, uy = -math.sin(math.radians(30)), -math.cos(math.radians(30))
     def v():
@@ -43,7 +49,7 @@ def title():
         f.arrow(ox, oy, ox + 108 * inx, oy + 108 * iny, ACCEL, 6, 22)
         f.tex(ox + 108 * inx + 4, oy + 108 * iny + 34, r"\overline{a}", "middle", ACCEL, 46)
     step(f, "v", v); step(f, "F", F); step(f, "a", a)
-    return f.svg()
+    return crop(f.svg(), 70, 22, 372, 400)
 
 
 def _top_puck(f, cx, cy, R, deg, v_len=115):
@@ -136,6 +142,8 @@ def _drum(f, cx, cy, R):
     # the sock pressed against the wall at the right
     sx, sy = pos(cx, cy, R - 18, 0)
     f.path(f"M{n(sx - 10)},{n(sy - 40)} h22 v46 q0,20 -26,22 q-20,0 -18,-18 q2,-10 22,-10 Z", "#c0563a", INK, 2.5)
+    f.rect(sx - 8.5, sy - 38, 19, 9, "#e08a6c", "#e08a6c", 0, 2)
+    f.circle(cx, cy, R - 6, "none", "#dde1e6", 9)
     return sx, sy
 
 
@@ -156,9 +164,10 @@ def drum_v():
     sx, sy = _drum(f, cx, cy, R)
     f.line(cx, cy, sx, sy, INK, 2.5)
     f.tex(cx + 66, cy - 30, "r", "middle", INK, 40)
-    f.arrow(sx + 2, sy - 42, sx + 2, sy - 175, VELOCITY, 7, 22)
-    f.tex(sx + 24, sy - 150, r"\overline{v}", "start", VELOCITY, 46)
-    return f.svg()
+    f.arrow(sx, sy, sx, sy - 170, VELOCITY, 7, 22)
+    f.circle(sx, sy, 6, INK)
+    f.tex(sx + 18, sy - 146, r"\overline{v}", "start", VELOCITY, 46)
+    return crop(f.svg(), 92, 40, 376, 362)
 
 
 def wheel():
