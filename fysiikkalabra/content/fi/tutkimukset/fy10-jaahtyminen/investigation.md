@@ -152,7 +152,7 @@ Voit käyttää esimerkiksi tällaista taulukkoa. Jos anturi tallentaa satoja lu
 | | | | |
 | | | | |
 
-Kaada kuuma vesi astiaan, aseta anturi paikalleen ja odota hetki, että anturi ja astia ovat lämmenneet veden lämpöisiksi, ennen kuin aloitat ajanoton. Aivan ensimmäisten lukemien aikana lämpötila laskee nopeasti myös siksi, että vesi lämmittää astiaa ja anturia.
+Sekoita kuumaan veteen viileää vettä niin, että lämpötila on hieman yli $60\,{}^\circ\text{C}$. Kaada vesi astiaan, aseta anturi paikalleen ja odota hetki, että anturi ja astia ovat lämmenneet veden lämpöisiksi, ennen kuin aloitat ajanoton. Aivan ensimmäisten lukemien aikana lämpötila laskee nopeasti myös siksi, että vesi lämmittää astiaa ja anturia.
 :::
 
 Muista mittausepävarmuus: kirjaa, kuinka tarkasti mittarit näyttävät lämpötilan, ja mittaa huoneen lämpötila sekä mittauksen alussa että lopussa. [[apua:fy1-3|Mittausepävarmuuden arvioiminen]]

@@ -64,7 +64,7 @@ Tutkimuksessa *Putoamiskiihtyvyyden määrittäminen heilurin avulla* lasket jak
   <foreignObject x="40" y="68.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{esimerkkiarvoja}$</div></foreignObject>
 </svg>
 
-6. **Kirjoita vakio lukuna.** Lausekkeessa ei voi käyttää muuttuvia parametreja, kuten $A$ tai $B$, joten kirjoita vakio lukuarvona. Esimerkiksi painon $G = mg$ lauseke on `"m"*9.81`, kun massa on kilogrammoina. Jos ohjelma ei hyväksy desimaalipistettä, kokeile pilkkua. Trigonometriset funktiot käyttävät radiaaneja, joten muunna asteina mitattu kulma ensin radiaaneiksi.
+6. **Kirjoita vakio lukuna.** Lausekkeessa ei voi käyttää muuttuvia parametreja, kuten $A$ tai $B$, joten kirjoita vakio lukuarvona. Esimerkiksi painon $G = mg$ lauseke on `"m"*9.81`, kun massa on kilogrammoina. Jos ohjelma ei hyväksy desimaalipistettä, kokeile pilkkua. Trigonometriset funktiot käyttävät radiaaneja, joten muunna asteina mitattu kulma ensin radiaaneiksi kertomalla se luvulla $\tfrac{\pi}{180^\circ}$. Jos kulmasarakkeen nimi on `a` ja kulmat ovat asteina, sinin lauseke on `sin("a"*3.14159/180)`. Tarkista: kulman $30^\circ$ sini on $0{,}5$.
 
 7. **Laske muutos ja kertyvä summa.** Lauseke `delta("x")` antaa rivin arvon ja edellisen rivin arvon erotuksen, joten ensimmäinen rivi jää tyhjäksi. Lauseke `sum("x")` laskee sarakkeen arvot yhteen ensimmäisestä rivistä nykyiseen riviin asti eli antaa kertyvän summan.
 
@@ -83,7 +83,7 @@ Tutkimuksessa *Putoamiskiihtyvyyden määrittäminen heilurin avulla* lasket jak
 ## Tavallisimmat virheet
 
 - **Sarakkeen nimi on lausekkeessa väärin.** Lauseke antaa virheilmoituksen tai tyhjän sarakkeen. Kirjoita nimi lainausmerkkeihin täsmälleen kuten sarakkeen otsikossa.
-- **Liitetyt luvut eivät ole lukuja.** Pisteet eivät näy kuvaajassa, tai sarake on tyhjä. Syy on yleensä desimaalierotin: CSV-tiedostossa se on usein piste.
+- **Liitetyt luvut eivät ole lukuja.** Pisteet eivät näy kuvaajassa, tai sarake on tyhjä. Syy on yleensä desimaalierotin: CSV-tiedostossa se on usein piste. Kokeile yhdellä luvulla, hyväksyykö taulukko pisteen vai pilkun, ja vaihda erotin kaikkiin lukuihin ennen liittämistä.
 - **Lasketulla sarakkeella ei ole yksikköä.** Akselin otsikosta puuttuu yksikkö. Anna yksikkö sarakkeen valikon kohdassa **Sarakkeen ominaisuudet**.
 - **Kulma on lausekkeessa asteina.** Sinin tai kosinin arvot ovat järjettömiä. Muunna kulma radiaaneiksi.
 - **Mitatut arvot on korvattu lasketuilla.** Laskua ei voi enää tarkistaa. Pidä mitatut arvot omissa sarakkeissaan.
