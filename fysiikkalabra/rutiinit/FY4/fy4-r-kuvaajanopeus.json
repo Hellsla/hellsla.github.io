@@ -1,0 +1,570 @@
+{
+ "v": 1,
+ "id": "fy4-r-kuvaajanopeus",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-1",
+  "fy4-12"
+ ],
+ "taito": "kuvaajanopeus",
+ "siemen": 20261401,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "paikka",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-nopeuskuvaaja.webp",
+   "muuttujat": {
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "t": [
+       "11.0",
+       "30.0"
+      ],
+      "v": [
+       "6.00",
+       "6.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v * t",
+    "yksikko": "m",
+    "sn": "t",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-ruutu",
+     "kaava": "10 * t"
+    },
+    {
+     "id": "kv-loppupiste",
+     "kaava": "60"
+    }
+   ]
+  },
+  {
+   "id": "hetki",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-nopeuskuvaaja.webp",
+   "muuttujat": {
+    "x": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "x0": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "x": [
+       "1.00",
+       "18.0"
+      ],
+      "x0": [
+       "40.0",
+       "40.0"
+      ],
+      "v": [
+       "2.00",
+       "2.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(x0 - x) / v",
+    "yksikko": "s",
+    "sn": "x",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-alkupaikka",
+     "kaava": "x / v"
+    },
+    {
+     "id": "kv-ruutunopeus",
+     "kaava": "(x0 - x) / 10"
+    },
+    {
+     "id": "kv-merkki",
+     "kaava": "(x0 + x) / v"
+    }
+   ]
+  },
+  {
+   "id": "paikka2",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-nopeuskuvaaja2.webp",
+   "muuttujat": {
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    },
+    "x0": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "t": [
+       "14.0",
+       "30.0"
+      ],
+      "x0": [
+       "10.0",
+       "10.0"
+      ],
+      "v": [
+       "4.00",
+       "4.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "x0 + v * t",
+    "yksikko": "m",
+    "sn": "t",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-ei-alkupaikkaa",
+     "kaava": "v * t"
+    },
+    {
+     "id": "kv-suhde",
+     "kaava": "5 * t"
+    },
+    {
+     "id": "kv-loppupiste",
+     "kaava": "50"
+    }
+   ]
+  },
+  {
+   "id": "hetki2",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-nopeuskuvaaja2.webp",
+   "muuttujat": {
+    "x": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "x0": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "x": [
+       "5.00",
+       "38.0"
+      ],
+      "x0": [
+       "70.0",
+       "70.0"
+      ],
+      "v": [
+       "3.00",
+       "3.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(x0 - x) / v",
+    "yksikko": "s",
+    "sn": "x",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-alkupaikka",
+     "kaava": "x / v"
+    },
+    {
+     "id": "kv-ruutunopeus",
+     "kaava": "(x0 - x) / 10"
+    },
+    {
+     "id": "kv-merkki",
+     "kaava": "(x0 + x) / v"
+    }
+   ]
+  },
+  {
+   "id": "paikka3",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-nopeuskuvaaja3.webp",
+   "muuttujat": {
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    },
+    "x0": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "t": [
+       "14.0",
+       "30.0"
+      ],
+      "x0": [
+       "20.0",
+       "20.0"
+      ],
+      "v": [
+       "8.00",
+       "8.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "x0 + v * t",
+    "yksikko": "m",
+    "sn": "t",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-ei-alkupaikkaa",
+     "kaava": "v * t"
+    },
+    {
+     "id": "kv-suhde",
+     "kaava": "10 * t"
+    },
+    {
+     "id": "kv-loppupiste",
+     "kaava": "100"
+    }
+   ]
+  },
+  {
+   "id": "hetki3",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-nopeuskuvaaja3.webp",
+   "muuttujat": {
+    "x": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "x0": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "x": [
+       "5.00",
+       "29.0"
+      ],
+      "x0": [
+       "100",
+       "100"
+      ],
+      "v": [
+       "7.00",
+       "7.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "(x0 - x) / v",
+    "yksikko": "s",
+    "sn": "x",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-alkupaikka",
+     "kaava": "x / v"
+    },
+    {
+     "id": "kv-ruutunopeus",
+     "kaava": "(x0 - x) / 10"
+    },
+    {
+     "id": "kv-merkki",
+     "kaava": "(x0 + x) / v"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "paikka",
+   "syote": {
+    "t": "15.0",
+    "v": "6.00"
+   },
+   "vastaus": "90.0"
+  },
+  {
+   "variantti": "paikka",
+   "syote": {
+    "t": "11.0",
+    "v": "6.00"
+   },
+   "vastaus": "66.0"
+  },
+  {
+   "variantti": "paikka",
+   "syote": {
+    "t": "30.0",
+    "v": "6.00"
+   },
+   "vastaus": "180"
+  },
+  {
+   "variantti": "paikka",
+   "syote": {
+    "t": "16.8",
+    "v": "6.00"
+   },
+   "vastaus": "101"
+  },
+  {
+   "variantti": "hetki",
+   "syote": {
+    "x": "10.0",
+    "x0": "40.0",
+    "v": "2.00"
+   },
+   "vastaus": "15.0"
+  },
+  {
+   "variantti": "hetki",
+   "syote": {
+    "x": "1.00",
+    "x0": "40.0",
+    "v": "2.00"
+   },
+   "vastaus": "19.5"
+  },
+  {
+   "variantti": "hetki",
+   "syote": {
+    "x": "18.0",
+    "x0": "40.0",
+    "v": "2.00"
+   },
+   "vastaus": "11.0"
+  },
+  {
+   "variantti": "hetki",
+   "syote": {
+    "x": "3.29",
+    "x0": "40.0",
+    "v": "2.00"
+   },
+   "vastaus": "18.4"
+  },
+  {
+   "variantti": "paikka2",
+   "syote": {
+    "t": "15.0",
+    "x0": "10.0",
+    "v": "4.00"
+   },
+   "vastaus": "70.0"
+  },
+  {
+   "variantti": "paikka2",
+   "syote": {
+    "t": "14.2",
+    "x0": "10.0",
+    "v": "4.00"
+   },
+   "vastaus": "66.8"
+  },
+  {
+   "variantti": "paikka2",
+   "syote": {
+    "t": "30.0",
+    "x0": "10.0",
+    "v": "4.00"
+   },
+   "vastaus": "130"
+  },
+  {
+   "variantti": "paikka2",
+   "syote": {
+    "t": "17.3",
+    "x0": "10.0",
+    "v": "4.00"
+   },
+   "vastaus": "79.2"
+  },
+  {
+   "variantti": "hetki2",
+   "syote": {
+    "x": "10.0",
+    "x0": "70.0",
+    "v": "3.00"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "hetki2",
+   "syote": {
+    "x": "5.00",
+    "x0": "70.0",
+    "v": "3.00"
+   },
+   "vastaus": "21.7"
+  },
+  {
+   "variantti": "hetki2",
+   "syote": {
+    "x": "38.0",
+    "x0": "70.0",
+    "v": "3.00"
+   },
+   "vastaus": "10.7"
+  },
+  {
+   "variantti": "hetki2",
+   "syote": {
+    "x": "22.4",
+    "x0": "70.0",
+    "v": "3.00"
+   },
+   "vastaus": "15.9"
+  },
+  {
+   "variantti": "paikka3",
+   "syote": {
+    "t": "15.0",
+    "x0": "20.0",
+    "v": "8.00"
+   },
+   "vastaus": "140"
+  },
+  {
+   "variantti": "paikka3",
+   "syote": {
+    "t": "14.2",
+    "x0": "20.0",
+    "v": "8.00"
+   },
+   "vastaus": "134"
+  },
+  {
+   "variantti": "paikka3",
+   "syote": {
+    "t": "30.0",
+    "x0": "20.0",
+    "v": "8.00"
+   },
+   "vastaus": "260"
+  },
+  {
+   "variantti": "paikka3",
+   "syote": {
+    "t": "17.4",
+    "x0": "20.0",
+    "v": "8.00"
+   },
+   "vastaus": "159"
+  },
+  {
+   "variantti": "hetki3",
+   "syote": {
+    "x": "10.0",
+    "x0": "100",
+    "v": "7.00"
+   },
+   "vastaus": "12.9"
+  },
+  {
+   "variantti": "hetki3",
+   "syote": {
+    "x": "5.00",
+    "x0": "100",
+    "v": "7.00"
+   },
+   "vastaus": "13.6"
+  },
+  {
+   "variantti": "hetki3",
+   "syote": {
+    "x": "29.0",
+    "x0": "100",
+    "v": "7.00"
+   },
+   "vastaus": "10.1"
+  },
+  {
+   "variantti": "hetki3",
+   "syote": {
+    "x": "7.45",
+    "x0": "100",
+    "v": "7.00"
+   },
+   "vastaus": "13.2"
+  }
+ ]
+}

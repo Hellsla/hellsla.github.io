@@ -84,95 +84,89 @@ def hero():
     return f.svg()
 
 
-# ---- the recognition chart (scripts/tunnistuskaavio.py: the card, the two layouts and the picture kit, the same in every
-# FY9 unit; work queue 44.7 and 60). A picture is drawn in 144 x 74 local units: symbols only (no words), vectors with an
-# overline, and a quantity is always named by its label, never by its colour alone.
+# ---- the icons of the recognition chart (work queue 67.3; teacher 2026-12-06, B 300 and B 301): scripts/tunnistuskaavio.py ----
+# An icon is drawn straight into 64 x 64 units with the kit of tunnistuskaavio.py: four colours (G outlines and letters,
+# O the acting quantity, L the matter, Q the secondary), symbols only, and every coloured mark has its symbol beside it.
+import math
 import tunnistuskaavio as K
-from tunnistuskaavio import t as _t, arr as _arr
-from fbd import FORCE
+from tunnistuskaavio import G, O, L, Q, it, iarr, iline, idots, idim, iaxes
 
 
-def _la_block(f, x, y, w, h, fill=SAND_LIGHT): f.rect(x, y, w, h, fill, "#a97a35", 2, 3)
-
-
-def _la_therm(f, x, y0=10, y1=52, level=0.6):
-    f.rect(x - 4, y0, 8, y1 - y0, WHITE, INK, 2, 4); f.circle(x, y1 + 4, 7, FORCE, INK, 2)
-    f.rect(x - 2, y1 - (y1 - y0) * level, 4, (y1 - y0) * level, FORCE, None, 0)
+def _la_therm(f, x, y0=18, y1=46):
+    """A thermometer: the tube, the bulb and the column."""
+    f.path(f"M{n(x - 3.5)},{y0} a3.5,3.5 0 0 1 7,0 V{y1} a6,6 0 1 1 -7,0 Z", L, G, 1.5)
+    f.add(f'<path d="M{n(x)},{y0 + 9} V{y1 + 4}" fill="none" stroke="{O}" stroke-width="2.5" stroke-linecap="round"/>'); f.circle(x, y1 + 5, 3, O, None)
 
 
 def _la_lampeneminen(f):
-    _la_block(f, 44, 26, 40, 28); _t(f, 64, 40, r"m", INK, "middle", 8)
-    _arr(f, 6, 40, 40, 40, HEAT, "force"); _t(f, 22, 28, r"Q", HEAT, "middle", 8)
-    _la_therm(f, 112)
-    _t(f, 126, 32, r"\Delta T", INK, "start", 20)
+    f.rect(18, 24, 24, 22, L, G, 1.5, 2); it(f, 30, 35, r"m")
+    iarr(f, 1, 35, 16, 35); it(f, 8, 24, r"Q")
+    _la_therm(f, 52); it(f, 52, 7, r"\Delta T")
 
 
 def _la_sulaminen(f):
-    f.rect(16, 24, 30, 30, "#d0ebff", INK, 2, 3); f.line(22, 32, 30, 28, WHITE, 2, cap="round")
-    _arr(f, 52, 40, 76, 40, HEAT, "force"); _t(f, 64, 28, r"Q", HEAT, "middle", 8)
-    f.path("M84,54 Q100,40 122,48 Q136,52 128,56 L88,58 Z", "#a5d8ff", INK, 2)
-    _t(f, 32, 62, r"m", INK, "middle", 8)
+    f.rect(17, 20, 22, 22, L, G, 1.5, 3); iline(f, "M22,28 L28,24", Q, 1.5); it(f, 28, 33, r"m")
+    iarr(f, 1, 31, 15, 31); it(f, 8, 20, r"Q")
+    f.path("M24,54 Q34,44 46,50 Q62,52 60,57 L28,58 Z", L, G, 1.5)
+    iarr(f, 43, 34, 51, 45, Q)
 
 
 def _la_kiehuminen(f):
-    f.path("M30,26 L30,58 L96,58 L96,26", "none", INK, 2.5)
-    f.rect(31, 36, 64, 21, "#cfe5f5", None, 0); f.line(30, 36, 96, 36, COLD, 2)
-    for x, y in ((48, 48), (62, 50), (78, 46)): f.circle(x, y, 2.5, WHITE, COLD, 1.5)
-    for x in (46, 64, 82): f.path(f"M{x},22 q-4,-5 0,-10 q4,-5 0,-10", "none", MUTED, 2)
-    _arr(f, 112, 64, 112, 38, HEAT, "force"); _t(f, 124, 52, r"Q", HEAT, "start", 8)
+    f.rect(13, 27, 36, 17, L)
+    iline(f, "M13,27 H49", Q)
+    iline(f, "M12,20 V45 H50 V20")
+    for x, y in ((22, 38), (33, 34), (42, 39)): f.circle(x, y, 2.4, "#ffffff", G, 1.2)
+    for x in (21, 31, 41): iline(f, f"M{x},18 q-4,-4 0,-8 q4,-4 0,-8", Q, 1.5)
+    iarr(f, 31, 63, 31, 47); it(f, 42, 55, r"Q")
 
 
 def _la_tasapaino(f):
-    f.rect(26, 4, 92, 50, "none", INK, 3, 4); f.rect(32, 10, 80, 38, "none", MUTED, 1.5, 3)
-    f.rect(40, 18, 24, 24, "#ffc9c9", INK, 2, 3); f.rect(80, 18, 24, 24, "#d0ebff", INK, 2, 3)
-    _arr(f, 66, 30, 78, 30, HEAT, "force")
-    _t(f, 52, 66, r"Q_\text{l}", INK, "middle", 14); _t(f, 92, 66, r"Q_\text{v}", INK, "middle", 14)
+    f.rect(2, 8, 60, 38, "none", G, 1.5, 5); f.rect(6, 12, 52, 30, "none", Q, 1.2, 3)
+    f.rect(9, 19, 16, 16, L, O, 2, 2); f.rect(39, 19, 16, 16, L, G, 1.5, 2)
+    iarr(f, 27, 27, 37, 27)
+    it(f, 17, 56, r"Q_\text{l}", "middle", 12, 18); it(f, 47, 56, r"Q_\text{v}", "middle", 12, 18)
 
 
 def _la_pituus(f):
-    f.rect(14, 18, 70, 10, "#adb5bd", INK, 2, 2); _t(f, 49, 8, r"l_0", INK)
-    f.rect(14, 42, 78, 10, "#adb5bd", INK, 2, 2)
-    f.line(84, 20, 84, 50, MUTED, 1.2, "3 3")
-    f.line(84, 58, 92, 58, INK, 1.5); _t(f, 88, 68, r"\Delta l", INK, "middle", 14)
-    _t(f, 50, 66, r"l", INK, "middle", 8)
-    _la_therm(f, 124, 10, 46, 0.7)
+    f.rect(4, 17, 42, 8, L, G, 1.5, 1.5); it(f, 25, 8, r"l_0", "middle", 12, 16)
+    f.rect(4, 33, 54, 8, L, G, 1.5, 1.5); it(f, 25, 50, r"l", "middle", 12, 8)
+    iline(f, "M46,19 V55", Q, 1.2, "3 2.5")
+    iline(f, "M46,52 H58 M46,48.5 v7 M58,48.5 v7", O, 1.5); it(f, 53, 60, r"\Delta l", "middle", 12, 18)
 
 
 def _la_tilavuus(f):
-    f.circle(48, 50, 14, "#cfe5f5", INK, 2.5); f.rect(42, 10, 12, 38, "#cfe5f5", INK, 2.5, 2)
-    f.rect(44, 28, 8, 22, COLD, None, 0)
-    f.line(56, 30, 70, 30, MUTED, 1.2, "3 3"); f.line(56, 14, 70, 14, INK, 1.5)
-    _t(f, 78, 34, r"V_0", INK, "start", 8); _t(f, 78, 14, r"V", INK, "start", 8)
-    _la_therm(f, 118, 10, 46, 0.7); _t(f, 130, 36, r"\Delta T", INK, "start", 20)
+    f.path("M16,8 H28 V34 a13,13 0 1 1 -12,0 Z", "#ffffff", G, 1.5)
+    f.path("M17.5,23 H26.5 V35.5 a11.5,11.5 0 1 1 -9,0 Z", L, None, 0)
+    iline(f, "M17.5,23 H38", O, 1.5); iline(f, "M17.5,34 H38", Q, 1.2, "3 2.5")
+    it(f, 44, 22, r"V", "middle", 12, 10); it(f, 45, 36, r"V_0", "middle", 12, 16)
+    it(f, 50, 55, r"\Delta T", "middle", 12, 20)
 
 
 def _la_johtuminen(f):
-    f.rect(52, 6, 36, 62, "#dee2e6", INK, 2.5, 1); _t(f, 70, 42, r"A", INK, "middle", 8)
-    _arr(f, 8, 37, 50, 37, HEAT, "force"); _t(f, 24, 24, r"P", HEAT, "middle", 8)
-    _arr(f, 90, 37, 132, 37, HEAT, "force")
-    _t(f, 16, 58, r"T_1", INK, "middle", 14); _t(f, 124, 58, r"T_2", INK, "middle", 14)
+    f.rect(23, 4, 18, 56, L, G, 1.5, 1.5); it(f, 32, 14, r"A", "middle", 12, 10)
+    iarr(f, 2, 32, 21, 32); iarr(f, 43, 32, 62, 32); it(f, 53, 20, r"P", "middle", 12, 10)
+    it(f, 10, 50, r"T_1", "middle", 12, 16); it(f, 54, 50, r"T_2", "middle", 12, 16)
 
 
 def kartta(cols=1):
     """The recognition chart (teacher 2026-11-15, replaces the concept map): "Mistä tunnistan, mitä lakia käytän?". One
-    card per sign in the task's own words (YO language): the sign on top, the choice it leads to and, as the result in a
-    pill in the site's dark green, the law or method (no list of formulas), and under them a situation picture of the sign
-    (work queue 44.7, teacher 2026-12-03). A row is (sign, choice lines, law, pill width, picture, law on a row of its own).
-    Two layouts from the same rows (work queue 60, B 274 and B 279): one column for a phone, a tablet and print
-    (`kartta`), two columns from 1024 px (`kartta-2`); site.css shows one of them."""
+    row per sign in the task's own words (YO language): its icon, the sign, the choice it leads to and, as the result in
+    a pill, the law or method (no list of formulas). A row is (sign, choice, law, pill width, icon). The compact layout
+    (work queue 67.3, B 300 and B 301): rows without frames in three layouts from the same rows, one column for a phone
+    and print (`kartta`), two for a tablet (`kartta-2`) and three from 1024 px (`kartta-3`); site.css shows one of them."""
     rows = [
-        (r"\text{lämpötila muuttuu, olomuoto ei}", [r"\to\ \text{lämpeneminen}"], r"Q = cm\Delta T", 130, _la_lampeneminen, False),
-        (r"\text{jää sulaa tai vesi jäätyy}", [r"\to\ \text{sulamislämpö}"], r"Q = sm", 100, _la_sulaminen, False),
-        (r"\text{vesi kiehuu tai höyry tiivistyy}", [r"\to\ \text{höyrystymislämpö}"], r"Q = rm", 100, _la_kiehuminen, False),
-        (r"\text{eristetty astia, sekoitus}", [r"\to\ \text{lämpötasapaino}"], r"Q_\text{luovutettu} = Q_\text{vastaanotettu}", 250, _la_tasapaino, True),
-        (r"\text{kappaleen pituus muuttuu}", [r"\to\ \text{lämpölaajeneminen}"], r"l = l_0(1 + \alpha\Delta T)", 190, _la_pituus, True),
-        (r"\text{nesteen tilavuus muuttuu}", [r"\to\ \text{lämpölaajeneminen}"], r"V = V_0(1 + \gamma\Delta T)", 190, _la_tilavuus, True),
-        (r"\text{lämpö johtuu seinän läpi}", [r"\to\ \text{U-arvo}"], r"P = UA\Delta T", 140, _la_johtuminen, False),
+        (r"\text{lämpötila muuttuu, olomuoto ei}", r"\to\ \text{lämpeneminen}", r"Q = cm\Delta T", 130, _la_lampeneminen),
+        (r"\text{jää sulaa tai vesi jäätyy}", r"\to\ \text{sulamislämpö}", r"Q = sm", 100, _la_sulaminen),
+        (r"\text{vesi kiehuu tai höyry tiivistyy}", r"\to\ \text{höyrystymislämpö}", r"Q = rm", 100, _la_kiehuminen),
+        (r"\text{eristetty astia, sekoitus}", r"\to\ \text{lämpötasapaino}", r"Q_\text{luovutettu} = Q_\text{vastaanotettu}", 250, _la_tasapaino),
+        (r"\text{kappaleen pituus muuttuu}", r"\to\ \text{lämpölaajeneminen}", r"l = l_0(1 + \alpha\Delta T)", 190, _la_pituus),
+        (r"\text{nesteen tilavuus muuttuu}", r"\to\ \text{lämpölaajeneminen}", r"V = V_0(1 + \gamma\Delta T)", 190, _la_tilavuus),
+        (r"\text{lämpö johtuu seinän läpi}", r"\to\ \text{U-arvo}", r"P = UA\Delta T", 140, _la_johtuminen),
     ]
-    return K.kaavio("fy9la-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{mitä aineelle tapahtuu?}", rows, cols)
+    return K.rivit("fy9la-kartta", ARIA_KARTTA, r"\textbf{mistä tunnistan lain?}", r"\text{mitä aineelle tapahtuu?}", rows, cols, mid=True)
 
 
-ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. '
+ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. '
                'Lämpötila muuttuu, olomuoto ei: lämpeneminen, lämpömäärä on ominaislämpökapasiteetti kertaa massa kertaa lämpötilan muutos. Kuvassa kappaleeseen, massa m, tuodaan lämpöä Q ja lämpömittarin lämpötila nousee määrän delta T. '
                'Jää sulaa tai vesi jäätyy: sulamislämpö, lämpömäärä on ominaissulamislämpö kertaa massa. Kuvassa massan m jääpala sulaa vedeksi, kun siihen tuodaan lämpöä Q. '
                'Vesi kiehuu tai höyry tiivistyy: höyrystymislämpö, lämpömäärä on ominaishöyrystymislämpö kertaa massa. Kuvassa kattilassa oleva vesi kiehuu, kuplia nousee ja höyryä muodostuu, kun siihen tuodaan lämpöä Q. '
@@ -213,7 +207,7 @@ def kayra():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kartta": kartta, "kartta-2": lambda: kartta(2), "kayra": kayra}
-LAYOUTS = {"kartta-2": "kartta"}        # the two-column layout of `kartta` (scripts/tunnistuskaavio.py): one figure in the catalog
+FIGURES = {"hero": hero, "kartta": kartta, "kartta-2": lambda: kartta(2), "kartta-3": lambda: kartta(3), "kayra": kayra}
+LAYOUTS = {"kartta-2": "kartta", "kartta-3": "kartta"}        # the two- and three-column layouts of `kartta` (scripts/tunnistuskaavio.py): one figure in the catalog
 REUSE = {"kartta": "reveals: the key laws of FY3 heat, phase changes, thermal expansion and heat transfer",
          "kayra": "reveals: the heats of melting and heating 1,00 kg of snow, the answer to the unit's Why question"}

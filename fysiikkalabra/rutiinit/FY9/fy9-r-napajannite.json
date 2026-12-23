@@ -1,0 +1,351 @@
+{
+ "v": 1,
+ "id": "fy9-r-napajannite",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-tasavirta"
+ ],
+ "taito": "sisainen-resistanssi",
+ "siemen": 20261509,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "nj-virta-tunnettu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "emf": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "rs": {
+     "yksikko": "V/A",
+     "sn": 3
+    },
+    "i": {
+     "yksikko": "A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paristo",
+     "alue": {
+      "emf": [
+       "4.50",
+       "9.00"
+      ],
+      "rs": [
+       "0.500",
+       "2.00"
+      ],
+      "i": [
+       "0.200",
+       "1.00"
+      ]
+     }
+    },
+    {
+     "id": "akku",
+     "alue": {
+      "emf": [
+       "12.0",
+       "12.8"
+      ],
+      "rs": [
+       "0.0100",
+       "0.0250"
+      ],
+      "i": [
+       "50.0",
+       "150"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "emf - rs * i",
+    "yksikko": "V",
+    "sn": [
+     "emf",
+     "rs",
+     "i"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nj-etumerkki",
+     "kaava": "emf + rs * i"
+    },
+    {
+     "id": "nj-ilman-e",
+     "kaava": "rs * i"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 1"
+   ]
+  },
+  {
+   "id": "nj-virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "emf": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "rv": {
+     "yksikko": "V/A",
+     "sn": 3
+    },
+    "rs": {
+     "yksikko": "V/A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paristo",
+     "alue": {
+      "emf": [
+       "4.50",
+       "9.00"
+      ],
+      "rv": [
+       "4.00",
+       "20.0"
+      ],
+      "rs": [
+       "0.500",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "lamppu",
+     "alue": {
+      "emf": [
+       "6.00",
+       "12.0"
+      ],
+      "rv": [
+       "5.00",
+       "20.0"
+      ],
+      "rs": [
+       "0.200",
+       "1.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "emf / (rv + rs)",
+    "yksikko": "A",
+    "sn": [
+     "emf",
+     "rv",
+     "rs"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nj-ilman-sisainen",
+     "kaava": "emf / rv"
+    },
+    {
+     "id": "nj-vain-sisainen",
+     "kaava": "emf / rs"
+    }
+   ]
+  },
+  {
+   "id": "nj-jannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "emf": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "rv": {
+     "yksikko": "V/A",
+     "sn": 3
+    },
+    "rs": {
+     "yksikko": "V/A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "paristo",
+     "alue": {
+      "emf": [
+       "4.50",
+       "9.00"
+      ],
+      "rv": [
+       "4.00",
+       "20.0"
+      ],
+      "rs": [
+       "0.500",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "koe",
+     "alue": {
+      "emf": [
+       "4.50",
+       "6.00"
+      ],
+      "rv": [
+       "3.00",
+       "15.0"
+      ],
+      "rs": [
+       "0.600",
+       "2.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "emf * rv / (rv + rs)",
+    "yksikko": "V",
+    "sn": [
+     "emf",
+     "rv",
+     "rs"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "nj-lahdejannite",
+     "kaava": "emf"
+    },
+    {
+     "id": "nj-sisainen-osa",
+     "kaava": "emf * rs / (rv + rs)"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "nj-virta-tunnettu",
+   "syote": {
+    "emf": "9.00",
+    "rs": "1.00",
+    "i": "0.500"
+   },
+   "vastaus": "8.50"
+  },
+  {
+   "variantti": "nj-virta-tunnettu",
+   "syote": {
+    "emf": "4.50",
+    "rs": "2.00",
+    "i": "1.00"
+   },
+   "vastaus": "2.50"
+  },
+  {
+   "variantti": "nj-virta-tunnettu",
+   "syote": {
+    "emf": "12.6",
+    "rs": "0.0200",
+    "i": "100"
+   },
+   "vastaus": "10.6"
+  },
+  {
+   "variantti": "nj-virta-tunnettu",
+   "syote": {
+    "emf": "12.0",
+    "rs": "0.0250",
+    "i": "150"
+   },
+   "vastaus": "8.25"
+  },
+  {
+   "variantti": "nj-virta",
+   "syote": {
+    "emf": "9.00",
+    "rv": "4.00",
+    "rs": "0.500"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "nj-virta",
+   "syote": {
+    "emf": "6.00",
+    "rv": "12.0",
+    "rs": "1.00"
+   },
+   "vastaus": "0.462"
+  },
+  {
+   "variantti": "nj-virta",
+   "syote": {
+    "emf": "4.50",
+    "rv": "5.00",
+    "rs": "2.00"
+   },
+   "vastaus": "0.643"
+  },
+  {
+   "variantti": "nj-virta",
+   "syote": {
+    "emf": "12.0",
+    "rv": "11.0",
+    "rs": "0.800"
+   },
+   "vastaus": "1.02"
+  },
+  {
+   "variantti": "nj-jannite",
+   "syote": {
+    "emf": "9.00",
+    "rv": "8.50",
+    "rs": "1.00"
+   },
+   "vastaus": "8.05"
+  },
+  {
+   "variantti": "nj-jannite",
+   "syote": {
+    "emf": "4.50",
+    "rv": "4.00",
+    "rs": "2.00"
+   },
+   "vastaus": "3.00"
+  },
+  {
+   "variantti": "nj-jannite",
+   "syote": {
+    "emf": "6.00",
+    "rv": "3.00",
+    "rs": "0.600"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "nj-jannite",
+   "syote": {
+    "emf": "4.50",
+    "rv": "7.30",
+    "rs": "1.20"
+   },
+   "vastaus": "3.86"
+  }
+ ]
+}

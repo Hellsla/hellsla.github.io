@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Hydrostatic pressure",
+ "variantit": {
+  "hp-kpa": {
+   "tilanne": {
+    "bensiini": "A petrol tank contains petrol with a density of $ {{rho}}\\,\\text{kg/m}^{3}$. The bottom of the tank is at a depth of $ {{h}}\\,\\text{m}$ below the surface. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "oljy": "A storage tank contains oil with a density of $ {{rho}}\\,\\text{kg/m}^{3}$. The depth of the oil in the tank is $ {{h}}\\,\\text{m}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "kasvioljy": "A bottle contains cooking oil with a density of $ {{rho}}\\,\\text{kg/m}^{3}$. The height of the oil column is $ {{h}}\\,\\text{m}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the hydrostatic pressure of the liquid at the bottom in $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the hydrostatic pressure $p$ in $\\text{kPa}$.",
+    "**Principle.** The pressure caused by the weight of a liquid grows with depth and depends on the density of the liquid, the gravitational acceleration and the depth.",
+    "**Formula.** $p=\\rho g h$",
+    "**Conversions.** The density, the gravitational acceleration and the depth are in SI units, so the pressure comes out in pascals. To kilopascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Substitution.** $p={{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$ in pascals; in kilopascals the result is a thousandth of this.",
+    "**Answer.** $p={{a}}\\,\\text{kPa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $p/(\\rho g)={{a}}\\cdot1000\\,\\text{Pa}/({{rho}}\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2})\\approx{{h}}\\,\\text{m}$. The pressure is smaller than atmospheric pressure ($101\\,\\text{kPa}$) because the depth is only a few metres or less."
+   ]
+  },
+  "hp-vesi": {
+   "tilanne": {
+    "allas": "The water in a swimming pool has a density of $ {{rho}}\\,\\text{g/cm}^{3}$. The bottom of the pool is at a depth of $ {{h}}\\,\\text{m}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "meri": "A diver is in the sea. The density of sea water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the diver is at a depth of $ {{h}}\\,\\text{m}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "jarvi": "A measuring device is lowered into a lake. The density of the water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the device is at a depth of $ {{h}}\\,\\text{m}$. The gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the hydrostatic pressure of the water at that depth in $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\rho={{rho}}\\,\\text{g/cm}^{3}$, $h={{h}}\\,\\text{m}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the hydrostatic pressure $p$ in $\\text{kPa}$.",
+    "**Principle.** The pressure caused by the weight of a liquid grows with depth and depends on the density of the liquid, the gravitational acceleration and the depth.",
+    "**Formula.** $p=\\rho g h$",
+    "**Conversions.** The density is in $\\text{g/cm}^{3}$: $1\\,\\text{g/cm}^{3}=1000\\,\\text{kg/m}^{3}$, so $\\rho={{rho}}\\cdot1000\\,\\text{kg/m}^{3}$. The pressure comes out in pascals, and $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Substitution.** $p={{rho}}\\cdot1000\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2}\\cdot{{h}}\\,\\text{m}$ in pascals; in kilopascals the result is a thousandth of this.",
+    "**Answer.** $p={{a}}\\,\\text{kPa}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: water adds about $10\\,\\text{kPa}$ of pressure for every metre, so at a depth of $ {{h}}\\,\\text{m}$ the pressure is about $10\\,\\text{kPa/m}\\cdot{{h}}\\,\\text{m}\\approx{{a}}\\,\\text{kPa}$."
+   ]
+  },
+  "hp-syvyys": {
+   "tilanne": {
+    "sukeltaja": "A diver measures the pressure caused by the water in a lake as $ {{p}}\\,\\text{kPa}$. The density of the water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "torni": "In a pipe of a water tower, the water causes a pressure of $ {{p}}\\,\\text{kPa}$. The depth is measured from the surface of the water in the tank. The density of the water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$.",
+    "sukellusvene": "Outside a submarine the pressure caused by the sea water is $ {{p}}\\,\\text{kPa}$. The density of the sea water is $ {{rho}}\\,\\text{g/cm}^{3}$ and the gravitational acceleration is $g={{g}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Calculate the depth below the surface of the water in $\\text{m}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $p={{p}}\\,\\text{kPa}$, $\\rho={{rho}}\\,\\text{g/cm}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Asked: the depth $h$ in $\\text{m}$.",
+    "**Principle.** The pressure caused by the weight of a liquid is directly proportional to the depth, so the depth is found by dividing the pressure by $\\rho g$.",
+    "**Formula.** $p=\\rho g h$, so $h=\\dfrac{p}{\\rho g}$.",
+    "**Conversions.** The pressure is in kilopascals and the density in $\\text{g/cm}^{3}$: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ and $1\\,\\text{g/cm}^{3}=1000\\,\\text{kg/m}^{3}$, so $p={{p}}\\cdot1000\\,\\text{Pa}$ and $\\rho={{rho}}\\cdot1000\\,\\text{kg/m}^{3}$.",
+    "**Substitution.** $h=\\dfrac{ {{p}}\\cdot1000\\,\\text{Pa} }{ {{rho}}\\cdot1000\\,\\text{kg/m}^{3}\\cdot{{g}}\\,\\text{m/s}^{2} }$",
+    "**Answer.** $h={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: water adds about $10\\,\\text{kPa}$ of pressure for every metre, so a pressure of $ {{p}}\\,\\text{kPa}$ corresponds to a depth of about $ {{p}}\\,\\text{kPa}/(10\\,\\text{kPa/m})\\approx{{a}}\\,\\text{m}$."
+   ]
+  }
+ },
+ "virheet": {
+  "hp-kpa-ilman-g": "The gravitational acceleration $g$ is missing. Hydrostatic pressure is $p=\\rho g h$, not $\\rho h$.",
+  "hp-kpa-pascaleina": "The result is in pascals. Divide it by $1000$ to get kilopascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "hp-kpa-jaettu-h": "The depth is multiplied, not divided. Hydrostatic pressure is directly proportional to the depth: $p=\\rho g h$.",
+  "hp-vesi-ei-tiheyden-muunnosta": "The density is still in $\\text{g/cm}^{3}$. Convert it: $1\\,\\text{g/cm}^{3}=1000\\,\\text{kg/m}^{3}$.",
+  "hp-vesi-pascaleina": "The result is in pascals. Divide it by $1000$ to get kilopascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "hp-vesi-ilman-g": "The gravitational acceleration $g$ is missing. Hydrostatic pressure is $p=\\rho g h$, not $\\rho h$.",
+  "hp-syvyys-ei-tiheyden-muunnosta": "The density is still in $\\text{g/cm}^{3}$. Convert it: $1\\,\\text{g/cm}^{3}=1000\\,\\text{kg/m}^{3}$.",
+  "hp-syvyys-ei-paineen-muunnosta": "The pressure is still in kilopascals. Convert it to pascals: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "hp-syvyys-ilman-g": "The gravitational acceleration $g$ is missing. The depth is given by $h=\\dfrac{p}{\\rho g}$."
+ }
+}

@@ -209,9 +209,11 @@ with sync_playwright() as pw:
         pg.get_by_role("button", name=W["spin"]).click()
         check(txt(pg, "#result") == str(expect), f"wheel {lang}: seed 7 draws {expect} (got {txt(pg, '#result')})")
         check(pg.evaluate("LuokkaWheel.state().spinning") is False, f"wheel {lang}: with reduced motion the turn is instant")
-        check(pg.locator("#wheel path").count() == 5, f"wheel {lang}: the drawn number leaves the wheel (5 segments)")
+        check(pg.locator("#wheel path:not(.hit)").count() == 6 and pg.locator("#wheel path.hit").count() == 1, f"wheel {lang}: the drawn number stays marked under the pointer until the next turn")
         # all numbers once, then all drawn; restore
-        for _ in range(5):
+        pg.get_by_role("button", name=W["spin"]).click()
+        check(pg.locator("#wheel path:not(.hit)").count() == 5, f"wheel {lang}: the drawn number leaves the wheel at the next turn (5 segments)")
+        for _ in range(4):
             pg.get_by_role("button", name=W["spin"]).click()
         drawn = pg.evaluate("LuokkaWheel.state().drawn")
         check(sorted(drawn, key=int) == ["1", "2", "3", "4", "5", "6"], f"wheel {lang}: six turns draw every number once {drawn}")
@@ -513,6 +515,97 @@ with sync_playwright() as pw:
                 pg.locator(f'.team:nth-child({i + 1}) [data-p]').click()
         pg.get_by_role("button", name="Koko näyttö").click(); shot(pg, "joukkueet-fi-iso-1920"); ctx.close()
 
+
+    # =========================================================================== regressions of the 2026-12-23 review (B 754)
+    held = "() => { const e = new Event('beforeunload', {cancelable: true}); dispatchEvent(e); return e.defaultPrevented; }"
+    # K1: the segment under the pointer is the drawn one, after every turn, with "Poista arvottu" on
+    under = """() => { const g = document.querySelector('#wheel #rot'), a = parseFloat(g.getAttribute('transform').slice(7)) * Math.PI / 180;
+      const p = document.querySelector('#wheel').createSVGPoint(); p.x = -50 * Math.sin(a); p.y = -50 * Math.cos(a);
+      const hit = [...g.querySelectorAll(':scope > path:not(.hit)')].find((s) => s.isPointInFill(p));
+      const t = hit ? hit.nextElementSibling : g.querySelector(':scope > text'); return t && t.tagName === 'text' ? t.textContent : null; }"""
+    ctx, pg = new(br, "onnenpyora", "fi", 1440, 900, motion="reduce")[:2]
+    check(not pg.evaluate(held), "wheel: a fresh page can be left without a question")
+    wrong, turns = [], 0
+    for n, seed in ((2, 1), (6, 2), (13, 3), (30, 4), (40, 5)):
+        pg.fill("#n", str(n)); pg.evaluate(f"LuokkaRandom.use({seed})")
+        if n > 24:
+            check(pg.locator("#wheel text").count() == n, f"wheel: all {n} numbers are written on the wheel")
+        for _ in range(n):
+            pg.click("#spin"); turns += 1
+            got, at = pg.locator("#result").inner_text().strip(), pg.evaluate(under)
+            if got != at: wrong.append((n, got, at))
+    check(not wrong, f"wheel: the segment under the pointer is the result in all {turns} turns ({wrong[:3]})")
+    check(pg.evaluate(held), "wheel: the browser asks before drawn numbers are thrown away")
+    ctx.close()
+    # V1: two names that shorten to the same label never lose a person from the table map
+    ctx, pg = new(br, "ryhmajako", "fi", 1920, 1080)[:2]
+    check(not pg.evaluate(held), "groups: a fresh page can be left without a question")
+    pg.click("#w-list"); pg.fill("#lines", "Aino Testinen\nAino Tuomainen\nOnni\nOnni\nMaximiliana Koekangas\nAleksandra Lehtinen\nVilhelmiina Lahtinen\nEino Mallikas")
+    pg.click("#v-tables")
+    seated = lambda: [p for t in pg.evaluate("LuokkaTables.state().tables") for p in t["people"]]
+    check(len(set(seated())) == 8 and len(seated()) == 8, f"tables: 8 people, 8 different labels ({seated()})")
+    ok = True
+    for i in range(2):
+        pg.locator(f".tbl:nth-child({i + 1}) .thandle").click(); pg.click("#lock")
+        for _ in range(6):
+            pg.click("#place"); ok = ok and len(set(seated())) == 8 and len(seated()) == 8
+        pg.click("#lock")
+    check(ok, "tables: nobody is lost when a table is locked and the others are seated again")
+    check(pg.evaluate(held), "groups: the browser asks before an own list is thrown away")
+    # V11: names are shown whole, also in the large view
+    pg.click("#bigOpen")
+    cut = pg.evaluate("[...document.querySelectorAll('.tseats li')].filter((l) => l.scrollWidth > l.clientWidth + 1 || l.scrollHeight > l.clientHeight + 1).map((l) => l.textContent)")
+    check(not cut, f"tables large view: no name is cut ({cut})")
+    ctx.close()
+    # V2: fewer seats or tables says at once how many are left without one
+    ctx, pg = new(br, "ryhmajako", "fi", 1440, 900)[:2]
+    pg.click("#v-tables")
+    pg.locator("#allseats [data-n='3']").click()
+    check(pg.locator("#msg").inner_text().strip() == "Ilman paikkaa: 6", f"tables: 3 seats at 6 tables, 24 people: {pg.locator('#msg').inner_text()!r}")
+    pg.click("#tdel")
+    check(pg.locator("#msg").inner_text().strip() == "Ilman paikkaa: 9", f"tables: a table removed: {pg.locator('#msg').inner_text()!r}")
+    pg.click("#v-lists"); pg.click("#v-tables")
+    check(pg.locator("#msg").inner_text().strip() == "Ilman paikkaa: 9", "tables: the message is still there after a visit to the groups")
+    pg.click("#tadd"); pg.click("#tadd"); pg.click("#tadd"); pg.click("#place")
+    check(pg.locator("#msg").inner_text().strip() == "", "tables: the message goes when everyone is seated")
+    ctx.close()
+    # V8: team scores ask before they are thrown away
+    ctx, pg = new(br, "joukkueet", "fi", 1440, 900)[:2]
+    check(not pg.evaluate(held), "teams: a fresh page can be left without a question")
+    pg.locator(".team:nth-child(1) [data-p]").click()
+    check(pg.evaluate(held), "teams: the browser asks before points are thrown away")
+    ctx.close()
+
+    # B 767: Uudelleen and Kumoa in the large views
+    ctx, pg = new(br, "onnenpyora", "fi", 1280, 720, motion="reduce")[:2]
+    state = lambda: pg.evaluate("window.LuokkaWheel.state()")
+    check(not pg.locator("#bigUndo").is_visible(), "large view: the small view has no Kumoa button")
+    pg.click("#bigOpen")
+    check(pg.locator("#bigAgain").is_visible() and pg.locator("#bigUndo").is_disabled(), "wheel: the large view has Uudelleen, and Kumoa with nothing to undo")
+    for _ in range(6): pg.click("#spin")
+    check(len(state()["out"]) == 6 and pg.locator("#spin").is_disabled(), "wheel: everything drawn")
+    pg.click("#bigUndo")
+    check(len(state()["out"]) == 5 and pg.locator("#spin").is_enabled(), "wheel: Kumoa takes back the last draw")
+    pg.click("#spin"); pg.click("#bigAgain")
+    check(state()["out"] == [] and state()["drawn"] == [], "wheel: Uudelleen starts again with everything on the wheel")
+    pg.click("#bigUndo")
+    check(len(state()["out"]) == 6, "wheel: Kumoa also takes back Uudelleen")
+    ctx.close()
+    ctx, pg = new(br, "ryhmajako", "fi", 1280, 720)[:2]
+    pg.click("#bigOpen")
+    first = pg.evaluate("window.LuokkaGroups.groups()")
+    pg.click("#bigAgain")
+    second = pg.evaluate("window.LuokkaGroups.groups()")
+    check(first != second, "groups: Uudelleen in the large view splits again")
+    pg.click("#bigUndo")
+    check(pg.evaluate("window.LuokkaGroups.groups()") == first, "groups: Kumoa brings the earlier split back")
+    pg.click("#v-tables"); pg.click("#bigAgain")
+    seats = lambda: pg.evaluate("window.LuokkaTables.state().tables.map(t => t.people)")
+    one = seats(); pg.click("#bigAgain")
+    check(sum(map(len, one)) == 24 and seats() != one, "tables: Uudelleen in the large view seats again")
+    pg.click("#bigUndo")
+    check(seats() == one, "tables: Kumoa brings the earlier seating back")
+    ctx.close()
     br.close()
 
 print()

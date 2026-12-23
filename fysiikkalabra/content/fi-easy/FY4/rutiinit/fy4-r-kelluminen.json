@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Kelluminen",
+ "variantit": {
+  "kelluminen-upos": {
+   "tilanne": {
+    "puupalikka": "Puupalikka kelluu vedessä. Veden tiheys on $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kappaleen tilavuus on ${{V}}\\,\\text{dm}^{3}$. Kappaleen tiheys on ${{r}}\\,\\text{kg/m}^{3}$.",
+    "muovi": "Muovikappale kelluu vedessä. Veden tiheys on $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kappaleen tilavuus on ${{V}}\\,\\text{dm}^{3}$. Kappaleen tiheys on ${{r}}\\,\\text{kg/m}^{3}$.",
+    "polli": "Puupölli kelluu vedessä. Veden tiheys on $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kappaleen tilavuus on ${{V}}\\,\\text{dm}^{3}$. Kappaleen tiheys on ${{r}}\\,\\text{kg/m}^{3}$."
+   },
+   "kysymys": "Kuinka suuri tilavuus kappaleesta on upoksissa eli veden pinnan alla?",
+   "kuva_alt": "Kappale kelluu vesiastiassa. Osa kappaleesta on veden alla. Viivat näyttävät koko kappaleen tilavuuden V ja veden alla olevan osan tilavuuden Vsyrj. Vieressä on voimakuvio: noste ylöspäin ja paino alaspäin.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $V={{V}}\\,\\text{dm}^{3}$, $\\rho={{r}}\\,\\text{kg/m}^{3}$, $\\rho_\\text{vesi}=1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kysytty: upoksissa oleva tilavuus $V_\\text{syrj}$.",
+    "**Periaate.** Kelluva kappale on tasapainossa, $\\Sigma\\overline{F}=\\overline{0}$. Noste ja paino ovat siis yhtä suuret. Arkhimedeen lain mukaan noste on syrjäytetyn (tieltä siirretyn) veden paino.",
+    "**Kaava.** $F_\\text{noste}=G$, eli $\\rho_\\text{vesi}V_\\text{syrj}g=\\rho Vg$. Kun $g$ supistetaan, saadaan $V_\\text{syrj}=\\dfrac{\\rho}{\\rho_\\text{vesi}}\\,V$.",
+    "**Muunnokset.** Muunnoksia ei tarvita: tiheyksien yksiköt supistuvat pois. Tilavuus saadaan yksikössä $\\text{dm}^{3}$.",
+    "**Sijoitus.** $V_\\text{syrj}=\\dfrac{ {{r}}\\,\\text{kg/m}^{3} }{1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}}\\cdot{{V}}\\,\\text{dm}^{3}$",
+    "**Vastaus.** $V_\\text{syrj}={{a}}\\,\\text{dm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kappaleen tiheys on pienempi kuin veden. Siksi upoksissa oleva tilavuus $V_\\text{syrj}$ on pienempi kuin koko tilavuus $V$."
+   ]
+  },
+  "kelluminen-koko": {
+   "tilanne": {
+    "puupalikka": "Puupalikka kelluu vedessä. Veden tiheys on $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kappaleen tiheys on ${{r}}\\,\\text{kg/m}^{3}$. Pinnan alla olevan osan tilavuus on ${{vu}}\\,\\text{dm}^{3}$.",
+    "muovi": "Muovikappale kelluu vedessä. Veden tiheys on $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kappaleen tiheys on ${{r}}\\,\\text{kg/m}^{3}$. Pinnan alla olevan osan tilavuus on ${{vu}}\\,\\text{dm}^{3}$.",
+    "polli": "Puupölli kelluu vedessä. Veden tiheys on $1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kappaleen tiheys on ${{r}}\\,\\text{kg/m}^{3}$. Pinnan alla olevan osan tilavuus on ${{vu}}\\,\\text{dm}^{3}$."
+   },
+   "kysymys": "Mikä on koko kappaleen tilavuus?",
+   "kuva_alt": "Kappale kelluu vesiastiassa. Osa kappaleesta on veden alla. Viivat näyttävät koko kappaleen tilavuuden V ja veden alla olevan osan tilavuuden Vsyrj. Vieressä on voimakuvio: noste ylöspäin ja paino alaspäin.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $V_\\text{syrj}={{vu}}\\,\\text{dm}^{3}$, $\\rho={{r}}\\,\\text{kg/m}^{3}$, $\\rho_\\text{vesi}=1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}$. Kysytty: koko tilavuus $V$.",
+    "**Periaate.** Kelluva kappale on tasapainossa, $\\Sigma\\overline{F}=\\overline{0}$. Noste ja paino ovat siis yhtä suuret. Arkhimedeen lain mukaan noste on syrjäytetyn (tieltä siirretyn) veden paino.",
+    "**Kaava.** $F_\\text{noste}=G$, eli $\\rho_\\text{vesi}V_\\text{syrj}g=\\rho Vg$. Kun $g$ supistetaan, saadaan $V=\\dfrac{\\rho_\\text{vesi}}{\\rho}\\,V_\\text{syrj}$.",
+    "**Muunnokset.** Muunnoksia ei tarvita: tiheyksien yksiköt supistuvat pois. Tilavuus saadaan yksikössä $\\text{dm}^{3}$.",
+    "**Sijoitus.** $V=\\dfrac{1{,}00\\cdot10^{3}\\,\\text{kg/m}^{3}}{ {{r}}\\,\\text{kg/m}^{3} }\\cdot{{vu}}\\,\\text{dm}^{3}$",
+    "**Vastaus.** $V={{a}}\\,\\text{dm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kappaleen tiheys on pienempi kuin veden. Siksi upoksissa oleva tilavuus $V_\\text{syrj}$ on pienempi kuin koko tilavuus $V$."
+   ]
+  }
+ },
+ "virheet": {
+  "kelluminen-upos-pinnan-yla": "Laskit veden pinnan yläpuolella olevan osan. Upoksissa olevan osan osuus koko tilavuudesta on $\\rho/\\rho_\\text{vesi}$.",
+  "kelluminen-upos-kaanteinen": "Tiheyksien suhde on väärin päin. Upoksissa ei voi olla enemmän kuin koko kappale. Osuus on $\\rho/\\rho_\\text{vesi}$.",
+  "kelluminen-koko-kaanteinen": "Tiheyksien suhde on väärin päin. Koko kappale on suurempi kuin veden alla oleva osa. Jaa siis veden alla oleva tilavuus osuudella $\\rho/\\rho_\\text{vesi}$.",
+  "kelluminen-koko-pinnan-yla": "Käytit pinnan yläpuolella olevan osan osuutta $1-\\rho/\\rho_\\text{vesi}$. Upoksissa olevan osan osuus on $\\rho/\\rho_\\text{vesi}$."
+ }
+}

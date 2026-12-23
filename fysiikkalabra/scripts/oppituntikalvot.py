@@ -1,0 +1,385 @@
+"""Lesson slides for the teacher's own lessons (work queue 87.20): one deck per chapter, built from a small source file.
+
+  python scripts/oppituntikalvot.py                    check every source file (nothing written)
+  python scripts/oppituntikalvot.py --write DIR        write the decks into DIR/kalvot/ (build.py does this into site/);
+                                                       DIR gets the shared files a deck needs when it does not have them
+  python scripts/oppituntikalvot.py fy5-3 --write DIR  one chapter
+
+Source: content/<lang>/<COURSE>/<id>/kalvot.json (the only hand-written file; structure in
+docs/briefs/oppituntikalvot-2026-12-23.md). Figures: "fy5-3/tangent" is the chapter's own figure (lessons/<COURSE>/<id>/
+figures.py, the same as on the page); "kalvo/x" is a figure of lessons/<COURSE>/<id>/kalvot_figures.py. A number that the
+page computes is written {n:<key>:<significant figures>} and comes from lesson-answers.py, answers.py or the source's own
+"calc" (name: expression), never typed. The engine is assets/shared/esitykset/kalvot.js (the presentations' own);
+the decks are not in the presentations' catalogue, have no link on the site and carry noindex."""
+import ast, html, importlib.util, json, math, os, pathlib, re, shutil, subprocess, sys
+
+HERE = pathlib.Path(__file__).resolve().parent
+ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or HERE.parent)   # the same root as courses.py: a temporary root has its own lessons
+sys.path.insert(0, str(HERE))
+import courses, figlib, i18n
+
+SRC = "kalvot.json"
+ASSETS = ROOT / "assets/shared/oppituntikalvot"
+OUT_DIR = "kalvot"
+# the boxes: (class, name, pen). Each has its own colour, border and icon, so they differ without colour too.
+# The third value is the pencil's default (teacher 2026-12-23: not on every slide, one worked example's solution only):
+# a slide's own "pen": true|false decides. "teoria" is a note that is not copied.
+KINDS = {"title": ("", "", False), "kokeile": ("kokeile", "Kokeile", False), "ennusta": ("ennusta", "Ennusta", False), "pohdi": ("ennusta", "Pohdi", False),
+         "muistiinpano": ("muisti", "Muistiinpano", True), "teoria": ("muisti", "Teoria", False), "tilanne": ("tilanne", "Tilanne", False), "esimerkki": ("esim", "Esimerkki", False),
+         "ratkaisu": ("ratk", "Ratkaisu", False)}
+PEN_NAME = "Kirjoita vihkoon"
+ICONS = {
+    # the pen: a tilted fountain pen with its nib, drawn here (no emoji)
+    "pen": '<g transform="rotate(45 20 20)"><rect x="14" y="0" width="12" height="7" rx="2.5" fill="#c56b4a"/><rect x="14" y="8" width="12" height="3.5" fill="#8d96a3"/><rect x="14" y="12.5" width="12" height="19" fill="currentColor"/><path d="M20 13v18" stroke="#fffdf8" stroke-width="1.4" opacity=".55"/><path d="M14 31.500H26L20 42Z" fill="#e9c99a"/><path d="M17.700 38H22.300L20 42Z" fill="#1f2933"/></g>',
+    "kokeile": '<circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 12 L29 20 L15 28 Z" fill="currentColor"/>',
+    "ennusta": '<circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5" stroke-dasharray="6 4"/><path d="M15 15.5c0-7 11-7 11 0 0 4.500-6 4.500-6 9" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/><circle cx="20" cy="30" r="2.4" fill="currentColor"/>',
+    "muisti": '<path d="M7 5h21l5 5v25H7z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/><path d="M13 16h14M13 22h14M13 28h9" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+    "tilanne": '<circle cx="17" cy="17" r="11" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M25 25 L35 35" stroke="currentColor" stroke-width="4.5" stroke-linecap="round"/>',
+    "esim": '<rect x="6" y="6" width="28" height="28" rx="4" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M15 15h10M15 20h10M15 25h6" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>',
+    "ratk": '<circle cx="20" cy="20" r="16" fill="none" stroke="currentColor" stroke-width="3.5"/><path d="M12 21 L18 27 L29 14" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>',
+}
+
+
+def icon(name, label=None):
+    a = f'role="img" aria-label="{html.escape(label)}"' if label else 'aria-hidden="true"'
+    return f'<svg class="ik ik-{name}" viewBox="0 0 40 40" {a}>{ICONS[name]}</svg>'
+
+
+def module_of(path):
+    spec = importlib.util.spec_from_file_location(path.stem.replace("-", "_") + "_" + path.parent.name.replace("-", "_"), path)
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod
+
+
+def computed(folder, calc):
+    """Every number a source may quote: lesson-answers.py and answers.py (run, their last line is JSON) and "calc"."""
+    out = {}
+    for name in ("lesson-answers.py", "answers.py"):
+        f = courses.lesson_file(folder, name)
+        if f.is_file():
+            r = subprocess.run([sys.executable, "-I", str(f)], capture_output=True, text=True, check=True)
+            out.update(json.loads(r.stdout.strip().splitlines()[-1]))
+    env = {"pi": math.pi, "sqrt": math.sqrt}
+    for k, expr in (calc or {}).items():
+        for node in ast.walk(ast.parse(expr, mode="eval")):
+            if isinstance(node, (ast.Attribute, ast.Subscript, ast.Lambda)) or (isinstance(node, ast.Name) and node.id not in {*env, *out}):
+                raise ValueError(f"calc {k}: {expr!r} uses something other than numbers, pi, sqrt and computed keys")
+        out[k] = env[k] = eval(compile(ast.parse(expr, mode="eval"), k, "eval"), {"__builtins__": {}}, {**out, **env})
+    return out
+
+
+def sig(x, digits, decimal):
+    """x with `digits` significant figures as LaTeX text (no exponent form; large numbers are not used here)."""
+    if x == 0: return "0"
+    exp = math.floor(math.log10(abs(x)))
+    exp = math.floor(math.log10(abs(round(x, digits - 1 - exp))))
+    d = max(0, digits - 1 - exp)
+    return f"{round(x, digits - 1 - exp):.{d}f}".replace(".", decimal)
+
+
+def fill_numbers(text, nums, decimal):
+    def rep(m):
+        key, digits = m.group(1), int(m.group(2))
+        if key not in nums: raise ValueError(f"no computed number {key!r}")
+        return sig(nums[key], digits, decimal)
+    return re.sub(r"\{n:([\w\-*/.]+):(\d)\}", rep, text)
+
+
+def walk(o, f):
+    if isinstance(o, str): return f(o)
+    if isinstance(o, list): return [walk(x, f) for x in o]
+    if isinstance(o, dict): return {k: walk(v, f) for k, v in o.items()}
+    return o
+
+
+class Figures:
+    """The chapter's own figures (figures.py) and the deck's (kalvot_figures.py), by "<id>/<name>" or "kalvo/<name>"."""
+    def __init__(self, folder, lang):
+        self.T = i18n.T(lang)
+        self.text = (folder / "lesson.md").read_text(encoding="utf-8") if (folder / "lesson.md").is_file() else ""
+        code = courses.code_dir(folder)
+        self.sets = {folder.name: module_of(code / "figures.py").FIGURES if (code / "figures.py").is_file() else {},
+                     "kalvo": module_of(code / "kalvot_figures.py").FIGURES if (code / "kalvot_figures.py").is_file() else {}}
+
+    def __call__(self, ref, steps=None):
+        own, name = ref.split("/", 1)
+        if own not in self.sets or name not in self.sets[own]: raise ValueError(f"no figure {ref!r}")
+        svg = self.sets[own][name]()
+        # a figure may stand on several slides: its ids are its own each time, or the copy on a hidden slide takes the
+        # clip paths and arrow heads away from the one in sight
+        self.n = getattr(self, "n", 0) + 1
+        ids = set(re.findall(r'\sid="([^"]+)"', svg))
+        if ids:
+            svg = re.sub(r'(\sid="|url\(#|href="#)([^")]+)', lambda m: m[1] + (f"{m[2]}-k{self.n}" if m[2] in ids else m[2]), svg)
+        # a picture drawn on a photograph: the slide is a folder down from it, and the photograph's credit goes under it
+        refs = re.findall(r'href="((?:pics|shared/pics)/[^"]+)"', svg)
+        svg = re.sub(r'href="((?:pics|shared/pics)/)', r'href="../\1', svg)
+        by = [c for c in (credit(r, self.T) for r in refs) if c]
+        svg = re.sub(r"<svg ", '<svg class="sfig" ', svg, count=1)
+        return svg + "".join(f'<p class="credit">{c}</p>' for c in by)
+
+
+INLINE = re.compile(r"\*\*(.+?)\*\*")
+ITALIC = re.compile(r"(?<![\*\w])\*(\w+)\*(?![\*\w])")
+
+
+GLUED = re.compile(r"(\$[^$]+\$(?:[:;,.!?][^\s<]*)+)")   # a formula keeps its punctuation or case ending on its line
+
+
+def md(text):
+    """Text with $…$ maths and **bold**; the rest is escaped (maths is typeset in the page by KaTeX)."""
+    return GLUED.sub(r'<span class="nw">\1</span>', ITALIC.sub(r"<i>\1</i>", INLINE.sub(r"<b>\1</b>", html.escape(text, quote=False))))
+
+
+def f_attr(b, default=True):
+    """A block is a step of its own unless it says "f": false; "f": "g1" groups blocks into one step."""
+    f = b.get("f", default)
+    if f is False: return ""
+    return ' class="f"' if f is True else f' class="f" data-f="{html.escape(str(f))}"'
+
+
+def cropped(svg, b):
+    """"crop": "x y width height" cuts the empty paper away, so the drawing stands larger."""
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="' + b["crop"] + '"', svg, count=1) if "crop" in b else svg
+
+
+def credit(ref, T):
+    """The creator and licence of a photograph, from the folder's photos.json (the record the pages use); None for a
+    picture that is not listed there."""
+    f = courses.pic_source(ref).parent / "photos.json"
+    c = (json.loads(f.read_text(encoding="utf-8")) if f.is_file() else {}).get(ref.rsplit("/", 1)[1])
+    if not c: return None
+    if c.get("computed"): return f'{T("lesson.computed_by")}: {html.escape(c["creator"])}'
+    return f'{T("lesson.photo_by")}: {html.escape(c["creator"])}, {html.escape(c["licence"])}'
+
+
+def photo(b, at, figs):
+    """A photograph with its credit. The drawn illustration a chapter's figure stands on (its lesson.md has it as
+    <image href>) is the site's own picture and has none; any other picture without a record is refused."""
+    by = credit(b["img"], figs.T)
+    if not by and f'href="{b["img"]}"' not in figs.text: raise ValueError(f'{b["img"]}: a photograph needs its credit in photos.json')
+    if by: at = at.replace("fig photo", "fig photo credited")
+    return f'<figure{at}><img src="../{html.escape(b["img"])}" alt="{html.escape(b["alt"])}">' + (f"<figcaption>{by}</figcaption>" if by else "") + "</figure>"
+
+
+def sized(svg):
+    """The picture's own proportion as --ar, so that the title's box can be exactly as large as the picture."""
+    box = re.search(r'viewBox="\s*[\d.-]+[ ,]+[\d.-]+[ ,]+([\d.]+)[ ,]+([\d.]+)', svg)
+    return re.sub(r"<svg ", f'<svg style="--ar:{float(box[1]) / float(box[2]):.4f}" ', svg, count=1) if box else svg
+
+
+def block(b, figs, in_list=False):
+    at = f_attr(b)
+    add = lambda cls: (at.replace('class="f', f'class="{cls} f') if at else f' class="{cls}"')
+    if "p" in b: return f"<p{at}>{md(b['p'])}</p>"
+    if "h" in b: return f'<p{add("h")}>{md(b["h"])}</p>'
+    if "math" in b: return f'<div{add("math key" if b.get("main") else "math")}>$${html.escape(b["math"], quote=False)}$$</div>'
+    if "answer" in b: return f'<div{add("ans")}><span class="ans-l">Vastaus</span> <span class="ul2">{md(b["answer"])}</span></div>'
+    if "symbols" in b: return f'<dl{add("sym long" if any(len(v) > 26 for _, v in b["symbols"]) else "sym")}>' + "".join(f"<div><dt>{md(k)}</dt><dd>{md(v.replace(" (", chr(160) + "("))}</dd></div>" for k, v in b["symbols"]) + "</dl>"
+    if "list" in b: return f"<ul>" + "".join(f"<li{f_attr({'f': b.get('f', True)})}>{md(x)}</li>" for x in b["list"]) + "</ul>"
+    if "fig" in b: return f'<figure{add("fig")}>{cropped(figs(b["fig"]), b)}</figure>'
+    if "img" in b: return photo(b, add("fig photo"), figs)
+    if "options" in b:
+        out = []
+        for i, o in enumerate(b["options"]):
+            right = ' data-right="1"' if o.get("right") else ""
+            body = cropped(figs(o["fig"]), b) if "fig" in o else f'<span class="opt-t">{md(o["text"])}</span>'
+            out.append(f'<li{right}><span class="opt-k">{"ABCD"[i]}</span>{body}</li>')
+        cls = "opts" + ("" if "fig" in b["options"][0] else " text") + (" thick" if b.get("thick") else "")
+        return f'<ol class="{cls}">' + "".join(out) + "</ol>"
+    raise ValueError(f"unknown block {sorted(b)}")
+
+
+STEP = re.compile(r"^([a-z])\) ")
+
+
+def stack(blocks, figs):
+    """A column; a subheading "a) …" opens a step that holds what follows it up to the next step or the answer."""
+    out, open_step = [], False
+    for b in blocks:
+        m = STEP.match(b.get("h", ""))
+        if open_step and (m or "answer" in b): out.append("</div>"); open_step = False
+        if m:
+            out.append(f'<div class="step"><span class="sk" aria-hidden="true">{m[1]}</span>'); open_step = True
+            b = {**b, "h": b["h"][m.end():]}
+        out.append(block(b, figs))
+    return "".join(out) + ("</div>" if open_step else "")
+
+
+def slide(n, s, figs, deck):
+    kind = s["type"]
+    if kind not in KINDS: raise ValueError(f"slide {n}: unknown type {kind!r}")
+    cls, name, pen = KINDS[kind]
+    sid = s.get("id") or f"k{n}"
+    pen = s.get("pen", pen)
+    name = s.get("box", name)
+    if kind in ("esimerkki", "ratkaisu") and sum(x["type"] == "esimerkki" for x in deck["slides"]) == 1:
+        name = re.sub(r"\s*\d+$", "", name)
+    notes = f'<aside class="notes"><p>{md(s["notes"])}</p></aside>' if s.get("notes") else ""
+    pen_svg = f'<span class="pen">{icon("pen", PEN_NAME)}</span>' if pen else ""
+    if kind == "title":
+        keys = "".join(f"<li>{md(k)}</li>" for k in s["keys"])
+        return (f'<section class="slide dark k-title" id="{sid}"><div class="title-grid"><div><p class="eyebrow">{md(s["eyebrow"])}</p>'
+                f'<h1>{md(deck["title"])}</h1><ul class="keys">{keys}</ul><p class="penline">{icon("pen", PEN_NAME)}<span>= {PEN_NAME.lower()}</span></p></div>'
+                f'<figure class="fig">{sized(cropped(figs(s["fig"]), s))}</figure></div>{notes}</section>')
+    if kind == "kokeile":
+        head = (f'<header class="kh"><span class="badge">{icon("kokeile")}{html.escape(name)}</span>' + (f"<h2>{md(s['title'])}</h2>" if s.get("title") else f'<h2 class="vh">Simulaatio</h2>') + "</header>")
+        src = f'{deck["id"]}-sim.html'
+        return (f'<section class="slide k-kokeile{"" if s.get("title") else " bare"}" id="{sid}">{head}<div class="simbox">'
+                f'<figure class="poster-fig">{figs(s["poster"])}</figure><iframe data-src="{src}" title="{html.escape(s.get("title") or "Simulaatio")}"></iframe></div>{notes}</section>')
+    left = stack(s.get("left", []), figs)
+    right = stack(s.get("right", []), figs)
+    cols = f'<div class="cols {s.get("cols", "")}"><div class="stack">{left}</div>' + (f'<div class="stack side">{right}</div>' if right else "") + "</div>"
+    if not right: cols = f'<div class="stack one">{left}</div>'
+    head = (f'<header class="bh"><span class="badge">{icon(cls if cls in ICONS else "muisti")}{html.escape(name)}</span><h2>{md(s["title"])}</h2>{pen_svg}</header>')
+    extra = (" haspen" if pen else "") + (" k-teoria" if kind == "teoria" else "")
+    return f'<section class="slide k-{cls}{extra}" id="{sid}"><div class="kbox">{head}{cols}</div>{notes}</section>'
+
+
+KATEX_CONFIG = r"""<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
+renderMathInElement(document.getElementById('stage'),{delimiters:[{left:'$$',right:'$$',display:true},{left:'$',right:'$',display:false}],throwOnError:false,macros:M,strict:'ignore',
+trust:function(c){return c.command==='\\htmlClass';},ignoredTags:['script','style','aside']});
+document.querySelectorAll('.opts').forEach(function(o){o.closest('.slide').classList.add('has-opts');});})();</script>"""
+
+
+def deck_html(deck, figs, lang):
+    slides = "\n".join(slide(n, s, figs, deck) for n, s in enumerate(deck["slides"], 1))
+    title = f'{deck["title"]} (oppituntikalvot)'
+    return f"""<!doctype html>
+<html lang="{lang}" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
+<title>Ruukkilabra | {html.escape(title)}</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png">
+<link rel="stylesheet" href="../vendor/katex/katex.min.css">
+<link rel="stylesheet" href="../esitykset/kalvot.css">
+<link rel="stylesheet" href="oppitunti.css">
+<script>document.documentElement.className+=' js'</script>
+</head><body>
+<div class="wrap" id="wrap"><div class="stagebox"><main class="stage" id="stage">
+{slides}
+</main></div></div>
+<noscript><p>Simulaatiot ja kaavat vaativat JavaScriptin.</p></noscript>
+<script src="../vendor/katex/katex.min.js"></script>
+<script src="../vendor/katex/contrib/auto-render.min.js"></script>
+{KATEX_CONFIG}
+<script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
+</body></html>
+"""
+
+
+def sim_page(deck, folder, meta, lang):
+    """The chapter's simulation alone, for the slide's frame: the lesson's own sim.js, sim-embed.js and strings."""
+    kind, src, pub = courses.sim_dir(folder, meta)
+    script, base = f"../{pub}/sim.js", f"../{pub}/"
+    if kind == "lesson": script, base = f"../{folder.name}-sim.js", "../"     # FY3: published as <id>-sim.js beside the pages
+    T = i18n.T(lang)
+    data = {"js": T("js"), "format": {"decimal": T("format.decimal")}, "sim": i18n.sim_strings(i18n.sim_key(src / "sim.js"), lang) or i18n.sim_strings(i18n.sim_key(src / "sim.js"))}
+    model = f'<script src="../{pub}/model.js"></script>' if kind != "lesson" and (src / "model.js").is_file() else ""
+    css = f'<link rel="stylesheet" href="../{pub}/sim.css">' if kind != "lesson" and (src / "sim.css").is_file() else ""
+    return f"""<!doctype html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Ruukkilabra | {html.escape(deck["title"])}: simulaatio</title>
+<link rel="stylesheet" href="../vendor/katex/katex.min.css"><link rel="stylesheet" href="../site.css">{css}<link rel="stylesheet" href="simu.css">
+</head><body class="simpage">
+<script id="fl-strings" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>
+<section id="sim" class="sim-expanded"><div id="sim-root" data-base="{base}"></div></section>
+<script src="../vendor/katex/katex.min.js"></script><script src="../vendor/katex/contrib/auto-render.min.js"></script>
+<script src="../vendor/p5.min.js"></script><script src="../sim-embed.js"></script>{model}<script src="{script}"></script>
+<script src="simu.js"></script>
+</body></html>
+"""
+
+
+def sources(lesson=None, lang=i18n.SOURCE):
+    base = ROOT / "content" / lang
+    found = sorted(base.glob(f"*/*/{SRC}"))
+    return [p for p in found if lesson in (None, p.parent.name)]
+
+
+def load(path, lang):
+    folder = path.parent
+    deck = json.loads(path.read_text(encoding="utf-8"))
+    nums = computed(folder, deck.get("calc"))
+    decimal = "{,}" if lang != "en" else "."   # inside maths a bare comma would be spaced as punctuation
+    deck = walk(deck, lambda t: fill_numbers(t, nums, decimal))
+    deck["id"] = folder.name
+    return folder, deck
+
+
+def render(path, lang=i18n.SOURCE):
+    """{file name: text} of one deck."""
+    folder, deck = load(path, lang)
+    meta = courses.meta_of(folder)
+    figlib.set_language(json.loads((folder / "figures.json").read_text()) if (folder / "figures.json").is_file() else {}, i18n.T(lang)("format.decimal"))
+    figs = Figures(folder, lang)
+    out = {f"{folder.name}.html": deck_html(deck, figs, lang)}
+    if any(s["type"] == "kokeile" for s in deck["slides"]): out[f"{folder.name}-sim.html"] = sim_page(deck, folder, meta, lang)
+    return out
+
+
+def index_html(decks, lang):
+    """The teacher's own list of the decks, by course and chapter. No page links it (work queue 87.20, B 748)."""
+    by = {}
+    for folder, deck in decks:
+        code = courses.course_of(folder.name)
+        by.setdefault(code, []).append((int(folder.name.rsplit("-", 1)[1]), deck["title"], folder.name))
+    body = "".join(f"<h2>{code}</h2><ul>" + "".join(f'<li><a href="{lid}.html">{n}. {html.escape(t)}</a></li>' for n, t, lid in sorted(by[code])) + "</ul>"
+                   for code in sorted(by, key=lambda c: int(c[2:])))
+    return f"""<!doctype html>
+<html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex"><title>Ruukkilabra | Oppituntikalvot</title>
+<link rel="icon" href="../brand/ruukkilabra-32.png"><link rel="stylesheet" href="../site.css">
+<style>main{{max-width:38rem;margin:0 auto;padding:1.5rem 1rem}}li a{{display:inline-block;padding:.55rem 0}}</style>
+</head><body><main><h1>Oppituntikalvot</h1>{body}</main></body></html>
+"""
+
+
+def pics_of(text):
+    return sorted(set(re.findall(r'(?:src|href)="\.\./((?:pics|shared/pics)/[^"]+)"', text)))
+
+
+def write(out, lesson=None, lang=i18n.SOURCE):
+    """Write the decks into out/kalvot/ and copy the files they need when out does not have them (a build already does)."""
+    out = pathlib.Path(out); dest = out / OUT_DIR
+    paths = sources(lesson, lang)
+    if not paths: return []
+    dest.mkdir(parents=True, exist_ok=True)
+    for f in ("oppitunti.css", "simu.css", "simu.js", "nimiot.js"): shutil.copy(ASSETS / f, dest / f)
+    made, decks = [], []
+    for p in paths:
+        folder, deck = load(p, lang)
+        decks.append((folder, deck))
+        for name, text in render(p, lang).items():
+            (dest / name).write_text(text, encoding="utf-8"); made.append(f"{OUT_DIR}/{name}")
+            for ref in pics_of(text):
+                (out / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), out / ref)
+        kind, src, pub = courses.sim_dir(folder, courses.meta_of(folder)) or (None, None, None)
+        if kind == "lesson":
+            if not (out / f"{folder.name}-sim.js").is_file(): shutil.copy(courses.lesson_file(folder, "sim.js"), out / f"{folder.name}-sim.js")
+        elif src and not (out / pub / "sim.js").is_file(): shutil.copytree(src, out / pub, dirs_exist_ok=True)
+    if not lesson:
+        (dest / "index.html").write_text(index_html(decks, lang), encoding="utf-8"); made.append(f"{OUT_DIR}/index.html")
+    for src, rel in ((ROOT / "templates/vendor", "vendor"), (ROOT / "assets/shared/brand", "brand")):
+        if not (out / rel).is_dir(): shutil.copytree(src, out / rel, ignore=shutil.ignore_patterns("supertonic3-v1", "ort", "digabi"))
+    for src, rel in ((ROOT / "templates/site.css", "site.css"), (ROOT / "templates/sim-embed.js", "sim-embed.js"),
+                     (ROOT / "assets/shared/esitykset/kalvot.css", "esitykset/kalvot.css"), (ROOT / "assets/shared/esitykset/kalvot.js", "esitykset/kalvot.js")):
+        if not (out / rel).is_file():
+            (out / rel).parent.mkdir(parents=True, exist_ok=True); shutil.copy(src, out / rel)
+    return made
+
+
+def main():
+    args = sys.argv[1:]
+    out = args[args.index("--write") + 1] if "--write" in args else None
+    lesson = next((a for a in args if re.fullmatch(r"[a-z]+\d*-\d+", a)), None)
+    if out:
+        for name in write(out, lesson): print("wrote", name)
+        return
+    for p in sources(lesson):
+        files = render(p)
+        print(p.relative_to(ROOT).as_posix(), "->", ", ".join(files))
+
+
+if __name__ == "__main__":
+    main()

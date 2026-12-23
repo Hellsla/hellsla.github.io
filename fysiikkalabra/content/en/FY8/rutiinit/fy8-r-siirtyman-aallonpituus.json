@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "The photon of a transition",
+ "variantit": {
+  "aallonpituus": {
+   "tilanne": {
+    "lamppu": "In an atom of the gas in a discharge lamp an electron drops from the level $-{{Y}}\\,\\text{eV}$ to the lower level $-{{A}}\\,\\text{eV}$, and a photon is emitted. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "atomi": "In an imaginary atom an electron drops from the level $-{{Y}}\\,\\text{eV}$ to the lower level $-{{A}}\\,\\text{eV}$, and a photon is emitted. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "ioni": "In an ion an electron drops from the level $-{{Y}}\\,\\text{eV}$ to the lower level $-{{A}}\\,\\text{eV}$, and a photon is emitted. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the wavelength of the photon?",
+   "ratkaisu": [
+    "**Given and asked.** Given: upper level $E_\\text{y}=-{{Y}}\\,\\text{eV}$, lower level $E_\\text{a}=-{{A}}\\,\\text{eV}$ and the constants. Asked: $\\lambda$.",
+    "**Principle.** The photon energy is the difference between the energy levels, because energy is conserved.",
+    "**Formula.** $\\begin{aligned}\\dfrac{hc}{\\lambda}&=E_\\text{y}-E_\\text{a}\\\\[4pt]\\lambda&=\\dfrac{hc}{E_\\text{y}-E_\\text{a}}\\end{aligned}$",
+    "**Conversions.** $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. In electron volts $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, because $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$ and $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Substitution.** $\\lambda=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{-{{Y}}\\,\\text{eV}-(-{{A}}\\,\\text{eV})}$",
+    "**Answer.** $\\lambda\\approx{{a}}\\,\\text{nm}$. The levels have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The wavelength is in the visible or ultraviolet range, which fits a transition in the electron shells."
+   ]
+  },
+  "energiaero": {
+   "tilanne": {
+    "uv": "An atom drops to a lower energy level and emits ultraviolet radiation with a wavelength of ${{lam}}\\,\\text{nm}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "nakyva": "An atom drops to a lower energy level and emits visible light with a wavelength of ${{lam}}\\,\\text{nm}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "infrapuna": "An atom drops to a lower energy level and emits infrared radiation with a wavelength of ${{lam}}\\,\\text{nm}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the difference between these energy levels in electron volts?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$ and the constants. Asked: $\\Delta E$.",
+    "**Principle.** The photon energy is the difference between the energy levels, because energy is conserved.",
+    "**Formula.** $\\Delta E=hf=\\dfrac{hc}{\\lambda}$",
+    "**Conversions.** $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. In electron volts $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, because $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$ and $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Substitution.** $\\Delta E=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}$",
+    "**Answer.** $\\Delta E\\approx{{a}}\\,\\text{eV}$. The wavelength has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The shorter the wavelength, the larger the energy difference. Energy differences in the electron shells are a few electron volts."
+   ]
+  },
+  "ylataso": {
+   "tilanne": {
+    "lamppu": "The energy levels of the gas in a discharge lamp are measured from the ground state (the lowest level), whose energy is taken as zero. The atom drops from an upper level to the level with energy ${{A}}\\,\\text{eV}$ and emits a photon with a wavelength of ${{lam}}\\,\\text{nm}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "kaasu": "The energy levels of an imaginary atom are measured from the ground state, whose energy is taken as zero. The atom drops from an upper level to the level with energy ${{A}}\\,\\text{eV}$ and emits a photon with a wavelength of ${{lam}}\\,\\text{nm}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "ioni": "The energy levels of an ion are measured from the ground state, whose energy is taken as zero. The ion drops from an upper level to the level with energy ${{A}}\\,\\text{eV}$ and emits a photon with a wavelength of ${{lam}}\\,\\text{nm}$. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2.998\\cdot10^{8}\\,\\text{m/s}$ and $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the energy of the upper level in electron volts?",
+   "ratkaisu": [
+    "**Given and asked.** Given: lower level $E_\\text{a}={{A}}\\,\\text{eV}$ and $\\lambda={{lam}}\\,\\text{nm}$. Asked: upper level $E_\\text{y}$.",
+    "**Principle.** The energy of the upper level is the energy of the lower level plus the photon energy, because energy is conserved.",
+    "**Formula.** $E_\\text{y}-E_\\text{a}=\\dfrac{hc}{\\lambda}$, so $E_\\text{y}=E_\\text{a}+\\dfrac{hc}{\\lambda}$.",
+    "**Conversions.** $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. In electron volts $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, because $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$ and $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Substitution.** $E_\\text{y}={{A}}\\,\\text{eV}+\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}$",
+    "**Answer.** $E_\\text{y}\\approx{{a}}\\,\\text{eV}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The upper level is above the lower one, so the result must be larger than the energy of the lower level."
+   ]
+  }
+ },
+ "virheet": {
+  "aallonpituus-summattu": "You added the magnitudes of the levels. The energy difference is the upper level minus the lower level, keeping the minus signs.",
+  "aallonpituus-vain-ylempi": "You used only the energy of the upper level. The photon energy is the difference between two levels, not the energy of one.",
+  "aallonpituus-vain-alempi": "You used only the energy of the lower level. The photon energy is the difference between two levels, not the energy of one.",
+  "energiaero-jouleina": "Your answer is in joules. Convert it to electron volts: $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+  "energiaero-taajuus": "You calculated the frequency of the light in terahertz. The energy is the product of the Planck constant and the frequency: $\\Delta E=hf$.",
+  "ylataso-vain-ero": "You calculated only the photon energy. The upper level energy is found by adding it to the energy of the lower level.",
+  "ylataso-jouleja-lisatty": "You added the photon energy in joules to the electron volts of the lower level. Convert the photon energy to electron volts first."
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "nimi": "Varatun hiukkasen ympyrärata",
+ "variantit": {
+  "sade": {
+   "tilanne": {
+    "kammio": "Protoni liikkuu nopeudella ${{v}}\\,\\text{m/s}$ kohtisuorassa ${{B}}\\,\\text{T}$:n magneettikenttää vastaan. Protonin massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$. Sen varaus on $1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on protonin radan säde? Vastaa yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $B={{B}}\\,\\text{T}$, $m=1{,}673\\cdot10^{-27}\\,\\text{kg}$, $q=1{,}602\\cdot10^{-19}\\,\\text{C}$. Kysytty: radan säde $r$.",
+    "**Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi protoni kiertää ympyrää.",
+    "**Kaava.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; r=\\dfrac{mv}{qB}$",
+    "**Muunnokset.** Nopeus on jo yksikössä m/s. Tulos muunnetaan senttimetreiksi.",
+    "**Laskeminen.** $r=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}}{1{,}602\\cdot10^{-19}\\,\\text{C}}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}}{ {{B}}\\,\\text{T}}$",
+    "**Vastaus.** $r={{a}}\\,\\text{cm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Rata mahtuu tutkimuslaitteeseen. Nopeampi protoni kiertää isompaa ympyrää."
+   ],
+   "kuva_alt": "Positiivinen hiukkanen kiertää ympyrää. Magneettikenttä osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden, punaiset voiman kohti keskipistettä."
+  },
+  "nopeus": {
+   "tilanne": {
+    "kammio": "Protonin radan säde ${{B}}\\,\\text{T}$:n magneettikentässä on ${{r}}\\,\\text{cm}$. Protonin massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$. Sen varaus on $1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on protonin nopeus? Vastaa yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r={{r}}\\,\\text{cm}$, $B={{B}}\\,\\text{T}$, $m=1{,}673\\cdot10^{-27}\\,\\text{kg}$, $q=1{,}602\\cdot10^{-19}\\,\\text{C}$. Kysytty: protonin nopeus $v$.",
+    "**Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi protoni kiertää ympyrää.",
+    "**Kaava.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; v=\\dfrac{qBr}{m}$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $v=\\dfrac{1{,}602\\cdot10^{-19}\\,\\text{C}}{1{,}673\\cdot10^{-27}\\,\\text{kg}}\\cdot{{B}}\\,\\text{T}\\cdot{{r}}\\cdot0{,}01\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Nopeus on selvästi valon nopeutta pienempi, joten suhteellisuusteoriaa ei tarvita."
+   ],
+   "kuva_alt": "Positiivinen hiukkanen kiertää ympyrää. Magneettikenttä osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden, punaiset voiman kohti keskipistettä."
+  },
+  "kentta": {
+   "tilanne": {
+    "kammio": "Protoni halutaan ohjata ${{r}}\\,\\text{cm}$:n säteiselle ympyräradalle. Sen nopeus on ${{v}}\\,\\text{m/s}$. Protonin massa on $1{,}673\\cdot10^{-27}\\,\\text{kg}$. Sen varaus on $1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Kuinka suuri magneettivuon tiheys tarvitaan?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $r={{r}}\\,\\text{cm}$, $v={{v}}\\,\\text{m/s}$, $m=1{,}673\\cdot10^{-27}\\,\\text{kg}$, $q=1{,}602\\cdot10^{-19}\\,\\text{C}$. Kysytty: magneettivuon tiheys $B$.",
+    "**Periaate.** Magneettinen voima on kohtisuorassa nopeutta vastaan. Siksi protoni kiertää ympyrää.",
+    "**Kaava.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; B=\\dfrac{mv}{qr}$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $B=\\dfrac{1{,}673\\cdot10^{-27}\\,\\text{kg}}{1{,}602\\cdot10^{-19}\\,\\text{C}}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}}{ {{r}}\\cdot0{,}01\\,\\text{m}}$",
+    "**Vastaus.** $B={{a}}\\,\\text{T}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tällainen kenttä saadaan aikaan sähkömagneetilla."
+   ],
+   "kuva_alt": "Positiivinen hiukkanen kiertää ympyrää. Magneettikenttä osoittaa kuvasta ulos. Siniset nuolet näyttävät nopeuden, punaiset voiman kohti keskipistettä."
+  }
+ },
+ "virheet": {
+  "sade-kaanteinen": "Osamäärä on väärin päin: nopealla ja raskaalla hiukkasella säde on suuri.",
+  "nopeus-cm": "Muunna säde metreiksi ennen sijoitusta.",
+  "kentta-cm": "Muunna säde metreiksi ennen sijoitusta."
+ }
+}
