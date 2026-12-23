@@ -111,7 +111,7 @@
    ]
   },
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Sattuma ja puoliintumisaika", "sim": "fy8-9", "poster": "fy9-moderni/hero", "notes": "Arvaa ensin, montako ydintä on jäljellä kahden puoliintumisajan jälkeen. Vertaa pientä ja suurta ydinmäärää ja toista arvonta."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Sattuma ja puoliintumisaika", "sim": "fy8-9", "poster": "fy9-moderni/hero", "notes": "Katkoviiva ennustaa 100 ydintä hetkellä 40 s. Arvaa, onko jäljellä täsmälleen 100. Vertaa pientä ja suurta ydinmäärää ja toista arvonta."},
   {
    "type": "teoria",
    "id": "sateily",
@@ -155,7 +155,7 @@
   {
    "type": "pohdi",
    "id": "virhe-taso",
-   "title": "Virhe 1: fotoni ei kanna tason energiaa",
+   "title": "Virhe 1: onko fotonin energia $1{,}51\\,\\text{eV}$?",
    "cols": "c46",
    "left": [
     {
@@ -180,7 +180,7 @@
   {
    "type": "pohdi",
    "id": "virhe-puoli",
-   "title": "Virhe 2: kaksi puoliintumisaikaa ei hajota kaikkea",
+   "title": "Virhe 2: montako ydintä jää?",
    "cols": "c46",
    "left": [
     {
@@ -204,7 +204,7 @@
   {
    "type": "pohdi",
    "id": "virhe-etaisyys",
-   "title": "Virhe 3: kaksinkertainen etäisyys ei puolita annosnopeutta",
+   "title": "Virhe 3: kaksinkertainen etäisyys",
    "cols": "c46",
    "left": [
     {

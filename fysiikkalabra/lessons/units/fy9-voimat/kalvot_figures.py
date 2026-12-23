@@ -105,10 +105,12 @@ def lift():
 
 
 def net_zero():
-    f = _diagram("kal-vo-nopeus", "Voimakuvio: paino ja ilmanvastus yhtä suuret, nopeus alaspäin vakio.", height=480)
+    f = _diagram("kal-vo-nopeus", "Putoajan voimakuvio: ilmanvastus on aluksi painoa pienempi ja kasvaa lopulta painon suuruiseksi.", height=480)
     f.rect(255, 160, 90, 120, "#f5f1e6", INK, 3)
     # drag comes from outside, its tip on the body (teacher, B 820); fbd.py still starts it at the body
-    f.arrow(278, 430, 278, 280, FORCE, 6, 22); f.tex(250, 390, r"\overline{F}_\text{v}", "end", FORCE, 40)
+    f.arrow(278, 355, 278, 280, FORCE, 6, 22); f.tex(250, 340, r"\overline{F}_\text{v}", "end", FORCE, 40)
+    # the drag grows to the weight's length only on the step where the speed is terminal
+    f.add('<g class="f" data-f="t">'); f.arrow(278, 430, 278, 280, FORCE, 6, 22); f.add("</g>")
     f.arrow(308, 220, 308, 370, FORCE, 6, 22); f.tex(334, 370, r"\overline{G}", "start", FORCE, 40)
     f.arrow(440, 140, 440, 290, VELOCITY, 8, 24); f.tex(465, 215, r"\overline{v}", "start", VELOCITY, 40)
     return f.svg()

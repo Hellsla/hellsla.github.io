@@ -34,7 +34,7 @@
        "text": "More red light"
       },
       {
-       "text": "Shine it for longer"
+       "text": "Longer exposure"
       },
       {
        "text": "Dim UV light",
@@ -111,7 +111,7 @@
    ]
   },
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Chance and half-life", "sim": "fy8-9", "poster": "fy9-moderni/hero", "notes": "First guess how many nuclei are left after two half-lives. Compare a small and a large number of nuclei and repeat the draw."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Chance and half-life", "sim": "fy8-9", "poster": "fy9-moderni/hero", "notes": "The dashed line predicts 100 nuclei at 40 s. Guess whether exactly 100 will be left. Compare a small and a large number of nuclei and repeat the draw."},
   {
    "type": "teoria",
    "id": "sateily",
@@ -131,7 +131,7 @@
     }, {"p": "The attenuation law applies to gamma rays and X-rays."},
     {
      "p": "Protection against radiation uses **time**, **distance** and **shielding**."
-    }, {"symbols": [["$\\dot{H}$", "dose rate ($\\text{Sv/h}$)"]]}
+    }, {"symbols": [["$\\dot{H}$", "dose rate $(\\text{Sv/h})$"]]}
    ],
    "right": [
     {
@@ -155,7 +155,7 @@
   {
    "type": "pohdi",
    "id": "virhe-taso",
-   "title": "Mistake 1: a photon does not carry the energy of a level",
+   "title": "Mistake 1: is the photon's energy $1.51\\,\\text{eV}$?",
    "cols": "c46",
    "left": [
     {
@@ -180,7 +180,7 @@
   {
    "type": "pohdi",
    "id": "virhe-puoli",
-   "title": "Mistake 2: two half-lives do not decay everything",
+   "title": "Mistake 2: how many nuclei are left?",
    "cols": "c46",
    "left": [
     {
@@ -204,7 +204,7 @@
   {
    "type": "pohdi",
    "id": "virhe-etaisyys",
-   "title": "Mistake 3: doubling the distance does not halve the dose rate",
+   "title": "Mistake 3: double the distance",
    "cols": "c46",
    "left": [
     {
@@ -212,7 +212,7 @@
      "f": false
     },
     {
-     "p": "It falls to **a quarter**, because the radiation spreads over four times the area of a sphere."
+     "p": "It falls to **a quarter**, because the radiation spreads over a sphere with four times the surface area."
     },
     {
      "math": "\\dot{H}_2 = \\dot{H}_1 \\left(\\frac{r_1}{r_2}\\right)^2",

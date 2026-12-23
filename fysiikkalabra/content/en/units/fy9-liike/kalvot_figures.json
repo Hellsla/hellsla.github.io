@@ -3,7 +3,7 @@
  "Kaksi paikan kuvaajaa: tasaisessa liikkeessä suora, tasaisesti kiihtyvässä liikkeessä ylöspäin kaartuva käyrä. Kummankin kulmakerroin on nopeus.": "Two position graphs: a straight line for uniform motion and an upward-curving line for uniformly accelerated motion. The slope of each is the velocity.",
  "kiihtyvä": "accelerating",
  "Tunnistuskaavio: mitä tehtävä kertoo ja mitä käytetään.": "Recognition chart: what the task tells you and what to use.",
- "nopeus pysyy samana": "speed stays the same",
+ "nopeus pysyy samana": "velocity stays the same",
  "kiihtyvyys pysyy samana": "acceleration stays the same",
  "paikan kuvaaja, kysytään nopeutta": "position graph, velocity asked",
  "kulmakerroin (tangentti)": "slope (tangent)",

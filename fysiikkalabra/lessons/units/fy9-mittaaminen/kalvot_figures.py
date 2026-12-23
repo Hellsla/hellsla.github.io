@@ -107,6 +107,8 @@ def bad_graph():
     f.arrow(100, 400, 560, 400, INK, 4, 20); f.arrow(100, 402, 100, 40, INK, 4, 20)
     for x, v in ((200, "1"), (300, "2"), (400, "3"), (500, "10")):
         f.line(x, 400, x, 414, INK, 3); _t(f, x, 440, v, w=60)
+    for y, v in ((330, "2"), (260, "4"), (190, "6"), (120, "8")):
+        f.line(86, y, 100, y, INK, 3); _t(f, 76, y, v, anchor="end", w=40)
     for x, y in ((200, 330), (300, 260), (400, 190), (500, 130)): f.circle(x, y, 13, COLD, WHITE, 2)
     _t(f, 560, 360, r"t\,(\text{s})", anchor="end", w=130)
     _t(f, 130, 50, r"v", anchor="start", w=50)

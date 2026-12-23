@@ -13,11 +13,11 @@
    "eyebrow": "FY9 · revision",
    "fig": "fy9-voimat/hero",
    "keys": [
-    "First the **force diagram**",
+    "First the **free-body diagram**",
     "Then the **equation of motion** $\\Sigma\\overline{F} = m\\overline{a}$",
     "Friction, slopes and connected objects"
    ],
-   "notes": "The pattern of the whole lesson: force diagram, axes, equation of motion."
+   "notes": "The pattern of the whole lesson: free-body diagram, axes, equation of motion."
   },
   {
    "type": "ennusta",
@@ -32,10 +32,10 @@
     {
      "options": [
       {
-       "text": "Normal force on the book"
+       "text": "Normal force on book"
       },
       {
-       "text": "The book's pull on the Earth", "right": true},
+       "text": "Book's pull on Earth", "right": true},
       {
        "text": "None"
       }
@@ -183,7 +183,7 @@
      "f": false
     },
     {
-     "p": "**No.** Every force has a cause, another object."
+     "p": "**No.** Every force has a cause, another object.", "f": "v"
     },
     {
      "p": "The velocity stays the same, because $\\Sigma\\overline{F} = \\overline{0}$."
@@ -207,7 +207,7 @@
      "f": false
     },
     {
-     "p": "The forces act on **different objects**."
+     "p": "The forces act on **different objects**.", "f": "v"
     },
     {
      "p": "Only the forces on the trailer decide how the trailer moves."
@@ -223,7 +223,7 @@
   {
    "type": "pohdi",
    "id": "virhe-tuki",
-   "title": "Mistake 3: $N = mg$ does not always hold",
+   "title": "Mistake 3: is $N$ always $mg$?",
    "cols": "c46",
    "left": [
     {
@@ -231,7 +231,7 @@
      "f": false
     },
     {
-     "p": "**$N > mg$**, because the net force must point upwards."
+     "p": "**$N > mg$**, because the net force must point upwards.", "f": "v"
     },
     {
      "math": "N - mg = ma \\;\\Rightarrow\\; N = m(g + a)"
@@ -311,7 +311,7 @@
      "f": false
     }
    ],
-   "notes": "The friction force is μmg = 0.25 · 118 N ≈ 29 N, so about 16 N of the pull is left to accelerate the box."
+   "notes": "The friction force is μmg = 0.25 · 117.7 N ≈ 29 N, so about 16 N of the pull is left to accelerate the box."
   },
   {
    "type": "pohdi",
@@ -324,10 +324,10 @@
      "f": false
     },
     {
-     "p": "The acceleration decreases, because $\\Sigma F = mg - F_\\text{v}$ decreases."
+     "p": "The acceleration decreases, because $\\Sigma F = mg - F_\\text{v}$ decreases.", "f": "v"
     },
     {
-     "p": "When $F_\\text{v} = mg$, the acceleration is zero and the speed is the **terminal velocity**."
+     "p": "When $F_\\text{v} = mg$, the acceleration is zero and the speed is the **terminal velocity**.", "f": "t"
     }
    ],
    "right": [

@@ -34,7 +34,7 @@
      {"math": "p_1V_1 = p_2V_2, \\qquad V \\propto T, \\qquad p \\propto T", "main": true}],
    "notes": "Boylen laki vakiolämpötilassa, muut suoraan verrannollisuuksia vain kelvinlämpötilalla."},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Mikä pysyy vakiona?", "sim": "fy3-9", "poster": "kalvo/hero", "notes": "Valitse tilanmuutos ja kysy ensin, millainen kuvaaja syntyy. Tallenna muutama mittaus ja piirrä myös p luvun 1/V funktiona."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Millainen kuvaaja syntyy?", "sim": "fy3-9", "poster": "kalvo/hero", "notes": "Kysy ensin, millainen kuvaaja syntyy, ja valitse tilanmuutos vasta sitten. Tallenna muutama mittaus ja piirrä isotermisessä muutoksessa myös p luvun 1/V funktiona."},
 
   {"type": "teoria", "id": "kone", "title": "Kaasun työ ja lämpövoimakone", "cols": "c46",
    "left": [{"p": "Vakiopaineessa laajeneva kaasu tekee työn", "f": false},

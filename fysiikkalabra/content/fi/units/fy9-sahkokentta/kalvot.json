@@ -48,13 +48,13 @@
    "left": [{"fig": "kalvo/tunnista", "f": false}],
    "notes": "Kysy ensin luokalta: mikä tehtävän sana tai kuva kertoo lain?"},
 
-  {"type": "pohdi", "id": "virhe-suunta", "title": "Virhe 1: voima ei aina ole kentän suuntainen", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-suunta", "title": "Virhe 1: onko voima aina kentän suuntainen?", "cols": "c46",
    "left": [{"p": "Kenttä osoittaa oikealle. Mihin suuntaan voima osoittaa negatiiviseen varaukseen?", "f": false},
      {"p": "**Vasemmalle.** $\\overline{F} = Q\\overline{E}$, ja $Q$ on negatiivinen.", "f": "x"},
      {"p": "Kenttäviivat näyttävät voiman suunnan vain positiiviselle varaukselle."}],
    "right": [{"fig": "kalvo/voima-q", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-nelio", "title": "Virhe 2: etäisyys tulee toiseen potenssiin", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-nelio", "title": "Virhe 2: kolminkertainen etäisyys", "cols": "c46",
    "left": [{"p": "Varausten etäisyys kolminkertaistetaan. Kuinka suuri voima on?", "f": false},
      {"p": "**Yhdeksäsosa** alkuperäisestä, koska $F \\propto \\tfrac{1}{r^2}$.", "f": "x"},
      {"p": "Kuvaajassa $2r$ antaa neljäsosan voimasta."}],

@@ -117,8 +117,10 @@ def times():
     f.rect(X(14.19), 232, X(14.35) - X(14.19), 36, COLD_LIGHT, None, 0)
     for t in (14.21, 14.35, 14.28, 14.19, 14.32):
         f.circle(X(t), 250, 12, COLD, INK, 2)
+    f.add('<g class="f" data-f="ka">')
     f.line(X(14.27), 190, X(14.27), 290, GOOD, 6)
     f.tex(X(14.27), 160, r"\bar{t} = 14{,}27\,\text{s}", "middle", GOOD, 40, 300)
+    f.add("</g>")
     f.tex(X(14.19), 330, r"14{,}19", "middle", INK, 36, 130)
     f.tex(X(14.35), 330, r"14{,}35", "middle", INK, 36, 130)
     return f.svg()

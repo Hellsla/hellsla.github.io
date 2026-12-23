@@ -28,7 +28,7 @@
      {"p": "Vesi: $c = 4190\\,\\text{J/(kg}\\cdot\\text{K)}$, $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$."}],
    "right": [{"fig": "kalvo/kayra", "f": false}]},
 
-    {"type": "kokeile", "id": "simulaatio", "title": "Mihin energia menee, kun lämpötila ei muutu?", "sim": "fy3-7", "poster": "fy9-lampo/hero", "notes": "Lämmitä jäästä höyryksi. Pysäytä sulamisen aikana ja kysy, miksi lämpötila pysyy samana."},
+    {"type": "kokeile", "id": "simulaatio", "title": "Mihin energia menee, kun lämpötila ei muutu?", "sim": "fy3-7", "poster": "fy9-lampo/hero", "notes": "Aseta massaksi 1,00 kg, tehoksi 500 W ja nopeudeksi hidas ja lämmitä jäästä höyryksi. Kysy sulamisen aikana, miksi lämpötila pysyy samana."},
 
   {"type": "teoria", "id": "tasapaino", "title": "Eristetty astia: energia säilyy", "cols": "c46",
    "left": [{"math": "Q_\\text{luovutettu} = Q_\\text{vastaanotettu}", "main": true, "f": false},

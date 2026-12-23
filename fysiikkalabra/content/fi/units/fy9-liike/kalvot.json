@@ -46,7 +46,7 @@
      {"p": "Alemman auton vauhti kasvaa, koska suunnat ovat samat."}],
    "right": [{"fig": "kalvo/braking", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-laki", "title": "Virhe 3: lakipisteessä kiihtyvyys ei ole nolla", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-laki", "title": "Virhe 3: mikä on kiihtyvyys lakipisteessä?", "cols": "c46",
    "left": [{"p": "Pallo heitetään vinosti ylöspäin. Mikä on sen kiihtyvyys radan korkeimmalla kohdalla, kun ilmanvastusta ei oteta huomioon?", "f": false},
      {"p": "**$g = 9{,}81\\,\\text{m/s}^2$ alaspäin**, koko lennon ajan.", "f": "v"},
      {"p": "Korkeimmalla kohdalla vain nopeuden pystykomponentti $v_y$ on nolla. Vaakasuora nopeus säilyy."}],
