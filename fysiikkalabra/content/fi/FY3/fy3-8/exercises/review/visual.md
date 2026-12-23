@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f68701b76c72b34e
-SCOPE: delta added-exercise from d5da62db5dfdd014 base 7c23a78e2fbb
+CONTENT-HASH: d4a3843f23181385
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fy3-8-L2-11 Tarkempi lasku — the chain ends with a comma and the "siis 4,8·10^-1 m" continues outside it; acceptable, but a plain full stop after 0,48 m and a new sentence would read cleaner.
-- [Minor] fy3-8-L2-11 Arvio päässä — "Pyöristys tuottaa tässä kymmenkertaisen virheen" is a good pointer; add that the rounded estimate $10^{-1}\,\text{m}$ is therefore not the answer, so a student does not stop there.
+- [Minor] fy3-8-L2-11 task — "Suuruusluokka on kymmenpotenssi" is bare before the threshold rule; clearer: "Ilmoita suuruusluokka kymmenpotenssina. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi."
+- [Minor] fy3-8-L2-11 Tarkempi lasku (not changed here) — the aligned block ends with a comma and the sentence continues below; end with a full stop and start "Se on …".
 
 ## Checked
-- Delta, added exercise only: fy3-8-open-exercises-L2-1280-15 (task 10-20, both choice sets, feedback, Vastaus) and -16 (whole solution, aligned Tarkempi lasku block, Järkevyys).
-- Judged typography (aligned chains, order principle > symbols > substitution > result), Finnish, no figure involved, the set reading as one; layout checks by the packet.
+- Delta: fy3-8-L2-11 (task 10-20), the new definition sentences in the task and the "mental estimate" paragraph of the solution; diff read for this language.
+- Own Playwright captures of li#fy3-8-L2-11 from the built preview, answer and solution opened, 390 and 1280 px: task, both choice sets, whole solution. No .katex-error, no clipping or overflow; the sticky bar crossing the options is a capture artefact.
+- No figure in this exercise. Layout at 360 px reported as passed by the caller.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

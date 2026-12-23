@@ -426,7 +426,7 @@ $$. Lasku $289\,080 : 876\,000 = 0{,}33$.
 **Kaava:** $E = Pt$ ja $E = Hm \Rightarrow m = \dfrac{Pt}{H}$
 **Muunnokset:** $2{,}0\,\text{MW} = 2{,}0\,\tfrac{\text{MJ}}{\text{s}}$ ja $1\,\text{h} = 3600\,\text{s}$. Siis $E = 2{,}0\,\tfrac{\text{MJ}}{\text{s}} \cdot 3600\,\text{s} = 7200\,\text{MJ}$.
 **Sijoitus:** $m = \dfrac{7200\,\text{MJ}}{10\,\tfrac{\text{MJ}}{\text{kg}}} = 720\,\text{kg}$
-**Vastaus:** $m \approx 720\,\text{kg}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{MW}$. Lämpöarvo $10\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja). Eri taulukoiden arvot eroavat vähän. Vastaus kelpaa, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** $m \approx 720\,\text{kg}$, kaksi merkitsevää numeroa kuten tehossa $2{,}0\,\text{MW}$. Lämpöarvo $10\,\tfrac{\text{MJ}}{\text{kg}}$ on MAFY-taulukosta (Polttoaineiden LHV-lämpöarvoja). Eri taulukoiden arvot eroavat vähän. Vastaus kelpaa noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Turpeen lämpöarvo on pieni, joten sitä palaa paljon: noin $0{,}7$ tonnia tunnissa, eli noin $12\,\text{kg}$ minuutissa. Se sopii pieneen $2\,\text{MW}$:n voimalaan.
 
 ## fy2-6-L2-08

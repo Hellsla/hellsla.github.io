@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b73662d5c008530b
-
-Delta review (Malusin laki poisto), scope: unit.md formula row I = I_0 cos^2 theta and its two explanation sentences removed from the Valo kaavat block and paragraph.
+CONTENT-HASH: 7af70989343bbd2e
 
 ## Blocking
-None. The remaining symbols (c, f, lambda, T, b, n, v, alpha_1, alpha_2, d, k, thin-film 2nd) are all still defined. No leftover Malus, I_0 or analyser wording remains in the unit (grep). The grating-order and thin-film sentences are unchanged and read coherently after the removal.
+- Ei estäviä. Edellisen kierroksen kohta (s16 d, 2. kriteeri) on korjattu ja vastaa nyt 1. kriteeriä ja mallivastausta.
 
 ## Polish
-None.
+- `solutions.md` s16 d: testaus vertaa vain ehjään putkeen, mutta 4. kriteeri vaatii myös muoviputken ajan. Lisää muoviputki mallivastaukseen.
+- `inquiry.json` putki-ennuste, 3. vaihtoehto: palaute voisi sanoa, että vastusvoima voi olla painon suuruinen, mutta silloin nopeus on vakio eikä nolla (sovella s16 b).
+
+## Checked
+Delta: putki-ennuste (myös 6591e86b0b: tasan yksi oikea vaihtoehto, 3. vaihtoehto fysikaalisesti väärä ja sen palaute oikein), aineisto kolmella putkella (18,7 mW; 35 mW; 0,15 mJ; 118 mJ), s16 b (0,147/2,2 = 6,6 % ≈ 7 %), s16 d, teacher.md. Raollinen rengas (selitystehtävä) on eri tapaus ja oikein.

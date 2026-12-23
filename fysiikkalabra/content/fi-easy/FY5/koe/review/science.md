@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6205727bd15bf943
+CONTENT-HASH: 1042381a8856746d
 
 ## Blocking
 None.
 
 ## Polish
-None. Both polish items of the previous report are fixed.
+- fy5-k1 d, solution: "Luku 2,4 on lähempänä lukua 1 kuin lukua 10. Siksi suuruusluokka on 10^-7 N" is true and gives the right answer, but it uses another criterion than the task now states. For a factor of 4 the two would disagree (4 is nearer to 1 than to 10, yet over 3). Suggested: "Kerroin 2,4 ei ole yli 3. Siksi suuruusluokka on 10^-7 N."
 
 ## Checked
-- Delta review from hash 829b3e4227dd843e. Undoing exactly the two edits in memory gives that hash again, so nothing else in the hashed files (tasks.json, solutions.md, answers.py, figures.py) has changed.
-- fy5-k2 c, criterion 1: "Varsi on voiman etäisyys kiertopisteestä, mitattuna kohtisuoraan voiman suuntaa vastaan" is the correct definition of the lever arm and agrees with the solution of k1 a. The Finnish criterion has no definition; the added sentence explains the term and asks nothing more of the student. The claim itself (the bolt force decreases because the arm about B shortens, and the board's weight still needs a bolt force at the support) matches the Finnish.
-- fy5-k4 c, Järkevyys: the least-squares line minimises the sum of the squares of the points' vertical distances from the line, as the text now says. The Finnish names the method without explaining it; the explanation contradicts nothing there.
-- k4 c recomputed from the task's table: the least-squares slope is $4{,}02\,\text{s}^2/\text{m}$ and the intercept $0{,}09\,\text{s}^2$, both as stated. The slope between the points read from the line gives $g \approx 9{,}83\,\text{m/s}^2$, the stated answer.
-- tasks.json against the Finnish original by script: same structure, and no point value, `correct` index, answer value or tolerance differs. `practice.py check` passes (7 tasks, 120 points).
-- The rest was judged in the earlier reviews and is not re-judged here. Rendered figures were not inspected.
+- Delta review: only the changed definition of order of magnitude in fy5-k1 d was reviewed, with that part's options and solution. Against origin/main it is the only change in the exam. Everything else rests on the earlier PASS (hash 6205727bd15bf943) and was not re-judged.
+- The new rule (a power of ten; if the factor in front is over 3, take the next larger one) is correct: the logarithmic limit is √10 ≈ 3,16, so 3 is a suitable rounding.
+- The marked answer still follows: F = 6,674·10^-11 · 60 · 60 / 1,0² N = 2,40·10^-7 N. The factor 2,4 is not over 3, so the order of magnitude is 10^-7 N (option index 1).
+- The distractors stay wrong and match their explanations under the new rule: distance in centimetres 2,4·10^-11 N → 10^-11 N; masses in grams 0,24 N → 10^-1 N; the weight 60 · 9,81 N ≈ 590 N = 5,9·10^2 N → 10^3 N.

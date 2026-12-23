@@ -135,7 +135,7 @@
     {
       "id": "fy4-2-L1-10",
       "level": 1,
-      "text": "Matkustajakone kiihtyy kiitotiellä levosta nopeuteen $70\\,\\text{m/s}$. Siihen menee noin $25\\,\\text{s}$, ja kiihtyvyys on tasainen. Sitten kone nousee ilmaan. Arvioi ensin päässä, minkä suuruusluokan matkan kone kulkee kiitotiellä. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Matkustajakone kiihtyy kiitotiellä levosta nopeuteen $70\\,\\text{m/s}$. Siihen menee noin $25\\,\\text{s}$, ja kiihtyvyys on tasainen. Sitten kone nousee ilmaan. Arvioi ensin päässä, minkä suuruusluokan matkan kone kulkee kiitotiellä. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
