@@ -38,6 +38,7 @@
   },
   {
    "id": "fy4-16-L1-05",
+   "figure": "fy4-16/ex-pulkka",
    "level": 1,
    "text": "Pulkka liukuu suoraa rinnettä alas tasaisella nopeudella. Pulkan ja lumen välinen liukukitkakerroin on $0{,}15$, ja ilmanvastus jätetään huomiotta. Kuinka suuri on rinteen kaltevuuskulma?",
    "answer": 8.530766,

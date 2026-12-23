@@ -350,6 +350,7 @@
     },
     {
       "id": "fy4-6-L2-08",
+      "figure": "fy4-6/ex-laatikot",
       "level": 2,
       "text": "Neljä laatikkoa on lattialla tai rinteellä. Jokaiseen laatikkoon vaikuttavat vain paino, tukivoima ja kitka. Laatikkoon B vaikuttaa lisäksi vaakasuora työntö. Ilmanvastusta ei oteta huomioon. Laatikoiden tiedot ovat esimerkkiarvoja.\n\nLaatikko A: massa $20\\,\\text{kg}$, liukuu vaakasuoralla lattialla, liukukitkakerroin $0{,}30$.\n\nLaatikko B: massa $40\\,\\text{kg}$, on vaakasuoralla lattialla. Sitä työnnetään vaakasuoraan $30\\,\\text{N}$:n voimalla, mutta se ei liiku. Lepokitkakerroin on $0{,}50$.\n\nLaatikko C: massa $10\\,\\text{kg}$, liukuu vaakasuoralla lattialla, liukukitkakerroin $0{,}45$.\n\nLaatikko D: massa $25\\,\\text{kg}$, on levossa rinteellä. Rinteen kaltevuuskulma on $30^\\circ$ ja lepokitkakerroin $0{,}70$.\n\nMissä järjestyksessä laatikot ovat, kun ne järjestetään niihin vaikuttavan kitkavoiman suuruuden mukaan pienimmästä suurimpaan?",
       "kind": [

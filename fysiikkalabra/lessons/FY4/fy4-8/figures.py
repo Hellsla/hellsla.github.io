@@ -97,7 +97,7 @@ def tyo():
             f.tex(cx, 262, r"W > 0", "middle")
             f.tex(cx, 296, r"\text{liikkeen suuntaan}", "middle", w=180)
         elif k == 1:
-            f.arrow(cx + 20, fy, cx - 54, fy, RED, 4, 15); f.tex(cx - 62, fy - 26, r"\overline{F}_\mu", "middle", RED)
+            f.arrow(cx - 36, fy, cx - 92, fy, RED, 4, 15); f.tex(cx - 62, fy - 26, r"\overline{F}_\mu", "middle", RED)
             f.tex(cx, 262, r"W < 0", "middle")
             f.tex(cx, 296, r"\text{liikettä vastaan}", "middle", w=180)
         else:

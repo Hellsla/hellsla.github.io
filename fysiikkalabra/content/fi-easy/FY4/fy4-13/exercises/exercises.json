@@ -149,6 +149,7 @@
     },
     {
       "id": "fy4-13-L2-04",
+      "figure": "fy4-13/ex-atwood",
       "level": 2,
       "text": "Väkipyörän yli kulkevan kevyen ja venymättömän langan päissä roikkuu kaksi kappaletta. Kevyemmän massa on $0{,}60\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja raskaampi laskee kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$. Väkipyörä on kevyt ja kitkaton, ja ilmanvastus jätetään huomiotta. Piirrä kummankin kappaleen voimakuvio. Kuinka suuri on raskaamman kappaleen massa?",
       "answer": 0.91,
@@ -255,6 +256,7 @@
     },
     {
       "id": "fy4-13-L2-08",
+      "figure": "fy4-13/ex-kaksi-koetta",
       "level": 2,
       "kind": [
         "concept",

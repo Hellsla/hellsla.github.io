@@ -264,9 +264,53 @@ def karry_vt_points():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points}
+def ex_atwood():
+    """Exercise L2-04: the two bodies over a pulley with the given mass 0,60 kg and acceleration 2,0 m/s2; the heavier
+    mass is unknown (the sizes are not to the mass ratio, which would give the answer away)."""
+    f = Fig("fy413-ex-atwood", 340, "Katosta riippuvan väkipyörän yli kulkee lanka, jonka päissä roikkuu kaksi kappaletta. Vasemman, "
+            "kevyemmän kappaleen massa on 0,60 kilogrammaa. Oikean, raskaamman kappaleen massa on merkitty kirjaimella m. "
+            "Raskaampi laskee kiihtyvyydellä 2,0 metriä sekunnissa toiseen, ja sen vieressä on kiihtyvyyden nuoli alas.")
+    atwood_scene(f, 140, 10, m1h=36, m2h=48)
+    f.tex(226, 205, r"0{,}60\,\text{kg}", "end")
+    f.tex(292, 298, r"m", "middle")
+    FBD(f, 1).motion(r"a = 2{,}0\,\text{m/s}^2", (0, -1), (350, 220), 70, lab=(92, 0), kind="acceleration")
+    return f.svg()
+
+
+def ex_kaksi_koetta():
+    """Exercise L2-08: the two experiments side by side, the masses swapped; no tension or weight drawn."""
+    f = Fig("fy413-ex-kaksi-koetta", 340, "Kaksi koetta vierekkäin. Kummassakin kärry on kitkattomalla pöydällä, ja siihen sidottu lanka "
+            "kulkee pöydän reunalla olevan väkipyörän yli punnukseen, joka roikkuu pöydän vieressä. Kokeessa 1 kärryn massa on "
+            "1,6 kilogrammaa ja punnuksen massa 0,40 kilogrammaa. Kokeessa 2 kärryn massa on 0,40 kilogrammaa ja punnuksen "
+            "massa 1,6 kilogrammaa.")
+    f.line(300, 12, 300, 328, RULE, 1.5, "6 6")
+
+    def scene(ox, title, mc, mw, big_cart):
+        top = 150
+        f.tex(ox + 144, 28, title, "middle", MUTED)
+        f.rect(ox + 14, top, 190, 12, SAND_DARK, GRAIN, 2.5, 2)
+        for x in (ox + 24, ox + 158): f.rect(x, top + 12, 12, 148, SAND_DARK, GRAIN, 2.5)
+        ground(f, ox + 8, ox + 280, top + 160)
+        px = ox + 214
+        pulley(f, px, top - 12)
+        f.rect(ox + 196, top - 4, 12, 10, METAL_EDGE, INK, 1.5)
+        right = cart(f, ox + 62, top, 74, extra_block=big_cart)
+        f.path(f"M{right},{top - 20} H{px} A12,12 0 0 1 {px + 12},{top - 8} V{top + 46}", stroke=COPPER, w=2.5)
+        h = 46 if not big_cart else 28
+        block(f, px + 12 - (17 if not big_cart else 12), top + 46, 34 if not big_cart else 24, h)
+        f.tex(ox + 100, top - 68, mc, "middle")
+        f.tex(px + 12, top + 46 + h + 24, mw, "middle")
+
+    scene(0, r"\text{koe 1}", r"1{,}6\,\text{kg}", r"0{,}40\,\text{kg}", True)
+    scene(304, r"\text{koe 2}", r"0{,}40\,\text{kg}", r"1{,}6\,\text{kg}", False)
+    return f.svg()
+
+
+FIGURES = {"hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "ex-atwood": "safe: situation picture of task fy4-13-L2-04 (0,60 kg, a = 2,0 m/s2, heavier mass unknown); no forces",
+    "ex-kaksi-koetta": "safe: situation picture of the two experiments of task fy4-13-L2-08; no forces, no tension",
     "esimerkki": "reveals: the situation picture and the two force diagrams of the worked example (cart 1,5 kg, weight 0,60 kg)",
     "tilanne": "reveals: the situation picture and the two force diagrams of a cart pulled over a table by a hanging weight (a theory figure)",
     "atwood": "reveals: the situation picture and the two force diagrams of two bodies hanging over a pulley (a theory figure)",
