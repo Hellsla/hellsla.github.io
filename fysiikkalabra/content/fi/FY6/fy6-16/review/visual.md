@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 397245885f6de78e
+CONTENT-HASH: 70b00bde89ce1655
 
 ## Blocking
-- none
+-
 
 ## Polish
-- [Minor] figure fig-4 (charging power P(t)): the label box "varaus 99 %" covers part of the falling curve, which looks broken between about 5,3 h and 5,7 h (unchanged by this delta). Move the label above or right of the end point.
+- [Minor] fy6-16-fig-2-390 — the charger cable tail runs out of the bottom edge and looks cut; the lower breakers touch the panel border — lift the lower row a few px
 
 ## Checked
-batch delta review: Pohjatiedot box (5) at 390; figs 1-4 and fig-row-1280.
+- batch delta review: listed fig-N-390 captures (montage at native width) and fig-row-1280 (no sim capture listed)

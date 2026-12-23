@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1ddfbcc6fc1eb87f
+CONTENT-HASH: b2aba1db5a8d4b7f
 
 ## Blocking
-- none
+-
 
 ## Polish
-- [Minor] solutions.md fy6-15-L3-04: the answer is now $20\,\text{A}$, but Järkevyys says "Raja $20{,}5\,\text{A}$ on mitatun suurimman virran..." Write "Laskettu raja $20{,}5\,\text{A}$ (ennen pyöristämistä) on...".
+-
 
 ## Checked
-- Delta: L3-04 (15-22) and L3-05 (15-23) with solutions open, from my own 390 px element captures of the current preview (exercises/review holds no shots).
-- Rendering, wrapping, units, decimal comma and Finnish of the changed text; no clipping.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-15.html: L3-02, L1-09. Contact sheets not reopened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5

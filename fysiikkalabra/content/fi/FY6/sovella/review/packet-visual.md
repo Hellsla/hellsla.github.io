@@ -1,5 +1,5 @@
 # Packet: FY6-sovella (Sovella itsenäisesti, fi)
-Role: **visual** (`.claude/agents/visual-editorial-reviewer.md`). Mode: **full**. Content hash now: `41f98b1f6aaa43ad`.
+Role: **visual** (`.claude/agents/visual-editorial-reviewer.md`). Mode: **full**. Content hash now: `f5242dda286c62e4`.
 House rules: `CLAUDE.md` (in your context). This is not a lesson: no inquiry stages, no exercises; judge the page as the Sovella itsenäisesti it is (an investigation: the student's working instructions by working mode, the figures and set-up sketches, the data tables and graphs, the teacher's notes; a guide: the screenshots of the software are the school's own and are judged for legibility and fit, not redrawn).
 
 ## Your standard (docs/EDITORIAL_QUALITY_STANDARD.md: severity and dimensions 7–10)
@@ -201,7 +201,7 @@ whitespace anywhere.
 ### content/fi/FY6/sovella/tasks.json
 ```json
 {
-  "intro": "Neljä tehtävää kokoaa moduulin: pariston mittauksen, virtapiirin, sähkökentän ja kondensaattorin. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi.",
+  "intro": "Neljä tehtävää kokoaa moduulin: pariston mittauksen, virtapiirin, sähkökentän ja kondensaattorin. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy6-s1",
@@ -298,7 +298,7 @@ whitespace anywhere.
               "name": "osuus",
               "value": 13,
               "unit": "%",
-              "tolerance": 0.05
+              "tolerance": 0.08
             }
           ],
           "criteria": [
@@ -333,7 +333,7 @@ whitespace anywhere.
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Ääriviivan kulmakerroin poikkeaa sovitetun suoran kulmakertoimesta $\\tfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$, joten $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$ pelkän hajonnan perusteella."
+              "detail": "Jyrkimmän mahdollisen suoran kulmakerroin poikkeaa sovitetun suoran kulmakertoimesta $\\tfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$, joten $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$ pelkän hajonnan perusteella."
             },
             {
               "text": "Ehdotin parannusta, joka vähentää pariston purkautumisen vaikutusta, esimerkiksi satunnaisen mittausjärjestyksen tai sarjan toistamisen käänteisessä järjestyksessä.",
@@ -450,7 +450,7 @@ whitespace anywhere.
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Rinnankytketyt lamput eivät ole täysin toisistaan riippumattomia, kun kaapelilla on resistanssi: jos kaapelin resistanssi olisi nolla, lampun A kirkkaus ei muuttuisi."
+              "detail": "Lamppu A kirkastuu, virta pienenee ja kaapeli lämpenee vähemmän, koska kaapelin jännitehäviö pienenee."
             }
           ]
         },
@@ -577,7 +577,7 @@ whitespace anywhere.
           "id": "c",
           "kind": "word",
           "points": 4,
-          "text": "Mittauksessa pisaroiden osumanopeudeksi saadaan noin $5{,}0\\,\\text{m/s}$. Selitä, miksi mitattu nopeus poikkeaa b-kohdan tuloksesta, ja päättele, minne sähkökentän tekemä työ jää.",
+          "text": "Mittauksessa pisaroiden osumanopeudeksi saadaan noin $5{,}0\\,\\text{m/s}$. Selitä, miksi mitattu nopeus poikkeaa b-kohdan tuloksesta. Laske, kuinka suuri osa sähkökentän tekemästä työstä muuttuu liike-energiaksi, ja päättele, minne loput siirtyy.",
           "criteria": [
             {
               "text": "Kirjoitin, että b-kohdan malli jätti ilmanvastuksen pois ja että ilmanvastus kasvaa nopeuden mukana, kunnes se on likimain yhtä suuri kuin sähkövoima.",
@@ -711,7 +711,7 @@ whitespace anywhere.
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $\\Delta W = 0{,}462 \\cdot 14{,}85\\,\\text{J} = 6{,}86\\,\\text{J}$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\quad \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $\\Delta W = 0{,}462 \\cdot 14{,}85\\,\\text{J} = 6{,}86\\,\\text{J}$."
             },
             {
               "text": "Vertasin energian osuutta (noin $46\\,\\%$) jännitteen pienenemiseen (noin $27\\,\\%$) ja kirjoitin, että energia riippuu jännitteen neliöstä.",
@@ -725,7 +725,7 @@ whitespace anywhere.
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Kuinka suuri on kondensaattorista salaman aikana kulkenut keskimääräinen virta?",
+          "text": "Kuinka suuri on kondensaattorista salaman aikana kulkenut keskimääräinen virta? Vertaa tulosta virtaan, jonka pieni paristo voi antaa.",
           "answer": {
             "value": 26.4,
             "unit": "A",
@@ -863,12 +863,12 @@ Lähdejännitteeseen vaikutus on pieni, koska pienimmällä virralla mitattiin e
 ### Hyväksytään myös
 - a-kohdassa kuvaajan pystyakseli voi alkaa nollasta, kunhan pisteet ja $E$ erottuvat; silloin suora voidaan jatkaa myös vaaka-akselille, jossa $I_\text{k} = \tfrac{E}{R_\text{s}} \approx 3{,}8\,\text{A}$. Täyttää rastit *Merkitsin kuvaajan kummallekin akselille…* (a) ja *Piirsin pisteisiin sopivan suoran…* (a).
 - b-kohdassa kulmakertoimen lukema $-1{,}1\ldots-1{,}3\,\text{V/A}$ (vastaus $R_\text{s}$ noin $1{,}1\ldots1{,}3\,\Omega$) ja lähdejännite $4{,}5\ldots4{,}7\,\text{V}$ hyväksytään. Myös laskimen tai taulukkolaskennan sovitus hyväksytään. Täyttää rastit *Määritin kulmakertoimen suoralta kahdesta…* (b), *Kirjoitin lähtöyhtälön ja ratkaisin…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
-- d-kohdassa epävarmuuden saa arvioida myös sovittamalla ääriviivat ja lukemalla niiden kulmakertoimet. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden…* (d).
+- d-kohdassa epävarmuuden saa arvioida myös piirtämällä jyrkimmän ja loivimman pisteisiin vielä sopivan suoran ja lukemalla niiden kulmakertoimet. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden…* (d).
 
 ### Yleisiä virheitä
 - Pisteet yhdistetään murtoviivaksi tai suora pakotetaan kulkemaan origon kautta, vaikka $U$ ei ole nolla virran ollessa nolla.
 - Kulmakerroin luetaan kahdesta peräkkäisestä mittauspisteestä eikä kaukana toisistaan olevista suoran pisteistä.
-- Kulmakertoimen etumerkki jätetään huomiotta, tai $R_\text{s}$ laskee $U : I$ yksittäisestä mittauksesta, jolloin saadaan ulkoisen vastuksen arvo, ei sisäistä resistanssia.
+- Kulmakertoimen etumerkki jätetään huomiotta, tai $R_\text{s}$ lasketaan suhteena $U : I$ yksittäisestä mittauksesta, jolloin saadaan ulkoisen vastuksen arvo, ei sisäistä resistanssia.
 - c-kohdassa vastuksen jännitteeksi otetaan koko lähdejännite $E$ ja unohdetaan sisäisen resistanssin jännitehäviö.
 - Epävarmuudeksi kirjoitetaan mittarin lukematarkkuus $0{,}01\,\text{V}$ sellaisenaan eikä oteta huomioon pisteiden hajontaa eikä systemaattista virhettä.
 
@@ -907,7 +907,7 @@ Lähdejännitteeseen vaikutus on pieni, koska pienimmällä virralla mitattiin e
 
 ### d)
 **Annettu:** $E = 12{,}0\,\text{V}$, $R_\text{k} = 0{,}80\,\Omega$, $R_\text{A} = 6{,}0\,\Omega$, $R_\text{B} = 12\,\Omega$, uusi lamppu C $12\,\text{V},\ 36\,\text{W}$, sulake $3{,}15\,\text{A}$ ja kaapelin raja $4{,}0\,\text{A}$
-**Kysytty:** akuston virta $I$ kolmella lampulla ja sulakkeen toiminta
+**Kysytty:** akuston virta $I$ kolmella lampulla, sulakkeen toiminta ja lamppujen jännite
 **Periaate:** Lamput ovat edelleen rinnan, joten niillä on yhteinen jännite ja resistanssit lasketaan yhteen käänteislukuina. Kaapeli on sarjassa kaikkien kanssa. Sulake on virtapiirin suojalaite: se palaa ja katkaisee piirin, jos virta ylittää sen nimellisvirran liian pitkään.
 **Kaava:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{r}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{r}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} + \dfrac{1}{R_\text{C}} \\ E - R_\text{k} I - R_\text{r} I &= 0 \\ I &= \dfrac{E}{R_\text{k} + R_\text{r}} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
@@ -1102,7 +1102,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-page-390-40.png | #41 the whole page at 390 px, every box open (teacher's notes included) (part 40/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-41.png | #42 the whole page at 390 px, every box open (teacher's notes included) (part 41/43) | 366×1408 | 687 |
 | review/shots/FY6-sovella-page-390-42.png | #43 the whole page at 390 px, every box open (teacher's notes included) (part 42/43) | 366×1408 | 687 |
-| review/shots/FY6-sovella-page-390-43.png | #44 the whole page at 390 px, every box open (teacher's notes included) (part 43/43) | 366×362 | 176 |
+| review/shots/FY6-sovella-page-390-43.png | #44 the whole page at 390 px, every box open (teacher's notes included) (part 43/43) | 366×618 | 301 |
 | review/shots/FY6-sovella-fig-1-390.png | #45 figure 1 in “1Taskulampun paristo 15 p”: Kytkentäkaavio, ei mittakaavassa: pariston mittaus. Vasemmalla on tutkittava paristo, plus | 332×182 | 80 |
 | review/shots/FY6-sovella-fig-2-390.png | #46 figure 2 in “Mallivastaus”: Kuvaaja: pariston napajännite U voltteina virran I funktiona ampeereina. Kuusi mustaa pist | 306×202 | 82 |
 | review/shots/FY6-sovella-fig-3-390.png | #47 figure 3 in “2Mökin pihavalot 15 p”: Kytkentäkaavio, ei mittakaavassa: mökin valaistus. Vasemmalla on 12 voltin akku, plusnapa  | 332×176 | 77 |
@@ -1118,7 +1118,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-stage-fy6-s1-390-9.png | #57 inquiry stage Taskulampun paristo 15 p (part 9/12) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s1-390-10.png | #58 inquiry stage Taskulampun paristo 15 p (part 10/12) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s1-390-11.png | #59 inquiry stage Taskulampun paristo 15 p (part 11/12) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s1-390-12.png | #60 inquiry stage Taskulampun paristo 15 p (part 12/12) | 366×1037 | 506 |
+| review/shots/FY6-sovella-stage-fy6-s1-390-12.png | #60 inquiry stage Taskulampun paristo 15 p (part 12/12) | 366×1091 | 532 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-1.png | #61 inquiry stage Mökin pihavalot 15 p (part 1/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-2.png | #62 inquiry stage Mökin pihavalot 15 p (part 2/11) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s2-390-3.png | #63 inquiry stage Mökin pihavalot 15 p (part 3/11) | 366×1408 | 687 |
@@ -1139,7 +1139,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-stage-fy6-s3-390-7.png | #78 inquiry stage Ruiskumaalaus 16 p (part 7/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-8.png | #79 inquiry stage Ruiskumaalaus 16 p (part 8/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s3-390-9.png | #80 inquiry stage Ruiskumaalaus 16 p (part 9/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s3-390-10.png | #81 inquiry stage Ruiskumaalaus 16 p (part 10/10) | 366×1260 | 614 |
+| review/shots/FY6-sovella-stage-fy6-s3-390-10.png | #81 inquiry stage Ruiskumaalaus 16 p (part 10/10) | 366×1314 | 641 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-1.png | #82 inquiry stage Kameran salama 14 p (part 1/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-2.png | #83 inquiry stage Kameran salama 14 p (part 2/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-3.png | #84 inquiry stage Kameran salama 14 p (part 3/10) | 366×1408 | 687 |
@@ -1149,7 +1149,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-stage-fy6-s4-390-7.png | #88 inquiry stage Kameran salama 14 p (part 7/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-8.png | #89 inquiry stage Kameran salama 14 p (part 8/10) | 366×1408 | 687 |
 | review/shots/FY6-sovella-stage-fy6-s4-390-9.png | #90 inquiry stage Kameran salama 14 p (part 9/10) | 366×1408 | 687 |
-| review/shots/FY6-sovella-stage-fy6-s4-390-10.png | #91 inquiry stage Kameran salama 14 p (part 10/10) | 366×672 | 327 |
+| review/shots/FY6-sovella-stage-fy6-s4-390-10.png | #91 inquiry stage Kameran salama 14 p (part 10/10) | 366×792 | 386 |
 | review/shots/FY6-sovella-top-1280.png | #92 first screen at 1280 px | 1280×900 | 1536 |
 | review/shots/FY6-sovella-page-1280-1.png | #93 the whole page at 1280 px, every box open (teacher's notes included) (part 1/31) | 1160×1408 | 2177 |
 | review/shots/FY6-sovella-page-1280-2.png | #94 the whole page at 1280 px, every box open (teacher's notes included) (part 2/31) | 1160×1408 | 2177 |
@@ -1181,7 +1181,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 | review/shots/FY6-sovella-page-1280-28.png | #120 the whole page at 1280 px, every box open (teacher's notes included) (part 28/31) | 1160×1408 | 2177 |
 | review/shots/FY6-sovella-page-1280-29.png | #121 the whole page at 1280 px, every box open (teacher's notes included) (part 29/31) | 1160×1408 | 2177 |
 | review/shots/FY6-sovella-page-1280-30.png | #122 the whole page at 1280 px, every box open (teacher's notes included) (part 30/31) | 1160×1408 | 2177 |
-| review/shots/FY6-sovella-page-1280-31.png | #123 the whole page at 1280 px, every box open (teacher's notes included) (part 31/31) | 1160×1269 | 1962 |
+| review/shots/FY6-sovella-page-1280-31.png | #123 the whole page at 1280 px, every box open (teacher's notes included) (part 31/31) | 1160×1379 | 2132 |
 
 ## Report: write `content/fi/FY6/sovella/review/visual.md` with the Write tool (format and severities: .claude/agents/visual-editorial-reviewer.md), under 400 words; a report only in your reply is not recorded: the gate reads the file
 Line 1 `VERDICT: PASS` or `VERDICT: FAIL`; line 2 `CONTENT-HASH: <output of python3 scripts/practice.py hash FY6>` run at the start and again at the end. Then `## Blocking` (FAIL if and only if non-empty; `[Critical|Major] file/figure — problem — why it matters — fix`), `## Polish` (at most five `[Minor]`), `## Checked` (the captures you opened; at most ten lines), `## Scores` (illustrations · typography · Finnish · accessibility, 1–5). A PASS needs the captures: if you could not look, FAIL with `visual verification incomplete`. Never edit any file but your report.

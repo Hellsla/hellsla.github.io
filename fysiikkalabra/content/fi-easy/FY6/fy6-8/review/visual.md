@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 92096057afcc1f32
+CONTENT-HASH: f19c7703b0813128
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] lesson.md "Napajännite pienenee" — "antaa jokaiselle coulombille $E$ joulea" attaches joules to a voltage symbol right after "yksikkö erottaa ne" — for science: "antaa jokaiselle coulombille energian, jonka lukuarvo jouleina on sama kuin $E$:n lukuarvo voltteina".
+- [Minor] lesson.md: the first theory paragraph is now about 140 words; start a new paragraph at "Jännitelähde ja sisäinen resistanssi voivat olla kummassa järjestyksessä tahansa."
 
 ## Checked
-- batch delta review: listed figure, simulation and 1280 px captures (current), diff text.
+batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, sim-390, the text diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

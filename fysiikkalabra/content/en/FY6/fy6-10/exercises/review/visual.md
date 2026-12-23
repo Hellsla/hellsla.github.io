@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ac986b9fbac46e51
+CONTENT-HASH: 3a5271448f133ab4
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-(none)
+- None.
 
 ## Checked
-- Delta (commit ca2e056400): own 360 px captures of preview en/fy6-10.html, L1-02 feedback for value 0.0002107 and L2-01 feedback for 0.4045; the earlier Major (plain k) is fixed. Earlier findings on unchanged text stand.
+- Delta review (en): own 390 px captures from preview/en of the full cards L3-05 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

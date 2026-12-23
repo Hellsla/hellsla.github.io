@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f27bda8af7023d1d
+CONTENT-HASH: 23237fcebb78ba3d
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] fy6-12-L2-05 "Taulukon tulkinta" at 360 px — the line $k = 25{,}1\,\text{V} : 5{,}0\,\text{cm} = …$ renders noticeably smaller than the text around it — put it in its own aligned display.
+- none
 
 ## Checked
-- Delta: own 360 px captures of the built cards L1-01, L2-05 with answers and solutions open (rendering, clipping, figures, Selkeä suomi of the changed text). 
+Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L1-06, L2-06, L3-04, L3-05), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

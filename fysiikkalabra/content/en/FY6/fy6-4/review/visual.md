@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f0c5c8a5863f6d1b
+CONTENT-HASH: 0e16e74f4b202256
 
 ## Blocking
+- None.
 
 ## Polish
+- None.
 
 ## Checked
-batch delta review: fy6-4 sim-390, fig-1 to fig-6-390, fig-row-1280, the changed total-resistance sentence.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280; diff as given in the batch packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

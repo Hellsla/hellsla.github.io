@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5f669ef0ff335019
+CONTENT-HASH: 70baf49a5c3ce643
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] sim-390 — two closed boxes "Assumptions of the model and explanation" and "Assumptions of the model" (pre-existing) — keep one or rename the first.
+- None.
 
 ## Checked
-batch delta review: fy6-3 sim-390, listed figures (fig-1 to 9, 15), fig-row-1280.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280; diff as given in the batch packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

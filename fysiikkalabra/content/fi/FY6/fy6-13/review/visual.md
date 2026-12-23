@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f1673f308fe79a2c
+CONTENT-HASH: 82c5859b59056983
 
 ## Blocking
-- none
+-
 
 ## Polish
-- none
+-
 
 ## Checked
-batch delta review: Pohjatiedot box (4) opened at 390; sim, figs and fig-row-1280.
+- batch delta review: listed fig-N-390 captures (montage at native width), sim-390 and fig-row-1280 of this lesson

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 76b9c5d5677e19c6
+CONTENT-HASH: 947e1c91b26c0427
 
 ## Blocking
-(none)
+-
 
 ## Polish
-- [Minor] lesson.md, the changed mains paragraph: "Tässä kurssissa" is unidiomatic; write "Tällä kurssilla".
+-
 
 ## Checked
-- batch delta review: fig-1..8 and 11..13-390, fig-row-1280, theory-1280-1..3; the changed earthing, RCD and mains paragraphs render cleanly.
+- batch delta review: listed fig-N-390 captures (montage at native width) and fig-row-1280 (no sim capture listed)

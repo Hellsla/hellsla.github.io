@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 62888764831fc4c0
+CONTENT-HASH: 0b2be1e63a96f75b
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-- [Minor] tasks.json s1 text and solutions.md — "creep of the reading" is unusual and makes the sentence on drift velocity odd — "This slow change … is called drift of the reading. It is not the same thing as the drift velocity …".
-- [Minor] s1 — internal resistance is R_int here but R_s in the chapters and the example exam — use R_s.
-- [Minor] s1 graph at 360 px (model answer) — tick labels very small — a full-width figure on phones would help.
+- [Minor] tasks.json — "creep of the reading" is unidiomatic — "drift of the reading".
+- [Minor] internal-resistance symbol — R_int here and R_s elsewhere in the course — use one, or keep with its definition.
+- [Minor] s1 model-answer graph and s2 circuit — the smallest labels are about 10-11 px at 360 px — enlarge slightly.
 
 ## Checked
-- Delta (commit ca2e056400): own 360 px captures of preview en/FY6-sovella.html, all details open: s4 b rubric row (the earlier Major, now re-broken and fits), s1 d rubric row and accepted-answer text; overflow and KaTeX-error probe clean. Earlier findings on unchanged text kept.
+- Own captures of preview/en/FY6-sovella.html: the whole page at 390 px with all details open (8 tiles) and all 4 figures at 2x; part of the page at 1280 px; no overflow or KaTeX errors at 360 and 390 px; label sizes measured.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

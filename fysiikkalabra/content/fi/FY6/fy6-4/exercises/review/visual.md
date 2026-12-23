@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9f3ec8651fee1f25
+CONTENT-HASH: c49bc92dd233de63
 
 ## Blocking
-(none)
+-
 
 ## Polish
-- [Minor] exercises.json fy6-4-L1-02, L1-05, L1-08, L2-04 (hint after the reciprocal value) — the quantity is plain text with a slash, "suureen 1/R" — write "suureen $\frac{1}{R}$".
+- [Minor] fy6-4-L1-07 — 'Ihanteelliseen paristoon', 'Ihanteellisen pariston' while fy6-8 teaches 'ideaalinen jännitelähde' — use one word across the module.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-4-1.png (390 px): all 21 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-4.html: L1-03, L1-07, L3-01 (changed figure task-mixed). Contact sheets not reopened.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 5 · accessibility 4
+illustrations · typography · Finnish · accessibility: 4 · 5 · 4 · 5

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5a0e5222750f2835
+CONTENT-HASH: e3c5530b92470d73
 
 ## Blocking
+- None.
 
 ## Polish
+- [Minor] figures 17-20 (check options; unchanged) — an extra minus sign in a pale box beside the electron, which already shows one — remove the extra label.
 
 ## Checked
-batch delta review: fy6-11 sim-390, listed figures (1 to 11, 17 to 21), fig-row-1280; inquiry and lesson text approvals from the packet.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280, zoomed fig-8 and fig-18; diff as given in the batch packet.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

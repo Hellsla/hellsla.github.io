@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d90ba8503841cfd0
+CONTENT-HASH: 5db94fac4923e6ad
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-(none)
+- None.
 
 ## Checked
-- batch delta review: fig-1..8 and 11..13-390, fig-row-1280, theory-1280-1..3; the changed earthing and RCD paragraphs render cleanly. The changed mains paragraph was read in the diff.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px; diff as given in the batch packet.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

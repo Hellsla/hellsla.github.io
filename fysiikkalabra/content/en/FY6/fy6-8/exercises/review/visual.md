@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 8cbb1f071bdd685d
+CONTENT-HASH: 8859629a37a9d3e4
 
 ## Blocking
-- none
+- None.
 
 ## Polish
-- none
+- None.
 
 ## Checked
-- Delta. fy6-8/task-cells (fy6-8-L3-02): three cells, the middle one reversed (long plate and + agree), shared values and 4.0 Ω lamp legible at both widths.
-- Own captures of the built preview (en), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
-- Other changed text and figures.json descriptions read in the diff.
-- Recaptured review/shots open-exercises-L3-1280-2, -3: figure and solution in place in the card.
+- Delta review (en): own 390 px captures from preview/en of the full cards L2-01, L3-04 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

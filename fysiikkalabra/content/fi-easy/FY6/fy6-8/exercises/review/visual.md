@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1588f8b883d24999
+CONTENT-HASH: 92121f22fbd52a45
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] fy6-8 feedback (L1-08, L2-01, L2-09; untouched) — 'U : I' is plain text — `$U : I$`.
+- none
 
 ## Checked
-- Delta. fy6-8/task-cells (fy6-8-L3-02): three cells, the middle one reversed (long plate and + agree), shared values and 4.0 Ω lamp legible at both widths.
-- Own captures of the built preview (fi-easy), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
-- Other changed text and figures.json descriptions read in the diff.
-- Recaptured review/shots open-exercises-L3-1280-2, -3: figure and solution in place in the card.
+Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L3-04), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

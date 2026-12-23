@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c8f37db65675a759
+CONTENT-HASH: c75e88dbe4b07d14
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- [Minor] lesson/inquiry: "Virtaa ei muutu sisäenergiaksi." and "Virtaa ei muutu valoksi eikä sisäenergiaksi." -> "Virta ei ..."
 
 ## Checked
-- batch delta review: listed figure, simulation and 1280 px captures (current), diff text; opened Pohjatiedot box at 360 px (new prior texts).
+batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, sim-390, the text diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

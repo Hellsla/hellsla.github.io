@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 52ee33c3148bd9f2
+CONTENT-HASH: 03265602b66e7a59
 
 ## Blocking
+- None.
 
 ## Polish
+- None.
 
 ## Checked
-Own 390 px captures of the current preview/en page, answers, solutions and option feedback opened: fy6-16-L1-02 (changed principle) and L2-09 (the talo-ex graph, legible). No clipping.
+- Delta review (en): own 390 px captures from preview/en of the full cards L2-02, L2-03, L2-05, L3-05 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

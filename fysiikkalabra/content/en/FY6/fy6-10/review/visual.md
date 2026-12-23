@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c3e476b4413e03b1
+CONTENT-HASH: 5cac7ea004d10ad4
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] Coulomb figure (fig-9) — the dimension line runs through the label r, which reads as struck through (pre-existing) — interrupt the line at the label or move r above it.
-- [Minor] sim-390 — two closed boxes named "Assumptions of the model…" (pre-existing) — keep one or rename.
+- None.
 
 ## Checked
-batch delta review: fy6-10 sim-390, listed figures (fig-9 also enlarged), fig-row-1280, both changed sentences.
+- batch delta review (en): montage of the packet's listed figure captures at 390 px, fig-row-1280, sim-390, zoomed fig-3 and fig-7; diff as given in the batch packet.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

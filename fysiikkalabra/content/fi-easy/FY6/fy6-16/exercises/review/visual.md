@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e582b63683ce63a5
+CONTENT-HASH: 1c3e316ff7795fa6
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] solutions.md fy6-16-L1-02 Periaate — "lasketaan sillä samalla tavalla" can read as "in that same way" — "Latauslaitteen teho lasketaan vaihtojännitteellä samalla tavalla kuin tasajännitteellä."
+- none
 
 ## Checked
-- Delta: own 360 px captures of the built cards L1-02, L2-01, L2-09 with answers and solutions open (rendering, clipping, figures, Selkeä suomi of the changed text). 
+Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L2-04, L3-02, L3-04), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
