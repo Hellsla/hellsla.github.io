@@ -386,7 +386,7 @@
       ]
     },
     {
-      "id": "fy7-3-L3-03",
+      "id": "fy7-3-L3-03", "figure": "fy7-3/task-two-wires",
       "level": 3,
       "text": "Kaksi pitkää yhdensuuntaista johdinta on $10\\,\\text{cm}$:n etäisyydellä toisistaan. Johtimissa kulkevat samansuuntaiset virrat $4{,}0\\,\\text{A}$ ja $6{,}0\\,\\text{A}$. Missä kohdassa johtimien välissä niiden yhteinen magneettikenttä on nolla? Anna vastaus etäisyytenä $4{,}0\\,\\text{A}$:n johtimesta senttimetreinä.",
       "answer": 4.0,

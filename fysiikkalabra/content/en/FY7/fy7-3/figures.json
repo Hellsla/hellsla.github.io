@@ -28,5 +28,6 @@
  "Vaihtoehto: kuvaaja, jossa vaaka-akselilla on paikka x käämin akselilla keskeltä (keski) käämin päähän (pää) ja pystyakselilla magneettivuon tiheys suhteessa keskikohdan arvoon. Katkoviiva on arvossa 1, keskikohdan arvossa. Käyrä pysyy keskellä lähes tasaisena ja kasvaa käämin päässä arvoon noin 1,4.": "Option: a graph with the position x along the axis of a coil on the horizontal axis, from the centre to the end of the coil, and the magnetic flux density relative to its value at the centre on the vertical axis. The dashed line is at 1, the value at the centre. The curve stays nearly flat in the middle and rises to about 1.4 at the end of the coil.",
  "keski": "centre",
  "pohjoinen": "north",
- "pää": "end"
+ "pää": "end",
+ "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.": "Diagram: two long parallel straight wires 10 cm apart. The current in the left wire is 4.0 A and in the right wire 6.0 A, and the currents are in the same direction."
 }
