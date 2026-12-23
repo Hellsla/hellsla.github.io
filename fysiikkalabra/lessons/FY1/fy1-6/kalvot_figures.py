@@ -159,7 +159,7 @@ def drag():
     _t(f, 165, 120, "ilmanvastus", COLD, 32, 260); _t(f, 428, 60, "ilmanvastus", COLD, 32, 260)
     _t(f, 245, 350, "paino", HEAT, 32, 130); _t(f, 505, 320, "paino", HEAT, 32, 130)
     _t(f, 165, 480, "vasara", INK, 34, 180); _t(f, 428, 480, "höyhen", INK, 34, 180)
-    _t(f, 300, 522, "nuolet eivät mittakaavassa", MUTED, 30, 520)
+    _t(f, 300, 508, "nuolet eivät mittakaavassa", MUTED, 30, 520)
     return f.svg()
 
 
