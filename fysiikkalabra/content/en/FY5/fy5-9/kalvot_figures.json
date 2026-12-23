@@ -12,5 +12,6 @@
  "istuu": "sitting",
  "seisoo": "standing",
  "Kappale 0,400 kilogrammaa jousen päässä kitkattomalla alustalla ja sekuntikello, joka näyttää 8,00 sekuntia.": "A body of 0.400 kilograms on the end of a spring on a frictionless surface and a stopwatch showing 8.00 seconds.",
- "Porraskäytävän katosta riippuva 12 metriä pitkä heiluri. Ei mittakaavassa: heilahdus on piirretty suureksi.": "A pendulum 12 metres long hanging from the ceiling of a stairwell. Not to scale: the swing is drawn large."
+ "Porraskäytävän katosta riippuva 12 metriä pitkä heiluri. Ei mittakaavassa: heilahdus on piirretty suureksi.": "A pendulum 12 metres long hanging from the ceiling of a stairwell. Not to scale: the swing is drawn large.",
+  "Kolme hetkeä allekkain: kappale kohdissa x = A, x = 0 ja x = −A jousen päässä.": "Three moments one below the other: the body on the end of a spring at x = A, x = 0 and x = −A."
 }
