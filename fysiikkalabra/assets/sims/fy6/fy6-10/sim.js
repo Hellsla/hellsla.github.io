@@ -3,8 +3,8 @@
 // (lessons/FY6/fy6-10/lesson-answers.py): point charges, F = k |q1 q2| / r², k = 8,988 · 10⁹ N m²/C², in mN; the force on
 // sphere 1 (F21) and on sphere 2 (F12) are equal and opposite: repulsion for like signs, attraction for unlike, none
 // when either charge is zero (the model has no induction). Red force arrows are to scale (30 px per mN, cut at 130 px
-// with a break mark); sphere 1's arrow is drawn above the spheres and sphere 2's above that, so that they never cover
-// each other. The lower (on a phone: the second) panel is the (r, F) or (1/r², F) graph of the points the student marks
+// with a break mark) and start in the sphere they act on; attracting arrows run at different heights, so that they never
+// cover each other. The lower (on a phone: the second) panel is the (r, F) or (1/r², F) graph of the points the student marks
 // for the present charges, and the present reading. "Kenttäviivat" draws the field lines of the two point charges,
 // traced numerically. Every canvas text goes through lab(), which pushes its box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
@@ -109,16 +109,15 @@ new p5((p) => {
       p.stroke(255, 255, 255, 110); p.strokeWeight(1 * sk); p.line(x - 19 * sk, bench - 6.4 * sk, x + 19 * sk, bench - 6.4 * sk);
       sphere(x, ys, R, q);
     }
-    // the force arrows: sphere 1's on row a1, sphere 2's on row a2; the tails above the centres
+    // the force arrows start inside the sphere they act on (teacher B 815). Repelling arrows point outwards from the
+    // middle height; attracting ones point towards each other, so sphere 1's runs along its top and sphere 2's along its bottom
     const len = Math.min(F * SCALE, CAP), cut = F * SCALE > CAP;
-    p.stroke(...MUTEDC); p.strokeWeight(1.2 * sk); p.drawingContext.setLineDash([4 * sk, 4 * sk]);
-    p.line(x1, ys - R - 3, x1, L.a1); p.line(x2, ys - R - 3, x2, L.a2); p.drawingContext.setLineDash([]);
-    p.noStroke(); p.fill(...INKC); p.circle(x1, L.a1, 6 * sk); p.circle(x2, L.a2, 6 * sk);
     if (kind !== 0) {
-      const d1 = kind > 0 ? -1 : 1, d2 = -d1;
-      arrow(x1, L.a1, d1, len, cut); arrow(x2, L.a2, d2, len, cut);
-      lab('$\\overline{F}_{21}$', x1 - d1 * 10 * sk, L.a1 + 0.35 * fs, d1 > 0 ? 'r' : 'l', FORCE);
-      lab('$\\overline{F}_{12}$', x2 - d2 * 10 * sk, L.a2 + 0.35 * fs, d2 > 0 ? 'r' : 'l', FORCE);
+      const d1 = kind > 0 ? -1 : 1, d2 = -d1, dy = kind < 0 ? 0.72 * R : 0, dx = (kind < 0 ? 0.55 : 0.6) * R;
+      const t1 = x1 + d1 * dx, t2 = x2 + d2 * dx;
+      arrow(t1, ys - dy, d1, len, cut); arrow(t2, ys + dy, d2, len, cut);
+      lab('$\\overline{F}_{21}$', x1 + d1 * (R + 3 * sk), ys - dy - 9 * sk, d1 > 0 ? 'l' : 'r', FORCE);
+      lab('$\\overline{F}_{12}$', x2 + d2 * (R + 3 * sk), kind < 0 ? ys + dy + 8 * sk + 0.75 * fs : ys - 9 * sk, d2 > 0 ? 'l' : 'r', FORCE);
     }
     lab(__('c_q1', { q: sgn(P.q1) }), x1 + 8 * sk, L.qy, 'r');
     lab(__('c_q2', { q: sgn(P.q2) }), x2 - 8 * sk, L.qy, 'l');
