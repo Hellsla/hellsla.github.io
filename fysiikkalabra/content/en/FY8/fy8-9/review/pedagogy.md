@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d71d127daa381a75
+CONTENT-HASH: bcaa8360645c2cc7
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Scope reads as full because inquiry.json changed; as instructed, only the last commit's changes were judged, the rest rests on the earlier PASS.
-- Fit task: the check for the constant term +B moved into hint 2. The removed messages could not fire (69.5 s is accepted as correct and 71.8 s is judged close), so no working feedback is lost; no answer is disclosed before the attempt.
+- Fit-task solution, reasonableness check: "After subtracting the background" is clearer than "After the background", and the two bracketed subtractions (206 and 160) are now set as maths.
+- The bracketing of the half value 188 between 60 s and 80 s can still be followed; numbers unchanged. No new captures.

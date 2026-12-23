@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f13ef606b0831274
+CONTENT-HASH: 103b36fcd28e9112
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: common-mistake feedback in L1-01, L1-03, L1-04, L1-07, L2-01 and L2-02.
-- Each value follows from one recognisable error: complement (81.1; 92.33), 18/8 (2.25), background kept or wrongly subtracted (1620, 1125, 7), one barrier only (28.36; 2.859), shares added (31.22).
-- Each feedback fits its error, states no answer value and is plain English.
-- The approved solutions.md text change was not reviewed here.
+- The background count is $N_\text{b}$ (background) in the task text, matching solutions.md; no $N_\text{t}$ remains in the set.
+- Mistake feedback now says "pulses" and "counter", the words the tasks use, instead of "counts" and "meter"; each still names its error without giving the value.
+- L2-08: "issued a notice about" is what the authority did, and "what must be determined from the measured pulse rate" asks an answerable question; the four parts are unchanged.
+- Teacher-approved solutions.md and figure text not re-judged.
