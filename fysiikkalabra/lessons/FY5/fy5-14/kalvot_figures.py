@@ -27,8 +27,21 @@ def _shift(svg, tex, dx):
 
 
 def wave():
-    """The page's figure with "harventuma" moved clear of the small double arrow."""
-    return _shift(_page().longitudinal(), r"\text{harventuma}", -26)
+    """The page's figure with the small double arrow moved right, so "harventuma" stays at the rarefaction."""
+    svg = _page().longitudinal()
+    def move(m):
+        el = re.sub(r'x([12])="([\d.]+)"', lambda a: f'x{a[1]}="{float(a[2]) + 18:g}"', m[0])
+        return re.sub(r'([ML])([\d.]+),', lambda a: f"{a[1]}{float(a[2]) + 18:g},", el)
+    svg, count = re.subn(r'<(?:line x1="(?:327|305)" y1="160"|path d="M(?:299|333),160)[^>]*>', move, svg)
+    assert count == 4, count
+    return svg
+
+
+def doppler():
+    """The page's figure with clip ids of its own: the hidden poster of the simulation slide holds the same ids."""
+    svg = _page().doppler().replace("fy514-clip", "k14-clip")
+    halo = "text-shadow:" + ",".join(["0 0 4px #fffdf8"] * 6) + ";"   # the velocity labels stand on the wavefronts
+    return svg.replace('color:#1971c2', halo + 'color:#1971c2')
 
 
 def bands():
@@ -169,5 +182,5 @@ def passing():
     return crop(f.svg(), 0, 0, 600, 420)
 
 
-FIGURES = {"wave": wave, "bands": bands, "title": title, "echo": echo, "spectrum": spectrum, "opt-same": opt_same, "opt-front": opt_front,
+FIGURES = {"doppler": doppler, "wave": wave, "bands": bands, "title": title, "echo": echo, "spectrum": spectrum, "opt-same": opt_same, "opt-front": opt_front,
            "opt-back": opt_back, "opt-tight": opt_tight, "boat": boat, "train": train, "passing": passing}

@@ -90,7 +90,7 @@
      "f": false
     },
     {
-     "p": "**a)** Kuinka syvää vesi on?",
+     "p": "**a)** Kuinka syvällä pohja on luotaimen alapuolella?",
      "f": false
     },
     {
@@ -179,6 +179,9 @@
      "main": true
     },
     {
+     "p": "Pätee kielelle ja molemmista päistä avoimelle putkelle."
+    },
+    {
      "p": "Äänenkorkeus tulee perustaajuudesta, **sointiväri** yläsävelten voimakkuuksista."
     }
    ],
@@ -188,7 +191,7 @@
      "f": false
     }
    ],
-   "notes": "Harmoninen sarja pätee kielelle ja molemmista päistä avoimelle putkelle. FFT-spektri näyttää jokaisen siniosan piikkinä. Soita ääniraudalla ja laulamalla sama sävel ja näytä FFT."
+   "notes": "FFT-spektri näyttää jokaisen siniosan piikkinä. Soita ääniraudalla ja laulamalla sama sävel ja näytä FFT."
   },
   {
    "type": "pohdi",
@@ -243,7 +246,7 @@
      "f": false
     }
    ],
-   "notes": "Virittäminen: kieltä kiristetään, kunnes huojunta lakkaa. Huojunta erottuu selvästi, kun ero on enintään noin 10 Hz. Näytä kahdella ääniraudalla, jos on."
+   "notes": "Virittäminen: kiristäminen lopettaa huojunnan vain, jos kieli on viritysääntä matalampi. Huojunta erottuu selvästi, kun ero on enintään noin 10 Hz. Näytä kahdella ääniraudalla, jos on."
   },
   {
    "type": "ennusta",
@@ -307,7 +310,7 @@
    ],
    "right": [
     {
-     "fig": "fy5-14/doppler",
+     "fig": "kalvo/doppler",
      "f": false
     }
    ],
@@ -322,7 +325,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Juna ajaa nopeudella $108\\,\\text{km/h}$ ja soittaa äänimerkkiä $311\\,\\text{Hz}$. Matkustaja seisoo aivan radan vieressä. $v = 340\\,\\text{m/s}$.",
+     "p": "Juna ajaa nopeudella $108\\,\\text{km/h}$ ja soittaa äänimerkkiä $311\\,\\text{Hz}$. Matkustaja seisoo aivan radan vieressä. Ilma on tyyntä, ja $v = 340\\,\\text{m/s}$.",
      "f": false
     },
     {
