@@ -159,3 +159,7 @@ def waves():
 
 FIGURES = {"title": title, "pulse": pulse, "two-level": two_level, "cavity": cavity, "inversion": inversion, "rate": rate, "laser": laser_box, "example": example,
            "dots": dots, "display": display, "waves": waves}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

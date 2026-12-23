@@ -51,7 +51,7 @@
      "right": [{"fig": "kalvo/shells", "f": false}]},
 
     {"type": "tilanne", "id": "kieli", "title": "Kitaran kieli ja atomi",
-     "left": [{"fig": "fy8-5/string", "crop": "55 30 550 300", "f": false}],
+     "left": [{"fig": "kalvo/string-plain", "crop": "55 30 550 300", "f": false}],
      "right": [
        {"p": "Kielen päät pysyvät paikallaan, joten vain **tietyt seisovat aallot** ovat mahdollisia.", "f": false},
        {"p": "Ytimen sitoman elektronin aalto voi samoin olla vain tietyissä muodoissa."},
@@ -77,7 +77,7 @@
        {"p": "Orbitaalilla on enintään kaksi elektronia, ja niillä on vastakkainen spin (Paulin kieltosääntö).", "f": "b"},
        {"math": "N_\\text{max} = 2n^2", "f": "b"}
      ],
-     "right": [{"fig": "kalvo/levels", "f": false}],
+     "right": [{"fig": "kalvo/levels", "crop": "0 0 600 567", "f": false}],
      "notes": "Kysy: montako elektronia mahtuu 3p-alikuorelle? (Kolme orbitaalia, enintään 6.) Kuorille 1–4: 2, 8, 18 ja 32 elektronia."},
 
     {"type": "tilanne", "id": "hiili", "title": "Hiilen kuusi elektronia",

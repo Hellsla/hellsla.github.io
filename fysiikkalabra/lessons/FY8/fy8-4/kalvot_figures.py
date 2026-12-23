@@ -15,7 +15,7 @@ def crop(svg, x, y, w, h):
 
 
 def _hits(f, x, y, w, h, count, seed, r=3, both=True, color=HOT):
-    f.rect(x, y, w, h, WHITE, INK, 3, 8)
+    f.rect(x, y, w, h, "none", INK, 3, 8)
     for xx, yy in page.sample(count, seed, both):
         if -8 <= xx <= 8:
             f.circle(x + 8 + (xx + 8) / 16 * (w - 16), y + 10 + yy * (h - 20), r, color)
@@ -44,7 +44,7 @@ def setup():
     f.circle(190, cy, 11, HOT, INK, 2)
     f.arrow(210, cy, 272, cy, INK, 4, 16)
     _plate(f, 300, cy, 40, 360)
-    f.rect(540, 40, 22, 320, WHITE, INK, 3, 3)
+    f.rect(540, 40, 22, 320, "none", INK, 3, 3)
     f.tex(430, cy, r"?", "middle", INK, 60)
     f.tex(62, 390, r"\text{lähde}", "middle", INK, 32)
     f.tex(309, 390, r"\text{kaksi rakoa}", "middle", INK, 32, 220)
@@ -61,7 +61,7 @@ def dual():
     for r in (40, 80, 120, 160, 200):
         for y in (cy - 44, cy + 44):
             f.path(f"M{n(228 + r * 0.5)},{n(y - r * 0.866)} A{r},{r} 0 0 1 {n(228 + r * 0.5)},{n(y + r * 0.866)}", "none", HOT_LIGHT, 3.5)
-    f.rect(450, 40, 26, 380, WHITE, INK, 3, 3)
+    f.rect(450, 40, 26, 380, "none", INK, 3, 3)
     f.circle(463, cy - 122, 10, HOT, INK, 2)
     f.tex(110, 430, r"\text{aalto}", "middle", INK, 34, 160)
     f.tex(495, cy - 122, r"\text{osuma}", "start", INK, 34, 130)
@@ -87,7 +87,7 @@ def buildup():
     X = lambda x: x0 + (x + 12) / 24 * w
     for row, (count, seed) in enumerate(((10, 7), (200, 11), (5000, 13))):
         y = 10 + row * 112
-        f.rect(x0, y, w, 96, WHITE, INK, 2.5)
+        f.rect(x0, y, w, 96, "none", INK, 2.5)
         r = 4 if count == 10 else 2.6 if count == 200 else 1.2
         for xx, yy in page.sample(count, seed):
             f.circle(X(xx), y + 6 + yy * 84, r, HOT)
@@ -166,7 +166,7 @@ def models():
     f.tex(492, 62, r"hf", "middle", HOT, 32, 60)
     f.tex(451, 190, r"\text{kentän kvantti}", "middle", INK, 30, 290)
     # quantum particle
-    f.rect(70, 260, 160, 115, WHITE, INK, 2.5, 6)
+    f.rect(70, 260, 160, 115, "none", INK, 2.5, 6)
     f.circle(150, 316, 12, HOT, INK, 2)
     f.tex(149, 422, r"\text{kvanttihiukkanen}", "middle", INK, 30, 290)
     # mediator
@@ -260,3 +260,18 @@ def paths():
 
 FIGURES = {"second-slit": second_slit, "compton": compton, "buildup": buildup, "momentum": momentum, "title": title, "setup": setup, "dual": dual, "two-photons": two_photons, "models": models, "laser": laser,
            "laser-known": _laser_known, "push": push, "lasers": lasers, "paths": paths}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
+
+
+def _screens():
+    """The page's build-up figure with the screens in the slide's own colour."""
+    svg = page.buildup()
+    new = svg.replace('fill="#ffffff"', 'fill="none"').replace("background:#ffffff;", "")
+    assert new != svg
+    return new
+
+
+FIGURES["screens"] = _screens

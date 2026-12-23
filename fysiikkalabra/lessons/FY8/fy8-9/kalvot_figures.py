@@ -16,7 +16,7 @@ def ydin():
     f = Fig("kal89-ydin", 330, "Samat 100 ydintä hetkillä 0, yksi ja kaksi puoliintumisaikaa: hajoamattomia on 100, 52 ja 28, ja hajonneet ovat sattumanvaraisissa kohdissa.", size=30)
     for p, (k, title) in enumerate(((0, "t = 0"), (1, "t = T_{1/2}"), (2, "t = 2T_{1/2}"))):
         x0 = 8 + p * 200
-        f.rect(x0, 62, 184, 184, PAPER, RULE, 2, 8)
+        f.rect(x0, 62, 184, 184, "none", RULE, 2, 8)
         for i in range(100):
             cx, cy = x0 + 7 + (i % 10 + 0.5) * 17, 69 + (i // 10 + 0.5) * 17
             if life[i] > k: f.circle(cx, cy, 7, HEAT)
@@ -77,7 +77,7 @@ def predict():
     f.tex(130, 32, r"t = 0", "middle", INK, 36, 220)
     f.tex(470, 32, r"t = 40\,\text{s}", "middle", INK, 36, 220)
     for x in (20, 360):
-        f.rect(x, 62, 220, 220, PAPER, RULE, 3, 10)
+        f.rect(x, 62, 220, 220, "none", RULE, 3, 10)
     _grid(f, 30, 72, 200, 40, 2.1)
     f.arrow(260, 172, 340, 172, INK, 7, 22)
     f.tex(470, 172, r"?", "middle", HEAT, 110)
@@ -89,7 +89,7 @@ def predict():
 def small_large():
     f = Fig("kal89-sl", 330, "Kaksi näytettä samaa isotooppia: toisessa 20 ydintä, toisessa 1600 ydintä.", size=34)
     for x in (30, 340):
-        f.rect(x, 20, 230, 230, PAPER, RULE, 3, 10)
+        f.rect(x, 20, 230, 230, "none", RULE, 3, 10)
     R = random.Random(5)
     for i in range(5):
         for j in range(4):
@@ -210,3 +210,18 @@ def hook():
 
 FIGURES = {"title": title, "predict": predict, "small-large": small_large, "memory": memory, "halflives": halflives,
            "geiger": geiger, "ydin": ydin, "sovitus": sovitus, "dose": dose, "decay-f18": decay_f18, "two-samples": two_samples, "hook": hook}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
+
+
+# the page's figure without white label tags
+def _plain():
+    spec = importlib.util.spec_from_file_location("page_figures_fy8_9", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod.FIGURES["kuvaaja"]().replace("background:#ffffff;", "")
+
+
+FIGURES["graph-plain"] = _plain
+

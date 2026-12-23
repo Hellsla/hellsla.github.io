@@ -226,3 +226,7 @@ def composition():
 
 FIGURES = {"composition": composition, "spectrum": spectrum, "expansion": expansion, "title": title, "hubble": hubble, "timeline": timeline, "hook": hook, "two-lines": two_lines, "center": center, "example": example, "solution": solution,
            "cmb": cmb, "rotation": rotation}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

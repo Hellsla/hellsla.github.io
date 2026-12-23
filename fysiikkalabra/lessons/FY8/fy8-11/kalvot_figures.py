@@ -214,3 +214,7 @@ def decay_heat():
 
 FIGURES = {"title": title, "coal": coal, "pred-small": pred_small, "pred-linear": pred_linear, "pred-exp": pred_exp,
            "pred-explode": pred_explode, "fissio": fissio, "ketju": ketju, "binding": binding, "fuusio": fuusio, "massat": massat, "balance": balance, "reaction": reaction, "decay-heat": decay_heat}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

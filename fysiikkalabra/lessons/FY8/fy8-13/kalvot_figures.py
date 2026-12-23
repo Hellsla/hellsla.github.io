@@ -19,7 +19,7 @@ def wave(f, x, y, length, color=HEAT, width=5):
 
 def _opt(fid, label, text, draw):
     f = Fig(fid, 300, label, size=34)
-    f.rect(130, 10, 340, 288, PAPER, None, 0, 16)
+    f.rect(130, 10, 340, 288, "none", None, 0, 16)
     draw(f)
     lines = text.split("|")
     for i, t in enumerate(lines):
@@ -201,3 +201,7 @@ def halving():
 
 FIGURES = {"opt-air": opt_air, "opt-xray": opt_xray, "opt-rock": opt_rock, "opt-space": opt_space, "energy": energy,
            "pieces": pieces, "radon": radon, "lungs": lungs, "m40": m40, "m20": m20, "m10": m10, "m0": m0, "shields": shields, "title": title, "weights": weights, "halving": halving}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
