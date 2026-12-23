@@ -41,7 +41,7 @@
    ]
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "verkko",
    "title": "Sähköverkko",
    "cols": "c46",
@@ -65,8 +65,7 @@
      "fig": "fy2-7/grid",
      "f": false
     }
-   ],
-   "pen": false
+   ]
   },
   {
    "type": "ennusta",
@@ -152,7 +151,7 @@
    ]
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "kaukolampo",
    "title": "Kaukolämpö",
    "cols": "c46",
@@ -176,8 +175,7 @@
      "fig": "fy2-7/district",
      "f": false
     }
-   ],
-   "pen": false
+   ]
   },
   {
    "type": "muistiinpano",
@@ -274,7 +272,7 @@
    "cols": "c46"
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "varastointi",
    "title": "Energian siirtäminen ajassa",
    "cols": "c46",
@@ -301,8 +299,7 @@
      "fig": "fy2-7/storage",
      "f": false
     }
-   ],
-   "pen": false
+   ]
   },
   {
    "type": "esimerkki",

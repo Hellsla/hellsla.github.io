@@ -181,6 +181,13 @@
    ]
   },
   {
+   "type": "kokeile",
+   "id": "tikkaat",
+   "title": "Energian suuruusluokat: kiipeä tikkailla",
+   "poster": "kalvo/ladder",
+   "notes": "Etsi ensin päivän ruoka ja bensiinilitra: kuinka moninkertainen ero? Sitten tunnin auringonsäteily ja ihmiskunnan vuoden käyttö."
+  },
+  {
    "type": "ennusta",
    "id": "aurinko",
    "title": "Aurinko ja ihmiskunta",

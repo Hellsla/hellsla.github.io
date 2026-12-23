@@ -213,6 +213,13 @@
    "pen": true
   },
   {
+   "type": "kokeile",
+   "id": "virrat",
+   "title": "Energiavirta: hyöty ja häviöt",
+   "poster": "kalvo/eta",
+   "notes": "Vaihda laitetta ja aikaa. Muuttuuko hyötysuhde, kun aika kasvaa? Entä energiat?"
+  },
+  {
    "type": "tilanne",
    "id": "vertailu",
    "title": "Kaksi lamppua, sama valo",
@@ -386,7 +393,7 @@
    "pen": false
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "virhe",
    "title": "Häviö ei ole kadonnutta energiaa",
    "left": [
@@ -407,8 +414,7 @@
      "f": false
     }
    ],
-   "cols": "c64",
-   "pen": false
+   "cols": "c64"
   }
  ]
 }

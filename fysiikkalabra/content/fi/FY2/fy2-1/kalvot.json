@@ -43,7 +43,7 @@
    "notes": "Älä vahvista vielä mitään vastausta."
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "energia",
    "title": "Energia ja joule",
    "cols": "c46",
@@ -70,8 +70,7 @@
      "f": false
     }
    ],
-   "notes": "Vesivoimalaitos: veden potentiaalienergia muuttuu turbiinissa liike-energiaksi ja generaattorissa sähköenergiaksi.",
-   "pen": false
+   "notes": "Vesivoimalaitos: veden potentiaalienergia muuttuu turbiinissa liike-energiaksi ja generaattorissa sähköenergiaksi."
   },
   {
    "type": "muistiinpano",

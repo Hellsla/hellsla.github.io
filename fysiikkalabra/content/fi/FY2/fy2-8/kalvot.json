@@ -105,7 +105,14 @@
    "cols": "c46"
   },
   {
-   "type": "muistiinpano",
+   "type": "kokeile",
+   "id": "kasvihuone",
+   "title": "Kasvihuoneilmiö: muuta kaasujen määrää",
+   "poster": "kalvo/greenhouse",
+   "notes": "Aloita ilman kasvihuonekaasuja ja lisää vähitellen. Huomaa, että lämpötilat ovat pyöristettyjä lähdearvoja, eivät laskettuja."
+  },
+  {
+   "type": "teoria",
    "id": "muutos",
    "title": "Ilmastonmuutos",
    "cols": "c46",
@@ -131,11 +138,10 @@
      "alt": "Maailmankartta: vuoden 2025 lämpötilapoikkeama.",
      "f": false
     }
-   ],
-   "pen": false
+   ]
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "polttaminen",
    "title": "Miksi polttaminen lisää hiilidioksidia?",
    "cols": "c46",
@@ -163,8 +169,7 @@
      "fig": "kalvo/burning",
      "f": false
     }
-   ],
-   "pen": false
+   ]
   },
   {
    "type": "ennusta",

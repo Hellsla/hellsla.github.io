@@ -40,7 +40,7 @@
    ]
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "kemia",
    "title": "Polttoaineen energia",
    "cols": "c46",
@@ -65,8 +65,7 @@
      "alt": "Takassa palaa halkoja.",
      "f": false
     }
-   ],
-   "pen": false
+   ]
   },
   {
    "type": "ennusta",
@@ -176,7 +175,7 @@
    "notes": "Kuvassa louhitaan ruskohiiltä, joka on kosteaa ja jonka lämpöarvo on pieni."
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "ruoka",
    "title": "Ruoan energiasisältö",
    "cols": "c46",
@@ -197,8 +196,7 @@
      "fig": "kalvo/label",
      "f": false
     }
-   ],
-   "pen": false
+   ]
   },
   {
    "type": "muistiinpano",

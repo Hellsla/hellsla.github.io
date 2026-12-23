@@ -122,7 +122,7 @@
    "cols": "c64"
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "kuvaaja",
    "title": "Energia ajan funktiona",
    "cols": "c46",
@@ -144,8 +144,14 @@
      "f": false
     }
    ],
-   "notes": "Vedenkeittimen suoralla energia kasvaa $40\\,\\text{kJ}$ ajassa $20\\,\\text{s}$.",
-   "pen": false
+   "notes": "Vedenkeittimen suoralla energia kasvaa $40\\,\\text{kJ}$ ajassa $20\\,\\text{s}$."
+  },
+  {
+   "type": "kokeile",
+   "id": "mittarit",
+   "title": "Kaksi laitetta, kaksi mittaria",
+   "poster": "fy2-3/graph",
+   "notes": "Vertaa: lamppu 10 W 900 min ja hiustenkuivain 1800 W 5 min. Kysy ennen näyttämistä, kumpi muuntaa enemmän energiaa."
   },
   {
    "type": "muistiinpano",
@@ -364,7 +370,7 @@
    "pen": false
   },
   {
-   "type": "muistiinpano",
+   "type": "teoria",
    "id": "virhe",
    "title": "Suuri teho ei aina tarkoita suurta kulutusta",
    "left": [
@@ -387,8 +393,7 @@
      "fig": "kalvo/compare"
     }
    ],
-   "cols": "c64",
-   "pen": false
+   "cols": "c64"
   }
  ]
 }
