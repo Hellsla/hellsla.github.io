@@ -25,7 +25,7 @@ index 7dd45b59..0c41fe79 100644
  ## fy2-2-L3-05
  **Annettu:** ruoan energiat $1{,}4\,\text{MJ}$, $3200\,\text{kJ}$, $650\,\text{kJ}$, $0{,}0042\,\text{GJ}$ ja $900\,\text{kJ}$; kulutus $E_\text{perus} = 10{,}2\,\text{MJ}$ päivässä; kävely $s = 5{,}0\,\text{km}$ päivässä, $250\,\text{kJ/km}$; rasvan energia $37\,\text{MJ/kg}$; aika $30$ vuorokautta
 diff --git a/fysiikkalabra/content/fi-easy/FY2/fy2-2/exit-ticket.json b/fysiikkalabra/content/fi-easy/FY2/fy2-2/exit-ticket.json
-index e0d50099..882c278c 100644
+index e0d50099..49bed219 100644
 --- a/fysiikkalabra/content/fi-easy/FY2/fy2-2/exit-ticket.json
 +++ b/fysiikkalabra/content/fi-easy/FY2/fy2-2/exit-ticket.json
 @@ -1,7 +1,7 @@
@@ -33,7 +33,7 @@ index e0d50099..882c278c 100644
    {
 -    "q": "Voimala tuottaa vuorokaudessa $0{,}14\\,\\text{TJ}$. Kotitalous käyttää $50\\,\\text{MJ}$. Kuinka monen kotitalouden vuorokauden tarpeen tuotanto kattaa?",
 -    "a": "$0{,}14\\,\\text{TJ} = 140\\,000\\,\\text{MJ}$. Lasketaan $140\\,000\\,\\text{MJ} : 50\\,\\text{MJ} = 2800$. Tuotanto kattaa $2800$ kotitalouden vuorokauden tarpeen."
-+    "q": "Voimala tuottaa vuorokaudessa $0{,}14\\,\\text{TJ}$. Kotitalous käyttää vuorokaudessa $50\\,\\text{MJ}$. Kuinka monelle kotitaloudelle tämä energia riittää yhdeksi vuorokaudeksi?",
++    "q": "Voimala tuottaa vuorokaudessa $0{,}14\\,\\text{TJ}$. Kotitalous käyttää vuorokaudessa $50\\,\\text{MJ}$. Kuinka monelle kotitaloudelle voimalan vuorokaudessa tuottama energia riittää yhdeksi vuorokaudeksi?",
 +    "a": "$0{,}14\\,\\text{TJ} = 140\\,000\\,\\text{MJ}$. Lasketaan $140\\,000\\,\\text{MJ} : 50\\,\\text{MJ} = 2800$. Energia riittää $2800$ kotitaloudelle yhdeksi vuorokaudeksi."
    },
    {
@@ -298,7 +298,7 @@ index 41811758..ed5e1cab 100644
  ## fy2-8-L3-01
  **Annettu:** bensiiniauto $V = 6{,}0\,\textsf{l}$ sadalla kilometrillä, $32\,\text{MJ/}\textsf{l}$, $69\,\text{g/MJ}$; sähköauto $E = 18\,\text{kWh}$ sadalla kilometrillä
 diff --git a/fysiikkalabra/content/fi-easy/FY2/rutiinit/fy2-r-co2.json b/fysiikkalabra/content/fi-easy/FY2/rutiinit/fy2-r-co2.json
-index 567ab480..69f6be65 100644
+index 567ab480..b5508d6e 100644
 --- a/fysiikkalabra/content/fi-easy/FY2/rutiinit/fy2-r-co2.json
 +++ b/fysiikkalabra/content/fi-easy/FY2/rutiinit/fy2-r-co2.json
 @@ -13,7 +13,7 @@
@@ -306,7 +306,7 @@ index 567ab480..69f6be65 100644
     "ratkaisu": [
      "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{kWh}$ ja päästökerroin kuvasta. Kysytty: päästö $m$ kilogrammoina.",
 -    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa päästöjä tulee yhtä kilowattituntia kohti. Kun energiaa on enemmän, päästöä on enemmän. Hiilidioksidiekvivalentti tarkoittaa, että kaikki kasvihuonekaasut on muunnettu hiilidioksidiksi.",
-+    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa päästöjä tulee yhtä kilowattituntia kohti. Päästö on verrannollinen energiaan. Hiilidioksidiekvivalentti tarkoittaa, että kaikkien kasvihuonekaasujen yhteisvaikutus on laskettu hiilidioksidin määräksi.",
++    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Päästö on verrannollinen energiaan. Hiilidioksidiekvivalentti tarkoittaa, että kaikkien kasvihuonekaasujen yhteisvaikutus on laskettu hiilidioksidin määräksi.",
      "**Kaava.** $m=eE$",
      "**Muunnokset.** Kuvan kerroin on grammoina kilowattituntia kohti. Kilogrammoina $e={{e}}\\,\\text{kg/kWh}$, koska $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
      "**Laskeminen.** $m=eE={{e}}\\,\\text{kg/kWh}\\cdot{{E}}\\,\\text{kWh}$",
@@ -328,7 +328,7 @@ index 567ab480..69f6be65 100644
     "ratkaisu": [
      "**Annettu ja kysytty.** Annettu: päästö $m={{m}}\\,\\text{kg}$ ja päästökerroin kuvasta. Kysytty: energia $E$ kilowattitunteina.",
 -    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa päästöjä tulee yhtä kilowattituntia kohti. Kun energiaa on enemmän, päästöä on enemmän.",
-+    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa päästöjä tulee yhtä kilowattituntia kohti. Päästö on verrannollinen energiaan.",
++    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Päästö on verrannollinen energiaan.",
      "**Kaava.** $m=eE\\ \\Rightarrow\\ E=\\dfrac{m}{e}$",
      "**Muunnokset.** Kuvan kerroin on grammoina kilowattituntia kohti. Kilogrammoina $e={{e}}\\,\\text{kg/kWh}$, koska $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
      "**Laskeminen.** $E=\\dfrac{m}{e}=\\dfrac{ {{m}}\\,\\text{kg} }{ {{e}}\\,\\text{kg/kWh} }$",
