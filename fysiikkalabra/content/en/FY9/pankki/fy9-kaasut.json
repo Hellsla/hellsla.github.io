@@ -125,6 +125,14 @@
         {
           "value": 245.25,
           "feedback": "This is the hydrostatic pressure alone. The total pressure also includes the pressure at the surface."
+        },
+        {
+          "value": 346250,
+          "feedback": "You gave the pressure in pascals. The answer was asked for in kilopascals."
+        },
+        {
+          "value": 126,
+          "feedback": "Check the expression $\\rho g h$ for hydrostatic pressure. One factor is missing."
         }
       ],
       "ratkaisu": [
@@ -261,6 +269,10 @@
         {
           "value": 100,
           "feedback": "This is the pressure in the figure at $20\\,\\text{ml}$. Here the volume is $50\\,\\text{ml}$, and the pressure decreases as the volume grows."
+        },
+        {
+          "value": 250,
+          "feedback": "You calculated as if pressure increased with volume. Check in the figure which way the pressure changes."
         }
       ],
       "ratkaisu": [
@@ -292,6 +304,14 @@
         {
           "value": 140,
           "feedback": "This is the last point in the figure, at $350\\,\\text{K}$. The temperature is now $400\\,\\text{K}$, so the pressure is even higher."
+        },
+        {
+          "value": 90,
+          "feedback": "You calculated as if pressure fell on heating. In a rigid container pressure is directly proportional to kelvin temperature."
+        },
+        {
+          "value": 122.5,
+          "feedback": "You calculated as if pressure fell on heating. In a rigid container pressure is directly proportional to kelvin temperature."
         }
       ],
       "ratkaisu": [

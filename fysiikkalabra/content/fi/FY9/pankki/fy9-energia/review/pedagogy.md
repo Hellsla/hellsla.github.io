@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 41986d3b04e94744
+CONTENT-HASH: 95bd24f62724e367
 
-Muutokset (fi, en, fi-easy) ovat pedagogisesti selkeitä ja kolmella kielellä vastaavat. p-12: palaute korjaa väärinkäsityksen (hyötysuhde enintään 100 %, yli rikkoisi energian säilymisen) eikä vain toista vastausta. p-18: palaute kumoaa virheellisen päättelyn (kertominen kymmenellä kahdesti, 1·10·10) ilman että oikea vastaus paljastuu. p-28: vastaus 1,5 kW, toleranssi 0,03, ratkaisussa perusteltu pyöristys kahteen merkitsevään numeroon; sopii tehtävän tietoihin. Muuta ei ole muuttunut (loppu on uudelleenmuotoilua).
+Delta: vain uudet 'mistakes'-kohdat (fi, en, fi-easy), B 593.
 
 ## Blocking
 Ei ole.
 
 ## Polish
-Ei ole.
+Ei uusia.
+
+## Checked
+p-8 (0,008333), p-13 (9000000), p-22 (0,5 ja 1800000), p-23 (2700000), p-28 (1472 ja 0,15). Jokainen nimeää tarkistettavan asian (jaon suunta, yksikkö, paino vai massa) antamatta vastauksen lukuarvoa; kolme kieltä vastaavat toisiaan. Ruutukuva: en p-28 0,15 (390 px).

@@ -261,6 +261,10 @@
         {
           "value": 3000,
           "feedback": "Tässä energia on kerrottu ajalla. Teho on energia jaettuna ajalla."
+        },
+        {
+          "value": 0.008333,
+          "feedback": "Jako on väärin päin. Teho kertoo, kuinka paljon energiaa muuntuu yhdessä sekunnissa."
         }
       ],
       "ratkaisu": [
@@ -438,6 +442,10 @@
         {
           "value": 0.69,
           "feedback": "Tässä on jaettu kertomisen sijaan. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$, joten $\\text{kWh}$-luku kerrotaan luvulla $3{,}6$."
+        },
+        {
+          "value": 9000000,
+          "feedback": "Annoit energian jouleina. Vastaus pyydettiin megajouleina."
         }
       ],
       "ratkaisu": [
@@ -752,6 +760,14 @@
         {
           "value": 0.03,
           "feedback": "Tässä aikaa $15$ ei ole muutettu sekunneiksi ja tehoa watteiksi. Käytä $E = Pt$ yksiköissä $\\text{W}$ ja $\\text{s}$."
+        },
+        {
+          "value": 0.5,
+          "feedback": "Laskit energian kilowattitunteina. Muunna se vielä megajouleiksi."
+        },
+        {
+          "value": 1800000,
+          "feedback": "Annoit energian jouleina. Vastaus pyydettiin megajouleina."
         }
       ],
       "ratkaisu": [
@@ -783,6 +799,10 @@
         {
           "value": 0.21,
           "feedback": "Tässä on jaettu kertomisen sijaan. Yksi kilowattitunti on $3{,}6\\,\\text{MJ}$, joten luku kerrotaan luvulla $3{,}6$."
+        },
+        {
+          "value": 2700000,
+          "feedback": "Annoit energian jouleina. Vastaus pyydettiin megajouleina."
         }
       ],
       "ratkaisu": [
@@ -954,6 +974,14 @@
         {
           "value": 29.4,
           "feedback": "Tämä on nostotyö kilojouleina. Teho saadaan jakamalla työ ajalla."
+        },
+        {
+          "value": 1472,
+          "feedback": "Annoit tehon watteina. Vastaus pyydettiin kilowatteina."
+        },
+        {
+          "value": 0.15,
+          "feedback": "Nostovoima on kuorman paino, ei sen massa. Mikä puuttuu työn lausekkeesta?"
         }
       ],
       "ratkaisu": [

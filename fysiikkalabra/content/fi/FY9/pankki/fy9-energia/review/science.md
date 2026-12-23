@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 41986d3b04e94744
+CONTENT-HASH: 95bd24f62724e367
 
-Round 2 (delta). I compared HEAD~1 and HEAD field by field in fi, en and fi-easy. Only p-12, p-18 and p-28 changed, the same way in all three languages. Nothing else in the bank changed.
-
-- **p-12:** the feedback for "Hyötysuhde on aina tasan 100 %" now says the efficiency is at most 100 % and lower in many devices. It no longer says the efficiency is always below 100 %, so the earlier A error (a resistance heater is practically 100 %) is fixed. Its second sentence ties the seller's 120 % claim to energy conservation. That matches the correct option and the solution.
-- **p-18:** the feedback for the mistake 20 no longer calls it the value one step away. It says that each step multiplies by 10 and there are two steps (1 · 10 · 10). That is correct.
-- **p-28:** `answer` is 1.5 and `tolerance` 0.03. I recomputed P = mgh/t = 1471,5 W. The values 1,5, 1,47 and 1,4715 kW are all accepted, and the mistake 29,4 is far away. The solution rounds to 1,5 kW and gives the reason: two significant figures.
+Delta review: 7 new mistake entries. Scope: only the new `mistakes` entries (B 593) in fi, en and fi-easy. The rest of the bank, and the Polish items of earlier rounds, were not judged again.
 
 ## Blocking
 None.
 
 ## Polish
-- p-18: the mistake feedback for 20 could still name where 20 comes from (2 · 10).
-- Polish items from round 1 that are still open: p-22 ("ja tehoa watteiksi"), p-15 Järkevyys ("hieman alle"), and the rounding reasons in p-20, p-24 and p-26.
+None.
 
-Checked: the full diff in three languages; my recomputation of p-28 and its tolerance window; the physics in the p-12 and p-18 feedback; the content hash at the start and at the end.
+## Checked
+I recomputed every wrong value from the task text in Python:
+- p-8, 0,008333: 5,0 s / 600 J = 0,008333, the inverted division. "Energy converted in one second" is the right meaning of power.
+- p-13, 9 000 000: 2,5 · 3,6·10⁶ J. The value is correct in joules, as the feedback says.
+- p-22, 0,5: 2,0 kW · 0,25 h = 0,50 kWh. p-22, 1 800 000: 2000 W · 900 s in joules.
+- p-23, 2 700 000: 0,75 · 3,6·10⁶ J in joules.
+- p-28, 1472: 200 · 9,81 · 15 / 20 = 1471,5 W. p-28, 0,15: 200 · 15 / 20 = 150, so 0,15 after the kilo conversion, with g missing. At constant speed the lifting force equals the weight, so the feedback is right.
+
+The values are the same in all three languages, and the feedback says the same thing in each. No feedback states the answer. An entry applies within the task's own tolerance (templates/inquiry.js part 4), so normally rounded forms of these values match too. The content hash was the same at the start and at the end.
