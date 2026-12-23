@@ -87,9 +87,9 @@ A **systematic error** is almost the same in direction and size in every measure
   <foreignObject x="520" y="339.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
   <foreignObject x="74.5" y="239.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\text{true value}$</div></foreignObject>
   <foreignObject x="351.5" y="239.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{mean}$</div></foreignObject>
-  <line x1="205.5" y1="288" x2="328.5" y2="288" stroke="#c92a2a" stroke-width="3.25" stroke-linecap="butt"/>
-  <path d="M340.5,288 L323.5,295.5 L328.5,288 L323.5,280.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="238" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\Delta t_\text{sys}$</div></foreignObject>
+  <line x1="205.5" y1="288" x2="328.5" y2="288" stroke="#1f2933" stroke-width="3.25" stroke-linecap="butt"/>
+  <path d="M340.5,288 L323.5,295.5 L328.5,288 L323.5,280.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="238" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta t_\text{sys}$</div></foreignObject>
   <line x1="24" y1="206" x2="576" y2="206" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
 </svg>
 

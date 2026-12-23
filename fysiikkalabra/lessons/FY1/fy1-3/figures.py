@@ -94,8 +94,8 @@ def error_types():
         f.tex(X(2.4) - 9, ya - 100, r"\text{oikea arvo}", "end", GOOD)
         f.tex(X(m) + 9, ya - 100, r"\text{keskiarvo}", "start")
         if sys_:
-            f.arrow(X(2.4) + 2, ya - 66, X(m) - 2, ya - 66, HOT, 3.5, 14)
-            f.tex((X(2.4) + X(m)) / 2, ya - 84, r"\Delta t_\text{sys}", "middle", HOT)
+            f.arrow(X(2.4) + 2, ya - 66, X(m) - 2, ya - 66, INK, 3.5, 14)
+            f.tex((X(2.4) + X(m)) / 2, ya - 84, r"\Delta t_\text{sys}", "middle", INK)
     f.line(24, 206, 576, 206, MUTED, 1.5, "8 6")
     return f.svg()
 
