@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 44145f9030584dc3
+CONTENT-HASH: 26ec72690e99d07f
 
 ## Blocking
 - none
@@ -8,9 +8,7 @@ CONTENT-HASH: 44145f9030584dc3
 - none
 
 ## Checked
-- Own 390 px captures of the built preview/en page (packet captures stale), every details and feedback opened: L2-09 card (four reworded options, all feedback); solution reasonableness paragraph ("about 15 times").
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
-- "snt" kept as a known limitation.
+- Delta: hp to hv in the outboard-motor task and Given line, defined as metric horsepower; order-of-magnitude instruction clear (no capture: a short in-line text change that cannot affect layout; judged from the diff).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

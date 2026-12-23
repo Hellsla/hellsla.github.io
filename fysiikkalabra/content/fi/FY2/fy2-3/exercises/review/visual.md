@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e723e9012b223a75
+CONTENT-HASH: 0fbda99ec5a99dc2
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json, reasoning options — "Energia jaetaan/kerrotaan vuorokauden sekunneilla" is slightly clipped Finnish — "vuorokauden sekuntimäärällä" (both, to stay parallel).
+- none
 
 ## Checked
-- 390 px: the reasoning fieldset with all four reworded options (one committed, feedback open), no overflow or broken formula.
-- 390 px: both changed Järkevyys paragraphs of solutions.md (15-kertainen; lähes kaksi kertaa).
-- contact-1 (page layout).
+- 390 px: the outboard-motor card with task text ($5,0$ hv, $1$ hv) and its page (published solution below); hv upright, thin space, no overflow, 0 KaTeX errors.
+- Source diff: hv in Annettu; order-of-magnitude instruction is clear; no "hp" left in the fy2-3 folders.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Kielen ja putken ominaistaajuudet",
+ "variantit": {
+  "om-kieli": {
+   "tilanne": {
+    "kitara": "Kitaran kieli on kiinni molemmista päistä. Kielen pituus on ${{l}}\\,\\text{m}$. Aalto kulkee kielessä nopeudella ${{v}}\\,\\text{m/s}$.",
+    "viulu": "Viulun kieli on kiinni molemmista päistä. Kielen pituus on ${{l}}\\,\\text{m}$. Aalto kulkee kielessä nopeudella ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske kielen perustaajuus (matalin taajuus).",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Kysytty: taajuus $f$.",
+    "**Periaate.** Kielen päät eivät liiku. Perustaajuudella kielelle mahtuu puolikas aallonpituus, joten $\\lambda=2L$.",
+    "**Kaava.** $f_1=\\dfrac{v}{2L}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 2\\cdot{{l}}\\,\\text{m} }$",
+    "**Vastaus.** $f_1={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $2Lf=2\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "om-avoin": {
+   "tilanne": {
+    "putki": "Putki on auki molemmista päistä. Putken pituus on ${{l}}\\,\\text{m}$. Äänen nopeus putken ilmassa on ${{v}}\\,\\text{m/s}$.",
+    "huilu": "Huilu toimii kuin putki, joka on auki molemmista päistä. Sen pituus on ${{l}}\\,\\text{m}$. Äänen nopeus huilun ilmassa on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske putken toinen ominaistaajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Kysytty: taajuus $f$.",
+    "**Periaate.** Avoimen putken päissä ilma liikkuu eniten. Toisella ominaistaajuudella putkeen mahtuu yksi kokonainen aallonpituus, joten $\\lambda=L$.",
+    "**Kaava.** $f_2=\\dfrac{2v}{2L}=\\dfrac{v}{L}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f_2=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{l}}\\,\\text{m} }$",
+    "**Vastaus.** $f_2={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $f_2L={{a}}\\,\\text{Hz}\\cdot{{l}}\\,\\text{m}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "om-suljettu": {
+   "tilanne": {
+    "urku": "Urkupillin toinen pää on kiinni. Pillin sisällä olevan ilman pituus on ${{l}}\\,\\text{m}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "koeputki": "Koeputken suulle puhalletaan. Putken toinen pää on kiinni. Ilman pituus putkessa on ${{l}}\\,\\text{m}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske putken perustaajuus (matalin taajuus).",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Kysytty: taajuus $f$.",
+    "**Periaate.** Kiinni olevassa päässä ilma ei liiku, avoimessa päässä se liikkuu eniten. Perustaajuudella putkeen mahtuu neljäsosa aallonpituudesta, joten $\\lambda=4L$.",
+    "**Kaava.** $f_1=\\dfrac{v}{4L}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 4\\cdot{{l}}\\,\\text{m} }$",
+    "**Vastaus.** $f_1={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $4Lf=4\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "om-nelja": "Nimittäjä $4L$ kuuluu putkelle, jonka toinen pää on kiinni. Kielen kumpikaan pää ei liiku.",
+  "om-yksi": "Perustaajuudella kielelle mahtuu vain puolikas aallonpituus, ei kokonaista.",
+  "om-perus": "Tämä on perustaajuus. Tehtävässä kysyttiin toista ominaistaajuutta. Silloin putkeen mahtuu yksi aallonpituus.",
+  "om-neljas": "Nimittäjä $4L$ kuuluu putkelle, jonka toinen pää on kiinni. Tämä putki on auki molemmista päistä.",
+  "om-avoimena": "Kun toinen pää on kiinni, perustaajuudella putkeen mahtuu vain neljäsosa aallonpituudesta.",
+  "om-yksi-s": "Tässä putkeen on ajateltu koko aallonpituus. Kiinni olevassa päässä ilma ei liiku, avoimessa se liikkuu eniten."
+ }
+}

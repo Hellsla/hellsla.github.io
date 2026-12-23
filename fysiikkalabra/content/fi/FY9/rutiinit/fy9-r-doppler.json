@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Dopplerin ilmiö",
+ "variantit": {
+  "dp-lahestyy": {
+   "tilanne": {
+    "ambulanssi": "Ambulanssin sireenin taajuus on ${{f0}}\\,\\text{Hz}$. Ambulanssi lähestyy paikallaan seisovaa kuuntelijaa nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "juna": "Juna soittaa vihellintä, jonka taajuus on ${{f0}}\\,\\text{Hz}$. Juna lähestyy tasoristeyksessä seisovaa kuuntelijaa nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske havaittu taajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{L}={{vl}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Kysytty: havaittu taajuus $f$.",
+    "**Periaate.** Äänilähde liikkuu kohti havaitsijaa, joten aaltorintamat ovat lähteen edessä tiheämmässä.",
+    "**Kaava.** $f=f_0\\,\\dfrac{v}{v-v_\\text{L}}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s}-{{vl}}\\,\\text{m/s} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{Hz}>{{f0}}\\,\\text{Hz}$. Kun äänilähde lähestyy, aallonpituus lyhenee ja taajuus nousee."
+   ]
+  },
+  "dp-loittonee": {
+   "tilanne": {
+    "ambulanssi": "Ambulanssin sireenin taajuus on ${{f0}}\\,\\text{Hz}$. Ambulanssi loittonee paikallaan seisovasta kuuntelijasta nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "juna": "Juna soittaa vihellintä, jonka taajuus on ${{f0}}\\,\\text{Hz}$. Juna loittonee tasoristeyksessä seisovasta kuuntelijasta nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske havaittu taajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{L}={{vl}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Kysytty: havaittu taajuus $f$.",
+    "**Periaate.** Äänilähde liikkuu pois päin havaitsijasta, joten aaltorintamat ovat lähteen takana harvemmassa.",
+    "**Kaava.** $f=f_0\\,\\dfrac{v}{v+v_\\text{L}}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s}+{{vl}}\\,\\text{m/s} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{Hz}<{{f0}}\\,\\text{Hz}$. Kun äänilähde loittonee, aallonpituus pitenee ja taajuus laskee."
+   ]
+  },
+  "dp-havaitsija": {
+   "tilanne": {
+    "auto": "Paikallaan olevan hälytyssireenin taajuus on ${{f0}}\\,\\text{Hz}$. Autoilija lähestyy sireeniä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "mopo": "Tehtaan pillin taajuus on ${{f0}}\\,\\text{Hz}$. Mopoilija ajaa kohti pilliä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske havaittu taajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{H}={{vh}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Kysytty: havaittu taajuus $f$.",
+    "**Periaate.** Havaitsija liikkuu kohti paikallaan olevaa lähdettä, joten hän kohtaa sekunnissa enemmän aaltorintamia.",
+    "**Kaava.** $f=f_0\\,\\dfrac{v+v_\\text{H}}{v}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}+{{vh}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{Hz}>{{f0}}\\,\\text{Hz}$. Lähestyvä havaitsija kuulee korkeamman äänen."
+   ]
+  }
+ },
+ "virheet": {
+  "dp-merkki-l": "Etumerkki on väärin: lähestyvän lähteen kaavassa nimittäjässä on $v-v_\\text{L}$, joten taajuus kasvaa.",
+  "dp-osoittaja-l": "Osoittajaan kuuluu äänen nopeus, ei lähteen nopeus.",
+  "dp-merkki-p": "Etumerkki on väärin: loittonevan lähteen kaavassa nimittäjässä on $v+v_\\text{L}$, joten taajuus pienenee.",
+  "dp-osoittaja-p": "Osoittajaan kuuluu äänen nopeus, ei lähteen nopeus.",
+  "dp-merkki-h": "Etumerkki on väärin: lähestyvän havaitsijan kaavassa osoittajassa on $v+v_\\text{H}$.",
+  "dp-osoittaja-h": "Osoittajassa on äänen nopeus ja havaitsijan nopeus yhteensä, ei pelkkä havaitsijan nopeus."
+ }
+}

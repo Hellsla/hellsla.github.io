@@ -1,0 +1,244 @@
+{
+ "v": 1,
+ "id": "fy3-r-ominaislampo",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-6"
+ ],
+ "taito": "ominaislampo",
+ "siemen": 10304,
+ "varianttia": [
+  {
+   "id": "c",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-lammityskuvaaja.png",
+   "muuttujat": {
+    "dt": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "40.0",
+      "40.0"
+     ]
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 4,
+     "alue": [
+      "180.0",
+      "180.0"
+     ]
+    },
+    "te": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "60.0",
+      "60.0"
+     ]
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3,
+     "alue": [
+      "0.500",
+      "2.00"
+     ]
+    },
+    "p": {
+     "yksikko": "W",
+     "sn": 3,
+     "alue": [
+      "50.0",
+      "500"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kappale"
+    }
+   ],
+   "vastaus": {
+    "kaava": "p*t/(m*dt)",
+    "yksikko": "J/kg/K",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 128",
+    "vastaus <= 2400"
+   ],
+   "virheet": [
+    {
+     "id": "loppu",
+     "kaava": "p*t/(m*te)"
+    },
+    {
+     "id": "aika",
+     "kaava": "p/(m*dt)"
+    }
+   ]
+  },
+  {
+   "id": "teho",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-lammityskuvaaja.png",
+   "muuttujat": {
+    "dt": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "40.0",
+      "40.0"
+     ]
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 4,
+     "alue": [
+      "180.0",
+      "180.0"
+     ]
+    },
+    "te": {
+     "yksikko": "K",
+     "sn": 3,
+     "alue": [
+      "60.0",
+      "60.0"
+     ]
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3,
+     "alue": [
+      "0.500",
+      "2.00"
+     ]
+    },
+    "c": {
+     "yksikko": "J/kg/K",
+     "sn": 3,
+     "alue": [
+      "128",
+      "999"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kappale"
+    }
+   ],
+   "vastaus": {
+    "kaava": "c*m*dt/t",
+    "yksikko": "W",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "loppu",
+     "kaava": "c*m*te/t"
+    },
+    {
+     "id": "aika",
+     "kaava": "c*m*dt"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "c",
+   "syote": {
+    "dt": "40.0",
+    "t": "180.0",
+    "te": "60.0",
+    "m": "1.50",
+    "p": "150"
+   },
+   "vastaus": "450"
+  },
+  {
+   "variantti": "c",
+   "syote": {
+    "dt": "40.0",
+    "t": "180.0",
+    "te": "60.0",
+    "m": "0.500",
+    "p": "55.0"
+   },
+   "vastaus": "495"
+  },
+  {
+   "variantti": "c",
+   "syote": {
+    "dt": "40.0",
+    "t": "180.0",
+    "te": "60.0",
+    "m": "2.00",
+    "p": "300"
+   },
+   "vastaus": "675"
+  },
+  {
+   "variantti": "c",
+   "syote": {
+    "dt": "40.0",
+    "t": "180.0",
+    "te": "60.0",
+    "m": "1.30",
+    "p": "101"
+   },
+   "vastaus": "350"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "dt": "40.0",
+    "t": "180.0",
+    "te": "60.0",
+    "m": "1.50",
+    "c": "449"
+   },
+   "vastaus": "150"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "dt": "40.0",
+    "t": "180.0",
+    "te": "60.0",
+    "m": "0.500",
+    "c": "128"
+   },
+   "vastaus": "14.2"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "dt": "40.0",
+    "t": "180.0",
+    "te": "60.0",
+    "m": "2.00",
+    "c": "999"
+   },
+   "vastaus": "444"
+  },
+  {
+   "variantti": "teho",
+   "syote": {
+    "dt": "40.0",
+    "t": "180.0",
+    "te": "60.0",
+    "m": "1.30",
+    "c": "385"
+   },
+   "vastaus": "111"
+  }
+ ]
+}

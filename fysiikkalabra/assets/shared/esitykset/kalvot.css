@@ -123,7 +123,7 @@ html[lang="fi"] l-t[lang="en"],html[lang="en"] l-t[lang="fi"],html[lang="fi"] .L
 .card{background:var(--soft);border:1px solid var(--line);border-radius:.7em;padding:.85em 1em}
 .card.warm{background:var(--warm)}
 .card.line{background:none}
-.card>h3{display:flex;align-items:center;gap:.5em}
+.card>h3 .num{margin-right:.5em;vertical-align:.1em}     /* not flex: a <br> or a second line in a heading must not become a column */
 .card ul{font-size:.88em}
 .card ul.chips,ul.chips.card{font-size:1em}
 .num{flex:none;display:inline-grid;place-items:center;width:1.7em;height:1.7em;border-radius:50%;background:var(--accent);color:var(--on-accent);font:700 .8em/1 var(--sans)}
@@ -296,7 +296,7 @@ iframe.bgframe,.slide iframe[data-src]{pointer-events:none}
 .bar button.pri{background:var(--accent);color:var(--on-accent)}
 .bar button:disabled{opacity:.4;cursor:default}
 .bar button:focus-visible,a:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:999px}
-.bar button.lng{font-size:13px;padding:0 12px;border-color:var(--line)}
+.bar button.lng{white-space:nowrap;font-size:13px;padding:0 12px;border-color:var(--line)}
 .bar .num2{min-width:4.2em;text-align:center;font-variant-numeric:tabular-nums}
 .bar .prog{flex:1;height:4px;border-radius:2px;background:var(--line);overflow:hidden}
 .bar .prog i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s ease}
@@ -313,6 +313,7 @@ iframe.bgframe,.slide iframe[data-src]{pointer-events:none}
  .q{font-size:1.35em}
  .bar .ttl,.bar .prog{display:none}
  .bar{justify-content:space-between;position:sticky;bottom:0;background:var(--bg);padding:8px 0}
+ .bar{gap:4px;flex-wrap:wrap}.bar button{flex:none;padding:0 10px}.bar .num2{min-width:3.4em}     /* a button never shrinks under its text */
  .prism{width:70%}
  .tl,.tr{transform:none}
  .fig img{max-height:70vh;width:auto}
@@ -330,7 +331,7 @@ iframe.bgframe,.slide iframe[data-src]{pointer-events:none}
  .pile img{position:static!important;width:auto!important}
 }
 @keyframes kalvo-in{from{opacity:0}}
-@media (prefers-reduced-motion:reduce){.js .slide,.js .slide.cur,.js .f{transition:none;animation:none;transform:none}}
+@media (prefers-reduced-motion:reduce){.js .slide,.js .slide.cur,.js .f,.js .f.on{transition:none;animation:none;transform:none}}
 
 /* ---------- paper: one slide a page, every step shown ---------- */
 @media print{

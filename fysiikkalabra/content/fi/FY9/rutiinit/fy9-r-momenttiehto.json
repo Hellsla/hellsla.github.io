@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Momenttiehto",
+ "variantit": {
+  "mt-voima": {
+   "tilanne": {
+    "vipu": "Vaakasuora tanko on tuettu painopisteestään. Vasemmalla puolella, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta, vaikuttaa voima ${{f1}}\\,\\text{N}$ alaspäin. Oikealla puolella etäisyydellä ${{r2}}\\,\\text{m}$ tuesta painetaan alaspäin.",
+    "keinu": "Vaakasuoralla keinulaudalla, joka on tuettu keskeltään, lapsi painaa lautaa voimalla ${{f1}}\\,\\text{N}$ etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toisella puolella lautaa painetaan etäisyydellä ${{r2}}\\,\\text{m}$.",
+    "orsi": "Orsi on tuettu keskeltään. Vasemmalla puolella etäisyydellä ${{r1}}\\,\\text{m}$ tuesta riippuu esine, joka vetää orretta voimalla ${{f1}}\\,\\text{N}$. Oikealle puolelle etäisyydelle ${{r2}}\\,\\text{m}$ tuesta ripustetaan toinen esine."
+   },
+   "kysymys": "Kuinka suuri voima tarvitaan toiselle puolelle, jotta tasapaino säilyy vaakasuorassa asennossa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_1={{f1}}\\,\\text{N}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: toisen puolen voima $F_2$.",
+    "**Periaate.** Tanko on levossa, joten tukipisteen suhteen momenttien summa on nolla. Tangon oma paino ei aiheuta momenttia, koska tanko on tuettu painopisteestään.",
+    "**Kaava.** $\\Sigma M=0$, eli $F_1r_1=F_2r_2$, josta $F_2=\\dfrac{F_1r_1}{r_2}$",
+    "**Muunnokset.** Ei tarvita: voima on newtoneina ja etäisyydet metreinä.",
+    "**Sijoitus.** $F_2=\\dfrac{{{f1}}\\,\\text{N}\\cdot{{r1}}\\,\\text{m}}{{{r2}}\\,\\text{m}}$",
+    "**Vastaus.** $F_2={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{N}\\cdot{{r2}}\\,\\text{m}\\approx F_1r_1$."
+   ]
+  },
+  "mt-massa": {
+   "tilanne": {
+    "keinu": "Tasapaksulla, keskeltä tuetulla keinulaudalla istuu lapsi, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toisella puolella, etäisyydellä ${{r2}}\\,\\text{m}$, on kuorma, ja lauta pysyy vaakasuorassa.",
+    "vaaka": "Tasapaksun, keskeltä tuetun vaa'an varressa on punnus, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toiselle puolelle etäisyydelle ${{r2}}\\,\\text{m}$ ripustetaan kappale, ja varsi jää vaakasuoraan.",
+    "orsi": "Tasapaksulla, keskeltä tuetulla orrella riippuu kassi, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toiselle puolelle etäisyydelle ${{r2}}\\,\\text{m}$ ripustetaan toinen kassi, ja orsi on vaakasuorassa."
+   },
+   "kysymys": "Kuinka suuri on toisen kappaleen massa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Kysytty: toinen massa $m_2$.",
+    "**Periaate.** Tanko on levossa, joten tukipisteen suhteen momenttien summa on nolla. Tangon oma paino ei aiheuta momenttia, koska tanko on tuettu painopisteestään.",
+    "**Kaava.** $m_1gr_1=m_2gr_2$, josta $m_2=\\dfrac{m_1r_1}{r_2}$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja etäisyydet metreinä, ja $g$ supistuu pois.",
+    "**Sijoitus.** $m_2=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{r1}}\\,\\text{m}}{{{r2}}\\,\\text{m}}$",
+    "**Vastaus.** $m_2={{a}}\\,\\text{kg}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{kg}\\cdot{{r2}}\\,\\text{m}\\approx m_1r_1$."
+   ]
+  },
+  "mt-etaisyys": {
+   "tilanne": {
+    "keinu": "Tasapaksulla, keskeltä tuetulla keinulaudalla lapsi, jonka massa on ${{m1}}\\,\\text{kg}$, istuu etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Aikuinen, jonka massa on ${{m2}}\\,\\text{kg}$, istuu toiselle puolelle niin, että lauta on vaakasuorassa.",
+    "orsi": "Tasapaksulla, keskeltä tuetulla orrella riippuu reppu, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toiselle puolelle ripustetaan laukku, jonka massa on ${{m2}}\\,\\text{kg}$, niin että orsi on vaakasuorassa.",
+    "kanto": "Tasapaksu lankku on tuettu keskeltä. Toisella puolella on säkki, jonka massa on ${{m1}}\\,\\text{kg}$, etäisyydellä ${{r1}}\\,\\text{m}$ tuesta. Toiselle puolelle pannaan säkki, jonka massa on ${{m2}}\\,\\text{kg}$, niin että lankku pysyy tasapainossa vaakasuorassa."
+   },
+   "kysymys": "Kuinka kaukana tuesta toisen puolen kuorman pitää olla?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $m_2={{m2}}\\,\\text{kg}$. Kysytty: etäisyys $r_2$.",
+    "**Periaate.** Tanko on levossa, joten tukipisteen suhteen momenttien summa on nolla. Tangon oma paino ei aiheuta momenttia, koska tanko on tuettu painopisteestään.",
+    "**Kaava.** $m_1gr_1=m_2gr_2$, josta $r_2=\\dfrac{m_1r_1}{m_2}$",
+    "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina ja etäisyys metreinä, ja $g$ supistuu pois.",
+    "**Sijoitus.** $r_2=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{r1}}\\,\\text{m}}{{{m2}}\\,\\text{kg}}$",
+    "**Vastaus.** $r_2={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{m2}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m}\\approx m_1r_1$."
+   ]
+  }
+ },
+ "virheet": {
+  "mt-voima-vaarin-pain": "Suhde on väärin päin. Momenttiehdossa kummankin puolen voima kerrotaan omalla varrellaan.",
+  "mt-voima-tulo": "Pelkkä kertolasku ei anna kysyttyä suuretta. Aseta molempien puolten momentit yhtä suuriksi ja ratkaise kysytty suure.",
+  "mt-massa-vaarin-pain": "Suhde on väärin päin. Momenttiehdossa kummankin puolen voima kerrotaan omalla varrellaan.",
+  "mt-massa-tulo": "Pelkkä kertolasku ei anna kysyttyä suuretta. Aseta molempien puolten momentit yhtä suuriksi ja ratkaise kysytty suure.",
+  "mt-etaisyys-vaarin-pain": "Suhde on väärin päin. Momenttiehdossa kummankin puolen voima kerrotaan omalla varrellaan.",
+  "mt-etaisyys-tulo": "Pelkkä kertolasku ei anna kysyttyä suuretta. Aseta molempien puolten momentit yhtä suuriksi ja ratkaise kysytty suure."
+ }
+}

@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Support forces from torques",
+ "variantit": {
+  "tuki1": {
+   "tilanne": {
+    "*": "A uniform plank of mass ${{m}}\\,\\text{kg}$ rests on two supports, one on each side of the centre of gravity. Support 1 is ${{r1}}\\,\\text{m}$ and support 2 is ${{r2}}\\,\\text{m}$ from the centre of gravity of the plank."
+   },
+   "kysymys": "How large is the normal force at support 1?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Asked: the normal force $N_1$",
+    "**Principle.** The plank is at rest, so the sum of the torques is zero about any point. Taking torques about support 2 removes the force of that support from the equation.",
+    "**Formula.** $N_1(r_1+r_2)=mg\\,r_2$, $N_1=\\dfrac{mg\\,r_2}{r_1+r_2}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $N_1=\\dfrac{ {{m}}\\,\\text{kg}\\cdot9.81\\,\\text{m/s}^2\\cdot{{r2}}\\,\\text{m} }{ {{r1}}\\,\\text{m}+{{r2}}\\,\\text{m} }$",
+    "**Answer.** $N_1={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The force is smaller than the weight $mg$ of the plank. The support nearer to the centre of gravity carries the larger share."
+   ],
+   "kuva_alt": "A plank on two supports: the weight at the centre of gravity, the forces of the supports and the distances r1 and r2."
+  },
+  "tuki2": {
+   "tilanne": {
+    "*": "A uniform plank of mass ${{m}}\\,\\text{kg}$ rests on two supports, one on each side of the centre of gravity. Support 1 is ${{r1}}\\,\\text{m}$ and support 2 is ${{r2}}\\,\\text{m}$ from the centre of gravity of the plank."
+   },
+   "kysymys": "How large is the normal force at support 2?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Asked: the normal force $N_2$",
+    "**Principle.** The plank is at rest, so the sum of the torques is zero about any point. Taking torques about support 1 removes the force of that support from the equation.",
+    "**Formula.** $N_2(r_1+r_2)=mg\\,r_1$, $N_2=\\dfrac{mg\\,r_1}{r_1+r_2}$",
+    "**Conversions.** None needed: the units already match.",
+    "**Substitution.** $N_2=\\dfrac{ {{m}}\\,\\text{kg}\\cdot9.81\\,\\text{m/s}^2\\cdot{{r1}}\\,\\text{m} }{ {{r1}}\\,\\text{m}+{{r2}}\\,\\text{m} }$",
+    "**Answer.** $N_2={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** The force is smaller than the weight $mg$ of the plank. The support nearer to the centre of gravity carries the larger share."
+   ],
+   "kuva_alt": "A plank on two supports: the weight at the centre of gravity, the forces of the supports and the distances r1 and r2."
+  }
+ },
+ "virheet": {
+  "ristiin": "The weight was multiplied by the wrong arm. With torques taken about the other support, the arm of the weight is its distance from that support.",
+  "massa": "Mass is not a force. The weight is $G=mg$."
+ }
+}

@@ -1554,7 +1554,7 @@
   },
   {
     "term": "suuruusluokka",
-    "definition": "Lukua lähinnä oleva kymmenpotenssi. Luvun a · 10ⁿ suuruusluokka on 10ⁿ, kun a on alle noin 3, ja 10ⁿ⁺¹, kun a on yli noin 3. Kokojen suhde on karkeasti 10 potenssiin suuruusluokkien ero.",
+    "definition": "Kymmenpotenssi, joka kertoo luvun koon suunnilleen. Luvun a · 10ⁿ suuruusluokka on 10ⁿ, kun a on alle noin 3, ja 10ⁿ⁺¹, kun a on yli noin 3. Kokojen suhde on karkeasti 10 potenssiin suuruusluokkien ero.",
     "lessons": [
       "fy1-1"
     ],

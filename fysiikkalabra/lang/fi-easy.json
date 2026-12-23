@@ -1517,6 +1517,7 @@
       "normaali": "normaali",
       "nopea": "nopea",
       "selite": "Sininen nuoli on nopeus. Oranssi pylväs on liike-energia, vihreä pylväs potentiaalienergia ja harmaa pylväs mekaaninen energia.",
+      "emek": "$E_\\text{mek}$",
       "lukemat": "$v = {{v}}\\,\\text{m/s}$, $h = {{h}}\\,\\text{m}$<br>$E_\\text{k} = {{Ek}}\\,\\text{J}$, $E_\\text{p} = {{Ep}}\\,\\text{J}$, <strong>$E_\\text{mek} = {{Em}}\\,\\text{J}$</strong><br>$h_\\text{max} = {{hm}}\\,\\text{m}$, $v_\\text{paluu} = {{vb}}\\,\\text{m/s}$"
     },
     "fy4-8": {
