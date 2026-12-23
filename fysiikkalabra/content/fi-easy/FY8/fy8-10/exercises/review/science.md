@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fbdc7f2abea8419f
+CONTENT-HASH: faf1ba9c97974eca
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: Ba-141 140,914403 u and Kr-92 91,926173 u in the table, the solution and answers.py.
-- Recomputed: Δm = 0,186024 u, Q = 173,281 MeV; from E_B/A 173,277 MeV. The difference 0,004 MeV fits "alle 0,01 MeV".
-- Energy of 1,00 g: 2,562e21 nuclei · 173,28 MeV = 7,11e10 J; the answer is unchanged.
-- Hash the same at the start and at the end.
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals.
+- U-235 235.043928 u and U-238 238.050787 u are the AME2020 values rounded to six decimals.
+- Recomputed: Δm = 0.186022 u, Q = 173.28 MeV, from E_B/A 173.28 MeV; m = 3.90300e-25 kg, N = 2.562e21, E = 7.11e10 J. All printed values and the stored answer agree; no old value is left in the solution or answers.py.
+- U-238: E_B/A = 7.570 MeV, unchanged by the last digit.
+- The changed lines say the same as the Finnish ones, with the same numbers.

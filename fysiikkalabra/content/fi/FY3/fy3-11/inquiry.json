@@ -300,17 +300,13 @@
           "feedback": "Litra on kuutiodesimetri, ja $1\\,\\text{l} = 0{,}001\\,\\text{m}^3$, joten $1{,}2\\,\\text{l} = 0{,}0012\\,\\text{m}^3$. Muunnos on oikein, ja kaasun tekemä työ on todella $240\\,\\text{J}$; virhe on muualla."
         },
         {
-          "text": "Työn etumerkissä: pääsäännössä $W$ on kaasuun tehty työ, ja laajenevaan kaasuun tehty työ on $W = -240\\,\\text{J}$, joten $\\Delta U = Q + W = 360\\,\\text{J}$.",
+          "text": "Työn etumerkissä: pääsäännössä $W$ on kaasuun tehty työ, ja laajenevaan kaasuun tehty työ on negatiivinen.",
           "correct": true,
           "feedback": "Oikein. Kaasu tekee $240\\,\\text{J}$:n työn, joten osa tuodusta lämmöstä lähtee työnä ulos. Ensimmäisessä pääsäännössä $\\Delta U = Q + W$ on kaasuun tehty työ $W = -p\\,\\Delta V = -240\\,\\text{J}$, joten $$\\begin{aligned} \\Delta U &= 600\\,\\text{J} + (-240\\,\\text{J}) \\\\ &= 360\\,\\text{J} \\end{aligned}$$."
         },
         {
           "text": "Lämmön etumerkissä: $Q$ on negatiivinen, koska kaasu luovuttaa energiaa laajetessaan.",
           "feedback": "Lämpö siirtyy kaasuun, joten $Q = +600\\,\\text{J}$. Kaasu luovuttaa energiaa työnä, ei lämpönä; siksi kaasuun tehty työ on negatiivinen, $W = -p\\,\\Delta V$, ja $\\Delta U = Q - p\\,\\Delta V$."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Kokeessa 1 sisäenergia kasvoi aina vähemmän kuin tuotu lämpö, koska kaasu teki työtä. Työtä tekevän kaasun sisäenergia ei voi kasvaa enempää kuin tuotu lämpö $600\\,\\text{J}$: $\\Delta U = Q - p\\,\\Delta V$."
         }
       ],
       "optional": true

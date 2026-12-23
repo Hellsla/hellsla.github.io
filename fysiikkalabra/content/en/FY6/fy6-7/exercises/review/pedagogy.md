@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 8217bed182aa7d58
+CONTENT-HASH: c1774847a110016f
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- content/en/FY6/fy6-7/exercises/solutions.md:131 — "a price is obtained only by multiplying the energy by a price" explains a price by a price (pre-existing) — "a cost is obtained only by multiplying the energy by the price per kilowatt-hour."
 
 ## Checked
-- "at full power" makes the assumption explicit in task and solution.
-- "more than three orders of magnitude" is correct (ratio 3600); "120 min" fixes the unit slip.
-- Comparison now "about 150 times as much energy as such a car has in motion": 5.76e7 / 3.9e5 = 148, correct.
-- Wrong choices each name a real error with consequence computed; matches the fi set.
+- The changed sentence "a unit of energy" is correct and matches the price-option feedback of L1-06 ("a unit of energy, not of money").
+- Delta only: unchanged exercises not re-read.

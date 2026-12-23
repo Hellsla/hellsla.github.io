@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 6eac295d659072b4
+CONTENT-HASH: cec7480ebf9a0139
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of the force diagrams of the volleyball task and s4 c; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,4 +10,6 @@ None.
 None.
 
 ## Checked
-- s4 b: the greatest friction force on ice gives at most 0.1 · 9.81 = 1 m/s² (about 0.5 m/s² with half the weight on the driving wheels), so the car speeds up slowly. This agrees with part d; the force acts on the tyres from the road, forwards.
+- Volleyball: the ball rises, so the air pushes from above, downwards, tip on the upper side; G = 0.270 · 9.81 = 2.649 N from the centre; a down, v up. a = 9.81 + 0.60/0.270 = 12.03 m/s². The arrows agree with mg + F_v = ma.
+- s4 c: the car moves right; air resistance pushes on the front, to the left; rolling resistance is at the road surface, to the left; static friction on the driving wheels to the right. 30 − 6 − 10 > 0 agrees with a to the right; N = G. No third-law pair or velocity among the forces.
+- The Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).

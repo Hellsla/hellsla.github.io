@@ -699,7 +699,7 @@ def make_instance(units, variant, values, ctx_id=None):
         mist.append((e["id"], es, Fraction(es)))
     for i, (_, _, a) in enumerate(mist):
         if abs(a - rf) <= SEPARATION * accept: return None, "virhe-lahella-oikeaa"
-        if any(abs(a - b) <= accept for _, _, b in mist[:i]): return None, "virheet-eivat-erotu"
+        if any(abs(a - b) <= max(accept, Fraction(2, 100) * max(a, b)) for _, _, b in mist[:i]): return None, "virheet-eivat-erotu"   # the page gives a mistake 2 % of its own value (rutiini.js)
     inst = {"k": ctx_id, "p": p, "a": rs, "sn": sn, "m": [{"id": i, "a": s} for i, s, _ in mist]}
     inst["_tie"] = float(abs(frac - Fraction(1, 2)))     # build-time only (selection); removed before output
     inst["_x"] = rf

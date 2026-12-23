@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bb3c144358af50f0
+CONTENT-HASH: a774e6ab3ae9b754
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json exp-1 howto: the earlier polish items (small spring stretch at 10 kg on the fixed scale; g tied to the strength of the Earth-body interaction) are optional and unchanged by this diff.
+- inquiry.json exp-1 intro — "Katso samalla, miten jousen venymä muuttuu": on the 0–2500 N scale 10–30 kg moves the pointer only little on a phone — suggest larger example masses (10, 50, 100 kg).
 
 ## Checked
-- Delta: two self-assessment criteria removed from two explain tasks ("Erotin simulaation laskemat arvot mittauksista"; "Erotan, että voimamittari mittaa painoa, ei massaa"). Both were extras beyond what each question asks.
-- The conclusion explain keeps its criteria for proportionality, G/m constant, mass vs. weight and the force meter measuring interaction. The sim-versus-measurement distinction is still stated in the sim's text and in the model answer.
-- The astronaut explain keeps criteria for mass, weight as a force in newtons, G = mg and the Moon's g. The model answer still covers all of them, and the forcemeter point stays in the model answer (the spring stretches only a sixth).
-- Remaining criteria are observable and match the question; each has a model answer, so the student can still judge their own answer.
-- The diff changes no number, symbol, option or feedback, so predictions, experiments and the exit ticket are unaffected.
-- Hash matches at start and end (bb3c144358af50f0).
+- Predictions commit first; reveals wait for exp-1/exp-2; each experiment varies one quantity with the other locked.
+- Model answer states that the simulation computes from the formula; calibration data labelled as example data.
+- Theory figures sit after their paragraphs and are legible at 390 and 1280 px.
+- Worked example staged (7 steps) with a sanity check.
+- Exit ticket and check options target mass/weight confusions.
+- Prior line without the parenthesis reads well.

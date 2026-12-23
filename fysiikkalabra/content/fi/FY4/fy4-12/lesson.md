@@ -380,4 +380,4 @@ Kolmas virhe on lukea $(t,v)$-kuvaajan leikkauspiste kohtaamiseksi. Siinä viiva
 - Kappaleet kohtaavat, kun $x_\text{A}(t) = x_\text{B}(t)$. Yhtälöstä saadaan kohtaamishetki, ja sijoittamalla se paikkafunktioon kohtaamispaikka.
 - $(t,x)$-kuvaajassa kohtaaminen on viivojen leikkauspiste. Kohtaamisessa nopeudet ovat yleensä erisuuret.
 - Kun toinen liike on tasaisesti kiihtyvää, yhtälö on toisen asteen yhtälö. Jokainen positiivinen juuri on kohtaaminen (niitä voi olla kaksi), ja negatiivinen juuri on ennen lähtöä eikä kuulu tilanteeseen.
-- Kun takana oleva lähtee hitaampana, etumatka on suurimmillaan silloin, kun nopeudet ovat yhtä suuret, eikä se ole kohtaamishetki.
+- Kun takana oleva lähtee hitaampana ja kiihtyy lopulta nopeammaksi, etumatka on suurimmillaan silloin, kun nopeudet ovat yhtä suuret, eikä se ole kohtaamishetki.

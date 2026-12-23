@@ -108,6 +108,21 @@ def kuvaaja(points=True):
     return f.svg()
 
 
+def kuvaaja_q():
+    """For tasks: the same curve with only the point r = 4 m read; no other values and no rule for doubling r."""
+    f = Fig("fy55-graph-q", 360, "Kuvaaja mittakaavassa: vaaka-akselilla kappaleiden keskipisteiden etäisyys r metreinä nollasta "
+            "kymmeneen, pystyakselilla gravitaatiovoima F mikronewtoneina nollasta 1800:aan, kun kummankin kappaleen massa on "
+            "10 tonnia. Laskeva käyrä, jolle on merkitty yksi piste: r = 4 m, F = 417 µN.")
+    F = lambda r: GAMMA * 1e4 * 1e4 / r ** 2 * 1e6
+    ax = Axes(f, (96, 306), (480, 72), x=(0, 10), y=(0, 1800), xticks=[2, 4, 6, 8, 10], yticks=[600, 1200, 1800],
+              xlabel=r"r\ (\text{m})", ylabel=r"F\ (\mu\text{N})")
+    ax.curve(F, 2, 10, FORCE, 3)
+    ax.guide(4, F(4)); ax.point(4, F(4))
+    f.tex(ax.X(4) + 12, ax.Y(F(4)) - 24, r"417\,\mu\text{N}", "start", color=FORCE)
+    f.tex(ax.X(7.2), 92, r"m_1 = m_2 = 10\,\text{t}", "middle", bg=True)
+    return f.svg()
+
+
 def kentta():
     f = Fig("fy55-kentta", 380, "Kaavakuva, ei mittakaavassa: Maa keskellä. Kahden Maan säteen etäisyydellä keskipisteestä on "
             "katkoviivalla piirretty ympyrä, jonka seitsemästä pisteestä lähtee yhtä pitkä oranssi nuoli g kohti Maan "
@@ -218,5 +233,5 @@ def pick_pair_none():
 
 
 FIGURES = {"pick-equal": pick_pair_equal, "pick-small": pick_pair_small, "pick-large": pick_pair_large, "pick-none": pick_pair_none,
-           "hero": hero, "vuorovaikutus": vuorovaikutus, "kaava": kaava, "kuvaaja": kuvaaja, "kentta": kentta,
+           "hero": hero, "vuorovaikutus": vuorovaikutus, "kaava": kaava, "kuvaaja": kuvaaja, "kuvaaja-q": kuvaaja_q, "kentta": kentta,
            "planeetat": planeetat, "rakenteet": rakenteet}

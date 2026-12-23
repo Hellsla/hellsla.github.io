@@ -51,7 +51,7 @@
 
 ## fy4-1-L2-01
 **Given:** $v = 90\,\text{km/h}$, $\Delta t = 12\,\text{s}$; the motion is uniform and straight
-**Find:** the displacement $\Delta x$ in metres; the car drives along a straight road in one direction, so the distance $s = v\,\Delta t$ is equal
+**Find:** the displacement $\Delta x$ in metres; the car drives along a straight road in one direction, so the distance $s = v\,\Delta t$ is equal to the displacement
 **Principle:** The car drives at a uniform velocity along a straight road in one direction, so the displacement is the velocity times the time. The velocity and the time must first be put into the same system of units, so that the result comes in metres.
 **Formula:** $v = \dfrac{\Delta x}{\Delta t}$, so $\Delta x = v\,\Delta t$
 **Conversions:** One $\text{km/h}$ is $\dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3.6}\,\text{m/s}$, so $90\,\text{km/h} = \dfrac{90}{3.6}\,\text{m/s} = 25\,\text{m/s}$.

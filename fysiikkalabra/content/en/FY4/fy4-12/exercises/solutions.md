@@ -239,7 +239,7 @@ Distance of the car:
 $$\begin{aligned} &s_\text{c} = 20\,\text{m/s} \cdot 6.0\,\text{s} \\ &+ \tfrac12 \cdot 1.5\,\text{m/s}^2 \cdot (6.0\,\text{s})^2 \\ &= 120\,\text{m} + 27\,\text{m} \\ &= 147\,\text{m} \end{aligned}$$.
 Distance of the oncoming car: $s_\text{o} = 20\,\text{m/s} \cdot 6.0\,\text{s} = 120\,\text{m}$. So $d_\text{min} = 147\,\text{m} + 120\,\text{m} = 267\,\text{m}$.
 Final velocity: $v = 20\,\text{m/s} + 1.5\,\text{m/s}^2 \cdot 6.0\,\text{s} = 29\,\text{m/s}$.
-**Answer:** The smallest distance is $d = 267\,\text{m}$ (three significant figures, because the result is the sum of two three-digit values). The passing takes $6.0\,\text{s}$, and the car drives $147\,\text{m}$ during it. The distance $300\,\text{m}$ is sufficient by calculation, and a margin of $33\,\text{m}$ remains, but at the end of the passing it is only about $0.7\,\text{s}$ at the common approach velocity of the two cars $\left(33\,\text{m} : 49\,\text{m/s}\right)$. The final velocity $29\,\text{m/s} = 104\,\text{km/h}$ exceeds the limit $80\,\text{km/h}$, so the passing is not allowed even if the distance would be sufficient.
+**Answer:** The smallest distance is about $d = 270\,\text{m}$ (two significant figures like the given values, and a lower limit is rounded up). The passing takes $6.0\,\text{s}$, and the car drives $147\,\text{m}$ during it. The distance $300\,\text{m}$ is sufficient by calculation, and a margin of $33\,\text{m}$ remains, but at the end of the passing it is only about $0.7\,\text{s}$ at the common approach velocity of the two cars $\left(33\,\text{m} : 49\,\text{m/s}\right)$. The final velocity $29\,\text{m/s} = 104\,\text{km/h}$ exceeds the limit $80\,\text{km/h}$, so the passing is not allowed even if the distance would be sufficient.
 **Model answer on the justification:** The passing should not be done. The calculated margin is too small, because even a small error in the acceleration or in the velocity of the oncoming car uses it up.
 
 In addition, the car would have to exceed the speed limit $80\,\text{km/h}$ by about $24\,\text{km/h}$. The model assumes a constant acceleration and exact lengths, so it is rough.
@@ -260,7 +260,7 @@ $t = \tau + t_0 = 7.24\,\text{s} + 1.5\,\text{s} = 8.74\,\text{s}$.
 Place of passing:
 $x = v\,t = 6.0\,\text{m/s} \cdot 8.74\,\text{s} = 52.4\,\text{m}$.
 Velocity of the car at the passing: $v_\text{car} = a\,\tau = 2.0\,\text{m/s}^2 \cdot 7.24\,\text{s} = 14.5\,\text{m/s}$.
-**Answer:** The car passes the cyclist about $52\,\text{m}$ from the stop line, at the moment $8.7\,\text{s}$ counted from the moment the cyclist passed; two significant figures like the velocity and the acceleration. The velocity of the car is then $14.5\,\text{m/s} \approx 52\,\text{km/h}$, which exceeds the limit $40\,\text{km/h}$. So the model does not obey the limit.
+**Answer:** The car passes the cyclist about $52\,\text{m}$ from the stop line, at the moment $t = 8.7\,\text{s}$; two significant figures like the velocity and the acceleration. The velocity of the car is then $14.5\,\text{m/s} \approx 52\,\text{km/h}$, which exceeds the limit $40\,\text{km/h}$. So the model does not obey the limit.
 **Model answer on the effect of the limit:** The model assumes that the car accelerates all the time with the same acceleration.
 
 The limit $11.1\,\text{m/s}$ is reached already $5.6\,\text{s}$ after the start, before the calculated moment of passing, so the acceleration would end and the car would drive at a constant velocity.

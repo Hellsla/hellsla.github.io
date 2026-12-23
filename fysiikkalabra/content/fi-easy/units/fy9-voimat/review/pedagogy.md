@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: ce90b447037e9f9a
+CONTENT-HASH: 9d6053c518ed9be8
 
-Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
+Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi-easy fy9-voimat; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,5 @@ None.
 None.
 
 ## Checked
-The unit page for the change under this item: s4 b model answer.
-The follow-up wording changes (commit b092206e) re-reviewed.
+- Force diagrams: the pushed force is now named with its side; one diagram captured (lentopallo, fi): recognisable, and it stands before the equation in the solution.
+- fi-easy text read in the word diff; numbers' correctness is the science role's.

@@ -173,7 +173,7 @@
 **Conversions:** Not needed: the angles are in degrees and the refractive indices have no unit.
 **Substitution:** $n = \dfrac{1.00 \cdot \sin 45.0^\circ}{\sin 28.0^\circ} = 1.506$; $n_\text{max} = \dfrac{\sin 45.5^\circ}{\sin 27.5^\circ} = 1.545$; $n_\text{min} = \dfrac{\sin 44.5^\circ}{\sin 28.5^\circ} = 1.469$; $\Delta n = \dfrac{1.545 - 1.469}{2} = 0.038$
 **Answer:** $\Delta n \approx 0.038$, two significant figures; an uncertainty is given with one or two significant figures, so the result is $n = 1.51 \pm 0.04$.
-**Reasonableness:** The relative uncertainty is $0.038 : 1.506 = 0.025 = 2.5\,\%$. A reading of $0.5^\circ$ in the angle of refraction affects the relative value of the sine by about $1.6\,\%$ and in the angle of incidence by about $0.9\,\%$, in total about $2.5\,\%$, so the uncertainty is of the same order of magnitude. The tabulated refractive index of acrylic, $1.49$, is between $1.469$ and $1.545$.
+**Reasonableness:** The relative uncertainty is $0.038 : 1.506 = 0.025 = 2.5\,\%$. A reading uncertainty of $0.5^\circ$ in the angle of refraction affects the relative value of the sine by about $1.6\,\%$ and in the angle of incidence by about $0.9\,\%$, in total about $2.5\,\%$, so the uncertainty is of the same order of magnitude. The tabulated refractive index of acrylic, $1.49$, is between $1.469$ and $1.545$.
 
 ## fy7-10-L3-04
 **Given:** depth of the object $d = 60.0\,\text{cm}$, viewing angles $\alpha_2 = 10.0^\circ;\ 20.0^\circ;\ 30.0^\circ;\ 40.0^\circ$ and apparent depths $h' = 44.9;\ 43.8;\ 42.0;\ 39.6\,\text{cm}$, refractive index of air $n_2 = 1.00$
@@ -237,5 +237,5 @@ The correct angle of refraction is $\alpha_2 \approx 49.5^\circ$, three signific
 **Formula:** $k = \dfrac{\Delta(\sin\alpha_1)}{\Delta(\sin\alpha_2)} = \dfrac{n_2}{n_1}$, so $n_2 = k\,n_1$, and $\sin\alpha_2 = \dfrac{n_1 \sin\alpha_1}{n_2}$
 **Conversions:** Not needed: sines and refractive indices have no unit.
 **Substitution:** $k = \dfrac{0.90 - 0.30}{0.60 - 0.20} = \dfrac{0.60}{0.40} = 1.50$, so $n_2 = 1.50 \cdot 1.00 = 1.50$. Then $\sin\alpha_2 = \dfrac{1.00 \cdot \sin 35.0^\circ}{1.50} = \dfrac{0.5736}{1.50} = 0.3824$, so $\alpha_2 = 22.5^\circ$
-**Answer:** $n_2 \approx 1.50$ and $\alpha_2 \approx 22.5^\circ$, three significant figures. The graph can be read to about $0.01$, so the angle of refraction is accurate to about $0.2^\circ$.
+**Answer:** $n_2 \approx 1.50$ and $\alpha_2 \approx 22.5^\circ$, three significant figures. The graph can be read to about $0.01$, so the angle of refraction is accurate to about $0.5^\circ$.
 **Reasonableness:** The refractive index is close to the table value of acrylic, $1.49$, and the $1.50$ read from the graph is within reading accuracy. The angle of refraction is smaller than the angle of incidence $35.0^\circ$, as it must be when entering a denser medium.

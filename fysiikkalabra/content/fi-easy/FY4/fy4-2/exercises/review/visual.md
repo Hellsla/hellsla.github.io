@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 489440206c0e071f
+CONTENT-HASH: e6551c10e0121e64
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy4-2-L1-10 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy4-2-L1-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Changed spot at 390 px: the Järkevyys explanation of the metro distance (display equation renders, no overflow).
+- Own captures from the current preview/ build; 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

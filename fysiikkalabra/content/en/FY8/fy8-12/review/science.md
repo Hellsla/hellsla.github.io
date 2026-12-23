@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 143cadd6421749c9
+CONTENT-HASH: c829b8e1097e62a5
 
 ## Blocking
 
 ## Polish
-- lesson.md:61: after the inserted sentence, "This is more than the ionisation energy" no longer points clearly at the $34\,\text{eV}$. "The energy $W$ is more than…" would be clearer.
+- exit-ticket.json:7 — 5.5 mm is the half-value thickness of lead for caesium-137 gamma radiation only — "for the gamma radiation of caesium-137".
 
 ## Checked
-- Delta review of the added note on the symbol $W$, from 2d9180d3e7f7f383; the rest of the lesson was not reviewed again and the earlier checks stand.
-- The note is right: here $W$ is the energy needed per ion pair, and fy8-1 uses $W$ for the work function. The chapter title in the note matches fy8-1.
-- The note leaves out "on average", but the sentence before it and the symbol list after the formula both say it.
-- $n_\text{i} = E/W$ still holds with this meaning: $5.49\,\text{MeV} / 34\,\text{eV} = 1.61 \cdot 10^{5}$ ion pairs, as in the text.
-- The hash was the same at the start and at the end.
+- Full review: lesson, inquiry and exit ticket read. The simulation is unchanged since the last PASS and was not run; its reference values were computed with lesson-answers.py.
+- New subsection "Three interactions of a photon in matter": photoelectric effect, Compton scattering and pair production described rightly; threshold 2mₑc² = 1.022 MeV; the energy ranges for water (0.03–25 MeV) and lead (0.5–5 MeV) are right.
+- Its figure rendered: the scattered Compton photon has the longer wavelength, pair production happens near a nucleus; the lead sentence matches the figure.
+- Geiger tube figure: wire positive, wall negative, thin window, avalanche towards the wire: right.
+- Hero picture: the rays end at the first plate, so the prediction is not given away; the alt text agrees.
+- Recomputed: 4.7·10³, ion pairs 1.61·10⁵ and 1.18·10⁵, 23.77 mm, apron 5.57 %, mistakes 84.7, 94.4 and 12.0; aluminium 0.60 at 25 mm; concrete to lead 7.1.
+- Expected counts 5/550/577, 9/4/535 and 590/332/175/89/57 agree with the texts.
+- Choice tasks: one correct option each.

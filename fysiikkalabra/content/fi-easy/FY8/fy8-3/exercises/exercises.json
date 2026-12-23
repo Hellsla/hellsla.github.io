@@ -15,7 +15,11 @@
       "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Vetyatomin elektroni siirtyy tasolta $n = 4$ perustilaan $n = 1$. Kuinka suuri on syntyvän fotonin energia elektronivoltteina?",
       "answer": 12.8,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10.2, "feedback": "Tarkista kaavan nimittäjä. Miten energia riippuu numerosta $n$?"},
+        {"value": 14.45, "feedback": "Laskit energiat yhteen. Fotonin energia on tasojen ero. Tarkista etumerkit."}
+      ]
     },
     {
       "id": "fy8-3-L1-03",
@@ -31,7 +35,12 @@
       "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Vetyatomi on viritystilassa $n = 3$. Kuinka paljon energiaa tarvitaan elektronin irrottamiseen atomista tästä tilasta? Anna vastaus elektronivoltteina.",
       "answer": 1.51,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.6, "feedback": "Tämä on energia perustilasta. Millä tasolla elektroni nyt on?"},
+        {"value": 12.09, "feedback": "Laskit siirtymän perustilaan. Mikä energia on juuri irronneella elektronilla?"},
+        {"value": 4.533, "feedback": "Tarkista, miten energia riippuu numerosta $n$."}
+      ]
     },
     {
       "id": "fy8-3-L1-05",
@@ -39,13 +48,16 @@
       "text": "Vetyatomin siirtymässä syntyvän fotonin energia on $1{,}89\\,\\text{eV}$. Mikä on fotonin taajuus? Anna vastaus terahertseinä ($1\\,\\text{THz} = 10^{12}\\,\\text{Hz}$; $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 457,
       "unit": "THz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.852e21, "feedback": "Planckin vakiossa on joule. Missä yksikössä energian pitää olla?"}
+      ]
     },
     {
       "id": "fy8-3-L1-06",
       "level": 1,
       "core": true,
-      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Tarkastellaan neljää siirtymää: $5 \\to 4$, $3 \\to 2$, $2 \\to 1$ ja $4 \\to 1$. Lukupari kertoo lähtötason ja päätason. Mikä siirtymä lähettää fotonin, jonka aallonpituus on lyhin?",
+      "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Tarkastellaan neljää siirtymää: $5 \\to 4$, $3 \\to 2$, $2 \\to 1$ ja $4 \\to 1$. Lukupari kertoo lähtötason ja päätetason. Mikä siirtymä lähettää fotonin, jonka aallonpituus on lyhin?",
       "kind": [
         "concept"
       ],
@@ -78,7 +90,10 @@
       "text": "Vetyatomin siirtymät, jotka päättyvät perustilaan $n = 1$, muodostavat Lymanin sarjan. Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Laske sarjan pisin aallonpituus nanometreinä ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 122,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 91.18, "feedback": "Tämä on sarjan lyhin aallonpituus. Pienin energiaero antaa pisimmän aallonpituuden. Mikä siirtymä se on?"}
+      ]
     },
     {
       "id": "fy8-3-L1-08",
@@ -100,7 +115,10 @@
       "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Vetyatomin elektroni siirtyy tasolta $n = 5$ tasolle $n = 2$. Laske syntyvän valon aallonpituus nanometreinä ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 434,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 303.9, "feedback": "Tarkista, miten energia riippuu numerosta $n$."}
+      ]
     },
     {
       "id": "fy8-3-L2-02",
@@ -118,7 +136,11 @@
       "figure": "fy8-3/levels-task",
       "answer": 620,
       "unit": "nm",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 248, "feedback": "Katso kuvasta, mille tasolle elektroni siirtyy. Laske sitten näiden kahden tason energioiden ero."},
+        {"value": 1240, "feedback": "Katso kuvasta, mistä tasolta siirtymä alkaa ja mille se menee."}
+      ]
     },
     {
       "id": "fy8-3-L2-04",
@@ -126,7 +148,11 @@
       "text": "Perustilassa olevaan vetyatomiin osuu ultraviolettifotoni, jonka aallonpituus on $80{,}0\\,\\text{nm}$. Fotoni ionisoi atomin. Vedyn ionisaatioenergia perustilasta on $13{,}6\\,\\text{eV}$. Kuinka suuri on irronneen elektronin liike-energia elektronivoltteina ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$)?",
       "answer": 1.9,
       "unit": "eV",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 15.5, "feedback": "Tämä on fotonin energia. Paljonko siitä kuluu atomin ionisointiin?"},
+        {"value": 29.1, "feedback": "Ionisointi kuluttaa energiaa. Lisätäänkö vai vähennetäänkö se?"}
+      ]
     },
     {
       "id": "fy8-3-L2-05",
@@ -179,6 +205,7 @@
       "answer": 3,
       "unit": "",
       "tolerance": 0.02,
+      "exact": true,
       "data": {
         "caption": "Atomiin lähetetyt fotonit",
         "columns": [
@@ -243,7 +270,7 @@
         },
         {
           "text": "Aallonpituus ei muutu, sillä päätetaso on sama.",
-          "feedback": "Sama päätetaso tekee viivoista saman sarjan jäseniä. Fotonin energia on kuitenkin lähtötason ja päätason erotus. Ylempi lähtötaso antaa suuremman erotuksen ja siksi eri aallonpituuden."
+          "feedback": "Sama päätetaso tekee viivoista saman sarjan jäseniä. Fotonin energia on kuitenkin lähtötason ja päätetason erotus. Ylempi lähtötaso antaa suuremman erotuksen ja siksi eri aallonpituuden."
         },
         {
           "text": "Aallonpituus pienenee noin $0{,}44$-kertaiseksi.",
@@ -331,7 +358,11 @@
       "text": "Heliumionissa $\\text{He}^+$ on vain yksi elektroni, kuten vetyatomissa, mutta ytimessä on kaksi protonia. Ionin energiatasot ovat $E_n = -\\tfrac{54{,}4\\,\\text{eV}}{n^2}$.\n\nTähden spektrissä havaitaan viiva, joka syntyy ionin siirtymässä tasolta $n = 4$ tasolle $n = 3$.\n\nLaske viivan aallonpituus nanometreinä ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).",
       "answer": 469,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1876, "feedback": "Käytit vedyn tasoja. Mitkä ovat heliumionin tasot?"},
+        {"value": 273.5, "feedback": "Tarkista, miten energia riippuu numerosta $n$."}
+      ]
     },
     {
       "id": "fy8-3-L3-03",
@@ -339,7 +370,10 @@
       "text": "Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Kuumassa vetykaasussa yksi atomi palaa tasolta $n = 2$ perustilaan ja lähettää fotonin. Fotoni osuu toiseen vetyatomiin, joka on viritystilassa $n = 2$. Riittääkö fotonin energia ionisoimaan tämän atomin? Jos riittää, kuinka suuri on irronneen elektronin liike-energia elektronivoltteina?",
       "answer": 6.8,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10.2, "feedback": "Tämä on fotonin energia. Toisen atomin elektroni pitää ensin irrottaa. Paljonko siihen kuluu?"}
+      ]
     },
     {
       "id": "fy8-3-L3-04",
@@ -350,7 +384,7 @@
         "reasoning",
         "model"
       ],
-      "answer": 365,
+      "answer": 372.6,
       "unit": "THz",
       "tolerance": 0.02,
       "data": {
@@ -378,7 +412,7 @@
     {
       "id": "fy8-3-L3-05",
       "level": 3,
-      "text": "Perustilassa olevaa vetykaasua valaistaan yksivärisellä ultraviolettivalolla. Jokainen atomi absorboi yhden fotonin ja virittyy samalle ylemmälle tasolle. Sieltä se palaa perustilaan ja lähettää fotoneja joko suoraan tai välitasojen kautta. Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Taulukossa on kaasun lähettämän valon viivat. Lähteen oma valo on suodatettu pois ennen mittausta. Aallonpituuksien epävarmuus on enintään $1\\,\\text{nm}$ ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\na) Laske viivojen fotonien energiat. Tunnista kunkin viivan lähtö- ja päätaso.\n\nb) Päättele, mille tasolle atomit virittyivät. Perustele, miksi viritystaso ei voi olla ylempi.\n\nc) Laske ultraviolettilähteen aallonpituus nanometreinä.\n\nVastaa laatikkoon kohdan c) tulos.",
+      "text": "Perustilassa olevaa vetykaasua valaistaan yksivärisellä ultraviolettivalolla. Jokainen atomi absorboi yhden fotonin ja virittyy samalle ylemmälle tasolle. Sieltä se palaa perustilaan ja lähettää fotoneja joko suoraan tai välitasojen kautta. Vetyatomin energiatasot ovat $E_n = -\\tfrac{13{,}6\\,\\text{eV}}{n^2}$. Taulukossa on kaasun lähettämän valon viivat. Lähteen oma valo on suodatettu pois ennen mittausta. Aallonpituuksien epävarmuus on enintään $1\\,\\text{nm}$ ($h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$).\n\na) Laske viivojen fotonien energiat. Tunnista kunkin viivan lähtö- ja päätetaso.\n\nb) Päättele, mille tasolle atomit virittyivät. Perustele, miksi viritystaso ei voi olla ylempi.\n\nc) Laske ultraviolettilähteen aallonpituus nanometreinä.\n\nVastaa laatikkoon kohdan c) tulos.",
       "kind": [
         "data",
         "reasoning",

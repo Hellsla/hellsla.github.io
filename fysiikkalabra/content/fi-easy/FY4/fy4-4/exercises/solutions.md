@@ -270,17 +270,17 @@ v ylös
 **Periaate:** Newtonin toisen lain mukaan $\Sigma F = ma$. Kiihtyvyys on siis kokonaisvoima eli kaikkien voimien summa jaettuna massalla. Ensin valitaan positiivinen suunta ja kirjoitetaan kokonaisvoima etumerkkeineen: työntövoima liikkeen suuntaan ja kitkavoima sitä vastaan. Vaakasuoralla lattialla paino ja tukivoima kumoavat toisensa, joten paino ei vastusta liikettä. Kiihtyvyyttä pienentää massa. Laskun voi tarkistaa rivi riviltä: kokonaisvoiman lauseke, sen arvo, paino ja kiihtyvyys.
 **Mallivastaus:** Rivi 1: $\Sigma F = F - F_\mu$ on oikein, koska kitka osoittaa työntövoimaa vastaan.
 
-Rivi 2: $45\,\text{N} - 9{,}0\,\text{N} = 36\,\text{N}$ on oikein.
+Rivi 2 on väärin: kitka on lisätty, vaikka rivin 1 mukaan se vähennetään. Oikein on $\Sigma F = 45\,\text{N} - 9{,}0\,\text{N} = 36\,\text{N}$.
 
-Rivi 3: $G = 18\,\text{kg} \cdot 9{,}81\,\text{m/s}^2$, eli $G = 176{,}58\,\text{N} \approx 177\,\text{N}$, on laskettu oikein, vaikka painoa ei tarvita.
+Rivi 3: $G = 18\,\text{kg} \cdot 9{,}81\,\text{m/s}^2$, eli $G = 176{,}58\,\text{N} \approx 177\,\text{N}$, on oikein laskettu, vaikka painoa ei tarvita.
 
-Rivi 4 on väärin, koska siinä kokonaisvoima on jaettu painolla eikä massalla. Oikein:
+Rivi 4: kokonaisvoima jaetaan massalla oikein, mutta siihen on sijoitettu rivin 2 väärä summa. Oikein:
 
 $a = \dfrac{\Sigma F}{m}$
 
 $a = \dfrac{36\,\text{N}}{18\,\text{kg}}$, eli $a = 2{,}0\,\text{m/s}^2$
 
-Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan. Vastauksessa on kaksi merkitsevää numeroa, kuten voimissa ja massassa. Tarkistus yksiköillä: $\text{N} : \text{kg} = \text{kg}\cdot\text{m/s}^2 : \text{kg}$, eli $\text{m/s}^2$. Rivin 4 jakolasku $\text{N} : \text{N}$ ei kuitenkaan anna kiihtyvyyden yksikköä lainkaan. Oikea vastaus on rivi 4.
+Kiihtyvyys on $2{,}0\,\text{m/s}^2$ työntövoiman suuntaan, kaksi merkitsevää numeroa kuten voimissa ja massassa. Tarkistus yksiköillä: $\text{N} : \text{kg} = \text{kg}\cdot\text{m/s}^2 : \text{kg}$, eli $\text{m/s}^2$. Oikea vastaus on rivi 2.
 
 ## fy4-4-L1-09
 **Annettu:** massa $m = 15\,000\,\text{kg}$, kiihtyvyys $a = 0{,}50\,\text{m/s}^2$ ylöspäin; taulukosta (MAFY-taulukko, Aurinkokunta, Kuu) putoamiskiihtyvyys $g = 1{,}622\,\text{m/s}^2$

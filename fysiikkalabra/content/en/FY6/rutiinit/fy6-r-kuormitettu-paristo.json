@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "A battery with a load",
+ "variantit": {
+  "virta": {
+   "tilanne": {
+    "aa": "An AA battery has an emf of ${{E}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. A ${{R}}\\,\\Omega$ resistor is connected to it.",
+    "yhdeksan": "A nine-volt battery has an emf of ${{E}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. A ${{R}}\\,\\Omega$ resistor is connected to it."
+   },
+   "kysymys": "What current is drawn from the battery? Answer in amperes.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{V}$, $R_\\text{s}={{rs}}\\,\\Omega$ and $R={{R}}\\,\\Omega$. Asked: the current $I$.",
+    "**Principle.** The internal resistance is in series with the load.",
+    "**Formula.** $E-R_\\text{s}I-RI=0$, so $I=\\dfrac{E}{R+R_\\text{s}}$.",
+    "**Conversion.** No unit conversions are needed.",
+    "**Substitution.** $I=\\dfrac{ {{E}}\\,\\text{V} }{ {{R}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The current is smaller than $E:R$, because the internal resistance also resists."
+   ],
+   "kuva_alt": "Circuit diagram: a battery inside a dashed box, with emf E and internal resistance Rs in series, and a load resistor R connected across its terminals."
+  },
+  "napajannite": {
+   "tilanne": {
+    "aa": "An AA battery has an emf of ${{E}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. A ${{R}}\\,\\Omega$ resistor is connected to it.",
+    "yhdeksan": "A nine-volt battery has an emf of ${{E}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. A ${{R}}\\,\\Omega$ resistor is connected to it."
+   },
+   "kysymys": "What is the terminal voltage of the battery?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{V}$, $R_\\text{s}={{rs}}\\,\\Omega$ and $R={{R}}\\,\\Omega$. Asked: the terminal voltage $U$.",
+    "**Principle.** The internal resistance takes some voltage, so the terminal voltage is smaller than the emf.",
+    "**Formula.** $I=\\dfrac{E}{R+R_\\text{s}}$ and $U=RI$.",
+    "**Conversion.** No unit conversions are needed.",
+    "**Substitution.** $U=\\dfrac{ {{R}}\\,\\Omega\\cdot {{E}}\\,\\text{V} }{ {{R}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Answer.** $U={{a}}\\,\\text{V}$. The least precise datum is the internal resistance. The data give the answer {{sn}} significant figures.",
+    "**Check.** The terminal voltage is smaller than the emf."
+   ],
+   "kuva_alt": "Circuit diagram: a battery inside a dashed box, with emf E and internal resistance Rs in series, and a load resistor R connected across its terminals."
+  }
+ },
+ "virheet": {
+  "virta-ei-sisainen": "The internal resistance is missing: it is in series with the load.",
+  "virta-vain-sisainen": "This is the short-circuit current. The circuit also has the load $R$.",
+  "napajannite-lahde": "This is the emf. When current flows, the internal resistance takes some voltage.",
+  "napajannite-havio": "This is the voltage across the internal resistance, not the terminal voltage."
+ }
+}

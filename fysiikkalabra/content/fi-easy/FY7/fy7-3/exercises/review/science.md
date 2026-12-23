@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: fb033420de7b94f7
+CONTENT-HASH: 23b6f811211d2113
 
 ## Blocking
 
 ## Polish
-- solutions.md:205 (L3-04 Vastaus) — "kulmissa on kaksi" is wrong: the table's angles have three significant figures (17,5°) — name the height 4,0 cm and the currents (1,0 A) as the limiting data.
-- solutions.md:255 (L2-09) — the drawn fit has the intercept 0,035 mT, so the line starts only approximately at the origin — write "lähtee likimain origosta".
-- solutions.md:70 (L1-08 Kaava) — the last row is a tautology — simplify it to $\dfrac{2\pi r N}{l}$.
-- solutions.md:85 (L1-09 Arvio päässä) — "noin $10^{-3}\ldots10^{-2}$" is vaguer than needed — use $\mu_0 \approx 1{,}3\cdot10^{-6}$, which gives $5\cdot10^{-3}\,\text{T}$.
+- solutions.md:205 (L3-04 Vastaus) — the angles have three significant figures, not two as the text says — name the height 4,0 cm and the currents (unchanged text).
+- solutions.md:255 (L2-09) — the drawn fit has the intercept 0,035 mT — write "lähtee läheltä origoa" (unchanged text).
+- figures.json:20 (L2-10's graph) — the description gives the distances but no value of B, so a reader who cannot see the graph cannot solve the task — give B at 1,0, 2,0 and 4,0 cm (unchanged text).
 
 ## Checked
-- L2-05: the slope is $k$ throughout the task and solution, as in the brief; no slope symbol $A$ is left. The $A$ in L3-05 is the wire's cross-section.
-- Recomputed L2-05 by least squares: $k = 2{,}512\,\text{mT/A}$, $\mu_0 = 1{,}256\,\mu\text{Vs/(Am)}$; 2,51, 1,26 and the ±4 % range agree.
-- New L1-09: $5{,}03\,\text{mT}$, so $10^{-2}\,\text{T}$; the distractors give $2{,}5\cdot10^{-6}$, $5{,}0\cdot10^{-5}$ and $0{,}50\,\text{T}$, as their feedback says. Exactly one option is correct; the range 4,0…6,0 mT holds.
-- New L2-09: read slope 2,5 mT/A gives 497 turns; the exact fit gives 490, inside ±4 %. New L2-10: 60 µT at 2,0 cm gives 6,0 A. Both match the figure code.
-- Rewritten Kaava steps (L1-08, L2-01…L2-05, L3-01…L3-05): every row follows from the one before. The packet's diff runs the rows together, but the file has proper aligned rows.
-- Recomputed the numeric answers of all tasks whose solutions changed: all inside their tolerances.
-- L2-05, L2-06 and L3-04 still say in the task text that the data are example data, so the shorter captions mislead nobody.
-- The 60° and 90° notation and the paragraph splits change no physics.
-- answers.py runs and its asserts pass. Hash identical at the start and the end.
+- Delta review: the four feedback lines, the new figure with its own description, and the tasks they touch; the rest stands as approved earlier.
+- L1-01, L1-03, L1-04: 80 µT, 10 µT and 0,10 mT recomputed; without the π of the denominator 251,3, 31,42 and 0,3142, so "puuttuu π" is right. Only the notation changed.
+- L3-01: 2,02 A; mistakes 6,06 (inverted ratio), 3,5 (wire's field = Earth's) and 1,75 (sine) agree with their feedback; 30° is unchanged.
+- task-two-wires in L3-03: parallel wires 10 cm apart, 4,0 A left, 6,0 A right, both arrows up; same as the task text and the solution.
+- L3-03 recomputed: x = 4,0 · 10 : (4,0 + 6,0) = 4,0 cm; between the wires same-direction currents give opposite fields, so the zero point exists there.
+- The description (figures.json:32) gives the same values, sides and directions as the figure; neither marks or names the zero point.
+- coil-fit: least squares from the drawn points gives 2,465 mT/A and 0,035 mT, as FIT; L2-09's reading 2,5 mT/A gives 497 turns.
+- wire-graph-task: B · r = 120 µT cm gives 6,0 A, the answer of L2-10.
+- Hash identical at the start and the end.

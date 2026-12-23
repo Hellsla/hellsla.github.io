@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 758c489bb579f75b
+CONTENT-HASH: 8eaaa08ff412a728
 
 ## Blocking
 - none
 
 ## Polish
-- content/en/FY7/fy7-4/exercises/solutions.md:192 — "The weight is balanced when this force equals the weight" repeats "weight" and is circular — "The vertical forces balance when this force equals the weight."
+- none
 
 ## Checked
-- Delta (L3-03): the added sentences are physically consistent; tan 74° is about 3.49, so "about 3.5 times the weight" is right.
-- The note on sideways supports removes the earlier implication that the wire would simply stay in place; the task asks only about supporting the weight, so question and answer are unchanged.
-- Formula, conversions and substitution after the edit still follow step by step.
-- Figure changes in the diff are teacher approvals only; nothing new to judge. No captures listed.
-- Language checked: en.
+- Delta is only the added `mistakes` entries (wrong value and feedback) on numeric tasks.
+- Each wrong value recomputed from the task data; each matches one recognisable error (no angle, cosine, wrong distance law, missing g or pi, sign, wrong field component, unsquared I).
+- Feedback names the error or asks the repairing question; none states the correct value.
+- No mistake value falls within the tolerance of the correct answer.
+- L2-06: 0.0169 matches the task's faulty 0.017 T, and the feedback points to the length in the field.
+- L3-02: the sign feedback does not say outright whether the busbars attract or repel.
+- English is clear and uses the lesson's terms.
+- Hash 8eaaa08ff412a728 at start and end.

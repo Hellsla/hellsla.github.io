@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e593275471730a17
+CONTENT-HASH: 4431f590118ce17a
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Simulation canvas: the glow and shading are subtle at 390 px; fine as is.
+- [Minor] section "Valo työntää pintaa", last sentence — the stacked inline fraction with units is small — put the force calculation on its own display line.
 
 ## Checked
-- Delta (photo caption in lesson.md; sim.js drawing). Opened theory-1280-2 (photo with the new caption and credit line), sim-1280 and sim-t100-390 at full size. The caption is fluent Finnish, the claim "erottaa paljon pienempiä yksityiskohtia kuin valomikroskooppi" is neutral, and the figure and credit sit beside the text without clipping. The alt text describes the picture. The canvas labels are LaTeX, nothing overlaps, and the controls and readout are not clipped.
+- Delta: redrawn hero (webp and fi captures of the same picture): horizontal stripes match the simplified alt text.
+- New section "Valo työntää pintaa" (h-1-1280 and heading capture): short sentences, equation and units render, nothing clipped.
+- Simulation change adds no visible element (initial state judged from the fi capture of the same code).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

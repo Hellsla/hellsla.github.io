@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9a55099de436c29c
+CONTENT-HASH: 10e558ce68f8862b
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md, every new Kaava opener ("Newton's second law ... $\Sigma F = ma$. $T = ma$, ...") — a sentence ends on a bare formula and the next sentence begins with another formula, so in the capture "$\Sigma F = 0$. $T - mg = 0$" reads as "0.T"; a connective ("so", "and for this body") between them would remove the ambiguity.
-- [Minor] solutions.md, wheel task (Kaava) — "For the wheel $\Sigma F = 0$, so, $F_\text{axle} - 2T = 0$" has a stray comma after "so".
-- [Minor] solutions.md — the same opener sentence ("Newton's second law for each body separately ... with the positive direction along the motion") is repeated word for word in about fifteen tasks; correct, but mechanical when read in a row.
+- [Minor] 7-9 solution model picture at 390 px — panel titles and force labels are small (about 11–12 px) — enlarge the labels in the picture layout.
 
 ## Checked
-- Opened (en, 1280 px, solutions open) fy4-13-open-exercises-1280-5 (body at rest, Kaava with the new law) and fy4-13-open-exercises-L2-1280-4 (two sleds, free-body diagrams and Kaava region); read every changed Kaava line in the diff.
-- Layout survived: short Kaava paragraphs sit well above the 120-word limit, substitution rows stay aligned, free-body diagrams unchanged and readable, no clipped text or red KaTeX. Hash rechecked at end.
+- Own 390 px captures from the rebuilt preview (scratchpad visfix/), not screenshot.py; solutions open; no KaTeX errors in the captured page.
+- 7-9 (model picture), 7-12 (ex-atwood), 7-16 ("experiment 1/2" now English), 7-17, 7-18, 7-22, 7-23.
+- The earlier FAIL is fixed: English labels and English descriptions on ex-kaksi-koetta and ex-atwood (read from the page).
+- New wrong-answer feedback read in the packet diff, not triggered on the page. 1280 px not captured.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

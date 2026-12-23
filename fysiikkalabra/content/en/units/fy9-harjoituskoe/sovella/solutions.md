@@ -764,7 +764,7 @@ In the same setup a heavier stack needs a longer distance to reach its terminal 
 **Conversions:** None needed: a change in temperature is the same in degrees Celsius and in kelvins.
 **Substitution:** $k = \dfrac{53.7\,{}^\circ\text{C} - 19.5\,{}^\circ\text{C}}{2.75\,\text{km} - 0.75\,\text{km}} = \dfrac{34.2\,{}^\circ\text{C}}{2.00\,\text{km}} = 17.1\,\tfrac{{}^\circ\text{C}}{\text{km}}$
 **Answer:** The temperature rises by about $17.1\,\tfrac{{}^\circ\text{C}}{\text{km}}$, three significant figures like the temperatures.
-**Reasonableness:** In Finland the temperature of the bedrock typically rises by about $15$–$20$ degrees per kilometre, and the result is in this range.
+**Reasonableness:** In Finland the temperature of the bedrock rises by about $12$–$16$ degrees per kilometre (Geological Survey of Finland, GTK). The result is slightly larger but of the same order of magnitude.
 
 ### c)
 **Given:** the fit $T = 17.11\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot z + 6.67\,{}^\circ\text{C}$, depth $z = 6.0\,\text{km}$
@@ -902,7 +902,7 @@ The line is not forced through the origin, because the spring itself also oscill
 
 ### c)
 **Given:** the line of part a: slope $1.578\,\tfrac{\text{s}^2}{\text{kg}}$, constant term $b = 0.0324\,\text{s}^2$; mass of the spring $61\,\text{g}$
-**Find:** why the line does not pass through the origin, and how large a mass $m_\text{j}$ of the spring oscillates with the mass
+**Find:** why the line does not pass through the origin, and how many grams ($m_\text{j}$) of the spring's own mass oscillate with the mass
 **Principle:** Besides the mass, the spring also moves: its lower end moves with the mass and its upper end stays still. The motion of the spring therefore acts as if part of its mass were in the hanging mass, and the oscillating mass is $m + m_\text{j}$. Then $T^2 = \tfrac{4\pi^2}{k}(m + m_\text{j})$, and the line crosses the mass axis at $m = -m_\text{j}$.
 **Reading the graph:** When $T^2 = 0$, the fit gives $0 = 1.578\,\tfrac{\text{s}^2}{\text{kg}} \cdot m + 0.0324\,\text{s}^2$, so the line crosses the mass axis at $m = -\tfrac{b}{\text{slope}}$.
 **Formula:** $T^2 = \dfrac{4\pi^2}{k}(m + m_\text{j}) = am + am_\text{j}$, so $b = am_\text{j}$ and $m_\text{j} = \dfrac{b}{a}$

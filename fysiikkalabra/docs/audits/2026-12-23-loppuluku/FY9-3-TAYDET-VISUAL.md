@@ -61,3 +61,4 @@ persoona, tunnistuskaavion väripaletti).
 - B 946: kohdat 2–12.
 - B 949: kuvat 13 (`fy9-magnetismi-valo/rajakulma`) ja 15 (`fy9-harjoituskoe-s11-graph`), kirjattu `docs/teacher-figures.tsv`:hen.
 - B 945 jää käyttämättä: sähkökentän s3 b:n kuva otetaan #2009:stä (B 881, kohta 9.11), kun haara yhdistetään mainiin.
+- B 965: harjoituskokeen kuvaajat s8 (nykyisellään), s9 ja s10 (uusina), katso `FY9-HARJOITUSKOE-S9-S10.md`; kirjattu `docs/teacher-figures.tsv`:hen.

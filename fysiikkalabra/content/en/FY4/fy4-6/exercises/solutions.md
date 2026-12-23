@@ -248,7 +248,7 @@ The claim that there is no friction at all is wrong, because it is exactly the f
 The claim that the friction is the difference between the maximum value and the push is wrong, because at rest the friction and the push are equal.
 
 ## fy4-6-L1-07
-**Given:** $m = 50\,\text{kg}$, $\mu_0 = 0.45$, the box is at rest on a horizontal floor; $g = 9.81\,\text{m/s}^2$
+**Given:** $m = 50.0\,\text{kg}$, $\mu_0 = 0.450$, the box is at rest on a horizontal floor; $g = 9.81\,\text{m/s}^2$
 **Find:** the smallest horizontal force $F$ in $\text{N}$ with which the box starts to move
 **Principle:** The box starts to move when the push exceeds the maximum static friction $\mu_0 N$. In the limiting case the push is equal to this maximum value. In the vertical direction the box does not accelerate, so $N = mg$.
 **Free-body diagram:** The box as a rectangle, $x$ in the direction of the push and $y$ up. The pushing force $\overline{F}$ forward, the static friction $\overline{F}_\mu$ backward and, in the limiting case, equally long, the weight $\overline{G}$ down and the normal force $\overline{N}$ up, equally long.
@@ -263,9 +263,9 @@ akselit 0
 ```
 **Formula:** $\Sigma\overline{F} = m\overline{a}$, and in the limiting case $\overline{a} = \overline{0}$. $y$: $N - mg = 0$, so $N = mg$. $x$: $F - F_{\mu 0} = 0$, and maximum static friction is $\mu_0 N$, so $F = \mu_0 N = \mu_0 mg$
 **Conversions:** The mass is in kilograms, so no conversions are needed.
-**Substitution:** $F = 0.45\cdot 50\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 220.7\,\text{N}$
-**Answer:** at least $2.3\cdot 10^2\,\text{N}$ or $230\,\text{N}$, two significant figures like the coefficient of friction $0.45$ and the mass $50\,\text{kg}$. The calculated limit $220.7\,\text{N}$ is rounded up, because an "at least" value is rounded to the safe side: $220\,\text{N}$ would not yet be enough. With a force below the limit the box stays in place.
-**Reasonableness:** The weight of the box is $490\,\text{N}$, and the required force is $0.45$ times that, as the coefficient of friction requires. After the box has started to move, the sliding friction is usually smaller than $\mu_0 N$, so a smaller force is enough to keep it moving.
+**Substitution:** $F = 0.450\cdot 50.0\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 220.7\,\text{N}$
+**Answer:** at least $221\,\text{N}$, three significant figures like the coefficient of friction $0.450$ and the mass $50.0\,\text{kg}$. The calculated limit $220.7\,\text{N}$ is rounded up, because an "at least" value is rounded to the safe side: $220\,\text{N}$ would not yet be enough. With a force below the limit the box stays in place.
+**Reasonableness:** The weight of the box is $490\,\text{N}$, and the required force is $0.450$ times that, as the coefficient of friction requires. After the box has started to move, the sliding friction is usually smaller than $\mu_0 N$, so a smaller force is enough to keep it moving.
 
 ## fy4-6-L1-08
 **Find:** the ratio of the magnitude of the normal force $N$ to the magnitude of the weight $G$ for a body at rest on an inclined plane
@@ -300,7 +300,7 @@ At a constant velocity the sum of the forces is zero, so the pull is equal to th
 **Reading the graph:** The pull increases linearly up to the moment $t = 2.5\,\text{s}$, where the peak of the graph is $3.3\,\text{N}$. After the peak the pull drops and stays almost constant, about $2.2\,\text{N}$, while the block moves at a constant velocity. The sum of the constant-pull readings is $2.2\,\text{N} + 2.1\,\text{N} + 2.2\,\text{N} = 6.5\,\text{N}$, so their mean is $6.5\,\text{N} : 3 = 2.17\,\text{N}$.
 **Formula:** $\Sigma\overline{F} = m\overline{a}$, $y$: $N - mg = 0$, so $N = mg$. At the peak the pull equals the maximum static friction $\mu_0 N$, so $\mu_0 = \dfrac{F_{\text{peak}}}{N}$. At constant velocity $a = 0$ and the pull equals sliding friction $\mu N$, so $\mu = \dfrac{F_{\text{steady}}}{N}$
 **Conversions:** The mass is in kilograms and the forces in newtons, so no conversions are needed.
-**Substitution:** $N = 0.75\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 7.36\,\text{N}$, $\mu_0 = \dfrac{3.3\,\text{N}}{7.36\,\text{N}} = 0.449$ and $\mu = \dfrac{2.17\,\text{N}}{7.36\,\text{N}} = 0.295$
+**Substitution:** $N = 0.75\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 7.36\,\text{N}$, $\mu_0 = \dfrac{3.3\,\text{N}}{7.36\,\text{N}} = 0.449$ and $\mu = \dfrac{2.167\,\text{N}}{7.36\,\text{N}} \approx 0.294$
 **Answer:** the coefficient of sliding friction is $\mu = 0.29$ and the coefficient of static friction $\mu_0 = 0.45$, two significant figures like the mass $0.75\,\text{kg}$ and the force readings.
 **Reasonableness:** The coefficient of sliding friction is smaller than the coefficient of static friction, $0.29 < 0.45$, as is usual. This is why the pull drops after the block has started to move: keeping it moving takes a smaller force than getting it moving. The coefficients are of the usual order of magnitude for wood on a table.
 
@@ -447,7 +447,7 @@ akselit 0
 
 ## fy4-6-L1-10
 **Asked:** the order of magnitude of the horizontal force $F$ needed to get the refrigerator moving.
-**Principle:** The refrigerator starts to move when the pulling force exceeds the largest static friction $F_{\max} = \mu_0 N$. On a horizontal floor the normal force equals the weight, $N = mg$.
+**Principle:** The refrigerator starts to move when the pulling force exceeds the largest static friction $F_{\mu 0} = \mu_0 N$. On a horizontal floor the normal force equals the weight, $N = mg$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
 **Assumptions.** Mass $m \approx 100\,\text{kg}$ (given). Coefficient of static friction $\mu_0 \approx 0.5$ (given; a reasonable range is $0.4\ldots0.6$). Gravitational acceleration $g = 9.81\,\text{m/s}^2$. The floor is horizontal and the refrigerator is pushed horizontally.

@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: f1727a0d2bdc7d13
+CONTENT-HASH: c48cafba78995ba8
 
 ## Blocking
 
 ## Polish
-- tasks.json:639 and solutions.md:383 (k5 b) — "absorbs only a photon whose energy is exactly the difference of two levels" stands beside part c, where a 6.2 eV photon ionises the atom. It is true for the photons of part b (below 13.6 eV) — add "unless the photon ionises the atom".
-- solutions.md (k6 b, c) — R is the measured rate in the task table and the net rate in the solution. The solution says so; a separate symbol for the net rate would be clearer.
+- k5 b, tasks.json:690 — the tick now names the ionisation exception, which the task does not ask for, so a student who marks strictly could lose the point for a complete answer — move the exception to the tick's `detail`, or say that it is not required.
+- k1 c, tasks.json:73 and its justification — "absorb only photons whose energy corresponds to the difference of the energy levels" lacks the exception that k5 b now states — for example "The lines arise when the atoms absorb photons whose energy …".
+- k3 a, tasks.json:367 and solutions.md — stray comma, "a smooth, curve that is concave up"; change the quoted tick with it (carried over).
+- k2 c, tasks.json:277 — the tolerance 0.33 means 0.40–0.80, while the accepted answers say 0.5–0.8 (carried over).
+- k3 d, solutions — Find does not mention the comparison with √N that the task asks for (carried over).
 
 ## Checked
-- Tasks, criteria and solutions read; the Given, Formula and Conversion lines were compared with the Finnish ones by script (numbers), not read. `practice.py check` passes.
-- Delta from 86d5ab7f3cab838c: only the sentence in k6 c changed; the other checks below stand from that version. μ is now the constant of the attenuation law written for the net pulse rate. The condition is right and agrees with parts a and b, the solution and fy8-12; the printed formula no longer gives away part b.
-- k6 c recomputed: net rates give μ = 0.1137 mm⁻¹ and d½ = 6.10 mm; gross rates would give 0.110, listed as a common mistake.
-- k1 recomputed: 5.4, 2.7 V, 2.32 eV, 20 h, 5·10⁷; every distractor is wrong and its explanation right.
-- k2: h = 6.8·10⁻³⁴ J·s; own search of the extreme lines through all error bars 7.37 and 6.18, so ±0.6; intercept −0.11 V.
-- k3: T½ 3.2 min, λ 0.22 min⁻¹, 31 pulses, 3.5 %. k4: 28.3 and 7.07 MeV, 17.59 MeV, 3.37·10¹⁴ J/kg, about 10⁷.
-- k5: 656 nm, 122 nm, 2.8 eV. k6: 31.4 mm, rounded up to 32 mm; 3.9 %.
-- k7: 0.32, 1.54 GBq, 511 keV, 2.43 pm, 5.3 mSv, 0.90; carbon-11 0.0022 and 2.7 TBq.
-- Accepted alternatives are correct physics; scope stays within FY8 and earlier courses.
-- Numbers, points and keys are the same as in the Finnish version (script comparison).
+- The whole packet read: all tasks, options, rubrics, solutions, answers.py and figures.py; every number recomputed in my own script.
+- k5 b change: the ionisation condition is right in the principle, the answer and the tick. Ionisation from the ground state needs at least 13.6 eV, so the longest absorbed wavelength is still 121.6 nm, and visible photons still cause no absorption.
+- k5: 656.5 nm, 121.6 nm, 6.20 − 3.4 = 2.80 eV, ionisation limit of n = 2 at 365 nm.
+- k1: one correct option in each of the ten items; 5.4, 2.7 V, 20 h, 5·10⁷, 3.7·10⁻¹⁹ J.
+- k2: h = 6.81·10⁻³⁴ J s, extremes 7.37 and 6.18, uncertainty 0.60; intercepts −0.32 and +0.11 V; voltages 0.02–0.07 V below hf/e.
+- k3: 3.18 min, 0.218 1/min, 30.5 pulses, 3.5 %; deviations at most 16 pulses.
+- k4: 28.30, 7.07 and 17.59 MeV; 3.37·10¹⁴ J/kg, 1.1·10⁷ times coal.
+- k6: 0.1137 1/mm, 6.10 mm, 31.4 mm rounded up to 32 mm, 3.9 %.
+- k7: 0.321, 1540 MBq, 511 keV, 2.43 pm, 5.32 mSv, 90 %; carbon-11 0.0022 and 2.7 TBq.
+- The five figures drawn from their code agree with the data; every part's ticks add up, 20 + 2 · 15 + 20 = 70 p.

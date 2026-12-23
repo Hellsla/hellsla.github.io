@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6506e0800c86d566
-SCOPE: delta added-exercise from 4a6a45e6ddeaa9ce base 7c23a78e2fbb
+CONTENT-HASH: 43f64c0bd1372b4e
 
 ## Blocking
 None.
 
 ## Polish
-- L1-10 resembles L2-02 and L1-08 (electron count); the estimate-first step is new, so acceptable. Not marked core, and the page shows 'core' first only for marked ones.
+- content/fi/FY6/fy6-1/exercises/exercises.json:196 — the minutes hint ends with ”tai teho watteina”, but the task asks for a charge — ”Aika näyttää olevan minuutteina. Missä yksikössä sen pitää olla, kun virta on ampeereina?”
 
 ## Checked
-- Wrong choices are real slips: 10 uA (prefix), 1 mA (decimal slip), 1 A (6,2e18 per coulomb); each feedback computes N and rounds correctly (6,2 > 3).
-- Solution has Kysytty, Periaate, assumptions, symbols, head estimate, exact step, sanity range 9,5-10,5 mA: followable.
-- Level 1 fits: Q = It then N = Q : e, both in the lesson; estimate-first is new but small.
-- Finnish: case after number+unit correct, glossary terms used, question last.
-- Plan rules: R1 reference factor outside 2,5-3,5; R2 range of defensible assumptions in one order; wrong choices differ by 10-100 times; no new UI text.
+- Reviewed only the changes since the last passed set.
+- L1-07 task-switch: shows only the stated situation (open switch) and labels the three symbols; no conclusion about current or lamp is given away. It makes the reworded stem ("In the circuit diagram") true.
+- L1-07 reworded first sentence: clear, question still last.
+- Figure viewed in the Finnish captures: uncluttered and readable; meaning does not rely on colour; description carries the same data without the answer.
+- New common-mistake hints: each points at the error without giving the answer. Solution value 5,2065·10⁴ s = 14,46 h is consistent with the answer.
+- Unchanged tasks and solutions not reread; the earlier PASS stands for them.

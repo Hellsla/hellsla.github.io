@@ -385,7 +385,7 @@
         },
         {
           "text": "Hyötysuhde nousee $100\\,\\%$:iin, kun laite on ollut päällä tarpeeksi pitkään.",
-          "feedback": "Hyötysuhde on laitteen ominaisuus. Se pysyy suunnilleen samana käyntiajasta riippumatta. Käyntiaika ei poista häviöitä. Osa energiasta muuttuu lämpöenergiaksi, joka ei ole laitteen hyötyä. Siksi hyötysuhde jää alle $100\\,\\%$ yhtä lailla alussa kuin pitkän käytön jälkeen."
+          "feedback": "Hyötysuhde on laitteen ominaisuus. Se pysyy suunnilleen samana käyntiajasta riippumatta. Käyntiaika ei poista häviöitä. Jos osa energiasta muuttuu lämpöenergiaksi, joka ei ole laitteen hyötyä, hyötysuhde on alle $100\\,\\%$. Näin on sekä alussa että pitkän käytön jälkeen."
         }
       ]
     },

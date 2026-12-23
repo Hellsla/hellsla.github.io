@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 51ea5c9e09ad0244
+CONTENT-HASH: dba998e438da2365
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md fy1-1-L2-06, answer block — the Milky Way is still justified by "closer to 10 than to 1", while Principle now uses the threshold 3 — justify with "the factor is greater than 3" (for science: the glossary's definition still says "nearest power of ten").
+- none
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy1-1-L2-06. English changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- Delta: solution cards 1-9, 1-10, 1-11, 1-14, 1-15, 1-17 rendered open at 390 px (1-10 and 1-14 again after the edit made during this review): subscripts, aligned chains and new reasonableness texts clean, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

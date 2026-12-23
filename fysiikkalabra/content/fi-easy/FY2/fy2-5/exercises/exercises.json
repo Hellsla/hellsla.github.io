@@ -435,7 +435,7 @@
       ],
       "answer": 940,
       "unit": "kg",
-      "tolerance": 0.01,
+      "tolerance": 0.02,
       "data": {
         "caption": "Kolme kattilavaihtoehtoa",
         "columns": [

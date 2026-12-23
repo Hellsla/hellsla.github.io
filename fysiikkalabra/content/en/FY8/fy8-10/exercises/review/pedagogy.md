@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9cf296188482ffcc
+CONTENT-HASH: 87da14503c95dafd
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- fy8-10-L2-10 — carried over: overlaps L2-04 in part; acceptable.
+None.
 
 ## Checked
-- Judged the delta: L3-04 fragment masses 140.914403 u and 91.926173 u (exercises.json table, solution, answers.py).
-- The solution is consistent: Δm = 0.186024 u, Q = 173.28 MeV, used again in part c; no old value is left in the diff's context.
-- "Less than 0.01 MeV" between methods a) and b) is correct and keeps the reasonableness argument.
-- The stored answer, tolerance, level and the data the student needs are unchanged.
+- L3-03: the specific heat capacity of water is now $c_\text{w}$ (water) throughout instead of the Finnish-derived $c_\text{v}$, which could be read as the heat capacity at constant volume; data, formula, conversion and substitution agree.
+- The mass defect of U-238, $1.934203\,\text{u}$, is a last-digit change; $1801.7\,\text{MeV}$, $7.570\,\text{MeV}$ and the ordering are unchanged.
+- Teacher-approved exercises.json text not re-judged. No captures needed.

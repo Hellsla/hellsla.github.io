@@ -26,5 +26,9 @@
  "valon kulkuaika ": "valon kulkuaika ",
  "Kuva mittakaavassa: alumiinitanko viivaimen vieressä. Viivain näyttää 0 cm – 15 cm, numerot joka senttimetrin kohdalla ja pienet viivat joka millimetrin kohdalla. Tangon vasen pää on kohdassa 2,0 cm ja oikea pää kohdassa 13,6 cm; tanko ei siis ala nollakohdasta.": "Kuva mittakaavassa: alumiinitanko on viivaimen vieressä. Viivain näyttää 0 cm – 15 cm. Numerot ovat joka senttimetrin kohdalla ja pienet viivat joka millimetrin kohdalla. Tangon vasen pää on kohdassa 2,0 cm ja oikea pää kohdassa 13,6 cm. Tanko ei siis ala nollakohdasta.",
  "Kuvitus: vesihana täyttää sinkkiämpäriä tasaisella vesisuihkulla. Ämpäri on lattialla puoliksi täynnä vettä.": "Kuvitus: vesihanasta tulee tasainen vesisuihku ämpäriin. Ämpäri on lattialla, ja se on puoliksi täynnä vettä.",
- "Kuvitus: pyöräilijä ajaa kypärä päässä tasaista maantietä pellon ja koivujen ohi.": "Kuvitus: pyöräilijä ajaa tasaista tietä. Hänellä on kypärä. Tien vieressä on pelto ja koivuja."
+ "Kuvitus: pyöräilijä ajaa kypärä päässä tasaista maantietä pellon ja koivujen ohi.": "Kuvitus: pyöräilijä ajaa tasaista tietä. Hänellä on kypärä. Tien vieressä on pelto ja koivuja.",
+ "Kaavakuva: neliö, jonka sivu on 1 km eli 1000 m, on jaettu ruutuihin, joiden sivu on 1 m. Yhdessä rivissä on 1000 ruutua ja rivejä on 1000, joten ruutuja on 1000 · 1000 = 1 000 000 = 10^6 eli 1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama.": "Kaavakuva: neliön sivu on 1 km eli 1000 m. Neliö on jaettu ruutuihin, joiden sivu on 1 m. Yhdessä rivissä on 1000 ruutua ja rivejä on 1000. Ruutuja on siis 1000 · 1000 = 1 000 000 = 10^6, eli 1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama.",
+ "ruutua rivissä": "ruutua rivissä",
+ "riviä": "riviä",
+ "ruutua": "ruutua"
 }

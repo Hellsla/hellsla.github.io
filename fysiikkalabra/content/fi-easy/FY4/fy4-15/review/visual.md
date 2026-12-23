@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 631ccc6ac2265706
+CONTENT-HASH: 5985c724320cb597
 
 ## Blocking
 
 ## Polish
-- [Minor] none worth listing.
+- [Minor] fig fy4-15 ilmalierio (all languages) — an air-particle circle sits on the ρ of "m = ρAvt" — move that particle clear of the label.
 
 ## Checked
-batch delta review (round 2): opened fy4-15-theory-1280-2.png (two Pysähdy ja mieti boxes: 100 MW/90 MW and wind rotor; units in KaTeX), fy4-15-theory-1280-3.png, fy4-15-fig-5-390.png. Boxes fit the reading column, Vastaus closed, Finnish natural, figures and formulas intact.
+- fy4-15-fig-1, -3, -4 and -5-390 (hero, hydro plant, air cylinder, power curve): the new pictures sit correctly under their labels, legible, no clipping.
+- Text changes (criteria and prompt wording) read in the diff; the hidden criteria were not opened on screen.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

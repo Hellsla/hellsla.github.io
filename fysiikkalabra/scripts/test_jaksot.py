@@ -154,6 +154,8 @@ try:
            '<figure class="kr-fig kr-fig-small" id="ks">' in b2 and '<figure class="kr-fig kr-fig-medium" id="km">' in b2 and '<figure class="kr-fig" id="kd">' in b2)
     expect("fixture: the size classes narrow the figure in the shared CSS", ".kr-fig-small{max-width:22.5rem}" in (ROOT / "templates" / "site.css").read_text())
     expect("fixture: a table has a head, row heads and LaTeX left as written for KaTeX", '<th scope="col">g</th>' in b2 and '<th scope="row">Moon</th><td data-label="g"><span class="kr-cell">$1{,}62\\,\\text{m/s}^2$</span></td>' in b2)
+    b3 = jaksot._table_html({"head": ["Body", "Voltage $U$ ($\\text{V}$)", "Start ($^\\circ\\text{C}$)"], "rows": [["a", "1", "2"]]}, "c")
+    expect("a card label on a phone is text, not LaTeX (site.css td::before)", 'data-label="Voltage U (V)"' in b3 and 'data-label="Start (°C)"' in b3 and '<th scope="col">Voltage $U$' in b3, b3)
     expect("fixture: a comparison is a table (no script needed) with a bar per value", 'class="kr-table kr-cmp"' in b2 and "--rel:0.165" in b2 and '<th scope="col">Moon</th>' in b2)
     expect("fixture (92.1): a picture pair is two figures in one section, each with its own alt, caption, label and source, the note and the question after them",
            '<section class="ahjo-sec kr-sec kr-pair" id="pr"' in b2 and b2.count('class="kr-fig kr-pair-fig"') == 2 and 'alt="A wide dot."' in b2 and 'alt="A tall dot."' in b2

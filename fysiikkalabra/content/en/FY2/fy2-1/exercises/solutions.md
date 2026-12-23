@@ -73,7 +73,7 @@ The energy is in the substances of the battery as chemical energy, and when the 
 
 ## fy2-1-L1-07
 **Find:** what happens to the kinetic energy of the car in braking
-**Principle:** Energy is neither created nor destroyed but changes form: in an isolated system $E_\text{initial} = E_\text{final}$. In braking, friction changes kinetic energy into thermal energy. In everyday language "energy is used up" means in physics that the energy has changed into a form that is hard to use.
+**Principle:** Energy is neither created nor destroyed but changes form: in an isolated system $E_\text{initial} = E_\text{final}$. In braking, friction changes kinetic energy into thermal energy. The everyday phrase "energy is used up" means in physics that the energy has changed into a form that is hard to use.
 **Model answer:** The correct answer is the first one: the kinetic energy changes into thermal energy in the brakes, the tyres and the road, and the total amount of energy stays the same.
 
 When the car has stopped it no longer has kinetic energy, but the same energy is thermal energy in the brake discs, the tyres and the road, which have warmed up a little.
@@ -257,7 +257,7 @@ E_\text{k,B} &= 2400\,\text{J} - 1200\,\text{J} \\
 \end{aligned}
 $$
 **Answer:** $E_\text{k,B} = 9.0 \cdot 10^{2}\,\text{J}$, to two significant figures, because the data are given to two significant figures.
-**Reasonableness:** The kinetic energy grows from $0$ at the top to $900\,\text{J}$ and further to $1800\,\text{J}$, as it should in a descent. Check at point B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
+**Reasonableness:** The kinetic energy grows from $0$ at the top to $900\,\text{J}$ and further to $1800\,\text{J}$, as it should in a descent, and the increase is smaller than the decrease in potential energy because of friction. Check at point B: $1200\,\text{J} + 900\,\text{J} + 300\,\text{J} = 2400\,\text{J} = E_\text{p,A}$.
 
 ## fy2-1-L3-02
 **Given:** initial energy $E_0 = 5.00\,\text{J}$; in each bounce a fifth of the ball's mechanical energy at that moment changes into thermal energy, so a bounce leaves $\tfrac{4}{5}$ of the energy in the ball; limit $E_\text{limit} = 2.00\,\text{J}$

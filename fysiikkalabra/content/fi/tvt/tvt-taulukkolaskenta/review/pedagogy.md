@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 154e52bc71094bf0
+CONTENT-HASH: 81cbabd31ad61084
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-Diff: degree-to-radian factor, sin example and check value (0,5), decimal-separator advice; consistent with the common-errors list.
+Dimensionless-quantity additions in the common errors and checklist agree with each other.

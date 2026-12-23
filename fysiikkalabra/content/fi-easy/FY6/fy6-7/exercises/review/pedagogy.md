@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 7472bc97c979a46f
+CONTENT-HASH: c71b8548aa1a15db
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- content/fi-easy/FY6/fy6-7/exercises/solutions.md:125 — "Hinta saadaan vasta, kun energia kerrotaan hinnalla" selittää hintaa hinnalla (ennestään) — "Maksettava summa saadaan, kun energia kerrotaan yhden kilowattitunnin hinnalla."
 
 ## Checked
-- "täydellä teholla" added in task and solution; same numbers as fi.
-- Feedback "yli kolme kertaluokkaa suurempi" is correct (factor 3600); "120 min" slip stated clearly.
-- Closing comparison corrected (about 150 times a car's kinetic energy; 5,76e7 / 3,9e5 = 148).
-- Wrong choices name real errors with results computed; sentences stay short and clear.
+- Muutettu lause on oikein, lyhyt ja selkeä; se sopii L1-06:n vaihtoehtopalautteeseen ("energian yksikkö, ei rahan").
+- Delta only: unchanged exercises not re-read.

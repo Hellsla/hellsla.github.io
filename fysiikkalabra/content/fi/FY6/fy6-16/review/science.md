@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 59382f1c52f500e8
+CONTENT-HASH: 70b00bde89ce1655
 
 ## Blocking
 
 ## Polish
-- In the efficiency box, "muuttuu ... sisäenergiaksi" could go on with "joka siirtyy lämpönä ympäristöön" (the guardrail wording); it is not wrong as it stands.
+- inquiry.json `kuormat`: the answer 37.739 uses 16.0 A (11.04 kW), the solution uses 11 kW (37.68). Within tolerance; one value would be neater.
 
 ## Checked
-batch delta review: efficiency 0,85: 85 % stored, 15 % into internal energy, correct; three-phase I = P/(3U) = 6900 W/(3 * 230 V) = 10 A, recomputed.
+- Whole text and inquiry. 11.04 kW, 3.86 h, 6.40 euro, 25.6 h, 87 W, 4.5 h to 90 %: agree.
+- Picture fy6-16-koti: three-phase lines to stove and charger, one phase to the socket and kettle, residual-current device on the charger line: right for the lesson.
+- Charging curve: the moved label "varaus 99 %" is at the right point.

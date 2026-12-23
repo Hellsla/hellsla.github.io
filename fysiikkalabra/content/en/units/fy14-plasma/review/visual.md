@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f7d155c20a86dec1
+CONTENT-HASH: 149b06e5f10ef5a0
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] inquiry.json (error-spotting prompt) — the two formulas opening with \cdot get unary spacing ("m⁻³ ·1.381", "J/K ·1.5") — put an empty group before the operator that opens the second formula: `$ {}\cdot 1.381 …$`, `$ {}\cdot 1.5 …$`.
+- none
 
 ## Checked
-- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
-- The error-spotting prompt and its feedbacks (1280 whole; 390, prompt's last row hidden by the sticky bar in my render).
+- Delta review of commits 740b42750 and fea84ee30 only, not a full review. English build of the worktree (session scratchpad), served locally, viewed at 360 and 1280 px. No KaTeX error or horizontal overflow.
+- Sorting task fx-pl-sort: the new prompt "Is the matter described a plasma or not?" and the options "a plasma" / "not a plasma" fit the selects at both widths; all seven items answered with "not a plasma" and checked, feedback wraps inside its cards.
+- Check-explain model answer, opened: "some 250 000 times fewer ions than air has molecules" reads well and renders cleanly with its self-assessment list. teacher.md is not shown to students; not judged visually.
 
-## Scores (not re-judged)
-illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4
+## Scores (delta; unchanged content not re-judged)
+illustrations 4 · typography 5 · English 4 · accessibility 4

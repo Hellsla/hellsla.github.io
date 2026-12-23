@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 75c7f25401f27e18
+CONTENT-HASH: bc68d2c8b2b3390b
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json calc — "the centre of the tumour" for the line share reads as one tumour; the share now counts lines near either tumour in the two-tumour case.
-- The earlier Polish items stand.
+- content/en/FY8/fy8-14/inquiry.json:133 — "within $1.0\,\text{cm}$ of the centre of the tumour" reads as one tumour, although two tumours are possible — "of the centre of a tumour".
+- Simulation at 390 px (s14 captures) — the image's lower y tick "−15" runs into the edge of the detector ring — give the image panel a little more left margin.
 
 ## Checked
-- Judged the changes since the last PASS: Am-241 half-life 433 a, the photon energy ratio 150 000–300 000, and the sim.js share reading (any tumour).
-- The range matches visible photons of about 1.7–3.3 eV against 511 keV and supports the same point about rejecting scattered photons.
-- The share change affects only the two-tumour case. Predictions 1–2 and Koe use one tumour, so the quoted values (32 % at N = 200) and the refutation stay valid.
-- The reading now agrees with the distance reading, which already used the nearest tumour.
-- 433 a is consistent in the lesson and the exercise set; the "about 2 % in ten years" conclusion holds.
-- No answer is disclosed earlier; figures and activities are otherwise unchanged.
+- Full packet read: lesson, inquiry, exit ticket, sim spec; predictions precede their evidence and are refutable.
+- Simulation at 390 px: N = 10, 20, 50, 200 give 4.1, 1.0, 1.0, 0.0 cm (32 % of lines through the tumour at 200), as feedback and conclusion say.
+- Single photons gives "no image" with the reason; two tumours and no tumour work; collection runs; no page errors.
+- At N = 28 the spot is again 4.1 cm off, consistent with the stated chance variation.
+- Controls and readout are readable at 390 px.
+- Figures hero, X-ray, PET, radiotherapy, thickness gauge, contrast graph and task graphs captured at 390 px: legible, labelled, colour never alone.
+- Worked example staged; X-ray energy interpretation and "Find the mistake" feedback repair the misconceptions.
+- Exercises: separate report. Hash unchanged.

@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5bb4e6ce076f9a5c
-SCOPE: delta md-paragraphs,numbers,paragraphs,reflow,typography from 0c746c938ac9ccb7 base e238aa9
+CONTENT-HASH: 73c9cc0d5a08c2df
 
 ## Blocking
+- none
 
 ## Polish
-- solutions.md (L2-09 Järkevyys) — the earlier item still applies: "kuvan paneelin suurinta tehoa ($0{,}92\,\text{W}$)" points to the lesson's figure, not the task's figure.
-- solutions.md:104 (maximum-power task, Kaava) — $U = RI$ is the load's Ohm's law. The earlier words "kuormalle" are gone from the Kaava row, though Periaate still says it.
+- none
 
 ## Checked
-- Every changed Kaava line is now an `aligned` block. Each opens with Kirchhoff's voltage law in the lesson's form $U = U_R + U_\text{D}$ (with $2U_\text{D}$ or $3U_\text{D}$ for series LEDs) and Ohm's law $U_R = RI$, then solves for $R$ or $I$. This is the notation the brief teaches; the lesson does not use $\Sigma\Delta V = 0$.
-- Efficiency rows start from $\eta = P_\text{hyöty}/P_\text{otettu}$ with $P_\text{otettu} = GA$, which is right. For the year task, $\eta = E/(HA)$ gives $E_\text{vuosi} = \eta A\sum H$, which is right with $H$ as energy per m².
-- Reverse-bias row: $I = 0$ gives $U_\text{D} = U - RI = U$, which is right.
-- LED-strip share: $(U - 3U_\text{D})/U$, with the current cancelling, is right.
-- One script recomputed every number in the diff's context: 95 Ω; 8,3 mA; 250 Ω; 20,3 %; 0,36; 5,86 Ω; 25 %; 16,7 %; 207 Ω; 387 Ω; 4683 kWh; 87,7 %. All agree. The L3-05 work point (2,02 V; 13,8 mA) is unchanged and was checked last round.
-- The paragraph splits (L3-04 Sijoitus a/b/c, L3-05 Sijoitus c and Järkevyys) and the exercises.json reflow only cut the text: the same numbers, signs and units in the same order.
-- Hash read at start and end: unchanged.
+- Hash 73c9cc0d5a08c2df at start and end.
+- Scope: only commit 91f30cc2 (the `mistakes` hints). The other differences in the packet come from the base pull request, which another session reviews; not judged here.
+- All 7 tasks with hints recomputed in one script from the task data: the right answer agrees with the key, and every hint value is what the described error gives.
+- No hint window reaches the right answer or the "Lähellä" band; en and fi-easy have the same values.
+- L2-01 (value 0): the window |v| ≤ 0,02 V also takes the current 9,0 V : 470 Ω = 0,019 A; the hint (no current flows) is right for it too.
+- L3-01: 20 % is the fall of the battery voltage, 56,25 % is counted from the final value; L3-03: 75 % is the share of the LEDs.

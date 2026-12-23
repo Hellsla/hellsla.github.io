@@ -114,11 +114,11 @@
       "justify": true,
       "choices": [
         {
-          "text": "Aino: in the pool, because it has more water and the water weighs more.",
+          "text": "Bea: in the pool, because it has more water and the water weighs more.",
           "feedback": "The water in the pool does weigh more in total, but the weight is also spread over a bottom that is a thousand times larger. Pressure is force divided by area, $p = F/A$. In the theory summary the weight of the column of water is divided by the area of its base; see what happens to the area."
         },
         {
-          "text": "Bea: the pressure is the same, because above every point of the bottom there is a column of water of the same height.",
+          "text": "Aino: the pressure is the same, because above every point of the bottom there is a column of water of the same height.",
           "correct": true,
           "feedback": "Exactly: the pressure depends on how tall and how dense the column of liquid above the point is, not on the width of the container. The theory summary derives this from the weight of the column of water: the area cancels."
         },
@@ -279,7 +279,7 @@
       "prompt": "The water in a pool is $4.0\\,\\text{m}$ deep. A student calculates the hydrostatic pressure at a point $1.0\\,\\text{m}$ above the bottom of the pool: $$\\begin{aligned} \\rho g h &= 1000\\,\\text{kg/m}^3 \\\\ &\\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.0\\,\\text{m} \\\\ &\\approx 9.8\\,\\text{kPa} \\end{aligned}$$. Where is the error?",
       "choices": [
         {
-          "text": "The depth is measured from the surface, not from the bottom: $h = 3.0\\,\\text{m}$, so $\\rho g h \\approx 29\\,\\text{kPa}$.",
+          "text": "The depth is measured from the surface, not from the bottom.",
           "correct": true,
           "feedback": "Correct. The pressure is determined by the column of water above the point, and its height is $4.0\\,\\text{m} - 1.0\\,\\text{m} = 3.0\\,\\text{m}$. So $$\\begin{aligned} \\rho g h &= 1000\\,\\text{kg/m}^3 \\\\ &\\cdot 9.81\\,\\text{m/s}^2 \\cdot 3.0\\,\\text{m} \\\\ &\\approx 29\\,\\text{kPa} \\end{aligned}$$."
         },
@@ -290,10 +290,6 @@
         {
           "text": "The result should be multiplied by the area of the bottom.",
           "feedback": "Multiplying by the area would give a force, $F = pA$, not a pressure. The pressure $\\rho g h$ does not depend on the area. Check where the depth $h$ is measured from."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "The form of the calculation is correct, but $h$ is wrong. Depth is measured downwards from the surface of the liquid; a point $1.0\\,\\text{m}$ above the bottom is at a depth of $3.0\\,\\text{m}$."
         }
       ],
       "optional": true

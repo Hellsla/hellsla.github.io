@@ -90,7 +90,7 @@
       "choices": [
         {
           "text": "Jyrkällä matalammalle, koska jyrkkä ramppi hidastaa enemmän. Kärry palaa hitaammin.",
-          "feedback": "Jyrkällä rampilla kärry hidastuu nopeammin. Silloin se kulkee myös lyhyemmän matkan ylös. Mallin arvoissa kärry nousee kummallakin rampilla korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$."
+          "feedback": "Jyrkällä rampilla kärry hidastuu nopeammin, mutta se kulkee myös lyhyemmän matkan ylös. Mallin arvoissa kärry nousee kummallakin rampilla korkeudelle $0{,}46\\,\\text{m}$ ja palaa nopeudella $3{,}0\\,\\text{m/s}$."
         },
         {
           "text": "Jyrkällä korkeammalle, koska matka ylös on lyhyempi. Kärry palaa nopeammin.",
@@ -500,7 +500,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Jousipyssyn jousi jännitetään ja nuoli ammutaan. Toisessa tilanteessa lattialla liukuva laatikko pysähtyy kitkan takia. Kumpaan voimaan liittyy potentiaalienergia?",
+      "prompt": "Jousipyssyn jousi jännitetään ja pallo ammutaan. Toisessa tilanteessa lattialla liukuva laatikko pysähtyy kitkan takia. Kumpaan voimaan liittyy potentiaalienergia?",
       "choices": [
         {
           "text": "Jousivoimaan, koska jousi palauttaa siihen siirretyn energian liikkeeksi.",

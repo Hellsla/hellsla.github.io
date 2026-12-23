@@ -33,7 +33,7 @@ a["fy2-7-L1-08"] = 800 - 728                          # power sent 800 kW, deliv
 a["fy2-7-L2-05"] = (2650 - 2395) / 2650 * 100         # sent 820+760+640+430 = 2650 MWh, delivered 745+692+577+381 = 2395 MWh: 255/2650 = 9,62 %
 a["fy2-7-L2-06"] = 0.25 / 4                           # loss power quarters when voltage doubles (16, 4,0, 1,0, 0,25 MW): 320 kV -> 0,0625 MW
 E_house = 0.50 * 2.4 * 5000                           # option A: walls 2,4 kW cut 50 % = 1,2 kW for 5000 h = 6000 kWh (B 3600, C 4500)
-a["fy2-7-L3-04"] = E_house / 0.910 / 1000             # plant must send 6,0 MWh : 0,910 = 6,593 MWh less
+a["fy2-7-L3-04"] = E_house / 0.80 / 1000              # plant must send 6,0 MWh : 0,80 = 7,5 MWh less
 E_in = 7 * 18 + 5 * 42 + 7 * 50 + 5 * 66              # energy sent in a day: 126 + 210 + 350 + 330 = 1016 MWh
 E_lo = 0.015 * 7 * 18 + 0.035 * 5 * 42 + 0.042 * 7 * 50 + 0.055 * 5 * 66   # losses 1,89 + 7,35 + 14,70 + 18,15 = 42,09 MWh
 a["fy2-7-L3-05"] = E_lo / E_in * 100                  # 42,09 / 1016 = 4,14 %

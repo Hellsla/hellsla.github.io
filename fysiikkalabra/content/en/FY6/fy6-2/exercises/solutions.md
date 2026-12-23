@@ -291,4 +291,4 @@ The correct answer is line 3.
 **Conversions:** $p = 0.5\,\% = 0.005$. All voltages are in volts.
 **Substitution:** $\Delta U = 0.005 \cdot 1.37\,\text{V} + 2 \cdot 0.01\,\text{V} = 0.02685\,\text{V}$ and the difference is $U_0 - U = 1.45\,\text{V} - 1.37\,\text{V} = 0.08\,\text{V}$, so $\dfrac{0.08\,\text{V}}{0.02685\,\text{V}} = 2.98$
 **Answer:** about $3.0$ times. The difference is three times the error limit, that is larger than the error limit, so the reading is not consistent with the manufacturer's value. The error limit of the meter does not explain the difference.
-**Reasonableness:** The error limit of the reading gives the interval $1.34\,\text{V}$–$1.40\,\text{V}$, and $1.45\,\text{V}$ is outside it, which fits the ratio $3.0 > 1$. The reason may be, for example, that the lamp is used at a voltage other than the rated one, not the meter.
+**Reasonableness:** The error limit of the reading gives the interval $1.34\,\text{V}$–$1.40\,\text{V}$, and $1.45\,\text{V}$ is outside it, which fits the ratio $3.0 > 1$. The reason may lie, for example, not in the meter but in the lamp being run at a voltage other than the rated one.

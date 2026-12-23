@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 8714d203727c4572
+CONTENT-HASH: 83acefea854d6012
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] fy4-s1 b) figure 3 at 390 px — the labels of the force diagram are small on a phone (about 11 px rendered); the geometry and colours are correct and the description is complete. Optional enlargement.
-- [Minor] fy4-s2/s3 Kaava lines — a few start with the law's name in a sentence-initial position ("Mekaniikan energiaperiaate ...") and then break into long single paragraphs; still readable, no change required.
+- [Minor] solutions (task 1 b, task 3 e) — lists written with "- " show as hyphen lines, not list bullets — use real markdown lists.
+- [Minor] "Pisteytä oma vastauksesi · enintään 19 p" (also 14 p, 16 p) wraps between number and p at 390 px — join with a non-breaking space.
+- [Minor] task 1 b model figure (skier) — the label G_x sits on the box outline — move it outward.
+- [Minor] "Hyväksytään myös" quoted tick names end in "…." — drop the final period after the ellipsis.
 
 ## Checked
-- Kaava text read in solutions.md for all parts: each starts from the basic law (Newton II, energy principle, p_ennen = p_jälkeen, impulse principle), then the derived formula, symbolic simplification to the end ("Massa supistuu"), then Sijoitus into the last symbolic form.
-- FY4-sovella-fig-1-390.png (v,t graph: markers vs fitted lines, units, labels), fig-3 (slope force diagram, dashed components, colours), fig-4 (a,v graph, dashed extrapolation to v = 0), fig-5 (collision before/after, v blue, p purple).
-- FY4-sovella-page-390-12.png (rubric rows with inline maths) and -30 (e-part model answer): nothing clipped, formulas inline and legible.
+- Own 390 px tiles c1–c3, c5 (current captures also made with screenshot.py); every box open, all three tasks, marking lists and model answers; the five figures at 390 px; 1280 px opening and graph from preview. No KaTeX errors, width 390 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+
+## Note
+1280 px checked 2026-12-23: git diff 74fb528ca8^ HEAD shows no changed sovella content file in fi, so there was no changed spot to inspect; the page loads without script errors. No finding.

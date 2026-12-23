@@ -1,0 +1,38 @@
+{
+ "v": 1,
+ "nimi": "Mittarin virheraja",
+ "variantit": {
+  "jannite": {
+   "tilanne": "Mitataan jännite yleismittarilla. Mittarin alue on $2\\,\\text{V}$. Lukema on ${{U}}\\,\\text{V}$. Näytön pienin askel (resoluutio) on ${{r}}\\,\\text{V}$. Virheraja on $\\pm({{p}}\\,\\%+2\\ \\text{numeroa})$.",
+   "kysymys": "Kuinka suuri lukeman virheraja on?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: lukema ${{U}}\\,\\text{V}$, askel ${{r}}\\,\\text{V}$ ja virheraja $\\pm({{p}}\\,\\%+2\\ \\text{numeroa})$. Kysytään: virheraja.",
+    "**Idea.** Virheraja kertoo, kuinka paljon lukema voi poiketa oikeasta arvosta. Siinä on prosenttiosa ja näytön askeleita.",
+    "**Kaava.** $\\Delta x=p\\cdot x+2\\cdot r$, missä $x$ on lukema.",
+    "**Yksiköt.** Kirjoita prosentti desimaalilukuna.",
+    "**Sijoita.** $\\Delta x={{p}}\\,\\%\\cdot {{U}}\\,\\text{V}+2\\cdot {{r}}\\,\\text{V}$",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{V}$. Virheraja pyöristetään yhteen merkitsevään numeroon.",
+    "**Tarkista.** Virheraja on paljon pienempi kuin lukema."
+   ]
+  },
+  "virta": {
+   "tilanne": "Mitataan virta yleismittarilla. Mittarin alue on $200\\,\\text{mA}$. Lukema on ${{I}}\\,\\text{mA}$. Näytön pienin askel (resoluutio) on ${{r}}\\,\\text{mA}$. Virheraja on $\\pm({{p}}\\,\\%+2\\ \\text{numeroa})$.",
+   "kysymys": "Kuinka suuri lukeman virheraja on?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: lukema ${{I}}\\,\\text{mA}$, askel ${{r}}\\,\\text{mA}$ ja virheraja $\\pm({{p}}\\,\\%+2\\ \\text{numeroa})$. Kysytään: virheraja.",
+    "**Idea.** Virheraja kertoo, kuinka paljon lukema voi poiketa oikeasta arvosta. Siinä on prosenttiosa ja näytön askeleita.",
+    "**Kaava.** $\\Delta x=p\\cdot x+2\\cdot r$, missä $x$ on lukema.",
+    "**Yksiköt.** Kirjoita prosentti desimaalilukuna.",
+    "**Sijoita.** $\\Delta x={{p}}\\,\\%\\cdot {{I}}\\,\\text{mA}+2\\cdot {{r}}\\,\\text{mA}$",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mA}$. Virheraja pyöristetään yhteen merkitsevään numeroon.",
+    "**Tarkista.** Virheraja on paljon pienempi kuin lukema."
+   ]
+  }
+ },
+ "virheet": {
+  "jannite-prosentti": "Lisää myös näytön askeleet.",
+  "jannite-numerot": "Laske myös prosenttiosa lukemasta.",
+  "virta-prosentti": "Lisää myös näytön askeleet.",
+  "virta-numerot": "Laske myös prosenttiosa lukemasta."
+ }
+}

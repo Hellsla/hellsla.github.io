@@ -2,7 +2,7 @@
 figures into solutions.md. The task figure fy8-k1-stop is shown in the statement of item b by its id (fy8-koe/fy8-k1-stop).
 Graphs to scale from the task data; every label is LaTeX."""
 import math
-from figlib import Fig, Axes, INK, MUTED, WHITE, COLD, HEAT, HOT, n, fi
+from figlib import Fig, Axes, INK, MUTED, WHITE, COLD, HEAT, HOT, RULE, n, fi
 
 h, c, e = 6.626e-34, 2.998e8, 1.602e-19
 
@@ -100,11 +100,63 @@ def shield():
     return f.svg()
 
 
-FIGURES = {"fy8-k1-stop": stop, "fy8-k2-graph": leds, "fy8-k3-graph": decay, "fy8-k6-graph": shield}
+# the steepest and the shallowest line through the error bars (solution of k2 c), and their intercepts
+STEEP = ((5.08, 2.02), (6.97, 2.89))
+SHALLOW = ((4.80, 1.96), (6.38, 2.57))
+
+
+def line_of(p):
+    (x0, y0), (x1, y1) = p
+    k = (y1 - y0) / (x1 - x0)
+    return k, y0 - k * x0
+
+
+def lines():
+    """fy8-k2 c: jyrkin ja loivin suora. Akselin leikkaukset −0,32 V ja +0,11 V."""
+    pts = list(zip(F2, UK2))
+    (k1, b1), (k2, b2) = line_of(STEEP), line_of(SHALLOW)
+    assert round(b1, 2) == -0.32 and round(b2, 2) == 0.11
+    for fr, u in pts:                     # kumpikin kulkee virhepalkkien sisällä (pyöristysvara 0,006 V)
+        for k, b in ((k1, b1), (k2, b2)): assert abs(k * fr + b - u) <= 0.056, (fr, k * fr + b - u)
+    f = Fig("fy8-k2-lines", 950, "Kaksi kuvaajaa LEDien kynnysjännitteestä taajuuden funktiona, mittakaavassa. Ylempi näyttää "
+            "mittausalueen: viisi pistettä virhepalkkeineen plus miinus 0,05 volttia sekä jyrkin ja loivin suora, jotka "
+            "kulkevat kaikkien palkkien sisällä. Alemmassa suorat on jatkettu katkoviivoina pystyakselille taajuuteen nolla: "
+            "jyrkin leikkaa akselin kohdassa −0,32 volttia ja loivin kohdassa +0,11 volttia, joten origo on niiden välissä.")
+    f.tex(12, 16, r"\text{Mittausalue}", "start")
+    up = Axes(f, (100, 430), (540, 100), x=(4.5, 7.2), y=(1.7, 3.0), xticks=[4.5, 5.0, 5.5, 6.0, 6.5, 7.0],
+              yticks=[1.8, 2.2, 2.6, 3.0], xlabel="", ylabel=r"U_\text{k}\ (\text{V})", origin_label=False,
+              yfmt=lambda v: fi(v, 1), xfmt=lambda v: fi(v, 1))
+    for k, b, col in ((k1, b1, HOT), (k2, b2, COLD)):
+        up.line([(4.65, k * 4.65 + b), (7.1, k * 7.1 + b)], col, 2.5)
+    for fr, u in pts:
+        f.line(up.X(fr), up.Y(u - .05), up.X(fr), up.Y(u + .05), INK, 2.5)
+        for d in (-.05, .05): f.line(up.X(fr) - 7, up.Y(u + d), up.X(fr) + 7, up.Y(u + d), INK, 2.5)
+        up.point(fr, u, INK, 5)
+    f.tex(up.X(5.9), up.Y(2.78), r"\text{jyrkin}", "end", HOT, bg=True)
+    f.tex(up.X(6.35), up.Y(2.28), r"\text{loivin}", "start", COLD, bg=True)
+    f.tex(590, 484, r"f\ (10^{14}\,\text{Hz})", "end")
+    f.line(12, 508, 588, 508, RULE, 1.5, "6 6")
+    f.tex(12, 534, r"\text{Jatkettuina pystyakselille}", "start")
+    lo = Axes(f, (100, 856), (540, 616), x=(0, 7.2), y=(-0.6, 3.0), xticks=[0, 2, 4, 6], yticks=[1, 2, 3],
+              xlabel="", ylabel=r"U_\text{k}\ (\text{V})", origin_label=False, x_at=0, ticks_below=True)
+    for k, b, col in ((k1, b1, HOT), (k2, b2, COLD)):
+        lo.line([(0, b), (4.65, k * 4.65 + b)], col, 2.5, "9 7")
+        lo.line([(4.65, k * 4.65 + b), (7.0, k * 7.0 + b)], col, 3)
+        lo.point(0, b, col, 7)
+    f.tex(lo.x0 - 14, lo.Y(0), "0", "end")
+    f.tex(lo.x0 + 26, lo.Y(b2) - 40, r"+0{,}11\,\text{V}", "start", COLD, bg=True)
+    f.line(lo.x0 + 36, lo.Y(b2) - 26, lo.x0 + 5, lo.Y(b2) - 5, COLD, 1.5)
+    f.tex(lo.x0 + 28, lo.Y(b1) + 14, r"-0{,}32\,\text{V}", "start", HOT, bg=True)
+    f.tex(590, lo.y0 + 58, r"f\ (10^{14}\,\text{Hz})", "end")
+    return f.svg()
+
+
+FIGURES = {"fy8-k1-stop": stop, "fy8-k2-graph": leds, "fy8-k3-graph": decay, "fy8-k6-graph": shield, "fy8-k2-lines": lines}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "fy8-k1-stop": "reveals: the work function of the metal is read from the intercept (Osa 1 item b of the exam)",
     "fy8-k2-graph": "reveals: the model graph of exam task fy8-k2 (its solution)",
     "fy8-k3-graph": "reveals: the model graph of exam task fy8-k3 (its solution)",
     "fy8-k6-graph": "reveals: the model graph of exam task fy8-k6 (its solution)",
+    "fy8-k2-lines": "reveals: the steepest and shallowest lines of exam task fy8-k2 c and their intercepts (its solution)",
 }

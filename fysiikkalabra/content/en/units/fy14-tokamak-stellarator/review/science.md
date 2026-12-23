@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3c81cd008f9d5321
+CONTENT-HASH: 1d40837417ef888d
 
 ## Blocking
 None.
 
 ## Polish
-- unit.md, the WEST sentence: the release gives 2 MW of heating but does not say how the current was driven in December 2026. The text only implies it, so it may stay.
+1. unit.md line 23: the formula's condition appears only in the worked example. Suggest "... at a distance R from the central axis of the ring, inside the coils:".
 
 ## Checked
-- Delta review of commit 902f2b15 (WEST record, ITER figures). Changed: the ITER row of `pulse-data`, the model answer of `check-explain`, one sentence in unit.md, teacher.md and a source.
-- CEA release of 11 December 2026: 2,322 s on 10 December 2026, nearly 75 % longer than WEST's February 2025 record; 4.6 GJ injected at 2 MW, "a new world record for the total energy injected into a tokamak plasma". It does not call the duration a world record.
-- `pulse-data` answer recomputed: 1337 / 390 = 3.43; mistakes 0.292 and 947 right. The question names "WEST's plasma of 2025", so it still holds; the ITER row is not used in it.
-- The remaining 1337 s and "22-minute record of 2025" are all dated and stay true.
-- ITER 400-600 s and deuterium-tritium operation in 2039: agree with en.wikipedia.org (ITER) and fy14-plasma. The earlier Polish items B9 and B10 are resolved. iter.org was not opened.
-- Fix review (working tree after commit 2206b2a3): `pulse-data` now says "mainly inductive", which fits the solenoid's 300-500 s and the planned 400-600 s; no answer changes. `unit.json` source title now ties the world record to the 4.6 GJ, not to the duration, as CEA's release does (page opened again). The earlier Polish items on both are resolved.
-- Delta 42feddc1..HEAD (WEST December 2026, C1). `pulse-data`, model answer, French corner, unit.md, teacher.md and a source title.
-- CEA release of 11 December 2026 opened again: 2,322 s ("nearly 39 minutes", 38.7 min) on 10 December 2026, 4.6 GJ, nearly 75 % longer than February 2025.
-- No new sentence says how the December 2026 current was driven; "without induction" and "in this way" are tied to 2025, and no duration record is claimed for 2026. The 3.43 answer uses the 2025 row and holds.
-- C1: "some hundreds of seconds" now agrees with the planned 400-600 s in the table. iter.org was not opened.
-- Delta cd2200dd (`pulse-data` source note only). It now names CEA for the December 2026 duration, read 2026-12-22, which matches the source in unit.json; the earlier Polish item is resolved. No number or answer changes.
+This was a full review of the whole unit. The unit has not changed since.
+unit.json, unit.md, inquiry.json, teacher.md and figures.py read in full; the page built from a copy in the scratch folder, figures rendered and viewed at 900 px, no page errors or KaTeX errors. reactors.js read and its five step cards opened.
+Recomputed: B = 5.29 T, 7.81 T and 4.00 T; mistake 0.434 T; 11.8 T falls at R = 2.78 m, at the coils' inner legs; 1337 : 390 = 3.43, mistakes 0.292 and 947; 22.3 min and 38.7 min; 1e5 times the Earth's field; check-2. Toroidal figure measured: plasma edges and centre line to scale, 18 coils. 3D component: plasma current, poloidal field and helix agree with the right-hand rule; the drift directions (ions up for this field), E down and the outward E x B drift are right. Every option, feedback, model answer and criterion. Against CEA: WEST 2322 s and 4.6 GJ on 10 December 2026. Against Wikipedia: EAST 1056 s and 1066 s; W7-X coils, eight minutes, 1.3 GJ and the 2025 long-pulse triple-product record.
+
+## Not checked
+The WEST/Tore Supra article (rate-limited): 390 s in 2003 and 1337 s in 2025; CEA's page confirms only a February 2025 record that 2322 s beats by nearly 75 %, which fits 1337 s. The US ITER fact sheet and the ITER magnets page were not opened.

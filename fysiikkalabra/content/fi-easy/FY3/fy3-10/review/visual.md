@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fc286bcd89553e5d
+CONTENT-HASH: 520bb360e1b564f0
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 390 px — the new glow and bolt heads are fine detail that shrinks with the canvas; nothing essential is lost (bar, gauge, readout stay legible). No change needed.
+- [Minor] content/fi-easy/FY3/fy3-10/lesson.md:12, kuva helium-ilma — teksti puhuu jäykästä lasipallosta, viereinen kuva näyttää solmitut ilmapallot naruineen; luvut ja opetus pitävät paikkansa — lisää virke "Kuvassa samat kaasut ovat kahdessa yhtä suuressa ilmapallossa." (kuva on opettajan hyväksymä).
 
 ## Checked
-- Delta: only sim.js drawing code changed (backdrop, cylinder shading, bolts, gauge bevel, sphere sprites, flash halo, bar card and shadow). Judged from captures.
-- Opened fy3-10-sim-1280 (initial state), fy3-10-sim-t100-1280 (running, wall flashes) and fy3-10-sim-t50-390 (phone).
-- Particles keep the speed colour scale (blue slow to orange fast), match the legend and stay distinct against the dark gas region. Wall flashes stay visible. The bar and its dashed reference line, the axis ticks, the labels "mitattu" and "V = 100 %" and the gauge are unclipped and readable. The readout and controls below are unchanged.
-- Text, formulas and figures were not touched by the diff.
+- Delta: theory-1280-1, fig-1-390, fig-2-390, sim-390, exp-exp-1-390-1 ja -2.
+- Uusi aloituskappale luettava; "mittaus tasaantuu…" näkyy lukemassa, valmis lukema 0,97; taulukko ehjä.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

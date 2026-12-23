@@ -196,6 +196,7 @@
   },
   {
    "id": "fy7-k2",
+   "rasti": true,
    "title": "Electron beam in a magnetic field",
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
@@ -208,7 +209,7 @@
      "text": "Calculate $r^2$ and draw the $(U, r^2)$ graph with error bars. The uncertainty of the square follows from the uncertainty of the radius: $\\Delta(r^2) \\approx 2r\\,\\Delta r$. Fit a line to the points.",
      "criteria": [
       {
-       "text": "Calculates the squares correctly: $r^2 \\approx 1.44$, $2.12$, $2.92$, $3.48$ and $4.36 \\cdot 10^{-3}\\,\\text{m}^2$.",
+       "text": "I calculated the squares $r^2 \\approx 1.44$, $2.12$, $2.92$, $3.48$ and $4.36 \\cdot 10^{-3}\\,\\text{m}^2$.",
        "tag": "math",
        "points": 1
       },
@@ -217,14 +218,19 @@
        "points": 1
       },
       {
-       "key": "graph_points",
+       "text": "I marked each measurement as its own point in the right place and drew the error bars $\\pm 2r\\Delta r$ on the points.", "tag": "graph",
        "points": 1,
        "detail": "An error bar $\\pm 2r\\Delta r$ has been drawn for each point, that is, the lengths are between $(0.08\\text{–}0.13) \\cdot 10^{-3}\\,\\text{m}^2$ on both sides of the point."
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "A line has been fitted to the points that passes close to all the error bars; the line is not a broken line."
+       "text": "I drew a straight line through the points and did not join them into a broken line.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I drew the line so that it passes close to all the error bars.",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -245,7 +251,8 @@
        "detail": "From the energy $eU = \\tfrac{1}{2} m_\\text{e} v^2$ and the circular motion $evB = m_\\text{e}v^2 / r$ we get $r^2 = \\dfrac{2m_\\text{e}}{eB^2}\\,U$, so the slope is $\\tfrac{2m_\\text{e}}{eB^2}$ and $\\tfrac{e}{m_\\text{e}} = \\tfrac{2}{B^2 \\cdot \\text{slope}}$."
       },
       {
-       "key": "graph_read",
+       "text": "I determined the slope from two points on the line far apart, which I wrote down or marked, or with a software fit whose result I wrote down.",
+       "tag": "graph",
        "points": 1,
        "detail": "The slope is determined from the graph: either two points far apart are read from the line, for example $(80\\,\\text{V};\\ 1.4 \\cdot 10^{-3}\\,\\text{m}^2)$ and $(240\\,\\text{V};\\ 4.3 \\cdot 10^{-3}\\,\\text{m}^2)$, or the fit of a computing program is used."
       },
@@ -272,9 +279,16 @@
      },
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "The steepest and the shallowest line give the extreme values $\\approx 1.68 \\cdot 10^{11}\\,\\text{C/kg}$ and $1.85 \\cdot 10^{11}\\,\\text{C/kg}$ for $e / m_\\text{e}$; the uncertainty is half their difference, about $0.08 \\cdot 10^{11}\\,\\text{C/kg}$."
+       "text": "I drew the steepest and the shallowest line through all five error bars and calculated $e / m_\\text{e}$ from each.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "About $1.68$ and $1.85 \\cdot 10^{11}\\,\\text{C/kg}$."
+      },
+      {
+       "text": "I calculated the uncertainty as half the difference of the extreme values.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "About $0.08 \\cdot 10^{11}\\,\\text{C/kg}$."
       },
       {
        "key": "conclusion",
@@ -290,12 +304,17 @@
      "text": "Explain why the path of an electron in a magnetic field is a circle and why the magnetic field does not change the magnitude of the electron's velocity.",
      "criteria": [
       {
-       "text": "Explains that the magnetic force is always perpendicular to the velocity and to the direction of the field, so it turns the direction of the velocity and acts as a centripetal force: the path is a circle.",
+       "text": "I wrote that the magnetic force is always perpendicular to the velocity and to the field.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Explains that the force is perpendicular to the direction of motion, so it does no work: the kinetic energy and the magnitude of the velocity stay constant.",
+       "text": "I wrote that the force turns the velocity and acts as the centripetal force, so the path is a circle.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that a force perpendicular to the motion does no work, so the kinetic energy and the speed stay constant.",
        "tag": "concept",
        "points": 1
       }
@@ -315,6 +334,7 @@
   },
   {
    "id": "fy7-k3",
+   "rasti": true,
    "title": "A sliding rod on rails",
    "source": "example",
    "source_note": "The situation and the values have been made up as an example.",
@@ -354,12 +374,12 @@
      "text": "In which direction does the current flow in the rod: upwards or downwards in the plane of the paper? Justify using Lenz's law.",
      "criteria": [
       {
-       "text": "States that the flux through the loop directed into the paper increases, because the area of the loop increases.",
+       "text": "I wrote that the flux through the loop into the paper increases because the area of the loop increases.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Concludes from Lenz's law that the induced field opposes the change and points out of the plane of the paper, so the current circulates in the loop anticlockwise.",
+       "text": "I wrote that by Lenz's law the induced field points out of the paper, so the current circulates anticlockwise.",
        "tag": "concept",
        "points": 1
       },
@@ -391,9 +411,14 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "The current is $I = e / R$; the force is $F = IlB\\sin 90^\\circ$; at constant speed the pulling force equals the magnetic force, so the pulling power is $P = Fv$."
+       "text": "I wrote $I = e / R$ for the current and $F = IlB$ for the force.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I wrote that at constant speed the pulling force equals the magnetic force, and $P = Fv$ for the pulling power.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -407,7 +432,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Compares the pulling power with the heating power of the resistor, $I^2R = 0.15\\,\\text{W}$: they are equal."
+       "detail": "Comparison of the pulling power with the heating power of the resistor, $I^2R = 0.15\\,\\text{W}$: they are equal."
       }
      ]
     },
@@ -418,17 +443,22 @@
      "text": "Using the principle of energy, explain why the direction of the induced current cannot be the opposite and where the power that pulls the rod ends up.",
      "criteria": [
       {
-       "text": "Explains that in the opposite direction the magnetic force would push the rod forward, the rod would accelerate and the current would grow: energy would be created from nothing, which contradicts the conservation of energy.",
-       "tag": "concept",
-       "points": 2
-      },
-      {
-       "text": "Explains that the magnetic force opposing the motion of the rod does negative work, and the work done by the pulling force is changed into electrical energy.",
+       "text": "I wrote that in the opposite direction the magnetic force would push the rod forward, so it would speed up and the current grow.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "States that the electrical power $eI = 0.15\\,\\text{W}$ is changed in the resistor into internal energy, which is transferred to the surroundings as heat, and this equals the pulling power.",
+       "text": "I wrote that energy would then be created from nothing, against conservation of energy.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the opposing magnetic force does negative work and the work of the pulling force becomes electrical energy.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the electrical power $eI = 0.15\\,\\text{W}$ becomes internal energy in the resistor and equals the pulling power.",
        "tag": "communication",
        "points": 1
       }
@@ -448,6 +478,7 @@
   },
   {
    "id": "fy7-k4",
+   "rasti": true,
    "title": "A rotating coil and a transformer",
    "source": "example",
    "source_note": "The measurement and the values have been made up as an example.",
@@ -475,7 +506,8 @@
      ],
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "I read the peak value and the period of the voltage from the graph.",
+       "tag": "graph",
        "points": 1,
        "detail": "The peak value is $e_0 \\approx 17.5\\,\\text{V}$ and the period $T = 25\\,\\text{ms}$ (for example, the interval between successive zeros is $12.5\\,\\text{ms}$)."
       },
@@ -548,7 +580,7 @@
        "detail": "The equation of an ideal transformer $\\tfrac{U_1}{U_2} = \\tfrac{N_1}{N_2} = \\tfrac{I_2}{I_1}$ solved: $N_2 = N_1 U_2 / U_1$ and $I_1 = I_2 U_2 / U_1$."
       },
       {
-       "text": "Calculates the secondary current from the power of the load, $I_2 = P / U_2 = 0.20\\,\\text{A}$.",
+       "text": "I calculated the secondary current from the power of the load: $I_2 = P / U_2 = 0.20\\,\\text{A}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -570,14 +602,24 @@
      "text": "Explain why a transformer works only with alternating current and why electricity is transmitted in power lines at a high voltage.",
      "criteria": [
       {
-       "text": "Explains that to work, a transformer needs a changing magnetic flux from the primary coil, which induces the secondary voltage; direct current gives a constant flux, so no voltage is induced in the secondary.",
+       "text": "I wrote that the secondary voltage is induced only by a changing flux produced by the primary coil.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Explains that at the same power a higher voltage means a smaller current, and the power loss $RI^2$ of the line decreases with the square of the current; a transformer makes it possible to raise and lower the voltage with alternating current.",
+       "text": "I wrote that direct current gives a constant flux, so no voltage is induced in the secondary.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that at the same power a higher voltage means a smaller current and that the line loss $RI^2$ falls with the square of the current.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that with a transformer the voltage can be raised and lowered when the current is alternating.",
+       "tag": "concept",
+       "points": 1
       }
      ]
     }
@@ -595,6 +637,7 @@
   },
   {
    "id": "fy7-k5",
+   "rasti": true,
    "title": "A grating and a laser pointer",
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
@@ -639,9 +682,16 @@
      },
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Shifting $x$ by $\\pm 2\\,\\text{mm}$ gives the uncertainty of the grating spacing as about $\\pm 27$, $\\pm 12$ and $\\pm 6\\,\\text{nm}$ (relatively $0.8\\,\\%$, $0.4\\,\\%$ and $0.2\\,\\%$)."
+       "text": "For each order I estimated in nanometres how much $\\pm 2\\,\\text{mm}$ changes the grating spacing.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "About $\\pm 27$, $\\pm 12$ and $\\pm 6\\,\\text{nm}$."
+      },
+      {
+       "text": "I also expressed the uncertainties as percentages and compared them.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$0.8\\,\\%$, $0.4\\,\\%$ and $0.2\\,\\%$."
       },
       {
        "key": "calculation",
@@ -690,24 +740,30 @@
      "text": "The grating is now illuminated with white light. Describe what kind of pattern forms on the screen at the central maximum and at the maxima of the first order, explain the pattern using wave motion and say what happens at higher orders.",
      "criteria": [
       {
-       "text": "States that the central maximum is white, because for all wavelengths the path difference of the waves is zero and they reinforce each other in the same direction.",
+       "text": "I wrote that the central maximum is white because the path difference is zero for all wavelengths.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Explains that the maximum of the first order forms when the path difference from adjacent slits is one wavelength: the direction angle increases with the wavelength, so the light is split into colours.",
+       "text": "I wrote that the first-order maximum forms where the path difference from adjacent slits is one wavelength.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "States the order of the colours: violet closest to the central maximum and red farthest, and each order has its own spectrum on both sides of the central maximum.",
+       "text": "I wrote that the direction angle grows with wavelength, so the light splits into colours.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that violet is closest to and red farthest from the central maximum, with a spectrum on both sides.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "Notes that the higher orders spread wider and overlap (for example, the violet of order $3$ lies inside the red of order $2$).",
+       "text": "I wrote that the higher orders spread wider and overlap.",
        "tag": "concept",
-       "points": 1
+       "points": 1,
+       "detail": "For example, the violet of order $3$ lies inside the red of order $2$."
       }
      ]
     }
@@ -725,6 +781,7 @@
   },
   {
    "id": "fy7-k6",
+   "rasti": true,
    "title": "Power transmission from a wind farm",
    "source": "example",
    "source_note": "The situation, the resistance of the cable and the prices have been made up as an example.",
@@ -763,19 +820,31 @@
      ],
      "criteria": [
       {
-       "text": "Chooses the model independently: the current in the cable is obtained from the power transmitted and the voltage, and in the resistance of the cable the current produces heating power.",
+       "text": "I chose to calculate the cable current from the transmitted power and voltage, and the heating power it produces in the cable.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "The current is $I = P/U$ and the power loss $P_\\text{h} = RI^2$ for each transmission voltage."
+       "text": "I wrote $I = P/U$ for the current at both transmission voltages.",
+       "tag": "math",
+       "points": 1
       },
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "Option A: $600\\,\\text{A}$ and $1.73\\,\\text{MW}$; option B: $109\\,\\text{A}$ and $57.1\\,\\text{kW}$."
+       "text": "I wrote an equation for the power loss, for example $P_\\text{h} = RI^2$, for both options.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "I calculated the current and power loss of option A.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$600\\,\\text{A}$ and $1.73\\,\\text{MW}$."
+      },
+      {
+       "text": "I calculated the current and power loss of option B.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$109\\,\\text{A}$ and $57.1\\,\\text{kW}$."
       },
       {
        "key": "units_precision",
@@ -785,12 +854,12 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Assesses that a loss of $14\\,\\%$ is too large for practical transmission."
+       "detail": "A statement that a loss of $14\\,\\%$ is too large for practical transmission."
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Justifies the difference: at the same power the voltage is $5.5$ times as large, the current $5.5$ times smaller and the loss, as the square, $30$ times smaller."
+       "detail": "At the same power the voltage is $5.5$ times as large, the current $5.5$ times smaller and the loss, as the square, $30$ times smaller."
       }
      ]
     },
@@ -824,7 +893,7 @@
        "points": 1
       },
       {
-       "text": "Concludes that in an ideal transformer the power is conserved, so the current on the $20\\,\\text{kV}$ side is $P / U = 600\\,\\text{A}$.",
+       "text": "I wrote that power is conserved in an ideal transformer, so the current on the $20\\,\\text{kV}$ side is $P / U = 600\\,\\text{A}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -856,14 +925,21 @@
      ],
      "criteria": [
       {
-       "text": "Concludes that the lost energy is the power multiplied by the time, $E = P_\\text{h} t$, and its value is obtained with the price.",
+       "text": "I wrote that the lost energy is $E = P_\\text{h} t$ and that its value follows from the price of electricity.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "The lost energies are $6912\\,\\text{MWh}$ and $228\\,\\text{MWh}$, a saving of $\\approx 334\\,000\\,\\text{€}$ per year."
+       "text": "I calculated the yearly lost energy of both options.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$6912\\,\\text{MWh}$ and $228\\,\\text{MWh}$."
+      },
+      {
+       "text": "I calculated how much money option B saves per year.",
+       "tag": "math",
+       "points": 1,
+       "detail": "About $334\\,000\\,\\text{€}$."
       },
       {
        "key": "units_precision",
@@ -879,14 +955,28 @@
      "text": "Evaluate the assumptions of the calculations and choose the more profitable option. What factors could change the conclusion?",
      "criteria": [
       {
-       "key": "assumptions",
-       "points": 2,
-       "detail": "Names assumptions and justifies their effect: the production is not constant (the loss depends on the square of the current), the resistance of the cable depends on temperature, the power factor and three-phase transmission are simplified, the own losses of the transformers (about $0.5\\,\\%$) were left out, the price of electricity may change."
+       "text": "I named an assumption of the calculation and wrote how it affects the result.",
+       "tag": "transfer",
+       "points": 1,
+       "detail": "For example, production is not constant and the loss depends on the square of the current."
       },
       {
-       "key": "conclusion",
-       "points": 2,
-       "detail": "Justifies the choice with numbers: B saves about $0.33\\,\\text{M€}$ per year in losses and pays for itself in about $9$–$10$ years, so B is profitable if the service life of the equipment is clearly longer; also takes into account the voltage drop in the cable (A: $14\\,\\%$) and the costs of insulation and safety."
+       "text": "I named a second assumption and wrote how it affects the result.",
+       "tag": "transfer",
+       "points": 1,
+       "detail": "Others: cable resistance depends on temperature, power factor and three-phase transmission are simplified, transformer losses (about $0.5\\,\\%$) were left out, the price of electricity may change."
+      },
+      {
+       "text": "I chose an option and gave the yearly saving and the payback time in numbers as the reason.",
+       "tag": "communication",
+       "points": 1,
+       "detail": "B saves about $0.33\\,\\text{M€}$ a year and pays for itself in about $9$–$10$ years."
+      },
+      {
+       "text": "I compared the service life of the equipment with the payback time, or took into account the voltage drop or the costs of insulation and safety.",
+       "tag": "communication",
+       "points": 1,
+       "detail": "In option A the voltage drop is $14\\,\\%$."
       }
      ]
     }
@@ -903,6 +993,7 @@
   },
   {
    "id": "fy7-k7",
+   "rasti": true,
    "title": "The spectrum of an incandescent lamp",
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement. The melting point of tungsten, $3695\\,\\text{K}$, is a table value.",
@@ -915,9 +1006,10 @@
      "text": "Use a suitable graph to investigate how the wavelength of the peak of the spectrum depends on the temperature.",
      "criteria": [
       {
-       "text": "Chooses variables for which the dependence is a straight line: $\\lambda_\\text{max}$ and $1/T$ (or $T$ and $1/\\lambda_\\text{max}$), and calculates the reciprocals correctly (for example $1/T \\approx 4.55$, $4.17$, $3.85$, $3.57$ and $3.33 \\cdot 10^{-4}\\,\\text{K}^{-1}$).",
+       "text": "I chose variables that give a straight line ($\\lambda_\\text{max}$ and $1/T$, or $T$ and $1/\\lambda_\\text{max}$) and calculated the reciprocals.",
        "tag": "transfer",
-       "points": 1
+       "points": 1,
+       "detail": "For example $1/T \\approx 4.55$, $4.17$, $3.85$, $3.57$ and $3.33 \\cdot 10^{-4}\\,\\text{K}^{-1}$."
       },
       {
        "key": "graph_axes",
@@ -928,9 +1020,15 @@
        "points": 1
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "A line has been fitted to the points that passes through the origin, because the model $\\lambda_\\text{max} = b \\cdot \\tfrac{1}{T}$ has no constant term; the line is not a broken line."
+       "text": "I drew a straight line that fits the points and did not join them into a broken line.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I drew the line through the origin because the model has no constant term.",
+       "tag": "graph",
+       "points": 1,
+       "detail": "$\\lambda_\\text{max} = b \\cdot \\tfrac{1}{T}$"
       }
      ]
     },
@@ -951,7 +1049,8 @@
        "detail": "From the model $\\lambda_\\text{max} = b \\cdot \\tfrac{1}{T}$ the slope of the line is $b$."
       },
       {
-       "key": "graph_read",
+       "text": "I determined the slope from two points on the line far apart, which I wrote down or marked, or with a software fit whose result I wrote down.",
+       "tag": "graph",
        "points": 1,
        "detail": "The slope is determined from the graph: either two points far apart are read from the line, for example $(2.0 \\cdot 10^{-4}\\,\\text{K}^{-1};\\ 550\\,\\text{nm})$ and $(4.0 \\cdot 10^{-4}\\,\\text{K}^{-1};\\ 1100\\,\\text{nm})$, or the fit of a computing program is used."
       },
@@ -981,12 +1080,13 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Estimates the random uncertainty: the sum of the temperature $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) and the wavelength $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) is about $3$–$3.5\\,\\%$."
+       "detail": "The sum of the temperature $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) and the wavelength $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) is about $3$–$3.5\\,\\%$. Combining them in quadrature, about $2.3$–$2.6\\,\\%$, is also accepted."
       },
       {
-       "key": "error_sources",
+       "text": "I named one source of error and wrote which way it shifts the result.",
+       "tag": "experiment",
        "points": 1,
-       "detail": "Names a source of error and its direction, for example tungsten is not a black body: its emissivity decreases as the wavelength increases, and the peak shifts slightly to a shorter wavelength, so $b$ comes out too small."
+       "detail": "For example, tungsten is not a black body: its emissivity falls as the wavelength grows, the peak shifts slightly shorter and $b$ comes out too small."
       },
       {
        "key": "conclusion",

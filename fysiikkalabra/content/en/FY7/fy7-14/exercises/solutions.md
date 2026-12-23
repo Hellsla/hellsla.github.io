@@ -44,7 +44,7 @@
 **Principle:** The more the refractive indices at an interface differ, the stronger the reflected wave is. When the waves reflected from the upper and lower surfaces of the coating are equally strong, they can cancel each other completely.
 
 At normal incidence this happens when the refractive index of the coating is the square root of the refractive index of the lens material, as stated in the chapter: then $1.00 : n_\text{c} = n_\text{c} : n_\text{plastic}$.
-**Formula:** $$\begin{aligned} \frac{1{,}00}{n_\text{c}} &= \frac{n_\text{c}}{n_\text{plastic}} \\ n_\text{c}^2 &= n_\text{plastic} \\ n_\text{c} &= \sqrt{n_\text{plastic}} \end{aligned}$$
+**Formula:** $$\begin{aligned} \frac{1.00}{n_\text{c}} &= \frac{n_\text{c}}{n_\text{plastic}} \\ n_\text{c}^2 &= n_\text{plastic} \\ n_\text{c} &= \sqrt{n_\text{plastic}} \end{aligned}$$
 **Conversions:** Not needed: the refractive indices have no unit.
 **Substitution:** $n_\text{c} = \sqrt{1.60} = 1.2649$
 **Answer:** $1.26$, three significant figures like the refractive index $1.60$.
@@ -80,7 +80,7 @@ There is one inversion, so the waves reinforce each other when $2nd = (k + \tfra
 **Formula:** $$\begin{aligned} \Delta s &= 2nd \\ \frac{\Delta s}{\lambda} &= \frac{2nd}{\lambda} \end{aligned}$$
 **Conversions:** Not needed: the thickness and the wavelength are both in nanometres.
 **Substitution:** $\Delta s = 2 \cdot 1.33 \cdot 300\,\text{nm} = 798\,\text{nm}$, so $\dfrac{\Delta s}{\lambda} = \dfrac{798\,\text{nm}}{532\,\text{nm}} = 1.5$
-**Answer:** $1.5$ wavelengths, two significant figures like the thickness $300\,\text{nm}$.
+**Answer:** $1.50$ wavelengths, three significant figures like the thickness $300\,\text{nm}$.
 **Reasonableness:** The path difference is greater than twice the thickness of the film, $600\,\text{nm}$, because the wavelength in the film is shorter. The result $1.5 = 1 + \tfrac{1}{2}$ is of the form $k + \tfrac{1}{2}$ with $k = 1$, so the soap film reflects green laser light strongly at this point.
 
 ## fy7-14-L1-09
@@ -127,7 +127,7 @@ The thickness is $1.2$ times as great, and $1.2 \cdot 532\,\text{nm}$ is $638.4\
 
 ## fy7-14-L2-03
 **Given:** refractive index of the coating $n = 1.38$, of the glass $1.52$, wavelength $\lambda = 520\,\text{nm}$, normal incidence
-**Find:** the thickness $d$ of the second thinnest destructive coating, in nanometres
+**Find:** the thickness $d$ of the second thinnest coating giving destructive interference, in nanometres
 **Principle:** Both reflections invert the wave ($1.00 \to 1.38 \to 1.52$), so the inversions cancel each other, and the waves weaken each other when $2nd = (k + \tfrac{1}{2})\lambda$. The thinnest coating is $k = 0$, so the second thinnest is given by $k = 1$.
 **Formula:** $$\begin{aligned} 2nd &= (k + \tfrac{1}{2})\lambda \\ k = 1:\ 2nd &= \tfrac{3}{2}\lambda \\ d &= \frac{3\lambda}{4n} \end{aligned}$$
 **Conversions:** Not needed: the wavelength and the thickness are both in nanometres.

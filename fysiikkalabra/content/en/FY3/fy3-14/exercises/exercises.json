@@ -4,7 +4,7 @@
       "id": "fy3-14-L1-01",
       "level": 1,
       "core": true,
-      "text": "A $0.050\\,\\text{kg}$ piece of ice at $0\\,{}^\\circ\\text{C}$ is dropped into a fruit drink. The ice melts completely into water at $0\\,{}^\\circ\\text{C}$. How much heat does the ice take in as it melts? Give the answer in kilojoules.",
+      "text": "A $0.050\\,\\text{kg}$ piece of ice at $0\\,{}^\\circ\\text{C}$ is dropped into a fruit drink. The ice melts completely into water at $0\\,{}^\\circ\\text{C}$. How much heat does the ice take in as it melts? Give the answer in kilojoules. The specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 17,
       "unit": "kJ",
       "tolerance": 0.02
@@ -12,7 +12,7 @@
     {
       "id": "fy3-14-L1-02",
       "level": 1,
-      "text": "A freezer contains $0.25\\,\\text{kg}$ of water at $0\\,{}^\\circ\\text{C}$. The water freezes completely into ice at $0\\,{}^\\circ\\text{C}$. How much heat does the water give out as it freezes? Give the answer in kilojoules.",
+      "text": "A freezer contains $0.25\\,\\text{kg}$ of water at $0\\,{}^\\circ\\text{C}$. The water freezes completely into ice at $0\\,{}^\\circ\\text{C}$. How much heat does the water give out as it freezes? Give the answer in kilojoules. The specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 84,
       "unit": "kJ",
       "tolerance": 0.02
@@ -20,7 +20,7 @@
     {
       "id": "fy3-14-L1-03",
       "level": 1,
-      "text": "Ice taken from the freezer is added to water in an insulated container.\n\nThe bars of the graph show three quantities of heat for this mixture: the heat the water can give out as it cools to $0\\,{}^\\circ\\text{C}$, the heat needed to warm the ice to $0\\,{}^\\circ\\text{C}$, and the heat that melting all the ice would need. No heat is transferred to the container or the surroundings.\n\nFirst work out from the graph whether all the ice melts. How many grams of ice melt before thermal equilibrium? Give the answer in grams.",
+      "text": "Ice taken from the freezer is added to water in an insulated container.\n\nThe bars of the graph show three quantities of heat for this mixture: the heat the water can give out as it cools to $0\\,{}^\\circ\\text{C}$, the heat needed to warm the ice to $0\\,{}^\\circ\\text{C}$, and the heat that melting all the ice would need. No heat is transferred to the container or the surroundings.\n\nFirst work out from the graph whether all the ice melts. How many grams of ice melt before thermal equilibrium? Give the answer in grams. The specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "figure": "fy3-14/energy-bars",
       "answer": 60,
       "unit": "g",
@@ -29,7 +29,7 @@
     {
       "id": "fy3-14-L1-04",
       "level": 1,
-      "text": "Ice at $0\\,{}^\\circ\\text{C}$ is melted with a heater that transfers $60\\,\\text{kJ}$ of heat to the ice. How many grams of ice have time to melt, when all the heat is used for melting? Give the answer in grams.",
+      "text": "Ice at $0\\,{}^\\circ\\text{C}$ is melted with a heater that transfers $60\\,\\text{kJ}$ of heat to the ice. How many grams of ice have time to melt, when all the heat is used for melting? Give the answer in grams. The specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 180,
       "unit": "g",
       "tolerance": 0.02
@@ -37,7 +37,7 @@
     {
       "id": "fy3-14-L1-05",
       "level": 1,
-      "text": "A $0.20\\,\\text{kg}$ bag of ice at $-12\\,{}^\\circ\\text{C}$ is taken from the freezer. How much heat must be transferred to the ice for its temperature to rise to $0\\,{}^\\circ\\text{C}$ without the ice yet starting to melt? Give the answer in kilojoules.",
+      "text": "A $0.20\\,\\text{kg}$ bag of ice at $-12\\,{}^\\circ\\text{C}$ is taken from the freezer. How much heat must be transferred to the ice for its temperature to rise to $0\\,{}^\\circ\\text{C}$ without the ice yet starting to melt? Give the answer in kilojoules. The specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 5.0,
       "unit": "kJ",
       "tolerance": 0.02
@@ -75,7 +75,7 @@
     {
       "id": "fy3-14-L1-07",
       "level": 1,
-      "text": "A glass contains $0.20\\,\\text{kg}$ of water at $25\\,{}^\\circ\\text{C}$. Ice is going to be added to the water. What is the greatest quantity of heat that the water can give out as it cools to $0\\,{}^\\circ\\text{C}$? Give the answer in kilojoules.",
+      "text": "A glass contains $0.20\\,\\text{kg}$ of water at $25\\,{}^\\circ\\text{C}$. Ice is going to be added to the water. What is the greatest quantity of heat that the water can give out as it cools to $0\\,{}^\\circ\\text{C}$? Give the answer in kilojoules. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "kind": [
         "reasoning"
       ],
@@ -133,7 +133,7 @@
       "id": "fy3-14-L2-01",
       "level": 2,
       "core": true,
-      "text": "A calorimeter contains $0.35\\,\\text{kg}$ of water at $30\\,{}^\\circ\\text{C}$. $0.060\\,\\text{kg}$ of ice at $0\\,{}^\\circ\\text{C}$ is dropped into the water. What is the temperature of the contents of the calorimeter when thermal equilibrium has been reached and all the ice has melted? Assume that no heat is transferred to the calorimeter or the surroundings.",
+      "text": "A calorimeter contains $0.35\\,\\text{kg}$ of water at $30\\,{}^\\circ\\text{C}$. $0.060\\,\\text{kg}$ of ice at $0\\,{}^\\circ\\text{C}$ is dropped into the water. What is the temperature of the contents of the calorimeter when thermal equilibrium has been reached and all the ice has melted? Assume that no heat is transferred to the calorimeter or the surroundings. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 14,
       "unit": "°C",
       "tolerance": 0.02
@@ -141,7 +141,7 @@
     {
       "id": "fy3-14-L2-02",
       "level": 2,
-      "text": "Ice at $0\\,{}^\\circ\\text{C}$ taken from the fridge is used to cool $0.30\\,\\text{kg}$ of water from $18\\,{}^\\circ\\text{C}$ to $0\\,{}^\\circ\\text{C}$. How many grams of ice must melt? Assume that no heat is transferred to the surroundings. Give the answer in grams.",
+      "text": "Ice at $0\\,{}^\\circ\\text{C}$ taken from the fridge is used to cool $0.30\\,\\text{kg}$ of water from $18\\,{}^\\circ\\text{C}$ to $0\\,{}^\\circ\\text{C}$. How many grams of ice must melt? Assume that no heat is transferred to the surroundings. Give the answer in grams. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 68,
       "unit": "g",
       "tolerance": 0.02
@@ -149,7 +149,7 @@
     {
       "id": "fy3-14-L2-03",
       "level": 2,
-      "text": "Ice of mass $0.40\\,\\text{kg}$ and temperature $-10\\,{}^\\circ\\text{C}$ is heated with an $800\\,\\text{W}$ heater until all the ice has melted into water at $0\\,{}^\\circ\\text{C}$. Assume that all the power of the heater is transferred to the ice. How long does the heating take? Give the answer in seconds.",
+      "text": "Ice of mass $0.40\\,\\text{kg}$ and temperature $-10\\,{}^\\circ\\text{C}$ is heated with an $800\\,\\text{W}$ heater until all the ice has melted into water at $0\\,{}^\\circ\\text{C}$. Assume that all the power of the heater is transferred to the ice. How long does the heating take? Give the answer in seconds. The specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 180,
       "unit": "s",
       "tolerance": 0.02
@@ -157,7 +157,7 @@
     {
       "id": "fy3-14-L2-04",
       "level": 2,
-      "text": "The latent heat of fusion of ice is measured with a calorimeter. The calorimeter contains $0.200\\,\\text{kg}$ of water at $30.0\\,{}^\\circ\\text{C}$. $0.0500\\,\\text{kg}$ of ice at $0\\,{}^\\circ\\text{C}$ is dropped into the water. When the ice has melted completely, the measured temperature is $8.1\\,{}^\\circ\\text{C}$. Determine the specific latent heat of fusion of ice. The heat capacity of the calorimeter itself and heat losses are ignored. Give the answer in kJ/kg.",
+      "text": "The latent heat of fusion of ice is measured with a calorimeter. The calorimeter contains $0.200\\,\\text{kg}$ of water at $30.0\\,{}^\\circ\\text{C}$. $0.0500\\,\\text{kg}$ of ice at $0\\,{}^\\circ\\text{C}$ is dropped into the water. When the ice has melted completely, the measured temperature is $8.1\\,{}^\\circ\\text{C}$. Determine the specific latent heat of fusion of ice. The heat capacity of the calorimeter itself and heat losses are ignored. Give the answer in kJ/kg. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
       "answer": 333,
       "unit": "kJ/kg",
       "tolerance": 0.02
@@ -212,7 +212,7 @@
       "id": "fy3-14-L2-06",
       "level": 2,
       "core": true,
-      "text": "An insulated container holds $0.30\\,\\text{kg}$ of water at $20\\,{}^\\circ\\text{C}$. $0.15\\,\\text{kg}$ of ice at $-15\\,{}^\\circ\\text{C}$ is added to the water. A student works out how much ice melts and writes:\n\n“As the water cools to $0\\,{}^\\circ\\text{C}$ it gives out the heat $Q_\\text{w} = 25\\,140\\,\\text{J}$. Melting all the ice would need the heat $50\\,100\\,\\text{J}$, so not all the ice melts. The mass of the ice that melts is $m = \\dfrac{25\\,140\\,\\text{J}}{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = 75\\,\\text{g}$.”\n\na) What is the error in the calculation? Also check that the student’s conclusion “not all the ice melts” is correct.\n\nb) Calculate the mass of the melted ice correctly. Enter the result of part b) in grams in the answer box.",
+      "text": "An insulated container holds $0.30\\,\\text{kg}$ of water at $20\\,{}^\\circ\\text{C}$. $0.15\\,\\text{kg}$ of ice at $-15\\,{}^\\circ\\text{C}$ is added to the water. A student works out how much ice melts and writes:\n\n“As the water cools to $0\\,{}^\\circ\\text{C}$ it gives out the heat $Q_\\text{w} = 25\\,140\\,\\text{J}$. Melting all the ice would need the heat $50\\,100\\,\\text{J}$, so not all the ice melts. The mass of the ice that melts is $m = \\dfrac{25\\,140\\,\\text{J}}{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}} = 75\\,\\text{g}$.” The specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) What is the error in the calculation? Also check that the student’s conclusion “not all the ice melts” is correct.\n\nb) Calculate the mass of the melted ice correctly. Enter the result of part b) in grams in the answer box.",
       "kind": [
         "error",
         "reasoning"
@@ -306,7 +306,7 @@
     {
       "id": "fy3-14-L3-01",
       "level": 3,
-      "text": "A thermos jug contains $0.600\\,\\text{kg}$ of water at $35.0\\,{}^\\circ\\text{C}$. Ice taken from the freezer at $-20\\,{}^\\circ\\text{C}$ is to be added to the water. The amount of ice is chosen so that the ice melts exactly completely and the temperature of the mixture becomes $0\\,{}^\\circ\\text{C}$. How many grams of ice are needed? Give the answer in grams.",
+      "text": "A thermos jug contains $0.600\\,\\text{kg}$ of water at $35.0\\,{}^\\circ\\text{C}$. Ice taken from the freezer at $-20\\,{}^\\circ\\text{C}$ is to be added to the water. The amount of ice is chosen so that the ice melts exactly completely and the temperature of the mixture becomes $0\\,{}^\\circ\\text{C}$. How many grams of ice are needed? Give the answer in grams. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, the specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 234,
       "unit": "g",
       "tolerance": 0.02
@@ -314,7 +314,7 @@
     {
       "id": "fy3-14-L3-02",
       "level": 3,
-      "text": "An insulated container holds $0.200\\,\\text{kg}$ of water at $15.0\\,{}^\\circ\\text{C}$. $0.300\\,\\text{kg}$ of ice at $-10.0\\,{}^\\circ\\text{C}$ is added to the water. How many grams of ice are left in the container when thermal equilibrium has been reached? First check whether all the ice melts. Give the answer in grams.",
+      "text": "An insulated container holds $0.200\\,\\text{kg}$ of water at $15.0\\,{}^\\circ\\text{C}$. $0.300\\,\\text{kg}$ of ice at $-10.0\\,{}^\\circ\\text{C}$ is added to the water. How many grams of ice are left in the container when thermal equilibrium has been reached? First check whether all the ice melts. Give the answer in grams. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, the specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 281,
       "unit": "g",
       "tolerance": 0.02
@@ -322,7 +322,7 @@
     {
       "id": "fy3-14-L3-03",
       "level": 3,
-      "text": "An insulated container holds $0.100\\,\\text{kg}$ of water at $10.0\\,{}^\\circ\\text{C}$. $0.500\\,\\text{kg}$ of ice at $-40.0\\,{}^\\circ\\text{C}$ is added to the water. What is the temperature of the contents of the container when thermal equilibrium has been reached? First work out whether all the water freezes. Give the answer in degrees Celsius.",
+      "text": "An insulated container holds $0.100\\,\\text{kg}$ of water at $10.0\\,{}^\\circ\\text{C}$. $0.500\\,\\text{kg}$ of ice at $-40.0\\,{}^\\circ\\text{C}$ is added to the water. What is the temperature of the contents of the container when thermal equilibrium has been reached? First work out whether all the water freezes. Give the answer in degrees Celsius. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, the specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": -3.5,
       "unit": "°C",
       "tolerance": 0.02
@@ -330,7 +330,7 @@
     {
       "id": "fy3-14-L3-04",
       "level": 3,
-      "text": "The specific latent heat of fusion of ice is determined with a calorimeter in two measurements (example data). Each calorimeter contains $0.200\\,\\text{kg}$ of water at $30.0\\,{}^\\circ\\text{C}$, and $0.0500\\,\\text{kg}$ of ice is dropped into the water. In measurement 1 the ice has been kept in a bath of melting ice and water. In measurement 2 the ice is taken straight from the freezer. The heat capacity of the calorimeter itself and heat losses are ignored, and all the ice melts.\n\na) Calculate the specific latent heat of fusion from each measurement, assuming that the temperature of the ice was $0\\,{}^\\circ\\text{C}$. Compare the results with the table value $334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\nb) What is the systematic reason for the difference in the results? Explain why the error is in exactly this direction.\n\nc) Correct the calculation of measurement 2 by taking the warming of the ice into account and calculate the specific latent heat again. Enter the result of part c) in the answer box.",
+      "text": "The specific latent heat of fusion of ice is determined with a calorimeter in two measurements (example data). Each calorimeter contains $0.200\\,\\text{kg}$ of water at $30.0\\,{}^\\circ\\text{C}$, and $0.0500\\,\\text{kg}$ of ice is dropped into the water. In measurement 1 the ice has been kept in a bath of melting ice and water. In measurement 2 the ice is taken straight from the freezer. The heat capacity of the calorimeter itself and heat losses are ignored, and all the ice melts. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.\n\na) Calculate the specific latent heat of fusion from each measurement, assuming that the temperature of the ice was $0\\,{}^\\circ\\text{C}$. Compare the results with the table value $334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\nb) What is the systematic reason for the difference in the results? Explain why the error is in exactly this direction.\n\nc) Correct the calculation of measurement 2 by taking the warming of the ice into account and calculate the specific latent heat again. Enter the result of part c) in the answer box.",
       "kind": [
         "data",
         "error",
@@ -363,7 +363,7 @@
     {
       "id": "fy3-14-L3-05",
       "level": 3,
-      "text": "An insulated container holds $0.300\\,\\text{kg}$ of water. $0.100\\,\\text{kg}$ of ice taken from the freezer, whose temperature is not known, is added to the water. The experiment is repeated with different initial temperatures $T_\\text{w}$, and the final temperature $T$ is measured in each experiment (example data). No heat is transferred to the container or the surroundings.\n\na) From which rows of the table can you see that ice was left? Justify your answer.\n\nb) Calculate the initial temperature of the ice from the row $T_\\text{w} = 40\\,{}^\\circ\\text{C}$.\n\nc) Calculate the lowest initial temperature of the water at which all the ice melts, and check whether the rows of the table agree with it. Enter the result of part c) in degrees Celsius in the answer box.",
+      "text": "An insulated container holds $0.300\\,\\text{kg}$ of water. $0.100\\,\\text{kg}$ of ice taken from the freezer, whose temperature is not known, is added to the water. The experiment is repeated with different initial temperatures $T_\\text{w}$, and the final temperature $T$ is measured in each experiment (example data). No heat is transferred to the container or the surroundings. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, the specific heat capacity of ice is $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific latent heat of fusion of ice is $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\na) From which rows of the table can you see that ice was left? Justify your answer.\n\nb) Calculate the initial temperature of the ice from the row $T_\\text{w} = 40\\,{}^\\circ\\text{C}$.\n\nc) Calculate the lowest initial temperature of the water at which all the ice melts, and check whether the rows of the table agree with it. Enter the result of part c) in degrees Celsius in the answer box.",
       "kind": [
         "data",
         "model",

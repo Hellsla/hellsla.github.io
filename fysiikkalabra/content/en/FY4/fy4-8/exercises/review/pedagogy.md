@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d38f91a107af15e6
-SCOPE: delta added-exercise from 9cc204efa1efbd97 base 7c23a78e2fbb
+CONTENT-HASH: c36b6d1456810001
 
 ## Blocking
 (none)
@@ -9,7 +8,6 @@ SCOPE: delta added-exercise from 9cc204efa1efbd97 base 7c23a78e2fbb
 (none)
 
 ## Checked
-- Level 1 fit: mgh = ½mv², the mass cancels; a five-metre platform is a recognisable context and the speed (about 36 km/h) is plausible.
-- Distractors (√h, forgotten root, cm and no root) are real errors and the numbers check (2.2 m/s, 49 m/s, 4.9e3).
-- Solution is staged: principle, assumptions, mental estimate with g about 10, closer calculation, reasonableness.
-- No repeat of L1-01 (stone from a bridge) in the answer type: the order-of-magnitude estimate is new.
+- Delta review: new mistake feedback on L2-08 and L2-09 recomputed: 1.835 m (stopping height), 0.8155 m (one speed), 0.2039 m (speed difference), 0.5097 (energy difference divided by g, mass omitted); 6.667 N, 4.167 N and 15 J for the sled.
+- Each message names one recognisable error and does not give the answer (1.0 m; 2.5 N).
+- L2-09 wording 'friction of constant magnitude opposite to the motion' is more precise than 'against the slope'.

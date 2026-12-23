@@ -236,7 +236,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$t = \\dfrac{10{,}4\\,\\text{Ah}}{7{,}5\\,\\text{A}} = 1{,}39\\,\\text{h}$ ja $s = 20\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1{,}39\\,\\text{h} = 27{,}7\\,\\text{km}$"
+       "detail": "$t = \\dfrac{10{,}4\\,\\text{Ah}}{7{,}5\\,\\text{A}} = 1{,}387\\,\\text{h}$ ja $s = 20\\,\\tfrac{\\text{km}}{\\text{h}} \\cdot 1{,}387\\,\\text{h} = 27{,}7\\,\\text{km}$"
       },
       {
        "key": "units_precision",

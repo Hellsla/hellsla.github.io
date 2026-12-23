@@ -60,6 +60,6 @@
   "mp-lisa-ei-muunnosta": "The area is in square centimetres and the pressure is asked in kilopascals. Convert both.",
   "mp-lisa-kerroin-vaarin": "The area conversion went wrong: $1\\,\\text{cm}^{2}=0.0001\\,\\text{m}^{2}$, and the pressure is asked in kilopascals.",
   "mp-m-ei-muunnosta": "Convert kilopascals to pascals and square centimetres to square metres.",
-  "mp-m-ei-g": "$g$ is missing: the weight is $mg$, so $m=\\Delta p\\,A/g$."
+  "mp-m-ei-g": "Check the units and the division by $g$: $m=\\Delta p\\,A/g$, with $\\Delta p$ in pascals and $A$ in square metres."
  }
 }

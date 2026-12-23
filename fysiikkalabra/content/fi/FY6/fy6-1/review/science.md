@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ee2807e517a7c6da
+CONTENT-HASH: 055d08b10ed91e2a
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md "Yleinen virhekäsitys" — "ne alkavat liikkua kaikkialla piirissä yhtä aikaa" is stronger than the theory ("hyvin nopeasti mutta rajallisella nopeudella", "lähes heti") and check-1 ("lähes heti"). It is a fair simplification (C), but "lähes yhtä aikaa" would match the rest of the lesson.
-- inquiry.json kertaus, third option feedback — "Paristoon palaa varaus, ei energia" is fine at this level. "Paristoon palaa varaus, jonka energia on jo siirtynyt lamppuun" would say it more exactly. Optional.
+None.
 
 ## Checked
-- Every number recomputed in one script with my own formulas, matching lesson-answers.py and the texts: example Q = 180 C (1,8·10² C, about 1,1·10²¹ electrons); 1/e = 6,24·10¹⁸; siirto 432 kJ (mistakes 7,2 kJ and 12 000 C; 0,12 kWh); check-2 5400 C (mistakes 90 and 1350; 1,5 Ah); exit 6,0 J; exp-1 0,200 A (mistakes 20 and 5); exp-2 0,100 A.
-- sim.js: I = 1,5 V·n/(m·15 Ω), with 0,05 C per dot. The counting gives exactly 20/40/60 dots with one lamp and 10/20/30 with two, at any starting phase (floats checked). Q_A = Q_B by construction, and the model box says so. The brightness √(P/1,35 W) is right: 1,35 W is the 3-cell maximum.
-- Direction in the sim: the dots move against the conventional current. The arrows run + → top → right → bottom. A is before the lamps, B is on the return wire, matching howto and the pred-1 wording. An open switch stops all motion and hides the arrows.
-- Model limits are stated: constant lamp resistance (unlike a real filament), wire and cell resistance neglected, electron speed exaggerated, values called model values.
-- Definitions match the glossary: I = Q/t, U = E/Q, Q = Ne, e as the smallest free charge. The conventional direction and electron flow are named apart. Energy "sisäenergiaksi, joka siirtyy lämpönä" follows the guardrail. The 1,5 J per coulomb claim carries its condition (internal resistance neglected).
-- Signal speed versus drift speed: the theory and check-1 give the right mechanism. Every distractor is wrong, and its feedback says why.
-- Predictions, experiments and feedback: exactly one correct option each, and the values agree with the sim. Each experiment's initial and locked parameters isolate the varied one, and simState gives QA and QB.
-- Etsi virhe figure: the lamp loop returns to the + side and the − terminal is left open. Only the keyed option is right. check-3: option A is correct, B uses the resistor symbol, and in C the switch sits in a dead branch.
-- Figures 2, 3, 5 and 7: the current arrows run + → −, electrons the opposite way, and the IEC cell symbol has the long thin line as +.
-- The photo caption's 6,3 V is visible on the capacitor. The table values are plausible magnitudes.
-- Scope: within the FY6 central content "jännite ja sähkövirta tasavirtapiireissä"; Ohm's law is not used.
+- Full review: read the lesson text, inquiry.json, exit ticket, lesson-answers.py, sim-spec and all of sim.js; looked at the captures of the simulation and the figures (contact sheets).
+- Recomputed: 180 C and 1.1e21 electrons; 6.24e18 per coulomb; 0.200 A; 432 kJ = 0.12 kWh; 5400 C = 1.5 Ah; wrong values 20, 5, 7.2, 12000, 90, 1350; exit ticket 6.0 J: agree.
+- Glove question: now intact insulating gloves made for live working, so it no longer suggests that any rubber glove protects.
+- Simulation: replayed the dot count in a script for all six circuits and random starting phases: Q_A = Q_B = 1.00, 2.00, 3.00 C with one lamp and half of that with two. The simulation was not run in a browser.
+- sim.js change: `pending` names QA and QB until a measurement is complete; the model, counting and drawing are unchanged. With an open switch a completed measurement of 0 C is still a result. The page reads `pending` only with #2028 (shared change, not in this branch); until then only the instruction text tells the student to wait.
+- Electrons move against I, + is the long line, A is before and B after the lamps in the direction of I.
+- Each choice has one right option; the experiments vary one quantity and lock the others.
+- Content hash the same at the start and at the end.

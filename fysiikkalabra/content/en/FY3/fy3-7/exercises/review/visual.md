@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 3b01f951d4bbbae1
+CONTENT-HASH: ac2431a7bbc0df04
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] exercises.json — the appended constants follow the question or 'Give your answer' sentence — move them before the question (situation first, question last).
+- [Minor] solutions.md:148 (task 8-21) — the hand-stacked numerator reads as two lines above the bar — split with aligned rows.
 
 ## Checked
-- Delta: only the fy3-7-L1-10 reasonableness block in solutions.md. Captures current (stamp.txt matches the hash).
-- Opened fy3-7-open-exercises-1280-10 at 1280 px, answers and solution open: the chain now shows c and m separately, cm = 8.4 kJ/K, and the closing sentence reads fluently. Renders as KaTeX, units upright with thin space, no clipping or overflow; the surrounding layout survived. No figure involved.
-- No 390 px open-solution capture exists; 360 px layout is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Captures: L1-1280-1..10, L2-1280-1..13, L3-1280-1..10, stage-exercises 390 (core tasks, melting-choice figures).
+- Delta: constants added to task texts render without clipping.
+- Hash re-run at start and end; unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 5

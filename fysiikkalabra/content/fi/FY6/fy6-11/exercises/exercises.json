@@ -114,7 +114,7 @@
     {
       "id": "fy6-11-L1-09",
       "level": 1,
-      "text": "Kaksi metallilevyä on ilmassa $2{,}5\\,\\text{mm}$:n etäisyydellä toisistaan, ja niiden välillä on homogeeninen sähkökenttä. Hae ilman läpilyöntikestävyys MAFY-taulukosta (mafytaulukot.fi). Laske suurin jännite levyjen välillä ennen kuin ilmaan syntyy kipinä. Vastaa kilovoltteina.",
+      "text": "Kaksi metallilevyä on ilmassa $2{,}5\\,\\text{mm}$:n etäisyydellä toisistaan, ja niiden välillä on homogeeninen sähkökenttä. Ilma eristää vain tiettyyn sähkökentän voimakkuuteen asti: kun raja ylittyy, ilmaan syntyy kipinä. Rajaa kutsutaan läpilyöntikestävyydeksi. Hae ilman läpilyöntikestävyys MAFY-taulukosta (mafytaulukot.fi). Laske suurin jännite levyjen välillä ennen kuin ilmaan syntyy kipinä. Vastaa kilovoltteina.",
       "lookup": "MAFY",
       "answer": 7.5,
       "unit": "kV",
@@ -163,7 +163,10 @@
       "text": "Kahden yhdensuuntaisen levyn välinen jännite on $4{,}5\\,\\text{kV}$, ja levyjen etäisyys on $9{,}0\\,\\text{mm}$. Levyjen väliin tuodaan pieni pallo, jonka varaus on $4{,}0\\,\\text{nC}$. Kuinka suuri sähköinen voima palloon kohdistuu? Vastaa millinewtoneina.",
       "answer": 2.0,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.018, "feedback": "Kentänvoimakkuus ei ole sama asia kuin jännite. Mikä merkitys levyjen etäisyydellä on?"}
+      ]
     },
     {
       "id": "fy6-11-L2-02",
@@ -171,7 +174,10 @@
       "text": "Kahden yhdensuuntaisen levyn etäisyys on $5{,}0\\,\\text{cm}$. Levyjen välissä olevaan pieneen palloon, jonka varaus on $8{,}0\\,\\text{nC}$, kohdistuu sähköinen voima $2{,}4\\,\\text{mN}$. Kuinka suuri on levyjen välinen jännite? Vastaa kilovoltteina.",
       "answer": 15.0,
       "unit": "kV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 300, "feedback": "Kentänvoimakkuus ei ole sama asia kuin jännite. Mikä merkitys levyjen etäisyydellä on?"}
+      ]
     },
     {
       "id": "fy6-11-L2-03",
@@ -179,7 +185,10 @@
       "text": "Ilmanpuhdistimen levyjen välinen jännite on $3{,}0\\,\\text{kV}$, ja levyjen etäisyys on $6{,}0\\,\\text{mm}$. Levyjen väliin tulevan pölyhiukkasen varaus on $1{,}6 \\cdot 10^{-17}\\,\\text{C}$ ja massa $4{,}0 \\cdot 10^{-14}\\,\\text{kg}$. Kuinka monta kertaa suurempi hiukkaseen kohdistuva sähköinen voima on kuin sen paino?",
       "answer": 20.38736,
       "unit": "kertaa",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 200, "feedback": "Paino on voima, massa ei. Mitä massalle pitää tehdä?"}
+      ]
     },
     {
       "id": "fy6-11-L2-04",
@@ -187,7 +196,11 @@
       "text": "Kahden levyn välissä olevaan varattuun palloon kohdistuu sähköinen voima $0{,}15\\,\\text{mN}$, kun levyjen etäisyys on $6{,}0\\,\\text{cm}$. Levyjä siirretään lähemmäs toisiaan niin, että etäisyys on $2{,}0\\,\\text{cm}$, ja jännite pidetään samana. Pallo pysyy levyjen välissä kaukana levyjen päistä. Kuinka suuri voima palloon nyt kohdistuu? Vastaa millinewtoneina.",
       "answer": 0.45,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.05, "feedback": "Levyt siirtyvät lähemmäs ja jännite pysyy. Mitä kentälle tapahtuu?"},
+        {"value": 1.35, "feedback": "Tämä on tasainen kenttä, ei pistevaraus. Miten E riippuu levyjen etäisyydestä?"}
+      ]
     },
     {
       "id": "fy6-11-L2-05",
@@ -244,7 +257,10 @@
       "text": "Kahden pystysuoran levyn etäisyys on $6{,}0\\,\\text{cm}$ ja niiden välinen jännite $1{,}8\\,\\text{kV}$. Levyjen välissä on pieni pallo, jonka varaus on $4{,}0\\,\\text{nC}$ ja jonka etäisyys positiivisesta levystä on $1{,}5\\,\\text{cm}$. Pallo on kaukana levyjen päistä.\n\nOpiskelija ratkaisee voiman näin: ”Pallo on $1{,}5\\,\\text{cm}$:n päässä levystä, joten $$\\begin{aligned} E &= U : d \\\\ &= 1800\\,\\text{V} : 0{,}015\\,\\text{m} \\\\ &= 1{,}2 \\cdot 10^{5}\\,\\text{V/m} \\end{aligned}$$ ja $$\\begin{aligned} F &= qE \\\\ &= 4{,}0 \\cdot 10^{-9}\\,\\text{C} \\cdot 1{,}2 \\cdot 10^{5}\\,\\text{V/m} \\\\ &= 0{,}48\\,\\text{mN} \\end{aligned}$$.”\n\na) Mikä virhe opiskelijan ratkaisussa on?\n\nb) Laske sähköinen voima oikein.\n\nAnna vastauslaatikkoon b)-kohdan tulos millinewtoneina.",
       "answer": 0.12,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.48, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."}
+      ]
     },
     {
       "id": "fy6-11-L2-07",
@@ -336,7 +352,10 @@
       "text": "Negatiivinen öljypisara leijuu paikallaan kahden vaakasuoran levyn välissä, kun levyjen välinen jännite on $450\\,\\text{V}$ ja positiivinen levy on ylempänä. Pisaran varaus on kolme alkeisvarausta.\n\nPisara saa yhden ylimääräisen elektronin lisää, jolloin sen varaus on neljä alkeisvarausta, mutta sen massa ei muutu.\n\nKuinka suuri jännite tarvitaan, jotta pisara leijuu taas paikallaan?",
       "answer": 337.5,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 600, "feedback": "Varaus kasvaa ja massa pysyy. Tarvitaanko leijumiseen suurempi vai pienempi jännite?"}
+      ]
     },
     {
       "id": "fy6-11-L3-02",
@@ -344,7 +363,10 @@
       "text": "Elektroni lähtee levosta negatiivisen levyn luota ja kiihtyy homogeenisessa kentässä positiiviselle levylle. Levyt ovat tyhjiössä.\n\nLevyjen välinen jännite on $50\\,\\text{V}$, ja levyjen etäisyys on $1{,}0\\,\\text{cm}$. Elektronin massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varauksen suuruus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$.\n\nKuinka suuri on elektronin nopeus, kun se saapuu positiiviselle levylle? Vastaa kilometreinä sekunnissa.",
       "answer": 4193.685952,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2965, "feedback": "Liike-energian kaavassa on kerroin, joka näyttää puuttuvan tai tulevan väärin päin."}
+      ]
     },
     {
       "id": "fy6-11-L3-03",
@@ -352,7 +374,10 @@
       "text": "Pieni varattu muovipallo, jonka massa on $2{,}0\\,\\text{g}$, riippuu eristelangan varassa vaakasuuntaisessa homogeenisessa sähkökentässä, jonka voimakkuus on $1{,}5 \\cdot 10^{5}\\,\\text{N/C}$. Pallo on levossa, ja lanka on kääntynyt $10^\\circ$:n kulmaan pystysuorasta. Kuinka suuri on pallon varaus? Vastaa nanocoulombeina.",
       "answer": 23.063569,
       "unit": "nC",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 130.8, "feedback": "Pallo on tasapainossa kolmen voiman vaikutuksesta. Piirrä ne ja katso, miten kulma vaikuttaa."}
+      ]
     },
     {
       "id": "fy6-11-L3-04",
@@ -412,7 +437,10 @@
       "text": "Esimerkkitilanne: mustesuihkukirjoittimessa pieni mustepisara varataan ja ohjataan kahden vaakasuoran levyn väliin, jolloin kenttä poikkeuttaa sitä sivuun.\n\nPisaran massa on $3{,}0 \\cdot 10^{-11}\\,\\text{kg}$ ja varaus $1{,}0 \\cdot 10^{-12}\\,\\text{C}$. Pisara tulee levyjen väliin levyjen puolivälistä vaakasuoraan nopeudella $20\\,\\text{m/s}$.\n\nLevyjen pituus on $10\\,\\text{mm}$, niiden etäisyys $5{,}0\\,\\text{mm}$ ja jännite $2{,}0\\,\\text{kV}$. Ilmanvastus jätetään huomiotta. Käytä arvoa $g = 9{,}81\\,\\text{m/s}^2$.\n\na) Laske pisaraan kohdistuva sähköinen voima ja vertaa sitä pisaran painoon. Voiko painon jättää huomiotta?\n\nb) Laske pisaran kiihtyvyys levyjen välissä.\n\nc) Kuinka kauan pisara on levyjen välissä?\n\nd) Kuinka paljon pisara poikkeaa alkuperäisestä suunnastaan levyjen päässä?\n\ne) Osuuko pisara levyyn? Entä jos jännite kaksinkertaistetaan? Perustele laskemalla.\n\nAnna vastauslaatikkoon d)-kohdan poikkeama millimetreinä.",
       "answer": 1.6667,
       "unit": "mm",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 3.333, "feedback": "Matka tasaisesti kiihtyvässä liikkeessä: tarkista kaavan kerroin."}
+      ]
     }
   ]
 }

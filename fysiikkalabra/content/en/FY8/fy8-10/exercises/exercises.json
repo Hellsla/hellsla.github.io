@@ -23,7 +23,11 @@
       "text": "The binding energy of the uranium-238 nucleus ${}^{238}_{92}\\text{U}$ is $1801.7\\,\\text{MeV}$. What is its binding energy per nucleon? Give the answer in megaelectronvolts.",
       "answer": 7.57,
       "unit": "MeV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 19.58, "feedback": "Both protons and neutrons are nucleons. How many are there in total?"},
+        {"value": 12.34, "feedback": "Divide by the number of all nucleons, not only the neutrons."}
+      ]
     },
     {
       "id": "fy8-10-L1-04",
@@ -96,7 +100,7 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "These nuclei have the greatest binding energy $E_\\text{B}$ of the whole nucleus of all nuclei, even greater than the uranium nucleus, because they are tightly bound.",
+          "text": "These nuclei have the greatest total binding energy $E_\\text{B}$ of all nuclei, even greater than the uranium nucleus, because they are tightly bound.",
           "feedback": "The binding energy of the whole nucleus grows with the number of nucleons, so for uranium-238 it is about $1800\\,\\text{MeV}$ and for iron-56 only about $490\\,\\text{MeV}$. The peak concerns the binding energy per nucleon."
         },
         {
@@ -137,7 +141,11 @@
       "text": "The mass of an iron-56 atom ${}^{56}_{26}\\text{Fe}$ is $55.934936\\,\\text{u}$. The mass of a hydrogen atom is $m_\\text{H} = 1.007825\\,\\text{u}$ and that of a neutron $m_\\text{n} = 1.008665\\,\\text{u}$. What is the binding energy per nucleon of the iron-56 nucleus? Use $1\\,\\text{u} = 931.5\\,\\tfrac{\\text{MeV}}{c^2}$. Give the answer in megaelectronvolts.",
       "answer": 8.79,
       "unit": "MeV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 492.3, "feedback": "This is the binding energy of the whole nucleus. What is asked per nucleon?"},
+        {"value": 18.93, "feedback": "Neutrons are nucleons too. What should you divide by?"}
+      ]
     },
     {
       "id": "fy8-10-L2-02",
@@ -231,7 +239,7 @@
             "${}^{238}\\text{U}$",
             "92",
             "238",
-            "238.050788"
+            "238.050787"
           ]
         ]
       }
@@ -369,7 +377,12 @@
       "text": "Two deuterium nuclei join to form a helium-4 nucleus: ${}^{2}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\to {}^{4}_{2}\\text{He}$. The binding energy per nucleon is $1.112\\,\\text{MeV}$ for deuterium and $7.074\\,\\text{MeV}$ for helium-4. How much energy is released in the reaction? Calculate it from the binding energies without atomic masses. Give the answer in megaelectronvolts.",
       "answer": 23.85,
       "unit": "MeV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.962, "feedback": "You subtracted the energies per nucleon. How many nucleons take part in the reaction?"},
+        {"value": 26.07, "feedback": "Check the reactants: how many deuterium nuclei are there?"},
+        {"value": 28.3, "feedback": "The deuterium nuclei are bound too. What does that do to the released energy?"}
+      ]
     },
     {
       "id": "fy8-10-L3-03",
@@ -414,7 +427,7 @@
           [
             "${}^{235}\\text{U}$",
             "235",
-            "235.043930",
+            "235.043928",
             "7.591"
           ]
         ]

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7e177cf05189f72c
+CONTENT-HASH: 8b29739eddc1f5b4
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json:374 (fy2-7-L2-11) — the over-3 rule is only in the solution, not in the task text, unlike fy2-2-L1-12, fy2-3-L2-09 and fy2-8-L2-12. The key does not depend on it (1,6·10^10 J gives 10^10 either way) — add the same two sentences to the task.
-- solutions.md:386 (fy2-7-L2-11, Järkevyys) — carried: "kymmeniä gigajoulea": the result is 16 GJ and the range 7,9…28 GJ — "noin kymmenen tai muutamia kymmeniä gigajouleja".
+- exercises.json fy2-7-L2-11 — carried: the over-3 rule is only in the solution, not in the task text; the key does not depend on it.
+- solutions.md:386 fy2-7-L2-11 Järkevyys — carried: "kymmeniä gigajouleja": the result is 16 GJ, range 7,9–28 GJ — "noin kymmenen tai muutamia kymmeniä gigajouleja" (C).
 
 ## Checked
-- Delta judged: the heat wording in two feedbacks and three solution passages, L2-11 (task, reasons, Järkevyys), the ±4 % sentence and the figure label. The rest was not reviewed again.
-- "Muuttuu johtimissa lämmöksi ja siirtyy ympäristöön": a fair FY2 simplification (C). The guardrail's "never lämmöksi" rule covers FY3–FY9. Energy is still said to be conserved.
-- L2-11 recomputed: 0,5 kW · 8760 h = 4380 kWh = 1,58·10^10 J, so 10^10 J = key. "Suuri asunto" suits 4380 kWh without electric heating better than before and agrees between the task and the solution.
-- L2-11 reasons: exactly one is right. Feedback numbers recomputed: 1,6·10^7 kJ, 43 800 kWh = 1,6·10^11 J, and 4380 · 3600 J = 1,6·10^7 J.
-- 0,040 · 500 kWh = 20 kWh = 72 MJ; the tolerance keeps its meaning.
-- Figure label: a loss of 4 % is one twenty-fifth. Right.
+- Delta judged: the git diff of exercises.json, solutions.md and answers.py since b251aa1.
+- L3-04 recomputed: savings A 6000, B 3600, C 4500 kWh; 6.0 MWh : 0.80 = 7.5 MWh; the network's part 1.5 MWh = 20 % of 7.5 MWh. Task, solution and answers.py agree; the total 8.0 kW matches the table. The fixed loss share is stated as an assumption and its limit is said in the solution; "small" network makes 20 % plausible beside the lesson's 9.0 %.
+- Answer check for L3-04: 7.5 is accepted; 6.0 (loss forgotten) and 4.8 (multiplied by 0.80) are rejected; 7.2 (20 % added to the house's saving) gets "close" and is not accepted.
+- Every numeric answer of the set lies within its tolerance of the answers.py output; answer and tolerance of the shared tasks are the same in fi, en and fi-easy. The unchanged tasks were not read again.
+- Answer checks computed from the rule in templates/virhe.js; the built page was not opened in a browser.

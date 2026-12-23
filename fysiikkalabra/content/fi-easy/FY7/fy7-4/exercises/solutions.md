@@ -158,7 +158,7 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 **Muunnokset:** $m = 12\,\text{g} = 12 \cdot 0{,}001\,\text{kg} = 0{,}012\,\text{kg}$ ja $$\begin{aligned} l &= 20\,\text{cm} \\ &= 20 \cdot 0{,}01\,\text{m} \\ &= 0{,}20\,\text{m} \end{aligned}$$
 **Sijoitus:** $I = \dfrac{0{,}012\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{0{,}20\,\text{m} \cdot 0{,}25\,\text{T}} = \dfrac{0{,}11772\,\text{N}}{0{,}050\,\text{T}\cdot\text{m}} = 2{,}354\,\text{A}$
 **Vastaus:** $2{,}4\,\text{A}$. Vastauksessa on kaksi merkitsevää numeroa, koska lähtöarvoissa on kaksi.
-**Järkevyys:** Muutaman ampeerin virta riittää kannattelemaan kevyen tangon. Se sopii laboratoriokokeeseen. Jos virran suunta käännettäisiin, voima osoittaisi alaspäin ja langat kiristyisivät. Silloin langan jännitys olisi kaksinkertainen painoon verrattuna.
+**Järkevyys:** Muutaman ampeerin virta riittää kannattelemaan kevyen tangon. Se sopii laboratoriokokeeseen. Jos virran suunta käännettäisiin, voima osoittaisi alaspäin ja langat kiristyisivät. Silloin lankojen yhteenlaskettu jännitysvoima olisi kaksinkertainen painoon verrattuna.
 
 ## fy7-4-L3-02
 **Annettu:** kiskojen etäisyys $r = 0{,}30\,\text{m}$, virrat $I_1 = I_2 = 20\,\text{kA}$ vastakkaisiin suuntiin, tarkasteltava pituus $l = 1{,}0\,\text{m}$, $\mu_0 \approx 4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}}$
@@ -183,7 +183,7 @@ $$, ja $0{,}094\,\text{N}$ jää sen alle.
 ## fy7-4-L3-04
 **Annettu:** kiskojen väli (tangon kentässä oleva pituus) $l = 12\,\text{cm}$, tangon massa $m = 45\,\text{g}$, pystysuora kenttä, liukukitka vakio. Taulukon pisteet $(I;\ a)$: $(4{,}0\,\text{A};\ 1{,}8\,\text{m/s}^2)$, $(6{,}0\,\text{A};\ 3{,}6\,\text{m/s}^2)$, $(8{,}0\,\text{A};\ 5{,}6\,\text{m/s}^2)$, $(10{,}0\,\text{A};\ 7{,}3\,\text{m/s}^2)$ ja $(12{,}0\,\text{A};\ 9{,}3\,\text{m/s}^2)$. $g = 9{,}81\,\text{m/s}^2$.
 **Kysytty:** magneettivuon tiheys $B$ tesloina (ja lisäksi liukukitkakerroin $\mu$)
-**Periaate:** Kenttä on pystysuora, joten magneettinen voima $I l B$ on vaakasuora. Paino ja tukivoima kumoavat toisensa, joten tukivoima on $m g$. Liukukitka $\mu m g$ vastustaa liikettä. Newtonin toisen lain mukaan $m a = I l B - \mu m g$, eli $a = kI + b$. Kiihtyvyys on siis virran lineaarinen funktio, joten pisteet asettuvat suoralle. Kitka tekee vakiotermistä negatiivisen, joten suora ei kulje origon kautta. Tanko lähtee liikkeelle vain, kun $I l B > \mu m g$.
+**Periaate:** Kenttä on pystysuora, joten magneettinen voima $I l B$ on vaakasuora. Paino ja tukivoima kumoavat toisensa, joten tukivoima on $m g$. Liukukitka $\mu m g$ vastustaa liikettä. Newtonin toisen lain mukaan $m a = I l B - \mu m g$, eli $a = kI + b$. Kiihtyvyys on siis virran lineaarinen funktio, joten pisteet asettuvat suoralle. Kitka tekee vakiotermistä negatiivisen, joten suora ei kulje origon kautta. Liikkuvan tangon kiihtyvyys on positiivinen vain, kun $I l B > \mu m g$.
 **Kuvaajan lukeminen:** Pisteet asettuvat nousevalle suoralle, jonka molemmille puolille jää pisteitä. Sovitettu suora kulkee likimain pisteiden $(4{,}0\,\text{A};\ 1{,}78\,\text{m/s}^2)$ ja $(12{,}0\,\text{A};\ 9{,}26\,\text{m/s}^2)$ kautta. Se leikkaa pystyakselin kohdassa $-1{,}96\,\text{m/s}^2$. Pisteet luetaan suoralta ja valitaan kaukana toisistaan.
 **Kaava:** $$\begin{aligned} \Sigma F &= m a \\ F_\mu &= \mu N = \mu m g \\ \Sigma F &= I l B - \mu m g \\ a &= \dfrac{l B}{m} \cdot I - \mu g \\ k &= \dfrac{l B}{m} \\ B &= \dfrac{k m}{l} \\ b &= -\mu g \\ \mu &= -\dfrac{b}{g} \end{aligned}$$
 **Muunnokset:** $m = 45\,\text{g} = 0{,}045\,\text{kg}$ ja $l = 12\,\text{cm} = 0{,}12\,\text{m}$

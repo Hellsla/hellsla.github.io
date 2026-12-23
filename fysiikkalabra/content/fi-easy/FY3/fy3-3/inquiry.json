@@ -122,12 +122,12 @@
           "feedback": "Kokeessa hiukkasten koko ei muutu lämpötilan mukana, mutta paine kasvaa silti. Kaasun hiukkasten koko ei kasva lämmetessä oikeassakaan kaasussa. Niiden liike muuttuu."
         },
         {
-          "text": "Bea: Hiukkaset liikkuvat nopeammin, joten ne osuvat seinään useammin ja kovempaa.",
+          "text": "Cem: Hiukkaset liikkuvat nopeammin, joten ne osuvat seinään useammin ja kovempaa.",
           "correct": true,
           "feedback": "Kokeen tulokset tukevat tätä. Hiukkasia on yhä 80 ja niiden koko on sama. Keskinopeus kasvaa lämpötilan mukana, ja paine kasvaa sen myötä."
         },
         {
-          "text": "Cem: Lämpö on ainetta, joka virtaa kaasuun ja lisää astiassa olevan aineen määrää.",
+          "text": "Bea: Lämpö on ainetta, joka virtaa kaasuun ja lisää astiassa olevan aineen määrää.",
           "feedback": "Kokeessa hiukkasten määrä pysyy 80:nä koko ajan. Lämmittäminen ei lisää ainetta. Se kasvattaa jo olemassa olevien hiukkasten keskimääräistä liike-energiaa."
         }
       ]
@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Simulaatio on kaasun mikromalli. Astiassa liikkuu 80 hiukkasta, jotka kimpoavat seinistä. Kokeile vapaasti, mitä lämpötila ja tilavuus tekevät hiukkasille ja paineelle.",
-      "model": "Malli on yksinkertaistettu. Se on kaksiulotteinen, hiukkaset eivät törmää toisiinsa, ja kaikilla hiukkasilla on sama nopeus, jonka lämpötila määrää. Kun hiukkaset liikkuvat nopeammin, ne osuvat seinään useammin ja kovempaa. Kun astia on pienempi, ne osuvat seinään useammin. Molemmissa tapauksissa paine kasvaa. Mitattu paine vaihtelee hieman teoria-arvon ympärillä.",
+      "model": "Malli on yksinkertaistettu. Se on kaksiulotteinen. Hiukkaset eivät törmää toisiinsa. Niillä on eri nopeudet. Lämpötila määrää keskinopeuden. Kun hiukkaset liikkuvat nopeammin, ne osuvat seinään useammin ja kovempaa. Kun astia on pienempi, ne osuvat seinään useammin. Molemmissa tapauksissa paine kasvaa. Mitattu paine vaihtelee hieman teoria-arvon ympärillä.",
       "calc": "Paine on suhteellinen luku (100 = $300\\,\\text{K}$ ja 1,0 dm³). *Mitattu* paine lasketaan hiukkasten törmäyksistä seinään viimeisen 1,5 sekunnin ajalta, joten se vaihtelee hieman. *Teoria* on mallin laskema arvo. *Nopeus* muuttaa vain animaation tahtia. Paine lasketaan simuloidun ajan mukaan, joten nopeus ei muuta mitattua arvoa."
     },
     {
@@ -272,17 +272,13 @@
           "feedback": "Vakiotilavuudessakin paine kasvaa, kun hiukkaset liikkuvat nopeammin. Opiskelija oli oikeassa siinä, että paine kasvaa. Virhe on siinä, kuinka paljon se kasvaa."
         },
         {
-          "text": "Lämpötilojen suhde pitää laskea kelvineinä: $313\\,\\text{K} / 293\\,\\text{K} \\approx 1{,}07$, joten paine on noin $128\\,\\text{kPa}$.",
+          "text": "Lämpötilojen suhde pitää laskea kelvineinä.",
           "correct": true,
           "feedback": "Oikein. Paine on suoraan verrannollinen kelvinlämpötilaan. Se ei ole verrannollinen celsiuslämpötilaan: $$\\begin{aligned} p_2 &= 120\\,\\text{kPa} \\cdot \\dfrac{313{,}15\\,\\text{K}}{293{,}15\\,\\text{K}} \\\\ &\\approx 128\\,\\text{kPa} \\end{aligned}$$. Celsiusasteikon nollakohta on vain veden jäätymispiste."
         },
         {
           "text": "Paineeseen lisätään lämpötilan nousu: $$\\begin{aligned} &120\\,\\text{kPa} + 20\\,\\text{kPa} \\\\ &= 140\\,\\text{kPa} \\end{aligned}$$.",
           "feedback": "Kelvinejä tai celsiusasteita ei voi lisätä kilopascaleihin, koska ne ovat eri suureita. Paine muuttuu samassa suhteessa kuin kelvinlämpötila. Muutos on noin $7\\,\\%$, eli paine nousee noin $128\\,\\text{kPa}$:iin."
-        },
-        {
-          "text": "Päättelyssä ei ole virhettä.",
-          "feedback": "Lämpötila ei fysikaalisesti kaksinkertaistu. Kelvineinä se nousee $293\\,\\text{K}$:sta $313\\,\\text{K}$:iin, vain noin $7\\,\\%$. Paine kasvaa samassa suhteessa, noin $128\\,\\text{kPa}$:iin."
         }
       ],
       "optional": true
@@ -379,7 +375,7 @@
       "tolerance": 0.02,
       "hints": [
         "Kuinka paljon paine muuttuu, kun lämpötila nousee yhden celsiusasteen?",
-        "Kulmakerroin on $k = \\dfrac{\\Delta p}{\\Delta \\theta}$, Paine on nolla, kun se on pienentynyt arvosta 100 nollaan: $\\theta_0 = 27\\,\\text{°C} - \\dfrac{100}{k}$.",
+        "Kulmakerroin on $k = \\dfrac{\\Delta p}{\\Delta \\theta}$. Paine on nolla, kun se on pienentynyt arvosta 100 nollaan: $\\theta_0 = 27\\,\\text{°C} - \\dfrac{100}{k}$.",
         "$k = \\dfrac{150 - 50}{177\\,\\text{°C} - (-123\\,\\text{°C})} = \\dfrac{100}{300\\,\\text{°C}}$, joten 100 yksikön pudotukseen tarvitaan $300\\,{}^\\circ\\text{C}$."
       ],
       "mistakes": [

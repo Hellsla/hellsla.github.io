@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 372b620339fb13c4
+CONTENT-HASH: 3646a6df7d0d7bec
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] extra-fy4-13-jalkeen-kaksi-m1-raskas-1280 — the label $\overline{G}_2$ of the short arrow in the force diagram of $m_2$ touches the box edge (force diagrams untouched by this change) — move the label lower when the arrow is short.
-- [Minor] extra-fy4-13-jalkeen-koko-360 — at 360 px the label $m_1$ on the small cart sits close to the wheels — optional: raise the label a few pixels.
-- [Minor] extra-fy4-13-jalkeen-karry-raskas-390 — the weight $m_2$ and its v and a arrows rest on the floor line at the end of the run; readable, no change needed unless the run is lengthened.
+- [Minor] figure 6 (atwood) — "voimakuvio: kevyempi" and "raskaampi" start close to the dashed vertical divider (about 3 px at 390, 5 px at 1280), though nothing touches — if the figure is next edited, move both labels a few units right.
 
 ## Checked
-- extra-fy4-13-ennen/jalkeen-karry-liike-1280 (before and after), jalkeen-karry-liike-390, jalkeen-karry-raskas-390, jalkeen-kaksi-liike-390, jalkeen-kaksi-m1-raskas-1280, jalkeen-koko-360.
-- The new drawing (wall, floor, table, pulley, string, cart wheels, steel weights, open-headed v and a arrows with white edge) is clear. Positions, labels and the colours (force red, velocity blue, acceleration orange) are as before. No clipping or overflow, the pulley spokes and rod read well.
+- Delta: the two free-body-diagram labels of the pulley figure (now x=305); the dashed dividers belong to the background picture (x about 301, rule y about 193) and did not move.
+- Re-captured with screenshot.py --no-build; opened element captures of the figure at 390 and 1280 px and fy4-13-fig-6-390.
+- Label boxes measured at both widths: clear of both dashed lines and inside the 600-unit figure.
+- No other figure or page part re-inspected.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

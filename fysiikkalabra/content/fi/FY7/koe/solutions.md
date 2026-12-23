@@ -36,7 +36,7 @@ Kymmenesosa tulee, kun virran neliöllistä vaikutusta ei huomioida. Häviöteho
 ### h)
 **Perustelu:** Aallonpituus saadaan yhtälöstä $\lambda = c/f$: mikroaalloille $\tfrac{3{,}0 \cdot 10^{8}\,\text{m/s}}{2{,}45 \cdot 10^{9}\,\text{Hz}} \approx 0{,}12\,\text{m}$ ja FM-radiolle $\tfrac{3{,}0 \cdot 10^{8}\,\text{m/s}}{1{,}00 \cdot 10^{8}\,\text{Hz}} \approx 3{,}0\,\text{m}$. Järjestys lyhimmästä pisimpään on röntgensäteily ($0{,}1\,\text{nm}$), punainen valo ($700\,\text{nm}$), mikroaallot ($12\,\text{cm}$) ja FM-radio ($3\,\text{m}$).
 
-Järjestys, jossa mikroaallot ja FM-radio on vaihdettu, vertaa taajuuksia väärin päin: pienempi taajuus tarkoittaa pidempää aallonpituutta. Vaihtoehto, jossa FM-radio on ensimmäisenä, on säteilyt taajuuden kasvun mukaan eikä aallonpituuden: taajuuden kasvaessa aallonpituus pienenee.
+Järjestys, jossa mikroaallot ja FM-radio on vaihdettu, vertaa taajuuksia väärin päin: pienempi taajuus tarkoittaa pidempää aallonpituutta. Vaihtoehdossa, jossa FM-radio on ensimmäisenä, säteilyt on järjestetty taajuuden kasvun mukaan eikä aallonpituuden: taajuuden kasvaessa aallonpituus pienenee.
 
 ### i)
 **Perustelu:** Kokonaisheijastus ytimestä kuoreen alkaa rajakulmasta $\alpha_\text{r}$, jolle $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, joten $\sin\alpha_\text{r} = \tfrac{1{,}44}{1{,}50} = 0{,}96$ ja $\alpha_\text{r} \approx 73{,}7^\circ$. Kulmassa $76^\circ$ kulma on rajakulmaa suurempi, ja valo heijastuu kokonaan; kulmassa $70^\circ$ se on pienempi, ja osa valosta taittuu kuoreen.
@@ -124,8 +124,8 @@ Kalvo ei absorboi valoa; sen läpi valo kulkee ja kumoutuu vain heijastuksessa. 
   <line x1="100" y1="284.5" x2="218.5" y2="284.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="455" y1="112" x2="455" y2="370" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="100" y1="112" x2="455" y2="112" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <foreignObject x="228.5" y="246" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(80;\ 1{,}4)$</span></div></foreignObject>
-  <foreignObject x="321" y="125.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(240;\ 4{,}3)$</span></div></foreignObject>
+  <foreignObject x="230.5" y="298" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(80;\ 1{,}4)$</span></div></foreignObject>
+  <foreignObject x="319" y="71.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(240;\ 4{,}3)$</span></div></foreignObject>
 </svg>
 
 **Mallivastaus:** Pisteet asettuvat nousevalle suoralle, joten $r^2$ on likimain suoraan verrannollinen jännitteeseen $U$. Suora kulkee kaikkien virhepalkkien lähellä, eikä pisteitä yhdistetä murtoviivaksi. Virhepalkki $\pm 2r\Delta r$ saadaan, koska neliöinti kaksinkertaistaa suhteellisen virheen: $\Delta(r^2) = 2r\Delta r$.
@@ -161,11 +161,11 @@ Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}
 ### Yleisiä virheitä
 - Virhepalkiksi merkitään säteen virhe $\pm 1\,\text{mm}$ neliön $r^2$ kuvaajassa sellaisenaan.
 - Kuvaajan kulmakerroin sekoitetaan ominaisvaraukseen: $e/m_\text{e}$ on $\tfrac{2}{B^2 k}$, ei $k$ eikä $\tfrac{k B^2}{2}$.
-- Virheen epävarmuus lasketaan yhdestä pisteestä eikä ääriviivoista.
+- Epävarmuus arvioidaan yhdestä pisteestä eikä ääriarvosuorista.
 - Sanotaan, että magneettikenttä kiihdyttää elektronia nopeammaksi.
 
 ### Hyväksytään myös
-- Kohdassa b kulmakerroin laskentaohjelman pienimmän neliösumman sovituksesta ($1{,}74 \cdot 10^{11}\,\text{C/kg}$) kuvaajalta luetun kulmakertoimen sijaan, kun tulos on välillä $(1{,}65\text{–}1{,}83) \cdot 10^{11}\,\text{C/kg}$.
+- Kohdassa b kulmakerroin laskentaohjelman pienimmän neliösumman sovituksesta ($1{,}74 \cdot 10^{11}\,\text{C/kg}$) kuvaajalta luetun kulmakertoimen sijaan, kun tulos on välillä $(1{,}65\text{–}1{,}83) \cdot 10^{11}\,\text{C/kg}$. Täyttää rastin *Määritin kulmakertoimen kahdesta kaukana toisistaan olevasta …*.
 
 ## fy7-k3
 
@@ -210,7 +210,7 @@ Sähköteho $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$ mu
 - Sanotaan, että induktiovirta ”luo energiaa” (d).
 
 ### Hyväksytään myös
-- Kohdassa b virran suunta voimasta varauksiin, $q\overline{v} \times \overline{B}$, kun tulos on sauvassa ylöspäin ja perustelu on selvä; Lenzin lain perustelu on silti arvioinnin kohteena.
+- Kohdassa b virran suunta voimasta varauksiin, $q\overline{v} \times \overline{B}$, kun tulos on sauvassa ylöspäin ja perustelu on selvä; Lenzin lain perustelu on silti arvioinnin kohteena. Täyttää rastin *Kirjoitin, että Lenzin lain mukaan indusoitunut …*, kun myös Lenzin lain perustelu on kirjoitettu.
 
 ## fy7-k4
 
@@ -429,7 +429,7 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 
 ### c)
 **Annettu:** $b = 2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, kirjallisuuden arvo $2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, $\Delta T = 50\,\text{K}$, $\Delta\lambda = 15\,\text{nm}$
-**Kysytty:** poikkeama, onko se satunnaista vai systemaattista, ja virhelähde
+**Kysytty:** poikkeama, onko se satunnainen vai systemaattinen, ja virhelähde
 **Periaate:** Verrataan poikkeamaa mittauksen satunnaiseen epävarmuuteen: jos poikkeama on suurempi, syy on todennäköisesti systemaattinen.
 **Kaava:** suhteellinen poikkeama $\dfrac{b_\text{kirj} - b}{b_\text{kirj}}$ ja suhteellisten epävarmuuksien summa $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Muunnokset:** Poikkeama prosentteina: kerrotaan $100\,\%$:lla.
@@ -466,6 +466,6 @@ Mitatulla lämpötila-alueella $2200$–$3000\,\text{K}$ huippu on aallonpituuks
 - Ekstrapolointia (e) pidetään yhtä luotettavana kuin mitattua aluetta.
 
 ### Hyväksytään myös
-- Kohdassa a kuvaaja $(1/\lambda_\text{max}, T)$, jossa $T$ on pystyakselilla: suora kulkee origon kautta ja sen kulmakerroin on $b$.
-- Kohdassa b kulmakerroin laskentaohjelman sovituksesta origon kautta ($2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) kahden luetun pisteen sijaan.
+- Kohdassa a kuvaaja $(1/\lambda_\text{max}, T)$, jossa $T$ on pystyakselilla: suora kulkee origon kautta ja sen kulmakerroin on $b$. Täyttää rastit *Valitsin akseleille muuttujat, joilla riippuvuus on …* ja *Piirsin suoran kulkemaan origon kautta, koska …*.
+- Kohdassa b kulmakerroin laskentaohjelman sovituksesta origon kautta ($2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) kahden luetun pisteen sijaan. Täyttää rastin *Määritin kulmakertoimen kahdesta kaukana toisistaan olevasta …*.
 

@@ -1,6 +1,6 @@
-# FY9 harjoituskoe: kuvaajat s8, s9 ja s10 (odottaa opettajan hyväksyntää)
+# FY9 harjoituskoe: kuvaajat s8, s9 ja s10 (opettaja hyväksyi, B 965)
 
-Kuva: `kuvat/fy9-harjoituskoe-s8-s10-arkki.png`. Luonnos: haara `claude/fy9-s9-s10-luonnos` (ei yhdistetty).
+Kuva: `kuvat/fy9-harjoituskoe-s8-s10-arkki.png`. Luonnos: haara `claude/fy9-s9-s10-luonnos` (yhdistetty).
 Kuvaajat tulivat sivulle 4.11.2026 (PR #268), eikä niille löytynyt kirjattua hyväksyntää.
 
 - **s8:** ei muutosta.
@@ -24,4 +24,4 @@ Pisteytystekstit eivät muutu, koska niissä ei ole lukupisteiden arvoja. Muutok
 selkosuomeksi; myös kuvien tekstivastineet on päivitetty.
 
 Tarkistukset luonnoksessa: vastaukset laskettu aineistosta (`answers.py`), `practice.py check`, `check_i18n.py` (en, fi-easy) ja
-`check_layout.py` kahdeksalla leveydellä kolmella kielellä. Katselmoinnit tehdään hyväksynnän jälkeen.
+`check_layout.py` kahdeksalla leveydellä kolmella kielellä. Katselmoinnit: `review/`-raportit.

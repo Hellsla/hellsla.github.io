@@ -121,7 +121,7 @@ $= 3449\,\text{km/s}$
 ## fy7-2-L2-05
 **Given:** $B = 0.050\,\text{T}$ into the page; for all ions $v = 2.0 \cdot 10^{5}\,\text{m/s}$ to the right and $q = 1.602 \cdot 10^{-19}\,\text{C}$; paths: 1 curves up, $r_1 = 4.1\,\text{cm}$, 2 down, $r_2 = 4.2\,\text{cm}$, 3 up, $r_3 = 8.4\,\text{cm}$; mass of a proton $m_\text{p} = 1.673 \cdot 10^{-27}\,\text{kg}$
 **Find:** a) the signs of the charges of the ions, b) the ratio $m : q$ of the ion on path 1 in the form $\ldots \cdot 10^{-8}\,\text{kg/C}$ and the identification of the ion, c) the ratio of the ratios $m : q$ of path 3 and path 1
-**Principle:** a) In the right-hand rule the thumb points in the direction of the velocity, that is to the right, the index finger in the direction of the field, that is into the page, and the middle finger points up.
+**Principle:** a) In the right-hand rule the thumb points in the direction of the velocity, that is to the right, and the other fingers in the direction of the field, that is into the page, so the palm pushes upwards.
 
 So a positive charge is acted on by a force upwards and a negative charge by a force downwards. The path curves in the direction of the force.
 
@@ -137,7 +137,7 @@ c) At the same speed and field $m : q = rB : v$ is proportional to the radius, s
 
 The ion on path 2 has almost the same $m : q$ but the opposite charge: it can be an H$^-$ ion, in which two electrons surround the proton and the mass is practically the mass of the proton.
 
-The $m : q = 2.1 \cdot 10^{-8}\,\text{kg/C}$ of the ion on path 3 is double, for example an H$_2^+$ ion, whose mass is double and charge $e$. The speed $2.0 \cdot 10^{5}\,\text{m/s}$ corresponds to an energy of about $210\,\text{eV}$ for a proton, so the ion beam travels in the vacuum chamber without collisions.
+The $m : q = 2.1 \cdot 10^{-8}\,\text{kg/C}$ of the ion on path 3 is double, for example an H$_2^+$ ion, whose mass is double and charge $e$. The speed $2.0 \cdot 10^{5}\,\text{m/s}$ corresponds to an energy of about $210\,\text{eV}$ for a proton; in the vacuum chamber the ion beam travels without collisions.
 
 ## fy7-2-L2-06
 **Given:** points of impact A, B and C at distances $d_\text{A} = 19.2\,\text{cm}$, $d_\text{B} = 20.1\,\text{cm}$ and $d_\text{C} = 20.7\,\text{cm}$, hits $N_\text{A} = 7890$, $N_\text{B} = 1000$ and $N_\text{C} = 1110$; $m_\text{A} = 24.0\,\text{u}$; the same charge, speed and field

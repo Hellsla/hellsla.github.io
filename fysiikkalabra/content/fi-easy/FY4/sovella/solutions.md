@@ -167,7 +167,7 @@ Mallikuvan katkoviivanuolet $G_x$ ja $G_y$ ovat painon komponentit. Komponentti 
 Mallikuvassa rinne on piirretty jyrkemmäksi ja kitka suuremmaksi kuin tehtävässä, jotta nuolet erottuvat toisistaan: $4{,}0^\circ$:n rinteessä tukivoima on lähes yhtä suuri kuin paino ja kitka hyvin lyhyt.
 
 ### c)
-**Annettu:** rinteen kaltevuuskulma $\alpha = 4{,}0^\circ$, $g = 9{,}81\,\text{m/s}^2$ a-kohdan kuvaaja ja massa $m = 72\,\text{kg}$
+**Annettu:** rinteen kaltevuuskulma $\alpha = 4{,}0^\circ$, $g = 9{,}81\,\text{m/s}^2$, a-kohdan kuvaaja ja massa $m = 72\,\text{kg}$
 **Kysytty:** kummankin voiteen liukukitkakerroin, $\mu_\text{A}$ ja $\mu_\text{B}$
 **Periaate:** Kuvaajat ovat suoria, joten kiihtyvyys on vakio. Kiihtyvyys on suoran kulmakerroin. Newtonin toisen lain mukaan kiihtyvyyden aiheuttaa voimien summa. Siksi kiihtyvyydestä päätellään kitkavoima ja siitä kitkakerroin. Rinteessä akselit kannattaa valita rinteen suuntaisesti, koska liike on rinteen suuntaista.
 **Voimakuvio:** Käytetään b-kohdan kuviota. $x$-akseli osoittaa rinnettä alas ja $y$-akseli kohtisuoraan rinteestä ulos. Painon komponentit ovat $G_x = mg\sin\alpha$ rinnettä alas ja $G_y = mg\cos\alpha$ rinnettä kohti. Tukivoima osoittaa $y$-akselin suuntaan ja kitka $x$-akselia vastaan.
@@ -189,7 +189,7 @@ komponentit G
 
 ### d)
 **Kysytty:** kuinka luotettava on johtopäätös "voide A liukuu paremmin"
-**Periaate:** Johtopäätös on luotettava, jos voiteiden ero on selvästi suurempi kuin tulosten epävarmuus. Sen lisäksi virhelähteet eivät saa voida kääntää eroa toisin päin.
+**Periaate:** Johtopäätös on luotettava, jos voiteiden ero on selvästi suurempi kuin tulosten epävarmuus. Lisäksi virhelähteet eivät saa olla sellaisia, että ero voisi kääntyä toisin päin.
 **Mallivastaus:** *Epävarmuus.* Pisteet ovat lähellä suoria, joten kulmakertoimen voi lukea noin $\pm 0{,}02\,\text{m/s}^2$:n tarkkuudella. Kitkakertoimessa tämä tarkoittaa $$\begin{aligned} &0{,}02\,\text{m/s}^2 : 9{,}786\,\text{m/s}^2 \\ &\approx 0{,}002 \end{aligned}$$. Rinteen kulman epävarmuus, esimerkiksi $\pm 0{,}1^\circ$, muuttaa kumpaakin kerrointa noin $0{,}002$ samaan suuntaan, joten se ei muuta eroa. Voiteiden ero $0{,}045 - 0{,}030 = 0{,}015$ on monta kertaa suurempi.
 
 *Ilmanvastus.* Ilmanvastus osoittaa rinnettä ylös kuten kitka, joten se pienentää kiihtyvyyttä. Kun ilmanvastus jätetään pois, kaikki hidastava vaikutus lasketaan kitkan syyksi. Silloin kumpikin kitkakerroin tulee todellista suuremmaksi. Ilmanvastus kasvaa nopeuden mukana. Laskussa A hiihtäjä liikkuu nopeammin, joten voiteen A kerroin on yliarvioitu enemmän. Voiteen A todellinen etu on siis vähintään yhtä suuri kuin laskettu.
@@ -271,9 +271,9 @@ Tämä on systemaattinen virhe. Se muuttaa tulosta aina samaan suuntaan, eikä l
 Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän. Siksi voide A liukuu paremmin myös korjauksen jälkeen.
 
 ### Hyväksytään myös
-- c-kohdassa kulmakertoimen saa myös laskimen tai taulukkolaskentaohjelman suoran sovituksesta ($0{,}390$ ja $0{,}245\,\text{m/s}^2$) tai suoran kahdesta muusta pisteestä, jotka ovat kaukana toisistaan. Kulmakertoimet $0{,}37\text{–}0{,}41\,\text{m/s}^2$ ja $0{,}23\text{–}0{,}26\,\text{m/s}^2$ hyväksytään.
-- b-kohdassa ilmanvastuksen $\overline{F}_\text{v}$ saa piirtää rinnettä ylös, kun se on nimetty. Tehtävä ei kuitenkaan vaadi sitä.
-- e-kohdassa käyrän ja pystyakselin leikkauskohdaksi hyväksytään $a_0 = 0{,}43\text{–}0{,}47\,\text{m/s}^2$. Siitä laskettu $\mu_\text{A} \approx 0{,}022\text{–}0{,}026$ hyväksytään.
+- c-kohdassa kulmakertoimen saa myös laskimen tai taulukkolaskentaohjelman suoran sovituksesta ($0{,}390$ ja $0{,}245\,\text{m/s}^2$) tai suoran kahdesta muusta pisteestä, jotka ovat kaukana toisistaan. Kulmakertoimet $0{,}37\text{–}0{,}41\,\text{m/s}^2$ ja $0{,}23\text{–}0{,}26\,\text{m/s}^2$ hyväksytään. Tällä saa c-kohdan rastin *Luin kulmakertoimen tai muun …*.
+- b-kohdassa ilmanvastuksen $\overline{F}_\text{v}$ saa piirtää rinnettä ylös, kun se on nimetty. Tehtävä ei kuitenkaan vaadi sitä. Silloinkin saat b-kohdan rastin *Piirsin jokaisen kappaleeseen vaikuttavan …*.
+- e-kohdassa käyrän ja pystyakselin leikkauskohdaksi hyväksytään $a_0 = 0{,}43\text{–}0{,}47\,\text{m/s}^2$. Siitä laskettu $\mu_\text{A} \approx 0{,}022\text{–}0{,}026$ hyväksytään. Tällä saa e-kohdan rastit *Jatkoin käyrää nopeuteen …* ja *Laskin $a_0$:n avulla …*.
 
 ### Yleisiä virheitä
 - Kitkakertoimeksi lasketaan $\mu = a : g$ kuten vaakasuoralla alustalla. Rinteen kaltevuus unohtuu. Silloin voide A näyttäisi liukuvan huonommin, koska sen kiihtyvyys on suurempi.
@@ -333,8 +333,8 @@ Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän. Siksi voide A liukuu pa
 - d-kohdassa sanotaan vain, että "raskas menee nopeammin" tai "massa ei vaikuta". Kumpaakaan väitettä ei verrata vastusvoimiin.
 
 ### Hyväksytään myös
-- b- ja c-kohdassa saa käyttää pyöristettyä vastusvoimaa $F_\text{vast} = 29\,\text{N}$. Silloin $$\begin{aligned} &F_\text{vast}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, ja c-kohdan nopeudeksi tulee taas $13{,}6\,\text{m/s} \approx 14\,\text{m/s}$. c-kohdassa hyväksytään $13{,}6\,\text{m/s}$ ja $14\,\text{m/s}$.
-- d-kohdassa johtopäätöksen saa perustella c-kohdan arviolla $14\,\text{m/s}$ tai kitkattoman mallin vertailuarvolla $17{,}2\,\text{m/s}$. Kumpikin perusteltu valinta saa johtopäätöksen pisteen.
+- b- ja c-kohdassa saa käyttää pyöristettyä vastusvoimaa $F_\text{vast} = 29\,\text{N}$. Silloin $$\begin{aligned} &F_\text{vast}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, ja c-kohdan nopeudeksi tulee taas $13{,}6\,\text{m/s} \approx 14\,\text{m/s}$. c-kohdassa hyväksytään $13{,}6\,\text{m/s}$ ja $14\,\text{m/s}$. Tällä saa c-kohdan rastit *Sijoitin lukuarvot yksiköineen ja …* ja *Kirjoitin vastaukseen yksikön ja …*.
+- d-kohdassa johtopäätöksen saa perustella c-kohdan arviolla $14\,\text{m/s}$ tai kitkattoman mallin vertailuarvolla $17{,}2\,\text{m/s}$. Kumpikin perusteltu valinta saa johtopäätöksen pisteen. Tällä saa d-kohdan rastin *Kirjoitin johtopäätöksen, joka vastaa …*.
 
 ## fy4-s3
 
@@ -407,8 +407,8 @@ Kuljettajan nopeuden muutos $\Delta v$ on sama, onpa selkänoja jäykkä tai jou
 Johtopäätös rajoituksen ylittymisestä on silti vahva. Kitkan vaikutus törmäyksen aikana kasvattaa arviota. Lisäksi kitkakertoimen pitäisi olla selvästi pienempi kuin $0{,}75$, jotta nopeus olisi alle $40\,\text{km/h}$.
 
 ### Hyväksytään myös
-- a-kohdan voi ratkaista myös Newtonin toisella lailla ja tasaisesti hidastuvan liikkeen kaavalla: $a = \mu g$ ja $v'^2 = 2as$.
-- b- ja c-kohdassa saa käyttää a-kohdan pyöristettyä tulosta, esimerkiksi $7{,}9\,\text{m/s}$. Silloin tulokset $13{,}5\text{–}14\,\text{m/s}$ ja $4{,}4\text{–}4{,}5\,\text{kN}$ hyväksytään.
+- a-kohdan voi ratkaista myös Newtonin toisella lailla ja tasaisesti hidastuvan liikkeen kaavalla: $a = \mu g$ ja $v'^2 = 2as$. Tällä saa a-kohdan rastin *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn …*.
+- b- ja c-kohdassa saa käyttää a-kohdan pyöristettyä tulosta, esimerkiksi $7{,}9\,\text{m/s}$. Silloin tulokset $13{,}5\text{–}14\,\text{m/s}$ ja $4{,}4\text{–}4{,}5\,\text{kN}$ hyväksytään. Silloinkin voit saada b- ja c-kohdan kaikki rastit.
 
 ### Yleisiä virheitä
 - b-kohdassa käytetään liike-energian säilymistä, vaikka autot jäävät kiinni toisiinsa ja osa liike-energiasta kuluu rutistumiseen. Silloin $v_\text{B}$ tulee liian pieneksi.

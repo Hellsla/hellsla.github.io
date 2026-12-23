@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2cad8cb1b3343abd
+CONTENT-HASH: 2820e59fdebf5fcd
 
 ## Blocking
 
 ## Polish
-- solutions.md:168 (fy1-1-L2-06, Vastaus) — the reason given for $10^{21}$ is still that 9.46 is "closer to 10 than to 1", while the changed Principle uses the limit 3. Same result here, but as a general rule closeness fails for factors 3…5.5 (C) — write "the factor 9.46 is over 3".
-- exercises.json:156 (fy1-1-L1-11, option $10^{4}$) — "neljä askelta" names the miscount but not where four comes from — optional: name the misread exponent.
 
 ## Checked
-- Delta: only the Principle of fy1-1-L2-06 changed ("nearest power of ten" → "a power of ten", limits about 3 kept). The rest was not reviewed again.
-- Recomputed with the factor-3 rule: human 1.7 → 10^0, Earth 1.27 → 10^7, Sun 1.39 → 10^9, Milky Way 9.46 → 10^21 m; difference 21 = key and answers.py.
-- The new Principle agrees with the task, the Substitution row and the reasonableness check (9.46e20/1.7 = 5.6e20 → 10^21).
-- fy1-1-L1-11 uses the same rule: N = 7·10^5, 7 > 3 → 10^6 = key.
-- answers.py runs. The hash was the same at the start and the end.
+- The previous blocking item is fixed: L1-10 now gives $10^{6}\,\text{km}$ and $10^{4}\,\text{km}$, ratio $10^{2}$; $695\,700/6\,378=109{,}08$.
+- Order-of-magnitude rule (factor over $3$ goes up) is now the same in L1-08, L1-11 and L2-06, and agrees with the glossary; no "lähin kymmenpotenssi" is left in the set.
+- L1-08: $10^{-3}/10^{-7}=10^{4}$. L1-11: $7\cdot10^{5}$ gives $10^{6}$; one correct option, and the feedback agrees with the rule.
+- L2-03: $4{,}0\cdot10^{7}/1{,}7=2{,}35\cdot10^{7}$; the new check with $2\,\text{m}$ gives $2{,}0\cdot10^{7}$, and its direction (shorter people, more of them) is right.
+- L2-06: $9{,}46>3$ gives $10^{21}$, difference $21$; the shortened reason still answers the question.
+- L2-07: half of $0{,}5\,\text{mm}$ is $0{,}25\,\text{mm}$, over $300$ sheets about $0{,}001\,\text{mm}$; still called the reading's share only.
+- L3-01: $118{,}1\,\text{m}$; the reworded task keeps every value.
+- L3-04: $5{,}0\,\text{m}^3$ of water, $1{,}19\cdot10^{9}$ drops, diameter $+20\,\%$ gives $-42\,\%$; the reworded task keeps every value.
+- L3-05: $142{,}46\,\text{AU}$, difference $0{,}59\approx0{,}6\,\text{AU}$; "enintään noin $1\,\text{AU}$" is right and agrees with the solution.
+- answers.py agrees with my values for the changed tasks; hash the same at start and end.

@@ -20,5 +20,9 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "math:vektorit": "Vectors add with their directions; perpendicular ones by the Pythagorean theorem.",
+    "math:trigonometria-suorakulmainen": "$\\cos\\alpha$ = adjacent / hypotenuse, $\\tan\\alpha$ = opposite / adjacent side."
+  }
 }

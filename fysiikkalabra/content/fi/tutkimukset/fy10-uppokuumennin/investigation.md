@@ -176,7 +176,7 @@ Voit käyttää esimerkiksi tällaista taulukkoa:
 Jos lämpötila-anturi kirjaa lämpötilan itse, kirjaa jännite ja sähkövirta käsin muutaman kerran mittauksen aikana. Jos ne muuttuvat, laske sähköenergia osissa.
 :::
 
-Muista mittausepävarmuus: kirjaa, kuinka tarkasti voit lukea lämpötilan, ja selvitä mittarien tarkkuus mittarin ohjeesta tai opettajalta. Jos lasket hyötysuhteen yksittäisestä lukemasta, lämpötilan muutoksen epävarmuuteen vaikuttavat molemmat lukemat, sekä $T$ että $T_0$. Kuvaajan kulmakertoimeen alkulämpötilan virhe ei vaikuta, koska se siirtää kaikkia pisteitä yhtä paljon. [[apua:fy1-3|Mittausepävarmuuden arvioiminen]]
+Muista mittausepävarmuus: kirjaa, kuinka tarkasti voit lukea lämpötilan, ja selvitä mittarien tarkkuus mittarin ohjeesta tai opettajalta. Jos lasket hyötysuhteen yksittäisestä lukemasta, lämpötilan muutoksen epävarmuuteen vaikuttavat molemmat lukemat, sekä veden lämpötila $T$ että alkulämpötila $T_0$. Kuvaajan kulmakertoimeen alkulämpötilan virhe ei vaikuta, koska se siirtää kaikkia pisteitä yhtä paljon. [[apua:fy1-3|Mittausepävarmuuden arvioiminen]]
 
 ## Käsittele tulokset
 
@@ -213,7 +213,7 @@ Kulmakertoimen epävarmuuden $\Delta a$ voit arvioida jommallakummalla tavalla:
 - **Sovitusohjelman keskivirhe.** Monet ohjelmat ilmoittavat kulmakertoimen keskivirheen. Käytä sitä epävarmuutena $\Delta a$.
 - **Jyrkin ja loivin suora.** Piirrä jyrkin ja loivin suora, jotka vielä sopivat pisteisiin niiden epävarmuuksien rajoissa. Määritä niiden kulmakertoimet $a_\text{max}$ ja $a_\text{min}$ ja arvioi epävarmuus vaihteluvälin puolikkaana: $\Delta a = \dfrac{a_\text{max} - a_\text{min}}{2}$.
 
-Sovitus näkee vain pisteiden hajonnan. Jos veden massa, jännite tai sähkövirta on mitattu hieman väärin, kaikki pisteet siirtyvät samassa suhteessa, ja kulmakerroin muuttuu ilman, että pisteet hajoavat. Lisää siksi niiden suhteelliset epävarmuudet kulmakertoimen suhteelliseen epävarmuuteen. Kummassakin mallissa
+Sovitus näkee vain pisteiden hajonnan. Jos veden massa, jännite tai sähkövirta on mitattu hieman väärin, hyötysuhde muuttuu ilman, että pisteet hajoavat: mallissa 1 kaikki pisteet siirtyvät samassa suhteessa ja kulmakerroin muuttuu, mallissa 2 virhe tulee mukaan vasta, kun $\eta$ lasketaan kulmakertoimesta. Lisää siksi niiden suhteelliset epävarmuudet kulmakertoimen suhteelliseen epävarmuuteen. Kummassakin mallissa
 
 ```latex
 \frac{\Delta \eta}{\eta} \approx \frac{\Delta a}{a} + \frac{\Delta m}{m} + \frac{\Delta U}{U} + \frac{\Delta I}{I}
@@ -237,7 +237,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 - **Tausta ja teoria:** miten sähköenergia ja veden saama lämpö lasketaan ja miksi valitsemasi kuvaajan kulmakertoimesta saadaan hyötysuhde.
 - **Koejärjestely ja menetelmä:** kytkentäkaavio, jossa näkyy, miten mittarit on kytketty, sekä työturvallisuus.
 - **Mittaustulokset:** alkuperäiset lukemat omissa sarakkeissaan ja johdetut suureet niiden oikealla puolella, sekä veden massa, alkulämpötila ja huoneen lämpötila.
-- **Tulosten käsittely ja tulos:** kuvaaja, sovitettu suora, mahdollisesti pois jätetyt pisteet perusteluineen $\eta \pm \Delta\eta$ oikein pyöristettynä sekä perustelu sille, miksi tulos määritettiin kulmakertoimesta eikä yksittäisestä pisteestä.
+- **Tulosten käsittely ja tulos:** kuvaaja, sovitettu suora, mahdollisesti pois jätetyt pisteet perusteluineen, $\eta \pm \Delta\eta$ oikein pyöristettynä sekä perustelu sille, miksi tulos määritettiin kulmakertoimesta eikä yksittäisestä pisteestä.
 - **Luotettavuus:** konkreettiset epävarmuuden lähteet ja niiden vaikutuksen suunta.
 
 ## Laajennus: eristyksen vaikutus

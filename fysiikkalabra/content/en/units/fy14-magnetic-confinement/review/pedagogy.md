@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ac131b526c6a1993
+CONTENT-HASH: 3b7bd4763b6092bd
 
 ## Blocking
 None.
 
 ## Polish
-- 'Drawn turned into the plane of the page' may be read as 'into the page', which this chapter uses for the field symbol. Suggested: 'the velocity is drawn rotated so that it lies flat in the plane of the page'.
+1. inquiry.json, exp-mirror intro: 'it is the limit case' is opaque for a CLIL reader and names the boundary before the trials. Replace 'Avoid exactly $30^\\circ$: it is the limit case.' with 'Do not use exactly $30^\\circ$: the model result is not clear there.'
 
 ## Checked
-- Delta review: diff f811d9ee..HEAD only. Redrawn mirror figure at 390 and 1280 px: both turning points are labelled with arrows, velocity and its two components and the angle are separate and legible, and it follows its paragraph. New sentence on the drawing, the figure description, the simulation's model text and the corrected distractor ('the same size'), which now matches the student's claim in the prompt.
+Delta review only (diff origin/main..HEAD of this unit since its previous PASS, not the whole unit). New pitch-angle sentence against the loss-cone formula, pinch parenthesis against confinement-concepts and secret-fusion, the 30 degree instruction against Prediction 2 (it does not say which side is trapped). No browser rendering: the Python here lacks the markdown and playwright modules.

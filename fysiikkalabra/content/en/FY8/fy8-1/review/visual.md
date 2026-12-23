@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 845aa99665244ae6
+CONTENT-HASH: fd4551fe7767093e
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md, "Measuring the kinetic energy" — the example "if E_k,max = 0.78 eV, then U_s = 0.78 V" keeps the old value while the worked example now gives 0.70 eV — use 0.70 in both places (teacher-approved text, needs approval).
-- [Minor] same subsection — the photocell circuit has no figure — a simple set-up diagram would help; for the teacher.
-- [Minor] sim-390 — energy-bar tick numbers and the E_k,max label are small but legible — enlarge only with a later sim edit.
+(none)
 
 ## Checked
-- Delta: energy picture, graph coordinates, work functions 2.36/4.34 eV, teacher-approved text, new stopping-voltage subsection.
-- Opened contact-1, contact-5, fig-3-390, fig-4-390, sim-390, theory-1280-3.
-- Fig 3 arrows and labels (650/525/405 nm) and fig 4 threshold points match; sim readout, worked example and exit answers show the new values with decimal points; no clipping or overlap seen.
+- Delta: opening question, hook text and hook question, reflection prompt.
+- Own Playwright viewport captures of preview/en/fy8-1.html at 360 px only (page top, hook, reflection), viewed as one sheet; the hero figure shows in the top capture.
+- English natural and consistent; LaTeX renders; page scrollWidth 360. No 1280 px capture; other figures and sections not reopened.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 (English) · accessibility 5

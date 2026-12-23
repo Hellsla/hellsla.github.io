@@ -296,17 +296,13 @@
           "feedback": "Hyötysuhde ei voi olla yli 1, koska laitos ei voi tuottaa enemmän kuin siihen tuodaan. Peräkkäisissä vaiheissa jokainen vaihe saa vain edellisen vaiheen ulostulon. Siksi kertoimet kerrotaan."
         },
         {
-          "text": "Hyötysuhteet kerrotaan: $0{,}90 \\cdot 0{,}40 \\cdot 0{,}95 = 0{,}342$, joten sähköteho on $342\\,\\text{MW}$.",
+          "text": "Hyötysuhteet kerrotaan. Niistä ei lasketa keskiarvoa.",
           "correct": true,
-          "feedback": "Oikein. Kattila antaa ulos $900\\,\\text{MW}$, höyrykierto siitä $360\\,\\text{MW}$ ja generaattori siitä $342\\,\\text{MW}$. Keskiarvo antaisi $750\\,\\text{MW}$, mikä olisi yli kaksinkertainen. Huonoin vaihe, höyrykierto, rajoittaa kaikkea sen jälkeen tulevaa."
+          "feedback": "Oikein. Kattila antaa ulos $900\\,\\text{MW}$, höyrykierto siitä $360\\,\\text{MW}$ ja generaattori siitä $342\\,\\text{MW}$. Keskiarvo antaisi $750\\,\\text{MW}$, mikä olisi yli kaksinkertainen. Huonoin vaihe, höyrykierto, rajoittaa kaikkea sen jälkeen tulevaa. Tässä $0{,}90 \\cdot 0{,}40 \\cdot 0{,}95 = 0{,}342$."
         },
         {
           "text": "Generaattorin hyötysuhde pitäisi jättää pois, koska se ei vaikuta tulokseen.",
           "feedback": "Generaattori vaikuttaa. Se on yksi ketjun vaiheista, ja sen häviö puuttuu sähköverkkoon lähtevästä tehosta. Ilman sitä tulos olisi $$\\begin{aligned} &0{,}90 \\cdot 0{,}40 \\cdot 1000\\,\\text{MW} \\\\ &= 360\\,\\text{MW} \\end{aligned}$$, ei $342\\,\\text{MW}$."
-        },
-        {
-          "text": "Laskussa ei ole virhettä, koska energia säilyy ja keskiarvo kuvaa koko ketjua.",
-          "feedback": "Energian säilyminen ei tarkoita, että keskiarvo kuvaisi ketjua. Jos sähköä olisi $750\\,\\text{MW}$, hukkalämpöä olisi vain $250\\,\\text{MW}$. Silti höyrykierto yksin luovuttaa lauhduttimeen $540\\,\\text{MW}$. Hyötysuhteet kerrotaan."
         }
       ],
       "optional": true
@@ -434,7 +430,7 @@
         "Selitän, että kaukolämmön hyöty riippuu siitä, tarvitaanko lämpöä (vuodenaika, kaukolämpöverkko).",
         "Mainitsen, että vertailussa pitää ottaa huomioon, mitä lämpö korvaa ja kuinka paljon polttoainetta kuluu kaiken kaikkiaan."
       ],
-      "model": "Kokonaishyötysuhde $0{,}88$ lasketaan sähkön ja kaukolämmön summana, $(P_\\text{s} + P_\\text{k})/P_\\text{o}$. Sähkö ja lämpö eivät ole yhtä arvokkaita. Sähköä voi käyttää mihin tahansa. Kaukolämpöä käytetään pääasiassa lämmitykseen ja vain lähelle. Sähkön osuus on yhteistuotantolaitoksessa pienempi, $0{,}30$, kun se lauhdevoimalaitoksessa on $0{,}40$. Samasta polttoaineesta saadaan siis vähemmän sähköä. Yhteistuotanto kannattaa, kun lämpöä todella tarvitaan. Muuten tarvittaisiin erillinen lämpökeskus, joka polttaa lisää polttoainetta. Vertailuun tarvitaan siis kaupungin sähkön ja lämmön tarve eri vuodenaikoina. Tarvitaan myös vaihtoehtoinen tapa tuottaa lämpöä ja sen hyötysuhde.",
+      "model": "Kokonaishyötysuhde $0{,}88$ lasketaan sähkön ja kaukolämmön summana, $(P_\\text{s} + P_\\text{k})/P_\\text{o}$. Sähkö ja lämpö eivät ole yhtä arvokkaita. Sähköä voi käyttää mihin tahansa. Kaukolämpöä käytetään pääasiassa lämmitykseen ja vain lähelle. Sähkön osuus on yhteistuotantolaitoksessa pienempi, $0{,}30$, kun se lauhdevoimalaitoksessa on $0{,}40$. Samasta polttoaineesta saadaan siis vähemmän sähköä. Yhteistuotanto kannattaa, kun lämpöä todella tarvitaan. Silloin lämpöä varten tarvittaisiin muuten erillinen lämpökeskus, joka polttaa lisää polttoainetta. Vertailuun tarvitaan siis kaupungin sähkön ja lämmön tarve eri vuodenaikoina. Tarvitaan myös vaihtoehtoinen tapa tuottaa lämpöä ja sen hyötysuhde.",
       "optional": true
     },
     {

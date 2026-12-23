@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f1b54f3657d64f1b
+CONTENT-HASH: afda519ee896c6ad
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] solutions.md, the up-and-down task (Kaava, "positive direction down") — the paragraph packs four equations and two directions; a break between "On the way up" and "On the way down" would give one idea per paragraph.
-- [Minor] solutions.md, the free-fall-with-air-resistance task (Kaava, parts a and b) — a) and b) and the closing "Without air resistance ..." sentence share one paragraph of about 80 words; the last sentence arrives after the result $v = \sqrt{2gh}$ and could come before it.
-- [Minor] solutions.md — "$G$" is introduced in the new chains (the free-body-diagram label) while the Given lines use $m$ and $g$ only; consistent with the figures, so only a note for the reader who has not met $G$ yet in this chapter.
+- [Minor] solutions.md, earlier diagram steps (10-8 and 10-21 excluded) — still "from the bottom surface up" / "from the top surface down" while fi says the arrow comes "up to the bottom surface"; source only, figures not looked at in this check — align as in 10-8.
+- [Minor] solutions.md, 10-8 and 10-21 Free-body diagram — the figures also show the acceleration up, but the sentence names only the velocity as marked separately — add "and the acceleration up".
 
 ## Checked
-- Opened (en, 1280 px, solutions open) fy4-14-open-exercises-1280-3 (stone with air resistance, Substitution and Reasonableness), fy4-14-open-exercises-1280-4 (basketball 9-3, new Kaava display with the $\Sigma F$ chain and substitution), and fy4-14-open-exercises-L2-1280-8 (paper cones 9-15, layout around the new text); read every changed Kaava line in the diff.
-- The principle, then $\Sigma F$ in terms of $G$ and $F_\text{v}$, then the solved form is clear; the $\Sigma F$ chain stacks at the equals signs, no clipping, no red KaTeX, free-body diagrams unchanged. Hash rechecked at end.
+- Targeted delta: 10-8 (L1-08) and 10-21 (L3-04), answers and solutions opened, at 390 and 1280 px, captured from preview/en/fy4-14.html (packet shots missing).
+- "from below up to the bottom surface" now matches both figures: F_v from below, tip on the bottom face, longer than G.
+- No KaTeX errors, page width equals viewport.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

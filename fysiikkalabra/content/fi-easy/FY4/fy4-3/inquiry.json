@@ -32,7 +32,7 @@
         },
         {
           "text": "Nopeus kasvaa tasaisesti, koska paikka kasvaa koko ajan.",
-          "feedback": "Paikka kasvaa, mutta yhtä paljon joka sekunti. Siksi nopeus pysyy samana. Kasvava nopeus näkyisi $(t, x)$-kuvaajassa käyränä, joka kaartuu ylöspäin (luku *Paikka, nopeus ja tasainen liike kuvaajina*)."
+          "feedback": "Paikka kasvaa, mutta yhtä paljon joka sekunti. Siksi nopeus pysyy samana. Kasvava nopeus näkyisi $(t, x)$-kuvaajassa käyränä, joka kaartuu ylöspäin (luku *Kiihtyvyys ja tasaisesti kiihtyvä liike*)."
         },
         {
           "text": "Kivi on levossa, koska kuvaaja on suora eikä kaareva.",

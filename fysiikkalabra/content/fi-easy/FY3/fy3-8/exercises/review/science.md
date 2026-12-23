@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ecbab63f107df8cd
+CONTENT-HASH: 0e984e19aec2170d
 
 ## Blocking
 
 ## Polish
-- exercises.json (fy3-8-L2-11, option $10^{1}\,\text{m}$) — the feedback says "Taulukon potenssi", but the task gives $\alpha$ itself — say "Annetun kertoimen potenssi".
-- solutions.md (fy3-8-L2-11, Periaate) — the formula gives the free expansion; a real line is jointed or restrained (a C simplification) — optionally add "kun kiskot saavat laajentua vapaasti".
+- exercises/solutions.md (fy3-8-L2-07, Järkevyys), carried over: the check uses 10,4 m while the answer is 10,5 m; use 10,42 m, the unrounded limit.
 
 ## Checked
-- Delta: fy3-8-L2-11 only, the task's order-of-magnitude rule and the solution's mental estimate.
-- The rule in the task (factor over 3, next larger power) is the one the solution and the correct option's feedback use.
-- Mental estimate: $\alpha = 1{,}2\cdot10^{-5}$ goes to $10^{-5}$, $l_0$ is $10^{3}$, and $4\cdot10^{1}$ goes to $10^{2}$ since $4 > 3$. The product is $10^{0}\,\text{m}$. The old tenfold rounding error is gone, and "the more exact calculation confirms" is true.
-- Exact calculation recomputed: $12\cdot10^{-6}\cdot1000\cdot40 = 0{,}48\,\text{m} = 4{,}8\cdot10^{-1}\,\text{m}$, factor over 3, so $10^{0}\,\text{m}$, the keyed answer.
-- Reasonableness: $30$ and $50\,\text{K}$ give $0{,}36$ and $0{,}60\,\text{m}$; the factors $3{,}6$ and $6{,}0$ are both over 3, so $10^{0}\,\text{m}$ throughout. $1{,}2\,\text{cm}$ per kelvin is "about 1 cm".
-- Distractors under the same rule: $0{,}012\,\text{m}$ gives $10^{-2}$, $0{,}048\,\text{m}$ gives $10^{-1}$, $4{,}8\,\text{m}$ gives $10^{1}$. Each slip lands on its own option; one option and one reason are correct.
-- The 313 K reason gives $3{,}76\,\text{m}$, about $3{,}8\,\text{m}$, as its feedback says.
-- The law's condition holds: $40\,\text{K}$ is under about $100\,\text{K}$.
-- answers.py: its decade check agrees with my own computation.
-- The hash was the same at the start and the end.
+- Delta: L2-07 (rounding instruction), L3-03 (stored answer 457), L3-04 (wording), L3-05 (tolerance 0.03 to 0.02).
+- L2-07: 0.010 m / (12·10⁻⁶ · 80) = 10.42 m, an 'at least' value, so up to 10.5 m; the task now says so.
+- L3-03: 475 − 18 = 457 cm³; the solution's rounded 460 cm³ is inside 2 %.
+- L3-04: 12·10⁻⁶ · 25.0 m · 44 K = 13.2 mm; the Sun heating the rail above the air temperature is right.
+- L3-05: 75.9 mm; the new tolerance rejects the result without the bulb's expansion (77.8 mm) and accepts the rounded 76 mm.
+- All 21 numeric answers agree with answers.py within tolerance. Hash the same at the start and the end.

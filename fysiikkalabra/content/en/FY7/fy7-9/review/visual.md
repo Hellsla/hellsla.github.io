@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 4d9ce72fa888f575
+CONTENT-HASH: eebc6c77e971c626
 
 ## Blocking
 
 ## Polish
-- [Minor] figures opt-peak-* (teacher-approved; a change needs new approval) — the solid "6000 K" legend beside a lone stem can read as a one-line spectrum, and "not to scale" is only in the aria-label — label the legend "6000 K peak".
-- [Minor] Ennuste 1 at 1280 px (shared component; seen in fi) — figures in one row sit at different heights when option texts wrap differently — bottom-align them.
+- [Minor] figures opt-peak-* (teacher-approved; a change needs new approval) — the solid "6000 K" legend beside a lone stem can read as a one-line spectrum, and "not to scale" is only in the aria-label — label the legend "6000 K, peak".
 
 ## Checked
-- batch delta review: four answer-option figures legible at 390 px, consistent, nothing clipped; exit-ticket wording natural. Opened fig-1..9, fig-row-1280, sim-390, stage-ennusta-390-1 and -2, open-exit-1280.
+- Delta: simulation readout decimal point, hero aria-label translation, the four opt-peak drawings.
+- Own 390 px renders of preview/en/fy7-9.html: hero, the four option figures, the simulation card at 200 K ("under 0.01 %"); hero aria-label read.
+- 1280 px not re-inspected; unchanged text and figures rely on the last PASS. No KaTeX errors, page width 390 px.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish (English) 5 · accessibility 5

@@ -92,20 +92,20 @@ a 0
 **Reasonableness:** The force forward is equal to the resistive forces together, not greater, because the speed does not grow. A force of a few tens of newtons fits ordinary cycling on a level road; most of it goes to air resistance.
 
 ## fy4-14-L2-01
-**Given:** $m = 5.10\,\text{g}$, the shuttlecock falls at terminal velocity; $g = 9.81\,\text{m/s}^2$
-**Find:** the air resistance $F_\text{v}$ in $\text{N}$
-**Principle:** At terminal velocity the speed does not change, so by Newton's second law the net force is zero: the air resistance is equal to the weight and points up.
-**Free-body diagram:** The shuttlecock as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, equally long.
+**Given:** $m = 5.10\,\text{g}$, air resistance $F_\text{v} = 0.600\,mg$; $g = 9.81\,\text{m/s}^2$
+**Find:** the acceleration $a$ of the shuttlecock in $\text{m/s}^2$
+**Principle:** The speed of the shuttlecock is still changing, because the air resistance is smaller than the weight. By Newton's second law $\Sigma F = ma$.
+**Free-body diagram:** The shuttlecock as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down, the air resistance $\overline{F}_\text{v}$ from the bottom surface up, shorter than the weight, and the acceleration down.
 ```voimakuvio
 G 0,05003
-F_v 0,05003 ylös työntö @ala
-a 0
+F_v 0,03002 ylös työntö @ala
+a alas
 ```
-**Formula:** $\Sigma F = ma$ and $a = 0$, so $\Sigma F = G - F_\text{v} = mg - F_\text{v} = 0$ and $F_\text{v} = mg$
-**Conversions:** $5.10\,\text{g} = 5.10 : 1000\,\text{kg} = 5.10\cdot 10^{-3}\,\text{kg}$
-**Substitution:** $F_\text{v} = 5.10\cdot 10^{-3}\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 0.050031\,\text{N}$
-**Answer:** $0.0500\,\text{N}$ or $50.0\,\text{mN}$ upward, three significant figures like the mass $5.10\,\text{g}$.
-**Reasonableness:** The weight of five grams is about $0.05\,\text{N}$, so the result is of the right order of magnitude. If the grams were not converted, the result would be a thousand times greater, about $50\,\text{N}$, which is the weight of five kilograms and far too much for a shuttlecock.
+**Formula:** $G - F_\text{v} = ma$, that is $mg - 0.600\,mg = ma$. The mass cancels: $a = 0.400 \cdot g$
+**Conversions:** The mass cancels, so the grams need not be converted.
+**Substitution:** $a = 0.400\cdot 9.81\,\text{m/s}^2 = 3.924\,\text{m/s}^2$
+**Answer:** $3.92\,\text{m/s}^2$ downward, three significant figures like the percentage $60.0\,\%$.
+**Reasonableness:** The acceleration is smaller than $g$, because the air resistance cancels part of the weight. When the air resistance grows to be as large as the weight, the acceleration is zero and the shuttlecock falls at terminal velocity.
 
 ## fy4-14-L2-02
 **Given:** $m = 70.0\,\text{kg}$, acceleration $a = 6.00\,\text{m/s}^2$ downward; $g = 9.81\,\text{m/s}^2$
@@ -248,7 +248,7 @@ The claim that all objects fall in the same way holds only without air resistanc
 Air resistance points against the velocity, that is up, even though the skydiver moves down.
 
 The student added the air resistance to the weight, as if it pointed down with the motion.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, longer than the weight. The velocity down is marked separately next to the diagram.
+**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below up to the bottom surface, longer than the weight. The velocity down is marked separately next to the diagram.
 ```voimakuvio
 G 588,6
 F_v 1500 ylös työntö @ala
@@ -292,7 +292,7 @@ a 0
 **Conversions:** $m_4 = 4.8\,\text{g} = 4.8 \cdot 10^{-3}\,\text{kg}$
 **Substitution:** a) $F_\text{v} = 4.8 \cdot 10^{-3}\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 0.047088\,\text{N}$. b) The ratio of the air resistances is the same as the ratio of the masses: $4.8\,\text{g} : 1.2\,\text{g} = 4.0$. The ratio of the speeds is $1.49\,\text{m/s} : 0.72\,\text{m/s} = 2.1$.
 **Answer:** a) $0.047\,\text{N}$ upward, two significant figures like the mass $4.8\,\text{g}$. b) The air resistance is $4.0$ times greater, but the speed only about $2.1$ times greater. So the air resistance grows faster than the speed: when the speed doubles, the air resistance grows about fourfold.
-**Reasonableness:** The weight of the cone is about $5\,\text{g}$, and the weight of $1\,\text{g}$ is about $0.01\,\text{N}$, so the weight is about $0.05\,\text{N}$, and the air resistance at terminal velocity is equal to it. A heavier cone has a greater terminal velocity, as the data shows: the speeds grow from $0.72\,\text{m/s}$ to $1.49\,\text{m/s}$.
+**Reasonableness:** The mass of the cone is about $5\,\text{g}$, and the weight of a $1\,\text{g}$ mass is about $0.01\,\text{N}$, so the weight is about $0.05\,\text{N}$, and the air resistance at terminal velocity is equal to it. A heavier cone has a greater terminal velocity, as the data shows: the speeds grow from $0.72\,\text{m/s}$ to $1.49\,\text{m/s}$.
 
 ## fy4-14-L2-07
 **Find:** which statement about the net force acting on the skydiver is correct on the basis of the data in the table.
@@ -312,7 +312,7 @@ The claim that the net force would be zero all the time contradicts the changing
 **Find:** a) the air resistance $F_\text{v}$ at the moment $t = 1.0\,\text{s}$ in $\text{N}$; b) the air resistance as a multiple of the weight and the direction of the net force; c) the air resistance at the end
 **Principle:** The acceleration is the change of speed divided by time, and the points on either side of the moment $1.0\,\text{s}$ give it for that moment. Only the weight and the air resistance act on the skydiver, so Newton's second law gives the air resistance. The direction of the acceleration determines the direction of the net force.
 **Reading the graph:** From the table we read the points $(0.5\,\text{s};\, 33.0\,\text{m/s})$ and $(1.5\,\text{s};\, 15.5\,\text{m/s})$, which are on both sides of the moment $1.0\,\text{s}$. The speed decreases, so the slope, that is the acceleration, is negative. The speeds at the end, $5.7\,\text{m/s}$ and $5.6\,\text{m/s}$, are almost the same, so the acceleration there is almost zero.
-**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from the bottom surface up, clearly longer than the weight. The velocity down is marked separately next to the diagram.
+**Free-body diagram:** The skydiver as a rectangle, positive direction down. The weight $\overline{G}$ from the centre down and the air resistance $\overline{F}_\text{v}$ from below up to the bottom surface, clearly longer than the weight. The velocity down is marked separately next to the diagram.
 ```voimakuvio
 G 804,4
 F_v 2239 ylös työntö @ala
@@ -341,7 +341,7 @@ a 0
 **Answer:** a) $1.37 \cdot 10^{-4}\,\text{N}$ upward. b) $172\,\text{m/s}$, three significant figures like the height $1.50\,\text{km}$. c) Without air resistance the speed would be about $620\,\text{km/h}$, over $20$ times the real $8.0\,\text{m/s}$, and the drop would be dangerous. As the drop falls, the air resistance grows as the speed grows until it is the size of the weight. Then the net force is zero and the speed stays constant. The weight of the drop is only about $1.4 \cdot 10^{-4}\,\text{N}$, so a small air resistance is enough to cancel it already at a small speed.
 **Reasonableness:** With the acceleration $g$ the drop would reach the speed $8.0\,\text{m/s}$ in the time $$\begin{aligned} &8.0\,\text{m/s} : 9.81\,\text{m/s}^2 \\ &= 0.82\,\text{s} \end{aligned}$$, that is within a few metres, even though the distance is $1500\,\text{m}$.
 
-In reality the air resistance limits the speed right at the start, so the drop travels almost the whole distance at a constant speed and falls for only about $190\,\text{s}$. The result $171.55\,\text{m/s}$ is of the right order of magnitude, since $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
+In reality the air resistance limits the speed right at the start, so the drop travels almost the whole distance at a constant speed and the fall takes about $190\,\text{s}$. The result $171.55\,\text{m/s}$ is of the right order of magnitude, since $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
 
 ## fy4-14-L1-09
 **Find:** which of the five statements about a volleyball thrown up and dropped from a height are true.

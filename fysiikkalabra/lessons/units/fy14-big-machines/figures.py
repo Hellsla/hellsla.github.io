@@ -17,8 +17,9 @@ def hero():
     """A huge tokamak in a high hall: a D-shaped torus with large coils and a neutral-beam box beside it, a crane above,
     and five small faceless people on the floor for scale."""
     f = H.hero("fy14bm-hero", "Illustration: a vast, brightly lit experimental hall with a travelling crane under the roof. In "
-               "the middle stands a huge ring-shaped machine as tall as a three-storey house: a grey vacuum vessel inside "
-               "large D-shaped blue coils, surrounded by pipes. To its right, a big box on legs points a tube into the ring. "
+               "the middle stands a huge ring-shaped machine as tall as a three-storey house: a grey ring-shaped "
+               "vacuum vessel with large blue coils around its tube, a central column in the hole "
+               "of the ring and two pipes on the left. To its right, a big box on legs points a tube into the ring. "
                "Five small people in different coloured shirts stand on the floor in front of it and look tiny next to the machine.")
     f.rect(0, 0, 1200, 600, H.grad(f, "bm-wall", "#e8edf1", "#c9d3db"))
     for x in range(0, 1201, 150):                       # wall panels

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7170611c28d3b0b4
-SCOPE: delta added-exercise from 78c192e9688da8a6 base 59cea5741c08
+CONTENT-HASH: c3e81eb50e13e7d3
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Round 2, delta: added fy3-7-L1-10 only. $Q = sm$ applies: the task states the ice is at $0\,{}^\circ\text{C}$ and melts completely, and the Periaate adds that the temperature does not change, so no $cm\Delta T$ term is needed.
-- I recomputed it in one script: $Q = 333\,\text{kJ/kg}\cdot2{,}0\,\text{kg} = 666\,\text{kJ} = 6{,}7\cdot10^{5}\,\text{J}$, so $10^{6}\,\text{J}$. A bag of $1{,}5\ldots3{,}0\,\text{kg}$ gives $5{,}0\cdot10^{5}\ldots1{,}0\cdot10^{6}\,\text{J}$, the same decade. This agrees with answers.py.
-- Distractors: reading the value as J/kg gives $666\,\text{J}$ ($10^3$), $s/m$ gives $1{,}7\cdot10^5$ ($10^5$), and using $r$ gives $4{,}5\cdot10^6$ ($10^7$). Each slip lands on its option and its feedback is right. Exactly one correct option.
-- Järkevyys: $666\,\text{kJ}/(4190\cdot2{,}0)\,\text{J/K} = 79{,}5\,\text{K} \approx 80\,\text{K}$. This matches the lesson's "sulattaminen = lämmittäminen $0\to80\,{}^\circ\text{C}$".
-- The MAFY $s = 333\,\text{kJ/kg}$ against the lesson's $334$ is a P9 small difference. The MAFY lookup and the hint are consistent.
+- Delta: constants added to the texts (s = 334 kJ/kg, r = 2260 kJ/kg, c = 4190 J/(kg·K)), and approved text and drawings.
+- Recomputed with exactly these: 401 kJ, 0.904 MJ, 15.0 MJ, 67.8 kJ, 0.602 kg, 9.42 min, 279 kJ, 35.9 kg, 0.938 MJ, 0.398 kg, 9.68 °C, 27.0 K and 23.5 g. All are inside the tolerances.
+- No added constant gives away the quantity asked for.
+- The option graphs of L1-06 were judged from their code: exactly one shows a constant temperature during melting.
 - The hash was the same at the start and the end.

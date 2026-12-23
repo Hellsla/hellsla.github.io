@@ -15,7 +15,10 @@
       "text": "A white LED is connected to a $5.0\\,\\text{V}$ USB power supply through a series resistor. The voltage of the LED is $3.1\\,\\text{V}$, and the desired current is $20\\,\\text{mA}$. What series resistor is needed? Give the answer in ohms.",
       "answer": 95.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 250, "feedback": "The resistor does not get the whole source voltage. Which part of the voltage is already across the lamp, LED or diode?"}
+      ]
     },
     {
       "id": "fy6-14-L1-03",
@@ -23,7 +26,10 @@
       "text": "A silicon diode is connected in the forward direction to a $9.0\\,\\text{V}$ battery through a $1.0\\,\\text{k}\\Omega$ resistor. The voltage of the diode is $0.70\\,\\text{V}$. What current flows in the circuit? Give the answer in milliamperes.",
       "answer": 8.3,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9, "feedback": "The resistor does not get the whole source voltage. Which part of the voltage is already across the lamp, LED or diode?"}
+      ]
     },
     {
       "id": "fy6-14-L1-04",
@@ -122,7 +128,10 @@
       "text": "A student connects a red LED and a $470\\,\\Omega$ series resistor in series to a $9.0\\,\\text{V}$ battery, but the LED is accidentally in the reverse direction. Assume that no current flows through the LED in the reverse direction. What is the voltage across the LED? Give the answer in volts.",
       "answer": 9.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0, "feedback": "No current flows through the LED. What does that mean for the resistor's voltage, and where does the battery voltage go?"}
+      ]
     },
     {
       "id": "fy6-14-L2-02",
@@ -130,7 +139,11 @@
       "text": "Two red LEDs and a series resistor are connected in series to a $9.0\\,\\text{V}$ battery. The voltage of each LED is $2.0\\,\\text{V}$, and the desired current is $20\\,\\text{mA}$. What series resistor is needed? Give the answer in ohms.",
       "answer": 250.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 350, "feedback": "There are two LEDs in series. How much voltage is left for the resistor?"},
+        {"value": 450, "feedback": "The resistor does not get the whole source voltage. Which part of the voltage is already across the lamp, LED or diode?"}
+      ]
     },
     {
       "id": "fy6-14-L2-03",
@@ -253,7 +266,10 @@
       ],
       "answer": 386.666667,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 600, "feedback": "You got the same result as the student. Find the step in their reasoning that does not hold and redo it."}
+      ]
     },
     {
       "id": "fy6-14-L2-08",
@@ -323,7 +339,11 @@
       "text": "A flashlight has a red LED with a voltage of $2.0\\,\\text{V}$ and a $120\\,\\Omega$ series resistor. The voltage of new batteries is $4.5\\,\\text{V}$, and in use it falls to $3.6\\,\\text{V}$. Assume that the voltage of the LED stays the same. By what percentage does the current of the LED decrease when the voltage of the batteries falls like this? Give the answer as a percentage.",
       "answer": 36.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "The resistor does not get the whole source voltage. Which part of the voltage is already across the lamp, LED or diode?"},
+        {"value": 56.25, "feedback": "When something decreases, is the percentage taken of the starting value or the end value?"}
+      ]
     },
     {
       "id": "fy6-14-L3-02",
@@ -339,12 +359,15 @@
       "text": "An LED strip has many identical groups in parallel, and each group has three white LEDs in series and a series resistor. The strip is connected to a voltage of $12\\,\\text{V}$. The voltage of each LED is $3.0\\,\\text{V}$, and the current of each group is $20\\,\\text{mA}$. What percentage of the electric power of the strip becomes internal energy of the series resistors?",
       "answer": 25.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 75, "feedback": "The question asks for the resistor's share. Which components' voltage did you use?"}
+      ]
     },
     {
       "id": "fy6-14-L3-04",
       "level": 3,
-      "text": "A solar panel array with a total area of $24\\,\\text{m}^2$ is planned for the roof of a detached house. The combined efficiency of the panels and the inverter is $19\\,\\%$, and it is assumed to stay constant throughout the year.\n\nThe table shows the energy of solar radiation per square metre $H$ falling on the surface of the panels and the electricity consumption of the house $E_\\text{kul}$ for each month (example data, not a measurement result).\n\na) Calculate the annual production of the panel array.\n\nb) Calculate the degree of self-sufficiency, that is, the share of the annual production in the annual consumption of the house. Give the answer as a percentage.\n\nc) Calculate the monthly production and deduce in which months the panel array produces less than the house consumes. Why does the degree of self-sufficiency alone not tell how much electricity the house buys from the grid?\n\nThe result of part b is written in the answer box.",
+      "text": "A solar panel array with a total area of $24\\,\\text{m}^2$ is planned for the roof of a detached house. The combined efficiency of the panels and the inverter is $19\\,\\%$, and it is assumed to stay constant throughout the year.\n\nThe table shows the energy of solar radiation per square metre $H$ falling on the surface of the panels and the electricity consumption of the house $E_\\text{cons}$ for each month (example data, not a measurement result).\n\na) Calculate the annual production of the panel array.\n\nb) Calculate the degree of self-sufficiency, that is, the share of the annual production in the annual consumption of the house. Give the answer as a percentage.\n\nc) Calculate the monthly production and deduce in which months the panel array produces less than the house consumes. Why does the degree of self-sufficiency alone not tell how much electricity the house buys from the grid?\n\nThe result of part b is written in the answer box.",
       "kind": [
         "data",
         "model",
@@ -358,7 +381,7 @@
         "columns": [
           "Month",
           "$H\\,(\\text{kWh/m}^2)$",
-          "$E_\\text{kul}\\,(\\text{kWh})$"
+          "$E_\\text{cons}\\,(\\text{kWh})$"
         ],
         "rows": [
           [

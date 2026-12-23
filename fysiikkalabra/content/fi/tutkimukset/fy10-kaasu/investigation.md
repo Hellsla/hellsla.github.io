@@ -2,7 +2,7 @@
 
 > **Tutkimuskysymys:** Miten suljetun kaasun paine riippuu sen tilavuudesta ja lämpötilasta, ja kuinka hyvin mittaukset noudattavat ideaalikaasun mallia?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion työpöydällä on vasemmalla mäntäruisku, joka on liitetty lyhyellä letkulla paineanturiin. Keskellä lasikolvi on upotettu vesihauteeseen, ja sen tulpasta lähtee letku toiseen paineanturiin hauteen ulkopuolella. Hauteessa on myös lämpötila-anturi. Oikealla on astia jäävettä ja vedenkeitin. Taaempana on kannettava tietokone, johon anturit on kytketty johdoilla." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: laboratorion työpöydällä on vasemmalla mäntäruisku, joka on liitetty lyhyellä letkulla paineanturiin. Keskellä lasikolvi on upotettu vesihauteeseen, ja statiivin koura pitää sitä kaulasta kiinni. Kolvin tulpasta lähtee letku toiseen paineanturiin hauteen ulkopuolella. Hauteessa on myös lämpötila-anturi. Oikealla on astia jäävettä ja vedenkeitin. Taaempana on kannettava tietokone, johon anturit on kytketty johdoilla." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy10/fy10-kaasu-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -112,7 +112,7 @@ Ennen mittaamista päätä ja kirjaa ylös kummastakin sarjasta, mitä muutat, m
 ::: tuki OO
 **Osittain ohjattu.** Ensimmäisessä sarjassa ruiskuun suljetaan ilmaa, ja ruisku liitetään paineanturiin. Muutat tilavuutta $V$ männällä ja luet jokaisella tilavuudella paineen $p$. Toisessa sarjassa suljettu, kuiva lasiastia on liitetty paineanturiin, ja astia upotetaan vuorotellen eri lämpötilaisiin vesihauteisiin. Luet hauteen lämpötilan $\theta$ lämpötila-anturista ja paineen $p$ paineanturista.
 
-<svg data-fig="setup" viewBox="0 0 600 470" role="img" aria-label="Kaaviokuva kahdesta mittausjärjestelystä. Ylhäällä mäntäruisku, jonka tilavuus V luetaan ruiskun asteikolta, on liitetty lyhyellä letkulla paineanturiin, joka mittaa paineen p. Alhaalla lasikolvi on upotettu vesihauteeseen. Kolvin tulpasta lähtee lyhyt letku hauteen ulkopuolella olevaan paineanturiin, joka mittaa paineen p. Hauteessa kolvin vieressä on lämpötila-anturi, joka mittaa hauteen lämpötilan theta." style="max-width:100%;font-size:24px">
+<svg data-fig="setup" viewBox="0 0 600 470" role="img" aria-label="Kaaviokuva kahdesta mittausjärjestelystä. Ylhäällä mäntäruisku, jonka tilavuus V luetaan ruiskun asteikolta, on liitetty lyhyellä letkulla paineanturiin, joka mittaa paineen p. Alhaalla lasikolvi on upotettu vesihauteeseen, ja statiivin koura pitää sitä kaulasta kiinni, jotta se ei nouse pintaan. Kolvin tulpasta lähtee lyhyt letku hauteen ulkopuolella olevaan paineanturiin, joka mittaa paineen p. Hauteessa kolvin vieressä on lämpötila-anturi, joka mittaa hauteen lämpötilan theta." style="max-width:100%;font-size:24px">
   <image href="pics/fy10/fy10-kaasu-setup.webp" x="1.2" y="0" width="597" height="471.4" preserveAspectRatio="none"/>
   <foreignObject x="296" y="9.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$V$</div></foreignObject>
   <foreignObject x="415.5" y="121.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{paineanturi}$</div></foreignObject>
@@ -122,7 +122,8 @@ Ennen mittaamista päätä ja kirjaa ylös kummastakin sarjasta, mitä muutat, m
   <foreignObject x="425.5" y="281.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{paineanturi}$</div></foreignObject>
   <foreignObject x="372" y="347.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\theta$</div></foreignObject>
   <foreignObject x="372" y="381.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{lämpötila-anturi}$</div></foreignObject>
-  <foreignObject x="150" y="417.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$\text{vesihaude}$</div></foreignObject>
+  <foreignObject x="212" y="416.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#ffffff">$\text{vesihaude}$</div></foreignObject>
+  <foreignObject x="20" y="187.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{statiivi}$</div></foreignObject>
 </svg>
 
 Päätä itse tilavuudet, lämpötilat ja mittauspisteiden määrä, mutta mieti ainakin näitä:

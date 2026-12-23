@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Kosmologia kvanttifysiikan ja ydinfysiikan sovelluksena. Galaksin punasiirtymä $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ saadaan vedyn tutuista spektriviivoista. Pienellä punasiirtymällä nopeus on $v = cz$. Hubblen ja Lemaîtren laki on $v = H_0\\,d$, ja opiskelija sovittaa sen itse simulaation galakseihin. Maailmankaikkeuden iän arvio on $\\tfrac{1}{H_0}$. Kosminen taustasäteily syntyi, kun atomit syntyivät. Alkuräjähdyksen fuusio tuotti ytimiä ja heliumin osuuden, ja tähtien alkuaineet selitetään sidosenergiakäyrällä. Pimeä aine ja pimeä energia ovat avoimia kysymyksiä.",
+  "contribution": "Kosmologia kvanttifysiikan ja ydinfysiikan sovelluksena. Galaksin punasiirtymä $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$ saadaan vedyn tutuista spektriviivoista. Pienellä punasiirtymällä nopeus on $v = cz$. Hubblen ja Lemaîtren laki on $v = H_0\\,d$, ja opiskelija sovittaa sen itse simulaation galakseihin. Syventävänä asiana arvioidaan maailmankaikkeuden ikä: $\\tfrac{1}{H_0}$. Kosminen taustasäteily syntyi, kun atomit syntyivät. Alkuräjähdyksen fuusio tuotti ytimiä ja heliumin osuuden, ja tähtien alkuaineet selitetään sidosenergiakäyrällä. Pimeä aine ja pimeä energia ovat avoimia kysymyksiä.",
   "learn": [
     "laskemaan galaksin punasiirtymän, etääntymisnopeuden ja etäisyyden Hubblen ja Lemaîtren lailla.",
     "selittämään, mitä galaksien punasiirtymä ja kosminen taustasäteily kertovat varhaisesta maailmankaikkeudesta.",
@@ -37,7 +37,7 @@
         },
         {
           "text": "Vetyatomin elektroni absorboi fotonin aina, kun fotonin energia riittää ionisointiin.",
-          "feedback": "Ionisoiva fotoni voi olla minkä energinen tahansa. Siksi se ei tuottaisi kapeita viivoja. Viivat syntyvät siirtymistä energiatasolta toiselle. Fotonin energian on oltava täsmälleen tasojen energioiden erotus (luku *Spektrit paljastavat atomin energiatasot*)."
+          "feedback": "Ionisoivalla fotonilla voi olla mikä tahansa riittävän suuri energia. Siksi se ei tuottaisi kapeita viivoja. Viivat syntyvät siirtymistä energiatasolta toiselle. Fotonin energian on oltava täsmälleen tasojen energioiden erotus (luku *Spektrit paljastavat atomin energiatasot*)."
         },
         {
           "text": "Vetykaasun väri määrää, mitkä aallonpituudet jäävät pois valon spektristä.",
@@ -270,30 +270,30 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Siirrä: kalsiumin viiva",
-      "prompt": "Galaksien spektreissä näkyy vedyn lisäksi myös muiden alkuaineiden viivoja. Kalsiumionin violetin K-viivan aallonpituus laboratoriossa on $393{,}4\\,\\text{nm}$. Galaksijoukon galaksien valossa viiva näkyy aallonpituudella $401{,}3\\,\\text{nm}$. Kuinka kaukana galaksijoukko on, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$? Anna vastaus megaparsekeina.",
-      "answer": 86.0,
+      "prompt": "Galaksien spektreissä näkyy vedyn lisäksi myös muiden alkuaineiden viivoja. Kalsiumionin violetin K-viivan aallonpituus laboratoriossa on $393{,}4\\,\\text{nm}$. Galaksijoukon galaksien valossa viiva näkyy aallonpituudella $417{,}0\\,\\text{nm}$. Kuinka kaukana galaksijoukko on, kun $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$? Anna vastaus megaparsekeina.",
+      "answer": 256.9,
       "unit": "Mpc",
       "tolerance": 0.01,
       "hints": [
         "Mikä suure kertoo, kuinka paljon viiva on siirtynyt verrattuna omaan aallonpituuteensa? Tarvitset siihen laboratorion aallonpituuden.",
         "Punasiirtymästä saat nopeuden $v = cz$. Hubblen ja Lemaîtren laista $v = H_0\\,d$ saat etäisyyden.",
-        "Siirtymä on $\\Delta\\lambda = 7{,}9\\,\\text{nm}$, joten $z = \\tfrac{7{,}9\\,\\text{nm}}{393{,}4\\,\\text{nm}} = 0{,}020081$."
+        "Siirtymä on $\\Delta\\lambda = 23{,}6\\,\\text{nm}$, joten $z = \\tfrac{23{,}6\\,\\text{nm}}{393{,}4\\,\\text{nm}} = 0{,}059990$."
       ],
       "mistakes": [
         {
-          "value": 84.3,
-          "feedback": "Jaoit siirtymän galaksin valosta mitatulla aallonpituudella $401{,}3\\,\\text{nm}$. Punasiirtymä lasketaan suhteessa laboratorion aallonpituuteen: $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$, missä $\\lambda_0 = 393{,}4\\,\\text{nm}$."
+          "value": 242.4,
+          "feedback": "Jaoit siirtymän galaksin valosta mitatulla aallonpituudella $417{,}0\\,\\text{nm}$. Punasiirtymä lasketaan suhteessa laboratorion aallonpituuteen: $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$, missä $\\lambda_0 = 393{,}4\\,\\text{nm}$."
         },
         {
-          "value": 86000,
+          "value": 256900,
           "feedback": "Käytit valon nopeutta metreinä sekunnissa. Hubblen vakio on yksikössä $\\tfrac{\\text{km/s}}{\\text{Mpc}}$, joten nopeuden pitää olla kilometreinä sekunnissa: $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$."
         },
         {
-          "value": 6020,
+          "value": 17985,
           "feedback": "Tämä on galaksijoukon etääntymisnopeus kilometreinä sekunnissa. Etäisyys saadaan jakamalla nopeus Hubblen vakiolla: $d = \\tfrac{v}{H_0}$."
         }
       ],
-      "solution": "**Annettu:** kalsiumin K-viiva laboratoriossa $\\lambda_0 = 393{,}4\\,\\text{nm}$ ja galaksijoukon valossa $\\lambda = 401{,}3\\,\\text{nm}$, $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$, $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$\n\n**Kysytty:** galaksijoukon etäisyys $d$ megaparsekeina\n\n**Periaate:** Punasiirtymä on sama alkuaineen jokaiselle viivalle. Siksi myös kalsiumin viivasta saadaan $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$. Punasiirtymä on pieni, joten nopeus on $v = cz$. Hubblen ja Lemaîtren lain mukaan etäisyys on nopeus jaettuna Hubblen vakiolla.\n\n**Kaava:** $z = \\dfrac{\\lambda - \\lambda_0}{\\lambda_0}$, $v = cz$ ja $v = H_0\\,d$, joten $d = \\dfrac{c\\,(\\lambda - \\lambda_0)}{H_0\\,\\lambda_0}$\n\n**Muunnokset:** Niitä ei tarvita. Nanometrit supistuvat punasiirtymästä. Valon nopeus on kilometreinä sekunnissa, joten kilometrit sekunnissa supistuvat ja etäisyys saadaan megaparsekeina.\n\n**Sijoitus:** $z = \\dfrac{401{,}3\\,\\text{nm} - 393{,}4\\,\\text{nm}}{393{,}4\\,\\text{nm}} = \\dfrac{7{,}9\\,\\text{nm}}{393{,}4\\,\\text{nm}} = 0{,}020081$, $v = 2{,}998 \\cdot 10^{5}\\,\\text{km/s} \\cdot 0{,}020081 = 6020\\,\\text{km/s}$ ja $d = \\dfrac{6020\\,\\text{km/s}}{70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}} = 86{,}0\\,\\text{Mpc}$\n\n**Vastaus:** $86\\,\\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska siirtymä $7{,}9\\,\\text{nm}$ ja Hubblen vakio $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla.\n\n**Järkevyys:** Siirtymä on noin $2\\,\\%$ aallonpituudesta. Nopeus on siis noin $2\\,\\%$ valon nopeudesta eli $6000\\,\\text{km/s}$, ja $6000 : 70 \\approx 86$. Etäisyys on samaa suuruusluokkaa kuin esimerkiksi Coma-galaksijoukon etäisyys. Se on noin $100\\,\\text{Mpc}$."
+      "solution": "**Annettu:** kalsiumin K-viiva laboratoriossa $\\lambda_0 = 393{,}4\\,\\text{nm}$ ja galaksijoukon valossa $\\lambda = 417{,}0\\,\\text{nm}$, $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$, $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$\n\n**Kysytty:** galaksijoukon etäisyys $d$ megaparsekeina\n\n**Periaate:** Punasiirtymä on sama alkuaineen jokaiselle viivalle. Siksi myös kalsiumin viivasta saadaan $z = \\tfrac{\\Delta\\lambda}{\\lambda_0}$. Punasiirtymä on pieni, joten nopeus on $v = cz$. Hubblen ja Lemaîtren lain mukaan etäisyys on nopeus jaettuna Hubblen vakiolla.\n\n**Kaava:** $z = \\dfrac{\\lambda - \\lambda_0}{\\lambda_0}$, $v = cz$ ja $v = H_0\\,d$, joten $d = \\dfrac{c\\,(\\lambda - \\lambda_0)}{H_0\\,\\lambda_0}$\n\n**Muunnokset:** Niitä ei tarvita. Nanometrit supistuvat punasiirtymästä. Valon nopeus on kilometreinä sekunnissa, joten kilometrit sekunnissa supistuvat ja etäisyys saadaan megaparsekeina.\n\n**Sijoitus:** $z = \\dfrac{417{,}0\\,\\text{nm} - 393{,}4\\,\\text{nm}}{393{,}4\\,\\text{nm}} = \\dfrac{23{,}6\\,\\text{nm}}{393{,}4\\,\\text{nm}} = 0{,}059990$, $v = 2{,}998 \\cdot 10^{5}\\,\\text{km/s} \\cdot 0{,}059990 = 17\\,985\\,\\text{km/s}$ ja $d = \\dfrac{17\\,985\\,\\text{km/s}}{70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}} = 256{,}9\\,\\text{Mpc}$\n\n**Vastaus:** $260\\,\\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska Hubblen vakio $70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla.\n\n**Järkevyys:** Siirtymä on noin $6\\,\\%$ aallonpituudesta. Nopeus on siis noin $6\\,\\%$ valon nopeudesta eli $18\\,000\\,\\text{km/s}$, ja $18\\,000 : 70 \\approx 260$. Coma-galaksijoukko on noin $100\\,\\text{Mpc}$:n päässä. Tämä galaksijoukko on noin kaksi ja puoli kertaa niin kaukana."
     },
     {
       "id": "harjoitukset",

@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 34221b9358bcd6e0
+CONTENT-HASH: 4038c3c08e9ad9ed
 
 ## Blocking
 None.
 
 ## Polish
-1. fy1-k3 c (5 p, Part 2 "basic"): explaining why the relative uncertainty of the meeting place is more than twice that of the speed (head start and closing speed both change) is above basic level. The extreme-value calculation (2 p) and the interval (1 p) are fair. Consider letting the explanation criterion accept "the result depends on the speed in two places".
-2. Part 2 core: a student choosing k4 + k5 meets no graph from data and no s = vt, which docs/exam-guidelines.md asks a free choice to avoid. Part 1 h and both Part 3 tasks do cover graphs, so the exam as a whole is balanced.
-3. fy1-k5 c: the interval comes from the volume readings only. The mass uncertainty (96 g, two figures) is ignored. Name that assumption in the solution's Answer step, because "brass narrowly outside" rests on it.
-4. fy1-k7 c: the uncertainty is only 1 mm/500, while the points scatter about 1 mm around the line. The solution is acceptable, but a one-line note ("the reading uncertainty only") would stop a stronger student from doubting it.
-5. fy1-k1 a: the 10^2 distractor reasoning ("the nucleus fills a considerable part") is not a recognisable error. Better to name the 10^10 distractor as a mix-up with the ratio of the atom's size to the nucleus's mass or charge.
+- fy1-k7 b "must the line pass through the origin" faintly hints at a's zero-error detection. A student who, after a, answers "ideally yes, but a zero error would give an intercept" should clearly get the b point.
+- fy1-k7 a: the pressing criterion is tagged `math` (self-assessment then points to the maths skill); `experiment` fits. The common mistakes have nothing on a.
+- fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
+- Other audit points stand: k5 c gives no clear yes or no on brass; k5 b and c differ on copper; some calculations lack a reasonableness point; k6 d names the model.
 
 ## Checked
-- The structure is 10 x 2 p, 4 tasks of 15 p (choose 2) and 2 tasks of 20 p (choose 1). Max 70 p, 120 min, a realistic workload.
-- Part 1 tests understanding: graph reading, unit and dimension, order of magnitude, precision, uncertainty overlap, a misconception about heavier balls and a density ranking. The distractors are real errors: nano/micro, position read as velocity, unconverted volumes.
-- Part 2 holds a graph from data (k2, k3), uncertainty (k3, k4, k5), explanation (k4, k2 d) and the linear and uniform-motion models.
-- Part 3: k6 is data analysis plus an evaluation of extrapolation, k7 is experimental design plus a density link. The two differ in kind, the first part is accessible, and the formulas are not named, though "model of part b" and "free-fall acceleration" guide k6 a little.
-- Rubrics sum to the part points, the criteria are observable and propagated errors are allowed. Solutions follow the 7-step form, symbols first, with real "Common mistakes".
-- Numbers match answers.py (k3 643 s and 2057 m, k4 1.42 and 0.03, k5 7.68 with 7.11–8.35, k6 9.67 and 42, k7 102 and 784).
-- English is clear and uses terms consistent with the course, and the figure descriptions are translated. The k1 h figure description does not give the answer away.
-- Hash checked at the start: 34221b9358bcd6e0.
+- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review. Read all of fy1-k7 (stem, parts a-d, rubric) and its solution.
+- The earlier blocking finding (b disclosing a) is resolved: b's stacks, graph and fit give away neither the air effect nor the error kinds; only the faint origin hint remains.
+- a discloses no answer to b: the zero-of-zero-sheets justification and the graph still need doing. Checked the data: free and origin fits both give 102 um/sheet with intercept 0.
+- Other polish carries over unchanged from the previous delta.
+- Second delta (commit 224bbdd230): k7 a model answer and criterion 1 now classify the air error as systematic, and criterion 4 accepts another justified way. The earlier polish on the air error's kind is resolved; no new disclosure or finding.
+- practice.py hash 4038c3c08e9ad9ed.

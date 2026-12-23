@@ -158,9 +158,9 @@ Lähde 1 on hallitustenvälisen ilmastopaneelin IPCC:n arviointiraportin liite, 
 Lähde 2 on energiayhtiön verkkosivu, jolla yhtiö esittelee tuulipuistojaan. Sen tarkoitus on kertoa asiakkaille yhtiön tuotannosta ja markkinoida sitä. Siksi sivu kertoo tuulivoiman eduista eikä välttämättä kerro, miten luku on laskettu.
 
 ### b)
-**Kysytty:** lähteiden julkaisuaika, aineiston ajanjakso sekä luvut suureineen ja yksiköineen samassa yksikössä
+**Kysytty:** lähteiden julkaisuaika, aineiston ajanjakso sekä luvut suureineen ja yksikköineen samassa yksikössä
 **Periaate:** Julkaisuaika ja aineiston ajanjakso ovat eri asioita: uusi julkaisu voi käyttää vanhaa aineistoa. Tuotantotavat ja niiden laitteet muuttuvat, joten eri vuosien luvut voivat erota jo siksi. Lukuja voi verrata vain, kun ne ovat samaa suuretta ja samassa yksikössä. Päästökertoimen yksiköt muunnetaan toisikseen, kun sekä massan että energian etuliitteet muunnetaan.
-**Mallivastaus:** *Rakenne.* Kummastakin lähteestä julkaisuvuosi ja aineiston vuodet, luku suureineen ja yksiköineen ja tarvittaessa muunnos samaan yksikköön.
+**Mallivastaus:** *Rakenne.* Kummastakin lähteestä julkaisuvuosi ja aineiston vuodet, luku suureineen ja yksikköineen ja tarvittaessa muunnos samaan yksikköön.
 
 *Esimerkki.* Lähde 1 on julkaistu vuonna 2014, ja se kokoaa sitä ennen julkaistuja tutkimuksia. Lähde 2 on päivitetty viime vuonna, mutta se ei kerro, miltä vuodelta luku on.
 

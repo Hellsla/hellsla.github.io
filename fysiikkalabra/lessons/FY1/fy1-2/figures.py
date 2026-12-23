@@ -183,8 +183,40 @@ def cyclist():
     for y in (214, 236, 258): f.add(f'<line x1="{140}" y1="{y}" x2="{192}" y2="{y}" stroke="#ffffff" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>')
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import COLD_LIGHT, HEAT_LIGHT, INK, MUTED
 
-FIGURES = {"hero": hero, "quantity": quantity, "prefixes": prefixes, "conversion": conversion, "ruler-read": ruler_read,
+
+def km2():
+    f = _fl.Fig("d1-km2", 600, "Kaavakuva: neliö, jonka sivu on 1 km eli 1000 m, on jaettu ruutuihin, joiden sivu on 1 m. "
+            "Yhdessä rivissä on 1000 ruutua ja rivejä on 1000, joten ruutuja on 1000 · 1000 = 1 000 000 = 10^6 eli "
+            "1 km² = 10^6 m². Kuva ei ole mittakaavassa: ruutuja näytetään vain muutama.")
+    x0, y0, s = 120, 80, 400
+    xs = [x0, x0 + 56, x0 + 112, x0 + 168, x0 + s - 56, x0 + s]
+    ys = [y0, y0 + 56, y0 + 112, y0 + 168, y0 + s - 56, y0 + s]
+    f.rect(x0, y0, s, s, "#eef5f9")
+    f.rect(x0, y0, s, 56, COLD_LIGHT)                       # one row
+    f.rect(x0, y0, 56, 56, HEAT_LIGHT)                      # one square metre
+    for x in xs[1:-1]: f.line(x, y0, x, y0 + s, MUTED, 1.5)
+    for y in ys[1:-1]: f.line(x0, y, x0 + s, y, MUTED, 1.5)
+    f.rect(x0, y0, s, s, "none", INK, 3)
+    for x, y in ((x0 + 256, y0 + 28), (x0 + 256, y0 + 140)): f.tex(x, y, r"\cdots", "middle")
+    for x in (x0 + 28, x0 + 140): f.tex(x, y0 + 256, r"\vdots", "middle")
+    f.tex(x0 + 256, y0 + 256, r"\ddots", "middle")
+    f.tex(x0 + 28, y0 + 28, r"1\,\text{m}^2", "middle", size=24)
+    # sides
+    f.arrow(x0 + 160, 50, x0 + 1, 50, INK, 2, 13); f.arrow(x0 + 240, 50, x0 + s - 1, 50, INK, 2, 13)
+    f.tex(x0 + 200, 50, r"1000\,\text{m}", "middle")
+    f.arrow(80, 232, 80, y0 + 1, INK, 2, 13); f.arrow(80, 328, 80, y0 + s - 1, INK, 2, 13)
+    f.tex(80, 280, r"1000\,\text{m}", "middle")
+    f.tex(x0 + s / 2, 510, r"1000\ \text{ruutua rivissä},\ 1000\ \text{riviä}", "middle")
+    f.tex(x0 + s / 2, 558, r"1000 \cdot 1000 = 10^{6}\ \text{ruutua}", "middle", size=30)
+    return f.svg()
+
+
+FIGURES = {"km2": km2, "hero": hero, "quantity": quantity, "prefixes": prefixes, "conversion": conversion, "ruler-read": ruler_read,
            "tap-bucket": tap_bucket, "cyclist": cyclist}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {

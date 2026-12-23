@@ -1,31 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 18840f3bc3f94960
+CONTENT-HASH: 35372f1dff82afd6
 
 ## Blocking
 None.
 
 ## Polish
-- k2 d, Periaate: "kun nopeus on kohtisuorassa kenttään" attaches the condition to the wrong claim (carried over). The magnetic force is always perpendicular to both; v ⊥ B is what makes the path a circle.
-- k7 c, Hyväksytään myös: could accept uncertainties combined in quadrature (2.6 %); same conclusion.
-- k2 a: the task says Δ(r²) ≈ 2rΔr, the model answer writes "=". Use ≈ in both.
-- k1 d: "magneettivuon Φ muutos ajan funktiona näkyy kuvassa" can be read as a graph of ΔΦ; "Kuvassa on magneettivuo Φ ajan funktiona" is exact (carried over).
-- k3 d: "vastus [saisi] lämpöä" could be "vastuksen sisäenergia kasvaisi" (carried over).
+- k2 d, Periaate: "kohtisuorassa sekä nopeutta että kenttää vastaan, kun nopeus on kohtisuorassa kenttään" ties the condition to the wrong claim (carried over). The force is always perpendicular to both; v ⊥ B makes the path a circle.
+- k2 a, Mallivastaus: Δ(r²) = 2rΔr is written as exact; the task now correctly has "≈" (carried over).
+- k7 c: the accepted quadrature alternative stands only in the rubric detail, not under *Hyväksytään myös* (carried over).
 
 ## Checked
-- Own script from the task data agrees with answers.py, tasks.json and solutions.md:
-  - k1: d 0.08 V; i 73.7°.
-  - k2: 1.739e11 C/kg; extreme slopes 1.690e-5 and 1.859e-5 m²/V, so ±0.084e11 C/kg.
-  - k3: 0.30 V, 0.50 A, 0.060 N, 0.15 W = I²R.
-  - k4: 40 Hz, 12.37 V, 0.0516 T, 2788 turns, 3.72 A.
-  - k5: 3.327, 3.347, 3.321 µm; ±27, 12, 6 nm; k = 6.
-  - k6: 1.728 MW (14.4 %), 57.1 kW (0.48 %); 500 turns; 334 175 €/a; 8.98 a (9.67 a with transformer losses).
-  - k7: b = 2.758e-3 m K, 4.8 % low; T against 1/λ gives slope b; 9.47 µm; 5269 K.
-- k7 c, new sum: 0.0346 at 2200 K and 0.0330 at 3000 K, so "3–3.5 %" and "3.5 %" are right. 4.8 % is still larger and all five products λT are low, so "probably systematic" stands. Solution and rubric agree.
-- k2 a, new hint Δ(r²) ≈ 2rΔr: right for Δr much smaller than r; matches rubric, solution and drawn bars.
-- Terms: magneettivuon tiheys, hilavakio and kuori are used throughout; no old form is left. The added explanation of hilavakio (distance between two adjacent slits) is right.
-- Against the Finnish exam: same points, correct options, answers, tolerances and criteria.
-- Rubric points sum to each part; criteria ask only what the task gives.
-- Osa 1: exactly one correct option per item, distractors wrong, explanations right.
-- Lenz direction, energy argument, emissivity shift, thin film and scope are in order.
-- Figures checked from source, not on a rendered page.
-- practice.py check: OK. Hash 18840f3bc3f94960 at start and end.
+- Delta review: the diff of tasks.json and solutions.md from 79fb969f2e. Tasks the diff does not touch were not recomputed.
+- k7 c, uncertainty now a sum: 50/T + 15/λ recomputed for all five points gives 3.3–3.5 % (3.5 % at 2200 K, as in the solution); quadrature 2.3–2.6 %, as in the rubric. The deviation 4.8 % exceeds both, so the "systematic" conclusion holds. All five products λT (2.73–2.78·10⁻³ m·K) lie below 2.898·10⁻³ m·K.
+- k2 a, the given rule Δ(r²) ≈ 2rΔr is right to first order; bars ±0.076–0.132·10⁻³ m² recomputed. The rubric now asks only what the task gives.
+- k2, common error on the uncertainty agrees with part c (1.68 and 1.85·10¹¹ C/kg, ±0.08·10¹¹). The moved figure labels still name the right points: the line gives 1.42 at 80 V and 4.30 at 240 V.
+- k1 e and k1 f: rewording leaves exactly one correct option; "lineaarinen" is the right term.
+- k1 i, "kuori" for the cladding is used throughout the item and its solution; critical angle 73.7°, only the 76° option is right.
+- "Magneettivuon tiheys" (k2, k3, k4) and "hilavakio" (k5) replace the old terms everywhere in both files; the definition of d is correct. Recomputed: k3 a 0.30 V, k4 b 0.0516 T, k5 d = 3.327, 3.347, 3.321 µm (±27, 12, 6 nm), mean 3.33 µm, k_max 6.
+- Numbers of tasks.json and solutions.md (figures excluded), correct options, answers and points equal the Finnish exam's (script); rubric points add up. practice.py check: OK, 120 points.
+- Hash 35372f1dff82afd6 at the start and the end.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f7c887067ef7229c
-SCOPE: delta added-exercise from 5c5e2726a63ff9d8 base 7c23a78e2fbb
+CONTENT-HASH: da6069ed30c39677
 
 ## Blocking
-
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta (answers, comments, numbers): fy4-9-L2-10 vaihtoehdon palaute lähteestä ja avoin ratkaisu kuvasta fy4-9-open-exercises-L2-1280-13 (1280 px): Vastaus, Perustelu ja Järkevyys (yhdeksänkertainen paino, 620 N) ehjät, yksiköt LaTeXina, ei leikkautumista; ei kuvia.
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the added "tulee" sentence, Kysytty c) and Vastaus with "lattialle jäävän pallon". The Järkevyys wording was read from the diff.
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

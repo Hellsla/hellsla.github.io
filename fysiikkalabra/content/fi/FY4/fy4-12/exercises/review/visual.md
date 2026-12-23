@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0e7961781cc75498
+CONTENT-HASH: ab69c82a12f3f6af
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md Kaava lines — "..., joten ..., joten ..." chains repeat "joten"; optional smoother "ja".
+(none)
 
 ## Checked
-- fy4-12-open-exercises-L2-1280-5.png (graph meeting-time task): Kaava x = x0 + vt, then s = xB − xA, solved for t, display cards aligned; Sijoitus now with (−2,0 m/s) in parentheses, reads correctly; nothing clipped.
-- Other changed Kaava and Sijoitus lines read in the diff (same numbers, signs and units; the substitution follows the last symbolic form).
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the two reworded task sentences (pysäytysviiva, hetki t = 0) and the Vastaus with t = 8,7 s.
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

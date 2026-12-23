@@ -26,7 +26,7 @@
 **Conversions:** The distance is in metres and the time in seconds, so the result comes out directly in $\text{m/s}$.
 **Substitution:** $v = \dfrac{1.50\,\text{m}}{3.6\,\text{s}} = 0.4167\,\text{m/s}$
 **Answer:** $0.42\,\text{m/s}$, two significant figures like the time $3.6\,\text{s}$.
-**Reasonableness:** The result is of the order of an ordinary toy car, less than a third of walking pace ($1.4\,\text{m/s}$). Rough check: $0.4\,\text{m/s} \cdot 3.6\,\text{s} \approx 1.4\,\text{m}$, which is close to the distance $1.5\,\text{m}$.
+**Reasonableness:** The result is of the order of the speed of an ordinary toy car, less than a third of walking pace ($1.4\,\text{m/s}$). Rough check: $0.4\,\text{m/s} \cdot 3.6\,\text{s} \approx 1.4\,\text{m}$, which is close to the distance $1.5\,\text{m}$.
 
 ## fy1-8-L1-04
 **Given:** five measurements $24.1\,\text{cm}$, $24.4\,\text{cm}$, $24.0\,\text{cm}$, $24.3\,\text{cm}$ and $24.2\,\text{cm}$
@@ -69,14 +69,14 @@
 **Reasonableness:** In a two-second measurement, the timing uncertainty $0.20\,\text{s}$ is a tenth of the total time. The result is twice a limit of, for example, $5\,\%$, which is why the short distance is a poor choice.
 
 ## fy1-8-L2-03
-**Given:** points $(t_1, s_1) = (2.0\,\text{s}, 90\,\text{cm})$ and $(t_2, s_2) = (8.0\,\text{s}, 342\,\text{cm})$
+**Given:** points $(t_1, s_1) = (2.0\,\text{s}, 110\,\text{cm})$ and $(t_2, s_2) = (8.0\,\text{s}, 362\,\text{cm})$
 **Find:** the speed $v$ in $\text{m/s}$
 **Principle:** The motion is uniform, so the distance changes steadily with time, and the speed is the ratio of the change in distance to the change in time, that is, the slope between two points.
 **Formula:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ &= \dfrac{s_2 - s_1}{t_2 - t_1} \end{aligned}$$
-**Conversions:** Convert the distances to metres: $90\,\text{cm} = 0.90\,\text{m}$ and $342\,\text{cm} = 3.42\,\text{m}$.
-**Substitution:** $v = \dfrac{3.42\,\text{m} - 0.90\,\text{m}}{8.0\,\text{s} - 2.0\,\text{s}} = \dfrac{2.52\,\text{m}}{6.0\,\text{s}} = 0.42\,\text{m/s}$
+**Conversions:** Convert the distances to metres: $110\,\text{cm} = 1.10\,\text{m}$ and $362\,\text{cm} = 3.62\,\text{m}$.
+**Substitution:** $v = \dfrac{3.62\,\text{m} - 1.10\,\text{m}}{8.0\,\text{s} - 2.0\,\text{s}} = \dfrac{2.52\,\text{m}}{6.0\,\text{s}} = 0.42\,\text{m/s}$
 **Answer:** $0.42\,\text{m/s}$, two significant figures, because the time difference $6.0\,\text{s}$ is given with two figures.
-**Reasonableness:** Between the points $6.0\,\text{s}$ has passed and the distance has grown by just under three metres, so the speed is about $\tfrac{2.5\,\text{m}}{6\,\text{s}} \approx 0.4\,\text{m/s}$. The line crosses the distance axis at $s_0 = 0.90\,\text{m} - 0.42\,\text{m/s} \cdot 2.0\,\text{s} \approx 0.06\,\text{m}$, so it passes almost through the origin.
+**Reasonableness:** Between the points $6.0\,\text{s}$ has passed and the distance has grown by just under three metres, so the speed is about $\tfrac{2.5\,\text{m}}{6\,\text{s}} \approx 0.4\,\text{m/s}$. The line crosses the distance axis at $s_0 = 1.10\,\text{m} - 0.42\,\text{m/s} \cdot 2.0\,\text{s} = 0.26\,\text{m}$, so it does not pass through the origin, and the speed must not be calculated from the ratio $s_2 : t_2$.
 
 ## fy1-8-L2-04
 **Given:** speed predicted by the hypothesis $v_\text{pred} = 0.500\,\text{m/s}$, measured speed $v_\text{meas} = 0.420\,\text{m/s}$
@@ -128,9 +128,9 @@ The amount of water and the size of the sugar cube are controlled, that is, they
 ## fy1-8-L1-07
 **Find:** which of the questions presented is a good research question.
 **Principle:** A good research question is precise and can be answered by measuring. It names one variable that is changed and one quantity that is measured, and the experiment can be done with the equipment available.
-**Model answer:** A good question is “How does the length of the pendulum string affect the length of the period?” The length of the string can be changed, the period can be measured, and the other factors can be kept the same.
+**Model answer:** A good question is “How does the length of the pendulum string affect the period?” The length of the string can be changed, the period can be measured, and the other factors can be kept the same.
 
-The questions “What is a pendulum like?” and “Why does a pendulum swing at all?” are too vague or too broad for one experiment.
+The questions “What is a pendulum like and what parts is it made of?” and “Why does a pendulum swing back and forth at all?” are too vague or too broad for one experiment.
 
 The question “Is a pendulum nice?” does not concern a measurable quantity.
 
@@ -205,14 +205,14 @@ An experiment is not said to prove a hypothesis for certain, and the sentence �
 
 The data does not support the claim “the hypothesis was correct”, because the difference $0.04\,\text{s}$ is as large as the uncertainty $0.04\,\text{s}$ and the intervals overlap; a smaller mean alone is not enough.
 
-The claim “there were few errors” does not hold either: the hand-timing uncertainty is a multiple of the difference.
+The claim “there were few errors” does not hold either: the hand-timing uncertainty is several times as large as the difference.
 
 The claim “the experiment went well” is too strong, because the experiment could not show a difference.
 
 Better sentences: “The difference of the means $0.04\,\text{s}$ is as large as the uncertainty $0.04\,\text{s}$, so the data does not show a difference in the travel times of the balls; however, this does not prove that mass has no effect.”
 
 and “The hand-timing uncertainty $0.15\,\text{s}$ is about $3.8$ times the difference, so in future a photogate should be used and the number of repeats increased.”
-**Reasonableness:** When the uncertainty of the hand stopwatch is a multiple of the measured difference, a small difference ($0.04\,\text{s}$, about $1.3\,\%$ of the time) does not stand out reliably from the measurement error. The conclusion “no difference can be shown” is therefore suitably cautious. No deviating measurement was removed and the hypothesis was not declared certain.
+**Reasonableness:** When the uncertainty of the hand stopwatch is several times as large as the measured difference, a small difference ($0.04\,\text{s}$, about $1.3\,\%$ of the time) does not stand out reliably from the measurement error. The conclusion “no difference can be shown” is therefore suitably cautious. No deviating measurement was removed and the hypothesis was not declared certain.
 
 ## fy1-8-L3-05
 **Given:** temperatures of the preliminary experiment in the glass container: $80.0\,{}^\circ\text{C}$ at $0.0\,\text{min}$ and $74.0\,{}^\circ\text{C}$ at $3.0\,\text{min}$; uncertainty of the fall $\Delta T_\text{fall} = 1.0\,\text{K}$, largest allowed relative uncertainty $\varepsilon_\text{max} = 5.0\,\%$

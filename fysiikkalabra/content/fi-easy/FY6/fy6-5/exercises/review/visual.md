@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bbbe38eac621ebce
+CONTENT-HASH: 5755ce36733da7da
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- [Minor] L3-05 feedback: "kuormaa, joka on R₂:n rinnalla" uses a plain Unicode subscript; write "$R_2$:n rinnalla".
 
 ## Checked
-- Delta round 1: the diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, symbols, formulas or figures changed.
-- Opened (content/fi-easy/FY6/fy6-5/review/shots/): fy6-5-open-exercises-L2-1280-5 (task 5-13, now "Kolme vastusta, …"), -6 (its solution).
-- Both changed texts read correctly with a capital first letter; the series-circuit text ("Sarjapiirissä …") was read in the diff only. Table and solution layout intact.
-- Hash re-run at the end: unchanged.
+Delta review: own 390 px captures from preview/fi-easy of the changed task cards (L1-08, L2-02, L3-01, L3-03, L3-05), feedback triggered; opened solutions where solutions.md changed; the packet's diffs.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

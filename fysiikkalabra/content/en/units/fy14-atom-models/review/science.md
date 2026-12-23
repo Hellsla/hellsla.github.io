@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 78a054c0ea3a0bab
+CONTENT-HASH: a2b0efc94908058d
 
 ## Blocking
 None.
 
 ## Polish
-- "Weaker lines below 400 nanometres are not drawn" is only in the figure's aria-label; a sighted student does not see it.
+None.
 
 ## Checked
-Delta f811d9ee..HEAD.
-- "One in 8000 from a platinum reflector": en.wikipedia.org (Rutherford scattering experiments) says the same; unit.md, both feedbacks, teacher.md and unit.json agree.
-- Balmer lines computed in air: 656.3, 486.1, 434.1, 410.2 nm drawn; 397.0, 388.9 and 383.5 nm also fall on the 380–720 nm scale, so the new aria text is right. "Four visible lines" elsewhere does not contradict it.
-- Visible photon 1.7–3.3 eV (750 and 380 nm); 1240/656.3 = 1.889 eV is inside it, at the red end.
-- Gold ratio 144 pm / 7 fm ≈ 20 000 now agrees with the nucleus unit's range.
-- Outside the delta, still open from the audit: A7 (absorption "only if exactly the difference" leaves out ionisation).
-- Delta 42feddc1..HEAD (C2). `check` question 1 now says "from a platinum reflector", as unit.md, the feedbacks and teacher.md do. The correct option and the three distractors are unaffected.
+Delta review: only the changes since the previous PASS (`git diff origin/main`) and the text around them; not a full review. The page was not opened in a browser.
+
+Absorption rule (`unit.md:80`, `inquiry.json:327`): a jump between bound levels needs the exact difference; ionisation from n = 1 needs at least 13.6 eV. It agrees with the choices 10.2 (correct), 2.0, 11.0 and 12.5 eV, all below 13.6 eV. The first version of line 327 had double-escaped LaTeX; the corrected line was read again and its formulas pass KaTeX. The `{}\cdot` edits change no value.

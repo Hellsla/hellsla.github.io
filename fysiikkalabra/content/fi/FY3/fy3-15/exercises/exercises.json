@@ -114,7 +114,7 @@
       "level": 2,
       "core": true,
       "text": "Turvetta polttavan lauhdevoimalaitoksen polttoaineteho on $300\\,\\text{MW}$. Kattilan hyötysuhde on 0,880, höyrykierron (turbiini ja lauhdutin) 0,420 ja generaattorin 0,980. Kuinka suuri on laitoksen sähköteho? Anna vastaus megawatteina.",
-      "answer": 109,
+      "answer": 108.6624,
       "unit": "MW",
       "tolerance": 0.02
     },
@@ -170,7 +170,7 @@
           ],
           [
             "2022",
-            "2500",
+            "2550",
             "800",
             "1410"
           ],
@@ -291,7 +291,7 @@
         {
           "text": "$10^{3}\\,\\text{t}$",
           "correct": true,
-          "feedback": "Oikein: polttoaineteho on $P_\\text{o} = \\tfrac{P_\\text{s}}{\\eta} = 500\\,\\text{MW}$, kun $P_\\text{s} = 200\\,\\text{MW}$ ja $\\eta = 0{,}400$. Vuorokaudessa energiaa kuluu $E = P_\\text{o}t \\approx 4{,}3 \\cdot 10^{13}\\,\\text{J}$, kun $t = 86\\,400\\,\\text{s}$. Hiiltä kuluu $m = \\tfrac{E}{H}$ eli noin $1{,}7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. Luku on lähempänä lukua $10^{3}\\,\\text{t}$ kuin lukua $10^{4}\\,\\text{t}$, sekä lineaarisesti että kymmenpotenssien suhteen."
+          "feedback": "Oikein: polttoaineteho on $P_\\text{o} = \\tfrac{P_\\text{s}}{\\eta} = 500\\,\\text{MW}$, kun $P_\\text{s} = 200\\,\\text{MW}$ ja $\\eta = 0{,}400$. Vuorokaudessa energiaa kuluu $E = P_\\text{o}t \\approx 4{,}3 \\cdot 10^{13}\\,\\text{J}$, kun $t = 86\\,400\\,\\text{s}$. Hiiltä kuluu $m = \\tfrac{E}{H}$ eli noin $1{,}7 \\cdot 10^{6}\\,\\text{kg} \\approx 1700\\,\\text{t}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\\,\\text{t}$."
         },
         {
           "text": "$10^{4}\\,\\text{t}$",
@@ -319,7 +319,7 @@
         },
         {
           "text": "Tulos $1{,}7 \\cdot 10^{6}\\,\\text{kg}$ on suuruusluokaltaan $10^{7}\\,\\text{kg}$, koska luku pyöristetään aina ylöspäin.",
-          "feedback": "Pyöristetään lähimpään kymmenpotenssiin, ei ylöspäin. Kerroin $1{,}7$ on lähempänä lukua $1$ kuin lukua $10$, joten suuruusluokka on $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
+          "feedback": "Seuraava suurempi kymmenpotenssi valitaan vain, kun kerroin on yli $3$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{6}\\,\\text{kg} = 10^{3}\\,\\text{t}$."
         }
       ]
     }
