@@ -4,19 +4,19 @@
 // F = γ m1 m2 / r² on each body, towards the other (Newton III: F1 = F2); the accelerations a1 = F/m1 = γ m2/r² and
 // a2 = F/m2 = γ m1/r². The bodies are shown at one instant (they are not animated: at these accelerations they would
 // move at most about 0,3 mm in a minute), so there is no speed control. The forces (red) start at the bodies, the accelerations
-// (orange) are below them. Each colour has one fixed scale for all masses and distances (the longest arrow: 10 t and 10 t at
-// 2,0 m), a bar at the top right shows it, and a very small value is drawn as the shortest arrow. Under the picture a graph of
+// (orange) are below them. The force scale is fixed for one experiment and chosen
+// from its largest force (see draw), the acceleration scale is fixed everywhere; a bar at the top right shows each. Under the picture a graph of
 // F against r collects a point for every distance visited at the current masses (cleared when a mass changes or by the button).
 // simState: m1, m2 (t), r (m), F1, F2 (µN), a1, a2 (nm/s²), Fr2 (µN·m²), npts, uF (µN per bar), uA (nm/s² per bar).
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
-  const GAMMA = 6.674e-11, RHO = 3000, PPM = 40, BAR = 50, LMAX = 130, FMAX = 175;
+  const GAMMA = 6.674e-11, RHO = 3000, PPM = 40, BAR = 50, LONG = 120, FMAX = 175;
   const RED = [201, 42, 42], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], RULEC = [227, 220, 203];
   const WIDE = { H: 400, x1: 105, yS1: 16, yS2: 38, yF1: 40, yF2: 66, cy: 122, yA1: 178, yA2: 200, yR: 222, gTop: 236,
                  gx0: 70, gy0: 368, gy1: 274, gx1: 470 };
   const NARROW = { H: 720, x1: 105, yS1: 24, yS2: 60, yF1: 104, yF2: 146, cy: 214, yA1: 298, yA2: 338, yR: 378, gTop: 406,
                    gx0: 96, gy0: 652, gy1: 460, gx1: 470 };
-  let L = WIDE, narrow = false, laid = false, labels = [], pts = new Map(), massKey = '';
+  let L = WIDE, narrow = false, laid = false, labels = [], pts = new Map(), massKey = '', zoomed = false;
   let slM1, slM2, slR, lM1, lM2, lR, readout;
 
   const model = () => {
@@ -30,7 +30,7 @@ new p5((p) => {
     p.createCanvas(600, 400).parent('sim-root');
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
-    const bC = p.createButton(__('tyhjenna')).parent(controls); bC.elt.addEventListener('click', () => pts.clear());
+    const bC = p.createButton(__('tyhjenna')).parent(controls); bC.elt.addEventListener('click', () => { pts.clear(); zoomed = false; });
     const l1 = p.createElement('label').parent(controls); lM1 = p.createSpan('').parent(l1); slM1 = p.createSlider(1, 10, 10, 1).parent(l1);
     const l2 = p.createElement('label').parent(controls); lM2 = p.createSpan('').parent(l2); slM2 = p.createSlider(1, 10, 2, 1).parent(l2);
     const l3 = p.createElement('label').parent(controls); lR = p.createSpan('').parent(l3); slR = p.createSlider(2, 10, 4, 0.5).parent(l3);
@@ -42,7 +42,7 @@ new p5((p) => {
     window.addEventListener('resize', () => p.redraw());
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { m1: { input: slM1.elt, unit: 't' }, m2: { input: slM2.elt, unit: 't' }, r: { input: slR.elt, unit: 'm' } },
-      reset: () => { slM1.value(10); slM2.value(2); slR.value(4); pts.clear(); },
+      reset: () => { slM1.value(10); slM2.value(2); slR.value(4); pts.clear(); zoomed = false; },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
@@ -60,8 +60,15 @@ new p5((p) => {
     lR.html(__('etaisyys', { r: tx(M.r, 1) }));
     readout.html(__('lukemat', { F1: sig(M.F1), F2: sig(M.F2), a1: sig(M.a1), a2: sig(M.a2) }));
     const fh = Math.round((narrow ? 15 : 13) * k), U = narrow ? 1.6 : 1;
-    // fixed scales: the longest arrows are those of two 10 t boulders at r = 2,0 m
-    const F10 = GAMMA * 1e4 * 1e4 / 4, kF = FMAX / (F10 * 1e6), kA = LMAX / (F10 / 1e4 * 1e9);   // px per µN, px per nm/s²
+    // force scale: fixed for one experiment, chosen from its largest force, so that arrow is LONG px long. Experiment 1 (m1, r
+    // locked) reaches m2 = 10 t; experiment 2 (m1, m2 locked) reaches r = 2 m. In free use the scale starts from the load pair
+    // (10 t and 2 t at 2 m) and only ever zooms out, once, when an arrow would not fit; reset and the clear button start over.
+    // Accelerations have one scale everywhere.
+    const top = (m1, m2, r) => GAMMA * m1 * 1e3 * m2 * 1e3 / (r * r) * 1e6;   // µN
+    const l1 = slM1.elt.disabled, l2 = slM2.elt.disabled, lr = slR.elt.disabled;
+    if (M.F1 * LONG / top(10, 2, 2) > FMAX) zoomed = true;
+    const ref = l1 && lr ? top(M.m1, 10, M.r) : l1 && l2 ? top(M.m1, M.m2, 2) : top(10, zoomed ? 10 : 2, 2);
+    const kF = LONG / ref, kA = LONG / (GAMMA * 1e4 / 4 * 1e9);   // px per µN, px per nm/s²
     const uF = unit(kF), uA = unit(kA);
     window.simState = state(M, null, uF, uA);
     labels = [];
@@ -136,8 +143,6 @@ new p5((p) => {
     const sR = `$r = ${tx(M.r, 1)}\\,\\text{m}$`; p.textSize(fh); const wR = p.textWidth(sR) + 10 * U;
     p.noStroke(); p.fill(31, 41, 51); p.rect((x1 + x2) / 2 - wR / 2, L.yR - fh * 0.7, wR, fh * 1.3, 3);
     lab(sR, (x1 + x2) / 2, L.yR + fh * 0.35, 'c', fh, [255, 255, 255]);
-    // the true lengths are kept (one fixed scale): a stub this short is said in words at the top left
-    if (LF1 < 12) lab(__('lyhyet'), 8, L.yS1 + fh * 0.3, 'l', fh * 0.85, [255, 168, 168]);
     // the scales at the top right: a bar and what it stands for
     scaleBar(L.yS1, RED, `$${num(uF)}\\,\\mu\\text{N}$`, uF * kF, fh, U);
     scaleBar(L.yS2, ORANGE, `$${num(uA)}\\,\\text{nm/s}^2$`, uA * kA, fh, U);
@@ -165,7 +170,8 @@ new p5((p) => {
     p.stroke(200, 206, 214); p.strokeWeight(1.2); p.drawingContext.setLineDash([3, 4]); p.line(x, yFrom, x, yTo); p.drawingContext.setLineDash([]);
   }
   function arrow(xa, ya, xb, yb, col, w, H, open) {                       // forces solid with a filled head, accelerations thin and open
-    const dx = xb - xa, len = Math.abs(dx), s = Math.sign(dx) || 1, h = Math.min(H, open ? len * 0.8 : len);
+    const dx = xb - xa, len = Math.abs(dx), s = Math.sign(dx) || 1, h = Math.min(H, len * 0.55);   // the head shrinks with the shaft
+    w = Math.min(w, Math.max(1.5, len * 0.4));
     const DK = [14, 20, 32, 200];                                         // a dark rim keeps the arrow clear over the stars
     if (open) {
       for (const [c2, w2] of [[DK, w + 2.6], [col, w]]) { p.stroke(...c2); p.strokeWeight(w2); p.line(xa, ya, xb, yb); p.line(xb, yb, xb - s * h, yb - h * 0.55); p.line(xb, yb, xb - s * h, yb + h * 0.55); }

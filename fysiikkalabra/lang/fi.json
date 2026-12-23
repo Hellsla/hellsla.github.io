@@ -1754,7 +1754,6 @@
       "massa2": "Massa $m_2 = {{m}}\\,\\text{t}$",
       "etaisyys": "Etäisyys $r = {{r}}\\,\\text{m}$",
       "selite": "Punaiset nuolet ovat gravitaatiovoimia, oranssit kiihtyvyyksiä. Pallot ovat mittakaavassa.",
-      "lyhyet": "Voimanuolet ovat hyvin lyhyitä.",
       "lukemat": "$F_1 = {{F1}}\\,\\mu\\text{N}$, $F_2 = {{F2}}\\,\\mu\\text{N}$<br>$a_1 = {{a1}}\\,\\text{nm/s}^2$, $a_2 = {{a2}}\\,\\text{nm/s}^2$"
     },
     "fy5-9": {
