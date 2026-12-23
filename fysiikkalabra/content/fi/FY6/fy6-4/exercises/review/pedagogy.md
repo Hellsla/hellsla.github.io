@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 43cd3baad13c0746
-SCOPE: delta numbers from f3db54128b103065 base e000744
+CONTENT-HASH: c49bc92dd233de63
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- L3 E12 Kaava: `R_sarja = R_a + R_b` is now stated without the `U = RI` step; add `U = (R_a + R_b) I` and `U = R I` (carried over, not blocking).
-- Heater task (I_rinnan / I_sarja): the step from `I = U/R` to `R_sarja / R_rinnan` is still not written out (carried over).
+- fy6-4/exercises/exercises.json:149 — "lampulla, LEDillä tai diodilla" in L2-02, a lamp task — "Mikä osa jännitteestä on jo lampulla?"
 
 ## Checked
-- Diff only removes the bare $\Sigma U = 0$ / $\Sigma I = 0$ labels from Kaava rows (all solutions); each row now starts at the plain statement ($I = I_1 + I_2$, $U = U_1 + U_2$, $R_\text{sarja} = R_a + R_b$), so the chapter no longer uses Kirchhoff notation before it is taught: the earlier Polish on this is resolved.
-- Aligned rows (`&=`) stay consistent: every step still follows from the previous one, and the Periaate lines state the same rule in words.
-- No answer, number or figure value changed; the figure tasks (task-parallel, task-mixed) are untouched and still give all values.
-- Levels, task wording, Finnish and phone captures are unchanged from the passed version.
+- Read in full: the exercise brief's set, all 22 tasks in exercises.json and all of solutions.md, with the figure list.
+- Levels 8 + 9 + 5 rise in demand; multiple choice has misconception-based distractors and mistake feedback.
+- Figure tasks give the needed values without the answer; solutions are complete and followable.
+- Delta since the last passing report: L1-03 rounds 0,85 to 0,9 and gets 1,6 A; easy to follow.
+- Seen as renders (390 px): task-mixed, siirto-mixed. Not opened: the page captures.

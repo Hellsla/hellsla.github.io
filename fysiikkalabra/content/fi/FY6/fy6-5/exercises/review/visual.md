@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5dc0b31be3d8ead4
+CONTENT-HASH: 8ead52ac2ddde5bd
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] exercises.json fy6-5-L3-05 — 'R₂' is a Unicode subscript outside KaTeX (untouched text) — write `$R_2$`.
 
 ## Checked
-- Delta only: prefix "Esimerkkiaineisto: " removed, first letter capitalised. Opened fy6-5-open-exercises-L2-1280-5 (L2-05 three resistors); text reads naturally, layout (cards, tables, formulas, answer fields) intact, no clipping or overflow.
-- Source diff read for the changed tasks; no numbers, units or formulas changed.
+- Delta. fy6-5/task-lamps (fy6-5-L3-03): 12 V source, 20 Ω, two parallel 60 Ω lamps, junction and 0 V point match the task and do not show the answer; labels legible at both widths.
+- Own captures of the built preview (fi), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
+- Rebuilt preview: fy6-5-L3-04 task and solution at 390 px; recaptured review/shots open-exercises-L3-1280-5, -6. Points M and N shown throughout; rows wrap without clipping.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

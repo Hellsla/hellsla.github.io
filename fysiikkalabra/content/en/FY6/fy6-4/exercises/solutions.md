@@ -26,7 +26,7 @@
 **Conversions:** Not needed, all the currents are in amperes.
 **Substitution:** $I = 0.20\,\text{A} + 0.45\,\text{A} + 0.85\,\text{A} = 1.50\,\text{A}$
 **Answer:** $1.50\,\text{A}$, to the nearest hundredth of an ampere like all the terms.
-**Reasonableness:** The current leaving the battery is greater than any of the branch currents, because each lamp is a route of its own. With rounded numbers $$\begin{aligned} &0.2\,\text{A} + 0.5\,\text{A} + 0.8\,\text{A} \\ &= 1.5\,\text{A} \end{aligned}$$.
+**Reasonableness:** The current leaving the battery is greater than any of the branch currents, because each lamp is a route of its own. With rounded numbers $$\begin{aligned} &0.2\,\text{A} + 0.5\,\text{A} + 0.9\,\text{A} \\ &= 1.6\,\text{A} \end{aligned}$$, close to the result $1.50\,\text{A}$.
 
 ## fy6-4-L1-04
 **Given:** lamps in series, battery voltage $U = 4.5\,\text{V}$, voltage of the first lamp $U_1 = 1.8\,\text{V}$
@@ -114,12 +114,12 @@ The resistors $R_2$ and $R_3$ are between the same two branching points, that is
 **Reasonableness:** In the parallel connection the full $230\,\text{V}$ is across each resistor, in the series connection only half. So the current of each resistor is doubled, and there are two branches: altogether four times the current. A larger current means a higher heating power, as the settings of the heater promise.
 
 ## fy6-4-L3-03
-**Given:** total resistance of the series connection $R_\text{s} = 250\,\Omega$, of the parallel connection $R_\text{r} = 60\,\Omega$
+**Given:** total resistance of the series connection $R_\text{s} = 250\,\Omega$, of the parallel connection $R_\text{p} = 60\,\Omega$
 **Find:** the resistance of the larger resistor
 **Principle:** In a series connection the resistances add up, and the total resistance of a parallel connection is the product of the resistances divided by their sum. The two equations give the sum and the product of the resistances, and these determine the resistors.
-**Formula:** $$\begin{aligned} R_\text{s} &= R_1 + R_2 \\ \dfrac{1}{R_\text{r}} &= \dfrac{R_1 + R_2}{R_1 R_2} \\ R_1 R_2 &= R_\text{r} R_\text{s} \\ R_1 (R_\text{s} - R_1) &= R_\text{r} R_\text{s} \\ R_1^2 - R_\text{s} R_1 &= -R_\text{r} R_\text{s} \\ R_1 &= \dfrac{R_\text{s} \pm \sqrt{R_\text{s}^2 - 4 R_\text{r} R_\text{s}}}{2} \end{aligned}$$
+**Formula:** $$\begin{aligned} R_\text{s} &= R_1 + R_2 \\ \dfrac{1}{R_\text{p}} &= \dfrac{R_1 + R_2}{R_1 R_2} \\ R_1 R_2 &= R_\text{p} R_\text{s} \\ R_1 (R_\text{s} - R_1) &= R_\text{p} R_\text{s} \\ R_1^2 - R_\text{s} R_1 &= -R_\text{p} R_\text{s} \\ R_1 &= \dfrac{R_\text{s} \pm \sqrt{R_\text{s}^2 - 4 R_\text{p} R_\text{s}}}{2} \end{aligned}$$
 **Conversions:** Not needed, both resistances are in ohms.
-**Substitution:** $R_\text{r} R_\text{s} = 60\,\Omega \cdot 250\,\Omega = 15\,000\,\Omega^2$ and $$\begin{aligned} &R_\text{s}^2 - 4 R_\text{r} R_\text{s} \\ &= 62\,500\,\Omega^2 - 60\,000\,\Omega^2 \\ &= 2500\,\Omega^2 \end{aligned}$$, whose square root is $50\,\Omega$. So $R_1 = \dfrac{250\,\Omega \pm 50\,\Omega}{2}$, so $R_1 = 150\,\Omega$ or $R_1 = 100\,\Omega$
+**Substitution:** $R_\text{p} R_\text{s} = 60\,\Omega \cdot 250\,\Omega = 15\,000\,\Omega^2$ and $$\begin{aligned} &R_\text{s}^2 - 4 R_\text{p} R_\text{s} \\ &= 62\,500\,\Omega^2 - 60\,000\,\Omega^2 \\ &= 2500\,\Omega^2 \end{aligned}$$, whose square root is $50\,\Omega$. So $R_1 = \dfrac{250\,\Omega \pm 50\,\Omega}{2}$, so $R_1 = 150\,\Omega$ or $R_1 = 100\,\Omega$
 **Answer:** $150\,\Omega$; the other resistor is $100\,\Omega$. Two significant figures like the value $60\,\Omega$; the data are taken as exact, because the difference $62\,500 - 60\,000$ under the root is small and the result is sensitive to the last digit of the data.
 **Reasonableness:** Check: $150\,\Omega + 100\,\Omega = 250\,\Omega$ and $\dfrac{150\,\Omega \cdot 100\,\Omega}{250\,\Omega} = 60\,\Omega$. The result of the parallel connection is smaller than the smaller resistor, $100\,\Omega$, as it should be.
 

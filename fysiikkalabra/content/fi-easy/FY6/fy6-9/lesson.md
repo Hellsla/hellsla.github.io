@@ -81,12 +81,12 @@ Akku ladataan kytkemällä laturin plusnapa akun plusnapaan ja miinusnapa miinus
   <foreignObject x="197" y="105" width="100" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$0{,}50\,\text{A}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy6/ev-battery-cells.webp" alt="Rivissä suuria, litteitä akkukennoja. Kennon päissä on navat. Kyljessä lukee 60Ah."><figcaption>Sähköauton akun kennoja. Yhden kennon kapasiteetti on $60\,\text{Ah}$. Jännite on noin $3{,}7\,\text{V}$. Silloin yhdessä kennossa on energiaa noin $3{,}7\,\text{V} \cdot 60\,\text{Ah} \approx 220\,\text{Wh}$. Auton akussa on kymmeniä kennoja.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy6/ev-battery-cells.webp" alt="Rivissä suuria, litteitä akkukennoja. Kennon päissä on navat. Kyljessä lukee 60Ah."><figcaption>Sähköauton akun kennoja. Yhden kennon kapasiteetti on $60\,\text{Ah}$. Nimellisjännite on noin $3{,}7\,\text{V}$. Silloin yhdessä kennossa on energiaa noin $3{,}7\,\text{V} \cdot 60\,\text{Ah} \approx 220\,\text{Wh}$. Auton akussa on kymmeniä kennoja.</figcaption></figure>
 
 ### Varaus ei yksin kerro energiaa
 Jännite kertoo, kuinka paljon energiaa yhtä varausyksikköä kohti muuttuu muodosta toiseen (luku *Virtapiiri, sähkövirta ja jännite*). Akun energia on siksi jännite kertaa varaus. Sen yksikkö on wattitunti: $1\,\text{V} \cdot 1\,\text{Ah} = 1\,\text{Wh} = 3600\,\text{J}$. Jännitteenä käytetään akkuun merkittyä **nimellisjännitettä**. Se on akun keskimääräinen jännite purkautumisen aikana. Tässä luvussa energiaa merkitään $W$:llä, koska $E$ on lähdejännite.
 
-Puhelimen akun kapasiteetti on $5000\,\text{mAh}$ ja nimellisjännite $3{,}85\,\text{V}$. Se varastoi energiaa $3{,}85\,\text{V} \cdot 5{,}0\,\text{Ah} \approx 19{,}3\,\text{Wh}$. Eri jännitteisiä akkuja voi verrata vain energian avulla. Samalla ampeerituntimäärällä $12\,\text{V}$:n akkuun mahtuu yli kolme kertaa niin paljon energiaa kuin $3{,}7\,\text{V}$:n akkuun.
+Puhelimen akun kapasiteetti on $5000\,\text{mAh}$ ja nimellisjännite $3{,}85\,\text{V}$. Se varastoi energiaa $3{,}85\,\text{V} \cdot 5{,}0\,\text{Ah} \approx 19{,}3\,\text{Wh}$. Erijännitteisiä akkuja voi verrata vain energian avulla. Samalla ampeerituntimäärällä $12\,\text{V}$:n akkuun mahtuu yli kolme kertaa niin paljon energiaa kuin $3{,}7\,\text{V}$:n akkuun.
 
 ### Miksi lataus hidastuu lopussa
 Akun lähdejännite ei ole vakio. Se kasvaa, kun akku latautuu. Latausvirtaa ajaa laturin jännitteen ja akun lähdejännitteen erotus. Kun lähdejännite kasvaa, virta pienenee. Tämä on luvun yksinkertaistettu virtapiirin malli. Todellisen litiumioniakun latausta ohjaa elektroniikka. Latauksen alussa virta voidaan pitää likimain vakiona. Akun jännitteellä on sallittu yläraja eli suurin sallittu arvo. Kun jännite saavuttaa ylärajan, ohjaus pitää jännitteen vakiona, ja latausvirta pienenee vähitellen. Siksi viimeisten prosenttien lataaminen vie enemmän aikaa. Lopuksi ohjauspiiri katkaisee virran. Akku myös lämpenee latauksessa, koska virta kulkee sen sisäisen resistanssin läpi.
@@ -100,7 +100,7 @@ missä $Q$ on varaus (Ah tai C), $I$ virta (A) ja $t$ aika (h tai s).
 
 Akkuun varastoitunut energia:
 ```kaavat
-sähkökentän tekemä työ :: W = U Q
+akun energia :: W = U Q
 ```
 missä $W$ on energia (Wh tai J), $U$ akun nimellisjännite (V) ja $Q$ akun kapasiteetti (Ah tai C).
 
@@ -236,7 +236,7 @@ hyötysuhde :: \eta = \frac{W_\text{akku}}{W_\text{lat}}
 ```
 missä $W_\text{akku}$ on akkuun kemiallisena energiana varastoitunut energia (Wh) ja $W_\text{lat}$ laturin antama energia (Wh).
 
-Hyötysuhde on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei päädy hyötykäyttöön. Latauksessa näin käy aina, koska virta lämmittää resistansseja $R$ ja $R_\text{s}$. Kuvassa akku, jonka kapasiteetti on $2{,}0\,\text{Ah}$, ladataan tyhjästä täyteen $4{,}5\,\text{V}$:n laturilla. Laturi antaa $9{,}0\,\text{Wh}$, ja akkuun varastoituu $7{,}6\,\text{Wh}$. Hyötysuhde on siis noin $84\,\%$. Mitä suurempi laturin jännite on akun lähdejännitteeseen verrattuna, sitä suurempi on virta ja sitä nopeampi lataus. Silloin myös suurempi osa energiasta muuttuu sisäenergiaksi.
+Hyötysuhde on enintään $100\,\%$. Todellisissa laitteissa se jää usein alle $100\,\%$, koska osa otetusta energiasta ei päädy hyötykäyttöön. Latauksessa näin käy aina, koska virta lämmittää resistansseja $R$ ja $R_\text{s}$. Kuvassa akku, jonka kapasiteetti on $2{,}0\,\text{Ah}$, ladataan tyhjästä täyteen $4{,}5\,\text{V}$:n laturilla. Latauksen aikana akun lähdejännite kasvaa arvosta $3{,}40\,\text{V}$ arvoon $4{,}20\,\text{V}$. Se on siis keskimäärin $3{,}8\,\text{V}$. Laturi antaa $9{,}0\,\text{Wh}$, ja akkuun varastoituu $7{,}6\,\text{Wh}$. Hyötysuhde on siis noin $84\,\%$. Mitä suurempi laturin jännite on akun lähdejännitteeseen verrattuna, sitä suurempi on virta ja sitä nopeampi lataus. Silloin myös suurempi osa energiasta muuttuu sisäenergiaksi.
 
 <svg data-fig="energia" viewBox="0 0 600 340" role="img" aria-label="Energiavirtakaavio mittakaavassa: nuolten leveys on verrannollinen energiaan. Laturi antaa täydessä latauksessa tyhjästä täyteen 9,0 Wh energiaa, kun laturin jännite on 4,5 V ja akun kapasiteetti 2,0 Ah. Siitä 7,6 Wh varastoituu akkuun kemialliseksi energiaksi ja jatkaa nuolena oikealle. Alaspäin erkanee kaksi kapeaa nuolta. Laturin ja johtojen sisäenergiaksi muuttuu 1,1 Wh ja akun sisäenergiaksi 0,3 Wh. Ne siirtyvät lämpönä ympäristöön." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-9-energia.webp" x="1.2" y="2.5" width="597" height="349.5" preserveAspectRatio="none"/>

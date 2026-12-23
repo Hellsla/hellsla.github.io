@@ -1,6 +1,6 @@
 # Sovella itsenäisesti FY6 (fi): pedagogy packet
 
-Course: FY6 Sähkö, 2 op. Content hash now: 2d8bc437a6bc72e9 (python scripts/practice.py hash FY6). Reports: science=stale, pedagogy=stale, visual=stale
+Course: FY6 Sähkö, 2 op. Content hash now: c8cd574216e8a441 (python scripts/practice.py hash FY6). Reports: science=stale, pedagogy=stale, visual=stale
 
 ## Scope
 Central contents: jännite ja sähkövirta tasavirtapiireissä; resistanssi ja Ohmin laki; sähköteho ja Joulen laki; vastusten kytkennät ja Kirchhoffin lait; akut ja akun latauspiiri; Coulombin laki ja homogeeninen sähkökenttä; potentiaalienergia ja potentiaali homogeenisessa sähkökentässä; kondensaattori ja kondensaattorin energia; puolijohteet, diodi ja LED komponentteina virtapiirissä; sähköturvallisuus: sulake, suojausluokitus ja läpilyöntilujuus
@@ -20,42 +20,43 @@ Chapters (link targets, by id): fy6-1 Virtapiiri, sähkövirta ja jännite; fy6-
 - transfer: independent transfer: unfamiliar context, relevant information, choose the model and strategy without being told the formula (Mallin valinta ja soveltaminen)
 
 ## Shared criteria (lang "criteria"; use the key, add `detail` for the task's specifics)
-- graph_axes [graph]: Akseleilla ovat oikeat suureet ja yksiköt, ja asteikot ovat tasavälisiä.
-- graph_points [graph]: Jokainen mittaus on merkitty erillisenä pisteenä oikealle paikalleen.
-- graph_fit [graph]: Malli on sovitettu niihin pisteisiin, joihin se sopii, eikä pisteitä ole yhdistetty murtoviivaksi.
-- graph_read [graph]: Kulmakerroin tai muu suure on luettu kuvaajalta näkyvästi, kahdesta kaukana toisistaan olevasta suoran pisteestä.
-- equation [math]: Lähtöyhtälö on oikea, ja kysytty suure on ratkaistu siitä ennen lukuarvojen sijoittamista.
-- calculation [math]: Lukuarvot on sijoitettu yksiköineen, ja lasku on oikein.
-- units_precision [math]: Vastauksessa on oikea yksikkö ja lähtötietoja vastaava tarkkuus.
-- reasonableness [math]: Tuloksen järkevyys on arvioitu.
-- uncertainty [experiment]: Mittauksen epävarmuus on arvioitu.
-- error_sources [experiment]: Tärkeimmät virhelähteet on nimetty ja kerrottu, miten ne vaikuttavat tulokseen.
-- assumptions [transfer]: Oletus on nimetty, ja sen vaikutus tulokseen on perusteltu.
-- conclusion [communication]: Johtopäätös vastaa kysymykseen ja perustuu aineistoon.
-- fbd_object [concept]: Kappale on valittu selvästi, ja kuvioon on piirretty vain siihen kohdistuvat voimat.
-- fbd_forces [concept]: Kaikki kappaleeseen vaikuttavat voimat ovat mukana, eikä kuviossa ole keksittyjä voimia.
-- fbd_directions [concept]: Jokainen voima osoittaa fysikaalisesti oikeaan suuntaan.
-- fbd_representation [communication]: Voimanuolet lähtevät kappaleesta järkevästä kohdasta, ja jokaisella voimalla on oma yksiselitteinen nimi.
-- fbd_magnitudes [concept]: Nuolten pituudet ovat oikeassa suhteessa, kun suuruudet tiedetään, eikä voimia ole sekoitettu komponentteihin, nopeuteen tai kiihtyvyyteen.
-- fbd_equations [math]: Liikeyhtälöt on muodostettu voimakuviosta: akselit ja positiivinen suunta on valittu, ja etumerkit ovat oikein.
+- graph_axes [graph]: Merkitsin kuvaajan kummallekin akselille suureen ja yksikön ja valitsin tasavälisen asteikon.
+- graph_points [graph]: Merkitsin jokaisen mittauksen omaksi pisteekseen oikeaan kohtaan.
+- graph_fit [graph]: Piirsin pisteisiin sopivan suoran tai käyrän enkä yhdistänyt pisteitä murtoviivaksi.
+- graph_read [graph]: Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja kirjoitin tai merkitsin pisteet näkyviin.
+- equation [math]: Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen symbolein ennen lukuarvojen sijoittamista.
+- calculation [math]: Sijoitin lukuarvot yksiköineen ja laskin tuloksen.
+- units_precision [math]: Kirjoitin vastaukseen yksikön ja pyöristin vastauksen lähtötietojen tarkkuuden mukaan.
+- reasonableness [math]: Tarkistin tuloksen järkevyyden vertaamalla sitä tuttuun arvoon tai arvioon ja kirjoitin, mitä huomasin.
+- uncertainty [experiment]: Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina) ja sanoin, mistä se tulee.
+- error_sources [experiment]: Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa.
+- assumptions [transfer]: Kirjoitin oletuksen sekä sen, miten ja miksi se vaikuttaa tulokseen.
+- conclusion [communication]: Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja jossa mainitaan aineisto tai lasku, johon se perustuu.
+- fbd_object [concept]: Nimesin kappaleen, jonka voimat piirsin, ja piirsin kuvioon vain siihen kohdistuvat voimat.
+- fbd_forces [concept]: Piirsin jokaisen kappaleeseen kohdistuvan voiman enkä piirtänyt voimia, joita ei ole.
+- fbd_directions [concept]: Piirsin jokaisen voimanuolen sen voiman suuntaan.
+- fbd_representation [communication]: Aloitin jokaisen voimanuolen kappaleesta oikeasta kohdasta ja nimesin jokaisen voiman omalla symbolilla.
+- fbd_magnitudes [concept]: Piirsin nuolten pituudet suhteessa voimien suuruuksiin, kun suuruudet tiedetään, enkä piirtänyt komponentteja, nopeutta tai kiihtyvyyttä voimina.
+- fbd_equations [math]: Valitsin akselit ja positiivisen suunnan ja kirjoitin liikeyhtälön voimakuviosta etumerkkeineen.
 
 ## Deterministic checks
 practice.py check: OK
 
 ## answers.py output
-{"fy6-s1-fit-slope": -1.1943, "fy6-s1-fit-icpt": 4.598, "fy6-s1-slope": -1.2, "fy6-s1-b-E": 4.6, "fy6-s1-b-Rs": 1.2, "fy6-s1-Ik": 3.833, "fy6-s1-c-P": 2.0, "fy6-s1-c-I": 0.5, "fy6-s1-c-Pbatt": 0.3, "fy6-s1-c-osuus": 13.04, "fy6-s1-c-U": 4.0, "fy6-s1-d-dRs": 0.08, "fy6-s1-d-maxres": 0.02, "fy6-s2-RA": 6.0, "fy6-s2-RB": 12.0, "fy6-s2-Rp": 4.0, "fy6-s2-Rtot": 4.8, "fy6-s2-a": 2.5, "fy6-s2-a-UL": 10.0, "fy6-s2-b": 16.667, "fy6-s2-b-PB": 8.333, "fy6-s2-b-Pc": 5.0, "fy6-s2-b-Pbatt": 30.0, "fy6-s2-b-eff": 0.8333, "fy6-s2-c-I": 1.7647, "fy6-s2-c-UA": 10.5882, "fy6-s2-c-PA": 18.685, "fy6-s2-c-Pc": 2.491, "fy6-s2-c-Ucable": 1.412, "fy6-s2-c-Ucable0": 2.0, "fy6-s2-RC": 4.0, "fy6-s2-d-Rp": 2.0, "fy6-s2-d": 4.2857, "fy6-s2-d-UL": 8.571, "fy6-s2-d-PC": 18.367, "fy6-s2-d-Pc": 14.694, "fy6-s3-a-E": 300000, "fy6-s3-a": 1.8e-07, "fy6-s3-a-G": 3.924e-09, "fy6-s3-a-ratio": 45.87, "fy6-s3-a-Eair": 0.1, "fy6-s3-a-acc": 450.0, "fy6-s3-b": 13.416, "fy6-s3-b-W": 3.6e-08, "fy6-s3-b-Wg": 7.848e-10, "fy6-s3-c-Ek": 5e-09, "fy6-s3-c-share": 0.1389, "fy6-s3-c-rest": 3.1e-08, "fy6-s3-d": 3.2356799999999993e-09, "fy6-s3-d-vsF": 0.018, "fy6-s3-d-vsG": 0.825, "fy6-s4-a": 14.85, "fy6-s4-b-E": 6.864, "fy6-s4-b-Eb": 7.986, "fy6-s4-b-share": 46.22, "fy6-s4-c": 26.4, "fy6-s4-c-dQ": 26.4, "fy6-s4-c-P": 6864.0, "fy6-s4-Qa": 0.099, "fy6-s4-d-I": 0.3}
+{"fy6-s1-fit-slope": -1.1943, "fy6-s1-fit-icpt": 4.598, "fy6-s1-slope": -1.2, "fy6-s1-b-E": 4.6, "fy6-s1-b-Rs": 1.2, "fy6-s1-Ik": 3.833, "fy6-s1-c-P": 2.0, "fy6-s1-c-I": 0.5, "fy6-s1-c-Pbatt": 0.3, "fy6-s1-c-osuus": 13.04, "fy6-s1-c-U": 4.0, "fy6-s1-d-dRs": 0.08, "fy6-s1-d-maxres": 0.02, "fy6-s2-RA": 6.0, "fy6-s2-RB": 12.0, "fy6-s2-Rp": 4.0, "fy6-s2-Rtot": 4.8, "fy6-s2-a": 2.5, "fy6-s2-a-UL": 10.0, "fy6-s2-b": 16.667, "fy6-s2-b-PB": 8.333, "fy6-s2-b-Pc": 5.0, "fy6-s2-b-Pbatt": 30.0, "fy6-s2-b-eff": 0.8333, "fy6-s2-c-I": 1.7647, "fy6-s2-c-UA": 10.5882, "fy6-s2-c-PA": 18.685, "fy6-s2-c-Pc": 2.491, "fy6-s2-c-Ucable": 1.412, "fy6-s2-c-Ucable0": 2.0, "fy6-s2-RC": 4.0, "fy6-s2-d-Rp": 2.0, "fy6-s2-d": 4.2857, "fy6-s2-d-UL": 8.571, "fy6-s2-d-PC": 18.367, "fy6-s2-d-Pc": 14.694, "fy6-s3-a-E": 300000, "fy6-s3-a": 1.8e-07, "fy6-s3-a-G": 3.924e-09, "fy6-s3-a-ratio": 45.87, "fy6-s3-a-Eair": 0.1, "fy6-s3-a-acc": 450.0, "fy6-s3-b": 13.416, "fy6-s3-b-W": 3.6e-08, "fy6-s3-b-Wg": 7.848e-10, "fy6-s3-c-Ek": 5e-09, "fy6-s3-c-share": 0.1389, "fy6-s3-c-rest": 3.1e-08, "fy6-s3-d": 3.2356799999999993e-09, "fy6-s3-d-vsF": 0.018, "fy6-s3-d-vsG": 0.825, "fy6-s4-a": 14.85, "fy6-s4-b-W": 6.864, "fy6-s4-b-Eb": 7.986, "fy6-s4-b-share": 46.22, "fy6-s4-c": 26.4, "fy6-s4-c-dQ": 26.4, "fy6-s4-c-P": 6864.0, "fy6-s4-Qa": 0.099, "fy6-s4-d-I": 0.3}
 
 ## Your job
-Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer.md, "Sovella itsenäisesti"). Write content/fi/FY6/sovella/review/pedagogy.md: line 1 `VERDICT: PASS|FAIL`, line 2 `CONTENT-HASH: 2d8bc437a6bc72e9`, then Blocking, Polish, Checked (under 400 words).
+Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer.md, "Sovella itsenäisesti"). Write content/fi/FY6/sovella/review/pedagogy.md: line 1 `VERDICT: PASS|FAIL`, line 2 `CONTENT-HASH: c8cd574216e8a441`, then Blocking, Polish, Checked (under 400 words).
 
 ## content/fi/FY6/sovella/tasks.json
 ```
 {
-  "intro": "Neljä tehtävää kokoaa moduulin: pariston mittauksen, virtapiirin, sähkökentän ja kondensaattorin. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi.",
+  "intro": "Neljä tehtävää kokoaa moduulin: pariston mittauksen, virtapiirin, sähkökentän ja kondensaattorin. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy6-s1",
       "title": "Taskulampun paristo",
+      "rasti": true,
       "source": "example",
       "source_note": "Mittaustulokset on laadittu tehtävää varten, mutta ne ovat samaa suuruusluokkaa kuin uuden litteän taskulamppupariston mittauksessa.",
       "text": "Oppilas tutkii uutta litteää taskulamppuparistoa, jonka kyljessä lukee $4{,}5\\,\\text{V}$. Hän kytkee paristoon säädettävän vastuksen ja ampeerimittarin sekä jännitemittarin suoraan pariston napoihin (kuva). Hän säätää vastuksesta virran ja lukee sitä vastaavan napajännitteen $U$. Mittarit näyttävät virran $0{,}01\\,\\text{A}$:n ja jännitteen $0{,}01\\,\\text{V}$:n tarkkuudella. Oppilas mittasi virran kasvavassa järjestyksessä, ja piiri oli kytkettynä kunkin lukeman ajan noin minuutin. Paristo lämpeni mittausten aikana hieman, ja jännite näytti laskevan hitaasti myös silloin, kun virtaa ei muutettu. Tätä jännitteen hidasta muutosta ajan kuluessa kutsutaan ryömimiseksi. Se ei ole sama asia kuin varauksenkuljettajien ajautumisnopeus johtimessa. Sarjan jälkeen oppilas mittasi jännitteen vielä kerran virralla $0{,}10\\,\\text{A}$: lukema oli $4{,}45\\,\\text{V}$ eli $0{,}03\\,\\text{V}$ pienempi kuin sarjan alussa.\n\nMittaustulokset (virta $I$, napajännite $U$):\n\n- $I = 0{,}10\\,\\text{A}$, $U = 4{,}48\\,\\text{V}$\n- $I = 0{,}20\\,\\text{A}$, $U = 4{,}37\\,\\text{V}$\n- $I = 0{,}30\\,\\text{A}$, $U = 4{,}22\\,\\text{V}$\n- $I = 0{,}40\\,\\text{A}$, $U = 4{,}13\\,\\text{V}$\n- $I = 0{,}50\\,\\text{A}$, $U = 3{,}99\\,\\text{V}$\n- $I = 0{,}60\\,\\text{A}$, $U = 3{,}89\\,\\text{V}$",
@@ -68,7 +69,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           "text": "Oppilas haluaa selvittää, miten pariston napajännite riippuu virrasta. Valitse paristolle sopiva malli ja esitä aineisto kuvaajana, josta mallin suureet voi lukea.",
           "criteria": [
             {
-              "text": "Mallintaa pariston ideaaliseksi jännitelähteeksi ja sen kanssa sarjassa olevaksi sisäiseksi resistanssiksi, jolloin napajännite on $U = E - R_\\text{s} I$, ja valitsee kuvaajan suureiksi $I$ ja $U$.",
+              "text": "Kirjoitin pariston mallin, jossa on jännitelähde ja sisäinen resistanssi ($U = E - R_\\text{s} I$), ja valitsin kuvaajan suureiksi $I$ ja $U$.",
               "tag": "transfer",
               "points": 1
             },
@@ -109,9 +110,10 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Määritin kulmakertoimen suoralta kahdesta kaukana toisistaan olevasta näkyviin merkitystä pisteestä tai laskimen suoran sovituksella.",
+              "tag": "graph",
               "points": 1,
-              "detail": "Kulmakerroin $\\dfrac{\\Delta U}{\\Delta I} \\approx -1{,}2\\,\\text{V/A}$ on luettu piirretyn suoran kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi $(0{,}10\\,\\text{A};\\ 4{,}48\\,\\text{V})$ ja $(0{,}60\\,\\text{A};\\ 3{,}88\\,\\text{V})$, ei vierekkäisistä mittauspisteistä."
+              "detail": "Kulmakerroin $\\tfrac{\\Delta U}{\\Delta I} \\approx -1{,}2\\,\\text{V/A}$ on luettu piirretyn suoran kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi $(0{,}10\\,\\text{A};\\ 4{,}48\\,\\text{V})$ ja $(0{,}60\\,\\text{A};\\ 3{,}88\\,\\text{V})$, ei vierekkäisistä mittauspisteistä."
             },
             {
               "key": "equation",
@@ -121,7 +123,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$R_\\text{s} = \\dfrac{0{,}60\\,\\text{V}}{0{,}50\\,\\text{A}}$ ja $E = 4{,}48\\,\\text{V} + R_\\text{s} \\cdot 0{,}10\\,\\text{A}$ tai leikkauskohta luettuna suoralta."
+              "detail": "$R_\\text{s} = \\tfrac{0{,}60\\,\\text{V}}{0{,}50\\,\\text{A}}$ ja $E = 4{,}48\\,\\text{V} + R_\\text{s} \\cdot 0{,}10\\,\\text{A}$ tai leikkauskohta luettuna suoralta. Tai: arvot suoraan sovituksesta."
             },
             {
               "key": "units_precision",
@@ -146,14 +148,14 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
               "name": "osuus",
               "value": 13,
               "unit": "%",
-              "tolerance": 0.05
+              "tolerance": 0.08
             }
           ],
           "criteria": [
             {
               "key": "equation",
               "points": 1,
-              "detail": "$I = \\dfrac{E}{R + R_\\text{s}}$, vastuksen teho $P = R I^2$ ja pariston sisällä $P_\\text{s} = R_\\text{s} I^2$; osuus on $\\dfrac{P_\\text{s}}{P + P_\\text{s}}$."
+              "detail": "$I = \\tfrac{E}{R + R_\\text{s}}$, vastuksen teho $P = R I^2$ ja pariston sisällä $P_\\text{s} = R_\\text{s} I^2$; osuus on $\\tfrac{P_\\text{s}}{P + P_\\text{s}}$."
             },
             {
               "key": "calculation",
@@ -181,17 +183,17 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Ääriviivojen kulmakertoimet poikkeavat toisistaan $\\dfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$, joten $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$ pelkän hajonnan perusteella."
+              "detail": "Jyrkimmän mahdollisen suoran kulmakerroin poikkeaa sovitetun suoran kulmakertoimesta $\\tfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$, joten $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$ pelkän hajonnan perusteella."
             },
             {
-              "text": "Ehdottaa parannuksen, joka vähentää purkautumisen vaikutusta: virrat satunnaisessa järjestyksessä, piiri kytkettynä vain lukeman ajan tai sarja toistettuna käänteisessä järjestyksessä ja tulosten vertailu.",
+              "text": "Ehdotin parannusta, joka vähentää pariston purkautumisen vaikutusta, esimerkiksi satunnaisen mittausjärjestyksen tai sarjan toistamisen käänteisessä järjestyksessä.",
               "tag": "experiment",
               "points": 1
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Arvioi ryöminnän vaikutuksen: jännite laski sarjan aikana noin $0{,}03\\,\\text{V}$, joten kulmakerroin on enintään noin $\\dfrac{0{,}03\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}06\\,\\Omega$ liian suuri. Se on samaa suuruusluokkaa kuin hajonnan $0{,}08\\,\\Omega$, joten $R_\\text{s}$ on noin $1{,}1\\ldots1{,}2\\,\\Omega$ ja arvo $1{,}2\\,\\Omega$ on pikemmin yläraja."
+              "detail": "Jännite laski sarjan aikana noin $0{,}03\\,\\text{V}$, joten kulmakerroin on enintään noin $\\tfrac{0{,}03\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}06\\,\\Omega$ liian suuri. Se on samaa suuruusluokkaa kuin hajonnan $0{,}08\\,\\Omega$, joten $R_\\text{s}$ on noin $1{,}1\\ldots1{,}2\\,\\Omega$ ja arvo $1{,}2\\,\\Omega$ on pikemmin yläraja."
             }
           ]
         }
@@ -207,6 +209,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
     {
       "id": "fy6-s2",
       "title": "Mökin pihavalot",
+      "rasti": true,
       "source": "example",
       "source_note": "Kaapelin resistanssi ja lamppujen tiedot ovat keksittyjä, mutta samaa suuruusluokkaa kuin 12 voltin mökkisähköjärjestelmässä.",
       "text": "Mökin pihavalot saavat sähkönsä $12{,}0\\,\\text{V}$:n akustosta. Akustolta lamppuihin johtaa pitkä kaapeli, jonka molempien johtimien yhteinen resistanssi on $0{,}80\\,\\Omega$. Piirissä on akuston jälkeen sulake. Kaapelin päässä on kaksi rinnan kytkettyä lamppua (kuva). Lamppu A on merkitty $12\\,\\text{V},\\ 24\\,\\text{W}$ ja lamppu B $12\\,\\text{V},\\ 12\\,\\text{W}$: merkintä kertoo tehon, kun lamppuun kytketään nimellisjännite. Oleta lamppujen resistanssit vakioiksi. Akuston sisäinen resistanssi on niin pieni, että sen voi jättää huomiotta.\n\nMuita tietoja:\n\n- sulakkeen nimellisvirta on $3{,}15\\,\\text{A}$\n- kaapeli kestää pitkäaikaisesti enintään $4{,}0\\,\\text{A}$ virran",
@@ -224,14 +227,14 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           },
           "criteria": [
             {
-              "text": "Hahmottaa piirin: kaapeli on sarjassa rinnankytkettyjen lamppujen kanssa, ja laskee lamppujen resistanssit nimellisarvoista, esimerkiksi $R = \\dfrac{U^2}{P}$: $R_\\text{A} = 6{,}0\\,\\Omega$ ja $R_\\text{B} = 12\\,\\Omega$.",
+              "text": "Käsittelin kaapelin sarjassa rinnankytkettyjen lamppujen kanssa ja laskin lamppujen resistanssit nimellisarvoista: $R_\\text{A} = 6{,}0\\,\\Omega$ ja $R_\\text{B} = 12\\,\\Omega$.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\dfrac{1}{R_\\text{r}} = \\dfrac{1}{R_\\text{A}} + \\dfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{r}$ ja $I = \\dfrac{E}{R}$ ratkaistuna ennen lukuarvoja."
+              "detail": "$\\tfrac{1}{R_\\text{r}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{r}$ ja $I = \\tfrac{E}{R}$ ratkaistuna ennen lukuarvoja."
             },
             {
               "key": "calculation",
@@ -259,12 +262,12 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "equation",
               "points": 1,
-              "detail": "Silmukkasääntö $E - R_\\text{k} I - U_\\text{L} = 0$ antaa lamppujen jännitteen $U_\\text{L} = E - R_\\text{k} I$; lampun teho $P = \\dfrac{U_\\text{L}^2}{R_\\text{A}}$."
+              "detail": "Silmukkasääntö $E - R_\\text{k} I - U_\\text{L} = 0$ antaa lamppujen jännitteen $U_\\text{L} = E - R_\\text{k} I$; lampun teho $P = \\tfrac{U_\\text{L}^2}{R_\\text{A}}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} U_\\text{L} &= 12{,}0\\,\\text{V} - 0{,}80\\,\\Omega \\cdot 2{,}5\\,\\text{A} \\\\ &= 10{,}0\\,\\text{V} \\end{aligned}$$ ja $P_\\text{A} = \\dfrac{(10{,}0\\,\\text{V})^2}{6{,}0\\,\\Omega} = 16{,}7\\,\\text{W}$."
+              "detail": "$$\\begin{aligned} U_\\text{L} &= 12{,}0\\,\\text{V} - 0{,}80\\,\\Omega \\cdot 2{,}5\\,\\text{A} \\\\ &= 10{,}0\\,\\text{V} \\end{aligned}$$ ja $P_\\text{A} = \\tfrac{(10{,}0\\,\\text{V})^2}{6{,}0\\,\\Omega} = 16{,}7\\,\\text{W}$."
             },
             {
               "key": "reasonableness",
@@ -280,24 +283,24 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           "text": "Lamppu B palaa loppuun, eikä se enää johda virtaa. Miten lampun A kirkkaus, akuston virta ja kaapelin lämpeneminen muuttuvat? Perustele, ja tarkista perustelusi laskemalla lampun A teho.",
           "criteria": [
             {
-              "text": "Päättelee, että kokonaisresistanssi kasvaa, kun toinen rinnakkainen haara poistuu, joten akuston virta pienenee: $I = \\dfrac{12{,}0\\,\\text{V}}{6{,}8\\,\\Omega} \\approx 1{,}8\\,\\text{A}$.",
+              "text": "Kirjoitin, että kokonaisresistanssi kasvaa, kun toinen haara poistuu, joten akuston virta pienenee noin $1{,}8\\,\\text{A}$:iin.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Perustelee, että pienempi virta pienentää jännitehäviötä kaapelissa ($R_\\text{k} I$ pienenee), jolloin lampulle A jää suurempi jännite ja se palaa kirkkaammin, ja että kaapeliin siirtyvä teho $R_\\text{k} I^2$ pienenee noin $5{,}0\\,\\text{W}$:sta $2{,}5\\,\\text{W}$:iin, joten kaapeli lämpenee vähemmän.",
+              "text": "Kirjoitin, että pienempi virta pienentää kaapelin jännitehäviötä, joten lamppu A saa suuremman jännitteen ja palaa kirkkaammin, ja että kaapeli lämpenee vähemmän.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Laskee lampun A tehon: $U_\\text{A} \\approx 10{,}6\\,\\text{V}$ ja $P_\\text{A} \\approx 18{,}7\\,\\text{W}$, aiemmin $16{,}7\\,\\text{W}$.",
+              "text": "Laskin lampun A uuden tehon, noin $18{,}7\\,\\text{W}$ (aiemmin $16{,}7\\,\\text{W}$).",
               "tag": "math",
               "points": 1
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Toteaa, että rinnankytketyt lamput eivät ole täysin toisistaan riippumattomia, kun kaapelilla on resistanssi: jos kaapelin resistanssi olisi nolla, lampun A kirkkaus ei muuttuisi."
+              "detail": "Lamppu A kirkastuu, virta pienenee ja kaapeli lämpenee vähemmän, koska kaapelin jännitehäviö pienenee."
             }
           ]
         },
@@ -315,20 +318,22 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "equation",
               "points": 1,
-              "detail": "Kolme rinnakkaista lamppua: $\\dfrac{1}{R_\\text{r}} = \\dfrac{1}{R_\\text{A}} + \\dfrac{1}{R_\\text{B}} + \\dfrac{1}{R_\\text{C}}$ ja $I = \\dfrac{E}{R_\\text{k} + R_\\text{r}}$."
+              "detail": "Kolme rinnakkaista lamppua: $\\tfrac{1}{R_\\text{r}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}} + \\tfrac{1}{R_\\text{C}}$ ja $I = \\tfrac{E}{R_\\text{k} + R_\\text{r}}$."
             },
             {
-              "key": "calculation",
+              "text": "Laskin lampun C resistanssin $4{,}0\\,\\Omega$ ja akustosta tulevan virran $4{,}3\\,\\text{A}$.",
+              "tag": "math",
               "points": 1,
-              "detail": "$R_\\text{C} = \\dfrac{(12\\,\\text{V})^2}{36\\,\\text{W}} = 4{,}0\\,\\Omega$, $R_\\text{r} = 2{,}0\\,\\Omega$ ja $I = \\dfrac{12{,}0\\,\\text{V}}{2{,}8\\,\\Omega} = 4{,}3\\,\\text{A}$."
+              "detail": "$R_\\text{C} = \\tfrac{(12\\,\\text{V})^2}{36\\,\\text{W}} = 4{,}0\\,\\Omega$, $R_\\text{r} = 2{,}0\\,\\Omega$ ja $I = \\tfrac{12{,}0\\,\\text{V}}{2{,}8\\,\\Omega} = 4{,}3\\,\\text{A}$."
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Virta $4{,}3\\,\\text{A}$ ylittää sulakkeen $3{,}15\\,\\text{A}$ ja kaapelin sallitun $4{,}0\\,\\text{A}$, joten sulake todennäköisesti palaa ylivirran jatkuessa ja katkaisee piirin; sulakkeen toiminta-aika on yksinkertaistettu, sillä pieni ylivirta voi kestää hetken. Sulake mitoitetaan suojaamaan heikointa osaa eli kaapelia, joten sen nimellisvirta on kaapelin sallittua virtaa pienempi."
+              "detail": "Virta $4{,}3\\,\\text{A}$ ylittää sulakkeen $3{,}15\\,\\text{A}$ ja kaapelin sallitun $4{,}0\\,\\text{A}$, joten kolmatta lamppua ei pidä kytkeä. Näin pieni ylitys ei välttämättä polta sulaketta pitkään aikaan (toiminta-aika riippuu sulakkeen tyypistä). Sulake mitoitetaan suojaamaan heikointa osaa eli kaapelia, joten sen nimellisvirta on kaapelin sallittua virtaa pienempi."
             },
             {
-              "key": "calculation",
+              "text": "Laskin lamppujen uuden jännitteen, noin $8{,}6\\,\\text{V}$.",
+              "tag": "math",
               "points": 1,
               "detail": "Lamppujen jännite on $R_\\text{r} I = 2{,}0\\,\\Omega \\cdot 4{,}3\\,\\text{A} \\approx 8{,}6\\,\\text{V}$, joten lamput palavat himmeämmin kuin $10{,}0\\,\\text{V}$:n jännitteellä."
             }
@@ -345,9 +350,10 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
     {
       "id": "fy6-s3",
       "title": "Ruiskumaalaus",
+      "rasti": true,
       "source": "example",
       "source_note": "Suuruusluokat ovat samaa luokkaa kuin teollisessa sähköstaattisessa ruiskumaalauksessa, mutta tehtävän arvot on pyöristetty ja yksinkertaistettu.",
-      "text": "Autonosa maalataan sähköstaattisella ruiskulla. Suutinlevyn potentiaali on $+60\\,\\text{kV}$ ja maadoitettu työkappale on $20\\,\\text{cm}$:n päässä. Suuttimesta lähtevät maalipisarat saavat positiivisen varauksen, ja ne kulkevat työkappaletta kohti. Oletetaan, että suutinlevyn ja työkappaleen välinen sähkökenttä on homogeeninen (kuva).\n\nYksi maalipisara:\n\n- massa $4{,}0 \\cdot 10^{-10}\\,\\text{kg}$\n- varaus $q = +6{,}0 \\cdot 10^{-13}\\,\\text{C}$\n- lähtee levossa suutinlevyltä\n\nMuita tietoja: ilman läpilyöntilujuus on noin $3\\,\\text{MV/m}$, putoamiskiihtyvyys $9{,}81\\,\\text{m/s}^2$ ja Coulombin lain vakio $k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{C}^2}$.",
+      "text": "Autonosa maalataan sähköstaattisella ruiskulla. Suutinlevyn potentiaali on $+60\\,\\text{kV}$ ja maadoitettu työkappale on $20\\,\\text{cm}$:n päässä. Suuttimesta lähtevät maalipisarat saavat positiivisen varauksen, ja ne kulkevat työkappaletta kohti. Oletetaan, että suutinlevyn ja työkappaleen välinen sähkökenttä on homogeeninen (kuva).\n\nYksi maalipisara:\n\n- massa $4{,}0 \\cdot 10^{-10}\\,\\text{kg}$\n- varaus $q = +6{,}0 \\cdot 10^{-13}\\,\\text{C}$\n- lähtee levosta suutinlevyltä\n\nMuita tietoja: ilman läpilyöntilujuus on noin $3\\,\\text{MV/m}$, putoamiskiihtyvyys $9{,}81\\,\\text{m/s}^2$ ja Coulombin lain vakio $k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{C}^2}$.",
       "figure": "fy6-sovella/fy6-s3-field",
       "parts": [
         {
@@ -364,12 +370,12 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "equation",
               "points": 1,
-              "detail": "Homogeenisessa kentässä $E = \\dfrac{U}{d}$ ja pisaraan vaikuttaa voima $F = qE$."
+              "detail": "Homogeenisessa kentässä $E = \\tfrac{U}{d}$ ja pisaraan vaikuttaa voima $F = qE$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$E = \\dfrac{60\\,000\\,\\text{V}}{0{,}20\\,\\text{m}} = 3{,}0 \\cdot 10^{5}\\,\\text{V/m}$"
+              "detail": "$E = \\tfrac{60\\,000\\,\\text{V}}{0{,}20\\,\\text{m}} = 3{,}0 \\cdot 10^{5}\\,\\text{V/m}$"
             },
             {
               "key": "units_precision",
@@ -377,9 +383,10 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
               "detail": "$F \\approx 1{,}8 \\cdot 10^{-7}\\,\\text{N}$"
             },
             {
-              "key": "reasonableness",
+              "text": "Vertasin pisaran painoa sähkövoimaan, mainitsin ilmanvastuksen ja vertasin kentän voimakkuutta ilman läpilyöntilujuuteen.",
+              "tag": "math",
               "points": 1,
-              "detail": "Paino $mg \\approx 3{,}9 \\cdot 10^{-9}\\,\\text{N}$ on vain noin $2\\,\\%$ sähkövoimasta, joten sen voi jättää huomiotta. Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny."
+              "detail": "Paino $mg \\approx 3{,}9 \\cdot 10^{-9}\\,\\text{N}$ on vain noin $2\\,\\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny."
             }
           ]
         },
@@ -395,19 +402,19 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           },
           "criteria": [
             {
-              "text": "Valitsee energiaperiaatteen: sähkökentän tekemä työ $qU$ kasvattaa pisaran liike-energiaa, kun paino ja ilmanvastus jätetään pois, ja sanoo tämän oletuksen; kentän voimakkuutta tai kiihtyvyyttä ei tarvita.",
+              "text": "Käytin energiaperiaatetta tai voiman antamaa kiihtyvyyttä ja kirjoitin oletuksen, että paino ja ilmanvastus jätetään pois.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$q U = \\dfrac{1}{2} m v^2$, josta $v = \\sqrt{\\dfrac{2 q U}{m}}$; $U$ on suutinlevyn ja työkappaleen potentiaaliero."
+              "detail": "$q U = \\tfrac{1}{2} m v^2$, josta $v = \\sqrt{\\tfrac{2 q U}{m}}$; $U$ on suutinlevyn ja työkappaleen potentiaaliero. Tai: $a = \\tfrac{F}{m}$ ja $v = \\sqrt{2ad}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} qU &= 6{,}0 \\cdot 10^{-13}\\,\\text{C} \\cdot 6{,}0 \\cdot 10^{4}\\,\\text{V} \\\\ &= 3{,}6 \\cdot 10^{-8}\\,\\text{J} \\end{aligned}$$ ja $v = \\sqrt{\\dfrac{2 \\cdot 3{,}6 \\cdot 10^{-8}\\,\\text{J}}{4{,}0 \\cdot 10^{-10}\\,\\text{kg}}}$."
+              "detail": "$$\\begin{aligned} qU &= 6{,}0 \\cdot 10^{-13}\\,\\text{C} \\cdot 6{,}0 \\cdot 10^{4}\\,\\text{V} \\\\ &= 3{,}6 \\cdot 10^{-8}\\,\\text{J} \\end{aligned}$$ ja $v = \\sqrt{\\tfrac{2 \\cdot 3{,}6 \\cdot 10^{-8}\\,\\text{J}}{4{,}0 \\cdot 10^{-10}\\,\\text{kg}}}$."
             },
             {
               "key": "units_precision",
@@ -420,27 +427,27 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           "id": "c",
           "kind": "word",
           "points": 4,
-          "text": "Mittauksessa pisaroiden osumanopeudeksi saadaan noin $5{,}0\\,\\text{m/s}$. Selitä, miksi mitattu nopeus poikkeaa b-kohdan tuloksesta, ja päättele, minne sähkökentän tekemä työ jää.",
+          "text": "Mittauksessa pisaroiden osumanopeudeksi saadaan noin $5{,}0\\,\\text{m/s}$. Selitä, miksi mitattu nopeus poikkeaa b-kohdan tuloksesta. Laske, kuinka suuri osa sähkökentän tekemästä työstä muuttuu liike-energiaksi, ja päättele, minne loput siirtyy.",
           "criteria": [
             {
-              "text": "Tunnistaa, että b-kohdan malli jätti ilmanvastuksen pois: ilma vastustaa pisaran liikettä, ja nopeuden kasvaessa ilmanvastus kasvaa, kunnes se on likimain yhtä suuri kuin sähkövoima.",
+              "text": "Kirjoitin, että b-kohdan malli jätti ilmanvastuksen pois ja että ilmanvastus kasvaa nopeuden mukana, kunnes se on likimain yhtä suuri kuin sähkövoima.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Laskee todellisen liike-energian $\\dfrac{1}{2} m v^2 = 5{,}0 \\cdot 10^{-9}\\,\\text{J}$ ja vertaa sitä kentän tekemään työhön $3{,}6 \\cdot 10^{-8}\\,\\text{J}$: se on vain noin $14\\,\\%$.",
+              "text": "Laskin todellisen liike-energian $5{,}0 \\cdot 10^{-9}\\,\\text{J}$ ja vertasin sitä kentän tekemään työhön $3{,}6 \\cdot 10^{-8}\\,\\text{J}$.",
               "tag": "math",
               "points": 1
             },
             {
-              "text": "Päättelee, että loput noin $3{,}1 \\cdot 10^{-8}\\,\\text{J}$ siirtyy ilmaan: ilman sisäenergia kasvaa ja energia siirtyy edelleen lämpönä ympäristöön. Energia ei häviä.",
+              "text": "Kirjoitin, että loput noin $3{,}1 \\cdot 10^{-8}\\,\\text{J}$ siirtyy ilmaan ja lämpönä ympäristöön.",
               "tag": "concept",
               "points": 1
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Päättelee, että b-kohdan tulos on ilmanvastuksen puuttuessa suurin mahdollinen nopeus (yläraja) ja että energia ei häviä vaan siirtyy ilmaan."
+              "detail": "b-kohdan tulos on ilmanvastuksen puuttuessa suurin mahdollinen nopeus (yläraja), eikä energia häviä vaan siirtyy ilmaan."
             }
           ]
         },
@@ -458,7 +465,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "equation",
               "points": 1,
-              "detail": "Coulombin laki pistemäisille varauksille: $F = k\\dfrac{q_1 q_2}{r^2}$."
+              "detail": "Coulombin laki pistemäisille varauksille: $F = k\\tfrac{q_1 q_2}{r^2}$."
             },
             {
               "key": "calculation",
@@ -488,6 +495,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
     {
       "id": "fy6-s4",
       "title": "Kameran salama",
+      "rasti": true,
       "source": "example",
       "source_note": "Kondensaattorin arvot ovat samaa suuruusluokkaa kuin kameran salamalaitteessa, mutta ne on valittu tehtävää varten.",
       "text": "Kameran salamalaitteessa pieni paristo lataa kondensaattorin jännitettä nostavan piirin avulla jännitteeseen $300\\,\\text{V}$. Kondensaattorin kapasitanssi on $330\\,\\mu\\text{F}$. Kun salama välähtää, kondensaattori purkautuu salamaputken kautta noin $1{,}0\\,\\text{ms}$:ssa, ja sen jännite laskee arvoon $220\\,\\text{V}$. Salamaan siirtynyt energia lähtee laitteesta valona ja lämpönä.",
@@ -506,17 +514,17 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "equation",
               "points": 1,
-              "detail": "Kondensaattorin energia $E = \\dfrac{1}{2} C U^2$."
+              "detail": "Kondensaattorin energia $W = \\tfrac{1}{2} C U^2$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Muunnos $330\\,\\mu\\text{F} = 330 \\cdot 10^{-6}\\,\\text{F}$; $E = \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (300\\,\\text{V})^2$."
+              "detail": "Muunnos $330\\,\\mu\\text{F} = 330 \\cdot 10^{-6}\\,\\text{F}$; $$\\begin{aligned} W &= \\tfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (300\\,\\text{V})^2 \\end{aligned}$$."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$E \\approx 14{,}9\\,\\text{J}$ (kolme merkitsevää numeroa)"
+              "detail": "$W \\approx 14{,}9\\,\\text{J}$ (kolme merkitsevää numeroa)"
             }
           ]
         },
@@ -527,7 +535,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           "text": "Kuinka suuri energia siirtyi salamaan? Kuinka suuri osa varastoidusta energiasta tämä on? Vertaa osuutta jännitteen suhteelliseen pienenemiseen ja selitä ero.",
           "answer": [
             {
-              "name": "E",
+              "name": "W",
               "value": 6.86,
               "unit": "J",
               "tolerance": 0.03
@@ -541,24 +549,25 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           ],
           "criteria": [
             {
-              "text": "Päättelee, että salamaan siirtynyt energia on kondensaattorin energian muutos: energiat lasketaan erikseen ennen ja jälkeen eikä jännitteen muutoksella $\\Delta U$ yksin.",
+              "text": "Laskin siirtyneen energian tai sen osuuden jännitteiden neliöiden avulla, en pelkän jännitteen muutoksen $\\Delta U$ avulla.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\Delta E = \\dfrac{1}{2} C U_1^2 - \\dfrac{1}{2} C U_2^2$"
+              "detail": "$\\Delta W = \\tfrac{1}{2} C U_1^2 - \\tfrac{1}{2} C U_2^2$ Tai: osuus $= 1 - \\left(\\tfrac{U_2}{U_1}\\right)^2$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} E_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta E &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\quad \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $$\\begin{aligned} \\Delta W &= 0{,}462 \\cdot 14{,}85\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$."
             },
             {
-              "key": "reasonableness",
+              "text": "Vertasin energian osuutta (noin $46\\,\\%$) jännitteen pienenemiseen (noin $27\\,\\%$) ja kirjoitin, että energia riippuu jännitteen neliöstä.",
+              "tag": "math",
               "points": 1,
-              "detail": "Osuus on noin $46{,}2\\,\\%$, vaikka jännite pieneni vain noin $27\\,\\%$, koska energia riippuu jännitteen neliöstä: $1 - \\left(\\dfrac{220}{300}\\right)^2 \\approx 0{,}46$."
+              "detail": "Osuus on noin $46{,}2\\,\\%$, vaikka jännite pieneni vain noin $27\\,\\%$, koska energia riippuu jännitteen neliöstä: $1 - \\left(\\tfrac{220}{300}\\right)^2 \\approx 0{,}46$."
             }
           ]
         },
@@ -566,7 +575,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Kuinka suuri on kondensaattorista salaman aikana kulkenut keskimääräinen virta?",
+          "text": "Kuinka suuri on kondensaattorista salaman aikana kulkenut keskimääräinen virta? Vertaa tulosta virtaan, jonka pieni paristo voi antaa.",
           "answer": {
             "value": 26.4,
             "unit": "A",
@@ -576,7 +585,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "equation",
               "points": 1,
-              "detail": "$I = \\dfrac{\\Delta Q}{\\Delta t}$, missä siirtynyt varaus $\\Delta Q = C\\,\\Delta U$."
+              "detail": "$I = \\tfrac{\\Delta Q}{\\Delta t}$, missä siirtynyt varaus $\\Delta Q = C\\,\\Delta U$."
             },
             {
               "key": "calculation",
@@ -586,7 +595,7 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "$I \\approx 26\\,\\text{A}$ ja keskiteho $\\dfrac{6{,}9\\,\\text{J}}{1{,}0\\,\\text{ms}} \\approx 6{,}9\\,\\text{kW}$ ovat paljon suurempia kuin pieni paristo voisi antaa näin lyhyessä pulssissa; siksi energia varastoidaan ensin kondensaattoriin."
+              "detail": "$I \\approx 26\\,\\text{A}$ ja keskiteho $\\tfrac{6{,}9\\,\\text{J}}{1{,}0\\,\\text{ms}} \\approx 6{,}9\\,\\text{kW}$ ovat paljon suurempia kuin pieni paristo voisi antaa näin lyhyessä pulssissa; siksi energia varastoidaan ensin kondensaattoriin."
             }
           ]
         },
@@ -594,27 +603,27 @@ Judge the files below as the pedagogy reviewer (.claude/agents/pedagogy-reviewer
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen, ja perustele. Arvioi laskennallisesti kehon läpi kulkevan virran suuruus kuvitteellisessa kosketustilanteessa, jossa ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Miksi laitteen turvallinen huolto ja kondensaattorin jännitteettömyyden varmistaminen kuuluvat tehtävään perehtyneelle ammattilaiselle?",
+          "text": "Salamalaitteen kondensaattori on ladattu jännitteeseen $300\\,\\text{V}$, eikä salamaa ole vielä käytetty. Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen, ja perustele. Arvioi laskennallisesti kehon läpi kulkevan virran suuruus kuvitteellisessa kosketustilanteessa, jossa ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Miksi laitteen turvallinen huolto ja kondensaattorin jännitteettömyyden varmistaminen kuuluvat tehtävään perehtyneelle ammattilaiselle?",
           "criteria": [
             {
-              "text": "Tietää, että kondensaattori säilyttää varauksensa ja energiansa, kun paristo irrotetaan: se on edelleen $300\\,\\text{V}$:ssa ja siinä on noin $15\\,\\text{J}$, vaikka laitetta syöttää pieni paristo.",
+              "text": "Kirjoitin, että kondensaattori säilyttää varauksensa ja energiansa (noin $15\\,\\text{J}$, $300\\,\\text{V}$), vaikka paristo irrotetaan.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Laskee idealisoidun arvion virrasta kehon läpi: $I = \\dfrac{U}{R} = \\dfrac{300\\,\\text{V}}{1{,}0 \\cdot 10^{3}\\,\\Omega} = 0{,}30\\,\\text{A}$, mikä on moninkertainen verrattuna muutamaan kymmeneen milliampeeriin, jotka voivat jo olla vaarallisia.",
+              "text": "Laskin virran kehon läpi, $I = \\tfrac{U}{R} = 0{,}30\\,\\text{A}$, ja vertasin sitä vaarallisena pidettävään muutamaan kymmeneen milliampeeriin.",
               "tag": "math",
               "points": 1
             },
             {
-              "text": "Perustelee, että turvallinen huolto edellyttää kondensaattorin varatun energian hallittua poistamista ja jännitteettömyyden luotettavaa varmistamista, eikä huoltoa saa yrittää ilman asianmukaista pätevyyttä ja välineitä.",
+              "text": "Kirjoitin, että huollossa kondensaattorin energia poistetaan hallitusti ja jännitteettömyys varmistetaan ja että tähän tarvitaan pätevyys ja välineet.",
               "tag": "concept",
               "points": 1
             },
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Päättelee, että laitetta ei saa avata heti: vaara johtuu varastoituneesta energiasta ja jännitteestä eikä pariston koosta. Laskettu virta on idealisoitu suuruusluokka-arvio eikä kuvaus todellisesta sähköiskusta, koska kehon resistanssi vaihtelee esimerkiksi ihon kosteuden mukaan."
+              "detail": "Laitetta ei saa avata heti: vaara johtuu varastoituneesta energiasta ja jännitteestä eikä pariston koosta. Laskettu virta on idealisoitu suuruusluokka-arvio eikä kuvaus todellisesta sähköiskusta, koska kehon resistanssi vaihtelee esimerkiksi ihon kosteuden mukaan."
             }
           ]
         }
@@ -678,7 +687,7 @@ Pystyakselin asteikko alkaa arvosta $3{,}6\,\text{V}$, jotta pisteiden vähäine
 **Muunnokset:** Ei tarvita, kaikki suureet ovat perusyksiköissä.
 **Sijoitus:** $I = \dfrac{4{,}60\,\text{V}}{8{,}0\,\Omega + 1{,}2\,\Omega} = \dfrac{4{,}60\,\text{V}}{9{,}2\,\Omega} = 0{,}50\,\text{A}$, $P = 8{,}0\,\Omega \cdot (0{,}50\,\text{A})^2 = 2{,}0\,\text{W}$ ja $P_\text{s} = 1{,}2\,\Omega \cdot (0{,}50\,\text{A})^2 = 0{,}30\,\text{W}$. Osuus on $\dfrac{0{,}30\,\text{W}}{2{,}0\,\text{W} + 0{,}30\,\text{W}} = 0{,}13$.
 **Vastaus:** Vastukseen siirtyy teho $P \approx 2{,}0\,\text{W}$, ja noin $13\,\%$ pariston sähkötehosta siirtyy lämpönä pariston sisällä. Tulos on annettu kahden merkitsevän numeron tarkkuudella kuten lähtötiedot.
-**Järkevyys:** Napajännite on $R I = 4{,}0\,\text{V}$, mikä on sama kuin $$\begin{aligned} &E - R_\text{s} I \\ &= 4{,}60\,\text{V} - 0{,}60\,\text{V} \end{aligned}$$, ja kuvaajalla virran $0{,}50\,\text{A}$ kohdalla jännite on noin $4{,}0\,\text{V}$. Koska ulkoinen vastus on yli seitsemän kertaa sisäistä resistanssia suurempi, vain pieni osa tehosta jää pariston sisälle.
+**Järkevyys:** Napajännite on $R I = 4{,}0\,\text{V}$, mikä on sama kuin $$\begin{aligned} &E - R_\text{s} I \\ &= 4{,}60\,\text{V} - 0{,}60\,\text{V} \end{aligned}$$, ja kuvaajalla virran $0{,}50\,\text{A}$ kohdalla jännite on noin $4{,}0\,\text{V}$. Koska ulkoinen vastus on lähes seitsemän kertaa niin suuri kuin sisäinen resistanssi, vain pieni osa tehosta jää pariston sisälle.
 
 ### d)
 **Kysytty:** purkautumisen ja lämpenemisen vaikutus lähdejännitteen ja sisäisen resistanssin tulokseen, hajonnan aiheuttama epävarmuus $R_\text{s}$:ssä ja mittauksen parannus
@@ -702,14 +711,14 @@ Lähdejännitteeseen vaikutus on pieni, koska pienimmällä virralla mitattiin e
 *Johtopäätös.* Ryöminnän vaikutus ($0{,}06\,\Omega$) on samaa suuruusluokkaa kuin hajonnan ($0{,}08\,\Omega$), joten $R_\text{s}$ on noin $1{,}1\ldots1{,}2\,\Omega$. Arvo $1{,}2\,\Omega$ on pikemmin yläraja, koska systemaattinen virhe kasvattaa sitä.
 
 ### Hyväksytään myös
-- a-kohdassa kuvaajan pystyakseli voi alkaa nollasta, kunhan pisteet ja $E$ erottuvat; silloin suora voidaan jatkaa myös vaaka-akselille, jossa $I_\text{k} = \dfrac{E}{R_\text{s}} \approx 3{,}8\,\text{A}$.
-- b-kohdassa kulmakertoimen lukema $-1{,}1\ldots-1{,}3\,\text{V/A}$ (vastaus $R_\text{s}$ noin $1{,}1\ldots1{,}3\,\Omega$) ja lähdejännite $4{,}5\ldots4{,}7\,\text{V}$ hyväksytään. Myös laskimen tai taulukkolaskennan sovitus hyväksytään.
-- d-kohdassa epävarmuuden saa arvioida myös sovittamalla ääriviivat ja lukemalla niiden kulmakertoimet.
+- a-kohdassa kuvaajan pystyakseli voi alkaa nollasta, kunhan pisteet ja $E$ erottuvat; silloin suora voidaan jatkaa myös vaaka-akselille, jossa $I_\text{k} = \tfrac{E}{R_\text{s}} \approx 3{,}8\,\text{A}$. Täyttää rastit *Merkitsin kuvaajan kummallekin akselille…* (a) ja *Piirsin pisteisiin sopivan suoran…* (a).
+- b-kohdassa kulmakertoimen lukema $-1{,}1\ldots-1{,}3\,\text{V/A}$ (vastaus $R_\text{s}$ noin $1{,}1\ldots1{,}3\,\Omega$) ja lähdejännite $4{,}5\ldots4{,}7\,\text{V}$ hyväksytään. Myös laskimen tai taulukkolaskennan sovitus hyväksytään. Täyttää rastit *Määritin kulmakertoimen suoralta kahdesta…* (b), *Kirjoitin lähtöyhtälön ja ratkaisin…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- d-kohdassa epävarmuuden saa arvioida myös piirtämällä jyrkimmän ja loivimman pisteisiin vielä sopivan suoran ja lukemalla niiden kulmakertoimet. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden…* (d).
 
 ### Yleisiä virheitä
 - Pisteet yhdistetään murtoviivaksi tai suora pakotetaan kulkemaan origon kautta, vaikka $U$ ei ole nolla virran ollessa nolla.
 - Kulmakerroin luetaan kahdesta peräkkäisestä mittauspisteestä eikä kaukana toisistaan olevista suoran pisteistä.
-- Kulmakertoimen etumerkki jätetään huomiotta, tai $R_\text{s}$ laskee $U : I$ yksittäisestä mittauksesta, jolloin saadaan ulkoisen vastuksen arvo, ei sisäistä resistanssia.
+- Kulmakertoimen etumerkki jätetään huomiotta, tai $R_\text{s}$ lasketaan suhteena $U : I$ yksittäisestä mittauksesta, jolloin saadaan ulkoisen vastuksen arvo, ei sisäistä resistanssia.
 - c-kohdassa vastuksen jännitteeksi otetaan koko lähdejännite $E$ ja unohdetaan sisäisen resistanssin jännitehäviö.
 - Epävarmuudeksi kirjoitetaan mittarin lukematarkkuus $0{,}01\,\text{V}$ sellaisenaan eikä oteta huomioon pisteiden hajontaa eikä systemaattista virhettä.
 
@@ -748,26 +757,26 @@ Lähdejännitteeseen vaikutus on pieni, koska pienimmällä virralla mitattiin e
 
 ### d)
 **Annettu:** $E = 12{,}0\,\text{V}$, $R_\text{k} = 0{,}80\,\Omega$, $R_\text{A} = 6{,}0\,\Omega$, $R_\text{B} = 12\,\Omega$, uusi lamppu C $12\,\text{V},\ 36\,\text{W}$, sulake $3{,}15\,\text{A}$ ja kaapelin raja $4{,}0\,\text{A}$
-**Kysytty:** akuston virta $I$ kolmella lampulla ja sulakkeen toiminta
+**Kysytty:** akuston virta $I$ kolmella lampulla, sulakkeen toiminta ja lamppujen jännite
 **Periaate:** Lamput ovat edelleen rinnan, joten niillä on yhteinen jännite ja resistanssit lasketaan yhteen käänteislukuina. Kaapeli on sarjassa kaikkien kanssa. Sulake on virtapiirin suojalaite: se palaa ja katkaisee piirin, jos virta ylittää sen nimellisvirran liian pitkään.
-**Kaava:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{r}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{r}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} + \dfrac{1}{R_\text{C}} \\ E - R_\text{k} I - R_\text{r} I &= 0 \\ I &= \dfrac{E}{R_\text{k} + R_\text{r}} \end{aligned}$$
+**Kaava:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{r}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} \\ &\quad + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{r}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} \\ &\quad + \dfrac{1}{R_\text{C}} \\ E - R_\text{k} I - R_\text{r} I &= 0 \\ I &= \dfrac{E}{R_\text{k} + R_\text{r}} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $R_\text{C} = \dfrac{(12\,\text{V})^2}{36\,\text{W}} = 4{,}0\,\Omega$ ja $\dfrac{1}{R_\text{r}} = \dfrac{1}{6{,}0\,\Omega} + \dfrac{1}{12\,\Omega} + \dfrac{1}{4{,}0\,\Omega} = \dfrac{2 + 1 + 3}{12\,\Omega} = \dfrac{1}{2{,}0\,\Omega}$, joten $R_\text{r} = 2{,}0\,\Omega$. Virta on $I = \dfrac{12{,}0\,\text{V}}{0{,}80\,\Omega + 2{,}0\,\Omega} = \dfrac{12{,}0\,\text{V}}{2{,}8\,\Omega} = 4{,}3\,\text{A}$.
 **Vastaus:** $I \approx 4{,}3\,\text{A}$.
 
-Virta ylittää sekä sulakkeen nimellisvirran $3{,}15\,\text{A}$ että kaapelin sallitun virran $4{,}0\,\text{A}$, joten sulake todennäköisesti palaa ylivirran jatkuessa ja katkaisee piirin (todellinen toiminta-aika riippuu sulakkeen tyypistä, joten tämä on yksinkertaistus).
+Virta ylittää sekä sulakkeen nimellisvirran $3{,}15\,\text{A}$ että kaapelin sallitun virran $4{,}0\,\text{A}$, joten kolmatta lamppua ei pidä kytkeä. Näin pieni ylitys ei välttämättä polta sulaketta pitkään aikaan (toiminta-aika riippuu sulakkeen tyypistä). Virta on vain noin $1{,}4$ kertaa sulakkeen nimellisvirta, joten sulake ei välttämättä suojaa kaapelia heti.
 
 Lamppujen jännite on $R_\text{r} I = 2{,}0\,\Omega \cdot 4{,}3\,\text{A} \approx 8{,}6\,\text{V}$, joten ne palavat himmeämmin kuin aiemmin.
 
 Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvirta on kaapelin sallittua virtaa pienempi, jotta kaapeli ei lämpene vaarallisesti ennen kuin piiri katkeaa.
-**Järkevyys:** Kolmas lamppu pienentää rinnankytkennän resistanssin $4{,}0\,\Omega$:sta $2{,}0\,\Omega$:iin, joten virran täytyy kasvaa $2{,}5\,\text{A}$:sta. Jos sulaketta ei olisi, kaapeliin siirtyisi lämpönä $0{,}80\,\Omega \cdot (4{,}3\,\text{A})^2 \approx 15\,\text{W}$, melkein kolminkertainen teho aiempaan $5{,}0\,\text{W}$:iin verrattuna. Lamppujen resistanssit on laskettu nimellisarvoista, joten tulos on arvio.
+**Järkevyys:** Kolmas lamppu pienentää rinnankytkennän resistanssin $4{,}0\,\Omega$:sta $2{,}0\,\Omega$:iin, joten virran täytyy kasvaa $2{,}5\,\text{A}$:sta. Niin kauan kuin sulake ei ole palanut, kaapeliin siirtyy lämpönä $0{,}80\,\Omega \cdot (4{,}3\,\text{A})^2 \approx 15\,\text{W}$, melkein kolminkertainen teho aiempaan $5{,}0\,\text{W}$:iin verrattuna. Lamppujen resistanssit on laskettu nimellisarvoista, joten tulos on arvio.
 
 ### Hyväksytään myös
-- a-kohdan voi laskea lampun nimellisvirroista $I = \dfrac{P}{U}$ ja resistansseista $R = \dfrac{U}{I}$, kunhan tulokset ovat samat: $2{,}0\,\text{A}$ ja $1{,}0\,\text{A}$, $6{,}0\,\Omega$ ja $12\,\Omega$.
-- b-kohdassa lampun jännitteen saa laskea myös suoraan $U_\text{L} = R_\text{r} I = 4{,}0\,\Omega \cdot 2{,}5\,\text{A}$.
+- a-kohdan voi laskea lampun nimellisvirroista $I = \tfrac{P}{U}$ ja resistansseista $R = \tfrac{U}{I}$, kunhan tulokset ovat samat: $2{,}0\,\text{A}$ ja $1{,}0\,\text{A}$, $6{,}0\,\Omega$ ja $12\,\Omega$. Täyttää rastit *Käsittelin kaapelin sarjassa rinnankytkettyjen…* (a) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (a).
+- b-kohdassa lampun jännitteen saa laskea myös suoraan $U_\text{L} = R_\text{r} I = 4{,}0\,\Omega \cdot 2{,}5\,\text{A}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin…* (b) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (b).
 
 ### Yleisiä virheitä
-- Lamppujen resistanssit lasketaan kaavalla $R = \dfrac{P}{U}$ tai $R = \dfrac{U}{P}$.
+- Lamppujen resistanssit lasketaan kaavalla $R = \tfrac{P}{U}$ tai $R = \tfrac{U}{P}$.
 - Rinnankytkennän resistanssi lasketaan summana $6{,}0\,\Omega + 12\,\Omega$ tai korvaavaksi resistanssiksi saadaan käänteisluku, jota ei muuteta takaisin ($\tfrac{1}{4{,}0\,\Omega} = 0{,}25\,\text{S}$ kirjoitetaan resistanssiksi $0{,}25\,\Omega$).
 - Lamppujen jännitteeksi otetaan koko akuston jännite $12{,}0\,\text{V}$, ja kaapelin jännitehäviö unohdetaan.
 - c-kohdassa päätellään, että lamppu A ei muutu lainkaan, koska se on rinnan: unohdetaan, että kaapeli on sarjassa.
@@ -783,7 +792,7 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 **Muunnokset:** $20\,\text{cm} = 0{,}20\,\text{m}$ ja $60\,\text{kV} = 60 \cdot 1000\,\text{V} = 6{,}0 \cdot 10^{4}\,\text{V}$.
 **Sijoitus:** $E = \dfrac{6{,}0 \cdot 10^{4}\,\text{V}}{0{,}20\,\text{m}} = 3{,}0 \cdot 10^{5}\,\text{V/m}$ ja $F = 6{,}0 \cdot 10^{-13}\,\text{C} \cdot 3{,}0 \cdot 10^{5}\,\text{V/m} = 1{,}8 \cdot 10^{-7}\,\text{N}$
 **Vastaus:** $F \approx 1{,}8 \cdot 10^{-7}\,\text{N}$ kentän suuntaan kohti työkappaletta, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Pisaran paino on $mg = 4{,}0 \cdot 10^{-10}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}9 \cdot 10^{-9}\,\text{N}$, eli vain noin $2\,\%$ sähkövoimasta, joten painon voi jättää huomiotta. Kentän voimakkuus $$3{,}0 \cdot 10^{5}\,\text{V/m} = 0{,}30\,\text{MV/m}$$ on noin kymmenesosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, joten kipinöintiä ei synny.
+**Järkevyys:** Pisaran paino on $mg = 4{,}0 \cdot 10^{-10}\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 3{,}9 \cdot 10^{-9}\,\text{N}$, eli vain noin $2\,\%$ sähkövoimasta, joten painon voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla, mutta se kasvaa nopeuden kasvaessa ja voi tulla merkittäväksi (c-kohta). Kentän voimakkuus $$3{,}0 \cdot 10^{5}\,\text{V/m} = 0{,}30\,\text{MV/m}$$ on noin kymmenesosa ilman läpilyöntilujuudesta $3\,\text{MV/m}$, joten kipinöintiä ei synny.
 
 ### b)
 **Annettu:** $q = 6{,}0 \cdot 10^{-13}\,\text{C}$, $U = 6{,}0 \cdot 10^{4}\,\text{V}$, $m = 4{,}0 \cdot 10^{-10}\,\text{kg}$ ja pisara lähtee levosta
@@ -817,8 +826,8 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 **Järkevyys:** Voima on noin $1{,}8\,\%$ kentän voimasta $1{,}8 \cdot 10^{-7}\,\text{N}$ mutta $0{,}8$-kertainen pisaran painoon $3{,}9 \cdot 10^{-9}\,\text{N}$ verrattuna. Hylkimisvoima on siis pieni verrattuna sähkökentän voimaan, joten pisarat kulkevat edelleen kohti työkappaletta, mutta hylkiminen levittää pisarapilveä sivusuunnassa. Tämä on osa sitä, miksi suihku leviää suuttimen jälkeen.
 
 ### Hyväksytään myös
-- a-kohdassa kentän voimakkuuden saa ilmoittaa yksikössä $\text{kV/m}$: $300\,\text{kV/m}$.
-- b-kohdan voi ratkaista myös kiihtyvyydestä: $a = \dfrac{F}{m} = 450\,\text{m/s}^2$ ja $v = \sqrt{2 a d}$, kunhan ratkaisu perustuu a-kohdan voimaan ja matkaan $0{,}20\,\text{m}$.
+- a-kohdassa kentän voimakkuuden saa ilmoittaa yksikössä $\text{kV/m}$: $300\,\text{kV/m}$. Täyttää rastin *Kirjoitin vastaukseen yksikön ja pyöristin…* (a).
+- b-kohdan voi ratkaista myös kiihtyvyydestä: $a = \tfrac{F}{m} = 450\,\text{m/s}^2$ ja $v = \sqrt{2 a d}$, kunhan ratkaisu perustuu a-kohdan voimaan ja matkaan $0{,}20\,\text{m}$. Täyttää rastit *Käytin energiaperiaatetta tai voiman…* (b), *Kirjoitin lähtöyhtälön ja ratkaisin…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 
 ### Yleisiä virheitä
 - Potentiaaliero $60\,\text{kV}$ sijoitetaan kilovoltteina, jolloin kenttä saadaan väärin tuhatkertaisena tai tuhannesosana.
@@ -831,22 +840,22 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 
 ### a)
 **Annettu:** $C = 330\,\mu\text{F}$ ja $U = 300\,\text{V}$
-**Kysytty:** kondensaattoriin varastoitunut energia $E$ ennen salamaa
+**Kysytty:** kondensaattoriin varastoitunut energia $W$ ennen salamaa
 **Periaate:** Ladattuun kondensaattoriin on varastoitunut energiaa, koska varaus on siirretty sen levyille jännitettä vastaan. Energia riippuu kapasitanssista ja jännitteen neliöstä.
-**Kaava:** $E = \dfrac{1}{2} C U^2$
+**Kaava:** $W = \dfrac{1}{2} C U^2$
 **Muunnokset:** $330\,\mu\text{F} = 330 \cdot 10^{-6}\,\text{F}$
-**Sijoitus:** $E = \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot (300\,\text{V})^2 = \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot 90\,000\,\text{V}^2 = 14{,}85\,\text{J}$
-**Vastaus:** $E \approx 14{,}9\,\text{J}$ ($14{,}85\,\text{J}$), kolme merkitsevää numeroa, koska jännite $300\,\text{V}$ ja kapasitanssi $330\,\mu\text{F}$ on annettu kolmen merkitsevän numeron tarkkuudella.
+**Sijoitus:** $W = \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot (300\,\text{V})^2 = \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot 90\,000\,\text{V}^2 = 14{,}85\,\text{J}$
+**Vastaus:** $W \approx 14{,}9\,\text{J}$ ($14{,}85\,\text{J}$), kolme merkitsevää numeroa, koska jännite $300\,\text{V}$ ja kapasitanssi $330\,\mu\text{F}$ on annettu kolmen merkitsevän numeron tarkkuudella.
 **Järkevyys:** Energia on kymmenen joulen luokkaa, kuten pienen salamalaitteen kondensaattorissa. Jos tämä energia siirtyisi nostamaan kappaletta, jonka massa on $1{,}0\,\text{kg}$, se nousisi noin $1{,}5\,\text{m}$.
 
 ### b)
 **Annettu:** $C = 330\,\mu\text{F}$, jännite ennen salamaa $U_1 = 300\,\text{V}$ ja sen jälkeen $U_2 = 220\,\text{V}$
-**Kysytty:** salamaan siirtynyt energia $\Delta E$, sen osuus varastoidusta energiasta ja osuuden suuruuden syy
+**Kysytty:** salamaan siirtynyt energia $\Delta W$, sen osuus varastoidusta energiasta ja osuuden suuruuden syy
 **Periaate:** Salamaan siirtynyt energia on kondensaattorin energian muutos: se on energia ennen salamaa vähennettynä energialla salaman jälkeen. Jännite on energiakaavassa neliönä, joten kumpikin energia lasketaan erikseen; pelkkä jännitteen muutos $\Delta U$ ei riitä.
-**Kaava:** $$\begin{aligned} E_1 &= \dfrac{1}{2} C U_1^2 \\ E_2 &= \dfrac{1}{2} C U_2^2 \\ \Delta E &= E_1 - E_2 \\ &= \dfrac{1}{2} C U_1^2 - \dfrac{1}{2} C U_2^2 \\ \text{osuus} &= \dfrac{\Delta E}{E_1} \end{aligned}$$
+**Kaava:** $$\begin{aligned} W_1 &= \dfrac{1}{2} C U_1^2 \\ W_2 &= \dfrac{1}{2} C U_2^2 \\ \Delta W &= W_1 - W_2 \\ &= \dfrac{1}{2} C U_1^2 - \dfrac{1}{2} C U_2^2 \\ \text{osuus} &= \dfrac{\Delta W}{W_1} \end{aligned}$$
 **Muunnokset:** $330\,\mu\text{F} = 330 \cdot 10^{-6}\,\text{F}$
-**Sijoitus:** $E_1 = 14{,}85\,\text{J}$ ja $$\begin{aligned} E_2 &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot (220\,\text{V})^2 \\ &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \cdot 48\,400\,\text{V}^2 \\ &= 7{,}99\,\text{J} \end{aligned}$$, joten $$\begin{aligned} \Delta E &= 14{,}85\,\text{J} - 7{,}99\,\text{J} \\ &= 6{,}86\,\text{J} \end{aligned}$$. Osuus on $\dfrac{6{,}86\,\text{J}}{14{,}85\,\text{J}} = 0{,}46$.
-**Vastaus:** Salamaan siirtyi $\Delta E \approx 6{,}86\,\text{J}$, noin $46{,}2\,\%$ varastoidusta energiasta, kolme merkitsevää numeroa kuten lähtötiedoissa.
+**Sijoitus:** $W_1 = 14{,}85\,\text{J}$ ja $$\begin{aligned} W_2 &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \\ &\quad \cdot (220\,\text{V})^2 \\ &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \\ &\quad \cdot 48\,400\,\text{V}^2 \\ &= 7{,}99\,\text{J} \end{aligned}$$, joten $$\begin{aligned} \Delta W &= 14{,}85\,\text{J} - 7{,}99\,\text{J} \\ &= 6{,}86\,\text{J} \end{aligned}$$. Osuus on $\dfrac{6{,}86\,\text{J}}{14{,}85\,\text{J}} = 0{,}46$.
+**Vastaus:** Salamaan siirtyi $\Delta W \approx 6{,}86\,\text{J}$, noin $46{,}2\,\%$ varastoidusta energiasta, kolme merkitsevää numeroa kuten lähtötiedoissa.
 **Järkevyys:** Jännite pieneni vain $\dfrac{80\,\text{V}}{300\,\text{V}} \approx 27\,\%$, mutta energiaa siirtyi $46{,}2\,\%$, koska energia on verrannollinen jännitteen neliöön: $1 - \left(\dfrac{220}{300}\right)^2 = 0{,}46$. Siirtynyt energia on pienempi kuin alkuenergia, kuten pitääkin.
 
 ### c)
@@ -871,9 +880,9 @@ Sulake mitoitetaan suojaamaan piirin heikointa osaa eli kaapelia: sen nimellisvi
 *Johtopäätös.* Laitetta ei saa avata heti. Vaara johtuu kondensaattorin varastoimasta energiasta ja jännitteestä eikä pariston koosta. Laskettu virta on idealisoitu suuruusluokka-arvio eikä kuvaus todellisesta sähköiskusta: kehon resistanssi vaihtelee esimerkiksi ihon kosteuden mukaan, ja virta pienenee kondensaattorin purkautuessa.
 
 ### Hyväksytään myös
-- a-kohdassa energian saa laskea myös kaavalla $E = \dfrac{1}{2} Q U$, missä $Q = C U = 0{,}099\,\text{C}$.
-- b-kohdassa osuuden saa laskea suoraan jännitteiden suhteesta $1 - \left(\dfrac{U_2}{U_1}\right)^2$.
-- c-kohdassa tuloksen saa laskea myös varauksen ja ajan suhteena ilman erillistä $\Delta Q$:n laskua: $I = \dfrac{C\,\Delta U}{\Delta t}$.
+- a-kohdassa energian saa laskea myös kaavalla $W = \tfrac{1}{2} Q U$, missä $Q = C U = 0{,}099\,\text{C}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin…* (a) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (a).
+- b-kohdassa osuuden saa laskea suoraan jännitteiden suhteesta $1 - \left(\tfrac{U_2}{U_1}\right)^2$. Täyttää rastit *Laskin siirtyneen energian tai sen osuuden…* (b), *Kirjoitin lähtöyhtälön ja ratkaisin…* (b), *Sijoitin lukuarvot yksiköineen ja laskin…* (b) ja *Vertasin energian osuutta (noin…* (b).
+- c-kohdassa tuloksen saa laskea myös varauksen ja ajan suhteena ilman erillistä $\Delta Q$:n laskua: $I = \tfrac{C\,\Delta U}{\Delta t}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin…* (c) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (c).
 
 ### Yleisiä virheitä
 - Kapasitanssi sijoitetaan mikrofaradeina kertomatta sitä luvulla $10^{-6}$.
@@ -968,7 +977,7 @@ C4, U4a, U4b, t4 = 330e-6, 300.0, 220.0, 1.0e-3
 Ea, Eb = 0.5 * C4 * U4a ** 2, 0.5 * C4 * U4b ** 2
 dE = Ea - Eb
 dQ = C4 * (U4a - U4b)
-out.update({"fy6-s4-a": round(Ea, 3), "fy6-s4-b-E": round(dE, 3), "fy6-s4-b-Eb": round(Eb, 3), "fy6-s4-b-share": round(100 * dE / Ea, 2),
+out.update({"fy6-s4-a": round(Ea, 3), "fy6-s4-b-W": round(dE, 3), "fy6-s4-b-Eb": round(Eb, 3), "fy6-s4-b-share": round(100 * dE / Ea, 2),
             "fy6-s4-c": round(dQ / t4, 3), "fy6-s4-c-dQ": round(dQ * 1e3, 3), "fy6-s4-c-P": round(dE / t4, 1),
             "fy6-s4-Qa": round(C4 * U4a, 4), "fy6-s4-d-I": round(U4a / 1000.0, 3)})
 print(json.dumps(out))
@@ -1084,7 +1093,7 @@ def graph1():
     f.line(ax.X(0.10), ax.Y(ua), ax.X(0.60), ax.Y(ua), MUTED, 1.5, "6 5")
     f.line(ax.X(0.60), ax.Y(ua), ax.X(0.60), ax.Y(ub), MUTED, 1.5, "6 5")
     for i, u in ((0.10, ua), (0.60, ub)): f.circle(ax.X(i), ax.Y(u), 11, "none", INK, 1.5)
-    f.tex((ax.X(0.10) + ax.X(0.60)) / 2, ax.Y(ua) + 24, r"\Delta I = 0{,}50\,\text{A}", "middle", w=150, bg=True)
+    f.tex(ax.X(0.42), ax.Y(ua) - 18, r"\Delta I = 0{,}50\,\text{A}", "middle", w=150, bg=True)
     f.tex(ax.X(0.60) + 12, (ax.Y(ua) + ax.Y(ub)) / 2, r"\Delta U = -0{,}60\,\text{V}", "start", w=170, bg=True)
     f.circle(ax.X(0), ax.Y(E), 6.5, WHITE, INK, 2.5)
     f.tex(ax.X(0) + 16, ax.Y(E) - 22, r"E = 4{,}60\,\text{V}", "start", w=130)

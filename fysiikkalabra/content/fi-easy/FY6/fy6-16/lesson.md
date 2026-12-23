@@ -33,7 +33,7 @@ Kaavasta $P = 3UI$ saadaan $I = \tfrac{P}{3U}$, joten $I = \tfrac{6900\,\text{W}
 ```
 
 ### Kodin sähköjärjestelmä
-Sähköverkosta tuleva kaapeli kulkee mittarin kautta **sähkökeskukseen**. Keskuksessa ovat ensin **pääsulakkeet**. Jokaisessa vaihejohtimessa on yksi pääsulake, esimerkiksi $3 \cdot 25\,\text{A}$. Pääsulakkeiden jälkeen virta jakautuu **ryhmiin**. Jokaisella ryhmällä on oma johto ja oma sulake tai johdonsuojakatkaisija, esimerkiksi $10\,\text{A}$ tai $16\,\text{A}$. Sulake suojaa johtoa. Se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti (luku *Sähköturvallisuus kotona ja työssä*). Siksi sulakkeen koko valitaan johdon poikkipinta-alan mukaan. Sulakkeen tilalle ei saa vaihtaa suurempaa.
+Sähköverkosta tuleva kaapeli kulkee mittarin kautta **sähkökeskukseen**. Keskuksessa ovat ensin **pääsulakkeet**, esimerkiksi $3 \cdot 25\,\text{A}$. Jokaisessa vaihejohtimessa on yksi pääsulake. Pääsulakkeiden jälkeen virta jakautuu **ryhmiin**. Jokaisella ryhmällä on oma johto ja oma sulake tai johdonsuojakatkaisija, esimerkiksi $10\,\text{A}$ tai $16\,\text{A}$. Sulake suojaa johtoa. Se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti (luku *Sähköturvallisuus kotona ja työssä*). Siksi sulakkeen koko valitaan johdon poikkipinta-alan mukaan. Sulakkeen tilalle ei saa vaihtaa suurempaa.
 
 <svg data-fig="koti" viewBox="0 0 600 380" role="img" aria-label="Kaavakuva, ei mittakaavassa: kodin sähköjärjestelmä. Vasemmalla ylhäältä tulee sähköverkosta kolmen vaihejohtimen kaapeli sähkökeskukseen. Keskuksessa ovat ensin pääsulakkeet, kolme kappaletta, 25 ampeeria kukin, ja niiden alla kiskot, joista lähtee kolme ryhmää. Ylin ryhmä on kolmivaiheinen, sen johdonsuojakatkaisija on 16 ampeeria ja se syöttää sähkökiuasta. Keskimmäinen ryhmä on yksivaiheinen, 16 ampeeria, ja se syöttää keittiön pistorasioita, joihin on kytketty vedenkeitin. Alin ryhmä on latausaseman oma kolmivaiheinen ryhmä: siinä on 16 ampeerin johdonsuojakatkaisija ja vikavirtasuoja, jonka laukaisuvirta on 30 milliampeeria. Kolmivaiheiset johdot on piirretty kolmena viivana, yksivaiheinen yhtenä." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-16-koti.webp" x="0" y="0" width="600" height="388.8" preserveAspectRatio="none"/>
@@ -176,7 +176,7 @@ missä $t$ on latausaika ($\text{h}$) ja $P$ verkosta otettu teho ($\text{kW}$).
   <circle cx="340" cy="89" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="265" y="52.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 90\,\%$</span></div></foreignObject>
   <circle cx="424" cy="279" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="349" y="234.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 99\,\%$</span></div></foreignObject>
+  <foreignObject x="434" y="242.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{varaus}\ 99\,\%$</span></div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -185,7 +185,7 @@ Akkuun pitää varastoida $20\,\text{kWh}$. Hyötysuhde on $0{,}90$ ja latausteh
 $t = \tfrac{W_\text{akku}}{\eta P}$. Sijoitus: $\tfrac{20\,\text{kWh}}{0{,}90 \cdot 5{,}0\,\text{kW}} \approx 4{,}4\,\text{h}$.
 ```
 
-Luvussa oletetaan, että latauslaitteen virta ja jännite ovat samanvaiheiset eli muuttuvat samaan tahtiin. Tällöin tehokerroin on likimain yksi. Silloin yksivaiheisen laitteen teho on $P = UI$. Mallissa oletetaan myös, että kolmivaihejärjestelmä on tasaisesti kuormitettu. Se tarkoittaa, että laite ottaa jokaisesta vaihejohtimesta saman virran. Silloin kokonaisteho on
+Tässä luvussa latauslaitteen teho lasketaan samoin kuin tasajännitteellä. Silloin yksivaiheisen laitteen teho on $P = UI$. Mallissa oletetaan, että kolmivaihejärjestelmä on tasaisesti kuormitettu. Se tarkoittaa, että laite ottaa jokaisesta vaihejohtimesta saman virran. Silloin kokonaisteho on
 ```latex
 P = 3UI
 ```

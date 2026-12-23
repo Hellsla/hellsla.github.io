@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1d512ee12420595c
+CONTENT-HASH: 456987fa809ed599
 
 ## Blocking
 None.
 
 ## Polish
-None new. The earlier polish items are unchanged and remain optional.
+- Carried over from the previous report, not re-examined: fy6-s1: R_int and I_sc here, R_s and I_k in the chapter on internal resistance.
 
 ## Checked
-- Delta since my round-3 PASS (commit f85fea8bc0): only tasks.json, fy6-s4 b rubric criterion `calculation` detail. The inline `ΔE = 14.85 J − 7.99 J = 6.86 J` is now a two-row aligned block (`ΔE &= 14.85 J − 7.99 J` then `&= 6.86 J`). The numbers, units and criterion points are unchanged. No other task, solutions.md or answers.py line changed (git show, git diff HEAD).
-- Recomputed with my own formulas: E₁ = ½·330 µF·(300 V)² = 14.85 J, E₂ = ½·330 µF·(220 V)² = 7.986 J, ΔE = 6.864 J (46.2 %). These agree with the rubric, the solution and answers.py.
-- Both aligned rows are correct equalities, and the criterion still asks only what the task and the solution show.
-- The physics, scope, significant figures and point totals are as judged before, so the earlier verdict holds.
-- practice.py check: OK. Hash 1d512ee12420595c at start and end.
+- This review covered only the change since the version science passed (hash 0b2be1e63a96f75b, commit 1f413c550f; the hash was recomputed from that commit and matches). The rest of the page was not re-reviewed; the earlier PASS stands for it.
+- solutions.md: identical to the passed version; its fy6-s2 d formula was already on more lines there.
+- tasks.json fy6-s4 b, rubric detail "calculation": the alternative line for the energy change is now a two-line display formula instead of inline. Same symbols and numbers.
+- A script compared solutions.md and all strings of tasks.json in both versions with the line breaks, alignment marks, math delimiters and spaces removed: identical, so no symbol, number or unit changed.
+- Changed rubric line recomputed: 0.5 * 330e-6 F * ((300 V)^2 - (220 V)^2) = 6.86 J; 0.462 * 14.85 J = 6.86 J.
+- Read as source; the fit on a phone screen was not checked here (visual review).
+- Content hash the same at the start and at the end.

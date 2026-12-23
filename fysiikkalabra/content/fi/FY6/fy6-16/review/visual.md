@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 59382f1c52f500e8
+CONTENT-HASH: 70b00bde89ce1655
 
 ## Blocking
-(none)
+-
 
 ## Polish
-- [Minor] Opened "Vastaus" state of the Pysähdy ja mieti boxes is not in any capture and no browser was available to render it; the layout checks (360–1920 px, answers open) were clean in checks.txt, and the widest inline answer formula fits a 360 px box by estimate.
+- [Minor] fy6-16-fig-2-390 — the charger cable tail runs out of the bottom edge and looks cut; the lower breakers touch the panel border — lift the lower row a few px
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti boxes only): the new/changed boxes' wording, units, decimal comma and LaTeX read from the diff and source; box rendering confirmed in captures fy6-5-stage-selita-390-1, fy6-5-theory-1280-1, fy6-2-stage-selita-390-5, fy6-10-stage-selita-390-7 (label, question, closed Vastaus, no clipping at 390 px or 1280 px, no red KaTeX); the same shared component renders every lesson's boxes.
+- batch delta review: listed fig-N-390 captures (montage at native width) and fig-row-1280 (no sim capture listed)

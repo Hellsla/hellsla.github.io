@@ -41,5 +41,12 @@
       "term": "läpilyöntilujuus",
       "explain": "Läpilyöntilujuus on suurin sähkökenttä, jonka eriste kestää. Jos kenttä ylittää sen, eriste alkaa johtaa sähköä ja siihen syntyy kipinä."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy6-joulen-laki": "Johtimessa syntyy lämpöteho $P = RI^2$.",
+    "card:fy6-sahkoteho": "Laitteen virta saadaan tehosta kaavalla $P = UI$.",
+    "card:fy6-rinnankytkenta": "Rinnan kytkettyjen haarojen virrat lasketaan yhteen.",
+    "card:fy6-ohmin-laki": "Virta saadaan jännitteestä ja resistanssista: $I = U : R$.",
+    "card:fy6-kondensaattori": "Eriste kestää sähkökenttää vain läpilyöntilujuuteensa asti."
+  }
 }

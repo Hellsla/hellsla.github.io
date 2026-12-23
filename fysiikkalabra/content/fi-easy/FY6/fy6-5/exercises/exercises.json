@@ -110,7 +110,12 @@
       "text": "Virta $0{,}040\\,\\text{A}$ kulkee kohdasta $A$ sarjaan kytketyn vastuksen $R_1 = 60\\,\\Omega$ kautta kohtaan $B$. Sieltä virta kulkee vastuksen $R_2 = 90\\,\\Omega$ kautta kohtaan $C$. Kohdan $A$ potentiaali on $9{,}0\\,\\text{V}$. Mikä on kohdan $C$ potentiaali?",
       "answer": 3.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.6, "feedback": "Tämä on potentiaali vasta ensimmäisen vastuksen jälkeen, ei vielä pisteessä C. Mitä tapahtuu ennen pistettä C?"},
+        {"value": 15, "feedback": "Kasvaako vai pieneneekö potentiaali vastuksessa virran suuntaan?"},
+        {"value": 6, "feedback": "Tämä on potentiaalin muutos. Mikä oli potentiaali alussa?"}
+      ]
     }
   ],
   "level2": [
@@ -120,7 +125,11 @@
       "text": "Vastuksen resistanssi on $220\\,\\Omega$, ja sen läpi kulkee virta $25\\,\\text{mA}$. Virta tulee vastukseen kohdasta $A$, jonka potentiaali on $9{,}0\\,\\text{V}$. Virta lähtee vastuksesta kohtaan $B$. Mikä on kohdan $B$ potentiaali?",
       "answer": 3.5,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.5, "feedback": "Tämä on potentiaalin muutos. Mikä oli potentiaali alussa?"},
+        {"value": 14.5, "feedback": "Kasvaako vai pieneneekö potentiaali vastuksessa virran suuntaan?"}
+      ]
     },
     {
       "id": "fy6-5-L2-02",
@@ -128,7 +137,10 @@
       "text": "Vastukset $200\\,\\Omega$ ja $400\\,\\Omega$ on kytketty sarjaan jännitelähteeseen, jonka jännite on $12{,}0\\,\\text{V}$. Lähteen plusnapa on kytketty vastukseen $200\\,\\Omega$. Miinusnapa on kytketty vastukseen $400\\,\\Omega$, ja se on nollakohta. Mikä on vastusten välisen johtimen potentiaali?",
       "answer": 8.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Kumpi vastus on nollakohdan ja tämän johtimen välissä?"}
+      ]
     },
     {
       "id": "fy6-5-L2-03",
@@ -145,7 +157,10 @@
       "text": "Sarjaankytkennässä on jännitelähde, jonka jännite on $9{,}0\\,\\text{V}$. Siinä on myös vastus $R_1 = 120\\,\\Omega$ ja tuntematon vastus $R_2$. Virtamittari näyttää $50\\,\\text{mA}$. Mikä on vastuksen $R_2$ resistanssi?",
       "answer": 60,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 180, "feedback": "Tämä on koko piirin resistanssi. Kysytään yhden osan resistanssia."}
+      ]
     },
     {
       "id": "fy6-5-L2-05",
@@ -234,7 +249,10 @@
       ],
       "answer": -3.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6, "feedback": "Nollakohta on plusnavassa. Minkä vastuksen läpi kuljet nollakohdasta johtoon?"}
+      ]
     },
     {
       "id": "fy6-5-L2-08",
@@ -295,7 +313,11 @@
       "text": "Kolme vastusta on kytketty sarjaan jännitelähteeseen tässä järjestyksessä: $R_1 = 30\\,\\Omega$, $R_2 = 50\\,\\Omega$ ja $R_3 = 40\\,\\Omega$. Lähteen jännite on $12\\,\\text{V}$. Plusnapa on kytketty vastukseen $R_1$ ja miinusnapa vastukseen $R_3$.\n\nNollakohdaksi valitaan vastusten $R_1$ ja $R_2$ välinen johdin.\n\nMikä on lähteen miinusnavan potentiaali? Anna vastaus etumerkkeineen.",
       "answer": -9.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": -12, "feedback": "Nollakohdan ja miinusnavan välissä ei ole koko lähteen jännite. Kulje nollakohdasta miinusnavalle. Minkä vastusten läpi kuljet?"},
+        {"value": -4, "feedback": "Tämä on vain yhden vastuksen jännite. Mitkä vastukset ovat nollakohdan ja miinusnavan välissä?"}
+      ]
     },
     {
       "id": "fy6-5-L3-02",
@@ -307,17 +329,20 @@
       "tolerance": 0.02
     },
     {
-      "id": "fy6-5-L3-03",
+      "id": "fy6-5-L3-03", "figure": "fy6-5/task-lamps",
       "level": 3,
-      "text": "Kaksi samanlaista lamppua on kytketty rinnan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Vastus $20\\,\\Omega$ on kytketty lähteen plusnavan ja lamppujen väliin.\n\nKummankin lampun resistanssi on $60\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Lähteen ja johtimien resistanssit jätetään huomiotta. Lähteen miinusnapa on nollakohta.\n\nToinen lampuista kierretään irti kannastaan.\n\nKuinka paljon muuttuu vastuksen ja lamppujen välisen haarautumispisteen potentiaali? Anna vastaus etumerkkeineen. Vastaus on positiivinen, jos potentiaali kasvaa.",
+      "text": "Kaksi samanlaista lamppua on kytketty rinnan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Vastus $20\\,\\Omega$ on kytketty lähteen plusnavan ja lamppujen väliin.\n\nKummankin lampun resistanssi on $60\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Lähteen ja johtimien resistanssit jätetään huomiotta. Lähteen miinusnapa on nollakohta.\n\nToinen lampuista kierretään irti pidikkeestään eli otetaan pois.\n\nKuinka paljon muuttuu vastuksen ja lamppujen välisen haarautumispisteen potentiaali? Anna vastaus etumerkkeineen. Vastaus on positiivinen, jos potentiaali kasvaa.",
       "answer": 1.8,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9, "feedback": "Tämä on uusi potentiaali. Kysytään muutosta."}
+      ]
     },
     {
       "id": "fy6-5-L3-04",
       "level": 3,
-      "text": "Esimerkkikytkennässä on kaksi ideaalista jännitelähdettä ja kolme vastusta. Haarautumispisteiden $P$ ja $Q$ välillä on kolme rinnakkaista haaraa.\n\nVasemmassa haarassa on lähde $U_1 = 12\\,\\text{V}$ ja vastus $R_1 = 30\\,\\Omega$. Keskimmäisessä on vastus $R_2 = 20\\,\\Omega$. Oikeassa on lähde $U_2 = 9{,}0\\,\\text{V}$ ja vastus $R_3 = 30\\,\\Omega$.\n\nKummankin lähteen plusnapa on pisteen $P$ puolella. Virrat $I_1$ ja $I_3$ kulkevat lähteistä pisteeseen $P$. Virta $I_2$ kulkee pisteestä $P$ vastuksen $R_2$ kautta pisteeseen $Q$.\n\na) Muodosta Kirchhoffin laeilla yhtälöryhmä haaravirroille $I_1$, $I_2$ ja $I_3$ ja ratkaise se.\n\nb) Tarkista ratkaisu energiataseella: lähteen teho on $P = UI$ ja vastuksen teho $P = RI^2$. Perustele, miksi lähteiden tehon summan pitää olla yhtä suuri kuin vastusten tehon summa.\n\nVastauslaatikkoon tulee kohdan a) virta $I_2$.",
+      "text": "Esimerkkikytkennässä on kaksi ideaalista jännitelähdettä ja kolme vastusta. Haarautumispisteiden $M$ ja $N$ välillä on kolme rinnakkaista haaraa.\n\nVasemmassa haarassa on lähde $U_1 = 12\\,\\text{V}$ ja vastus $R_1 = 30\\,\\Omega$. Keskimmäisessä on vastus $R_2 = 20\\,\\Omega$. Oikeassa on lähde $U_2 = 9{,}0\\,\\text{V}$ ja vastus $R_3 = 30\\,\\Omega$.\n\nKummankin lähteen plusnapa on pisteen $M$ puolella. Virrat $I_1$ ja $I_3$ kulkevat lähteistä pisteeseen $M$. Virta $I_2$ kulkee pisteestä $M$ vastuksen $R_2$ kautta pisteeseen $N$.\n\na) Muodosta Kirchhoffin laeilla yhtälöryhmä haaravirroille $I_1$, $I_2$ ja $I_3$ ja ratkaise se.\n\nb) Tarkista ratkaisu energiataseella: lähteen teho on $P = UI$ ja vastuksen teho $P = RI^2$. Perustele, miksi lähteiden tehon summan pitää olla yhtä suuri kuin vastusten tehon summa.\n\nVastauslaatikkoon tulee kohdan a) virta $I_2$.",
       "kind": [
         "model",
         "reasoning"
@@ -329,7 +354,7 @@
     {
       "id": "fy6-5-L3-05",
       "level": 3,
-      "text": "Jännitejakajalla saadaan lähteen jännitettä pienempi jännite. Esimerkkipiirissä lähteen jännite on $12\\,\\text{V}$. Lähteen plusnapa on kytketty vastukseen $R_1 = 100\\,\\Omega$. Sen jälkeen virta kulkee pisteen $P$ kautta vastukseen $R_2 = 100\\,\\Omega$ ja lähteen miinusnapaan, joka on nollakohta.\n\nPisteen $P$ ja miinusnavan väliin kytketään kuorma, jonka resistanssi on $R_\\text{k}$ (rinnan vastuksen $R_2$ kanssa). Kuorma on laite, joka ottaa virtaa. Taulukossa ovat pisteen $P$ mitatut potentiaalit eri kuormilla (esimerkkiaineisto).\n\na) Perustele Kirchhoffin laeilla, miksi pisteen $P$ potentiaali on ilman kuormaa $6{,}00\\,\\text{V}$ ja miksi se pienenee kuormitettaessa.\n\nb) Laske pisteen $P$ potentiaali, kun $R_\\text{k} = 100\\,\\Omega$, ja vertaa taulukkoon.\n\nc) Mikä kuorman resistanssi $R_\\text{k}$ pitää pisteen $P$ potentiaalin arvossa $5{,}0\\,\\text{V}$?\n\nVastauslaatikkoon tulee kohdan c) tulos.",
+      "text": "Jännitejakajalla saadaan lähteen jännitettä pienempi jännite. Esimerkkipiirissä lähteen jännite on $12\\,\\text{V}$. Lähteen plusnapa on kytketty vastukseen $R_1 = 100\\,\\Omega$. Sen jälkeen virta kulkee pisteen $P$ kautta vastukseen $R_2 = 100\\,\\Omega$ ja lähteen miinusnapaan, joka on nollakohta.\n\nPisteen $P$ ja miinusnavan väliin kytketään kuorma, jonka resistanssi on $R_\\text{k}$ (rinnan vastuksen $R_2$ kanssa). Kuorma on laite, joka ottaa virtaa. Taulukossa ovat pisteen $P$ mitatut potentiaalit eri kuormilla (esimerkkiaineisto).\n\na) Perustele Kirchhoffin laeilla, miksi pisteen $P$ potentiaali on ilman kuormaa $6{,}00\\,\\text{V}$ ja miksi se pienenee, kun kuorma kytketään.\n\nb) Laske pisteen $P$ potentiaali, kun $R_\\text{k} = 100\\,\\Omega$, ja vertaa taulukkoon.\n\nc) Mikä kuorman resistanssi $R_\\text{k}$ pitää pisteen $P$ potentiaalin arvossa $5{,}0\\,\\text{V}$?\n\nVastauslaatikkoon tulee kohdan c) tulos.",
       "kind": [
         "data",
         "model"
@@ -337,6 +362,9 @@
       "answer": 250,
       "unit": "Ω",
       "tolerance": 0.03,
+      "mistakes": [
+        {"value": 71.43, "feedback": "Tämä on rinnankytkennän yhteinen resistanssi. Kysytään kuormaa, joka on R₂:n rinnalla."}
+      ],
       "data": {
         "caption": "Pisteen $P$ potentiaali eri kuormilla",
         "columns": [

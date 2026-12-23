@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2b004e45c0abcf7b
+CONTENT-HASH: 8fc1cb1bd25624f7
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-The Polish items of the round-1 report that are still open stay as they were: k4 and k5 have no graph or uncertainty part, k6 e is tight for 4 p, k7 c and e name the method, k3 b gives 13,5 mA where a gives 13,6 mA, the correct option in k1 b is the longest, and k1 g should say "pallon A kokema voima". Nothing new comes from this round.
+- koe/tasks.json:2 — the intro asks for a reasonableness check in calculations, but no rubric tick scores it — add ”(ei erillisiä pisteitä)” or give it a tick where points allow.
 
 ## Checked
-- Round 2 is a delta review. The only change since the PASS is the k1 b solution. It now says why the option "näyttää nollaa, eikä lamppu muutu" describes a meter with very high resistance and not an ammeter. This repairs the misconception and does not just restate the answer. It names the wrong option and says why it fails.
-- The structure, rubrics, solutions and answers.py numbers were not re-judged. practice.py check is OK.
-- The hash was read at the start and matches the one above.
-- Delta (B 536) from b1a896e1400b409c; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.
+- Delta since the last passing report: intro, ammeter item, fuse comparison in k-e, removed insulated-tool requirement, tolerance and 190 mA graph, 6,4 kA.
+- Ammeter choice now states that internal resistance counts, so the keyed option is consistent with the intro.
+- Removing the tool requirement leaves the word criterion matching its question.
+- Characteristic-curve graph: 190 mA line and labels legible; description matches. Figures viewed as element renders of the current preview at 390 px.

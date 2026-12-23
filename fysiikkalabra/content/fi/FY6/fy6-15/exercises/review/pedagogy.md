@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a80bd7242720ff5e
-SCOPE: delta md-paragraphs,numbers,typography from 46bbe628c686170c base 5b3ca4f
+CONTENT-HASH: b2aba1db5a8d4b7f
 
 ## Blocking
 (none)
 
 ## Polish
-- Earlier polish items stand unchanged (not touched by this diff).
-- Kaava-lohkon rivit ovat lyhyitä, mahtuvat 360 px:n näyttöön eikä mitään leikkaudu.
+(none)
 
 ## Checked
-- Diff is the queue 8g change: the Kaava/Formula step now starts from basic-principle equations (P_k = UI_k, I = sum of I_k, Ohm's law per part, U = sum of parts, P = RI^2) and ends in the working formula; the order is principle, then derivation, then result, which a student who could not solve the task can follow.
-- Prose changes in solutions are reflow only (one sentence per paragraph); I compared the words removed and added and found no change in meaning, numbers or answers.
-- Series-resistance derivation (U_body + U_k) and the step-voltage lines are consistent with the chapter and with the previous chapter's Ohm's law; no step skipped.
-- Task texts, levels, counts and answers untouched; level mix as passed earlier.
-- Disk check: the aligned blocks render as separate lines in solutions.md (the packet diff shows them collapsed, a display artefact).
-- Hash unchanged at start and end.
+- Delta: L3-02 with 30 kΩ gives 7,3 mA; answer, solution and reasonableness check agree (below 10 mA, above 0,5 mA).
+- The mistake value 153,3 mA (body alone) still fits; 'kengät eivät ole suoja' remains the conclusion.

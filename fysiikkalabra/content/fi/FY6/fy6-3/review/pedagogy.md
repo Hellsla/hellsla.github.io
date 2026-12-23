@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9832cd54f05de118
+CONTENT-HASH: 2198e2a45285f62a
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json (johtopäätös, malli) — "jännitehäviö U = RI" tulee ilman että termi on esitelty tässä vaiheessa; harkitse sanomaan "jännite, joka jää johtoon (U = RI)".
-- Aiemmat Polish-huomiot (lampun käyrän näkyminen ennen pisteitä, vihjeiden määrä, Ennuste 2:n perustelu) ovat ennallaan ja edelleen vain Polishia.
+- content/fi/FY6/fy6-3/inquiry.json:39 — 'joten varaus on $Q = It$, joten $Q = …$' repeats 'joten' — 'joten varaus on $Q = It = 4{,}0\,\text{A} \cdot 10\,\text{s} = 40\,\text{C}$.'
 
 ## Checked
-- Muutos on kriteerin ja mallivastauksen sanamuoto: aiempi "ettei johdin lämpene vaarallisesti" korvattu jännitehäviöllä, joka on lukijan jo tuntema (fy6-2, R = U : I) ja jota koe-ketju tukee.
-- Kriteeri ja malli vastaavat toisiaan (pieni resistanssi, jännitettä jää laitteelle, U = RI) ja arvioivat sitä, mitä kysymys kysyy (jatkojohdon pituus ja poikkipinta-ala).
-- Kriteeri on havaittava: opiskelija voi tarkistaa, onko maininnut jännitteen jakautumisen johdon ja laitteen kesken.
-- Malli on yhä oikein lämmön osalta: lämpenemisväite poistui eikä jätä virhekäsitystä.
-- Sivun muu osa, kuvat, kokeet ja ennusteet ennallaan hyväksytyn version mukaan.
+- Lesson, inquiry sequence, exit ticket and sim-spec in the packet read in full: predictions precede evidence, experiments vary one thing, feedback repairs misconceptions.
+- Changed figure micro: electron path turns at ions, visibly more often in the hot wire, matching the text. Figures viewed as element renders of the current preview at 390 px.
+- Simulation and page captures not opened.

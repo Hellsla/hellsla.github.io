@@ -1952,7 +1952,12 @@
       "sulake": "$\\text{fuse blown}$",
       "com": "$\\text{COM}$",
       "vma": "$\\text{V}\\ \\text{mA}$",
-      "a10": "$10\\,\\text{A}$"
+      "a10": "$10\\,\\text{A}$",
+      "pos_ei": "not connected",
+      "sama_johdin_rivi": "Both probes are on the same wire. There is no voltage between them.",
+      "punainen_paa": "red probe",
+      "musta_paa": "black probe",
+      "ei_kytketty_rivi": "The meter is not connected to the circuit"
     },
     "fy6-1": {
       "mittaa": "Measure",
@@ -2273,7 +2278,8 @@
       "vastus": "Series resistor $R = {{R}}\\,\\Omega$",
       "valo": "Irradiance $G = {{G}}\\,\\text{W/m}^2$",
       "kuorma": "Load resistance $R = {{R}}\\,\\Omega$",
-      "selite": "Purple arrow: direction of the electric current. Orange rectangle: power of the solar cell.",
+      "selite_led": "Purple arrow: direction of the electric current.",
+      "selite_kenno": "Purple arrow: direction of the electric current. Orange rectangle: power of the solar cell.",
       "lukemat-led": "<strong>Current $I = {{I}}\\,\\text{mA}$</strong><br>Voltage of the diode $U_\\text{D} = {{UD}}\\,\\text{V}$, voltage of the resistor $U_R = {{UR}}\\,\\text{V}$<br>Power of the diode $P_\\text{D} = {{PD}}\\,\\text{mW}$",
       "lukemat-kenno": "Voltage $U = {{U}}\\,\\text{V}$, current $I = {{I}}\\,\\text{mA}$<br><strong>Power $P = {{P}}\\,\\text{W}$</strong><br>Short-circuit current $I_\\text{sc} = {{Ik}}\\,\\text{mA}$, open-circuit voltage $U_\\text{oc} = {{Ut}}\\,\\text{V}$",
       "ylikuorma": "$\\text{current over } 20\\,\\text{mA}$",

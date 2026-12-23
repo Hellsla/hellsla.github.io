@@ -9,23 +9,23 @@
 ## Ydinajatus
 
 ### Paristo on lähde ja vastus yhdessä
-Paristossa kemialliset reaktiot erottavat varauksia toisistaan. Siksi napojen välillä on jännite. Pariston **lähdejännite** $E$ kertoo, kuinka paljon energiaa paristo antaa jokaiselle sen läpi kulkevalle varausyksikölle. Lähdejännite $1{,}5\,\text{V}$ tarkoittaa energiaa $1{,}5\,\text{J}$ jokaista coulombia kohti. Virta kulkee kuitenkin myös pariston sisällä, elektrolyytin ja elektrodien läpi. Niilläkin on resistanssia. Sitä sanotaan pariston **sisäiseksi resistanssiksi** $R_\text{s}$. Paristoa voi siksi kuvata mallilla. Mallissa ideaalinen jännitelähde $E$ on sarjassa vastuksen $R_\text{s}$ kanssa. Luvussa *Kirchhoffin lait ja potentiaali virtapiirissä* lähde oli ideaalinen. Nyt lähteen oma resistanssi otetaan huomioon.
+Paristossa kemialliset reaktiot erottavat varauksia toisistaan. Siksi napojen välillä on jännite. Pariston **lähdejännite** $E$ kertoo, kuinka paljon energiaa paristo antaa jokaiselle sen läpi kulkevalle varausyksikölle. Lähdejännite $1{,}5\,\text{V}$ tarkoittaa energiaa $1{,}5\,\text{J}$ jokaista coulombia kohti. Tunnus $E$ on tässä luvussa lähdejännite, ei energia kuten luvuissa *Sähköteho ja vastuksen lämpeneminen* ja *Sähköenergia kotona*. Yksikkö erottaa ne: lähdejännite on voltteina, energia jouleina. Virta kulkee kuitenkin myös pariston sisällä, elektrolyytin ja elektrodien läpi. Niilläkin on resistanssia. Sitä sanotaan pariston **sisäiseksi resistanssiksi** $R_\text{s}$. Paristoa voi siksi kuvata mallilla. Mallissa ideaalinen jännitelähde $E$ on sarjassa vastuksen $R_\text{s}$ kanssa. Luvussa *Kirchhoffin lait ja potentiaali virtapiirissä* lähde oli ideaalinen. Nyt lähteen oma resistanssi otetaan huomioon. Jännitelähde ja sisäinen resistanssi voivat olla kummassa järjestyksessä tahansa. Napajännite on sama.
 
 <svg data-fig="model" viewBox="0 0 600 344" role="img" aria-label="Kytkentäkaavio, ei mittakaavassa: pariston malli. Katkoviivalla rajatun pariston sisällä on ideaalinen jännitelähde, jonka lähdejännite on E. Sen kanssa sarjassa on sisäinen resistanssi Rs. Pariston plusnapa on oikealla ylhäällä ja miinusnapa oikealla alhaalla. Navoista johtimet kulkevat ulkoiseen kuormitusvastukseen R. Napojen väliin on kytketty jännitemittari, joka mittaa napajännitteen U. Violetit nuolet näyttävät virran I. Ulkoisessa piirissä virta kulkee plusnavalta kuorman kautta miinusnavalle. Pariston sisällä se kulkee miinusnavalta plusnavalle." style="max-width:100%;font-size:24px">
   <rect x="30" y="58" width="192" height="256" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
   <foreignObject x="71" y="17.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{paristo}$</div></foreignObject>
-  <polyline points="222,88 106,88 106,134" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="82" y1="134" x2="130" y2="134" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <line x1="94" y1="148" x2="118" y2="148" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
-  <polyline points="106,148 106,196" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="94" y="196" width="24" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
-  <polyline points="106,256 106,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <foreignObject x="62" y="113.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
-  <foreignObject x="62" y="141.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
-  <foreignObject x="140" y="126.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
-  <foreignObject x="128" y="211.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
-  <path d="M106,168 L98,188 L114,188 Z" fill="#7048e8" stroke-linejoin="round"/>
-  <foreignObject x="120" y="163.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <polyline points="222,88 106,88 106,116" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="116" width="24" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="106,176 106,224" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="82" y1="224" x2="130" y2="224" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="94" y1="238" x2="118" y2="238" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="106,238 106,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="62" y="203.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="62" y="231.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="140" y="216.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="128" y="131.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <path d="M106,190 L98,210 L114,210 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="120" y="185.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
   <polyline points="222,88 530,88 530,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="222" cy="88" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
   <circle cx="222" cy="284" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
@@ -47,7 +47,7 @@ Paristossa kemialliset reaktiot erottavat varauksia toisistaan. Siksi napojen v�
 </svg>
 
 ### Napajännite pienenee, kun virta kasvaa
-Pariston napojen välistä jännitettä sanotaan **napajännitteeksi** $U$. Kun paristosta otetaan virta $I$, potentiaali nousee ideaalisessa lähteessä lähdejännitteen $E$ verran. Sisäisessä resistanssissa potentiaali laskee jännitteen $R_\text{s} I$ verran, kuten missä tahansa vastuksessa. Plusnavan potentiaali miinusnapaan nähden on siksi $E - R_\text{s} I$. Katso asiaa energian kannalta. Lähde antaa jokaiselle coulombille energian $E$. Osa tästä, $R_\text{s} I$, muuttuu pariston omaksi sisäenergiaksi. Vain loput, $U$, siirtyy ulkoiseen piiriin. Siksi paristo lämpenee, kun siitä otetaan suuri virta.
+Pariston napojen välistä jännitettä sanotaan **napajännitteeksi** $U$. Kun paristosta otetaan virta $I$, potentiaali nousee ideaalisessa lähteessä lähdejännitteen $E$ verran. Sisäisessä resistanssissa potentiaali laskee jännitteen $R_\text{s} I$ verran, kuten missä tahansa vastuksessa. Plusnavan potentiaali miinusnapaan nähden on siksi $E - R_\text{s} I$. Katso asiaa energian kannalta. Lähde antaa jokaiselle coulombille $E$ joulea. Siitä $R_\text{s} I$ joulea muuttuu pariston omaksi sisäenergiaksi. Vain loput $U$ joulea siirtyy ulkoiseen piiriin. Siksi paristo lämpenee, kun siitä otetaan suuri virta.
 
 <svg data-fig="potential" viewBox="0 0 600 360" role="img" aria-label="Potentiaalikuvaaja, kaavamainen: potentiaali V, kun kierretään silmukka pariston miinusnavasta pariston sisäosien ja ulkoisen kuormitusvastuksen R kautta takaisin miinusnapaan. Miinusnavalla potentiaali on nolla. Ideaalisessa lähteessä potentiaali nousee lähdejännitteen E verran. Pariston sisäisessä resistanssissa Rs se laskee jännitteen Rs kertaa I verran. Plusnavalla potentiaali on siksi napajännite U, ja U on pienempi kuin E. Kuormitusvastuksessa potentiaali laskee U:n verran takaisin nollaan." style="max-width:100%;font-size:24px">
   <line x1="95" y1="280" x2="490" y2="280" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -271,7 +271,7 @@ I_\text{k} &= \frac{E}{R_\text{s}} \\
 
 <!-- vaihe -->
 
-**Tulos.** Sisäinen resistanssi on noin $0{,}36\,\Omega$ ja oikosulkuvirta noin $4{,}4\,\text{A}$. Tulokset annetaan kahdella merkitsevällä numerolla. Jännitteiden erotus $0{,}13\,\text{V}$ ja vastus $4{,}0\,\Omega$ ovat kahden numeron tarkkuudella.
+**Tulos.** Sisäinen resistanssi on noin $0{,}36\,\Omega$ ja oikosulkuvirta noin $4{,}4\,\text{A}$. Tulokset annetaan kahdella merkitsevällä numerolla. Syy on, että jännitteiden erotus $0{,}13\,\text{V}$ ja vastus $4{,}0\,\Omega$ ovat kahden numeron tarkkuudella.
 
 <!-- vaihe -->
 

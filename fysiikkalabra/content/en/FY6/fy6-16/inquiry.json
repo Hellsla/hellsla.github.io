@@ -4,7 +4,7 @@
   "learn": [
     "calculate the charging time, the energy from the grid and the cost of charging from the battery energy, current and efficiency.",
     "compare single-phase and three-phase charging and explain when simultaneous loads exceed the current of the main fuses.",
-    "explain with Joule's law why a charger has its own circuit and why extension cords and loose joints heat up."
+    "explain with Joule's law a charging station's own circuit and residual current device, and why extension cords and loose joints heat up."
   ],
   "prior": [
     "The energy of a battery is the nominal voltage times the capacity, $W = UQ$, and the efficiency of charging is below $100\\,\\%$ (chapter *Batteries and the charging circuit*)",
@@ -95,7 +95,7 @@
           "feedback": "The calculations in the table support this: the heater draws $13.0\\,\\text{A}$ from each phase and the station $16\\,\\text{A}$, so phases $\\text{L}_2$ and $\\text{L}_3$ carry $29.0\\,\\text{A}$ and phase $\\text{L}_1$ with the kettle $37.7\\,\\text{A}$. Load management reduces the charging current so that this does not happen."
         },
         {
-          "text": "Only the current of phase $\\text{L}_1$ is exceeded, because the kettle is on that phase only.",
+          "text": "Only phase $\\text{L}_1$ exceeds the limit, because the kettle is on that phase only.",
           "feedback": "The kettle increases the current of phase $\\text{L}_1$ the most, but the heater and the station together already draw $13.0\\,\\text{A} + 16\\,\\text{A} = 29.0\\,\\text{A}$ from every phase, which is over $25\\,\\text{A}$ in all three phases."
         },
         {
@@ -174,7 +174,7 @@
       "type": "explain",
       "title": "Conclusion: what does home charging require?",
       "prompt": "Write on the basis of your calculations: how should the car be charged at home so that charging fits in the night? What happens to the main fuses if the car charges at full power while the sauna is warming up, and how is the problem solved?",
-      "model": "From a socket with a current of $8\\,\\text{A}$ the power is only about $1.8\\,\\text{kW}$, and $40\\,\\text{kWh}$ takes about $26\\,\\text{h}$ with the losses, so it does not fit in the night. A single-phase $16\\,\\text{A}$ station charges with a power of about $3.7\\,\\text{kW}$ in about $12\\,\\text{h}$, a three-phase one with three times the power in about $4\\,\\text{h}$. When the heater ($13.0\\,\\text{A}$ per phase) and the station ($16\\,\\text{A}$ per phase) are on at the same time, every phase carries $29.0\\,\\text{A}$ and the phase of the kettle $37.7\\,\\text{A}$, over the $25\\,\\text{A}$ of the main fuse. If this continues for long, a main fuse may blow. Load management reduces the charging current to about $12\\,\\text{A}$ for the time of the sauna or interrupts charging for a moment. The numbers are calculated values of invented example data.",
+      "model": "From a socket with a current of $8\\,\\text{A}$ the power is only about $1.8\\,\\text{kW}$, and $40\\,\\text{kWh}$ takes about $26\\,\\text{h}$ with the losses, so it does not fit in the night. A single-phase $16\\,\\text{A}$ station charges with a power of about $3.7\\,\\text{kW}$ in about $12\\,\\text{h}$, a three-phase one with three times the power in about $4\\,\\text{h}$. When the heater ($13.0\\,\\text{A}$ per phase) and the station ($16\\,\\text{A}$ per phase) are on at the same time, every phase carries $29.0\\,\\text{A}$ and the phase of the kettle $37.7\\,\\text{A}$, over the $25\\,\\text{A}$ of the main fuse. If this continues for long, a main fuse may blow. Load management reduces the charging current to about $12\\,\\text{A}$ for the time of the sauna. If the kettle is on at the same time, charging is interrupted for a moment. The numbers are calculated values of invented example data.",
       "criteria": [
         "The answer compares the charging times and uses them to justify why charging from a socket does not fit in the night.",
         "The answer explains that a three-phase station charges with three times the power, because each phase transfers a power of $UI$.",
