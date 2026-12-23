@@ -92,3 +92,9 @@ Auto vaihtui junaksi, koska kaavat eroavat vasta nopeudella, jolla auto tai jä�
 | 28 muuta raja-arvotehtävää (raportin kohta 2) | ratkaisu on oikein, mutta ruutu hyväksyy väärän pyöristyksen; paras ratkaisu on yhteinen kenttä (S3) |
 
 Jos S3 toteutetaan, siirretyt avaimet (fy5-1-L2-04, fy7-12-L3-04, fy8-3-L3-04, fy8-5-L2-04, fy8-7-L3-01) voi palauttaa tarkoiksi raja-arvoiksi.
+
+## Vain opettajan hyväksymät kohdat (B 851)
+
+`patch-fy*.diff` sisältää myös muutoksia, joita rivi B 851 ei kata (vain toleranssi tai `exact`, ja fy6-4-L3-05:n teksti). Hyväksytyt 18 tehtävää:
+FY5 ja FY8 ovat jo kurssihaaroissa samoilla avaimilla. FY6:lle ja FY7:lle on rajattu paikka: `paikka-b851-fy6.diff` (fy6-15-L3-02) ja
+`paikka-b851-fy7.diff` (fy7-1-L2-02, L2-06, fy7-12-L2-01, L3-02, L3-04, fy7-14-L3-02).
