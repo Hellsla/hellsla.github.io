@@ -307,7 +307,7 @@ a) Taso ei ole verrannollinen intensiteettiin $I$, vaan sen logaritmiin. Yhtä s
 
 b) $3\,\text{dB}$:n lisäys noin kaksinkertaistaa intensiteetin (kerroin $2{,}0$). $10\,\text{dB}$:n lisäys kymmenkertaistaa sen.
 
-c) Tasolla $85\,\text{dB}$ työnantajan on aineiston mukaan laadittava meluntorjuntaohjelma. Kuulonsuojaimia on käytettävä. Alueet, joilla tällaista altistumista voi olla, on merkittävä.
+c) Kun altistus saavuttaa ylemmän toiminta-arvon $85\,\text{dB}$ tai ylittää sen, kuulonsuojaimia on käytettävä. Jos arvo ylittyy, työnantajan on lisäksi laadittava meluntorjuntaohjelma. Työnantajan on myös merkittävä alueet, joilla tällaista altistumista voi olla.
 
 Taulukon kolme arvoa ovat kahdeksan tunnin työpäivän altistustasoja. Syy on se, että melun energia-annos määritetään aina kahdeksan tunnin työpäivälle. Jos taso $94\,\text{dB}$ kestää koko työpäivän, päivän altistustaso on $94\,\text{dB(A)}$. Se on $7\,\text{dB}$ raja-arvon $87\,\text{dB(A)}$ yläpuolella. Raja-arvo arvioidaan kuulonsuojaimen sisäpuolelta. Siksi suojainten olisi silloin vaimennettava korvaan tulevaa tasoa vähintään $7\,\text{dB}$.
 
