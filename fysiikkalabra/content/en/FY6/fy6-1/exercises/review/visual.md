@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6e1052311bcee2e5
+CONTENT-HASH: dfb277b91e30ac1d
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-1-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
-- Hint text diff of commit 91f30cc2.
-- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
+Own 390 px captures of the current preview/en page, answers, solutions and option feedback opened: fy6-1-L1-10 (changed option feedback) and L3-05 (changed substitution chain). No KaTeX errors or clipping.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1a8347bd68dc055d
+CONTENT-HASH: 3882c23fce3b0096
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Commit 91f30cc2 only: 10 hints in 9 tasks; other packet differences belong to the base pull request and were not reviewed.
-- Each hint value traces to a plausible student slip that the hint addresses.
-- No hint states the answer; each points to a quantity, unit, step or relation to check.
-- No hint value is close to the accepted answer or collides with a different hint.
-- Finnish is understandable for upper secondary students.
+- L1-09: the added sentences open läpilyöntikestävyys before the student looks it up and do not give its value.

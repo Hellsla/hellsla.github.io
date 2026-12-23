@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e0fe3fca5fd51cf7
+CONTENT-HASH: 373a33281eb720d3
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] solutions.md, extension-cord task (15-22) Answer — part c) runs on in the same paragraph as the rounding note — start c) on a new line.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-15-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
-- Hint text diff of commit 91f30cc2.
-- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
+Own 390 px captures of the current preview/en page, answers, solutions and option feedback opened: fy6-15-L1-01, L2-01, L2-07, L2-08, L2-09, L3-04, L3-05 (every changed passage, the I_f and I_c subscripts). No KaTeX errors or clipping.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

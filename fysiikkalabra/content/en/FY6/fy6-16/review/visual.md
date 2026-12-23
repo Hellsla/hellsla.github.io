@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: be30e903a2a0f858
+CONTENT-HASH: e8089051e88a2975
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fig-3-390: "sauna heater" fills its bar segment edge to edge; a slightly smaller label would give it room.
 
 ## Checked
-- batch delta review: fig-1..4-390, fig-row-1280, theory-1280-4; the changed sentence before P = 3UI renders cleanly.
+batch delta review: fy6-16 fig-1 to fig-4-390, fig-row-1280; inquiry text approval and meta from the packet.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

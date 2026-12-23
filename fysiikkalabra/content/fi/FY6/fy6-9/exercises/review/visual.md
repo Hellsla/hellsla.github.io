@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 58ba194db60d32da
+CONTENT-HASH: 803e4970097e675c
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] exercises.json fy6-9-L2-06 (value 11,1) — "resistanssien sisäenergiaksi muuttuvaa osaa" can be read as the resistances' internal energy — write "resistansseissa sisäenergiaksi muuttuvaa osaa".
+- [Minor] exercises.json fy6-9-L2-06 (mistake 11,1, unchanged): "resistanssien sisäenergiaksi muuttuvaa osaa" reads as the resistances' internal energy. Write "resistansseissa sisäenergiaksi muuttuvaa osaa".
 
 ## Checked
-- Round 2: the changed hint fy6-9-L2-06 (value 11,1) in the recaptured sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-9-1.png (390 px): renders, wraps without clipping or overflow, meaning clear.
-- The other hints of this set are unchanged since round 1, where all were inspected on this sheet's previous capture.
-- Scope limited by the caller to the wrong-answer hints; differences from the base pull request were not judged. Standard page captures not opened (hints do not show in them).
+- Delta: L2-06 (9-15) with the changed 12,6 feedback triggered and solution open, from my own 390 px element captures of the current preview (exercises/review holds no shots).
+- Rendering, wrapping, units, decimal comma and Finnish of the changed text; no clipping.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

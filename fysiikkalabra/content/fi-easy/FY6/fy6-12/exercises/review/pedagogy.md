@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b79f5aa8205ecf05
+CONTENT-HASH: f27bda8af7023d1d
 
 ## Blocking
 (none)
@@ -8,7 +8,5 @@ CONTENT-HASH: b79f5aa8205ecf05
 (none)
 
 ## Checked
-- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
-- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
-- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
-- Hash unchanged at start and end.
+- Delta only (packet diff).
+- Graph-line reading of the slope replaces the sum formula and is followable.

@@ -18,7 +18,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.08426, "feedback": "The distance is squared in Coulomb's law. Check the formula."},
-        {"value": 0.0002107, "feedback": "Check the unit of the distance. The constant k contains the metre."}
+        {"value": 0.0002107, "feedback": "Check the unit of the distance. The constant $k$ contains the metre."}
       ]
     },
     {

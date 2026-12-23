@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8df99ed23475417d
+CONTENT-HASH: 3779a55b40570994
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 8df99ed23475417d
 (none)
 
 ## Checked
-- batch delta review: fig-1..4-390, fig-row-1280, theory-1280-4; the changed sentences before P = 3UI are plain and render cleanly.
+- batch delta review: listed figure, simulation and 1280 px captures (current), diff text; opened Pohjatiedot box at 360 px (new prior texts).

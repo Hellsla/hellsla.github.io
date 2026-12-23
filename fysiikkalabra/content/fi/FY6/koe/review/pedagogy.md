@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2b004e45c0abcf7b
+CONTENT-HASH: 3b0a03c88d965a02
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-The Polish items of the round-1 report that are still open stay as they were: k4 and k5 have no graph or uncertainty part, k6 e is tight for 4 p, k7 c and e name the method, k3 b gives 13,5 mA where a gives 13,6 mA, the correct option in k1 b is the longest, and k1 g should say "pallon A kokema voima". Nothing new comes from this round.
+- koe/tasks.json:890 (k6, Osa 3) — the title names the law that part b asks the student to find — ”Varatut pallot vaa'alla”; part e may still name it.
+- koe/tasks.json:743 (k5 a) — the calculation and units_precision ticks have identical details — units_precision: ”Yksiköt C ja J, kaksi merkitsevää numeroa.”
+- koe k4 and k5 have no graph or uncertainty part; k6 e is tight for 4 p; k7 c and e name the method (still open from before).
+- koe k3 b gives 13,5 mA where part a gives 13,6 mA.
+- koe k1 g — say ”pallon A kokema voima” for F_A.
 
 ## Checked
-- Round 2 is a delta review. The only change since the PASS is the k1 b solution. It now says why the option "näyttää nollaa, eikä lamppu muutu" describes a meter with very high resistance and not an ammeter. This repairs the misconception and does not just restate the answer. It names the wrong option and says why it fails.
-- The structure, rubrics, solutions and answers.py numbers were not re-judged. practice.py check is OK.
-- The hash was read at the start and matches the one above.
-- Delta (B 536) from b1a896e1400b409c; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.
+- Structure 10 items, 2 of 4, 1 of 2; maximum 70 p and 120 min fit the course.
+- Choice items test concepts with real misconception distractors; each justification repairs the tempting one.
+- Osa 3 tasks start accessibly, connect chapters and end in evaluation; rubrics are observable, with accepted alternatives.
+- First-person ticks match the prompts; solutions are complete and symbolic first.

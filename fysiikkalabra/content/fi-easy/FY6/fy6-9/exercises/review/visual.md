@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 416f0eae702b3c10
+CONTENT-HASH: ab8b6f4aa3d58c81
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] fy6-9-L2-06 (12,6) — hint says 'opiskelija', the task says 'oppilas' — `Sait saman tuloksen kuin oppilas.`
+(none)
 
 ## Checked
-- Round 2 delta: only the changed hint; fy6-9-L2-06 (11,1): energy wording now matches the task, readable at 390 px, no clipping.
-- Opened the recaptured fi-easy-fy6-9-1.png. The other hints were judged in round 1; base pull request differences were not judged.
+- Delta: own 360 px captures of the built cards L2-06, L2-08 with answers and solutions open (rendering, clipping, figures, Selkeä suomi of the changed text). Also opened: L2-06 wrong-answer feedback triggered.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

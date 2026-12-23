@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2b004e45c0abcf7b
+CONTENT-HASH: 3b0a03c88d965a02
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy6-koe-fig-6-390 (fy6-k6 set-up) — labels "eristetanko" and "vaaka" are small at 390 px — enlarge slightly if the figure is next edited.
+- [Minor] figure fig-6 (balance set-up): the label "vaaka" overlaps the edge of the balance body — move it clear, to the right.
+- [Minor] figure fig-4 (resistor and lamp graph): tick labels and "189 mA" are very small at 390 px — enlarge the figure text one step.
+- [Minor] Part headings: the line "vastaa kaikkiin kohtiin, enintään 20 p." (also Osa 2 and 3) starts in lower case — write "Vastaa…".
 
 ## Checked
-- Round 2, text-only changes since the earlier PASS; the figures are unchanged. Opened fig-1 to fig-7 at 390 px (switch circuit, battery graph, charging graphs A-D, resistor/lamp graph, LED circuits, balance set-up, Coulomb graph): legible, labelled with LaTeX units, data points distinct from model lines, nothing clipped.
-- Opened contact-1 (top, intro, exam structure, k1 choices with figures, solutions): layout intact, maths set correctly, no red KaTeX source, no overflow. Read the task and solution text in the packet: units in LaTeX, decimal comma, fluent Finnish.
+- All 67 page-390 captures (every box open), as side-by-side tiles; figs 1-7 at 390.
+- page-1280-1, -3, -9 and -32 (left part, for layout).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
-- Delta (B 536) from b1a896e1400b409c; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

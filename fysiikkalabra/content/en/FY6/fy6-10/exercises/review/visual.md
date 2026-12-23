@@ -1,14 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: c7a18c5aebecfdf1
+VERDICT: FAIL
+CONTENT-HASH: 5d4486bce82a7cf5
 
 ## Blocking
-(none)
+- [Major] exercises/exercises.json line 21, mistake feedback of fy6-10-L1-02 (value 0.0002107) — "Check the unit of the distance. The constant k contains the metre." shows the symbol k as plain text in new student text — NOTES §1 blocks a plain symbol — write "The constant $k$ contains the metre." (mistake feedback renders maths).
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: fig-11..14 and 17-390, open-exercises-L2-1280 (the 10-19 graph pages), my own 390 px shots of the preview page: L2-11 with the 10^-7 N feedback opened (not in the packet captures) and the L2-05 graph-reading solution. New sentences and chain render cleanly, no clipping.
+Own 390 px captures of the current preview/en page, answers, solutions and option feedback opened: fy6-10-L1-02, L2-01, L2-11, L3-01, with mistake values typed into the fields of L1-02, L2-01 and L3-01. The other added mistake texts were read in the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

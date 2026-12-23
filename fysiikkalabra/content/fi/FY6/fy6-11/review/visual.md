@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f1bcaa7e4d770e9d
+CONTENT-HASH: 0964a76d59780623
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] lesson.md, after E = U/d: "(V/m)" is given twice in two consecutive sentences; drop it from the new one: "Tunnus $E$ on tästä luvusta alkaen sähkökentän voimakkuus, ei lähdejännite."
+- none
 
 ## Checked
-- batch delta review: fig-1..11 and 17..21-390, sim-390, fig-row-1280, theory-1280-2/3; the added sentence renders cleanly.
+batch delta review: Pohjatiedot box (5) opened at 390; sim, figs and fig-row-1280.

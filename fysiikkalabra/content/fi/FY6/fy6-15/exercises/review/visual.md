@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5b1b42c72a396f14
+CONTENT-HASH: 1ddfbcc6fc1eb87f
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md fy6-15-L3-04: the answer is now $20\,\text{A}$, but Järkevyys says "Raja $20{,}5\,\text{A}$ on mitatun suurimman virran..." Write "Laskettu raja $20{,}5\,\text{A}$ (ennen pyöristämistä) on...".
 
 ## Checked
-- Delta, opened and captured at 390 px from the current preview: the mains-voltage principle texts, the fuse-rating principle, the slope reading from the fitted line, the substitution, answer and part c.
-- Coordinate pairs, aligned rows and units render and wrap without clipping; Finnish fluent.
+- Delta: L3-04 (15-22) and L3-05 (15-23) with solutions open, from my own 390 px element captures of the current preview (exercises/review holds no shots).
+- Rendering, wrapping, units, decimal comma and Finnish of the changed text; no clipping.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

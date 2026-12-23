@@ -18,7 +18,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 0.08426, "feedback": "Coulombin laissa etäisyys on potenssissa kaksi. Tarkista kaava."},
-        {"value": 0.0002107, "feedback": "Tarkista etäisyyden yksikkö. Vakiossa k on metri."}
+        {"value": 0.0002107, "feedback": "Tarkista etäisyyden yksikkö. Vakion $k$ yksikössä on metri, joten etäisyys sijoitetaan metreinä."}
       ]
     },
     {
@@ -147,7 +147,7 @@
       "unit": "cm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.4045, "feedback": "Sait suureen toiseen potenssiin. Mitä pitää vielä tehdä?"}
+        {"value": 0.4045, "feedback": "Sait etäisyyden neliön $r^2$. Mitä pitää vielä tehdä, että saat etäisyyden $r$?"}
       ]
     },
     {

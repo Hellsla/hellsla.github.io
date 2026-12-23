@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 31c8c6413ad8650c
+CONTENT-HASH: 2894a644f4b090cc
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- exercises/solutions.md:184 — full stop missing before ”Nimittäjä” — ”$630\,\text{V}\,\Omega$. Nimittäjä on”.
+- exercises/solutions.md:189 — ”lähteiden ja vastusten teho on molemmat $3{,}3\,\text{W}$” — ”sekä lähteiden että vastusten teho on $3{,}3\,\text{W}$”.
 
 ## Checked
-- Commit 91f30cc2 only: 12 hints in 8 tasks; other packet differences belong to the base pull request and were not reviewed.
-- Each hint value traces to a plausible student slip that the hint addresses.
-- No hint states the answer; each points to a quantity, unit, step or relation to check.
-- No hint value is close to the accepted answer or collides with a different hint.
-- Finnish is understandable for upper secondary students.
+- L3-04: renaming the junctions P, Q to M, N is consistent in task and solution and avoids confusion with power P and charge Q.
+- Levels, figures and data unchanged.

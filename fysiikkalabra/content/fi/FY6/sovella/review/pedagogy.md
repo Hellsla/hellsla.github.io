@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 890f2ffcdce07c5e
+CONTENT-HASH: 41f98b1f6aaa43ad
 
 ## Blocking
 (none)
 
 ## Polish
-- docs/coverage/FY6.md — building a graph from data rests on fy6-s1 a alone (reported as thin) — acceptable for now; a second data-to-graph part would close it.
-- fy6-s3 a (solution and rubric) — ”(c-kohta)” tells the student what c is about — drop the pointer, keep the sentence.
-- fy6-s1 (task text and d solution) — the drift-velocity aside serves no part and lengthens a long stem — shorten or remove.
-- fy6-s2 d — neither solution nor rubric says outright that the protection is inadequate — ”Suojaus ei ole riittävä.”
+- sovella/tasks.json:87 (s1 c) — ”pariston sisäisessä resistanssissa” names the model part a asks the student to choose — ”siirtyy lämpönä pariston sisällä”.
+- sovella/tasks.json:304 (s3) — ”Coulombin lain vakio” names the law part d asks for — ”vakio $k = …$”.
+- sovella/tasks.json:259 (s2 d) — ”akustosta tulee nyt kulkemaan” — ”Kuinka suuri virta akustosta kulkee nyt?”.
+- sovella/tasks.json:10 (s1) — the drift-velocity aside (also in solution d) serves no part — remove the sentences.
+- sovella/tasks.json:391 (s3 c) — ”siirtyy ilmaan ja lämpönä ympäristöön” — ”muuttuu ilman sisäenergiaksi, joka siirtyy lämpönä ympäristöön”.
 
 ## Checked
-- Changes since the previous PASS: fy6-s2 d now states why the fuse may not protect at once, and ”Niin kauan kuin sulake ei ole palanut” replaces the misleading conditional; fy6-s3 ”lähtee levosta” fixed.
-- Four unfamiliar, authentic situations with source material, connected parts of rising demand; no heading or prompt names the model or formula.
-- Rubrics specific and observable; solutions symbolic first; common mistakes real; workload fits a module-end set.
-- Coverage report generated: no missing competency; one thin item (above).
+- Four unfamiliar, authentic situations (battery data, cabin lights, spray painting, camera flash) with connected parts of rising demand.
+- Variety: data and graph, circuit reasoning, fields and energy, capacitor and safety; workload fits a module-end set.
+- Rubrics are observable, sum to the points and match the prompts; solutions start symbolically; common mistakes are real.
+- Coverage report: no missing competency; graph building from data is thin (s1 a only), acceptable.

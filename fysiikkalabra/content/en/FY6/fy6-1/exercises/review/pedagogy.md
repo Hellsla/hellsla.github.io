@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 6e1052311bcee2e5
+CONTENT-HASH: dfb277b91e30ac1d
 
 ## Blocking
-None.
 
 ## Polish
-None.
+
 
 ## Checked
-- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
-- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
-- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.
+- L1-10 rewritten choice feedback gives both routes to 10^16 and agrees with the solution's rounding rule.
+- L3 drift-speed substitution now carries more digits; answer unchanged.

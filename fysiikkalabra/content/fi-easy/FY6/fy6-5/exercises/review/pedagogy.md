@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 06dd683bacf84e65
+CONTENT-HASH: 88d05cfb965075af
 
 ## Blocking
 (none)
@@ -8,7 +8,5 @@ CONTENT-HASH: 06dd683bacf84e65
 (none)
 
 ## Checked
-- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
-- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
-- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
-- Hash unchanged at start and end.
+- Delta only (packet diff).
+- L3-04 rename P, Q to M, N is consistent in task and solution and avoids confusion with power.

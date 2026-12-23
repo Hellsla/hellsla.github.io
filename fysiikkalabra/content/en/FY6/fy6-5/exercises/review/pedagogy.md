@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fa1f285b084b4bb4
+CONTENT-HASH: 67e8b6f2d841fae9
 
 ## Blocking
-None.
 
 ## Polish
-None.
+
 
 ## Checked
-- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
-- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
-- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.
+- L3-04 junctions renamed M and N consistently in task and solution (P stays in the other task only).

@@ -1,19 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: 09da182113cf9568
+VERDICT: FAIL
+CONTENT-HASH: ee48cebd8c5ba1cd
 
 ## Blocking
+- [Major] tasks.json line 512, Camera flash marking item b) — at 360 px the row "W_2 = ½ · 330·10⁻⁶ F · (220 V)²" is wider than its box (240 px in 236 px) and must be scrolled; the exponent sits on the border — a row that has to be scrolled counts as clipped — re-break as the model answer does: "W_2 &= \dfrac{1}{2} \cdot 330 \cdot 10^{-6}\,\text{F} \\ &\quad \cdot (220\,\text{V})^2 \\ &= 7.99\,\text{J}".
 
 ## Polish
-- [Minor] solutions.md s1b Answer — only E is boxed and the next line starts "And R_int ≈ 1.2 Ω, …". Both values stay visible together, so this does not block — start with words: "The source voltage is $E \approx …$ and the internal resistance $R_\text{int} \approx …$. The results are given …".
-- [Minor] fy6-s1-graph — the line beyond the last point (0.6–0.77 A) is solid — dash the extrapolation.
-- [Minor] s2 text, figure and solutions — the subscript in R_k comes from Finnish "kaapeli", while R_int and R_par were translated — consider R_c.
-- [Minor] solutions.md s4a Answer — the text after the box starts "(14.85 J), …" — "More precisely 14.85 J. Three significant figures …".
+- [Minor] tasks.json s1 text and solutions.md — "creep of the reading" is the unusual term, which makes the next sentence on drift velocity odd — "This slow change … is called drift of the reading. It is not the same thing as the drift velocity …" (also "The drift shows…", "The size of the drift").
+- [Minor] s1 — internal resistance is R_int here but R_s in the chapters and the example exam — use R_s.
+- [Minor] s1 graph at 360 px (inside the model answer) — tick labels are very small — a full-width figure on phones would help.
 
 ## Checked
-- own captures of preview/en/FY6-sovella.html, every box open: 390 px parts 1–45, all
-- 1280 px whole page, reduced (layout; the last part of the page is cut off in that overview)
-- fig-2 (graph; ΔI label now clear of the line), fig-3, fig-4 alone; fig-1 in the page
-- overlap, KaTeX-error and page-width probe at 390 and 1280 px: clean
+Own Playwright captures of preview/en/FY6-sovella.html, all task details open: 360 px whole page in tiles, 1280 px sampled segments, all four figures at full size, overflow and KaTeX-error probe at 360 and 390 px.
 
 ## Scores
-illustrations 4 · typography 4 · language 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
