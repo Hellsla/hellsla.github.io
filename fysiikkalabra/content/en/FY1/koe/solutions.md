@@ -274,7 +274,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 **Principle:** The volume is the difference of two readings, so in the worst case the errors of both readings change it in the same direction. The extreme values of the density are calculated with the extreme values of the volume.
 **Formula:** $$\begin{aligned} \rho &= \dfrac{m}{V} \\ \rho_\text{min} &= \dfrac{m}{V + \Delta V} \\ \rho_\text{max} &= \dfrac{m}{V - \Delta V} \\ \Delta V &= 2 \cdot 0.5\,\text{ml} \end{aligned}$$
 **Conversions:** $\Delta V = 1.0\,\text{ml} = 1.0\,\text{cm}^3$, so $V$ is $11.5$–$13.5\,\text{cm}^3$.
-**Substitution:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13.5\,\text{cm}^3} \approx 7.11\,\tfrac{\text{g}}{\text{cm}^3}$ and $\rho_\text{max} = \dfrac{96\,\text{g}}{11.5\,\text{cm}^3} \approx 8.35\,\tfrac{\text{g}}{\text{cm}^3}$
+**Substitution:** $\rho_\text{min} = \dfrac{96\,\text{g}}{13.5\,\text{cm}^3} \approx 7.11\,\tfrac{\text{g}}{\text{cm}^3}$ and $\rho_\text{max} = \dfrac{96\,\text{g}}{11.5\,\text{cm}^3} \approx 8.348\,\tfrac{\text{g}}{\text{cm}^3}$
 **Answer:** The density is probably between $7.1$ and $8.3\,\text{g/cm}^3$. The density of brass, $8.5\,\text{g/cm}^3$, is just outside the interval, so brass is unlikely, but only narrowly. A certain distinction from steel would need a more accurate measurement.
 **Reasonableness:** The uncertainty of the volume is $\tfrac{1.0}{12.5} = 8\,\%$, so the uncertainty of the density is also about $8\,\%$, that is, about $0.6\,\text{g/cm}^3$, which fits the interval.
 
@@ -365,7 +365,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 **Conversions:** Not needed.
 **Substitution:** $g = \dfrac{3.87\,\tfrac{\text{m}}{\text{s}} - 0\,\tfrac{\text{m}}{\text{s}}}{0.40\,\text{s} - 0\,\text{s}} \approx 9.7\,\tfrac{\text{m}}{\text{s}^2}$
 **Answer:** $g \approx 9.7\,\text{m/s}^2$, two significant figures, because the time interval $0.40\,\text{s}$ is given with two. The result is about $1\,\%$ smaller than $9.81\,\text{m/s}^2$.
-**Reasonableness:** The difference is small: the accuracy of the video analysis is a few per cent, and air resistance slows the ball down slightly too. A least-squares fit gives $9.70\,\text{m/s}^2$.
+**Reasonableness:** The difference is small: the accuracy of the video analysis is a few per cent, and air resistance slows the ball down slightly too. A least-squares line through the origin gives $9.71\,\text{m/s}^2$.
 
 ### c)
 **Find:** why the graph of the filter is different

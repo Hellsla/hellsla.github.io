@@ -332,7 +332,7 @@ The theory would change only if independent experiments repeated the result. OPE
 
 **Answer:** The relative deviation is $\dfrac{\Delta t}{t} \approx 0.0025\,\%$, or $2.5\cdot10^{-5}$ (calculated value $0.00246\,\%$), two significant figures, because the deviation $60\,\text{ns}$ is given to two figures.
 
-**Reasonableness:** Light travels a kilometre in about $3.3\,\mu\text{s}$, so $730\,\text{km}$ takes about $730 \cdot 3.3\,\mu\text{s} \approx 2.4\,\text{ms}$. The deviation $60\,\text{ns}$ is about $40\,000$ times smaller than the travel time, which matches the ratio $2.5\cdot10^{-5}$. That is why the result was taken seriously only once the accuracy of the timing had been checked.
+**Reasonableness:** Light travels a kilometre in about $3.3\,\mu\text{s}$, so $730\,\text{km}$ takes about $730 \cdot 3.3\,\mu\text{s} \approx 2.4\,\text{ms}$. The deviation $60\,\text{ns}$ is about $40\,000$ times smaller than the travel time, which matches the ratio $2.5\cdot10^{-5}$. That is why the accuracy of the timing had to be checked before such a result could be trusted.
 
 ## fy1-3-L1-10
 **Find:** the order of magnitude of the mass $m$ of the water in the tub.

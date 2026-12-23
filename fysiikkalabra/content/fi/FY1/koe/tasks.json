@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: fysiikka tieteenä ja maailmankaikkeuden mittasuhteet, suureet ja yksiköt, mittaaminen ja tulosten luotettavuus, kuvaajat ja lineaarinen malli, tasainen liike, putoamiskiihtyvyys, tiheys sekä kokeellinen tutkiminen. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet.",
+ "intro": "Koe kattaa koko moduulin: fysiikka tieteenä ja maailmankaikkeuden mittasuhteet, suureet ja yksiköt, mittaaminen ja tulosten luotettavuus, kuvaajat ja lineaarinen malli, tasainen liike, putoamiskiihtyvyys, tiheys sekä kokeellinen tutkiminen. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -322,7 +322,7 @@
      "id": "a",
      "kind": "graph",
      "points": 4,
-     "text": "Piirrä Elinan ja Aaron $(t, s)$-kuvaajat samaan koordinaatistoon ensimmäisten $12$ minuutin ajalta.",
+     "text": "Piirrä Elinan ja Aaron $(t, s)$-kuvaajat samaan koordinaatistoon ensimmäisten $12$ minuutin ajalta. Merkitse kuvaajien leikkauspiste ja kerro, mitä se tarkoittaa.",
      "criteria": [
       {
        "key": "graph_axes",
@@ -461,7 +461,7 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "Ilmoita yhden heilahduksen kesto $T$ epävarmuuksineen.",
+     "text": "Oleta, että tuloksen $16{,}8\\,\\text{s}$ virhe on varmistettu ja tulos jätetään pois. Ilmoita yhden heilahduksen kesto $T$ epävarmuuksineen.",
      "answer": [
       {
        "name": "T",
@@ -526,7 +526,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "Eräs opiskelija huomasi pysäyttäneensä kellon jokaisella kerralla hieman myöhässä. Millainen virhe tämä on? Paljastuuko se, kun mittausta toistetaan?",
+     "text": "Eräs opiskelija huomasi pysäyttäneensä kellon jokaisella kerralla hieman myöhässä. Millainen virhe tämä on? Paljastuuko se, kun mittausta toistetaan? Miten virheen voisi huomata?",
      "criteria": [
       {
        "text": "Virhe on systemaattinen, koska se siirtää kaikkia tuloksia samaan suuntaan.",
@@ -598,7 +598,7 @@
      "id": "b",
      "kind": "word",
      "points": 3,
-     "text": "Mistä metallista ruuvit todennäköisimmin on tehty? Perustele.",
+     "text": "Mistä metallista ruuvit todennäköisimmin on tehty? Minkä taulukon metallin voit sulkea pois varmasti? Perustele.",
      "criteria": [
       {
        "text": "Päättelee, että ruuvit ovat todennäköisimmin terästä.",
@@ -645,7 +645,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\\,\\text{g/cm}^3$."
+       "detail": "Tiheys on todennäköisesti välillä $7{,}1$–$8{,}3\\,\\text{g/cm}^3$. Myös ylärajan arvo $8{,}4\\,\\text{g/cm}^3$ hyväksytään."
       },
       {
        "key": "conclusion",
@@ -658,7 +658,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "Miten mittausta voisi parantaa?",
+     "text": "Kerro kolme tapaa parantaa mittausta ja perustele ne.",
      "criteria": [
       {
        "text": "Käytetään enemmän ruuveja, jolloin tilavuuden muutos on suurempi ja sen suhteellinen epävarmuus pienempi.",
@@ -671,7 +671,7 @@
        "points": 1
       },
       {
-       "text": "Huolehditaan, ettei ruuveihin jää ilmakuplia ja että ne punnitaan kuivina.",
+       "text": "Huolehditaan, ettei ruuveihin jää ilmakuplia ja että ne punnitaan kuivina. Myös muu perusteltu tapa hyväksytään.",
        "tag": "experiment",
        "points": 1
       }
@@ -844,7 +844,7 @@
      "id": "a",
      "kind": "word",
      "points": 4,
-     "text": "Suunnittele, miten yhden arkin paksuus voidaan määrittää viivoittimella. Kerro, mitä mitataan ja miksi.",
+     "text": "Suunnittele, miten yhden arkin paksuus voidaan määrittää viivoittimella. Kerro, mitä mitataan ja miksi. Suunnittele mittaus niin, että poikkeava tulos huomataan.",
      "criteria": [
       {
        "text": "Mitataan arkkipinon paksuus eikä yksittäisen arkin, koska viivoittimen lukematarkkuus on noin $1\\,\\text{mm}$ ja arkki on paljon ohuempi.",

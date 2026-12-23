@@ -82,7 +82,7 @@ Sovelluksen näyttämä $0{,}1\,\text{mm}$:n numero syntyy laskennasta, kun kuva
 
 Sama näkyy pisteiden sironnassa: lattialla pisteet poikkeavat sovitetusta suorasta enintään noin $2\,\text{mm}$ eli alle kuvapisteen.
 
-Nopeus määritettiin $1{,}12\,\text{m}$:n matkasta, jonka epävarmuus on muutama millimetri eli alle prosentti, joten nopeus ilmoitetaan muodossa $v = 0{,}80\,\text{m/s}$. Pienimmän neliösumman sovitus antaa $0{,}799\,\text{m/s}$: kolmas merkitsevä numero on vielä perusteltavissa, mutta neljäs ei ole.
+Nopeus määritettiin $1{,}12\,\text{m}$:n matkasta, jonka epävarmuus on muutama millimetri eli alle prosentti, joten nopeus ilmoitetaan muodossa $v = 0{,}80\,\text{m/s}$. Pienimmän neliösumman sovitus pisteisiin $t \geq 0{,}4\,\text{s}$ antaa $0{,}800\,\text{m/s}$ ja pisteisiin $t \geq 0{,}6\,\text{s}$ $0{,}799\,\text{m/s}$: kolmas merkitsevä numero on vielä perusteltavissa, mutta neljäs ei ole.
 
 ### d)
 **Kysytty:** arvio ekstrapoloinnista ja selitys suoran vakiotermille

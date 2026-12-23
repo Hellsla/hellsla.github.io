@@ -98,7 +98,7 @@
     {
       "id": "fy1-1-L1-09",
       "level": 1,
-      "text": "Assume an eclipse in which the Moon just barely covers the Sun completely. The Sun and the Moon then look approximately equally large in the sky. The distance of the Moon from the Earth is $3.84\\cdot10^{8}\\,\\text{m}$, the diameter of the Moon is $3.47\\cdot10^{6}\\,\\text{m}$ and the diameter of the Sun is $1.39\\cdot10^{9}\\,\\text{m}$.\n\nAn object looks as large as the Moon when the ratio of its distance to the Moon's distance equals the ratio of its diameter to the Moon's diameter. Which value is a reasonable estimate for the distance of the Earth from the Sun?",
+      "text": "Assume an eclipse in which the Moon just barely covers the Sun completely. The Sun and the Moon then look approximately equally large in the sky. The distance of the Moon from the Earth is $3.84\\cdot10^{8}\\,\\text{m}$, the diameter of the Moon is $3.47\\cdot10^{6}\\,\\text{m}$ and the diameter of the Sun is $1.39\\cdot10^{9}\\,\\text{m}$.\n\nAn object looks as large as the Moon when it is as many times farther away than the Moon as it is wider than the Moon. Which value is a reasonable estimate for the distance of the Earth from the Sun?",
       "figure": "fy1-1/eclipse",
       "kind": [
         "concept",

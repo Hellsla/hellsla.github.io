@@ -126,6 +126,7 @@
         "L": -9
       },
       "names": {
+        "L": "näkymän leveyden suuruusluokka",
         "kohdeNimi": "kohde"
       },
       "locked": [],
@@ -154,6 +155,10 @@
             "feedback": "Tämä on kokojen suhde eli se, kuinka monta kertaa suurempi atomi on. Kysytty on kymmenpotenssin askelten määrä. Se on eksponenttien erotus."
           },
           {
+            "value": 100000,
+            "feedback": "Tämä on kokojen suhde eli se, kuinka monta kertaa suurempi atomi on. Kysytty on kymmenpotenssin askelten määrä. Se on eksponenttien erotus."
+          },
+          {
             "value": -5,
             "feedback": "Suuruus on oikein, mutta etumerkki ei. Atomi on ydintään suurempi, joten ero lasketaan suuremmasta pienempi: $-10 - (-15) = 5$."
           },
@@ -175,6 +180,7 @@
         "L": 7.7
       },
       "names": {
+        "L": "näkymän leveyden suuruusluokka",
         "kohdeNimi": "kohde"
       },
       "locked": [],
@@ -220,6 +226,7 @@
         "L": 27.5
       },
       "names": {
+        "L": "näkymän leveyden suuruusluokka",
         "kohdeNimi": "kohde"
       },
       "locked": [],
