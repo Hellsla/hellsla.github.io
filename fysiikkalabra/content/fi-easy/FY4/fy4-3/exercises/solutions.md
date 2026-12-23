@@ -285,7 +285,7 @@ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 **Kysytty:** a) milloin kokonaisvoima on nolla; b) kitkavoima $F_\text{k}$ yksikössä $\text{N}$; c) miksi alussa $F > F_\text{k}$
 **Periaate:** Kun kärryn nopeus on vakio, ensimmäisen lain mukaan kokonaisvoima on nolla. Silloin köyden voima ja kitka ovat yhtä suuret. Jos nopeus muuttuu, kokonaisvoima ei ole nolla. Kolmannen lain mukaan kärry vetää köyttä yhtä suurella voimalla kuin köysi kärryä. Oppilasta ei vedä kärry vaan köysi.
 **Kuvaajan lukeminen:** Nopeus kasvaa hetkestä $t = 0$ alkaen arvosta $0$ arvoon $0{,}69\,\text{m/s}$. Hetkestä $t = 4{,}0\,\text{s}$ alkaen se pysyy lähes samana, noin $0{,}70\,\text{m/s}$. Kokonaisvoima on nolla hetkestä $t = 4{,}0\,\text{s}$ alkaen. Näiden kolmen hetken anturilukemat ovat $3{,}4\,\text{N}$, $3{,}5\,\text{N}$ ja $3{,}3\,\text{N}$.
-**Voimakuvio:** Piirrä kärry suorakulmioksi. Positiivinen suunta on liikkeen suunta. Kuvio esittää tilannetta, jossa nopeus on vakio. Köyden voima $\overline{F}_\text{ka}$ osoittaa eteenpäin ja kitka $\overline{F}_\text{k}$ taaksepäin. Ne ovat yhtä pitkät. Paino $\overline{G}$ keskipisteestä alas ja pöydän tukivoima $\overline{N}$ alapinnasta ylös kumoavat toisensa.
+**Voimakuvio:** Piirrä kärry suorakulmioksi. Positiivinen suunta on liikkeen suunta. Kuvio esittää tilannetta, jossa nopeus on vakio. Köyden voima $\overline{F}_\text{ka}$ osoittaa eteenpäin ja kitka $\overline{F}_\text{k}$ taaksepäin. Ne ovat yhtä pitkät. Paino $\overline{G}$ keskipisteestä alas ja pöydän tukivoima $\overline{N}$ alapinnasta ylös kumoavat toisensa. Kärryn massaa ei ole annettu. Siksi painon ja tukivoiman nuolten pituus on valittu.
 ```voimakuvio
 pinta 0
 G 8

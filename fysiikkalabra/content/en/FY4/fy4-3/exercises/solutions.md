@@ -317,7 +317,7 @@ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 
 By the third law the cart pulls the rope with a force as large as the rope pulls the cart. The student is pulled by the rope, not by the cart.
 **Reading the graph:** The velocity increases from $t = 0$ from $0$ to $0.69\,\text{m/s}$ and then, from $t = 4.0\,\text{s}$ on, stays almost the same, about $0.70\,\text{m/s}$. The net force is zero from $t = 4.0\,\text{s}$ on. The sensor readings at these three moments are $3.4\,\text{N}$, $3.5\,\text{N}$ and $3.3\,\text{N}$.
-**Force diagram:** The cart as a rectangle, positive direction along the motion, during the motion at constant velocity. The force of the rope $\overline{F}_\text{av}$ forwards and the friction $\overline{F}_\text{f}$ backwards, equally long. The weight $\overline{G}$ down from the centre and the normal force $\overline{N}$ of the table up from the bottom surface cancel each other.
+**Force diagram:** The cart as a rectangle, positive direction along the motion, during the motion at constant velocity. The force of the rope $\overline{F}_\text{av}$ forwards and the friction $\overline{F}_\text{f}$ backwards, equally long. The weight $\overline{G}$ down from the centre and the normal force $\overline{N}$ of the table up from the bottom surface cancel each other. The mass of the cart is not given, so the length of the weight and normal force arrows has been chosen.
 ```voimakuvio
 pinta 0
 G 8
