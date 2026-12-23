@@ -111,7 +111,7 @@ def coil_field():
         cross_in(f, x, yb, 12)
     pole(f, x1 + 58, 176, "N")
     pole(f, x0 - 58, 176, "S")
-    f.tex(372, 65, r"\overline{B}", "start", FIELD)
+    f.tex(372, 68, r"\overline{B}", "start", FIELD)
     f.tex(300, 24, r"\text{virta: } \odot \text{ kohti katsojaa, } \otimes \text{ poispäin}", "middle", w=420)
     f.tex(300, 336, r"\text{sisällä lähes homogeeninen kenttä}", "middle", w=400)
     return f.svg()
