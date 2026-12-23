@@ -64,7 +64,7 @@ def flux():
     x = 440
     for y in (cy - h, cy + h): f.line(cx + (R * math.sin(math.radians(deg))) * (1 if y > cy else -1) + 14, y, x + 12, y, MUTED, 2, "6 6")
     f.line(x, cy - h, x, cy + h, INK, 4)
-    f.tex(x + 14, cy - 36, r"A\cos\varphi", "start", INK, 32, 130)
+    f.tex(x + 10, cy - 36, r"A\cos\varphi", "start", INK, 32, 104)
     return f.svg()
 
 
