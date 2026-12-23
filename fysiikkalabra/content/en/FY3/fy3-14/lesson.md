@@ -212,7 +212,7 @@ A calorimeter contains $0.250\,\text{kg}$ of water at a temperature of $24.0\,{}
 
 <!-- vaihe -->
 
-**Principle.** Energy is conserved, because the calorimeter takes in no heat and no heat escapes to the surroundings: the quantity of heat given out by the water is equal to the quantity of heat taken in by the ice. The ice first warms to $0\,{}^\circ\text{C}$, then melts at a constant temperature, and finally the meltwater warms to the final temperature. So we must first check whether the heat given out by the water is enough to warm and melt all the ice. If it is, the ice melts completely and the final temperature is not below $0\,{}^\circ\text{C}$.
+**Principle.** The calorimeter takes in no heat and no heat escapes to the surroundings, so by conservation of energy the heat given out by the water equals the heat taken in by the ice. The ice first warms to $0\,{}^\circ\text{C}$, then melts at a constant temperature, and finally the meltwater warms to the final temperature. So we must first check whether the heat given out by the water is enough to warm and melt all the ice. If it is, the ice melts completely and the final temperature is not below $0\,{}^\circ\text{C}$.
 
 <!-- vaihe -->
 

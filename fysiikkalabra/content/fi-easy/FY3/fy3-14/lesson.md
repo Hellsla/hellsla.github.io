@@ -221,7 +221,7 @@ Kysytään myös lopputilan lämpötilaa $T$.
 
 <!-- vaihe -->
 
-**Periaate.** Energia säilyy. Kalorimetri ei ota lämpöä, eikä lämpöä karkaa ympäristöön. Siksi veden luovuttama lämpömäärä on yhtä suuri kuin jään vastaanottama. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen. Sitten se sulaa vakiolämpötilassa.
+**Periaate.** Kalorimetri ei ota lämpöä, eikä lämpöä karkaa ympäristöön. Energian säilymislain mukaan veden luovuttama lämpö on siis yhtä suuri kuin jään vastaanottama. Siksi veden luovuttama lämpömäärä on yhtä suuri kuin jään vastaanottama. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen. Sitten se sulaa vakiolämpötilassa.
 
 Lopuksi sulamisvesi lämpenee lopputilan lämpötilaan. Siksi on ensin tarkistettava, riittääkö veden luovuttama lämpö kaiken jään lämmittämiseen ja sulattamiseen. Jos riittää, jää sulaa kokonaan. Silloin lopputilan lämpötila ei ole alle $0\,{}^\circ\text{C}$:n.
 

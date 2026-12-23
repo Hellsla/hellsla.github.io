@@ -21,7 +21,7 @@
 ## fy3-14-L1-03
 **Given:** from the graph, the heat given out by the water as it cools to $0\,{}^\circ\text{C}$ is $Q_\text{w} = 25\,\text{kJ}$, the heat needed to warm the ice to $0\,{}^\circ\text{C}$ is $c_\text{i} m_\text{i} \Delta T_\text{i} = 5\,\text{kJ}$ and the heat needed to melt all the ice is $s m_\text{i} = 60\,\text{kJ}$; from the table $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the mass $m_\text{melt}$ of ice that melts, in grams
-**Principle:** Energy is conserved in the insulated container: the heat given out by the water first warms the ice to $0\,{}^\circ\text{C}$, and the rest melts ice. Because $5\,\text{kJ} \le 25\,\text{kJ} < 5\,\text{kJ} + 60\,\text{kJ}$, the water is enough to warm the ice but not to melt all of it. Some ice is left, and the final temperature is $0\,{}^\circ\text{C}$.
+**Principle:** The container is insulated, so by conservation of energy the total energy of its contents does not change: the heat given out by the water first warms the ice to $0\,{}^\circ\text{C}$, and the rest melts ice. Because $5\,\text{kJ} \le 25\,\text{kJ} < 5\,\text{kJ} + 60\,\text{kJ}$, the water is enough to warm the ice but not to melt all of it. Some ice is left, and the final temperature is $0\,{}^\circ\text{C}$.
 **Reading the graph:** The grid spacing is $5\,\text{kJ}$. The top bar ends at the line halfway between the numbers $20$ and $30$, that is at $25\,\text{kJ}$, the middle one at the first line, that is at $5\,\text{kJ}$, and the bottom one at the number $60$.
 **Formula:** $$\begin{aligned} Q_\text{w} &= c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{melt} \\
 s m_\text{melt} &= Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i} \\
@@ -57,7 +57,7 @@ m &= \dfrac{Q}{s}
 ## fy3-14-L2-01
 **Given:** water $m_\text{w} = 0.35\,\text{kg}$, $T_\text{w} = 30\,{}^\circ\text{C}$; ice $m_\text{i} = 0.060\,\text{kg}$, $T_\text{i} = 0\,{}^\circ\text{C}$; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the final temperature $T$ in degrees Celsius
-**Principle:** In an insulated calorimeter energy is conserved: the heat given out by the water is equal to the heat taken in by the ice. The ice is already at $0\,{}^\circ\text{C}$, so it does not warm before melting. The problem says that all the ice melts, and this must be checked by comparing the quantities of heat.
+**Principle:** The calorimeter is insulated, so by conservation of energy the total energy of its contents does not change: the heat given out by the water is equal to the heat taken in by the ice. The ice is already at $0\,{}^\circ\text{C}$, so it does not warm before melting. The problem says that all the ice melts, and this must be checked by comparing the quantities of heat.
 **Formula:** $$\begin{aligned} Q_\text{w} &= c_\text{w} m_\text{w} \Delta T_\text{w} \\
 Q_\text{w} &= s m_\text{i} + c_\text{w} (m_\text{w} + m_\text{i}) T \\
 Q_\text{w} - s m_\text{i} &= c_\text{w} (m_\text{w} + m_\text{i}) T \\
@@ -102,7 +102,7 @@ $$\begin{aligned} t &= \dfrac{8400\,\text{J} + 133\,600\,\text{J}}{800\,\tfrac{\
 ## fy3-14-L2-04
 **Given:** water $m_\text{w} = 0.200\,\text{kg}$, $T_\text{w} = 30.0\,{}^\circ\text{C}$; ice $m_\text{i} = 0.0500\,\text{kg}$, $T_\text{i} = 0\,{}^\circ\text{C}$; final state $T = 8.1\,{}^\circ\text{C}$; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Find:** the specific latent heat of fusion $s$ of ice in $\tfrac{\text{kJ}}{\text{kg}}$
-**Principle:** The calorimeter is insulated and its own heat capacity is ignored, so energy is conserved: the heat given out by the water is equal to the heat used to melt the ice and to warm the meltwater. The ice is already at $0\,{}^\circ\text{C}$, so it does not warm before melting.
+**Principle:** The calorimeter is insulated and its own heat capacity is ignored, so by conservation of energy the heat given out by the water is equal to the heat used to melt the ice and to warm the meltwater. The ice is already at $0\,{}^\circ\text{C}$, so it does not warm before melting.
 **Formula:** $$\begin{aligned} Q_\text{released} &= Q_\text{absorbed} \\
 c_\text{w} m_\text{w} (T_\text{w} - T) &= s m_\text{i} \\
 &\quad + c_\text{w} m_\text{i} T \\
@@ -126,7 +126,7 @@ The small difference is already within the limits of the reading precision of th
 ## fy3-14-L3-01
 **Given:** water $m_\text{w} = 0.600\,\text{kg}$, $T_\text{w} = 35.0\,{}^\circ\text{C}$; ice $T_\text{i} = -20\,{}^\circ\text{C}$; final state $0\,{}^\circ\text{C}$ with all the ice just melted; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{i} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the mass $m_\text{i}$ of the ice in grams
-**Principle:** Energy is conserved in the insulated container. This is a limiting case: the final state is exactly $0\,{}^\circ\text{C}$ and the ice has just melted, so the meltwater is not warmed and all the heat given out by the water is used to warm the ice to $0\,{}^\circ\text{C}$ and to melt it.
+**Principle:** The container is insulated, so by conservation of energy the total energy of its contents does not change. This is a limiting case: the final state is exactly $0\,{}^\circ\text{C}$ and the ice has just melted, so the meltwater is not warmed and all the heat given out by the water is used to warm the ice to $0\,{}^\circ\text{C}$ and to melt it.
 **Formula:** $$\begin{aligned} Q_\text{released} &= Q_\text{absorbed} \\
 c_\text{w} m_\text{w} \Delta T_\text{w} &= c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i} \\
 &= m_\text{i} (c_\text{i} \Delta T_\text{i} + s) \\
@@ -142,7 +142,7 @@ Energy balance: the water gives out $87\,990\,\text{J}$ and the ice takes in $$\
 ## fy3-14-L3-02
 **Given:** water $m_\text{w} = 0.200\,\text{kg}$, $T_\text{w} = 15.0\,{}^\circ\text{C}$; ice $m_\text{i} = 0.300\,\text{kg}$, $T_\text{i} = -10.0\,{}^\circ\text{C}$; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{i} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the mass $m_\text{i} - m_\text{melt}$ of the ice that is left, in grams
-**Principle:** Energy is conserved in the insulated container. First the final state must be found by comparing: the ice first warms to $0\,{}^\circ\text{C}$ and only then melts, and as long as ice and water are present together, the temperature is $0\,{}^\circ\text{C}$.
+**Principle:** The container is insulated, so by conservation of energy the total energy of its contents does not change. First the final state must be found by comparing: the ice first warms to $0\,{}^\circ\text{C}$ and only then melts, and as long as ice and water are present together, the temperature is $0\,{}^\circ\text{C}$.
 
 We check by comparing the heat given out by the water with the quantities of heat needed to warm and melt the ice.
 
@@ -159,7 +159,7 @@ m_\text{melt} &= \dfrac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}
 ## fy3-14-L3-03
 **Given:** water $m_\text{w} = 0.100\,\text{kg}$, $T_\text{w} = 10.0\,{}^\circ\text{C}$; ice $m_\text{i} = 0.500\,\text{kg}$, $T_\text{i} = -40.0\,{}^\circ\text{C}$; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{i} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the final temperature $T$ in degrees Celsius
-**Principle:** Energy is conserved in the insulated container. The water can give out at most the heat released when it cools to $0\,{}^\circ\text{C}$ and freezes. If this is less than the heat needed to warm the ice to $0\,{}^\circ\text{C}$, all the water freezes and the whole content becomes ice at a temperature below $0\,{}^\circ\text{C}$.
+**Principle:** The container is insulated, so by conservation of energy the total energy of its contents does not change. The water can give out at most the heat released when it cools to $0\,{}^\circ\text{C}$ and freezes. If this is less than the heat needed to warm the ice to $0\,{}^\circ\text{C}$, all the water freezes and the whole content becomes ice at a temperature below $0\,{}^\circ\text{C}$.
 **Formula:** $$\begin{aligned} Q_\text{released} &= Q_\text{absorbed} \\
 Q_\text{released} &= c_\text{w} m_\text{w} \Delta T_\text{w} \\
 &\quad + s m_\text{w} + c_\text{i} m_\text{w} (0 - T) \\
@@ -205,7 +205,7 @@ The explanation is not that the temperature is the average of the initial temper
 
 ## fy3-14-L1-08
 **Find:** which comparison is made first when we find out whether all the ice melts
-**Principle:** Energy is conserved in an insulated container: the heat given out by the water as it cools is used for warming and melting the ice. So what matters is whether the heat given out by the water is enough to warm and melt all the ice. If it is, the ice melts completely, and otherwise some ice is left.
+**Principle:** The container is insulated, so by conservation of energy the total energy of its contents does not change: the heat given out by the water as it cools is used for warming and melting the ice. So what matters is whether the heat given out by the water is enough to warm and melt all the ice. If it is, the ice melts completely, and otherwise some ice is left.
 **Model answer:** First the quantities of heat are compared: the heat that the water gives out as it cools to zero degrees is compared with the heat needed to warm the ice to the melting temperature and to melt it.
 
 Comparing the masses alone is not enough, because melting depends on energy and not on which substance there is more of. Comparing the temperatures is not enough, because it does not tell the quantity of heat. Comparing the specific heat capacities is not enough, because it tells about warming and not about melting.
@@ -253,7 +253,7 @@ Ice that was colder than $0\,{}^\circ\text{C}$ would need extra heat and would i
 ## fy3-14-L2-08
 **Given:** water $m_\text{w} = 0.25\,\text{kg}$, $T_\text{w} = 18\,{}^\circ\text{C}$; ice $m_\text{i} = 0.080\,\text{kg}$, $T_\text{i} = 0\,{}^\circ\text{C}$; $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** which of the statements about the final situation of the ice and water are true and which are false
-**Principle:** Energy is conserved in an insulated container. First compare the quantity of heat $Q_\text{w}$ that the water can give out when it cools to $0\,{}^\circ\text{C}$ with the quantity of heat $Q_\text{i}$ that the ice needs to melt completely. If $Q_\text{w} < Q_\text{i}$, some ice is left and the temperature is $0\,{}^\circ\text{C}$.
+**Principle:** The container is insulated, so by conservation of energy the total energy of its contents does not change. First compare the quantity of heat $Q_\text{w}$ that the water can give out when it cools to $0\,{}^\circ\text{C}$ with the quantity of heat $Q_\text{i}$ that the ice needs to melt completely. If $Q_\text{w} < Q_\text{i}$, some ice is left and the temperature is $0\,{}^\circ\text{C}$.
 **Model answer:** The heat given out by the water:
 
 $Q_\text{w} = c_\text{w} m_\text{w} \Delta T_\text{w}$
@@ -277,7 +277,7 @@ Statement 2 is false: it is not the comparison of the masses that decides the me
 ## fy3-14-L3-04
 **Given:** water $m_\text{w} = 0.200\,\text{kg}$, $T_\text{w} = 30.0\,{}^\circ\text{C}$; ice $m_\text{i} = 0.0500\,\text{kg}$; measurement 1: $T_\text{i} = 0.0\,{}^\circ\text{C}$, $T = 8.2\,{}^\circ\text{C}$; measurement 2: $T_\text{i} = -18.0\,{}^\circ\text{C}$, $T = 6.2\,{}^\circ\text{C}$; from the table $c_\text{w} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $c_\text{i} = 2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** a) $s$ from each measurement, assuming that the temperature of the ice was $0\,{}^\circ\text{C}$, b) the reason for the difference, c) the corrected $s$ of measurement 2 in $\tfrac{\text{kJ}}{\text{kg}}$
-**Principle:** In an insulated calorimeter energy is conserved: the water gives out heat that warms the ice to $0\,{}^\circ\text{C}$, melts it and warms the melt water to the final temperature $T$. If the warming of the ice is forgotten, all the heat given out by the water is counted as used for melting.
+**Principle:** The calorimeter is insulated, so by conservation of energy the total energy of its contents does not change: the water gives out heat that warms the ice to $0\,{}^\circ\text{C}$, melts it and warms the melt water to the final temperature $T$. If the warming of the ice is forgotten, all the heat given out by the water is counted as used for melting.
 **Formula:** $$\begin{aligned} Q_\text{released} &= Q_\text{absorbed} \\
 c_\text{w} m_\text{w} (T_\text{w} - T) &= c_\text{i} m_\text{i} \Delta T_\text{i} \\
 &\quad + s m_\text{i} + c_\text{w} m_\text{i} T \\
@@ -323,7 +323,7 @@ The corrected result is close to the result of measurement 1 ($331\,\tfrac{\text
 **Find:** a) the rows where ice was left, b) the initial temperature of the ice $T_\text{i}$, c) the lowest initial temperature of the water $T_\text{w,min}$ at which all the ice melts, in degrees Celsius
 **Principle:** As long as ice and water exist together in the container, the final temperature is $0\,{}^\circ\text{C}$. So the rows where $T = 0.0\,{}^\circ\text{C}$ are the rows where ice was left.
 
-When the final temperature is above $0\,{}^\circ\text{C}$, all the ice has melted, and then energy is conserved: the heat given out by the water is used for warming the ice, melting it and warming the melt water.
+When the final temperature is above $0\,{}^\circ\text{C}$, all the ice has melted, and by conservation of energy the heat given out by the water is used for warming the ice, melting it and warming the melt water.
 
 At the limit $T_\text{w,min}$ the heat given out by the water, $c_\text{w} m_\text{w} (T_\text{w,min} - 0\,{}^\circ\text{C})$, is exactly equal to the heat needed by the ice, $Q_\text{i} = c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i}$.
 
@@ -372,7 +372,7 @@ The table agrees: at $20\,{}^\circ\text{C} < 29\,{}^\circ\text{C}$ ice is left, 
 ## fy3-14-L2-09
 **Given:** reading from the figure, the heat given off by the water $Q_\text{water} = 25\,\text{kJ}$, the heat needed to warm the ice $Q_\text{warm} = 5\,\text{kJ}$ and the heat needed to melt all the ice $Q_\text{all} = 60\,\text{kJ}$
 **Find:** the extra heat $Q_\text{extra}$ in kilojoules that would still have to be brought into the container for all the ice to melt
-**Principle:** In an insulated container energy is conserved, so the heat given off by the water first goes to warming the ice and the rest to melting. The heat available for melting is $Q_\text{water} - Q_\text{warm}$, and melting all the ice needs $Q_\text{all}$.
+**Principle:** The container is insulated, so by conservation of energy the heat given off by the water first goes to warming the ice and the rest to melting. The heat available for melting is $Q_\text{water} - Q_\text{warm}$, and melting all the ice needs $Q_\text{all}$.
 
 The missing part is the extra heat, which would have to be brought in from outside: the water cannot give it off, because it is already at $0\,{}^\circ\text{C}$ and would start to freeze.
 **Reading the graph:** The bars end on grid lines: the top one at $25\,\text{kJ}$ (water), the middle one at $5\,\text{kJ}$ (warming the ice) and the bottom one at $60\,\text{kJ}$ (melting all the ice).
