@@ -269,7 +269,7 @@ def rider():
     f.line(120, y, 120, 380, INK, 3)
     f.line(104, y, 136, y, INK, 3); f.line(104, 380, 136, 380, INK, 3)
     f.tex(136, 300, r"25\,\text{m}", "start", INK, 38, 160)
-    f.tex(505, 352, r"\text{nollataso}", "middle", INK, 36, 180)
+    f.tex(522, 344, r"\text{nollataso}", "middle", INK, 36, 180)
     return f.svg()
 
 
