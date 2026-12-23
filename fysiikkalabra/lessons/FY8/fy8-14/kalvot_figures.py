@@ -1,6 +1,7 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in figures.py of the
 chapter: photons orange and wavy, soft tissue light red, bone sand. The PET lines are the model's own events."""
 import importlib.util, math, pathlib, re
+import figlib
 from figlib import (Fig, Axes, fi, GRAIN, RULE, INK, MUTED, WHITE, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT, ALUMINIUM, METAL_EDGE,
                     IRON, GLASS, SAND, SAND_LIGHT, n)
 
@@ -256,7 +257,8 @@ def contrast():
 def gauge():
     """The page's gauge figure; its conclusion (thicker paper, less gets through) comes only on click."""
     svg = PAGE.mittari()
-    m = re.search(r'<foreignObject(?:(?!</foreignObject>).)*paksumpi paperi(?:(?!</foreignObject>).)*</foreignObject>', svg, re.S)
+    label = re.escape(figlib.translate(r"\text{paksumpi paperi: vähemmän läpi}"))  # as drawn, in any language
+    m = re.search(r'<foreignObject(?:(?!</foreignObject>).)*' + label + r'(?:(?!</foreignObject>).)*</foreignObject>', svg, re.S)
     assert m
     svg = svg[:m.start()] + '<g class="f" data-f="g">' + m[0] + "</g>" + svg[m.end():]
     return crop(svg, 36, 4, 528, 340)

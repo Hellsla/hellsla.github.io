@@ -3,7 +3,7 @@ as in the page's figures (figures.py of this lesson)."""
 import importlib.util
 import pathlib
 import re
-from figlib import Fig, fi, INK, MUTED, WHITE, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, GLASS, IRON, ALUMINIUM, PAPER, SAND_LIGHT
+from figlib import Fig, fi, INK, MUTED, WHITE, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, GLASS, IRON, ALUMINIUM, PAPER, SAND_LIGHT, translate
 
 _spec = importlib.util.spec_from_file_location("fy82_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
@@ -159,8 +159,9 @@ def ex_axis():
 def fluo():
     """The page's fluorescence figure with the energy given to the molecule's vibrations named as internal energy."""
     svg = page.fluorescence()
-    assert r"\text{lämpöä}" in svg
-    svg = svg.replace(r"\text{lämpöä}", r"\text{sisäenergiaa}")
+    heat = translate(r"\text{lämpöä}")
+    assert heat in svg
+    svg = svg.replace(heat, translate(r"\text{sisäenergiaa}"))
     return re.sub(r'(<foreignObject x="312" y="[\d.]+" width=")[\d.]+', r"\g<1>170", svg)
 
 

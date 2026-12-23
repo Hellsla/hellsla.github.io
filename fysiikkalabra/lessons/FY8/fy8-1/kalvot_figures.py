@@ -3,7 +3,7 @@ as in the page's figures (figures.py of this chapter)."""
 import pathlib
 import re
 import importlib.util
-from figlib import Fig, INK, MUTED, WHITE, RULE, COLD, GLASS, ALUMINIUM, METAL_EDGE, IRON, COPPER, HEAT_LIGHT, GOOD_LIGHT
+from figlib import Fig, INK, MUTED, WHITE, RULE, COLD, GLASS, ALUMINIUM, METAL_EDGE, IRON, COPPER, HEAT_LIGHT, GOOD_LIGHT, translate
 
 _spec = importlib.util.spec_from_file_location("fy81_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
@@ -52,7 +52,7 @@ def energia():
 def kuvaaja():
     """The page's figure with the slope label shown only with the answer (step "k")."""
     svg = one_line(page.kuvaaja())
-    hit = [m for m in re.finditer(r"<foreignObject (?:(?!</foreignObject>).)*</foreignObject>", svg, re.S) if "kulmakerroin" in m[0]]
+    hit = [m for m in re.finditer(r"<foreignObject (?:(?!</foreignObject>).)*</foreignObject>", svg, re.S) if translate("kulmakerroin", tex=False) in m[0]]
     assert len(hit) == 1
     return svg[:hit[0].start()] + '<g class="f" data-f="k">' + hit[0][0] + "</g>" + svg[hit[0].end():]
 

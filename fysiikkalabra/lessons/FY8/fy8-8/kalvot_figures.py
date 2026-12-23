@@ -4,7 +4,7 @@ import math
 import re
 import pathlib
 import importlib.util
-from figlib import Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, GLASS, ALUMINIUM, METAL_EDGE, HOT, COLD
+from figlib import Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, GLASS, ALUMINIUM, METAL_EDGE, HOT, COLD, translate
 
 _spec = importlib.util.spec_from_file_location("fy88_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
@@ -37,8 +37,9 @@ def isotopes():
 def chart():
     """The page's chart with "liian vähän neutroneja" written out, on two lines so that it stays left of N = Z."""
     svg = page.chart()
-    assert "liian vähän: " in svg
-    svg = widen(svg.replace("liian vähän: ", "neutroneja: "), [r"N = Z", "neutroneja: "], 90)
+    few, neutrons = translate("liian vähän: ", tex=False), translate("neutroneja: ", tex=False)
+    assert few in svg
+    svg = widen(svg.replace(few, neutrons), [r"N = Z", neutrons], 90)
     f = Fig("kal-chartl", 380, "lisänimiö")
     f.tex(91, 110, r"\text{liian vähän}", "start", HOT, 24, 220)
     return svg.replace("</svg>", f.body[-1] + "</svg>")
