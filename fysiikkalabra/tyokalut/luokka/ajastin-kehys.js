@@ -6,6 +6,8 @@
   const frame = document.querySelector('iframe.ajastin-kehys');
   if (!frame) return;
   const full = () => document.fullscreenElement === frame;
+  const min = parseFloat(new URLSearchParams(location.search).get('min'));   // ajastin.html?min=10
+  if (min > 0 && min <= 999) frame.setAttribute('src', frame.getAttribute('src').replace(/([?&]min=)[^&]*/, '$1' + min));
   let want = false;
   const settle = () => { if (!want && full() && document.exitFullscreen) document.exitFullscreen().catch(() => {}); };
   // Space and F work also before the frame has been clicked: they are passed on to the ring timer

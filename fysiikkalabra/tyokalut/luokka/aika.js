@@ -18,7 +18,7 @@
     fi: {
       start: 'Käynnistä', pause: 'Pysäytä', resume: 'Jatka', reset: 'Nollaa', fs: 'Koko näyttö', fsExit: 'Poistu koko näytöstä',
       sound: 'Äänimerkki', min: 'min', hint: 'Näppäimet: Välilyönti käynnistää ja pysäyttää, F koko näyttö.',
-      swLap: 'Väliaika', swExport: 'Vie CSV', swExp: 'Koenäkymä', swName: 'Sekuntikello', swLaps: 'Väliajat', swN: 'Nro', swGap: 'Väli', swAll: 'Aika',
+      swLap: 'Väliaika', swExport: 'Vie CSV', swExp: 'Mittausnäkymä', swName: 'Sekuntikello', swLaps: 'Väliajat', swN: 'Nro', swGap: 'Väli', swAll: 'Aika',
       swCount: 'Mittauksia', swMean: 'Keskiarvo', swMinMax: 'Pienin – suurin', swSay: 'Pysäytetty:', swNone: 'Ei väliaikoja vielä.',
       swTip: 'Käsin mitattu aika on epätarkka (reaktioaika noin 0,2 s). Mittaa monta jaksoa ja laske keskiarvo.',
       swHint: 'Näppäimet: Välilyönti käynnistää ja pysäyttää, L väliaika, F koko näyttö.',
@@ -33,7 +33,7 @@
     en: {
       start: 'Start', pause: 'Pause', resume: 'Resume', reset: 'Reset', fs: 'Full screen', fsExit: 'Exit full screen',
       sound: 'Sound signal', min: 'min', hint: 'Keys: Space starts and stops, F full screen.',
-      swLap: 'Lap', swExport: 'Export CSV', swExp: 'Experiment view', swName: 'Stopwatch', swLaps: 'Laps', swN: 'No.', swGap: 'Lap time', swAll: 'Time',
+      swLap: 'Lap', swExport: 'Export CSV', swExp: 'Measurement view', swName: 'Stopwatch', swLaps: 'Laps', swN: 'No.', swGap: 'Lap time', swAll: 'Time',
       swCount: 'Measurements', swMean: 'Mean', swMinMax: 'Smallest – largest', swSay: 'Stopped:', swNone: 'No laps yet.',
       swTip: 'A time measured by hand is not exact (reaction time about 0.2 s). Measure many periods and take the mean.',
       swHint: 'Keys: Space starts and stops, L lap, F full screen.',

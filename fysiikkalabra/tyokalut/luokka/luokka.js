@@ -16,7 +16,7 @@
   const TOOLS = [
     { id: 'ruukkitaulu', group: 'screen', state: 'now', ext: '../luokkanaytto.html', icon: 'screen',
       fi: ['Ruukkitaulu', 'Taulut, kello, laskin'], en: ['Ruukkitaulu', 'Boards, clock, calculator'] },
-    { id: 'ajastin', group: 'time', state: 'now', icon: 'ring', fi: ['Ajastin', '5 min, 1–45 min tai oma aika, koko näyttö'], en: ['Timer', '5 min, 1–45 min or any time, full screen'] },
+    { id: 'ajastin', group: 'time', state: 'now', icon: 'ring', fi: ['Ajastin', '1–30 min valmiina tai oma aika, koko näyttö'], en: ['Timer', '1–30 min presets or any time, full screen'] },
     { id: 'sekuntikello', group: 'time', state: 'now', icon: 'stopwatch', fi: ['Sekuntikello', 'Väliajat ja CSV, koenäkymä'], en: ['Stopwatch', 'Laps and CSV, experiment view'] },
     { id: 'rytmitys', group: 'time', state: 'now', icon: 'phases', fi: ['Oppitunnin rytmitys', 'Vaiheet ja jäljellä oleva aika'], en: ['Lesson pacing', 'Phases and the time left'] },
     { id: 'onnenpyora', group: 'groups', state: 'now', icon: 'wheel', fi: ['Onnenpyörä', 'Numerot ja tehtävät'], en: ['Lucky wheel', 'Numbers and tasks'] },

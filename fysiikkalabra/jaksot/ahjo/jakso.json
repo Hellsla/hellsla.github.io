@@ -160,6 +160,8 @@
     "lesson_n": "Tunti {n}",
     "lesson_of": "Tunti {n}/{m}",
     "lesson_open": "Avaa tunti {n}",
+    "lesson_timer": "Ajastin 10 min",
+    "lesson_timer_href": "tyokalut/luokka/ajastin.html?min=10",
     "lesson_back": "Takaisin: {t}",
     "lesson_prev": "Edellinen tunti",
     "lesson_next": "Seuraava tunti",

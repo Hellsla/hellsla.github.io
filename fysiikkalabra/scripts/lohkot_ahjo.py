@@ -61,7 +61,8 @@ def lesson_cards(d, c, ls):
         out.append(f'<li id="tunti-{i}"><a class="ahjo-lcard" id="kortti-{i}" href="{lesson_page(c["code"], i)}"><span class="ahjo-lcard-art">{lesson_art(c, i)}</span>'
                    f'<span class="ahjo-lcard-b"><span class="ahjo-lcard-n">{esc(u["lesson_n"].replace("{n}", str(i)))}</span>'
                    f'<span class="ahjo-lcard-t">{esc(l.get("make") or l["title"])}</span><span class="ahjo-lcard-x">{esc(l["output"])}</span>'
-                   f'<span class="ahjo-lcard-go">{esc(u["lesson_open"].replace("{n}", str(i)))}<span aria-hidden="true"> →</span></span></span></a></li>')
+                   f'<span class="ahjo-lcard-go">{esc(u["lesson_open"].replace("{n}", str(i)))}<span aria-hidden="true"> →</span></span></span></a>'
+                   f'<a class="ahjo-lcard-timer" href="{esc(u["lesson_timer_href"])}">{esc(u["lesson_timer"])}</a></li>')   # B 767: one press to a 10 minute timer
     return '<ol class="ahjo-lcards">' + "".join(out) + '</ol>'
 
 

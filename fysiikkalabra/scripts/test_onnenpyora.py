@@ -1285,10 +1285,10 @@ with sync_playwright() as pw:
     fs = page.evaluate("parseFloat(getComputedStyle(document.querySelector('.lb-goal')).fontSize)")
     check(fs >= 20, f"100.1: the goal text is large ({fs:.0f} px)")
     tf = page.frame_locator("#timerFrame")
-    check(page.is_visible("#widget-timer") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko") and tf.locator("#time").inner_text().startswith("4:5"),
+    check(page.is_visible("#widget-timer") and tf.locator("#startBtn").inner_text().strip().endswith("Pysäytä") and tf.locator("#time").inner_text().startswith("4:5"),
           "100.1: starting a phase opens the Ajastin and starts it with the phase's minutes (5)")
     page.click("#lessonNext"); page.wait_for_timeout(1200)
-    check("Ohjattu työ" in ban.inner_text() and tf.locator("#time").inner_text().startswith("2:2") and tf.locator("#startBtn").inner_text().strip().endswith("Tauko"),
+    check("Ohjattu työ" in ban.inner_text() and tf.locator("#time").inner_text().startswith("2:2") and tf.locator("#startBtn").inner_text().strip().endswith("Pysäytä"),
           "100.1: the next phase starts the timer again with its own minutes (2:30)")
     page.click("#lessonPrev"); page.wait_for_timeout(1000)
     check("Aloitus" in ban.inner_text() and page.is_disabled("#lessonPrev"), "100.1: the previous phase comes back; there is none before the first")
@@ -1506,11 +1506,11 @@ with sync_playwright() as pw:
     page.on("pageerror", lambda e: errs.append(str(e)))
     page.goto(URL); page.wait_for_selector("#widget-timer", state="attached"); page.wait_for_timeout(600)
     tf = page.frame_locator("#timerFrame")
-    running = lambda: tf.locator("#startBtn").inner_text().strip().endswith("Tauko")
+    running = lambda: tf.locator("#startBtn").inner_text().strip().endswith("Pysäytä")
     page.focus("#langBtn"); page.keyboard.press("Space")
     check(page.get_attribute("#langBtn", "title") == "Suomeksi" and page.is_hidden("#widget-timer"), "V6: Space on a focused button presses that button")
     page.wait_for_timeout(200)
-    check(not tf.locator("#startBtn").inner_text().strip().endswith(("Tauko", "Pause")), "V6: and starts no timer")
+    check(not tf.locator("#startBtn").inner_text().strip().endswith(("Pysäytä", "Pause")), "V6: and starts no timer")
     page.focus("#langBtn"); page.keyboard.press("Space")
     page.evaluate("document.activeElement.blur()"); page.keyboard.press("Space"); page.wait_for_timeout(400)
     check(page.is_visible("#widget-timer") and running(), "V6: Space with no focus opens the hidden Ajastin and starts it")
@@ -1561,6 +1561,28 @@ with sync_playwright() as pw:
     check("Palautettu" in page.inner_text("#boards") and page.evaluate("document.getElementById('noteFooter').textContent") == "" and not errs,
           "V4: a deleted board opened again from a file is saved")
     ctx.close(); srv.shutdown()
+    # B 767, S4: the small texts of Ruukkitaulu
+    ctx = br.new_context(viewport={"width": 360, "height": 740}); page = ctx.new_page(); page.goto(PAGE); page.wait_for_selector(".board-tab.on")
+    link = page.locator("#toolsLink")
+    check(page.title() == "Ruukkitaulu", "S4: the tab is called Ruukkitaulu")
+    check(link.is_visible() and link.get_attribute("href") == "luokka/index.html", "S4: a link back to the tools")
+    tall = lambda: page.evaluate("document.querySelector('.topbar').offsetHeight")
+    with_link = tall(); page.evaluate("document.getElementById('toolsLink').hidden = true")
+    check(with_link <= tall(), "S4: the link takes no extra row on a phone")
+    check(float(page.evaluate("getComputedStyle(document.querySelector('.board-io')).opacity")) == 1, "S4: Tallenna and Avaa are not faded")
+    page.click("#langBtn")
+    check(page.get_attribute("#timerFrame", "title") == "Timer" and page.get_attribute("#wheelBoard", "aria-label") == "Scoreboard", "S4: the hidden names are English in English")
+    page.click("#langBtn"); page.click("button[data-widget='lesson']")
+    page.click("#lessonAdd")
+    check(page.inner_text("#lessonStatus").rstrip().endswith("vaihetta") or page.inner_text("#lessonStatus").rstrip().endswith("1 vaihe"), "S4: one phase is 'vaihe'")
+    for _ in range(14):
+        if page.locator("#lessonAdd").is_enabled(): page.click("#lessonAdd")
+    check(page.locator(".lesson-row").count() == 12 and page.locator("#lessonAdd").is_disabled() and page.get_attribute("#lessonAdd", "title") == "Enintään 12 vaihetta",
+          "S4: with 12 phases the add button is off and says why")
+    ctx.close()
+    ctx = br.new_context(); page = ctx.new_page(); page.goto((ROOT.parent / "kiviruukki-classroom-screen.html").as_uri()); page.wait_for_selector(".board-tab.on")
+    check(page.locator("#toolsLink").is_hidden(), "S4: the copy at the root has no tools link")
+    ctx.close()
     br.close()
 
 print("FAILED" if fails else "all ok")

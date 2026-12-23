@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#012169">
-<title>Kiviruukki Classroom Screen</title>
+<title>Ruukkitaulu</title>
 <meta property="og:image" content="https://ruukkilab.fi/tyokalut/kuvat/ruukkitaulu-jakokuva.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -68,9 +68,9 @@ button:focus-visible,input:focus-visible,[contenteditable="true"]:focus-visible{
 .board-tab.on .bt-act{display:block}
 .board-tab .bt-act:hover{opacity:1;filter:none}
 .board-add{flex:0 0 auto;width:34px;height:34px;padding:0;font-size:18px;line-height:1}
-.board-io{flex:0 0 auto;background:none;padding:6px 6px;font-size:12px;font-weight:600;color:var(--muted);opacity:.75}
+.board-io{flex:0 0 auto;background:none;padding:6px 6px;font-size:12px;font-weight:600;color:var(--muted)}
 .board-io:first-of-type{margin-left:6px}
-.board-io:hover{opacity:1;filter:none;text-decoration:underline}
+.board-io:hover{filter:none;text-decoration:underline}
 body.bg-navy .board-io{color:#fff}
 body.bg-navy .board-tab{background:rgba(255,255,255,.14)}
 body.bg-navy .board-tab>button{color:#fff}
@@ -89,6 +89,7 @@ body.bg-navy .board-tab.on>button,body.bg-navy .board-tab.on .bt-act{color:var(-
 .brand{display:flex;align-items:center;gap:11px;font-family:Lato,Arial,sans-serif;font-weight:900;letter-spacing:-.02em;white-space:nowrap}
 .brand-mark{width:42px;color:var(--pink-strong)}
 .brand small{display:block;font-family:"Work Sans",Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;opacity:.62;margin-top:1px}
+.tools-link{color:inherit;font-size:13px;font-weight:700;padding:8px 6px;text-underline-offset:3px;white-space:nowrap}
 .toolbar{display:flex;align-items:center;justify-content:flex-end;gap:8px;flex-wrap:wrap}
 .toolbar-group{display:flex;align-items:center;gap:6px;padding:4px;background:#eef1f7;border-radius:999px}
 button{
@@ -502,6 +503,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       <button class="widget-toggle" data-widget="calc" title="Laskin (L)">Laskin</button>
       <button class="widget-toggle" data-widget="poll" title="Kysely (K)">Kysely</button>
       <button class="widget-toggle" data-widget="lesson" title="Tuntirunko (T)">Tuntirunko</button>
+      <a class="tools-link" id="toolsLink" href="luokka/index.html" hidden>Työkalut</a>
       <button id="langBtn" title="In English">EN</button>
       <button class="pink" id="fullscreenBtn">Koko näyttö</button>
     </div>
@@ -619,7 +621,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       <div class="card-bar"><span class="card-grip">⠿ Ajastin</span>
         <span class="timer-set"><input id="timeInput" type="text" inputmode="decimal" value="5:00" aria-label="Aseta aika (min tai mm:ss)" title="Kirjoita minuutit (esim. 5 tai 2:30) ja paina Enter"><button id="setTime">Aseta</button></span>
         <button class="card-close" title="Piilota ajastin" aria-label="Piilota ajastin">×</button></div>
-      <iframe class="timer-frame" id="timerFrame" title="Kehäajastin"></iframe>
+      <iframe class="timer-frame" id="timerFrame" title="Kehäajastin" allow="fullscreen"></iframe>
       <div class="card-resize" title="Muuta kokoa vetämällä"></div>
     </section>
     <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
@@ -671,7 +673,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
           <div id="wheelNamesPane">
             <textarea class="wheel-names" id="wheelNames" aria-label="Nimilista, yksi nimi per rivi" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" data-noi18n></textarea>
             <p style="margin:8px 0 0"><button type="button" class="wheel-small" id="wheelClearNames" title="Tyhjennä lista" aria-label="Tyhjennä lista"><svg class="ic" aria-hidden="true" focusable="false"><use href="#ic-trash"/></svg></button></p>
-            <p class="wheel-hint">Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.</p>
+            <p class="wheel-hint">Voit liittää luokkalistan: nimistä näytetään etunimi ja sukunimen alkukirjain.</p>
             <div class="wheel-roster">
               <button type="button" class="wheel-small" id="wheelImport" title="Tuo nimilista tekstitiedostosta tai CSV-tiedostosta: nimi ensimmäisessä sarakkeessa tai yksi nimi per rivi">Tuo tiedostosta</button>
               <input type="file" id="wheelImportFile" accept=".txt,.csv,text/plain,text/csv" hidden aria-label="Tuo nimilista tiedostosta">
@@ -934,7 +936,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Arvotut": "Drawn",
     "Poistetaanko tallennettu nimilista?": "Delete the saved name list?",
     "Taulu on muuttunut toisessa ikkunassa. Lataa sivu uudelleen.": "The board was changed in another window. Reload the page.",
-    "Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.": "You can paste a class list: names are shown as First name S.",
+    "Voit liittää luokkalistan: nimistä näytetään etunimi ja sukunimen alkukirjain.": "You can paste a class list: the first name and the initial of the last name are shown.",
     "Lista on tyhjä": "The list is empty",
     "Kaikki on arvottu": "Everything has been drawn",
     "vaihtoehtoa": "options",
@@ -1015,6 +1017,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Ei vaiheita. Lisää ensimmäinen vaihe.": "No phases. Add the first phase.",
     "Yhteensä": "In total",
     "vaihetta": "phases",
+    "vaihe": "phase",
+    "Enintään 12 vaihetta": "At most 12 phases",
+    "Työkalut": "Tools",
+    "Lisää kuva": "Insert image",
+    "Kehäajastin": "Timer",
     "Tunti päättyi.": "The lesson has ended.",
     "käynnissä": "in progress",
     "Vaiheita on enintään 12.": "At most 12 phases.",
@@ -2311,12 +2318,13 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       if (!phases.length) status.textContent = t('Ei vaiheita. Lisää ensimmäinen vaihe.');
       else if (ended) status.textContent = t('Tunti päättyi.');
       else if (active >= 0) status.textContent = `${t('Vaihe')} ${active + 1}/${phases.length} ${t('käynnissä')}`;
-      else status.textContent = `${t('Yhteensä')} ${fmt(Math.round(total * 10) / 10)} min · ${phases.length} ${t('vaihetta')}`;
+      else status.textContent = `${t('Yhteensä')} ${fmt(Math.round(total * 10) / 10)} min · ${phases.length} ${t(phases.length === 1 ? 'vaihe' : 'vaihetta')}`;
       bStart.hidden = active >= 0;
       bPrev.hidden = bNext.hidden = bStop.hidden = active < 0;
       bStart.disabled = !phases.length;
       bPrev.disabled = active <= 0;
-      bAdd.disabled = false;
+      bAdd.disabled = phases.length >= MAXP;
+      bAdd.title = bAdd.disabled ? t('Enintään 12 vaihetta') : '';
     }
     function showBanner(){
       banner.textContent = '';
@@ -3518,6 +3526,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     langBtn.title = lang === 'en' ? 'Suomeksi' : 'In English';
     dateFmt = new Intl.DateTimeFormat(lang === 'en' ? 'en-GB' : 'fi-FI', {weekday: 'long', day: 'numeric', month: 'long'});
     updateClock();
+    timerFrame.title = t('Kehäajastin');
+    $('#wheelBoard').setAttribute('aria-label', t('Tulostaulu'));
+    const toolsLink = $('#toolsLink');
+    toolsLink.hidden = !location.pathname.includes('/tyokalut/');   // the copy at the root has no tools beside it
+    toolsLink.setAttribute('href', lang === 'en' ? 'luokka/en/index.html' : 'luokka/index.html');
     translateTimer();
     document.dispatchEvent(new Event('langchange'));
   }
