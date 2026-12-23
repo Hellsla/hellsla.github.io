@@ -108,9 +108,9 @@
     {"type": "muistiinpano", "id": "ryhma", "title": "Latausasemalla oma ryhmä ja suoja", "cols": "c46",
      "left": [
        {"p": "**Sulake** suojaa johtoa. Koko valitaan johdon poikkipinta-alan mukaan.", "f": false},
-       {"p": "Siksi sähköasennusstandardi edellyttää, että jokaisella latauspisteellä on **oma ryhmä**, joka on mitoitettu sen virralle."},
+       {"p": "Lataus on pitkä suuri kuorma: virta on tuntikausia lähes sulakkeen nimellisvirta. Siksi sähköasennusstandardi edellyttää, että jokaisella latauspisteellä on **oma ryhmä**, joka on mitoitettu sen virralle."},
        {"p": "Oma **vikavirtasuoja** katkaisee virran, jos osa siitä vuotaa muuta reittiä ja ero on yli $30\\,\\text{mA}$."},
-       {"p": "Lataus on pitkä suuri kuorma, ja ulkona kaapelin eriste voi vaurioitua."}
+       {"p": "Ulkona kaapelin eriste voi vaurioitua."}
      ],
      "right": [{"fig": "kalvo/home", "f": false}],
      "notes": "Sähköasennusstandardi SFS 6000-7-722 edellyttää omaa ryhmää ja vikavirtasuojaa. Ulos asennetun aseman kotelolla on IP-luokka, esimerkiksi IP54."},

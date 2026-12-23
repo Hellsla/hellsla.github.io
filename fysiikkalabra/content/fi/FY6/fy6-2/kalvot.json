@@ -149,7 +149,7 @@
      "f": false
     }
    ],
-   "notes": "Virta voi kasvaa niin suureksi, että mittarin sulake palaa. Kun sulake on palanut, mittari on poissa piiristä ja lamppu syttyy uudelleen."
+   "notes": "Kuvan piirissä vastus rajoittaa virran noin 0,15 A:iin. Ilman vastusta virta voi kasvaa niin suureksi, että mittarin sulake palaa. Kun sulake on palanut, mittari on poissa piiristä ja lamppu syttyy uudelleen."
   },
   {
    "type": "ennusta",

@@ -302,7 +302,7 @@
      "math": "k = 8{,}988 \\cdot 10^{9}\\,\\tfrac{\\text{N}\\,\\text{m}^2}{\\text{C}^2}",
      "f": "k"
     },
-    {
+    {"p": "Pätee pistevarauksille; pienillä palloilla $r$ on keskipisteiden väli.", "f": "k"}, {
      "p": "Kaksinkertainen etäisyys: voima **neljäsosaan**."
     },
     {
