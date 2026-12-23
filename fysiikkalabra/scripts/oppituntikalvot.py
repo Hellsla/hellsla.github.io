@@ -22,9 +22,11 @@ SRC = "kalvot.json"
 ASSETS = ROOT / "assets/shared/oppituntikalvot"
 OUT_DIR = "kalvot"
 # the boxes: (class, name, pen). Each has its own colour, border and icon, so they differ without colour too.
-KINDS = {"title": ("", "", True), "kokeile": ("kokeile", "Kokeile", False), "ennusta": ("ennusta", "Ennusta", False), "pohdi": ("ennusta", "Pohdi", False),
-         "muistiinpano": ("muisti", "Muistiinpano", True), "tilanne": ("tilanne", "Tilanne", False), "esimerkki": ("esim", "Esimerkki", True),
-         "ratkaisu": ("ratk", "Ratkaisu", True)}
+# The third value is the pencil's default (teacher 2026-12-23: not on every slide, one worked example's solution only):
+# a slide's own "pen": true|false decides. "teoria" is a note that is not copied.
+KINDS = {"title": ("", "", False), "kokeile": ("kokeile", "Kokeile", False), "ennusta": ("ennusta", "Ennusta", False), "pohdi": ("ennusta", "Pohdi", False),
+         "muistiinpano": ("muisti", "Muistiinpano", True), "teoria": ("muisti", "Teoria", False), "tilanne": ("tilanne", "Tilanne", False), "esimerkki": ("esim", "Esimerkki", False),
+         "ratkaisu": ("ratk", "Ratkaisu", False)}
 PEN_NAME = "Kirjoita vihkoon"
 ICONS = {
     # the pen: a tilted fountain pen with its nib, drawn here (no emoji)
@@ -128,6 +130,12 @@ def cropped(svg, b):
     return re.sub(r'viewBox="[^"]*"', 'viewBox="' + b["crop"] + '"', svg, count=1) if "crop" in b else svg
 
 
+def sized(svg):
+    """The picture's own proportion as --ar, so that the title's box can be exactly as large as the picture."""
+    box = re.search(r'viewBox="\s*[\d.-]+[ ,]+[\d.-]+[ ,]+([\d.]+)[ ,]+([\d.]+)', svg)
+    return re.sub(r"<svg ", f'<svg style="--ar:{float(box[1]) / float(box[2]):.4f}" ', svg, count=1) if box else svg
+
+
 def block(b, figs, in_list=False):
     at = f_attr(b)
     add = lambda cls: (at.replace('class="f', f'class="{cls} f') if at else f' class="{cls}"')
@@ -143,8 +151,10 @@ def block(b, figs, in_list=False):
         out = []
         for i, o in enumerate(b["options"]):
             right = ' data-right="1"' if o.get("right") else ""
-            out.append(f'<li{right}><span class="opt-k">{"ABCD"[i]}</span>{cropped(figs(o["fig"]), b)}</li>')
-        return '<ol class="opts">' + "".join(out) + "</ol>"
+            body = cropped(figs(o["fig"]), b) if "fig" in o else f'<span class="opt-t">{md(o["text"])}</span>'
+            out.append(f'<li{right}><span class="opt-k">{"ABCD"[i]}</span>{body}</li>')
+        cls = "opts" + ("" if "fig" in b["options"][0] else " text") + (" thick" if b.get("thick") else "")
+        return f'<ol class="{cls}">' + "".join(out) + "</ol>"
     raise ValueError(f"unknown block {sorted(b)}")
 
 
@@ -169,6 +179,7 @@ def slide(n, s, figs, deck):
     if kind not in KINDS: raise ValueError(f"slide {n}: unknown type {kind!r}")
     cls, name, pen = KINDS[kind]
     sid = s.get("id") or f"k{n}"
+    pen = s.get("pen", pen)
     name = s.get("box", name)
     notes = f'<aside class="notes"><p>{md(s["notes"])}</p></aside>' if s.get("notes") else ""
     pen_svg = f'<span class="pen">{icon("pen", PEN_NAME)}</span>' if pen else ""
@@ -176,7 +187,7 @@ def slide(n, s, figs, deck):
         keys = "".join(f"<li>{md(k)}</li>" for k in s["keys"])
         return (f'<section class="slide dark k-title" id="{sid}"><div class="title-grid"><div><p class="eyebrow">{md(s["eyebrow"])}</p>'
                 f'<h1>{md(deck["title"])}</h1><ul class="keys">{keys}</ul><p class="penline">{icon("pen", PEN_NAME)}<span>= {PEN_NAME.lower()}</span></p></div>'
-                f'<figure class="fig">{figs(s["fig"])}</figure></div>{notes}</section>')
+                f'<figure class="fig">{sized(cropped(figs(s["fig"]), s))}</figure></div>{notes}</section>')
     if kind == "kokeile":
         head = (f'<header class="kh"><span class="badge">{icon("kokeile")}{html.escape(name)}</span>' + (f"<h2>{md(s['title'])}</h2>" if s.get("title") else f'<h2 class="vh">Simulaatio</h2>') + "</header>")
         src = f'{deck["id"]}-sim.html'
@@ -187,7 +198,8 @@ def slide(n, s, figs, deck):
     cols = f'<div class="cols {s.get("cols", "")}"><div class="stack">{left}</div>' + (f'<div class="stack side">{right}</div>' if right else "") + "</div>"
     if not right: cols = f'<div class="stack one">{left}</div>'
     head = (f'<header class="bh"><span class="badge">{icon(cls if cls in ICONS else "muisti")}{html.escape(name)}</span><h2>{md(s["title"])}</h2>{pen_svg}</header>')
-    return f'<section class="slide k-{cls}" id="{sid}"><div class="kbox">{head}{cols}</div>{notes}</section>'
+    extra = (" haspen" if pen else "") + (" k-teoria" if kind == "teoria" else "")
+    return f'<section class="slide k-{cls}{extra}" id="{sid}"><div class="kbox">{head}{cols}</div>{notes}</section>'
 
 
 KATEX_CONFIG = r"""<script>(function(){var M={'\\qv':'\\htmlClass{qv}{#1}','\\qa':'\\htmlClass{qa}{#1}','\\qf':'\\htmlClass{qf}{#1}','\\qn':'\\htmlClass{qn}{#1}'};
@@ -225,20 +237,21 @@ def deck_html(deck, figs, lang):
 def sim_page(deck, folder, meta, lang):
     """The chapter's simulation alone, for the slide's frame: the lesson's own sim.js, sim-embed.js and strings."""
     kind, src, pub = courses.sim_dir(folder, meta)
-    if kind == "lesson": raise ValueError(f"{folder.name}: a simulation that is the lesson's own sim.js (FY3) is not supported yet")
+    script, base = f"../{pub}/sim.js", f"../{pub}/"
+    if kind == "lesson": script, base = f"../{folder.name}-sim.js", "../"     # FY3: published as <id>-sim.js beside the pages
     T = i18n.T(lang)
     data = {"js": T("js"), "format": {"decimal": T("format.decimal")}, "sim": i18n.sim_strings(i18n.sim_key(src / "sim.js"), lang) or i18n.sim_strings(i18n.sim_key(src / "sim.js"))}
-    model = f'<script src="../{pub}/model.js"></script>' if (src / "model.js").is_file() else ""
-    css = f'<link rel="stylesheet" href="../{pub}/sim.css">' if (src / "sim.css").is_file() else ""
+    model = f'<script src="../{pub}/model.js"></script>' if kind != "lesson" and (src / "model.js").is_file() else ""
+    css = f'<link rel="stylesheet" href="../{pub}/sim.css">' if kind != "lesson" and (src / "sim.css").is_file() else ""
     return f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
 <title>Ruukkilabra | {html.escape(deck["title"])}: simulaatio</title>
 <link rel="stylesheet" href="../vendor/katex/katex.min.css"><link rel="stylesheet" href="../site.css">{css}<link rel="stylesheet" href="simu.css">
 </head><body class="simpage">
 <script id="fl-strings" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>
-<section id="sim" class="sim-expanded"><div id="sim-root" data-base="../{pub}/"></div></section>
+<section id="sim" class="sim-expanded"><div id="sim-root" data-base="{base}"></div></section>
 <script src="../vendor/katex/katex.min.js"></script><script src="../vendor/katex/contrib/auto-render.min.js"></script>
-<script src="../vendor/p5.min.js"></script><script src="../sim-embed.js"></script>{model}<script src="../{pub}/sim.js"></script>
+<script src="../vendor/p5.min.js"></script><script src="../sim-embed.js"></script>{model}<script src="{script}"></script>
 <script src="simu.js"></script>
 </body></html>
 """
@@ -308,7 +321,9 @@ def write(out, lesson=None, lang=i18n.SOURCE):
             for ref in pics_of(text):
                 (out / ref).parent.mkdir(parents=True, exist_ok=True); shutil.copy(courses.pic_source(ref), out / ref)
         kind, src, pub = courses.sim_dir(folder, courses.meta_of(folder)) or (None, None, None)
-        if src and not (out / pub / "sim.js").is_file(): shutil.copytree(src, out / pub, dirs_exist_ok=True)
+        if kind == "lesson":
+            if not (out / f"{folder.name}-sim.js").is_file(): shutil.copy(courses.lesson_file(folder, "sim.js"), out / f"{folder.name}-sim.js")
+        elif src and not (out / pub / "sim.js").is_file(): shutil.copytree(src, out / pub, dirs_exist_ok=True)
     if not lesson:
         (dest / "index.html").write_text(index_html(decks, lang), encoding="utf-8"); made.append(f"{OUT_DIR}/index.html")
     for src, rel in ((ROOT / "templates/vendor", "vendor"), (ROOT / "assets/shared/brand", "brand")):
