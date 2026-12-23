@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7a3ea44cfb0dfaf5
+CONTENT-HASH: 5256f1a4ff9de08c
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout — the unchanged two earlier Minor notes (faint plot-card outline, pale speed streaks) still apply; optional.
+- [Minor] inquiry.json exp-1, oikean vaihtoehdon palaute — "Rivillä n = 1 se on nolla": sanan "se" viittaus on kaukana — "Rivillä $n = 1$ puolikas on nolla, koska …".
+- [Minor] inquiry.json exp-3, vihje 3 — "rivin $0{,}30\,\text{s}$ … puolikas" on tiivis — "Jaa satunnaisvirheen $0{,}30\,\text{s}$ rivin vaihteluvälin puolikas satunnaisvirheen $0{,}05\,\text{s}$ rivin puolikkaalla."
 
 ## Checked
-- Delta: sim.js only; the decimal sign inside LaTeX now follows the page language (Finnish default `{,}` kept).
-- Opened fy1-3-sim-390, fy1-3-sim-t50-390, fy1-3-sim-1280 and fy1-3-sim-t100-1280.
-- Readouts show the decimal comma correctly in Finnish ($2{,}18\,\text{s}$, $-0{,}220\,\text{s}$), units upright, axis ticks and T and mean markers legible, nothing clipped, layout intact at 390 and 1280 px.
-- Not reopened: figures, example, theory and exercises (unchanged).
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: changed choices, feedback, hints and solutions opened at 390 px; fig-1..4, sim-390; stage-herata/tutki/sovella/tarkista; no KaTeX errors or horizontal overflow.

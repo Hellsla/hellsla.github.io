@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 09de08280b31d094
+CONTENT-HASH: b21d1c5184fc4986
 
 ## Blocking
 
 ## Polish
-- lessons/FY1/fy1-8/figures.py:271 (fy1-8/two-balls-ramp) — The task now says that, in the picture, the balls also differ in size. The figure's description names the material (a plastic ball and a steel ball) but not the size, so a reader who cannot see the picture misses one of the differences. Also, the figure draws the 200 g steel ball as the larger one (r 18 vs 14 px). A solid 200 g steel ball has a radius of about 1,8 cm, and a solid 50 g plastic ball about 2,3 cm, so the steel ball would be the smaller one. — Fix: add a size word to the description (for example "pienempi/suurempi"), or leave the drawing as it is: a hollow plastic ball is possible, and the task only says the balls differ.
+- exercises/solutions.md:129 (L1-07) — The Mallivastaus puts the correct option in quotation marks as "…heilahdusajan pituuteen?", but the option and `answer` say "…heilahdusaikaan?". The meaning is the same, but the quote is not exact. — Fix: quote the option as it stands.
+- lessons/FY1/fy1-8/figures.py:251 (fy1-8/two-balls-ramp) — Still open from the previous report: the description names the materials of the balls but not their different sizes. — Fix: add a size word.
 
 ## Checked
-- The diff has three changes: the L2-05 task text, the L2-05 Vastaus, and one word in L3-03 ("mittauskerta" instead of "mittaustoisto").
-- L2-05 no longer claims "muuttaa vain massaa". The task and the figure now agree that the material and the size are not controlled, and the new question (name one uncontrolled variable) is answered in the Vastaus (size, material). The fairness argument is correct: a real difference could not be attributed to mass alone.
-- I recomputed L2-05 in my own script: means 3,12 s and 3,08 s, half-ranges 0,04 s, difference 0,04 s, 100 %; the intervals overlap. The answers.py value and the Järkevyys ("cannot be shown, not proof of no effect") are unchanged and right, as the guardrail requires.
-- L3-03: $(60-12)/(6\cdot 2{,}0) = 4{,}0$, unchanged. "Mittauskerta" (one run) is clearer than "toisto" for the 2,0 min unit, and the solution's $t_\text{toisto}$ is still consistent with it.
-- No other text in the exercise set still says that only the mass changes. L3-04, which builds on the same data, makes no fairness claim that contradicts this.
-- The hash was 09de08280b31d094 at the start and at the end.
+- The diff has three changes: two lengthened distractors in L1-07, the same two quotes in its Mallivastaus, and moved math delimiters in the Annettu line of L2-07.
+- L1-07 "Millainen heiluri on ja mistä osista se on tehty?": still wrong. It names no variable to change and none to measure; it asks for a description. Its feedback fits the longer text.
+- L1-07 "Miksi heiluri ylipäätään heiluu edestakaisin?": still wrong. It asks for an explanation and names no variables, and its feedback fits. The added word makes no false physics claim.
+- L1-07 has exactly one correct option (string length and period), which matches `answer`. The two new distractor texts are quoted exactly in the solution.
+- L2-07: the five $(t; s)$ points are unchanged and only the equals sign moved inside the math. My least-squares slope is 0,2995 m/s and 1/3,3 = 0,303 m/s; both agree with the answer 0,30 m/s.
+- The old option texts are no longer in exercises.json or solutions.md.
+- The hash was b21d1c5184fc4986 at the start and at the end.
