@@ -92,7 +92,7 @@ Ensin lepakko on liikkuva lähde, ja seinä on paikallaan oleva vastaanottaja. L
 **Kaava:** $f_\text{s} = f_0 \cdot \dfrac{v}{v - v_\text{L}}$ ja $f = f_\text{s} \cdot \dfrac{v + v_\text{H}}{v}$, ja koska $v_\text{H} = v_\text{L}$, $f = f_0 \cdot \dfrac{v + v_\text{L}}{v - v_\text{L}}$
 **Muunnokset:** Taajuus pysyy yksikössä $\text{kHz}$, koska nopeuksien suhteella ei ole yksikköä.
 **Sijoitus:** $f_\text{s} = 30{,}0\,\text{kHz} \cdot \dfrac{340\,\text{m/s}}{334\,\text{m/s}} = 30{,}54\,\text{kHz}$ ja $f = 30{,}54\,\text{kHz} \cdot \dfrac{346\,\text{m/s}}{340\,\text{m/s}} = 31{,}08\,\text{kHz}$. Silloin $\Delta f = 31{,}08\,\text{kHz} - 30{,}0\,\text{kHz} = 1{,}08\,\text{kHz}$
-**Vastaus:** Kaiun taajuus on noin $1{,}1\,\text{kHz}$ suurempi kuin lähetetyn pulssin taajuus. Vastauksessa on kaksi merkitsevää numeroa kuten nopeudessa $6{,}0\,\text{m/s}$. Lepakko kuulee kaiun taajuudella $f \approx 31{,}1\,\text{kHz}$.
+**Vastaus:** Kaiun taajuus on noin $1{,}08\,\text{kHz}$ suurempi kuin lähetetyn pulssin taajuus. Nopeudessa $6{,}0\,\text{m/s}$ on kaksi merkitsevää numeroa. Sillä tarkkuudella ero on noin $1{,}1\,\text{kHz}$. Lepakko kuulee kaiun taajuudella $f \approx 31{,}1\,\text{kHz}$.
 **Järkevyys:** Pienillä nopeuksilla kumpikin vaihe nostaa taajuutta noin osuudella $\tfrac{v_\text{L}}{v} = \tfrac{6{,}0}{340} \approx 1{,}8\,\%$. Yhteensä nousu on noin $3{,}5\,\%$, ja $$
 30{,}0\,\text{kHz} \cdot 1{,}035 \approx 31{,}1\,\text{kHz}
 $$. Kuultu taajuus on suurempi kuin $f_0$, kuten lähestyessä pitää olla.
@@ -106,7 +106,7 @@ Ultraäänen aallonpituus $11\,\text{mm}$ on hyttysen kokoluokkaa. Siksi hyttyne
 
 ### Yleisiä virheitä
 - b-kohdassa etäisyys lasketaan $d = vt \approx 4{,}1\,\text{m}$ ilman, että se jaetaan kahdella.
-- c-kohdassa lasketaan vain toinen vaihe, jolloin tulos on $30{,}5\,\text{kHz}$. Tai etumerkit valitaan niin, että lähestyvä lepakko kuulee matalamman taajuuden.
+- c-kohdassa lasketaan vain toinen vaihe, jolloin tulos on $30{,}5\,\text{kHz}$ ja ero vain $0{,}5\,\text{kHz}$. Tai etumerkit valitaan niin, että lähestyvä lepakko kuulee matalamman taajuuden.
 - c-kohdassa lepakon nopeus lisätään äänen nopeuteen ilman Dopplerin kaavaa, ja aallonpituus jätetään samaksi.
 - d-kohdassa sanotaan, että matala ääni on heikompi. Ratkaisevaa on kuitenkin aallonpituuden ja kohteen koon suhde.
 

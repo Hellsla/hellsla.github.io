@@ -727,7 +727,7 @@
    "kysymys": "Kuvassa kirjahylly on kallistettu eteenpäin niin, että se nojaa vain etureunaansa $P$ ja on kaatumisen rajalla: painopisteen kautta kulkeva pystysuora menee reunan $P$ kautta. Hyllyn syvyys on $d = 0{,}400\\,\\text{m}$ ja korkeus $h = 1{,}80\\,\\text{m}$. Laske kulma $\\alpha$.",
    "answer": 12.5288,
    "unit": "°",
-   "tolerance": 0.04,
+   "tolerance": 0.02,
    "mistakes": [
     {
      "value": 77.47,
@@ -742,7 +742,7 @@
     "**Kuvasta:** Painopiste on suorakulmion keskellä. Suorakulmaisen kolmion sivut ovat $\\dfrac{d}{2} = 0{,}200\\,\\text{m}$ ja $\\dfrac{h}{2} = 0{,}900\\,\\text{m}$, ja kulma $\\alpha$ on sivun $\\dfrac{d}{2}$ vastainen.",
     "**Periaate ja ratkaisu symbolisesti:** Kaatumisen rajalla painon vaikutussuora kulkee reunan $P$ kautta. Silloin $\\tan\\alpha = \\dfrac{d/2}{h/2} = \\dfrac{d}{h}$, joten $\\alpha = \\arctan\\dfrac{d}{h}$.",
     "**Sijoitus:** $\\alpha = \\arctan\\dfrac{0{,}400\\,\\text{m}}{1{,}80\\,\\text{m}} = 12{,}5^\\circ$.",
-    "**Järkevyys:** Hylly on kapea ja korkea, joten se voi kallistua vain vähän. Kulma on pieni, $\\alpha \\approx 13^\\circ$."
+    "**Järkevyys:** Hylly on kapea ja korkea, joten se voi kallistua vain vähän. Kulma on pieni, $\\alpha \\approx 12{,}5^\\circ$."
    ]
   },
   {

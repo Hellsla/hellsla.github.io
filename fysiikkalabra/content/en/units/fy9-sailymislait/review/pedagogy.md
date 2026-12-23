@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d97c2d0f1d3b525d
+CONTENT-HASH: 53e2cd4fe7c05357
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-Part d: 'own' (19 % less energy, converted to internal energy) and 'reasonableness' (6,5 m < 8,0 m, force small vs weight) are close; 'work is negative' is partly already earned in the calculation criterion. Acceptable, but a teacher may need to keep them apart.
+None.
+
 ## Checked
-Task total 3+3+4+5=15. Part d weight 5 suits the most demanding part (energy principle, two quantities, interpretation). Reasonableness criterion is observable and a student knows what earns it. No new mandatory task.
+- Activity "pyoraily": prompt at 5,0 m/s, key 14,06, mistake values and solution agree; new forgot-initial-speed feedback (13,15) names the error and repairs it; hints need no change.

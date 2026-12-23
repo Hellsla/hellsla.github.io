@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3122f10fbd0cf624
+CONTENT-HASH: a3f96549b04dbae0
+
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+- None.
 
 ## Polish
-- Ei huomautettavaa.
+- None.
 
 ## Checked
-Delta (fi, en, fi-easy): I = 45,45 A, P = RI² = 16,53 kW; häviöteho muuttuu johdon sisäenergiaksi.
+p-18: 2.898e-3/1.2e-6 = 2415 K; the band 2294–2536 K accepts the peak read as 1.15 µm (2520) and 1.25 µm (2318); 1.1 µm (2635), 1.3 µm (2229) and the Celsius value 2142 stay out.

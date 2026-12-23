@@ -641,7 +641,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Change about $-6.3\\,\\%$, so the momentum decreased by about $6\\,\\%$."
+              "detail": "Change about $-6.3\\,\\%$, so the momentum decreased by about $6.3\\,\\%$."
             }
           ]
         },

@@ -97,7 +97,7 @@
           "hints": [
             "When the cable goes slack, which force keeps the boat in place? Is its magnitude always the same?",
             "Static friction is only as large as the situation needs, at most $\\mu_0 N$. The boat stays if the static friction needed does not exceed this upper limit.",
-            "Calculate the static friction needed along the ramp, $mg\\sin 14^\\circ$, and compare it with the upper limit $\\mu_0\\,mg\\cos 14^\\circ$. At the limiting angle they are equal and the mass cancels."
+            "Calculate the static friction needed along the ramp, $mg\\sin 14^\\circ$, and compare it with the upper limit $\\mu_0\\,mg\\cos 14^\\circ$. At the limiting angle they are equal and the mass cancels. In which direction is the result rounded so that the boat is sure to start sliding?"
           ],
           "answer": {
             "value": 19.65,

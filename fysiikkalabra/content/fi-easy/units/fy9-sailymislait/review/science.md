@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 85939797edc1167d
+CONTENT-HASH: e77606d824d4602a
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
+
 ## Blocking
-None.
+- None.
+
 ## Polish
-None.
+- None.
+
 ## Checked
-Part points 3+3+4+5=15. Recomputed I=5,4 N s, v=12,56 m/s, Ek=33,9 J, h=8,04 m, Ep=27,4 J, W=-6,5 J, F=1,0 N, 19 %, mg=4,2 N: all match.
-New reasonableness criterion (6,5 m < 8,0 m, W negative, 1,0 N small vs 4,2 N) agrees with the solution's reasonableness check.
+Inquiry, cyclist: sqrt(25 + 431.6 − 258.8) = 14.06 m/s (51 km/h). Mistake values 21.37, 26.75, 197.8 and 13.15 recomputed; feedback matches each. The band 13.56–14.56 rejects the forgotten initial speed (13.15). Solution numbers, 456.6 and "more than half" (11 of 18.3 kJ) are right. Sovella s5 a: decrease 6.32 %.

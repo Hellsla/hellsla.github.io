@@ -423,15 +423,15 @@
           "id": "c",
           "kind": "calc",
           "points": 5,
-          "text": "Määritä suoran kulmakerroin. Kirjoita se vastausruutuun. Määritä sen avulla kärryn massa. Vertaa tulosta punnittuun massaan.",
+          "text": "Määritä suoran kulmakerroin. Määritä sen avulla kärryn massa. Vertaa tulosta punnittuun massaan.",
           "hints": [
             "Mitä suoran kulmakerroin kertoo, kun tiedät, mitä akseleilla on?",
             "Mallin mukaan $F = k\\cdot\\dfrac{1}{T^2}$ ja $k = 4\\pi^2 mr$. Kulmakerroin on $k = \\dfrac{\\Delta F}{\\Delta(1/T^2)}$.",
             "Lue kaksi pistettä sovitetulta suoralta. Pisteiden pitää olla kaukana toisistaan. Älä käytä mittauspisteitä. Laske $k$ yksikköineen. Ratkaise $m$ ensin symbolein. Vertaa tulosta punnittuun massaan $0{,}200\\,\\text{kg}$."
           ],
           "answer": {
-            "value": 1.95,
-            "unit": "N·s²",
+            "value": 0.1976,
+            "unit": "kg",
             "tolerance": 0.04
           },
           "criteria": [

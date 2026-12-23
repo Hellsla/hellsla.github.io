@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a729dadc5cd9e9d4
+CONTENT-HASH: f279be67b09042dd
 
-Delta: vain uudet 'mistakes'-kohdat (fi, en, fi-easy), B 593.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
-Ei ole.
+None.
 
 ## Polish
-Ei ole.
+None.
 
 ## Checked
-p-2 (196,1), p-24 (44). Palautteet ohjaavat yhtälöön ja massojen sijoitukseen antamatta vastausta; kolme kieltä vastaavat toisiaan. Ruutukuva: en p-2 (390 px).
+- Only the answer tolerance changed (diff, three languages); questions unchanged. The wider limits accept the reasonable rounded or graph-read answers the audit lists.

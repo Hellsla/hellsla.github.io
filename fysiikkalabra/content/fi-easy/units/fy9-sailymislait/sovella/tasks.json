@@ -641,7 +641,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Muutos on noin $-6{,}3\\,\\%$, eli liikemäärä pieneni noin $6\\,\\%$."
+              "detail": "Muutos on noin $-6{,}3\\,\\%$, eli liikemäärä pieneni noin $6{,}3\\,\\%$."
             }
           ]
         },

@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fcce277d17215056
+CONTENT-HASH: 4999966ca9ac28ea
+
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+- None.
 
 ## Polish
-- Ei huomautettavaa.
+- None.
 
 ## Checked
-Delta: 11 tehtävää, pisteet 10 · 15 + 20 = 170; yhden aloitetun lisäksi muita on kymmenen, samoin tehtävän 7 lisäksi.
+The only change under this unit is Sovella s11 b. Recomputed: 43.8 t; sea-water density gives 44.86 t, now rejected. The inquiry is untouched.

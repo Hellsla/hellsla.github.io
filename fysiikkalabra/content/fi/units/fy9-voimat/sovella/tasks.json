@@ -97,7 +97,7 @@
      "hints": [
       "Kun vaijeri löystyy, mikä voima pitää venettä paikallaan? Onko sen suuruus aina sama?",
       "Lepokitka on vain niin suuri kuin tilanne vaatii, enintään $\\mu_0 N$. Vene pysyy, jos tarvittava lepokitka ei ylitä tätä ylärajaa.",
-      "Laske lepokitkan tarve luiskan suunnassa, $mg\\sin 14^\\circ$, ja vertaa sitä ylärajaan $\\mu_0\\,mg\\cos 14^\\circ$. Rajakulmalla nämä ovat yhtä suuret, ja massa supistuu pois."
+      "Laske lepokitkan tarve luiskan suunnassa, $mg\\sin 14^\\circ$, ja vertaa sitä ylärajaan $\\mu_0\\,mg\\cos 14^\\circ$. Rajakulmalla nämä ovat yhtä suuret, ja massa supistuu pois. Kumpaan suuntaan tulos pyöristetään, jotta vene varmasti lähtee liukumaan?"
      ],
      "answer": {
       "value": 19.65,

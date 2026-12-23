@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a47309aea7436538
+CONTENT-HASH: c6136dac794cb099
+
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+- None.
 
 ## Polish
-- Ei huomautettavaa.
+- None.
 
 ## Checked
-Delta: radon noin 4 mSv; sopii keskiarvoon 5,9 mSv ja lukuun fy8-13. Muualla jaksossa ei ole vanhaa arvoa 3 mSv.
+The only change under this unit is its Sovella set (s5 a, s8 d). Recomputed: 153.1 s and 23.6 cm. The inquiry is untouched. The accepted ranges in the Sovella criterion and solution now agree.

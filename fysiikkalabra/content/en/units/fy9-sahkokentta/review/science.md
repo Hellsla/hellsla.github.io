@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8e64e6c3a1c418
+CONTENT-HASH: 8a17033c9ef5c376
 
-Delta review: the hints on the 30 written parts of sovella/tasks.json (s1–s8), against the rubric, model solution and answers.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-1. s7 b, hint 2 (en): $F_E = QE$, $Q = 2e$ where the rubric writes $F = qE$; optional: "The electric force is $F = qE$ ... The charge of the alpha particle is $q = 2e$."
+- None.
 
 ## Checked
-- Each hint says the same physics as fi, with the rubric's model, symbols and sign conventions (s1 small-angle ratio route, s2 constant $Q$ after disconnection, s3 linearisation in $1/d$ with intercept, s4 $12\,\text{kV}$ to earth, s5 simultaneous $U$ and $I$, s6 $F = 2P/v$, s7 zero-level shift, s8 rounding $R_\text{min}$ up).
-- Numbers recomputed: $5.0\cdot10^{-4}\,\text{kg}$, $3.00\cdot10^{-3}\,\text{m}$, $1\,\text{pF·mm} = 10^{-15}\,\text{F·m}$, $0.0400\,\text{m}^2$, $5\cdot10^{-5}\,\text{km}$, $0.0060\,\text{m}^2$, $30\cdot24\cdot3600\,\text{s}$, $0.030\,\text{A}$: all correct.
-- No hint gives a final answer; decimal points; LaTeX.
+The only change under this unit is Sovella s8 c. Recomputed: (6.0 − 2.2) V / 0.030 A = 126.7 Ω, rounded up to 130 Ω; the band 124.7–131.9 Ω accepts a reading of 2.25 V (125 Ω) and rejects 122 Ω and 200 Ω (LED voltage forgotten). The solution agrees.

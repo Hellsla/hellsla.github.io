@@ -727,7 +727,7 @@
    "kysymys": "In the figure a bookshelf is tilted forwards so that it rests only on its front edge $P$ and is at the limit of tipping: the vertical through the centre of mass passes through the edge $P$. The depth of the shelf is $d = 0.400\\,\\text{m}$ and its height $h = 1.80\\,\\text{m}$. Calculate the angle $\\alpha$.",
    "answer": 12.5288,
    "unit": "°",
-   "tolerance": 0.04,
+   "tolerance": 0.02,
    "mistakes": [
     {
      "value": 77.47,
@@ -742,7 +742,7 @@
     "**Reading the figure:** The centre of mass is in the middle of the rectangle. The sides of the right triangle are $\\dfrac{d}{2} = 0.200\\,\\text{m}$ and $\\dfrac{h}{2} = 0.900\\,\\text{m}$, and the angle $\\alpha$ is opposite the side $\\dfrac{d}{2}$.",
     "**Principle and solving symbolically:** At the limit of tipping the line of action of the weight passes through the edge $P$. Then $\\tan\\alpha = \\dfrac{d/2}{h/2} = \\dfrac{d}{h}$, so $\\alpha = \\arctan\\dfrac{d}{h}$.",
     "**Substitution:** $\\alpha = \\arctan\\dfrac{0.400\\,\\text{m}}{1.80\\,\\text{m}} = 12.5^\\circ$.",
-    "**Reasonableness:** The shelf is narrow and tall, so it can only be tilted a little. The angle is small, $\\alpha \\approx 13^\\circ$."
+    "**Reasonableness:** The shelf is narrow and tall, so it can only be tilted a little. The angle is small, $\\alpha \\approx 12.5^\\circ$."
    ]
   },
   {

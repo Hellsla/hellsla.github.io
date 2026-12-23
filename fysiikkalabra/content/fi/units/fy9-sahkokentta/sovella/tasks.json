@@ -1235,7 +1235,7 @@
      "answer": {
       "value": 128.3,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.028
      },
      "criteria": [
       {

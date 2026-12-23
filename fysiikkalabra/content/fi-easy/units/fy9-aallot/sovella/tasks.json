@@ -287,7 +287,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\Delta f = f - f_0 \\approx 1{,}1\\,\\text{kHz}$. Kaiun taajuus on siis noin $31{,}1\\,\\text{kHz}$"
+              "detail": "$\\Delta f = f - f_0 \\approx 1{,}08\\,\\text{kHz}$. Kaiun taajuus on siis noin $31{,}1\\,\\text{kHz}$"
             }
           ]
         },

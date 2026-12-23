@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7a537abe4c2dbe77
+CONTENT-HASH: 6319ee9a6aa6c257
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
-None.
+- None.
 
 ## Polish
-- s7a: the sf rule in the calculation criterion (two sf) matches the model answer, but the read value 18,6 m/s has three sf; the same holds in the unchanged model solution, so it is not a new defect.
-- s7d (unchanged part): the criterion shows k ≈ 0,31 and then uses 0,315; rounding only.
+- None.
 
 ## Checked
-Recomputed s7 (a: 9,3 and 1,5 m/s²; b: 623 N, 85 %; sums 3+4+4+4=15) and s8 (d: 12,25 m, 17,6 m; sums 5+3+4+5+3=20); criteria match the model solutions.
-New calculation criteria (s7a, s7b) and the new reasonableness criterion (s8d) are physically correct; sf statements consistent with the data.
+s1 c: arctan 0.35 = 19.29°; key 19.65 accepts 19.15–20.15° (19.3 and 20 in, 19 and the sine error 20.5 out). s7 c: 44.5·sqrt(735.75/623.25) = 48.35 m/s; accepts 47.38–49.32, the graph's last point 47.3 is out, a₂ = 1.4–1.6 m/s² stays in. The new hint on the rounding direction is right: up, since the boat stays at 19°. Question, hints, criteria and solution agree.

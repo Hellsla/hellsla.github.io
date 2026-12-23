@@ -1,8 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3122f10fbd0cf624
+CONTENT-HASH: a3f96549b04dbae0
+
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
 None.
+
+## Checked
+- Only the answer tolerance changed (diff, three languages); questions unchanged. The wider limits accept the reasonable rounded or graph-read answers the audit lists.
