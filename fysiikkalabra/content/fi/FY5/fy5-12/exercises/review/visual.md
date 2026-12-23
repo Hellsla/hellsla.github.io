@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 90e7ee541ca1ca56
+CONTENT-HASH: 3b43b96a5b61d54f
 
 ## Blocking
 (none)
@@ -8,9 +8,9 @@ CONTENT-HASH: 90e7ee541ca1ca56
 (none)
 
 ## Checked
-- Delta: new common-mistake feedback. Entered every mistake value in preview/fy5-12.html at 390 px: all 18 feedbacks of the set show, no horizontal overflow; opened a crop of one rendered feedback (longest, maths included).
-- Opened the rewritten perpendicular-bisector sentence of the solution (crop from the preview, 390 px): fluent, unambiguous, wraps cleanly.
-- Opened fy5-12-open-exercises-L2-1280-2.png: solution layout intact.
+- Delta; captures were stale (old exercise hash) and were regenerated for this hash.
+- open-exercises-L3-1280-7…9: task 12-23 solution with four-figure path differences; chains aligned, decimal commas, no clipping.
+- open-exercises-L3-1280-6 and L2-1280-1…12 (samples): layout intact.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

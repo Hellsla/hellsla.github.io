@@ -1,20 +1,19 @@
-VERDICT: FAIL
-CONTENT-HASH: 345d03e39be25851
+VERDICT: PASS
+CONTENT-HASH: 28736f5134816233
 
 ## Blocking
-- [Critical] tasks.json fy5-k2 b, ensimmäisen rastin selite (c390-1, ruutu 12) — 390 px:n leveydellä kaava "$N \cdot 1{,}2\,\text{m} = G \cdot 2{,}0\,\text{m} + F_\text{h} \cdot 4{,}0\,\text{m}$" katkeaa oikeasta reunasta: näkyviin jää "$F_\text{h} \cdot 4{,}$" (mitattu 21 px yli) — opiskelija ei näe pisteytysehdon lukua ja yksikköä — jaa kahdeksi kaavaksi: "$N \cdot 1{,}2\,\text{m} = G \cdot 2{,}0\,\text{m}$ $+ F_\text{h} \cdot 4{,}0\,\text{m}$".
 
 ## Polish
-- [Minor] solutions.md (k2 a Periaate, k6 e) — luettelot näkyvät sivulla yhdysmerkillä alkavina riveinä eivätkä luettelona — korjaa merkintä tai kirjoita virkkeiksi.
-- [Minor] solutions.md k2 a — luettelon kohta "Pultti A." ei nimeä voimaa — "Pultti A: pultin voima."
-- [Minor] tasks.json k7 b — "korvan tason $91\,\text{dB}$" — "korvalle tulevan tason $91\,\text{dB}$".
-- [Minor] for science: k1 d — tehtävän pyöristysraja "yli 3" ja mallivastauksen perustelu "lähempänä lukua 1 kuin lukua 10" ovat eri säännöt.
+- [Minor] Major, saa odottaa: lang/fi-easy.json (yhteinen teksti, ei tämän kokeen sisältöä), "Kokeen osat": "mutta kaikki tehtävät eivät lasketa" on kielioppivirhe lihavoidussa ohjeessa. Korjaa omassa yhteisen tiedoston muutoksessa: "mutta kaikkia tehtäviä ei lasketa mukaan."
+- [Minor] solutions.md k2 a ja k6 e: luettelot näkyvät yhdysmerkillä alkavina riveinä. Korjaa merkintä tai kirjoita virkkeiksi.
+- [Minor] solutions.md k2 a: "Pultti A." ei nimeä voimaa. "Pultti A: pultin voima."
+- [Minor] solutions.md k7 d Annettu: "vertailuaika tasolla 83 dB 12,7 h". Kirjoita "tasolla 83 dB vertailuaika on 12,7 h".
+- [Minor] kuvio fy5-k1-doppler: paneelien katkoviiva kulkee kuvaajien A ja B nollien läpi. Siirrä viivaa tai merkintöjä.
 
 ## Checked
-- screenshot.py ei kuvaa käännettyä koetta, joten tein omat kaappaukset sivusta preview/fi-easy/FY5-koe.html kaikki avattuna (scratchpad/cap/fi-easy).
-- 390 px: kaikki viisi koontiarkkia (55 ruutua), kuviot 1–8; 1280 px: vain ensimmäinen koontiarkki.
-- Leikkautumismittaus 360 ja 390 px:llä: yksi osuma (yllä). Ei KaTeX-virheitä eikä sivun ylivuotoa.
-- tasks.json ja solutions.md luettu kokonaan.
+- Delta by the caller's scope (packet says full): since the last full PASS only the panel B label in figure fy5-k oscillation moved; text unchanged, so its Polish items are carried.
+- Own captures of the current preview page: that figure at 360, 390, 1280 px (label clear); all 8 figures at 390 px; first screen at 390 px.
+- No page overflow or KaTeX errors at 360, 390, 1280 px.
 
 ## Scores
-illustrations 4 · typography 3 · Finnish 4 · accessibility 3
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

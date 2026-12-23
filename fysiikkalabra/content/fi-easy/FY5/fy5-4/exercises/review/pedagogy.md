@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9c5cc29e6980fe7e
+CONTENT-HASH: 568afd434df88ea8
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta only (L3-03 Järkevyys): at least 460 m (453 m rounded up) applies the safe-side rounding the same solution uses; clear language. Figure and text changes are teacher-approved.
+- Delta: force-diagram descriptions now give the friction size as a fraction of the weight and say the horizontal direction has its own scale; the model answer's last sentence is clearer.

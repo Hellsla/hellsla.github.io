@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 9f9fa5941752075f
+CONTENT-HASH: c1006fe049825d83
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
-- fy5-6-open-exercises-L2-1280-7 (6-19 solution, corrected ISS speed) and -12 (6-21 model answer, rewritten outer-planets sentence, Järkevyys): aligned chains, decimal mark per language, units upright, no clipping.
-- Changed solutions.md lines read in the diff.
+- Delta review of the fi-easy exercise set since the previous visual report (source diff read).
+- Cards 6-6 and 6-23 at 390 px, all open: feedback, solution chain with three decimals, 89 % consistent.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

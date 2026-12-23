@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5964693add61c22d
+CONTENT-HASH: 868be97319692030
 
 ## Blocking
+- none
 
 ## Polish
-- None.
+- [Minor] Pohjatiedot, Voima ja vastavoima — "Muistat Newtonin kolmannen lain voimasta ja vastavoimasta." is awkward — "Kaksi kappaletta vaikuttaa toisiinsa yhtä suurilla, vastakkaissuuntaisilla voimilla."
 
 ## Checked
-- batch delta review: fy5-5: sim-390, fig-1..11-390, fig-row-1280, theory-1280-3 (changed paragraph).
+- Delta review. Captures were current (stamp matches the hash); figure captures opened as per-lesson montages at native 390 px; Pohjatiedot (prior) opened and read at 390 px.
+- fig-1..11, theory-1280-3.
+- kuvaaja and rakenteet: legible, consistent with the descriptions and the "noin 100 µN" reading.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

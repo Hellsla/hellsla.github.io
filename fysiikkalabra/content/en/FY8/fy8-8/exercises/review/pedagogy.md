@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 775100da1c016eff
+CONTENT-HASH: c98b4f967c139f41
 
 ## Blocking
-
-(none)
+None.
 
 ## Polish
-
-(none)
+- content/en/FY8/fy8-8/exercises/solutions.md, fy8-8-L2-03 "Find" — "how many times the energy $E_\text{g}$ of a green photon $E_\gamma$ is" makes the reader hunt for the verb's subject — "how many times as large $E_\gamma$ is as the energy $E_\text{g}$ of a green photon".
 
 ## Checked
-
-- L1-02: the 222 hint is now a question ("how many nucleons leave with the alpha particle?"). It names the misconception (A unchanged), points to the principle and does not give 218. Protected teacher wording, not contested.
-- Removing the 220 distractor leaves L1-02 with one real mistake; the other tasks' mistakes are unchanged and still match answers.py.
-- The change touches nothing else (levels, solutions, language, phone layout); the previous pass stands.
+- L2-08: "charge number" in the principle and model answer now matches the lesson's decay-equation rule, the task's option feedback and the meaning of the subscripts (electrons included).
+- L2-01: "The energy of this photon" removes an unclear "Its".
+- L2-07 graph reading: "over the range $0 \dots 2500$" is correct English; the reading steps are unchanged.
+- Teacher-approved exercises.json text not re-judged.

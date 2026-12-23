@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3470d5f2cc2837f0
+CONTENT-HASH: 4766109c620dafd8
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-batch delta review: the added sentence on more precise masses is clear and helps a student who recomputes the table.
+- Re-review by targeted check: the packet is full mode, but I checked what changed since the last passed report (diff of lesson, inquiry, meta and figure source; changed pictures), not a full re-read.
+- Graph reading now says about 100 µN, matching what can be read; structures figure legible.

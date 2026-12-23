@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ff9c896f12041282
+CONTENT-HASH: b1095deb6cf3ea21
 
 ## Blocking
-- none
 
 ## Polish
-- none
 
 ## Checked
-- Delta ("välisen kolmion pinta-ala. Kolmion kanta on ..."), rendered at 390 px from the current preview with the formula box and the $(x, F_\text{v})$ figure: clear short sentences; figure legible, nothing clipped.
-- Contact sheet contact-1 (downscaled): layout of the lesson intact.
+- Delta review of the fi-easy lesson since the previous visual report (source diff read).
+- all fig-*-390 captures (one montage); changed pictures (pari) with their labels.
+- Pohjatiedot opened at 390; changed question "Mihin energiaan…" re-rendered at 390.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9c5cc29e6980fe7e
+CONTENT-HASH: 568afd434df88ea8
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta, round 2: only the packet's diff was judged, in the context of its tasks and solutions.
-- L3-03 recomputed: r = v²/(0.25g) = 201.4 m at 80 km/h; 2.25 times that, or directly (120/3.6)²/(0.25g), is 453.05 m. "At least 460 m (453 m rounded up)" is right: a smallest allowed value is rounded up, as in the answer 210 m. The earlier Polish item is resolved.
-- Script comparison: numeric answers, units, tolerances, mistake values and the positions of the correct options equal the Finnish set.
-- Hash the same at the start and the end.
+- Delta: only the packet's diff judged, in its context.
+- L3-01 and L3-03: friction is said to be a tenth and a quarter of the weight in magnitude, with its own horizontal scale in the figure; the old wording gave the drawn length wrongly.
+- L1-06: the changed sentence describes the feeling; the door still pushes the passenger inwards.
+- All numeric answers recomputed with my own formulas (L3-03 201,4 m, rounded up to 210 m; L3-01 27,6 km/h, rounded down to 27 km/h): inside the tolerances.
+- Force-diagram blocks identical to the Finnish set.
+- One correct option in every choice; hash the same at the start and the end.

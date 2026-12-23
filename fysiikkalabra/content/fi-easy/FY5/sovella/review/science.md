@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: e490c0b0528465b9
+CONTENT-HASH: e6434fb975b2ed51
 
 ## Blocking
-- none.
+None.
 
 ## Polish
-(Carried over from round 1; the text they concern is unchanged.)
-- solutions.md, fy5-s4, also accepted, part d — the intensity method replaces the first criterion's step, but that tick is not listed, so a student could lose a point — name it, and let the criterion accept 94 dB from I₂ = 4I₁.
-- solutions.md, fy5-s3, also accepted, part b — a calculator fit earns the slope tick, whose text asks for two points — widen it as in fy5-s2 b.
-- tasks.json, fy5-s1 b — the 4 % tolerance reaches 2.6 t, which the solution rejects — use 2579 and a smaller tolerance.
-- solutions.md, fy5-s3 c — 0.02 s in T is 0.02–0.03 s² in T², close to the intercept 0.028 s² — rest the conclusion on the observed scatter (at most 0.005 s²).
-- tasks.json, fy5-s4 — 20.0 °C is given for the tuning, not for the recorded signal that b uses with 343 m/s — say so.
-- solutions.md, fy5-s3, also accepted, part d — the Finnish condition is missing (the student says and justifies that the spring's mass is ignored) — add it.
+- solutions.md, fy5-s3, also accepted, part d: the Finnish condition is missing (the student says that the spring's mass is ignored and justifies it); add it, so that the two points are given on the same terms.
+- solutions.md, fy5-s1 c: "$$…1200 kNm$$, Vastapainon momentti": a comma before a new sentence; use a full stop.
+- solutions.md, fy5-s3 c: 0.02 s in T is 0.02–0.03 s² in T², about the size of the intercept 0.028 s²; one clause could say the observed scatter turned out smaller.
 
 ## Checked
-- Round 2. The committed version gives the round 1 PASS hash, and the diff from it is one sentence: fy5-s3 d now asks for "a model that also explains the deviation in part c".
-- The new sentence is right: the deviation (intercept 0.028 s²) is explained by the spring's moving mass, so the task still asks for the effective mass, now without giving it away.
-- Recomputed: 0.433 m/s with a third of the spring's mass (265 g), 0.434 m/s with the graph's 14 g (264 g), 0.446 m/s with a massless spring. The first two round to 0.43 m/s.
-- It agrees with part c, the solution ("the model of the problem"), the three criteria and the accepted answers (14 g in full; a massless spring two points of three, because it does not explain the deviation).
-- A hook-mass explanation in part c, which is accepted, leads to the same model and answer.
-- Not recomputed in this round: the other tasks, answers.py and the figures, all unchanged since the round 1 PASS.
-- practice.py check: OK. The hash was the same at the start and the end.
+- Full review; the packet gave no SCOPE line.
+- All 11 answers recomputed from the task data with my own script (root finding for the crane, γM from each moon, own line fit, energy dose directly from intensities); every one agrees with tasks.json and solutions.md within tolerance.
+- s1: 21 m; 2579 kg, rounded down to 2.5 t; at most 1.92 t added, then 3058 kg, so 3.0 t; 608 kNm with two tonnes; 0.598° (0.602° with the load's own radius, still 0.60°).
+- s2: γM per moon 1.266–1.272 · 10¹⁷ m³/s²; 1.90 · 10²⁷ kg; 160 100 km, the same from Io by Kepler's ratio.
+- s3: slope 1.982 s²/kg, intercept 0.0278 s², k = 19.9 N/m, added mass 14 g, largest residual 0.0047 s²; through the origin 18.9 N/m; 0.433 m/s. The data are marked as simulated.
+- s4: 250 Hz, 0.686 m, 5.2 Hz, 94 dB, 1.0 h, dose 3.0 times the reference, 0.13 W.
+- Rubric points add up in every part (18, 15, 14, 17); criteria match the tasks; other correct methods are accepted.
+- Every sentence read against the Finnish text: same physics and numbers (compared line by line by script), and the same conditions except in the first Polish item.
+- Force diagram text and figure descriptions agree with the solution. The drawings were seen in the Finnish captures; this version's were not captured.
+- Scope is FY5. practice.py check OK; the hash was the same at the start and the end.

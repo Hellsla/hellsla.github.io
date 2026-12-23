@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: ecb79695644f2261
+CONTENT-HASH: ab6c45fcfdff63b9
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] open-solution captures exist only at 1280 px; check_layout covers 360 px.
+(none)
 
 ## Checked
-- Hash run at start and end: ecb79695644f2261, unchanged.
-- Delta: L1-04 (open-exercises-1280-4: "näkyvän valon punaisen reunan fotonin energia" sentence, aligned rows, units clean).
-- L2-06 changed task text read from the diff (b and c sentences, LaTeX numbers/units intact, fluent Finnish); context captures L2-1280-11 and L3-1280-5 opened, layout intact.
-- L2-10 (L2-1280-16 context): Vastaus "$\lambda \approx 520\,\text{nm}$ (laskettu $516{,}9\,\text{nm}$)" is in LaTeX, reads clearly; blue-LED solution sentence in L2-01 reads fluently.
-- figures.json changes are only alt-text sentence splits.
+- Delta: task 6-4 (L1-04) with its wrong-answer feedback triggered (input 1,399e-16), at 390 px and 1280 px.
+- Own card captures from the freshly built preview/fi-easy/fy8-6.html: scratchpad vis86-l104/l104-390.png and l104-1280.png. The stale review/shots were not used, and no other captures were opened.
+- h and c render in KaTeX with correct case endings (h:ta, c:tä); the feedback wraps inside the card; no .katex-error; page width 390 and 1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

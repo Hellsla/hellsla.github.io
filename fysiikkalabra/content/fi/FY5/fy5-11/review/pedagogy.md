@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 46d1fa70ff526b4f
+CONTENT-HASH: 02c8d808a1a711b1
 
 ## Blocking
 None.
@@ -11,7 +11,6 @@ None.
 - simulation, rope setting — the λ, angle and slit sliders stay enabled though they do nothing — disable or hide them.
 
 ## Checked
-- Predictions before evidence; experiments can refute them.
-- Seven-stage worked example; figures legible by their paragraphs.
-- Feedback repairs the misconception; no answer disclosed before commitment.
-- Exit ticket tests the core idea; one lesson's workload.
+- Delta: the words "ennen"/"jälkeen" or "before"/"after" in figure koysi moved 10 units left; both velocity labels are back at their earlier places.
+- Rendered the figure with the current positions at 390 and 1280 px (fi-easy inspected at 390): all four arrowheads show their direction, and no word touches the divider or the edge.
+- Text, inquiry and exercises of the lesson unchanged since the last PASS; previous polish carried over.

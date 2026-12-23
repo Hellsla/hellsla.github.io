@@ -48,7 +48,7 @@ def osc():
         ax = Axes(f, (px + 62, py + 200), (px + 222, py + 50), x=(0, 1), y=(-1.3, 1.3), xticks=[0.5, 1], yticks=[],
                   xlabel=r"t", ylabel=r"v", grid=False, origin_label=False, x_at=0, xfmt=lambda v: "")
         ax.curve(fn, 0, 1, INK, 3.5, steps=160)
-        marks(ax, *{"A": (26,), "B": (26, 18, 22), "C": (26, -18), "D": (-24,)}[name])
+        marks(ax, *{"A": (26,), "B": (33, 18, 22), "C": (26, -18), "D": (-24,)}[name])
         f.tex(px + 16, py + 26, r"\text{" + name + "}", "start")
     return f.svg()
 

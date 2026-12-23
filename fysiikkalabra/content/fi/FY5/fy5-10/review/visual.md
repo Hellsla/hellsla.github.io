@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4850885e8339b52a
+CONTENT-HASH: 63b9dd9de59138e7
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json `siirto`, feedback for 25 — the unit "m/s" is plain text — write `$\\text{m/s}$`.
-- [Minor] sim-390, `assets/sims/fy5/fy5-10/sim.js:159` — velocity arrow `$v$`, figures use `$\\overline{v}$` (pre-existing).
+- [Minor] Ennuste 1 option figures — motion arrows are orange, the project's acceleration colour (pre-existing) — use a neutral ink or velocity blue.
+- [Minor] sim-390 — velocity arrow label is $v$, figures use $\overline{v}$ (pre-existing).
 
 ## Checked
-- batch delta review: fy5-10: sim-390; the changed feedback rendered at 390 px (own capture, 25 entered): fraction and m·s set correctly, nothing clipped.
+- Delta: contact-1, stage-ennusta-390-1, open-ennusta-1280-1 (four options: rope ends at rest at the pole), fig-6-390, fig-row-1280 (wave types picture).
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

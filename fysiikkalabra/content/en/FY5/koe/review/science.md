@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: fbb1dc55c98e6354
+CONTENT-HASH: 32cfcd7a18dfa511
 
 ## Blocking
-None.
 
 ## Polish
-- fy5-k1 d solution: "2.4 is closer to 1 than to 10" gives the right answer, but fy1-1 sets the limit at a factor of about 3. Say "the factor 2.4 is below 3".
-- fy5-k4 c: the substitution shows $4\pi^2 / 4.02$, which is 9.82; 9.83 comes from the unrounded slope 4.0167. Write 9.82 or show the slope with one more figure.
-- fy5-k6 a: $t = 0.090$ s has two significant figures, the answer three. Accept $3.3 \cdot 10^2$ m/s or say why three are kept.
-- fy5-k1 h: say that the loudspeakers are identical (equal power); the faint sound depends on nearly equal amplitudes.
+- tasks.json, fy5-k1 h: the task does not say that the loudspeakers are identical; the faint sound depends on nearly equal amplitudes. Say "Two identical loudspeakers". (Carried over.)
+- solutions.md, fy5-k6 d: "as long as the echo still stands out clearly" can be read as a condition, not as the upper limit of the distance. Say "as long as possible while the echo still stands out clearly". (Carried over.)
+- solutions.md, fy5-k6, also accepted: a graph with t against 2d has the slope 1/v, but part b asks for a graph whose slope is the speed of sound. Keep the acceptance, or say in the task that the speed is obtained from the slope. (Carried over.)
 
 ## Checked
-- Round 1 blocker, fy5-k6 e: the fourth criterion now asks for the comparison with the temperature value and the uncertainty and for one improvement. That is what the task asks, and the detail and the model answer show both. Points still add up to 4.
-- Round 1 blocker, fy5-k2 d: the sum of the spring force and the weight is now the harmonic force, proportional to the displacement from equilibrium. It agrees with $kx = mg$ at equilibrium and with $T = 2\pi\sqrt{m/k}$.
-- Other change, fy5-k2 b detail: a line-break split only; both moment equations are right.
-- k2–k7 recomputed with my own script: every answer agrees, except the rounding in k4 c above.
-- Osa 1: one correct option per item; distractor explanations right.
-- Values, `correct`, points and tolerances match across the languages (script); rubric points add up to 20, 4 × 15 and 2 × 20.
-- Figures (Finnish captures; the other languages share the code): graphs, force directions and arrow lengths right.
-- Model conditions stated; scope is FY5.
+- Delta review: the version before commit c8e480ef46 has exactly the hash that passed last time; since then one line of figures.py changed.
+- That line moves the label T under the time axis of option B in fy5-k1-osc 7 units down; curves, axes, ticks and the other labels are the same.
+- Figure rendered from the current code: T and 2T still belong to their ticks at one and two periods; x is a cosine, so C (minus sine) is the only right v(t).
+- tasks.json, solutions.md and answers.py are unchanged, so the numbers were not recomputed; the previous full review covers them.
+- Hash the same at the start and the end.

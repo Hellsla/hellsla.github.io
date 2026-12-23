@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0d401bfd04a8b1f8
+CONTENT-HASH: e29e94d94726440e
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json:390 — ”noin neljä kertaa liian suuri” voi hämmentää S2-opiskelijaa — ”Väärä tulos $30{,}8\,\text{km/s}$ on noin neljä kertaa niin suuri kuin oikea nopeus.”
+- lesson.md "Kiertoaika ja radan säde": $T = 23\,\text{h}\;56\,\text{min}$ and $r \approx 4{,}22 \cdot 10^{7}\,\text{m}$ appear before the geostationary orbit is introduced and without saying that $M$ is the Earth's mass. Write "Maan ympäri kiertävälle satelliitille, jonka kiertoaika on ...".
 
 ## Checked
-- ”Noin neljä” vastaa suhdetta $30{,}8/7{,}66 \approx 4{,}0$.
-- Palaute selittää yhä, miksi $r = R + h$, ja korjaa virheen.
-- Delta only; the rest of the lesson stands as approved earlier. No captures opened (text-only change).
+- Read the diff of lesson, inquiry and exit ticket since the version last passed, not the whole packet again. (base 134fb9d).
+- New subsection: the elimination of v is stated in words and symbols, a student can follow it; the pysähdy box fits the preceding formula.
+- Inquiry feedback reordering is clearer.
+- No new disclosure of answers; no change to activities, predictions or task levels beyond the above. (One added theory subsection and pause question.)

@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c56eb155b4b6ae6a
+CONTENT-HASH: 5ca9206ab9d12208
 
 ## Blocking
 
 ## Polish
+- exercises.json:186 (L2-04) — the key 357.8 nm is an offset chosen to reject 365 nm, not the limit; the check therefore accepts about 350.7–364.9 nm, down to 4 % under the limit of 364.70 nm — a one-sided tolerance in the shared check would be cleaner.
 
 ## Checked
-- Delta: `"exact": true` added to five answers (L1-01, L1-08, L2-02, L3-01, L3-02); no text, number, unit (kpl), solution or answers.py line changed.
-- All five are whole-number counts, so exact matching is right: $2n^2 = 50$ for $n = 5$; 4f $2 \cdot 7 = 14$; argon's outermost shell $18 - 2 - 8 = 8$; half-full 3p $2+2+6+2+3 = 15$ (recomputed by script).
-- L3-01: $hc/\lambda = 12{,}74\,\text{eV}$ for $97{,}3\,\text{nm}$, $n = 3{,}99 \to 4$, so $n^2 = 16$ orbitals; the asked quantity is an integer count.
-- The task texts still give the data the counts need (filling order, two electrons per orbital, 18 electrons).
-- Hash c56eb155b4b6ae6a at the start and at the end.
+- Delta review: L2-04 (answer, answer step, mistake hint, answers.py line), the L1-05 mistake hint and the orbital solution's wording. Unchanged tasks stand on the earlier PASS.
+- L2-04 recomputed: 3.40 eV = 5.4468e-19 J, λ = 364.70 nm. "Suurin" is rounded down to 364 nm, because a longer wavelength carries too little energy; the simpler sentences say this correctly. Matches row 17 of the approved list.
+- Answer check run with `flJudge` and the step from the shown answer: 364.7, 364.6, 364.5 and 364 accepted; 365 gives "Lähellä"; 91.18 gives its own hint. The shown answer is 364 nm.
+- Mistake values: 91.18 nm is hc/13.6 eV (ground state); −2.72 eV is −13.6 eV / 5 (n not squared). Both hints name the right error.
+- Orbital wording: the orbital now gives the probability of finding the electron at different places, and there are three 2p orbitals. Both are right and agree with the count of 10 electrons.
+- All 19 numeric answers agree with answers.py within tolerance.
+- Hash the same at the start and at the end of judging this version.

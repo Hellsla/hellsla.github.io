@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9c4b382ad2c041ea
+CONTENT-HASH: fa10c33a8f72943a
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md 15-5 and 15-19 Answer lines (older text) — after the answer box the rest begins with a stray semicolon — make the reason its own sentence.
+- [Minor] solutions.md task 15-5 answer line (older text, carried) — the text after the answer box starts with a stray semicolon ("; kerroin 100 on tarkka") — make it its own sentence.
+- [Minor] solutions.md fy5-15-L3-04 (teacher-approved sentence) — "todellinen taso voi poiketa mallista" is repeated in the next clause — drop the first clause's repetition when next edited.
 
 ## Checked
-- Delta: read the diff. Opened open-exercises-1280 L1 and L2 captures (all parts, montages), and L3: 15-4 Substitution with four figures aligned, 15-16 Reasonableness sentence, choice cards.
-- The changed correct-choice feedback and new wrong-value feedback are not shown by any capture; judged from source.
-- No clipping or overflow; units upright, decimal separator right for the language.
+- Delta; captures current for this hash.
+- open-exercises-1280-6, -7: graph with the new 50 and 0 axis labels, legible, no overlap.
+- stage-exercises-390-1…3 and open-exercises-L2-1280-2…7: layout intact.
+- The revised long-distance sentence judged from the diff.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

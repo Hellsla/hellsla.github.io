@@ -22,7 +22,11 @@
    "text": "Ketjureaktion sukupolvessa $0$ on $1000$ neutronia, ja kasvukerroin on $k = 0{,}90$. Kuinka monta neutronia ketjussa on keskimäärin sukupolvessa $10$?",
    "answer": 349,
    "unit": "",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 9000, "feedback": "Kerroin vaikuttaa joka sukupolvessa. Mitä tapahtuu yhdessä sukupolvessa?"},
+     {"value": 387.4, "feedback": "Montako kertaa kerroin vaikuttaa sukupolvesta 0 sukupolveen 10?"}
+   ]
   },
   {
    "id": "fy8-11-L1-04",
@@ -118,7 +122,10 @@
    "text": "Olkiluoto 3:n reaktorin lämpöteho on $4300\\,\\text{MW}$. Reaktori vapauttaa energiaa, ja siksi sen polttoaineen massa pienenee. Kuinka paljon massa pienenee vuodessa ($365\\,\\text{d}$)? Oleta, että reaktori toimii koko vuoden täydellä teholla. Anna vastaus kilogrammoina.",
    "answer": 1.51,
    "unit": "kg",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 1.746e-5, "feedback": "Teho on joulea sekunnissa. Missä yksikössä ajan pitää olla?"}
+   ]
   },
   {
    "id": "fy8-11-L2-02",
@@ -352,7 +359,10 @@
    "text": "Käytetyssä ydinpolttoaineessa on plutonium-239:ää, jonka puoliintumisaika on $24\\,100\\,\\text{a}$. Kuinka kauan kestää, ennen kuin sen aktiivisuus on pienentynyt tuhannesosaan alkuperäisestä? Anna vastaus yksikössä $10^{5}\\,\\text{a}$.",
    "answer": 2.4,
    "unit": "10⁵ a",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 241, "feedback": "Tarkista kaksi asiaa. Montako puolittumista tarvitaan? Onko vastauksesi yksikössä $10^{5}\\,\\text{a}$?"}
+   ]
   },
   {
    "id": "fy8-11-L3-04",

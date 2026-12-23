@@ -1,13 +1,13 @@
 ## fy8-s1
 
 ### a)
-**Given:** green $\lambda_\text{v} = 557.7\,\text{nm}$, red $\lambda_\text{p} = 630.0\,\text{nm}$, the energy levels of the figure, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ and $c = 2.998 \cdot 10^{8}\,\text{m/s}$
+**Given:** green $\lambda_\text{g} = 557.7\,\text{nm}$, red $\lambda_\text{r} = 630.0\,\text{nm}$, the energy levels of the figure, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ and $c = 2.998 \cdot 10^{8}\,\text{m/s}$
 **Find:** the transitions corresponding to the colours and the wavelength $\lambda_3$ of the third transition
 **Principle:** When an atom moves from an upper energy level to a lower one, it emits a photon whose energy is the difference of the levels. We calculate the photon energy of each colour and compare it with the differences of the levels. The third possible transition is from the second excited state directly to the ground state.
 **Reading the graph:** From the figure we read the ground state $0$, the first excited state $1.97\,\text{eV}$ and the second excited state $4.19\,\text{eV}$. The differences of the levels are $4.19\,\text{eV} - 1.97\,\text{eV} = 2.22\,\text{eV}$, $1.97\,\text{eV} - 0 = 1.97\,\text{eV}$ and $4.19\,\text{eV} - 0 = 4.19\,\text{eV}$.
 **Formula:** $$\begin{aligned} E &= hf \\ c &= f\lambda \\ f &= \dfrac{c}{\lambda} \\ E &= \dfrac{hc}{\lambda} \\ \lambda_3 &= \dfrac{hc}{E_3} \end{aligned}$$
-**Conversions:** $\lambda_\text{v} = 557.7 \cdot 10^{-9}\,\text{m}$ and $\lambda_\text{p} = 630.0 \cdot 10^{-9}\,\text{m}$. The electronvolts are converted by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$: $E_3 = 4.19 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 6.712 \cdot 10^{-19}\,\text{J}$.
-**Substitution:** Green: $$\begin{aligned} E_\text{v} &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{557.7 \cdot 10^{-9}\,\text{m}} \\ &= 3.562 \cdot 10^{-19}\,\text{J} \\ &= \dfrac{3.562 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} \\ &= 2.22\,\text{eV} \end{aligned}$$, so green light is produced in the transition from the second excited state to the lower one. Red: in the same way $E_\text{p} = 3.153 \cdot 10^{-19}\,\text{J} = 1.97\,\text{eV}$, so red light is produced in the transition from the first excited state to the ground state. Third transition: $$\begin{aligned} \lambda_3 &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{6.712 \cdot 10^{-19}\,\text{J}} \\ &= 2.959 \cdot 10^{-7}\,\text{m} \end{aligned}$$
+**Conversions:** $\lambda_\text{g} = 557.7 \cdot 10^{-9}\,\text{m}$ and $\lambda_\text{r} = 630.0 \cdot 10^{-9}\,\text{m}$. The electronvolts are converted by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$: $E_3 = 4.19 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 6.712 \cdot 10^{-19}\,\text{J}$.
+**Substitution:** Green: $$\begin{aligned} E_\text{g} &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{557.7 \cdot 10^{-9}\,\text{m}} \\ &= 3.562 \cdot 10^{-19}\,\text{J} \\ &= \dfrac{3.562 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} \\ &= 2.22\,\text{eV} \end{aligned}$$, so green light is produced in the transition from the second excited state to the lower one. Red: in the same way $E_\text{r} = 3.153 \cdot 10^{-19}\,\text{J} = 1.97\,\text{eV}$, so red light is produced in the transition from the first excited state to the ground state. Third transition: $$\begin{aligned} \lambda_3 &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{6.712 \cdot 10^{-19}\,\text{J}} \\ &= 2.959 \cdot 10^{-7}\,\text{m} \end{aligned}$$
 **Answer:** Green light is produced in the transition from the second excited state to the lower one and red light from the first excited state to the ground state.
 
 The wavelength of the third transition is $\lambda_3 \approx 296\,\text{nm}$, three significant figures like the energy levels. It is ultraviolet radiation, which the eye cannot see.
@@ -34,7 +34,7 @@ This is why the light of the gas contains only these wavelengths, that is, separ
 
 *Altitude and colours.* The first excited state, which produces the red light, decays by emitting a photon only after about $110\,\text{s}$ on average. At an altitude of $100$–$150\,\text{km}$ the air is so dense that an excited atom collides with other particles many times in a much shorter time.
 
-A collision releases the excited state: the energy is transferred to another particle, and no photon is produced.
+A collision de-excites the atom: the energy is transferred to another particle, and no photon is produced.
 
 At altitudes above $200\,\text{km}$ the air is very thin and there are few collisions, so many atoms have time to emit a red photon.
 
@@ -55,9 +55,9 @@ More intense radiation brings more photons to the sensor, but none of them raise
 **Reasonableness:** The limit $1.1\,\mu\text{m}$ is in the near infrared, and silicon sensors are indeed also used to photograph the near infrared. The threshold is the same idea as in the photoelectric effect: what matters is the energy of a single photon, not the intensity of the light.
 
 ### Hyväksytään myös
-- The transitions of part a can also be identified by calculating from the differences of the levels in the figure the wavelengths $559\,\text{nm}$ and $629\,\text{nm}$ and comparing them with the given wavelengths.
-- The energies can be calculated in electronvolts with the constant $hc = 1240\,\text{eV}\cdot\text{nm}$, when it has been derived from the given constants.
-- For part b, $1190$ and $1200$ are accepted as the answer.
+- The transitions of part a can also be identified by calculating from the differences of the levels in the figure the wavelengths $559\,\text{nm}$ and $629\,\text{nm}$ and comparing them with the given wavelengths. Earns the tick *I calculated the photon energy of …*.
+- The energies can be calculated in electronvolts with the constant $hc = 1240\,\text{eV}\cdot\text{nm}$, when it has been derived from the given constants. Earns the tick *I wrote the starting equation and …*.
+- For part b, $1190$ and $1200$ are accepted as the answer. Earns the tick *I substituted the values with their …*.
 
 ### Yleisiä virheitä
 - Green light is connected to the transition from the second excited state to the ground state, because it has the "highest" level.
@@ -97,7 +97,7 @@ Atomic masses include the electrons: a plutonium atom has $94$ electrons, a uran
 **Principle:** Three things are required of a fuel: the power must not decrease much during the flight, the activity must be high in a small mass, and the radiation must be turned into internal energy inside the fuel without heavy shielding. The activity per nucleus is $\lambda = \tfrac{\ln 2}{T_{1/2}}$, so it is inversely proportional to the half-life.
 **Model answer:** *Polonium-210.* The half-life $138\,\text{d}$ is short. After a year the fraction of the power left is $\left(\tfrac{1}{2}\right)^{365.25 / 138} \approx 0.16$, about one sixth, so it is not suitable for a flight of decades.
 
-*Uranium-238.* The half-life $4.47 \cdot 10^{9}\,\text{a} : 87.7\,\text{a} \approx 5 \cdot 10^{7}$ times longer than that of plutonium-238, so the activity per nucleus is that many times smaller. Hundreds of millions of kilograms of uranium would be needed to produce the same power.
+*Uranium-238.* The half-life is $4.47 \cdot 10^{9}\,\text{a} : 87.7\,\text{a} \approx 5 \cdot 10^{7}$ times longer than that of plutonium-238, so the activity per nucleus is that many times smaller. Hundreds of millions of kilograms of uranium would be needed to produce the same power.
 
 *Cobalt-60.* The half-life is rather short, and the strong gamma radiation penetrates matter: it would require tonnes of lead shielding and would damage the electronics and instruments of the rover.
 
@@ -138,9 +138,10 @@ In the lungs the factor $20$ increases the dose, and the factor $0.12$ reduces i
 The result is of the same order of magnitude as the dose limit of the population from the use of radiation, $1\,\text{mSv}$ a year.
 
 ### Hyväksytään myös
-- In part b the decay constant can be calculated in years and converted to seconds only at the end, and the mass can be calculated using the amount of substance from the molar mass $238\,\tfrac{\text{g}}{\text{mol}}$; $3.5\,\text{kg}$ is accepted as the answer.
-- In part d the form $P = P_0 e^{-\lambda t}$ can be used.
-- In part e the kinetic energy of the alpha particle, about $5.5\,\text{MeV}$, is also accepted as the energy of the decay, in which case the dose is about $0.56\,\text{mSv}$.
+- In part b the decay constant can be calculated in years and converted to seconds only at the end, and the mass can be calculated using the amount of substance from the molar mass $238\,\tfrac{\text{g}}{\text{mol}}$; $3.5\,\text{kg}$ is accepted as the answer. Earns the ticks *I wrote the starting equation and …* and *I wrote the unit in the …*.
+- In part d the form $P = P_0 e^{-\lambda t}$ can be used. Earns the tick *I wrote that the thermal power …*.
+- In part e the kinetic energy of the alpha particle, about $5.5\,\text{MeV}$, is also accepted as the energy of the decay, in which case the dose is about $0.56\,\text{mSv}$. Earns the ticks *I wrote that the alpha particles …* and *I wrote the unit in the …*.
+- In part c cobalt-60 can also be rejected because of its half-life $5.27\,\text{a}$: in $20$ years about $7\,\%$ of the power is left. Earns the tick *I rejected cobalt-60 …*.
 
 ### Yleisiä virheitä
 - In part a the masses of the electrons are subtracted from the atomic masses separately from only one side.
@@ -148,14 +149,14 @@ The result is of the same order of magnitude as the dose limit of the population
 - In part b all $4.8\,\text{kg}$ is assumed to be plutonium-238 and the oxygen is not subtracted.
 - In part c a long half-life is always considered better, even though it means a small activity.
 - In part c alpha radiation is considered harmless, even though it is very dangerous inside the body.
-- In part d the power is subtracted linearly, for example from $\tfrac{14}{87.7}$ of a half.
+- In part d the power is reduced linearly, for example by $\tfrac{14}{87.7}$ of a half.
 - In part e the absorbed dose is given in sieverts without weighting factors, or the energy is divided by the mass of the whole body, even though only the lungs are irradiated.
 
 ## fy8-s3
 
 ### a)
 **Find:** a graph whose points should lie on a straight line through the origin according to the assumption, and the conclusion from it
-**Graph:** The count rate of the background is $R_\text{t} = \dfrac{112}{5.0\,\text{min}} = 22.4\,\tfrac{1}{\text{min}}$. It is subtracted from every reading, which gives the net count rate $R$ of the source.
+**Graph:** The count rate of the background is $R_\text{b} = \dfrac{112}{5.0\,\text{min}} = 22.4\,\tfrac{1}{\text{min}}$. It is subtracted from every reading, which gives the net count rate $R$ of the source.
 
 If the source is a point source and the radiation spreads evenly in all directions, at the distance $r$ the photons are spread over the surface of a sphere whose area is $4\pi r^2$.
 
@@ -371,10 +372,10 @@ Far from the source it is worth counting pulses for longer: a counting time four
 For the near points the source and the tube should be fixed on a stand where the distance is set accurately.
 
 ### d)
-**Given:** $K = 3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}$ and $d = 1.3\,\text{cm}$ of part b, background $R_\text{t} = 22.4\,\tfrac{1}{\text{min}}$, dose rate $3.0\,\mu\text{Sv/h}$ at $10\,\text{cm}$
+**Given:** $K = 3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}$ and $d = 1.3\,\text{cm}$ of part b, background $R_\text{b} = 22.4\,\tfrac{1}{\text{min}}$, dose rate $3.0\,\mu\text{Sv/h}$ at $10\,\text{cm}$
 **Find:** the distance $r$ at which the net count rate equals that of the background, and an evaluation of the reasoning
 **Principle:** According to the model of part b the net count rate decreases like $\tfrac{1}{(r + d)^2}$. We set it equal to the count rate of the background. The dose rate of a point source decreases in the same way with the square of the distance, so it can be estimated for the same distance.
-**Formula:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{t} \\ \dfrac{K}{(r + d)^2} &= R_\text{t} \\ r &= \sqrt{\dfrac{K}{R_\text{t}}} - d \end{aligned}$$, and the dose rate $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
+**Formula:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{b} \\ \dfrac{K}{(r + d)^2} &= R_\text{b} \\ r &= \sqrt{\dfrac{K}{R_\text{b}}} - d \end{aligned}$$, and the dose rate $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
 **Conversions:** Not needed.
 **Substitution:** $r = \sqrt{\dfrac{3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}}{22.4\,\tfrac{1}{\text{min}}}} - 1.3\,\text{cm} = 37.5\,\text{cm} - 1.3\,\text{cm} = 36.2\,\text{cm}$ and $H = 3.0\,\mu\text{Sv/h} \cdot \left(\dfrac{10\,\text{cm}}{36.2\,\text{cm}}\right)^2 = 0.23\,\mu\text{Sv/h}$
 **Answer:** The net count rate equals that of the background at a distance of about $r \approx 36\,\text{cm}$, and the dose rate there is about $0.2\,\mu\text{Sv/h}$.
@@ -385,9 +386,9 @@ Far from the source the radiation is still very weak, so distance is a good mean
 **Reasonableness:** The dose rate of the source, $0.2\,\mu\text{Sv/h}$, is of the same order of magnitude as the outdoor background $0.05$–$0.30\,\mu\text{Sv/h}$, so the pulse measurement and the dose rate tell the same thing. For comparison: working for $45\,\text{min}$ at $10\,\text{cm}$ gives about $3.0\,\mu\text{Sv/h} \cdot 0.75\,\text{h} \approx 2\,\mu\text{Sv}$, while a person in Finland receives on average $5.9\,\text{mSv} : 365 \approx 16\,\mu\text{Sv}$ a day.
 
 ### Hyväksytään myös
-- Part a can also be solved by calculating the product $Rr^2$ in the table and plotting it as a function of distance: according to the assumption the points would be on a horizontal line.
-- For part b, $\sqrt{\tfrac{1}{R}}$ or $\tfrac{1}{\sqrt{R}}$ with a factor of some other unit is also fine, as long as $d$ is read from the intercept on the $r$ axis. Also $d$ solved from $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ using two distant measuring points is accepted when the choice is justified.
-- In part d the dose rate can also be estimated with the distances $r + d$, in which case the result is about $0.27\,\mu\text{Sv/h}$.
+- Part a can also be solved by calculating the product $Rr^2$ in the table and plotting it as a function of distance: according to the assumption the points would be on a horizontal line. Earns the ticks *I labelled both axes of the …* and *I drew a straight line or …*.
+- For part b, $\sqrt{\tfrac{1}{R}}$ or $\tfrac{1}{\sqrt{R}}$ with a factor of some other unit is also fine, as long as $d$ is read from the intercept on the $r$ axis. Also $d$ solved from $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ using two distant measuring points is accepted when the choice is justified. Earns the tick *I found $d$ from where the …*.
+- In part d the dose rate can also be estimated with the distances $r + d$, in which case the result is about $0.27\,\mu\text{Sv/h}$. Earns the tick *I substituted the values with their …*.
 
 ### Yleisiä virheitä
 - The background is not subtracted, or the $112$ pulses of the background are subtracted as such, even though they were counted in five minutes.
@@ -438,10 +439,10 @@ First we solve when their ratio is the ratio of part b, and then the time from t
 **Conversions:** Not needed.
 **Substitution:** $N_n = \dfrac{7}{8.163} = 0.8575$, $\dfrac{t}{T_{1/2}} = \dfrac{\lg \tfrac{1}{0.8575}}{\lg 2} = \dfrac{0.0668}{0.3010} = 0.222$, so $t = 0.222 \cdot 609\,\text{s} = 135\,\text{s}$ from the moment $1\,\text{s}$.
 **Answer:** Nuclei began to form about $1\,\text{s} + 135\,\text{s} \approx 140\,\text{s}$, that is, about $2\,\text{min}$ after the Big Bang. Two significant figures are enough, because the initial ratio is known only approximately.
-**Reasonableness:** Only about $14\,\%$ of the neutrons decayed, so less than one half-life passed. The result is of the order of minutes; in part d it is compared with the about three minutes of more accurate models.
+**Reasonableness:** Only about $14\,\%$ of the neutrons decayed, so less than one half-life passed. The result is of the order of minutes; in part d it is compared with the figure of about three minutes given by more accurate models.
 
 ### d)
-**Find:** whether the result of part c changes only a little if the initial ratio is $1 : 5$, what the result requires, and how it agrees with the about three minutes of more accurate models
+**Find:** whether the result of part c changes only a little if the initial ratio is $1 : 5$, what the result requires, and how it agrees with the figure of about three minutes given by more accurate models
 **Principle:** We calculate the same time with the ratio $1 : 5$: there are now $6$ nucleons for every original neutron. The sensitivity of the result tells how reliable the method is.
 **Model answer:** *Calculation.* The number of neutrons left is $N_n = \dfrac{6}{1 + 7.16} = 0.735$, so $\dfrac{t}{T_{1/2}} = \dfrac{\lg \tfrac{1}{0.735}}{\lg 2} = 0.444$ and $t = 0.444 \cdot 609\,\text{s} = 270\,\text{s}$. The nuclei would form about $271\,\text{s}$, that is, about $4.5\,\text{min}$ after the Big Bang.
 
@@ -453,11 +454,11 @@ The method gives the right order of magnitude, a few minutes, but not the exact 
 
 *Assumptions.* The result of part c requires that after the moment $1\,\text{s}$ neutrons changed into protons only in the decay of free neutrons and not in other reactions, that the nuclei formed practically at a single moment, and that almost all the neutrons ended up in helium-4.
 
-*Comparison.* According to more accurate models nuclei began to form after about three minutes. The about $2\,\text{min}$ of part c and the about $4.5\,\text{min}$ with the ratio $1 : 5$ are both of the same order of magnitude: minutes, not seconds or hours. The simple model thus gives the right order of magnitude.
+*Comparison.* According to more accurate models nuclei began to form after about three minutes. The result of part c, about $2\,\text{min}$, and the result with the ratio $1 : 5$, about $4.5\,\text{min}$, are both of the same order of magnitude: minutes, not seconds or hours. The simple model thus gives the right order of magnitude.
 
 ### Hyväksytään myös
-- Part c can be solved from the form $N = N_0 e^{-\lambda t}$, when $\lambda = \tfrac{\ln 2}{609\,\text{s}}$.
-- For part c, $135$–$140\,\text{s}$ and about $2\,\text{min}$ are accepted as the answer, because the initial moment $1\,\text{s}$ can be left out in an order-of-magnitude estimate.
+- Part c can be solved from the form $N = N_0 e^{-\lambda t}$, when $\lambda = \tfrac{\ln 2}{609\,\text{s}}$. Earns the tick *I wrote the starting equation and …*.
+- For part c, $135$–$140\,\text{s}$ and about $2\,\text{min}$ are accepted as the answer, because the initial moment $1\,\text{s}$ can be left out in an order-of-magnitude estimate. Earns the tick *I substituted the values with their …*.
 
 ### Yleisiä virheitä
 - In part a the masses of the proton and the neutron are compared without the electron, or the strong interaction is given as the cause of the decay.
@@ -475,8 +476,8 @@ The method gives the right order of magnitude, a few minutes, but not the exact 
 **Formula:** $N = N_0 \left(\tfrac{1}{2}\right)^{t / T_{1/2}}$, so $N_0 = N \cdot 2^{t / T_{1/2}}$, and the proportion $\dfrac{N_{0,235}}{N_{0,235} + N_{0,238}}$
 **Conversions:** Not needed, because all the times are in years.
 **Substitution:** $\dfrac{t}{T_{235}} = \dfrac{2.0 \cdot 10^{9}\,\text{a}}{7.04 \cdot 10^{8}\,\text{a}} = 2.841$ and $\dfrac{t}{T_{238}} = \dfrac{2.0 \cdot 10^{9}\,\text{a}}{4.47 \cdot 10^{9}\,\text{a}} = 0.447$. $N_{0,235} = 0.720 \cdot 2^{2.841} = 0.720 \cdot 7.17 = 5.16$ and $N_{0,238} = 99.274 \cdot 2^{0.447} = 99.274 \cdot 1.364 = 135.4$. The proportion is $\dfrac{5.16}{5.16 + 135.4} = 0.0367$.
-**Answer:** $2.0$ billion years ago about $3.7\,\%$ of the uranium was uranium-235. The proportion was the same as in the enriched fuel of present-day light-water reactors, so ordinary water was enough as a moderator and a chain reaction was possible. Now natural uranium contains only $0.72\,\%$ uranium-235, and a chain reaction with light water cannot be sustained.
-**Reasonableness:** Almost three half-lives of uranium-235 have passed, so there was about seven times as much of it as now, and of uranium-238 only about a third more than now. An increase of the proportion to about five times is therefore reasonable. Two significant figures, like the age $2.0 \cdot 10^{9}\,\text{a}$.
+**Answer:** About $3.7\,\%$ of the uranium was uranium-235 $2.0$ billion years ago. The proportion was the same as in the enriched fuel of present-day light-water reactors, so ordinary water was enough as a moderator and a chain reaction was possible. Now natural uranium contains only $0.72\,\%$ uranium-235, and a chain reaction with light water cannot be sustained.
+**Reasonableness:** Almost three half-lives of uranium-235 have passed, so there was about seven times as much of it as now, and of uranium-238 only about a third more than now, because less than half of its half-life has passed. An increase of the proportion to about five times is therefore reasonable. Two significant figures, like the age $2.0 \cdot 10^{9}\,\text{a}$.
 
 ### b)
 **Find:** what the small proportion of uranium-235 tells us and how groundwater started and stopped the reactor
@@ -527,9 +528,9 @@ An observation at one place therefore does not transfer as such to another, and 
 *What safety is based on.* The safety of Onkalo is based on several successive barriers: a copper canister, the bentonite clay around it and bedrock at a depth of about $430\,\text{m}$. Their operation is studied with experiments and models for hundreds of thousands of years, and STUK evaluates the calculations. Oklo supports these models but does not replace them.
 
 ### Hyväksytään myös
-- Part a can also be calculated as the ratio of the amounts of the isotopes, $\dfrac{0.720}{99.274} \cdot 2^{t / T_{235} - t / T_{238}} \approx 0.038$, from which the proportion is $\dfrac{0.038}{1.038} \approx 3.7\,\%$, or from the form $N = N_0 e^{-\lambda t}$.
-- For part a, $3.7\,\%$ and a ratio of about $1 : 26$ are accepted as the answer.
-- Part c can also be calculated through the energy in joules, $E = P_\text{O} t_\text{O} \approx 4.7 \cdot 10^{17}\,\text{J}$ and $t_\text{OL3} = \dfrac{E}{P_\text{OL3}} \approx 1.1 \cdot 10^{8}\,\text{s}$; $3.5\,\text{a}$ is accepted as the answer.
+- Part a can also be calculated as the ratio of the amounts of the isotopes, $\dfrac{0.720}{99.274} \cdot 2^{t / T_{235} - t / T_{238}} \approx 0.038$, from which the proportion is $\dfrac{0.038}{1.038} \approx 3.7\,\%$, or from the form $N = N_0 e^{-\lambda t}$. Earns the ticks *I calculated the number of nuclei …* and *I substituted the values with their …*.
+- For part a, $3.7\,\%$ and a ratio of about $1 : 26$ are accepted as the answer. Earns the tick *I substituted the values with their …*.
+- Part c can also be calculated through the energy in joules, $E = P_\text{O} t_\text{O} \approx 4.7 \cdot 10^{17}\,\text{J}$ and $t_\text{OL3} = \dfrac{E}{P_\text{OL3}} \approx 1.1 \cdot 10^{8}\,\text{s}$; $3.5\,\text{a}$ is accepted as the answer. Earns the ticks *I wrote the starting equation and …* and *I wrote the unit in the …*.
 
 ### Yleisiä virheitä
 - In part a only the amount of uranium-235 is calculated backwards and it is divided by the present amount of uranium-238.

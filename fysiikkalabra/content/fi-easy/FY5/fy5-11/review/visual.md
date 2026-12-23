@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 366c56bb1fb25130
+CONTENT-HASH: d7231ca5554df4ae
 
 ## Blocking
 
 ## Polish
-- None.
+- [Minor] figure "koysi" — the v-bar labels sit very close to the arrowheads (fixed end "ennen", free end "jälkeen"), without touching; uneven against the other two — next time the picture or label is redrawn, give all four the same gap.
+- [Minor] figure "koysi" — "ennen" and "jälkeen" start about 6–8 viewBox units from the left edge and the divider, under the 12-unit margin; nothing is clipped — widen the margin when the figure is redrawn.
 
 ## Checked
-- Delta (simulation legend per situation), fi-easy: sim-390, sim-1280, exp-koe-1…4-390 (parts 1 and 2), viewed as side-by-side composites.
-- Rope (fixed end): arrow legend; wall: blue/green legend matches the crests; slit: "wave enters from the left" matches the picture. No clipping or layout change seen.
-- Free-end rope and obstacle legends are not in the captures; judged from the sim.js selection logic and the lang strings.
+- Delta: own captures of figure "koysi" from the current preview page (fi-easy) at 360, 390 and 1280 px; 2x enlargement of fi 360.
+- All four v-bar labels clear of the arrowheads; "ennen"/"jälkeen" clear of arrows, divider and edge; no page overflow, KaTeX or script errors.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

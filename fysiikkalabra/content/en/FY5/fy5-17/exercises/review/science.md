@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b38a6a0bcf1ae6bf
+CONTENT-HASH: b8f67ec0c9067f28
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta, round 1: 11 mistake hints, L2-03 answer and rounding, L3-05 task text. Recomputed in one script.
-- One-way distance (factor 2 left out): L1-01 14.01 cm, L1-03 47.36 m, L1-04 5.145 m, L1-09 28.04 m, L2-03 7.7 kHz, L2-09 13.86 cm, L3-01 14.12 m. All match; the hint asks for the path, which is the error.
-- L1-05: gh = 490.5 without the square root. L2-02: 1540/0.300 mm = 5.133 MHz (one wavelength instead of two). L2-04: 117.6/3.5 = 33.6 s is the S wave's travel time. L3-03: 200 · 10/4000 = 0.5 km (speed taken as proportional to depth).
-- No hint gives the answer, and every wrong value lies outside its answer's tolerance.
-- L2-03: 3.85 kHz is an upper limit, so 3.8 kHz (rounded down) is right; the key 3.85 with 2 % accepts 3.8, 3.85 and 3.9.
-- L3-05: the condition of v = √(gh) is now stated for every section (200 km against 4000 m, over 10 km against 50 m); 57.1 min is unchanged.
-- Script comparison with the Finnish: same answers, units, tolerances, mistake values and solution numbers.
+- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
+- Side by side with answers.py: all 19 numbers agree; the differences are only the stated rounding (19.6 s given as 20 s).
+- L2-01: P at 12 s and S at 30 s in the figure give 18 s and 168 km.
+- L2-03 is an upper limit, so 3.8 kHz (rounded down) is right.
+- L3-01: the bat's own motion is included with the right sign, 7.06 m. L3-02: two layers give 5.96 cm.
+- L3-04: circles give (72.9; ±41.8) km and station C chooses the northern point. L3-05: 1514 + 1010 + 903 s = 57.1 min, and the long-wavelength condition is stated.
+- L2-10 part c is 11.9 s; the quoted facts of the source pages were not checked against the pages.
+- One correct option in each choice and one correct reason in L2-08; every feedback is right.
 - Hash the same at the start and the end.

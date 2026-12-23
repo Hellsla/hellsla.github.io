@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c24efa7647528e01
+CONTENT-HASH: 2169a94803eae92d
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, "Kaavan voi perustella" — "ympyrää, jonka säde on $A$, kierrosajalla $T$," reads as a loose insert — "Kun kappale kiertää tasaisesti $A$-säteistä ympyrää kierrosajalla $T$, sen ratanopeus on …".
+- None.
 
 ## Checked
-- batch delta review: theory-1280-1..2, stage-selita-390-1..6, sim-390, listed fig-1..5, fig-9, fig-row-1280; new derivations fit at 390 and 1280 px, the cosine-curve explanation matches fig-3.
+- Delta: contact-1, theory-1280-3, stage-selita-390-5/-6, open-exit-1280; own capture of the damping figure (closed optional box, opened). Envelope and curve clear, nothing clipped.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

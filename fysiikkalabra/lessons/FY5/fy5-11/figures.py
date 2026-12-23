@@ -84,9 +84,9 @@ def rope():
     f.line(300, 40, 300, 368, RULE, 2, "6 6")
     f.line(12, 204, 588, 204, RULE_LIGHT, 1.5)
     for x0, fixed in ((12, True), (312, False)):
-        f.tex(x0 + 4, 60, r"\text{ennen}", "start", MUTED)
+        f.tex(x0 - 6, 60, r"\text{ennen}", "start", MUTED)
         rope_panel(f, x0, 140, fixed, False)
-        f.tex(x0 + 4, 226, r"\text{jälkeen}", "start", MUTED)
+        f.tex(x0 - 6, 226, r"\text{jälkeen}", "start", MUTED)
         rope_panel(f, x0, 300, fixed, True)
     return f.svg()
 

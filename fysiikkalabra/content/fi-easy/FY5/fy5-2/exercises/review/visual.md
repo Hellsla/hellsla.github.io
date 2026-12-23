@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2ee6b73ff0203b3b
+CONTENT-HASH: 53c66744e27545f2
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] exercises.json, new feedback for the value 117.7 — "Lankkua kannattaa useampi tuki" can be read as "is worth it" — "Lankkua kannattelee useampi kuin yksi tuki."
+- [Minor] exercise 2-13 table — the long caption wraps into a very narrow column on a phone — shorten the caption or let it span the card (shared table style).
+- [Minor] bench and chair solutions, "Formula" step: the hand-made row break stays on the laptop too, and in the chair chain (`gathered`) the "=" alignment is lost and "+ m x" stands centred alone — keep `aligned` with an aligned continuation row, or wrap on phones only in the shared layout. May wait: correct and readable.
 
 ## Checked
-- Delta. Captures current for this hash.
-- contact-7 (2-14…2-20: ladder solution with $\mu_0$, 4,5 m answer, approved purkki drawing). Aligned rows intact, no clipping.
-- Drawings are the same as the Finnish ones opened in full (sorkkarauta, lankku). New feedback judged from the diff.
+- Delta (c8e480ef46), own captures of the current preview page, solutions open: the bench and chair formula chains and the neighbouring formula blocks at 360, 390, 1280 px (montages viewed).
+- Measured: no sideways scroll in these blocks, no page overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

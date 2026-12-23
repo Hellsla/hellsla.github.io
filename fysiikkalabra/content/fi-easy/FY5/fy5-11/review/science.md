@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 366c56bb1fb25130
+CONTENT-HASH: dcc6f352192c7637
 
 ## Blocking
 
 ## Polish
-- lesson.md:58 — diffraction figure, left panel (b ≈ 4λ): the curved ends of the fronts are as strong as the straight parts, so the wide slit seems to fill the shadow too, although the text says the front curves only at the edges (model: θ ≈ 9°) (C) — fade the curved ends.
-- inquiry.json:355 — water waves "from millimetres to tens of metres": long ocean swell reaches hundreds of metres (C) — "millimetreistä satoihin metreihin".
-- inquiry.json:70 — the feedback says the model gives β = 60° at any wavelength, but koe-1 locks λ, so the student sees this only outside the experiment (C) — invite the student to try the λ slider.
 
 ## Checked
-- New legend, run in this language's preview: the rope shows "Nuoli näyttää, mihin suuntaan pulssi kulkee", the wall the blue/green key, slit and obstacle the direction of arrival; each is true of what that situation draws, and the old mention of a reflected wave no longer stands where none is drawn.
-- The spreading-angle readout now has one decimal and agrees with the texts (8.7°, 17.6°, 37.4°, 90°); the physics code is unchanged.
-- Own formulas: kertaus 20 m, ennuste-1 60°, wavelet 0.60 m, example 50°/50°/40°, siirto 55° (total turn 180°), tarkistus-2 1.5 (mistakes 150, 0.00135), exit ticket 65°.
-- θ from the continuous slit: 8.7/17.6/37.1/90° (λ = 2 cm) and 11.6/23.7/37.1° (b = 3 cm); the simulation's discrete sum is within 0.3°.
-- Obstacle amplitude at P, fine Kirchhoff sum: 84/71/33 %, as the simulation.
-- Rope by an independent finite-difference wave equation: −3.0 cm from the fixed end, +3.0 cm from the free end, whose end peaks at 6.0 cm, as the simulation.
-- Simulation: β = α at 30° and 60° and at λ = 2 and 3 cm; no page errors; experiments isolate the varied parameter and simState gives every measured key.
-- Theory figures 2–6 viewed: inversion, normals, congruent triangles ABC and CDA, rays perpendicular to fronts are right.
-- Each choice has one correct option; feedback, model answers, summary, exit ticket and simulation boxes agree.
-- The text was read in full; the hash is the same at start and end.
+- Full review; siirto 55°, tarkistus-2 1,5 recomputed; mistake values follow from the named errors.
+- Spreading angles from my own sin u/u: 8,7°, 17,6° and 90° at b = 8, 4 and 1 cm, about 24° at b/λ = 1,5.
+- Fixed end inverts, free end does not; the wall's force named as the cause.
+- Huygens figure and triangles: AD = BC, so β = α.
+- Angles measured from the normal everywhere.
+- Script comparison with the Finnish text that just passed: no number, unit or figure label differs.
+- Figures: judged from the Finnish captures (same drawings; this version's own captures are stale) and the label texts here.
+- One correct option in every choice; hash the same at the start and the end.

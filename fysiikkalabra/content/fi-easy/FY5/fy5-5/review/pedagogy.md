@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 46b32be765272078
+CONTENT-HASH: a7ea1911a8aaaa1a
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-batch delta review: lisäys tarkemmista massoista on selkeä ja auttaa opiskelijaa, joka laskee taulukon arvot itse.
+- Read the diff of lesson, inquiry and exit ticket since the version last passed, not the whole packet again. (base 707d990).
+- "noin 100 µN" agrees between graph description and text; "kaasupilvi" and the three-figure sentence are clear.
+- Changed graph and star-formation figures rendered: recognisable and labelled.
+- No new disclosure of answers; no change to activities, predictions or task levels beyond the above.

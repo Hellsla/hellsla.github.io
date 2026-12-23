@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff4542da7e469290
+CONTENT-HASH: b71e2ad9368664f6
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: ff4542da7e469290
 - none
 
 ## Checked
-- Delta ("kolmion pinta-ala" in Jousen potentiaalienergia), rendered at 390 px from the current preview with the formula box and the $(x, F_\text{v})$ figure: the two new sentences are correct Finnish and clearer; figure legible, nothing clipped.
-- Contact sheet contact-1 (downscaled): layout of the lesson intact.
+- Delta review. Captures were current (stamp matches the hash); figure captures opened as per-lesson montages at native 390 px; Pohjatiedot (prior) opened and read at 390 px.
+- fig-1..5, 7..9, example-390-1..2, stage-sovella-390-2..4, theory-1280-2.
+- Changed kulmakerroin, pinta-ala, esimerkki, virhe, pari figures legible; malli-laatikko rendered at 390 px from the preview.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

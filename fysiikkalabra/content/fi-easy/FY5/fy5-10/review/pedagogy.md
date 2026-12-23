@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 18999f2b07d53ce9
+CONTENT-HASH: f809e1a265ecdf36
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- batch delta review: the 25 s mistake feedback now shows the unit m·s and says it is not a speed unit; correct, clear, repairs the error, consistent with the v = fλ step; lesson-answers change is a comment.
+- Read the diff of lesson, inquiry and exit ticket since the version last passed, not the whole packet again. (base 427733c).
+- Only the wave-types picture changed; rendered with its labels: transverse and longitudinal motion, compressions and rarefactions are distinct.
+- No new disclosure of answers; no change to activities, predictions or task levels beyond the above.

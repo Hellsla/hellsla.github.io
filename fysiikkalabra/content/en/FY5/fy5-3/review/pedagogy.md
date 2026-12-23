@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f8c3d9ac2e3415fb
+CONTENT-HASH: c9a5120d4faa9088
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- ”Points towards the centre of the circle” fixes the earlier clumsy phrase and states the direction of the net force clearly.
-- No answer is disclosed earlier than before: the sentence is in Teoria, after the predictions.
-- Teacher-approved figure bodies not re-judged.
-- Delta only; the rest of the lesson stands as approved earlier. No captures opened (text-only change).
+- Re-review by targeted check: the packet is full mode, but I checked what changed since the last passed report (diff of lesson, inquiry, meta and figure source; changed pictures), not a full re-read.
+- Hero no longer shows velocity arrows and no text refers to them; aria-labels, two-radii wording and Pohjatiedot lines read well.

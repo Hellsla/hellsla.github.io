@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 67bf8873a01d0519
+CONTENT-HASH: 35b55428254a0176
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md "Paikka ajan funktiona" — the long chapter title appears twice in three sentences — write the second time "Samassa luvussa esitetty yhtälö…"
-- [Minor] lesson.md circular-motion proof — "seinän suuntainen osa kiihtyvyydestä on osuus x/A koko normaalikiihtyvyydestä" is heavy — write "kiihtyvyydestä on seinän suuntaista osuus x/A"
 
 ## Checked
-- batch delta review: fig-1…5, 9-390, fig-row-1280, sim-390, stage-selita-390-1…6.
+- Delta review of the fi-easy lesson since the previous visual report (source diff read).
+- all fig-*-390 captures (one montage); changed pictures (none) with their labels.
+- Pohjatiedot opened at 390; changed theory and feedback text re-rendered at 390; exit-ticket and description changes judged from the diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

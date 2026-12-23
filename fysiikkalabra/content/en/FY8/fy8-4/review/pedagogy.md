@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 626ec549dc28e4cd
+CONTENT-HASH: fa9e216518d149dc
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- The mirror sentence now states perpendicular incidence and full reflection, so $F=2P/c$ follows step by step; this resolves the earlier Polish on that line.
-- Judged the text changes since the last verdict; earlier checks stand. No new captures.
+- "The random draw starts from the same point" now says what is repeated and matches the Finnish "Arvonta".
+- The Compton option ("the more sharply it rebounds, the more energy it gives away") now states the dependence unambiguously; its feedback still fits.
+- Teacher-approved meta.json and prior-list changes not re-judged. No new captures; earlier checks stand.

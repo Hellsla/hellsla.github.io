@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7ed3a78490cf3bfd
+CONTENT-HASH: ea596c40bc02bbd1
 
 ## Blocking
 
 ## Polish
-- exercises.json:399 (L2-10, third reason) — "muuttaa tuloksen yli kymmenkertaisesti" — the Finnish version has "muuttaa tulosta yli kymmenkertaisesti"; use the same form.
-- solutions.md (L2-10, Muunnos) — "Ei tarvita: teho on watteina", but the task gives 1,0 mW and the conversion is made in Oletukset — say that the milliwatts were converted to watts above.
 
 ## Checked
-- Delta, round 1: only the task text of L2-10 changed (the rule for suuruusluokka). Judged with its options, reasons, solution and answers.py lines.
-- Recomputed: I = 7,96·10⁻⁷ W/m² at 10 m, 5,53·10⁻⁷ at 12 m, 1,24·10⁻⁶ at 8 m; level 59,0 dB.
-- The new rule (coefficient over 3: next larger power) gives 10⁻⁶ at 8, 10 and 12 m, so the answer does not depend on the "noin".
-- The rule agrees with the correct option's feedback and the solution ("Kerroin on yli 3"), and with the asserts in answers.py.
-- Exactly one option is right under the rule. Distractors: 7,96·10⁻¹¹ (distance in cm) gives 10⁻¹⁰; P/r² gives 10⁻⁵; the power itself gives 10⁻³.
-- The rule does not give the answer away: the student still has to find the coefficient.
-- Hash the same at the start and the end.
+- Full review; all 19 numeric answers recomputed with my own formulas, all inside the tolerance.
+- L3-04: mean power 0,3945 W, r = 315 m, rounded up as a smallest distance; L3-05: 84,93 dB, 44,6 m rounded up to 45 m.
+- L3-01, L2-02, L2-04, L1-07: intensities added, never decibels.
+- L2-06 3,96 dB above the free-field model, explained by reflections; L2-07 factor 2,51.
+- L2-10: the order-of-magnitude rule is stated in the task; 7,96·10⁻⁷ W/m² gives 10⁻⁶ from 8 to 12 m.
+- Four choice tasks and L2-10's reasons: exactly one correct option, distractors' numbers follow from their errors.
+- Figure kuvaaja-tehtava (from its source): 80,0, 74,0 and 68,0 dB at 2, 4 and 8 m.
+- L3-03 self-assessment asks only what the task asks.
+- One correct option in every choice; hash the same at the start and the end.

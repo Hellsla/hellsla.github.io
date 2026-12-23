@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1621158e230d7804
+CONTENT-HASH: 27fa132b1cd998f3
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- ”About four times” matches $30.8/7.66 \approx 4.0$ (the old ”almost” was inaccurate).
-- The feedback still explains why $r = R + h$ is needed and names the size of the error.
-- Delta only; the rest of the lesson stands as approved earlier. No captures opened (text-only change).
+- Re-review by targeted check: the packet is full mode, but I checked what changed since the last passed report (diff of lesson, inquiry, meta and figure source; changed pictures), not a full re-read.
+- New subsection deriving r from T is staged after the evidence, symbolic first, and supports the geostationary paragraph; Pohjatiedot lines fit.

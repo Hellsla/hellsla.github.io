@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 781ed86e03a575c7
+CONTENT-HASH: 7199a38f1d6714dd
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] exercises.json, feedback for 0.15 — "puoleen amplitudiin ei kulu puolta neljännesjakson ajasta" is elliptical for S2 readers — "Siksi puolen amplitudin korkeudelle nouseminen ei vie puolta neljännesjakson ajasta."
+- [Minor] solutions.md L2-05/L2-07 (cards 7-14, 7-16) — the heading "Kuvaajan lukeminen" is followed by "Taulukosta luetaan…" — write "Kuvaajan ajat on koottu taulukkoon. Taulukosta luetaan…"
 
 ## Checked
-- Delta; captures current for this hash.
-- contact-5 (tarkista graph task), open-exercises-L2-1280-1 (7-12): layout intact, no clipping.
-- Previous blocker fixed: "$B$" is now maths, and templates/inquiry.js typesets feedback containing "$".
-- New wrong-answer feedback is hidden in the captures; judged from the diff.
+- Delta review of the fi-easy exercise set since the previous visual report (source diff read).
+- Cards 7-14, 7-15, 7-16 at 390 px, all open: tables, formulas and new instruction in b) read clearly.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

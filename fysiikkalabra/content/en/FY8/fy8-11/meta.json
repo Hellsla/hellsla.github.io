@@ -17,5 +17,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-sidosenergia": "When the binding energy per nucleon increases in a reaction, energy is released.",
+    "card:fy8-atomimassayksikko": "One atomic mass unit corresponds to an energy of $931.5\\,\\text{MeV}$.",
+    "card:fy8-massaluku": "A nuclear reaction conserves the sum of mass numbers and the sum of charge numbers.",
+    "card:fy8-puoliintumisaika": "In one half-life the activity falls to half.",
+    "card:fy7-generaattori": "A generator turns rotational kinetic energy into electrical energy by induction."
+  }
 }

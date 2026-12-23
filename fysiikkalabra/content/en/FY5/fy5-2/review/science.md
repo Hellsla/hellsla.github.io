@@ -1,9 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f614a3e3b1619f14
+CONTENT-HASH: cdf001fe863fad19
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: r is the distance from the hinge, the d of the moment chapter (there r = d sin α), and it is the lever arm of the perpendicular component; F sin α · r = F · r sin α. In the plank picture the arrows are consistent with N1 r1 = N2 r2 and N1 + N2 = G, measured approximately.
+- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
+- Worked example 196/392 N, siirto 1079 N, tarkistus-2 294 N and every mistake value fit the error their feedback names.
+- Both equilibrium conditions and the lever arm are stated with their conditions; r is the distance from the hinge and F sin α its perpendicular component.
+- Force diagrams viewed: forces, directions and lengths balance; in the options only the intended one satisfies both conditions; the wrong diagram has one error.
+- Simulation at 1280 px: 20 kg box at 1.0 m gives 261.6 N and 130.8 N and the three moments sum to zero, as own model; labels N, G, F_b and x_cm agree with the text.
+- Hash the same at the start and the end.

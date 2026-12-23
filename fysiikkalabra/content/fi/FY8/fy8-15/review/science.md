@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 55fbb6fec30f1ab6
+CONTENT-HASH: 7b46b51bc3b2f4cc
 
 ## Blocking
-(none)
 
 ## Polish
-- Line 237: "…varaus on kokonaisluku e:n monikertana, joten ne voivat esiintyä vapaina" reads as if integer charge were the reason. The reason is that they are mesons or baryons; integer charge follows from that (line 202). Two words fix it, e.g. "Kaksi ensimmäistä ovat hadroneja (mesoni ja baryoni), joten ne voivat esiintyä vapaina; niiden varaus on …". This is C as it stands, because the sentence names the hadron types first.
+- Figure skaalat — a faint outline of the removed electron remains at the lower left of the atom (about 157, 453 of the picture); no wrong physics — clean the picture.
 
 ## Checked
-batch delta review, round 4: both pysahdy boxes. Round 3's Blocking finding (the ud cluster "the detector cannot see") is fixed. ud is now a candidate composition that is not a meson or a baryon, so it is not formed free. This agrees with line 202 and summary line 497. Recomputed: ud̄ = +e, uud = +e, ud = +⅓e. Decay box: Q = (135 − 140) MeV = −5 MeV, so the decay cannot occur. This is consistent with the Q > 0 condition (line 501).
-
-## Vanhan sisällön löydökset
-(none)
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
+- New transfer task π⁻ → μ⁻ + antineutrino: Q = 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right with right feedback. Charge −1 = −1 + 0 and lepton number 0 = 1 − 1 hold and agree with the chapter's table.
+- Reasonableness: m_μ/m_π = 0.757, so about a quarter is released; 33.912 / 0.782 = 43, over forty: right. Three decimals follow from the masses. Pions do decay quickly high in the atmosphere.
+- Figure skaalat viewed: five electrons and five red protons, so the atom is now neutral; the description says five.

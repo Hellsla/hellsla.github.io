@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f2a577955aafbb2b
+CONTENT-HASH: 0a40dd8786de1e71
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Diff only: the principle step of L3-01 now says the path difference grows from zero towards d moving away from the perpendicular bisector to either side; this is correct (the old left-to-right wording was not) and a student can follow it.
-- It agrees with the task's walking path and with the count of quiet spots on each side.
-- No captures needed.
+- Re-review by targeted check: diff of exercises.json, solutions.md and figure texts since the last passed report, not a full re-read of the set.
+- Extra decimal in the path differences makes the quoted frequencies follow from the shown numbers; wording of the reasoning for two significant figures.

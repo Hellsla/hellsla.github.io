@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e98134b4daccc02f
+CONTENT-HASH: 2405a2d928fa181e
 
 ## Blocking
 
-None. Gate review of current text: the only change since the earlier PASS is `\ ` to `\,` in unit expressions (10 lines of investigation.md; investigation.json and teacher.md unchanged). Nothing pedagogical changed; the earlier report stands.
+None.
 
 ## Polish
 
-None new.
+None.
+
+## Checked (delta, 2026-12-23)
+
+Newest edit: guided-mode uncertainty sentence.

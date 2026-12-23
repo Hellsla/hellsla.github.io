@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7ed3a78490cf3bfd
+CONTENT-HASH: ea596c40bc02bbd1
 
 ## Blocking
 
 ## Polish
-- [Minor] exercises.json fy5-15-L2-10 (shown as 15-19) — the two sentences defining the order of magnitude come after the question, so the task no longer ends with what is asked — move "Suuruusluokka on kymmenpotenssi. Jos kerroin …" before "Arvioi ensin päässä, …".
+- [Minor] solutions.md L3-04 (card 15-23) — the justification of part c) sits inside the "Järkevyys" box — move it to its own model-answer block.
 
 ## Checked
-- Delta: read the diff. Opened fy5-15-open-exercises-L2-1280 parts 1–12 as two montages, and part 10 at full size (15-19: new task text, choices, one opened feedback).
-- Task text wraps cleanly, $3$ renders, no clipping or overflow; the worked solution below keeps its layout.
-- The correct-choice feedback is not open in any capture; judged from source.
+- Delta review of the fi-easy exercise set since the previous visual report (source diff read).
+- Cards 15-2, 15-3, 15-6, 15-23 and graph cards 15-9, 15-18 at 390 px, all open; the graph matches its description (axis from 50 dB).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

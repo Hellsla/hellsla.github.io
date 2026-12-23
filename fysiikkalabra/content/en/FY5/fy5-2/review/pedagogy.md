@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f614a3e3b1619f14
+CONTENT-HASH: cdf001fe863fad19
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md, "Choosing the reference point": the paragraph is now about 220 words. Break it (same words) before "If a force is not perpendicular" and before "Here $r$ is".
-- Seen beside the diff: the exercise figure of the 4.00 m plank still has a Finnish aria-label on the English page; translate it in figures.json.
+None.
 
 ## Checked
-batch delta review: the added sentences explain the change of symbol (r here, d in the moment chapter) and show both methods give the same moment; consistent with figure and formula; teacher-approved figures legible.
+- Re-review by targeted check: the packet is full mode, but I checked what changed since the last passed report (diff of lesson, inquiry, meta and figure source; changed pictures), not a full re-read.
+- Redrawn dimension lines (half depth, half height) and component arrows now follow the tilted base and pass through the hinge line; pictures and captures legible.
