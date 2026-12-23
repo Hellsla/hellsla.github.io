@@ -7,7 +7,10 @@
    "text": "Auto ajaa moottoritien liittymän kaarteessa tasaisella nopeudella $20\\,\\text{m/s}$. Kaarteen säde on $80\\,\\text{m}$. Kuinka suuri on auton normaalikiihtyvyys?",
    "answer": 5.0,
    "unit": "m/s²",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.25, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+   ]
   },
   {
    "id": "fy5-4-L1-02",
@@ -15,7 +18,10 @@
    "text": "Juoksija juoksee juoksuradan kaarteessa, jonka säde on $36{,}5\\,\\text{m}$. Hänen vauhtinsa pysyy kaarteessa samana, $8{,}00\\,\\text{m/s}$. Kuinka suuri on juoksijan normaalikiihtyvyys?",
    "answer": 1.7534,
    "unit": "m/s²",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.2192, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+   ]
   },
   {
    "id": "fy5-4-L1-03",
@@ -23,7 +29,11 @@
    "text": "Kivi, jonka massa on $0{,}50\\,\\text{kg}$, pyörii narun päässä vaakasuoralla ympyräradalla. Radan säde on $1{,}2\\,\\text{m}$ ja kiven ratanopeus $4{,}0\\,\\text{m/s}$. Kuinka suuri kokonaisvoima kiveen vaikuttaa?",
    "answer": 6.6667,
    "unit": "N",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 1.667, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."},
+    {"value": 13.33, "feedback": "Tämä on kiihtyvyys. Kysytään voimaa."}
+   ]
   },
   {
    "id": "fy5-4-L1-04",
@@ -31,7 +41,10 @@
    "text": "Auto ajaa liikenneympyrässä, jonka säde on $25\\,\\text{m}$. Kiihtyvyysanturi näyttää, että auton normaalikiihtyvyys on $2{,}5\\,\\text{m/s}^2$. Kuinka suuri on auton ratanopeus?",
    "answer": 7.9057,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 62.5, "feedback": "Tämä on nopeuden neliö. Mikä viimeinen laskutoimitus puuttuu?"}
+   ]
   },
   {
    "id": "fy5-4-L1-05",
@@ -39,7 +52,10 @@
    "text": "Pyykinpesukoneen rummun säde on $0{,}25\\,\\text{m}$. Linkouksen aikana rummun reunalla olevan vaatteen ratanopeus on $15\\,\\text{m/s}$. Kuinka suuri on vaatteen normaalikiihtyvyys?",
    "answer": 900.0,
    "unit": "m/s²",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 60, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+   ]
   },
   {
    "id": "fy5-4-L1-06",
@@ -111,7 +127,10 @@
    ],
    "answer": 9.0,
    "unit": "m/s²",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 3, "feedback": "Kiihtyvyys ei kasva samassa suhteessa kuin nopeus. Katso, miten nopeus on kaavassa."}
+   ]
   }
  ],
  "level2": [
@@ -123,7 +142,12 @@
    "answer": 1.1048,
    "unit": "kN",
    "tolerance": 0.02,
-   "fbd": "equations"
+   "fbd": "equations",
+   "mistakes": [
+    {"value": 0.4648, "feedback": "Piirrä voimakuvio. Mitkä voimat vaikuttavat pystysuunnassa, ja mihin suuntaan kiihtyvyys osoittaa?"},
+    {"value": 0.32, "feedback": "Tämä on vain kokonaisvoima. Tukivoima on yksi niistä voimista, joista kokonaisvoima syntyy."},
+    {"value": 0.7848, "feedback": "Notkon pohjalla pyöräilijä on ympyräradalla. Voiko tukivoima olla yhtä suuri kuin paino?"}
+   ]
   },
   {
    "id": "fy5-4-L2-02",
@@ -131,7 +155,11 @@
    "text": "Leikkikentän karuselli pyörii tasaisesti niin, että yksi kierros kestää $5{,}0\\,\\text{s}$. Lapsi istuu karusellin reunalla $3{,}0\\,\\text{m}$:n päässä keskipisteestä. Kuinka suuri on lapsen normaalikiihtyvyys?",
    "answer": 4.7374,
    "unit": "m/s²",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 1.257, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."},
+    {"value": 3.77, "feedback": "Tämä on ratanopeus. Kysytään kiihtyvyyttä."}
+   ]
   },
   {
    "id": "fy5-4-L2-03",
@@ -140,7 +168,11 @@
    "answer": 6.012,
    "unit": "kN",
    "tolerance": 0.02,
-   "fbd": "equations"
+   "fbd": "equations",
+   "mistakes": [
+    {"value": 17.53, "feedback": "Piirrä voimakuvio. Mitkä voimat vaikuttavat pystysuunnassa, ja mihin suuntaan kiihtyvyys osoittaa?"},
+    {"value": 11.77, "feedback": "Nyppylän huipulla auto on ympyräradalla. Voiko tukivoima olla yhtä suuri kuin paino?"}
+   ]
   },
   {
    "id": "fy5-4-L2-04",
@@ -148,7 +180,10 @@
    "text": "Moukarinheittäjä pyörittää $7{,}26\\,\\text{kg}$:n moukaria ennen heittoa. Oletetaan, että moukari kiertää vaakasuoraa ympyrää, jonka säde on $1{,}8\\,\\text{m}$, ja yksi kierros kestää $0{,}50\\,\\text{s}$. Kuinka suuri kokonaisvoima moukariin vaikuttaa? Vastaa kilonewtoneina.",
    "answer": 2.0636,
    "unit": "kN",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.09123, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+   ]
   },
   {
    "id": "fy5-4-L2-05",
@@ -239,7 +274,10 @@
    "answer": 3.672,
    "unit": "kN",
    "tolerance": 0.02,
-   "fbd": "error"
+   "fbd": "error",
+   "mistakes": [
+    {"value": 7.344, "feedback": "Tämä on oppilaan tulos. Mitkä todelliset voimat autoon vaikuttavat vaakasuunnassa?"}
+   ]
   },
   {
    "id": "fy5-4-L2-08",
@@ -284,7 +322,10 @@
    "figure": "fy5-4/kuvaaja-a",
    "answer": 75.0,
    "unit": "m",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 5, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+   ]
   }
  ],
  "level3": [
@@ -295,7 +336,11 @@
    "answer": 27,
    "unit": "km/h",
    "tolerance": 0.03,
-   "fbd": "equations"
+   "fbd": "equations",
+   "mistakes": [
+    {"value": 8.818, "feedback": "Kitkavoima riippuu tukivoimasta. Tarkista, mitä neliöjuuren alle kuuluu."},
+    {"value": 211.9, "feedback": "Tarkista, ratkaisitko nopeuden vai sen neliön."}
+   ]
   },
   {
    "id": "fy5-4-L3-02",
@@ -304,7 +349,11 @@
    "answer": 1.4067,
    "unit": "Hz",
    "tolerance": 0.02,
-   "fbd": "equations"
+   "fbd": "equations",
+   "mistakes": [
+    {"value": 8.839, "feedback": "Pyörimistaajuus on kierrosten määrä sekunnissa. Kuinka pitkä matka yksi kierros on?"},
+    {"value": 7.071, "feedback": "Tämä on ratanopeus. Kysytään pyörimistaajuutta."}
+   ]
   },
   {
    "id": "fy5-4-L3-03",
@@ -313,7 +362,11 @@
    "answer": 210,
    "unit": "m",
    "tolerance": 0.045,
-   "fbd": "equations"
+   "fbd": "equations",
+   "mistakes": [
+    {"value": 2610, "feedback": "Tarkista nopeuden yksikkö ennen sijoitusta."},
+    {"value": 9.061, "feedback": "Tarkista kaavasta, missä potenssissa nopeus on. Yksi neliö näyttää jääneen pois."}
+   ]
   },
   {
    "id": "fy5-4-L3-04",
@@ -368,7 +421,10 @@
    "figure": "fy5-4/kuvaaja-b",
    "answer": 0.68,
    "unit": "",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 6.667, "feedback": "Kitkakerroin on kahden voiman suhde. Millä voimalla kitkavoima pitää jakaa?"}
+   ]
   }
  ]
 }

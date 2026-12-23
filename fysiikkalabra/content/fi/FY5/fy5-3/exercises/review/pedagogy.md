@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5864b1b519e32a52
+CONTENT-HASH: bbcef600a8368b7a
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- exercises.json (fy5-3-L1-12, vaihtoehdon $10^{2}$ palaute) — ”seuraavaan kymmenen potenssiin” on kankea — ”joten suuruusluokka pyöristetään ylöspäin seuraavaan kymmenpotenssiin.”
-- exercises.json (fy5-3-L1-12, tehtävänanto) — pyöristyssääntö selviää vasta palautteesta — lisää ennen kysymystä: ”Jos kerroin kymmenpotenssin edessä on yli $3$, suuruusluokka on seuraava kymmenpotenssi.”
+none
 
 ## Checked
-- L1-12:n palaute erottaa oikein lasketun $460\,\text{m/s}$:n (väärä pyöristys) ja $74\,\text{m/s}$:n ($2\pi$ unohtunut); molemmat virheet korjataan.
-- Luvut täsmäävät ratkaisuun ($464\,\text{m/s}$, kerroin $4{,}6$).
-- Ratkaisun Järkevyys-kohdan uusi perustelu (vauhti tasainen, suunta kääntyy hyvin hitaasti) on oppilaalle selvä ja sopii oppitunnin virhekäsitysosaan: nopeus muuttuu, vaikka sitä ei tunne.
-- Taso, tehtävänanto ja tavoitteet ennallaan; näyttökuvia ei tarvittu.
+- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
+- fy5-3-L3-03, value 7.691: "samalla taajuudella" keeps the meaning, uses the physics term and matches the error (front sprocket frequency used for the rear wheel).
+- The hint does not state the answer; Finnish is correct.

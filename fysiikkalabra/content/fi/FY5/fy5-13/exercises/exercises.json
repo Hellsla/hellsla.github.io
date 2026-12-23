@@ -7,7 +7,11 @@
       "text": "Kontrabasson matalimman kielen värähtelevä osa on $1{,}05\\,\\text{m}$ pitkä, ja aalto etenee kielessä nopeudella $86{,}1\\,\\text{m/s}$. Kieli on kiinni kummastakin päästä. Mikä on kielen perustaajuus?",
       "answer": 41.0,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 82, "feedback": "Tarkista, miten ominaisvärähtelyn aallonpituus suhtautuu kielen tai putken pituuteen. Piirrä seisova aalto."},
+        {"value": 20.5, "feedback": "Tarkista, miten ominaisvärähtelyn aallonpituus suhtautuu kielen tai putken pituuteen. Piirrä seisova aalto."}
+      ]
     },
     {
       "id": "fy5-13-L1-02",
@@ -15,7 +19,11 @@
       "text": "Kouluprojektissa tehdään molemmista päistä avoin pilli muoviputkesta, jonka pituus on $0{,}330\\,\\text{m}$. Mikä on putken ilmapatsaan perustaajuus? Käytä äänen nopeutena ilmassa $340\\,\\text{m/s}$.",
       "answer": 515.151515,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 257.6, "feedback": "Tarkista, miten ominaisvärähtelyn aallonpituus suhtautuu kielen tai putken pituuteen. Piirrä seisova aalto."},
+        {"value": 1030, "feedback": "Tarkista, miten ominaisvärähtelyn aallonpituus suhtautuu kielen tai putken pituuteen. Piirrä seisova aalto."}
+      ]
     },
     {
       "id": "fy5-13-L1-03",
@@ -23,7 +31,10 @@
       "text": "Kirkkourkujen suurin pilli on yläpäästään suljettu, ja sen pituus on $2{,}60\\,\\text{m}$. Mikä on pillin perustaajuus? Käytä äänen nopeutena ilmassa $340\\,\\text{m/s}$.",
       "answer": 32.692308,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 65.38, "feedback": "Tarkista, miten ominaisvärähtelyn aallonpituus suhtautuu kielen tai putken pituuteen. Piirrä seisova aalto."}
+      ]
     },
     {
       "id": "fy5-13-L1-04",
@@ -31,7 +42,10 @@
       "text": "Liikuntatunnilla seinään kiinnitettyä pitkää narua heilutetaan niin, että siihen syntyy seisova aalto. Kahden vierekkäisen solmun etäisyydeksi mitataan $0{,}35\\,\\text{m}$. Mikä on narussa etenevien aaltojen aallonpituus?",
       "answer": 0.7,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.35, "feedback": "Kahden vierekkäisen solmun väli ei ole koko aallonpituus. Piirrä seisova aalto."}
+      ]
     },
     {
       "id": "fy5-13-L1-05",
@@ -39,7 +53,10 @@
       "text": "Sellon G-kielen perustaajuus on $98{,}0\\,\\text{Hz}$. Mikä on kielen neljäs ominaistaajuus eli taajuus, jolla kieleen mahtuu neljä kupua?",
       "answer": 392.0,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24.5, "feedback": "Kun kupuja on enemmän, aallonpituus lyhenee. Kasvaako vai pieneneekö taajuus?"}
+      ]
     },
     {
       "id": "fy5-13-L1-06",
@@ -112,7 +129,10 @@
       ],
       "answer": 100.0,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 200, "feedback": "Tämä on opiskelijan tulos. Kuinka suuri osa aallonpituudesta mahtuu kielelle perustaajuudella?"}
+      ]
     },
     {
       "id": "fy5-13-L1-09",
@@ -134,7 +154,10 @@
       "text": "Kitaran kielen värähtelevä osa on $0{,}650\\,\\text{m}$ pitkä. Kun kitaristi kiristää kieltä virityskoneistolla, aallon nopeus kielessä kasvaa $141{,}0\\,\\text{m/s}$:sta $148{,}0\\,\\text{m/s}$:iin. Kuinka monta hertsiä kielen perustaajuus nousee?",
       "answer": 5.384615,
       "unit": "Hz",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 10.77, "feedback": "Tarkista, miten ominaisvärähtelyn aallonpituus suhtautuu kielen tai putken pituuteen. Piirrä seisova aalto."}
+      ]
     },
     {
       "id": "fy5-13-L2-02",
@@ -142,7 +165,10 @@
       "text": "Äänen nopeutta mitataan resonanssiputkella. Pystysuoran putken alaosassa on vettä, ja putken yläpään yllä soi äänirauta, jonka taajuus on $440\\,\\text{Hz}$.\n\nKun vedenpintaa lasketaan, ääni voimistuu ensimmäisen kerran, kun ilmapatsas veden pinnasta putken suulle on $19{,}3\\,\\text{cm}$ pitkä. Veden pinta toimii putken suljettuna päänä. Putken pääkorjausta ei huomioida.\n\nMikä on mittauksen perusteella äänen nopeus ilmassa?",
       "answer": 339.68,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 169.8, "feedback": "Tarkista, miten ominaisvärähtelyn aallonpituus suhtautuu kielen tai putken pituuteen. Piirrä seisova aalto."}
+      ]
     },
     {
       "id": "fy5-13-L2-03",
@@ -150,7 +176,10 @@
       "text": "Molemmista päistä avoimen putken kolmas ominaistaajuus on $1530\\,\\text{Hz}$. Kuinka pitkä putki on? Käytä äänen nopeutena ilmassa $340\\,\\text{m/s}$. Anna vastaus senttimetreinä.",
       "answer": 33.333333,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 11.11, "feedback": "Tarkista, monesko ominaistaajuus annettiin."}
+      ]
     },
     {
       "id": "fy5-13-L2-04",
@@ -313,7 +342,11 @@
       "text": "Molemmista päistä avoimen urkupillin perustaajuus on $262\\,\\text{Hz}$. Urkujen rakentaja sulkee pillin yläpään tulpalla. Mikä on pillin uusi perustaajuus? Pillin pituus ja ilman lämpötila eivät muutu.",
       "answer": 131.0,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 524, "feedback": "Suljettuun putkeen mahtuu seisova aalto eri tavalla. Piirrä kummankin putken perusvärähtely."},
+        {"value": 262, "feedback": "Pää muuttuu suljetuksi. Muuttuuko putkeen mahtuva aalto?"}
+      ]
     },
     {
       "id": "fy5-13-L3-02",
@@ -329,7 +362,10 @@
       "text": "Toisesta päästä suljetun putken suun lähellä soi kaiutin, jonka taajuutta muutetaan. Putki resonoi taajuuksilla $510\\,\\text{Hz}$ ja $850\\,\\text{Hz}$, mutta ei millään taajuudella niiden välillä. Kuinka pitkä putki on? Käytä äänen nopeutena ilmassa $340\\,\\text{m/s}$.",
       "answer": 0.5,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.25, "feedback": "Suljetussa putkessa ovat vain parittomat harmoniset. Mikä on peräkkäisten resonanssien väli perustaajuuteen verrattuna?"}
+      ]
     },
     {
       "id": "fy5-13-L3-04",

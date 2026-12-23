@@ -15,7 +15,10 @@
       "text": "A wave coming from the sea hits the flat wall of a quay. The angle between the incoming ray and the surface of the wall is $20^\\circ$. What is the angle of incidence of the wave?",
       "answer": 70,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "The angle of incidence is measured from the normal, not from the surface."}
+      ]
     },
     {
       "id": "fy5-11-L1-03",
@@ -39,7 +42,10 @@
       "text": "A hiker shouts on the shore of a lake, and the echo from the cliff wall on the opposite shore is heard $1.4\\,\\text{s}$ later. The speed of sound in air is $343\\,\\text{m/s}$. How far away is the cliff wall?",
       "answer": 240,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 480.2, "feedback": "Check what distance the sound travels in the measured time: only the way there, or the way back too?"}
+      ]
     },
     {
       "id": "fy5-11-L1-06",
@@ -109,7 +115,10 @@
       "text": "The sonar of a fishing boat sends an ultrasound pulse towards the bottom of a lake. The bottom is at a depth of $36\\,\\text{m}$, and the speed of sound in water is $1500\\,\\text{m/s}$.\n\nHow long after the pulse is sent does the echo return? Give the answer in milliseconds.",
       "answer": 48,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24, "feedback": "Check what distance the sound travels in the measured time: only the way there, or the way back too?"}
+      ]
     }
   ],
   "level2": [
@@ -119,7 +128,11 @@
       "text": "A plane wave hits a flat wall at an angle of incidence of $30^\\circ$. The wavefront touches the wall first at point $A$ and a little later at point $B$, which is $0.60\\,\\text{m}$ from $A$. The speed of the wave is $0.40\\,\\text{m/s}$. How long does it take before the same front reaches point $B$?",
       "answer": 0.75,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "The wavefront advances in the direction of the rays, not along the wall. Draw how far it still has to advance."},
+        {"value": 1.299, "feedback": "Draw a picture and check the angle: which side of the triangle is the distance the front still has to go?"}
+      ]
     },
     {
       "id": "fy5-11-L2-02",
@@ -127,7 +140,10 @@
       "text": "A rope $8.0\\,\\text{m}$ long is stretched across a yard, and one end is tied to a tree. A pulse is sent from the other end of the rope, and the reflected pulse returns to the starting point $3.2\\,\\text{s}$ later. What is the speed of the pulse in the rope?",
       "answer": 5.0,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.5, "feedback": "Check what distance the pulse travels in the measured time: only the way there, or the way back too?"}
+      ]
     },
     {
       "id": "fy5-11-L2-03",
@@ -135,7 +151,11 @@
       "text": "You stand in a narrow canyon between two vertical cliff walls and clap your hands once. The first echo is heard $0.40\\,\\text{s}$ and the second $0.70\\,\\text{s}$ after the clap. The speed of sound is $343\\,\\text{m/s}$. How far apart are the walls?",
       "answer": 190,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 377.3, "feedback": "Check what distance the sound travels in the measured time: only the way there, or the way back too?"},
+        {"value": 51.45, "feedback": "The walls are on opposite sides of you. How are the distances combined?"}
+      ]
     },
     {
       "id": "fy5-11-L2-04",
@@ -233,7 +253,11 @@
       "text": "In a ripple tank a plane wave is reflected from a straight wall. From a photograph it is measured that the incoming and the reflected ray form an angle of $64^\\circ$ with each other.\n\nThe student reasons: “The angle of incidence is the angle between the incoming and the reflected ray, so $\\alpha = 64^\\circ$.”\n\nFind the student’s error and calculate the correct angle of incidence.",
       "answer": 32,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 64, "feedback": "The angle is between two rays. The angle of incidence is measured from the normal."},
+        {"value": 58, "feedback": "The angle of incidence is measured from the normal, not from the surface."}
+      ]
     },
     {
       "id": "fy5-11-L2-08",
@@ -272,7 +296,10 @@
       "figure": "fy5-11/rako-ruudukko",
       "answer": 32,
       "unit": "cm/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 16, "feedback": "You counted in squares. In the figure one square stands for a certain length."}
+      ]
     },
     {
       "id": "fy5-11-L2-10",
@@ -284,7 +311,10 @@
       "figure": "fy5-11/rako-ruudukko",
       "answer": 3.0,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "The frequency changes. What happens to the wavelength when the speed stays the same?"}
+      ]
     }
   ],
   "level3": [
@@ -302,7 +332,10 @@
       "text": "In a ripple tank a plane wave hits a flat wall obliquely. On the wall there are two marks $A$ and $B$, $0.40\\,\\text{m}$ apart. A video shows that the same wave crest reaches mark $B$ $0.50\\,\\text{s}$ later than mark $A$. The speed of the wave is $0.30\\,\\text{m/s}$. Determine the angle of incidence of the wave.",
       "answer": 22,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 67.98, "feedback": "Check which direction the angle of incidence is measured from. Draw the wavefront, ray and normal."}
+      ]
     },
     {
       "id": "fy5-11-L3-03",
@@ -310,7 +343,10 @@
       "text": "A rope is $6.0\\,\\text{m}$ long, and its far end is tied to a post.\n\nYou send an upward pulse along the rope and after that hold the other end of the rope firmly in place. The speed of the pulse is $4.0\\,\\text{m/s}$. The pulse is reflected from the post, returns to your hand, is reflected from it and travels again towards the post.\n\nHow long after the pulse is sent does it arrive at the post for the second time? Give the answer in seconds.",
       "answer": 4.5,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "This is the first arrival. Follow the pulse's path until the second one."}
+      ]
     },
     {
       "id": "fy5-11-L3-04",

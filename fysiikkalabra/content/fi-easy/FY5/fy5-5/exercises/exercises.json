@@ -6,7 +6,10 @@
       "text": "Kaksi opiskelijaa istuu vierekkäin penkillä. Heidän massansa ovat $70\\,\\text{kg}$ ja $55\\,\\text{kg}$. Heidän painopisteidensä etäisyys on $0{,}80\\,\\text{m}$. Kuinka suuri gravitaatiovoima heidän välillään on? Käsittele opiskelijoita pistemäisinä kappaleina, eli ajattele, että koko massa on yhdessä pisteessä. Anna vastaus mikronewtoneina ($1\\,\\mu\\text{N} = 10^{-6}\\,\\text{N}$).",
       "answer": 0.4,
       "unit": "µN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3212, "feedback": "Katso kaavasta, onko etäisyys potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-5-L1-02",
@@ -15,7 +18,10 @@
       "text": "Satamassa on vierekkäin kaksi risteilyalusta. Niiden massat ovat $5{,}0 \\cdot 10^{7}\\,\\text{kg}$ ja $3{,}0 \\cdot 10^{7}\\,\\text{kg}$. Alusten painopisteiden etäisyys on $200\\,\\text{m}$. Kuinka suurella gravitaatiovoimalla alukset vetävät toisiaan? Käsittele aluksia pistemäisinä kappaleina.",
       "answer": 2.5,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 500.5, "feedback": "Katso kaavasta, onko etäisyys potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-5-L1-03",
@@ -23,7 +29,10 @@
       "text": "Syventävä tehtävä.\n\nMerkurius-planeetan massa on $3{,}30 \\cdot 10^{23}\\,\\text{kg}$ ja säde $2{,}44 \\cdot 10^{6}\\,\\text{m}$. Kuinka suuri on gravitaatiokentän voimakkuus Merkuriuksen pinnalla?",
       "answer": 3.7,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9026311, "feedback": "Katso kaavasta, onko säde potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-5-L1-04",
@@ -31,7 +40,10 @@
       "text": "Marsiin laskeutuneen mönkijän massa on $1025\\,\\text{kg}$. Marsin massa on $6{,}42 \\cdot 10^{23}\\,\\text{kg}$ ja säde $3{,}40 \\cdot 10^{6}\\,\\text{m}$. Kuinka suurella gravitaatiovoimalla Mars vetää pinnallaan olevaa mönkijää? Anna vastaus kilonewtoneina.",
       "answer": 3.8,
       "unit": "kN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10.06, "feedback": "Käytit Maan putoamiskiihtyvyyttä. Marsissa arvo on erilainen."}
+      ]
     },
     {
       "id": "fy5-5-L1-05",
@@ -39,7 +51,11 @@
       "text": "Kahden avaruusaluksen välinen gravitaatiovoima on $36\\,\\mu\\text{N}$. Alukset loittonevat toisistaan. Niiden keskipisteiden etäisyys kolminkertaistuu. Kuinka suuri gravitaatiovoima on nyt? Anna vastaus mikronewtoneina.",
       "answer": 4.0,
       "unit": "µN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12, "feedback": "Katso kaavasta, onko etäisyys potenssissa. Yksi neliö näyttää puuttuvan."},
+        {"value": 324, "feedback": "Mieti, kasvaako vai pieneneekö voima, kun alukset menevät kauemmas."}
+      ]
     },
     {
       "id": "fy5-5-L1-06",
@@ -144,7 +160,10 @@
       "answer": 320,
       "unit": "N",
       "tolerance": 0.02,
-      "figure": "fy5-5/planeetat"
+      "figure": "fy5-5/planeetat",
+      "mistakes": [
+        {"value": 833.9, "feedback": "Tarkista, minkä taivaankappaleen arvon käytit. Astronautti on Marsissa."}
+      ]
     }
   ],
   "level2": [
@@ -155,7 +174,10 @@
       "text": "Laboratoriossa mitataan kahden samanmassaisen lyijypallon välistä gravitaatiovoimaa. Pallojen keskipisteiden etäisyys on $0{,}40\\,\\text{m}$, ja voima on $0{,}60\\,\\mu\\text{N}$. Kuinka suuri on kummankin pallon massa?",
       "answer": 38,
       "unit": "kg",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 59.97, "feedback": "Katso kaavasta, onko etäisyys potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-5-L2-02",
@@ -163,7 +185,11 @@
       "text": "Syventävä tehtävä.\n\nVenuksen pinnalla gravitaatiokentän voimakkuus on $8{,}87\\,\\text{m/s}^2$. Venuksen säde on $6052\\,\\text{km}$. Kuinka moninkertainen Venuksen massa on Maan massaan $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ verrattuna?",
       "answer": 0.815,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9042, "feedback": "Kentän voimakkuuteen vaikuttaa myös planeetan säde, ei vain massa."},
+        {"value": 1.226, "feedback": "Jakolasku on väärin päin. Tarkista, kumman planeetan massaa verrataan kumpaan."}
+      ]
     },
     {
       "id": "fy5-5-L2-03",
@@ -171,7 +197,10 @@
       "text": "Avaruusluotain, jonka massa on $1200\\,\\text{kg}$, lähtee Maasta kohti Marsia. Millä korkeudella Maan pinnan yläpuolella Maan luotaimeen kohdistama gravitaatiovoima on $1{,}00\\,\\text{kN}$? Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja säde $6378\\,\\text{km}$. Anna vastaus kilometreinä.",
       "answer": 15500,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21866, "feedback": "Gravitaatiolaissa etäisyys mitataan keskipisteestä. Korkeus mitataan pinnasta. Tarkista, kumman annoit."}
+      ]
     },
     {
       "id": "fy5-5-L2-04",
@@ -179,7 +208,10 @@
       "text": "Syventävä tehtävä.\n\nMatkustajakone lentää $11{,}0\\,\\text{km}$:n korkeudella. Kuinka monta prosenttia pienempi Maan gravitaatiokentän voimakkuus on siellä kuin Maan pinnalla? Maan säde on $6378\\,\\text{km}$.",
       "answer": 0.344,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1722, "feedback": "Katso kaavasta, onko etäisyys potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-5-L2-05",
@@ -349,7 +381,11 @@
       "answer": 5.27,
       "unit": "kN",
       "tolerance": 0.02,
-      "figure": "fy5-5/planeetat"
+      "figure": "fy5-5/planeetat",
+      "mistakes": [
+        {"value": 21.08, "feedback": "Luotain ei ole Jupiterin pinnalla. Miten kentän voimakkuus muuttuu, kun etäisyys keskipisteestä kasvaa?"},
+        {"value": 10.54, "feedback": "Katso kaavasta, onko etäisyys potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-5-L2-10",
@@ -410,7 +446,11 @@
       "text": "Avaruusluotain lentää Maasta suoraan kohti Kuuta. Missä kohdassa Maan ja Kuun luotaimeen kohdistamat gravitaatiovoimat ovat yhtä suuret? Maan massa on $5{,}97 \\cdot 10^{24}\\,\\text{kg}$ ja Kuun massa $7{,}35 \\cdot 10^{22}\\,\\text{kg}$. Niiden keskipisteiden etäisyys on $3{,}84 \\cdot 10^{5}\\,\\text{km}$. Anna kohdan etäisyys Maan keskipisteestä kilometreinä.",
       "answer": 346000,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 379330, "feedback": "Merkitse voimat yhtä suuriksi. Katso, missä potenssissa etäisyydet ovat."},
+        {"value": 38352, "feedback": "Tarkista, kumman keskipisteestä etäisyyttä kysytään."}
+      ]
     },
     {
       "id": "fy5-5-L3-02",
@@ -418,7 +458,11 @@
       "text": "Syventävä tehtävä.\n\nKaukaisen eksoplaneetan keskimääräinen tiheys on sama kuin Maan, mutta sen säde on kaksi kertaa Maan säde. Kuinka suuri on gravitaatiokentän voimakkuus planeetan pinnalla? Maan pinnalla se on $9{,}81\\,\\text{m/s}^2$. Oleta molemmat planeetat pallosymmetrisiksi.",
       "answer": 19.6,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.453, "feedback": "Tiheys pysyy samana, mutta säde kasvaa. Mitä massalle tapahtuu?"},
+        {"value": 78.48, "feedback": "Massa kasvaa, ja myös etäisyys keskipisteestä kasvaa. Huomaa molemmat."}
+      ]
     },
     {
       "id": "fy5-5-L3-03",
@@ -426,7 +470,10 @@
       "text": "Kumpi vetää Maata voimakkaammin, Aurinko vai Kuu, ja kuinka moninkertaisesti?\n\nAuringon massa on $1{,}99 \\cdot 10^{30}\\,\\text{kg}$. Sen keskipisteen etäisyys Maan keskipisteestä on $1{,}50 \\cdot 10^{8}\\,\\text{km}$. Kuun massa on $7{,}35 \\cdot 10^{22}\\,\\text{kg}$ ja etäisyys $3{,}84 \\cdot 10^{5}\\,\\text{km}$.\n\nAnna Auringon Maahan kohdistaman voiman suhde Kuun Maahan kohdistamaan voimaan.",
       "answer": 177,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 69312, "feedback": "Katso kaavasta, onko etäisyys potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-5-L3-04",

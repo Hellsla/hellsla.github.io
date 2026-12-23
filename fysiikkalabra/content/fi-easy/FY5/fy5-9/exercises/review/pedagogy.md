@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 771525de916448e8
+CONTENT-HASH: 12573be7c80377a5
 
 ## Blocking
-- Ei ole.
+none
 
 ## Polish
-- Ei ole.
+none
 
 ## Checked
-- Delta: fy5-9-L1-10 Kysytty-rivillä "joulina" -> "jouleina". Muoto on oikea eikä paljasta vastausta.
-- Numerot, symbolit ja rakenne ennallaan.
+- Scope: only the reworded `mistakes` hints (`git diff HEAD~1 HEAD` of exercises.json) were judged; no screenshots.
+- L1-05 (0.03, 0.06): "kappaleen" matches the task; asks for the path without giving 4A.
+- L2-09 (0.075 = A/T): "Yksi tekijä puuttuu" is accurate (2π); short sentences, gives no answer.

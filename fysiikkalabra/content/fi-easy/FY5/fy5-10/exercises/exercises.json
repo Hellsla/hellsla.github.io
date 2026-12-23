@@ -7,7 +7,10 @@
       "text": "Pitkän kierrejousen päätä heilutetaan sivuttain, ja jousessa etenee poikittainen aalto, jonka taajuus on $4{,}0\\,\\text{Hz}$ ja aallonpituus $0{,}75\\,\\text{m}$. Kuinka suuri on aallon nopeus?",
       "answer": 3.0,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.333, "feedback": "Mieti yksiköitä. Montako aallonpituutta aalto kulkee sekunnissa?"}
+      ]
     },
     {
       "id": "fy5-10-L1-02",
@@ -15,7 +18,10 @@
       "text": "Kaiutin soittaa sävelen, jonka taajuus on $440\\,\\text{Hz}$. Ääni etenee huoneen ilmassa nopeudella $343\\,\\text{m/s}$. Kuinka pitkä on äänen aallonpituus?",
       "answer": 0.78,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.283, "feedback": "Jakolasku on väärin päin. Tarkista yksiköiden avulla, että tulos on metrejä."}
+      ]
     },
     {
       "id": "fy5-10-L1-03",
@@ -23,7 +29,10 @@
       "text": "Kireässä narussa aalto etenee nopeudella $6{,}0\\,\\text{m/s}$, ja aallon harjojen väli on $1{,}5\\,\\text{m}$. Millä taajuudella narun päätä heilutetaan?",
       "answer": 4.0,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9, "feedback": "Kirjoita aaltoliikkeen yhtälö. Ratkaise taajuus ennen lukujen laittamista."}
+      ]
     },
     {
       "id": "fy5-10-L1-04",
@@ -31,7 +40,10 @@
       "text": "Uimahallin aaltoaltaan kone tekee aaltoja, joiden jaksonaika on $2{,}5\\,\\text{s}$ ja aallonpituus $4{,}0\\,\\text{m}$. Kuinka suurella nopeudella aallot etenevät?",
       "answer": 1.6,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10, "feedback": "Aalto kulkee yhden aallonpituuden yhden jaksonajan aikana. Tarkista, mitä teit näille luvuille."}
+      ]
     },
     {
       "id": "fy5-10-L1-05",
@@ -39,7 +51,10 @@
       "text": "Narussa aalto etenee nopeudella $4{,}8\\,\\text{m/s}$, ja sen aallonpituus on $1{,}2\\,\\text{m}$. Kuinka suuri on aallon jaksonaika?",
       "answer": 0.25,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Tämä on taajuus. Kysytään jaksonaikaa."}
+      ]
     },
     {
       "id": "fy5-10-L1-06",
@@ -174,7 +189,11 @@
       "figure": "fy5-10/yt-kuvaaja",
       "answer": 2.5,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.4, "feedback": "Aalto kulkee yhden aallonpituuden yhden jaksonajan aikana. Tarkista, mitä teit näille luvuille."},
+        {"value": 5, "feedback": "Yksi jakso on koko värähdys. Tarkista kuvaajasta, että käyrä on palannut samaan vaiheeseen."}
+      ]
     },
     {
       "id": "fy5-10-L2-02",
@@ -182,7 +201,11 @@
       "text": "Opiskelija heiluttaa pitkän hyppynarun päätä tasaisesti ja laskee, että käsi tekee $18$ täyttä heilahdusta $12{,}0$ sekunnissa. Narun harjojen väli on $1{,}40\\,\\text{m}$. Kuinka suuri on aallon nopeus narussa?",
       "answer": 2.1,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9333, "feedback": "Taajuus on heilahdusten määrä sekunnissa. Tarkista, kumman luvun jaoit kummalla."},
+        {"value": 25.2, "feedback": "Tämä on matka, jonka aalto kulkee koko mittauksen aikana. Kysytään nopeutta."}
+      ]
     },
     {
       "id": "fy5-10-L2-03",
@@ -190,7 +213,11 @@
       "text": "Altaan reunalla olevan kaiuttimen ääni etenee ilmassa nopeudella $343\\,\\text{m/s}$, ja sen aallonpituus ilmassa on $0{,}750\\,\\text{m}$. Ääni jatkaa veteen, jossa se etenee nopeudella $1480\\,\\text{m/s}$. Kuinka pitkä on äänen aallonpituus vedessä?",
       "answer": 3.236152,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.75, "feedback": "Kun aine vaihtuu, yksi suure pysyy samana ja toinen muuttuu. Kumpi?"},
+        {"value": 0.1738, "feedback": "Vedessä nopeus kasvaa. Kasvaako vai pieneneekö aallonpituus, kun taajuus pysyy samana?"}
+      ]
     },
     {
       "id": "fy5-10-L2-04",
@@ -255,7 +282,10 @@
       ],
       "answer": 3.0,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.33, "feedback": "Tämä on opiskelijan tulos. Kumpi kuvaaja näyttää ajan ja kumpi paikan?"}
+      ]
     },
     {
       "id": "fy5-10-L2-07",
@@ -304,7 +334,10 @@
       "figure": "fy5-10/valokuva",
       "answer": 0.5,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2, "feedback": "Tämä on taajuus. Kysytään jaksonaikaa."}
+      ]
     },
     {
       "id": "fy5-10-L2-09",
@@ -365,7 +398,11 @@
       "text": "Narusta otetaan kaksi valokuvaa $0{,}15\\,\\text{s}$:n välein.\n\nEnsimmäisessä kuvassa eräs harja on kohdassa $x = 0{,}60\\,\\text{m}$. Toisessa kuvassa se on kohdassa $x = 1{,}05\\,\\text{m}$. Harja ei ole kuvien välillä ehtinyt kulkea yhtä aallonpituutta. Kummassakin kuvassa peräkkäisten harjojen väli on $1{,}20\\,\\text{m}$.\n\nMillä taajuudella narun päätä heilutetaan? Perustele myös, miksi harjan siirtymä ei ole narun aineen siirtymä.",
       "answer": 2.5,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3, "feedback": "Tämä on aallon nopeus. Kysytään taajuutta."},
+        {"value": 6.667, "feedback": "Kuvien välissä ei kulu kokonaista jaksoa. Kuinka suuren osan aallonpituudesta harja siirtyi?"}
+      ]
     },
     {
       "id": "fy5-10-L3-02",
@@ -373,7 +410,10 @@
       "text": "Pitkän rautatiekiskon toiseen päähän lyödään vasaralla.\n\nKiskon toisessa päässä oleva kuulija kuulee kaksi pamausta. Ensin hän kuulee kiskoa pitkin tulleen äänen ja $0{,}50\\,\\text{s}$ myöhemmin ilman kautta tulleen äänen. Ääni etenee teräksessä nopeudella $5100\\,\\text{m/s}$ ja ilmassa nopeudella $340\\,\\text{m/s}$.\n\nKuinka pitkä kisko on? Perustele, miksi sama vasaran isku synnyttää kaksi eri aikaan saapuvaa ääntä.",
       "answer": 182.142857,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2550, "feedback": "Annettu aika on kahden kulkuajan ero, ei kiskoäänen aika."}
+      ]
     },
     {
       "id": "fy5-10-L3-03",
@@ -381,7 +421,10 @@
       "text": "Stadionin katsomossa kiertää aalto. Jokainen katsoja nousee seisomaan $0{,}050\\,\\text{s}$ myöhemmin kuin hänen vieressään istuva. Sitten hän istuutuu takaisin.\n\nVierekkäisten istuinten väli on $0{,}55\\,\\text{m}$, ja katsomon kiertävän rivin pituus on $440\\,\\text{m}$.\n\nKuinka kauan kestää, että aalto kiertää katsomon kerran ympäri? Perustele, miksi aalto etenee, vaikka yksikään katsoja ei vaihda paikkaa.",
       "answer": 40,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 22, "feedback": "Viive on annettu yhtä istuinta kohti. Montako istuinväliä rivillä on?"}
+      ]
     },
     {
       "id": "fy5-10-L3-04",

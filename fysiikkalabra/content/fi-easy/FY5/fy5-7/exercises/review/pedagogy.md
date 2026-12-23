@@ -1,19 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7a95ac8e8202bcb7
-none
+CONTENT-HASH: e80cd37deb96240a
 
 ## Blocking
 (none)
 
 ## Polish
-- solutions.md common-period task, Kaava — `\quad (\text{pienin kokonaisluku }k)` is a hand-placed spacing and an aside inside the chain; put the condition in Periaate or on its own row.
-- solutions.md one-step tasks (f = 1/T, T = 1/f) — the symbolic rows are trivial but correct; no change needed.
+- content/fi-easy/FY5/fy5-7/exercises/exercises.json:190 — "Vertaa sinifunktion lausekkeeseen" jää ilman objektia — "Vertaa sitä sinifunktion lausekkeeseen"
 
 ## Checked
-- Kaava steps now start from the defining relation (f = 1/T, t = nT, t_6 = 6T, d_max − d_min = 2A) and simplify to the asked quantity before Sijoitus.
-- The pendulum timing tasks (ten oscillations, the five-crossing count) show how the number of periods in the measured time gives T before f = 1/T.
-- The amplitude-half task writes x = A sin(2πt/T), sets x = A/2, and solves to t = T/12 row by row; A visibly cancels.
-- Offset-and-amplitude task derives D and A from d_max = D + A and d_min = D − A.
-- Sijoitus, answers and tolerances unchanged; substitution uses the last symbolic form.
-- Paragraph splits in Mallivastaus, Periaate and Vastaus shorten long blocks without losing a step.
-- Finnish unchanged and correct.
+- Only the added `mistakes` hints were judged (12 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
+- Each hint against the task and its wrong value: it points to the error without giving the answer.
+- Each hint against the fi hint: same meaning except as listed above. No screenshots, as instructed.

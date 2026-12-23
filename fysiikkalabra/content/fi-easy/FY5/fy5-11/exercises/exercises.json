@@ -15,7 +15,10 @@
       "text": "Merestä tuleva aalto osuu laiturin tasaiseen seinään. Tulevan säteen ja seinän pinnan välinen kulma on $20^\\circ$. Mikä on aallon tulokulma?",
       "answer": 70,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "Tulokulma mitataan normaalista eli pintaa vastaan kohtisuorasta suorasta."}
+      ]
     },
     {
       "id": "fy5-11-L1-03",
@@ -39,7 +42,10 @@
       "text": "Retkeilijä huutaa järven rannalla. Kaiku vastarannan kallioseinästä kuuluu $1{,}4\\,\\text{s}$ kuluttua. Äänen nopeus ilmassa on $343\\,\\text{m/s}$. Kuinka kaukana kallioseinä on?",
       "answer": 240,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 480.2, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
+      ]
     },
     {
       "id": "fy5-11-L1-06",
@@ -109,7 +115,10 @@
       "text": "Kalastusveneen kaikuluotain lähettää ultraäänipulssin kohti järven pohjaa. Ultraääni on ääntä, jota ihminen ei kuule. Pohja on $36\\,\\text{m}$:n syvyydessä. Äänen nopeus vedessä on $1500\\,\\text{m/s}$.\n\nKuinka kauan pulssin lähettämisestä kuluu, kunnes kaiku palaa? Anna vastaus millisekunteina.",
       "answer": 48,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"}
+      ]
     }
   ],
   "level2": [
@@ -119,7 +128,11 @@
       "text": "Tasoaalto osuu tasaiseen seinään tulokulmassa $30^\\circ$. Aaltorintama koskettaa seinää ensin kohdassa $A$ ja vähän myöhemmin toisessa kohdassa. Tämä toinen kohta $B$ on $0{,}60\\,\\text{m}$:n päässä kohdasta $A$. Aallon nopeus on $0{,}40\\,\\text{m/s}$. Kuinka kauan kestää, ennen kuin sama rintama saavuttaa kohdan $B$?",
       "answer": 0.75,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "Rintama etenee säteen suuntaan, ei seinän suuntaan. Piirrä, kuinka pitkän matkan rintaman pitää vielä edetä."},
+        {"value": 1.299, "feedback": "Piirrä kuva ja tarkista kulma. Mikä kolmion sivu on rintaman jäljellä oleva matka?"}
+      ]
     },
     {
       "id": "fy5-11-L2-02",
@@ -127,7 +140,10 @@
       "text": "Pihalle on pingotettu $8{,}0\\,\\text{m}$ pitkä köysi, jonka toinen pää on kiinni puussa. Köyden toisesta päästä lähetetään pulssi. Heijastunut pulssi palaa lähtökohtaan $3{,}2\\,\\text{s}$ kuluttua. Mikä on pulssin nopeus köydessä?",
       "answer": 5.0,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.5, "feedback": "Mieti, minkä matkan pulssi kulkee mitatussa ajassa. Kulkeeko pulssi vain menomatkan vai myös takaisin?"}
+      ]
     },
     {
       "id": "fy5-11-L2-03",
@@ -135,7 +151,11 @@
       "text": "Seisot kapeassa kanjonissa kahden pystysuoran kallioseinän välissä. Taputat käsiäsi kerran. Ensimmäinen kaiku kuuluu $0{,}40\\,\\text{s}$ ja toinen $0{,}70\\,\\text{s}$ taputuksen jälkeen. Äänen nopeus on $343\\,\\text{m/s}$. Kuinka kaukana seinät ovat toisistaan?",
       "answer": 190,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 377.3, "feedback": "Mieti, minkä matkan ääni kulkee mitatussa ajassa. Kulkeeko ääni vain menomatkan vai myös takaisin?"},
+        {"value": 51.45, "feedback": "Seinät ovat eri puolilla sinua. Miten etäisyydet yhdistetään?"}
+      ]
     },
     {
       "id": "fy5-11-L2-04",
@@ -233,7 +253,11 @@
       "text": "Aaltoaltaassa tasoaalto heijastuu suorasta seinästä. Valokuvasta mitataan, että tuleva ja heijastunut säde muodostavat keskenään $64^\\circ$:n kulman.\n\nOpiskelija päättelee: ”Tulokulma on tulevan ja heijastuneen säteen välinen kulma, joten $\\alpha = 64^\\circ$.”\n\nEtsi opiskelijan virhe ja laske oikea tulokulma.",
       "answer": 32,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 64, "feedback": "Tämä kulma on kahden säteen välissä. Tulokulma mitataan normaalista."},
+        {"value": 58, "feedback": "Tulokulma mitataan normaalista, ei seinästä."}
+      ]
     },
     {
       "id": "fy5-11-L2-08",
@@ -272,7 +296,10 @@
       "figure": "fy5-11/rako-ruudukko",
       "answer": 32,
       "unit": "cm/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 16, "feedback": "Laskit ruutuina. Kuvassa yksi ruutu tarkoittaa tiettyä pituutta."}
+      ]
     },
     {
       "id": "fy5-11-L2-10",
@@ -284,7 +311,10 @@
       "figure": "fy5-11/rako-ruudukko",
       "answer": 3.0,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "Taajuus muuttuu. Mitä aallonpituudelle tapahtuu, kun nopeus pysyy samana?"}
+      ]
     }
   ],
   "level3": [
@@ -302,7 +332,10 @@
       "text": "Aaltoaltaassa tasoaalto osuu vinosti tasaiseen seinään. Seinällä on kaksi merkkiä $A$ ja $B$, ja niiden etäisyys on $0{,}40\\,\\text{m}$. Video näyttää, että sama aallonharja saavuttaa merkin $B$ $0{,}50\\,\\text{s}$ myöhemmin kuin merkin $A$. Aallon nopeus on $0{,}30\\,\\text{m/s}$. Määritä aallon tulokulma.",
       "answer": 22,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 67.98, "feedback": "Tarkista, mistä tulokulma mitataan. Piirrä rintama, säde ja normaali."}
+      ]
     },
     {
       "id": "fy5-11-L3-03",
@@ -310,7 +343,10 @@
       "text": "Köysi on $6{,}0\\,\\text{m}$ pitkä, ja sen kauempi pää on sidottu tolppaan.\n\nLähetät köyteen ylöspäin suuntautuvan pulssin. Sen jälkeen pidät köyden toista päätä tiukasti paikallaan. Pulssin nopeus on $4{,}0\\,\\text{m/s}$. Pulssi heijastuu tolpasta ja palaa kätesi luo. Se heijastuu kädestä ja etenee taas tolppaa kohti.\n\nKuinka kauan pulssin lähettämisestä kuluu, kun pulssi saapuu tolpalle toisen kerran? Anna vastaus sekunteina.",
       "answer": 4.5,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "Tämä on ensimmäinen kerta. Seuraa pulssin reittiä toiseen kertaan asti."}
+      ]
     },
     {
       "id": "fy5-11-L3-04",

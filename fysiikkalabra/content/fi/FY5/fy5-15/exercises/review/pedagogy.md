@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 769007c3a1cd50b9
+CONTENT-HASH: 15c73e65c6dc5afc
 
 ## Blocking
 (none)
 
 ## Polish
-- fy5-15 exercises.json (feedback of the 4π distractor) — ”muuttaa tulosta yli kymmenkertaisesti” does not say the direction — ”Kertoimen 4π ≈ 12,6 puuttuminen suurentaa tulosta yli kymmenkertaiseksi, joten suuruusluokka vaihtuu.”
+(none)
 
 ## Checked
-- The correct option's feedback now gives 8·10^-7 W/m^2 and why the order of magnitude is 10^-6, so the step from value to order is followable.
-- Distractor feedback still names the slip (4π omitted).
-- No change to levels, counts, task text or figures.
+- Only the added `mistakes` hints were judged (diff against origin/claude/5d-fy5); other changes in the packet diff are reviewed by another session.
+- All added hints read with their task and answer: values checked against typical slips (20 lg or ln, sphere area replaced, dB added or divided directly, inverse-square, wrong point read).
+- Each hint points to the error without stating the answer; no captures needed.

@@ -22,7 +22,11 @@
       "text": "Kuntoilija venyttää käsijousta, jonka jousivakio on $180\\,\\text{N/m}$, niin että jousi venyy $0{,}15\\,\\text{m}$. Kuinka paljon jousen potentiaalienergiaa jouseen varastoituu?",
       "answer": 2.025,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.05, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"},
+        {"value": 13.5, "feedback": "Katso kaavasta, onko venymä potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-8-L1-04",
@@ -39,7 +43,10 @@
       "text": "Kalastajan jousivaa'an jousen jousivakio on $40\\,\\text{N/m}$. Kuinka paljon jousi venyy, kun $6{,}0\\,\\text{N}$:n voima venyttää sitä? Anna vastaus metreinä.",
       "answer": 0.15,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.667, "feedback": "Jakolasku on väärin päin. Tarkista yksiköiden avulla, että tulos on metrejä."}
+      ]
     },
     {
       "id": "fy5-8-L1-06",
@@ -113,7 +120,10 @@
       "figure": "fy5-8/ex-kaksi",
       "answer": 25.0,
       "unit": "N/m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "Tarkista, kumman jousen suoraa luit."}
+      ]
     }
   ],
   "level2": [
@@ -124,7 +134,10 @@
       "text": "Jousta venytetään $8{,}0\\,\\text{cm}$, ja voimamittari näyttää silloin $6{,}0\\,\\text{N}$. Kuinka paljon jousen potentiaalienergiaa jouseen on varastoitunut?",
       "answer": 0.24,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.48, "feedback": "Voima kasvaa venytyksen aikana nollasta. Piirrä kuvaaja voimasta ja venymästä. Mikä pinta-ala kertoo energian?"}
+      ]
     },
     {
       "id": "fy5-8-L2-02",
@@ -132,7 +145,11 @@
       "text": "Lelupyssyn jousi puristetaan $6{,}0\\,\\text{cm}$. Silloin jouseen varastoituu jousen potentiaalienergiaa $0{,}90\\,\\text{J}$. Kuinka suuri on jousen jousivakio?",
       "answer": 500.0,
       "unit": "N/m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 250, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"},
+        {"value": 30, "feedback": "Katso kaavasta, onko venymä potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-8-L2-03",
@@ -140,7 +157,11 @@
       "text": "Jousi, jonka jousivakio on $150\\,\\text{N/m}$, on venytetty $3{,}0\\,\\text{cm}$. Venymä kasvatetaan $9{,}0\\,\\text{cm}$:iin. Kuinka paljon jousen potentiaalienergia kasvaa?",
       "answer": 0.54,
       "unit": "J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.27, "feedback": "Laske energia erikseen kummallakin venymällä. Erotuksen neliö ei ole sama kuin neliöiden erotus."},
+        {"value": 0.6075, "feedback": "Tämä on energia lopussa. Kysytään, paljonko energia kasvaa."}
+      ]
     },
     {
       "id": "fy5-8-L2-04",
@@ -149,7 +170,12 @@
       "figure": "fy5-8/ex-kaksi",
       "answer": 0.192,
       "unit": "J",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.08, "feedback": "Tarkista, kumman jousen suoraa luit."},
+        {"value": 0.384, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"},
+        {"value": 2.4, "feedback": "Katso kaavasta, onko venymä potenssissa. Yksi neliö näyttää puuttuvan."}
+      ]
     },
     {
       "id": "fy5-8-L2-05",
@@ -204,7 +230,10 @@
       ],
       "answer": 24.525,
       "unit": "N/m",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 9.81, "feedback": "Tämä on opiskelijan tulos. Mikä pituus on jousen venymä?"}
+      ]
     },
     {
       "id": "fy5-8-L2-07",
@@ -216,7 +245,10 @@
       ],
       "answer": 0.6,
       "unit": "J",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.9, "feedback": "Tämä on yhden jousen energia. Kysytään jousien energioiden eroa."}
+      ]
     },
     {
       "id": "fy5-8-L2-08",
@@ -286,7 +318,11 @@
       "text": "Henkilöauto lepää neljän samanlaisen jousen varassa. Autoon nousee matkustajia, joiden yhteismassa on $300\\,\\text{kg}$. Silloin jouset puristuvat lisää $3{,}0\\,\\text{cm}$. Renkaiden joustoa ei huomioida. Oletetaan, että lisäkuorma jakautuu tasan neljälle jouselle. Kuinka suuri on yhden jousen jousivakio? Anna vastaus yksikössä $\\text{kN/m}$.",
       "answer": 24.525,
       "unit": "kN/m",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 98.1, "feedback": "Kuorma jakautuu monelle jouselle. Kuinka suuri osa tulee yhdelle?"},
+        {"value": 2.5, "feedback": "Jousivakioon tarvitaan voima. Kuorman massa ei ole voima."}
+      ]
     },
     {
       "id": "fy5-8-L3-02",
@@ -294,7 +330,10 @@
       "text": "Hyppivässä lelussa on pystysuora jousi, jonka jousivakio on $200\\,\\text{N/m}$. Lelu painetaan pöytää vasten niin, että jousi puristuu $3{,}0\\,\\text{cm}$. Imukuppi pitää lelun paikallaan.\n\nKun imukuppi irtoaa, jousi ponnauttaa $50\\,\\text{g}$:n lelun suoraan ylös. Oletetaan, että koko jousen potentiaalienergia muuttuu lelun painovoiman potentiaalienergiaksi. Ilmanvastus ja jousen massa jätetään huomiotta.\n\nKuinka korkealle lelu nousee lähtökohdastaan?",
       "answer": 0.18349,
       "unit": "m",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.367, "feedback": "Vertaa laskuasi energian kaavaan. Ovatko kaikki kertoimet mukana?"}
+      ]
     },
     {
       "id": "fy5-8-L3-03",
@@ -303,7 +342,12 @@
       "fbd": "equations",
       "answer": 3.2,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8, "feedback": "Kärry siirtyy oikealle. Mieti, mihin suuntaan kumpikin jousi vetää tai työntää."},
+        {"value": 2, "feedback": "Kärryssä on kaksi jousta. Ota molemmat mukaan."},
+        {"value": 1.2, "feedback": "Kärryssä on kaksi jousta. Ota molemmat mukaan."}
+      ]
     },
     {
       "id": "fy5-8-L3-04",

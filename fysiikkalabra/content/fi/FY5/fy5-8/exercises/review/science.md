@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e48b5d7b89fe4411
+CONTENT-HASH: 8298197c424be461
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-8/exercises/solutions.md (L2-07) — the Kaava stops at ΔE = E₁ − E₂ and Sijoitus substitutes three times — it could be simplified to ΔE = ½F_v²(1/k₁ − 1/k₂); acceptable as it is, because parts a–c are asked separately (carried over).
-- content/fi/FY5/fy5-8/exercises/solutions.md (L3-02) — E_alku = E_loppu is right — naming the two energies once in words would help the reader (carried over).
 
 ## Checked
-- Judged only the diff: the Sijoitus of L2-03 is broken into aligned rows.
-- The numbers, signs, units and their order are the same as before. The factor (0,090 m)² − (0,030 m)² continues the product of the row above, so the meaning is unchanged.
-- Recomputed: ½ · 150 N/m · (0,0081 − 0,0009) m² = 75 N/m · 0,0072 m² = 0,54 J. answers.py and exercises.json give 0,54 J.
-- The substitution follows the last symbolic form of the Kaava, ½k(x₂² − x₁²).
-- The hash was the same at the start and the end.
+- Scope narrowed by the coordinator: only the corrected `mistakes` hint wording in `git diff HEAD` was judged. The other hints were judged in the previous report (hash 3abe5284e97f35f4, which is the HEAD version); any other change in the packet's diff belongs to another session and was not reviewed here.
+- L2-01 (0,48 J): Fx without the half; right answer ½ · 6,0 N · 0,080 m = 0,24 J. Both recomputed; both match.
+- The hint is right: with force plotted against extension, the area under the line is the energy.
+- The hint does not give the answer.
+- Hash 8298197c424be461 at the start and the end.

@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: afd4fbbebd320dc8
-SCOPE: delta answers,numbers from eeef02e000ff63e5 base 48ff417
+CONTENT-HASH: 2e64bb37c8d42afb
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+none
 
 ## Checked
-- L3-01 (greatest allowed speed): 27 km/h, tolerance 0.03 gives 26.2–27.8 km/h; the exact 27.62 is accepted and the unsafe 28 is rejected, so the safe-side rule is enforced.
-- L3-03 (smallest allowed radius): 210 m, tolerance 0.045 gives 200.6–219.5 m; the exact 201.4 is accepted and the unsafe 200 is rejected.
-- Both solutions keep the exact value, then state the rounding direction and why the opposite rounding would break the limit: a real teaching of "round toward the safe side".
-- The Answer lines still name the two significant figures; no contradiction with 27 / 210.
-- answers.py floor/ceil match the stated answers and comments.
-- Task texts, levels, data and the other solutions are untouched; my earlier PASS stands.
+- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
+- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
+- Hints guide towards the error without stating the correct number.
+- Finnish clarity and correctness of the added hints.

@@ -7,7 +7,11 @@
    "text": "A child standing at the edge of a playground roundabout moves along a circular path of radius $2.5\\,\\text{m}$. The roundabout makes one turn in $6.0\\,\\text{s}$. What is the speed of the child?",
    "answer": 2.6,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.4167, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."},
+    {"value": 1.309, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."}
+   ]
   },
   {
    "id": "fy5-3-L1-02",
@@ -15,7 +19,10 @@
    "text": "The tip of the blade of a table fan is $0.20\\,\\text{m}$ from the axis, and the blades rotate at the rotation frequency $15\\,\\tfrac{1}{\\text{s}}$. What is the speed of the tip of the blade?",
    "answer": 19,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 3, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."}
+   ]
   },
   {
    "id": "fy5-3-L1-03",
@@ -23,7 +30,10 @@
    "text": "The sails of an old windmill make one turn in $4.0\\,\\text{s}$ in steady wind. What is the rotation frequency of the sails?",
    "answer": 0.25,
    "unit": "1/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 4, "feedback": "The given time is for one revolution. The question asks how many revolutions are made in a second."}
+   ]
   },
   {
    "id": "fy5-3-L1-04",
@@ -31,7 +41,10 @@
    "text": "An ice hockey player swings a puck at the end of a string on the ice along a circular path of radius $1.5\\,\\text{m}$, and the speed of the puck is $3.0\\,\\text{m/s}$. The string breaks. How far from the centre of the path is the puck $2.0\\,\\text{s}$ after the break? The ice is frictionless, and the puck does not hit anything.",
    "answer": 6.2,
    "unit": "m",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 7.5, "feedback": "After the string breaks the puck moves along the tangent. Draw the radius and the puck's path in the same picture."}
+   ]
   },
   {
    "id": "fy5-3-L1-05",
@@ -39,7 +52,10 @@
    "text": "The International Space Station orbits the Earth along an almost circular path of radius $6.78 \\cdot 10^{6}\\,\\text{m}$. One revolution takes $5.55 \\cdot 10^{3}\\,\\text{s}$. What is the speed of the space station? Give the answer in m/s.",
    "answer": 7680,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 3838, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."}
+   ]
   },
   {
    "id": "fy5-3-L1-06",
@@ -90,7 +106,10 @@
    "text": "The tip of the minute hand of a wall clock is $12\\,\\text{cm}$ from the axis of the hand. The hand makes one revolution in an hour. What is the speed of the tip of the hand? Give the answer in mm/s.",
    "answer": 0.21,
    "unit": "mm/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.03333, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."}
+   ]
   },
   {
    "id": "fy5-3-L1-09",
@@ -130,7 +149,11 @@
    "answer": 2.262,
    "unit": "m/s",
    "tolerance": 0.02,
-   "figure": "fy5-3/karuselli"
+   "figure": "fy5-3/karuselli",
+   "mistakes": [
+    {"value": 0.754, "feedback": "Check which point's distance you read from the figure."},
+    {"value": 2.513, "feedback": "The point is not at the edge of the carousel. Read the point's own distance from the centre."}
+   ]
   },
   {
    "id": "fy5-3-L1-11",
@@ -184,7 +207,10 @@
    "text": "A single record is played on a record player. It turns $45$ revolutions per minute. The edge of the record is $8.5\\,\\text{cm}$ from its centre. What is the speed of the edge of the record?",
    "answer": 0.4,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0.06375, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."}
+   ]
   },
   {
    "id": "fy5-3-L2-02",
@@ -192,7 +218,10 @@
    "text": "The diameter of a Ferris wheel is $40\\,\\text{m}$. A gondola at the rim of the wheel moves along a circular path at a constant speed of $0.35\\,\\text{m/s}$. How long does one revolution take? Give the answer in minutes.",
    "answer": 6.0,
    "unit": "min",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 11.97, "feedback": "Check whether the task gives the radius or the diameter."}
+   ]
   },
   {
    "id": "fy5-3-L2-03",
@@ -208,7 +237,11 @@
    "text": "The tip of a wind turbine blade is $52\\,\\text{m}$ from the axis and moves at the speed $65\\,\\text{m/s}$. What is the speed at the point of the same blade that is $20\\,\\text{m}$ from the axis?",
    "answer": 25,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 169, "feedback": "A point closer to the axis travels a shorter distance in the same time. Can it move faster than the tip?"},
+    {"value": 65, "feedback": "Different points of the blade have the same period but different radii. What does that mean for the speed?"}
+   ]
   },
   {
    "id": "fy5-3-L2-05",
@@ -298,7 +331,10 @@
    ],
    "answer": 16,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 32, "feedback": "This is the student's result. Check which number was put in the place of the radius."}
+   ]
   },
   {
    "id": "fy5-3-L2-08",
@@ -307,7 +343,10 @@
    "answer": 2.513,
    "unit": "m/s",
    "tolerance": 0.02,
-   "figure": "fy5-3/karuselli"
+   "figure": "fy5-3/karuselli",
+   "mistakes": [
+    {"value": 3.77, "feedback": "This is the speed of one point. The question asks for the difference between two speeds."}
+   ]
   }
  ],
  "level3": [
@@ -317,7 +356,10 @@
    "text": "Two runners run side by side in a bend of a track that is a semicircle.\n\nThe path of the inner runner is a circular arc of radius $36.5\\,\\text{m}$, and the speed of the inner runner is $7.0\\,\\text{m/s}$. The arc of the outer runner has the radius $40.2\\,\\text{m}$, and the arcs are concentric.\n\nHow great must the speed of the outer runner be for the runners to stay side by side throughout the bend?",
    "answer": 7.7,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 6.356, "feedback": "The outer runner covers a longer distance in the same time. So whose speed must be greater?"}
+   ]
   },
   {
    "id": "fy5-3-L3-02",
@@ -325,7 +367,11 @@
    "text": "A car drives round a roundabout at a constant speed of $36\\,\\text{km/h}$. What is the magnitude of the change of velocity $|\\Delta\\overline{v}|$ of the car while it goes round a quarter of the circle? Give the answer in m/s.",
    "answer": 14,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 0, "feedback": "The speed does not change, but velocity is a vector. What happens to its direction?"},
+    {"value": 20, "feedback": "The change in velocity is a difference of vectors, not a sum of magnitudes. Draw the vectors."}
+   ]
   },
   {
    "id": "fy5-3-L3-03",
@@ -333,7 +379,11 @@
    "text": "The radius of the front sprocket of a bicycle is $10.0\\,\\text{cm}$ and the radius of the rear sprocket $4.0\\,\\text{cm}$. The chain moves at the same speed on the rim of both sprockets. The rear sprocket and the rear wheel turn together, and the radius of the rear wheel is $0.34\\,\\text{m}$.\n\nThe cyclist pedals so that the front sprocket rotates at the rotation frequency $1.0\\,\\tfrac{1}{\\text{s}}$.\n\nWhat is the speed of the bicycle when the tyre does not slip against the ground? Give the answer in km/h.",
    "answer": 19,
    "unit": "km/h",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 3.076, "feedback": "The chain moves both sprockets at the same rim speed. Which sprocket turns more often?"},
+    {"value": 7.691, "feedback": "The rear wheel does not turn at the same rotation frequency as the front sprocket. Take the radii of the sprockets into account."}
+   ]
   },
   {
    "id": "fy5-3-L3-04",

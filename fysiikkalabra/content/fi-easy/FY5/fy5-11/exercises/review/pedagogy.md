@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6eb4939ade4d46cc
-none
+CONTENT-HASH: ce367b73bc2fa02b
 
 ## Blocking
-(none)
+none
 
 ## Polish
-- solutions.md:129 and :219 — Kaava still reads "λ = v/f ja suhde b/λ" (no starting equation, no simplification); write v = fλ, λ = v/f, then the ratio, as elsewhere.
-- solutions.md:273 — Kaava is just "v = f\lambda"; fine for a one-step task, but align with the others if the task rearranges.
+none
 
 ## Checked
-- The diff in the packet shows the aligned rows without their line breaks; the files on disk have them (`\\` between rows), so this is a rendering of the diff only.
-- Every rewritten Kaava starts from basic equations (s = vt, s = 2d, v = fλ, φ = α + β) and is solved symbolically to the end before Sijoitus.
-- Algebra checked: d = vt/2, t = 2d/v, Δt = d sinα / v, v = 2L/t, f = v/b, v from the time difference (t0 cancels), α = φ/2, α = sin⁻¹(vΔt/d).
-- Sijoitus, answers and tolerances unchanged.
-- L1-07, L2-06, L3-01 model answers split into paragraphs only; no content change.
+- Scope: only the reworded `mistakes` hints (`git diff HEAD~1 HEAD` of exercises.json) were judged; no screenshots.
+- L2-01 (1.5 = d/v): "säteen suuntaan" is clear and correct; asks for a drawing without giving the relation or the answer.

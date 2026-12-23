@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d46ab117a3ae9b49
+CONTENT-HASH: 4ae679740238f30f
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-12/exercises/solutions.md (L3-05 Kaava) — The block jumps from $\Delta s = s_1 - s_2$ to $\lambda = 2\Delta s$ without the row $\Delta s = \tfrac{1}{2}\lambda$ ($n = 0$) that L2-01, L3-03, L1-08 and L3-06 now show. The Periaate states the condition, so this is only uneven form.
+- exercises.json:363 (L3-03, 4) — "Hiljaisessa kohdassa" is a sound word; here the waves are water waves on a nodal line — "Solmuviivalla aallot ovat vastakkaisissa vaiheissa."
 
 ## Checked
-- Delta: the Kaava steps of L1-04, L2-01, L2-02, L2-04, L3-02, L3-03, L1-08, L2-05, L3-04, L3-05, L2-09 and L3-06 are now aligned blocks. They start from the conditions for destructive and constructive interference, $\Delta s = (n + \tfrac{1}{2})\lambda$ and $\Delta s = n\lambda$, from Pythagoras for the path lengths, and from $v = f\lambda$. Each ends at the form the Sijoitus uses. Every rearrangement is algebraically right.
-- L3-02: subtracting the two conditions gives $\Delta s\,(f_2 - f_1)/v = 1$, so $\Delta s = v/(f_2 - f_1)$.
-- L2-04: the two pulses close the distance $s = vt + vt$.
-- L2-05: along the line between the sources, adjacent minima are $\Delta x = \lambda/2$ apart, because $\Delta s = |d - 2x|$.
-- L3-04: the path difference stays the same, so the loud sound comes first when $\Delta s = \lambda_2$.
-- One script recomputed every changed task. L1-04 0,34 m, L2-01 0,80 m, L2-02 10,0 cm, L2-04 1,5 s, L3-02 6,0 cm (2,5 and 3,5 wavelengths, consistent), L3-03 8,0 m, L1-08 200 Hz, L2-05 680 Hz, L3-04 4,00 m and 340 Hz, L3-05 852,6 Hz and 850,9 Hz, giving 850 Hz, L2-09 0,50 m, L3-06 340 Hz. All match the Sijoitus lines and answers.py, which are unchanged.
-- The drawing and picture fy5-12/ruudukko-tehtava were approved by the teacher. L2-09 and L3-06 still read the right triangle 6,0 m by 2,5 m from it, with hypotenuse 6,5 m.
-- Hash d46ab117a3ae9b49 at the start and at the end.
+- Scope narrowed by the coordinator: only the added `mistakes` hints (diff against origin/claude/5d-fy5) were judged. Any other change in the packet's diff was not reviewed here.
+- One script recomputed every right answer and wrong value from the task data. All match, every wrong value is at least 10 % from the answer (beyond tolerance and the 5 % "Lähellä" band), and no two wrong values in a task overlap.
+- Wrong values: sign errors 1 and 4,2 cm, Δs = λ for a weak point (0,68 m, 400 Hz, 0,4 m, 0,8 m, 4 m, 680 Hz), line n = 1, 9 − 1 = 8 cm, 9 + 2 = 11 cm, amplitudes added 5 mm, one pulse moving 3 s, squares for metres.
+- Figure ruudukko-tehtava: s1 = 6,0 m, s2 = 6,5 m, 1 square = 0,50 m.
+- The opposite-phase hint holds in every task that uses it: the sources are in phase. In L2-03 Δs = 5,0 cm = 2,5λ, opposite phase.
+- No hint gives the answer.
+- Hash 4ae679740238f30f at the start and the end.

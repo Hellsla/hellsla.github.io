@@ -6,7 +6,10 @@
       "text": "Sorkkarautaa käytetään vipuna naulan vetämiseen. Raudan tukipiste on vaakasuunnassa $0{,}050\\,\\text{m}$:n päässä naulasta. Käsi painaa rautaa pystysuoraan alas $80\\,\\text{N}$:n voimalla. Käsi on vaakasuunnassa $0{,}60\\,\\text{m}$:n päässä tukipisteestä. Rauta on kevyt, joten sen paino voidaan jättää huomiotta. Kuinka suurella voimalla rauta vetää naulaa ylös, kun rauta on levossa?",
       "answer": 960,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.667, "feedback": "Jakolasku on väärin päin. Mieti, pitäisikö tuloksen olla isompi vai pienempi kuin alkuarvo."}
+      ]
     },
     {
       "id": "fy5-2-L1-02",
@@ -14,7 +17,10 @@
       "text": "Kevyt viivain on tuettu keskikohdastaan. Vasemmalla puolella $0{,}30\\,\\text{m}$:n päässä tukipisteestä riippuu punnus, jonka paino on $0{,}50\\,\\text{N}$. Oikealla puolella $0{,}20\\,\\text{m}$:n päässä tukipisteestä vaikuttaa pystysuora voima alaspäin. Kuinka suuri sen voiman pitää olla, jotta viivain pysyy vaakasuorassa?",
       "answer": 0.75,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3333, "feedback": "Jakolasku on väärin päin. Mieti, pitäisikö tuloksen olla isompi vai pienempi kuin alkuarvo."}
+      ]
     },
     {
       "id": "fy5-2-L1-03",
@@ -22,7 +28,11 @@
       "text": "Kottikärryjen ja kuorman yhteinen paino on $620\\,\\text{N}$. Yhteinen painopiste on vaakasuunnassa $0{,}400\\,\\text{m}$:n päässä pyörän akselista. Kahvat ovat vaakasuunnassa $1{,}20\\,\\text{m}$:n päässä akselista. Kuinka suurella pystysuoralla voimalla kärryjen työntäjän on nostettava kahvoista, jotta kärryt pysyvät levossa?",
       "answer": 207,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1860, "feedback": "Jakolasku on väärin päin. Mieti, pitäisikö tuloksen olla isompi vai pienempi kuin alkuarvo."},
+        {"value": 413.3, "feedback": "Tämä on pyörän tukivoima. Kysytään, millä voimalla työntäjä nostaa."}
+      ]
     },
     {
       "id": "fy5-2-L1-04",
@@ -30,7 +40,11 @@
       "text": "Tasa-aineisen lankun massa on $12{,}0\\,\\text{kg}$. Lankku on vaakasuorassa kahden tuen varassa, ja tuet ovat lankun päissä. Kuinka suuri on kummankin tuen tukivoima?",
       "answer": 58.9,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 117.7, "feedback": "Lankkua kannattaa useampi tuki. Miten paino jakautuu tuille?"},
+        {"value": 6, "feedback": "Kysytään voimaa. Massa ja paino ovat eri asioita."}
+      ]
     },
     {
       "id": "fy5-2-L1-05",
@@ -38,7 +52,11 @@
       "text": "Kevyen tangon pituus on $0{,}80\\,\\text{m}$. Tangon toisessa päässä on $2{,}0\\,\\text{kg}$:n punnus ja toisessa päässä $6{,}0\\,\\text{kg}$:n punnus. Kuinka kaukana kevyemmästä punnuksesta tangon yhteinen painopiste on? Eli mistä kohdasta tanko on tuettava, jotta se pysyy vaakasuorassa?",
       "answer": 0.6,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2, "feedback": "Tarkista, kummasta päästä mittaat. Painopiste on lähempänä painavampaa punnusta."},
+        {"value": 0.4, "feedback": "Painopiste olisi keskellä vain, jos punnukset painaisivat yhtä paljon."}
+      ]
     },
     {
       "id": "fy5-2-L1-06",
@@ -77,7 +95,10 @@
       "text": "Kevyt keinulauta on tuettu keskeltä. Laudan painoa ei oteta huomioon. Laudan toisella puolella istuu $28\\,\\text{kg}$:n lapsi $1{,}4\\,\\text{m}$:n päässä tukipisteestä. Kuinka kaukana tukipisteestä toisella puolella $40\\,\\text{kg}$:n lapsen on istuttava, jotta lauta pysyy vaakasuorassa?",
       "answer": 0.98,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2, "feedback": "Jakolasku on väärin päin. Mieti, pitäisikö tuloksen olla isompi vai pienempi kuin alkuarvo."}
+      ]
     },
     {
       "id": "fy5-2-L1-08",
@@ -85,7 +106,10 @@
       "text": "Tasa-aineisen lankun pituus on $2{,}4\\,\\text{m}$ ja massa $6{,}0\\,\\text{kg}$. Lankun oikeaan päähän asetetaan $3{,}0\\,\\text{kg}$:n säkki. Kuinka kaukana lankun vasemmasta päästä lankun ja säkin yhteinen painopiste on?",
       "answer": 1.6,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8, "feedback": "Lankulla on oma massa. Missä lankun painopiste on?"}
+      ]
     }
   ],
   "level2": [
@@ -96,7 +120,11 @@
       "text": "Tasa-aineisen lankun pituus on $4{,}00\\,\\text{m}$ ja massa $25{,}0\\,\\text{kg}$. Lankku on vaakasuorassa kahden tuen varassa. Tuet ovat $0{,}50\\,\\text{m}$:n ja $3{,}00\\,\\text{m}$:n päässä lankun vasemmasta päästä. Kuinka suuri on vasemman tuen tukivoima?",
       "answer": 98.1,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 147.2, "feedback": "Tämä on toisen tuen voima. Tarkista, kumpaa tukea kysytään."},
+        {"value": 122.6, "feedback": "Tuet eivät ole yhtä kaukana painopisteestä. Siksi paino ei jakaudu tasan. Kirjoita momenttiehto."}
+      ]
     },
     {
       "id": "fy5-2-L2-02",
@@ -104,7 +132,11 @@
       "text": "Ojan yli on asetettu tasa-aineinen lankku. Lankun pituus on $3{,}0\\,\\text{m}$ ja massa $20\\,\\text{kg}$. Molemmat päät lepäävät maalla. Lankulla seisoo $70\\,\\text{kg}$:n henkilö $1{,}0\\,\\text{m}$:n päässä vasemmasta päästä. Kuinka suuri on lankun vasemman pään tukivoima?",
       "answer": 560,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 327, "feedback": "Tarkista momenttipiste. Kumpaa päätä lähempänä henkilö seisoo? Kumpi pää kantaa enemmän?"},
+        {"value": 457.8, "feedback": "Myös lankulla on paino. Lisää sen momentti."}
+      ]
     },
     {
       "id": "fy5-2-L2-03",
@@ -114,7 +146,11 @@
       "answer": 12.5,
       "unit": "°",
       "tolerance": 0.02,
-      "figure": "fy5-2/hylly"
+      "figure": "fy5-2/hylly",
+      "mistakes": [
+        {"value": 6.34, "feedback": "Millä korkeudella painopiste on? Piirrä kuva kaatumisen rajalta."},
+        {"value": 23.96, "feedback": "Tarkista, kuinka pitkä vaakasuora matka painopisteestä reunaan on."}
+      ]
     },
     {
       "id": "fy5-2-L2-04",
@@ -122,7 +158,11 @@
       "text": "Kyynärvarsi on vaakasuorassa. Kädessä on $5{,}0\\,\\text{kg}$:n kahvakuula $0{,}32\\,\\text{m}$:n päässä kyynärnivelestä. Kyynärvarren ja käden paino on $15\\,\\text{N}$. Sen painopiste on $0{,}15\\,\\text{m}$:n päässä kyynärnivelestä. Hauislihas vetää kyynärvartta pystysuoraan ylös $0{,}040\\,\\text{m}$:n päässä kyynärnivelestä. Kuinka suuri on hauislihaksen voima?",
       "answer": 450,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 392.4, "feedback": "Myös kyynärvarrella ja kädellä on paino. Ota sen momentti mukaan."},
+        {"value": 96.25, "feedback": "Kahvakuulan massa on annettu, ei voima. Tarkista, mitä momenttiehtoon kuuluu."}
+      ]
     },
     {
       "id": "fy5-2-L2-05",
@@ -175,7 +215,10 @@
       ],
       "answer": 210,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 141.3, "feedback": "Tämä on opiskelijan tulos. Mikä painovoima puuttuu momenttiehdosta?"}
+      ]
     },
     {
       "id": "fy5-2-L2-07",
@@ -266,7 +309,12 @@
       "answer": 196,
       "unit": "N",
       "tolerance": 0.02,
-      "figure": "fy5-2/kyltti"
+      "figure": "fy5-2/kyltti",
+      "mistakes": [
+        {"value": 157, "feedback": "Myös tangolla on paino. Missä kohdassa paino vaikuttaa?"},
+        {"value": 98.1, "feedback": "Vaijeri on vinossa tankoon nähden. Mikä osa jännitysvoimasta kiertää tankoa?"},
+        {"value": 113.3, "feedback": "Tarkista, mikä jännitysvoiman osa on suorassa kulmassa tankoon nähden. Piirrä kulma kuvaan."}
+      ]
     },
     {
       "id": "fy5-2-L3-03",

@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e48b5d7b89fe4411
+CONTENT-HASH: 8298197c424be461
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+none
 
 ## Checked
-- Sijoitus on nyt riveinä, yhtäsuuruusmerkit kohdakkain; tulon jako toiselle riville alkaa kertomerkillä ja on seurattavissa.
-- Luvut ja yksiköt ennallaan: $75\cdot0{,}0072 = 0{,}54\,\text{J}$.
-- Symbolinen muoto johdetaan ennen sijoitusta; mitään askelta ei puutu.
-- Tehtävät, tasot ja muu teksti ennallaan; aiempi PASS pätee.
+- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
+- fy5-8-L2-01, value 0.48 (F times x): asking the student to draw force against extension and find the area that represents energy addresses the error; the task has no graph, and the hint now says to draw one.
+- The hint does not state the answer; Finnish is correct.

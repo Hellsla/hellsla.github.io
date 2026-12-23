@@ -15,7 +15,10 @@
       "text": "A GPS satellite orbits the Earth in a circular orbit of radius $26\\,560\\,\\text{km}$ at the speed $3.87\\,\\text{km/s}$. How long is the orbital period of the satellite? Give the answer in hours.",
       "answer": 12.0,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.906, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."}
+      ]
     },
     {
       "id": "fy5-6-L1-03",
@@ -31,7 +34,10 @@
       "text": "The Moon orbits the Earth in a nearly circular orbit of radius $384\\,400\\,\\text{km}$, and its orbital period is $27.3\\,\\text{d}$. Calculate the orbital speed of the Moon. Give the answer in kilometres per second.",
       "answer": 1.02,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.163, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."}
+      ]
     },
     {
       "id": "fy5-6-L1-05",
@@ -137,6 +143,9 @@
       "tolerance": 0.04,
       "hints": [
         "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
+      ],
+      "mistakes": [
+        {"value": 1.62, "feedback": "This is the value on the Moon's surface. The probe is farther from the centre."}
       ]
     },
     {
@@ -178,7 +187,10 @@
       "text": "A satellite orbits the Earth in a circular orbit at the speed $5.00\\,\\text{km/s}$. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and its radius $6371\\,\\text{km}$. At what altitude above the surface does the satellite orbit? Give the answer in kilometres.",
       "answer": 9570,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15938, "feedback": "In the law of gravitation the distance is measured from the centre, but the height asked for is measured from the surface. Check which one you gave."}
+      ]
     },
     {
       "id": "fy5-6-L2-02",
@@ -187,7 +199,10 @@
       "text": "A probe orbiting Mars follows a circular orbit at an altitude of $400\\,\\text{km}$ above the surface of Mars. The mass of Mars is $6.42 \\cdot 10^{23}\\,\\text{kg}$ and its radius $3390\\,\\text{km}$. Calculate the orbital speed of the probe. Give the answer in kilometres per second.",
       "answer": 3.36,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10.35, "feedback": "The radius of the orbit is measured from the centre. Check what belongs in its place when the height is given from the surface."}
+      ]
     },
     {
       "id": "fy5-6-L2-03",
@@ -195,7 +210,10 @@
       "text": "At the surface of the Moon the acceleration of free fall is $1.62\\,\\text{m/s}^2$ and the radius of the Moon is $1737\\,\\text{km}$. What speed is needed for a probe to orbit the Moon in a circular orbit just above its surface? The Moon has no atmosphere. Give the answer in kilometres per second.",
       "answer": 1.68,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.128, "feedback": "Check which body's gravitational field strength you used."}
+      ]
     },
     {
       "id": "fy5-6-L2-04",
@@ -203,7 +221,11 @@
       "text": "An astronaut of mass $75\\,\\text{kg}$ works on a space station at an altitude of $410\\,\\text{km}$. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and its radius $6371\\,\\text{km}$. How large is the gravitational force acting on the astronaut, although the astronaut is weightless?",
       "answer": 650,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 735.8, "feedback": "This is the force on the Earth's surface. The station is high up. Which distance belongs in the law?"},
+        {"value": 0, "feedback": "Weightlessness does not mean that the Earth's pull is missing. Calculate the pull at the distance of the orbit."}
+      ]
     },
     {
       "id": "fy5-6-L2-05",
@@ -309,7 +331,10 @@
       "figure": "fy5-6/radat",
       "answer": 7.7,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 59.29, "feedback": "Look at how the circular orbit speed depends on the radius. The ratio of speeds is not simply the ratio of radii."}
+      ]
     },
     {
       "id": "fy5-6-L2-09",
@@ -332,7 +357,10 @@
       "text": "Mars rotates once about its axis in $24\\,\\text{h}\\;37\\,\\text{min}$. A communications satellite orbiting Mars is to stay all the time above the same point of the surface, like a geostationary satellite above the Earth. The mass of Mars is $6.42 \\cdot 10^{23}\\,\\text{kg}$ and its radius $3390\\,\\text{km}$. At what altitude above the surface of Mars must the satellite orbit? Give the answer in kilometres.",
       "answer": 17000,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20427, "feedback": "In the law of gravitation the distance is measured from the centre, but the height asked for is measured from the surface. Check which one you gave."}
+      ]
     },
     {
       "id": "fy5-6-L3-02",
@@ -348,7 +376,10 @@
       "text": "The Earth rotates once about its axis in a day. How short would the rotation period of the Earth have to be for a person standing at the equator to be weightless? The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and its radius $6371\\,\\text{km}$, and the shape of the Earth is assumed to be a sphere. Give the answer in minutes.",
       "answer": 84.4,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.43, "feedback": "One revolution is a whole circumference. Check that your calculation uses the full length of the circle."}
+      ]
     },
     {
       "id": "fy5-6-L3-04",

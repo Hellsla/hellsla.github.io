@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 111e9a91246aeeb8
-SCOPE: delta added-exercise from 8a6cb054cb3121bc base 16be6589b711
+CONTENT-HASH: 3090971e3cc64101
 
 ## Blocking
-(none)
 
 ## Polish
-- fy5-5-L2-10 — the distractor feedback "ten times too large/small" for the radius describes an unlikely slip (a factor 10, not 1000); name it as a km-to-m conversion slip by a wrong power.
+- content/en/FY5/fy5-5/exercises/exercises.json:57 — "ships" for spacecraft — "as the spacecraft move apart"
 
 ## Checked
-- Level 2 fits: unit conversion, squared distance, plus a reasoning question; no repeat of other exercises.
-- Distractor numbers verified: 0.016, 162 and 1.6·10^6 m/s^2; each choice and reason has its own repairing feedback.
-- The reasons separate real misconceptions (g ~ 1/R, distance to the surface, F/M).
-- Solution: principle, symbols first, head estimate, exact 1.62 m/s^2, order-of-magnitude rule and reasonableness.
-- Task gives all data and is in scope (gravity law).
+- Only the 19 added `mistakes` hints (against origin/claude/5d-fy5) were judged; other changes in the packet diff are reviewed by another session and were not reviewed here.
+- Each wrong value traced to a plausible error; the hint points to what to check without giving the answer.
+- English clarity and same meaning as the Finnish hint, except as listed above.
