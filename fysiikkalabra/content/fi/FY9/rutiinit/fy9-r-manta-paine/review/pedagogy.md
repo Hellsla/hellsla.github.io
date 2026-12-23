@@ -1,13 +1,13 @@
-VERDICT: PASS
-CONTENT-HASH: 61689e1b2fac10f3
+VERDICT: FAIL
+CONTENT-HASH: 21998c23efb515b7
 
 ## Blocking
-(none)
+- mp-m: kumpaakaan yksikköä muuntamaton opiskelija saa Δp·A/g (esim. 2,03 kPa, 36,2 cm²: 7,49). Se on alle 2 %:n päässä mp-m-ei-g-arvosta (Δp·A/10 = 7,35), joten sivu näyttää väärän palautteen "g puuttuu". Ennen muutosta opiskelija sai muunnospalautteen. Korjaus (fi, vastaavasti en ja fi-easy), mp-m-ei-g:
+  NOW: "$g$ puuttuu: paino on $mg$, joten $m=\Delta p\,A/g$."
+  NEW: "Tarkista $g$ ja yksiköt: $m=\Delta p\,A/g$, missä $\Delta p$ on pascaleina ja $A$ neliömetreinä."
 
 ## Polish
-- Sijoituksessa lausekkeen m·g/(A·0,0001) luvut ovat ilman yksiköitä.
-- mp-lisa-kerroin-vaarin: palaute voisi nimetä todennäköisen virheen.
+- mp-m-ei-muunnosta (dp·1000·A/g) vastaa vain cm²-muunnoksen unohtamista; palautteen voisi kohdistaa siihen.
 
 ## Checked
-- Aiempi Blocking korjattu: mp-kok perustelee numerot massalla ja pinta-alalla (fi, en, fi-easy).
-- Kuva tukee mallia ilman tulosta; palautteet eivät anna vastausta.
+Delta-katselmointi: mp-m-ei-muunnosta-kaava, rutiini.js:n 2 %:n virhearvon tunnistus ja mp-m-rivien virhearvot.

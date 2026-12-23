@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 19fa38fc507a853f
+CONTENT-HASH: 936fd942be63a3ec
 
 ## Blocking
 (none)
@@ -8,8 +8,5 @@ CONTENT-HASH: 19fa38fc507a853f
 - [Minor] assets/pics/fy9/fy9-rutiini-hyotysuhde.webp: the arrowheads are barely wider than the thick shafts, so W_o and W_a read as bars with a small tip. Make the heads clearly wider.
 
 ## Checked
-- Hash run at start and again at end; matches.
-- Captures opened: all solution-open cards of this template at 360 and 390 px in fi, en and fi-easy (combined sheets).
-- Figure source opened: assets/pics/fy9 rutiini hyotysuhde; labels well above 11 px as displayed, no numbers, nothing unreadably clipped or overlapping.
-- fi and fi-easy texts read in full, all variants and feedback; en checked from the captures only.
-- Widths 640 to 1280 px, focus and contrast were not captured or judged.
+- Delta review (error-value formulas, two range limits, hand tests, generated rows); only the fi 360 px capture was looked at (card after one wrong check, solution open). The supplied capture lacked the picture (stale `pics/fy9` in the capture folder), so the card was re-rendered with the repository picture. Numbers, units and picture correct; nothing clipped.
+- Other languages unchanged, not re-checked.

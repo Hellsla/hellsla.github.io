@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 61689e1b2fac10f3
+CONTENT-HASH: 21998c23efb515b7
 
 ## Blocking
 (none)
@@ -10,8 +10,5 @@ CONTENT-HASH: 61689e1b2fac10f3
 - [Minor] fi-easy: "Männän päällä on punnus, massa …" is a fragment. Write "Männän päällä on punnus. Sen massa on …".
 
 ## Checked
-- Hash run at start and again at end; matches.
-- Captures opened: all solution-open cards of this template at 360 and 390 px in fi, en and fi-easy (combined sheets).
-- Figure source opened: assets/pics/fy9 rutiini manta-paine; labels well above 11 px as displayed, no numbers, nothing unreadably clipped or overlapping.
-- fi and fi-easy texts read in full, all variants and feedback; en checked from the captures only.
-- Widths 640 to 1280 px, focus and contrast were not captured or judged.
+- Delta review (error-value formulas, two range limits, hand tests, generated rows); only the fi 360 px capture was looked at (card after one wrong check, solution open). The supplied capture lacked the picture (stale `pics/fy9` in the capture folder), so the card was re-rendered with the repository picture. Numbers, units and picture correct; nothing clipped.
+- Other languages unchanged, not re-checked.
