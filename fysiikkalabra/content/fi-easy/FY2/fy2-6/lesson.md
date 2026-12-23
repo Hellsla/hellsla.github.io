@@ -105,7 +105,7 @@ Eri tuotantotapoja vertaillaan samoilla kysymyksillä:
 - **Ympäristö:** päästöt, maankäyttö, luonto ja jätteet.
 
 ### Suomen sähköntuotanto
-Suomessa tuotettiin vuonna 2024 sähköä yhteensä noin $80\,\text{TWh}$ (Tilastokeskus). Ydinvoima tuotti eniten. Tuulivoima tuotti noin neljänneksen. Fossiilisten polttoaineiden osuus oli vain muutama prosentti. Pylväät on piirretty mittakaavassa.
+Suomessa tuotettiin vuonna 2024 sähköä yhteensä noin $80\,\text{TWh}$ (Tilastokeskus). Ydinvoima tuotti eniten. Tuulivoima tuotti noin neljänneksen. Fossiilisten polttoaineiden osuus oli vain muutama prosentti. Muista lähteistä saatiin $0{,}8\,\text{TWh}$. Pylväät on piirretty mittakaavassa.
 
 <svg data-fig="fi-bars" viewBox="0 0 600 330" role="img" aria-label="Vaakapylväskaavio Suomen sähköntuotannosta vuonna 2024 (Tilastokeskus). Jokainen pylväs on yksi energialähde. Luvut ovat teravattitunteja, ja pylväät on piirretty mittakaavassa. Ydinvoima 31, tuulivoima 20,2, vesivoima 14,1, bioperäiset polttoaineet 9,5, fossiiliset polttoaineet ja turve 3,4 ja aurinkosähkö 0,9. Kokonaistuotanto oli 79,9. Ydinvoiman pylväs on noin kaksi viidesosaa siitä." style="max-width:100%;font-size:24px">
   <foreignObject x="168" y="5.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E\ (\text{TWh})$</div></foreignObject>
@@ -284,7 +284,7 @@ Tuloksessa on kaksi merkitsevää numeroa, kuten energiassa $14\,\text{GWh}$.
 Osuus on alle yksi, koska tuuli ei puhalla aina.
 
 ## Yleinen virhekäsitys
-Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Ajatellaan tuulivoimalaa, jonka nimellisteho on $5\,\text{MW}$. Oletetaan, että tuuli puhaltaisi aina oikealla nopeudella. Todellisuudessa voimala tuottaa vuodessa vain noin kolmanneksen siitä energiasta. Uusiutuva ei myöskään tarkoita, että energiaa on saatavilla koko ajan. Tuuli ja aurinko ovat uusiutuvia, mutta ne riippuvat säästä.
+Nimellisteho ei kerro, kuinka paljon sähköä voimala todella tuottaa. Ajatellaan tuulivoimalaa, jonka nimellisteho on $5\,\text{MW}$. Jos tuuli puhaltaisi aina oikealla nopeudella, voimala tuottaisi vuodessa tietyn määrän energiaa. Todellisuudessa se tuottaa vuodessa vain noin kolmanneksen siitä energiasta. Uusiutuva ei myöskään tarkoita, että energiaa on saatavilla koko ajan. Tuuli ja aurinko ovat uusiutuvia, mutta ne riippuvat säästä.
 
 ## Tiivistelmä
 - Voimalaitos muuttaa luonnonvaran energian sähköksi. Energia säilyy, mutta osa muuttuu hukkalämmöksi.

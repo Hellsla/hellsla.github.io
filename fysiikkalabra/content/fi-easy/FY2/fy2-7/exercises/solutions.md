@@ -139,7 +139,7 @@ Sähköverkko: $E_\text{häviö} = 0{,}040 \cdot 1000\,\text{MWh}$, eli $E_\text
 
 Kaukolämpöverkko: $E_\text{häviö} = 0{,}090 \cdot 300\,\text{MWh}$, eli $E_\text{häviö} = 27\,\text{MWh}$
 
-Sähköverkon häviö $40\,\text{MWh}$ on suurempi kuin kaukolämpöverkon $27\,\text{MWh}$. Näin on, vaikka kaukolämpöverkon häviöprosentti on yli kaksinkertainen. Häviävä energia siirtyy lämpönä ympäristöön. Sähköverkossa se on ensin muuttunut johtimissa sisäenergiaksi. Kaukolämpöverkossa se siirtyy kuumasta vedestä putkien läpi. Energia ei katoa.
+Sähköverkon häviö $40\,\text{MWh}$ on suurempi kuin kaukolämpöverkon $27\,\text{MWh}$. Näin on, vaikka kaukolämpöverkon häviöprosentti on yli kaksinkertainen. Häviävä energia siirtyy lämpönä ympäristöön. Sähköverkossa se on ensin muuttunut johtimissa lämmöksi. Kaukolämpöverkossa se siirtyy kuumasta vedestä putkien läpi. Energia ei katoa.
 
 ## fy2-7-L3-01
 **Annettu:** tarvittu energia perillä $E_\text{perille} = 600\,\text{MWh}$; häviö ennen $9{,}0\,\%$ ja jälkeen $6{,}0\,\%$ lähtevästä energiasta
@@ -264,8 +264,8 @@ $$-kertaiseksi. Tulos on pienempi kuin $0{,}25\,\text{MW}$ mutta positiivinen, k
 
 ## fy2-7-L2-07
 **Kysytty:** mikä vastaus korjaa väitteen ”sähkö kulkee valon nopeudella, joten häviöitä ei ole”.
-**Periaate:** Siirtohäviö syntyy, kun virta lämmittää johtimia. Osa sähköenergiasta muuttuu silloin johtimien sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Häviö ei riipu siitä, kuinka nopeasti energia siirtyy. Energia ei myöskään katoa. Se muuttuu muotoon, josta ei ole hyötyä käyttäjälle.
-**Mallivastaus:** Väite on virheellinen, koska nopeus ei kerro häviöistä. Virta lämmittää johdinta, ja tämä lämpö ei tule käyttäjälle asti. Siksi perille tulee vähemmän energiaa kuin lähtee. Häviö ei ole energian katoamista. Sähköenergiaa muuttuu johtimen sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Sähköverkossa häviää noin $4\,\%$ lähtevästä energiasta. Siksi korkea jännite, joka pienentää virtaa, vähentää häviötä.
+**Periaate:** Siirtohäviö syntyy, kun virta lämmittää johtimia. Osa sähköenergiasta muuttuu silloin johtimissa lämmöksi. Lämpö siirtyy ympäristöön. Häviö ei riipu siitä, kuinka nopeasti energia siirtyy. Energia ei myöskään katoa. Se muuttuu muotoon, josta ei ole hyötyä käyttäjälle.
+**Mallivastaus:** Väite on virheellinen, koska nopeus ei kerro häviöistä. Virta lämmittää johdinta, ja tämä lämpö ei tule käyttäjälle asti. Siksi perille tulee vähemmän energiaa kuin lähtee. Häviö ei ole energian katoamista. Sähköenergiaa muuttuu johtimessa lämmöksi. Lämpö siirtyy ympäristöön. Sähköverkossa häviää noin $4\,\%$ lähtevästä energiasta. Siksi korkea jännite, joka pienentää virtaa, vähentää häviötä.
 
 ## fy2-7-L3-04
 **Annettu:** taulukosta häviötehot: ulkoseinät $2{,}4\,\text{kW}$, yläpohja $1{,}5\,\text{kW}$, ikkunat $1{,}8\,\text{kW}$; vähennykset $50\,\%$, $60\,\%$ ja $40\,\%$; kaukolämpöverkon häviö $9{,}0\,\%$ lähtevästä energiasta; aika $t = 5000\,\text{h}$
@@ -333,7 +333,7 @@ $$ vastaa summaa $42{,}09\,\text{MWh}$.
 **Kaava:** $p = \dfrac{E_\text{häviö}}{E_\text{lähtö}}$, josta $E_\text{häviö} = p\, E_\text{lähtö}$
 **Muunnokset:** $4{,}0\,\% = 0{,}040$ ja $1\,\text{kWh} = 3{,}6 \cdot 10^{6}\,\text{J} = 3{,}6\,\text{MJ}$.
 **Sijoitus:** $E_\text{häviö} = 0{,}040 \cdot 500\,\text{kWh} = 20\,\text{kWh}$ ja $20\,\text{kWh} \cdot 3{,}6\,\tfrac{\text{MJ}}{\text{kWh}} = 72\,\text{MJ}$
-**Vastaus:** $72\,\text{MJ}$, kaksi merkitsevää numeroa kuten häviöprosentissa $4{,}0\,\%$. Muunnoskerroin on MAFY-taulukosta (Yksikkömuunnoksia). Muunnos $1\,\text{kWh} = 3{,}6\,\text{MJ}$ on tarkka. Vastaus kelpaa, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** $72\,\text{MJ}$, kaksi merkitsevää numeroa kuten häviöprosentissa $4{,}0\,\%$. Muunnoskerroin on MAFY-taulukosta (Yksikkömuunnoksia). Muunnos $1\,\text{kWh} = 3{,}6\,\text{MJ}$ on tarkka. Vastaus kelpaa noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Yksi kilowattitunti on $3{,}6\,\text{MJ}$. Siis $20\,\text{kWh}$ on noin $20 \cdot 4 = 80\,\text{MJ}$, hieman vähemmän. Tulos $72\,\text{MJ}$ sopii tähän.
 
 ## fy2-7-L2-09
@@ -383,4 +383,4 @@ Malli olettaa, että teho pysyy tunnin samana. Kulutus kuitenkin muuttuu koko aj
 
 **Vastaus:** $10^{10}\,\text{J}$.
 
-**Järkevyys:** Ääriarvoilla $0{,}25\ldots0{,}9\,\text{kW}$ energia on $7{,}9\cdot10^{9}\ldots2{,}8\cdot10^{10}\,\text{J}$ eli aina sama suuruusluokka $10^{10}\,\text{J}$. Tulos $4380\,\text{kWh}$ on joitakin tuhansia kilowattitunteja, mikä sopii tavalliseen asuntoon. Joule on pieni yksikkö: $1\,\text{kWh}$ on jo $3{,}6\,\text{MJ}$, joten vuodessa tarvitaan kymmeniä gigajoulea.
+**Järkevyys:** Ääriarvoilla $0{,}25\ldots0{,}9\,\text{kW}$ energia on $7{,}9\cdot10^{9}\ldots2{,}8\cdot10^{10}\,\text{J}$ eli aina sama suuruusluokka $10^{10}\,\text{J}$. Tulos $4380\,\text{kWh}$ on joitakin tuhansia kilowattitunteja, mikä sopii suureen asuntoon. Joule on pieni yksikkö: $1\,\text{kWh}$ on jo $3{,}6\,\text{MJ}$, joten vuodessa tarvitaan kymmeniä gigajoulea.

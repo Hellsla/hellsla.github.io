@@ -28,7 +28,7 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään. Voimalaitos 
 
 ### Miksi pitkä matka siirretään korkealla jännitteellä
 
-Saman tehon voi siirtää kahdella tavalla. Voi käyttää pientä jännitettä ja suurta sähkövirtaa. Voi myös käyttää suurta jännitettä ja pientä sähkövirtaa. Mitä suurempi virta johtimessa kulkee, sitä enemmän johdin lämpenee. Lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä. Silloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
+Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa. Sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa kukin varausmäärä kuljettaa mukanaan. Sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista. Mitä enemmän energiaa kukin varaus kuljettaa, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla. Voi käyttää pientä jännitettä ja suurta sähkövirtaa. Voi myös käyttää suurta jännitettä ja pientä sähkövirtaa. Mitä suurempi virta johtimessa kulkee, sitä enemmän johdin lämpenee. Lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä. Silloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
 
 Muuntaja nostaa jännitteen voimalaitoksella. Se laskee jännitteen takaisin käyttäjän lähellä. Hyvässä muuntajassa häviö on hyvin pieni.
 
@@ -56,7 +56,7 @@ Pienemmän jännitteen linjassa. Siellä virta on suurempi. Suuri virta lämmitt
 
 ### Siirtohäviö
 
-Sähköverkossa osa sähköenergiasta muuttuu johtimissa ja muissa laitteissa sisäenergiaksi. Sisäenergia on aineen hiukkasten liikkeen ja niiden välisten vuorovaikutusten energiaa. Sen kasvu näkyy johtimen lämpenemisenä. Tämä energia siirtyy lämpönä ympäristöön. Kaukolämpöverkossa kuumasta vedestä siirtyy energiaa lämpönä putkien ja eristeiden läpi ympäristöön. Kummassakin verkossa käyttäjä saa vähemmän energiaa kuin verkkoon syötetään. Sitä kutsutaan **siirtohäviöksi**. Energia ei katoa (luku *Energialajit ja energian säilyminen*). Häviö on kuitenkin käyttäjälle hyödytöntä.
+Sähköverkossa osa sähköenergiasta muuttuu johtimissa ja muissa laitteissa lämmöksi. Lämpö siirtyy ympäristöön. Kaukolämpöverkossa kuumasta vedestä siirtyy energiaa lämpönä putkien ja eristeiden läpi ympäristöön. Kummassakin verkossa käyttäjä saa vähemmän energiaa kuin verkkoon syötetään. Sitä kutsutaan **siirtohäviöksi**. Energia ei katoa (luku *Energialajit ja energian säilyminen*). Häviö on kuitenkin käyttäjälle hyödytöntä.
 
 Suomessa sähköverkon häviöt olivat vuonna 2024 noin $4\,\%$ sähkön kulutuksesta. Kulutus oli noin $83\,\text{TWh}$ (Energiateollisuus, Sähkövuosi 2024). Tässä luvussa kulutusta käytetään sähköverkon lähtevänä energiana. Siksi $4\,\%$ on osuus siitä. Kaukolämmön verkkoon hankittiin vuonna 2024 noin $36\,\text{TWh}$. Asiakkaille käytettiin noin $32{,}7\,\text{TWh}$. Siis noin $9\,\%$ jäi matkalle (Energiateollisuus, Kaukolämpötilasto 2024). Osuus on laskettu erotuksesta, joten se on arvio. Kaukolämmön häviö on suhteessa suurempi, koska kuuma vesi on ympäristöä selvästi lämpimämpää. Mitä suurempi lämpötilaero ympäristöön on, sitä enemmän lämpöä karkaa. Lämpöä pääsee eristeen läpi koko putkiston pituudella.
 
@@ -186,7 +186,7 @@ $$, eli energia säilyy.
 
 ## Yleinen virhekäsitys
 
-Moni ajattelee, että siirtohäviössä energia katoaa. Energia ei katoa. Sähköverkossa osa sähköenergiasta muuttuu johtimissa sisäenergiaksi. Kaukolämpöverkossa kuumasta vedestä siirtyy energiaa putkien läpi. Kummassakin energia siirtyy lopulta lämpönä ympäristöön. Käyttäjä ei saa tätä energiaa hyötyyn.
+Moni ajattelee, että siirtohäviössä energia katoaa. Energia ei katoa. Sähköverkossa osa sähköenergiasta muuttuu johtimissa lämmöksi. Kaukolämpöverkossa kuumasta vedestä siirtyy energiaa putkien läpi. Kummassakin energia siirtyy lopulta lämpönä ympäristöön. Käyttäjä ei saa tätä energiaa hyötyyn.
 
 Toinen virhe on laskea häviöprosentti perille tulevasta energiasta. Prosentti pitää laskea lähtevästä energiasta. Oletetaan, että häviö on $9{,}0\,\%$ ja perille tulee $245\,\text{MWh}$. Silloin lähtevä energia ei ole $245\,\text{MWh} + 0{,}090 \cdot 245\,\text{MWh}$. Se on $245\,\text{MWh} : 0{,}910$.
 
@@ -195,6 +195,6 @@ Kolmas virhe on ajatella, että häviö vähennetään prosentista yksikkönä. 
 ## Tiivistelmä
 
 - Sähköenergia siirretään sähköverkossa. Pitkät matkat siirretään korkealla jännitteellä, koska silloin virta on pieni ja johtimien lämpenemisestä aiheutuva häviö on vähäinen. Muuntajat nostavat ja laskevat jännitettä.
-- Lämpöenergia siirretään kaukolämpöverkossa kuumana vetenä eristetyissä putkissa. Siirtohäviössä sähköenergiaa muuttuu johtimissa sisäenergiaksi, ja kuumasta vedestä siirtyy energiaa putkien läpi. Kummassakin energia siirtyy lämpönä ympäristöön. Suomessa sähköverkon häviöt olivat noin $4\,\%$ ja kaukolämpöverkon noin $9\,\%$ (Energiateollisuus, 2024).
+- Lämpöenergia siirretään kaukolämpöverkossa kuumana vetenä eristetyissä putkissa. Siirtohäviössä sähköenergiaa muuttuu johtimissa lämmöksi, ja kuumasta vedestä siirtyy energiaa putkien läpi. Kummassakin energia siirtyy lämpönä ympäristöön. Suomessa sähköverkon häviöt olivat noin $4\,\%$ ja kaukolämpöverkon noin $9\,\%$ (Energiateollisuus, 2024).
 - Siirtohäviö on $E_\text{häviö} = E_\text{lähtö} - E_\text{perille}$ ja siirron hyötysuhde on $\eta = E_\text{perille} : E_\text{lähtö}$. Häviöprosentti lasketaan lähtevästä energiasta.
 - Varastot (akku, pumppuvoimala, lämpövarasto) siirtävät energiaa ajassa. Niissäkin osa energiasta muuttuu lämmöksi.

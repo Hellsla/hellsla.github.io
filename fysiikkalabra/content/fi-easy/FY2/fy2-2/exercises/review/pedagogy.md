@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 56b572f52c7e5abb
+CONTENT-HASH: 5553e55e7b41e5a6
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- solutions.md fy2-2-L1-12 — the 10^9 feedback says "kilo luettiin megaksi" but then shows 2000 MJ, which merges two slips; keep one slip: "kilo luettiin megaksi, jolloin 2000 kcal muuttui lukemaksi 2000 Mcal = 2,0·10^9 cal".
+- solutions.md:190 — 'eivät ole samassa yksikössä, vaikka niiden lukuarvot laskee yhteen' on kankea — 'eivät ole samassa yksikössä, joten niiden lukuarvoja ei voi laskea suoraan yhteen.'
+- exercises.json:176 — 10^9-palaute yhdistää kaksi virhettä (kilo luettiin megaksi ja kerroin unohtui) — nimeä mieluiten yksi virhe.
 
 ## Checked
-Delta review: only the changed order-of-magnitude sentence in the listed task text was reviewed (diff against origin/main). The wording is understandable in selkosuomi.
-L1-12: 8,4·10^6 J gives 10^7 J, so the rule is what the student needs; it is general and does not reveal the factor. Distractors consistent.
+- Akkuvertailu (8,4 kJ < 54 kJ) on oikea ja konkreettinen; lyhyet lauseet ovat selkokielisiä.
+- Rest of the diff judged in context; teacher-approved text changes not re-judged.

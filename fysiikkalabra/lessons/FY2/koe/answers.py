@@ -4,7 +4,7 @@ import json
 
 out = {}
 # fy2-k1: Osa 1 items with numbers
-out["k1-c"] = 15 * 3600                     # J in 15 Wh
+out["k1-c"] = 12 * 3600                     # J in 12 Wh
 out["k1-d"] = (5 * 10, 60 * 1)              # Wh: LED 10 h, incandescent 1 h
 out["k1-e"] = 100 * (400 - 120) / 400       # %
 out["k1-i"] = 0.025 * 500                   # MW

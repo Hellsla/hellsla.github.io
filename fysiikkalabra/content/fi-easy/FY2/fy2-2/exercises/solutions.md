@@ -187,7 +187,7 @@ $$ ja $E = s \cdot E_\text{km}$, josta $s = E : E_\text{km}$
 ## fy2-2-L2-06
 **Annettu:** aamupala $0{,}85\,\text{MJ}$, lounas $1200\,\text{kJ}$ ja välipala $450\,\text{kJ}$; oppilaan tulos $1650{,}85\,\text{kJ}$
 **Kysytty:** oppilaan virhe ja oikea energia $E$ megajouleina
-**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin. Energiat $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samaa kokoluokkaa, vaikka niiden lukuarvot laskee yhteen. Oppilas laski lukuarvot yhteen ja kirjoitti summaan vain yhden yksikön.
+**Periaate:** Energioita lasketaan yhteen vain samassa yksikössä. Etuliite on kerroin. Energiat $0{,}85\,\text{MJ}$ ja $1200\,\text{kJ}$ eivät ole samassa yksikössä, vaikka niiden lukuarvot laskee yhteen. Oppilas laski lukuarvot yhteen ja kirjoitti summaan vain yhden yksikön.
 **Kaava:** $$\begin{aligned} E &= E_\text{aamu} + E_\text{lounas} \\
 &+ E_\text{väli}
 \end{aligned}
@@ -251,7 +251,7 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 **Kaava:** $E = N \cdot 4{,}1868\,\text{J}$, missä $N$ on kalorien lukumäärä
 **Muunnokset:** $180\,\text{kcal} = 180 \cdot 1000\,\text{cal} = 180\,000\,\text{cal}$. Lopuksi $\text{J} \to \text{kJ}$: $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E = 180\,000 \cdot 4{,}1868\,\text{J} = 753\,624\,\text{J} = 753{,}624\,\text{kJ} \approx 754\,\text{kJ}$
-**Vastaus:** Patukka sisältää energiaa noin $754\,\text{kJ}$. Se on noin $0{,}75\,\text{MJ}$. Kalorin arvo $4{,}1868\,\text{J}$ on MAFY-taulukosta (yksikkömuunnoksia). Eri taulukoiden arvot poikkeavat vähän toisistaan. Vastaus hyväksytään, kun se on noin $\pm 4\,\%$ sisällä.
+**Vastaus:** Patukka sisältää energiaa noin $754\,\text{kJ}$. Se on noin $0{,}75\,\text{MJ}$. Kalorin arvo $4{,}1868\,\text{J}$ on MAFY-taulukosta (yksikkömuunnoksia). Eri taulukoiden arvot poikkeavat vähän toisistaan. Vastaus hyväksytään noin $\pm 4\,\%$:n tarkkuudella.
 **Järkevyys:** Yksi kilokalori on noin $4{,}2\,\text{kJ}$. Siis $180 \cdot 4{,}2\,\text{kJ} \approx 756\,\text{kJ}$. Joulet ovat pieniä. Siksi kilojoulelukema on noin nelinkertainen kilokalorilukemaan verrattuna.
 
 ## fy2-2-L1-11
@@ -263,7 +263,7 @@ $$, joten $E_\text{ruoka} = 10{,}35\,\text{MJ}$. Kulutus on $E_\text{kulutus} = 
 **Muunnokset:** Luettu arvo on jo kilojouleina. Muunnoksia ei tarvita. Tarkistus jouleina: $100\,\text{kJ} = 100 \cdot 1000\,\text{J} = 10^{5}\,\text{J}$.
 **Sijoitus:** $E = 1\,\text{kJ} \cdot 10 \cdot 10 = 100\,\text{kJ}$
 **Vastaus:** Teeveden kiehauttaminen vaatii noin $100\,\text{kJ}$. Tulos on suuruusluokka, koska kuvan energiat ovat suuruusluokkia.
-**Järkevyys:** Kupillinen teetä on noin $0{,}25\,\text{kg}$ vettä. Sen lämmittäminen kiehumispisteeseen vaatii noin $90\,\text{kJ}$. Siksi $100\,\text{kJ}$ on oikea suuruusluokka.
+**Järkevyys:** Kupillinen teetä on noin $0{,}25\,\text{kg}$ vettä. Sen lämmittäminen huoneenlämmöstä kiehumispisteeseen vaatii noin $90\,\text{kJ}$. Siksi $100\,\text{kJ}$ on oikea suuruusluokka.
 
 ## fy2-2-L1-12
 **Kysytty:** vuorokauden ruoan energian $E$ suuruusluokka jouleina.
