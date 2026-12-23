@@ -57,6 +57,7 @@ persoona, tunnistuskaavion väripaletti).
 
 ## Hyväksynnät (`docs/hyvaksynnat.md`)
 - B 943: tasavirran E → W, s3 c:n 353,7 pF·mm ja en "the emf E".
+- B 955: tasavirran E → W myös poistumislipussa ja s6 d:n pisteytyksessä.
 - B 946: kohdat 2–12.
 - B 949: kuvat 13 (`fy9-magnetismi-valo/rajakulma`) ja 15 (`fy9-harjoituskoe-s11-graph`), kirjattu `docs/teacher-figures.tsv`:hen.
 - B 945 jää käyttämättä: sähkökentän s3 b:n kuva otetaan #2009:stä (B 881, kohta 9.11), kun haara yhdistetään mainiin.
