@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e1518bcb8be6e24d
+CONTENT-HASH: d2c430483d44e739
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] hero: a red lead enters the ammeter's black socket (draft for the teacher).
+(none)
 
 ## Checked (delta, 2026-12-23)
-- Phone and 1280 px page strips from shots5; page-390-7 and 390-8 (the box with the moved sentence) full size. Hana advice and the height case read in order, no clipping.
+- Fresh captures, losses bullet on the teacher page: page-390-14, page-1280-10.

@@ -2,7 +2,7 @@
 
 **Tavallisia virhekäsityksiä ja ongelmia.**
 
-- Massaa ei tarvita: $v_0 = g\cdot\dfrac{I}{G}$, joten ryhmä voi ilmoittaa voimat painon monikertoina eikä hyppääjän painoa tarvitse kirjata raporttiin.
+- Luullaan, että hyppääjän massa on ilmoitettava. Sitä ei tarvita: $v_0 = g\cdot\dfrac{I}{G}$, joten ryhmä voi ilmoittaa voimat painon monikertoina eikä hyppääjän painoa tarvitse kirjata raporttiin.
 - Impulssiksi lasketaan koko käyrän ja aika-akselin välinen pinta-ala, eli tukivoiman impulssi, eikä painoa vähennetä. Lähtönopeudesta tulee silloin aivan liian suuri.
 - Painon alapuolelle jäävä pinta-ala (kyykistymisen alku ja ponnistuksen loppu) jätetään pois tai lasketaan positiiviseksi.
 - Pinta-alan laskeminen aloitetaan kaukaa ennen liikkeen alkua. Pienikin virhe painon lukemisessa kertautuu silloin koko ajalla, ja tulos voi muuttua selvästi.

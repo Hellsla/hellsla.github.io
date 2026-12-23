@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 42a87e63a7046a36
+CONTENT-HASH: 75d6dcea117318e9
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-Newest edits: `why` wording and the guided-mode uncertainty sentence.
+Equipment list agrees with the grating extension.

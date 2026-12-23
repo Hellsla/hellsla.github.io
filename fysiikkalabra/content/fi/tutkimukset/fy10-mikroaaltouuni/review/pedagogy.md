@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e4e7fc0f129edfd9
+CONTENT-HASH: f060400bf851b7c5
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-- Diff; three-spot minimum against figure description, table and questions; Δf fallback (about 2 %) recomputed; targets fy5-10, fy5-13, fy7-9.
+Who uses the oven, grep of page, json and teacher.md: student uses it only with permission and supervision, teacher prepares it and removes the turntable; no contradiction.
