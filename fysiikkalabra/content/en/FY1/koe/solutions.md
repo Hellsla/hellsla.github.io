@@ -395,13 +395,9 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
 ## fy1-k7
 
 ### a)
-**Find:** a plan for determining the thickness of one sheet
-**Principle:** When the quantity to be measured is much smaller than the reading precision of the instrument, the combined quantity of many identical objects (for example their total thickness) is measured and divided by the number of objects.
-**Model answer:** The reading precision of the ruler is about $1\,\text{mm}$ and one sheet is much thinner, so the thickness of one sheet cannot be measured directly. The thickness of a stack of sheets is therefore measured and divided by the number of sheets. Then the uncertainty of the reading is shared by all the sheets and the relative uncertainty becomes smaller.
-
-The stack is pressed flat in the same way every time, for example by placing a book on top, so that the air between the sheets does not change the result.
-
-Several numbers of sheets are measured, an $(N, d)$ graph is drawn, and the thickness of one sheet is determined from the slope of the line: an outlying measurement shows in the graph at once. Measuring the same stack several times is also accepted: an outlier shows when the results are compared.
+**Find:** the effect of two sources of error, their kind, and how they are noticed or avoided
+**Principle:** Random error shows as spread; systematic error shifts all results in the same direction.
+**Model answer:** Air between the sheets makes the stack thicker than the sheets together, so the measured thickness is too large. The effect is reduced by pressing the stack in the same way every time, for example under a book. If the zero of the ruler is wrong, every reading is off by the same amount in the same direction: the error is systematic. It shows in an $(N, d)$ graph whose line does not pass through the origin, and it is avoided by calculating the thickness as the difference of the readings at the bottom and the top of the stack.
 
 ### b)
 **Find:** the $(N, d)$ graph and a line fitted to it

@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1c7204215a688cf8
+CONTENT-HASH: 2fca4434c01bfa19
 
 ## Blocking
 None.
 
 ## Polish
 - lesson.md:34: acceleration is defined with speed, the Formula section uses velocity; say once that they agree in a straight fall downwards.
+- lesson.md:5: the hero picture (and its aria-label) still shows the hammer and the feather at the same height, so it still gives the result before the predictions.
 
 ## Checked
-- This is a delta review, not a new full review. It rests on the full audit in audit-science.md (version 944fc8d6a3532b6a, PASS) and judges only the lines changed since then, read with their tasks, rubrics and solutions. No page was built and no captures were viewed.
-- exit-ticket.json, question: it now says that air resistance is ignored, which is the condition of v = gt in the lesson. The answer is unchanged and right: 4.86 m/s, 29.4 m/s, ratio 6.06.
-- Everything else, and the polish items above, stands as in the full audit.
+- This is a delta review, not a new full review. It judges only the diff since version 1c7204215a688cf8 (PASS), which rests on the full audit in audit-science.md. No page was built and no captures were viewed.
+- lesson.md:3, opening question: no false presupposition; the lesson answers both parts (equal acceleration without air resistance, line 43; air resistance on the feather, lines 55 and 60).
+- inquiry.json:18, hook: the Apollo 15 facts kept are right (1971, Scott, hammer, falcon feather, released together). The home result is right for a fall in air. The hook question is unchanged and is now open.
+- What relied on the removed sentence still holds: the feedback at inquiry.json:231 names the Moon drop as evidence, and the prompt at line 376 and the model answer at line 552 state the equal fall themselves.
+- The recap task after the hook still agrees: 1.4 m : 1.3 s = 1.1 m/s, and a fall of 1.4 m at 1.62 m/s² takes 1.31 s.
+- Everything else, and the other polish items, stands as in the previous report.

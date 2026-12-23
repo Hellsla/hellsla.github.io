@@ -395,13 +395,9 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
 ## fy1-k7
 
 ### a)
-**Kysytty:** suunnitelma yhden arkin paksuuden määrittämiseksi
-**Periaate:** Kun mitattava suure on paljon pienempi kuin mittarin lukematarkkuus, mitataan monen samanlaisen kappaleen yhteinen suure ja jaetaan kappaleiden määrällä.
-**Mallivastaus:** Viivoittimen lukematarkkuus on noin $1\,\text{mm}$, ja yksi arkki on paljon ohuempi, joten yhden arkin paksuutta ei voi mitata suoraan. Siksi mitataan arkkipinon paksuus ja jaetaan se arkkien määrällä. Silloin lukeman epävarmuus jakautuu kaikille arkeille ja suhteellinen epävarmuus pienenee.
-
-Pino puristetaan joka kerta samalla tavalla tasaiseksi, esimerkiksi painamalla sen päälle kirja, jotta arkkien väliin jäävä ilma ei muuta tulosta.
-
-Mitataan useita eri arkkimääriä, piirretään $(N, d)$-kuvaaja ja määritetään yhden arkin paksuus suoran kulmakertoimesta: poikkeava mittaus näkyy kuvaajassa heti. Myös saman pinon mittaaminen useaan kertaan hyväksytään: poikkeava tulos näkyy, kun tuloksia verrataan.
+**Kysytty:** kahden virhelähteen vaikutus, laji ja havaitseminen tai välttäminen
+**Periaate:** Satunnaisvirhe näkyy hajontana, systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan.
+**Mallivastaus:** Arkkien väliin jäävä ilma tekee pinosta paksumman kuin arkit ovat yhteensä, joten mitattu paksuus on liian suuri. Vaikutusta pienennetään puristamalla pino joka kerta samalla tavalla, esimerkiksi kirjan alla. Jos viivoittimen nollakohta on väärä, jokainen lukema poikkeaa saman verran samaan suuntaan: virhe on systemaattinen. Se näkyy siinä, että $(N, d)$-kuvaajan suora ei kulje origon kautta, ja se vältetään, kun paksuus lasketaan pinon ala- ja yläpinnan lukemien erotuksena.
 
 ### b)
 **Kysytty:** $(N, d)$-kuvaaja ja siihen sovitettu suora
