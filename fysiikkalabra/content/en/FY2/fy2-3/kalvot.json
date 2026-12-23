@@ -13,7 +13,7 @@
    "type": "title",
    "id": "otsikko",
    "eyebrow": "FY2 · chapter 3",
-   "fig": "fy2-3/hero",
+   "fig": "kalvo/kitchen",
    "keys": [
     "**Power** tells how fast energy is transformed",
     "$P = \\dfrac{\\Delta E}{\\Delta t}$, and at constant power $E = P\\,t$",
