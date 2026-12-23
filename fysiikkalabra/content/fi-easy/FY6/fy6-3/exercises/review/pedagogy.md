@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d8c4430e945190fd
+CONTENT-HASH: 35c6cf87d1133eca
 
 ## Blocking
 None.
@@ -9,4 +9,4 @@ None.
 
 ## Checked
 - Delta only (packet diff).
-- L2-07 b) now says which resistances to average.
+- L1-06: the added graph-reading step says which two things are read and why the slope is U : I.

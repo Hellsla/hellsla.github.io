@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2c4182cd93ed83fd
+CONTENT-HASH: 23237fcebb78ba3d
 
 ## Blocking
 None.
@@ -9,4 +9,4 @@ None.
 
 ## Checked
 - Delta only (packet diff).
-- 'homogeeninen' matches the lesson term; L3-04 b) asks for the sideways shift in plain words.
+- "hilalle eli ohuelle metalliverkolle" explains the term without giving anything away.

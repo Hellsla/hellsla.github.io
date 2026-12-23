@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 054f9a45476b3c02
+CONTENT-HASH: df368b7160cd423e
 
 ## Blocking
 None.
@@ -9,4 +9,4 @@ None.
 
 ## Checked
 - Delta only (packet diff).
-- the mAh hint and L3 wording are clear; no answer disclosed.
+- The sentence on charging a cold battery is now plain and self-contained.

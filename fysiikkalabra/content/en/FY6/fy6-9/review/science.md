@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 093c0fa5246d3cda
+CONTENT-HASH: 969a80add5e92125
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: source voltage 3.40 V to 4.20 V, mean 3.8 V: 3.8 V · 2.0 Ah = 7.6 Wh and 4.5 V · 2.0 Ah = 9.0 Wh, 84 %. Consistent.
+- batch delta review: the reworded opening question asks the same physics; the answer and the criteria still match it.

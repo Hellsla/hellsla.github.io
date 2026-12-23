@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c9f93863fb448061
+CONTENT-HASH: e60b6b36a98c25ad
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: only the diff, in its context. Hash the same at the start and at the end.
-- Ammeter in series, voltmeter across the part between the two points; a low-resistance voltmeter would change the current and voltage of the component; the largest-range misconception is now marked as the reason people give, not as fact.
+- batch delta review: the rubric gives the right cause: an ammeter's small resistance in parallel lets the current bypass the lamp.

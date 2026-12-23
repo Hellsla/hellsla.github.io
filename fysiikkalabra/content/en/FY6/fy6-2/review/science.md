@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7f89ea86e84d9663
+CONTENT-HASH: 227b429ba75589e5
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the red lead goes "to the jack 10 A" for large currents: right, same as the Finnish. The full lesson texts have the same numbers and units as the Finnish by script.
+- batch delta review: the new criterion is right: the small resistance of an ammeter in parallel lets the current bypass the lamp.
