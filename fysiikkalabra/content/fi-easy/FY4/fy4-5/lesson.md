@@ -2,7 +2,7 @@
 
 > **Miksi** pulkka voi painaa alustaansa eri tavalla, kun sitä vedetään narusta vinosti ylöspäin, kuin silloin, kun se vain seisoo paikallaan?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: talvinen piha. Vasemmalla pulkka seisoo paikallaan. Se on painunut syvälle lumeen. Oikealla lapsi vetää samanlaista pulkkaa narusta. Naru on vinosti ylöspäin. Tämän pulkan jälki lumessa on matalampi." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: talvinen piha. Vasemmalla pulkka seisoo paikallaan lumessa. Oikealla lapsi vetää samanlaista pulkkaa narusta. Naru on vinosti ylöspäin." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
