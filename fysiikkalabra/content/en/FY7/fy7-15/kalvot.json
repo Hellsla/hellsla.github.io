@@ -450,24 +450,5 @@
    ],
    "notes": "Return to the opening question. Dashed line = transmission axis."
   }
- ],
- "labels": {
-  "läpäisysuunta": "axis",
-  "Kuvaaja: läpi tuleva intensiteetti kulman theeta funktiona nollasta 90 asteeseen. Suora laskee arvosta 1 nollaan.": "Graph: transmitted intensity as a function of the angle theta from zero to 90 degrees. A straight line falls from 1 to zero.",
-  "Kuvaaja: läpi tuleva intensiteetti kulman theeta funktiona nollasta 90 asteeseen. Vaakasuora viiva arvossa 1.": "Graph: transmitted intensity as a function of the angle theta from zero to 90 degrees. A horizontal line at 1.",
-  "Kuvaaja: läpi tuleva intensiteetti kulman theeta funktiona nollasta 90 asteeseen. Käyrä laskee aluksi loivasti, sitten jyrkemmin nollaan.": "Graph: transmitted intensity as a function of the angle theta from zero to 90 degrees. The curve falls gently at first, then more steeply to zero.",
-  "Kuvaaja: läpi tuleva intensiteetti kulman theeta funktiona nollasta 90 asteeseen. Käyrä putoaa heti puoleen ja pysyy siinä.": "Graph: transmitted intensity as a function of the angle theta from zero to 90 degrees. The curve drops at once to a half and stays there.",
-  "Säteen suunnasta katsottuna: polarisoimattomassa valossa sähkökenttä värähtelee moneen suuntaan, lineaarisesti polarisoituneessa vain yhteen suuntaan.": "Seen along the direction of the ray: in unpolarised light the electric field oscillates in many directions, in linearly polarised light in only one direction.",
-  "polarisoimaton": "unpolarised",
-  "polarisoitunut": "polarised",
-  "Vinosti sivulta: lampun valo ja kolme polarisaattoria peräkkäin. Ensimmäisen läpäisysuunta on pystysuora, keskimmäisen 45 asteen kulmassa ja viimeisen vaakasuora.": "At an angle from the side: the light of a lamp and three polarisers in a row. The transmission axis of the first is vertical, that of the middle one at an angle of 45 degrees and that of the last horizontal.",
-  "Vinosti sivulta: polarisoimaton valo, intensiteetti 720 wattia neliömetriä kohti, kulkee kahden polarisaattorin läpi. Läpäisysuuntien välinen kulma on 30 astetta.": "At an angle from the side: unpolarised light, intensity 720 watts per square metre, passes through two polarisers. The angle between the transmission axes is 30 degrees.",
-  "Säteen suunnasta katsottuna: häikäisyn värähtely on vaakasuuntaista, ja lasin läpäisysuunta on pystysuora.": "Seen along the direction of the ray: the oscillation of the glare is horizontal, and the transmission axis of the glass is vertical.",
-  "häikäisyn värähtely": "glare oscillation",
-  "Sivulta: valo tulee ilmasta levyn pintaan, osa heijastuu ja osa taittuu levyyn. Kulmat mitataan normaalista.": "From the side: light passes from air to the surface of a slab, part is reflected and part is refracted into the slab. The angles are measured from the normal.",
-  "levy": "slab",
-  "Polaroidut lasit kahdessa asennossa: pää pystyssä ja pää kallistettuna 90 astetta. Heijastuneen valon värähtely on vaakasuuntaista.": "Polarised glasses in two positions: head upright and head tilted by 90 degrees. The oscillation of the reflected light is horizontal.",
-  "pää pystyssä": "head upright",
-  "kallellaan": "tilted"
- }
+ ]
 }

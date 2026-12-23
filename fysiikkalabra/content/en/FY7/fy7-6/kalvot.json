@@ -147,20 +147,5 @@
      ],
      "right": [{"fig": "fy7-6/core", "crop": "34 2 548 336", "f": false}],
      "notes": "The current direction in the figure is at a moment when the field into the page is increasing."}
-  ],
- "labels": {
-  "Magneetin N-napa lähestyy kuparirengasta: nopeus, induktiovirran kenttä ja magneettiin kohdistuva voima.": "The N pole of a magnet approaches a copper ring: the velocity, the field of the induced current and the force on the magnet.",
-  "Kaksi samanlaista pystysuoraa kupariputkea: toiseen pudotetaan magneetti, toiseen magnetoimaton teräskappale.": "Two identical vertical copper pipes: a magnet is dropped into one and an unmagnetised piece of steel into the other.",
-  "magneetti": "magnet",
-  "teräskappale": "steel piece",
-  "Lähestyvä magneetti: renkaan magneetin puoleinen sivu on N-napa, ja rengas hylkii magneettia.": "Approaching magnet: the side of the ring facing the magnet is an N pole, and the ring repels the magnet.",
-  "Loittoneva magneetti: renkaan magneetin puoleinen sivu on S-napa, ja rengas vetää magneettia takaisin.": "Receding magnet: the side of the ring facing the magnet is an S pole, and the ring pulls the magnet back.",
-  "Ajatuskoe: magneetti lähestyy rengasta. Entä jos rengas vetäisi sitä puoleensa?": "Thought experiment: a magnet approaches a ring. What if the ring attracted it?",
-  "Tanko liukuu kiskoilla oikealle, vasemmalla vastus. Magneettikenttä osoittaa paperiin sisään.": "A rod slides to the right on rails, a resistor on the left. The magnetic field points into the page.",
-  "Kupariputkessa putoava magneetti, N-napa alaspäin: pyörrevirrat magneetin ala- ja yläpuolella sekä magneettiin kohdistuvat voimat.": "A magnet falling in a copper pipe, N pole downwards: eddy currents below and above the magnet and the forces on the magnet.",
-  "Magneetti, 25 grammaa, putoaa 1,20 metrin pituisen kupariputken läpi 8,0 sekunnissa.": "A magnet, 25 grams, falls through a copper pipe 1.20 metres long in 8.0 seconds.",
-  "Magneetin N-napa työnnetään vastuksella suljettuun käämiin, jossa on 400 kierrosta.": "The N pole of a magnet is pushed into a coil of 400 turns closed through a resistor.",
-  "kierrosta": "turns",
-  "Käämin magneetin puoleiseen päähän syntyy N-napa, ja käämi hylkii lähestyvää magneettia.": "An N pole forms at the end of the coil facing the magnet, and the coil repels the approaching magnet."
- }
+  ]
 }

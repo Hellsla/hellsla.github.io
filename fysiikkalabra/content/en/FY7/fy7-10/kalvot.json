@@ -136,30 +136,5 @@
        {"p": "Seen obliquely, it also appears **shifted sideways**."}
      ],
      "notes": "Seen from the side, the light is refracted on its way through the wall of the glass into the air."}
-  ],
- "labels": {
-  "Valonsäde tulee ilmasta vedenpintaan: osa heijastuu ja osa taittuu kohti normaalia.": "A light ray meets a water surface from air: part is reflected and part is refracted towards the normal.",
-  "Valonsäde tulee ilmasta vedenpintaan. Vaihtoehto: säde jatkaa veteen suoraan.": "A light ray meets a water surface from air. Option: the ray continues straight into the water.",
-  "Valonsäde tulee ilmasta vedenpintaan. Vaihtoehto: säde taittuu veteen normaalista poispäin.": "A light ray meets a water surface from air. Option: the ray is refracted into the water away from the normal.",
-  "Valonsäde tulee ilmasta vedenpintaan. Vaihtoehto: säde taittuu veteen kohti normaalia.": "A light ray meets a water surface from air. Option: the ray is refracted into the water towards the normal.",
-  "Valonsäde tulee ilmasta vedenpintaan. Vaihtoehto: säde heijastuu eikä mene veteen.": "A light ray meets a water surface from air. Option: the ray is reflected and does not enter the water.",
-  "Valonsäde ilmasta veteen: tulokulma alfa 1, heijastuskulma beeta ja taitekulma alfa 2 mitataan normaalista.": "A light ray from air into water: the angle of incidence alpha 1, the angle of reflection beta and the angle of refraction alpha 2 are measured from the normal.",
-  "rajapinta": "boundary",
-  "Sileä pinta heijastaa yhdensuuntaiset säteet yhdensuuntaisina, karhea pinta eri suuntiin.": "A smooth surface reflects parallel rays as parallel rays, a rough surface in different directions.",
-  "sileä pinta": "smooth surface",
-  "karhea pinta": "rough surface",
-  "Pylväät: valon nopeus tyhjiössä 3,00, vedessä 2,26, ikkunalasissa 1,97 ja timantissa 1,24 kertaa kymmenen potenssiin kahdeksan metriä sekunnissa.": "Bars: the speed of light in a vacuum 3.00, in water 2.26, in window glass 1.97 and in diamond 1.24 times ten to the power of eight metres per second.",
-  "valon nopeus ": "speed of light ",
-  "tyhjiö": "vacuum",
-  "Aaltorintamat kääntyvät vedenpinnassa: vedessä ne ovat tiheämmässä ja säde etenee lähempänä normaalia.": "The wavefronts turn at the water surface: in water they are closer together and the ray travels closer to the normal.",
-  "Säde aineesta, jonka taitekerroin on n1, aineeseen, jonka taitekerroin on n2: tulokulma alfa 1 ja taitekulma alfa 2.": "A ray from a material of refractive index n1 into a material of refractive index n2: angle of incidence alpha 1 and angle of refraction alpha 2.",
-  "Ylhäällä säde ilmasta veteen taittuu kohti normaalia. Alhaalla säde vedestä ilmaan taittuu normaalista poispäin samaa reittiä takaisin.": "At the top a ray from air into water is refracted towards the normal. At the bottom a ray from water into air is refracted away from the normal back along the same path.",
-  "Laserin säde tulee ilmasta altaan veteen, tulokulma 55,0 astetta, taitekulmaa kysytään.": "A laser beam passes from air into the water of a pool, angle of incidence 55.0 degrees; the angle of refraction is asked for.",
-  "Vihreän laserin valo etenee ilmasta kohtisuoraan akryylipalaan: aallonpituus ilmassa 532 nanometriä, akryylissä kysytään.": "The light of a green laser travels from air perpendicularly into a piece of acrylic: wavelength in air 532 nanometres, the wavelength in acrylic is asked for.",
-  "akryyli": "acrylic",
-  "nm": "nm",
-  "Altaan pohjalla olevasta kolikosta lähtevät säteet taittuvat pinnassa normaalista poispäin silmään. Jatkeet kohtaavat kolikon yläpuolella.": "Rays from a coin at the bottom of a pool are refracted away from the normal at the surface into the eye. Their extensions meet above the coin.",
-  "näennäinen": "apparent",
-  "paikka": "position"
- }
+  ]
 }
