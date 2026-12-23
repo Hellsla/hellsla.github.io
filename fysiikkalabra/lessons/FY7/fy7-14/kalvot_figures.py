@@ -131,8 +131,8 @@ def _mark(f, x, y):
 def shift():
     f = Fig("kal14-shift", 560, "Aalto heijastuu rajapinnasta: suurempaa taitekerrointa vasten harja palaa pohjana, pienempää vasten harja palaa harjana.", size=34)
     for y0, n1, n2, back, verdict in ((0, "pienempi n", "suurempi n", -1, "kääntyy"), (290, "suurempi n", "pienempi n", 1, "ei käänny")):
-        left = WHITE if back < 0 else GLASS
-        right = GLASS if back < 0 else WHITE
+        left = "none" if back < 0 else GLASS
+        right = GLASS if back < 0 else "none"
         f.rect(0, y0, 400, 260, left); f.rect(400, y0, 200, 260, right)
         f.rect(0, y0, 600, 260, "none", RULE, 3)
         f.line(400, y0, 400, y0 + 260, INK, 4)
