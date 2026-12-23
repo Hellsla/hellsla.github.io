@@ -79,7 +79,7 @@
      {"h": "b) Virtaama ja sen rajat"},
      {"math": "Q = \\frac{1{,}50\\,\\text{l}}{8{,}4\\,\\text{s}} \\approx {n:Q:3}\\,\\text{l/s}"},
      {"math": "\\Delta Q = \\frac{Q_\\text{max} - Q_\\text{min}}{2}"}, {"math": "= \\tfrac{1}{2}\\left(\\frac{1{,}50\\,\\text{l}}{8{,}1\\,\\text{s}} - \\frac{1{,}50\\,\\text{l}}{8{,}7\\,\\text{s}}\\right) \\approx {n:dQ:1}\\,\\text{l/s}"},
-     {"answer": "$t = (8{,}4 \\pm 0{,}3)\\,\\text{s}$ ja $Q = ({n:Q:3} \\pm {n:dQ:1})\\,\\text{l/s}$"}],
+     {"answer": "a) $(8{,}4 \\pm 0{,}3)\\,\\text{s}$ b) $({n:Q:3} \\pm {n:dQ:1})\\,\\text{l/s}$"}],
    "right": [{"fig": "kalvo/times", "f": false}],
    "notes": "Suurin virtaama saadaan lyhimmällä ajalla. Suhteellinen epävarmuus on noin 4 %."},
 

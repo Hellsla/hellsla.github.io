@@ -19,7 +19,7 @@
      {"p": "Kun $W = 0$, **mekaaninen energia säilyy**."}],
    "right": [{"fig": "kalvo/bars", "f": false}]},
 
-  {"type": "muistiinpano", "id": "liikemaara", "title": "Liikemäärä ja impulssi", "cols": "c46",
+  {"type": "muistiinpano", "id": "liikemaara", "title": "Liikemäärä ja impulssi", "cols": "",
    "left": [{"math": "\\overline{p} = m\\overline{v}", "f": false},
      {"math": "\\overline{I} = \\overline{F}\\Delta t = \\Delta\\overline{p}", "main": true},
      {"p": "Kun ulkoisten voimien impulssi on merkityksettömän pieni:"},
@@ -43,7 +43,7 @@
      {"math": "s_\\text{p} = v_0 t_\\text{r} + \\frac{v_0^2}{2a}", "main": true},
      {"symbols": [["$v_0$", "nopeus alussa ($\\text{m/s}$)"], ["$t_\\text{r}$", "reaktioaika ($\\text{s}$)"], ["$a$", "hidastuvuus ($\\text{m/s}^2$)"]]},
      {"p": "Nopeuden **neliö**: kaksinkertainen nopeus nelinkertaistaa jarrutusmatkan."}],
-   "right": [{"fig": "fy9-sailymislait/pysahtyminen", "f": false}]},
+   "right": [{"fig": "kalvo/stopping", "f": false}]},
 
   {"type": "pohdi", "id": "virhe-sailyminen", "title": "Virhe 1: puolet liikemäärästä katosi?", "cols": "c46",
    "left": [{"p": "Vaunu törmää samanlaiseen seisovaan vaunuun, ja nopeus puolittuu. Opiskelija sanoo: ”Puolet liikemäärästä muuttui sisäenergiaksi.”", "f": false},
@@ -76,8 +76,8 @@
      {"math": "v = \\sqrt{2gh} = \\sqrt{2 \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 0{,}45\\,\\text{m}} \\approx {n:v:2}\\,\\text{m/s}"},
      {"h": "b) Törmäyksessä liikemäärä säilyy"},
      {"math": "v' = \\frac{m_1 v}{m_1 + m_2} = \\frac{0{,}50\\,\\text{kg} \\cdot {n:v:3}\\,\\text{m/s}}{0{,}80\\,\\text{kg}} \\approx {n:u:2}\\,\\text{m/s}", "main": true},
-     {"math": "\\Delta E = \\tfrac{1}{2}m_1v^2 - \\tfrac{1}{2}(m_1+m_2)v'^2 \\approx {n:Ek0:3}\\,\\text{J} - {n:Ek1:3}\\,\\text{J} \\approx {n:dE:2}\\,\\text{J}"},
-     {"answer": "$v \\approx {n:v:2}\\,\\text{m/s}$, $v' \\approx {n:u:2}\\,\\text{m/s}$ ja $\\Delta E \\approx {n:dE:2}\\,\\text{J}$"}],
+     {"math": "\\Delta E = \\tfrac{1}{2}m_1v^2 - \\tfrac{1}{2}(m_1+m_2)v'^2"}, {"math": "\\approx {n:Ek0:3}\\,\\text{J} - {n:Ek1:3}\\,\\text{J} \\approx {n:dE:2}\\,\\text{J}"},
+     {"answer": "a) ${n:v:2}\\,\\text{m/s}$ b) ${n:u:2}\\,\\text{m/s}$ ja ${n:dE:2}\\,\\text{J}$"}],
    "right": [{"fig": "kalvo/after", "f": false}],
    "notes": "Järkevyys: liike-energiaa ennen törmäystä on yhtä paljon kuin m₁gh ≈ 2,2 J, ja törmäyksen jälkeen siitä jää osuus m₁ : (m₁ + m₂)."},
 

@@ -3,7 +3,7 @@ are; the new ones keep the page's colours: heat orange, useful energy green; vel
 import importlib.util
 import pathlib
 from figlib import (Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, COLD, COLD_LIGHT, GOOD, GOOD_LIGHT,
-                    SAND, SAND_LIGHT, ALUMINIUM, IRON)
+                    SAND, SAND_LIGHT, ALUMINIUM, IRON, Axes)
 from fbd import VELOCITY
 
 _LESSONS = pathlib.Path(__file__).resolve().parents[2]
@@ -46,6 +46,28 @@ def tunnista():
         ("voima ja aika", r"$\overline{F}\,\Delta t = \Delta\overline{p}$"),
         ("reaktioaika ja jarrutus", r"$s_\text{p} = v_0 t_\text{r} + v_0^2 : (2a)$"),
         ("vesi tai tuuli ja hyötysuhde", r"$P = \eta P_\text{o}$")], lw=560)
+
+
+def stopping():
+    """The unit's stopping-distance graph, its labels kept on one line (the slide draws them larger than the page)."""
+    f = Fig("kal-sl-pysahtyminen", 360, "Kaavakuva, ei lukuarvoja: auton nopeus v ajan t funktiona. Reaktioajan t r nopeus "
+            "pysyy lähtönopeutena v 0, joten kuvaaja on vaakasuora, ja sen alla on sininen suorakulmio, reaktiomatka s r. "
+            "Sitten jarrutuksen aikana t j nopeus pienenee tasaisesti nollaan, joten kuvaaja on laskeva suora, ja sen alla "
+            "on hiekanvärinen kolmio, jarrutusmatka s j. Auto pysähtyy hetkellä t r + t j.", size=24)
+    ax = Axes(f, (90, 300), (470, 70), x=(0, 10), y=(0, 6), xticks=[], yticks=[], xlabel=r"t", ylabel=r"v", grid=False)
+    v0, tr, ts = 4.5, 2.5, 8.0
+    ax.area([(0, 0), (0, v0), (tr, v0), (tr, 0)], COLD_LIGHT, 0.9)
+    ax.area([(tr, 0), (tr, v0), (ts, 0)], SAND_LIGHT, 0.9)
+    ax.line([(tr, 0), (tr, v0)], MUTED, 1.5, "6 5")
+    ax.line([(0, v0), (tr, v0), (ts, 0)], INK, 3.5)
+    f.tex(ax.X(0) - 12, ax.Y(v0), r"v_0", "end", INK)
+    f.tex(ax.X(tr), ax.Y(0) + 26, r"t_\text{r}", "middle", INK)
+    f.tex(ax.X(ts), ax.Y(0) + 26, r"t_\text{r} + t_\text{j}", "middle", INK)
+    f.tex(ax.X(tr / 2), ax.Y(v0 / 2), r"s_\text{r}", "middle", COLD)
+    f.tex(ax.X(tr + (ts - tr) / 3), ax.Y(v0 / 3), r"s_\text{j}", "middle", INK)
+    f.tex(ax.X(tr / 2), ax.Y(v0) - 22, r"\text{reaktio}", "middle", MUTED, size=20)
+    f.tex(ax.X(5.7), ax.Y(3.3), r"\text{jarrutus}", "start", MUTED, size=20)
+    return f.svg().replace("height:100%;font-size", "height:100%;white-space:nowrap;font-size")
 
 
 def wagons():
@@ -160,5 +182,5 @@ def rocket():
 
 
 FIGURES = {"tunnista": tunnista, "balls": balls, "ramp-cart": ramp_cart, "after": after, "ramp-momentum": ramp_momentum,
-           "speed": speed, "wagons": wagons, "rocket": rocket, "bars": _fy("fy4-8", "palkit"), "interaction": _fy("fy4-10", "vuorovaikutus"),
+           "speed": speed, "wagons": wagons, "rocket": rocket, "stopping": stopping, "bars": _fy("fy4-8", "palkit"), "interaction": _fy("fy4-10", "vuorovaikutus"),
            "types": _fy("fy4-10", "tyypit"), "valley": _fy("fy4-8", "laakso")}
