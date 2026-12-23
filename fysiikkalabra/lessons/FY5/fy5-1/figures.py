@@ -63,9 +63,9 @@ def wrench(f, o, L, ang=0, w=20, gid=None):
 
 def door_hinge_view():
     """Ydinajatus: a door seen from above; three equal forces at the handle, near the hinge, and along the door."""
-    f = Fig("fy51-ovi", 330, "Ovi ylhäältä katsottuna. Vasemmalla seinä ja sarana, josta ovi lähtee vaakasuorana lautana oikealle. "
+    f = Fig("fy51-ovi", 390, "Ovi ylhäältä katsottuna. Vasemmalla seinä ja sarana, josta ovi lähtee vaakasuorana lautana oikealle. "
             "Kolme yhtä pitkää punaista voimanuolta: F1 kahvan kohdalla kohtisuoraan ovea vastaan, F2 lähellä saranaa samoin kohtisuoraan "
-            "ja F3 oven päässä oven suuntaisesti kohti saranaa. Katkoviivainen kaari näyttää, mihin suuntaan ovi aukeaa. Kaavakuva, ei mittakaavassa.")
+            "ja F3 oven päässä oven suuntaisesti kohti saranaa. Jokainen voima työntää ovea, ja nuolen kärki koskettaa ovea. Katkoviivainen kaari näyttää, mihin suuntaan ovi aukeaa. Kaavakuva, ei mittakaavassa.")
     f.rect(24, 200, 40, 110, grad(f, "fy51-ovi-wall", RULE_LIGHT, RULE), INK, 2)
     for k in range(5): f.line(26, 214 + k * 20, 62, 204 + k * 20, MUTED, 1.2)
     f.tex(44, 182, r"\text{seinä}", "middle", MUTED)
@@ -76,13 +76,13 @@ def door_hinge_view():
     f.rect(hinge[0], 242, D, 16, grad(f, "fy51-ovi-wood", SAND_LIGHT, SAND), GRAIN, 2.5, rx=2)
     dashed(f, (hinge[0], 250), (hinge[0] + D + 6, 250))               # F3's line of action: it runs through the hinge
     f.circle(hinge[0], hinge[1], 11, IRON, INK, 2.5)
-    f.tex(hinge[0] + 26, 290, r"\text{sarana}", "middle", MUTED)
+    f.tex(hinge[0] - 8, 336, r"\text{sarana}", "middle", MUTED); f.line(hinge[0], 320, hinge[0], 266, MUTED, 1.5)
     f.rect(399, 258, 26, 12, IRON, INK, 2, rx=3)
-    f.tex(412, 290, r"\text{kahva}", "middle", MUTED)
+    f.tex(438, 290, r"\text{kahva}", "start", MUTED)
     L = 92
-    force(f, (412, 242), (412, 242 - L)); f.tex(395, 156, r"\overline{F}_1", "end", FORCE)
-    force(f, (150, 242), (150, 242 - L)); f.tex(167, 156, r"\overline{F}_2", "start", FORCE)
-    force(f, (hinge[0] + D + 6 + L, 250), (hinge[0] + D + 6, 250)); f.tex(hinge[0] + D + 6 + L / 2, 222, r"\overline{F}_3", "middle", FORCE)
+    force(f, (412, 270 + L), (412, 270)); f.tex(395, 346, r"\overline{F}_1", "end", FORCE)      # pushes: the tips touch the door
+    force(f, (150, 258 + L), (150, 258)); f.tex(167, 334, r"\overline{F}_2", "start", FORCE)
+    force(f, (hinge[0] + D + L, 250), (hinge[0] + D, 250)); f.tex(hinge[0] + D + L / 2, 222, r"\overline{F}_3", "middle", FORCE)
     f.tex(300, 30, r"\text{ylhäältä katsottuna}", "middle", MUTED)
     return f.svg()
 

@@ -99,6 +99,7 @@ N 1177,2
 T_1 296,2 0
 T_2 118,48 180
 F_mu 117,72 vasen
+erikseen
 a oikea
 ---
 pinta 0
@@ -106,6 +107,7 @@ G 784,8
 N 784,8
 T_2 118,48 0
 F_mu 78,48 vasen
+erikseen
 a oikea
 ```
 
@@ -330,8 +332,8 @@ pinta 0
 G 100
 N 100
 F_mu 30 oikea
-F_r 6 vasen @vasen
-F_v 10 vasen
+F_r 6 vasen kitka
+F_v 10 vasen työntö @oikea
 a oikea
 v oikea
 ```

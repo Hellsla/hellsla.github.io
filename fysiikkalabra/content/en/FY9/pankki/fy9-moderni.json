@@ -786,7 +786,7 @@
     }
    ],
    "ratkaisu": [
-    "**From the figure:** The higher peak is at $E = 1332.5\\,\\text{keV} = 1332.5 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 2.135 \\cdot 10^{-13}\\,\\text{J}$.",
+    "**From the figure:** The higher-energy peak is at $E = 1332.5\\,\\text{keV} = 1332.5 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 2.135 \\cdot 10^{-13}\\,\\text{J}$.",
     "**Principle:** The photon energy is $E = \\dfrac{hc}{\\lambda}$, so $\\lambda = \\dfrac{hc}{E}$.",
     "**Substitution:** $\\lambda = \\dfrac{6.626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3.00 \\cdot 10^{8}\\,\\text{m/s}}{2.135 \\cdot 10^{-13}\\,\\text{J}} = 9.31 \\cdot 10^{-13}\\,\\text{m} = 0.93\\,\\text{pm}$.",
     "**Reasonableness:** The wavelength is much smaller than the size of an atom ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gamma photons are extremely energetic."

@@ -365,7 +365,7 @@
    "review": [
     "fy5-5"
    ],
-   "figure": "fy5-5/kuvaaja",
+   "figure": "fy5-5/kuvaaja-q",
    "nimi": "Etäisyys kaksinkertaistuu",
    "kysymys": "Kuvaajassa on kahden $10\\,\\text{t}$:n kappaleen välinen gravitaatiovoima etäisyyden funktiona. Kun etäisyys on $4\\,\\text{m}$, voima on $417\\,\\mu\\text{N}$. Kuinka suuri voima on, kun etäisyys on $8\\,\\text{m}$?",
    "choices": [
@@ -389,7 +389,7 @@
    ],
    "ratkaisu": [
     "**Periaate:** Gravitaatiovoima on $F = \\gamma\\dfrac{m_1 m_2}{r^2}$, joten $F \\propto \\dfrac{1}{r^2}$. Kun $r$ kaksinkertaistuu, $r^2$ nelinkertaistuu ja $F$ pienenee neljäsosaan.",
-    "**Päätelmä:** $F = \\dfrac{417\\,\\mu\\text{N}}{4} \\approx 104\\,\\mu\\text{N}$, mikä näkyy myös kuvaajan pisteessä $r = 8\\,\\text{m}$."
+    "**Päätelmä:** $F = \\dfrac{417\\,\\mu\\text{N}}{4} \\approx 104\\,\\mu\\text{N}$, mikä sopii myös kuvaajan käyrään kohdassa $r = 8\\,\\text{m}$."
    ]
   },
   {

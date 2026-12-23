@@ -786,7 +786,7 @@
     }
    ],
    "ratkaisu": [
-    "**Kuvasta:** Korkeampi piikki on kohdassa $E = 1332{,}5\\,\\text{keV} = 1332{,}5 \\cdot 10^{3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 2{,}135 \\cdot 10^{-13}\\,\\text{J}$.",
+    "**Kuvasta:** Korkeaenergisempi piikki on kohdassa $E = 1332{,}5\\,\\text{keV} = 1332{,}5 \\cdot 10^{3} \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = 2{,}135 \\cdot 10^{-13}\\,\\text{J}$.",
     "**Periaate:** Fotonin energia on $E = \\dfrac{hc}{\\lambda}$, joten $\\lambda = \\dfrac{hc}{E}$.",
     "**Sijoitus:** $\\lambda = \\dfrac{6{,}626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{2{,}135 \\cdot 10^{-13}\\,\\text{J}} = 9{,}31 \\cdot 10^{-13}\\,\\text{m} = 0{,}93\\,\\text{pm}$.",
     "**Järkevyys:** Aallonpituus on paljon pienempi kuin atomin koko ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gammafotonit ovat erittäin energisiä."

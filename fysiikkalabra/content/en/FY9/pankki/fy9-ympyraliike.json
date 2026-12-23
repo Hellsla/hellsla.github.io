@@ -365,7 +365,7 @@
    "review": [
     "fy5-5"
    ],
-   "figure": "fy5-5/kuvaaja",
+   "figure": "fy5-5/kuvaaja-q",
    "nimi": "The distance doubles",
    "kysymys": "The graph shows the gravitational force between two $10\\,\\text{t}$ bodies as a function of the distance. At the distance $4\\,\\text{m}$ the force is $417\\,\\mu\\text{N}$. How large is the force when the distance is $8\\,\\text{m}$?",
    "choices": [
@@ -389,7 +389,7 @@
    ],
    "ratkaisu": [
     "**Principle:** The gravitational force is $F = \\gamma\\dfrac{m_1 m_2}{r^2}$, so $F \\propto \\dfrac{1}{r^2}$. When $r$ doubles, $r^2$ becomes four times larger and $F$ drops to a quarter.",
-    "**Conclusion:** $F = \\dfrac{417\\,\\mu\\text{N}}{4} \\approx 104\\,\\mu\\text{N}$, which can also be seen at the point $r = 8\\,\\text{m}$ of the graph."
+    "**Conclusion:** $F = \\dfrac{417\\,\\mu\\text{N}}{4} \\approx 104\\,\\mu\\text{N}$, which also agrees with the curve of the graph at $r = 8\\,\\text{m}$."
    ]
   },
   {

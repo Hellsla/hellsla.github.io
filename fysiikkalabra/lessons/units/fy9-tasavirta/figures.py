@@ -409,8 +409,9 @@ def piiri():
     xs, xt, xR, yt, yb = 150, 310, 470, 60, 290
     f.rect(50, 28, xt - 50, 254, "none", MUTED, 2.5, 12, extra='stroke-dasharray="9 7"')
     f.tex(64, 262, r"\text{paristo}", "start", MUTED, size=18)
-    wire(f, (xs, 130), (xs, yt), (xt, yt), (xR, yt), (xR, 140))
-    wire(f, (xR, 220), (xR, yb - 30), (xt, yb - 30), (xs, yb - 30), (xs, 240))
+    wire(f, (xs, 142), (xs, yt), (xt, yt), (xR, yt), (xR, 140))
+    wire(f, (xs, 158), (xs, 177))                                          # from the source to R_s: one unbroken series circuit
+    wire(f, (xR, 220), (xR, yb - 30), (xt, yb - 30), (xs, yb - 30), (xs, 233))
     source(f, xs, 150)
     f.tex(xs + 34, 134, r"+", "start", INK, size=22)
     f.tex(xs - 34, 150, r"E", "end", INK)

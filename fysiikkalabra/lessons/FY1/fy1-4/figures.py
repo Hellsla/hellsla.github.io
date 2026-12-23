@@ -229,8 +229,8 @@ def _lsq(pts):
 
 def pick_centre():
     k, b = _lsq(FITPTS)
-    return _line_option("fy14-pick-centre", "Vaihtoehto: kuusi hajallaan olevaa mittauspistettä ja suora, joka kulkee pisteiden joukon keskeltä; "
-                        "pisteitä on suoran molemmin puolin.", FITPTS, [[(0.5, k * 0.5 + b), (6.5, k * 6.5 + b)]], yr=(0, 4), yticks=(1, 2, 3, 4))
+    return _line_option("fy14-pick-centre", "Kuusi mittauspistettä (t, s): (1 s; 0,6 m), (2 s; 1,0 m), (3 s; 1,4 m), (4 s; 2,2 m), (5 s; 2,5 m) ja (6 s; 3,4 m), "
+                        "sekä suora pisteestä (0,5 s; 0,2 m) pisteeseen (6,5 s; 3,5 m).", FITPTS, [[(0.5, k * 0.5 + b), (6.5, k * 6.5 + b)]], yr=(0, 4), yticks=(1, 2, 3, 4))
 
 
 def pick_most():
