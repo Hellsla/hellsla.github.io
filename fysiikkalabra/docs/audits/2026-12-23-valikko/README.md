@@ -38,11 +38,12 @@ Etusivu 360 ja 1280 px (pikalinkit):
 ![etusivu 360](etusivu-360.png)
 ![etusivu 1280](etusivu-1280.png)
 
-## Opettajan päätettäväksi
+## Opettajan päätökset (koordinaattorin välittäminä; kirjaus `docs/hyvaksynnat.md` B 832 ja B 836)
 
-- **Selkeä suomi ja English 360 px:ssä**: suurennuslasi, valikkopainike ja pitkä kielen nimi eivät mahdu sanan
-  Ruukkilabra viereen. Tässä toteutuksessa näillä kahdella kielellä näkyy alle 420 px:n vain logomerkki (linkin nimi
-  säilyy ruudunlukijalle). Vaihtoehdot: yläpalkki kahdelle riville (+52 px) tai suurennuslasi pois näillä kielillä
-  kapealla näytöllä. Suomenkielinen sivu mahtuu sellaisenaan.
-- Linkit vaihtuvat valikkopainikkeeksi edelleen alle 1152 px:n. Kolme kohtaa mahtuisi jo paljon kapeampaan; rajaa
-  ei ole muutettu tässä.
+- Selkeä suomi ja English alle 420 px:n: **pelkkä logomerkki** (linkin nimi säilyy ruudunlukijalle), jotta suurennuslasi,
+  valikkopainike ja kielen nimi mahtuvat yhdelle riville. Suomenkielinen sivu mahtuu sellaisenaan.
+- Alatunnisteessa yksi **Opettajalle**-linkki; Työkalut-linkki poistui.
+- Kaavasivun johdanto opettajan sanamuodolla.
+
+Avoin huomio: linkit vaihtuvat valikkopainikkeeksi edelleen alle 1152 px:n. Kolme kohtaa mahtuisi jo paljon kapeampaan;
+rajaa ei ole muutettu tässä.
