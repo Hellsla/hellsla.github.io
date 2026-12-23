@@ -11,10 +11,10 @@ figures.py, the same as on the page); "kalvo/x" is a figure of lessons/<COURSE>/
 page computes is written {n:<key>:<significant figures>} and comes from lesson-answers.py, answers.py or the source's own
 "calc" (name: expression), never typed. The engine is assets/shared/esitykset/kalvot.js (the presentations' own);
 the decks are not in the presentations' catalogue, have no link on the site and carry noindex."""
-import ast, html, importlib.util, json, math, pathlib, re, shutil, subprocess, sys
+import ast, html, importlib.util, json, math, os, pathlib, re, shutil, subprocess, sys
 
 HERE = pathlib.Path(__file__).resolve().parent
-ROOT = HERE.parent
+ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or HERE.parent)   # the same root as courses.py: a temporary root has its own lessons
 sys.path.insert(0, str(HERE))
 import courses, figlib, i18n
 
