@@ -23,3 +23,4 @@ Opettaja hyväksyi kaikki neljä muodossa UUSI (B 927), ja ne on viety sisältö
 - NYT: "Ripusta pyörivä rengas narusta toisesta akselin päästä akseli vaakasuorassa ja havainnoi, mitä akseli tekee."
 - UUSI: "Varmista ensin, että naru kestää renkaan painon. Ripusta pyörivä rengas narusta toisesta akselin päästä akseli vaakasuorassa ja havainnoi, mitä akseli tekee. Pidä kiinni akselin kahvasta, kunnes naru kannattaa renkaan."
 - Miksi: pyörivä rengas voi pudota. Raportin ehdotus "Pidä rengasta kiinni" vaihdettiin akselin kahvaan, koska käsi ei saa osua pinnoihin.
+- Lisäys turvallisuuslistaan (`fy10-hitausmomentti/investigation.json`, B 930): "Ennen kuin ripustat pyörivän renkaan, varmista, että naru kestää renkaan painon. Pidä kiinni akselin kahvasta, kunnes naru kannattaa renkaan."
