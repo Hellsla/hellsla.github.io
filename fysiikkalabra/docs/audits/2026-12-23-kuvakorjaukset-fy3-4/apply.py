@@ -139,6 +139,22 @@ b = s.index("**Kaava:**", a)
 # fy4-3 KUVA 29–30: paino ja tukivoima; ilmanvastukset työntöinä; kärry ja hevonen samassa vaakamittakaavassa
 append("lessons/FY4/fy4-3/figures.py", r"""
 
+class _ShortHeads(FBD):
+    "Arrows shorter than 30 units: the head is 55 % of the true length, so that 40 N and 30 N stay different and have a shaft."
+    def _arrow(self, x, solid, size):
+        (x1, y1), (x2, y2) = self._ends(x)
+        L = math.hypot(x2 - x1, y2 - y1)
+        if L >= 30: return super()._arrow(x, solid, size)
+        from fbd import FORCE
+        ux, uy = (x2 - x1) / L, (y2 - y1) / L
+        head, hw = 0.55 * L, 5.5
+        bx, by = x2 - ux * head, y2 - uy * head
+        self.f.line(x1, y1, bx + ux, by + uy, FORCE, 3)
+        self.f.path(f"M{x2:.1f},{y2:.1f} L{bx - uy * hw:.1f},{by + ux * hw:.1f} L{bx + uy * hw:.1f},{by - ux * hw:.1f} Z", fill=FORCE)
+        d = x["lab"]
+        self.f.tex(x1 + d[0], y1 + d[1], x["tex"], "middle", FORCE, size=size)
+
+
 def karry_hevonen():
     "Exercise L3-04: the cart and the horse, horizontal forces on one scale (0,45 units per newton); G and N shortened."
     f = Fig("fy43-karry-hevonen", 470, "Kaksi voimakuviota allekkain, vaakasuorat voimat samassa mittakaavassa, liike oikealle. "
@@ -150,7 +166,7 @@ def karry_hevonen():
     for i, (name, cx, cy, gl) in enumerate(((r"\text{kärry}", 290, 100, 84), (r"\text{hevonen}", 282, 330, 84))):
         f.tex(14, cy - 70, name, "start", MUTED)
         ground(f, cx - 110, cx + 110, cy + h / 2)
-        d = FBD(f, S, body=(cx, cy, w, h), a_dir=(0, 0))
+        d = _ShortHeads(f, S, body=(cx, cy, w, h), a_dir=(0, 0))
         g = gl / S                                                 # drawn length of G and N (shortened)
         d.force("G", (0, -g), (cx, cy), "gravity", lab=(-24, -2))
         d.force("N", (0, g), (cx + 24, cy + h / 2), "normal", surface=0, tex=r"\overline{N}", lab=(22, -4))
@@ -218,7 +234,7 @@ save(im, "fy4/fy4-2-hero.webp")
 # fy3-13 KUVA 5: tekstivastine antaa lähtötiedot, ei päätelmää
 sub("content/fi/FY3/fy3-13/inquiry.json",
     "Suora s1 kulkee jokaisen ±1 kPa:n virhejanan kautta ja koskettaa janojen päitä lämpötiloissa 10 °C ja 85 °C. Suora s2 on vielä jyrkempi: se kulkee janojen alapuolelta lämpötilassa 10 °C ja yläpuolelta lämpötiloissa 70 °C, 85 °C ja 100 °C.",
-    "Pisteet (°C; kPa): (10; 105), (25; 110), (40; 116), (55; 122), (70; 127), (85; 132), (100; 138), jokaisella virhejana ±1 kPa. Suora s1: 100,1 kPa lämpötilassa 0 °C, kulmakerroin 0,387 kPa/°C. Suora s2: 98,9 kPa lämpötilassa 0 °C, kulmakerroin 0,42 kPa/°C.")
+    "Pisteet (°C; kPa): (10; 105), (25; 110), (40; 116), (55; 122), (70; 127), (85; 132), (100; 138), jokaisella virhejana ±1 kPa. Suora s1 kulkee pisteiden (10 °C; 104,0 kPa) ja (85 °C; 133,0 kPa) kautta. Suora s2 kulkee pisteiden (10 °C; 103,1 kPa) ja (100 °C; 140,9 kPa) kautta.")
 
 # ================================================================== 3. fy4-3 kone
 p = "lessons/FY4/fy4-3/figures.py"
@@ -269,8 +285,8 @@ pts = [(round(x[i], 1), t) for i, t in enumerate((-30, 0, 0, 100, 100, 120))]
 print("fy3-7 pisteet", pts)
 p = "lessons/FY3/fy3-7/figures.py"
 sub(p, "pts = [(0, -30), (18, 0), (54, 0), (174, 100), (360, 100), (372, 120)]", f"pts = {pts}")
-sub(p, '''f.tex(ax.X(3), ax.Y(32), r"\\text{jää}", "start", bg=True)''', '''f.tex(ax.X(3), ax.Y(30), r"\\text{jää}", "start", bg=True)''')
-sub(p, '''f.tex(ax.X(60), ax.Y(-17), r"\\text{sulaa}\\quad Q = sm", "start")''', '''f.tex(ax.X(22), ax.Y(-22), r"\\text{sulaa}\\quad Q = sm", "start")''')
+sub(p, '''f.tex(ax.X(3), ax.Y(32), r"\\text{jää}", "start", bg=True)''', '''f.tex(ax.X(9), ax.Y(-12), r"\\text{jää}", "start")''')
+sub(p, '''f.tex(ax.X(60), ax.Y(-17), r"\\text{sulaa}\\quad Q = sm", "start")''', '''f.tex(ax.X(22), ax.Y(-35), r"\\text{sulaa}\\quad Q = sm", "start")''')
 sub(p, '''f.tex(ax.X(150), ax.Y(22), r"\\text{vesi}", "start")''', '''f.tex(ax.X(86), ax.Y(42), r"\\text{vesi}", "start")''')
 sub(p, '''f.tex(ax.X(267), ax.Y(120), r"\\text{kiehuu}\\quad Q = rm", "middle")''', '''f.tex(ax.X(238), ax.Y(120), r"\\text{kiehuu}\\quad Q = rm", "middle")''')
 s = (ROOT / p).read_text(encoding="utf-8")
@@ -283,15 +299,15 @@ figures("fy3-7")
 # fy3-9 KUVA 3: lämpö Q tulee ulkoa kuumaan sylinteriin; tilojen välinen nuoli on harmaa siirtymänuoli
 p = "lessons/FY3/fy3-9/figures.py"
 sub(p, '    f.block_arrow(128, 290, 164, 290, HEAT, 14, 26, 16)\n    f.tex(146, 318, r"Q", "middle")\n',
-    '    f.arrow(138, 290, 166, 290, MUTED, 2.5, 11)\n    f.block_arrow(215, 382, 215, 342, HEAT, 14, 26, 16)\n    f.tex(246, 363, r"Q", "middle")\n')
+    '    f.arrow(138, 290, 166, 290, MUTED, 2.5, 11)\n    f.block_arrow(83, 382, 83, 342, HEAT, 14, 26, 16)\n    f.tex(114, 363, r"Q", "middle")\n')
 sub(p, '    f.block_arrow(438, 290, 462, 290, HEAT, 14, 26, 14)\n    f.tex(450, 318, r"Q", "middle")\n',
-    '    f.arrow(438, 290, 462, 290, MUTED, 2.5, 11)\n    f.block_arrow(510, 382, 510, 342, HEAT, 14, 26, 16)\n    f.tex(541, 363, r"Q", "middle")\n')
-sub(p, 'f.tex(x + w / 2, base + 24, tn + r"\\text{, }" + vn, "middle")', 'f.tex(x + w / 2, base + (56 if vn == "V_2" else 24), tn + r"\\text{, }" + vn, "middle")')
-sub(p, 'f.tex(x + w / 2, base + 24, tn + r"\\text{, }" + pn, "middle")', 'f.tex(x + w / 2, base + (56 if pn == "p_2" else 24), tn + r"\\text{, }" + pn, "middle")')
+    '    f.arrow(438, 290, 462, 290, MUTED, 2.5, 11)\n    f.block_arrow(383, 382, 383, 342, HEAT, 14, 26, 16)\n    f.tex(414, 363, r"Q", "middle")\n')
+sub(p, 'f.tex(x + w / 2, base + 24, tn + r"\\text{, }" + vn, "middle")', 'f.tex(x + w / 2, base + (56 if vn == "V_1" else 24), tn + r"\\text{, }" + vn, "middle")')
+sub(p, 'f.tex(x + w / 2, base + 24, tn + r"\\text{, }" + pn, "middle")', 'f.tex(x + w / 2, base + (56 if pn == "p_1" else 24), tn + r"\\text{, }" + pn, "middle")')
 s = (ROOT / p).read_text(encoding="utf-8")
 old = 'p₂ kohdalle.")'
 assert s.count(old) == 1
-(ROOT / p).write_text(s.replace(old, 'p₂ kohdalle. Lämpö Q tulee kaasuun ulkopuolelta: oranssi nuoli kuuman astian alla osoittaa astian pohjaan.")'), encoding="utf-8")
+(ROOT / p).write_text(s.replace(old, 'p₂ kohdalle. Lämpö Q tulee kaasuun ulkopuolelta: oranssi nuoli lämmitettävän (T₁) astian alla osoittaa astian pohjaan.")'), encoding="utf-8")
 im = load("fy3/fy3-9-iso-processes.webp")
 im = fill_rows(im, (330, 682, 426, 768), left=327, right=427)
 im = fill_rows(im, (1083, 682, 1143, 768), left=1082, right=1143)
@@ -300,26 +316,30 @@ GREY, ORANGE = (107, 116, 128), (232, 89, 12)
 def iso(d):
     for x1, x2 in ((344, 414), (1092, 1136)):
         arrow(d, x1, 725, x2, 725, GREY, 6, 22, 20)
-    for cx in (545, 1257):
+    for cx in (209, 968):
         arrow(d, cx, 958, cx, 856, ORANGE, 35, 65, 40)
 save(overlay(im, iso), "fy3/fy3-9-iso-processes.webp")
 figures("fy3-9")
 
 # fy3-11 KUVA 2: paineen voima kaasun puoleiselta pinnalta
 p = "lessons/FY3/fy3-11/figures.py"
-sub(p, "f.arrow(p2 + 9, 130, 536, 130, HOT, 5, 22)", "f.arrow(300, 160, p2 - 7, 160, HOT, 5, 22)")
-sub(p, 'f.tex(478, 100, r"F = pA", "middle", HOT)', 'f.tex(350, 179, r"F = pA", "middle", HOT, bg=True)')
+sub(p, "f.arrow(p2 + 9, 130, 536, 130, HOT, 5, 22)", "f.arrow(300, 142, p2 - 7, 142, HOT, 5, 22)")
+sub(p, 'f.tex(478, 100, r"F = pA", "middle", HOT)', 'f.tex(350, 171, r"F = pA", "middle", HOT, bg=True)')
 sub(p, 'f.tex(335, 130, r"\\Delta V", "middle", bg=True)', 'f.tex(335, 100, r"\\Delta V", "middle", bg=True)')
 im = load("fy3/fy3-11-piston-work.webp")
 im = fill_rows(im, (1133, 335, 1420, 402), left=1430, right=1435)
-im = overlay(im, lambda d: arrow(d, 800, 430, 1090, 430, (196, 36, 40), 15, 52, 56))
+# vanhan nuolen jäänne männän ulkopinnalla: männän reuna kopioidaan puhtaalta riviltä
+a = np.array(im)
+a[335:402, 1125:1133] = a[320:321, 1125:1133]
+im = Image.fromarray(a)
+im = overlay(im, lambda d: arrow(d, 800, 379, 1090, 379, (196, 36, 40), 15, 52, 56))
 save(im, "fy3/fy3-11-piston-work.webp")
 figures("fy3-11")
 
 # fy3-12 KUVA 9: umpiseinän läpi yksi nuoli
 p = "lessons/FY3/fy3-12/figures.py"
-sub(p, "f.arrow(28, 100, 272, 100, HEAT, 7, 24); f.arrow(272, 150, 28, 150, HEAT, 2.5, 12)", "f.arrow(28, 125, 272, 125, HEAT, 7, 24)")
-sub(p, "Kaksi oranssia nuolta kulkee seinän läpi: paksu sisältä ulos ja ohut ulkoa sisälle.", "Yksi paksu oranssi nuoli kulkee umpinaisen seinän läpi sisältä ulos.")
+sub(p, "f.arrow(28, 100, 272, 100, HEAT, 7, 24); f.arrow(272, 150, 28, 150, HEAT, 2.5, 12)", "f.arrow(28, 125, 272, 125, HEAT, 4, 18)")
+sub(p, "Kaksi oranssia nuolta kulkee seinän läpi: paksu sisältä ulos ja ohut ulkoa sisälle.", "Yksi oranssi nuoli kulkee umpinaisen seinän läpi sisältä ulos.")
 sub("content/fi/FY3/fy3-12/exercises/exercises.json", " Lämpösäteilyä lähtee kyllä myös kylmästä ulkoa sisälle, mutta lämpimämmästä lähtee enemmän.", "")
 
 # fy3-13 KUVA 1: jää kelluu, noin 8 % pinnan yläpuolella
@@ -403,6 +423,18 @@ figures("fy4-17")
 p = "content/fi/FY4/fy4-14/exercises/solutions.md"
 sub(p, "F_v 1500 ylös työntö @ala", "F_v 1500 ylös @ylä")
 sub(p, "F_v 2239 ylös työntö @ala", "F_v 2239 ylös @ylä")
+# A: myös kahden ratkaisun voimakuviolause (samat kuin alkuperäisen auditin korjausehdotus)
+q = "content/fi/FY4/fy4-14/exercises/solutions.md"
+s = (ROOT / q).read_text(encoding="utf-8")
+for sid, end in (("## fy4-14-L1-08", "painoa pidempänä."), ("## fy4-14-L3-04", "painoa selvästi pidempänä.")):
+    j = s.index(sid)
+    a_ = "**Voimakuvio:** Hyppääjä suorakulmiona"
+    k = s.index(a_, j)
+    s = s[:k] + "**Voimakuvio:** Hyppääjä varjoineen suorakulmiona" + s[k + len(a_):]
+    b_ = "alhaalta ylös alapintaan asti, " + end
+    k = s.index(b_, j)
+    s = s[:k] + "yläpinnasta ylös, " + end + s[k + len(b_):]
+(ROOT / q).write_text(s, encoding="utf-8")
 
 # ------------------------------------------------------------------ simulaatiot
 p = "lessons/FY3/fy3-4/sim.js"

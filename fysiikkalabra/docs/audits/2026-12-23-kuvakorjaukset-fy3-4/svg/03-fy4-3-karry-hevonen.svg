@@ -28,8 +28,8 @@
   <line x1="242" y1="130" x2="74.5" y2="130" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M57.5,130 L75.5,122 L75.5,138 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="31" y="91.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{r}$</div></foreignObject>
-  <line x1="356" y1="114" x2="355" y2="114" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M338,114 L356,106 L356,122 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="356" y1="114" x2="347" y2="114" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M338.0,114.0 L347.9,108.5 L347.9,119.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="361.5" y="91.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{k}$</div></foreignObject>
   <foreignObject x="14" y="245.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{hevonen}$</div></foreignObject>
   <line x1="172" y1="360" x2="392" y2="360" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
@@ -60,8 +60,8 @@
   <line x1="234" y1="322" x2="48.5" y2="322" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M31.5,322 L49.5,314 L49.5,330 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="9" y="283.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{T}$</div></foreignObject>
-  <line x1="343.5" y1="334" x2="347" y2="334" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
-  <path d="M330,334 L348,326 L348,342 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="343.5" y1="334" x2="336.5" y2="334" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt"/>
+  <path d="M330.0,334.0 L337.4,328.5 L337.4,339.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="345" y="309.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{h}$</div></foreignObject>
   <line x1="14" y1="205" x2="586" y2="205" stroke="#c9c2b2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 6"/>
 </svg>

@@ -10,7 +10,9 @@ Missä: Noste, Teoria, Ydinajatus
 
 Oli: kaksi samankokoista, kokonaan veden alla olevaa kappaletta, mutta eri noste. Nyt alumiinikappale on pienempi (sivu 36, puukappale 50; tilavuudet 0,37 : 1), mikä vastaa piirrettyjä nosteita.
 
-Vaihtoteksti: ei muutu.
+Vaihtoteksti NYT: Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös.
+
+Vaihtoteksti UUSI: Kolme tilannetta vedessä, voimat mittakaavassa. Ylhäällä vesiastia ja kappale, alhaalla kappaleen voimakuvio, jossa kappale on suorakulmio. Vasemmalla puukappaletta pienempi alumiinikappale on kokonaan veden alla: sininen nopeusnuoli alas, paino G keskipisteestä alas ja noste F_noste alapinnasta ylös, noin 37 prosenttia painosta, ja oranssi kiihtyvyysnuoli alas. Keskellä puukappale kelluu osittain veden alla levossa: paino alas ja noste ylös yhtä pitkinä, kiihtyvyys on nolla. Oikealla vapautettu puukappale on kokonaan veden alla pohjan lähellä: heti vapautuksen jälkeen noste ylös on painoa pidempi (puun tiheys 600 kg/m³), ja oranssi kiihtyvyysnuoli osoittaa ylös.
 
 Muu teksti: ei muutu. Tehtävän vastaus: ei muutu.
 
@@ -30,7 +32,7 @@ Vaihtoteksti UUSI: Kolmen vaunun voimakuviot allekkain samassa mittakaavassa, va
 
 Missä: Vuorovaikutus ja voima, tehtävä 4-22, ratkaisu
 
-Oli: kärryltä ja hevoselta puuttuivat paino ja tukivoima, ja kuvioissa oli eri mittakaava. Nyt molemmat samassa kuvassa ja samassa vaakamittakaavassa (0,45 yksikköä/N, T yhtä pitkä kummassakin), G ja N lisätty lyhennettyinä (tehtävä ei anna painoja), ilmanvastukset työntöinä edestä.
+Oli: kärryltä ja hevoselta puuttuivat paino ja tukivoima, ja kuvioissa oli eri mittakaava. Nyt molemmat samassa kuvassa ja samassa vaakamittakaavassa (0,45 yksikköä/N, T yhtä pitkä kummassakin), G ja N lisätty lyhennettyinä (tehtävä ei anna painoja), ilmanvastukset työntöinä edestä. F_k = 40 N (18 yksikköä) ja F_h = 30 N (13,5 yksikköä) ovat nyt eripituiset: lyhyillä nuolilla on pienempi kärki ja näkyvä varsi.
 
 Vaihtoteksti NYT: Voimakuvio, nuolet mittakaavassa: pienet voimat on piirretty pitemmiksi kuin mittakaava antaisi; jännitysvoima T köyden suuntaan oikealle; voima Fr vasemmalle; voima Fk vasemmalle; / Voimakuvio, nuolet mittakaavassa: pienet voimat on piirretty pitemmiksi kuin mittakaava antaisi; kitka Ft pinnan suuntaisesti oikealle; jännitysvoima T köyden suuntaan vasemmalle; voima Fh vasemmalle;
 
@@ -70,11 +72,11 @@ Sama muutos lesson.md:n upotettuun SVG:hen. Ennusteen 1 vastaus ei muutu.
 
 Missä: Absoluuttisen nollapisteen määrittäminen, tehtävän kuva (vain tekstivastine, ei kaappausta)
 
-Oli: tekstivastine kertoi, kumpi suora sopii pisteisiin. Nyt se antaa vain pisteet ja suorien yhtälöt (tarkistettu SVG:n koordinaateista).
+Oli: tekstivastine kertoi, kumpi suora sopii pisteisiin. Nyt se antaa vain pisteet ja kaksi kohtaa kummaltakin suoralta (tarkistettu SVG:n koordinaateista: s1 kulkee kaikkien seitsemän virhejanan kautta, s2 ohittaa janat lämpötiloissa 10, 70, 85 ja 100 °C).
 
 Vaihtoteksti NYT (loppuosa): Suora s1 kulkee jokaisen ±1 kPa:n virhejanan kautta ja koskettaa janojen päitä lämpötiloissa 10 °C ja 85 °C. Suora s2 on vielä jyrkempi: se kulkee janojen alapuolelta lämpötilassa 10 °C ja yläpuolelta lämpötiloissa 70 °C, 85 °C ja 100 °C.
 
-Vaihtoteksti UUSI (loppuosa): Pisteet (°C; kPa): (10; 105), (25; 110), (40; 116), (55; 122), (70; 127), (85; 132), (100; 138), jokaisella virhejana ±1 kPa. Suora s1: 100,1 kPa lämpötilassa 0 °C, kulmakerroin 0,387 kPa/°C. Suora s2: 98,9 kPa lämpötilassa 0 °C, kulmakerroin 0,42 kPa/°C.
+Vaihtoteksti UUSI (loppuosa): Pisteet (°C; kPa): (10; 105), (25; 110), (40; 116), (55; 122), (70; 127), (85; 132), (100; 138), jokaisella virhejana ±1 kPa. Suora s1 kulkee pisteiden (10 °C; 104,0 kPa) ja (85 °C; 133,0 kPa) kautta. Suora s2 kulkee pisteiden (10 °C; 103,1 kPa) ja (100 °C; 140,9 kPa) kautta.
 
 Tehtävän vastaus ei muutu; ruudunlukijan käyttäjä joutuu nyt päättelemään sen itse.
 
@@ -86,7 +88,9 @@ Missä: Vuorovaikutus ja voima, esimerkki matkustajakoneesta
 
 Työntövoimat F1 ja F2 tulevat nyt takaa ja kärki on rungon takareunassa (opettajan sääntö B 815/B 820: työntönuoli tulee ulkoa).
 
-Vaihtoteksti: ei muutu.
+Vaihtoteksti NYT: Kaksi kuvaa matkustajakoneesta, joka lentää vaakasuoraan tasaisella nopeudella. Vasemmalla tilannekuva: kone ja sen yllä ohut sininen nuoli v oikealle. Oikealla koneen voimakuvio, kone suorakulmiona. Paino G keskipisteestä alas ja siipien nostovoima F nosto ylös, yhtä pitkinä. Kahden moottorin työntövoimat F 1 ja F 2 lähtevät rungon etureunasta eteenpäin ja ovat yhtä pitkät. Ilmanvastus F v on työntö taaksepäin: nuoli tulee edestä, sen kärki on etureunassa, johon ilma painaa, ja se on yhtä pitkä kuin työntövoimat yhteensä. Vaakasuorat voimat kumoavat toisensa, ja pystysuorat voimat kumoavat toisensa.
+
+Vaihtoteksti UUSI: Kaksi kuvaa matkustajakoneesta, joka lentää vaakasuoraan tasaisella nopeudella. Vasemmalla tilannekuva: kone ja sen yllä ohut sininen nuoli v oikealle. Oikealla koneen voimakuvio, kone suorakulmiona. Paino G keskipisteestä alas ja siipien nostovoima F nosto ylös, yhtä pitkinä. Kahden moottorin työntövoimat F 1 ja F 2 tulevat takaa, ja niiden kärjet ovat rungon takareunassa; ne ovat yhtä pitkät. Ilmanvastus F v on työntö taaksepäin: nuoli tulee edestä, sen kärki on etureunassa, johon ilma painaa, ja se on yhtä pitkä kuin työntövoimat yhteensä. Vaakasuorat voimat kumoavat toisensa, ja pystysuorat voimat kumoavat toisensa.
 
 Tehtävän vastaus: ei muutu.
 
@@ -94,11 +98,13 @@ Tehtävän vastaus: ei muutu.
 
 ### fy3-1 KUVA 2 (vain teksti)
 
-Missä: Voima vuorovaikutuksen mittana ja paino, voimamittarikuva
+Missä: Voima-luvun voimamittarikuva
 
 Vaihtoteksti kertoi eri nuolet kuin kuvassa on.
 
-Vaihtoteksti: ei muutu.
+Vaihtoteksti NYT: Voimamittari, periaatekuva, ei mittakaavassa. Kaksi samanlaista jousta ripustettu telineeseen: vasemmanpuoleiseen on ripustettu kappale, jonka massa on m, oikeanpuoleiseen kaksi samanlaista kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Kunkin kappaleen paino G on alaspäin osoittava nuoli.
+
+Vaihtoteksti UUSI: Voimamittari, periaatekuva, ei mittakaavassa. Kaksi samanlaista jousta ripustettu telineeseen: vasemmanpuoleiseen on ripustettu kappale, jonka massa on m, oikeanpuoleiseen kaksi samanlaista kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Alaspäin osoittava nuoli on vasemmalla kappaleen paino G ja oikealla kahden kappaleen yhteinen paino 2G, kaksi kertaa niin pitkä.
 
 Tehtävän vastaus: ei muutu.
 
@@ -114,7 +120,7 @@ Teksti UUSI: Seuraa jousen venymää ja palkkikaaviota, jossa sama massa on punn
 
 ### fy3-3 KUVA 10 (vain teksti)
 
-Missä: Termodynaaminen systeemi, tilanmuuttujat ja lämpötila, tehtävän fy3-3-L2-08 ratkaisu, Kuvaajan lukeminen
+Missä: Kaasun paine ja lämpötila, tehtävän ratkaisu, Kuvaajan lukeminen
 
 Ratkaisu puhui pystyakselin leikkauspisteestä, vaikka akseli on kohdassa −150 °C.
 
@@ -130,7 +136,9 @@ Missä: Paine ja hydrostaattinen paine, Teoria
 
 Oli: ”paine pohjalla, p = ρgh” (ristiriidassa p = p0 + ρgh kanssa). Nyt ”veden paine alalla A, Δp = ρgh”.
 
-Vaihtoteksti: ei muutu.
+Vaihtoteksti NYT: Vesipatsas, jonka pohjan pinta-ala on A ja korkeus syvyys h. Patsaan paino G = ρAhg painaa pohjaa alaspäin, ja paine on paino jaettuna alalla, p = G/A = ρgh: pinta-ala supistuu pois. Kaaviokuva, ei mittakaavassa.
+
+Vaihtoteksti UUSI: Vesipatsas, jonka pohjan pinta-ala on A ja korkeus syvyys h. Patsaan paino G = ρAhg painaa patsaan alapintaa alaspäin, ja veden aiheuttama paine on paino jaettuna alalla, Δp = G/A = ρgh: pinta-ala supistuu pois. Kaaviokuva, ei mittakaavassa.
 
 Tehtävän vastaus: ei muutu.
 
@@ -156,9 +164,11 @@ Tehtävän vastaus: ei muutu.
 
 Missä: Olomuodon muutokset, lämpenemiskäyrä
 
-Vaakasuorat osat eivät olleet mittakaavassa. Nyt Q-akseli on mittakaavassa (1 kg: jään lämmitys −30 °C:sta 62,7 kJ, sulaminen 334, veden lämmitys 419, höyrystyminen 2260, höyry 40).
+Vaakasuorat osat eivät olleet mittakaavassa. Nyt Q-akseli on mittakaavassa (1 kg: jään lämmitys −30 °C:sta 62,7 kJ, sulaminen 334, veden lämmitys 419, höyrystyminen 2260, höyry 40). Kirjain ”jää” on siirretty ensimmäisen nousevan osan viereen.
 
-Vaihtoteksti: ei muutu.
+Vaihtoteksti NYT: Veden lämpenemiskäyrä, kaavakuva: lämpötila siirretyn energian Q funktiona. Jää lämpenee jyrkästi, sulaa vaakasuoralla osalla 0 asteessa (Q = sm), vesi lämpenee loivemmin 0:sta 100 asteeseen, kiehuu pitkällä vaakasuoralla osalla 100 asteessa (Q = rm) ja höyry lämpenee jyrkästi. Jään ja höyryn osien jyrkkyys on noin kaksinkertainen veden osaan verrattuna; vaakasuorien osien pituudet eivät ole mittakaavassa.
+
+Vaihtoteksti UUSI: Veden lämpenemiskäyrä, kaavakuva: lämpötila siirretyn energian Q funktiona. Jää lämpenee jyrkästi, sulaa vaakasuoralla osalla 0 asteessa (Q = sm), vesi lämpenee loivemmin 0:sta 100 asteeseen, kiehuu pitkällä vaakasuoralla osalla 100 asteessa (Q = rm) ja höyry lämpenee jyrkästi. Jään ja höyryn osien jyrkkyys on noin kaksinkertainen veden osaan verrattuna. Vaakasuorien osien pituudet ovat mittakaavassa: kiehuminen vaatii noin 6,8 kertaa niin paljon energiaa kuin sulaminen.
 
 Tehtävän vastaus: ei muutu.
 
@@ -166,9 +176,11 @@ Tehtävän vastaus: ei muutu.
 
 Missä: Kaasujen tilanmuutokset, isobaarinen ja isokoorinen
 
-Q-nuoli kulki kylmästä kaasusta kuumaan. Nyt tilojen välissä on harmaa siirtymänuoli ja lämpö tulee kuuman astian pohjaan.
+Q-nuoli kulki kylmästä kaasusta kuumaan. Nyt tilojen välissä on harmaa siirtymänuoli ja lämpö tulee lämmitettävän (T₁) astian pohjaan.
 
-Vaihtoteksti: ei muutu.
+Vaihtoteksti NYT: Kaksi tilanmuutosta, kaaviokuva. Vasemmalla isobaarinen: sylinterin mäntää kuormittaa vakiopainoinen kappale, joten kaasun lämmetessä lämpötilasta T₁ lämpötilaan T₂ mäntä nousee ja tilavuus kasvaa V₁:stä V₂:een; hiukkasten nopeusnuolet ovat pidempiä. Oikealla isokoorinen: jäykän, suljetun astian tilavuus V pysyy samana, ja kaasun lämmetessä paineenmittarin viisari kääntyy suuremman paineen p₂ kohdalle.
+
+Vaihtoteksti UUSI: Kaksi tilanmuutosta, kaaviokuva. Vasemmalla isobaarinen: sylinterin mäntää kuormittaa vakiopainoinen kappale, joten kaasun lämmetessä lämpötilasta T₁ lämpötilaan T₂ mäntä nousee ja tilavuus kasvaa V₁:stä V₂:een; hiukkasten nopeusnuolet ovat pidempiä. Oikealla isokoorinen: jäykän, suljetun astian tilavuus V pysyy samana, ja kaasun lämmetessä paineenmittarin viisari kääntyy suuremman paineen p₂ kohdalle. Lämpö Q tulee kaasuun ulkopuolelta: oranssi nuoli lämmitettävän (T₁) astian alla osoittaa astian pohjaan.
 
 Tehtävän vastaus: ei muutu.
 
@@ -186,7 +198,7 @@ Tehtävän vastaus: ei muutu.
 
 Missä: Kaasun tekemä työ, Ydinajatus
 
-Paineen voima oli männän väärällä puolella. Nuoli tulee nyt kaasusta ja kärki on männän pinnassa.
+Paineen voima oli männän väärällä puolella. Nuoli tulee nyt kaasusta ja kärki on männän pinnassa; kirjain F = pA on nuolen alapuolella, ja vanhan nuolen jäänne männän ulkopinnalta on poistettu.
 
 Vaihtoteksti: ei muutu.
 
@@ -196,11 +208,11 @@ Tehtävän vastaus: ei muutu.
 
 Missä: Lämmön siirtyminen, tehtävä 15-8, oikea vaihtoehto
 
-Umpiseinän läpi kulki nuoli myös pakkasesta sisälle. Jäljelle jää yksi nettovirran nuoli.
+Umpiseinän läpi kulki nuoli myös pakkasesta sisälle. Jäljelle jää yksi nettovirran nuoli, yhtä paksu kuin muissa vaihtoehdoissa.
 
 Vaihtoteksti NYT: Vaihtoehto: kaavakuva seinän poikkileikkauksesta. Vasemmalla sisällä on 21 °C ja oikealla ulkona -15 °C. Kaksi oranssia nuolta kulkee seinän läpi: paksu sisältä ulos ja ohut ulkoa sisälle.
 
-Vaihtoteksti UUSI: Vaihtoehto: kaavakuva seinän poikkileikkauksesta. Vasemmalla sisällä on 21 °C ja oikealla ulkona -15 °C. Yksi paksu oranssi nuoli kulkee umpinaisen seinän läpi sisältä ulos.
+Vaihtoteksti UUSI: Vaihtoehto: kaavakuva seinän poikkileikkauksesta. Vasemmalla sisällä on 21 °C ja oikealla ulkona -15 °C. Yksi oranssi nuoli kulkee umpinaisen seinän läpi sisältä ulos.
 
 Palaute NYT: Oikein: energiaa siirtyy nettomääräisesti lämpimästä sisältä kylmään ulos. Lämpösäteilyä lähtee kyllä myös kylmästä ulkoa sisälle, mutta lämpimämmästä lähtee enemmän.
 
@@ -290,22 +302,28 @@ Vaihtoteksti UUSI: Voimakuviot kummastakin kappaleesta, nuolet mittakaavassa. Ka
 
 Tehtävän vastaus: ei muutu.
 
-## 5. fy4-14 laskuvarjo: A vai B (kontaktiarkki-VARJO.png)
+## 5. fy4-14 laskuvarjo: A vai B (kontaktiarkki-VARJO.png), opettaja päättää
 
 ### fy4-14 KUVAT 23 ja 35
 
 Missä: Ilmanvastus ja putoaminen ilmassa, tehtävät 10-8 ja 10-21
 
-A: F_v lähtee kappaleen yläpinnasta ylös (varjo vetää hyppääjää). B (nykyinen, B 820): ilma painaa alapintaa, nuolen kärki pinnassa.
+A: F_v lähtee kappaleen yläpinnasta ylös (avattu varjo vetää ylhäältä). B (nykyinen): ilma painaa alapintaa, nuolen kärki pinnassa. apply.py ja kaappaukset näyttävät A:n.
 
 Vaihtoteksti: ei muutu.
 
-Vastaukset eivät muutu. Jos valitaan A, myös KUVAT 10, 11 ja 41 sekä simulaatio ja mallin teksti pitää käydä läpi, jotta luku on yhtenäinen.
+Teksti NYT (ratkaisut, rivit 225 ja 285): Hyppääjä suorakulmiona … ilmanvastus F_v alhaalta ylös alapintaan asti, painoa pidempänä / painoa selvästi pidempänä.
 
-Suositus: B. Tehtävän kappale on hyppääjä varusteineen (varjo mukaan lukien), ja siihen vaikuttava voima on ilmanvastus, ei varjon nyöreistä tuleva veto.
+Teksti UUSI (A): Hyppääjä varjoineen suorakulmiona … ilmanvastus F_v yläpinnasta ylös, painoa pidempänä / painoa selvästi pidempänä.
+
+Vastaukset eivät muutu; voimien suunnat ja pituudet ovat samat molemmissa.
+
+Mitä kumpikin vaatii: A muuttaa vain KUVAT 23 ja 35 ja ratkaisujen rivit 225 ja 285. Luvun muut kohdat piirtävät avatun varjon jo näin: KUVAT 10, 11 ja 41, simulaatio, teoriakuva varjo, ratkaistu esimerkki (lesson.md rivi 184: ”lähtee yläpinnasta ylös”) ja mallivastaus (inquiry.json). B tarkoittaisi näiden kaikkien muuttamista.
+
+Peruste: molemmat ovat fysiikkana hyväksyttäviä. B noudattaa säännön B 820 sanamuotoa (vastusvoiman kärki koskettaa kappaletta painetulta puolelta), A on yhtenäinen luvun muun aineiston kanssa.
 
 ## Tekemättä ja huomioitavaa
 
 - Mitään ei ole viety sivuille. apply.py muuttaa vain kopiota; korjatut kuvatiedostot ovat kansiossa kuvatiedostot/.
 - en- ja selkokielisiä (fi-easy) versioita ei ole tehty.
-- Muutokset vanhentavat lukujen ja tehtäväsarjojen katselmoinnit. Asiatarkastusta ei ole vielä tehty, eikä approve-figures-komentoa ole ajettu.
+- Muutokset vanhentavat lukujen ja tehtäväsarjojen katselmoinnit. Asiatarkastuksen (science-review.md, FAIL) kohdat on korjattu; korjauksia ei ole tarkastettu uudelleen. approve-figures-komentoa ei ole ajettu.
