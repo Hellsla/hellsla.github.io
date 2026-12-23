@@ -162,7 +162,14 @@
      "f": false
     }
    ],
-   "notes": "Anna parille minuutti. Simulaatio sopii tähän."
+   "notes": "Anna parille minuutti."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
   },
   {
    "type": "tilanne",
@@ -320,7 +327,8 @@
    "notes": "Kysy ensin, mitä suoran jyrkkyys tarkoittaa."
   },
   {
-   "type": "esimerkki", "pen": false,
+   "type": "esimerkki",
+   "pen": false,
    "id": "esim1",
    "title": "Tutkimusrobotti",
    "cols": "c64",
@@ -346,7 +354,8 @@
    ]
   },
   {
-   "type": "ratkaisu", "pen": true,
+   "type": "ratkaisu",
+   "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: tutkimusrobotti",
    "cols": "c64",

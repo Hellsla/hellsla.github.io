@@ -58,7 +58,7 @@
      "p": "**C:** jäätä jää jäljelle. Perustellaan kohta laskemalla."
     }
    ],
-   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Palataan lukuarvoihin myöhemmin. Simulaatio sopii tähän."
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Palataan lukuarvoihin myöhemmin."
   },
   {
    "type": "pohdi",
@@ -219,6 +219,13 @@
     }
    ],
    "notes": "Jos koko vesimäärä jäätyy, lopussa on pelkkää jäätä, jonka lämpötila on alle nollan."
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
   },
   {
    "type": "pohdi",

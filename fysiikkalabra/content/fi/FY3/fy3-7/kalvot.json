@@ -114,8 +114,14 @@
     {
      "p": "Hiukkasten keskimääräinen liike-energia ei kasva."
     }
-   ],
-   "notes": "Simulaatio sopii tähän. Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa."
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kaavakuva: vaakasuorien osien pituudet eivät ole mittakaavassa."
   },
   {
    "type": "muistiinpano",

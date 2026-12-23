@@ -301,11 +301,20 @@
      "f": false
     },
     {
-     "list": [
-      "**A:** $35\\,{}^\\circ\\text{C}$",
-      "**B:** $50\\,{}^\\circ\\text{C}$",
-      "**C:** $65\\,{}^\\circ\\text{C}$",
-      "**D:** $80\\,{}^\\circ\\text{C}$"
+     "options": [
+      {
+       "text": "$35\\,{}^\\circ\\text{C}$",
+       "right": true
+      },
+      {
+       "text": "$50\\,{}^\\circ\\text{C}$"
+      },
+      {
+       "text": "$65\\,{}^\\circ\\text{C}$"
+      },
+      {
+       "text": "$80\\,{}^\\circ\\text{C}$"
+      }
      ],
      "f": false
     },
@@ -350,11 +359,18 @@
      "fig": "kalvo/lever",
      "f": false
     }
-   ],
-   "notes": "Simulaatio sopii tähän. Keinulauta: suurempi lämpökapasiteetti vetää loppulämpötilaa puoleensa."
+   ]
   },
   {
-   "type": "esimerkki", "pen": false,
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Keinulauta: suurempi lämpökapasiteetti vetää loppulämpötilaa puoleensa."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
    "id": "esim",
    "title": "Mitä metallia kappale on?",
    "box": "Esimerkki",
@@ -385,7 +401,8 @@
    ]
   },
   {
-   "type": "ratkaisu", "pen": true,
+   "type": "ratkaisu",
+   "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: metallikappale",
    "box": "Ratkaisu",

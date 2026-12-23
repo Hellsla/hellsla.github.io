@@ -1,143 +1,468 @@
 {
-  "title": "Soveltava tunti: lämpöilmiöt arjessa",
-  "calc": {"QskJ": "334*1.2", "QjkJ": "4190*0.75*18/1000", "P": "1.6*0.90*24",
-           "tks": "(334000*1.2-4190*0.75*18)/(1.6*0.90*24)/1000", "th": "(334000*1.2-4190*0.75*18)/(1.6*0.90*24)/3600", "ice_h": "334000*1.2/(1.6*0.90*24)/3600",
-           "rate": "1.6*0.90*24/((1.2+0.75)*4190)*3600", "Qw": "4190*1.5*20/1000", "mm": "4190*1.5*20/334000", "Qlam": "4190*0.50*80/1000"},
-  "slides": [
-    {"type": "title", "id": "otsikko", "eyebrow": "FY3 · luku 16", "fig": "kalvo/title",
-     "keys": ["Energiakirjanpito: **lähde** ja **kohde**", "Lämpeneminen vai **olomuodon muutos**?", "Sauna, kylmälaukku, jäähdytys"],
-     "notes": "Alkukysymys: miksi jääpussi pitää juomat viileinä tuntikausia, mutta kun jää on sulanut, ne lämpenevät nopeasti?"},
-
-    {"type": "ennusta", "id": "ennuste", "title": "Miten laukun sisälämpötila kehittyy?", "box": "Ennusta",
-     "left": [
-       {"p": "Kylmälaukussa on jääpussi ja juomia, kaikki aluksi $0\\,{}^\\circ\\text{C}$:ssa. Ulkona on $28\\,{}^\\circ\\text{C}$, ja seinät eristävät hyvin mutta eivät täydellisesti.", "f": false},
-       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b"}, {"fig": "kalvo/opt-c", "right": true}, {"fig": "kalvo/opt-d"}], "f": false},
-       {"p": "**C.** Niin kauan kuin jäätä on, seinän läpi tuleva energia sulattaa jäätä. Lämpötila alkaa nousta vasta, kun jää on loppu."}
+ "title": "Soveltava tunti: lämpöilmiöt arjessa",
+ "calc": {
+  "QskJ": "334*1.2",
+  "QjkJ": "4190*0.75*18/1000",
+  "P": "1.6*0.90*24",
+  "tks": "(334000*1.2-4190*0.75*18)/(1.6*0.90*24)/1000",
+  "th": "(334000*1.2-4190*0.75*18)/(1.6*0.90*24)/3600",
+  "ice_h": "334000*1.2/(1.6*0.90*24)/3600",
+  "rate": "1.6*0.90*24/((1.2+0.75)*4190)*3600",
+  "Qw": "4190*1.5*20/1000",
+  "mm": "4190*1.5*20/334000",
+  "Qlam": "4190*0.50*80/1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 16",
+   "fig": "kalvo/title",
+   "keys": [
+    "Energiakirjanpito: **lähde** ja **kohde**",
+    "Lämpeneminen vai **olomuodon muutos**?",
+    "Sauna, kylmälaukku, jäähdytys"
+   ],
+   "notes": "Alkukysymys: miksi jääpussi pitää juomat viileinä tuntikausia, mutta kun jää on sulanut, ne lämpenevät nopeasti?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Miten laukun sisälämpötila kehittyy?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Kylmälaukussa on jääpussi ja juomia, kaikki aluksi $0\\,{}^\\circ\\text{C}$:ssa. Ulkona on $28\\,{}^\\circ\\text{C}$, ja seinät eristävät hyvin mutta eivät täydellisesti.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b"
+      },
+      {
+       "fig": "kalvo/opt-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
      ],
-     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta."},
-
-    {"type": "muistiinpano", "id": "kirjanpito", "title": "Energiakirjanpito", "cols": "c46",
-     "left": [
-       {"p": "**Energia säilyy:** jokaiselle joulelle on löydyttävä **lähde** ja **kohde**.", "f": false},
-       {"p": "**Lähde:** teho eli energia sekunnissa, tai lämpöä luovuttava kappale."},
-       {"p": "**Kohde:** energia joko nostaa lämpötilaa tai muuttaa olomuotoa."}
+     "f": false
+    },
+    {
+     "p": "**C.** Niin kauan kuin jäätä on, seinän läpi tuleva energia sulattaa jäätä. Lämpötila alkaa nousta vasta, kun jää on loppu."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kirjanpito",
+   "title": "Energiakirjanpito",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Energia säilyy:** jokaiselle joulelle on löydyttävä **lähde** ja **kohde**.",
+     "f": false
+    },
+    {
+     "p": "**Lähde:** teho eli energia sekunnissa, tai lämpöä luovuttava kappale."
+    },
+    {
+     "p": "**Kohde:** energia joko nostaa lämpötilaa tai muuttaa olomuotoa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ledger",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "sulaminen",
+   "title": "Jään sulattaminen vai veden lämmittäminen?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$1\\,\\text{kg}$:n $0$-asteisen jään sulattaminen vie yhtä paljon energiaa kuin $1\\,\\text{kg}$:n veden lämmittäminen kuinka monella kelvinillä?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "$8\\,\\text{K}$"
+      },
+      {
+       "text": "$40\\,\\text{K}$"
+      },
+      {
+       "text": "$80\\,\\text{K}$",
+       "right": true
+      },
+      {
+       "text": "$330\\,\\text{K}$"
+      }
      ],
-     "right": [{"fig": "kalvo/ledger", "f": false}]},
-
-    {"type": "ennusta", "id": "sulaminen", "title": "Jään sulattaminen vai veden lämmittäminen?", "box": "Ennusta", "cols": "c46",
-     "left": [
-       {"p": "$1\\,\\text{kg}$:n $0$-asteisen jään sulattaminen vie yhtä paljon energiaa kuin $1\\,\\text{kg}$:n veden lämmittäminen kuinka monella kelvinillä?", "f": false},
-       {"p": "**A** $8\\,\\text{K}$  **B** $40\\,\\text{K}$", "f": false},
-       {"p": "**C** $80\\,\\text{K}$  **D** $330\\,\\text{K}$", "f": false},
-       {"p": "**C.** Siksi laukkuun kannattaa laittaa jäätä eikä vain kylmää vettä.", "f": "v"},
-       {"math": "\\Delta T = \\frac{s\\,m}{c\\,m} = \\frac{334\\,000\\,\\text{J/kg}}{4190\\,\\text{J/(kg}\\cdot\\text{K)}} \\approx 80\\,\\text{K}", "f": "v"}
+     "f": false
+    },
+    {
+     "p": "**C.** Siksi laukkuun kannattaa laittaa jäätä eikä vain kylmää vettä.",
+     "f": "v"
+    },
+    {
+     "math": "\\Delta T = \\frac{s\\,m}{c\\,m} = \\frac{334\\,000\\,\\text{J/kg}}{4190\\,\\text{J/(kg}\\cdot\\text{K)}} \\approx 80\\,\\text{K}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bars",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Energiatase",
+   "left": [
+    {
+     "math": "Pt = Q_1 + Q_2 + \\dots",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Lämpeneminen: $Q = cm\\Delta T$"
+    },
+    {
+     "p": "Sulaminen: $Q = sm$"
+    },
+    {
+     "p": "Höyrystyminen: $Q = rm$"
+    },
+    {
+     "p": "Eristetyssä astiassa:"
+    },
+    {
+     "math": "Q_\\text{luovutettu} = Q_\\text{vastaanotettu}"
+    },
+    {
+     "p": "Vedelle $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/curve",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen vaihe lasketaan erikseen. Kuvaaja on kaaviokuva, ei mittakaavassa. Jään ja veden $c$ ovat eri suuret: jään lämpenemisosa on noin kaksi kertaa niin jyrkkä kuin veden."
+  },
+  {
+   "type": "pohdi",
+   "id": "loyly",
+   "title": "Miksi löyly tuntuu iholla niin kuumalta?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$0{,}50\\,\\text{kg}$ vettä: lämmittäminen $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen vaatii ${n:Qlam:3}\\,\\text{kJ}$ ja höyrystäminen $1130\\,\\text{kJ}$.",
+     "f": false
+    },
+    {
+     "p": "Höyrystyessään vesi ottaa suuren energian **kivistä**: ne jäähtyvät heti.",
+     "f": "v"
+    },
+    {
+     "p": "Kun höyry **tiivistyy iholle**, sama energia vapautuu.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sauna",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin myös: miksi kiuas joutuu lämmittämään kivet uudelleen?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Riittääkö energia?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Olomuodon muutoksen aikana lämpötila ei muutu.**",
+     "f": false
+    },
+    {
+     "p": "Kun jää on sulamispisteessään, vertaa luovutettavaa energiaa siihen, mitä sulaminen vaatii."
+    },
+    {
+     "p": "Jos energia ei riitä, muutos jää kesken ja lämpötila on sulamispiste."
+    },
+    {
+     "p": "Jos energia riittää juuri, lämpötila on tasan sulamispiste."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/enough",
+     "f": false
+    }
+   ],
+   "notes": "Kaavio koskee tilannetta, jossa jää on jo sulamispisteessään. Kylmempi jää on ensin lämmitettävä sinne."
+  },
+  {
+   "type": "ennusta",
+   "id": "sekoitus",
+   "title": "Mikä on seoksen lämpötila?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Eristetyssä astiassa sekoitetaan $1{,}0\\,\\text{kg}$ jäätä, lämpötila $0\\,{}^\\circ\\text{C}$, ja $1{,}5\\,\\text{kg}$ vettä, lämpötila $20\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "text": "noin $12\\,{}^\\circ\\text{C}$"
+      },
+      {
+       "text": "noin $10\\,{}^\\circ\\text{C}$"
+      },
+      {
+       "text": "$0\\,{}^\\circ\\text{C}$",
+       "right": true
+      },
+      {
+       "text": "alle $0\\,{}^\\circ\\text{C}$"
+      }
      ],
-     "right": [{"fig": "kalvo/bars", "f": false}]},
-
-    {"type": "muistiinpano", "id": "kaava", "title": "Energiatase",
-     "left": [
-       {"math": "Pt = Q_1 + Q_2 + \\dots", "main": true, "f": false},
-       {"p": "Lämpeneminen: $Q = cm\\Delta T$"},
-       {"p": "Sulaminen: $Q = sm$"},
-       {"p": "Höyrystyminen: $Q = rm$"},
-       {"p": "Eristetyssä astiassa:"},
-       {"math": "Q_\\text{luovutettu} = Q_\\text{vastaanotettu}"},
-       {"p": "Vedelle $s = 334\\,\\text{kJ/kg}$, $r = 2260\\,\\text{kJ/kg}$."}
-     ],
-     "right": [{"fig": "kalvo/curve", "f": false}],
-     "notes": "Jokainen vaihe lasketaan erikseen. Kuvaaja on kaaviokuva, ei mittakaavassa. Jään ja veden $c$ ovat eri suuret: jään lämpenemisosa on noin kaksi kertaa niin jyrkkä kuin veden."},
-
-    {"type": "pohdi", "id": "loyly", "title": "Miksi löyly tuntuu iholla niin kuumalta?", "box": "Pohdi", "cols": "c46",
-     "left": [
-       {"p": "$0{,}50\\,\\text{kg}$ vettä: lämmittäminen $20\\,{}^\\circ\\text{C}$:sta $100\\,{}^\\circ\\text{C}$:seen vaatii ${n:Qlam:3}\\,\\text{kJ}$ ja höyrystäminen $1130\\,\\text{kJ}$.", "f": false},
-       {"p": "Höyrystyessään vesi ottaa suuren energian **kivistä**: ne jäähtyvät heti.", "f": "v"},
-       {"p": "Kun höyry **tiivistyy iholle**, sama energia vapautuu.", "f": "v"}
-     ],
-     "right": [{"fig": "kalvo/sauna", "f": false}],
-     "notes": "Kysy ensin myös: miksi kiuas joutuu lämmittämään kivet uudelleen?"},
-
-    {"type": "muistiinpano", "id": "saanto", "title": "Riittääkö energia?", "cols": "c46",
-     "left": [
-       {"p": "**Olomuodon muutoksen aikana lämpötila ei muutu.**", "f": false},
-       {"p": "Kun jää on sulamispisteessään, vertaa luovutettavaa energiaa siihen, mitä sulaminen vaatii."},
-       {"p": "Jos energia ei riitä, muutos jää kesken ja lämpötila on sulamispiste."},
-       {"p": "Jos energia riittää juuri, lämpötila on tasan sulamispiste."}
-     ],
-     "right": [{"fig": "kalvo/enough", "f": false}],
-     "notes": "Kaavio koskee tilannetta, jossa jää on jo sulamispisteessään. Kylmempi jää on ensin lämmitettävä sinne."},
-
-    {"type": "ennusta", "id": "sekoitus", "title": "Mikä on seoksen lämpötila?", "box": "Ennusta", "cols": "c46",
-     "left": [
-       {"p": "Eristetyssä astiassa sekoitetaan $1{,}0\\,\\text{kg}$ jäätä, lämpötila $0\\,{}^\\circ\\text{C}$, ja $1{,}5\\,\\text{kg}$ vettä, lämpötila $20\\,{}^\\circ\\text{C}$.", "f": false},
-       {"p": "**A** noin $12\\,{}^\\circ\\text{C}$  **B** noin $10\\,{}^\\circ\\text{C}$", "f": false},
-       {"p": "**C** $0\\,{}^\\circ\\text{C}$  **D** alle $0\\,{}^\\circ\\text{C}$", "f": false},
-       {"p": "**C.** Vesi voi luovuttaa vain ${n:Qw:3}\\,\\text{kJ}$, joten kaikki jää ei sula.", "f": "v"},
-       {"math": "m = \\frac{Q}{s} = \\frac{{n:Qw:3}\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\approx {n:mm:2}\\,\\text{kg}", "f": "v"}
-     ],
-     "right": [{"fig": "kalvo/mix", "f": false}],
-     "notes": "Houkutteleva väärä vastaus A on painotettu keskiarvo, jossa jään sulaminen on unohtunut."},
-
-    {"type": "tilanne", "id": "laukku", "title": "Kauanko jää riittää?", "box": "Ajattele", "cols": "c46",
-     "left": [
-       {"p": "Seinän läpi johtuva teho on $P = UA\\Delta T$.", "f": false},
-       {"p": "Niin kauan kuin jäätä on, sisällä pysyy $0\\,{}^\\circ\\text{C}$: kun ulkolämpötila ei muutu, $\\Delta T$ ja $P$ ovat vakioita."},
-       {"p": "Jos laukussa on vain jäätä $0\\,{}^\\circ\\text{C}$:ssa, $UA\\Delta T\\,t = sm$, joten"},
-       {"math": "t = \\frac{s\\,m}{UA\\Delta T}", "main": true}
-     ],
-     "right": [{"fig": "kalvo/bag", "f": false}],
-     "notes": "Kysy: mitä $t$:lle tapahtuu, jos ulkona on lämpimämpää tai eriste on parempi?"},
-
-    {"type": "esimerkki", "id": "esim", "pen": false, "title": "Jäät retkellä", "box": "Esimerkki", "cols": "c46",
-     "left": [
-       {"p": "Kylmälaukussa on $1{,}2\\,\\text{kg}$ jäätä, lämpötila $0\\,{}^\\circ\\text{C}$, ja $0{,}75\\,\\text{kg}$ juomaa, lämpötila $18\\,{}^\\circ\\text{C}$. Juoman $c$ on veden arvo.", "f": false},
-       {"p": "Seinien ala on $0{,}90\\,\\text{m}^2$, U-arvo $1{,}6\\,\\text{W/(m}^2\\text{K)}$, ja ulkona on $24\\,{}^\\circ\\text{C}$.", "f": false},
-       {"p": "Oleta, että juomat jäähtyvät heti $0\\,{}^\\circ\\text{C}$:seen.", "f": false},
-       {"p": "**Kuinka kauan jäätä riittää?**", "f": false}
-     ],
-     "right": [{"fig": "kalvo/bag-data", "f": false}]},
-
-    {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: jäät retkellä", "box": "Ratkaisu", "cols": "c64",
-     "left": [
-       {"p": "Jään sulattaa kaksi lähdettä: juomat ja seinien läpi tuleva lämpö.", "f": false},
-       {"math": "cm_\\text{j}\\Delta T_\\text{j} + UA\\Delta T_\\text{u}\\,t = sm_\\text{jää}"},
-       {"math": "t = \\frac{sm_\\text{jää} - cm_\\text{j}\\Delta T_\\text{j}}{UA\\Delta T_\\text{u}}", "main": true},
-       {"math": "cm_\\text{j}\\Delta T_\\text{j} = 4190 \\cdot 0{,}75 \\cdot 18\\,\\text{J} \\approx {n:QjkJ:3}\\,\\text{kJ}"},
-       {"math": "UA\\Delta T_\\text{u} = 1{,}6 \\cdot 0{,}90 \\cdot 24\\,\\text{W} = {n:P:4}\\,\\text{W}"},
-       {"math": "t = \\frac{{n:QskJ:4}\\,\\text{kJ} - {n:QjkJ:3}\\,\\text{kJ}}{{n:P:4}\\,\\text{W}} \\approx {n:tks:3} \\cdot 10^3\\,\\text{s}"},
-       {"answer": "Jäätä riittää noin $t \\approx {n:th:2}\\,\\text{h}$."}
-     ],
-     "right": [{"fig": "kalvo/split", "f": false}],
-     "notes": "Järkevyys: ilman juomia jäätä riittäisi noin ${n:ice_h:2}\\,\\text{h}$. Lähtöarvoissa on kaksi merkitsevää numeroa."},
-
-    {"type": "pohdi", "id": "loppu", "title": "Jää on sulanut. Mitä lämpötilalle tapahtuu?", "box": "Pohdi", "cols": "c46",
-     "left": [
-       {"p": "Esimerkin laukku: vettä ja juomaa yhteensä $1{,}95\\,\\text{kg}$. Miten käyrä jatkuu?", "f": false},
-       {"p": "Teho nostaa nyt veden lämpötilaa. Aluksi, kun teho on vielä noin ${n:P:3}\\,\\text{W}$:", "f": "v"},
-       {"math": "\\frac{\\Delta T}{\\Delta t} = \\frac{P}{cm} \\approx {n:rate:2}\\,\\text{K/h}", "f": "v"},
-       {"p": "Nousu **hidastuu**, koska lämpötilaero ja siksi $P = UA\\Delta T$ pienenevät.", "f": "v"}
-     ],
-     "right": [{"fig": "kalvo/after", "f": false}],
-     "notes": "Perustele parille ennen paljastusta. Käyrä on mallilla laskettu; juomien $c$ on veden arvo."},
-
-    {"type": "ennusta", "id": "jaahdytys", "title": "Glykoliseos veden tilalle: massavirta?", "box": "Ennusta", "cols": "c46",
-     "left": [
-       {"p": "Sama teho $P$ ja sama lämpötilan nousu $\\Delta T$. Vesi: $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, seos: $c = 3500\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.", "f": false},
-       {"p": "**A** pienempi **B** sama **C** suurempi", "f": false},
-       {"p": "**C.** Kun $c$ on pienempi, nestettä täytyy kiertää enemmän sekunnissa.", "f": "v"},
-       {"math": "P = c\\,\\frac{m}{t}\\,\\Delta T \\;\\Rightarrow\\; \\frac{m}{t} = \\frac{P}{c\\,\\Delta T}", "f": "v"}
-     ],
-     "right": [{"fig": "kalvo/cooling", "f": false}],
-     "notes": "Miksi seosta sitten käytetään? Pelkkä vesi jäätyy pakkasella ja kiehuu helposti."},
-
-    {"type": "tilanne", "id": "kooste", "title": "Näin ratkaiset arjen lämpöilmiön", "box": "Kooste", "cols": "c64",
-     "left": [
-       {"p": "**1.** Rajaa systeemi: mistä energia tulee ja minne se menee?"},
-       {"p": "**2.** Kirjoita lähde: $Pt$ tai luovuttavan aineen $cm\\Delta T$."},
-       {"p": "**3.** Käy vaiheet läpi lämpötilan mukaan."},
-       {"p": "**4.** Tarkista, riittääkö energia olomuodon muutokseen."},
-       {"p": "**5.** Tarkista yksiköt ja suuruusluokka."}
-     ],
-     "right": [{"fig": "kalvo/everyday", "f": false}],
-     "notes": "Lopuksi: miksi jää ei \"tuota kylmää\"? Energiaa siirtyy nettomääräisesti lämpimämmästä kylmempään, ja jää ottaa sitä vastaan."}
-  ]
+     "f": false
+    },
+    {
+     "p": "**C.** Vesi voi luovuttaa vain ${n:Qw:3}\\,\\text{kJ}$, joten kaikki jää ei sula.",
+     "f": "v"
+    },
+    {
+     "math": "m = \\frac{Q}{s} = \\frac{{n:Qw:3}\\,\\text{kJ}}{334\\,\\text{kJ/kg}} \\approx {n:mm:2}\\,\\text{kg}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mix",
+     "f": false
+    }
+   ],
+   "notes": "Houkutteleva väärä vastaus A on painotettu keskiarvo, jossa jään sulaminen on unohtunut."
+  },
+  {
+   "type": "tilanne",
+   "id": "laukku",
+   "title": "Kauanko jää riittää?",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Seinän läpi johtuva teho on $P = UA\\Delta T$.",
+     "f": false
+    },
+    {
+     "p": "Niin kauan kuin jäätä on, sisällä pysyy $0\\,{}^\\circ\\text{C}$: kun ulkolämpötila ei muutu, $\\Delta T$ ja $P$ ovat vakioita."
+    },
+    {
+     "p": "Jos laukussa on vain jäätä $0\\,{}^\\circ\\text{C}$:ssa, $UA\\Delta T\\,t = sm$, joten"
+    },
+    {
+     "math": "t = \\frac{s\\,m}{UA\\Delta T}",
+     "main": true
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bag",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: mitä $t$:lle tapahtuu, jos ulkona on lämpimämpää tai eriste on parempi?"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "pen": false,
+   "title": "Jäät retkellä",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kylmälaukussa on $1{,}2\\,\\text{kg}$ jäätä, lämpötila $0\\,{}^\\circ\\text{C}$, ja $0{,}75\\,\\text{kg}$ juomaa, lämpötila $18\\,{}^\\circ\\text{C}$. Juoman $c$ on veden arvo.",
+     "f": false
+    },
+    {
+     "p": "Seinien ala on $0{,}90\\,\\text{m}^2$, U-arvo $1{,}6\\,\\text{W/(m}^2\\text{K)}$, ja ulkona on $24\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "Oleta, että juomat jäähtyvät heti $0\\,{}^\\circ\\text{C}$:seen.",
+     "f": false
+    },
+    {
+     "p": "**Kuinka kauan jäätä riittää?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bag-data",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "pen": true,
+   "title": "Ratkaisu: jäät retkellä",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Jään sulattaa kaksi lähdettä: juomat ja seinien läpi tuleva lämpö.",
+     "f": false
+    },
+    {
+     "math": "cm_\\text{j}\\Delta T_\\text{j} + UA\\Delta T_\\text{u}\\,t = sm_\\text{jää}"
+    },
+    {
+     "math": "t = \\frac{sm_\\text{jää} - cm_\\text{j}\\Delta T_\\text{j}}{UA\\Delta T_\\text{u}}",
+     "main": true
+    },
+    {
+     "math": "cm_\\text{j}\\Delta T_\\text{j} = 4190 \\cdot 0{,}75 \\cdot 18\\,\\text{J} \\approx {n:QjkJ:3}\\,\\text{kJ}"
+    },
+    {
+     "math": "UA\\Delta T_\\text{u} = 1{,}6 \\cdot 0{,}90 \\cdot 24\\,\\text{W} = {n:P:4}\\,\\text{W}"
+    },
+    {
+     "math": "t = \\frac{{n:QskJ:4}\\,\\text{kJ} - {n:QjkJ:3}\\,\\text{kJ}}{{n:P:4}\\,\\text{W}} \\approx {n:tks:3} \\cdot 10^3\\,\\text{s}"
+    },
+    {
+     "answer": "Jäätä riittää noin $t \\approx {n:th:2}\\,\\text{h}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/split",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: ilman juomia jäätä riittäisi noin ${n:ice_h:2}\\,\\text{h}$. Lähtöarvoissa on kaksi merkitsevää numeroa."
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "Jää on sulanut. Mitä lämpötilalle tapahtuu?",
+   "box": "Pohdi",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Esimerkin laukku: vettä ja juomaa yhteensä $1{,}95\\,\\text{kg}$. Miten käyrä jatkuu?",
+     "f": false
+    },
+    {
+     "p": "Teho nostaa nyt veden lämpötilaa. Aluksi, kun teho on vielä noin ${n:P:3}\\,\\text{W}$:",
+     "f": "v"
+    },
+    {
+     "math": "\\frac{\\Delta T}{\\Delta t} = \\frac{P}{cm} \\approx {n:rate:2}\\,\\text{K/h}",
+     "f": "v"
+    },
+    {
+     "p": "Nousu **hidastuu**, koska lämpötilaero ja siksi $P = UA\\Delta T$ pienenevät.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/after",
+     "f": false
+    }
+   ],
+   "notes": "Perustele parille ennen paljastusta. Käyrä on mallilla laskettu; juomien $c$ on veden arvo."
+  },
+  {
+   "type": "ennusta",
+   "id": "jaahdytys",
+   "title": "Glykoliseos veden tilalle: massavirta?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sama teho $P$ ja sama $\\Delta T$. Vesi $c = 4{,}19$, seos $c = 3{,}50\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+     "f": false
+    },
+    {
+     "p": "**A** pienempi **B** sama **C** suurempi",
+     "f": false
+    },
+    {
+     "p": "**C.** Kun $c$ on pienempi, nestettä täytyy kiertää enemmän sekunnissa.",
+     "f": "v"
+    },
+    {
+     "math": "P = c\\,\\frac{m}{t}\\,\\Delta T \\;\\Rightarrow\\; \\frac{m}{t} = \\frac{P}{c\\,\\Delta T}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cooling",
+     "f": false
+    }
+   ],
+   "notes": "Miksi seosta sitten käytetään? Pelkkä vesi jäätyy pakkasella ja kiehuu helposti."
+  },
+  {
+   "type": "tilanne",
+   "id": "kooste",
+   "title": "Näin ratkaiset arjen lämpöilmiön",
+   "box": "Kooste",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**1.** Rajaa systeemi: mistä energia tulee ja minne se menee?"
+    },
+    {
+     "p": "**2.** Kirjoita lähde: $Pt$ tai luovuttavan aineen $cm\\Delta T$."
+    },
+    {
+     "p": "**3.** Käy vaiheet läpi lämpötilan mukaan."
+    },
+    {
+     "p": "**4.** Tarkista, riittääkö energia olomuodon muutokseen."
+    },
+    {
+     "p": "**5.** Tarkista yksiköt ja suuruusluokka."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/everyday",
+     "f": false
+    }
+   ],
+   "notes": "Lopuksi: miksi jää ei \"tuota kylmää\"? Energiaa siirtyy nettomääräisesti lämpimämmästä kylmempään, ja jää ottaa sitä vastaan."
+  }
+ ]
 }

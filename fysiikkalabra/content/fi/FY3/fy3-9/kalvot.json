@@ -1,5 +1,5 @@
 {
- "title": "Kaasujen tilan\u00admuutokset ja Boylen laki",
+ "title": "Kaasujen tilan­muutokset ja Boylen laki",
  "calc": {
   "ex_V": "101*0.80/78",
   "ex_pV": "101*0.80",
@@ -26,12 +26,24 @@
    "box": "Pohdi",
    "cols": "c64",
    "left": [
-    {"img": "pics/fy3/fy3-9-hero.webp", "alt": "Lentokoneen tarjottimella on pullistunut sipsipussi ja vesimuki.", "f": false}
+    {
+     "img": "pics/fy3/fy3-9-hero.webp",
+     "alt": "Lentokoneen tarjottimella on pullistunut sipsipussi ja vesimuki.",
+     "f": false
+    }
    ],
    "right": [
-    {"p": "Pussia ei ole avattu, eikä matkustamo ole lämpimämpi kuin lähtöportti.", "f": false},
-    {"p": "Mikä pussin ilmaan vaikuttava asia muuttuu?", "f": false},
-    {"p": "Matkustamon **paine laskee**, ja pussin ilma laajenee."}
+    {
+     "p": "Pussia ei ole avattu, eikä matkustamo ole lämpimämpi kuin lähtöportti.",
+     "f": false
+    },
+    {
+     "p": "Mikä pussin ilmaan vaikuttava asia muuttuu?",
+     "f": false
+    },
+    {
+     "p": "Matkustamon **paine laskee**, ja pussin ilma laajenee."
+    }
    ],
    "notes": "Kerää ehdotukset ennen paljastusta. Maassa pussi on löysä, ja sen kylkiä voi painaa sisään."
   },
@@ -41,14 +53,31 @@
    "title": "Mäntä painetaan hitaasti. Mikä on paine?",
    "box": "Ennusta",
    "left": [
-    {"p": "Ilmaa ei pääse pois, ja lämpötila pysyy samana: $50\\,\\text{ml} \\to 25\\,\\text{ml}$, alussa $100\\,\\text{kPa}$.", "f": false},
-    {"options": [
-      {"fig": "kalvo/opt-100"},
-      {"fig": "kalvo/opt-150"},
-      {"fig": "kalvo/opt-200", "right": true},
-      {"fig": "kalvo/opt-400"}
-     ], "f": false},
-    {"p": "**C:** paine **kaksinkertaistuu**."}
+    {
+     "p": "Ilmaa ei pääse pois, ja lämpötila pysyy samana: $50\\,\\text{ml} \\to 25\\,\\text{ml}$, alussa $100\\,\\text{kPa}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-100"
+      },
+      {
+       "fig": "kalvo/opt-150"
+      },
+      {
+       "fig": "kalvo/opt-200",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-400"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** paine **kaksinkertaistuu**."
+    }
    ],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. B: paine ei kasva samoin prosentein kuin tilavuus pienenee. D: hiukkaset eivät osu kovempaa."
   },
@@ -59,12 +88,24 @@
    "box": "Mikromalli",
    "cols": "c46",
    "left": [
-    {"p": "Paine syntyy hiukkasten **törmäyksistä** seinämiin.", "f": false},
-    {"p": "Sama lämpötila: hiukkaset liikkuvat **yhtä nopeasti**.", "f": "r"},
-    {"p": "Puolet tilaa: osumia **kaksi kertaa niin usein** pinta-alaa kohti.", "f": "r"}
+    {
+     "p": "Paine syntyy hiukkasten **törmäyksistä** seinämiin.",
+     "f": false
+    },
+    {
+     "p": "Sama lämpötila: hiukkaset liikkuvat **yhtä nopeasti**.",
+     "f": "r"
+    },
+    {
+     "p": "Puolet tilaa: osumia **kaksi kertaa niin usein** pinta-alaa kohti.",
+     "f": "r"
+    }
    ],
    "right": [
-    {"fig": "kalvo/micro", "f": false}
+    {
+     "fig": "kalvo/micro",
+     "f": false
+    }
    ],
    "notes": "Suljetun pienen astian kaasun paine ei johdu kaasun painosta: se on yhtä suuri kaikkialla astiassa."
   },
@@ -74,12 +115,22 @@
    "title": "Kaasun tilanmuutokset",
    "cols": "c46",
    "left": [
-    {"p": "Suljetun kaasumäärän tilaa kuvaavat **paine** $p$, **tilavuus** $V$ ja **lämpötila** $T$.", "f": false},
-    {"p": "**Tilanmuutoksessa** nämä muuttuvat."},
-    {"p": "Tutkitaan niin, että **yksi pysyy vakiona**."}
+    {
+     "p": "Suljetun kaasumäärän tilaa kuvaavat **paine** $p$, **tilavuus** $V$ ja **lämpötila** $T$.",
+     "f": false
+    },
+    {
+     "p": "**Tilanmuutoksessa** nämä muuttuvat."
+    },
+    {
+     "p": "Tutkitaan niin, että **yksi pysyy vakiona**."
+    }
    ],
    "right": [
-    {"fig": "kalvo/types", "f": false}
+    {
+     "fig": "kalvo/types",
+     "f": false
+    }
    ]
   },
   {
@@ -88,13 +139,26 @@
    "title": "Boylen laki",
    "cols": "c46",
    "left": [
-    {"math": "p_1 V_1 = p_2 V_2", "main": true, "f": false},
-    {"p": "Paine on **kääntäen verrannollinen** tilavuuteen: $pV$ on vakio."},
-    {"p": "Ehdot: **lämpötila** ja **kaasun määrä** pysyvät samoina; tavallisissa paineissa ja lämpötiloissa."},
-    {"p": "$p$ on **kokonaispaine**, ei mittarin ylipaine."}
+    {
+     "math": "p_1 V_1 = p_2 V_2",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Paine on **kääntäen verrannollinen** tilavuuteen: $pV$ on vakio."
+    },
+    {
+     "p": "Ehdot: **lämpötila** ja **kaasun määrä** pysyvät samoina; tavallisissa paineissa ja lämpötiloissa."
+    },
+    {
+     "p": "$p$ on **kokonaispaine**, ei mittarin ylipaine."
+    }
    ],
    "right": [
-    {"fig": "kalvo/areas", "f": false}
+    {
+     "fig": "kalvo/areas",
+     "f": false
+    }
    ],
    "notes": "Suorakulmioiden pinta-ala on pV, ja se on molemmissa sama."
   },
@@ -105,16 +169,40 @@
    "box": "Tutki",
    "cols": "",
    "left": [
-    {"p": "Ruiskun mäntää liikutetaan hitaasti ja luetaan $p$ ja $V$.", "f": false},
-    {"fig": "kalvo/pv-points", "f": false},
-    {"p": "Kaari. Onko se juuri kääntäen verrannollisuutta?", "f": false}
+    {
+     "p": "Ruiskun mäntää liikutetaan hitaasti ja luetaan $p$ ja $V$.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pv-points",
+     "f": false
+    },
+    {
+     "p": "Kaari. Onko se juuri kääntäen verrannollisuutta?",
+     "f": false
+    }
    ],
    "right": [
-    {"p": "Piirretään $p$ suureen $1/V$ funktiona.", "f": "r"},
-    {"fig": "kalvo/inv-points", "f": "r"},
-    {"p": "Suora origon kautta mittausepävarmuuden rajoissa, kulmakerroin $pV$.", "f": "r"}
-   ],
-   "notes": "Simulaatio sopii tähän. Miksi hitaasti? Ilman lämpötila ehtii palata huoneenlämpöön."
+    {
+     "p": "Piirretään $p$ suureen $1/V$ funktiona.",
+     "f": "r"
+    },
+    {
+     "fig": "kalvo/inv-points",
+     "f": "r"
+    },
+    {
+     "p": "Suora origon kautta mittausepävarmuuden rajoissa, kulmakerroin $pV$.",
+     "f": "r"
+    }
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Miksi hitaasti? Ilman lämpötila ehtii palata huoneenlämpöön."
   },
   {
    "type": "esimerkki",
@@ -124,12 +212,24 @@
    "box": "Esimerkki",
    "cols": "c46",
    "left": [
-    {"p": "Pussissa on $0{,}80\\,\\textsf{l}$ ilmaa $101\\,\\text{kPa}$:n paineessa.", "f": false},
-    {"p": "Matkustamon paine lennolla on $78\\,\\text{kPa}$. Lämpötila ei muutu, ja pussi pääsee laajenemaan vapaasti.", "f": false},
-    {"p": "Mikä on ilman tilavuus lennolla?", "f": false}
+    {
+     "p": "Pussissa on $0{,}80\\,\\textsf{l}$ ilmaa $101\\,\\text{kPa}$:n paineessa.",
+     "f": false
+    },
+    {
+     "p": "Matkustamon paine lennolla on $78\\,\\text{kPa}$. Lämpötila ei muutu, ja pussi pääsee laajenemaan vapaasti.",
+     "f": false
+    },
+    {
+     "p": "Mikä on ilman tilavuus lennolla?",
+     "f": false
+    }
    ],
    "right": [
-    {"fig": "kalvo/bags", "f": false}
+    {
+     "fig": "kalvo/bags",
+     "f": false
+    }
    ]
   },
   {
@@ -140,13 +240,24 @@
    "box": "Ratkaisu",
    "cols": "",
    "left": [
-    {"p": "Määrä ja lämpötila eivät muutu, joten Boylen laki pätee."},
-    {"math": "p_1 V_1 = p_2 V_2 \\quad\\Rightarrow\\quad V_2 = \\frac{p_1 V_1}{p_2}"},
-    {"math": "V_2 = \\frac{101\\,\\text{kPa} \\cdot 0{,}80\\,\\textsf{l}}{78\\,\\text{kPa}} = {n:ex_V:4}\\,\\textsf{l}"},
-    {"answer": "$V_2 \\approx {n:ex_V:2}\\,\\textsf{l}$"}
+    {
+     "p": "Määrä ja lämpötila eivät muutu, joten Boylen laki pätee."
+    },
+    {
+     "math": "p_1 V_1 = p_2 V_2 \\quad\\Rightarrow\\quad V_2 = \\frac{p_1 V_1}{p_2}"
+    },
+    {
+     "math": "V_2 = \\frac{101\\,\\text{kPa} \\cdot 0{,}80\\,\\textsf{l}}{78\\,\\text{kPa}} = {n:ex_V:4}\\,\\textsf{l}"
+    },
+    {
+     "answer": "$V_2 \\approx {n:ex_V:2}\\,\\textsf{l}$"
+    }
    ],
    "right": [
-    {"fig": "kalvo/bag-free", "f": false}
+    {
+     "fig": "kalvo/bag-free",
+     "f": false
+    }
    ],
    "notes": "Yksikkömuunnoksia ei tarvita: paineet supistuvat. Järkevyys: paine pienenee, joten tilavuuden kuuluu kasvaa (noin 30 %). Tulo pV on alussa ja lopussa noin 81 kPa·l."
   },
@@ -157,13 +268,28 @@
    "box": "Ajattele",
    "cols": "c46",
    "left": [
-    {"p": "Mitä hiukkasille ja männälle tapahtuu?", "f": false},
-    {"p": "Hiukkaset liikkuvat **nopeammin**.", "f": "r"},
-    {"p": "Vapaa mäntä nousee: kaasu **laajenee**, ja paine pysyy samana.", "f": "r"},
-    {"p": "Jos tilavuus ei voi kasvaa, **paine kasvaa**.", "f": "r"}
+    {
+     "p": "Mitä hiukkasille ja männälle tapahtuu?",
+     "f": false
+    },
+    {
+     "p": "Hiukkaset liikkuvat **nopeammin**.",
+     "f": "r"
+    },
+    {
+     "p": "Vapaa mäntä nousee: kaasu **laajenee**, ja paine pysyy samana.",
+     "f": "r"
+    },
+    {
+     "p": "Jos tilavuus ei voi kasvaa, **paine kasvaa**.",
+     "f": "r"
+    }
    ],
    "right": [
-    {"fig": "kalvo/heating", "f": false}
+    {
+     "fig": "kalvo/heating",
+     "f": false
+    }
    ],
    "notes": "Männän ja punnuksen paino sekä ulkoilman paine pysyvät samoina, joten kaasun paine on vakio."
   },
@@ -173,15 +299,33 @@
    "title": "Laske aina kelvineinä",
    "cols": "c46",
    "left": [
-    {"p": "Isobaarinen ($p$ vakio):", "f": false},
-    {"math": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}", "f": false},
-    {"p": "Isokoorinen ($V$ vakio):"},
-    {"math": "\\frac{p_1}{T_1} = \\frac{p_2}{T_2}", "f": "g1"},
-    {"p": "Ehdot: **harva** kaasu, **määrä sama**."},
-    {"p": "$T = \\theta + 273{,}15\\,\\text{K}$, missä $\\theta$ on celsiuslämpötilan lukuarvo."}
+    {
+     "p": "Isobaarinen ($p$ vakio):",
+     "f": false
+    },
+    {
+     "math": "\\frac{V_1}{T_1} = \\frac{V_2}{T_2}",
+     "f": false
+    },
+    {
+     "p": "Isokoorinen ($V$ vakio):"
+    },
+    {
+     "math": "\\frac{p_1}{T_1} = \\frac{p_2}{T_2}",
+     "f": "g1"
+    },
+    {
+     "p": "Ehdot: **harva** kaasu, **määrä sama**."
+    },
+    {
+     "p": "$T = \\theta + 273{,}15\\,\\text{K}$, missä $\\theta$ on celsiuslämpötilan lukuarvo."
+    }
    ],
    "right": [
-    {"fig": "kalvo/two", "f": false}
+    {
+     "fig": "kalvo/two",
+     "f": false
+    }
    ],
    "notes": "Laskuissa riittää 273 K."
   },
@@ -192,12 +336,24 @@
    "box": "Pohdi",
    "cols": "c46",
    "left": [
-    {"p": "Jäykässä, suljetussa astiassa oleva kaasu lämpenee $20\\,{}^\\circ\\text{C} \\to 40\\,{}^\\circ\\text{C}$.", "f": false},
-    {"p": "**Ei.** Kelvineinä ${n:T1:3}\\,\\text{K} \\to {n:T2:3}\\,\\text{K}$.", "f": "r"},
-    {"math": "\\frac{p_2}{p_1} = \\frac{T_2}{T_1} \\approx {n:ratio:3}", "f": "r"}
+    {
+     "p": "Jäykässä, suljetussa astiassa oleva kaasu lämpenee $20\\,{}^\\circ\\text{C} \\to 40\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**Ei.** Kelvineinä ${n:T1:3}\\,\\text{K} \\to {n:T2:3}\\,\\text{K}$.",
+     "f": "r"
+    },
+    {
+     "math": "\\frac{p_2}{p_1} = \\frac{T_2}{T_1} \\approx {n:ratio:3}",
+     "f": "r"
+    }
    ],
    "right": [
-    {"fig": "kalvo/rigid", "f": false}
+    {
+     "fig": "kalvo/rigid",
+     "f": false
+    }
    ],
    "notes": "Celsiusasteikon nolla on vain veden jäätymispiste, joten celsiuslukujen suhde ei kerro mitään."
   },
@@ -208,12 +364,24 @@
    "box": "Ajattele",
    "cols": "c46",
    "left": [
-    {"p": "Harva kaasu, tilavuus ja määrä vakio: mittaukset asettuvat likimain suoralle.", "f": false},
-    {"p": "Jatke kulkee origon eli **absoluuttisen nollapisteen** kautta.", "f": "r"},
-    {"p": "Se on **mallin ennuste**: todellinen kaasu tiivistyy nesteeksi ennen sitä.", "f": "r"}
+    {
+     "p": "Harva kaasu, tilavuus ja määrä vakio: mittaukset asettuvat likimain suoralle.",
+     "f": false
+    },
+    {
+     "p": "Jatke kulkee origon eli **absoluuttisen nollapisteen** kautta.",
+     "f": "r"
+    },
+    {
+     "p": "Se on **mallin ennuste**: todellinen kaasu tiivistyy nesteeksi ennen sitä.",
+     "f": "r"
+    }
    ],
    "right": [
-    {"fig": "kalvo/zero", "f": false}
+    {
+     "fig": "kalvo/zero",
+     "f": false
+    }
    ]
   },
   {
@@ -223,12 +391,23 @@
    "box": "Sovellus",
    "cols": "c46",
    "left": [
-    {"p": "Tutkimuspalloon laitetaan heliumia vain yläosaan.", "f": false},
-    {"p": "Pallon noustessa ulkoilman **paine pienenee**."},
-    {"p": "Kaasu **laajenee** ja täyttää pallon."}
+    {
+     "p": "Tutkimuspalloon laitetaan heliumia vain yläosaan.",
+     "f": false
+    },
+    {
+     "p": "Pallon noustessa ulkoilman **paine pienenee**."
+    },
+    {
+     "p": "Kaasu **laajenee** ja täyttää pallon."
+    }
    ],
    "right": [
-    {"img": "pics/fy3/barrel-balloon.webp", "alt": "Tutkijat täyttävät suurta läpinäkyvää kaasupalloa lumisella tasangolla.", "f": false}
+    {
+     "img": "pics/fy3/barrel-balloon.webp",
+     "alt": "Tutkijat täyttävät suurta läpinäkyvää kaasupalloa lumisella tasangolla.",
+     "f": false
+    }
    ],
    "notes": "NASAn BARREL-tutkimuspallon täyttö Etelämantereella. Korkealla myös lämpötila muuttuu, joten pelkkä Boylen laki ei riitä laskuun."
   },
@@ -239,16 +418,23 @@
    "box": "Kooste",
    "cols": "c46",
    "left": [
-    {"list": [
+    {
+     "list": [
       "Suljettu kaasu:",
       "$T$ vakio: $p_1 V_1 = p_2 V_2$.",
       "$p$ tai $V$ vakio: verrannollisuus **kelvinlämpötilaan**.",
       "$T$ vakio: suora syntyy, kun $p$ piirretään $1/V$:n funktiona."
-     ]},
-    {"p": "Miksi pussi on laskeutumisen jälkeen taas löysä?"}
+     ]
+    },
+    {
+     "p": "Miksi pussi on laskeutumisen jälkeen taas löysä?"
+    }
    ],
    "right": [
-    {"fig": "kalvo/summary", "f": false}
+    {
+     "fig": "kalvo/summary",
+     "f": false
+    }
    ],
    "notes": "Vastaus: matkustamon paine nousee takaisin, joten pussin ilma puristuu alkuperäiseen tilavuuteen."
   }

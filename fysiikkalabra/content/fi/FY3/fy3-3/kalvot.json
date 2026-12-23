@@ -133,8 +133,14 @@
      "p": "Nuolen pituus kuvaa hiukkasen nopeutta.",
      "f": false
     }
-   ],
-   "notes": "Simulaatio sopii tähän. Kysy kuvasta: miksi kuuman kaasun paine on suurempi?"
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy kuvasta: miksi kuuman kaasun paine on suurempi?"
   },
   {
    "type": "pohdi",
@@ -319,7 +325,8 @@
    "notes": "Kysy: ovatko hiukkaset levossa lämpötilassa $0\\,{}^\\circ\\text{C}$? Eivät: $0\\,{}^\\circ\\text{C} = 273{,}15\\,\\text{K}$, hiukkaset liikkuvat nopeasti."
   },
   {
-   "type": "esimerkki", "pen": false,
+   "type": "esimerkki",
+   "pen": false,
    "id": "esim",
    "title": "Missä lämpötilassa paine olisi nolla?",
    "box": "Esimerkki",
@@ -350,7 +357,8 @@
    ]
   },
   {
-   "type": "ratkaisu", "pen": true,
+   "type": "ratkaisu",
+   "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: nollapaineen lämpötila",
    "cols": "c46",

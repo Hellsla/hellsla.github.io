@@ -167,8 +167,14 @@
      "fig": "fy3-5/two-ways",
      "f": false
     }
-   ],
-   "notes": "Simulaatio sopii tähän."
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
   },
   {
    "type": "pohdi",

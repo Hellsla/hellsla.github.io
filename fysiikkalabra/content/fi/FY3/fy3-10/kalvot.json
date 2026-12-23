@@ -240,8 +240,14 @@
      "fig": "kalvo/particles",
      "f": false
     }
-   ],
-   "notes": "Simulaatio sopii tähän. Muuta hiukkasten määrää, lämpötilaa ja tilavuutta."
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Muuta hiukkasten määrää, lämpötilaa ja tilavuutta."
   },
   {
    "type": "ennusta",

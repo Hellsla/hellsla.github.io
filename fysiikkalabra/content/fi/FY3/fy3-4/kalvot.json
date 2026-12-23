@@ -330,11 +330,18 @@
      "fig": "kalvo/depths",
      "f": false
     }
-   ],
-   "notes": "Simulaatio sopii tähän."
+   ]
   },
   {
-   "type": "esimerkki", "pen": false,
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Kysy ennuste ennen kuin säädät."
+  },
+  {
+   "type": "esimerkki",
+   "pen": false,
    "id": "esim1",
    "title": "Sukeltaja ja ikkuna",
    "box": "Esimerkki 1",
@@ -361,7 +368,8 @@
    ]
   },
   {
-   "type": "ratkaisu", "pen": true,
+   "type": "ratkaisu",
+   "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: sukeltaja ja ikkuna",
    "box": "Ratkaisu 1",

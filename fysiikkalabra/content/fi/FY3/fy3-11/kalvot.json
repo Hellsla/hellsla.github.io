@@ -248,8 +248,14 @@
      "fig": "kalvo/return-ways",
      "f": false
     }
-   ],
-   "notes": "Simulaatio sopii tähän. Luvut: $p_1 = 200\\,\\text{kPa}$, $p_2 = 100\\,\\text{kPa}$, $\\Delta V = 1{,}0\\,\\textsf{l}$. Kaasu tekee $200\\,\\text{J}$, palautus vie $100\\,\\text{J}$, nettotyö on $100\\,\\text{J}$. Kuvassa $W$ on nettotyö."
+   ]
+  },
+  {
+   "type": "kokeile",
+   "id": "simulaatio",
+   "title": "Kokeile simulaatiota",
+   "poster": "kalvo/title",
+   "notes": "Luvut: $p_1 = 200\\,\\text{kPa}$, $p_2 = 100\\,\\text{kPa}$, $\\Delta V = 1{,}0\\,\\textsf{l}$. Kaasu tekee $200\\,\\text{J}$, palautus vie $100\\,\\text{J}$, nettotyö on $100\\,\\text{J}$. Kuvassa $W$ on nettotyö."
   },
   {
    "type": "muistiinpano",
