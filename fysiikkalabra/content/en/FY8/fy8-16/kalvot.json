@@ -104,7 +104,7 @@
        {"p": "It was not an explosion at one point: space began to expand everywhere."},
        {"p": "In the fusion of the first minutes about $25\\,\\%$ of the mass of ordinary matter ended up as helium and about $75\\,\\%$ remained hydrogen."}
      ],
-     "right": [{"fig": "kalvo/timeline", "f": false}]},
+     "right": [{"fig": "kalvo/timeline", "crop": "0 0 665 485", "f": false}]},
 
     {"type": "pohdi", "id": "taustasateily", "title": "Why is the background radiation now microwaves?",
      "left": [

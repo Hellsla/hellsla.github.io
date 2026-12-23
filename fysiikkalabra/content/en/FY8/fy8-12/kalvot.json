@@ -306,7 +306,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/bars",
+     "fig": "kalvo/bars", "crop": "-45 0 645 440",
      "f": false
     }
    ]
