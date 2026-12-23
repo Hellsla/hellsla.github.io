@@ -135,7 +135,7 @@ Lauseke $\lambda : (4n)$ saadaan, jos siirtymä unohdetaan, mutta se on ensimmä
 **Kaava:** $$\begin{aligned} a &= \frac{\Delta\lambda}{\Delta d} \\ \lambda &= \frac{2n}{k + \frac{1}{2}}\,d \\ a &= \frac{2n}{k + \frac{1}{2}} \\ k = 0:\ a &= 4n \\ n &= \frac{a}{4} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Paksuus ja aallonpituus ovat kumpikin nanometreinä, ja kulmakerroin on yksikötön.
 **Sijoitus:** $a = \dfrac{692\,\text{nm} - 482\,\text{nm}}{130\,\text{nm} - 90\,\text{nm}} = \dfrac{210\,\text{nm}}{40\,\text{nm}} = 5{,}25$. Arvolla $k = 1$ saataisiin $n = 0{,}75 \cdot 5{,}25 = 3{,}9$. Se on kaukana saippuaveden taitekertoimesta. Arvolla $k = 0$ saadaan $n = \dfrac{5{,}25}{4} = 1{,}31$.
-**Vastaus:** $1{,}3$, kaksi merkitsevää numeroa, koska suora sovitetaan silmällä. Silmällä tehty sovitus vaihtelee, joten noin $1{,}26$–$1{,}37$ on hyvä vastaus.
+**Vastaus:** $1{,}3$, kaksi merkitsevää numeroa, koska suora sovitetaan silmällä. Silmällä tehty sovitus vaihtelee, joten noin $1{,}27$–$1{,}36$ on hyvä vastaus.
 **Järkevyys:** Kertaluku on $k = 0$, koska vain se antaa saippuavedelle sopivan taitekertoimen. Tarkistus: rivillä $d = 110\,\text{nm}$ kaava $\lambda = 4nd$ antaa $4 \cdot 1{,}3 \cdot 110\,\text{nm} = 572\,\text{nm}$. Taulukossa on $584\,\text{nm}$, ja ero on alle $3\,\%$. Kaikki aallonpituudet ovat näkyvän valon alueella $400$–$700\,\text{nm}$, kuten pitääkin.
 
 ## fy7-14-L2-06
@@ -205,14 +205,14 @@ Se on odotettua. $\text{MgF}_2$:n taitekerroin $1{,}38$ on suurempi kuin $\sqrt{
 **Järkevyys:** Ensimmäinen tumma raita on paksuudella $$\begin{aligned} &589\,\text{nm} : (2 \cdot 1{,}33) \\ &= 221\,\text{nm} \end{aligned}$$, ja toinen on sen kaksinkertainen, koska peräkkäisten tummien raitojen välillä paksuus kasvaa aina saman verran, $\lambda : (2n)$. Paksuus on alle mikrometrin, kuten ohuelle kalvolle sopii.
 
 ## fy7-14-L3-02
-**Annettu:** kahdeksan pintaa, joista kukin heijastaa $1{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
+**Annettu:** kahdeksan pintaa, joista kukin heijastaa $4{,}3\,\%$ siihen tulevasta valosta; lasi ei ime valoa, eikä heijastunut valo palaa kennolle
 **Kysytty:** objektiivin läpi pääsevän valon osuus prosentteina
-**Periaate:** Valo ei katoa pinnoitteessa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $98{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 1{,}3\,\% = 98{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
+**Periaate:** Valo ei katoa pinnassa: se, mikä ei heijastu, menee pinnan läpi. Jokaisen pinnan läpi pääsee siksi $95{,}7\,\%$ siihen tulevasta valosta, sillä $100\,\% - 4{,}3\,\% = 95{,}7\,\%$. Seuraavaan pintaan tulee vain edellisen läpäissyt valo, joten osuudet kerrotaan keskenään kahdeksan kertaa.
 **Kaava:** $$\begin{aligned} I_1 &= (1 - R)I_0 \\ I_8 &= (1 - R)I_7 = \ldots \\ \frac{I_\text{läpi}}{I_0} &= (1 - R)^8 \end{aligned}$$
-**Muunnokset:** $R = 1{,}3\,\% = 0{,}013$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
-**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}013)^8 = 0{,}987^8 = 0{,}9006 = 90{,}06\,\%$
-**Vastaus:** $90\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $1{,}3\,\%$.
-**Järkevyys:** Arvio: kahdeksan pintaa heijastaa yhteensä noin $8 \cdot 1{,}3\,\% \approx 10\,\%$, joten läpi pääsee noin $90\,\%$. Ilman pinnoitteita jokainen pinta heijastaisi noin $4{,}26\,\%$, ja läpi pääsisi vain $(1 - 0{,}0426)^8 \approx 70{,}6\,\%$. Pinnoitteet lisäävät siis kennolle pääsevää valoa noin $19$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}6 \approx 1{,}28$) ja vähentävät haamukuvia.
+**Muunnokset:** $R = 4{,}3\,\% = 0{,}043$. Lopuksi osuus kerrotaan sadalla prosenteiksi.
+**Sijoitus:** $\dfrac{I_\text{läpi}}{I_0} = (1 - 0{,}043)^8 = 0{,}957^8 = 0{,}7036 = 70{,}36\,\%$
+**Vastaus:** $70\,\%$, kaksi merkitsevää numeroa kuten heijastuva osuus $4{,}3\,\%$.
+**Järkevyys:** Jos kahdeksan pinnan häviöt vain laskettaisiin yhteen, läpi pääsisi $100\,\% - 8 \cdot 4{,}3\,\% \approx 66\,\%$. Oikea tulos on hieman suurempi, koska jokaiseen pintaan tulee vähemmän valoa kuin edelliseen. Jos pinnat olisi pinnoitettu niin, että jokainen heijastaisi vain $1{,}3\,\%$, läpi pääsisi $(1 - 0{,}013)^8 \approx 90\,\%$. Pinnoitteet lisäisivät siis kennolle pääsevää valoa noin $20$ prosenttiyksikköä eli runsaan neljänneksen ($90{,}06 : 70{,}36 \approx 1{,}28$) ja vähentäisivät haamukuvia.
 
 ## fy7-14-L3-03
 **Annettu:** saippuakalvon taitekerroin $n = 1{,}33$, ilmaa molemmin puolin, voimakkaimmin heijastuvat aallonpituudet $\lambda_1 = 630\,\text{nm}$ ja $\lambda_2 = 450\,\text{nm}$, ei muita niiden välissä
@@ -264,7 +264,7 @@ c) Matkalle $L$ mahtuu raitoja yhteensä $\dfrac{L}{\Delta x}$, ja jokaista rait
 **Kaava:** $$\begin{aligned} \Delta x &= \frac{x_2 - x_1}{k_2 - k_1} \\ 2d &= k\lambda \\ \Delta d &= \frac{\lambda}{2} \\ D &= \frac{L}{\Delta x} \cdot \Delta d \\ &= \frac{L}{\Delta x} \cdot \frac{\lambda}{2} \end{aligned}$$
 **Muunnokset:** $\dfrac{\lambda}{2} = \dfrac{589\,\text{nm}}{2} = 294{,}5\,\text{nm} = 0{,}2945\,\mu\text{m}$, koska $1\,\mu\text{m} = 1000\,\text{nm}$. Etäisyydet $L$ ja $\Delta x$ ovat kumpikin millimetreinä, joten niiden suhde on yksikötön.
 **Sijoitus:** $\Delta x = \dfrac{15{,}2\,\text{mm} - 0{,}05\,\text{mm}}{8 - 0} = 1{,}894\,\text{mm}$. Paksuus kasvaa raidasta seuraavaan $294{,}5\,\text{nm}$. Matkalle $L$ mahtuu raitoja yhteensä $\dfrac{80\,\text{mm}}{1{,}894\,\text{mm}} = 42{,}24$, joten $D = 42{,}24 \cdot 0{,}2945\,\mu\text{m} = 12{,}44\,\mu\text{m} \approx 12\,\mu\text{m}$.
-**Vastaus:** $12\,\mu\text{m}$, kaksi merkitsevää numeroa, koska etäisyys $L = 80\,\text{mm}$ on annettu kahdella numerolla ja suora sovitetaan silmällä. Silmällä tehty sovitus vaihtelee, joten noin $11{,}9$–$12{,}9\,\mu\text{m}$ on hyvä vastaus.
+**Vastaus:** $12\,\mu\text{m}$, kaksi merkitsevää numeroa, koska etäisyys $L = 80\,\text{mm}$ on annettu kahdella numerolla ja suora sovitetaan silmällä. Silmällä tehty sovitus vaihtelee, joten noin $12{,}0$–$12{,}9\,\mu\text{m}$ on hyvä vastaus.
 **Järkevyys:** Tarkistus kahdeksannella raidalla: ilmakerroksen paksuus on $8 \cdot 294{,}5\,\text{nm} = 2{,}36\,\mu\text{m}$, ja $\dfrac{2{,}36\,\mu\text{m}}{12{,}44\,\mu\text{m}} = 0{,}19 = \dfrac{15{,}2\,\text{mm}}{80\,\text{mm}}$. Kiilan paksuus kasvaa siis suoraan etäisyyden mukana. Folion paksuus on kymmenen mikrometrin luokkaa, kuten ohuella alumiinifoliolla.
 
 ## fy7-14-L3-06

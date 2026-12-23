@@ -53,13 +53,13 @@ The same follows from the poles: the north pole of the magnet repels the north e
 **Reasonableness:** The field of the magnet is greater than the Earth's field, so the needle must turn more than $45^\circ$ but less than $90^\circ$. A check in the other direction: $$\begin{aligned} &14\,\mu\text{T} \cdot \tan 60.75^\circ \\ &= 25\,\mu\text{T} \end{aligned}$$.
 
 ## fy7-1-L2-02
-**Given:** components from the magnetometer $B_x = 12\,\mu\text{T}$, $B_y = -5.0\,\mu\text{T}$ and $B_z = -48\,\mu\text{T}$, perpendicular to each other
+**Given:** components from the magnetometer $B_x = 12\,\mu\text{T}$, $B_y = -18\,\mu\text{T}$ and $B_z = -48\,\mu\text{T}$, perpendicular to each other
 **Find:** magnetic flux density $B$ of the Earth's magnetic field in microtesla
 **Principle:** The field is the vector sum of its components. The sum of two perpendicular components is given by the Pythagorean theorem, and when a third perpendicular component is added, the same theorem gives the sum of the squares of the three components. The sign gives only the direction, and squaring removes it.
 **Formula:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
 **Conversions:** Not needed: all components are in microtesla.
-**Substitution:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-5.0\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2473\,(\mu\text{T})^2 \end{aligned}$$, so $B = \sqrt{2473}\,\mu\text{T} = 49.73\,\mu\text{T}$
-**Answer:** $50\,\mu\text{T}$, two significant figures like the components $12\,\mu\text{T}$ and $48\,\mu\text{T}$.
+**Substitution:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-18\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2772\,(\mu\text{T})^2 \end{aligned}$$, so $B = \sqrt{2772}\,\mu\text{T} = 52.65\,\mu\text{T}$
+**Answer:** $53\,\mu\text{T}$, two significant figures like the components $12\,\mu\text{T}$ and $48\,\mu\text{T}$.
 **Reasonableness:** The result is greater than the greatest component $48\,\mu\text{T}$ and close to the value of about $52\,\mu\text{T}$ for Finland. The large $z$-component fits the fact that in Finland the field points steeply into the ground when the phone is horizontal.
 
 ## fy7-1-L2-03
@@ -163,16 +163,16 @@ b) The field is not inversely proportional to the distance. When the distance do
 The field decreases with increasing distance: $45.8\,\mu\text{T}$, $14.5\,\mu\text{T}$ and $6.23\,\mu\text{T}$ at distances $8.0$, $12$ and $16\,\text{cm}$, as the field of a magnet should. The ratio $7.3$ is close to $2^3 = 8$, like a field that decreases as $1/r^3$.
 
 ## fy7-1-L2-06
-**Given:** components from the magnetometer $(B_x;\ B_y;\ B_z)$: window $(11;\ -5.0;\ -47)\,\mu\text{T}$, sofa $(12;\ -4.0;\ -49)\,\mu\text{T}$ and desk $(31;\ 14;\ -62)\,\mu\text{T}$; the components are perpendicular to each other, the Earth's field in the room is about $50\,\mu\text{T}$
+**Given:** components from the magnetometer $(B_x;\ B_y;\ B_z)$: window $(11;\ -5.0;\ -47)\,\mu\text{T}$, sofa $(12;\ -4.0;\ -49)\,\mu\text{T}$ and desk $(31;\ 28;\ -62)\,\mu\text{T}$; the components are perpendicular to each other, the Earth's field in the room is about $50\,\mu\text{T}$
 **Find:** total field $B$ in each place, especially next to the desk, and the place where there is iron nearby
 **Principle:** The field is the vector sum of its components. The square root of the sum of the squares of perpendicular components is the magnitude of the total field, and the sign disappears in squaring. Near iron or steel the field differs from the Earth's field, because iron becomes magnetised and distorts the field.
 **Formula:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
 **Conversions:** Not needed: all components are in microtesla.
-**Substitution:** Window: $B = \sqrt{11^2 + (-5.0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48.5\,\mu\text{T}$. Sofa: $B = \sqrt{12^2 + (-4.0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50.6\,\mu\text{T}$. Desk: $B = \sqrt{31^2 + 14^2 + (-62)^2}\,\mu\text{T} = \sqrt{5001}\,\mu\text{T} = 70.7\,\mu\text{T}$
-**Answer:** a) Next to the desk the total field is $71\,\mu\text{T}$, two significant figures like the components; by the window it is $49\,\mu\text{T}$ and on the sofa $51\,\mu\text{T}$.
+**Substitution:** Window: $B = \sqrt{11^2 + (-5.0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48.5\,\mu\text{T}$. Sofa: $B = \sqrt{12^2 + (-4.0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50.6\,\mu\text{T}$. Desk: $B = \sqrt{31^2 + 28^2 + (-62)^2}\,\mu\text{T} = \sqrt{5589}\,\mu\text{T} = 74.8\,\mu\text{T}$
+**Answer:** a) Next to the desk the total field is $75\,\mu\text{T}$, two significant figures like the components; by the window it is $49\,\mu\text{T}$ and on the sofa $51\,\mu\text{T}$.
 
-b) There is probably iron or steel near the desk, because there the field is about $20\,\mu\text{T}$ greater than the Earth's field $50\,\mu\text{T}$ and all the components differ from the values at the window and the sofa. The fields at the window and the sofa are close to the Earth's field.
-**Reasonableness:** The fields at the window and the sofa, $48.5\,\mu\text{T}$ and $50.6\,\mu\text{T}$, are almost the same as the Earth's field $50\,\mu\text{T}$, as in a place without iron. The $70.7\,\mu\text{T}$ at the desk is greater than the greatest component $62\,\mu\text{T}$, as a total field must be.
+b) There is probably iron or steel near the desk, because there the field is about $25\,\mu\text{T}$ greater than the Earth's field $50\,\mu\text{T}$ and all the components differ from the values at the window and the sofa. The fields at the window and the sofa are close to the Earth's field.
+**Reasonableness:** The fields at the window and the sofa, $48.5\,\mu\text{T}$ and $50.6\,\mu\text{T}$, are almost the same as the Earth's field $50\,\mu\text{T}$, as in a place without iron. The $74.8\,\mu\text{T}$ at the desk is greater than the greatest component $62\,\mu\text{T}$, as a total field must be.
 
 ## fy7-1-L2-07
 **Given:** $B_\text{h} = 14\,\mu\text{T}$ towards the north, $B_\text{m} = 30\,\mu\text{T}$ towards the east; the result of the student $\theta = 25^\circ$ from the calculation $\tan\theta = B_\text{h} : B_\text{m}$

@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 04bd4ccb5ef95222
+CONTENT-HASH: a696e984e19def02
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, Kaava-kappale — "Kierrosaika on radan pituus jaettuna vauhdilla." irrallisena kuvaajan johdantolauseen ja $d = 2r$:n jälkeen — siirrä ennen "Alla oleva kuvaaja" -lausetta omaksi virkkeekseen ("Hiukkasen kierrosaika on …").
 
 ## Checked
-- Delta: theory-1280-1 ja -2 (revontulikuvateksti, kuva tekstin vieressä, Kierrosaika-lause, r-kuvaaja), intro-1280 (Pohjatiedot 5, suljettu), stage-herata-390.
-- Pohjatiedot-rivien teksti arvioitu lähteestä (laatikko kiinni kuvissa). Leikkautumista tai ylivuotoa ei näy avatuissa kuvissa.
+- Delta (learning goal rephrased): fi-2-goals-390 opened; wording fluent, completes its heading, list wraps cleanly.
+- fi-2-goals-1280 captured but not opened.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

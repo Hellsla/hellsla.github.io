@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: b0727d7f660f25b9
+CONTENT-HASH: d7b16ca9d83de4c1
 
 ## Blocking
 
 ## Polish
-- [Minor] 3-360/3-1280 (k-errors passage) — "Lenz's" appears with both a straight and a curly apostrophe — use one form.
+- [Minor] content/en/FY7/koe/tasks.json intro — NYT: "A calculator and a spreadsheet are allowed." -> UUSI: "A calculator, a data booklet, a spreadsheet and graphing software are allowed."
+- [Minor] content/en/FY7/koe/tasks.json fy7-k7 a — NYT: "Fit to the points a straight line according to Wien's displacement law." -> UUSI: "Fit a straight line to the points in accordance with Wien's displacement law."
+- [Minor] fy7-k4-sin — the origin has no "0" label. NYT: (none) -> UUSI: $0$ at the origin.
+- [Minor] shared template, part subtitles — NYT: "answer every item, at most 20 p." -> UUSI: "Answer every item, at most 20 p."
 
 ## Checked
-- Delta since rev 88dd137528: wording only, five sentences in solutions.md (1 i, 1 j, k-errors list, "also accepted", k4 b reading of graph), all clear and idiomatic, terms consistent.
-- Viewed all ten captures of the new wording (preview built after the change), 0–4 at 360 and 1280: the five passages wrap cleanly, mathematics renders, no clipping at the sides or overflow. The top edge under the sticky bar in 0-360 and 1-360 is scroll position in the capture, not a layout fault.
-- Old preview at 390 px, hints/solutions opened (own Node Playwright renders): 1 i) justification and k4 b) worked solution viewed; no clipping, page width 390, no KaTeX errors.
-- Figures unchanged; previous PASS relied on.
+- Full read (earlier round): tasks.json, solutions.md, all tiles at 390, figures, most of 1280.
+- Delta f60eb315eb..HEAD: k7 graph (fixed, the line is continuous; 390 and 1280), k3 rails text, k1c, k1e, k2b radius, k5d principle (captured at 390 and 1280); k4 graph alt text (source only).
+- No KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

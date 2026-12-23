@@ -173,7 +173,9 @@ def white():
             "violetti 400 nm poikkeaa vähiten, 6,9 astetta, ja punainen 700 nm eniten, 12,1 astetta. Alhaalla "
             "varjostin edestä nähtynä metrin etäisyydellä hilasta: keskellä valkoinen täplä ja kummallakin puolella "
             "ensimmäisen ja toisen kertaluvun spektri, violetti sisäreunalla ja punainen ulkoreunalla. Kolmannen "
-            "kertaluvun spektri alkaa jo toisen kertaluvun spektrin sisältä, joten ne menevät osittain päällekkäin.")
+            "kertaluvun spektri alkaa jo toisen kertaluvun spektrin sisältä, joten ne menevät osittain päällekkäin. Päällekkäisellä "
+            "alueella, noin 39–46 senttimetrin päässä keskeltä, toisen kertaluvun värit on piirretty kaistan yläpuoliskoon ja "
+            "kolmannen alapuoliskoon.")
     d = 1e-3 / 300
     gx, yc, sx = 150, 120, 490                               # grating, axis, screen in the top view
     f.line(24, yc, gx, yc, INK, 7); f.line(24, yc, gx, yc, WHITE, 4)
@@ -201,7 +203,10 @@ def white():
         for s in (-1, 1):
             for lam in range(400, 701, 4):
                 x = 100 * math.tan(math.asin(k * lam * 1e-9 / d))           # cm on the screen
-                f.rect(cx + s * x * sc - 1.5, ys + 4, 3.5, hs - 8, colour(lam), extra='fill-opacity="0.75"')
+                y, h = ys + 4, hs - 8
+                if k == 3 and x < 100 * math.tan(math.asin(2 * 700e-9 / d)):   # overlap with k = 2: k = 3 in the lower half
+                    y, h = ys + hs / 2, hs / 2 - 4
+                f.rect(cx + s * x * sc - 1.5, y, 3.5, h, colour(lam), extra='fill-opacity="0.75"')
     f.add('</g>')
     f.circle(cx, ys + hs / 2, 9, WHITE)
     f.rect(x0, ys, x1 - x0, hs, "none", INK, 2, 3)

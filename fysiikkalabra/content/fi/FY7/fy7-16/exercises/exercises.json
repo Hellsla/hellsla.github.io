@@ -115,7 +115,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.56, "feedback": "Tarkista tekijä $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri suureita."},
+        {"value": 0.56, "feedback": "Tarkista tekijä $2\\pi$. Taajuus ja kulmataajuus ovat eri suureita."},
         {"value": 0.3519, "feedback": "Laskit vain yhden kierroksen jännitteen. Käämissä kierrokset ovat sarjassa."},
         {"value": 2.488, "feedback": "Tämä on tehollisarvo. Kysytään huippuarvoa."}
       ]
@@ -324,7 +324,8 @@
       "text": "Merikaapeli C-Lion1 on $1172\\,\\text{km}$ pitkä (Cinia, 2016).\n\nOletetaan, että sen kuitujen vaimennuskerroin on $0{,}18\\,\\text{dB/km}$ ja että kuidun yhden osuuden vaimennus saa olla enintään $20\\,\\text{dB}$, ennen kuin optinen vahvistin palauttaa valon tehon. Osuudet ovat yhtä pitkiä, ja vahvistimet ovat osuuksien välissä; lähetin ja vastaanotin ovat kaapelin päissä.\n\nKuinka monta vahvistinta kaapelissa on vähintään oltava?",
       "answer": 10,
       "unit": "vahvistinta",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "exact": true
     },
     {
       "id": "fy7-16-L3-02",

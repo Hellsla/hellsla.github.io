@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin. Aiheita ovat magneettikenttä ja sen lähteet, varatun hiukkasen liike kentissä ja voima virtajohtimeen. Mukana ovat myös sähkömagneettinen induktio, generaattori, vaihtovirta ja muuntaja. Lisäksi on sähkömagneettinen säteily, mustan kappaleen spektri sekä valon heijastuminen, taittuminen, interferenssi ja polarisaatio. Tarvittaessa voit käyttää valon nopeutta tyhjiössä: $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$. Muut vakiot annetaan tehtävissä. Laskin ja taulukkolaskenta ovat sallittuja. Sama virhe vähentää pisteitä vain kerran. Jos jatkat väärällä välituloksella mutta lasket loput oikein, saat loppuvaiheista pisteet.",
+ "intro": "Koe kattaa koko moduulin. Aiheita ovat magneettikenttä ja sen lähteet, varatun hiukkasen liike kentissä ja voima virtajohtimeen. Mukana ovat myös sähkömagneettinen induktio, generaattori, vaihtovirta ja muuntaja. Lisäksi on sähkömagneettinen säteily, mustan kappaleen spektri sekä valon heijastuminen, taittuminen, interferenssi ja polarisaatio. Tarvittaessa voit käyttää valon nopeutta tyhjiössä: $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$. Muut vakiot annetaan tehtävissä. Laskin ja taulukkolaskenta ovat sallittuja. Sama virhe vähentää pisteitä vain kerran. Jos jatkat väärällä välituloksella mutta lasket loput oikein, saat loppuvaiheista pisteet. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -338,7 +338,7 @@
    "title": "Liukuva sauva kiskoilla",
    "source": "example",
    "source_note": "Tilanne ja arvot on keksitty esimerkiksi.",
-   "text": "Kaksi vaakasuoraa johdekiskoa on $0{,}30\\,\\text{m}$:n päässä toisistaan. Kiskojen vasempaan päähän on kytketty vastus, jonka resistanssi on $0{,}60\\,\\Omega$. Kiskojen päällä on johdesauva. Se liukuu kitkatta oikealle vakionopeudella $2{,}5\\,\\text{m/s}$. Sauva pysyy koko ajan kohtisuorassa kiskoja vastaan. Tasainen magneettikenttä osoittaa kohtisuoraan paperin tasoon sisään. Kentän magneettivuon tiheys on $0{,}40\\,\\text{T}$. Kiskojen ja sauvan resistanssit ovat niin pieniä vastukseen verrattuna, ettei niillä ole merkitystä.",
+   "text": "Kaksi yhdensuuntaista johdekiskoa on paperin tasossa $0{,}30\\,\\text{m}$:n päässä toisistaan, toinen ylempänä ja toinen alempana. Kiskot kulkevat sivusuunnassa. Kiskojen vasempaan päähän on kytketty vastus, jonka resistanssi on $0{,}60\\,\\Omega$. Kiskojen päällä on johdesauva. Se liukuu kitkatta oikealle vakionopeudella $2{,}5\\,\\text{m/s}$. Sauva pysyy koko ajan kohtisuorassa kiskoja vastaan. Tasainen magneettikenttä osoittaa kohtisuoraan paperin tasoon sisään. Kentän magneettivuon tiheys on $0{,}40\\,\\text{T}$. Kiskojen ja sauvan resistanssit ovat niin pieniä vastukseen verrattuna, ettei niillä ole merkitystä.",
    "parts": [
     {
      "id": "a",
@@ -674,7 +674,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Laske hilavakio jokaisen kertaluvun maksimista. Arvioi, miten lukemaepävarmuus vaikuttaa kuhunkin tulokseen. Anna hilavakio parhaana arviona. Päättele, mikä kertaluku antaa luotettavimman tuloksen.",
+     "text": "Laske hilavakio jokaisen kertaluvun maksimista. Arvioi, miten lukemaepävarmuus vaikuttaa kuhunkin tulokseen nanometreinä ja prosentteina. Anna hilavakio parhaana arviona. Päättele, mikä kertaluku antaa luotettavimman tuloksen.",
      "answer": {
       "value": 3.33e-06,
       "unit": "m",
@@ -701,7 +701,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Korkein kertaluku $k = 3$ on luotettavin, koska $x$ on silloin suurin. Sama lukemavirhe on silloin pienin osa siitä. Tulokset sopivat yhteen noin $0{,}8\\,\\%$:n tarkkuudella."
+       "detail": "Korkein kertaluku $k = 3$ on luotettavin, koska $x$ on silloin suurin. Sama lukemavirhe on silloin pienin osa siitä. Tulokset ovat $0{,}8\\,\\%$:n sisällä toisistaan, mutta kertalukujen $2$ ja $3$ ero ($26\\,\\text{nm}$) on suurempi kuin lukemaepävarmuuksien summa ($18\\,\\text{nm}$), joten mukana on muitakin virheitä."
       }
      ]
     },
@@ -785,7 +785,7 @@
    "title": "Tuulipuiston sähkön siirto",
    "source": "example",
    "source_note": "Tilanne, kaapelin resistanssi ja hinnat on keksitty esimerkiksi.",
-   "text": "Rannikolle suunnitellaan tuulipuistoa. Sen generaattorit tuottavat tehon $12\\,\\text{MW}$ jännitteellä $20\\,\\text{kV}$. Teho siirretään $40\\,\\text{km}$:n päähän kaapelilla. Kaapelin kokonaisresistanssi on $4{,}8\\,\\Omega$. Laskuissa kaapelin resistanssi on vakio, ja siirto lasketaan kuin tasavirralla.\n\nPuisto tuottaa tehon $12\\,\\text{MW}$ vuodessa $4000\\,\\text{h}$ ajan. Häviöenergian arvo on $50\\,\\text{€/MWh}$.\n\n| Vaihtoehto | Siirtojännite | Lisäkustannus |\n|---|---|---|\n| A: suora siirto | $20\\,\\text{kV}$ | $0$ |\n| B: muuntajat molemmissa päissä | $110\\,\\text{kV}$ | $3{,}0\\,\\text{M€}$ |",
+   "text": "Rannikolle suunnitellaan tuulipuistoa. Sen generaattorit tuottavat tehon $12\\,\\text{MW}$ jännitteellä $20\\,\\text{kV}$. Teho siirretään $40\\,\\text{km}$:n päähän kaapelilla. Kaapelin kokonaisresistanssi on $4{,}8\\,\\Omega$. Laskuissa kaapelin resistanssi on vakio, ja siirto lasketaan kuin tasavirralla.\n\nLaskuissa oletetaan, että puisto toimii vuodessa $4000\\,\\text{h}$ teholla $12\\,\\text{MW}$ ja on muun ajan pysähdyksissä. Häviöenergian arvo on $50\\,\\text{€/MWh}$.\n\n| Vaihtoehto | Siirtojännite | Lisäkustannus |\n|---|---|---|\n| A: suora siirto | $20\\,\\text{kV}$ | $0$ |\n| B: muuntajat molemmissa päissä | $110\\,\\text{kV}$ | $3{,}0\\,\\text{M€}$ |",
    "parts": [
     {
      "id": "a",
@@ -867,7 +867,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Vaihtoehdossa B muuntaja nostaa jännitteen $20\\,\\text{kV}$:sta $110\\,\\text{kV}$:iin. Sen $110\\,\\text{kV}$:n puolella on $2750$ kierrosta. Määritä $20\\,\\text{kV}$:n puolen kierrosluku ja virta.",
+     "text": "Vaihtoehdossa B ideaalinen muuntaja nostaa jännitteen $20\\,\\text{kV}$:sta $110\\,\\text{kV}$:iin. Sen $110\\,\\text{kV}$:n puolella on $2750$ kierrosta. Määritä $20\\,\\text{kV}$:n puolen kierrosluku ja virta.",
      "answer": [
       {
        "name": "N",
@@ -1003,7 +1003,7 @@
      "id": "a",
      "kind": "graph",
      "points": 5,
-     "text": "Tutki sopivan kuvaajan avulla, miten spektrin huipun aallonpituus riippuu lämpötilasta.",
+     "text": "Tutki sopivan kuvaajan avulla, miten spektrin huipun aallonpituus riippuu lämpötilasta. Sovita pisteisiin Wienin siirtymälain mukainen suora.",
      "criteria": [
       {
        "text": "Valitsin muuttujat, joilla kuvaaja on suora: $\\lambda_\\text{max}$ ja $1/T$ (tai $T$ ja $1/\\lambda_\\text{max}$). Laskin käänteisluvut.",
@@ -1069,7 +1069,7 @@
      "answer": {
       "value": 4.8,
       "unit": "%",
-      "tolerance": 0.15
+      "tolerance": 0.4
      },
      "criteria": [
       {

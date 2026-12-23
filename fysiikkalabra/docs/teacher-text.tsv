@@ -2657,3 +2657,113 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy1-7	content/fi/FY1/fy1-7/exercises/solutions.md	860a6820cc4db641	980138438bbbc256	Koottu hyväksyntä B 2026-12-23 847, docs/hyvaksynnat.md
 2026-12-23	en	fy1-7	content/en/FY1/fy1-7/exercises/solutions.md	6ae082cb98e2a952	11fe46a5ed12d310	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/solutions.md	8947a5f142250a22	083669f05840dea3	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi	fy7-2	content/fi/FY7/fy7-2/lesson.md	17682d87d6673e61	76e17898b1134732	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy7-2	content/en/FY7/fy7-2/lesson.md	e1c7c721bf87630d	8f0a68524fd43463	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy7-2	content/fi-easy/FY7/fy7-2/lesson.md	4e55e058f6769820	2786a90ac32046fc	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi	fy7-15	content/fi/FY7/fy7-15/lesson.md	8f78e7783faace12	d55aef4196d5098b	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	en	fy7-15	content/en/FY7/fy7-15/lesson.md	1fee5325fe180b23	28325931467d04d1	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/lesson.md	d8d2bd2eba2479f6	e0752be8ce1351d6	Koottu hyväksyntä B 2026-12-23 842, docs/hyvaksynnat.md
+2026-12-23	fi	fy7-1	content/fi/FY7/fy7-1/exercises/exercises.json	3024807f02c429a8	1cee4eee6d1cfa27	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-1	content/fi/FY7/fy7-1/exercises/solutions.md	b9bde31230be79ad	10ba0a835a92b85d	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-1	content/en/FY7/fy7-1/figures.json	cefbe3260a8c2621	9a54c8ac66958789	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-1	content/en/FY7/fy7-1/exercises/exercises.json	be6d52a484871b90	2a09b9042d47e965	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-1	content/en/FY7/fy7-1/exercises/solutions.md	74f3a59761cc2092	5392e39d758ed76f	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/figures.json	2df378b75d4ac907	88f817eb21154bad	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/exercises/exercises.json	d65268ff2f2665a0	2ae9e14a02539f46	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/exercises/solutions.md	8303d3dece8d92ba	03de3adef05ea184	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-2	content/fi/FY7/fy7-2/lesson.md	17682d87d6673e61	7e92debe2f25ea00	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-2	content/en/FY7/fy7-2/figures.json	ff0c7c03a36df350	d1d8895764e28870	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-2	content/en/FY7/fy7-2/lesson.md	e1c7c721bf87630d	d917927587d658f9	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-2	content/fi-easy/FY7/fy7-2/figures.json	65f4daff38304a97	cdee7f5e6c6e5da1	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-2	content/fi-easy/FY7/fy7-2/lesson.md	4e55e058f6769820	5b3a4db23c8a6735	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-7	content/fi/FY7/fy7-7/exercises/exercises.json	7b2c57f10bea5cdf	5582dae442b9b538	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-7	content/en/FY7/fy7-7/exercises/exercises.json	03793fdc0910dad6	604a93d26a726db5	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-7	content/fi-easy/FY7/fy7-7/exercises/exercises.json	5f5d2f7a08b834ef	1a613ff15e8a8264	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-8	content/fi/FY7/fy7-8/exercises/exercises.json	e3c277f8bd2f874c	2f73a2068068875d	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-8	content/fi/FY7/fy7-8/exercises/solutions.md	46bfde218a8d2483	5967b7c9f25e15e7	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-8	content/en/FY7/fy7-8/lesson.md	793fe5031659d716	083e67fd0a3d79a1	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-8	content/en/FY7/fy7-8/exercises/exercises.json	b4c139cc863d7354	b6a51dc6b9079726	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-8	content/en/FY7/fy7-8/exercises/solutions.md	a5d2075ac02c469e	4448f6b6861365df	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-8	content/en/FY7/fy7-8/figures.json	94c1279978800356	db25a6b456c744b6	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/exercises/exercises.json	789d2846e2aa6285	dd5cea594c0b24aa	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/exercises/solutions.md	8166c877e1f6378e	3bb4de0cee258908	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/figures.json	4f01863c901e4437	327953afdf59f223	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-10	content/fi/FY7/fy7-10/lesson.md	60ecdddf1e9b5d9d	fbc99d96746f810a	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-10	content/fi/FY7/fy7-10/exercises/exercises.json	8a02880909f782ba	94aa16d3e175449f	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-10	content/fi/FY7/fy7-10/exercises/solutions.md	ae2e534ab8778bd4	2fcf2c3138e3d73f	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-10	content/en/FY7/fy7-10/lesson.md	152673cdc233a8d5	ed7e6193cc559154	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-10	content/en/FY7/fy7-10/exercises/exercises.json	92252b2ab89902ba	103bea6f4077a32a	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-10	content/en/FY7/fy7-10/exercises/solutions.md	c03bee3447703b25	57f37edf05da4adf	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-10	content/fi-easy/FY7/fy7-10/lesson.md	492b052f248abf2b	4b4cdef74e09f567	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-10	content/fi-easy/FY7/fy7-10/exercises/exercises.json	ab520ceeab578747	1dfef3763ff02b1f	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-10	content/fi-easy/FY7/fy7-10/exercises/solutions.md	2afceb7fd0f3e170	437835fa81e96f55	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-11	content/fi/FY7/fy7-11/lesson.md	c59de3cad393babd	f3e49ed14b845547	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-11	content/fi/FY7/fy7-11/exercises/exercises.json	cff904574405f5d2	387cd8537dfbe605	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-11	content/en/FY7/fy7-11/lesson.md	c0306393d1fa9972	c166c72c5a091421	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-11	content/en/FY7/fy7-11/exercises/exercises.json	37e1260b45d6680f	ac0ea21612f340a5	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-11	content/en/FY7/fy7-11/figures.json	3974ae454fedb90c	3bbddc4852d49cea	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-11	content/fi-easy/FY7/fy7-11/lesson.md	ba43c7254b358b7e	77e4ea2ba71bd587	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-11	content/fi-easy/FY7/fy7-11/exercises/exercises.json	5039f9a76900563f	e1dbb2ee97ee1025	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-11	content/fi-easy/FY7/fy7-11/figures.json	03f4da56c7e32278	8c3a5e13219f9d96	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-12	content/fi/FY7/fy7-12/exercises/exercises.json	c466e7db783f92dd	c8372d397ad421f7	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-12	content/fi/FY7/fy7-12/exercises/solutions.md	9fb146b8ada2a574	fdbe53a4d8ecd5d8	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-12	content/en/FY7/fy7-12/figures.json	e6e444c4189fdc43	f0bdc4810cdebb3a	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-12	content/en/FY7/fy7-12/exercises/exercises.json	acfd95dff7e8865d	f04347e4a1c145c8	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-12	content/en/FY7/fy7-12/exercises/solutions.md	5dd6d9df454bf22c	4e9900eb1d185826	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-12	content/fi-easy/FY7/fy7-12/figures.json	36d5ce45c64b706f	7f921d40b0046ce7	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-12	content/fi-easy/FY7/fy7-12/exercises/exercises.json	d5f7f4c6bf35da01	6ec415a97706e263	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-12	content/fi-easy/FY7/fy7-12/exercises/solutions.md	1da1b43c82a7de1c	6756fb4b8c0eff8b	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-13	content/fi/FY7/fy7-13/lesson.md	fed916df91e5839f	2f0cc2dcf7a4e66f	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-13	content/fi/FY7/fy7-13/exercises/solutions.md	d949821218198207	912942a73e5be5b7	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-13	content/en/FY7/fy7-13/lesson.md	5b619d16e606dd3c	8f70b23361350b43	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-13	content/en/FY7/fy7-13/exercises/solutions.md	23ad8b49efe8bd09	494286cb0f3b0fa8	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-13	content/en/FY7/fy7-13/figures.json	e49fc9de9d428e21	e9ef51d96250d925	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-13	content/fi-easy/FY7/fy7-13/lesson.md	fec94ed2cba584cc	65ecdb58496bfd61	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-13	content/fi-easy/FY7/fy7-13/exercises/solutions.md	f33b1de8f71f38c9	6ac46923ccc47755	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-13	content/fi-easy/FY7/fy7-13/figures.json	2262c5fa0bd75b5d	ea223b54b04d10db	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-14	content/fi/FY7/fy7-14/exercises/exercises.json	8b4533148afca69f	7efc8b2c788c6191	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-14	content/fi/FY7/fy7-14/exercises/solutions.md	4f9ca2be28db89d9	2bb9e9e94940baa0	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-14	content/en/FY7/fy7-14/figures.json	ca823734e6ed2379	62942cadb3e8ef55	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-14	content/en/FY7/fy7-14/exercises/exercises.json	18f262f0dd6b7a8d	d28dd0afbd16c76d	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-14	content/en/FY7/fy7-14/exercises/solutions.md	ba3398588ec10f7b	feae481af192541d	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-14	content/fi-easy/FY7/fy7-14/figures.json	e03b985fba579298	5f85ca9a2cd4433e	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-14	content/fi-easy/FY7/fy7-14/exercises/exercises.json	6d50ced69c0f128b	a1f7975ebc73bee3	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-14	content/fi-easy/FY7/fy7-14/exercises/solutions.md	1d33955595320a00	3a14f2e947c5e28a	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-15	content/fi/FY7/fy7-15/exercises/solutions.md	f328b5cb4ffda0e0	141526801b023100	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-15	content/en/FY7/fy7-15/figures.json	88f0659b269b3d75	a872ad95a953c78e	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-15	content/en/FY7/fy7-15/exercises/solutions.md	f2af6d910fe74e18	b1d7c0b5b20f93c4	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/figures.json	1a6e8f1881eca0ba	7246482404996160	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/exercises/solutions.md	a7c958de49c06309	426c9c224df87842	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/inquiry.json	c636b7db60b86583	1c6c5f1b9c6bbe07	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/lesson.md	e1e6b5c6879642ad	4db8600501d58561	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/exercises/exercises.json	6c93431ae9375c6e	e0c03ac722492e75	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/exercises/solutions.md	3019fbf09cb8e5db	b4b7e7f750bb8db8	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/inquiry.json	f641d9c78ca2e15d	1fc4fc1c97a8f3ec	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/lesson.md	cde3e5e1e5388c58	b17325ae2811ed68	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/exercises/exercises.json	6f039b25de1f46f6	390d03fdcb1a5b31	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/exercises/solutions.md	4b92187bb908c453	f5e694ec09477429	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/figures.json	f7c16461c55dc3a7	763d5e920ac6e486	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/inquiry.json	6776867f8606ff3f	013c686b3308a4e8	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/lesson.md	91526bd20d15e9b4	61bc4b3603432f16	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/exercises.json	6ac865ac6d31fc2d	f8b5cae5978c0fcc	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/solutions.md	8b27a57923ef9c13	275cd3c3c4d498b0	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/figures.json	3ce504b2f90952cb	07440b49680368d6	B 841, 851, 867, 873, 876, 880, 889, 898, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-6	content/fi/FY7/fy7-6/lesson.md	4468805f44c769e9	5db111f35f80c82a	B 902, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	en	fy7-6	content/en/FY7/fy7-6/lesson.md	b22c86db9b3d22d3	708e36ff79cfc36d	B 902, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi-easy	fy7-6	content/fi-easy/FY7/fy7-6/lesson.md	e8724b1260d82b97	52f8d739eb773188	B 902, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy7-12	content/fi/FY7/fy7-12/exercises/exercises.json	c8372d397ad421f7	0b5ac002af61a091	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi	fy7-15	content/fi/FY7/fy7-15/exercises/exercises.json	9b9bde6187dbd70d	9a6e2d80037be0ff	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/exercises/exercises.json	e0c03ac722492e75	2d3fee0ccaf12c40	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/exercises/solutions.md	b4b7e7f750bb8db8	a8afe313cfde4e33	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi	fy7-6	content/fi/FY7/fy7-6/inquiry.json	be8b5ff6406a313c	e8b256b9fd97259d	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi	fy7-6	content/fi/FY7/fy7-6/lesson.md	5db111f35f80c82a	af9d684c7a5fef9f	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	en	fy7-12	content/en/FY7/fy7-12/exercises/exercises.json	f04347e4a1c145c8	d69d269d04a7ee17	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	en	fy7-15	content/en/FY7/fy7-15/exercises/exercises.json	7648f230d7c1c260	898176b849800cf8	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/exercises/exercises.json	390d03fdcb1a5b31	275ab3f3c0b0e798	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	en	fy7-6	content/en/FY7/fy7-6/inquiry.json	f0461d502b36f2e7	33134896a95bd4d7	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	en	fy7-6	content/en/FY7/fy7-6/lesson.md	708e36ff79cfc36d	627018ebd35b1582	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi-easy	fy7-12	content/fi-easy/FY7/fy7-12/exercises/exercises.json	6ec415a97706e263	4143963b88dc30d3	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/exercises/exercises.json	0c8a7b9dac9bbe10	21a2551b333d5002	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/exercises.json	f8b5cae5978c0fcc	ac0fdff122ee38b8	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi-easy	fy7-6	content/fi-easy/FY7/fy7-6/inquiry.json	303f4ed5aa95dfe3	c486dff0a7784c20	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026
+2026-12-23	fi-easy	fy7-6	content/fi-easy/FY7/fy7-6/lesson.md	52f8d739eb773188	78000bd79c8890e1	B 934, koordinaattorin hyväksyntä opettajan valtuutuksella B 910, 23.12.2026

@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b4959a7ffbda3e44
+CONTENT-HASH: 656ee0531a5364a1
 
 ## Blocking
-(none)
+None. The earlier finding is fixed: fy7-s4 e now refers to the peak "(part a)" without giving 2.0 µm, and the solution marks the value as coming from part a.
 
 ## Polish
-Carried over from the previous report; these lines are not touched by the diff.
-- solutions.md: some Substitution steps do not follow the last symbolic form (s1 d, s2 b, s3 a, b, e).
-- tasks.json fy7-s4 c: "totally internally reflected" names the model; "stays inside the core" would not.
-- tasks.json fy7-s4 b, third criterion: "billet" should be "slab", as elsewhere in the task.
-- solutions.md fy7-s2 e: "as in an eddy-current brake" is not introduced here; drop it.
-- fy7-s3 e and fy7-s4 e link only to other topics' chapters, not to the conductor force (fy7-4) or thin film (fy7-14).
+- solutions.md s2 c: "$v_\text{min} \approx 3.2\,\text{m/s} \approx 12\,\text{km/h}$" (3.2 m/s is 11.5 km/h; same in the tasks.json detail) -> "$v_\text{min} \approx 11.4\,\text{km/h}$, so at least $12\,\text{km/h}$".
+- solutions.md s2 c: "The exact limit is" -> "The calculated limit is"; the estimate is rough.
+- fy7-s4 c still names total internal reflection and the critical angle in the prompt.
+- docs/coverage/FY7.md: thin evidence for making a graph from data (only fy7-s5 a).
 
 ## Checked
-- Delta review: the diff of tasks.json and solutions.md since the last PASS (commit a044892e6f, same two changes as since 88dd137528); the rest was not re-judged.
-- solutions.md, dynamo part e: the reworded Principle is clearer and keeps the reasoning (efficiency = fraction of the dynamo's input power reaching the light).
-- tasks.json, pyrometer criterion detail: reordered sentence removes the ambiguity about what "through radiation" modifies; meaning, points and criterion unchanged.
-- No prompt, figure, task demand or rubric point changed; docs/coverage/FY7.md not re-judged.
+Full read (earlier round) + delta f60eb315eb..HEAD: s1 a and d solution text; s2 a answer, s2 c answer, tolerance, rubric detail and accepted range; s3 statement, a, b, c wording; s4 a, c answers and e statement and Given; s5 b answer. s2 c still agrees: limit 11.4 km/h, accepted 11.4–12.6 km/h. No figure changed; the built Sovella page was not present, so the changed text was read from source only.

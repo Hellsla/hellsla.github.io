@@ -11,7 +11,7 @@ The option in which the pieces are just poles comes from the idea that the poles
 The option in which the period doubles forgets that the speed increases in the same proportion as the path. The option in which the radius becomes four times as large comes from the square of the speed in the formula for kinetic energy, but the radius depends directly on the speed.
 
 ### c)
-**Justification:** The field caused by one conductor at the location of the other is $B = \tfrac{\mu_0 I_1}{2\pi r}$, and the force per unit length is $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. The force is directly proportional to the current $I_1$ and inversely proportional to the distance $r$ (not to its square), so a doubled current and a doubled distance cancel each other: the force stays $F$.
+**Justification:** A conductor carrying the current $I_1$ causes, at the location of the other conductor (current $I_2$) at the distance $r$, the field $B = \tfrac{\mu_0 I_1}{2\pi r}$, and the force per unit length is $\tfrac{F}{l} = I_2 B = \tfrac{\mu_0 I_1 I_2}{2\pi r}$. The force is directly proportional to the current $I_1$ and inversely proportional to the distance $r$ (not to its square), so a doubled current and a doubled distance cancel each other: the force stays $F$.
 
 The option $F/2$ arises if the force is thought to depend on the square of the distance as between point charges, and $2F$ if the effect of the distance is forgotten.
 
@@ -21,7 +21,7 @@ The option $F/2$ arises if the force is thought to depend on the square of the d
 ### e)
 **Justification:** The falling magnet changes the magnetic flux through the wall of the tube, and in electromagnetic induction an electric field arises in the copper and drives eddy currents. By Lenz's law the magnetic field of the currents opposes the change of the flux, that is, the motion of the magnet, and the mechanical energy of the magnet (the potential energy that decreases as it falls, when the speed is constant) is changed into internal energy of the tube.
 
-Plastic is an insulator, so no eddy currents arise in it and the magnet falls almost freely. Copper is not ferromagnetic: the magnet does not attract it, and the air resistance is the same in both tubes. The magnet does not become charged either.
+Plastic is an insulator, so no eddy currents arise in it and the magnet falls almost freely. Copper is not ferromagnetic: the magnet does not attract it. The air resistance on a slowly falling magnet is small, so it does not explain the difference. The magnet does not become charged either.
 
 ### f)
 **Justification:** The first filter lets through only light polarised along one direction, and the second filter, perpendicular to it, stops that light. When a filter at an angle of $45^\circ$ is placed between them, it lets through the component of the light from the first filter that lies along its transmission direction, and the light that has passed is polarised along the direction of this filter. This light has a component along the transmission direction of the last filter too, so some of the light gets through, although the intensity is lower than at the start. A filter therefore does not only attenuate: it changes the direction of polarisation.
@@ -138,8 +138,8 @@ The film does not absorb light; the light passes through it and cancels only in 
 **Formula:** $$\begin{aligned} eU &= \tfrac{1}{2} m_\text{e} v^2 \\ F_\text{m} &= |q| v B \sin 90^\circ = evB \\ evB &= \dfrac{m_\text{e} v^2}{r} \\ v &= \sqrt{\dfrac{2eU}{m_\text{e}}} \\ r &= \dfrac{m_\text{e} v}{eB} \\ r^2 &= \dfrac{m_\text{e}^2 v^2}{e^2 B^2} = \dfrac{2m_\text{e}}{eB^2}\,U \\ k &= \dfrac{2m_\text{e}}{eB^2} \\ \dfrac{e}{m_\text{e}} &= \dfrac{2}{B^2 k} \end{aligned}$$
 **Conversions:** $B = 0.80\,\text{mT} = 0.80 \cdot 10^{-3}\,\text{T}$. The values of $r^2$ read from the graph are already in square metres, and the factor $10^{-3}$ is kept in the calculation.
 **Substitution:** $k = \dfrac{(4.3 - 1.4) \cdot 10^{-3}\,\text{m}^2}{(240 - 80)\,\text{V}} = 1.81 \cdot 10^{-5}\,\text{m}^2/\text{V}$, and $B^2 = (0.80 \cdot 10^{-3}\,\text{T})^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, so $$\begin{aligned} B^2 k &= 6.4 \cdot 10^{-7}\,\text{T}^2 \\ &\cdot 1.81 \cdot 10^{-5}\,\text{m}^2/\text{V} \\ &= 1.16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V} \end{aligned}$$ and $\dfrac{e}{m_\text{e}} = \dfrac{2}{1.16 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $\approx 1.7 \cdot 10^{11}\,\text{C/kg}$
-**Answer:** The specific charge of the electron is about $1.7 \cdot 10^{11}\,\text{C/kg}$ (a least-squares fit gives $1.74 \cdot 10^{11}\,\text{C/kg}$).
-**Reasonableness:** The value is close to the known $1.76 \cdot 10^{11}\,\text{C/kg}$. The unit $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ is the same as $\text{C/kg}$. A path radius of $\approx 6\,\text{cm}$ at the voltage $240\,\text{V}$ is a usual laboratory size.
+**Answer:** The specific charge of the electron is about $1.7 \cdot 10^{11}\,\text{C/kg}$ (a least-squares fit gives $1.74 \cdot 10^{11}\,\text{C/kg}$, which is used in part c).
+**Reasonableness:** The value is close to the known $1.76 \cdot 10^{11}\,\text{C/kg}$. The unit $\tfrac{1}{\text{T}^2 \cdot \text{m}^2/\text{V}} = \tfrac{\text{V}}{\text{T}^2\text{m}^2}$ is the same as $\text{C/kg}$. A path radius of about $6.6\,\text{cm}$ at the voltage $240\,\text{V}$ is a usual laboratory size.
 
 ### c)
 **Given:** five points with error bars, $B = 0.80\,\text{mT}$, $e / m_\text{e} \approx 1.74 \cdot 10^{11}\,\text{C/kg}$
@@ -149,7 +149,7 @@ The film does not absorb light; the light passes through it and cancels only in 
 **Conversions:** The slopes are calculated in $\text{m}^2/\text{V}$.
 **Substitution:** The steepest line passes through the points $(80\,\text{V};\ 1.368 \cdot 10^{-3}\,\text{m}^2)$ and $(200\,\text{V};\ 3.599 \cdot 10^{-3}\,\text{m}^2)$ (slope $1.859 \cdot 10^{-5}\,\text{m}^2/\text{V}$), the shallowest through the points $(80\,\text{V};\ 1.520 \cdot 10^{-3}\,\text{m}^2)$ and $(240\,\text{V};\ 4.224 \cdot 10^{-3}\,\text{m}^2)$ ($1.690 \cdot 10^{-5}\,\text{m}^2/\text{V}$).
 
-With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{min} = \dfrac{2}{1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1.68 \cdot 10^{11}\,\text{C/kg}$. For the shallowest line $B^2 k = 1.082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{max} = 1.85 \cdot 10^{11}\,\text{C/kg}$, so $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1.85 - 1.68) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0.08 \cdot 10^{11}\,\text{C/kg}$
+With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{min} = \dfrac{2}{1.190 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}}$ $= 1.68 \cdot 10^{11}\,\text{C/kg}$. For the shallowest line $B^2 k = 1.082 \cdot 10^{-11}\,\text{T}^2\text{m}^2/\text{V}$ and $(e/m_\text{e})_\text{max} = 1.85 \cdot 10^{11}\,\text{C/kg}$, so $\Delta\dfrac{e}{m_\text{e}} = \dfrac{(1.849 - 1.681) \cdot 10^{11}\,\text{C/kg}}{2}$ $\approx 0.084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0.08 \cdot 10^{11}\,\text{C/kg}$
 **Answer:** $(1.74 \pm 0.08) \cdot 10^{11}\,\text{C/kg}$. The known value of the specific charge $e / m_\text{e}$, $1.759 \cdot 10^{11}\,\text{C/kg}$, lies in the interval, so the measurement is consistent.
 **Reasonableness:** The relative uncertainty is about $5\,\%$, which fits the reading of the radius, $\pm 1\,\text{mm}$ or $2$–$3\,\%$, and its squaring.
 
@@ -199,7 +199,7 @@ The same is obtained from the force on the charges of the rod: $\overline{v}$ to
 ### d)
 **Find:** why the direction of the current cannot be the opposite and where the pulling power ends up
 **Principle:** Conservation of energy: electrical energy cannot be created from nothing.
-**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor heat without external work, which breaks the conservation of energy. In the real situation the magnetic force opposes the motion, so the pulling force does the work and it is changed into electrical energy.
+**Model answer:** If the current flowed in the opposite direction, the magnetic force would push the rod forward. The rod would accelerate, the change of flux and the voltage would increase and the current would grow still more: the rod would gain kinetic energy and the resistor internal energy without external work, which breaks the conservation of energy. In the real situation the magnetic force opposes the motion, so the pulling force does the work and it is changed into electrical energy.
 
 The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$ is changed in the resistor into internal energy, which is transferred to the surroundings as heat, so it equals the pulling power.
 
@@ -278,7 +278,7 @@ At the same power $P = UI$ a higher voltage means a smaller current, and the pow
 **Conversions:** Not needed.
 **Substitution:** $k = 1$: $d = 3.327\,\mu\text{m}$, $k = 2$: $\theta = 18.54^\circ$, $d = \dfrac{2 \cdot 0.532\,\mu\text{m}}{\sin 18.54^\circ} = 3.347\,\mu\text{m}$ and $k = 3$: $\theta = 28.72^\circ$, $d = \dfrac{3 \cdot 0.532\,\mu\text{m}}{\sin 28.72^\circ} = 3.321\,\mu\text{m}$. The mean is $\dfrac{3.327 + 3.347 + 3.321}{3}\,\mu\text{m} = 3.33\,\mu\text{m}$. The uncertainties are $\pm 27\,\text{nm}$, $\pm 12\,\text{nm}$ and $\pm 6\,\text{nm}$, that is, $0.8\,\%$, $0.4\,\%$ and $0.2\,\%$.
 **Answer:** The best estimate of the grating spacing is $3.33\,\mu\text{m}$ (about $300$ lines/mm). The order $k = 3$ gives the most reliable result.
-**Reasonableness:** All three results are within $0.8\,\%$ of each other, so they agree. At the highest order $x$ is greatest, so the same reading error of $2\,\text{mm}$ is the smallest part of it. The results of orders $2$ and $3$ differ by $0.026\,\mu\text{m}$, which is more than the sum of their reading uncertainties, $0.018\,\mu\text{m}$, so there are other errors too (for example in the distance $L$ and in the perpendicularity of the beam).
+**Reasonableness:** All three results are within $0.8\,\%$ of each other. At the highest order $x$ is greatest, so the same reading error of $2\,\text{mm}$ is the smallest part of it. The results of orders $2$ and $3$ differ by $0.026\,\mu\text{m}$, which is more than the sum of their reading uncertainties, $0.018\,\mu\text{m}$, so there are other errors too (for example in the distance $L$ and in the perpendicularity of the beam).
 
 ### c)
 **Given:** $d = 3.33\,\mu\text{m}$, $\lambda = 532\,\text{nm}$
@@ -292,7 +292,7 @@ At the same power $P = UI$ a higher voltage means a smaller current, and the pow
 
 ### d)
 **Find:** the pattern with white light and its explanation
-**Principle:** The condition for a maximum is that the path difference $d\sin\theta = k\lambda$ is a whole number of wavelengths, and the direction angle depends on the wavelength.
+**Principle:** A maximum arises when the path difference $d\sin\theta$ is a whole number of wavelengths, $d\sin\theta = k\lambda$, and the direction angle depends on the wavelength.
 **Model answer:** At the central maximum $k = 0$ the path difference is zero for all wavelengths, so all the colours reinforce each other at the same place and the central maximum is white. The maximum of the first order forms when the path difference from adjacent slits is exactly one wavelength, $d\sin\theta = \lambda$. For a longer wavelength the same path difference is reached at a larger angle, so the light is split into a spectrum: violet is closest to the central maximum and red farthest. On both sides of the central maximum there is a spectrum of its own.
 
 At higher orders the spreading is wider and the spectra overlap; for example, the violet of order $3$ ($3 \cdot 400\,\text{nm} = 1200\,\text{nm}$) is closer to the central maximum than the red of order $2$ ($2 \cdot 700\,\text{nm} = 1400\,\text{nm}$).
@@ -405,7 +405,7 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
   <line x1="100" y1="252" x2="220" y2="252" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="340" y1="133.5" x2="340" y2="370" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="100" y1="133.5" x2="340" y2="133.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <foreignObject x="230" y="215.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(2.0;\ 550)$</span></div></foreignObject>
+  <foreignObject x="230" y="251.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(2.0;\ 550)$</span></div></foreignObject>
   <foreignObject x="352" y="149" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(4.0;\ 1100)$</span></div></foreignObject>
   <circle cx="372.5" cy="99.5" r="7.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="350" cy="126" r="7.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -469,3 +469,4 @@ In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavel
 - In part a a graph $(1/\lambda_\text{max}, T)$ with $T$ on the vertical axis: the line passes through the origin and its slope is $b$. Earns the ticks *I chose variables that give a …* and *I drew the line through the …*.
 - In part b the slope from the fit of a computing program through the origin ($2.76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) instead of two read points.
  Earns the tick *I determined the slope from two …*.
+- In part c the deviation calculated from your own value of part b. If the deviation is of the size of the random uncertainty ($3$–$3.5\,\%$), the conclusion that a systematic error cannot be shown is also accepted.

@@ -49,13 +49,13 @@
 **Järkevyys:** Magneetin kenttä on suurempi kuin Maan kenttä. Siksi neulan pitää kääntyä yli $45^\circ$ mutta alle $90^\circ$. Tarkista vielä toiseen suuntaan: $$\begin{aligned} &14\,\mu\text{T} \cdot \tan 60{,}75^\circ \\ &= 25\,\mu\text{T} \end{aligned}$$.
 
 ## fy7-1-L2-02
-**Annettu:** magnetometrin komponentit $B_x = 12\,\mu\text{T}$, $B_y = -5{,}0\,\mu\text{T}$ ja $B_z = -48\,\mu\text{T}$, kohtisuorassa toisiaan vastaan
+**Annettu:** magnetometrin komponentit $B_x = 12\,\mu\text{T}$, $B_y = -18\,\mu\text{T}$ ja $B_z = -48\,\mu\text{T}$, kohtisuorassa toisiaan vastaan
 **Kysytty:** Maan magneettikentän magneettivuon tiheys $B$ mikrotesloina
 **Periaate:** Kenttä on komponenttiensa vektorisumma. Kahden kohtisuoran komponentin summa saadaan Pythagoraan lauseella. Kun siihen lisätään vielä kolmas kohtisuora komponentti, sama lause antaa kolmen komponentin neliöiden summan. Etumerkki kertoo vain suunnan, ja neliöinti poistaa sen.
 **Kaava:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Kaikki komponentit ovat mikrotesloina.
-**Sijoitus:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-5{,}0\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2473\,(\mu\text{T})^2 \end{aligned}$$, joten $B = \sqrt{2473}\,\mu\text{T} = 49{,}73\,\mu\text{T}$
-**Vastaus:** $50\,\mu\text{T}$. Vastauksessa on kaksi merkitsevää numeroa, koska komponenteissa $12\,\mu\text{T}$ ja $48\,\mu\text{T}$ on kaksi.
+**Sijoitus:** $$\begin{aligned} B^2 &= (12\,\mu\text{T})^2 + (-18\,\mu\text{T})^2 \\ &+ (-48\,\mu\text{T})^2 \\ &= 2772\,(\mu\text{T})^2 \end{aligned}$$, joten $B = \sqrt{2772}\,\mu\text{T} = 52{,}65\,\mu\text{T}$
+**Vastaus:** $53\,\mu\text{T}$. Vastauksessa on kaksi merkitsevää numeroa, koska komponenteissa $12\,\mu\text{T}$ ja $48\,\mu\text{T}$ on kaksi.
 **Järkevyys:** Tulos on suurempi kuin suurin komponentti $48\,\mu\text{T}$. Se on lähellä Suomen arvoa, noin $52\,\mu\text{T}$. Suuri $z$-komponentti sopii siihen, että kenttä osoittaa Suomessa jyrkästi maahan, kun puhelin on vaakasuorassa.
 
 ## fy7-1-L2-03
@@ -141,14 +141,14 @@ Neula on magneetti, ja Maan magneettikenttä kääntää sitä. Maan pyöriminen
 **Järkevyys:** Kenttä $14{,}5\,\mu\text{T}$ on Maan kentän $14\,\mu\text{T}$ kokoinen. Juuri silloin neula on kääntynyt noin $45^\circ$, kuten taulukossa $12\,\text{cm}$:n kohdalla. Kenttä pienenee etäisyyden kasvaessa: $45{,}8\,\mu\text{T}$, $14{,}5\,\mu\text{T}$ ja $6{,}23\,\mu\text{T}$ etäisyyksillä $8{,}0$, $12$ ja $16\,\text{cm}$. Niin magneetin kentän pitääkin tehdä. Suhde $7{,}3$ on lähellä arvoa $2^3 = 8$, kuten kentällä, joka pienenee kuin $1/r^3$.
 
 ## fy7-1-L2-06
-**Annettu:** magnetometrin komponentit $(B_x;\ B_y;\ B_z)$: ikkuna $(11;\ -5{,}0;\ -47)\,\mu\text{T}$, sohva $(12;\ -4{,}0;\ -49)\,\mu\text{T}$ ja työpöytä $(31;\ 14;\ -62)\,\mu\text{T}$; komponentit ovat kohtisuorassa toisiaan vastaan, Maan kenttä huoneessa noin $50\,\mu\text{T}$
+**Annettu:** magnetometrin komponentit $(B_x;\ B_y;\ B_z)$: ikkuna $(11;\ -5{,}0;\ -47)\,\mu\text{T}$, sohva $(12;\ -4{,}0;\ -49)\,\mu\text{T}$ ja työpöytä $(31;\ 28;\ -62)\,\mu\text{T}$; komponentit ovat kohtisuorassa toisiaan vastaan, Maan kenttä huoneessa noin $50\,\mu\text{T}$
 **Kysytty:** kokonaiskenttä $B$ jokaisessa paikassa, erityisesti työpöydän vieressä, sekä paikka, jonka lähellä on rautaa
 **Periaate:** Kenttä on komponenttiensa vektorisumma. Kohtisuorien komponenttien neliöiden summan neliöjuuri on kokonaiskentän suuruus. Etumerkki katoaa neliöinnissä. Raudan tai teräksen lähellä kenttä poikkeaa Maan kentästä, koska rauta magnetoituu ja vääristää kenttää.
 **Kaava:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita. Kaikki komponentit ovat mikrotesloina.
-**Sijoitus:** Ikkuna: $B = \sqrt{11^2 + (-5{,}0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48{,}5\,\mu\text{T}$. Sohva: $B = \sqrt{12^2 + (-4{,}0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50{,}6\,\mu\text{T}$. Työpöytä: $B = \sqrt{31^2 + 14^2 + (-62)^2}\,\mu\text{T} = \sqrt{5001}\,\mu\text{T} = 70{,}7\,\mu\text{T}$
-**Vastaus:** a) Työpöydän vieressä kokonaiskenttä on $71\,\mu\text{T}$. Vastauksessa on kaksi merkitsevää numeroa kuten komponenteissa. Ikkunan luona kenttä on $49\,\mu\text{T}$ ja sohvalla $51\,\mu\text{T}$. b) Rautaa tai terästä on todennäköisesti työpöydän lähellä. Siellä kenttä on noin $20\,\mu\text{T}$ suurempi kuin Maan kenttä $50\,\mu\text{T}$, ja kaikki komponentit poikkeavat ikkunan ja sohvan arvoista. Ikkunan ja sohvan kentät ovat lähellä Maan kenttää.
-**Järkevyys:** Ikkunan ja sohvan kentät $48{,}5\,\mu\text{T}$ ja $50{,}6\,\mu\text{T}$ ovat lähes samat kuin Maan kenttä $50\,\mu\text{T}$. Niin käy paikassa, jossa ei ole rautaa. Työpöydän $70{,}7\,\mu\text{T}$ on suurempi kuin suurin komponentti $62\,\mu\text{T}$. Kokonaiskentän pitääkin olla suurempi.
+**Sijoitus:** Ikkuna: $B = \sqrt{11^2 + (-5{,}0)^2 + (-47)^2}\,\mu\text{T} = \sqrt{2355}\,\mu\text{T} = 48{,}5\,\mu\text{T}$. Sohva: $B = \sqrt{12^2 + (-4{,}0)^2 + (-49)^2}\,\mu\text{T} = \sqrt{2561}\,\mu\text{T} = 50{,}6\,\mu\text{T}$. Työpöytä: $B = \sqrt{31^2 + 28^2 + (-62)^2}\,\mu\text{T} = \sqrt{5589}\,\mu\text{T} = 74{,}8\,\mu\text{T}$
+**Vastaus:** a) Työpöydän vieressä kokonaiskenttä on $75\,\mu\text{T}$. Vastauksessa on kaksi merkitsevää numeroa kuten komponenteissa. Ikkunan luona kenttä on $49\,\mu\text{T}$ ja sohvalla $51\,\mu\text{T}$. b) Rautaa tai terästä on todennäköisesti työpöydän lähellä. Siellä kenttä on noin $25\,\mu\text{T}$ suurempi kuin Maan kenttä $50\,\mu\text{T}$, ja kaikki komponentit poikkeavat ikkunan ja sohvan arvoista. Ikkunan ja sohvan kentät ovat lähellä Maan kenttää.
+**Järkevyys:** Ikkunan ja sohvan kentät $48{,}5\,\mu\text{T}$ ja $50{,}6\,\mu\text{T}$ ovat lähes samat kuin Maan kenttä $50\,\mu\text{T}$. Niin käy paikassa, jossa ei ole rautaa. Työpöydän $74{,}8\,\mu\text{T}$ on suurempi kuin suurin komponentti $62\,\mu\text{T}$. Kokonaiskentän pitääkin olla suurempi.
 
 ## fy7-1-L2-07
 **Annettu:** $B_\text{h} = 14\,\mu\text{T}$ pohjoiseen, $B_\text{m} = 30\,\mu\text{T}$ itään; opiskelijan tulos $\theta = 25^\circ$ laskulla $\tan\theta = B_\text{h} : B_\text{m}$

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1fa0fb8f85348550
+CONTENT-HASH: a223395c3b028495
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope: the diff only, judged with the task texts it belongs to.
-- All 21 common-mistake values recomputed from the task texts with my own formulas: each is the result of the error its feedback names, and none lies within 5 % of the right answer.
-- Conditions behind the feedback: one inverted reflection for soap film, oil on water and TiO₂ on glass; two for MgF₂ on glass. Each hint asks about the right surfaces.
-- L1-08: $798 : 532 = 1{,}50$; three figures are right, since $300\,\text{nm}$ has three.
-- L2-03: $94{,}2\,\text{nm}$ is the thinnest coating ($k = 0$), $282{,}6\,\text{nm}$ the second.
-- L3-01: $221{,}4\,\text{nm}$ is the first dark band, $332{,}1\,\text{nm}$ a bright one ($k = 1$).
-- L3-05: $24{,}85\,\mu\text{m}$ takes $\lambda$ per band instead of $\lambda : 2$.
-- answers.py runs. Hash the same at the start and the end.
+- Scope: the delta only (L3-02 task, answer and solution; tolerances and ranges of L2-05 and L3-05; the ilmakiila figure; answers.py).
+- L3-02 recomputed: 0.957^8 = 70.36 %; losses added 65.6 %; coated 0.987^8 = 90.06 %; difference 19.7 percentage points, ratio 1.28. The product model and its assumptions (no absorption, reflected light lost) are stated in the task.
+- 4.3 % per surface agrees with n = 1.52 (4.26 %) and with the lesson's brief.
+- L2-05: tolerance 0.045 accepts 1.256-1.374, L3-05: 11.86-12.98 µm; the "good answer" ranges lie inside, and so do the rounded 1.3 and 12.
+- Figure ilmakiila drawn and looked at: rays 1 and 2 leave the upper and lower surface of the air layer, D and L as in the task; no inversion and no value given away.
+- answers.py runs; every key agrees with exercises.json.
+- Hash the same at the start and the end.

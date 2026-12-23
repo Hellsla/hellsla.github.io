@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4de3cb390991bafe
+CONTENT-HASH: 9ffd95ec4d8a2e1f
 
 ## Blocking
+None.
 
 ## Polish
+- solutions.md:257 (L2-09, reasonableness) — with the line of L3-04 (0.040 Ω per kilometre of line) 4.0 Ω is a line of 100 km, not hundreds — "A resistance of a few ohms suits a power line hundreds of kilometres long." → "A resistance of a few ohms suits a power line about a hundred kilometres long."
 
 ## Checked
-- Delta: common-mistake values added to thirteen exercises, the tolerance of one graph-reading task widened, and "turns into heat" replaced by "becomes internal energy" in the wind-turbine task.
-- Inverted ratios recomputed: 4600 V, 1.391 turns, 12 500 A, 92 000 mA, 20 A.
-- Line losses: voltage drop 0.3 kV; loss taken as 1/U 420 kW and as U² 3360 kW; U² : R = 3 025 000 kW; loss at the generator voltage 300 %.
-- Three-phase: UI = 320 MW and 3UI = 960 MW against √3 UI = 554 MW; L2-10 39.67 MW without √3, 4.408 MW for one conductor, answer 13.22 MW.
-- L3-03 1.818 against 3.306 times; L3-04 2.172 and 0.657 million € against the saving 1.515 million €.
-- Tolerance 0.05 for R = 0.80 Ω suits a value read from a graph (20 W at 5.0 A; the measured points at 2–5 A give 0.78–0.82 Ω).
-- Wind turbine: I = 150 A, P_h = 11 kW, so about 10 kW holds.
-- All answers of the changed tasks were recomputed and agree; no mistake value falls inside a right answer's tolerance.
-- Answers, tolerances, mistake values and numbers in the feedback are the same as in Finnish.
-- Hash 4de3cb390991bafe at the start and at the end.
+- L2-09 recomputed: P_h = 0.020 · 200 MW = 4.0 MW, I = 1000 A, R = 4.0 Ω; it agrees with answers.py, the key and the solution. At 100 kV the share is 8.0 %, as the check says.
+- Figure loss-graph-curve drawn and looked at: the curve is 4.0 Ω · P/U², so it passes (200 kV; 2.0 %) and (100 kV; 8.0 %), both grid points; the description says the same and neither gives R.
+- L3-05: P₀ = 0.6 kW, a = 1.3/6400 = 2.03 · 10⁻⁴ kW⁻¹, P_out = 54.35 kW. The reason for the row is right: a loss read to ±0.1 kW has the smallest relative error where the loss is largest.
+- L3-05: rows 20, 40 and 60 kW give 49.0, 56.6 and 55.5 kW. Tolerance 0.1 accepts 48.9–59.8 kW, so every defensible row passes, and 60 kW read straight from the table does not.
+- "of the same order of magnitude as the losses of the transmission grid" (L3-04) is right.
+- Answers, tolerances, mistake values and the numbers of the solutions are the same in fi, en and fi-easy (compared by script).
+- Delta review of the diff and the solutions it touches. Hash 9ffd95ec4d8a2e1f at the start and the end.

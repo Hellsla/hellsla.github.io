@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 85a47d1933e65089
+CONTENT-HASH: 75b1373a10e13ad0
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:ring figure — the force arrows now lie mostly on top of the magnet, and only a short tip shows beyond its end at 390 px — a somewhat longer arrow would make the direction of F easier to see.
-- inquiry.json:ennuste-putket — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper and aluminium order before the student commits — move it to the feedback.
+- lessons/FY7/fy7-6/figures.py:303,320 — induction figure step 2 draws B_ind in violet, the current colour; elsewhere B is green — use the field colour.
+- lesson.md:336 — description says "Lasipinnan alla näkyy leikkauskuvana kuparinen kela", but the picture shows only a violet loop at the pan base — "Kattilan pohjassa näkyy violetti silmukka, joka kuvaa pyörrevirtaa."
+- inquiry.json:49 — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the order before commitment — move it to the feedback.
+- inquiry.json:364 — "enemmän kuin potentiaalienergiaa vähenee" — "enemmän kuin potentiaalienergia vähenee".
+- inquiry.json:213 — "on lopussa vauhdissa $4{,}43\,\text{m/s}$" — "sen vauhti on lopussa $4{,}43\,\text{m/s}$".
 
 ## Checked
-- Ring figure: forces start on the magnet, repulsion and attraction directions correct, labels clear.
-- Tube figure: weight and braking force start on the magnet, equal length, labels outside the tube, distinct from the green B arrows.
-- Simulation at 390 and 1280 px (copper, mid-fall): arrows touch the magnet, labels clear of the tube, howto text still matches.
-- Path, predictions before evidence, experiments, staged example, transfer task, checks and exit ticket: no new finding.
-- Captures made with Node Playwright from the existing preview (ring, tube, sim only); screenshot.py and build.py lack Python modules here.
-- Exercises not judged.
+- Path, predictions before evidence, one-variable experiments, conclusion, staged example, transfer task, checks and exit ticket fit the slot; the opening question is answered.
+- Figures (ring, induction steps, tube, energy, core) legible at 390 px; simulation usable at 390 and 1280 px, no page errors.
+- Own captures from a fresh preview build; theory photo and the other simulation tubes not viewed.
+- Hash identical at start and end. Exercises not judged.

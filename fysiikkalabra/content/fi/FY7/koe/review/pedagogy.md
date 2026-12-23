@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 207a4a659690be07
+CONTENT-HASH: 3e087ddfac7f308a
 
 ## Blocking
-(none)
+None. Earlier blocker (k3 orientation) fixed: the text now places the rails in the paper plane, one above the other, running sideways; direction in b) is unambiguous without a figure.
 
 ## Polish
-- tasks.json k4-b (statement "Laske magneettikentän magneettivuon tiheys $B$"): "magneettikentän" is now redundant; "Laske magneettivuon tiheys $B$".
-- tasks.json k1: in items e, f and j the right option is clearly the longest.
-- solutions.md k3-c, k4-c, k6-a, k6-c: substitution steps do not use the last symbolic form (numbers correct).
-- tasks.json k6: "tehon $12\,\text{MW}$ vastaavan energian vuodessa" is heavy.
+- k2 c (`tasks.json`, `solutions.md` Hyväksytään myös): origon kautta piirretyt ääriarvosuorat (malli $r^2=kU$, kuten k7:ssä vaaditaan) antavat $(1{,}76\pm0{,}02)\cdot10^{11}$. NYT: (ei mainintaa) -> UUSI: "Origon kautta virhepalkkien sisään piirretyt suorat ja niistä saatu pienempi epävarmuus hyväksytään."
+- k4 teksti: NYT: "Käämi pyörii tasaisesti homogeenisessa magneettikentässä" -> UUSI: "... magneettikentässä, akseli kohtisuorassa kenttää vastaan".
+- k4 a detail: NYT: "peräkkäisten nollakohtien väli on $12{,}5\,\text{ms}$" -> UUSI: "joka toisen nollakohdan väli on $25\,\text{ms}$".
+- k5 b conclusion: detail vaatii kertalukujen 2 ja 3 eron pohdintaa, jota ei kysytä. UUSI (tehtävän loppuun): "Ovatko tulokset yhtäpitäviä epävarmuuksien rajoissa?"
+- k6 a, k7 b ja d details: NYT: "Muuntaa ..." -> UUSI: "Muunnin ...".
+- k6 b: virta $600\,\text{A}$ on jo a:ssa laskettu; kysy mieluummin $110\,\text{kV}$:n puolen kierrosluku toisin päin annettuna.
+- k7 (Osa 3): a ja b nimeävät Wienin lain ja tehtävä pysyy yhdessä luvussa (ohje: mallia ei nimetä, useita lukuja). UUSI a: "Sovita pisteisiin fysikaalisen mallin mukainen suora."
+- Osa 1: taittumislaki (fy7-10) puuttuu koko kokeesta rajakulmaa lukuun ottamatta; e-kohdan oikea vaihtoehto erottuu pituudellaan.
 
 ## Checked
-- Delta: diff of tasks.json and solutions.md since 79fb969f2e; the rest was not reread.
-- Terms: kuori, hilavakio and magneettivuon tiheys are used consistently in the changed text.
-- k2-a: giving $\Delta(r^2) \approx 2r\,\Delta r$ removes an unfamiliar error-propagation step; the student still computes the bars, plots and fits, so the graph task keeps its demand and its rubric stays fair.
-- k7-c: the solution and rubric now show the sum of relative uncertainties and also accept the quadrature value; the criterion stays observable and the conclusion (systematic) is unchanged.
-- solutions.md graph: the moved point labels are clear of the points by their coordinates (not rendered; no browser here).
-- k3-h and k2 common-mistake wording reads correctly.
+Full read (earlier round; computed k1 d, g, h, i, k2 b, c, k3 a–c, k4 a–c, k5 a–c, k6 a–d, k7 b–e) + delta f60eb315eb..HEAD: k3 text; solutions k1 c, e, k2 b radius (6,6 cm), k5 d, k6 d wording; k4-sin description; k7 graph label (viewed at 360 px: clear). No new errors. Not viewed: 1280 px; old reports not read.

@@ -214,7 +214,7 @@
       ],
       "answer": 1.315,
       "unit": "",
-      "tolerance": 0.04,
+      "tolerance": 0.045,
       "data": {
         "caption": "Wavelength reflected most strongly as a function of the thickness of a soap film",
         "columns": [
@@ -399,8 +399,8 @@
     {
       "id": "fy7-14-L3-02",
       "level": 3,
-      "text": "A camera objective has four separate glass lenses, that is, eight surfaces at which light passes from air into glass or from glass into air. Each surface is coated so that it reflects $1.3\\,\\%$ of the light arriving at it at normal incidence.\n\nAssume that the glass does not absorb light and that light reflected once no longer reaches the sensor.\n\nWhat percentage of the light entering the objective gets through it?",
-      "answer": 90.0611,
+      "text": "An old camera objective has four separate glass lenses, that is, eight surfaces at which light passes from air into glass or from glass into air. The surfaces are not coated, and each of them reflects $4.3\\,\\%$ of the light arriving at it at normal incidence.\n\nAssume that the glass does not absorb light and that light reflected once no longer reaches the sensor.\n\nWhat percentage of the light entering the objective gets through it?",
+      "answer": 70.36,
       "unit": "%",
       "tolerance": 0.02
     },
@@ -430,6 +430,7 @@
     {
       "id": "fy7-14-L3-05",
       "level": 3,
+      "figure": "fy7-14/ilmakiila",
       "text": "Extension task. Two identical glass plates ($n = 1.52$) are placed on top of each other so that they touch along one edge. A thin foil is placed between the plates at the other edge, and an air wedge ($n = 1.00$) is left between the plates.\n\nThe wedge is lit from above at normal incidence with the light of a sodium lamp, whose wavelength is $589\\,\\text{nm}$. Seen from above, evenly spaced dark fringes appear. Consider only the light reflected from the two surfaces of the air layer.\n\nThe table gives the distance $x$ of the dark fringes from the line of contact. The fringe $k = 0$ is the line of contact. The foil is at a distance $L = 80\\,\\text{mm}$ from the line of contact.\n\na) Deduce which of the surfaces of the air layer inverts the reflected wave, and justify why the line of contact is dark.\n\nb) Draw a graph in which the distance $x$ of the fringe is a function of the order (the ordinal number of the fringe) $k$, and fit a line to the points. Determine the fringe spacing $\\Delta x$. By how much does the thickness of the air layer increase from one fringe to the next?\n\nc) How thick is the foil? Give your answer in micrometres.\n\nThe answer box takes the thickness of part c).",
       "kind": [
         "data",
@@ -439,7 +440,7 @@
       ],
       "answer": 12.423,
       "unit": "µm",
-      "tolerance": 0.04,
+      "tolerance": 0.045,
       "data": {
         "caption": "Positions of the dark fringes in the air wedge",
         "columns": [

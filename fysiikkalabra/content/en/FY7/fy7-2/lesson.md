@@ -2,8 +2,8 @@
 
 > **Why** can a laboratory tell the carbon-14 atoms of an ancient piece of wood from ordinary carbon atoms, although they behave the same chemically and there is only about one in a trillion of them?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a radiocarbon laboratory. An old piece of wood lies on a bench as the sample. The beam formed from its carbon ions passes through a vacuum tube between the poles of a large electromagnet, curves and splits into two beams that strike two different places on the detector. The screen shows two peaks of different heights." class="fig-hero" style="max-width:100%;font-size:24px">
-  <defs><linearGradient id="fy72h-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#e3dccb"/></linearGradient><linearGradient id="fy72h-coil172" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient><linearGradient id="fy72h-coil360" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient></defs>
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a radiocarbon laboratory. An old piece of wood lies on a bench as the sample. The beam formed from its carbon ions passes through a vacuum tube past the pole of a large electromagnet, curves in its field and splits into two beams that strike two different places on the detector. The screen shows two peaks of different heights." class="fig-hero" style="max-width:100%;font-size:24px">
+  <defs><linearGradient id="fy72h-wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#eef5f9"/><stop offset="1" stop-color="#e3dccb"/></linearGradient><linearGradient id="fy72h-coil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b8622d"/><stop offset="1" stop-color="#8a5f22"/></linearGradient></defs>
   <rect x="0" y="0" width="1200" height="600" fill="#f6f1e6"/>
   <rect x="0" y="0" width="1200" height="470" fill="url(#fy72h-wall)"/>
   <line x1="0" y1="0" x2="0" y2="470" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
@@ -28,39 +28,16 @@
   <circle cx="265" cy="312" r="22" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
   <rect x="330" y="290" width="180" height="44" rx="6" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
   <path d="M265,312 H500" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
-  <rect x="500" y="118" width="300" height="352" rx="10" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
-  <rect x="510" y="128" width="280" height="42" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
-  <rect x="510" y="426" width="280" height="34" rx="6" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
-  <rect x="520" y="172" width="260" height="90" rx="10" fill="url(#fy72h-coil172)" stroke="#1f2933" stroke-width="3"/>
-  <line x1="538" y1="176" x2="538" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="560" y1="176" x2="560" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="582" y1="176" x2="582" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="604" y1="176" x2="604" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="626" y1="176" x2="626" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="648" y1="176" x2="648" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="670" y1="176" x2="670" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="692" y1="176" x2="692" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="714" y1="176" x2="714" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="736" y1="176" x2="736" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="758" y1="176" x2="758" y2="258" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <rect x="520" y="360" width="260" height="62" rx="10" fill="url(#fy72h-coil360)" stroke="#1f2933" stroke-width="3"/>
-  <line x1="538" y1="364" x2="538" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="560" y1="364" x2="560" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="582" y1="364" x2="582" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="604" y1="364" x2="604" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="626" y1="364" x2="626" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="648" y1="364" x2="648" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="670" y1="364" x2="670" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="692" y1="364" x2="692" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="714" y1="364" x2="714" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="736" y1="364" x2="736" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="758" y1="364" x2="758" y2="418" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <rect x="510" y="266" width="280" height="92" rx="10" fill="#eef5f9" stroke="#1f2933" stroke-width="3"/>
-  <path d="M500,312 C600,312 700,306 770,282" fill="none" stroke="#ffffff" stroke-width="34" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M500,312 C600,312 700,306 770,282" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.85"/>
-  <path d="M800,266 C840,238 872,192 902,134" fill="none" stroke="#eef5f9" stroke-width="44" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M772,281 C835,246 870,192 902,134" fill="none" stroke="#7048e8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
-  <path d="M772,285 C845,262 900,238 942,216" fill="none" stroke="#7048e8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <rect x="590" y="410" width="100" height="60" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
+  <rect x="456" y="124" width="368" height="300" rx="70" fill="url(#fy72h-coil)" stroke="#1f2933" stroke-width="3"/>
+  <rect x="468" y="136" width="344" height="276" rx="58" fill="none" stroke="#8a5f22" stroke-width="2"/>
+  <rect x="480" y="148" width="320" height="252" rx="46" fill="none" stroke="#8a5f22" stroke-width="2"/>
+  <rect x="500" y="164" width="280" height="220" rx="34" fill="#6c757d" stroke="#1f2933" stroke-width="3"/>
+  <path d="M500,312 A482,482 0 0 0 780,222 L904,134" fill="none" stroke="#eef5f9" stroke-width="38" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A921,921 0 0 0 780,268 L944,216" fill="none" stroke="#eef5f9" stroke-width="38" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A482,482 0 0 0 780,222 L904,134" fill="none" stroke="#7048e8" stroke-width="12" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M500,312 A921,921 0 0 0 780,268 L944,216" fill="none" stroke="#7048e8" stroke-width="8" stroke-linejoin="round" stroke-linecap="round" stroke-opacity="0.8"/>
+  <path d="M490,312 H502" fill="none" stroke="#7048e8" stroke-width="14" stroke-linejoin="round" stroke-opacity="0.85"/>
   <rect x="958" y="290" width="24" height="180" rx="4" fill="#8a96a3" stroke="#1f2933" stroke-width="3"/>
   <path d="M870,110 L966,80 L1030,280 L934,310 Z" fill="#8a96a3" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <circle cx="904" cy="134" r="40" fill="#ffc078"/>
@@ -232,6 +209,62 @@ At the same speed and charge the radius of the path is directly proportional to 
 A particle accelerator needs both fields. Because the magnetic force does no work, only an electric field can increase the energy of a particle: each time the particle travels across the voltage $U$ of an accelerating gap, its kinetic energy increases by $|q|U$. The magnets, in turn, bend and focus the particle beam. In a ring accelerator the same particle passes through the same accelerating gap again and again. As the speed increases, the magnetic field is strengthened so that the radius of the path, $r = mv : (|q|B)$, stays the same and the particles stay in the ring.
 
 <figure class="unit-photo"><img src="pics/fy7/berkeley-cyclotron.webp" alt="A black-and-white photograph from 1939: two men stand beside the large electromagnet and vacuum chamber of a cyclotron in a hall."><figcaption>The 60-inch cyclotron at Berkeley in 1939. The huge electromagnet bends the particles onto a spiral path whose radius grows with their speed; the field stays the same, and an electric field accelerates them twice on every turn.</figcaption></figure>
+
+In a cyclotron a particle circles inside two D-shaped electrodes in a magnetic field, and the electric field in the gap accelerates it twice in each revolution.
+
+<svg data-fig="syklotroni" viewBox="0 0 600 620" role="img" aria-label="Schematic picture from above, not to scale. Two semicircular D-shaped electrodes with a gap between them. The magnetic field points out of the page. A positive particle starts from the left edge of the gap near the centre and circles clockwise one semicircle at a time: in the right D from top to bottom, in the left one from bottom to top. At every crossing of the gap the electric field increases its speed, so the radius of the semicircle grows. The direction of the electric field in the gap changes every half revolution; in the picture the field points to the right." style="max-width:100%;font-size:24px">
+  <path d="M320,104 A196,196 0 0 1 320,496 Z" fill="#eef0f2" stroke="#6c757d" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M280,104 A196,196 0 0 0 280,496 Z" fill="#eef0f2" stroke="#6c757d" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="140" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="140" cy="220" r="3" fill="#6b7480"/>
+  <circle cx="140" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="140" cy="340" r="3" fill="#6b7480"/>
+  <circle cx="220" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="220" cy="220" r="3" fill="#6b7480"/>
+  <circle cx="220" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="220" cy="340" r="3" fill="#6b7480"/>
+  <circle cx="220" cy="420" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="220" cy="420" r="3" fill="#6b7480"/>
+  <circle cx="380" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="380" cy="220" r="3" fill="#6b7480"/>
+  <circle cx="380" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="380" cy="340" r="3" fill="#6b7480"/>
+  <circle cx="380" cy="420" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="380" cy="420" r="3" fill="#6b7480"/>
+  <circle cx="460" cy="220" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="460" cy="220" r="3" fill="#6b7480"/>
+  <circle cx="460" cy="340" r="8" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="460" cy="340" r="3" fill="#6b7480"/>
+  <line x1="282" y1="140" x2="306" y2="140" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M318,140 L305,146 L305,134 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <line x1="282" y1="460" x2="306" y2="460" stroke="#7048e8" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M318,460 L305,466 L305,454 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <path d="M280,267 L320,267 A50.0,50.0 0 0 1 320,367 L280,367 A70.7,70.7 0 0 1 280,225.5 L320,225.5 A86.6,86.6 0 0 1 320,399 L280,399 A100.0,100.0 0 0 1 280,199 L320,199 A111.8,111.8 0 0 1 320,422.5 L280,422.5 A122.5,122.5 0 0 1 280,177.5 L320,177.5" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M323,177.5 L301,186.5 L301,168.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M370,329 L360.5,305 L379.5,305 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M406.5,324.5 L397,300.5 L416,300.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M432,322.5 L422,298.5 L441.5,298.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M209.5,284.5 L219,308.5 L199.5,308.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M180,287 L189.5,311 L170.5,311 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M157.5,288 L167,312 L148,312 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <circle cx="280" cy="267" r="10" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
+  <line x1="275" y1="267" x2="285" y2="267" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="280" y1="262" x2="280" y2="272" stroke="#ffffff" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="220" y1="486.5" x2="220" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="380" y1="486.5" x2="380" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="220" y1="550" x2="274" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="326" y1="550" x2="380" y2="550" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="300" cy="550" r="26" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <path d="M285,550 q8,-16 15,0 t15,0" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="183.5" y="585.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{alternating voltage}$</div></foreignObject>
+  <foreignObject x="132" y="15.5" width="336" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$\overline{E}\ \text{in the gap changes direction}$</div></foreignObject>
+  <line x1="300" y1="46" x2="300" y2="132" stroke="#7048e8" stroke-width="1.5" stroke-linecap="butt"/>
+  <foreignObject x="37.5" y="57.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{D electrode}$</div></foreignObject>
+  <circle cx="470" cy="72" r="9" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
+  <circle cx="470" cy="72" r="3.5" fill="#6b7480"/>
+  <foreignObject x="486" y="57.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\overline{B}\ \text{out}$</div></foreignObject>
+  <foreignObject x="229" y="282.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$q > 0$</div></foreignObject>
+</svg>
 
 The ring of the LHC accelerator at CERN, the European Organization for Nuclear Research, is $26.7\,\text{km}$ long. Its $1232$ superconducting bending magnets produce a field of up to about $8.3\,\text{T}$, and since 2022 the energy of the protons has been $6.8\,\text{TeV}$, or about $1.1 \cdot 10^{-6}\,\text{J}$ per proton (CERN 2017, *LHC the guide*; CERN 2022). The protons travel at almost the speed of light, so the formula $r = mv : (|q|B)$ no longer holds for them as it stands, but the principle is the same: the greater the energy, the stronger the field or the larger the ring that is needed.
 

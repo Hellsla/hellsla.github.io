@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 18bb00d5353cc70d
+CONTENT-HASH: ac0afdaad3adebb2
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- solutions.md:190 (fy7-12-L3-05) — points T and P of the new figure are not named in the text — name them where the triangle is described (T: start of the bend, P: where the ray hits).
 
 ## Checked
-- Delta only: common-mistake feedback added; values match the slips named (surface angle, cosine, air as second material, diameter for radius).
-- L2-02 answer now rounds the minimum index up and says why.
-- The kilometre-conversion option feedback now names the actual slip.
-- L3-05 answer line states R_min clearly.
-- Language checked: en. Hash 18bb00d5353cc70d at start and end.
+- Delta: 75° and 1,420 recomputed with mistake values; solutions follow.
+- Acceptance angle: shown 17,3° with the rounding-down reason; check range excludes 17,4°.
+- Bent-fibre figure sits after the principle, in the solution only, legible at 360 px.
+- Language checked: en. Hash unchanged at start and end.

@@ -248,9 +248,9 @@ def pick_ulos():
 
 def hero():
     """Opening illustration: a radiocarbon laboratory. A piece of old wood is the sample; its ions fly through a vacuum
-    tube between the poles of a large electromagnet and split into two beams that hit two spots on a detector."""
+    tube past the pole of a large electromagnet and split into two beams that hit two spots on a detector."""
     f = H.hero("fy72-hero", "Kuvitus: radiohiililaboratorio. Pöydällä on vanha puunpala näytteenä. Sen hiili-ioneista syntyvä säde "
-               "kulkee tyhjiöputkessa suuren sähkömagneetin napojen välistä, kaartuu ja jakautuu kahdeksi säteeksi, jotka osuvat "
+               "kulkee tyhjiöputkessa suuren sähkömagneetin navan editse, kaartuu kentässä ja jakautuu kahdeksi säteeksi, jotka osuvat "
                "ilmaisimen kahteen eri kohtaan. Näytöllä näkyy kaksi eri korkuista piikkiä.")
     f.rect(0, 0, 1200, 600, PAPER)
     # the bench low in the picture, so the apparatus fills the height and reads at tile size (audit 2026-11-11)
@@ -271,20 +271,19 @@ def hero():
     f.circle(265, yc, 22, IRON, INK, 3)
     f.rect(330, yc - 22, 180, 44, GLASS, INK, 3, 6)
     f.path(f"M265,{yc} H500", stroke=BEAM, w=14, extra='stroke-linecap="round" stroke-opacity="0.85"')
-    # the electromagnet: an iron yoke behind, pole pieces with copper coils above and below the gap
-    f.rect(500, 118, 300, yb - 118, METAL_EDGE, INK, 3, 10)
-    f.rect(510, 128, 280, 42, IRON, INK, 3, 6)
-    f.rect(510, yb - 44, 280, 34, IRON, INK, 3, 6)
-    for y0 in (172, yc + 48):
-        f.rect(520, y0, 260, 90 if y0 == 172 else yb - 48 - y0, H.grad(f, f"fy72h-coil{y0}", COPPER, "#8a5f22"), INK, 3, 10)
-        for x in range(538, 780, 22): f.line(x, y0 + 4, x, y0 + (86 if y0 == 172 else yb - 52 - y0), "#8a5f22", 2)
-    f.rect(510, yc - 46, 280, 92, GLASS, INK, 3, 10)          # the gap between the poles with the beam tube in it
-    f.path(f"M500,{yc} C600,{yc} 700,{yc - 6} 770,{yc - 30}", stroke=WHITE, w=34, extra='stroke-linecap="round"')
-    f.path(f"M500,{yc} C600,{yc} 700,{yc - 6} 770,{yc - 30}", stroke=BEAM, w=14, extra='stroke-linecap="round" stroke-opacity="0.85"')
-    # two beams leaving the magnet towards the detector, the lighter one bent more
-    f.path(f"M800,{yc - 46} C840,{yc - 74} 872,{yc - 120} 902,{yc - 178}", stroke=GLASS, w=44, extra='stroke-linecap="round"')
-    f.path(f"M772,{yc - 31} C835,{yc - 66} 870,{yc - 120} 902,{yc - 178}", stroke=BEAM, w=12, extra='stroke-linecap="round"')
-    f.path(f"M772,{yc - 27} C845,{yc - 50} 900,{yc - 74} 942,{yc - 96}", stroke=BEAM, w=8, extra='stroke-linecap="round" stroke-opacity="0.8"')
+    # the electromagnet: one large pole seen head-on behind the tube (iron face inside a copper coil), so the field is
+    # perpendicular to the picture (into the page for these positive ions) and the beam bends in the picture's plane
+    f.rect(590, 410, 100, yb - 410, METAL_EDGE, INK, 3)
+    f.rect(456, 124, 368, 300, H.grad(f, "fy72h-coil", COPPER, "#8a5f22"), INK, 3, 70)
+    for d in (12, 24): f.rect(456 + d, 124 + d, 368 - 2 * d, 300 - 2 * d, "none", "#8a5f22", 2, 70 - d)
+    f.rect(500, 164, 280, 220, IRON, INK, 3, 34)
+    # the paths bend only over the pole (x 500…780): circular arcs (radii 482 and 921, the ratio exaggerated), then straight
+    light = f"M500,{yc} A482,482 0 0 0 780,222 L904,134"
+    heavy = f"M500,{yc} A921,921 0 0 0 780,268 L944,216"
+    for d in (light, heavy): f.path(d, stroke=GLASS, w=38, extra='stroke-linecap="round"')
+    f.path(light, stroke=BEAM, w=12, extra='stroke-linecap="round"')
+    f.path(heavy, stroke=BEAM, w=8, extra='stroke-linecap="round" stroke-opacity="0.8"')
+    f.path(f"M490,{yc} H502", stroke=BEAM, w=14, extra='stroke-opacity="0.85"')
     # detector plate with two glowing spots, on a slim post
     f.rect(958, 290, 24, yb - 290, METAL_EDGE, INK, 3, 4)
     f.path("M870,110 L966,80 L1030,280 L934,310 Z", METAL_EDGE, INK, 3)
@@ -364,10 +363,74 @@ def opt_radius_quad():
     return _opt_radius("fy72-opt-quad", _RADIUS + "jonka säde on nelinkertainen, 4r.", 4)
 
 
+# --- teoriakuvat (docs/audits/2026-12-23-teoriakuvat/FY7) ---
+def head(f, x, y, ang, color, s=12):
+    """Nuolenpää kulmaan ang (asteina, 0 = oikealle, 90 = ylös)."""
+    a = math.radians(ang); u = (math.cos(a), -math.sin(a)); p = (-u[1], u[0])
+    tip = (x + u[0] * s, y + u[1] * s)
+    b1 = (x - u[0] * s + p[0] * s * .8, y - u[1] * s + p[1] * s * .8)
+    b2 = (x - u[0] * s - p[0] * s * .8, y - u[1] * s - p[1] * s * .8)
+    f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in (tip, b1, b2)) + " Z", color)
+
+
+def syklotroni():
+    """Positiivinen hiukkanen, B paperista ulos → v × B kääntää myötäpäivään. Raossa E kiihdyttää; säde r_n = r_1·√n."""
+    r1, g, cx, cy, Rd = 50.0, 40.0, 300.0, 300.0, 196.0
+    rs = [r1 * math.sqrt(k) for k in range(1, 7)]
+    ys = [0.0]
+    for k, r in enumerate(rs): ys.append(ys[-1] + (2 * r if k % 2 == 0 else -2 * r))
+    shift = cy - (min(ys) + max(ys)) / 2
+    ys = [y + shift for y in ys]
+    f = Fig("fy72-syklotroni", 620, "Periaatekuva ylhäältä, ei mittakaavassa. Kaksi puoliympyrän muotoista D-elektrodia, joiden "
+            "välissä on rako. Magneettikenttä osoittaa paperista ulos. Positiivinen hiukkanen lähtee raon vasemmasta reunasta läheltä keskustaa ja kiertää "
+            "myötäpäivään puoliympyrä kerrallaan: oikeassa D:ssä ylhäältä alas, vasemmassa alhaalta ylös. Jokaisella raon "
+            "ylityksellä sähkökenttä kasvattaa sen vauhtia, joten puoliympyrän säde kasvaa. Raon sähkökentän suunta vaihtuu "
+            "puolen kierroksen välein; kuvassa kenttä osoittaa oikealle.")
+    xl, xr = cx - g / 2, cx + g / 2
+    for x, sweep in ((xr, 1), (xl, 0)):
+        f.path(f"M{n(x)},{n(cy - Rd)} A{Rd:g},{Rd:g} 0 0 {sweep} {n(x)},{n(cy + Rd)} Z", "#eef0f2", IRON, 3)
+    for x in (cx - 160, cx - 80, cx + 80, cx + 160):
+        for y in (cy - 80, cy + 40, cy + 120):
+            if math.hypot(x - cx, y - cy) < Rd - 12:
+                f.circle(x, y, 8, WHITE, MUTED, 2); f.circle(x, y, 3, MUTED)
+    f.arrow(xl + 2, cy - 160, xr - 2, cy - 160, BEAM, 3.5, 13)
+    f.arrow(xl + 2, cy + 160, xr - 2, cy + 160, BEAM, 3.5, 13)
+    # rata: vuorotellen rako ja puoliympyrä
+    x = xl
+    pts_path = f"M{n(xl)},{n(ys[0])}"
+    for k, r in enumerate(rs):
+        a, b = (xl, xr) if k % 2 == 0 else (xr, xl)
+        pts_path += f" L{n(b)},{n(ys[k])} A{r:.1f},{r:.1f} 0 0 1 {n(b)},{n(ys[k + 1])}"
+    pts_path += f" L{n(xr)},{n(ys[6])}"
+    f.path(pts_path, "none", HOT, 3.5)
+    head(f, xr - 8, ys[6], 0, HOT, 11)
+    for k in (0, 2, 4):
+        head(f, xr + rs[k], (ys[k] + ys[k + 1]) / 2, 270, HOT, 12)
+    for k in (1, 3, 5):
+        head(f, xl - rs[k], (ys[k] + ys[k + 1]) / 2, 90, HOT, 12)
+    f.circle(xl, ys[0], 10, HOT, INK, 2)
+    f.line(xl - 5, ys[0], xl + 5, ys[0], WHITE, 3); f.line(xl, ys[0] - 5, xl, ys[0] + 5, WHITE, 3)
+    # vaihtojännite
+    f.line(cx - 80, cy + Rd * math.cos(math.asin((80 - g / 2) / Rd)), cx - 80, 550, INK, 3)
+    f.line(cx + 80, cy + Rd * math.cos(math.asin((80 - g / 2) / Rd)), cx + 80, 550, INK, 3)
+    f.line(cx - 80, 550, cx - 26, 550, INK, 3); f.line(cx + 26, 550, cx + 80, 550, INK, 3)
+    f.circle(cx, 550, 26, WHITE, INK, 3)
+    f.path(f"M{n(cx - 15)},550 q8,-16 15,0 t15,0", "none", INK, 3)
+    f.tex(cx, 600, r"\text{vaihtojännite}", "middle")
+    f.tex(cx, 30, r"\overline{E}\ \text{raossa vaihtaa suuntaa}", "middle", BEAM)
+    f.line(cx, 46, cx, cy - 168, BEAM, 1.5)
+    f.tex(104, 72, r"\text{D-elektrodi}", "middle")
+    f.circle(470, 72, 9, WHITE, MUTED, 2); f.circle(470, 72, 3.5, MUTED)
+    f.tex(486, 72, r"\overline{B}\ \text{ulos}", "start", MUTED)
+    f.tex(xl - 6, ys[0] + 30, r"q > 0", "end", HOT)
+    return f.svg()
+
+
 FIGURES = {"opt-radius-half": opt_radius_half, "opt-radius-same": opt_radius_same, "opt-radius-double": opt_radius_double, "opt-radius-quad": opt_radius_quad,
            "hero": hero, "force-dir": force_dir, "circle-path": circle_path, "r-graph": r_graph, "spectrometer": spectrometer,
            "track-sign": track_sign, "pick-vasen": pick_vasen, "pick-oikea": pick_oikea, "pick-ylos": pick_ylos,
-           "pick-ulos": pick_ulos, "r-points": r_points}
+           "pick-ulos": pick_ulos, "r-points": r_points,
+           "syklotroni": syklotroni}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "opt-radius-half": "safe: one option of Ennuste 2 (radius halves), no verdict",
@@ -384,4 +447,5 @@ REUSE = {
     "pick-oikea": "safe: a wrong option of task fy7-2-L2-08 (the force on an electron drawn as for a positive charge)",
     "pick-ylos": "safe: a wrong option of task fy7-2-L2-08 (the magnetic force drawn along the velocity)",
     "pick-ulos": "safe: a wrong option of task fy7-2-L2-08 (the magnetic force drawn out of the page, along the field)",
+    "syklotroni": "reveals: in a cyclotron the radius of the half circles grows as the gap field speeds the particle up",
 }
