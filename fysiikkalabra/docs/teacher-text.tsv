@@ -451,3 +451,6 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy7-7	content/fi/FY7/fy7-7/exercises/exercises.json	592c47350e81e625	7b2c57f10bea5cdf	B 819, docs/hyvaksynnat.md
 2026-12-23	en	fy7-7	content/en/FY7/fy7-7/exercises/exercises.json	48e521791db9bd92	03793fdc0910dad6	B 819, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy7-7	content/fi-easy/FY7/fy7-7/exercises/exercises.json	0eb8b97614844d30	5f5d2f7a08b834ef	B 819, docs/hyvaksynnat.md
+2026-12-23	fi	fy7-2	content/fi/FY7/fy7-2/exercises/exercises.json	d95914c395a2c398	0727346942ca2771	B 801, docs/hyvaksynnat.md
+2026-12-23	en	fy7-2	content/en/FY7/fy7-2/exercises/exercises.json	fe02b1645d6917f7	5fc0bd54ce294b0b	B 801, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy7-2	content/fi-easy/FY7/fy7-2/exercises/exercises.json	084e58db7a87bc24	1c7a0fd90f787f8b	B 801, docs/hyvaksynnat.md
