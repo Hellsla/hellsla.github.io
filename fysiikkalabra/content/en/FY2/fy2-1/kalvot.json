@@ -13,7 +13,7 @@
    "keys": [
     "Seven **forms of energy**",
     "In an isolated system energy is **conserved**: $E_\\text{initial} = E_\\text{final}$",
-    "Friction turns mechanical energy into **thermal energy**"
+    "What does friction do to energy?"
    ],
    "notes": "Ask before you start: in which forms have you met energy? Collect the answers on the board."
   },
@@ -323,7 +323,8 @@
      "math": "E_\\text{thermal} = 840\\,\\text{J} - 720\\,\\text{J} = {n:ex_loss:2}\\,\\text{J}"
     },
     {
-     "answer": "$E_\\text{thermal} = {n:ex_loss:2}\\,\\text{J}$"
+     "answer": "$E_\\text{thermal} = {n:ex_loss:2}\\,\\text{J}$",
+     "f": "v"
     }
    ],
    "right": [
@@ -383,7 +384,8 @@
      "h": "a) At the highest point the ball is momentarily still"
     },
     {
-     "p": "$E_\\text{k} = 0$ because the speed is zero."
+     "p": "$E_\\text{k} = 0$ because the speed is zero.",
+     "f": "a"
     },
     {
      "h": "b) Energy is conserved"
@@ -393,7 +395,8 @@
      "main": true
     },
     {
-     "math": "E_\\text{thermal} = 12.0\\,\\text{J} - 11.2\\,\\text{J} = {n:throw_loss:1}\\,\\text{J}"
+     "math": "E_\\text{thermal} = 12.0\\,\\text{J} - 11.2\\,\\text{J} = {n:throw_loss:1}\\,\\text{J}",
+     "f": "b"
     },
     {
      "answer": "a) $0\\,\\text{J}$, b) ${n:throw_loss:1}\\,\\text{J}$"

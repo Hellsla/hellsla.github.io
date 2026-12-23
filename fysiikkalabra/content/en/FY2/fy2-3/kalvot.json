@@ -348,7 +348,8 @@
     },
     {
      "math": "E = P\\,t = 0.900\\,\\text{kW} \\cdot {n:c_t:2}\\,\\text{h} = {n:c_E:2}\\,\\text{kWh}",
-     "main": true
+     "main": true,
+     "f": "a"
     },
     {
      "h": "b) The cost is energy times unit price"

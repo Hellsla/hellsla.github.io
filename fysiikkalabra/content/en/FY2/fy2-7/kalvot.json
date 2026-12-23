@@ -250,8 +250,7 @@
    "title": "Does the energy that goes into losses disappear?",
    "left": [
     {
-     "p": "No, it does not.",
-     "f": false
+     "p": "No, it does not."
     },
     {
      "p": "In the conductors electrical energy turns into internal energy, which is transferred to the surroundings as heat."
@@ -347,10 +346,12 @@
      "main": true
     },
     {
-     "math": "E_\\text{arrived} = 0.910 \\cdot 245\\,\\text{MWh} \\approx {n:pe:3}\\,\\text{MWh}"
+     "math": "E_\\text{arrived} = 0.910 \\cdot 245\\,\\text{MWh} \\approx {n:pe:3}\\,\\text{MWh}",
+     "f": "a"
     },
     {
-     "math": "E_\\text{loss} = E_\\text{sent} - E_\\text{arrived} \\approx {n:ha:2}\\,\\text{MWh}"
+     "math": "E_\\text{loss} = E_\\text{sent} - E_\\text{arrived} \\approx {n:ha:2}\\,\\text{MWh}",
+     "f": "b"
     },
     {
      "answer": "arrived ${n:pe:3}\\,\\text{MWh}$, loss ${n:ha:2}\\,\\text{MWh}$"
@@ -411,13 +412,15 @@
     },
     {
      "math": "E_\\text{sent} = \\frac{E_\\text{arrived}}{\\eta} = \\frac{410\\,\\text{MWh}}{0.880} \\approx {n:lh:3}\\,\\text{MWh}",
-     "main": true
+     "main": true,
+     "f": "a"
     },
     {
      "h": "b) Loss power"
     },
     {
-     "math": "P_\\text{loss} = \\frac{E_\\text{sent} - E_\\text{arrived}}{t} = \\frac{{n:hv:3}\\,\\text{MWh}}{168\\,\\text{h}} \\approx {n:pw:3}\\,\\text{MW}"
+     "math": "P_\\text{loss} = \\frac{E_\\text{sent} - E_\\text{arrived}}{t} = \\frac{{n:hv:3}\\,\\text{MWh}}{168\\,\\text{h}} \\approx {n:pw:3}\\,\\text{MW}",
+     "f": "b"
     },
     {
      "answer": "a) ${n:lh:3}\\,\\text{MWh}$, b) ${n:pw:3}\\,\\text{MW}$"

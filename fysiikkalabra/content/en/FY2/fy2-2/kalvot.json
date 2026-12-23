@@ -10,7 +10,7 @@
    "type": "title",
    "id": "otsikko",
    "eyebrow": "FY2 · chapter 2",
-   "fig": "fy2-2/hero",
+   "fig": "kalvo/title",
    "keys": [
     "Energy **is transformed** in a chain, step by step",
     "The unit **joule** and its prefixes",
@@ -185,7 +185,7 @@
    "id": "tikkaat",
    "title": "Orders of magnitude of energy: climb the ladder",
    "poster": "kalvo/ladder",
-   "notes": "First find a day's food and a litre of petrol: how many times larger is one? Then an hour of sunlight and a year of human energy use."
+   "notes": "First find a day's food and a litre of petrol: how many times larger is one?"
   },
   {
    "type": "ennusta",
@@ -219,7 +219,8 @@
      "fig": "kalvo/sun",
      "f": false
     }
-   ]
+   ],
+   "notes": "In the simulation: compare an hour of sunlight with humankind's use in a year."
   },
   {
    "type": "esimerkki",
@@ -267,7 +268,8 @@
      "main": true
     },
     {
-     "math": "E_\\text{thermal} = 450\\,\\text{kJ} - 110\\,\\text{kJ} = {n:banana_heat:2}\\,\\text{kJ}"
+     "math": "E_\\text{thermal} = 450\\,\\text{kJ} - 110\\,\\text{kJ} = {n:banana_heat:2}\\,\\text{kJ}",
+     "f": "v"
     },
     {
      "answer": "${n:banana_heat:2}\\,\\text{kJ}$ turns into thermal energy."
@@ -332,7 +334,8 @@
      "h": "b) Energy is conserved"
     },
     {
-     "math": "E_\\text{thermal} = E_\\text{canister} - E_\\text{water} = 11.0\\,\\text{MJ} - 4.4\\,\\text{MJ} = {n:heat:2}\\,\\text{MJ}"
+     "math": "E_\\text{thermal} = E_\\text{canister} - E_\\text{water} = 11.0\\,\\text{MJ} - 4.4\\,\\text{MJ} = {n:heat:2}\\,\\text{MJ}",
+     "f": "b"
     },
     {
      "answer": "a) ${n:cups:2}$ full cupfuls, b) ${n:heat:2}\\,\\text{MJ}$"
@@ -357,7 +360,8 @@
      "f": false
     },
     {
-     "p": "No. It **changes form**, and much of it ends up as heat in the surroundings, where it is not easy to get back."
+     "p": "No. It **changes form**, and much of it ends up as heat in the surroundings, where it is not easy to get back.",
+     "f": "v"
     },
     {
      "p": "Next: how fast energy is used, that is, **power**."

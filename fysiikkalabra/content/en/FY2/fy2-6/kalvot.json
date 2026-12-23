@@ -377,7 +377,8 @@
      "math": "\\frac{P_\\text{avg}}{P_\\text{nom}} = \\frac{{n:pk:4}\\,\\text{kW}}{5000\\,\\text{kW}} = {n:os:2}"
     },
     {
-     "answer": "$P_\\text{avg} \\approx 1.6\\,\\text{MW}$, share $32\\,\\%$"
+     "answer": "$P_\\text{avg} \\approx 1.6\\,\\text{MW}$, share $32\\,\\%$",
+     "f": "v"
     }
    ],
    "right": [
@@ -431,7 +432,8 @@
     },
     {
      "math": "P_\\text{avg} = \\frac{E}{t} = \\frac{1.9 \\cdot 10^{3}\\,\\text{MWh}}{8760\\,\\text{h}} = {n:sk:3}\\,\\text{MW}",
-     "main": true
+     "main": true,
+     "f": "a"
     },
     {
      "math": "\\frac{P_\\text{avg}}{P_\\text{nom}} = \\frac{{n:sk:3}\\,\\text{MW}}{2.0\\,\\text{MW}} = {n:so:2}"
