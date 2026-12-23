@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="232" viewBox="136 0 232 338" role="img" aria-label="Voimakuvio, nuolet mittakaavassa: paino G keskipisteestä alas; ilmanvastus Fv ylös; nopeus alas; kiihtyvyys ylös." style="width:162px;max-width:100%;font-size:24px" class="zoomable">
+  <rect x="240" y="186" width="120" height="70" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="300" y1="221" x2="300" y2="274" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M300,291 L292,273 L308,273 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="283.5" y="300.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <line x1="300" y1="186" x2="300" y2="24.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M300,7.5 L308,25.5 L292,25.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="301.5" y="46.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\text{v}}$</div></foreignObject>
+  <line x1="200.5" y1="193" x2="200.5" y2="247" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M194,236 L200.5,249 L207,236" fill="none" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="184" y="258.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\overline{v}$</div></foreignObject>
+  <line x1="160.5" y1="249" x2="160.5" y2="195" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M167,206 L160.5,193 L154,206" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="144" y="154.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{a}$</div></foreignObject>
+</svg>

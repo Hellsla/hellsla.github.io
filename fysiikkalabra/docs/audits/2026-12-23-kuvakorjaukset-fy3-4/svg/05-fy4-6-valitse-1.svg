@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" data-fig="fy4-6/valitse-a" viewBox="0 0 300 300" role="img" aria-label="Laatikon voimakuvio, laatikko suorakulmiona kallistettuna rinteen suuntaisesti. Paino G keskipisteestä suoraan alas, tukivoima N alapinnasta kohtisuoraan pintaa vastaan ulospäin ja kitkavoima alapinnan ylemmästä kulmasta rinnettä ylös." style="max-width:100%;font-size:24px">
+  <image href="../kuvatiedostot/fy4-6-valitse-a.webp" x="0.6" y="0" width="298.5" height="298.5" preserveAspectRatio="none"/>
+  <foreignObject x="119.5" y="235.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+  <foreignObject x="113.5" y="59.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <foreignObject x="236.5" y="112" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_{\mu}$</div></foreignObject>
+</svg>

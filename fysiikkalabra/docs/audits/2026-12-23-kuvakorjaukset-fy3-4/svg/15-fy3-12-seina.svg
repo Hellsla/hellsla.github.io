@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" data-fig="fy3-12/pick-wall-net" viewBox="0 0 300 230" role="img" aria-label="Vaihtoehto: kaavakuva seinän poikkileikkauksesta. Vasemmalla sisällä on 21 °C ja oikealla ulkona -15 °C. Yksi paksu oranssi nuoli kulkee umpinaisen seinän läpi sisältä ulos." style="max-width:100%;font-size:26px">
+  <rect x="15" y="55" width="100" height="140" fill="#ffc078" fill-opacity="0.3"/>
+  <rect x="185" y="55" width="100" height="140" fill="#d0e6fb" fill-opacity="0.6"/>
+  <rect x="115" y="55" width="70" height="140" fill="#d9b26a" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="34" y="14.5" width="62" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$21\,{}^\circ\text{C}$</div></foreignObject>
+  <foreignObject x="197" y="14.5" width="76" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$-15\,{}^\circ\text{C}$</div></foreignObject>
+  <line x1="28" y1="125" x2="249" y2="125" stroke="#e8590c" stroke-width="7" stroke-linecap="butt"/>
+  <path d="M272,125 L248,136 L248,114 Z" fill="#e8590c" stroke-linejoin="round"/>
+</svg>

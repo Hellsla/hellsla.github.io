@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" data-fig="fy4-13/vaunut" viewBox="0 0 510 620" role="img" aria-label="Kolmen vaunun voimakuviot allekkain samassa mittakaavassa, vaunu suorakulmiona, liike oikealle. Vaunu 1: veturin voima F = 27 kN oikealle ja kytkimen voima K12 = 15 kN vasemmalle. Vaunu 2: K12 = 15 kN oikealle, yhtä pitkänä kuin vaunussa 1, ja K23 = 6 kN vasemmalle. Vaunu 3: K23 = 6 kN oikealle, yhtä pitkänä kuin vaunussa 2. Jokaisessa vaunussa paino alas ja tukivoima ylös kumoavat toisensa; pystysuorat nuolet on piirretty lyhennettyinä. Kiihtyvyys 0,50 metriä sekunnissa toiseen oikealle." style="max-width:100%;font-size:26px" class="zoomable">
+  <foreignObject x="8" y="0.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$\text{vaunu 1}$</div></foreignObject>
+  <line x1="136" y1="111" x2="316" y2="111" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
+  <line x1="136" y1="111" x2="126" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="152" y1="111" x2="142" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="168" y1="111" x2="158" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="184" y1="111" x2="174" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="200" y1="111" x2="190" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="216" y1="111" x2="206" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="232" y1="111" x2="222" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="111" x2="238" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="264" y1="111" x2="254" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="280" y1="111" x2="270" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="296" y1="111" x2="286" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="312" y1="111" x2="302" y2="123" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="170" y="53" width="112" height="58" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="226" y1="82" x2="226" y2="155" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M226,172 L218,154 L234,154 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="175.5" y="162.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}_1$</div></foreignObject>
+  <line x1="252" y1="111" x2="252" y2="38" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M252,21 L260,39 L244,39 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="258.5" y="-0.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="282" y1="82" x2="400" y2="82" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M417,82 L399,90 L399,74 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="421.5" y="64.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{F}$</div></foreignObject>
+  <line x1="170" y1="82" x2="112" y2="82" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M95,82 L113,74 L113,90 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="36" y="64.5" width="62" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{K}_{12}$</div></foreignObject>
+  <line x1="424" y1="16" x2="472" y2="16" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M461,22.5 L474,16 L461,9.5" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="478.5" y="-3.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="8" y="206.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$\text{vaunu 2}$</div></foreignObject>
+  <line x1="136" y1="317" x2="316" y2="317" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
+  <line x1="136" y1="317" x2="126" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="152" y1="317" x2="142" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="168" y1="317" x2="158" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="184" y1="317" x2="174" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="200" y1="317" x2="190" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="216" y1="317" x2="206" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="232" y1="317" x2="222" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="317" x2="238" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="264" y1="317" x2="254" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="280" y1="317" x2="270" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="296" y1="317" x2="286" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="312" y1="317" x2="302" y2="329" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="170" y="259" width="112" height="58" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="226" y1="288" x2="226" y2="349" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M226,366 L218,348 L234,348 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="175.5" y="356.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}_2$</div></foreignObject>
+  <line x1="252" y1="317" x2="252" y2="256" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M252,239 L260,257 L244,257 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="258.5" y="217.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="282" y1="288" x2="340" y2="288" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M357,288 L339,296 L339,280 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="354" y="270.5" width="62" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{K}_{12}$</div></foreignObject>
+  <line x1="170" y1="288" x2="157" y2="288" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M140,288 L158,280 L158,296 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="81" y="270.5" width="62" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{K}_{23}$</div></foreignObject>
+  <line x1="424" y1="222" x2="472" y2="222" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M461,228.5 L474,222 L461,215.5" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="478.5" y="202.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#e8590c">$\overline{a}$</div></foreignObject>
+  <foreignObject x="8" y="412.5" width="89" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#6b7480">$\text{vaunu 3}$</div></foreignObject>
+  <line x1="136" y1="523" x2="316" y2="523" stroke="#1f2933" stroke-width="3" stroke-linecap="round"/>
+  <line x1="136" y1="523" x2="126" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="152" y1="523" x2="142" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="168" y1="523" x2="158" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="184" y1="523" x2="174" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="200" y1="523" x2="190" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="216" y1="523" x2="206" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="232" y1="523" x2="222" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="248" y1="523" x2="238" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="264" y1="523" x2="254" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="280" y1="523" x2="270" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="296" y1="523" x2="286" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="312" y1="523" x2="302" y2="535" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="170" y="465" width="112" height="58" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="226" y1="494" x2="226" y2="545" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M226,562 L218,544 L234,544 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="175.5" y="552.5" width="49" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{G}_3$</div></foreignObject>
+  <line x1="252" y1="523" x2="252" y2="472" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M252,455 L260,473 L244,473 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="258.5" y="433.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <line x1="282" y1="494" x2="295" y2="494" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M312,494 L294,502 L294,486 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="309" y="476.5" width="62" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#c92a2a">$\overline{K}_{23}$</div></foreignObject>
+  <line x1="424" y1="428" x2="472" y2="428" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M461,434.5 L474,428 L461,421.5" fill="none" stroke="#e8590c" stroke-width="2.5" stroke-linejoin="round"/>
+  <foreignObject x="478.5" y="408.5" width="35" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#e8590c">$\overline{a}$</div></foreignObject>
+</svg>
