@@ -610,7 +610,7 @@
    "id": "challenge",
    "title": "Engineering challenge: pass the test",
    "text": [
-    "Your build is a prototype. Now it must pass a test that a person other than you could repeat. You choose the test from the table, run it five times and record every try. Then you cause one fault on purpose, for example by moving one wire, and let your partner find it with the checklist. The aim is that you can show the system works and can fix it when it does not."
+    "Your build is a prototype. Now it must pass a test that a person other than you could repeat. You choose the test from the table, run it five times and record every try. Then your partner causes one fault on purpose, with the power off, by pulling out one end of one wire, and you find it with the checklist. The aim is that you can show the system works and can fix it when it does not."
    ]
   },
   {
@@ -649,7 +649,7 @@
    "items": [
     "Write the test and the pass criterion in your test log before you run it.",
     "Run the test five times and write what you got each time.",
-    "Your partner moves one wire (or changes one number in the sheet) without telling you. Find the fault with the checklist and write what you checked, in order.",
+    "Disconnect the power. Your partner pulls out one end of one wire and leaves it free, without telling you which one (or changes one number in the sheet). Your partner never moves a wire to another pin. Then connect the power, find the fault with the checklist and write what you checked, in order. Disconnect the power again before you put the wire back.",
     "Write one sentence with the frame “I changed … because … Now …”."
    ],
    "lead": "The test is short. Take your time with the log.",

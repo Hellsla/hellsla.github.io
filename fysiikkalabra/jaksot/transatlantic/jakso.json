@@ -1631,7 +1631,7 @@
           "items": [
             "A transparent box or container with a lid, as the greenhouse. A small plant or a pot of seeds is optional.",
             "A temperature sensor and a light sensor with a board that logs the readings, as in Lesson 5. With no board, one thermometer and a paper log sheet.",
-            "For the rule: a small fan and a driver for it, or an LED as a stand-in that tests only the logic of your program (an LED cannot change the temperature). Use batteries, a USB power bank or a computer port only, never mains electricity.",
+            "For the rule: a small fan and a driver for it (a small circuit, for example a transistor or motor-driver module, that lets the board switch the fan on and off; never connect a fan straight to a board pin, because it takes more current than the pin can give), or an LED as a stand-in that tests only the logic of your program (an LED cannot change the temperature). Ask your teacher to check the wiring before you connect power. Use batteries, a USB power bank or a computer port only, never mains electricity.",
             "A place with daylight, for example a window sill, and a watch or timer.",
             "A source for the temperature range of the plant that you choose: a growing guide or a seed packet."
           ]
