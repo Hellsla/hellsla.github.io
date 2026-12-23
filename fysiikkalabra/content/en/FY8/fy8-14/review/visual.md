@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 75c7f25401f27e18
+CONTENT-HASH: 1df8e8ce2166a8e6
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390 canvas — the y-axis tick "−15" sits on the detector ring, so its minus sign is faint (not from this delta) — shift the image panel and its ticks a few px right.
-- [Minor] lang sims.fy8-14.lukemat, two tumours — the share now counts lines through either tumour; "lines through the tumour" could say "lines through a tumour".
-- [Minor] lesson.md, after the layered-attenuation formula — "the radiation entering the beam" is awkward (not from this delta) — "the radiation that enters".
+- [Minor] sim readout (sim-390, sim-1280) — "Coincidences N = …" still appears both as the slider label and as the first readout line; drop one.
+- [Minor] sim canvas (sim-390) — the "y (cm)" tick label "-15" is partly cut at the left edge of the image panel at 390 px in the "after" version; check the left margin of the axis label.
+- [Minor] fig rontgen — carried over from the earlier round: the bone shadow in the detector strip is dark while the text calls bone light; add "(negative)" to the caption or aria-label.
 
 ## Checked
-- Delta: share of lines counted for both tumours, americium half-life 433 a, PET ratio 150 000–300 000.
-- fy8-14-sim-390, sim-t100-390, sim-t100-1280: controls and readout intact, units LaTeX, nothing overflows. The captures show one tumour only; the two-tumour change alters a number, not the layout.
-- theory-1280: the smoke-detector paragraph and the PET ratio sentence render cleanly with the range dash and thin-space thousands.
-- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
+- Delta: the only text change is the feedback in inquiry.json (the "about a third of the segments" sentence). It now reads "when $N$ was $200$, $32\,\%$". The number and unit are LaTeX, the grammar is fine and the 32 % matches the readout of 33 % in sim-t100-1280. I read it from the diff and did not open its open-state capture.
+- fy8-14-ennen-jalkeen.png (360/390/1280 px, all five sim states, before and after): the new rendering (glass-like ring, shadow, soft background) keeps the ring, body, tumour, lines, heat-map and axis labels legible. The colours stay in the palette and the "before" and "after" labels are identical.
+- fy8-14-sim-t100-390.png and fy8-14-sim-t100-1280.png (running sim with controls and readout): nothing clipped or overlapping, and controls and readout unchanged.
+- I did not open the other captures (figures, example, exercises). The delta does not touch them, and the layout checks in the packet are clean.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English text) 4 · accessibility 4

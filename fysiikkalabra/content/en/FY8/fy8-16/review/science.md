@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f36b7d3e42b7a5ea
+CONTENT-HASH: 981e0559e723dc36
 
 ## Blocking
 
 ## Polish
-- lessons/FY8/fy8-16/lesson-answers.py:29 — the `fit-H0` comment says 69,7; the least-squares value is 69,8, as the text says — correct the comment.
+- lesson.md:141 (figure `alkuaineet` aria-label) and lesson.md:440 (summary) — still as in round 2: "the heavier ones form in neutron capture in supernovae and in neutron star collisions" leaves out slow neutron capture in giant stars — e.g. "mainly in neutron capture, for example in supernovae and neutron star collisions".
 
 ## Checked
-- Delta review: the supernova sentence and what it touches; earlier checks stand.
-- Supernova sentence: with iron in the core, fusion no longer produces the energy that keeps up the pressure against gravity, so the core collapses. The causality is right.
-- Neutron capture and beta minus decay as the origin of the elements heavier than iron, and about half by the slow process: right.
+- Delta: inquiry.json koe-1 `names.galaksi` display label "galaksi" -> "galaxy" (English page). The key `galaksi` is unchanged, so the experiment's adapter parameter and the simState keys are untouched; no number, symbol, option, feedback or model answer changed.
+- The rest of the lesson is as approved in round 2 (previous report: all numbers recomputed, figures to scale, sim model, koe-1 setup, assessment items).
+- Content hash 981e0559e723dc36 at start and end.

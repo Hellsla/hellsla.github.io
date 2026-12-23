@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4103bcf7fdf66aba
+CONTENT-HASH: 6cc9799097272169
+SCOPE: delta md-paragraphs,numbers,reflow,typography from 3ffb6533c2f17e18 base 64d4935
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Judged the delta: L1-05 half-life 432 a to 433 a in the task, solution and answers.py.
-- Task and solution agree: (1/2)^(100/433) = 0.852, A = 31.5 kBq, answer 32 kBq unchanged.
-- It matches the lesson's smoke-detector paragraph; level, wording and solution steps are otherwise unchanged.
+
+- Delta (work queue 8g): only the Kaava step of the model solutions changed; numbers, answers and tolerances are untouched.
+- Each Kaava now starts from the basic law (or the stated starting equation) and moves to the derived formula in symbols; the step is followable by a student who could not solve the task.
+- Symbolic simplification ends before the Sijoitus step; the Sijoitus rows use the last symbolic form.
+- Spot-checked the derived chains on disk (aligned blocks, one equation per row, each row following from the previous): no algebra or sign error found.
+- The remaining solution parts (Annettu, Kysytty, Periaate, Muunnokset, Vastaus, Järkevyys) and exercise levels are unchanged and still pass.
+- Hash matches the packet at start and end.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d760fea3cee7d4bb
+CONTENT-HASH: 0beca83eba46d7b9
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- lesson.md (figure alkuaineet) — both labels now say "tähdissä", which blurs the fusion/neutron-capture contrast. -> "jättiläistähdissä, supernovissa ja" (check the width).
+- lesson.md "Ensimmäiset ytimet" — two parentheses in a row "(vedystä litiumiin) (luku *Massavaje ja ytimen sidosenergia*)" read clumsily; fix: "...selvästi suurin kevyimmistä ytimistä, vedystä litiumiin (luku *Massavaje ja ytimen sidosenergia*)."
+- Earlier polish items (hook gives the 2,0 % regularity away; ennuste-1 option 2 wording; 1/H0 readout unexplained in koe-1; no timeline practice item) are not touched by this diff and still stand as optional.
 
 ## Checked
-- Red giants (slow neutron capture) are added consistently to the text, summary, figure label and figure description; the learning path stays clear.
-- Supernova paragraph: "pressure against gravity" explains the collapse better than before.
-- Exit-ticket criterion naming supernovae or neutron star collisions for gold remains correct.
-- Inquiry feedback: 365.25 days now matches the result $3.156\cdot10^7$ s.
-- The packet was a full-mode packet; I judged the git diff only, as instructed. The widened label fits inside the 600-unit viewBox by its coordinates; not checked in a capture.
+- Diff is wording only: "kevyimmät ytimet (vedystä litiumiin)" in the exit-ticket model answer and in the lesson text states the range of the comparison, so the claim about helium-4 is accurate and the student knows what "light" means.
+- The lesson text and the exit-ticket answer agree with each other; the qualifier adds no new concept or number, so the path, workload and staging are unchanged.
+- Finnish: "kevyimmistä" and "kevyimmät" are correct superlatives; the sentence in the exit ticket is plain and consistent.
+- The rest of the lesson stays as passed in the earlier review (predictions, koe-1, example stages, checks, exit ticket).

@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f4b6d790673c1a20
+CONTENT-HASH: be3eba8288924158
+SCOPE: delta added-exercise from c0d54568b62232f7 base 267855b7335a
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- fy8-9-L2-11, exercises.json — lisätyssä kaavassa $N$ on kaikkien kaliumatomien määrä, ratkaisussa K-40-ytimien, eikä $m$:ää selitetä. Nyt: ”Atomien lukumäärä saadaan massasta kuten kemiassa: $N = \tfrac{m}{M} N_\text{A}$. Kaavassa $M$ on moolimassa ja …”. Ehdotus: ”Kaliumatomien lukumäärä saadaan kaliumin massasta kuten kemiassa: $N_\text{K} = \tfrac{m}{M} N_\text{A}$. Kaavassa $m$ on kaliumin massa, $M$ sen moolimassa ja …”.
-- fy8-9-L3-04, solutions.md:396 — tarkkuus jää perustelematta. Nyt: ”**Vastaus:** noin $2{,}7\,\text{d}$.” Ehdotus: ”**Vastaus:** noin $2{,}7\,\text{d}$. Kaksi merkitsevää numeroa riittää. Eri mittausparit antavat hieman eri tuloksen, koska hajoaminen on satunnaista.”
-- fy8-9-L2-08, solutions.md:308 — Nyt: ”… koska todellinen puoliintumisaika on $30{,}1\,\text{a}$ ja $30\,\text{a}$ on pyöristys.” Ehdotus: ”… koska $30\,\text{a}$ on pyöristys. Todellinen puoliintumisaika on $30{,}1\,\text{a}$. Laskussa $30\,\text{a}$ oletettiin kuitenkin tarkaksi.”
+- solutions.md fy8-9-L2-11 — three chained steps (moles, lambda, A) make this the longest level-2 estimate; acceptable, but fy8-9-L2-04 (mass of Co-60 to activity) uses the same N-from-mass step, so the set has two such tasks.
 
 ## Checked
-- Delta only: three table captions, the L2-11 formula sentence, the L3-04 answer and tolerance, two significant-figure sentences.
-- Shortened captions keep their meaning: the 10 s interval stays in the column header or caption.
-- L2-11: the given formula matches the lesson's N-from-mass paragraph, keeps level 2 and leaves the order of magnitude to the student; question last.
-- L3-04: 2,7 d with 7 % tolerance accepts careful readings of the last points (2,6–2,8 d); the solution still shows the calculation.
-- Hash the same at the start and the end.
+- Level 2: percentage to fraction, mass to nuclei count, years to seconds, A = lambda N; two ideas, no new theory; authentic context (K-40 in the body, about 4 kBq).
+- Recomputed N = 2,52e20, lambda = 1,76e-17 1/s, A = 4,4e3 Bq; all four distractors (0,0117 as factor, all atoms, years, 10^6 route) match their feedbacks. Percent handled in 1,17e-4.
+- Solution: Kaava symbolein, head estimate, exact calculation in aligned rows, factor 4,4 above 3 so 10^4, range check; followable.
+- Finnish and units correct; the question is last.

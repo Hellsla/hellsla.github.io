@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 7a7f77334940ce17
+CONTENT-HASH: b48d8b6e59446d85
 
 ## Blocking
+
 (none)
 
 ## Polish
-- inquiry.json calc — "kasvaimen keskipisteestä" for the line share reads as one tumour; with two tumours the share now counts lines near either, so "jommankumman kasvaimen" would say it.
-- The earlier Polish items stand.
+
+(none new; the Polish items of the earlier report stand)
 
 ## Checked
-- Judged the changes since the last PASS: Am-241 half-life 433 a, the photon energy ratio 150 000–300 000, and the sim.js share reading (any tumour).
-- The range matches visible photons of about 1.7–3.3 eV against 511 keV and supports the same point about rejecting scattered photons.
-- The share change affects only the two-tumour case. Predictions 1–2 and Koe use one tumour, so the quoted values (32 % at N = 200) and the refutation stay valid.
-- The reading now agrees with the distance reading, which already used the nearest tumour.
-- 433 a is consistent in the lesson and the exercise set; the "about 2 % in ten years" conclusion holds.
-- No answer is disclosed earlier; figures and activities are otherwise unchanged.
+
+- Diff: one feedback sentence in inquiry.json (ennuste-2, the option "Kymmeniä"): "kun N oli 10 ja 20, 30 % ja 20 %" became "kun N oli 200, 32 %".
+- The new figure matches the "noin kolmasosa" claim beside it and the sim's own readout (osuus about 33 % at N = 82), so the sentence is consistent with what the student sees.
+- The change tightens the argument: the earlier 20 % and 30 % at small N did not support "about a third", and the 200 value is one the experiment asks the student to record.
+- The feedback still names the evidence and repairs the misconception, and it does not disclose anything before the student commits.
+- Nothing else in the lesson was touched.

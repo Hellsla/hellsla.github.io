@@ -1,20 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 56f5359c28ab0c29
+CONTENT-HASH: 5917c15ffaa7284e
 
 ## Blocking
 
 ## Polish
-- lesson.md:190 — the new stopping-voltage paragraph illustrates with $E_\text{k,max} = 0{,}78\,\text{eV}$, the old worked-example value (now 0,70) — use 0,70 so the two agree.
-- lesson.md "stopping voltage" subsection — the photocell (cathode, anode, retarding voltage) is described in words only, and exercises L2-05, L3-04 and L3-05 rest on it — add a small labelled circuit figure beside the paragraph.
-- lesson.md worked example — still the same case as experiment 2 (405 nm, sodium), so the student has already seen the value — use another metal or wavelength.
-- lesson.md Ydinajatus — $W$ is given in eV before the unit is introduced at the end of the chapter — gloss it in one clause at first use.
+- inquiry.json (koe-2, ennuste-2) vs lesson.md Esimerkki — the worked example (405 nm, Na, 0,78 eV) repeats the koe-2 data and the figure value that the student has just measured; the example then confirms a known number. Fix: use another metal or wavelength (e.g. magnesium at 300 nm).
+- sim / koe-1–3 — the simulation shows E and E_k,max straight from the formulas, and n is a fixed 0,4·I; the experiments mostly confirm the program's arithmetic, not an emergent result. The `model` box says so and the tables are honest, so not blocking; if a later round adds anything, let n come from random hits (a count with noise) so that "twice as many" has to be read from data.
+- lesson.md "Ydinajatus" — W is given in eV before the eV is introduced ("esitellään luvun lopussa"). Move the Elektronivoltti subsection before the Planck paragraph or add a one-clause gloss at first use.
+- inquiry.json workload — two predictions, three experiments (one with its own numeric task), a conclusion, reflect, example, transfer, exercises and three checks is at the upper end of one lesson; the core path (ennuste-1, koe-1, koe-2, conclusion) is already optional-marked well; consider making koe-3's guess-first line a separate optional step.
+- lesson.md Pysähdy 1 — the "area of one atom" wave-model estimate is a strong argument (1,9 h) but its assumption is a modelling choice; one clause saying that the exact area does not matter (even ×10^6 gives seconds only at much brighter light, not immediate) would pre-empt a sharp student's objection.
 
 ## Checked
-- Scope: changes since the last PASS (work functions 2,36 / 3,66 / 4,34 eV, new stopping-voltage subsection, exit ticket, inquiry values) and their captures; unchanged parts stand on the earlier review.
-- Predictions, experiment feedback, conclusion and example use one set of values: hf 3,06 and 1,91 eV, Ek 0,70 eV, threshold 525 nm; no old 2,28 eV or 544 nm left.
-- Koe 3 can still locate the threshold: electrons at 520 nm, none at 530 nm, calculation 525 nm.
-- Stop-and-think with rounded 2,4 eV gives 0,6 and 3,6 eV; the conclusion (more than fivefold) holds.
-- The new subsection defines the stopping voltage before the exercises use it; the steps follow.
-- Energy and Ek(f) figures are legible at 390 px; sim readout shows W = 2,36 eV and Ek 0,70 eV.
-- Exit ticket (590 vs 470 nm on sodium) still tests frequency against intensity.
-- Exercises not judged here. Hash unchanged at the end.
+- Path: hook (no answer given) → optional retrieval → two committed predictions with misconception-repairing feedback → sim with locked/varied parameters → theory → example → transfer → checks. Slot goals (quantisation, photon, photoelectric effect, E = hf) covered, nothing extra.
+- Predictions are refutable: koe-1 and koe-2 give 0 electrons at any I, and 8→16 electrons with unchanged 0,78 eV; wrong options have distinct, specific feedback.
+- koe-3 gives data for threshold and Ek vs λ; the numeric task reads the table and then checks by calculation; hints progress sensibly.
+- Four figures sit right after the paragraphs they explain; descriptions give the data without the answer; sim captures (390 and 1280 px) are legible, readouts in LaTeX, text behind Käyttöohje/Mallin oletukset/Laskennan selitys.
+- Worked example has seven stages, one step each, symbolic before numeric, with a reasonableness check.
+- Etsi virhe and the transfer task (photomultiplier) have real common-mistake feedback; tarkistus-1 distractors are misconception-based (power vs photon energy).
+- Exit ticket tests the core idea (photon energy vs brightness) and the model answers are complete.
+- Finnish and terms agree with the glossary; safety note on UV-C is present.
+- Wide layout: sim beside the experiments, one reading column; no clipping at 390 px.

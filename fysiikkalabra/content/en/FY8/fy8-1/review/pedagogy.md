@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 845aa99665244ae6
+CONTENT-HASH: e3d8f55c5606cd4e
 
 ## Blocking
 
 ## Polish
-- lesson.md:190 — the new stopping-voltage paragraph illustrates with $E_\text{k,max} = 0{,}78\,\text{eV}$, the old worked-example value (now 0,70) — use 0,70 so the two agree.
-- lesson.md "stopping voltage" subsection — the photocell (cathode, anode, retarding voltage) is described in words only, and exercises L2-05, L3-04 and L3-05 rest on it — add a small labelled circuit figure beside the paragraph.
-- lesson.md worked example — still the same case as experiment 2 (405 nm, sodium), so the student has already seen the value — use another metal or wavelength.
-- lesson.md Ydinajatus — $W$ is given in eV before the unit is introduced at the end of the chapter — gloss it in one clause at first use.
+- inquiry.json `esimerkki`/lesson.md worked example (405 nm, sodium, 0.78 eV) is the same case as experiment 2 and the prediction 2 feedback, so the student has already seen the answer. Change the example to another metal or wavelength, for example magnesium at 300 nm, so that it is a new calculation.
+- inquiry.json `koe-1` and `ennuste-1`: the hook and hero are about zinc and UV-C, but all experiments use sodium and the sim opens on sodium. Zinc is never tried in the sim. Add an optional step, "choose zinc, find the shortest wavelength that works", to tie the opening question to the data. The `pohdi` reflection asks about zinc without evidence on it.
+- inquiry.json `tarkistus-1` distractor 4 ("Neither") and its feedback are fine. Distractor 3 says "both, but red releases more". Both are tied to power. Add one option that confuses the number of photons with their energy, "the UV-C lamp, because its photons are more numerous", so that all distractors are not variants of "power decides".
+- lesson.md "Common misconception": the second paragraph (the photon as a ball, wave or particle) goes beyond the slot. It is one short paragraph with a pointer to a later chapter. Keep it, but shorten it.
+- Prediction 1 and 2 feedback quotes the model's numbers (8 and 16 electrons per second). This is fine after the experiment. Check that the closed box still makes sense when it is reopened.
 
 ## Checked
-- Scope: changes since the last PASS (work functions 2,36 / 3,66 / 4,34 eV, new stopping-voltage subsection, exit ticket, inquiry values) and their captures; unchanged parts stand on the earlier review.
-- Predictions, experiment feedback, conclusion and example use one set of values: hf 3,06 and 1,91 eV, Ek 0,70 eV, threshold 525 nm; no old 2,28 eV or 544 nm left.
-- Koe 3 can still locate the threshold: electrons at 520 nm, none at 530 nm, calculation 525 nm.
-- Stop-and-think with rounded 2,4 eV gives 0,6 and 3,6 eV; the conclusion (more than fivefold) holds.
-- The new subsection defines the stopping voltage before the exercises use it; the steps follow.
-- Energy and Ek(f) figures are legible at 390 px; sim readout shows W = 2,36 eV and Ek 0,70 eV.
-- Exit ticket (590 vs 470 nm on sodium) still tests frequency against intensity.
-- Exercises not judged here. Hash unchanged at the end.
+- Learning path: the hook, a retrieval item of f and λ (optional), predictions, sim experiments, theory, example, transfer and checks follow the slot's three goals and no more. Prerequisites are met.
+- Predictions are real and refutable: the experiments vary one quantity (I, then λ), lock the rest and have `min` 2 or 3. The wavelength threshold is found from the table, then calculated.
+- The sim is meaningful: the energy panel at 390 px is legible (hf against W + Ek,max), the readouts are clear, text is behind named boxes and the lead is short.
+- Figures: the energy diagram (fig 3, 390 px) is legible, to scale, with labels and colour backed by symbols. The graph and the hero have good alt text without giving the answer.
+- Staged example: 7 stages, one step each, and the principle is explained.
+- Distractors are misconception-based (power decides, accumulation over time, doubled speed). Feedback repairs rather than restates. The error-spotting item is realistic.
+- Safety: UV-C is a shielded teacher demonstration or a simulation.
+- Workload: about one lesson (2 predictions, 3 short experiments, 1 transfer task, 2 checks, 1 optional explanation).
+- English: terms are consistent with the glossary and units are LaTeX. The exit ticket tests the core idea (hf, frequency against intensity).
+- Content hash unchanged at the end.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3779f99667bcf559
+CONTENT-HASH: c7c89a79e98c5ad2
+SCOPE: delta added-exercise from ae4830948b50fa41 base 267855b7335a
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:564 — the PhET model limit (sodium 2,3 eV) stands beside the theory value 525 nm (2,36 eV) without saying why they differ — add one sentence: the simulation uses its own, slightly different work function.
+- solutions.md fy8-1-L2-11 — the lesson text (brief) shows E = hf; E = hc/lambda needs f = c/lambda from the prerequisites; add one line "f = c/lambda" to the Principle.
 
 ## Checked
-- Delta: teacher-approved texts and new work functions in exercises, solutions and answers.py.
-- L1-05, L1-07, L2-03, L2-04, L3-01, L3-02: new data and answers carried consistently through every solution step and check.
-- Potassium (2,29 eV, 541 nm) is now below sodium; the reasonableness sentence was reversed correctly.
-- L2-04 points to sodium and L3-03 to potassium, both matching the values the student meets.
-- Stopping-voltage term matches the lesson subsection, which now teaches it; L2-05, L3-04, L3-05 stay at their levels.
-- No task now repeats the worked example; level mix unchanged.
+- Level 2 fits: wavelength to energy, then P/E, plus an order-of-magnitude rounding; not the worked example; new kind (estimate) in a set with data and graph tasks.
+- Everyday context (sunlight), data complete, question last.
+- Distractors each carry a real slip (eV not converted, cm2, nm to um); feedback numbers checked and consistent with the 3-rule.
+- Solution: symbols first, head estimate, then closer calculation, reasonableness; readable step by step.

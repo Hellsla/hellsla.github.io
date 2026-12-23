@@ -1,20 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9fad561987b74e60
+CONTENT-HASH: 9225593630da67d3
 
 ## Blocking
 
 ## Polish
-- inquiry.json `sovitus` solution, Sijoitus — 0,69315 : 0,01013 is 68,43, not the printed 68,45, which comes from the unrounded C — write C = 0,010127 1/s in the reading and the substitution; the answer 68,4 s stays.
-- lesson-answers.py `ex-factor` comment says 0,17750; the value is 0,17754.
+- lesson.md:163 — $A$ is the fitted count, background removed, in the 10 s window that starts at $t = 0$. Writing "jakson alkaessa" would make that exact.
+- inquiry.json:443 (`tarkistus-3` model) — "pudonnut nollaan" → "käytännössä nollaan", so it matches "käytännössä kaikki hajonneet" in the same answer.
+- lesson-answers.py `ex-factor` comment says 0,17750; the value is 0,17754, as lesson.md shows. Only the comment is wrong.
 
 ## Checked
-- Rechecked the last edits only: mistake values 10,77, 36,06 and 10,02 h are right, and so are the feedbacks for 36,1 and 10,0 and the corrected one for 10,8 (ln 6 / ln 2 = 2,58 half-lives, ln 6 = 1,79); the new lines of lesson-answers.py compute them; the rounding reason is right.
-- `siirto` recomputed: ln 6 / ln 2 = 2,585, t = 15,536 h, answer 15,5 h right; at 15,5 h the activity is still 201 MBq, so the limit is kept. Tolerance accepts 15,2–15,8 h. Hints, law, conversion and the 12–18 h check are right.
-- Iodine-131 stop box: 2,459 half-lives, 19,72 d, 18,2 % left; right.
-- Symbols paragraph: A, N and λ were the mass number, neutron number and wavelength in fy8-8, as said.
-- Number e: 2,718, and the two forms of the law are equal with λ = ln 2 / T½.
-- N from mass: 1 g of Co-60 is 1,00·10^22 nuclei; m is said to be the isotope's mass.
-- Worked example 97,65 MBq; λ(Tc-99m) 3,204·10^-5 1/s; error task 6,24·10^10, 31 %; P/Q 43 900 and 1459 half-lives, 97,7 % left.
-- Own least-squares fit of Pa-234m: C = 0,010127, B = 5,54, T½ = 68,45 s; mistake values 98,7 and 71,8 right.
-- Sim's generator run in Node: 1600/792/399/208; 7, 12, 13, 7, 10; 792, 800, 783, 815, 805, as the feedback says. sim.js read, not run in a browser.
-- koe-1 to koe-3 isolate one parameter; each choice item has one correct option. The decay curve in the formula figure follows the law to scale.
+- Last round's blocking item is fixed: `simulaatio.calc` now says "jokainen vielä hajoamaton ydin … oli se säilynyt kuinka kauan tahansa".
+- I recomputed everything in one script with my own formulas. Worked example: (1/2)^2,4938 = 0,17754, so 97,6 MBq. Tc-99m: λ = 3,20·10⁻⁵ 1/s. Etsi virhe: 4,33·10¹⁰ vs 6,24·10¹⁰, 31 %. tarkistus-3: 43 900×, 1459 half-lives, 97,7 % of the Cs left. Ba-137m: 151,9 s vs 153,1 s (−0,8 %). Exit ticket: 1/8. Hook: 740/370/185.
+- Pa-234m: my own least-squares fit of the task table gives C = 0,010127 1/s, A = 376,6, B = 5,54, so T½ = 68,4 s. The mistake values are right: 98,7 (1/C), 71,8 (fit without B), 0,0101 (C itself), 69,5 (the literature value, outside the 1 % tolerance).
+- I ran the sim's mulberry32 code in Node. koe-1 series 1 gives 1600/792/399/208. koe-2 gives 7, 12, 13, 7, 10. koe-3 gives 792, 800, 783, 815, 805 (0,489–0,509). These match the predictions' feedback, the model answer and lesson-answers.py.
+- Sim: the new graphics leave the physics unchanged (τ = −T½/ln 2·ln u, N counts τ > t; the dashed curve is N₀(1/2)^(t/T½)). The T½ and N₀/2 guides sit at the right place in the 1280 px shot. simState gives N and frac. Each experiment locks everything except the parameter it varies. The model box states the limits: no detector, no background, stable daughter.
+- Figures: decay-curve pixels hit 1/2, 1/4 and 1/8 exactly. The ydin image has 100/53/29 orange components by pixel count, which fits N = 100/52/28 with one stray each. The Ba points and B line match. The activity graph shows 720 kBq, 5,0 h, 180 kBq at 10 h.
+- Every choice item has exactly one correct option, and every distractor's feedback gives the right physics.
+- The half-life table matches NuDat 3 after rounding, and the I-131 rounding is explained. Scope: FY8 decay law, λ, A = λN, fitting (TVT).
+- Hash 9225593630da67d3 at the start and the end.

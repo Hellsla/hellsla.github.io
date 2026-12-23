@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7a7f77334940ce17
+CONTENT-HASH: b48d8b6e59446d85
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] sim-390 canvas — the y-axis tick "−15" sits on the detector ring, so its minus sign is faint (not from this delta) — shift the image panel and its ticks a few px right.
-- [Minor] lang sims.fy8-14.lukemat, two tumours — the share now counts lines through either tumour; "kasvaimen kautta kulkevia viivoja" could say "jonkin kasvaimen kautta".
+- [Minor] inquiry.json, ennusta 2, correct-choice feedback — the sentence "Suurillakin $N$:n arvoilla ... (kun $N$ oli $200$, $32\,\%$)" reads tersely — consider "(kun $N$ oli $200$, osuus oli $32\,\%$)".
+- [Minor] lesson.md, Ydinajatus first paragraph — still about 190 words in one block; split before "Jarrutussäteilyn spektri" (carried from the earlier report).
+- [Minor] fig-2 (rontgen) — the left bone has no leader line while the right one does (carried from the earlier report).
 
 ## Checked
-- Delta: share of lines counted for both tumours, americium half-life 433 a, PET ratio 150 000–300 000.
-- fy8-14-sim-390, sim-t100-390, sim-t100-1280: controls and readout intact, units LaTeX, nothing overflows. The captures show one tumour only; the two-tumour change alters a number, not the layout.
-- theory-1280: the smoke-detector paragraph and the PET ratio sentence render cleanly with the range dash and thin-space thousands.
-- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
+- The only change is the feedback text in inquiry.json (ennusta, choice "Kymmeniä..."). Every number there is inline LaTeX, with $200$ and $32\,\%$ and the thin-space units in the same form as the surrounding text. The case endings ($N$:n, $20$:llä) are correct.
+- That feedback is shown only after answering. The captures open-ennusta-1280-1 and -2 show the question and its choices at 1280 px; the question is laid out correctly, nothing is clipped, and the feedback itself is not visible in the capture.
+- Before/after sheet fy8-14-ennen-jalkeen.png at 360, 390 and 1280 px in all five states. The simulation graphics are clearer after the change and nothing is clipped. Labels, axis units and the N readout read well, and the dark "ei kuvaa" state is clear.
+- The earlier figure and layout checks carry over: the diff touches no figure and no layout.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

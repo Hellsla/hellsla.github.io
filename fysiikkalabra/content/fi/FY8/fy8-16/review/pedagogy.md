@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 73b797148c6241fd
+CONTENT-HASH: a26eb48f21758c0e
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- lesson.md (figure alkuaineet) — the right-hand label now reads "neutronisieppaus tähdissä", while the left one reads "fuusio tähdissä", which blurs the contrast. -> "jättiläistähdissä, supernovissa ja" (check the width).
+1. lesson.md "Kosminen taustasäteily" — Thomsonin sironta mainitaan kahdesti samassa kappaleessa (edelliseltä kierrokselta, ei muuttunut) — yhdistä yhdeksi lauseeksi.
+2. lesson.md "Ydinajatus" — laajuus on suuri yhdelle tunnille (inflaatio, Hubble-jännite) — harkitse "Syventävä"-merkintää (ei muuttunut).
+3. inquiry ennuste-2 — mikään koe ei voi kumota sitä; teoriaosa paljastaa sen (ei muuttunut, hyväksyttävissä).
 
 ## Checked
-- Red giants (slow neutron capture) are added consistently to the text, summary, figure label and figure description; the learning path stays clear.
-- Supernova paragraph: "pressure against gravity" explains the collapse better than before.
-- Exit-ticket criterion naming supernovae or neutron star collisions for gold remains correct.
-- Inquiry feedback: 365.25 days now matches the result $3.156\cdot10^7$ s.
-- The packet was a full-mode packet; I judged the git diff only, as instructed. The widened label fits inside the 600-unit viewBox by its coordinates; not checked in a capture.
+- Diff: exit-ticketin lause "noin 3 minuutista 20 minuuttiin" korjaa aiemman kömpelön muodon (Polish 1 suljettu); sijamuodot ja luvut oikein.
+- Lisäys "kevyimmistä ytimistä (vedystä litiumiin)" täsmentää vertailujoukon: He-4:n sidosenergia nukleonia kohti on selvästi suurin H–Li-ytimistä, joten väite on oikea ja auttaa opiskelijaa.
+- Lesson.md ja exit-ticket sanovat saman asian samoin; "selvästi suurin" sopii sidosenergiakuvaajaan (kuva 9).
+- Muutos ei vaikuta ennusteisiin, kokeisiin, palautteeseen eikä asetteluun; aiempi PASS pätee muuten sellaisenaan.

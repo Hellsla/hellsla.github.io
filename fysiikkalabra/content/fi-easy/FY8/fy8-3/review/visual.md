@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 74c7f875ccfdb4df
+CONTENT-HASH: 12527761046b82f2
 
 ## Blocking
 
 ## Polish
-- [Minor] sim spectrum strip — the visible zone now ends at 750 nm but the last tick is 700 — optional: a tick at 750.
+- [Minor] fy8-3-fig-2-390 (opt-loivenee) — the λ label sits on a beige patch that is a slightly different shade from the figure background. Make the label background transparent or match it.
+- [Minor] sim readout — the strip's dark bars carry a light edge and shadow, but their contrast with the page is only moderate on the 390 px capture. Optional.
 
 ## Checked
-- Delta (sim.js: visible zone of the spectrum strip 380–750 nm).
-- Opened sim-t50-390 (mid-transition), sim-1280.
-- Strip, ticks 400–700, the 656,5 nm marker, level diagram, orbits and the photon wave are clear at 390 and 1280 px; nothing clipped or overlapping; labels LaTeX with decimal commas; legend note visible.
+- Delta review. The simulation's rendering changed (shaded spheres, white edges, electron trail, glow, strip gradient) and the four teacher-approved option figures changed.
+- Opened fy8-3-sim-t50-390 (mid-transition, 390 px), fy8-3-sim-1280 and fy8-3-fig-2-390.
+- Orbit, level diagram and strip are clear. The chosen orbit and level stand out against the grey ones, and the red photon arrow and wave are legible over the orbits. Electron (blue) and photon (red) stay distinct, nothing is clipped. Labels are LaTeX, decimal comma. Page layout intact.
+- I did not open fig-3 to fig-5 or the remaining captures; the diff shows only sim.js plus the four approved figures.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d50324318465ce01
+CONTENT-HASH: 84746f5bfb978a8e
 
 ## Blocking
-None.
 
 ## Polish
-- inquiry.json siirto solution — the diagram draws the mean air resistance $1008{,}9\,\text{N}$ as if it were constant, though the Periaate says the force does not stay constant. A note saying the arrow lengths show the mean force would avoid a wrong impression (C-level, not an error).
-- lesson.md Kaava, exit-ticket q1 — "$W = Fs$, vain liikkeen suuntainen komponentti" is a fair simplification at this level. Keep it.
 
 ## Checked
-- Delta: inquiry.json item siirto, third hint, only "jouleet" → "joulet"; no number, symbol or formula changed.
-- Recomputed: mgh = 45 910,8 J and ½m(v₁² − v₂²) = 14 625 J, sum 60 535,8 J = 60,5 kJ = answer; the hint's method and last step (joules to kilojoules) are right.
-- The force diagrams are untouched by the diff.
-- Hash d50324318465ce01 at the start and the end.
+- Scope of this pass: only the change since the last PASS was re-checked; the rest of the lesson was not reviewed or recomputed again.
+- inquiry.json:266, third hint: "jouleet" → "joulet", a spelling correction; no number, symbol, unit or step changed.
+- The hint's physics holds: the losses mgh and ½m(v₁² − v₂²) are both positive in the descent and are added, then J → kJ.

@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 676a12a5618c01d0
+CONTENT-HASH: 8753593a9dc177e8
 
 ## Blocking
 
 ## Polish
-- solutions.md:513 (L3-06 b) — the answer is given with two precisions, 4.2·10² Mpc and about 416 Mpc — keep the first, which the next sentence justifies.
 
 ## Checked
-- Delta review: only the changed lines and what they touch were judged; earlier checks stand.
-- L3-02 rounding: the text now only says that three significant figures are enough. The false reason is gone; the previous A finding is fixed.
-- L3-02 recomputed from the atomic masses: Q = 7.274 MeV, 0.606 MeV per nucleon; the rounded 7.27 MeV and the exact value both fit the tolerance.
-- answers.py agrees with all 19 stored numeric answers within tolerance.
+- Delta: solutions.md fy8-16-L2-05, "Kuvaajan lukeminen": the eye-fit range changed from 65–72 to 65–71 km/s/Mpc; nothing else changed.
+- Recomputed from the task table: least-squares slope through the origin Σdv/Σd² = 11 439 330 / 167 127 = 68,45 (answers.py agrees); tolerance 5 % gives 65,0–71,9, so the new range 65–71 lies inside the accepted band (the old upper end 72 lay just outside it).
+- Ratios v/d of the nine points: 80,7 (28 Mpc), 66,4–69,8 for the other eight; a reasonable eye fit through the origin falls in 65–71; the example point (200 Mpc, 13 700 km/s) gives 68,5 as stated.
+- The rest of the solution (b-part 18 % deviation of the nearest galaxy, Järkevyys) is unchanged and still consistent with these numbers.
+- `reviews.py hash fy8-16 --exercises` the same at start and end.

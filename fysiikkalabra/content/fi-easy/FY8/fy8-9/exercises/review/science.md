@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f4b6d790673c1a20
+CONTENT-HASH: c0d54568b62232f7
 
 ## Blocking
 
 ## Polish
-- exercises.json fy8-9-L2-11, text — the added formula calls the number of all potassium atoms $N$, while $A = \lambda N$ and the solution use $N$ for the K-40 nuclei only — say that $m$ is the mass of the potassium and that the formula gives the number of potassium atoms, or use another symbol such as $N_\text{K}$.
 
 ## Checked
-- Hash the same at the start and the end.
-- The added formula, the Avogadro constant and its unit are right and match the solution and the lesson's paragraph on N from mass.
-- L2-11 recomputed: 2,52·10^20 K-40 nuclei, λ = 1,757·10^-17 1/s, A = 4,43·10^3 Bq, so 10^4 Bq with the limit 3 used.
-- The range 100–180 g gives 3,2–5,7 kBq, as stated.
-- Using all the potassium atoms gives 3,8·10^7 Bq, the 10^8 distractor, and its feedback names that error; exactly one correct option.
+- Delta: the one changed line (solutions.md:243, fy8-9-L2-05 Vastaus), judged in context with lines 235–245.
+- "noin $\pm 9\,\%$" now matches the stated reasoning: $\sqrt{72} = 8{,}49$, $8{,}49/64 = 13{,}3\,\%$, $\ln(283/64) = 1{,}487$, $13{,}3\,\% : 1{,}487 = 8{,}9\,\% \approx 9\,\%$ (recomputed). This resolves my previous Polish item.
+- If the scatter of $R_0$ is included as well ($\sqrt{291}/283/1{,}487 \approx 4\,\%$), the combined value is about $10\,\%$. The text bases its rough estimate on the dominant late point only, which is a fair simplification (C).
+- $T_{1/2} = 320\,\text{s}\cdot\ln 2/\ln(283/64) = 149{,}2\,\text{s}$ (recomputed), unchanged; the answer, tolerance, task data and answers.py are untouched by the diff.
+- Poisson scatter is still taken from the gross count $72$ and compared with the net count $64$, which is correct.
+- Hash (`--exercises --lang fi-easy`) `c0d54568b62232f7` at start and end.
