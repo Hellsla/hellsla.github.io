@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 154e52bc71094bf0
+CONTENT-HASH: 81cbabd31ad61084
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- Degrees to radians: factor pi/180 is correct; sin(30*3.14159/180) = 0.49999962, so the check value 0.5 holds. Agrees with the later item on angles in degrees.
-- Decimal separator advice: consistent with step 6 and with the CSV step. The program's own behaviour was not tested.
+- Lines 87 and 93: sine and logarithm have no unit, so an empty unit field is correct, and the checklist now says the same as the error list.
+- Agrees with the guide's own sine example (step 6) and with the logarithm column in fy10-jaahtyminen, which has no unit.
+- Step 5 ("anna nimi ja yksikkö") concerns calculated columns in general; its examples are not contradicted.

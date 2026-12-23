@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 42a87e63a7046a36
+CONTENT-HASH: 75d6dcea117318e9
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 42a87e63a7046a36
 (none)
 
 ## Checked (delta, 2026-12-23)
-- contact-1, contact-2; page-390-2 (chapter links, fy8-6 entry), page-390-7 (guided procedure, circuit figure), page-390-12 (uncertainty, corrected guided sentence).
+- Fresh captures, equipment row: page-390-3, page-1280-2 and 3.

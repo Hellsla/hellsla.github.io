@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d24e2ceb2c014edc
+CONTENT-HASH: b41964c72a0da2db
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-- Delta: new fy6-2 `why` matches that chapter (parallel voltmeter, range choice); average-of-C, ln-fit and switch-time wording against theory, Raportoi and teacher.md.
+Teacher note on series resistance in discharge and charging is clear.

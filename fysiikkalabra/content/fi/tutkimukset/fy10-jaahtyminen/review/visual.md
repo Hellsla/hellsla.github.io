@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7b17e055f15907a0
+CONTENT-HASH: 6de64a02a1fcd9d6
 
 ## Blocking
 (none)
@@ -8,5 +8,4 @@ CONTENT-HASH: 7b17e055f15907a0
 (none)
 
 ## Checked (delta, 2026-12-23)
-- contact-1, contact-2, contact-3 (phone and wide overview).
-- page-390-9 at full size: the added mixing sentence reads naturally, agrees with the guided plan (start at about $60\,{}^\circ\text{C}$), renders without clipping.
+- Fresh captures, equipment row: page-390-3, page-1280-2; guided box (55 °C, agrees with the mixing step): page-390-7, page-1280-5.

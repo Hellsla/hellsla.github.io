@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: be9d57cd573aa1bd
+CONTENT-HASH: 7184fb9036e92ada
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig `model`: the first minus sign is clearly smaller and fainter than the second at 390 px; enlarge it if it fits.
+(none)
 
 ## Checked (delta, 2026-12-23)
-- Phone and 1280 px page strips; page-390-9 (two five-row tables) and 390-15 (teacher safety text) full size. Tables fit, rows numbered 1-5.
+- Fresh captures, equipment row: page-390-3, page-1280-2; misconception bullet: page-390-14, page-1280-10.
