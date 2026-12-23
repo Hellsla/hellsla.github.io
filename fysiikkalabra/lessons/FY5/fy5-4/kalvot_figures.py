@@ -110,19 +110,49 @@ def bars():
     return f.svg()
 
 
-def puck():
-    f = Fig("kal54-puck", 420, "Tilannekuva ylhäältä: jäällä naruun sidottu jääkiekko kiertää tappia, ja nopeus on radan tangentin suuntainen.", size=34)
-    f.rect(0, 0, 600, 420, ICE, ICE_EDGE, 2, 14)
-    cx, cy, R = 280, 230, 150
-    f.path(arc(cx, cy, R, 0, 359.9), "none", MUTED, 2.5, 'stroke-dasharray="9 8"')
-    px, py = pos(cx, cy, R, 0)
-    f.line(cx, cy, px, py, INK, 4)
+def carousel():
+    f = Fig("kal54-carousel", 420, "Tilannekuva ylhäältä: karusellin lattialla seisova laatikko kiertää vastapäivään, ja nopeus on radan tangentin suuntainen.", size=34)
+    cx, cy, R = 260, 235, 170
+    f.circle(cx, cy, R, SAND_LIGHT, GRAIN, 4)
+    f.path(arc(cx, cy, 115, 0, 359.9), "none", MUTED, 2.5, 'stroke-dasharray="9 8"')
     f.circle(cx, cy, 10, IRON, INK, 2.5)
-    f.circle(px, py, 24, INK); f.circle(px, py, 13, "none", WHITE, 2.5)
-    f.arrow(px, py - 26, px, py - 150, VELOCITY, 6, 20)
-    f.tex(px + 30, py - 125, r"\overline{v}", "start", VELOCITY, 44)
-    f.tex(cx + 72, cy + 34, r"\text{naru}", "middle")
-    return crop(f.svg(), 90, 20, 420, 400)
+    px, py = pos(cx, cy, 115, 0)
+    f.line(cx + 10, cy, px - 26, py, INK, 2.5, "8 7")
+    f.tex(cx + 50, cy - 24, "r", "middle", INK, 40)
+    f.rect(px - 26, py - 26, 52, 52, ALUMINIUM, INK, 3, 4)
+    f.arrow(px, py - 30, px, py - 170, VELOCITY, 6, 20)
+    f.tex(px + 28, py - 145, r"\overline{v}", "start", VELOCITY, 44)
+    return crop(f.svg(), 80, 35, 370, 390)
+
+
+def _side(fid, label, m, an, extra=False):
+    """A body seen from the side on a level floor, the centre to the left: G, N and static friction to the left."""
+    f = Fig(fid, 420, label, size=36)
+    G = m * g
+    bx, by, w, h = 330, 200, 150, 90
+    ground(f, 130, 500, by + h / 2)
+    wrong = "a separate 'centripetal force' arrow: it is the sum of the forces (here the friction), not a force of its own" if extra else None
+    d = FBD(f, 140 / G, body=(bx, by, w, h), m=None if wrong else m, a=None if wrong else (-an, 0), wrong=wrong)
+    d.force("G", (0, -G), (bx, by), "gravity", lab=(28, -4))
+    d.force("N", (0, G), (bx + 40, by + h / 2), "normal", surface=0, lab=(30, 8))
+    d.force("F_mu", (-m * an, 0), (bx - w / 2, by + h / 2), "friction", surface=0, lab=(-10, 30))
+    if extra:
+        d.force("F_k", (-m * an, 0), (bx - w / 2, by - 8), "other", tex=r"\overline{F}_\text{keskeis}", lab=(-30, -30))
+    d.draw()
+    d.motion(r"\overline{a}_\text{n}", (-1, 0), (bx - 20, by - h / 2 - 66), 80)
+    return f.svg()
+
+
+def box_fbd():
+    svg = _side("kal54-boxf", "Voimakuvio sivulta: laatikko suorakulmiona. Paino G keskipisteestä alas, lattian tukivoima N alapinnasta ylös yhtä pitkänä "
+                "ja lepokitka vasemmalle kohti karusellin keskipistettä.", 10.0, 3.0)
+    return crop(svg, 110, 50, 420, 320)
+
+
+def wrong_fbd():
+    svg = _side("kal54-wrongf", "Voimakuvio autosta takaa kaarteessa: paino G, tukivoima N, kitka kohti keskipistettä ja lisäksi erillinen "
+                "keskeisvoiman nuoli kohti keskipistettä.", 1000.0, 4.0, extra=True)
+    return crop(svg, 80, 50, 450, 320)
 
 
 def car_curve():
@@ -191,4 +221,4 @@ def kuvaaja():
 
 
 FIGURES = {"kaarre": kaarre, "kuvaaja": kuvaaja, "title": title, "opt-radial": opt_radial, "opt-tangent": opt_tangent, "opt-wide": opt_wide, "opt-tight": opt_tight,
-           "bars": bars, "puck": puck, "car-curve": car_curve, "bump": bump, "bump-fbd": bump_fbd}
+           "bars": bars, "carousel": carousel, "box-fbd": box_fbd, "wrong-fbd": wrong_fbd, "car-curve": car_curve, "bump": bump, "bump-fbd": bump_fbd}

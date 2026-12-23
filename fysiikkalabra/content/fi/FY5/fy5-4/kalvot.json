@@ -52,17 +52,17 @@
     {"type": "muistiinpano", "id": "liikeyhtalo", "title": "Ympyräliikkeen liikeyhtälö", "cols": "c46",
      "left": [
        {"math": "\\qf{\\Sigma F} = m\\,\\frac{\\qv{v}^2}{r}", "main": true, "f": false},
-       {"p": "Voimien summa osoittaa kohti keskipistettä. Sitä sanotaan **keskeisvoimaksi**.", "f": false},
+       {"p": "Tasaisessa ympyräliikkeessä voimien summa osoittaa kohti keskipistettä. Sitä sanotaan **keskeisvoimaksi**.", "f": false},
        {"p": "Se **ei ole uusi voima**: voimakuvioon piirretään vain todelliset voimat."},
        {"p": "Akseli kohti keskipistettä. Kohtisuoraan ratatasoa vastaan voimien summa on nolla."}
      ],
      "right": [{"fig": "kalvo/kaarre", "f": false}],
      "notes": "Auto kaarteessa: kitka yksin tekee keskeisvoiman, $\\overline{N}$ ja $\\overline{G}$ kumoavat toisensa."},
 
-    {"type": "tilanne", "id": "naru", "title": "Kiekko narussa jäällä", "cols": "c46",
-     "left": [{"fig": "kalvo/puck", "f": false}],
-     "right": [{"fig": "fy5-4/malli-kiekko", "crop": "100 50 480 280"}, {"p": "Keskeisvoiman antaa narun **jännitysvoima**."}],
-     "notes": "Kuviossa kiekko on sivulta, keskipiste vasemmalla. Kitkaa ei ole."},
+    {"type": "tilanne", "id": "karuselli", "title": "Laatikko karusellin lattialla", "cols": "c46",
+     "left": [{"fig": "kalvo/carousel", "f": false}],
+     "right": [{"fig": "kalvo/box-fbd"}, {"p": "**Lepokitka** pitää laatikon radalla: se on keskeisvoima."}],
+     "notes": "Voimakuvio sivulta, keskipiste vasemmalla. Kysy: mitä tapahtuu, jos karuselli pyörii niin nopeasti, että lepokitka ei riitä?"},
 
     {"type": "tilanne", "id": "nyppyla", "title": "Nyppylä ja notko", "cols": "c46",
      "left": [
@@ -78,12 +78,11 @@
 
     {"type": "pohdi", "id": "virhe", "title": "Mikä tässä voimakuviossa on vialla?", "cols": "c46",
      "left": [
-       {"p": "Opiskelija piirsi auton nyppylän huipulla.", "f": false},
-       {"p": "Ylöspäin osoittavaa **keskipakoisvoimaa** ei ole: mikään kappale ei aiheuta sitä."},
-       {"p": "Vain $\\qf{\\overline{G}}$ ja $\\qf{\\overline{N}}$. Summa osoittaa alas, joten $N < G$."}
+       {"p": "Auto ajaa vaakasuorassa kaarteessa. Kuvio on takaa, ja keskipiste on vasemmalla.", "f": false},
+       {"p": "Keskeisvoima ei ole oma voimansa: se on voimien summa, tässä kitka."}
      ],
-     "right": [{"fig": "fy5-4/virhe", "crop": "150 40 300 285", "f": false}],
-     "notes": "Pyörivässä koordinaatistossa keskipakoisvoima on näennäisvoima. Kurssin kuvioissa vain vuorovaikutusvoimat."},
+     "right": [{"fig": "kalvo/wrong-fbd", "f": false}],
+     "notes": "Anna parien etsiä virhe ennen paljastusta. Oikeassa kuviossa on vain $\\overline{G}$, $\\overline{N}$ ja $\\overline{F}_\\mu$."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Auto kaarteessa", "box": "Esimerkki 1", "cols": "c64", "pen": false,
      "left": [
@@ -131,7 +130,7 @@
      "left": [
        {"p": "Keskustele parin kanssa: käytä sanoja **kitka**, **keskeisvoima** ja **normaalikiihtyvyys**.", "f": false},
        {"p": "Kaarre vaatii voiman $m\\frac{v^2}{r}$ kohti keskipistettä."},
-       {"p": "Jos lepokitka $\\mu_0 mg$ ei riitä, auto kaartaa loivemmin kuin tie."}
+       {"p": "Jos suurin lepokitka $\\mu_0 mg$ ei riitä, auto kaartaa loivemmin kuin tie."}
      ],
      "right": [{"img": "pics/fy5/fy5-4-hero.webp", "alt": "Kuvitus: auto talvisen tien kaarteessa takaapäin nähtynä, lumipenkat ja kuuset.", "f": false}]}
   ]
