@@ -30,7 +30,7 @@ def chart(fid, label, rows, lw=620, height=None):
 
 def tunnista():
     return chart("kal-aa-tunnista", "Tunnistuskaavio: mitä tehtävässä kerrotaan ja mitä käytetään.", [
-        ("massa jousessa tai heiluri", r"$T = 2\pi\sqrt{m/k},\ T = 2\pi\sqrt{l/g}$"),
+        ("jousivärähtelijä, heiluri (pieni kulma)", r"$T = 2\pi\sqrt{m/k},\ T = 2\pi\sqrt{l/g}$"),
         ("aallon nopeus, taajuus, pituus", r"$v = f\lambda$"),
         ("kaksi lähdettä samassa vaiheessa", r"$\text{matkaero } \Delta s \text{ ja } \lambda$"),
         ("kieli tai putki soi", "seisova aalto: päiden ehdot"),
@@ -183,8 +183,8 @@ def interference():
 def media():
     f = Fig("kal-aa-aineet", 520, "Sama 3,0 kHz vihellys ilmassa ja vedessä yhden metrin matkalla. Ilmassa aallonpituus on lyhyt, "
             "vedessä pitkä.", size=40)
-    for y, cycles, lab, back in ((150, 8.57, r"\text{ilma: } \lambda \approx 0{,}12\,\text{m}", "#f8f6f0"),
-                                 (390, 2, r"\text{vesi: } \lambda \approx 0{,}50\,\text{m}", WATER_LIGHT)):
+    for y, cycles, lab, back in ((150, 8.57, r"\text{ilma } 350\,\text{m/s}: \lambda \approx 0{,}12\,\text{m}", "#f8f6f0"),
+                                 (390, 2, r"\text{vesi } 1500\,\text{m/s}: \lambda \approx 0{,}50\,\text{m}", WATER_LIGHT)):
         f.rect(20, y - 70, 560, 140, back, RULE, 3, 10)
         if cycles > 3: _sine(f, 40, 560, y, 45, cycles, INK, 6)
         f.add('<g class="f" data-f="x">')

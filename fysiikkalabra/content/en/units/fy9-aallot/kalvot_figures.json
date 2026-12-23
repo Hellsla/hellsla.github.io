@@ -1,5 +1,4 @@
 {
- "massa jousessa tai heiluri": "mass on a spring or a pendulum",
  "aallon nopeus, taajuus, pituus": "wave speed, frequency, length",
  "kaksi lähdettä samassa vaiheessa": "two sources in phase",
  "kieli tai putki soi": "a string or tube sounds",
@@ -26,5 +25,8 @@
  "heikkenee": "destructive",
  "ilma: ": "air: ",
  "vesi: ": "water: ",
- "molemmissa": "in both"
+ "molemmissa": "in both",
+ "jousivärähtelijä, heiluri (pieni kulma)": "spring oscillator, pendulum (small angle)",
+ "ilma ": "air ",
+ "vesi ": "water "
 }

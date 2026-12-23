@@ -15,7 +15,7 @@
    "left": [{"math": "f = \\frac{1}{T}", "main": true},
      {"math": "T = 2\\pi\\sqrt{\\frac{m}{k}}, \\quad T = 2\\pi\\sqrt{\\frac{l}{g}}", "main": true, "f": "k"},
      {"symbols": [["$m$", "massa ($\\text{kg}$)"], ["$k$", "jousivakio ($\\text{N/m}$)"], ["$l$", "heilurin pituus ($\\text{m}$)"]], "f": "k"},
-     {"p": "$A$ mitataan **tasapainoasemasta**, eikä $T$ riipu siitä."}],
+     {"p": "$A$ mitataan **tasapainoasemasta**, eikä $T$ riipu siitä (heilurilla pienillä heilahduksilla)."}],
    "right": [{"fig": "kalvo/xt", "f": false, "crop": "0 0 600 350"}]},
 
   {"type": "muistiinpano", "id": "aallot", "title": "Aalto ja interferenssi", "cols": "c46",
@@ -23,7 +23,7 @@
      {"math": "v = f\\lambda", "main": true},
      {"symbols": [["$v$", "aallon nopeus ($\\text{m/s}$), väliaine määrää"], ["$f$", "taajuus, lähde määrää"], ["$\\lambda$", "aallonpituus ($\\text{m}$)"]]},
      {"h": "Kaksi lähdettä samassa vaiheessa"},
-     {"math": "\\Delta s = n\\lambda \\ \\text{(vahvistuu)}", "f": "k"},
+     {"math": "\\Delta s = n\\lambda \\ \\text{(vahvistuu)}, \\ n = 0, 1, 2, \\ldots", "f": "k"},
      {"math": "\\Delta s = (n + \\tfrac{1}{2})\\lambda \\ \\text{(heikkenee)}", "f": "k"}],
    "right": [{"fig": "kalvo/interf", "f": false}]},
 
@@ -38,8 +38,8 @@
   {"type": "teoria", "id": "aani", "title": "Ääni: voimakkuus ja Doppler", "cols": "c46",
    "left": [{"p": "Ääni on **pitkittäinen paineaalto**.", "f": false},
      {"math": "L = 10\\lg\\left(\\frac{I}{I_0}\\right)\\text{dB}, \\quad I = \\frac{P}{A}", "main": true},
-     {"p": "Pistelähde: $A = 4\\pi r^2$. Kaksi yhtä voimakasta lähdettä: noin $+3\\,\\text{dB}$."},
-     {"p": "Liikkuva lähde tai kuulija: taajuus muuttuu, kun etäisyys muuttuu."},
+     {"p": "Pistelähde: $A = 4\\pi r^2$. Kaksi yhtä voimakasta riippumatonta lähdettä: noin $+3\\,\\text{dB}$."},
+     {"p": "Liikkuva lähde tai kuulija: kuultu taajuus poikkeaa lähteen taajuudesta, kun etäisyys muuttuu."},
      {"math": "f = f_0\\,\\frac{v}{v \\mp v_\\text{L}}", "f": "d"},
      {"p": "Ylämerkki, kun lähde lähestyy.", "f": "d"}],
    "right": [{"fig": "kalvo/doppler", "f": false}]},

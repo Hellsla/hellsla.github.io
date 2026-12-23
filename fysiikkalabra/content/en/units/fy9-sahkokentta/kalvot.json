@@ -15,14 +15,14 @@
   {"type": "muistiinpano", "id": "kentta", "title": "Charge, force and field", "cols": "c46",
    "left": [{"math": "F_E = k\\,\\frac{Q_1 Q_2}{r^2}", "main": true},
      {"math": "\\overline{F}_E = Q\\overline{E}", "main": true, "f": "k"},
-     {"symbols": [["$Q$", "charge ($\\text{C}$)"], ["$r$", "distance ($\\text{m}$)"], ["$E$", "field strength ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
+     {"symbols": [["$Q$", "charge ($\\text{C}$)"], ["$Q_1$, $Q_2$", "magnitudes of the charges ($\\text{C}$)"], ["$r$", "distance ($\\text{m}$)"], ["$E$", "field strength ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
      {"p": "On a **positive** charge the force points along the field, on a **negative** charge against it."}],
    "right": [{"fig": "kalvo/voima", "f": false}]},
 
   {"type": "muistiinpano", "id": "potentiaali", "title": "Potential and energy", "cols": "c46",
    "left": [{"math": "W = QU", "main": true},
      {"math": "U = Ed", "f": "u"},
-     {"p": "$U = Ed$ holds only in the uniform field between parallel plates.", "f": "u"},
+     {"p": "$U = Ed$ holds only in a uniform field, for example between parallel plates.", "f": "u"},
      {"h": "A particle starting from rest"},
      {"math": "\\tfrac{1}{2}mv^2 = |Q|\\,U", "main": true}],
    "right": [{"fig": "kalvo/levyt", "f": false}]},
@@ -58,7 +58,7 @@
      {"p": "In the graph, $2r$ gives a quarter of the force."}],
    "right": [{"fig": "kalvo/nelio", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-energia", "title": "Mistake 3: the energy is not $QU$", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-energia", "title": "Mistake 3: a capacitor's energy is not $QU$", "cols": "c46",
    "left": [{"p": "The source moves the charge $Q$ at the voltage $U$. Why does the capacitor store only half?", "f": false},
      {"math": "W = \\tfrac{1}{2}QU", "main": true, "f": "x"},
      {"p": "The voltage rises from zero to $U$ while charging, so the energy is the area of a **triangle**."},
@@ -83,13 +83,13 @@
 
   {"type": "pohdi", "id": "kipina", "title": "Why does a spark of thousands of volts only sting?", "cols": "c46",
    "left": [{"p": "A spark from a door handle is about $3\\,\\text{mm}$ long. The dielectric strength of air is about $3\\,\\text{MV/m}$. What can you conclude?", "f": false},
-     {"p": "The **voltage** is about $U = Ed \\approx 9\\,\\text{kV}$."},
+     {"p": "The **voltage** is about $U = Ed \\approx 9\\,\\text{kV}$, if the field in the gap is taken as uniform."},
      {"p": "The **charge** is small, because the body is a small capacitor ($C$ about $100\\,\\text{pF}$): $Q \\approx 0.9\\,\\mu\\text{C}$, $W \\approx 4\\,\\text{mJ}$."},
      {"p": "A dangerous current would carry far more charge through the body."}],
    "right": [{"fig": "kalvo/kipina", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Summary", "cols": "c46",
-   "left": [{"list": ["**Force:** $F = QE$, direction from the sign of the charge.", "**Energy:** $W = QU$, from rest $\\tfrac{1}{2}mv^2 = |Q|U$.", "**Capacitor:** connected $U$, disconnected $Q$ stays.", "Between the plates the field is uniform.", "$U = Ed$ only for plates."]}],
+   "left": [{"list": ["**Force:** $F = QE$, direction from the sign of the charge.", "**Energy:** $W = QU$, from rest $\\tfrac{1}{2}mv^2 = |Q|U$.", "**Capacitor:** connected $U$, disconnected $Q$ stays.", "Between the plates the field is uniform.", "$U = Ed$ only in a uniform field."]}],
    "right": [{"fig": "kalvo/konde", "f": false}]}
  ]
 }

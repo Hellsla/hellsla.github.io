@@ -15,14 +15,14 @@
   {"type": "muistiinpano", "id": "kentta", "title": "Varaus, voima ja kenttä", "cols": "c46",
    "left": [{"math": "F_E = k\\,\\frac{Q_1 Q_2}{r^2}", "main": true},
      {"math": "\\overline{F}_E = Q\\overline{E}", "main": true, "f": "k"},
-     {"symbols": [["$Q$", "varaus ($\\text{C}$)"], ["$r$", "etäisyys ($\\text{m}$)"], ["$E$", "kentän voimakkuus ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
+     {"symbols": [["$Q$", "varaus ($\\text{C}$)"], ["$Q_1$, $Q_2$", "varausten suuruudet ($\\text{C}$)"], ["$r$", "etäisyys ($\\text{m}$)"], ["$E$", "kentän voimakkuus ($\\text{V/m} = \\text{N/C}$)"]], "f": "k"},
      {"p": "**Positiiviseen** varaukseen voima osoittaa kentän suuntaan, **negatiiviseen** kenttää vastaan."}],
    "right": [{"fig": "kalvo/voima", "f": false}]},
 
   {"type": "muistiinpano", "id": "potentiaali", "title": "Potentiaali ja energia", "cols": "c46",
    "left": [{"math": "W = QU", "main": true},
      {"math": "U = Ed", "f": "u"},
-     {"p": "$U = Ed$ pätee vain yhdensuuntaisten levyjen homogeenisessa kentässä.", "f": "u"},
+     {"p": "$U = Ed$ pätee vain homogeenisessa kentässä, esimerkiksi yhdensuuntaisten levyjen välissä.", "f": "u"},
      {"h": "Levosta lähtevä hiukkanen"},
      {"math": "\\tfrac{1}{2}mv^2 = |Q|\\,U", "main": true}],
    "right": [{"fig": "kalvo/levyt", "f": false}]},
@@ -58,7 +58,7 @@
      {"p": "Kuvaajassa $2r$ antaa neljäsosan voimasta."}],
    "right": [{"fig": "kalvo/nelio", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-energia", "title": "Virhe 3: energia ei ole $QU$", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-energia", "title": "Virhe 3: kondensaattorin energia ei ole $QU$", "cols": "c46",
    "left": [{"p": "Lähde siirtää varauksen $Q$ jännitteellä $U$. Miksi kondensaattorin energia on vain puolet?", "f": false},
      {"math": "W = \\tfrac{1}{2}QU", "main": true, "f": "x"},
      {"p": "Jännite kasvaa latauksen aikana nollasta arvoon $U$, joten energia on **kolmion** pinta-ala."},
@@ -83,13 +83,13 @@
 
   {"type": "pohdi", "id": "kipina", "title": "Miksi tuhansien volttien kipinä vain nipistää?", "cols": "c46",
    "left": [{"p": "Ovenkahvan kipinä on noin $3\\,\\text{mm}$ pitkä. Ilman läpilyöntilujuus on noin $3\\,\\text{MV/m}$. Mitä päättelet?", "f": false},
-     {"p": "**Jännite** on noin $U = Ed \\approx 9\\,\\text{kV}$."},
+     {"p": "**Jännite** on noin $U = Ed \\approx 9\\,\\text{kV}$, kun ilmavälin kenttä arvioidaan homogeeniseksi."},
      {"p": "**Varaus** on pieni, koska keho on pieni kondensaattori ($C$ noin $100\\,\\text{pF}$): $Q \\approx 0{,}9\\,\\mu\\text{C}$, $W \\approx 4\\,\\text{mJ}$."},
      {"p": "Vaarallinen virta kuljettaisi kehon läpi paljon enemmän varausta."}],
    "right": [{"fig": "kalvo/kipina", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
-   "left": [{"list": ["**Voima:** $F = QE$, suunta varauksen merkistä.", "**Energia:** $W = QU$, levosta $\\tfrac{1}{2}mv^2 = |Q|U$.", "**Kondensaattori:** kytketty $U$, irrotettu $Q$ pysyy.", "Levyjen välissä kenttä on homogeeninen.", "Jännite $U = Ed$ vain levyille."]}],
+   "left": [{"list": ["**Voima:** $F = QE$, suunta varauksen merkistä.", "**Energia:** $W = QU$, levosta $\\tfrac{1}{2}mv^2 = |Q|U$.", "**Kondensaattori:** kytketty $U$, irrotettu $Q$ pysyy.", "Levyjen välissä kenttä on homogeeninen.", "$U = Ed$ vain homogeenisessa kentässä."]}],
    "right": [{"fig": "kalvo/konde", "f": false}]}
  ]
 }

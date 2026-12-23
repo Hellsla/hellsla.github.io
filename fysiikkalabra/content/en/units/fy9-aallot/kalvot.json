@@ -15,7 +15,7 @@
    "left": [{"math": "f = \\frac{1}{T}", "main": true},
      {"math": "T = 2\\pi\\sqrt{\\frac{m}{k}}, \\quad T = 2\\pi\\sqrt{\\frac{l}{g}}", "main": true, "f": "k"},
      {"symbols": [["$m$", "mass ($\\text{kg}$)"], ["$k$", "spring constant ($\\text{N/m}$)"], ["$l$", "length of the pendulum ($\\text{m}$)"]], "f": "k"},
-     {"p": "$A$ is measured from the **equilibrium position**, and $T$ does not depend on it."}],
+     {"p": "$A$ is measured from the **equilibrium position**, and $T$ does not depend on it (for a pendulum: small swings only)."}],
    "right": [{"fig": "kalvo/xt", "f": false, "crop": "0 0 600 350"}]},
 
   {"type": "muistiinpano", "id": "aallot", "title": "Waves and interference", "cols": "c46",
@@ -23,7 +23,7 @@
      {"math": "v = f\\lambda", "main": true},
      {"symbols": [["$v$", "wave speed ($\\text{m/s}$), set by the medium"], ["$f$", "frequency, set by the source"], ["$\\lambda$", "wavelength ($\\text{m}$)"]]},
      {"h": "Two sources in phase"},
-     {"math": "\\Delta s = n\\lambda \\ \\text{(constructive)}", "f": "k"},
+     {"math": "\\Delta s = n\\lambda \\ \\text{(constructive)}, \\ n = 0, 1, 2, \\ldots", "f": "k"},
      {"math": "\\Delta s = (n + \\tfrac{1}{2})\\lambda \\ \\text{(destructive)}", "f": "k"}],
    "right": [{"fig": "kalvo/interf", "f": false}]},
 
@@ -38,8 +38,8 @@
   {"type": "teoria", "id": "aani", "title": "Sound: loudness and Doppler", "cols": "c46",
    "left": [{"p": "Sound is a **longitudinal pressure wave**.", "f": false},
      {"math": "L = 10\\lg\\left(\\frac{I}{I_0}\\right)\\text{dB}, \\quad I = \\frac{P}{A}", "main": true},
-     {"p": "Point source: $A = 4\\pi r^2$. Two equally loud sources: about $+3\\,\\text{dB}$."},
-     {"p": "A moving source or observer: the frequency changes when the distance changes."},
+     {"p": "Point source: $A = 4\\pi r^2$. Two equally loud independent sources: about $+3\\,\\text{dB}$."},
+     {"p": "A moving source or observer: the frequency heard differs from the source's while the distance is changing."},
      {"math": "f = f_0\\,\\frac{v}{v \\mp v_\\text{L}}", "f": "d"},
      {"p": "Upper sign when the source approaches.", "f": "d"}],
    "right": [{"fig": "kalvo/doppler", "f": false}]},
