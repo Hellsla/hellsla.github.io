@@ -50,3 +50,14 @@ Irrottamiskynnyksen 10 mA perään: "Raja on suuntaa antava, ja joillakin ihmisi
 
 ## 14. Kertauskortti "Vesivoimalan teho", määritelmä
 "Voimalan sähköteho riippuu hyötysuhteesta η, veden tiheydestä ρ, virtaamasta Q ja putouskorkeudesta h."
+
+# Kohdat A–C (23.12.2026 noin klo 17.40)
+
+## A. FY7 luku 6, induktiokuva
+Voima punainen ja nopeus sininen, muuten kuten hyväksytty luonnos. Kuvat `kuvat/fy7-6-induktio-ennen-jalkeen-1280.png` ja `-360.png` (claude/teoriakuvat-fy6-fy8 f0fb8d69; vienti #2040, e08f2358).
+
+## B. FY8 luku 7, fy8-7-L3-01 (laserin pumppaus)
+Mallivastaus "vähintään 1,9 J" pysyy (B 851). Tehtävä hyväksyy vastaukset 1,80–1,91 J, joten myös 1,8 J kelpaa. Korvaa rivin B 873 kohdan "raja 6 %".
+
+## C. FY9 Säilymislait, Sovella 7 d ja 8 b
+Vastausruutu pois molemmista, koska ne jatkavat edellistä kohtaa. Mallivastaus ja pisteytys eivät muutu. Korvaa näiltä osin rivin B 873 kohdan "vastausruutu näkyviin".
