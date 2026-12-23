@@ -785,7 +785,7 @@
    "title": "Tuulipuiston sähkön siirto",
    "source": "example",
    "source_note": "Tilanne, kaapelin resistanssi ja hinnat on keksitty esimerkiksi.",
-   "text": "Rannikolle suunnitellaan tuulipuistoa. Sen generaattorit tuottavat tehon $12\\,\\text{MW}$ jännitteellä $20\\,\\text{kV}$. Teho siirretään $40\\,\\text{km}$:n päähän kaapelilla. Kaapelin kokonaisresistanssi on $4{,}8\\,\\Omega$. Laskuissa kaapelin resistanssi on vakio, ja siirto lasketaan kuin tasavirralla.\n\nPuisto tuottaa vuodessa energian, joka vastaa $4000\\,\\text{h}$:n käyttöä teholla $12\\,\\text{MW}$. Häviöenergian arvo on $50\\,\\text{€/MWh}$.\n\n| Vaihtoehto | Siirtojännite | Lisäkustannus |\n|---|---|---|\n| A: suora siirto | $20\\,\\text{kV}$ | $0$ |\n| B: muuntajat molemmissa päissä | $110\\,\\text{kV}$ | $3{,}0\\,\\text{M€}$ |",
+   "text": "Rannikolle suunnitellaan tuulipuistoa. Sen generaattorit tuottavat tehon $12\\,\\text{MW}$ jännitteellä $20\\,\\text{kV}$. Teho siirretään $40\\,\\text{km}$:n päähän kaapelilla. Kaapelin kokonaisresistanssi on $4{,}8\\,\\Omega$. Laskuissa kaapelin resistanssi on vakio, ja siirto lasketaan kuin tasavirralla.\n\nLaskuissa oletetaan, että puisto toimii vuodessa $4000\\,\\text{h}$ teholla $12\\,\\text{MW}$ ja on muun ajan pysähdyksissä. Häviöenergian arvo on $50\\,\\text{€/MWh}$.\n\n| Vaihtoehto | Siirtojännite | Lisäkustannus |\n|---|---|---|\n| A: suora siirto | $20\\,\\text{kV}$ | $0$ |\n| B: muuntajat molemmissa päissä | $110\\,\\text{kV}$ | $3{,}0\\,\\text{M€}$ |",
    "parts": [
     {
      "id": "a",

@@ -115,7 +115,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.56, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."},
+        {"value": 0.56, "feedback": "Check the factor $2\\pi$. The frequency and the angular frequency are different quantities."},
         {"value": 0.3519, "feedback": "You found the voltage of one turn only. The turns of a coil are connected in series."},
         {"value": 2.488, "feedback": "This is the rms value. The question asks for the peak value."}
       ]

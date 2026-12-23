@@ -238,7 +238,7 @@
       ],
       "answer": 314.0,
       "unit": "lx",
-      "tolerance": 0.015,
+      "tolerance": 0.016,
       "data": {
         "caption": "Anturin lukema kalvon kulman funktiona",
         "columns": [

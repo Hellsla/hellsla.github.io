@@ -230,7 +230,7 @@ missä $m$ on magneetin massa (kg), $g = 9{,}81\,\text{m/s}^2$, $h$ pudotuskorke
 ```kaavat
 hetkellinen teho :: P = F v
 ```
-missä $P$ on teho (W), $F$ jarruttava voima (N) ja $v$ vauhti (m/s). Sama kaava pätee jokaiseen pyörrevirtajarruun: jarruttava voima kertaa vauhti on teho, jolla liike-energia muuttuu sisäenergiaksi.
+missä $P$ on teho (W), $F$ jarruttava voima (N) ja $v$ vauhti (m/s). Sama kaava pätee jokaiseen pyörrevirtajarruun: jarruttava voima kertaa vauhti on teho, jolla mekaaninen energia muuttuu sisäenergiaksi.
 
 <svg data-fig="energy" viewBox="0 0 600 360" role="img" aria-label="Pylväskuvaaja mittakaavassa: energiat, kun 20 gramman magneetti on pudonnut metrin pituisen putken läpi. Muoviputkessa potentiaalienergian väheneminen 196 millijoulea on kokonaan muuttunut liike-energiaksi, eikä sisäenergiaa synny. Kupariputkessa potentiaalienergia vähenee yhtä paljon, mutta liike-energiaa on vain 0,2 millijoulea, niin vähän ettei pylväs näy, ja lähes kaikki, 196 millijoulea, on muuttunut putken sisäenergiaksi." style="max-width:100%;font-size:24px">
   <line x1="100" y1="227.5" x2="560" y2="227.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

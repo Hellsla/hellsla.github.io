@@ -785,7 +785,7 @@
    "title": "Power transmission from a wind farm",
    "source": "example",
    "source_note": "The situation, the resistance of the cable and the prices have been made up as an example.",
-   "text": "A wind farm is planned for the coast; its generators produce a power of $12\\,\\text{MW}$ at a voltage of $20\\,\\text{kV}$. The power is transmitted $40\\,\\text{km}$ away by a cable whose total resistance is $4.8\\,\\Omega$. In the calculations the resistance of the cable is assumed constant and the transmission is calculated as if with direct current.\n\nIn a year the farm produces the energy that corresponds to $4000\\,\\text{h}$ of use at the power $12\\,\\text{MW}$, and the value of the lost energy is $50\\,\\text{€/MWh}$.\n\n| Option | Transmission voltage | Extra cost |\n|---|---|---|\n| A: direct transmission | $20\\,\\text{kV}$ | $0$ |\n| B: transformers at both ends | $110\\,\\text{kV}$ | $3.0\\,\\text{M€}$ |",
+   "text": "A wind farm is planned for the coast; its generators produce a power of $12\\,\\text{MW}$ at a voltage of $20\\,\\text{kV}$. The power is transmitted $40\\,\\text{km}$ away by a cable whose total resistance is $4.8\\,\\Omega$. In the calculations the resistance of the cable is assumed constant and the transmission is calculated as if with direct current.\n\nIn the calculations the farm is assumed to run for $4000\\,\\text{h}$ a year at the power $12\\,\\text{MW}$ and to stand still the rest of the time. The value of the lost energy is $50\\,\\text{€/MWh}$.\n\n| Option | Transmission voltage | Extra cost |\n|---|---|---|\n| A: direct transmission | $20\\,\\text{kV}$ | $0$ |\n| B: transformers at both ends | $110\\,\\text{kV}$ | $3.0\\,\\text{M€}$ |",
    "parts": [
     {
      "id": "a",
