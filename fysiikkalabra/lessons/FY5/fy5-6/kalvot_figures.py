@@ -171,3 +171,19 @@ def titan():
 
 
 FIGURES = {"orbit": orbit, "vr": vr, "paino": paino, "title": title, "radius": radius, "iss": iss, "mass": mass, "geo": geo, "titan": titan}
+
+
+def _pad(draw, l=0, t=0, r=0, b=0):
+    """The same figure with a little more room round it, so that no label is cut at the edge on a slide."""
+    def wide():
+        def grow(m):
+            x, y, w, h = map(float, m[1].split())
+            return f'viewBox="{x - l:g} {y - t:g} {w + l + r:g} {h + t + b:g}"'
+        return re.sub(r'viewBox="([^"]+)"', grow, draw(), count=1)
+    return wide
+
+
+FIGURES["title"] = _pad(FIGURES["title"], t=9)
+FIGURES["iss"] = _pad(FIGURES["iss"], t=9)
+FIGURES["mass"] = _pad(FIGURES["mass"], b=6)
+FIGURES["cannon"] = _pad(page.FIGURES["cannon"], t=6)
