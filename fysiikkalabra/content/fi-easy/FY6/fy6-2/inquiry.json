@@ -112,8 +112,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Valitse mittajohtojen paikka ja valitsimen asento. Seuraa näytön lukemaa ja lamppua.",
-      "howto": "*Mittarin kytkentä* valitsee, mihin mittajohdot kosketetaan. Ne voivat olla sarjassa jommassakummassa yläjohdon aukossa. Ne voivat olla myös lampun, vastuksen tai pariston rinnalla. *Valitsin* valitsee suureen ja mittausalueen, kuten oikean yleismittarin kiertokytkin. Virta-alueella $10\\,\\text{A}$ punainen johto siirtyy omaan liittimeensä. *Paristoja* muuttaa paristojen määrää. Näyttö näyttää lukeman alueen resoluutiolla. Jos arvo on yli alueen, näytössä on OL. Violetit nuolet näyttävät virran suunnan pariston plusnavasta miinusnapaan, kun piirissä kulkee virtaa.",
+      "text": "Kytke mittari. Valitse valitsimen asento. Seuraa näytön lukemaa ja lamppua.",
+      "howto": "Vedä punainen ja musta mittapää piiriin. Voit valita paikan myös kohdasta *Mittarin kytkentä*. Voit valita kytkennän sarjaan jompaankumpaan yläjohdon aukkoon. Voit valita myös kytkennän lampun, vastuksen tai pariston rinnalle. *Valitsin* valitsee suureen ja mittausalueen, kuten oikean yleismittarin kiertokytkin. Virta-alueella $10\\,\\text{A}$ punainen johto siirtyy omaan liittimeensä. *Paristoja* muuttaa paristojen määrää. Näyttö näyttää lukeman alueen resoluutiolla. Jos arvo on yli alueen, näytössä on OL. Violetit nuolet näyttävät virran suunnan pariston plusnavasta miinusnapaan, kun piirissä kulkee virtaa. Jos mittapäät ovat väärin päin, lukemassa on miinusmerkki.",
       "model": "Paristot ovat ihanteellisia: kunkin jännite on $1{,}5\\,\\text{V}$ virrasta riippumatta. Lampun resistanssi on mallissa vakio $15\\,\\Omega$. Oikean hehkulampun resistanssi kasvaa, kun se lämpenee. Vastuksen resistanssi on $30\\,\\Omega$. Mittarin oma resistanssi on jännitealueilla $10\\,\\text{M}\\Omega$, alueella $200\\,\\text{mA}$ se on $1{,}0\\,\\Omega$ ja alueella $10\\,\\text{A}$ se on $0{,}010\\,\\Omega$. Jos mittarin läpi kulkee suurempi virta kuin alue näyttää, sulake palaa ja mittari irtoaa piiristä. Mallissa uusi sulake on paikallaan heti, kun kytkentää tai valitsinta muutetaan. Lukemat ovat mallin laskemia arvoja, eivät mittauksia.",
       "calc": "Malli ratkaisee piirin virran ja jännitteet resistanssien avulla, kuten luvussa *Resistanssi ja Ohmin laki*. Mittari on piirissä yhtenä osana oman resistanssinsa kanssa. Siksi alueella $200\\,\\text{mA}$ virta on $97{,}8\\,\\text{mA}$ eikä $100\\,\\text{mA}$. Mittarin oma resistanssi pienentää virtaa hieman. Alueella $10\\,\\text{A}$ eroa ei näy. Näytön lukema pyöristetään alueen resoluutioon: $0{,}001\\,\\text{V}$, $0{,}01\\,\\text{V}$, $0{,}1\\,\\text{mA}$ tai $0{,}01\\,\\text{A}$. Mallissa lamppu palaa, kun sen teho on vähintään $4\\,\\text{mW}$."
     },
@@ -144,7 +144,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
@@ -211,7 +212,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
@@ -278,7 +280,8 @@
           "sarja2": "sarjaan lampun ja vastuksen väliin",
           "lamppu": "lampun rinnalle",
           "vastus": "vastuksen rinnalle",
-          "paristo": "pariston rinnalle"
+          "paristo": "pariston rinnalle",
+          "ei": "ei kytketty"
         },
         "alue": {
           "V2": "jännite, alue $2\\,\\text{V}$",
@@ -332,7 +335,7 @@
       "criteria": [
         "Kerroin, että virtamittarin lukema oli molemmissa sarjapaikoissa sama. Selitin sen sillä, ettei varausta katoa.",
         "Kerroin jännitemittarin lukemat rinnalla ($1{,}50\\,\\text{V}$, lamppu palaa) ja sarjassa ($4{,}50\\,\\text{V}$, lamppu sammuu).",
-        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa. Selitin myös, että virtamittarin pieni resistanssi ohittaa lampun rinnalla.",
+        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa. Selitin myös, että rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
         "Totesin, että lukemat ovat mallin arvoja."
       ]
     },
@@ -488,7 +491,7 @@
         "Selitin, että virtamittari on sarjassa, joten koko virta kulkee sen läpi. Pieni resistanssi pitää mittarin yli jäävän jännitteen ja virran muutoksen pienenä.",
         "Totesin, että oikea mittari muuttaa piiriä aina vähän. Se on yksi mittausepävarmuuden lähde."
       ],
-      "model": "Jännitemittari kytketään osan rinnalle. Sen kautta syntyy osan ohi kulkeva rinnakkainen tie. Jos mittarin resistanssi olisi pieni, osa virrasta kulkisi mittarin kautta. Osan virta ja jännite muuttuisivat. Mittari näyttäisi eri arvon kuin ilman mittaria. Suuri resistanssi, esimerkiksi $10\\,\\text{M}\\Omega$, pitää mittarin virran niin pienenä, ettei piiri käytännössä muutu. Virtamittari kytketään sarjaan, joten koko mitattava virta kulkee sen läpi. Jos sen resistanssi olisi suuri, se pienentäisi juuri sitä virtaa, jota mitataan. Lisäksi osa pariston jännitteestä jäisi mittarin yli. Pieni resistanssi pitää tämän vaikutuksen pienenä. Simulaatiossa alueen $200\\,\\text{mA}$ mittari pienensi virtaa vain noin $2\\,\\%$. Ihanteellinen mittari ei muuttaisi piiriä lainkaan. Oikea mittari muuttaa sitä aina vähän, ja se on yksi mittausepävarmuuden lähde."
+      "model": "Jännitemittari kytketään osan rinnalle. Sen kautta syntyy osan ohi kulkeva rinnakkainen tie. Jos mittarin resistanssi olisi pieni, osa virrasta kulkisi mittarin kautta. Silloin komponentin virta ja jännite muuttuisivat. Mittari näyttäisi eri arvon kuin ilman mittaria. Suuri resistanssi, esimerkiksi $10\\,\\text{M}\\Omega$, pitää mittarin virran niin pienenä, ettei piiri käytännössä muutu. Virtamittari kytketään sarjaan, joten koko mitattava virta kulkee sen läpi. Jos sen resistanssi olisi suuri, se pienentäisi juuri sitä virtaa, jota mitataan. Lisäksi osa pariston jännitteestä jäisi mittarin yli. Pieni resistanssi pitää tämän vaikutuksen pienenä. Simulaatiossa alueen $200\\,\\text{mA}$ mittari pienensi virtaa vain noin $2\\,\\%$. Ihanteellinen mittari ei muuttaisi piiriä lainkaan. Oikea mittari muuttaa sitä aina vähän, ja se on yksi mittausepävarmuuden lähde."
     },
     {
       "id": "lahtolippu",

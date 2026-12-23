@@ -76,7 +76,7 @@
 **Formula:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ U^2 &= PR \\ U &= \sqrt{PR} \end{aligned}$$
 **Conversions:** $R = 1.0\,\text{k}\Omega = 1.0 \cdot 1000\,\Omega = 1000\,\Omega$
 **Substitution:** $U = \sqrt{0.25\,\text{W} \cdot 1000\,\Omega} = \sqrt{250\,\text{V}^2} = 15.8\,\text{V}$
-**Answer:** $16\,\text{V}$, two significant figures like the power and the resistance.
+**Answer:** $15\,\text{V}$, two significant figures like the power and the resistance. The limit value is rounded down so that the limit is not exceeded.
 **Reasonableness:** Check: $$(15.8\,\text{V})^2 : 1000\,\Omega = 0.25\,\text{W}$$. The unit $\sqrt{\text{W} \cdot \Omega} = \sqrt{\text{V}^2} = \text{V}$ is correct. In an ordinary $5\,\text{V}$ or $9\,\text{V}$ circuit the resistor is therefore in the safe range, even if the whole voltage were across the resistor.
 
 ## fy6-6-L2-04

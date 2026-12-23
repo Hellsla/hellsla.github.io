@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: fba83b8dd91c400c
-
-Mode: full review of the English translation (task 88.4e, round 1) against the approved Finnish exam (fi science PASS b1a896e1400b409c).
+CONTENT-HASH: d3ef548ffd568159
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-k3 b, Formula (as in the Finnish): $p$, $n$ and $r$ in $\Delta U = p \cdot U_R + n \cdot r$ are not named. "$p$ the percentage error, $n$ the number of digits, $r$ the resolution" would do.
-- fy6-k7 c, Formula: $R_\text{k}$ is the resistance of the cable (Finnish "kaapeli"); an English reader cannot infer the subscript. Name it once. In k1 c the same symbol $R_\text{k}$ means the total resistance.
-- fy6-k5 d, conclusion detail: "exceeding which as the voltage of the dynamo varies could damage the capacitor" is hard to read.
+- tasks.json, fy6-k7 e: two criteria say "battery bank", the task and the solution "battery pack" (open since the previous reports).
+- solutions.md, fy6-k7: R_k is the resistance of the cable, I_k the short-circuit current; R_cable would be clearer (open since the previous reports).
 
 ## Checked
-- **Delta (B 536) from a8cd92824eb0a28b; earlier checks stand.** Only fy6-k7 d changed: a short circuit "can release a large part of" the $10\,\text{kWh}$ as an arc and heat. This is right: a short need not empty the pack, and "can" is kept. It agrees with the $6.4\,\text{kA}$ of the same part. No number changed. Hash fba83b8dd91c400c at start and end.
-- Script, fi against en tasks.json: same keys, sections, choose rules, points, criteria, `correct` indices, answers, units and tolerances; every number in every string agrees. No difference.
-- solutions.md: 379 non-empty lines in both; numbers, relation signs, $\Delta$, $\pm$ and roots agree line by line. The two model figures have identical geometry; their labels and aria-labels are in English with decimal points.
-- Read side by side: every option, statement, criterion and solution step. Directions (field, force on the lower sphere, first grid positive), comparisons (dims/brightens, smaller/greater, below the line), $F_\text{A}$ and $F_\text{B}$, terminal and source voltage, resolution and error limit, and "at most" conditions keep their meaning. k1 a–j have exactly one correct option each.
-- Own recomputation: k1 e 2.5, j 9.13, 7.61, 9.35, 13.5 A; k2 17.99, 8.93, 20 ohm, 188.6 mA, 2.6 V; k3 200 ohm, 13.6 mA, 13.5 ± 0.8 mA, 136 and 74 mW, 12–18 and 13.2–14.1 mA; k4 1.375e6 V/m, 2.20e-13 N, 40.2 km/s, 1.10e19 1/s, 0.207 kg, 1936 W both ways; k5 2.1 C, 4.76 and 3.82 J, 255 s, 3.3 and 7.5 mA, 411 and 542 s; k6 2.24 mN, 25.0 nC, 12 % shortfall, uncertainties 7, 5 and 4 %; k7 10.24 and 7.58 kWh, 97.7 A, 114 W, 6.4 kA, 391 A, 610 and 76 W, exact 100 A and 467 A. All agree with answers.py and the text.
-- Hash a8cd92824eb0a28b at start and end.
+- Recomputed with my own formulas (one script): k3 13.5 ± 0.8 mA and the current ranges; k4 1.375 MV/m, 40.2 km/s, 1.10·10¹⁹ 1/s, 0.207 kg, 1936 W; k5 3.82 J, 255, 411 and 542 s; k6 slope 5.6·10⁻⁶ and 25.0 nC; k7 6400 A, 97.7 A, 114 W, 391 A, 610 W, exact 467 A and 874 W.
+- k2 d: 188.6 mA rounds to the 190 mA of the figure, its description and the solution; the tolerances 6 % and 8 % fit the accepted 0.18–0.20 A and 2.4–2.8 V.
+- k1 b: with the internal resistance taken into account the lamp goes out; one right option.
+- k1 answers a–j: one right option each.
+- k7 d: 6.4 kA is 51 times 125 A; "about 6 kA" is inside the 5 % tolerance only from 6.08 kA, but the rubric accepts it. The rubric no longer asks for insulated tools, which the task did not ask for.
+- k7 e: the comparison with the fuse is in the task, the rubric and the solution.
+- Points: 20 + 2 · 15 + 20 = 70, and every part is the sum of its criteria.
+- Hash the same at the start and at the end.

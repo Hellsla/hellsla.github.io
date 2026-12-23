@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 1d512ee12420595c
+CONTENT-HASH: 456987fa809ed599
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] fy6-s1 and fy6-s2 circuit figures: the current arrows are in the momentum purple `#7048e8`; name the implication to the teacher, no change asked.
-- [Minor] fy6-s2 figure: the lamp ratings are small muted grey type; raise to ink colour.
-- [Minor] fy6-s2: the task text could introduce $R_\text{k}$ once.
+- [Minor] tasks.json — "creep of the reading" is unidiomatic — "drift of the reading".
+- [Minor] internal-resistance symbol — R_int here and R_s elsewhere in the course — use one, or keep with its definition.
+- [Minor] s1 model-answer graph and s2 circuit — smallest labels about 10-11 px at 360 px — enlarge slightly.
 
 ## Checked
-- Round 4 delta: only the fy6-s4 rubric (tasks.json, criterion b/math) changed: `ΔE = 14.85 J − 7.99 J = 6.86 J` is now a two-row aligned block.
-- Rebuilt-preview (preview/, current; site/ was stale) rendered at 360 px with every box open, own Chrome capture of the rubric reveal (.crit-detail of fy6-s4 b): the block shows ΔE = 14.85 J − 7.99 J over = 6.86 J aligned at the equals sign, scrollWidth = clientWidth (276 px), formula right edge 308 px inside the card edge 319 px, page scrollWidth 360, no red KaTeX source. Opened fi and en captures; fi-easy measured identical.
-- Figures and the rest unchanged since my previous PASS.
+- Re-review of the change only: the re-wrapped fy6-s4 b rubric detail and the fy6-s2 d solutions formula; the rest of the page rests on the previous full review.
+- Opened: own 390 px captures of both formulas from preview/en/FY6-sovella.html with all details open (the packet has no English captures).
+- Both formulas fit at 390 and 360 px: nothing past the clipping edge, no page overflow, no KaTeX error. Rows align at '=', continuation rows read as one sum, units complete.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

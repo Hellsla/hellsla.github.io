@@ -1510,6 +1510,7 @@ date	figure	hash
 2026-12-22	fy8-9/kuvaaja	13f1243085df5590
 2026-12-22	fy8-1/energia	a310e7803eeb163e
 2026-12-22	fy8-1/kuvaaja	e159be8db2d5bc3f
+2026-12-22	fy6-15/merkki-3	74676f7a8733a053
 2026-12-22	fy1-6/vt-graph	7b56fb30ff250b39
 2026-12-22	fy1-6/same-fall	c53b7aea2f22fbd6
 2026-12-13	fy7-3/opt-axis-half	7732e518fc3e191a
@@ -1527,6 +1528,15 @@ date	figure	hash
 2026-12-22	fy7-9/opt-peak-double	4ecead154c87f10a
 2026-12-22	fy7-9/opt-peak-taller	381ac5116ea2c526
 2026-12-22	fy7-9/opt-peak-quarter	5a9cfc068cbabad4
+2026-12-23	fy6-2/pick-parallel-lamp	343782cd15b8fbb3
+2026-12-23	fy6-2/pick-parallel-battery	fba60eaa8809b324
+2026-12-23	fy6-2/pick-series-gap	9a2596d5b4cd9d2e
+2026-12-23	fy6-2/pick-unconnected	dbf25b0b3b51879a
+2026-12-23	fy6-16/talo-ex	ae36014e60234098
+2026-12-22	fy6-15/merkki-3	74676f7a8733a053
+2026-12-23	fy6-1/task-switch	956da8b44777aedd
+2026-12-23	fy6-5/task-lamps	c1fff24d3d1449dd
+2026-12-23	fy6-8/task-cells	864f787336d8e1bf
 2026-12-23	fy8-6/sovitus	d56ffd7c47cf7681
 2026-12-23	fy8-14/rontgen	c6a13a5e98313075
 2026-12-23	fy8-15/skaalat	83bb003d261da3c2

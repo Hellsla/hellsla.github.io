@@ -32,7 +32,10 @@
    "text": "Kuparisen sähköjohdon johtimen pituus on $25\\,\\text{m}$ ja poikkipinta-ala $2{,}5\\,\\text{mm}^2$. Kuparin resistiivisyys on $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$. Mikä on johtimen resistanssi? Vastaa ohmeina.",
    "answer": 0.17,
    "unit": "Ω",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 1.7e-07, "feedback": "Tarkista poikkipinta-alan yksikkö. Montako neliömetriä on yksi neliömillimetri?"}
+   ]
   },
   {
    "id": "fy6-3-L1-05",
@@ -112,7 +115,11 @@
    ],
    "answer": 0.3,
    "unit": "A",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 1.2, "feedback": "Mitä resistanssille tapahtuu, kun lanka pitenee? Mitä se merkitsee virralle samalla jännitteellä?"},
+     {"value": 0.6, "feedback": "Virta ei pysy ennallaan, kun lanka vaihtuu. Mikä langan ominaisuus muuttui?"}
+   ]
   },
   {
    "id": "fy6-3-L1-09",
@@ -169,7 +176,10 @@
    "text": "Vastuksen jännite on $6{,}0\\,\\text{V}$ ja sen läpi kulkee $0{,}25\\,\\text{A}$:n virta. Jännite nostetaan $9{,}0\\,\\text{V}$:iin, ja vastuksen lämpötila pysyy samana. Kuinka suuri virta vastuksen läpi nyt kulkee?",
    "answer": 0.38,
    "unit": "A",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 0.1667, "feedback": "Kun jännite kasvaa ja resistanssi pysyy samana, kasvaako vai pieneneekö virta?"}
+   ]
   },
   {
    "id": "fy6-3-L2-02",
@@ -178,7 +188,10 @@
    "figure": "fy6-3/lamp-curve",
    "answer": 6.7,
    "unit": "Ω",
-   "tolerance": 0.05
+   "tolerance": 0.05,
+   "mistakes": [
+     {"value": 0.15, "feedback": "Mieti, kumpi jaetaan kummalla. Mikä on resistanssin yksikkö voltin ja ampeerin avulla?"}
+   ]
   },
   {
    "id": "fy6-3-L2-03",
@@ -194,7 +207,11 @@
    "text": "Konstantaanilangan halkaisija on $0{,}40\\,\\text{mm}$ ja pituus $2{,}0\\,\\text{m}$. Konstantaanin resistiivisyys on $5{,}0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$. Mikä on langan resistanssi?",
    "answer": 8.0,
    "unit": "Ω",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 1.989, "feedback": "Katso, onko annettu halkaisija vai säde. Kumpaa ympyrän pinta-alan kaava käyttää?"},
+     {"value": 25, "feedback": "Langan poikkileikkaus on ympyrä. Miten ympyrän pinta-ala lasketaan?"}
+   ]
   },
   {
    "id": "fy6-3-L2-05",
@@ -433,7 +450,10 @@
    "text": "Kuparilangan resistanssi on $0{,}80\\,\\Omega$. Lanka vedetään vetopenkissä kaksi kertaa alkuperäistä pidemmäksi. Kuparin määrä eli langan tilavuus ei muutu, ja lanka pysyy tasapaksuna. Mikä on venytetyn langan resistanssi? Perustele, miksi resistanssi muuttuu enemmän kuin pituus.",
    "answer": 3.2,
    "unit": "Ω",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 1.6, "feedback": "Pidensit lankaa, mutta tilavuus pysyy samana. Mitä silloin tapahtuu poikkipinta-alalle?"}
+   ]
   },
   {
    "id": "fy6-3-L3-02",

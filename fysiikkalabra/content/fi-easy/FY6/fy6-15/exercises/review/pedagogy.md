@@ -1,18 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 250518ce070eda9b
-SCOPE: delta md-paragraphs,numbers,typography from eabed0026abee629 base 5b3ca4f
+CONTENT-HASH: 79276cf59391c33c
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Earlier polish items stand unchanged (not touched by this diff).
-- Kaava-lohkon rivit ovat lyhyitä, mahtuvat 360 px:n näyttöön eikä mitään leikkaudu.
+None.
 
 ## Checked
-- Diff is the queue 8g change: the Kaava/Formula step now starts from basic-principle equations (P_k = UI_k, I = sum of I_k, Ohm's law per part, U = sum of parts, P = RI^2) and ends in the working formula; the order is principle, then derivation, then result, which a student who could not solve the task can follow.
-- Prose changes in solutions are reflow only (one sentence per paragraph); I compared the words removed and added and found no change in meaning, numbers or answers.
-- Series-resistance derivation (U_body + U_k) and the step-voltage lines are consistent with the chapter and with the previous chapter's Ohm's law; no step skipped.
-- Task texts, levels, counts and answers untouched; level mix as passed earlier.
-- Disk check: the aligned blocks render as separate lines in solutions.md (the packet diff shows them collapsed, a display artefact).
-- Hash unchanged at start and end.
+- Delta since the last passed report; unchanged exercises not re-read.
+- L3-02 with 30 kΩ: 230 V / 31,5 kΩ = 7,30 mA; solution and reasonableness comparison with the thresholds agree; level unchanged.

@@ -7,7 +7,10 @@
       "text": "Auton akun jännite mitataan yleismittarilla alueella $20\\,\\text{V}$, ja näyttö näyttää $12{,}46\\,\\text{V}$. Tällä alueella resoluutio on $0{,}01\\,\\text{V}$. Käyttöohjeen mukaan virheraja on $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Kuinka suuri on lukeman virheraja? Anna vastaus voltteina.",
       "answer": 0.0823,
       "unit": "V",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.0623, "feedback": "Virherajassa on kaksi osaa. Laskitko molemmat?"}
+      ]
     },
     {
       "id": "fy6-2-L1-02",
@@ -15,7 +18,10 @@
       "text": "LED-nauhan virta mitataan yleismittarin alueella $200\\,\\text{mA}$, ja näyttö näyttää $146{,}3\\,\\text{mA}$. Tällä alueella resoluutio on $0{,}1\\,\\text{mA}$ ja virheraja on $\\pm(1{,}0\\,\\% + 2\\ \\text{numeroa})$. Kuinka suuri on lukeman virheraja? Anna vastaus milliampeereina.",
       "answer": 1.663,
       "unit": "mA",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 1.463, "feedback": "Virherajassa on kaksi osaa. Laskitko molemmat?"}
+      ]
     },
     {
       "id": "fy6-2-L1-03",
@@ -39,7 +45,10 @@
       "text": "Uuden AA-pariston jännitteeksi mitataan alueella $2\\,\\text{V}$ lukema $1{,}587\\,\\text{V}$. Tällä alueella resoluutio on $0{,}001\\,\\text{V}$ ja virheraja $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Kuinka suuri on lukeman virheraja? Anna vastaus voltteina.",
       "answer": 0.009935,
       "unit": "V",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.007935, "feedback": "Virherajassa on kaksi osaa. Laskitko molemmat?"}
+      ]
     },
     {
       "id": "fy6-2-L1-06",
@@ -112,7 +121,10 @@
       "text": "Aurinkokennon jännite mitataan yleismittarin alueella $20\\,\\text{V}$, ja näyttö näyttää $5{,}98\\,\\text{V}$. Tällä alueella resoluutio on $0{,}01\\,\\text{V}$ ja virheraja $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Ilmoita mittaustulos muodossa $U \\pm \\Delta U$. Kirjoita vastauslaatikkoon virheraja $\\Delta U$ voltteina.",
       "answer": 0.0499,
       "unit": "V",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.0299, "feedback": "Virherajassa on kaksi osaa. Laskitko molemmat?"}
+      ]
     }
   ],
   "level2": [
@@ -122,7 +134,10 @@
       "text": "Pienen moottorin virta mitataan yleismittarin alueella $10\\,\\text{A}$, ja näyttö näyttää $0{,}35\\,\\text{A}$. Tällä alueella resoluutio on $0{,}01\\,\\text{A}$ ja virheraja $\\pm(2{,}0\\,\\% + 3\\ \\text{numeroa})$. Kuinka monta prosenttia lukemasta virheraja on?",
       "answer": 10.57,
       "unit": "%",
-      "tolerance": 0.08
+      "tolerance": 0.08,
+      "mistakes": [
+        {"value": 2, "feedback": "Virherajassa on kaksi osaa. Laskitko molemmat?"}
+      ]
     },
     {
       "id": "fy6-2-L2-02",
@@ -130,7 +145,10 @@
       "text": "Opiskelija kirjaa lampun virraksi $0{,}0875\\,\\text{A}$. Hän mittasi virran yleismittarin alueella $200\\,\\text{mA}$. Sen resoluutio on $0{,}1\\,\\text{mA}$ ja virheraja $\\pm(1{,}0\\,\\% + 2\\ \\text{numeroa})$. Kuinka suuri on lukeman virheraja? Anna vastaus ampeereina.",
       "answer": 0.001075,
       "unit": "A",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.000875, "feedback": "Virherajassa on kaksi osaa. Laskitko molemmat?"}
+      ]
     },
     {
       "id": "fy6-2-L2-03",
@@ -147,7 +165,10 @@
       "text": "Opiskelija haluaa mitata lampun jännitteen. Hän kytkee jännitemittarin vahingossa sarjaan lampun kanssa. Piirissä on vain $9{,}0\\,\\text{V}$:n paristo, lamppu ja mittari. Jännitemittarin resistanssi on hyvin suuri lampun resistanssiin verrattuna. Lamppu sammuu. Mitä jännitemittari näyttää? Anna vastaus voltteina.",
       "answer": 9.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0, "feedback": "Virta on hyvin pieni. Mihin pariston jännite jakautuu?"}
+      ]
     },
     {
       "id": "fy6-2-L2-05",
@@ -225,7 +246,7 @@
         "data",
         "experiment"
       ],
-      "text": "Auton akun napajännite mitataan viisi kertaa peräkkäin yleismittarin alueella $20\\,\\text{V}$. Taulukon mittaukset ovat esimerkkiaineistoa. Alueen resoluutio on $0{,}01\\,\\text{V}$ ja virheraja $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Täyteen ladatun akun lepojännite on $12{,}60\\,\\text{V}$. Lepojännite on akun jännite silloin, kun akusta ei oteta virtaa.\n\na) Laske lukemien keskiarvo.\n\nb) Laske lukemien hajonnan arvio puoleksi vaihteluvälistä.\n\nc) Laske mittarin virheraja keskiarvolle.\n\nd) Onko mittaustulos sopusoinnussa täyteen ladatun akun lepojännitteen kanssa? Perustele. Kerro myös, auttaisiko lukemien toistaminen.\n\nKirjoita vastauslaatikkoon c)-kohdan virheraja voltteina.",
+      "text": "Auton akun napajännite mitataan viisi kertaa peräkkäin yleismittarin alueella $20\\,\\text{V}$. Taulukon mittaukset ovat esimerkkiaineistoa. Alueen resoluutio on $0{,}01\\,\\text{V}$ ja virheraja $\\pm(0{,}5\\,\\% + 2\\ \\text{numeroa})$. Täyteen ladatun akun lepojännite on $12{,}60\\,\\text{V}$. Lepojännite on akun jännite silloin, kun akusta ei oteta virtaa.\n\na) Laske lukemien keskiarvo.\n\nb) Laske lukemien hajonnan arvio puoleksi vaihteluvälistä.\n\nc) Laske mittarin virheraja keskiarvolle.\n\nd) Sopiiko mittaustulos yhteen täyteen ladatun akun lepojännitteen kanssa? Perustele. Kerro myös, auttaisiko lukemien toistaminen.\n\nKirjoita vastauslaatikkoon c)-kohdan virheraja voltteina.",
       "answer": 0.08245,
       "unit": "V",
       "tolerance": 0.03,

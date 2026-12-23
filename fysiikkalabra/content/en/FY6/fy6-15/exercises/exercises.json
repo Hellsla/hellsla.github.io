@@ -39,7 +39,10 @@
       "text": "The total resistance of the two conductors of an extension cord is $0.20\\,\\Omega$, and a current of $16\\,\\text{A}$ flows in the cord. How large a thermal power is produced in the extension cord?",
       "answer": 51.2,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.2, "feedback": "The current is squared in the power formula. Check that you included the square. What unit would your result have without it?"}
+      ]
     },
     {
       "id": "fy6-15-L1-06",
@@ -88,8 +91,8 @@
           "feedback": "This describes class I, whose metal frame is protectively earthed. A class II device has no protective earthing but double or reinforced insulation."
         },
         {
-          "text": "The device operates at a low safety voltage, so there is no dangerous voltage in it at all.",
-          "feedback": "This describes class III, where the device operates at a low safety voltage. A class II device is connected to the mains voltage $230\\,\\text{V}$, and its protection lies in the insulation."
+          "text": "The device operates at a protective extra-low voltage, so there is no dangerous voltage in it at all.",
+          "feedback": "This describes class III, where the device operates at a protective extra-low voltage. A class II device is connected to the mains voltage $230\\,\\text{V}$, and its protection lies in the insulation."
         },
         {
           "text": "The casing of the device is tight and watertight, so it can be used safely in a shower.",
@@ -113,7 +116,7 @@
     {
       "id": "fy6-15-L1-09",
       "level": 1,
-      "text": "In four situations a person's body is part of an electric circuit. The contact voltages $U$ and the resistances $R$ of the current paths are example values.\n\nSituation A: a dry hand touches a part with protective low voltage, $U = 24\\,\\text{V}$ and $R = 20\\,\\text{k}\\Omega$.\n\nSituation B: a dry hand touches a live casing, shoes on, $U = 230\\,\\text{V}$ and $R = 46\\,\\text{k}\\Omega$.\n\nSituation C: a wet hand touches a live casing, $U = 230\\,\\text{V}$ and $R = 1.6\\,\\text{k}\\Omega$.\n\nSituation D: a person stands near a fallen conductor, step voltage $U = 1000\\,\\text{V}$ and $R = 25\\,\\text{k}\\Omega$.\n\nIn which order are the situations, from the smallest to the greatest current through the body?",
+      "text": "In four situations a person's body is part of an electric circuit. The contact voltages $U$ and the resistances $R$ of the current paths are example values.\n\nSituation A: a dry hand touches a part at protective extra-low voltage, $U = 24\\,\\text{V}$ and $R = 20\\,\\text{k}\\Omega$.\n\nSituation B: a dry hand touches a live casing, shoes on, $U = 230\\,\\text{V}$ and $R = 46\\,\\text{k}\\Omega$.\n\nSituation C: a wet hand touches a live casing, $U = 230\\,\\text{V}$ and $R = 1.6\\,\\text{k}\\Omega$.\n\nSituation D: a person stands near a fallen conductor, step voltage $U = 1000\\,\\text{V}$ and $R = 25\\,\\text{k}\\Omega$.\n\nIn which order are the situations, from the smallest to the greatest current through the body?",
       "kind": [
         "model",
         "reasoning"
@@ -146,7 +149,10 @@
       "text": "A kitchen socket circuit is protected by a $16\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. A kettle ($2000\\,\\text{W}$) and a microwave oven with an input power of $1200\\,\\text{W}$ are on in the circuit. How much more power can still be connected to the circuit before the rated current of the fuse is exceeded?",
       "answer": 480.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3680, "feedback": "This is the maximum power of the whole circuit. What is already switched on?"}
+      ]
     },
     {
       "id": "fy6-15-L2-02",
@@ -154,7 +160,11 @@
       "text": "An electric heater ($2000\\,\\text{W}$, $230\\,\\text{V}$) is connected to a long extension cord whose conductors have a total resistance of $0.30\\,\\Omega$. Assume that the current of the heater is the same as when it is connected directly to the socket. How large a thermal power is produced in the extension cord?",
       "answer": 22.68431,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 176300, "feedback": "The mains voltage is not across the cord. What current flows through the cord?"},
+        {"value": 2.609, "feedback": "The current is squared in the power formula. Check that you included the square. What unit would your result have without it?"}
+      ]
     },
     {
       "id": "fy6-15-L2-03",
@@ -278,7 +288,7 @@
         "data",
         "reasoning"
       ],
-      "text": "Source material: <a href=\"https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia\" target=\"_blank\" rel=\"noopener\">Tukes – notice on solar panels that plug into a socket (in Finnish)</a>\n\nSuppose that a web shop sells solar panels that come with an inverter, a device that changes the direct voltage of the panel into an alternating voltage of $230\\,\\text{V}$. The panel is connected with a plug to an ordinary socket, and it feeds electricity through the socket into the wiring of the home. Tukes, the Finnish Safety and Chemicals Agency, has published a notice about these panels. The notice is in Finnish. Its title says: “Do not use a solar panel that plugs into a socket”.\n\na) What kind of solar panel system does the notice warn about, and which dangers does it name? Also compare the direction in which energy is transferred at the socket when such a panel is connected to it and when an ordinary electrical device is connected to it.\n\nb) The largest power of the inverter of one panel is $800\\,\\text{W}$. Calculate the electric current that corresponds to a power of $800\\,\\text{W}$ at an alternating voltage of $230\\,\\text{V}$ when the power factor is assumed to be one.\n\nc) The panel is connected to a socket circuit with a $16\\,\\text{A}$ fuse. Use the physics of this chapter to explain how two dangers, an electric shock from live plug pins and overheating of the circuit cable, can arise when electricity is fed into the electrical system of a building through an ordinary socket. To support your reasoning, calculate how large a current can flow in a part of the circuit wiring without the rated current of the fuse being exceeded.\n\nd) Use the situation of the task and the title of the notice to evaluate the claim: “If an electrical device is on sale in a Finnish web shop, using it is certainly safe and allowed.”\n\nEnter the current of part b) in amperes in the answer box.",
+      "text": "Source material: <a href=\"https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia\" target=\"_blank\" rel=\"noopener\">Tukes – notice on solar panels that plug into a socket (in Finnish)</a>\n\nSuppose that a web shop sells solar panels that come with an inverter, a device that changes the direct voltage of the panel into an alternating voltage of $230\\,\\text{V}$. The panel is connected with a plug to an ordinary socket, and it feeds electricity through the socket into the wiring of the home. Tukes, the Finnish Safety and Chemicals Agency, has published a notice about these panels. The notice is in Finnish. Its title says: “Do not use a solar panel that plugs into a socket”.\n\na) What kind of solar panel system does the notice warn about, and which dangers does it name? Also compare the direction in which energy is transferred at the socket when such a panel is connected to it and when an ordinary electrical device is connected to it.\n\nb) The largest power of the inverter of one panel is $800\\,\\text{W}$. Calculate the electric current that corresponds to a power of $800\\,\\text{W}$ at an alternating voltage of $230\\,\\text{V}$ when the power is calculated as for a direct voltage, $P = UI$.\n\nc) The panel is connected to a socket circuit with a $16\\,\\text{A}$ fuse. Use the physics of this chapter to explain how two dangers, an electric shock from live plug pins and overheating of the circuit cable, can arise when electricity is fed into the electrical system of a building through an ordinary socket. To support your reasoning, calculate how large a current can flow in a part of the circuit wiring without the rated current of the fuse being exceeded.\n\nd) Use the situation of the task and the title of the notice to evaluate the claim: “If an electrical device is on sale in a Finnish web shop, using it is certainly safe and allowed.”\n\nEnter the current of part b) in amperes in the answer box.",
       "answer": 3.478261,
       "unit": "A",
       "tolerance": 0.02
@@ -291,20 +301,26 @@
       "text": "A circuit cable is dimensioned for a $10\\,\\text{A}$ fuse, and the total resistance of its conductors is $0.50\\,\\Omega$. A resident replaces a blown fuse without permission with a $25\\,\\text{A}$ fuse and connects devices that draw a total current of $22\\,\\text{A}$. How many times as large is the thermal power produced in the conductors compared with the power produced in them at a current of $10\\,\\text{A}$?",
       "answer": 4.84,
       "unit": "times",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.2, "feedback": "The heating power depends on the square of the current. Does it grow in the same ratio as the current?"}
+      ]
     },
     {
       "id": "fy6-15-L3-02",
       "level": 3,
-      "text": "A person touches the frame of a faulty device whose voltage relative to the ground is $230\\,\\text{V}$. The resistance of the body from hand to feet is $1.5\\,\\text{k}\\Omega$, but they wear undamaged, dry rubber-soled shoes, and the resistance of the shoes and the dry floor together is $100\\,\\text{k}\\Omega$. They do not touch anything else earthed at the same time.\n\nHow large a current flows through the body? Answer in milliamperes.",
-      "answer": 2.26601,
+      "text": "A person touches the frame of a faulty device whose voltage relative to the ground is $230\\,\\text{V}$. The resistance of the body from hand to feet is $1.5\\,\\text{k}\\Omega$, but they wear undamaged, dry rubber-soled shoes, and the resistance of the shoes and the dry floor together is $30\\,\\text{k}\\Omega$. They do not touch anything else earthed at the same time.\n\nHow large a current flows through the body? Answer in milliamperes.",
+      "answer": 7.301587,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 153.3, "feedback": "The current passes through more than the body. What is in series with it on the current path?"}
+      ]
     },
     {
       "id": "fy6-15-L3-03",
       "level": 3,
-      "text": "The graph shows the potential of the ground around a conductor that has fallen to the ground, in a calculated model. A person stands with their feet $1.0\\,\\text{m}$ apart directly away from the point of contact: the nearer foot is at a distance of $2.0\\,\\text{m}$ and the farther at $3.0\\,\\text{m}$. The resistance of the current path from one foot to the other, shoes included, is $4.0\\,\\text{k}\\Omega$.\n\nRead the needed values from the graph. How large a current flows from one foot to the other? Answer in milliamperes.",
+      "text": "The graph shows the potential of the ground around a conductor that has fallen to the ground, in a calculated model. A person stands with their feet $1.0\\,\\text{m}$ apart along a line pointing directly away from the point of contact: the nearer foot is at a distance of $2.0\\,\\text{m}$ and the farther at $3.0\\,\\text{m}$. The resistance of the current path from one foot to the other, shoes included, is $4.0\\,\\text{k}\\Omega$.\n\nRead the needed values from the graph. How large a current flows from one foot to the other? Answer in milliamperes.",
       "figure": "fy6-15/ex-askel",
       "answer": 50.0,
       "unit": "mA",
@@ -351,7 +367,7 @@
     {
       "id": "fy6-15-L3-05",
       "level": 3,
-      "text": "The protective earth conductor of a washing machine has broken, so the frame of the machine is not earthed. The insulation of the heating element has started to weaken: if the live conductor leaks through the insulation to the frame, the resistance $R_\\text{e}$ of the leakage path is in series with the person touching the frame. The insulation resistance was measured at two-week intervals (example data).\n\nAssume that a person standing on a wet floor touches the frame and the resistance of their current path is $R_\\text{k} = 1.5\\,\\text{k}\\Omega$. The voltage is $230\\,\\text{V}$, and the residual current device trips when the current to the ground exceeds $30\\,\\text{mA}$.\n\na) Calculate the current through the person in each measurement week.\n\nb) In which measurement does the residual current device trip? Justify from the data why the residual current device alone still does not make the situation safe in the earlier weeks.\n\nc) Calculate the greatest insulation resistance $R_\\text{e}$ at which the residual current device still trips. Answer in kilohms.\n\nWrite the result of part c) in the answer box.",
+      "text": "The protective earth conductor of a washing machine has broken, so the frame of the machine is not earthed. The insulation of the heating element has started to weaken: if the live conductor leaks through the insulation to the frame, the resistance $R_\\text{ins}$ of the leakage path is in series with the person touching the frame. The insulation resistance was measured at two-week intervals (example data).\n\nAssume that a person standing on a wet floor touches the frame and the resistance of their current path is $R_\\text{body} = 1.5\\,\\text{k}\\Omega$. The voltage is $230\\,\\text{V}$, and the residual current device trips when the current to the ground exceeds $30\\,\\text{mA}$.\n\na) Calculate the current through the person in each measurement week.\n\nb) In which measurement does the residual current device trip? Justify from the data why the residual current device alone still does not make the situation safe in the earlier weeks.\n\nc) Calculate the greatest insulation resistance $R_\\text{ins}$ at which the residual current device still trips. Answer in kilohms.\n\nWrite the result of part c) in the answer box.",
       "kind": [
         "data",
         "model",
@@ -360,11 +376,14 @@
       "answer": 6.167,
       "unit": "kΩ",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.667, "feedback": "This is the resistance of the whole current path. Which part of it belongs to the other components?"}
+      ],
       "data": {
-        "caption": "Insulation resistance $R_\\text{e}$ of the heating element",
+        "caption": "Insulation resistance $R_\\text{ins}$ of the heating element",
         "columns": [
           "Week",
-          "$R_\\text{e}\\,(\\text{k}\\Omega)$"
+          "$R_\\text{ins}\\,(\\text{k}\\Omega)$"
         ],
         "rows": [
           [

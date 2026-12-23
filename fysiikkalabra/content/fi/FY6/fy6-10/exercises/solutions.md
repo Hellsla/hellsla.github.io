@@ -154,9 +154,7 @@ Pisteet $(1 : r^2,\, F)$ asettuvat hajonnan puitteissa origon kautta kulkevalle 
 
 Suora pakotetaan kulkemaan origon kautta, koska kun $r \to \infty$, niin $1 : r^2 \to 0$ ja Coulombin lain mukaan myös $F \to 0$.
 
-Kulmakerrointa ei lueta kahdesta piirretyn suoran pisteestä, vaan se on pienimmän neliösumman sovitus origon kautta: $s = \sum xy : \sum x^2$, missä $x = 1 : r^2$ ja $y = F$.
-
-Tulos on $s = 5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$.
+Kulmakerroin luetaan sovitetulta suoralta kaukana origosta olevasta pisteestä, esimerkiksi $(2000\,\text{m}^{-2};\ 11{,}0\,\text{mN})$: $s = 11{,}0 \cdot 10^{-3}\,\text{N} : 2000\,\text{m}^{-2} = 5{,}5 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$. Laskimen tai taulukkolaskennan origon kautta kulkeva sovitus antaa saman, $5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$.
 **Kaava:** $$\begin{aligned} F &= k q^2 \cdot \dfrac{1}{r^2} \\ s &= k q^2 \\ q &= \sqrt{\dfrac{s}{k}} \end{aligned}$$
 **Muunnokset:** Voimat newtoneina: $F = 13{,}6\,\text{mN} = 13{,}6 \cdot 10^{-3}\,\text{N}$ jne., ja etäisyydet metreinä: $r = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ jne.; lopuksi $1\,\text{C} = 10^{9}\,\text{nC}$.
 **Sijoitus:** $q = \sqrt{\dfrac{5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2}{8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}}} = \sqrt{6{,}12 \cdot 10^{-16}\,\text{C}^2} = 2{,}47 \cdot 10^{-8}\,\text{C} = 24{,}7\,\text{nC}$

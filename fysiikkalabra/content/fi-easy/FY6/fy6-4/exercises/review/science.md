@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e3dadaa5c7980891
-SCOPE: delta wording from fbfd66f2dc582710 base 5ed432a
+CONTENT-HASH: 77a7c43f807341c6
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY6/fy6-4/exercises/solutions.md:233 — L2-09: the row "$U = RI \Rightarrow R = \dots$" still skips $\tfrac{U}{R} = U\cdot\tfrac{R_1+R_2}{R_1R_2}$ (C).
+- none
 
 ## Checked
-- Hash e3dadaa5c7980891 at the start and at the end.
-- The delta only moves the alignment marker in the twelve Kaava blocks: "$&I = I_1 + I_2$" becomes "$I &= I_1 + I_2$", and the other rows likewise. No symbol, number or relation changed.
-- The rows are the ones I derived in the previous round. Each final symbolic form is still the one substituted below it.
-- No $\Sigma$ is left, and the opening rows are the lesson's own principle rows.
-- answers.py (shared) recomputed in one script with my own formulas: all 19 answers agree.
+- All 19 numeric answers agree with answers.py; no mismatch over the tolerance.
+- L1-03 check: 0,2 A + 0,5 A + 0,9 A = 1,6 A is near 1,50 A.
+- Redrawn mixed circuit figure: the 40 Ω resistor in series with 60 Ω and 120 Ω in parallel, as the task says.
+- Choice tasks have one right option each; ranking 110, 132, 150, 265, 550 Ω is right.
+- Content hash the same at the start and at the end.

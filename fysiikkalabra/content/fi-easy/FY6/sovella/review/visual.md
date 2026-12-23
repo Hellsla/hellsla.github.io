@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9531f6927031d399
+CONTENT-HASH: 7c556f542d3f3549
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] tasks.json fy6-s1 text: the situation paragraph is about 170 words; split it into set-up, series and last reading.
-- [Minor] fy6-s3 d: the aligned block is followed by a lone full stop; move it into the sentence.
-- [Minor] fy6-s1 graph description: say the data are illustrative.
+- [Minor] task 1 b model answer: after the boxed value the text starts "Ja $R_\text{s} \approx 1{,}2\,\Omega$." — "Lähdejännite on $E \approx 4{,}6\,\text{V}$ ja sisäinen resistanssi $R_\text{s} \approx 1{,}2\,\Omega$."
+- [Minor] task 3 text: "jonka ilma kestää ilman kipinää" — "jonka ilma kestää niin, ettei synny kipinää".
+- [Minor] task 1 b graph at 390 px: small tick and value labels — enlarge when the figure is next edited.
 
 ## Checked
-- Round 4 delta: only the fy6-s4 rubric (tasks.json, criterion b/math) changed: `ΔE = 14,85 J − 7,99 J = 6,86 J` is now a two-row aligned block.
-- Rebuilt-preview (preview/, current; site/ was stale) rendered at 360 px with every box open, own Chrome capture of the rubric reveal (.crit-detail of fy6-s4 b): the block shows ΔE = 14,85 J − 7,99 J over = 6,86 J aligned at the equals sign, scrollWidth = clientWidth (276 px), formula right edge 308 px inside the card edge 319 px, page scrollWidth 360, no red KaTeX source. Opened fi and en captures; fi-easy measured identical.
-- Figures and the rest unchanged since my previous PASS.
+- Re-review of the change only: the re-wrapped fy6-s4 b rubric detail and the fy6-s2 d solutions formula; the rest of the page rests on the previous full review.
+- Opened: own 390 px captures of both formulas from preview/fi-easy/FY6-sovella.html with all details open (the packet has no Selkeä suomi captures).
+- Both formulas fit at 390 and 360 px: nothing past the clipping edge, no page overflow, no KaTeX error. Rows align at '=', continuation rows read as one sum, units complete.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

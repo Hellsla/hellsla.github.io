@@ -174,7 +174,7 @@ where $t$ is the charging time ($\text{h}$) and $P$ the power taken from the gri
   <circle cx="340" cy="89" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="265" y="52.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{charge}\ 90\,\%$</span></div></foreignObject>
   <circle cx="424" cy="279" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
-  <foreignObject x="349" y="234.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{charge}\ 99\,\%$</span></div></foreignObject>
+  <foreignObject x="434" y="242.5" width="150" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{charge}\ 99\,\%$</span></div></foreignObject>
 </svg>
 
 ```pysahdy
@@ -183,7 +183,7 @@ $20\,\text{kWh}$ must be stored in the battery. The efficiency is $0.90$ and the
 $t = \tfrac{W_\text{battery}}{\eta P}$. Substituting: $\tfrac{20\,\text{kWh}}{0.90 \cdot 5.0\,\text{kW}} \approx 4.4\,\text{h}$.
 ```
 
-This chapter assumes that the current and voltage of the charging equipment are in phase, that is, the power factor is approximately one. Then the power of a single-phase device is $P = UI$. In an evenly loaded three-phase system, where the device draws the same current from each phase conductor, the total power in this model is
+In this chapter the power of the charging equipment is calculated in the same way as with a direct voltage. Then the power of a single-phase device is $P = UI$. In an evenly loaded three-phase system, where the device draws the same current from each phase conductor, the total power in this model is
 ```latex
 P = 3UI
 ```
