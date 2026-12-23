@@ -56,7 +56,7 @@
 
     {"type": "tilanne", "id": "antihiukkaset", "title": "Antiparticles and annihilation", "cols": "c46",
      "left": [
-       {"p": "**Antiparticle:** same mass, opposite charge (for example the positron $e^+$)."},
+       {"p": "**Antiparticle:** same mass, opposite charge (e.g. a positron $e^+$)."},
        {"p": "When an electron and a positron are **nearly at rest** and annihilate, two photons are produced that leave in opposite directions, each with ${n:annih-keV:3}\\,\\text{keV}$."},
        {"p": "**Pair production:** close to a nucleus a photon can turn into a pair $e^-$ and $e^+$ only if $hf \\ge {n:pair-MeV:4}\\,\\text{MeV}$."}
      ],

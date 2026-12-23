@@ -9,7 +9,7 @@
  "Kaasua lämmitetään ja mäntä nousee.": "The gas is heated and the piston rises.",
  "mäntä nousee,": "piston rises,",
  "Raskas paino männän päällä, mäntä pysyy paikallaan.": "A heavy weight on the piston, the piston stays in place.",
- "paino": "weight",
+ "paino": "load",
  "raskas paino,": "heavy weight,",
  "mäntä paikallaan": "piston stays put",
  "Kaksi (V, p)-kuvaajaa samassa mittakaavassa. A: paine 200 kilopascalia, tilavuus kasvaa 1,0 litrasta 2,0 litraan. B: paine 100 kilopascalia, tilavuus kasvaa 1,0 litrasta 4,0 litraan.": "Two (V, p) graphs on the same scale. A: pressure 200 kilopascals, the volume grows from 1.0 litres to 2.0 litres. B: pressure 100 kilopascals, the volume grows from 1.0 litres to 4.0 litres.",

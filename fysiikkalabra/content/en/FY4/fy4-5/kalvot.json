@@ -202,11 +202,11 @@
   {
    "type": "ennusta",
    "id": "hissi",
-   "title": "An elevator accelerates upward. Which free-body diagram is correct?",
+   "title": "An lift accelerates upward. Which free-body diagram is correct?",
    "box": "Predict",
    "left": [
     {
-     "p": "The diagrams show the forces on a person standing in the elevator.",
+     "p": "The diagrams show the forces on a person standing in the lift.",
      "f": false
     },
     {
@@ -381,7 +381,7 @@
      "f": "s"
     }
    ],
-   "notes": "The students first work out the order of N and G in all three. Then ask: what about an accelerating elevator?"
+   "notes": "The students first work out the order of N and G in all three. Then ask: what about an accelerating lift?"
   }
  ]
 }
