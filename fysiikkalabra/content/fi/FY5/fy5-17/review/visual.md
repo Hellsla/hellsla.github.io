@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b68b6dd481377ab4
+CONTENT-HASH: d6d1f55534cb9544
 
 ## Blocking
 
 ## Polish
-- [Minor] figure `a-scan` — the transmit pulse at t = 0 lies against the y-axis and is easy to miss — draw it in another colour or start the axis slightly left of 0.
 
 ## Checked
-- Delta: fig-1-390 (hero), fig-2-390 (A-scan, zoomed), fig-4-390, fig-5-390 (new scale note fits), stage-tutki-390-1, theory-1280-2.
+- Delta (inquiry.json, 103 -> 145 degrees in the prompt): stage-tarkista-390-1 and -2, recaptured for this hash. The value renders in KaTeX, the case ending reads correctly, and the task card and choices keep their layout.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

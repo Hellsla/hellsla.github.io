@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 939069fe66c7ff07
+CONTENT-HASH: c2474fb36b5150fe
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review of the fi-easy lesson since the previous visual report (source diff read).
-- all fig-*-390 captures (one montage); changed pictures (hero, kaiku) with their labels.
-- Pohjatiedot opened at 390; changed text re-rendered at 390; stage-selita-390-1.
+- Delta (inquiry.json, 103 -> 145 degrees in the prompt): stage-tarkista-390-1 and -2, recaptured for this hash. The value renders in KaTeX, the case ending reads correctly, and the task card and choices keep their layout.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

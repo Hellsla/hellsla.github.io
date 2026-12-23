@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 170a928bf48903f3
+CONTENT-HASH: 2863c3c2fe89d87f
 
 ## Blocking
-None.
 
 ## Polish
+- `exercises/solutions.md:116` (L3-01, Substitution) — still writes 42 dB and 80 dB where the data are now 42.0 dB and 80.0 dB, and $I_K$ as 1.0 · 10⁻⁴ W/m² beside $I_H$ = 1.90 · 10⁻⁴ W/m² — write 42.0, 80.0 and 1.00.
 
 ## Checked
-- Delta: L3-01 now asks the rise of the level; the other changes in the diff are wording.
-- L3-01 recomputed: 42 + 10 lg 12 000 = 82.79 dB for the shouts; with 80 dB added as intensities 84.63 dB; rise 4.63 dB. Text, answer, solution and answers.py agree, and the stated answer 4.6 dB is accepted by the tolerance.
-- The task states what the solution needs: equal intensities, independent sources, the address system playing before and during the shouts.
-- The solution's reasonableness check holds: a quieter source adds less than 3 dB to the shouts, here about 2 dB.
-- Reworded feedback on substituting centimetres: the area in the intensity formula is in square metres; 8·10⁻¹¹ is the value that error gives.
-- Hash the same at the end.
+- Delta: only the L3-01 text (42.0 dB, 80.0 dB, answer to one decimal place) and the Given line changed; the rest of the set was not reviewed again.
+- L3-01 recomputed: shouts 82.79 dB, all sources 84.63 dB, rise 4.63 dB; key, solution and answers.py agree.
+- One decimal place fits data given to 0.1 dB; the window 4.54–4.72 dB accepts 4.6 and rejects 5.8, 3.0 and 2.8 (the usual mistakes).
+- The task still states equal intensities, independent sources and the address system playing before and during the shouts.
+- Hash the same at the start and the end.

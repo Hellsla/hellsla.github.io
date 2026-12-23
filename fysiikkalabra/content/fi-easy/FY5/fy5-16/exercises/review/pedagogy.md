@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7bdee8b5525f9576
+CONTENT-HASH: f895684a67d41565
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the reworded L2-04 hint (value 0.225) points at the inverted ratio by asking which level drop the reverberation time refers to and how it compares with the measured one; gives no number; language clear. solutions.md change is teacher-approved.
+- Delta only: the part c) answer on the action values, one answer sentence and figure descriptions; the exercises.json change is teacher-approved.
+- The new wording is in short sentences and separates "reached or exceeded" from "exceeded" clearly.
+- The figure descriptions give the same data as the figures to a reader who cannot see them.
