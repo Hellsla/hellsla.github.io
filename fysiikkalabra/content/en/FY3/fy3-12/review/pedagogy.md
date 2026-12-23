@@ -4,7 +4,7 @@ CONTENT-HASH: 9d28409525613a96
 ## Blocking
 
 ## Polish
-- content/en/FY3/fy3-12/inquiry.json:127 — the question of item "tase" says "According to the table", although the same values are now also in the figure — "According to the table and the figure, what makes the ground warmer with an atmosphere?"
+- content/en/FY3/fy3-12/inquiry.json:130 — the question of item "tase" says "According to the table", although the same values are now also in the figure — "According to the table and the figure, what makes the ground warmer with an atmosphere?"
 
 ## Checked
 - Balance figure in item "tase": legible at 360 px, labelled arrows (colour not alone), widths show 390 = 240 + 150.
