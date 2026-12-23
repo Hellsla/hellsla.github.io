@@ -7,8 +7,8 @@ CONTENT-HASH: b4959a7ffbda3e44
 
 ## Checked
 - Delta since rev 88dd137528, English wording only: solutions.md (hub dynamo e, Principle) and tasks.json (pyrometer scoring detail).
-- preview/en/FY7-sovella.html predates the change and was not rebuilt: both new sentences judged from source, not as rendered. Both read clearly; inline maths unchanged.
-- Opened: own Chrome renders of one existing pyrometer solution paragraph from the old preview at 500 and 1280 px (readable, no clipping). No 390 px capture; the changed sentences were not captured.
+- Opened `vis-sk/0-360`, `0-1280` (dynamo e) and `1-360`, `1-1280` (pyrometer), from the preview built after the change: both changed sentences seen rendered, wrap cleanly and read clearly; no clipping or overflow; inline `P_lamp : η` renders correctly and stays on one line.
+- The captures are paragraph crops at 360 and 1280 px; surrounding page layout was not re-judged from them.
 - Figures and all other text not re-inspected; they rely on the previous PASS.
 
 ## Scores
