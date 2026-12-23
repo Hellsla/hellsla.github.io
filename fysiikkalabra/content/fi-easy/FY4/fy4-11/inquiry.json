@@ -25,20 +25,20 @@
       "type": "choice",
       "title": "Kertaa: impulssi",
       "optional": true,
-      "prompt": "Kolarissa matkustajan nopeus muuttuu samasta arvosta nollaan. Näin käy, oli hänellä turvavyö tai ei. Ilman vyötä hän pysähtyy, kun hän iskeytyy kojelautaan. Vyön kanssa venyvä vyö pysäyttää hänet. Mitä venyvä vyö muuttaa?",
+      "prompt": "Pallon liikemäärä on $3{,}0\\,\\text{kg}\\cdot\\text{m/s}$. Seinä pysäyttää sen ajassa $0{,}010\\,\\text{s}$. Kuinka suuri keskimääräinen voima palloon kohdistuu?",
       "choices": [
         {
-          "text": "Pysähtymisaika pitenee, joten keskimääräinen voima pienenee.",
+          "text": "$300\\,\\text{N}$",
           "correct": true,
-          "feedback": "Oikein. Luvussa *Liikemäärä ja impulssi* opit, että liikemäärän muutos on impulssi $\\overline{F}\\,\\Delta t$. Muutos on sama kummallakin kerralla. Siksi pidempi aika tarkoittaa pienempää voimaa. Tässä luvussa sama idea selittää turvavyön ja turvatyynyn."
+          "feedback": "Oikein. Impulssi on yhtä suuri kuin liikemäärän muutos, joten $F = 3{,}0\\,\\text{kg}\\cdot\\text{m/s} : 0{,}010\\,\\text{s} = 300\\,\\text{N}$."
         },
         {
-          "text": "Matkustajan liikemäärän muutos pienenee, joten myös impulssi pienenee.",
-          "feedback": "Matkustaja pysähtyy samasta nopeudesta kummallakin kerralla. Siksi liikemäärän muutos ja impulssi ovat samat. Vyö muuttaa vain aikaa, jossa muutos tapahtuu. Siksi voima muuttuu."
+          "text": "$0{,}030\\,\\text{N}$",
+          "feedback": "Kerroit liikemäärän muutoksen ajalla. Impulssi $F\\,\\Delta t$ on liikemäärän muutos, joten voima saadaan jakamalla ajalla: $300\\,\\text{N}$."
         },
         {
-          "text": "Voima kasvaa, koska vyö vaikuttaa matkustajaan pidempään.",
-          "feedback": "Impulssi $F\\,\\Delta t$ on sama kummallakin kerralla. Jos aika $\\Delta t$ kasvaa, voiman $F$ täytyy pienentyä. Silloin tulo pysyy samana."
+          "text": "$3{,}0\\,\\text{N}$",
+          "feedback": "$3{,}0\\,\\text{kg}\\cdot\\text{m/s}$ on liikemäärän muutos, ei voima. Jaa se ajalla $0{,}010\\,\\text{s}$: voima on $300\\,\\text{N}$."
         }
       ]
     },

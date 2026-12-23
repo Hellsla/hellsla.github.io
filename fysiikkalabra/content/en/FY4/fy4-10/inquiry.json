@@ -15,8 +15,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "On a billiard table a red ball is at rest. A player hits the white cue ball straight towards it. The balls click, and in an instant the situation has changed: the cue ball has stopped almost where the red ball was, and the red ball speeds ahead at almost the same velocity as the cue ball had a moment ago. If the red ball were a heavy bowling ball, the cue ball would bounce back.",
-      "question": "What determines how the motion is shared between colliding objects, and why does the cue ball stop exactly when it hits a similar ball?"
+      "text": "On a billiard table a red ball is at rest. A player hits the white cue ball straight towards it. The balls click, and in an instant the motion of both has changed. If there were a heavy bowling ball in place of the red ball, the outcome would be quite different.",
+      "question": "What determines how the velocities of the balls change in a collision, and why do the masses of the balls matter?"
     },
     {
       "id": "kertaus",

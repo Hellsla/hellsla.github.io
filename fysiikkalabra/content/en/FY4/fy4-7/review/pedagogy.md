@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a3b763dc9fd95116
+CONTENT-HASH: 67f1391882d20ac0
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/en/FY4/fy4-7/lesson.md:78 — '9.81 m/s' is no longer tied to g just before t = v/g — add ', that is, by g times one second'.
-- content/en/FY4/fy4-7/lesson.md:78 — one paragraph carries the ball, the graph area and the ramp argument; split before 'On a frictionless ramp' (carried over).
+- content/en/FY4/fy4-7/lesson.md:78 — '9.81 m/s' is not tied to g before t = v/g (earlier item) — add 'that is, by g times one second'.
+- content/en/FY4/fy4-7/inquiry.json (pr-nousu) — the worked h = v²/2g still hints at prediction 1 (older than this diff) — consider giving only the number and time there.
 
 ## Checked
-- Delta only; unchanged content rests on the previous PASS.
-- No captures opened: text-only change.
-- The speed loss per second is now a correct quantity (a speed, not the acceleration g); the derivation t = v/g, h = v²/2g is unchanged and followable for a student who knows g = 9,81 m/s² from the prerequisites.
+- Judged only the diff since c6e8d1d572; unchanged content rests on the previous PASS. No captures opened (text and number changes only).
+- Sovella now uses 60 km/h: 14.2 m (14 m, about the fifth storey), mistake values 183.5 and 28.32 recomputed; hints and solution consistent, answer not shown before acting.
+- The pr-nousu feedback no longer states the square dependence in words before prediction 1, and it leads on to the cart task.
+- Hero alt text and the Fintraffic data sentence read more clearly.

@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ed214f04286b3e2a
+CONTENT-HASH: 8f45ecad6fd2440f
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json:539 — "correctly" is hard to self-assess — "I distinguish position (a point on the axis), displacement (change in position) and velocity (change per time)."
+- content/en/FY4/fy4-1/inquiry.json:539 — "correctly" is hard to self-assess (earlier item) — "I distinguish position, displacement (change in position) and velocity (change per time)."
 
 ## Checked
-- Judged the diff since 5df19228de against the previous PASS; the unchanged text was not reread and no captures were opened.
-- The FY1 bridge (s becomes x, s is now distance travelled) helps the prerequisite link; same equation stated.
-- "Ahead of another" and the reworded self-assessment criterion read clearly.
+- Judged only the diff since c6e8d1d572; unchanged content rests on the previous PASS. No captures opened (text and number changes only).
+- Slope tolerance 0.03 to 0.08 (relative, accepts 1.38–1.62 m/s) matches the stated graph reading accuracy of about 1 m; the typical errors 1.9, 1.3 and 0.67 m/s are still rejected.

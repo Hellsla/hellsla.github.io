@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 83acefea854d6012
+CONTENT-HASH: 1ecc895f71e7e765
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions (task 1 b, task 3 e) — lists written with "- " show as hyphen lines, not list bullets — use real markdown lists.
-- [Minor] "Pisteytä oma vastauksesi · enintään 19 p" (also 14 p, 16 p) wraps between number and p at 390 px — join with a non-breaking space.
-- [Minor] task 1 b model figure (skier) — the label G_x sits on the box outline — move it outward.
-- [Minor] "Hyväksytään myös" quoted tick names end in "…." — drop the final period after the ellipsis.
+- [Minor] task 3 e: "laskujen toistaminen" can be read as repeating calculations, especially after "laskutehtävissä" in the intro — "mäenlaskujen toistaminen".
+- [Minor] solutions (task 1 b, task 3 e; carried, not re-checked): "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] "Pisteytä oma vastauksesi · enintään … p" (carried, not re-checked): may wrap between number and p at 390 px — non-breaking space.
+- [Minor] task 1 b skier figure (carried, not re-checked): label G_x sits on the box outline — move it outward.
 
 ## Checked
-- Own 390 px tiles c1–c3, c5 (current captures also made with screenshot.py); every box open, all three tasks, marking lists and model answers; the five figures at 390 px; 1280 px opening and graph from preview. No KaTeX errors, width 390 px.
+- Targeted check at the coordinator's request, not a full review: only the spots changed in `git diff c6e8d1d572`. Figures and the rest of the page were not reopened; they rest on the previous PASS.
+- Own captures at 390 and 1280 px from the built preview/ (details opened; not screenshot.py): intro sentence, task 3 e question, "Hyväksytään myös" with "yksikköineen".
+- Changed spots render; nothing clipped or overflowing, page width 390 px, no .katex-error or script errors.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4
-
-## Note
-1280 px checked 2026-12-23: git diff 74fb528ca8^ HEAD shows no changed sovella content file in fi, so there was no changed spot to inspect; the page loads without script errors. No finding.

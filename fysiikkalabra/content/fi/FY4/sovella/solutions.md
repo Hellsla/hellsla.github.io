@@ -333,7 +333,7 @@ Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän, joten voide A liukuu pa
 - d-kohdassa todetaan vain, että "raskas menee nopeammin" tai "massa ei vaikuta", vertaamatta kumpaakaan väitettä vastusvoimiin.
 
 ### Hyväksytään myös
-- b- ja c-kohdassa voi käyttää pyöristettyä vastusvoimaa $F_\text{vast} = 29\,\text{N}$: silloin $$\begin{aligned} &F_\text{vast}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, ja c-kohdan nopeudeksi tulee taas $13{,}6\,\text{m/s} \approx 14\,\text{m/s}$. c-kohdassa hyväksytään $13{,}6\,\text{m/s}$ ja $14\,\text{m/s}$. Täyttää c-kohdan rastit *Sijoitin lukuarvot yksiköineen ja …* ja *Kirjoitin vastaukseen yksikön ja …*.
+- b- ja c-kohdassa voi käyttää pyöristettyä vastusvoimaa $F_\text{vast} = 29\,\text{N}$: silloin $$\begin{aligned} &F_\text{vast}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, ja c-kohdan nopeudeksi tulee taas $13{,}6\,\text{m/s} \approx 14\,\text{m/s}$. c-kohdassa hyväksytään $13{,}6\,\text{m/s}$ ja $14\,\text{m/s}$. Täyttää c-kohdan rastit *Sijoitin lukuarvot yksikköineen ja …* ja *Kirjoitin vastaukseen yksikön ja …*.
 - d-kohdassa johtopäätöksen saa perustella c-kohdan arviolla $14\,\text{m/s}$ tai kitkattoman mallin vertailuarvolla $17{,}2\,\text{m/s}$. Kumpikin perusteltu valinta saa johtopäätöksen pisteen. Täyttää d-kohdan rastin *Kirjoitin johtopäätöksen, joka vastaa …*.
 
 ## fy4-s3

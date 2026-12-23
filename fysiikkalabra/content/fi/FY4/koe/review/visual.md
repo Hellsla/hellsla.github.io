@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 4b8f113100c9f127
+CONTENT-HASH: cba22f2d5bd0f625
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] koe, k4 a first criterion at 390 px: the opening bracket ends a line and its formula starts the next. Reword as "eli ½mv² − μmgs = 0" without brackets.
-- [Minor] solutions.md, k2 "Hyväksytään myös" at 390 px: the range "0–8 s" breaks before the dash. Keep the range in one LaTeX span.
-- [Minor] koe, k7 b first criterion: the hint "Δt = 9,0 ms." only repeats the value already in the criterion. Drop the hint.
-- [Minor] koe, Sijoitus rows at 390 px: stacked unit fractions are small inside nested fractions. Write the unit once on the result row.
+- [Minor] koe, k4 a first criterion at 390 px (carried, not re-checked): bracket ends a line, formula starts the next — write "eli ½mv² − μmgs = 0" without brackets.
+- [Minor] solutions.md, k2 "Hyväksytään myös" (carried, not re-checked): range "0–8 s" breaks before the dash — keep it in one LaTeX span.
+- [Minor] koe, k7 b first criterion (carried, not re-checked): hint "Δt = 9,0 ms." repeats the criterion — drop it.
+- [Minor] koe, Sijoitus rows at 390 px (carried, not re-checked): small stacked unit fractions — write the unit once on the result row.
 
 ## Checked
-- Full: own 390 px captures of the whole preview page (35 tiles, all boxes open), k1–k7 with criteria and model answers.
-- Figures: k1 a graphs, k1 e free-body options, k1 h F–t, k2 v–t, k3 free-body diagram, k6 F–t, k7 a–t: legible, nothing clipped.
-- Recent text changes (k2 accepted route, k4 c wording, k4 d prompt, k7 b value) render correctly. No KaTeX errors, page width 390 px. 1280 px not captured.
+- Targeted check at the coordinator's request, not a full review: only the spots changed in `git diff c6e8d1d572`. Figures and the rest of the page were not reopened; they rest on the previous PASS.
+- Own captures at 390 and 1280 px from the built preview/ (details opened; not screenshot.py): intro with the new assessment sentence. The tolerance changes have no visible text.
+- Changed spots render; nothing clipped or overflowing, page width 390 px, no .katex-error or script errors.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5
-
-## Note
-1280 px checked 2026-12-23 (changed spots of koe tasks.json and solutions.md since 74fb528ca8^, preview build, details opened): render correctly, nothing clipped or overflowing, no KaTeX errors. No finding.

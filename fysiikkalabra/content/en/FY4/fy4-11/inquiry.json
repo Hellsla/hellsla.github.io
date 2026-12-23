@@ -25,20 +25,20 @@
       "type": "choice",
       "title": "Recall: impulse",
       "optional": true,
-      "prompt": "In a crash the passenger's velocity changes from the same value to zero, with or without a seat belt. Without a belt she stops when she hits the dashboard; with a belt the stretching belt stops her. What does the stretching belt change?",
+      "prompt": "The momentum of a ball is $3.0\\,\\text{kg}\\cdot\\text{m/s}$. A wall stops it in $0.010\\,\\text{s}$. How large is the average force on the ball?",
       "choices": [
         {
-          "text": "The stopping time gets longer, so the average force gets smaller.",
+          "text": "$300\\,\\text{N}$",
           "correct": true,
-          "feedback": "Correct. In the chapter *Momentum and impulse* you learned that the change in momentum is the impulse $\\overline{F}\\,\\Delta t$. The change is the same both times, so a longer time means a smaller force. In this chapter the same idea explains the seat belt and the airbag."
+          "feedback": "Correct. The impulse is equal to the change in momentum, so $F = 3.0\\,\\text{kg}\\cdot\\text{m/s} : 0.010\\,\\text{s} = 300\\,\\text{N}$."
         },
         {
-          "text": "The passenger's change in momentum gets smaller, so the impulse gets smaller too.",
-          "feedback": "The passenger stops from the same velocity both times, so the change in momentum and the impulse are the same. The belt only changes the time in which the change happens, and so the force."
+          "text": "$0.030\\,\\text{N}$",
+          "feedback": "You multiplied the change in momentum by the time. The impulse $F\\,\\Delta t$ is the change in momentum, so the force is found by dividing by the time: $300\\,\\text{N}$."
         },
         {
-          "text": "The force gets larger, because the belt acts on the passenger for longer.",
-          "feedback": "The impulse $F\\,\\Delta t$ is the same both times. If the time $\\Delta t$ grows, the force $F$ must get smaller so that the product stays the same."
+          "text": "$3.0\\,\\text{N}$",
+          "feedback": "$3.0\\,\\text{kg}\\cdot\\text{m/s}$ is the change in momentum, not a force. Divide it by the time $0.010\\,\\text{s}$: the force is $300\\,\\text{N}$."
         }
       ]
     },
@@ -363,7 +363,7 @@
           },
           {
             "text": "The braking distance stays the same, because the speed is the same.",
-            "feedback": "The same speed removed with a smaller deceleration goes more slowly, so the car travels a longer distance. In the model values $27.4\\,\\text{m}$ changes to $165\\,\\text{m}$."
+            "feedback": "With a smaller deceleration it takes longer to remove the same speed, so the car travels a longer distance. In the model values $27.4\\,\\text{m}$ changes to $165\\,\\text{m}$."
           }
         ]
       }

@@ -415,8 +415,8 @@
     {
       "id": "fy4-8-L3-02",
       "level": 3,
-      "text": "Vuoristoradan vaunun massa matkustajineen on $500\\,\\text{kg}$. Vaunu ylittää $35{,}0\\,\\text{m}$ korkean mäen huipun nopeudella $2{,}0\\,\\text{m/s}$. Seuraavan mäen huipulle on rataa $120\\,\\text{m}$. Vaunuun vaikuttaa koko matkan keskimäärin $150\\,\\text{N}$:n vastusvoima. Kuinka korkea seuraava mäki saa enintään olla, jotta vaunu pääsee sen huipulle?",
-      "answer": 31.534149,
+      "text": "Vuoristoradan vaunun massa matkustajineen on $500\\,\\text{kg}$. Vaunu ylittää $35{,}0\\,\\text{m}$ korkean mäen huipun nopeudella $6{,}0\\,\\text{m/s}$. Seuraavan mäen huipulle on rataa $120\\,\\text{m}$. Vaunuun vaikuttaa koko matkan keskimäärin $150\\,\\text{N}$:n vastusvoima. Kuinka korkea seuraava mäki saa enintään olla, jotta vaunu pääsee sen huipulle?",
+      "answer": 33.165138,
       "unit": "m",
       "tolerance": 0.02
     },

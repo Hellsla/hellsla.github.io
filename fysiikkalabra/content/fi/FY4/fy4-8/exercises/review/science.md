@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0a74be1135176bd6
+CONTENT-HASH: 37f7b83c673600f4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: mistake hints of L2-08 and L2-09 and the direction of friction in L2-09.
-- Friction "opposite to the motion" is right; the old "against the slope" could be read as the wrong direction. Constant magnitude is stated, so W = −Fs holds.
-- L2-08 recomputed with m = 0.50 kg from the graph: (9.0 − 4.0)/(0.50·9.81) = 1.02 m → 1.0 m.
-- L2-08 mistakes: 1.835 = 9.0/(mg), the turning height; 0.8155 = 4.0/(mg), one speed; 0.2039 = (6.0 − 4.0)²/(2g); 0.5097 = 5.0/g, mass left out. Each hint names that error.
-- L2-09 recomputed: (40 − 25)/6.0 = 2.5 N. Mistakes 40/6.0 = 6.667, 25/6.0 = 4.167 and 15 (the energy in J) match their hints.
-- No mistake value lies in the band of the answer or of another mistake; no answer, unit or tolerance changed.
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.
+- L3-02 recomputed: 35.0 + 6.0²/(2·9.81) − 150·120/(500·9.81) = 35.0 + 1.835 − 3.670 = 33.165 m; key, answers.py and solution agree.
+- Rounding down to 33.1 m is right for an upper limit and is explained; 33.1 is inside the 2 % band.
+- Leaving out the first speed gives 31.33 m, now outside the band (32.5–33.8 m).
+- Model: normal force does no work, W = −Fs, speed just zero at the top; stated. Reasonableness 18 kJ ↔ 3.7 m and +1.8 m holds, and the hill is still lower than the first.
+- No old value (2.0 m/s, 0.204 m, 31.5 m) is left in the task or solution.
+- Only the changes since the last PASS were judged; the rest stands on that report. Hash the same at the start and the end.

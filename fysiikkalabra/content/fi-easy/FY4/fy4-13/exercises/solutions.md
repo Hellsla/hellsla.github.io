@@ -199,7 +199,7 @@ a alas
 **Kaava:** Kirjoita Newtonin toinen laki $\Sigma F = ma$ jokaiselle kappaleelle erikseen. Positiivinen suunta on liikkeen suunta. $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$, joten $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. Pyörä ei kiihdy, joten $\Sigma F = 0$, eli $F_\text{akseli} - 2T = 0$, joten $F_\text{akseli} = 2T$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä. Muunnoksia ei tarvita.
 **Sijoitus:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9{,}81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ ja $F_\text{akseli} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
-**Vastaus:** $19000\,\text{N}$ eli $19\,\text{kN}$. Vastauksessa on kaksi merkitsevää numeroa, koska massat on annettu sadan kilogramman tarkkuudella.
+**Vastaus:** $18\,800\,\text{N}$ eli $18{,}8\,\text{kN}$. Vastauksessa on kolme merkitsevää numeroa kuten massassa $800\,\text{kg}$.
 **Järkevyys:** Painot ovat $m_1 g \approx 7850\,\text{N}$ ja $m_2 g \approx 11\,770\,\text{N}$. Jännitysvoima $T = 9418\,\text{N}$ on niiden välissä. Akselin voima $18\,835\,\text{N}$ on pienempi kuin painojen summa $19\,620\,\text{N}$, koska vastapaino kiihtyy alas.
 
 ## fy4-13-L3-02

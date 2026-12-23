@@ -205,7 +205,7 @@ The static friction points forwards because without it the crate would stay in p
 **Formula:** $\Sigma F = ma$ and $F_\mu = \mu N = \mu mg$, so $\mu mg = ma \quad\Rightarrow\quad a = \mu g$
 **Conversions:** Not needed.
 **Substitution:** $a = 0.30 \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \approx 2.9\,\tfrac{\text{m}}{\text{s}^2}$
-**Answer:** The weight downwards, the normal force upwards and the sliding friction backwards act on the crate; there is no force pointing forwards. The crate decelerates relative to the road at about $2.9\,\text{m/s}^2$, less than the truck. By Newton's first law the crate would carry on moving unchanged without forces, and friction slows it down only partly. The truck slows down from under the crate faster, so relative to the flatbed the crate moves forwards, although nothing pushes it.
+**Answer:** The weight downwards, the normal force upwards and the sliding friction backwards act on the crate; there is no force pointing forwards. The crate decelerates relative to the road at about $2.9\,\text{m/s}^2$, less than the truck. By Newton's first law the crate would carry on moving unchanged without forces, and friction slows it down only partly. The truck slows down faster than the crate, so relative to the flatbed the crate moves forwards, although nothing pushes it.
 **Reasonableness:** Sliding friction is smaller than maximum static friction, so the deceleration of a sliding crate is smaller than the $3.9\,\text{m/s}^2$ of part b, as it should be.
 
 ### Yleisiä virheitä

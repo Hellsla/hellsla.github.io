@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b0b60accd56e82b4
+CONTENT-HASH: 3646a6df7d0d7bec
 
 ## Blocking
 
 ## Polish
-- (carried over, not re-examined) inquiry.json, solution, Answer: "two significant figures, because the result is a difference" gives only part of the reason: a difference has two figures here because the readings are given to 0.01 N. A difference does not always lose a figure.
+- inquiry.json, exp-2 solution, Vastaus — "koska tulos on lukemien erotus" gives half the reason — add that the readings are given to 0,01 N (carried).
 
 ## Checked
-- inquiry.json, virhe: no body exerts a force G2 on the cart; the string exerts T1. The new feedback is right and agrees with the correct option.
-- lesson.md, method step 2: 'todellinen suunta' for a negative solved acceleration is right, and the friction caveat stays.
-- meta.json, new Pohjatiedot texts: right (the string's forces on two bodies are not a force and its reaction; s = at²/2 from rest).
-- Only the delta was judged; the rest stands on the previous PASS. Hash the same at the start and the end.
+- Scope of this pass: only the change since the previously passed version (commit 66f31e0b0c): in the atwood figure the two diagram labels moved from x = 298 to 305 and their boxes became 292 wide. The rest of the lesson was not re-judged; for it the previous full PASS stands.
+- The lesson.md diff holds those two lines and nothing else.
+- Current figure rendered from the preview page at 390 px and 1280 px (the packet's captures predate the edit): the labels start at x = 305, right of the divider at x ≈ 300.6, and end at x = 537 and 545 of 600. The previous report's divider finding is fixed.
+- Each label stands over its own diagram: lighter body top right, heavier body bottom right; neither covers an arrow or symbol.
+- Physics of the figure unchanged and right: only T up and G down on each body, T1 > G1, G2 > T2, T1 and T2 equally long, a drawn beside the bodies.

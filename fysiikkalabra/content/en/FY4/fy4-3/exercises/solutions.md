@@ -31,14 +31,14 @@ a 0
 **Reasonableness:** If B pulled more weakly, the rope would start to move to the left. A tug of war is won by the team that gets a larger friction force from the ground on its feet, not by the team that pulls the rope harder: the rope pulls both teams with an equally large force.
 
 ## fy4-3-L1-03
-**Given:** force of the skater on the board $F_{\text{SB}} = 90\,\text{N}$ towards the board
-**Find:** the force of the board on the skater $F_{\text{BS}}$ in $\text{N}$
-**Principle:** Newton's third law: the skater and the board interact, so the board acts on the skater with an equally large but oppositely directed force. The law holds regardless of whether either of them moves.
-**Force diagram:** Choose the skater as the object and draw the skater as a rectangle; the positive direction is away from the board.
+**Given:** force of the skater on the board $F_{\text{SB}} = 90\,\text{N}$ towards the boards
+**Find:** the force of the boards on the skater $F_{\text{BS}}$ in $\text{N}$
+**Principle:** Newton's third law: the skater and the boards interact, so the boards act on the skater with an equally large but oppositely directed force. The law holds regardless of whether either of them moves.
+**Force diagram:** Choose the skater as the object and draw the skater as a rectangle; the positive direction is away from the boards.
 
-The skater's weight acts down, the normal force of the ice up and the force of the board $\overline{F}_{\text{BS}}$ away from the board, ending at the skater's side.
+The skater's weight acts down, the normal force of the ice up and the force of the boards $\overline{F}_{\text{BS}}$ away from the boards, ending at the skater's side.
 
-The skater's own force on the board $\overline{F}_{\text{SB}}$ acts on the board, so it does not belong in the skater's diagram but is the reaction force of the force asked for.
+The skater's own force on the boards $\overline{F}_{\text{SB}}$ acts on the boards, so it does not belong in the skater's diagram but is the reaction force of the force asked for.
 ```voimakuvio
 pinta 0
 G 590
@@ -49,8 +49,8 @@ a oikea
 **Formula:** $\overline{F}_{\text{BS}} = -\overline{F}_{\text{SB}}$, so in magnitudes $F_{\text{BS}} = F_{\text{SB}}$
 **Conversions:** The force is in newtons, so no conversions are needed.
 **Substitution:** $F_{\text{BS}} = F_{\text{SB}} = 90\,\text{N}$
-**Answer:** $90\,\text{N}$ on the skater, directed away from the board, two significant figures like the force $90\,\text{N}$.
-**Reasonableness:** The skater starts to glide away from the board, so a force away from the board has acted on the skater. Its cause is the board. The board does not move, because it is fixed to the ice and the structures of the rink, which act on it with their own forces.
+**Answer:** $90\,\text{N}$ on the skater, directed away from the boards, two significant figures like the force $90\,\text{N}$.
+**Reasonableness:** The skater starts to glide away from the boards, so a force away from the boards has acted on the skater. Its source is the boards. The boards do not move, because they are fixed to the ice and the structures of the rink, which act on them with their own forces.
 
 ## fy4-3-L1-04
 **Given:** force of the road on the tyres forwards $F = 620\,\text{N}$, air resistance $F_\text{d} = 380\,\text{N}$, the velocity is constant and the road is straight
@@ -70,7 +70,7 @@ a 0
 **Formula:** First law: $\Sigma F = F - F_\text{d} - F_\text{r} = 0$, so $F_\text{r} = F - F_\text{d}$
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $F_\text{r} = 620\,\text{N} - 380\,\text{N} = 240\,\text{N}$
-**Answer:** $240\,\text{N}$, to the nearest ten newtons like the given forces, so two significant figures.
+**Answer:** $240\,\text{N}$, three significant figures like the forces $620\,\text{N}$ and $380\,\text{N}$.
 **Reasonableness:** The sum of the resistances $380\,\text{N} + 240\,\text{N} = 620\,\text{N}$ is as large as the force driving forwards, so the velocity does not change. The rolling resistance is smaller than the air resistance, which fits motorway speeds, at which air resistance is the largest resistance on a car.
 
 ## fy4-3-L1-05
@@ -111,7 +111,7 @@ a 0
 **Formula:** First law: $\Sigma F = N - G_1 - F_2 = 0$ and $F_2 = G_2$, so $F = N = G_1 + G_2$
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $F = 8.0\,\text{N} + 5.0\,\text{N} = 13\,\text{N}$
-**Answer:** $13\,\text{N}$ downwards. The sum is to the nearest tenth of a newton like the weights $8.0\,\text{N}$ and $5.0\,\text{N}$, so it has two significant figures.
+**Answer:** $13.0\,\text{N}$ downwards. The sum is to the nearest tenth of a newton like the weights $8.0\,\text{N}$ and $5.0\,\text{N}$, so it has three significant figures.
 **Reasonableness:** The table supports both books, so it must support their combined weight. The upper book does not touch the table, however: its weight is transmitted to the table through the lower book as a chain of force pairs.
 
 ## fy4-3-L2-02
@@ -301,7 +301,7 @@ By the third law the cart pulls the horse backwards with a force $T$ as large as
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ and
 $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
-**Answer:** a) $450\,\text{N}$ and b) $480\,\text{N}$ forwards, two significant figures like the given forces. c) The force of the horse on the cart and the force of the cart on the horse are equally large and oppositely directed, but they act on different objects, so they do not cancel each other. The motion of the cart is decided only by the forces acting on the cart, and the motion of the horse only by the forces acting on the horse. The horse gets going because the road pushes its hooves forwards with a force that is larger than the force of the cart on the horse.
+**Answer:** a) $450\,\text{N}$ and b) $480\,\text{N}$ forwards. The forces are given to the nearest newton, so the sum has three significant figures. c) The force of the horse on the cart and the force of the cart on the horse are equally large and oppositely directed, but they act on different objects, so they do not cancel each other. The motion of the cart is decided only by the forces acting on the cart, and the motion of the horse only by the forces acting on the horse. The horse gets going because the road pushes its hooves forwards with a force that is larger than the force of the cart on the horse.
 **Reasonableness:** The force of the road $480\,\text{N}$ is as large as the sum of all the resistances $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$, so the whole system moves at constant velocity. The friction between the road and the hooves points forwards, because it opposes the hoof slipping backwards.
 
 ## fy4-3-L3-05

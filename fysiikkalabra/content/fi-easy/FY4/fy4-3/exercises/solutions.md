@@ -66,7 +66,7 @@ a 0
 **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = F - F_\text{i} - F_\text{r} = 0$, joten $F_\text{r} = F - F_\text{i}$
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F_\text{r} = 620\,\text{N} - 380\,\text{N} = 240\,\text{N}$
-**Vastaus:** $240\,\text{N}$, kymmenen newtonin tarkkuudella kuten annetut voimat, joten kaksi merkitsevää numeroa.
+**Vastaus:** $240\,\text{N}$, kolme merkitsevää numeroa kuten voimissa $620\,\text{N}$ ja $380\,\text{N}$.
 **Järkevyys:** Vastusten summa $380\,\text{N} + 240\,\text{N} = 620\,\text{N}$ on yhtä suuri kuin eteenpäin vievä voima, joten nopeus ei muutu. Vierimisvastus on pienempi kuin ilmanvastus. Se sopii maantienopeuksiin, joilla ilmanvastus on autolle suurin vastus.
 
 ## fy4-3-L1-05
@@ -101,7 +101,7 @@ a 0
 **Kaava:** Ensimmäinen laki, voimien summa on nolla: $\Sigma F = N - G_1 - F_2 = 0$ ja $F_2 = G_2$, joten $F = N = G_1 + G_2$
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F = 8{,}0\,\text{N} + 5{,}0\,\text{N} = 13\,\text{N}$
-**Vastaus:** $13\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kaksi merkitsevää numeroa.
+**Vastaus:** $13{,}0\,\text{N}$ alaspäin. Summa on kymmenesosanewtonin tarkkuudella kuten painot $8{,}0\,\text{N}$ ja $5{,}0\,\text{N}$, joten siinä on kolme merkitsevää numeroa.
 **Järkevyys:** Pöytä kannattelee molempia kirjoja, joten sen on tuettava niiden yhteistä painoa. Ylempi kirja ei kuitenkaan koske pöytää. Sen paino välittyy pöytään alemman kirjan kautta voimaparien ketjuna.
 
 ## fy4-3-L2-02
@@ -271,7 +271,7 @@ Voimat ovat silti yhtä suuret, vaikka seinä ei liiku, ja ne syntyvät yhtä ai
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $T = 410\,\text{N} + 40\,\text{N} = 450\,\text{N}$ ja
 $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
-**Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin, kaksi merkitsevää numeroa kuten annetuissa voimissa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset. Ne vaikuttavat kuitenkin eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat. Hevosen liikkeen ratkaisevat vain hevoseen vaikuttavat voimat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
+**Vastaus:** a) $450\,\text{N}$ ja b) $480\,\text{N}$ eteenpäin. Voimat on annettu newtonin tarkkuudella, joten summassa on kolme merkitsevää numeroa. c) Hevosen voima kärryyn ja kärryn voima hevoseen ovat yhtä suuret ja vastakkaissuuntaiset. Ne vaikuttavat kuitenkin eri kappaleisiin, joten ne eivät kumoa toisiaan. Kärryn liikkeen ratkaisevat vain kärryyn vaikuttavat voimat. Hevosen liikkeen ratkaisevat vain hevoseen vaikuttavat voimat. Hevonen pääsee liikkeelle, koska tie työntää sen kavioita eteenpäin voimalla, joka on suurempi kuin kärryn voima hevoseen.
 **Järkevyys:** Tien voima $480\,\text{N}$ on yhtä suuri kuin kaikkien vastusten summa $$\begin{aligned} &410\,\text{N} + 40\,\text{N} + 30\,\text{N} \\ &= 480\,\text{N} \end{aligned}$$. Siksi koko järjestelmä liikkuu tasaisella nopeudella. Kitka tien ja kavioiden välillä osoittaa eteenpäin, koska se vastustaa kavion liukumista taaksepäin.
 
 ## fy4-3-L3-05

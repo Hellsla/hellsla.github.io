@@ -171,7 +171,7 @@ On the left is the impulse of the net force and on the right the change in momen
 ```kaavat
 impulse-momentum principle :: \overline{I} = \Delta\overline{p}
 ```
-where $\Delta\overline{p} = \overline{p} - \overline{p}_0$ is the change in momentum ($\text{kg}\cdot\text{m/s}$) and $\overline{I}$ the impulse of the net force acting on the object ($\text{N}\cdot\text{s}$). In words: the momentum of an object changes by as much as the net force gives it impulse. For example, when a $2.0\,\text{kg}$ cart is pushed in the direction of motion with a net force of $4.0\,\text{N}$ for $0.50\,\text{s}$, the impulse is $2.0\,\text{N}\cdot\text{s}$, and the velocity of the cart increases by $1.0\,\text{m/s}$.
+where $\Delta\overline{p} = \overline{p} - \overline{p}_0$ is the change in momentum ($\text{kg}\cdot\text{m/s}$) and $\overline{I}$ the impulse of the net force acting on the object ($\text{N}\cdot\text{s}$). In words: the change in an object's momentum is equal to the impulse that the net force gives it. For example, when a $2.0\,\text{kg}$ cart is pushed in the direction of motion with a net force of $4.0\,\text{N}$ for $0.50\,\text{s}$, the impulse is $2.0\,\text{N}\cdot\text{s}$, and the velocity of the cart increases by $1.0\,\text{m/s}$.
 
 ### Signs in one dimension
 Before calculating, a positive direction is chosen. Velocities, momenta and forces that point in the opposite direction get a minus sign. When a ball rebounds straight back from a wall at the same speed and the positive direction is towards the wall, $p_0 = mv$ and $p = -mv$, so $\Delta p = -mv - mv = -2mv$. The change points away from the wall, in the same direction as the force of the wall on the ball.

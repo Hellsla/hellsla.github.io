@@ -1,5 +1,5 @@
 {
-  "intro": "Kolme tehtävää kokoaa moduulin liikkeen, voimien, energian ja liikemäärän. Jokaisessa päätät itse, mitkä lait ja mallit tilanteeseen sopivat, ja perustelet valintasi. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$.",
+  "intro": "Kolme tehtävää kokoaa moduulin liikkeen, voimien, energian ja liikemäärän. Jokaisessa päätät itse, mitkä lait ja mallit tilanteeseen sopivat, ja perustelet valintasi. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy4-s1",
@@ -131,7 +131,7 @@
           "id": "e",
           "kind": "graph",
           "points": 5,
-          "text": "Piirrä lisämittauksen $(v, a)$-kuvaaja. Määritä kuvaajasta kiihtyvyys, joka hiihtäjällä olisi ilman ilmanvastusta, ja arvioi sen avulla, kuinka paljon ilmanvastus muutti c-kohdan kitkakerrointa $\\mu_\\text{A}$.",
+          "text": "Piirrä lisämittauksen $(v, a)$-kuvaaja. Määritä kuvaajasta kiihtyvyys, joka hiihtäjällä olisi ilman ilmanvastusta, ja arvioi sen avulla, kuinka paljon ilmanvastus muutti c-kohdan kitkakerrointa $\\mu_\\text{A}$. Poistaisiko laskujen toistaminen tämän virheen?",
           "answer": [
             {
               "name": "a0",

@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 83acefea854d6012
+CONTENT-HASH: 1ecc895f71e7e765
 
 ## Blocking
 
 ## Polish
-- fy4-s3 d, Principle — a velocity changes "only when a force acts" — "only when the net force is not zero".
-- fy4-s3 e — the computed value is called a lower limit; that holds only for the one assumption named — name it in the same sentence.
-- fy4-s3 b — the energy "goes into crumpling the metal" — say that it becomes internal energy.
+- solutions.md:336 (s2, accepted methods) — quotes the tick as "Sijoitin lukuarvot yksikköineen ja …", but the tick on the page (lang, "calculation") reads "yksiköineen" — make the two the same.
+- fy4-s3 d, Principle — a velocity changes "only when a force acts" — "only when the net force is not zero". (carried over)
+- fy4-s3 e — the computed value is called a lower limit; that holds only for the one assumption named — name it in the same sentence. (carried over)
+- fy4-s3 b — the energy "goes into crumpling the metal" — say that it becomes internal energy. (carried over)
 
 ## Checked
-- Tasks, solutions, rubrics and answers.py read.
-- Own script, fy4-s1: a₀ = 0.449 m/s², μ = 0.030, 0.045 and 0.024, and the accepted ranges. All agree.
-- Own script, the other tasks: 17.2 N, 29.1 N, 13.57 m/s, 13.64 m/s = 49.1 km/h, 4455 N = 6.7mg. All agree.
-- Friction during the collision has an impulse of 2605 N·s, 11 %: leaving it out is stated and reasonable.
-- Rubric points add up in every part: 3+3+5+3+5, 3+4+3+4 and 4+4+3+3+2.
-- The new first-person criteria ask only what the task asks and the solution shows. The accepted calculator fit and μ from 0.022 to 0.026 are right.
-- Each alternative under the accepted methods is valid, and it says which criterion it fills.
-- Figures viewed as drawn by figures.py: lines, forces and momentum arrows agree with the tasks. Every source note says that the data are calculated from models or made up.
-- Scope: FY4 motion, forces, friction and momentum, with energy from FY2; no later physics.
-- Hash the same at the start and the end.
+- s1 e, new question "would repeating the runs remove this error": the criterion already required this and the task now asks for it. The model answer is right: leaving out air resistance is a systematic error, which repeating does not remove. Points unchanged (5).
+- s1 e, own values: a₀ = 0.45 m/s² gives μ = 0.024; a₀ = 0.43–0.47 m/s² gives 0.026–0.022, inside the tolerances 0.05 and 0.1. No tolerance changed.
+- Intro: every calculation part has a reasonableness line in its model solution, and the reasonableness criteria of s3 a and c are now asked for.
+- s2, accepted methods: only one word changed; with 29 N the speed is still 13.66 ≈ 14 m/s.
+- Delta only: the content hash of commit c6e8d1d572 is 83acefea854d6012, the version passed before, so its diff to the present files is the whole change. answers.py and figures.py are unchanged; the rest stands on that PASS and captures were not opened.
+- practice.py check: OK in the packet. Hash the same at the start and the end.

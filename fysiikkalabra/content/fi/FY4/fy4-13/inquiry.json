@@ -4,7 +4,7 @@
   "learn": [
     "laskemaan kytkettyjen kappaleiden kiihtyvyyden ja langan jännitysvoiman kummankin kappaleen liikeyhtälöstä.",
     "piirtämään kummallekin kappaleelle oman voimakuvion.",
-    "selittämään, miksi kiihtyvän riippuvan kappaleen jännitysvoima ei ole sen paino."
+    "vertaamaan langan jännitysvoimaa riippuvan kappaleen painoon ja perustelemaan vertailun liikeyhtälöllä."
   ],
   "prior": [
     "Newtonin toinen laki $\\Sigma\\overline{F} = m\\overline{a}$ (luku *Newtonin toinen laki*)",
@@ -111,7 +111,7 @@
       "type": "sim",
       "text": "Simulaatiossa pöydällä oleva kärry ja riippuva punnus on sidottu langalla, tai kaksi kappaletta roikkuu väkipyörän yli. Kummallekin kappaleelle on oma voimakuvio.",
       "howto": "Valitse *Tilanne* ja massat $m_1$ ja $m_2$. *Käynnistä* päästää kappaleet liikkeelle, ja ne kulkevat $0{,}60\\,\\text{m}$. *Alusta* palauttaa alkuun, ja *Nopeus* hidastaa tai nopeuttaa liikettä muuttamatta lukemia. Voimakuviot ja lukemat näkyvät heti, myös ennen käynnistystä. Kahden riippuvan kappaleen tilanteessa yhtä suuret massat eivät lähde liikkeelle.",
-      "model": "Arvot ovat simulaation laskemia mallin arvoja. Lanka on kevyt ja venymätön, väkipyörä kevyt ja kitkaton, ja pöydän kitka ja ilmanvastus jätetään huomiotta. Siksi kappaleiden kiihtyvyyksillä on sama suuruus ja lanka vetää kumpaakin kappaletta samansuuruisella voimalla $T$. Nopeuden sininen nuoli ja kiihtyvyyden oranssi nuoli ovat tilannekuvassa, koska ne eivät ole voimia. Voimakuvioiden nuolet ovat yhdessä mittakaavassa.",
+      "model": "Arvot ovat simulaation laskemia mallin arvoja. Lanka on kevyt ja venymätön, väkipyörä kevyt ja kitkaton, ja pöydän kitka ja ilmanvastus jätetään huomiotta. Siksi kappaleiden kiihtyvyyksillä on sama suuruus ja lanka vetää kumpaakin kappaletta samansuuruisella voimalla $T$. Nopeuden sininen nuoli ja kiihtyvyyden oranssi nuoli ovat tilannekuvassa, koska ne eivät ole voimia. Voimakuvioiden nuolet ovat keskenään samassa mittakaavassa, mutta mittakaava vaihtuu, kun massat vaihtuvat.",
       "calc": "Kärry ja punnus: kärryn yhtälö $T = m_1 a$ ja punnuksen yhtälö $m_2 g - T = m_2 a$ antavat $a = \\dfrac{m_2}{m_1 + m_2}\\,g$ ja $T = m_1 a$. Kaksi riippuvaa kappaletta, $m_2 > m_1$: $T - m_1 g = m_1 a$ ja $m_2 g - T = m_2 a$ antavat $a = \\dfrac{m_2 - m_1}{m_1 + m_2}\\,g$ ja $T = \\dfrac{2 m_1 m_2}{m_1 + m_2}\\,g$. Lukemissa $\\Sigma F_1$ ja $\\Sigma F_2$ ovat kappaleiden kokonaisvoimat liikkeen suuntaan, ja $g = 9{,}81\\,\\text{m/s}^2$."
     },
     {
@@ -120,7 +120,7 @@
       "type": "experiment",
       "title": "Koe 1: kärryn massa muuttuu",
       "fbd": "equations",
-      "intro": "Testaa ennuste. Alkutila valitsee kärryn ja riippuvan punnuksen, jonka massa on $0{,}50\\,\\text{kg}$ ja paino $4{,}9\\,\\text{N}$. Muuta vain kärryn massaa $m_1$. Kirjaa mittaus massoilla $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $1{,}5\\,\\text{kg}$ ja katso joka kerta, miten nuolten $\\overline{T}_1$ ja $\\overline{G}_2$ pituudet muuttuvat.",
+      "intro": "Testaa ennuste. Alkutila valitsee kärryn ja riippuvan punnuksen, jonka massa on $0{,}50\\,\\text{kg}$ ja paino $4{,}9\\,\\text{N}$. Muuta vain kärryn massaa $m_1$. Kirjaa mittaus massoilla $0{,}50\\,\\text{kg}$, $1{,}0\\,\\text{kg}$ ja $1{,}5\\,\\text{kg}$ ja vertaa joka kerta punnuksen voimakuviossa nuolta $\\overline{T}_2$ nuoleen $\\overline{G}_2$: kuinka suuri osa painosta jännitysvoima on? Kuvion mittakaava vaihtuu, kun massa vaihtuu, joten vertaa vain saman kuvion nuolia ja lue voimien suuruudet taulukosta.",
       "initial": {
         "tapa": "karry",
         "m2": "0.5",

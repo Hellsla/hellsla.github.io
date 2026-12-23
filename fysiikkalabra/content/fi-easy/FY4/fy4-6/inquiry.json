@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: lankun kallistaminen",
-      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\\,\\text{kg}$. Muuta vain kulmaa $\\alpha$. Kirjaa mittaus ainakin kulmilla $0^\\circ$, $10^\\circ$ ja $20^\\circ$. Kasvata sitten kulmaa asteen kerrallaan, kunnes laatikko lähtee liukumaan. Kirjaa myös viimeinen kulma, jolla laatikko pysyy paikallaan, ja ensimmäinen kulma, jolla se liukuu.",
+      "intro": "Testaa ensimmäinen ennuste. Alkutila valitsee puu puulla -pinnat ja massan $2{,}0\\,\\text{kg}$. Muuta vain kulmaa $\\alpha$. Kirjaa mittaus ainakin kulmilla $0^\\circ$, $10^\\circ$ ja $20^\\circ$. Kasvata sitten kulmaa asteen kerrallaan. Laatikko liukuu, kun kuvaajan piste muuttuu renkaaksi ja kitkavoima pienenee. Painamalla *Käynnistä* näet liukumisen. Kirjaa myös viimeinen kulma, jolla laatikko pysyy paikallaan, ja ensimmäinen kulma, jolla se liukuu.",
       "initial": {
         "pinta": "puu",
         "m": "2",
@@ -429,8 +429,8 @@
       "type": "numeric",
       "title": "2. Laskeminen",
       "fbd": "equations",
-      "prompt": "Kirjaa tönäistään kallistetulla pöydän kannella, ja kirja liukuu alas tasaisella nopeudella. Kannen kaltevuuskulma on $17^\\circ$. Kuinka suuri on kirjan ja kannen välinen liukukitkakerroin?",
-      "answer": 0.3057,
+      "prompt": "Kirjaa tönäistään kallistetulla pöydän kannella, ja kirja liukuu alas tasaisella nopeudella. Kannen kaltevuuskulma on $22^\\circ$. Kuinka suuri on kirjan ja kannen välinen liukukitkakerroin?",
+      "answer": 0.404,
       "unit": "",
       "tolerance": 0.02,
       "hints": [
@@ -440,15 +440,15 @@
       ],
       "mistakes": [
         {
-          "value": 0.2924,
-          "feedback": "Laskit $\\sin 17^\\circ$. Kitkakerroin on kitkavoiman ja tukivoiman suhde: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
+          "value": 0.3746,
+          "feedback": "Laskit $\\sin 22^\\circ$. Kitkakerroin on kitkavoiman ja tukivoiman suhde: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
         },
         {
-          "value": 0.9563,
-          "feedback": "Laskit $\\cos 17^\\circ$. Kitkan on kumottava rinteen suuntainen komponentti $mg\\sin\\alpha$. Tukivoima on $mg\\cos\\alpha$, joten $\\mu = \\tan\\alpha$."
+          "value": 0.9272,
+          "feedback": "Laskit $\\cos 22^\\circ$. Kitkan on kumottava rinteen suuntainen komponentti $mg\\sin\\alpha$. Tukivoima on $mg\\cos\\alpha$, joten $\\mu = \\tan\\alpha$."
         }
       ],
-      "solution": "**Annettu:** kannen kaltevuuskulma $\\alpha = 17^\\circ$, kirja liukuu alas tasaisella nopeudella\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla. Newtonin toisen lain mukaan voimien summa on silloin nolla kummassakin suunnassa. Kirja liukuu, joten siihen vaikuttaa liukukitka $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Kirja on piirretty suorakulmiona kannen suuntaisesti. Akseli $x$ osoittaa kantta pitkin alas ja akseli $y$ kohtisuoraan kannesta ulos. Paino $\\overline{G}$ osoittaa suoraan alas, ja sen komponentit $mg\\sin\\alpha$ ja $mg\\cos\\alpha$ on piirretty katkoviivoin. Tukivoima $\\overline{N}$ osoittaa kohtisuoraan kannesta ulos. Liukukitka $\\overline{F}_\\mu$ osoittaa kantta pitkin ylös, koska kirja liukuu alas.\n```voimakuvio\npinta -17\nG 9,81\nN 9,381\nF_mu 2,868 ylös\na 0\nakselit -17\nkomponentit G\n```\n\n**Kaava:** $y$: $N - mg\\cos\\alpha = 0$ ja $x$: $mg\\sin\\alpha - \\mu N = 0$, joten $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Muunnokset:** Kulma on asteina. Muita muunnoksia ei tarvita, ja massa supistuu.\n\n**Sijoitus:** $\\mu = \\tan 17^\\circ = 0{,}3057$\n\n**Vastaus:** $0{,}31$. Vastauksessa on kaksi merkitsevää numeroa kuten kulmassa $17^\\circ$.\n\n**Järkevyys:** Kerroin on positiivinen ja pienempi kuin $1$, kuten kirjan ja puun välillä on tyypillistä. Pienempi kulma tarkoittaisi pienempää kitkakerrointa: jäällä kirja liukuisi tasaisella nopeudella jo hyvin loivassa kulmassa."
+      "solution": "**Annettu:** kannen kaltevuuskulma $\\alpha = 22^\\circ$, kirja liukuu alas tasaisella nopeudella\n\n**Kysytty:** liukukitkakerroin $\\mu$ (ei yksikköä)\n\n**Periaate:** Tasaisessa liikkeessä kiihtyvyys on nolla. Newtonin toisen lain mukaan voimien summa on silloin nolla kummassakin suunnassa. Kirja liukuu, joten siihen vaikuttaa liukukitka $F_\\mu = \\mu N$.\n\n**Voimakuvio:** Kirja on piirretty suorakulmiona kannen suuntaisesti. Akseli $x$ osoittaa kantta pitkin alas ja akseli $y$ kohtisuoraan kannesta ulos. Paino $\\overline{G}$ osoittaa suoraan alas, ja sen komponentit $mg\\sin\\alpha$ ja $mg\\cos\\alpha$ on piirretty katkoviivoin. Tukivoima $\\overline{N}$ osoittaa kohtisuoraan kannesta ulos. Liukukitka $\\overline{F}_\\mu$ osoittaa kantta pitkin ylös, koska kirja liukuu alas.\n```voimakuvio\npinta -22\nG 9,81\nN 9,096\nF_mu 3,675 ylös\na 0\nakselit -22\nkomponentit G\n```\n\n**Kaava:** $y$: $N - mg\\cos\\alpha = 0$ ja $x$: $mg\\sin\\alpha - \\mu N = 0$, joten $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Muunnokset:** Kulma on asteina. Muita muunnoksia ei tarvita, ja massa supistuu.\n\n**Sijoitus:** $\\mu = \\tan 22^\\circ = 0{,}4040$\n\n**Vastaus:** $0{,}40$. Vastauksessa on kaksi merkitsevää numeroa kuten kulmassa $22^\\circ$.\n\n**Järkevyys:** Kerroin on positiivinen ja pienempi kuin $1$, kuten kirjan ja puun välillä on tyypillistä. Pienempi kulma tarkoittaisi pienempää kitkakerrointa: jäällä kirja liukuisi tasaisella nopeudella jo hyvin loivassa kulmassa."
     },
     {
       "id": "check-3",

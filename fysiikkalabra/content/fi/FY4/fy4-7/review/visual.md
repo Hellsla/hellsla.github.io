@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 01e7d7a603c9a3bb
+CONTENT-HASH: 7090506054a65c4c
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] lesson.md, kinetic-energy derivation paragraph — a very long block on a phone (carried) — split it before the ramp sentences.
+(none)
 
 ## Checked
-- Packet mode delta with no changed line; hash equals the passed version. Captures regenerated from the built preview.
-- Opened: contact-1.png, contact-4.png, fig-1, 2, 3, 4, 5, 8 at 390 px, fy4-7-intro-1280.png.
-- Layout intact, figures legible, nothing clipped.
+- Delta: opening-question feedback, 60 km/h transfer task (hints, solution, mistake feedback).
+- contact-1.png; own 390 px captures of the opening feedback, the whole transfer card and the split mistake feedback: the unit and period show in full, nothing clipped, no overflow or KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

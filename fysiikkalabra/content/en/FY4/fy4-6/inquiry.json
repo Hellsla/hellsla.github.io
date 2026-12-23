@@ -118,7 +118,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: tilting the plank",
-      "intro": "Test the first prediction. The starting state selects the wood-on-wood surfaces and the mass $2.0\\,\\text{kg}$. Change only the angle $\\alpha$. Record a measurement at least at the angles $0^\\circ$, $10^\\circ$ and $20^\\circ$. Then increase the angle one degree at a time until the box starts to slide, and also record the last angle at which it stays in place and the first angle at which it slides.",
+      "intro": "Test the first prediction. The starting state selects the wood-on-wood surfaces and the mass $2.0\\,\\text{kg}$. Change only the angle $\\alpha$. Record a measurement at least at the angles $0^\\circ$, $10^\\circ$ and $20^\\circ$. Then increase the angle one degree at a time. The box slides when the point on the graph turns into a ring and the friction force decreases; by pressing *Start* you see the sliding. Also record the last angle at which the box stays in place and the first angle at which it slides.",
       "initial": {
         "pinta": "puu",
         "m": "2",
@@ -429,8 +429,8 @@
       "type": "numeric",
       "title": "2. Calculation",
       "fbd": "equations",
-      "prompt": "A book is given a push on a tilted desktop, and it slides down at a constant velocity when the angle of the desktop is $17^\\circ$. How large is the coefficient of sliding friction between the book and the desktop?",
-      "answer": 0.3057,
+      "prompt": "A book is given a push on a tilted desktop, and it slides down at a constant velocity when the angle of the desktop is $22^\\circ$. How large is the coefficient of sliding friction between the book and the desktop?",
+      "answer": 0.404,
       "unit": "",
       "tolerance": 0.02,
       "hints": [
@@ -440,15 +440,15 @@
       ],
       "mistakes": [
         {
-          "value": 0.2924,
-          "feedback": "You calculated $\\sin 17^\\circ$. The coefficient of friction is the ratio of the friction force to the normal force: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
+          "value": 0.3746,
+          "feedback": "You calculated $\\sin 22^\\circ$. The coefficient of friction is the ratio of the friction force to the normal force: $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$."
         },
         {
-          "value": 0.9563,
-          "feedback": "You calculated $\\cos 17^\\circ$. The friction must cancel the component along the slope $mg\\sin\\alpha$, and the normal force is $mg\\cos\\alpha$, so $\\mu = \\tan\\alpha$."
+          "value": 0.9272,
+          "feedback": "You calculated $\\cos 22^\\circ$. The friction must cancel the component along the slope $mg\\sin\\alpha$, and the normal force is $mg\\cos\\alpha$, so $\\mu = \\tan\\alpha$."
         }
       ],
-      "solution": "**Given:** the angle of the desktop $\\alpha = 17^\\circ$, the book slides down at a constant velocity\n\n**Find:** the coefficient of sliding friction $\\mu$ (no unit)\n\n**Principle:** In uniform motion the acceleration is zero, so by Newton's second law the sum of the forces is zero in both directions. The book slides, so sliding friction $F_\\mu = \\mu N$ acts on it.\n\n**Free-body diagram:** The book as a rectangle along the desktop, $x$ down along the desktop and $y$ perpendicular to the desktop, outward. The weight $\\overline{G}$ straight down and its components $mg\\sin\\alpha$ and $mg\\cos\\alpha$ dashed, the normal force $\\overline{N}$ perpendicular to the desktop, outward, and the sliding friction $\\overline{F}_\\mu$ up along the desktop, because the book slides down.\n```voimakuvio\npinta -17\nG 9,81\nN 9,381\nF_mu 2,868 ylös\na 0\nakselit -17\nkomponentit G\n```\n\n**Formula:** $y$: $N - mg\\cos\\alpha = 0$ and $x$: $mg\\sin\\alpha - \\mu N = 0$, so $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Conversions:** The angle is in degrees; no other conversions are needed, and the mass cancels.\n\n**Substitution:** $\\mu = \\tan 17^\\circ = 0.3057$\n\n**Answer:** $0.31$, two significant figures like the angle $17^\\circ$.\n\n**Reasonableness:** The coefficient is positive and less than $1$, as is typical between a book and wood. A smaller angle would mean a smaller coefficient of friction: on ice a book would slide at a constant velocity already at a very gentle angle."
+      "solution": "**Given:** the angle of the desktop $\\alpha = 22^\\circ$, the book slides down at a constant velocity\n\n**Find:** the coefficient of sliding friction $\\mu$ (no unit)\n\n**Principle:** In uniform motion the acceleration is zero, so by Newton's second law the sum of the forces is zero in both directions. The book slides, so sliding friction $F_\\mu = \\mu N$ acts on it.\n\n**Free-body diagram:** The book as a rectangle along the desktop, $x$ down along the desktop and $y$ perpendicular to the desktop, outward. The weight $\\overline{G}$ straight down and its components $mg\\sin\\alpha$ and $mg\\cos\\alpha$ dashed, the normal force $\\overline{N}$ perpendicular to the desktop, outward, and the sliding friction $\\overline{F}_\\mu$ up along the desktop, because the book slides down.\n```voimakuvio\npinta -22\nG 9,81\nN 9,096\nF_mu 3,675 ylös\na 0\nakselit -22\nkomponentit G\n```\n\n**Formula:** $y$: $N - mg\\cos\\alpha = 0$ and $x$: $mg\\sin\\alpha - \\mu N = 0$, so $\\mu = \\dfrac{mg\\sin\\alpha}{mg\\cos\\alpha} = \\tan\\alpha$\n\n**Conversions:** The angle is in degrees; no other conversions are needed, and the mass cancels.\n\n**Substitution:** $\\mu = \\tan 22^\\circ = 0.4040$\n\n**Answer:** $0.40$, two significant figures like the angle $22^\\circ$.\n\n**Reasonableness:** The coefficient is positive and less than $1$, as is typical between a book and wood. A smaller angle would mean a smaller coefficient of friction: on ice a book would slide at a constant velocity already at a very gentle angle."
     },
     {
       "id": "check-3",

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ed214f04286b3e2a
+CONTENT-HASH: 8f45ecad6fd2440f
 
 ## Blocking
 
 ## Polish
-- lesson.md, Common misconception: "ahead of another" names no direction (guardrail "Motion graphs"; C here, because no graph is read in the sentence). — For example "can have a larger position coordinate".
 
 ## Checked
-- The packet says full. Re-checked only what differs from the last full PASS (a2046d1eed3fb05f): the tree before commit 1902b7c5c2 gives exactly that hash, and its diff to the current files was read whole. The rest stands on that report.
-- New passage on symbols: the FY1 chapter has that name in English; s = s₀ + vt and x = x₀ + vt are the same equation with another symbol for position, and s for the distance travelled agrees with the rest of the lesson.
-- The passage stands after the definitions of displacement and distance, so s is not used for two things in this chapter.
-- Misconception: position does not determine velocity; the added "of another" keeps the claim right. |−3 m/s| > |+2 m/s| holds.
-- check criterion: position, displacement and velocity are the concepts the task itself uses; it no longer asks for units only.
-- lesson-answers.py run: 2.5 m/s, 170 m, 4.0, −3.0, 1.494 m/s, 39 m, 13 m, 15 km/h, the values of the full report.
-- The simulation and the figures' code are unchanged since the full PASS; no captures opened.
+- Robot data: tolerance 0.03 → 0.08 (relative), band 1.38–1.62 m/s. Least-squares slope of the table 1.494 m/s, line 4.1 m → 19.0 m; key 1.5 stands, and the band suits a reading from a graph. Same as in fi and fi-easy.
+- Mistakes 1.9 (19/10), 1.3 (first two points) and 0.67 (inverse slope) stay outside the band.
+- prior: "Speed ... distance divided by time" is the right scalar term for v = s/t.
+- meta.json prior: s = vt for uniform motion and slope from two points are right.
+- Only the changes since the last PASS were judged; the rest stands on that report. Hash the same at the start and the end.

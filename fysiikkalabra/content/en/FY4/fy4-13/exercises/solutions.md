@@ -203,7 +203,7 @@ a alas
 **Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. $T - m_1 g = m_1 a$ and $m_2 g - T = m_2 a$, so $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. For the wheel $\Sigma F = 0$, that is, $F_\text{axle} - 2T = 0$, so $F_\text{axle} = 2T$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9.81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ and $F_\text{axle} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
-**Answer:** $19000\,\text{N}$, that is $19\,\text{kN}$, two significant figures, because the masses are given to the nearest hundred kilograms.
+**Answer:** $18\,800\,\text{N}$, that is $18.8\,\text{kN}$, three significant figures like the mass $800\,\text{kg}$.
 **Reasonableness:** The weights are $m_1 g \approx 7850\,\text{N}$ and $m_2 g \approx 11\,770\,\text{N}$, and $T = 9418\,\text{N}$ lies between them. The force on the axle, $18\,835\,\text{N}$, is smaller than the sum of the weights, $19\,620\,\text{N}$, because the counterweight accelerates downward.
 
 ## fy4-13-L3-02
@@ -282,8 +282,8 @@ a alas
 **Reasonableness:** The acceleration is smaller than $g = 9.81\,\text{m/s}^2$, because the lighter body slows down the heavier one. The tension $T = m_1 (g + a) = 0.30\,\text{kg} \cdot 13.73\,\text{m/s}^2 = 4.12\,\text{N}$ gives the heavier body $m_2 g - T = 6.87\,\text{N} - 4.12\,\text{N} = 2.75\,\text{N} = m_2 a$.
 
 ## fy4-13-L1-08
-**Find:** which forces act on the cart in the direction of the table when the hanging mass descends on the string.
-**Principle:** The free-body diagram of a body includes only the forces that act on that very body. Every force arises from an interaction: in the direction of the table only the string touches the cart. The weight of the cart and the normal force from the table are vertical.
+**Find:** which forces act on the cart along the table when the hanging mass descends on the string.
+**Principle:** The free-body diagram of a body includes only the forces that act on that very body. Every force arises from an interaction: along the table only the string touches the cart. The weight of the cart and the normal force from the table are vertical.
 **Model answer:** The weight of the hanging mass is the force of the Earth on the hanging mass, and it belongs in the free-body diagram of the hanging mass.
 
 The string transmits the effect of the hanging mass to the cart as the tension $T$, and that is the only force on the cart along the table. The equation of motion of the cart along the table is therefore $T = m_1 a$.
@@ -306,7 +306,7 @@ Because the hanging mass accelerates downward, the tension is smaller than the w
 ## fy4-13-L2-06
 **Given:** mass of the cart $m_1 = 1.20\,\text{kg}$; from the measurement in which the hanging mass is $m_2 = 0.50\,\text{kg}$, the acceleration $a = 2.84\,\text{m/s}^2$ (example data); $g = 9.81\,\text{m/s}^2$; friction is neglected, the string and the pulley are light
 **Find:** the tension $T$ in the string in $\text{N}$
-**Principle:** In the direction of the table only the string acts on the cart, so its equation of motion gives $T$ directly from the measured acceleration. As a check, $T$ is calculated from the same measurement using the equation of motion of the hanging mass, where $T$ is opposite in direction to the weight.
+**Principle:** Along the table only the string acts on the cart, so its equation of motion gives $T$ directly from the measured acceleration. As a check, $T$ is calculated from the same measurement using the equation of motion of the hanging mass, where $T$ is opposite in direction to the weight.
 **Reading the graph:** The row $m_2 = 0.50\,\text{kg}$ of the table gives $a = 2.84\,\text{m/s}^2$. The acceleration grows as the hanging mass grows, but not in direct proportion: the mass becomes five times as large ($0.10\,\text{kg} \to 0.50\,\text{kg}$), but the acceleration becomes only four times as large ($0.74 \to 2.84\,\text{m/s}^2$).
 **Free-body diagram:** The cart as a rectangle, positive direction along the string: $\overline{G}_1$ and $\overline{N}$ cancel, and in the horizontal direction only $\overline{T}_1$ acts. The hanging mass as a rectangle, positive direction down: $\overline{G}_2$ down and $\overline{T}_2$ up.
 ```voimakuvio
@@ -329,7 +329,7 @@ a alas
 ## fy4-13-L2-07
 **Given:** cart $m_1 = 2.0\,\text{kg}$, hanging mass $m_2 = 0.50\,\text{kg}$, $g = 9.81\,\text{m/s}^2$; friction and air resistance are neglected, the string and the pulley are light; the student's result $2.5\,\text{m/s}^2$
 **Find:** the error in the student's solution and the correct acceleration $a$ in $\text{m/s}^2$
-**Principle:** Each body gets its own equation of motion, and the acceleration accelerates the whole system: both the cart and the hanging mass. The student's equations $T = m_1 a$ and $m_2 g - T = m_2 a$ are correct, but the solution contains an error.
+**Principle:** Each body gets its own equation of motion, and the whole system accelerates: both the cart and the hanging mass. The student's equations $T = m_1 a$ and $m_2 g - T = m_2 a$ are correct, but the solution contains an error.
 **Free-body diagram:** The cart as a rectangle, positive direction to the right: $\overline{G}_1$ and $\overline{N}$ cancel, and in the horizontal direction only $\overline{T}_1$ acts. The hanging mass as a rectangle, positive direction down: $\overline{G}_2$ down and $\overline{T}_2$ up.
 ```voimakuvio
 pinta 0

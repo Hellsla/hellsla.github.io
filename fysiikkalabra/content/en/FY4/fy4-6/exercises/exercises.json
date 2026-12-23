@@ -171,10 +171,10 @@
       "id": "fy4-6-L2-01",
       "level": 2,
       "core": true,
-      "text": "A sled starts from rest and slides down a hill with an angle of inclination of $12^\\circ$, and reaches a velocity of $3.0\\,\\text{m/s}$ in $4.0\\,\\text{s}$. The acceleration is constant. How large is the coefficient of sliding friction between the sled and the snow? Air drag is ignored.",
-      "answer": 0.13,
+      "text": "A sled starts from rest and slides down a hill with an angle of inclination of $20^\\circ$, and reaches a velocity of $8.0\\,\\text{m/s}$ in $4.0\\,\\text{s}$. The acceleration is constant. How large is the coefficient of sliding friction between the sled and the snow? Air drag is ignored.",
+      "answer": 0.14701,
       "unit": "",
-      "tolerance": 0.04,
+      "tolerance": 0.02,
       "fbd": "equations"
     },
     {

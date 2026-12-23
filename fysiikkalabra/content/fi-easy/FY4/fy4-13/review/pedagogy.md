@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b0b60accd56e82b4
+CONTENT-HASH: 3646a6df7d0d7bec
 
 ## Blocking
 None.
@@ -8,5 +8,6 @@ None.
 None.
 
 ## Checked
-- Diff: distractor feedback still names the wrong arrow G_2 and why no such force exists; "todellinen suunta" is clearer.
-- Delta review judged on the changed lines; the rest rests on the earlier PASS.
+- Atwood figure, rendered from the current preview at a 360 px viewport: both free-body-diagram labels stand to the right of the dashed divider, unclipped, each over its own diagram.
+- The horizontal divider and the situation picture stay clear of the labels; arrows are legible and the situation and diagrams read as separate.
+- Delta judged on the label position and width only; the rest rests on the earlier PASS.
