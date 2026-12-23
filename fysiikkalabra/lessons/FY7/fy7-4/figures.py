@@ -409,7 +409,7 @@ def task_top_view():
     f.line(90, 190, 510, 190, COPPER, 8, cap="round")
     f.arrow(262, 164, 338, 164, CURRENT, 3, 14)
     f.tex(330, 136, r"I", "middle", CURRENT, w=30, bg=True)
-    f.tex(462, 88, r"\overline{B}", "start", FIELD, w=40)
+    f.tex(462, 76, r"\overline{B}", "start", FIELD, w=40)
     f.arrow(540, 90, 540, 36, INK, 2, 12)
     f.tex(540, 112, r"\text{pohjoinen}", "middle", w=110)
     f.tex(300, 326, r"\text{kuva ylhäältä}", "middle", w=200)
