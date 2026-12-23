@@ -74,14 +74,18 @@ def conduction():
                 f.path(f"M{x + s * 21},{y - 10} q{s * (2 + amp * 2)},10 0,20", "none", INK, 2)
             f.circle(x, y, 17, col, INK, 2.5)
     # electrons move every way, faster (longer arrow) towards the hot end
+    f.add('<g class="f" data-f="g1">')
     for x, y, dx, dy in ((86, 177, 52, 14), (147, 232, -50, -12), (205, 177, 30, -36), (266, 232, 40, 10),
                          (327, 177, -34, 12), (388, 232, -20, -24), (449, 177, 24, 6), (510, 232, -20, 4)):
         f.circle(x, y, 7, COLD); f.arrow(x, y, x + dx, y + dy, COLD, 4, 12)
+    f.add("</g>")
     f.tex(40, 68, r"\text{kuuma}", "start", HOT, 40, 140)
     f.tex(560, 68, r"\text{kylmä}", "end", COLD, 40, 130)
     f.block_arrow(215, 68, 385, 68, HEAT, 14, 34, 28)
     f.circle(40, 355, 17, ALUMINIUM, INK, 2.5); f.tex(68, 355, r"\text{hiukkanen}", "start", INK, 32, 200)
+    f.add('<g class="f" data-f="g1">')
     f.circle(285, 355, 8, COLD); f.tex(306, 355, r"\text{vapaa elektroni}", "start", COLD, 32, 290)
+    f.add("</g>")
     return f.svg()
 
 

@@ -172,7 +172,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy3-1/force-extension",
+     "fig": "kalvo/force-ext",
      "f": false,
      "crop": "20 5 560 325"
     }
@@ -183,7 +183,8 @@
      "f": false
     },
     {
-     "p": "Suora origon kautta: venymä on **suoraan verrannollinen** voimaan."
+     "p": "Suora origon kautta: venymä on **suoraan verrannollinen** voimaan.",
+     "f": "g1"
     },
     {
      "p": "Kuinka paljon tämä jousi venyy, kun voima on $7{,}5\\,\\text{N}$?"

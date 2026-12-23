@@ -2,6 +2,8 @@
 chapter writes them without the vector overline."""
 import importlib.util
 import pathlib
+import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, ALUMINIUM, METAL_EDGE, IRON, ICE, SAND, SAND_LIGHT, COLD, COLD_LIGHT, GOOD, COPPER, GRAIN, WATER, GLASS, n
 from fbd import FORCE
 
@@ -13,14 +15,10 @@ def spring(f, x, top, length, color=INK, coils=8):
 
 
 def title():
-    f = Fig("kal31-title", 560, "Sama reppu riippuu jousivaa'assa Maassa ja Kuussa. Maassa jousi venyy kuusi kertaa niin paljon ja paino G on kuusi kertaa niin suuri.", size=40)
+    f = Fig("kal31-title", 560, "Reppu riippuu jousivaa'assa Maassa: jousi venyy, ja reppuun vaikuttaa paino G.", size=40)
     f.rect(0, 0, 300, 560, "#dceefb", None, 0, 16)
-    f.rect(300, 0, 300, 560, "#1b2638", None, 0, 16)
-    for k in range(26):
-        f.circle(315 + (k * 97) % 270, 12 + (k * 61) % 380, 2, WHITE)
     f.path("M0,500 Q150,484 300,500 V560 H0 Z", SAND)
-    f.path("M300,500 Q450,478 600,500 V560 H300 Z", ALUMINIUM)
-    for cx, stretch, ink, g, name in ((150, 120, INK, 150, "Maa"), (450, 20, WHITE, 25, "Kuu")):
+    for cx, stretch, ink, g, name in ((150, 120, INK, 150, "Maa"),):
         f.rect(cx - 90, 70, 180, 18, IRON, INK, 2, 4)
         length = 70 + stretch
         spring(f, cx, 88, length, ink)
@@ -33,7 +31,7 @@ def title():
         f.tex(cx, cy - 22, "m", "middle", WHITE, 40)
         f.tex(cx + 18, cy + max(g, 76) - 4, "G", "start", FORCE if name == "Maa" else "#ff8a80", 46)
         f.tex(cx, 36, r"\text{%s}" % name, "middle", INK if name == "Maa" else WHITE, 44)
-    return f.svg()
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="0 0 300 560"', f.svg(), count=1)
 
 
 def scene_again():
@@ -154,5 +152,26 @@ def weights():
     return f.svg()
 
 
+def _stepped(draw, keys):
+    """The page's figure with the named labels revealed by the slide's steps (keys: label source text -> step)."""
+    orig = figlib.Fig.tex
+
+    def tex(self, x, y, s, *a, **k):
+        if s in keys: self.add(f'<g class="f" data-f="{keys[s]}">')
+        orig(self, x, y, s, *a, **k)
+        if s in keys: self.add("</g>")
+    figlib.Fig.tex = tex
+    try: svg = draw()
+    finally: figlib.Fig.tex = orig
+    first = "".join(f'<g class="f" data-f="{k}"></g>' for k in sorted(set(keys.values())))
+    return re.sub(r"(<svg\b[^>]*>)", lambda m: m[1] + first, svg, count=1)
+
+
+def force_ext():
+    spec = importlib.util.spec_from_file_location("fy31_page_graph", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    return _stepped(page.force_extension, {r"\text{suora origon kautta}": "g1"})
+
+
 FIGURES = {"title": title, "apple": apple, "two-springs": two_springs, "bathroom": bathroom, "bodies": bodies,
-           "robot": robot, "weights": weights, "scene-again": scene_again}
+           "robot": robot, "weights": weights, "scene-again": scene_again, "force-ext": force_ext}

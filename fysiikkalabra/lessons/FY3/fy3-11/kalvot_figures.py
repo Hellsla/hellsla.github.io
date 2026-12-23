@@ -2,6 +2,7 @@
 gas and heat orange, force red, work ink, work done on the gas blue, cold blue, metal grey."""
 import importlib.util
 import pathlib
+import inspect
 import re
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, GLASS, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT,
                     ALUMINIUM, METAL_EDGE, IRON, WATER_LIGHT, WATER, n)
@@ -27,6 +28,9 @@ def _flame(f, cx, y, s=1.0):
 def _page(name):
     spec = importlib.util.spec_from_file_location("fy311_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    if name == "piston-work":
+        _gas_side(page)
+        return page.piston_work()
     return page.FIGURES[name]()
 
 
@@ -129,11 +133,11 @@ def first_law():
     f = Fig("k311-law", 500, "Energiatase: kaasuun siirtyy lämpö Q. Kaasu laajenee ja tekee työntäessään mäntää työn p ΔV. Loput kasvattaa kaasun sisäenergiaa.", size=40)
     _cylinder(f, 190, 230, 90, 380, 160)
     f.tex(305, 270, r"\text{kaasu}", "middle", INK, 40, 200)
-    f.tex(305, 325, r"\Delta U", "middle", INK, 46, 140)
+    f.add('<g class="f" data-f="g2">'); f.tex(305, 325, r"\Delta U", "middle", INK, 46, 140); f.add("</g>")
     f.block_arrow(40, 320, 215, 320, HEAT, 40, 76, 42)
     f.tex(60, 245, r"Q", "start", HEAT, 50, 80)
     f.block_arrow(305, 152, 305, 30, INK, 28, 60, 38)
-    f.tex(348, 62, r"p\,\Delta V", "start", INK, 46, 180)
+    f.add('<g class="f" data-f="g1">'); f.tex(348, 62, r"p\,\Delta V", "start", INK, 46, 180); f.add("</g>")
     for cx in (255, 305, 355): _flame(f, cx, 450)
     f.tex(305, 480, r"\text{lämmitys}", "middle", MUTED, 34, 220)
     return f.svg()
@@ -226,14 +230,15 @@ def share_bars():
         y = base
         for mw, col in parts:
             y -= mw * k
-            f.rect(x, y, 170, mw * k, col, INK, 3)
+            f.rect(x, y, 170, mw * k, "none", INK, 3)
+            step(f, key, lambda: f.rect(x, y, 170, mw * k, col, INK, 3))
         f.tex(x + 85, base + 45, r"\text{%s}" % name, "middle", INK, 36, 260)
         elec = parts[0][0] * k
         step(f, key, lambda: f.tex(x + 85, base - elec / 2, eta, "middle", INK, 44, 150))
     for i, (col, name) in enumerate((("#f2c94c", "sähkö"), (HOT_LIGHT, "kaukolämpö"), (RULE, "hukka"))):
         x = (30, 190, 440)[i]
-        f.rect(x, 14, 30, 30, col, INK, 2.5)
-        f.tex(x + 40, 30, r"\text{%s}" % name, "start", INK, 34, 210)
+        step(f, "r", lambda: (f.rect(x, 14, 30, 30, col, INK, 2.5),
+                              f.tex(x + 40, 30, r"\text{%s}" % name, "start", INK, 34, 210)))
     return f.svg()
 
 
@@ -258,6 +263,16 @@ def cycle():
     f.block_arrow(500, 95, 598, 95, INK, 20, 44, 30)
     f.tex(550, 42, r"W", "middle", INK, 44, 80)
     return f.svg()
+
+
+def _gas_side(page):
+    """The page's piston with the force drawn as it pushes: its tip on the piston, from the gas's side."""
+    src = inspect.getsource(page.piston_work)
+    for a, b in (("f.arrow(p2 + 9, 130, 536, 130,", "f.arrow(296, 130, p2 - 7, 130,"), ("f.tex(478, 100,", "f.tex(358, 100,"),
+                 ('f.tex(335, 130, r"\\Delta V"', 'f.tex(335, 172, r"\\Delta V"')):
+        if a not in src: raise ValueError(f"piston: {a}")
+        src = src.replace(a, b)
+    exec(src, page.__dict__)
 
 
 FIGURES = {"title": title, "opt-bottle": opt_bottle, "opt-locked": opt_locked, "opt-rising": opt_rising, "opt-heavy": opt_heavy,
