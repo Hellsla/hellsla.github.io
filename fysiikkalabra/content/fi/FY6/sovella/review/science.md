@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b9120e6e1c3b483b
+CONTENT-HASH: 41f98b1f6aaa43ad
 
 ## Blocking
 
@@ -17,4 +17,5 @@ CONTENT-HASH: b9120e6e1c3b483b
 - Criteria match what is asked and sum to each part's points (15 + 15 + 16 + 14 = 60). Other valid methods are accepted.
 - Figures: polarity, meter positions, field direction and the fitted line are right.
 - Scope, heat wording, assumptions and rounding reasons are right. The invented data is marked as such, apart from the Polish item.
-- Hash the same at the start and the end.
+- Delta after the full check (from b9120e6e1c3b483b): only the W₂ substitution in s4 b was re-broken into more rows; numbers, signs, units and order are unchanged, and it still gives 7,99 J.
+- Hash the same at the start and the end of the delta check.

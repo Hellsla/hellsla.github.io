@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3e20f168e6f95cda
+CONTENT-HASH: e70d8ff5a64b5d5d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Tiiviste 3e20f168e6f95cda alussa ja lopussa.
-- Rajaus: vain commitin 91f30cc2 `mistakes`-vihjeet nykyisine korjauksineen. Paketin muut erot kuuluvat pohjana olevaan pull requestiin, jonka toinen istunto arvioi; niitä ei arvioitu tässä.
-- Yksi skripti: kaikki 16 vihjearvoa, niiden tehtävät, järjestys, vastaukset ja toleranssit ovat samat kuin suomenkielisessä sarjassa, samoin näiden tehtävätekstien luvut. Suomenkielinen science-arvio laski arvot uudelleen (PASS nykyisellä tiivisteellä); tässä niitä ei laskettu uudelleen.
-- Yksikään vihjearvo ei ole hyväksytyn vastauksen alueella.
-- Jokainen palaute luettiin suomenkielisen palautteen ja tämän sarjan tehtävätekstin rinnalla: fysiikka, yksiköt ja termit pitävät ja vastaavat toisiaan.
-- L1-02, L1-03: "potenssissa kaksi" on oikein virralle ja jännitteelle. L1-05: teho riippuu virran neliöstä.
-- L2-02, L3-01: toisen osan teho ja koko piirin teho ovat oikeilla arvoilla. L2-04, L2-09: aika minuutteina; joule on wattisekunti.
+- Hash the same at the start and the end.
+- L2-03: √250 V = 15,8 V, the limit is rounded down to 15 V; the answer 15,4 V ± 3 % (14,9…15,9 V) accepts both 15 V and 15,8 V; the hint value 250 is outside.
+- L2-06: 0,762 W → 2,08 W is 2,7-fold, resistance 11,8 Ω → 17,3 Ω; the added "4-kertaiseksi (300 %)" is right.
+- The points lie "likimain" on the line; "virta ei kulu lampussa" is right.
+- Numbers and formulas of the whole set compared with the fi set by script: the same, apart from added explanations that were read.

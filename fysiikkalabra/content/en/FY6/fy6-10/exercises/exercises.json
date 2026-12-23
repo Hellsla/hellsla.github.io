@@ -371,7 +371,7 @@
         },
         {
           "text": "$10^{-9}\\,\\text{N}$",
-          "feedback": "This follows if the exponent of the distance is slipped by one, $r = 5.3 \\cdot 10^{-10}\\,\\text{m}$: then $F = 8.2 \\cdot 10^{-10}\\,\\text{N}$. The distance is ten times smaller, so the force is $10^{2}$ times larger."
+          "feedback": "This follows if the exponent of the distance is slipped by one, $r = 5.3 \\cdot 10^{-10}\\,\\text{m}$: then $F = 8.2 \\cdot 10^{-10}\\,\\text{N}$. The real distance is a tenth of this, so the real force is $10^{2}$ times larger."
         },
         {
           "text": "$10^{-7}\\,\\text{N}$",
