@@ -118,7 +118,7 @@ def opt_wall():
     for y in range(80, 280, 40):
         f.line(300, y, 370, y, METAL_EDGE, 2)
     person(f, 160, 290, (298, 162))
-    f.arrow(300, 162, 366, 162, FORCE, 8, 26)
+    f.arrow(205, 162, 300, 162, FORCE, 8, 26)
     return f.svg()
 
 
