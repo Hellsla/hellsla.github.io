@@ -10,7 +10,7 @@ def _ax(f, origin, corner, x, y, xl="t", yl="v", xt=(), yt=(), **kw):
                 arrow_room=28, **kw)
 
 
-def chart(fid, label, rows, lw=620, height=None):
+def chart(fid, label, rows, lw=580, height=None):
     """Recognition chart: what the task says (left) -> which law or method (right). rows = [(clue, method_latex_or_text)];
     a part starting with "$" is LaTeX, else plain text."""
     H = height or 20 + 96 * len(rows)
@@ -20,10 +20,10 @@ def chart(fid, label, rows, lw=620, height=None):
     for k, (clue, how) in enumerate(rows):
         y = 20 + 96 * k
         f.rect(8, y, lw, 80, COLD_LIGHT, COLD, 3, 14)
-        t(28, y + 52, clue, INK, lw - 30)
+        t(28, y + 40, clue, INK, lw - 30)
         f.arrow(lw + 22, y + 40, lw + 80, y + 40, INK, 5, 20)
         f.rect(lw + 90, y, 1100 - lw, 80, GOOD_LIGHT, GOOD, 3, 14)
-        t(lw + 112, y + 52, how, INK, 1070 - lw)
+        t(lw + 112, y + 40, how, INK, 1070 - lw)
     return f.svg()
 
 
@@ -32,17 +32,17 @@ def tunnista():
         ("nopeus pysyy samana", r"$x = x_0 + vt$"),
         ("kiihtyvyys pysyy samana", r"$x = x_0 + v_0 t + \tfrac{1}{2}at^2$"),
         ("paikan kuvaaja, kysytään nopeutta", "kulmakerroin (tangentti)"),
-        ("nopeuden kuvaaja, kysytään matkaa", "kuvaajan alle jäävä pinta-ala"),
+        ("nopeuskuvaaja, kysytään siirtymää", "kuvaajan alle jäävä pinta-ala"),
         ("kaksi kappaletta kohtaa", r"$x_\text{A}(t) = x_\text{B}(t)$")])
 
 
 def models():
-    f = Fig("kal-li-mallit", 660, "Kaksi paikan kuvaajaa: tasaisessa liikkeessä suora, tasaisesti kiihtyvässä liikkeessä ylöspäin "
+    f = Fig("kal-li-mallit", 700, "Kaksi paikan kuvaajaa: tasaisessa liikkeessä suora, tasaisesti kiihtyvässä liikkeessä ylöspäin "
             "kaartuva käyrä. Kummankin kulmakerroin on nopeus.", size=34)
     a = _ax(f, (80, 280), (540, 50), 6, 6, r"t", r"x")
     a.line([(0, 1), (5.4, 5.2)], COLD, 7)
     f.tex(a.X(3.0), a.Y(1.4), r"\text{tasainen}", "start", COLD, 36, 300)
-    b = _ax(f, (80, 610), (540, 380), 6, 6, r"t", r"x")
+    b = _ax(f, (80, 650), (540, 420), 6, 6, r"t", r"x")
     b.curve(lambda t: 0.6 + 0.17 * t * t, 0, 5.4, ACCEL, 7)
     f.tex(b.X(3.4), b.Y(0.9), r"\text{kiihtyvä}", "start", ACCEL, 36, 300)
     return f.svg()
@@ -67,6 +67,7 @@ def not_a_map():
             "Oikealla sama liike tiellä: auto ajaa suoraan eteenpäin ja pysähtyy.", size=34)
     ax = _ax(f, (60, 240), (540, 40), 8, 6, r"t", r"x")
     ax.line([(0, 1), (4, 4.6), (7.4, 4.6)], INK, 6)
+    f.add('<g class="f" data-f="v">')
     f.line(40, 340, 560, 340, INK, 5)
     for k, x in enumerate((110, 330, 420)):
         if k < 2:
@@ -74,6 +75,7 @@ def not_a_map():
             f.circle(x - 22, 326, 10, INK); f.circle(x + 22, 326, 10, INK)
     f.arrow(160, 270, 280, 270, VELOCITY, 7, 22)
     f.tex(300, 396, r"\text{suora tie, ei mäkeä}", "middle", INK, 30, 420)
+    f.add("</g>")
     return f.svg()
 
 
@@ -90,25 +92,30 @@ def braking():
         f.tex(start + d * 150, y - 40, r"\overline{v}", "start" if d > 0 else "end", VELOCITY, 40)
         f.arrow(300, y - 70, 180, y - 70, ACCEL, 8, 24)
         f.tex(170, y - 70, r"\overline{a}", "end", ACCEL, 40)
-        f.tex(300, y + 74, name, "middle", INK, 32, 420)
+        f.add('<g class="f" data-f="v">'); f.tex(300, y + 74, name, "middle", INK, 32, 420); f.add("</g>")
     return f.svg()
 
 
 def top_of_throw():
-    f = Fig("kal-li-laki", 420, "Ylös heitetty pallo lakipisteessä: nopeus on nolla, mutta kiihtyvyys g osoittaa alaspäin.", size=34)
+    f = Fig("kal-li-laki", 420, "Vinoon heitetty pallo radan korkeimmalla kohdalla: nopeus on vaakasuora. Vastauksessa "
+            "kiihtyvyys g osoittaa alaspäin.", size=34)
     f.path("M90,390 Q130,100 300,90", "none", MUTED, 4, 'stroke-dasharray="10 8"')
     f.path("M300,90 Q470,100 510,390", "none", MUTED, 4, 'stroke-dasharray="10 8"')
     f.circle(300, 90, 30, "#c0563a", INK, 3)
+    f.arrow(335, 90, 480, 90, VELOCITY, 9, 26)
+    f.tex(505, 90, r"\overline{v}", "start", VELOCITY, 44)
+    f.tex(300, 32, r"v_y = 0", "middle", VELOCITY, 40, 200)
+    f.add('<g class="f" data-f="v">')
     f.arrow(300, 125, 300, 270, ACCEL, 10, 28)
     f.tex(324, 210, r"\overline{g}", "start", ACCEL, 44)
-    f.tex(300, 40, r"v = 0", "middle", VELOCITY, 40, 200)
+    f.add("</g>")
     return f.svg()
 
 
-def bus():
+def bus(answer=False):
     f = Fig("kal-li-bussi", 420, "Bussin nopeuskuvaaja: nopeus kasvaa nollasta tasaisesti 25 sekunnin ajan ja pysyy sen "
             "jälkeen vakiona hetkeen 75 sekuntia.", size=34)
-    ax = _ax(f, (80, 340), (500, 50), 86, 19, r"t\,(\text{s})", r"v\,(\text{m/s})", xt=(25, 75), yt=(15,))
+    ax = _ax(f, (80, 340), (500, 50), 86, 19, r"t\,(\text{s})", r"v\,(\text{m/s})", xt=(25, 75), yt=())
     ax.line([(0, 0), (25, 15), (75, 15)], COLD, 7)
     f.line(ax.X(25), ax.Y(15), ax.X(25), ax.y0, MUTED, 2.5, "8 6"); f.line(ax.X(75), ax.Y(15), ax.X(75), ax.y0, MUTED, 2.5, "8 6")
     return f.svg()

@@ -34,20 +34,20 @@
 
   {"type": "pohdi", "id": "virhe-radasta", "title": "Virhe 1: kuvaaja ei ole kuva radasta", "cols": "c46",
    "left": [{"p": "Opiskelija sanoo: ”Viiva nousee ja tasaantuu, joten auto ajaa mäen päälle.” Mitä kuvaaja kertoo?", "f": false},
-     {"p": "**Paikka kasvaa** tasaisesti, sitten auto pysyy paikallaan. Viivan korkeus on paikka, ei mäki."},
+     {"p": "**Paikka kasvaa** tasaisesti, sitten auto pysyy paikallaan. Viivan korkeus on paikka, ei mäki.", "f": "v"},
      {"p": "Muista myös: nopeus on $\\Delta x : \\Delta t$, ei $x : t$."}],
    "right": [{"fig": "kalvo/not-a-map", "f": false}]},
 
   {"type": "pohdi", "id": "virhe-etumerkki", "title": "Virhe 2: miinus ei aina tarkoita hidastumista", "cols": "c46",
    "left": [{"p": "Kummankin auton kiihtyvyys on negatiivinen. Kumpi hidastuu?", "f": false},
-     {"p": "**Ylempi.** Vauhti pienenee, kun $\\overline{a}$ ja $\\overline{v}$ ovat **vastakkaissuuntaiset**."},
+     {"p": "**Ylempi.** Vauhti pienenee, kun $\\overline{a}$ ja $\\overline{v}$ ovat **vastakkaissuuntaiset**.", "f": "v"},
      {"p": "Alemman auton vauhti kasvaa, koska suunnat ovat samat."}],
    "right": [{"fig": "kalvo/braking", "f": false}]},
 
   {"type": "pohdi", "id": "virhe-laki", "title": "Virhe 3: lakipisteessä kiihtyvyys ei ole nolla", "cols": "c46",
-   "left": [{"p": "Pallo heitetään ylös vinoon suuntaan sivulle. Mikä on sen kiihtyvyys korkeimmalla kohdalla, kun ilmanvastusta ei oteta huomioon?", "f": false},
-     {"p": "**$g = 9{,}81\\,\\text{m/s}^2$ alaspäin**, koko lennon ajan."},
-     {"p": "Heitossa suoraan ylös nopeus on lakipisteessä hetken nolla, mutta se muuttuu koko ajan."}],
+   "left": [{"p": "Pallo heitetään vinosti ylöspäin. Mikä on sen kiihtyvyys radan korkeimmalla kohdalla, kun ilmanvastusta ei oteta huomioon?", "f": false},
+     {"p": "**$g = 9{,}81\\,\\text{m/s}^2$ alaspäin**, koko lennon ajan.", "f": "v"},
+     {"p": "Korkeimmalla kohdalla vain nopeuden pystykomponentti $v_y$ on nolla. Vaakasuora nopeus säilyy."}],
    "right": [{"fig": "kalvo/top", "f": false}]},
 
   {"type": "esimerkki", "id": "esim", "title": "Bussi lähtee pysäkiltä", "cols": "c64",
@@ -63,7 +63,7 @@
      {"math": "s = A_1 + A_2 = \\tfrac{1}{2}\\,v\\,t_1 + v\\,t_2", "main": true},
      {"math": "A_1 = \\tfrac{1}{2} \\cdot {n:v1:2}\\,\\text{m/s} \\cdot 25\\,\\text{s} \\approx {n:A1:3}\\,\\text{m}"},
      {"math": "A_2 = {n:v1:2}\\,\\text{m/s} \\cdot 50\\,\\text{s} = {n:A2:2}\\,\\text{m}"},
-     {"math": "s = {n:s:3}\\,\\text{m} \\approx {n:s:2}\\,\\text{m}"},
+     {"math": "s = A_1 + A_2 \\approx {n:s:2}\\,\\text{m}"},
      {"answer": "$v = {n:v1:2}\\,\\text{m/s}$ ja $s \\approx {n:s:2}\\,\\text{m}$"}],
    "right": [{"fig": "kalvo/bus-area", "f": false}],
    "notes": "Järkevyys: 940 m 75 sekunnissa on keskimäärin noin 13 m/s, vähemmän kuin huippunopeus 15 m/s."},
@@ -73,7 +73,7 @@
      {"p": "**B** on edellä: sen paikkakoordinaatti on pienempi, ja ajo etenee kohti pieniä arvoja."},
      {"p": "Kohtaaminen näkyisi leikkauspisteenä: $x_\\text{A}(t) = x_\\text{B}(t)$."}],
    "right": [{"fig": "kalvo/cyclists", "f": false}],
-   "notes": "Kysy vielä: miten kuvaajasta näkee, kumpi ajaa kovempaa? (Jyrkkyydestä.)"},
+   "notes": "Kysy vielä: miten kuvaajasta näkee, kumpi ajaa kovempaa? (Yhtä kovaa: suorat ovat yhtä jyrkät.)"},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
    "left": [{"list": ["**Kulmakerroin:** $x \\to v \\to a$", "**Pinta-ala:** $v \\to \\Delta x$", "Etumerkki kertoo **suunnan**.", "Kohtaaminen: paikat yhtä suuret. Suurin välimatka usein, kun nopeudet yhtä suuret.", "Muunna $\\text{km/h} \\to \\text{m/s}$ ennen sijoitusta."]}],

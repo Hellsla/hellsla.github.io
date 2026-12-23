@@ -274,7 +274,7 @@
      "math": "A_2 = {n:v1:2}\\,\\text{m/s} \\cdot 50\\,\\text{s} = {n:A2:2}\\,\\text{m}"
     },
     {
-     "math": "s = {n:s:3}\\,\\text{m} \\approx {n:s:2}\\,\\text{m}"
+     "math": "s = A_1 + A_2 \\approx {n:s:2}\\,\\text{m}"
     },
     {
      "answer": "$v = {n:v1:2}\\,\\text{m/s}$ and $s \\approx {n:s:2}\\,\\text{m}$"
@@ -311,7 +311,7 @@
      "f": false
     }
    ],
-   "notes": "Ask also: how can you see from the graph which one rides faster? (From the steepness.)"
+   "notes": "Ask also: how can you see from the graph which one rides faster? (Neither: the lines are equally steep.)"
   },
   {
    "type": "teoria",
