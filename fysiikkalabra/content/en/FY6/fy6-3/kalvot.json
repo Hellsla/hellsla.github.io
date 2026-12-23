@@ -23,11 +23,11 @@
      "f": false
     },
     {
-     "p": "Which property of a component decides how large a current a voltage produces?",
+     "p": "Which property of the wire makes it heat up more, even though the current is the same?",
      "f": false
     },
     {
-     "p": "**Resistance.** It depends on the material, length, thickness and temperature."
+     "p": "**Resistance.** The resistance of the wire is greater, so more electrical energy is changed into internal energy in it. Resistance depends on the material, length, thickness and temperature."
     }
    ],
    "right": [
@@ -213,7 +213,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-3/wire",
+     "fig": "kalvo/wire",
      "crop": "30 20 540 320",
      "f": false
     }

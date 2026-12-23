@@ -7,8 +7,8 @@
    "eyebrow": "FY6 · chapter 4",
    "fig": "kalvo/title",
    "keys": [
-    "**Series connection**: same current $I$",
-    "**Parallel connection**: same voltage $U$",
+    "**Series connection**",
+    "**Parallel connection**",
     "**Total resistance** $R$"
    ],
    "notes": "Reveal the currents one at a time. Ask which resistors are on the same route and which in different branches."
@@ -313,7 +313,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-4/graph",
+     "fig": "kalvo/graph",
      "f": false,
      "crop": "20 0 580 352"
     }

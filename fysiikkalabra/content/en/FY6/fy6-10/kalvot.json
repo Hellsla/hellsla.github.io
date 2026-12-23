@@ -41,7 +41,7 @@
      "p": "**The wall and the paper are not charged.** Why is there an attraction?"
     }
    ],
-   "notes": "Show the balloon and the wall. Collect guesses on the board; return to them on slide 7."
+   "notes": "Show the balloon and the wall. Collect guesses on the board; return to them on slide 6."
   },
   {
    "type": "muistiinpano",
@@ -138,31 +138,6 @@
    "notes": "Ask before the reveal: what is the charge of each after the contact?"
   },
   {
-   "type": "tilanne",
-   "id": "influenssi",
-   "title": "Induction and polarisation",
-   "cols": "c64",
-   "left": [
-    {
-     "fig": "kalvo/influenssi",
-     "crop": "0 0 600 348",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "**Conductor:** free electrons move. The sphere stays neutral; it is left charged only if it is connected to the ground for a moment."
-    },
-    {
-     "p": "**Insulator:** the molecules become **polarised**."
-    },
-    {
-     "p": "The charge of opposite sign is nearer, so the attraction is greater."
-    }
-   ],
-   "notes": "The force weakens as the distance grows, so the nearer charge decides."
-  },
-  {
    "type": "pohdi",
    "id": "seina",
    "title": "Why does the balloon stay? Who is right?",
@@ -192,6 +167,31 @@
     }
    ],
    "notes": "Everyone chooses and justifies before the reveal. A negative balloon repels electrons, and no charge moves from the wall to the balloon. Cem: like charges repel, so the phenomenon is not like gravity."
+  },
+  {
+   "type": "tilanne",
+   "id": "influenssi",
+   "title": "Induction and polarisation",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/influenssi",
+     "crop": "0 0 600 348",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Conductor:** free electrons move. The sphere stays neutral; it is left charged only if it is connected to the ground for a moment."
+    },
+    {
+     "p": "**Insulator:** the molecules become **polarised**."
+    },
+    {
+     "p": "The charge of opposite sign is nearer, so the attraction is greater."
+    }
+   ],
+   "notes": "The force weakens as the distance grows, so the nearer charge decides."
   },
   {
    "type": "tilanne",

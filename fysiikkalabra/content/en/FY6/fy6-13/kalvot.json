@@ -191,34 +191,6 @@
    "notes": "Justify: larger plates have room for more charge at the same field. When the plates are closer, the same voltage produces a stronger field, which requires more charge."
   },
   {
-   "type": "tilanne",
-   "id": "eriste",
-   "title": "The dielectric becomes polarised",
-   "cols": "c64",
-   "left": [
-    {
-     "fig": "fy6-13/eriste",
-     "crop": "30 5 545 345",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "The electrons of the molecules shift slightly towards the positive plate."
-    },
-    {
-     "p": "The surface charges weaken the field."
-    },
-    {
-     "p": "With the same charge the voltage is smaller, so $C$ is **greater**."
-    },
-    {
-     "p": "$\\varepsilon_\\text{r}$: air $1.0$, Teflon $2.1$, paper $3.7$, glass $5.6$."
-    }
-   ],
-   "notes": "The values in the table are approximate. $\\varepsilon_\\text{r}$ tells how many times the dielectric multiplies the capacitance compared with vacuum."
-  },
-  {
    "type": "ennusta",
    "id": "ennuste-u",
    "title": "The source is disconnected and the space between the plates is filled with glass. How does the voltage change?",
@@ -247,10 +219,38 @@
      "f": false
     },
     {
-     "p": "**B:** the charge stays the same and the capacitance increases, so $U = \\tfrac{Q}{C}$ drops to about ${n:koe3-lasi-U:2}\\,\\text{kV}$."
+     "p": "**B:** the charge stays the same and the capacitance becomes 5.6 times as large, so $U = \\tfrac{Q}{C}$ decreases to about ${n:koe3-lasi-U:2}\\,\\text{kV}$."
     }
    ],
-   "notes": "Everyone chooses and gives a reason before the reveal. Next, check with the simulation."
+   "notes": "Everyone chooses and justifies before the reveal. The next slide explains the reason, and after that the prediction is checked with the simulation."
+  },
+  {
+   "type": "tilanne",
+   "id": "eriste",
+   "title": "The dielectric becomes polarised",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-13/eriste",
+     "crop": "30 5 545 345",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The electrons of the molecules shift slightly towards the positive plate."
+    },
+    {
+     "p": "The surface charges weaken the field."
+    },
+    {
+     "p": "With the same charge the voltage is smaller, so $C$ is **greater**."
+    },
+    {
+     "p": "$\\varepsilon_\\text{r}$: air $1.0$, Teflon $2.1$, paper $3.7$, glass $5.6$."
+    }
+   ],
+   "notes": "The values in the table are approximate. $\\varepsilon_\\text{r}$ tells how many times the dielectric multiplies the capacitance compared with vacuum."
   },
   {
    "type": "kokeile",

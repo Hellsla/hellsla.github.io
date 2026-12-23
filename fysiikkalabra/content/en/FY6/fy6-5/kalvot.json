@@ -76,6 +76,46 @@
    "notes": "Everyone chooses and justifies before the reveal. C is correct: no charge is created, and at the same voltage half the resistance gets twice the current."
   },
   {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "How does the voltmeter reading change?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The red lead touches the points $A$–$F$.",
+     "f": false
+    },
+    {
+     "p": "**A** Decreases steadily along the wire.",
+     "f": false
+    },
+    {
+     "p": "**B** Changes only at the resistors.",
+     "f": false
+    },
+    {
+     "p": "**C** $9.0\\,\\text{V}$ at every point.",
+     "f": false
+    },
+    {
+     "p": "**D** Zero everywhere except at the positive terminal.",
+     "f": false
+    },
+    {
+     "answer": "**B.** At points of the same wire the reading is the same."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/circuit-q",
+     "f": false,
+     "crop": "0 30 580 374"
+    }
+   ],
+   "notes": "The black lead is on the wire of the negative terminal. B is correct: the resistance of the wire is so small that the potential does not change along it. The model readings are in the figure on the potential slide; the measuring point can be moved in the simulation on the experiment slide."
+  },
+  {
    "type": "kokeile",
    "id": "koe1",
    "title": "Experiment 1: change only $R_3$",
@@ -164,46 +204,6 @@
     }
    ],
    "notes": "Common misconception: the current would be smaller after the lamp. No charges disappear."
-  },
-  {
-   "type": "ennusta",
-   "id": "ennuste2",
-   "title": "How does the voltmeter reading change?",
-   "box": "Predict",
-   "cols": "c46",
-   "left": [
-    {
-     "p": "The red lead touches the points $A$–$F$.",
-     "f": false
-    },
-    {
-     "p": "**A** Decreases steadily along the wire.",
-     "f": false
-    },
-    {
-     "p": "**B** Changes only at the resistors.",
-     "f": false
-    },
-    {
-     "p": "**C** $9.0\\,\\text{V}$ at every point.",
-     "f": false
-    },
-    {
-     "p": "**D** Zero everywhere except at the positive terminal.",
-     "f": false
-    },
-    {
-     "answer": "**B.** At points of the same wire the reading is the same."
-    }
-   ],
-   "right": [
-    {
-     "fig": "fy6-5/circuit-q",
-     "f": false,
-     "crop": "0 30 580 374"
-    }
-   ],
-   "notes": "The black lead is on the wire of the negative terminal. B is correct: the resistance of the wire is so small that the potential does not change along it. The model readings are in the figure on the potential slide; the measuring point can be moved in the simulation on the experiment slide."
   },
   {
    "type": "muistiinpano",
@@ -344,11 +344,11 @@
      "f": false
     },
     {
-     "p": "How many times larger is the voltage of $R_1$ than the voltage of $R_2$?",
+     "p": "Compare the voltages of the resistors: how many times as large is the larger voltage as the smaller one?",
      "f": false
     },
     {
-     "answer": "**Twice** as large."
+     "answer": "**The voltage of $R_1$**, it is twice as large."
     },
     {
      "p": "The same current $I$, so $U = RI$ is proportional to the resistance."
@@ -440,7 +440,8 @@
     },
     {
      "math": "V_B = U - R_1 I_1 = {n:ex-VB:2}\\,\\text{V}",
-     "main": true
+     "main": true,
+     "f": "vb"
     },
     {
      "h": "b) The voltage of $R_3$ is $V_B$"

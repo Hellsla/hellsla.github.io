@@ -288,7 +288,8 @@
     },
     {
      "math": "R = \\frac{U - U_\\text{D}}{I} = \\frac{9.0\\,\\text{V} - 2.2\\,\\text{V}}{0.010\\,\\text{A}} = {n:ex-R:2}\\,\\Omega",
-     "main": true
+     "main": true,
+     "f": "a"
     },
     {
      "h": "b) Power is voltage times current"
@@ -390,7 +391,7 @@
    "box": "Predict",
    "left": [
     {
-     "p": "The light stays the same. Resistance: **A** small, **B** medium, **C** large. The area of the orange rectangle is the power $P = UI$.",
+     "p": "The light stays the same. Resistor: **A** small, **B** medium, **C** large. The power is $P = UI$.",
      "f": false
     },
     {
@@ -409,7 +410,8 @@
      "f": false
     },
     {
-     "p": "**B:** with a medium resistance the voltage and the current are both fairly large."
+     "p": "**B:** the area of the orange rectangle is the power. With a medium resistor the voltage and the current are both fairly large.",
+     "f": "a"
     }
    ],
    "notes": "In a short circuit and at open circuit the power is zero."

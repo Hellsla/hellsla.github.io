@@ -43,7 +43,7 @@
    "box": "Predict",
    "left": [
     {
-     "p": "A battery, a lamp and a resistor are one after another. The ammeter is first at point 1, then at point 2.",
+     "p": "A battery, a lamp and a resistor are one after another. The ammeter is first between the battery and the lamp (1), then between the lamp and the resistor (2).",
      "f": false
     },
     {
@@ -68,12 +68,12 @@
      "p": "**B:** the readings are the same. In a circuit without branches the same charge passes through all the components."
     }
    ],
-   "notes": "Everyone chooses and gives a reason before the reveal. Point 1 is between the battery and the lamp, point 2 between the lamp and the resistor (figure on the next slide)."
+   "notes": "Everyone chooses and gives a reason before the reveal. Point 1 is between the battery and the lamp, point 2 between the lamp and the resistor."
   },
   {
    "type": "kokeile",
    "id": "koe1",
-   "title": "Move the ammeter from point 1 to point 2",
+   "title": "Move the ammeter to the other side of the lamp",
    "poster": "kalvo/readings",
    "notes": "Three batteries, range 200 mA. Connected in series before the lamp and in series between the lamp and the resistor: {n:sim-I-mA200:3} mA both times (value of the simulation's model). The lamp does not use up current."
   },

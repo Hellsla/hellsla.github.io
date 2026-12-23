@@ -123,7 +123,7 @@
   {
    "type": "tilanne",
    "id": "pinta-ala",
-   "title": "Same energy, different power",
+   "title": "Which area is larger?",
    "cols": "c64",
    "left": [
     {
@@ -142,10 +142,12 @@
      "f": false
     },
     {
-     "p": "The energy is the **area** between the graph and the time axis."
+     "p": "The energy is the **area** between the graph and the time axis.",
+     "f": false
     },
     {
-     "p": "Each: ${n:kettle-6min-kWh:2}\\,\\text{kWh}$."
+     "p": "Each: ${n:kettle-6min-kWh:2}\\,\\text{kWh}$.",
+     "f": "b"
     }
    ],
    "notes": "Ask before the last reveal: which area is larger? Calculate both."
@@ -216,14 +218,21 @@
    "type": "pohdi",
    "id": "pieni",
    "title": "Can a low-power device use a lot?",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
-     "p": "A sauna stove uses in one sauna session as much as a television does in $90$ hours.",
+     "p": "The power of the sauna stove is $6.0\\,\\text{kW}$ and that of the television $100\\,\\text{W}$.",
      "f": false
     },
     {
-     "p": "A refrigerator runs around the clock."
+     "answer": "**Yes, it can**, if it is on for a long time."
+    },
+    {
+     "p": "In $90$ hours a television uses as much as a sauna stove does in one sauna session.",
+     "f": "c"
+    },
+    {
+     "p": "A refrigerator is plugged in around the clock, and its compressor runs for about $8\\,\\text{h}$ in total."
     },
     {
      "p": "In standby mode a power of $1\\,\\text{W}$ uses about ${n:standby-1W-year-kWh:1}\\,\\text{kWh}$ a year."
@@ -306,14 +315,14 @@
    ],
    "right": [
     {
-     "p": "The number wheels show the reading in **kilowatt-hours**.",
+     "p": "The meter has number wheels and a rotating disc. Which one tells about power, which about energy?",
      "f": false
     },
     {
-     "p": "The disc turns faster the more **power** the home is using."
+     "p": "**Number wheels: energy.** The reading is in kilowatt-hours."
     },
     {
-     "p": "Which one tells about power, which about energy?"
+     "p": "**Disc: power.** It turns faster the more power the home is using."
     }
    ],
    "notes": "Answer: the speed of the disc tells about power, the reading of the number wheels about energy."
@@ -387,7 +396,7 @@
    "title": "Which saves the most energy in a year?",
    "left": [
     {
-     "p": "**A** standby off ($3\\,\\text{W}$, $21\\,\\text{h}$ a day), **B** kettle $10\\,\\text{min}$ less a day, **C** five $40\\,\\text{W}$ lamps to $5\\,\\text{W}$ LEDs ($3\\,\\text{h}$ a day), **D** sauna ($6\\,\\text{kW}$, $1.5\\,\\text{h}$) one time a week less.",
+     "p": "**A** standby off ($3\\,\\text{W}$, $21\\,\\text{h}$ a day), **B** kettle ($2\\,\\text{kW}$) $10\\,\\text{min}$ less a day, **C** five $40\\,\\text{W}$ lamps to $5\\,\\text{W}$ LEDs ($3\\,\\text{h}$ a day), **D** sauna ($6\\,\\text{kW}$, $1.5\\,\\text{h}$) one time a week less.",
      "f": false
     },
     {
@@ -412,7 +421,7 @@
      "p": "**D.** Savings a year: A ${n:save-standby-kWh:2}$, B ${n:save-kettle-kWh:2}$, C ${n:save-led-kWh:2}$ and D ${n:save-sauna-kWh:3}\\,\\text{kWh}$."
     }
    ],
-   "notes": "Assumptions of the example data: standby 21 h a day, lamps 3.0 h a day, sauna stove 6.0 kW and 1.5 h, 52 weeks."
+   "notes": "Assumptions of the example data: kettle 2.0 kW, standby 21 h a day, lamps 3.0 h a day, sauna stove 6.0 kW and 1.5 h, 52 weeks."
   },
   {
    "type": "pohdi",

@@ -242,7 +242,8 @@
      "f": false
     },
     {
-     "p": "The wires **already** contain free electrons. They start to move everywhere in the circuit at practically the same time."
+     "p": "The wires **already** contain free electrons. They start to move everywhere in the circuit at practically the same time.",
+     "f": "v"
     },
     {
      "p": "The disturbance propagates in the circuit very quickly but at a **finite** speed."

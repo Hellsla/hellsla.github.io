@@ -362,23 +362,24 @@
    "type": "tilanne",
    "id": "tasaantuu",
    "title": "Heating levels off",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
-    {
-     "fig": "fy6-6/lampo",
-     "crop": "0 0 560 326",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "p": "The warmer the resistor is compared with its surroundings, the more heat is transferred from it to the surroundings per second."
     },
     {
-     "p": "The temperature levels off when heat is transferred to the surroundings as fast as electrical energy arrives."
+     "p": "The temperature levels off when heat is transferred to the surroundings as fast as electrical energy arrives.",
+     "f": "a"
     },
     {
      "p": "That is why a resistor has a **maximum permitted power**, for example $0.25\\,\\text{W}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/level",
+     "crop": "0 0 560 326",
+     "f": false
     }
    ],
    "notes": "Ask first: why does the temperature not rise without limit? At a larger power the final temperature would rise so high that the resistor would be damaged."

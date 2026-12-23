@@ -94,8 +94,7 @@
      "p": "The circuit is not overloaded when $I \\le I_\\text{f}$ (rated current of the fuse)."
     },
     {
-     "p": "This chapter considers devices whose current and voltage are in phase, such as heating devices, or whose power factor is assumed to be approximately one.",
-     "f": false
+     "p": "Assumption: the current and the voltage are in phase (power factor about 1)."
     }
    ],
    "right": [
@@ -104,7 +103,7 @@
      "f": false
     }
    ],
-   "notes": "$230\\,\\text{V} \\cdot 10\\,\\text{A} = 2300\\,\\text{W}$ and $230\\,\\text{V} \\cdot 16\\,\\text{A} = 3680\\,\\text{W}$."
+   "notes": "$230\\,\\text{V} \\cdot 10\\,\\text{A} = 2300\\,\\text{W}$ and $230\\,\\text{V} \\cdot 16\\,\\text{A} = 3680\\,\\text{W}$. This chapter considers devices whose current and voltage are in phase, such as heating devices, or whose power factor is assumed to be approximately one."
   },
   {
    "type": "pohdi",
@@ -253,7 +252,7 @@
     {
      "img": "pics/fy6/residual-current-device.webp",
      "alt": "A residual current device.",
-     "f": false
+     "f": "a"
     }
    ],
    "right": [
@@ -262,7 +261,8 @@
      "f": false
     },
     {
-     "p": "**The residual current device.** $0.1\\,\\text{A} = 100\\,\\text{mA}$ exceeds $30\\,\\text{mA}$."
+     "p": "**The residual current device.** $0.1\\,\\text{A} = 100\\,\\text{mA}$ exceeds $30\\,\\text{mA}$.",
+     "f": "a"
     },
     {
      "p": "For the fuse the current is small: one hundredth of its rated current."
@@ -377,7 +377,8 @@
    ],
    "right": [
     {
-     "p": "Both feet are at almost the same potential."
+     "p": "Both feet are at almost the same potential.",
+     "f": "a"
     },
     {
      "p": "Only a very small current flows through the bird."

@@ -77,10 +77,10 @@
   {"type": "tilanne", "id": "potentiaali", "title": "Potential in the charging loop", "cols": "c64",
    "left": [{"fig": "kalvo/potential", "crop": "28 0 572 340", "f": false}],
    "right": [
-     {"p": "In the charger the potential **rises** by $4.5\\,\\text{V}$.", "f": false},
+     {"p": "Point $A$ is the negative terminal of the charger. In the charger the potential **rises** by $4.5\\,\\text{V}$.", "f": false},
      {"p": "In the resistor $R$ and in the internal resistance it **drops**."},
-     {"p": "In the battery it also drops by $E$."},
-     {"p": "The potential of the positive terminal of the battery, $3.62\\,\\text{V}$, is the terminal voltage."}
+     {"p": "In the battery it also drops by $E$ after point $C$."},
+     {"p": "The potential of the positive terminal of the battery (point $B$), $3.62\\,\\text{V}$, is the terminal voltage."}
    ],
    "notes": "$R = 0.40\\,\\Omega$, $R_\\text{s} = 0.10\\,\\Omega$, $E = 3.40\\,\\text{V}$, $I = 2.2\\,\\text{A}$. Rise $4.5\\,\\text{V} = 0.88 + 0.22 + 3.40\\,\\text{V}$."},
 
@@ -146,12 +146,13 @@
    "left": [
      {"p": "An empty cell is charged to full with a $4.4\\,\\text{V}$, $4.6\\,\\text{V}$ or $5.0\\,\\text{V}$ charger.", "f": false},
      {"p": "Cell of the model: $2.0\\,\\text{Ah}$, $R + R_\\text{s} = 0.50\\,\\Omega$.", "f": false},
+     {"p": "How do the charging time and the share changed into internal energy change as the voltage increases?", "f": false},
      {"p": "Greater voltage: greater current and faster charging.", "f": "a"},
      {"p": "Charging time: ${n:koe3-U4.4-tfull:2}\\,\\text{h}$, ${n:koe3-U4.6-tfull:2}\\,\\text{h}$ and ${n:koe3-U5.0-tfull:2}\\,\\text{h}$", "f": "a"},
      {"p": "Efficiency: ${n:koe3-U4.4-eta:2}\\,\\%$, ${n:koe3-U4.6-eta:2}\\,\\%$ and ${n:koe3-U5.0-eta:2}\\,\\%$", "f": "b"},
      {"answer": "A greater part of the energy becomes internal energy.", "f": "b"}
    ],
-   "right": [{"fig": "kalvo/fast", "f": false}],
+   "right": [{"fig": "kalvo/fast", "f": "b"}],
    "notes": "Ask first what a greater charger voltage does to the current. The numbers are calculated by the model, not measurements."}
  ]
 }

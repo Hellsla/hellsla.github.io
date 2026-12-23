@@ -185,16 +185,16 @@
     {
      "math": "t = \\frac{W_\\text{battery}}{\\eta P}",
      "f": "s1"
-    },
-    {
-     "p": "Only with a **three-phase** station does the charging fit into a 10-hour night.",
-     "f": "s4"
     }
    ],
    "right": [
     {
      "fig": "kalvo/times",
      "f": false
+    },
+    {
+     "p": "Only with a **three-phase** station does the charging fit into a 10-hour night.",
+     "f": "s4"
     }
    ],
    "notes": "Reveal the bars one at a time. Socket: the charging cable usually limits the current to about 8 A, power about 1.8 kW. The 12 h of single-phase charging does not fit into a 10-hour night."
@@ -336,17 +336,14 @@
    "cols": "c55",
    "left": [
     {
-     "p": "A **fuse** protects the cable. Its size is chosen by the cross-sectional area of the cable.",
+     "p": "The **fuse** protects the cable: its size follows the cable's cross-sectional area.",
      "f": false
     },
     {
-     "p": "Charging is a long, large load: for hours the current is almost the rated current of the fuse. That is why the electrical installation standard requires that every charging point has its **own circuit**, sized for its current."
+     "p": "Charging is a long, large load: the charging station has its **own circuit**."
     },
     {
-     "p": "Its own **residual current device** cuts off the current if part of it leaks along another route and the difference is over $30\\,\\text{mA}$."
-    },
-    {
-     "p": "Outdoors the insulation of a cable can be damaged."
+     "p": "Its own **residual current device** cuts the current if the leakage current is over $30\\,\\text{mA}$."
     }
    ],
    "right": [
@@ -355,7 +352,7 @@
      "f": false
     }
    ],
-   "notes": "The electrical installation standard SFS 6000-7-722 requires an own circuit and a residual current device. The enclosure of an outdoor station has an IP rating, for example IP54."
+   "notes": "Charging is a long, large load: for hours the current is close to the rated current of the fuse. That is why the electrical installation standard SFS 6000-7-722 requires that each charging point has its own circuit, rated for its current, and a residual current device. Outdoors the insulation of the cable can be damaged. The enclosure of a station installed outdoors has an IP rating, for example IP54."
   },
   {
    "type": "ennusta",
@@ -437,10 +434,12 @@
      "p": "**No.** A fuse protects the cable: it cuts the current before the current heats the cable dangerously."
     },
     {
-     "p": "A larger fuse lets through a current that heats the cable more than it can stand, and the insulation can melt or catch fire."
+     "p": "A larger fuse lets through a current that heats the cable more than it can stand, and the insulation can melt or catch fire.",
+     "f": "a"
     },
     {
-     "p": "The right solution is an **own circuit**, as for a charging station, or **taking turns** between the loads."
+     "p": "The right solution is an **own circuit**, as for a charging station, or **taking turns** between the loads.",
+     "f": "b"
     }
    ],
    "right": [
