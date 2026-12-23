@@ -122,7 +122,7 @@ new p5((p) => {
     else if (!T.length) readout.html(__('lukemat_ei', { n: String(N), x: tx(xs), y: tx(-ys) }));
     else readout.html(__('lukemat', { n: String(N), x: tx(xs), y: tx(-ys), e: tx1(err), o: String(Math.round(share)) }));
     window.simState = { N, kohde: Number(c), ilmaisu: coin ? 1 : 0, xmax: ok ? xs : 0, ymax: ok ? -ys : 0, virhe: err,
-                        osuus: share, running: running ? 1 : 0, labels: null };
+                        osuus: share, pending: err < 0 ? ['virhe'] : [], running: running ? 1 : 0, labels: null };
     const cw = document.getElementById('sim-root').clientWidth || 600;
     const kk = Math.max(1, 600 / cw);
     sk = cw < 500 ? kk : 1; fh = cw < 500 ? Math.round(14 * kk) : 15;
