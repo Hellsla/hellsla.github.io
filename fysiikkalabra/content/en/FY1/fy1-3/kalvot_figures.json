@@ -13,9 +13,6 @@
  "Koko pisteryhmä on siirtynyt oikean arvon vasemmalle puolelle: systemaattinen virhe.": "The whole cluster of points has shifted to the left of the true value: systematic error.",
  "kaikki tulokset": "all results",
  "Neljä maalitaulua: osumat tiiviisti keskellä, tiiviisti sivussa, hajallaan keskikohdan ympärillä ja hajallaan sivussa.": "Four targets: hits tight in the middle, tight off centre, scattered around the middle and scattered off centre.",
- "toistettava ja oikea": "repeatable, accurate",
- "toistettava, ei oikea": "repeatable only",
- "oikea, ei toistettava": "accurate only",
  "ei kumpaakaan": "neither",
  "Kuusi mittaustulosta aika-akselilla: suurin ja pienin tulos rajaavat vaihteluvälin, keskiarvo on keskellä ja virhearvio on vaihteluvälin puolikas.": "Six results on a time axis: the largest and smallest bound the range, the mean is in the middle and the error estimate is half the range.",
  "vaihteluväli": "range",
@@ -28,5 +25,11 @@
  "Kolme ajanottoa 4,2 s, 4,4 s ja 4,6 s akselilla.": "Three timings, 4.2 s, 4.4 s and 4.6 s, on an axis.",
  "Keittiövaaka kahdesti: tyhjänä lukema 1,2 g ja rautakappaleen kanssa 48,7 g.": "A kitchen scale twice: empty it reads 1.2 g and with a piece of iron 48.7 g.",
  "tyhjä": "empty",
- "kappale": "object"
+ "kappale": "object",
+ "toistettava": "repeatable",
+ "ja oikea": "and accurate",
+ "toistettava,": "repeatable,",
+ "ei oikea": "not accurate",
+ "oikea,": "accurate,",
+ "ei toistettava": "not repeatable"
 }
