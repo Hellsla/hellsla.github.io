@@ -1,16 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 0fd7ffa6c7842dfc
+VERDICT: PASS
+CONTENT-HASH: 62aec0f535221107
 
 ## Blocking
-- [Major] solutions.md fy5-17-L3-02 (17-21) Substitution, open-exercises-L3-1280-3 — "= 1.96 cm" is a separate formula stranded below the aligned box, a line that starts with "=" and names no quantity — the chain reads as broken — merge the two formulas: replace `= 0.019\,62\,\text{m}$ $= 1.96\,\text{cm}$` with `= 0.019\,62\,\text{m} = 1.96\,\text{cm}$`.
 
 ## Polish
-(none)
+- [Minor] figure fy5-17/a-scan (17-18, 360 px) — the transmit pulse at t = 0 merges with the y-axis — draw it in the data colour or start the axis slightly left of zero.
 
 ## Checked
-- Delta: open-exercises-L2-1280-9 (17-18: A-scan, new task and solution start).
-- open-exercises-L3-1280-3 (17-21 substitution, answer, reasonableness).
-- Rest of the 17-18 solution judged from the diff.
+- 360 px captures of the built page (preview, solutions open): card 17-21 whole; "= 1.96 cm" now aligned in the Substitution chain.
+- Card 17-18 whole: task, A-scan, full solution; no clipping.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
