@@ -148,7 +148,7 @@ def thermo():
     for x, lev, c, k in ((150, 250, r"10\,{}^\circ\text{C}", r"283\,\text{K}"), (420, 225, r"20\,{}^\circ\text{C}", r"293\,\text{K}")):
         _thermometer(f, x, 90, 420, lev)
         f.tex(x, 45, c, "middle", INK, 44, 200)
-        f.tex(x, 490, k, "middle", INK, 44, 200)
+        f.add('<g class="f" data-f="g1">'); f.tex(x, 490, k, "middle", INK, 44, 200); f.add("</g>")
     f.arrow(240, 240, 330, 240, INK, 5, 20)
     return crop(f.svg(), 40, 10, 490, 510)
 
@@ -185,19 +185,25 @@ def extrap():
     X = lambda t: x0 + (t + 300) * 1.18
     Y = lambda p: y0 - 2.35 * p
     f.arrow(x0, y0, 600, y0, INK, 4, 18); f.arrow(x0, y0, x0, 30, INK, 4, 18)
-    for t, lab in ((-270, "-270"), (-100, "-100"), (0, "0"), (100, "100")):
+    for t, lab in ((-100, "-100"), (0, "0"), (100, "100")):
         f.line(X(t), y0, X(t), y0 + 9, INK, 3)
         f.tex(X(t), y0 + 34, lab, "middle", INK, 34, 90)
     for p in (50, 100):
         f.line(x0 - 9, Y(p), x0, Y(p), INK, 3)
         f.tex(x0 - 16, Y(p), str(p), "end", INK, 34, 70)
+    f.add('<g class="f" data-f="g3">')
     f.line(X(-270.27), Y(0), X(0), Y(100), MUTED, 5, "12 10")
+    f.tex(X(-55), Y(27), r"\text{ekstrapolointi}", "middle", MUTED, 34, 250)
+    f.add("</g>")
     f.line(X(0), Y(100), X(100), Y(137), INK, 5)
     for t, p in ((0, 100), (20, 107), (40, 115), (60, 122), (80, 129), (100, 137)):
         f.circle(X(t), Y(p), 8, INK, WHITE, 2)
+    f.add('<g class="f" data-f="g6">')
+    f.line(X(-270), y0, X(-270), y0 + 9, INK, 3)
+    f.tex(X(-270), y0 + 34, "-270", "middle", INK, 34, 90)
     f.circle(X(-270.27), Y(0), 12, WHITE, COLD, 5)
     f.tex(X(-185), Y(10), r"p = 0", "middle", COLD, 38, 120)
-    f.tex(X(-55), Y(27), r"\text{ekstrapolointi}", "middle", MUTED, 34, 250)
+    f.add("</g>")
     f.tex(X(-5), Y(137), r"\text{mittaukset}", "end", INK, 34, 200)
     f.tex(x0 + 24, 40, r"p\,(\text{kPa})", "start", INK, 36, 140)
     f.tex(555, y0 + 76, r"\theta\,({}^\circ\text{C})", "middle", INK, 36, 120)

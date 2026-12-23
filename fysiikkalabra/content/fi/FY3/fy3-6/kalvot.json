@@ -456,10 +456,12 @@
      "f": false
     },
     {
-     "p": "Veden $c$ on suuri ja järvessä on paljon vettä, joten $C = cm$ on hyvin suuri."
+     "p": "Veden $c$ on suuri ja järvessä on paljon vettä, joten $C = cm$ on hyvin suuri.",
+     "f": "g1"
     },
     {
-     "p": "Järvi jäähtyy hitaasti. Se on yöllä ilmaa lämpimämpi, joten siitä siirtyy rannan ilmaan paljon lämpöä."
+     "p": "Järvi jäähtyy hitaasti. Se on yöllä ilmaa lämpimämpi, joten siitä siirtyy rannan ilmaan paljon lämpöä.",
+     "f": "g2"
     },
     {
      "p": "Keväällä sama järvi lämpenee hitaasti, on ilmaa kylmempi ja viilentää rantaa."

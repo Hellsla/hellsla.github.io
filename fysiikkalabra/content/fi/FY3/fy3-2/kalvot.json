@@ -192,13 +192,16 @@
    ],
    "right": [
     {
-     "p": "Putoava paino pyörittää siipipyörää. Vesi lämpenee, vaikka sitä ei lämmitetä."
+     "p": "Putoava paino pyörittää siipipyörää. Vesi lämpenee, vaikka sitä ei lämmitetä.",
+     "f": false
     },
     {
-     "p": "Painon tekemä **työ** kasvattaa veden **sisäenergiaa**."
+     "p": "Painon tekemä **työ** kasvattaa veden **sisäenergiaa**.",
+     "f": "g1"
     },
     {
-     "p": "Työ ja lämpö ovat kaksi tapaa siirtää energiaa. Molempien yksikkö on joule."
+     "p": "Työ ja lämpö ovat kaksi tapaa siirtää energiaa. Molempien yksikkö on joule.",
+     "f": "g2"
     }
    ],
    "notes": "Kysy ennen paljastusta: miksi vesi lämpenee? Kokeellinen tulos perustelee määritelmän $W = Fs$."

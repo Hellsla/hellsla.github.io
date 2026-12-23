@@ -145,9 +145,11 @@ def hydro_vs_fuel():
     for dx, dy in ((0, -30), (26, 15), (-26, 15)):
         f.line(325, 420, 325 + dx, 420 + dy, INK, 6)
     f.arrow(366, 420, 560, 420, ELEC, 10, 24)
+    f.add('<g class="f" data-f="g2">')
     f.arrow(325, 460, 325, 520, HEAT, 14, 26)
     f.rect(200, 524, 380, 66, COLD_LIGHT, None, 0, 10)
     f.tex(390, 557, tx("lämpöä mereen"), "middle", INK, 34, 360)
+    f.add("</g>")
     return f.svg()
 
 

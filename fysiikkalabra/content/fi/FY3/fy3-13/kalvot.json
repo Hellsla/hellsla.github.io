@@ -394,7 +394,8 @@
      "f": false
     },
     {
-     "p": "**Ei.** Mitattu on vain seitsemän pistettä välillä $10\\ldots 100\\,{}^\\circ\\text{C}$."
+     "p": "**Ei.** Mitattu on vain seitsemän pistettä välillä $10\\ldots 100\\,{}^\\circ\\text{C}$.",
+     "f": "g1"
     },
     {
      "p": "Jatke on **malli**: oletus, että paine käyttäytyy kylmemmässä samoin."

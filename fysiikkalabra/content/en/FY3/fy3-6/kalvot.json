@@ -456,10 +456,12 @@
      "f": false
     },
     {
-     "p": "The $c$ of water is large and a lake holds a lot of water, so $C = cm$ is very large."
+     "p": "The $c$ of water is large and a lake holds a lot of water, so $C = cm$ is very large.",
+     "f": "g1"
     },
     {
-     "p": "A lake cools slowly. At night it is warmer than the air, so a lot of heat is transferred from it to the air on the shore."
+     "p": "A lake cools slowly. At night it is warmer than the air, so a lot of heat is transferred from it to the air on the shore.",
+     "f": "g2"
     },
     {
      "p": "In spring the same lake warms slowly, is colder than the air and cools the shore."
