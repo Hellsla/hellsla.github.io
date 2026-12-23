@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b520a28cedf9fbfd
+CONTENT-HASH: dcbda3ab55b6e2ef
 
 ## Blocking
 
 ## Polish
-- lesson.md:78 — "pienenee joka sekunti määrän $g$": $g$ is an acceleration, not a change of speed — "pienenee joka sekunti $9{,}81\,\text{m/s}$".
-- lesson.md:39 — "Lisäksi kappale lähtee levosta korkeudelta $h$ …" reads as a new event of the same cart — "Kun kappale lähtee levosta korkeudelta $h$ ja liikkuu ilman kitkaa, se saa …".
+- lesson.md:39 — (carried over) "Lisäksi kappale lähtee levosta korkeudelta $h$ …" reads as a new event of the same cart — "Kun kappale lähtee levosta korkeudelta $h$ ja liikkuu ilman kitkaa, se saa …".
 
 ## Checked
-- Scope of this pass: only the change since the last PASS (the energy bar label in sim.js and lang/fi-easy.json) was re-checked; the rest of the lesson was not reviewed or recomputed again. Polish is carried from the previous report.
-- sim.js: only the text of the third bar's label changed; its value, colour, scale and the motion model are untouched.
-- The label is $E_\text{mek}$, the same symbol as in the readout; the bar shows the mechanical energy.
-- Capture at 390 px at the start, 1.0 kg: 2.00 J + 0.00 J = 2.00 J; label unchanged for the reader.
+- Delta: the change of speed in one second is now 9.81 m/s, a speed, no longer the acceleration g. This closes the previous Polish item.
+- Condition kept: small air resistance, motion straight up. With g = 9.81 m/s² the stopping time t = v/g follows from it.
+- Rise recomputed by summing the motion in small steps: v = 2.0 and 4.0 m/s give 0.204 and 0.815 m, equal to v²/(2g), and gh = ½v².
+- g is defined as 9.81 m/s² earlier in the same section, so the number and the symbol agree.
+- Only the delta was judged, from the source; the packet has no screenshots and none were opened. The rest stands on the previous PASS.
+- Hash the same at the start and the end.

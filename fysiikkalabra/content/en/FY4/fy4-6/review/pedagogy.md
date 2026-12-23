@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 86e517156a76c5d5
+CONTENT-HASH: 1c9a2060959507aa
 
 ## Blocking
 None.
@@ -8,5 +8,7 @@ None.
 None.
 
 ## Checked
-- Diff HEAD~1: only the friction graph's screen-reader description changed. It now names the floor's normal force on the box (100 N), matches the graph data and discloses no answer.
-- Unchanged content rests on the previous PASS; no captures opened.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- The simulation intro no longer states left/right positions, so it is true on phone and desktop; it still names snapshot, friction graph and free-body diagram.
+- The how-to that follows reads on from it; nothing is disclosed before the predictions are tested.

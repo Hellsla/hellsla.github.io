@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 84ee58a87984093f
+CONTENT-HASH: 32d944b17e8bef16
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY4/fy4-2/inquiry.json:326 — the fall-data task fits s = At^2+Bt+C, while the theory writes x = At^2+Bt+C — use one symbol, or say that s is the fall distance here.
+None.
 
 ## Checked
-- Delta only: the quadratic-formula display is split over two aligned rows; same expressions, no step added or lost.
-- The break falls at the second equals sign, which suits a narrow phone screen; the sign choice that follows still reads on from it.
-- No captures opened; unchanged content rests on the previous PASS.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- Fall-data hint now writes s = s0 + v0 t + at²/2, matching the table's s and the fit polynomial; the coefficient comparison and hint ladder still work.
+- The hint discloses no more than before.

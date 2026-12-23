@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 55ebc6d6768d68f6
+CONTENT-HASH: a437916af997eb48
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY4/fy4-6/inquiry.json:111 — on a phone the graph is not on the left: "Vasemmalla on tilannekuva ja kuvaaja kitkavoimasta, …" — name the phone position of both.
+None.
 
 ## Checked
-- Diff HEAD~1: only the friction graph's screen-reader description changed. It now names the floor's normal force on the box (100 N), matches the graph data and discloses no answer.
-- Unchanged content rests on the previous PASS; no captures opened.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- The simulation intro no longer states left/right positions, so it is true on phone and desktop; it still names snapshot, friction graph and free-body diagram.
+- The how-to that follows reads on from it; nothing is disclosed before the predictions are tested.

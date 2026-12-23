@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5cffd37205158468
+CONTENT-HASH: c1640a31126cb4f2
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- Delta only: the quadratic-formula display is split over two aligned rows; same expressions, no step added or lost.
-- The break falls at the second equals sign, which suits a narrow phone screen; the sign choice that follows still reads on from it.
-- No captures opened; unchanged content rests on the previous PASS.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- Fall-data hint now writes s = s0 + v0 t + at²/2, matching the table's s and the fit polynomial; the coefficient comparison and hint ladder still work.
+- The hint discloses no more than before.

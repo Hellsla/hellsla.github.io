@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 69b456e1a6645550
+CONTENT-HASH: dc00084400f47139
 
 ## Blocking
 
 ## Polish
-- [Minor] sim 390 px, mänty 2 l elohopeassa (ei muuttunut tässä deltassa) — kelluvan ja pinnasta ponnahtavan kuution yläosa leikkautuu kankaan yläreunaan. Pinnan alla oleva osa näkyy. Lisää tankin yläpuolelle tilaa kapeassa asettelussa.
-- [Minor] sim, voimakuvio (ennallaan) — pohjalla levätessä $\overline{G}$ ja $\overline{N}$ ovat 390 px:ssä lähes kiinni toisissaan. Siirrä toinen nimi kauemmas.
-- [Minor] sim, mänty elohopeassa (ennallaan) — $\overline{G}$ ja $\overline{F}_\text{noste}$ kutistuvat pisteiksi yhteisessä mittakaavassa. Näytä lyhyimmille nuolille selitys tai vähimmäiskärki.
+- [Minor] sim at 390 px — carried over, not re-checked: force labels nearly touch in the free-body diagram — offset them.
+- [Minor] sim at 390 px, pine cube in mercury — carried over, not re-checked: top of the floating cube is clipped by the canvas edge — add headroom.
 
 ## Checked
-- Delta: nopeusnuoli. Ajoin simulaation itse 390 ja 1280 px:ssä (teräs vedessä, mänty elohopeassa, koivu syvältä; scratchpad vis/s390.png, s1280.png): nuoli lähtee kuution viereltä, kärki näkyy ja pysyy astiassa, pituus seuraa nopeutta. Edellisen katselmoinnin nuolihuomio on korjattu.
-- fy4-17-stage-selita-390-2 ja -3: ”harvempi nousee” ja uudet kaksi virkettä ovat sujuvia, taitto ehjä.
-- Elohopea-palautteen muutos ”suurempi kuin paino” tarkistettu lähteestä ja diffistä; lause on sujuva.
+- Delta: commit bf6e2e4f03 text changes for this lesson and language.
+- Own captures at 390 px: the opened boat solution's reasonableness check and the Ennusta feedback for the 50 % choice (unhidden by script); "harvempi" and the new mass sentence render and wrap cleanly.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

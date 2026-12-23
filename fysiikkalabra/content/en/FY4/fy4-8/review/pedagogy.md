@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1070a2649c486e41
+CONTENT-HASH: 6f83d23076d5edf0
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Judged the diff since 5df19228de against the previous PASS; the unchanged text was not reread and no captures were opened.
-- The new fourth mistake (weight work counted twice) is a real misconception and agrees with the energy principle above.
-- Simulation lead "(below on a phone)" is clear.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- The simulation intro no longer states left/right positions, so it is true on phone and desktop; it still names the snapshot, measuring posts and energy bars.
+- The how-to reads on from it; no answer disclosed.

@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e484fc9b6b501dd6
+CONTENT-HASH: 7dd1d88fbe3ffdc1
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- - Judged the diff 5df19228de..HEAD and what it touches (caller's brief); unchanged content rests on the previous PASS; no captures opened.
-- The fourth misconception (counting the work of weight twice) is real, concrete and placed with the others.
-- '(puhelimella alla)' for the energy bars.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- The simulation intro no longer states left/right positions, so it is true on phone and desktop; it still names the snapshot, measuring posts and energy bars.
+- The how-to reads on from it; no answer disclosed.

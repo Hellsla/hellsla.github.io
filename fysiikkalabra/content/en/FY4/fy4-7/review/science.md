@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5f5479c35daa0b11
+CONTENT-HASH: a3b763dc9fd95116
 
 ## Blocking
 
 ## Polish
-- lesson.md:78 — "decreases by $g$ every second": $g$ is an acceleration, not a change of speed — "decreases by $9.81\,\text{m/s}$ every second".
 
 ## Checked
-- Scope of this pass: only the change since the last PASS (the energy bar label in sim.js and lang/en.json) was re-checked; the rest of the lesson was not reviewed or recomputed again. Polish is carried from the previous report.
-- sim.js: only the text of the third bar's label changed; its value, colour, scale and the motion model are untouched.
-- The label is $E_\text{mech}$, also the symbol in lesson.md and inquiry.json (before: the Finnish $E_\text{mek}$), the same symbol as in the readout; the bar shows the mechanical energy.
-- Captures at 390 and 1280 px, 1.0 kg, no friction: 0.20 J + 1.80 J = 2.00 J, and ½·1.0·2.0² = 2.00 J.
-- The packet says full, but the hash of the version before this change equals the one passed earlier (8342112fb97dd985), so nothing else changed.
+- Delta: the change of speed in one second is now 9.81 m/s, a speed, no longer the acceleration g. This closes the previous Polish item.
+- Condition kept: small air resistance, motion straight up. With g = 9.81 m/s² the stopping time t = v/g follows from it.
+- Rise recomputed by summing the motion in small steps: v = 2.0 and 4.0 m/s give 0.204 and 0.815 m, equal to v²/(2g), and gh = ½v².
+- g is defined as 9.81 m/s² earlier in the same section, so the number and the symbol agree.
+- Only the delta was judged, from the source; the packet has no screenshots and none were opened. The rest stands on the previous PASS.
+- Hash the same at the start and the end.

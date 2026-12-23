@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ccf3e5b53278619f
+CONTENT-HASH: 474b8670a805cbb3
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- Read lesson.md, inquiry and exit ticket in the packet: predictions are refutable by the three experiments; energy principle staged in the example.
-- The new fourth misconception (weight's work counted twice) is clear and agrees with the theory.
-- Simulation capture at 390 px: bars stack below the picture, as the reworded lead says.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- The simulation intro no longer states left/right positions, so it is true on phone and desktop; it still names the snapshot, measuring posts and energy bars.
+- The how-to reads on from it; no answer disclosed.

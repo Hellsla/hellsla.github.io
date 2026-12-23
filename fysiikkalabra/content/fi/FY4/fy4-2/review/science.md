@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 84ee58a87984093f
+CONTENT-HASH: 32d944b17e8bef16
 
 ## Blocking
 
 ## Polish
-- lesson.md:5 — (carried over from the previous report, picture not remeasured now) the aria-label says the velocity arrow grows equally each time, but the drawn arrows do not grow in equal steps — correct the arrows or drop the claim.
-- inquiry.json:326 — (still open) the data task fits s = At² + Bt + C, while the theory fits x = At² + Bt + C — say once that the fall distance s is here the position measured from the start of the scale.
+- lesson.md:5 — (carried over, picture not remeasured) the aria-label says the velocity arrow grows equally each time, but the drawn arrows do not grow in equal steps — correct the arrows or drop the claim.
+- inquiry.json:326 — (partly closed: the hint now uses s too) the theory (lesson.md:152) still fits x = At² + Bt + C — say once that the fall distance s is here the position measured downwards.
 
 ## Checked
-- Delta: only the row break in the display formula changed; every term, sign and factor is the same as in the approved version.
-- Two-row formula: both rows are equal for either sign, and both satisfy ½at² + v₀t − Δx = 0 (1000 random positive a, v₀, Δx, own script).
-- Minus root is negative whenever a > 0 and Δx > 0, as in this example, so choosing plus is right.
-- Example recomputed (4.0 m/s, 0.50 m/s², 60 m): roots 9.44 s and −25.4 s, end velocity 8.72 m/s; the substitution, result and rejected root agree.
-- Judged from the source; the packet had no screenshots, and the layout is not judged here.
+- Delta: the first hint of the data task now writes the equation of position as s = s₀ + v₀t + ½at². It is the right equation, with the same symbols as the prompt's polynomial s = At² + Bt + C, the table and the solution.
+- Term by term: A = ½a, B = v₀, C = s₀; the question about the term ½a leads to a = 2A, as the third hint and the solution say.
+- Own least-squares fit of the nine points: A = 4.884 m/s², B = 0.126 m/s, C = 0.001 m, so a = 9.77 m/s²; the mistake values 4.88 and 10.4 also agree.
+- Only the delta was judged, from the source; the packet has no screenshots and none were opened. The rest stands on the previous PASS.
+- Hash the same at the start and the end.

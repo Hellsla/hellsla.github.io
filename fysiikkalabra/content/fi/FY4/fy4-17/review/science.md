@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 69b456e1a6645550
+CONTENT-HASH: dc00084400f47139
 
 ## Blocking
 
 ## Polish
-- inquiry.json `siirto`, Järkevyys — "Kolmasosa kuutiometriä vettä painaa noin 300 kg": a third is 333 kg — "0,3 kuutiometriä vettä".
-- inquiry.json `pred-2`, feedback of 50 % — "kevyempi vähemmän" means less dense, and the lesson warns against judging by weight — "harvempi" or "pienemmän tiheyden kappale".
 
 ## Checked
-- Delta: the packet's diff is empty (same content hash as the version passed). The simulation's force labels now come from the language file; that change was judged from git.
-- The three labels show the same names as before and match the readings and the model box: F_noste, F_p (rod), F_v (liquid's resistance). No force, length or direction changed.
-- Simulation driven on this page: steel held, F_p 66.7 N up; pine held, 5.40 N down; pine rising, F_v down against the upward velocity; steel sinking, F_v positive (up). No page errors.
-- Numbers recomputed with own formulas: weights 4.41, 9.00, 26.5 and 76.5 N; buoyancy 9.81 N; 57.6 % and 133 N in mercury; 6.40 cm; 288 kg; 0.320 dm³; 1.67 N; 0.89 N in air. All agree.
-- Own sweep of the free runs: greatest speed 4.1 m/s, under the velocity arrow's 4.5 m/s scale.
-- The rest of the lesson stands as passed before; the Polish items are older and still open.
+- Delta, pred-2: "harvempi" (less dense) replaces "kevyempi": the submerged fraction depends on density, not on weight. It closes that Polish item.
+- Fractions recomputed: ice 917/1000 = 91.7 %, pine 450/1000 = 45.0 %.
+- Delta, boat task: 0.300 m³ of water has a mass of 1000 · 0.300 = 300 kg, now called a mass and with the right volume (before: "a third", which is 333 kg). It closes that Polish item.
+- Boat recomputed: 300 − 12.0 = 288 kg, a little below 300 kg, as the reasonableness check says; the diagram's 2943 N is 300 kg · 9.81 m/s².
+- Only the delta was judged, from the source; the packet has no screenshots and none were opened. The rest stands on the previous PASS.
 - Hash the same at the start and the end.

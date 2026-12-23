@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5cffd37205158468
+CONTENT-HASH: c1640a31126cb4f2
 
 ## Blocking
 
 ## Polish
-- inquiry.json:326 — the data task fits s = At² + Bt + C, while the theory (lesson.md:152) now fits x = At² + Bt + C — say once that the fall distance s is here the position measured downwards. The physics is the same.
+- inquiry.json:326 — (partly closed: the hint now uses s too) the theory (lesson.md:152) still fits x = At² + Bt + C — say once that the fall distance s is here the position measured downwards.
 
 ## Checked
-- Delta covers more than the row break: x replaces s in the theory's fit, and the quadratic-formula derivation is new in English; both judged.
-- x = At² + Bt + C matches x = x₀ + v₀t + ½at² term by term, so A = ½a and a = 2A.
-- Coefficients A = ½a, B = v₀, C = −Δx are right, and the general formula is the standard one.
-- Two-row formula: both rows are equal for either sign, and both satisfy ½at² + v₀t − Δx = 0 (1000 random positive a, v₀, Δx, own script).
-- Minus root is negative whenever a > 0 and Δx > 0, as in this example, so choosing plus is right.
-- Example recomputed (4.0 m/s, 0.50 m/s², 60 m): roots 9.44 s and −25.4 s, end velocity 8.72 m/s; the substitution, result and rejected root agree.
-- lesson.md:152 and 173–183 say the same as the Finnish text in formulas and signs.
-- Judged from the source; the packet had no screenshots, and the layout is not judged here.
+- Delta: the first hint of the data task now writes the equation of position as s = s₀ + v₀t + ½at². It is the right equation, with the same symbols as the prompt's polynomial s = At² + Bt + C, the table and the solution.
+- Term by term: A = ½a, B = v₀, C = s₀; the question about the term ½a leads to a = 2A, as the third hint and the solution say.
+- Own least-squares fit of the nine points: A = 4.884 m/s², B = 0.126 m/s, C = 0.001 m, so a = 9.77 m/s²; the mistake values 4.88 and 10.4 also agree.
+- Only the delta was judged, from the source; the packet has no screenshots and none were opened. The rest stands on the previous PASS.
+- Hash the same at the start and the end.

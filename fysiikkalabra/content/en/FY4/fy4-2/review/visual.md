@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5cffd37205158468
+CONTENT-HASH: c1640a31126cb4f2
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson.md free-fall fit vs inquiry.json experiment — theory now fits x = At² + Bt + C, while the measurement task fits s = At² + Bt + C to (t, s) data — acceptable, as s is the distance fallen; optionally say so in one clause (for science).
+- [Minor] lesson.md free-fall fit vs inquiry.json experiment — the theory writes $x = At^2 + Bt + C$, the experiment (now consistently, hint included) $s$ — carried over; optionally say once that s is the distance fallen.
 
 ## Checked
-- Delta: s to x in the fit polynomial; quadratic-formula derivation in worked example step 3.
-- example-390-1 and -2: coefficients, general formula, two aligned rows and chosen root are legible, unclipped, in logical order.
-- theory-1280-2 and -3: polynomial and a = 2A render; layout intact.
+- Delta: commit bf6e2e4f03 text changes for this lesson and language.
+- stage-level element capture at 390 px (own, from preview): the opened hint of the fit task, now s = s_0 + v_0 t + ½at²; KaTeX renders, wraps cleanly, matches s in the prompt.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

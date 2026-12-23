@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 60742efe9d202ff4
+CONTENT-HASH: e11d561c1bdd9c57
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/en/FY4/fy4-17/inquiry.json:95 — 'a lighter one less' speaks of weight, not density — 'a less dense one less'.
 
 ## Checked
-- Previous Blocking (Finnish force subscripts) is fixed: rendered at 390 px, held and released, the diagram reads F_buoyancy, F_rod and F_d, legible and unclipped, matching the text.
-- Diff HEAD~1: only the source of these labels. The rest rests on the previous full review.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- Reasonableness check now states that 0.300 m³ of water has a mass of 300 kg, replacing the rough 'a third of a cubic metre weighs' phrase; the step is followable.

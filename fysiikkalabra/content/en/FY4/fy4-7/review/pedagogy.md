@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5f5479c35daa0b11
+CONTENT-HASH: a3b763dc9fd95116
 
 ## Blocking
 None.
 
 ## Polish
-- lesson.md (Kinetic energy paragraph): one paragraph carries the ball, the graph area and the ramp argument; split before "On a frictionless ramp" (carried over, not re-read).
+- content/en/FY4/fy4-7/lesson.md:78 — '9.81 m/s' is no longer tied to g just before t = v/g — add ', that is, by g times one second'.
+- content/en/FY4/fy4-7/lesson.md:78 — one paragraph carries the ball, the graph area and the ramp argument; split before 'On a frictionless ramp' (carried over).
 
 ## Checked
-- Only the change was re-checked (caller's brief); the rest rests on the previous PASS.
-- The energy bar now reads E_mech, matching the readout (sim-t50 capture at 390 px), although the packet says full.
+- Delta only; unchanged content rests on the previous PASS.
+- No captures opened: text-only change.
+- The speed loss per second is now a correct quantity (a speed, not the acceleration g); the derivation t = v/g, h = v²/2g is unchanged and followable for a student who knows g = 9,81 m/s² from the prerequisites.
