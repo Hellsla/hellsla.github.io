@@ -13,11 +13,11 @@
     fi: { view: 'Näkymä', lists: 'Ryhmät', tables: 'Pöydät', tcount: 'Pöytiä', seats: 'Paikkoja pöydässä', place: 'Jaa pöytiin', again: 'Jaa uudelleen',
       png: 'Lataa PNG', svg: 'Lataa SVG', sel: 'Valittu pöytä', table: 'Pöytä {n}', tname: 'Pöydän {n} nimi', move: 'Siirrä', moveLbl: 'Siirrä pöytää: {t}',
       left: 'Vasemmalle', right: 'Oikealle', up: 'Ylös', down: 'Alas', lock: 'Lukitse pöytä', locked: 'Lukittu', colour: 'Väri', seatsOf: 'Paikkoja', free: 'vapaa',
-      few: 'Paikkoja {s}, jaettavia {n}', add: 'Lisää pöytä', del: 'Poista viimeinen pöytä', map: 'Pöytäkartta', done: 'Jaettu {t} pöytään', empty: 'Tyhjä paikka' },
+      few: 'Paikkoja {s}, jaettavia {n}', add: 'Lisää pöytä', del: 'Poista viimeinen pöytä', map: 'Pöytäkartta', done: 'Jaettu {t} pöytään', empty: 'Tyhjä paikka', unseated: 'Ilman paikkaa: {n}' },
     en: { view: 'View', lists: 'Groups', tables: 'Tables', tcount: 'Tables', seats: 'Seats per table', place: 'Seat at tables', again: 'Seat again',
       png: 'Download PNG', svg: 'Download SVG', sel: 'Selected table', table: 'Table {n}', tname: 'Name of table {n}', move: 'Move', moveLbl: 'Move the table: {t}',
       left: 'Left', right: 'Right', up: 'Up', down: 'Down', lock: 'Lock the table', locked: 'Locked', colour: 'Colour', seatsOf: 'Seats', free: 'free',
-      few: 'Seats {s}, people {n}', add: 'Add a table', del: 'Remove the last table', map: 'Table map', done: 'Seated at {t} tables', empty: 'Empty seat' },
+      few: 'Seats {s}, people {n}', add: 'Add a table', del: 'Remove the last table', map: 'Table map', done: 'Seated at {t} tables', empty: 'Empty seat', unseated: 'Without a seat: {n}' },
   }[LANG];
   const f = (s, o) => s.replace(/\{(\w+)\}/g, (_, k) => o[k]);
   const $ = (id) => document.getElementById(id);
@@ -71,6 +71,14 @@
     }).join('');
     $('tcount').textContent = tables.length; $('tadd').disabled = tables.length >= MAXT; $('tdel').disabled = tables.length <= 1;
     editor();
+    unseated();
+  }
+  // after a seat or a table has been taken away, say at once how many are left without a seat
+  function unseated() {
+    if (!placed || mount.dataset.view !== 'tables') return;
+    const seated = new Set(tables.flatMap((t) => t.people)), n = G.people().filter((p) => !seated.has(p)).length, msg = $('msg');
+    const text = n ? f(T.unseated, { n }) : '';
+    if (msg.textContent !== text) msg.textContent = text;
   }
   function editor() {
     const t = cur(); if (!t) return;
@@ -154,6 +162,7 @@
       render(); place();
     }
     $('msg').textContent = '';
+    unseated();
   }
   $('v-lists').addEventListener('click', () => view('lists'));
   $('v-tables').addEventListener('click', () => view('tables'));

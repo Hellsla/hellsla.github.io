@@ -40,13 +40,25 @@
       const n = Math.max(0, Math.min(MAXN, parseInt($('n').value, 10) || 0));
       return Array.from({ length: n }, (_, i) => String(i + 1));
     }
-    return $('lines').value.split('\n').map((s) => s.trim()).filter(Boolean).slice(0, MAXN).map(shortName);
+    return distinct($('lines').value.split('\n').map((s) => s.trim()).filter(Boolean).slice(0, MAXN));
+  }
+  // two people never get the same label (the table map tells people apart by it): "Aino T" twice becomes "Aino Te" and "Aino Tu",
+  // and lines that are the same all the way are numbered
+  function distinct(lines) {
+    const names = lines.map((l) => shortName(l, 1));
+    const twice = (a) => a.filter((n) => a.indexOf(n) !== a.lastIndexOf(n));
+    for (let len = 2; len <= 40; len++) {
+      const same = new Set(twice(names)); if (!same.size) break;
+      names.forEach((n, i) => { if (same.has(n)) names[i] = shortName(lines[i], len); });
+    }
+    const used = new Set();
+    return names.map((n) => { let out = n; for (let k = 2; used.has(out); k++) out = `${n} (${k})`; used.add(out); return out; });
   }
   // "Aino Maria Virtanen" -> "Aino V" (first name and the initial of the last name), like Ruukkitaulu's names; one word stays
-  function shortName(line) {
+  function shortName(line, len) {
     if (!$('short').checked) return line;
     const w = line.split(/\s+/);
-    return w.length < 2 ? line : w[0] + ' ' + Array.from(w[w.length - 1])[0].toUpperCase();
+    return w.length < 2 ? line : w[0] + ' ' + Array.from(w[w.length - 1]).slice(0, len).map((c, i) => (i ? c : c.toUpperCase())).join('');
   }
   function doSplit() {
     const ppl = people(), msg = $('msg');

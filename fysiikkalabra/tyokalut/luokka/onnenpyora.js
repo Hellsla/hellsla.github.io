@@ -41,7 +41,7 @@
 
   const $ = (id) => document.getElementById(id);
   const svg = $('wheel'), reduce = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-  let mode = 'nums', items = [], out = new Set(), angle = 0, drawnList = [], spinning = null;
+  let mode = 'nums', items = [], out = new Set(), angle = 0, drawnList = [], spinning = null, shown = null;   // shown: the drawn option that has been removed but stays under the pointer until the next turn
 
   // ---- options -------------------------------------------------------------------------------
   function readItems() {
@@ -60,8 +60,8 @@
   // ---- drawing the wheel ---------------------------------------------------------------------
   const pt = (r, a) => [r * Math.sin(a * Math.PI / 180), -r * Math.cos(a * Math.PI / 180)];
   function draw() {
-    const act = active(), n = act.length;
-    let h = '';
+    const act = items.filter((x) => !out.has(x.key) || x.key === shown), n = act.length;
+    let h = '', ring = '';
     if (n === 0) {
       h = `<circle r="100" fill="#f3f5f9" stroke="#012169" stroke-width="3"/>`;
     } else if (n === 1) {
@@ -72,10 +72,11 @@
         let c = i % FILLS.length; if (i === n - 1 && c === 0) c = 3;
         const [a0, a1] = [i * seg, (i + 1) * seg], [x0, y0] = pt(100, a0), [x1, y1] = pt(100, a1);
         h += `<path d="M0 0 L${x0.toFixed(2)} ${y0.toFixed(2)} A100 100 0 ${seg > 180 ? 1 : 0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)} Z" fill="${FILLS[c][0]}" stroke="#fff" stroke-width="1.5"/>`;
+        if (x.key === shown) ring = `<path class="hit" d="M0 0 L${x0.toFixed(2)} ${y0.toFixed(2)} A100 100 0 ${seg > 180 ? 1 : 0} 1 ${x1.toFixed(2)} ${y1.toFixed(2)} Z" fill="none" stroke="#e0679f" stroke-width="4"/>`;
         if (n <= LABELS) h += label(x.text, a0 + seg / 2, seg, FILLS[c][1], n);
       });
     }
-    h += `<circle r="9" fill="#fff" stroke="#012169" stroke-width="2.5"/><circle r="100" fill="none" stroke="#012169" stroke-width="3"/>`;
+    h += ring + `<circle r="9" fill="#fff" stroke="#012169" stroke-width="2.5"/><circle r="100" fill="none" stroke="#012169" stroke-width="3"/>`;
     svg.innerHTML = `<g id="rot" transform="rotate(${angle})">${h}</g>`;
     svg.setAttribute('aria-label', f(T.wheel, { n }));
   }
@@ -123,13 +124,14 @@
     draw();
     const x = act[stop.index];
     showResult(x.text);
-    if ($('drop').checked) { out.add(x.key); draw(); }
+    if ($('drop').checked) { out.add(x.key); shown = x.key; draw(); }
     status();
     $('spin').focus();
   }
   function spin() {
     if (spinning) return;
     const act = active(); if (!act.length) return;
+    if (shown !== null) { shown = null; draw(); }
     $('result').textContent = T.none;
     const stop = R.wheelStop(act.length, angle, 4 + R.int(3));
     if (reduce()) { angle = stop.angle; finish(stop, act); return; }
@@ -151,6 +153,7 @@
   // ---- wiring --------------------------------------------------------------------------------
   function rebuild() {
     const was = new Set(out);
+    shown = null;
     items = readItems();
     out = new Set(items.filter((x) => was.has(x.key)).map((x) => x.key));
     draw(); status();
@@ -168,7 +171,7 @@
   $('lines').addEventListener('input', rebuild);
   $('spin').addEventListener('click', spin);
   $('skip').addEventListener('click', skip);
-  $('restore').addEventListener('click', () => { skip(); out = new Set(); drawnList = []; $('result').textContent = T.none; draw(); status(); say(f(T.wheel, { n: items.length })); });
+  $('restore').addEventListener('click', () => { skip(); out = new Set(); shown = null; drawnList = []; $('result').textContent = T.none; draw(); status(); say(f(T.wheel, { n: items.length })); });
   $('drop').addEventListener('change', status);
   document.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { if (spinning && !(e.target.closest && e.target.closest('textarea, input'))) { e.preventDefault(); skip(); } } });
   big(mount, $('bigOpen'), $('bigClose'));

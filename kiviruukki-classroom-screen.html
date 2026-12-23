@@ -932,6 +932,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "Oikein": "Correct",
     "väärin": "wrong",
     "Arvotut": "Drawn",
+    "Poistetaanko tallennettu nimilista?": "Delete the saved name list?",
     "Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.": "You can paste a class list: names are shown as First name S.",
     "Lista on tyhjä": "The list is empty",
     "Kaikki on arvottu": "Everything has been drawn",
@@ -1037,10 +1038,68 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     walk(root);
   }
 
+  // --- Board HTML from storage or a file -----------------------------------
+  // Only what the editor itself produces (and ordinary formatting) gets through: an allowlist of elements, attributes,
+  // URL schemes and style properties. It is parsed in a <template>, where nothing runs or loads, and the cleaned nodes
+  // are inserted as such (never re-parsed). Pictures from the web stay: they run no code.
+  const OK_TAGS = new Set('DIV P BR SPAN B STRONG I EM U S STRIKE DEL INS SUB SUP SMALL BIG MARK FONT UL OL LI BLOCKQUOTE PRE CODE H1 H2 H3 H4 H5 H6 HR IMG A TABLE CAPTION COLGROUP COL THEAD TBODY TFOOT TR TD TH'.split(' '));
+  const DROP_TAGS = new Set('SCRIPT STYLE TEMPLATE NOSCRIPT IFRAME FRAME FRAMESET OBJECT EMBED APPLET FORM INPUT BUTTON SELECT TEXTAREA TITLE HEAD META LINK BASE VIDEO AUDIO'.split(' '));
+  const OK_CLASSES = new Set(['math', 'img-wrap', 'img-label', 'lbl-grip', 'lbl-text', 'boxed', 'free', 'float-left', 'float-right', 'own-line', 'inline']);
+  const OK_ATTRS = {'*': ['class', 'style', 'title', 'dir', 'lang', 'align', 'contenteditable', 'spellcheck', 'data-latex'],
+    IMG: ['src', 'alt', 'width', 'height'], A: ['href'], FONT: ['color', 'face', 'size'], OL: ['start', 'type', 'reversed'],
+    UL: ['type'], LI: ['value'], TD: ['colspan', 'rowspan'], TH: ['colspan', 'rowspan'], COL: ['span'], COLGROUP: ['span']};
+  const OK_STYLE = /^(color|caret-color|(background|border|font|text|margin|padding|list-style|outline|overflow)(-[a-z-]+)?|left|top|width|height|(min|max)-(width|height)|line-height|letter-spacing|word-spacing|word-break|white-space(-collapse)?|vertical-align|display|float|clear|direction|tab-size|orphans|widows|-webkit-text-[a-z-]+)$/;
+  const BAD_CSS = /url\s*\(|src\s*\(|image|expression|@|\\|\/\*/i;
+  function cleanStyle(raw, doc){
+    const st = doc.createElement('span').style;
+    st.cssText = raw;
+    if (!BAD_CSS.test(raw) && [...st].every(n => OK_STYLE.test(n))) return raw;
+    const out = doc.createElement('span').style;
+    [...st].forEach(n => { const v = st.getPropertyValue(n); if (OK_STYLE.test(n) && v && !BAD_CSS.test(v)) out.setProperty(n, v, st.getPropertyPriority(n)); });
+    return out.cssText;
+  }
+  function cleanHtml(html){
+    const tpl = document.createElement('template');
+    tpl.innerHTML = String(html || '');
+    const doc = tpl.content.ownerDocument;
+    const drop = n => (n instanceof Element ? Element : CharacterData).prototype.remove.call(n);
+    (function walk(parent){
+      [...parent.childNodes].forEach(n => {
+        if (n instanceof Text) return;
+        // forms first: their named fields can hide the form's own properties
+        if (!(n instanceof HTMLElement) || n instanceof HTMLFormElement || DROP_TAGS.has(n.tagName)){ drop(n); return; }
+        walk(n);
+        if (!OK_TAGS.has(n.tagName)){ n.replaceWith(...n.childNodes); return; }
+        [...n.attributes].forEach(a => {
+          const name = a.name, v = a.value;
+          if (!OK_ATTRS['*'].includes(name) && !(OK_ATTRS[n.tagName] || []).includes(name)) n.removeAttribute(a.name);
+          else if (name === 'src' && !(/^data:image\//i.test(v) || /^https?:/i.test(v))) n.removeAttribute(name);
+          else if (name === 'href' && !/^(https?:|mailto:)/i.test(v)) n.removeAttribute(name);
+          else if (name === 'class'){
+            const all = v.split(/\s+/).filter(Boolean), ok = all.filter(c => OK_CLASSES.has(c));
+            if (!ok.length) n.removeAttribute(name); else if (ok.length !== all.length) n.setAttribute(name, ok.join(' '));
+          } else if (name === 'style'){
+            const css = cleanStyle(v, doc);
+            if (!css) n.removeAttribute(name); else if (css !== v) n.setAttribute(name, css);
+          }
+        });
+      });
+    })(tpl.content);
+    return tpl.content;
+  }
+  function cleanString(html){
+    const frag = cleanHtml(html), box = frag.ownerDocument.createElement('div');
+    box.append(frag);
+    return box.innerHTML;
+  }
+  // MathQuill writes the content of \text{…} into HTML as it is: a "<" that could start a tag gets a space after it
+  // (spaces mean nothing elsewhere in an equation; the stored LaTeX is not changed)
+  const mqSafe = latex => String(latex).replace(/<(?=[A-Za-z\/!?])/g, '< ');
+
   // --- Notes ---------------------------------------------------------------
   let editorSize = Number(localStorage.getItem('kiviruukki.editorSize') || 0);
   const savedNote = localStorage.getItem('kiviruukki.note');
-  if (savedNote) editor.innerHTML = savedNote;
+  if (savedNote) editor.replaceChildren(cleanHtml(savedNote));
 
   function applyEditorSize(){
     const base = Math.max(26, Math.min(120, editorSize || 0));
@@ -1146,7 +1205,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     try{ sel = mq.__controller.cursor.selection; }catch(_){}
     if (sel){
       const inner = sel.join('latex');
-      mq.write('\\textcolor{' + color + '}{' + inner + '}');
+      mq.write('\\textcolor{' + color + '}{' + mqSafe(inner) + '}');
     } else {
       wrap.style.color = color;
     }
@@ -1312,7 +1371,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     restoring = true;
     try{
       closeMath(false); hideImgBar();
-      editor.innerHTML = s.html;
+      editor.replaceChildren(cleanHtml(s.html));
       editor.querySelectorAll('.math').forEach(m => { m.contentEditable = 'false'; renderMath(m); });
       normalizeImages();
       strokes = s.strokes.slice(); current = null;
@@ -1348,7 +1407,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     if (MQ){
       const inner = document.createElement('span');
       span.appendChild(inner);
-      MQ.StaticMath(inner).latex(latex);
+      MQ.StaticMath(inner).latex(mqSafe(latex));
     } else {
       span.textContent = latex; span.classList.add('raw');
     }
@@ -1419,10 +1478,17 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         moveOutOf(dir){ closeMath(true, dir === MQ.L ? 'before' : 'after'); }
       }
     });
-    mq.latex(latex);
+    mq.latex(mqSafe(latex));
     ta.value = latex;
+    // MathQuill's own paste would hand the pasted LaTeX to it unchanged
+    field.addEventListener('paste', e => {
+      const text = (e.clipboardData && e.clipboardData.getData('text/plain')) || '';
+      if (mqSafe(text) === text) return;
+      e.preventDefault(); e.stopPropagation();
+      mq.write(mqSafe(text)); ta.value = mq.latex(); save();
+    }, true);
     ta.addEventListener('input', () => {
-      mq.latex(ta.value);
+      mq.latex(mqSafe(ta.value));
       ta.classList.toggle('error', mq.latex() === '' && ta.value.trim() !== '');
       save();
     });
@@ -2778,7 +2844,11 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       pasted = names.length; showPasteNote();
     });
     el.names.addEventListener('input', e => { W.roundUsed.clear(); W.roundMsg = false; if (e.inputType !== undefined || e.isTrusted) { pasted = 0; showPasteNote(); } flush(); W.result = null; W.winIdx = -1; W.rot = 0; refresh(); });
-    el.clearNames.addEventListener('click', () => { flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.tally.clear(); W.roundUsed.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); });
+    function clearList(){ flush(); pasted = 0; showPasteNote(); el.names.value = ''; W.removed = []; W.tally.clear(); W.roundUsed.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.names.focus(); rosterSave(); }
+    // a remembered list is deleted only after a question
+    const rosterStored = () => { try{ const r = JSON.parse(localStorage.getItem(ROSTER_KEY) || 'null'); return !!(r && Array.isArray(r.names) && r.names.length); }catch(_){ return false; } };
+    const askRoster = () => askConfirm(t('Poistetaanko tallennettu nimilista?'), '');
+    el.clearNames.addEventListener('click', async () => { if (el.remember.checked && rosterStored() && !await askRoster()) return; clearList(); });
     el.questions.addEventListener('input', () => { flush(); W.roundQ.clear(); W.roundMsg = false; W.usedQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); }); // plain text: never converted
     // --- Nimilista (100.2): the class list can be kept on this device, only if the teacher ticks "Muista lista tällä laitteella" (off by default).
     //     It lives in localStorage (key kiviruukki.roster) and nowhere else: never sent, never in the wheel's own settings key. Unohda lista
@@ -2821,10 +2891,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       if (el.remember.checked){ rosterSave(); rosterNote(t(rosterNames().length ? 'Lista muistetaan tällä laitteella' : 'Lista muistetaan, kun siihen tulee nimiä')); }
       else { try{ localStorage.removeItem(ROSTER_KEY); }catch(_){} rosterNote(t('Tallennettu lista poistettu')); }
     });
-    el.forget.addEventListener('click', () => {
-      if (W.busy) return;
+    el.forget.addEventListener('click', async () => {
+      if (W.busy || (rosterStored() && !await askRoster())) return;
       try{ localStorage.removeItem(ROSTER_KEY); }catch(_){}
-      el.remember.checked = false; el.clearNames.click(); rosterNote(t('Lista unohdettu'));
+      el.remember.checked = false; clearList(); rosterNote(t('Lista unohdettu'));
     });
     el.imp.addEventListener('click', () => { if (!W.busy) el.impFile.click(); });
     el.impFile.addEventListener('change', () => {
@@ -2845,7 +2915,6 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       fr.readAsText(f);
     });
     el.names.addEventListener('input', rosterSave);
-    el.clearNames.addEventListener('click', rosterSave);
     window.addEventListener('pagehide', rosterSave);
     el.clearQ.addEventListener('click', () => { flush(); el.questions.value = ''; W.usedQ.clear(); W.roundQ.clear(); W.history = []; W.result = null; W.winIdx = -1; W.rot = 0; refresh(); el.questions.focus(); });
     // --- Formula input for the question list: Lisää kaava opens a MathQuill field; Lisää writes $latex$ at the caret of the list,
@@ -3219,7 +3288,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       return t('Taulu') + ' ' + i;
     }
     function isEmpty(b){
-      const t = document.createElement('div'); t.innerHTML = b.html || '';
+      const t = cleanHtml(b.html);
       return !(b.strokes && b.strokes.length) && !t.querySelector('img,.math') && !t.textContent.replace(/[\s\u200B]/g, '');
     }
     function uid(){ return 'b' + Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
@@ -3259,7 +3328,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     function show(b){
       closeMath(false); hideImgBar();
       if (noteWidget.classList.contains('drawing')) setPen(false);
-      editor.innerHTML = b.html || '';
+      editor.replaceChildren(cleanHtml(b.html));
       editor.querySelectorAll('.math').forEach(m => { m.contentEditable = 'false'; renderMath(m); });
       normalizeImages();
       strokes = Array.isArray(b.strokes) ? b.strokes : [];
@@ -3334,9 +3403,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         const strokesIn = Array.isArray(src.strokes) ? src.strokes : [];
         const same = list.find(b => b.id === src.id);
         // the same board with the same content is already here: nothing to do
-        if (same && same.html === src.html && JSON.stringify(same.strokes || []) === JSON.stringify(strokesIn)) continue;
+        const html = cleanString(src.html);
+        if (same && cleanString(same.html) === html && JSON.stringify(same.strokes || []) === JSON.stringify(strokesIn)) continue;
         const b = {id: same ? uid() : (src.id || uid()), name: String(src.name || nextName()).slice(0, 80),
-          html: src.html, strokes: strokesIn, created: Date.now() + added, updated: src.updated || Date.now()};
+          html, strokes: strokesIn, created: Date.now() + added, updated: src.updated || Date.now()};
         list.push(b); await put(b); added++;
         if (!first) first = b;
       }
