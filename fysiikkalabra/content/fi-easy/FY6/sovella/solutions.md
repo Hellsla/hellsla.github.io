@@ -132,7 +132,7 @@ Suora laskee liian jyrkästi, ja $R_\text{s}$ tulee liian suureksi. Lämpenemine
 ### Yleisiä virheitä
 - Pisteet yhdistetään murtoviivaksi tai suora pakotetaan kulkemaan origon kautta, vaikka $U$ ei ole nolla virran ollessa nolla.
 - Kulmakerroin luetaan kahdesta peräkkäisestä mittauspisteestä eikä kaukana toisistaan olevista suoran pisteistä.
-- Kulmakertoimen etumerkki jätetään huomiotta, tai $R_\text{s}$ lasketaan $U : I$ yksittäisestä mittauksesta, jolloin saadaan ulkoisen vastuksen arvo, ei sisäistä resistanssia.
+- Kulmakertoimen etumerkki jätetään huomiotta, tai $R_\text{s}$ lasketaan suhteena $U : I$ yksittäisestä mittauksesta, jolloin saadaan ulkoisen vastuksen arvo, ei sisäistä resistanssia.
 - c-kohdassa vastuksen jännitteeksi otetaan koko lähdejännite $E$ ja unohdetaan sisäisen resistanssin jännitehäviö.
 - Epävarmuudeksi kirjoitetaan mittarin lukematarkkuus $0{,}01\,\text{V}$ sellaisenaan eikä oteta huomioon pisteiden hajontaa eikä systemaattista virhettä.
 
@@ -171,7 +171,7 @@ Suora laskee liian jyrkästi, ja $R_\text{s}$ tulee liian suureksi. Lämpenemine
 
 ### d)
 **Annettu:** $E = 12{,}0\,\text{V}$, $R_\text{k} = 0{,}80\,\Omega$, $R_\text{A} = 6{,}0\,\Omega$, $R_\text{B} = 12\,\Omega$, uusi lamppu C $12\,\text{V},\ 36\,\text{W}$, sulake $3{,}15\,\text{A}$ ja kaapelin raja $4{,}0\,\text{A}$
-**Kysytty:** akuston virta $I$ kolmella lampulla ja sulakkeen toiminta
+**Kysytty:** akuston virta $I$ kolmella lampulla, sulakkeen toiminta ja lamppujen jännite
 **Periaate:** Lamput ovat edelleen rinnan, joten niillä on yhteinen jännite. Resistanssit lasketaan yhteen käänteislukuina. Kaapeli on sarjassa kaikkien kanssa. Sulake on virtapiirin suojalaite. Se palaa ja katkaisee piirin, jos virta ylittää sen nimellisvirran liian pitkäksi aikaa.
 **Kaava:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{r}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{r}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} + \dfrac{1}{R_\text{C}} \\ E - R_\text{k} I - R_\text{r} I &= 0 \\ I &= \dfrac{E}{R_\text{k} + R_\text{r}} \end{aligned}$$
 **Muunnokset:** Ei tarvita.
@@ -285,7 +285,7 @@ Lamppujen jännite on $R_\text{r} I = 2{,}0\,\Omega \cdot 4{,}3\,\text{A} \appro
 
 *Virta.* Lasketaan idealisoitu arvio kuvitellussa tilanteessa, jossa ihminen koskettaa kondensaattoria. Idealisoitu tarkoittaa, että malli on yksinkertaistettu. Jos kehon resistanssi on $1{,}0\,\text{k}\Omega$, virta olisi aluksi $I = \dfrac{U}{R} = \dfrac{300\,\text{V}}{1{,}0 \cdot 10^{3}\,\Omega} = 0{,}30\,\text{A}$. Se on moninkertainen verrattuna muutamaan kymmeneen milliampeeriin, jotka voivat jo olla vaarallisia. Virta pienenee, kun kondensaattori purkautuu. Alun virta riittää kuitenkin vaaralliseen sähköiskuun.
 
-*Huolto kuuluu ammattilaiselle.* Turvallinen huolto vaatii, että kondensaattorin varattu energia poistetaan hallitusti. Lisäksi jännitteettömyys eli se, ettei jännitettä ole, varmistetaan luotettavasti, ennen kuin laitteen sisäosiin kosketaan. Tämä vaatii perehtymistä laitteeseen. Se vaatii myös oikeat välineet ja menettelyt eli oikeat työtavat. Siksi huoltoa ei saa yrittää ilman asianmukaista pätevyyttä.
+*Huolto kuuluu ammattilaiselle.* Turvallinen huolto vaatii, että kondensaattorin varattu energia poistetaan hallitusti. Lisäksi jännitteettömyys eli se, ettei jännitettä ole, varmistetaan luotettavasti, ennen kuin laitteen sisäosiin kosketaan. Tämä vaatii perehtymistä laitteeseen. Se vaatii myös oikeat välineet ja menettelyt eli oikeat työtavat. Siksi huoltoa ei saa yrittää, jos ei ole tarvittavaa pätevyyttä eli koulutusta ja osaamista.
 
 *Johtopäätös.* Laitetta ei saa avata heti. Vaara johtuu kondensaattorin varastoimasta energiasta ja jännitteestä, ei pariston koosta. Laskettu virta on idealisoitu suuruusluokka-arvio. Se ei kuvaa todellista sähköiskua. Kehon resistanssi vaihtelee esimerkiksi ihon kosteuden mukaan, ja virta pienenee, kun kondensaattori purkautuu.
 

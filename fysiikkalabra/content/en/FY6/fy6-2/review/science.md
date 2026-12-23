@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7f89ea86e84d9663
+CONTENT-HASH: 30cb012ab6a1fe45
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the red lead goes "to the jack 10 A" for large currents: right, same as the Finnish. The full lesson texts have the same numbers and units as the Finnish by script.
+- batch delta review: 0.010 V : 0.03 V is a third, and the relative limits 2 % and 0.67 % agree with it.

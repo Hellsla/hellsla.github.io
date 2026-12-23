@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c3e476b4413e03b1
+CONTENT-HASH: b6ad6050391247aa
 
 ## Blocking
+(none)
 
 ## Polish
-- content/en/FY6/fy6-10/lesson.md coulomb figure — the label r sits on the dimension line and looks struck through at 390 px; move it just below the line.
+- Simulation: when the force is about 0.25 mN (e.g. r = 6.0 cm, q₂ = −5 nC, or Experiment 1 at r = 12 cm), each force arrow shrinks to a squashed stub on the rim of the sphere whose direction is hard to see on a phone; give the smallest arrows a minimum length or a narrower shape. Readouts and graph remain, so the tasks still work.
 
 ## Checked
-- Predictions 1 and 2 are refuted or confirmed by koe-1 and koe-2; prediction 3 is closed by the theory on polarisation.
-- Sim, option figures, theory figures, check graph and staged example viewed: legible.
-- Feedback names each misconception; computed values in solutions check out.
+Lesson, inquiry sequence and exit ticket in the English packet; the arrow wording in the howto matches the changed simulation. Figures and simulation viewed on the Finnish preview (shared drawing code and sim.js, 390 px); the English preview was stale and was not captured.

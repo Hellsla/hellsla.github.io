@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d90ba8503841cfd0
+CONTENT-HASH: 5db94fac4923e6ad
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- batch delta review: the earthing paragraph, the RCD paragraph and the formula's conditions. The fuse protects a person only when the fault current returns along the protective conductor: right, and the same as the Finnish text. The limit to the earthing common in Finland is kept. $P = UI$ has the same condition and wording as fy6-7. 230 V · 10 A = 2300 W and 230 V · 16 A = 3680 W recomputed.
+- batch delta review: 1800 W : 230 V = 7.8 A; circuit cable is the term of the formula section too.

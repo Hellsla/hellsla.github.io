@@ -211,7 +211,7 @@
       "type": "experiment",
       "title": "Experiment 3: fast charging and losses",
       "optional": true,
-      "intro": "Charge the cell from empty to full with different charger voltages. The duration of charging is $4.0$ hours, so the cell has time to fill, and the resistance stays constant; change only the voltage of the charger between $4.4$ and $5.0\\,\\text{V}$. Record the charging time, the energy delivered by the charger and the efficiency. Every time the same energy is stored in the cell, $7.6\\,\\text{Wh}$. What does faster charging cost?",
+      "intro": "Charge the cell from empty to full with different charger voltages. The duration of charging is $4.0$ hours, so the cell has time to fill, and the resistance stays constant; change only the voltage of the charger between $4.4$ and $5.0\\,\\text{V}$. Record the charging time, the energy delivered by the charger and the efficiency. Every time the same energy is stored in the cell, $7.6\\,\\text{Wh}$. What is the drawback of faster charging?",
       "initial": {
         "t": 4.0,
         "Ulat": 4.4,

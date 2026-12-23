@@ -72,17 +72,18 @@ def model():
     outline(f, bx, by, bw, bh)
     f.tex(bx + bw / 2, 32, r"\text{paristo}", "middle", w=110)
     xi, top, bot, xt = 106, 88, 284, 222
-    wire(f, (xt, top), (xi, top), (xi, 134))
-    cell(f, xi, 141)
-    wire(f, (xi, 148), (xi, 196))
-    resistor(f, xi, 226, True)
-    wire(f, (xi, 256), (xi, bot), (xt, bot))
-    f.tex(xi - 32, 128, "+", "middle", w=24)
-    f.tex(xi - 32, 156, "-", "middle", w=24)
-    f.tex(xi + 34, 141, "E", "start", w=30)
-    f.tex(xi + 22, 226, r"R_\text{s}", "start", w=44)
-    head(f, xi, 178, "u")
-    f.tex(xi + 14, 178, "I", "start", CUR, w=24)
+    # the order of the potential graph from the minus to the plus terminal: first the source, then the internal resistance
+    wire(f, (xt, top), (xi, top), (xi, 116))
+    resistor(f, xi, 146, True)
+    wire(f, (xi, 176), (xi, 224))
+    cell(f, xi, 231)
+    wire(f, (xi, 238), (xi, bot), (xt, bot))
+    f.tex(xi - 32, 218, "+", "middle", w=24)
+    f.tex(xi - 32, 246, "-", "middle", w=24)
+    f.tex(xi + 34, 231, "E", "start", w=30)
+    f.tex(xi + 22, 146, r"R_\text{s}", "start", w=44)
+    head(f, xi, 200, "u")
+    f.tex(xi + 14, 200, "I", "start", CUR, w=24)
     # the external circuit: the load on the right, the voltmeter across the terminals
     xr, xv = 530, 352
     wire(f, (xt, top), (xr, top), (xr, bot), (xt, bot))
@@ -302,11 +303,11 @@ OPT_SHAPES = {
     "flat": ("tasaisesti vaakasuoralla suoralla, napajännite ei muutu virran kasvaessa",
              lambda i: 1.5),
     "line-down": ("tasaisesti laskevalla suoralla, napajännite pienenee saman verran jokaista virran lisäampeeria kohti",
-                  lambda i: 1.5 - 0.3 * i),
+                  lambda i: 1.6 - 0.2 * i),
     "rise": ("nousevalla suoralla, napajännite kasvaa virran kasvaessa",
              lambda i: 1.0 + 0.2 * i),
     "cliff": ("käyrällä, joka laskee ensin hitaasti ja sitten yhä jyrkemmin, ja pisteet päättyvät äkkiä suurimman virran kohdalla",
-              lambda i: 1.5 - 0.1 * i - 0.06 * i ** 4),
+              lambda i: 1.6 - 0.1 * i - 0.06 * i ** 4),
 }
 
 

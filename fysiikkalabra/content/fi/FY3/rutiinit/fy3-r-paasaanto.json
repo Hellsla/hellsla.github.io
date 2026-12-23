@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "nimi": "Lämpöopin ensimmäinen pääsääntö",
+ "variantit": {
+  "kuva": {
+   "tilanne": "Sylinterissä olevaan kaasuun siirretään lämpöä ${{q}}\\,\\text{kJ}$. Kaasu laajenee samalla kuvan mukaisesti.",
+   "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytty: $\\Delta U$. Annettu: $Q={{q}}\\,\\text{kJ}$, ja kuvasta $p=250\\,\\text{kPa}$ sekä $\\Delta V=4{,}0\\,\\text{l}-1{,}0\\,\\text{l}=3{,}0\\,\\text{l}$",
+    "**Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.",
+    "**Kaava.** $\\Delta U=Q+W$, missä $W$ on kaasuun tehty työ.",
+    "**Muunnokset.** Kaasun tekemä työ on: $p\\Delta V=250\\,\\text{kPa}\\cdot 3{,}0\\,\\text{l}=750\\,\\text{J}$ Siksi kaasuun tehty työ on: $W=-0{,}750\\,\\text{kJ}$",
+    "**Sijoitus.** $\\Delta U={{q}}\\,\\text{kJ}+(-0{,}750\\,\\text{kJ})$",
+    "**Vastaus.** $\\Delta U\\approx +{{a}}\\,\\text{kJ}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Osa lämmöstä kuluu kaasun tekemään työhön, joten sisäenergia kasvaa vähemmän kuin $Q$."
+   ],
+   "kuva_alt": "Kuvaaja: kaasun paine tilavuuden funktiona. Paine pysyy 250 kilopascalina, kun tilavuus kasvaa 1,0 litrasta 4,0 litraan."
+  },
+  "laajenee": {
+   "tilanne": {
+    "moottori": "Moottorin sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
+    "sylinteri": "Männällä suljetussa sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
+    "hoyrykone": "Höyrykoneen sylinterissä olevaan höyryyn siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$."
+   },
+   "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $Q={{q}}\\,\\text{kJ}$, kaasun tekemä työ ${{w}}\\,\\text{kJ}$. Kysytty: $\\Delta U$.",
+    "**Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.",
+    "**Kaava.** $\\Delta U=Q+W$, missä $W$ on kaasuun tehty työ.",
+    "**Muunnokset.** Kaasu tekee työn, joten kaasuun tehty työ on $W=-{{w}}\\,\\text{kJ}$.",
+    "**Sijoitus.** $\\Delta U={{q}}\\,\\text{kJ}+(-{{w}}\\,\\text{kJ})$",
+    "**Vastaus.** $\\Delta U\\approx +{{a}}\\,\\text{kJ}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Osa lämmöstä kuluu työhön, joten sisäenergia kasvaa vähemmän kuin $Q$."
+   ]
+  },
+  "puristus": {
+   "tilanne": {
+    "sylinteri": "Männällä suljetussa sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön ${{q}}\\,\\text{kJ}$.",
+    "kompressori": "Kompressorin sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön ${{q}}\\,\\text{kJ}$.",
+    "diesel": "Kuorma-auton dieselmoottorin sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön ${{q}}\\,\\text{kJ}$."
+   },
+   "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $W={{w}}\\,\\text{kJ}$, lämpöä ympäristöön ${{q}}\\,\\text{kJ}$. Kysytty: $\\Delta U$.",
+    "**Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.",
+    "**Kaava.** $\\Delta U=Q+W$, missä $W$ on kaasuun tehty työ.",
+    "**Muunnokset.** Lämpöä siirtyy pois kaasusta, joten $Q=-{{q}}\\,\\text{kJ}$. Kaasuun tehty työ on positiivinen.",
+    "**Sijoitus.** $\\Delta U=(-{{q}}\\,\\text{kJ})+{{w}}\\,\\text{kJ}$",
+    "**Vastaus.** $\\Delta U\\approx +{{a}}\\,\\text{kJ}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Osa työn tuomasta energiasta siirtyy lämpönä pois, joten sisäenergia kasvaa vähemmän kuin $W$."
+   ]
+  }
+ },
+ "virheet": {
+  "merkki": "Työn tai lämmön etumerkki on väärin. Kaasusta ulos siirtyvä energia pienentää sisäenergiaa.",
+  "vain-tyo": "Vastauksesi on pelkkä työ. Myös lämpö muuttaa sisäenergiaa.",
+  "vain-lampo": "Vastauksesi on pelkkä lämpö. Myös kaasuun tehty työ muuttaa sisäenergiaa."
+ }
+}

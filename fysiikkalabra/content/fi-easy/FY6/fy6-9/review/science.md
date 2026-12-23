@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 378dc5fa37384e62
+CONTENT-HASH: 77b14978216f513b
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: only the diff, in its context. Hash the same at the start and at the end.
-- Capacity may be given as charge (Ah) or as energy (Wh): right.
+- batch delta review: the reworded question about the drawback of faster charging fits the lesson's R_s I² heating.

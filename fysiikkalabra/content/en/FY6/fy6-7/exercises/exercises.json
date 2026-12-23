@@ -68,7 +68,7 @@
         },
         {
           "text": "Price, because the electricity company bills electricity in periods of one hour at a time.",
-          "feedback": "The kilowatt-hour is a physical quantity, not money. The price is calculated by multiplying the energy used by a price, which is for example $15\\,\\text{c/kWh}$."
+          "feedback": "The kilowatt-hour is a unit of energy, not of money. The price is calculated by multiplying the energy used by a price, which is for example $15\\,\\text{c/kWh}$."
         }
       ]
     },
@@ -457,7 +457,7 @@
     {
       "id": "fy6-7-L3-04",
       "level": 3,
-      "text": "The electricity consumption of a home and the price of electricity were measured over one day in four-hour periods (example data). The price $a$ is the total price of energy and transmission, and it is the same for the whole period.\n\nThe resistor of a water heater, whose power is $2.0\\,\\text{kW}$, was on for $3.0\\,\\text{h}$ in the period from $16$ to $20$ o'clock, and its energy is included in the consumption of that period.\n\na) Calculate the total cost of the day's electrical energy and the average price in cents per kilowatt-hour.\n\nb) The heating of the heater is moved to the period from $00$ to $04$ o'clock, and the other consumption stays the same. Calculate how much money the move saves per day.\n\nc) Justify why the saving arises even though no less energy is used, and name one reason why the move does not necessarily succeed every day.\n\nThe answer field takes the result of part b) in euros.",
+      "text": "The electricity consumption of a home and the price of electricity were measured over one day in four-hour periods (example data). The price $a$ is the total price of energy and transmission, and it is constant within each period.\n\nThe resistor of a water heater, whose power is $2.0\\,\\text{kW}$, was on for $3.0\\,\\text{h}$ in the period from $16$ to $20$ o'clock, and its energy is included in the consumption of that period.\n\na) Calculate the total cost of the day's electrical energy and the average price in cents per kilowatt-hour.\n\nb) The heating of the heater is moved to the period from $00$ to $04$ o'clock, and the other consumption stays the same. Calculate how much money the move saves per day.\n\nc) Justify why the saving arises even though no less energy is used, and name one reason why the move does not necessarily succeed every day.\n\nThe answer field takes the result of part b) in euros.",
       "kind": [
         "data",
         "model",

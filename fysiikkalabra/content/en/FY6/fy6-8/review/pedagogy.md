@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f4452f24826febe6
+CONTENT-HASH: b42a9c6df1619be7
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md "The terminal voltage decreases...": "the source gives each coulomb $E$ joules" uses E as a bare number right after E is said to be in volts. Alternative: "the source gives each coulomb an energy whose value in joules equals $E$ in volts", or restore "of each coulomb to which the source gives an energy ...".
+None.
 
 ## Checked
-- batch delta review: the new E-versus-energy note is clear and prevents a real symbol mix-up; figures viewed at 390 px, legible, colour never alone.
+- batch delta review: "each charge" and the reworded experiment instructions are clear and say what to change.

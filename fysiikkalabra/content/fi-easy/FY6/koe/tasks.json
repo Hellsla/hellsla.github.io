@@ -1,5 +1,5 @@
 {
-  "intro": "Koe kattaa koko moduulin: tasavirtapiirit ja mittaukset, Ohmin lain, vastusten kytkennät ja Kirchhoffin lait, sähkötehon ja sähköenergian, lähdejännitteen ja akut, Coulombin lain, tasaisen sähkökentän ja potentiaalin, kondensaattorin, diodin ja LEDin sekä sähköturvallisuuden.\n\nKäytä tarvittaessa arvoja $g = 9{,}81\\,\\text{m/s}^2$, alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja Coulombin lain vakio $k = 8{,}99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. Alkeisvaraus on pienin varaus, joka voi olla vapaana. Jännitelähteen sisäinen resistanssi on niin pieni, ettei sillä ole merkitystä, ellei tehtävässä sanota toisin.\n\nSamasta virheestä menetät pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket loput vaiheet oikein, saat pisteet niistä vaiheista.",
+  "intro": "Koe kattaa koko moduulin: tasavirtapiirit ja mittaukset, Ohmin lain, vastusten kytkennät ja Kirchhoffin lait, sähkötehon ja sähköenergian, lähdejännitteen ja akut, Coulombin lain, tasaisen sähkökentän ja potentiaalin, kondensaattorin, diodin ja LEDin sekä sähköturvallisuuden.\n\nKäytä tarvittaessa arvoja $g = 9{,}81\\,\\text{m/s}^2$, alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ ja Coulombin lain vakio $k = 8{,}99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. Alkeisvaraus on pienin varaus, joka voi olla vapaana. Jännitelähteen sisäinen resistanssi on niin pieni, ettei sillä ole merkitystä, ellei tehtävässä sanota toisin.\n\nSamasta virheestä menetät pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket loput vaiheet oikein, saat pisteet niistä vaiheista. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "minutes": 120,
   "max_points": 70,
   "sections": [
@@ -52,7 +52,7 @@
           "id": "b",
           "kind": "choice",
           "points": 2,
-          "text": "Opiskelija haluaa mitata lampun virran. Hän kytkee virtamittarin vahingossa lampun napoihin eli rinnan lampun kanssa. Mitä tapahtuu?",
+          "text": "Opiskelija haluaa mitata lampun virran. Hän kytkee virtamittarin vahingossa lampun napoihin eli rinnan lampun kanssa. Mitä tapahtuu? Pariston sisäinen resistanssi otetaan tässä huomioon.",
           "options": [
             "Lamppu sammuu, ja mittarin läpi kulkee suuri virta.",
             "Mittari näyttää lampun virran oikein, mutta lukema on epätarkka.",
@@ -315,7 +315,7 @@
               "name": "I",
               "value": 0.189,
               "unit": "A",
-              "tolerance": 0.05
+              "tolerance": 0.06
             },
             {
               "name": "U",
@@ -1196,15 +1196,15 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$I_\\text{k} \\approx 6\\,\\text{kA}$."
+              "detail": "$I_\\text{k} \\approx 6{,}4\\,\\text{kA}$. Myös noin $6\\,\\text{kA}$ käy arvioksi."
             },
             {
-              "text": "Kirjoitin, että oikosulkuvirta kuumentaa jakoavaimen ja navat. Vaarana on valokaari tai tulipalo. Siksi akuston lähellä käytetään eristettyjä työkaluja.",
+              "text": "Kirjoitin, että oikosulkuvirta kuumentaa jakoavaimen ja navat. Vaarana on valokaari tai tulipalo.",
               "tag": "concept",
               "points": 1
             },
             {
-              "text": "Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista. Sähköiskun riski riippuu myös kosketusolosuhteista ja virran reitistä.",
+              "text": "Kirjoitin, että suojajänniteraja ei tee paljaiden napojen koskettamisesta turvallista, koska sähköiskun riski riippuu myös kosketusolosuhteista ja virran reitistä.",
               "tag": "transfer",
               "points": 1
             }
@@ -1214,7 +1214,7 @@
           "id": "e",
           "kind": "calc",
           "points": 5,
-          "text": "Samat $16$ kennoa voidaan kytkeä myös $12{,}8\\,\\text{V}$:n akustoksi. Siinä on neljä rinnakkaista ryhmää, ja kussakin ryhmässä on neljä kennoa sarjassa.\n\nArvioi nimellisjännitteen avulla, kuten c-kohdassa, tämän akuston virta. Arvioi myös teho, joka muuttuu sisäenergiaksi kaapelissa, ja teho, joka muuttuu sisäenergiaksi akuston sisäisessä resistanssissa. Vaihtosuuntaaja ottaa samaa kaapelia pitkin tehon $5{,}0\\,\\text{kW}$.\n\nArvioi tulosten perusteella, kumpi kytkentä on parempi. Arvioi myös, mikä rajoittaa akuston jännitteen nostamista vielä suuremmaksi.",
+          "text": "Samat $16$ kennoa voidaan kytkeä myös $12{,}8\\,\\text{V}$:n akustoksi. Siinä on neljä rinnakkaista ryhmää, ja kussakin ryhmässä on neljä kennoa sarjassa.\n\nArvioi nimellisjännitteen avulla, kuten c-kohdassa, tämän akuston virta. Arvioi myös teho, joka muuttuu sisäenergiaksi kaapelissa, ja teho, joka muuttuu sisäenergiaksi akuston sisäisessä resistanssissa. Vaihtosuuntaaja ottaa samaa kaapelia pitkin tehon $5{,}0\\,\\text{kW}$.\n\nArvioi tulosten perusteella, kumpi kytkentä on parempi. Arvioi myös, mikä rajoittaa akuston jännitteen nostamista vielä suuremmaksi. Vertaa virtaa kaapelin sulakkeen nimellisvirtaan.",
           "answer": [
             {
               "name": "I",

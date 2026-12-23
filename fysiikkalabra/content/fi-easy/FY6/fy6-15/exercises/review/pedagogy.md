@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ae6a05d8143f8a7a
+CONTENT-HASH: 916208c971648f9c
 
 ## Blocking
 None.
@@ -9,4 +9,5 @@ None.
 
 ## Checked
 - Delta only (packet diff).
-- L2-08: the two short questions are clear, the solution can answer the comparison with the fuse rating, and the answer box unit is stated.
+- L2-08 c) is split into short sentences and glosses "nastoista"; the question and the calculation asked are unchanged.
+- The ordering sentence and the two rephrasings of the Tukes headline are clearer.

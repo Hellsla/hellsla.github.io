@@ -131,12 +131,12 @@
     {
       "id": "fy6-16-L2-03",
       "level": 2,
-      "text": "The main fuses of a detached house are $3 \\cdot 25\\,\\text{A}$. A $9.0\\,\\text{kW}$ sauna heater is on in the sauna, drawing an equal current from each of the three phase conductors. The phase voltage is $230\\,\\text{V}$, and no other devices are assumed to be on. How large a current may a three-phase charging station draw from each phase so that the current of the main fuses is not exceeded?",
+      "text": "The main fuses of a detached house are $3 \\cdot 25\\,\\text{A}$. A $9.0\\,\\text{kW}$ sauna heater is on in the sauna, drawing an equal current from each of the three phase conductors. The phase voltage is $230\\,\\text{V}$, and no other devices are assumed to be on. How large a current may a three-phase charging station draw from each phase so that the rated current of the main fuses is not exceeded?",
       "answer": 11.48,
       "unit": "A",
       "tolerance": 0.042,
       "mistakes": [
-        {"value": 13.04, "feedback": "This is the sauna heater's current in one phase. How much is left for the main fuse?"}
+        {"value": 13.04, "feedback": "This is the sauna heater's current in one phase. How much of the main fuse rating is left?"}
       ]
     },
     {
@@ -154,7 +154,7 @@
       "id": "fy6-16-L2-05",
       "level": 2,
       "core": true,
-      "text": "The table shows the electric power of a detached house hour by hour in the evening before the charging station is installed (example data).\n\nThe main fuses of the house are $3 \\cdot 25\\,\\text{A}$, and the loads of the house are divided equally between the three phases. The family is planning a three-phase charging station that draws an equal current from each phase conductor. The phase voltage is $230\\,\\text{V}$. Assume that the power of the house stays at the value in the table for each hour.\n\na) What is the peak power of the house, and at what time does it occur?\n\nb) How large may the charging power of the station be during the peak so that the current of the main fuses is not exceeded?\n\nc) Using the table, justify when the station can use a power of $11\\,\\text{kW}$ without load management.\n\nThe answer field takes the result of part b) in kilowatts.",
+      "text": "The table shows the electric power of a detached house hour by hour in the evening before the charging station is installed (example data).\n\nThe main fuses of the house are $3 \\cdot 25\\,\\text{A}$, and the loads of the house are divided equally between the three phases. The family is planning a three-phase charging station that draws an equal current from each phase conductor. The phase voltage is $230\\,\\text{V}$. Assume that the power of the house stays at the value in the table for each hour.\n\na) What is the peak power of the house, and at what time does it occur?\n\nb) How large may the charging power of the station be during the peak so that the rated current of the main fuses is not exceeded?\n\nc) Using the table, justify when the station can use a power of $11\\,\\text{kW}$ without load management.\n\nThe answer field takes the result of part b) in kilowatts.",
       "kind": [
         "data",
         "reasoning"
@@ -407,7 +407,7 @@
       "unit": "A",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 17.39, "feedback": "This is the current of the other appliances. How much is left for the main fuse?"}
+        {"value": 17.39, "feedback": "This is the current of the other appliances. How much of the main fuse rating is left?"}
       ]
     }
   ]

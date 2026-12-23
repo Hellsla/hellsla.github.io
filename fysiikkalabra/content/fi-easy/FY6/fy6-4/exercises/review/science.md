@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e3dadaa5c7980891
-SCOPE: delta wording from fbfd66f2dc582710 base 5ed432a
+CONTENT-HASH: 656e2bd606ff8d05
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi-easy/FY6/fy6-4/exercises/solutions.md:233 — L2-09: the row "$U = RI \Rightarrow R = \dots$" still skips $\tfrac{U}{R} = U\cdot\tfrac{R_1+R_2}{R_1R_2}$ (C).
+- exercises.json, L2-02 mistake 60 — "lampussa, LEDissä tai diodissa": the task has only a lamp — "Kuinka paljon jännitettä on lampussa?".
 
 ## Checked
-- Hash e3dadaa5c7980891 at the start and at the end.
-- The delta only moves the alignment marker in the twelve Kaava blocks: "$&I = I_1 + I_2$" becomes "$I &= I_1 + I_2$", and the other rows likewise. No symbol, number or relation changed.
-- The rows are the ones I derived in the previous round. Each final symbolic form is still the one substituted below it.
-- No $\Sigma$ is left, and the opening rows are the lesson's own principle rows.
-- answers.py (shared) recomputed in one script with my own formulas: all 19 answers agree.
+- Delta only, in its context. Content hash the same at the start and at the end.
+- Every mistake value recomputed and its feedback names the error that gives it: 100, 990, 54, 1/R values, 20.74, 7.5, 13.24, 60, 25, 12, 5.5, 0.7576, 120, 300, 200, 150, 54.55, 0.25, 100.
+- None lies inside the tolerance of its right answer.
+- L2-09: an ideal battery's terminal voltage does not depend on the current: right.

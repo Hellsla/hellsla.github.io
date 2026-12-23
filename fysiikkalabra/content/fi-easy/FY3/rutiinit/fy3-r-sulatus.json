@@ -1,0 +1,27 @@
+{
+ "v": 1,
+ "nimi": "Lämmitys ja sulaminen",
+ "variantit": {
+  "sulatus": {
+   "tilanne": {
+    "lumi": "Kattilassa on $m={{m}}\\,\\text{kg}$ lunta. Lumen lämpötila on $-{{tj}}\\,{}^\\circ\\text{C}$. Lumi sulatetaan vedeksi. Vesi lämmitetään lämpötilaan ${{tv}}\\,{}^\\circ\\text{C}$. Jään ominaislämpökapasiteetti on $c_\\text{j}=2{,}10\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Ominaissulamislämpö on $s=334\\,\\text{kJ/kg}$. Veden ominaislämpökapasiteetti on $c_\\text{v}=4{,}19\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Astia ei vie lämpöä. Lämpö ei karkaa ympäristöön.",
+    "jaa": "Jääpalojen massa on $m={{m}}\\,\\text{kg}$. Niiden lämpötila on $-{{tj}}\\,{}^\\circ\\text{C}$. Niitä lämmitetään, kunnes ne ovat vettä. Veden lämpötila on lopussa ${{tv}}\\,{}^\\circ\\text{C}$. Jään ominaislämpökapasiteetti on $c_\\text{j}=2{,}10\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Ominaissulamislämpö on $s=334\\,\\text{kJ/kg}$. Veden ominaislämpökapasiteetti on $c_\\text{v}=4{,}19\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Astia ei vie lämpöä. Lämpö ei karkaa ympäristöön.",
+    "pakaste": "Pakastimessa on $m={{m}}\\,\\text{kg}$ jäätä. Jään lämpötila on $-{{tj}}\\,{}^\\circ\\text{C}$. Jää sulatetaan. Vesi lämmitetään lämpötilaan ${{tv}}\\,{}^\\circ\\text{C}$. Jään ominaislämpökapasiteetti on $c_\\text{j}=2{,}10\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Ominaissulamislämpö on $s=334\\,\\text{kJ/kg}$. Veden ominaislämpökapasiteetti on $c_\\text{v}=4{,}19\\,\\text{kJ/(kg}\\cdot\\text{K)}$. Astia ei vie lämpöä. Lämpö ei karkaa ympäristöön."
+   },
+   "kysymys": "Kuinka paljon energiaa tarvitaan? Anna vastaus kilojouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $m={{m}}\\,\\text{kg}$. Jään lämpötila on $-{{tj}}\\,{}^\\circ\\text{C}$ ja veden ${{tv}}\\,{}^\\circ\\text{C}$. Kysytään energia $Q$.",
+    "**Periaate.** Vaiheita on kolme: jää lämpenee $0\\,{}^\\circ\\text{C}$:seen, jää sulaa ja vesi lämpenee.",
+    "**Kaava.** $Q=c_\\text{j}m\\Delta T_1+sm+c_\\text{v}m\\Delta T_2$",
+    "**Muunnokset.** $\\Delta T_1={{tj}}\\,\\text{K}$ ja $\\Delta T_2={{tv}}\\,\\text{K}$. Jää sulaa lämpötilassa $0\\,{}^\\circ\\text{C}$.",
+    "**Sijoitus.** $Q={{m}}\\,\\text{kg}\\cdot(2{,}10\\cdot {{tj}}+334+4{,}19\\cdot {{tv}})\\,\\text{kJ/kg}$",
+    "**Vastaus.** $Q\\approx {{a}}\\,\\text{kJ}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Sulaminen vie yleensä suurimman osan energiasta."
+   ]
+  }
+ },
+ "virheet": {
+  "ilman-sulamista": "Sulaminen puuttuu. Jään sulattaminen vaatii energiaa $sm$.",
+  "ilman-jaata": "Jään lämmittäminen $0\\,{}^\\circ\\text{C}$:seen puuttuu. Jää on aluksi pakkasella."
+ }
+}

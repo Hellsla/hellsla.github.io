@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 52ee33c3148bd9f2
+CONTENT-HASH: 03265602b66e7a59
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- L1 principle no longer uses power factor or effective value; still explains why P = UI applies.
+- Delta only: "rated current of the main fuses" and both hints are clearer and give no answer away.

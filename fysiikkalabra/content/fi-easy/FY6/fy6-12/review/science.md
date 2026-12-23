@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6e5134168d45a98d
+CONTENT-HASH: dba7379632694c12
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- batch delta review: only the diff, in its context. Hash the same at the start and at the end.
-- Potential = potential energy per unit charge at the point; eU holds for a charge of magnitude e, now stated as an assumption; the cloud base has the lower potential, electrons move to higher potential and lose potential energy; the sim integrates the force and gives the same result as |q|U.
+- Every value recomputed (E_p = qEx, V = Ex, W = qU, speeds from energy); agrees with the text and lesson-answers.py.
+- Equipotential figure (current picture): equal 50 V steps 1.0 cm apart from 200 V to 0 V, field from + to −, perpendicular to the dashed lines.
+- Signs for positive and negative charges, and the condition of a uniform field.
+- Inquiry: options, feedback, numeric answers and explain answers.
+- Gravity and field figure (current picture) and the sim's force arrow (code): from the particle's edge, constant length in a uniform field, down for +q and up for the electron.
+- The lesson changed during the review (force arrows now start at the body's edge); the changed parts were judged again and this hash is of the current files, the packet's was b67fb7dd54e821a9.

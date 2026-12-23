@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d8c4430e945190fd
+CONTENT-HASH: 35c6cf87d1133eca
 
 ## Blocking
+- none
 
 ## Polish
+- none
 
 ## Checked
-- Delta only, in its context. Hash the same at the start and at the end.
-- L2-07 b: the mean is now clearly of the resistances of the rows with U ≠ 0: (5.00 + 4.88 + 4.92 + 4.94) Ω : 4 = 4.93 Ω, answer 4.9 Ω.
+- Delta only, in its context. Content hash the same at the start and at the end.
+- The added graph reading is right: U on the vertical and I on the horizontal axis, so the slope of the line through the origin is U : I = R.

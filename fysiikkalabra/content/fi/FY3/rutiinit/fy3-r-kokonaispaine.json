@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Kokonaispaine syvyydessä",
+ "variantit": {
+  "paine": {
+   "tilanne": {
+    "jarvi": "Sukeltaja on järvessä, jonka veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine nesteen pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Tarkastellaan kohtaa, jonka syvyys on $h={{h}}\\,\\text{m}$.",
+    "meri": "Sukeltaja on meressä, jonka veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine nesteen pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Tarkastellaan kohtaa, jonka syvyys on $h={{h}}\\,\\text{m}$.",
+    "sailio": "Avoimessa säiliössä on glyserolia, jonka tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine nesteen pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Tarkastellaan kohtaa, jonka syvyys on $h={{h}}\\,\\text{m}$."
+   },
+   "kysymys": "Kuinka suuri paine tässä kohdassa on? Anna vastaus kilopascaleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $\\rho={{rho}}\\,\\text{kg/m}^3$, $p_0={{p0}}\\,\\text{kPa}$, $h={{h}}\\,\\text{m}$. Kysytty: paine $p$.",
+    "**Periaate.** Paine syvyydessä on pinnan ilmanpaine ja nesteen hydrostaattinen paine yhteensä.",
+    "**Kaava.** $p=p_0+\\rho g h$.",
+    "**Muunnokset.** $p_0={{p0}}\\,\\text{kPa}$ muutetaan pascaleiksi kertomalla luvulla $1000$, ja lopuksi tulos ilmoitetaan kilopascaleina.",
+    "**Sijoitus.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$",
+    "**Vastaus.** $p\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Paine on suurempi kuin ilmanpaine pinnalla, ja se kasvaa noin $10$–$12\\,\\text{kPa}$ metriä kohti."
+   ]
+  },
+  "syvyys": {
+   "tilanne": {
+    "jarvi": "Sukeltaja on järvessä, jonka veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine nesteen pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen $p={{p}}\\,\\text{kPa}$.",
+    "meri": "Sukeltaja on meressä, jonka veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine nesteen pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen $p={{p}}\\,\\text{kPa}$.",
+    "sailio": "Avoimessa säiliössä on glyserolia, jonka tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine nesteen pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen $p={{p}}\\,\\text{kPa}$."
+   },
+   "kysymys": "Kuinka syvällä mittari on? Anna vastaus metreinä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $\\rho={{rho}}\\,\\text{kg/m}^3$, $p_0={{p0}}\\,\\text{kPa}$, $p={{p}}\\,\\text{kPa}$. Kysytty: syvyys $h$.",
+    "**Periaate.** Kokonaispaineesta vähennetään pinnan ilmanpaine, jolloin jäljelle jää hydrostaattinen paine.",
+    "**Kaava.** $p=p_0+\\rho g h$, josta $h=\\dfrac{p-p_0}{\\rho g}$.",
+    "**Muunnokset.** Paineet muutetaan pascaleiksi kertomalla luvulla $1000$.",
+    "**Sijoitus.** $h=\\dfrac{{{p}}\\cdot10^{3}\\,\\text{Pa}-{{p0}}\\cdot10^{3}\\,\\text{Pa}}{{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2}$",
+    "**Vastaus.** $h\\approx {{a}}\\,\\text{m}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Noin $10\\,\\text{kPa}$ lisää painetta vastaa noin metriä, joten tulos on oikeaa suuruusluokkaa."
+   ]
+  }
+ },
+ "virheet": {
+  "ilman-p0": "Laskit vain nesteen aiheuttaman paineen. Pinnalla vaikuttaa jo ilmanpaine, joka kuuluu mukaan kokonaispaineeseen.",
+  "muunnos": "Lisäsit pascaleina olevan paineen kilopascaleina olevaan ilmanpaineeseen. Muuta paineet samaan yksikköön ennen yhteenlaskua.",
+  "lisatty": "Lisäsit ilmanpaineen kokonaispaineeseen. Se sisältyy jo mittarin lukemaan, joten se vähennetään.",
+  "koko-paine": "Käytit koko painetta nesteen paineena. Vähennä siitä ensin ilmanpaine."
+ }
+}

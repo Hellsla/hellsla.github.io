@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "nimi": "Aaltoliikkeen perusyhtälö",
+ "variantit": {
+  "ay-nopeus": {
+   "tilanne": {
+    "vesi": "Veden pinnalla etenee aaltoja. Niiden taajuus on ${{f}}\\,\\text{Hz}$ ja aallonpituus ${{lam}}\\,\\text{m}$.",
+    "koysi": "Köydessä etenee aalto, kun sen toista päätä heilutetaan. Aallon taajuus on ${{f}}\\,\\text{Hz}$ ja aallonpituus ${{lam}}\\,\\text{m}$."
+   },
+   "kysymys": "Laske aallon nopeus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f={{f}}\\,\\text{Hz}$, $\\lambda={{lam}}\\,\\text{m}$. Kysytty: aallon nopeus $v$.",
+    "**Periaate.** Yhden jakson aikana aalto etenee yhden aallonpituuden, ja jaksoja on sekunnissa taajuuden ilmaisema määrä.",
+    "**Kaava.** $v=f\\lambda$",
+    "**Muunnokset.** Ei tarvita: $\\text{Hz}=1/\\text{s}$, joten tulo on suoraan $\\text{m/s}$.",
+    "**Sijoitus.** $v={{f}}\\,\\text{Hz}\\cdot{{lam}}\\,\\text{m}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{ {{a}}\\,\\text{m/s} }{ {{f}}\\,\\text{Hz} }\\approx{{lam}}\\,\\text{m}$, sama aallonpituus kuin annettiin."
+   ]
+  },
+  "ay-aallonpituus": {
+   "tilanne": {
+    "pilli": "Uimahallissa vihelletään pilliin. Äänen taajuus on ${{f}}\\,\\text{Hz}$ ja äänen nopeus hallin ilmassa ${{v}}\\,\\text{m/s}$.",
+    "allas": "Uinninvalvoja puhaltaa pilliin altaan reunalla. Äänen taajuus on ${{f}}\\,\\text{Hz}$. Äänen nopeus hallin ilmassa on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske äänen aallonpituus ilmassa.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $f={{f}}\\,\\text{Hz}$. Kysytty: aallonpituus $\\lambda$.",
+    "**Periaate.** Aallon nopeus on taajuuden ja aallonpituuden tulo.",
+    "**Kaava.** $v=f\\lambda$, joten $\\lambda=\\dfrac{v}{f}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $\\lambda=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{f}}\\,\\text{Hz} }$",
+    "**Vastaus.** $\\lambda={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $f\\lambda={{f}}\\,\\text{Hz}\\cdot{{a}}\\,\\text{m}\\approx{{v}}\\,\\text{m/s}$."
+   ],
+   "kuva_alt": "Uimahallin poikkileikkaus: uinninvalvojan tuolin pillistä lähtee ääniaaltoja ilmaan ja veteen."
+  },
+  "ay-taajuus": {
+   "tilanne": {
+    "urut": "Urkupillistä lähtee ääni, jonka aallonpituus ilmassa on ${{lam}}\\,\\text{m}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "aanirauta": "Äänirauta saa ilman värähtelemään. Ääniaallon aallonpituus on ${{lam}}\\,\\text{m}$ ja äänen nopeus ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske äänen taajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $\\lambda={{lam}}\\,\\text{m}$. Kysytty: taajuus $f$.",
+    "**Periaate.** Aallon nopeus on taajuuden ja aallonpituuden tulo.",
+    "**Kaava.** $v=f\\lambda$, joten $f=\\dfrac{v}{\\lambda}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{lam}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\lambda f={{lam}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ay-jako-f": "Nopeus ei ole taajuus jaettuna aallonpituudella. Aalto etenee jokaisen värähdyksen aikana yhden aallonpituuden.",
+  "ay-jako-l": "Aallonpituutta ei jaeta taajuudella. Taajuus kertoo, montako aallonpituutta aalto etenee sekunnissa.",
+  "ay-pit-tulo": "Aallonpituutta ei saada kertomalla. Ratkaise yhtälö $v=f\\lambda$ aallonpituuden suhteen.",
+  "ay-pit-kaant": "Jakolasku on väärin päin. Nopeus jaetaan taajuudella.",
+  "ay-taa-tulo": "Taajuutta ei saada kertomalla. Ratkaise yhtälö $v=f\\lambda$ taajuuden suhteen.",
+  "ay-taa-kaant": "Jakolasku on väärin päin. Nopeus jaetaan aallonpituudella."
+ }
+}

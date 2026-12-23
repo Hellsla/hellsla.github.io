@@ -335,7 +335,7 @@
       "criteria": [
         "I said that the reading of the ammeter was the same in both series places, and explained it by the fact that charge does not disappear.",
         "I gave the readings of the voltmeter in parallel ($1.50\\,\\text{V}$, the lamp is lit) and in series ($4.50\\,\\text{V}$, the lamp goes out).",
-        "I explained that the large resistance of the voltmeter stops the current in series and the small resistance of the ammeter bypasses the lamp in parallel.",
+        "I explained that the large resistance of the voltmeter stops the current in series and because of the small resistance of the ammeter connected in parallel, the current bypasses the lamp.",
         "I stated that the readings are values of the model."
       ]
     },

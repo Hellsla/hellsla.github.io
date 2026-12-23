@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f7dc28763e1a044f
+CONTENT-HASH: 10fc2a85ed94ebea
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi-easy/FY6/fy6-10/lesson.md (Eriste) — the sentence about free movement is repeated — "Eriste on aine, jossa varaukset eivät pääse liikkumaan vapaasti paikasta toiseen."
+- lesson.md "Eriste": two sentences say the same thing. Merge to "Eriste on aine, jossa varaukset eivät pääse liikkumaan vapaasti paikasta toiseen."
 
 ## Checked
-- Learning path, activities, staged example and figures (captures) against the packet.
-- Feedback does not disclose answers before the student acts; Finnish (selkosuomi) readable.
+- Scope: changes since the previous passed version (git diff), not a re-read of unchanged text.
+- Three changed figures rendered from source: arrows start at the body they act on, directions right, labels legible, colour backed by labels.
+- Simulation run at 600 px with repelling and attracting charges: arrows start in their own sphere, attracting arrows do not cover each other or the other sphere, a shortened arrow has a break mark.
+- Howto "Nuolet alkavat palloista." matches the simulation and is plain Finnish.
+- Not checked: the simulation at phone width (packet captures predate the change).

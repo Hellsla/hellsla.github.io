@@ -1,5 +1,5 @@
 {
-  "intro": "Neljä tehtävää kokoaa moduulin: pariston mittauksen, virtapiirin, sähkökentän ja kondensaattorin. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi.",
+  "intro": "Neljä tehtävää kokoaa moduulin: pariston mittauksen, virtapiirin, sähkökentän ja kondensaattorin. Jokaisessa päätät itse, mitkä mallit tilanteeseen sopivat, ja perustelet valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy6-s1",
@@ -96,7 +96,7 @@
               "name": "osuus",
               "value": 13,
               "unit": "%",
-              "tolerance": 0.05
+              "tolerance": 0.08
             }
           ],
           "criteria": [
@@ -248,7 +248,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Rinnankytketyt lamput eivät ole täysin toisistaan riippumattomia, kun kaapelilla on resistanssi: jos kaapelin resistanssi olisi nolla, lampun A kirkkaus ei muuttuisi."
+              "detail": "Lamppu A kirkastuu, virta pienenee ja kaapeli lämpenee vähemmän, koska kaapelin jännitehäviö pienenee."
             }
           ]
         },
@@ -375,7 +375,7 @@
           "id": "c",
           "kind": "word",
           "points": 4,
-          "text": "Mittauksessa pisaroiden osumanopeudeksi saadaan noin $5{,}0\\,\\text{m/s}$. Selitä, miksi mitattu nopeus poikkeaa b-kohdan tuloksesta, ja päättele, minne sähkökentän tekemä työ jää.",
+          "text": "Mittauksessa pisaroiden osumanopeudeksi saadaan noin $5{,}0\\,\\text{m/s}$. Selitä, miksi mitattu nopeus poikkeaa b-kohdan tuloksesta. Laske, kuinka suuri osa sähkökentän tekemästä työstä muuttuu liike-energiaksi, ja päättele, minne loput siirtyy.",
           "criteria": [
             {
               "text": "Kirjoitin, että b-kohdan malli jätti ilmanvastuksen pois ja että ilmanvastus kasvaa nopeuden mukana, kunnes se on likimain yhtä suuri kuin sähkövoima.",
@@ -523,7 +523,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "Kuinka suuri on kondensaattorista salaman aikana kulkenut keskimääräinen virta?",
+          "text": "Kuinka suuri on kondensaattorista salaman aikana kulkenut keskimääräinen virta? Vertaa tulosta virtaan, jonka pieni paristo voi antaa.",
           "answer": {
             "value": 26.4,
             "unit": "A",

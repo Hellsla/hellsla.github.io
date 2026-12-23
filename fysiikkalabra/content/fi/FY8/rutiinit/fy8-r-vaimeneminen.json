@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Gammasäteilyn vaimeneminen",
+ "variantit": {
+  "taajuus": {
+   "tilanne": {
+    "mittaus": "Gammalähteen ja GM-putken väliin lisätään tuntemattoman aineen levyjä. Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona. Käsittele kuvasta luettuja arvoja tarkkoina. Levyjen kokonaispaksuus on $d={{d}}\\,\\text{mm}$. Vastauksen yksikkö $\\text{min}^{-1}$ tarkoittaa pulsseja minuutissa.",
+    "koulu": "Fysiikan työssä opiskelija lisää gammalähteen ja GM-putken väliin tuntemattoman aineen levyjä. Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona. Käsittele kuvasta luettuja arvoja tarkkoina. Levyjen kokonaispaksuus on $d={{d}}\\,\\text{mm}$. Vastauksen yksikkö $\\text{min}^{-1}$ tarkoittaa pulsseja minuutissa.",
+    "testi": "Laboratoriossa testataan tuntemattoman aineen levyjen kykyä vaimentaa gammasäteilyä. Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona. Käsittele kuvasta luettuja arvoja tarkkoina. Levyjen kokonaispaksuus on $d={{d}}\\,\\text{mm}$. Vastauksen yksikkö $\\text{min}^{-1}$ tarkoittaa pulsseja minuutissa."
+   },
+   "kysymys": "Mikä on nettopulssitaajuus levyjen takana?",
+   "kuva_alt": "Kuvaaja: gammasäteilyn nettopulssitaajuus (pulssia/min) tuntemattoman aineen levyjen kokonaispaksuuden d (mm) funktiona. Käyrä on 800 paksuudella 0 mm, 400 paksuudella 12 mm, 200 paksuudella 24 mm, 100 paksuudella 36 mm ja 50 paksuudella 48 mm.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\text{mm}$ ja kuvaaja. Kysytty: nettopulssitaajuus $I$ yksikössä $\\text{min}^{-1}$.",
+    "**Periaate.** Jokainen puoliintumispaksuuden verran ainetta puolittaa säteilyn. Nettopulssitaajuus on verrannollinen intensiteettiin, joten sille pätee sama laki. **Kuvaajan lukeminen:** ilman levyjä nettopulssitaajuus on $I_0=800\\,\\text{pulssia/min}$. Puolet siitä, $400\\,\\text{pulssia/min}$, on kohdassa $12\\,\\text{mm}$, joten $d_{1/2}=12\\,\\text{mm}$.",
+    "**Kaava.** $I=I_0\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}$",
+    "**Muunnokset.** Ei tarvita: $d$ ja $d_{1/2}$ ovat molemmat millimetreinä, joten niiden suhde on paljas luku.",
+    "**Sijoitus.** $\\begin{aligned}I&=800\\,\\text{min}^{-1}\\\\&\\quad\\cdot\\left(\\tfrac{1}{2}\\right)^{ {{d}}\\,\\text{mm}/12\\,\\text{mm}}\\end{aligned}$",
+    "**Vastaus.** $I\\approx{{a}}\\,\\text{min}^{-1}$ eli pulssia minuutissa. Paksuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.",
+    "**Järkevyys.** Paksuus on suurempi kuin $d_{1/2}=12\\,\\text{mm}$, joten pulssitaajuuden pitää olla alle $400\\,\\text{min}^{-1}$."
+   ]
+  },
+  "paksuus": {
+   "tilanne": {
+    "mittaus": "Gammalähteen ja GM-putken väliin lisätään tuntemattoman aineen levyjä. Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona. Käsittele kuvasta luettuja arvoja tarkkoina. Nettopulssitaajuudesta halutaan jäävän $ {{p}}\\,\\%$ alkuperäisestä.",
+    "koulu": "Fysiikan työssä opiskelija lisää gammalähteen ja GM-putken väliin tuntemattoman aineen levyjä. Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona. Käsittele kuvasta luettuja arvoja tarkkoina. Nettopulssitaajuudesta halutaan jäävän $ {{p}}\\,\\%$ alkuperäisestä.",
+    "testi": "Laboratoriossa testataan tuntemattoman aineen levyjen kykyä vaimentaa gammasäteilyä. Kuvassa on nettopulssitaajuus, josta taustasäteily on vähennetty, levyjen kokonaispaksuuden $d$ funktiona. Käsittele kuvasta luettuja arvoja tarkkoina. Nettopulssitaajuudesta halutaan jäävän $ {{p}}\\,\\%$ alkuperäisestä."
+   },
+   "kysymys": "Kuinka paksu levykerroksen pitää olla millimetreinä?",
+   "kuva_alt": "Kuvaaja: gammasäteilyn nettopulssitaajuus (pulssia/min) tuntemattoman aineen levyjen kokonaispaksuuden d (mm) funktiona. Käyrä on 800 paksuudella 0 mm, 400 paksuudella 12 mm, 200 paksuudella 24 mm, 100 paksuudella 36 mm ja 50 paksuudella 48 mm.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: läpäisevä osuus $I/I_0={{p}}\\,\\%$ ja kuvaaja. Kysytty: paksuus $d$ yksikössä $\\text{mm}$.",
+    "**Periaate.** Jokainen puoliintumispaksuuden verran ainetta puolittaa säteilyn. Paksuus saadaan vaimenemislaista logaritmin avulla. **Kuvaajan lukeminen:** ilman levyjä nettopulssitaajuus on $I_0=800\\,\\text{pulssia/min}$. Puolet siitä, $400\\,\\text{pulssia/min}$, on kohdassa $12\\,\\text{mm}$, joten $d_{1/2}=12\\,\\text{mm}$.",
+    "**Kaava.** $\\begin{aligned}I&=I_0\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}\\\\[4pt]\\ln\\dfrac{I_0}{I}&=\\dfrac{d}{d_{1/2}}\\ln 2\\\\[4pt]d&=d_{1/2}\\,\\dfrac{\\ln(I_0/I)}{\\ln 2}\\end{aligned}$",
+    "**Muunnokset.** Prosentti on sadasosa, joten $I/I_0={{p}}/100$ ja $I_0/I=100/ {{p}}$.",
+    "**Sijoitus.** $d=12\\,\\text{mm}\\cdot\\dfrac{\\ln(100/ {{p}})}{\\ln 2}$",
+    "**Vastaus.** $d\\approx{{a}}\\,\\text{mm}$. Osuudessa on kolme merkitsevää numeroa ja kuvasta luetut arvot ovat tarkkoja, joten vastauksessa on kolme merkitsevää numeroa.",
+    "**Järkevyys.** Alle puolet säteilystä pääsee läpi, joten paksuuden pitää olla yli $12\\,\\text{mm}$."
+   ]
+  }
+ },
+ "virheet": {
+  "taa-jako": "Puolittuminen toistuu: jokainen puoliintumispaksuus puolittaa säteilyn uudelleen. Siksi määrä $d/d_{1/2}$ on eksponenttina eikä jakajana.",
+  "taa-e": "Käytit potenssissa lukua $e$ ja eksponenttina $-d/d_{1/2}$. Puoliintumispaksuudella kantaluku on $\\tfrac{1}{2}$. Jos käytät lukua $e$, eksponentissa on myös $\\ln 2$.",
+  "pak-lineaarinen": "Oletit, että jokainen millimetri poistaa saman määrän säteilyä. Jokainen yhtä paksu kerros poistaa saman osuuden, joten tarvitaan logaritmi.",
+  "pak-ln2": "Unohdit jakaa luvulla $\\ln 2$. Yhtälöstä $\\ln(I_0/I)=(d/d_{1/2})\\ln 2$ saadaan $d=d_{1/2}\\ln(I_0/I)/\\ln 2$."
+ }
+}

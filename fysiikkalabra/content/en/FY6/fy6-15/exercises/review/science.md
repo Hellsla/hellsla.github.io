@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 373a33281eb720d3
+CONTENT-HASH: c62831764fc02757
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- L3-05: the answer 6.167 kΩ with 2 % tolerance also accepts 6.2 kΩ, which is past the limit; the solution explains the rounding (open since the previous report).
 
 ## Checked
-- Delta: mistake values, the wording without power factor and effective value, the symbols I_f and I_c, the slopes and the rounding of limits.
-- My own fit 0.2974 K/W; 20.50 A; 30 K at 16 A; 74 K at 25 A. The limit is rounded down to 20 A, which the answer box (20.5 A, 5 %) accepts.
-- Insulation resistance limit 6.167 kΩ, rounded down to 6.1 kΩ, inside the 2 % tolerance; currents 0.26, 1.9, 5.5, 17.0 and 41.8 mA.
-- 800 W : 230 V = 3.478 A; 19.5 A in the cable; heating power 1.48 times.
-- Answers and tolerances agree with the Finnish by script.
+- L3-05: R_e is now R_ins and R_k is R_body in the task text, table caption, column and solution, with U_ins and U_body; no old symbol is left. The task has no figure.
+- L3-05 recomputed: 0.26, 1.9, 5.5, 17.0 and 41.8 mA; limit 6167 Ω.
+- L1-07, L1-09: class III and 24 V are protective extra-low voltage, the term of the lesson; currents 1.2, 5.0, 144 and 40 mA, order unchanged.
+- L3-03: the feet are on a line away from the point of contact, so the step voltage is the difference of the two readings.

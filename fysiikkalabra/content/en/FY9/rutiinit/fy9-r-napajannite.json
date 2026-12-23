@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Terminal voltage of a battery",
+ "variantit": {
+  "nj-virta-tunnettu": {
+   "tilanne": {
+    "paristo": "A battery has a source voltage of ${{emf}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. A current of ${{i}}\\,\\text{A}$ flows in the circuit.",
+    "akku": "A car battery has a source voltage of ${{emf}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. The starter motor draws ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "Calculate the terminal voltage.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{emf}}\\,\\text{V}$, $R_\\text{s}={{rs}}\\,\\Omega$, $I={{i}}\\,\\text{A}$. Asked: the terminal voltage $U$.",
+    "**Principle.** Kirchhoff's voltage law: the source voltage equals the sum of the voltage drops across the internal and external resistances.",
+    "**Formula.** $U=E-R_\\text{s}I$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $U={{emf}}\\,\\text{V}-{{rs}}\\,\\Omega\\cdot{{i}}\\,\\text{A}$",
+    "**Answer.** $U={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{V}<{{emf}}\\,\\text{V}$. With a current the terminal voltage is below the source voltage."
+   ]
+  },
+  "nj-virta": {
+   "tilanne": {
+    "paristo": "A battery has a source voltage of ${{emf}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. A resistor of ${{rv}}\\,\\Omega$ is connected to it.",
+    "lamppu": "A lamp of ${{rv}}\\,\\Omega$ is connected to a source with a source voltage of ${{emf}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. Assume the lamp's resistance stays constant."
+   },
+   "kysymys": "Calculate the current in the circuit.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{emf}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$, $R_\\text{s}={{rs}}\\,\\Omega$. Asked: the current $I$.",
+    "**Principle.** Kirchhoff's voltage law: the source voltage equals the sum of the voltage drops across the internal and external resistances.",
+    "**Formula.** $E=R_\\text{s}I+RI$, so $I=\\dfrac{E}{R+R_\\text{s}}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $I=\\dfrac{ {{emf}}\\,\\text{V} }{ {{rv}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the current is smaller than without internal resistance, because the total resistance is larger."
+   ]
+  },
+  "nj-jannite": {
+   "tilanne": {
+    "paristo": "A battery has a source voltage of ${{emf}}\\,\\text{V}$ and an internal resistance of ${{rs}}\\,\\Omega$. The external resistor has a resistance of ${{rv}}\\,\\Omega$.",
+    "koe": "In an experiment the terminal voltage of a battery is measured. The source voltage is ${{emf}}\\,\\text{V}$, the internal resistance ${{rs}}\\,\\Omega$ and the external resistance ${{rv}}\\,\\Omega$."
+   },
+   "kysymys": "Calculate the terminal voltage.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{emf}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$, $R_\\text{s}={{rs}}\\,\\Omega$. Asked: the terminal voltage $U$.",
+    "**Principle.** Kirchhoff's voltage law: the source voltage equals the sum of the voltage drops across the internal and external resistances.",
+    "**Formula.** $I=E/(R+R_\\text{s})$, so $U=RI=\\dfrac{ER}{R+R_\\text{s}}$",
+    "**Conversions.** Not needed: the units are SI units.",
+    "**Substitution.** $U=\\dfrac{ {{emf}}\\,\\text{V}\\cdot{{rv}}\\,\\Omega }{ {{rv}}\\,\\Omega+{{rs}}\\,\\Omega }$",
+    "**Answer.** $U={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{V}<{{emf}}\\,\\text{V}$. Part of the source voltage is lost in the internal resistance."
+   ]
+  }
+ },
+ "virheet": {
+  "nj-etumerkki": "The voltage drop across the internal resistance is subtracted from the source voltage, not added.",
+  "nj-ilman-e": "That is the voltage drop across the internal resistance. Subtract it from the source voltage.",
+  "nj-ilman-sisainen": "The internal resistance also limits the current, so it is added to the external resistance.",
+  "nj-vain-sisainen": "The current is limited by the resistance of the whole circuit, not just the internal one.",
+  "nj-lahdejannite": "When a current flows, the terminal voltage is less than the source voltage.",
+  "nj-sisainen-osa": "That is the voltage across the internal resistance. The terminal voltage is the voltage across the external resistor."
+ }
+}

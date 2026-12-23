@@ -123,7 +123,7 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
 **Kysytty:** molempien komponenttien $(I, U)$-kuvaajat samassa koordinaatistossa ja niihin sopivat mallit
 **Kuvaaja:** Vaaka-akselilla on virta $I\ (\text{mA})$ ja pystyakselilla jännite $U\ (\text{V})$, molemmilla tasavälinen asteikko. Vastuksen ja lampun pisteet merkitään eri merkeillä tai väreillä.
 
-<svg data-fig="fy6-k2-graph" viewBox="0 0 600 460" role="img" aria-label="Kuvaaja: jännite U voltteina virran I funktiona milliampeereina. Vastuksen mittauspisteet ovat sinisiä ympyröitä origon kautta kulkevalla suoralla, joka kulkee pisteen 300 mA ja 5,4 V kautta. Lampun mittauspisteet ovat oransseja ympyröitä origosta alkavalla, ylöspäin kaartuvalla käyrällä, joka päättyy pisteeseen 300 mA ja 6,0 V. Käyrät leikkaavat noin 260 milliampeerin kohdalla. Pystysuora katkoviiva virran 189 mA kohdalla osoittaa sarjaankytkennän: vastuksen jännite 3,4 V ja lampun jännite 2,6 V, yhteensä 6,0 V." style="max-width:100%;font-size:24px">
+<svg data-fig="fy6-k2-graph" viewBox="0 0 600 460" role="img" aria-label="Kuvaaja: jännite U voltteina virran I funktiona milliampeereina. Vastuksen mittauspisteet ovat sinisiä ympyröitä origon kautta kulkevalla suoralla, joka kulkee pisteen 300 mA ja 5,4 V kautta. Lampun mittauspisteet ovat oransseja ympyröitä origosta alkavalla, ylöspäin kaartuvalla käyrällä, joka päättyy pisteeseen 300 mA ja 6,0 V. Käyrät leikkaavat noin 260 milliampeerin kohdalla. Pystysuora katkoviiva virran 190 mA kohdalla osoittaa sarjaankytkennän: vastuksen jännite 3,4 V ja lampun jännite 2,6 V, yhteensä 6,0 V." style="max-width:100%;font-size:24px">
   <line x1="144.5" y1="400" x2="144.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="198.5" y1="400" x2="198.5" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="253" y1="400" x2="253" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -177,7 +177,7 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
   <polyline points="90,400 92.5,400 95.5,400 98,399.5 101,399.5 103.5,399 106.5,399 109,398.5 111.5,398 114.5,397.5 117,397 120,396.5 122.5,395.5 125.5,395 128,394.5 130.5,393.5 133.5,392.5 136,392 139,391 141.5,390 144.5,389 147,388 149.5,387 152.5,386 155,385 158,383.5 160.5,382.5 163.5,381 166,380 168.5,378.5 171.5,377.5 174,376 177,374.5 179.5,373 182.5,371.5 185,370 187.5,368.5 190.5,366.5 193,365 196,363.5 198.5,361.5 201.5,360 204,358 206.5,356 209.5,354.5 212,352.5 215,350.5 217.5,348.5 220.5,346.5 223,344.5 225.5,342.5 228.5,340.5 231,338 234,336 236.5,334 239.5,331.5 242,329 244.5,327 247.5,324.5 250,322 253,320 255.5,317.5 258.5,315 261,312.5 263.5,310 266.5,307 269,304.5 272,302 274.5,299.5 277.5,296.5 280,294 282.5,291 285.5,288.5 288,285.5 291,282.5 293.5,279.5 296.5,276.5 299,274 301.5,271 304.5,267.5 307,264.5 310,261.5 312.5,258.5 315.5,255.5 318,252 320.5,249 323.5,245.5 326,242.5 329,239 331.5,235.5 334.5,232.5 337,229 339.5,225.5 342.5,222 345,218.5 348,215 350.5,211.5 353.5,208 356,204.5 358.5,200.5 361.5,197 364,193 367,189.5 369.5,185.5 372.5,182 375,178 377.5,174.5 380.5,170.5 383,166.5 386,162.5 388.5,158.5 391.5,154.5 394,150.5 396.5,146.5 399.5,142.5 402,138 405,134 407.5,130 410.5,125.5 413,121.5 415.5,117" fill="none" stroke="#e8590c" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="415.5" y1="145.5" x2="415.5" y2="400" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="90" y1="145.5" x2="415.5" y2="145.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <polyline points="295,400 295,117" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
+  <polyline points="296.5,400 296.5,117" fill="none" stroke="#6b7480" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="6 5"/>
   <circle cx="90" cy="400" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="120.5" cy="376.5" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
   <circle cx="149.5" cy="353" r="6.5" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
@@ -196,13 +196,13 @@ Laitteiden määrä ei ratkaise, vaan niiden yhteinen teho.
   <circle cx="415.5" cy="117" r="6.5" fill="#e8590c" stroke="#ffffff" stroke-width="2"/>
   <foreignObject x="381.5" y="65" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#1971c2">$\text{vastus}$</div></foreignObject>
   <foreignObject x="318.5" y="102.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$\text{lamppu}$</span></div></foreignObject>
-  <line x1="289" y1="239.5" x2="227" y2="239.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
-  <circle cx="295" cy="239.5" r="3" fill="#6b7480"/>
+  <line x1="290.5" y1="239.5" x2="227" y2="239.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
+  <circle cx="296.5" cy="239.5" r="3" fill="#6b7480"/>
   <foreignObject x="102" y="225" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U_R \approx 3{,}4\,\text{V}$</span></div></foreignObject>
-  <line x1="301" y1="277.5" x2="423.5" y2="277.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
-  <circle cx="295" cy="277.5" r="3" fill="#6b7480"/>
+  <line x1="302.5" y1="277.5" x2="423.5" y2="277.5" stroke="#6b7480" stroke-width="1" stroke-linecap="butt"/>
+  <circle cx="296.5" cy="277.5" r="3" fill="#6b7480"/>
   <foreignObject x="427.5" y="263" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$U_\text{L} \approx 2{,}6\,\text{V}$</span></div></foreignObject>
-  <foreignObject x="303" y="364.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$189\,\text{mA}$</span></div></foreignObject>
+  <foreignObject x="304.5" y="364.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$190\,\text{mA}$</span></div></foreignObject>
 </svg>
 
 **Mallivastaus:** Vastuksen pisteet asettuvat origon kautta kulkevalle suoralle: jännite on suoraan verrannollinen virtaan, eli vastus noudattaa Ohmin lakia. Lampun pisteisiin sovitetaan origosta alkava sileä käyrä, joka kaartuu ylöspäin: jännite kasvaa virtaa nopeammin, joten lampun resistanssi kasvaa virran kasvaessa. Pisteitä ei yhdistetä murtoviivaksi.
@@ -592,7 +592,7 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 **Kaava:** $$\begin{aligned} E - R_\text{s} I_\text{k} &= 0 \\ I_\text{k} &= \dfrac{E}{R_\text{s}} \end{aligned}$$
 **Muunnokset:** $8{,}0\,\text{m}\Omega = 0{,}0080\,\Omega$
 **Sijoitus:** $I_\text{k} = \dfrac{51{,}2\,\text{V}}{0{,}0080\,\Omega} = 6400\,\text{A}$
-**Vastaus:** Oikosulkuvirta voi olla noin $6\,\text{kA}$, noin $50$ kertaa sulakkeen nimellisvirta.
+**Vastaus:** Oikosulkuvirta voi olla noin $6{,}4\,\text{kA}$ (myös noin $6\,\text{kA}$ käy arvioksi), noin $50$ kertaa sulakkeen nimellisvirta.
 
 Sisäenergiaksi muuttuu satoja kilowatteja, enimmäkseen kennojen sisäisessä resistanssissa.
 

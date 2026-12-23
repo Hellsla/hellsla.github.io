@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 535c5d13018a9c32
+CONTENT-HASH: 8be9501ca4a91a47
 
 ## Blocking
 None.
@@ -9,4 +9,4 @@ None.
 
 ## Checked
 - Delta only (packet diff).
-- L1-05 hint points to a second graph point without the answer.
+- The cable-reel advice is clearer.

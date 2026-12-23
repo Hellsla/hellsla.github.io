@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dfa5a74c49b83866
+CONTENT-HASH: 71f9066adcb82697
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Commit 91f30cc2 only: 8 hints in 6 tasks; other packet differences belong to the base pull request and were not reviewed.
-- Each hint value traces to a plausible student slip that the hint addresses.
-- No hint states the answer; each points to a quantity, unit, step or relation to check.
-- No hint value is close to the accepted answer or collides with a different hint.
-- Finnish is understandable for upper secondary students.
+- Delta: the added graph-reading step of L1-06 follows the principle and leads to the model answer; "kaukana origosta" in the fit task is correct.

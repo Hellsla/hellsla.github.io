@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c9f93863fb448061
+CONTENT-HASH: e60b6b36a98c25ad
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- none
 
 ## Checked
-- batch delta review: howto connection options, conclusion model answer, theory paragraph and photo caption are clear and consistent.
+batch delta review: the reworded criterion names the cause and the effect clearly and matches the model answer.

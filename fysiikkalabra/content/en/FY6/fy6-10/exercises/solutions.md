@@ -241,7 +241,7 @@ The zero point is therefore beyond the charge $q_2$.
 
 ## fy6-10-L3-05
 **Given:** $m = 0.80\,\text{g}$, length of the thread $L = 0.30\,\text{m}$, angle $\theta = 10\,{}^\circ$, $g = 9.81\,\text{m/s}^2$, $$k = 8.988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$; the charges are equal
-**Find:** a) the force diagram and $F = mg\tan\theta$; b) the distance $r$ between the spheres and the charge $q$ in nanocoulombs; c) why the angle of each thread is still equal when the charge of one sphere is tripled and the angle changes
+**Find:** a) the force diagram and $F = mg\tan\theta$; b) the distance $r$ between the spheres and the charge $q$ in nanocoulombs; c) why the two threads still make equal angles with the vertical when the charge of one sphere is tripled and the angle changes
 **Principle:** The forces on a sphere are the weight $\overline{G}$ downwards, the tension $\overline{T}$ of the thread along the thread upwards towards the point of suspension, and the electric repulsive force $\overline{F}$ horizontally away from the other sphere.
 
 In equilibrium the acceleration of the sphere is zero, so the forces cancel each other: in the vertical direction $T\cos\theta = mg$ and in the horizontal direction $T\sin\theta = F$.

@@ -157,24 +157,24 @@ Warming also changes $R_\text{int}$ during the measurement (usually it makes it 
 ## fy6-s2
 
 ### a)
-**Given:** source voltage $E = 12.0\,\text{V}$, resistance of the cable $R_\text{k} = 0.80\,\Omega$, lamp A $12\,\text{V},\ 24\,\text{W}$ and lamp B $12\,\text{V},\ 12\,\text{W}$
+**Given:** source voltage $E = 12.0\,\text{V}$, resistance of the cable $R_\text{cable} = 0.80\,\Omega$, lamp A $12\,\text{V},\ 24\,\text{W}$ and lamp B $12\,\text{V},\ 12\,\text{W}$
 **Find:** the current $I$ from the battery bank when both lamps are lit
 **Principle:** A lamp is treated as a constant resistance whose value is obtained from the rated values: at the rated voltage the power is $P = \dfrac{U^2}{R}$.
 
 Lamps A and B are in parallel, so they have the same voltage, and the cable is in series with them, so the whole current flows through the cable.
 
 Then the total resistance is the sum of the resistance of the cable and the equivalent resistance of the parallel connection.
-**Formula:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_\text{A} &= \dfrac{U_\text{n}^2}{P_\text{A}} \\ R_\text{B} &= \dfrac{U_\text{n}^2}{P_\text{B}} \\ I &= I_\text{A} + I_\text{B} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} \\ E - R_\text{k} I - R_\text{par} I &= 0 \\ R &= R_\text{k} + R_\text{par} \\ E &= RI \\ I &= \dfrac{E}{R} \end{aligned}$$
+**Formula:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_\text{A} &= \dfrac{U_\text{n}^2}{P_\text{A}} \\ R_\text{B} &= \dfrac{U_\text{n}^2}{P_\text{B}} \\ I &= I_\text{A} + I_\text{B} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} \\ E - R_\text{cable} I - R_\text{par} I &= 0 \\ R &= R_\text{cable} + R_\text{par} \\ E &= RI \\ I &= \dfrac{E}{R} \end{aligned}$$
 **Conversions:** Not needed: $1\,\text{V}^2/\text{W} = 1\,\Omega$.
 **Substitution:** $R_\text{A} = \dfrac{(12\,\text{V})^2}{24\,\text{W}} = 6.0\,\Omega$ and $R_\text{B} = \dfrac{(12\,\text{V})^2}{12\,\text{W}} = 12\,\Omega$. Parallel connection: $\dfrac{1}{R_\text{par}} = \dfrac{1}{6.0\,\Omega} + \dfrac{1}{12\,\Omega} = \dfrac{3}{12\,\Omega}$, so $R_\text{par} = 4.0\,\Omega$. The total resistance is $R = 0.80\,\Omega + 4.0\,\Omega = 4.8\,\Omega$ and the current $I = \dfrac{12.0\,\text{V}}{4.8\,\Omega} = 2.5\,\text{A}$.
 **Answer:** $I = 2.5\,\text{A}$, two significant figures as in the initial data.
 **Reasonableness:** If the lamps got the rated voltage, their currents would be $2.0\,\text{A}$ and $1.0\,\text{A}$, a total of $3.0\,\text{A}$. The cable takes part of the voltage, so the current is smaller than this. The current is also below the limits of the fuse, $3.15\,\text{A}$, and of the cable, $4.0\,\text{A}$.
 
 ### b)
-**Given:** $E = 12.0\,\text{V}$, $R_\text{k} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$ and the current of part a, $I = 2.5\,\text{A}$
+**Given:** $E = 12.0\,\text{V}$, $R_\text{cable} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$ and the current of part a, $I = 2.5\,\text{A}$
 **Find:** the actual power $P_\text{A}$ of lamp A and its comparison with the rated power $24\,\text{W}$
-**Principle:** According to the loop rule the voltage of the battery bank is divided between the voltage drop in the cable and the voltage of the lamps: $E - R_\text{k} I - U_\text{L} = 0$. The voltage of the lamps is therefore lower than the rated voltage, and the power is calculated from this actual voltage.
-**Formula:** $$\begin{aligned} E - R_\text{k} I - U_\text{L} &= 0 \\ U_\text{L} &= E - R_\text{k} I \\ P_\text{A} &= U_\text{L} I_\text{A} \\ I_\text{A} &= \dfrac{U_\text{L}}{R_\text{A}} \\ P_\text{A} &= \dfrac{U_\text{L}^2}{R_\text{A}} \end{aligned}$$
+**Principle:** According to the loop rule the voltage of the battery bank is divided between the voltage drop in the cable and the voltage of the lamps: $E - R_\text{cable} I - U_\text{L} = 0$. The voltage of the lamps is therefore lower than the rated voltage, and the power is calculated from this actual voltage.
+**Formula:** $$\begin{aligned} E - R_\text{cable} I - U_\text{L} &= 0 \\ U_\text{L} &= E - R_\text{cable} I \\ P_\text{A} &= U_\text{L} I_\text{A} \\ I_\text{A} &= \dfrac{U_\text{L}}{R_\text{A}} \\ P_\text{A} &= \dfrac{U_\text{L}^2}{R_\text{A}} \end{aligned}$$
 **Conversions:** Not needed.
 **Substitution:** $$\begin{aligned} U_\text{L} &= 12.0\,\text{V} - 0.80\,\Omega \cdot 2.5\,\text{A} \\ &= 12.0\,\text{V} - 2.0\,\text{V} \\ &= 10.0\,\text{V} \end{aligned}$$ and $P_\text{A} = \dfrac{(10.0\,\text{V})^2}{6.0\,\Omega} = 16.7\,\text{W}$
 **Answer:** $P_\text{A} \approx 17\,\text{W}$, about $70\,\%$ of the rated $24\,\text{W}$, two significant figures as in the initial data ($0.80\,\Omega$, $24\,\text{W}$, $12\,\text{V}$).
@@ -189,15 +189,15 @@ The sum $$\begin{aligned} &16.7\,\text{W} + 8.3\,\text{W} + 5.0\,\text{W} \\ &= 
 
 *Brightness.* The smaller current reduces the voltage drop in the cable: $0.80\,\Omega \cdot 1.76\,\text{A} \approx 1.4\,\text{V}$, previously $2.0\,\text{V}$. A larger voltage $U_\text{A} \approx 10.6\,\text{V}$ is therefore left for lamp A, and its power is $\dfrac{(10.6\,\text{V})^2}{6.0\,\Omega} \approx 18.7\,\text{W}$, previously $16.7\,\text{W}$. So lamp A shines brighter, although nothing changed in its own branch.
 
-*Cable.* The power transferred to the cable as heat is $$\begin{aligned} R_\text{k} I^2 &= 0.80\,\Omega \cdot (1.76\,\text{A})^2 \\ &\approx 2.5\,\text{W} \end{aligned}$$, previously $5.0\,\text{W}$. So the cable warms up less, because the power depends on the square of the current.
+*Cable.* The power transferred to the cable as heat is $$\begin{aligned} R_\text{cable} I^2 &= 0.80\,\Omega \cdot (1.76\,\text{A})^2 \\ &\approx 2.5\,\text{W} \end{aligned}$$, previously $5.0\,\text{W}$. So the cable warms up less, because the power depends on the square of the current.
 
 *Conclusion.* Lamps connected in parallel are independent of each other only if the voltage across them stays constant. The resistance of the cable makes the lamps slightly dependent on each other: if the resistance of the cable were zero, the brightness of lamp A would not change at all.
 
 ### d)
-**Given:** $E = 12.0\,\text{V}$, $R_\text{k} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$, $R_\text{B} = 12\,\Omega$, new lamp C $12\,\text{V},\ 36\,\text{W}$, fuse $3.15\,\text{A}$ and cable limit $4.0\,\text{A}$
-**Find:** the current $I$ from the battery bank with three lamps and the operation of the fuse
+**Given:** $E = 12.0\,\text{V}$, $R_\text{cable} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$, $R_\text{B} = 12\,\Omega$, new lamp C $12\,\text{V},\ 36\,\text{W}$, fuse $3.15\,\text{A}$ and cable limit $4.0\,\text{A}$
+**Find:** the current $I$ from the battery bank with three lamps, the operation of the fuse and the voltage of the lamps
 **Principle:** The lamps are still in parallel, so they have a common voltage and the resistances are added as reciprocals. The cable is in series with all of them. The fuse is a protective device of the circuit: it blows and breaks the circuit if the current exceeds its rated current for too long.
-**Formula:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} + \dfrac{1}{R_\text{C}} \\ E - R_\text{k} I - R_\text{par} I &= 0 \\ I &= \dfrac{E}{R_\text{k} + R_\text{par}} \end{aligned}$$
+**Formula:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} \\ &\quad + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} \\ &\quad + \dfrac{1}{R_\text{C}} \\ E - R_\text{cable} I - R_\text{par} I &= 0 \\ I &= \dfrac{E}{R_\text{cable} + R_\text{par}} \end{aligned}$$
 **Conversions:** Not needed.
 **Substitution:** $R_\text{C} = \dfrac{(12\,\text{V})^2}{36\,\text{W}} = 4.0\,\Omega$ and $\dfrac{1}{R_\text{par}} = \dfrac{1}{6.0\,\Omega} + \dfrac{1}{12\,\Omega} + \dfrac{1}{4.0\,\Omega} = \dfrac{2 + 1 + 3}{12\,\Omega} = \dfrac{1}{2.0\,\Omega}$, so $R_\text{par} = 2.0\,\Omega$. The current is $I = \dfrac{12.0\,\text{V}}{0.80\,\Omega + 2.0\,\Omega} = \dfrac{12.0\,\text{V}}{2.8\,\Omega} = 4.3\,\text{A}$.
 **Answer:** $I \approx 4.3\,\text{A}$.

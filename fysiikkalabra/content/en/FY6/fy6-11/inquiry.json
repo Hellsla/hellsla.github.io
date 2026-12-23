@@ -16,7 +16,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "An electric air purifier sucks room air into itself. At the start of the device the dust particles get an electric charge, and then the air flows between two parallel metal plates with a voltage of several kilovolts between them. The air comes out clean, and the dust stays as a grey layer on the surface of the plates, although the plates are not in the way of the airflow.",
+      "text": "An electric air purifier sucks room air into itself. At the inlet of the device the dust particles get an electric charge, and then the air flows between two parallel metal plates with a voltage of several kilovolts between them. The air comes out clean, and the dust stays as a grey layer on the surface of the plates, although the plates are not in the way of the airflow.",
       "question": "Why do the charged dust particles drift to the surface of the plates, and does the force on a particle depend on where between the plates it is?"
     },
     {

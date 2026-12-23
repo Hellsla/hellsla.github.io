@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d90ba8503841cfd0
+CONTENT-HASH: 5db94fac4923e6ad
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: the earthing sentence without "TN system", the rewritten RCD sentence (fault current returns along the protective conductor) and the mains-voltage text under the current formula are clear and consistent; approved figures in the captures read well, with labels beside colour.
+- batch delta review: "circuit" and "circuit cable" are consistent with the home-circuit usage.

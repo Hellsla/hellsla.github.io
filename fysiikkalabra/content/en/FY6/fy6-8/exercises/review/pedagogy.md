@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8cbb1f071bdd685d
+CONTENT-HASH: ad54592b9f9df0f6
 
 ## Blocking
 None.
@@ -8,7 +8,4 @@ None.
 None.
 
 ## Checked
-- Reviewed only the changes since the last passed set.
-- L3-02 task-cells: shows the reversed cell and the internal resistances, both stated in the text; the student still decides the sign of the source voltage, sums the resistances and computes. No result given.
-- English figure text and description checked from the render source (labels translated); same drawing as the Finnish capture, which was viewed.
-- Unchanged tasks and solutions not reread; the earlier PASS stands for them.
+- Delta only: "flat-pack 4.5 V battery" removes the ambiguity with a discharged battery.

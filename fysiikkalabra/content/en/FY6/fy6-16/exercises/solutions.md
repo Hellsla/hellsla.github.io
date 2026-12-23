@@ -64,7 +64,7 @@ From an ordinary socket, charging is done with a current of at most $8\,\text{A}
 ## fy6-16-L2-02
 **Given:** $U = 230\,\text{V}$, $I = 16\,\text{A}$, one phase, energy of the battery $60\,\text{kWh}$, charge level $20\,\% \to 80\,\%$, $\eta = 90\,\%$
 **Find:** charging time $t$ in hours
-**Principle:** $60\,\%$ of its energy has to be transferred to the battery. The power is constant, so the energy taken from the grid is power times time, and the fraction given by the efficiency of it is stored in the battery. The power of a single-phase station is voltage times current.
+**Principle:** $60\,\%$ of its energy has to be transferred to the battery. The power is constant, so the energy taken from the grid is power times time, and a fraction of it, given by the efficiency, is stored in the battery. The power of a single-phase station is voltage times current.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{W_\text{battery}}{W_\text{grid}} \\ W_\text{grid} &= Pt \\ P &= UI \\ W_\text{battery} &= \eta U I t \\ t &= \dfrac{W_\text{battery}}{\eta U I} \end{aligned}$$
 **Conversions:** $W_\text{battery} = (0.80 - 0.20) \cdot 60\,\text{kWh} = 36\,\text{kWh}$; $UI = 230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W} = 3.68\,\text{kW}$; $\eta = 0.90$
 **Substitution:** $t = \dfrac{36\,\text{kWh}}{0.90 \cdot 3.68\,\text{kW}} = \dfrac{36\,\text{kWh}}{3.312\,\text{kW}} = 10.87\,\text{h}$

@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 0964a76d59780623
+CONTENT-HASH: a9510720e08f817b
 
 ## Blocking
+None.
 
 ## Polish
-- curriculum.json, prior of fy6-11, "Vakiovoiman tekemä työ on $W = Fs$.": true when s is the distance in the force's direction, as the linked card says. In this chapter the force is always along the motion, so nothing goes wrong; "liikkeen suuntaisen vakiovoiman" would be exact.
+None.
 
 ## Checked
-- batch delta review: the five prerequisite lines. Coulomb force weakening with distance, 1 V = 1 J/C, ΣF = ma, balanced forces on a particle that stays at rest, and work are right for this chapter's use. No choice item is touched by the diff shown. Hash the same at the start and the end.
+- Recomputed: 5.0e4 N/C, 100 / 200 / 66.7 µN, 4.807e-19 C (3 e), 1333 m/s², electron 8.0e-15 N against the weight 8.9e-30 N.
+- The field profile was checked with my own plate model: 50 kV/m to about 7 cm, about 38–39 at the plate end, about 9 at 14 cm.
+- Field line figure (rendered with labels): 12 lines leave +Q and 12 enter −Q, mirror symmetric, no crossings, arrows from + to −; lines cut at the edge are explained.
+- Force figures after the arrow change: forces start at the body; F along E for a positive and against E for a negative charge; F and a of the electron both point to the positive plate, perpendicular to the plates.
+- The conditions of E = U : d (between the plates, far from the ends) are stated in theory, summary and exit ticket.
+- Simulation judged from its code: strips at a fixed potential, F = qE; the limits (two-dimensional, no weight) are said.

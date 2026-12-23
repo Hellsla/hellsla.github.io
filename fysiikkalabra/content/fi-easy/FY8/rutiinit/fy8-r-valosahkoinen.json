@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Valosähköinen ilmiö",
+ "variantit": {
+  "ek": {
+   "tilanne": {
+    "cesium": "Cesiumpintaan osuu säteilyä. Säteilyn aallonpituus on ${{lam}}\\,\\text{nm}$. Cesiumin irrotustyö (pienin energia, jolla elektroni irtoaa pinnasta) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "natrium": "Natriumpintaan osuu säteilyä. Säteilyn aallonpituus on ${{lam}}\\,\\text{nm}$. Natriumin irrotustyö (pienin energia, jolla elektroni irtoaa pinnasta) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "kalsium": "Kalsiumpintaan osuu säteilyä. Säteilyn aallonpituus on ${{lam}}\\,\\text{nm}$. Kalsiumin irrotustyö (pienin energia, jolla elektroni irtoaa pinnasta) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on irtoavien elektronien suurin liike-energia elektronivoltteina?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: $\\lambda={{lam}}\\,\\text{nm}$, $W={{W}}\\,\\text{eV}$ sekä vakiot $h$, $c$ ja $e$. Kysytään: $E_\\text{k,max}$.",
+    "**Periaate.** Yksi fotoni antaa energiansa yhdelle elektronille. Osa energiasta eli irrotustyö irrottaa elektronin. Loput on elektronin liike-energiaa.",
+    "**Kaava.** $hf=W+E_\\text{k,max}$ ja $f=c/\\lambda$. Siis $E_\\text{k,max}=\\dfrac{hc}{\\lambda}-W$.",
+    "**Yksikönmuunnokset.** $hc=6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1{,}986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Elektronivoltteina $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, koska $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Sijoitus.** $E_\\text{k,max}=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}-{{W}}\\,\\text{eV}$",
+    "**Vastaus.** $E_\\text{k,max}\\approx{{a}}\\,\\text{eV}$. Tulos on kahden energian erotus. Siksi se annetaan sadasosan tarkkuudella, samoin kuin irrotustyö.",
+    "**Järkevyys.** Liike-energia on positiivinen, joten elektroneja irtoaa. Se on pienempi kuin fotonin energia, koska osa energiasta kuluu irrotustyöhön."
+   ]
+  },
+  "us": {
+   "tilanne": {
+    "kalium": "Kaliumpintaan osuu säteilyä. Säteilyn aallonpituus on ${{lam}}\\,\\text{nm}$. Kaliumin irrotustyö (pienin energia, jolla elektroni irtoaa pinnasta) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "magnesium": "Magnesiumpintaan osuu säteilyä. Säteilyn aallonpituus on ${{lam}}\\,\\text{nm}$. Magnesiumin irrotustyö (pienin energia, jolla elektroni irtoaa pinnasta) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "sinkki": "Sinkkipintaan osuu säteilyä. Säteilyn aallonpituus on ${{lam}}\\,\\text{nm}$. Sinkin irrotustyö (pienin energia, jolla elektroni irtoaa pinnasta) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on estojännite (jännite, joka pysäyttää nopeimmatkin elektronit)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: $\\lambda={{lam}}\\,\\text{nm}$, $W={{W}}\\,\\text{eV}$ sekä vakiot $h$, $c$ ja $e$. Kysytään: estojännite $U_\\text{s}$.",
+    "**Periaate.** Yksi fotoni antaa energiansa yhdelle elektronille. Irrotustyön jälkeen jäävä osa on liike-energiaa. Estojännite tekee elektroniin työn, joka on yhtä suuri kuin suurin liike-energia.",
+    "**Kaava.** $eU_\\text{s}=\\dfrac{hc}{\\lambda}-W$. Siis $U_\\text{s}=\\dfrac{hc}{\\lambda e}-\\dfrac{W}{e}$.",
+    "**Yksikönmuunnokset.** $hc=6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1{,}986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Kun jaetaan alkeisvarauksella, saadaan $\\dfrac{hc}{e}\\approx1240\\,\\text{V}\\cdot\\text{nm}$ ja $\\dfrac{W}{e}={{W}}\\,\\text{V}$.",
+    "**Sijoitus.** $U_\\text{s}=\\dfrac{1240\\,\\text{V}\\cdot\\text{nm}}{ {{lam}}\\,\\text{nm}}-{{W}}\\,\\text{V}$",
+    "**Vastaus.** $U_\\text{s}\\approx{{a}}\\,\\text{V}$. Tulos on kahden energian erotus. Siksi se annetaan sadasosan tarkkuudella, samoin kuin irrotustyö.",
+    "**Järkevyys.** Estojännite voltteina on sama luku kuin suurin liike-energia elektronivoltteina. Se on pienempi kuin fotonin energia elektronivoltteina."
+   ]
+  },
+  "raja": {
+   "tilanne": {
+    "katodi": "Valokennon katodilla (negatiivinen levy) on metallia. Valo irrottaa siitä elektroneja. Metallin irrotustyö (pienin energia, jolla elektroni irtoaa) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "levy": "Tyhjiöputkessa on metallilevy, ja sitä valaistaan. Metallin irrotustyö (pienin energia, jolla elektroni irtoaa) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "nayte": "Laboratoriossa tutkitaan puhdasta metallinäytettä. Näytettä valaistaan. Metallin irrotustyö (pienin energia, jolla elektroni irtoaa) on ${{W}}\\,\\text{eV}$. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$, $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$ ja $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Mikä on raja-aallonpituus eli pisin aallonpituus, jolla elektroneja vielä irtoaa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: $W={{W}}\\,\\text{eV}$ sekä vakiot $h$, $c$ ja $e$. Kysytään: raja-aallonpituus $\\lambda_0$.",
+    "**Periaate.** Raja-aallonpituudella fotonin energia riittää juuri irrotustyöhön. Elektronille ei jää liike-energiaa.",
+    "**Kaava.** $\\dfrac{hc}{\\lambda_0}=W$. Siis $\\lambda_0=\\dfrac{hc}{W}$.",
+    "**Yksikönmuunnokset.** $hc=6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1{,}986\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$. Elektronivoltteina $hc\\approx1240\\,\\text{eV}\\cdot\\text{nm}$, koska $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$ ja $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+    "**Sijoitus.** $\\lambda_0=\\dfrac{1240\\,\\text{eV}\\cdot\\text{nm}}{ {{W}}\\,\\text{eV}}$",
+    "**Vastaus.** $\\lambda_0\\approx{{a}}\\,\\text{nm}$. Irrotustyössä on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Järkevyys.** Suurempi irrotustyö vaatii suuremman fotonin energian eli lyhyemmän aallonpituuden. Metallien raja-aallonpituus on yleensä näkyvän valon tai ultraviolettisäteilyn alueella."
+   ]
+  }
+ },
+ "virheet": {
+  "ek-ei-irrotustyota": "Laskit fotonin energian, mutta et vähentänyt irrotustyötä. Osa energiasta kuluu elektronin irrottamiseen.",
+  "ek-lisatty": "Lisäsit irrotustyön. Irrotustyö kuluu elektronin irrottamiseen, joten se täytyy vähentää.",
+  "ek-jouleina": "Vastauksesi on jouleina. Muunna se elektronivolteiksi: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "us-ei-irrotustyota": "Et vähentänyt irrotustyötä. Vain irrotustyön jälkeen jäävä energia on liike-energiaa.",
+  "us-lisatty": "Lisäsit irrotustyön. Irrotustyö kuluu elektronin irrottamiseen, joten se täytyy vähentää.",
+  "us-jouleina": "Vastauksesi on liike-energia jouleina. Estojännite on $U_\\text{s}=E_\\text{k,max}/e$. Jaa vielä alkeisvarauksella.",
+  "raja-metreina": "Vastauksesi on metreinä. Muunna se nanometreiksi: $1\\,\\text{m}=10^{9}\\,\\text{nm}$.",
+  "raja-taajuus": "Laskit rajataajuuden terahertseinä. Kysytään aallonpituutta: $\\lambda_0=c/f_0$."
+ }
+}

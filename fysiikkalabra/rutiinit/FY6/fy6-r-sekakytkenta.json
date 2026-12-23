@@ -1,0 +1,247 @@
+{
+ "v": 1,
+ "id": "fy6-r-sekakytkenta",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-4"
+ ],
+ "taito": "sekakytkenta",
+ "siemen": 20262304,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "resistanssi",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "r1": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "r3": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "piiri",
+     "alue": {
+      "r1": [
+       "10.0",
+       "99.0"
+      ],
+      "r2": [
+       "10.0",
+       "99.0"
+      ],
+      "r3": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "r1 + r2*r3/(r2+r3)",
+    "yksikko": "Ω",
+    "sn": [
+     "r1",
+     "r2",
+     "r3"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "resistanssi-sarjassa",
+     "kaava": "r1+r2+r3"
+    },
+    {
+     "id": "resistanssi-kaanteis",
+     "kaava": "r1+1/r2+1/r3"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-sekakytkenta.png"
+  },
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "U": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "r1": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "Ω",
+     "sn": 3
+    },
+    "r3": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "piiri",
+     "alue": {
+      "U": [
+       "1.50",
+       "24.0"
+      ],
+      "r1": [
+       "10.0",
+       "99.0"
+      ],
+      "r2": [
+       "10.0",
+       "99.0"
+      ],
+      "r3": [
+       "10.0",
+       "99.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "U/(r1 + r2*r3/(r2+r3))",
+    "yksikko": "A",
+    "sn": [
+     "U",
+     "r1",
+     "r2",
+     "r3"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virta-sarjassa",
+     "kaava": "U/(r1+r2+r3)"
+    },
+    {
+     "id": "virta-vain-r1",
+     "kaava": "U/r1"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-sekakytkenta.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "r1": "15.0",
+    "r2": "33.0",
+    "r3": "47.0"
+   },
+   "vastaus": "34.4"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "r1": "10.0",
+    "r2": "10.0",
+    "r3": "99.0"
+   },
+   "vastaus": "19.1"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "r1": "99.0",
+    "r2": "99.0",
+    "r3": "10.0"
+   },
+   "vastaus": "108"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "r1": "22.0",
+    "r2": "68.0",
+    "r3": "56.0"
+   },
+   "vastaus": "52.7"
+  },
+  {
+   "variantti": "resistanssi",
+   "syote": {
+    "r1": "10.0",
+    "r2": "10.0",
+    "r3": "10.0"
+   },
+   "vastaus": "15.0"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "12.0",
+    "r1": "15.0",
+    "r2": "33.0",
+    "r3": "47.0"
+   },
+   "vastaus": "0.349"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "1.50",
+    "r1": "99.0",
+    "r2": "99.0",
+    "r3": "99.0"
+   },
+   "vastaus": "0.0101"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "24.0",
+    "r1": "10.0",
+    "r2": "10.0",
+    "r3": "10.0"
+   },
+   "vastaus": "1.60"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "9.00",
+    "r1": "22.0",
+    "r2": "68.0",
+    "r3": "56.0"
+   },
+   "vastaus": "0.171"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "1.50",
+    "r1": "10.0",
+    "r2": "10.0",
+    "r3": "10.0"
+   },
+   "vastaus": "0.100"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "U": "24.0",
+    "r1": "99.0",
+    "r2": "99.0",
+    "r3": "99.0"
+   },
+   "vastaus": "0.162"
+  }
+ ]
+}

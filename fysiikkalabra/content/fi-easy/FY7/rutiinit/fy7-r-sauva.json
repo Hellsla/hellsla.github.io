@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Liikkuvan johtimen jännite",
+ "variantit": {
+  "jannite": {
+   "tilanne": {
+    "kisko": "${{l}}\\,\\text{cm}$ pitkä sauva liikkuu kiskoilla nopeudella ${{v}}\\,\\text{m/s}$ kohtisuorassa ${{B}}\\,\\text{T}$:n magneettikenttää vastaan."
+   },
+   "kysymys": "Kuinka suuri jännite sauvan päiden välille indusoituu?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{cm}$, $v={{v}}\\,\\text{m/s}$, $B={{B}}\\,\\text{T}$. Kysytty: induktiojännite $e$.",
+    "**Periaate.** Kun sauva liikkuu kentässä, sen päiden välille syntyy jännite.",
+    "**Kaava.** $e=vBl$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}$",
+    "**Vastaus.** $e={{a}}\\,\\text{V}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jännite on pieni. Se kasvaa, kun nopeus kasvaa."
+   ],
+   "kuva_alt": "Sauva liikkuu oikealle kahden kiskon päällä. Magneettikenttä osoittaa kuvaan sisään. Kiskojen välissä on mittari. Oikea viiva näyttää kiskojen välin."
+  },
+  "nopeus": {
+   "tilanne": {
+    "kisko": "Kiskoilla liukuvan ${{l}}\\,\\text{cm}$ pitkän sauvan päiden välillä mitataan jännite ${{e}}\\,\\text{V}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$ ja kenttä on kohtisuorassa sauvaa ja sen liikettä vastaan."
+   },
+   "kysymys": "Millä nopeudella sauva liikkuu?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{cm}$, $e={{e}}\\,\\text{V}$, $B={{B}}\\,\\text{T}$. Kysytty: nopeus $v$.",
+    "**Periaate.** Kun sauva liikkuu kentässä, sen päiden välille syntyy jännite.",
+    "**Kaava.** $e=vBl\\;\\Rightarrow\\; v=\\dfrac{e}{Bl}$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $v=\\dfrac{ {{e}}\\,\\text{V}}{ {{B}}\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kun jännite on suurempi, myös nopeus on suurempi."
+   ],
+   "kuva_alt": "Sauva liikkuu oikealle kahden kiskon päällä. Magneettikenttä osoittaa kuvaan sisään. Kiskojen välissä on mittari. Oikea viiva näyttää kiskojen välin."
+  }
+ },
+ "virheet": {
+  "jannite-cm": "Muunna sauvan pituus metreiksi ennen sijoitusta.",
+  "nopeus-cm": "Muunna sauvan pituus metreiksi ennen sijoitusta."
+ }
+}

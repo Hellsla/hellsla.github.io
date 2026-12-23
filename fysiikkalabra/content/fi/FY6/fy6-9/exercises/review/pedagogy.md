@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 803e4970097e675c
+CONTENT-HASH: 578d80c530218454
 
 ## Blocking
 (none)
@@ -8,5 +8,4 @@ CONTENT-HASH: 803e4970097e675c
 (none)
 
 ## Checked
-- L2-06 hint now says ”oppilas” as the task does (previous Polish closed).
-- The teacher-approved solutions text was not re-judged.
+- Delta: the sentence on charging a cold battery is now clear and makes no unsupported claim.

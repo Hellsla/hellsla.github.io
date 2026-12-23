@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5d4486bce82a7cf5
+CONTENT-HASH: 3a5271448f133ab4
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- Every new wrong-answer value recomputed from its task; each hint points at the error without giving the answer.
-- 10-6 wording on the 10^-9 N choice is now correct.
+- Delta only: L3-05 c) is now a clear question and matches the solution's Find line.

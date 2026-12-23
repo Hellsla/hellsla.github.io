@@ -1,0 +1,87 @@
+{
+ "v": 1,
+ "nimi": "Kaasun tekemä työ",
+ "variantit": {
+  "tyo-j": {
+   "tilanne": {
+    "ilmapallo": "Ilmapallo paisuu vakiopaineessa $ {{p}}\\,\\text{kPa}$, ja sen tilavuus kasvaa $ {{dV}}\\,\\text{L}$.",
+    "manta": "Sylinterissä oleva kaasu laajenee vakiopaineessa $ {{p}}\\,\\text{kPa}$ ja työntää mäntää. Kaasun tilavuus kasvaa $ {{dV}}\\,\\text{L}$.",
+    "sylinteri": "Kuumentunut kaasu laajenee männän takana vakiopaineessa $ {{p}}\\,\\text{kPa}$. Tilavuus kasvaa $ {{dV}}\\,\\text{L}$."
+   },
+   "kysymys": "Laske laajenevan kaasun tekemä työ yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $p={{p}}\\,\\text{kPa}$, $\\Delta V={{dV}}\\,\\text{L}$. Kysytty: kaasun tekemä työ $W$ yksikössä $\\text{J}$.",
+    "**Periaate.** Kun kaasu laajenee vakiopaineessa, se tekee työtä ympäristöön; työ on paineen ja tilavuuden muutoksen tulo.",
+    "**Kaava.** $W=p\\Delta V$",
+    "**Muunnokset.** Paine on kilopascaleina ja tilavuuden muutos litroina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ ja $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$ ja $\\Delta V={{dV}}\\cdot0{,}001\\,\\text{m}^{3}$.",
+    "**Laskeminen.** $W={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{dV}}\\cdot0{,}001\\,\\text{m}^{3}$",
+    "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $W/p={{a}}\\,\\text{J}/({{p}}\\cdot1000\\,\\text{Pa})\\approx{{dV}}\\cdot0{,}001\\,\\text{m}^{3}$. Kun $1\\,\\text{kPa}\\cdot1\\,\\text{L}=1\\,\\text{J}$, työ on kymmeniä tai satoja joulea, kun paine on satoja kilopascaleja ja tilavuus kasvaa alle litran tai muutaman litran."
+   ]
+  },
+  "tyo-kj": {
+   "tilanne": {
+    "hoyry": "Höyrykoneen sylinterissä höyry laajenee vakiopaineessa $ {{p}}\\,\\text{kPa}$. Höyryn tilavuus kasvaa $ {{dV}}\\,\\text{m}^{3}$.",
+    "kuumailma": "Suuren ilmapussin ilma laajenee ilmanpaineessa $ {{p}}\\,\\text{kPa}$, ja sen tilavuus kasvaa $ {{dV}}\\,\\text{m}^{3}$.",
+    "astia": "Kaasu laajenee männällä suljetussa astiassa vakiopaineessa $ {{p}}\\,\\text{kPa}$. Tilavuus kasvaa $ {{dV}}\\,\\text{m}^{3}$."
+   },
+   "kysymys": "Laske laajenevan kaasun tekemä työ yksikössä $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $p={{p}}\\,\\text{kPa}$, $\\Delta V={{dV}}\\,\\text{m}^{3}$. Kysytty: kaasun tekemä työ $W$ yksikössä $\\text{kJ}$.",
+    "**Periaate.** Kun kaasu laajenee vakiopaineessa, se tekee työtä ympäristöön; työ on paineen ja tilavuuden muutoksen tulo.",
+    "**Kaava.** $W=p\\Delta V$",
+    "**Muunnokset.** Paine on kilopascaleina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$. Työ tulee jouleina, ja $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+    "**Laskeminen.** $W={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{dV}}\\,\\text{m}^{3}$ jouleina; kilojouleina tulos on tämän tuhannesosa.",
+    "**Vastaus.** $W={{a}}\\,\\text{kJ}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $W/\\Delta V={{a}}\\cdot1000\\,\\text{J}/({{dV}}\\,\\text{m}^{3})\\approx{{p}}\\cdot1000\\,\\text{Pa}$. Kilopascalin ja kuutiometrin tulo on kilojoule, joten suuruusluokka täsmää."
+   ]
+  },
+  "tyo-cm3": {
+   "tilanne": {
+    "ruisku": "Ruiskussa oleva kaasu laajenee vakiopaineessa $ {{p}}\\,\\text{kPa}$ ja työntää mäntää. Tilavuus kasvaa $ {{dV}}\\,\\text{cm}^{3}$.",
+    "manta": "Kaasu laajenee vakiopaineessa $ {{p}}\\,\\text{kPa}$ ja työntää mäntää. Kaasun tilavuus kasvaa $ {{dV}}\\,\\text{cm}^{3}$.",
+    "moottori": "Pienmoottorin sylinterissä kaasu laajenee vakiopaineessa $ {{p}}\\,\\text{kPa}$. Tilavuus kasvaa $ {{dV}}\\,\\text{cm}^{3}$."
+   },
+   "kysymys": "Laske laajenevan kaasun tekemä työ yksikössä $\\text{J}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $p={{p}}\\,\\text{kPa}$, $\\Delta V={{dV}}\\,\\text{cm}^{3}$. Kysytty: kaasun tekemä työ $W$ yksikössä $\\text{J}$.",
+    "**Periaate.** Kun kaasu laajenee vakiopaineessa, se tekee työtä ympäristöön; työ on paineen ja tilavuuden muutoksen tulo.",
+    "**Kaava.** $W=p\\Delta V$",
+    "**Muunnokset.** Paine on kilopascaleina ja tilavuuden muutos kuutiosenttimetreinä: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ ja $1\\,\\text{cm}^{3}=10^{-6}\\,\\text{m}^{3}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$ ja $\\Delta V={{dV}}\\cdot10^{-6}\\,\\text{m}^{3}$.",
+    "**Laskeminen.** $W={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{dV}}\\cdot10^{-6}\\,\\text{m}^{3}$",
+    "**Vastaus.** $W={{a}}\\,\\text{J}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $W/p={{a}}\\,\\text{J}/({{p}}\\cdot1000\\,\\text{Pa})\\approx{{dV}}\\cdot10^{-6}\\,\\text{m}^{3}$. Kuutiosenttimetri on pieni tilavuus, joten työ on joulesta muutamaan sataan jouleen."
+   ]
+  },
+  "tyo-dv": {
+   "tilanne": {
+    "ilmapallo": "Ilmapallo paisuu vakiopaineessa $ {{p}}\\,\\text{kPa}$ ja ilma tekee työtä $ {{W}}\\,\\text{J}$.",
+    "sylinteri": "Sylinterin kaasu laajenee vakiopaineessa $ {{p}}\\,\\text{kPa}$ ja tekee työtä $ {{W}}\\,\\text{J}$.",
+    "manta": "Kaasu työntää mäntää vakiopaineessa $ {{p}}\\,\\text{kPa}$ ja tekee työtä $ {{W}}\\,\\text{J}$."
+   },
+   "kysymys": "Laske kaasun tilavuuden muutos yksikössä $\\text{L}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $W={{W}}\\,\\text{J}$, $p={{p}}\\,\\text{kPa}$. Kysytty: tilavuuden muutos $\\Delta V$ yksikössä $\\text{L}$.",
+    "**Periaate.** Kun kaasu laajenee vakiopaineessa, työ on paineen ja tilavuuden muutoksen tulo; tilavuuden muutos saadaan jakamalla työ paineella.",
+    "**Kaava.** $W=p\\Delta V$, josta $\\Delta V=\\dfrac{W}{p}$.",
+    "**Muunnokset.** Paine on kilopascaleina: $1\\,\\text{kPa}=1000\\,\\text{Pa}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$. Tilavuus tulee kuutiometreinä, ja $1\\,\\text{m}^{3}=1000\\,\\text{L}$.",
+    "**Laskeminen.** $\\Delta V=\\dfrac{ {{W}}\\,\\text{J} }{ {{p}}\\cdot1000\\,\\text{Pa} }$ kuutiometreinä; litroina tulos on tämän tuhatkertainen.",
+    "**Vastaus.** $\\Delta V={{a}}\\,\\text{L}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $p\\Delta V={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{a}}\\cdot0{,}001\\,\\text{m}^{3}\\approx{{W}}\\,\\text{J}$. Tilavuuden muutos on suoraan verrannollinen työhön ja kääntäen verrannollinen paineeseen: sadan kilopascalin paineessa yksi litra tuottaa noin sata joulea."
+   ]
+  }
+ },
+ "virheet": {
+  "tyo-j-ei-litroja": "Tilavuuden muutos on vielä litroina. Muunna se kuutiometreiksi: $1\\,\\text{L}=0{,}001\\,\\text{m}^{3}$.",
+  "tyo-j-ei-kilopascaleja": "Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "tyo-j-jako": "Työ on paineen ja tilavuuden muutoksen tulo, ei osamäärä: $W=p\\Delta V$.",
+  "tyo-kj-joulina": "Tulos on jouleina. Jaa se luvulla $1000$, kun haluat kilojouleina: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+  "tyo-kj-ei-kilopascaleja": "Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$, jolloin tulos on jouleina.",
+  "tyo-kj-jako": "Työ on paineen ja tilavuuden muutoksen tulo, ei osamäärä: $W=p\\Delta V$.",
+  "tyo-cm3-ei-muunnoksia": "Tulos on yksikössä $\\text{kPa}\\cdot\\text{cm}^{3}$, ei jouleina. Muunna paine pascaleiksi ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) ja tilavuus kuutiometreiksi ($1\\,\\text{cm}^{3}=10^{-6}\\,\\text{m}^{3}$).",
+  "tyo-cm3-ei-kilopascaleja": "Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "tyo-cm3-kuutiokerroin": "Kuutiosenttimetri ei ole $0{,}01\\,\\text{m}^{3}$. Tilavuuden muunnoskerroin on kuutio: $1\\,\\text{cm}^{3}=(0{,}01\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$.",
+  "tyo-dv-ei-kilopascaleja": "Paine on vielä kilopascaleina. Muunna se pascaleiksi: $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+  "tyo-dv-ei-litroja": "Tulos on kuutiometreinä. Muunna se litroiksi: $1\\,\\text{m}^{3}=1000\\,\\text{L}$."
+ }
+}

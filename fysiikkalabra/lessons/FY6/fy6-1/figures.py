@@ -177,8 +177,8 @@ def symbolit():
             "viiva on plusnapa ja lyhyt paksu viiva miinusnapa; lamppu, ympyrä jonka sisällä on risti; vastus, suorakulmio; "
             "ampeerimittari, ympyrä jonka sisällä on A. Oikealla: avoin kytkin, jonka vipu on nostettu irti, suljettu kytkin, jonka vipu on kosketuksissa, johdin, liitoskohta pisteenä ja volttimittari, ympyrä "
             "jonka sisällä on V.")
-    f.line(306, 22, 306, 368, RULE, 1.5, "6 6")
-    rows = [62, 140, 218, 296, 344]
+    f.line(306, 22, 306, 378, RULE, 1.5, "6 6")
+    rows = [62, 140, 218, 296, 356]
     c1, c2 = 64, 362
     # column 1
     y = rows[0]; wire(f, [(c1 - 44, y), (c1 + 44, y)]); cell(f, c1, y, vertical=False, plus_first=True)
@@ -191,7 +191,7 @@ def symbolit():
     y = rows[0]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); switch(f, c2 - 26, c2 + 26, y); f.tex(416, y, r"\text{avoin kytkin}", "start")
     y = rows[1]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); switch(f, c2 - 26, c2 + 26, y, closed=True); f.tex(416, y, r"\text{suljettu kytkin}", "start")
     y = rows[2]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); f.tex(416, y, r"\text{johdin}", "start")
-    y = rows[3]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); wire(f, [(c2, y), (c2, y + 34)]); node(f, c2, y); f.tex(416, y, r"\text{liitoskohta}", "start")
+    y = rows[3]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); wire(f, [(c2, y), (c2, y + 22)]); node(f, c2, y); f.tex(416, y, r"\text{liitoskohta}", "start")
     y = rows[4]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); meter(f, c2, y, r"\text{V}"); f.tex(416, y, r"\text{volttimittari}", "start")
     return f.svg()
 
@@ -248,6 +248,7 @@ def jannite():
             "valoa ja lämpöä. Ylhäällä johto kulkee pariston plusnavasta lampun kylkeen, alhaalla johto palaa lampun kannasta pariston "
             "pohjaan, ja violetti nuoli näyttää, että sama varaus kiertää takaisin paristoon. Kaavakuva.")
     # the loop: + up and over to the lamp's side contact, the lamp's base back to the cell's bottom
+    f.circle(468, 120, 60, grad(f, "fy61-jannite-glow", HEAT_LIGHT, SAND_LIGHT))
     copper_wire(f, [(132, 56), (132, 26), (566, 26), (566, 161), (486, 161)], 7)
     copper_wire(f, [(132, 150), (132, 262), (468, 262), (468, 170)], 7)
     # the cell, standing
@@ -262,7 +263,6 @@ def jannite():
     f.tex(294, 74, r"1{,}5\,\text{J}\ \text{/}\ 1\,\text{C}", "middle", w=150)
     f.tex(294, 166, r"\text{energia}", "middle", HEAT)
     # the lamp with light rays
-    f.circle(468, 120, 60, grad(f, "fy61-jannite-glow", HEAT_LIGHT, SAND_LIGHT))
     f.circle(468, 120, 32, GLASS, INK, 2.5)
     f.path("M459,148 L459,120 L464,112 L468,120 L472,112 L477,120 L477,148", "none", HEAT, 2.2)
     f.rect(450, 148, 36, 26, IRON, INK, 2.5, rx=3)
@@ -344,12 +344,12 @@ def _choice(fid, label, kind):
 
 def valinta_a():
     return _choice("fy61-va", "Kytkentäkaavio. Vasemmassa reunassa paristo. Yläreunassa kaksi lampun merkkiä, ympyrät joissa on risti, peräkkäin. "
-                   "Alareunassa avoin kytkin. Kaikki ovat samassa suljetussa silmukassa.", "ok")
+                   "Alareunassa avoin kytkin. Kaikki ovat samassa silmukassa.", "ok")
 
 
 def valinta_b():
     return _choice("fy61-vb", "Kytkentäkaavio. Vasemmassa reunassa paristo. Yläreunassa kaksi suorakulmiota peräkkäin. Alareunassa avoin "
-                   "kytkin. Kaikki ovat samassa suljetussa silmukassa.", "resistors")
+                   "kytkin. Kaikki ovat samassa silmukassa.", "resistors")
 
 
 def valinta_c():

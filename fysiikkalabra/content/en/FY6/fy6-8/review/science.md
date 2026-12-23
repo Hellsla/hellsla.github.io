@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f4452f24826febe6
+CONTENT-HASH: b42a9c6df1619be7
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: E as electromotive force (volts) kept apart from energy (joules); of E joules per coulomb R_s·I joules become internal energy and U joules reach the external circuit. Right, and consistent with U = E − R_s·I.
+- batch delta review: each charge passes through only one of the parallel batteries, so the potential rises are not added; the settings named in experiments 1 and 3 fit the varied load resistance.

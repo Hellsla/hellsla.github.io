@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5a0e5222750f2835
+CONTENT-HASH: c434f7c11e431b55
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: prerequisites: 1 V = 1 J/C, ΣF = ma, forces cancel at rest, W = Fs for a constant force. Right, same as the Finnish.
+- batch delta review: the dust is charged at the inlet, before the plates; the order of events is right.

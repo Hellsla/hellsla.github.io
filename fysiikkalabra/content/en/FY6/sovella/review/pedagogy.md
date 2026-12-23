@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 62888764831fc4c0
+CONTENT-HASH: 650648c0d21ff1a5
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- tasks.json fy6-s2 d: the task asks whether the protection works, but neither solution nor rubric says outright that the fuse does not reliably protect the cable against this overload. State it: "So the fuse does not reliably protect the cable here."
-- solutions.md fy6-s3 a: the pointer "(part c)" tells the student what c is about before doing it; drop it.
-- fy6-s1 (task text and d solution): the drift-velocity aside serves no part and lengthens a long stem; delete it.
-- Coverage: drawing a graph from data is thin (only fy6-s1 a, 2 points); a second graph part would close it.
+None.
 
 ## Checked
-- Delta only (commit ca2e056400): the s4 substitution line break leaves the values and result unchanged.
+- Delta only (commit cd07a27652): R_cable replaces R_k in text, rubric, figure label and solution consistently; wording edits do not change the demand of any task.

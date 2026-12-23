@@ -68,7 +68,7 @@
         },
         {
           "text": "Hintaa, koska sähköyhtiö laskuttaa sähkön tunnin jaksoissa kerrallaan.",
-          "feedback": "Kilowattitunti on fysikaalinen suure, ei raha. Hinta lasketaan kertomalla kulutettu energia hinnalla, joka on esimerkiksi $15\\,\\text{snt/kWh}$."
+          "feedback": "Kilowattitunti on energian yksikkö, ei rahan. Hinta lasketaan kertomalla kulutettu energia hinnalla, joka on esimerkiksi $15\\,\\text{snt/kWh}$."
         }
       ]
     },
@@ -92,7 +92,7 @@
       "unit": "h",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 40, "feedback": "Tarkista opiskelijan kaava yksiköillä: antaako energia kertaa teho ajan?"}
+        {"value": 40, "feedback": "Tarkista oppilaan kaava yksiköillä: antaako energia kertaa teho ajan?"}
       ]
     },
     {

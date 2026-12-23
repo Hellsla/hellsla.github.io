@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 66428efe918f4766
+CONTENT-HASH: 21117fe55ebdda92
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:171 — ”eli on keskimäärin $3{,}8\,\text{V}$” reads as if the mean followed from the end values alone — ”ja on latauksen aikana keskimäärin $3{,}8\,\text{V}$”.
+(none)
 
 ## Checked
-- batch delta review: the added sentence on the battery's source voltage (3,40 to 4,20 V, mean 3,8 V) makes the 84 % traceable to the figure; approved texts, figures and formula names not re-judged.
+batch delta review: the reworded intro question of experiment 3 is plain and discloses nothing.

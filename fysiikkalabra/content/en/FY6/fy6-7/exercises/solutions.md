@@ -193,7 +193,7 @@ c) $9.0\,\text{€}$.
 The slope of the line is the average power. The energy of a year is obtained by multiplying the average power found in the measurement by the number of hours in a year.
 **Reading the graph:** The points $(12\,\text{h}; 0.43\,\text{kWh})$, $(24\,\text{h}; 0.79\,\text{kWh})$, $(36\,\text{h}; 1.24\,\text{kWh})$ and $(48\,\text{h}; 1.64\,\text{kWh})$ lie on both sides of the line by a small random scatter.
 
-The line passes through the origin, because the reading was $0.00\,\text{kWh}$ at the moment $t = 0$. It passes by the point $(48\,\text{h}; 1.64\,\text{kWh})$, so the energy read from the line at $48\,\text{h}$ is $1.64\,\text{kWh}$.
+The line passes through the origin, because the reading was $0.00\,\text{kWh}$ at the moment $t = 0$. It passes through the point $(48\,\text{h}; 1.64\,\text{kWh})$, so the energy read from the line at $48\,\text{h}$ is $1.64\,\text{kWh}$.
 **Formula:** $P_\text{avg} = \dfrac{E}{t}$ and $E_\text{year} = P_\text{avg} t_\text{year}$
 **Conversions:** $t_\text{year} = 365 \cdot 24\,\text{h} = 8760\,\text{h}$
 **Substitution:** $P_\text{avg} = \dfrac{1.64\,\text{kWh}}{48\,\text{h}} = 0.03417\,\text{kW}$ and $E_\text{year} = 0.03417\,\text{kW} \cdot 8760\,\text{h} = 299.3\,\text{kWh}$
