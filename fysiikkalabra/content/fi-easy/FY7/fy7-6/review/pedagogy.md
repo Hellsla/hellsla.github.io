@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: cb6c101e47f3301a
+CONTENT-HASH: 6c034fef8c2bf28e
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:48 — the three-step direction section has no figure of the rails, rod, field and current; add a small one beside the steps.
-- inquiry.json:49 — "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the ordering before the student commits — move it to the feedback.
+- inquiry.json:49 — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper and aluminium ordering before the student commits — move it to the feedback.
 
 ## Checked
-- Delta only: "loittoneeko" (inquiry.json feedback) and "Erinimiset" (lesson.md) are correct and resolve both earlier spelling Polish items.
-- No change of meaning, term or disclosure.
-- The rest of the lesson is as approved earlier; exercises not judged.
+- Delta only: "at ordinary speeds" added to the speed dependence of the braking force, in the brake paragraph and the summary; both places agree.
+- The qualifier reads naturally and fits the following near-standstill sentence; no new concept the student needs, nothing disclosed early.
+- Exercises not judged here.
