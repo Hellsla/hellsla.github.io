@@ -1,0 +1,149 @@
+{
+  "title": "Sähkö\u00admagneettinen induktio",
+  "calc": {"e1dPhi": "0.30*0.060**2*1000", "e1e": "80*0.30*0.060**2/0.30", "e2e": "1.6*0.35*0.60", "e2dPhi": "0.35*0.60*1.6*2.0"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 5", "fig": "kalvo/title",
+     "keys": ["Magneettivuo $\\Phi = BA$", "**Induktiolaki**: vuon muutos synnyttää jännitteen", "Liikkuva johdin $e = vBl$"],
+     "notes": "Miksi polkupyörän dynamo sytyttää lampun vain, kun pyörä pyörii? Paljasta magneetin liike ja sitten mittari. Kysy ennen mittaria, mitä se näyttää."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Käämi on kokonaan kentässä. Mitä mittari näyttää?",
+     "left": [
+       {"p": "Vauhti pysyy samana. Kenttään **tullessa** neula kääntyi oikealle.", "f": false},
+       {"fig": "kalvo/wholly", "f": false},
+       {"options": [{"fig": "kalvo/opt-same"}, {"fig": "kalvo/opt-zero", "right": true}, {"fig": "kalvo/opt-rev"}, {"fig": "kalvo/opt-max"}], "f": false},
+       {"p": "**B:** nolla. Käämin läpi kulkeva magneettivuo ei muutu."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testatkaa sitten simulaatiossa."},
+
+    {"type": "kokeile", "id": "kentta", "title": "Aja käämi kentän läpi. Milloin syntyy jännite?", "poster": "kalvo/wholly",
+     "notes": "Käynnistä. Seuraa kuvaajia: milloin jännite on nolla ja milloin ei? Vertaa ennusteeseen."},
+
+    {"type": "tilanne", "id": "faraday", "title": "Faradayn havainto (1831)", "cols": "c46",
+     "right": [{"fig": "kalvo/faraday", "f": false}],
+     "left": [
+       {"p": "Paikallaan oleva magneetti **ei** saa aikaan jännitettä, vaikka se olisi voimakas."},
+       {"p": "Liikkuva magneetti **saa**. Sisään ja ulos: neula kääntyy eri suuntiin."},
+       {"p": "Nopeampi liike ja useampi kierros: suurempi jännite."}
+     ],
+     "notes": "Sama tapahtuu, jos magneetti on paikallaan ja käämiä liikutetaan."},
+
+    {"type": "muistiinpano", "id": "induktio", "pen": true, "title": "Sähkömagneettinen induktio", "cols": "c46",
+     "left": [
+       {"p": "Käämiin indusoituu **induktiojännite**, kun kierroksen läpäisevä **magneettivuo muuttuu**.", "f": false},
+       {"p": "Ilmiö on **sähkömagneettinen induktio**."},
+       {"p": "Suljetussa piirissä jännite synnyttää **induktiovirran**."},
+       {"p": "Vuo muuttuu, kun magneetti tai käämi liikkuu, käämi kääntyy, pinta-ala muuttuu tai viereisen sähkömagneetin virta kytketään."}
+     ],
+     "right": [{"fig": "kalvo/ways", "f": false}]},
+
+    {"type": "muistiinpano", "id": "vuo", "pen": true, "title": "Magneettivuo", "cols": "c46",
+     "left": [
+       {"p": "Vuo kertoo, kuinka paljon kenttää kulkee silmukan läpi.", "f": false},
+       {"p": "Kun kenttä on **kohtisuorassa** silmukan tasoa vastaan:"},
+       {"math": "\\Phi = BA", "main": true},
+       {"symbols": [["$\\Phi$", "vuo ($\\text{Wb}$)"], ["$B$", "vuon tiheys ($\\text{T}$)"], ["$A$", "pinta-ala ($\\text{m}^2$)"]]},
+       {"math": "1\\,\\text{Wb} = 1\\,\\text{T}\\cdot\\text{m}^2"}
+     ],
+     "right": [{"fig": "kalvo/flux", "f": false}]},
+
+    {"type": "pohdi", "id": "kaanna", "title": "Kenttä pysyy vakiona. Syntyykö jännite, kun käämiä käännetään?", "cols": "c64",
+     "left": [
+       {"p": "Käämi on voimakkaassa, muuttumattomassa kentässä. Se käännetään vähitellen kentän suuntaiseksi.", "f": false},
+       {"p": "**Kyllä.** Käämin läpi kulkeva **vuo muuttuu**, vaikka kenttä ei muutu."},
+       {"p": "Paikallaan oleva käämi samassa kentässä ei saisi jännitettä."}
+     ],
+     "right": [{"fig": "kalvo/turn", "f": false}]},
+
+    {"type": "muistiinpano", "id": "laki", "pen": true, "title": "Induktiolaki", "cols": "c46",
+     "left": [
+       {"math": "e_\\text{ka} = -N\\frac{\\Delta\\Phi}{\\Delta t}", "main": true, "f": false},
+       {"symbols": [["$e_\\text{ka}$", "jännite ($\\text{V}$)"], ["$N$", "kierroksia"], ["$\\Delta\\Phi$", "muutos ($\\text{Wb}$)"], ["$\\Delta t$", "aika ($\\text{s}$)"]]},
+       {"p": "$e_\\text{ka}$ on **keskimääräinen** jännite ja $\\Delta\\Phi$ **yhden kierroksen** vuon muutos."},
+       {"p": "Kierrokset ovat sarjassa: jokainen lisää jännitettä yhtä paljon."},
+       {"p": "Suuruus: $|e_\\text{ka}| = N\\,\\dfrac{|\\Delta\\Phi|}{\\Delta t}$. Miinus kertoo suunnan."}
+     ],
+     "right": [{"fig": "kalvo/law", "f": false}],
+     "notes": "Jos vuo muuttuu tasaisesti, jännite on vakio ja merkitään $e$. Suuntaa käsitellään luvussa Lenzin laki ja pyörrevirrat."},
+
+    {"type": "muistiinpano", "id": "kuvaaja", "pen": false, "title": "Jännite on vuon kuvaajan kulmakerroin", "cols": "c46",
+     "left": [
+       {"p": "Käämi ($N = 10$) kulkee kenttäalueen läpi.", "f": false},
+       {"p": "$\\Delta\\Phi : \\Delta t$ on kuvaajan $(t, \\Phi)$ **kulmakerroin**.", "f": "e"},
+       {"p": "Vuo kasvaa: jännite on vakio."},
+       {"p": "Vuo suurimmillaan mutta vakio: jännite **nolla**."},
+       {"p": "Vuo pienenee: yhtä suuri, vastakkaismerkkinen jännite."}
+     ],
+     "right": [{"fig": "kalvo/graph", "f": false}],
+     "notes": "Kysy ennen paljastusta, millainen jännitekuvaaja on. Jännite ei riipu vuon suuruudesta vaan siitä, kuinka jyrkästi vuo muuttuu."},
+
+    {"type": "kokeile", "id": "vauhti", "title": "Kaksinkertainen vauhti. Mitä jännitteelle ja sen kestolle käy?", "poster": "kalvo/graph",
+     "notes": "Aja vauhdilla $0{,}10\\,\\text{m/s}$ ja $0{,}20\\,\\text{m/s}$; kysy ennuste ensin. Jännite kaksinkertaistuu ja kesto puolittuu. Kokeile sitten Kierroksia $5$ ja $20$."},
+
+    {"type": "esimerkki", "id": "esim1", "pen": false, "title": "Heikkenevä sähkömagneetti", "box": "Esimerkki 1", "cols": "c64",
+     "left": [
+       {"p": "Neliön muotoisessa käämissä on $80$ kierrosta, ja sen sivu on $6{,}0\\,\\text{cm}$. Kenttä on käämin akselin suuntainen.", "f": false},
+       {"p": "Magneettivuon tiheys pienenee tasaisesti arvosta $0{,}45\\,\\text{T}$ arvoon $0{,}15\\,\\text{T}$ ajassa $0{,}30\\,\\text{s}$.", "f": false},
+       {"p": "**a)** Kuinka paljon yhden kierroksen vuo muuttuu?", "f": false},
+       {"p": "**b)** Kuinka suuri induktiojännite käämiin syntyy?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "pen": true, "title": "Ratkaisu: heikkenevä sähkömagneetti", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"p": "$N = 80$, $\\ a = 0{,}060\\,\\text{m}$, $\\ B_1 = 0{,}45\\,\\text{T}$, $\\ B_2 = 0{,}15\\,\\text{T}$, $\\ \\Delta t = 0{,}30\\,\\text{s}$", "f": false},
+       {"h": "a) Kenttä kohtisuorassa kierroksia vastaan: $\\Phi = BA$"},
+       {"math": "|\\Delta\\Phi| = |B_2 - B_1|\\,a^2"},
+       {"math": "|\\Delta\\Phi| = 0{,}30\\,\\text{T} \\cdot (0{,}060\\,\\text{m})^2 \\approx {n:e1dPhi:2}\\,\\text{mWb}"},
+       {"h": "b) Induktiolaki"},
+       {"math": "|e| = N\\frac{|\\Delta\\Phi|}{\\Delta t} = \\frac{N\\,|B_2 - B_1|\\,a^2}{\\Delta t}", "main": true},
+       {"math": "|e| = \\frac{80 \\cdot 0{,}30\\,\\text{T} \\cdot (0{,}060\\,\\text{m})^2}{0{,}30\\,\\text{s}} \\approx {n:e1e:2}\\,\\text{V}"},
+       {"answer": "a) ${n:e1dPhi:2}\\,\\text{mWb}$, b) ${n:e1e:2}\\,\\text{V}$"}
+     ],
+     "right": [{"fig": "kalvo/ex1s", "f": false}],
+     "notes": "Järkevyys: yksi kierros antaisi $1{,}08\\,\\text{mWb} : 0{,}30\\,\\text{s} = 3{,}6\\,\\text{mV}$, ja $80$ kierrosta antaa $80$-kertaisen jännitteen. Kaksi merkitsevää numeroa kuten lähtöarvoissa."},
+
+    {"type": "muistiinpano", "id": "tanko", "pen": true, "title": "Liikkuva johdin: $e = vBl$", "cols": "c46",
+     "left": [
+       {"p": "Magneettinen voima siirtää tangon elektroneja toiseen päähän.", "f": "Fm"},
+       {"p": "Päiden välille syntyy sähkökenttä. Siirtyminen loppuu, kun $F_\\text{s} = F_\\text{m}$:", "f": "Es"},
+       {"math": "|q|E = |q|vB \\;\\Rightarrow\\; E = vB", "f": "Es"},
+       {"p": "Jännite on kentän ja pituuden tulo:"},
+       {"math": "e = vBl", "main": true},
+       {"p": "Nopeus, tanko ja kenttä keskenään **kohtisuorassa**."}
+     ],
+     "right": [{"fig": "kalvo/rod", "f": false}],
+     "notes": "Kysy ennen paljastusta, mihin suuntaan elektroniin kohdistuva voima osoittaa. Elektronin varaus on negatiivinen: voima on alaspäin, vaikka $\\overline{v} \\times \\overline{B}$ osoittaisi ylöspäin."},
+
+    {"type": "esimerkki", "id": "esim2", "pen": false, "title": "Tanko kiskoilla", "box": "Esimerkki 2", "cols": "c64",
+     "left": [
+       {"p": "Tanko liukuu kiskoilla vauhdilla $1{,}6\\,\\text{m/s}$. Kiskojen väli on $0{,}60\\,\\text{m}$, ja niiden tasoa vastaan kohtisuoran kentän magneettivuon tiheys on $0{,}35\\,\\text{T}$.", "f": false},
+       {"p": "**a)** Kuinka suuri jännite tangon päiden välille syntyy?", "f": false},
+       {"p": "**b)** Kuinka paljon silmukan läpi kulkeva vuo kasvaa ajassa $2{,}0\\,\\text{s}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex2", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "pen": false, "title": "Ratkaisu: tanko kiskoilla", "box": "Ratkaisu 2", "cols": "c64",
+     "left": [
+       {"p": "$v = 1{,}6\\,\\text{m/s}$, $\\ l = 0{,}60\\,\\text{m}$, $\\ B = 0{,}35\\,\\text{T}$, $\\ \\Delta t = 2{,}0\\,\\text{s}$", "f": false},
+       {"h": "a) Nopeus, tanko ja kenttä kohtisuorassa"},
+       {"math": "e = vBl", "main": true},
+       {"math": "e = 1{,}6\\,\\text{m/s} \\cdot 0{,}35\\,\\text{T} \\cdot 0{,}60\\,\\text{m} \\approx {n:e2e:2}\\,\\text{V}"},
+       {"h": "b) Pinta-ala kasvaa: $\\Delta A = l\\,v\\,\\Delta t$"},
+       {"math": "\\Delta\\Phi = B\\,\\Delta A = B\\,l\\,v\\,\\Delta t"},
+       {"math": "\\Delta\\Phi = 0{,}35\\,\\text{T} \\cdot 0{,}60\\,\\text{m} \\cdot 1{,}6\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\approx {n:e2dPhi:2}\\,\\text{Wb}"},
+       {"answer": "a) ${n:e2e:2}\\,\\text{V}$, b) ${n:e2dPhi:2}\\,\\text{Wb}$"}
+     ],
+     "right": [{"fig": "kalvo/ex2s", "f": false}],
+     "notes": "Järkevyys: induktiolaki antaa saman jännitteen, $\\Delta\\Phi : \\Delta t = 0{,}67\\,\\text{Wb} : 2{,}0\\,\\text{s} \\approx 0{,}34\\,\\text{V}$."},
+
+    {"type": "pohdi", "id": "dynamo", "title": "Miksi dynamo sytyttää lampun vain, kun pyörä pyörii?", "cols": "c46",
+     "left": [
+       {"p": "Napadynamossa ei ole paristoa eikä akkua.", "f": false},
+       {"p": "Rengasmagneetti **pyörii** navan mukana kiinteiden käämien ympäri: käämien läpi kulkeva **vuo muuttuu**."},
+       {"p": "Kun pyörä seisoo, mikään ei muutu, eikä lamppu pala."},
+       {"img": "pics/fy7/shake-flashlight.webp", "alt": "Läpinäkyvä ravistettava taskulamppu; rungon sisällä näkyy kuparinen käämi."},
+       {"p": "Ravistettavassa lampussa magneetti liukuu käämin läpi."}
+     ],
+     "right": [{"fig": "kalvo/dynamo", "f": false}]}
+  ]
+}
