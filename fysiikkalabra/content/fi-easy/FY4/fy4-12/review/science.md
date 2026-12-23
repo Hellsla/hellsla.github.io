@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 35b5947d6f55f737
+CONTENT-HASH: d7da807c5835becc
 
 ## Blocking
 
 ## Polish
-- lesson.md (paragraph on the (t,v) graph) and inquiry.json `contribution` — "Kun takana oleva lähtee hitaampana, etumatka on suurimmillaan…" lacks the summary's condition "ja tulee lopulta nopeammaksi" — repeat it; in context the car does overtake, so it is not wrong there (C).
+- lesson.md:214 and inquiry.json:3 (`contribution`) — "Kun takana oleva lähtee hitaampana, etumatka on suurimmillaan…" lacks the summary's condition "ja tulee lopulta nopeammaksi"; in context the car does become faster (C) — repeat the condition.
+- lesson.md:376 — "Kohtaamisen näkee vain (t,x)-kuvaajasta" is stricter than the theory, which finds the overtaking from equal areas in the (t,v) graph — e.g. "Viivojen leikkauspiste on kohtaaminen vain (t,x)-kuvaajassa".
+- assets/sims/fy4/fy4-12/sim.js:168 — the code comment describing the cyclist stands above `busShape` — move it to `cycleShape`.
 
 ## Checked
-- Sim change: case 5 now draws a bus (A) and a runner (B), as its text says. Drawing only: positions, velocities, meetings, simState and the adapter are unchanged. Seen at 1280 and 390 px at t = 6,0 s: x_A = 18 m, x_B = 19 m, v 6 and 4 m/s, one meeting ring; arrows and markers agree.
-- Recomputed: worked example 8,0 s, 64 m, second root −2,0 s; greatest lead 25 m at 3,0 s; same-place start 6,0 s, 36 m, 9 m.
-- Recomputed: case 1 10 s, 50 m; case 4 −10 s; case 5 1,55 s and 6,45 s; siirto 24 m/s (8,0 s, 96 m); check-2 6,0 s; the mistake values.
-- exp-3's suggested moments give leads −5, 1, 1 and −1,5 m, so both sign changes show.
-- Figures (positions, both graphs, lead options, no-meeting graph) hold the numbers of the text.
-- "Higher line = larger position" is worded as the guardrail says; one correct option per choice.
+- Simulation diff: only drawing changed (bus, runner, height of the runner's velocity arrow); `pos`, `vel`, `meetings`, `simState` and the adapter are unchanged.
+- The new lead names the bodies rightly: cases 1–4 draw a car (A) and a cyclist (B), case 5 a bus (A) and a runner (B); it agrees with the usage box and experiment 3.
+- This language's preview driven in the browser: case 1 meets at 10 s, 50 m; case 2 at 5 s, 35 m; case 3 gap 25 m at 3 s, meets at 8 s, 64 m, 16 m/s; case 4 no meeting; case 5 gap −5, 1, 1, −1.5 m at 0, 2, 6, 7 s with 0, 1, 1, 2 meetings.
+- Case 5 seen at 6 s (Finnish page, 1280 px; the drawing code is shared): positions, markers and ring agree; the bus's velocity arrow is the longer (6 against 4 m/s).
+- Recomputed with own formulas beside lesson-answers.py: 12 s, 36 m; 6.0 s, 36 m, 9 m; 8.0 s, 64 m, second root −2.0 s; −10 s; 1.55 and 6.45 s; 8.0 s, 96 m, 24 m/s; check-2 6.0 s; the mistake values.
+- Figures against the text's numbers and scales, option graphs included.
+- Worked example symbolic first; straight line and constant acceleration stated.
+- "Higher line = larger position" is worded as the guardrail asks.
+- Each choice has one correct option and right feedback; the experiments lock the case and vary only t.
+- Hash the same at the start and the end.
