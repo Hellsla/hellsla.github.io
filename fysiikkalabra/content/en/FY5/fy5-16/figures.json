@@ -15,7 +15,7 @@
  "kulkutie": "path",
  "korva": "ear",
  "kotelointi": "enclosure",
- "este, etäisyys": "barrier, distance",
+ "este, etäisyys": "wall, distance",
  "kuulonsuojain": "ear protector",
  "Kaavakuva huoneesta sivulta, ei mittakaavassa. Vasemmalla kaiutin, oikealla kuulijan pää samalla korkeudella. Suora ääni kulkee vaakasuoraan kaiuttimesta kuulijaan. Katkoviivoilla piirretyt heijastuneet äänet kulkevat katon ja lattian kautta: ne heijastuvat pinnoista heijastuslain mukaan ja saapuvat kuulijalle pidemmän matkan jälkeen eli myöhemmin kuin suora ääni.": "Schematic figure of a room from the side, not to scale. On the left a loudspeaker, on the right a listener's head at the same height. The direct sound travels horizontally from the loudspeaker to the listener. The reflected sounds, drawn with dashed lines, travel via the ceiling and the floor: they are reflected from the surfaces according to the law of reflection and reach the listener after a longer distance, that is, later than the direct sound.",
  "heijastunut ääni": "reflected sound",

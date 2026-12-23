@@ -125,7 +125,7 @@
        {"math": "q v B_2 = \\frac{m v^2}{r} \\;\\Rightarrow\\; m = \\frac{q B_2 r}{v}", "main": true},
        {"math": "m = \\frac{1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 0.350\\,\\text{T} \\cdot 0.1065\\,\\text{m}}{3.00 \\cdot 10^{5}\\,\\text{m/s}}"},
        {"math": "m = {n:c_m26:3} \\cdot 10^{-26}\\,\\text{kg} \\approx {n:c_u:3}\\,\\text{u}"},
-       {"answer": "$v = {n:c_v5:3} \\cdot 10^{5}\\,\\text{m/s}$ and $m \\approx {n:c_u:3}\\,\\text{u}$ (C-12)"}
+       {"answer": "$v = {n:c_v5:3} \\cdot 10^{5}\\,\\text{m/s}$ and $m \\approx {n:c_u:3}\\,\\text{u}$ $(\\text{C-12})$"}
      ],
      "right": [{"fig": "kalvo/carbon", "f": false}],
      "notes": "Reasonableness: a carbon-12 atom has a mass of $12\\,\\text{u}$. Carbon-14 ions would land farther away in the same fields, so they can be counted separately."},

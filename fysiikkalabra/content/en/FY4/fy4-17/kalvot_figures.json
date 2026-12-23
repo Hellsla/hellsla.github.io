@@ -1,0 +1,18 @@
+{
+ "Puukuutio kelluu vedessä levossa. Erillisessä voimakuviossa paino alas ja noste ylös, yhtä pitkinä.": "A wooden cube floats at rest in water. In a separate free-body diagram the weight points down and the buoyant force up, equally long.",
+ "Voimakuvio: vain paino alas.": "Free-body diagram: only the weight down.",
+ "Voimakuvio: paino alas ja sitä lyhyempi noste ylös.": "Free-body diagram: the weight down and a shorter buoyant force up.",
+ "Voimakuvio: paino alas ja yhtä pitkä noste ylös.": "Free-body diagram: the weight down and an equally long buoyant force up.",
+ "Voimakuvio: paino alas ja sitä pidempi noste ylös.": "Free-body diagram: the weight down and a longer buoyant force up.",
+ "Kokonaan veden alla oleva kuutio: veden painevoimat ovat sitä suurempia, mitä syvemmällä pinta on. Sivuvoimat kumoavat toisensa.": "A cube completely under water: the pressure forces of the water are greater the deeper the surface is. The forces on the sides cancel each other.",
+ "Vasemmalla alumiinikappale veden alla, oikealla samankokoinen nestemöhkäle. Voimakuvioissa noste on kummallakin yhtä suuri; möhkäleen paino on nosteen suuruinen, kappaleen paino suurempi.": "On the left an aluminium body under water, on the right a lump of liquid of the same size. In the free-body diagrams the buoyant force is the same for both; the weight of the lump equals the buoyant force, the weight of the body is greater.",
+ "kappale": "body",
+ "vesimöhkäle": "lump of water",
+ "Sama metallikuutio langassa kahdella syvyydellä. Molemmissa voimakuvioissa paino alas sekä jännitysvoima ja noste ylös, samanpituisina kuvioiden välillä.": "The same metal cube on a string at two depths. Both free-body diagrams have the weight down and the tension and the buoyant force up, with the same lengths in both diagrams.",
+ "Kolme tilannetta vedessä. Uppoava alumiinikappale: noste painoa pienempi. Kelluva puukappale: noste ja paino yhtä suuret. Nouseva puukappale kokonaan veden alla: noste painoa suurempi.": "Three situations in water. A sinking aluminium body: the buoyant force is smaller than the weight. A floating wooden body: the buoyant force and the weight are equal. A rising wooden body completely under water: the buoyant force is greater than the weight.",
+ "Puukuutio kelluu levossa: koko tilavuus V ja veden alla oleva tilavuus V syrj. Voimakuviossa paino ja noste yhtä pitkinä.": "A wooden cube floats at rest: the whole volume V and the volume under water V disp. In the free-body diagram the weight and the buoyant force are equally long.",
+ "Tilannekuva: puukuutio, jonka sivu on 10,0 senttimetriä, kelluu vedessä. Alapinnan syvyys h on kysytty.": "Situation: a wooden cube with a side of 10.0 centimetres floats in water. The depth h of the bottom surface is asked.",
+ "Voimakuvio: paino G alas ja noste F noste ylös, yhtä pitkinä.": "Free-body diagram: the weight G down and the buoyant force F buoyancy up, equally long.",
+ "Heliumpallo painuu kattoa vasten. Voimakuviossa noste ylös on yhtä suuri kuin paino ja katon tukivoima yhteensä.": "A helium balloon presses against the ceiling. In the free-body diagram the upward buoyant force equals the weight and the normal force of the ceiling together.",
+ "Kivi roikkuu langassa kokonaan veden alla levossa. Voimakuviossa jännitysvoima ja noste ylös ovat yhteensä yhtä pitkät kuin paino alas.": "A stone hangs on a string, at rest completely under water. In the free-body diagram the tension and the buoyant force upward are together as long as the weight downward."
+}

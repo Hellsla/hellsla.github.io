@@ -1,0 +1,16 @@
+{
+ "Kolme tilannetta: ihminen hississä, laskuvarjohyppääjä varjon varassa ja pulkka rinteessä.": "Three situations: a person in a lift, a skydiver under a parachute and a sled on a slope.",
+ "Pulkkamäki, jonka vasen rinne on jyrkkä ja oikea loiva. Kumpaakin rinnettä on lähdössä pulkka mäen huipulta.": "A sledding hill whose left slope is steep and right slope gentle. A sled is about to set off from the top of the hill down each slope.",
+ "jyrkkä": "steep",
+ "loiva": "gentle",
+ "Pulkkamäki: jyrkältä ja loivalta rinteeltä laskeneet pulkat pysähtyvät lipuille, jotka ovat vaakasuunnassa yhtä kaukana huipusta, etäisyydellä h jaettuna myyllä.": "Sledding hill: the sleds that went down the steep and the gentle slope stop at flags that are horizontally equally far from the top, at a distance of h divided by μ.",
+ "Ihminen seisoo vaa'alla hississä, joka liikkuu ylöspäin tasaisella nopeudella.": "A person stands on a scale in a lift that moves upwards at a constant speed.",
+ "Voimakuvio: paino G alas ja tukivoima N ylös, painoa pidempänä. Kiihtyvyys ylös on piirretty erikseen.": "Free-body diagram: the weight G down and the normal force N up, longer than the weight. The upward acceleration is drawn separately.",
+ "Kolme voimakuviota samassa mittakaavassa: kiihtyvyys nolla, tukivoima yhtä suuri kuin paino; kiihtyvyys ylös, tukivoima painoa suurempi; kiihtyvyys alas, tukivoima painoa pienempi.": "Three free-body diagrams to the same scale: acceleration zero, the normal force equal to the weight; acceleration up, the normal force greater than the weight; acceleration down, the normal force smaller than the weight.",
+ "ylös": "up",
+ "alas": "down",
+ "Vasemmalla hissi, joka nousee ja hidastaa: nopeus ylös, kiihtyvyys alas. Oikealla ihmisen voimakuvio: paino G alas ja tukivoima N ylös, painoa lyhyempänä.": "On the left a lift that moves up and slows down: velocity up, acceleration down. On the right the person's free-body diagram: the weight G down and the normal force N up, shorter than the weight.",
+ "Vasemmalla laskuvarjohyppääjä laskeutuu tasaisella nopeudella. Oikealla voimakuvio: paino G alas ja ilmanvastus F_v ylös, yhtä pitkinä.": "On the left a skydiver descends at a constant speed. On the right the free-body diagram: the weight G down and air resistance F_d up, equally long.",
+ "Pulkka ja lapsi levossa suoran rinteen ylimmässä kohdassa. Rinteen pituus 25,0 metriä ja kaltevuuskulma 20,0 astetta.": "A sled and a child at rest at the top of a straight slope. The slope is 25.0 metres long and its angle of inclination is 20.0 degrees.",
+ "Kaksi samanlaista rinnettä: toisessa pulkassa massa m, toisessa massa 2m.": "Two identical slopes: one sled has mass m, the other mass 2m."
+}

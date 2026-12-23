@@ -155,18 +155,22 @@ def english():
 
 
 def published():
-    """Only the Finnish decks are published until the teacher approves the English ones (B 810)."""
+    """Every language of the decks is published (B 879, B 914, B 928); each page is noindex and not in the sitemap."""
+    import deploy_site
     build = (ok.ROOT / "scripts/build.py").read_text(encoding="utf-8")
-    check("build: the lesson slides are written in Finnish only", re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ['SITE, lang="fi"'])
-    deck = next((p for p in ok.sources(lang="en")), None)
-    if deck is None: return
+    check("build: the lesson slides are written in every language", re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ["SITE"])
     with tempfile.TemporaryDirectory() as tmp:
-        made = ok.write(tmp, deck.parent.name, lang="fi")
-        english = [m for m in made if m.endswith("-en.html")]
-        check("Finnish only: no English deck is written", made and not english, english or made)
-        links = [f.name for f in (pathlib.Path(tmp) / ok.OUT_DIR).glob("*.html")
-                 if re.search(r'-en\.html|<html lang="en"', f.read_text(encoding="utf-8"))]
-        check("Finnish only: neither the list nor a deck links an English one", not links, links)
+        made = ok.write(tmp)
+        out = pathlib.Path(tmp)
+        english = [p for p in ok.sources(lang="en")]
+        check("every English deck is written", all(f"{ok.OUT_DIR}/{p.parent.name}-en.html" in made for p in english), len(english))
+        open_ = [f.name for f in (out / ok.OUT_DIR).glob("*.html") if '<meta name="robots" content="noindex">' not in f.read_text(encoding="utf-8")]
+        check("every page of the slides is noindex", not open_, open_[:3])
+        index = (out / ok.OUT_DIR / "index.html").read_text(encoding="utf-8")
+        check("the list links every English deck", all(f'href="{p.parent.name}-en.html"' in index for p in english))
+        (out / "index.html").write_text("<!doctype html><title>x</title><body>x</body>")
+        deploy_site.write_extras(out)
+        check("no deck of any language is in the sitemap", "kalvot" not in (out / "sitemap.xml").read_text())
 
 
 def unlisted():

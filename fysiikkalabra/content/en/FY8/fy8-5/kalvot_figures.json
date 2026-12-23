@@ -1,0 +1,17 @@
+{
+ "Pistekuva: 2p-orbitaalin paikanmittausten tulokset muodostavat kaksi lohkoa ytimen ylä- ja alapuolelle.": "Scatter plot: the results of position measurements in a 2p orbital form two lobes, above and below the nucleus.",
+ "Kaksi kuvaa samasta atomista: elektroni ympyräradalla ytimen ympärillä ja sininen pistepilvi ytimen ympärillä.": "Two pictures of the same atom: an electron on a circular orbit around the nucleus, and a blue cloud of dots around the nucleus.",
+ "rata?": "orbit?",
+ "pilvi?": "cloud?",
+ "ei mittakaavassa": "not to scale",
+ "1s-orbitaalin 90 prosentin raja on ympyrä, jonka säde on 0,14 nanometriä. Osa mittauspisteistä on rajan ulkopuolella. Läpivalaisukuva.": "The 90 percent boundary of the 1s orbital is a circle with a radius of 0.14 nanometres. Some of the measurement points are outside the boundary. See-through projection.",
+ "Periaatekuva: aivan ytimen ympärillä oleva pieni pallo ja kauempana oleva ohut pallokuori. Pallokuoreen mahtuu enemmän tilavuutta.": "Schematic figure: a small sphere right around the nucleus and a thin spherical shell farther away. The spherical shell holds more volume.",
+ "pieni pallo": "small sphere",
+ "ohut pallokuori": "thin spherical shell",
+ "Vetyatomin kolme alinta energiatasoa ja niiden orbitaalit laatikoina: kuorella 1 yksi, kuorella 2 neljä ja kuorella 3 yhdeksän orbitaalia. Ei mittakaavassa.": "The three lowest energy levels of the hydrogen atom and their orbitals as boxes: one orbital in shell 1, four in shell 2 and nine in shell 3. Not to scale.",
+ "Monen elektronin atomin orbitaalit energiajärjestyksessä: alimpana yksi 1s-orbitaali, sen yläpuolella yksi 2s-orbitaali ja ylimpänä kolme 2p-orbitaalia. Hiilen kuusi elektronia: kaksi kullakin alikuorella. Ei mittakaavassa.": "The orbitals of a many-electron atom in order of energy: lowest one 1s orbital, above it one 2s orbital and highest three 2p orbitals. The six electrons of carbon: two in each subshell. Not to scale.",
+ "Vetyatomin elektroni siirtyy 3d-tilalta 2p-tilalle ja atomi lähettää fotonin, jonka aallonpituutta kysytään. Ei mittakaavassa.": "The electron of a hydrogen atom moves from the 3d state to the 2p state and the atom emits a photon whose wavelength is asked for. Not to scale.",
+ "fotoni": "photon",
+ "Vetyatomin elektroni siirtyy 3d-tilalta 2p-tilalle ja atomi lähettää fotonin. Ei mittakaavassa.": "The electron of a hydrogen atom moves from the 3d state to the 2p state and the atom emits a photon. Not to scale.",
+ "Nopeasti pyörivä tuuletin, jonka lavat näkyvät sumeana kiekkona.": "A rapidly rotating fan whose blades look like a blurred disc."
+}

@@ -1,0 +1,400 @@
+{
+ "title": "Spectra reveal the energy levels of atoms",
+ "calc": {
+  "dE": "-0.85 - (-1.51)",
+  "lam_um": "6.626e-34*2.998e8/(dE*1.602e-19)*1e6"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · Chapter 2",
+   "fig": "kalvo/title",
+   "keys": [
+    "Continuous spectrum, **emission** and **absorption spectrum**",
+    "**Energy states** of an atom",
+    "Every element has **its own lines**"
+   ],
+   "notes": "Tell them the question of the lesson: what do the dark lines in sunlight tell us?"
+  },
+  {
+   "type": "pohdi",
+   "id": "aurinko",
+   "title": "Why are some colours missing from sunlight?",
+   "left": [
+    {
+     "p": "Narrow dark lines cross the colour band of sunlight. The picture shows three of them.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/sun-lines",
+     "f": false
+    },
+    {
+     "p": "Some of the lines are exactly where hot hydrogen gas emits bright light. The picture shows only these hydrogen lines.",
+     "f": "gas"
+    }
+   ],
+   "notes": "Collect explanations in notebooks or orally. Do not answer yet: we return to this at the end of the lesson."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "How do the wavelengths change?",
+   "left": [
+    {
+     "p": "In hot hydrogen gas, atoms move to level $n = 2$ from levels $n = 3, 4, 5$ and $6$. The energy of a state is $E_n = -\\tfrac{13.6\\,\\text{eV}}{n^2}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy8-2/opt-tasaisesti"
+      },
+      {
+       "fig": "fy8-2/opt-loivenee",
+       "right": true
+      },
+      {
+       "fig": "fy8-2/opt-nousee"
+      },
+      {
+       "fig": "fy8-2/opt-vaakasuora"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the wavelength gets shorter, and the gaps between successive lines get smaller."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. Test with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Transitions to level 2: where do the lines appear?",
+   "poster": "fy8-2/levels",
+   "notes": "Mode emission, lower level 2; change the upper level 3 → 6 and record the wavelengths."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "spektrit",
+   "title": "Three spectra",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Continuous spectrum:** a hot solid, e.g. a filament. All colours as one unbroken band."
+    },
+    {
+     "p": "**Emission spectrum:** a hot, thin gas. Separate bright lines."
+    },
+    {
+     "p": "**Absorption spectrum:** continuous light passes through a gas that is cooler than the source (it can still be hot). Dark lines."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy8-2/spectra",
+     "f": false,
+     "crop": "-11 0 603 388"
+    }
+   ],
+   "notes": "If you show a gas discharge tube: a gas discharge tube works at a high voltage and gets hot, so it is used as the teacher instructs and is not touched while it is on."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Energy states and photon energy",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The electron shell of an atom can only be in certain **energy states**: the ground state and excited states.",
+     "f": false
+    },
+    {
+     "p": "In a transition from a higher state to a lower one, the atom emits **one photon**:"
+    },
+    {
+     "math": "hf = E_\\text{u} - E_\\text{l}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "math": "\\lambda = \\frac{hc}{E_\\text{u} - E_\\text{l}}",
+     "f": "k2"
+    },
+    {
+     "p": "$E_\\text{u}$ and $E_\\text{l}$: the energy of the upper and of the lower state.",
+     "f": "k2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/photon",
+     "f": false
+    }
+   ],
+   "notes": "The energies are negative because zero is the situation in which the electron has left the atom. Before substituting, eV are converted to joules."
+  },
+  {
+   "type": "ennusta",
+   "id": "kylma",
+   "title": "Where are the dark lines of cold hydrogen gas?",
+   "left": [
+    {
+     "fig": "kalvo/cold-gas",
+     "f": false
+    },
+    {
+     "p": "The light of the lamp also contains ultraviolet. Almost all atoms are on level $n = 1$. The difference $n = 1 \\to 2$ is $10.2\\,\\text{eV}$; the energy of a photon of visible light is $1.7$–$3.3\\,\\text{eV}$.",
+     "f": false
+    },
+    {
+     "p": "**A** in visible light **B** only in the ultraviolet region **C** everywhere",
+     "f": false
+    },
+    {
+     "p": "**B:** transitions from the ground state need ultraviolet (to levels $2$–$6$: $94$–$122\\,\\text{nm}$)."
+    }
+   ],
+   "notes": "Compare with the simulation: absorption, lower level 1."
+  },
+  {
+   "type": "pohdi",
+   "id": "tasmalleen",
+   "title": "Does the atom absorb the photon?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "An atom has only two energy states. It is in the lower state, and a photon with an energy of $2.4\\,\\text{eV}$ hits it.",
+     "f": false
+    },
+    {
+     "p": "**No.** The difference between the states is $1.9\\,\\text{eV}$, not $2.4\\,\\text{eV}$."
+    },
+    {
+     "p": "The electron is not freed either: $-5.0\\,\\text{eV} + 2.4\\,\\text{eV} < 0$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-levels",
+     "f": false
+    }
+   ],
+   "notes": "Many think that enough energy is enough, as in the photoelectric effect. Let pairs give their reasons first."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "absorptio",
+   "title": "The rule: the energy must match",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "When the electron stays in the atom, the atom absorbs a photon only if its energy is **exactly** the difference between two states.",
+     "f": false
+    },
+    {
+     "p": "Exception: an **ionising** photon frees the electron, and the extra energy remains as the kinetic energy of the electron."
+    },
+    {
+     "p": "An excited atom emits a photon in a **random direction**. That is why a dark line is left in the spectrum."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scatter",
+     "f": false
+    }
+   ],
+   "notes": "A dark line is not completely dark and the energy does not disappear: the atoms emit it again in all directions."
+  },
+  {
+   "type": "tilanne",
+   "id": "tunnista",
+   "title": "Which element is in the lamp?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy8-2/lamp-spectrum",
+     "f": false,
+     "crop": "20 15 560 170"
+    },
+    {
+     "p": "**hydrogen:** $410$, $434$, $486$, $656\\,\\text{nm}$",
+     "f": "t"
+    },
+    {
+     "p": "**helium:** $447$, $471$, $502$, $588$, $668\\,\\text{nm}$",
+     "f": "t"
+    },
+    {
+     "p": "**sodium:** $589\\,\\text{nm}$",
+     "f": "t"
+    },
+    {
+     "p": "**mercury:** $405$, $436$, $546$, $577$, $579\\,\\text{nm}$",
+     "f": "t"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy8/flame-colours.webp",
+     "alt": "Flames in a row in different colours.",
+     "f": false
+    },
+    {
+     "p": "The picture shows flames containing metal salts: each element has its own lines, like a fingerprint.",
+     "f": false
+    },
+    {
+     "p": "**Mercury:** all the lines are found in its list."
+    }
+   ],
+   "notes": "All the lines must match: close is not enough. The lines 577 and 579 nm are so close to each other that they appear as one line in the picture."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "The hydrogen atom transition 4 → 3",
+   "box": "Example",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A hydrogen atom moves from level $n = 4$ $(-0.85\\,\\text{eV})$ to level $n = 3$ $(-1.51\\,\\text{eV})$.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the wavelength of the emitted photon?",
+     "f": false
+    },
+    {
+     "p": "**b)** Can the line be seen with the eye? Visible light is $380$–$750\\,\\text{nm}$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-levels",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Solution: the transition 4 → 3",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) The photon energy is the difference between the states"
+    },
+    {
+     "math": "\\Delta E = -0.85\\,\\text{eV} - (-1.51\\,\\text{eV}) = {n:dE:2}\\,\\text{eV}"
+    },
+    {
+     "math": "\\lambda = \\frac{hc}{\\Delta E}",
+     "main": true
+    },
+    {
+     "math": "\\lambda = \\frac{6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2.998 \\cdot 10^{8}\\,\\text{m/s}}{{n:dE:2} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J}} \\approx {n:lam_um:2}\\,\\mu\\text{m}"
+    },
+    {
+     "h": "b) Compare with the visible region"
+    },
+    {
+     "p": "${n:lam_um:2}\\,\\mu\\text{m} > 750\\,\\text{nm}$: the line is infrared.", "f": "ir"
+    },
+    {
+     "answer": "$\\lambda \\approx {n:lam_um:2}\\,\\mu\\text{m}$; the line cannot be seen."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-axis",
+     "f": "ir"
+    }
+   ],
+   "notes": "Convert electronvolts to joules before substituting. Reasonableness: a small energy difference gives a long wavelength."
+  },
+  {
+   "type": "tilanne",
+   "id": "fluoresenssi",
+   "title": "Why does a highlighter glow in UV light?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Fluorescence:** a substance absorbs short-wavelength light and at once emits longer-wavelength visible light.",
+     "f": false
+    },
+    {
+     "p": "Part of the energy is turned into internal energy of the molecule."
+    },
+    {
+     "p": "The energy of the emitted photon is smaller, so the wavelength is **longer**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fluo",
+     "f": false
+    }
+   ],
+   "notes": "Ask first: could the substance emit light of higher energy than it gets from one photon?"
+  },
+  {
+   "type": "tilanne",
+   "id": "kasvihuone",
+   "title": "Greenhouse gases and infrared",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Molecules also have quantised energy states.",
+     "f": false
+    },
+    {
+     "p": "A large part of visible sunlight passes through the atmosphere."
+    },
+    {
+     "p": "The ground radiates infrared. $\\text{CO}_2$ and water vapour absorb part of it."
+    },
+    {
+     "p": "The gases radiate infrared in all directions, **also back down**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy8-2/greenhouse",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Back to the Sun: why is the hydrogen line dark?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Cold hydrogen does not absorb visible light. Why does the hydrogen line $656\\,\\text{nm}$ still appear dark in the spectrum of the Sun?",
+     "f": false
+    },
+    {
+     "p": "The atmosphere of the Sun is cooler than the surface, but so hot that a small fraction of the hydrogen atoms are on level $n = 2$."
+    },
+    {
+     "p": "They absorb visible light, for example in the transition $2 \\to 3$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/star",
+     "f": false
+    }
+   ],
+   "notes": "Compare with the explanations from the start of the lesson."
+  }
+ ]
+}

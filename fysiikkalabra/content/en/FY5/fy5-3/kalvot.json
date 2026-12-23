@@ -67,6 +67,7 @@
   {
    "type": "kokeile",
    "id": "katkaise",
+   "title": "Try the simulation",
    "poster": "fy5-3/release",
    "notes": "Cut the string at different points. Show the angle $\\alpha$ and the speed after release."
   },
