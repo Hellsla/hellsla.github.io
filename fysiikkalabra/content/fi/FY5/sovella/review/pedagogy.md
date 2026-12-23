@@ -1,7 +1,7 @@
-VERDICT: FAIL
-CONTENT-HASH: d8632a8c4873b4fa
+VERDICT: PASS
+CONTENT-HASH: 5f2f3c9c8e7ebc60
 Blocking
-- fy5-s3 d) discloses the answer to c) before the student acts. All parts are visible together, and d) says "Ota värähtelevässä massassa huomioon c-kohdan kuvaajasta saatava lisämassa." That tells the student that the offset in c) is an added mass (with the 45 g spring mass in the stem, the error_sources point is given away). The reference is also wrong: part c has no graph (the graph is from a), and c) does not ask for an added mass. Fix: remove the cause from the prompt, e.g. "Käytä mallia, joka selittää myös c-kohdan poikkeaman.", and keep the value in the rubric and solution.
+- none
 
 Polish
 - fy5-s2 a): the prompt names the model (circular motion held by gravity) and the line through the origin, so model choice is largely given.
@@ -17,3 +17,4 @@ Checked
 - Task figures (crane, signal) give no answer away; legible in the Finnish 390 px captures.
 - Coverage (docs/coverage/FY5.md, regenerated): no gaps; all six competencies appear.
 - Workload heavy (18 parts) but fits a module capstone.
+- Round 2: fy5-s3 d) no longer names the cause of the deviation in c); the prompt is still solvable (model explaining c), and the value stays in rubric and solution. Round 1 blocker resolved.

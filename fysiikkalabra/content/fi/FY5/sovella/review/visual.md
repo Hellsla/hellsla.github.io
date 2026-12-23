@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d8632a8c4873b4fa
+CONTENT-HASH: 5f2f3c9c8e7ebc60
 
 ## Blocking
 (none)
@@ -12,9 +12,10 @@ CONTENT-HASH: d8632a8c4873b4fa
 - [Minor] for science: solutions.md, fy5-s1 c — "$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2$" uses numbers of unstated origin — show where they come from.
 
 ## Checked
-- contact-1, contact-10, top-1280, fig-1–fig-5 at 390 px.
-- page-390 parts 13–47, joined side by side at full size (every task, rubric and model solution); parts 1–12 on contact-1 only.
-- No red KaTeX, clipping or overflow seen.
+- Round 2 delta: only fy5-s3 d's sentence changed (git diff). The new sentence reads naturally and renders cleanly.
+- Opened own captures of task fy5-s3 (details open) from preview, fi: fi-390.png and fi-1280.png.
+- No KaTeX errors, no horizontal overflow at 390 or 1280.
+- Polish items are carried from round 1, not re-inspected.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

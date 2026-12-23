@@ -181,7 +181,7 @@ The force from the bolt is zero only when the diver is behind the support at a d
 ### d)
 **Given:** depression of the tip $x = 9.0\,\text{cm}$, $m = 60\,\text{kg}$, $g = 9.81\,\text{m/s}^2$, mass of the board negligible
 **Find:** the spring constant $k$ and the period $T$
-**Principle:** When the diver stands at rest at the tip, the tip is at the equilibrium position: the spring force of the board cancels the diver's weight, $kx = mg$. When the tip is displaced from the equilibrium position, the spring force is a harmonic force, and the diver and the tip oscillate like an object at the end of a spring.
+**Principle:** When the diver stands at rest at the tip, the tip is at the equilibrium position: the spring force of the board cancels the diver's weight, $kx = mg$. When the tip is displaced from the equilibrium position, the sum of the spring force and the weight is a harmonic force: its magnitude is proportional to the displacement from equilibrium, and the diver and the tip oscillate like an object at the end of a spring.
 **Formula:** $$\begin{aligned} kx &= mg \\ k &= \dfrac{mg}{x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \end{aligned}$$
 **Conversions:** $9.0\,\text{cm} = 0.090\,\text{m}$
 **Substitution:** $k = \dfrac{60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}}{0.090\,\text{m}} \approx 6540\,\tfrac{\text{N}}{\text{m}}$ and $T = 2\pi\sqrt{\dfrac{60\,\text{kg}}{6540\,\text{N/m}}} \approx 0.60\,\text{s}$

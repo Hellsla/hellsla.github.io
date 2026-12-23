@@ -181,7 +181,7 @@ Pultin voima on nolla vasta, kun hyppääjä on tuen takana etäisyydellä $x$ n
 ### d)
 **Annettu:** kärjen painuma $x = 9{,}0\,\text{cm}$, $m = 60\,\text{kg}$, $g = 9{,}81\,\text{m/s}^2$, laudan massa merkityksetön
 **Kysytty:** jousivakio $k$ ja jaksonaika $T$
-**Periaate:** Kun hyppääjä seisoo levossa kärjessä, kärki on tasapainoasemassa: laudan jousivoima kumoaa hyppääjän painon, $kx = mg$. Kun kärki poikkeaa tasapainoasemasta, jousivoima on harmoninen voima, ja hyppääjä ja kärki värähtelevät kuin kappale jousen päässä.
+**Periaate:** Kun hyppääjä seisoo levossa kärjessä, kärki on tasapainoasemassa: laudan jousivoima kumoaa hyppääjän painon, $kx = mg$. Kun kärki poikkeaa tasapainoasemasta, jousivoiman ja painon summa on harmoninen voima: sen suuruus on verrannollinen poikkeamaan tasapainoasemasta, ja hyppääjä ja kärki värähtelevät kuin kappale jousen päässä.
 **Kaava:** $$\begin{aligned} kx &= mg \\ k &= \dfrac{mg}{x} \\ T &= 2\pi\sqrt{\dfrac{m}{k}} \end{aligned}$$
 **Muunnokset:** $9{,}0\,\text{cm} = 0{,}090\,\text{m}$
 **Sijoitus:** $k = \dfrac{60\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}}{0{,}090\,\text{m}} \approx 6540\,\tfrac{\text{N}}{\text{m}}$ ja $T = 2\pi\sqrt{\dfrac{60\,\text{kg}}{6540\,\text{N/m}}} \approx 0{,}60\,\text{s}$

@@ -256,7 +256,7 @@
        "text": "Kirjoitin momenttiehdon tuen B tai takapään A suhteen. Mukana ovat kaikki voimat, jotka aiheuttavat momenttia.",
        "tag": "math",
        "points": 1,
-       "detail": "$F_\\text{A} \\cdot 1{,}2\\,\\text{m} = G \\cdot 0{,}8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2{,}8\\,\\text{m}$. Laudan paino vaikuttaa laudan keskeltä. Tai A:n suhteen: $N \\cdot 1{,}2\\,\\text{m} = G \\cdot 2{,}0\\,\\text{m} + F_\\text{h} \\cdot 4{,}0\\,\\text{m}$."
+       "detail": "$F_\\text{A} \\cdot 1{,}2\\,\\text{m} = G \\cdot 0{,}8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2{,}8\\,\\text{m}$. Laudan paino vaikuttaa laudan keskeltä. Tai A:n suhteen: $N \\cdot 1{,}2\\,\\text{m} = G \\cdot 2{,}0\\,\\text{m}$ $+ F_\\text{h} \\cdot 4{,}0\\,\\text{m}$."
       },
       {
        "text": "Ratkaisin momenttiehdosta tuntemattoman voiman (pultin voiman tai tukivoiman) kirjaimilla ennen lukujen sijoittamista.",
@@ -1000,7 +1000,8 @@
        "points": 1
       },
       {
-       "key": "error_sources",
+       "text": "Vertasin tulosta lämpötilan mukaiseen arvoon ja epävarmuuteen. Kirjoitin, onko tulos luotettava. Kirjoitin yhden parannuksen.",
+       "tag": "experiment",
        "points": 1,
        "detail": "Tulos poikkeaa lämpötilan mukaisesta arvosta alle prosentin. Se on epävarmuuden rajoissa. Parannuksia ovat esimerkiksi toistot, pidemmät etäisyydet hiljaisessa paikassa, tuulen ja lämpötilan tarkistus tai kahden mikrofonin menetelmä."
       }
@@ -1180,7 +1181,7 @@
      "id": "e",
      "kind": "calc",
      "points": 5,
-     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat peittävät kuulokkeet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
+     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat kokonaan peittävät kuulonsuojaimet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
      "answer": {
       "value": 9.9,
       "unit": "%",

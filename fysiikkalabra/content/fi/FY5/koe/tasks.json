@@ -256,7 +256,7 @@
        "text": "Kirjoitin momenttiehdon tuen B tai takapään A suhteen niin, että mukana ovat kaikki momenttia aiheuttavat voimat.",
        "tag": "math",
        "points": 1,
-       "detail": "$F_\\text{A} \\cdot 1{,}2\\,\\text{m} = G \\cdot 0{,}8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2{,}8\\,\\text{m}$, missä laudan paino vaikuttaa sen keskeltä. Tai A:n suhteen: $N \\cdot 1{,}2\\,\\text{m} = G \\cdot 2{,}0\\,\\text{m} + F_\\text{h} \\cdot 4{,}0\\,\\text{m}$."
+       "detail": "$F_\\text{A} \\cdot 1{,}2\\,\\text{m} = G \\cdot 0{,}8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2{,}8\\,\\text{m}$, missä laudan paino vaikuttaa sen keskeltä. Tai A:n suhteen: $N \\cdot 1{,}2\\,\\text{m} = G \\cdot 2{,}0\\,\\text{m}$ $+ F_\\text{h} \\cdot 4{,}0\\,\\text{m}$."
       },
       {
        "text": "Ratkaisin momenttiehdosta tuntemattoman voiman (pultin voiman tai tukivoiman) symbolein ennen lukuarvojen sijoittamista.",
@@ -1000,7 +1000,8 @@
        "points": 1
       },
       {
-       "key": "error_sources",
+       "text": "Vertasin tulosta lämpötilan mukaiseen arvoon ja epävarmuuteen, kirjoitin, onko tulos luotettava, ja kirjoitin yhden parannuksen.",
+       "tag": "experiment",
        "points": 1,
        "detail": "Tulos poikkeaa lämpötilan mukaisesta arvosta alle prosentin, mikä on epävarmuuden rajoissa; parannuksia ovat esimerkiksi toistot, pidemmät etäisyydet hiljaisessa paikassa, tuulen ja lämpötilan tarkistus tai kahden mikrofonin menetelmä."
       }

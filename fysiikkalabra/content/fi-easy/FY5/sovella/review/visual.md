@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2d3727b91ea41d6e
+CONTENT-HASH: e490c0b0528465b9
 
 ## Blocking
 (none)
@@ -12,9 +12,10 @@ CONTENT-HASH: 2d3727b91ea41d6e
 - [Minor] fig-3 and fig-5 — two moons are unnamed in fig-3; fig-5 has vertical ticks without numbers — name the points; drop the ticks or call the scale arbitrary.
 
 ## Checked
-- Own Playwright captures of preview/fi-easy/FY5-sovella.html, all details open (the packet's screenshot command captures Finnish only).
-- 390 px: full page, fi-easy-sheet-01–08, and all five figures (fi-easy-figs).
-- 1280 px: thumbnail overview only. Measured at 390 and 1280: no KaTeX errors, no horizontal overflow.
+- Round 2 delta: only fy5-s3 d's sentence changed (git diff). The new sentence reads naturally and renders cleanly.
+- Opened own captures of task fy5-s3 (details open) from preview, fi-easy: fi-easy-390.png and fi-easy-1280.png.
+- No KaTeX errors, no horizontal overflow at 390 or 1280.
+- Polish items are carried from round 1, not re-inspected.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

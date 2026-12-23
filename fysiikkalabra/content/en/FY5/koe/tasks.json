@@ -256,7 +256,7 @@
        "text": "I wrote the moment condition about support B or about the back end A so that it includes all the forces that cause a moment.",
        "tag": "math",
        "points": 1,
-       "detail": "$F_\\text{A} \\cdot 1.2\\,\\text{m} = G \\cdot 0.8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2.8\\,\\text{m}$, where the weight of the board acts at its middle. Or about A: $N \\cdot 1.2\\,\\text{m} = G \\cdot 2.0\\,\\text{m} + F_\\text{h} \\cdot 4.0\\,\\text{m}$."
+       "detail": "$F_\\text{A} \\cdot 1.2\\,\\text{m} = G \\cdot 0.8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2.8\\,\\text{m}$, where the weight of the board acts at its middle. Or about A: $N \\cdot 1.2\\,\\text{m} = G \\cdot 2.0\\,\\text{m}$ $+ F_\\text{h} \\cdot 4.0\\,\\text{m}$."
       },
       {
        "text": "I solved the unknown force (the force of the bolt or the support force) from the moment condition in symbols before inserting numbers.",
@@ -1000,7 +1000,8 @@
        "points": 1
       },
       {
-       "key": "error_sources",
+       "text": "I judged the reliability of the result by comparing it with the value given by the temperature and with the uncertainty, and wrote one improvement.",
+       "tag": "experiment",
        "points": 1,
        "detail": "The result differs from the value given by the temperature by less than one per cent, which is within the uncertainty; improvements include repeats, longer distances in a quiet place, checking the wind and the temperature, or a two-microphone method."
       }

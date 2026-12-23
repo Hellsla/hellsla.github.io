@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 71c0414fcd0b7e01
+CONTENT-HASH: 11a51c28ab7a0810
 
 ## Blocking
 (none)
@@ -12,9 +12,10 @@ CONTENT-HASH: 71c0414fcd0b7e01
 - [Minor] for science: solutions.md, fy5-s1 c — "$1200\,\text{kNm} : 392.4\,\text{m}^2/\text{s}^2$" uses numbers of unstated origin — show where they come from.
 
 ## Checked
-- Own Playwright captures of preview/en/FY5-sovella.html, all details open (the packet's screenshot command captures Finnish only).
-- 390 px: full page, en-sheet-01–08, and all five figures (en-figs).
-- 1280 px: thumbnail overview only. Measured at 390 and 1280: no KaTeX errors, no horizontal overflow.
+- Round 2 delta: only fy5-s3 d's sentence changed (git diff). The new sentence reads naturally and renders cleanly.
+- Opened own captures of task fy5-s3 (details open) from preview, en: en-390.png and en-1280.png.
+- No KaTeX errors, no horizontal overflow at 390 or 1280.
+- Polish items are carried from round 1, not re-inspected.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
