@@ -2,17 +2,19 @@ VERDICT: PASS
 CONTENT-HASH: b68b6dd481377ab4
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi/FY5/fy5-17/exercises/exercises.json:356 — L2-09 asks the depth of echo C on the same A-scan whose worked solution in "Tutki: kaikukäyrän lukeminen" (inquiry.json:131) already prints d_C = 6,93 cm — give L2-09 its own A-scan with other echo times.
-- content/fi/FY5/fy5-17/inquiry.json:253 — only the correct option of "virhe" states a finished result and the longest reasoning, which cues it — give each distractor a result too.
-- content/fi/FY5/fy5-17/lesson.md:336 — "Yleinen virhekäsitys" is one paragraph of about 120 words — split the three mistakes into separate paragraphs.
-- content/fi/FY5/fy5-17/inquiry.json:53 — "Teoriatiivistelmä" (also lines 85, 208) is not the stage name — write "Teoria-vaihe" in the right case.
+- content/fi/FY5/fy5-17/exit-ticket.json:7 — neither question tests echo depth or the earthquake distance, two of the three goals, and the second leans on the "(lisätieto)" tsunami section — replace it with a short echo-time or P–S time-difference question.
+- content/fi/FY5/fy5-17/lesson.md:303 — the worked example's Kaava step opens with the combined equation — start from t_P = d/v_P and t_S = d/v_S, then Δt = t_S − t_P.
+- content/fi/FY5/fy5-17/inquiry.json:131 — the echo-curve and seismogram tasks, which carry goals 1 and 3, sit in the closed "Lisää tutkittavaa" box, although the prediction feedback refers to the echo curve — show them open if the template allows.
 
 ## Checked
-- Predictions before evidence; the table and A-scan give the student data to act on.
-- All figures legible and next to their paragraphs; data tables show decimal commas.
-- Seven-stage example; opening question (depth, gel) answered.
-- Checks use misconception distractors; exit ticket tests the core ideas.
-- One lesson's workload.
+- Read: full pedagogy packet (lesson, inquiry, exit ticket); contact sheet 1, tutki-390 1–2, selita-390-1, theory-1280 1 and 3. Exercise set not judged.
+- Opening question answered (depth from echo time, gel displaces air); goals match the slot, applied chapter.
+- Predictions committed before feedback; the reflection table and theory can refute each wrong option.
+- Data tasks require reading and calculating; simulated and invented data are marked.
+- A-scan and seismogram figures needed to answer and readable at 390 px.
+- Theory figures sit beside their sections; no simulation needed for this topic.
+- Worked example staged in seven steps with a time check.
+- Error item targets one misconception about the time difference.
+- Checked numbers: 5,0 cm, 3,1 cm, 8,4 km/s, 210 km, 168 km, 2,8 h, 2,40 cm.

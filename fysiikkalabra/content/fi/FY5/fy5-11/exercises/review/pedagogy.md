@@ -2,15 +2,21 @@ VERDICT: PASS
 CONTENT-HASH: 52f2a7c9dbf2014d
 
 ## Blocking
+None.
 
 ## Polish
-- content/fi/FY5/fy5-11/exercises/exercises.json (L2-10) — "Kuinka monta kertaa raon leveys $b$ on uusi aallonpituus" is not Finnish — "Kuinka moninkertainen raon leveys $b$ on uuteen aallonpituuteen $\lambda$ verrattuna eli kuinka suuri on suhde $\tfrac{b}{\lambda}$?"
-- content/fi/FY5/fy5-11/exercises/solutions.md (L2-09 Järkevyys) — the closing sentence on the highest possible frequency of an 8 cm water wave is not explained in the lesson and confuses — delete it.
-- content/fi/FY5/fy5-11/exercises/exercises.json (L3-03) — one distance and one formula, closer to level 2 — keep, or ask also for the direction of the displacement and its reason.
+- `exercises.json:265` (figure `fy5-11/rako-ruudukko`) — with $b/\lambda = 1{,}5$ the front behind the gap is drawn almost straight and as wide as the tank, which suggests hardly any diffraction — curve it clearly around the gap edges.
+- `solutions.md:68` (L2-01) and `:163` (L3-02) — the triangle is described only in words although the feedback says "Piirrä kuva" — add one figure with $A$, $B$, the front and $s$.
+- `exercises.json:316` (L3-03) and `:305` (L3-02) — L3-03 is a single $t = 3L/v$ step and L3-02 is L2-01 inverted — deepen one, for example by asking for Huygens' principle to be explained (no task asks for it).
+- `solutions.md:275` (L2-09) — the unexplained "taajuus ei voi ylittää noin $4{,}5\,\text{Hz}$" goes beyond the lesson and confuses — delete that sentence.
+- `exercises.json:280` (L2-10) — "Kuinka monta kertaa raon leveys $b$ on uusi aallonpituus" is not idiomatic — "Kuinka moninkertainen raon leveys $b$ on uuteen aallonpituuteen $\lambda$ verrattuna?"
 
 ## Checked
-- 8 + 10 + 5 tasks; reflection law, fixed and free end, echo, diffraction by b/lambda practised; none repeats the breakwater example.
-- Each echo and reflection trap is prepared by the lesson; feedback names the error without giving the number.
-- Solutions give the principle and the geometry before numbers; followable.
-- L2-09/L2-10 grid figure rendered from the current source: lambda and b readable, neither marked (the stored captures predate the figure).
-- L2-07 figure description gives the data without the answer.
+- Read: the whole exercise packet; captures stage-exercises 390-1, 390-2, open-exercises 1280-2, L2-1280-7, -10, -11, L3-1280-5. Not opened: lesson.md, inquiry.json, simulation.
+- Counts 8/10/5 = 23, above the minimums; none repeats the worked example.
+- Reflection law, end reflection, echo timing and diffraction by $b/\lambda$ are practised; data, ordering, error, graph and justification tasks present.
+- Multiple-choice distractors are real misconceptions with their own feedback.
+- Task figures give the needed values without the answer; descriptions match.
+- Solutions are stepwise; L3 worded answers are justified.
+- Phone and 1280 captures viewed: nothing clipped.
+- Finnish and terms: no errors beyond the above.

@@ -2,19 +2,19 @@ VERDICT: PASS
 CONTENT-HASH: b71e2ad9368664f6
 
 ## Blocking
-none
 
 ## Polish
-- inquiry.json:445 — exp-2, the only test of prediction 3 and the evidence for a slot goal (spring energy), is folded into "Lisää tutkittavaa" — mark it "core".
-- inquiry.json:597 — "aseta viivoitin kuvan päälle" is awkward on a phone — "Hahmottele origon kautta kulkeva suora pisteiden avulla ja määritä sen kulmakertoimesta jousen jousivakio."
-- inquiry.json:325 — the prediction 1 feedback can appear after only the two compressed readings but quotes x = 0,10 m — raise reveal min to 4.
+- content/fi/FY5/fy5-8/lesson.md:117 — "Auton jousituksen jousi voi olla kymmeniä kilonewtoneita metriä kohti" gives the spring a unit it is not — write "Auton jousituksen jousen jousivakio voi olla kymmeniä kilonewtoneita metriä kohti, lelun jousen vain muutamia newtoneita metriä kohti."
+- content/fi/FY5/fy5-8/lesson.md:117 — the paragraph after F = -kx is long — split before "Vaakasuorassa jousessa".
+- content/fi/FY5/fy5-8/inquiry.json:337 — "aseta viivoitin kuvan päälle" is awkward on a phone — write "Sovita kuvaajan pisteisiin silmämääräisesti origon kautta kulkeva suora ja määritä sen kulmakertoimesta jousen jousivakio."
 
 ## Checked
-- Phenomenon, retrieval, three arguable predictions, experiments, theory and application form a followable path; the opening question is answered.
-- Experiments can refute each prediction; the other spring is locked and only x varies.
-- Theory figures (direction, force pair, slope, triangle area) sit beside their paragraphs and are legible at 390 px.
-- Worked example staged in seven steps with a force diagram before the equation.
-- Measurement graph and table give the data; the answer is not drawn.
-- Etsi virhe has one recognisable diagram error with feedback naming it; check 3 has the student draw alone.
-- Siirto and check mistake values match their feedback.
-- Simulation readout and controls understandable on a phone.
+- Read: full pedagogy packet (lesson, inquiry, exit ticket, sim-spec); contact sheet 1, lab-1280, sovella-390-3, theory-1280-1, tarkista-1280-4. Exercise set not judged.
+- Hook (direction and energy at double compression) answered by koe 1, koe 2 and theory; slot goals only.
+- Three predictions committed before evidence; readings (±5,0 N; 2,5/5,0/10 N; 0,063/0,250 J) refute each wrong option.
+- Experiments vary one quantity with spring or position locked.
+- Force diagrams: error item has one recognisable error; student draws the box alone; example draws before equations.
+- Data-fit task is answerable from graph; answer not disclosed beforehand.
+- Worked example staged in seven steps; spring force and stretching force kept distinct.
+- Figures legible at 390 px; simulation readouts understandable.
+- Exit ticket tests slope, energy sign independence and Newton III.
