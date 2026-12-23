@@ -147,10 +147,10 @@ def testivaraus():
         f.arrow(px, 112, px + 86, 112, FIELD, 4, 16)
         f.tex(px + 50, 84, r"\overline{E}", "middle", FIELD, w=40)
         if sign > 0:
-            f.arrow(px + 14, 170, px + 96, 170, FORCE, 4, 16)
+            f.arrow(px + 12, 170, px + 96, 170, FORCE, 4, 16)
             f.tex(px + 64, 142, r"\overline{F}", "middle", FORCE, w=40)
         else:
-            f.arrow(px - 14, 170, px - 92, 170, FORCE, 4, 16)
+            f.arrow(px - 12, 170, px - 92, 170, FORCE, 4, 16)
             f.tex(px - 60, 142, r"\overline{F}", "middle", FORCE, w=40)
         f.tex(ox + 150, 280, r"\overline{F} = q\overline{E}", "middle", w=170)
     return f.svg()
@@ -266,7 +266,7 @@ def tyo():
     f.line(xq, top + 22, xq, bot - 10, MUTED, 2, "6 5")
     charge(f, xq, top + 30, 1)
     f.tex(xq - 20, top + 30, "q", "end", w=26, bg=True)
-    f.arrow(xq, top + 44, xq, top + 104, FORCE, 4, 15)
+    f.arrow(xq, top + 42, xq, top + 104, FORCE, 4, 15)
     f.tex(xq + 12, top + 82, r"\overline{F} = q\overline{E}", "start", FORCE, w=130, bg=True)
     # the distance d
     xd = 552
@@ -325,9 +325,9 @@ def elektroni():
     f.tex(108, ym + 26, r"\overline{v}", "middle", VEL, w=36)
     xe = 320; ye = ym - 70 * ((xe - x0) / (x1 - x0)) ** 2
     charge(f, xe, ye, -1)
-    f.arrow(xe - 8, ye - 14, xe - 8, ye - 60, FORCE, 4, 15)
+    f.arrow(xe - 8, ye - 8, xe - 8, ye - 60, FORCE, 4, 15)
     f.tex(xe - 18, ye - 46, r"\overline{F}", "end", FORCE, w=40, bg=True)
-    f.arrow(xe + 10, ye - 14, xe + 10, ye - 50, ACC, 4, 15)
+    f.arrow(xe + 10, ye - 6, xe + 10, ye - 50, ACC, 4, 15)
     f.tex(xe + 20, ye - 40, r"\overline{a}", "start", ACC, w=36, bg=True)
     f.tex(60, ym + 34, r"-e", "middle", w=40)
     return f.svg()
@@ -522,7 +522,7 @@ def _opt_electron(name, desc, e_down, f_dir):
     f.tex(cx - 22, cy, r"-", "end", w=24, bg=True)
     if f_dir:
         s = -1 if f_dir == "up" else 1
-        f.arrow(cx, cy + s * 18, cx, cy + s * 62, FORCE, 4, 15)
+        f.arrow(cx, cy + s * 14, cx, cy + s * 62, FORCE, 4, 15)
         f.tex(cx + 14, cy + s * 42, r"\overline{F}", "start", FORCE, w=40, bg=True)
     return f.svg()
 

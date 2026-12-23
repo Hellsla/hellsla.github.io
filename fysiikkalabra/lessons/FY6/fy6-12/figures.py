@@ -46,7 +46,7 @@ def kentta():
     # left: a ball above the ground
     f.rect(24, 262, 250, 14, SAND_LIGHT, INK, 2)
     f.circle(110, 92, 16, ALUMINIUM, INK, 2.5)
-    f.arrow(110, 110, 110, 172, FORCE, 4, 16)
+    f.arrow(110, 108, 110, 172, FORCE, 4, 16)
     f.tex(124, 148, r"m\overline{g}", "start", FORCE)
     bracket(f, 214, 92, 262)
     f.tex(226, 177, "h", "start", w=24)
@@ -59,7 +59,7 @@ def kentta():
         f.arrow(x, 84, x, 252, FIELD, 2.5, 14)
     f.tex(384, 196, r"\overline{E}", "start", FIELD)
     charge(f, 440, 90)
-    f.arrow(440, 106, 440, 172, FORCE, 4, 16)
+    f.arrow(440, 103, 440, 172, FORCE, 4, 16)
     f.tex(452, 148, r"q\overline{E}", "start", FORCE)
     bracket(f, 562, 68, 268)
     f.tex(574, 168, "d", "start", w=22)
