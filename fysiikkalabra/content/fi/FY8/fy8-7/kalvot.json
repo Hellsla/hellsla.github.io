@@ -1,0 +1,489 @@
+{
+ "id": "fy8-7",
+ "title": "Laser ja kvanttirakenteet",
+ "calc": {
+  "pulse_keV": "6.626e-34*2.998e8/650e-9/1.602e-19",
+  "r650": "1.0e-3*650e-9/(6.626e-34*2.998e8)/1e15",
+  "r405": "1.0e-3*405e-9/(6.626e-34*2.998e8)/1e15",
+  "ex_J": "2.10*1.602",
+  "ex_lam": "6.626e-34*2.998e8/(2.10*1.602e-19)*1e9",
+  "ex_rate": "3.0e-3/(2.10*1.602e-19)/1e15",
+  "hc": "6.626e-34*2.998e8/1e-25"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · luku 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Stimuloitu** emissio",
+    "**Populaatioinversio** ja peilit",
+    "**Kvanttipisteen** koko ja väri"
+   ],
+   "notes": "Paljasta käsitteet yksi kerrallaan."
+  },
+  {
+   "type": "pohdi",
+   "id": "ilmio",
+   "title": "Miksi laserin valo pysyy kapeana?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Laserosoittimen valo näkyy seinällä pienenä kirkkaana pisteenä.",
+     "f": false
+    },
+    {
+     "p": "Taskulampun valo leviää laajaksi himmeäksi läiskäksi, vaikka sen teho on moninkertainen.",
+     "f": false
+    },
+    {
+     "p": "**Mikä laserissa tekee säteen kapeaksi ja yksiväriseksi?**",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy8/fy8-7-hero.webp",
+     "alt": "Laserosoittimen kapea punainen säde ja taskulampun laaja valokeila samalla varjostimella.",
+     "f": false
+    }
+   ],
+   "notes": "Kerätään arvaukset; kysymykseen palataan lopussa. Koulussa käytetään vain pienitehoisia lasereita, eikä säteeseen tai sen peiliheijastukseen katsota eikä sitä suunnata ihmisiin."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tapahtumat",
+   "title": "Atomi ja fotoni: kolme tapahtumaa",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Absorptio:** atomi ottaa vastaan fotonin, jonka energia on tasojen erotus, ja siirtyy ylemmälle tasolle."
+    },
+    {
+     "p": "**Spontaani emissio:** viritetty atomi lähettää fotonin itsestään satunnaiseen suuntaan."
+    },
+    {
+     "p": "**Stimuloitu emissio:** saapuva fotoni, $hf = E_2 - E_1$, saa viritetyn atomin lähettämään toisen fotonin, jolla on **sama energia, suunta ja vaihe**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy8-7/processes",
+     "f": false
+    }
+   ],
+   "notes": "Saapuva fotoni ei absorboidu stimuloidussa emissiossa: se jatkaa matkaansa. Uuden fotonin energian antaa viritetty atomi."
+  },
+  {
+   "type": "pohdi",
+   "id": "pulssi",
+   "title": "Valopulssi vahvistuu",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Aineessa on runsaasti virittyneitä atomeja. Pulssissa on $1000$ fotonia, ja jokainen aiheuttaa **yhden** stimuloidun emission.",
+     "f": false
+    },
+    {
+     "p": "Montako fotonia tulee ulos? Paljonko energiaa aine antaa valolle? ($hc = 1240\\,\\text{eV}\\,\\text{nm}$)",
+     "f": false
+    },
+    {
+     "p": "Ulos tulee $2000$ fotonia."
+    },
+    {
+     "math": "1000 \\cdot \\frac{hc}{\\lambda} = 1000 \\cdot {n:pulse_keV:3}\\,\\text{eV} \\approx {n:pulse_keV:2}\\,\\text{keV}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pulse",
+     "f": false
+    }
+   ],
+   "notes": "Energia säilyy: valon lisäenergian antavat atomit, jotka putoavat tasolta E2 tasolle E1."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Pumppausta lisätään nollasta. Miten säteen teho muuttuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Laseraineessa on kolme energiatasoa, ja peilit ovat paikallaan. **Pumppaus** tuo atomeihin energiaa. $P_\\text{p}$ = pumppausteho, $P_\\text{L}$ = säteen teho.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "fy8-7/opt-suora"
+      },
+      {
+       "fig": "fy8-7/opt-kynnys",
+       "right": true
+      },
+      {
+       "fig": "fy8-7/opt-tasaantuu"
+      },
+      {
+       "fig": "fy8-7/opt-kiihtyva"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** sädettä syntyy vasta, kun pumppaus ylittää **kynnyksen**. Sen jälkeen teho kasvaa tasaisesti."
+    }
+   ],
+   "notes": "Jokainen valitsee, perustelee ja kirjaa ennusteensa. Siirry simulaatioon näppäimillä Shift + nuoli oikealle, jotta vastaus ei vielä paljastu; palaa tähän simulaation jälkeen. Simulaatiossa säteen teho on P_ulos."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe",
+   "title": "Lisää pumppaustehoa: milloin säde syttyy?",
+   "poster": "fy8-7/cavity",
+   "notes": "Ennusteet kirjataan ennen tätä kalvoa: haalea mallikäyrä näyttää kynnyksen heti. Aseta: kolmitasoinen aine, peilit paikallaan. Säädä pumppaustehoa 1,0 – 1,5 – 2,0 – 3,0 W ja kirjaa säteen teho (0; 12,5; 35; 80 mW). Seuraa osuutta N2. Kokeile myös kaksitasoista ainetta. Arvot ovat mallin laskemia."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "inversio",
+   "title": "Valo vahvistuu vain inversiossa",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Valo vahvistuu vain, jos ylemmällä lasertasolla on enemmän atomeja kuin alemmalla:",
+     "f": false
+    },
+    {
+     "math": "N_2 > N_1",
+     "main": true
+    },
+    {
+     "p": "Tätä kutsutaan **populaatioinversioksi**."
+    },
+    {
+     "p": "Se saadaan **pumppaamalla**. Rubiinissa käytetään kolmea tasoa, joista $E_2$ on pitkäikäinen."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/inversion",
+     "f": false
+    }
+   ],
+   "notes": "Tavallisesti lähes kaikki atomit ovat perustilassa, jolloin fotoni absorboituu paljon todennäköisemmin kuin monistuu. Lämmittäminen ei tuota inversiota."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksitaso",
+   "title": "Riittääkö kaksi tasoa?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/two-level",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Aineessa on vain kaksi tasoa, ja sitä pumpataan valolla, jonka fotonien energia on täsmälleen $E_2 - E_1$.",
+     "f": false
+    },
+    {
+     "p": "Kuinka suuri osa atomeista saadaan ylemmälle tasolle?",
+     "f": false
+    },
+    {
+     "p": "**Enintään puolet:** sama pumppausvalo saa ylätilan atomit myös emittoimaan yhtä todennäköisesti kuin se virittää alatilan atomeja.",
+     "f": "b"
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "peilit",
+   "title": "Peilit tekevät valosta säteen",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Akselin suuntainen valo kulkee aineen läpi satoja kertoja ja monistuu."
+    },
+    {
+     "p": "Sivulle lähtevät fotonit poistuvat."
+    },
+    {
+     "p": "Laser toimii, kun vahvistuminen korvaa häviöt: pumppaus ylittää **kynnyksen**."
+    },
+    {
+     "p": "Valo on **lähes yksiväristä**, **suuntautunutta** ja **koherenttia** (samassa tahdissa)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cavity",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "fotonit",
+   "title": "Laserin fotonit ja teho",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kaikki fotonit syntyvät samassa siirtymässä:",
+     "f": false
+    },
+    {
+     "math": "hf = \\frac{hc}{\\lambda} = E_2 - E_1",
+     "main": true
+    },
+    {
+     "p": "Teho on fotonien määrä sekunnissa kertaa yhden fotonin energia:"
+    },
+    {
+     "math": "P = \\frac{N}{t} \\cdot hf",
+     "main": true,
+     "f": "f2"
+    },
+    {
+     "symbols": [
+      [
+       "$E_2$",
+       "ylempi lasertaso"
+      ],
+      [
+       "$E_1$",
+       "alempi lasertaso"
+      ],
+      [
+       "$\\lambda$",
+       "aallonpituus"
+      ],
+      [
+       "$P$",
+       "laserin teho"
+      ],
+      [
+       "$\\tfrac{N}{t}$",
+       "fotoneja sekunnissa"
+      ],
+      [
+       "$h$",
+       "Planckin vakio"
+      ],
+      [
+       "$f$",
+       "taajuus"
+      ],
+      [
+       "$c$",
+       "valon nopeus"
+      ]
+     ],
+     "f": "f2"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/laser",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "maara",
+   "title": "Sama teho, energisemmät fotonit",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Laserin teho pidetään samana, mutta fotonin energia kaksinkertaistuu.",
+     "f": false
+    },
+    {
+     "p": "Mitä tapahtuu sekunnissa lähtevien fotonien määrälle?",
+     "f": false
+    },
+    {
+     "math": "\\frac{N}{t} = \\frac{P}{hf}",
+     "f": "b"
+    },
+    {
+     "p": "Määrä **puolittuu**.",
+     "f": "b"
+    },
+    {
+     "p": "$1{,}0\\,\\text{mW}$: punainen ($650\\,\\text{nm}$) noin ${n:r650:2} \\cdot 10^{15}$ ja violetti ($405\\,\\text{nm}$) noin ${n:r405:2} \\cdot 10^{15}$ fotonia sekunnissa.",
+     "f": "c"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rate",
+     "f": false
+    }
+   ],
+   "notes": "Kuvaaja: pidemmän aallonpituuden laser lähettää samalla teholla enemmän fotoneja."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Laserin aallonpituus ja fotonit",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Erään laserin lasertasojen energiaero on $2{,}10\\,\\text{eV}$, ja laserin teho on $3{,}0\\,\\text{mW}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on laservalon aallonpituus?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka monta fotonia laser lähettää sekunnissa?",
+     "f": false
+    },
+    {
+     "p": "$h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "title": "Ratkaisu: aallonpituus ja fotonit",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E_2 - E_1 = 2{,}10\\,\\text{eV} = {n:ex_J:5} \\cdot 10^{-19}\\,\\text{J}$, $P = 3{,}0\\,\\text{mW}$",
+     "f": false
+    },
+    {
+     "h": "a) Fotonin energia on tasojen erotus"
+    },
+    {
+     "math": "\\frac{hc}{\\lambda} = E_2 - E_1 \\;\\Rightarrow\\; \\lambda = \\frac{hc}{E_2 - E_1}"
+    },
+    {
+     "math": "\\lambda = \\frac{{n:hc:5} \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}}{{n:ex_J:5} \\cdot 10^{-19}\\,\\text{J}} \\approx {n:ex_lam:3}\\,\\text{nm}"
+    },
+    {
+     "h": "b) Teho = fotonit sekunnissa · fotonin energia"
+    },
+    {
+     "math": "P = \\frac{N}{t}(E_2 - E_1) \\;\\Rightarrow\\; \\frac{N}{t} = \\frac{P}{E_2 - E_1}"
+    },
+    {
+     "math": "\\frac{N}{t} = \\frac{3{,}0 \\cdot 10^{-3}\\,\\text{W}}{{n:ex_J:5} \\cdot 10^{-19}\\,\\text{J}} \\approx {n:ex_rate:2} \\cdot 10^{15}\\,\\tfrac{1}{\\text{s}}"
+    },
+    {
+     "answer": "$\\lambda \\approx {n:ex_lam:3}\\,\\text{nm}$, $\\ \\tfrac{N}{t} \\approx {n:ex_rate:2} \\cdot 10^{15}\\,\\tfrac{1}{\\text{s}}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: 590 nm on oranssinkeltaista näkyvää valoa, ja W/J = 1/s."
+  },
+  {
+   "type": "pohdi",
+   "id": "pisteet",
+   "title": "Kumpi hohtaa lyhyemmällä aallonpituudella?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kaksi kvanttipistettä on samaa ainetta, kadmiumselenidiä. Niiden halkaisija on $d$.",
+     "f": false
+    },
+    {
+     "p": "**Pienempi piste** lähettää lyhyempää aallonpituutta.",
+     "f": "b"
+    },
+    {
+     "p": "Ahtaammassa tilassa sallitut energiat ovat kauempana toisistaan, kuten lyhyen kielen värähtelyt: **energia-aukko** on suurempi.",
+     "f": "b"
+    },
+    {
+     "p": "Fotonin energia: ${n:qd-2.0:3}\\,\\text{eV} > {n:qd-6.0:3}\\,\\text{eV}$",
+     "f": "b"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/dots",
+     "f": false
+    }
+   ],
+   "notes": "Syaani 480 nm ja punainen 620 nm, keksitty esimerkkiaineisto. Ohut kerros on kvanttikaivo, joka suunnasta rajattu nanokide kvanttipiste."
+  },
+  {
+   "type": "tilanne",
+   "id": "sovellukset",
+   "title": "Kvanttirakenteita käytössä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Kvanttipistenäyttö:** pisteet absorboivat sinistä valoa ja lähettävät puhdasta vihreää tai punaista."
+    },
+    {
+     "p": "**Laserdiodit** ovat useimmiten kvanttikaivolasereita."
+    },
+    {
+     "p": "**Aurinkokennoihin** tutkitaan kvanttipistekerroksia."
+    },
+    {
+     "p": "**Kubitteja** tehdään esimerkiksi kvanttipisteisiin suljetuista elektroneista."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/display",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Miksi laser on kapea ja yksivärinen, taskulamppu ei?",
+   "cols": "c46",
+   "left": [
+    {
+     "img": "pics/fy8/fy8-7-hero.webp",
+     "alt": "Laserosoittimen kapea punainen säde ja taskulampun laaja valokeila samalla varjostimella.",
+     "f": false
+    },
+    {
+     "p": "Fotonit syntyvät **samassa siirtymässä**: lähes yksi väri.",
+     "f": "b"
+    },
+    {
+     "p": "Peilien välissä vahvistuu vain **akselin suuntainen** valo: kapea säde.",
+     "f": "b"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/waves",
+     "f": false
+    }
+   ],
+   "notes": "Laserin aallot ovat myös samassa tahdissa (koherentti). Taskulampun valossa on monia aallonpituuksia, ja se lähtee eri suuntiin ja eri tahdissa."
+  }
+ ]
+}
