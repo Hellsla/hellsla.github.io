@@ -63,6 +63,25 @@ reveals stay closed) until it is opened. Text fields are markdown with `$…$` L
 | `exercises` | optional `text` | the three exercise levels (at most one) |
 | `exit` | (`text` ignored) | the exit ticket (at most one): rendered first in Testaa ja arvioi with the shared lead `inquiry.exit_lead`, no nav link of its own (teacher 2026-11-04) |
 
+A CSV export of an experiment's table (work queue 52.1, teacher 2026-12-05 B 245, B 255, B 276; plan
+`docs/audits/2026-12-05-mittausdatan-vienti-suunnitelma.md`; tried with Graphical Analysis Pro 2026-12-05 and 2026-12-13):
+`"export": {"columns": [{"key": "h", "name": "h", "unit": "m", "decimals": 1}, {"key": "pTotal", "name": "p", "unit": "kPa", "decimals": 1, "noise": 1.0}]}`.
+- One icon button (`.exp-export`, an arrow down into a tray, named by the existing `inquiry.exp_csv`; no visible text, no status
+  line) next to *Kopioi taulukko*; off until a row is recorded. It downloads the recorded rows (read from the experiment's rows, not
+  from the DOM) as `ruukkilabra-<page>-koe<n>-<tag>.csv`; the tag is the `js` strings `export_tag` (`simuloitu`) or, when a column
+  has `noise`, `export_tag_noise` (`simuloitu-hajonta`), in the page's language. The icon shows a tick for 1.5 s; a failure changes nothing.
+- The file: UTF-8 without BOM, LF, header `name (unit)` per column (`h (m),p (kPa)`; no `Data Set 1:` prefix, no meta row), comma
+  separator, decimal point, each number with the column's `decimals` and without trailing zeros. The first column is the varied
+  parameter; the others are `measure` keys. `name` and `unit` are plain ASCII without comma, quote or LaTeX (`m/s2`). A recorded row that lacks a number in some column is left out of the file (never `0`, `NaN` or an empty line).
+- `noise` (sigma ≥ 0, never on the varied column) is the built-in scatter (the student does not choose it): the written value is
+  `round(true + sigma·z, decimals)` where `z` is a function of the state: FNV-1a (32 bit) of
+  `<page>|<experiment id>|<column key>|<locked name=value sorted by name>|<vary>=<value>` seeds mulberry32, whose two numbers go
+  through Box–Muller and are clamped to ±2. No clock, no `Math.random`: the same state gives the same file on every device
+  (`scripts/export_noise.py` is the Python mirror, `window.flExport` the page's; `test_export_noise.py` compares them on every
+  state of fy3-4 and fits lines to 20 000 subsets). An experiment with `export` should have a `noise` column, because analysis of
+  data without error teaches no error estimate; the task text says that the data are simulated and have a computed error.
+- Nothing is sent and nothing is stored; the file is made in the browser.
+
 A numeric prediction in an experiment (work queue 53.1, teacher 2026-12-05, B 278): `"predict": {"key": "h2", "at": {"F": 200},
 "unit": "m", "tolerance": 0.05, "abs": 0.1, "hide": false, "prompt": "…"}`.
 - `key` is one of the `measure` keys; `prompt` (Markdown, lesson content) asks for its value. `at` names the value of the
