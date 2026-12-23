@@ -173,7 +173,13 @@ def _nudge(svg, contains, old, new):
 
 
 def _bands():
-    return _nudge(_page()["vyot"](), translate(r"\text{johtavuusvyö}"), lambda s: "font-size:24px", lambda s: "font-size:19px")
+    """The energy axis 20 units further left, so the longer English band name does not reach it."""
+    svg = _page()["vyot"]()
+    for old, new in (('x1="26" y1="300" x2="26"', 'x1="6" y1="300" x2="6"'), ('M26,34 L32,47 L20,47', 'M6,34 L12,47 L0,47'),
+                     ('<foreignObject x="40" y="19.5"', '<foreignObject x="18" y="19.5"')):
+        assert old in svg, old
+        svg = svg.replace(old, new)
+    return svg
 
 
 def _spectra():

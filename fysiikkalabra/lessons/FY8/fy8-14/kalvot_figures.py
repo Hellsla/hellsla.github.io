@@ -186,7 +186,7 @@ def beam():
 
 
 def safety():
-    f = Fig("kal814-safe", 420, "Kaavakuva: röntgenhoitaja käynnistää kuvauksen suojaseinän takana, ja potilas seisoo ilmaisimen edessä.", size=32)
+    f = Fig("kal814-safe", 450, "Kaavakuva: röntgenhoitaja käynnistää kuvauksen suojaseinän takana, ja potilas seisoo ilmaisimen edessä.", size=32)
     f.line(30, 350, 610, 350, INK, 4)
     def person(x, fill):
         f.circle(x, 150, 30, SAND_LIGHT, INK, 3)
@@ -200,12 +200,12 @@ def safety():
     f.rect(406, 130, 22, 64, GLASS, INK, 2)
     person(505, WHITE)
     f.tex(108, 385, r"\text{potilas}", "middle", INK, 32, 150)
-    f.tex(313, 385, r"\text{suojaseinä}", "middle", INK, 32, 190)
-    f.line(330, 370, 400, 330, INK, 2)
+    f.tex(313, 420, r"\text{suojaseinä}", "middle", INK, 32, 190)
+    f.line(330, 400, 400, 330, INK, 2)
     f.tex(505, 385, r"\text{hoitaja}", "middle", INK, 32, 150)
     f.tex(175, 70, r"\text{röntgensäteily}", "middle", HEAT, 32, 260)
     f.line(195, 90, 215, 205, HEAT, 2)
-    return crop(f.svg(), 20, 30, 600, 385)
+    return crop(f.svg(), 20, 30, 600, 415)
 
 
 def after():
