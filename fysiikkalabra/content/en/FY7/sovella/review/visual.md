@@ -1,23 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: f8ba644675820dbf
+VERDICT: PASS
+CONTENT-HASH: 656ee0531a5364a1
 
 ## Blocking
-- [Major] content/en/FY7/sovella/solutions.md s1 a — the list is not rendered: literal "- " hyphens run inside the paragraph. NYT: "...points upwards.⏎- For the ion to travel straight, ...⏎- The velocity $\overline{v}$ is drawn..." -> UUSI: the same sentences without the "- " markers, as ordinary prose (or a blank line before the list, then check the page).
-- [Major] solutions.md s1 d, s2 a, s3 c, s4 c Answer lines — only the first result is set in the answer box; the second half follows as a fragment ("And Δx ≈ 7.2 cm: …", "And U ≈ 9.9 V, …", "Which is about 14 % below…", "And θ ≈ 13.8°, …"), so half of the answer reads as a note. Start each with words, as koe k6 does:
-  - s1 d NYT: "$B \approx 0.207\,\text{T}$ and $\Delta x" -> UUSI: "The field is $B \approx 0.207\,\text{T}$ and the distance $\Delta x"
-  - s2 a NYT: "$f \approx 33\,\text{Hz}$ and" -> UUSI: "The frequency is $f \approx 33\,\text{Hz}$ and"
-  - s3 c NYT: "$U_\text{mine} \approx 17.2\,\text{kV}$, which is" -> UUSI: "The voltage left at the mine is $U_\text{mine} \approx 17.2\,\text{kV}$, which is"
-  - s4 c NYT: "$\alpha_\text{r} \approx 80.4^\circ$ and" -> UUSI: "The angles are $\alpha_\text{r} \approx 80.4^\circ$ and"
 
 ## Polish
+- [Minor] for science: solutions.md s2 c Answer (boxed) — 3.2 m/s is 11.5 km/h, so the chain reads as a wrong conversion. NYT: "$v_\text{min} \approx 3.2\,\text{m/s} \approx 12\,\text{km/h}$" -> UUSI: "The speed must be at least about $12\,\text{km/h}$ ($3.2\,\text{m/s}$ before rounding up to kilometres per hour)".
+- [Minor] solutions.md s1 d Answer — NYT: "The field must be $B \approx 0.207\,\text{T}$ and $\Delta x" -> UUSI: "The field must be $B \approx 0.207\,\text{T}$, and the distance is $\Delta x".
 - [Minor] tasks.json s4 b criterion — NYT: "radiated power of the billet" -> UUSI: "radiated power of the slab".
-- [Minor] fy7-s5 graph (figures.py) — the reading ring at (1300; 0.780) sits on the measured point (1313; 0.788), so the gradient seems read from data. NYT: point (1300; 0.780) -> UUSI: (1200; 0.720), also in solutions.md and the criterion.
-- [Minor] tasks.json/solutions.md s2 — "effective value" while chapters and exam mostly say "rms value". NYT: "the effective value of the voltage" (s2 a) -> UUSI: "the rms (effective) value of the voltage".
+- [Minor] fy7-s5 graph — the reading ring at (1300; 0.780) sits on the measured point (1313; 0.788). NYT: (1300; 0.780) -> UUSI: (1200; 0.720), also in the text and criterion.
 
 ## Checked
-- Read in full: tasks.json (s1–s5), solutions.md. Figures judged from captures.
-- site/en/FY7-sovella.html, all details open: all 390 px tiles (whole page); all 6 figures at 390; all 1280 px tiles as thumbnails.
-- Own captures (scratchpad/caps/vis_fy7ks); no KaTeX errors or horizontal overflow. Values not recomputed (science).
+- Full read (earlier round): tasks.json, solutions.md, all tiles at 390, all figures, 1280 thumbnails.
+- Delta f60eb315eb..HEAD at 390 and 1280: s1 a list (now renders), s1 d, s2 a, s3 a, s3 c, s4 a, s4 c, s5 b answers (fixed, full sentences), s2 c rounding note and answer, s3 situation, s4 e given.
+- Read in the diff only: s3 b answer, s3 a principle and question, s4 e task text, s2 c criterion and accepted range.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5

@@ -1,15 +1,8 @@
-VERDICT: FAIL
-CONTENT-HASH: ae032786194f55cd
+VERDICT: PASS
+CONTENT-HASH: aa4afd9432d5afb9
 
 ## Blocking
-Both are in solutions.md, both are single-sentence fixes, and the fi source (content/fi/FY7/koe/solutions.md) says the same.
-
-1. **A, fy7-k1 e).** Air drag depends on speed, and the magnet falls much faster in the plastic tube, so the drag is not the same.
-   NYT: "Ilmanvastus on kummassakin putkessa sama."
-   UUSI: "Ilmanvastus ei selitä eroa. Se ei riipu putken aineen tiheydestä, ja hitaasti putoavaan magneettiin vaikuttava ilmanvastus on pieni."
-2. **A, fy7-k2 b) Järkevyys.** The task's table gives r = 66 mm at 240 V (theory 65 mm), which is not about 6 cm.
-   NYT: "Ratasäde on $\approx 6\,\text{cm}$, kun jännite on $240\,\text{V}$."
-   UUSI: "Ratasäde on noin $6{,}6\,\text{cm}$, kun jännite on $240\,\text{V}$."
+None. Both earlier findings are fixed: k1 e (air drag on the slow magnet is small, so it does not explain the difference) and k2 b (radius about 6,6 cm at 240 V).
 
 ## Polish
 - k1 e): NYT "ja nopeus pysyy vakiona" -> UUSI "ja nopeus on lyhyen alun jälkeen lähes vakio".
@@ -18,16 +11,15 @@ Both are in solutions.md, both are single-sentence fixes, and the fi source (con
 - k3 d): the rubric asks for "tekee negatiivista työtä", which the model answer never says. NYT "Oikeassa tilanteessa magneettinen voima vastustaa liikettä." -> UUSI "Oikeassa tilanteessa magneettinen voima vastustaa liikettä ja tekee negatiivista työtä."
 
 ## Checked
-Read in full: tasks.json, solutions.md (the packet text is identical to the files; graphs seen as images), figures.json, figures.py, answers.py. Looked at all 4 rendered figures.
+Full read in the earlier round (tasks.json, solutions.md, figures.json, figures.py, answers.py, all 4 figures; hash ae032786194f55cd), with my own calculation of k1 d, h, i; k2 a-c; k3 a, c, d; k4 a-c; k5 a-c; k6 a-d; k7 b-e. All agreed.
 
-Computed with my own script:
-- k1 d, h, i. The other k1 items were judged by reasoning; each has exactly one correct option.
-- k2 a–c: squares, error bars, fit 1,74e11 C/kg, graph reading 1,72e11 C/kg, own scan of the steepest and shallowest lines (1,68 and 1,85e11 C/kg, ±0,084e11 C/kg).
-- k3 a, c, and the power balance in d.
-- k4 a–c.
-- k5 a–c: three grating constants and their uncertainties, k_max = 6.
-- k6 a–c, and the transformer-loss figures in c and d.
-- k7 b–e: fit, deviation 4,8 %, uncertainties, 9,47 µm, 5269 K, 0,78 µm.
+Delta f60eb315eb..HEAD, every change read:
+- k1 c: currents and distance named; the formula and the answer F are unchanged and right.
+- k1 e and k2 b: the fixes above.
+- k3 text: parallel rails in the plane of the paper, one above the other. This fits the field into the page, the current upwards in the rod and e = vBl.
+- k5 d Periaate: path difference written correctly.
+- k6 d: at half the power the loss is a quarter. Right, as the loss goes as the square of the current at constant voltage.
+- k7 graph: the label (2,0; 550) has moved below the line. Looked at the rendered figure: the label still belongs to the right point.
+- k4 graph description: 6,25, 12,5, 18,75 and 25 ms match T = 25 ms and the peak 17,5 V.
 
-All other printed values agree. Judged by reading: k2 d, k3 b and d, k4 d, k5 d, k6 d, k7 a. Points and criteria sums are right (20; 4 × 15; 2 × 20). Scope is FY7. Invented data are marked.
-Not read: the fi exam, except a search for the Blocking and Polish sentences.
+practice.py check: OK.
