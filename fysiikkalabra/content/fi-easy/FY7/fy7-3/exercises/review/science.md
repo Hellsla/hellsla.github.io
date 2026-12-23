@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: fb033420de7b94f7
+CONTENT-HASH: 744fb2efa38529ea
 
 ## Blocking
 
 ## Polish
-- solutions.md:205 (L3-04 Vastaus) — "kulmissa on kaksi" is wrong: the table's angles have three significant figures (17,5°) — name the height 4,0 cm and the currents (1,0 A) as the limiting data.
-- solutions.md:255 (L2-09) — the drawn fit has the intercept 0,035 mT, so the line starts only approximately at the origin — write "lähtee likimain origosta".
-- solutions.md:70 (L1-08 Kaava) — the last row is a tautology — simplify it to $\dfrac{2\pi r N}{l}$.
-- solutions.md:85 (L1-09 Arvio päässä) — "noin $10^{-3}\ldots10^{-2}$" is vaguer than needed — use $\mu_0 \approx 1{,}3\cdot10^{-6}$, which gives $5\cdot10^{-3}\,\text{T}$.
+- The four polish items of the previous report (solutions.md) were not touched by this change and still stand.
 
 ## Checked
-- L2-05: the slope is $k$ throughout the task and solution, as in the brief; no slope symbol $A$ is left. The $A$ in L3-05 is the wire's cross-section.
-- Recomputed L2-05 by least squares: $k = 2{,}512\,\text{mT/A}$, $\mu_0 = 1{,}256\,\mu\text{Vs/(Am)}$; 2,51, 1,26 and the ±4 % range agree.
-- New L1-09: $5{,}03\,\text{mT}$, so $10^{-2}\,\text{T}$; the distractors give $2{,}5\cdot10^{-6}$, $5{,}0\cdot10^{-5}$ and $0{,}50\,\text{T}$, as their feedback says. Exactly one option is correct; the range 4,0…6,0 mT holds.
-- New L2-09: read slope 2,5 mT/A gives 497 turns; the exact fit gives 490, inside ±4 %. New L2-10: 60 µT at 2,0 cm gives 6,0 A. Both match the figure code.
-- Rewritten Kaava steps (L1-08, L2-01…L2-05, L3-01…L3-05): every row follows from the one before. The packet's diff runs the rows together, but the file has proper aligned rows.
-- Recomputed the numeric answers of all tasks whose solutions changed: all inside their tolerances.
-- L2-05, L2-06 and L3-04 still say in the task text that the data are example data, so the shorter captions mislead nobody.
-- The 60° and 90° notation and the paragraph splits change no physics.
-- answers.py runs and its asserts pass. Hash identical at the start and the end.
+- Thirteen tasks: every `mistakes` value recomputed from the task text with my own script: each is what the named error gives, none lies inside the tolerance of the right answer, and each feedback names the right cause.
+- L2-04: 40 µT comes from one field at 5,0 cm or from both fields at 10 cm; the feedback asks about both.
+- L3-05: 5,28 mT; insulated diameter in the area 6,39, metal diameter in the length 5,81, diameter as radius 21,1 mT.
+- L1-06 feedback: magnetic field lines circle the wire; the electric field of a charge points away from it or towards it. Right.
+- L1-09: with $N/l$ forgotten entirely $B = \mu_0 I = 2{,}5\cdot10^{-6}$ T, so the new description of the error fits the number.
+- L3-04 c: "lähestyy kulmaa 90° mutta ei saavuta sitä" is right, since $\tan\alpha = B/B_\text{h}$ stays finite.
+- No answer, unit or tolerance changed.
+- Delta review; hash identical at the start and the end.

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bc8bf714e0733a08
+CONTENT-HASH: 444a09e045f87549
 
 ## Blocking
 
 ## Polish
-- solutions.md:132 (Kaava row of the deviation, not changed in this round) — the factor $\cdot 100\,\%$ still starts its own row after the fraction; it reads correctly, but one row would match the substitution row below it.
+- exercises.json:177 (L2-03) — the feedback writes $NBA\omega$, but the set and its formula use $2\pi f$ and never define ω — write $NBA \cdot 2\pi f$.
 
 ## Checked
-- Delta round 2: compared with the version passed in round 1 (commit 1ec494e0df) with the row markup (aligned, row breaks, alignment marks, formula delimiters) stripped: exercises.json and solutions.md are character-identical apart from that markup; no number, sign, unit or word changed. answers.py unchanged.
-- L2-07 task text: the quoted student calculation now reads $I = P : U$ $= 60\,\text{W} : 163\,\text{V}$ $= 0.37\,\text{A}$ as three adjacent formulas inside the quotation; same chain, same planted error, $60 : 163 = 0.368$.
-- solutions.md:113 (share of nominal power): rows are now "$= \dfrac{2.254 \cdot 10^{9}\,\text{W}}{8358 \cdot 10^{6}\,\text{W}} \cdot 100\,\%$" and "$= 26.97\,\%$"; the factor $100\,\%$ stays with its fraction. Recomputed: $19.8 \cdot 10^{12}\,\text{Wh} : 8784\,\text{h} = 2.254 \cdot 10^{9}\,\text{W}$, share $26.97\,\%$.
-- solutions.md:134 (deviation): rows "$= \dfrac{|8.2\,\text{V} - 8.0\,\text{V}|}{8.2\,\text{V}} \cdot 100\,\%$" and "$= 2.44\,\%$"; recomputed $2.44\,\%$. Each row starts with its relation and the chain reads correctly.
-- Hash identical at start and end.
+- Every new `mistakes` value recomputed in one script with my own formulas from the task text: each one is the result of the error its feedback names, and none lies within the tolerance of the right answer. The answers themselves were recomputed too and agree. (15 tasks, 19 values.)
+- L2-08: 0.5 mV is both the slow push and one turn in the fast push; the feedback names both.
+- Rewritten Formula chains (L1-02, L2-02, L2-03, L2-06, L2-07, L3-02, L3-03, L3-04): each line follows from the previous ones and ends in the expression that is substituted.
+- L3-04: in a bottle dynamo the magnet turns with the roller and the coil is at rest; the corrected text is right, and $e_0 = NBA \cdot 2\pi f$ depends only on the relative rotation. Own fit: $k = 0.308\,\text{V}\cdot\text{s}$, $B = 0.340\,\text{T}$.
+- The other changes in solutions.md are paragraph splits: no number, reason or condition lost.
+- Hash identical at the start and the end.

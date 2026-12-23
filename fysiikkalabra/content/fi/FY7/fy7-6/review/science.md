@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ee37d22a94fd1467
+CONTENT-HASH: 83e629cd45d55d44
 
 ## Blocking
 
 ## Polish
-- lesson.md:49 — "same direction as the original field" holds inside the loop, as step 2 says — add "silmukan sisällä" (C, carried over).
-- lesson.md:82 — braking "the more strongly, the greater the speed" holds below the critical speed — optionally add "tavallisilla vauhdeilla" (C, carried over).
-- inquiry.json:302 — 8.8 m/s² is the average over the distance — add "keskimäärin" (C, carried over).
 
 ## Checked
-Delta review: only the changes since the last PASS were judged; the rest stands as approved then and was not recomputed.
-- lesson.md:85, the changed sentence: "raon ympärillä olevassa seinässä" is right. The slit cuts the currents around the tube; smaller closed loops remain in the wall beside it, so some braking stays.
-- It agrees with the inquiry's prediction 2 ("seinässä raon ympäri", 6.68 s, 0.82 s, 0.45 s) and with the simulation, where the slit tube keeps a finite terminal speed (1.5 m/s) and draws small wall loops.
-- No number, symbol, formula, figure, option or correct answer changed (diff read against the version passed).
-- Hash ee37d22a94fd1467 at start and end.
+- Delta review: only the diff was judged; the rest stands as approved earlier. Hash identical at start and end.
+- lesson.md theory and summary: braking grows with speed "tavallisilla vauhdeilla". The condition is right: above a critical speed the eddy-current force no longer grows. Theory and summary now agree.
+- The unconditional wording left in the pysähdy answer (line 78) and in the inquiry model answer concerns a slowly falling magnet, where it holds.
+- $P = Fv$ and the weakening of the brake near standstill are unchanged and right.

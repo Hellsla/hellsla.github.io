@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 5e14cfdc65bf0e28
+CONTENT-HASH: afa19832c28b577e
 
 ## Blocking
 
 ## Polish
-- solutions.md:205 (L3-04 Vastaus) — the table's angles have three significant figures (17,5°), so "kuten … kulmat" is not the reason for two — name the height 4,0 cm and the currents (1,0 A) instead.
-- solutions.md:255 (L2-09) — the drawn fit has the intercept 0,035 mT, so the line passes the origin only approximately — write "likimain origosta".
-- solutions.md:70 (L1-08 Kaava) — the last row is a tautology (carried) — simplify it to $\dfrac{2\pi r N}{l}$.
-- solutions.md:85 (L1-09 Arvio päässä) — "noin $10^{-3}\ldots10^{-2}$" is vaguer than needed (carried) — use $\mu_0 \approx 1{,}3\cdot10^{-6}$, which gives $5\cdot10^{-3}\,\text{T}$.
 
 ## Checked
-- L2-05: the slope is $k$ in the task (parts a and b) and in the solution's Periaate, Kuvaajan lukeminen, Kaava and Muunnokset; no slope symbol $A$ is left. The $A$ that remains in the set is the wire's cross-section in L3-05, or the ampere.
-- $k = \mu_0 N/l$ and $\mu_0 = kl:N$ are the brief's own symbols and relation; L2-09 uses $k$ the same way. The rename also removes the clash with the unit A.
-- Recomputed L2-05 by least squares: $k = 2{,}512\,\text{mT/A}$, intercept 0,059 mT, $\mu_0 = 1{,}256\,\mu\text{Vs/(Am)}$; the solution's 2,51 and 1,26 and the ±4 % range agree.
-- Data, answer, unit and tolerance of L2-05 are unchanged by the diff; in answers.py only a comment changed, and the file runs with its asserts passing.
-- Hash identical at the start and the end.
+- Delta review: only the diff was judged; the rest stands as approved earlier. Hash identical at start and end.
+- Every new `mistakes` value recomputed from the task text with my own formulas, beside the correct answer: all 21 agree, each arises from the error its feedback names, and none falls in the accepted range.
+- L2-02: 53,86 cm lacks the whole factor $2\pi$, and the feedback says "puuttuu osa", so it is right.
+- L2-04: 40 µT arises both from one wire at 5 cm and from two wires at 10 cm; the feedback covers both.
+- L3-05: 5,28 mT; the insulated diameter in the area gives 6,39, the bare diameter in the length 5,81, the diameter as radius 21,1 mT.
+- L1-09: $\mu_0 I = 2{,}5 \cdot 10^{-6}\,\text{T}$ is the whole turn density forgotten, as the new text says; the old text named the length only.
+- Changed option feedback: the magnetic field circles the wire; a charge's electric field points away from it or towards it. Right.
+- L3-04 c: $\alpha = \arctan(kI)$ approaches 90° without reaching it; task and solution now agree.
+- lessons/FY7/fy7-3/answers.py runs with its asserts passing.

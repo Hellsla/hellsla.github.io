@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 9504f73fe260955f
+CONTENT-HASH: f767dcf50aa06288
 
 ## Blocking
 
 ## Polish
-- solutions.md:84 (fy7-7-L2-01, Järkevyys) — the new symbol $\text{r/min}$ appears nowhere else in this selkeä suomi set; the task text and Annettu row say "kierrosta minuutissa". It is correct, but an S2 reader may not know it — write "$1200$ kierrosta minuutissa" or explain r/min the first time it appears.
-- solutions.md (deviation row, part b of the frequency-doubling task) — the factor $\cdot 100\,\%$ still begins its own aligned row in the Kaava step. Unchanged from the previous round.
+- The two polish items of the previous report (solutions.md) are not in this diff and were not rechecked.
 
 ## Checked
-- Hash `9504f73fe260955f` (with `--lang fi-easy`) at the start and the end. It matches the packet.
-- The only change: the Järkevyys of fy7-7-L2-01 now gives the rotation speed $1200$ with its unit r/min. This is a correct unit for the task's "1200 kierrosta minuutissa" (exercises.json line 131). The physics and numbers are unchanged.
-- Recomputed: $f = 1200 : 60\,\text{s} = 20\,\text{Hz}$; $e_0 = NBA \cdot 2\pi f = 150 \cdot 0{,}25\,\text{T} \cdot 0{,}0048\,\text{m}^2 \cdot 2\pi \cdot 20\,\text{Hz} = 22{,}62\,\text{V}$, so the answer is $23\,\text{V}$. The claim "60-kertainen" checks out: $e_0 \propto f$ and $1200 : 20 = 60$.
-- Rough estimate: $150 \cdot 0{,}25 \cdot 0{,}005 = 0{,}1875 \approx 0{,}19\,\text{Wb}$ and $2\pi \cdot 20 = 125{,}7 \approx 125\,\text{1/s}$. Their product is about $23\,\text{V}$, so it agrees.
-- Nothing else in the exercise set changed. The rest stands as passed in the previous round.
+- Fifteen tasks: every `mistakes` value recomputed from the task text with my own script: each is what the named error gives, none lies inside the tolerance of the right answer, and each feedback names the right cause.
+- L2-03: 9,00 Hz; the effective value used as the peak gives 6,37 and a missing $2\pi$ 56,6.
+- L2-08: 0,5 mV comes from the 2,0 s push or from one turn in 0,50 s; the feedback asks about both.
+- L3-05: 56,8 W; peak value 113,7 W; 25 Hz 22,2 W.
+- L3-01: the voltage starts from zero when the coil is perpendicular to the field, so sine and 10,0 V; cosine gives 17,3 V.
+- L3-04: a bottle dynamo's magnet turns and its coil stands still; the new wording is right, $e_0 = NBA\cdot2\pi f$ and the line through the origin still follow.
+- L2-04: only the question's word order changed; $19{,}8$ TWh in 366 days still gives 27,0 %. The option feedback "$\sqrt{2}$-kertainen teholliseen arvoon verrattuna", 7,1 V, is right.
+- No answer, unit or tolerance changed.
+- Delta review; hash identical at the start and the end.
