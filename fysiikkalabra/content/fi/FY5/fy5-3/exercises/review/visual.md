@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6c604b6c3e4da780
+CONTENT-HASH: 5864b1b519e32a52
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercise 3-12 (fy5-3-L1-12) question — the feedback applies "kerroin yli 3 → seuraava kymmenpotenssi", which the Selkeä suomi question states but this one does not; optionally add the same sentence.
-- [Minor] for science: 3-12 Järkevyys, "emme tunne sitä, koska nopeus on tasainen" — on a circle the velocity is not constant; the reason would be that the acceleration is very small.
+- [Minor] exercise 3-12, feedback of $10^{2}$ — "seuraavaan kymmenen potenssiin" reads as "the next power of the number ten" and splits the term — "seuraavaan kymmenpotenssiin".
 
 ## Checked
-- Rendered at 390 px from the current preview, solutions open: 3-12 (correct-choice feedback, full solution), 3-11 (new $T = 3{,}1536\cdot10^7\,\text{s}$), 3-6 (all four option figures pick-out, -fixed, -in, -tan).
-- Blue velocity arrows and $\overline{v}$ labels legible, aligned chains fit, nothing clipped.
+- Delta: 3-12 rendered from the current preview at 390 px with the changed $10^{2}$ feedback and full solution shown (own capture).
+- review/shots open-exercises-1280, last three parts (3-11, 3-12, solutions open).
+- Formulas render and decimal marks are consistent, rows fit, nothing clipped; no figure changed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
