@@ -187,7 +187,7 @@ def _panel(f, y0, label, leaks, clad):
     """As the page's _fibre_panel (30° to the axis in air, 19,75° in the core), drawn taller for the A–D cards."""
     H, W, xe, xr = 230, 76, 66, 392
     yc = y0 + 128; wt, wb = yc - W / 2, yc + W / 2
-    f.rect(8, y0, 384, H, WHITE, RULE, 2)
+    f.rect(8, y0, 384, H, "none", RULE, 2)
     if clad:
         f.rect(xe, y0 + 1, xr - xe - 1, H - 2, "#e9e4d8")
     f.rect(xe, wt, xr - xe - 1, W, COLD_LIGHT)

@@ -33,6 +33,8 @@ def sheets():
     """The page's figure with the divider ending inside its panel."""
     svg, k = re.subn(r'(<line x1="300" y1="24" x2="300" )y2="300"', r'\1y2="240"', page.sheets())
     assert k == 1
+    svg, k = re.subn(r'(<rect x="14" y="14" width="572" height="236" rx="10" )fill="#ffffff"', r'\1fill="none"', svg)  # no white panel
+    assert k == 1
     return _nowrap(svg)
 
 

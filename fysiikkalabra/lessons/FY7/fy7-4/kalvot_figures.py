@@ -12,6 +12,9 @@ def crop(svg, x, y, w, h):
     return re.sub(r'viewBox="[^"]*"', f'viewBox="{x} {y} {w} {h}"', svg, count=1)
 
 
+PAPER = "#fffefa"  # the slide card's colour
+
+
 def step(f, key, draw):
     """Draw inside a group that appears as one step of the slide."""
     f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
@@ -278,7 +281,7 @@ def coil():
     f = Fig("k74-coil", 500, "Kaiuttimen puhekela akselin suunnasta: keskellä N-napa, ympärillä S-napa, joten kenttä osoittaa säteittäin ulospäin. Kelan säde on r ja virta kiertää kelaa.", width=500, size=40)
     cx = cy = 250
     f.circle(cx, cy, 238, SPOLE, INK, 3)
-    f.circle(cx, cy, 204, WHITE, INK, 3)
+    f.circle(cx, cy, 204, PAPER, INK, 3)  # the gap: the colour of the slide, no white disc
     f.circle(cx, cy, 92, NPOLE, INK, 3)
     f.tex(cx - 42, cy, r"\text{N}", "middle", INK, 44)
     f.tex(cx, cy + 221, r"\text{S}", "middle", INK, 28)
