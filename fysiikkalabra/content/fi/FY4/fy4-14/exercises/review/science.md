@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: d4dc99ac5d54758d
+CONTENT-HASH: e21bd85385305f9a
 
 ## Blocking
 
 ## Polish
+- solutions.md:225 and :285 — the air resistance now ends at the bottom surface, but the lesson's worked example (same situation, canopy opening) still says it "starts from the top surface" because it acts mainly on the parachute. Force, direction, size and equation are the same, so the physics is not wrong, but the student sees two drawings of one case — align the lesson example (text and figure) with the drawing rule; no change here.
 
 ## Checked
-- Delta only: in the L1-08 and L3-04 force diagrams the drag arrow lost "työntö", so it now starts at the top face and points up. No other line changed.
-- Both specs rendered and the SVG coordinates read (not viewed as an image): drag starts at the top edge of the body, G at its centre.
-- This matches the step text ("yläpinnasta ylös") and the lesson's example.
-- L1-08 recomputed: G = 588.6 N, sum = −911.4 N (up). Drawn lengths 178.5 : 70 = 2.55, forces 1500 : 588.6 = 2.55.
-- L3-04 recomputed: a = −17.5 m/s², drag 2239 N, G = 804.4 N, sum −1435 N. Drawn lengths 195 : 70 = 2.79, forces 2.78.
-- Acceleration up and velocity down are drawn beside the body in their own colours, not as forces.
-- The other falling-body diagrams keep the drag as a push from below; there the parachute is closed or there is none.
+- Delta only: the free-body step text and the drag line of the spec in L1-08 and L3-04; no number or equation changed.
+- Both specs rendered with fbdspec.draw and viewed (labels not typeset): the drag arrow comes from below, its tip on the bottom edge (y = 109); G starts at the centre.
+- The two arrows stand side by side, 18 units apart, not on one line.
+- L1-08 recomputed: G = 588.6 N, net force 911.4 N up, the student's wrong sum 2089 N; drawn lengths 178.5 : 70 = 2.55, forces 2.55.
+- L3-04 recomputed: a = -17.5 m/s², drag 2239 N, G = 804.4 N, ratio 2.78, net force 1435 N up; drawn lengths 195 : 70 = 2.79.
+- Two forces only, no third-law pair; the acceleration (up) and the velocity (down) are beside the body in their own colours.
+- The drag is against the velocity and longer than the weight, which agrees with the upward acceleration.
+- All falling-body diagrams of the set now draw the drag the same way.
+- The rendered diagrams are identical in fi, en and fi-easy.
 - Hash the same at the start and the end.

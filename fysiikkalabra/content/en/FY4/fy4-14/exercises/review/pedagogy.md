@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b69a8b01f7f221b5
+CONTENT-HASH: afda519ee896c6ad
 
 ## Blocking
 (none)
@@ -8,7 +8,6 @@ CONTENT-HASH: b69a8b01f7f221b5
 (none)
 
 ## Checked
-- Delta: in the two opened-parachute tasks the air resistance now starts from the top surface, with the reason stated; text and diagram code agree.
-- Skydivers without an open parachute keep the arrow at the bottom surface, so the difference is meaningful.
-- The diagram still comes before any equation.
-- '0.400 · g' is clearer than '0.400 g'.
+- Delta: the L1-08 and L3-04 diagram sentences now say "from below up to the bottom surface", which matches their code (`työntö @ala`: arrow from below ending at the bottom face).
+- The wording is clear and distinct from the set's "from the bottom surface up", used for arrows that start at the surface.
+- No number, symbol, answer or order of diagram and equation changes.

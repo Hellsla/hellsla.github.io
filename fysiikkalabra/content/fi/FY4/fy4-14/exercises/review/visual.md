@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d4dc99ac5d54758d
+CONTENT-HASH: e21bd85385305f9a
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, 10-21 Substitution at 390 px — the F_v chain breaks inside the parentheses ("(9,81 m/s²" / "+ 17,5 m/s²)") — put a = −17,5 m/s² first and keep the bracket on one line.
+- [Minor] solutions.md, 10-21 Substitution at 390 px (seen in fi) — the F_v chain still breaks inside the parentheses ("(9,81 m/s²" / "+ 17,5 m/s²)") — give a = −17,5 m/s² first and keep the bracket on one line.
 
 ## Checked
-- Own 390 px captures from the rebuilt preview (scratchpad visfix/), not screenshot.py; solutions open; no KaTeX errors in the captured page.
-- 10-8, 10-10 and 10-21: the air-resistance arrow now starts at the top surface and points up (10-8, 10-21), matching the text, so the earlier FAIL is fixed; 10-10 diagram and a = 0.400 · g read correctly.
-- 1280 px not captured for this delta.
+- Delta limited, as instructed, to 10-8 (L1-08) and 10-21 (L3-04); other tasks not looked at.
+- Own captures at 390 px from the built preview (fi), answers and solutions opened; no KaTeX errors, page width 390 px.
+- Both free-body diagrams: F_v comes from below, tip touching the bottom face, longer than G; colours and labels clear.
+- 10-8 and 10-21 text, diagrams and substitutions opened. 1280 px not captured.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

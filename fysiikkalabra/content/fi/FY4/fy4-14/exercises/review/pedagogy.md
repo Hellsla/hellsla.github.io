@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3348b7b82f9049ba
+CONTENT-HASH: e21bd85385305f9a
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi/FY4/fy4-14/lesson.md (Esimerkki, Kaava ratkaistuna): the worked example, as quoted in the packet's exercise brief, still draws the opened parachute's drag from the top surface ("yläpinnasta ylös"); L1-08 and L3-04 now draw it from below to the bottom face. Outside this part: align the lesson with the same drawing rule.
 
 ## Checked
-- Delta: in the two opened-parachute tasks the air resistance now starts from the top surface, with the reason stated; text and diagram code agree.
-- Skydivers without an open parachute keep the arrow at the bottom surface, so the difference is meaningful.
-- The diagram still comes before any equation.
-- '0.400 · g' is clearer than '0.400 g'.
+- Delta: L1-08 and L3-04 solution text and diagram code agree: drag from below, tip on the bottom face.
+- Rendered both diagrams with fbdspec (the packet's captures predate the edit): arrows run side by side, weight and drag are told apart, lengths match the values, velocity and acceleration are off the body.
+- The arrow convention now matches the set's other upward drag arrows.
+- Each diagram still precedes the equation; no answer changes.

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 59a96bca2646c106
+CONTENT-HASH: afda519ee896c6ad
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md, 10-21 Substitution at 390 px — the F_v chain breaks inside the parentheses ("(9.81 m/s²" / "+ 17.5 m/s²)") — put a = −17.5 m/s² first and keep the bracket on one line.
+- [Minor] solutions.md, earlier diagram steps (10-8 and 10-21 excluded) — still "from the bottom surface up" / "from the top surface down" while fi says the arrow comes "up to the bottom surface"; source only, figures not looked at in this check — align as in 10-8.
+- [Minor] solutions.md, 10-8 and 10-21 Free-body diagram — the figures also show the acceleration up, but the sentence names only the velocity as marked separately — add "and the acceleration up".
 
 ## Checked
-- Own 390 px captures from the rebuilt preview (scratchpad visfix/), not screenshot.py; solutions open; no KaTeX errors in the captured page.
-- 10-8, 10-10 and 10-21: the air-resistance arrow now starts at the top surface and points up (10-8, 10-21), matching the text, so the earlier FAIL is fixed; 10-10 diagram and a = 0.400 · g read correctly.
-- 1280 px not captured for this delta.
+- Targeted delta: 10-8 (L1-08) and 10-21 (L3-04), answers and solutions opened, at 390 and 1280 px, captured from preview/en/fy4-14.html (packet shots missing).
+- "from below up to the bottom surface" now matches both figures: F_v from below, tip on the bottom face, longer than G.
+- No KaTeX errors, page width equals viewport.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4
