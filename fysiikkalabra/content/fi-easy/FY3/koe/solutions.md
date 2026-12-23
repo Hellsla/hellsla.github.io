@@ -205,13 +205,13 @@ $W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
 **Periaate:** Lumi lämpenee ensin sulamispisteeseen $0\,{}^\circ\text{C}$. Sitten lumi sulaa vakiolämpötilassa. Lopuksi vesi lämpenee kiehumispisteeseen. Kunkin vaiheen lämpömäärät lasketaan yhteen.
 **Kaava:** $$\begin{aligned} Q_1 &= c_\text{j}m\,\Delta T_1 \\ Q_2 &= sm \\ Q_3 &= c_\text{v}m\,\Delta T_2 \\ Q &= Q_1 + Q_2 + Q_3 \\ &= c_\text{j}m\,\Delta T_1 + sm + c_\text{v}m\,\Delta T_2 \end{aligned}$$
 **Muunnokset:** $\Delta T_1 = 8{,}0\,\text{K}$ ja $\Delta T_2 = 100\,\text{K}$
-**Sijoitus:** $Q_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 8{,}0\,\text{K} \approx 20\,\text{kJ}$
+**Sijoitus:** $Q_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 8{,}0\,\text{K} \approx 20{,}06\,\text{kJ}$
 
-$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1{,}20\,\text{kg} \approx 400\,\text{kJ}$
+$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1{,}20\,\text{kg} \approx 399{,}6\,\text{kJ}$
 
-$Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 100\,\text{K} \approx 503\,\text{kJ}$
+$Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 100\,\text{K} \approx 502{,}8\,\text{kJ}$
 
-$Q = 20\,\text{kJ} + 400\,\text{kJ} + 503\,\text{kJ} \approx 922\,\text{kJ}$
+$Q = 20{,}06\,\text{kJ} + 399{,}6\,\text{kJ} + 502{,}8\,\text{kJ} \approx 922\,\text{kJ}$
 **Vastaus:** Lumi ja vesi saavat energiaa $922\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
 **Järkevyys:** Sulaminen vie lähes yhtä paljon energiaa kuin veden lämmittäminen nollasta kiehuvaksi. Tämä sopii siihen, että $333\,\tfrac{\text{kJ}}{\text{kg}}$ on lähes yhtä suuri kuin $419\,\tfrac{\text{kJ}}{\text{kg}}$, jota sadan asteen lämpeneminen vaatii.
 
@@ -410,10 +410,10 @@ $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0{,}500\,\text{kg} \
 **Kysytty:** jään ominaissulamislämpö $s$
 **Periaate:** Sulamisen aikana vastuksen koko energia kului jään sulattamiseen. Vastuksen teho oli sama kuin lämpenemisvaiheessa.
 **Kaava:** $$\begin{aligned} Q &= P\,\Delta t \\ Q &= sm_\text{jää} \\ s &= \dfrac{Q}{m_\text{jää}} \\ &= \dfrac{P\,\Delta t}{m_\text{jää}} \end{aligned}$$
-**Muunnokset:** $\Delta t = 7{,}61 \cdot 60\,\text{s} \approx 457\,\text{s}$
-**Sijoitus:** $Q = 277\,\text{W} \cdot 457\,\text{s} \approx 126\,000\,\text{J}$
+**Muunnokset:** $\Delta t = 7{,}6 \cdot 60\,\text{s} = 456\,\text{s}$
+**Sijoitus:** $Q = 277\,\text{W} \cdot 456\,\text{s} \approx 126\,300\,\text{J}$
 
-$s = \dfrac{126\,000\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
+$s = \dfrac{126\,300\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
 **Vastaus:** Jään ominaissulamislämpö on mittauksen mukaan noin $320\,\tfrac{\text{kJ}}{\text{kg}}$. Vastaukseen otetaan kaksi merkitsevää numeroa, kuten tehossa ja kuvaajalta luetussa ajassa.
 **Järkevyys:** Tulos on samaa suuruusluokkaa kuin taulukkokirjan arvo. Kilogramman sulattaminen vaatii noin $75$ kertaa niin paljon energiaa kuin vesikilogramman lämmittäminen yhdellä asteella.
 

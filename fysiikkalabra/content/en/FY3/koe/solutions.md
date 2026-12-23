@@ -205,13 +205,13 @@ $W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
 **Principle:** The snow first warms to the melting point $0\,{}^\circ\text{C}$, then melts at constant temperature and finally the water warms to the boiling point. The amounts of heat of the stages are added together.
 **Formula:** $$\begin{aligned} Q_1 &= c_\text{i}m\,\Delta T_1 \\ Q_2 &= sm \\ Q_3 &= c_\text{w}m\,\Delta T_2 \\ Q &= Q_1 + Q_2 + Q_3 \\ &= c_\text{i}m\,\Delta T_1 + sm + c_\text{w}m\,\Delta T_2 \end{aligned}$$
 **Conversions:** $\Delta T_1 = 8.0\,\text{K}$ and $\Delta T_2 = 100\,\text{K}$
-**Substitution:** $Q_1 = 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 8.0\,\text{K} \approx 20\,\text{kJ}$
+**Substitution:** $Q_1 = 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 8.0\,\text{K} \approx 20.06\,\text{kJ}$
 
-$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1.20\,\text{kg} \approx 400\,\text{kJ}$
+$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1.20\,\text{kg} \approx 399.6\,\text{kJ}$
 
-$Q_3 = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 100\,\text{K} \approx 503\,\text{kJ}$
+$Q_3 = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 100\,\text{K} \approx 502.8\,\text{kJ}$
 
-$Q = 20\,\text{kJ} + 400\,\text{kJ} + 503\,\text{kJ} \approx 922\,\text{kJ}$
+$Q = 20.06\,\text{kJ} + 399.6\,\text{kJ} + 502.8\,\text{kJ} \approx 922\,\text{kJ}$
 **Answer:** The snow and the water receive $922\,\text{kJ}$ of energy. The result is given with three significant figures, as the mass.
 **Reasonableness:** Melting takes almost as much energy as heating water from zero to boiling, which fits the fact that $333\,\tfrac{\text{kJ}}{\text{kg}}$ is almost as great as $419\,\tfrac{\text{kJ}}{\text{kg}}$ for warming by a hundred degrees.
 
@@ -410,10 +410,10 @@ $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0.500\,\text{kg} \cd
 **Find:** the specific latent heat of fusion of ice $s$
 **Principle:** During melting all the energy of the heating element was used in melting the ice, and the power of the heating element was the same as in the warming phase.
 **Formula:** $$\begin{aligned} Q &= P\,\Delta t \\ Q &= sm_\text{ice} \\ s &= \dfrac{Q}{m_\text{ice}} \\ &= \dfrac{P\,\Delta t}{m_\text{ice}} \end{aligned}$$
-**Conversions:** $\Delta t = 7.61 \cdot 60\,\text{s} \approx 457\,\text{s}$
-**Substitution:** $Q = 277\,\text{W} \cdot 457\,\text{s} \approx 126\,000\,\text{J}$
+**Conversions:** $\Delta t = 7.6 \cdot 60\,\text{s} = 456\,\text{s}$
+**Substitution:** $Q = 277\,\text{W} \cdot 456\,\text{s} \approx 126\,300\,\text{J}$
 
-$s = \dfrac{126\,000\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
+$s = \dfrac{126\,300\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
 **Answer:** According to the measurement, the specific latent heat of fusion of ice is about $320\,\tfrac{\text{kJ}}{\text{kg}}$. Two significant figures, as the power and the time read from the graph.
 **Reasonableness:** The result is of the same order of magnitude as the value in the data book, and melting a kilogram of ice requires about $75$ times as much energy as warming a kilogram of water by one degree.
 

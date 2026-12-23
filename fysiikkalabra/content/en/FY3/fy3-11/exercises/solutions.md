@@ -220,7 +220,7 @@ $$
 ## fy3-11-L2-05
 **Given:** heat of combustion of the fuel $H = 43\,\text{MJ/kg}$. Power and consumption: $20.0\,\text{kW}$ and $7.9\,\text{kg/h}$; $40.0\,\text{kW}$ and $11.6\,\text{kg/h}$; $60.0\,\text{kW}$ and $16.0\,\text{kg/h}$; $80.0\,\text{kW}$ and $22.5\,\text{kg/h}$
 **Find:** the greatest efficiency $\eta$ of the engine as a percentage
-**Principle:** The engine is a heat engine, and its efficiency is the share of the power released in the burning of the fuel that becomes mechanical power. The fuel power is the consumption times the heat of combustion. The efficiency is calculated separately for each load, and the greatest is chosen.
+**Principle:** The engine is a heat engine, and its efficiency is the share of the power released in the burning of the fuel that becomes mechanical power. The fuel power $P_1$ is the consumption times the heat of combustion. The efficiency is calculated separately for each load, and the greatest is chosen.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{P}{P_1} \\
 P_1 &= q_m H \\
 \eta &= \dfrac{P}{q_m H}
