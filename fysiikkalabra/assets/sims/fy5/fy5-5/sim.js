@@ -184,7 +184,7 @@ new p5((p) => {
     p.strokeJoin(p.ROUND); p.noStroke();
   }
   function scaleBar(y, col, s, len, fh, U) {
-    p.textSize(fh); const w = p.textWidth(s), xr = 590, xb1 = xr - w - 8 * U, xb0 = xb1 - len;
+    p.textSize(fh); const w = p.textWidth(s), xr = narrow ? 590 : 554 /* clear of the enlarge button */, xb1 = xr - w - 8 * U, xb0 = xb1 - len;
     p.stroke(...col); p.strokeWeight(3 * U); p.line(xb0, y, xb1, y);
     p.strokeWeight(1.5 * U); p.line(xb0, y - 5 * U, xb0, y + 5 * U); p.line(xb1, y - 5 * U, xb1, y + 5 * U);
     lab(s, xr, y + fh * 0.35, 'r', fh, [235, 238, 242]);
