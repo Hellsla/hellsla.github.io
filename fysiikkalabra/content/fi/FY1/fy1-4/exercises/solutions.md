@@ -186,7 +186,7 @@ Poikkeama on $3{,}5\,\text{mm}$ ja $12{,}6\,\text{mm}$, kun alueen sisällä poi
 **Sijoitus:** $k = \dfrac{40{,}3\,\text{mm} - 0{,}2\,\text{mm}}{500\,\text{g} - 0\,\text{g}} = \dfrac{40{,}1\,\text{mm}}{500\,\text{g}} = 0{,}0802\,\tfrac{\text{mm}}{\text{g}}$
 **Vastaus:** $0{,}080\,\text{mm/g}$, kaksi merkitsevää numeroa, koska suora sovitetaan silmämääräisesti. Lineaarinen malli pätee mitatuista pisteistä välillä $100\text{–}500\,\text{g}$, ja ekstrapoloiden sen voi olettaa pätevän myös pienemmille kuormille aina kuormattomaan jouseen asti, koska suora kulkee likimain origon kautta ja kuormaton jousi ei veny.
 
-Kuormat $600\,\text{g}$ ja $700\,\text{g}$ poikkeavat suorasta selvästi enemmän kuin mittaushajonta selittää: jousi ylikuormittuu eli venyy kimmoisen alueensa yli, jolloin venymä ei ole enää suoraan verrannollinen kuormaan ja jousi voi jäädä pysyvästi venyneeksi. Suoraa ei saa jatkaa tälle kuormien alueelle.
+Kuormat $600\,\text{g}$ ja $700\,\text{g}$ poikkeavat suorasta selvästi enemmän kuin mittaushajonta selittää: jousen lineaarinen alue ylittyy, eikä venymä ole enää suoraan verrannollinen kuormaan. Jos kuormaa lisätään vielä, jousi voi venyä pysyvästi. Suoraa ei saa jatkaa tälle kuormien alueelle.
 **Järkevyys:** Alkuosan kulmakerroin $0{,}080\,\text{mm/g}$ vastaa pienen kuorman jousta (vrt. $8\,\text{mm}$ kuormalla $100\,\text{g}$). Jos suora sovitettaisiin kaikkiin seitsemään pisteeseen, kulmakerroin kasvaisi ja väli $100\text{–}500\,\text{g}$ kuvautuisi huonommin.
 
 ## fy1-4-L3-05

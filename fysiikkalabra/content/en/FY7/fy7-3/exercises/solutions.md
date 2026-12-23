@@ -139,12 +139,12 @@ Midway, each wire is $5.0\,\text{cm}$ away, so the fields are equal and strength
 ## fy7-3-L2-05
 **Given:** measurement points of the table $(I;\ B)$: $(0.0\,\text{A};\ 0.05\,\text{mT})$, $(0.5\,\text{A};\ 1.31\,\text{mT})$, $(1.0\,\text{A};\ 2.60\,\text{mT})$, $(1.5\,\text{A};\ 3.80\,\text{mT})$, $(2.0\,\text{A};\ 5.12\,\text{mT})$, $(2.5\,\text{A};\ 6.31\,\text{mT})$ and $(3.0\,\text{A};\ 7.60\,\text{mT})$; $N = 600$, $l = 0.300\,\text{m}$
 **Find:** an estimate of the permeability of free space $\mu_0$ in the unit $\mu\text{Vs/(Am)}$
-**Principle:** By the formula for a long coil $B = \mu_0 \tfrac{N}{l} I$, $B$ is directly proportional to the current, and the slope is $A = \mu_0 \tfrac{N}{l}$. The constant term describes the zero point of the sensor and the Earth's field.
+**Principle:** By the formula for a long coil $B = \mu_0 \tfrac{N}{l} I$, $B$ is directly proportional to the current, and the slope is $k = \mu_0 \tfrac{N}{l}$. The constant term describes the zero point of the sensor and the Earth's field.
 
 The line is drawn through the middle of the set of points, and the slope is calculated from points of the line, not from measurement points.
-**Reading the graph:** The points lie on a rising straight line with points on both sides of it. The fitted line passes approximately through the points $(0\,\text{A};\ 0.06\,\text{mT})$ and $(3.0\,\text{A};\ 7.59\,\text{mT})$, which have been read from the line far apart. The slope is $A = \dfrac{7.59\,\text{mT} - 0.06\,\text{mT}}{3.0\,\text{A} - 0\,\text{A}} = 2.51\,\tfrac{\text{mT}}{\text{A}}$.
-**Formula:** $$\begin{aligned} A &= \mu_0 \dfrac{N}{l} \\ \mu_0 &= \dfrac{A l}{N} \end{aligned}$$
-**Conversions:** $A = 2.51\,\tfrac{\text{mT}}{\text{A}} = 2.51 \cdot 10^{-3}\,\tfrac{\text{T}}{\text{A}}$; finally $1\,\mu\text{Vs/(Am)} = 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$.
+**Reading the graph:** The points lie on a rising straight line with points on both sides of it. The fitted line passes approximately through the points $(0\,\text{A};\ 0.06\,\text{mT})$ and $(3.0\,\text{A};\ 7.59\,\text{mT})$, which have been read from the line far apart. The slope is $k = \dfrac{7.59\,\text{mT} - 0.06\,\text{mT}}{3.0\,\text{A} - 0\,\text{A}} = 2.51\,\tfrac{\text{mT}}{\text{A}}$.
+**Formula:** $$\begin{aligned} k &= \mu_0 \dfrac{N}{l} \\ \mu_0 &= \dfrac{k l}{N} \end{aligned}$$
+**Conversions:** $k = 2.51\,\tfrac{\text{mT}}{\text{A}} = 2.51 \cdot 10^{-3}\,\tfrac{\text{T}}{\text{A}}$; finally $1\,\mu\text{Vs/(Am)} = 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$.
 **Substitution:** $\mu_0 = \dfrac{2.51 \cdot 10^{-3}\,\tfrac{\text{T}}{\text{A}} \cdot 0.300\,\text{m}}{600} = 1.26 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$
 **Answer:** $1.26\,\mu\text{Vs/(Am)}$, three significant figures like the slope and the length $0.300\,\text{m}$. Fitting by eye varies, so about $1.21\text{–}1.31\,\mu\text{Vs/(Am)}$ ($\pm 4\,\%$) is a good answer.
 **Reasonableness:** The result is almost the same as the literature value $4\pi \cdot 10^{-7}\,\tfrac{\text{Vs}}{\text{Am}} = 1.257 \cdot 10^{-6}\,\tfrac{\text{Vs}}{\text{Am}}$. The constant term $0.06\,\text{mT}$ is of the same order of magnitude as the Earth's field $0.05\,\text{mT}$, which is a part of the constant term; the rest is the zero point of the sensor.

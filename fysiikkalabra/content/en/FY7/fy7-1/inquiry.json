@@ -75,6 +75,7 @@
       "id": "pred-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: at the side of the magnet",
       "justify": true,
       "reveal": {
@@ -85,19 +86,23 @@
       "choices": [
         {
           "text": "West, along the magnet towards its south pole.",
+          "figure": "fy7-1/opt-needle-west",
           "correct": true,
           "feedback": "Correct. In the model values the needle points exactly west at the middle of the magnet, $\\theta = -90^\\circ$. The field lines curve from the north pole round the magnet to the south pole, so at the side of the magnet they run parallel to the magnet from the north-pole end to the south-pole end."
         },
         {
           "text": "South, straight towards the middle of the magnet.",
+          "figure": "fy7-1/opt-needle-south",
           "feedback": "There is no pole at the middle of the magnet to attract the needle. In the model values the needle points west, that is parallel to the magnet: the field lines curve past the side from the north pole to the south pole."
         },
         {
           "text": "North, straight away from the magnet.",
+          "figure": "fy7-1/opt-needle-north",
           "feedback": "The field points away from a pole only near the north pole. At the side the field lines run parallel to the magnet, and in the model values the needle points west, towards the south pole."
         },
         {
           "text": "East, towards the north pole of the magnet.",
+          "figure": "fy7-1/opt-needle-east",
           "feedback": "The north end of the needle is itself a north pole, and like poles repel each other. In the model values the needle points west, away from the north pole of the magnet."
         }
       ]
