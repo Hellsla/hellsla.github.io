@@ -1,21 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 9dd02a75ec73ac73
+CONTENT-HASH: 66ff8238d8c749e9
 
 ## Blocking
-
-(none)
+- none
 
 ## Polish
-
-- inquiry.json:148 (koe-1) — `theta1` on lukittu, joten ennusteen 1 väitettä asennon vaikutuksesta ei testata ohjatussa kokeessa — lisää ohjeeseen rivi, jossa P1:tä kierretään.
-- inquiry.json:452 — "kuvaaja järven rannalla" — "valokuvaaja järven rannalla".
-- figures.py `_opt_kierto` — vaihtoehtokuvaajien asteikkotekstit ovat 1280 px:llä pieniä — suurenna tekstikokoa.
+- inquiry.json (tarkistus-3, neljäs kriteeri) — pisteyttää sen, mistä arvo luettiin, ei vastausta — "Kerron, että $60^\circ$:n kulmalla läpi pääsee $12{,}5\,\%$ (kokeen 1 taulukko)."
+- lesson.md:163 — "Kuvassa" seuraa toista kuvaa, jossa keskimmäistä kalvoa ei ole — "Alla olevassa kuvassa keskimmäinen kalvo on vinossa."
+- figures.json:32 / figures.py `polarisaattorit` — violetin pisteviivan merkitystä ei selitetä — "katkoviiva: kentän suunta ennen kalvoa; pisteviiva: osa, joka ei pääse läpi".
+- inquiry.json (contribution) — lupaa ydinpolulle havainnon kalvon asennosta, mutta koe-kalvo on taitettuna — lisää koe-kalvolle `"core": true` tai korjaa teksti.
+- inquiry.json:496 — "Syventävä: kuvaaja järven rannalla" — "Syventävä: valokuvaaja järven rannalla".
 
 ## Checked
-
-- New option graphs: four distinct shapes matching their texts, each distractor with its own feedback; no verdict given; legible at 390 px.
-- Lesson, inquiry and exit ticket read: same content as the Finnish, short sentences, difficult words explained.
-- Simulation captures: Finnish labels, decimal comma, nothing clipped.
-- Predictions 2 and 3 refutable by koe-1 and koe-2; feedback gated.
-- Opening question answered; extension material marked; worked example staged.
-- Hash unchanged at the end.
+- Delta since 9a420b2457: new prediction order, koe-kalvo, tarkistus-3, three-film figure, prior cards.
+- koe-kalvo varies only θ1 and can refute the orientation distractor of Ennuste 2; numbering and reveals agree.
+- tarkistus-3 needs no Malus's law; 60° is a required row of koe-1.
+- Three-film figure comes in the theory and shows no angle or fraction that answers the tasks; rendered at 360 px without TeX typesetting.
+- Short sentences; new terms explained.

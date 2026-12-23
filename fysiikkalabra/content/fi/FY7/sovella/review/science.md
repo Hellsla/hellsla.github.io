@@ -1,22 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 3562ab9b5c60bf66
-
-Delta review of the diff since 79fb969f2e (previous PASS): two lines of solutions.md; tasks.json, answers.py and figures.py unchanged.
+CONTENT-HASH: a870fabdd2784e55
 
 ## Blocking
 None.
 
 ## Polish
-Carried over from the previous report; the delta does not touch them.
-- fy7-s3 d: in m = ρlA, ρ is density, but in part a it is resistivity. Part e writes ρ_Al for density; use it here too.
-- fy7-s5 d: the solution presents only the second order with a further improvement. A "Hyväksytään myös" bullet for the other two improvements would match the tick.
-- fy7-s1 e: the 27,3 kV bullet omits the comparison with the 10 % variation that its tick requires.
-- fy7-s2 c: the peak-value bullet shows numbers only; its tick requires symbols first.
-- fy7-s5 c: the graph-reading bullet does not say whether the equation tick is earned.
-- fy7-s2 a: the one-cycle bullet names its tick as "… useamman jakson …", which reads as the opposite method.
+- fy7-s5 d, new accepted alternative (solutions.md): it earns the tick "separates the maxima ... and wrote down the angle difference", but gives no angle difference, which the task now asks for. The method itself is sound. Add one, e.g. helium red 667.8 nm at about 23.6° against hydrogen red at 23.2°.
+- fy7-s1 e, model answer: "there are certainly such ions" is stronger than the new task text ("can be as much as 10 %"); write "there can be".
+- fy7-s3 d: in m = ρlA, ρ is density, but in part a it is resistivity; part e writes ρ_Al (carried over).
+- fy7-s1 e: the 27.3 kV alternative omits the comparison with the 10 % variation that its tick requires (carried over).
+- fy7-s2 e: "felt most on an uphill" assumes full lamp power at low speed (B, minor, carried over).
 
 ## Checked
-- fy7-s2 e: F = 5,0 W : 5,236 m/s = 0,95493 N, so the new intermediate value 0,9549 N is right. It rounds to the stated 0,95 N; the old 0,955 N invited a second rounding to 0,96 N. The answer, the tick, the tolerance and "about a tenth of 10 N" agree with it, and no 0,955 is left in the Finnish texts.
-- fy7-s1 e: only the formula is split before ≈; numbers and signs are the same. 1,6627 : 1,8281 = 0,9095 ≈ 0,91, so about 9 % less energy, inside the 10 % variation.
-- The main numerical answers of all five tasks recomputed from the task data with my own script: they agree with the solutions and tasks.json.
-- Hash same at start and end.
+- Scope: delta, the diff of tasks.json and solutions.md since 9aeae7cdca.
+- s1 e: "smaller or greater than planned" removes the ambiguity of "varies by 10 %". m10 : m11 = 0.9095, so 9 % less energy lies inside the 10 % limit.
+- s2 e: the task now states that the lamp takes 3.0 W at the speed of part b, which the solution needs (the no-load voltage there is 9.9 V, not 6.0 V). Recomputed: 3.0 W : 0.60 = 5.0 W, F = 5.0 W : 5.236 m/s = 0.955 N, so 0.95 N stands.
+- s5 d: the task now asks for the angle difference that the rubric required. Recomputed for 587.56 and 588.99 nm: 20.64° and 20.70° (0.05°) in the first order, 44.84° and 44.97° (0.14°) in the second. Agrees with the solution.
+- s5 d alternative: other helium lines do tell helium from sodium, since the lamp is a hydrogen lamp.
+- The new intro sentence on reasonableness matches the rubrics' criterion.
+- practice.py check run: no errors. Hash a870fabdd2784e55 at the start and the end.

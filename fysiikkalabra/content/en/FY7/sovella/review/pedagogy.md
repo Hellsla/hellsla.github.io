@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b4959a7ffbda3e44
+CONTENT-HASH: f8ba644675820dbf
 
 ## Blocking
 (none)
 
 ## Polish
-Carried over from the previous report; these lines are not touched by the diff.
-- solutions.md: some Substitution steps do not follow the last symbolic form (s1 d, s2 b, s3 a, b, e).
-- tasks.json fy7-s4 c: "totally internally reflected" names the model; "stays inside the core" would not.
-- tasks.json fy7-s4 b, third criterion: "billet" should be "slab", as elsewhere in the task.
-- solutions.md fy7-s2 e: "as in an eddy-current brake" is not introduced here; drop it.
-- fy7-s3 e and fy7-s4 e link only to other topics' chapters, not to the conductor force (fy7-4) or thin film (fy7-14).
+- tasks.json intro: asks for a reasonableness check in every calculation task, but only s2 e and s3 e give a point for it. Say that only some parts score it.
+- tasks.json s2 e: the "speed of part b" phrase now occurs twice.
+- solutions.md s5 d, new accepted alternative (other helium lines, lamp spectra): it earns a tick that requires separating the maxima and writing the angle difference, which the alternative alone does not do. Require the calculated difference there too.
+- Earlier Polish on untouched lines, not re-checked: substitution steps (s1 d, s2 b, s3); s4 b-c wording; s2 e eddy-current mention; s3 e and s4 e chapter links.
 
 ## Checked
-- Delta review: the diff of tasks.json and solutions.md since the last PASS (commit a044892e6f, same two changes as since 88dd137528); the rest was not re-judged.
-- solutions.md, dynamo part e: the reworded Principle is clearer and keeps the reasoning (efficiency = fraction of the dynamo's input power reaching the light).
-- tasks.json, pyrometer criterion detail: reordered sentence removes the ambiguity about what "through radiation" modifies; meaning, points and criterion unchanged.
-- No prompt, figure, task demand or rubric point changed; docs/coverage/FY7.md not re-judged.
+- Delta review: diff of tasks.json and solutions.md since 9aeae7cdca only.
+- s1 e (10 % smaller or greater) and s2 e (3,0 W given) remove ambiguities without giving the answer; rubric demand unchanged.
+- s5 d: the requested angle-difference justification matches the existing tick.

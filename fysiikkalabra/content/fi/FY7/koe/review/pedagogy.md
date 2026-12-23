@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 207a4a659690be07
+CONTENT-HASH: 82739a073f98acb2
 
 ## Blocking
 (none)
 
 ## Polish
-- tasks.json k4-b (statement "Laske magneettikentän magneettivuon tiheys $B$"): "magneettikentän" is now redundant; "Laske magneettivuon tiheys $B$".
-- tasks.json k1: in items e, f and j the right option is clearly the longest.
-- solutions.md k3-c, k4-c, k6-a, k6-c: substitution steps do not use the last symbolic form (numbers correct).
-- tasks.json k6: "tehon $12\,\text{MW}$ vastaavan energian vuodessa" is heavy.
+- tasks.json intro: asks for a reasonableness check in every calculation task, but only k3 c and k6 a give a point for it. Say that only some parts score it.
+- tasks.json k5 b, conclusion detail: the discrepancy between orders 2 and 3 is not asked by the question; mark it as not required for the point.
+- tasks.json k7 a: the new sentence names Wien's law in an applied (Osa 3) task. Part b already named it, so nothing new is effectively disclosed; a neutral wording (choose variables so that the points lie on a line through the origin) would keep the investigation open.
+- solutions.md k7 "Hyväksytään myös", part c bullet: names no tick, unlike the other bullets.
+- Earlier Polish on untouched lines, not re-checked: k4 b wording; k1 e, f, j option lengths; substitution steps (k3 c, k4 c, k6 a, k6 c).
 
 ## Checked
-- Delta: diff of tasks.json and solutions.md since 79fb969f2e; the rest was not reread.
-- Terms: kuori, hilavakio and magneettivuon tiheys are used consistently in the changed text.
-- k2-a: giving $\Delta(r^2) \approx 2r\,\Delta r$ removes an unfamiliar error-propagation step; the student still computes the bars, plots and fits, so the graph task keeps its demand and its rubric stays fair.
-- k7-c: the solution and rubric now show the sum of relative uncertainties and also accept the quadrature value; the criterion stays observable and the conclusion (systematic) is unchanged.
-- solutions.md graph: the moved point labels are clear of the points by their coordinates (not rendered; no browser here).
-- k3-h and k2 common-mistake wording reads correctly.
+- Delta review: diff of tasks.json and solutions.md since 9aeae7cdca only.
+- k5 b now asks for nm and per cent, as the ticks require; "ideal" transformer and the k6 energy sentence remove ambiguities.
+- k7 c: tolerance 0,4 and the accepted conclusion are fair to a student's own b.
+- k2 and k4 solution wording is correct and clearer.
