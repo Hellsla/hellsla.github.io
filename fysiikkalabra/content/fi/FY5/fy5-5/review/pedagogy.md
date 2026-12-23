@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5964693add61c22d
+CONTENT-HASH: e4eb7d06118007be
 
 ## Blocking
 None.
 
 ## Polish
-None.
+None new in the diff.
 
 ## Checked
-batch delta review: added sentence on the more precise masses behind the table's g values is clear and helps a student who recomputes them; teacher-approved figures legible at 390 px.
+- Diff: the simulation's Käyttöohje (inquiry.json:115) now says each red force arrow starts at the centre of the body it acts on; matches the 390 and 1280 px captures.
+- Orange acceleration arrows are below the boulders, as the text says.
+- No leftover "forces above the boulders" wording in inquiry.json or lesson.md.
+- Finnish is correct and clear.
+- Colour is not the only cue: arrows carry F and a labels.
+- The new wording gives away no prediction: it does not compare the force magnitudes.
