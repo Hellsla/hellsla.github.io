@@ -1,0 +1,150 @@
+{
+  "title": "Dispersio: prisma ja sateenkaari",
+  "calc": {"x70": "70*pi/180", "s70": "x70 - x70**3/6 + x70**5/120 - x70**7/5040 + x70**9/362880 - x70**11/39916800", "sin_p": "s70/1.5143", "sin_v": "s70/1.5302", "z_p": "sin_p/sqrt(2*(1 + sqrt(1 - sin_p**2)))", "a_p": "2*(z_p + z_p**3/6 + 3*z_p**5/40 + 5*z_p**7/112 + 35*z_p**9/1152 + 63*z_p**11/2816)*180/pi", "z_v": "sin_v/sqrt(2*(1 + sqrt(1 - sin_v**2)))", "a_v": "2*(z_v + z_v**3/6 + 3*z_v**5/40 + 5*z_v**7/112 + 35*z_v**9/1152 + 63*z_v**11/2816)*180/pi", "d_a": "a_p - a_v", "ex2_v": "3.00e8/1.3375/1e8", "ex2_lam": "486/1.3375"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 11", "fig": "kalvo/title",
+     "keys": ["Taitekerroin riippuu **aallonpituudesta**", "Prisma erottaa valkoisen valon **värit**", "Sateenkaari syntyy **vesipisaroissa**"],
+     "notes": "Kysy: missä olet nähnyt sateenkaaren värit? Mistä ne tulevat, kun vesi ja lasi ovat värittömiä?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Mikä väri poikkeaa prismassa eniten?", "box": "Ennusta",
+     "left": [
+       {"p": "Valkoisen valon kimppu osuu lasiprismaan. Mikä kuva on oikea?", "f": false},
+       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b", "right": true}, {"fig": "kalvo/opt-c"}, {"fig": "kalvo/opt-d"}], "f": false},
+       {"p": "**B:** violetti poikkeaa eniten ja punainen vähiten."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kuvissa värien erot on liioiteltu. Tarkista seuraavalla kalvolla."},
+
+    {"type": "kokeile", "id": "prisma", "title": "Kruunulasi, $\\alpha_1 = 50^\\circ$: muuta huippukulmaa $A$", "poster": "fy7-11/prism",
+     "notes": "Aine kruunulasi, tulokulma $50^\\circ$. Muuta huippukulmaa: mitä värien erolle tapahtuu?"},
+
+    {"type": "muistiinpano", "id": "dispersio", "title": "Dispersio", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "**Dispersio:** aineen taitekerroin $n$ riippuu valon aallonpituudesta.", "f": false},
+       {"math": "n = \\frac{c}{v}", "main": true},
+       {"p": "Vedessä ja lasissa violetin $n$ on suurin, joten violetti etenee hitaimmin."},
+       {"p": "Kruunulasi: punaisen $n = 1{,}5143$, violetin $n = 1{,}5302$."},
+       {"p": "Väri määräytyy taajuudesta, joka ei muutu rajapinnassa."}
+     ],
+     "right": [{"fig": "kalvo/n-graph", "f": false}],
+     "notes": "Kuvaaja: kruunulasi N-BK7. Ilmassa kaikki värit etenevät käytännössä samalla nopeudella."},
+
+    {"type": "tilanne", "id": "newton", "title": "Värjääkö prisma valon?", "cols": "c64",
+     "left": [{"fig": "kalvo/newton", "f": false}],
+     "right": [
+       {"p": "Yksi väri ohjataan toiseen prismaan."},
+       {"p": "Se taittuu, mutta **ei hajoa** uusiksi väreiksi."},
+       {"p": "Värit ovat valmiina valkoisessa valossa. Prisma vain **erottaa** ne."}
+     ],
+     "notes": "Isaac Newtonin koe 1660-luvulta. Kysy ennen paljastusta: mitä toisesta prismasta tulee ulos? Kuvassa värien ero on liioiteltu."},
+
+    {"type": "muistiinpano", "id": "taittumislaki", "title": "Jokainen väri taittuu omalla kertoimellaan", "pen": true,
+     "left": [
+       {"p": "Taittumislaki ilmasta aineeseen:", "f": false},
+       {"math": "\\sin \\alpha_1 = n(\\lambda) \\sin \\alpha_2", "main": true},
+       {"list": ["$\\alpha_1$ tulokulma", "$\\alpha_2$ taitekulma", "$n(\\lambda)$ taitekerroin", "$\\lambda$ aallonpituus tyhjiössä"], "f": "sym"},
+       {"p": "Suurempi $n$: pienempi taitekulma eli suurempi suunnanmuutos."}
+     ],
+     "right": [{"fig": "kalvo/surface", "f": false}],
+     "notes": "Kuvassa värien ero on liioiteltu."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Valkoinen valo kruunulasiin", "box": "Esimerkki 1", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Valkoinen valo tulee ilmasta kruunulasilevyyn tulokulmassa $70{,}0^\\circ$. $n_\\text{p} = 1{,}5143$ ja $n_\\text{v} = 1{,}5302$.", "f": false},
+       {"p": "**a)** Kuinka suuret ovat punaisen ja violetin taitekulmat?", "f": false},
+       {"p": "**b)** Kuinka suuri kulma säteiden välille syntyy?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/surface-task", "f": false}],
+     "notes": "Kuvassa värien ero on liioiteltu."},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: kaksi väriä lasissa", "box": "Ratkaisu 1", "cols": "c64", "pen": true,
+     "left": [
+       {"h": "a) Kumpikin väri noudattaa taittumislakia"},
+       {"math": "\\sin \\alpha_2 = \\frac{\\sin \\alpha_1}{n}", "main": true},
+       {"math": "\\sin \\alpha_\\text{p} = \\frac{\\sin 70{,}0^\\circ}{1{,}5143} = {n:sin_p:5}"},
+       {"math": "\\sin \\alpha_\\text{v} = \\frac{\\sin 70{,}0^\\circ}{1{,}5302} = {n:sin_v:5}"},
+       {"math": "\\alpha_\\text{p} = {n:a_p:4}^\\circ, \\quad \\alpha_\\text{v} = {n:a_v:4}^\\circ"},
+       {"h": "b) Erotus pyöristämättömistä kulmista"},
+       {"math": "\\Delta\\alpha = \\alpha_\\text{p} - \\alpha_\\text{v} = {n:d_a:2}^\\circ"},
+       {"answer": "$\\alpha_\\text{p} = {n:a_p:3}^\\circ$, $\\alpha_\\text{v} = {n:a_v:3}^\\circ$, $\\Delta\\alpha = {n:d_a:2}^\\circ$"}
+     ],
+     "right": [{"fig": "kalvo/surface-sol", "f": false}],
+     "notes": "Järkevyys: molemmat kulmat ovat alle tulokulman, ja violetin kulma on pienempi. Ero on alle puoli astetta. Kuvassa värien ero on liioiteltu."},
+
+    {"type": "teoria", "id": "poikkeama", "title": "Prisma: kaksi taittumista", "cols": "c46", "pen": false,
+     "left": [
+       {"math": "\\alpha_2 + \\alpha_3 = A", "f": false},
+       {"math": "\\delta = \\alpha_1 + \\alpha_4 - A", "main": true},
+       {"p": "$A$ on huippukulma ja $\\delta$ **poikkeamakulma**."},
+       {"p": "Kruunulasi, $A = 60^\\circ$, $\\alpha_1 = 50^\\circ$:"},
+       {"math": "\\delta_\\text{p} = {n:k1-60-p:3}^\\circ, \\quad \\delta_\\text{v} = {n:k1-60-v:3}^\\circ", "f": "arvot"},
+       {"p": "Violetti poikkeaa eniten.", "f": "arvot"}
+     ],
+     "right": [{"fig": "kalvo/prism-angles", "crop": "20 0 560 336", "f": false}],
+     "notes": "Ikkunalasin pinnat ovat yhdensuuntaiset, prisman vinot: siksi prisma levittää värit näkyviin."},
+
+    {"type": "kokeile", "id": "aine", "title": "$A = 60^\\circ$, $\\alpha_1 = 50^\\circ$: missä aineessa värit erkanevat eniten?", "poster": "fy7-11/prism",
+     "notes": "Pidä $A = 60^\\circ$ ja $\\alpha_1 = 50^\\circ$. Ennustakaa, sitten vaihda ainetta: kruunulasi, flinttilasi, vesi."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Sininen valo vedessä", "box": "Esimerkki 2", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "Sinisen valon aallonpituus tyhjiössä on $486\\,\\text{nm}$, ja veden taitekerroin sille on $1{,}3375$. $c = 3{,}00 \\cdot 10^8\\,\\text{m/s}$.", "f": false},
+       {"p": "**a)** Kuinka nopeasti valo etenee vedessä?", "f": false},
+       {"p": "**b)** Kuinka suuri on sen aallonpituus vedessä?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/wave", "f": false}],
+     "notes": "Ilman aallonpituus on lähes sama kuin tyhjiössä."},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: sininen valo vedessä", "box": "Ratkaisu 2", "cols": "c64", "pen": false,
+     "left": [
+       {"h": "a) Taitekerroin kertoo, kuinka paljon valo hidastuu"},
+       {"math": "n = \\frac{c}{v} \\;\\Rightarrow\\; v = \\frac{c}{n}"},
+       {"math": "v = \\frac{3{,}00 \\cdot 10^8\\,\\text{m/s}}{1{,}3375} = {n:ex2_v:3} \\cdot 10^8\\,\\text{m/s}"},
+       {"h": "b) Taajuus ei muutu: $c = f\\lambda_0$ ja $v = f\\lambda$"},
+       {"math": "\\frac{\\lambda}{\\lambda_0} = \\frac{v}{c} \\;\\Rightarrow\\; \\lambda = \\frac{\\lambda_0}{n}", "main": true},
+       {"math": "\\lambda = \\frac{486\\,\\text{nm}}{1{,}3375} = {n:ex2_lam:3}\\,\\text{nm}"},
+       {"answer": "$v = {n:ex2_v:3} \\cdot 10^8\\,\\text{m/s}$, $\\lambda = {n:ex2_lam:3}\\,\\text{nm}$"}
+     ],
+     "right": [{"fig": "kalvo/wave-sol", "f": false}],
+     "notes": "Väri säilyy, koska taajuus säilyy, vaikka aallonpituus lyhenee."},
+
+    {"type": "teoria", "id": "pisara", "title": "Sateenkaari syntyy pisaroissa", "cols": "c46", "pen": false,
+     "left": [
+       {"p": "1. Valo **taittuu** pisaraan.", "f": false},
+       {"p": "2. Se **heijastuu** pisaran takapinnasta."},
+       {"p": "3. Se **taittuu** ulos."},
+       {"p": "Violetti taittuu enemmän, joten värit erkanevat."},
+       {"math": "\\theta = 4\\beta - 2\\alpha"},
+       {"p": "$\\theta$: kulma, jossa valo näkyy vastapisteen suunnasta."}
+     ],
+     "right": [{"fig": "fy7-11/drop", "f": false}],
+     "notes": "Vastapiste on oman pään varjon suunnassa. Kuvassa värien ero on liioiteltu."},
+
+    {"type": "muistiinpano", "id": "kaari", "title": "Punainen on ulkoreunalla", "cols": "c46", "pen": true,
+     "left": [
+       {"p": "Aurinko on **selän takana**.", "f": false},
+       {"p": "Kirkkain punainen näkyy $42^\\circ$:n ja violetti $40{,}6^\\circ$:n kulmassa **vastapisteestä**."},
+       {"p": "Samassa kulmassa olevat pisarat muodostavat ympyrän."},
+       {"p": "Punaisen ympyrä on suurempi: **punainen ulkona**, violetti sisällä."}
+     ],
+     "right": [{"fig": "fy7-11/observer", "f": false}],
+     "notes": "Jokainen katsoja näkee oman sateenkaarensa: silmään tulee eri pisaroista eri väriä. Kuvan kulmat eivät ole mittakaavassa."},
+
+    {"type": "tilanne", "id": "korkeus", "title": "Milloin sateenkaaren voi nähdä?", "cols": "c64",
+     "left": [{"fig": "kalvo/height", "f": false}],
+     "right": [
+       {"p": "Aurinko on korkeudella $h$, joten vastapiste on $h$ horisontin **alapuolella**."},
+       {"math": "\\text{huippu} = 42^\\circ - h"},
+       {"p": "Jos $h > 42^\\circ$, pääkaarta ei näy tasaiselta maalta."}
+     ],
+     "notes": "Kysy: mihin aikaan päivästä sateenkaaria näkyy keskikesällä, ja miksi?"},
+
+    {"type": "pohdi", "id": "sivukaari", "title": "Miksi sivukaari on himmeämpi?", "cols": "c46",
+     "left": [
+       {"p": "Pääkaaren ulkopuolella näkyy joskus toinen kaari. Siinä valo heijastuu pisarassa **kahdesti**.", "f": false},
+       {"p": "Jokaisessa heijastuksessa osa valosta pääsee ulos, joten silmään tuleva valo heikkenee."},
+       {"p": "Sivukaaressa värit ovat päinvastaisessa järjestyksessä: punainen on sisäreunalla."}
+     ],
+     "right": [{"fig": "kalvo/secondary", "f": false}],
+     "notes": "Punainen näkyy noin $50^\\circ$:n ja violetti noin $54^\\circ$:n kulmassa vastapisteestä."}
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "title": "Soveltava luku: langaton lataus, induktioliesi ja kuituyhteys",
+  "calc": {"c1_e": "14*2*pi*120000*0.55e-6", "c1_e2": "14*2*pi*120000*0.20e-6", "c2_A": "0.22*65", "c2_P": "3.0*10**(-0.22*65/10)", "c2_share": "100*10**(-0.22*65/10)"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 16", "fig": "kalvo/title",
+     "keys": ["**Induktio** lataa puhelimen", "**Pyörrevirrat** kuumentavat kattilan", "**Kokonaisheijastuminen** pitää valon kuidussa"],
+     "notes": "Kysy jokaisesta laitteesta ensin: mikä ilmiö on takana ja mikä voisi rajoittaa toimintaa?"},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Puhelin nostetaan irti laturista. Paljonko jännitteestä jää?", "box": "Ennusta",
+     "left": [
+       {"p": "Etäisyys kasvaa: $3\\,\\text{mm} \\to 20\\,\\text{mm}$. Lähetinkäämin virta pysyy samana. Käämien säde on $20\\,\\text{mm}$.", "f": false},
+       {"options": [{"fig": "kalvo/share-all"}, {"fig": "kalvo/share-half"}, {"fig": "kalvo/share-fifth", "right": true}, {"fig": "kalvo/share-none"}], "f": false},
+       {"p": "**C:** mallin mukaan ${n:sim-e0-20-3:3}\\,\\text{V} \\to {n:sim-e0-20-20:3}\\,\\text{V}$."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Mallissa molempien käämien säde on $20\\,\\text{mm}$. Tarkista sitten simulaatiolla."},
+
+    {"type": "kokeile", "id": "lataus-sim", "title": "$z = 3 \\to 20\\,\\text{mm}$. Mitä kenttäviivoille käy?", "poster": "fy7-16/charger",
+     "notes": "Säädä käämien etäisyyttä $z$: $3 \\to 20\\,\\text{mm}$. Säädä sitten lähetinkäämin sädettä $R_1$, kun $z = 20\\,\\text{mm}$."},
+
+    {"type": "muistiinpano", "id": "ilmiot", "title": "Kolme laitetta, kaksi ilmiötä", "pen": true, "cols": "c46",
+     "left": [
+       {"p": "**Sähkömagneettinen induktio:** muuttuva magneettivuo synnyttää jännitteen.", "f": false},
+       {"p": "Silmukkaan tai käämiin: **langaton laturi**."},
+       {"p": "Metalliin pyörrevirtoja: **induktioliesi**."},
+       {"p": "**Kokonaisheijastuminen:** valo pysyy ytimessä, kun tulokulma on rajakulmaa suurempi: **kuituyhteys**."}
+     ],
+     "right": [{"img": "pics/fy7/induction-hob.webp", "alt": "Induktioliesi ja teräskattila keittoalueella.", "f": false}]},
+
+    {"type": "teoria", "id": "muuntaja", "title": "Langaton laturi: muuntaja ilman rautasydäntä", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Alustassa **lähetinkäämi**, puhelimessa **vastaanotinkäämi**.", "f": false},
+       {"p": "Vaihtovirta, noin $100$–$200\\,\\text{kHz}$, synnyttää vaihtuvan kentän."},
+       {"p": "Ilman sydäntä kenttäviivat kääntyvät takaisin jo lähellä käämiä."},
+       {"p": "Kun etäisyys kasvaa, **vuo ja jännite pienenevät jyrkästi**."}
+     ],
+     "right": [{"fig": "kalvo/charger", "crop": "20 5 560 370", "f": false}],
+     "notes": "Ferriittilevy käämien takana kokoaa kenttää ja estää sitä kuumentamasta puhelimen metalliosia."},
+
+    {"type": "muistiinpano", "id": "jannite", "title": "Langattoman laturin jännite", "pen": true,
+     "left": [
+       {"p": "Induktiolaki: jännite riippuu vuon **muutosnopeudesta**.", "f": false},
+       {"math": "e = -N \\frac{\\Delta\\Phi}{\\Delta t}"},
+       {"p": "Sinimuotoisen vuon huippuarvo on $\\Phi_0$. Kuten generaattorissa:"},
+       {"math": "e_0 = N \\cdot 2\\pi f \\cdot \\Phi_0", "main": true, "f": "k"},
+       {"symbols": [["$e_0$", "huippujännite ($\\text{V}$)"], ["$N$", "kierroksia"], ["$f$", "taajuus ($\\text{Hz}$)"], ["$\\Phi_0$", "yhden kierroksen läpi ($\\text{Wb}$)"]], "f": "k"}
+     ],
+     "right": [{"fig": "kalvo/sine", "f": false}],
+     "notes": "Suuri taajuus tekee muutoksesta nopean, joten pienikin vuo riittää. Kuvassa $|e|$ on suurin, kun $\\Phi$ kulkee nollan kautta."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Puhelin laturilla ja vähän sivussa", "box": "Esimerkki 1", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "Vastaanotinkäämissä on $14$ kierrosta, ja laturin taajuus on $120\\,\\text{kHz}$. Vuo vaihtelee sinimuotoisesti.", "f": false},
+       {"p": "**a)** Yhden kierroksen läpi kulkevan vuon huippuarvo on $0{,}55\\,\\mu\\text{Wb}$. Mikä on jännitteen huippuarvo?", "f": false},
+       {"p": "**b)** Puhelin siirtyy sivuun, ja vuon huippuarvo on enää $0{,}20\\,\\mu\\text{Wb}$. Mikä on huippuarvo nyt?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/rx", "crop": "60 5 480 490", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: puhelin laturilla", "box": "Ratkaisu 1", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "$N = 14$, $\\ f = 1{,}20 \\cdot 10^{5}\\,\\text{Hz}$, $\\ 1\\,\\mu\\text{Wb} = 10^{-6}\\,\\text{Wb}$", "f": false},
+       {"h": "a) Sinimuotoinen vuo: huippujännite"},
+       {"math": "e_0 = N \\cdot 2\\pi f \\cdot \\Phi_0", "main": true},
+       {"math": "e_0 = 14 \\cdot 2\\pi \\cdot 1{,}20 \\cdot 10^{5}\\,\\tfrac{1}{\\text{s}} \\cdot 0{,}55 \\cdot 10^{-6}\\,\\text{Wb} = {n:c1_e:3}\\,\\text{V}"},
+       {"h": "b) Vain vuo muuttuu"},
+       {"math": "e_0 = 14 \\cdot 2\\pi \\cdot 1{,}20 \\cdot 10^{5}\\,\\tfrac{1}{\\text{s}} \\cdot 0{,}20 \\cdot 10^{-6}\\,\\text{Wb} = {n:c1_e2:3}\\,\\text{V}"},
+       {"answer": "a) ${n:c1_e:2}\\,\\text{V}$, b) ${n:c1_e2:2}\\,\\text{V}$"}
+     ],
+     "right": [{"fig": "kalvo/rx-side", "f": false}],
+     "notes": "Järkevyys: jännite on suoraan verrannollinen vuohon, joten pienempi vuo antaa samassa suhteessa pienemmän jännitteen."},
+
+    {"type": "tilanne", "id": "liesi", "title": "Induktioliesi: kattilan pohja kuumenee", "cols": "c64",
+     "left": [{"fig": "kalvo/hob", "f": false}],
+     "right": [
+       {"p": "Vaihtuva kenttä kulkee lasin läpi ja synnyttää pohjaan **pyörrevirtoja**."},
+       {"p": "Pohjan resistanssissa sähköenergia muuttuu pohjan sisäenergiaksi."},
+       {"p": "**Lasi ei johda sähköä:** se lämpenee vain kuumasta kattilasta."},
+       {"p": "Kuvan hetkellä kelan virta kasvaa.", "f": false}
+     ],
+     "notes": "Kuvan hetkellä kelan virta kasvaa, joten pyörrevirta kiertää vastakkaiseen suuntaan (Lenzin laki). Vaihtovirralla suunnat vaihtuvat koko ajan. Piste: virta ulos paperista, risti: sisään."},
+
+    {"type": "pohdi", "id": "alumiini", "title": "Miksi alumiinikattila ei kuumene?", "cols": "c46",
+     "left": [
+       {"p": "Sama liesi, sama kela. Teräskattilassa vesi kiehuu, alumiinikattilalla liesi ei yleensä edes käynnisty.", "f": false},
+       {"p": "**Teräs:** ferromagneettinen pohja vahvistaa ja kokoaa kenttää.", "f": "fe"},
+       {"p": "Virta kulkee ohuessa pintakerroksessa: $R$ on suuri, ja pohja lämpenee nopeasti.", "f": "fe"},
+       {"p": "**Alumiini:** johtaa hyvin, $R$ jää pieneksi ja lämpenemistä tulee vähän.", "f": "al"}
+     ],
+     "right": [{"fig": "kalvo/pans", "f": false}],
+     "notes": "Periaate ei vaadi ferromagneettisuutta: myös muut johteet lämpenevät, jos laite on suunniteltu niille."},
+
+    {"type": "pohdi", "id": "hukka", "title": "Mihin ylimääräinen energia menee?", "cols": "c46",
+     "left": [
+       {"p": "Puhelin ladattiin tyhjästä täyteen: johdolla, latausalustalla ja alustalla, jossa käämit olivat sivussa.", "f": false},
+       {"p": "Vain osa vuosta osuu vastaanottimeen, joten lähettimessä tarvitaan suurempi virta."},
+       {"p": "Käämien resistanssissa $P = RI^2$: laturi ja puhelin lämpenevät."}
+     ],
+     "right": [{"fig": "kalvo/energy", "f": false}],
+     "notes": "Yksi laitevertailu vuodelta 2020 (OneZero). Ero riippuu laturista, puhelimesta, lataustavasta ja kohdistuksesta. Kolikko tai avain välissä kuumenee pyörrevirtojen takia, joten laturi keskeyttää latauksen."},
+
+    {"type": "teoria", "id": "kuitu", "title": "Kuituyhteys: valo kulkee lasissa", "pen": false, "cols": "c46",
+     "left": [
+       {"p": "Tieto kulkee infrapunavalon **pulsseina** kuidun ytimessä.", "f": false},
+       {"p": "Ytimen taitekerroin on hieman suurempi kuin kuoren."},
+       {"math": "v = \\frac{c}{n}"},
+       {"p": "Kun $n = 1{,}47$, viive on noin ${n:delay-per-km:2}\\,\\mu\\text{s}$ kilometrillä."},
+       {"p": "Lasi vaimentaa valoa: osa **absorboituu**, osa **siroaa**."}
+     ],
+     "right": [{"fig": "kalvo/fibre", "f": false}]},
+
+    {"type": "muistiinpano", "id": "vaimennus", "title": "Vaimennus desibeleinä", "pen": true,
+     "left": [
+       {"p": "Teho kuidun alussa $P_0$, lopussa $P$:", "f": false},
+       {"math": "A = 10\\,\\text{dB} \\cdot \\lg \\frac{P_0}{P}", "main": true},
+       {"math": "A = aL", "main": true, "f": "al"},
+       {"symbols": [["$A$", "vaimennus ($\\text{dB}$)"], ["$a$", "kerroin ($\\text{dB/km}$)"], ["$L$", "pituus ($\\text{km}$)"], ["$P$", "teho ($\\text{W}$)"]], "f": "al"},
+       {"p": "Joka $10\\,\\text{dB}$: teho **kymmenesosaan**. Noin $3\\,\\text{dB}$ puolittaa."}
+     ],
+     "right": [{"fig": "kalvo/loss", "f": false}],
+     "notes": "$A = aL$ pätee, kun kuitu on koko matkalta samanlaista. Peräkkäisten osuuksien, liitosten ja mutkien desibelit lasketaan yhteen. Kuvaajassa $a = 0{,}18\\,\\text{dB/km}$."},
+
+    {"type": "esimerkki", "id": "esim2", "title": "Kuinka paljon valoa pääsee perille?", "box": "Esimerkki 2", "pen": false, "cols": "c64",
+     "left": [
+       {"p": "Kuituyhteyden pituus on $65\\,\\text{km}$ ja vaimennuskerroin $0{,}22\\,\\text{dB/km}$. Lähetin syöttää kuituun tehon $3{,}0\\,\\text{mW}$. Liitosten vaimennusta ei oteta huomioon.", "f": false},
+       {"p": "**a)** Kuinka suuri on yhteyden vaimennus?", "f": false},
+       {"p": "**b)** Kuinka suuri teho saapuu vastaanottimeen?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/link", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: valoa perille", "box": "Ratkaisu 2", "pen": true, "cols": "c64",
+     "left": [
+       {"p": "$L = 65\\,\\text{km}$, $\\ a = 0{,}22\\,\\text{dB/km}$, $\\ P_0 = 3{,}0\\,\\text{mW}$", "f": false},
+       {"h": "a) Samanlainen kuitu koko matkalla"},
+       {"math": "A = aL = 0{,}22\\,\\tfrac{\\text{dB}}{\\text{km}} \\cdot 65\\,\\text{km} = {n:c2_A:3}\\,\\text{dB}"},
+       {"h": "b) Ratkaistaan $P$ määritelmästä"},
+       {"math": "\\lg \\frac{P_0}{P} = \\frac{A}{10\\,\\text{dB}} \\;\\Rightarrow\\; P = P_0 \\cdot 10^{-\\frac{A}{10\\,\\text{dB}}}", "main": true},
+       {"math": "P = 3{,}0\\,\\text{mW} \\cdot 10^{-\\frac{{n:c2_A:3}\\,\\text{dB}}{10\\,\\text{dB}}} = {n:c2_P:3}\\,\\text{mW}"},
+       {"answer": "a) $A \\approx {n:c2_A:2}\\,\\text{dB}$, b) $P \\approx {n:c2_P:2}\\,\\text{mW}$"}
+     ],
+     "right": [{"fig": "kalvo/link", "f": false}],
+     "notes": "Järkevyys: $10\\,\\text{dB}$ jättää kymmenesosan ja $20\\,\\text{dB}$ sadasosan, joten $14\\,\\text{dB}$:n jälkeen on jäljellä muutama prosentti (${n:c2_share:2}\\,\\%$)."}
+  ]
+}
