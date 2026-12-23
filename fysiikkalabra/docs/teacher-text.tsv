@@ -647,3 +647,34 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy4-16	content/fi-easy/FY4/fy4-16/exercises/solutions.md	775b744381324fe8	260bcc486592043c	Opettajan sana koordinaattorin chatissa 23.12.2026 (B 860, hyvaksyntanippu-3, vastausrajat patch-fy4)
 2026-12-23	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/exercises/exercises.json	a3b7982c8cb6b555	41828f129e38edd3	Opettajan sana koordinaattorin chatissa 23.12.2026 (B 860, hyvaksyntanippu-3, vastausrajat patch-fy4)
 2026-12-23	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/exercises/solutions.md	ee5143eef20bc171	2cf6c5aeaac8f0e2	Opettajan sana koordinaattorin chatissa 23.12.2026 (B 860, hyvaksyntanippu-3, vastausrajat patch-fy4)
+2026-12-23	fi	fy4-1	content/fi/FY4/fy4-1/inquiry.json	324cef757d4d7b82	8cf0bb6e2315d709	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi	fy4-1	content/fi/FY4/fy4-1/lesson.md	3dfad2bd474207c4	1a17a6f6b1869138	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-1	content/en/FY4/fy4-1/inquiry.json	3840f8b8665f580f	43c432e0484cd10b	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi-easy	fy4-1	content/fi-easy/FY4/fy4-1/inquiry.json	2a2b1780786f65a2	0cbb4676d1cb3b4c	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi-easy	fy4-1	content/fi-easy/FY4/fy4-1/lesson.md	41f1d4343495e925	0736a88e51dfa2c9	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi	fy4-5	content/fi/FY4/fy4-5/lesson.md	7bfd417a6c6bda29	bc4c33793bccf5f8	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-5	content/en/FY4/fy4-5/lesson.md	ddb40b3704d5c125	f54effaee53dee51	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi-easy	fy4-5	content/fi-easy/FY4/fy4-5/lesson.md	945578b623be9f96	7efef825452f1821	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi	fy4-7	content/fi/FY4/fy4-7/inquiry.json	503a4a291461786c	3fa65c152deed790	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-7	content/en/FY4/fy4-7/figures.json	edf1175ea2c9df86	f7d8a8906b8294e0	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-7	content/en/FY4/fy4-7/inquiry.json	5c41ea4a57031175	f6dda5abb2790589	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-7	content/en/FY4/fy4-7/lesson.md	5e6475d9898ff1dd	348e713e6e76596c	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-7	content/en/FY4/fy4-7/exercises/solutions.md	c028cc93f1ea2f32	b06a91fd52df11d3	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/inquiry.json	98e3739899f6cfb4	8614efbfa2d5eea1	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi	fy4-9	content/fi/FY4/fy4-9/inquiry.json	cc536a94c90b97b2	f46eefbeedc06b6d	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-9	content/en/FY4/fy4-9/inquiry.json	5a8fbebe542f7a00	3c1b0b78a3e23f69	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-9	content/en/FY4/fy4-9/lesson.md	c9d6cd24ca25dc31	c593cae25c13fd06	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-9	content/en/FY4/fy4-9/exercises/exercises.json	66a5b415ef3e4fa3	88528b2c6ac5148d	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi-easy	fy4-9	content/fi-easy/FY4/fy4-9/inquiry.json	7beabefe19f06daa	c2c8023951bf8ea7	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi	fy4-10	content/fi/FY4/fy4-10/inquiry.json	ad2ee9ab36dd5522	1f33429bfa92504e	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-10	content/en/FY4/fy4-10/inquiry.json	08ab7988a491aad4	0707d1c31017e0ff	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-10	content/en/FY4/fy4-10/exercises/solutions.md	7b1f7c9400e27ad7	6bbea02dc61de431	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi-easy	fy4-10	content/fi-easy/FY4/fy4-10/inquiry.json	c9be164e444d7bcd	1c95765d94f9462e	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi	fy4-11	content/fi/FY4/fy4-11/inquiry.json	eab97dc7c5a65864	d0fcf4c5658e0f68	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-11	content/en/FY4/fy4-11/inquiry.json	ed2208a75be67495	5a0681879c78e1dc	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi-easy	fy4-11	content/fi-easy/FY4/fy4-11/inquiry.json	856df21fafad6fe2	628c5dd272c033d1	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi	fy4-15	content/fi/FY4/fy4-15/inquiry.json	1dbb0ebc055fa6b9	28bf8c3baa2917fa	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-15	content/en/FY4/fy4-15/inquiry.json	665889627df77f09	560165458c07559c	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-15	content/en/FY4/fy4-15/lesson.md	86c8280961bbf084	f8ec09f8d8fb0f9d	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	en	fy4-15	content/en/FY4/fy4-15/exercises/solutions.md	0d9754bcf3bd1b1a	7cb2a0326f7dc264	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
+2026-12-23	fi-easy	fy4-15	content/fi-easy/FY4/fy4-15/inquiry.json	f8ab14023f18a006	ffc609b9b85d6b58	B 860, B 867, B 868, B 869 (P10), B 871, B 878 (docs/hyvaksynnat.md, main); englanti A1
