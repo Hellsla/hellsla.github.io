@@ -1,0 +1,461 @@
+{
+ "title": "Energy pro­duction, the environment and climate change",
+ "calc": {
+  "e1": "490*4800/1e6",
+  "d": "(230-24)*25000/1e6"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · chapter 8",
+   "fig": "fy2-8/hero",
+   "keys": [
+    "The **greenhouse effect** and its strengthening",
+    "**Emissions** $m = eE$",
+    "**Life-cycle** emissions"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Why does it matter how electricity is produced?",
+   "left": [
+    {
+     "p": "The electricity from the socket is always the same.",
+     "f": false
+    },
+    {
+     "p": "Yet the amount of $\\text{CO}_2$ that ends up in the atmosphere depends on how it was produced. Why?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-8/hero",
+     "f": false,
+     "crop": "0 20 580 540"
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kasvihuone",
+   "title": "The greenhouse effect",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Radiation from the Sun passes largely through the atmosphere.",
+     "f": false
+    },
+    {
+     "p": "The ground emits **thermal radiation**, which **greenhouse gases** absorb and partly radiate back."
+    },
+    {
+     "p": "The most important: water vapour, $\\text{CO}_2$ and methane $\\text{CH}_4$."
+    },
+    {
+     "p": "The natural effect keeps the Earth habitable."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/greenhouse",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "What about an atmosphere without greenhouse gases?",
+   "box": "Predict",
+   "notes": "The effective temperature of a simple radiation balance model is about $-18\\,{}^\\circ\\text{C}$, while the mean surface temperature is about $+15\\,{}^\\circ\\text{C}$. The number is not an exact prediction, because clouds and ice cover would change too.",
+   "left": [
+    {
+     "p": "The Sun would shine as strongly as now.",
+     "f": false
+    },
+    {
+     "p": "**A:** the ground would warm up",
+     "f": false
+    },
+    {
+     "p": "**B:** the ground would cool by tens of degrees",
+     "f": false
+    },
+    {
+     "p": "**C:** the temperature would not change",
+     "f": false
+    },
+    {
+     "p": "**D:** the ground would cool only a little",
+     "f": false
+    },
+    {
+     "p": "**B is right:** thermal radiation would escape to space almost unhindered."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nogreen",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "kokeile",
+   "id": "kokeile-kasvihuone",
+   "title": "The greenhouse effect: change the amount of gases",
+   "poster": "kalvo/greenhouse",
+   "notes": "Start with no greenhouse gases and add them little by little. Note that the temperatures are rounded values from sources, not calculated ones."
+  },
+  {
+   "type": "teoria",
+   "id": "muutos",
+   "title": "Climate change",
+   "cols": "c46",
+   "notes": "Map: NASA GISTEMP, the mean temperature of 2025 compared with the average of 1951–1980; a visualisation of measurement data.",
+   "left": [
+    {
+     "p": "Added greenhouse gases slow the escape of thermal radiation more and more.",
+     "f": false
+    },
+    {
+     "p": "The mean temperature of the Earth is rising."
+    },
+    {
+     "p": "$\\text{CO}_2$ concentration: about $280\\,\\text{ppm}$ before industrialisation, about $424\\,\\text{ppm}$ in 2024 (WMO)."
+    },
+    {
+     "p": "**Climate** is the long-term average and variation of the weather."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/gistemp-2025-anomaly-map.webp",
+     "alt": "World map: temperature anomaly of 2025.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "polttaminen",
+   "title": "Why does burning add carbon dioxide?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Fossil fuels are the chemical energy of ancient organisms.",
+     "f": false
+    },
+    {
+     "math": "\\text{C} + \\text{O}_2 \\rightarrow \\text{CO}_2",
+     "main": true
+    },
+    {
+     "p": "The carbon has been underground for millions of years."
+    },
+    {
+     "p": "Burning biomass also releases carbon dioxide; new growth binds it if the vegetation grows back, and only over decades."
+    },
+    {
+     "p": "Burning hydrogen produces only water."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/burning",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Coal or wind power: how large a difference?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The same amount of electricity. How many times larger are the life-cycle emissions of coal?",
+     "f": false
+    },
+    {
+     "p": "**A:** about $2$ times",
+     "f": false
+    },
+    {
+     "p": "**B:** about $10$ times",
+     "f": false
+    },
+    {
+     "p": "**C:** about $70$ times",
+     "f": false
+    },
+    {
+     "p": "**D:** wind power has no emissions",
+     "f": false
+    },
+    {
+     "p": "**C is right:** $820 : 12 \\approx 68$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lifecycle"
+    }
+   ],
+   "cols": "c64"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "elinkaari",
+   "title": "Life-cycle emissions",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Construction, fuel, operation and demolition are added up.",
+     "f": false
+    },
+    {
+     "p": "The sum is divided by the energy produced over the life cycle."
+    },
+    {
+     "p": "Other greenhouse gases are converted into **carbon dioxide equivalents** ($\\text{CO}_2$-eq)."
+    },
+    {
+     "p": "Wind, solar and nuclear power are **low-emission**, not emission-free."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-8/hero",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "paastot",
+   "title": "Life-cycle emissions (IPCC AR5, 2014)",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy2-8/emissions",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Medians, $\\text{g}$ $\\text{CO}_2$-eq per kilowatt-hour.",
+     "f": false
+    },
+    {
+     "p": "The $\\text{CO}_2$ from burning biomass is counted as **zero** (an accounting assumption)."
+    },
+    {
+     "p": "The real effect depends on where the biomass comes from and how quickly the carbon is bound again."
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Calculating emissions",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "m = eE",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$m$",
+       "emissions"
+      ],
+      [
+       "$e$",
+       "emission factor"
+      ],
+      [
+       "$E$",
+       "energy"
+      ]
+     ]
+    },
+    {
+     "p": "Units: $m$ ($\\text{g}$), $e$ ($\\text{g/kWh}$), $E$ ($\\text{kWh}$)."
+    },
+    {
+     "p": "$\\text{kWh}$ cancels, leaving grams."
+    },
+    {
+     "p": "$1\\,\\text{kWh} = 3.6\\,\\text{MJ}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mass-eq",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "pohdi",
+   "id": "kestava",
+   "title": "Is there a best kind of power station?",
+   "left": [
+    {
+     "p": "No. Climate impact, land use, waste, safety, price and the availability of electricity are weighed."
+    },
+    {
+     "p": "Sun and wind: a large area, dependence on the weather."
+    },
+    {
+     "p": "Hydropower: dams change rivers. Nuclear power: radioactive waste."
+    },
+    {
+     "p": "A **sustainable energy economy** meets present needs without taking opportunities away from future generations."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/choices",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Emissions from a family's electricity",
+   "box": "Example 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "An example family uses $4800\\,\\text{kWh}$ of electricity a year. The electricity is produced from natural gas, $e = 490\\,\\text{g/kWh}$.",
+     "f": false
+    },
+    {
+     "p": "How many tonnes of carbon dioxide equivalent are produced a year?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/family",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Solution: the family's emissions",
+   "box": "Solution 1",
+   "cols": "c64",
+   "notes": "The same electricity from wind power: about $58\\,\\text{kg}$, about $41$ times less.",
+   "left": [
+    {
+     "p": "$E = 4800\\,\\text{kWh}$, $\\ e = 490\\,\\text{g/kWh}$",
+     "f": false
+    },
+    {
+     "p": "**Principle:** emissions are directly proportional to energy."
+    },
+    {
+     "math": "m = eE",
+     "main": true
+    },
+    {
+     "math": "m = 490\\,\\tfrac{\\text{g}}{\\text{kWh}} \\cdot 4800\\,\\text{kWh}"
+    },
+    {
+     "math": "m = 2\\,352\\,000\\,\\text{g} \\approx {n:e1:2}\\,\\text{t}",
+     "f": "a"
+    },
+    {
+     "answer": "about ${n:e1:2}\\,\\text{t}$ ($\\text{CO}_2$-eq)"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/family-end",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "The electricity of a sports hall",
+   "box": "Example 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "An example sports hall uses $25\\,\\text{MWh}$ of electricity a year. Compare the life-cycle emissions. The emission factor is $230\\,\\text{g/kWh}$ for biomass and $24\\,\\text{g/kWh}$ for hydropower.",
+     "f": false
+    },
+    {
+     "h": "a) How much smaller are the emissions with hydropower?"
+    },
+    {
+     "h": "b) What does the figure for biomass leave out?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hall",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: sports hall",
+   "box": "Solution 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$E = 25\\,\\text{MWh} = 25\\,000\\,\\text{kWh}$",
+     "f": false
+    },
+    {
+     "h": "a) The difference in emissions"
+    },
+    {
+     "math": "\\Delta m = (e_\\text{bio} - e_\\text{water})E",
+     "main": true
+    },
+    {
+     "math": "\\Delta m = (230 - 24)\\,\\tfrac{\\text{g}}{\\text{kWh}} \\cdot 25\\,000\\,\\text{kWh} \\approx {n:d:2}\\,\\text{t}",
+     "f": "a"
+    },
+    {
+     "h": "b) What the figure leaves out"
+    },
+    {
+     "p": "The $\\text{CO}_2$ from burning is counted as zero, and binding it again takes decades."
+    },
+    {
+     "answer": "a) about ${n:d:2}\\,\\text{t}$ ($\\text{CO}_2$-eq), b) the $\\text{CO}_2$ from burning"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hall-end",
+     "f": false
+    }
+   ],
+   "pen": false
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "title": "Transferring energy: electricity and heat",
+ "calc": {
+  "pe": "0.91*245",
+  "ha": "0.09*245",
+  "lh": "410/0.88",
+  "hv": "410/0.88-410",
+  "pw": "(410/0.88-410)/168"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · chapter 7",
+   "fig": "fy2-7/hero",
+   "keys": [
+    "The **electricity grid** and **district heating**",
+    "**Transmission loss** $E_\\text{loss} = E_\\text{sent} - E_\\text{arrived}$",
+    "Storage transfers energy in time"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Why is the voltage in power lines hundreds of kilovolts?",
+   "left": [
+    {
+     "p": "A wall socket gives $230\\,\\text{V}$, but the voltage in the lines crossing a field is much higher.",
+     "f": false
+    },
+    {
+     "p": "And why are district heating pipes wrapped in thick insulation?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/hero",
+     "f": false,
+     "crop": "640 180 560 420"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "verkko",
+   "title": "The electricity grid",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Power lines of the national grid: $110\\text{–}400\\,\\text{kV}$.",
+     "f": false
+    },
+    {
+     "p": "Distribution network: first $20\\,\\text{kV}$, finally $0.4\\,\\text{kV}$."
+    },
+    {
+     "p": "$230\\,\\text{V}$ at the wall socket at home."
+    },
+    {
+     "p": "**Transformers** raise and lower the voltage."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/grid",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "How large a share of electricity is lost on the way in Finland?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "**A:** about $0.1\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "**B:** about $4\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "**C:** about $25\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "**D:** about half",
+     "f": false
+    },
+    {
+     "p": "**B is right:** about $4\\,\\%$ of electricity consumption in 2024."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pylons",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "jannite",
+   "title": "Why a high voltage?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The same power can be transferred with a low voltage and a large current, or with a high voltage and a small current.",
+     "f": false
+    },
+    {
+     "p": "The larger the current, the more the conductor warms up."
+    },
+    {
+     "p": "So long distances are covered at a **high voltage**: the current and the loss stay small."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/muurame-transformer.webp",
+     "alt": "A transformer at a substation.",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "taulukko",
+   "title": "The same power at different voltages",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/voltages",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "$10\\,\\text{MW}$ is transferred $10\\,\\text{km}$ along similar conductors."
+    },
+    {
+     "p": "The values are examples calculated with a model, not measurements of a real line."
+    },
+    {
+     "p": "The exact link between voltage, current and loss is studied in the courses on electricity."
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "kaukolampo",
+   "title": "District heating",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hot water from a heating plant flows to the buildings in the **supply pipe**.",
+     "f": false
+    },
+    {
+     "p": "In a building the water gives off heat to the heating system."
+    },
+    {
+     "p": "The cooled water returns in the **return pipe**."
+    },
+    {
+     "p": "Thick insulation reduces the heat escaping into the ground."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/district",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "havio",
+   "title": "Transmission loss",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The loss is the difference between the energy sent into the network and the energy that arrives.",
+     "f": false
+    },
+    {
+     "math": "E_\\text{loss} = E_\\text{sent} - E_\\text{arrived}",
+     "main": true
+    },
+    {
+     "math": "\\eta = \\frac{E_\\text{arrived}}{E_\\text{sent}}",
+     "main": true
+    },
+    {
+     "p": "The loss percentage is calculated from the energy **sent**."
+    },
+    {
+     "p": "The numbers in the picture are for Finland in 2024."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/sankey",
+     "f": false
+    }
+   ],
+   "notes": "In the loss share of electricity, electricity consumption is used as the energy sent.",
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "vertailu",
+   "title": "Finland 2024: two networks",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Electricity:** consumption about $83\\,\\text{TWh}$, losses about $4\\,\\%$.",
+     "f": false
+    },
+    {
+     "p": "**District heat:** $36.0\\,\\text{TWh}$ was fed into the network and customers used $32.7\\,\\text{TWh}$."
+    },
+    {
+     "p": "The difference is $3.3\\,\\text{TWh}$, about $9\\,\\%$ (estimate)."
+    },
+    {
+     "p": "The hot water is much warmer than its surroundings."
+    },
+    {
+     "p": "The greater the temperature difference, the more heat escapes."
+    },
+    {
+     "p": "Source: Finnish Energy, 2024."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heatnet",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "katosiko",
+   "title": "Does the energy that goes into losses disappear?",
+   "left": [
+    {
+     "p": "No, it does not."
+    },
+    {
+     "p": "In the conductors electrical energy turns into internal energy, which is transferred to the surroundings as heat."
+    },
+    {
+     "p": "Energy is transferred from the hot water through the pipes as heat."
+    },
+    {
+     "p": "A loss is of no use to the user, but energy is conserved."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leaks",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "teoria",
+   "id": "varastointi",
+   "title": "Transferring energy in time",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sun and wind produce electricity when the sun shines or the wind blows.",
+     "f": false
+    },
+    {
+     "p": "**Battery:** chemical energy."
+    },
+    {
+     "p": "**Pumped-storage station:** the potential energy of water in the upper reservoir."
+    },
+    {
+     "p": "**Heat store:** hot water in an insulated tank."
+    },
+    {
+     "p": "In every conversion part of the energy turns into thermal energy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-7/storage",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "The loss of district heating",
+   "box": "Example 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A district heating network carries $245\\,\\text{MWh}$ a week from the heating plant to a neighbourhood (energy sent).",
+     "f": false
+    },
+    {
+     "p": "The loss is $9.0\\,\\%$ of the energy sent."
+    },
+    {
+     "p": "How much energy arrives, and how much is lost?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heat",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Solution: district heating loss",
+   "box": "Solution 1",
+   "cols": "c64",
+   "notes": "Check: $10\\,\\%$ would be $24.5\\,\\text{MWh}$, so the loss is of the right size.",
+   "left": [
+    {
+     "p": "$E_\\text{sent} = 245\\,\\text{MWh}$, loss $9.0\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "**Principle:** sent = arrived + loss, so $\\eta = 0.910$."
+    },
+    {
+     "math": "E_\\text{arrived} = \\eta E_\\text{sent}",
+     "main": true
+    },
+    {
+     "math": "E_\\text{arrived} = 0.910 \\cdot 245\\,\\text{MWh} \\approx {n:pe:3}\\,\\text{MWh}",
+     "f": "a"
+    },
+    {
+     "math": "E_\\text{loss} = E_\\text{sent} - E_\\text{arrived} \\approx {n:ha:2}\\,\\text{MWh}",
+     "f": "b"
+    },
+    {
+     "answer": "arrived ${n:pe:3}\\,\\text{MWh}$, loss ${n:ha:2}\\,\\text{MWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heat-end",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "How much must be fed in?",
+   "box": "Example 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The customers in a neighbourhood need $410\\,\\text{MWh}$ of heat a week. The loss of the network is $12.0\\,\\%$ of the energy sent.",
+     "f": false
+    },
+    {
+     "h": "a) How much energy must be fed into the network?"
+    },
+    {
+     "h": "b) How large is the loss power on average?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/block",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: the energy needed",
+   "box": "Solution 2",
+   "cols": "c64",
+   "notes": "A common mistake: adding $12.0\\,\\%$ to the energy that arrives. The percentage is calculated from the energy sent.",
+   "left": [
+    {
+     "p": "$E_\\text{arrived} = 410\\,\\text{MWh}$, loss $12.0\\,\\%$",
+     "f": false
+    },
+    {
+     "p": "$\\eta = 0.880$, $\\ t = 168\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "h": "a) Energy sent"
+    },
+    {
+     "math": "E_\\text{sent} = \\frac{E_\\text{arrived}}{\\eta} = \\frac{410\\,\\text{MWh}}{0.880} \\approx {n:lh:3}\\,\\text{MWh}",
+     "main": true,
+     "f": "a"
+    },
+    {
+     "h": "b) Loss power"
+    },
+    {
+     "math": "P_\\text{loss} = \\frac{E_\\text{sent} - E_\\text{arrived}}{t} = \\frac{{n:hv:3}\\,\\text{MWh}}{168\\,\\text{h}} \\approx {n:pw:3}\\,\\text{MW}",
+     "f": "b"
+    },
+    {
+     "answer": "a) ${n:lh:3}\\,\\text{MWh}$, b) ${n:pw:3}\\,\\text{MW}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/block-end",
+     "f": false
+    }
+   ],
+   "pen": false
+  }
+ ]
+}

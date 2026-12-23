@@ -1,0 +1,483 @@
+{
+ "title": "Ways of pro­ducing energy and how they compare",
+ "calc": {
+  "pk": "14e6/8760",
+  "os": "14e6/8760/5000",
+  "sk": "1900/8760",
+  "so": "1900/8760/2.0"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · chapter 6",
+   "fig": "fy2-6/hero",
+   "keys": [
+    "A **power station** turns the energy of a natural resource into electricity",
+    "$E = Pt$",
+    "**Rated power** and **average power**"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Why are many different kinds of power station needed?",
+   "left": [
+    {
+     "p": "At eight o'clock on a freezing morning a lot of electricity is used.",
+     "f": false
+    },
+    {
+     "p": "There is little wind, and the sun has not yet risen."
+    },
+    {
+     "p": "Where does the electricity come from then?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-6/hero",
+     "f": false,
+     "crop": "420 0 520 450"
+    }
+   ]
+  },
+  {
+   "type": "teoria",
+   "id": "ydin",
+   "title": "A power station transforms energy",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A power station **does not produce energy from nothing**; it turns the energy of a natural resource into electricity.",
+     "f": false
+    },
+    {
+     "p": "In most of them a turbine drives a **generator**. A solar panel produces electricity directly."
+    },
+    {
+     "p": "Part of the energy always ends up as heat in the surroundings."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-6/plants",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "uusiutuva",
+   "title": "Renewable or non-renewable?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Renewable:** water, wind, solar radiation, and wood when new forest grows in its place.",
+     "f": false
+    },
+    {
+     "p": "**Non-renewable:** coal, oil, natural gas and uranium."
+    },
+    {
+     "p": "Peat renews so slowly that emission accounting treats it like a fossil fuel."
+    },
+    {
+     "p": "Renewable does not mean always available."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/summa-wind-turbines.webp",
+     "alt": "Wind turbines on the seashore.",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "teoria",
+   "id": "ominaisuudet",
+   "title": "How does a power station work in the grid?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Electricity production must match consumption **at every moment**.",
+     "f": false
+    },
+    {
+     "p": "**Weather-dependent** (wind, sun): the power varies with the weather."
+    },
+    {
+     "p": "**Controllable** (hydro, fuel): the power can be adjusted."
+    },
+    {
+     "p": "**Base load** (nuclear): the power is almost constant but can be lowered if needed."
+    },
+    {
+     "p": "The groups do not exclude each other: hydropower too depends on the rains."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/olkiluoto.webp",
+     "alt": "The Olkiluoto nuclear power plant.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "What produced the most electricity in Finland in 2024?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "**A:** wind power",
+     "f": false
+    },
+    {
+     "p": "**B:** nuclear power",
+     "f": false
+    },
+    {
+     "p": "**C:** hydropower",
+     "f": false
+    },
+    {
+     "p": "**D:** fossil fuels",
+     "f": false
+    },
+    {
+     "p": "**B is right:** nuclear power, about $31\\,\\text{TWh}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sources",
+     "f": false
+    }
+   ],
+   "cols": "c46"
+  },
+  {
+   "type": "tilanne",
+   "id": "suomi",
+   "title": "Electricity production in Finland in 2024",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy2-6/fi-bars",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "About $80\\,\\text{TWh}$ in total (Statistics Finland).",
+     "f": false
+    },
+    {
+     "p": "Wind power produced about a quarter."
+    },
+    {
+     "p": "Fossil fuels and peat accounted for only a few per cent."
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energia",
+   "title": "The energy of a power station",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "When the power is constant, the energy produced is power times time.",
+     "f": false
+    },
+    {
+     "math": "E = Pt",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$E$",
+       "energy"
+      ],
+      [
+       "$P$",
+       "power"
+      ],
+      [
+       "$t$",
+       "time"
+      ]
+     ]
+    },
+    {
+     "p": "Kilowatts and hours give kilowatt-hours."
+    },
+    {
+     "p": "In an ordinary year $t = 8760\\,\\text{h}$."
+    },
+    {
+     "p": "$1\\,\\text{GWh} = 10^{6}\\,\\text{kWh}$"
+    },
+    {
+     "p": "$1\\,\\text{TWh} = 10^{9}\\,\\text{kWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/area",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "muistiinpano",
+   "id": "keskiteho",
+   "title": "Rated power and average power",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The **rated power** $P_\\text{nom}$ is the greatest power at which the station can operate.",
+     "f": false
+    },
+    {
+     "p": "The **average power** is the energy of a year divided by the hours of the year."
+    },
+    {
+     "math": "P_\\text{avg} = \\frac{E}{t}",
+     "main": true
+    },
+    {
+     "p": "The ratio $P_\\text{avg} : P_\\text{nom}$ tells how large a share of the rated power is in use on average."
+    },
+    {
+     "p": "The power of a wind turbine varies with the wind."
+    },
+    {
+     "p": "That is why the rated power does not tell how much electricity a station produces."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/average",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "tilanne",
+   "id": "suuruus",
+   "title": "Rated powers of single power stations",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy2-6/unit-power",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Each step on the axis is **ten times** the one before.",
+     "f": false
+    },
+    {
+     "p": "Olkiluoto 3 is about $320$ times a $5\\,\\text{MW}$ wind turbine."
+    },
+    {
+     "p": "The values are indicative."
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "viikko",
+   "title": "An example week in January",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/week",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The height of a column is the consumption.",
+     "f": false
+    },
+    {
+     "p": "The values are average powers over a day."
+    },
+    {
+     "p": "Nuclear stays the same, wind varies."
+    },
+    {
+     "p": "On Thursday there is little wind: $8.4\\,\\text{GW}$ is needed from other sources."
+    },
+    {
+     "p": "The values are invented and rounded."
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "The average power of a wind turbine",
+   "box": "Example 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "An example wind turbine has a rated power of $5.0\\,\\text{MW}$, and it produces $14\\,\\text{GWh}$ a year.",
+     "f": false
+    },
+    {
+     "p": "What is its average power, and what share of the rated power is that?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/turbine",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Solution: average power of a wind turbine",
+   "box": "Solution 1",
+   "cols": "c64",
+   "notes": "Check: the share is below one because the wind does not always blow.",
+   "left": [
+    {
+     "p": "$E = 14\\,\\text{GWh} = 14 \\cdot 10^{6}\\,\\text{kWh}$, $\\ t = 8760\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "$P_\\text{nom} = 5.0\\,\\text{MW} = 5000\\,\\text{kW}$",
+     "f": false
+    },
+    {
+     "p": "**Principle:** energy is **average power** times time."
+    },
+    {
+     "math": "E = P_\\text{avg}t",
+     "main": true
+    },
+    {
+     "math": "P_\\text{avg} = \\frac{E}{t} = \\frac{14 \\cdot 10^{6}\\,\\text{kWh}}{8760\\,\\text{h}} = {n:pk:4}\\,\\text{kW}"
+    },
+    {
+     "math": "\\frac{P_\\text{avg}}{P_\\text{nom}} = \\frac{{n:pk:4}\\,\\text{kW}}{5000\\,\\text{kW}} = {n:os:2}"
+    },
+    {
+     "answer": "$P_\\text{avg} \\approx 1.6\\,\\text{MW}$, share $32\\,\\%$",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/turbine-end",
+     "f": false
+    }
+   ],
+   "pen": true
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Solar park",
+   "box": "Example 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "An example solar park has a rated power of $2.0\\,\\text{MW}$, and it produces $1.9\\,\\text{GWh}$ a year.",
+     "f": false
+    },
+    {
+     "h": "a) What is its average power, and what share of the rated power is that?"
+    },
+    {
+     "h": "b) The yearly use of how many houses using $18\\,\\text{MWh}$ a year does the output correspond to?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/solar",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Solution: solar park",
+   "box": "Solution 2",
+   "cols": "c64",
+   "notes": "The comparison concerns yearly energy: in winter little solar electricity is produced just when a lot is used.",
+   "left": [
+    {
+     "p": "$E = 1.9\\,\\text{GWh}$, $\\ P_\\text{nom} = 2.0\\,\\text{MW}$",
+     "f": false
+    },
+    {
+     "h": "a) Average power"
+    },
+    {
+     "math": "P_\\text{avg} = \\frac{E}{t} = \\frac{1.9 \\cdot 10^{3}\\,\\text{MWh}}{8760\\,\\text{h}} = {n:sk:3}\\,\\text{MW}",
+     "main": true,
+     "f": "a"
+    },
+    {
+     "math": "\\frac{P_\\text{avg}}{P_\\text{nom}} = \\frac{{n:sk:3}\\,\\text{MW}}{2.0\\,\\text{MW}} = {n:so:2}"
+    },
+    {
+     "h": "b) Number of houses"
+    },
+    {
+     "math": "N = \\frac{E}{E_\\text{house}} = \\frac{1.9 \\cdot 10^{3}\\,\\text{MWh}}{18\\,\\text{MWh}} \\approx 110"
+    },
+    {
+     "answer": "a) $0.22\\,\\text{MW}$, $11\\,\\%$ b) the consumption of about $110$ houses"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/solar-end",
+     "f": false
+    }
+   ],
+   "pen": false
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Why can production not be read from rated powers?",
+   "left": [
+    {
+     "p": "At the end of 2024 Finland had about $8\\,\\text{GW}$ of wind power.",
+     "f": false
+    },
+    {
+     "p": "Its average power in 2024 was about $2.30\\,\\text{GW}$."
+    },
+    {
+     "p": "Next: energy production, the environment and the climate."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-6/hero",
+     "f": false
+    }
+   ]
+  }
+ ]
+}
