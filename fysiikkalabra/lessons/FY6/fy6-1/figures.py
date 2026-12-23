@@ -177,8 +177,8 @@ def symbolit():
             "viiva on plusnapa ja lyhyt paksu viiva miinusnapa; lamppu, ympyrä jonka sisällä on risti; vastus, suorakulmio; "
             "ampeerimittari, ympyrä jonka sisällä on A. Oikealla: avoin kytkin, jonka vipu on nostettu irti, suljettu kytkin, jonka vipu on kosketuksissa, johdin, liitoskohta pisteenä ja volttimittari, ympyrä "
             "jonka sisällä on V.")
-    f.line(306, 22, 306, 368, RULE, 1.5, "6 6")
-    rows = [62, 140, 218, 296, 344]
+    f.line(306, 22, 306, 378, RULE, 1.5, "6 6")
+    rows = [62, 140, 218, 296, 356]
     c1, c2 = 64, 362
     # column 1
     y = rows[0]; wire(f, [(c1 - 44, y), (c1 + 44, y)]); cell(f, c1, y, vertical=False, plus_first=True)
@@ -191,7 +191,7 @@ def symbolit():
     y = rows[0]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); switch(f, c2 - 26, c2 + 26, y); f.tex(416, y, r"\text{avoin kytkin}", "start")
     y = rows[1]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); switch(f, c2 - 26, c2 + 26, y, closed=True); f.tex(416, y, r"\text{suljettu kytkin}", "start")
     y = rows[2]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); f.tex(416, y, r"\text{johdin}", "start")
-    y = rows[3]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); wire(f, [(c2, y), (c2, y + 34)]); node(f, c2, y); f.tex(416, y, r"\text{liitoskohta}", "start")
+    y = rows[3]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); wire(f, [(c2, y), (c2, y + 22)]); node(f, c2, y); f.tex(416, y, r"\text{liitoskohta}", "start")
     y = rows[4]; wire(f, [(c2 - 44, y), (c2 + 44, y)]); meter(f, c2, y, r"\text{V}"); f.tex(416, y, r"\text{volttimittari}", "start")
     return f.svg()
 
