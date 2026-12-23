@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d90d39205ebac1ea
+CONTENT-HASH: cb8362429bc0e19d
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- templates/inquiry.js (shared; not this lesson's file) — only the same level twice in a row is refused, so 420, 280, 420, 560 also opens the question without the 0 ppm row it compares with — count different values of the varied quantity.
 
 ## Checked
-- Delta: one added theory sentence (lesson.md:12) names the calculation as the radiative balance model and its result as the effective radiating temperature. Both terms are used correctly.
-- Recomputed with S = 1361 W/m² and albedo 0.30: -18.6 °C, so "about -18 °C" holds; the difference to +15 °C is about 33 K.
-- The model's conditions (radiated energy equals energy received, no thermal radiation held back) stand in the sentence just before the name; the caveat that -18 °C is not an exact prediction of the surface temperature stays.
-- Consistency: lesson.md:198, :201 and inquiry.json:116, :502, :506 use the same terms and numbers; the theory now introduces them, so the polish item of the previous report is resolved.
-- Scope: the model is only named, without a formula or a calculation for the student, so the FY2 limit (no radiative energy-balance model taught) is kept.
+- Delta: koe-1 "min" and the "reveal" of ennuste-1 both 3 → 4 (inquiry.json:76, :150); no other inquiry change.
+- The experiment has four levels (0, 280, 420, 560 ppm), and its instructions already ask for every one, so 4 is reachable and matches the text.
+- On the built page, recording 420, 280, 560, 0: question and prediction feedback stay closed after 1–3 rows and both open at the 4th.
+- Measured values were 16, 14, 17 and -18 °C, in agreement with the feedback (about -18 °C without the gases, warming towards about +16 °C at 420 ppm).
+- The question compares with and without greenhouse gases; with all four levels recorded the 0 ppm evidence is in the table.
+- Also in lesson.md since the passed version: the CO2 graph (teacher-approved). Its points read from the coordinates agree within 1 ppm with the Mauna Loa annual means as I remember them (317 in 1960, 414 in 2020; source page not opened); the axis start and the 280 ppm line are stated.
+- Not re-reviewed: the unchanged rest of the lesson. No captures existed.
 - Hash the same at the start and the end.

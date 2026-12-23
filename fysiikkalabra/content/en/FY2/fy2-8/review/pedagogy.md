@@ -1,9 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d90d39205ebac1ea
+CONTENT-HASH: cb8362429bc0e19d
 
 ## Blocking
+(none)
 
 ## Polish
+- templates/inquiry.js (shared) — only a repeat of the previous level is refused, so four rows can still lack 0 ppm; counting distinct values would close this.
 
 ## Checked
-- delta review: the added sentence names the simple radiative balance model and the effective radiating temperature right after the -18 °C calculation, matching the later uses in the lesson, self-check and solutions; previous Polish resolved.
+- koe-1 intro asks for all four levels (none, pre-industrial, early-2020s, double CO2).
+- koe-1 question and prediction 1 feedback both open at 4 measurements; no text speaks of three measurements.
+- Path: hook, two committed predictions, koe-1 and emissions table as evidence, theory, staged example, justification task; slot goals met within FY2 scope.
+- koe-1 can refute prediction 1 (the 0 ppm level); prediction 2 is answered by the table.
+- New CO2 graph since the last pass: beside its paragraph, source named, description states the axis starting at 260 ppm.
+- Option feedback repairs distinct misconceptions; checks and exit ticket test the core idea; optional items keep it to one lesson.
+- No page captures exist (packet: none yet); judged from source. Figures' legibility and the simulation at 390/1280 px were not re-viewed.
