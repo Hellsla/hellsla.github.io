@@ -58,7 +58,7 @@ with sync_playwright() as pw:
                and pg.evaluate("document.querySelector('.nav-sub > summary').getBoundingClientRect().height >= 44") and pg.is_visible("header.top a.nav-search"), [links, rows])
         pg.click(".nav-sub > summary")
         links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && !a.closest('.nav-sub:not([open]) > ul') && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
-        expect(f"{name} at 390 px: Materiaalit opens Kirjavinkit, Kuuntele ja katso and Vihkot under it", [l.split("/")[-1] for l in links] == want + ["lukuvinkit.html", "podcastit.html", "vihkot.html"], links)
+        expect(f"{name} at 390 px: Materiaalit opens Kirjavinkit, Kuuntele ja katso, Vihkot, Kaavat and Käsitetakomo under it", [l.split("/")[-1] for l in links] == want + ["lukuvinkit.html", "podcastit.html", "vihkot.html", "kaavat.html", "kasitteet.html"], links)
         foot = pg.evaluate("[...document.querySelectorAll('footer.bottom a')].filter(a => a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href').split('/').pop())")
         expect(f"{name}: the footer links Opettajalle and Sivustosta (44 px)", "tietoa.html" in foot and "tyokalut.html" in foot and foot.index("tyokalut.html") < foot.index("tietoa.html"), foot)
         over = pg.evaluate("document.documentElement.scrollWidth > innerWidth")
@@ -73,7 +73,7 @@ with sync_playwright() as pw:
                and not pg.query_selector("header.top a.nav-teacher, header.top a.nav-about"))
         pg.click(".nav-more > summary")
         more = pg.evaluate("[...document.querySelectorAll('.nav-more[open] .nav-list a')].filter(a => a.offsetParent && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href').split('/').pop())")
-        expect(f"{name} at 1440 px: Materiaalit opens Kirjavinkit, Kuuntele ja katso and Vihkot, inside the window", more == ["lukuvinkit.html", "podcastit.html", "vihkot.html"]
+        expect(f"{name} at 1440 px: Materiaalit opens Kirjavinkit, Kuuntele ja katso, Vihkot, Kaavat and Käsitetakomo, inside the window", more == ["lukuvinkit.html", "podcastit.html", "vihkot.html", "kaavat.html", "kasitteet.html"]
                and pg.evaluate("(() => { const r = document.querySelector('.nav-more .nav-list').getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && document.documentElement.scrollWidth <= innerWidth; })()"), more)
         pg.click(".nav-more > summary")
         for w in (1151, 1152):   # the limit where the links give way to the button (site.css, 72rem): on both sides the header is one row

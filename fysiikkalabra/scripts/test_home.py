@@ -162,8 +162,8 @@ for lang in i18n.languages():
            and f'src="{"" if out == SITE else "../"}brand/kiviruukin-lukio-oikea-valkoinen.svg"' in about)
     leaks = sorted(str(f.relative_to(out)) for f in out.glob("*.html") if ('href="' + "../" * len(out.relative_to(ROOT.parent).parts) + 'index.html"') in f.read_text())
     expect(f"{lang}: no page links out of the site to the teacher's portfolio (teacher 2026-11-04)", not leaks, leaks[:5])
-    expect(f"{lang}: the header's Materiaalit holds Kirjavinkit, Kuuntele ja katso and Vihkot; no Haku row, Opettajalle or Sivustosta in the header (menu plan 2026-12-23)",
-           f'<ul class="nav-list"><li><a class="nav-reading" href="lukuvinkit.html">{_h.escape(T("site.reading_tips"))}</a></li><li><a class="nav-media" href="podcastit.html">{_h.escape(T("site.media_nav"))}</a></li><li><a class="nav-booklets" href="vihkot.html">{_h.escape(T("site.booklets"))}</a></li></ul>' in hdr
+    expect(f"{lang}: the header's Materiaalit holds Kirjavinkit, Kuuntele ja katso, Vihkot, Kaavat and Käsitetakomo; no Haku row, Opettajalle or Sivustosta in the header (menu plan 2026-12-23)",
+           f'<ul class="nav-list"><li><a class="nav-reading" href="lukuvinkit.html">{_h.escape(T("site.reading_tips"))}</a></li><li><a class="nav-media" href="podcastit.html">{_h.escape(T("site.media_nav"))}</a></li><li><a class="nav-booklets" href="vihkot.html">{_h.escape(T("site.booklets"))}</a></li><li><a href="kaavat.html">{_h.escape(T("haku.formulas"))}</a></li><li><a href="kasitteet.html">{_h.escape(T("haku.cards"))}</a></li></ul>' in hdr
            and 'tietoa.html' not in hdr and 'tyokalut.html' not in hdr and hdr.count('haku.html') == 1 and 'class="nav-search"' in hdr, hdr[-400:])
     src = next((f for f in (ROOT / "content" / lang / "tietoa.md", ROOT / "content" / "fi" / "tietoa.md") if f.is_file()), None)
     heads = re.findall(r"^#+ (.+)$", src.read_text(), re.M) if src else []
@@ -377,7 +377,7 @@ for lang in i18n.languages():
     out = SITE if lang == i18n.SOURCE else SITE / lang
     has = bool(concept_cards.modules(concept_cards.data_lang(lang)))
     home = (out / "index.html").read_text()
-    expect(f"{lang}: kasitteet.html exists exactly when the language has cards, and the front page's only card link is the shortcut (teacher 2026-11-03, compact front page; the search's shortcuts B 409)", 'kasitteet.html' not in re.sub(r'<ul class="shortcuts">.*?</ul>', '', home, flags=re.S) and (out / "kasitteet.html").is_file() == has)
+    expect(f"{lang}: kasitteet.html exists exactly when the language has cards, and the front page's only card links are the menu's (teacher 2026-11-03, compact front page; in Materiaalit since 2026-12-23)", 'kasitteet.html' not in re.sub(r'<header class="top">.*?</header>', '', home, flags=re.S) and (out / "kasitteet.html").is_file() == has)
     for code in curriculum:
         f = out / f"{code}.html"
         if not f.is_file(): continue

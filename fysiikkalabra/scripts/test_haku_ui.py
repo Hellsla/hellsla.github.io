@@ -3,7 +3,7 @@ the `/` key, in a browser on the built site.
 
   python scripts/test_haku_ui.py [site]
 
-Served over http (the index is fetched). Per language (fi, en, fi-easy): the field and the four shortcuts on the front
+Served over http (the index is fetched). Per language (fi, en, fi-easy): the field and the two shortcuts on the front
 page and on haku.html; the index is not fetched before the field is used and fetched once; "paine"/"pressure" puts the
 chapter first with its actions, each a link to a stage the page has; arrows, Enter and Esc by keyboard; a tap on a phone;
 `/` goes to the field (a lesson page: to haku.html) and is an ordinary character inside a field; widths 320-1920 with no
@@ -35,7 +35,7 @@ srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), functools.partial(Quiet,
 threading.Thread(target=srv.serve_forever, daemon=True).start()
 BASE = f"http://127.0.0.1:{srv.server_address[1]}/"
 
-LANGS = {"fi": ("", "paine", "Ei tuloksia", ["Simulaatiot", "Kaavat", "Käsitetakomo", "YO-kertaus"]),
+LANGS = {"fi": ("", "paine", "Ei tuloksia", ["Simulaatiot", "YO-kertaus"]),
          "en": ("en/", "pressure", "No results", None),
          "fi-easy": ("fi-easy/", "paine", "Mitään ei löytynyt", None)}
 ROWS = "#haku-r [role=row]"
@@ -63,7 +63,7 @@ with sync_playwright() as pw:
             pg.goto(BASE + pre + name); pg.wait_for_load_state("networkidle")
             check(f"{lang} {name}: the field shows", pg.is_visible("#haku-q"))
             hrefs = pg.eval_on_selector_all(".shortcuts a", "as => as.map(a => a.getAttribute('href'))")
-            check(f"{lang} {name}: four shortcuts that exist", len(hrefs) == 4 and all((SITE / pre / h).is_file() for h in hrefs), hrefs)
+            check(f"{lang} {name}: two shortcuts that exist (Kaavat and Käsitetakomo are in the menu, teacher 2026-12-23)", len(hrefs) == 2 and all((SITE / pre / h).is_file() for h in hrefs), hrefs)
             if names: check(f"{lang} {name}: the shortcuts' names", pg.eval_on_selector_all(".shortcuts a", "as => as.map(a => a.textContent)") == names)
         log["requests"].clear()
         pg.goto(BASE + pre + "index.html"); pg.wait_for_load_state("networkidle")

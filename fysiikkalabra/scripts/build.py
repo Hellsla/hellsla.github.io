@@ -686,8 +686,9 @@ def search_box(lang, autofocus=False):
 
 
 def shortcuts(out):
-    """Pikalinkit (work queue 86.3): the four resource pages the language really has, in the brief's order."""
-    links = [(SIM_PAGE, T("simulaatiot.title")), (FORMULA_PAGE, T("haku.formulas")), (concept_cards.APP, T("haku.cards")), ("FY9.html", T("haku.yo"))]
+    """Pikalinkit (work queue 86.3): Simulaatiot and YO-kertaus, each when the language really has the page. Kaavat and
+    Käsitetakomo are in the menu's Materiaalit (teacher 2026-12-23, templates/page.html and lesson.html)."""
+    links = [(SIM_PAGE, T("simulaatiot.title")), ("FY9.html", T("haku.yo"))]
     items = "".join(f'<li><a href="{h}">{esc(n)}</a></li>' for h, n in links if h and (out / h).is_file())
     return f'<nav aria-label="{esc(T("haku.shortcuts"))}"><ul class="shortcuts">{items}</ul></nav>' if items else ""
 
