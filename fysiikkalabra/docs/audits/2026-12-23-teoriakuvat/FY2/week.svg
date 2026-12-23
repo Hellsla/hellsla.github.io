@@ -1,0 +1,70 @@
+<svg viewBox="0 0 600 520" role="img" aria-label="Pinottu pylväskuva mittakaavassa: tammikuinen esimerkkiviikko, teho gigawatteina. Jokaisen päivän pylvään korkeus on kulutus, ja se jakautuu ydinvoimaan (4,3 GW joka päivä), tuulivoimaan ja muulla tuotannolla katettavaan osaan. Muu tuotanto: ma 0,6, ti 2,5, ke 6,1, to 8,4, pe 7,3, la 3,5 ja su 0,7 GW. Torstaina tuulta on vähän ja muun tuotannon osuus suurin." style="max-width:100%;font-size:24px">
+  <line x1="70" y1="343" x2="550" y2="343" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="70" y1="295.5" x2="550" y2="295.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="70" y1="248.5" x2="550" y2="248.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="70" y1="201.5" x2="550" y2="201.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="70" y1="154.5" x2="550" y2="154.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="70" y1="107" x2="550" y2="107" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="70" y1="60" x2="550" y2="60" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="69" y1="390" x2="564" y2="390" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M576,390 L563,396 L563,384 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="70" y1="391" x2="70" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M70,34 L76,47 L64,47 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="63" y1="343" x2="70" y2="343" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="38" y="328.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$2$</div></foreignObject>
+  <line x1="63" y1="295.5" x2="70" y2="295.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="38" y="281" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$4$</div></foreignObject>
+  <line x1="63" y1="248.5" x2="70" y2="248.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="38" y="234" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$6$</div></foreignObject>
+  <line x1="63" y1="201.5" x2="70" y2="201.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="38" y="187" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$8$</div></foreignObject>
+  <line x1="63" y1="154.5" x2="70" y2="154.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="25" y="140" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$10$</div></foreignObject>
+  <line x1="63" y1="107" x2="70" y2="107" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="25" y="92.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$12$</div></foreignObject>
+  <line x1="63" y1="60" x2="70" y2="60" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="25" y="45.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$14$</div></foreignObject>
+  <foreignObject x="40" y="395.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
+  <foreignObject x="60" y="3.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P\ (\text{GW})$</div></foreignObject>
+  <rect x="80.5" y="288.5" width="48" height="101.5" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="80.5" y="138" width="48" height="151" fill="#a9d1f0" stroke="#1f2933" stroke-width="2"/>
+  <rect x="80.5" y="123.5" width="48" height="14" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="83.5" y="94.5" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$0{,}6$</div></foreignObject>
+  <foreignObject x="88" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ma}$</div></foreignObject>
+  <rect x="149" y="288.5" width="48" height="101.5" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="149" y="168.5" width="48" height="120" fill="#a9d1f0" stroke="#1f2933" stroke-width="2"/>
+  <rect x="149" y="109.5" width="48" height="59" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="152" y="80.5" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$2{,}5$</div></foreignObject>
+  <foreignObject x="156.5" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ti}$</div></foreignObject>
+  <rect x="217.5" y="288.5" width="48" height="101.5" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="217.5" y="237" width="48" height="52" fill="#a9d1f0" stroke="#1f2933" stroke-width="2"/>
+  <rect x="217.5" y="93" width="48" height="144" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="220.5" y="64" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$6{,}1$</div></foreignObject>
+  <foreignObject x="225" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ke}$</div></foreignObject>
+  <rect x="286" y="288.5" width="48" height="101.5" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="286" y="279" width="48" height="9.5" fill="#a9d1f0" stroke="#1f2933" stroke-width="2"/>
+  <rect x="286" y="81" width="48" height="198" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="289" y="52" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$8{,}4$</div></foreignObject>
+  <foreignObject x="293.5" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{to}$</div></foreignObject>
+  <rect x="354.5" y="288.5" width="48" height="101.5" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="354.5" y="262.5" width="48" height="26" fill="#a9d1f0" stroke="#1f2933" stroke-width="2"/>
+  <rect x="354.5" y="90.5" width="48" height="172" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="357.5" y="61.5" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$7{,}3$</div></foreignObject>
+  <foreignObject x="362" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{pe}$</div></foreignObject>
+  <rect x="423" y="288.5" width="48" height="101.5" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="423" y="204" width="48" height="85" fill="#a9d1f0" stroke="#1f2933" stroke-width="2"/>
+  <rect x="423" y="121.5" width="48" height="82.5" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="426" y="92.5" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$3{,}5$</div></foreignObject>
+  <foreignObject x="430.5" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{la}$</div></foreignObject>
+  <rect x="491.5" y="288.5" width="48" height="101.5" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <rect x="491.5" y="152" width="48" height="136.5" fill="#a9d1f0" stroke="#1f2933" stroke-width="2"/>
+  <rect x="491.5" y="135.5" width="48" height="16.5" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="494.5" y="106.5" width="42" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:22px;color:#c92a2a">$0{,}7$</div></foreignObject>
+  <foreignObject x="499" y="399.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{su}$</div></foreignObject>
+  <rect x="100" y="437" width="26" height="22" fill="#ffc078" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="138" y="435" width="351" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{muu tuotanto (luku pylvään päällä)}$</div></foreignObject>
+  <rect x="100" y="467" width="26" height="22" fill="#a9d1f0" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="138" y="465" width="122" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{tuulivoima}$</div></foreignObject>
+  <rect x="100" y="497" width="26" height="22" fill="#6c757d" stroke="#1f2933" stroke-width="2"/>
+  <foreignObject x="138" y="495" width="111" height="26" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:22px">$\text{ydinvoima}$</div></foreignObject>
+</svg>
