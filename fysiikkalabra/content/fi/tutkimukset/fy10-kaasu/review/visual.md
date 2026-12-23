@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: f1b4dd7f6f2f6e1e
+CONTENT-HASH: 3c43974d50bf3a61
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] hero webp, x about 745, y about 368: a 1-2 px step in the dark outline at the laptop base seam; visible only enlarged.
+- [Minor] (still open) hero webp: 1-2 px step at the laptop base seam, visible only enlarged.
 
 ## Checked (delta, 2026-12-23)
-- Drafts: before/after sheet, fig-1-390, fig-4-390, top-390, hero webp enlarged (seam, stand, plug). Stand, clamp and lower rim match the style and read at 390 px; "vesihaude" clear of the flask; aria-label describes the clamp.
+- Fresh captures, new safety bullet and Lasiastia bullet: page-390-4, 9; page-1280-3, 6. Both figures' aria-labels (stand clamp) and the equipment row agree with the new sentence.

@@ -10,7 +10,7 @@
 - Hyötysuhteen oletetaan olevan vakio ja sähkötehon suoraan verrannollinen veden tehoon ilman, että asiaa tarkistetaan kuvaajasta.
 - Laajennuksessa ei huomata, että kun veden teho pysyy vakiona, hyötysuhde on verrannollinen sähkötehoon: suurimman sähkötehon antava kuorma antaa siksi myös suurimman hyötysuhteen.
 - Ylemmän astian vedenpinnan laskua mittauksen aikana ei huomioida.
-- Häviöt nimetään epätarkasti ("energiaa katoaa"); energia muuttuu esimerkiksi turbiinista lähtevän veden liike-energiaksi, kitkassa sisäenergiaksi, roiskeiksi ja ääneksi sekä generaattorin ja johtimien lämmöksi.
+- Häviöt nimetään epätarkasti ("energiaa katoaa"); energia muuttuu esimerkiksi turbiinista lähtevän ja roiskuvan veden liike-energiaksi, kitkassa sisäenergiaksi, generaattorin ja johtimien resistanssissa sisäenergiaksi ja pieneltä osin ääneksi.
 
 **Eriyttäminen.** Työ on vaativa (F2, E3), ja se sopii itsenäiseksi työksi tai osittain ohjatuksi työksi opintojakson loppupuolelle. Osittain ohjatussa työtavassa sivu antaa järjestelmän rajauksen, veden tehon mallin, taulukon ja epävarmuuden arvioinnin tavan; opiskelija päättää muutettavan suureen, sen arvot ja keräysajan. Itsenäisessä työtavassa sivu antaa vain periaatteet (hyötysuhde, teho, potentiaalienergia ja sähköteho): opiskelija rajaa järjestelmän, muodostaa veden tehon lausekkeen ja perustelee mittaukset itse, ja laajennus kuuluu työhön, jos kuormaa voi vaihtaa. Ennen mittausta kannattaa tarkistaa ryhmän suunnitelma: järjestelmän rajaus, putouskorkeuden mittaustapa ja virtapiirin kytkentä.
 
