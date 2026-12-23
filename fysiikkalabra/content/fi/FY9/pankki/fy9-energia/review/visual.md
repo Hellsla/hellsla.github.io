@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: dc94180a4d9031d0
+CONTENT-HASH: 981fb379da41f8aa
+
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,9 +10,4 @@ None.
 None.
 
 ## Checked
-- Combined bank after the merge: staged diff of fi, en and fi-easy (the new mistake feedback for p-8, p-13, p-22, p-23, p-28) and the fi p-1 sentence.
-- Language, LaTeX and decimal comma/point read in the source; no problems.
-- No captures opened in this re-check. The feedback layout rests on the merged branch's own visual review (PASS at 95bd24f62724e367, 390 px captures); p-1 is a plain-text change.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Changed bank lines in fi, en, fi-easy; for p-5 the new figure capture (shots/p5-new.png, fi, 390 px) and the en label translation in the figure source.
