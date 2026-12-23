@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fb46aec0512cf1e0
-SCOPE: delta numbers,reflow,typography from 15261a26498e83ce base 4b05399
+CONTENT-HASH: e61997c5044876b3
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md L1-05 Kaava — the block lists f = c/λ, E = hc/λ, λ = hc/E without the step E = hf; the rows read as three separate equations. Add "E = hf" as the first row (also L2-03 of fy8-15).
-- [Minor] solutions.md L3 14-row blocks — nested sub/superscripts (d_{1/2}) in aligned rows are small but legible.
 
 ## Checked
-- Delta (Kaava step re-set as aligned blocks in solutions.md). Opened contact-6 and contact-7, and at full size open-exercises-1280-4 (12-5: three-row block, rows aligned, fractions display size), open-exercises-L2-1280-2 (12-12: three-row ln block, no clipping), open-exercises-L3-1280-3 (12-20: two blocks with intro sentences).
-- No exercise capture exists at 390 px with solutions open; layout at 360 and 390 px is clean per the packet (checks measure clipped formulas), and the rows are short (about 25 characters).
+- Delta only: the new common-mistake feedback on 12-1, 12-3, 12-4, 12-7 (two), 12-10 and 12-11 (three), fi.
+- Own captures from the rebuilt preview: each of the nine wrong values entered and checked, task card shot at 390 px and 1280 px (18 card states, viewed as two contact grids).
+- All nine messages appear inside their own card, wrap cleanly, fluent Finnish, one voice; no clipping, no page overflow, no page errors.
+- Solutions, figures and the rest of the set were not opened or judged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

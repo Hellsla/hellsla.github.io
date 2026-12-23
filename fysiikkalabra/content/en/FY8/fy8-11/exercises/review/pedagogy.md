@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 364279c08bcfaf40
-SCOPE: delta md-paragraphs,numbers,reflow,typography from ec86a73cd1b31a70 base 64d4935
+CONTENT-HASH: f295ca0facf15d25
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: the Kaava step of the solutions now runs basic law, then derived formula, then symbolic simplification, and the substitution uses the last symbolic form, as CLAUDE.md "Start from the basic principle and derive" asks.
-- Each chain ends in the same formula as before the change, so the substitution rows, answers and tolerances still follow from it.
-- Each Kaava step is a short aligned chain (one relation per step), a student who could not solve the task can follow it.
-- Paragraph splitting in Principle, Reading the graph and Model answer keeps one idea per paragraph and drops no reason or step.
-- Level mix, task wording and figures are untouched by the change.
+- "The argument that ..." (twice) is clearer than "The reason that ...": the two rejected lines of reasoning are now named as arguments, so they are not read as facts.
+- The binding-energy reasonableness check now states its assumption (no neutrons released), so $0.9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$ is read as a rough upper comparison, not as the actual fission of uranium-235.
+- Teacher-approved exercises.json and figure text not re-judged. No captures needed.

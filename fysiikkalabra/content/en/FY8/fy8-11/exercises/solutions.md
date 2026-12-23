@@ -535,7 +535,7 @@ In the products the nucleons are bound more loosely, so the binding energy decre
 
 Carbon-12 is a light nucleus to the left of the peak of the binding energy graph, so its splitting moves nucleons down the graph. The reverse reaction, the fusion of three helium-4 nuclei, releases the same energy.
 
-The reason that the binding energy is released when the nucleus splits is incorrect: binding energy is needed to break the nucleus up. The reason that a splitting always requires energy is incorrect, because the fission of uranium-235 releases energy.
+The argument that the binding energy is released when the nucleus splits is incorrect: binding energy is needed to break the nucleus up. The argument that a splitting always requires energy is incorrect, because the fission of uranium-235 releases energy.
 
 The number of nucleons is $12$ on both sides, but that does not explain the energy, because the energy comes from the change in binding energy.
 

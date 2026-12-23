@@ -35,5 +35,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy8-fotonin-energia": "Fotonin energia on $E = hf = \\tfrac{hc}{\\lambda}$.",
+    "card:fy8-elektronivoltti": "Elektronivoltti on energian yksikkö. $1\\,\\text{eV} = 1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+    "card:fy8-viivaspektri": "Viivaspektri syntyy, koska atomilla on vain tietyt energiat."
+  }
 }

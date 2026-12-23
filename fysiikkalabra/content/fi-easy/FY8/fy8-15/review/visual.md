@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6e2bb22260bd5517
+CONTENT-HASH: 15e0937e99c4fcb5
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
-
-## Vanhan sisällön löydökset
-- none noticed
+- [Minor] ATLAS photo at 390 px — the portrait picture is only about 115 px wide and left-aligned (not new) — centre it or let it be larger.
 
 ## Checked
-- batch delta review: opened fy8-15-stage-selita-390-3 (changed "Pysähdy ja mieti" box: u d-bar, uud, ud and the fractional charges render cleanly, no clipping) and -5, -6, -7 (context); the changed answer text is behind the closed Vastaus button and was read from the diff (fluent Finnish, formulas correct in form). Hash re-run at end unchanged.
+- Batch delta review: changed passages captured at 390 px from the built fi-easy page (details and choices opened; scratchpad snip-les15-fi-easy); no KaTeX errors, page width 390.
+- fig-1…fig-7 and both detector photos at 390 px.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

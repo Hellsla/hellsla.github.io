@@ -1,17 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: c73239ed5cba5398
+CONTENT-HASH: 05ca4711edaed81c
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json calc — "kasvaimen keskipisteestä" for the line share reads as one tumour; with two tumours the share now counts lines near either, so "jommankumman kasvaimen" would say it.
-- The earlier Polish items stand.
+- lang/fi-easy.json lukemat_ei: 'Kasvainta ei ole. Siksi merkkiaine on jakautunut tasaisesti.' turns the evidence round; 'Merkkiaine on jakautunut tasaisesti: kasvainta ei ole.' follows what the student observes, as fi does.
 
 ## Checked
-- Judged the changes since the last PASS: Am-241 half-life 433 a, the photon energy ratio 150 000–300 000, and the sim.js share reading (any tumour).
-- The range matches visible photons of about 1.7–3.3 eV against 511 keV and supports the same point about rejecting scattered photons.
-- The share change affects only the two-tumour case. Predictions 1–2 and Koe use one tumour, so the quoted values (32 % at N = 200) and the refutation stay valid.
-- The reading now agrees with the distance reading, which already used the nearest tumour.
-- 433 a is consistent in the lesson and the exercise set; the "about 2 % in ten years" conclusion holds.
-- No answer is disclosed earlier; figures and activities are otherwise unchanged.
+narrow delta although the scope says full (teacher permits stale reviews as deltas): judged only the changed text (one simulation readout string in lang/, counted as a simulation code change, and one pause-question answer). The answer now explains the factor 80 better.

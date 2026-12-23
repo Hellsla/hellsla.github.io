@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 75c7f25401f27e18
+CONTENT-HASH: a2a4eedaaa6dd499
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json calc — "the centre of the tumour" for the line share reads as one tumour; the share now counts lines near either tumour in the two-tumour case.
-- The earlier Polish items stand.
+- content/en/FY8/fy8-14/inquiry.json:133 — "within $1.0\,\text{cm}$ of the centre of the tumour" reads as one tumour, but the two-tumour case counts lines near either one — "of the centre of a tumour".
 
 ## Checked
-- Judged the changes since the last PASS: Am-241 half-life 433 a, the photon energy ratio 150 000–300 000, and the sim.js share reading (any tumour).
-- The range matches visible photons of about 1.7–3.3 eV against 511 keV and supports the same point about rejecting scattered photons.
-- The share change affects only the two-tumour case. Predictions 1–2 and Koe use one tumour, so the quoted values (32 % at N = 200) and the refutation stay valid.
-- The reading now agrees with the distance reading, which already used the nearest tumour.
-- 433 a is consistent in the lesson and the exercise set; the "about 2 % in ten years" conclusion holds.
-- No answer is disclosed earlier; figures and activities are otherwise unchanged.
+- The learning goal now names whose safety the choices concern (patients and staff); it still completes its heading.
+- "Generated at random in the same sequence" says more clearly than "drawn" why the same $N$ gives the same image.
+- "The bone lets through its usual share" states the multiplication of shares more directly.
+- Teacher-approved text, picture and prior list not re-judged. No new captures.

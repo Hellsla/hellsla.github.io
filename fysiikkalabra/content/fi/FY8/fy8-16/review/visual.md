@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a26eb48f21758c0e
+CONTENT-HASH: 24d46756fa1c1f8a
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-2 — beside "Ensimmäiset ytimet" the timeline figure sits with a tall empty gap above the heading on a wide screen; existing layout, no action needed.
+- [Minor] content/fi/FY8/fy8-16/lesson.md, figure `alkuaineet` — the label reads "neutronisieppaus tähdissä, …" while the paragraph and the aria-label say "punaisissa jättiläistähdissä" — use the same wording if the label has room (for example "jättiläistähdissä, supernovissa ja").
 
 ## Checked
-- Delta: the changed clause in "Ensimmäiset ytimet" and the two phrases in the first exit-ticket answer, read in review/shots/fy8-16-theory-1280-2.png and fy8-16-open-exit-1280.png (the opened answer).
-- Fig 9 (binding energy per nucleon, fy8-16-fig-9-390.png) agrees with "kevyimmistä ytimistä (vedystä litiumiin) selvästi suurin"; the timeline figure's "3–20 min" agrees with the corrected "noin 3 minuutista 20 minuuttiin".
-- Finnish: "kevyimmistä ytimistä (vedystä litiumiin)" and "noin $3$ minuutista $20$ minuuttiin" are correct case forms. The numbers are LaTeX, and the parenthesis reads fluently.
-- Earlier round-1 sim drawing delta (before/after audit image) was already passed; the packet shows no change to it.
+- Delta. Own captures at 390 and 1280 px: siirto task with hints and solution opened (417,0 nm, 260 Mpc), feedback for 242,4, ratio virhe feedback with 365,25, binding-energy figure.
+- review/shots/fig-9-390 and theory-1280-3 (changed supernova paragraph beside the figure); Pohjatiedot box and the nucleosynthesis paragraph at 390 px.
+- No KaTeX errors, page width 390/1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

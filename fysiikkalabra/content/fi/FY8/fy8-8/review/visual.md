@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9fbee3a784b443dd
+CONTENT-HASH: c2ddf84f08b98545
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] Sim, 390 px — the faint emitted-particle trail is only just visible at 25 %; acceptable, optional slightly higher opacity.
+(none)
 
 ## Checked
-- Delta (sim.js: gradient shading, shadows, particle trails, white-edged arrows) judged from captures: sim-390, sim-t25-390, sim-t50-1280, sim-t100-1280.
-- The chart, nucleus balls and the alpha particle keep the same colours and outlines. Labels, axes and the legend are unclipped. The page layout is unchanged at 390 and 1280 px.
-- Earlier-reviewed text and figures are unchanged by the diff.
+- Delta only, own captures from preview/fy8-8.html at 360 and 1280 px (`?ratkaisut=1`, boxes opened).
+- The changed model answer ("kaksi ruutua alas ja kaksi vasemmalle"), the gamma solution's Järkevyys and the theory paragraph on cobalt-60 with its level diagram ("kahden fotonin lähtiessä").
+- Yleinen virhekäsitys and Tiivistelmä ("elektroninsieppaus"); Pohjatiedot block.
+- No katex-error, no horizontal overflow, no page errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -203,7 +203,7 @@ $$\begin{aligned}
 ## fy8-12-L3-01
 **Annettu:** alfahiukkasen energia $E_\alpha = 5{,}49\,\text{MeV}$ ja matka $s_\alpha = 4{,}1\,\text{cm}$; beetahiukkasen energia $E_\beta = 1{,}0\,\text{MeV}$ ja matka $s_\beta = 3{,}6\,\text{m}$; ioniparin energia $W = 34\,\text{eV}$
 
-**Kysytty:** kuinka monta kertaa enemmän ioniparia senttimetrillä alfahiukkanen muodostaa kuin beetahiukkanen, eli suhde $\tfrac{n_\alpha / s_\alpha}{n_\beta / s_\beta}$
+**Kysytty:** kuinka monta kertaa enemmän ionipareja senttimetrillä alfahiukkanen muodostaa kuin beetahiukkanen, eli suhde $\tfrac{n_\alpha / s_\alpha}{n_\beta / s_\beta}$
 
 **Periaate:** Kumpikin hiukkanen luovuttaa koko energiansa ionisoimalla, joten ioniparien määrä on $n_\text{i} = \tfrac{E}{W}$. Kun ionipareja syntyy tasaisesti, niiden määrä senttimetrillä on kokonaismäärä jaettuna radan pituudella. Tämä ionisaatiotiheys kertoo, kuinka keskittyneesti hiukkanen vaurioittaa ainetta.
 
@@ -298,7 +298,7 @@ R &= R_\text{kok} - R_\text{t} \\
 
 **Sijoitus:** $R = \dfrac{1215}{0{,}75\,\text{min}} - 90\,\text{min}^{-1} = 1620\,\text{min}^{-1} - 90\,\text{min}^{-1} = 1530\,\text{min}^{-1}$
 
-**Vastaus:** $1530\,\text{min}^{-1}$, kolme merkitsevää numeroa kuten pulssimäärässä $1215$ ja taustassa $90$.
+**Vastaus:** $1530\,\text{min}^{-1}$, kolme merkitsevää numeroa. Useampaa ei voi ilmoittaa, koska pulssimäärän satunnaisvaihtelu, noin $\sqrt{1215} \approx 35$ pulssia eli noin $50\,\text{min}^{-1}$, näkyy jo kolmannessa numerossa.
 
 **Järkevyys:** Kokonaispulssitaajuus $1620\,\text{min}^{-1}$ on noin $27\,\tfrac{1}{\text{s}}$, ja tausta $90\,\text{min}^{-1}$ on vain noin $1{,}5\,\tfrac{1}{\text{s}}$. Tausta on siis pieni osa kokonaisluvusta, ja lähteen osuus $1530$ on hieman kokonaisluvun $1620$ alapuolella.
 
@@ -467,7 +467,7 @@ Pidempi mittausaika kasvattaa pulssien määrää, ja suhteellinen epävarmuus p
 
 **Kysytty:** lähteen aktiivisuus $A$ kilobecquereleinä
 
-**Periaate:** Tausta vähennetään ensin, ja nettopulssitaajuus kertoo, kuinka monta fotonia sekunnissa osuu putkeen. Näistä fotoneista vain osuus $\eta$ lähtee putken suuntaan, ja lyijyseinä vaimentaa fotonit vaimenemislain mukaan. Aktiivisuus on hajoamisten määrä sekunnissa, ja jokainen hajoaminen lähettää oletuksen mukaan yhden fotonin, joten lähteen fotonit sekunnissa saadaan jakamalla pulssitaajuus putkeen asti pääsevällä osuudella.
+**Periaate:** Tausta vähennetään ensin, ja nettopulssitaajuus kertoo, kuinka monta fotonia sekunnissa osuu putkeen. Lähteen fotoneista vain osuus $\eta$ lähtee putken suuntaan, ja lyijyseinä vaimentaa fotonit vaimenemislain mukaan. Aktiivisuus on hajoamisten määrä sekunnissa, ja jokainen hajoaminen lähettää oletuksen mukaan yhden fotonin, joten lähteen fotonit sekunnissa saadaan jakamalla pulssitaajuus putkeen asti pääsevällä osuudella.
 
 **Kaava:** $R = \dfrac{N_\text{l,ka} - N_\text{t,ka}}{t}$, josta:
 

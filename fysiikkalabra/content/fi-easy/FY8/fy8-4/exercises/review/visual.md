@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 59f5393d5d7185e9
+CONTENT-HASH: b8041ad2f45087fe
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy8-4-L1-11 Järkevyys — "noin $10^{-21}$-osa siitä" reads slightly stiff — consider "noin $10^{-21}$ kertaa siitä" or "murto-osa $10^{-21}$ siitä".
+- [Minor] solutions.md fy8-4-L3-05 (task 4-25), Järkevyys — the calculation inside parentheses is set as its own block, leaving "(" at a line end and "). Aallonpituus" starting a line (390 and 1280 px) — make it a sentence of its own: "Fotonin energia on $E = …$."
 
 ## Checked
-- Delta, changed Järkevyys line of fy8-4-L1-11 in capture fy8-4-open-exercises-1280-10: mosquito comparison ($2\,\text{mg}$, $1\,\text{m/s}$, $2\cdot10^{-6}\,\text{kg m/s}$) is inline LaTeX, units upright, decimal comma, block set apart and legible; surrounding chains and answer unchanged and intact.
-- Hash re-run at the end: unchanged.
+- Delta: the seven new mistake feedbacks (4-12, 4-14 and two level 3 tasks), each triggered with its wrong value and captured at 390 and 1280 px from the built fi-easy page.
+- The changed Järkevyys blocks of L2-04 (power) and L3-05 (momentum triangle) at 390 and 1280 px.
+- fi-easy contact-7 for the surrounding level 2 layout.
+- No KaTeX errors; no page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

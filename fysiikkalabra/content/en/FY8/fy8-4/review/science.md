@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 626ec549dc28e4cd
+CONTENT-HASH: fa9e216518d149dc
 
 ## Blocking
 
@@ -7,6 +7,6 @@ CONTENT-HASH: 626ec549dc28e4cd
 
 ## Checked
 - Delta review: only the changed lines and what they touch were judged; earlier checks stand.
-- Mirror sentence: the momentum 2P/c per second is now tied to perpendicular incidence and a mirror that reflects all the light. Both conditions are needed (at 45° the change is only √2·P/c), so the previous B finding is fixed.
-- Recomputed: 1.0 W / 2.998·10⁸ m/s = 3.34·10⁻⁹ N for absorbed light, and twice that for the reflected beam.
-- The mechanism (a photon's momentum change on reflection is the force on the mirror) is stated correctly and agrees with p = h/λ.
+- Compton option: "the more sharply it rebounds, the more energy it gives away" is right (the wavelength shift grows with the scattering angle and is greatest straight backwards) and agrees with its feedback and with the Finnish option.
+- Simulation model box: "the random draw starts from the same point after every clearing" matches sim.js, where clearing resets the seed.
+- The three prior-knowledge cards added to meta.json read: interference condition, E = hf = hc/λ, conservation of momentum with no external force; all right.

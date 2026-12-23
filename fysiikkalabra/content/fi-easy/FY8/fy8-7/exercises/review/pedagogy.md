@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d647d5b2f8ebc0f5
+CONTENT-HASH: 49cedfcb442ecaa4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Capitalisation and sentence grammar after the change are correct in every edited task (e.g. fy8-5 mid-text removal reads "Kielen pituus on ...").
-- Diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, data, criteria or answers changed.
-- The tasks still open with the situation and end with the question; the data is plainly given, so the prefix label was redundant.
+- Delta: fy8-7-L3-01 key 1,855, its Vastaus step and answers.py.
+- The task asks "vähintään"; the solution explains in two short sentences why the limit 1,81 J is rounded up to 1,9 J.
+- With the shown step 0,1 J the check (virhe.js) accepts 1,806 and 1,9 J; 1,8 J gives "Lähellä", not correct.
+- The existing all-ions mistake (3,612 J) still fits the new key.
+- Selkeä suomi of the new sentences.
+- No capture opened: text change only.
