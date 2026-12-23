@@ -9,15 +9,12 @@ Kaikki komennot ajetaan repositorion juuressa.
 | `patch-fy5.diff` | haara #1892, `44ca4bda` | 70 | A1 |
 | `patch-fy6.diff` | haara #1894, `e8435f74` | 75 | A1 |
 | `patch-turvallisuus-fy6-b850.diff` | haara #1894, `87ef1bfb` | 14 | B 850, kohdat 1–9 |
-| `patch-fy5-suomi.diff` | haara #1892, `44ca4bda` | 13 listan kohtaa | B 849 |
-| `patch-fy5-suomi-jalkeen.diff` | sama, kun `patch-fy5.diff` on jo otettu | 13 listan kohtaa | B 849 |
-| `patch-fy6-suomi.diff` | haara #1894, `87ef1bfb` | 7 listan kohtaa | B 849 |
+| `patch-fy5-suomi.diff` | haara #1892, `c943c0ec` | 12 listan kohtaa | B 849 |
+| `patch-fy6-suomi.diff` | haara #1894, `87ef1bfb` | 8 listan kohtaa | B 849 |
 
 Rivi B 845 on mainissa. Rivit B 849 ja B 850 olivat tätä kirjoitettaessa PR:ssä #2003 eivätkä vielä mainissa, ja ne ovat
-voimassa vasta siellä. `patch-fy6.diff` ja `patch-turvallisuus-fy6.diff` on jo viety haaraan #1894 (`87ef1bfb`).
-
-FY5-järjestys: ota ensin `patch-fy5.diff` ja sitten `patch-fy5-suomi-jalkeen.diff`. Molemmat muuttavat samaa lausetta
-tiedostossa fy5-3/exercises/solutions.md, joten `patch-fy5-suomi.diff` ja `patch-fy5.diff` eivät käy peräkkäin.
+voimassa vasta siellä. A1- ja B 845 -patchit on jo viety haaroihin #1892 (`c943c0ec`) ja #1894 (`87ef1bfb`). Ottamatta ovat
+`patch-turvallisuus-fy6-b850.diff` ja molemmat suomi-patchit, ja ne käyvät näihin kärkiin.
 
 Suomi-patchit muuttavat kolmea kieltä. Suomen tekstit ovat listan `OPETTAJALLE-FY5-6.md` mukaiset. Kolme pientä sovitusta
 lauseyhteyteen: kohta 1 "kymmenellä ja perustele" → "kymmenellä. Perustele", kohta 15 "D: tilanteen" → "D. Tilanteen" ja

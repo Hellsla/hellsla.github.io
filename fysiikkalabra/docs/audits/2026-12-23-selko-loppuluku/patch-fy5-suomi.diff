@@ -167,7 +167,7 @@ index fe959c69..f741c181 100644
      },
      {
 diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
-index deb80449..6107569a 100644
+index 83cb39d9..89a25ebe 100644
 --- a/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
 +++ b/fysiikkalabra/content/fi-easy/FY5/fy5-14/exercises/solutions.md
 @@ -48,7 +48,7 @@
@@ -180,7 +180,7 @@ index deb80449..6107569a 100644
  Väite 2 on tosi. Saman sävelen perustaajuus on $330\,\text{Hz}$ kummallakin soittimella, mutta yläsävelten voimakkuudet eroavat. Siksi sointiväri on erilainen.
  
 diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/solutions.md
-index 3ac90820..c67fd944 100644
+index f3f1943c..384bbdbf 100644
 --- a/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/solutions.md
 +++ b/fysiikkalabra/content/fi-easy/FY5/fy5-15/exercises/solutions.md
 @@ -250,7 +250,7 @@ r &= \sqrt{\dfrac{0{,}3945\,\text{W}}{4\pi \cdot 3{,}162 \cdot 10^{-7}\,\text{W/
@@ -206,14 +206,14 @@ index 5a59c8ed..dc55e94b 100644
      {
        "id": "tarkistus-3",
 diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/solutions.md
-index c3d6e8d2..d2b698a6 100644
+index 9528e778..d2b698a6 100644
 --- a/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/solutions.md
 +++ b/fysiikkalabra/content/fi-easy/FY5/fy5-3/exercises/solutions.md
 @@ -277,7 +277,7 @@ t &= \frac{5378\,\text{m}}{1{,}2\,\text{m/s}} \\
  **Vastaus:** a) Pyörimistaajuus on uran alussa noin $460\,\tfrac{1}{\text{min}}$ ja lopussa noin $200\,\tfrac{1}{\text{min}}$. b) Uran kierroksia on noin $2{,}1 \cdot 10^{4}$, uran pituus on noin $5{,}4\,\text{km}$ ja soittoaika on noin $75\,\text{min}$.
  
  Vastauksessa on kaksi merkitsevää numeroa, kuten kierrosten välissä $1{,}6\,\mu\text{m}$. c) Laser kulkee uraa vakioratanopeudella, ja ulompana ura kiertää suuremman ympyrän. Koska $v = 2\pi r f$, samalla ratanopeudella pyörimistaajuuden täytyy pienentyä säteen kasvaessa. Vastauslaatikkoon tulee soittoaika $75\,\text{min}$.
--**Järkevyys:** Soittoaika $75\,\text{min}$ sopii tavalliselle CD-levylle. Sen soittoaika on noin $74$–$80\,\text{min}$. Pyörimistaajuus pienenee suhteessa $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, ja $458 \cdot \dfrac{25}{58} = 197$. Se on sama kuin laskettu loppu. Kierroksia on $20\,625$ ja soittoaika on $74{,}7\,\text{min}$. Keskimääräinen pyörimistaajuus on siis $\dfrac{20\,625}{74{,}7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$. Se on alun $458\,\tfrac{1}{\text{min}}$ ja lopun $198\,\tfrac{1}{\text{min}}$ välissä.
+-**Järkevyys:** Soittoaika $75\,\text{min}$ sopii tavalliselle CD-levylle. Sen soittoaika on noin $74$–$80\,\text{min}$. Pyörimistaajuus pienenee suhteessa $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, ja $458 \cdot \dfrac{25}{58} = 197$. Se vastaa pyörimistaajuutta, joka laskettiin uran lopulle. Kierroksia on $20\,625$ ja soittoaika on $74{,}7\,\text{min}$. Keskimääräinen pyörimistaajuus on siis $\dfrac{20\,625}{74{,}7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$. Se on alun $458\,\tfrac{1}{\text{min}}$ ja lopun $198\,\tfrac{1}{\text{min}}$ välissä.
 +**Järkevyys:** Soittoaika $75\,\text{min}$ sopii tavalliselle CD-levylle. Sen soittoaika on noin $74$–$80\,\text{min}$. Pyörimistaajuus pienenee suhteessa $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, ja $458 \cdot \dfrac{25}{58} \approx 197$. Se on pyöristystä lukuun ottamatta sama kuin laskettu lopun arvo $198\,\tfrac{1}{\text{min}}$. Kierroksia on $20\,625$ ja soittoaika on $74{,}7\,\text{min}$. Keskimääräinen pyörimistaajuus on siis $\dfrac{20\,625}{74{,}7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$. Se on alun $458\,\tfrac{1}{\text{min}}$ ja lopun $198\,\tfrac{1}{\text{min}}$ välissä.
  
  ## fy5-3-L1-10
@@ -232,7 +232,7 @@ index e27a394d..0704553e 100644
      },
      {
 diff --git a/fysiikkalabra/content/fi-easy/FY5/fy5-6/lesson.md b/fysiikkalabra/content/fi-easy/FY5/fy5-6/lesson.md
-index f750cc99..9e43f5c8 100644
+index d2f19ab8..7ebe60d7 100644
 --- a/fysiikkalabra/content/fi-easy/FY5/fy5-6/lesson.md
 +++ b/fysiikkalabra/content/fi-easy/FY5/fy5-6/lesson.md
 @@ -122,7 +122,7 @@ Satelliitti kulkee yhden kierroksen aikana ympyrän kehän $2\pi r$. Kiertoaika
