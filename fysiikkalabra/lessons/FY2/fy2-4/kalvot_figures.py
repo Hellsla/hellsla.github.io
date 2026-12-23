@@ -44,7 +44,7 @@ def drill_end():
 GREEN = "#2b8a3e"
 
 
-def _flow(f, y, total_w, part, name, inp, out, loss):
+def _flow(f, y, total_w, part, name, inp, out, loss, key=None):
     """A Sankey strip: widths to scale (input total_w, useful part, the rest)."""
     up = total_w * part
     f.rect(40, y, 190, total_w, "#d9d2c3", INK, 2)
@@ -54,12 +54,19 @@ def _flow(f, y, total_w, part, name, inp, out, loss):
     f.tex(40, y - 66, rf"\text{{{name}}}", "start", INK, 34, 320)
     f.tex(40, y - 26, inp, "start", INK, 34, 220)
     f.tex(590, y - 26, out, "end", GREEN, 34, 300)
+    if key: f.add(f'<g class="f" data-f="{key}">')
     f.tex(590, y + total_w + 62, loss, "end", HOT, 34, 320)
+    if key: f.add("</g>")
 
 
-def lamp():
-    f = Fig("kal24-lamp", 420, "Energiavirtakuvio: hehkulamppu ottaa 100 J, valoksi muuttuu 5 J ja häviöiksi 95 J.", size=34)
-    _flow(f, 110, 160, 0.05, "hehkulamppu", r"E_\text{o} = 100\,\text{J}", r"E_\text{a} = 5\,\text{J (valo)}", r"E_\text{h} = 95\,\text{J (lämpö)}")
+def lamp_purpose():
+    """The same strip on the slide about the heater: the lamp's heat comes with its sentence."""
+    return lamp("kal24-lamp2", "h")
+
+
+def lamp(fid="kal24-lamp", key=None):
+    f = Fig(fid, 420, "Energiavirtakuvio: hehkulamppu ottaa 100 J, valoksi muuttuu 5 J ja häviöiksi 95 J.", size=34)
+    _flow(f, 110, 160, 0.05, "hehkulamppu", r"E_\text{o} = 100\,\text{J}", r"E_\text{a} = 5\,\text{J (valo)}", r"E_\text{h} = 95\,\text{J (lämpö)}", key)
     return f.svg()
 
 
@@ -117,6 +124,10 @@ def car():
     f.line(20, 434, 580, 434, INK, 5)
     f.tex(300, 70, r"60\,\text{kW}", "middle", INK, 52, 300)
     f.tex(300, 490, r"\text{liikkeeseen: ?}", "middle", INK, 44, 400)
+    f.add('<g class="f" data-f="v">')
+    f.rect(90, 456, 420, 62, "#fffefa", None, 0)     # covers the question mark with the answer
+    f.tex(300, 490, r"\text{liikkeeseen: }15\,\text{kW}", "middle", INK, 44, 420)
+    f.add("</g>")
     return f.svg()
 
 
@@ -164,4 +175,4 @@ def efficiencies():
         ("Vedenkeitin (veden lämpö)", 90, r"90\,\%"), ("Sähkömoottori (liike)", 90, r"90\,\%"), ("Bensiinimoottori (liike)", 25, r"25\,\%"), ("Aurinkopaneeli (sähkö)", 20, r"20\,\%")), 100)
 
 
-FIGURES = {"efficiencies": efficiencies, "car": car, "eta": eta, "balance": balance, "lampbar": lampbar, "lamp": lamp, "pair": pair, "kettle": kettle, "kettle-end": kettle_end, "drill": drill, "drill-end": drill_end}
+FIGURES = {"efficiencies": efficiencies, "car": car, "eta": eta, "balance": balance, "lampbar": lampbar, "lamp": lamp, "lamp-purpose": lamp_purpose, "pair": pair, "kettle": kettle, "kettle-end": kettle_end, "drill": drill, "drill-end": drill_end}

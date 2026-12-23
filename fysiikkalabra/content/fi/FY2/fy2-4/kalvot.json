@@ -78,13 +78,14 @@
      "p": "**Hyöty määräytyy laitteen tarkoituksesta.** Lämmittimen tarkoitus on lämmittää, joten sen lämpö on hyötyä."
     },
     {
-     "p": "Hehkulampun tarkoitus on valaista, joten sen lämpö on häviötä."
+     "p": "Hehkulampun tarkoitus on valaista, joten sen lämpö on häviötä.",
+     "f": "h"
     }
    ],
    "right": [
     {
      "f": false,
-     "fig": "kalvo/lamp"
+     "fig": "kalvo/lamp-purpose"
     }
    ]
   },
@@ -111,7 +112,8 @@
      "f": false
     },
     {
-     "p": "**Oikea on C:** noin $25\\,\\%$ tasaisessa maantieajossa."
+     "p": "**Oikea on C:** noin $25\\,\\%$ tasaisessa maantieajossa.",
+     "f": "v"
     }
    ],
    "notes": "Arvo on tyypillinen tasaisessa maantieajossa; kaupunkiajossa hyötysuhde on pienempi.",
@@ -186,11 +188,12 @@
     },
     {
      "math": "P_\\text{o} = P_\\text{a} + P_\\text{h}",
-     "main": true
+     "main": true,
+     "f": "h"
     },
     {
      "p": "$E_\\text{h}$ ja $P_\\text{h}$ ovat häviöt.",
-     "f": false
+     "f": "h"
     },
     {
      "p": "Kun hyötysuhde tunnetaan:"

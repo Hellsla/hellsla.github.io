@@ -61,7 +61,7 @@
    ],
    "right": [
     {
-     "fig": "fy2-6/plants",
+     "fig": "kalvo/plants",
      "f": false
     }
    ]
@@ -466,7 +466,7 @@
      "f": false
     },
     {
-     "p": "Keskiteho vuonna 2024 oli noin $2{,}30\\,\\text{GW}$."
+     "p": "Keskiteho vuonna 2024 oli vain noin $2{,}30\\,\\text{GW}$, koska tuuli vaihtelee eivätkä voimalat toimi koko ajan nimellisteholla."
     },
     {
      "p": "Seuraavaksi: energiantuotanto, ympäristö ja ilmasto."

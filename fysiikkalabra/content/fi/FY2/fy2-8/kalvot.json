@@ -130,6 +130,10 @@
     },
     {
      "p": "**Ilmasto** on sään pitkän ajan keskiarvo ja vaihtelu."
+    },
+    {
+     "p": "Kartta: vuoden 2025 keskilämpötila verrattuna vuosien 1951–1980 keskiarvoon; punainen on lämpimämpää.",
+     "f": false
     }
    ],
    "right": [
@@ -436,7 +440,7 @@
      "main": true
     },
     {
-     "math": "\\Delta m = (230 - 24)\\,\\tfrac{\\text{g}}{\\text{kWh}} \\cdot 25\\,000\\,\\text{kWh} \\approx {n:d:2}\\,\\text{t}",
+     "math": "\\begin{aligned} \\Delta m &= (230 - 24)\\,\\tfrac{\\text{g}}{\\text{kWh}} \\cdot 25\\,000\\,\\text{kWh} \\\\ &= 5\\,150\\,000\\,\\text{g} \\approx {n:d:2}\\,\\text{t} \\end{aligned}",
      "f": "a"
     },
     {

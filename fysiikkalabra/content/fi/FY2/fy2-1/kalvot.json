@@ -156,7 +156,8 @@
      "f": false
     },
     {
-     "p": "**Lämpö** on energiaa, joka **siirtyy** lämpötilaeron vuoksi, nettomääräisesti lämpimämmästä kylmempään."
+     "p": "**Lämpö** on energiaa, joka **siirtyy** lämpötilaeron vuoksi, nettomääräisesti lämpimämmästä kylmempään.",
+     "f": "l"
     },
     {
      "p": "Kupilla on **lämpöenergiaa**. Kun se jäähtyy, energiaa siirtyy lämpönä ilmaan ja kupin lämpöenergia pienenee."

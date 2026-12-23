@@ -1,6 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>")."""
 import math
-from figlib import Fig, INK, MUTED, HOT, HEAT_LIGHT, COPPER, COLD
+from figlib import Fig, INK, MUTED, HOT, HEAT_LIGHT, COPPER, COLD, WHITE, HEAT, GLASS, n, translate, visible_len
 
 NUCLEAR, WIND, OTHER = "#ffc078", "#2f74b5", "#d9d2c3"
 
@@ -112,6 +112,43 @@ def _windmill(f, x, y, s=1.0):
     f.circle(x, y, 14 * s, HEAT_LIGHT, INK, 3)
 
 
+def plants():
+    """The page's figure with more space between the rows, so a plant's heat arrow is not read as feeding the next one."""
+    f = Fig("kal26-pl", 406, "Kaavakuva: viisi tapaa tuottaa sähköä. Putoava vesi pyörittää vesiturbiinia, tuuli roottoria, ja kummankin "
+            "akseli pyörittää generaattoria G. Auringonsäteily osuu aurinkopaneeliin, joka tuottaa sähköä suoraan ilman generaattoria. "
+            "Uraanin ydinenergia lämmittää reaktorissa höyryn ja polttoaineen kemiallinen energia kattilassa höyryn, ja höyry pyörittää "
+            "turbiinia ja generaattoria. Harmaat nuolet ovat luonnonvaran energiaa, tummat nuolet sähköä, ja jokaisesta laitoksesta "
+            "lähtee alaspäin oranssi nuoli: osa energiasta päätyy lämpönä ympäristöön. Kuva on kaavamainen, nuolten pituus ei kuvaa tehoa.")
+    rows = [("vesi", "vesiturbiini", True), ("tuuli", "roottori", True), ("säteily", "aurinkopaneeli", False),
+            ("uraani", "reaktori, turbiini", True), ("polttoaine", "kattila, turbiini", True)]
+    top, step, bh = 14, 76, 44
+    f.rect(496, top, 88, step * 4 + bh, GLASS, INK, 3, 10)
+    cy_e = top + (step * 4 + bh) / 2
+    if visible_len(translate(r"\text{sähkö}")) * 24 * 0.52 + 8 <= 80:     # the Finnish word fits across the narrow box
+        f.tex(540, cy_e, r"\text{sähkö}", "middle", size=24, w=80)
+    else:                                                                   # a longer word (en "electricity") runs up the box
+        f.body.append(f'<g transform="rotate(-90 540 {n(cy_e)})">'); f.tex(540, cy_e, r"\text{sähkö}", "middle", size=24, w=step * 4 + bh - 24); f.body.append("</g>")
+    for i, (src, dev, gen) in enumerate(rows):
+        y = top + step * i; cy = y + bh / 2
+        f.rect(16, y, 132, bh, WHITE, INK, 2.5, 10)
+        f.tex(82, cy, r"\text{" + src + "}", "middle", size=24, w=124)
+        f.block_arrow(150, cy, 174, cy, MUTED, 12, 24, 14)
+        f.rect(176, y, 236, bh, GLASS, INK, 2.5, 10)
+        f.tex(294, cy, r"\text{" + dev + "}", "middle", size=24, w=228)
+        f.block_arrow(390, y + bh + 1, 390, y + bh + 19, HEAT, 8, 18, 10)
+        if gen:
+            f.arrow(414, cy, 438, cy, INK, 3, 12)
+            f.circle(456, cy, 16, WHITE, INK, 2.5)
+            f.tex(456, cy, "G", "middle", size=24, w=26)
+            f.arrow(474, cy, 494, cy, INK, 3, 12)
+        else:
+            f.arrow(414, cy, 494, cy, INK, 3, 12)
+    yb = top + step * 4 + bh + 28
+    f.tex(16, yb, r"G\text{: generaattori}", "start", size=24, w=200)
+    f.tex(380, yb, r"\text{lämpö}", "end", size=24, w=80)
+    return f.svg()
+
+
 def sources():
     f = Fig("kal26-src", 640, "Kuvakkeet: tuulivoima, ydinvoima, vesivoima ja fossiiliset polttoaineet.", size=40)
     _windmill(f, 150, 110, 0.9)
@@ -155,4 +192,4 @@ def average():
     return f.svg()
 
 
-FIGURES = {"sources": sources, "area": area, "average": average, "week": week, "turbine": turbine, "turbine-end": turbine_end, "solar": solar, "solar-end": solar_end}
+FIGURES = {"plants": plants, "sources": sources, "area": area, "average": average, "week": week, "turbine": turbine, "turbine-end": turbine_end, "solar": solar, "solar-end": solar_end}
