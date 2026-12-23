@@ -572,7 +572,7 @@
      "id": "b",
      "kind": "word",
      "points": 5,
-     "text": "Kalastaja heittää hiilikuituvavalla linjan alla. Selitä, miksi hän voi saada sähköiskun, vaikka vapa ei koske johtimeen. Arvioi, enintään kuinka pitkän ilmavälin yli läpilyönti tapahtuu varmasti.",
+     "text": "Kalastaja heittää hiilikuituvavalla linjan alla. Selitä, miksi hän voi saada sähköiskun, vaikka vapa ei koske johtimeen. Arvioi, kuinka pitkä ilmaväli voi enintään olla, jotta läpilyönti tapahtuu varmasti.",
      "hints": [
       "Mikä jännite on kalastajan ja johtimen välillä, kun kalastaja seisoo maassa? Johtaako hiilikuitu sähköä, ja mikä on vavan kärjen potentiaali?",
       "Tasaisessa kentässä ilmaväli kestää jännitteen $U = E_\\text{max}d$, kun $E_\\text{max}$ on ilman läpilyöntilujuus. Läpilyönnin jälkeen virta kulkee valokaaren, vavan ja kalastajan kautta maahan.",

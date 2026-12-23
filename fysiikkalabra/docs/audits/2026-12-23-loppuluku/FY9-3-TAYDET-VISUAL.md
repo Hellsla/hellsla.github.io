@@ -19,8 +19,11 @@ moderni fysiikka, harjoituskoe ja koe.
 Kumpikin on korjattu tässä haarassa. Korjatut sivut pitää vielä katselmoida uudelleen; siihen asti niiden raportit ovat FAIL ja vanhentuneita.
 Kuvat ennen ja jälkeen: `kuvat/fy9-sahkokentta-s3-ennen-jalkeen-360.png` ja `-1280.png`.
 
-## Pienet huomiot, NYT ja UUSI (ei tehty, odottavat hyväksyntää)
-Kohdat 1–12 on tarkistettu lähteestä.
+## Pienet huomiot, NYT ja UUSI
+Kohdat 2–12 on tehty tässä haarassa, käännöksiin siellä, missä sama virhe oli. **Kohtaa 1 ei ole tehty:** d sin α = nλ on MAFY-taulukkojen
+muoto, ja `docs/fy9/kaavanimet.tsv`:n mukaan FY9:n kaavat ovat MAFY-muodossa (opettaja 12.11.2026). FY7:n luku 13 käyttää omia merkintöjään
+θ ja k, mikä on kirjattu `docs/fy7/kaavanimet.tsv`:hen. Sivu myös kertoo erosta itse ("tehtävissä ja YO-vastauksissa kertaluku k"). Muutos
+vaatii opettajan päätöksen, ja se koskisi myös kaavasivua ja pankin kahta tehtävää.
 
 | # | Kohta | NYT | UUSI |
 |---|---|---|---|
@@ -37,12 +40,15 @@ Kohdat 1–12 on tarkistettu lähteestä.
 | 11 | harjoituskoe, `unit.md` 310–319 | pisteen lyhenne p rivittyy erilleen luvusta | p samaan kaavaan luvun kanssa, esim. `$4 \cdot 15\,\text{p}$` |
 | 12 | koe s4 b, vihje 2 | energia on Q = cmΔT ja c = 4190 … | energia on Q = cmΔT. Veden ominaislämpökapasiteetti on c = 4190 … |
 
-Katselmoijan kuvahuomiot, joita en ole itse tarkistanut kuvasta:
-- 13. magnetismi-valo, rajakulmakuva: merkintä "α1 > αr" on eri puolella rajapintaa kuin sen kulmakaari.
-- 14. tasavirta s8, kytkentäkaavio: liitospiste myös kahdessa pelkässä kulmassa.
-- 15. harjoituskoe s11 b: katkoviivat kulkevat akselilukujen 10 ja 30 yli.
-- 16. koe s2, kuvaaja: suora on yhtenäinen myös mitatun alueen ulkopuolella (0–0,2 m), ja pistemerkinnät ovat puhelimella pieniä.
-- 17. harjoituskoe s8 a: tehtävä pyytää voimakuviota, mallivastauksessa sitä ei ole (uusi kuva, vaatii opettajan).
+Kuvahuomiot, jotka tarkistin kuvasta (`kuvat/fy9-kohdat-13-15-ennen-jalkeen-1280.png`):
+- 13. magnetismi-valo, rajakulmakuva: **korjattu.** Merkintä "α1 > αr" on nyt kulmakaarensa vieressä aineessa n1.
+- 14. tasavirta s8, kytkentäkaavio: ei tehty. Kuva on FY6:n luvun 4 kuva (`fy6-4/siirto-mixed`), ja piste kulmassa on tyyliseikka, ei kytkentävirhe.
+- 15. harjoituskoe s11 b: **korjattu.** Katkoviivat eivät enää kulje akselilukujen 10 ja 30 yli.
+- 16. koe s2, kuvaaja: ei tehty. Suoran jatkaminen akselille ja merkintöjen koko eivät ole virheitä.
+- 17. harjoituskoe s8 a: tehtävä pyytää voimakuviota, mallivastauksessa sitä ei ole. Uusi kuva: opettajan listalle.
+
+Lisäksi: sähkökenttä s3 c "noin 354 pF·mm" → "noin 353,7 pF·mm" (sovitus laskettu: 353,73) ja en, tasavirran kaavion tekstivastine
+"the source voltage E" → "the emf E".
 
 Jätetty pois: jaetut asiat (`mathlayout.py`:n rivitys ennen kymmenpotenssia, itsearvion väriruutujen tekstit, kortin "Lähtötasotesti"-otsikko
 `lang/fi.json`:ssa, opettajan sivun osioiden nimet, jotka ovat samat 15 jaksossa) ja makuasiat (käskymuoto Periaate-kohdassa, pisteytysrivien

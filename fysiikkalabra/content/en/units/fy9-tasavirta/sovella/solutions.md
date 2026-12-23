@@ -550,7 +550,7 @@ $$
 
 ### Yleisiä virheitä
 - In part a the resistance is taken from the slope of the curve or calculated as $R = I/U$, which gives the reciprocal $0.105\,\text{S}$, not a resistance.
-- In part b it is assumed that the lamp obeys Ohm's law and the resistance stays the same, or the explanation is only "the curve bends" without the heating.
+- In part b it is assumed that the lamp obeys Ohm's law and the resistance stays the same, or the explanation is only “the curve bends” without the heating.
 - In part c the resistor is connected in parallel with the lamp, or the voltage of the resistor is taken as $4.0\,\text{V}$ instead of $1.0\,\text{V}$.
 - In part d the power of the resistor is calculated as $R I^2$ with a wrong current, or the share of the lamp is divided by the power of the resistor ($0.75 : 0.25 = 3.0$) instead of the total power.
 

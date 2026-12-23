@@ -153,7 +153,9 @@ def search_coil_graph():
     top.curve(lambda t: B0 * math.sin(2 * math.pi * t / T), 0, 40, COLD, 3, steps=160)
     bot.curve(lambda t: -e0 * math.cos(2 * math.pi * t / T), 0, 40, HEAT, 3, steps=160)
     for t in (5, 10, 15, 25, 30, 35):
-        f.line(top.X(t), top.Y(B0 * math.sin(2 * math.pi * t / T)), bot.X(t), bot.Y(-e0 * math.cos(2 * math.pi * t / T)), MUTED, 1.5, "6 5")
+        y1, y2 = top.Y(B0 * math.sin(2 * math.pi * t / T)), bot.Y(-e0 * math.cos(2 * math.pi * t / T))
+        parts = [(y1, 202), (232, y2)] if t in (10, 30) else [(y1, y2)]      # not through the upper graph's numbers 10 and 30
+        for a, b in parts: f.line(top.X(t), a, bot.X(t), b, MUTED, 1.5, "6 5")
     return f.svg()
 
 

@@ -50,7 +50,7 @@ $$, ja $\tfrac{(12{,}38\,\text{V})^2}{1{,}125\,\Omega} \approx 136\,\text{W}$, s
 ### Yleisiä virheitä
 - a-kohdassa raidan resistanssiksi lasketaan koko lämmittimen resistanssi $\tfrac{13{,}5\,\text{V}}{12{,}0\,\text{A}} = 1{,}125\,\Omega$, tai raidat oletetaan sarjaan, jolloin resistanssi jaetaan kymmenellä väärään suuntaan.
 - b-kohdassa millimetrejä ei muuteta metreiksi, tai poikkipinta-alaksi otetaan $\pi r^2$, vaikka raita on litteä.
-- c-kohdassa oletetaan, että muiden raitojen virta kasvaa, koska kokonaisvirta "jakautuu" yhdeksälle.
+- c-kohdassa oletetaan, että muiden raitojen virta kasvaa, koska kokonaisvirta ”jakautuu” yhdeksälle.
 - d-kohdassa sisäinen resistanssi unohdetaan tai teho lasketaan lähdejännitteellä $\tfrac{(12{,}6\,\text{V})^2}{1{,}125\,\Omega} = 141\,\text{W}$.
 
 ### Hyväksytään myös
@@ -550,7 +550,7 @@ $$
 
 ### Yleisiä virheitä
 - a-kohdassa resistanssi otetaan käyrän kulmakertoimesta tai lasketaan $R = I/U$, jolloin tulos on käänteisluku $0{,}105\,\text{S}$ eikä resistanssi.
-- b-kohdassa oletetaan, että lamppu noudattaa Ohmin lakia ja resistanssi pysyy samana, tai selitykseksi sanotaan vain "käyrä kaartuu" ilman lämpenemistä.
+- b-kohdassa oletetaan, että lamppu noudattaa Ohmin lakia ja resistanssi pysyy samana, tai selitykseksi sanotaan vain ”käyrä kaartuu” ilman lämpenemistä.
 - c-kohdassa vastus kytketään lampun kanssa rinnan, tai vastuksen jännitteeksi otetaan $4{,}0\,\text{V}$ eikä $1{,}0\,\text{V}$.
 - d-kohdassa vastuksen tehoksi lasketaan $R I^2$ väärällä virralla, tai lampun osuus jaetaan vastuksen tehosta ($0{,}75 : 0{,}25 = 3{,}0$) eikä kokonaistehosta.
 

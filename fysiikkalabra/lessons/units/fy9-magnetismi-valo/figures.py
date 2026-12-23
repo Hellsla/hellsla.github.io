@@ -371,7 +371,7 @@ def rajakulma():
     L2 = (584 - h2) / math.sin(math.radians(d2))
     _ray(f, [(h2, ys), (h2 + L2 * math.sin(math.radians(d2)), ys + L2 * math.cos(math.radians(d2)))], arrow_at=0)
     _arc(f, h2, ys, 34, 90 + d2, 90)
-    f.tex(h2, 34, r"\alpha_1 > \alpha_\text{r}", "middle")
+    f.tex(h2 - 58, ys + 70, r"\alpha_1 > \alpha_\text{r}", "middle")   # beside its arc, in the denser medium
     # the lamp
     f.rect(lx - 16, ly - 12, 32, 18, IRON, INK, 2, 3)
     f.circle(lx, ly - 14, 11, HEAT_LIGHT, INK, 2)
