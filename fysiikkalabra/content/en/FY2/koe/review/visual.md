@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 31dc88066c50e38c
+CONTENT-HASH: 05189ac7de058b96
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions fy2-k5 b — the Kysytty/Find line still names only where the energy ends up, not the added "why not all of it" (the model answer does answer it) — add it to the line.
 
 ## Checked
-- Own 390 px captures of preview/en/FY2-koe.html (packet captures stale), all boxes open: the whole page in tiles on two contact images, the bar chart, task 1 at full size (changed options a, b), task 4 intro and table, the June/July paragraph.
-- Options and arrow chains wrap cleanly; no overflow, no KaTeX errors.
+- Delta: k5 b question and k7 d sentence; both wrap cleanly, no clipping or overflow seen.
+- Opened: koe-en-fy2-k5-390-1; k7-390-1, -2. Other captures (k3 unchanged, 1280) not opened.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

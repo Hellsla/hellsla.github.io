@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 6dc8a4f60b24d716
+CONTENT-HASH: d49b1c95c921db80
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:159 — 8,4 GW on myös torstain rivin oikea tulos, joten väärän rivin lukenut saa vain tuulivoimaa koskevan palautteen — "Saat 8,4 GW, jos unohdat tuulivoiman tai lasket torstain riviltä. Perjantaina tuulivoima tuotti $1{,}1\,\text{GW}$."
 - lesson.md:89 — 'voimalaa ajetaan' on S2-lukijalle vaikea ilmaus — 'Ydinvoimala toimii yleensä tasaisesti lähes täydellä teholla.'
 
 ## Checked
@@ -16,3 +15,4 @@ CONTENT-HASH: 6dc8a4f60b24d716
 - Esimerkki on vaiheistettu; Exit ticket testaa ydinajatuksen; työmäärä yhden tunnin, lisäosat valinnaisia.
 - Yhden tuulivoimalan vuosienergiaa koskeva virke vastaa 1,0 MW:n tehtävää.
 - Kieli sopii S2-lukijalle: lyhyet virkkeet, termit selitetty.
+- B 886:n jälkeen tarkistettu vain muutos: 8,4 GW:n palaute mainitsee nyt torstain rivin; ratkaisun viimeinen virke vertaa perjantaita maanantaihin ja sopii lukuihin 0,6 ja 7,3 GW.

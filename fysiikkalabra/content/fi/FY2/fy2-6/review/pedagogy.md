@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: fa56b4976d116ce6
+CONTENT-HASH: d6a54267122ce0c2
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:159 — 8,4 GW on myös torstain rivin oikea tulos, joten väärän rivin lukenut saa vain tuulivoimaa koskevan palautteen — "Saat 8,4 GW, jos unohdat tuulivoiman tai lasket torstain riviltä. Perjantaina tuulivoima tuotti $1{,}1\,\text{GW}$."
+- none
 
 ## Checked
 - Koko tutkimusosa luettu lähdetiedostoista (lesson.md, inquiry.json, exit-ticket.json); sivukuvia ei ole, joten kuvia, vaiheistusta ruudulla ja 390/1280 px -asettelua ei katsottu.
@@ -14,3 +14,4 @@ CONTENT-HASH: fa56b4976d116ce6
 - Ennusteet ennen aineistoa; jokaisella vaihtoehdolla oma palaute.
 - Esimerkki on vaiheistettu; Exit ticket testaa ydinajatuksen; työmäärä yhden tunnin, lisäosat valinnaisia.
 - Yhden tuulivoimalan vuosienergiaa koskeva virke vastaa 1,0 MW:n tehtävää.
+- B 886:n jälkeen tarkistettu vain muutos: 8,4 GW:n palaute mainitsee nyt torstain rivin; ratkaisun viimeinen virke vertaa perjantaita maanantaihin ja sopii lukuihin 0,6 ja 7,3 GW.

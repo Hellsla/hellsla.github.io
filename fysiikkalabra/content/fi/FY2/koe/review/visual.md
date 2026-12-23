@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 847b6eabc221dbae
+CONTENT-HASH: c06b3089855f1094
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tasks.json fy2-k6 c and its criterion — "Loppu vaje" is a split compound — "Loppuvaje".
-- [Minor] fy2-k4 a) graph — tick labels are small on a phone and the x axis says only "kk" — larger text, "kuukausi".
-- [Minor] fy2-k4 b) Järkevyys — "900 kWh kilowattia kohti" is terse — "noin 900 kWh huipputehon kilowattia kohti vuodessa".
-- [Minor] fy2-k6 b) Sijoitus — the house count (≈ 4600) has no lead-in — add "Talojen määrä:".
-- [Minor] fy2-k2 c) — "hinta" is split from "= 42,7 kWh · …" — set it as one formula.
+- [Minor] tasks.json fy2-k6 c criterion — "Loppu vaje" is a split compound — "Loppuvaje".
+- [Minor] solutions fy2-k5 b — the Kysytty/Find line still names only where the energy ends up, not the added "why not all of it" (the model answer does answer it) — add it to the line.
 
 ## Checked
-- Full review: all page-390 tiles 1–52 (every part and box open), so every monivalinta option at phone width.
-- page-1280-1..3, fig-1-390.
-- Not opened: other 1280 tiles and stage captures (same content).
-- Lengthened options (a, b) and the reworded fy2-k4 text wrap cleanly; no clipping or overflow.
+- Delta: k3 d wording and criterion, k5 b question, k7 d sentence; wraps cleanly, no clipping or overflow seen.
+- Opened: koe-fi-fy2-k3-390-1, -2; k5-390-1, -1280-1; k7-390-2, -1280-2. Other captures not opened.
 
 ## Scores
 illustrations 3 · typography 4 · Finnish 4 · accessibility 4

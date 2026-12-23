@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: fb96d531b7c45989
+CONTENT-HASH: 15f3320371dddd2f
 
 ## Blocking
 - none
 
 ## Polish
-- inquiry.json:159 — 8.4 GW is also the correct result for the Thursday row, so a wrong-row student is told only that wind was left out — 'You get 8.4 GW if you leave out wind power, or if you use the Thursday row. On Friday wind power produced $1.1\,\text{GW}$.'
 - inquiry.json (data-yksikko solution) — P_t means one wind turbine here, while the week task writes P_wind for the fleet — P_turbine would be clearer.
 
 ## Checked
@@ -15,3 +14,4 @@ CONTENT-HASH: fb96d531b7c45989
 - Predictions precede the data; each option has its own feedback.
 - Worked example is staged; exit ticket tests the core idea; one-lesson workload with extras optional.
 - 'Single wind turbine' sentence now matches the 1.0 MW task.
+- Re-check after B 886 (diff only): the 8.4 feedback now names the Thursday row; the solution's last sentence compares Friday with Monday and agrees with 0.6 and 7.3 GW.
