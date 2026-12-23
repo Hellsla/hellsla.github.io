@@ -54,7 +54,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 320, "feedback": "This is a three-phase line. Check how the power is found from the line voltage and the phase current."},
-        {"value": 960, "feedback": "The voltage 400 kV is the line voltage, not the phase voltage. Check the three-phase power formula."}
+        {"value": 960, "feedback": "The voltage $400\\,\\text{kV}$ is the line voltage, not the phase voltage. Check the three-phase power formula."}
       ]
     },
     {

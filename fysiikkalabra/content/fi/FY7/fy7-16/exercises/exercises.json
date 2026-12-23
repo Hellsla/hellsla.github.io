@@ -48,7 +48,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 138.9, "feedback": "Suhde on väärin päin. Voiko hyötysuhde olla yli 100 %?"},
+        {"value": 138.9, "feedback": "Suhde on väärin päin. Voiko hyötysuhde olla yli $100\\,\\%$?"},
         {"value": 28, "feedback": "Tämä on häviöiden osuus. Kysytään hyötysuhdetta."}
       ]
     },

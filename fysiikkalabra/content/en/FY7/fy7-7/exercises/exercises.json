@@ -306,7 +306,7 @@
       "unit": "A",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3689, "feedback": "This is the faulty solution given in the task. Is the mains voltage 230 V a peak value or an rms value?"}
+        {"value": 0.3689, "feedback": "This is the faulty solution given in the task. Is the mains voltage $230\\,\\text{V}$ a peak value or an rms value?"}
       ]
     },
     {
@@ -322,7 +322,7 @@
       "unit": "mV",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.5, "feedback": "Check both the duration of the push and the number of turns: the question asks for the voltage of the whole coil when the push lasts 0.50 s."}
+        {"value": 0.5, "feedback": "Check both the duration of the push and the number of turns: the question asks for the voltage of the whole coil when the push lasts $0.50\\,\\text{s}$."}
       ]
     }
   ],

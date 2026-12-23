@@ -306,7 +306,7 @@
       "unit": "A",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3689, "feedback": "Tämä on tehtävän väärä ratkaisu. Onko 230 V huippuarvo vai tehollisarvo?"}
+        {"value": 0.3689, "feedback": "Tämä on tehtävän väärä ratkaisu. Onko $230\\,\\text{V}$ huippuarvo vai tehollisarvo?"}
       ]
     },
     {
@@ -322,7 +322,7 @@
       "unit": "mV",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.5, "feedback": "Tarkista aika ja kierrosten määrä. Kysytään koko käämin jännitettä, kun työntö kestää 0,50 s."}
+        {"value": 0.5, "feedback": "Tarkista aika ja kierrosten määrä. Kysytään koko käämin jännitettä, kun työntö kestää $0{,}50\\,\\text{s}$."}
       ]
     }
   ],

@@ -54,7 +54,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 320, "feedback": "Tämä on kolmivaiheinen johto. Tarkista, miten teho lasketaan pääjännitteestä ja vaiheen virrasta."},
-        {"value": 960, "feedback": "Jännite 400 kV on pääjännite, ei vaihejännite. Tarkista kolmivaihetehon kaava."}
+        {"value": 960, "feedback": "Jännite $400\\,\\text{kV}$ on pääjännite, ei vaihejännite. Tarkista kolmivaihetehon kaava."}
       ]
     },
     {
