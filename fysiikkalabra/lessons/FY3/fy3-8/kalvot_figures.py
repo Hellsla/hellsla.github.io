@@ -279,3 +279,17 @@ def hole_oval():
 FIGURES = {"hole-smaller": hole_smaller, "hole-same": hole_same, "hole-larger": hole_larger, "hole-oval": hole_oval, "title": title, "opt-grow": opt_grow, "opt-apart": opt_apart, "opt-more": opt_more, "opt-ends": opt_ends,
            "particles": particles, "swing": swing, "rod": rod, "three-temps": three_temps, "wires": wires, "bridge": bridge,
            "joint": joint, "volume": volume, "thermometer": thermometer, "lake": lake}
+
+
+def _padded(draw, left, top, right, bottom):
+    """The same figure with a little more room at its edges, so that no label is cut off."""
+    def wider():
+        def box(m):
+            x, y, w, h = map(float, m.group(1).split())
+            return f'viewBox="{x - left:g} {y - top:g} {w + left + right:g} {h + top + bottom:g}"'
+        return re.sub(r'viewBox="([^"]*)"', box, draw(), count=1)
+    return wider
+
+
+for _name, _pad in (("swing", (12, 0, 0, 0)), ("wires", (0, 0, 0, 8))):
+    FIGURES[_name] = _padded(FIGURES[_name], *_pad)

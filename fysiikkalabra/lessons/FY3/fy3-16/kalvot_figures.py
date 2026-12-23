@@ -5,6 +5,7 @@ import base64
 import math
 import pathlib
 import re
+import importlib.util
 from figlib import (Fig, Axes, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, HOT, HOT_LIGHT, COLD, COLD_LIGHT,
                     ALUMINIUM, METAL_EDGE, IRON, ICE, ICE_EDGE, WATER_LIGHT, WATER, GLASS, SAND_LIGHT, GOOD, GOOD_LIGHT)
 
@@ -292,3 +293,17 @@ def everyday():
 FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "ledger": ledger, "bars": bars,
            "curve": curve, "sauna": sauna, "enough": enough, "mix": mix, "bag": bag, "bag-data": bag_data, "split": split,
            "after": after, "cooling": cooling, "everyday": everyday}
+
+
+def _padded(draw, left, top, right, bottom):
+    """The same figure with a little more room at its edges, so that no label is cut off."""
+    def wider():
+        def box(m):
+            x, y, w, h = map(float, m.group(1).split())
+            return f'viewBox="{x - left:g} {y - top:g} {w + left + right:g} {h + top + bottom:g}"'
+        return re.sub(r'viewBox="([^"]*)"', box, draw(), count=1)
+    return wider
+
+
+for _name, _pad in (("mix", (14, 0, 0, 0)),):
+    FIGURES[_name] = _padded(FIGURES[_name], *_pad)

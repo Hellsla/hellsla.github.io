@@ -243,3 +243,26 @@ def lake():
 FIGURES = {"water-sand": water_sand, "title": title, "beach": beach, "b-water": _block("vesi", WATER, INK), "b-alu": _block("alumiini", ALUMINIUM, METAL_EDGE),
            "b-sand": _block("hiekka", SAND, GRAIN), "b-copper": _block("kupari", COPPER, INK), "heating": heating, "three-pots": three_pots,
            "pot-glass": pot_glass, "thermo": thermo, "exchange": exchange, "mix": mix, "lever": lever, "cal": cal, "cal-after": cal_after, "lake": lake}
+
+
+def _page_c_bars():
+    spec = importlib.util.spec_from_file_location("fy36_page_bars", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    return page.c_bars()
+
+
+FIGURES["c-bars"] = _page_c_bars
+
+
+def _padded(draw, left, top, right, bottom):
+    """The same figure with a little more room at its edges, so that no label is cut off."""
+    def wider():
+        def box(m):
+            x, y, w, h = map(float, m.group(1).split())
+            return f'viewBox="{x - left:g} {y - top:g} {w + left + right:g} {h + top + bottom:g}"'
+        return re.sub(r'viewBox="([^"]*)"', box, draw(), count=1)
+    return wider
+
+
+for _name, _pad in (("c-bars", (16, 0, 0, 0)), ("pot-glass", (0, 0, 8, 0))):
+    FIGURES[_name] = _padded(FIGURES[_name], *_pad)
