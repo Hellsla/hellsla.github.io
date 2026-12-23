@@ -238,3 +238,11 @@ def two_points():
 
 
 FIGURES.update({"one-far": one_far, "two-points": two_points})
+
+
+# the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
+def _paper(draw):
+    return lambda: draw().replace(f"background:{WHITE};", "background:#fffefa;")
+
+
+FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}

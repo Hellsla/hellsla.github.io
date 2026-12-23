@@ -182,7 +182,7 @@ def square():
     f = Fig("kal-sq", 520, "Neliömetri jaettuna sataan neliödesimetriin: sivulla 10 dm, pinta-alassa 100 dm².", size=34)
     for i in range(10):
         for j in range(10):
-            f.rect(80 + i * 40, 20 + j * 40, 40, 40, HEAT_LIGHT if i == 0 and j == 0 else WHITE, INK, 2, 0)
+            f.rect(80 + i * 40, 20 + j * 40, 40, 40, HEAT_LIGHT if i == 0 and j == 0 else "none", INK, 2, 0)
     _m(f, 280, 456, r"1\,\text{m} = 10\,\text{dm}", INK, 36, 400)
     _m(f, 280, 502, r"1\,\text{m}^2 = 100\,\text{dm}^2", HEAT, 36, 400)
     return f.svg()
@@ -203,7 +203,7 @@ def digits():
     for i, ch in enumerate(("0", "{,}", "0", "0", "3", "4", "0")):
         x = 60 + i * 80
         sig = i >= 4
-        f.rect(x - 34, 100, 68, 100, GOOD_LIGHT if sig else WHITE, GOOD if sig else MUTED, 3, 10)
+        f.rect(x - 34, 100, 68, 100, GOOD_LIGHT if sig else "none", GOOD if sig else MUTED, 3, 10)
         _m(f, x, 152, ch, INK, 56, 70)
     f.line(346, 240, 574, 240, GOOD, 5)
     _t(f, 460, 290, "merkitsevät", GOOD, 34, 240)
@@ -231,3 +231,11 @@ def cancel():
 
 
 FIGURES.update({"voyager-rulers": voyager_rulers, "metre": metre, "ladder": ladder, "square": square, "neptune": neptune, "digits": digits, "moon": moon, "cancel": cancel})
+
+
+# the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
+def _paper(draw):
+    return lambda: draw().replace(f"background:{WHITE};", "background:#fffefa;")
+
+
+FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}
