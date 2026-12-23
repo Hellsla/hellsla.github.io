@@ -53,9 +53,9 @@ def title():
     """The page's opening illustration, its sky and ground continued so that it fills the title slide's box."""
     art = _page().hero()
     label = re.search(r'aria-label="[^"]*"', art).group(0)
-    body = art[art.index(">") + 1:art.rindex("</svg>")]
-    return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}><rect width="1200" height="600" fill="#ffffff"/>'
-            f'<rect y="600" width="1200" height="534" fill="#e3dccb"/>{_wall(267)}<svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
+    body = art[art.index(">") + 1:art.rindex("</svg>")].replace('height="430" fill="#ffffff"', 'height="430" fill="none"')
+    return (f'<svg data-style="house" viewBox="0 0 1200 1134" role="img" {label}>'
+            f'<rect y="697" width="1200" height="437" fill="#e3dccb"/>{_wall(267)}<svg y="267" width="1200" height="600" viewBox="0 0 1200 600" overflow="visible">{body}</svg></svg>')
 
 
 def _cubes(fid, label, masses, names=True):
@@ -239,3 +239,11 @@ def graph3():
 
 
 FIGURES.update({"graph3": graph3})
+
+
+# the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
+def _paper(draw):
+    return lambda: draw().replace(f"background:{WHITE};", "background:#fffefa;")
+
+
+FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}

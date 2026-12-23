@@ -167,7 +167,7 @@ def checklist():
     f = Fig("kal-check", 480, "Suunnitelman tarkistuslista: mitä mitataan, millä, mitkä arvot, montako toistoa, mitä vakioidaan.", size=34)
     for i, s in enumerate(("mitä mitataan", "millä välineellä", "mitkä arvot", "montako toistoa", "mitä vakioidaan")):
         y = 40 + i * 90
-        f.rect(60, y - 26, 52, 52, WHITE, INK, 3, 8); f.line(70, y, 84, y + 14, GOOD, 8); f.line(84, y + 14, 106, y - 18, GOOD, 8)
+        f.rect(60, y - 26, 52, 52, "none", INK, 3, 8); f.line(70, y, 84, y + 14, GOOD, 8); f.line(84, y + 14, 106, y - 18, GOOD, 8)
         _t(f, 140, y, s, INK, 34, 420, "start")
     return f.svg()
 
@@ -180,7 +180,7 @@ def notebook():
         y = 50 + i * 85
         for j, s in enumerate(row):
             x = 20 + j * 140
-            f.rect(x, y, 140, 85, COLD_LIGHT if i == 0 else WHITE, INK, 3, 0)
+            f.rect(x, y, 140, 85, COLD_LIGHT if i == 0 else "none", INK, 3, 0)
             _m(f, x + 70, y + 44, s, INK, 34, 130)
     return f.svg()
 
@@ -190,7 +190,7 @@ def report():
     for i, s in enumerate(("kysymys ja hypoteesi", "menetelmä", "tulokset", "pohdinta", "johtopäätös")):
         y = 20 + i * 100
         f.rect(40, y, 80, 76, HEAT_LIGHT, HEAT, 3, 10); _m(f, 80, y + 40, str(i + 1), INK, 40, 60)
-        f.rect(130, y, 430, 76, WHITE, INK, 3, 10); _t(f, 345, y + 40, s, INK, 34, 410)
+        f.rect(130, y, 430, 76, "none", INK, 3, 10); _t(f, 345, y + 40, s, INK, 34, 410)
     return f.svg()
 
 
@@ -234,3 +234,11 @@ def setup_q():
 
 
 FIGURES.update({"uncertainty2": uncertainty2, "setup-q": setup_q})
+
+
+# the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
+def _paper(draw):
+    return lambda: draw().replace(f"background:{WHITE};", "background:#fffefa;")
+
+
+FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}

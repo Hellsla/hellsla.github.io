@@ -230,3 +230,11 @@ def compare():
 
 
 FIGURES.update({"voyager-q": voyager_q, "three-six": three_six, "up-down": up_down, "speed": speed, "car90": car90, "compare": compare})
+
+
+# the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
+def _paper(draw):
+    return lambda: draw().replace(f"background:{WHITE};", "background:#fffefa;")
+
+
+FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}

@@ -195,3 +195,11 @@ def bridge():
 
 
 FIGURES.update({"moon-drop": moon_drop, "drag": drag, "speeds": speeds, "vt5": vt_from5, "bridge": bridge})
+
+
+# the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
+def _paper(draw):
+    return lambda: draw().replace(f"background:{WHITE};", "background:#fffefa;")
+
+
+FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}
