@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3c1856ae39f859db
+CONTENT-HASH: 9a4e2085bc6b5584
 
 ## Blocking
 - none
@@ -8,10 +8,8 @@ CONTENT-HASH: 3c1856ae39f859db
 - [Minor] inquiry.json howto (fy2-3 simulation) — "steps of 15 minutes" is a plain quantity; "steps of $15\,\text{min}$" matches the rest of the paragraph. Not blocking: the unit is a written word, not a symbol, and the meaning is clear.
 
 ## Checked
-- Re-checked at 390 px, emulated touch, slider of device B: handle, label and graph agree at 900 and 30 min; both can be set; drags give only quarter hours; the slider does not move during a drag and the 15 min step is about 2 px; an arrow key still steps 1 min. The English caption no longer folds into an extra box (390 and 1280 px); the earlier polish is resolved. One 1280 px view (mouse drag to 900).
-- After B 918: the new how-to text opened at 390 px; it matches the slider behaviour, wraps cleanly, no overflow or KaTeX errors. The earlier polish on one-minute steps is resolved. The drag checks above are from the commit before (sim unchanged).
-- Not tested on a real phone.
-- Carried over, not re-opened: model note, 13 W feedback, figures, theory.
+- Now (delta B 936, HEAD 403c36aeb0): captured at 390 and 1280 px from the current built page, images viewed: task tarkistus-3 with the new prompt, a typed answer, model answer and criteria open. Wraps cleanly, no overflow or math errors, language and punctuation correct; the new sentence agrees with the model answer and criteria.
+- Carried over from the earlier report, not re-opened: simulation slider (390 px touch drags, one 1280 px check) and how-to text, model note, 13 W feedback, figures, theory. Not tested on a real phone.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
