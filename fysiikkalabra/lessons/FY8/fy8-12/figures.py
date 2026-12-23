@@ -150,15 +150,17 @@ def gm():
             "elektroneja, joten langan lähelle syntyy elektronivyöry. Vyöry näkyy virtapulssina, jonka laskuri laskee.")
     f.rect(120, 110, 350, 120, METAL_EDGE, INK, 3, 10)
     f.rect(132, 122, 326, 96, GLASS, None, 0, 6)
-    f.line(120, 120, 120, 220, INK, 5)                       # the thin window, drawn thick to be seen
+    f.rect(117, 137, 16, 31, GLASS, None, 0, 0)
+    f.line(123, 137, 123, 168, INK, 1.5)                     # the thin window: the wall is cut away, a foil is left
     f.line(140, 170, 520, 170, GAMMA, 2.5)                   # the wire (anode)
-    f.tex(120, 86, r"\text{ikkuna}", "middle")
+    f.tex(114, 192, r"\text{ikkuna}", "end")
     f.tex(300, 86, r"\text{metalliseinä}\ (-)", "middle")
     f.tex(472, 196, r"\text{lanka}\ (+)", "start", GAMMA)
     # the beta particle, the first ion pair and the avalanche at the wire
     f.arrow(20, 140, 196, 152, BETA, 3, 14)
     f.tex(40, 116, r"\beta", "middle", BETA, size=28)
     f.circle(208, 154, 5, ION, WHITE, 1.5); f.circle(220, 160, 4, BETA, WHITE, 1)
+    f.tex(212, 140, r"\text{ioni}", "middle", ION)
     for k, (dx, dy) in enumerate(((0, 0), (14, -6), (14, 6), (28, -10), (28, 0), (28, 10), (42, -6), (42, 6), (54, -3), (54, 3))):
         f.circle(236 + dx, 170 + dy * 1.4, 3.5, BETA, WHITE, 1)
     f.path("M232,170 L292,150 L292,190 Z", HEAT_LIGHT, extra='fill-opacity="0.5"')
