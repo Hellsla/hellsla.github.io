@@ -109,12 +109,12 @@ new p5((p) => {
     p.textStyle(p.NORMAL);
 
     // weight arrow: length proportional to G (3 px floor only for the smallest weights), red like every weight in the picture
-    const ax = SPRING.x, a0 = by + bh - 6, aLen = Math.max(18, arrow + 6), hl = Math.min(14, aLen), hw = Math.max(3, hl / 2);
+    const ax = bx + bs - 4, a0 = by + 6, aLen = Math.max(3, arrow), hl = Math.min(14, aLen), hw = Math.max(3, hl / 2);
     p.drawingContext.shadowColor = 'rgba(0,0,0,0.25)'; p.drawingContext.shadowBlur = 4;
     p.fill(...RED); p.noStroke(); p.rect(ax - 2.5, a0, 5, aLen - hl);      // G starts at the weight (teacher B 815)
     p.triangle(ax, a0 + aLen, ax - hw, a0 + aLen - hl, ax + hw, a0 + aLen - hl);
     p.drawingContext.shadowBlur = 0;
-    p.textAlign(p.LEFT, p.CENTER); p.textSize(ts(12)); p.textStyle(p.BOLD); p.text('$G$', ax + 11, Math.max(a0 + aLen / 2, by + bh + 8)); p.textStyle(p.NORMAL);
+    p.textAlign(p.LEFT, p.CENTER); p.textSize(ts(12)); p.textStyle(p.BOLD); p.text('$G$', ax + 11, a0 + aLen / 2); p.textStyle(p.NORMAL);
 
     drawChart(idx, m, bars, chartFull);
     drawLegend(idx);
