@@ -121,7 +121,7 @@ def ranges():
 def timbre():
     f = Fig("fy514-timbre", 372, "Kaavakuva kahdesta äänestä, joilla on sama perustaajuus 220 hertsiä. Ylhäällä äänirauta, alhaalla "
             "kitara. Vasemmalla paine ajan funktiona: ääniraudan käyrä on siniaalto, kitaran käyrä on mutkikkaampi, mutta "
-            "kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: äänirauralla on yksi "
+            "kummankin käyrän jaksonaika T on sama. Oikealla kummankin äänen spektri eli FFT-kuvaaja: ääniraudalla on yksi "
             "piikki 220 hertsin kohdalla, kitaralla piikit 220, 440, 660, 880 ja 1100 hertsin kohdalla eli perustaajuuden "
             "monikerroilla, ja piikit pienenevät taajuuden kasvaessa.")
     amps = ((1.0,), (1.0, 0.62, 0.42, 0.24, 0.14))
