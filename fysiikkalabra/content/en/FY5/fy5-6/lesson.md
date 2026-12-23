@@ -122,7 +122,7 @@ In one revolution the satellite travels the circumference $2\pi r$ of the circle
 ```latex
 T = \frac{2\pi r}{v}
 ```
-where $T$ is the orbital period ($\text{s}$). The orbit of a faraway satellite is longer and its speed lower, so the orbital period grows quickly as the distance grows: the ISS goes round the Earth in about an hour and a half, the Moon in about $27\,\text{d}$. When the radius and the orbital period of a satellite are measured, the same equation can also be solved for the mass $M$ of the central body. This is how, for example, the masses of the Earth, the Sun and Mars have been determined.
+where $T$ is the orbital period ($\text{s}$). The orbit of a faraway satellite is longer and its speed lower, so the orbital period grows quickly as the distance grows: the ISS goes round the Earth in about an hour and a half, the Moon in about $27\,\text{d}$. When the orbital radius and the orbital period of a satellite are measured, the mass $M$ of the central body can also be calculated (see the next section). This is how, for example, the masses of the Earth, the Sun and Mars have been determined.
 
 ### Orbital period and orbital radius
 Often the orbital period is known but the speed is not. Then the speed is eliminated from the equations: $v = \tfrac{2\pi r}{T}$ is substituted into the equation $v^2 = \tfrac{\gamma M}{r}$.

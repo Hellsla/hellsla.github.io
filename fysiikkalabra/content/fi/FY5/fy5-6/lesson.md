@@ -122,7 +122,7 @@ Yhden kierroksen aikana satelliitti kulkee ympyrän kehän $2\pi r$, joten kiert
 ```latex
 T = \frac{2\pi r}{v}
 ```
-missä $T$ on kiertoaika ($\text{s}$). Kaukana kiertävän satelliitin rata on pidempi ja sen vauhti pienempi, joten kiertoaika kasvaa nopeasti etäisyyden kasvaessa: ISS kiertää Maan noin puolessatoista tunnissa, Kuu noin $27\,\text{d}$:ssä. Kun satelliitin säde ja kiertoaika mitataan, samasta yhtälöstä voidaan ratkaista myös keskuskappaleen massa $M$. Näin on määritetty esimerkiksi Maan, Auringon ja Marsin massat.
+missä $T$ on kiertoaika ($\text{s}$). Kaukana kiertävän satelliitin rata on pidempi ja sen vauhti pienempi, joten kiertoaika kasvaa nopeasti etäisyyden kasvaessa: ISS kiertää Maan noin puolessatoista tunnissa, Kuu noin $27\,\text{d}$:ssä. Kun satelliitin radan säde ja kiertoaika mitataan, voidaan laskea myös keskuskappaleen massa $M$ (katso seuraava kohta). Näin on määritetty esimerkiksi Maan, Auringon ja Marsin massat.
 
 ### Kiertoaika ja radan säde
 Usein tunnetaan kiertoaika mutta ei nopeutta. Silloin nopeus poistetaan yhtälöistä: sijoitetaan $v = \tfrac{2\pi r}{T}$ yhtälöön $v^2 = \tfrac{\gamma M}{r}$.

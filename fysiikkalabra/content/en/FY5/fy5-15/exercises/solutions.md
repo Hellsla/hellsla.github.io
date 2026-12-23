@@ -266,7 +266,7 @@ r &= \sqrt{\dfrac{0.3945\,\text{W}}{4\pi \cdot 3.162 \cdot 10^{-7}\,\text{W/m}^2
 
 **Justification (part c):** A single reading contains measurement error: the power estimates vary between $0.366\,\text{W}$ and $0.428\,\text{W}$, so the mean evens out the error.
 
-Over a long distance, the attenuation of sound by air, attenuation by the ground and vegetation, wind and temperature layers, and reflections from buildings can differ from the model, because the model does not include them; the real level may be lower or higher than the model predicts (attenuation by air and ground usually lowers it, reflections raise it), so the result $3.2 \cdot 10^{2}\,\text{m}$ is an estimate.
+Over a long distance, the real level can differ from the model because of the attenuation of sound by air, attenuation by the ground and vegetation, wind and temperature layers, and reflections from buildings, as the model does not include them; the real level may be lower or higher than the model predicts (attenuation by air and ground usually lowers it, reflections raise it), so the result $3.2 \cdot 10^{2}\,\text{m}$ is an estimate.
 
 ## fy5-15-L3-05
 **Given:** power of the guitar amplifier $P_1 = 0.20\,\text{W}$, level of the drum kit $L_2 = 90\,\text{dB}$ at distance $r_2 = 2.0\,\text{m}$, distance of the listener $r = 8.0\,\text{m}$, target level $L_\text{limit} = 70\,\text{dB}$ and $I_0 = 1.0 \cdot 10^{-12}\,\text{W/m}^2$; the sources are in the same place, independent and point sources

@@ -260,7 +260,7 @@
     {
       "id": "fy5-7-L2-06",
       "level": 2,
-      "text": "A student measured the period of a pendulum by timing $10$ full swings by hand five times (example data).\n\na) Calculate the period of the pendulum from the mean of the measurements.\n\nb) Estimate the uncertainty of the period as half of the range of the measurement results and explain why timing $10$ swings gives a more accurate period than timing one swing.\n\nWrite the result of part a) in the answer box.",
+      "text": "A student measured the period of a pendulum by timing $10$ full swings by hand five times (example data).\n\na) Calculate the period of the pendulum from the mean of the measurements.\n\nb) Estimate the uncertainty of the period: take half of the range of the measurement results and divide it by ten. Explain why timing $10$ swings gives a more accurate period than timing one swing.\n\nWrite the result of part a) in the answer box.",
       "kind": [
         "data",
         "experiment"

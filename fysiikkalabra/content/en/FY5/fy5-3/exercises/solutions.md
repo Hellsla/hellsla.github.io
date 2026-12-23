@@ -307,7 +307,7 @@ t &= \frac{5378\,\text{m}}{1.2\,\text{m/s}} \\
 c) The laser follows the groove at a constant speed, and farther out the groove goes round a larger circle.
 
 Since $v = 2\pi r f$, at the same speed the rotation frequency must decrease as the radius grows. The answer box gets the playing time $75\,\text{min}$.
-**Reasonableness:** The playing time $75\,\text{min}$ corresponds to the playing time of an ordinary CD, which is about $74$–$80\,\text{min}$. The rotation frequency decreases in the ratio $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, and $458 \cdot \dfrac{25}{58} = 197$, as at the calculated end.
+**Reasonableness:** The playing time $75\,\text{min}$ corresponds to the playing time of an ordinary CD, which is about $74$–$80\,\text{min}$. The rotation frequency decreases in the ratio $\dfrac{r_1}{r_2} = \dfrac{25}{58}$, and $458 \cdot \dfrac{25}{58} \approx 197$, apart from rounding the same as the calculated end value $198\,\tfrac{1}{\text{min}}$.
 
 There are $20\,625$ turns and the playing time is $74.7\,\text{min}$, so the mean rotation frequency is $\dfrac{20\,625}{74.7\,\text{min}} = 276\,\tfrac{1}{\text{min}}$, which lies between $458\,\tfrac{1}{\text{min}}$ at the start and $198\,\tfrac{1}{\text{min}}$ at the end.
 

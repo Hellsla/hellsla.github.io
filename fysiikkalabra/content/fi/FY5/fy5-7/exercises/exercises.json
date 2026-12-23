@@ -260,7 +260,7 @@
     {
       "id": "fy5-7-L2-06",
       "level": 2,
-      "text": "Oppilas mittasi heilurin jaksonajan ottamalla käsin ajan $10$ täydelle heilahdukselle viisi kertaa (esimerkkiaineisto).\n\na) Laske heilurin jaksonaika mittausten keskiarvosta.\n\nb) Arvioi jaksonajan hajontaa puolella mittaustulosten vaihteluvälistä ja perustele, miksi $10$ heilahduksen ajanotto antaa tarkemman jaksonajan kuin yhden heilahduksen ajanotto.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
+      "text": "Oppilas mittasi heilurin jaksonajan ottamalla käsin ajan $10$ täydelle heilahdukselle viisi kertaa (esimerkkiaineisto).\n\na) Laske heilurin jaksonaika mittausten keskiarvosta.\n\nb) Arvioi jaksonajan hajontaa: ota puolet mittaustulosten vaihteluvälistä ja jaa se kymmenellä. Perustele, miksi $10$ heilahduksen ajanotto antaa tarkemman jaksonajan kuin yhden heilahduksen ajanotto.\n\nKirjoita vastauslaatikkoon kohdan a) tulos.",
       "kind": [
         "data",
         "experiment"
