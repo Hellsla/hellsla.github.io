@@ -280,7 +280,7 @@
         },
         {
           "text": "Rivi 2: otetun energian laskeminen",
-          "feedback": "Rivi 2 on oikein: kun teho on tasainen, energia on teho kerrottuna ajalla, $2500 \\cdot 240 = 600\\,000$. Lisäksi $600\\,000\\,\\text{J} = 600\\,\\text{kJ}$. Joulut ja watit sopivat yhteen, koska $1\\,\\text{W} \\cdot 1\\,\\text{s} = 1\\,\\text{J}$."
+          "feedback": "Rivi 2 on oikein: kun teho on tasainen, energia on teho kerrottuna ajalla, $2500 \\cdot 240 = 600\\,000$. Lisäksi $600\\,000\\,\\text{J} = 600\\,\\text{kJ}$. Joulet ja watit sopivat yhteen, koska $1\\,\\text{W} \\cdot 1\\,\\text{s} = 1\\,\\text{J}$."
         },
         {
           "text": "Rivi 3: häviöenergian laskeminen",

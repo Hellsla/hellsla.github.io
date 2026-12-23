@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e424d13818e4de71
+CONTENT-HASH: b622f66e9a74d4cf
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, coil l = 10 cm at 390 px — the violet current marks and arrowheads crowd the short coil; already so before the change, legible enough. Optional: fewer marks when the turns are dense.
+- [Minor] fig-14…17 (opt-wire) — needles drawn as rectangle plus triangle, unlike the diamond needles of the theory figure and fy7-1; use one needle shape.
+- [Minor] example step 3 — the second row is a bare B / B_Earth with nothing it equals; acceptable after its lead sentence, a named ratio would be clearer.
+- [Minor] fig-2…5 — the axis title has a tinted box, visible on the white figure; drop the background.
 
 ## Checked
-- Delta (sim.js drawing only). Opened every extra after capture (alku, I0, I3-N400-l10, vasemmalle-l40, at 390 and 1280, plus koko-fi-1280), before captures alku-1280 for comparison, and fy7-3-sim-390.
-- Shading, tube gradient, round copper wire, steel rod, pole spheres, curve glow and probe halo: all labels (B, l, N/S, axes, ticks) stay legible, nothing clipped or overlapping. Field lines (green) and current marks (violet) stay clearly distinct, the pale edge on the field lines helps readability. The curve is still clearly the data line, and the graph, axes and units are unchanged. Layout of the whole simulation card is intact.
+batch delta review: fig-2…6, fig-14…17-390; stage-ennusta-390, stage-tarkista-390, example-390, stage-selita-390-3…5 (en, fi-easy: -4, -5), sim-390 (fi, en); open-ennusta/tarkista-1280 (fi). Slope symbol k consistent, needle directions match texts, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

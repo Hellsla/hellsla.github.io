@@ -110,9 +110,9 @@ new p5((p) => {
     // the screen with its scale (x upward positive, cm)
     const c = p.drawingContext; c.save(); const sg = c.createLinearGradient(XS, 0, XS + 8, 0); sg.addColorStop(0, 'rgb(246,241,230)'); sg.addColorStop(1, 'rgb(196,188,170)');   // the screen: lit on the grating's side
     c.fillStyle = 'rgba(0,0,0,0.3)'; c.fillRect(XS + 2, YT + 3, 8, YB - YT); c.fillStyle = sg; c.fillRect(XS, YT, 8, YB - YT); c.restore();
-    p.stroke(...PAPER); p.strokeWeight(1.5);
     for (let c = -90; c <= 90; c += 10) {
       const y = YC - c / 100 * S, long = c % 30 === 0;
+      p.stroke(...PAPER); p.strokeWeight(1.5);   // inside the loop: lab() below turns the stroke off
       p.line(XS + 8, y, XS + 8 + (long ? 10 : 5), y);
       if (long && (fh < 20 || c % 60 === 0)) lab(`$${c}$`, XS + 24, y + fh * 0.35, 'l', fh, PAPER);
     }

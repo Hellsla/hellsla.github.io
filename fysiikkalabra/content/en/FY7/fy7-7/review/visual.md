@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6d969f889762cd7c
+CONTENT-HASH: a57baddb84d3e47f
 
 ## Blocking
 
 ## Polish
-- [Minor] en sim-390 and sim-1280 — the opened-help area shows "Assumptions of the model and explanation" and, at 390 px, also separate "Assumptions of the model" and "How the calculation works" disclosures that repeat it (not part of this diff) — keep one set.
+- [Minor] "A rotating coil in a magnetic field", first paragraph — still about 135 words — could be cut before "When the plane of the coil".
+- [Minor] "The rms value" (stage-selita-390-5) — about 150 words, definition buried at the end — new paragraph before "The **rms value**".
+- [Minor] same section — inline fractions with roots are very small at 390 px — set that equality as display maths.
 
 ## Checked
-- en: fy7-7-sim-390, fy7-7-sim-1280 (initial state, own language folder); extra-fy7-7-jalkeen-N1000-B03-f5-390/-1280 against ennen-N1000-B03-f5-1280, jalkeen-N250-B005-f1-1280, jalkeen-alku-390 (shared captures; phase differences ignored).
-- Diff of sim.js read: only graphics (gradient background, shaded pole pieces, shaded copper coil with shadow, glow under traces, white edges on arrows and field lines).
+- Official stage-selita-390-1 (en) shows the old, uncut paragraph (made from an earlier preview). Judged from my own read-only captures of the current preview, 390 and 1280 px: cut correct, figure placed well.
+- also stage-selita-390-5 (rms sentences render correctly).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5
