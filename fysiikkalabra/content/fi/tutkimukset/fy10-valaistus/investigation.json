@@ -48,8 +48,7 @@
     {
       "kind": "physics",
       "level": "helpful",
-      "text": "Intensiteetti ja sen heikkeneminen etäisyyden kasvaessa",
-      "missing": "FY5: Äänen intensiteettitaso ja kuulon suojaaminen",
+      "target": "fy5-15",
       "why": "Äänen intensiteetti heikkenee etäisyyden kasvaessa samasta syystä kuin valaistusvoimakkuus: aalto leviää yhä suuremmalle alalle."
     },
     {

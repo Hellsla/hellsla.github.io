@@ -56,7 +56,7 @@ Ennen mittaamista päätä ja kirjaa ylös, miten mittaat kiihtyvyyden, miten m�
 Tallenna jokaisesta hissimatkasta kiihtyvyysdata CSV-tiedostoksi, jonka voit avata Graphical Analysis Prossa. Kirjaa jokaisesta matkasta ylös lähtö- ja tulokerros, suunta ja puhelimen asento. Mittaa todellinen matka ja kirjaa myös, kuinka tarkasti sen sait selville. [[apua:fy1-3|Mittausepävarmuuden arvioiminen]]
 
 ::: tuki OO
-**Vihjeitä mittaukseen.** Selvitä ennen hissimatkaa, kumpaan suuntaan anturin pystysuora akseli osoittaa: nosta puhelinta pöydältä nopeasti ylöspäin ja katso, kasvaako vai pieneneekö pystyakselin etumerkillinen lukema (ei pelkkä lukeman suuruus). Tarkista myös lukemien yksikkö: jos lukema on levossa noin $1{,}00$ ilman yksikköä, sovellus näyttää kiihtyvyyden putoamiskiihtyvyyden $g$ kerrannaisina, ja lukemat muutetaan yksikköön $\text{m/s}^2$ kertomalla ne luvulla $9{,}81\,\text{m/s}^2$. Pidä puhelin koko mittauksen ajan samassa asennossa, koska kallistuminen muuttaa lukemaa. Seiso paikallasi, äläkä koske puhelimeen matkan aikana. Jos sovellus antaa valita, mittaa kaikki akselit: pystyakselin lisäksi niistä näkee, onko puhelin kallistunut.
+**Vihjeitä mittaukseen.** Selvitä ennen hissimatkaa, kumpaan suuntaan anturin pystysuora akseli osoittaa: nosta puhelinta pöydältä nopeasti ylöspäin ja katso, kasvaako vai pieneneekö pystyakselin etumerkillinen lukema (ei pelkkä lukeman suuruus) aivan noston alussa. Kun nosto pysähtyy, lukema muuttuu vastakkaiseen suuntaan. Tarkista myös lukemien yksikkö: jos lukema on levossa noin $1{,}00$ ilman yksikköä, sovellus näyttää kiihtyvyyden putoamiskiihtyvyyden $g$ kerrannaisina, ja lukemat muutetaan yksikköön $\text{m/s}^2$ kertomalla ne luvulla $9{,}81\,\text{m/s}^2$. Pidä puhelin koko mittauksen ajan samassa asennossa, koska kallistuminen muuttaa lukemaa. Seiso paikallasi, äläkä koske puhelimeen matkan aikana. Jos sovellus antaa valita, mittaa kaikki akselit: pystyakselin lisäksi niistä näkee, onko puhelin kallistunut.
 :::
 
 ## Käsittele tulokset
@@ -68,7 +68,7 @@ Määritä sitten anturin nollakohta ja hissin kiihtyvyys, ja laske kiihtyvyysda
 Vastaa:
 
 1. Vastaavatko kuvaajasi ennustettasi? Missä kohdin ne poikkeavat?
-2. Mikä on laskemasi nopeus lopussa, kun hissi on taas pysähtynyt? Mitä se kertoo laskennan luotettavuudesta?
+2. Mikä on laskemasi nopeus hetkellä, jolloin hissi pysähtyy? Mitä se kertoo laskennan luotettavuudesta?
 3. Kuinka pitkän matkan hissi kulki laskentasi mukaan?
 
 ::: tuki OO
@@ -188,7 +188,7 @@ Pohdi lisäksi, miksi pieni virhe kiihtyvyydessä voi kasvaa suureksi virheeksi 
 Matkan epävarmuuden voit arvioida esimerkiksi näillä tavoilla:
 
 - **Toistot.** Laske matka usealta samanpituiselta hissimatkalta. Ilmoita tulos keskiarvona ja arvioi epävarmuus esimerkiksi vaihteluvälin puolikkaana: $\Delta s = \dfrac{s_\text{max} - s_\text{min}}{2}$.
-- **Loppunopeus.** Jos virhe on vakio, se näkyy loppunopeutena $v_\text{loppu}$, vaikka hissi on pysähtynyt. Kun laskennan kesto alusta hissin pysähtymishetkeen on $t_\text{loppu}$ ja $v_\text{loppu}$ on nopeus siinä hetkessä, virhe on $\delta a = \dfrac{v_\text{loppu}}{t_\text{loppu}}$, ja matkaan sen aiheuttama virhe on $\tfrac{1}{2} \cdot \delta a \cdot t_\text{loppu}^2 = \tfrac{1}{2} \cdot |v_\text{loppu}| \cdot t_\text{loppu}$. Sitä voi käyttää arviona matkan epävarmuudelle.
+- **Loppunopeus.** Jos virhe on vakio, se näkyy loppunopeutena $v_\text{loppu}$, vaikka hissi on pysähtynyt. Kun laskennan kesto alusta hissin pysähtymishetkeen on $t_\text{loppu}$ ja $v_\text{loppu}$ on nopeus samalla hetkellä (ei mittauksen viimeisellä rivillä, johon kuvassa on merkitty jäljelle jäävä nopeus), virhe on $\delta a = \dfrac{v_\text{loppu}}{t_\text{loppu}}$, ja matkaan sen aiheuttama virhe on $\tfrac{1}{2} \cdot \delta a \cdot t_\text{loppu}^2 = \tfrac{1}{2} \cdot |v_\text{loppu}| \cdot t_\text{loppu}$. Sitä voi käyttää arviona matkan epävarmuudelle.
 
 Pyöristä $\Delta s$ yhteen merkitsevään numeroon ja $s$ samaan desimaaliin.
 :::

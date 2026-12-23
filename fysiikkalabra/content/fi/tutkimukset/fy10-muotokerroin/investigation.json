@@ -41,7 +41,7 @@
       "kind": "physics",
       "level": "essential",
       "target": "fy4-14",
-      "why": "Rajanopeudella ilmanvastus on yhtä suuri kuin paino. Ilmanvastuksen riippuvuus nopeudesta, jota luku ei käsittele, on selitetty tällä sivulla kohdassa Teoriaa lyhyesti."
+      "why": "Rajanopeudella pallon nopeus ei enää muutu, koska voimat kumoavat toisensa. Luku ei käsittele kevyen pallon nostetta eikä ilmanvastuksen riippuvuutta nopeudesta: ne on selitetty tällä sivulla kohdassa Teoriaa lyhyesti."
     },
     {
       "kind": "physics",
@@ -53,7 +53,7 @@
       "kind": "physics",
       "level": "helpful",
       "target": "fy4-4",
-      "why": "Ennen rajanopeutta pallon liike on kiihtyvää, ja kiihtyvyyden määrää painon ja ilmanvastuksen summa."
+      "why": "Ennen rajanopeutta pallon liike on kiihtyvää, ja kiihtyvyyden määrää painon, nosteen ja ilmanvastuksen summa."
     },
     {
       "kind": "physics",

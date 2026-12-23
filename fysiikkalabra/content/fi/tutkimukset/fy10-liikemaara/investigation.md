@@ -188,7 +188,7 @@ Nopeuden saat kahdella tavalla: sovita suora paikan kuvaajan siihen osaan, joka 
 :::
 
 ::: tuki O
-Voit käyttää esimerkiksi tällaista taulukkoa. Kirjoita nopeuksiin etumerkki, joka vastaa yhteistä positiivista suuntaa.
+Voit käyttää esimerkiksi tällaista taulukkoa. Tee kaksi samanlaista taulukkoa: kirjaa ensimmäiseen nopeudet sellaisina kuin anturit ne näyttävät ja toiseen nopeudet, joiden etumerkki vastaa yhteistä positiivista suuntaa. Merkitse sarakkeeseen "törmäys" myös törmäyksen tyyppi.
 
 | törmäys | $m_1\ (\text{kg})$ | $m_2\ (\text{kg})$ | $v_1\ (\text{m/s})$ | $v_2\ (\text{m/s})$ | $v_1'\ (\text{m/s})$ | $v_2'\ (\text{m/s})$ |
 |---|---|---|---|---|---|---|

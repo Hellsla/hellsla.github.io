@@ -100,7 +100,7 @@ Hyötysuhde on tällöin
 Ennen mittaamista päätä ja kirjaa ylös, mitä muutat, mitä mittaat ja mitä pidät vakiona. Kirjaa järjestelmän rajaus perusteluineen.
 
 ::: tuki OO
-**Osittain ohjattu.** Valitse, muutatko virtaamaa, esimerkiksi letkun hanalla tai suuttimen koolla, vai putouskorkeutta, eli ylemmän astian korkeutta. Pidä toinen niistä ja kuorma vakiona. Tee mittaus ainakin viidellä eri arvolla. Jokaisessa mittauksessa mittaat veden massan $\Delta m$, joka kulkee turbiinin läpi ajassa $\Delta t$, putouskorkeuden $h$ sekä kuorman jännitteen $U$ ja sähkövirran $I$ samana aikana. Kirjaa päätöksesi perusteluineen.
+**Osittain ohjattu.** Valitse, muutatko virtaamaa, esimerkiksi letkun hanalla tai suuttimen koolla, vai putouskorkeutta, eli ylemmän astian korkeutta. Pidä toinen niistä ja kuorma vakiona. Huomaa, että kun nostat ylempää astiaa, vesi virtaa samasta letkusta nopeammin: jos muutat putouskorkeutta, säädä virtaama joka korkeudella samaksi, esimerkiksi letkun hanalla, ja tarkista se mittaamalla $\dfrac{\Delta m}{\Delta t}$. Tee mittaus ainakin viidellä eri arvolla. Jokaisessa mittauksessa mittaat veden massan $\Delta m$, joka kulkee turbiinin läpi ajassa $\Delta t$, putouskorkeuden $h$ sekä kuorman jännitteen $U$ ja sähkövirran $I$ samana aikana. Kirjaa päätöksesi perusteluineen.
 
 Mieti ainakin näitä:
 

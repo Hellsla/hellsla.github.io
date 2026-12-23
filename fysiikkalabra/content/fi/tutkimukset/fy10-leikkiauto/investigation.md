@@ -86,7 +86,7 @@ v^2 = 2g \cdot h
 
 Nopeuden neliö on suoraan verrannollinen lähtökorkeuteen. Kuvaaja $v^2$ lähtökorkeuden $h$ funktiona on mallin mukaan origon kautta kulkeva suora, jonka kulmakerroin on $2g$.
 
-Jos osa energiasta ei näy auton nopeudessa, suora on loivempi. Näin käy, kun energiaa muuttuu sisäenergiaksi, mutta myös ilman häviöitä, jos pyörien pyörimisen energia ei ole pieni. Jos häviävä osuus on sama kaikilla korkeuksilla, malli on $v^2 = kh$, missä kulmakerroin $k$ on pienempi kuin $2g$. Silloin osuus, joka auton potentiaalienergiasta näkyy sen nopeudessa, on
+Jos osa energiasta ei näy auton nopeudessa, suora on loivempi. Näin käy, kun energiaa muuttuu sisäenergiaksi, mutta myös ilman häviöitä, jos pyörien pyörimisen energia ei ole pieni. Jos osuus, joka ei näy nopeudessa, on sama kaikilla korkeuksilla, malli on $v^2 = kh$, missä kulmakerroin $k$ on pienempi kuin $2g$. Silloin osuus, joka auton potentiaalienergiasta näkyy sen nopeudessa, on
 
 ```latex
 \frac{E_k}{E_p} = \frac{\frac{1}{2}mv^2}{mgh} = \frac{k}{2g}
@@ -94,7 +94,7 @@ Jos osa energiasta ei näy auton nopeudessa, suora on loivempi. Näin käy, kun 
 
 Pätevätkö malli ja sen oletukset, selviää vasta mittaamalla.
 
-<svg data-fig="model-v2" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja: nopeuden neliö v toiseen lähtökorkeuden h funktiona mallin mukaan. Katkoviivalla on origon kautta kulkeva suora v toiseen yhtä kuin 2 g h, joka vastaa liikettä ilman energiahäviöitä. Yhtenäinen suora on loivempi, ja sen kulmakerroin k on pienempi kuin 2 g: se vastaa tilannetta, jossa osa energiasta ei näy auton nopeudessa. Kuvaajassa ei ole mittauspisteitä." style="max-width:100%;font-size:24px">
+<svg data-fig="model-v2" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja: nopeuden neliö v toiseen lähtökorkeuden h funktiona mallin mukaan. Katkoviivalla on origon kautta kulkeva suora v toiseen yhtä kuin 2 g h, joka vastaa tilannetta, jossa kaikki energia näkyy auton nopeudessa. Yhtenäinen suora on loivempi, ja sen kulmakerroin k on pienempi kuin 2 g: se vastaa tilannetta, jossa osa energiasta ei näy auton nopeudessa. Kuvaajassa ei ole mittauspisteitä." style="max-width:100%;font-size:24px">
   <line x1="89" y1="290" x2="484" y2="290" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M496,290 L483,296 L483,284 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="90" y1="291" x2="90" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
@@ -169,14 +169,14 @@ Kirjoita sovituksen yhtälö ja vastaa:
 4. Kuinka suuri osa auton potentiaalienergiasta näkyy sen nopeudessa?
 
 ::: tuki O OO
-**Miksi juuri nämä akselit?** Malli $v^2 = 2g \cdot h$ on suoran yhtälö $y = ax$, kun pystyakselille valitaan $v^2$ ja vaaka-akselille $h$. Silloin kulmakertoimen yksikkö on $\dfrac{\text{m}^2/\text{s}^2}{\text{m}} = \text{m/s}^2$, kiihtyvyyden yksikkö, ja häviöttömässä tilanteessa kulmakerroin olisi $2g$. Jos kulmakerroin $k$ on pienempi, osuus $\dfrac{k}{2g}$ potentiaalienergiasta näkyy auton nopeudessa.
+**Miksi juuri nämä akselit?** Malli $v^2 = 2g \cdot h$ on suoran yhtälö $y = ax$, kun pystyakselille valitaan $v^2$ ja vaaka-akselille $h$. Silloin kulmakertoimen yksikkö on $\dfrac{\text{m}^2/\text{s}^2}{\text{m}} = \text{m/s}^2$, kiihtyvyyden yksikkö, ja jos kaikki energia näkyisi auton nopeudessa, kulmakerroin olisi $2g$. Jos kulmakerroin $k$ on pienempi ja suora kulkee origon kautta, osuus $\dfrac{k}{2g}$ potentiaalienergiasta näkyy auton nopeudessa. Jos suoralla on vakiotermi, osuus riippuu korkeudesta: laske se silloin mittauspisteestä lausekkeella $\dfrac{v^2}{2gh}$. Kulmakertoimesta saatu $\dfrac{k}{2g}$ kertoo silloin vain, kuinka suuri osa lisäkorkeuden tuomasta energiasta näkyy nopeudessa.
 
 **Vakiotermi.** Jos auto kulkee ennen valoporttia matkan vaakasuoraa rataa, se menettää tällä matkalla energiaa saman verran joka korkeudelta. Silloin suora leikkaa vaaka-akselin hieman origon oikealla puolella: auto tarvitsee pienen lähtökorkeuden päästäkseen ylipäätään portille. Vakiotermi voi johtua myös siitä, että korkeus on mitattu lähtökohdassa ja valoportilla auton eri kohdista.
 
 **Kaartuvat pisteet.** Ilmanvastus kasvaa nopeuden kasvaessa, joten se voi taivuttaa suurimpien korkeuksien pisteitä suoran alapuolelle. Jätä sovituksesta pois vain pisteet, joiden poikkeamalle löydät fysikaalisen syyn, ja kerro se raportissa.
 :::
 
-Kuvaajan sovitukseen ja $v^2$-sarakkeen laskemiseen käytä Graphical Analysis Pro -ohjelmaa. Ruukkilabran ohjeet: [[ohje:tvt-suoran-sovitus|Suoran sovittaminen]], [[ohje:tvt-kulmakerroin|Kulmakertoimen tulkinta]] ja [[ohje:tvt-taulukkolaskenta|Taulukko ja lasketut sarakkeet]].
+Kuvaajan sovitukseen ja laskettujen sarakkeiden tekemiseen käytä Graphical Analysis Pro -ohjelmaa. Ruukkilabran ohjeet: [[ohje:tvt-suoran-sovitus|Suoran sovittaminen]], [[ohje:tvt-kulmakerroin|Kulmakertoimen tulkinta]] ja [[ohje:tvt-taulukkolaskenta|Taulukko ja lasketut sarakkeet]].
 
 ## Epävarmuus ja luotettavuus
 
@@ -197,7 +197,7 @@ Pohdi sitten luotettavuutta konkreettisesti: johtuiko toistojen hajonta mittaami
 
 ## Johtopäätökset
 
-Vastaa tutkimuskysymykseen mittaustesi perusteella. Tukevatko mittaukset mallia, jonka johdit? Onko kulmakerroin epävarmuuksineen sopusoinnussa häviöttömän mallin kanssa, vai näkyykö tuloksissa energiahäviöitä, ja mihin auton potentiaalienergia silloin joutui? Viittaa kuvaajaan, esimerkiksi "kuvaajasta 2 nähdään, että …". Vertaa tulosta ennusteeseesi ja hypoteesiisi: mikä osui oikeaan ja mikä ei?
+Vastaa tutkimuskysymykseen mittaustesi perusteella. Tukevatko mittaukset mallia, jonka johdit? Onko kulmakerroin epävarmuuksineen sopusoinnussa johtamasi mallin kanssa, vai jääkö osa energiasta näkymättä auton nopeudessa, ja mihin auton potentiaalienergia silloin joutui? Viittaa kuvaajaan, esimerkiksi "kuvaajasta 2 nähdään, että …". Vertaa tulosta ennusteeseesi ja hypoteesiisi: mikä osui oikeaan ja mikä ei?
 
 ## Raportoi
 
@@ -213,7 +213,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 
 Häviöttömän mallin mukaan auton massa supistuu pois, eikä nopeus riipu massasta. Se, kuinka suuri osa energiasta ei näy auton nopeudessa, voi kuitenkin riippua autosta. Renkaiden kitka ja ilmanvastus muuttavat energiaa sisäenergiaksi, ja pyörien pyörimisen energia ei ole hävinnyt, mutta se ei näy auton nopeudessa. Nämä eivät ole kaikilla autoilla samanlaisia.
 
-Toista mittaus toisella autolla tai samalla autolla, johon on kiinnitetty lisäkuorma. Muotoile ensin hypoteesi: muuttuuko kulmakerroin, ja mihin suuntaan? Punnitse autot. Määritä uusi kulmakerroin epävarmuuksineen ja vertaa sitä päämittauksen kulmakertoimeen: ovatko tulokset sopusoinnussa? Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Jos kulmakertoimet eroavat, mikä energiahäviö voisi selittää eron?
+Toista mittaus toisella autolla tai samalla autolla, johon on kiinnitetty lisäkuorma. Muotoile ensin hypoteesi: muuttuuko kulmakerroin, ja mihin suuntaan? Punnitse autot. Määritä uusi kulmakerroin epävarmuuksineen ja vertaa sitä päämittauksen kulmakertoimeen: ovatko tulokset sopusoinnussa? Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Jos kulmakertoimet eroavat, mikä voisi selittää eron: energiahäviöt vai pyörien pyörimisen energian erilainen osuus?
 
 ::: tuki O OO
 **Vihjeitä.** Kiinnitä lisäkuorma tukevasti ja auton keskelle, ettei se siirry eikä auto ala kulkea vinosti. Pidä rata, valoportin paikka ja lähtökorkeudet samoina kuin päämittauksessa, jotta vain auto muuttuu. Jos vaihdat autoa, kiinnitä siihen samanlevyinen liuska tai mittaa uuden liuskan leveys.
