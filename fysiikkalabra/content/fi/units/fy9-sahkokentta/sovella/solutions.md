@@ -226,7 +226,7 @@ Lasketaan taulukkoon: $\tfrac{1}{d}$ on $1{,}00$, $0{,}667$, $0{,}500$, $0{,}333
 
 Vaaka-akselilla on $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$ ja pystyakselilla $C\ (\text{pF})$. Pisteisiin sovitetaan suora, joka kulkee pisteiden läpi niin, että pisteitä jää molemmille puolille, ja sitä jatketaan pystyakselille.
 
-<svg data-fig="fy9-sahkokentta-s3-lin" viewBox="0 0 600 440" role="img" aria-label="Kuvaaja: kapasitanssi C pikofaradeina suureen yksi jaettuna d funktiona yksikössä yksi jaettuna millimetri. Seitsemän mustaa pistettä välillä 0,17–1,00, kapasitanssit 82 pF:stä 375 pF:iin. Pisteisiin on sovitettu nouseva suora, jota on jatkettu katkoviivana pystyakselille: se leikkaa pystyakselin noin 22 pF:n kohdalla eikä kulje origon kautta. Suoralta on ympyröity kaksi pistettä, (0,40; 164) ja (0,90; 341), joista luetaan kulmakerroin noin 354 pF kertaa millimetri." style="max-width:100%;font-size:30px">
+<svg data-fig="fy9-sahkokentta-s3-lin" viewBox="0 0 600 440" role="img" aria-label="Kuvaaja: kapasitanssi C pikofaradeina suureen yksi jaettuna d funktiona yksikössä yksi jaettuna millimetri. Seitsemän mustaa pistettä välillä 0,17–1,00, kapasitanssit 82 pF:stä 375 pF:iin. Pisteisiin on sovitettu nouseva suora, jota on jatkettu katkoviivana pystyakselille: se leikkaa pystyakselin noin 22 pF:n kohdalla eikä kulje origon kautta. Suoralta on ympyröity kaksi pistettä, (0,20; 93) ja (1,00; 376), joista luetaan kulmakerroin noin 354 pF kertaa millimetri." style="max-width:100%;font-size:30px">
   <line x1="136.5" y1="380" x2="136.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="162.5" y1="380" x2="162.5" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="189" y1="380" x2="189" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -285,32 +285,32 @@ Vaaka-akselilla on $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$ ja pystyakselilla $C\ 
   <circle cx="176" cy="297" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="162.5" cy="309.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
   <circle cx="154" cy="317.5" r="6.5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
-  <circle cx="215.5" cy="255.5" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="215.5" y1="255.5" x2="215.5" y2="380" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="110" y1="255.5" x2="215.5" y2="255.5" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <circle cx="347.5" cy="121" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
-  <line x1="347.5" y1="121" x2="347.5" y2="380" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <line x1="110" y1="121" x2="347.5" y2="121" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="162.5" cy="309.5" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="162.5" y1="309.5" x2="162.5" y2="380" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="110" y1="309.5" x2="162.5" y2="309.5" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <circle cx="373.5" cy="94" r="11" fill="none" stroke="#1f2933" stroke-width="1.5"/>
+  <line x1="373.5" y1="94" x2="373.5" y2="380" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="110" y1="94" x2="373.5" y2="94" stroke="#1971c2" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <circle cx="110" cy="363" r="7" fill="#e8590c"/>
-  <foreignObject x="136.5" y="344.5" width="76" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$22\,\text{pF}$</span></div></foreignObject>
-  <foreignObject x="120.5" y="69.5" width="130" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 354\,\text{pF}\cdot\text{mm}$</span></div></foreignObject>
+  <foreignObject x="120.5" y="319" width="86" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px;color:#e8590c"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$22\,\text{pF}$</span></div></foreignObject>
+  <foreignObject x="189" y="111" width="148" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:30px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$k \approx 354\,\text{pF}\cdot\text{mm}$</span></div></foreignObject>
 </svg>
 
 **Mallivastaus:** Pisteet ovat lähes suoralla, joten malli $C = k \cdot \tfrac{1}{d} + b$ sopii aineistoon. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen samalla suoralla mittausepävarmuuden vuoksi. Suora ei kulje origon kautta, vaan sen jatke leikkaa pystyakselin noin $22\,\text{pF}$:n kohdalla. Kulmakerroin kertoo, kuinka paljon kapasitanssi kasvaa suureen $\tfrac{1}{d}$ yksikköä kohti, ja mallin mukaan se on $\varepsilon_0 A$.
 
 ### c)
-**Annettu:** sovitetun suoran pisteet $(0{,}40\,\tfrac{1}{\text{mm}}; 164\,\text{pF})$ ja $(0{,}90\,\tfrac{1}{\text{mm}}; 341\,\text{pF})$; levyn sivu $20{,}0\,\text{cm}$; ilmalle $\varepsilon_\text{r} \approx 1{,}0$
+**Annettu:** sovitetun suoran pisteet $(0{,}20\,\tfrac{1}{\text{mm}}; 93\,\text{pF})$ ja $(1{,}00\,\tfrac{1}{\text{mm}}; 376\,\text{pF})$; levyn sivu $20{,}0\,\text{cm}$; ilmalle $\varepsilon_\text{r} \approx 1{,}0$
 **Kysytty:** suoran kulmakerroin $k$ ja siitä määritetty sähkövakio $\varepsilon_0$
 **Periaate:** Mallin mukaan $C = \varepsilon_0 A \cdot \tfrac{1}{d} + b$, joten suoran kulmakerroin on $k = \varepsilon_0 A$. Kulmakerroin luetaan kahdesta kaukana toisistaan olevasta sovitetun suoran pisteestä, ei mittauspisteistä (luvut *Kondensaattori ja sen energia* ja *Graafinen esitys ja suoran sovittaminen*).
-**Kuvaajan lukeminen:** Suoralta luetaan pisteet $\tfrac{1}{d} = 0{,}40\,\tfrac{1}{\text{mm}}$, $C = 164\,\text{pF}$ ja $\tfrac{1}{d} = 0{,}90\,\tfrac{1}{\text{mm}}$, $C = 341\,\text{pF}$, jotka on kuvaajassa ympyröity.
+**Kuvaajan lukeminen:** Suoralta luetaan pisteet $\tfrac{1}{d} = 0{,}20\,\tfrac{1}{\text{mm}}$, $C = 93\,\text{pF}$ ja $\tfrac{1}{d} = 1{,}00\,\tfrac{1}{\text{mm}}$, $C = 376\,\text{pF}$, jotka on kuvaajassa ympyröity.
 **Kaava:** $k = \dfrac{\Delta C}{\Delta(1/d)}$ ja $k = \varepsilon_0 A$, joten $\varepsilon_0 = \dfrac{k}{A}$
 **Muunnokset:** $A = 0{,}200\,\text{m} \cdot 0{,}200\,\text{m} = 0{,}0400\,\text{m}^2$. Kulmakertoimen yksikkö on $\text{pF} \cdot \text{mm} = 10^{-12}\,\text{F} \cdot 10^{-3}\,\text{m} = 10^{-15}\,\text{F}\cdot\text{m}$.
-**Sijoitus:** $k = \dfrac{341\,\text{pF} - 164\,\text{pF}}{0{,}90\,\tfrac{1}{\text{mm}} - 0{,}40\,\tfrac{1}{\text{mm}}} = \dfrac{177\,\text{pF}}{0{,}50\,\tfrac{1}{\text{mm}}} = 354{,}0\,\text{pF}\cdot\text{mm} = 3{,}540 \cdot 10^{-13}\,\text{F}\cdot\text{m}$ ja $\varepsilon_0 = \dfrac{3{,}540 \cdot 10^{-13}\,\text{F}\cdot\text{m}}{0{,}0400\,\text{m}^2} = 8{,}85 \cdot 10^{-12}\,\text{F/m}$
-**Vastaus:** $k \approx 354\,\text{pF}\cdot\text{mm}$ ja $\varepsilon_0 \approx (8{,}9 \pm 0{,}3) \cdot 10^{-12}\,\text{F/m}$. Laskin antaa välitulokseksi $8{,}85 \cdot 10^{-12}\,\text{F/m}$, mutta tulos ilmoitetaan kahdella merkitsevällä numerolla, koska jo välikappaleiden paksuus on epävarma muutamia prosentteja. Tulos on sopusoinnussa taulukkoarvon $8{,}854 \cdot 10^{-12}\,\text{F/m}$ kanssa.
-**Järkevyys:** Yksikkö on oikea: $\tfrac{\text{F}\cdot\text{m}}{\text{m}^2} = \tfrac{\text{F}}{\text{m}}$. Välitulos poikkeaa taulukkoarvosta vain noin $0{,}05\,\%$, mikä on paljon vähemmän kuin mittauksen epävarmuus. Näin hyvä yhtäpitävyys on osittain sattumaa.
+**Sijoitus:** $k = \dfrac{376\,\text{pF} - 93\,\text{pF}}{1{,}00\,\tfrac{1}{\text{mm}} - 0{,}20\,\tfrac{1}{\text{mm}}} = \dfrac{283\,\text{pF}}{0{,}80\,\tfrac{1}{\text{mm}}} = 353{,}8\,\text{pF}\cdot\text{mm} = 3{,}538 \cdot 10^{-13}\,\text{F}\cdot\text{m}$ ja $\varepsilon_0 = \dfrac{3{,}538 \cdot 10^{-13}\,\text{F}\cdot\text{m}}{0{,}0400\,\text{m}^2} = 8{,}84 \cdot 10^{-12}\,\text{F/m}$
+**Vastaus:** $k \approx 354\,\text{pF}\cdot\text{mm}$ ja $\varepsilon_0 \approx (8{,}8 \pm 0{,}3) \cdot 10^{-12}\,\text{F/m}$. Laskin antaa välitulokseksi $8{,}84 \cdot 10^{-12}\,\text{F/m}$, mutta tulos ilmoitetaan kahdella merkitsevällä numerolla, koska jo välikappaleiden paksuus on epävarma muutamia prosentteja. Tulos on sopusoinnussa taulukkoarvon $8{,}854 \cdot 10^{-12}\,\text{F/m}$ kanssa.
+**Järkevyys:** Yksikkö on oikea: $\tfrac{\text{F}\cdot\text{m}}{\text{m}^2} = \tfrac{\text{F}}{\text{m}}$. Välitulos poikkeaa taulukkoarvosta vain noin $0{,}1\,\%$, mikä on paljon vähemmän kuin mittauksen epävarmuus. Näin hyvä yhtäpitävyys on osittain sattumaa.
 
 ### d)
-**Annettu:** c-kohdan suoran piste $(0{,}40\,\tfrac{1}{\text{mm}}; 164\,\text{pF})$ ja kulmakerroin $k = 354{,}0\,\text{pF}\cdot\text{mm}$; levyn sivu $200\,\text{mm}$; etäisyydet $1{,}0\text{–}6{,}0\,\text{mm}$
+**Annettu:** c-kohdan suoran piste $(0{,}20\,\tfrac{1}{\text{mm}}; 93\,\text{pF})$ ja kulmakerroin $k = 353{,}8\,\text{pF}\cdot\text{mm}$; levyn sivu $200\,\text{mm}$; etäisyydet $1{,}0\text{–}6{,}0\,\text{mm}$
 **Kysytty:** suoran ja pystyakselin leikkauspiste $b$, sen tulkinta ja mallin pätevyysalue
 **Periaate:** Leikkauspiste on suoran arvo, kun $\tfrac{1}{d} \to 0$ eli levyt ovat hyvin kaukana toisistaan. Silloin levyjen keskinäinen kapasitanssi häviää, ja jäljelle jää se osa, jonka mittari mittaa joka tapauksessa. Levykondensaattorin malli edellyttää homogeenista kenttää, joten etäisyyden on oltava pieni levyjen kokoon verrattuna (luvut *Graafinen esitys ja suoran sovittaminen* ja *Kondensaattori ja sen energia*).
 **Kuvaajan lukeminen:** Suoran katkoviivajatke leikkaa pystyakselin noin $22\,\text{pF}$:n kohdalla, joka on kuvaajassa merkitty oranssilla pisteellä.
@@ -318,10 +318,10 @@ Vaaka-akselilla on $\tfrac{1}{d}\ (\tfrac{1}{\text{mm}})$ ja pystyakselilla $C\ 
 **Muunnokset:** Ei tarvita: kulmakerroin ja suureen $\tfrac{1}{d}$ arvo ovat yksiköissä $\text{pF}\cdot\text{mm}$ ja $\tfrac{1}{\text{mm}}$, joten tulo on pikofaradeina.
 **Sijoitus:** $$
 \begin{aligned}
-b &= 164\,\text{pF} \\
-&- 354{,}0\,\text{pF}\cdot\text{mm} \cdot 0{,}40\,\tfrac{1}{\text{mm}} \\
-&= 164\,\text{pF} - 141{,}6\,\text{pF} \\
-&= 22{,}4\,\text{pF}
+b &= 93\,\text{pF} \\
+&- 353{,}8\,\text{pF}\cdot\text{mm} \cdot 0{,}20\,\tfrac{1}{\text{mm}} \\
+&= 93\,\text{pF} - 70{,}8\,\text{pF} \\
+&= 22{,}2\,\text{pF}
 \end{aligned}
 $$
 **Vastaus:** $b \approx 22\,\text{pF}$, kaksi merkitsevää numeroa, koska kahden samaa suuruusluokkaa olevan luvun erotuksen suhteellinen epävarmuus on suurempi kuin kummankaan luvun.

@@ -60,7 +60,7 @@ C3 = [375, 260, 199, 140, 109, 93, 82]                  # pF
 X3 = [1 / d for d in D3]                                # 1/mm
 k3, b3 = fit(X3, C3)
 # read in the solution from two far-apart points of the drawn line
-xa, xb = 0.40, 0.90
+xa, xb = 0.20, 1.00
 ya, yb = round(k3 * xa + b3), round(k3 * xb + b3)
 k_read = (yb - ya) / (xb - xa)                          # pF mm
 b_read = ya - k_read * xa

@@ -1,18 +1,8 @@
 diff --git a/fysiikkalabra/scripts/fbdspec.py b/fysiikkalabra/scripts/fbdspec.py
-index 979ccdb686..7bbc1acff1 100644
+index 979ccdb686..8e49cd38f8 100644
 --- a/fysiikkalabra/scripts/fbdspec.py
 +++ b/fysiikkalabra/scripts/fbdspec.py
-@@ -26,7 +26,8 @@ its "**Voimakuvio:**" sentence as a fenced block; the block is the same in every
-     erikseen             level surface only: the horizontal forces get their own scale (the largest drawn 0,6 times
-                          the largest vertical one). This happens by itself when every force is horizontal or vertical
-                          and one direction's largest force is under 0,4 of the other's, in a one-body figure (a car's 620 N driving force
--                         beside a 10 kN weight); the sums along each axis then still show, and the text alternative
-+                         beside a 10 kN weight). On two bodies the largest force of each direction gets a fixed
-+                         length (TWO_SPLIT), so the arrows between the bodies fit and their sums stay right; the sums along each axis then still show, and the text alternative
-                          says the scales differ
-     ---                  a second body of a coupled system (each body gets its own diagram, side by side)
-     ```
-@@ -146,6 +147,7 @@ def _dir_words(deg):
+@@ -146,6 +146,7 @@ def _dir_words(deg):
  SIDES = {"@ala": (0, -1), "@ylä": (0, 1), "@vasen": (-1, 0), "@oikea": (1, 0)}                                          # a face of the body, in its own frame
  MIN_SHOWN = 0.15                   # a force under this share of the largest is drawn at it, to be seen
  SPLIT = 0.6                        # an axis on its own scale: its largest force drawn this share of the other axis' largest
@@ -20,7 +10,7 @@ index 979ccdb686..7bbc1acff1 100644
  MIN_AXIS = 0.4                     # on a level surface with every force horizontal or vertical, an axis whose largest force is
                                     # under this share of the other axis' largest gets its own scale (a cyclist's 24 N beside 785 N)
  
-@@ -429,7 +431,10 @@ def draw(spec, fid, _frame=None):
+@@ -429,7 +430,10 @@ def draw(spec, fid, _frame=None):
          hz[hw] = max(hz[hw], min(LEAST / (min(sw) * scale), max(mv, mh) / max(sw)))   # as the other's), then the whole figure
          drawn = min(sw) * hz[hw] * scale                                           # (visual audit 2026-11-01)
          if drawn < LEAST: scale *= max(1.0, min(LEAST / drawn, CAP / (max(max(mv, mh), max(sw) * hz[hw]) * scale)))
@@ -32,12 +22,12 @@ index 979ccdb686..7bbc1acff1 100644
      if not two and not split:                                                      # a small force or component keeps a shaft behind its
          parts = []                                                                 # head: the whole figure on a larger scale, still one
          for b in bodies:                                                           # scale (visual audit 2026-11-01)
-@@ -452,7 +457,7 @@ def draw(spec, fid, _frame=None):
+@@ -452,7 +456,7 @@ def draw(spec, fid, _frame=None):
      for i, b in enumerate(bodies):
          _body_size()
          if small_body: W, H = W * 0.7, H * 0.7
 -        cx = (150 + 300 * i) if two else 300; cy = 230 - shift
-+        cx = (128 + 348 * i if split else 150 + 300 * i) if two else 300; cy = 230 - shift
++        cx = (135 + 330 * i if split else 150 + 300 * i) if two else 300; cy = 230 - shift
          surf = b["surface"]; ang = surf if surf is not None else 0.0
          a_dir = None
          if b["a"] is not None:

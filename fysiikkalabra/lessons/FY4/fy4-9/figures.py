@@ -62,16 +62,15 @@ def liikemaara():
     return f.svg()
 
 
-def pysaytys(caption=True):
+def pysaytys():
     """Ydinajatus: the force F_x on a 1,0 kg cart stopped from 2,0 m/s by a hard and a soft bumper (the sim's model), below the
-    axis as in the sim: equal areas, I = -2,0 N·s. Without the caption (`pysaytys-ilman`) neither the figure nor its text says that
-    the areas are equal, for a task that asks it."""
-    f = Fig("fy49-pysaytys" if caption else "fy49-pysaytys-ilman", 340, "Kuvaaja mittakaavassa, simulaation mallin arvoja: puskurin kärryyn kohdistaman voiman x-komponentti F_x newtoneina aja"
+    axis as in the sim: equal areas, I = -2,0 N·s."""
+    f = Fig("fy49-pysaytys", 340, "Kuvaaja mittakaavassa, simulaation mallin arvoja: puskurin kärryyn kohdistaman voiman x-komponentti F_x newtoneina aja"
             "n funktiona, kun 1,0 kilogramman kärry pysähtyy nopeudesta 2,0 metriä sekunnissa. Kärry liikkuu positiiviseen suuntaan"
             " ja voima osoittaa negatiiviseen suuntaan, joten käyrät ovat vaaka-akselin alapuolella. Kova puskuri: voima on suurimm"
             "illaan miinus 80 newtonia ja törmäys kestää 0,039 sekuntia, kapea ja syvä käyrä. Pehmeä puskuri: voima on suurimmillaa"
             "n vain miinus 20 newtonia, mutta törmäys kestää 0,157 sekuntia, matala ja leveä käyrä. Käyrien ja vaaka-akselin välise"
-            "t alueet on varjostettu" + (", ja ne ovat yhtä suuret: kummankin impulssi on miinus 2,0 newtonsekuntia." if caption else "."))
+            "t alueet on varjostettu, ja ne ovat yhtä suuret: kummankin impulssi on miinus 2,0 newtonsekuntia.")
     ax = Axes(f, (92, 300), (478, 72), x=(0, 0.2), y=(-100, 0), xticks=[0, 0.05, 0.1, 0.15, 0.2], yticks=[-100, -80, -60, -40, -20, 0],
               xlabel=r"t\ (\text{s})", ylabel=r"F_x\ (\text{N})", x_at=0)   # signed, like the sim: the time axis at F_x = 0, the curves below it
     for Fm, T, dash, lx, ly, name in ((-80, 0.03927, None, 0.048, -80, r"\text{kova}"), (-20, 0.15708, "9 6", 0.162, -30, r"\text{pehmeä}")):
@@ -80,7 +79,7 @@ def pysaytys(caption=True):
         ax.area([(0, 0)] + pts, HOT_LIGHT, 0.45)
         ax.line(pts, RED, 3, dash)
         f.tex(ax.X(lx), ax.Y(ly), name, "start", RED, bg=True)
-    if caption: f.tex(ax.X(0.128), ax.Y(-52), r"\text{yhtä suuret pinta-alat}", "middle", INK, bg=True)
+    f.tex(ax.X(0.128), ax.Y(-52), r"\text{yhtä suuret pinta-alat}", "middle", INK, bg=True)
     return f.svg()
 
 
@@ -217,13 +216,12 @@ def hero():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "liikemaara": liikemaara, "pysaytys": pysaytys, "pysaytys-ilman": lambda: pysaytys(False), "keskivoima": keskivoima, "kimpoaminen": kimpoaminen,
+FIGURES = {"hero": hero, "liikemaara": liikemaara, "pysaytys": pysaytys, "keskivoima": keskivoima, "kimpoaminen": kimpoaminen,
            "ex-potku": ex_potku, "tarkistus-kolmio": tarkistus_kolmio}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "liikemaara": "reveals: p = m v with equal momenta of a fast light and a slow heavy ball, and a negative momentum",
     "pysaytys": "reveals: a hard and a soft stop have equal impulses (areas) but different peak forces and times",
-    "pysaytys-ilman": "safe: the same two curves without the words that the areas are equal",
     "keskivoima": "reveals: the impulse as the area under (t, F) and the mean force as the rectangle of equal area",
     "kimpoaminen": "reveals: Δp of a ball bouncing straight back is twice p0 and points like the wall's force",
     "ex-potku": "safe: a trapezoidal (t, F) graph on a grid, the area not shaded",

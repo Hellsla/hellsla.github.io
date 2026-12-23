@@ -255,10 +255,9 @@ def _da_kulmakerroin(f):
 
 
 def _da_aariviivat(f):
-    for x, y in PTS: f.line(x, y - 3, x, y + 7, INK, 1.5); f.line(x - 2, y - 3, x + 2, y - 3, INK, 1.5); f.line(x - 2, y + 7, x + 2, y + 7, INK, 1.5)
-    _scatter(f, line=False)                                                        # the error bars ±5: the steepest and the gentlest line through all of them
-    f.line(20, 62.0, 126, 7.0, COLD, 2, "5 3"); f.line(20, 50.0, 126, 18.5, HEAT, 2, "5 3")
-    _t(f, 130, 6, r"k_1", COLD, "start", 14); _t(f, 130, 22, r"k_2", HEAT, "start", 14)
+    _scatter(f, line=False)
+    f.line(20, 60, 128, 8, COLD, 2, "5 3"); f.line(20, 52, 128, 24, HEAT, 2, "5 3")
+    _t(f, 130, 8, r"k_1", COLD, "start", 14); _t(f, 130, 28, r"k_2", HEAT, "start", 14)
 
 
 def _da_st2(f):
@@ -321,7 +320,7 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? 
                'Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. '
                'Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. '
                'Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. '
-               'Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden epävarmuusjanojen kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. '
+               'Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. '
                'Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana.')
 
 

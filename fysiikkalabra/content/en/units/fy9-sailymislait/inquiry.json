@@ -227,7 +227,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Read the graph: a hard and a soft buffer",
-      "figure": "fy4-9/pysaytys-ilman",
+      "figure": "fy4-9/pysaytys",
       "prompt": "In the graph the same $1.0\\,\\text{kg}$ trolley stops from the same speed, once against a hard and once against a soft buffer. Read the largest forces and the durations of the collisions from the graph. Which statement is correct?",
       "choices": [
         {

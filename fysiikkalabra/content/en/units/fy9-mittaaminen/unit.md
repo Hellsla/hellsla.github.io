@@ -144,7 +144,7 @@
 
 Almost every matriculation exam in physics has a problem that gives a set of measurement data and asks for a quantity to be determined from it. Processing measurement data often proceeds from the measurement results and their uncertainties to a graph, where needed to fitting a model and interpreting it, and finally to the result with its uncertainty. Not every problem requires every step. Points can be gained or lost at every step.
 
-<svg data-fig="kartta" viewBox="0 0 380 1868" role="img" aria-label="Recognition chart: which method do I use? See what the task gives and what it asks. Under each sign is a picture. Repeated measurement: the best estimate is the mean and the spread is half the range, the result is the mean plus or minus the uncertainty. The picture shows the measurement results on a number line with the mean as a dashed line. How large is the error: the relative uncertainty is the uncertainty divided by the mean. The picture shows a bar for the mean with the span of the uncertainty delta x at its end. One deviating result: a gross error, check the result and do not remove it without a reason. The picture shows one result far from the others, circled. Always deviating in the same direction: a systematic error, repetition does not remove it. The picture shows all results on the same side of the true value x zero. Points lie on a line: fit a line, y is k x plus b. The picture shows measurement points near a straight line in a graph. The steepness of the graph is asked: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows a line and its slope triangle with sides delta x and delta y. Uncertainty of the slope: draw the extreme lines, the uncertainty is half the difference between the greatest and the smallest slope. The picture shows two lines through the error bars of the points, the steepest k one and the gentlest k two. Points form a curve: change the quantity of an axis, for example distance as a function of the square of time, so that the graph is a straight line. The picture shows the distance s as a straight line against the square of time t." style="max-width:100%;font-size:21px">
+<svg data-fig="kartta" viewBox="0 0 380 1868" role="img" aria-label="Recognition chart: which method do I use? See what the task gives and what it asks. Under each sign is a picture. Repeated measurement: the best estimate is the mean and the spread is half the range, the result is the mean plus or minus the uncertainty. The picture shows the measurement results on a number line with the mean as a dashed line. How large is the error: the relative uncertainty is the uncertainty divided by the mean. The picture shows a bar for the mean with the span of the uncertainty delta x at its end. One deviating result: a gross error, check the result and do not remove it without a reason. The picture shows one result far from the others, circled. Always deviating in the same direction: a systematic error, repetition does not remove it. The picture shows all results on the same side of the true value x zero. Points lie on a line: fit a line, y is k x plus b. The picture shows measurement points near a straight line in a graph. The steepness of the graph is asked: read the slope from two points far apart on the line, k is delta y over delta x. The picture shows a line and its slope triangle with sides delta x and delta y. Uncertainty of the slope: draw the extreme lines, the uncertainty is half the difference between the greatest and the smallest slope. The picture shows two lines through the points, the steepest k one and the gentlest k two. Points form a curve: change the quantity of an axis, for example distance as a function of the square of time, so that the graph is a straight line. The picture shows the distance s as a straight line against the square of time t." style="max-width:100%;font-size:21px">
   <line x1="14" y1="80" x2="14" y2="1756" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="8" y="8" width="364" height="72" rx="12" fill="#f1dfb5" stroke="#d9b26a" stroke-width="2.5"/>
   <foreignObject x="25" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{how do I tell the method?}$</div></foreignObject>
@@ -294,27 +294,6 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <foreignObject x="256" y="1477" width="102" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{extreme lines}$</div></foreignObject>
   <rect x="40" y="1504" width="322" height="126" rx="8" fill="#fbfaf6" stroke="#c9c2b2" stroke-width="1.5"/>
   <g transform="translate(86,1508) scale(1.6)">
-  <line x1="30" y1="47" x2="30" y2="57" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="28" y1="47" x2="32" y2="47" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="28" y1="57" x2="32" y2="57" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="46" y1="41" x2="46" y2="51" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="44" y1="41" x2="48" y2="41" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="44" y1="51" x2="48" y2="51" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="60" y1="37" x2="60" y2="47" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="58" y1="37" x2="62" y2="37" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="58" y1="47" x2="62" y2="47" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="74" y1="27" x2="74" y2="37" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="72" y1="27" x2="76" y2="27" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="72" y1="37" x2="76" y2="37" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="90" y1="25" x2="90" y2="35" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="88" y1="25" x2="92" y2="25" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="88" y1="35" x2="92" y2="35" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="104" y1="15" x2="104" y2="25" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="102" y1="15" x2="106" y2="15" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="102" y1="25" x2="106" y2="25" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="118" y1="11" x2="118" y2="21" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="116" y1="11" x2="120" y2="11" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="116" y1="21" x2="120" y2="21" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="20" y1="62" x2="133" y2="62" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <line x1="134" y1="62" x2="126" y2="66.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
   <line x1="134" y1="62" x2="126" y2="57.5" stroke="#1f2933" stroke-width="2" stroke-linecap="round"/>
@@ -330,10 +309,10 @@ Almost every matriculation exam in physics has a problem that gives a set of mea
   <circle cx="90" cy="30" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
   <circle cx="104" cy="20" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
   <circle cx="118" cy="16" r="3.2" fill="#ffffff" stroke="#1f2933" stroke-width="1.8"/>
-  <line x1="20" y1="62" x2="126" y2="7" stroke="#1971c2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="5 3"/>
-  <line x1="20" y1="50" x2="126" y2="18.5" stroke="#e8590c" stroke-width="2" stroke-linecap="butt" stroke-dasharray="5 3"/>
-  <foreignObject x="130" y="-0.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$k_1$</div></foreignObject>
-  <foreignObject x="130" y="15.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#e8590c">$k_2$</div></foreignObject>
+  <line x1="20" y1="60" x2="128" y2="8" stroke="#1971c2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="5 3"/>
+  <line x1="20" y1="52" x2="128" y2="24" stroke="#e8590c" stroke-width="2" stroke-linecap="butt" stroke-dasharray="5 3"/>
+  <foreignObject x="130" y="1.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#1971c2">$k_1$</div></foreignObject>
+  <foreignObject x="130" y="21.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#e8590c">$k_2$</div></foreignObject>
   </g>
   <line x1="14" y1="1756" x2="30" y2="1756" stroke="#c9c2b2" stroke-width="3" stroke-linecap="butt"/>
   <rect x="30" y="1652" width="342" height="208" rx="10" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>

@@ -380,7 +380,7 @@ def geo():
     f.tex(sx + 84 * ux + 28, sy + 84 * uy, r"\overline{F}", "middle", HOT)
     # labels
     f.line(ax + 5, ay - 3, cx + 58, cy - 48, INK, 1.5); f.tex(cx + 62, cy - 54, r"\text{antenni}", "start", INK)
-    f.tex(cx - Rg + 26, cy - 72, r"\text{6 h myöhemmin}", "start", MUTED, size=22)
+    f.tex(cx - Rg + 10, cy - 40, r"\text{6 h myöhemmin}", "start", MUTED, bg=True)
     f.line(cx, cy, cx + Rg * math.cos(math.radians(-35)), cy - Rg * math.sin(math.radians(-35)), MUTED, 1.5)
     f.tex(cx + 116, cy + 112, r"r \approx 6{,}6\,R", "start", INK, bg=True)
     f.tex(cx, 26, r"T = 23\,\text{h}\;56\,\text{min}", "middle", INK)

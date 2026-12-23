@@ -439,7 +439,7 @@
             "Read two points of the line far from each other (not measured points) and calculate the slope. Convert the unit: $1\\,\\text{pF} \\cdot \\text{mm} = 10^{-15}\\,\\text{F} \\cdot \\text{m}$. The area of a plate is $A = 0.0400\\,\\text{m}^2$. Compare the result with the table value as a relative difference."
           ],
           "answer": {
-            "value": 8.85,
+            "value": 8.844,
             "unit": "pF/m",
             "tolerance": 0.03
           },
@@ -447,7 +447,7 @@
             {
               "key": "graph_read",
               "points": 1,
-              "detail": "The slope is read from two points of the line far apart, for example $(0.40; 164)$ and $(0.90; 341)$: $k \\approx 354\\,\\text{pF}\\cdot\\text{mm}$."
+              "detail": "The slope is read from two points of the line far apart, for example $(0.20; 93)$ and $(1.00; 376)$: $k \\approx 354\\,\\text{pF}\\cdot\\text{mm}$."
             },
             {
               "text": "Interprets the slope: according to the model $k = \\varepsilon_0 A$ when there is air between the plates ($\\varepsilon_\\text{r} \\approx 1.0$).",
@@ -462,12 +462,12 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\n\\begin{aligned}\n\\varepsilon_0 &= \\dfrac{354 \\cdot 10^{-12}\\,\\text{F} \\cdot 10^{-3}\\,\\text{m}}{0.0400\\,\\text{m}^2} \\\\\n&\\approx 8.85 \\cdot 10^{-12}\\,\\text{F/m}\n\\end{aligned}\n$$"
+              "detail": "$$\n\\begin{aligned}\n\\varepsilon_0 &= \\dfrac{354 \\cdot 10^{-12}\\,\\text{F} \\cdot 10^{-3}\\,\\text{m}}{0.0400\\,\\text{m}^2} \\\\\n&\\approx 8.84 \\cdot 10^{-12}\\,\\text{F/m}\n\\end{aligned}\n$$"
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\varepsilon_0 \\approx (8.9 \\pm 0.3) \\cdot 10^{-12}\\,\\text{F/m}$ to two significant figures, because the thickness of the spacers is uncertain by a few per cent; the intermediate result $8.85 \\cdot 10^{-12}\\,\\text{F/m}$ is accepted, and so is $8.8$"
+              "detail": "$\\varepsilon_0 \\approx (8.8 \\pm 0.3) \\cdot 10^{-12}\\,\\text{F/m}$ to two significant figures, because the thickness of the spacers is uncertain by a few per cent; the intermediate result $8.84 \\cdot 10^{-12}\\,\\text{F/m}$ is accepted"
             }
           ]
         },
@@ -482,7 +482,7 @@
             "Read $b$ from the line or calculate it from two points of the line: $b = C - kx$. Compare the distances with the side of the plate, $200\\,\\text{mm}$, and think about where the field stops being uniform. Also consider the smallest distance $1.0\\,\\text{mm}$: how large a part of it is the uncertainty of the thickness of a spacer?"
           ],
           "answer": {
-            "value": 22.4,
+            "value": 22.2,
             "unit": "pF",
             "tolerance": 0.15
           },
@@ -500,7 +500,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Using two points of the line $$\n\\begin{aligned}\nb &= 164\\,\\text{pF} \\\\\n&- 354\\,\\text{pF}\\cdot\\text{mm} \\cdot 0.40\\,\\tfrac{1}{\\text{mm}} \\\\\n&\\approx 22\\,\\text{pF}\n\\end{aligned}\n$$"
+              "detail": "Using two points of the line $$\n\\begin{aligned}\nb &= 93\\,\\text{pF} \\\\\n&- 354\\,\\text{pF}\\cdot\\text{mm} \\cdot 0.20\\,\\tfrac{1}{\\text{mm}} \\\\\n&\\approx 22\\,\\text{pF}\n\\end{aligned}\n$$"
             },
             {
               "key": "assumptions",
