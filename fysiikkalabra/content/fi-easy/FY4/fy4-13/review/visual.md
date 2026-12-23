@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b0b60accd56e82b4
+CONTENT-HASH: 3646a6df7d0d7bec
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json exp-2 question, Vastaus — "koska tulos on lukemien erotus" does not say why that gives two figures — "koska lukemat on annettu sadasosan tarkkuudella ja erotukseen jää kaksi merkitsevää numeroa" (the previous text said this).
-(Polish lines carried from the previous report; not re-checked.)
+- [Minor] figure 6 (atwood) — "voimakuvio: kevyempi" and "raskaampi" start close to the dashed vertical divider (about 3 px at 390, 5 px at 1280), though nothing touches — if the figure is next edited, move both labels a few units right.
 
 ## Checked
-- Delta: own 390 px element captures from the built preview of the changed spots, details opened: exp feedback ("Mikään ei kohdista...") and lesson step 2 ("todellista suuntaa").
-- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
+- Delta: the two free-body-diagram labels of the pulley figure (now x=305); the dashed dividers belong to the background picture (x about 301, rule y about 193) and did not move.
+- Re-captured with screenshot.py --no-build; opened element captures of the figure at 390 and 1280 px and fy4-13-fig-6-390.
+- Label boxes measured at both widths: clear of both dashed lines and inside the 600-unit figure.
+- No other figure or page part re-inspected.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

@@ -17,3 +17,6 @@ CONTENT-HASH: 4b8f113100c9f127
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+
+## Note
+1280 px checked 2026-12-23 (changed spots of koe tasks.json and solutions.md since 74fb528ca8^, preview build, details opened): render correctly, nothing clipped or overflowing, no KaTeX errors. No finding.

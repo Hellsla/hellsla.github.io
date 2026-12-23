@@ -15,3 +15,6 @@ CONTENT-HASH: 955053f5042eec74
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+
+## Note
+1280 px checked 2026-12-23 (the two changed sentences, task criterion text "mitoittaa eli suunnitella" and the Periaate "Lisäksi virhelähteet", preview build, details opened): render correctly, nothing clipped or overflowing, no KaTeX errors. No finding.

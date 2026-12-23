@@ -166,8 +166,8 @@ def _atwood(fid, label, m1, m2, S):
     f.tex(108, 270, r"m_1", "middle"); f.tex(152, 316, r"m_2", "middle")
     f.line(300, 12, 300, 398, RULE, 1.5, "6 6")
     f.line(310, 190, 590, 190, RULE, 1.5, "6 6")
-    f.tex(312, 22, r"\text{voimakuvio: kevyempi}", "start", MUTED)
-    f.tex(312, 206, r"\text{voimakuvio: raskaampi}", "start", MUTED)
+    f.tex(305, 22, r"\text{voimakuvio: kevyempi}", "start", MUTED, w=292)
+    f.tex(305, 206, r"\text{voimakuvio: raskaampi}", "start", MUTED, w=292)
     cx, cy = 440, 128
     d = FBD(f, S, body=(cx, cy, 48, 22), m=m1, a=(0, a))      # low boxes: the weights reach well past them (visual audit 2026-11-01)
     d.force("G_1", (0, -m1 * g), (cx, cy), "gravity", lab=(22, 2))

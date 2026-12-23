@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 28b23e11d138a8c3
+CONTENT-HASH: c2e6e105929ef0cb
 
 ## Blocking
+(none)
 
 ## Polish
+- [Minor] figure 6 (atwood) — "voimakuvio: kevyempi" and "raskaampi" start close to the dashed vertical divider (about 3 px at 390, 5 px at 1280), though nothing touches — if the figure is next edited, move both labels a few units right.
 
 ## Checked
-- fy4-13-open-exit-1280.png: the changed exit-ticket answer reads well, $\overline{T}_1$, $\overline{T}_2$ correct.
-- exp-2 solution opened at 390 px from the built preview with local Chromium: force diagram, rows and the new precision sentence fit and read well.
+- Delta: the two free-body-diagram labels of the pulley figure (now x=305); the dashed dividers belong to the background picture (x about 301, rule y about 193) and did not move.
+- Re-captured with screenshot.py --no-build; opened element captures of the figure at 390 and 1280 px and fy4-13-fig-6-390.
+- Label boxes measured at both widths: clear of both dashed lines and inside the 600-unit figure.
+- No other figure or page part re-inspected.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4
