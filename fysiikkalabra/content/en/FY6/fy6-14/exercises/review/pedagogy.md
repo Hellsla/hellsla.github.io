@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 23176e43270ab3aa
+CONTENT-HASH: 39acfa5241300545
 
 ## Blocking
 None.
@@ -8,6 +8,4 @@ None.
 None.
 
 ## Checked
-- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
-- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
-- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.
+- Delta only: E_cons and E_month consistent in task, table header and solution.

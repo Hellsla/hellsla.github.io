@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3895b625532cb6b0
+CONTENT-HASH: 4c65019487a4a77c
 
 ## Blocking
 None.
 
 ## Polish
-- tasks.json, fy6-k7 e, two criteria say "battery bank" where the task and the solution say "battery pack". Use "battery pack".
-- solutions.md, fy6-k7: $R_\text{k}$ (cable) and $P_\text{k}$ are not named in the Formula step.
+- solutions.md, fy6-k7 c and e: the cable resistance is $R_\text{k}$ and never named in words beside the symbol; $I_\text{k}$ in part d is the short-circuit current, and in k1 c $R_\text{k}$ is a total resistance. Use $R_\text{cable}$ and $P_\text{cable}$ in k7, as the Sovella set now does.
+- tasks.json, fy6-k7 e: two criteria say "battery bank", the task and the solution "battery pack" (still open since the previous report).
 
 ## Checked
-- tasks.json and solutions.md read in full; numbers, units, correct options, answers, tolerances and points agree with the Finnish by script, except two tick names shortened in the accepted-methods lists.
-- Part 1: one correct option in each of a–j, and the English option order matches the key.
-- k2–k7: substitutions followed step by step and compared with answers.py; no disagreement.
-- Directions and comparisons keep their meaning: first grid positive, downward force on the lower sphere, points below the line at short distances, L₁ brightens and L₂ dims.
-- k7 d: the 120 V limit is not presented as making bare terminals safe.
-- Measurement data are said to be made up.
+- Delta since the version passed (3895b625532cb6b0, confirmed from git): only commit cd07a27652, four texts (git diff read).
+- k1 j: 9.1, 7.6, 9.3 and 13.5 A recomputed; only the last exceeds 10 A. "Circuit" is used in the task and the solution as in chapter 15.
+- k3 d: the spread 1.9–2.1 V is between LEDs; the meaning is unchanged.
+- k5 d: 6.2 J and 8.1 J recomputed; exceeding the permitted voltage is the hazard, and the detail says so.
+- Hash the same at the start and at the end.

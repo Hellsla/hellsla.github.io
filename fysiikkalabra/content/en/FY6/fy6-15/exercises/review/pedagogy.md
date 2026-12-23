@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8f3731cffa46ec
+CONTENT-HASH: c62831764fc02757
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- exercises/solutions.md, order by voltage: "and D last: the voltage of situation" gives two colons in one sentence; "and D last. The voltage of situation".
+None.
 
 ## Checked
-- Delta: the order by voltage is now readable and matches the data.
+- Delta only: "protective extra-low voltage", R_ins and R_body consistent in tasks, data table and solutions; no old symbol left.

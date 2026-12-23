@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: eb191c8a72eb7e76
+CONTENT-HASH: e9898e6c25bbd077
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: the energy justification and the cold-battery sentence are clear.
+- Delta only: Answer a) now names the student's wrong claim clearly.

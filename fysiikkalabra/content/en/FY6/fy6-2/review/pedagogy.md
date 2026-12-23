@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 227b429ba75589e5
+CONTENT-HASH: 30cb012ab6a1fe45
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-batch delta review: the reworded self-assessment criterion names cause and effect clearly and matches the lesson.
+- batch delta review: "only about a third as large" is correct (0.010 V against 0.03 V) and clearer than before.

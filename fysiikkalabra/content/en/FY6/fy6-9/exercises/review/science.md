@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: eb191c8a72eb7e76
+CONTENT-HASH: e9898e6c25bbd077
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta: the cold battery sentence is right; W = UQ follows from voltage as energy per charge.
+- 12.6 Wh − 11.1 Wh = 1.5 Wh recomputed; the sentence now names the claim as the error.
