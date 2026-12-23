@@ -271,7 +271,7 @@
             "feedback": "Mikään mittanauha ei ole näin pieni. Protoni ei myöskään ole valon aallonpituutta suurempi, joten sitä ei voi nähdä suurennuslasilla. Koko päätellään välillisesti kokeista."
           },
           {
-            "text": "Kokeissa on ammuttu hiukkasia protoneihin ja mitattu, miten ne siroavat. Mallista lasketaan, minkä kokoinen protonin on oltava, jotta sironta näyttää tällaiselta.",
+            "text": "Protoneihin ammutaan hiukkasia, ja protonin koko päätellään sironnasta mallin avulla.",
             "feedback": "Oikein. Koko on mittausten ja mallin yhteistulos. Mittaus kertoo, kuinka hiukkaset poikkeavat. Malli kertoo, mitä poikkeama merkitsee koosta. Siksi tarkempi malli voi muuttaa arviota protonin koosta. Arvio on tehty mittauksista.",
             "correct": true
           },
@@ -491,11 +491,11 @@
           "correct": true
         },
         {
-          "text": "Noin $10^{11}$ kertaa suurempi",
+          "text": "Noin $10^{11}$ eli sata miljardia kertaa suurempi",
           "feedback": "Laskit eksponentit yhteen: $3+8 = 11$. Kokojen suhde on jakolasku. Kymmenpotenssien jakolaskussa eksponentit vähennetään: $10^{8}/10^{3} = 10^{8-3}$."
         },
         {
-          "text": "Noin $8/3 \\approx 2{,}7$ kertaa suurempi",
+          "text": "Noin $8/3 \\approx 2{,}7$ eli lähes kolme kertaa suurempi",
           "feedback": "Jaoit eksponentit keskenään. Koko on kymmenpotenssi, ei eksponentti. Suhde on $10^{8}/10^{3}$. Se on eksponenttien erotus ylhäällä, $10^{8-3} = 10^{5}$."
         }
       ]

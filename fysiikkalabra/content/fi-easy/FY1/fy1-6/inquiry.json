@@ -292,7 +292,7 @@
         "prompt": "Mitä taulukko kertoo putoamisesta ilmassa?",
         "choices": [
           {
-            "text": "Ilmassa samankokoisista palloista raskaampi on nopeampi, mutta kumpikin jää alle arvon $g\\,t = 39{,}2\\,\\text{m/s}$.",
+            "text": "Raskaampi pallo on nopeampi, mutta kumpikin jää alle arvon $g\\,t = 39{,}2\\,\\text{m/s}$.",
             "feedback": "Oikein. Pallon B nopeus kasvaa massan mukana mutta ei ylitä arvoa $39{,}2\\,\\text{m/s}$. Pallot ovat samankokoiset, mutta ilmanvastus hidastaa putoamista sitä enemmän, mitä pienempi pallon massa on. Massa vaikuttaa ilmassa vain siksi, että ilmanvastus on mukana.",
             "correct": true
           },
@@ -301,7 +301,7 @@
             "feedback": "Taulukossa pallon B nopeus muuttuu, kun massa muuttuu: kevyellä pallolla se on selvästi pienempi kuin raskaalla. Tyhjiössä sama muutos ei vaikuttanut mitenkään."
           },
           {
-            "text": "Ilmassa kevyt pallo on nopeampi, koska ilma kannattelee raskasta palloa enemmän.",
+            "text": "Ilmassa kevyt pallo on nopeampi, koska ilma kannattelee raskasta enemmän.",
             "feedback": "Taulukossa kevyt pallo on hitaampi, ei nopeampi. Ilma hidastaa kevyttä palloa enemmän kuin raskasta."
           },
           {
@@ -396,8 +396,8 @@
       "prompt": "Opiskelija laskee, mikä on tyhjiössä levosta pudotetun pallon nopeus $2{,}0\\,\\text{s}$:n kuluttua. Hän kirjoittaa: \"Putoamiskiihtyvyys on $9{,}81\\,\\text{m/s}^2$, joten pallon nopeus on $9{,}81\\,\\text{m/s}$.\" Missä virhe on?",
       "choices": [
         {
-          "text": "Hän pitää kiihtyvyyttä nopeutena. Nopeus on $$\\begin{aligned} v &= g\\,t \\\\ &= 9{,}81\\,\\text{m/s}^2 \\cdot 2{,}0\\,\\text{s} \\\\ &= 19{,}6\\,\\text{m/s} \\end{aligned}$$.",
-          "feedback": "Oikein. Luku $9{,}81\\,\\text{m/s}^2$ kertoo, kuinka paljon nopeus kasvaa joka sekunti. Nopeus saadaan, kun se kerrotaan kuluneella ajalla.",
+          "text": "Hän pitää kiihtyvyyttä nopeutena: nopeus on $v = g\\,t = 19{,}6\\,\\text{m/s}$.",
+          "feedback": "Oikein. Tässä $$\\begin{aligned} v &= g\\,t \\\\ &= 9{,}81\\,\\text{m/s}^2 \\cdot 2{,}0\\,\\text{s} \\\\ &= 19{,}6\\,\\text{m/s} \\end{aligned}$$. Luku $9{,}81\\,\\text{m/s}^2$ kertoo, kuinka paljon nopeus kasvaa joka sekunti. Nopeus saadaan, kun se kerrotaan kuluneella ajalla.",
           "correct": true
         },
         {

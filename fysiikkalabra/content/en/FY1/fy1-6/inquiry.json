@@ -292,7 +292,7 @@
         "prompt": "What does the table tell about falling in air?",
         "choices": [
           {
-            "text": "In air, of two balls of the same size the heavier one is faster, but both stay below the value $g\\,t = 39.2\\,\\text{m/s}$.",
+            "text": "The heavier ball is faster, but both stay below the value $g\\,t = 39.2\\,\\text{m/s}$.",
             "feedback": "Correct. The speed of ball B increases with mass but does not exceed $39.2\\,\\text{m/s}$. The balls are of the same size, but air resistance slows the fall more the smaller the mass of the ball is. Mass matters in air only because air resistance is also acting.",
             "correct": true
           },
@@ -301,7 +301,7 @@
             "feedback": "In the table the speed of ball B changes when the mass changes: for the light ball it is clearly smaller than for the heavy one. In a vacuum the same change had no effect."
           },
           {
-            "text": "In air the light ball is faster, because air supports the heavy ball more.",
+            "text": "In air the light ball is faster, because air supports the heavy one more.",
             "feedback": "In the table the light ball is slower, not faster. Air slows the light ball more than the heavy one."
           },
           {
@@ -396,8 +396,8 @@
       "prompt": "A student calculates the speed of a ball dropped from rest in a vacuum after $2.0\\,\\text{s}$. She writes: \"The acceleration of free fall is $9.81\\,\\text{m/s}^2$, so the speed of the ball is $9.81\\,\\text{m/s}$.\" Where is the error?",
       "choices": [
         {
-          "text": "She treats acceleration as speed. The speed is $$\\begin{aligned} v &= g\\,t \\\\ &= 9.81\\,\\text{m/s}^2 \\cdot 2.0\\,\\text{s} \\\\ &= 19.6\\,\\text{m/s} \\end{aligned}$$.",
-          "feedback": "Correct. The number $9.81\\,\\text{m/s}^2$ tells how much the speed increases every second. The speed is found by multiplying it by the elapsed time.",
+          "text": "She treats acceleration as speed: the speed is $v = g\\,t = 19.6\\,\\text{m/s}$.",
+          "feedback": "Correct. Here $$\\begin{aligned} v &= g\\,t \\\\ &= 9.81\\,\\text{m/s}^2 \\cdot 2.0\\,\\text{s} \\\\ &= 19.6\\,\\text{m/s} \\end{aligned}$$. The number $9.81\\,\\text{m/s}^2$ tells how much the speed increases every second. The speed is found by multiplying it by the elapsed time.",
           "correct": true
         },
         {

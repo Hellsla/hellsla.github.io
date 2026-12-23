@@ -363,7 +363,7 @@
           "feedback": "This is a common misconception. A heavier ball does not fall faster: the acceleration of free fall $g$ is an experimental result, and it is the same for all objects when there is no air resistance."
         },
         {
-          "text": "The acceleration of free fall $g$ is the same for all objects without air resistance, so the speed $v = g\\,t$ does not depend on mass.",
+          "text": "In a vacuum $g$ is the same for all objects, so the speed $v = g\\,t$ does not depend on mass.",
           "feedback": "Correct: the speed grows by the same amount every second, $g$, regardless of mass, so the balls are equally fast at every moment.",
           "correct": true
         },

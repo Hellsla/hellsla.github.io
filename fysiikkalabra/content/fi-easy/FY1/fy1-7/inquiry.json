@@ -121,12 +121,12 @@
             "feedback": "Pelkkä kasvaminen ei riitä verrannollisuuteen. Myös malli $m = kV + b$, jossa $b \\neq 0$, antaisi tilavuuden mukana kasvavan massan. Silloin suhde $m : V$ ei kuitenkaan olisi vakio. Verrannollisuudessa suhde $m : V$ on vakio. Se pitää laskea. Tässä se on joka rivillä noin $2{,}7\\,\\text{g/cm}^3$."
           },
           {
-            "text": "Suhde $m : V$ on joka rivillä lähes sama, noin $2{,}7\\,\\text{g/cm}^3$. Siksi massa on suoraan verrannollinen tilavuuteen. Pienet erot johtuvat mittausvirheestä.",
+            "text": "Suhde $m : V$ on joka rivillä lähes sama, joten massa on suoraan verrannollinen tilavuuteen.",
             "correct": true,
-            "feedback": "Oikein. Suhteet ovat $2{,}68$, $2{,}72$, $2{,}69$, $2{,}71$ ja $2{,}69\\,\\text{g/cm}^3$. Ne poikkeavat keskiarvostaan $2{,}70\\,\\text{g/cm}^3$ alle prosentin. Vakio suhde on aineen tiheys. Alumiinille se on noin $2{,}7\\,\\text{g/cm}^3$."
+            "feedback": "Oikein. Suhteet ovat $2{,}68$, $2{,}72$, $2{,}69$, $2{,}71$ ja $2{,}69\\,\\text{g/cm}^3$. Ne poikkeavat keskiarvostaan $2{,}70\\,\\text{g/cm}^3$ alle prosentin. Pienet erot johtuvat mittausvirheestä. Vakio suhde on aineen tiheys. Alumiinille se on noin $2{,}7\\,\\text{g/cm}^3$."
           },
           {
-            "text": "Erotus $m - V$ pysyy samana, joten massa on aina saman verran tilavuutta suurempi.",
+            "text": "Erotus $m - V$ pysyy samana, joten massa on aina yhtä paljon tilavuutta suurempi.",
             "feedback": "Erotukset ovat $16{,}8$, $34{,}4$, $50{,}6$, $68{,}4$ ja $84{,}6$, eli ne kasvavat. Lisäksi massa ja tilavuus ovat eri suureita, eikä niitä voi vähentää toisistaan. Oikea vertailu on suhde $m : V$."
           },
           {
@@ -183,7 +183,7 @@
             "feedback": "Kun tilavuus on nolla, kokonaismassa on silti $42{,}1\\,\\text{g}$. Suhteet $m_\\text{yht} : V$ ovat $2{,}9$, $1{,}8$, $1{,}5$ ja $1{,}3\\,\\text{g/cm}^3$, eli ne eivät ole vakioita. Verrannollisessa riippuvuudessa suora kulkisi origon kautta."
           },
           {
-            "text": "Kokonaismassa ei ole suoraan verrannollinen tilavuuteen. Massa kasvaa kuitenkin joka $20\\,\\text{cm}^3$:n välein lähes saman verran, noin $16\\,\\text{g}$. Tyhjän mittalasin massa on noin $42\\,\\text{g}$.",
+            "text": "Ei ole suoraan verrannollinen. Massa kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\\,\\text{g}$.",
             "correct": true,
             "feedback": "Oikein. Lisäykset ovat $15{,}8$, $15{,}6$, $16{,}1$ ja $15{,}5\\,\\text{g}$. Tilavuus ja massa riippuvat toisistaan lineaarisesti: $m_\\text{yht} = \\rho V + m_0$. Suoran kulmakerroin $$\\begin{aligned} &(105{,}1 - 42{,}1)\\,\\text{g} \\\\ &: 80\\,\\text{cm}^3 \\\\ &\\approx 0{,}79\\,\\text{g/cm}^3 \\end{aligned}$$ on nesteen tiheys. Suoran ja pystyakselin leikkauskohta $m_0 \\approx 42\\,\\text{g}$ on mittalasin massa."
           },
@@ -239,7 +239,7 @@
       "prompt": "Opiskelija laskee $250\\,\\text{cm}^3$:n alumiinipalan massan: $$\\begin{aligned} m &= \\rho V \\\\ &= 2700\\,\\text{kg/m}^3 \\cdot 250\\,\\text{cm}^3 \\\\ &= 675\\,000\\,\\text{kg} \\end{aligned}$$. Tulos on paljon liian suuri. Missä on virhe?",
       "choices": [
         {
-          "text": "Tilavuus on kuutiosenttimetreinä, vaikka tiheys on yksikössä $\\text{kg/m}^3$. Oikein: $250\\,\\text{cm}^3 = 2{,}5 \\cdot 10^{-4}\\,\\text{m}^3$ ja $m = 0{,}675\\,\\text{kg}$.",
+          "text": "Tilavuus on yksikössä $\\text{cm}^3$, vaikka tiheys on yksikössä $\\text{kg/m}^3$.",
           "correct": true,
           "feedback": "Oikein. Yksiköt on muunnettava samaan järjestelmään: $$\\begin{aligned} 250\\,\\text{cm}^3 &= 250 \\cdot 10^{-6}\\,\\text{m}^3 \\\\ &= 2{,}5 \\cdot 10^{-4}\\,\\text{m}^3 \\end{aligned}$$ ja $$\\begin{aligned} &2700\\,\\text{kg/m}^3 \\\\ &\\cdot 2{,}5 \\cdot 10^{-4}\\,\\text{m}^3 \\\\ &= 0{,}675\\,\\text{kg} \\end{aligned}$$. Virheen olisi voinut huomata arviolla: neljänneslitran alumiinipalan massa ei voi olla satoja tonneja."
         },
@@ -301,7 +301,7 @@
       "prompt": "Kaksi samanlaista pulloa täytetään niin, että kummassakin on $0{,}50\\,\\text{kg}$ nestettä. Toisessa on vettä ja toisessa ruokaöljyä, jonka tiheys on $920\\,\\text{kg/m}^3$. Kumpi neste vie enemmän tilaa?",
       "choices": [
         {
-          "text": "Ruokaöljy, koska sen tiheys on pienempi. Sama massa vie siksi suuremman tilavuuden: $V = m : \\rho$.",
+          "text": "Ruokaöljy, koska sen tiheys on pienempi: $V = m : \\rho$.",
           "correct": true,
           "feedback": "Oikein. Veden tilavuus on $$\\begin{aligned} &0{,}50\\,\\text{kg} : 1000\\,\\text{kg/m}^3 \\\\ &= 5{,}0 \\cdot 10^{-4}\\,\\text{m}^3 \\end{aligned}$$. Öljyn tilavuus on $$\\begin{aligned} &0{,}50\\,\\text{kg} : 920\\,\\text{kg/m}^3 \\\\ &= 5{,}4 \\cdot 10^{-4}\\,\\text{m}^3 \\end{aligned}$$. Mitä pienempi tiheys, sitä enemmän tilavuutta massayksikköä kohti."
         },

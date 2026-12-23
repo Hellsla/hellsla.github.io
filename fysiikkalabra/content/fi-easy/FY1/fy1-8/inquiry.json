@@ -141,12 +141,12 @@
       "prompt": "Ryhmä C tutkii, miten paristojen määrä vaikuttaa leluauton nopeuteen. Ensin ryhmä ajaa uudella autolla, jossa on kaksi paristoa. Auto ajaa lattialla. Sitten ryhmä ajaa vanhalla autolla, jossa on neljä paristoa. Tämä auto ajaa matolla. Nopeus on toisella kerralla pienempi. Mikä on suunnitelman olennaisin puute?",
       "choices": [
         {
-          "text": "Useampi asia muuttuu yhtä aikaa: paristot, auto ja alusta. Nopeuden muutoksen syytä ei voi päätellä.",
+          "text": "Paristot, auto ja alusta muuttuvat yhtä aikaa. Siksi syytä ei voi päätellä.",
           "correct": true,
           "feedback": "Oikein. Reilussa kokeessa muutetaan vain paristojen määrää. Auto ja alusta pidetään samoina. Nyt hidastumisen syy voi olla matto, vanha auto tai paristot, eikä mittaus erottele niitä."
         },
         {
-          "text": "Paristojen määrä pitäisi mitata eikä valita itse.",
+          "text": "Paristojen määrää ei saisi valita itse, vaan se pitäisi aina mitata kokeessa.",
           "feedback": "Tutkija valitsee paristojen määrän itse, koska juuri sen vaikutusta tutkitaan. Mitataan auton nopeus. Pahin puute on silti se, että muutkin asiat muuttuvat."
         },
         {
@@ -192,9 +192,9 @@
       "prompt": "Oppilas suunnittelee kokeen, jossa auton nopeus on $0{,}60\\,\\text{m/s}$ ja ajan epävarmuus $0{,}2\\,\\text{s}$. Suhteellisen epävarmuuden raja on $5\\,\\%$. Hän laskee lyhimmän matkan:\n\n$$\\begin{aligned} s_\\text{min} &= \\frac{v\\,\\Delta t}{\\varepsilon_\\text{max}} \\\\ &= \\frac{0{,}60\\,\\text{m/s} \\cdot 0{,}2\\,\\text{s}}{5} \\\\ &= 0{,}024\\,\\text{m} \\end{aligned}$$\n\nMissä on virhe?",
       "choices": [
         {
-          "text": "Prosenttia ei muutettu desimaaliluvuksi: $5\\,\\% = 0{,}050$, joten oikea matka on $$\\begin{aligned} &0{,}60\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0{,}2\\,\\text{s} : 0{,}050 \\\\ &= 2{,}4\\,\\text{m} \\end{aligned}$$.",
+          "text": "Prosenttia ei muutettu desimaaliluvuksi: $5\\,\\% = 0{,}050$.",
           "correct": true,
-          "feedback": "Oikein. Suhteellinen epävarmuus $\\varepsilon$ on osamäärä, joten $5\\,\\%$ pitää sijoittaa lukuna $0{,}050$. Virheen olisi voinut huomata järkevyystarkistuksella. Käsikellolla ei voi mitata parin senttimetrin matkaa, kun aikaa on alle sekunti."
+          "feedback": "Oikein. Oikea matka on $s = 2{,}4\\,\\text{m}$. Laskuna $$\\begin{aligned} &0{,}60\\,\\tfrac{\\text{m}}{\\text{s}} \\cdot 0{,}2\\,\\text{s} : 0{,}050 \\\\ &= 2{,}4\\,\\text{m} \\end{aligned}$$. Suhteellinen epävarmuus $\\varepsilon$ on osamäärä, joten $5\\,\\%$ pitää sijoittaa lukuna $0{,}050$. Virheen olisi voinut huomata järkevyystarkistuksella. Käsikellolla ei voi mitata parin senttimetrin matkaa, kun aikaa on alle sekunti."
         },
         {
           "text": "Kaava on väärä: matka pitäisi laskea jakamalla epävarmuus nopeudella.",
@@ -272,12 +272,12 @@
           "feedback": "Tämä on arvio, ei hypoteesi. Mikään mittaus ei kerro, mitä ”hyvä” tarkoittaa. Hypoteesista pitää seurata mitattava ennuste."
         },
         {
-          "text": "Jos auton akselit öljytään, auto kulkee saman matkan lyhyemmässä ajassa kuin ennen öljyämistä.",
+          "text": "Jos akselit öljytään, auto kulkee saman matkan lyhyemmässä ajassa.",
           "correct": true,
           "feedback": "Oikein. Hypoteesi ennustaa mitattavan eron (aika lyhenee). Mittaus voi osoittaa sen vääräksi. Reilussa kokeessa auto, paristot, matka ja alusta pidetään samoina."
         },
         {
-          "text": "Tutkitaan, mitä auton akseleille tapahtuu öljyn kanssa.",
+          "text": "Tutkitaan, mitä auton akseleille tapahtuu, kun niihin lisätään öljyä.",
           "feedback": "Tämä on aihe, ei hypoteesi. Siinä ei ole ennustetta, jonka mittaus voisi kumota."
         },
         {

@@ -90,7 +90,7 @@
           "correct": true
         },
         {
-          "text": "Millainen heiluri on?",
+          "text": "Millainen heiluri on ja mistä osista se on tehty?",
           "feedback": "Kysymys on liian väljä: siinä ei mainita mitattavia suureita, eikä siihen voi vastata mittaamalla yhtä muuttujaa muuttaen."
         },
         {
@@ -98,7 +98,7 @@
           "feedback": "Kiva ei ole mitattava suure, ja vastaus riippuu mielipiteestä. Hyvään tutkimuskysymykseen vastataan mittaustuloksilla."
         },
         {
-          "text": "Miksi heiluri ylipäätään heiluu?",
+          "text": "Miksi heiluri ylipäätään heiluu edestakaisin?",
           "feedback": "Kysymys on liian laaja yksinkertaiseksi kokeeksi, eikä siihen voi vastata yhdellä mittaussarjalla. Hyvässä tutkimuskysymyksessä nimetään muutettava ja mitattava suure."
         }
       ]

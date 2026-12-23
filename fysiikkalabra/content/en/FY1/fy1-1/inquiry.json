@@ -271,7 +271,7 @@
             "feedback": "No tape measure is this small, and a proton is not larger than the wavelength of light, so it cannot be seen with a magnifying glass. The size is inferred indirectly from experiments."
           },
           {
-            "text": "In experiments, particles have been fired at protons and the way they scatter has been measured. From a model one calculates what size the proton must be for the scattering to look like this.",
+            "text": "Particles are fired at protons, and the size of the proton is inferred from the scattering with the help of a model.",
             "feedback": "Correct. The size is the combined result of measurements and a model: the measurement tells how the particles are deflected, and the model tells what the deflection means for the size. That is why refining the model can change the estimate of the proton's size inferred from the measurements.",
             "correct": true
           },
@@ -491,11 +491,11 @@
           "correct": true
         },
         {
-          "text": "About $10^{11}$ times larger",
+          "text": "About $10^{11}$, that is, a hundred billion times larger",
           "feedback": "You added the exponents: $3+8 = 11$. The ratio of sizes is a division, and when powers of ten are divided, the exponents are subtracted: $10^{8}/10^{3} = 10^{8-3}$."
         },
         {
-          "text": "About $8/3 \\approx 2.7$ times larger",
+          "text": "About $8/3 \\approx 2.7$, that is, almost three times larger",
           "feedback": "You divided the exponents by each other. The size is a power of ten, not an exponent: the ratio is $10^{8}/10^{3}$, and it is the difference of the exponents in the superscript, $10^{8-3} = 10^{5}$."
         }
       ]

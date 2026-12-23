@@ -90,7 +90,7 @@
           "correct": true
         },
         {
-          "text": "What is a pendulum like?",
+          "text": "What is a pendulum like and what parts is it made of?",
           "feedback": "The question is too vague: it names no quantities to measure, and it cannot be answered by measuring while changing one variable."
         },
         {
@@ -98,7 +98,7 @@
           "feedback": "Nice is not a measurable quantity, and the answer depends on opinion. A good research question is answered with measurement results."
         },
         {
-          "text": "Why does a pendulum swing at all?",
+          "text": "Why does a pendulum swing back and forth at all?",
           "feedback": "The question is too broad for a simple experiment, and it cannot be answered with one series of measurements. A good research question names the quantity that is changed and the quantity that is measured."
         }
       ]

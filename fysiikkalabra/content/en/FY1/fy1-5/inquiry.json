@@ -26,7 +26,7 @@
       "prompt": "The travel time of the radio signal of the Voyager 2 probe to Earth is measured at different distances. The measurement points (distance, travel time) lie on a straight line in the $(s, t)$ coordinate system. What does the slope of the line tell you?",
       "choices": [
         {
-          "text": "The travel time when the distance is zero.",
+          "text": "The travel time in the case when the distance is zero.",
           "feedback": "That is where the line crosses the $t$-axis, not the slope (chapter *Graphing and fitting a straight line*). The slope tells you how steep the line is: by how many units $t$ changes when $s$ increases by one."
         },
         {
@@ -35,7 +35,7 @@
           "correct": true
         },
         {
-          "text": "How long the line is.",
+          "text": "How long the line running through the data points is.",
           "feedback": "The length of the line does not matter, because the line continues in both directions. The slope is the ratio of two changes, $\\Delta t : \\Delta s$ (chapter *Graphing and fitting a straight line*)."
         }
       ],
@@ -156,11 +156,11 @@
             "feedback": "Correct. When the motion starts from the zero point, $s : t = 2.0\\,\\text{m/s}$ in every row, for example $4.0\\,\\text{m} : 2.0\\,\\text{s}$ and $8.0\\,\\text{m} : 4.0\\,\\text{s}$. The position is then directly proportional to time, and the ratio is the speed."
           },
           {
-            "text": "They increase, because the position increases.",
+            "text": "They increase, because the position $s$ increases as time passes.",
             "feedback": "The position increases, but the time increases too: double the time gives double the position, so the ratio does not change. Calculate for example $4.0 : 2.0$ and $8.0 : 4.0$."
           },
           {
-            "text": "They decrease, because the time grows in the divisor.",
+            "text": "They decrease, because the time $t$ in the divisor grows.",
             "feedback": "The time grows, but at the same time the position grows in the same proportion. Calculate the quotients from the rows of the table: they are all equal."
           }
         ]
@@ -305,9 +305,9 @@
       "prompt": "A student solves a problem: a trolley starts at $s_0 = 5.0\\,\\text{m}$ and moves at $3.0\\,\\text{m/s}$. Where is it at $t = 6.0\\,\\text{s}$? The student calculates: “At $2.0\\,\\text{s}$ the position is $5.0\\,\\text{m} + 3.0\\,\\text{m/s} \\cdot 2.0\\,\\text{s} = 11\\,\\text{m}$. The time $6.0\\,\\text{s}$ is three times as much, so the position is $3 \\cdot 11\\,\\text{m} = 33\\,\\text{m}$.” Where is the error?",
       "choices": [
         {
-          "text": "The position is not directly proportional to time, because the initial position is not zero. The correct result is $$\\begin{aligned} s &= 5.0\\,\\text{m} \\\\ &+ 3.0\\,\\text{m/s} \\cdot 6.0\\,\\text{s} \\\\ &= 23\\,\\text{m} \\end{aligned}$$.",
+          "text": "The position is not directly proportional to time, because the initial position is not zero.",
           "correct": true,
-          "feedback": "Correct. Only the distance $\\Delta s = vt$ triples ($6.0\\,\\text{m}$ becomes $18\\,\\text{m}$), and the initial position is added once: $5.0\\,\\text{m} + 18\\,\\text{m} = 23\\,\\text{m}$. The error could have been noticed by reasoning: the trolley cannot be at $33\\,\\text{m}$, because it starts at $5.0\\,\\text{m}$ and in $6.0\\,\\text{s}$ it travels only $18\\,\\text{m}$."
+          "feedback": "Correct. The correct result is $$\\begin{aligned} s &= 5.0\\,\\text{m} \\\\ &+ 3.0\\,\\text{m/s} \\cdot 6.0\\,\\text{s} \\\\ &= 23\\,\\text{m} \\end{aligned}$$. Only the distance $\\Delta s = vt$ triples ($6.0\\,\\text{m}$ becomes $18\\,\\text{m}$), and the initial position is added once: $5.0\\,\\text{m} + 18\\,\\text{m} = 23\\,\\text{m}$. The error could have been noticed by reasoning: the trolley cannot be at $33\\,\\text{m}$, because it starts at $5.0\\,\\text{m}$ and in $6.0\\,\\text{s}$ it travels only $18\\,\\text{m}$."
         },
         {
           "text": "The speed should be converted to kilometres per hour before substituting.",

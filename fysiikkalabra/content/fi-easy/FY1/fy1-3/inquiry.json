@@ -381,12 +381,12 @@
           "feedback": "Keskiarvo vaimentaa satunnaisvirhettä. Tulos $4{,}31\\,\\text{s}$ poikkeaa kuitenkin muista yli sekunnin, ja muut ovat $0{,}2\\,\\text{s}$:n sisällä. Se on todennäköisesti karkea virhe. Jos se otetaan mukaan, se siirtää keskiarvoa noin $0{,}2\\,\\text{s}$ ylöspäin."
         },
         {
-          "text": "Tarkistaa tuloksen $4{,}31\\,\\text{s}$ ja mitata tarvittaessa uudelleen. Tulos jätetään pois vain, jos sille löytyy selvä syy, esimerkiksi myöhään pysäytetty kello. Poisjättö perustellaan ja kirjataan.",
+          "text": "Tarkistaa tuloksen $4{,}31\\,\\text{s}$ ja hylätä sen vain, jos sille löytyy selvä syy.",
           "correct": true,
           "feedback": "Oikein. Tulos $4{,}31\\,\\text{s}$ poikkeaa muista yli sekunnin, joten se on todennäköisesti karkea virhe. Syy voi olla esimerkiksi myöhään pysäytetty kello tai väärin kirjattu lukema. Jos tarkistus paljastaa karkean virheen, tulos jätetään pois, syy kirjataan ja tilalle tehdään uusi mittaus. Pelkkä poikkeaminen muista ei vielä ole syy poistaa tulosta."
         },
         {
-          "text": "Jättää pois suurimman ja pienimmän tuloksen, $4{,}31\\,\\text{s}$ ja $3{,}07\\,\\text{s}$, koska ääripäät ovat aina virheellisiä.",
+          "text": "Jättää aina pois suurimman ja pienimmän tuloksen, koska ne ovat virheellisiä.",
           "feedback": "Ääripäät eivät ole automaattisesti virheellisiä. Tulos $3{,}07\\,\\text{s}$ on vain $0{,}05\\,\\text{s}$ seuraavaa tulosta pienempi, ja se kuuluu tavalliseen hajontaan. Selvästi poikkeava tulos tarkistetaan. Tässä se on $4{,}31\\,\\text{s}$. Se jätetään pois vain, jos virheen syy löytyy."
         },
         {
@@ -404,12 +404,12 @@
       "prompt": "Oppilaan viivaimen nollakohta on kulunut, joten kaikki lukemat ovat noin $0{,}4\\,\\text{cm}$ liian suuria. Hän mittaa lasiputken pituuden kymmenen kertaa ja laskee keskiarvon. Hän päättelee: kymmenen mittausta kumoaa virheet, joten tulos on varmasti oikea. Missä on virhe?",
       "choices": [
         {
-          "text": "Keskiarvo vaimentaa vain satunnaisvirhettä. Kulunut nollakohta on systemaattinen virhe, joka on mukana jokaisessa lukemassa ja siis myös keskiarvossa.",
+          "text": "Keskiarvo vaimentaa vain satunnaisvirhettä. Kulunut nollakohta on systemaattinen virhe.",
           "correct": true,
           "feedback": "Oikein. Systemaattinen virhe ei vaihtele mittauksesta toiseen, joten keskiarvo ei vaimenna sitä. Se huomataan vertaamalla tunnettuun pituuteen. Se korjataan vähentämällä."
         },
         {
-          "text": "Mittauksia pitäisi olla sata eikä kymmenen, jolloin virhe kumoutuisi.",
+          "text": "Mittauksia pitäisi olla sata eikä kymmenen, jolloin kulunut nollakohta kumoutuisi.",
           "feedback": "Toistojen lisääminen ei auta, koska virhe on joka lukemassa samansuuntainen. Kokeessa 2 mallin 40 mittausta ei poistanut systemaattista virhettä $0{,}30\\,\\text{s}$."
         },
         {
@@ -470,9 +470,9 @@
       "prompt": "Mittarilla mitataan sama suure kymmenen kertaa. Kaikki lukemat ovat hyvin lähellä toisiaan. Kaikki ovat kuitenkin selvästi tunnettua vertailuarvoa suurempia. Mitä voi päätellä?",
       "choices": [
         {
-          "text": "Toistettavuus on hyvä, mutta mittauksessa on systemaattinen virhe, joten tulos ei ole oikea.",
+          "text": "Toistettavuus on hyvä, mutta mittauksessa on systemaattinen virhe.",
           "correct": true,
-          "feedback": "Oikein. Lähellä toisiaan olevat lukemat tarkoittavat pientä satunnaisvirhettä. Se, että kaikki ovat vertailuarvon samalla puolella, paljastaa systemaattisen virheen."
+          "feedback": "Oikein. Lähellä toisiaan olevat lukemat tarkoittavat pientä satunnaisvirhettä. Se, että kaikki ovat vertailuarvon samalla puolella, paljastaa systemaattisen virheen. Tulos ei siis ole oikea."
         },
         {
           "text": "Satunnaisvirhe on suuri, koska tulokset eroavat vertailuarvosta.",
@@ -483,7 +483,7 @@
           "feedback": "Toistuvuus kertoo vain toistettavuudesta. Luotettavan mittauksen pitää olla myös oikea. Tässä kaikki lukemat ovat samalla tavalla pielessä."
         },
         {
-          "text": "Systemaattinen virhe poistuu, kun tuloksista lasketaan keskiarvo.",
+          "text": "Systemaattinen virhe poistuu, kun tuloksista otetaan keskiarvo.",
           "feedback": "Keskiarvo vaimentaa satunnaisvirhettä, koska heitot kumoavat toisensa. Systemaattinen virhe on joka tuloksessa samaan suuntaan, joten se säilyy keskiarvossa."
         }
       ]
@@ -496,7 +496,7 @@
       "prompt": "Oppilas ottaa kuulan vierimisajan käsin sekuntikellolla. Kello näyttää sadasosasekunnit. Kello pysähtyy lukemaan $2{,}47\\,\\text{s}$. Mikä on järkevin arvio tämän yksittäisen ajan epävarmuudesta?",
       "choices": [
         {
-          "text": "Sekunnin kymmenesosien luokkaa, esimerkiksi noin $0{,}2\\,\\text{s}$, koska kello käynnistetään ja pysäytetään käsin.",
+          "text": "Noin $0{,}2\\,\\text{s}$, koska kello käynnistetään ja pysäytetään käsin.",
           "correct": true,
           "feedback": "Oikein. Näytön pienin askel $0{,}01\\,\\text{s}$ on kellon resoluutio. Mittauksen kokonaisepävarmuuteen vaikuttaa kuitenkin myös mittausmenetelmä. Reaktioaika vaihtelee käynnistyksessä ja pysäytyksessä. Siksi käsin otetun ajan epävarmuus on sekunnin kymmenesosien luokkaa. Kun toistat mittauksen, voit arvioida hajonnan vaihteluvälin puolikkaalla."
         },
@@ -509,7 +509,7 @@
           "feedback": "Puolet pienimmästä asteikkovälistä on yksinkertainen arvio lukeman epävarmuudesta, kun arvo luetaan asteikolta. Mittauksen kokonaisepävarmuuteen vaikuttavat kuitenkin myös mittausmenetelmä ja muut virhelähteet. Tässä lukema on helppo kirjata. Käsin käynnistetty ja pysäytetty kello tuo kuitenkin reaktioajan vuoksi sekunnin kymmenesosien epävarmuuden."
         },
         {
-          "text": "Epävarmuutta ei ole, koska digitaalinen näyttö ei vaadi asteikon tulkintaa.",
+          "text": "Epävarmuutta ei ole, koska digitaalista näyttöä ei tarvitse tulkita.",
           "feedback": "Digitaalinen näyttö poistaa asteikon tulkinnan, mutta ei mittausmenetelmän epävarmuutta. Jokaiseen mittaustulokseen kuuluu epävarmuus. Käsin otetussa ajassa sen aiheuttaa ennen kaikkea reaktioaika. Reaktioaika vaihtelee mittauksesta toiseen."
         }
       ]
