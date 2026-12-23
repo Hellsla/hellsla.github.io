@@ -720,7 +720,7 @@ def intro_html(intro, inquiry, n_opt, md, shortcuts="", lid=None):
     aside = f'<div class="learn"><h2 class="intro-h">{T("inquiry.learn")}</h2>{goals}</div>'
     more = prior_block(inquiry, md, lid)
     row = (f'<div class="intro-row' + ("" if media else " no-media") + '">' + (f'<div class="intro-media">{media}</div>' if media else "")
-           + f'<aside class="intro-aside">{aside}</aside></div>')
+           + f'<div class="intro-aside">{aside}</div></div>')
     return f'<div class="intro"><div class="intro-head">{head}{shortcuts}</div>{row}' + (f'<div class="intro-more">{more}</div>' if more else "") + '</div>'
 
 
