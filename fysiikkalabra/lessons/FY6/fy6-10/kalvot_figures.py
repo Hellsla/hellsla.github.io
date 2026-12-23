@@ -11,12 +11,6 @@ _spec = importlib.util.spec_from_file_location("fy610_page_figures", pathlib.Pat
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
 FORCE = page.FORCE
 
-def nobg(svg):
-    """The figure without the wall or paper painted behind it: the slide's own colour shows (teacher B 825)."""
-    svg, k = re.subn(r'<rect x="0" y="(?:0|-\d+)" width="(?:600|1200)" height="(?:[2-9]\d\d|1[5-9]\d|\d{4})"[^>]*/>', "", svg)
-    assert k, "no background found"
-    return svg
-
 
 
 def step(f, key, draw):
@@ -239,4 +233,15 @@ FIGURES = {"title": title, "hankaus": hankaus, "signs": signs, "touch": touch, "
            "opt-c": opt_c, "opt-d": opt_d, "unequal": unequal, "three": three, "rods": rods, "rods-f": rods_f,
            "influenssi": influenssi, "kentta": kentta, "coulomb": coulomb}
 
-FIGURES["hero"] = lambda: nobg(page.hero())
+WALL = "#efe4cd"                                          # warm beige: the balloon needs a wall to stick to
+
+
+def _hero():
+    """The page's picture without the paper behind it and with its wall in one tone that shows on the slide (teacher B 825)."""
+    svg = page.hero()
+    paper = re.search(r'<rect x="0" y="0" width="1200" height="600"[^>]*/>', svg).group(0)
+    assert 'fill="url(#fy610h-wall)"' in svg
+    return svg.replace(paper, "", 1).replace('fill="url(#fy610h-wall)"', f'fill="{WALL}"')
+
+
+FIGURES["hero"] = _hero
