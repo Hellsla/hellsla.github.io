@@ -36,7 +36,7 @@ def label():
     f = Fig("kal25-l", 360, "Ravintoarvomerkintä: 2200 kJ sadassa grammassa on 22 MJ/kg.", size=34)
     f.rect(100, 20, 400, 150, "#fffdf8", INK, 4, 12)
     f.tex(300, 75, r"2200\,\text{kJ}", "middle", INK, 40, 380)
-    f.tex(300, 135, r"100\,\text{g kohti}", "middle", INK, 36, 380)
+    f.tex(300, 135, r"\text{100 g kohti}", "middle", INK, 36, 380)
     f.block_arrow(300, 190, 300, 250, HEAT_LIGHT, shaft=28, head=60, headlen=28)
     f.tex(300, 315, r"e = 22\,\tfrac{\text{MJ}}{\text{kg}}", "middle", HOT, 44, 340)
     return f.svg()
