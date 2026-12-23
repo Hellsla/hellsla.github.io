@@ -1,21 +1,18 @@
-VERDICT: PASS
-CONTENT-HASH: a4ffe99681a0f973
+VERDICT: FAIL
+CONTENT-HASH: bb056082f0b8e878
 
 ## Blocking
+- tasks.json:425, 433 and 439 (s3 c) — B: the new task text asks only to name the other cause ("Nimeä … toinen epävarmuuden syy"), but tick 2 also requires "Kirjoitin, miten se vaikuttaa pulssitaajuuteen", and tick 3 requires "Kirjoitin, että pidempi aika pienentää suhteellista vaihtelua". A complete answer to the question loses points, which is what the change was meant to remove. — Fix in the task text: "Nimeä satunnaisvaihtelun lisäksi toinen epävarmuuden syy. Kerro, miten se vaikuttaa pulssitaajuuteen. Miten kaukaisten ja lähellä olevien pisteiden mittausta voisi parantaa? Perustele."
 
 ## Polish
-- s3 b tick 4 (tasks.json, detail): the detail describes only the fitted line, while the tick also accepts the ratio of two distant points. Add that route to the detail.
-- s4 c, Hyväksytään myös: accepting $135$–$140\,\text{s}$ and about $2\,\text{min}$ names only the calculation tick; the unit and rounding tick fits too.
-- s2 d Periaate (solutions.md:93, carried): "kuinka suuri osa lämmöstä muuttuu sähköksi" — "kuinka suuri osa lämpönä siirtyvästä energiasta muuttuu sähköksi".
+- solutions.md:324 and 352 (s3 c) — Kysytty still lists "epävarmempi piste", and a common mistake concerns naming it, although the task no longer asks which point is more uncertain. Drop it from Kysytty.
+- s3 b tick 4 detail (carried) — describes only the fitted line; the tick also accepts the ratio of two distant points.
+- s2 d Periaate (carried) — "kuinka suuri osa lämmöstä muuttuu sähköksi" → "kuinka suuri osa lämpönä siirtyvästä energiasta muuttuu sähköksi".
 
 ## Checked
-- Delta review: judged the change from criteria to ticks, the tick sentences in Hyväksytään myös and the reworded s5 a answer (since commit 25292cc648). answers.py and the figures are unchanged; the unchanged solution text was not reviewed again in full.
-- Every tick was read against its task text and old criterion: none asks for more than the task does, and the physics is right (s1 c collisions, s2 c rejected fuels, s3 b $1/\sqrt{R}$ and net count rates, s4 a quarks and masses, s5 b moderator cycle).
-- One script compared the ticks with the Finnish set: numbers, points, tags and keys are identical; each part's ticks sum to its points, 84 in all. Every quoted tick exists in the part it is named for.
-- Recomputed from the task data with my own formulas:
-  - s1: 559, 629 and 296 nm; 2.22 and 1.97 eV; 1193; 1107 nm; 0.83 eV.
-  - s2: 5.594 MeV, 2.23e15 Bq, 3.52 kg, 83.3 %, 1791 W, 98.5 W, 5.1e7, 0.160, 2.83e-4 J, 0.566 mSv.
-  - s3: d = 1.31 cm from the fit and 1.27 cm from two points, r = 36.3 cm, 0.23 and 0.275 µSv/h.
-  - s4: 0.782 MeV, 7.16, 0.8575, 135 s; with 1 : 5, 271 s.
-  - s5: 3.67 %, 1 : 26, 4.73e17 J, 3.49 a, 83 000 half-lives.
-- practice.py check: OK.
+- Delta review: judged only the changes since the version I passed: the intro sentence, s2 c, s3 c and s4 b.
+- s2 c: 0.5^(20/5.27) = 0.072, so "noin 7 %" is right. The quoted tick exists in part c.
+- s3 c recomputed: 72 ± 10 1/min (14 %), 3026 ± 55 1/min (1.8 %), 1 mm at 3.3 cm gives about 6 %. The solution itself gives the effect and the reasons that the ticks ask for.
+- s4 b: 1.755/0.245 = 7.163; 7.2 and 7.16 are both inside the tolerance.
+- s5 c: 3.49 a, 43 000. The intro now asks for its reasonableness tick.
+- The changed texts say the same as the Finnish set; practice.py check: OK, 84 points.

@@ -422,7 +422,7 @@
           "id": "c",
           "kind": "word",
           "points": 3,
-          "text": "Estimate the uncertainty of the net count rates at $2.0\\,\\text{cm}$ and $20\\,\\text{cm}$. Name one other source of uncertainty besides random variation. How could the measurement of the far points and of the near points be improved?",
+          "text": "Estimate the uncertainty of the net count rates at $2.0\\,\\text{cm}$ and $20\\,\\text{cm}$. Which measuring point is more uncertain and why? How could the measurement be improved?",
           "criteria": [
             {
               "key": "uncertainty",

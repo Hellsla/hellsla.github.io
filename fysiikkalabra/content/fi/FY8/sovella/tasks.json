@@ -422,7 +422,7 @@
      "id": "c",
      "kind": "word",
      "points": 3,
-     "text": "Arvioi $2{,}0\\,\\text{cm}$:n ja $20\\,\\text{cm}$:n nettopulssitaajuuksien epävarmuus. Nimeä satunnaisvaihtelun lisäksi toinen epävarmuuden syy. Miten kaukaisten ja lähellä olevien pisteiden mittausta voisi parantaa?",
+     "text": "Arvioi $2{,}0\\,\\text{cm}$:n ja $20\\,\\text{cm}$:n nettopulssitaajuuksien epävarmuus. Kumpi mittauspiste on epävarmempi ja miksi? Miten mittausta voisi parantaa?",
      "criteria": [
       {
        "key": "uncertainty",
