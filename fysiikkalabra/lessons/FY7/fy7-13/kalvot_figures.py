@@ -40,7 +40,7 @@ def title():
     f.rect(sx, 22, 30, 571, WHITE, METAL_EDGE, 2, 4)
     laser(f, 130, yc, 112)
     beam(f, 130, yc, gx, yc, w=7)
-    for k in (-2, -1, 0, 1, 2):
+    for k in (-3, -2, -1, 0, 1, 2, 3):
         y = yc - (sx - gx) * math.tan(math.asin(k * 0.65 / (1000 / 300)))
         beam(f, gx, yc, sx, y, w=6 - abs(k), opacity=1 - 0.2 * abs(k))
         f.circle(sx + 15, y, 24 - 3 * abs(k), RAY, None, 0)
@@ -80,7 +80,8 @@ def opt_d():
 
 
 def _screen(fid, label, L_text, k_text, extra, tan1):
-    """An example's set-up seen from above (angle to scale): laser, grating, screen at L, the maxima k = 0, ±1."""
+    """An example's set-up seen from above, not to scale (the angle is drawn 1,9 times larger in tan θ): laser, grating,
+    screen at L, the maxima k = 0, ±1."""
     f = Fig(fid, 500, label, size=34)
     gx, yc, sx = 160, 210, 440
     x = (sx - gx) * tan1 * 1.9                     # the angle drawn larger so that the labels have room
@@ -106,6 +107,7 @@ def _screen(fid, label, L_text, k_text, extra, tan1):
     f.line(gx, 400, gx, 440, MUTED, 2); f.line(sx, 400, sx, 440, MUTED, 2)
     f.arrow((gx + sx) / 2, 420, gx, 420, INK, 2.5, 13); f.arrow((gx + sx) / 2, 420, sx, 420, INK, 2.5, 13)
     f.tex((gx + sx) / 2, 466, L_text, "middle", INK, 34, 260)
+    f.tex(8, 22, r"\text{ei mittakaavassa}", "start", INK, 24, 230)
     return f.svg().replace('viewBox="0 0 600 500"', 'viewBox="0 0 640 500"')
 
 
@@ -128,7 +130,7 @@ def white_q():
     beam(f, gx, yc, sx, yc, WHITE, 7)
     f.rect(sx, 20, 18, 480, WHITE, METAL_EDGE, 2, 4)
     f.circle(sx + 9, yc, 16, WHITE, INK, 2)
-    f.tex(gx, yc - 108, r"\text{valkoinen}", "middle", WHITE, 34, 190)
+    f.tex(6, yc + 36, r"\text{valkoinen}", "start", WHITE, 22, 126)
 
     def spread():
         for lam, color, name, off in ((0.45, "#4dabf7", "sininen", 12), (0.65, "#ff6b6b", "punainen", -14)):
@@ -137,6 +139,13 @@ def white_q():
                 y = yc + s * (sx - gx) * t
                 beam(f, gx, yc, sx, y, color, 6)
                 f.circle(sx + 9, y, 13, color, None, 0)
+            if lam == 0.45:                                  # the second order of blue still hits the screen
+                t2 = math.tan(math.asin(2 * lam / (1000 / 600)))
+                for s in (-1, 1):
+                    y2 = yc + s * (sx - gx) * t2
+                    beam(f, gx, yc, sx, y2, color, 4)
+                    f.circle(sx + 9, y2, 11, color, None, 0)
+                f.tex(sx + 30, yc - (sx - gx) * t2, r"k = 2", "start", color, 34, 100)
             f.tex(sx + 30, yc - (sx - gx) * t + off, r"\text{%s}" % name, "start", color, 34, 150)
     step(f, "a", spread)
     grating(f, gx, yc, 150)
@@ -167,9 +176,14 @@ def geometry():
     return _relabel(svg, r"\Delta s", dw=90)
 
 
+def pattern():
+    """The page's graph with the axis named as a relative intensity."""
+    return _relabel(_page("pattern"), r"\text{intensiteetti}", dw=190).replace(r"\text{intensiteetti}", r"\text{suhteellinen intensiteetti}")
+
+
 def setup():
     """The page's figure with "k = −1" on one line."""
     return _relabel(_page("setup"), "$k = -1$", dx=-40, dw=40)
 
 
-FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "ex1": ex1, "ex2": ex2, "white-q": white_q, "geometry": geometry, "setup": setup}
+FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "ex1": ex1, "ex2": ex2, "white-q": white_q, "geometry": geometry, "setup": setup, "pattern": pattern}
