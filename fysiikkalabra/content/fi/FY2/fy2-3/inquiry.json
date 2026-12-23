@@ -454,7 +454,7 @@
           "feedback": "Laskit energian kilowattitunteina ja ajan tunteina, jolloin tulos on kilowatteina: $1{,}2\\,\\text{kWh} : 1{,}5\\,\\text{h} = 0{,}8\\,\\text{kW}$. Kysyttiin watteja, joten kerro 1000:lla."
         },
         {
-          "value": 13.3,
+          "value": 13.2,
           "feedback": "Jaoit tunteina annetun energian minuuteilla ($1200\\,\\text{Wh} : 90\\,\\text{min}$). Aika pitää muuttaa tunneiksi, $90\\,\\text{min} = 1{,}5\\,\\text{h}$, tai energia jouleiksi ja aika sekunneiksi."
         }
       ],

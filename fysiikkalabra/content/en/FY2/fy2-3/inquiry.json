@@ -454,7 +454,7 @@
           "feedback": "You calculated the energy in kilowatt-hours and the time in hours, so the result is in kilowatts: $1.2\\,\\text{kWh} : 1.5\\,\\text{h} = 0.8\\,\\text{kW}$. The question asked for watts, so multiply by 1000."
         },
         {
-          "value": 13.3,
+          "value": 13.2,
           "feedback": "You divided the energy given in watt-hours by minutes ($1200\\,\\text{Wh} : 90\\,\\text{min}$). The time has to be converted to hours, $90\\,\\text{min} = 1.5\\,\\text{h}$, or the energy to joules and the time to seconds."
         }
       ],

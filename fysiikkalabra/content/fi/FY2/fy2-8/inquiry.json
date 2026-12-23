@@ -73,7 +73,7 @@
       ],
       "reveal": {
         "after": "koe-1",
-        "min": 3
+        "min": 4
       }
     },
     {
@@ -147,7 +147,7 @@
           "label": "asettuva $T\\ ({}^\\circ\\text{C})$"
         }
       ],
-      "min": 3,
+      "min": 4,
       "question": {
         "type": "choice",
         "prompt": "Vertaa taulukon rivejä ja simulaation kuvaa. Mikä selittää, miksi maanpinta on kasvihuonekaasujen kanssa lämpimämpi kuin ilman niitä?",

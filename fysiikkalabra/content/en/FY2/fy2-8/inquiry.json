@@ -73,7 +73,7 @@
       ],
       "reveal": {
         "after": "koe-1",
-        "min": 3
+        "min": 4
       }
     },
     {
@@ -147,7 +147,7 @@
           "label": "settled $T\\ ({}^\\circ\\text{C})$"
         }
       ],
-      "min": 3,
+      "min": 4,
       "question": {
         "type": "choice",
         "prompt": "Compare the rows of the table and the picture of the simulation. What explains why the ground is warmer with greenhouse gases than without them?",
