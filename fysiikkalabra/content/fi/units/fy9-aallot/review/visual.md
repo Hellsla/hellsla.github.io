@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: e9b14736d29e4891
+CONTENT-HASH: ebe58471eaf9d8f6
+
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,7 +10,5 @@ None.
 None.
 
 ## Checked
-- Delta B 614/616: changed text read in the word diff; teacher-guide or solution text only, no figure or layout change (not screenshotted).
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Captures kuvat4/fi-fy9-aallot-s2-c (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
+- Changed scoring details read from the source diff.

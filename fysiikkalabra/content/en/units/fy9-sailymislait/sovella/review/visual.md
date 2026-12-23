@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 3c6920aea2e680b0
+CONTENT-HASH: 6f95743e3c94ba1c
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,5 @@ None.
 None.
 
 ## Checked
-- Changed criterion text of fy9-sailymislait (en): every number carries its unit in LaTeX with a thin space, decimal separator matches the language, formulas well formed, no clipped display blocks.
-- Wording of the changed criterion matches the other language versions and the model solution.
+- Captures kuvat4/en-fy9-sailymislait-s5-a (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
+- Changed scoring details read from the source diff.

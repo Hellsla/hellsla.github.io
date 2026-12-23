@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: fcce277d17215056
+CONTENT-HASH: 4999966ca9ac28ea
+
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,7 +10,4 @@ None.
 None.
 
 ## Checked
-- Delta B 614/616: changed text read in the word diff; teacher-guide or solution text only, no figure or layout change (not screenshotted).
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Capture kuvat4/en-fy9-kaasut-s11-b (360 px): task and hints intact; only an invisible tolerance changes.

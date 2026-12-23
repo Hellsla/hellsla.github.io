@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3953f60919fdb9f5
+CONTENT-HASH: dd97aa7cde81a8f6
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
+None.
 
 ## Checked
-- Changed criteria texts in packet-fi.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.
+- Captures kuvat4/fi-fy9-voimat-s1-c, fi-fy9-voimat-s7-c (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
+- Changed scoring details read from the source diff.

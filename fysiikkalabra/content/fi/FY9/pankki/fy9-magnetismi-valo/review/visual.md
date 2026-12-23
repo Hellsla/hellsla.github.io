@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 3122f10fbd0cf624
+CONTENT-HASH: a3f96549b04dbae0
+
+Delta review of the answer-key and tolerance changes; the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,7 +10,4 @@ None.
 None.
 
 ## Checked
-- Word diff, transmission-line task (fi, en, fi-easy): "sisäenergiaksi" / "internal energy". Text only, not screenshotted.
-
-## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- No captures exist for the task bank; judged from the source diff: only an invisible answer tolerance changes.
