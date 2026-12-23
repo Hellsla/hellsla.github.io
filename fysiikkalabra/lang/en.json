@@ -1511,6 +1511,7 @@
       "normaali": "normal",
       "nopea": "fast",
       "selite": "The blue arrow is the speed; the orange bar is kinetic energy, the green one potential energy, the grey one mechanical energy.",
+      "emek": "$E_\\text{mech}$",
       "lukemat": "$v = {{v}}\\,\\text{m/s}$, $h = {{h}}\\,\\text{m}$<br>$E_\\text{k} = {{Ek}}\\,\\text{J}$, $E_\\text{p} = {{Ep}}\\,\\text{J}$, <strong>$E_\\text{mech} = {{Em}}\\,\\text{J}$</strong><br>$h_\\text{max} = {{hm}}\\,\\text{m}$, $v_\\text{return} = {{vb}}\\,\\text{m/s}$"
     },
     "fy4-8": {
