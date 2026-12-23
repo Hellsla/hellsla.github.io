@@ -186,6 +186,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 - In part d another justified source of error (for example the zero error of the meter or the voltage drop of the protective resistor), provided the direction of its effect is correctly justified. Earns the ticks *I named a source of error …* and *I wrote how the error affects …*.
 - In part b the slope of the least-squares line; the result $6.5\text{–}7.1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I read the slope or other …*.
 - In part c an estimate of the uncertainty in another justified way, when the result is $0.5\text{–}1.0 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I calculated the uncertainty as half …*.
+- In part d a justified remark that the deviation is within the measurement uncertainty: the steepest and the shallowest line of part c cross the vertical axis on different sides of the origin, so a line through the origin also fits the error bars. It earns the same points. Earns the ticks *I named a source of error …* and *I wrote how the error affects …*.
 
 ## fy8-k3
 

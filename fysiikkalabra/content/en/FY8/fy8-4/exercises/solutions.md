@@ -125,7 +125,7 @@ hc &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, so $hf = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3.6118 \cdot 10^{-19}\,\text{J}$ and $P = 2.40 \cdot 10^4\,\tfrac{1}{\text{s}} \cdot 3.6118 \cdot 10^{-19}\,\text{J} = 8.668 \cdot 10^{-15}\,\text{W}$
 **Answer:** $8.67 \cdot 10^{-15}\,\text{W}$, three significant figures as in the number of photons $2.40 \cdot 10^4$ and the wavelength $550\,\text{nm}$.
-**Reasonableness:** The power is a millionth of a billionth of a watt, so such light is too weak to be seen by the eye. A check the other way round: $\tfrac{8.668 \cdot 10^{-15}\,\text{W}}{3.6118 \cdot 10^{-19}\,\text{J}} = 2.40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
+**Reasonableness:** The power is only about $10^{-14}\,\text{W}$, so the light is very weak. A check the other way round: $\tfrac{8.668 \cdot 10^{-15}\,\text{W}}{3.6118 \cdot 10^{-19}\,\text{J}} = 2.40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
 
 ## fy8-4-L3-01
 **Given:** wavelength $\lambda = 589\,\text{nm}$, mass of the atom $m = 3.82 \cdot 10^{-26}\,\text{kg}$, initial speed $v_0 = 3.00 \cdot 10^2\,\text{m/s}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -388,7 +388,7 @@ $$.
 &= 3.66\,\text{pm}
 \end{aligned}
 $$ is known to three digits. The two values of the kinetic energy, $850\,\text{eV}$ and $854\,\text{eV}$, differ from each other by only about $0.5\,\%$, so they agree: conservation of momentum and conservation of energy give the same result. The small difference is due to the change in wavelength $3.66\,\text{pm}$ being known to only three digits.
-**Reasonableness:** The side $p_\text{e}$ of the triangle must be larger than the difference of the photon momenta and smaller than their sum: $0.456 \cdot 10^{-23} < 1.575 \cdot 10^{-23} < 1.818 \cdot 10^{-23}$ (unit $\text{kg}\cdot\text{m/s}$). The angle $120\,{}^\circ$ is close to backscattering, so the result is closer to the sum, as it should be.
+**Reasonableness:** The side $p_\text{e}$ of the triangle must be larger than the difference of the photon momenta and smaller than their sum: $0.046 \cdot 10^{-23} < 1.575 \cdot 10^{-23} < 1.818 \cdot 10^{-23}$ (unit $\text{kg}\cdot\text{m/s}$). The angle $120\,{}^\circ$ is close to backscattering, so the result is closer to the sum, as it should be.
 
 The electron received about $850\,\text{eV}$, that is, about $5\,\%$ of the energy $17.4\,\text{keV}$ of the incident photon ($E = \dfrac{hc}{\lambda} = 2.794 \cdot 10^{-15}\,\text{J}$), and the wavelength grew by about $5\,\%$, which is of the same order of magnitude.
 

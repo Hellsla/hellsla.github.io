@@ -166,7 +166,7 @@
       "id": "fy8-2-L2-05",
       "level": 2,
       "core": true,
-      "text": "Three bright lines were measured with a spectroscope from the spectrum of an unknown gas discharge lamp: $435.7\\,\\text{nm}$ (violet), $546.3\\,\\text{nm}$ (green) and $577.2\\,\\text{nm}$ (yellow). The table gives the wavelengths of the brightest emission lines of four elements (example data).\n\na) Which element is in the lamp? Justify your answer by comparing all three lines with the table.\n\nb) What is the energy of the photon of the green line of the lamp? Give the answer in electronvolts.\n\nThe answer box takes the result of part b).",
+      "text": "Three bright lines were measured with a spectroscope from the spectrum of an unknown gas discharge lamp: $435.7\\,\\text{nm}$ (blue), $546.3\\,\\text{nm}$ (green) and $577.2\\,\\text{nm}$ (yellow). The table gives the wavelengths of the brightest emission lines of four elements (example data).\n\na) Which element is in the lamp? Justify your answer by comparing all three lines with the table.\n\nb) What is the energy of the photon of the green line of the lamp? Give the answer in electronvolts.\n\nThe answer box takes the result of part b).",
       "kind": [
         "data",
         "reasoning"

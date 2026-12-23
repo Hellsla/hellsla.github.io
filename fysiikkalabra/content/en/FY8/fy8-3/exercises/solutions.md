@@ -141,7 +141,7 @@ We assume that each atom receives energy from one collision while in the ground 
 **Formula:** excitation energy $E_n - E_1 = 13.6\,\text{eV} - \dfrac{13.6\,\text{eV}}{n^2}$; a level can be reached if $E_n - E_1 \leq 12.5\,\text{eV}$
 **Conversions:** Not needed, because all energies are in electron volts.
 **Substitution:** $E_2 - E_1 = 13.6\,\text{eV} - 3.40\,\text{eV} = 10.2\,\text{eV}$, $E_3 - E_1 = 13.6\,\text{eV} - 1.511\,\text{eV} = 12.09\,\text{eV}$ and $E_4 - E_1 = 13.6\,\text{eV} - 0.850\,\text{eV} = 12.75\,\text{eV}$. Levels $2$ and $3$ can be reached, level $4$ cannot, because $12.75\,\text{eV} > 12.5\,\text{eV}$. The possible transitions are $3 \to 1$, $3 \to 2$ and $2 \to 1$.
-**Answer:** $3$ different wavelengths: $3 \to 1$ ($102\,\text{nm}$), $2 \to 1$ ($122\,\text{nm}$) and $3 \to 2$ ($656\,\text{nm}$).
+**Answer:** $3$ different wavelengths: $3 \to 1$ ($103\,\text{nm}$), $2 \to 1$ ($122\,\text{nm}$) and $3 \to 2$ ($656\,\text{nm}$).
 **Reasonableness:** The gas would glow in visible light only red, because only the transition $3 \to 2$ ends on level $2$; the other two are ultraviolet. If the energy of the electrons were at least $12.75\,\text{eV}$, level $4$ and the cyan line would also come in.
 
 ## fy8-3-L3-02

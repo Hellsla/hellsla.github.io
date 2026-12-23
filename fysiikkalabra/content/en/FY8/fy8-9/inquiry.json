@@ -348,7 +348,7 @@
         "tolerance": 0.01,
         "hints": [
           "Type or paste the time and the number of pulses into the table. From the icon in the lower left corner of the graph open the graph tools and choose **Curve Fit**.",
-          "Choose the exponential fit whose equation is $A \\cdot \\exp(-C \\cdot x) + B$ (*Natural Exponent*). Its coefficient $C$ is the decay constant $\\lambda$, and $T_{1/2} = \\tfrac{\\ln 2}{C}$.",
+          "Choose the exponential fit whose equation is $A \\cdot \\exp(-C \\cdot x) + B$ (*Natural Exponent*). Its coefficient $C$ is the decay constant $\\lambda$, and $T_{1/2} = \\tfrac{\\ln 2}{C}$. Check that the fit has the constant term $+B$: without it the pulses of the background radiation are read as slow decay and the half-life becomes too long.",
           "The fit gives $C \\approx 0.0101\\,\\tfrac{1}{\\text{s}}$. Divide the number $\\ln 2 \\approx 0.693$ by this."
         ],
         "mistakes": [
@@ -359,14 +359,6 @@
           {
             "value": 0.0101,
             "feedback": "This is the coefficient $C$ of the fit, that is, the decay constant in the unit $\\tfrac{1}{\\text{s}}$. The half-life is obtained from it: $T_{1/2} = \\tfrac{\\ln 2}{C}$."
-          },
-          {
-            "value": 71.8,
-            "feedback": "You fitted the function without the constant term $B$. Then the fit tries to explain the pulses of the background radiation as slow decay, and the half-life becomes too long. Choose the fit that has $+B$."
-          },
-          {
-            "value": 69.5,
-            "feedback": "This is the literature value of protactinium-$234\\text{m}$. In the task the half-life is determined from the data by fitting; because of randomness the result differs slightly from it. Make the fit and calculate $T_{1/2} = \\tfrac{\\ln 2}{C}$."
           }
         ],
         "solution": "**Given:** the pulse counts of a protactinium-$234\\text{m}$ sample in periods of $10\\,\\text{s}$ at intervals of $20\\,\\text{s}$ from the time $t = 0$ to the time $t = 400\\,\\text{s}$ ($21$ points in the table), the model $y = A\\,e^{-Ct} + B$\n\n**Asked:** the half-life $T_{1/2}$ in seconds\n\n**Principle:** The number of pulses is proportional to the activity of the sample, which decreases exponentially according to the decay law, and a constant number of pulses of background radiation is added to it. That is why the model has the constant term $B$. The least-squares fit chooses the coefficients $A$, $B$ and $C$ for which the sum of the squares of the vertical deviations of the points is smallest; the coefficient $C$ is the decay constant $\\lambda$.\n\n**Reading the graph:** The points first drop steeply and level off at the end at about $5$–$15$ pulses, which is close to the background. From the result box of the fit we read $A = 376.6$, $C = 0.01013\\,\\tfrac{1}{\\text{s}}$ and $B = 5.54$ pulses in $10\\,\\text{s}$; the points are on both sides of the curve, so the model fits the data.\n\n**Formula:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, from which $C T_{1/2} = \\ln 2$ and $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Conversions:** None are needed: the time is in seconds, so $C$ is obtained in the unit $\\tfrac{1}{\\text{s}}$ and the half-life in seconds.\n\n**Substitution:** $T_{1/2} = \\dfrac{0.69315}{0.01013\\,\\tfrac{1}{\\text{s}}} = 68.43\\,\\text{s}$\n\n**Answer:** $68.4\\,\\text{s}$, three significant figures; that is enough, because owing to the randomness of decay the result of the fit can differ from the true value by a percent or two.\n\n**Reasonableness:** After the background, the number of pulses at the start is about $380 - 5 = 375$, and half of it, $188$, falls, when the background is also subtracted from the values of the table, between the times $60\\,\\text{s}$ ($211 - 5 = 206$) and $80\\,\\text{s}$ ($165 - 5 = 160$), that is, at about $68\\,\\text{s}$. The literature value is $1.159\\,\\text{min} = 69.5\\,\\text{s}$, and the difference is about $1.6\\,\\%$."
