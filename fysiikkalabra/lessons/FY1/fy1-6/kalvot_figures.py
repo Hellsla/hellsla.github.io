@@ -145,7 +145,7 @@ def moon_drop():
     f.path("M0,400 Q300,370 600,400 L600,460 L0,460 Z", ALUMINIUM, INK, 3)
     f.rect(130, 110, 90, 46, IRON, INK, 3, 6); f.line(175, 156, 175, 240, IRON, 14)
     f.path("M420,90 q60,40 10,150 q-60,-60 -10,-150 Z", WHITE, INK, 3); f.line(428, 120, 431, 238, INK, 2)
-    f.arrow(268, 190, 268, 280, MUTED, 6, 22); _m(f, 292, 232, "g", MUTED, 40, 40, "start"); f.arrow(505, 190, 505, 280, MUTED, 6, 22); _m(f, 529, 232, "g", MUTED, 40, 40, "start")
+    f.arrow(268, 190, 268, 280, MUTED, 6, 22); _m(f, 292, 232, r"\overline{g}", MUTED, 40, 40, "start"); f.arrow(505, 190, 505, 280, MUTED, 6, 22); _m(f, 529, 232, r"\overline{g}", MUTED, 40, 40, "start")
     _t(f, 175, 70, "vasara", INK, 34, 180); _t(f, 428, 50, "höyhen", INK, 34, 180)
     return f.svg()
 
