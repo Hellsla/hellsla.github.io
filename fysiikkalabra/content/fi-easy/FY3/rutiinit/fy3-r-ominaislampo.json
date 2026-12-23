@@ -20,11 +20,11 @@
    "tilanne": "Kappaleen massa on $m={{m}}\\,\\text{kg}$. Sen ominaislämpökapasiteetti on $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$. Sitä lämmitetään samalla teholla koko ajan. Kuva näyttää lämpötilan. Lämpöä ei mene hukkaan.",
    "kysymys": "Mikä on lämmittimen teho? Anna vastaus watteina.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Kysytään $P$ Annettu: $m={{m}}\\,\\text{kg}$, $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$ ja kuvasta $\\Delta T=40{,}0\\,\\text{K}$ ajassa $\\Delta t=180\\,\\text{s}$",
+    "**Annettu ja kysytty.** Kysytään $P$. Annettu: $m={{m}}\\,\\text{kg}$ ja kuvasta $\\Delta T=40{,}0\\,\\text{K}$ ajassa $\\Delta t=180\\,\\text{s}$. Ominaislämpökapasiteetti on $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$",
     "**Periaate.** Lämmitin antaa energian $Q=P\\Delta t$. Se lämmittää kappaletta: $Q=cm\\Delta T$.",
     "**Kaava.** $P\\Delta t=cm\\Delta T$. Ratkaise: $P=\\dfrac{cm\\Delta T}{\\Delta t}$.",
     "**Muunnokset.** $\\Delta T=60\\,{}^\\circ\\text{C}-20\\,{}^\\circ\\text{C}=40{,}0\\,\\text{K}$",
-    "**Sijoitus.** $P=\\dfrac{{{c}}\\,\\text{J/(kg}\\cdot\\text{K)}\\cdot {{m}}\\,\\text{kg}\\cdot 40{,}0\\,\\text{K}}{180\\,\\text{s}}$",
+    "**Sijoitus.** $P=\\dfrac{{{c}}\\,\\text{J/(kg}\\cdot\\text{K)}\\cdot {{m}}\\,\\text{kg}}{180\\,\\text{s}}\\cdot 40{,}0\\,\\text{K}$",
     "**Vastaus.** $P\\approx {{a}}\\,\\text{W}$ (kolme merkitsevää numeroa).",
     "**Tarkistus.** Teho sopii pienelle sähkölämmittimelle."
    ],

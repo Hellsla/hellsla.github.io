@@ -24,7 +24,7 @@
    },
    "kysymys": "Kuinka paljon pidempi se on kesällä? Anna vastaus millimetreinä.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Kysytään $\\Delta l$ Annettu: $l_0={{l}}\\,\\text{m}$, $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja lämpötilan muutos $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$",
+    "**Annettu ja kysytty.** Kysytään $\\Delta l$. Annettu: lämpötilan muutos $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$, kerroin $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ ja pituus $l_0={{l}}\\,\\text{m}$.",
     "**Periaate.** Kun lämpötila nousee, pituus kasvaa.",
     "**Kaava.** $\\Delta l=\\alpha l_0\\Delta T$.",
     "**Muunnokset.** Talvella on pakkasta. Lopuksi tulos on millimetreinä. Lämpötila muuttuu: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$",

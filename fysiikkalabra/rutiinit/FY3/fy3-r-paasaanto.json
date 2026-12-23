@@ -27,7 +27,7 @@
      "yksikko": "kJ",
      "sn": 3,
      "alue": [
-      "1.00",
+      "1.90",
       "5.00"
      ]
     }
@@ -81,7 +81,7 @@
      "id": "moottori"
     },
     {
-     "id": "ilmapallo"
+     "id": "hoyrykone"
     },
     {
      "id": "sylinteri"
@@ -102,6 +102,9 @@
      "id": "vain-tyo",
      "kaava": "w"
     }
+   ],
+   "rajoitteet": [
+    "vastaus >= 0.200"
    ]
   },
   {
@@ -128,7 +131,7 @@
    },
    "kontekstit": [
     {
-     "id": "pumppu"
+     "id": "diesel"
     },
     {
      "id": "sylinteri"
@@ -152,6 +155,9 @@
      "id": "vain-lampo",
      "kaava": "q"
     }
+   ],
+   "rajoitteet": [
+    "vastaus >= 0.200"
    ]
   }
  ],
@@ -168,9 +174,9 @@
    "variantti": "kuva",
    "syote": {
     "w": "0.750",
-    "q": "1.00"
+    "q": "1.90"
    },
-   "vastaus": "0.250"
+   "vastaus": "1.15"
   },
   {
    "variantti": "kuva",

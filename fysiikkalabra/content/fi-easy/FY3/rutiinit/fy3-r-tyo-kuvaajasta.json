@@ -4,9 +4,9 @@
  "variantit": {
   "tyo": {
    "tilanne": {
-    "kelkka": "Kelkkaa vedetään eteenpäin. Kuva näyttää vetävän voiman. Kelkka kulkee alusta matkan $s={{x}}\\,\\text{m}$.",
-    "laatikko": "Laatikkoa työnnetään eteenpäin. Kuva näyttää työntävän voiman. Laatikko liikkuu alusta matkan $s={{x}}\\,\\text{m}$.",
-    "reki": "Rekeä vedetään eteenpäin. Kuva näyttää vetävän voiman. Reki liikkuu alusta matkan $s={{x}}\\,\\text{m}$."
+    "kelkka": "Kelkkaa vedetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää vetävän voiman. Kelkka kulkee alusta matkan $s={{x}}\\,\\text{m}$.",
+    "laatikko": "Laatikkoa työnnetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää työntävän voiman. Laatikko liikkuu alusta matkan $s={{x}}\\,\\text{m}$.",
+    "reki": "Rekeä vedetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää vetävän voiman. Reki liikkuu alusta matkan $s={{x}}\\,\\text{m}$."
    },
    "kysymys": "Kuinka suuren työn voima tekee? Anna vastaus jouleina.",
    "ratkaisu": [
@@ -22,9 +22,9 @@
   },
   "matka": {
    "tilanne": {
-    "kelkka": "Kelkkaa vedetään eteenpäin. Kuva näyttää vetävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$.",
-    "laatikko": "Laatikkoa työnnetään eteenpäin. Kuva näyttää työntävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$.",
-    "reki": "Rekeä vedetään eteenpäin. Kuva näyttää vetävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$."
+    "kelkka": "Kelkkaa vedetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää vetävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$.",
+    "laatikko": "Laatikkoa työnnetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää työntävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$.",
+    "reki": "Rekeä vedetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää vetävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$."
    },
    "kysymys": "Kuinka pitkä matka on kuljettu? Anna vastaus metreinä.",
    "ratkaisu": [

@@ -16,14 +16,14 @@
     "**Muunnokset.** $p_0={{p0}}\\,\\text{kPa}$ muutetaan pascaleiksi: kerro luvulla $1000$. Vastaus annetaan kilopascaleina.",
     "**Sijoitus.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$",
     "**Vastaus.** $p\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
-    "**Tarkistus.** Paine on suurempi kuin ilmanpaine pinnalla. Se kasvaa noin $10\\,\\text{kPa}$ metriä kohti."
+    "**Tarkistus.** Paine on suurempi kuin ilmanpaine pinnalla. Se kasvaa noin $10$–$12\\,\\text{kPa}$ metriä kohti."
    ]
   },
   "syvyys": {
    "tilanne": {
-    "jarvi": "Sukeltaja on järvessä. Veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää koko paineen $p={{p}}\\,\\text{kPa}$.",
-    "meri": "Sukeltaja on meressä. Veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää koko paineen $p={{p}}\\,\\text{kPa}$.",
-    "sailio": "Säiliö on auki. Siinä on glyserolia. Sen tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää koko paineen $p={{p}}\\,\\text{kPa}$."
+    "jarvi": "Sukeltaja on järvessä. Veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$.",
+    "meri": "Sukeltaja on meressä. Veden tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$.",
+    "sailio": "Säiliö on auki. Siinä on glyserolia. Sen tiheys on $\\rho={{rho}}\\,\\text{kg/m}^3$. Ilmanpaine pinnalla on $p_0={{p0}}\\,\\text{kPa}$. Painemittari näyttää kokonaispaineen (koko paineen) $p={{p}}\\,\\text{kPa}$."
    },
    "kysymys": "Kuinka syvällä mittari on? Anna vastaus metreinä.",
    "ratkaisu": [
@@ -40,6 +40,7 @@
  "virheet": {
   "ilman-p0": "Laskit vain nesteen paineen. Myös ilmanpaine kuuluu koko paineeseen.",
   "muunnos": "Lisäsit pascalit kilopascaleihin. Muuta paineet samaan yksikköön ennen yhteenlaskua.",
-  "lisatty": "Lisäsit ilmanpaineen. Se on jo mukana mittarin lukemassa, joten se vähennetään."
+  "lisatty": "Lisäsit ilmanpaineen. Se on jo mukana mittarin lukemassa, joten se vähennetään.",
+  "koko-paine": "Käytit koko painetta nesteen paineena. Vähennä ensin ilmanpaine."
  }
 }

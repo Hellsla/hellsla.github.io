@@ -3,10 +3,10 @@
  "nimi": "Lämpöopin ensimmäinen pääsääntö",
  "variantit": {
   "kuva": {
-   "tilanne": "Kaasuun sylinterissä siirretään lämpöä ${{q}}\\,\\text{kJ}$. Kaasu laajenee samalla kuvan mukaisesti.",
+   "tilanne": "Sylinterissä olevaan kaasuun siirretään lämpöä ${{q}}\\,\\text{kJ}$. Kaasu laajenee samalla kuvan mukaisesti.",
    "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Kysytty: $\\Delta U$ Annettu: $Q={{q}}\\,\\text{kJ}$. Kuvasta $p=250\\,\\text{kPa}$ ja $\\Delta V=4{,}0\\,\\text{l}-1{,}0\\,\\text{l}=3{,}0\\,\\text{l}$",
+    "**Annettu ja kysytty.** Kysytty: $\\Delta V=4{,}0\\,\\text{l}-1{,}0\\,\\text{l}=3{,}0\\,\\text{l}$. Annettu: kuvasta $Q={{q}}\\,\\text{kJ}$ ja $p=250\\,\\text{kPa}$, lisäksi $\\Delta U$.",
     "**Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.",
     "**Kaava.** $\\Delta U=Q+W$, missä $W$ on kaasuun tehty työ.",
     "**Muunnokset.** Kaasun tekemä työ on: $p\\Delta V=250\\,\\text{kPa}\\cdot 3{,}0\\,\\text{l}=750\\,\\text{J}$ Siksi kaasuun tehty työ on: $W=-0{,}750\\,\\text{kJ}$",
@@ -19,8 +19,8 @@
   "laajenee": {
    "tilanne": {
     "moottori": "Moottorin sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
-    "ilmapallo": "Ilmapallossa olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
-    "sylinteri": "Männällä suljetussa sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$."
+    "sylinteri": "Männällä suljetussa sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
+    "hoyrykone": "Höyrykoneen sylinterissä olevaan höyryyn siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Samalla kaasu laajenee ja tekee ympäristöön työn ${{w}}\\,\\text{kJ}$."
    },
    "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
    "ratkaisu": [
@@ -35,9 +35,9 @@
   },
   "puristus": {
    "tilanne": {
-    "pumppu": "Polkupyörän pumpussa kaasua puristetaan, jolloin kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön ${{q}}\\,\\text{kJ}$.",
     "sylinteri": "Männällä suljetussa sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön ${{q}}\\,\\text{kJ}$.",
-    "kompressori": "Kompressorin sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön ${{q}}\\,\\text{kJ}$."
+    "kompressori": "Kompressorin sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön ${{q}}\\,\\text{kJ}$.",
+    "diesel": "Suuren laivadieselin sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön ${{q}}\\,\\text{kJ}$."
    },
    "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
    "ratkaisu": [

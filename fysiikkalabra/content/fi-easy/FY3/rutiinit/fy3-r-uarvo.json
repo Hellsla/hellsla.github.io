@@ -1,6 +1,6 @@
 {
  "v": 1,
- "nimi": "Lämpö rakenteen läpi",
+ "nimi": "Lämpöteho rakenteen läpi",
  "variantit": {
   "teho": {
    "tilanne": {
@@ -11,8 +11,8 @@
    },
    "kysymys": "Kuinka suuri lämpöteho menee rakenteen läpi ulos? Anna vastaus watteina.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Kysytään lämpöteho $P$ Annettu: $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona $-{{tu}}\\,{}^\\circ\\text{C}$. Lisäksi $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$",
-    "**Periaate.** U-arvo kertoo, kuinka paljon lämpöä menee rakenteen läpi.",
+    "**Annettu ja kysytty.** Kysytään lämpöteho $P$. Annettu: $A={{ala}}\\,\\text{m}^2$, sisällä ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona $-{{tu}}\\,{}^\\circ\\text{C}$. U-arvo on: $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$",
+    "**Periaate.** U-arvo kertoo lämpötehon yhtä neliömetriä ja yhden asteen lämpötilaeroa kohti.",
     "**Kaava.** $P=UA\\Delta T$.",
     "**Muunnokset.** Ulkona on pakkasta. Lämpötilaero on: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tu}}\\,{}^\\circ\\text{C})=({{ts}}+{{tu}})\\,\\text{K}$",
     "**Sijoitus.** $P={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}\\cdot {{ala}}\\,\\text{m}^2\\cdot({{ts}}+{{tu}})\\,\\text{K}$",

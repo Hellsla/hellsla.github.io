@@ -12,7 +12,7 @@
     "**Conversions.** The temperature is already in kelvins. Pressure and volume need no conversion, because: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
     "**Substitution.** The gas constant is: $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$ The amount of substance is: $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Answer.** $n\\approx {{a}}\\,\\text{mol}$ (three significant figures).",
-    "**Check.** A few litres of gas at everyday pressure hold some tenths of a mole."
+    "**Check.** A few litres of gas at such a low pressure hold less than a mole."
    ],
    "kuva_alt": "Graph of the pressure p of two gases against temperature T. The line of gas A passes through (200 kelvins, 50 kilopascals) and (400 kelvins, 100 kilopascals), the line of gas B through (200 kelvins, 30 kilopascals) and (400 kelvins, 60 kilopascals)."
   },
@@ -26,7 +26,7 @@
     "**Conversions.** The temperature is already in kelvins. Pressure and volume need no conversion, because: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
     "**Substitution.** The gas constant is: $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$ The amount of substance is: $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Answer.** $n\\approx {{a}}\\,\\text{mol}$ (three significant figures).",
-    "**Check.** A few litres of gas at everyday pressure hold some tenths of a mole."
+    "**Check.** A few litres of gas at such a low pressure hold less than a mole."
    ],
    "kuva_alt": "Graph of the pressure p of two gases against temperature T. The line of gas A passes through (200 kelvins, 50 kilopascals) and (400 kelvins, 100 kilopascals), the line of gas B through (200 kelvins, 30 kilopascals) and (400 kelvins, 60 kilopascals)."
   },
@@ -51,7 +51,7 @@
  },
  "virheet": {
   "kelvin": "The temperatures in the graph are already in kelvins. Nothing is added to them.",
-  "kpa": "The pressure in the graph is in kilopascals. Change it to pascals.",
+  "kpa": "The pressure in the graph is in kilopascals. When the volume is in cubic metres, change the pressure to pascals.",
   "moolimassa": "You found the amount of substance. The mass is the amount times the molar mass.",
   "celsius": "The equation needs the temperature in kelvins, not degrees Celsius."
  }

@@ -24,7 +24,7 @@
    },
    "kysymys": "How much longer is it in summer than in winter? Give the answer in millimetres.",
    "ratkaisu": [
-    "**Given and asked.** Asked: $\\Delta l$ Given: $l_0={{l}}\\,\\text{m}$, $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ and the temperature change $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$",
+    "**Given and asked.** Asked: $\\Delta l$. Given: the temperature change $-{{tk}}\\,{}^\\circ\\text{C}\\to {{ts}}\\,{}^\\circ\\text{C}$, the coefficient $\\alpha={{al}}\\cdot10^{-6}\\,\\tfrac{1}{\\text{K}}$ and the length $l_0={{l}}\\,\\text{m}$.",
     "**Principle.** The length changes in proportion to the original length and the temperature change.",
     "**Equation.** $\\Delta l=\\alpha l_0\\Delta T$.",
     "**Conversions.** The result is changed to millimetres at the end. The temperature change is: $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tk}}\\,{}^\\circ\\text{C})=({{ts}}+{{tk}})\\,\\text{K}$",

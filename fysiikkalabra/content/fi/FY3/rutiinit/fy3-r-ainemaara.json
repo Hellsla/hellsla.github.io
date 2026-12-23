@@ -12,7 +12,7 @@
     "**Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
     "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Vastaus.** $n\\approx {{a}}\\,\\text{mol}$ (kolme merkitsevää numeroa).",
-    "**Järkevyys.** Muutaman litran astiassa on huoneen paineessa suuruusluokaltaan kymmenyksiä moolia."
+    "**Järkevyys.** Muutaman litran astiassa on näin pienessä paineessa alle mooli kaasua."
    ],
    "kuva_alt": "Kuvaaja: kahden kaasun paine p lämpötilan T funktiona. Kaasun A suora kulkee pisteiden (200 kelviniä, 50 kilopascalia) ja (400 kelviniä, 100 kilopascalia) kautta, kaasun B suora pisteiden (200 kelviniä, 30 kilopascalia) ja (400 kelviniä, 60 kilopascalia) kautta."
   },
@@ -26,7 +26,7 @@
     "**Muunnokset.** Lämpötila on jo kelvineinä. Painetta ja tilavuutta ei tarvitse muuntaa, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
     "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
     "**Vastaus.** $n\\approx {{a}}\\,\\text{mol}$ (kolme merkitsevää numeroa).",
-    "**Järkevyys.** Muutaman litran astiassa on huoneen paineessa suuruusluokaltaan kymmenyksiä moolia."
+    "**Järkevyys.** Muutaman litran astiassa on näin pienessä paineessa alle mooli kaasua."
    ],
    "kuva_alt": "Kuvaaja: kahden kaasun paine p lämpötilan T funktiona. Kaasun A suora kulkee pisteiden (200 kelviniä, 50 kilopascalia) ja (400 kelviniä, 100 kilopascalia) kautta, kaasun B suora pisteiden (200 kelviniä, 30 kilopascalia) ja (400 kelviniä, 60 kilopascalia) kautta."
   },
@@ -40,7 +40,7 @@
    "kysymys": "Mikä on kaasun massa? Anna vastaus grammoina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** $M={{mm}}\\,\\text{g/mol}$, $p={{p}}\\,\\text{kPa}$, $V={{v}}\\,\\text{l}$, lämpötila ${{t}}\\,{}^\\circ\\text{C}$. Kysytty: massa $m$.",
-    "**Periaate.** Tilanyhtälöstä saadaan ainemäärä, ja massa on ainemäärä kertaa moolimassa.",
+    "**Periaate.** Ideaalikaasun tilanyhtälöstä saadaan ainemäärä, ja massa on ainemäärä kertaa moolimassa.",
     "**Kaava.** $pV=nRT$ ja $m=nM$, joten $m=\\dfrac{MpV}{RT}$.",
     "**Muunnokset.** $T=t+273{,}15$. Painetta ja tilavuutta ei muunneta, koska: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
     "**Sijoitus.** Kaasuvakio on: $R=8{,}314\\,\\text{J/(mol}\\cdot\\text{K)}$ Ainemäärä on: $n=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot({{t}}+273{,}15)\\,\\text{K}}$ Massa on silloin: $m={{mm}}\\,\\text{g/mol}\\cdot n$",
@@ -51,7 +51,7 @@
  },
  "virheet": {
   "kelvin": "Kuvan lämpötilat ovat jo kelvineinä. Niihin ei lisätä mitään.",
-  "kpa": "Paine on kuvassa kilopascaleina. Muuta se pascaleiksi.",
+  "kpa": "Paine on kuvassa kilopascaleina. Kun tilavuus on kuutiometreinä, muuta paine pascaleiksi.",
   "moolimassa": "Sait ainemäärän. Massa on ainemäärä kertaa moolimassa.",
   "celsius": "Kaavaan tarvitaan kelvinlämpötila, ei celsiusasteita."
  }

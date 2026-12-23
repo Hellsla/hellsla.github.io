@@ -20,11 +20,11 @@
    "tilanne": "A block of mass $m={{m}}\\,\\text{kg}$ and specific heat capacity $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$ is heated with a constant power. Its temperature changes as the graph shows. Heat losses are ignored.",
    "kysymys": "What is the power of the heater? Give the answer in watts.",
    "ratkaisu": [
-    "**Given and asked.** Asked: $P$ Given: $m={{m}}\\,\\text{kg}$, $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$ and from the graph $\\Delta T=40.0\\,\\text{K}$ in $\\Delta t=180\\,\\text{s}$",
+    "**Given and asked.** Asked: $P$. Given: $m={{m}}\\,\\text{kg}$ and from the graph $\\Delta T=40.0\\,\\text{K}$ in $\\Delta t=180\\,\\text{s}$. The specific heat capacity is $c={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$",
     "**Principle.** The energy $Q=P\\Delta t$ from the heater warms the block: $Q=cm\\Delta T$.",
     "**Equation.** $P\\Delta t=cm\\Delta T$, so $P=\\dfrac{cm\\Delta T}{\\Delta t}$.",
     "**Conversions.** $\\Delta T=60\\,{}^\\circ\\text{C}-20\\,{}^\\circ\\text{C}=40.0\\,\\text{K}$",
-    "**Substitution.** $P=\\dfrac{{{c}}\\,\\text{J/(kg}\\cdot\\text{K)}\\cdot {{m}}\\,\\text{kg}\\cdot 40.0\\,\\text{K}}{180\\,\\text{s}}$",
+    "**Substitution.** $P=\\dfrac{{{c}}\\,\\text{J/(kg}\\cdot\\text{K)}\\cdot {{m}}\\,\\text{kg}}{180\\,\\text{s}}\\cdot 40.0\\,\\text{K}$",
     "**Answer.** $P\\approx {{a}}\\,\\text{W}$ (three significant figures).",
     "**Check.** The power is of the size of a small electric heater."
    ],

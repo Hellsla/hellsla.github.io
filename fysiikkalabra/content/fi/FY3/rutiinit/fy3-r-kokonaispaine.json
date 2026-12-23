@@ -16,7 +16,7 @@
     "**Muunnokset.** $p_0={{p0}}\\,\\text{kPa}$ muutetaan pascaleiksi kertomalla luvulla $1000$, ja lopuksi tulos ilmoitetaan kilopascaleina.",
     "**Sijoitus.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9{,}81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$",
     "**Vastaus.** $p\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
-    "**Järkevyys.** Paine on suurempi kuin ilmanpaine pinnalla, ja se kasvaa noin $10\\,\\text{kPa}$ metriä kohti."
+    "**Järkevyys.** Paine on suurempi kuin ilmanpaine pinnalla, ja se kasvaa noin $10$–$12\\,\\text{kPa}$ metriä kohti."
    ]
   },
   "syvyys": {
@@ -40,6 +40,7 @@
  "virheet": {
   "ilman-p0": "Laskit vain nesteen aiheuttaman paineen. Pinnalla vaikuttaa jo ilmanpaine, joka kuuluu mukaan kokonaispaineeseen.",
   "muunnos": "Lisäsit pascaleina olevan paineen kilopascaleina olevaan ilmanpaineeseen. Muuta paineet samaan yksikköön ennen yhteenlaskua.",
-  "lisatty": "Lisäsit ilmanpaineen kokonaispaineeseen. Se sisältyy jo mittarin lukemaan, joten se vähennetään."
+  "lisatty": "Lisäsit ilmanpaineen kokonaispaineeseen. Se sisältyy jo mittarin lukemaan, joten se vähennetään.",
+  "koko-paine": "Käytit koko painetta nesteen paineena. Vähennä siitä ensin ilmanpaine."
  }
 }

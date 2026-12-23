@@ -3,7 +3,7 @@
  "nimi": "Ainemäärä ja massa",
  "variantit": {
   "n-a": {
-   "tilanne": "Kuvassa on kaksi suljettua, jäykkää astiaa. Kuva näyttää kaasun paineen ja lämpötilan. Kaasun A astian tilavuus on $V={{v}}\\,\\text{l}$.",
+   "tilanne": "Kuva näyttää kahden astian kaasun paineen eri lämpötiloissa. Kuva näyttää kaasun paineen ja lämpötilan. Kaasun A astian tilavuus on $V={{v}}\\,\\text{l}$.",
    "kysymys": "Kuinka suuri on kaasun A ainemäärä? Anna vastaus mooleina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** $V={{v}}\\,\\text{l}$. Kuvasta: kaasun A piste $(400\\,\\text{K};\\,100\\,\\text{kPa})$. Kysytään $n$.",
@@ -17,7 +17,7 @@
    "kuva_alt": "Kuvaaja: kahden kaasun paine ja lämpötila. Kaasun A suora menee pisteiden (200 kelviniä, 50 kilopascalia) ja (400 kelviniä, 100 kilopascalia) läpi. Kaasun B suora menee pisteiden (200 kelviniä, 30 kilopascalia) ja (400 kelviniä, 60 kilopascalia) läpi."
   },
   "n-b": {
-   "tilanne": "Kuvassa on kaksi suljettua, jäykkää astiaa. Kuva näyttää kaasun paineen ja lämpötilan. Kaasun B astian tilavuus on $V={{v}}\\,\\text{l}$.",
+   "tilanne": "Kuva näyttää kahden astian kaasun paineen eri lämpötiloissa. Kuva näyttää kaasun paineen ja lämpötilan. Kaasun B astian tilavuus on $V={{v}}\\,\\text{l}$.",
    "kysymys": "Kuinka suuri on kaasun B ainemäärä? Anna vastaus mooleina.",
    "ratkaisu": [
     "**Annettu ja kysytty.** $V={{v}}\\,\\text{l}$. Kuvasta: kaasun B piste $(400\\,\\text{K};\\,60\\,\\text{kPa})$. Kysytään $n$.",
@@ -51,7 +51,7 @@
  },
  "virheet": {
   "kelvin": "Kuvan lämpötilat ovat jo kelvineitä. Älä lisää niihin mitään.",
-  "kpa": "Paine on kilopascaleina. Muuta se pascaleiksi.",
+  "kpa": "Paine on kilopascaleina. Jos tilavuus on kuutiometreinä, muuta paine pascaleiksi.",
   "moolimassa": "Sait ainemäärän. Massa on ainemäärä kertaa moolimassa.",
   "celsius": "Kaavaan tarvitaan kelvinit, ei celsiusasteita."
  }

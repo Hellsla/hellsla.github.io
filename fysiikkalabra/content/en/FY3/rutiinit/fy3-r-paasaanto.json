@@ -6,7 +6,7 @@
    "tilanne": "Heat ${{q}}\\,\\text{kJ}$ is transferred to the gas in a cylinder. At the same time the gas expands as the graph shows.",
    "kysymys": "How much does the internal energy of the gas increase? Give the answer in kilojoules.",
    "ratkaisu": [
-    "**Given and asked.** Asked: $\\Delta U$ Given: $Q={{q}}\\,\\text{kJ}$. From the graph $p=250\\,\\text{kPa}$ and $\\Delta V=4.0\\,\\text{l}-1.0\\,\\text{l}=3.0\\,\\text{l}$",
+    "**Given and asked.** Asked: $\\Delta V=4.0\\,\\text{l}-1.0\\,\\text{l}=3.0\\,\\text{l}$. Given: from the graph $Q={{q}}\\,\\text{kJ}$ and $p=250\\,\\text{kPa}$, and also $\\Delta U$.",
     "**Principle.** The first law of thermodynamics: the change of internal energy is the heat into the gas plus the work done on the gas. Energy going in is positive, energy going out negative.",
     "**Equation.** $\\Delta U=Q+W$, where $W$ is the work done on the gas.",
     "**Conversions.** The work done by the gas is: $p\\Delta V=250\\,\\text{kPa}\\cdot 3.0\\,\\text{l}=750\\,\\text{J}$ So the work done on the gas is: $W=-0.750\\,\\text{kJ}$",
@@ -19,8 +19,8 @@
   "laajenee": {
    "tilanne": {
     "moottori": "Heat ${{q}}\\,\\text{kJ}$ is transferred to the gas in an engine cylinder. At the same time the gas expands and does work ${{w}}\\,\\text{kJ}$ on the surroundings.",
-    "ilmapallo": "Heat ${{q}}\\,\\text{kJ}$ is transferred to the gas in a balloon. At the same time the gas expands and does work ${{w}}\\,\\text{kJ}$ on the surroundings.",
-    "sylinteri": "Heat ${{q}}\\,\\text{kJ}$ is transferred to the gas in a cylinder closed by a piston. At the same time the gas expands and does work ${{w}}\\,\\text{kJ}$ on the surroundings."
+    "sylinteri": "Heat ${{q}}\\,\\text{kJ}$ is transferred to the gas in a cylinder closed by a piston. At the same time the gas expands and does work ${{w}}\\,\\text{kJ}$ on the surroundings.",
+    "hoyrykone": "Heat ${{q}}\\,\\text{kJ}$ is transferred to the steam in a steam engine cylinder. At the same time the gas expands and does work ${{w}}\\,\\text{kJ}$ on the surroundings."
    },
    "kysymys": "How much does the internal energy of the gas increase? Give the answer in kilojoules.",
    "ratkaisu": [
@@ -35,9 +35,9 @@
   },
   "puristus": {
    "tilanne": {
-    "pumppu": "A bicycle pump compresses gas: work ${{w}}\\,\\text{kJ}$ is done on the gas. At the same time the gas transfers heat ${{q}}\\,\\text{kJ}$ to the surroundings.",
     "sylinteri": "A cylinder closed by a piston compresses gas: work ${{w}}\\,\\text{kJ}$ is done on the gas. At the same time the gas transfers heat ${{q}}\\,\\text{kJ}$ to the surroundings.",
-    "kompressori": "A compressor cylinder compresses gas: work ${{w}}\\,\\text{kJ}$ is done on the gas. At the same time the gas transfers heat ${{q}}\\,\\text{kJ}$ to the surroundings."
+    "kompressori": "A compressor cylinder compresses gas: work ${{w}}\\,\\text{kJ}$ is done on the gas. At the same time the gas transfers heat ${{q}}\\,\\text{kJ}$ to the surroundings.",
+    "diesel": "A cylinder of a large ship diesel engine compresses gas: work ${{w}}\\,\\text{kJ}$ is done on the gas. At the same time the gas transfers heat ${{q}}\\,\\text{kJ}$ to the surroundings."
    },
    "kysymys": "How much does the internal energy of the gas increase? Give the answer in kilojoules.",
    "ratkaisu": [

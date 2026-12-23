@@ -16,7 +16,7 @@
     "**Conversions.** $p_0={{p0}}\\,\\text{kPa}$ is changed to pascals by multiplying by $1000$, and the result is given in kilopascals.",
     "**Substitution.** $p={{p0}}\\cdot10^{3}\\,\\text{Pa}+{{rho}}\\,\\text{kg/m}^3\\cdot 9.81\\,\\text{m/s}^2\\cdot {{h}}\\,\\text{m}$",
     "**Answer.** $p\\approx {{a}}\\,\\text{kPa}$ (three significant figures).",
-    "**Check.** The pressure is more than the air pressure on the surface and rises by about $10\\,\\text{kPa}$ per metre."
+    "**Check.** The pressure is more than the air pressure on the surface and rises by about $10$–$12\\,\\text{kPa}$ per metre."
    ]
   },
   "syvyys": {
@@ -40,6 +40,7 @@
  "virheet": {
   "ilman-p0": "You calculated only the pressure of the liquid. The air pressure already acts on the surface and belongs to the total pressure.",
   "muunnos": "You added a pressure in pascals to the air pressure in kilopascals. Change the pressures to the same unit before adding.",
-  "lisatty": "You added the air pressure to the total pressure. The gauge reading already contains it, so it is subtracted."
+  "lisatty": "You added the air pressure to the total pressure. The gauge reading already contains it, so it is subtracted.",
+  "koko-paine": "You used the total pressure as the pressure of the liquid. Subtract the air pressure first."
  }
 }

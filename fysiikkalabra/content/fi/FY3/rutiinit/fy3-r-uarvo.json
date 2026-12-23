@@ -11,7 +11,7 @@
    },
    "kysymys": "Kuinka suuri lämpöteho siirtyy rakenteen läpi ulos? Anna vastaus watteina.",
    "ratkaisu": [
-    "**Annettu ja kysytty.** Kysytty: lämpöteho $P$ Annettu: $A={{ala}}\\,\\text{m}^2$, sisällä ${{ts}}\\,{}^\\circ\\text{C}$, ulkona $-{{tu}}\\,{}^\\circ\\text{C}$ ja $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$",
+    "**Annettu ja kysytty.** Kysytty: lämpöteho $P$. Annettu: $A={{ala}}\\,\\text{m}^2$, sisällä ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona $-{{tu}}\\,{}^\\circ\\text{C}$. U-arvo on: $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$",
     "**Periaate.** U-arvo kertoo, kuinka suuri lämpöteho siirtyy neliömetriä ja yhden asteen lämpötilaeroa kohti.",
     "**Kaava.** $P=UA\\Delta T$.",
     "**Muunnokset.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tu}}\\,{}^\\circ\\text{C})=({{ts}}+{{tu}})\\,\\text{K}$",
