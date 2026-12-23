@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2031f045a64861c9
+CONTENT-HASH: f07b3a1c43f43552
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solutions.md fy2-s1 d): yhden virkkeen kappale biomassan osuudesta ("Biomassan osuus energiasta on vain noin 11 %"); liitä edelliseen kappaleeseen (kuten fi).
+- none
 
 ## Checked
-- Kierros 2, delta. Muutos on yksi virke s2 e) -mallivastauksessa. Kaappaukset vain fi:stä: avasin page-390-25 (s2 d) loppu ja e) alku, sama rakenne) ja luin fi-easy-lähteen kokonaan (tasks.json, solutions.md). Korjattu kohta ("Moninkertaisesti tarkoittaa tässä monta kertaa pienempi. Lähteiden ero ei siis vaikuta tuotantotapojen vertailuun…") on sujuva selkosuomi, fysiikka ennallaan, eikä muuta rivijakoa: s2 e) -kaavarivit ovat samat kuin fi:ssä, ei leikkautumista. Ei kuvia. fi-easy-sivua ei nähty renderöitynä: arvio lähteestä. Hash sama lopussa.
+- Own 390 px captures of preview/fi-easy/FY2-sovella.html (packet captures stale), all boxes open: the whole page in tiles on a contact image; task s1 a) question at full size (reworded sentence).
+- No figures; no clipping, overflow or KaTeX errors.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

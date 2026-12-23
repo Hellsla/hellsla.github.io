@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2f7540c135beade0
+CONTENT-HASH: 1afbbb3811a72e38
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Recomputed in one script: loss arrow widths 0,1 / 4 / 25 / 50 px of a 100 px input, delivered + loss = input in each (lamp_flow: Ta = eta H, Th = (1 - eta) H); captions' fractions 1/1000, 1/25, 1/4, 1/2 match.
-- Screenshots fig-2 to fig-5: each option's loss arrow matches its option text; the correct option (about 4 %) shows a thin but visible loss arrow, consistent with the lesson's to-scale Sankey figure (96 / 4 %).
-- The 0,1 % arrow renders as an outline plus a fixed-size arrowhead; the caption says it is almost invisibly thin, so no wrong picture (C).
-- Pipe options (fig-12 to fig-15): thin-insulation pipe has the long arrows in the correct option, the reverse, equal and none in the distractors; arrows point outward from hot water through steel and insulation, matching every option text and feedback.
-- No option text, correct flag or feedback changed; exactly one correct option in each task; figures add no verdict.
-- Grid loss 4 % of about 80 TWh is about 3 TWh; district loss 100 - 91 = 9 %, as in the feedback.
+- Loss question: the new key (the loss heats the conductors and the surrounding air) is right and agrees with its feedback and the summary; the three shortened distractors (disappears, is stored in the conductors, returns to the plant) are false and their feedback fits. Exactly one correct option.
+- Hint: punctuation only; 12,0 - 10,2 = 1,8 kWh and 1,8 : 12,0 = 15 %.
+- Figure opt-loss-4: the loss arrow is 0,04 of the input width, 1/25 as its description says.
+- Hash the same at the start and the end.
