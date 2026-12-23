@@ -208,8 +208,8 @@ def ketju():
     f = Fig("fy9en-ketju", 476, "Energiavirtakuvio mittakaavassa lauhdevoimalaitoksesta. Vasemmalta tulee polttoaineteho 500 MW "
             "leveänä harmaana kaistana. Ensimmäisessä vaiheessa, kattilassa, hyötysuhde on 0,90: kaistasta kääntyy alas oranssi "
             "häviökaista 50 MW, ja jäljelle jää 450 MW. Toisessa vaiheessa, höyrykierrossa, hyötysuhde on 0,45: alas kääntyy "
-            "leveä häviökaista 248 MW, ja jäljelle jää 203 MW. Kolmannessa vaiheessa, generaattorissa ja muuntajassa, "
-            "hyötysuhde on 0,98 ja häviö vain 4 MW. Oikealle lähtee vihreä sähkön kaista, 198 MW eli noin 40 prosenttia "
+            "leveä häviökaista 247,5 MW, ja jäljelle jää 202,5 MW. Kolmannessa vaiheessa, generaattorissa ja muuntajassa, "
+            "hyötysuhde on 0,98 ja häviö vain 4,0 MW. Oikealle lähtee vihreä sähkön kaista, 198,5 MW eli noin 40 prosenttia "
             "polttoainetehosta. Häviöt siirtyvät hukkalämpönä ympäristöön.", width=420, size=20)
     s = 0.36                                  # px per MW: 500 MW = 180 px
     top, x0, xend = 56, 8, 368
@@ -241,14 +241,15 @@ def ketju():
         f.tex(b, 20, rf"\eta_{k} = {fi(e, 2)}", "middle", INK)
     f.tex(53, top + 100, r"500\,\text{MW}", "middle")
     f.tex(148, top + 100, r"450\,\text{MW}", "middle")
-    f.tex(248, top + 36, r"203\,\text{MW}", "middle")
+    f.tex(248, top + 36, r"202{,}5\,\text{MW}", "middle")
     # the electricity's power and name under its arrow, right of the 4 MW ribbon (size 18 keeps 'electricity' clear of it)
-    f.tex(406, top + hs[3] + 32, r"198\,\text{MW}", "end", GOOD, size=18)
+    f.tex(406, top + hs[3] + 32, r"198{,}5\,\text{MW}", "end", GOOD, size=18)
     f.tex(406, top + hs[3] + 60, r"\text{sähkö}", "end", GOOD, size=18)
     for i, (xm, L) in enumerate(zip(centres, LOSSES)):
-        if i < 2: f.tex(xm, yend + 36, rf"{round(L):d}\,\text{{MW}}", "middle", INK)
+        if i < 2: f.tex(xm, yend + 36, rf"{fi(L, 1) if i == 1 else round(L)}\,\text{{MW}}", "middle", INK)
+    # one decimal so that each stage adds up as shown: 450 = 202,5 + 247,5 and 202,5 = 198,5 + 4,0 (B 616)
     # the 4 MW loss is beside its own arrowhead, clear of the 248 MW under the wide ribbon
-    f.tex(centres[2] + 16, yend + 4, rf"{round(LOSSES[2]):d}\,\text{{MW}}", "start", INK)
+    f.tex(centres[2] + 16, yend + 4, r"4{,}0\,\text{MW}", "start", INK)
     f.tex(8, yend + 36, r"\text{häviöt:}", "start", MUTED)
     f.line(8, yend + 62, 412, yend + 62, RULE_LIGHT, 1.5)
     for j, (k, name) in enumerate(((1, "kattila"), (2, "höyrykierto"), (3, "generaattori ja muuntaja"))):
