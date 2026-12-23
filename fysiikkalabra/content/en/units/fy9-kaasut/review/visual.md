@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 37da3d547b99f700
+CONTENT-HASH: 78eb69d58be2bfbb
 
-Delta review of s5 b model answer, 'Key idea' naming in the predict feedback; the rest not re-judged.
+Delta review (23.12.2026) of the suction-pad force diagram (s6 a) and its description, the pressure icon of the recognition chart, pumppu and s3 wording; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-- [Minor] sovella/solutions.md line 385 (s5 b, warm air; s5b-*-360) — the last relation $3{,}28\,\text{g} : 0{,}1232\,\text{mol} \approx 27\,\text{g/mol}$ is auto-shrunk on a phone (legible) — break it: 'the result would be $3.28\,\text{g} : 0.1232\,\text{mol}$, which is about $27\,\text{g/mol}$.'
+None.
+
 ## Checked
-- s5b-en-360, key-en-360: values and units legible, no overflow.
+- 360 px captures, theory card, s6-4 and s6-5 captures (diagram, label "pad"), s3, pumppu ("to 0.40 times the original"), manta.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

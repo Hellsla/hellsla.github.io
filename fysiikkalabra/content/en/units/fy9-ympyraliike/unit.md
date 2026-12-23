@@ -457,7 +457,7 @@ The opening question is solved in the same way. Only the gravitational force of 
   <foreignObject x="416" y="414.5" width="103" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:26px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$r \approx 6.6\,R$</span></div></foreignObject>
   <foreignObject x="208" y="10.5" width="184" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px">$T = 23\,\text{h}\;56\,\text{min}$</div></foreignObject>
   <foreignObject x="147.5" y="564.5" width="305" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#6b7480">$\text{orbit radius } r \approx 42\,200\,\text{km}$</div></foreignObject>
-  <foreignObject x="192" y="484" width="216" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px;color:#6b7480">$\text{seen from the North Pole}$</div></foreignObject>
+  <foreignObject x="166" y="484" width="268" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:20px;color:#6b7480">$\text{seen from above the North Pole}$</div></foreignObject>
 </svg>
 
 ## Formula: Equilibrium, circular motion and gravitation

@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 97024b7e8bc1482a
+CONTENT-HASH: a1b0d3b05ebafeb1
+
+Delta review (23.12.2026) of the battery circuit figure (unbroken series circuit) and the s2 b detail (1.387 h); the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,4 +10,7 @@ None.
 None.
 
 ## Checked
-Built fy9-tasavirta; opened all 90 hints on the Tehtävät cards at 360, 390 and 1280 px (script: no horizontal overflow, no hint element or formula beyond the viewport or its box). Screenshots of a Tehtävät card at 360 and 1280 px viewed (fi 360, en 1280): closed/open hint rows, boxes and formulas (R = ρ l/A, I = P/U, units) intact and readable. s4 a hint 3 is now short and fits without clipping. Language of the changed hints reads naturally.
+- 360 px captures, theory card with the circuit at 360 px (source, R_s, U arrow and terminals clear, no gap or overlap), s2 with model answer opened.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

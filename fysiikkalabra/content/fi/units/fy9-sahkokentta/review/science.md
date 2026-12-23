@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 48cae6bb815d65a9
+CONTENT-HASH: 7341f7d08558c33d
 
-Delta review: the hints on the 30 written parts of sovella/tasks.json (s1–s8), against each part's criteria, model solution and answer.
+Delta review of the plate figure and s3 (the capacitance graph and its reading points); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-1. s7 b, hint 2 (fi): the hint writes $F_E = QE$, the rubric $F = qE$. Same physics; optional replacement for one symbol set: "Sähköinen voima on $F = qE$ ja Newtonin toinen laki $F = ma$. Alfahiukkasen varaus on $q = 2e$."
+None.
 
 ## Checked
-- Every hint's model, symbols and sign conventions agree with the rubric: s1 ($\tan\alpha = F_\text{s}/mg$, $\sin\alpha = \tfrac{r/2}{L}$, small-angle $r^3 = \tfrac12 r_0^3$ route), s2 (charge conserved after disconnection, $C' = \varepsilon_\text{r}C$), s3 ($C$ vs $1/d$, intercept = stray capacitance), s4 (step voltage, $12\,\text{kV}$ to earth, not $20\,\text{kV}$), s5 ($P = UI$ at one load, $\eta = P/GA$), s6 ($eU = \tfrac12 mv^2$, $I = Ne$, $F = \dot m v$, $F = 2P/v$), s7 (field toward decreasing $V$, zero-level shift), s8 (series, $U_\text{D} \approx 2{,}2\,\text{V}$, round $R_\text{min}$ up).
-- Recomputed every number a hint states: $0{,}50\,\text{g} = 5{,}0\cdot10^{-4}\,\text{kg}$; $1\,\text{pF·mm} = 10^{-15}\,\text{F·m}$; $A = 0{,}0400\,\text{m}^2$; $5\,\text{cm} = 5\cdot10^{-5}\,\text{km}$; $60\,\text{cm}^2 = 0{,}0060\,\text{m}^2$; $30\cdot24\cdot3600\,\text{s}$; xenon $5{,}64\,\text{kg}$ < 1 % of $650\,\text{kg}$ (supports s6 c hint 3); $\tfrac12\dot m v^2 = UI = 1{,}76\,\text{kW}$ (s6 d); $0{,}030\,\text{A}$. All correct.
-- No hint states a part's final answer.
-- LaTeX for numbers with units, decimal commas.
+- Least squares: k = 353.7 pF·mm, b = 22.2 pF; the line gives 163.7 at 0.40 and 340.6 at 0.90 1/mm, so the points 164 and 341 are on it and are not measured points.
+- k = 177/0.50 = 354.0 pF·mm; ε₀ = 8.85·10⁻¹² F/m, 0.05 % from 8.854; b = 164 − 141.6 = 22.4 pF. Solution, criteria, tasks.json, answers.py, graph and description agree; no old reading point is left in the texts.
+- Field of c: 8.85, 8.9 and 8.8 accepted; 8.4 and 9.4 rejected.
+- Plates: field from + to −; force on the proton along the field, on the electron against it, equally long, now starting at the particle's edge.
+- The Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).

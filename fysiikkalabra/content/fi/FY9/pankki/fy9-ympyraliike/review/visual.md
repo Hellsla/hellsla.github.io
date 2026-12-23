@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cd1d1d962b23b5aa
+CONTENT-HASH: e2cca324c1d7d9d7
 
-Delta review of the bank reasonableness line 'about $40\,\%$ of g' (fi, en, fi-easy); the rest not re-judged.
+Delta review (23.12.2026) of p-11: new task figure fy5-5/kuvaaja-q and the conclusion sentence (three languages); the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-- [Minor] p-1 (earlier, still open) — $\text{Nm}$; write $\text{N}\cdot\text{m}$.
-- [Minor] p-18 (earlier, still open) — $g = \gamma M / r^2$ with a slash; use $\dfrac{\gamma M}{r^2}$.
-- [Minor] fi p-26 (earlier, still open) — 'Kaksi laatikkoa, joilla on ... ja kitka estää liukumisen' is clumsy; make two sentences.
+None.
+
 ## Checked
-- p8-fi/en/easy-360 (opened solution): LaTeX percent, wrapping, decimal comma/point, parity. No clipping.
+- The bank page is not built in preview/, so this was judged from the changed strings (fi, en, fi-easy) rendered with KaTeX and site.css at 360 px, not from a page capture. Figure rendered from figures.py: one point marked, other values and the doubling rule gone, axes with units, labels free; en and fi-easy figures.json carry the new description. Conclusion sentence natural in all three.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

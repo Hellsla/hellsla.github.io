@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd5cfbeeca7fc22
-Delta review of the changed text under B 312; the rest not re-judged.
+CONTENT-HASH: f47ee82c2fba2510
+
+Delta review of the reasonableness check of s9 b and the question of s10 c; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- s9 b: the range 12–16 degrees per kilometre could not be checked at its source: gtk.fi is not reachable from this session. The magnitude is plausible and no answer depends on it.
 
 ## Checked
-- Time plan 25 + 60 + 4·35 + 2·55 + 25 = 360 min; the same numbers are in the unit.md plan bullets, the plan figure's aria-label, figures.json (key and translation) and teacher.md. A grep finds no "15 min" or "160 min" left in the unit.
-- Figure geometry at 560 px per 360 min: Part I 60 min = 93.5 px, Part II 140 min = 218 px, and the dividers are at 35 min intervals. The figure is to scale.
-- teacher.md 75-minute sessions: 25 + 8·6 = 73 min and 55 + 2·6 = 67 min, both at most 75 min. Part I has 10 items at 6 min each. The closing advice ("kuusi minuuttia kuhunkin") agrees.
-- The new Rakenne sentence (the real exam has seven Part II problems and the student picks four; this one has eight) agrees with the table and with the Finnish unit.
-- All numbers agree with the Finnish unit.
+- s9 b: least squares 17.1 °C/km; the read points give 51.3/3.0 = 17.1. It is above 16, so "slightly larger, the same order of magnitude" is right, and it no longer claims to be inside the range.
+- s10 c: 0.0324/1.578 = 0.0205 kg = 20.5 g ≈ 21 g. The question now asks grams, as the answer field, the solution and the criterion do; 61 g / 3 ≈ 20 g.
+- The plain Finnish text has the same changed numbers as the other two languages (answers and tolerances compared by script).

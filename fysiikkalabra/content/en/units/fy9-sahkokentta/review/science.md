@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8e64e6c3a1c418
+CONTENT-HASH: 165e9a5682bc83b1
 
-Delta review: the hints on the 30 written parts of sovella/tasks.json (s1–s8), against the rubric, model solution and answers.
+Delta review of the plate figure and s3 (the capacitance graph and its reading points); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-1. s7 b, hint 2 (en): $F_E = QE$, $Q = 2e$ where the rubric writes $F = qE$; optional: "The electric force is $F = qE$ ... The charge of the alpha particle is $q = 2e$."
+None.
 
 ## Checked
-- Each hint says the same physics as fi, with the rubric's model, symbols and sign conventions (s1 small-angle ratio route, s2 constant $Q$ after disconnection, s3 linearisation in $1/d$ with intercept, s4 $12\,\text{kV}$ to earth, s5 simultaneous $U$ and $I$, s6 $F = 2P/v$, s7 zero-level shift, s8 rounding $R_\text{min}$ up).
-- Numbers recomputed: $5.0\cdot10^{-4}\,\text{kg}$, $3.00\cdot10^{-3}\,\text{m}$, $1\,\text{pF·mm} = 10^{-15}\,\text{F·m}$, $0.0400\,\text{m}^2$, $5\cdot10^{-5}\,\text{km}$, $0.0060\,\text{m}^2$, $30\cdot24\cdot3600\,\text{s}$, $0.030\,\text{A}$: all correct.
-- No hint gives a final answer; decimal points; LaTeX.
+- Least squares: k = 353.7 pF·mm, b = 22.2 pF; the line gives 163.7 at 0.40 and 340.6 at 0.90 1/mm, so the points 164 and 341 are on it and are not measured points.
+- k = 177/0.50 = 354.0 pF·mm; ε₀ = 8.85·10⁻¹² F/m, 0.05 % from 8.854; b = 164 − 141.6 = 22.4 pF. Solution, criteria, tasks.json, answers.py, graph and description agree; no old reading point is left in the texts.
+- Field of c: 8.85, 8.9 and 8.8 accepted; 8.4 and 9.4 rejected.
+- Plates: field from + to −; force on the proton along the field, on the electron against it, equally long, now starting at the particle's edge.
+- The English text has the same changed numbers as the other two languages (answers and tolerances compared by script).

@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 48cae6bb815d65a9
+CONTENT-HASH: 7341f7d08558c33d
 
-Checked: Tehtävät cards (task 1, hints closed and open) at 390 and 1280 px, fi, fi-easy and en; no horizontal overflow, no clipped formulas in ol.parts; open hint boxes readable, formulas (fractions, units, \cdot) typeset cleanly; language and typography of the new texts read through.
+Delta review (23.12.2026) of the plates figure (force arrows start at the charges), the C vs 1/d graph with reading points (0.40; 164) and (0.90; 341), its description and s3 numbers; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-1. All parts, 390 px: the three closed hints stack on three rows (the labels do not fit one row at that width); at 1280 px two fit on the first row and the third wraps. Harmless; optional: shorten the labels on narrow screens. (Shared: templates/site.css ol.parts>li>.hints.)
+None.
+
+## Checked
+- 360 px captures, theory card (plates figure at reading size), s3 with both graphs: circled points clear of the data, 22 pF and k labels not clipped; new numbers consistent in text and graph.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

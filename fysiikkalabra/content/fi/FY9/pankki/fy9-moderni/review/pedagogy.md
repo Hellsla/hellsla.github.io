@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5bf39d7196130bed
+CONTENT-HASH: 2313bd04127e86ae
+
+Delta review of the 23.12.2026 bank text and figure changes (fi, en, fi-easy); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- p-20 (approved wording): giving "slope = h/e" leaves only h = ek to the student. A later version could give the model eU_k ≈ hf and let the student infer the slope.
+None.
 
-Delta 2026-12-23 (S1/F1). Tarkistettu p-26:n vaihtoehdon "Noin 0,9 MeV" palaute (git diff origin/main), muu pankki ennallaan. Virke on ymmärrettävä, "kasvu" viittaa selvästi nukleonia kohti laskettuun kasvuun, ja palaute ohjaa seuraavaan vaiheeseen (kerro nukleonien lukumäärällä) samalla tasolla kuin muut palautteet. Sisältö vastaa fi-easy- ja en-versioita. Polish: en-version "the energy must be multiplied by all of them" on kömpelö (parempi: "the increase must be multiplied by the number of nucleons"). Ei Blocking-löydöksiä.
+## Checked
+- "higher-energy peak" (fi: Korkeaenergisempi) in all three languages: says which peak is meant, instead of the taller one.

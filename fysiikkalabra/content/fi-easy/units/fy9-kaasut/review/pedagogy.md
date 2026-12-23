@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: d77cf5032cec3a7c
+CONTENT-HASH: 93f9548f504255ff
 
-Delta review of sovella solution's warm-air estimate, inquiry 'Key idea' section name (en), sentence order in the hydrostatic pressure text (fi-easy); the rest not re-judged.
+Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi-easy fy9-kaasut; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
 None.
+
 ## Checked
-The warm-air estimate is now traceable step by step (both amounts, difference, molar mass; 0.1852 - 0.0620 = 0.1232 mol, 27 g/mol) and the direction of the error is unchanged. 'Key idea' matches the en section heading. In fi-easy 'Se' and 'siihen' now clearly refer to hydrostatic pressure.
-Round 4: s5 b warm-air estimate now gives p_2 = 311 kPa in words (air pressure plus the 210 kPa gauge reading) and n_2 = p_2V/(RT_2); it matches the notation of part a, every value is traceable (0.1852 - 0.0620 = 0.1232 mol, 27 g/mol) and no step is missing.
+- s3 b figure description: the pressure-difference force pushes from below, tip on the pane; a reader without the figure gets the same data.
+- pumppu: "0,40 times the original" is clear (capture, fi).
+- manta: -448800 J triggers the unit-conversion feedback, which names the mistake (run in the fi preview).
+- s6: "about four times" wording (text diff).
+- fi-easy text read in the word diff; numbers' correctness is the science role's.

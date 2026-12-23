@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a366ee56ba19ade4
+CONTENT-HASH: 6f99ef84c2353f14
 
-Delta review of the changed text under B 312; the rest not re-judged.
+Delta review of the reasonableness check of s9 b and the question of s10 c; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-None.
+- s9 b: the range 12–16 degrees per kilometre could not be checked at its source: gtk.fi is not reachable from this session. The magnitude is plausible and no answer depends on it.
+
 ## Checked
-- Time plan 25 + 60 + 4·35 + 2·55 + 25 = 360 min in the unit.md bullets, the plan figure (aria-label, labels 25/60/140/110/25) and teacher.md; same numbers as fi. Figure geometry at 560 px per 360 min: edges 39, 152.5, 370 px; Part II dividers 206.5, 261, 315.5 px. Part I 60/10 = 6 min per item.
-- teacher.md 75-minute lessons: 25 + 8·6 = 73 min and 55 + 2·6 = 67 min, both at most 75 min.
-- New Rakenne sentence (real exam Part II has seven problems, choose four; this one has eight) has the same meaning as fi and agrees with the table.
-- The translation carries the same numbers and meaning as fi.
-- Plan figure aria-label (unit.md line 335) rechecked: 25, 60, 140 (4 x 35), 110 (2 x 55), 25 min; 25+60+140+110+25 = 360 min = 6 h, matching the bullets.
+- Round 2, s10 c: "how many grams of the spring's own mass move, in effect, together with the mass" is right: the whole spring moves, but it counts as an effective mass m_j = 20.5 g added to the mass. It asks what the answer field (g), the solution and the criteria give.
+- s9 b: least squares 17.1 °C/km; the read points give 51.3/3.0 = 17.1. It is above 16, so "slightly larger, the same order of magnitude" is right, and it no longer claims to be inside the range.
+- s10 c: 0.0324/1.578 = 0.0205 kg = 20.5 g ≈ 21 g. The question now asks grams, as the answer field, the solution and the criterion do; 61 g / 3 ≈ 20 g.
+- The English text has the same changed numbers as the other two languages (answers and tolerances compared by script).

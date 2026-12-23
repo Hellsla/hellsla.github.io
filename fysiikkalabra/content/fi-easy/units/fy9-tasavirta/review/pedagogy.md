@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 97024b7e8bc1482a
+CONTENT-HASH: a1b0d3b05ebafeb1
 
-Round 2 delta review, hints only. Ladder checked across all long tasks: hint 1 a guiding question, hint 2 the relation, hint 3 an intermediate step or a reasoning prompt.
+Delta review of the recalculation fixes and figure corrections of 23.12.2026 (change since claude/loppuluku-fy9-2-korjaukset), fi-easy fy9-tasavirta; the rest not re-judged.
 
-Blocking: none.
+## Blocking
+None.
 
-Polish: none required.
+## Polish
+None.
 
-Checked:
-1. s2 c h3: terminal voltage now given as emf plus R_s I; no final value stated, work remains.
-2. s3 a/b/c h3 and s6 a h2, s7 b h2: shortened to questions; the evaluation and design parts guide the reasoning without dictating the conclusion; the rubric points are not free.
-3. s5 b h3: area conversion generalised to 1 mm^2; the answer is not given.
-4. fi-easy s3 b h1, c h1: shorter sentences, short-circuit and slope explained.
-5. All three languages say the same physics.
+## Checked
+- s2 b: 1,387 h makes the shown product reproduce 27,7 km.
+- fi-easy text read in the word diff; numbers' correctness is the science role's.

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9731f3837d290bba
+CONTENT-HASH: 9892f14573382730
+
+Delta review (23.12.2026) of the plates figure (force arrows start at the charges), the C vs 1/d graph with reading points (0.40; 164) and (0.90; 341), its description and s3 numbers; the rest not re-judged.
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] Sovella solution s1, "Sijoitus" — mixed precision (7,19 / 43,14 · 10^-6 N) before rounding to 36 µN — keep one number of figures in intermediate rows.
-- [Minor] fy9-sahkokentta-s1-fbd — body drawn as a square while the situation sketch shows a sphere — draw a small circle.
-- [Minor] "Mikä vaihe oli sinusta vaikein?" chips — "Kuvaaja" offered for tasks with no graph — for science/pedagogy: template matter, not this unit.
+None.
 
 ## Checked
-- Round 2 full review, brief: contact sheets 1–4 opened (#1–#48): opening, key concepts at 390 px (the changed "potentiaali" phrase fits, no clipping), Pohdinta, Ennusta, Tutki graph, Teoria, figures (kartta, kipina, levyt, etuvastus), Esimerkit, Sovella solutions, Tehtävät, Testaa ja arvioi, teacher page.
-- No overflow, clipped formulas or layout regressions seen; layout unchanged since round 1.
+- 360 px captures, theory card (plates), s3 with graphs and new numbers; "samoin 8,8" is clear.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

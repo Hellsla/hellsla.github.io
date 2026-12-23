@@ -1506,7 +1506,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "The line does not pass through the origin. Explain the reason for this, and determine from the graph how many grams of the spring's own mass oscillate as if they moved with the mass.",
+          "text": "The line does not pass through the origin. Explain the reason for this, and determine from the graph how many grams of the spring's own mass move, in effect, together with the mass.",
           "answer": {
             "value": 20.5,
             "unit": "g",
