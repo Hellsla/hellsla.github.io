@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 173a60e96e09d058
+CONTENT-HASH: 9de681a722747ec3
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Task texts begin naturally without the prefix (capital letter correct, sentence grammatical); the task still states what the table or data is and no task now names its method; levels and answers unchanged.
-- Delta limited to removing the prefix "Esimerkkiaineisto: "; no number, symbol, data or question changed.
+- Delta: fy8-7-L3-01 key 1,855, its Vastaus step and answers.py.
+- The task asks "vähintään"; the solution explains why the limit 1,81 J is rounded up to 1,9 J.
+- With the shown step 0,1 J the check (virhe.js) accepts 1,806 and 1,9 J; 1,8 J gives "Lähellä", not correct.
+- The existing all-ions mistake (3,612 J) still fits the new key.
+- Finnish of the new sentences.
+- No capture opened: text change only.

@@ -145,7 +145,7 @@ def sovitus(fit=True):
               yticks=[0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5], xlabel=r"f\ (10^{14}\,\text{Hz})", ylabel=r"U_\text{k}\ (\text{V})",
               yfmt=lambda v: fi(v, 1))
     if fit:
-        ax.line([(0.4, k * 0.4 + b), (4.3, k * 4.3 + b)], INK, 2, "7 6")
+        ax.line([(0, b), (4.3, k * 4.3 + b)], INK, 2, "7 6")
         ax.line([(4.3, k * 4.3 + b), (7.9, k * 7.9 + b)], INK, 3)
         ya, yb = k * 5.0 + b, k * 7.0 + b
         f.line(ax.X(5), ax.Y(ya), ax.X(7), ax.Y(ya), MUTED, 1.5, "6 5")

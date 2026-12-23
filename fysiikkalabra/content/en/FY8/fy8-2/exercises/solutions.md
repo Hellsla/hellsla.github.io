@@ -341,7 +341,7 @@ However, the atom absorbs only photons whose energy is exactly the difference be
 
 The sixth line is the transition $E_1 \to 0$, that is, the energy $E_1$, so it is not among the measured ones.
 
-The pairs $E_1$ and $E_3 - E_1$, and $E_2$ and $E_3 - E_2$, each have the sum $E_3$; because $E_1$ is missing, its pair $E_3 - E_1$ has been measured without its pair, and the other pair has been measured completely.
+The pairs $E_1$ and $E_3 - E_1$, and $E_2$ and $E_3 - E_2$, each have the sum $E_3$; because $E_1$ is missing, its partner $E_3 - E_1$ has been measured without it, and the other pair has been measured completely.
 **Formula:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\
 E &= \frac{hc}{\lambda} \\
@@ -364,7 +364,7 @@ The gaps $1.10\,\text{eV}$, $1.30\,\text{eV}$ and $1.50\,\text{eV}$ add up to $3
 
 ## fy8-2-L3-05
 **Given:** absorbed light $\lambda_\text{abs}$ and fluorescent light $\lambda_\text{fl}$: A $365\,\text{nm}$ and $450\,\text{nm}$, B $405\,\text{nm}$ and $520\,\text{nm}$, C $450\,\text{nm}$ and $530\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
-**Find:** the share $p$ of the energy converted to internal energy of the energy of the absorbed photon, in per cent, the greatest of the three
+**Find:** the share $p$ of the absorbed photon's energy that is converted to internal energy, in per cent, the greatest of the three
 **Principle:** The dye absorbs a photon and emits one fluorescence photon. Energy is conserved, so the energy of the absorbed photon is the sum of the energy of the emitted photon and the energy $Q$ converted to internal energy. The fluorescence photon has a longer wavelength, so its energy is smaller.
 **Formula:** $$\begin{aligned} E &= hf \\
 c &= f\lambda \\

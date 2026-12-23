@@ -1,5 +1,5 @@
 ## fy8-16-L1-01
-**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 492{,}4\,\text{nm}$
+**Annettu:** $\text{H}\beta$-viivan aallonpituus laboratoriossa $\lambda_0 = 486{,}1\,\text{nm}$ ja galaksin spektrissä $\lambda = 511{,}0\,\text{nm}$
 
 **Kysytty:** punasiirtymä $z$. Se on pelkkä luku ilman yksikköä.
 
@@ -9,11 +9,11 @@
 
 **Muunnokset:** Niitä ei tarvita. Molemmat aallonpituudet ovat nanometreinä, ja yksikkö supistuu pois.
 
-**Sijoitus:** $z = \dfrac{492{,}4\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{6{,}3\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}01296$
+**Sijoitus:** $z = \dfrac{511{,}0\,\text{nm} - 486{,}1\,\text{nm}}{486{,}1\,\text{nm}} = \dfrac{24{,}9\,\text{nm}}{486{,}1\,\text{nm}} = 0{,}05122$
 
-**Vastaus:** $0{,}013$. Vastauksessa on kaksi merkitsevää numeroa, koska aallonpituuksien erotus $6{,}3\,\text{nm}$ on annettu kahdella merkitsevällä numerolla.
+**Vastaus:** $0{,}0512$. Vastauksessa on kolme merkitsevää numeroa, koska aallonpituuksien erotuksessa $24{,}9\,\text{nm}$ on kolme merkitsevää numeroa.
 
-**Järkevyys:** Viiva siirtyi noin $6\,\text{nm}$. Se on hieman yli prosentin aallonpituudesta, joten $z \approx 0{,}01$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
+**Järkevyys:** Viiva siirtyi noin $25\,\text{nm}$. Se on noin viisi prosenttia aallonpituudesta, joten $z \approx 0{,}05$ on oikeaa suuruusluokkaa. Punasiirtymä on positiivinen, koska viiva siirtyi pidempään aallonpituuteen.
 
 ## fy8-16-L1-02
 **Annettu:** punasiirtymä $z = 0{,}0250$ ja valon nopeus $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
@@ -255,7 +255,7 @@ $$
 **Järkevyys:** $Q > 0$, joten reaktio vapauttaa energiaa. Näin pitää olla fuusiossa sidosenergiakäyrän huipun vasemmalla puolella. Nukleonia kohti energiaa vapautuu $7{,}27\,\text{MeV} : 12 \approx 0{,}6\,\text{MeV}$. Se vastaa käyrän nousua helium-4:n arvosta $7{,}07\,\text{MeV}$ hiili-12:n arvoon $7{,}68\,\text{MeV}$.
 
 ## fy8-16-L3-03
-**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$, laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$, $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
+**Annettu:** galaksin viivat $447{,}2\,\text{nm}$, $500{,}9\,\text{nm}$ ja $676{,}2\,\text{nm}$, laboratorion viivat $434{,}0\,\text{nm}$, $486{,}1\,\text{nm}$ ja $656{,}3\,\text{nm}$, $H_0 = 70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja $c = 2{,}998 \cdot 10^{5}\,\text{km/s}$
 
 **Kysytty:** galaksin etäisyys $d$ megaparsekeina
 
@@ -275,9 +275,9 @@ $$
 
 **Muunnokset:** Niitä ei tarvita. Nanometrit ja kilometrit sekunnissa supistuvat pois.
 
-**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
+**Sijoitus:** $z = \dfrac{676{,}2\,\text{nm} - 656{,}3\,\text{nm}}{656{,}3\,\text{nm}} = \dfrac{19{,}9\,\text{nm}}{656{,}3\,\text{nm}} = 0{,}030322$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}030322 = 9090{,}5\,\text{km/s}$ ja $d = \dfrac{9090{,}5\,\text{km/s}}{70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129{,}9\,\text{Mpc}$
 
-**Vastaus:** $1{,}3 \cdot 10^{2}\,\text{Mpc}$. Vastauksessa on kaksi merkitsevää numeroa, koska Hubblen vakio $70\,\tfrac{\text{km/s}}{\text{Mpc}}$ on annettu kahdella merkitsevällä numerolla.
+**Vastaus:** $1{,}30 \cdot 10^{2}\,\text{Mpc}$. Vastauksessa on kolme merkitsevää numeroa, koska Hubblen vakiossa $70{,}0\,\tfrac{\text{km/s}}{\text{Mpc}}$ ja siirtymässä $19{,}9\,\text{nm}$ on kolme merkitsevää numeroa.
 
 **Järkevyys:** Siirtymät $13{,}2\,\text{nm}$, $14{,}8\,\text{nm}$ ja $19{,}9\,\text{nm}$ eivät ole yhtä suuria. Kukin niistä on kuitenkin $3{,}0\,\%$ viivan omasta aallonpituudesta, kuten punasiirtymässä pitää olla. Arvio: $$
 \begin{aligned}

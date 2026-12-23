@@ -111,7 +111,7 @@ $$. $\lambda = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.8796 \cdot 10
 **Answer:** $1.06\,\text{pm}$, three significant figures; more precisely $1.057\,\text{pm}$, four figures like the energy difference $1173.3\,\text{keV}$.
 **Reasonableness:** The measured gamma photon is $1173.2\,\text{keV}$, one of the two peaks of the gamma spectrum of cobalt-60; the difference of $0.1\,\text{keV}$ from the level difference $1173.3\,\text{keV}$ comes almost entirely from rounding of the levels (the exact level difference is $1173.24\,\text{keV}$), and the recoil of the nucleus takes only about $0.01\,\text{keV}$.
 
-The difference does not change the wavelength at three-figure precision. Its energy is a little smaller than the $1332.5\,\text{keV}$ of the other photon, so the wavelength is a little longer than its $0.931\,\text{pm}$, as it should be.
+The difference does not change the wavelength at three-figure precision. The energy of this photon is a little smaller than the $1332.5\,\text{keV}$ of the other photon, so the wavelength is a little longer than its $0.931\,\text{pm}$, as it should be.
 
 ## fy8-8-L2-02
 **Given:** the parent nucleus ${}^{214}_{83}\text{Bi}$; first beta minus decay, then alpha decay
@@ -125,7 +125,7 @@ The difference does not change the wavelength at three-figure precision. Its ene
 
 ## fy8-8-L2-03
 **Given:** the energy of the gamma photon $E_\gamma = 661.7\,\text{keV}$, the wavelength of green light $\lambda = 550\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{keV} = 1000\,\text{eV}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
-**Find:** the ratio of the energies, how many times $E_\gamma$ is the energy $E_\text{g}$ of a green photon
+**Find:** the ratio of the energies, how many times the energy $E_\text{g}$ of a green photon $E_\gamma$ is
 **Principle:** The energy of each photon depends only on its wavelength or frequency. The energy of the green photon is calculated from the wavelength, and the comparison is made with one division in the same unit.
 **Formula:** Photon energy $E_\text{g} = hf$ and the wave relation $c = f\lambda$, so: $$
 \begin{aligned}
@@ -199,7 +199,7 @@ $$). In beta decays the mass number is conserved, as it should be.
 **Given:** the calibration points (channel, energy): $(98;\ 59.54\,\text{keV})$, $(1104;\ 661.7\,\text{keV})$, $(1961;\ 1173.2\,\text{keV})$ and $(2227;\ 1332.5\,\text{keV})$; the channel of the unknown peak $1531$
 **Find:** the energy $E_\gamma$ of the unknown peak in kiloelectronvolts
 **Principle:** The channel number depends linearly on the energy of the photon, so the points lie on a straight line $E_\gamma = k \cdot K + b$, where $K$ is the channel number. The measurements have small random variation, so the line is fitted to all the points instead of joining only two points.
-**Reading the graph:** Draw the channel number $K$ on the horizontal axis from $0 \dots 2500$ and the energy $E_\gamma$ on the vertical axis from $0 \dots 1500\,\text{keV}$. The four points lie almost on a straight line, and the line passes close to the origin: the points deviate from the line by less than $1\,\text{keV}$.
+**Reading the graph:** Draw the channel number $K$ on the horizontal axis over the range $0 \dots 2500$ and the energy $E_\gamma$ on the vertical axis over the range $0 \dots 1500\,\text{keV}$. The four points lie almost on a straight line, and the line passes close to the origin: the points deviate from the line by less than $1\,\text{keV}$.
 
 The slope of the line is about $0.598\,\text{keV}$ per channel, and it crosses the vertical axis near $1.2\,\text{keV}$. From channel $1531$ a vertical line is raised to the straight line and the energy is read from the vertical axis.
 
@@ -217,19 +217,19 @@ Justification: the fitted line uses all the measurements and evens out the rando
 
 ## fy8-8-L2-08
 **Asked:** which of the student's four decay equations is wrong.
-**Principle:** In a decay equation the mass number, that is, the sum of the superscripts, and the atomic number, that is, the sum of the subscripts, are conserved.
+**Principle:** In a decay equation the mass number, that is, the sum of the superscripts, and the charge number, that is, the sum of the subscripts, are conserved.
 
 In alpha decay $A$ decreases by four and $Z$ by two, in beta minus decay a neutron turns into a proton and $Z$ increases by one, and in beta plus decay a proton turns into a neutron and $Z$ decreases by one. In gamma decay $A$ and $Z$ stay the same.
 
-**Model answer:** Let us check the mass numbers and the atomic numbers of each line.
+**Model answer:** Let us check the mass numbers and the charge numbers of each line.
 
 Line 1 is correct: $210 = 206 + 4$ and $84 = 82 + 2$.
 
 Line 2 is correct: $11 = 11 + 0$ and $6 = 5 + 1$. When a positron leaves, the atomic number decreases by one.
 
-Line 3 is wrong. The mass number is conserved, $131 = 131 + 0$, but the atomic number is not:
+Line 3 is wrong. The mass number is conserved, $131 = 131 + 0$, but the charge number is not:
 
-$52 + (-1) = 51$, that is, the atomic number is not $53$.
+$52 + (-1) = 51$, that is, the charge number is not $53$.
 
 In beta minus decay the atomic number increases by one, $Z' = 53 + 1 = 54$, so the daughter nucleus is xenon. The correct equation is ${}^{131}_{53}\text{I} \to {}^{131}_{54}\text{Xe} + {}^{0}_{-1}\text{e} + \bar{\nu}$, in which $53 = 54 - 1$. The student has used the rule of beta plus decay, $Z - 1$.
 

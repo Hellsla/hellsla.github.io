@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 39f7d7b31a4f79c6
-SCOPE: delta md-paragraphs,numbers,typography,wording from e622704b652606af base 64d4935
+CONTENT-HASH: e7a23a0f54113109
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- exercises.json:386 (L3-04) — the stored key 372.6 with ±2 % accepts 365.1 to 380.1 THz, so a value 4 % above the limit also passes — acceptable, since the key is placed so that 365 THz fails; a one-sided check would be cleaner if the checker ever gets one.
 
 ## Checked
-- Diff parsed hunk by hunk: only Formula lines and paragraph breaks changed; no number dropped from a Formula line; answers.py, answers and tolerances untouched.
-- Formula blocks start from hf = E_u − E_l and c = fλ, then λ = hc/(E_u − E_l) symbolically (L2-01, L2-03, L3-02, L3-05, L1-07).
-- L2-02: E_n = E_2 + hc/λ with E_n = −13.6 eV/n² given as data, n = √(13.6 eV/(−E_n)): correct and inside the scope note.
-- L2-04: hf = E_ion + E_k, E_k = hc/λ − E_ion: correct.
-- L2-05: hf = E_n − E_2 gives f = E_ion/(4h) − (E_ion/h)(1/n²), slope k = −E_ion/h, E_ion = −hk: sign and form checked.
-- L3-04: hf_ion = 0 − E_m, f_ion = 13.6 eV/(m²h): correct.
-- Hash 39f7d7b31a4f79c6 at start and end.
+- The key of L3-04 changed from 366 to 372.6 during the review (commit 4cde7836f5); this report is for the later version.
+- L3-04 recomputed: 13.6 eV/9 gives 365.35 THz, rounded up to 366 THz because the question is a minimum. The check accepts 365.35 and 366 and does not accept 365. Text, solution and answers.py agree; the threshold is 821 nm.
+- L3-01: the line 3→1 is 102.57 nm, so the corrected 103 nm is right (102 was wrong); 122 nm and 656 nm agree.
+- All new `mistakes` values recomputed from the task texts (L1-02, L1-04, L1-05, L1-07, L2-01, L2-03, L2-04, L3-02, L3-03); each feedback names the error that gives its value.
+- L2-10 (new): v = 2.19·10⁶ m/s, 0.73 % of c; the wrong options come from 6.9·10⁴, 4.8·10¹² and 5.5·10¹⁵ m/s as their feedback says; exactly one option and one reason are right.
+- L2-02 and L3-01 are whole numbers, so `exact` is right.

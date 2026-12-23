@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f2a9c4e680e2ecd6
+CONTENT-HASH: 14fcacdf9dc35454
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] sovitustehtävä (`#sovitus`) — syöte 71,8 (sovitus ilman termiä $B$) saa yleisen palautteen "Melkein oikein. Tarkista pyöristys ja merkitsevät numerot", joka ohjaa väärään syyhyn; vihje 2 kertoo oikean syyn — for science: yhteisen Lähellä-kaistan asia, ei tämän tekstimuutoksen.
 
 ## Checked
-- Delta round 2: the diff is one sentence in inquiry.json simulaatio.calc. Read the new text: fluent Finnish, all symbols and the interval in inline LaTeX ($\Delta t$, $\lambda \Delta t$), no plain quantities, the glossary's terms kept. "oli se säilynyt kuinka kauan tahansa" is clear and says what the memorylessness means.
-- Opened sim-t50-390 and sim-1280: the simulation layout, the drawing and the KaTeX readout survived the change, nothing clipped. The calc box (Laskennan selitys) is collapsed in the captures; I judged it from source.
-- Everything else was passed in round 1 and is unchanged.
+- Own captures of the built fi-easy page at 390 and 1280 px: `#sovitus` with all three hints open (hint 2 is the changed text), solution open (390), check with 71,8 (390), Pohjatiedot open (changed Potenssit line).
+- Packet capture: stage-sovella-390-4.
+- No KaTeX errors in the captured parts, no page overflow (390, 1280).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

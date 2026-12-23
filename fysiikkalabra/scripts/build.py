@@ -624,13 +624,9 @@ def plain_tex(s):
 def texts(html):
     """{{t:site.footer}} in a template -> the text in the language being built (lang/<lang>.json)."""
     html = re.sub(r"\{\{t:([\w.]+)\}\}", lambda m: esc(T(m.group(1))), html)
-    if grading_file():   # Työkalut in every language's footers (teacher 2026-11-08)
-        html = html.replace('<a href="tietosuoja.html">', f'<a href="{TEACHER_PAGE}">{esc(T("site.tools"))}</a><a href="tietosuoja.html">', 1)
-        # Opettajalle in every page's header and phone menu (UI audit 2026-11-10, finding 15; teacher 2026-11-11): the classroom
-        # screen and the grading page were only behind the footer's small Työkalut link. The footer link stays.
-        link = f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a>'
-        html = re.sub(r'(<a class="nav-booklets" [^>]*>[^<]*</a>)', lambda m: m.group(1) + link.replace("<a ", '<a class="nav-teacher" ', 1), html, count=1)
-        html = re.sub(r'(<li><a href="vihkot\.html">[^<]*</a></li>)', lambda m: m.group(1) + f"<li>{link}</li>", html, count=1)
+    if grading_file():   # Opettajalle in every language's footers, before Sivustosta (menu plan 2026-12-23: the header and the menu hold
+        # only Moduulit, Näin opiskelet and Materiaalit; the footer's Työkalut link of 2026-11-08 led to the same page and is this one link now, teacher 2026-12-23)
+        html = html.replace(f'<a href="{ABOUT}">', f'<a href="{TEACHER_PAGE}">{esc(T("site.teacher_nav"))}</a><a href="{ABOUT}">', 1)
     return html
 
 
@@ -698,8 +694,9 @@ def search_box(lang, autofocus=False):
 
 
 def shortcuts(out):
-    """Pikalinkit (work queue 86.3): the four resource pages the language really has, in the brief's order."""
-    links = [(SIM_PAGE, T("simulaatiot.title")), (FORMULA_PAGE, T("haku.formulas")), (concept_cards.APP, T("haku.cards")), ("FY9.html", T("haku.yo"))]
+    """Pikalinkit (work queue 86.3): Simulaatiot and YO-kertaus, each when the language really has the page. Kaavat and
+    Käsitetakomo are in the menu's Materiaalit (teacher 2026-12-23, templates/page.html and lesson.html)."""
+    links = [(SIM_PAGE, T("simulaatiot.title")), ("FY9.html", T("haku.yo"))]
     items = "".join(f'<li><a href="{h}">{esc(n)}</a></li>' for h, n in links if h and (out / h).is_file())
     return f'<nav aria-label="{esc(T("haku.shortcuts"))}"><ul class="shortcuts">{items}</ul></nav>' if items else ""
 
@@ -711,11 +708,9 @@ PRIVACY = "tietosuoja.html"   # Tietosuoja (teacher 2026-11-04): no student data
 
 
 def front_chrome(html):
-    """The front page's own header and footer (teacher 2026-11-03): no Moduulit link in its header, as the front page is
-    the module list (teacher 2026-11-04), and Sivustosta after Vihkot (2026-11-04); its footer is only Ruukkilabra and
-    Tietosuoja like every page's (2026-11-04). Näin opiskelet is in every page's header (templates, teacher 2026-11-08)."""
+    """The front page's own header (teacher 2026-11-03): no Moduulit link in its header, as the front page is the module
+    list (teacher 2026-11-04). Sivustosta is in every page's footer (menu plan 2026-12-23; it was in this header 2026-11-04)."""
     html = re.sub(r'<a class="nav-modules" [^>]*>[^<]*</a>', "", html, count=1)
-    html = html.replace(f'{esc(T("site.booklets"))}</a>', f'{esc(T("site.booklets"))}</a><a class="nav-about" href="{ABOUT}">{esc(T("site.about"))}</a>', 1)   # Sivustosta in the header too (teacher 2026-11-04)
     return html
 
 
@@ -1076,7 +1071,7 @@ def link_languages():
                     items.append(f'<li><a class="lang" href="{href}" hreflang="{there("format.html_lang")}" lang="{there("format.html_lang")}"{described}>'
                                  f'{esc(there("format.language_name"))}</a>{note}</li>')
                 return (f'<details class="lang-menu"><summary><span class="visually-hidden">{esc(here("site.language"))}: </span>'
-                        f'<span class="lang-current">{esc(here("format.language_name"))}</span></summary>'
+                        f'<span class="lang-current"{" data-long" if len(here("format.language_name")) > 6 else ""}>{esc(here("format.language_name"))}</span></summary>'
                         f'<ul class="lang-list" aria-label="{esc(here("site.language_choose"))}">{"".join(items)}</ul></details>')
             html = re.sub(r"<!--fl-languages:([\w.-]+)-->", control, f.read_text())
             if lang != i18n.SOURCE:   # a link in the text to a page only the source language has (FY10's investigations from FY9): that page
@@ -2083,6 +2078,8 @@ for _page in SITE.rglob("*.html"):
     if 'class="prior-link"' in _new or 'class="prior-row"' in _new:   # check 12: a prior-knowledge link must lead to a built page
         _new, _w, _e = needs.fix_links(_new, _page.parent)
         for _m in _w: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
+        for _m in _e: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
+        _e = needs.fatal_errors(_e, _page.stem, only)
         if _e: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
     if tablefit.EN_ONLY in _new and "\u00ad" in _new:   # 71.5: a unit written in English never carries Finnish soft hyphens, in any site language
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")

@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 216bb159e1ef640d
+CONTENT-HASH: a1ce8f2e99d92909
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Sovella fy8-s3 'Yleisiä virheitä' (r = 5,0 and 6,0 cm, d ≈ 2,3 cm): for science: the rounded table values (5,0; 3,61) and (6,0; 4,10) give a zero crossing near d ≈ 2,4 cm, so check that 2,3 cm follows from the unrounded data. (English: same values, decimal point correct).
+- [Minor] solutions.md, "Also accepted" with the cobalt-60 remark — the part c item follows parts d and e — move it into part order.
 
 ## Checked
-- Round 2 (full packet, only two text edits since round 1): relied on round-1 captures for figures, top, theory, sim and exercises; hash re-run at the end, unchanged.
-- Read the edited rows in context in the source: fy8-s3 common-errors bullet (b): numbers and units correct, bracket reads clearly.
-- Layout of the surrounding list/solutions rows unaffected: plain list items, KaTeX numbers with thin-space units, decimal comma, no new figure or table.
+- Delta from my previous report (07c56171), at 360 and 1280 px of the English page, every box open: the opening with the new reasonableness sentence; task 1 model answer with the renamed subscripts g and r; the background rate R_b and its table.
+- The cobalt-60 accepted remark, the uranium sentence, the rewritten part c question on uncertainty and the "also 7.16" tick detail (360 px).
+- Subscripts render consistently, no clipping, scrollWidth equals viewport. Unchanged tasks and figures not reread.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 55c4330c3abe0bbd
-SCOPE: delta added-exercise from a6713c0322ee81f2 base 80871a5bf658
+CONTENT-HASH: 4f96494fb9705207
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] solutions.md, 10-14 (L2-05) Sijoitus — for science: uraani-238 shows $\Delta m = 1{,}934202\,\text{u}$, but the new table mass $238{,}050787\,\text{u}$ gives $1{,}934203\,\text{u}$ ($E_\text{B}$ and $\tfrac{E_\text{B}}{A}$ unchanged) — correct the last digit.
+- [Minor] 10-23 Järkevyys (unchanged text) — a boxed formula sits between "(" and ")." and breaks the sentence — keep the short product inline.
 
 ## Checked
-- Delta only: fy8-10-L2-10 (light bulb mass equivalent). Opened fy8-10-open-exercises-L2-1280-10 and -11 at 1280 px (task, choices with feedback, answer, full solution). Did not open a 360 px capture; the layout checks at 360 px are green in the packet.
-- Typography: units upright with thin space, decimal comma, aligned rows, fractions and exponents render cleanly, answer boxed, Järkevyys block separate. Finnish reads naturally and matches the set's other exercises. No figure in this exercise.
+- Own captures of the built fi page, tasks 10-14 (L2-05) and 10-23 (L3-04) with answer and solution open, at 390 and 1280 px (scratchpad vis-ex10/cols-fi-*).
+- Changed values (238,050787; 235,043928; 3,90300·10⁻²⁵; 0,186022) render in tables and equation rows; no KaTeX errors, page width 390/1280, tables and rows fit.
+- Delta only; other tasks not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

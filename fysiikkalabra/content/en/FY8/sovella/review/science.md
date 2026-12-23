@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 216bb159e1ef640d
+CONTENT-HASH: a1ce8f2e99d92909
 
 ## Blocking
+None.
 
 ## Polish
-- s3 b: the `graph_read` detail ("from the fitted line") and Hyväksytään myös (two distant data points, $1.27\,\text{cm}$) should say the same. Add the data-point route to the criterion.
-- Carried from earlier rounds: s2 c "hundreds of millions of kilograms" (the actual figure is $1.8 \cdot 10^{8}\,\text{kg}$); s3 d's $36\,\text{cm}$ is extrapolated.
+- solutions.md:362 and 398 (s3 c, carried) — Find still lists "the more uncertain point", and a common mistake concerns naming it, although the task no longer asks for it. Find also leaves out the other source of uncertainty and its effect, which the task now asks for.
+- s3 (carried) — the background is R_b here but R_bg in the example exam. One symbol for both would be clearer.
+- s3 b tick 4 detail (carried) — describes only the fitted line; the tick also accepts the ratio of two distant points.
 
 ## Checked
-- The hash was 216bb159e1ef640d at the start and at the end. Full review (round 2). The only content change since round 1 is the s3 Common mistakes line.
-- **The round-1 finding is fixed.** "the points $r = 5.0\,\text{cm}$ and $6.0\,\text{cm}$ give $d \approx 2.3\,\text{cm}$" is right. From the task data, $1/\sqrt{R} = 3.609$ and $4.101 \cdot 10^{-2}\,\sqrt{\text{min}}$ give $d = 2.34\,\text{cm}$, against the fitted $1.31\,\text{cm}$. It is the same pair as fi.
-- A script compared the numbers of tasks.json and solutions.md, task by task, with the Finnish version. They are identical. I recomputed the Finnish numbers from the task data with my own formulas in one script: s1 a–d, s2 a–e, s3 a–d (least squares and the solution's line), s4 a–d and s5 a–d. All of them agree with answers.py.
-- The physics is the same as in round 1:
-  - Transitions and lifetimes, and intensity as the number of photons.
-  - $Q$ from atomic masses, $P = AQ$, $A = \lambda N$, and the dose chain.
-  - $\sqrt{N}$ statistics, $d \to u$ by the weak interaction, and the moderator feedback at Oklo.
-  - Energy becomes internal energy.
-- Units, rounding reasons and the accepted methods are as in the Finnish set. The rubric totals 84 points (practice.py check OK).
+- Delta review: judged only the change since my last report (81080bb983a00078), the question text of s3 c. The diff shows no other change in tasks.json, solutions.md, answers.py or figures.py; the rest was judged in the earlier reviews.
+- The earlier blocking item is fixed. The task now asks for everything the three ticks require: the uncertainty of both net rates (tick 1), another source and how it affects the count rate (tick 2), and improvements for far and near points with reasons (tick 3, "Justify your answer").
+- The new text says the same as the Finnish one, as row 885 in docs/hyvaksynnat.md (branch origin/claude/b873-884-kirjaus, not on main yet) requires.
+- The model answer covers all of it: the distance error and its effect on the rate, longer counting with its effect on the relative variation, and a stand for the near points.
+- s3 c recomputed: net rates 3026 and 72 1/min; √94/71.6 = 13.5 % (13.9 % with the background's 2.1 1/min), so "about 14 %"; √3048/3026 = 1.8 %; 1 mm at 3.3 cm changes the rate by about 6 %; four times the counting time halves the relative variation.
+- Points are unchanged (3 in s3 c); practice.py check: OK, 84 points. The hash was the same at the start and the end.
