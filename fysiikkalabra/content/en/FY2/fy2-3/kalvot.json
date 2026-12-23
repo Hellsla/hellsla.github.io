@@ -385,7 +385,7 @@
      "p": "Power tells the rate, **energy = power · time**."
     },
     {
-     "p": "\"The power is $2\\,\\text{kWh}$\" is a mistake: power is given in watts, and the kilowatt-hour is a unit of energy."
+     "p": "“The power is $2\\,\\text{kWh}$” is a mistake: power is given in watts, and the kilowatt-hour is a unit of energy."
     }
    ],
    "right": [
