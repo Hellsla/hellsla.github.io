@@ -145,7 +145,7 @@ def hero():
     """The chapter's opening illustration: a weak-light double-slit experiment on a lab table, the screen dotted with hits."""
     f = H.hero("fy84-hero", "Kuvitus: hämärä laboratorio. Pöydällä on laser, jonka valoa himmennetään suodattimilla, kaksoisrakolevy "
                "ja varjostin. Valonsäde on niin heikko, että se on piirretty katkoviivana. Varjostimella on punaisia pisteitä, "
-               "jotka tihentyvät pystysuoriksi raidoiksi. Pöydän vieressä ilmaisimen näytöllä näkyy laskuri.")
+               "jotka tihentyvät vaakasuoriksi raidoiksi. Pöydän vieressä ilmaisimen näytöllä näkyy laskuri.")
     f.rect(0, 0, 1200, 600, H.grad(f, "fy84h-wall", INK, IRON, y1=0, y2=600))
     # a faint lamp glow on the wall
     f.add(f'<ellipse cx="600" cy="250" rx="520" ry="210" fill="{METAL_EDGE}" fill-opacity="0.18"/>')
@@ -176,7 +176,7 @@ def hero():
     f.rect(880, 150, 230, 270, PAPER, INK, 4, 6)
     f.rect(980, 420, 30, 12, IRON)
     for x, yy in sample(900, 29):
-        f.circle(995 + x * 9.5, 166 + yy * 238, 2.4, HOT)
+        f.circle(888 + yy * 214, 285 + x * 9.5, 2.4, HOT)          # slits stacked vertically: fringes are horizontal
     # a counter display on a small box
     f.rect(470, 200, 120, 76, IRON, INK, 3, 6)
     f.rect(484, 214, 92, 34, GOOD_LIGHT, INK, 2, 3)

@@ -156,13 +156,13 @@ def gm():
     f.tex(300, 86, r"\text{metalliseinä}\ (-)", "middle")
     f.tex(480, 196, r"\text{lanka}\ (+)", "start", GAMMA, bg=True)
     # the beta particle, the first ion pair and the avalanche at the wire
-    f.arrow(20, 140, 196, 152, BETA, 3, 14)
+    f.arrow(20, 134, 192, 138, BETA, 3, 14)
     f.tex(40, 116, r"\beta", "middle", BETA, size=28)
-    f.circle(208, 154, 5, ION, WHITE, 1.5); f.circle(220, 160, 4, BETA, WHITE, 1)
-    for k, (dx, dy) in enumerate(((0, 0), (14, -6), (14, 6), (28, -10), (28, 0), (28, 10), (42, -6), (42, 6), (54, -3), (54, 3))):
-        f.circle(236 + dx, 170 + dy * 1.4, 3.5, BETA, WHITE, 1)
-    f.path("M232,170 L292,150 L292,190 Z", HEAT_LIGHT, extra='fill-opacity="0.5"')
-    f.tex(260, 206, r"\text{vyöry}", "middle", INK, bg=True)
+    f.circle(204, 138, 5, ION, WHITE, 1.5)
+    f.path("M222,142 L204,168 L240,168 Z", HEAT_LIGHT, extra='fill-opacity="0.5"')   # the avalanche widens towards the wire
+    for x, y in ((222, 141), (218, 150), (226, 150), (214, 157), (222, 157), (230, 157), (209, 165), (218, 165), (227, 165), (235, 165)):
+        f.circle(x, y, 3.5, BETA, WHITE, 1)
+    f.tex(222, 196, r"\text{vyöry}", "middle", INK, bg=True)
     f.tex(400, 140, r"\text{kaasu}", "middle", MUTED)
     # circuit: the wire to the counter, the wall to the voltage source
     f.line(520, 170, 540, 170, INK, 2.5)
