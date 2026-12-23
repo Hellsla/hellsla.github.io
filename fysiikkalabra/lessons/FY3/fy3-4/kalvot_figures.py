@@ -25,7 +25,7 @@ def _arrows(f, face, top, bottom, longest, count=5, w=7):
     for k in range(1, count + 1):
         y = top + (bottom - top) * k / count - 18
         L = longest * (y - top) / (bottom - top)
-        f.arrow(face, y, face + L, y, RED, w, min(24, L * 0.55))
+        f.arrow(face - L, y, face, y, RED, w, min(24, L * 0.55))
 
 
 def title():
@@ -36,7 +36,7 @@ def title():
     dim_v(f, 80, top, bottom)
     f.tex(104, 260, "h", "start", INK, 46)
     f.tex(200, 42, r"p_0", "middle", INK, 46)
-    f.arrow(280, 80, 280, 134, INK, 5, 18)
+    f.arrow(280, 26, 280, 80, INK, 5, 18)
     return f.svg()
 
 
@@ -60,9 +60,9 @@ def bricks():
     f.rect(20, ground, 560, 28, ICE, ICE_EDGE, 2.5)
     for cx, bw, bh, a in ((150, 60, 180, "A_1"), (430, 180, 60, r"A_2 = 3A_1")):
         top = ground - bh
-        f.rect(cx - bw / 2, top, bw, bh, SAND, INK, 4, 4)
-        f.arrow(cx, top, cx, top + 54, RED, 9, 26)
-        f.tex(cx + 12, top - 30, "F", "start", RED, 48, 60)
+        f.rect(cx - bw / 2, top, bw, bh, COPPER, INK, 4, 4)
+        f.arrow(cx, top - 100, cx, top, RED, 9, 30)
+        f.tex(cx + 18, top - 60, "F", "start", RED, 48, 60)
         f.line(cx - bw / 2, ground, cx + bw / 2, ground, RED, 10)
         f.tex(cx, ground + 70, a, "middle", INK, 44, 260)
     f.tex(150, 478, r"\text{suuri paine}", "middle", INK, 40, 280)
@@ -92,8 +92,8 @@ def tack():
     f.rect(430, 30, 90, 360, SAND, INK, 3)
     f.rect(230, 130, 36, 160, ALUMINIUM, INK, 4, 8)
     f.path("M266,194 L430,210 L266,226 Z", METAL_EDGE, INK, 3)
-    f.arrow(232, 210, 340, 210, RED, 10, 36)
-    f.tex(304, 165, "F", "middle", RED, 46)
+    f.arrow(60, 210, 230, 210, RED, 10, 36)
+    f.tex(120, 160, "F", "middle", RED, 46)
     f.tex(248, 90, r"\text{kanta}", "middle", INK, 40)
     f.tex(355, 290, r"\text{kärki}", "middle", INK, 40)
     return f.svg()
@@ -104,8 +104,8 @@ def press60():
     f.rect(60, 290, 480, 80, SAND, INK, 3)
     f.rect(260, 190, 80, 100, ALUMINIUM, INK, 4)
     f.line(260, 290, 340, 290, RED, 10)
-    f.arrow(300, 192, 300, 284, RED, 12, 40)
-    f.tex(350, 236, r"F = 60\,\text{N}", "start", RED, 46, 240)
+    f.arrow(300, 40, 300, 190, RED, 12, 40)
+    f.tex(326, 90, r"F = 60\,\text{N}", "start", RED, 46, 240)
     f.tex(170, 402, r"A = 2{,}0\,\text{cm}^2", "start", INK, 46, 300)
     f.line(300, 296, 300, 372, INK, 2.5)
     return f.svg()
@@ -150,9 +150,9 @@ def shapes():
         f.path(f"M{pts[0][0]},{top - 30} L{pts[0][0]},{top} L{pts[3][0]},{bot} L{pts[2][0]},{bot} L{pts[1][0]},{top} L{pts[1][0]},{top - 30}", "none", INK, 5)
     f.line(10, top, 590, top, WATER, 3, "10 8")
     cx, cy = 255, 220
-    f.circle(cx, cy, 46, WHITE, INK, 4)
+    f.circle(cx, cy, 10, INK)
     for dx, dy in ((0, -1), (1, 0), (0, 1), (-1, 0)):
-        f.arrow(cx + 46 * dx, cy + 46 * dy, cx + 8 * dx, cy + 8 * dy, RED, 7, 22)
+        f.arrow(cx + 80 * dx, cy + 80 * dy, cx + 10 * dx, cy + 10 * dy, RED, 7, 24)
     f.line(10, 380, 590, 380, INK, 3)
     for x in (60, 255, 490): f.line(x, 346, x, 380, INK, 3)
     f.tex(300, 414, r"\text{sama paine pohjalla}", "middle", INK, 38, 460)
@@ -226,10 +226,10 @@ def window_force():
     water(f, 20, 90, 270, 340)
     f.rect(290, 90, 290, 340, "#fff6e3")
     f.rect(286, 150, 28, 220, GLASS, INK, 4)
-    f.arrow(288, 240, 510, 240, RED, 14, 44)
-    f.arrow(312, 320, 210, 320, RED, 14, 44)
-    f.tex(440, 190, r"p_0 + \rho g h", "middle", INK, 42, 250)
-    f.tex(180, 320, r"p_0", "middle", INK, 42, 80)
+    f.arrow(60, 260, 286, 260, RED, 14, 44)
+    f.arrow(420, 260, 314, 260, RED, 14, 44)
+    f.tex(155, 210, r"p_0 + \rho g h", "middle", INK, 42, 250)
+    f.tex(410, 210, r"p_0", "middle", INK, 42, 80)
     f.tex(150, 44, r"\text{vesi}", "middle", INK, 40, 120)
     f.tex(440, 44, r"\text{huone}", "middle", INK, 40, 160)
     return f.svg()
@@ -239,7 +239,7 @@ def dam30():
     f = Fig("k34-dam", 470, "Pato sivulta: veden ylipaine on pinnalla nolla ja 30 metrin syvyydessä noin 290 kPa.", size=40)
     face, top, bottom = 390, 70, 385
     _dam(f, face, top, bottom, 46, 190, 40)
-    _arrows(f, face, top, bottom, 160, 6)
+    _arrows(f, face, top, bottom, 250, 6)
     dim_v(f, 70, top, bottom)
     f.tex(92, 190, r"30\,\text{m}", "start", INK, 42, 160)
     f.tex(400, 24, r"\Delta p = 0", "end", INK, 40, 220)
