@@ -84,7 +84,7 @@
    ],
    "notes": "$R = 0{,}40\\,\\Omega$, $R_\\text{s} = 0{,}10\\,\\Omega$, $E = 3{,}40\\,\\text{V}$, $I = 2{,}2\\,\\text{A}$. Nousu $4{,}5\\,\\text{V} = 0{,}88 + 0{,}22 + 3{,}40\\,\\text{V}$."},
 
-  {"type": "esimerkki", "id": "esim", "title": "Akkukennon lataaminen", "box": "Esimerkki 1", "cols": "c46",
+  {"type": "esimerkki", "id": "esim", "title": "Akkukennon lataaminen", "cols": "c46",
    "left": [
      {"p": "Akkukennon lähdejännite on $3{,}70\\,\\text{V}$ ja sisäinen resistanssi $0{,}10\\,\\Omega$. Laturin jännite on $4{,}20\\,\\text{V}$, ja laturin ja johtojen resistanssi on $0{,}15\\,\\Omega$.", "f": false},
      {"p": "**a)** Kuinka suuri on latausvirta?", "f": false},
@@ -93,7 +93,7 @@
    "right": [{"fig": "kalvo/ex", "f": false}],
    "notes": "Sama esimerkki on luvun sivulla. Kysy ensin: mikä luvuista on $E$ ja mikä $U_\\text{lat}$?"},
 
-  {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: akkukennon lataaminen", "box": "Ratkaisu 1", "cols": "c64",
+  {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: akkukennon lataaminen", "cols": "c64",
    "left": [
      {"h": "a) Jännitelaki, ratkaistaan virta"},
      {"math": "I = \\frac{U_\\text{lat} - E}{R + R_\\text{s}}", "main": true},

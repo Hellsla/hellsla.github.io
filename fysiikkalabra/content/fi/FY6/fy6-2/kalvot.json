@@ -29,7 +29,7 @@
      "img": "pics/fy6/multimeter-breadboard.webp",
      "alt": "Punainen ja musta mittapää koskettavat kytkentälevyä, jossa on vastus ja punainen LED.",
      "f": false
-    },
+    }, {"p": "Kuva: Zeroping, CC BY 4.0", "f": false},
     {
      "p": "Valitsin määrää, mitataanko **jännitettä** vai **virtaa**. Musta johto liittimeen COM."
     }

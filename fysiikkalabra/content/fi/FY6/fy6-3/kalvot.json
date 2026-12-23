@@ -86,7 +86,7 @@
     {"type": "kokeile", "id": "lanka", "title": "Kokeile: langan pituus ja paksuus", "poster": "fy6-3/wire",
      "notes": "Komponentti: konstantaanilanka, U = 1,5 V. Pituus 1,00 → 2,00 m (A = 0,20 mm²): R 2,50 → 5,00 ohmia. Sitten A 0,20 → 0,40 mm²: R puolittuu."},
 
-    {"type": "esimerkki", "id": "esim", "title": "Vastus konstantaanilangasta", "box": "Esimerkki 1", "cols": "c64",
+    {"type": "esimerkki", "id": "esim", "title": "Vastus konstantaanilangasta", "cols": "c64",
      "left": [
        {"p": "Konstantaanilangasta, jonka poikkipinta-ala on $0{,}20\\,\\text{mm}^2$, tehdään vastus, jonka resistanssi on $12\\,\\Omega$. Konstantaanin resistiivisyys on $5{,}0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$.", "f": false},
        {"p": "**a)** Kuinka pitkä lanka tarvitaan?", "f": false},
@@ -94,7 +94,7 @@
      ],
      "right": [{"fig": "kalvo/wire-l", "f": false}]},
 
-    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: konstantaanivastus", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Ratkaisu: konstantaanivastus", "cols": "c64",
      "left": [
        {"p": "$R = 12\\,\\Omega$, $\\ A = 0{,}20 \\cdot 10^{-6}\\,\\text{m}^2$, $\\ \\rho = 5{,}0 \\cdot 10^{-7}\\,\\Omega\\cdot\\text{m}$", "f": false},
        {"h": "a) Tasapaksu lanka samaa ainetta"},

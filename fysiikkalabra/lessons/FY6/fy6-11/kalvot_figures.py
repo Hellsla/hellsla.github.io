@@ -135,7 +135,8 @@ def drop_fbd():
     d.force("F_s", (0, 140), (300, 205), "electric", tex=r"\overline{F}_\text{s}", lab=(28, 4))
     d.draw()
     f.circle(300, 205, 6, INK)
-    return cut(f.svg(), 190, 35, 230, 345)
+    f.tex(380, 205, r"\text{öljypisara}", "start", MUTED, 30, 140)
+    return cut(f.svg(), 190, 35, 340, 345)
 
 
 FIGURES = {"title": title, "double": double, "gap": gap, "two-gaps": two_gaps, "electron-start": electron_start,

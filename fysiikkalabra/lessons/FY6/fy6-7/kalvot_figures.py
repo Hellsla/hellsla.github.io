@@ -1,5 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>") for fy6-7: simple drawings of the
 devices the lesson text names. The electricity meter and the clock are the page figures' own (figures.py)."""
+import re
 import math
 import pathlib
 import importlib.util
@@ -208,6 +209,15 @@ def sauna_tv():
 
 
 # --- the bill: two meter readings, no numbers ----------------------------------------------------------------------
+def _once(svg):
+    """The page's meter() writes its gradient on every call; with two meters in one drawing keep the first only."""
+    seen = set()
+    def one(m):
+        if m[1] in seen: return ""
+        seen.add(m[1]); return m[0]
+    return re.sub(r'<(?:linear|radial)Gradient id="([^"]+)".*?</(?:linear|radial)Gradient>', one, svg, flags=re.S)
+
+
 def readings():
     page = _page()
     f = Fig("kal67-read", 420, "Sähkömittari laskutuskauden alussa ja lopussa: kauden energia on lukemien erotus.", size=36)
@@ -217,7 +227,7 @@ def readings():
     f.tex(145, 52, r"\text{kauden alussa}", "middle", INK, 34, 280)
     f.tex(455, 52, r"\text{lopussa}", "middle", INK, 34, 200)
     f.tex(300, 376, r"E = \text{lukemien erotus}", "middle", INK, 38, 480)
-    return f.svg()
+    return _once(f.svg())
 
 
 # --- the bathroom floor heating of the worked example --------------------------------------------------------------

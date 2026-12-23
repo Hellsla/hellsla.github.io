@@ -400,7 +400,6 @@
    "type": "esimerkki",
    "id": "esim",
    "title": "Haarautuva piiri",
-   "box": "Esimerkki 1",
    "cols": "c46",
    "left": [
     {
@@ -428,7 +427,6 @@
    "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: haarautuva piiri",
-   "box": "Ratkaisu 1",
    "left": [
     {
      "h": "a) Virta $I_1$ ja potentiaali $V_B$"

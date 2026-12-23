@@ -1,5 +1,5 @@
 {
- "title": "Vastusten sarja‑ ja rinnankytkennät",
+ "title": "Vastusten sarja‑ ja rinnan­kytkennät",
  "slides": [
   {
    "type": "title",
@@ -384,7 +384,6 @@
    "type": "esimerkki",
    "id": "esim",
    "title": "Sekakytkentä",
-   "box": "Esimerkki 1",
    "left": [
     {
      "p": "Vastus $R_1 = 60\\,\\Omega$ on sarjassa kahden rinnakkaisen vastuksen, $R_2 = 90\\,\\Omega$ ja $R_3 = 45\\,\\Omega$, kanssa. Paristo $9{,}0\\,\\text{V}$.",
@@ -411,7 +410,6 @@
    "type": "ratkaisu", "pen": true,
    "id": "ratk",
    "title": "Ratkaisu: sekakytkentä",
-   "box": "Ratkaisu 1",
    "left": [
     {
      "h": "a) Ensin rinnakkaisosa, sitten koko kytkentä"

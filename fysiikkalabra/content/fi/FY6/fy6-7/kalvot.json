@@ -245,7 +245,7 @@
    "type": "muistiinpano",
    "id": "lasku",
    "title": "Sähkölasku",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
      "math": "K = aE + K_\\text{perus}",
@@ -302,7 +302,7 @@
      "img": "pics/fy6/electricity-meter.webp",
      "alt": "Vanha musta sähkömittari seinällä: numerorulla, yksikkö kWh ja pyörivä levy.",
      "f": false
-    }
+    }, {"p": "Kuva: RobbieIanMorrison, CC BY 4.0", "f": false}
    ],
    "right": [
     {
@@ -386,7 +386,7 @@
    "title": "Mikä säästää vuodessa eniten sähköenergiaa?",
    "left": [
     {
-     "p": "**A** valmiustila pois ($3\\,\\text{W}$), **B** keitin $10\\,\\text{min}$ päivässä vähemmän, **C** viisi $40\\,\\text{W}$:n lamppua $5\\,\\text{W}$:n LEDeiksi ($3\\,\\text{h}$ päivässä), **D** sauna ($6\\,\\text{kW}$, $1{,}5\\,\\text{h}$) kerran viikossa harvemmin.",
+     "p": "**A** valmiustila pois ($3\\,\\text{W}$, $21\\,\\text{h}$ päivässä), **B** keitin $10\\,\\text{min}$ päivässä vähemmän, **C** viisi $40\\,\\text{W}$:n lamppua $5\\,\\text{W}$:n LEDeiksi ($3\\,\\text{h}$ päivässä), **D** sauna ($6\\,\\text{kW}$, $1{,}5\\,\\text{h}$) kerran viikossa harvemmin.",
      "f": false
     },
     {

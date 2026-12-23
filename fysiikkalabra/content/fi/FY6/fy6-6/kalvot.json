@@ -37,7 +37,7 @@
      "img": "pics/fy6/toaster-glowing.webp",
      "alt": "Leivänpaahdin ylhäältä: hehkuvat oranssit vastuslangat.",
      "f": false
-    }
+    }, {"p": "Kuva: Kansattica, CC BY 4.0", "f": false}
    ],
    "notes": "Kerää arvaukset taululle äläkä vastaa vielä. Kysymykseen palataan viimeisellä kalvolla."
   },
@@ -291,7 +291,6 @@
    "type": "esimerkki",
    "id": "esim1",
    "title": "Auton lisälämmitin",
-   "box": "Esimerkki 1",
    "cols": "c64",
    "left": [
     {
@@ -322,7 +321,6 @@
    "type": "ratkaisu", "pen": true,
    "id": "ratk1",
    "title": "Ratkaisu: auton lisälämmitin",
-   "box": "Ratkaisu 1",
    "cols": "c64",
    "left": [
     {

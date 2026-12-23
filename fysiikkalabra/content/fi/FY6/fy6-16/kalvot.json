@@ -1,5 +1,5 @@
 {
-  "title": "Sähköauto ja kodin sähköjärjestelmä",
+  "title": "Sähköauto ja kodin sähkö­järjestelmä",
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY6 · luku 16", "fig": "kalvo/title",
      "keys": ["Latausaika ja **hyötysuhde**", "Yksi vaihe vai kolme", "Pääsulake ja **oma ryhmä**"],
@@ -11,7 +11,7 @@
        {"p": "Naapuri lataa autoaan **jatkojohdolla** autotallin pistorasiasta."},
        {"p": "**Riittävätkö kodin sähköt saunaan ja lataukseen yhtä aikaa?**"}
      ],
-     "right": [{"img": "pics/fy6/ev-charging-socket.webp", "alt": "Valkoisen auton keulassa avattu latausluukku.", "f": false}],
+     "right": [{"img": "pics/fy6/ev-charging-socket.webp", "alt": "Valkoisen auton keulassa avattu latausluukku.", "f": false}, {"p": "Kuva: Kiwiev, CC0 1.0", "f": false}],
      "notes": "Ota arvaukset talteen. Niihin palataan lopussa."},
 
     {"type": "muistiinpano", "id": "latausaika", "title": "Akku, hyötysuhde ja latausaika",
@@ -65,7 +65,7 @@
      "right": [{"fig": "kalvo/times", "f": false}],
      "notes": "Paljasta palkit yksi kerrallaan. Pistorasia: latauskaapeli rajoittaa virran yleensä noin 8 A:iin, teho noin 1,8 kW. Yksivaiheisen 12 h ei mahdu 10 tunnin yöhön."},
 
-    {"type": "esimerkki", "id": "esim1", "title": "Yölataus kotona", "box": "Esimerkki 1", "cols": "c64",
+    {"type": "esimerkki", "id": "esim1", "title": "Yölataus kotona", "cols": "c64",
      "left": [
        {"p": "Akun energia on $64\\,\\text{kWh}$. Se ladataan $20\\,\\%$:sta $80\\,\\%$:iin kolmivaiheisella asemalla: $16\\,\\text{A}$ joka vaiheessa, $230\\,\\text{V}$, $\\eta = 90\\,\\%$, teho vakio.", "f": false},
        {"p": "**a)** Kuinka kauan lataus kestää?", "f": false},
@@ -73,7 +73,7 @@
      ],
      "right": [{"fig": "kalvo/battery", "f": false}]},
 
-    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: yölataus", "box": "Ratkaisu 1", "cols": "c64",
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: yölataus", "cols": "c64",
      "left": [
        {"p": "$W_\\text{akku} = 0{,}60 \\cdot 64\\,\\text{kWh} = 38{,}4\\,\\text{kWh}$", "f": false},
        {"p": "$P = 3UI = {n:ex-P:4}\\,\\text{kW}$", "f": false},
@@ -108,9 +108,9 @@
     {"type": "muistiinpano", "id": "ryhma", "title": "Latausasemalla oma ryhmä ja suoja", "cols": "c46",
      "left": [
        {"p": "**Sulake** suojaa johtoa. Koko valitaan johdon poikkipinta-alan mukaan.", "f": false},
-       {"p": "Jokaisella latauspisteellä on **oma ryhmä**."},
+       {"p": "Siksi sähköasennusstandardi edellyttää, että jokaisella latauspisteellä on **oma ryhmä**, joka on mitoitettu sen virralle."},
        {"p": "Oma **vikavirtasuoja** katkaisee virran, jos osa siitä vuotaa muuta reittiä ja ero on yli $30\\,\\text{mA}$."},
-       {"p": "Lataus on pitkä ja suuri kuorma. Ulkona kaapelin eriste voi vaurioitua."}
+       {"p": "Lataus on pitkä suuri kuorma, ja ulkona kaapelin eriste voi vaurioitua."}
      ],
      "right": [{"fig": "kalvo/home", "f": false}],
      "notes": "Sähköasennusstandardi SFS 6000-7-722 edellyttää omaa ryhmää ja vikavirtasuojaa. Ulos asennetun aseman kotelolla on IP-luokka, esimerkiksi IP54."},
@@ -129,17 +129,17 @@
        {"math": "P = RI^2", "main": true},
        {"p": "Kela: $57\\,\\text{W}$. Kelalta siirtyy huonosti lämpöä ympäristöön: eriste vanhenee."},
        {"p": "Liitos: $10\\,\\text{W}$ herneen kokoisessa kohdassa."},
-       {"p": "Säännölliseen lataamiseen suositellaan **latausasemaa**, ei jatkojohtoa."}
+       {"p": "Siksi säännölliseen lataamiseen suositellaan **latausasemaa**, ja jatkojohtoa ei käytetä."}
      ],
      "right": [{"fig": "kalvo/reel", "f": false}],
-     "notes": "Kysy: kumpi on vaarallisempi? Vielä vaarallisempi on löystynyt tai hapettunut liitos: teho keskittyy pieneen kohtaan ja lataus kestää tunteja."},
+     "notes": "Kysy: kumpi on vaarallisempi? Vielä vaarallisempi on löystynyt tai hapettunut liitos. Siinä teho keskittyy pieneen kohtaan, ja lataus kestää tunteja."},
 
     {"type": "pohdi", "id": "suurempi", "title": "Sulake palaa usein. Vaihdetaanko suurempi?", "cols": "c46",
      "left": [
        {"p": "Ystävä ehdottaa: ”Laitetaan vain isompi sulake.”", "f": false},
-       {"p": "**Ei.** Sulake suojaa johtoa, ei laitetta."},
-       {"p": "Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin se kestää: eriste voi sulaa tai syttyä."},
-       {"p": "Oikea ratkaisu on **oma ryhmä** tai kuormien **vuorottelu**."}
+       {"p": "**Ei.** Sulake suojaa johtoa: se katkaisee virran, ennen kuin virta lämmittää johtoa vaarallisesti."},
+       {"p": "Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin johto kestää, ja eriste voi sulaa tai syttyä."},
+       {"p": "Oikea ratkaisu on **oma ryhmä**, kuten latausasemalle, tai kuormien **vuorottelu**."}
      ],
      "right": [{"fig": "kalvo/fuse", "f": false}],
      "notes": "Palaa alun kysymykseen: miksi naapurin jatkojohto ei ole hyvä ratkaisu, vaikka se toimii?"}
