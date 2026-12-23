@@ -60,7 +60,7 @@
      "right": [{"fig": "kalvo/phase", "f": false}],
      "notes": "Gravity drains the soapy water downwards, so the bubble thins from the top."},
 
-    {"type": "muistiinpano", "id": "ehdot", "title": "Constructive or destructive?", "pen": true, "cols": "c46",
+    {"type": "muistiinpano", "id": "ehdot", "title": "Constructive or destructive?", "pen": true, "cols": "",
      "left": [
        {"p": "**One shift** (soap film in air):", "f": false},
        {"math": "\\text{constructive: } 2nd = (k + \\tfrac{1}{2})\\lambda", "main": true, "f": "v"},
@@ -135,5 +135,42 @@
      ],
      "right": [{"fig": "kalvo/coating580"}],
      "notes": "Reasonableness: the coating is about a quarter of the wavelength in the coating, $580\\,\\text{nm} : 1.38 \\approx {n:coat2_lam:3}\\,\\text{nm}$."}
-  ]
+  ],
+ "labels": {
+  "Saippuakuplia, joiden pinnassa on kalvon paksuudesta laskettuja interferenssivärejä.": "Soap bubbles with interference colours on their surface, calculated from the thickness of the film.",
+  "Saippuakalvo poikkileikkauksena: säde 1 heijastuu yläpinnasta ja säde 2 alapinnasta.": "A soap film in cross-section: ray 1 reflects from the upper surface and ray 2 from the lower surface.",
+  "Sama valo ilmassa ja saippuakalvossa: kalvossa aallonpituus on lyhyempi.": "The same light in air and in a soap film: in the film the wavelength is shorter.",
+  "ilmassa": "in air",
+  "saippuakalvossa": "in soap film",
+  "Vaihtoehto: kalvo näyttää seuraavalta: kirkkaan valkoinen.": "Option: the film looks like this: bright white.",
+  "kirkkaan valkoinen": "bright white",
+  "Vaihtoehto: kalvo näyttää seuraavalta: monivärinen.": "Option: the film looks like this: multicoloured.",
+  "monivärinen": "multicoloured",
+  "Vaihtoehto: kalvo näyttää seuraavalta: lähes musta.": "Option: the film looks like this: almost black.",
+  "lähes musta": "almost black",
+  "Vaihtoehto: kalvo näyttää seuraavalta: punainen.": "Option: the film looks like this: red.",
+  "punainen": "red",
+  "Aalto heijastuu rajapinnasta: suurempaa taitekerrointa vasten harja palaa pohjana, pienempää vasten harja palaa harjana.": "A wave reflects from a boundary: against a higher refractive index a crest returns as a trough, against a lower one a crest returns as a crest.",
+  "pienempi n": "lower n",
+  "suurempi n": "higher n",
+  "kääntyy": "inverted",
+  "ei käänny": "upright",
+  "Hyvin ohuessa kalvossa aallot 1 ja 2 kumoavat toisensa; kun 2nd on puoli aallonpituutta, ne vahvistavat toisiaan.": "In a very thin film waves 1 and 2 cancel each other; when 2nd is half a wavelength, they reinforce each other.",
+  "Saippuakalvossa ilmassa vain yläpinnan heijastus kääntää aallon; lasin pinnoitteessa molemmat heijastukset kääntävät.": "In a soap film in air only the reflection at the upper surface inverts the wave; in a coating on glass both reflections invert it.",
+  "saippuakalvo: 1 kääntö": "soap film: 1 inversion",
+  "ilma ": "air ",
+  "kalvo ": "film ",
+  "pinnoite lasilla: 2 kääntöä": "coating on glass: 2 inversions",
+  "pinnoite ": "coating ",
+  "lasi ": "glass ",
+  "Saippuakalvosta heijastuneen valkoisen valon laskettu väri paksuuden funktiona, 0–1000 nm.": "Calculated colour of white light reflected from a soap film as a function of thickness, 0–1000 nm.",
+  "paksuus ": "thickness ",
+  "Saippuakuplan seinämä, paksuus 380 nanometriä; valkoinen valo tulee kalvoon ylhäältä.": "The wall of a soap bubble, thickness 380 nanometres; white light strikes the film from above.",
+  "valkoinen valo": "white light",
+  "Näkyvän valon alue 400–700 nanometriä: 404 ja 674 nanometriä vahvistuvat, 505 nanometriä kumoutuu.": "The visible region 400–700 nanometres: 404 and 674 nanometres are reinforced, 505 nanometres is cancelled.",
+  "nm pois": "nm cancels",
+  "Lasin pinnalla on heijastuksenestopinnoite: heijastuneet aallot 1 ja 2 heikentävät toisiaan.": "On the surface of glass there is an anti-reflection coating: the reflected waves 1 and 2 weaken each other.",
+  "Kameran objektiivi edestä: linssin pinta kiiltää heikosti purppuraisena.": "A camera lens from the front: the surface of the lens has a faint purple sheen.",
+  "Ohuin pinnoite: paksuus 105 nanometriä, aallonpituus 580 nanometriä heijastuu heikoimmin.": "Thinnest coating: thickness 105 nanometres, the wavelength 580 nanometres is reflected most weakly."
+ }
 }

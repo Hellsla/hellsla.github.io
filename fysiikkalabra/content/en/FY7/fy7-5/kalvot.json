@@ -145,5 +145,36 @@
        {"p": "In a shake torch a magnet slides through a coil."}
      ],
      "right": [{"fig": "kalvo/dynamo", "f": false}]}
-  ]
+  ],
+ "labels": {
+  "Sauvamagneetti työnnetään pohjoisnapa edellä käämiin, ja käämiin kytketyn jännitemittarin neula kääntyy.": "A bar magnet is pushed north pole first into a coil, and the needle of a voltmeter connected to the coil deflects.",
+  "Neliön muotoinen käämi on kokonaan magneettikentän alueella ja liikkuu oikealle. Kenttä osoittaa paperiin päin, ja käämin päät on kytketty jännitemittariin.": "A square coil is completely inside the region of the magnetic field and moves to the right. The field points into the page, and the ends of the coil are connected to a voltmeter.",
+  "Mittarin neula on kääntynyt oikealle kuten kenttään tullessa.": "The needle of the meter has deflected to the right, as on entering the field.",
+  "kuin tullessa": "as on entry",
+  "Mittarin neula on nollassa.": "The needle of the meter is at zero.",
+  "nolla": "zero",
+  "Mittarin neula on kääntynyt vasemmalle.": "The needle of the meter has deflected to the left.",
+  "päinvastainen": "opposite",
+  "Mittarin neula on kääntynyt kokonaan oikealle.": "The needle of the meter has deflected fully to the right.",
+  "suurin": "largest",
+  "Faradayn koe kolmessa vaiheessa: magneetti työnnetään käämiin ja neula kääntyy oikealle, magneetti on paikallaan käämin sisällä ja neula on nollassa, magneetti vedetään pois ja neula kääntyy vasemmalle.": "Faraday's experiment in three stages: a magnet is pushed into a coil and the needle deflects to the right, the magnet is at rest inside the coil and the needle is at zero, the magnet is pulled out and the needle deflects to the left.",
+  "Neljä tapaa muuttaa silmukan läpi kulkevaa magneettivuota: magneetti liikkuu, silmukka kääntyy, silmukan pinta-ala muuttuu, sähkömagneetin virta kytketään.": "Four ways of changing the magnetic flux through a loop: a magnet moves, the loop turns, the area of the loop changes, the current of an electromagnet is switched on.",
+  "liike": "motion",
+  "kääntyminen": "turning",
+  "pinta-ala": "area",
+  "virta päälle": "switch on",
+  "Kolme silmukan asentoa vaakasuorassa kentässä: kohtisuorassa vuo on B kertaa A, vinossa pienempi ja kentän suuntaisena nolla.": "Three positions of a loop in a horizontal field: perpendicular, the flux is B times A; tilted, it is smaller; and parallel to the field, zero.",
+  "Käämi voimakkaassa vaakasuorassa magneettikentässä: aluksi käämin taso on kohtisuorassa kenttää vastaan, lopuksi kentän suuntainen.": "A coil in a strong horizontal magnetic field: at first the plane of the coil is perpendicular to the field, at the end parallel to the field.",
+  "aluksi": "at first",
+  "lopuksi": "at end",
+  "Käämi, jossa on N kierrosta, magneettikentässä, joka on käämin akselin suuntainen. Magneettivuon tiheys kasvaa, ja käämin päihin kytketty jännitemittari näyttää jännitteen e.": "A coil with N turns in a magnetic field parallel to the axis of the coil. The magnetic flux density increases, and a voltmeter connected to the ends of the coil shows the voltage e.",
+  "kasvaa": "grows",
+  "Kuvaajat: kymmenen kierroksen käämin magneettivuo kasvaa tasaisesti nollasta arvoon 2,0 mWb, pysyy vakiona ja pienenee nollaan. Induktiojännite on miinus 20 mV vuon kasvaessa, nolla vuon pysyessä ja plus 20 mV vuon pienentyessä.": "Graphs: the magnetic flux of a coil of ten turns rises steadily from zero to 2.0 mWb, stays constant and falls to zero. The induced voltage is minus 20 mV while the flux increases, zero while the flux stays constant and plus 20 mV while the flux decreases.",
+  "Käämi sähkömagneetin napojen välissä, kenttä käämin akselin suuntainen. Magneettivuon tiheys pienenee 0,45 teslasta 0,15 teslaan.": "A coil between the poles of an electromagnet, field parallel to the axis of the coil. The magnetic flux density decreases from 0.45 tesla to 0.15 tesla.",
+  "Kuva ylhäältä: tanko liikkuu kiskoilla oikealle, kenttä paperiin päin. Elektroniin magneettinen voima alaspäin ja sähköinen voima ylöspäin. Tangon yläpää on positiivinen, alapää negatiivinen, sähkökenttä alaspäin.": "View from above: a rod moves to the right on rails, field into the page. On an electron the magnetic force is downwards and the electric force upwards. The upper end of the rod is positive, the lower end negative, the electric field downwards.",
+  "Kuva ylhäältä: tanko liukuu kiskoilla oikealle, kenttä paperiin päin. Kiskojen väli 0,60 m, vauhti 1,6 m/s, magneettivuon tiheys 0,35 T.": "View from above: a rod slides to the right on rails, field into the page. Separation of the rails 0.60 m, speed 1.6 m/s, magnetic flux density 0.35 T.",
+  "Periaatekuva napadynamosta: rengasmagneetti, jossa N- ja S-navat vuorottelevat, pyörii navan mukana. Keskellä on kiinteät käämit säteittäisten rautasydänten ympärillä, jokaisen käämin akseli kohti magneettinapaa. Käämeiltä lähtee kaksi johdinta lamppuun.": "Schematic figure of a hub dynamo: a ring magnet with alternating N and S poles turns with the hub. In the middle are fixed coils round radial iron cores, the axis of each coil towards a magnetic pole. Two wires lead from the coils to a lamp.",
+  "lamppu": "lamp",
+  "käämit": "coils"
+ }
 }

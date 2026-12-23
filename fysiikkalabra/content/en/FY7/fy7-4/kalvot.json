@@ -1,5 +1,5 @@
 {
-  "title": "Force on a current-carrying wire: the electric motor and the loudspeaker",
+  "title": "Force on a wire: motor and loudspeaker",
   "calc": {"sin50": "0.766044443", "e1F": "3.5*0.080*0.12*1000", "e1G": "3.5*0.080*0.12*sin50*1000"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 4", "fig": "kalvo/title",
@@ -125,5 +125,20 @@
      ],
      "right": [{"fig": "kalvo/speaker", "f": false}],
      "notes": "Reasonableness: the weight of a $10\\,\\text{g}$ cone is about $0.1\\,\\text{N}$. A large force is needed because the cone has to accelerate back and forth hundreds of times a second."}
-  ]
+  ],
+ "labels": {
+  "Johdin päästä päin magneetin napojen välissä: kenttä alaspäin, virta paperiin päin ja voima vasemmalle.": "A wire seen end-on between the poles of a magnet: field downwards, current into the page and force to the left.",
+  "Vaihtoehto: magneetin N-napa vasemmalla, S-napa oikealla, johtimen virta paperista ulos ja punainen voiman nuoli.": "Option: the N pole of the magnet on the left, the S pole on the right, the current in the wire out of the page and a red force arrow.",
+  "Periaatekuva: johdin päästä päin magneetin napojen välissä. Kenttä osoittaa alaspäin N-navalta S-navalle, virta kulkee paperiin päin ja voima työntää johdinta vasemmalle.": "Schematic figure: a wire seen end-on between the poles of a magnet. The field points downwards from the N pole to the S pole, the current flows into the page and the force pushes the wire to the left.",
+  "Oikean käden sääntö kolmena kohtisuorana nuolena: peukalo virran suuntaan oikealle, sormet kentän suuntaan kohti katsojaa, voima kämmenestä ulos alaspäin.": "The right-hand rule as three perpendicular arrows: thumb in the direction of the current to the right, fingers in the direction of the field towards the viewer, force out of the palm downwards.",
+  "Kaksi kuvaa: kenttä oikealle. Ylemmässä virta paperista ulos ja voima ylös. Alemmassa virta paperiin päin, ja voima ilmestyy alaspäin.": "Two figures: field to the right. In the upper one the current is out of the page and the force upwards. In the lower one the current is into the page, and the force appears downwards.",
+  "Periaatekuva ylhäältä: kenttä oikealle, johdin kulmassa alfa kenttään nähden. Kentän johtimeen kohtisuora komponentti on B sin alfa, ja voima osoittaa paperiin päin.": "Schematic figure from above: field to the right, wire at an angle alpha to the field. The component of the field perpendicular to the wire is B sin alpha, and the force points into the page.",
+  "Kaksi kuvaa ylhäältä: kenttä oikealle. Kohdassa a johdin on kohtisuorassa kenttää vastaan, kohdassa b 50 asteen kulmassa. Johtimen osan pituus kentässä on 8,0 senttimetriä.": "Two figures from above: field to the right. In a the wire is perpendicular to the field, in b at an angle of 50 degrees. The length of the piece of wire in the field is 8.0 centimetres.",
+  "Kaksi kuvaa ylhäältä: kenttä oikealle. Kohdassa a johdin on kohtisuorassa kenttää vastaan, kohdassa b 50 asteen kulmassa. Voima osoittaa kummassakin kuvassa paperiin päin.": "Two figures from above: field to the right. In a the wire is perpendicular to the field, in b at an angle of 50 degrees. The force points into the page in both figures.",
+  "Kaksi periaatekuvaa rinnakkaisista johtimista päästä päin. Ylhäällä virrat samaan suuntaan paperista ulos: johtimet vetävät toisiaan. Alhaalla virrat vastakkaisiin suuntiin: johtimet hylkivät.": "Two schematic figures of parallel wires seen end-on. At the top the currents are in the same direction, out of the page: the wires attract each other. At the bottom the currents are in opposite directions: the wires repel.",
+  "Virtasilmukka akselin suunnasta N- ja S-navan välissä. Toisessa sivussa virta paperiin päin ja voima alas, toisessa virta paperista ulos ja voima ylös: silmukka kääntyy vastapäivään.": "A current loop seen along the axle between the N and S poles. In one side the current is into the page and the force downwards, in the other the current is out of the page and the force upwards: the loop turns anticlockwise.",
+  "Kommutaattori: akselin ympärillä kahteen osaan halkaistu rengas, jota kaksi hiiliharjaa koskettaa. Harjat on kytketty virtalähteen plus- ja miinusnapaan.": "Commutator: around the axle a ring split into two parts, touched by two carbon brushes. The brushes are connected to the positive and negative terminals of the power supply.",
+  "Kaiuttimen poikkileikkaus: keskinapa on N-napa ja etulevy S-napa, joten raossa kenttä osoittaa säteittäin ulospäin. Puhekelan virta on ylhäällä paperiin päin ja alhaalla paperista ulos, ja voima osoittaa kummassakin kohdassa kartiota kohti.": "Cross-section of a loudspeaker: the centre pole is an N pole and the front plate an S pole, so in the gap the field points radially outwards. The current in the voice coil is into the page at the top and out of the page at the bottom, and the force points towards the cone in both places.",
+  "Kaiuttimen puhekela akselin suunnasta: keskellä N-napa, ympärillä S-napa, joten kenttä osoittaa säteittäin ulospäin. Kelan säde on r ja virta kiertää kelaa.": "Voice coil of a loudspeaker seen along the axis: N pole in the middle, S pole around it, so the field points radially outwards. The radius of the coil is r and a current circles the coil."
+ }
 }

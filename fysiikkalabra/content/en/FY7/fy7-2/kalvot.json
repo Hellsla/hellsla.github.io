@@ -138,5 +138,23 @@
        {"p": "**Magnets** bend the beam so that the particle crosses the same accelerating gap again and again."}
      ],
      "notes": "The formula holds for a particle starting from rest. The Berkeley cyclotron of 1939; the path widens as the speed grows."}
-  ]
+  ],
+ "labels": {
+  "Positiivinen hiukkanen ympyräradalla magneettikentässä, joka osoittaa paperista ulos: nopeus on radan tangentin suuntainen ja magneettinen voima osoittaa kohti keskipistettä.": "A positive particle on a circular path in a magnetic field that points out of the page: the velocity is along the tangent of the path and the magnetic force points towards the centre.",
+  "Hiukkanen tulee vasemmalta magneettikenttään, joka osoittaa paperiin sisään. Rata jatkuu suorana.": "A particle enters a magnetic field that points into the page from the left. The path continues as a straight line.",
+  "Hiukkanen tulee vasemmalta magneettikenttään, joka osoittaa paperiin sisään. Rata kaartuu ympyränkaarena alaspäin.": "A particle enters a magnetic field that points into the page from the left. The path curves downwards as an arc of a circle.",
+  "Hiukkanen tulee vasemmalta magneettikenttään, joka osoittaa paperiin sisään. Rata kaartuu ympyränkaarena ylöspäin.": "A particle enters a magnetic field that points into the page from the left. The path curves upwards as an arc of a circle.",
+  "Hiukkanen tulee vasemmalta magneettikenttään, joka osoittaa paperiin sisään. Rata kaartuu ylöspäin yhä loivemmin avautuvana kierteenä.": "A particle enters a magnetic field that points into the page from the left. The path curves upwards as a spiral that opens out more and more gently.",
+  "Magneettikentän kenttäviivat osoittavat oikealle. Positiivisen hiukkasen nopeus on kulmassa alfa kenttää vastaan, ja magneettinen voima osoittaa paperiin sisään.": "The magnetic field lines point to the right. The velocity of a positive particle is at an angle alpha to the field, and the magnetic force points into the page.",
+  "Voimakuvio: radan ylimmässä kohdassa elektroniin vaikuttaa magneettinen voima alaspäin kohti keskipistettä.": "Force diagram: at the top of the path the electron is acted on by a magnetic force downwards, towards the centre.",
+  "Kaksi paneelia: protoni ja elektroni tulevat samalla vauhdilla vasemmalta kenttään, joka osoittaa paperiin sisään. Protonin rata kaartuu loivasti ylöspäin ja elektronin jyrkästi alaspäin. Kuva ei ole mittakaavassa.": "Two panels: a proton and an electron enter from the left at the same speed into a field that points into the page. The path of the proton curves gently upwards and that of the electron sharply downwards. The figure is not to scale.",
+  "elektroni": "electron",
+  "ei mittakaavassa": "not to scale",
+  "Deuteroni tulee vasemmalta vaakasuoraan oikealle magneettikenttään, joka osoittaa paperiin sisään.": "A deuteron enters from the left, moving horizontally to the right, into a magnetic field that points into the page.",
+  "sisään": "in",
+  "Deuteronin rata kaartuu ylöspäin ympyränkaarena, ja magneettinen voima osoittaa kohti kaaren keskipistettä.": "The path of the deuteron curves upwards as an arc of a circle, and the magnetic force points towards the centre of the arc.",
+  "Nopeusvalitsin: alalevy on positiivinen ja ylälevy negatiivinen, joten sähkökenttä osoittaa ylöspäin. Magneettikenttä osoittaa paperista ulos. Positiivinen ioni liikkuu levyjen välissä oikealle.": "Velocity selector: the lower plate is positive and the upper plate negative, so the electric field points upwards. The magnetic field points out of the page. A positive ion moves to the right between the plates.",
+  "Voimakuvio: ioniin vaikuttavat yhtä suuret ja vastakkaiset voimat, sähköinen ylöspäin ja magneettinen alaspäin.": "Force diagram: the ion is acted on by equal and opposite forces, the electric force upwards and the magnetic force downwards.",
+  "Ionit tulevat nopeusvalitsimesta raon kautta magneettikenttään, kulkevat puoliympyrän ja osuvat ilmaisimeen raon alapuolelle. Kenttä osoittaa paperista ulos.": "Ions from the velocity selector pass through a slit into a magnetic field, travel a semicircle and strike a detector below the slit. The field points out of the page."
+ }
 }

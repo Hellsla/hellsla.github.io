@@ -4,6 +4,7 @@ import importlib.util
 import math
 import pathlib
 import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, GLASS, IRON, METAL_EDGE, ALUMINIUM, RULE_LIGHT, HOT, COLD, n
 
 RAY = "#e64980"
@@ -178,7 +179,8 @@ def geometry():
 
 def pattern():
     """The page's graph with the axis named as a relative intensity."""
-    return _relabel(_page("pattern"), r"\text{intensiteetti}", dw=190).replace(r"\text{intensiteetti}", r"\text{suhteellinen intensiteetti}")
+    axis = figlib.translate(r"\text{intensiteetti}")  # as the page figure wrote it in this language
+    return _relabel(_page("pattern"), axis, dw=190).replace(axis, figlib.translate(r"\text{suhteellinen intensiteetti}"))
 
 
 def setup():

@@ -5,6 +5,7 @@ import math
 import pathlib
 import re
 import importlib.util
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, GLASS, WATER_LIGHT, WATER, SAND_LIGHT, COLD_LIGHT, COLD, IRON, HOT, GOOD, n
 
 _spec = importlib.util.spec_from_file_location("fy711_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -47,7 +48,7 @@ def _move_label(svg, tex, dy):
 
 def n_graph():
     """The page's graph with the label "punainen" above the curve instead of on it."""
-    return _move_label(page.n_graph(), "{punainen}", -18)
+    return _move_label(page.n_graph(), "{%s}" % figlib.TEXTS.get("punainen", "punainen"), -18)
 
 
 def prism_angles():

@@ -31,5 +31,22 @@
     {"type": "kokeile", "id": "aallonpituus", "title": "$300$ lines/mm, $\\lambda = 450$ and $650\\,\\text{nm}$. Which deviates more?", "poster": "fy7-13/white", "notes": "Keep the line density at $300$ lines/mm and the screen $1.00\\,\\text{m}$ away. Compare $450$ and $650\\,\\text{nm}$."},
 
     {"type": "tilanne", "id": "cd", "title": "A CD is a reflection grating", "cols": "c64", "left": [{"fig": "fy7-13/scene", "f": false, "crop": "20 24 556 336"}], "right": [{"p": "Adjacent turns of the track are $1.6\\,\\mu\\text{m}$ apart.", "f": false}, {"p": "The reflected waves interfere."}, {"p": "Each wavelength is strengthened **in its own direction**: colours are seen on the disc."}], "notes": "On a DVD the track spacing is $0.74\\,\\mu\\text{m}$. Ask: which disc spreads the colours wider? Do not aim a reflected laser beam at anyone's eyes."}
-  ]
+  ],
+ "labels": {
+  "Laser valaisee hilaa, ja varjostimelle syntyy rivi punaisia valopisteitä.": "A laser lights a grating, and a row of red dots of light forms on a screen.",
+  "Pisteet siirtyvät lähemmäs keskimmäistä.": "The dots move closer to the central one.",
+  "ennen": "before",
+  "jälkeen": "after",
+  "Pisteet pysyvät paikoillaan.": "The dots stay where they are.",
+  "Pisteet siirtyvät kauemmas keskimmäisestä.": "The dots move farther from the central one.",
+  "Vain keskimmäinen piste jää näkyviin.": "Only the central dot remains visible.",
+  "suhteellinen intensiteetti": "relative intensity",
+  "Punainen laser, hila ja varjostin 2,00 metrin päässä; maksimien k = 1 ja k = −1 väli on 79,2 senttimetriä.": "A red laser, a grating and a screen 2.00 metres away; the separation of the maxima k = 1 and k = −1 is 79.2 centimetres.",
+  "ei mittakaavassa": "not to scale",
+  "Vihreä laser, hila ja varjostin 1,50 metrin päässä; ensimmäisen maksimin etäisyys x keskimaksimista on kysytty.": "A green laser, a grating and a screen 1.50 metres away; the distance x of the first maximum from the central maximum is asked for.",
+  "Valkoinen valo osuu hilaan. Paljastuksessa sininen valo poikkeaa keskimaksimista vähemmän kuin punainen.": "White light strikes a grating. In the reveal blue light deviates less from the central maximum than red.",
+  "valkoinen": "white",
+  "sininen": "blue",
+  "punainen": "red"
+ }
 }
