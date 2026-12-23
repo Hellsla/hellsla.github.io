@@ -165,7 +165,7 @@ With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190
 - It is said that the magnetic field accelerates the electron to a higher speed.
 
 ### Hyväksytään myös
-- In part b the slope from the least-squares fit of a computing program ($1.74 \cdot 10^{11}\,\text{C/kg}$) instead of the slope read from the graph, when the result is in the interval $(1.65\text{–}1.83) \cdot 10^{11}\,\text{C/kg}$.
+- In part b the slope from the least-squares fit of a computing program ($1.74 \cdot 10^{11}\,\text{C/kg}$) instead of the slope read from the graph, when the result is in the interval $(1.65\text{–}1.83) \cdot 10^{11}\,\text{C/kg}$. Earns the tick *I determined the slope from two …*.
 
 ## fy7-k3
 
@@ -210,7 +210,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
 - It is said that the induced current "creates energy" (d).
 
 ### Hyväksytään myös
-- In part b the direction of the current from the force on the charges, $q\overline{v} \times \overline{B}$, when the result is upwards in the rod and the justification is clear; the justification by Lenz's law is still being assessed.
+- In part b the direction of the current from the force on the charges, $q\overline{v} \times \overline{B}$, when the result is upwards in the rod and the justification is clear; the justification by Lenz's law is still being assessed. Earns the tick *I wrote that by Lenz's law …*, when the reasoning with Lenz’s law is also written.
 
 ## fy7-k4
 
@@ -466,5 +466,6 @@ In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavel
 - Extrapolation (e) is considered as reliable as the measured range.
 
 ### Hyväksytään myös
-- In part a a graph $(1/\lambda_\text{max}, T)$ with $T$ on the vertical axis: the line passes through the origin and its slope is $b$.
+- In part a a graph $(1/\lambda_\text{max}, T)$ with $T$ on the vertical axis: the line passes through the origin and its slope is $b$. Earns the ticks *I chose variables that give a …* and *I drew the line through the …*.
 - In part b the slope from the fit of a computing program through the origin ($2.76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) instead of two read points.
+ Earns the tick *I determined the slope from two …*.

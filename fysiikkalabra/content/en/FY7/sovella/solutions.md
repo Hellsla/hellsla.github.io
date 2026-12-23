@@ -71,9 +71,9 @@ Its kinetic energy is then $\tfrac{1}{2} m_{10} v^2$, while that of a boron-11 i
 *Conclusion.* The suggestion does not work. The selector selects speed, not mass, and when the energy varies, boron-10 ions also get through it. Only the analysing magnet separates ions travelling at the same speed according to their mass, because the radius of the path is then directly proportional to the mass.
 
 ### Hyväksytään myös
-- The speed in part b can also be calculated through the kinetic energy: first $W = eU = 4.806 \cdot 10^{-15}\,\text{J}$ and then $v = \sqrt{2W : m_{11}}$.
-- The distance in part d can also be calculated by first finding the radius of the boron-10 ions directly from the equation $r_{10} = \dfrac{m_{10} v}{eB}$. The answer $7.2$–$7.3\,\text{cm}$ is accepted.
-- In part e it is also enough to give a justification that calculates the accelerating voltage at which a boron-10 ion would get the right speed: $0.91 \cdot 30.0\,\text{kV} \approx 27.3\,\text{kV}$.
+- The speed in part b can also be calculated through the kinetic energy: first $W = eU = 4.806 \cdot 10^{-15}\,\text{J}$ and then $v = \sqrt{2W : m_{11}}$. Earns the tick *I wrote the starting equation and …*.
+- The distance in part d can also be calculated by first finding the radius of the boron-10 ions directly from the equation $r_{10} = \dfrac{m_{10} v}{eB}$. The answer $7.2$–$7.3\,\text{cm}$ is accepted. Earns the ticks *I wrote the starting equation and …* and *I substituted the values with their …*.
+- In part e it is also enough to give a justification that calculates the accelerating voltage at which a boron-10 ion would get the right speed: $0.91 \cdot 30.0\,\text{kV} \approx 27.3\,\text{kV}$. Earns the tick *I calculated that a boron-10 ion …*.
 
 ### Yleisiä virheitä
 - The magnetic force is drawn in the direction of the velocity or the field, or its direction is deduced with the rule for a negative charge.
@@ -150,9 +150,9 @@ When the braking force acts on a wheel moving at speed $v$, the power of the wor
 The difference can be felt, but it is small; for example, a $1\,\%$ uphill gradient adds about $9\,\text{N}$ for a $90\,\text{kg}$ cyclist and bicycle. When riding more slowly the same power requires a larger force, so the light is felt most on an uphill.
 
 ### Hyväksytään myös
-- In part a the period can also be read from a single cycle, for example between two successive peaks: $37.5\,\text{ms} - 7.5\,\text{ms} = 30\,\text{ms}$.
-- The answers to parts b and c can be given in metres per second; in part c, $11$–$12\,\text{km/h}$ is accepted.
-- In part c the peak values can be compared: the light needs a peak value of $6.0\,\text{V} \cdot \sqrt{2} = 8.5\,\text{V}$, and $v_\text{min} = v \cdot 8.5\,\text{V} : 14\,\text{V}$.
+- In part a the period can also be read from a single cycle, for example between two successive peaks: $37.5\,\text{ms} - 7.5\,\text{ms} = 30\,\text{ms}$. Earns the tick *I read the period …*.
+- The answers to parts b and c can be given in metres per second; in part c, $11$–$12\,\text{km/h}$ is accepted. Earns the tick *I wrote the unit in the …* in both parts.
+- In part c the peak values can be compared: the light needs a peak value of $6.0\,\text{V} \cdot \sqrt{2} = 8.5\,\text{V}$, and $v_\text{min} = v \cdot 8.5\,\text{V} : 14\,\text{V}$. Earns the tick *I wrote the starting equation and …*.
 
 ### Yleisiä virheitä
 - The period is read as the interval between zero crossings, which is only half a cycle, so the frequency is twice too large.
@@ -208,7 +208,7 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 **Principle:** The power loss is $P_\text{h} = RI^2$. At a voltage of $20\,\text{kV}$ the current is always $300\,\text{A}$, so the only way to reduce the loss is to reduce the resistance. The resistance is inversely proportional to the cross-sectional area, and the mass of the conductors is directly proportional to their volume.
 **Model answer:** *Required thickness.* For the loss to be the same as in the $110\,\text{kV}$ line, the resistance must be $846\,\text{kW} : 28.0\,\text{kW} \approx 30$ times smaller. The cross-sectional area must therefore be $30.25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. The diameter of a solid round conductor would be $2\sqrt{4.5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7.6\,\text{cm}$.
 
-*Amount of aluminium.* The mass of the present conductors is $2700\,\text{kg/m}^3 \cdot 5.0 \cdot 10^{4}\,\text{m}$ $\cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. The mass of the thick conductors would be $30$ times as much, about $610\,\text{t}$. The poles would have to carry all this.
+*Amount of aluminium.* The mass of the present conductors is $m = \rho l A = 2700\,\text{kg/m}^3$ $\cdot\, 5.0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. The mass of the thick conductors would be $30$ times as much, about $610\,\text{t}$. The poles would have to carry all this.
 
 *Why it pays to raise the voltage.* Raising the voltage reduces the current in the same ratio, and the loss depends on the square of the current: $5.5$ times the voltage reduces the loss by a factor of about $30$.
 
@@ -244,10 +244,10 @@ Conductors hanging between poles then swing apart and may swing back and slap to
 A current this large is possible only near the substation, where the resistance of the line up to the fault is small.
 
 ### Hyväksytään myös
-- Part a can be calculated directly with the formula $P_\text{h} = \dfrac{R P^2}{U^2}$, and part b from the result of part a with the ratio $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$.
-- In part c the voltage drop can be compared directly with the permitted deviation $0.10 \cdot 20\,\text{kV} = 2.0\,\text{kV}$.
-- In part d an estimate based on the cross-sectional area and the mass having to be about $30$ times as large is enough.
-- The short-circuit force of part e can be calculated from the force in normal operation using the square of the ratio of the currents: $0.012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8.5\,\text{N/m}$.
+- Part a can be calculated directly with the formula $P_\text{h} = \dfrac{R P^2}{U^2}$, and part b from the result of part a with the ratio $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$. Earns the tick *I wrote the starting equation and …* in both parts.
+- In part c the voltage drop can be compared directly with the permitted deviation $0.10 \cdot 20\,\text{kV} = 2.0\,\text{kV}$. Earns the tick *I wrote a conclusion that answers …*.
+- In part d an estimate based on the cross-sectional area and the mass having to be about $30$ times as large is enough. Earns the ticks *I wrote that the resistance would …* and *I wrote that the mass of …*.
+- The short-circuit force of part e can be calculated from the force in normal operation using the square of the ratio of the currents: $\dfrac{F}{l} = 0.012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8.5\,\text{N/m}$. Earns the tick *I wrote the starting equation and …*.
 
 ### Yleisiä virheitä
 - The length of the line is taken to be $25\,\text{km}$ although the circuit has two conductors, so the resistance and the losses are half of what they should be.
@@ -342,9 +342,9 @@ The waves then weaken each other when $2nd = (k + \tfrac{1}{2})\lambda$ and rein
 In the visible range it is twice $500\,\text{nm}$, so greenish light of $500\,\text{nm}$ is reinforced ($2nd = 2\lambda$). Red light of $667\,\text{nm}$ ($2nd = 1.5\lambda$) and violet of $400\,\text{nm}$ ($2nd = 2.5\lambda$) are weakened. That is why the window reflects greenish light, and the installer's suspicion is unfounded.
 
 ### Hyväksytään myös
-- In part a the temperature can be converted to degrees Celsius by subtracting $273$; the answer $1180\,{}^\circ\text{C}$ or $1176\,{}^\circ\text{C}$ is accepted.
-- In part c the angle $\beta$ can first be calculated from the condition $\cos\beta = \sin\alpha_\text{r}$, or directly from the equation $\sin\theta = \sqrt{n_1^2 - n_2^2}$, which follows from the same laws.
-- In part d a justified estimate of the reading accuracy between $\pm 0.05$ and $0.1\,\mu\text{m}$ is accepted.
+- In part a the temperature can be converted to degrees Celsius by subtracting $273$; the answer $1180\,{}^\circ\text{C}$ or $1176\,{}^\circ\text{C}$ is accepted. Earns the tick *I wrote the unit in the …*.
+- In part c the angle $\beta$ can first be calculated from the condition $\cos\beta = \sin\alpha_\text{r}$, or directly from the equation $\sin\theta = \sqrt{n_1^2 - n_2^2}$, which follows from the same laws. Earns the tick *I wrote the starting equation and …*.
+- In part d a justified estimate of the reading accuracy between $\pm 0.05$ and $0.1\,\mu\text{m}$ is accepted. Earns the tick *I wrote a size for the …*.
 
 ### Yleisiä virheitä
 - The temperature is calculated in degrees Celsius from Wien's law, or the wavelength is not converted to metres.
@@ -514,10 +514,10 @@ A longer wavelength requires a larger path difference and therefore a larger ang
 *Conclusion.* The claim is wrong: both observations are correct. The colours are separated by different phenomena, in the grating by interference and in the prism by refraction, so the order of the colours can be the opposite.
 
 ### Hyväksytään myös
-- In part a the horizontal axis can be chosen to show $k\lambda$ in metres or micrometres; the gradient is then in the corresponding unit.
-- The gradient in part b can also be read from two other points of the line far from each other. The answer $590$–$610$ lines per millimetre is accepted.
-- The wavelength in part c can also be read from the graph, once $\sin 20.7^\circ$ has first been calculated for the vertical axis.
-- The uncertainty in part d can also be estimated from the difference of the angles: the difference between the maxima of helium and sodium is only about $0.05^\circ$, which is below the reading accuracy.
+- In part a the horizontal axis can be chosen to show $k\lambda$ in metres or micrometres; the gradient is then in the corresponding unit. Earns the ticks *I chose $k\lambda$ and $\sin\theta$ as …* and *I labelled both axes of the …*.
+- The gradient in part b can also be read from two other points of the line far from each other. The answer $590$–$610$ lines per millimetre is accepted. Earns the tick *I read the slope from a …*.
+- The wavelength in part c can also be read from the graph, once $\sin 20.7^\circ$ has first been calculated for the vertical axis. Earns the tick *I substituted the values with their …*.
+- The uncertainty in part d can also be estimated from the difference of the angles: the difference between the maxima of helium and sodium is only about $0.05^\circ$, which is below the reading accuracy. Earns the tick *I wrote a size for the …*.
 
 ### Yleisiä virheitä
 - Only the wavelength is chosen for the horizontal axis of the graph, so the second-order points lie on a different line.

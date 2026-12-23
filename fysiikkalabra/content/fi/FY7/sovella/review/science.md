@@ -1,24 +1,29 @@
 VERDICT: PASS
-CONTENT-HASH: b1adef22b9b88866
+CONTENT-HASH: 785679f89624ea50
+
+Delta review of the rubric change (criteria to ticks): the corrected ticks (dc34f655, c24ea45f) and the sentences that name them.
 
 ## Blocking
-None.
+None. Both earlier findings are resolved:
+- fy7-s5 d tick 3 now accepts the second order with a better goniometer or finer grating, a 0,01° goniometer alone, or a clearly finer grating alone, with the angle difference written down.
+- fy7-s5 a tick 1 now accepts the axes either way round, with slope 1/d or d.
 
 ## Polish
-- fy7-s4 c (carried from round 2, still open): "kolme merkitsevää numeroa kuten taitekertoimissa" does not hold for θ. θ depends on n₁² − n₂², so n₂ = 1,42 ± 0,005 gives 12,0–15,5°. Either give θ ≈ 14° or justify three figures.
-- fy7-s2 c Kaava: N, B and A appear only to cancel in κ. A clause saying they stay constant would help, and the Periaate already says so. Not an error.
+- fy7-s3 d: in the new m = ρlA, ρ is density, but in part a it is resistivity. Part e writes ρ_Al for density; use it here too.
+- fy7-s5 d: the solution still presents only the second order with a further improvement. A "Hyväksytään myös" bullet for the other two would match the tick.
+- fy7-s1 e: the 27,3 kV bullet omits the comparison with the 10 % variation that its tick requires.
+- fy7-s2 c: the peak-value bullet shows numbers only; its tick requires symbols first.
+- fy7-s5 c: the graph-reading bullet does not say whether the equation tick is earned.
+- fy7-s2 a: the one-cycle bullet names its tick as "… useamman jakson …", which reads as the opposite method.
 
 ## Checked
-- Work queue 8g rewrote the Kaava steps. I checked each one symbolically: it starts from the basic law, the derivation is valid, and its last symbolic form is the one the Sijoitus step uses.
-  - s1 b: W = eU → ½mv² → v. s1 c: F_s = F_m → E = vB_s → U_s = vB_s d. s1 d: F_m = ma_r → B = m₁₁v/(er), r₁₀ = (m₁₀/m₁₁) r, Δx = 2(r − r₁₀).
-  - s2 b: f_p = f/14, v = πD f_p. s2 c: U = NBA·2πf/√2 and f = 14v/(πD) give U = κv with κ = 28NBA/(√2 D), which is correct; κ cancels in the ratio. s2 e: η = P_valo/P_otto with P_otto = Fv gives F = P_valo/(ηv).
-  - s3 a and b: R = ρl/A, I = P/U, P_h = RI² = ρ(l/A)(P/U)². s3 c: U = U_R + U_k. s3 e: F/l = IB = μ₀I²/(2πr) and G/l = ρ_Al A g.
-  - s4 c: n₁ sin α_r = n₂ sin 90°, β = 90° − α_r, θ = arcsin(n₁ sin β). s4 e: Δs = 2nd = λ/2 → d = λ/(4n); the Periaate states the k = 0 condition. s5 b: slope = 1/d, N = 1 mm/d.
-- I recomputed every number from the task data in my own script, side by side with tasks.json and answers.py. All agree:
-  - s1: 7,251·10⁵ m/s; 2900 V; 0,2069 T; 7,24 cm; v₁₀ 7,60·10⁵ m/s; mass ratio 0,910.
-  - s2: 33,3 Hz; 9,90 V; 18,85 km/h; 11,42 km/h; 0,955 N.
-  - s3: 9,40 Ω; 846 kW; 27,97 kW; 17,18 kV; 513 V; 4538 mm²; 7,60 cm; 20 t and 613 t; 0,012 and 8,53 N/m; 3,97 N/m (2,15× the weight; 0,30 %).
-  - s4: 1449 K (1176 °C); ±36 K; 80,44°; 13,84°; 362 nm; 2nd = 1000 nm.
-  - s5: slope 6,003·10⁻⁴ /nm (600 /mm); 589,1 nm; 586,4 and 591,8 nm; first order 20,64° and 20,70°; second order 44,84° and 44,97°.
-- No number, answer, task or rubric changed. The physics, scope, rubrics, point sums and Hyväksytään myös methods are as judged in round 2.
-- The content hash is b1adef22b9b88866 at both the start and the end of the review.
+- fy7-s3 b1: "at the same power" is back, so the inverse proportion of current and voltage is stated with its condition.
+- fy7-s3 d1, d2: resistance 1/30, area and mass 30-fold (5,5² = 30,25). The estimate satisfies both ticks.
+- fy7-s4 b3: asks only what the task asks.
+- fy7-s5 a1: sin θ = kλ/d gives a line through the origin, slope 1/d, or d with swapped axes.
+- fy7-s5 b1: one far point on a line through the origin is enough.
+- fy7-s5 d3, helium–sodium angle difference recomputed: 0,05° in the first order (above 0,01°), 0,14° in the second, 0,39° in the second with 800 lines/mm, 0,26° in the first with 1500 lines/mm.
+- Languages agree. Points unchanged (83 p).
+- Re-check, commit 6b33601a: every quoted tick name matches one tick.
+- Re-check, commit 3982e273: m = ρlA = 20 250 kg ≈ 20 t and F/l = 8,53 N/m are right; no number changed.
+- Hash same at start and end.

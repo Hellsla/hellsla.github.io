@@ -1,34 +1,30 @@
 VERDICT: PASS
-CONTENT-HASH: 30715bc328c977a1
+CONTENT-HASH: 850209141cb33a7a
+
+Delta review of the rubric change (criteria to ticks): the corrected ticks (dc34f655, c24ea45f) and the sentences that name them.
 
 ## Blocking
-None.
+None. Both earlier findings are resolved:
+- fy7-s5 d tick 3 now accepts the second order with a better goniometer or finer grating, a 0,01° goniometer alone, or a clearly finer grating alone, with the angle difference written down.
+- fy7-s5 a tick 1 now accepts the axes either way round, with slope 1/d or d.
 
 ## Polish
-- fy7-s3 c, rubric `conclusion`: the detail adds the 110 kV voltage drop, which part c does not ask for. Mark it optional.
-- fy7-s3 e: the force computed with effective currents is the time average; with AC the instantaneous force peaks at twice that. Add "on average" (B, minor; the conclusion holds).
-- fy7-s2 e, reasonableness: "felt most on an uphill" assumes the lamp still gets its full power at low speed, but part c's model says U ∝ v. Add that condition (B, minor).
-- Still open from round 1:
-  - fy7-s5 e: "because violet light travels more slowly" should read "that is".
-  - fy7-s2 d: "the core is made of" should read "is usually made of".
-  - fy7-s1 e: "up to 10 % below the full value".
+- fy7-s3 d: in the new m = ρlA, ρ is density, but in part a it is resistivity. Part e writes ρ_Al for density; use it here too.
+- fy7-s5 d: the solution still presents only the second order with a further improvement. A "Hyväksytään myös" bullet for the other two would match the tick.
+- fy7-s1 e: the 27,3 kV bullet omits the comparison with the 10 % variation that its tick requires.
+- fy7-s2 c: the peak-value bullet shows numbers only; its tick requires symbols first.
+- fy7-s5 c: the graph-reading bullet does not say whether the equation tick is earned.
+- fy7-s4 b tick 3 says "billet", while the rest of the set says "slab". Use one word.
+- fy7-s5 b tick 1: "marked the points" is narrower than fi "merkitsin … näkyviin"; the solution writes the coordinates. "Marked or wrote down" would cover both.
 
 ## Checked
-- 8g Formula steps (every part): each starts from its basic law and solves symbolically before substituting:
-  - s1: eU = ½mv²; F_s = F_m → U_s = vB_sd; F_m = ma_r → B, r₁₀, Δx.
-  - s2: v = πDf/14; κ = 28NBA/(√2 D), verified; η, P = Fv.
-  - s3: R, I, P_h; U = U_R + U_mine; B → F/l, G/l.
-  - s4: n₁ sin α_r = n₂ → θ; 2nd = λ/2.
-  - s5: a = 1/d.
-
-  The algebra and the stated conditions are correct.
-- I recomputed every answer with my own script. All agree with answers.py and the solutions:
-  - s1: 7.251·10⁵ m/s, 2.90 kV, 0.207 T, 7.24 cm.
-  - s2: 33.3 Hz, 9.90 V, 18.8 and 11.4 km/h, 0.955 N.
-  - s3: 9.40 Ω, 846 and 28.0 kW, 17.18 kV, 7.6 cm, 613 t, 0.012 and 8.53 N/m, 3.97 N/m.
-  - s4: 1176 °C, 80.44°, 13.84°, ±36 K, 362 nm.
-  - s5: 600 lines/mm, 589.1 nm, 586.4–591.8 nm, 20.64/20.70° and 44.84/44.98°.
-- Directions: the magnetic force points up and the upper plate is positive; the analyser beam curves up as drawn; opposite currents repel; both film reflections invert.
-- Figures: the Planck peak is at 2.000 µm, the signal has a 30 ms period and a 14 V peak, and the fibre angles are marked as exaggerated.
-- Scope: FY7 only.
-- Points add up, the alternatives are correct, and no data is invented.
+- fy7-s3 b1: "at the same power" is back, so the inverse proportion of current and voltage is stated with its condition.
+- fy7-s3 d1, d2: resistance 1/30, area and mass 30-fold (5,5² = 30,25). The estimate satisfies both ticks.
+- fy7-s4 b3: asks only what the task asks.
+- fy7-s5 a1: sin θ = kλ/d gives a line through the origin, slope 1/d, or d with swapped axes.
+- fy7-s5 b1: one far point on a line through the origin is enough.
+- fy7-s5 d3, helium–sodium angle difference recomputed: 0,05° in the first order (above 0,01°), 0,14° in the second, 0,39° in the second with 800 lines/mm, 0,26° in the first with 1500 lines/mm.
+- Languages agree. Points unchanged (83 p).
+- Re-check, commit 6b33601a: every quoted tick name matches one tick.
+- Re-check, commit 3982e273: m = ρlA = 20 250 kg ≈ 20 t and F/l = 8,53 N/m are right; no number changed.
+- Hash same at start and end.

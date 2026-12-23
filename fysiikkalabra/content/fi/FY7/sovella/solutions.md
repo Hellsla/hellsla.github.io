@@ -69,9 +69,9 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 *Johtopäätös.* Ehdotus ei käy. Valitsin valitsee nopeuden, ei massaa, ja energian vaihdellessa sen läpi pääsee myös boori-10-ioneja. Vasta analysointimagneetti erottaa samalla nopeudella kulkevat ionit massan mukaan, koska radan säde on silloin suoraan verrannollinen massaan.
 
 ### Hyväksytään myös
-- b-kohdan nopeuden voi laskea myös liike-energian kautta: ensin $W = eU = 4{,}806 \cdot 10^{-15}\,\text{J}$ ja sitten $v = \sqrt{2W : m_{11}}$.
-- d-kohdan etäisyyden voi laskea myös laskemalla ensin boori-10-ionien säde suoraan yhtälöstä $r_{10} = \dfrac{m_{10} v}{eB}$. Vastaukseksi hyväksytään $7{,}2$–$7{,}3\,\text{cm}$.
-- e-kohdassa riittää myös perustelu, jossa lasketaan boori-10-ionin kiihdytysjännite, jolla se saisi oikean nopeuden: $0{,}91 \cdot 30{,}0\,\text{kV} \approx 27{,}3\,\text{kV}$.
+- b-kohdan nopeuden voi laskea myös liike-energian kautta: ensin $W = eU = 4{,}806 \cdot 10^{-15}\,\text{J}$ ja sitten $v = \sqrt{2W : m_{11}}$. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
+- d-kohdan etäisyyden voi laskea myös laskemalla ensin boori-10-ionien säde suoraan yhtälöstä $r_{10} = \dfrac{m_{10} v}{eB}$. Vastaukseksi hyväksytään $7{,}2$–$7{,}3\,\text{cm}$. Täyttää rastit *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …* ja *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- e-kohdassa riittää myös perustelu, jossa lasketaan boori-10-ionin kiihdytysjännite, jolla se saisi oikean nopeuden: $0{,}91 \cdot 30{,}0\,\text{kV} \approx 27{,}3\,\text{kV}$. Täyttää rastin *Laskin, että boori-10-ioni kulkee läpi, jos …*.
 
 ### Yleisiä virheitä
 - Magneettinen voima piirretään nopeuden tai kentän suuntaan, tai sen suunta päätellään negatiivisen varauksen säännöllä.
@@ -134,9 +134,9 @@ Silloin sen liike-energia on $\tfrac{1}{2} m_{10} v^2$, kun boori-11-ionin on $\
 **Järkevyys:** Ilmanvastus ja vierimisvastus ovat tällä vauhdilla yhteensä noin $10\,\text{N}$, joten valo lisää vastusta noin kymmenesosan. Ero tuntuu, mutta se on pieni; esimerkiksi $1\,\%$:n ylämäki lisää $90\,\text{kg}$:n pyöräilijälle ja pyörälle noin $9\,\text{N}$. Hitaammin ajettaessa sama teho vaatii suuremman voiman, joten valo tuntuu ylämäessä eniten.
 
 ### Hyväksytään myös
-- a-kohdassa jaksonajan voi lukea yhdestäkin jaksosta, esimerkiksi kahden peräkkäisen huipun väliltä $37{,}5\,\text{ms} - 7{,}5\,\text{ms} = 30\,\text{ms}$.
-- b- ja c-kohdan vastaukset voi antaa metreinä sekunnissa; c-kohdassa hyväksytään $11$–$12\,\text{km/h}$.
-- c-kohdassa voi verrata huippuarvoja: valo tarvitsee huippuarvon $6{,}0\,\text{V} \cdot \sqrt{2} = 8{,}5\,\text{V}$, ja $v_\text{min} = v \cdot 8{,}5\,\text{V} : 14\,\text{V}$.
+- a-kohdassa jaksonajan voi lukea yhdestäkin jaksosta, esimerkiksi kahden peräkkäisen huipun väliltä $37{,}5\,\text{ms} - 7{,}5\,\text{ms} = 30\,\text{ms}$. Täyttää rastin *Luin kuvaajalta jakson pituuden useamman jakson …*.
+- b- ja c-kohdan vastaukset voi antaa metreinä sekunnissa; c-kohdassa hyväksytään $11$–$12\,\text{km/h}$. Täyttää kummankin kohdan rastin *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
+- c-kohdassa voi verrata huippuarvoja: valo tarvitsee huippuarvon $6{,}0\,\text{V} \cdot \sqrt{2} = 8{,}5\,\text{V}$, ja $v_\text{min} = v \cdot 8{,}5\,\text{V} : 14\,\text{V}$. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 
 ### Yleisiä virheitä
 - Jaksonajaksi luetaan nollakohtien väli, joka on vain puoli jaksoa, jolloin taajuus on kaksinkertainen.
@@ -190,7 +190,7 @@ $\approx 5{,}2\,\text{MW}$.
 **Periaate:** Häviöteho on $P_\text{h} = RI^2$. Kun jännite on $20\,\text{kV}$, virta on aina $300\,\text{A}$, joten ainoa keino pienentää häviötä on pienentää resistanssia. Resistanssi on kääntäen verrannollinen poikkipinta-alaan, ja johtimien massa on suoraan verrannollinen niiden tilavuuteen.
 **Mallivastaus:** *Tarvittava paksuus.* Jotta häviö olisi sama kuin $110\,\text{kV}$:n johdossa, resistanssin on oltava $846\,\text{kW} : 28{,}0\,\text{kW} \approx 30$ kertaa pienempi. Poikkipinta-alan on siis oltava $30{,}25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. Umpinaisen pyöreän johtimen halkaisija olisi $2\sqrt{4{,}5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7{,}6\,\text{cm}$.
 
-*Alumiinin määrä.* Nykyisten johtimien massa on $2700\,\text{kg/m}^3 \cdot 5{,}0 \cdot 10^{4}\,\text{m}$ $\cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
+*Alumiinin määrä.* Nykyisten johtimien massa on $m = \rho l A = 2700\,\text{kg/m}^3$ $\cdot\, 5{,}0 \cdot 10^{4}\,\text{m}$ $\cdot\, 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. Paksujen johtimien massa olisi $30$-kertainen, noin $610\,\text{t}$. Pylväiden pitäisi kantaa tämä kaikki.
 
 *Miksi jännite kannattaa nostaa.* Jännitteen nostaminen pienentää virtaa samassa suhteessa, ja häviö riippuu virran neliöstä: $5{,}5$-kertainen jännite pienentää häviön noin $30$:nteen osaan. Paksumpi johdin pienentää häviötä vain samassa suhteessa kuin poikkipinta-ala kasvaa, joten saman tuloksen saamiseksi johdinta on paksunnettava $30$-kertaisesti.
 
@@ -222,10 +222,10 @@ Pylväiden välillä roikkuvat johtimet heilahtavat silloin erilleen ja voivat h
 Näin suuri virta on mahdollinen vain lähellä sähköasemaa, jossa johdon resistanssi vikapaikkaan asti on pieni.
 
 ### Hyväksytään myös
-- a-kohdan voi laskea suoraan kaavalla $P_\text{h} = \dfrac{R P^2}{U^2}$, ja b-kohdan a-kohdan tuloksesta suhteella $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$.
-- c-kohdassa voi verrata jännitehäviötä suoraan sallittuun poikkeamaan $0{,}10 \cdot 20\,\text{kV} = 2{,}0\,\text{kV}$.
-- d-kohdassa riittää arvio, joka perustuu siihen, että poikkipinta-alan ja massan on oltava noin $30$-kertaiset.
-- e-kohdan oikosulkuvoiman voi laskea normaalikäytön voimasta virtojen suhteen neliöllä: $0{,}012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8{,}5\,\text{N/m}$.
+- a-kohdan voi laskea suoraan kaavalla $P_\text{h} = \dfrac{R P^2}{U^2}$, ja b-kohdan a-kohdan tuloksesta suhteella $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$. Täyttää kummankin kohdan rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
+- c-kohdassa voi verrata jännitehäviötä suoraan sallittuun poikkeamaan $0{,}10 \cdot 20\,\text{kV} = 2{,}0\,\text{kV}$. Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa kysymykseen ja …*.
+- d-kohdassa riittää arvio, joka perustuu siihen, että poikkipinta-alan ja massan on oltava noin $30$-kertaiset. Täyttää rastit *Kirjoitin, että resistanssin pitäisi olla noin …* ja *Kirjoitin, että johtimien massa kasvaisi samalla …*.
+- e-kohdan oikosulkuvoiman voi laskea normaalikäytön voimasta virtojen suhteen neliöllä: $\dfrac{F}{l} = 0{,}012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8{,}5\,\text{N/m}$. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
 
 ### Yleisiä virheitä
 - Johdon pituudeksi otetaan $25\,\text{km}$, vaikka virtapiirissä on kaksi johdinta, jolloin resistanssi ja häviöt ovat puolet liian pienet.
@@ -308,9 +308,9 @@ Silloin aallot heikentävät toisiaan, kun $2nd = (k + \tfrac{1}{2})\lambda$, ja
 Näkyvän valon alueella se on kaksi kertaa $500\,\text{nm}$, joten vihertävä valo $500\,\text{nm}$ vahvistuu ($2nd = 2\lambda$). Punainen valo $667\,\text{nm}$ ($2nd = 1{,}5\lambda$) ja violetti $400\,\text{nm}$ ($2nd = 2{,}5\lambda$) heikkenevät. Siksi ikkuna heijastaa vihertävää valoa, ja asentajan epäily on aiheeton.
 
 ### Hyväksytään myös
-- a-kohdassa lämpötilan voi muuttaa celsiusasteiksi vähentämällä $273$; vastaukseksi hyväksytään $1180\,{}^\circ\text{C}$ tai $1176\,{}^\circ\text{C}$.
-- c-kohdassa voi laskea ensin kulman $\beta$ ehdosta $\cos\beta = \sin\alpha_\text{r}$ tai suoraan yhtälöstä $\sin\theta = \sqrt{n_1^2 - n_2^2}$, joka seuraa samoista laeista.
-- d-kohdassa lukutarkkuudeksi hyväksytään perusteltu arvio välillä $\pm 0{,}05$–$0{,}1\,\mu\text{m}$.
+- a-kohdassa lämpötilan voi muuttaa celsiusasteiksi vähentämällä $273$; vastaukseksi hyväksytään $1180\,{}^\circ\text{C}$ tai $1176\,{}^\circ\text{C}$. Täyttää rastin *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
+- c-kohdassa voi laskea ensin kulman $\beta$ ehdosta $\cos\beta = \sin\alpha_\text{r}$ tai suoraan yhtälöstä $\sin\theta = \sqrt{n_1^2 - n_2^2}$, joka seuraa samoista laeista. Täyttää rastin *Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen …*.
+- d-kohdassa lukutarkkuudeksi hyväksytään perusteltu arvio välillä $\pm 0{,}05$–$0{,}1\,\mu\text{m}$. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden …*.
 
 ### Yleisiä virheitä
 - Lämpötila lasketaan celsiusasteina Wienin laista, tai aallonpituutta ei muunneta metreiksi.
@@ -472,10 +472,10 @@ Siksi tarvitaan lisäksi tiheämpi hila, jossa kulmat ovat suurempia, tai tarkem
 *Johtopäätös.* Väite on väärä: kumpikin havainto on oikein. Värit erottuvat eri ilmiöiden vuoksi, hilassa interferenssin ja prismassa taittumisen, joten värien järjestys voi olla päinvastainen.
 
 ### Hyväksytään myös
-- a-kohdassa vaaka-akselille voi valita $k\lambda$:n metreinä tai mikrometreinä; silloin kulmakerroin on vastaavassa yksikössä.
-- b-kohdan kulmakertoimen voi lukea kahdesta muustakin kaukana toisistaan olevasta suoran pisteestä. Vastaukseksi hyväksytään $590$–$610$ viivaa millimetrillä.
-- c-kohdan aallonpituuden voi lukea myös kuvaajalta, kun pystyakselilta on ensin laskettu $\sin 20{,}7^\circ$.
-- d-kohdan epävarmuuden voi arvioida myös kulmien erosta: heliumin ja natriumin maksimien ero on vain noin $0{,}05^\circ$, mikä on alle lukematarkkuuden.
+- a-kohdassa vaaka-akselille voi valita $k\lambda$:n metreinä tai mikrometreinä; silloin kulmakerroin on vastaavassa yksikössä. Täyttää rastit *Valitsin akseleiksi $k\lambda$:n ja $\sin\theta$:n ja …* ja *Merkitsin kuvaajan kummallekin akselille suureen ja …*.
+- b-kohdan kulmakertoimen voi lukea kahdesta muustakin kaukana toisistaan olevasta suoran pisteestä. Vastaukseksi hyväksytään $590$–$610$ viivaa millimetrillä. Täyttää rastin *Luin kulmakertoimen origon kautta kulkevalta suoralta …*.
+- c-kohdan aallonpituuden voi lukea myös kuvaajalta, kun pystyakselilta on ensin laskettu $\sin 20{,}7^\circ$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- d-kohdan epävarmuuden voi arvioida myös kulmien erosta: heliumin ja natriumin maksimien ero on vain noin $0{,}05^\circ$, mikä on alle lukematarkkuuden. Täyttää rastin *Kirjoitin mittauksen epävarmuudelle suuruuden …*.
 
 ### Yleisiä virheitä
 - Kuvaajan vaaka-akselille valitaan pelkkä aallonpituus, jolloin toisen kertaluvun pisteet ovat eri suoralla.

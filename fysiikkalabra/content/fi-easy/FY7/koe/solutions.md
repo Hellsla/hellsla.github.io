@@ -165,7 +165,7 @@ Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}
 - Sanotaan, että magneettikenttä kiihdyttää elektronin nopeammaksi.
 
 ### Hyväksytään myös
-- Kohdassa b kulmakerroin laskentaohjelman pienimmän neliösumman sovituksesta ($1{,}74 \cdot 10^{11}\,\text{C/kg}$) kuvaajalta luetun kulmakertoimen sijaan, kun tulos on välillä $(1{,}65\text{–}1{,}83) \cdot 10^{11}\,\text{C/kg}$.
+- Kohdassa b kulmakerroin laskentaohjelman pienimmän neliösumman sovituksesta ($1{,}74 \cdot 10^{11}\,\text{C/kg}$) kuvaajalta luetun kulmakertoimen sijaan, kun tulos on välillä $(1{,}65\text{–}1{,}83) \cdot 10^{11}\,\text{C/kg}$. Täyttää rastin *Määritin kulmakertoimen kahdesta kaukana olevasta suoran …*.
 
 ## fy7-k3
 
@@ -210,7 +210,7 @@ Sähköteho on $eI = 0{,}30\,\text{V} \cdot 0{,}50\,\text{A} = 0{,}15\,\text{W}$
 - Sanotaan, että induktiovirta ”luo energiaa” (d).
 
 ### Hyväksytään myös
-- Kohdassa b virran suunta voimasta varauksiin, $q\overline{v} \times \overline{B}$, kun tulos on sauvassa ylöspäin ja perustelu on selvä. Lenzin lain perustelu arvioidaan silti.
+- Kohdassa b virran suunta voimasta varauksiin, $q\overline{v} \times \overline{B}$, kun tulos on sauvassa ylöspäin ja perustelu on selvä. Lenzin lain perustelu arvioidaan silti. Täyttää rastin *Kirjoitin, että Lenzin lain mukaan indusoitunut …*, kun kirjoitit myös Lenzin lain perustelun.
 
 ## fy7-k4
 
@@ -466,5 +466,6 @@ Mitatulla lämpötila-alueella $2200$–$3000\,\text{K}$ huippu on aallonpituuks
 - Ekstrapolointia (e) pidetään yhtä luotettavana kuin mitattua aluetta.
 
 ### Hyväksytään myös
-- Kohdassa a kuvaaja $(1/\lambda_\text{max}, T)$, jossa $T$ on pystyakselilla. Suora kulkee origon kautta, ja sen kulmakerroin on $b$.
+- Kohdassa a kuvaaja $(1/\lambda_\text{max}, T)$, jossa $T$ on pystyakselilla. Suora kulkee origon kautta, ja sen kulmakerroin on $b$. Täyttää rastit *Valitsin muuttujat, joilla kuvaaja on suora …* ja *Piirsin suoran origon kautta, koska mallissa …*.
 - Kohdassa b kulmakerroin laskentaohjelman sovituksesta origon kautta ($2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) kahden luetun pisteen sijaan.
+ Täyttää rastin *Määritin kulmakertoimen kahdesta kaukana olevasta suoran …*.

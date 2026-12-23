@@ -1,22 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: b1adef22b9b88866
+CONTENT-HASH: 785679f89624ea50
 
 ## Blocking
 None.
 
 ## Polish
-- fy7-s5 a: "kuvaaja, jonka kaikkiin kuuteen pisteeseen sopii sama origon kautta kulkeva suora" gives away that the model is linear through the origin. The rubric then asks the student to justify the axes (kλ, sin θ), so the demand is reduced. Better: "Muodosta mittauksista kuvaaja, josta hilan viivatiheys voidaan määrittää."
-- fy7-s4 c names the concept ("rajakulma", "heijastuu kokonaan"). Acceptable at this level, but "kuidun ytimen ja kuoren rajapinta" alone would be more independent.
-- fy7-s2 c Kaava: introduces N, B, A, which the task never gives. One line in Periaate saying they are the coil's constants, which cancel, would help.
-- fy7-s4 e Kaava: "Δs = ½λ" is valid only for the destructive condition. Periaate says so, but one more row, "heikennys: Δs = λ/2", would help.
-- Workload: five tasks of 16–17 points and 25 parts is heavy for a 2 op course. Acceptable, but do not add more.
-- Coverage: the gap "kuvaajan laatiminen aineistosta, 2 p" is real in the counter, but fy7-s5 a (5 p) closes it in substance (the counter apparently counts only the tagged criteria). No task covers polarisation, ferromagnetism or the motor and loudspeaker. Not a coverage gap as the file defines it, since all six competencies are covered.
+- s5 a, tick 1: one tick now holds choosing the axes, the line through the origin and the slope (the build's tick check flags fi for this). A student with only some of these cannot tell whether to tick. MEANING: splitting or trimming changes the tick.
+- s5 b, graph tick: a gradient taken from a software fit still cannot be ticked. MEANING: adding the fit would widen the tick.
+- s5 d, tick 3: it now accepts a 0.01° goniometer or a clearly finer grating on its own, but the model solution presents these only alongside the second order. One "Hyväksytään myös" sentence would show the student they count.
+- s3 d, tick 1 detail: it gives the 7.6 cm thickness without the 4500 mm^2 area it follows from, since the tick no longer names the area.
+- s1 b, "Hyväksytään myös": the energy route computes W numerically before solving v, although the equation tick says "before substituting numbers".
+- s5 c, "Hyväksytään myös": the graph route names only the calculation tick, so whether the equation tick is earned is unclear.
+- s3 d, model solution: in m = ρlA the symbol ρ now means density, while the same task uses ρ for resistivity. A distinct symbol or the word "density" at the formula would avoid the confusion.
 
 ## Checked
-- Level: all five tasks are authentic and unfamiliar (ion implanter, hub dynamo, mine grid connection, pyrometer, hydrogen lamp). They have connected parts of rising demand, source material (graph, spectrum, table), and no heading or prompt that names a formula.
-- Variety: charged particles, induction, transmission, thermal radiation with a fibre and a thin film, grating with a graph. The word tasks "Arvioi väitettä" (evaluate a claim) are good misconception tests (s1 e, s2 d, s3 d, s5 d, s5 e).
-- Rubrics: fair, the shared keys are used, and the points total correctly. No points go to irrelevant things.
-- Kaava step (work queue 8g): checked in every task. It runs basic law, then derived formula, then symbolic simplification, and the substitution follows the last symbolic form. Examples are s1 b (W = eU → ΔE_k → v), s3 a (R = ρl/A, P = UI → P_h), s2 e (η → P_otto = Fv → F). The diagram comes before the equations in s1 a. The Kaava step is missing only in word parts, which is fine.
-- Solutions: all seven steps are present and each includes a check of reasonableness. They state the assumptions (s2 c) and give accepted alternatives.
-- Common mistakes: real and specific (a factor of 2 in the period, 2π versus π, one conductor length versus two, the root-two factor, the order of the swapped refractive indices).
-- Physics claims: not judged (science reviewer).
+- Delta review of the rubric change and its teacher-approved corrections (commits dc34f655, c24ea45f): ticks s3 b1, d1, d2; s4 b3; s5 a1, b1, d3, and the "Hyväksytään myös" sentences naming them. The rest rests on the earlier delta review.
+- Fixed since the last report: the second act in s4 b3; the s3 d ticks now match the 30-fold estimate; s5 b1 now matches its detail and the solution; s3 b1 states the same-power condition.
+- Each changed tick is something a student can see in their own answer; points and part sums unchanged.
+- Naming sentences point to the new tick openings.
+- The changed fi ticks were read with their details.
+- Commit 6b33601a: shortened tick-name quotations in "Hyväksytään myös"; each still identifies its tick.
+- Commit 3982e273: the two s3 formulas with the quantity in front (m =, F/l =) are correct.

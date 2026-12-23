@@ -196,6 +196,7 @@
   },
   {
    "id": "fy7-k2",
+   "rasti": true,
    "title": "Elektronisuihku magneettikentässä",
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia.",
@@ -208,7 +209,7 @@
      "text": "Laske $r^2$ ja piirrä $(U, r^2)$-kuvaaja virhepalkkeineen. Neliön epävarmuus saadaan säteen epävarmuudesta: $\\Delta(r^2) \\approx 2r\\,\\Delta r$. Sovita pisteisiin suora.",
      "criteria": [
       {
-       "text": "Laskee neliöt oikein: $r^2 \\approx 1{,}44$, $2{,}12$, $2{,}92$, $3{,}48$ ja $4{,}36 \\cdot 10^{-3}\\,\\text{m}^2$.",
+       "text": "Laskin neliöt: $r^2 \\approx 1{,}44$, $2{,}12$, $2{,}92$, $3{,}48$ ja $4{,}36 \\cdot 10^{-3}\\,\\text{m}^2$.",
        "tag": "math",
        "points": 1
       },
@@ -217,14 +218,19 @@
        "points": 1
       },
       {
-       "key": "graph_points",
+       "text": "Merkitsin jokaisen mittauksen omaksi pisteekseen oikeaan kohtaan. Piirsin pisteisiin virhepalkit $\\pm 2r\\Delta r$.", "tag": "graph",
        "points": 1,
        "detail": "Jokaiseen pisteeseen on piirretty virhepalkki $\\pm 2r\\Delta r$. Palkkien pituus on $(0{,}08\\text{–}0{,}13) \\cdot 10^{-3}\\,\\text{m}^2$ pisteen kummallakin puolella."
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "Pisteisiin on sovitettu suora, joka kulkee kaikkien virhepalkkien lähellä. Suora ei ole murtoviiva."
+       "text": "Piirsin pisteisiin suoran. En yhdistänyt pisteitä murtoviivaksi.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Piirsin suoran kaikkien virhepalkkien läheltä.",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -245,7 +251,8 @@
        "detail": "Energiasta $eU = \\tfrac{1}{2} m_\\text{e} v^2$ ja ympyräliikkeestä $evB = m_\\text{e}v^2 / r$ saadaan $r^2 = \\dfrac{2m_\\text{e}}{eB^2}\\,U$. Suoran kulmakerroin on siis $\\tfrac{2m_\\text{e}}{eB^2}$. Siitä saadaan $\\tfrac{e}{m_\\text{e}} = \\tfrac{2}{B^2 \\cdot \\text{kulmakerroin}}$."
       },
       {
-       "key": "graph_read",
+       "text": "Määritin kulmakertoimen kahdesta kaukana olevasta suoran pisteestä ja kirjoitin pisteet näkyviin. Tai käytin tietokoneen sovitusta ja kirjoitin tuloksen.",
+       "tag": "graph",
        "points": 1,
        "detail": "Kulmakerroin määritetään kuvaajalta. Voit lukea suoralta kaksi kaukana toisistaan olevaa pistettä, esimerkiksi $(80\\,\\text{V};\\ 1{,}4 \\cdot 10^{-3}\\,\\text{m}^2)$ ja $(240\\,\\text{V};\\ 4{,}3 \\cdot 10^{-3}\\,\\text{m}^2)$. Voit myös käyttää laskentaohjelman sovitusta."
       },
@@ -272,9 +279,16 @@
      },
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Jyrkin ja loivin suora antavat suureelle $e / m_\\text{e}$ ääriarvot $\\approx 1{,}68 \\cdot 10^{11}\\,\\text{C/kg}$ ja $1{,}85 \\cdot 10^{11}\\,\\text{C/kg}$. Epävarmuus on niiden eron puolikas, noin $0{,}08 \\cdot 10^{11}\\,\\text{C/kg}$."
+       "text": "Piirsin jyrkimmän ja loivimman suoran kaikkien virhepalkkien sisään. Laskin kummastakin $e / m_\\text{e}$:n.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Noin $1{,}68$ ja $1{,}85 \\cdot 10^{11}\\,\\text{C/kg}$."
+      },
+      {
+       "text": "Laskin epävarmuudeksi ääriarvojen eron puolikkaan.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Noin $0{,}08 \\cdot 10^{11}\\,\\text{C/kg}$."
       },
       {
        "key": "conclusion",
@@ -290,12 +304,17 @@
      "text": "Selitä, miksi elektronin rata magneettikentässä on ympyrä. Selitä myös, miksi magneettikenttä ei muuta elektronin nopeuden suuruutta.",
      "criteria": [
       {
-       "text": "Selittää, että magneettinen voima on aina kohtisuorassa nopeutta ja kentän suuntaa vastaan. Voima kääntää nopeuden suuntaa ja toimii keskeisvoimana, joten rata on ympyrä.",
+       "text": "Kirjoitin, että magneettinen voima on aina kohtisuorassa nopeutta ja kenttää vastaan.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Selittää, että voima on kohtisuorassa liikesuuntaa vastaan, joten se ei tee työtä. Liike-energia ja nopeuden suuruus pysyvät vakioina.",
+       "text": "Kirjoitin, että voima kääntää nopeuden suuntaa ja toimii keskeisvoimana. Siksi rata on ympyrä.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että kohtisuora voima ei tee työtä. Siksi liike-energia ja nopeuden suuruus eivät muutu.",
        "tag": "concept",
        "points": 1
       }
@@ -315,6 +334,7 @@
   },
   {
    "id": "fy7-k3",
+   "rasti": true,
    "title": "Liukuva sauva kiskoilla",
    "source": "example",
    "source_note": "Tilanne ja arvot on keksitty esimerkiksi.",
@@ -354,12 +374,12 @@
      "text": "Mihin suuntaan virta kulkee sauvassa: paperin tasossa ylöspäin vai alaspäin? Perustele Lenzin lain avulla. Lenzin laki kertoo, että indusoituva virta vastustaa vuon muutosta.",
      "criteria": [
       {
-       "text": "Toteaa, että silmukan läpi paperin sisään menevä vuo kasvaa, koska silmukan pinta-ala kasvaa.",
+       "text": "Kirjoitin, että vuo silmukan läpi paperin sisään kasvaa, koska silmukan pinta-ala kasvaa.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Päättelee Lenzin lain mukaan, että indusoitunut kenttä vastustaa muutosta ja osoittaa paperin tasosta ulos. Virta kiertää silmukassa siis vastapäivään.",
+       "text": "Kirjoitin, että Lenzin lain mukaan indusoitunut kenttä osoittaa paperista ulos. Siksi virta kiertää vastapäivään.",
        "tag": "concept",
        "points": 1
       },
@@ -391,9 +411,14 @@
      ],
      "criteria": [
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "Virta on $I = e / R$ ja voima on $F = IlB\\sin 90^\\circ$. Vakionopeudella vetävä voima on yhtä suuri kuin magneettinen voima. Siksi vetoteho on $P = Fv$."
+       "text": "Kirjoitin virran $I = e / R$ ja voiman $F = IlB$.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että vetävä voima on yhtä suuri kuin magneettinen voima. Kirjoitin vetotehon $P = Fv$.",
+       "tag": "math",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -407,7 +432,7 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Vertaa vetotehoa vastuksen lämpötehoon $I^2R = 0{,}15\\,\\text{W}$. Ne ovat yhtä suuret."
+       "detail": "Vertailu vastuksen lämpötehoon $I^2R = 0{,}15\\,\\text{W}$: tehot ovat yhtä suuret."
       }
      ]
     },
@@ -418,17 +443,22 @@
      "text": "Selitä energiaperiaatteella, miksi induktiovirran suunta ei voi olla päinvastainen. Selitä myös, mihin sauvaa vetävä teho päätyy.",
      "criteria": [
       {
-       "text": "Selittää, että päinvastaisessa suunnassa magneettinen voima työntäisi sauvaa eteenpäin. Sauva kiihtyisi ja virta kasvaisi. Energiaa syntyisi tyhjästä, mikä on ristiriidassa energian säilymisen kanssa.",
-       "tag": "concept",
-       "points": 2
-      },
-      {
-       "text": "Selittää, että sauvan liikettä vastustava magneettinen voima tekee negatiivista työtä. Vetävän voiman tekemä työ muuttuu sähköenergiaksi.",
+       "text": "Kirjoitin, että toiseen suuntaan voima työntäisi sauvaa eteenpäin. Sauva kiihtyisi ja virta kasvaisi.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Toteaa, että sähköteho $eI = 0{,}15\\,\\text{W}$ muuttuu vastuksessa sisäenergiaksi. Sisäenergia siirtyy lämpönä ympäristöön. Tämä on sama kuin vetoteho.",
+       "text": "Kirjoitin, että silloin energiaa syntyisi tyhjästä. Se on vastoin energian säilymistä.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että liikettä vastustava magneettinen voima tekee negatiivista työtä ja vetävän voiman työ muuttuu sähköenergiaksi.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että sähköteho $eI = 0{,}15\\,\\text{W}$ muuttuu vastuksessa sisäenergiaksi. Se on sama kuin vetoteho.",
        "tag": "communication",
        "points": 1
       }
@@ -448,6 +478,7 @@
   },
   {
    "id": "fy7-k4",
+   "rasti": true,
    "title": "Pyörivä käämi ja muuntaja",
    "source": "example",
    "source_note": "Mittaus ja arvot on keksitty esimerkiksi.",
@@ -475,7 +506,8 @@
      ],
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "Luin kuvaajasta jännitteen huippuarvon ja jakson.",
+       "tag": "graph",
        "points": 1,
        "detail": "Huippuarvo on $e_0 \\approx 17{,}5\\,\\text{V}$ ja jakso on $T = 25\\,\\text{ms}$. Peräkkäisten nollakohtien väli on esimerkiksi $12{,}5\\,\\text{ms}$."
       },
@@ -548,7 +580,7 @@
        "detail": "Ideaalisen muuntajan yhtälö on $\\tfrac{U_1}{U_2} = \\tfrac{N_1}{N_2} = \\tfrac{I_2}{I_1}$. Siitä ratkaistaan $N_2 = N_1 U_2 / U_1$ ja $I_1 = I_2 U_2 / U_1$."
       },
       {
-       "text": "Laskee toisiovirran kuorman tehosta: $I_2 = P / U_2 = 0{,}20\\,\\text{A}$.",
+       "text": "Laskin toisiovirran kuorman tehosta: $I_2 = P / U_2 = 0{,}20\\,\\text{A}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -570,14 +602,24 @@
      "text": "Selitä, miksi muuntaja toimii vain vaihtovirralla. Selitä myös, miksi sähköä siirretään voimalinjoissa suurella jännitteellä.",
      "criteria": [
       {
-       "text": "Selittää, että muuntaja tarvitsee ensiökäämin muuttuvan magneettivuon. Muuttuva vuo indusoi toisiojännitteen. Tasavirta antaa vakiovuon, joten toisioon ei indusoidu jännitettä.",
+       "text": "Kirjoitin, että toisiojännite syntyy vain, kun ensiökäämin vuo muuttuu.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Selittää, että samalla teholla suurempi jännite tarkoittaa pienempää virtaa. Johdon häviöteho $RI^2$ pienenee virran neliön mukaan. Muuntajalla jännitettä voi nostaa ja laskea vaihtovirralla.",
+       "text": "Kirjoitin, että tasavirta antaa vakiovuon. Siksi toisioon ei synny jännitettä.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että samalla teholla suurempi jännite pienentää virtaa. Häviöteho $RI^2$ pienenee virran neliön mukaan.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että muuntaja nostaa ja laskee vaihtovirran jännitettä.",
+       "tag": "concept",
+       "points": 1
       }
      ]
     }
@@ -595,6 +637,7 @@
   },
   {
    "id": "fy7-k5",
+   "rasti": true,
    "title": "Hila ja laserosoitin",
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia.",
@@ -639,9 +682,16 @@
      },
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Kun $x$:ää siirretään $\\pm 2\\,\\text{mm}$, hilavakion epävarmuudeksi tulee noin $\\pm 27$, $\\pm 12$ ja $\\pm 6\\,\\text{nm}$. Suhteellisesti se on $0{,}8\\,\\%$, $0{,}4\\,\\%$ ja $0{,}2\\,\\%$."
+       "text": "Laskin kullekin kertaluvulle nanometreinä, paljonko $\\pm 2\\,\\text{mm}$ muuttaa hilavakiota.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Noin $\\pm 27$, $\\pm 12$ ja $\\pm 6\\,\\text{nm}$."
+      },
+      {
+       "text": "Laskin epävarmuudet myös prosentteina ja vertasin niitä.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$0{,}8\\,\\%$, $0{,}4\\,\\%$ ja $0{,}2\\,\\%$."
       },
       {
        "key": "calculation",
@@ -690,24 +740,30 @@
      "text": "Hilaa valaistaan nyt valkoisella valolla. Kuvaile, millainen kuvio varjostimelle syntyy keskimaksimin ja ensimmäisen kertaluvun maksimien kohdalle. Selitä kuvio aaltoliikkeen avulla. Kerro myös, mitä tapahtuu korkeammilla kertaluvuilla.",
      "criteria": [
       {
-       "text": "Toteaa, että keskimaksimi on valkoinen. Kaikilla aallonpituuksilla aaltojen matkaero on nolla, joten ne vahvistavat toisiaan samaan suuntaan.",
+       "text": "Kirjoitin, että keskimaksimi on valkoinen. Matkaero on nolla kaikilla aallonpituuksilla.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Selittää, että ensimmäisen kertaluvun maksimi syntyy, kun vierekkäisistä raoista tulevien aaltojen matkaero on yksi aallonpituus. Suuntakulma kasvaa aallonpituuden mukana, joten valo hajoaa väreiksi.",
+       "text": "Kirjoitin, että ensimmäisen kertaluvun maksimissa vierekkäisistä raoista tulevien aaltojen matkaero on yksi aallonpituus.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Toteaa värien järjestyksen: violetti on lähimpänä keskimaksimia ja punainen kauimpana. Jokaisessa kertaluvussa on oma spektrinsä keskimaksimin kummallakin puolella.",
+       "text": "Kirjoitin, että kulma kasvaa aallonpituuden mukana. Siksi valo hajoaa väreiksi.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että violetti on lähimpänä keskimaksimia ja punainen kauimpana. Molemmilla puolilla on spektri.",
        "tag": "communication",
        "points": 1
       },
       {
-       "text": "Huomaa, että korkeammat kertaluvut leviävät leveämmiksi ja menevät päällekkäin. Esimerkiksi kertaluvun $3$ violetti on kertaluvun $2$ punaisen sisäpuolella.",
+       "text": "Kirjoitin, että korkeammat kertaluvut ovat leveämpiä ja menevät päällekkäin.",
        "tag": "concept",
-       "points": 1
+       "points": 1,
+       "detail": "Esimerkiksi kertaluvun $3$ violetti on kertaluvun $2$ punaisen sisäpuolella."
       }
      ]
     }
@@ -725,6 +781,7 @@
   },
   {
    "id": "fy7-k6",
+   "rasti": true,
    "title": "Tuulipuiston sähkön siirto",
    "source": "example",
    "source_note": "Tilanne, kaapelin resistanssi ja hinnat on keksitty esimerkiksi.",
@@ -763,19 +820,31 @@
      ],
      "criteria": [
       {
-       "text": "Valitsee mallin itse: siirrettävästä tehosta ja jännitteestä saadaan kaapelin virta. Kaapelin resistanssissa virta tuottaa lämpötehon.",
+       "text": "Valitsin itse, mitä lasken: kaapelin virran tehosta ja jännitteestä sekä kaapelin lämpötehon.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "equation",
-       "points": 2,
-       "detail": "Virta on $I = P/U$ ja häviöteho on $P_\\text{h} = RI^2$ kummallekin siirtojännitteelle."
+       "text": "Kirjoitin virran $I = P/U$ kummallekin jännitteelle.",
+       "tag": "math",
+       "points": 1
       },
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "Vaihtoehto A: $600\\,\\text{A}$ ja $1{,}73\\,\\text{MW}$. Vaihtoehto B: $109\\,\\text{A}$ ja $57{,}1\\,\\text{kW}$."
+       "text": "Kirjoitin häviötehon yhtälön, esimerkiksi $P_\\text{h} = RI^2$, kummallekin.",
+       "tag": "math",
+       "points": 1
+      },
+      {
+       "text": "Laskin vaihtoehdon A virran ja häviötehon.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$600\\,\\text{A}$ ja $1{,}73\\,\\text{MW}$."
+      },
+      {
+       "text": "Laskin vaihtoehdon B virran ja häviötehon.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$109\\,\\text{A}$ ja $57{,}1\\,\\text{kW}$."
       },
       {
        "key": "units_precision",
@@ -785,12 +854,12 @@
       {
        "key": "reasonableness",
        "points": 1,
-       "detail": "Arvioi, että $14\\,\\%$:n häviö on liian suuri käytännön siirrolle."
+       "detail": "$14\\,\\%$:n häviö on liian suuri käytännön siirrolle."
       },
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Perustelee eron: samalla teholla jännite on $5{,}5$-kertainen, joten virta on $5{,}5$ kertaa pienempi. Häviö on neliöllisesti $30$ kertaa pienempi."
+       "detail": "Samalla teholla jännite on $5{,}5$-kertainen, joten virta on $5{,}5$ kertaa pienempi. Häviö on virran neliön mukaan $30$ kertaa pienempi."
       }
      ]
     },
@@ -824,7 +893,7 @@
        "points": 1
       },
       {
-       "text": "Päättelee, että ideaalisessa muuntajassa teho säilyy. Siksi $20\\,\\text{kV}$:n puolen virta on $P / U = 600\\,\\text{A}$.",
+       "text": "Kirjoitin, että ideaalisessa muuntajassa teho säilyy. Siksi $20\\,\\text{kV}$:n puolen virta on $P / U = 600\\,\\text{A}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -856,14 +925,21 @@
      ],
      "criteria": [
       {
-       "text": "Päättelee, että häviöenergia on teho kerrottuna ajalla, $E = P_\\text{h} t$. Arvo saadaan hinnalla.",
+       "text": "Kirjoitin, että häviöenergia on $E = P_\\text{h} t$. Sen arvo saadaan hinnalla.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "Häviöenergiat ovat $6912\\,\\text{MWh}$ ja $228\\,\\text{MWh}$. Säästö on $\\approx 334\\,000\\,\\text{€}$ vuodessa."
+       "text": "Laskin kummankin häviöenergian vuodessa.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$6912\\,\\text{MWh}$ ja $228\\,\\text{MWh}$."
+      },
+      {
+       "text": "Laskin vaihtoehdon B säästön vuodessa.",
+       "tag": "math",
+       "points": 1,
+       "detail": "Noin $334\\,000\\,\\text{€}$."
       },
       {
        "key": "units_precision",
@@ -879,14 +955,28 @@
      "text": "Arvioi laskujen oletuksia ja valitse kannattavampi vaihtoehto. Mitkä tekijät voisivat muuttaa johtopäätöstä?",
      "criteria": [
       {
-       "key": "assumptions",
-       "points": 2,
-       "detail": "Nimeää oletuksia ja perustelee vaikutuksen. Tuotanto ei ole vakio, ja häviö riippuu virran neliöstä. Kaapelin resistanssi riippuu lämpötilasta. Tehokerroin ja kolmivaihe on yksinkertaistettu. Muuntajien omat häviöt (noin $0{,}5\\,\\%$) jätettiin pois. Sähkön hinta voi muuttua."
+       "text": "Nimesin laskun oletuksen. Kirjoitin, miten se vaikuttaa tulokseen.",
+       "tag": "transfer",
+       "points": 1,
+       "detail": "Esimerkiksi tuotanto ei ole vakio. Häviö riippuu virran neliöstä."
       },
       {
-       "key": "conclusion",
-       "points": 2,
-       "detail": "Perustelee valinnan luvuilla. B säästää häviöitä noin $0{,}33\\,\\text{M€}$ vuodessa ja maksaa itsensä takaisin noin $9$–$10$ vuodessa. B on siis kannattava, jos laitteiden käyttöikä on selvästi pidempi. Huomioi myös jännitehäviö kaapelissa (A: $14\\,\\%$) sekä eristyksen ja turvallisuuden kustannukset."
+       "text": "Nimesin toisen oletuksen. Kirjoitin, miten se vaikuttaa.",
+       "tag": "transfer",
+       "points": 1,
+       "detail": "Muita: resistanssi riippuu lämpötilasta. Tehokerroin ja kolmivaihe on yksinkertaistettu. Muuntajien häviöt (noin $0{,}5\\,\\%$) jätettiin pois. Sähkön hinta voi muuttua."
+      },
+      {
+       "text": "Valitsin vaihtoehdon. Kirjoitin syyksi säästön ja takaisinmaksuajan lukuina.",
+       "tag": "communication",
+       "points": 1,
+       "detail": "B säästää noin $0{,}33\\,\\text{M€}$ vuodessa. Takaisinmaksu kestää noin $9$–$10$ vuotta."
+      },
+      {
+       "text": "Vertasin laitteiden käyttöikää takaisinmaksuaikaan. Tai otin huomioon jännitehäviön tai eristyksen ja turvallisuuden hinnan.",
+       "tag": "communication",
+       "points": 1,
+       "detail": "A:ssa jännitehäviö on $14\\,\\%$."
       }
      ]
     }
@@ -903,6 +993,7 @@
   },
   {
    "id": "fy7-k7",
+   "rasti": true,
    "title": "Hehkulampun spektri",
    "source": "example",
    "source_note": "Mittaustulokset on keksitty esimerkiksi. Ne eivät ole oikean mittauksen tuloksia. Volframin sulamispiste $3695\\,\\text{K}$ on taulukkoarvo.",
@@ -915,9 +1006,10 @@
      "text": "Tutki sopivan kuvaajan avulla, miten spektrin huipun aallonpituus riippuu lämpötilasta.",
      "criteria": [
       {
-       "text": "Valitsee muuttujat, joilla riippuvuus on suora: $\\lambda_\\text{max}$ ja $1/T$ (tai $T$ ja $1/\\lambda_\\text{max}$). Laskee käänteisluvut oikein, esimerkiksi $1/T \\approx 4{,}55$, $4{,}17$, $3{,}85$, $3{,}57$ ja $3{,}33 \\cdot 10^{-4}\\,\\text{K}^{-1}$.",
+       "text": "Valitsin muuttujat, joilla kuvaaja on suora: $\\lambda_\\text{max}$ ja $1/T$ (tai $T$ ja $1/\\lambda_\\text{max}$). Laskin käänteisluvut.",
        "tag": "transfer",
-       "points": 1
+       "points": 1,
+       "detail": "Esimerkiksi $1/T \\approx 4{,}55$, $4{,}17$, $3{,}85$, $3{,}57$ ja $3{,}33 \\cdot 10^{-4}\\,\\text{K}^{-1}$."
       },
       {
        "key": "graph_axes",
@@ -928,9 +1020,15 @@
        "points": 1
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "Pisteisiin on sovitettu suora, joka kulkee origon kautta, koska malli $\\lambda_\\text{max} = b \\cdot \\tfrac{1}{T}$ ei sisällä vakiotermiä. Suora ei ole murtoviiva."
+       "text": "Piirsin pisteisiin sopivan suoran. En yhdistänyt pisteitä murtoviivaksi.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Piirsin suoran origon kautta, koska mallissa ei ole vakiotermiä.",
+       "tag": "graph",
+       "points": 1,
+       "detail": "$\\lambda_\\text{max} = b \\cdot \\tfrac{1}{T}$"
       }
      ]
     },
@@ -951,7 +1049,8 @@
        "detail": "Mallista $\\lambda_\\text{max} = b \\cdot \\tfrac{1}{T}$ nähdään, että suoran kulmakerroin on $b$."
       },
       {
-       "key": "graph_read",
+       "text": "Määritin kulmakertoimen kahdesta kaukana olevasta suoran pisteestä ja kirjoitin pisteet näkyviin. Tai käytin tietokoneen sovitusta ja kirjoitin tuloksen.",
+       "tag": "graph",
        "points": 1,
        "detail": "Kulmakerroin määritetään kuvaajalta. Voit lukea suoralta kaksi kaukana toisistaan olevaa pistettä, esimerkiksi $(2{,}0 \\cdot 10^{-4}\\,\\text{K}^{-1};\\ 550\\,\\text{nm})$ ja $(4{,}0 \\cdot 10^{-4}\\,\\text{K}^{-1};\\ 1100\\,\\text{nm})$. Voit myös käyttää laskentaohjelman sovitusta."
       },
@@ -981,12 +1080,13 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Arvioi satunnaisen epävarmuuden. Lämpötilan $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) ja aallonpituuden $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) summa on noin $3$–$3{,}5\\,\\%$."
+       "detail": "Lämpötilan $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) ja aallonpituuden $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) summa on noin $3$–$3{,}5\\,\\%$."
       },
       {
-       "key": "error_sources",
+       "text": "Nimesin yhden virhelähteen. Kirjoitin, suurentaako vai pienentääkö se tulosta.",
+       "tag": "experiment",
        "points": 1,
-       "detail": "Nimeää virhelähteen ja sen suunnan. Esimerkiksi volframi ei ole musta kappale: sen emissiokyky eli kyky säteillä pienenee aallonpituuden kasvaessa. Huippu siirtyy hiukan lyhyemmälle aallonpituudelle, joten $b$ tulee liian pieneksi."
+       "detail": "Esimerkiksi volframi ei ole musta kappale. Sen emissiokyky pienenee aallonpituuden kasvaessa. Siksi huippu siirtyy hieman lyhyemmälle ja $b$ tulee liian pieneksi."
       },
       {
        "key": "conclusion",
