@@ -1,0 +1,131 @@
+{
+  "title": "Säteilyannos ja säteily\u00adturvallisuus Suomessa",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 13", "fig": "kalvo/title",
+     "keys": ["**Absorboitunut annos** grayna", "**Efektiivinen annos** sievertteinä", "Suojautuminen: **aika, etäisyys ja suoja**"],
+     "notes": "Alun kysymys: miksi ydinvoimalaitokset antavat suomalaiselle vain häviävän pienen osan hänen säteilyannoksestaan, ja mistä loput tulevat?"},
+
+    {"type": "ennusta", "id": "ennuste-lahde", "title": "Mistä suurin osa suomalaisen säteilyannoksesta tulee?",
+     "left": [
+       {"options": [{"fig": "kalvo/opt-air", "right": true}, {"fig": "kalvo/opt-xray"}, {"fig": "kalvo/opt-rock"}, {"fig": "kalvo/opt-space"}], "f": false},
+       {"p": "**A:** sisäilman radon, keskimäärin noin $4\\,\\text{mSv}$ vuodessa."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Maaperä-vaihtoehto tarkoittaa ulkoa kehoon tulevaa gammasäteilyä."},
+
+    {"type": "tilanne", "id": "lahteet", "title": "Keskimäärin noin $5{,}9\\,\\text{mSv}$ vuodessa", "cols": "c46",
+     "left": [
+       {"p": "Luonnosta noin $5{,}1\\,\\text{mSv}$ eli noin $85\\,\\%$."},
+       {"p": "Ydinvoimalaitokset, Tšernobylin laskeuma ja ydinasekokeet yhteensä alle $0{,}1\\,\\text{mSv}$."},
+       {"p": "Keskiarvo: yksittäisen ihmisen annos riippuu ennen kaikkea kodin radonpitoisuudesta."}
+     ],
+     "right": [{"fig": "fy8-13/lahteet", "f": false}],
+     "notes": "Lähde: STUK-A263 (2020), arvio vuoden 2018 tilanteesta. Muu luonnon säteily: maaperä ja rakennukset, avaruus, kehon omat aineet."},
+
+    {"type": "muistiinpano", "id": "absorboitunut", "title": "Absorboitunut annos",
+     "left": [
+       {"p": "Kudoksen absorboima säteilyenergia jaettuna sen massalla.", "f": false},
+       {"math": "D = \\frac{E}{m}", "main": true},
+       {"p": "$D$ absorboitunut annos ($\\text{Gy}$), $E$ absorboitunut energia ($\\text{J}$), $m$ kudoksen massa ($\\text{kg}$)"},
+       {"p": "$1\\,\\text{Gy} = 1\\,\\tfrac{\\text{J}}{\\text{kg}}$. $D$ ei kerro, millaista säteily oli."}
+     ],
+     "right": [{"fig": "kalvo/energy", "f": false}]},
+
+    {"type": "pohdi", "id": "palat", "title": "Kummalla palalla on suurempi absorboitunut annos?",
+     "left": [
+       {"p": "Kaksi kudospalaa absorboi saman säteilyenergian. Toisen massa on kaksinkertainen.", "f": false},
+       {"p": "**Kevyemmällä, kaksinkertainen.** Sen jokainen kilogramma saa kaksinkertaisen energian."}
+     ],
+     "right": [{"fig": "kalvo/pieces", "f": false}]},
+
+    {"type": "muistiinpano", "id": "painotettu", "title": "Ekvivalenttiannos ja efektiivinen annos",
+     "left": [
+       {"p": "**Säteilylaji** huomioon: $H_\\text{T} = w_\\text{R} D_\\text{T}$", "f": false},
+       {"p": "$w_\\text{R}$: gamma-, röntgen- ja beetasäteily $1$, alfasäteily $20$, neutronit $2{,}5$–$20$", "f": false},
+       {"p": "**Kudosten herkkyys** huomioon:"},
+       {"math": "H_\\text{E} = w_{\\text{T}1} H_{\\text{T}1} + w_{\\text{T}2} H_{\\text{T}2} + \\ldots", "main": true},
+       {"p": "Yksikkö on sievert $\\text{Sv}$. $H_\\text{E}$ arvioi pienten annosten pitkän aikavälin syöpäriskiä keskimääräiselle ihmiselle, ei yksilöllistä riskiä."}
+     ],
+     "right": [{"fig": "kalvo/weights", "f": false}, {"p": "$H_\\text{T}$ kudoksen ekvivalenttiannos, $D_\\text{T}$ kudoksen absorboitunut annos, $H_\\text{E}$ efektiivinen annos, $w_\\text{T}$ kudoksen painotuskerroin", "f": false}],
+     "notes": "Painotuskertoimet ovat sovittuja pyöristettyjä arvoja (ICRP 2007). Kudosten kertoimien summa on 1."},
+
+    {"type": "tilanne", "id": "radon", "title": "Radon: näkymätön kaasu kallioperästä",
+     "left": [{"fig": "kalvo/radon", "f": false}],
+     "right": [
+       {"p": "Talvella lämmin sisäilma nousee ja vuotaa ulos, ja alipaine imee radonpitoista maaperän ilmaa sisään perustusten raoista."},
+       {"p": "Radonin kiinteät hajoamistuotteet jäävät hengitysteihin ja lähettävät **alfasäteilyä** keuhkojen soluihin."},
+       {"p": "Asuntojen viitearvo on $300\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$."},
+       {"p": "Pitoisuutta voi pienentää tehostamalla ilmanvaihtoa, tiivistämällä rakoja ja imemällä ilmaa pois talon alta."}
+     ],
+     "notes": "Keskimääräinen pitoisuus noin 94 Bq/m³, uusien rakennusten viitearvo 200 Bq/m³. Mittaus: radonmittauspurkki kaksi kuukautta lämmityskaudella."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Radon ja keuhkot", "cols": "c64",
+     "left": [
+       {"p": "Keuhkojen massa on $1{,}2\\,\\text{kg}$. Vuodessa ne absorboivat alfasäteilystä energiaa $2{,}0\\,\\text{mJ}$.", "f": false},
+       {"p": "Oletetaan yksinkertaisesti, että säteily jakautuu tasaisesti koko keuhkoihin. Keuhkojen $w_\\text{T} = 0{,}12$.", "f": false},
+       {"p": "**a)** Kuinka suuri on keuhkojen ekvivalenttiannos?", "f": false},
+       {"p": "**b)** Kuinka suuri efektiivinen annos tästä aiheutuu?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/lungs", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: radon ja keuhkot", "cols": "c64",
+     "left": [
+       {"h": "a) Ensin energia massaa kohti, sitten säteilylaji"},
+       {"math": "D = \\frac{E}{m} = \\frac{0{,}0020\\,\\text{J}}{1{,}2\\,\\text{kg}} \\approx {n:ex-D-mGy:2}\\,\\text{mGy}"},
+       {"math": "H_\\text{T} = w_\\text{R} D = 20 \\cdot \\frac{0{,}0020\\,\\text{J}}{1{,}2\\,\\text{kg}} \\approx {n:ex-H-mSv:2}\\,\\text{mSv}"},
+       {"h": "b) Vain keuhkot säteilytetään"},
+       {"math": "H_\\text{E} = w_\\text{T} H_\\text{T}", "main": true},
+       {"math": "H_\\text{E} = 0{,}12 \\cdot 20 \\cdot \\frac{0{,}0020\\,\\text{J}}{1{,}2\\,\\text{kg}} = {n:ex-HE-mSv:2}\\,\\text{mSv}"},
+       {"answer": "$H_\\text{T} \\approx {n:ex-H-mSv:2}\\,\\text{mSv}$ ja $H_\\text{E} \\approx {n:ex-HE-mSv:2}\\,\\text{mSv}$ vuodessa"}
+     ],
+     "right": [{"fig": "kalvo/lungs", "f": false}],
+     "notes": "Järkevyys: samaa suuruusluokkaa kuin suomalaisen keskimääräinen radonannos, noin 4 mSv vuodessa. Tasainen jakautuminen on karkea mallioletus."},
+
+    {"type": "ennusta", "id": "ennuste-etaisyys", "title": "Etäisyys kaksinkertaiseksi. Mitä mittari näyttää?",
+     "left": [
+       {"p": "Gammalähteen annosnopeus on $1{,}0\\,\\text{m}$:n etäisyydellä $40\\,\\mu\\text{Sv/h}$. Mittari siirretään $2{,}0\\,\\text{m}$:n päähän. Lähde on pistemäinen, eikä ilma vaimenna säteilyä.", "f": false},
+       {"options": [{"fig": "kalvo/m40"}, {"fig": "kalvo/m20"}, {"fig": "kalvo/m10", "right": true}], "f": false},
+       {"p": "**C:** säteily jakautuu nelinkertaiselle alalle."}
+     ],
+     "notes": "Ennuste ja perustelu ensin. Tarkistetaan simulaatiolla."},
+
+    {"type": "ennusta", "id": "ennuste-suoja", "title": "Lyijyä kaksinkertaisesti. Mitä mittari näyttää?",
+     "left": [
+       {"p": "$6\\,\\text{mm}$ lyijyä pienentää annosnopeuden arvosta $40\\,\\mu\\text{Sv/h}$ arvoon $20\\,\\mu\\text{Sv/h}$. Entä $12\\,\\text{mm}$? Mittarin etäisyys ei muutu.", "f": false},
+       {"options": [{"fig": "kalvo/m20"}, {"fig": "kalvo/m10", "right": true}, {"fig": "kalvo/m0"}], "f": false},
+       {"p": "**B:** toinen kerros puolittaa sen säteilyn, joka pääsi ensimmäisestä läpi."}
+     ]},
+
+    {"type": "kokeile", "id": "sim", "title": "Malli: siirrä mittaria ja lisää lyijyä", "poster": "fy8-13/etaisyys",
+     "notes": "Ilman lyijyä: r = 1,0; 2,0; 4,0 m. Sitten r = 1,0 m ja lyijyä 0, 6, 12, 18 mm. Lopuksi Käynnistä aika. Lukemat ovat mallin arvoja, eivät mittauksia."},
+
+    {"type": "muistiinpano", "id": "suojautuminen", "title": "Aika, etäisyys ja suoja",
+     "left": [
+       {"p": "**Aika** (vakio annosnopeus): $H = \\dot{H} t$", "f": false},
+       {"p": "**Etäisyys** (pieni lähde, ilma vaimentaa vain vähän):"},
+       {"math": "\\dot{H}_2 = \\dot{H}_1 \\left(\\frac{r_1}{r_2}\\right)^2", "main": true},
+       {"p": "**Suoja:** jokainen puoliintumispaksuus $d_{1/2}$ puolittaa gammasäteilyn annosnopeuden. $d_{1/2}$ riippuu aineesta ja gammasäteilyn energiasta."},
+       {"math": "\\dot{H} = \\dot{H}_0 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}"},
+       {"p": "Malli on yksinkertaistettu: todellisessa suojassa osa sironneista fotoneista pääsee silti läpi."}
+     ],
+     "right": [{"fig": "kalvo/halving", "f": false}],
+     "notes": "Todellisuudessa suojaus mitoitetaan varmuusmarginaalin kanssa."},
+
+    {"type": "tilanne", "id": "lajit", "title": "Suoja riippuu säteilylajista",
+     "left": [{"fig": "kalvo/shields", "f": false}],
+     "right": [
+       {"p": "**Alfa:** paperi tai ihon kuollut pintakerros pysäyttää."},
+       {"p": "**Beeta:** muutaman millimetrin muovi- tai alumiinilevy pysäyttää."},
+       {"p": "**Gamma:** lyijy ja betoni vaimentavat, mutta mikään kerros ei pysäytä kokonaan."},
+       {"p": "**Sisäiset lähteet:** estetään aineiden pääsy elimistöön."}
+     ]},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Miksi suurin annos tulee kotoa, ja miksi lähteen lähellä työskentelevä voi silti saada pienen annoksen?",
+     "left": [
+       {"p": "Säteilytyötä tekevän efektiivinen annos saa olla enintään $20\\,\\text{mSv}$ vuodessa.", "f": false},
+       {"p": "Väestön annos säteilyn käytöstä saa olla enintään $1\\,\\text{mSv}$ vuodessa. Raja ei koske luonnon säteilyä eikä potilaan omia lääketieteellisiä tutkimuksia.", "f": false},
+       {"p": "**Kotona:** radonin hajoamistuotteet jäävät hengitysteihin ja lähettävät alfasäteilyä ($w_\\text{R} = 20$) suoraan keuhkojen soluihin."},
+       {"p": "**Työssä:** annosta pienennetään ajalla, etäisyydellä ja suojalla."}
+     ],
+     "right": [{"fig": "kalvo/title", "f": false}]}
+  ]
+}
