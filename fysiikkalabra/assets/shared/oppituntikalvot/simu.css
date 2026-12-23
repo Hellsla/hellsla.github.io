@@ -34,9 +34,11 @@ html,body{height:100%;margin:0;background:#fff;overflow:hidden}
  .simpage #sim.sim-expanded{display:flex;flex-direction:column;justify-content:safe center}
  .simpage #sim #sim-root .controls label,.simpage #sim #sim-root .controls button,.simpage #sim #sim-root .controls select{font-size:calc(1.8vw * var(--fit,1))}
  .simpage #sim #sim-root>.controls,.simpage #sim #sim-root>.readout{font-size:calc(1.65vw * var(--fit,1))}
+ .simpage #sim #sim-root>.readout{font-size:calc(1.65vw * var(--fit,1) * var(--long,1))}
 }
 @media (min-width:901px){.simpage #sim #sim-root>.readout .katex-html{display:inline-flex;flex-wrap:wrap;max-width:100%;vertical-align:bottom}}
 @media (min-width:901px){
  .simpage #sim.wide #sim-root{grid-template-columns:minmax(0,1fr) 44vw}
  .simpage #sim.wide #sim-root>.controls{display:grid;grid-template-columns:1fr 1fr;align-content:start;column-gap:1vw}
 }
+.simpage #sim #sim-root .controls small.chosen{display:block;font-size:.9em;line-height:1.25;white-space:normal}
