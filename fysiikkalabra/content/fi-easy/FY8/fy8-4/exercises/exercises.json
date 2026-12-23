@@ -132,7 +132,7 @@
         "data"
       ],
       "lookup": "MAFY",
-      "text": "Röntgenfotonin aallonpituus on $0{,}0711\\,\\text{nm}$. Hae MAFY-taulukosta (mafytaulukot.fi) elektronin lepomassa energiayksikössä. Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka monta prosenttia elektronin lepoenergiasta fotonin energia on? Anna vastaus prosentteina.",
+      "text": "Röntgenfotonin aallonpituus on $0{,}0711\\,\\text{nm}$. Elektronin massaa vastaa energia $m_\\text{e}c^2$. Se on elektronin lepoenergia. Siitä kerrotaan lisää luvussa *Massavaje ja ytimen sidosenergia*. Hae lepoenergian arvo megaelektronivoltteina MAFY-taulukosta (mafytaulukot.fi). Käytä arvoja $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2{,}998 \\cdot 10^8\\,\\text{m/s}$ ja $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$. Kuinka monta prosenttia elektronin lepoenergiasta fotonin energia on? Anna vastaus prosentteina.",
       "answer": 3.41,
       "unit": "%",
       "tolerance": 0.03,
