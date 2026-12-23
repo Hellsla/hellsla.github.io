@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f8c3d9ac2e3415fb
+CONTENT-HASH: c9a5120d4faa9088
 
 ## Blocking
 
 ## Polish
-- lesson.md:64 — the formula name says "rotational frequency", the text and glossary "rotation frequency" — use one term (carried over, not part of this diff).
+- lesson.md:64 — the formula is named "rotational frequency", the text and glossary say "rotation frequency" — use one term (carried over).
 
 ## Checked
-- Judged only the diff: one sentence on the direction of the net force (lesson.md:43).
-- "Points towards the centre of the circle" is right for uniform circular motion: the speed is constant, so there is no tangential component and the net force is purely radial. It is more exact than the old "to the side of the centre".
-- The sentence is limited to uniform circular motion, so its condition is stated where it is used.
-- It agrees with the Δv construction before it, and with the hammer model answer (the wire pulls towards the centre). The magnitude is still left to the next chapter, as the scope says.
-- The hash was the same at the start and the end.
+- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
+- siirto 29.9 km/s, tarkistus-2 72.0 m/s; mistake values are the errors named.
+- Uniform circular motion: constant speed, changing velocity, net force towards the centre only under that condition; no ω.
+- Figures: tangent velocities, Δv triangles and v ∝ r at the same T are right; one correct option figure in each set.
+- Simulation: |Δv| = 2v sin 15° = 1.63 m/s at r = 2.0 m, T = 4 s; string cut gives a straight tangent path; the English label is v_cut as in the texts.
+- Hash the same at the start and the end.

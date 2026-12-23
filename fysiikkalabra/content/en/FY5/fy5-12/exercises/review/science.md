@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f2a577955aafbb2b
+CONTENT-HASH: 0a40dd8786de1e71
 
 ## Blocking
 
 ## Polish
-- exercises.json:404 (L3-03, 4) — "quiet point" is a sound word, the task has water waves — "On a nodal line the waves are in opposite phase."
-- exercises.json:11, 23 (L1-01, L1-02) — the tasks say "string", the hints "rope" — "string".
+- solutions.md:212 — "4.212 m − 4.013 m = 0.1994 m" does not follow from the shown figures (0.199 m) — show 4.2122 m and 4.0128 m.
+- exercises.json:404 (L3-03) — "quiet point" is a sound word, the task has water waves — "on a nodal line" (carried over).
+- exercises.json:11, 23 (L1-01, L1-02) — the tasks say "string", the hints "rope" (carried over).
 
 ## Checked
-- Every added wrong value and every right answer was recomputed from the task text in one script; all agree and every wrong value is more than 5 % from the answer.
-- Wrong values: sign errors (1 and 4.2 cm), Δs = λ at a weak point (0.68 m, 400 Hz, 0.4 m, 0.8 m, 4 m, 680 Hz), line n = 1 (1.5 cm), 9 − 1 = 8 cm and 9 + 2 = 11 cm, amplitudes added (5 mm), only one pulse moving (3 s), squares not converted (1).
-- The opposite-phase hint is true wherever it is used: the sources are in phase in each task. L2-03: Δs = 5.0 cm = 2.5λ, so opposite phase. No hint gives the answer.
-- L3-01: the new sentence is right (Δs grows from 0 towards d on each side of the bisector); N = 6 still follows.
-- Hash f2a577955aafbb2b at the start and at the end.
+- Judged only the diff: the L2-01 wording and the L3-05 solution's numbers.
+- L3-05 recomputed: Δs₁ = 0.1994 m, λ = 0.3988 m, 852.6 Hz; Δs₂ = 0.5994 m, λ = 0.3996 m, 850.9 Hz; ratio 3.01, given as 3.0.
+- The key 850 Hz and its two-figure reasoning are unchanged and still follow.
+- L2-01: the new rounding reason says the same as before; 0.80 m stands.
+- Answers outside the diff agree with answers.py; grid figure read: paths 6.0 and 6.5 m, difference 0.50 m.
+- Hash the same at the start and the end.
