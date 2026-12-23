@@ -35,7 +35,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.399e-16, "feedback": "Tulos on järjettömän pieni. Missä yksikössä energia-aukon pitää olla, kun käytät h:ta ja c:tä?"}
+        {"value": 1.399e-16, "feedback": "Tulos on järjettömän pieni. Missä yksikössä energia-aukon pitää olla, kun käytät $h$:ta ja $c$:tä?"}
       ]
     },
     {

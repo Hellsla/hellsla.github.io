@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bee3e3d0dcc4192e
+CONTENT-HASH: 8e0e8cc4c3623a8b
 
 ## Blocking
 (none)
@@ -8,8 +8,9 @@ CONTENT-HASH: bee3e3d0dcc4192e
 (none)
 
 ## Checked
-- Delta: changed task texts, options and solutions captured at 390 px from the built fi-easy page with every level and solution open (scratchpad snip-ex6-fi-easy); no KaTeX errors, page width 390.
-- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
+- Delta, own captures from the built fi-easy preview with all details open (scratchpad vis86): at 390 px tasks 6-1, 6-4, 6-5, 6-12 (each with its mistake feedback triggered), 6-15, 6-19, 6-21 (feedback triggered) and 6-22.
+- At 1280 px: 6-15 and 6-22.
+- The new feedback texts hold no plain symbol or quantity; "-ohjelma" stays unbroken after its hyphen; yellow and yellow-green table rows and the rounded ΔE answer read correctly; no .katex-error; page width 390 and 1280.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

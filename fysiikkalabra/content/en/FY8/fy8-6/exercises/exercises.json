@@ -35,7 +35,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.399e-16, "feedback": "The result is absurdly small. Which unit must the band gap have when you use h and c?"}
+        {"value": 1.399e-16, "feedback": "The result is absurdly small. Which unit must the band gap have when you use $h$ and $c$?"}
       ]
     },
     {
