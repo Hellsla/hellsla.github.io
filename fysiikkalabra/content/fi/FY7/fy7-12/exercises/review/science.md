@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 38334b9fb8aaa799
+CONTENT-HASH: 8018ba8bf0cdd25a
 
 ## Blocking
-None.
 
 ## Polish
-- L2-03: the Formula step ends in v = c sin α_r : n₂, but the Substitution goes through n (carried over).
-- L3-04: n₀ = 1.00 is dropped from the last formula without a word (carried over).
+- solutions.md (L3-05, Vastaus): $16{,}1\,\text{mm}$ is given with three figures while the next sentence says that $n_1 - n_2 = 0{,}09$ limits the precision, and $a = 0{,}50\,\text{mm}$ has two. Write "noin $16\,\text{mm}$ (laskettu arvo $16{,}1\,\text{mm}$)" or drop the precision sentence.
+- solutions.md (L2-03): Kaava ends in $v = c\sin\alpha_\text{r} : n_2$, but Sijoitus goes through $n$ (carried).
 
 ## Checked
-- Scope: delta. One task text and two solution lines changed; the option figures of L2-08 are the ones the teacher approved.
-- Acceptance angle: "only light that meets the end face at an angle of at most θ_max stays in the core" is right. The old text said that light cannot meet the end face at a larger angle, which is false. Recomputed: B 17.37°, A 14.03°, C 9.82°.
-- L3-04 Principle: a ray that meets the wall at the critical angle travels at φ = 90° − α_r to the axis: right (B: α_r = 78.52°, φ = 11.48°). The old text had the ray travelling along the boundary.
-- L3 pulse-spreading task, Principle: "kuidussa säteet etenevät eri reittejä": the subject was added, the physics is unchanged and right.
-- Hash 38334b9fb8aaa799 at the start and the end.
+- Scope: the diff only, judged with the task texts it belongs to.
+- All 18 common-mistake values recomputed from the task texts with my own formulas: each is the result of the error its feedback names, and none lies within 5 % of the right answer.
+- L1-01, L1-02, L1-03: the wrong angles equal both $90^\circ - \alpha_\text{r}$ and the arccosine, so the feedback naming both causes is right.
+- L2-02: $1{,}4142$ as a lower limit rounds up to $1{,}42$; $1{,}41$ would give a critical angle over $45^\circ$. Both values are inside the tolerance.
+- L2-10: $L = 100$ gives $4{,}9 \cdot 10^{-7}\,\text{s}$, order $10^{-6}$, and the metres make it a thousand times larger. The corrected feedback is right.
+- L3-01: $1{,}353\,\text{m}$ uses the sine instead of the tangent. L3-02: $5001\,\text{ns}$ is the zigzag ray's whole time.
+- L3-05: $R_\text{min} = 16{,}06\,\text{mm}$; $32{,}11\,\text{mm}$ comes from the diameter used as $a$.
+- answers.py runs. Hash the same at the start and the end.

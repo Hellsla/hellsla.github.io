@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 34847b75996c30de
+CONTENT-HASH: fb61aabb400df213
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy7-12 task 12-17 at 1280 px — empty area beside an opened feedback in the two-column option grid (shared component).
+- [Minor] exercises.json 100 km option feedback — comma missing before "vaan" — "…ei muunneta metreiksi, vaan pituudeksi sijoitetaan luku $100$".
 
 ## Checked
-Opened the four pick-vesi figures at 1280 px (L2-1280-8, 9): equal surface, normal and incident ray; only the continuing ray changes; labels ilma and vesi legible. No 360 or 768 px captures exist.
+- open-exercises-L2-1280-1…5 and L3-1280-1…9: new 1,42 answer, fibre tasks, bend-radius answer; nothing clipped.
+- The captures predate only the LaTeX wrapping of a in one wrong-answer feedback, which they do not show.
+- Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
