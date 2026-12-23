@@ -90,7 +90,7 @@
       "justify": true,
       "reveal": {
         "after": "teoria-osa",
-        "pending": "The feedback opens when you have read the part *The universe is expanding* of the Theory summary."
+        "pending": "The feedback opens when you have read the part “The universe is expanding” of the Theory summary."
       },
       "prompt": "Almost all galaxies recede from us, and the faster the farther away they are. Which explanation fits the observation?",
       "choices": [

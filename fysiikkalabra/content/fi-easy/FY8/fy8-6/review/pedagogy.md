@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b9961041fce83b2b
+CONTENT-HASH: 5355c1cbc77e77d2
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- exit-ticket.json — vastauksen viimeinen virke ("aineistoissa mitattu kynnysjännite on hieman tätä pienempi") on hyvä, mutta fi-easy-tasolle: "Tämän luvun mittauksissa kynnysjännite on hieman pienempi kuin hc/(eλ)."
+None.
 
 ## Checked
-- Delta: lähtölipun vastaus vaihtui sinisestä 470 nm:stä violettiin 405 nm:ään (3,06 V); kysymys, malliratkaisu ja lesson-answers.py täsmäävät keskenään.
-- Violetti 405 nm ei toista esimerkkiä, siirtoa (954 nm) eikä tarkistus 1:tä (630 ja 470 nm); lähtölippu testaa edelleen ydinideaa eU_k ≈ hf.
-- Ratkaisu etenee askel askeleelta (periaate, hc, eλ, osamäärä, tulkinta) ja yksiköt ovat mukana.
-- Muu oppitunti ennallaan kuten aiemmin hyväksytty.
+batch delta review: diff only (house permission for stale reviews as deltas); 'Graphical Analysis Pro -ohjelma' forms and the added 'Siksi' in the find-the-error claim read well and disclose nothing.

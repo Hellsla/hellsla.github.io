@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 29cdb0b8577df7b1
+CONTENT-HASH: 1c20c39ed333902a
 
 ## Blocking
 (none)
@@ -8,9 +8,8 @@ CONTENT-HASH: 29cdb0b8577df7b1
 (none)
 
 ## Checked
-- Delta, fy8-10-L2-10 Järkevyys ("pienen hiekanjyvän massa", $20\,\mu\text{g}$) in capture fy8-10-open-exercises-L2-1280-11: fluent, units inline LaTeX, block layout intact.
-- Changed feedback value $3{,}15\cdot10^{7}\,\text{s}$ in task 10-19 (choice $10^{-11}\,\text{kg}$): same formatting as its neighbouring feedbacks; the open card in capture fy8-10-open-exercises-L2-1280-10 shows the task layout survived (that choice's feedback itself not shown open there, number-only change).
-- Hash re-run at the end: unchanged.
+- Delta: changed task texts, options and solutions captured at 390 px from the built fi-easy page with every level and solution open (scratchpad snip-ex10-fi-easy); no KaTeX errors, page width 390.
+- Lines inside display equations read in the captured solution blocks where shown; no full-page recapture of unchanged exercises.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
