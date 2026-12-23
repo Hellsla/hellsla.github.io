@@ -110,7 +110,7 @@ Katso kaikki tehtävät, ennen kuin valitset yhtään. Merkitse jokaisen tehtäv
 Vaikeassakin tehtävässä voi olla kohtia, jotka osaat. Pisteet kertyvät yleensä kohta kohdalta. Alun kohdat ovat usein helpompia kuin loppu. Lue siis kaikki kohdat, ennen kuin hylkäät tehtävän. Tarkista myös, ettei mikään kohta vaadi sellaista, mitä et osaa.
 
 ### Mihin moduuleihin tehtävät kuuluvat
-Kuvassa näkyy, mihin moduuleihin valinnaiset tehtävät (tehtävät 2–11) kuuluvat. Katsottiin 16 koetta (kevät 2019 – syksy 2026), yhteensä 160 tehtävää. Jokainen tehtävä on laitettu yhteen pääosaan. Moni tehtävä kuitenkin käyttää useaa moduulia.
+Kuvassa näkyy, mihin moduuleihin valinnaiset tehtävät (tehtävät 2–11) kuuluvat. Katsottiin 16 koetta (kevät 2019 – syksy 2026), yhteensä 160 tehtävää. Jokainen tehtävä on laitettu yhteen pääosaan. Moni tehtävä kuitenkin käyttää useaa moduulia. Osuudet on pyöristetty. Siksi niiden summa on $102\,\%$.
 
 <svg data-fig="pie" viewBox="0 0 600 330" role="img" aria-label="Piirakkakuvio: fysiikan ylioppilaskokeen valinnaiset tehtävät (tehtävät 2–11) jaettuna moduuleihin. Katsottiin 16 koetta, yhteensä 160 tehtävää, ja luvut on pyöristetty. FY1 3 prosenttia, FY2 6, FY3 15, FY4 16, FY5 17, FY6 14, FY7 15 ja FY8 16 prosenttia. Alustava luokittelu, ei virallinen tilasto." style="max-width:100%;font-size:24px">
   <path d="M300,165 L364.5,88.5 A100,100 0 0 1 375.5,99.5 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>

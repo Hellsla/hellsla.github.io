@@ -110,7 +110,7 @@ Selaa kaikki tehtävät ennen kuin valitset yhtäkään. Merkitse jokaisen viere
 Vaativankin tehtävän alakohdat voivat olla sinun saavutettavissasi. Tehtävän pisteet kertyvät yleensä kohdittain, ja alkukohdat ovat usein helpompia kuin loppu. Lue siis kaikki alakohdat, ennen kuin hylkäät tehtävän. Toisaalta tehtävä, joka näyttää helpolta ensimmäisellä rivillä, voi vaatia jotain, mitä et osaa. Tarkista siis myös, ettei mikään kohta vaadi sellaista, mitä et osaa.
 
 ### Mihin moduuleihin tehtävät jakautuvat
-Kuvassa on valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa (kevät 2019 – syksy 2026), yhteensä 160 tehtävää. Jokainen tehtävä on luokiteltu yhteen pääosaan, vaikka moni tehtävä yhdistää useita moduuleja.
+Kuvassa on valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa (kevät 2019 – syksy 2026), yhteensä 160 tehtävää. Jokainen tehtävä on luokiteltu yhteen pääosaan, vaikka moni tehtävä yhdistää useita moduuleja. Pyöristyksen takia osuuksien summa on $102\,\%$.
 
 <svg data-fig="pie" viewBox="0 0 600 330" role="img" aria-label="Piirakkadiagrammi: fysiikan ylioppilaskokeen valinnaisten tehtävien (tehtävät 2–11) jakautuminen moduuleihin 16 kokeessa, yhteensä 160 tehtävää, pyöristetyt osuudet. FY1 3 prosenttia, FY2 6, FY3 15, FY4 16, FY5 17, FY6 14, FY7 15 ja FY8 16 prosenttia. Alustava luokittelu, ei virallinen tilasto." style="max-width:100%;font-size:24px">
   <path d="M300,165 L364.5,88.5 A100,100 0 0 1 375.5,99.5 Z" fill="#f1dfb5" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
