@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ef7bca9d27729b30
+CONTENT-HASH: fbac84b2e786486a
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] lesson.md, the changed mains paragraph: "Tässä kurssissa" is unidiomatic; write "Tällä kurssilla".
 
 ## Checked
-- batch delta review: fig-1..3-390, fig-row-1280, theory-1280-1/2; the new mains paragraph reads and renders cleanly.
+batch delta review: Pohjatiedot opened at 390 and 1280 px in my own render of a scratch build (the listed captures do not show the open rows): rows, KaTeX, wrapping, links, no overflow; teacher-approved figures: fy6-7-fig-1…3-390.

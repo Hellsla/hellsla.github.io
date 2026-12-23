@@ -1584,6 +1584,16 @@
           "Taidot: kytkentäkaavioiden laatiminen"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Energia ei häviä eikä synny, vaan muuttuu muodosta toiseen."
+          },
+          {
+            "to": "card:fy1-kymmenpotenssi",
+            "use": "Alkeisvaraus ja elektronien määrä kirjoitetaan kymmenpotensseina."
+          }
+        ],
         "sim": true,
         "glossary": [
           "sähkövirta",
@@ -1606,6 +1616,20 @@
         "prerequisites": [
           "fy6-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Sähkövirta on varauksen virtausta johtimen läpi, ja sen yksikkö on ampeeri."
+          },
+          {
+            "to": "card:fy6-jannite",
+            "use": "Jännite on kahden pisteen välinen suure, ja sen yksikkö on voltti."
+          },
+          {
+            "to": "card:fy1-mittalaitteen-tarkkuus",
+            "use": "Resoluutio on pienin askel, jonka mittalaite voi näyttää."
+          }
+        ],
         "sim": true,
         "glossary": [
           "jännitemittari",
@@ -1625,6 +1649,28 @@
         "prerequisites": [
           "fy6-2"
         ],
+        "prior": [
+          {
+            "to": "fy6-2",
+            "use": "Virtamittari kytketään sarjaan ja jännitemittari rinnan komponentin kanssa."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan, elektronit päinvastoin."
+          },
+          {
+            "to": "card:fy1-suoraan-verrannollisuus",
+            "use": "Suoraan verrannollisten suureiden kuvaaja on origon kautta kulkeva suora."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin on pystymuutos jaettuna vaakamuutoksella."
+          },
+          {
+            "to": "card:fy1-kerrannaisyksikko",
+            "use": "Pinta-alan yksikköä muunnettaessa myös etuliitteen kerroin korotetaan toiseen."
+          }
+        ],
         "sim": true,
         "glossary": [
           "resistanssi",
@@ -1643,6 +1689,20 @@
         "prerequisites": [
           "fy6-3"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Vastuksen jännite, virta ja resistanssi: $U = RI$."
+          },
+          {
+            "to": "fy6-2",
+            "use": "Virtamittari kytketään sarjaan ja jännitemittari rinnan komponentin kanssa."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Virran sovittu suunta on ulkoisessa piirissä plusnavasta miinusnapaan."
+          }
+        ],
         "sim": true,
         "glossary": [
           "sarjaankytkentä",
@@ -1660,6 +1720,24 @@
         ],
         "prerequisites": [
           "fy6-4"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-sarjaankytkenta",
+            "use": "Sarjaankytkennän osien läpi kulkee sama virta."
+          },
+          {
+            "to": "card:fy6-rinnankytkenta",
+            "use": "Rinnankytkennän haarojen yli on sama jännite."
+          },
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Vastuksen jännite on $U = RI$."
+          },
+          {
+            "to": "card:fy6-jannite",
+            "use": "Jännite on energian muutos varausyksikköä kohti."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1681,6 +1759,28 @@
           "fy6-3",
           "fy6-4"
         ],
+        "prior": [
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho kertoo, kuinka paljon energiaa muuttuu sekunnissa."
+          },
+          {
+            "to": "card:fy6-jannite",
+            "use": "Jännite kertoo, kuinka monta joulea yksi coulombi varausta luovuttaa."
+          },
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Vastuksen jännite on $U = RI$."
+          },
+          {
+            "to": "card:fy6-sarjaankytkenta",
+            "use": "Sarjassa vastuksissa on sama virta."
+          },
+          {
+            "to": "card:fy6-rinnankytkenta",
+            "use": "Rinnan kytkettyjen vastusten yli on sama jännite."
+          }
+        ],
         "sim": true,
         "glossary": [
           "sähköteho",
@@ -1699,6 +1799,16 @@
         "prerequisites": [
           "fy6-6"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$."
+          },
+          {
+            "to": "card:fy2-kilowattitunti",
+            "use": "Kilowattitunti on energian yksikkö, kuten joulekin."
+          }
+        ],
         "sim": false,
         "glossary": [
           "sähköteho",
@@ -1716,6 +1826,24 @@
         "prerequisites": [
           "fy6-5",
           "fy6-6"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-kirchhoffin-jannitelaki",
+            "use": "Silmukan potentiaalin muutosten summa on nolla."
+          },
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Vastuksen jännite on $U = RI$."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin on pystymuutos jaettuna vaakamuutoksella."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1736,6 +1864,24 @@
         "prerequisites": [
           "fy6-8"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-lahdejannite",
+            "use": "Kun paristosta otetaan virtaa, napajännite on $U = E - R_\\text{s} I$."
+          },
+          {
+            "to": "card:fy6-kirchhoffin-jannitelaki",
+            "use": "Silmukan potentiaalin muutosten summa on nolla."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$, ja energia on teho kertaa aika."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Varaus on virta kertaa aika: $Q = It$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "akku",
@@ -1754,6 +1900,24 @@
         ],
         "prerequisites": [
           "fy6-1"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Sähkövirta on varauksen liikettä, $I = Q : t$."
+          },
+          {
+            "to": "card:fy4-voima-ja-vastavoima",
+            "use": "Vuorovaikutuksessa kumpaankin kappaleeseen kohdistuu voima."
+          },
+          {
+            "to": "math:vektorit",
+            "use": "Usean voiman summa lasketaan vektoreina, suunnat huomioon ottaen."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Pienet varaukset kirjoitetaan potensseina: $1\\,\\text{nC} = 10^{-9}\\,\\text{C}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1774,6 +1938,28 @@
         "prerequisites": [
           "fy6-10"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-coulombin-laki",
+            "use": "Varaukset vaikuttavat toisiinsa voimalla, joka heikkenee etäisyyden kasvaessa."
+          },
+          {
+            "to": "card:fy6-jannite",
+            "use": "Jännite on energia varausyksikköä kohti: $1\\,\\text{V} = 1\\,\\text{J/C}$."
+          },
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Voimasta saadaan kiihtyvyys: $\\Sigma\\overline{F} = m\\overline{a}$."
+          },
+          {
+            "to": "card:fy4-newtonin-ensimmainen-laki",
+            "use": "Kun hiukkanen pysyy levossa, siihen kohdistuvat voimat kumoavat toisensa."
+          },
+          {
+            "to": "card:fy3-mekaaninen-tyo",
+            "use": "Vakiovoiman tekemä työ on $W = Fs$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "sähkökenttä",
@@ -1792,6 +1978,28 @@
         "prerequisites": [
           "fy6-11",
           "fy6-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkokentta",
+            "use": "Homogeenisessa kentässä voima $F = qE$ on sama kaikkialla, ja $E = U : d$."
+          },
+          {
+            "to": "fy6-5",
+            "use": "Potentiaali on kohdan jännite nollakohtaan nähden, ja jännite on potentiaaliero."
+          },
+          {
+            "to": "card:fy4-painon-potentiaalienergia",
+            "use": "Kun kappale putoaa, painon potentiaalienergia $mgh$ pienenee."
+          },
+          {
+            "to": "card:fy4-mekaanisen-energian-sailyminen",
+            "use": "Jos vain kentän voima tekee työtä, $E_\\text{p} + \\tfrac{1}{2}mv^2$ säilyy."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Nopeus ratkaistaan neliöjuurella yhtälöstä, jossa on $v^2$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1812,6 +2020,24 @@
         ],
         "prerequisites": [
           "fy6-12"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-sahkokentta",
+            "use": "Levyjen välisen homogeenisen kentän voimakkuus on $E = \\tfrac{U}{d}$."
+          },
+          {
+            "to": "card:fy6-potentiaaliero",
+            "use": "Kun varaus $Q$ siirtyy vakiojännitteen $U$ yli, sen energia muuttuu määrällä $QU$."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Keskimääräinen teho on energia jaettuna ajalla."
+          },
+          {
+            "to": "card:fy4-kuvaajan-pinta-ala",
+            "use": "Jos tulon toinen tekijä muuttuu, tulo saadaan kuvaajan alle jäävänä pinta-alana."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1834,6 +2060,24 @@
           "fy6-3",
           "fy6-5",
           "fy6-6"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Ohmin lakia noudattavalle vastukselle $U = RI$, ja ominaiskäyrä on suora."
+          },
+          {
+            "to": "card:fy6-kirchhoffin-jannitelaki",
+            "use": "Sarjassa virta on sama, ja lähteen jännite jakautuu komponenteille."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Komponentin teho on $P = UI$."
+          },
+          {
+            "to": "card:fy4-hyotysuhde",
+            "use": "Hyötysuhde on hyötyteho jaettuna ottoteholla."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1858,6 +2102,28 @@
           "fy6-4",
           "fy6-13"
         ],
+        "prior": [
+          {
+            "to": "card:fy6-joulen-laki",
+            "use": "Johtimessa kehittyy lämpöteho $P = RI^2$."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Laitteen virta saadaan tehosta: $P = UI$."
+          },
+          {
+            "to": "card:fy6-rinnankytkenta",
+            "use": "Rinnan kytkettyjen haarojen virrat lasketaan yhteen."
+          },
+          {
+            "to": "card:fy6-ohmin-laki",
+            "use": "Virta saadaan jännitteestä ja resistanssista: $I = U : R$."
+          },
+          {
+            "to": "card:fy6-kondensaattori",
+            "use": "Eriste kestää sähkökenttää vain läpilyöntilujuuteensa asti."
+          }
+        ],
         "sim": false,
         "glossary": [
           "sulake",
@@ -1880,6 +2146,28 @@
           "fy6-7",
           "fy6-9",
           "fy6-15"
+        ],
+        "prior": [
+          {
+            "to": "card:fy6-nimellisjannite",
+            "use": "Akun energia on nimellisjännite kertaa kapasiteetti: $W = UQ$."
+          },
+          {
+            "to": "card:fy6-sahkoenergia",
+            "use": "Vakioteholla $E = Pt$, ja laitteen virta verkossa on $I = P : U$."
+          },
+          {
+            "to": "card:fy6-sulake",
+            "use": "Sulake suojaa johtoa ylikuumenemiselta."
+          },
+          {
+            "to": "card:fy6-vikavirtasuoja",
+            "use": "Vikavirtasuoja suojaa ihmistä vuotovirralta."
+          },
+          {
+            "to": "card:fy2-hyotysuhde",
+            "use": "Hyötysuhde on hyötyenergia jaettuna otetulla energialla."
+          }
         ],
         "sim": false,
         "glossary": []

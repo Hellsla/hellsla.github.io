@@ -17,5 +17,9 @@
   ],
   "sim": false,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-sahkoteho": "Electric power is $P = UI$.",
+    "card:fy2-kilowattitunti": "The kilowatt-hour is a unit of energy, like the joule."
+  }
 }
