@@ -123,7 +123,7 @@
   {
    "type": "tilanne",
    "id": "pinta-ala",
-   "title": "Sama energia, eri teho",
+   "title": "Kumpi pinta-ala on suurempi?",
    "cols": "c64",
    "left": [
     {
@@ -142,10 +142,12 @@
      "f": false
     },
     {
-     "p": "Energia on kuvaajan ja aika-akselin väliin jäävä **pinta-ala**."
+     "p": "Energia on kuvaajan ja aika-akselin väliin jäävä **pinta-ala**.",
+     "f": false
     },
     {
-     "p": "Kumpikin: ${n:kettle-6min-kWh:2}\\,\\text{kWh}$."
+     "p": "Kumpikin: ${n:kettle-6min-kWh:2}\\,\\text{kWh}$.",
+     "f": "b"
     }
    ],
    "notes": "Kysy ennen viimeistä paljastusta: kumpi ala on suurempi? Laskekaa molemmat."
@@ -216,14 +218,21 @@
    "type": "pohdi",
    "id": "pieni",
    "title": "Voiko pienitehoinen laite kuluttaa paljon?",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
-     "p": "Kiuas käyttää yhdellä saunomiskerralla saman verran kuin televisio $90$ tunnissa.",
+     "p": "Kiukaan teho on $6{,}0\\,\\text{kW}$ ja television $100\\,\\text{W}$.",
      "f": false
     },
     {
-     "p": "Jääkaappi käy vuorokauden ympäri."
+     "answer": "**Voi**, jos se on päällä pitkään."
+    },
+    {
+     "p": "Televisio käyttää $90$ tunnissa saman verran kuin kiuas yhdellä saunomiskerralla.",
+     "f": "c"
+    },
+    {
+     "p": "Jääkaappi on kytkettynä koko vuorokauden, ja sen kompressori käy yhteensä noin $8\\,\\text{h}$."
     },
     {
      "p": "Valmiustilassa $1\\,\\text{W}$:n teho kuluttaa vuodessa noin ${n:standby-1W-year-kWh:1}\\,\\text{kWh}$."
@@ -306,14 +315,14 @@
    ],
    "right": [
     {
-     "p": "Numerorulla kertoo lukeman **kilowattitunteina**.",
+     "p": "Mittarissa on numerorulla ja pyörivä levy. Kumpi kertoo tehosta, kumpi energiasta?",
      "f": false
     },
     {
-     "p": "Levy pyörii sitä nopeammin, mitä suurempi **teho** kodissa on käytössä."
+     "p": "**Numerorulla: energia.** Lukema on kilowattitunteina."
     },
     {
-     "p": "Kumpi kertoo tehosta, kumpi energiasta?"
+     "p": "**Levy: teho.** Se pyörii sitä nopeammin, mitä suurempi teho kodissa on käytössä."
     }
    ],
    "notes": "Vastaus: levyn nopeus kertoo tehosta, numerorullan lukema energiasta."
@@ -386,7 +395,7 @@
    "title": "Mikä säästää vuodessa eniten sähköenergiaa?",
    "left": [
     {
-     "p": "**A** valmiustila pois ($3\\,\\text{W}$, $21\\,\\text{h}$ päivässä), **B** keitin $10\\,\\text{min}$ päivässä vähemmän, **C** viisi $40\\,\\text{W}$:n lamppua $5\\,\\text{W}$:n LEDeiksi ($3\\,\\text{h}$ päivässä), **D** sauna ($6\\,\\text{kW}$, $1{,}5\\,\\text{h}$) kerran viikossa harvemmin.",
+     "p": "**A** valmiustila pois ($3\\,\\text{W}$, $21\\,\\text{h}$ päivässä), **B** keitin ($2\\,\\text{kW}$) $10\\,\\text{min}$ päivässä vähemmän, **C** viisi $40\\,\\text{W}$:n lamppua $5\\,\\text{W}$:n LEDeiksi ($3\\,\\text{h}$ päivässä), **D** sauna ($6\\,\\text{kW}$, $1{,}5\\,\\text{h}$) kerran viikossa harvemmin.",
      "f": false
     },
     {
@@ -411,7 +420,7 @@
      "p": "**D.** Säästöt vuodessa: A ${n:save-standby-kWh:2}$, B ${n:save-kettle-kWh:2}$, C ${n:save-led-kWh:2}$ ja D ${n:save-sauna-kWh:3}\\,\\text{kWh}$."
     }
    ],
-   "notes": "Esimerkkiaineiston oletukset: valmiustila 21 h päivässä, lamput 3,0 h päivässä, kiuas 6,0 kW ja 1,5 h, 52 viikkoa."
+   "notes": "Esimerkkiaineiston oletukset: keitin 2,0 kW, valmiustila 21 h päivässä, lamput 3,0 h päivässä, kiuas 6,0 kW ja 1,5 h, 52 viikkoa."
   },
   {
    "type": "pohdi",

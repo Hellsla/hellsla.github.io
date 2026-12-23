@@ -106,9 +106,11 @@ def bird():
     f.circle(352, 94, 6, INK)
     for x in (270, 325): f.line(x, 198, x, 246, INK, 6)
     f.tex(470, 205, r"20\,\text{kV}", "middle", w=160)
+    f.add('<g class="f" data-f="a">')   # the answer: it appears with the slide's text
     f.line(270, 280, 325, 280, INK, 3)
     f.line(270, 268, 270, 292, INK, 3); f.line(325, 268, 325, 292, INK, 3)
     f.tex(298, 325, r"\Delta V \approx 0", "middle", w=200)
+    f.add('</g>')
     return f.svg()
 
 

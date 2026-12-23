@@ -72,7 +72,7 @@ def rho():
 
 
 def lengths():
-    f = Fig("kal63-len", 300, "Kaksi kuparilankaa: vasemmalla alkuperäinen lanka, jonka pituus on l ja poikkipinta-ala A, alla uusi lanka, jonka pituus on puolet ja poikkipinta-ala kaksinkertainen.", size=34)
+    f = Fig("kal63-len", 300, "Kaksi kuparilankaa: ylhäällä alkuperäinen lanka, jonka pituus on l ja poikkipinta-ala A, alla uusi lanka, jonka pituus on puolet ja poikkipinta-ala kaksinkertainen.", size=34)
     _copper_defs(f, "kal63-cu2")
     for y, length, r, lab, llab, alab in ((70, 380, 16, "R", "l", "A"), (200, 190, 16 * 2 ** 0.5, "?", r"\dfrac{l}{2}", "2A")):
         page.cylinder(f, 110, y, length, r, "kal63-cu2")
@@ -137,7 +137,24 @@ def res_circuit():
     return crop(f.svg(), 20, 40, 580, 370)
 
 
-FIGURES = {"measure": measure, "wire-l": wire_l, "res-circuit": res_circuit, "title": title, "two-wires": two_wires, "series": series, "rho": rho, "lengths": lengths,
+def wire_q():
+    """The page's figure of the three wires, the two answers (2R and R/2) as "?" until their own step."""
+    svg, found = page.wire_fig(), []
+
+    def hide(m):
+        found.append(m[0])
+        return re.sub(r"\$[^$<]*\$", lambda _: "$?$", m[0])
+    for tex in (r"$2R$", r"$\dfrac{R}{2}$"):
+        svg, k = re.subn(r"<foreignObject (?:(?!</foreignObject>).)*?" + re.escape(tex) + r".*?</foreignObject>", hide, svg)
+        assert k == 1, tex
+    cover = ""
+    for label in found:
+        x, y, h = (float(re.search(rf' {a}="([^"]+)"', label)[1]) for a in ("x", "y", "height"))
+        cover += f'<rect x="{x - 4:g}" y="{y:g}" width="68" height="{h:g}" fill="#fffefa"/>{label}'
+    return svg.replace("</svg>", f'<g class="f" data-f="r">{cover}</g></svg>')
+
+
+FIGURES = {"wire": wire_q, "measure": measure, "wire-l": wire_l, "res-circuit": res_circuit, "title": title, "two-wires": two_wires, "series": series, "rho": rho, "lengths": lengths,
            "opt-double": opt_double, "opt-less": opt_less, "opt-more": opt_more, "opt-same": opt_same}
 
 _title = FIGURES["title"]

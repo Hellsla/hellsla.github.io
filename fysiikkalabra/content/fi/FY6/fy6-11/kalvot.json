@@ -150,7 +150,8 @@
      "f": false
     },
     {
-     "p": "**Ei muutu.** Voima kaksinkertaistuu, mutta osamäärä pysyy samana."
+     "p": "**Ei muutu.** Voima kaksinkertaistuu, mutta osamäärä pysyy samana.",
+     "f": "a"
     },
     {
      "math": "E = \\frac{100\\,\\mu\\text{N}}{2{,}0\\,\\text{nC}} = \\frac{200\\,\\mu\\text{N}}{4{,}0\\,\\text{nC}}"
@@ -187,8 +188,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-11/lines",
-     "crop": "10 0 590 345",
+     "fig": "kalvo/lines",
      "f": false
     }
    ],

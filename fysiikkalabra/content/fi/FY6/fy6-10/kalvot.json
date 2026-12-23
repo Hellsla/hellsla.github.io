@@ -41,7 +41,7 @@
      "p": "**Seinä ja paperi eivät ole varautuneet.** Miksi veto syntyy?"
     }
    ],
-   "notes": "Näytä ilmapallo ja seinä. Kerää arvaukset taululle; niihin palataan kalvolla 7."
+   "notes": "Näytä ilmapallo ja seinä. Kerää arvaukset taululle; niihin palataan kalvolla 6."
   },
   {
    "type": "muistiinpano",
@@ -138,31 +138,6 @@
    "notes": "Kysy ennen paljastusta: mikä on kummankin varaus kosketuksen jälkeen?"
   },
   {
-   "type": "tilanne",
-   "id": "influenssi",
-   "title": "Influenssi ja polarisoituminen",
-   "cols": "c64",
-   "left": [
-    {
-     "fig": "kalvo/influenssi",
-     "crop": "0 0 600 348",
-     "f": false
-    }
-   ],
-   "right": [
-    {
-     "p": "**Johde:** vapaat elektronit siirtyvät. Pallo pysyy neutraalina; varatuksi se jää vain, jos se yhdistetään hetkeksi maahan."
-    },
-    {
-     "p": "**Eriste:** molekyylit **polarisoituvat**."
-    },
-    {
-     "p": "Vastakkaismerkkinen varaus on lähempänä, joten veto voittaa."
-    }
-   ],
-   "notes": "Voima heikkenee etäisyyden kasvaessa, siksi lähempi varaus ratkaisee."
-  },
-  {
    "type": "pohdi",
    "id": "seina",
    "title": "Miksi pallo pysyy seinässä? Kuka on oikeassa?",
@@ -192,6 +167,31 @@
     }
    ],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Negatiivinen pallo hylkii elektroneja, eikä seinästä siirry palloon varausta. Cem: samanmerkkiset varaukset hylkivät, joten ilmiö ei ole gravitaation kaltainen."
+  },
+  {
+   "type": "tilanne",
+   "id": "influenssi",
+   "title": "Influenssi ja polarisoituminen",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/influenssi",
+     "crop": "0 0 600 348",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Johde:** vapaat elektronit siirtyvät. Pallo pysyy neutraalina; varatuksi se jää vain, jos se yhdistetään hetkeksi maahan."
+    },
+    {
+     "p": "**Eriste:** molekyylit **polarisoituvat**."
+    },
+    {
+     "p": "Vastakkaismerkkinen varaus on lähempänä, joten veto voittaa."
+    }
+   ],
+   "notes": "Voima heikkenee etäisyyden kasvaessa, siksi lähempi varaus ratkaisee."
   },
   {
    "type": "tilanne",
