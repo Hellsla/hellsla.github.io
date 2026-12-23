@@ -80,7 +80,7 @@
      "right": [{"fig": "kalvo/balance", "f": false}]},
 
     {"type": "tilanne", "id": "fuusio", "title": "Fuusio: deuterium ja tritium", "cols": "c64",
-     "left": [{"fig": "kalvo/fuusio", "crop": "30 45 540 270", "f": false}],
+     "left": [{"fig": "kalvo/fuusio", "crop": "10 55 555 270", "f": false}],
      "right": [
        {"p": "Positiiviset ytimet **hylkivät** toisiaan: polttoaine on kuumennettava plasmaksi, noin $1{,}5 \\cdot 10^{8}\\,\\text{K}$."},
        {"p": "Nukleonia kohti vapautuu noin $3{,}5\\,\\text{MeV}$, fissiossa noin $0{,}85\\,\\text{MeV}$."},

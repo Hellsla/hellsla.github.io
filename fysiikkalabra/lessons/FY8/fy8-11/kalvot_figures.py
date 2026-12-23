@@ -25,7 +25,26 @@ def ketju():
 
 
 def fuusio():
-    return nowrap(PAGE.fuusio())
+    """The page's picture with the repulsive forces starting on the nuclei; the velocities are drawn apart, above them."""
+    f = Fig("kal811-fuu", 320, "Kaavakuva, ei mittakaavassa: deuteriumydin ja tritiumydin lähestyvät toisiaan suurella nopeudella, "
+            "ja sähköiset voimat työntävät niitä poispäin toisistaan. Niistä syntyy helium-4-ydin ja vapaa neutroni, ja vapautuu "
+            "energiaa 17,6 megaelektronivolttia.", size=22)
+    for cx, N, seed, name, end, v in ((105, 1, 2, "2", 40, 62), (215, 2, 4, "3", 282, -46)):
+        PAGE.nucleus(f, cx, 170, 1, N, r=12, seed=seed)
+        f.tex(cx, 232, rf"{{}}^{{{name}}}\text{{H}}", "middle")
+        f.arrow(cx, 170, end, 170, "#c92a2a", 4, 15)
+        f.circle(cx, 170, 4.5, "#c92a2a")
+        f.tex(end + (6 if end < cx else -6), 148, r"\overline{F}", "middle", "#c92a2a")
+        f.arrow(cx - v / 2, 108, cx + v / 2, 108, PAGE.COLD, 3, 13)
+        f.tex(cx, 80, r"\overline{v}", "middle", PAGE.COLD)
+    f.tex(160, 268, r"\text{hylkivät}", "middle", "#c92a2a")
+    f.line(312, 50, 312, 280, PAGE.RULE, 2, "6 6")
+    PAGE.nucleus(f, 405, 170, 2, 2, r=12, seed=6); f.tex(405, 232, r"{}^{4}\text{He}", "middle")
+    PAGE.neutron(f, 540, 132, 12); f.tex(540, 98, "n", "middle")
+    f.arrow(450, 158, 522, 136, PAGE.INK, 2.5, 12)
+    f.block_arrow(445, 210, 525, 256, PAGE.HEAT_LIGHT, 12, 26, 20)
+    f.tex(312, 308, rf"Q = {PAGE.fi(PAGE.A_['dt-Q'], 1)}\,\text{{MeV}}", "middle", PAGE.HEAT)
+    return nowrap(f.svg())
 
 
 def _redrawn(figure, swaps):
