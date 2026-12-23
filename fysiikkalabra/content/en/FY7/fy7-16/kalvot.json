@@ -8,7 +8,7 @@
 
     {"type": "ennusta", "id": "ennuste", "title": "A phone is lifted off the charger. How much of the voltage is left?", "box": "Predict",
      "left": [
-       {"p": "The distance grows: $3\\,\\text{mm} \\to 20\\,\\text{mm}$. The transmitter coil current stays the same. The coil radius is $20\\,\\text{mm}$.", "f": false},
+       {"p": "The distance grows: $3\\,\\text{mm} \\to 20\\,\\text{mm}$. The transmitter coil current stays the same. Both coils have a radius of $20\\,\\text{mm}$.", "f": false},
        {"options": [{"fig": "kalvo/share-all"}, {"fig": "kalvo/share-half"}, {"fig": "kalvo/share-fifth", "right": true}, {"fig": "kalvo/share-none"}], "f": false},
        {"p": "**C:** according to the model ${n:sim-e0-20-3:3}\\,\\text{V} \\to {n:sim-e0-20-20:3}\\,\\text{V}$."}
      ],

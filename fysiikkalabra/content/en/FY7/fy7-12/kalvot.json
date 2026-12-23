@@ -129,7 +129,7 @@
 
     {"type": "pohdi", "id": "kuori", "title": "Why does a fibre have a cladding?", "cols": "c46",
      "left": [
-       {"p": "Bare glass keeps light inside in air even at a steeper angle. Why is the core still coated?", "f": false},
+       {"p": "Bare glass keeps light inside in air even at a steeper angle. Why does the core still have a cladding?", "f": false},
        {"p": "Water, grease or another fibre on the surface changes the boundary, and **light leaks out** at the point of contact."},
        {"p": "The cladding keeps the reflecting boundary **clean** inside the fibre."}
      ],
