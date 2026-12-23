@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d2067fc042460896
+CONTENT-HASH: 96b0dfb1c374ec2b
 
 ## Blocking
 - none
@@ -11,8 +11,8 @@ CONTENT-HASH: d2067fc042460896
 - lesson.md:209 — only the photo caption says the cyclotron field is constant, just after the text says a ring accelerator's field grows. NYT: "...the particles stay in the ring." -> UUSI: "...the particles stay in the ring. In a cyclotron, by contrast, the field is constant and the radius grows."
 
 ## Checked
-- Delta only: the diff read in context; screenshots not needed (wording only).
-- The new wording says the magnetic force leaves the speed unchanged and turns the direction; it no longer suggests there is no acceleration.
-- Feedback still names the misconception and repairs it; nothing new is disclosed early.
-- No remaining "does not accelerate" wording about the magnetic force in the fy7-2 files (grep).
+- Delta only: the diffs read in context; screenshots not needed (wording and one formula).
+- The misconception now says the field does not increase the speed, only turns it; no suggestion of zero acceleration.
+- Find-error feedback: 4.57 cm times the square root of 2 gives 6.46 cm, so the shown step is now exact.
+- Nothing new is disclosed early.
 - Hash identical at start and end.

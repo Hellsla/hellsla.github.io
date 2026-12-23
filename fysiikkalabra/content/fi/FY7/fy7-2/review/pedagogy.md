@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 932fdd3da7656d12
+CONTENT-HASH: 3e795718a9687d09
 
 ## Blocking
 - none
@@ -12,8 +12,8 @@ CONTENT-HASH: 932fdd3da7656d12
 - inquiry.json:332 — a display block splits the sentence in the Etsi virhe feedback — NYT "volteissa, $$…$$, ja opiskelija" -> UUSI "volteissa ($2{,}0\,\text{kV} = 2000\,\text{V}$), ja opiskelija".
 
 ## Checked
-- Delta only: the diff read in context; screenshots not needed (wording only).
-- The new wording says the magnetic force leaves the speed unchanged and turns the direction; it no longer suggests there is no acceleration.
-- Feedback still names the misconception and repairs it; nothing new is disclosed early.
-- No remaining "does not accelerate" wording about the magnetic force in the fy7-2 files (grep).
+- Delta only: the diffs read in context; screenshots not needed (wording and one formula).
+- The misconception now says the field does not increase the speed, only turns it; no suggestion of zero acceleration.
+- Find-error feedback: 4.57 cm times the square root of 2 gives 6.46 cm, so the shown step is now exact.
+- Nothing new is disclosed early.
 - Hash identical at start and end.
