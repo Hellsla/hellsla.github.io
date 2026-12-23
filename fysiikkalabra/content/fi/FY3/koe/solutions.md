@@ -297,7 +297,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 **Muunnokset:** $p_1 - p_\text{k} = 650\,000\,\text{Pa} - 169\,000\,\text{Pa} = 481\,000\,\text{Pa}$
 **Sijoitus:** $h_\text{max} = \dfrac{481\,000\,\text{Pa}}{947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \approx 51{,}8\,\text{m}$
 **Vastaus:** Levossa olevan veden mallin mukaan putki voi kulkea enintään noin $51\,\text{m}$ pumppaamoa ylempänä. Todellinen raja on matalampi: virtaavan veden paine pienenee putken kitkan vuoksi matkan varrella, joten mäellä paine on pienempi kuin c-kohdan mallissa. Siksi verkossa pidetään varmuusmarginaali, esimerkiksi lisäpumppaamolla tai suuremmalla paineella.
-**Järkevyys:** Tulos on suurempi kuin c-kohdan $35\,\text{m}$, jossa paine oli vielä $325\,\text{kPa}$, ja jäljellä oleva $156\,\text{kPa}$ vastaa noin $17\,\text{m}$ lisää korkeutta.
+**Järkevyys:** Tulos on suurempi kuin c-kohdan $35\,\text{m}$, jossa paine oli vielä noin $325\,\text{kPa}$ (pyöristämätön arvo), ja jäljellä oleva $156\,\text{kPa}$ vastaa noin $17\,\text{m}$ lisää korkeutta.
 
 ### Yleisiä virheitä
 - Lämpötilan muutoksena käytetään loppulämpötilaa $115\,\text{K}$.

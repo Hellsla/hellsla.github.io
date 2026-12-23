@@ -297,7 +297,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 **Conversions:** $p_1 - p_\text{b} = 650\,000\,\text{Pa} - 169\,000\,\text{Pa} = 481\,000\,\text{Pa}$
 **Substitution:** $h_\text{max} = \dfrac{481\,000\,\text{Pa}}{947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}} \approx 51.8\,\text{m}$
 **Answer:** According to the model of water at rest, the pipe can run at most about $51\,\text{m}$ above the pumping station. The real limit is lower: the pressure of flowing water decreases along the way because of friction in the pipe, so at the hill the pressure is lower than in the model of part c. That is why a safety margin is kept in the network, for example with an additional pumping station or a higher pressure.
-**Reasonableness:** The result is greater than the $35\,\text{m}$ of part c, where the pressure was still $325\,\text{kPa}$, and the remaining $156\,\text{kPa}$ corresponds to about $17\,\text{m}$ more height.
+**Reasonableness:** The result is greater than the $35\,\text{m}$ of part c, where the pressure was still about $325\,\text{kPa}$ (unrounded value), and the remaining $156\,\text{kPa}$ corresponds to about $17\,\text{m}$ more height.
 
 ### Yleisiä virheitä
 - The final temperature $115\,\text{K}$ is used as the change in temperature.
