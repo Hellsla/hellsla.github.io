@@ -67,7 +67,7 @@
 **Järkevyys:** Energia on hyvin pieni: se lämmittäisi kasvainta vain noin $0{,}0005\,\text{K}$. Vaikutus perustuu siihen, että energia tulee ionisaatioina, jotka rikkovat DNA:ta, eikä lämpenemiseen.
 
 ## fy8-14-L1-05
-**Annettu:** alkuaktiivisuus $A_0 = 37\,\text{kBq}$, amerikium-241:n puoliintumisaika $T_{1/2} = 432\,\text{a}$, aika $t = 100\,\text{a}$
+**Annettu:** alkuaktiivisuus $A_0 = 37\,\text{kBq}$, amerikium-241:n puoliintumisaika $T_{1/2} = 433\,\text{a}$, aika $t = 100\,\text{a}$
 
 **Kysytty:** aktiivisuus $A$ kilobecquereleinä
 
@@ -77,7 +77,7 @@
 
 **Muunnokset:** Ei tarvita: aika ja puoliintumisaika ovat molemmat vuosina.
 
-**Sijoitus:** $A = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{100\,\text{a} / 432\,\text{a}} = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{0{,}23148} = 37\,\text{kBq} \cdot 0{,}85176 = 31{,}52\,\text{kBq}$
+**Sijoitus:** $A = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{100\,\text{a} / 433\,\text{a}} = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{0{,}23095} = 37\,\text{kBq} \cdot 0{,}85208 = 31{,}53\,\text{kBq}$
 
 **Vastaus:** $32\,\text{kBq}$, kaksi merkitsevää numeroa kuten aktiivisuudessa $37\,\text{kBq}$.
 

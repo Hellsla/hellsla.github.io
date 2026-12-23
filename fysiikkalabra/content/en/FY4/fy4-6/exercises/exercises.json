@@ -193,7 +193,11 @@
       "answer": 0.21,
       "unit": "",
       "tolerance": 0.05,
-      "figure": "fy4-6/mittaus"
+      "figure": "fy4-6/mittaus",
+      "mistakes": [
+        {"value": 4.673, "feedback": "You divided the normal force by the friction force. The friction coefficient is the friction force divided by the normal force, in that order."},
+        {"value": 5.35, "feedback": "This is a friction force. The friction coefficient is the slope of the line."}
+      ]
     },
     {
       "id": "fy4-6-L2-04",
@@ -387,7 +391,11 @@
       "unit": "m/s²",
       "tolerance": 0.05,
       "figure": "fy4-6/mittaus",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.679, "feedback": "This is the friction force. The question asks for the deceleration: use Newton's second law."},
+        {"value": 2.625, "feedback": "Check the friction force: it must match this block's own normal force. Read it from the line at that normal force."}
+      ]
     }
   ],
   "level3": [

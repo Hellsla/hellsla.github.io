@@ -300,7 +300,12 @@
       "answer": 8.0,
       "unit": "J",
       "tolerance": 0.05,
-      "figure": "fy4-7/pallo-ek"
+      "figure": "fy4-7/pallo-ek",
+      "mistakes": [
+        {"value": 9, "feedback": "Tämä on liike-energia yhdellä nopeudella. Kysyttiin muutosta: mitä vielä pitää vähentää?"},
+        {"value": 4, "feedback": "Nopeuden muutoksesta ei saa suoraan energian muutosta, koska liike-energia riippuu nopeuden neliöstä. Lue energia erikseen alku- ja loppunopeudella ja vähennä."},
+        {"value": 10, "feedback": "Laskit energiat yhteen. Muutos on loppuarvo miinus alkuarvo."}
+      ]
     },
     {
       "id": "fy4-7-L2-09",
@@ -313,7 +318,11 @@
       "answer": 2.0,
       "unit": "kg",
       "tolerance": 0.05,
-      "figure": "fy4-7/ep-kuvaaja"
+      "figure": "fy4-7/ep-kuvaaja",
+      "mistakes": [
+        {"value": 19.5, "feedback": "Laskit kuvaajan kulmakertoimen. Se on kappaleen paino, ei massa. Mitä vielä puuttuu?"},
+        {"value": 3.976, "feedback": "Jaoit energian vain putoamiskiihtyvyydellä. Potentiaalienergia riippuu myös korkeudesta."}
+      ]
     },
     {
       "id": "fy4-7-L2-10",

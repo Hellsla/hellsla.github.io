@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 931f99376c588dca
+CONTENT-HASH: 9d6548b6e014f9e0
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY4/fy4-4/exercises/exercises.json:258 — L2-08's error is now a sign slip visible by comparing rows 1 and 2, easier for level 2 than dividing by weight — consider a subtler error (e.g. row 1 and 2 consistent, wrong mass used).
+None.
 
 ## Checked
-- Delta: L2-08 answer, all five option feedbacks and the model solution consistently put the error on row 2; a = 2,0 m/s^2.
+- New feedback, L1-10 (1, 2, 18) and L2-09 (2.4, 1.2): values match plausible errors against the figure; no answer disclosed.
+- Finnish in the changed text is correct.
+- Text-only change; captures not opened.

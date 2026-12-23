@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 94515d6a0bdea108
+CONTENT-HASH: 3f2530cab9b6de31
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json fy4-14-L2-01 — 'ilmanvastus on 60,0 % painosta' makes it close to a level-1 task (one equation, mass cancels); acceptable as is.
+None.
 
 ## Checked
-- - Exercise delta since 5df19228de judged with its solution; no captures opened (text changes).
-- The new L2-01 asks for acceleration before terminal speed; the given mass is not needed, and the solution says why. Terminal speed stays covered by L1-01 and L1-06.
-- The solution is staged, with force diagram before the equation and a meaningful sanity check.
+- New feedback, L2-08 (735.8, 112.5, 848.2) and L3-03 (1.472, 0.975, 2.447, 0.3465): values reproduce the errors; answer not disclosed.
+- Unit m/s^2 changed to m/s² (display only).
+- Translated feedback matches the Finnish meaning; language is correct and plain.
+- Text-only change; captures not opened.

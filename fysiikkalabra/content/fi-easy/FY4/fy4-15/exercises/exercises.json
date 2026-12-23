@@ -276,7 +276,12 @@
       "figure": "fy4-15/tehokayra-pisteet",
       "answer": 61.32,
       "unit": "MWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 61320, "feedback": "Tarkista yksikkö. Energia pyydettiin megawattitunteina."},
+        {"value": 2.555, "feedback": "Tarkista ajan yksikkö. Megawattitunti on megawatti kertaa tunti."},
+        {"value": 511, "feedback": "Tämä on teho kuvaajasta. Kysytään energiaa. Miten teho ja aika liittyvät energiaan?"}
+      ]
     },
     {
       "id": "fy4-15-L2-10",
@@ -285,7 +290,13 @@
       "figure": "fy4-15/tehokayra-pisteet",
       "answer": 1.6096,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.37, "feedback": "Tämä on kolmannen potenssin mallin suhde. Ensin kysytään kuvaajasta luettujen tehojen suhdetta."},
+        {"value": 1.333, "feedback": "Tämä on tuulennopeuksien suhde. Lue kuvaajasta tehot ja vertaa niitä."},
+        {"value": 0.6213, "feedback": "Kysytään, kuinka moninkertaiseksi teho kasvaa. Vertaa tehoja toisiinsa, älä niiden eroa. Kun teho kasvaa, tulos on suurempi kuin 1."},
+        {"value": 620, "feedback": "Laskit erotuksen. Kysytään, kuinka moninkertaiseksi teho kasvaa."}
+      ]
     },
     {
       "id": "fy4-15-L2-11",

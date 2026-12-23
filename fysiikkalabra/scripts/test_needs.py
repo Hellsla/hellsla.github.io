@@ -85,7 +85,7 @@ expect("check 11: a translation of a chapter without a map is silent", needs.lan
 del needs.modules, needs.cards, needs.math_topics
 import importlib; importlib.reload(needs)
 topics = needs.math_topics()
-expect("the registry holds the four approved pilot topics with every language", sorted(topics) == ["potenssit", "toisen-asteen-yhtalo", "trigonometria-suorakulmainen", "vektorit"]
+expect("the registry holds the six approved topics with every language", sorted(topics) == ["logaritmi", "potenssit", "sinifunktio", "toisen-asteen-yhtalo", "trigonometria-suorakulmainen", "vektorit"]
        and all(all(t.get(k) for k in ("fi", "en", "fi-easy")) for t in topics.values()))
 cm = needs.cards()
 expect("cards: 600+ with a chapter that exists", len(cm) > 600 and all(l in needs.lesson_slots() for l in cm.values() if l), len(cm))

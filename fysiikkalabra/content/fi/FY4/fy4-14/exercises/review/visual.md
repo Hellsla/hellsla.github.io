@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 961bacaa9aeccb5e
+CONTENT-HASH: 420fcd9d23caa5d4
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md fy4-14-L2-01 Kaava — $a = 0{,}400\,g$ beside a mass in grams can be read as 0,400 g — write $a = 0{,}400 \cdot g$, as on the Sijoitus line.
 
 ## Checked
-- fy4-14-open-exercises-L2-1280-1.png (10-10): new task text, solution and the new force diagram ($\overline{F}_\text{v}$ shorter than $\overline{G}$, $\overline{a}$ orange) clear, nothing clipped.
-- contact-8: cone task Järkevyys and force diagrams intact; fields with m/s² render correctly there.
-- Raindrop solution opened from the built preview with local Chromium: the changed sentence fits.
-- The captures predate one later edit: L2-01 unit "m/s^2" (shown raw in the capture) became "m/s²", verified by git diff; not re-captured.
+- Own Playwright captures at 390 px from preview/fy4-14.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
+- All 7 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

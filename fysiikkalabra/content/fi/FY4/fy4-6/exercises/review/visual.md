@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a9f1604339563d0d
+CONTENT-HASH: 69c1872481df565b
 
 ## Blocking
 
 ## Polish
 
-
 ## Checked
-- Delta, fy4-6-L1-07: fy4-6-open-exercises-1280-5 (task text, 50,0 kg and 0,450), -6 (answer 221 N, full solution, force diagram), -7 (end of Järkevyys, next task): three figures consistent, layout intact, nothing clipped.
+- Own Playwright captures at 390 px from preview/fy4-6.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
+- All 4 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

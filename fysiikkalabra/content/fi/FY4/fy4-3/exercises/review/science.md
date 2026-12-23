@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 52da159818043105
+CONTENT-HASH: 546057632176effd
 
 ## Blocking
 
 ## Polish
-- exercises.json L1-03, reason "Newtonin I laki: luistelija on levossa …" — the feedback rejects it on the two-bodies ground only. The solution says that the skater starts to slide, so the premise "on levossa" fails too; "Lisäksi luistelija lähtee liukumaan, joten häneen vaikuttavat voimat eivät kumoa toisiaan." would complete it.
-- solutions.md "Ensimmäinen laki: $\Sigma F = \dots$" rows — the lesson's worked example writes $\Sigma F_x$; a direction subscript would match it (carried over).
+- exercises.json:24 (L1-03, first-law reason) — the feedback does not say that the premise “on levossa” fails too — add that the skater starts to slide (carried over).
 
 ## Checked
-- Delta only: the reason question added to L1-01 and L1-03; answers $18\,\text{N}$ and $90\,\text{N}$, units and tolerances unchanged.
-- L1-01: at rest, weight and tension both act on the lamp and cancel (first law). The weight's third-law partner is the lamp's pull on the Earth, as the feedback says. Exactly one reason is correct.
-- L1-03: the two forces are one interaction on two bodies, equal also if the skater accelerates (third law). The first-law reason cannot justify the equality. Exactly one reason is correct.
-- Second-law distractors: $m$ and $a$ are not given or needed; the feedback is right in both.
-- The reasons agree with Periaate and Kaava of both solutions and with the brief's Yleinen virhekäsitys.
-- Hash 52da159818043105 at start and end.
+- Delta only: the diff was judged in the current file, with task, figure data and solution.
+- L1-09 recomputed from the figure's data: answer $4.0$ N; mistake $8$ = $4.0+4.0$ (both magnitudes), $0$ = $+4.0-4.0$. The feedback (the pair acts on two bodies, so it does not cancel) is the third law as the lesson states it.
+- L2-09 recomputed: $0.15-0.05=0.10$ s; mistakes $0.05$ (start time, or half the contact) and $0.15$ (end time). Both feedbacks lead to end minus start without giving the value.
+- No mistake value lies inside the band of the right answer or of another mistake.
+- The new feedback and the merged fixes agree: same data, answers, tolerances and units in task, solution and answers.py (it runs).
+- Hash 546057632176effd at start and end.

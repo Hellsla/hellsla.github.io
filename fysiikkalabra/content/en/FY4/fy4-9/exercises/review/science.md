@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c6ed7081d0cadd39
+CONTENT-HASH: 33b310f298c7dc63
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the trapezoid area in the texts of L2-07 and L3-04, and the first two trapezoids in the solution of L2-07.
-- ½(F₁ + F₂)Δt is the right area of a trapezoid whose parallel sides are the adjacent readings and whose width is Δt.
-- L2-07: first ½(0 + 11.0) N · 0.010 s = 0.055 N·s, second ½(11.0 + 26.0) N · 0.010 s = 0.185 N·s. Both use the table's first three readings.
-- "Each interior point is in two trapezoids as a half" is right, and with F = 0 at both ends the sum is Δt · ΣF: seven trapezoids added one by one give 1.44 N·s = 0.010 s · 144.0 N, so Δv = 2.88 m/s.
-- L3-04: ten trapezoids added one by one give 981 N·s, so v₀ = 50.45 km/h and the rigid stop 39.24 kN, as in the solution.
-- No answer, unit or tolerance changed; answers.py run: 2.88 and 50.45.
+- Delta only: the diff was judged in the current file, with task, figure data and solution.
+- L2-08 recomputed: $I=5.4$ N·s, mean force $450$ N; mistakes $900$, $5.4$ and $5400$ (area in N·ms) match their feedbacks.
+- L3-01 recomputed: $I=48$ N·s, $v=3.0$ m/s; mistakes $2$ ($v_0$ left out), $3.5$ (rectangle), $2.25$ (triangle) and $48$ (impulse) match.
+- L3-01 mistake $2.5$ has two sources, $60/24$ (rectangle without $v_0$) and $1.0+36/24$ (plateau only); the two-part feedback serves both and is true in both.
+- No mistake value lies inside the band of the right answer or of another mistake.
+- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
+- Hash 33b310f298c7dc63 at start and end.

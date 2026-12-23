@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c6ed7081d0cadd39
+CONTENT-HASH: 33b310f298c7dc63
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/en/FY4/fy4-9/exercises/exercises.json:392 — 2.5 m/s can be the full rectangle without the initial speed; the feedback does not say the rectangle is too large. — Add that the sloped ends are triangles, not full rectangles.
 
 ## Checked
-- Judged the diff since 5df19228de against the previous PASS; the unchanged text was not reread and no captures were opened.
-- The trapezoid-area formula in both graph tasks gives the needed method without giving the result.
-- The worked sum of the first two trapezoids in the solution (0.055 and 0.185 N s) is right and helps a student follow it.
+- New feedback, L2-08 (900, 5.4, 5400) and L3-01 (2, 3.5, 2.25, 2.5, 48): values reproduce the errors; answer not disclosed.
+- Translated feedback matches the Finnish meaning; language is correct and plain.
+- Text-only change; captures not opened.

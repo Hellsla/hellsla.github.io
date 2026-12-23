@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e81f5af3f1b727c3
+CONTENT-HASH: 7156e91a98ec8121
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md, air-track graph task, Kuvaajan lukeminen — the two new chains show as boxes starting with a bare numeric expression ("½(0 + 11,0) N · 0,010 s = …"), against the house rule that a chain starts with the quantity. The lead-in words keep them understandable. Fix: "$A_1 = \tfrac{1}{2}(\dots) = 0{,}055\,\text{N}\cdot\text{s}$" and "$A_2 = \dots$".
 
 ## Checked
-- Delta: the trapezoid-area sentence in both graph tasks (air track, airbag a), the first two trapezoids in the air-track solution, the knee-bending Järkevyys.
-- Own element captures from preview/fy4-9.html: all four at 390 px, the air-track solution also at 1280 px (packet opened states are 1280 px only).
-- Formulas render and wrap cleanly, decimal commas and units upright, nothing clipped; Finnish clear.
+- Own Playwright captures at 390 px from preview/fy4-9.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
+- All 8 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

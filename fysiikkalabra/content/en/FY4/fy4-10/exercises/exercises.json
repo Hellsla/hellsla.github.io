@@ -378,7 +378,13 @@
    "figure": "fy4-10/ex-xt-tarra",
    "answer": 0.036,
    "unit": "J",
-   "tolerance": 0.03
+   "tolerance": 0.03,
+   "mistakes": [
+    {"value": 0.054, "feedback": "This is the kinetic energy before the collision. Subtract the kinetic energy of the carts after the collision."},
+    {"value": 0.018, "feedback": "Check the speed after the collision. The question asks how much the kinetic energy changes: compare the energy before and after the collision."},
+    {"value": 0.048, "feedback": "After the collision both carts move together. Include the mass of cart B too."},
+    {"value": 0.024, "feedback": "Check the speed after the collision: it is the change in position divided by the change in time. Calculate the kinetic energy separately before and after, and subtract the energies, not the speeds."}
+   ]
   }
  ]
 }

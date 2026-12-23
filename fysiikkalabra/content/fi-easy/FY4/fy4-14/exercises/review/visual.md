@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 801aab9053f01fa6
+CONTENT-HASH: 3f2530cab9b6de31
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- The earlier blocking finding is fixed: the answer field of task 10-10 (fy4-14-L2-01) shows m/s².
-- fy4-14-open-exercises-L2-1280-1, and own 390 px captures of that card: force diagram ($\overline{F}_\text{v}$ shorter than $\overline{G}$, orange $\overline{a}$ down), aligned Sijoitus, boxed answer, Järkevyys.
-- Own 390 px captures of the cone task (fy4-14-L2-06, new Järkevyys) and the raindrop task (fy4-14-L3-05): no clipping or overflow.
-- Hash run at the start and end: unchanged.
+- Own Playwright captures at 390 px from preview/fi-easy/fy4-14.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
+- All 7 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

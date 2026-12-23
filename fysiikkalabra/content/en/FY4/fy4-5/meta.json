@@ -20,5 +20,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-newtonin-toinen-laki": "A free-body diagram is used to write the equation of motion $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "math:trigonometria-suorakulmainen": "The components of a force $F$ at angle $\\alpha$ to the horizontal: $F\\cos\\alpha$ and $F\\sin\\alpha$.",
+    "card:fy4-vuorovaikutus": "Only the forces acting on the object are drawn in the diagram.",
+    "card:fy3-paino": "The weight $G = mg$ is one of the forces in the diagram.",
+    "math:vektorit": "Forces are added and resolved into components as vectors."
+  }
 }

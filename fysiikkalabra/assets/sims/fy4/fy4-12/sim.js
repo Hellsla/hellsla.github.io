@@ -120,7 +120,8 @@ new p5((p) => {
       const roll = (r) => (X(x) - X(0)) / r;                              // rolling without slipping on the picture's scale
       const draw = selCase.value() === '5' ? (who === 'A' ? [busShape, 5] : [runnerShape, 7]) : (who === 'A' ? [carShape, 5.5] : [cycleShape, 8]);
       draw[0](cx, y + LANE.h - 6, dir, col, roll(draw[1]));   // case 5 is a bus (A) and a runner (B)
-      if (Math.abs(v) > 0.05) arrow(cx, y + 11, cx + Math.sign(v) * (Math.abs(v) * 2.8 + 6), y + 11, BLUE);
+      const vy = y + (draw[0] === runnerShape ? 5 : 11);                 // over the runner's head
+      if (Math.abs(v) > 0.05) arrow(cx, vy, cx + Math.sign(v) * (Math.abs(v) * 2.8 + 6), vy, BLUE);
       if (Math.abs(cart.a) > 0.05) arrow(cx, y + 25, cx + Math.sign(cart.a) * (Math.abs(cart.a) * 16 + 6), y + 25, ORANGE);
       // lane badge: the body's letter in its colour (a lit disc with a thin dark rim)
       c.save(); const bx = 11 * K, byy = y + 14, bg = c.createRadialGradient(bx - 3 * K, byy - 4 * K, 1, bx, byy, 9.5 * K);

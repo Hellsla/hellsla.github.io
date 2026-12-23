@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a9f1604339563d0d
+CONTENT-HASH: 69c1872481df565b
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-- Delta: L1-07 data now carries three figures and 221 N matches the solution's "at least" rounding; still a level 1 task.
+- New feedback, L2-03 (4.673, 5.35) and L2-09 (1.679, 2.625): values reproduce the named errors; answer not disclosed.
+- Finnish in the changed text is correct.
+- Text-only change; captures not opened.

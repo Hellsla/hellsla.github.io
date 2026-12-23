@@ -118,7 +118,11 @@
       "answer": 4.0,
       "unit": "N",
       "tolerance": 0.04,
-      "figure": "fy4-3/anturit"
+      "figure": "fy4-3/anturit",
+      "mistakes": [
+        {"value": 8, "feedback": "You combined the readings of both sensors. The question asks for one force only: the one acting on cart B."},
+        {"value": 0, "feedback": "The third-law forces act on different objects, so they do not cancel. Read the force acting on cart B at $0.10\\,\\text{s}$."}
+      ]
     }
   ],
   "level2": [
@@ -332,7 +336,11 @@
       "answer": 0.1,
       "unit": "s",
       "tolerance": 0.1,
-      "figure": "fy4-3/anturit"
+      "figure": "fy4-3/anturit",
+      "mistakes": [
+        {"value": 0.05, "feedback": "The force acts from the moment the reading leaves zero until it returns to zero. Read both moments and subtract them."},
+        {"value": 0.15, "feedback": "This is a point in time on the graph, not a duration. A duration is the end time minus the start time."}
+      ]
     }
   ],
   "level3": [

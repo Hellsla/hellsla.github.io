@@ -17,5 +17,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-voimakuvio": "Each object gets its own free-body diagram.",
+    "card:fy4-newtonin-toinen-laki": "The equations of motion of the two objects are added: left sides together and right sides together.",
+    "card:fy4-voima-ja-vastavoima": "The string's pulls on the two objects are not a force and its reaction force.",
+    "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka": "Starting from rest, the acceleration follows from $s = \\tfrac12 a t^2$."
+  }
 }

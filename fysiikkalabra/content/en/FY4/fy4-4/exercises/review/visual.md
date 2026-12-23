@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ac103320e2ac4585
+CONTENT-HASH: 55634e03818643f3
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta (fy4-4-L2-08, error now on line 2): fy4-4-open-exercises-L2-1280-9, -10, -11 (task text with four lines, options, feedback for line 1, answer box, model answer, unit check).
-- Line 2 and line 4 text agree with the new answer; fractions, units and vectors render; nothing clipped. Feedback of options not selected was not visible in the captures (judged from the diff).
+- Own Playwright captures at 390 px from preview/en/fy4-4.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
+- All 5 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

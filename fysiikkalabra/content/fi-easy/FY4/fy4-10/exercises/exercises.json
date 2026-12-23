@@ -378,7 +378,13 @@
    "figure": "fy4-10/ex-xt-tarra",
    "answer": 0.036,
    "unit": "J",
-   "tolerance": 0.03
+   "tolerance": 0.03,
+   "mistakes": [
+    {"value": 0.054, "feedback": "Tämä on liike-energia ennen törmäystä. Vähennä siitä liike-energia törmäyksen jälkeen."},
+    {"value": 0.018, "feedback": "Tarkista nopeus törmäyksen jälkeen. Kysytään, kuinka paljon liike-energia muuttuu. Vertaa energiaa ennen törmäystä ja törmäyksen jälkeen."},
+    {"value": 0.048, "feedback": "Törmäyksen jälkeen molemmat vaunut liikkuvat yhdessä. Laske mukaan myös vaunun B massa."},
+    {"value": 0.024, "feedback": "Tarkista nopeus törmäyksen jälkeen. Se on paikan muutos jaettuna ajan muutoksella. Laske liike-energia erikseen ennen ja jälkeen. Vähennä energiat, älä nopeuksia."}
+   ]
   }
  ]
 }

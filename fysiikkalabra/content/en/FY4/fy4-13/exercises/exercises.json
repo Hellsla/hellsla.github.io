@@ -312,7 +312,13 @@
       "unit": "N",
       "tolerance": 0.04,
       "figure": "fy4-13/karry-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.95, "feedback": "This is the acceleration. The question asks for the tension: use the cart's equation of motion."},
+        {"value": 7.848, "feedback": "You calculated the weight of the cart. Horizontally only the string force acts on the cart."},
+        {"value": 3.12, "feedback": "You used a velocity in place of the acceleration. Acceleration is the slope of the graph."},
+        {"value": 2.438, "feedback": "You divided the acceleration by the mass. Write Newton's second law for the cart before substituting."}
+      ]
     }
   ],
   "level3": [
@@ -436,7 +442,11 @@
       "unit": "kg",
       "tolerance": 0.04,
       "figure": "fy4-13/karry-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.509, "feedback": "Check whether your result also includes the mass of the hanging weight. The question asks for the cart alone. Write a separate equation of motion for the cart and for the hanging weight."},
+        {"value": 1.809, "feedback": "Check the signs in the equation of motion of the hanging weight. Which force is larger while it accelerates downwards?"}
+      ]
     }
   ]
 }

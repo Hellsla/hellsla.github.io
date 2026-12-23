@@ -37,5 +37,11 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-impulssiperiaate": "Törmäyksessä impulssi muuttaa molempien liikemäärää.",
+    "card:fy4-newtonin-kolmas-laki": "Törmäysvoimat ovat yhtä suuret ja vastakkaiset.",
+    "card:fy4-liike-energia": "Törmäyksen laji riippuu siitä, säilyykö $\\tfrac12 mv^2$.",
+    "card:fy4-energian-sailyminen": "Osa liike-energiasta voi muuttua sisäenergiaksi ja ääneksi."
+  }
 }

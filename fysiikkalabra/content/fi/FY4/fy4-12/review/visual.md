@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 2d551ec7ad09de85
+CONTENT-HASH: 5ac44a5de22e9476
 
 ## Blocking
 
 ## Polish
-- [Minor] sim case 5, runner (B), 390 and 1280 px — the blue $\overline{v}$ arrow covers most of the runner's head — shorten the runner by about 6 px or lift the arrow in case 5.
-- [Minor] sim case 5, runner — dark legs on the dark road are faint, especially at 390 px — use lighter leg colours.
+- [Minor] sim case 5, runner, 390 px — the dark, thin legs are faint on the dark road — use lighter limb colours or a pale edge.
+- [Minor] sim case 5, bus, 390 and 1280 px — the orange $\overline{a}$ arrow lies over the windows; its white edge keeps it readable — it could sit above the roof.
+- [Minor] sim cases 1 and 3, cyclist, 390 px — the blue $\overline{v}$ arrow covers part of the head (not part of this change) — lift it as for the runner.
+- [Minor] for science: the theory paragraph on the $(t,v)$ graph says "Kun takana oleva lähtee hitaampana, etumatka on suurimmillaan …" without the condition the summary bullet has ("kiihtyy lopulta nopeammaksi").
 
 ## Checked
-- Case 5 rendered at t = 4 s from the built preview with local Chromium (no packet capture shows case 5), 390 and 1280 px, plus 3x zooms: bus and runner recognisable and match "juoksija ja bussi"; arrow colours, ruler, graph, readout and controls intact, nothing clipped.
-- Cases 1–4 use the unchanged car and cyclist code.
-- Tiivistelmä wording change read in the diff (closed box); the Finnish is correct.
+- Own captures of the built preview page: case 5 at $t = 0, 1, 2, 4, 8, 10, 12\,\text{s}$ (390 px) and $t = 2\,\text{s}$ (1280 px), plus zooms: the blue arrow is clear of the runner's head.
+- Cases 1 and 3 at $t = 4\,\text{s}$, 390 px.
+- Whole simulation card with controls and readout (390 px), and the lead text (390 px): it matches the picture (car and cyclist in cases 1–4, bus and runner in case 5); the Finnish is correct; nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 16aa020580069eae
+CONTENT-HASH: a7efb439220284b7
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md, fy4-9-L2-07 Kuvaajan lukeminen — the two new trapezoid rows begin with a bare numeric expression (½(0 + 11,0) N · 0,010 s) — name the quantity, e.g. $A_1 = \tfrac{1}{2}(0 + 11{,}0)\,\text{N} \cdot 0{,}010\,\text{s}$ and $A_2 = …$.
 
 ## Checked
-- Delta: L2-07 task text (fy4-9-stage-exercises-390-1…3) and its solution reading step at 390 px (own Playwright capture of the built preview).
-- L3-04 task text and table (fy4-9-open-exercises-L3-1280-5).
-- L2-09 Järkevyys (fy4-9-open-exercises-L2-1280-13). Nothing clipped.
+- Own Playwright captures at 390 px from preview/fi-easy/fy4-9.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
+- All 8 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
+- Delta only; wider layouts not captured.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

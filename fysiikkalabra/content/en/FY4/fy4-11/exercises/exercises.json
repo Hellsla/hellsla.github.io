@@ -299,7 +299,13 @@
    "figure": "fy4-11/ex-tv-jarrutus",
    "answer": 45.0,
    "unit": "m",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 25, "feedback": "You calculated only the braking distance. The car also travels before braking starts."},
+    {"value": 20, "feedback": "You calculated only the reaction distance. The car also moves while it is braking."},
+    {"value": 70, "feedback": "You multiplied the initial speed by the whole time. The speed decreases during braking."},
+    {"value": 35, "feedback": "You calculated as if the speed decreased steadily the whole time. At the start of the graph the speed is constant. Split the area into two parts."}
+   ]
   },
   {
    "id": "fy4-11-L2-10",
@@ -440,7 +446,14 @@
    "figure": "fy4-11/ex-tv-tyyny",
    "answer": 10.5,
    "unit": "kN",
-   "tolerance": 0.05
+   "tolerance": 0.05,
+   "mistakes": [
+    {"value": 17.5, "feedback": "This is the force in one test. The question asks how much larger the force in A is than in B."},
+    {"value": 7, "feedback": "This is the force in one test. Calculate the force in the other test too and compare."},
+    {"value": 24.5, "feedback": "You added the forces. The question asks for their difference."},
+    {"value": 11.67, "feedback": "You subtracted the stopping times first. Calculate the force in each test separately and only then subtract the forces."},
+    {"value": 10500, "feedback": "The answer was asked in kilonewtons. Check the unit."}
+   ]
   }
  ]
 }

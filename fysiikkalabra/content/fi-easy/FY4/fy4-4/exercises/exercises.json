@@ -116,7 +116,12 @@
       "answer": 0.5,
       "unit": "kg",
       "tolerance": 0.02,
-      "figure": "fy4-4/kuvaaja-ab"
+      "figure": "fy4-4/kuvaaja-ab",
+      "mistakes": [
+        {"value": 1, "feedback": "Tarkista, kumpaa suoraa luit. Kysytään kärryn A massaa."},
+        {"value": 2, "feedback": "Jaoit kiihtyvyyden voimalla. Kirjoita Newtonin toinen laki kirjaimilla ja ratkaise siitä massa."},
+        {"value": 18, "feedback": "Kerroit voiman ja kiihtyvyyden. Mieti, miten voima, massa ja kiihtyvyys liittyvät toisiinsa."}
+      ]
     }
   ],
   "level2": [
@@ -293,7 +298,11 @@
       "answer": 4.8,
       "unit": "m/s²",
       "tolerance": 0.02,
-      "figure": "fy4-4/kuvaaja-ab"
+      "figure": "fy4-4/kuvaaja-ab",
+      "mistakes": [
+        {"value": 2.4, "feedback": "Tarkista, että luit kärryn A suoraa. Tarkista myös, että vastaus on kiihtyvyys eikä voima."},
+        {"value": 1.2, "feedback": "Tarkista, miten ratkaisit massan ja kiihtyvyyden Newtonin toisesta laista. Kirjoita molemmat ensin kirjaimilla. Sijoita vasta sitten."}
+      ]
     },
     {
       "id": "fy4-4-L2-10",

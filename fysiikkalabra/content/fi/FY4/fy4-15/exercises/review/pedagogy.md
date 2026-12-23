@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a0231a4da0af5ae3
+CONTENT-HASH: 1759202874711a07
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY4/fy4-15/exercises/exercises.json:298 — 0.6213 is the inverted ratio 1017/1637, but the feedback warns against using the difference. — Say: the ratio is the wrong way round; divide the later power by the earlier one (in the language of the file).
 
 ## Checked
-- L2-11: both feedbacks now carry the unit (125 N, a force, not a power), which closes my earlier polish; the physics (½ρAv² is force, ρAv the mass flow) is stated correctly.
-- The 10^2 W feedback names the slip (v in the second power) and why the third power follows, without disclosing the answer.
-- Järkevyys: efficiency "noin 0,4…0,5" is more accurate and fits the estimate context.
-- Answer 10^3 W and the other choices unchanged.
+- New feedback, L2-09 (61320, 2.555, 511) and L2-10 (2.37, 1.333, 0.6213, 620): values reproduce errors; answer not disclosed.
+- Finnish in the changed text is correct.
+- Text-only change; captures not opened.

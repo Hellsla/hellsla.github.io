@@ -118,7 +118,11 @@
       "answer": 4.0,
       "unit": "N",
       "tolerance": 0.04,
-      "figure": "fy4-3/anturit"
+      "figure": "fy4-3/anturit",
+      "mistakes": [
+        {"value": 8, "feedback": "Yhdistit kummankin anturin lukemat. Kysytään vain yhtä voimaa: sitä, joka kohdistuu kärryyn B."},
+        {"value": 0, "feedback": "Kolmannen lain voimat vaikuttavat eri kappaleisiin, joten ne eivät kumoa toisiaan. Lue kärryyn B kohdistuva voima hetkellä $0{,}10\\,\\text{s}$."}
+      ]
     }
   ],
   "level2": [
@@ -332,7 +336,11 @@
       "answer": 0.1,
       "unit": "s",
       "tolerance": 0.1,
-      "figure": "fy4-3/anturit"
+      "figure": "fy4-3/anturit",
+      "mistakes": [
+        {"value": 0.05, "feedback": "Vaikutusaika alkaa, kun lukema lähtee nollasta, ja päättyy, kun se palaa nollaan. Lue molemmat hetket ja vähennä ne."},
+        {"value": 0.15, "feedback": "Tämä on hetki kuvaajan aika-akselilla, ei kesto. Kesto on loppuhetken ja alkuhetken erotus."}
+      ]
     }
   ],
   "level3": [
