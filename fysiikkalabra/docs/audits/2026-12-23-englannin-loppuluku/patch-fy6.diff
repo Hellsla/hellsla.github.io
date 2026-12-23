@@ -1,0 +1,711 @@
+diff --git a/fysiikkalabra/content/en/FY6/fy6-1/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-1/exercises/exercises.json
+index dd20d326b..fe9b034ea 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-1/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-1/exercises/exercises.json
+@@ -227,7 +227,7 @@
+     {
+       "id": "fy6-1-L2-05",
+       "level": 2,
+-      "text": "The table contains example data: a measurement of the current through the lamp of a worn-out battery as the current fades with time. The current has been measured at intervals of $10\\,\\text{s}$.\n\na) Estimate the charge that has passed through the lamp during $60\\,\\text{s}$ by assuming that the current changes steadily during each $10\\,\\text{s}$ interval. The mean current of an interval is then the average of the currents at the ends of the interval.\n\nb) Calculate the average of the current over the whole $60\\,\\text{s}$.\n\nc) A second ammeter is connected into the wire after the lamp. What does it show at the time $30\\,\\text{s}$, and why?\n\nWrite the result of part a) in the answer box.",
++      "text": "The table contains example data: a measurement of the current through a lamp powered by a worn-out battery as the current fades with time. The current has been measured at intervals of $10\\,\\text{s}$.\n\na) Estimate the charge that has passed through the lamp during $60\\,\\text{s}$ by assuming that the current changes steadily during each $10\\,\\text{s}$ interval. The mean current of an interval is then the average of the currents at the ends of the interval.\n\nb) Calculate the average of the current over the whole $60\\,\\text{s}$.\n\nc) A second ammeter is connected into the wire after the lamp. What does it show at the time $30\\,\\text{s}$, and why?\n\nWrite the result of part a) in the answer box.",
+       "kind": [
+         "data",
+         "reasoning"
+diff --git a/fysiikkalabra/content/en/FY6/fy6-10/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-10/exercises/exercises.json
+index a24342b8f..c8ff40fea 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-10/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-10/exercises/exercises.json
+@@ -455,7 +455,7 @@
+     {
+       "id": "fy6-10-L3-05",
+       "level": 3,
+-      "text": "Example situation: two identical small spheres, each of mass $0.80\\,\\text{g}$, are suspended from the same point by light, electrically insulating threads $0.30\\,\\text{m}$ long.\n\nThe spheres have received equal charges of the same sign and repel each other. In equilibrium each thread is at an angle $\\theta = 10\\,{}^\\circ$ to the vertical.\n\nThe spheres can be treated as point charges, and $g = 9.81\\,\\text{m/s}^2$.\n\na) Draw the forces acting on one sphere and use them to justify that the magnitude of the electric force is $F = mg\\tan\\theta$.\n\nb) Calculate the distance between the centres of the spheres and the charge $q$ of each sphere. Give the charge in nanocoulombs.\n\nc) The charge of one sphere is tripled. Explain why the angle of each thread from the vertical is still equal, even though the angle changes.\n\nWrite the charge of part b) in the answer box.",
++      "text": "Example situation: two identical small spheres, each of mass $0.80\\,\\text{g}$, are suspended from the same point by light, electrically insulating threads $0.30\\,\\text{m}$ long.\n\nThe spheres have received equal charges of the same sign and repel each other. In equilibrium each thread is at an angle $\\theta = 10\\,{}^\\circ$ to the vertical.\n\nThe spheres can be treated as point charges, and $g = 9.81\\,\\text{m/s}^2$.\n\na) Draw the forces acting on one sphere and use them to justify that the magnitude of the electric force is $F = mg\\tan\\theta$.\n\nb) Calculate the distance between the centres of the spheres and the charge $q$ of each sphere. Give the charge in nanocoulombs.\n\nc) The charge of one sphere is tripled. Explain why the two threads still make equal angles with the vertical, even though that angle changes.\n\nWrite the charge of part b) in the answer box.",
+       "kind": [
+         "model",
+         "reasoning"
+diff --git a/fysiikkalabra/content/en/FY6/fy6-10/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-10/exercises/solutions.md
+index 0eb1628ad..ec493bc55 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-10/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-10/exercises/solutions.md
+@@ -241,7 +241,7 @@ The zero point is therefore beyond the charge $q_2$.
+ 
+ ## fy6-10-L3-05
+ **Given:** $m = 0.80\,\text{g}$, length of the thread $L = 0.30\,\text{m}$, angle $\theta = 10\,{}^\circ$, $g = 9.81\,\text{m/s}^2$, $$k = 8.988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$; the charges are equal
+-**Find:** a) the force diagram and $F = mg\tan\theta$; b) the distance $r$ between the spheres and the charge $q$ in nanocoulombs; c) why the angle of each thread is still equal when the charge of one sphere is tripled and the angle changes
++**Find:** a) the force diagram and $F = mg\tan\theta$; b) the distance $r$ between the spheres and the charge $q$ in nanocoulombs; c) why the two threads still make equal angles with the vertical when the charge of one sphere is tripled and the angle changes
+ **Principle:** The forces on a sphere are the weight $\overline{G}$ downwards, the tension $\overline{T}$ of the thread along the thread upwards towards the point of suspension, and the electric repulsive force $\overline{F}$ horizontally away from the other sphere.
+ 
+ In equilibrium the acceleration of the sphere is zero, so the forces cancel each other: in the vertical direction $T\cos\theta = mg$ and in the horizontal direction $T\sin\theta = F$.
+diff --git a/fysiikkalabra/content/en/FY6/fy6-11/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-11/inquiry.json
+index 556e1afb6..79ffe0459 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-11/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-11/inquiry.json
+@@ -16,7 +16,7 @@
+       "id": "hook",
+       "stage": "herata",
+       "type": "hook",
+-      "text": "An electric air purifier sucks room air into itself. At the start of the device the dust particles get an electric charge, and then the air flows between two parallel metal plates with a voltage of several kilovolts between them. The air comes out clean, and the dust stays as a grey layer on the surface of the plates, although the plates are not in the way of the airflow.",
++      "text": "An electric air purifier sucks room air into itself. At the inlet of the device the dust particles get an electric charge, and then the air flows between two parallel metal plates with a voltage of several kilovolts between them. The air comes out clean, and the dust stays as a grey layer on the surface of the plates, although the plates are not in the way of the airflow.",
+       "question": "Why do the charged dust particles drift to the surface of the plates, and does the force on a particle depend on where between the plates it is?"
+     },
+     {
+diff --git a/fysiikkalabra/content/en/FY6/fy6-12/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-12/inquiry.json
+index c37d8dadf..84fd106b1 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-12/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-12/inquiry.json
+@@ -302,7 +302,7 @@
+           "feedback": "The speed is correct in metres per second. The task asks for kilometres per second: divide by $1000$."
+         }
+       ],
+-      "solution": "**Given:** charge of the ion $q = e = 1.602 \\cdot 10^{-19}\\,\\text{C}$, mass $m = 2.18 \\cdot 10^{-25}\\,\\text{kg}$, potential difference $U = 1.2\\,\\text{kV}$, initial speed almost zero\n\n**Find:** the speed $v$ of the ions in kilometres per second\n\n**Principle:** In the acceleration only the electric force does work on the ion, so the potential energy of the ion decreases by $eU$ and the kinetic energy increases by the same amount. The ion starts almost from rest, so the whole kinetic energy comes from the work done by the field.\n\n**Formula:** $\\tfrac{1}{2}mv^2 = eU$, from which $v = \\sqrt{\\dfrac{2eU}{m}}$\n\n**Conversions:** $U = 1.2\\,\\text{kV} = 1.2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$ and finally $1\\,\\text{km/s} = 1000\\,\\text{m/s}$.\n\n**Substitution:** $$\\begin{aligned} &v \\\\ &= \\sqrt{\\dfrac{2 \\cdot 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1200\\,\\text{V}}{2.18 \\cdot 10^{-25}\\,\\text{kg}}} \\\\ &= 4.20 \\cdot 10^{4}\\,\\text{m/s} \\\\ &= 42.0\\,\\text{km/s} \\end{aligned}$$\n\n**Answer:** $42\\,\\text{km/s}$, two significant figures like the voltage $1.2\\,\\text{kV}$.\n\n**Reasonableness:** With rounded numbers $v \\approx \\sqrt{2 \\cdot 2 \\cdot 10^{-16}\\,\\text{J} : 2 \\cdot 10^{-25}\\,\\text{kg}} \\approx 4.5 \\cdot 10^{4}\\,\\text{m/s}$. A xenon ion is about $240\\,000$ times heavier than an electron, so it is much slower than the aurora electron of the example, although the energies are of the same order of magnitude, but still about ten times faster than the exhaust gases of a rocket."
++      "solution": "**Given:** charge of the ion $q = e = 1.602 \\cdot 10^{-19}\\,\\text{C}$, mass $m = 2.18 \\cdot 10^{-25}\\,\\text{kg}$, potential difference $U = 1.2\\,\\text{kV}$, initial speed almost zero\n\n**Find:** the speed $v$ of the ions in kilometres per second\n\n**Principle:** In the acceleration only the electric force does work on the ion, so the potential energy of the ion decreases by $eU$ and the kinetic energy increases by the same amount. The ion starts almost from rest, so the whole kinetic energy comes from the work done by the field.\n\n**Formula:** $\\tfrac{1}{2}mv^2 = eU$, from which $v = \\sqrt{\\dfrac{2eU}{m}}$\n\n**Conversions:** $U = 1.2\\,\\text{kV} = 1.2 \\cdot 1000\\,\\text{V} = 1200\\,\\text{V}$ and finally $1\\,\\text{km/s} = 1000\\,\\text{m/s}$.\n\n**Substitution:** $$\\begin{aligned} &v \\\\ &= \\sqrt{\\dfrac{2 \\cdot 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 1200\\,\\text{V}}{2.18 \\cdot 10^{-25}\\,\\text{kg}}} \\\\ &= 4.20 \\cdot 10^{4}\\,\\text{m/s} \\\\ &= 42.0\\,\\text{km/s} \\end{aligned}$$\n\n**Answer:** $42\\,\\text{km/s}$, two significant figures like the voltage $1.2\\,\\text{kV}$.\n\n**Reasonableness:** With rounded numbers $v \\approx \\sqrt{2 \\cdot 2 \\cdot 10^{-16}\\,\\text{J} : 2 \\cdot 10^{-25}\\,\\text{kg}} \\approx 4.5 \\cdot 10^{4}\\,\\text{m/s}$. A xenon ion is about $240\\,000$ times heavier than an electron, so it is much slower than the aurora electron of the example, although the energies are of the same order of magnitude. Even so, it is still about ten times faster than the exhaust gases of a rocket."
+     },
+     {
+       "id": "harjoitukset",
+diff --git a/fysiikkalabra/content/en/FY6/fy6-13/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-13/inquiry.json
+index 556b28ba9..ad4d99b5a 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-13/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-13/inquiry.json
+@@ -576,7 +576,7 @@
+       "title": "3. Explain the danger",
+       "optional": true,
+       "prompt": "The power supply of an old television has a capacitor with a capacitance of $220\\,\\mu\\text{F}$ and a voltage of $330\\,\\text{V}$. Explain why the capacitor can still be dangerous after the television has been disconnected from the mains, and how large its energy is.",
+-      "model": "When the television is disconnected from the mains, there is no path between the plates of the capacitor along which the charge could move from one plate to the other, so the charge and the voltage are retained for a long time. The capacitor still has a voltage of $330\\,\\text{V}$, and its energy is $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. If a person touches both terminals, the capacitor discharges through the person's body, and the current is greatest at the very start. Therefore an opened device is not touched until the capacitor has been discharged.",
++      "model": "When the television is disconnected from the mains, there is no path between the plates of the capacitor along which the charge could move from one plate to the other, so the charge and the voltage are retained for a long time. The capacitor still has a voltage of $330\\,\\text{V}$, and its energy is $$\\begin{aligned} W &= \\tfrac{1}{2} C U^2 \\\\ &= \\tfrac{1}{2} \\cdot 220 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (330\\,\\text{V})^2 \\\\ &\\approx 12\\,\\text{J} \\end{aligned}$$. If a person touches both terminals, the capacitor discharges through the person's body, and the current is greatest at the very start. Therefore an opened device must not be touched until the capacitor has been discharged.",
+       "criteria": [
+         "The answer states that the charge and the voltage of a disconnected capacitor are retained for a long time, because the charge has no path from one plate to the other.",
+         "The answer calculates the energy with the formula $W = \\tfrac{1}{2} C U^2$ and gets about $12\\,\\text{J}$.",
+diff --git a/fysiikkalabra/content/en/FY6/fy6-13/lesson.md b/fysiikkalabra/content/en/FY6/fy6-13/lesson.md
+index 54d4898fd..26a17349f 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-13/lesson.md
++++ b/fysiikkalabra/content/en/FY6/fy6-13/lesson.md
+@@ -89,7 +89,7 @@ Moving charge from one plate to the other requires work, because the positive pl
+ ### Dielectric strength
+ Every insulator withstands only an electric field of a certain size. When the field exceeds the **dielectric strength** $E_\text{max}$ (in the MAFY table *läpilyöntikestävyys*) of the insulator, electrons are torn from the molecules of the insulator, the insulator starts to conduct and a spark discharges between the plates. The capacitor may then be permanently damaged. That is why the greatest allowed voltage is marked on every capacitor. The dielectric strength of air is about $3\,\text{MV/m}$, and lightning is a dielectric breakdown of air on a large scale.
+ 
+-A large capacitor can keep a dangerous voltage for a long time after the device has been disconnected from the mains. For example, the capacitors of a microwave oven and of a flash unit can give an electric shock, so an opened device is not touched until the capacitors have been discharged.
++A large capacitor can keep a dangerous voltage for a long time after the device has been disconnected from the mains. For example, the capacitors of a microwave oven and of a flash unit can give an electric shock, so an opened device must not be touched until the capacitors have been discharged.
+ 
+ ## Formula: Capacitance and the energy of a capacitor
+ The capacitance of a capacitor is the ratio of the charge to the voltage:
+diff --git a/fysiikkalabra/content/en/FY6/fy6-14/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-14/exercises/exercises.json
+index 1ebabcce1..a20b75d32 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-14/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-14/exercises/exercises.json
+@@ -367,7 +367,7 @@
+     {
+       "id": "fy6-14-L3-04",
+       "level": 3,
+-      "text": "A solar panel array with a total area of $24\\,\\text{m}^2$ is planned for the roof of a detached house. The combined efficiency of the panels and the inverter is $19\\,\\%$, and it is assumed to stay constant throughout the year.\n\nThe table shows the energy of solar radiation per square metre $H$ falling on the surface of the panels and the electricity consumption of the house $E_\\text{kul}$ for each month (example data, not a measurement result).\n\na) Calculate the annual production of the panel array.\n\nb) Calculate the degree of self-sufficiency, that is, the share of the annual production in the annual consumption of the house. Give the answer as a percentage.\n\nc) Calculate the monthly production and deduce in which months the panel array produces less than the house consumes. Why does the degree of self-sufficiency alone not tell how much electricity the house buys from the grid?\n\nThe result of part b is written in the answer box.",
++      "text": "A solar panel array with a total area of $24\\,\\text{m}^2$ is planned for the roof of a detached house. The combined efficiency of the panels and the inverter is $19\\,\\%$, and it is assumed to stay constant throughout the year.\n\nThe table shows the energy of solar radiation per square metre $H$ falling on the surface of the panels and the electricity consumption of the house $E_\\text{cons}$ for each month (example data, not a measurement result).\n\na) Calculate the annual production of the panel array.\n\nb) Calculate the degree of self-sufficiency, that is, the share of the annual production in the annual consumption of the house. Give the answer as a percentage.\n\nc) Calculate the monthly production and deduce in which months the panel array produces less than the house consumes. Why does the degree of self-sufficiency alone not tell how much electricity the house buys from the grid?\n\nThe result of part b is written in the answer box.",
+       "kind": [
+         "data",
+         "model",
+@@ -381,7 +381,7 @@
+         "columns": [
+           "Month",
+           "$H\\,(\\text{kWh/m}^2)$",
+-          "$E_\\text{kul}\\,(\\text{kWh})$"
++          "$E_\\text{cons}\\,(\\text{kWh})$"
+         ],
+         "rows": [
+           [
+diff --git a/fysiikkalabra/content/en/FY6/fy6-14/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-14/exercises/solutions.md
+index d7e253f16..7eb13bd35 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-14/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-14/exercises/solutions.md
+@@ -217,18 +217,18 @@ So the reason is that a diode conducts only when the anode is on the positive te
+ The need for a series resistor is a true fact, but it does not tell the direction of the current. If the branches were in series, even one diode in the reverse direction would interrupt the current of the whole circuit, and no light would be on.
+ 
+ ## fy6-14-L3-04
+-**Given:** area $A = 24\,\text{m}^2$, efficiency $\eta = 19\,\%$, monthly radiation energies $H$ and consumptions $E_\text{kul}$ in the table
++**Given:** area $A = 24\,\text{m}^2$, efficiency $\eta = 19\,\%$, monthly radiation energies $H$ and consumptions $E_\text{cons}$ in the table
+ **Find:** a) the annual production $E$, b) the degree of self-sufficiency as a percentage, c) the months in which the production is smaller than the consumption, and the limitation of the degree of self-sufficiency
+ **Principle:** The efficiency is the electrical energy divided by the radiation energy falling on the panels. The radiation energy is the radiation energy per square metre times the area, $H A$, so the electrical energy produced is $E = \eta H A$.
+ 
+ The annual production is obtained by adding up the radiation energies of the months, and the degree of self-sufficiency is the ratio of the annual production to the annual consumption.
+-**Formula:** $$\begin{aligned} \eta &= \dfrac{E}{HA} \\ E &= \eta H A \\ E_\text{year} &= \eta A \sum H \\ \text{self-sufficiency} &= \dfrac{E_\text{year}}{\sum E_\text{kul}} \end{aligned}$$
++**Formula:** $$\begin{aligned} \eta &= \dfrac{E}{HA} \\ E &= \eta H A \\ E_\text{year} &= \eta A \sum H \\ \text{self-sufficiency} &= \dfrac{E_\text{year}}{\sum E_\text{cons}} \end{aligned}$$
+ **Conversions:** $\eta = 19\,\% = 0.19$. No others: the energies are in kilowatt-hours.
+ **Substitution:** a) The sum of the radiation energies is $\sum H = 1027\,\text{kWh/m}^2$, so $E = 0.19 \cdot 24\,\text{m}^2 \cdot 1027\,\tfrac{\text{kWh}}{\text{m}^2} = 4683\,\text{kWh}$.
+ 
+-b) The sum of the consumptions is $\sum E_\text{kul} = 5340\,\text{kWh}$, so the degree of self-sufficiency is $\dfrac{4683\,\text{kWh}}{5340\,\text{kWh}} = 0.877 = 87.7\,\%$.
++b) The sum of the consumptions is $\sum E_\text{cons} = 5340\,\text{kWh}$, so the degree of self-sufficiency is $\dfrac{4683\,\text{kWh}}{5340\,\text{kWh}} = 0.877 = 87.7\,\%$.
+ 
+-c) The monthly production is $E_\text{kk} = 0.19 \cdot 24\,\text{m}^2 \cdot H = 4.56\,\text{m}^2 \cdot H$. It is smaller than the consumption in January, February and March and in October, November and December: for example in January $4.56\,\text{m}^2 \cdot 12\,\tfrac{\text{kWh}}{\text{m}^2} = 55\,\text{kWh}$ when the consumption is $620\,\text{kWh}$, and in December $36\,\text{kWh}$ when the consumption is $650\,\text{kWh}$. The consumption of these six months is $3370\,\text{kWh}$ in total and the production $853\,\text{kWh}$ in total, so the shortfall is $2517\,\text{kWh}$.
++c) The monthly production is $E_\text{month} = 0.19 \cdot 24\,\text{m}^2 \cdot H = 4.56\,\text{m}^2 \cdot H$. It is smaller than the consumption in January, February and March and in October, November and December: for example in January $4.56\,\text{m}^2 \cdot 12\,\tfrac{\text{kWh}}{\text{m}^2} = 55\,\text{kWh}$ when the consumption is $620\,\text{kWh}$, and in December $36\,\text{kWh}$ when the consumption is $650\,\text{kWh}$. The consumption of these six months is $3370\,\text{kWh}$ in total and the production $853\,\text{kWh}$ in total, so the shortfall is $2517\,\text{kWh}$.
+ **Answer:** $88\,\%$, two significant figures like the efficiency $19\,\%$. The annual production is about $4.7 \cdot 10^{3}\,\text{kWh}$.
+ **Reasonableness:** The production is about $4.7\,\text{MWh}$, which fits a panel array of $24\,\text{m}^2$ in Finland, and it is a little below the consumption of the house, $5340\,\text{kWh}$, so the degree of self-sufficiency is below $100\,\%$.
+ 
+diff --git a/fysiikkalabra/content/en/FY6/fy6-15/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-15/exercises/exercises.json
+index c9fb2ffec..52d6c8309 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-15/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-15/exercises/exercises.json
+@@ -91,8 +91,8 @@
+           "feedback": "This describes class I, whose metal frame is protectively earthed. A class II device has no protective earthing but double or reinforced insulation."
+         },
+         {
+-          "text": "The device operates at a low safety voltage, so there is no dangerous voltage in it at all.",
+-          "feedback": "This describes class III, where the device operates at a low safety voltage. A class II device is connected to the mains voltage $230\\,\\text{V}$, and its protection lies in the insulation."
++          "text": "The device operates at a protective extra-low voltage, so there is no dangerous voltage in it at all.",
++          "feedback": "This describes class III, where the device operates at a protective extra-low voltage. A class II device is connected to the mains voltage $230\\,\\text{V}$, and its protection lies in the insulation."
+         },
+         {
+           "text": "The casing of the device is tight and watertight, so it can be used safely in a shower.",
+@@ -116,7 +116,7 @@
+     {
+       "id": "fy6-15-L1-09",
+       "level": 1,
+-      "text": "In four situations a person's body is part of an electric circuit. The contact voltages $U$ and the resistances $R$ of the current paths are example values.\n\nSituation A: a dry hand touches a part with protective low voltage, $U = 24\\,\\text{V}$ and $R = 20\\,\\text{k}\\Omega$.\n\nSituation B: a dry hand touches a live casing, shoes on, $U = 230\\,\\text{V}$ and $R = 46\\,\\text{k}\\Omega$.\n\nSituation C: a wet hand touches a live casing, $U = 230\\,\\text{V}$ and $R = 1.6\\,\\text{k}\\Omega$.\n\nSituation D: a person stands near a fallen conductor, step voltage $U = 1000\\,\\text{V}$ and $R = 25\\,\\text{k}\\Omega$.\n\nIn which order are the situations, from the smallest to the greatest current through the body?",
++      "text": "In four situations a person's body is part of an electric circuit. The contact voltages $U$ and the resistances $R$ of the current paths are example values.\n\nSituation A: a dry hand touches a part at protective extra-low voltage, $U = 24\\,\\text{V}$ and $R = 20\\,\\text{k}\\Omega$.\n\nSituation B: a dry hand touches a live casing, shoes on, $U = 230\\,\\text{V}$ and $R = 46\\,\\text{k}\\Omega$.\n\nSituation C: a wet hand touches a live casing, $U = 230\\,\\text{V}$ and $R = 1.6\\,\\text{k}\\Omega$.\n\nSituation D: a person stands near a fallen conductor, step voltage $U = 1000\\,\\text{V}$ and $R = 25\\,\\text{k}\\Omega$.\n\nIn which order are the situations, from the smallest to the greatest current through the body?",
+       "kind": [
+         "model",
+         "reasoning"
+@@ -320,7 +320,7 @@
+     {
+       "id": "fy6-15-L3-03",
+       "level": 3,
+-      "text": "The graph shows the potential of the ground around a conductor that has fallen to the ground, in a calculated model. A person stands with their feet $1.0\\,\\text{m}$ apart directly away from the point of contact: the nearer foot is at a distance of $2.0\\,\\text{m}$ and the farther at $3.0\\,\\text{m}$. The resistance of the current path from one foot to the other, shoes included, is $4.0\\,\\text{k}\\Omega$.\n\nRead the needed values from the graph. How large a current flows from one foot to the other? Answer in milliamperes.",
++      "text": "The graph shows the potential of the ground around a conductor that has fallen to the ground, in a calculated model. A person stands with their feet $1.0\\,\\text{m}$ apart along a line pointing directly away from the point of contact: the nearer foot is at a distance of $2.0\\,\\text{m}$ and the farther at $3.0\\,\\text{m}$. The resistance of the current path from one foot to the other, shoes included, is $4.0\\,\\text{k}\\Omega$.\n\nRead the needed values from the graph. How large a current flows from one foot to the other? Answer in milliamperes.",
+       "figure": "fy6-15/ex-askel",
+       "answer": 50.0,
+       "unit": "mA",
+@@ -367,7 +367,7 @@
+     {
+       "id": "fy6-15-L3-05",
+       "level": 3,
+-      "text": "The protective earth conductor of a washing machine has broken, so the frame of the machine is not earthed. The insulation of the heating element has started to weaken: if the live conductor leaks through the insulation to the frame, the resistance $R_\\text{e}$ of the leakage path is in series with the person touching the frame. The insulation resistance was measured at two-week intervals (example data).\n\nAssume that a person standing on a wet floor touches the frame and the resistance of their current path is $R_\\text{k} = 1.5\\,\\text{k}\\Omega$. The voltage is $230\\,\\text{V}$, and the residual current device trips when the current to the ground exceeds $30\\,\\text{mA}$.\n\na) Calculate the current through the person in each measurement week.\n\nb) In which measurement does the residual current device trip? Justify from the data why the residual current device alone still does not make the situation safe in the earlier weeks.\n\nc) Calculate the greatest insulation resistance $R_\\text{e}$ at which the residual current device still trips. Answer in kilohms.\n\nWrite the result of part c) in the answer box.",
++      "text": "The protective earth conductor of a washing machine has broken, so the frame of the machine is not earthed. The insulation of the heating element has started to weaken: if the live conductor leaks through the insulation to the frame, the resistance $R_\\text{ins}$ of the leakage path is in series with the person touching the frame. The insulation resistance was measured at two-week intervals (example data).\n\nAssume that a person standing on a wet floor touches the frame and the resistance of their current path is $R_\\text{body} = 1.5\\,\\text{k}\\Omega$. The voltage is $230\\,\\text{V}$, and the residual current device trips when the current to the ground exceeds $30\\,\\text{mA}$.\n\na) Calculate the current through the person in each measurement week.\n\nb) In which measurement does the residual current device trip? Justify from the data why the residual current device alone still does not make the situation safe in the earlier weeks.\n\nc) Calculate the greatest insulation resistance $R_\\text{ins}$ at which the residual current device still trips. Answer in kilohms.\n\nWrite the result of part c) in the answer box.",
+       "kind": [
+         "data",
+         "model",
+@@ -380,10 +380,10 @@
+         {"value": 7.667, "feedback": "This is the resistance of the whole current path. Which part of it belongs to the other components?"}
+       ],
+       "data": {
+-        "caption": "Insulation resistance $R_\\text{e}$ of the heating element",
++        "caption": "Insulation resistance $R_\\text{ins}$ of the heating element",
+         "columns": [
+           "Week",
+-          "$R_\\text{e}\\,(\\text{k}\\Omega)$"
++          "$R_\\text{ins}\\,(\\text{k}\\Omega)$"
+         ],
+         "rows": [
+           [
+diff --git a/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
+index 712184ed5..65e3ead0b 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-15/exercises/solutions.md
+@@ -65,12 +65,12 @@ The statement about the frame being live all the time is wrong, because the purp
+ 
+ ## fy6-15-L1-07
+ **Find:** which statement about a class II device is correct
+-**Principle:** The protection class tells how a device protects the user from electric shock. The metal frame of a class I device is protectively earthed, a class II device has double or reinforced insulation, and a class III device operates at a low safety voltage.
++**Principle:** The protection class tells how a device protects the user from electric shock. The metal frame of a class I device is protectively earthed, a class II device has double or reinforced insulation, and a class III device operates at a protective extra-low voltage.
+ 
+ The protection of class II therefore lies in the insulation: a single insulation fault does not yet bring the mains voltage to the casing.
+ **Model answer:** The correct statement is the one according to which the device has double insulation, so the casing does not become live because of a single fault.
+ 
+-The statement about an earthed metal frame is wrong, because it describes class I. The statement about a low safety voltage is wrong, because it describes class III.
++The statement about an earthed metal frame is wrong, because it describes class I. The statement about a protective extra-low voltage is wrong, because it describes class III.
+ 
+ The statement about a watertight casing is wrong, because the protection class tells about protection against electric shock and not about resistance to moisture.
+ 
+@@ -101,7 +101,7 @@ $I_\text{D} = 1000\,\text{V} : 25\,\text{k}\Omega = 40\,\text{mA}$
+ 
+ The current $I_\text{C}$ is given with two significant figures like the resistance $1.6\,\text{k}\Omega$. By the current, from the smallest to the greatest, the order is A, B, D, C.
+ 
+-By the voltage the order would be different, A, B and C, D: the voltage of situation D, $1000\,\text{V}$, is the greatest, but the small resistance of a wet hand makes the current of situation C the greatest.
++By the voltage the order would be different, A, then B and C (equal), then D: the voltage of situation D, $1000\,\text{V}$, is the greatest, but the small resistance of a wet hand makes the current of situation C the greatest.
+ 
+ The resistance alone does not decide either: the resistance of situation A is smaller than those of situations B and D, but its voltage is so small that the current remains the smallest.
+ 
+@@ -310,15 +310,15 @@ The slope is read from the fitted line, for example at the point $(100\,\text{W}
+ The current grows by the factor $20.5 : 16 = 1.28$, so the power and the rise in temperature grow by the factor $1.28^2 = 1.64$, so $30.4\,\text{K} \cdot 1.64 = 50\,\text{K}$.
+ 
+ ## fy6-15-L3-05
+-**Given:** voltage $U = 230\,\text{V}$, resistance of the current path of the body $R_\text{k} = 1.5\,\text{k}\Omega$, tripping limit of the residual current device $30\,\text{mA}$; insulation resistances from the table: $R_\text{e} = 900$; $120$; $40$; $12$ and $4.0\,\text{k}\Omega$ in weeks 1, 3, 5, 7 and 9
+-**Find:** a) the current $I$ through the person in each week; b) the week in which the residual current device trips, and why it is not enough alone; c) the greatest $R_\text{e}$ at which the residual current device trips, in kilohms
+-**Principle:** The leakage flows from the live conductor through the insulation to the frame, from the frame through the person to the ground and back, so the resistances $R_\text{e}$ and $R_\text{k}$ are in series and the resistance of the whole current path is their sum (chapter *Resistors in series and in parallel*).
+-
+-The same current flows through the person and the residual current device, and it is obtained from Ohm's law. The residual current device trips when the current exceeds $I_\text{limit} = 30\,\text{mA}$, so at the limit $R_\text{e} + R_\text{k} = U : I_\text{limit}$.
+-**Formula:** $$\begin{aligned} U_\text{e} &= R_\text{e}I \\ U_\text{k} &= R_\text{k}I \\ U &= U_\text{e} + U_\text{k} \\ &= (R_\text{e} + R_\text{k})I \\ I_\text{limit} &= \dfrac{U}{R_\text{e} + R_\text{k}} \\ R_\text{e} &= \dfrac{U}{I_\text{limit}} - R_\text{k} \end{aligned}$$
+-**Conversions:** $R_\text{k} = 1.5\,\text{k}\Omega = 1500\,\Omega$; $I_\text{limit} = 30\,\text{mA} = 0.030\,\text{A}$; for example $R_\text{e} = 900\,\text{k}\Omega = 900\,000\,\Omega$; the currents from amperes to milliamperes: $1\,\text{A} = 1000\,\text{mA}$; the result from ohms to kilohms: $1\,\text{k}\Omega = 1000\,\Omega$.
+-**Substitution:** At the limit $R_\text{e} = \dfrac{230\,\text{V}}{0.030\,\text{A}} - 1500\,\Omega = 7667\,\Omega - 1500\,\Omega = 6167\,\Omega = 6.167\,\text{k}\Omega$. The currents: week 1: $\dfrac{230\,\text{V}}{900\,000\,\Omega + 1500\,\Omega} = 0.26\,\text{mA}$; week 3: $\dfrac{230\,\text{V}}{121\,500\,\Omega} = 1.9\,\text{mA}$; week 5: $\dfrac{230\,\text{V}}{41\,500\,\Omega} = 5.5\,\text{mA}$; week 7: $\dfrac{230\,\text{V}}{13\,500\,\Omega} = 17.0\,\text{mA}$; week 9: $\dfrac{230\,\text{V}}{5500\,\Omega} = 41.8\,\text{mA}$
++**Given:** voltage $U = 230\,\text{V}$, resistance of the current path of the body $R_\text{body} = 1.5\,\text{k}\Omega$, tripping limit of the residual current device $30\,\text{mA}$; insulation resistances from the table: $R_\text{ins} = 900$; $120$; $40$; $12$ and $4.0\,\text{k}\Omega$ in weeks 1, 3, 5, 7 and 9
++**Find:** a) the current $I$ through the person in each week; b) the week in which the residual current device trips, and why it is not enough alone; c) the greatest $R_\text{ins}$ at which the residual current device trips, in kilohms
++**Principle:** The leakage flows from the live conductor through the insulation to the frame, from the frame through the person to the ground and back, so the resistances $R_\text{ins}$ and $R_\text{body}$ are in series and the resistance of the whole current path is their sum (chapter *Resistors in series and in parallel*).
++
++The same current flows through the person and the residual current device, and it is obtained from Ohm's law. The residual current device trips when the current exceeds $I_\text{limit} = 30\,\text{mA}$, so at the limit $R_\text{ins} + R_\text{body} = U : I_\text{limit}$.
++**Formula:** $$\begin{aligned} U_\text{ins} &= R_\text{ins}I \\ U_\text{body} &= R_\text{body}I \\ U &= U_\text{ins} + U_\text{body} \\ &= (R_\text{ins} + R_\text{body})I \\ I_\text{limit} &= \dfrac{U}{R_\text{ins} + R_\text{body}} \\ R_\text{ins} &= \dfrac{U}{I_\text{limit}} - R_\text{body} \end{aligned}$$
++**Conversions:** $R_\text{body} = 1.5\,\text{k}\Omega = 1500\,\Omega$; $I_\text{limit} = 30\,\text{mA} = 0.030\,\text{A}$; for example $R_\text{ins} = 900\,\text{k}\Omega = 900\,000\,\Omega$; the currents from amperes to milliamperes: $1\,\text{A} = 1000\,\text{mA}$; the result from ohms to kilohms: $1\,\text{k}\Omega = 1000\,\Omega$.
++**Substitution:** At the limit $R_\text{ins} = \dfrac{230\,\text{V}}{0.030\,\text{A}} - 1500\,\Omega = 7667\,\Omega - 1500\,\Omega = 6167\,\Omega = 6.167\,\text{k}\Omega$. The currents: week 1: $\dfrac{230\,\text{V}}{900\,000\,\Omega + 1500\,\Omega} = 0.26\,\text{mA}$; week 3: $\dfrac{230\,\text{V}}{121\,500\,\Omega} = 1.9\,\text{mA}$; week 5: $\dfrac{230\,\text{V}}{41\,500\,\Omega} = 5.5\,\text{mA}$; week 7: $\dfrac{230\,\text{V}}{13\,500\,\Omega} = 17.0\,\text{mA}$; week 9: $\dfrac{230\,\text{V}}{5500\,\Omega} = 41.8\,\text{mA}$
+ **Answer:** $6.1\,\text{k}\Omega$, two significant figures like the resistance of the body $1.5\,\text{k}\Omega$. The limit value is rounded down so that the limit is not exceeded. Part b): the residual current device trips only in the measurement of week 9, where the current exceeds the limit; in weeks 3, 5 and 7 the current is above the threshold of perception, and in week 7 it also exceeds the let-go threshold $10\,\text{mA}$, so the grip may not release even though the residual current device does not trip. A residual current device is an additional protective device against electric shock. It does not, however, remove every danger of an electric shock: a dangerous current can flow through a person even when the tripping limit of the residual current device is not exceeded. Therefore the protective earthing and the insulation of the device must be in order, and a faulty device must not be used.
+-**Reasonableness:** At the limit value $R_\text{e} = 6167\,\Omega$ the whole resistance is $7667\,\Omega$ and the current $230\,\text{V} : 7667\,\Omega = 30\,\text{mA}$. The resistance of week 9, $4.0\,\text{k}\Omega$, is smaller than the limit, so the current $41.8\,\text{mA}$ exceeds the tripping limit.
++**Reasonableness:** At the limit value $R_\text{ins} = 6167\,\Omega$ the whole resistance is $7667\,\Omega$ and the current $230\,\text{V} : 7667\,\Omega = 30\,\text{mA}$. The resistance of week 9, $4.0\,\text{k}\Omega$, is smaller than the limit, so the current $41.8\,\text{mA}$ exceeds the tripping limit.
+ 
+ The resistance of week 7, $12\,\text{k}\Omega$, is larger than the limit, so the current $17.0\,\text{mA}$ stays below it, even though for a person it is already dangerous.
+diff --git a/fysiikkalabra/content/en/FY6/fy6-15/lesson.md b/fysiikkalabra/content/en/FY6/fy6-15/lesson.md
+index c9fcf1cf1..ac39fbc37 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-15/lesson.md
++++ b/fysiikkalabra/content/en/FY6/fy6-15/lesson.md
+@@ -138,7 +138,7 @@ I = \frac{P_1 + P_2 + P_3 + \dots}{U}
+ where $I$ is the total current of the circuit cable ($\text{A}$), $P_1, P_2, \dots$ are the powers of the devices that are on at the same time ($\text{W}$) and $U$ is the mains voltage $230\,\text{V}$. It is an alternating voltage. In heating devices, such as a kettle and a sauna heater, the power is calculated with this value in the same way as with a direct voltage: $P = UI$. In motors and electronics the calculation is more complicated, and the real current can be larger than $P : U$. In this course their power and current are also estimated with $P = UI$. The circuit is not overloaded when $I$ is at most the rated current of the fuse $I_\text{f}$. The total power of the devices may therefore be at most $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$ in a $10\,\text{A}$ circuit and $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$ in a $16\,\text{A}$ circuit.
+ 
+ ```pysahdy
+-An iron ($1.1\,\text{kW}$) and a coffee maker ($0.70\,\text{kW}$) are on in the same group. What is the current in the group cable?
++An iron ($1.1\,\text{kW}$) and a coffee maker ($0.70\,\text{kW}$) are on in the same circuit. What is the current in the circuit cable?
+ ---
+ $I = \tfrac{P_1 + P_2}{U}$. Substituting: $\tfrac{1100\,\text{W} + 700\,\text{W}}{230\,\text{V}} \approx 7.8\,\text{A}$.
+ ```
+diff --git a/fysiikkalabra/content/en/FY6/fy6-16/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-16/exercises/exercises.json
+index 58f7f9a26..0a3c0a2d8 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-16/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-16/exercises/exercises.json
+@@ -131,12 +131,12 @@
+     {
+       "id": "fy6-16-L2-03",
+       "level": 2,
+-      "text": "The main fuses of a detached house are $3 \\cdot 25\\,\\text{A}$. A $9.0\\,\\text{kW}$ sauna heater is on in the sauna, drawing an equal current from each of the three phase conductors. The phase voltage is $230\\,\\text{V}$, and no other devices are assumed to be on. How large a current may a three-phase charging station draw from each phase so that the current of the main fuses is not exceeded?",
++      "text": "The main fuses of a detached house are $3 \\cdot 25\\,\\text{A}$. A $9.0\\,\\text{kW}$ sauna heater is on in the sauna, drawing an equal current from each of the three phase conductors. The phase voltage is $230\\,\\text{V}$, and no other devices are assumed to be on. How large a current may a three-phase charging station draw from each phase so that the rated current of the main fuses is not exceeded?",
+       "answer": 11.48,
+       "unit": "A",
+       "tolerance": 0.042,
+       "mistakes": [
+-        {"value": 13.04, "feedback": "This is the sauna heater's current in one phase. How much is left for the main fuse?"}
++        {"value": 13.04, "feedback": "This is the sauna heater's current in one phase. How much of the main fuse rating is left?"}
+       ]
+     },
+     {
+@@ -154,7 +154,7 @@
+       "id": "fy6-16-L2-05",
+       "level": 2,
+       "core": true,
+-      "text": "The table shows the electric power of a detached house hour by hour in the evening before the charging station is installed (example data).\n\nThe main fuses of the house are $3 \\cdot 25\\,\\text{A}$, and the loads of the house are divided equally between the three phases. The family is planning a three-phase charging station that draws an equal current from each phase conductor. The phase voltage is $230\\,\\text{V}$. Assume that the power of the house stays at the value in the table for each hour.\n\na) What is the peak power of the house, and at what time does it occur?\n\nb) How large may the charging power of the station be during the peak so that the current of the main fuses is not exceeded?\n\nc) Using the table, justify when the station can use a power of $11\\,\\text{kW}$ without load management.\n\nThe answer field takes the result of part b) in kilowatts.",
++      "text": "The table shows the electric power of a detached house hour by hour in the evening before the charging station is installed (example data).\n\nThe main fuses of the house are $3 \\cdot 25\\,\\text{A}$, and the loads of the house are divided equally between the three phases. The family is planning a three-phase charging station that draws an equal current from each phase conductor. The phase voltage is $230\\,\\text{V}$. Assume that the power of the house stays at the value in the table for each hour.\n\na) What is the peak power of the house, and at what time does it occur?\n\nb) How large may the charging power of the station be during the peak so that the rated current of the main fuses is not exceeded?\n\nc) Using the table, justify when the station can use a power of $11\\,\\text{kW}$ without load management.\n\nThe answer field takes the result of part b) in kilowatts.",
+       "kind": [
+         "data",
+         "reasoning"
+@@ -407,7 +407,7 @@
+       "unit": "A",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 17.39, "feedback": "This is the current of the other appliances. How much is left for the main fuse?"}
++        {"value": 17.39, "feedback": "This is the current of the other appliances. How much of the main fuse rating is left?"}
+       ]
+     }
+   ]
+diff --git a/fysiikkalabra/content/en/FY6/fy6-16/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-16/exercises/solutions.md
+index 3b98ce170..169473e9a 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-16/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-16/exercises/solutions.md
+@@ -64,7 +64,7 @@ From an ordinary socket, charging is done with a current of at most $8\,\text{A}
+ ## fy6-16-L2-02
+ **Given:** $U = 230\,\text{V}$, $I = 16\,\text{A}$, one phase, energy of the battery $60\,\text{kWh}$, charge level $20\,\% \to 80\,\%$, $\eta = 90\,\%$
+ **Find:** charging time $t$ in hours
+-**Principle:** $60\,\%$ of its energy has to be transferred to the battery. The power is constant, so the energy taken from the grid is power times time, and the fraction given by the efficiency of it is stored in the battery. The power of a single-phase station is voltage times current.
++**Principle:** $60\,\%$ of its energy has to be transferred to the battery. The power is constant, so the energy taken from the grid is power times time, and a fraction of it, given by the efficiency, is stored in the battery. The power of a single-phase station is voltage times current.
+ **Formula:** $$\begin{aligned} \eta &= \dfrac{W_\text{battery}}{W_\text{grid}} \\ W_\text{grid} &= Pt \\ P &= UI \\ W_\text{battery} &= \eta U I t \\ t &= \dfrac{W_\text{battery}}{\eta U I} \end{aligned}$$
+ **Conversions:** $W_\text{battery} = (0.80 - 0.20) \cdot 60\,\text{kWh} = 36\,\text{kWh}$; $UI = 230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W} = 3.68\,\text{kW}$; $\eta = 0.90$
+ **Substitution:** $t = \dfrac{36\,\text{kWh}}{0.90 \cdot 3.68\,\text{kW}} = \dfrac{36\,\text{kWh}}{3.312\,\text{kW}} = 10.87\,\text{h}$
+diff --git a/fysiikkalabra/content/en/FY6/fy6-16/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-16/inquiry.json
+index d54c94020..83c587942 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-16/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-16/inquiry.json
+@@ -4,7 +4,7 @@
+   "learn": [
+     "calculate the charging time, the energy from the grid and the cost of charging from the battery energy, current and efficiency.",
+     "compare single-phase and three-phase charging and explain when simultaneous loads exceed the current of the main fuses.",
+-    "explain with Joule's law why a charger has its own circuit and why extension cords and loose joints heat up."
++    "explain with Joule's law why a charging station has its own circuit and residual current device, and why extension cords and loose joints heat up."
+   ],
+   "prior": [
+     "The energy of a battery is the nominal voltage times the capacity, $W = UQ$, and the efficiency of charging is below $100\\,\\%$ (chapter *Batteries and the charging circuit*)",
+@@ -95,7 +95,7 @@
+           "feedback": "The calculations in the table support this: the heater draws $13.0\\,\\text{A}$ from each phase and the station $16\\,\\text{A}$, so phases $\\text{L}_2$ and $\\text{L}_3$ carry $29.0\\,\\text{A}$ and phase $\\text{L}_1$ with the kettle $37.7\\,\\text{A}$. Load management reduces the charging current so that this does not happen."
+         },
+         {
+-          "text": "Only the current of phase $\\text{L}_1$ is exceeded, because the kettle is on that phase only.",
++          "text": "Only phase $\\text{L}_1$ exceeds the limit, because the kettle is on that phase only.",
+           "feedback": "The kettle increases the current of phase $\\text{L}_1$ the most, but the heater and the station together already draw $13.0\\,\\text{A} + 16\\,\\text{A} = 29.0\\,\\text{A}$ from every phase, which is over $25\\,\\text{A}$ in all three phases."
+         },
+         {
+diff --git a/fysiikkalabra/content/en/FY6/fy6-2/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-2/exercises/solutions.md
+index 4e4857b88..5599ce874 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-2/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-2/exercises/solutions.md
+@@ -291,4 +291,4 @@ The correct answer is line 3.
+ **Conversions:** $p = 0.5\,\% = 0.005$. All voltages are in volts.
+ **Substitution:** $\Delta U = 0.005 \cdot 1.37\,\text{V} + 2 \cdot 0.01\,\text{V} = 0.02685\,\text{V}$ and the difference is $U_0 - U = 1.45\,\text{V} - 1.37\,\text{V} = 0.08\,\text{V}$, so $\dfrac{0.08\,\text{V}}{0.02685\,\text{V}} = 2.98$
+ **Answer:** about $3.0$ times. The difference is three times the error limit, that is larger than the error limit, so the reading is not consistent with the manufacturer's value. The error limit of the meter does not explain the difference.
+-**Reasonableness:** The error limit of the reading gives the interval $1.34\,\text{V}$–$1.40\,\text{V}$, and $1.45\,\text{V}$ is outside it, which fits the ratio $3.0 > 1$. The reason may be, for example, that the lamp is used at a voltage other than the rated one, not the meter.
++**Reasonableness:** The error limit of the reading gives the interval $1.34\,\text{V}$–$1.40\,\text{V}$, and $1.45\,\text{V}$ is outside it, which fits the ratio $3.0 > 1$. The reason may lie, for example, not in the meter but in the lamp being run at a voltage other than the rated one.
+diff --git a/fysiikkalabra/content/en/FY6/fy6-2/lesson.md b/fysiikkalabra/content/en/FY6/fy6-2/lesson.md
+index e9d4dc1a9..fdab87148 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-2/lesson.md
++++ b/fysiikkalabra/content/en/FY6/fy6-2/lesson.md
+@@ -199,7 +199,7 @@ The voltage of a lamp is measured twice with a multimeter. On the range $20\,\te
+ 
+ <!-- vaihe -->
+ 
+-**Result.** On the range $20\,\text{V}$ the voltage is $1.50\,\text{V} \pm 0.03\,\text{V}$ and on the range $2\,\text{V}$ $1.500\,\text{V} \pm 0.010\,\text{V}$. The relative error limits are $2\,\%$ and $0.67\,\%$. Like an error estimate, an error limit is rounded to one significant figure, or to two if the first figure is 1. The range $2\,\text{V}$ should be chosen: its error limit is about a third.
++**Result.** On the range $20\,\text{V}$ the voltage is $1.50\,\text{V} \pm 0.03\,\text{V}$ and on the range $2\,\text{V}$ $1.500\,\text{V} \pm 0.010\,\text{V}$. The relative error limits are $2\,\%$ and $0.67\,\%$. Like an error estimate, an error limit is rounded to one significant figure, or to two if the first figure is 1. The range $2\,\text{V}$ should be chosen: its error limit is only about a third as large.
+ 
+ <!-- vaihe -->
+ 
+diff --git a/fysiikkalabra/content/en/FY6/fy6-3/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-3/inquiry.json
+index de335d87b..361edac6e 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-3/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-3/inquiry.json
+@@ -139,7 +139,7 @@
+         "comp": "component",
+         "U": "voltage",
+         "L": "length of wire",
+-        "A": "wire area"
++        "A": "cross-sectional area"
+       },
+       "units": {
+         "U": "V",
+@@ -198,7 +198,7 @@
+         "comp": "component",
+         "U": "voltage",
+         "L": "length of wire",
+-        "A": "wire area"
++        "A": "cross-sectional area"
+       },
+       "units": {
+         "U": "V",
+@@ -242,7 +242,7 @@
+         "comp": "component",
+         "U": "voltage",
+         "L": "length of wire",
+-        "A": "wire area"
++        "A": "cross-sectional area"
+       },
+       "units": {
+         "U": "V",
+@@ -286,7 +286,7 @@
+         "comp": "component",
+         "U": "voltage",
+         "L": "length of wire",
+-        "A": "wire area"
++        "A": "cross-sectional area"
+       },
+       "units": {
+         "U": "V",
+@@ -476,7 +476,7 @@
+       "criteria": [
+         "I state that the resistance of a conductor is $R = \\rho l : A$ and grows with length.",
+         "I state that a larger cross-sectional area reduces the resistance and cancels the effect of length.",
+-        "I give a reason why the resistance of a long conductor must stay small: otherwise a larger part of the voltage stays in the cord and less is left for the appliance.",
++        "I give a reason why the resistance of a long conductor must stay small: otherwise a larger share of the voltage is dropped across the cord and less is left for the appliance.",
+         "I mention that the resistivity of copper is small, so it is a good conductor material."
+       ],
+       "model": "The resistance of a conductor is $R = \\rho l : A$. In a long extension cord there is more conductor, so the resistance of a conductor of the same thickness would be greater: a conductor twice as long, twice the resistance. The resistance of a conductor must stay small so that the voltage is left for the appliance and not for the cord: with the same current, the voltage drop $U = RI$ in the cord is the greater, the greater the resistance of the cord is. When the cross-sectional area is increased in the same proportion as the length, the resistance stays unchanged. Conductors are made of copper, because its resistivity $1.7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$ is one of the smallest among metals.",
+diff --git a/fysiikkalabra/content/en/FY6/fy6-4/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-4/exercises/solutions.md
+index 32a52b0d3..520819600 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-4/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-4/exercises/solutions.md
+@@ -114,12 +114,12 @@ The resistors $R_2$ and $R_3$ are between the same two branching points, that is
+ **Reasonableness:** In the parallel connection the full $230\,\text{V}$ is across each resistor, in the series connection only half. So the current of each resistor is doubled, and there are two branches: altogether four times the current. A larger current means a higher heating power, as the settings of the heater promise.
+ 
+ ## fy6-4-L3-03
+-**Given:** total resistance of the series connection $R_\text{s} = 250\,\Omega$, of the parallel connection $R_\text{r} = 60\,\Omega$
++**Given:** total resistance of the series connection $R_\text{s} = 250\,\Omega$, of the parallel connection $R_\text{p} = 60\,\Omega$
+ **Find:** the resistance of the larger resistor
+ **Principle:** In a series connection the resistances add up, and the total resistance of a parallel connection is the product of the resistances divided by their sum. The two equations give the sum and the product of the resistances, and these determine the resistors.
+-**Formula:** $$\begin{aligned} R_\text{s} &= R_1 + R_2 \\ \dfrac{1}{R_\text{r}} &= \dfrac{R_1 + R_2}{R_1 R_2} \\ R_1 R_2 &= R_\text{r} R_\text{s} \\ R_1 (R_\text{s} - R_1) &= R_\text{r} R_\text{s} \\ R_1^2 - R_\text{s} R_1 &= -R_\text{r} R_\text{s} \\ R_1 &= \dfrac{R_\text{s} \pm \sqrt{R_\text{s}^2 - 4 R_\text{r} R_\text{s}}}{2} \end{aligned}$$
++**Formula:** $$\begin{aligned} R_\text{s} &= R_1 + R_2 \\ \dfrac{1}{R_\text{p}} &= \dfrac{R_1 + R_2}{R_1 R_2} \\ R_1 R_2 &= R_\text{p} R_\text{s} \\ R_1 (R_\text{s} - R_1) &= R_\text{p} R_\text{s} \\ R_1^2 - R_\text{s} R_1 &= -R_\text{p} R_\text{s} \\ R_1 &= \dfrac{R_\text{s} \pm \sqrt{R_\text{s}^2 - 4 R_\text{p} R_\text{s}}}{2} \end{aligned}$$
+ **Conversions:** Not needed, both resistances are in ohms.
+-**Substitution:** $R_\text{r} R_\text{s} = 60\,\Omega \cdot 250\,\Omega = 15\,000\,\Omega^2$ and $$\begin{aligned} &R_\text{s}^2 - 4 R_\text{r} R_\text{s} \\ &= 62\,500\,\Omega^2 - 60\,000\,\Omega^2 \\ &= 2500\,\Omega^2 \end{aligned}$$, whose square root is $50\,\Omega$. So $R_1 = \dfrac{250\,\Omega \pm 50\,\Omega}{2}$, so $R_1 = 150\,\Omega$ or $R_1 = 100\,\Omega$
++**Substitution:** $R_\text{p} R_\text{s} = 60\,\Omega \cdot 250\,\Omega = 15\,000\,\Omega^2$ and $$\begin{aligned} &R_\text{s}^2 - 4 R_\text{p} R_\text{s} \\ &= 62\,500\,\Omega^2 - 60\,000\,\Omega^2 \\ &= 2500\,\Omega^2 \end{aligned}$$, whose square root is $50\,\Omega$. So $R_1 = \dfrac{250\,\Omega \pm 50\,\Omega}{2}$, so $R_1 = 150\,\Omega$ or $R_1 = 100\,\Omega$
+ **Answer:** $150\,\Omega$; the other resistor is $100\,\Omega$. Two significant figures like the value $60\,\Omega$; the data are taken as exact, because the difference $62\,500 - 60\,000$ under the root is small and the result is sensitive to the last digit of the data.
+ **Reasonableness:** Check: $150\,\Omega + 100\,\Omega = 250\,\Omega$ and $\dfrac{150\,\Omega \cdot 100\,\Omega}{250\,\Omega} = 60\,\Omega$. The result of the parallel connection is smaller than the smaller resistor, $100\,\Omega$, as it should be.
+ 
+diff --git a/fysiikkalabra/content/en/FY6/fy6-5/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-5/exercises/solutions.md
+index dbd044aef..0c9138419 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-5/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-5/exercises/solutions.md
+@@ -216,7 +216,7 @@ When a load is connected, by the current law the current of the resistor $R_1$ d
+ 
+ The load decreases the resistance of the branch, the total current increases, the voltage of the resistor $R_1$ increases and by the voltage law $V_P = U - R_1 I$ decreases.
+ 
+-The asked resistance is obtained by inverting the divider formula: first the resistance $R_\text{p}$ of the branch, from which the load.
++The asked resistance is obtained by inverting the divider formula: first find the resistance $R_\text{p}$ of the branch, and from it the load resistance.
+ **Formula:** Unloaded: $$\begin{aligned} I &= \dfrac{U}{R_1 + R_2} \\ V_P &= R_2 I \\ V_P &= \dfrac{R_2}{R_1 + R_2}\, U \end{aligned}$$
+ 
+ Loaded: $$\begin{aligned} \dfrac{1}{R_\text{p}} &= \dfrac{1}{R_2} + \dfrac{1}{R_\text{L}} \\ I &= \dfrac{U}{R_1 + R_\text{p}} \\ V_P &= R_\text{p} I \\ V_P &= \dfrac{R_\text{p}}{R_1 + R_\text{p}}\, U \end{aligned}$$
+@@ -242,13 +242,13 @@ The currents in the branches are $5.0\,\text{V} : 100\,\Omega = 0.050\,\text{A}$
+ **Find:** the current $I_3$ through the resistor $R_3$ when the current of the main wire is $0.30\,\text{A}$, and the reason that explains it.
+ **Principle:** Across parallel branches there is the same voltage $U$. According to Kirchhoff's current law the currents of the branches add up to the current $I$ of the main wire.
+ 
+-The voltage is obtained from the total resistance $R_\text{k}$ of the parallel connection and Ohm's law $U = R_\text{k} I$, and the current of each branch is $\tfrac{U}{R}$.
++The voltage is obtained from the total resistance $R_\text{tot}$ of the parallel connection and Ohm's law $U = R_\text{tot} I$, and the current of each branch is $\tfrac{U}{R}$.
+ **Model answer:** The total resistance:
+ 
+ $$\begin{aligned}
+-&\frac{1}{R_\text{k}} = \frac{1}{20\,\Omega} + \frac{1}{30\,\Omega} + \frac{1}{60\,\Omega} \\
+-&\frac{1}{R_\text{k}} = \frac{6}{60\,\Omega} \\
+-&R_\text{k} = 10\,\Omega
++&\frac{1}{R_\text{tot}} = \frac{1}{20\,\Omega} + \frac{1}{30\,\Omega} + \frac{1}{60\,\Omega} \\
++&\frac{1}{R_\text{tot}} = \frac{6}{60\,\Omega} \\
++&R_\text{tot} = 10\,\Omega
+ \end{aligned}$$
+ 
+ The common voltage of the branches is $U = 10\,\Omega \cdot 0.30\,\text{A} = 3.0\,\text{V}$. The currents of the branches are
+diff --git a/fysiikkalabra/content/en/FY6/fy6-5/lesson.md b/fysiikkalabra/content/en/FY6/fy6-5/lesson.md
+index 0f5600045..72c6604cd 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-5/lesson.md
++++ b/fysiikkalabra/content/en/FY6/fy6-5/lesson.md
+@@ -67,7 +67,7 @@ It is approximately zero. The resistance of the conductor is negligibly small, s
+ ### A round trip in a loop: Kirchhoff's voltage law
+ A **loop** is a closed path in a circuit that returns to its starting point. When a loop is traversed, the potential returns to the same value from which it started. Therefore **the sum of the rises and drops of potential in a loop is zero**. This is Kirchhoff's voltage law. In a circuit of one loop the voltage of the source is equal to the sum of the voltages of the resistors. In terms of energy, voltage tells how much energy per unit of charge changes from one form to another (chapter *Circuit, electric current and voltage*): a charge gains energy in the source and gives up the same amount in the resistors.
+ 
+-The circuit of the figure has two loops through the source, one through the resistor $R_2$ and the other through the resistor $R_3$. In each of them the $9.0\,\text{V}$ of the source divides into the voltage $3.0\,\text{V}$ of the resistor $R_1$ and the voltage $6.0\,\text{V}$ of the branch. This is why the voltage across parallel branches is the same.
++The circuit of the figure has two loops through the source, one through the resistor $R_2$ and the other through the resistor $R_3$. In each of them the $9.0\,\text{V}$ of the source divides into the voltage $3.0\,\text{V}$ of the resistor $R_1$ and the voltage $6.0\,\text{V}$ of the branch. Both branches are connected between the same two points, so the voltage across parallel branches is the same.
+ 
+ ### A bird on a wire
+ The bird's feet are at two points of the same wire, only a few centimetres apart. The bird is a branch parallel to the piece of wire between its feet, whose resistance is negligible. Therefore the voltage between the feet is only millivolts, and by Ohm's law a negligible current flows through the bird. By the current law almost all the current thus continues along the wire. The potential of the bird relative to the ground is high, but danger would arise only if it touched another wire or a pylon at the same time, since their potential is different. For a person the situation is not comparable: a high-voltage line must not be approached, because an electric arc can form even without contact.
+diff --git a/fysiikkalabra/content/en/FY6/fy6-6/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-6/inquiry.json
+index d66d61d51..4f9944e88 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-6/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-6/inquiry.json
+@@ -283,7 +283,7 @@
+       "prompt": "The resistors $R_1 = 4.0\\,\\Omega$ and $R_2 = 8.0\\,\\Omega$ are connected in series to a $12\\,\\text{V}$ voltage source. A student calculates the powers of the resistors like this:\n\n$$\\begin{aligned} P_1 &= \\frac{(12\\,\\text{V})^2}{4.0\\,\\Omega} = 36\\,\\text{W} \\\\ P_2 &= \\frac{(12\\,\\text{V})^2}{8.0\\,\\Omega} = 18\\,\\text{W} \\end{aligned}$$\n\nWhere is the error?",
+       "choices": [
+         {
+-          "text": "The full voltage of the source is not across the resistors: the current is $1.0\\,\\text{A}$, so the powers are $4.0\\,\\text{W}$ and $8.0\\,\\text{W}$.",
++          "text": "The full voltage of the source is not across each resistor: the current is $1.0\\,\\text{A}$, so the powers are $4.0\\,\\text{W}$ and $8.0\\,\\text{W}$.",
+           "correct": true,
+           "feedback": "Correct. In a series connection the voltage of the source is shared among the resistors: $U_1 = 4.0\\,\\text{V}$ and $U_2 = 8.0\\,\\text{V}$. The error could have been noticed from conservation of energy: the student's powers add up to $54\\,\\text{W}$, but the source gives only $12\\,\\text{V} \\cdot 1.0\\,\\text{A} = 12\\,\\text{W}$."
+         },
+diff --git a/fysiikkalabra/content/en/FY6/fy6-7/exercises/exercises.json b/fysiikkalabra/content/en/FY6/fy6-7/exercises/exercises.json
+index 09000ea32..98ba2b72b 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-7/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY6/fy6-7/exercises/exercises.json
+@@ -457,7 +457,7 @@
+     {
+       "id": "fy6-7-L3-04",
+       "level": 3,
+-      "text": "The electricity consumption of a home and the price of electricity were measured over one day in four-hour periods (example data). The price $a$ is the total price of energy and transmission, and it is the same for the whole period.\n\nThe resistor of a water heater, whose power is $2.0\\,\\text{kW}$, was on for $3.0\\,\\text{h}$ in the period from $16$ to $20$ o'clock, and its energy is included in the consumption of that period.\n\na) Calculate the total cost of the day's electrical energy and the average price in cents per kilowatt-hour.\n\nb) The heating of the heater is moved to the period from $00$ to $04$ o'clock, and the other consumption stays the same. Calculate how much money the move saves per day.\n\nc) Justify why the saving arises even though no less energy is used, and name one reason why the move does not necessarily succeed every day.\n\nThe answer field takes the result of part b) in euros.",
++      "text": "The electricity consumption of a home and the price of electricity were measured over one day in four-hour periods (example data). The price $a$ is the total price of energy and transmission, and it is constant within each period.\n\nThe resistor of a water heater, whose power is $2.0\\,\\text{kW}$, was on for $3.0\\,\\text{h}$ in the period from $16$ to $20$ o'clock, and its energy is included in the consumption of that period.\n\na) Calculate the total cost of the day's electrical energy and the average price in cents per kilowatt-hour.\n\nb) The heating of the heater is moved to the period from $00$ to $04$ o'clock, and the other consumption stays the same. Calculate how much money the move saves per day.\n\nc) Justify why the saving arises even though no less energy is used, and name one reason why the move does not necessarily succeed every day.\n\nThe answer field takes the result of part b) in euros.",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/en/FY6/fy6-7/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-7/exercises/solutions.md
+index 07113d093..24a87770e 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-7/exercises/solutions.md
+@@ -193,7 +193,7 @@ c) $9.0\,\text{€}$.
+ The slope of the line is the average power. The energy of a year is obtained by multiplying the average power found in the measurement by the number of hours in a year.
+ **Reading the graph:** The points $(12\,\text{h}; 0.43\,\text{kWh})$, $(24\,\text{h}; 0.79\,\text{kWh})$, $(36\,\text{h}; 1.24\,\text{kWh})$ and $(48\,\text{h}; 1.64\,\text{kWh})$ lie on both sides of the line by a small random scatter.
+ 
+-The line passes through the origin, because the reading was $0.00\,\text{kWh}$ at the moment $t = 0$. It passes by the point $(48\,\text{h}; 1.64\,\text{kWh})$, so the energy read from the line at $48\,\text{h}$ is $1.64\,\text{kWh}$.
++The line passes through the origin, because the reading was $0.00\,\text{kWh}$ at the moment $t = 0$. It passes through the point $(48\,\text{h}; 1.64\,\text{kWh})$, so the energy read from the line at $48\,\text{h}$ is $1.64\,\text{kWh}$.
+ **Formula:** $P_\text{avg} = \dfrac{E}{t}$ and $E_\text{year} = P_\text{avg} t_\text{year}$
+ **Conversions:** $t_\text{year} = 365 \cdot 24\,\text{h} = 8760\,\text{h}$
+ **Substitution:** $P_\text{avg} = \dfrac{1.64\,\text{kWh}}{48\,\text{h}} = 0.03417\,\text{kW}$ and $E_\text{year} = 0.03417\,\text{kW} \cdot 8760\,\text{h} = 299.3\,\text{kWh}$
+diff --git a/fysiikkalabra/content/en/FY6/fy6-8/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-8/exercises/solutions.md
+index e41f2c048..505e8510a 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-8/exercises/solutions.md
+@@ -59,7 +59,7 @@ The short-circuit current was not measured but is obtained by extending the line
+ **Conversions:** Not needed: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
+ **Substitution:** $R_\text{s} = \dfrac{4.30\,\text{V} - 3.70\,\text{V}}{0.80\,\text{A} - 0.20\,\text{A}} = \dfrac{0.60\,\text{V}}{0.60\,\text{A}} = 1.0\,\Omega$
+ **Answer:** $1.0\,\Omega$, two significant figures like the differences $0.60\,\text{V}$ and $0.60\,\text{A}$.
+-**Reasonableness:** The source voltage is $E = 4.30\,\text{V} + 1.0\,\Omega \cdot 0.20\,\text{A} = 4.50\,\text{V}$, and the second measurement gives the same: $$\begin{aligned} &3.70\,\text{V} + 1.0\,\Omega \cdot 0.80\,\text{A} \\ &= 4.50\,\text{V} \end{aligned}$$. It may be a flat $4.5\,\text{V}$ battery, whose internal resistance is of the order of an ohm.
++**Reasonableness:** The source voltage is $E = 4.30\,\text{V} + 1.0\,\Omega \cdot 0.20\,\text{A} = 4.50\,\text{V}$, and the second measurement gives the same: $$\begin{aligned} &3.70\,\text{V} + 1.0\,\Omega \cdot 0.80\,\text{A} \\ &= 4.50\,\text{V} \end{aligned}$$. It may be a flat-pack $4.5\,\text{V}$ battery, whose internal resistance is of the order of an ohm.
+ 
+ ## fy6-8-L2-02
+ **Given:** source voltage $E = 6.0\,\text{V}$, internal resistance $R_\text{s} = 0.50\,\Omega$, load resistance $R = 5.5\,\Omega$
+diff --git a/fysiikkalabra/content/en/FY6/fy6-8/inquiry.json b/fysiikkalabra/content/en/FY6/fy6-8/inquiry.json
+index dc2479d0a..5b6c1ef67 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-8/inquiry.json
++++ b/fysiikkalabra/content/en/FY6/fy6-8/inquiry.json
+@@ -96,7 +96,7 @@
+       "choices": [
+         {
+           "text": "The terminal voltage doubles, because there are two batteries.",
+-          "feedback": "The readings of the model refute this: with one battery the terminal voltage is $1.333\\,\\text{V}$ and with two in parallel $1.455\\,\\text{V}$, not double. The rises of potential of batteries in parallel are not added, because the charge passes through only one battery. A series connection gives a doubled source voltage."
++          "feedback": "The readings of the model refute this: with one battery the terminal voltage is $1.333\\,\\text{V}$ and with two in parallel $1.455\\,\\text{V}$, not double. The rises of potential of batteries in parallel are not added, because each charge passes through only one battery. A series connection gives a doubled source voltage."
+         },
+         {
+           "text": "The terminal voltage stays exactly the same, because in a parallel connection the source voltage is the same as for one battery.",
+@@ -127,7 +127,7 @@
+       "stage": "tutki",
+       "type": "experiment",
+       "title": "Experiment 1: terminal voltage as a function of the current",
+-      "intro": "Test prediction 1. The new battery, one battery and a closed switch are kept constant; change only the load resistance $R$. Record the terminal voltage and the current with at least three resistances, for example $1.0\\,\\Omega$, $2.0\\,\\Omega$, $4.0\\,\\Omega$ and $8.0\\,\\Omega$, and mark each point on the graph too. How does the terminal voltage change as the current grows?",
++      "intro": "Test prediction 1. Keep these settings unchanged: new battery, one battery and closed switch; change only the load resistance $R$. Record the terminal voltage and the current with at least three resistances, for example $1.0\\,\\Omega$, $2.0\\,\\Omega$, $4.0\\,\\Omega$ and $8.0\\,\\Omega$, and mark each point on the graph too. How does the terminal voltage change as the current grows?",
+       "initial": {
+         "paristo": "uusi",
+         "kennot": "yksi",
+@@ -259,7 +259,7 @@
+       "type": "experiment",
+       "title": "Experiment 3: the used battery",
+       "optional": true,
+-      "intro": "The used battery, one battery and a closed switch are kept constant; change only the load resistance. Record the terminal voltage and the current with at least three resistances and mark the points on the graph. Finally open the switch and look at what the voltmeter shows. How does the line of the used battery differ from the line of the new battery?",
++      "intro": "Keep these settings unchanged: used battery, one battery and closed switch; change only the load resistance. Record the terminal voltage and the current with at least three resistances and mark the points on the graph. Finally open the switch and look at what the voltmeter shows. How does the line of the used battery differ from the line of the new battery?",
+       "initial": {
+         "paristo": "kaytetty",
+         "kennot": "yksi",
+diff --git a/fysiikkalabra/content/en/FY6/fy6-9/exercises/solutions.md b/fysiikkalabra/content/en/FY6/fy6-9/exercises/solutions.md
+index 45a5ca677..ae160a0b8 100644
+--- a/fysiikkalabra/content/en/FY6/fy6-9/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY6/fy6-9/exercises/solutions.md
+@@ -189,7 +189,7 @@ b) The loss is the difference between the energy given by the charger and the en
+ **Formula:** $$\begin{aligned} W_\text{loss} &= W_\text{ch} - W_\text{batt} \\ W_\text{ch} &= U_\text{ch} I t \\ W_\text{batt} &= E I t \\ W_\text{loss} &= (U_\text{ch} - E)\,I t \end{aligned}$$
+ **Conversions:** Not needed: hours and amperes multiplied by volts give watt-hours directly.
+ **Substitution:** $$\begin{aligned} W_\text{loss} &= (4.2\,\text{V} - 3.7\,\text{V}) \cdot 2.0\,\text{A} \\ &\cdot 1.5\,\text{h} \\ &= 0.5\,\text{V} \cdot 3.0\,\text{Ah} \\ &= 1.5\,\text{Wh} \end{aligned}$$
+-**Answer:** $1.5\,\text{Wh}$, two significant figures like the current $2.0\,\text{A}$ and the time $1.5\,\text{h}$; the result is to a tenth of a watt-hour like the difference of the energies $12.6\,\text{Wh} - 11.1\,\text{Wh}$. Answer to a): what is wrong in the student's reasoning is that all the energy given by the charger is stored in the battery, since part of it becomes internal energy of the resistances.
++**Answer:** $1.5\,\text{Wh}$, two significant figures like the current $2.0\,\text{A}$ and the time $1.5\,\text{h}$; the result is to a tenth of a watt-hour like the difference of the energies $12.6\,\text{Wh} - 11.1\,\text{Wh}$. Answer to a): what is wrong in the student's reasoning is the claim that all the energy given by the charger is stored in the battery, since part of it becomes internal energy of the resistances.
+ **Reasonableness:** The energy stored in the battery is $3.7\,\text{V} \cdot 2.0\,\text{A} \cdot 1.5\,\text{h} = 11.1\,\text{Wh}$, and the sum $11.1\,\text{Wh} + 1.5\,\text{Wh}$ is the $12.6\,\text{Wh}$ given by the charger.
+ 
+ The resistances are together $0.5\,\text{V} : 2.0\,\text{A} = 0.25\,\Omega$, and the energy that becomes internal energy in them is $$\begin{aligned} &0.25\,\Omega \cdot (2.0\,\text{A})^2 \cdot 1.5\,\text{h} \\ &= 1.5\,\text{Wh} \end{aligned}$$, the same result.
+diff --git a/fysiikkalabra/content/en/FY6/koe/solutions.md b/fysiikkalabra/content/en/FY6/koe/solutions.md
+index 381376f71..60a01b547 100644
+--- a/fysiikkalabra/content/en/FY6/koe/solutions.md
++++ b/fysiikkalabra/content/en/FY6/koe/solutions.md
+@@ -100,7 +100,7 @@ Graph B is the graph of the voltage or the charge of the capacitor, not of the c
+ A constant current (A) or an increasing current (D) would not decrease even though the voltage of the capacitor increases.
+ 
+ ### j)
+-**Justification:** The currents of appliances connected in parallel are added, so the current of the group is $I = \tfrac{P_1 + P_2 + \dots}{U}$.
++**Justification:** The currents of appliances connected in parallel are added, so the current of the circuit is $I = \tfrac{P_1 + P_2 + \dots}{U}$.
+ 
+ The rated current of the fuse corresponds to the total power $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$.
+ 
+diff --git a/fysiikkalabra/content/en/FY6/koe/tasks.json b/fysiikkalabra/content/en/FY6/koe/tasks.json
+index 75c2d9058..b5d2d1b36 100644
+--- a/fysiikkalabra/content/en/FY6/koe/tasks.json
++++ b/fysiikkalabra/content/en/FY6/koe/tasks.json
+@@ -167,7 +167,7 @@
+      "id": "j",
+      "kind": "choice",
+      "points": 2,
+-     "text": "The group cable of a home is protected by a $10\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. The appliances of the group are in parallel, and their powers are the powers they take from the mains. In which case do the appliances switched on at the same time overload the group, that is, is their total current greater than the rated current of the fuse?",
++     "text": "The circuit cable of a home is protected by a $10\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. The appliances on the circuit are in parallel, and their powers are the powers they take from the mains. In which case do the appliances switched on at the same time overload the circuit, that is, is their total current greater than the rated current of the fuse?",
+      "options": [
+       "three $700\\,\\text{W}$ heaters",
+       "a vacuum cleaner $1600\\,\\text{W}$ and a television $150\\,\\text{W}$",
+@@ -498,7 +498,7 @@
+      "id": "d",
+      "kind": "word",
+      "points": 3,
+-     "text": "The voltage of an LED varies from one individual to another: the voltage of each LED can be $1.9\\text{–}2.1\\,\\text{V}$. Estimate how much this can change the current of the LEDs in each connection. Which connection do you recommend? Justify your answer.",
++     "text": "The voltage varies from one LED to another: the voltage of each LED can be $1.9\\text{–}2.1\\,\\text{V}$. Estimate how much this can change the current of the LEDs in each connection. Which connection do you recommend? Justify your answer.",
+      "criteria": [
+       {
+        "text": "I calculated the range of the current in connection 2, about $12\\text{–}18\\,\\text{mA}$.",
+@@ -868,7 +868,7 @@
+       {
+        "key": "conclusion",
+        "points": 1,
+-       "detail": "Option 2 is better: the burning time is longer, and the capacitor is not charged to its greatest permitted voltage, exceeding which as the voltage of the dynamo varies could damage the capacitor."
++       "detail": "Option 2 is better: the burning time is longer, and the capacitor is not charged to its greatest permitted voltage, and exceeding that voltage, which could happen because the dynamo voltage varies, could damage the capacitor."
+       }
+      ]
+     }
+diff --git a/fysiikkalabra/content/en/FY6/sovella/figures.json b/fysiikkalabra/content/en/FY6/sovella/figures.json
+index c15e25262..5ebe86d79 100644
+--- a/fysiikkalabra/content/en/FY6/sovella/figures.json
++++ b/fysiikkalabra/content/en/FY6/sovella/figures.json
+@@ -1,11 +1,11 @@
+ {
+   "Kytkentäkaavio, ei mittakaavassa: pariston mittaus. Vasemmalla on tutkittava paristo, plusnapa ylhäällä. Plusnavalta johdin kulkee ylhäällä ampeerimittarin A kautta oikealle ja alas säädettävän vastuksen R kautta takaisin miinusnavalle. Jännitemittari V on kytketty suoraan pariston napojen väliin. Violetit nuolet näyttävät virran I suunnan plusnavalta kuorman kautta miinusnavalle.": "Circuit diagram, not to scale: measurement of a battery. On the left is the battery under investigation, positive terminal at the top. From the positive terminal a wire runs along the top through the ammeter A to the right and down through an adjustable resistor R back to the negative terminal. The voltmeter V is connected directly across the terminals of the battery. Purple arrows show the direction of the current I from the positive terminal through the load to the negative terminal.",
+   "Kuvaaja: pariston napajännite U voltteina virran I funktiona ampeereina. Kuusi mustaa pistettä virroilla 0,10–0,60 A; jännite pienenee arvosta 4,48 V arvoon 3,89 V. Pisteisiin on sovitettu suora, joka kulkee pisteiden lomitse, ja sitä on jatkettu katkoviivana pystyakselille kohtaan 4,60 V. Suoralta on merkitty pisteet (0,10 A; 4,48 V) ja (0,60 A; 3,88 V) sekä niiden väliin kulmakertoimen kolmio, jossa virran muutos on 0,50 A ja jännitteen muutos −0,60 V. Pystyakselin asteikko alkaa arvosta 3,6 V.": "Graph: terminal voltage U of the battery in volts as a function of the current I in amperes. Six black points at currents 0.10–0.60 A; the voltage falls from 4.48 V to 3.89 V. A straight line has been fitted to the points, passing between the points, and it has been extended as a dashed line to the vertical axis at 4.60 V. The points (0.10 A; 4.48 V) and (0.60 A; 3.88 V) are marked on the line, with a slope triangle between them in which the change in current is 0.50 A and the change in voltage is −0.60 V. The scale of the vertical axis starts at 3.6 V.",
+-  "Kytkentäkaavio, ei mittakaavassa: mökin valaistus. Vasemmalla on 12 voltin akku, plusnapa ylhäällä. Plusnavalta johdin kulkee ylhäällä sulakkeen ja kaapelin resistanssin Rk kautta kahteen rinnan kytkettyyn lamppuun. Lamppu A on merkitty 12 V, 24 W ja lamppu B 12 V, 12 W. Alajohdin palaa lampuilta akun miinusnavalle. Violetit nuolet näyttävät virran suunnan.": "Circuit diagram, not to scale: cabin lighting. On the left is a 12 volt battery, positive terminal at the top. From the positive terminal a wire runs along the top through the fuse and the cable resistance Rk to two lamps connected in parallel. Lamp A is marked 12 V, 24 W and lamp B 12 V, 12 W. The lower wire returns from the lamps to the negative terminal of the battery. Purple arrows show the direction of the current.",
++  "Kytkentäkaavio, ei mittakaavassa: mökin valaistus. Vasemmalla on 12 voltin akku, plusnapa ylhäällä. Plusnavalta johdin kulkee ylhäällä sulakkeen ja kaapelin resistanssin Rk kautta kahteen rinnan kytkettyyn lamppuun. Lamppu A on merkitty 12 V, 24 W ja lamppu B 12 V, 12 W. Alajohdin palaa lampuilta akun miinusnavalle. Violetit nuolet näyttävät virran suunnan.": "Circuit diagram, not to scale: cabin lighting. On the left is a 12 volt battery, positive terminal at the top. From the positive terminal a wire runs along the top through the fuse and the cable resistance Rcable to two lamps connected in parallel. Lamp A is marked 12 V, 24 W and lamp B 12 V, 12 W. The lower wire returns from the lamps to the negative terminal of the battery. Purple arrows show the direction of the current.",
+   "sulake": "fuse",
+   "Kaaviokuva, ei mittakaavassa: ruiskumaalauksen sähkökenttä. Ylhäällä on vaakasuora suutinlevy, jonka potentiaali on +60 kV, ja alhaalla maadoitettu työkappale. Levyjen etäisyys on d. Levyjen välissä homogeenisen sähkökentän kenttäviivat ovat vihreitä suoria viivoja ylhäältä alas, ja kenttä on merkitty E-vektorilla. Suutinlevyn vieressä on positiivisesti varautunut maalipisara varauksella q, joka lähtee levyltä.": "Schematic diagram, not to scale: the electric field of spray painting. At the top is a horizontal nozzle plate with a potential of +60 kV, and at the bottom a grounded workpiece. The distance between the plates is d. Between the plates the field lines of the uniform electric field are green straight lines from top to bottom, and the field is marked with the vector E. Next to the nozzle plate is a positively charged paint droplet with charge q, leaving the plate.",
+   "kV": "kV",
+   "suutinlevy": "nozzle plate",
+   "työkappale": "workpiece",
+-  "R_\\text{k}": "R_\\text{c}"
++  "R_\\text{k}": "R_\\text{cable}"
+ }
+diff --git a/fysiikkalabra/content/en/FY6/sovella/solutions.md b/fysiikkalabra/content/en/FY6/sovella/solutions.md
+index 7a4607be1..fd3949a3f 100644
+--- a/fysiikkalabra/content/en/FY6/sovella/solutions.md
++++ b/fysiikkalabra/content/en/FY6/sovella/solutions.md
+@@ -157,24 +157,24 @@ Warming also changes $R_\text{int}$ during the measurement (usually it makes it
+ ## fy6-s2
+ 
+ ### a)
+-**Given:** source voltage $E = 12.0\,\text{V}$, resistance of the cable $R_\text{k} = 0.80\,\Omega$, lamp A $12\,\text{V},\ 24\,\text{W}$ and lamp B $12\,\text{V},\ 12\,\text{W}$
++**Given:** source voltage $E = 12.0\,\text{V}$, resistance of the cable $R_\text{cable} = 0.80\,\Omega$, lamp A $12\,\text{V},\ 24\,\text{W}$ and lamp B $12\,\text{V},\ 12\,\text{W}$
+ **Find:** the current $I$ from the battery bank when both lamps are lit
+ **Principle:** A lamp is treated as a constant resistance whose value is obtained from the rated values: at the rated voltage the power is $P = \dfrac{U^2}{R}$.
+ 
+ Lamps A and B are in parallel, so they have the same voltage, and the cable is in series with them, so the whole current flows through the cable.
+ 
+ Then the total resistance is the sum of the resistance of the cable and the equivalent resistance of the parallel connection.
+-**Formula:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_\text{A} &= \dfrac{U_\text{n}^2}{P_\text{A}} \\ R_\text{B} &= \dfrac{U_\text{n}^2}{P_\text{B}} \\ I &= I_\text{A} + I_\text{B} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} \\ E - R_\text{k} I - R_\text{par} I &= 0 \\ R &= R_\text{k} + R_\text{par} \\ E &= RI \\ I &= \dfrac{E}{R} \end{aligned}$$
++**Formula:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ R_\text{A} &= \dfrac{U_\text{n}^2}{P_\text{A}} \\ R_\text{B} &= \dfrac{U_\text{n}^2}{P_\text{B}} \\ I &= I_\text{A} + I_\text{B} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} \\ E - R_\text{cable} I - R_\text{par} I &= 0 \\ R &= R_\text{cable} + R_\text{par} \\ E &= RI \\ I &= \dfrac{E}{R} \end{aligned}$$
+ **Conversions:** Not needed: $1\,\text{V}^2/\text{W} = 1\,\Omega$.
+ **Substitution:** $R_\text{A} = \dfrac{(12\,\text{V})^2}{24\,\text{W}} = 6.0\,\Omega$ and $R_\text{B} = \dfrac{(12\,\text{V})^2}{12\,\text{W}} = 12\,\Omega$. Parallel connection: $\dfrac{1}{R_\text{par}} = \dfrac{1}{6.0\,\Omega} + \dfrac{1}{12\,\Omega} = \dfrac{3}{12\,\Omega}$, so $R_\text{par} = 4.0\,\Omega$. The total resistance is $R = 0.80\,\Omega + 4.0\,\Omega = 4.8\,\Omega$ and the current $I = \dfrac{12.0\,\text{V}}{4.8\,\Omega} = 2.5\,\text{A}$.
+ **Answer:** $I = 2.5\,\text{A}$, two significant figures as in the initial data.
+ **Reasonableness:** If the lamps got the rated voltage, their currents would be $2.0\,\text{A}$ and $1.0\,\text{A}$, a total of $3.0\,\text{A}$. The cable takes part of the voltage, so the current is smaller than this. The current is also below the limits of the fuse, $3.15\,\text{A}$, and of the cable, $4.0\,\text{A}$.
+ 
+ ### b)
+-**Given:** $E = 12.0\,\text{V}$, $R_\text{k} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$ and the current of part a, $I = 2.5\,\text{A}$
++**Given:** $E = 12.0\,\text{V}$, $R_\text{cable} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$ and the current of part a, $I = 2.5\,\text{A}$
+ **Find:** the actual power $P_\text{A}$ of lamp A and its comparison with the rated power $24\,\text{W}$
+-**Principle:** According to the loop rule the voltage of the battery bank is divided between the voltage drop in the cable and the voltage of the lamps: $E - R_\text{k} I - U_\text{L} = 0$. The voltage of the lamps is therefore lower than the rated voltage, and the power is calculated from this actual voltage.
+-**Formula:** $$\begin{aligned} E - R_\text{k} I - U_\text{L} &= 0 \\ U_\text{L} &= E - R_\text{k} I \\ P_\text{A} &= U_\text{L} I_\text{A} \\ I_\text{A} &= \dfrac{U_\text{L}}{R_\text{A}} \\ P_\text{A} &= \dfrac{U_\text{L}^2}{R_\text{A}} \end{aligned}$$
++**Principle:** According to the loop rule the voltage of the battery bank is divided between the voltage drop in the cable and the voltage of the lamps: $E - R_\text{cable} I - U_\text{L} = 0$. The voltage of the lamps is therefore lower than the rated voltage, and the power is calculated from this actual voltage.
++**Formula:** $$\begin{aligned} E - R_\text{cable} I - U_\text{L} &= 0 \\ U_\text{L} &= E - R_\text{cable} I \\ P_\text{A} &= U_\text{L} I_\text{A} \\ I_\text{A} &= \dfrac{U_\text{L}}{R_\text{A}} \\ P_\text{A} &= \dfrac{U_\text{L}^2}{R_\text{A}} \end{aligned}$$
+ **Conversions:** Not needed.
+ **Substitution:** $$\begin{aligned} U_\text{L} &= 12.0\,\text{V} - 0.80\,\Omega \cdot 2.5\,\text{A} \\ &= 12.0\,\text{V} - 2.0\,\text{V} \\ &= 10.0\,\text{V} \end{aligned}$$ and $P_\text{A} = \dfrac{(10.0\,\text{V})^2}{6.0\,\Omega} = 16.7\,\text{W}$
+ **Answer:** $P_\text{A} \approx 17\,\text{W}$, about $70\,\%$ of the rated $24\,\text{W}$, two significant figures as in the initial data ($0.80\,\Omega$, $24\,\text{W}$, $12\,\text{V}$).
+@@ -189,15 +189,15 @@ The sum $$\begin{aligned} &16.7\,\text{W} + 8.3\,\text{W} + 5.0\,\text{W} \\ &=
+ 
+ *Brightness.* The smaller current reduces the voltage drop in the cable: $0.80\,\Omega \cdot 1.76\,\text{A} \approx 1.4\,\text{V}$, previously $2.0\,\text{V}$. A larger voltage $U_\text{A} \approx 10.6\,\text{V}$ is therefore left for lamp A, and its power is $\dfrac{(10.6\,\text{V})^2}{6.0\,\Omega} \approx 18.7\,\text{W}$, previously $16.7\,\text{W}$. So lamp A shines brighter, although nothing changed in its own branch.
+ 
+-*Cable.* The power transferred to the cable as heat is $$\begin{aligned} R_\text{k} I^2 &= 0.80\,\Omega \cdot (1.76\,\text{A})^2 \\ &\approx 2.5\,\text{W} \end{aligned}$$, previously $5.0\,\text{W}$. So the cable warms up less, because the power depends on the square of the current.
++*Cable.* The power transferred to the cable as heat is $$\begin{aligned} R_\text{cable} I^2 &= 0.80\,\Omega \cdot (1.76\,\text{A})^2 \\ &\approx 2.5\,\text{W} \end{aligned}$$, previously $5.0\,\text{W}$. So the cable warms up less, because the power depends on the square of the current.
+ 
+ *Conclusion.* Lamps connected in parallel are independent of each other only if the voltage across them stays constant. The resistance of the cable makes the lamps slightly dependent on each other: if the resistance of the cable were zero, the brightness of lamp A would not change at all.
+ 
+ ### d)
+-**Given:** $E = 12.0\,\text{V}$, $R_\text{k} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$, $R_\text{B} = 12\,\Omega$, new lamp C $12\,\text{V},\ 36\,\text{W}$, fuse $3.15\,\text{A}$ and cable limit $4.0\,\text{A}$
++**Given:** $E = 12.0\,\text{V}$, $R_\text{cable} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$, $R_\text{B} = 12\,\Omega$, new lamp C $12\,\text{V},\ 36\,\text{W}$, fuse $3.15\,\text{A}$ and cable limit $4.0\,\text{A}$
+ **Find:** the current $I$ from the battery bank with three lamps and the operation of the fuse
+ **Principle:** The lamps are still in parallel, so they have a common voltage and the resistances are added as reciprocals. The cable is in series with all of them. The fuse is a protective device of the circuit: it blows and breaks the circuit if the current exceeds its rated current for too long.
+-**Formula:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} + \dfrac{1}{R_\text{C}} \\ E - R_\text{k} I - R_\text{par} I &= 0 \\ I &= \dfrac{E}{R_\text{k} + R_\text{par}} \end{aligned}$$
++**Formula:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} + \dfrac{1}{R_\text{C}} \\ E - R_\text{cable} I - R_\text{par} I &= 0 \\ I &= \dfrac{E}{R_\text{cable} + R_\text{par}} \end{aligned}$$
+ **Conversions:** Not needed.
+ **Substitution:** $R_\text{C} = \dfrac{(12\,\text{V})^2}{36\,\text{W}} = 4.0\,\Omega$ and $\dfrac{1}{R_\text{par}} = \dfrac{1}{6.0\,\Omega} + \dfrac{1}{12\,\Omega} + \dfrac{1}{4.0\,\Omega} = \dfrac{2 + 1 + 3}{12\,\Omega} = \dfrac{1}{2.0\,\Omega}$, so $R_\text{par} = 2.0\,\Omega$. The current is $I = \dfrac{12.0\,\text{V}}{0.80\,\Omega + 2.0\,\Omega} = \dfrac{12.0\,\text{V}}{2.8\,\Omega} = 4.3\,\text{A}$.
+ **Answer:** $I \approx 4.3\,\text{A}$.
+diff --git a/fysiikkalabra/content/en/FY6/sovella/tasks.json b/fysiikkalabra/content/en/FY6/sovella/tasks.json
+index ad75d0940..a29757c13 100644
+--- a/fysiikkalabra/content/en/FY6/sovella/tasks.json
++++ b/fysiikkalabra/content/en/FY6/sovella/tasks.json
+@@ -182,7 +182,7 @@
+             {
+               "key": "equation",
+               "points": 1,
+-              "detail": "$\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{par}$ and $I = \\tfrac{E}{R}$ solved before the numerical values."
++              "detail": "$\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{cable} + R_\\text{par}$ and $I = \\tfrac{E}{R}$ solved before the numerical values."
+             },
+             {
+               "key": "calculation",
+@@ -210,7 +210,7 @@
+             {
+               "key": "equation",
+               "points": 1,
+-              "detail": "The loop rule $E - R_\\text{k} I - U_\\text{L} = 0$ gives the voltage of the lamps $U_\\text{L} = E - R_\\text{k} I$; the power of the lamp is $P = \\tfrac{U_\\text{L}^2}{R_\\text{A}}$."
++              "detail": "The loop rule $E - R_\\text{cable} I - U_\\text{L} = 0$ gives the voltage of the lamps $U_\\text{L} = E - R_\\text{cable} I$; the power of the lamp is $P = \\tfrac{U_\\text{L}^2}{R_\\text{A}}$."
+             },
+             {
+               "key": "calculation",
+@@ -266,7 +266,7 @@
+             {
+               "key": "equation",
+               "points": 1,
+-              "detail": "Three parallel lamps: $\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}} + \\tfrac{1}{R_\\text{C}}$ and $I = \\tfrac{E}{R_\\text{k} + R_\\text{par}}$."
++              "detail": "Three parallel lamps: $\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}} + \\tfrac{1}{R_\\text{C}}$ and $I = \\tfrac{E}{R_\\text{cable} + R_\\text{par}}$."
+             },
+             {
+               "text": "I calculated the resistance of lamp C, $4.0\\,\\Omega$, and the current from the battery bank, $4.3\\,\\text{A}$.",
