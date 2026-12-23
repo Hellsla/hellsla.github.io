@@ -1,12 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: a06f291c20d612b6
+VERDICT: PASS
+CONTENT-HASH: de8add1ca9247a0d
 
 ## Blocking
-- B (consistency): investigation.json line 83. The new safety item needs several screens that stop both the refracted and the reflected beam, but the equipment list has only one paper, for seeing the refracted beam, and teacher.md mentions no screens. The item cannot be followed with the listed equipment. NEW: "valkoinen paperi varjostimeksi, jolta taittuneen säteen paikan näkee, ja pystyssä pysyviä himmeäpintaisia varjostimia, esimerkiksi pahvia, taittuneen ja heijastuneen säteen pysäyttämiseen".
+None.
 
 ## Polish
 None.
 
 ## Checked (delta, 2026-12-23)
-- The safety item itself is right. Computed for n = 1.49 and 1.52: refracted and reflected beams leave on the same side of the laser line. From 5 to 40 degrees of incidence the refracted beam turns 3 to 38 degrees from the forward direction and the reflected beam moves from 170 to 100 degrees; at 45 degrees only the reflected beam is left, at 90 degrees.
-- Turning the table the other way moves both beams to the other side, so screens are needed there too; "kaikilla tulokulmilla" covers this.
+- The previous blocker is resolved: the equipment line (investigation.json line 83) now lists upright, matt screens, for example cardboard, for stopping the refracted and the reflected beam, besides the paper for reading the refracted beam. The safety item can be followed with the listed equipment.
+- Physics of the line: matt cardboard absorbs or scatters the beam of a class 1 or 2 laser and gives no mirror reflection. This agrees with the safety text on shiny surfaces and with teacher.md, which asks for shiny objects to be removed.
+- Geometry, computed in the previous round for n = 1.49 and 1.52: both beams leave on the same side of the laser line and change sides when the table is turned the other way. "Varjostimia" (plural) allows for this.
+- The diff since the failed version shows no other content change on the page.
