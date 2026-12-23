@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 03ed33f99c50985f
+CONTENT-HASH: 00f06bbfc53c567a
+
+Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
 
 ## Blocking
-none
+None.
 
 ## Polish
-none
+None.
 
 ## Checked
-Delta 2026-12-23 (7ab19d66..f4a2cd24). p-20: virhearvo ja palaute, sijoituksen 6,68. Toisen pisteen virhe (6,408, 4,0 %) saa "Lähellä" kuten ennenkin. p-11: 2,32 eV. p-27: "sata kertaa" on oikea ja selvä. Kolme kieltä. Toinen delta (f4a2cd24..0b27a439): p-20:n palaute "vain yhtä pistettä" (fi ja fi-easy; en "only one of the points" ennallaan) on yksiselitteinen. Aiempi Polish-huomio korjattu.
+- p-11: substitution 2,32 eV agrees with the answer 2,3 eV.
+- p-20: 6,68 agrees with the answer within tolerance; the one-point distractor 6,269 and its feedback match.
+- p-22 (higher-energy peak) and p-27 (a hundred times larger) fit their question, choices and solution; nothing lost or doubled.

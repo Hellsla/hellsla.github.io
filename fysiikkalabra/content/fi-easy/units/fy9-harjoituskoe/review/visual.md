@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: 3a61d7c78129107a
+CONTENT-HASH: f2bf72168a1b8451
+Delta review of the merge (23.12.2026): only the combination of the two branches was judged; the rest is not re-judged.
 
 ## Blocking
 None.
@@ -8,9 +9,7 @@ None.
 None.
 
 ## Checked
-- Delta 7ab19d66..f4a2cd24. Kieli fi-easy; vertailtu muuttuneet rivit fi-lähteeseen.
-- Tekstit: kerrannaiset 196 Hz ja 327 Hz; ”renkaassa/renkaan” korjattu.
-- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
+- 360 px captures: s9 (12-16 degrees, GTK; agrees with the 17.1 result and graph) and s10 with model answers opened (grams wording matches the 21 g answer and marking).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

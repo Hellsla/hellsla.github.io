@@ -19,8 +19,8 @@ Kokeen kaasutehtävissä tarvitaan kaksi tarkistusta ennen lukuja. **Lämpötila
   <g transform="translate(4,56)">
   <path d="M8,52 H56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="18" y="40" width="28" height="12" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <path d="M32,8 L32,37" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M34.6,32.2 L32,37 L29.4,32.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32,8 L32,39" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,34.2 L32,39 L29.4,34.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="30" y="12" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   <foreignObject x="46.5" y="38" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
   </g>
@@ -181,8 +181,8 @@ Kokeen kaasutehtävissä tarvitaan kaksi tarkistusta ennen lukuja. **Lämpötila
   <g transform="translate(4,34)">
   <path d="M8,52 H56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="18" y="40" width="28" height="12" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <path d="M32,8 L32,37" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M34.6,32.2 L32,37 L29.4,32.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32,8 L32,39" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,34.2 L32,39 L29.4,34.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="30" y="12" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   <foreignObject x="46.5" y="38" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
   </g>
@@ -343,8 +343,8 @@ Kokeen kaasutehtävissä tarvitaan kaksi tarkistusta ennen lukuja. **Lämpötila
   <g transform="translate(4,40)">
   <path d="M8,52 H56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="18" y="40" width="28" height="12" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
-  <path d="M32,8 L32,37" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
-  <path d="M34.6,32.2 L32,37 L29.4,32.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M32,8 L32,39" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M34.6,34.2 L32,39 L29.4,34.2" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="30" y="12" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{F}$</div></foreignObject>
   <foreignObject x="46.5" y="38" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
   </g>

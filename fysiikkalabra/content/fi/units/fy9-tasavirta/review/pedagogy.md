@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e7b838dcffcf14e9
+CONTENT-HASH: 9e0282f89e0876f0
+
+Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
 
 ## Blocking
-none
+None.
 
 ## Polish
-none
+None.
 
 ## Checked
-Delta 2026-12-23 (7ab19d66..f4a2cd24). Virhearvon palaute sopii virheeseen (R/l yhdestä pisteestä). Kuva T1 ja vaihtoteksti (E, R_s) yhtenäiset teorian kanssa, epsilonia ei jää. 162 W -lause ja vihjeen "lähdeteholla" ymmärrettäviä, myös fi-easyssä. Toinen delta (f4a2cd24..0b27a439): virhearvot 0,6114 ja 0,5203 molemmat samalla palautteella. Alueet eivät mene päällekkäin, ja 0,80 m:n pisteen virhe (0,528) saa taas palautteen. Aiempi Polish-huomio korjattu. Kolmas delta (10354317, tiivis tunnistuskaavio): E ja R_s (myös vaihtotekstissä). Kaikki kolme asettelua (350, 702 ja 1060 px): renderöidyt kaavanimiöt eivät mene päällekkäin. Tunnukset vastaavat jakson teoriaa, ja vaihtotekstit ovat ymmärrettäviä ("vieressä on kuva" sopii uuteen asetteluun). Teorian muu teksti ei muuttunut.
+- Battery circuit (piiri): one unbroken series circuit with E and R_s; same symbols in figure, theory, derivation and s2; no old emf or r symbols left.
+- s2 b: 1,387 h agrees in solution and rubric and gives 27,7 km.
+- Both change sets present (every added line survives); figures match figures.py.

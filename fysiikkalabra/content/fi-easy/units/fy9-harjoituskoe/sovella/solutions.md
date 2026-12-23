@@ -760,7 +760,7 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan, ennen kuin
 **Muunnokset:** Ei tarvita. Lämpötilan muutos on sama celsiusasteina ja kelvineinä.
 **Sijoitus:** $k = \dfrac{58{,}0\,{}^\circ\text{C} - 6{,}7\,{}^\circ\text{C}}{3{,}0\,\text{km} - 0\,\text{km}} = \dfrac{51{,}3\,{}^\circ\text{C}}{3{,}0\,\text{km}} = 17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}}$
 **Vastaus:** Lämpötila nousee noin $17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}}$. Tuloksessa on kolme merkitsevää numeroa, kuten lämpötiloissa.
-**Järkevyys:** Suomessa kallioperän lämpötila nousee yleensä noin $15$–$20$ astetta kilometriä kohti. Tulos on tällä välillä.
+**Järkevyys:** Suomessa kallioperän lämpötila nousee noin $12$–$16$ astetta kilometriä kohti (GTK). Tulos on hieman suurempi, mutta se on samaa suuruusluokkaa.
 
 ### c)
 **Annettu:** sovite $T = 17{,}11\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot z + 6{,}67\,{}^\circ\text{C}$, syvyys $z = 6{,}0\,\text{km}$
@@ -899,7 +899,7 @@ Suoraa ei pakoteta kulkemaan origon kautta, koska myös jousi itse värähtelee.
 
 ### c)
 **Annettu:** a-kohdan suora: kulmakerroin $1{,}578\,\tfrac{\text{s}^2}{\text{kg}}$, vakiotermi $b = 0{,}0324\,\text{s}^2$; jousen massa $61\,\text{g}$
-**Kysytty:** miksi suora ei kulje origon kautta ja kuinka suuri osa $m_\text{j}$ jousen massasta värähtelee punnuksen mukana
+**Kysytty:** miksi suora ei kulje origon kautta ja kuinka monta grammaa ($m_\text{j}$) jousen omasta massasta värähtelee punnuksen mukana
 **Periaate:** Punnuksen lisäksi myös jousi liikkuu. Jousen alapää liikkuu punnuksen mukana, ja yläpää on paikallaan. Jousen liike vaikuttaa siis samalla tavalla kuin jos osa jousen massasta olisi punnuksessa. Värähtelevä massa on $m + m_\text{j}$. Silloin $T^2 = \tfrac{4\pi^2}{k}(m + m_\text{j})$, ja suora leikkaa massa-akselin kohdassa $m = -m_\text{j}$.
 **Kuvaajan lukeminen:** Kun $T^2 = 0$, sovitteesta saadaan $0 = 1{,}578\,\tfrac{\text{s}^2}{\text{kg}} \cdot m + 0{,}0324\,\text{s}^2$. Siksi suora leikkaa massa-akselin kohdassa $m = -\tfrac{b}{\text{kulmakerroin}}$.
 **Kaava:** $T^2 = \dfrac{4\pi^2}{k}(m + m_\text{j}) = am + am_\text{j}$, joten $b = am_\text{j}$ ja $m_\text{j} = \dfrac{b}{a}$

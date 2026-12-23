@@ -439,7 +439,7 @@
       "Lue kaksi suoran pistettä kaukana toisistaan (ei mittauspisteitä) ja laske kulmakerroin. Muunna yksikkö: $1\\,\\text{pF} \\cdot \\text{mm} = 10^{-15}\\,\\text{F} \\cdot \\text{m}$. Levyn pinta-ala on $A = 0{,}0400\\,\\text{m}^2$. Vertaa tulosta taulukkoarvoon suhteellisena erona."
      ],
      "answer": {
-      "value": 8.844,
+      "value": 8.85,
       "unit": "pF/m",
       "tolerance": 0.03
      },
@@ -447,7 +447,7 @@
       {
        "key": "graph_read",
        "points": 1,
-       "detail": "Kulmakerroin luetaan kahdesta kaukana toisistaan olevasta suoran pisteestä, esimerkiksi $(0{,}20; 93)$ ja $(1{,}00; 376)$: $k \\approx 354\\,\\text{pF}\\cdot\\text{mm}$."
+       "detail": "Kulmakerroin luetaan kahdesta kaukana toisistaan olevasta suoran pisteestä, esimerkiksi $(0{,}40; 164)$ ja $(0{,}90; 341)$: $k \\approx 354\\,\\text{pF}\\cdot\\text{mm}$."
       },
       {
        "text": "Tulkitsee kulmakertoimen: mallin mukaan $k = \\varepsilon_0 A$, kun levyjen välissä on ilmaa ($\\varepsilon_\\text{r} \\approx 1{,}0$).",
@@ -462,12 +462,12 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$$\n\\begin{aligned}\n\\varepsilon_0 &= \\dfrac{354 \\cdot 10^{-12}\\,\\text{F} \\cdot 10^{-3}\\,\\text{m}}{0{,}0400\\,\\text{m}^2} \\\\\n&\\approx 8{,}84 \\cdot 10^{-12}\\,\\text{F/m}\n\\end{aligned}\n$$"
+       "detail": "$$\n\\begin{aligned}\n\\varepsilon_0 &= \\dfrac{354 \\cdot 10^{-12}\\,\\text{F} \\cdot 10^{-3}\\,\\text{m}}{0{,}0400\\,\\text{m}^2} \\\\\n&\\approx 8{,}85 \\cdot 10^{-12}\\,\\text{F/m}\n\\end{aligned}\n$$"
       },
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$\\varepsilon_0 \\approx (8{,}8 \\pm 0{,}3) \\cdot 10^{-12}\\,\\text{F/m}$ kahdella merkitsevällä numerolla, koska välikappaleiden paksuus on epävarma muutamia prosentteja; välitulos $8{,}84 \\cdot 10^{-12}\\,\\text{F/m}$ hyväksytään"
+       "detail": "$\\varepsilon_0 \\approx (8{,}9 \\pm 0{,}3) \\cdot 10^{-12}\\,\\text{F/m}$ kahdella merkitsevällä numerolla, koska välikappaleiden paksuus on epävarma muutamia prosentteja; välitulos $8{,}85 \\cdot 10^{-12}\\,\\text{F/m}$ hyväksytään, samoin $8{,}8$"
       }
      ]
     },
@@ -482,7 +482,7 @@
       "Lue $b$ suoralta tai laske se kahden suoran pisteen avulla: $b = C - kx$. Vertaa etäisyyksiä levyn sivuun $200\\,\\text{mm}$ ja mieti, missä kenttä lakkaa olemasta homogeeninen. Mieti myös pienintä etäisyyttä $1{,}0\\,\\text{mm}$: kuinka suuri osa siitä on välikappaleen paksuuden epävarmuus?"
      ],
      "answer": {
-      "value": 22.2,
+      "value": 22.4,
       "unit": "pF",
       "tolerance": 0.15
      },
@@ -500,7 +500,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Kahden suoran pisteen avulla $$\n\\begin{aligned}\nb &= 93\\,\\text{pF} \\\\\n&- 354\\,\\text{pF}\\cdot\\text{mm} \\cdot 0{,}20\\,\\tfrac{1}{\\text{mm}} \\\\\n&\\approx 22\\,\\text{pF}\n\\end{aligned}\n$$"
+       "detail": "Kahden suoran pisteen avulla $$\n\\begin{aligned}\nb &= 164\\,\\text{pF} \\\\\n&- 354\\,\\text{pF}\\cdot\\text{mm} \\cdot 0{,}40\\,\\tfrac{1}{\\text{mm}} \\\\\n&\\approx 22\\,\\text{pF}\n\\end{aligned}\n$$"
       },
       {
        "key": "assumptions",

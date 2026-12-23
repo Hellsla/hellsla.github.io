@@ -252,7 +252,7 @@
       ],
       "figure": "fy4-8/palkit-asteikko",
       "nimi": "Kelkan energiapalkit",
-      "kysymys": "Kuvassa kelkka laskee rinnettä alas levosta. Kuvasta näkee potentiaalienergian alussa ja liike-energian lopussa. Laske kitkan ja muiden voimien yhteenlaskettu työ $W$. Mekaaninen energia on liike-energian ja potentiaalienergian summa.",
+      "kysymys": "Kuvassa kelkka laskee rinnettä alas levosta. Kuvasta näkee potentiaalienergian alussa ja liike-energian lopussa. Laske muiden voimien kuin painon, esimerkiksi kitkan, yhteenlaskettu työ $W$. Mekaaninen energia on liike-energian ja potentiaalienergian summa.",
       "answer": -15.0,
       "unit": "J",
       "tolerance": 0.01,

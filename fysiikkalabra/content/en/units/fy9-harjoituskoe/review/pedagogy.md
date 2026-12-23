@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 105ade46f1a8d9f9
+CONTENT-HASH: a7412fceb2940ebe
+
+Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
 
 ## Blocking
-none
+None.
 
 ## Polish
-none
+None.
 
 ## Checked
-Delta 2026-12-23 (7ab19d66..f4a2cd24). s3:n yläsävelet 196 ja 327 Hz, ei vanhoja arvoja jaksossa. Englanninkielisessä diffissä ei ole muita muutoksia.
+- s9: the added request to extend the model to 6.0 km matches the graph, solution and rubric; the gradient reasonableness sentence fits the 17.1 result.
+- s10 c: task, solution and rubric all ask for grams of the spring's own mass (about 21 g).
+- Both change sets present (every added line survives); figures match figures.py.

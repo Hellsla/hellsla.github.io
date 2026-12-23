@@ -1506,7 +1506,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Suora ei kulje origon kautta. Selitä, mistä tämä johtuu, ja määritä kuvaajasta, kuinka suuri osa jousen omasta massasta värähtelee ikään kuin punnuksen mukana.",
+     "text": "Suora ei kulje origon kautta. Selitä, mistä tämä johtuu, ja määritä kuvaajasta, kuinka monta grammaa jousen omasta massasta värähtelee ikään kuin punnuksen mukana.",
      "answer": {
       "value": 20.5,
       "unit": "g",
