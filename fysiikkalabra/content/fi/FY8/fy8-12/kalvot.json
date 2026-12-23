@@ -81,7 +81,7 @@
        {"math": "I = I_0 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}", "main": true},
        {"symbols": [["$I_0$", "intensiteetti ilman estettä"], ["$I$", "intensiteetti esteen takana"], ["$d$", "esteen paksuus"]]},
        {"p": "Vain fotonisäteilylle; kapea säde. $I$:n tilalle käy nettopulssimäärä."},
-       {"p": "Kuvaaja: Cs-137, $662\\,\\text{keV}$."}
+       {"p": "Kuvaaja: Cs-137, $662\\,\\text{keV}$.", "f": false}
      ],
      "right": [{"fig": "kalvo/decay", "f": false}],
      "notes": "Sama voidaan kirjoittaa $I = I_0 e^{-\\mu d}$, missä $\\mu = \\tfrac{\\ln 2}{d_{1/2}}$. Nettopulssimäärä: taustasäteily vähennetty."},
@@ -140,7 +140,7 @@
        {"p": "**1.** Miksi paperiin pysähtyvä alfasäteily on vaarallista keuhkoissa?", "f": false},
        {"p": "Koko energia jää muutaman solun matkalle: ionisaatiot ovat tiheässä."},
        {"p": "**2.** Miksi ohut levy ei riitä gammasäteilyä vastaan?", "f": false},
-       {"p": "Gammafotoni vuorovaikuttaa harvoin: ohut levy vaimentaa vain pienen **osuuden**, eikä kantamaa ole."}
+       {"p": "Gammafotoni vuorovaikuttaa harvoin: ohut levy vaimentaa vain **osan** säteilystä, eikä kantamaa ole."}
      ],
      "right": [{"fig": "fy8-12/lapaisy", "f": false}],
      "notes": "Pyydä opiskelijoita vastaamaan ensin parille."}

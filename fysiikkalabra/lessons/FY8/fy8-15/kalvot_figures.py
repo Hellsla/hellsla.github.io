@@ -177,10 +177,10 @@ def mass_bars():
 def proton_mass():
     f = Fig("kal815-pm", 470, "Kaavakuva, ei mittakaavassa: neutroni ja protoni. Klikkauksella näkyy, että neutroni on "
             "ylemmällä massatasolla ja voi hajota protoniksi, ja että protonia kevyempää baryonia ei ole.", size=32)
-    f.tex(300, 24, r"\text{baryonin massa (ei mittakaavassa)}", "middle", MUTED, 28)
     f.circle(170, 420, 36, HOT, INK, 3); f.tex(170, 420, "p", "middle", WHITE, 36)
     f.circle(430, 420, 36, ALUMINIUM, INK, 3); f.tex(430, 420, "n", "middle", INK, 36)
     def nd():
+        f.tex(300, 24, r"\text{viivat: baryonin massa (ei mittakaavassa)}", "middle", MUTED, 28)
         f.line(300, 110, 560, 110, INK, 5); f.tex(430, 76, r"\text{neutroni}\ n", "middle")
         f.line(40, 240, 300, 240, HOT, 5); f.tex(170, 206, r"\text{protoni}\ p", "middle")
         f.arrow(350, 122, 270, 228, INK, 4, 18)

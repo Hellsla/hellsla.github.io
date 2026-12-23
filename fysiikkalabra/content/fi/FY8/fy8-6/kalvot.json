@@ -15,14 +15,14 @@
        {"answer": "**B.** $2{,}20\\,\\text{eV}$ riittää punaiseen (noin $2{,}0\\,\\text{eV}$) mutta ei siniseen fotoniin (noin $2{,}6\\,\\text{eV}$)."}
      ],
      "right": [{"fig": "kalvo/six", "f": false}],
-     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Suojavastukset on jätetty pois kuvasta. Molemmat ennusteet ennen kokeita."},
+     "notes": "Jokainen valitsee, perustelee ja kirjaa ennusteensa. Siirry seuraavaan ennusteeseen näppäimillä Shift + nuoli oikealle, jotta vastaus ei vielä paljastu; palaa tähän kokeiden jälkeen."},
 
     {"type": "ennusta", "id": "ennuste2", "title": "Punaisen LEDin jännitettä kasvatetaan. Miten virta muuttuu?", "box": "Ennusta",
      "left": [
        {"options": [{"fig": "fy8-6/opt-suora"}, {"fig": "fy8-6/opt-kynnys", "right": true}, {"fig": "fy8-6/opt-tasanne"}, {"fig": "fy8-6/opt-hidastuu"}], "crop": "0 0 362 300", "f": false},
        {"p": "**B:** virta on lähes nolla tiettyyn jännitteeseen asti ja kasvaa sitten jyrkästi."}
      ],
-     "notes": "Valinta ja perustelu parin kanssa ennen paljastusta."},
+     "notes": "Jokainen valitsee, perustelee ja kirjaa ennusteensa. Siirry kokeisiin näppäimillä Shift + nuoli oikealle; palaa tähän kokeiden jälkeen."},
 
     {"type": "kokeile", "id": "koe1", "title": "Sama jännite, kuusi LEDiä. Mitkä syttyvät?", "poster": "kalvo/six",
      "notes": "Aseta jännite $2{,}20\\,\\text{V}$ ja vaihda vain LEDiä. Mallin virrat: punainen ${n:koe1-R:3}\\,\\text{mA}$, oranssi ${n:koe1-O:3}\\,\\text{mA}$, keltainen ${n:koe1-Y:3}\\,\\text{mA}$, vihreä ${n:koe1-G:2}\\,\\text{mA}$, sininen ja violetti käytännössä nolla."},

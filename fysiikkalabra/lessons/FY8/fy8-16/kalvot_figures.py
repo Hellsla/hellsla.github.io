@@ -207,7 +207,7 @@ def expansion():
     svg = P.laajeneminen()
     assert svg.count('x="12" ') == 2
     f = Fig("kal816-seen", 340, "", size=24)
-    f.tex(330, 318, r"\text{siirtymät A:sta katsottuna}", "middle", COLD, 24, 420)
+    f.tex(330, 318, r"\text{nopeudet A:sta katsottuna}", "middle", COLD, 24, 420)
     note = f.svg()
     note = note[note.index("<foreignObject"):note.rindex("</svg>")]
     svg = svg.replace("</svg>", note + "</svg>")

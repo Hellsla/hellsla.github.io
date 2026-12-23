@@ -81,13 +81,13 @@ def circuit():
 
 
 def energy():
-    f = Fig("kal86-en", 420, "Kaavakuva: kaksi likimain yhtä korkeaa energiapylvästä, elektronin jännitteestä saama energia e U k ja LEDistä lähtevän fotonin energia h f.", size=36)
+    f = Fig("kal86-en", 420, "Kaavakuva: kaksi likimain yhtä korkeaa energiapylvästä; elektronin jännitteestä saama energia e U k on hieman pienempi kuin LEDistä lähtevän fotonin energia h f.", size=36)
     col = spectral(630)
     f.line(50, 350, 550, 350, INK, 4)
-    f.rect(90, 110, 110, 240, COLD, INK, 3)
-    f.rect(290, 118, 110, 232, col, INK, 3)
-    f.tex(145, 75, r"eU_\text{k}", "middle", COLD, 46)
-    f.tex(345, 83, "hf", "middle", col, 46)
+    f.rect(90, 121, 110, 229, COLD, INK, 3)
+    f.rect(290, 110, 110, 240, col, INK, 3)
+    f.tex(145, 86, r"eU_\text{k}", "middle", COLD, 46)
+    f.tex(345, 75, "hf", "middle", col, 46)
     f.tex(245, 230, r"\approx", "middle", INK, 52)
     f.tex(145, 390, r"\text{elektroni}", "middle")
     f.tex(345, 390, r"\text{fotoni}", "middle")

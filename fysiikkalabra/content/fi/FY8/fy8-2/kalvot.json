@@ -23,7 +23,7 @@
    "title": "Miksi Auringon valosta puuttuu värejä?",
    "left": [
     {
-     "p": "Auringon valon värikaistan poikki kulkee kapeita tummia viivoja. Kuvassa on vain vedyn viivoja.",
+     "p": "Auringon valon värikaistan poikki kulkee kapeita tummia viivoja. Kuvassa on niistä kolme.",
      "f": false
     },
     {
@@ -31,7 +31,7 @@
      "f": false
     },
     {
-     "p": "Osa viivoista on täsmälleen siellä, missä kuuma vetykaasu lähettää kirkasta valoa.",
+     "p": "Osa viivoista on täsmälleen siellä, missä kuuma vetykaasu lähettää kirkasta valoa. Kuvassa on vain näitä vedyn viivoja.",
      "f": "gas"
     }
    ],

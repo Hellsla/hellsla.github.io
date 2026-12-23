@@ -139,7 +139,7 @@
      "p": "Kun hiili palaa, massa pienenee vain noin **kymmenesmiljardisosan**."
     },
     {
-     "p": "Useimmissa ytimissä massavaje on noin $0{,}8\\,\\%$ atomin massasta, niin helium-4:llä kuin uraani-238:llakin."
+     "p": "Useimmissa ytimissä massavaje on noin $0{,}8$–$0{,}9\\,\\%$ atomin massasta; helium-4:llä ja uraani-238:lla noin $0{,}8\\,\\%$."
     }
    ],
    "notes": "Massan ja energian ekvivalenssi koskee kaikkia energian muutoksia; arjessa muutos on vain mittaamattoman pieni."
@@ -227,14 +227,14 @@
      "f": false
     },
     {
-     "p": "Lyijy-208: $E_\\text{B} = {n:Pb208-EB:5}\\,\\text{MeV}$",
+     "p": "Lyijy-208: $E_\\text{B} = {n:Pb208-EB:6}\\,\\text{MeV}$",
      "f": false
     },
     {
-     "math": "\\text{Ag:}\\ \\ \\tfrac{E_\\text{B}}{A} = \\tfrac{{n:Ag107-EB:4}\\,\\text{MeV}}{107} = {n:Ag107-EBA:4}\\,\\text{MeV}"
+     "math": "\\text{Ag:}\\ \\ \\tfrac{E_\\text{B}}{A} = \\tfrac{{n:Ag107-EB:4}\\,\\text{MeV}}{107} \\approx {n:Ag107-EBA:4}\\,\\text{MeV}"
     },
     {
-     "math": "\\text{Pb:}\\ \\ \\tfrac{E_\\text{B}}{A} = \\tfrac{{n:Pb208-EB:5}\\,\\text{MeV}}{208} = {n:Pb208-EBA:4}\\,\\text{MeV}"
+     "math": "\\text{Pb:}\\ \\ \\tfrac{E_\\text{B}}{A} = \\tfrac{{n:Pb208-EB:6}\\,\\text{MeV}}{208} \\approx {n:Pb208-EBA:4}\\,\\text{MeV}"
     },
     {
      "p": "**Hopea**, vaikka lyijyn koko sidosenergia on suurempi: lyijyssä on enemmän nukleoneja."

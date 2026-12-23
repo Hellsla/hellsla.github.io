@@ -71,7 +71,7 @@
     {"type": "pohdi", "id": "punainen", "title": "Onko punasiirtynyt galaksi väriltään punainen?",
      "left": [
        {"p": "Galaksin punasiirtymä on $z = 0{,}050$. Kumpi viiva siirtyy enemmän nanometreinä, sinivihreä vai punainen?", "f": false},
-       {"p": "**Punainen**: siirtymä on sama osuus viivan omasta aallonpituudesta, $\\Delta\\lambda = z\\,\\lambda_0$.", "f": "d"},
+       {"p": "**Punainen viiva**: siirtymä on sama osuus viivan omasta aallonpituudesta, $\\Delta\\lambda = z\\,\\lambda_0$.", "f": "d"},
        {"p": "Punasiirtymä tarkoittaa viivojen siirtymää, ei galaksin väriä."}
      ],
      "right": [{"fig": "kalvo/two-lines", "f": false}]},
@@ -108,7 +108,7 @@
 
     {"type": "pohdi", "id": "taustasateily", "title": "Miksi taustasäteily on nyt mikroaaltoja?",
      "left": [
-       {"p": "Noin $380\\,000$ vuoden kuluttua vapaat elektronit sitoutuivat vetyatomeihin, joten säteily ei enää juuri sironnut niistä. Kaasun lämpötila oli noin $3000\\,\\text{K}$.", "f": false},
+       {"p": "Noin $380\\,000$ vuoden kuluttua elektronit ja protonit muodostivat vetyatomeja. Säteily ei enää juuri sironnut vapaista elektroneista, koska niitä oli vähän. Kaasun lämpötila oli noin $3000\\,\\text{K}$.", "f": false},
        {"p": "Nyt säteilyä tulee joka suunnasta lähes tasaisesti, mikroaaltoina.", "f": false},
        {"p": "**Laajeneminen** on venyttänyt aallonpituudet noin $1100$-kertaisiksi.", "f": "s"},
        {"p": "Spektri vastaa nyt kappaletta, jonka lämpötila on $2{,}725\\,\\text{K}$: **kosminen taustasäteily**.", "f": "s"}
