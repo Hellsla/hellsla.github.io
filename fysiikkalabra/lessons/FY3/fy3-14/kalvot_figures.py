@@ -39,7 +39,9 @@ def title():
     """The page's opening illustration cut to the glass and the ice tray."""
     spec = importlib.util.spec_from_file_location("fy314_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
-    return crop(page.hero(), 395, 50, 665, 515)
+    svg, n = re.subn(r'<rect x="0" y="0" width="1200" height="(?:600|430)" fill="(?:#[0-9a-f]{6}|url\(#fy314h-wall\))"[^>]*/>', "", page.hero())
+    assert n == 2    # the two wall surfaces behind the glass (teacher B 825)
+    return crop(svg, 395, 50, 665, 515)
 
 
 def _opt(fid, temp, ice):
