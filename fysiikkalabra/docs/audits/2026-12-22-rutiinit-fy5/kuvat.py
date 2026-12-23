@@ -54,11 +54,57 @@ def string_mode(nn):
     return f.svg()
 
 
+def satellite_pic():
+    """Earth, a circular orbit and a satellite, with R and h marked; no formula (fy5-6 helpers)."""
+    m = module("fy5-6")
+    f = m.Fig("rutiini-satelliitti", 360, "Kuvaaja")
+    cx, cy, R, ro = 200, 182, 80, 150
+    f.add(f'<circle cx="{cx}" cy="{cy}" r="{ro}" fill="none" stroke="{m.MUTED}" stroke-width="2" stroke-dasharray="7 6"/>')
+    m.earth_disc(f, "rutiini-e", cx, cy, R)
+    f.circle(cx, cy, 3.5, m.INK)
+    f.arrow(cx, cy, cx + R - 1, cy, m.INK, 2, 10)
+    f.tex(cx + R / 2, cy - 14, "R", "middle")
+    m.satellite(f, cx + ro, cy)
+    a = math.radians(-45)
+    x0, y0 = cx + R * math.cos(a), cy + R * math.sin(a)
+    x1, y1 = cx + ro * math.cos(a), cy + ro * math.sin(a)
+    f.arrow((x0 + x1) / 2, (y0 + y1) / 2, x0 + 1, y0 - 1, m.INK, 2, 10)
+    f.arrow((x0 + x1) / 2, (y0 + y1) / 2, x1 - 1, y1 + 1, m.INK, 2, 10)
+    f.tex((x0 + x1) / 2 + 18, (y0 + y1) / 2 + 12, "h", "middle")
+    return f.svg()
+
+
+def spring_pic():
+    """A block on a frictionless track at the end of a spring (fy5-9's row drawing), labels m and k only."""
+    m = module("fy5-9")
+    f = m.Fig("rutiini-jousi", 130, "Kuvaaja")
+    f.defs_add(f'<linearGradient id="fy59-wood" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{m.SAND_DARK}"/><stop offset="1" stop-color="{m.SAND}"/></linearGradient>')
+    m.spring_row(f, 90, 360, 360, 1)
+    f.tex(190, 46, "k", "middle")
+    f.tex(360, 30, "m", "middle")
+    return f.svg()
+
+
+def pendulum_pic():
+    """A pendulum: support, string of length l, bob; no forces."""
+    m = module("fy5-9")
+    f = m.Fig("rutiini-heiluri", 220, "Kuvaaja")
+    px, py, L, al = 260, 36, 140, math.radians(22)
+    f.rect(px - 60, py - 14, 120, 14, m.IRON, m.INK, 2)
+    f.line(px, py, px, py + L + 30, m.MUTED, 1.5, "6 5")
+    bx, by = px + L * math.sin(al), py + L * math.cos(al)
+    f.line(px, py, bx, by, m.INK, 2.5)
+    f.circle(bx, by, 18, m.SAND_DARK, m.INK, 2.5)
+    f.tex((px + bx) / 2 + 22, (py + by) / 2, "l", "middle")
+    return f.svg()
+
+
 # the words in these lesson figures are left out: the pictures are shared by all languages (the generator has one `kuva` per variant)
 NO_WORDS = {"nyppyla-huippu": ["nyppylän huippu"], "nyppyla-notko": ["notkon pohja"], "lankku": ["lankku"],
             "kaiku": ["geeli", "rasva", "lihas", "luu", "pulssi", "kaiut"]}
 # name: (svg, crop box as shares of the drawing (left, top, right, bottom))
-PICS = {"lankku": (lambda: figure("fy5-2", "lankku"), (0, 0, 1, 1)),
+PICS = {"satelliitti": (satellite_pic, (0, 0, 1, 1)), "jousi": (spring_pic, (0, 0, 0.74, 1)), "heiluri": (pendulum_pic, (0, 0, 1, 1)),
+        "lankku": (lambda: figure("fy5-2", "lankku"), (0, 0, 1, 1)),
         "nyppyla-huippu": (lambda: figure("fy5-4", "nyppyla"), (0, 0, 0.495, 0.37)),
         "nyppyla-notko": (lambda: figure("fy5-4", "nyppyla"), (0.505, 0, 1, 0.37)),
         "kuvaaja": (lambda: graph(4.0, 0.80), (0, 0, 1, 1)),
