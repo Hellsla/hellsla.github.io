@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ba09d8013b6d4db9
+CONTENT-HASH: 4b9aaf58505d0439
 
 ## Blocking
 - none
@@ -8,6 +8,7 @@ CONTENT-HASH: ba09d8013b6d4db9
 - none
 
 ## Checked
-- The only change: the Periaate of the rod task now writes $|q|vB$ instead of $evB$, matching the Kaava step and the lesson; $e$ no longer means both charge and voltage.
-- The chain from the two forces to $e = vBl$ is still followable; values and answer unchanged.
-- Capture of the opened solution: readable, nothing clipped.
+- Delta: common-mistake feedback added to 11 numeric tasks (solutions.md wording is teacher-approved).
+- Each trigger value matches a realistic error: side length as area (42), one turn only (0.0075, 3.75), N forgotten (54, 18), inverted ratio (0.36), a single area (16, 64), voltage given as current (0.6), km/h unconverted (15.24), one flux instead of the reversal (100), rectangular pulse (0.12).
+- Each message names the error and points to the repair without stating the answer.
+- No trigger value falls within the accepted tolerance of its correct answer.
