@@ -219,7 +219,7 @@ The ratio $P/v^3$ stays between $1.24$ and $1.27$, that is, it varies only by ab
 
 The random scatter of the points explains the small variation, and the ratio neither grows nor decreases with the speed, so the model $P = k v^3$ fits the data.
 
-Doubling supports the result: from $4\,\text{m/s}$ to $8\,\text{m/s}$ the power grows by a factor of $650 : 80 \approx 8.1$, and $2^3 = 8$.
+Checking a doubling of the speed also supports the result: from $4\,\text{m/s}$ to $8\,\text{m/s}$ the power grows by a factor of $650 : 80 \approx 8.1$, and $2^3 = 8$.
 
 The prediction of the model at $13\,\text{m/s}$ is $$\begin{aligned} &1.252 \cdot 13^3\,\text{kW} \\ &\approx 2750\,\text{kW} \\ &= 2.8\,\text{MW} \end{aligned}$$, which is greater than the rated power $2.0\,\text{MW}$.
 

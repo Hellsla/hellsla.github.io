@@ -31,14 +31,14 @@ a 0
 **Reasonableness:** If B pulled more weakly, the rope would start to move to the left. A tug of war is won by the team that gets a larger friction force from the ground on its feet, not by the team that pulls the rope harder: the rope pulls both teams with an equally large force.
 
 ## fy4-3-L1-03
-**Given:** force of the skater on the board $F_{\text{SB}} = 90\,\text{N}$ towards the board
-**Find:** the force of the board on the skater $F_{\text{BS}}$ in $\text{N}$
-**Principle:** Newton's third law: the skater and the board interact, so the board acts on the skater with an equally large but oppositely directed force. The law holds regardless of whether either of them moves.
-**Force diagram:** Choose the skater as the object and draw the skater as a rectangle; the positive direction is away from the board.
+**Given:** force of the skater on the board $F_{\text{SB}} = 90\,\text{N}$ towards the boards
+**Find:** the force of the boards on the skater $F_{\text{BS}}$ in $\text{N}$
+**Principle:** Newton's third law: the skater and the boards interact, so the boards act on the skater with an equally large but oppositely directed force. The law holds regardless of whether either of them moves.
+**Force diagram:** Choose the skater as the object and draw the skater as a rectangle; the positive direction is away from the boards.
 
-The skater's weight acts down, the normal force of the ice up and the force of the board $\overline{F}_{\text{BS}}$ away from the board, ending at the skater's side.
+The skater's weight acts down, the normal force of the ice up and the force of the boards $\overline{F}_{\text{BS}}$ away from the boards, ending at the skater's side.
 
-The skater's own force on the board $\overline{F}_{\text{SB}}$ acts on the board, so it does not belong in the skater's diagram but is the reaction force of the force asked for.
+The skater's own force on the boards $\overline{F}_{\text{SB}}$ acts on the boards, so it does not belong in the skater's diagram but is the reaction force of the force asked for.
 ```voimakuvio
 pinta 0
 G 590
@@ -49,8 +49,8 @@ a oikea
 **Formula:** $\overline{F}_{\text{BS}} = -\overline{F}_{\text{SB}}$, so in magnitudes $F_{\text{BS}} = F_{\text{SB}}$
 **Conversions:** The force is in newtons, so no conversions are needed.
 **Substitution:** $F_{\text{BS}} = F_{\text{SB}} = 90\,\text{N}$
-**Answer:** $90\,\text{N}$ on the skater, directed away from the board, two significant figures like the force $90\,\text{N}$.
-**Reasonableness:** The skater starts to glide away from the board, so a force away from the board has acted on the skater. Its cause is the board. The board does not move, because it is fixed to the ice and the structures of the rink, which act on it with their own forces.
+**Answer:** $90\,\text{N}$ on the skater, directed away from the boards, two significant figures like the force $90\,\text{N}$.
+**Reasonableness:** The skater starts to glide away from the boards, so a force away from the boards has acted on the skater. Its source is the boards. The boards do not move, because they are fixed to the ice and the structures of the rink, which act on them with their own forces.
 
 ## fy4-3-L1-04
 **Given:** force of the road on the tyres forwards $F = 620\,\text{N}$, air resistance $F_\text{d} = 380\,\text{N}$, the velocity is constant and the road is straight

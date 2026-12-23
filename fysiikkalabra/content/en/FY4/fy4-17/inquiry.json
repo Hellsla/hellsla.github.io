@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "The buoyant force is included in the free-body diagram and the equation of motion: the simulation shows that the buoyant force is the weight of the displaced liquid and depends on the displaced volume, not on the substance of the body, that for a floating body $F_\\text{buoyancy} = G$ and the volume under water is given by the ratio of the densities, and that completely under water the buoyant force does not depend on the depth.",
+  "contribution": "The buoyant force is included in the free-body diagram and the equation of motion: the simulation shows that the buoyant force is the weight of the displaced liquid and depends on the displaced volume, not on the substance of the body, that for a floating body $F_\\text{buoyancy} = G$ and the fraction of the volume under water is given by the ratio of the densities, and that completely under water the buoyant force does not depend on the depth.",
   "learn": [
     "explain why a body sinks, rises or floats by comparing the buoyant force and the weight.",
     "draw the free-body diagram of a body in a liquid when the buoyant force is one of the forces.",
@@ -290,7 +290,7 @@
         "prompt": "Compare the buoyant force and the weight of the cubes that have settled to float, and the fraction under water, with the density. What do you notice?",
         "choices": [
           {
-            "text": "For a floating cube the buoyant force equals the weight, and the volume under water is given by the ratio of the densities.",
+            "text": "For a floating cube the buoyant force equals the weight, and the fraction of the volume under water is given by the ratio of the densities.",
             "correct": true,
             "feedback": "Correct. For pine the buoyant force and the weight are both $4.41\\,\\text{N}$ and the fraction is $45.0\\,\\%$, since $\\dfrac{450}{1000} = 0.45$. For ice the fraction is $91.7\\,\\%$. Aluminium does not float: its buoyant force $9.81\\,\\text{N}$ remains below the weight $26.5\\,\\text{N}$, and it lies completely under water on the bottom."
           },

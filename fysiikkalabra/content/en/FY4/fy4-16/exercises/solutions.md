@@ -29,7 +29,7 @@ a ylös
 **Conversions:** $2.10\,\text{kN} = 2.10\cdot 1000\,\text{N} = 2100\,\text{N}$; the result is changed back into kilonewtons at the end.
 **Substitution:** $\Sigma F = 2100\,\text{N} - 90.0\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 2100\,\text{N} - 882.9\,\text{N} = 1217.1\,\text{N} \approx 1.22\,\text{kN}$
 **Answer:** $1.22\,\text{kN}$ upwards, three significant figures like the mass $90.0\,\text{kg}$ and the air resistance $2.10\,\text{kN}$.
-**Reasonableness:** The air resistance is about $2.4$ times the weight $883\,\text{N}$, so about $1.4$ weights are left upwards, about $1.2\,\text{kN}$. The net force points up although the skydiver moves down, so the skydiver slows down.
+**Reasonableness:** The air resistance is about $2.4$ times the weight $883\,\text{N}$, so a net upward force of about $1.4$ times the weight is left, about $1.2\,\text{kN}$. The net force points up although the skydiver moves down, so the skydiver slows down.
 
 ## fy4-16-L1-03
 **Given:** height difference $h = 3.20\,\text{m}$, initial speed $v_1 = 0$, friction and air resistance are ignored; $g = 9.81\,\text{m/s}^2$

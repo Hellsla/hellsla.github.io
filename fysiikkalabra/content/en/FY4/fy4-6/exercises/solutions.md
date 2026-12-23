@@ -481,5 +481,5 @@ akselit 0
 **Conversions:** $N = mg = 0.80\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 7.85\,\text{N}$. The axes of the graph are in newtons, so no other conversion is needed.
 **Substitution:** $a = \dfrac{1.68\,\text{N}}{0.80\,\text{kg}} = 2.10\,\text{m/s}^2$
 **Answer:** $2.1\,\text{m/s}^2$ against the motion, two significant figures, because the line is drawn by hand and the points have been measured to two figures.
-**Reasonableness:** The measurement points $(5\,\text{N};\,1.1\,\text{N})$ and $(10\,\text{N};\,2.1\,\text{N})$ lie on either side, and $1.68\,\text{N}$ is between their friction forces. The deceleration is smaller than $g$, because the friction force is much smaller than the weight.
+**Reasonableness:** The measurement points $(5\,\text{N};\,1.1\,\text{N})$ and $(10\,\text{N};\,2.1\,\text{N})$ lie on either side of the point read from the line: $1.68\,\text{N}$ is between their friction forces. The deceleration is smaller than $g$, because the friction force is much smaller than the weight.
 

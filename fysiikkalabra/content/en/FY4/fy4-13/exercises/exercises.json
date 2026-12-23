@@ -59,7 +59,7 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "$T$ is equal to $G_2$, because the string supports the hanging mass with its full weight",
+          "text": "$T$ is equal to $G_2$, because the string supports the hanging mass with a force equal to its full weight",
           "feedback": "That would be true only if the mass were at rest or moving at a constant speed. Now the mass accelerates downward, so its net force is not zero and $T$ is smaller than the weight."
         },
         {

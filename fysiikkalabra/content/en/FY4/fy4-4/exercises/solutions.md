@@ -172,7 +172,7 @@ a vasen
 **Conversions:** The quantities are in SI units, so no conversions are needed.
 **Substitution:** $\Delta t = \dfrac{30\,\text{kg}\cdot(4.0\,\text{m/s} - 0)}{18\,\text{N}} = \dfrac{120\,\text{kg}\cdot\text{m/s}}{18\,\text{N}} = 6.67\,\text{s}$
 **Answer:** $6.7\,\text{s}$, two significant figures like the data $4.0\,\text{m/s}$, $18\,\text{N}$ and $30\,\text{kg}$.
-**Reasonableness:** The deceleration is $18\,\text{N} : 30\,\text{kg} = 0.60\,\text{m/s}^2$, so the speed decreases by $0.6\,\text{m/s}$ every second, and $4.0\,\text{m/s}$ takes about seven seconds. The sled keeps moving forward the whole time even though the net force points backward: it just slows down.
+**Reasonableness:** The deceleration is $18\,\text{N} : 30\,\text{kg} = 0.60\,\text{m/s}^2$, so the speed decreases by $0.6\,\text{m/s}$ every second, and losing $4.0\,\text{m/s}$ takes about seven seconds. The sled keeps moving forward the whole time even though the net force points backward: it just slows down.
 
 ## fy4-4-L1-06
 **Find:** in which direction the net force $\Sigma\overline{F}$ acting on the elevator points when the elevator rises and slows down

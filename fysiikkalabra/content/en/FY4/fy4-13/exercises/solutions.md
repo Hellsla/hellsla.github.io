@@ -282,8 +282,8 @@ a alas
 **Reasonableness:** The acceleration is smaller than $g = 9.81\,\text{m/s}^2$, because the lighter body slows down the heavier one. The tension $T = m_1 (g + a) = 0.30\,\text{kg} \cdot 13.73\,\text{m/s}^2 = 4.12\,\text{N}$ gives the heavier body $m_2 g - T = 6.87\,\text{N} - 4.12\,\text{N} = 2.75\,\text{N} = m_2 a$.
 
 ## fy4-13-L1-08
-**Find:** which forces act on the cart in the direction of the table when the hanging mass descends on the string.
-**Principle:** The free-body diagram of a body includes only the forces that act on that very body. Every force arises from an interaction: in the direction of the table only the string touches the cart. The weight of the cart and the normal force from the table are vertical.
+**Find:** which forces act on the cart along the table when the hanging mass descends on the string.
+**Principle:** The free-body diagram of a body includes only the forces that act on that very body. Every force arises from an interaction: along the table only the string touches the cart. The weight of the cart and the normal force from the table are vertical.
 **Model answer:** The weight of the hanging mass is the force of the Earth on the hanging mass, and it belongs in the free-body diagram of the hanging mass.
 
 The string transmits the effect of the hanging mass to the cart as the tension $T$, and that is the only force on the cart along the table. The equation of motion of the cart along the table is therefore $T = m_1 a$.
@@ -306,7 +306,7 @@ Because the hanging mass accelerates downward, the tension is smaller than the w
 ## fy4-13-L2-06
 **Given:** mass of the cart $m_1 = 1.20\,\text{kg}$; from the measurement in which the hanging mass is $m_2 = 0.50\,\text{kg}$, the acceleration $a = 2.84\,\text{m/s}^2$ (example data); $g = 9.81\,\text{m/s}^2$; friction is neglected, the string and the pulley are light
 **Find:** the tension $T$ in the string in $\text{N}$
-**Principle:** In the direction of the table only the string acts on the cart, so its equation of motion gives $T$ directly from the measured acceleration. As a check, $T$ is calculated from the same measurement using the equation of motion of the hanging mass, where $T$ is opposite in direction to the weight.
+**Principle:** Along the table only the string acts on the cart, so its equation of motion gives $T$ directly from the measured acceleration. As a check, $T$ is calculated from the same measurement using the equation of motion of the hanging mass, where $T$ is opposite in direction to the weight.
 **Reading the graph:** The row $m_2 = 0.50\,\text{kg}$ of the table gives $a = 2.84\,\text{m/s}^2$. The acceleration grows as the hanging mass grows, but not in direct proportion: the mass becomes five times as large ($0.10\,\text{kg} \to 0.50\,\text{kg}$), but the acceleration becomes only four times as large ($0.74 \to 2.84\,\text{m/s}^2$).
 **Free-body diagram:** The cart as a rectangle, positive direction along the string: $\overline{G}_1$ and $\overline{N}$ cancel, and in the horizontal direction only $\overline{T}_1$ acts. The hanging mass as a rectangle, positive direction down: $\overline{G}_2$ down and $\overline{T}_2$ up.
 ```voimakuvio

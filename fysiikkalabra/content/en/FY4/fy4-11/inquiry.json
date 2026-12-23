@@ -363,7 +363,7 @@
           },
           {
             "text": "The braking distance stays the same, because the speed is the same.",
-            "feedback": "The same speed removed with a smaller deceleration goes more slowly, so the car travels a longer distance. In the model values $27.4\\,\\text{m}$ changes to $165\\,\\text{m}$."
+            "feedback": "With a smaller deceleration it takes longer to remove the same speed, so the car travels a longer distance. In the model values $27.4\\,\\text{m}$ changes to $165\\,\\text{m}$."
           }
         ]
       }

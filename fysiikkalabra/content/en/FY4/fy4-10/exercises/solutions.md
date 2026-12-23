@@ -139,7 +139,7 @@ Gravity acts on both the astronaut and the tool, but they are in the same free f
 
 The total momentum relative to the station is conserved, and it is zero at first: the throw is an explosion. The astronaut gets a momentum as large as the tool's, in the opposite direction, that is, towards the station.
 
-(2) After the throw, no forces other than gravity act on the astronaut, and it is the same free fall as the station's, so the astronaut moves at a constant velocity.
+(2) After the throw, no forces other than gravity act on the astronaut, and gravity only keeps the astronaut in the same free fall as the station, so the astronaut moves at a constant velocity.
 **Formula:** $p_\text{before} = p_\text{after}$, where $p = mv$ and $p_\text{before} = 0$, so $0 = M v_\text{a}' + m v_\text{t}'$, where $v_\text{t}' = -4.0\,\text{m/s}$, so $v_\text{a}' = -\dfrac{m v_\text{t}'}{M}$; in uniform motion $v = \dfrac{s}{t}$, so $t = \dfrac{s}{v_\text{a}'}$
 **Conversions:** The masses are in kilograms, the distance in metres and the velocity in $\text{m/s}$, so no conversions are needed.
 **Substitution:** $v_\text{a}' = -\dfrac{3.0\,\text{kg} \cdot (-4.0\,\text{m/s})}{120\,\text{kg}} = 0.10\,\text{m/s}$ and $t = \dfrac{12.0\,\text{m}}{0.10\,\text{m/s}} = 120\,\text{s}$
