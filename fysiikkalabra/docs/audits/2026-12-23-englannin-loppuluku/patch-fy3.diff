@@ -1,0 +1,594 @@
+diff --git a/fysiikkalabra/content/en/FY3/fy3-10/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-10/exercises/exercises.json
+index 954977beb..f4d724ad6 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-10/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-10/exercises/exercises.json
+@@ -260,7 +260,7 @@
+         },
+         {
+           "text": "Series A, because its pressure falls more slowly as the volume increases, so the gas is warmer.",
+-          "feedback": "Wrong: in both series the product $pV$ stays constant, so the pressure decreases in the same way as the volume increases, in inverse proportion. How fast the pressure decreases does not tell the temperature."
++          "feedback": "Wrong: in both series the product $pV$ stays constant, so as the volume increases, the pressure decreases in the same way in both series, in inverse proportion. How fast the pressure decreases does not tell the temperature."
+         },
+         {
+           "text": "It cannot be deduced, because the volumes of the series are different and the pressure decreases in both.",
+@@ -403,7 +403,7 @@
+     {
+       "id": "fy3-10-L3-01",
+       "level": 3,
+-      "text": "At rest, a person breathes into the lungs with one inhalation air that takes up a volume of $0.55\\,\\textsf{l}$ at a temperature of $37\\,{}^\\circ\\text{C}$. The pressure of the air in the lungs is $101\\,\\text{kPa}$.\n\nHow many molecules are in one breath? The Avogadro constant is $6.022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ and $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Give the answer in the form $a \\cdot 10^{22}$. Justify why the calculation does not need information about which gases the air consists of.",
++      "text": "At rest, a person draws into the lungs, in one breath, air that takes up a volume of $0.55\\,\\textsf{l}$ at a temperature of $37\\,{}^\\circ\\text{C}$. The pressure of the air in the lungs is $101\\,\\text{kPa}$.\n\nHow many molecules are in one breath? The Avogadro constant is $6.022 \\cdot 10^{23}\\,\\tfrac{1}{\\text{mol}}$ and $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Give the answer in the form $a \\cdot 10^{22}$. Justify why the calculation does not need information about which gases the air consists of.",
+       "answer": 1.3,
+       "unit": "· 10²²",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/en/FY3/fy3-10/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-10/exercises/solutions.md
+index dbdf932ad..bfa758ce9 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-10/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-10/exercises/solutions.md
+@@ -85,7 +85,7 @@ The equation of state does not contain the type of gas, so the type is identifie
+ **Formula:** $$\begin{aligned} p_1V_1 &= nRT_1 \\ p_2V_2 &= nRT_2 \\ \dfrac{p_2V_2}{p_1V_1} &= \dfrac{T_2}{T_1} \\ T_2 &= T_1 \cdot \dfrac{p_2V_2}{p_1V_1} \\ \theta_2 &= T_2 - 273.15\,\text{K} \end{aligned}$$
+ **Conversions:** $T_1 = (30 + 273.15)\,\text{K} = 303.15\,\text{K}$. The pressures and volumes appear as ratios, so they cancel when they are in the same units: $4.60\,\text{MPa} = 4600\,\text{kPa}$ and the litres stay as litres.
+ **Substitution:** $T_2 = 303.15\,\text{K} \cdot \dfrac{4600\,\text{kPa} \cdot 0.0300\,\textsf{l}}{101\,\text{kPa} \cdot 0.500\,\textsf{l}} = 828.4\,\text{K}$. $\theta_2 = 828.4 - 273.15 = 555.3\,{}^\circ\text{C}$
+-**Answer:** $555\,{}^\circ\text{C}$, three significant figures. All the data ($0.500\,\textsf{l}$, $101\,\text{kPa}$, $0.0300\,\textsf{l}$, $4.60\,\text{MPa}$ and $303\,\text{K}$ from the whole degrees $30\,{}^\circ\text{C}$) have three digits, and subtracting $273.15\,\text{K}$ from the temperature $828\,\text{K}$ keeps the units. The fuel ignites, because $555\,{}^\circ\text{C}$ is clearly above $250\,{}^\circ\text{C}$.
++**Answer:** $555\,{}^\circ\text{C}$, three significant figures. All the data ($0.500\,\textsf{l}$, $101\,\text{kPa}$, $0.0300\,\textsf{l}$, $4.60\,\text{MPa}$ and $303\,\text{K}$ from the whole degrees $30\,{}^\circ\text{C}$) have three digits, and subtracting $273.15\,\text{K}$ from the temperature $828\,\text{K}$ keeps the precision to the ones place. The fuel ignites, because $555\,{}^\circ\text{C}$ is clearly above $250\,{}^\circ\text{C}$.
+ **Reasonableness:** The volume is about $17$ times smaller and the pressure about $46$ times greater ($0.500/0.0300 \approx 16.7$ and $4600/101 \approx 45.5$), so the product $pV$ and with it the temperature in kelvins grow by a factor of about $45.5 / 16.7 \approx 2.73$: $303\,\text{K} \cdot 2.73 \approx 828\,\text{K}$.
+ 
+ The result agrees, and the temperature rises when a gas is compressed, so a diesel engine does not need a spark plug.
+@@ -202,7 +202,7 @@ The rise in pressure $300 \to 305\,\text{kPa}$ does not alone show a leak, becau
+ **Principle:** The pressure and the amount of substance are constant, so the equation of state gives $V = \dfrac{nR}{p}\,T$. The volume is directly proportional to the temperature in kelvins, and the slope of the line in the $(T, V)$ graph is $\dfrac{nR}{p}$.
+ **Reading the graph:** Plot the points and draw a line that passes between them. The least-squares line is $V = 0.408\,\tfrac{\text{cm}^3}{\text{K}} \cdot T + 1.1\,\text{cm}^3$, and your own line can be compared with it.
+ 
+-Read two points far apart from the line: the values of the line are $(280\,\text{K};\ 115.4\,\text{cm}^3)$ and $(360\,\text{K};\ 148.0\,\text{cm}^3)$, not the table values $115.0\,\text{cm}^3$ and $147.6\,\text{cm}^3$. The slope is $k = \dfrac{(148.0 - 115.4)\,\text{cm}^3}{(360 - 280)\,\text{K}} = 0.4075\,\tfrac{\text{cm}^3}{\text{K}}$.
++Read from the line two points that are far apart: the values of the line are $(280\,\text{K};\ 115.4\,\text{cm}^3)$ and $(360\,\text{K};\ 148.0\,\text{cm}^3)$, not the table values $115.0\,\text{cm}^3$ and $147.6\,\text{cm}^3$. The slope is $k = \dfrac{(148.0 - 115.4)\,\text{cm}^3}{(360 - 280)\,\text{K}} = 0.4075\,\tfrac{\text{cm}^3}{\text{K}}$.
+ 
+ The constant term of the line, $1.1\,\text{cm}^3$, is small compared with the volumes $115$–$148\,\text{cm}^3$, so the line passes almost through the origin.
+ **Formula:** $$\begin{aligned} pV &= nRT \\ V &= \dfrac{nR}{p}\,T \\ k &= \dfrac{nR}{p} \\ n &= \dfrac{kp}{R} \end{aligned}$$
+diff --git a/fysiikkalabra/content/en/FY3/fy3-10/lesson.md b/fysiikkalabra/content/en/FY3/fy3-10/lesson.md
+index 43a638a94..1697f6ede 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-10/lesson.md
++++ b/fysiikkalabra/content/en/FY3/fy3-10/lesson.md
+@@ -168,7 +168,7 @@ m &= nM \\
+ ```
+ The balloon contains $0.21\,\text{mol}$ of helium, and its mass is $0.83\,\text{g}$.
+ 
+-The amount of substance is limited by the volume $5.0\,\textsf{l}$, and the mass by the molar mass $4.0\,\text{g/mol}$ as well, each with two digits, so the results are given with two significant figures.
++The precision of the amount of substance is limited by the volume $5.0\,\textsf{l}$, and the mass by the molar mass $4.0\,\text{g/mol}$ as well, each with two digits, so the results are given with two significant figures.
+ 
+ The pressure $101\,\text{kPa}$ and the temperature $293\,\text{K}$ have three digits and do not limit the result.
+ 
+diff --git a/fysiikkalabra/content/en/FY3/fy3-11/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-11/exercises/exercises.json
+index 8cddac456..e65727387 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-11/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-11/exercises/exercises.json
+@@ -148,7 +148,7 @@
+     {
+       "id": "fy3-11-L2-03",
+       "level": 2,
+-      "text": "In a physics lesson there is air in a cylinder closed by a lightly moving piston. The air is heated, and a quantity of heat of $700.0\\,\\text{J}$ is transferred to it. The air expands so that its pressure stays at $125\\,\\text{kPa}$ and its volume grows by $1.60\\,\\textsf{l}$.\n\nBy how much does the internal energy of the air change? Use the first law $\\Delta U = Q + W$, where $W$ is the work done on the air. Give the answer with its sign.",
++      "text": "In a physics lesson there is air in a cylinder closed by a freely moving piston. The air is heated, and a quantity of heat of $700.0\\,\\text{J}$ is transferred to it. The air expands so that its pressure stays at $125\\,\\text{kPa}$ and its volume grows by $1.60\\,\\textsf{l}$.\n\nBy how much does the internal energy of the air change? Use the first law $\\Delta U = Q + W$, where $W$ is the work done on the air. Give the answer with its sign.",
+       "answer": 500,
+       "unit": "J",
+       "tolerance": 0.02
+@@ -426,7 +426,7 @@
+     {
+       "id": "fy3-11-L3-05",
+       "level": 3,
+-      "text": "In a vertical cylinder there is air closed by a lightly moving piston. The cross-sectional area of the cylinder is $A = 200\\,\\text{cm}^2$, and according to the measurements the pressure of the air stays constant at $p = 125\\,\\text{kPa}$. The air is heated with an electric resistor whose power is $260\\,\\text{W}$. Assume that all the energy given out by the resistor is transferred to the air as heat. The table gives the height $h$ of the piston, measured from the bottom of the cylinder, during the heating.\n\na) Calculate the heat $Q$ transferred to the air in four seconds and the work $W$ done by the air, using the first and last values of the table.\n\nb) Calculate the change in the internal energy of the air $\\Delta U$.\n\nc) Calculate what share of the heat turned into work, and justify why a single expansion like this is not yet a heat engine.\n\nWrite the result of part b) in kilojoules in the answer box.",
++      "text": "In a vertical cylinder there is air enclosed by a freely moving piston. The cross-sectional area of the cylinder is $A = 200\\,\\text{cm}^2$, and according to the measurements the pressure of the air stays constant at $p = 125\\,\\text{kPa}$. The air is heated with an electric resistor whose power is $260\\,\\text{W}$. Assume that all the energy given out by the resistor is transferred to the air as heat. The table gives the height $h$ of the piston, measured from the bottom of the cylinder, during the heating.\n\na) Calculate the heat $Q$ transferred to the air in four seconds and the work $W$ done by the air, using the first and last values of the table.\n\nb) Calculate the change in the internal energy of the air $\\Delta U$.\n\nc) Calculate what share of the heat turned into work, and justify why a single expansion like this is not yet a heat engine.\n\nWrite the result of part b) in kilojoules in the answer box.",
+       "kind": [
+         "data",
+         "model"
+diff --git a/fysiikkalabra/content/en/FY3/fy3-11/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-11/exercises/solutions.md
+index 96e9738cf..5debaa372 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-11/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-11/exercises/solutions.md
+@@ -84,7 +84,7 @@ $$
+ **Find:** the change in internal energy $\Delta U$ in joules with its sign
+ **Principle:** Energy is conserved, so the heat supplied to the air is divided into a change in internal energy and the work done by the air: the first law $\Delta U = Q + W$, where $W$ is the work done on the air.
+ 
+-The piston moves lightly, so the pressure stays constant. The air expands and does the work $p\,\Delta V$, so the work done on it is $W = -p\,\Delta V$.
++The piston moves freely, so the pressure stays constant. The air expands and does the work $p\,\Delta V$, so the work done on it is $W = -p\,\Delta V$.
+ **Formula:** $$\begin{aligned} \Delta U &= Q + W \\
+ W &= -p\,\Delta V \\
+ \Delta U &= Q - p\,\Delta V
+@@ -365,7 +365,7 @@ This fits air: for a diatomic gas at constant pressure the share of the work is
+ To bring the piston back to the start, the air has to be cooled and compressed, and in the cooling heat is transferred to the colder surroundings.
+ 
+ The work share $29\,\%$ of one expansion is therefore not the efficiency of a cycle: that is $\eta = W/Q_1$, where the work is $W = Q_1 - Q_2$.
+-**Reasonableness:** The change in internal energy is positive and smaller than the heat, $0 < 740\,\text{J} < 1040\,\text{J}$, as it should be when a gas expands and receives heat. Energy balance: $740\,\text{J} + 300\,\text{J} = 1040\,\text{J}$. The speed of the piston, $3.0\,\text{cm/s}$, is slow, so the motion of a lightly moving piston is calm.
++**Reasonableness:** The change in internal energy is positive and smaller than the heat, $0 < 740\,\text{J} < 1040\,\text{J}$, as it should be when a gas expands and receives heat. Energy balance: $740\,\text{J} + 300\,\text{J} = 1040\,\text{J}$. The speed of the piston, $3.0\,\text{cm/s}$, is slow, so the motion of a freely moving piston is calm.
+ 
+ ## fy3-11-L2-08
+ **Find:** which engine has the greater efficiency $\eta$ and why.
+diff --git a/fysiikkalabra/content/en/FY3/fy3-12/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-12/exercises/solutions.md
+index c24b05eaf..205fb3796 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-12/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-12/exercises/solutions.md
+@@ -189,10 +189,10 @@ According to the table, the temperature of cup B falls from $80.0\,{}^\circ\text
+ **Conversions:** A temperature difference is the same in degrees Celsius and in kelvins, so no conversions are needed: $\Delta T = 21\,{}^\circ\text{C} - (-15\,{}^\circ\text{C}) = 36\,\text{K}$. The other units are already $\text{m}^2$ and $\tfrac{\text{W}}{\text{m}^2\cdot\text{K}}$.
+ **Substitution:** $P = 1.0\,\tfrac{\text{W}}{\text{m}^2\cdot\text{K}} \cdot 1.6\,\text{m}^2 \cdot 36\,\text{K} = 57.6\,\text{W}$
+ **Answer:** $58\,\text{W}$, two significant figures. The limiting data are $U = 1.0$, $A = 1.6\,\text{m}^2$ and the difference of whole degrees $\Delta T = 36\,\text{K}$.
+-**Reasonableness:** The student calculated $21 - 15 = 6$, that is, treated the frost reading of the outdoor temperature as a positive number. The correct difference is $21 + 15 = 36\,\text{K}$.
++**Reasonableness:** The student calculated $21 - 15 = 6$, that is, treated the below-zero outdoor temperature as a positive number. The correct difference is $21 + 15 = 36\,\text{K}$.
+ 
+-The error can be noticed with rounded numbers: the temperature difference between the room and the frost is about $20 + 15 = 35\,\text{K}$, so the power is about $1.0 \cdot 1.6 \cdot 35 \approx 56\,\text{W}$, not $9.6\,\text{W}$. The student's value is $36 / 6 = 6$ times too small. Back-calculation: $57.6 / (1.0 \cdot 1.6) = 36\,\text{K}$.
+-**Model answer a):** The student calculated the temperature difference incorrectly: they subtracted $15$ from $21$ instead of subtracting $-15$. With rounded numbers the error can be noticed, because the difference between the room and the frost is clearly over $30\,\text{K}$, so the result $9.6\,\text{W}$ is about six times too small.
++The error can be noticed with rounded numbers: the temperature difference between the room and the freezing air outside is about $20 + 15 = 35\,\text{K}$, so the power is about $1.0 \cdot 1.6 \cdot 35 \approx 56\,\text{W}$, not $9.6\,\text{W}$. The student's value is $36 / 6 = 6$ times too small. Back-calculation: $57.6 / (1.0 \cdot 1.6) = 36\,\text{K}$.
++**Model answer a):** The student calculated the temperature difference incorrectly: they subtracted $15$ from $21$ instead of subtracting $-15$. With rounded numbers the error can be noticed, because the difference between the room and the freezing air outside is clearly over $30\,\text{K}$, so the result $9.6\,\text{W}$ is about six times too small.
+ 
+ ## fy3-12-L2-07
+ **Given:** $A = 0.50\,\text{m}^2$; the points $(\Delta T, P)$ of the table; the line passes approximately through the points $(0\,\text{K};\ 0\,\text{W})$ and $(50.0\,\text{K};\ 8.75\,\text{W})$
+@@ -220,7 +220,7 @@ Otherwise the panel would store or release energy, and the measured power would
+ **Conversions:** The area is converted to square metres: $1\,\text{km}^2 = 10^{6}\,\text{m}^2$, so $\Delta A = 3.6 \cdot 10^{6}\,\text{km}^2 = 3.6 \cdot 10^{6} \cdot 10^{6}\,\text{m}^2 = 3.6 \cdot 10^{12}\,\text{m}^2$.
+ **Substitution:** $\Delta A = 7.5 \cdot 10^{6}\,\text{km}^2 - 3.9 \cdot 10^{6}\,\text{km}^2 = 3.6 \cdot 10^{6}\,\text{km}^2$. $$\begin{aligned} \Delta P &= 90\,\tfrac{\text{W}}{\text{m}^2} \cdot 3.6 \cdot 10^{12}\,\text{m}^2 \\ &\cdot (0.60 - 0.06) \\ &= 1.7496 \cdot 10^{14}\,\text{W} \end{aligned}$$. $\Delta P_\text{Earth} = \dfrac{1.7496 \cdot 10^{14}\,\text{W}}{5.1 \cdot 10^{14}\,\text{m}^2} = 0.343\,\tfrac{\text{W}}{\text{m}^2}$
+ **Answer:** $0.34\,\tfrac{\text{W}}{\text{m}^2}$, two significant figures, because the radiation power $90\,\tfrac{\text{W}}{\text{m}^2}$ and the difference of the albedos $0.54$ are two-figure values. It is about a third of the energy imbalance $1.0\,\tfrac{\text{W}}{\text{m}^2}$, because $0.34 / 1.0 \approx 0.3$.
+-**Reasonableness:** The change in the area of ice is $$\begin{aligned} &3.6 \cdot 10^{12} / 5.1 \cdot 10^{14} \\ &\approx 0.7\,\% \end{aligned}$$ of the area of the Earth. Over it the absorbed power increases by the factor $0.54$ relative to $90\,\tfrac{\text{W}}{\text{m}^2}$, that is, $0.007 \cdot 90 \cdot 0.54 \approx 0.34\,\tfrac{\text{W}}{\text{m}^2}$, as calculated. If the albedos were the same, the increase would be zero, as it should be. The result is positive, because open sea absorbs more.
++**Reasonableness:** The change in the area of ice is $$\begin{aligned} &3.6 \cdot 10^{12} / 5.1 \cdot 10^{14} \\ &\approx 0.7\,\% \end{aligned}$$ of the area of the Earth. Over it the absorbed power per square metre increases by $0.54$ times $90\,\tfrac{\text{W}}{\text{m}^2}$, that is, $0.007 \cdot 90 \cdot 0.54 \approx 0.34\,\tfrac{\text{W}}{\text{m}^2}$, as calculated. If the albedos were the same, the increase would be zero, as it should be. The result is positive, because open sea absorbs more.
+ **Model answer c):** The feedback is positive because it strengthens the original change: warming melts ice, so reflection decreases and the absorbed power increases, which warms things even more.
+ 
+ The model is rough because it uses all the time the same radiation power $90\,\tfrac{\text{W}}{\text{m}^2}$ and fixed albedos.
+@@ -229,7 +229,7 @@ In reality the radiation of the Sun varies strongly with the season, the albedo
+ 
+ The loss of ice cannot continue indefinitely, because there is only a limited amount of ice.
+ 
+-The biggest simplification is that the loss of the September minimum is calculated as if the sea were open all year round at the annual mean of $90\,\tfrac{\text{W}}{\text{m}^2}$, so the estimate is an upper limit.
++The biggest simplification is that the ice loss measured at the September minimum is treated as if the sea were open all year round at the annual mean of $90\,\tfrac{\text{W}}{\text{m}^2}$, so the estimate is an upper limit.
+ 
+ ## fy3-12-L3-05
+ **Given:** $P_\text{abs} = 239\,\tfrac{\text{W}}{\text{m}^2}$, the share absorbed by the atmosphere $f = 0.80$, the remaining $1 - f = 0.20$ goes straight into space; the atmosphere radiates half upwards and half downwards; the points $(T, P)$ of the table
+@@ -238,7 +238,7 @@ The biggest simplification is that the loss of the September minimum is calculat
+ **Formula:** $$\begin{aligned} P_\text{abs} &= (1 - f)S + \dfrac{fS}{2} \\ &= \left(1 - \dfrac{f}{2}\right)S \\ S &= \dfrac{P_\text{abs}}{1 - f/2} \end{aligned}$$. Check at the surface: $S = 239\,\tfrac{\text{W}}{\text{m}^2} + \tfrac{fS}{2}$. The temperature is interpolated between the points $(T_1, P_1)$ and $(T_2, P_2)$ of the table: $T = T_1 + \dfrac{S - P_1}{P_2 - P_1}\,(T_2 - T_1)$
+ **Conversions:** A temperature in kelvins is converted to degrees Celsius by subtracting $273.15$: $T_\text{C} = T - 273.15\,\text{K}$.
+ **Substitution:** $S = \dfrac{239\,\tfrac{\text{W}}{\text{m}^2}}{1 - 0.40} = 398.3\,\tfrac{\text{W}}{\text{m}^2}$. Check: $239 + 0.40 \cdot 398.3 = 398.3\,\tfrac{\text{W}}{\text{m}^2}$. The value $398.3$ is between the points $288\,\text{K}$ ($390$) and $303\,\text{K}$ ($478$) of the table: $T = 288\,\text{K} + \dfrac{398.3 - 390}{478 - 390} \cdot 15\,\text{K} = 289.4\,\text{K}$. $T_\text{C} = 289.4\,\text{K} - 273.15\,\text{K} = 16.3\,{}^\circ\text{C}$
+-**Answer:** $16\,{}^\circ\text{C}$ (calculated $16.3\,{}^\circ\text{C}$), two significant figures, because linear interpolation on a curved table limits the result to an accuracy of about $\pm 0.5\,\text{K}$.
++**Answer:** $16\,{}^\circ\text{C}$ (calculated $16.3\,{}^\circ\text{C}$), two significant figures, because linear interpolation between table points of a curved relationship limits the result to an accuracy of about $\pm 0.5\,\text{K}$.
+ **Reasonableness:** A temperature of $16\,{}^\circ\text{C}$ is close to the real mean temperature of the Earth, about $+15\,{}^\circ\text{C}$. The power $398.3\,\tfrac{\text{W}}{\text{m}^2}$ is larger than $239\,\tfrac{\text{W}}{\text{m}^2}$, as it should be, because the surface receives extra energy from the atmosphere. The limiting case $f = 0$ gives $S = 239\,\tfrac{\text{W}}{\text{m}^2}$, which corresponds in the table to about $255\,\text{K}$.
+ **Model answer c):** Without the atmosphere the surface would radiate only the power it absorbs, $239\,\tfrac{\text{W}}{\text{m}^2}$, which corresponds in the table to $255\,\text{K}$, that is, $255 - 273.15 \approx -18\,{}^\circ\text{C}$.
+ 
+diff --git a/fysiikkalabra/content/en/FY3/fy3-12/inquiry.json b/fysiikkalabra/content/en/FY3/fy3-12/inquiry.json
+index 3c6dd0d96..dc029ef53 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-12/inquiry.json
++++ b/fysiikkalabra/content/en/FY3/fy3-12/inquiry.json
+@@ -238,7 +238,7 @@
+         {
+           "text": "The temperature difference has been calculated wrongly: the minus sign of the outdoor temperature was left out.",
+           "correct": true,
+-          "feedback": "Correct. The freezing temperature is subtracted with its sign, so the difference is $30\\,\\text{K}$ and not $10\\,\\text{K}$. The power is $$\\begin{aligned} &1.0\\,\\tfrac{\\text{W}}{\\text{m}^2\\text{K}} \\cdot 1.5\\,\\text{m}^2 \\cdot 30\\,\\text{K} \\\\ &= 45\\,\\text{W} \\end{aligned}$$, three times the student's result."
++          "feedback": "Correct. The below-zero temperature is subtracted with its sign, so the difference is $30\\,\\text{K}$ and not $10\\,\\text{K}$. The power is $$\\begin{aligned} &1.0\\,\\tfrac{\\text{W}}{\\text{m}^2\\text{K}} \\cdot 1.5\\,\\text{m}^2 \\cdot 30\\,\\text{K} \\\\ &= 45\\,\\text{W} \\end{aligned}$$, three times the student's result."
+         },
+         {
+           "text": "You should divide by the U-value, because a good insulator lets less heat through.",
+diff --git a/fysiikkalabra/content/en/FY3/fy3-12/lesson.md b/fysiikkalabra/content/en/FY3/fy3-12/lesson.md
+index 118fa793d..ca5a54b36 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-12/lesson.md
++++ b/fysiikkalabra/content/en/FY3/fy3-12/lesson.md
+@@ -27,7 +27,7 @@ It is thermal radiation. Radiation needs no medium, but conduction and convectio
+ ```
+ 
+ ### Heat losses of a building
+-A large part of the heating energy of a house is used because heat is conducted out through the walls, roof, windows and floor. The heat insulation of a building part is described by its U-value, or thermal transmittance, which tells you how many watts of thermal power pass through one square metre when the difference between the indoor and outdoor temperature is one kelvin. The smaller the U-value, the better the structure insulates. The U-value of a modern wall is about $0.17\,\text{W/(m}^2\text{}\cdot\text{K)}$, but even a good window has about $1.0\,\text{W/(m}^2\text{}\cdot\text{K)}$, so a small window lets through as much heat as many times its area of wall. Good insulation saves energy and reduces the emissions from heating.
++A large part of the heating energy of a house is used because heat is conducted out through the walls, roof, windows and floor. The heat insulation of a building part is described by its U-value, or thermal transmittance, which tells you how many watts of thermal power pass through one square metre when the difference between the indoor and outdoor temperature is one kelvin. The smaller the U-value, the better the structure insulates. The U-value of a modern wall is about $0.17\,\text{W/(m}^2\text{}\cdot\text{K)}$, but even a good window has about $1.0\,\text{W/(m}^2\text{}\cdot\text{K)}$, so a small window lets through as much heat as a wall area many times larger. Good insulation saves energy and reduces the emissions from heating.
+ 
+ ```pysahdy
+ The U-value of a wall is $0.17\,\text{W/(m}^2\text{}\cdot\text{K)}$ and that of a window $1.0\,\text{W/(m}^2\text{}\cdot\text{K)}$. Which one insulates better, and why?
+diff --git a/fysiikkalabra/content/en/FY3/fy3-13/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-13/exercises/exercises.json
+index f9ee145e4..7385ea440 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-13/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-13/exercises/exercises.json
+@@ -328,7 +328,7 @@
+         },
+         {
+           "text": "The pressure does not change with the temperature, because the difference between the readings $102.0\\,\\text{kPa}$ and $102.8\\,\\text{kPa}$ stays within the uncertainty.",
+-          "feedback": "Too strong a conclusion. When a difference cannot be shown, that does not prove that there is no difference: two close temperatures do not separate a small change. In the whole data the pressure clearly increases, and the difference $13.5\\,\\text{kPa}$ is much greater than the uncertainty."
++          "feedback": "Too strong a conclusion. When a difference cannot be shown, that does not prove that there is no difference: two temperatures that are close together cannot resolve a small change. In the whole data the pressure clearly increases, and the difference $13.5\\,\\text{kPa}$ is much greater than the uncertainty."
+         },
+         {
+           "text": "The pressure increased from the temperature $20.0\\,{}^\\circ\\text{C}$ to the temperature $60.0\\,{}^\\circ\\text{C}$, because the difference $13.5\\,\\text{kPa}$ is much greater than $\\Delta p$.",
+diff --git a/fysiikkalabra/content/en/FY3/fy3-13/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-13/exercises/solutions.md
+index 41007723e..c9792948c 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-13/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-13/exercises/solutions.md
+@@ -97,7 +97,7 @@ Limiting case: the proportion would be $100\,\%$ if the temperature error were $
+ **Formula:** $$\begin{aligned} k &= \dfrac{p_2 - p_1}{\theta_2 - \theta_1} \\ 0 &= p_1 + k(\theta_0 - \theta_1) \\ k(\theta_0 - \theta_1) &= -p_1 \\ \theta_0 &= \theta_1 - \dfrac{p_1}{k} \\ \Delta\theta_0 &= \dfrac{\theta_{0,\text{max}} - \theta_{0,\text{min}}}{2} \end{aligned}$$
+ **Conversions:** No conversions are needed: the pressures are in kilopascals and the temperatures in degrees Celsius, and the temperature difference $100.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 80.0\,{}^\circ\text{C}$ is the same in kelvins.
+ **Substitution:** Steepest: $k = \dfrac{(138.0 - 105.0)\,\text{kPa}}{80.0\,{}^\circ\text{C}} = 0.4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ and $\theta_0 = 20.0\,{}^\circ\text{C} - \dfrac{105.0\,\text{kPa}}{0.4125\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -234.55\,{}^\circ\text{C}$. Shallowest: $k = \dfrac{(136.0 - 107.0)\,\text{kPa}}{80.0\,{}^\circ\text{C}} = 0.3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}$ and $\theta_0 = 20.0\,{}^\circ\text{C} - \dfrac{107.0\,\text{kPa}}{0.3625\,\tfrac{\text{kPa}}{{}^\circ\text{C}}} = -275.17\,{}^\circ\text{C}$. So $\Delta\theta_0 = \dfrac{-234.55 - (-275.17)}{2}\,{}^\circ\text{C} = 20.31\,{}^\circ\text{C}$
+-**Answer:** $20\,{}^\circ\text{C}$ (exactly $20.3\,{}^\circ\text{C}$), two significant figures, because the zero points $-235\,{}^\circ\text{C}$ and $-275\,{}^\circ\text{C}$ are known to three figures, that is, in whole degrees, and their difference $$40\,{}^\circ\text{C}$$ is a two-figure number. A third figure would require initial values to the hundredth, which does not fit the uncertainty $\pm 1.0\,\text{kPa}$.
++**Answer:** $20\,{}^\circ\text{C}$ (more precisely $20.3\,{}^\circ\text{C}$), two significant figures, because the zero points $-235\,{}^\circ\text{C}$ and $-275\,{}^\circ\text{C}$ are known to three figures, that is, in whole degrees, and their difference $$40\,{}^\circ\text{C}$$ is a two-figure number. A third figure would require initial values to the hundredth, which does not fit the uncertainty $\pm 1.0\,\text{kPa}$.
+ **Reasonableness:** The interval $-275.2\ldots -234.5\,{}^\circ\text{C}$ contains the accepted value $-273.15\,{}^\circ\text{C}$.
+ 
+ The result is larger than the $18\,{}^\circ\text{C}$ of the seven-point data, as it should be: a line through two points has no other constraints, so the steepest line may rise at one end and fall at the other to the edge of an uncertainty bar.
+diff --git a/fysiikkalabra/content/en/FY3/fy3-13/inquiry.json b/fysiikkalabra/content/en/FY3/fy3-13/inquiry.json
+index 3a8d070c1..72367d047 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-13/inquiry.json
++++ b/fysiikkalabra/content/en/FY3/fy3-13/inquiry.json
+@@ -210,7 +210,7 @@
+             "feedback": "You calculated the width of the whole interval. The uncertainty is given as half of it, because the result is written in the form $\\theta_0 \\pm \\Delta\\theta_0$: the interval extends $\\Delta\\theta_0$ in each direction from the midpoint."
+           }
+         ],
+-        "solution": "**Given:** the steepest limit line $p = 100.1\\,\\text{kPa} + 0.387\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}} \\cdot \\theta$ and the shallowest $p = 102.3\\,\\text{kPa} + 0.347\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}} \\cdot \\theta$\n\n**Find:** the uncertainty $\\Delta\\theta_0$ in degrees Celsius, that is, half of the interval between the zero points\n\n**Principle:** The limit lines pass through all the uncertainty bars, so they fit the data just as well as the best-fit line. The true line probably lies between them, and their temperatures at zero pressure bound the estimated interval for the zero point. The result is written in the form $\\theta_0 \\pm \\Delta\\theta_0$, so the uncertainty is half of the interval.\n\n**Reading the graph:** In the picture, the lines almost overlap in the measurement range but move apart when extrapolated. The equations of the limit lines (the values $p_0$ and slopes $k$) are given in the text of the problem, so they are read from there and not from the picture.\n\n**Formula:** For each line $0 = p_0 + k\\theta_0$, and the uncertainty is half of the interval:\n\n$$\\begin{aligned} \\theta_0 &= -\\frac{p_0}{k} \\\\ \\Delta\\theta_0 &= \\frac{\\theta_{0,\\text{max}} - \\theta_{0,\\text{min}}}{2} \\end{aligned}$$\n\n**Conversions:** No conversions are needed: $p_0$ is in kilopascals and $k$ in the unit $\\text{kPa}/{}^\\circ\\text{C}$, so the quotient is in degrees Celsius. The difference of temperatures is the same in kelvins.\n\n**Substitution:** $\\theta_{0,\\text{max}} = -\\dfrac{100.1\\,\\text{kPa}}{0.387\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = -258.66\\,{}^\\circ\\text{C}$ and $\\theta_{0,\\text{min}} = -\\dfrac{102.3\\,\\text{kPa}}{0.347\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = -294.81\\,{}^\\circ\\text{C}$. So $\\Delta\\theta_0 = \\dfrac{-258.66\\,{}^\\circ\\text{C} - (-294.81\\,{}^\\circ\\text{C})}{2} = 18.08\\,{}^\\circ\\text{C}$.\n\n**Answer:** $18\\,{}^\\circ\\text{C}$ (exactly $18.1\\,{}^\\circ\\text{C}$), two significant figures, because the zero points $-259\\,{}^\\circ\\text{C}$ and $-295\\,{}^\\circ\\text{C}$ are known to three figures, that is, in whole degrees, and their difference $36\\,{}^\\circ\\text{C}$ is a two-figure number.\n\n**Reasonableness:** The larger value $\\theta_{0,\\text{max}}$ is less negative, so the difference is positive. The midpoint of the interval is $\\dfrac{-258.66 + (-294.81)}{2} = -276.7\\,{}^\\circ\\text{C}$, close to the result of the best-fit line, $-276\\,{}^\\circ\\text{C}$. The result $-276 \\pm 18\\,{}^\\circ\\text{C}$ contains the value $-273.15\\,{}^\\circ\\text{C}$.\n\nThe uncertainty is large because the zero point is more than $270\\,{}^\\circ\\text{C}$ from the measurement range: a small difference in the slope grows over a long distance."
++        "solution": "**Given:** the steepest limit line $p = 100.1\\,\\text{kPa} + 0.387\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}} \\cdot \\theta$ and the shallowest $p = 102.3\\,\\text{kPa} + 0.347\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}} \\cdot \\theta$\n\n**Find:** the uncertainty $\\Delta\\theta_0$ in degrees Celsius, that is, half of the interval between the zero points\n\n**Principle:** The limit lines pass through all the uncertainty bars, so they fit the data just as well as the best-fit line. The true line probably lies between them, and their temperatures at zero pressure bound the estimated interval for the zero point. The result is written in the form $\\theta_0 \\pm \\Delta\\theta_0$, so the uncertainty is half of the interval.\n\n**Reading the graph:** In the picture, the lines almost overlap in the measurement range but move apart when extrapolated. The equations of the limit lines (the values $p_0$ and slopes $k$) are given in the text of the problem, so they are read from there and not from the picture.\n\n**Formula:** For each line $0 = p_0 + k\\theta_0$, and the uncertainty is half of the interval:\n\n$$\\begin{aligned} \\theta_0 &= -\\frac{p_0}{k} \\\\ \\Delta\\theta_0 &= \\frac{\\theta_{0,\\text{max}} - \\theta_{0,\\text{min}}}{2} \\end{aligned}$$\n\n**Conversions:** No conversions are needed: $p_0$ is in kilopascals and $k$ in the unit $\\text{kPa}/{}^\\circ\\text{C}$, so the quotient is in degrees Celsius. The difference of temperatures is the same in kelvins.\n\n**Substitution:** $\\theta_{0,\\text{max}} = -\\dfrac{100.1\\,\\text{kPa}}{0.387\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = -258.66\\,{}^\\circ\\text{C}$ and $\\theta_{0,\\text{min}} = -\\dfrac{102.3\\,\\text{kPa}}{0.347\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = -294.81\\,{}^\\circ\\text{C}$. So $\\Delta\\theta_0 = \\dfrac{-258.66\\,{}^\\circ\\text{C} - (-294.81\\,{}^\\circ\\text{C})}{2} = 18.08\\,{}^\\circ\\text{C}$.\n\n**Answer:** $18\\,{}^\\circ\\text{C}$ (more precisely $18.1\\,{}^\\circ\\text{C}$), two significant figures, because the zero points $-259\\,{}^\\circ\\text{C}$ and $-295\\,{}^\\circ\\text{C}$ are known to three figures, that is, in whole degrees, and their difference $36\\,{}^\\circ\\text{C}$ is a two-figure number.\n\n**Reasonableness:** The larger value $\\theta_{0,\\text{max}}$ is less negative, so the difference is positive. The midpoint of the interval is $\\dfrac{-258.66 + (-294.81)}{2} = -276.7\\,{}^\\circ\\text{C}$, close to the result of the best-fit line, $-276\\,{}^\\circ\\text{C}$. The result $-276 \\pm 18\\,{}^\\circ\\text{C}$ contains the value $-273.15\\,{}^\\circ\\text{C}$.\n\nThe uncertainty is large because the zero point is more than $270\\,{}^\\circ\\text{C}$ from the measurement range: a small difference in the slope grows over a long distance."
+       },
+       "source": "simulated",
+       "source_note": "same example data as above"
+@@ -221,7 +221,7 @@
+       "type": "explain",
+       "title": "Conclusion: where is the zero point of temperature?",
+       "prompt": "Write your result in the form $\\theta_0 \\pm \\Delta\\theta_0$ and compare it with absolute zero, $-273.15\\,{}^\\circ\\text{C}$. Does the result agree with it? Where does the uncertainty come from, and how could it be reduced?",
+-      "model": "The best-fit line gives $\\theta_0 \\approx -276\\,{}^\\circ\\text{C}$, and the limit lines give the uncertainty $\\Delta\\theta_0 \\approx 18\\,{}^\\circ\\text{C}$, so the result is $(-276 \\pm 18)\\,{}^\\circ\\text{C}$. The value $-273.15\\,{}^\\circ\\text{C}$ is inside the interval, so the result agrees with it. The uncertainty is large because the line is extended far beyond the measurement range ($10$–$100\\,{}^\\circ\\text{C}$), and a small difference in the slope grows large in the extrapolation. A more precise pressure gauge, more measurement points and a wider temperature range would reduce it. The data were model-based example data; with real measurements, the result and the uncertainty would be their own.",
++      "model": "The best-fit line gives $\\theta_0 \\approx -276\\,{}^\\circ\\text{C}$, and the limit lines give the uncertainty $\\Delta\\theta_0 \\approx 18\\,{}^\\circ\\text{C}$, so the result is $(-276 \\pm 18)\\,{}^\\circ\\text{C}$. The value $-273.15\\,{}^\\circ\\text{C}$ is inside the interval, so the result agrees with it. The uncertainty is large because the line is extended far beyond the measurement range ($10$–$100\\,{}^\\circ\\text{C}$), and a small difference in the slope grows large in the extrapolation. A more precise pressure gauge, more measurement points and a wider temperature range would reduce it. The data were model-based example data; with real measurements, the result and the uncertainty would depend on those measurements.",
+       "criteria": [
+         "I gave the uncertainty of the result.",
+         "I compared the result with the value $-273.15\\,{}^\\circ\\text{C}$ using the uncertainty interval.",
+diff --git a/fysiikkalabra/content/en/FY3/fy3-14/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-14/exercises/solutions.md
+index 29d8f0869..a374c2a6f 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-14/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-14/exercises/solutions.md
+@@ -132,7 +132,7 @@ c_\text{w} m_\text{w} \Delta T_\text{w} &= c_\text{i} m_\text{i} \Delta T_\text{
+ &= m_\text{i} (c_\text{i} \Delta T_\text{i} + s) \\
+ m_\text{i} &= \dfrac{c_\text{w} m_\text{w} \Delta T_\text{w}}{c_\text{i} \Delta T_\text{i} + s}
+ \end{aligned}$$
+-**Conversions:** The temperature differences are the same in kelvins: the water falls by $35\,\text{K}$ and the ice rises by $\Delta T_\text{i} = 0 - (-20) = 20\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ and finally $1\,\text{kg} = 1000\,\text{g}$.
++**Conversions:** The temperature differences are the same in kelvins: the temperature of the water falls by $35\,\text{K}$ and that of the ice rises by $\Delta T_\text{i} = 0 - (-20) = 20\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ and finally $1\,\text{kg} = 1000\,\text{g}$.
+ **Substitution:** $m_\text{i} = \dfrac{4190 \cdot 0.600 \cdot 35.0\,\text{J}}{2100 \cdot 20\,\tfrac{\text{J}}{\text{kg}} + 334\,000\,\tfrac{\text{J}}{\text{kg}}} = \dfrac{87\,990\,\text{J}}{376\,000\,\tfrac{\text{J}}{\text{kg}}} = 0.23401\,\text{kg} = 234.0\,\text{g}$
+ **Answer:** $234\,\text{g}$, three significant figures, because the mass of the water $0.600\,\text{kg}$ and its temperature $35.0\,{}^\circ\text{C}$ have three figures; the sum in the denominator $42\,000 + 334\,000 = 376\,000\,\tfrac{\text{J}}{\text{kg}}$ is precise to thousands, that is also to three figures.
+ **Reasonableness:** If there were more ice, some of it would be left unmelted and the temperature would be $0\,{}^\circ\text{C}$. If there were less, all of it would melt and the temperature would be above $0\,{}^\circ\text{C}$.
+@@ -150,7 +150,7 @@ We check by comparing the heat given out by the water with the quantities of hea
+ Q_\text{w} &= c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{melt} \\
+ m_\text{melt} &= \dfrac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}
+ \end{aligned}$$, when $c_\text{i} m_\text{i} \Delta T_\text{i} \le Q_\text{w} < c_\text{i} m_\text{i} \Delta T_\text{i} + s m_\text{i}$. The mass left is $m_\text{i} - m_\text{melt}$
+-**Conversions:** The temperature differences are the same in kelvins: the water falls by $15\,\text{K}$ and the ice rises by $\Delta T_\text{i} = 10\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ and finally $1\,\text{kg} = 1000\,\text{g}$.
++**Conversions:** The temperature differences are the same in kelvins: the temperature of the water falls by $15\,\text{K}$ and that of the ice rises by $\Delta T_\text{i} = 10\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$ and finally $1\,\text{kg} = 1000\,\text{g}$.
+ 
+ **Substitution:** $Q_\text{w} = 4190 \cdot 0.200 \cdot 15.0\,\text{J} = 12\,570\,\text{J}$, $c_\text{i} m_\text{i} \Delta T_\text{i} = 2100 \cdot 0.300 \cdot 10.0\,\text{J} = 6300\,\text{J}$ and $s m_\text{i} = 100\,200\,\text{J}$. The water is enough to warm the ice but not to melt all of it, so $T = 0\,{}^\circ\text{C}$. $m_\text{melt} = \dfrac{12\,570\,\text{J} - 6300\,\text{J}}{334\,000\,\tfrac{\text{J}}{\text{kg}}} = 0.018772\,\text{kg}$, so the ice left is $0.300\,\text{kg} - 0.018772\,\text{kg} = 0.28123\,\text{kg} = 281.2\,\text{g}$
+ **Answer:** $281\,\text{g}$, three significant figures, because the masses $0.200\,\text{kg}$ and $0.300\,\text{kg}$ and the temperatures $15.0\,{}^\circ\text{C}$ and $-10.0\,{}^\circ\text{C}$ have three figures; the subtraction $0.300 - 0.0188$ gives the result to the nearest gram.
+@@ -174,7 +174,7 @@ $$\begin{aligned} &c_\text{w} m_\text{w} \Delta T_\text{w} + s m_\text{w} - c_\t
+ &\quad = c_\text{i} (m_\text{i} + m_\text{w})\,T \\
+ T &= \dfrac{c_\text{w} m_\text{w} \Delta T_\text{w} + s m_\text{w} + c_\text{i} m_\text{i} T_\text{i}}{c_\text{i} (m_\text{i} + m_\text{w})}
+ \end{aligned}$$. The water gives out the heat $c_\text{w} m_\text{w} \Delta T_\text{w}$ when it cools to $0\,{}^\circ\text{C}$, $s m_\text{w}$ when it freezes and $c_\text{i} m_\text{w} (0 - T)$ when the ice formed cools to the temperature $T$. The original ice takes the heat $c_\text{i} m_\text{i} (T - T_\text{i})$ when it warms from $T_\text{i}$ to $T$
+-**Conversions:** The temperature differences are the same in kelvins: the water falls by $10\,\text{K}$ and the ice rises by $0 - (-40) = 40\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
++**Conversions:** The temperature differences are the same in kelvins: the temperature of the water falls by $10\,\text{K}$ and that of the ice rises by $0 - (-40) = 40\,\text{K}$. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
+ **Substitution:** The water can give out at most $$\begin{aligned} &4190 \cdot 0.100 \cdot 10.0\,\text{J} \\ &+ 334\,000 \cdot 0.100\,\text{J} \\ &= 37\,590\,\text{J} \end{aligned}$$, but warming the ice to $0\,{}^\circ\text{C}$ needs $$\begin{aligned} &2100 \cdot 0.500 \cdot 40.0\,\text{J} \\ &= 42\,000\,\text{J} \end{aligned}$$, so all the water freezes.
+ 
+ The terms in the numerator are $4190\,\text{J}$, $33\,400\,\text{J}$ and $$\begin{aligned} &2100 \cdot 0.500 \cdot (-40.0)\,\text{J} \\ &= -42\,000\,\text{J} \end{aligned}$$, and the denominator is $2100\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.600\,\text{kg} = 1260\,\tfrac{\text{J}}{\text{K}}$, so
+@@ -344,7 +344,7 @@ T_\text{i} &= 0\,{}^\circ\text{C} \\
+ \Delta T_\text{w,min} &= \dfrac{Q_\text{i}}{c_\text{w} m_\text{w}} \\
+ T_\text{w,min} &= 0\,{}^\circ\text{C} \\
+ &\quad + \Delta T_\text{w,min}
+-\end{aligned}$$. The first two rows hold in a row where all the ice melts. The limit is $T_\text{w,min}$
++\end{aligned}$$. The first two lines of the formula hold for any table row in which all the ice melts. The limit is $T_\text{w,min}$
+ **Conversions:** The changes in temperature are the same in degrees Celsius and in kelvins, and the cooling of the water to $0\,{}^\circ\text{C}$ is $\Delta T_\text{w} = T_\text{w} - 0\,{}^\circ\text{C}$, the same number in kelvins. The latent heat of fusion is $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
+ **Substitution:** b) $$\begin{aligned} Q_\text{i} &= 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.300\,\text{kg} \cdot 40\,\text{K} \\ &- 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.400\,\text{kg} \cdot 8.1\,\text{K} \\ &= 50\,280\,\text{J} - 13\,575.6\,\text{J} \\ &= 36\,704.4\,\text{J} \end{aligned}$$. Melting needs $s m_\text{i} = 334\,000 \cdot 0.100\,\text{J} = 33\,400\,\text{J}$, so $\Delta T_\text{i} = \dfrac{36\,704.4\,\text{J} - 33\,400\,\text{J}}{2100 \cdot 0.100\,\tfrac{\text{J}}{\text{K}}} = 15.7\,\text{K}$, that is $T_\text{i} = -15.7\,{}^\circ\text{C}$.
+ 
+diff --git a/fysiikkalabra/content/en/FY3/fy3-14/figures.json b/fysiikkalabra/content/en/FY3/fy3-14/figures.json
+index a6d430a6e..fc8ab1380 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-14/figures.json
++++ b/fysiikkalabra/content/en/FY3/fy3-14/figures.json
+@@ -26,6 +26,6 @@
+  "kaikki vesi jäätyy": "all the water freezes",
+  "alku: vesi ": "start: water ",
+  "alimmat alueet ovat mahdollisia vain,": "the lowest regions are possible only",
+- "kun jää on kylmää (alin: myös paljon)": "with cold ice (the lowest: also a lot)",
+- "j,läm": "ice,warm"
++ "kun jää on kylmää (alin: myös paljon)": "with cold ice (the lowest: a lot of it too)",
++ "j,läm": "i,warm"
+ }
+diff --git a/fysiikkalabra/content/en/FY3/fy3-14/inquiry.json b/fysiikkalabra/content/en/FY3/fy3-14/inquiry.json
+index 4861b9ba0..d98b08dab 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-14/inquiry.json
++++ b/fysiikkalabra/content/en/FY3/fy3-14/inquiry.json
+@@ -169,7 +169,7 @@
+           "Watch the mass of the ice that is left: make it smaller by raising the temperature, and find the point where it disappears.",
+           "At this temperature the quantity of heat given out by the water is equal to the quantity needed to melt all the ice: $c_\\text{w} m_\\text{w} \\Delta T_\\text{w} = s m_\\text{i}$."
+         ],
+-        "solution": "**Given:** water $m_\\text{w} = 0.30\\,\\text{kg}$, ice $m_\\text{i} = 0.10\\,\\text{kg}$, $T_\\text{i} = 0\\,{}^\\circ\\text{C}$; from the table $c_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. The limit found with the slider lies between $26.5\\,{}^\\circ\\text{C}$ and $27.0\\,{}^\\circ\\text{C}$.\n\n**Find:** the initial temperature $T_\\text{w}$ of the water at which all the ice just melts and the final state is $0\\,{}^\\circ\\text{C}$, in degrees Celsius.\n\n**Principle:** In an insulated container energy is conserved, so the heat given out by the water is equal to the heat taken in by the ice. In the limiting case no ice is left but the meltwater has not yet warmed either, so the final state is exactly $0\\,{}^\\circ\\text{C}$ and all the heat given out by the water is used for melting. The ice is already at $0\\,{}^\\circ\\text{C}$, so it does not need to be warmed.\n\n**Formula:** $c_\\text{w} m_\\text{w} \\Delta T_\\text{w} = s m_\\text{i}$, where $\\Delta T_\\text{w} = T_\\text{w} - 0\\,{}^\\circ\\text{C}$, so $\\Delta T_\\text{w} = \\dfrac{s m_\\text{i}}{c_\\text{w} m_\\text{w}}$\n\n**Conversions:** The fall of the water $T_\\text{w} - 0\\,{}^\\circ\\text{C}$ is the same in kelvins and in degrees Celsius. The latent heat of fusion is $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$.\n\n**Substitution:** $\\Delta T_\\text{w} = \\dfrac{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0.10\\,\\text{kg}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.30\\,\\text{kg}} = \\dfrac{33\\,400\\,\\text{J}}{1257\\,\\tfrac{\\text{J}}{\\text{K}}} = 26.57\\,\\text{K}$, so $T_\\text{w} = 0\\,{}^\\circ\\text{C} + 26.57\\,\\text{K} = 26.57\\,{}^\\circ\\text{C}$\n\n**Answer:** $27\\,{}^\\circ\\text{C}$ (exactly $26.57\\,{}^\\circ\\text{C}$), two significant figures, because the masses $0.30\\,\\text{kg}$ and $0.10\\,\\text{kg}$ have two figures.\n\n**Reasonableness:** The result is inside the interval $26.5\\ldots 27.0\\,{}^\\circ\\text{C}$ found with the slider. Estimate: melting needs $33.4\\,\\text{kJ}$ and three decilitres of water give out about $1.26\\,\\text{kJ}$ per kelvin, so $33.4 / 1.26 \\approx 27\\,\\text{K}$. If the water were warmer, no ice would be left and the final state would be above $0\\,{}^\\circ\\text{C}$."
++        "solution": "**Given:** water $m_\\text{w} = 0.30\\,\\text{kg}$, ice $m_\\text{i} = 0.10\\,\\text{kg}$, $T_\\text{i} = 0\\,{}^\\circ\\text{C}$; from the table $c_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. The limit found with the slider lies between $26.5\\,{}^\\circ\\text{C}$ and $27.0\\,{}^\\circ\\text{C}$.\n\n**Find:** the initial temperature $T_\\text{w}$ of the water at which all the ice just melts and the final state is $0\\,{}^\\circ\\text{C}$, in degrees Celsius.\n\n**Principle:** In an insulated container energy is conserved, so the heat given out by the water is equal to the heat taken in by the ice. In the limiting case no ice is left but the meltwater has not yet warmed either, so the final state is exactly $0\\,{}^\\circ\\text{C}$ and all the heat given out by the water is used for melting. The ice is already at $0\\,{}^\\circ\\text{C}$, so it does not need to be warmed.\n\n**Formula:** $c_\\text{w} m_\\text{w} \\Delta T_\\text{w} = s m_\\text{i}$, where $\\Delta T_\\text{w} = T_\\text{w} - 0\\,{}^\\circ\\text{C}$, so $\\Delta T_\\text{w} = \\dfrac{s m_\\text{i}}{c_\\text{w} m_\\text{w}}$\n\n**Conversions:** The temperature fall of the water $T_\\text{w} - 0\\,{}^\\circ\\text{C}$ is the same in kelvins and in degrees Celsius. The latent heat of fusion is $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$.\n\n**Substitution:** $\\Delta T_\\text{w} = \\dfrac{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0.10\\,\\text{kg}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.30\\,\\text{kg}} = \\dfrac{33\\,400\\,\\text{J}}{1257\\,\\tfrac{\\text{J}}{\\text{K}}} = 26.57\\,\\text{K}$, so $T_\\text{w} = 0\\,{}^\\circ\\text{C} + 26.57\\,\\text{K} = 26.57\\,{}^\\circ\\text{C}$\n\n**Answer:** $27\\,{}^\\circ\\text{C}$ (exactly $26.57\\,{}^\\circ\\text{C}$), two significant figures, because the masses $0.30\\,\\text{kg}$ and $0.10\\,\\text{kg}$ have two figures.\n\n**Reasonableness:** The result is inside the interval $26.5\\ldots 27.0\\,{}^\\circ\\text{C}$ found with the slider. Estimate: melting needs $33.4\\,\\text{kJ}$ and three decilitres of water give out about $1.26\\,\\text{kJ}$ per kelvin, so $33.4 / 1.26 \\approx 27\\,\\text{K}$. If the water were warmer, no ice would be left and the final state would be above $0\\,{}^\\circ\\text{C}$."
+       }
+     },
+     {
+@@ -320,7 +320,7 @@
+           "feedback": "You forgot the latent heat of fusion and treated the ice as cold water. Melting ice takes $334\\,\\text{kJ}$ per kilogram, so much less ice is needed."
+         }
+       ],
+-      "solution": "**Given:** lemonade $m_\\text{l} = 0.250\\,\\text{kg}$, $T_\\text{l} = 22.0\\,{}^\\circ\\text{C}$, final temperature $T = 8.0\\,{}^\\circ\\text{C}$, ice $T_\\text{i} = 0\\,{}^\\circ\\text{C}$; from the table $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ (for lemonade and water) and $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** the mass $m_\\text{i}$ of ice needed, in grams.\n\n**Principle:** No heat is transferred to the surroundings, so energy is conserved: the heat given out by the lemonade is equal to the heat taken in by the ice. All the ice melts and the final temperature is above $0\\,{}^\\circ\\text{C}$, so the ice melts first and the meltwater then warms from $0\\,{}^\\circ\\text{C}$ to the temperature $T$. The ice is already at $0\\,{}^\\circ\\text{C}$, so it does not need to be warmed.\n\n**Formula:** The energy balance is\n\n$$c\\, m_\\text{l} (T_\\text{l} - T) = s m_\\text{i} + c\\, m_\\text{i} T$$\n\nso\n\n$$m_\\text{i} = \\frac{c\\, m_\\text{l} (T_\\text{l} - T)}{s + c\\, T}$$\n\n**Conversions:** The fall of the lemonade $T_\\text{l} - T = 22.0\\,{}^\\circ\\text{C} - 8.0\\,{}^\\circ\\text{C} = 14.0\\,\\text{K}$ is the same in kelvins, and so is the rise of the meltwater $T - 0\\,{}^\\circ\\text{C} = 8.0\\,\\text{K}$. The latent heat of fusion is $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ and finally $1\\,\\text{kg} = 1000\\,\\text{g}$.\n\n**Substitution:** $$\\begin{aligned} &m_\\text{i} \\\\ &= \\dfrac{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.250\\,\\text{kg} \\cdot 14.0\\,\\text{K}}{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} + 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 8.0\\,\\text{K}} \\\\ &= \\dfrac{14\\,665\\,\\text{J}}{367\\,520\\,\\tfrac{\\text{J}}{\\text{kg}}} \\\\ &= 0.039903\\,\\text{kg} \\\\ &= 39.9\\,\\text{g} \\end{aligned}$$\n\n**Answer:** $39.9\\,\\text{g}$, three significant figures, because the mass $0.250\\,\\text{kg}$ and the temperature difference $22.0\\,{}^\\circ\\text{C} - 8.0\\,{}^\\circ\\text{C} = 14.0\\,\\text{K}$ have three figures; the warming term in the denominator, $4190 \\cdot 8.0 = 33\\,520\\,\\tfrac{\\text{J}}{\\text{kg}}$, is added to the latent heat of fusion $334\\,000$. The uncertainty of $8.0$ changes the sum by only about $200\\,\\tfrac{\\text{J}}{\\text{kg}}$, so it does not affect the third figure of the answer.\n\n**Reasonableness:** Estimate: the lemonade gives out about $4 \\cdot 0.25 \\cdot 14 \\approx 14\\,\\text{kJ}$ and one gram of ice takes in about $0.37\\,\\text{kJ}$ as it melts and warms, so $14 / 0.37 \\approx 38\\,\\text{g}$. About three ice cubes are enough to cool a quarter of a litre by $14\\,\\text{K}$, which fits experience. Melting alone, without the warming of the meltwater, would give $43.9\\,\\text{g}$, which is too much.",
++      "solution": "**Given:** lemonade $m_\\text{l} = 0.250\\,\\text{kg}$, $T_\\text{l} = 22.0\\,{}^\\circ\\text{C}$, final temperature $T = 8.0\\,{}^\\circ\\text{C}$, ice $T_\\text{i} = 0\\,{}^\\circ\\text{C}$; from the table $c = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ (for lemonade and water) and $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** the mass $m_\\text{i}$ of ice needed, in grams.\n\n**Principle:** No heat is transferred to the surroundings, so energy is conserved: the heat given out by the lemonade is equal to the heat taken in by the ice. All the ice melts and the final temperature is above $0\\,{}^\\circ\\text{C}$, so the ice melts first and the meltwater then warms from $0\\,{}^\\circ\\text{C}$ to the temperature $T$. The ice is already at $0\\,{}^\\circ\\text{C}$, so it does not need to be warmed.\n\n**Formula:** The energy balance is\n\n$$c\\, m_\\text{l} (T_\\text{l} - T) = s m_\\text{i} + c\\, m_\\text{i} T$$\n\nso\n\n$$m_\\text{i} = \\frac{c\\, m_\\text{l} (T_\\text{l} - T)}{s + c\\, T}$$\n\n**Conversions:** The temperature fall of the lemonade $T_\\text{l} - T = 22.0\\,{}^\\circ\\text{C} - 8.0\\,{}^\\circ\\text{C} = 14.0\\,\\text{K}$ is the same in kelvins, and so is the temperature rise of the meltwater $T - 0\\,{}^\\circ\\text{C} = 8.0\\,\\text{K}$. The latent heat of fusion is $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ and finally $1\\,\\text{kg} = 1000\\,\\text{g}$.\n\n**Substitution:** $$\\begin{aligned} &m_\\text{i} \\\\ &= \\dfrac{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.250\\,\\text{kg} \\cdot 14.0\\,\\text{K}}{334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} + 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 8.0\\,\\text{K}} \\\\ &= \\dfrac{14\\,665\\,\\text{J}}{367\\,520\\,\\tfrac{\\text{J}}{\\text{kg}}} \\\\ &= 0.039903\\,\\text{kg} \\\\ &= 39.9\\,\\text{g} \\end{aligned}$$\n\n**Answer:** $39.9\\,\\text{g}$, three significant figures, because the mass $0.250\\,\\text{kg}$ and the temperature difference $22.0\\,{}^\\circ\\text{C} - 8.0\\,{}^\\circ\\text{C} = 14.0\\,\\text{K}$ have three figures; the warming term in the denominator, $4190 \\cdot 8.0 = 33\\,520\\,\\tfrac{\\text{J}}{\\text{kg}}$, is added to the latent heat of fusion $334\\,000$. The uncertainty of $8.0$ changes the sum by only about $200\\,\\tfrac{\\text{J}}{\\text{kg}}$, so it does not affect the third figure of the answer.\n\n**Reasonableness:** Estimate: the lemonade gives out about $4 \\cdot 0.25 \\cdot 14 \\approx 14\\,\\text{kJ}$ and one gram of ice takes in about $0.37\\,\\text{kJ}$ as it melts and warms, so $14 / 0.37 \\approx 38\\,\\text{g}$. About three ice cubes are enough to cool a quarter of a litre by $14\\,\\text{K}$, which fits experience. Melting alone, without the warming of the meltwater, would give $43.9\\,\\text{g}$, which is too much.",
+       "optional": true
+     },
+     {
+@@ -401,7 +401,7 @@
+           "feedback": "The mean $35\\,{}^\\circ\\text{C}$ is not the right method: the masses and the latent heat matter. Calculate the quantities of heat: the tea gives out $58.7\\,\\text{kJ}$, of which $16.7\\,\\text{kJ}$ is used for melting."
+         }
+       ],
+-      "solution": "**Given:** tea $m_\\text{w} = 0.20\\,\\text{kg}$, $T_\\text{w} = 70\\,{}^\\circ\\text{C}$, ice $m_\\text{i} = 0.050\\,\\text{kg}$, $T_\\text{i} = 0\\,{}^\\circ\\text{C}$; from the table $c_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ (tea is like water) and $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** the final temperature $T$ in degrees Celsius.\n\n**Principle:** The calorimeter is insulated, so energy is conserved: the heat given out by the tea is equal to the heat used to melt the ice and warm the meltwater. The ice is already at $0\\,{}^\\circ\\text{C}$, so it does not warm before melting. We must check that all the ice melts: the tea must be able to give out at least $s m_\\text{i}$.\n\n**Formula:** $Q_\\text{w} = c_\\text{w} m_\\text{w} \\Delta T_\\text{w}$ is the heat the tea gives out as it cools to $0\\,{}^\\circ\\text{C}$. If $Q_\\text{w} \\ge s m_\\text{i}$, all the ice melts and the surplus warms the whole liquid (in the case of equality $T = 0\\,{}^\\circ\\text{C}$):\n\n$$T = \\frac{Q_\\text{w} - s m_\\text{i}}{c_\\text{w} (m_\\text{w} + m_\\text{i})}$$\n\n**Conversions:** The fall of the tea $\\Delta T_\\text{w} = 70\\,{}^\\circ\\text{C} - 0\\,{}^\\circ\\text{C} = 70\\,\\text{K}$ is the same in kelvins. The latent heat of fusion is $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$.\n\n**Substitution:** $Q_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.20\\,\\text{kg} \\cdot 70\\,\\text{K} = 58\\,660\\,\\text{J}$ and $s m_\\text{i} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0.050\\,\\text{kg} = 16\\,700\\,\\text{J}$. Because $58\\,660 > 16\\,700$, the assumption that all the ice melts holds. $T = \\dfrac{58\\,660\\,\\text{J} - 16\\,700\\,\\text{J}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.25\\,\\text{kg}} = \\dfrac{41\\,960\\,\\text{J}}{1047.5\\,\\tfrac{\\text{J}}{\\text{K}}} = 40.06\\,{}^\\circ\\text{C}$\n\n**Answer:** $40\\,{}^\\circ\\text{C}$, two significant figures like the mass $0.20\\,\\text{kg}$ and the temperature $70\\,{}^\\circ\\text{C}$.\n\n**Reasonableness:** The result is between $0\\,{}^\\circ\\text{C}$ and $70\\,{}^\\circ\\text{C}$, and because the ice is only a quarter of the mass of the tea, the result is closer to $70\\,{}^\\circ\\text{C}$ than to $0\\,{}^\\circ\\text{C}$. Without the latent heat the result would be $\\dfrac{0.20 \\cdot 70}{0.25} = 56\\,{}^\\circ\\text{C}$, so melting lowers the temperature by about $16\\,\\text{K}$. Energy balance: the tea gives out $$\\begin{aligned} &4190 \\cdot 0.20 \\cdot 30\\,\\text{J} \\\\ &\\approx 25.1\\,\\text{kJ} \\end{aligned}$$ and the ice takes in $16.7\\,\\text{kJ} + 4190 \\cdot 0.050 \\cdot 40\\,\\text{J} \\approx 25.1\\,\\text{kJ}$."
++      "solution": "**Given:** tea $m_\\text{w} = 0.20\\,\\text{kg}$, $T_\\text{w} = 70\\,{}^\\circ\\text{C}$, ice $m_\\text{i} = 0.050\\,\\text{kg}$, $T_\\text{i} = 0\\,{}^\\circ\\text{C}$; from the table $c_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ (tea is like water) and $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Find:** the final temperature $T$ in degrees Celsius.\n\n**Principle:** The calorimeter is insulated, so energy is conserved: the heat given out by the tea is equal to the heat used to melt the ice and warm the meltwater. The ice is already at $0\\,{}^\\circ\\text{C}$, so it does not warm before melting. We must check that all the ice melts: the tea must be able to give out at least $s m_\\text{i}$.\n\n**Formula:** $Q_\\text{w} = c_\\text{w} m_\\text{w} \\Delta T_\\text{w}$ is the heat the tea gives out as it cools to $0\\,{}^\\circ\\text{C}$. If $Q_\\text{w} \\ge s m_\\text{i}$, all the ice melts and the surplus warms the whole liquid (in the case of equality $T = 0\\,{}^\\circ\\text{C}$):\n\n$$T = \\frac{Q_\\text{w} - s m_\\text{i}}{c_\\text{w} (m_\\text{w} + m_\\text{i})}$$\n\n**Conversions:** The temperature fall of the tea $\\Delta T_\\text{w} = 70\\,{}^\\circ\\text{C} - 0\\,{}^\\circ\\text{C} = 70\\,\\text{K}$ is the same in kelvins. The latent heat of fusion is $334\\,\\tfrac{\\text{kJ}}{\\text{kg}} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$.\n\n**Substitution:** $Q_\\text{w} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.20\\,\\text{kg} \\cdot 70\\,\\text{K} = 58\\,660\\,\\text{J}$ and $s m_\\text{i} = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0.050\\,\\text{kg} = 16\\,700\\,\\text{J}$. Because $58\\,660 > 16\\,700$, the assumption that all the ice melts holds. $T = \\dfrac{58\\,660\\,\\text{J} - 16\\,700\\,\\text{J}}{4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.25\\,\\text{kg}} = \\dfrac{41\\,960\\,\\text{J}}{1047.5\\,\\tfrac{\\text{J}}{\\text{K}}} = 40.06\\,{}^\\circ\\text{C}$\n\n**Answer:** $40\\,{}^\\circ\\text{C}$, two significant figures like the mass $0.20\\,\\text{kg}$ and the temperature $70\\,{}^\\circ\\text{C}$.\n\n**Reasonableness:** The result is between $0\\,{}^\\circ\\text{C}$ and $70\\,{}^\\circ\\text{C}$, and because the ice is only a quarter of the mass of the tea, the result is closer to $70\\,{}^\\circ\\text{C}$ than to $0\\,{}^\\circ\\text{C}$. Without the latent heat the result would be $\\dfrac{0.20 \\cdot 70}{0.25} = 56\\,{}^\\circ\\text{C}$, so melting lowers the temperature by about $16\\,\\text{K}$. Energy balance: the tea gives out $$\\begin{aligned} &4190 \\cdot 0.20 \\cdot 30\\,\\text{J} \\\\ &\\approx 25.1\\,\\text{kJ} \\end{aligned}$$ and the ice takes in $16.7\\,\\text{kJ} + 4190 \\cdot 0.050 \\cdot 40\\,\\text{J} \\approx 25.1\\,\\text{kJ}$."
+     },
+     {
+       "id": "tarkistus-3",
+diff --git a/fysiikkalabra/content/en/FY3/fy3-14/lesson.md b/fysiikkalabra/content/en/FY3/fy3-14/lesson.md
+index ba4e54e2c..5f083c40b 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-14/lesson.md
++++ b/fysiikkalabra/content/en/FY3/fy3-14/lesson.md
+@@ -91,9 +91,9 @@ The figure shows the same comparison on an axis: first find between which limits
+   <line x1="186" y1="200" x2="580" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+   <foreignObject x="143" y="185.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i}$</div></foreignObject>
+   <line x1="186" y1="380" x2="580" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+-  <foreignObject x="56" y="365.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{ice,warm}$</div></foreignObject>
++  <foreignObject x="81" y="365.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm}$</div></foreignObject>
+   <line x1="186" y1="560" x2="580" y2="560" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
+-  <foreignObject x="6" y="545.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{ice,warm} - s m_\text{v}$</div></foreignObject>
++  <foreignObject x="31" y="545.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm} - s m_\text{v}$</div></foreignObject>
+   <rect x="260" y="88" width="100" height="62" fill="#a9d1f0"/>
+   <path d="M260,60 V150 H360 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+   <foreignObject x="380" y="61.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{only water}$</div></foreignObject>
+@@ -128,7 +128,7 @@ The figure shows the same comparison on an axis: first find between which limits
+   <foreignObject x="380" y="669.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\text{all the water freezes}$</div></foreignObject>
+   <foreignObject x="138" y="729.5" width="324" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{start: water } {>}\,0\,{}^\circ\text{C},\ \text{ice } {\le}\,0\,{}^\circ\text{C}$</div></foreignObject>
+   <foreignObject x="102.5" y="759.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{the lowest regions are possible only}$</div></foreignObject>
+-  <foreignObject x="102.5" y="787.5" width="395" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{with cold ice (the lowest: also a lot)}$</div></foreignObject>
++  <foreignObject x="84" y="787.5" width="432" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{with cold ice (the lowest: a lot of it too)}$</div></foreignObject>
+ </svg>
+ 
+ So before calculating the temperature, you must work out which phases are present in the end state.
+@@ -159,7 +159,7 @@ m_\text{melt} = \frac{Q_\text{w} - c_\text{i} m_\text{i} \Delta T_\text{i}}{s}
+ ```
+ The mass of ice that is left is $m_\text{i} - m_\text{melt}$. The graph shows how the final temperature depends on the initial temperature of the water when there is $0.30\,\text{kg}$ of water and $0.10\,\text{kg}$ of ice at 0 °C: until the heat given out by the water is enough to melt the ice, the temperature stays at $0\,{}^\circ\text{C}$, and after that it rises. The black dot is the glass of the first figure, where the water is at 20 °C.
+ 
+-<svg viewBox="0 0 600 394" role="img" aria-label="Graph of the formula: final temperature T of 0.30 kg of water and 0.10 kg of ice at 0 °C as a function of the initial temperature of the water Tv. When Tv is below 26.6 °C, some ice is left over and T is 0 °C; at the limit all the ice only just melts and T is still 0 °C. After that all the ice melts and T rises in a straight line, to 40 °C when the water starts at 80 °C. The axes are drawn to scale." style="max-width:100%;font-size:24px">
++<svg viewBox="0 0 600 394" role="img" aria-label="Graph of the formula: final temperature T of 0.30 kg of water and 0.10 kg of ice at 0 °C as a function of the initial temperature of the water Tw. When Tw is below 26.6 °C, some ice is left over and T is 0 °C; at the limit all the ice only just melts and T is still 0 °C. After that all the ice melts and T rises in a straight line, to 40 °C when the water starts at 80 °C. The axes are drawn to scale." style="max-width:100%;font-size:24px">
+   <rect x="100" y="70" width="152.8" height="240" fill="#d0e6fb" fill-opacity="0.55"/>
+   <line x1="100" y1="250.0" x2="560" y2="250.0" stroke="#e3dccb" stroke-width="1.5"/>
+   <line x1="100" y1="190.0" x2="560" y2="190.0" stroke="#e3dccb" stroke-width="1.5"/>
+@@ -190,7 +190,7 @@ The mass of ice that is left is $m_\text{i} - m_\text{melt}$. The graph shows ho
+   <foreignObject x="108" y="76" width="128" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$\text{ice left over}$</div></foreignObject>
+   <foreignObject x="108" y="110" width="128" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
+   <foreignObject x="350" y="256.0" width="220" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$\text{all ice melts}$</div></foreignObject>
+-  <foreignObject x="135.0" y="260.0" width="110" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:center">$\text{initial glass}$</div></foreignObject>
++  <foreignObject x="135.0" y="260.0" width="110" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:center">$\text{glass at start}$</div></foreignObject>
+ </svg>
+ 
+ In case 3 the cold ice freezes some of the water. As long as some water is left, ice and water are present together and the temperature is $0\,{}^\circ\text{C}$. In case 4 all the water freezes, and the temperature of the ice is found from the same energy balance in the Level 3 exercise.
+diff --git a/fysiikkalabra/content/en/FY3/fy3-15/inquiry.json b/fysiikkalabra/content/en/FY3/fy3-15/inquiry.json
+index f494b7d0d..6708c1837 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-15/inquiry.json
++++ b/fysiikkalabra/content/en/FY3/fy3-15/inquiry.json
+@@ -87,11 +87,11 @@
+           "feedback": "District heating requires the steam to be condensed so hot that its heat is good enough to heat buildings. Then the difference in pressure and temperature of the steam across the turbine gets smaller, and the turbine does less work. The second table in the Investigate part shows how much electricity is lost."
+         },
+         {
+-          "text": "Bea: The electric power decreases by as much as district heating is obtained, because there is only a certain amount of energy in the fuel.",
+-          "feedback": "District heating is taken from the waste heat of the condenser, not from electricity. If the electric power decreased by as much as heat is obtained, combined production would gain nothing. In the table in the Investigate part, electricity decreases by only a small part of the added heat."
++          "text": "Bea: The electric power decreases by exactly as much power as is obtained as district heating, because there is only a certain amount of energy in the fuel.",
++          "feedback": "District heating is taken from the waste heat of the condenser, not from electricity. If the electric power decreased by exactly the amount of heat power obtained, combined production would gain nothing. In the table in the Investigate part, electricity decreases by only a small part of the added heat."
+         },
+         {
+-          "text": "Cem: The electric power decreases, but much less than district heating is obtained, because the heat of the condenser was wasted before anyway.",
++          "text": "Cem: The electric power decreases, but by much less than the district heating power obtained, because the heat of the condenser was wasted before anyway.",
+           "correct": true,
+           "feedback": "The second table in the Investigate part supports this: when $232\\,\\text{MW}$ of district heating is taken, the electric power decreases by only $40\\,\\text{MW}$. For every megawatt of district heating about $0.17\\,\\text{MW}$ of electricity is lost."
+         },
+@@ -350,7 +350,7 @@
+         {
+           "text": "The denominators of the efficiencies are different things: bought fuel in a coal power plant, the power of the air flow in a wind turbine, which is neither bought nor used up. The numbers do not tell about the use of fuel.",
+           "correct": true,
+-          "feedback": "Correct. The $\\eta = 0.40$ of a coal power plant means that 2.5 times as much coal has to be burned as the energy of the electricity. The $\\eta = 0.42$ of a wind turbine tells what fraction of the kinetic energy of the air flowing through the rotor is turned into electricity, but the wind blows without anything being burned. The comparison requires looking at fuel use, emissions and costs."
++          "feedback": "Correct. The $\\eta = 0.40$ of a coal power plant means that the coal burned must contain 2.5 times as much energy as the electricity produced. The $\\eta = 0.42$ of a wind turbine tells what fraction of the kinetic energy of the air flowing through the rotor is turned into electricity, but the wind blows without anything being burned. The comparison requires looking at fuel use, emissions and costs."
+         },
+         {
+           "text": "The efficiency of the wind turbine has been calculated wrongly, because no power plant can exceed an efficiency of 0.40.",
+diff --git a/fysiikkalabra/content/en/FY3/fy3-15/lesson.md b/fysiikkalabra/content/en/FY3/fy3-15/lesson.md
+index 2eb464464..8f52bdf89 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-15/lesson.md
++++ b/fysiikkalabra/content/en/FY3/fy3-15/lesson.md
+@@ -89,14 +89,14 @@ No. Electricity can be used for anything and transmitted far, but district heati
+ <figure class="unit-photo"><img src="pics/fy3/nesjavellir.webp" alt="White power plant buildings in a green valley among mountains, with a tall white cloud rising from one of them."><figcaption>The Nesjavellir geothermal power plant in Iceland produces electricity and district heat. The cloud rising from the plant is condensed water vapour that carries waste heat to the surroundings.</figcaption></figure>
+ 
+ ## Formula: Efficiency of a power plant
+-The efficiency of one step or of the whole plant is the ratio of the useful energy obtained, the output work, to the energy brought in, the input work. The same ratio follows from the powers: the output power divided by the input power. The power of waste heat is the part of the input power that is not put to use:
++The efficiency of one step or of the whole plant is the ratio of the useful energy obtained, the output work, to the energy brought in, the energy input. The same ratio follows from the powers: the output power divided by the input power. The power of waste heat is the part of the input power that is not put to use:
+ ```kaavat
+ efficiency :: \eta = \frac{W_\text{a}}{W_\text{o}} = \frac{P_\text{a}}{P_\text{o}}
+ ```
+ ```latex
+ P_\text{h} = P_\text{o} - P_\text{a}
+ ```
+-where $\eta$ is the efficiency (often as a percentage), $W_\text{a}$ is the output work, the useful energy obtained (J), $W_\text{o}$ is the input work, the energy brought in (J), $P_\text{a}$ is the output power, the useful power obtained (W), $P_\text{o}$ is the input power, the power brought in, for example the fuel power (W), and $P_\text{h}$ is the power of waste heat (W). The subscripts follow the Finnish formula tables: a for *anto* (output) and o for *otto* (input); the subscript of $P_\text{o}$ is the letter o, not zero. In a power plant the steps are in series, and the chain starts from the input power $P_\text{o}$. The output power of each step is the product of its efficiency and the power coming in:
++where $\eta$ is the efficiency (often as a percentage), $W_\text{a}$ is the output work, the useful energy obtained (J), $W_\text{o}$ is the energy input, the energy brought in (J), $P_\text{a}$ is the output power, the useful power obtained (W), $P_\text{o}$ is the input power, the power brought in, for example the fuel power (W), and $P_\text{h}$ is the power of waste heat (W). The subscripts follow the Finnish formula tables: a for *anto* (output) and o for *otto* (input); the subscript of $P_\text{o}$ is the letter o, not zero. In a power plant the steps are in series, and the chain starts from the input power $P_\text{o}$. The output power of each step is the product of its efficiency and the power coming in:
+ ```latex
+ \begin{aligned}
+ P_1 &= \eta_1 P_\text{o} \\
+diff --git a/fysiikkalabra/content/en/FY3/fy3-16/lesson.md b/fysiikkalabra/content/en/FY3/fy3-16/lesson.md
+index 503b87b6c..e11b5bc66 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-16/lesson.md
++++ b/fysiikkalabra/content/en/FY3/fy3-16/lesson.md
+@@ -35,7 +35,7 @@ Why do the stones cool down at once when water is thrown on them?
+ Vaporising $0.20\,\text{kg}$ of water takes $452\,\text{kJ}$, far more than warming it ($67\,\text{kJ}$), and this energy is taken from the stones.
+ ```
+ 
+-A car's coolant carries the waste heat of the engine to the radiator. Power is energy per second, so the power transferred depends on the mass of liquid carried per second and on its rise in temperature in the engine. With the same power, a larger mass flow means a smaller rise in temperature. Water has a large specific heat capacity, $4190\,\text{J/(kg}\cdot\text{K)}$, but it freezes in frost and boils easily, so glycol is mixed with it. The mixture withstands frost and heat, but its specific heat capacity is lower, about $3500\,\text{J/(kg}\cdot\text{K)}$.
++A car's coolant carries the waste heat of the engine to the radiator. Power is energy per second, so the power transferred depends on the mass of liquid carried per second and on its rise in temperature in the engine. With the same power, a larger mass flow means a smaller rise in temperature. Water has a large specific heat capacity, $4190\,\text{J/(kg}\cdot\text{K)}$, but it freezes in sub-zero weather and boils easily, so glycol is mixed with it. The mixture withstands frost and heat, but its specific heat capacity is lower, about $3500\,\text{J/(kg}\cdot\text{K)}$.
+ 
+ ## Formula: Energy balance
+ When energy is transferred into a system with power $P$ during a time $t$, the energy $Pt$ is shared between the heating of the parts of the system and the changes of state:
+diff --git a/fysiikkalabra/content/en/FY3/fy3-2/inquiry.json b/fysiikkalabra/content/en/FY3/fy3-2/inquiry.json
+index 820685e9e..42ea9722f 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-2/inquiry.json
++++ b/fysiikkalabra/content/en/FY3/fy3-2/inquiry.json
+@@ -366,7 +366,7 @@
+         {
+           "text": "About $98\\,\\text{J}$.",
+           "correct": true,
+-          "feedback": "Correct. In the lift the force is upwards and the motion is upwards, so $$\\begin{aligned} W &= G h \\\\ &= 98.1\\,\\text{N} \\cdot 1.0\\,\\text{m} \\\\ &\\approx 98\\,\\text{J} \\end{aligned}$$. When carrying horizontally, the supporting force is vertical and the motion is horizontal, so the force is perpendicular to the motion and does no work."
++          "feedback": "Correct. While lifting, the force is upwards and the motion is upwards, so $$\\begin{aligned} W &= G h \\\\ &= 98.1\\,\\text{N} \\cdot 1.0\\,\\text{m} \\\\ &\\approx 98\\,\\text{J} \\end{aligned}$$. When carrying horizontally, the supporting force is vertical and the motion is horizontal, so the force is perpendicular to the motion and does no work."
+         },
+         {
+           "text": "About $590\\,\\text{J}$.",
+@@ -378,7 +378,7 @@
+         },
+         {
+           "text": "$0\\,\\text{J}$, because the speed of the crate does not change.",
+-          "feedback": "The work done by a force does not depend on whether the speed changes. In the lift the supporting force and the displacement point in the same direction, so the force does positive work, $98\\,\\text{J}$. Only over the horizontal part is the work zero."
++          "feedback": "The work done by a force does not depend on whether the speed changes. While lifting, the supporting force and the displacement point in the same direction, so the force does positive work, $98\\,\\text{J}$. Only over the horizontal part is the work zero."
+         }
+       ]
+     },
+diff --git a/fysiikkalabra/content/en/FY3/fy3-6/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-6/exercises/exercises.json
+index a6afb3623..f6167cf1f 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-6/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-6/exercises/exercises.json
+@@ -349,7 +349,7 @@
+     {
+       "id": "fy3-6-L3-03",
+       "level": 3,
+-      "text": "A heat store is being planned for a cabin, in which summer solar heat is stored.\n\nThe options are $1.0\\,\\text{m}^3$ of water, whose mass is $1000\\,\\text{kg}$, or dry sand, of which there is $1600\\,\\text{kg}$ in a cubic metre. The temperature of each store varies between $20\\,{}^\\circ\\text{C}$ and $70\\,{}^\\circ\\text{C}$.\n\nHow many cubic metres of sand are needed for it to store as much energy as the water store? Justify why the ratio of the volumes is smaller than the ratio of the specific heat capacities. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific heat capacity of sand is $800\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
++      "text": "A heat store, in which summer solar heat is stored, is being planned for a cabin.\n\nThe options are $1.0\\,\\text{m}^3$ of water, whose mass is $1000\\,\\text{kg}$, or dry sand, of which there is $1600\\,\\text{kg}$ in a cubic metre. The temperature of each store varies between $20\\,{}^\\circ\\text{C}$ and $70\\,{}^\\circ\\text{C}$.\n\nHow many cubic metres of sand are needed for it to store as much energy as the water store? Justify why the ratio of the volumes is smaller than the ratio of the specific heat capacities. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$ and the specific heat capacity of sand is $800\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+       "answer": 3.3,
+       "unit": "m³",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/en/FY3/fy3-7/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-7/exercises/solutions.md
+index 69a28ff4e..4c6df8b8b 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-7/exercises/solutions.md
+@@ -379,7 +379,7 @@ $$m_\text{w} = \dfrac{0.300 \cdot 45.0}{35.0}\,\text{kg} = 0.386\,\text{kg}$$
+ 
+ **Answer:** a) $23.5\,\text{g}$, three significant figures like the mass $0.300\,\text{kg}$; b) $0.386\,\text{kg}$, which is about $16$ times the mass of the steam.
+ 
+-**Model answer:** One kilogram of steam cooling to $65\,{}^\circ\text{C}$ gives out a total of $2\,406\,650\,\text{J}$, but one kilogram of water at the same temperature gives out only $4190 \cdot 35.0\,\text{J} = 146\,650\,\text{J}$.
++**Model answer:** One kilogram of steam cooling to $65\,{}^\circ\text{C}$ gives out a total of $2\,406\,650\,\text{J}$, but one kilogram of water just as hot as the steam gives out only $4190 \cdot 35.0\,\text{J} = 146\,650\,\text{J}$.
+ 
+ Most of the energy given out by the steam, about $94\,\%$, is released in condensation while the temperature stays constant.
+ 
+@@ -437,7 +437,7 @@ $$
+ 
+ In the simulation this shows as the regular structure of the solid breaking up on heating. The mean kinetic energy of the particles does not increase during this time, so the temperature stays at the melting point until all of the substance has melted. The chemical bonds inside the molecules do not break.
+ 
+-The word “necessarily” is in place: before and after the change of state the same energy increases the kinetic energy of the particles and the temperature rises, and the temperature stays constant only for a pure substance at constant pressure.
++The word “necessarily” is needed: before and after the change of state the same energy increases the kinetic energy of the particles and the temperature rises, and the temperature stays constant only for a pure substance at constant pressure.
+ 
+ **Formula:** $Q = sm$, and the asked $Q$ is already solved.
+ 
+diff --git a/fysiikkalabra/content/en/FY3/fy3-8/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-8/exercises/exercises.json
+index 5b315f2b4..88982a8a9 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-8/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-8/exercises/exercises.json
+@@ -439,7 +439,7 @@
+         "model",
+         "reasoning"
+       ],
+-      "text": "The glass bulb of a liquid thermometer contains ethanol, whose volume at $10\\,{}^\\circ\\text{C}$ is $1.00\\,\\text{cm}^3$ and which fills the bulb exactly. The ethanol rises from the bulb into a glass capillary tube with an inner radius of $0.30\\,\\text{mm}$. Use $\\gamma = 1.1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ for ethanol and $\\alpha = 9.0 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ for glass, and assume that the coefficients are constant over the temperature range $10\\,{}^\\circ\\text{C} \\ldots 30\\,{}^\\circ\\text{C}$. The inner volume of the bulb grows in the same way as an equal piece of glass, and the cross-sectional area of the capillary is assumed to be constant.\n\na) Calculate how many millimetres the column of ethanol rises in the capillary when the temperature rises from $10\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$.\n\nb) By what percentage would the rise be greater if the expansion of the bulb were ignored?\n\nc) Calculate how much water would rise in the same device, and use it to justify why water is not suitable as the liquid of a liquid thermometer.\n\nThe answer field takes the result of part a) in millimetres.",
++      "text": "The glass bulb of a liquid thermometer contains ethanol, whose volume at $10\\,{}^\\circ\\text{C}$ is $1.00\\,\\text{cm}^3$ and which fills the bulb exactly. The ethanol rises from the bulb into a glass capillary tube with an inner radius of $0.30\\,\\text{mm}$. Use $\\gamma = 1.1 \\cdot 10^{-3}\\,\\tfrac{1}{\\text{K}}$ for ethanol and $\\alpha = 9.0 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$ for glass, and assume that the coefficients are constant over the temperature range $10\\,{}^\\circ\\text{C} \\ldots 30\\,{}^\\circ\\text{C}$. The inner volume of the bulb grows in the same way as an equal piece of glass, and the cross-sectional area of the capillary is assumed to be constant.\n\na) Calculate how many millimetres the column of ethanol rises in the capillary when the temperature rises from $10\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$.\n\nb) By what percentage would the rise be greater if the expansion of the bulb were ignored?\n\nc) Calculate how far water would rise in the same device, and use it to justify why water is not suitable as the liquid of a liquid thermometer.\n\nThe answer field takes the result of part a) in millimetres.",
+       "answer": 75.9,
+       "unit": "mm",
+       "tolerance": 0.03
+diff --git a/fysiikkalabra/content/en/FY3/fy3-8/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-8/exercises/solutions.md
+index 0a0736111..0a1fdbced 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-8/exercises/solutions.md
+@@ -114,7 +114,7 @@ So $\Delta l_\text{B} : \Delta l_\text{A} = 0.5 \cdot 3 = 1.5$, that is, the cha
+ 
+ Estimate: if the coefficient is about $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, rod A lengthens by about $0.5\,\text{mm}$ and rod B by about $0.7\,\text{mm}$.
+ 
+-The shorter rod lengthens more, because its temperature rises three-fold even though its initial length is only half. The change would triple only if the rods were equally long.
++The shorter rod lengthens more, because its temperature rises by three times as many kelvins even though its initial length is only half. The change would triple only if the rods were equally long.
+ 
+ ## fy3-8-L3-01
+ **Given:** steel gear, diameter of the hole $d_0 = 75.000\,\text{mm}$ at the temperature $T_0 = 20\,{}^\circ\text{C}$, diameter of the axle $d = 75.090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (given in the problem)
+@@ -307,7 +307,7 @@ Model answer b): without the expansion of the bulb the rise would be $\dfrac{22.
+ 
+ Model answer c): with water $\gamma = 0.21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ the growth in volume would be $4.2\,\text{mm}^3$, of which the bulb's share $0.54\,\text{mm}^3$ leaves $3.66\,\text{mm}^3$, that is a rise of only $12.9\,\text{mm}$.
+ 
+-That is less than a fifth of the rise of the ethanol, so the scale would be dense and the uncertainty of reading large. In addition, water shrinks over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ and freezes, so the column would not work correctly in the cold.
++That is less than a fifth of the rise of the ethanol, so the scale marks would be very close together and the uncertainty of reading large. In addition, water shrinks over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ and freezes, so the column would not work correctly in the cold.
+ 
+ **Reasonableness:** The density of the scale is $\dfrac{75.9\,\text{mm}}{20\,\text{K}} = 3.8\,\tfrac{\text{mm}}{\text{K}}$, so reading one degree is possible, and the length of the column, $76\,\text{mm}$, fits in an ordinary thermometer. The relative growth in the volume of the ethanol is $1.1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 2.2\,\%$ and that of the bulb only $0.054\,\%$, so the effect of the bulb is small, as the result shows.
+ 
+@@ -353,7 +353,7 @@ $$
+ The area $A$ cancels.
+ **Conversions:** The change in temperature is the same in degrees Celsius and in kelvins, so $\Delta T = 0.30\,\text{K}$. The height is in metres, so $\Delta h$ comes out in metres; finally $1\,\text{m} = 1000\,\text{mm}$.
+ **Substitution:** a) $$\begin{aligned} v &= \dfrac{\Delta h_\text{sea}}{\Delta t} \\ &= \dfrac{115.8\,\text{mm}}{33.8\,\text{a}} \\ &= 3.43\,\tfrac{\text{mm}}{\text{a}} \end{aligned}$$ c) $$\begin{aligned} \Delta h &= \gamma h_0 \Delta T \\ &= 2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \\ &\cdot 0.30\,\text{K} \\ &= 0.060\,\text{m} \\ &= 60\,\text{mm} \end{aligned}$$
+-**Answer:** c) $\Delta h = 60\,\text{mm}$, that is $6.0\,\text{cm}$, two significant figures, like the data $0.30\,{}^\circ\text{C}$ and $2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}}$. a) With this dated material $v \approx 3.4\,\tfrac{\text{mm}}{\text{a}}$. With values read on another day the result can differ slightly from this: the correct answer is the rate calculated correctly from your own readings, when the reading day and the values read are stated.
++**Answer:** c) $\Delta h = 60\,\text{mm}$, that is $6.0\,\text{cm}$, two significant figures, like the data $0.30\,{}^\circ\text{C}$ and $2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}}$. a) With the data as read on that date $v \approx 3.4\,\tfrac{\text{mm}}{\text{a}}$. With values read on another day the result can differ slightly from this: the correct answer is the rate calculated correctly from your own readings, when the reading day and the values read are stated.
+ **Model answer a):** The sea level has risen through the whole measurement period: from the beginning of 1993 to October 2026 by about $116\,\text{mm}$, on average about $3.4\,\text{mm}$ per year.
+ 
+ The curve does not rise evenly: it shows a rise and a fall every year. According to the source, the data includes the seasonal cycle of the sea level. A rate calculated from the two end points tells neither this variation nor whether the rise has become faster during the period.
+diff --git a/fysiikkalabra/content/en/FY3/fy3-8/inquiry.json b/fysiikkalabra/content/en/FY3/fy3-8/inquiry.json
+index 8daba5acb..5cdf4c17e 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-8/inquiry.json
++++ b/fysiikkalabra/content/en/FY3/fy3-8/inquiry.json
+@@ -237,7 +237,7 @@
+       "after": [
+         "exp-1"
+       ],
+-      "prompt": "Write, based on the table of experiment 1: how did the change in length $\\Delta l$ depend on the change in temperature $\\Delta T$? Why was the change at $120\\,{}^\\circ\\text{C}$ twice the change at $70\\,{}^\\circ\\text{C}$, although $120/70$ is not $2$? What did the frost trial show, and how does the motion of the particles in the micro model explain the observation?",
++      "prompt": "Write, based on the table of experiment 1: how did the change in length $\\Delta l$ depend on the change in temperature $\\Delta T$? Why was the change at $120\\,{}^\\circ\\text{C}$ twice the change at $70\\,{}^\\circ\\text{C}$, although $120/70$ is not $2$? What did the trial below freezing show, and how does the motion of the particles in the micro model explain the observation?",
+       "model": "The change in length was directly proportional to the change in temperature from $20\\,{}^\\circ\\text{C}$: at $70\\,{}^\\circ\\text{C}$ $\\Delta T = 50\\,\\text{K}$ and $\\Delta l = 6.0\\,\\text{mm}$, at $120\\,{}^\\circ\\text{C}$ $\\Delta T = 100\\,\\text{K}$ and $\\Delta l = 12.0\\,\\text{mm}$. What matters is the change in temperature, not the temperature itself. In the frost ($-30\\,{}^\\circ\\text{C}$) $\\Delta T$ and $\\Delta l$ are negative: the rod gets shorter. In the micro model the particles vibrate over a wider range when they warm up, and because particles move apart more easily than they come closer, their average distance grows. The simulation calculates $\\Delta l$ from the formula and draws the change a hundred times exaggerated; a real $\\alpha$ is measured, for example, by heating a rod and measuring the lengthening with a dial gauge.",
+       "criteria": [
+         "I used the numbers in the table and the change in temperature $\\Delta T$.",
+diff --git a/fysiikkalabra/content/en/FY3/fy3-9/exercises/exercises.json b/fysiikkalabra/content/en/FY3/fy3-9/exercises/exercises.json
+index e0c403d54..7e67c8f08 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-9/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY3/fy3-9/exercises/exercises.json
+@@ -118,7 +118,7 @@
+     {
+       "id": "fy3-9-L1-09",
+       "level": 1,
+-      "text": "A sealed air bag is filled at sea level, where the air pressure is $101\\,\\text{kPa}$. The volume of the air in the bag is then $2.0\\,\\textsf{l}$. The bag is carried in a backpack up to a height of $3000\\,\\text{m}$. Assume that the temperature of the air stays the same and no air escapes from the bag.\n\nLook up the air pressure at a height of $3000\\,\\text{m}$ in the MAFY table (mafytaulukot.fi). What is the volume of the air in the bag there?",
++      "text": "A bag is filled with air and sealed at sea level, where the air pressure is $101\\,\\text{kPa}$. The volume of the air in the bag is then $2.0\\,\\textsf{l}$. The bag is carried in a backpack up to a height of $3000\\,\\text{m}$. Assume that the temperature of the air stays the same and no air escapes from the bag.\n\nLook up the air pressure at a height of $3000\\,\\text{m}$ in the MAFY table (mafytaulukot.fi). What is the volume of the air in the bag there?",
+       "lookup": "MAFY",
+       "answer": 2.9,
+       "unit": "l",
+diff --git a/fysiikkalabra/content/en/FY3/fy3-9/exercises/solutions.md b/fysiikkalabra/content/en/FY3/fy3-9/exercises/solutions.md
+index 7d3e1279d..d29a657b7 100644
+--- a/fysiikkalabra/content/en/FY3/fy3-9/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY3/fy3-9/exercises/solutions.md
+@@ -49,7 +49,7 @@
+ **Answer:** $p_2 \approx 87.3\,\text{kPa}$, three significant figures. The pressure $101\,\text{kPa}$ and the temperatures in kelvins, $295\,\text{K}$ and $255\,\text{K}$ (from whole degrees $22\,{}^\circ\text{C}$ and $-18\,{}^\circ\text{C}$), all have three figures.
+ **Reasonableness:** The absolute temperature decreases by about $14\,\%$, so the pressure decreases by the same amount: $101\,\text{kPa} \cdot 0.86 \approx 87\,\text{kPa}$. The pressure drops by about $14\,\text{kPa}$, so the outside air pushes on the lid harder than the inside air.
+ 
+-A completely tight lid of half a square metre would experience an extra force of about $14\,\text{kPa} \cdot 0.5\,\text{m}^2 \approx 7\,\text{kN}$. In practice air leaks past the seals, and the lid opens again after a moment.
++A completely tight lid of half a square metre would experience an extra force of about $14\,\text{kPa} \cdot 0.5\,\text{m}^2 \approx 7\,\text{kN}$. In practice air leaks past the seals, and the lid can be opened again after a moment.
+ 
+ ## fy3-9-L2-01
+ **Given:** $V_1 = 6.8\,\textsf{l}$, $p_1 = 300.0\,\text{bar}$, $p_2 = 101\,\text{kPa}$, $1\,\text{bar} = 100\,\text{kPa}$, temperature constant
+@@ -70,7 +70,7 @@ At such a high pressure air no longer follows Boyle's law exactly: the product $
+ **Formula:** $$\begin{aligned} \dfrac{p_1}{T_1} &= \dfrac{p_2}{T_2} \\ T_2 &= \dfrac{T_1 p_2}{p_1} \\ \theta_2 &= T_2 - 273.15\,\text{K} \end{aligned}$$
+ **Conversions:** $T_1 = (20 + 273.15)\,\text{K} = 293.15\,\text{K}$. At the end the kelvins are converted back to degrees Celsius by subtracting $273.15$. The pressures do not need to be converted because they are in the same unit.
+ **Substitution:** $T_2 = \dfrac{293.15\,\text{K} \cdot 125\,\text{kPa}}{101\,\text{kPa}} = 362.81\,\text{K}$, so $\theta_2 = (362.81 - 273.15)\,{}^\circ\text{C} = 89.66\,{}^\circ\text{C}$
+-**Answer:** $\theta_2 \approx 90\,{}^\circ\text{C}$, in whole degrees Celsius. The temperature in kelvins, $T_2 = 362.8\,\text{K} \approx 363\,\text{K}$, has three figures, because the pressures $101\,\text{kPa}$ and $125\,\text{kPa}$ and $T_1 = 293\,\text{K}$ (from the whole degree $20\,{}^\circ\text{C}$) have three figures. When $273.15\,\text{K}$ is subtracted, the precision of the temperature is in units, so the result is given in whole degrees: $90\,{}^\circ\text{C}$.
++**Answer:** $\theta_2 \approx 90\,{}^\circ\text{C}$, in whole degrees Celsius. The temperature in kelvins, $T_2 = 362.8\,\text{K} \approx 363\,\text{K}$, has three figures, because the pressures $101\,\text{kPa}$ and $125\,\text{kPa}$ and $T_1 = 293\,\text{K}$ (from the whole degree $20\,{}^\circ\text{C}$) have three figures. When $273.15\,\text{K}$ is subtracted, the temperature is precise only to the nearest degree, so the result is given in whole degrees: $90\,{}^\circ\text{C}$.
+ **Reasonableness:** The pressure increases by a factor of $125/101 \approx 1.24$, so the temperature in kelvins must increase by $24\,\%$: $293\,\text{K} \cdot 1.24 \approx 363\,\text{K}$. The sauna benches are often at 80–$90\,{}^\circ\text{C}$, so the cork can really pop out.
+ 
+ If the calculation were done in degrees Celsius, the result would be $20\,{}^\circ\text{C} \cdot \dfrac{125}{101} \approx 25\,{}^\circ\text{C}$, and the cork would pop out already in a room. That is not true.
+@@ -127,9 +127,9 @@ The lungs cannot stretch that much, and lung tissue can be damaged by far smalle
+ 
+ The proportionality applies to the total pressure, not to the gauge pressure of the meter: the gauge pressure is the total pressure minus the atmospheric pressure, and there is still air in the tyre even when the gauge shows zero.
+ **Formula:** $$\begin{aligned} p_1 &= \Delta p_1 + p_0 \\ \dfrac{p_1}{T_1} &= \dfrac{p_2}{T_2} \\ p_2 &= \dfrac{p_1 T_2}{T_1} \\ \Delta p_2 &= p_2 - p_0 \end{aligned}$$
+-**Conversions:** The total pressure $p_1 = 250.0\,\text{kPa} + 101\,\text{kPa} = 351\,\text{kPa}$ (the precision of the sum is in units, because $101\,\text{kPa}$ is given to the precision of units). The temperatures in kelvins: $T_1 = (20 + 273.15)\,\text{K} = 293.15\,\text{K}$ and $T_2 = (-20 + 273.15)\,\text{K} = 253.15\,\text{K}$.
++**Conversions:** The total pressure $p_1 = 250.0\,\text{kPa} + 101\,\text{kPa} = 351\,\text{kPa}$ (the sum is precise to the nearest kilopascal, because $101\,\text{kPa}$ is given to the nearest kilopascal). The temperatures in kelvins: $T_1 = (20 + 273.15)\,\text{K} = 293.15\,\text{K}$ and $T_2 = (-20 + 273.15)\,\text{K} = 253.15\,\text{K}$.
+ **Substitution:** $p_2 = \dfrac{351\,\text{kPa} \cdot 253.15\,\text{K}}{293.15\,\text{K}} = 303.11\,\text{kPa}$, so $\Delta p_2 = 303.11\,\text{kPa} - 101\,\text{kPa} = 202.11\,\text{kPa}$
+-**Answer:** $\Delta p_2 \approx 202\,\text{kPa}$, three significant figures. The atmospheric pressure $101\,\text{kPa}$ is given to the precision of units, so both the total pressure $351\,\text{kPa}$ and $p_2 = 303\,\text{kPa}$ are known to the precision of units (three figures); also $T_1 = 293\,\text{K}$ and $T_2 = 253\,\text{K}$ have three figures. The difference $303 - 101$ keeps the units, so $202\,\text{kPa}$ has three figures.
++**Answer:** $\Delta p_2 \approx 202\,\text{kPa}$, three significant figures. The atmospheric pressure $101\,\text{kPa}$ is given to the nearest kilopascal, so both the total pressure $351\,\text{kPa}$ and $p_2 = 303\,\text{kPa}$ are known to the nearest kilopascal (three figures); also $T_1 = 293\,\text{K}$ and $T_2 = 253\,\text{K}$ have three figures. The difference $303 - 101$ is also precise to the nearest kilopascal, so $202\,\text{kPa}$ has three figures.
+ **Reasonableness:** The total pressure decreases by about $14\,\%$ ($253/293 \approx 0.86$): $351\,\text{kPa} \cdot 0.86 \approx 303\,\text{kPa}$. If the reading were substituted directly into the formula, the result would be $250\,\text{kPa} \cdot 0.86 \approx 216\,\text{kPa}$, which is wrong, because the gauge pressure is not proportional to the temperature.
+ 
+ The reading drops from $250\,\text{kPa}$ to $202\,\text{kPa}$, almost a fifth, so it is worth checking the tyres in frosty weather.
+diff --git a/fysiikkalabra/content/en/FY3/koe/tasks.json b/fysiikkalabra/content/en/FY3/koe/tasks.json
+index 44c0ccdac..df654fa44 100644
+--- a/fysiikkalabra/content/en/FY3/koe/tasks.json
++++ b/fysiikkalabra/content/en/FY3/koe/tasks.json
+@@ -1,5 +1,5 @@
+ {
+- "intro": "The exam covers the whole module: force as a measure of interaction and work, the thermodynamic system and temperature, pressure and hydrostatic pressure, internal energy and heat, the warming of matter and changes of state, thermal expansion, changes of state of gases and the equation of state of an ideal gas, heat engines and energy production, and heat transfer and climate change. The constants and material values that the tasks need are given in them. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
++ "intro": "The exam covers the whole module: force as a measure of interaction and work, the thermodynamic system and temperature, pressure and hydrostatic pressure, internal energy and heat, the warming of matter and changes of state, thermal expansion, gas processes and the equation of state of an ideal gas, heat engines and energy production, and heat transfer and climate change. The constants and material values that the tasks need are given in them. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+  "minutes": 120,
+  "max_points": 70,
+  "sections": [
+diff --git a/fysiikkalabra/content/en/FY3/sovella/solutions.md b/fysiikkalabra/content/en/FY3/sovella/solutions.md
+index 48319aab2..1d3ade522 100644
+--- a/fysiikkalabra/content/en/FY3/sovella/solutions.md
++++ b/fysiikkalabra/content/en/FY3/sovella/solutions.md
+@@ -140,7 +140,7 @@ The air has already left, so under the lid there is only water vapour and the wh
+ 
+ **Substitution:** $p = 101\,\text{kPa} + 80\,\text{kPa} = 181\,\text{kPa}$, which is between the rows $169.2\,\text{kPa}$ and $198.7\,\text{kPa}$. $T = 115\,{}^\circ\text{C} + 5\,{}^\circ\text{C} \cdot \dfrac{11.8\,\text{kPa}}{29.5\,\text{kPa}} = 115\,{}^\circ\text{C} + 2.0\,{}^\circ\text{C} = 117\,{}^\circ\text{C}$
+ **Answer:** $T \approx 117\,{}^\circ\text{C}$ to the nearest degree: the gauge pressure of the valve is given to two figures, and between the values of the table the curve bends slightly.
+-**Reasonableness:** The temperature is between $115\,{}^\circ\text{C}$ and $120\,{}^\circ\text{C}$ of the table and closer to $115\,{}^\circ\text{C}$, just like the pressure lies between theirs. If the gauge pressure $80\,\text{kPa}$ had been read from the table as such, the boiling temperature would have come out below $95\,{}^\circ\text{C}$, which is impossible for a cooker whose pressure is higher than the outside air.
++**Reasonableness:** The temperature is between $115\,{}^\circ\text{C}$ and $120\,{}^\circ\text{C}$ of the table and closer to $115\,{}^\circ\text{C}$, just as the pressure lies relative to the two corresponding table pressures. If the gauge pressure $80\,\text{kPa}$ had been read from the table as such, the boiling temperature would have come out below $95\,{}^\circ\text{C}$, which is impossible for a cooker whose pressure is higher than the outside air.
+ 
+ ### b)
+ **Find:** why the boiling temperature is higher and why food cooks faster
