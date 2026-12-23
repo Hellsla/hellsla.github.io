@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 64984f8f3d8bf49e
+CONTENT-HASH: 8f91916bf4fbb77a
 
 ## Blocking
 
 ## Polish
-- content/fi/FY6/fy6-8/lesson.md:50 — "jokaisesta coulombista, jolle lähde antaa energian $E$:n verran" uses E as an energy, which the new sentence at line 12 says it is not here — "Energian kannalta lähde antaa jokaista coulombia kohti energian, jonka lähdejännite $E$ ilmoittaa: siitä osuus $R_\text{s} I$ muuttuu …".
 
 ## Checked
-- Delta only: the new sentences on the symbol E.
-- E is energy in fy6-6 (E = Pt) and fy6-7, as the sentence says; here it is the source voltage in volts.
-- 1,5 V = 1,5 J/C agrees with the text before it.
-- fy6-9 keeps E as the source voltage; no conflict.
-- Hash the same at the start and at the end.
+- Delta only: the energy sentences of lesson.md:50.
+- Right: a source voltage of E volts means E joules per coulomb. Of these, R_s·I joules become the battery's internal energy and U = E − R_s·I joules go to the outer circuit; the parts add up.
+- E is no longer used as an energy, so the sentence agrees with the note that E is here the source voltage. The earlier Polish item is resolved.
+- The heat wording follows the guardrails (sisäenergiaksi, and the battery warms).
+- Content hash the same at the start and the end.

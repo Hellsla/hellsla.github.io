@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 757f9ffc9e5aefc2
+CONTENT-HASH: cbc1c40793532eda
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] fy5-10-example-390-1 — the box is titled "Pulssi narussa", but the example now speaks of a "paksu köysi" throughout — retitle "Pulssi köydessä".
 
 ## Checked
-- Delta: birth figure description now says "Rintaman edellä naru on levossa".
-- fy5-10-fig-7-390: the rope ahead of each dashed front is straight, so the new wording matches the picture; labels and v arrow legible, nothing clipped.
-- fy5-10-theory-1280-1 and -2: figures beside their paragraphs, layout intact.
+- fy5-10-example-390-1 and -2: the changed problem and principle text reads fluently with consistent "köysi" inflection; all seven stages, formulas and line breaks are intact, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

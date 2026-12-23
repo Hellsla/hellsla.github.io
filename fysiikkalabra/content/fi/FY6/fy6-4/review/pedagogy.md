@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a799aefb5814fae9
+CONTENT-HASH: da84e1ff249f8cbe
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Koe 2:n intro: "suurempi kuin pienemmän vastuksen resistanssi" on kieliopillinen ja vertaa nyt resistanssia resistanssiin; kysymys ei paljasta vastausta.
-- lesson.md: "aina vähintään 100 Ω" on täsmällinen myös rajalla R2 = 0 ja sopii viereiseen kuvaajaan.
-- Ennusteet, kokeet ja kuvat ennallaan.
+- The parallel-resistance claim now states its condition R2 > 0, matching the graph, and the 50 Ω reading still follows.
+- No prediction or experiment disclosed; wording is clear.

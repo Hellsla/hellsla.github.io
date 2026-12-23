@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a799aefb5814fae9
+CONTENT-HASH: da84e1ff249f8cbe
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] lesson.md, paragraph above the R-graph — "jää aina pienemmäksi kuin kumpikaan vastuksista" compares a resistance with a resistor, the wording now corrected in Koe 2 — write "pienemmäksi kuin kummankaan vastuksen resistanssi".
+- none
 
 ## Checked
-- fy6-4-theory-1280-2: "aina vähintään $100\,\Omega$" renders in LaTeX and reads naturally; paragraph, formula boxes and graph below are intact.
-- fy6-4-exp-koe-2-390-1: the revised question "pienemmän vastuksen resistanssi" wraps cleanly on the phone; initial-state box, circuit and controls unaffected.
+- Delta (the R2-greater-than-zero sentence): fy6-4-theory-1280-2.
+- The sentence reads clearly, LaTeX renders, and the formula boxes and the graph below keep their layout.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

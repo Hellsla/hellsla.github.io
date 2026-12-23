@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 08c2891753707613
+CONTENT-HASH: 69e2a65a1b79c7cf
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-14/inquiry.json:231 — still open from the last report: the prompt says "soitetun sävelen", but the student in the text sang a vowel — "lauletun sävelen".
+- inquiry.json:274 — the task text still says "alueen leveys kertoo, kuinka voimakas ääni on", while the corrected hint and solution (lines 282, 296) say "korkeimmillaan". Along the time axis every bulge is equally wide, so "leveys" can mislead. — Write "alueen korkeus"; en and fi-easy have the same leftover.
 
 ## Checked
-- Delta only: osasävel definition, new core example (violin tuned by beats), Doppler example moved to an optional activity, lesson-answers.py.
-- Osasävel: the first partial is f₁ and the second, 2f₁, is the first overtone. This agrees with fy5-13 (yläsävel = above the fundamental) and with the spectrum item's feedback.
-- Beats: |f − 440| = 3 Hz gives 437 or 443 Hz. Raising the string by 1 Hz gives 2 Hz from 437 and 4 Hz from 443, so slower beats select 437 Hz only.
-- Mechanism: tightening raises the wave speed in the string and so the frequency, as in fy5-13. The theory's tuning paragraph says the same.
-- The reasonableness check tests the rejected alternative, so it is a real check. The assert in lesson-answers.py tests the same condition.
-- Doppler example: the text is the same apart from its heading. Recomputed: 341,10 Hz, 285,78 Hz, 55,3 Hz. Its formulas are in the section marked Lisätiedoksi, so optional status fits.
-- inquiry.json: both sections named by the two theory activities exist in lesson.md.
-- Hash the same at the start and at the end.
+- Delta only: "lauletun sävelen" in the spectrum item, "korkeimmillaan" in the beat graph's hint and solution, and the spelling of "ääniraudalla" in a figure description.
+- "Lauletun" agrees with the item's text, where the student sings a vowel; the earlier Polish item is resolved.
+- Viewed the beat figure: the filled band is tallest at 0, 0,25, 0,50, 0,75 and 1,00 s, as the solution now says, and pinches four times.
+- Recomputed: T_H = 0,25 s gives 4,0 Hz; the other fork is 436 or 444 Hz.
+- The "leveys" sentence is not a false claim (a band's width can be read across it), so it is Polish and not Blocking.
+- Content hash the same at the start and the end.

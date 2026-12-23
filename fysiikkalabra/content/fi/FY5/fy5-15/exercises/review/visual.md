@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cf1e75f3da25f7c9
-SCOPE: delta added-exercise from 6e8c288a49a9ffda base 16be6589b711
+CONTENT-HASH: 769007c3a1cd50b9
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] fy5-15-L2-10 solution, Vastaus — the line after the answer box begins with a stray semicolon ("; perustelu: …") — start it as its own sentence: "Perustelu: teho leviää pallopinnalle, …".
-- [Minor] fy5-15-L2-10 solution, Järkevyys — "8 m 1,2·10^-6 W/m²" runs two quantities together; add "on" ("ja etäisyydellä $8\,\text{m}$ se on …").
+- none
 
 ## Checked
-- Captures fy5-15-open-exercises-L2-1280-11 (task reasons, feedback, solution start, Arvio chain) and -12 (Tarkempi lasku, Vastaus, Järkevyys with the dB chain): fractions and exponents legible, rows aligned at `=`, no clipping.
-- Other exercises not re-reviewed (delta).
+- Delta, opened and captured at 390 px from the current preview: the order-of-magnitude feedback (8 · 10^-7 W/m^2 and the factor-3 rounding), the wrong r^2 feedback, and the "3,2-kertaista intensiteettiä" solution line.
+- LaTeX renders, decimal comma and units correct, Finnish fluent, nothing clipped.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

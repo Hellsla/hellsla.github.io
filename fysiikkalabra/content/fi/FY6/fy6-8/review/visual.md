@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 64984f8f3d8bf49e
+CONTENT-HASH: 8f91916bf4fbb77a
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] lesson.md, "Paristo on lähde ja vastus yhdessä": the added E sentences make one long paragraph; start a new one at "Virta kulkee kuitenkin".
+- [Minor] lesson.md, "Napajännite pienenee" — for science: "E joulea", "R_s I joulea", "U joulea" put a unit after symbols of voltages (V); consider "energian, jonka lukuarvo joulessa on sama kuin E:n voltteina" or "energian E · 1 C".
 
 ## Checked
-- batch delta review: fig-1..9 and 12-390, sim-390, fig-row-1280, theory-1280-1; the added sentences render cleanly.
+- Delta (the energy-per-coulomb sentences): the paragraph captured at 390 px from the current preview. It wraps cleanly, LaTeX renders, Finnish is fluent.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

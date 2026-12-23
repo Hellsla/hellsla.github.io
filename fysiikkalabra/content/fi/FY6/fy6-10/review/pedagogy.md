@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 380dee2c73ed6a79
+CONTENT-HASH: 07c9a93c372d74c9
 
 ## Blocking
+(none)
 
 ## Polish
-- inquiry.json:214 (koe-2 intro) — the model answer now says $q_2$ was changed to a negative charge of the same magnitude, but the intro only asks for some negative charge, so the student's table may show a different force — write "kokeile lopuksi yhtä suurta negatiivista varausta ($-20\,\text{nC}$)".
+(none)
 
 ## Checked
-- Scope: the delta (hook question, lesson opening question, johtopäätös model answer); the rest as approved.
-- "seinä ei ole varautunut" is accurate (the wall is neutral yet polarised), matches the hook text, and discloses no answer.
-- "Same magnitude" makes the model answer's claim (force unchanged, spheres attract) correct.
-- Language of the changed sentences is correct; no effect on workload, figures or layout.
+- Grounding: the added order (remove the wire first, then the charged body) supplies the causal step a student needs to understand why charge remains.
+- Insulator: ”vapaasti paikasta toiseen” now explains polarisation correctly and fits the next sentence.
+- No prediction or question is disclosed; figures unchanged by this diff.

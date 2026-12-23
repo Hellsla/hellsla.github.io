@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 08c2891753707613
+CONTENT-HASH: 69e2a65a1b79c7cf
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] Esimerkki 1, Tulos (vaihe 6/7) — "kieli oli ääniraudan alapuolella" is colloquial for a frequency — write "kielen taajuus oli ääniraudan taajuutta pienempi: $437\,\text{Hz}$".
+- none
 
 ## Checked
-- Delta: example-390 and stage-sovella-390-1, -2: new violin example, all seven stages; Doppler example now the closed "Syventävä" box "Esimerkki 2: Junan äänimerkki", numbering 1–4 consistent. Maths renders, nothing clipped.
-- stage-selita-390-3: new sentence on osasävelet; -4, -5: the beat formula and figure, same symbol $f_\text{H}$ as in the example.
-- contact-1: opening, simulation and figures intact.
+- Delta: "lauletun sävelen" prompt, the "korkeimmillaan" hint and solution line, opened and captured at 390 px from the current preview. Wording matches, LaTeX renders.
+- fy5-14-example-390: the tuning example, seven stages, nothing clipped.
+- fy5-14-theory-1280-2: harmonic-series paragraph and the figures beside the text, layout intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
