@@ -28,13 +28,9 @@ def _comb(f, y, xl, xr):
 
 
 def title():
-    f = Fig("k38-title", 540, "Sillan kampaliitos ylhäältä: pakkasella hampaiden päihin jää leveä rako, helteellä kapea.", size=40)
-    f.tex(300, 30, r"\text{pakkasella}", "middle", COLD, 44, 320)
-    _comb(f, 60, 190, 360)
-    f.tex(300, 300, r"\text{helteellä}", "middle", HOT, 44, 320)
-    _comb(f, 330, 236, 360)
-    f.arrow(70, 420, 190, 420, INK, 9, 30)
-    return f.svg()
+    f = Fig("k38-title", 540, "Sillan kampaliitos ylhäältä.", size=40)
+    _comb(f, 180, 222, 380)
+    return re.sub(r'viewBox="[^"]*"', 'viewBox="0 130 600 280"', f.svg(), count=1)
 
 
 def _opt(fid, cold, warm, r_warm=16):

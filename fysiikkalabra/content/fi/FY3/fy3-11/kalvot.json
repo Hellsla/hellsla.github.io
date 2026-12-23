@@ -198,10 +198,12 @@
      "f": false
     },
     {
-     "p": "Kun kaasu laajenee **vakiopaineessa**, siihen tehty työ on **negatiivinen**: $W = -p\\,\\Delta V$."
+     "p": "Kun kaasu laajenee **vakiopaineessa**, siihen tehty työ on **negatiivinen**: $W = -p\\,\\Delta V$.",
+     "f": "g1"
     },
     {
-     "math": "\\Delta U = Q - p\\,\\Delta V"
+     "math": "\\Delta U = Q - p\\,\\Delta V",
+     "f": "g2"
     },
     {
      "p": "Sisäenergia kasvaa **vähemmän** kuin kaasuun tuotu lämpö."

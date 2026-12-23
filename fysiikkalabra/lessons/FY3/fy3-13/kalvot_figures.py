@@ -174,10 +174,12 @@ def how_far():
 
 def whole_clean():
     f = Fig("kal313-meas", 500, "Koko lämpötila-alue: mitatut pisteet vain välillä 10–100 °C, muu suora on katkoviivajatketta nollapaineeseen.", size=34)
-    f.rect(wx(10), 80, wx(100) - wx(10), 320, COLD_LIGHT)
+    f.add('<g class="f" data-f="g1">'); f.rect(wx(10), 80, wx(100) - wx(10), 320, COLD_LIGHT); f.add("</g>")
     _whole(f); _extrap(f, BEST); _measured(f, 7)
+    f.add('<g class="f" data-f="g1">')
     f.tex(wx(60), 52, r"\text{mitattu}", "middle", INK, 34, 180)
     f.tex(wx(-150), wy(100), r"\text{ei mitattu}", "middle", MUTED, 36, 220)
+    f.add("</g>")
     return crop(f.svg(), 14, 6, 590, 494)
 
 

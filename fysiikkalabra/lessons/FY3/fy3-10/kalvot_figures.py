@@ -113,7 +113,9 @@ def particles():
             iny = 1 if y == 30 else -1 if y == 390 else 0
             tx, ty = -iny, inx
             f.line(x + inx * 8 + tx * 12 * k, y + iny * 8 + ty * 12 * k, x + inx * 24 + tx * 22 * k, y + iny * 24 + ty * 22 * k, HOT, 4)
+    f.add('<g class="f" data-f="g1">')
     f.tex(300, 440, r"\text{törmäykset} \rightarrow \text{paine}", "middle", INK, 42, 560)
+    f.add("</g>")
     return f.svg()
 
 
@@ -172,10 +174,10 @@ def thermo():
     f = Fig("k310-thermo", 540, "Lämpömittari, jossa on rinnakkain celsius- ja kelvinasteikko: 0 astetta on 273,15 kelviniä ja 20 astetta 293,15 kelviniä.", size=40)
     f.rect(278, 40, 44, 400, WHITE, INK, 4, 22)
     f.circle(300, 460, 48, HOT, INK, 4)
-    f.rect(290, 200, 20, 230, HOT)
+    f.rect(290, 260, 20, 170, HOT)
     f.tex(150, 30, r"{}^\circ\text{C}", "middle", INK, 44, 200)
     f.tex(450, 30, r"\text{K}", "middle", INK, 44, 200)
-    for y, c, k in ((100, "100", "373{,}15"), (200, "20", "293{,}15"), (300, "0", "273{,}15")):
+    for y, c, k in ((100, "100", "373{,}15"), (260, "20", "293{,}15"), (300, "0", "273{,}15")):
         f.line(250, y, 350, y, INK, 4)
         f.tex(150, y, c, "middle", INK, 42, 180)
         f.tex(460, y, k, "middle", INK, 42, 200)

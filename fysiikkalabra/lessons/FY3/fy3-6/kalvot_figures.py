@@ -203,7 +203,7 @@ def cal():
     f = Fig("kal36-cal", 460, "Kalorimetri ennen upotusta: eristetyssä astiassa 0,300 kg vettä 20,0 celsiusasteessa ja sen yläpuolella 0,200 kg:n metallikappale 100,0 celsiusasteessa.", size=34)
     _vessel(f, 220, 210, 370, 240)
     f.line(170, 10, 170, 80, INK, 3)
-    f.rect(130, 80, 80, 80, COPPER, INK, 3, 8)
+    f.rect(130, 80, 80, 80, "#b4bac2", INK, 3, 8)
     f.arrow(170, 170, 170, 232, INK, 6, 20)
     f.tex(235, 100, r"100{,}0\,{}^\circ\text{C}", "start", HOT, 38, 220)
     f.tex(235, 145, r"0{,}200\,\text{kg}", "start", INK, 38, 200)
@@ -215,7 +215,7 @@ def cal():
 def cal_after():
     f = Fig("kal36-cala", 440, "Kalorimetri lopussa: metallikappale on vedessä, ja molempien lämpötila on 24,5 celsiusastetta. Metalli on luovuttanut lämpöä veteen.", size=40)
     _vessel(f, 270, 40, 300, 340)
-    f.rect(140, 205, 90, 90, COPPER, INK, 3, 8)
+    f.rect(140, 205, 90, 90, "#b4bac2", INK, 3, 8)
     f.block_arrow(240, 250, 360, 250, HEAT, 24, 56, 38)
     f.tex(322, 184, r"\text{siirtynyt } Q", "middle", HEAT, 34, 200)
     f.tex(270, 130, r"T = 24{,}5\,{}^\circ\text{C}", "middle", INK, 42, 300)
@@ -232,10 +232,12 @@ def lake():
     f.rect(450, 225, 90, 70, "#a8432f", INK, 3)
     f.path("M440,228 L495,182 L550,228 Z", IRON, INK, 3)
     f.rect(478, 250, 30, 26, "#ffd966")
+    f.add('<g class="f" data-f="g1"></g><g class="f" data-f="g2">')
     for x in (80, 170, 260):
         f.path(f"M{x},262 q-18,-24 0,-48 t0,-48 t0,-40", stroke=HEAT, w=8)
         f.path(f"M{x - 14},132 L{x},108 L{x + 14},132", stroke=HEAT, w=8)
     f.tex(175, 70, r"\text{lämpöä ilmaan}", "middle", WHITE, 40, 340)
+    f.add("</g>")
     f.tex(150, 350, r"\text{järvi}", "middle", WHITE, 44, 130)
     return f.svg()
 

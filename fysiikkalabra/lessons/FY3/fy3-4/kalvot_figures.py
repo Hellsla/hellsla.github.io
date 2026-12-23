@@ -31,7 +31,10 @@ def _arrows(f, face, top, bottom, longest, count=5, w=7):
 def title():
     f = Fig("k34-title", 540, "Pato sivulta: veden paine työntää patoa sitä voimakkaammin, mitä syvemmällä kohta on.", size=40)
     face, top, bottom = 350, 80, 490
-    _dam(f, face, top, bottom, 60, 220, 50)
+    water(f, 50, top, face - 50, bottom - top)
+    f.rect(40, bottom, 440, 24, SAND, INK, 2.5)
+    f.line(face, top - 26, face, bottom, INK, 5, "14 10")
+    f.tex(430, 300, "?", "middle", INK, 90, 120)
     _arrows(f, face, top, bottom, 200)
     dim_v(f, 80, top, bottom)
     f.tex(104, 260, "h", "start", INK, 46)

@@ -22,7 +22,7 @@
    "keys": [
     "Paine: **voima alaa kohti**, $p = F/A$",
     "Nesteessä paine kasvaa **syvyyden** mukana",
-    "Miksi padon muuri on pohjalta paksu?"
+    "Millaisen muurin pato tarvitsee?"
    ]
   },
   {
@@ -246,30 +246,6 @@
    "notes": "Kuvaaja on suora: vakiotermi on pinnan paine, kulmakerroin ρg."
   },
   {
-   "type": "muistiinpano",
-   "id": "saanto",
-   "title": "Paine levossa olevassa nesteessä",
-   "cols": "c46",
-   "left": [
-    {
-     "p": "Riippuu vain **syvyydestä**, **tiheydestä** ja **pinnan paineesta**, ei astian muodosta.",
-     "f": false
-    },
-    {
-     "p": "Vaikuttaa **joka suuntaan** yhtä suurena."
-    },
-    {
-     "p": "Paineen aiheuttama voima on **kohtisuorassa** pintaa vastaan."
-    }
-   ],
-   "right": [
-    {
-     "fig": "kalvo/shapes",
-     "f": false
-    }
-   ]
-  },
-  {
    "type": "pohdi",
    "id": "putki",
    "title": "Kapea putki vai leveä allas?",
@@ -300,6 +276,30 @@
     }
    ],
    "notes": "Äänestys ensin: putki, allas vai yhtä suuri."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Paine levossa olevassa nesteessä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Riippuu vain **syvyydestä**, **tiheydestä** ja **pinnan paineesta**, ei astian muodosta.",
+     "f": false
+    },
+    {
+     "p": "Vaikuttaa **joka suuntaan** yhtä suurena."
+    },
+    {
+     "p": "Paineen aiheuttama voima on **kohtisuorassa** pintaa vastaan."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/shapes",
+     "f": false
+    }
+   ]
   },
   {
    "type": "pohdi",
