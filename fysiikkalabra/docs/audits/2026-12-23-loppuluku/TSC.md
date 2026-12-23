@@ -8,7 +8,7 @@ englanniksi, joten UUSI on englanniksi. Lainaukset ovat JSON-lähteen muodossa (
 
 - **Laskuvirheitä ei löytynyt tehtävien vastauksista.** Kaikki 16 oppitunnin ja 12 projektisivun luvut laskettiin uudelleen. Kaksi poikkeamaa:
   yksi väärä yksikkö (kohta 1) ja yksi välipyöristys (kohta 56).
-- **Löydöksiä on 94:** virheitä 8, epäselviä 44, pieniä 40 ja epävarmoja 2.
+- **Löydöksiä on 95:** virheitä 8, epäselviä 44, pieniä 41 ja epävarmoja 2.
 - **Vastausruutuja ei ole.** Kurssissa ei ole automaattisesti tarkistettavia tehtäviä, joten hyväksymisrajoja ei voi olla väärin.
 
 **Tärkeimmät korjattavat**
@@ -31,6 +31,7 @@ englanniksi, joten UUSI on englanniksi. Lainaukset ovat JSON-lähteen muodossa (
 - **Book Club** (kohdat 52 ja 31): mitä muut tekevät, kun puhuja on 8 min sekaryhmässä? Sama aukko kahdella sivulla, valitse yksi tehtävä.
 - **Oppitunti 16** (kohta 37): kahdeksan kohdan "The big question" ilman aikaa. Suositus: kotitehtäväksi.
 - **Oppitunti 1** (kohta 59): mainitaanko Artemis II (huhtikuu 2026)?
+- **Simulaation desimaalimerkki** (kohta 93): englanninkielisellä sivulla näkyy pilkku. Päätös B 607 jätti sen ennalleen FY2:ssa ja FY3:ssa; sama linja vai piste?
 
 ## Koko luettelo
 
@@ -418,7 +419,7 @@ Järjestys: virheet, epäselvät, pienet, epävarmat; luokan sisällä oppitunni
 - Miksi: Lukuryhmässä on enintään viisi opiskelijaa, joten jopa neljä viidestä jää 8 minuutiksi ilman ohjetta. Ehdotettu tehtävä on opettajan päätettävä.
 
 
-## Pienet (40)
+## Pienet (41)
 
 ### 53. Sana radiation kahdessa merkityksessä ilman erottelua
 
@@ -704,17 +705,24 @@ Järjestys: virheet, epäselvät, pienet, epävarmat; luokan sisällä oppitunni
 - UUSI: "Enlarged crop of the same picture: Earth is a small bluish-white blob of a few pixels on a plain grey-blue background."
 - Miksi: Tiedostossa `pale-blue-dot-zoom.webp` tausta on tasainen harmaansininen. Juova näkyy vain koko kuvassa.
 
+### 93. Lämpösimulaatio näyttää desimaalipilkun, vaikka sivun teksti käyttää pistettä
+
+- Paikka: `scripts/jaksot.py:515` (sivun `fl-strings`, `"format": {"decimal": ","}`); näkyy oppitunnilla 2 simulaatiossa
+- NYT: simulaation lukema "T = 38,8 °C, P = 1,17 W, τ = 3,53 h"
+- UUSI: "T = 38.8 °C, P = 1.17 W, τ = 3.53 h" (englanninkielisen jakson sivulle `"decimal": "."`)
+- Miksi: Sama sivu kirjoittaa "0.033", "1.58 W" ja "τ = 212 min". Opiskelija vertaa simulaation lukemia laskuesimerkkiin. Opettaja päätti B 607:ssä, että FY2:n ja FY3:n englannin sivujen simulaatiot pitävät pilkun, joten tämäkin on opettajan päätettävä. Muutos koskisi jaettua koodia.
+
 
 ## Epävarmat (2)
 
-### 93. Kuun yön energian vertailu pienen asunnon kulutukseen
+### 94. Kuun yön energian vertailu pienen asunnon kulutukseen
 
 - Paikka: `lessons/lesson-02.json:1024`
 - NYT: "The energy is a large share of what a small flat without electric heating uses in a month, and it must come from batteries or a power plant in the night."
 - UUSI: "The energy is more than a small flat without electric heating typically uses in a month, and it must come from batteries or a power plant in the night."
 - Miksi: Tulos on 323 kWh. Haussa löytyneet arviot kaukolämpöyksiölle ovat noin 1200–2500 kWh vuodessa eli 100–210 kWh kuukaudessa, joten 323 kWh ylittää kuukausikulutuksen eikä ole osa siitä. Arviot ovat yritysten sivuilta ja vaihtelevat (isompi kahden hengen asunto voi yltää 300 kWh:iin). Siksi luokka on epävarma: vertailuluku on tarkistettava ennen muutosta.
 
-### 94. Rakennelman A hyväksymisraja voi hylätä toimivan loggerin
+### 95. Rakennelman A hyväksymisraja voi hylätä toimivan loggerin
 
 - Paikka: `lessons/lesson-05.json:630`
 - NYT: "The values rise, then fall, and nothing jumps by more than about $2\\,\\text{K}$ between two readings"
@@ -729,6 +737,7 @@ Järjestys: virheet, epäselvät, pienet, epävarmat; luokan sisällä oppitunni
 - Kaikki 73 SVG-kuvaa katsottiin renderöityinä, kaavatekstit KaTeXilla. Oppituntien 1–16 kuvien tekstit mahtuvat, paitsi kohdassa 75.
 - Ehdotetut kuvakorjaukset A2, A3, B1, C2 ja C2-kortti renderöitiin kokeeksi, ja ne toimivat (C2-kortin nuolenkärki on siirrettävä). B2-kuvan korjausta ei piirretty.
 - Valokuvat (12 suurta webp-tiedostoa ja 3 aikajanan kuvaa) katsottiin; kurssisivujen valokuvien alt-tekstit vastaavat kuvia, paitsi Pale Blue Dot -suurennoksessa (kohta 92).
+- Kaikki 33 TSC-sivua avattiin selaimessa 360 ja 1280 px:n leveydellä laatikot auki: ei sivuttaisvieritystä, KaTeX-virheitä, näkyviä raakakoodeja, JavaScript-virheitä eikä rikkinäisiä sisäisiä linkkejä. Kohdat 5 ja 75 näkyvät myös valmiilla sivulla (390 px).
 - Lämpösimulaation malli laskettiin uudelleen: kaikki neljä materiaalia kolmessa ympäristössä, 10 mm. Esimerkin luvut täsmäävät (τ = 212 min, P = 1,58 W).
 
 ### Oppitunnit 1–3
@@ -815,7 +824,7 @@ Järjestys: virheet, epäselvät, pienet, epävarmat; luokan sisällä oppitunni
 
 ## Ei tarkistettu
 
-- **Valmiita sivuja ei katsottu selaimessa.** Koko sivuston esikatselun rakennus ei valmistunut ajoissa. Asettelua, puhelinleveyttä ja simulaatioiden käyttöä ei siis nähty.
+- Valmiit sivut käytiin läpi vain ohjelmallisesti (ks. Koonti); silmin katsottiin kolme kohtaa 390 px:n leveydellä. Simulaation säätimiä ei kokeiltu kaikilla asetuksilla, eikä aikajanaa klikattu.
 - Ulkoisia lähteitä avattiin vain osin (oppituntien 8–11 ja 12 NASA-sivut). Yritystapausten päivämäärät, säteilyannokset, Marsin lukemat ja kirjojen sisältö ovat tarkistamatta.
 - Linkkien toimivuutta ei kokeiltu, Arduino-ohjelmia ei ajettu laitteella, eikä työohjeita kokeiltu käytännössä.
 - Aikajanan kolmen valokuvan ja Pale Blue Dot -pääkuvan alt-tekstejä ei verrattu kuviin.
