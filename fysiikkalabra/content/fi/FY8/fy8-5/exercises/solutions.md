@@ -129,7 +129,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 &= 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}
 \end{aligned}
 $$ ja sitten $\lambda_\text{max} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{5{,}4468 \cdot 10^{-19}\,\text{J}} = 3{,}6470 \cdot 10^{-7}\,\text{m} = 364{,}70\,\text{nm}$
-**Vastaus:** $365\,\text{nm}$, kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
+**Vastaus:** $364\,\text{nm}$. Kysytään suurinta kelpaavaa aallonpituutta, joten $364{,}70\,\text{nm}$ pyöristetään alaspäin. Kolme merkitsevää numeroa kuten energiassa $13{,}6\,\text{eV}$.
 **Järkevyys:** Energia $3{,}4\,\text{eV}$ on hieman yli violetin valon fotonin energian, joten aallonpituus on juuri näkyvän alueen ulkopuolella, ultraviolettialueella (UVA). Tätä pidempiaaltoinen näkyvä valo ei irrota elektronia kuorelta $n = 2$.
 
 ## fy8-5-L3-01

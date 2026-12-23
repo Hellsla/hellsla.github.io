@@ -4,8 +4,8 @@
       "id": "fy8-16-L1-01",
       "level": 1,
       "core": true,
-      "text": "Vedyn sinivihreän $\\text{H}\\beta$-viivan aallonpituus laboratoriossa on $486{,}1\\,\\text{nm}$. Erään galaksin spektrissä sama viiva näkyy aallonpituudella $492{,}4\\,\\text{nm}$. Kuinka suuri on galaksin punasiirtymä $z$?",
-      "answer": 0.01296,
+      "text": "Vedyn sinivihreän $\\text{H}\\beta$-viivan aallonpituus laboratoriossa on $486{,}1\\,\\text{nm}$. Erään galaksin spektrissä sama viiva näkyy aallonpituudella $511{,}0\\,\\text{nm}$. Kuinka suuri on galaksin punasiirtymä $z$?",
+      "answer": 0.0512,
       "unit": "",
       "tolerance": 0.02
     },
@@ -321,7 +321,7 @@
     {
       "id": "fy8-16-L3-03",
       "level": 3,
-      "text": "Galaksin spektrissä näkyy vedyn kolme absorptioviivaa aallonpituuksilla $447{,}2\\,\\text{nm}$, $500{,}9\\,\\text{nm}$ ja $676{,}2\\,\\text{nm}$. Laboratoriossa vedyn viivojen aallonpituudet ovat $434{,}0\\,\\text{nm}$, $486{,}1\\,\\text{nm}$ ja $656{,}3\\,\\text{nm}$.\n\nPäättele, mikä galaksin viiva vastaa mitäkin laboratorion viivaa, ja laske galaksin etäisyys.\n\nHubblen vakio on $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja valon nopeus $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Anna vastaus megaparsekeina.",
+      "text": "Galaksin spektrissä näkyy vedyn kolme absorptioviivaa aallonpituuksilla $447{,}2\\,\\text{nm}$, $500{,}9\\,\\text{nm}$ ja $676{,}2\\,\\text{nm}$. Laboratoriossa vedyn viivojen aallonpituudet ovat $434{,}0\\,\\text{nm}$, $486{,}1\\,\\text{nm}$ ja $656{,}3\\,\\text{nm}$.\n\nPäättele, mikä galaksin viiva vastaa mitäkin laboratorion viivaa, ja laske galaksin etäisyys.\n\nHubblen vakio on $H_0 = 70{,}0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ ja valon nopeus $c = 2{,}998 \\cdot 10^{5}\\,\\text{km/s}$. Anna vastaus megaparsekeina.",
       "answer": 129.9,
       "unit": "Mpc",
       "tolerance": 0.02

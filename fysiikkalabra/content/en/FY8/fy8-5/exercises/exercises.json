@@ -183,7 +183,7 @@
       "id": "fy8-5-L2-04",
       "level": 2,
       "text": "The electron of a hydrogen atom is in the shell $n = 2$. What is the greatest wavelength at which a photon can still release the electron from the atom? Give the answer in nanometres.",
-      "answer": 365,
+      "answer": 364,
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [

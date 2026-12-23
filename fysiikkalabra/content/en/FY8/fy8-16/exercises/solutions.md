@@ -1,5 +1,5 @@
 ## fy8-16-L1-01
-**Given:** wavelength of the $\text{H}\beta$ line in the laboratory $\lambda_0 = 486.1\,\text{nm}$ and in the spectrum of the galaxy $\lambda = 492.4\,\text{nm}$
+**Given:** wavelength of the $\text{H}\beta$ line in the laboratory $\lambda_0 = 486.1\,\text{nm}$ and in the spectrum of the galaxy $\lambda = 511.0\,\text{nm}$
 
 **Asked:** the redshift $z$, a pure number without a unit
 
@@ -9,11 +9,11 @@
 
 **Conversions:** None needed: both wavelengths are in nanometres, and the unit cancels.
 
-**Substitution:** $z = \dfrac{492.4\,\text{nm} - 486.1\,\text{nm}}{486.1\,\text{nm}} = \dfrac{6.3\,\text{nm}}{486.1\,\text{nm}} = 0.01296$
+**Substitution:** $z = \dfrac{511.0\,\text{nm} - 486.1\,\text{nm}}{486.1\,\text{nm}} = \dfrac{24.9\,\text{nm}}{486.1\,\text{nm}} = 0.05122$
 
-**Answer:** $0.013$, two significant figures, as in the wavelength difference $6.3\,\text{nm}$.
+**Answer:** $0.0512$, three significant figures, as in the wavelength difference $24.9\,\text{nm}$.
 
-**Reasonableness:** The line shifted by about $6\,\text{nm}$, a little over one percent of its wavelength, so $z \approx 0.01$ is of the right order of magnitude. The redshift is positive because the line shifted to a longer wavelength.
+**Reasonableness:** The line shifted by about $25\,\text{nm}$, about five percent of its wavelength, so $z \approx 0.05$ is of the right order of magnitude. The redshift is positive because the line shifted to a longer wavelength.
 
 ## fy8-16-L1-02
 **Given:** redshift $z = 0.0250$, speed of light $c = 2.998 \cdot 10^{5}\,\text{km/s}$
@@ -257,7 +257,7 @@ $$
 **Reasonableness:** $Q > 0$, so the reaction releases energy, as it must in fusion to the left of the peak of the binding energy curve. Per nucleon, the energy released is $7.27\,\text{MeV} : 12 \approx 0.6\,\text{MeV}$, which matches the rise of the curve from $7.07\,\text{MeV}$ for helium-4 to $7.68\,\text{MeV}$ for carbon-12.
 
 ## fy8-16-L3-03
-**Given:** lines of the galaxy $447.2\,\text{nm}$, $500.9\,\text{nm}$ and $676.2\,\text{nm}$; laboratory lines $434.0\,\text{nm}$, $486.1\,\text{nm}$ and $656.3\,\text{nm}$; $H_0 = 70\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2.998 \cdot 10^{5}\,\text{km/s}$
+**Given:** lines of the galaxy $447.2\,\text{nm}$, $500.9\,\text{nm}$ and $676.2\,\text{nm}$; laboratory lines $434.0\,\text{nm}$, $486.1\,\text{nm}$ and $656.3\,\text{nm}$; $H_0 = 70.0\,\tfrac{\text{km/s}}{\text{Mpc}}$, $c = 2.998 \cdot 10^{5}\,\text{km/s}$
 
 **Asked:** the distance of the galaxy $d$ in megaparsecs
 
@@ -277,9 +277,9 @@ $$
 
 **Conversions:** None needed: the nanometres and the kilometres per second cancel.
 
-**Substitution:** $z = \dfrac{676.2\,\text{nm} - 656.3\,\text{nm}}{656.3\,\text{nm}} = \dfrac{19.9\,\text{nm}}{656.3\,\text{nm}} = 0.030322$, $v = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.030322 = 9090.5\,\text{km/s}$ and $d = \dfrac{9090.5\,\text{km/s}}{70\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129.9\,\text{Mpc}$
+**Substitution:** $z = \dfrac{676.2\,\text{nm} - 656.3\,\text{nm}}{656.3\,\text{nm}} = \dfrac{19.9\,\text{nm}}{656.3\,\text{nm}} = 0.030322$, $v = 2.998 \cdot 10^{5}\,\text{km/s} \cdot 0.030322 = 9090.5\,\text{km/s}$ and $d = \dfrac{9090.5\,\text{km/s}}{70.0\,\tfrac{\text{km/s}}{\text{Mpc}}} = 129.9\,\text{Mpc}$
 
-**Answer:** $1.3 \cdot 10^{2}\,\text{Mpc}$, two significant figures, as in the Hubble constant $70\,\tfrac{\text{km/s}}{\text{Mpc}}$.
+**Answer:** $1.30 \cdot 10^{2}\,\text{Mpc}$, three significant figures, as in the Hubble constant $70.0\,\tfrac{\text{km/s}}{\text{Mpc}}$ and the shift $19.9\,\text{nm}$.
 
 **Reasonableness:** The shifts $13.2\,\text{nm}$, $14.8\,\text{nm}$ and $19.9\,\text{nm}$ are not equal, but each is $3.0\,\%$ of its own wavelength, as it should be in redshift. Estimate: $$
 \begin{aligned}

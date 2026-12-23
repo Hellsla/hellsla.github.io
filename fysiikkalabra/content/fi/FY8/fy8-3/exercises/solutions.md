@@ -332,7 +332,7 @@ Viivaspektri syntyy, koska atomin energiatasot ovat kvantittuneet: elektroni voi
 - Päätetaso $m = 3$: $E_\text{y} = -1{,}5111\,\text{eV} + 0{,}6610\,\text{eV} = -0{,}8501\,\text{eV}$, $n_\text{y} = 4{,}00$, sitten $n_\text{y} = 5{,}00$ ja $n_\text{y} = 6{,}00$. Viivat ovat siirtymiä $4 \to 3$, $5 \to 3$ ja $6 \to 3$.
 
 Ionisaatioon tilasta $3$ tarvitaan $1{,}5111\,\text{eV} = 1{,}5111 \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 2{,}4209 \cdot 10^{-19}\,\text{J}$ ja $f_\text{ion} = \dfrac{2{,}4209 \cdot 10^{-19}\,\text{J}}{6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}} = 3{,}653 \cdot 10^{14}\,\text{Hz} = 365{,}3\,\text{THz}$
-**Vastaus:** $365\,\text{THz}$ eli $3{,}65 \cdot 10^{14}\,\text{Hz}$, kolme merkitsevää numeroa kuten arvossa $13{,}6\,\text{eV}$; aallonpituuksien epävarmuus $\pm 1\,\text{nm}$ on alle $0{,}1\,\%$. Rajaa vastaa aallonpituus $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, joka on lähi-infrapunaa.
+**Vastaus:** $366\,\text{THz}$ eli $3{,}66 \cdot 10^{14}\,\text{Hz}$. Kysytään pienintä riittävää taajuutta, joten $365{,}3\,\text{THz}$ pyöristetään ylöspäin. Kolme merkitsevää numeroa kuten arvossa $13{,}6\,\text{eV}$; aallonpituuksien epävarmuus $\pm 1\,\text{nm}$ on alle $0{,}1\,\%$. Rajaa vastaa aallonpituus $\tfrac{c}{f_\text{ion}} \approx 821\,\text{nm}$, joka on lähi-infrapunaa.
 **Järkevyys:** Raja-aallonpituus $821\,\text{nm}$ on lyhyempi kuin mikään havaituista viivoista ($1094$–$1876\,\text{nm}$), kuten sarjan pitää olla: sarjan lyhin mahdollinen aallonpituus vastaa siirtymää äärettömän korkealta tasolta. Viiva $4 \to 3$ on sarjan pisin ja energialtaan pienin, $0{,}661\,\text{eV}$, joten sekin täsmää.
 
 ## fy8-3-L3-05

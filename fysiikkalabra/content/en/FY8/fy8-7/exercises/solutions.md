@@ -187,7 +187,7 @@ $$
 
 **Substitution:** $E = \dfrac{1.0 \cdot 10^{19}}{2} \cdot \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 5.0 \cdot 10^{18} \cdot 3.6118 \cdot 10^{-19}\,\text{J} = 1.8059\,\text{J}$
 
-**Answer:** $1.8\,\text{J}$, two significant figures like the number of ions $1.0 \cdot 10^{19}$; the inversion requires slightly more than this.
+**Answer:** $1.9\,\text{J}$. The question is the smallest energy, so $1.8059\,\text{J}$ is rounded up. Two significant figures like the number of ions $1.0 \cdot 10^{19}$.
 
 **Reasonableness:** The estimate is a lower limit: in reality the ions decay already during the pumping and only a small part of the light of a flash lamp is absorbed, so the lamp has to produce much more energy. That is why a three-level ruby laser needs a powerful flash lamp.
 

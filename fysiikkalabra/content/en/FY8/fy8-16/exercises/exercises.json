@@ -4,8 +4,8 @@
       "id": "fy8-16-L1-01",
       "level": 1,
       "core": true,
-      "text": "The wavelength of the blue-green $\\text{H}\\beta$ line of hydrogen in the laboratory is $486.1\\,\\text{nm}$. In the spectrum of a galaxy the same line appears at a wavelength of $492.4\\,\\text{nm}$. What is the redshift $z$ of the galaxy?",
-      "answer": 0.01296,
+      "text": "The wavelength of the blue-green $\\text{H}\\beta$ line of hydrogen in the laboratory is $486.1\\,\\text{nm}$. In the spectrum of a galaxy the same line appears at a wavelength of $511.0\\,\\text{nm}$. What is the redshift $z$ of the galaxy?",
+      "answer": 0.0512,
       "unit": "",
       "tolerance": 0.02
     },
@@ -321,7 +321,7 @@
     {
       "id": "fy8-16-L3-03",
       "level": 3,
-      "text": "The spectrum of a galaxy shows three absorption lines of hydrogen at wavelengths $447.2\\,\\text{nm}$, $500.9\\,\\text{nm}$ and $676.2\\,\\text{nm}$. In the laboratory the wavelengths of the hydrogen lines are $434.0\\,\\text{nm}$, $486.1\\,\\text{nm}$ and $656.3\\,\\text{nm}$.\n\nWork out which line of the galaxy corresponds to which laboratory line, and calculate the distance of the galaxy.\n\nThe Hubble constant is $H_0 = 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ and the speed of light $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$. Give the answer in megaparsecs.",
+      "text": "The spectrum of a galaxy shows three absorption lines of hydrogen at wavelengths $447.2\\,\\text{nm}$, $500.9\\,\\text{nm}$ and $676.2\\,\\text{nm}$. In the laboratory the wavelengths of the hydrogen lines are $434.0\\,\\text{nm}$, $486.1\\,\\text{nm}$ and $656.3\\,\\text{nm}$.\n\nWork out which line of the galaxy corresponds to which laboratory line, and calculate the distance of the galaxy.\n\nThe Hubble constant is $H_0 = 70.0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$ and the speed of light $c = 2.998 \\cdot 10^{5}\\,\\text{km/s}$. Give the answer in megaparsecs.",
       "answer": 129.9,
       "unit": "Mpc",
       "tolerance": 0.02
