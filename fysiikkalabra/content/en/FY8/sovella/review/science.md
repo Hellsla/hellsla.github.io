@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 216bb159e1ef640d
+CONTENT-HASH: d69ff75f5ef2f1f3
 
 ## Blocking
 
 ## Polish
-- s3 b: the `graph_read` detail ("from the fitted line") and Hyväksytään myös (two distant data points, $1.27\,\text{cm}$) should say the same. Add the data-point route to the criterion.
-- Carried from earlier rounds: s2 c "hundreds of millions of kilograms" (the actual figure is $1.8 \cdot 10^{8}\,\text{kg}$); s3 d's $36\,\text{cm}$ is extrapolated.
+- s3 b tick 4 detail still describes only the fitted line. Add the ratio of two distant points, which the tick now accepts.
+- Sentences that name a less fitting tick: s1 $hc = 1240\,\text{eV}\cdot\text{nm}$ (the unit tick fits, since its detail otherwise expects joules); s4 c $135$–$140\,\text{s}$ (add the unit and rounding tick); s5 a $3.7\,\%$ (add the rounding tick).
+- s5 a answer: "uranium-235 $2.0$ billion years ago" puts two numbers side by side; a comma after "uranium-235" separates them.
 
 ## Checked
-- The hash was 216bb159e1ef640d at the start and at the end. Full review (round 2). The only content change since round 1 is the s3 Common mistakes line.
-- **The round-1 finding is fixed.** "the points $r = 5.0\,\text{cm}$ and $6.0\,\text{cm}$ give $d \approx 2.3\,\text{cm}$" is right. From the task data, $1/\sqrt{R} = 3.609$ and $4.101 \cdot 10^{-2}\,\sqrt{\text{min}}$ give $d = 2.34\,\text{cm}$, against the fitted $1.31\,\text{cm}$. It is the same pair as fi.
-- A script compared the numbers of tasks.json and solutions.md, task by task, with the Finnish version. They are identical. I recomputed the Finnish numbers from the task data with my own formulas in one script: s1 a–d, s2 a–e, s3 a–d (least squares and the solution's line), s4 a–d and s5 a–d. All of them agree with answers.py.
-- The physics is the same as in round 1:
-  - Transitions and lifetimes, and intensity as the number of photons.
-  - $Q$ from atomic masses, $P = AQ$, $A = \lambda N$, and the dose chain.
-  - $\sqrt{N}$ statistics, $d \to u$ by the weak interaction, and the moderator feedback at Oklo.
-  - Energy becomes internal energy.
-- Units, rounding reasons and the accepted methods are as in the Finnish set. The rubric totals 84 points (practice.py check OK).
+- Round 5 judged only commit dd6763ee. The reworded s5 a answer says the same as before, and $3.7\,\%$ is right (recomputed 3.67 %).
+- Round 4 judged only s3 b tick 4 (commit acad6c87). **The net-rate finding is fixed:** the tick now says net count rates, and the ratio at 2.0 and 20 cm gives $d \approx 1.27\,\text{cm}$, inside the accepted range.
+- Round 3 judged only commit 7c942cdc. s1 a tick 1 is right: the level gaps 2.22 and 1.97 eV give 559 and 629 nm. s3 b tick 4 now covers both accepted methods. The naming sentences match the new ticks.
+- Round 2 judged only the fixes. **The s3 d finding is fixed:** the dose-rate sentence now names only the calculation tick, which $0.27\,\mu\text{Sv/h}$ satisfies.
+- **The s5 a finding is fixed:** the detail now gives $0.720$ and $99.274$ as present-day nuclei to start from, as the solution does.
+- Delta review of the rubric change (criteria to ticks, and the tick sentences in Hyväksytään myös). The rest passed earlier and was not redone. The hash above is that of the fixed content.
+- One script recomputed the numbers of the ticks and details for s1–s5 from the task data; all agree (e.g. 296 nm, 3.52 kg, 0.566 mSv, d = 1.31 cm, 135 s, 3.67 %, 3.49 a).
+- Each tick was compared with its old criterion and the task text: none asks for more than before, and the points are unchanged. The physics of the ticks is right.
+- Compared with fi: the ticks and details have the same content.

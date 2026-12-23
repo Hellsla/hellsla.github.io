@@ -43,9 +43,9 @@ Ylempi viritystila purkautuu jo noin $0{,}7\,\text{s}$:ssa. Moni atomi lähettä
 **Järkevyys:** Raja $1{,}1\,\mu\text{m}$ on lähi-infrapunassa, ja piikennoilla kuvataankin myös lähi-infrapunaa. Kynnys on sama ajatus kuin valosähköisessä ilmiössä: ratkaisevaa on yhden fotonin energia. Valon voimakkuus ei ratkaise.
 
 ### Hyväksytään myös
-- a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$. Sitten ne verrataan annettuihin aallonpituuksiin.
-- Energiat voi laskea elektronivoltteina vakiolla $hc = 1240\,\text{eV}\cdot\text{nm}$, kun vakio on laskettu annetuista vakioista.
-- b-kohdan vastaukseksi hyväksytään $1190$ ja $1200$.
+- a-kohdan siirtymät voi tunnistaa myös laskemalla kuvan tasojen erotuksista aallonpituudet $559\,\text{nm}$ ja $629\,\text{nm}$. Sitten ne verrataan annettuihin aallonpituuksiin. Täyttää rastin *Laskin kummankin värin fotonin energian …*.
+- Energiat voi laskea elektronivoltteina vakiolla $hc = 1240\,\text{eV}\cdot\text{nm}$, kun vakio on laskettu annetuista vakioista. Täyttää rastin *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …*.
+- b-kohdan vastaukseksi hyväksytään $1190$ ja $1200$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä
 - Vihreä valo yhdistetään siirtymään ylemmästä viritystilasta perustilaan, koska siinä on ylin taso.
@@ -112,9 +112,9 @@ Vain keuhkot säteilytetään, joten efektiivinen annos saadaan keuhkojen kudoks
 **Järkevyys:** Ulkopuolelta sama $10\,\text{Bq}$:n alfasäteilijä olisi lähes vaaraton, koska alfahiukkaset pysähtyvät ihon kuolleeseen pintakerrokseen. Keuhkoissa kerroin $20$ kasvattaa annosta, ja kerroin $0{,}12$ pienentää sen koko kehon haitaksi. Tulos on samaa suuruusluokkaa kuin väestön annosraja säteilyn käytöstä, $1\,\text{mSv}$ vuodessa.
 
 ### Hyväksytään myös
-- b-kohdassa hajoamisvakion voi laskea vuosissa ja muuttaa vasta lopuksi sekunteihin. Massan voi laskea myös ainemäärän avulla moolimassasta $238\,\tfrac{\text{g}}{\text{mol}}$. Vastaukseksi hyväksytään $3{,}5\,\text{kg}$.
-- d-kohdassa voi käyttää muotoa $P = P_0 e^{-\lambda t}$.
-- e-kohdassa hajoamisen energiaksi hyväksytään myös alfahiukkasen liike-energia, noin $5{,}5\,\text{MeV}$. Silloin annos on noin $0{,}56\,\text{mSv}$.
+- b-kohdassa hajoamisvakion voi laskea vuosissa ja muuttaa vasta lopuksi sekunteihin. Massan voi laskea myös ainemäärän avulla moolimassasta $238\,\tfrac{\text{g}}{\text{mol}}$. Vastaukseksi hyväksytään $3{,}5\,\text{kg}$. Täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
+- d-kohdassa voi käyttää muotoa $P = P_0 e^{-\lambda t}$. Täyttää rastin *Kirjoitin, että teho on verrannollinen aktiivisuuteen …*.
+- e-kohdassa hajoamisen energiaksi hyväksytään myös alfahiukkasen liike-energia, noin $5{,}5\,\text{MeV}$. Silloin annos on noin $0{,}56\,\text{mSv}$. Täyttää rastit *Kirjoitin, että alfahiukkaset pysähtyvät keuhkoon. Laskin …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 
 ### Yleisiä virheitä
 - a-kohdassa elektronien massat vähennetään atomimassoista erikseen, mutta vain toiselta puolelta.
@@ -339,9 +339,9 @@ Silmällä sovitetuista suorista saadaan tyypillisesti $d = 1{,}0$–$1{,}6\,\te
 **Järkevyys:** Lähteen annosnopeus $0{,}2\,\mu\text{Sv/h}$ on samaa suuruusluokkaa kuin ulkoilman tausta $0{,}05$–$0{,}30\,\mu\text{Sv/h}$. Pulssimittaus ja annosnopeus kertovat siis saman asian. Vertailuksi: $45\,\text{min}$ työskentely $10\,\text{cm}$:n päässä antaa noin $3{,}0\,\mu\text{Sv/h} \cdot 0{,}75\,\text{h} \approx 2\,\mu\text{Sv}$, kun taas suomalainen saa keskimäärin $5{,}9\,\text{mSv} : 365 \approx 16\,\mu\text{Sv}$ päivässä.
 
 ### Hyväksytään myös
-- a-kohdan voi ratkaista myös laskemalla taulukkoon tulon $Rr^2$ ja piirtämällä sen etäisyyden funktiona. Oletuksen mukaan pisteiden pitäisi olla vaakasuoralla suoralla.
-- b-kohdan kuvaajaksi käy myös $\sqrt{\tfrac{1}{R}}$ tai $\tfrac{1}{\sqrt{R}}$ jonkin muun yksikön kertoimella, kunhan $d$ luetaan $r$-akselin leikkauskohdasta. Myös $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ kahdesta kaukaisesta mittauspisteestä ratkaistu $d$ hyväksytään, kun valinta on perusteltu.
-- d-kohdassa annosnopeuden voi arvioida myös etäisyyksillä $r + d$. Silloin tulos on noin $0{,}27\,\mu\text{Sv/h}$.
+- a-kohdan voi ratkaista myös laskemalla taulukkoon tulon $Rr^2$ ja piirtämällä sen etäisyyden funktiona. Oletuksen mukaan pisteiden pitäisi olla vaakasuoralla suoralla. Täyttää rastit *Kirjoitin kuvaajan kummallekin akselille suureen ja …* ja *Piirsin pisteisiin sopivan suoran tai käyrän …*.
+- b-kohdan kuvaajaksi käy myös $\sqrt{\tfrac{1}{R}}$ tai $\tfrac{1}{\sqrt{R}}$ jonkin muun yksikön kertoimella, kunhan $d$ luetaan $r$-akselin leikkauskohdasta. Myös $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ kahdesta kaukaisesta mittauspisteestä ratkaistu $d$ hyväksytään, kun valinta on perusteltu. Täyttää rastin *Määritin $d$:n suoran ja $r$-akselin leikkauskohdasta …*.
+- d-kohdassa annosnopeuden voi arvioida myös etäisyyksillä $r + d$. Silloin tulos on noin $0{,}27\,\mu\text{Sv/h}$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä
 - Taustaa ei vähennetä, tai taustan $112$ pulssia vähennetään sellaisenaan, vaikka ne on laskettu viidessä minuutissa. Pulssit pitää muuttaa pulsseiksi minuutissa.
@@ -398,8 +398,8 @@ Hajoava osuus on pieni. Siksi pieni muutos alkusuhteessa muuttaa hajoavaa osuutt
 *Vertailu.* Tarkempien mallien mukaan ytimiä alkoi syntyä noin kolmen minuutin kuluttua. C-kohdan noin $2\,\text{min}$ ja suhteen $1 : 5$ noin $4{,}5\,\text{min}$ ovat molemmat samaa suuruusluokkaa: kyse on minuuteista, ei sekunneista eikä tunneista. Yksinkertainen malli antaa siis oikean suuruusluokan.
 
 ### Hyväksytään myös
-- c-kohdan voi ratkaista muodosta $N = N_0 e^{-\lambda t}$, kun $\lambda = \tfrac{\ln 2}{609\,\text{s}}$.
-- c-kohdan vastaukseksi hyväksytään $135$–$140\,\text{s}$ ja noin $2\,\text{min}$. Alkuhetken $1\,\text{s}$ voi jättää pois suuruusluokka-arviossa.
+- c-kohdan voi ratkaista muodosta $N = N_0 e^{-\lambda t}$, kun $\lambda = \tfrac{\ln 2}{609\,\text{s}}$. Täyttää rastin *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …*.
+- c-kohdan vastaukseksi hyväksytään $135$–$140\,\text{s}$ ja noin $2\,\text{min}$. Alkuhetken $1\,\text{s}$ voi jättää pois suuruusluokka-arviossa. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ### Yleisiä virheitä
 - a-kohdassa protonin ja neutronin massoja verrataan ilman elektronia. Toinen virhe on sanoa hajoamisen syyksi vahva vuorovaikutus.
@@ -417,7 +417,7 @@ Hajoava osuus on pieni. Siksi pieni muutos alkusuhteessa muuttaa hajoavaa osuutt
 **Kaava:** $N = N_0 \left(\tfrac{1}{2}\right)^{t / T_{1/2}}$, josta $N_0 = N \cdot 2^{t / T_{1/2}}$, ja osuus $\dfrac{N_{0,235}}{N_{0,235} + N_{0,238}}$
 **Muunnokset:** Ei tarvita, koska kaikki ajat ovat vuosina.
 **Sijoitus:** $\dfrac{t}{T_{235}} = \dfrac{2{,}0 \cdot 10^{9}\,\text{a}}{7{,}04 \cdot 10^{8}\,\text{a}} = 2{,}841$ ja $\dfrac{t}{T_{238}} = \dfrac{2{,}0 \cdot 10^{9}\,\text{a}}{4{,}47 \cdot 10^{9}\,\text{a}} = 0{,}447$. $N_{0,235} = 0{,}720 \cdot 2^{2{,}841} = 0{,}720 \cdot 7{,}17 = 5{,}16$ ja $N_{0,238} = 99{,}274 \cdot 2^{0{,}447} = 99{,}274 \cdot 1{,}364 = 135{,}4$. Osuus on $\dfrac{5{,}16}{5{,}16 + 135{,}4} = 0{,}0367$.
-**Vastaus:** $2{,}0$ miljardia vuotta sitten uraanista noin $3{,}7\,\%$ oli uraani-235:tä. Osuus oli sama kuin nykyisten kevytvesireaktorien rikastetussa polttoaineessa. Tavallinen vesi riitti siis hidastimeksi, ja ketjureaktio oli mahdollinen. Nyt luonnonuraanissa on vain $0{,}72\,\%$ uraani-235:tä, eikä ketjureaktio onnistu kevyen veden kanssa.
+**Vastaus:** Uraanista oli $2{,}0$ miljardia vuotta sitten noin $3{,}7\,\%$ uraani-235:tä. Osuus oli sama kuin nykyisten kevytvesireaktorien rikastetussa polttoaineessa. Tavallinen vesi riitti siis hidastimeksi, ja ketjureaktio oli mahdollinen. Nyt luonnonuraanissa on vain $0{,}72\,\%$ uraani-235:tä, eikä ketjureaktio onnistu kevyen veden kanssa.
 **Järkevyys:** Uraani-235:n puoliintumisaikoja on kulunut lähes kolme, joten sitä oli noin seitsemän kertaa nykyistä enemmän. Uraani-238:n puoliintumisajasta on kulunut vain alle puolet. Osuuden kasvu noin viisinkertaiseksi on siis järkevä. Vastauksessa on kaksi merkitsevää numeroa, koska iässä $2{,}0 \cdot 10^{9}\,\text{a}$ on kaksi.
 
 ### b)
@@ -451,9 +451,9 @@ Kun malmi jäähtyi, vettä virtasi takaisin ja reaktio käynnistyi uudelleen. T
 *Mihin turvallisuus perustuu.* Onkalon turvallisuus perustuu useaan peräkkäiseen esteeseen: kuparikapseliin, sen ympärillä olevaan bentoniittisaveen ja noin $430\,\text{m}$:n syvyiseen peruskallioon. Niiden toimintaa tutkitaan kokeilla ja malleilla satojentuhansien vuosien ajalle, ja STUK arvioi laskelmat. Oklo tukee näitä malleja, mutta ei korvaa niitä.
 
 ### Hyväksytään myös
-- a-kohdan voi laskea myös isotooppien määrien suhteena $\dfrac{0{,}720}{99{,}274} \cdot 2^{t / T_{235} - t / T_{238}} \approx 0{,}038$, josta osuus on $\dfrac{0{,}038}{1{,}038} \approx 3{,}7\,\%$, tai muodosta $N = N_0 e^{-\lambda t}$.
-- a-kohdan vastaukseksi hyväksytään $3{,}7\,\%$ ja suhde noin $1 : 26$.
-- c-kohdan voi laskea myös energian kautta jouleina: $E = P_\text{O} t_\text{O} \approx 4{,}7 \cdot 10^{17}\,\text{J}$ ja $t_\text{OL3} = \dfrac{E}{P_\text{OL3}} \approx 1{,}1 \cdot 10^{8}\,\text{s}$. Vastaukseksi hyväksytään $3{,}5\,\text{a}$.
+- a-kohdan voi laskea myös isotooppien määrien suhteena $\dfrac{0{,}720}{99{,}274} \cdot 2^{t / T_{235} - t / T_{238}} \approx 0{,}038$, josta osuus on $\dfrac{0{,}038}{1{,}038} \approx 3{,}7\,\%$, tai muodosta $N = N_0 e^{-\lambda t}$. Täyttää rastit *Laskin kummankin isotoopin ytimet ajassa taaksepäin …* ja *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- a-kohdan vastaukseksi hyväksytään $3{,}7\,\%$ ja suhde noin $1 : 26$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- c-kohdan voi laskea myös energian kautta jouleina: $E = P_\text{O} t_\text{O} \approx 4{,}7 \cdot 10^{17}\,\text{J}$ ja $t_\text{OL3} = \dfrac{E}{P_\text{OL3}} \approx 1{,}1 \cdot 10^{8}\,\text{s}$. Vastaukseksi hyväksytään $3{,}5\,\text{a}$. Täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …* ja *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 
 ### Yleisiä virheitä
 - a-kohdassa lasketaan vain uraani-235:n määrä taaksepäin, ja se jaetaan nykyisellä uraani-238:n määrällä.

@@ -55,9 +55,9 @@ More intense radiation brings more photons to the sensor, but none of them raise
 **Reasonableness:** The limit $1.1\,\mu\text{m}$ is in the near infrared, and silicon sensors are indeed also used to photograph the near infrared. The threshold is the same idea as in the photoelectric effect: what matters is the energy of a single photon, not the intensity of the light.
 
 ### Hyväksytään myös
-- The transitions of part a can also be identified by calculating from the differences of the levels in the figure the wavelengths $559\,\text{nm}$ and $629\,\text{nm}$ and comparing them with the given wavelengths.
-- The energies can be calculated in electronvolts with the constant $hc = 1240\,\text{eV}\cdot\text{nm}$, when it has been derived from the given constants.
-- For part b, $1190$ and $1200$ are accepted as the answer.
+- The transitions of part a can also be identified by calculating from the differences of the levels in the figure the wavelengths $559\,\text{nm}$ and $629\,\text{nm}$ and comparing them with the given wavelengths. Earns the tick *I calculated the photon energy of …*.
+- The energies can be calculated in electronvolts with the constant $hc = 1240\,\text{eV}\cdot\text{nm}$, when it has been derived from the given constants. Earns the tick *I wrote the starting equation and …*.
+- For part b, $1190$ and $1200$ are accepted as the answer. Earns the tick *I substituted the values with their …*.
 
 ### Yleisiä virheitä
 - Green light is connected to the transition from the second excited state to the ground state, because it has the "highest" level.
@@ -138,9 +138,9 @@ In the lungs the factor $20$ increases the dose, and the factor $0.12$ reduces i
 The result is of the same order of magnitude as the dose limit of the population from the use of radiation, $1\,\text{mSv}$ a year.
 
 ### Hyväksytään myös
-- In part b the decay constant can be calculated in years and converted to seconds only at the end, and the mass can be calculated using the amount of substance from the molar mass $238\,\tfrac{\text{g}}{\text{mol}}$; $3.5\,\text{kg}$ is accepted as the answer.
-- In part d the form $P = P_0 e^{-\lambda t}$ can be used.
-- In part e the kinetic energy of the alpha particle, about $5.5\,\text{MeV}$, is also accepted as the energy of the decay, in which case the dose is about $0.56\,\text{mSv}$.
+- In part b the decay constant can be calculated in years and converted to seconds only at the end, and the mass can be calculated using the amount of substance from the molar mass $238\,\tfrac{\text{g}}{\text{mol}}$; $3.5\,\text{kg}$ is accepted as the answer. Earns the ticks *I wrote the starting equation and …* and *I wrote the unit in the …*.
+- In part d the form $P = P_0 e^{-\lambda t}$ can be used. Earns the tick *I wrote that the thermal power …*.
+- In part e the kinetic energy of the alpha particle, about $5.5\,\text{MeV}$, is also accepted as the energy of the decay, in which case the dose is about $0.56\,\text{mSv}$. Earns the ticks *I wrote that the alpha particles …* and *I wrote the unit in the …*.
 
 ### Yleisiä virheitä
 - In part a the masses of the electrons are subtracted from the atomic masses separately from only one side.
@@ -385,9 +385,9 @@ Far from the source the radiation is still very weak, so distance is a good mean
 **Reasonableness:** The dose rate of the source, $0.2\,\mu\text{Sv/h}$, is of the same order of magnitude as the outdoor background $0.05$–$0.30\,\mu\text{Sv/h}$, so the pulse measurement and the dose rate tell the same thing. For comparison: working for $45\,\text{min}$ at $10\,\text{cm}$ gives about $3.0\,\mu\text{Sv/h} \cdot 0.75\,\text{h} \approx 2\,\mu\text{Sv}$, while a person in Finland receives on average $5.9\,\text{mSv} : 365 \approx 16\,\mu\text{Sv}$ a day.
 
 ### Hyväksytään myös
-- Part a can also be solved by calculating the product $Rr^2$ in the table and plotting it as a function of distance: according to the assumption the points would be on a horizontal line.
-- For part b, $\sqrt{\tfrac{1}{R}}$ or $\tfrac{1}{\sqrt{R}}$ with a factor of some other unit is also fine, as long as $d$ is read from the intercept on the $r$ axis. Also $d$ solved from $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ using two distant measuring points is accepted when the choice is justified.
-- In part d the dose rate can also be estimated with the distances $r + d$, in which case the result is about $0.27\,\mu\text{Sv/h}$.
+- Part a can also be solved by calculating the product $Rr^2$ in the table and plotting it as a function of distance: according to the assumption the points would be on a horizontal line. Earns the ticks *I labelled both axes of the …* and *I drew a straight line or …*.
+- For part b, $\sqrt{\tfrac{1}{R}}$ or $\tfrac{1}{\sqrt{R}}$ with a factor of some other unit is also fine, as long as $d$ is read from the intercept on the $r$ axis. Also $d$ solved from $\sqrt{\tfrac{R_{r_1}}{R_{r_2}}} = \tfrac{r_2 + d}{r_1 + d}$ using two distant measuring points is accepted when the choice is justified. Earns the tick *I found $d$ from where the …*.
+- In part d the dose rate can also be estimated with the distances $r + d$, in which case the result is about $0.27\,\mu\text{Sv/h}$. Earns the tick *I substituted the values with their …*.
 
 ### Yleisiä virheitä
 - The background is not subtracted, or the $112$ pulses of the background are subtracted as such, even though they were counted in five minutes.
@@ -456,8 +456,8 @@ The method gives the right order of magnitude, a few minutes, but not the exact 
 *Comparison.* According to more accurate models nuclei began to form after about three minutes. The about $2\,\text{min}$ of part c and the about $4.5\,\text{min}$ with the ratio $1 : 5$ are both of the same order of magnitude: minutes, not seconds or hours. The simple model thus gives the right order of magnitude.
 
 ### Hyväksytään myös
-- Part c can be solved from the form $N = N_0 e^{-\lambda t}$, when $\lambda = \tfrac{\ln 2}{609\,\text{s}}$.
-- For part c, $135$–$140\,\text{s}$ and about $2\,\text{min}$ are accepted as the answer, because the initial moment $1\,\text{s}$ can be left out in an order-of-magnitude estimate.
+- Part c can be solved from the form $N = N_0 e^{-\lambda t}$, when $\lambda = \tfrac{\ln 2}{609\,\text{s}}$. Earns the tick *I wrote the starting equation and …*.
+- For part c, $135$–$140\,\text{s}$ and about $2\,\text{min}$ are accepted as the answer, because the initial moment $1\,\text{s}$ can be left out in an order-of-magnitude estimate. Earns the tick *I substituted the values with their …*.
 
 ### Yleisiä virheitä
 - In part a the masses of the proton and the neutron are compared without the electron, or the strong interaction is given as the cause of the decay.
@@ -475,7 +475,7 @@ The method gives the right order of magnitude, a few minutes, but not the exact 
 **Formula:** $N = N_0 \left(\tfrac{1}{2}\right)^{t / T_{1/2}}$, so $N_0 = N \cdot 2^{t / T_{1/2}}$, and the proportion $\dfrac{N_{0,235}}{N_{0,235} + N_{0,238}}$
 **Conversions:** Not needed, because all the times are in years.
 **Substitution:** $\dfrac{t}{T_{235}} = \dfrac{2.0 \cdot 10^{9}\,\text{a}}{7.04 \cdot 10^{8}\,\text{a}} = 2.841$ and $\dfrac{t}{T_{238}} = \dfrac{2.0 \cdot 10^{9}\,\text{a}}{4.47 \cdot 10^{9}\,\text{a}} = 0.447$. $N_{0,235} = 0.720 \cdot 2^{2.841} = 0.720 \cdot 7.17 = 5.16$ and $N_{0,238} = 99.274 \cdot 2^{0.447} = 99.274 \cdot 1.364 = 135.4$. The proportion is $\dfrac{5.16}{5.16 + 135.4} = 0.0367$.
-**Answer:** $2.0$ billion years ago about $3.7\,\%$ of the uranium was uranium-235. The proportion was the same as in the enriched fuel of present-day light-water reactors, so ordinary water was enough as a moderator and a chain reaction was possible. Now natural uranium contains only $0.72\,\%$ uranium-235, and a chain reaction with light water cannot be sustained.
+**Answer:** About $3.7\,\%$ of the uranium was uranium-235 $2.0$ billion years ago. The proportion was the same as in the enriched fuel of present-day light-water reactors, so ordinary water was enough as a moderator and a chain reaction was possible. Now natural uranium contains only $0.72\,\%$ uranium-235, and a chain reaction with light water cannot be sustained.
 **Reasonableness:** Almost three half-lives of uranium-235 have passed, so there was about seven times as much of it as now, and of uranium-238 only about a third more than now. An increase of the proportion to about five times is therefore reasonable. Two significant figures, like the age $2.0 \cdot 10^{9}\,\text{a}$.
 
 ### b)
@@ -527,9 +527,9 @@ An observation at one place therefore does not transfer as such to another, and 
 *What safety is based on.* The safety of Onkalo is based on several successive barriers: a copper canister, the bentonite clay around it and bedrock at a depth of about $430\,\text{m}$. Their operation is studied with experiments and models for hundreds of thousands of years, and STUK evaluates the calculations. Oklo supports these models but does not replace them.
 
 ### Hyväksytään myös
-- Part a can also be calculated as the ratio of the amounts of the isotopes, $\dfrac{0.720}{99.274} \cdot 2^{t / T_{235} - t / T_{238}} \approx 0.038$, from which the proportion is $\dfrac{0.038}{1.038} \approx 3.7\,\%$, or from the form $N = N_0 e^{-\lambda t}$.
-- For part a, $3.7\,\%$ and a ratio of about $1 : 26$ are accepted as the answer.
-- Part c can also be calculated through the energy in joules, $E = P_\text{O} t_\text{O} \approx 4.7 \cdot 10^{17}\,\text{J}$ and $t_\text{OL3} = \dfrac{E}{P_\text{OL3}} \approx 1.1 \cdot 10^{8}\,\text{s}$; $3.5\,\text{a}$ is accepted as the answer.
+- Part a can also be calculated as the ratio of the amounts of the isotopes, $\dfrac{0.720}{99.274} \cdot 2^{t / T_{235} - t / T_{238}} \approx 0.038$, from which the proportion is $\dfrac{0.038}{1.038} \approx 3.7\,\%$, or from the form $N = N_0 e^{-\lambda t}$. Earns the ticks *I calculated the number of nuclei …* and *I substituted the values with their …*.
+- For part a, $3.7\,\%$ and a ratio of about $1 : 26$ are accepted as the answer. Earns the tick *I substituted the values with their …*.
+- Part c can also be calculated through the energy in joules, $E = P_\text{O} t_\text{O} \approx 4.7 \cdot 10^{17}\,\text{J}$ and $t_\text{OL3} = \dfrac{E}{P_\text{OL3}} \approx 1.1 \cdot 10^{8}\,\text{s}$; $3.5\,\text{a}$ is accepted as the answer. Earns the ticks *I wrote the starting equation and …* and *I wrote the unit in the …*.
 
 ### Yleisiä virheitä
 - In part a only the amount of uranium-235 is calculated backwards and it is divided by the present amount of uranium-238.

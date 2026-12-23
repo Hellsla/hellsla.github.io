@@ -182,10 +182,10 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 - The points are joined into a broken line.
 
 ### Hyväksytään myös
-- In part c another justified way of forming the extreme lines (for example by drawing) earns the same points when the lines pass inside all the error bars.
-- In part d another justified source of error (for example the zero error of the meter or the voltage drop of the protective resistor), provided the direction of its effect is correctly justified.
-- In part b the slope of the least-squares line; the result $6.5\text{–}7.1 \cdot 10^{-34}\,\text{J}\,\text{s}$.
-- In part c an estimate of the uncertainty in another justified way, when the result is $0.5\text{–}1.0 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+- In part c another justified way of forming the extreme lines (for example by drawing) earns the same points when the lines pass inside all the error bars. Earns the tick *I drew the steepest and the …*.
+- In part d another justified source of error (for example the zero error of the meter or the voltage drop of the protective resistor), provided the direction of its effect is correctly justified. Earns the ticks *I named a source of error …* and *I wrote how the error affects …*.
+- In part b the slope of the least-squares line; the result $6.5\text{–}7.1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I read the slope or other …*.
+- In part c an estimate of the uncertainty in another justified way, when the result is $0.5\text{–}1.0 \cdot 10^{-34}\,\text{J}\,\text{s}$. Earns the tick *I calculated the uncertainty as half …*.
 
 ## fy8-k3
 
@@ -313,8 +313,8 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 - It is thought that the law of decay predicts every measurement exactly.
 
 ### Hyväksytään myös
-- In part a $\ln N$ as a function of time and a line fitted to it; then the negative of the slope is $\lambda$.
-- In part c an exponential fit to the data (for example with a spreadsheet); the result $\lambda = 0.21\text{–}0.23\,\text{min}^{-1}$ and $N = 26\text{–}35$.
+- In part a $\ln N$ as a function of time and a line fitted to it; then the negative of the slope is $\lambda$. Earns the ticks *I chose an exponentially decreasing model …* and *I drew a smooth, downward-convex curve …*.
+- In part c an exponential fit to the data (for example with a spreadsheet); the result $\lambda = 0.21\text{–}0.23\,\text{min}^{-1}$ and $N = 26\text{–}35$. Earns the tick *I substituted the values with their …*.
 
 ## fy8-k4
 
@@ -362,8 +362,8 @@ Deuterium and tritium nuclei have a positive charge, so they repel each other el
 - The reason for the conditions of fusion is said to be the lack of motion of the nuclei and not their electric repulsion.
 
 ### Hyväksytään myös
-- In part d a mention that in practice fusion happens through quantum mechanical tunnelling, although the thermal energy is smaller than the electric potential barrier.
-- In part b the energy of the reaction as the difference of binding energies $E_\text{B}(\text{He}) - E_\text{B}(\text{D}) - E_\text{B}(\text{T})$, when the result is $17.5\text{–}17.7\,\text{MeV}$.
+- In part d a mention that in practice fusion happens through quantum mechanical tunnelling, although the thermal energy is smaller than the electric potential barrier. Earns the tick *I wrote that the nuclei must …*.
+- In part b the energy of the reaction as the difference of binding energies $E_\text{B}(\text{He}) - E_\text{B}(\text{D}) - E_\text{B}(\text{T})$, when the result is $17.5\text{–}17.7\,\text{MeV}$. Earns the ticks *I calculated the total masses of …* and *I took the difference: the decrease …*.
 
 ## fy8-k5
 
@@ -411,8 +411,8 @@ The state of an electron confined around the nucleus is a standing wave, and onl
 - An orbital is described as the path of the electron.
 
 ### Hyväksytään myös
-- In part a the calculation with the product $hc = 1240\,\text{eV}\,\text{nm}$: $1240 : 1.889 \approx 656\,\text{nm}$.
-- In part c the answer in electronvolts only.
+- In part a the calculation with the product $hc = 1240\,\text{eV}\,\text{nm}$: $1240 : 1.889 \approx 656\,\text{nm}$. Earns the ticks *I wrote the starting equation and …* and *I substituted the values with their …*.
+- In part c the answer in electronvolts only. Earns the tick *I wrote the unit in the …*.
 
 ## fy8-k6
 
@@ -534,9 +534,9 @@ The model assumes a narrow beam of radiation of one energy; real radiation also 
 - The limit of the dose rate is compared with the annual dose without the time of stay.
 
 ### Hyväksytään myös
-- In part b the net pulse rate as a function of the thickness (directly, no logarithm) and an exponential curve fitted to it (for example with a spreadsheet); then $\mu$ is obtained from the exponent of the fit.
-- In part d a calculated result of $30\text{–}33\,\text{mm}$, when it follows from the student's own value of $\mu$.
-- In part e the uncertainty with only $\sqrt{N}$ ($\sqrt{870} \approx 29.5$, that is, $3.4\,\%$ or $3.7\,\%$ compared with the net) earns full points when it is justified.
+- In part b the net pulse rate as a function of the thickness (directly, no logarithm) and an exponential curve fitted to it (for example with a spreadsheet); then $\mu$ is obtained from the exponent of the fit. Earns the ticks *I chose a form that shows …* and *I drew a straight line or …*.
+- In part d a calculated result of $30\text{–}33\,\text{mm}$, when it follows from the student's own value of $\mu$. Earns the tick *I substituted the values with their …*.
+- In part e the uncertainty with only $\sqrt{N}$ ($\sqrt{870} \approx 29.5$, that is, $3.4\,\%$ or $3.7\,\%$ compared with the net) earns full points when it is justified. Earns the ticks *I calculated the scatter of the …* and *I calculated the relative uncertainty as …*.
 
 ## fy8-k7
 

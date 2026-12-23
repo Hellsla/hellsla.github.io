@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: cc94f8cb8852a727
+CONTENT-HASH: d199700f0e0aeb44
 
 ## Blocking
 
 ## Polish
-- s3 b: the `graph_read` detail says the intercept is read "sovitetulta suoralta", but Hyväksytään myös also accepts $d$ from $\sqrt{R_{r_1}/R_{r_2}}$ of two distant data points (2,0 and 20 cm give $1{,}27\,\text{cm}$, inside the band). Add that route to the criterion so the two agree.
-- Carried from earlier rounds: also mark $(2{,}0;\ 1{,}86)$ in the s3 b figure; say that s3 d's $36\,\text{cm}$ is extrapolated beyond the data; s5 d criteria 3 and 4 overlap; s2 c "satoja miljoonia kilogrammoja": the actual figure is $1{,}8 \cdot 10^{8}\,\text{kg}$.
+- s3 b tick 4 detail still describes only the fitted line. Add the ratio of two distant points, which the tick now accepts.
+- Sentences that name a less fitting tick: s1 $hc = 1240\,\text{eV}\cdot\text{nm}$ (the unit tick fits, since its detail otherwise expects joules); s4 c $135$–$140\,\text{s}$ (add the unit and rounding tick); s5 a $3.7\,\%$ (add the rounding tick).
 
 ## Checked
-- The hash was cc94f8cb8852a727 at the start and at the end. Full review (round 2). The only content change since round 1 is the s3 Yleisiä virheitä line.
-- **The round-1 finding is fixed.** From the task data, $1/\sqrt{R}$ is $3{,}609$ at 5,0 cm and $4{,}101 \cdot 10^{-2}\,\sqrt{\text{min}}$ at 6,0 cm. That gives slope $0{,}492$ per cm and $d = 3{,}609/0{,}492 - 5{,}0 = 2{,}34\,\text{cm}$, so "$d \approx 2{,}3\,\text{cm}$" is right. It is clearly off the fitted $1{,}31\,\text{cm}$, so the example makes its point. The other neighbouring pairs give 1,31, 1,07, 0,47, 2,11, −0,85, 1,68 and 3,37 cm.
-- One script recomputed every number from the task data with my own formulas:
-  - s1: 2,223 and 1,968 eV; 295,9 nm; 1193; 1107 nm; 0,827 eV.
-  - s2: $\Delta m = 0{,}006005\,\text{u}$, 5,594 MeV, $2{,}232 \cdot 10^{15}\,\text{Bq}$, 3,523 kg, 4,231 kg, 83,3 %, 0,568 W/g, 1791 W, 98,5 W, 0,160, $5{,}10 \cdot 10^{7}$, 0,566 mSv (0,556 with $E_\alpha = 5{,}5\,\text{MeV}$).
-  - s3: the $R$, $Rr^2$ and $1/\sqrt{R}$ tables. Least squares gives $d = 1{,}31$; the solution's line points give $1{,}30$; $K = 31\,506$; 36,2 cm; 0,23 and 0,27 µSv/h; 13,9 %; 6 %.
-  - s4: 0,782 MeV, 7,16, 0,8575, 135,1 s, 0,735, 270,5 s, 14 % and 26 %.
-  - s5: 7,165, 1,364, 3,67 %, 3,49 a, $4{,}73 \cdot 10^{17}\,\text{J}$, 5,77 t, 82 988 half-lives.
-  - All agree with answers.py, the text and the tolerances.
-- Physics, models and their conditions, scope (FY8), units, rounding reasons and the accepted methods are as in round 1. The rubric points add up (practice.py check OK, 84 points).
+- Round 5 judged only commit dd6763ee. The reworded s5 a answer says the same as before, and $3.7\,\%$ is right (recomputed 3.67 %). The shortened quotation in s1 still names a single tick, s1 a tick 1.
+- Round 4 judged only s3 b tick 4 (commit acad6c87). **The net-rate finding is fixed:** the tick now says net count rates, and the ratio at 2.0 and 20 cm gives $d \approx 1.27\,\text{cm}$, inside the accepted range.
+- Round 3 judged only commit 7c942cdc. s1 a tick 1 is right: the level gaps 2.22 and 1.97 eV give 559 and 629 nm. s3 b tick 4 now covers both accepted methods. The naming sentences match the new ticks.
+- Round 2 judged only the fixes. **The s3 d finding is fixed:** the dose-rate sentence now names only the calculation tick, which $0.27\,\mu\text{Sv/h}$ satisfies.
+- Delta review of the rubric change (criteria to ticks, and the tick sentences in Hyväksytään myös). The hash above is that of the fixed content.
+- One script recomputed the numbers in the ticks and details from the task data:
+  - s1: 2.22 and 1.97 eV, 296 nm, 1193, 1107 nm, 0.83 eV; 559 and 629 nm.
+  - s2: 0.006005 u, 5.59 MeV, 2.23e15 Bq, 3.52 kg, 4.23 kg, 83.3 %, 0.160, 5.1e7, 1791 W, 98.5 W, 2.83e-4 J, 0.566 mSv (0.556 with 5.5 MeV).
+  - s3: d = 1.31 cm, r = 36.3 cm, 0.23 and 0.27 µSv/h, 13.5–14 %, 1.8 %, 6 %.
+  - s4: 0.782 MeV, 7.16, 0.8575, 135 s, 0.735, 271 s.
+  - s5: 7.16, 1.36, 3.67 %, 1 : 26, 3.49 a, 43 000, 83 000 half-lives.
+- Each tick was compared with its old criterion and the task text: none asks for more than before, and the points are unchanged. The physics of the ticks is right.
+- Compared with fi: the ticks and details have the same content in en and fi-easy.

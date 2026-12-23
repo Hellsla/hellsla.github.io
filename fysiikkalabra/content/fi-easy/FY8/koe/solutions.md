@@ -192,10 +192,10 @@ Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa energia
 - Pisteet yhdistetään murtoviivaksi.
 
 ### Hyväksytään myös
-- Kohdassa c muu perusteltu tapa muodostaa ääriviivat (esimerkiksi piirtäen) ansaitsee samat pisteet, kun viivat kulkevat kaikkien virhepalkkien sisällä.
-- Kohdassa d muu perusteltu virhelähde, esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö. Sen vaikutuksen suunta on perusteltava oikein.
-- Kohdassa b pienimmän neliösumman suoran kulmakerroin. Tulos on $6{,}5\text{–}7{,}1 \cdot 10^{-34}\,\text{J}\,\text{s}$.
-- Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}1{,}0 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+- Kohdassa c muu perusteltu tapa muodostaa ääriviivat (esimerkiksi piirtäen) ansaitsee samat pisteet, kun viivat kulkevat kaikkien virhepalkkien sisällä. Täyttää rastin *Piirsin jyrkimmän ja loivimman suoran virhepalkkien …*.
+- Kohdassa d muu perusteltu virhelähde, esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö. Sen vaikutuksen suunta on perusteltava oikein. Täyttää rastit *Nimesin virhelähteen. Kirjoitin, siirtääkö se pisteitä …* ja *Kirjoitin, miten virhe vaikuttaa kulmakertoimeen ja …*.
+- Kohdassa b pienimmän neliösumman suoran kulmakerroin. Tulos on $6{,}5\text{–}7{,}1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Luin kulmakertoimen tai muun suureen kuvaajasta …*.
+- Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}1{,}0 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Laskin epävarmuudeksi ääriarvojen eron puolikkaan*.
 
 ## fy8-k3
 
@@ -323,8 +323,8 @@ Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa energia
 - Luullaan, että hajoamislaki ennustaa jokaisen mittauksen tarkasti.
 
 ### Hyväksytään myös
-- Kohdassa a $\ln N$ ajan funktiona ja siihen sovitettu suora. Silloin kulmakertoimen vastaluku on $\lambda$.
-- Kohdassa c eksponenttisovitus mittausaineistoon (esimerkiksi taulukkolaskennalla). Tulos on $\lambda = 0{,}21\text{–}0{,}23\,\text{min}^{-1}$ ja $N = 26\text{–}35$.
+- Kohdassa a $\ln N$ ajan funktiona ja siihen sovitettu suora. Silloin kulmakertoimen vastaluku on $\lambda$. Täyttää rastit *Valitsin mallin, jossa lukumäärä pienenee eksponentiaalisesti …* ja *Piirsin sileän, alaspäin kuperan käyrän, joka …*.
+- Kohdassa c eksponenttisovitus mittausaineistoon (esimerkiksi taulukkolaskennalla). Tulos on $\lambda = 0{,}21\text{–}0{,}23\,\text{min}^{-1}$ ja $N = 26\text{–}35$. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
 
 ## fy8-k4
 
@@ -372,8 +372,8 @@ Deuterium- ja tritiumytimillä on positiivinen varaus, joten ne hylkivät toisia
 - Fuusio-olosuhteiden syyksi sanotaan ytimien liikkeen puute eikä niiden sähköistä hylkimistä.
 
 ### Hyväksytään myös
-- Kohdassa d maininta, että fuusio tapahtuu käytännössä kvanttimekaanisen tunneloitumisen avulla, vaikka lämpöenergia on pienempi kuin sähköinen potentiaalivalli.
-- Kohdassa b reaktioenergia sidosenergioiden erotuksena $E_\text{s}(\text{He}) - E_\text{s}(\text{D}) - E_\text{s}(\text{T})$, kun tulos on $17{,}5\text{–}17{,}7\,\text{MeV}$.
+- Kohdassa d maininta, että fuusio tapahtuu käytännössä kvanttimekaanisen tunneloitumisen avulla, vaikka lämpöenergia on pienempi kuin sähköinen potentiaalivalli. Täyttää rastin *Kirjoitin, että ytimien pitää päästä vahvan …*.
+- Kohdassa b reaktioenergia sidosenergioiden erotuksena $E_\text{s}(\text{He}) - E_\text{s}(\text{D}) - E_\text{s}(\text{T})$, kun tulos on $17{,}5\text{–}17{,}7\,\text{MeV}$. Täyttää rastit *Laskin massojen summat ennen ja jälkeen …* ja *Laskin erotuksen: massan pienenemisen tai vapautuvan energian*.
 
 ## fy8-k5
 
@@ -421,8 +421,8 @@ Ytimen ympärille rajoitettu elektronin tila on seisova aalto. Atomiin mahtuvat 
 - Orbitaalia kuvataan elektronin ratana.
 
 ### Hyväksytään myös
-- Kohdassa a laskenta tulona $hc = 1240\,\text{eV}\,\text{nm}$: $1240 : 1{,}889 \approx 656\,\text{nm}$.
-- Kohdassa c vastaus pelkästään elektronivoltteina.
+- Kohdassa a laskenta tulona $hc = 1240\,\text{eV}\,\text{nm}$: $1240 : 1{,}889 \approx 656\,\text{nm}$. Täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn suureen kirjaimilla …* ja *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- Kohdassa c vastaus pelkästään elektronivoltteina. Täyttää rastin *Kirjoitin vastaukseen yksikön ja pyöristin vastauksen …*.
 
 ## fy8-k6
 
@@ -544,9 +544,9 @@ Malli olettaa kapean, yhden energian säteilykimpun. Todellisessa säteilyssä o
 - Annosnopeuden rajaa verrataan vuosiannokseen ilman oleskeluaikaa.
 
 ### Hyväksytään myös
-- Kohdassa b nettopulssinopeus paksuuden funktiona (suoraan, ei logaritmia) ja siihen sovitettu eksponenttikäyrä (esimerkiksi taulukkolaskennalla). Silloin $\mu$ saadaan sovitteen eksponentista.
-- Kohdassa d laskettu tulos $30\text{–}33\,\text{mm}$, kun se seuraa omasta $\mu$:n arvosta.
-- Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) ansaitsee täydet pisteet, kun se on perusteltu.
+- Kohdassa b nettopulssinopeus paksuuden funktiona (suoraan, ei logaritmia) ja siihen sovitettu eksponenttikäyrä (esimerkiksi taulukkolaskennalla). Silloin $\mu$ saadaan sovitteen eksponentista. Täyttää rastit *Valitsin kuvaajan $\ln R$ paksuuden $d$ funktiona …* ja *Piirsin pisteisiin sopivan suoran tai käyrän …*.
+- Kohdassa d laskettu tulos $30\text{–}33\,\text{mm}$, kun se seuraa omasta $\mu$:n arvosta. Täyttää rastin *Sijoitin lukuarvot yksiköineen ja laskin tuloksen*.
+- Kohdassa e epävarmuus pelkällä $\sqrt{N}$:llä ($\sqrt{870} \approx 29{,}5$ eli $3{,}4\,\%$ tai $3{,}7\,\%$ nettoon verrattuna) ansaitsee täydet pisteet, kun se on perusteltu. Täyttää rastit *Laskin nettopulssien hajonnan neliöjuuren avulla* ja *Laskin suhteellisen epävarmuuden prosentteina*.
 
 ## fy8-k7
 
