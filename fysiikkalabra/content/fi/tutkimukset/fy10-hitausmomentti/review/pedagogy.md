@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 281afcc5b662f2be
+CONTENT-HASH: 28e2e5b939c46613
 
 ## Blocking
 
-None. The only change since the earlier PASS is a presentation change (`\ ` to `\,` in unit expressions); no task, prediction, data, criterion or feedback changed, so the earlier pedagogical judgement stands.
+None.
 
 ## Polish
 
-None new.
+None.
+
+## Checked (delta, 2026-12-23)
+
+Delta diff and teacher page. No FY5 lesson mentions angular velocity, so the new "missing" text is true; fy5-1 supports the torque link. Recomputed the H and L systematic term in 2g/a; consistent with the rest of the uncertainty steps. No page captures opened.
