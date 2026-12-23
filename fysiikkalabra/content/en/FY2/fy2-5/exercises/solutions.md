@@ -301,4 +301,4 @@ Estimate: petrol has more than $40\,\text{MJ}$ per kilogram but only a small amo
 
 **Answer:** $10^{3}\,\text{MJ}$.
 
-**Reasonableness:** The petrol tank holds about $1.6\,\text{GJ}$ (the energy ladder of the lesson), which agrees with $1.6 \cdot 10^{3}\,\text{MJ}$. At a consumption of $6\,\textsf{l}$ per $100\,\text{km}$ the tank lasts about $800\,\text{km}$, a believable range for a car.
+**Reasonableness:** The petrol tank holds about $1.6\,\text{GJ}$ (the figure in the chapter *Energy transformations and the joule*), which agrees with $1.6 \cdot 10^{3}\,\text{MJ}$. At a consumption of $6\,\textsf{l}$ per $100\,\text{km}$ the tank lasts about $800\,\text{km}$, a believable range for a car.

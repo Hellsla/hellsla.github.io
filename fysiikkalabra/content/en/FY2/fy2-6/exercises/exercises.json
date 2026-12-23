@@ -95,7 +95,7 @@
         },
         {
           "text": "A power plant whose power varies with the weather, such as a wind turbine.",
-          "feedback": "The power of a weather-dependent plant varies, but it cannot be chosen: wind and sun do not obey consumption. With regulating power the power is changed on purpose, which is why weather-dependent production needs regulating power alongside it."
+          "feedback": "The power of a weather-dependent plant varies, but it cannot be chosen: wind and sun do not obey consumption. At a regulating power plant the output is changed on purpose, which is why weather-dependent production needs regulating power alongside it."
         }
       ]
     },

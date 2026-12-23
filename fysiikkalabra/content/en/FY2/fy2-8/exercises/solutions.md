@@ -434,7 +434,7 @@ The emission of the power plant alone would therefore underestimate the emission
 
 e) The claim does not hold. The table has only two years, $2000$ and $2025$, so it shows the total change but not what happened in the years between.
 
-The development may have been steady, but also sudden, for example with a new power plant or the weather (wind, water), and the emission factor may have grown in some years. To show steadiness every year would be needed, which the page shows.
+The development may have been steady, but also sudden, for example with a new power plant or the weather (wind, water), and the emission factor may have grown in some years. To show that the decrease was steady, the values for every year would be needed; the page shows them.
 
 The number also concerns only electricity, not all energy use, for example transport and heating.
 

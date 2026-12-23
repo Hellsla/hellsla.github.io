@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 31dc88066c50e38c
+CONTENT-HASH: efa7263c0bbe6b8a
 
 ## Blocking
 - none
@@ -12,7 +12,7 @@ CONTENT-HASH: 31dc88066c50e38c
 - tasks.json:763 — 'at $3$' reads badly as a column head — write '03:00'.
 
 ## Checked
-- Judged as a delta on the last passed state (8fcb847) plus the packet.
-- k1 a and b options: parallel wording, one error per distractor, keys (indices 1 and 0) still correct.
-- k4: uncertainty now stated for June, July and September only, which are exactly the readings part e uses; solution matches.
-- k4 skill links now include fy1-3 for experiment.
+- Delta re-review of the one changed sentence (B 847, k7 d) in solutions.md; full exam not re-read.
+- HEAD hash equals the previous PASS (31dc88066c50e38c), so nothing else changed in the hashed files.
+- k7 d: natural English, same meaning as fi (same distance, about a third as much electrical as food energy); all 6 rubric points still earned.
+- k3 d rubric already says 'recent decades', matching fi's corrected model answer; no en change needed.

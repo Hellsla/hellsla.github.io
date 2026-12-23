@@ -215,7 +215,7 @@
     {
       "id": "fy2-2-L2-05",
       "level": 2,
-      "text": "Breakfast consists of the foods in the table. Calculate the total energy of the breakfast in megajoules. What length of walk corresponds to that energy, when walking uses $220\\,\\text{kJ}$ of energy per kilometre? Give the answer in kilometres.",
+      "text": "Breakfast consists of the foods in the table. In the table, $E_{100}$ is the energy in $100\\,\\text{g}$ of food. Calculate the total energy of the breakfast in megajoules. What length of walk corresponds to that energy, when walking uses $220\\,\\text{kJ}$ of energy per kilometre? Give the answer in kilometres.",
       "kind": [
         "data"
       ],

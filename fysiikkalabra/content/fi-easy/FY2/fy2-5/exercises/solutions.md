@@ -301,4 +301,4 @@ Arvio: bensiinillä on yli $40\,\text{MJ}$ kilogrammaa kohti, mutta sitä on vai
 
 **Vastaus:** $10^{3}\,\text{MJ}$.
 
-**Järkevyys:** Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (oppitunnin energiatikapuut), mikä sopii tulokseen $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kun kulutus on $6\,\textsf{l}$ per $100\,\text{km}$, tankillinen riittää noin $800\,\text{km}$:n matkalle, mikä on autolle uskottava.
+**Järkevyys:** Bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (luvun *Energian muuntuminen ja yksikkö joule* kuva), mikä sopii tulokseen $1{,}6 \cdot 10^{3}\,\text{MJ}$. Kun kulutus on $6\,\textsf{l}$ per $100\,\text{km}$, tankillinen riittää noin $800\,\text{km}$:n matkalle, mikä on autolle uskottava.

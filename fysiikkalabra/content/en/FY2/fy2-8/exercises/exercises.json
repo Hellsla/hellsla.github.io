@@ -544,7 +544,7 @@
     {
       "id": "fy2-8-L3-03",
       "level": 3,
-      "text": "Example situation: a city bus uses $30$ litres of diesel per $100\\,\\text{km}$ and has $25$ passengers. The energy content of diesel is $36\\,\\text{MJ/}\\textsf{l}$ and the emission factor of burning is $74\\,\\text{g/MJ}$. A petrol car driven by one person uses $6.0$ litres per $100\\,\\text{km}$ ($32\\,\\text{MJ/}\\textsf{l}$ and $69\\,\\text{g/MJ}$). How many times as large is the emission from burning of the car per passenger compared with that of the bus?",
+      "text": "Example situation: a city bus uses $30$ litres of diesel per $100\\,\\text{km}$ and has $25$ passengers. The energy content of diesel is $36\\,\\text{MJ/}\\textsf{l}$ and the emission factor of burning is $74\\,\\text{g/MJ}$. A petrol car driven by one person uses $6.0$ litres per $100\\,\\text{km}$ ($32\\,\\text{MJ/}\\textsf{l}$ and $69\\,\\text{g/MJ}$). How many times as large is the car's combustion emission per passenger compared with that of the bus?",
       "answer": 4.1,
       "unit": "times",
       "tolerance": 0.02
