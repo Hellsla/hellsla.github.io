@@ -50,3 +50,21 @@
   if (document.fonts) document.fonts.ready.then(later);
   later();
 })();
+/* A long word in the title slide's heading makes the heading smaller; it never runs onto the picture. */
+(function () {
+  'use strict';
+  var h = document.querySelector('.k-title h1');
+  if (!h) return;
+  function fit() {
+    if (!h.clientWidth) return;
+    var k = 1;
+    h.style.fontSize = '';
+    var base = parseFloat(getComputedStyle(h).fontSize);
+    while (k > 0.6 && h.scrollWidth > h.clientWidth + 1) h.style.fontSize = base * (k -= 0.05) + 'px';
+  }
+  addEventListener('resize', fit);
+  addEventListener('beforeprint', fit);
+  new MutationObserver(fit).observe(h.closest('.slide'), { attributes: true, attributeFilter: ['class'] });
+  if (document.fonts) document.fonts.ready.then(fit);
+  fit();
+})();
