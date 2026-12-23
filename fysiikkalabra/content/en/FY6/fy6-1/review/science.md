@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1c8bba99dfd44057
+CONTENT-HASH: 4127167f60b589fe
 
 ## Blocking
 None.
@@ -8,9 +8,9 @@ None.
 None.
 
 ## Checked
-- Recomputed: 180 C and 1.1e21 electrons, 6.24e18 electrons per coulomb, 0.200 A, 432 kJ, 5400 C (1.5 Ah), 6.0 J.
-- Model values 1.00 / 2.00 / 3.00 C and 1.00 C with two lamps agree with the constant-resistance model; the model text says a filament lamp differs.
-- Changed symbol figure (rendered with labels): the long thin line is +, the junction stub no longer touches the voltmeter, every symbol matches its name.
-- Current direction, electron direction, energy versus charge: consistent in theory, options, feedback, summary and exit ticket.
-- Simulation judged from its code: charge is conserved by construction, and the text says so.
-- Every number in lesson, inquiry and exit ticket equals the Finnish version (script), and the English text was read for physics.
+- Full review: lesson text, inquiry, feedback, model answers, model part of the simulation code and all figures in the captures.
+- Recomputed: 0.200 A, 432 kJ, 5400 C.
+- Changed picture (fig 7, battery and lamp): current leaves the + terminal and returns to −, 1.5 J per 1 C at 1.5 V, energy goes to the lamp and the charge returns.
+- Changed descriptions: the options now say "the same loop", which is right because the switch is open and the loop is not closed.
+- Electrons drift against I in figures 3 and 6 and in the simulation; the long plate of every battery symbol is +.
+- Hash the same at the start and at the end.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 96185b7a20f1f179
+CONTENT-HASH: 6b6bacd4fcbdd4ec
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 None.
 
 ## Checked
-- batch delta review: "must not be touched" in text and model answer is the right safety wording.
+- Option-graph descriptions no longer claim axis numbers and still distinguish the four shapes without naming the answer.
+- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).

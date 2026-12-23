@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4d564811745a6aec
+CONTENT-HASH: 5f1fcba6ec89ed99
 
 ## Blocking
 (none)
@@ -8,6 +8,9 @@ CONTENT-HASH: 4d564811745a6aec
 (none)
 
 ## Checked
-- Full review of lesson text, inquiry sequence and exit ticket: learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
-- Changed figure "model" (source and internal resistance reordered to match the potential graph; the sentence on order is consistent): viewed in the fresh preview at 390 px; legible, colour not alone.
-- Page captures predate the change; unchanged figures and the simulation were not re-opened.
+- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
+- Predictions before the model measurements; koe-1 and koe-2 can refute them; the quoted model values are consistent.
+- Seven-stage example; transfer, graph-reading check (figure needed) and exit ticket fit the goals.
+- Delta since the last passing report: option graphs line-down and cliff stay distinct.
+- Seen as renders (390 px): the four option graphs. Other figures judged from their descriptions only.
+- Not opened: the packet's page captures, the simulation.

@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2be9c783276f4a66
+CONTENT-HASH: 238bc99904eb5a9a
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Recomputed: 180 C and 1.1e21 electrons, 6.24e18 electrons per coulomb, 0.200 A, 432 kJ, 5400 C (1.5 Ah), 6.0 J.
-- Model values 1.00 / 2.00 / 3.00 C and 1.00 C with two lamps agree with the constant-resistance model; the model text says a filament lamp differs.
-- Changed symbol figure (rendered with labels): the long thin line is +, the junction stub no longer touches the voltmeter, every symbol matches its name.
-- Current direction, electron direction, energy versus charge: consistent in theory, options, feedback, summary and exit ticket.
-- Simulation judged from its code: charge is conserved by construction, and the text says so.
+- Whole text, inquiry, exit ticket: charge and current definitions, conventional current, energy per charge.
+- Recomputed Q, I and E values and the typical wrong values 7.2, 90 and 1350: agree.
+- New picture fy6-1-jannite: energy arrow from battery to lamp; conventional current in the lower wire runs towards the minus terminal: right.
+- check-3 feedback ("samassa silmukassa") is right.
+- Simulation code is unchanged since the last pass; its model and limits were judged from the packet, it was not run again.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 916208c971648f9c
+CONTENT-HASH: 79276cf59391c33c
 
 ## Blocking
 None.
@@ -8,6 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- L2-08 c) is split into short sentences and glosses "nastoista"; the question and the calculation asked are unchanged.
-- The ordering sentence and the two rephrasings of the Tukes headline are clearer.
+- Delta since the last passed report; unchanged exercises not re-read.
+- L3-02 with 30 kΩ: 230 V / 31,5 kΩ = 7,30 mA; solution and reasonableness comparison with the thresholds agree; level unchanged.

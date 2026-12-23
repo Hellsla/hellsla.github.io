@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c74708a75ab7f9b3
+CONTENT-HASH: a6ea328902cc1af2
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- tasks.json:1186 (k7 d) — the rubric accepts about 6 kA, but the tolerance 0,05 ends at 6,08 kA — tolerance 0,07
 
 ## Checked
-- Every number of k1–k7 recomputed in one script with my own formulas; all agree, also the accepted alternatives (k3 b extremes, k7 e exact 467 A and 874 W).
-- k1: one correct option each, every distractor's explanation right.
-- k6: least-squares slope 5.62·10⁻⁶ N·m², q 25 nC, 12 % shortfall at 3.0 cm against about 7 % uncertainty; charge redistribution on conductors is the right mechanism.
-- k7 d: the reworded criterion (the 120 V DC limit does not make bare terminals safe; contact conditions and current path matter) is right and matches the task, the solution and the list of common mistakes; I_k 6.4 kA, arc and fire hazard, insulated tools.
-- k5: constant-power discharge, energy difference and faster voltage drop at the end.
-- Scope, units, significant figures, rubric against task and solution, invented data labelled as such.
+- Every number recomputed with my own formulas; all agree.
+- k2 d: interpolated current 188,6 mA and 2,61 V; the graph's 190 mA, 3,4 V + 2,6 V = 6,0 V; tolerances cover 0,18–0,20 A.
+- k1: exactly one right option in each item; b now names the internal resistance, so the lamp does go out.
+- k7 d: 51,2 V : 8,0 mΩ = 6,4 kA, about 50 times the fuse; arc, molten metal and fire are named, and being under 120 V is not called safe.
+- k7 e: 391 A is over the 125 A fuse, as the task now asks to compare; the exact 470 A is accepted.
+- k6: 25 nC, 12 % shortfall at 3,0 cm; the redistribution of charge is the right cause.
+- Figures seen rendered; rubric points fit the parts.
 - Content hash the same at the start and at the end.

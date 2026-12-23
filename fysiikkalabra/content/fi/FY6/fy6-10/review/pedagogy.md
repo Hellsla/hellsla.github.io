@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 24f17aec946d72de
+CONTENT-HASH: 0aa241c4841c21a0
 
 ## Blocking
 (none)
 
 ## Polish
-- Simulaatio: kun voima on noin 0,25 mN (esim. r = 6,0 cm, q₂ = −5 nC, tai Koe 1 kohdassa r = 12 cm), voimanuoli kutistuu pallon reunalle litistyneeksi tyngäksi, jonka suunta erottuu puhelimella huonosti; pienimmille nuolille kannattaisi antaa vähimmäispituus tai kapeampi muoto. Lukemat ja kuvaaja näkyvät, joten tehtävät onnistuvat.
+- fy6-10/inquiry.json:122 — "Neljä opiskelijaa" — "Neljä oppilasta", as elsewhere in the course.
 
 ## Checked
-Lesson, inquiry sequence, exit ticket and sim-spec in the packet: predictions precede evidence, each experiment varies one variable and can refute its prediction, feedback repairs misconceptions, worked example staged. Figures hankaus, influenssi, kentta and coulomb and the simulation (several settings, 390 px, current sim.js) viewed: force arrows start on the bodies they act on and match the howto.
+- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
+- Predictions before the evidence; koe-1 and koe-2 can refute them; ennuste-3 feedback names each wrong model.
+- Seven-stage example; transfer, graph-reading check and exit ticket consistent with the theory.
+- Delta since the last passing report: hankaus keeps positive charges in place; charge counts correct.
+- Seen as renders (390 px): hankaus, kentta, coulomb. Other figures judged from their descriptions only.
+- Not opened: the packet's page captures, the simulation.

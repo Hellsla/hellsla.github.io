@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3366ba2640a2ea7d
+CONTENT-HASH: bfb7e52d75d32679
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only (packet diff).
-- both feedback texts name the error more precisely.
+- Delta since the last passed report; unchanged exercises not re-read.
+- Feedback "Kilowattitunti on energian yksikkö, ei rahan" is correct and names the misconception.

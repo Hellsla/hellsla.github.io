@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c62831764fc02757
+CONTENT-HASH: fd834d4053494578
 
 ## Blocking
 None.
 
 ## Polish
-- L3-05: the answer 6.167 kΩ with 2 % tolerance also accepts 6.2 kΩ, which is past the limit; the solution explains the rounding (open since the previous report).
+- L3-05: the answer 6.167 kΩ with 2 % tolerance also accepts 6.2 kΩ (open since the previous report; the solution explains the rounding).
 
 ## Checked
-- L3-05: R_e is now R_ins and R_k is R_body in the task text, table caption, column and solution, with U_ins and U_body; no old symbol is left. The task has no figure.
-- L3-05 recomputed: 0.26, 1.9, 5.5, 17.0 and 41.8 mA; limit 6167 Ω.
-- L1-07, L1-09: class III and 24 V are protective extra-low voltage, the term of the lesson; currents 1.2, 5.0, 144 and 40 mA, order unchanged.
-- L3-03: the feet are on a line away from the point of contact, so the step voltage is the difference of the two readings.
+- Delta: L3-02 with 30 kΩ for the shoes and the floor.
+- Recomputed: 230 V : 31.5 kΩ = 7.302 mA, the same in exercises.json, answers.py and the solution. Without the resistance of the body 7.67 mA, outside the 2 % tolerance.
+- The solution still holds: below the let-go threshold 10 mA, above the threshold of perception 0.5 mA, 150 mA without shoes.
+- The warning that shoes are not protection stays, and it now has more weight because the margin is small.
+- Hash the same at the start and at the end.

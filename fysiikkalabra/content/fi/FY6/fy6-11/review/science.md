@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a9510720e08f817b
+CONTENT-HASH: a1d547bac930f9ec
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Recomputed: 5.0e4 N/C, 100 / 200 / 66.7 µN, 4.807e-19 C (3 e), 1333 m/s², electron 8.0e-15 N against the weight 8.9e-30 N.
-- The field profile was checked with my own plate model: 50 kV/m to about 7 cm, about 38–39 at the plate end, about 9 at 14 cm.
-- Field line figure (rendered with labels): 12 lines leave +Q and 12 enter −Q, mirror symmetric, no crossings, arrows from + to −; lines cut at the edge are explained.
-- Force figures after the arrow change: forces start at the body; F along E for a positive and against E for a negative charge; F and a of the electron both point to the positive plate, perpendicular to the plates.
-- The conditions of E = U : d (between the plates, far from the ends) are stated in theory, summary and exit ticket.
-- Simulation judged from its code: strips at a fixed potential, F = qE; the limits (two-dimensional, no weight) are said.
+- Whole text and inquiry. E = 5.0e4 V/m, 3e drop, 1333 m/s2, weaker field at the edge: agree.
+- New pictures abc and plates: lines straight and evenly spaced in the middle, bulging at the edges, from plus to minus. Equal force arrows at two heights show the homogeneous field; point C is outside. The moved E label is clear of the lines.
+- Simulation code is unchanged since the last pass; its model and limits were judged from the packet, it was not run again.

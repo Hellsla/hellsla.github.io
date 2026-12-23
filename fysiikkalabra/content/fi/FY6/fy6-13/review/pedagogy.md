@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f1673f308fe79a2c
+CONTENT-HASH: 82c5859b59056983
 
 ## Blocking
 (none)
 
 ## Polish
-- curriculum.json prior (fy6-13, kuvaajan pinta-ala) — ”Jos tulon toinen tekijä muuttuu” is terse — ”Kun tulon toinen tekijä muuttuu, tulo saadaan kuvaajan alle jäävänä pinta-alana.”
+(none)
 
 ## Checked
-- batch delta review: the four Pohjatiedot rows are clear; ”vakiojännitteen” keeps the QU row from suggesting W = QU for a charging capacitor.
+- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
+- Predictions before the evidence; koe-1 and koe-3 can refute them; model values consistent.
+- Seven-stage example; transfer, three checks and exit ticket fit the goals; safety points stated.
+- Delta since the last passing report: option-graph descriptions say the axes have no numbers, as drawn.
+- Seen as renders (390 px): the four option graphs. Other figures judged from their descriptions only.
+- Not opened: the packet's page captures, the simulation.

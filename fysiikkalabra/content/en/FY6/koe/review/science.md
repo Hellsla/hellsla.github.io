@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 4c65019487a4a77c
+CONTENT-HASH: d3ef548ffd568159
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md, fy6-k7 c and e: the cable resistance is $R_\text{k}$ and never named in words beside the symbol; $I_\text{k}$ in part d is the short-circuit current, and in k1 c $R_\text{k}$ is a total resistance. Use $R_\text{cable}$ and $P_\text{cable}$ in k7, as the Sovella set now does.
-- tasks.json, fy6-k7 e: two criteria say "battery bank", the task and the solution "battery pack" (still open since the previous report).
+- tasks.json, fy6-k7 e: two criteria say "battery bank", the task and the solution "battery pack" (open since the previous reports).
+- solutions.md, fy6-k7: R_k is the resistance of the cable, I_k the short-circuit current; R_cable would be clearer (open since the previous reports).
 
 ## Checked
-- Delta since the version passed (3895b625532cb6b0, confirmed from git): only commit cd07a27652, four texts (git diff read).
-- k1 j: 9.1, 7.6, 9.3 and 13.5 A recomputed; only the last exceeds 10 A. "Circuit" is used in the task and the solution as in chapter 15.
-- k3 d: the spread 1.9–2.1 V is between LEDs; the meaning is unchanged.
-- k5 d: 6.2 J and 8.1 J recomputed; exceeding the permitted voltage is the hazard, and the detail says so.
+- Recomputed with my own formulas (one script): k3 13.5 ± 0.8 mA and the current ranges; k4 1.375 MV/m, 40.2 km/s, 1.10·10¹⁹ 1/s, 0.207 kg, 1936 W; k5 3.82 J, 255, 411 and 542 s; k6 slope 5.6·10⁻⁶ and 25.0 nC; k7 6400 A, 97.7 A, 114 W, 391 A, 610 W, exact 467 A and 874 W.
+- k2 d: 188.6 mA rounds to the 190 mA of the figure, its description and the solution; the tolerances 6 % and 8 % fit the accepted 0.18–0.20 A and 2.4–2.8 V.
+- k1 b: with the internal resistance taken into account the lamp goes out; one right option.
+- k1 answers a–j: one right option each.
+- k7 d: 6.4 kA is 51 times 125 A; "about 6 kA" is inside the 5 % tolerance only from 6.08 kA, but the rubric accepts it. The rubric no longer asks for insulated tools, which the task did not ask for.
+- k7 e: the comparison with the fuse is in the task, the rubric and the solution.
+- Points: 20 + 2 · 15 + 20 = 70, and every part is the sum of its criteria.
 - Hash the same at the start and at the end.

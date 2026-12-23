@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 656e2bd606ff8d05
+CONTENT-HASH: 77a7c43f807341c6
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- solutions.md, L3-03: "data otetaan tarkkoina, sillä juuren alla oleva ero ..." is hard Easy Language; "lähtöarvoja pidetään tarkkoina, koska juuren alla oleva ero ...".
 
 ## Checked
-- Delta only (packet diff).
-- "Ihanteellinen" is now used consistently in the set and is explained at first use.
+- Exercise set and solutions read (also printed in the lesson packet).
+- Exercise levels and solutions: levels rise, mistake feedback repairs the error.

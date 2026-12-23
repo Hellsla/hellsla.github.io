@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4d564811745a6aec
+CONTENT-HASH: 5f1fcba6ec89ed99
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Recomputed: 0.3625 A, 0.359 Ω, 4.41 A; model rows 1.561 / 1.524 / 1.333 V; connections 1.333 / 2.286 / 1.455 V; 10.44 V; 2.0 Ω; graph 0.30 Ω and 5.0 A.
-- Changed battery model figure (rendered with labels): from the negative terminal first the source, then R_s, then the positive terminal; polarity and current arrows are right and the order matches the potential graph.
-- New sentence "the order does not matter: the terminal voltage is the same" is right (series connection) and covers the figure of connections, where the order is the other one.
-- Series and parallel: 2E, 2R_s and E, R_s/2; the condition of identical batteries is stated.
-- E is constant in the model; the text says that a real battery departs from it.
-- Simulation judged from its code: I = E/(R + R_s) and U = E − R_s I for all three connections.
+- Whole text and inquiry. 1.561, 1.333, 1.455 and 2.286 V; 0.3586 ohm; 10.44 V; 0.69: agree.
+- Changed option graphs: line 1.6 V - 0.2 ohm I and the "cliff" curve start from the same 1.6 V, so the start does not give the answer; only the line matches a constant internal resistance. Alt texts agree.
+- Simulation code is unchanged since the last pass; its model and limits were judged from the packet, it was not run again.

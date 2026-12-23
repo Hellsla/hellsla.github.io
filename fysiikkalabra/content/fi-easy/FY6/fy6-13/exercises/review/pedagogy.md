@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f4628a5b53e5d7e7
+CONTENT-HASH: 71dc77835b1650ce
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta only (packet diff).
-- L1-11: the removed example no longer gives away the order of magnitude; feedback fits.
+- Delta since the last passed report; unchanged exercises not re-read.
+- Wording change and selkokieli figure descriptions describe shapes without giving the answer.

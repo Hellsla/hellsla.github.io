@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f46211d11a097952
+CONTENT-HASH: 9caefac1b7a05ff4
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- fy6-7/inquiry.json:218 — "Opiskelija laskee" while the exercises now say "oppilas" — use "Oppilas".
 
 ## Checked
-- batch delta review: the Pohjatiedot rows (P = UI, kWh as an energy unit) are clear and correct; the teacher-approved inquiry text was not re-judged.
+- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
+- Predictions before the data tasks; the calculations can refute them; the savings figures check out.
+- Seven-stage example; theory, transfer, checks and exit ticket consistent; Finnish and workload fine.
+- Delta since the last passing report: dashed television line from t = 0 makes the equal areas clearer.
+- Seen as renders (390 px): power-time. Other figures judged from their descriptions only.
+- Not opened: the packet's page captures, the simulation.

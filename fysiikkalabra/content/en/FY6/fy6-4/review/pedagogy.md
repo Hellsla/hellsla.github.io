@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f0c5c8a5863f6d1b
+CONTENT-HASH: 0e16e74f4b202256
 
 ## Blocking
+None.
 
 ## Polish
-
+None.
 
 ## Checked
-- Both predictions are refutable by koe-1 and koe-2 with only R2 varied; wrong-option feedback repairs the specific misconception.
-- Figures, sim and the siirto circuit viewed at 390 px: legible; colour paired with labels.
-- Six-stage mixed-circuit example, transfer task and three checks are consistent.
+- Redrawn mixed-circuit pictures: dots only where three wires meet; topology matches text and tasks.
+- Both predictions are refutable by experiments that vary only R2.
+- Packet text read (lesson, inquiry, exit ticket) and the change since the last pass; no page captures or simulation opened (not rebuilt here).

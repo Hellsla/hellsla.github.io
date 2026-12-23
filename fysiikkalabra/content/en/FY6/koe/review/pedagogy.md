@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4c65019487a4a77c
+CONTENT-HASH: d3ef548ffd568159
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY6/koe/tasks.json:871 — two chained "and" clauses are heavy — "…the burning time is longer, and the capacitor stays below its greatest permitted voltage; exceeding it, which could happen because the dynamo voltage varies, could damage the capacitor."
+None.
 
 ## Checked
-- Delta only (commit cd07a27652): "circuit" replaces "group" consistently in the question and justification; the LED and capacitor wording is clear and gives nothing away.
+- Judged the change since the last pass in its task context.
+- k1 b now states that internal resistance counts, resolving the clash with the intro.
+- k7 e asks for the fuse comparison that its rubric scores; k7 d no longer scores an unasked insulated-tools remark.
+- 6.4 kA (about 6 kA accepted) and the 190 mA label are consistent; exam parts have no auto-checked fields.

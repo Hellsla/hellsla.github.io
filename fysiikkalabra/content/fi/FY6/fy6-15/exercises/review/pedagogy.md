@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 942abadd4afa8762
+CONTENT-HASH: b2aba1db5a8d4b7f
 
 ## Blocking
 (none)
@@ -8,4 +8,5 @@ CONTENT-HASH: 942abadd4afa8762
 (none)
 
 ## Checked
-- Delta: the order by voltage is now readable (tie of B and C named); matches the data.
+- Delta: L3-02 with 30 kΩ gives 7,3 mA; answer, solution and reasonableness check agree (below 10 mA, above 0,5 mA).
+- The mistake value 153,3 mA (body alone) still fits; 'kengät eivät ole suoja' remains the conclusion.

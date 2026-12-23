@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2be9c783276f4a66
+CONTENT-HASH: 238bc99904eb5a9a
 
 ## Blocking
 (none)
@@ -8,6 +8,7 @@ CONTENT-HASH: 2be9c783276f4a66
 (none)
 
 ## Checked
-- Full review of lesson text, inquiry sequence and exit ticket: learning path fits the slot, predictions are committed before the evidence, experiments vary one thing, feedback repairs the misconception.
-- Changed figure "symbolit" (junction and voltmeter spacing): viewed in the fresh preview at 390 px; legible, colour not alone.
-- Page captures predate the change; unchanged figures and the simulation were not re-opened.
+- Lesson, inquiry sequence, exit ticket and sim-spec in the packet read in full: predictions precede evidence, experiments vary one thing, feedback repairs misconceptions.
+- Changed: 'suljetussa silmukassa' to 'silmukassa' in one choice feedback and two figure descriptions; still correct, no answer disclosed.
+- Changed figure jannite (glow drawn behind the wires) and valinta-a: legible, colour not alone. Figures viewed as element renders of the current preview at 390 px.
+- Simulation and page captures not opened.

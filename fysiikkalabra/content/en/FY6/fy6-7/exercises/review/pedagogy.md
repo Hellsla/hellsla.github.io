@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 3f356757558a2a34
+CONTENT-HASH: 437ce7c2a6d61a66
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- Delta only: "constant within each period" fixes a misleading statement; the other two edits are clear.
+- Delta only: "a unit of energy, not of money" repairs the price misconception correctly.

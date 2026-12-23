@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 96185b7a20f1f179
+CONTENT-HASH: 6b6bacd4fcbdd4ec
 
 ## Blocking
 None.
@@ -8,4 +8,9 @@ None.
 None.
 
 ## Checked
-- batch delta review: ½ · 220 µF · (330 V)² = 12 J recomputed; the safety instruction is now a prohibition in both the lesson and the model answer.
+- Full review: lesson text, inquiry, model part of the simulation code and all figures in the captures.
+- Changed descriptions of the four current graphs: no numbers on the axes and the same axes, as drawn; each description matches its graph and only the decreasing current is right.
+- Dielectric figure: same Q, weaker field and smaller U; the molecules turn their negative ends towards the + plate.
+- Recomputed: 190 µJ in the resistor and wires; simulation 88.5 pF, 88.5 nC, 44.3 µJ at 1.0 kV.
+- No exponential function and no capacitor connections.
+- Hash the same at the start and at the end.

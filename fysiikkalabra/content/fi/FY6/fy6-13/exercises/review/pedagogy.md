@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 44ee8c23ea41236d
+CONTENT-HASH: 013c9e209f1e5fab
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 44ee8c23ea41236d
 (none)
 
 ## Checked
-- L1-11: the new feedback for 10^0 J covers both routes to that choice (4,5 J with the wrong order of magnitude, and 0,45 J) and names the repair.
+- Delta: 'oppilas' now matches the task text 'Oppilas ratkaisee'.

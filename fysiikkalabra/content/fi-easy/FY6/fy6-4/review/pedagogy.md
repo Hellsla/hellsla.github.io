@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 10437d2b5cb83f52
+CONTENT-HASH: 5102ea630c97939b
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Learning path, activities, staged example and figures (captures) against the packet.
-- Feedback does not disclose answers before the student acts; Finnish (selkosuomi) readable.
+- Packet text read: lesson, inquiry sequence (predictions before evidence, controlled experiments, option feedback, transfer), checks, exit ticket.
+- Exercise levels and solutions: levels rise, mistake feedback repairs the error.
+- Changed figure(s) (mixed circuits: junction dots only where three wires meet): geometry rendered from figures.py with raw LaTeX labels; label layout not judged. Packet captures predate the last figure fix and were not opened.
