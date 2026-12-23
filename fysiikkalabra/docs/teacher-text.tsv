@@ -590,3 +590,12 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/exercises/exercises.json	e90ceac8e5202762	6c93431ae9375c6e	B 816 (teacher via B 782), docs/hyvaksynnat.md
 2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/inquiry.json	56f4840ce5bc3c2e	c636b7db60b86583	B 796 (teacher via B 782), docs/hyvaksynnat.md
 2026-12-23	fi	fy7-16	content/fi/FY7/fy7-16/lesson.md	2cab87f9624f4b76	e1e6b5c6879642ad	B 796 (teacher via B 782), docs/hyvaksynnat.md
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/inquiry.json	a941eb2c6c6c3165	f641d9c78ca2e15d	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/lesson.md	0b839f81294c33fe	cde3e5e1e5388c58	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/exercises/exercises.json	fa0734acf8f0bee7	6f039b25de1f46f6	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy7-16	content/en/FY7/fy7-16/exercises/solutions.md	c5715fd53d3a0d31	4b92187bb908c453	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/inquiry.json	51ac743f166b6339	6776867f8606ff3f	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/lesson.md	76558ac625b0ffb1	91526bd20d15e9b4	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/exercises.json	e600e8a1d06e399d	6ac865ac6d31fc2d	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/solutions.md	289d8395e7d0e3ce	8b27a57923ef9c13	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/exercises.json	8a24b8ba2f645058	6ac865ac6d31fc2d	B 816, docs/hyvaksynnat.md; A1 translation
