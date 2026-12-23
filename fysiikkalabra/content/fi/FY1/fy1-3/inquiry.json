@@ -159,7 +159,7 @@
         "prompt": "Mitä taulukko osoittaa, kun $n$ kasvaa?",
         "choices": [
           {
-            "text": "Keskiarvon ero oikeaan aikaan pienenee, mutta vaihteluvälin puolikas pysyy noin $0{,}25\\,\\text{s}$:ssa.",
+            "text": "Keskiarvon ero oikeaan aikaan pienenee, mutta vaihteluvälin puolikas asettuu noin $0{,}25\\,\\text{s}$:iin.",
             "correct": true,
             "feedback": "Oikein. Rivillä $n = 1$ keskiarvo on yksittäinen tulos ja ero oikeaan on $-0{,}22\\,\\text{s}$, rivillä $n = 40$ ero on alle $0{,}01\\,\\text{s}$. Vaihteluvälin puolikas pysyy noin $0{,}25\\,\\text{s}$:ssa, koska yksittäiset mittaukset heittelevät yhä. Rivillä $n = 1$ se on nolla, koska tuloksia on vain yksi."
           },
