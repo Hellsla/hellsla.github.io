@@ -13,7 +13,7 @@
    "type": "title",
    "id": "otsikko",
    "eyebrow": "FY2 · luku 3",
-   "fig": "fy2-3/hero",
+   "fig": "kalvo/kitchen",
    "keys": [
     "**Teho** kertoo, kuinka nopeasti energiaa muuntuu",
     "$P = \\dfrac{\\Delta E}{\\Delta t}$, ja tasaisella teholla $E = P\\,t$",
