@@ -1692,6 +1692,7 @@
       "massa2": "Mass $m_2 = {{m}}\\,\\text{t}$",
       "etaisyys": "Distance $r = {{r}}\\,\\text{m}$",
       "selite": "Red arrows are gravitational forces, orange arrows are accelerations. The spheres are drawn to scale.",
+      "lyhyet": "The force arrows are very short.",
       "lukemat": "$F_1 = {{F1}}\\,\\mu\\text{N}$, $F_2 = {{F2}}\\,\\mu\\text{N}$<br>$a_1 = {{a1}}\\,\\text{nm/s}^2$, $a_2 = {{a2}}\\,\\text{nm/s}^2$"
     },
     "fy5-7": {

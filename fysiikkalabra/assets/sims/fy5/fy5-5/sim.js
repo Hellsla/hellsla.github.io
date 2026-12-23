@@ -136,6 +136,8 @@ new p5((p) => {
     const sR = `$r = ${tx(M.r, 1)}\\,\\text{m}$`; p.textSize(fh); const wR = p.textWidth(sR) + 10 * U;
     p.noStroke(); p.fill(31, 41, 51); p.rect((x1 + x2) / 2 - wR / 2, L.yR - fh * 0.7, wR, fh * 1.3, 3);
     lab(sR, (x1 + x2) / 2, L.yR + fh * 0.35, 'c', fh, [255, 255, 255]);
+    // the true lengths are kept (one fixed scale): a stub this short is said in words at the top left
+    if (LF1 < 12) lab(__('lyhyet'), 8, L.yS1 + fh * 0.3, 'l', fh * 0.85, [255, 168, 168]);
     // the scales at the top right: a bar and what it stands for
     scaleBar(L.yS1, RED, `$${num(uF)}\\,\\mu\\text{N}$`, uF * kF, fh, U);
     scaleBar(L.yS2, ORANGE, `$${num(uA)}\\,\\text{nm/s}^2$`, uA * kA, fh, U);
