@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 69985ea23b8f8295
-SCOPE: delta md-paragraphs,numbers,reflow,typography from 9a398310c855a2de base 68d7dfd
+CONTENT-HASH: 8a3df9484a932074
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Diff is the Kaava step of the model solutions only: each now runs basic law, derived formula, symbolic simplification, then the Sijoitus; no number, unit or answer changes.
-- Aligned Kaava blocks read in order and each row is one step (the packet shows them flattened; solutions.md has the aligned rows).
-- Where a paragraph was split (Mallivastaus, Vastaus, Sijoitus) the content is unchanged and each paragraph is shorter.
-- Solutions stay complete (Annettu, Kysytty, Periaate, Muunnokset, Sijoitus, Järkevyys) and followable.
-- Language checked: fi. Hash 69985ea23b8f8295 at start and end.
+- Delta review: only the added `mistakes` feedback in exercises.json; the rest was not reread.
+- Each mistake value matches the error its feedback names (wrong component, direct addition, swapped legs, omitted component, wrong trigonometric function, same-direction addition), recomputed from the task data.
+- No mistake value coincides with the correct answer within tolerance.
+- Feedback asks a question that repairs the error (triangle, field lines) without giving the number sought.
+- Finnish is correct; terms (kateetti, vaakakomponentti, pystykomponentti) fit the lesson's wording.
+- L2-07 feedback fits the error-analysis task: it names the given wrong solution and prompts which field is the opposite leg.

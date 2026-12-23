@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2d5a24e98edb9592
+CONTENT-HASH: af3eaf714965d19b
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
-- Viewed: the Geiger and Marsden timeline card. Natural wording, wraps cleanly; no overflow or KaTeX error.
-
-## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
+- Delta review (diff against origin/main, working tree), not a full review.
+- Shared timeline data: WEST card (new "CEA called a world record" sentence), H-mode card ("Show on the map" now f-asdex), ASDEX Upgrade card.
+- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.

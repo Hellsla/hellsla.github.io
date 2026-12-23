@@ -41,6 +41,7 @@
     "reading_tips": "Kirjavinkit",
     "media_nav": "Kuuntele ja katso",
     "booklets": "Vihkot",
+    "materials": "Materiaalit",
     "teacher_nav": "Opettajalle",
     "reading_loan": "Lainattavissa Laurilta",
     "reading_language": "Kieli",
@@ -219,6 +220,7 @@
     "notice_legacy": "Prototyyppiversio: tämä oppitunti on julkaistu ennen nykyistä tarkistuskäytäntöä ja odottaa uudistusta. Sisältö voi vielä muuttua.",
     "notice_draft": "Luonnos: tätä oppituntia ei ole vielä tarkistettu.",
     "why_marker": "Miksi",
+    "what_marker": "Mikä",
     "goal_note": "Täsmennys",
     "kc_title": "Luvun tärkeät käsitteet",
     "kc_optional": "Vapaaehtoinen",
@@ -687,27 +689,27 @@
       "siirra_alas": "Siirrä viimeistä pistettä alas",
       "siirra_oik": "Siirrä viimeistä pistettä oikealle"
     },
-      "thermal-insulation": {
-        "tauko": "Pause",
-        "jatka": "Resume",
-        "alusta": "Restart",
-        "materiaali": "Material",
-        "m_air": "Trapped air",
-        "m_wool": "Wool felt",
-        "m_foam": "Foam",
-        "m_sand": "Dry sand",
-        "paksuus": "Layer thickness $d = {{d}}\\,\\text{mm}$",
-        "ymparisto": "Surroundings",
-        "e_room": "Room",
-        "e_frost": "Freezer",
-        "e_moon": "Lunar night",
-        "nopeus": "Speed",
-        "hidas": "slow",
-        "normaali": "normal",
-        "nopea": "fast",
-        "lukemat": "<strong>$T = {{T}}$</strong>, $t = {{t}}$<br>$P = {{P}}\\,\\text{W}$, $Q = {{Q}}\\,\\text{kJ}$, $\\tau = {{tau}}$",
-        "jaatyy": "The model stops at $0\\,{}^\\circ\\text{C}$."
-      },
+    "thermal-insulation": {
+      "tauko": "Pause",
+      "jatka": "Resume",
+      "alusta": "Restart",
+      "materiaali": "Material",
+      "m_air": "Trapped air",
+      "m_wool": "Wool felt",
+      "m_foam": "Foam",
+      "m_sand": "Dry sand",
+      "paksuus": "Layer thickness $d = {{d}}\\,\\text{mm}$",
+      "ymparisto": "Surroundings",
+      "e_room": "Room",
+      "e_frost": "Freezer",
+      "e_moon": "Lunar night",
+      "nopeus": "Speed",
+      "hidas": "slow",
+      "normaali": "normal",
+      "nopea": "fast",
+      "lukemat": "<strong>$T = {{T}}$</strong>, $t = {{t}}$<br>$P = {{P}}\\,\\text{W}$, $Q = {{Q}}\\,\\text{kJ}$, $\\tau = {{tau}}$",
+      "jaatyy": "The model stops at $0\\,{}^\\circ\\text{C}$."
+    },
     "fy2-2": {
       "ylos": "▲ 10 kertaa enemmän",
       "alas": "▼ 10 kertaa vähemmän",
@@ -959,6 +961,9 @@
       "pinta_ala": "$W = \\text{pinta-ala}$"
     },
     "fy3-3": {
+      "akseli_v": "hiukkasen nopeus",
+      "akseli_n": "lukumäärä",
+      "keskinopeus": "keskinopeus",
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
@@ -1009,7 +1014,12 @@
       "hidas_2": "$\\text{hidas}$",
       "nopea_2": "$\\text{nopea}$",
       "energia": "$\\text{energia}\\ (\\text{J})$",
-      "values": {"hidas": "hidas", "nopea": "nopea", "eristetty": "eristetty", "johtava": "johtava"}
+      "values": {
+        "hidas": "hidas",
+        "nopea": "nopea",
+        "eristetty": "eristetty",
+        "johtava": "johtava"
+      }
     },
     "fy3-6": {
       "vesi": "vesi",
@@ -1071,6 +1081,9 @@
       "kiehuu": "$\\text{kiehuu } {{tboil}}\\,\\text{s}$"
     },
     "fy3-8": {
+      "akseli_r": "$\\text{hiukkasten etäisyys }r$",
+      "akseli_ep": "$\\text{potentiaalienergia }E_\\text{p}$",
+      "keskietaisyys": "$\\text{keskietäisyys}$",
       "aine": "Aine",
       "pysayta_varahtely": "Pysäytä värähtely",
       "jatka_varahtelya": "Jatka värähtelyä",
@@ -1348,7 +1361,19 @@
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
-      "nopea": "nopea"
+      "nopea": "nopea",
+      "kuvio_valinta": "Voimakuvio",
+      "valmis": "valmis",
+      "rakenna": "rakenna itse",
+      "tarkista": "Tarkista",
+      "p_paino": "paino $\\overline{G}$",
+      "p_tuki": "tukivoima $\\overline{N}$",
+      "p_naru": "narun tai kahvan voima $\\overline{F}$",
+      "p_kitka": "kitka $\\overline{F}_\\mu$",
+      "p_liike": "liikevoima",
+      "k_voimat": "Kaikki kappaleeseen vaikuttavat voimat ovat mukana, eikä kuviossa ole keksittyjä voimia.",
+      "k_suunnat": "Jokainen voima osoittaa fysikaalisesti oikeaan suuntaan.",
+      "k_suuruudet": "Nuolten pituudet ovat oikeassa suhteessa, kun suuruudet tiedetään, eikä voimia ole sekoitettu komponentteihin, nopeuteen tai kiihtyvyyteen."
     },
     "fy4-12": {
       "kaynnista": "Käynnistä",
@@ -1446,6 +1471,9 @@
       "lukemat": "$G = {{G}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$<br>$t = {{t}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $a = {{a}}\\,\\text{m/s}^2$ (positiivinen suunta alas)<br>Hypyn lopussa <strong>$v = {{vT}}\\,\\text{m/s}$</strong>, suurin $F_\\text{v} = {{Fmax}}\\,\\text{N}$"
     },
     "fy4-17": {
+      "F_noste": "$\\overline{F}_\\text{noste}$",
+      "F_sauva": "$\\overline{F}_\\text{p}$",
+      "F_vastus": "$\\overline{F}_\\text{v}$",
       "kaynnista": "Käynnistä",
       "tauko": "Tauko",
       "jatka": "Jatka",
@@ -1985,7 +2013,12 @@
       "sulake": "$\\text{sulake paloi}$",
       "com": "$\\text{COM}$",
       "vma": "$\\text{V}\\ \\text{mA}$",
-      "a10": "$10\\,\\text{A}$"
+      "a10": "$10\\,\\text{A}$",
+      "pos_ei": "ei kytketty",
+      "sama_johdin_rivi": "Molemmat mittapäät ovat samassa johtimessa. Niiden välillä ei ole jännitettä.",
+      "punainen_paa": "punainen mittapää",
+      "musta_paa": "musta mittapää",
+      "ei_kytketty_rivi": "Mittari ei ole kytketty piiriin"
     },
     "fy6-3": {
       "merkitse": "Merkitse piste",
@@ -2244,6 +2277,9 @@
       "nakyva": "näkyvä valo"
     },
     "fy8-1": {
+      "jannite": "Jarrutusjännite $U = {{u}}\\,\\text{V}$",
+      "virta": "Virta $I = {{I}}\\,\\text{nA}$",
+      "pysaytys": "Pysäytysjännite $U_\\text{s} = {{us}}\\,\\text{V}$",
       "aallonpituus": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "intensiteetti": "Intensiteetti ${{I}}\\,\\%$",
       "metalli": "Metalli",
@@ -2302,7 +2338,8 @@
       "vastus": "Etuvastus $R = {{R}}\\,\\Omega$",
       "valo": "Irradianssi $G = {{G}}\\,\\text{W/m}^2$",
       "kuorma": "Kuormitusvastus $R = {{R}}\\,\\Omega$",
-      "selite": "Violetti nuoli: sähkövirran suunta. Oranssi suorakulmio: aurinkokennon teho.",
+      "selite_led": "Violetti nuoli: sähkövirran suunta.",
+      "selite_kenno": "Violetti nuoli: sähkövirran suunta. Oranssi suorakulmio: aurinkokennon teho.",
       "lukemat-led": "<strong>Virta $I = {{I}}\\,\\text{mA}$</strong><br>Diodin jännite $U_\\text{D} = {{UD}}\\,\\text{V}$, vastuksen jännite $U_R = {{UR}}\\,\\text{V}$<br>Diodin teho $P_\\text{D} = {{PD}}\\,\\text{mW}$",
       "lukemat-kenno": "Jännite $U = {{U}}\\,\\text{V}$, virta $I = {{I}}\\,\\text{mA}$<br><strong>Teho $P = {{P}}\\,\\text{W}$</strong><br>Oikosulkuvirta $I_\\text{k} = {{Ik}}\\,\\text{mA}$, tyhjäkäyntijännite $U_\\text{t} = {{Ut}}\\,\\text{V}$",
       "ylikuorma": "$\\text{virta yli } 20\\,\\text{mA}$",
@@ -2516,6 +2553,14 @@
       "lukemat": "<strong>Huippujännite $e_0 = {{e0}}\\,\\text{V}$</strong>, tehollinen arvo $U = {{U}}\\,\\text{V}$, jaksonaika $T = {{T}}\\,\\text{s}$<br>Nyt: $\\theta = {{th}}^\\circ$, $\\Phi = {{phi}}\\,\\text{mWb}$, $e = {{e}}\\,\\text{V}$"
     },
     "fy7-8": {
+      "values": {"linja": "siirtolinja"},
+      "nakyma": "Näkymä",
+      "muuntaja": "muuntaja",
+      "linja": "siirtolinja",
+      "n1": "Ensiökäämin kierroksia $N_1 = {{n}}$",
+      "n2": "Toisiokäämin kierroksia $N_2 = {{n}}$",
+      "r": "Kuorman resistanssi $R = {{R}}\\,\\Omega$",
+      "lukemat_muuntaja": "$U_1 = {{u1}}\\,\\text{V}$ (vaihtojännite), $U_2 = {{u2}}\\,\\text{V}$<br>$I_1 = {{i1}}\\,\\text{A}$, $I_2 = {{i2}}\\,\\text{A}$, $P = {{p}}\\,\\text{W}$",
       "jannite": "Siirtojännite $U = {{U}}\\,\\text{kV}$",
       "teho": "Teho $P = {{P}}\\,\\text{MW}$",
       "pituus": "Johdon pituus $l = {{l}}\\,\\text{km}$",
@@ -2542,7 +2587,11 @@
       "selite": "Vihreät ristit: kenttä paperiin päin. Sininen nuoli: käämin nopeus. Tummempi vihreä: vuon alue.",
       "lukemat": "<strong>Induktiojännite $e = {{e}}\\,\\text{mV}$</strong><br>Magneettivuo $\\Phi = {{Phi}}\\,\\text{mWb}$, aika $t = {{t}}\\,\\text{s}$",
       "tulos": "<br>Läpikulku: sisääntulossa $e = {{e1}}\\,\\text{mV}$ ajan $\\Delta t = {{dt}}\\,\\text{s}$, kentän sisällä $e = {{e2}}\\,\\text{mV}$",
-      "odottaa": "<br>Aja käämi kentän läpi, niin läpikulun lukemat näkyvät tässä."
+      "odottaa": "<br>Aja käämi kentän läpi, niin läpikulun lukemat näkyvät tässä.",
+      "kaami_nimi": "käämi",
+      "liike": "Liike",
+      "vakio": "vakiovauhdilla",
+      "itse": "liikuta itse"
     },
     "fy7-9": {
       "lampotila": "Pintalämpötila $T = {{T}}\\,\\text{K}$",
@@ -2639,6 +2688,13 @@
       "lahetin": "lähetinkäämi"
     },
     "fy7-13": {
+      "values": {"hila": "hila"},
+      "raot": "Raot",
+      "kaksi": "kaksi rakoa",
+      "yksi": "yksi rako",
+      "d": "Rakojen väli $d = {{d}}\\,\\mu\\text{m}$",
+      "b": "Raon leveys $b = {{b}}\\,\\mu\\text{m}$",
+      "intensiteetti": "intensiteetti",
       "N": "Viivatiheys $N = {{n}}$ viivaa millimetrillä",
       "lambda": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "L": "Varjostimen etäisyys $L = {{L}}\\,\\text{m}$",
@@ -2787,8 +2843,8 @@
     "eyebrow": "{{code}} · moduulin lopuksi",
     "page_title": "{{code}} · Haastetehtävät",
     "description": "{{code}} {{title}}: laajat soveltavat haastetehtävät, mallivastaukset ja pisteytysohjeet itsearviointiin.",
-    "lead": "Näissä tehtävissä kukaan ei kerro, mitä kaavaa käyttää. Päätä itse, mitkä ilmiöt ja mallit tilanteeseen liittyvät, ratkaise tehtävä paperille ja perustele ratkaisusi, kuten ylioppilaskokeessa.",
-    "howto": "Ratkaise ensin itse paperille tai tietokoneelle. Saat käyttää laskinta, taulukkokirjaa ja kuvaajaohjelmaa. Kirjoita näkyviin perustelut, kaavat, sijoitukset ja vastaukset yksiköineen.",
+    "lead": "Näissä tehtävissä kukaan ei kerro, mitä kaavaa käyttää. Päätä itse, mitkä ilmiöt ja mallit tilanteeseen liittyvät, ratkaise tehtävä paperille ja perustele ratkaisusi, kuten ylioppilaskokeessa. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
+    "howto": "Ratkaise ensin itse paperille tai tietokoneelle. Saat käyttää laskinta, taulukkokirjaa ja kuvaajaohjelmaa. Kirjoita näkyviin perustelut, kaavat, sijoitukset ja vastaukset yksikköineen.",
     "points": "{{n}} p",
     "task_n": "tehtävä {{n}}",
     "task_points": {
@@ -2849,7 +2905,7 @@
     "graph_fit": "Piirsin pisteisiin sopivan suoran tai käyrän enkä yhdistänyt pisteitä murtoviivaksi.",
     "graph_read": "Luin kulmakertoimen tai muun suureen kuvaajalta kahdesta kaukana toisistaan olevasta suoran pisteestä ja kirjoitin tai merkitsin pisteet näkyviin.",
     "equation": "Kirjoitin lähtöyhtälön ja ratkaisin kysytyn suureen symbolein ennen lukuarvojen sijoittamista.",
-    "calculation": "Sijoitin lukuarvot yksiköineen ja laskin tuloksen.",
+    "calculation": "Sijoitin lukuarvot yksikköineen ja laskin tuloksen.",
     "units_precision": "Kirjoitin vastaukseen yksikön ja pyöristin vastauksen lähtötietojen tarkkuuden mukaan.",
     "reasonableness": "Tarkistin tuloksen järkevyyden vertaamalla sitä tuttuun arvoon tai arvioon ja kirjoitin, mitä huomasin.",
     "uncertainty": "Kirjoitin mittauksen epävarmuudelle suuruuden (esimerkiksi ± tai prosentteina) ja sanoin, mistä se tulee.",
@@ -2906,7 +2962,10 @@
     "filter_reset": "Näytä kaikki",
     "filter_none": "Yksikään tutkimus ei vastaa valintoja. Muuta valintoja tai näytä kaikki.",
     "filter_count": "Näytetään {shown}/{total} tutkimusta.",
-    "row_count": {"one": "{{n}} tutkimus", "other": "{{n}} tutkimusta"},
+    "row_count": {
+      "one": "{{n}} tutkimus",
+      "other": "{{n}} tutkimusta"
+    },
     "topic_liike": "Liike ja voima",
     "topic_lampo": "Lämpö ja energia",
     "topic_aallot": "Värähtely, aallot ja valo",
@@ -2960,7 +3019,10 @@
     "optional_mark": "valinnaista lisämateriaalia",
     "chapters": "Luvut ja oppitunnit",
     "chapters_lead": "Opintojakson luvut järjestyksessä. Jokaisella luvulla on oma kysymyksensä, ja oppitunnit vastaavat siihen yhdessä.",
-    "row_units": {"one": "{{n}} oppitunti", "other": "{{n}} oppituntia"},
+    "row_units": {
+      "one": "{{n}} oppitunti",
+      "other": "{{n}} oppituntia"
+    },
     "credits": "Kuvat ja videot",
     "credit_source": "lähde",
     "sources": "Lähteet ja tarkistuspäivät",
@@ -3360,8 +3422,32 @@
     "tier_1": "Rutiini",
     "tier_2": "Perus",
     "tier_3": "YO-tyyli",
-    "heat_comp": {"concept": "Käsitteet", "math": "Laskenta", "graph": "Kuvaajat", "experiment": "Kokeellisuus", "communication": "Selittäminen", "transfer": "Soveltaminen"},
-    "heat_unit": {"fy9-koe": "Koe", "fy9-mittaaminen": "Mittaus", "fy9-kokeellisuus": "Koetyö", "fy9-energia": "Energia", "fy9-lampo": "Lämpö", "fy9-kaasut": "Kaasut", "fy9-liike": "Liike", "fy9-voimat": "Voimat", "fy9-sailymislait": "Säilymis", "fy9-ympyraliike": "Ympyrä", "fy9-aallot": "Aallot", "fy9-tasavirta": "Virta", "fy9-sahkokentta": "Kenttä", "fy9-magnetismi-valo": "Magn.", "fy9-moderni": "Moderni", "fy9-harjoituskoe": "Harjoit."},
+    "heat_comp": {
+      "concept": "Käsitteet",
+      "math": "Laskenta",
+      "graph": "Kuvaajat",
+      "experiment": "Kokeellisuus",
+      "communication": "Selittäminen",
+      "transfer": "Soveltaminen"
+    },
+    "heat_unit": {
+      "fy9-koe": "Koe",
+      "fy9-mittaaminen": "Mittaus",
+      "fy9-kokeellisuus": "Koetyö",
+      "fy9-energia": "Energia",
+      "fy9-lampo": "Lämpö",
+      "fy9-kaasut": "Kaasut",
+      "fy9-liike": "Liike",
+      "fy9-voimat": "Voimat",
+      "fy9-sailymislait": "Säilymis",
+      "fy9-ympyraliike": "Ympyrä",
+      "fy9-aallot": "Aallot",
+      "fy9-tasavirta": "Virta",
+      "fy9-sahkokentta": "Kenttä",
+      "fy9-magnetismi-valo": "Magn.",
+      "fy9-moderni": "Moderni",
+      "fy9-harjoituskoe": "Harjoit."
+    },
     "title": "Valmentaja",
     "description": "Valmentaja ehdottaa kertaustehtäviä sen mukaan, mitä olet tällä laitteella jo tehnyt.",
     "diag": "Aloita diagnoosilla",
@@ -3519,7 +3605,7 @@
     "title": "Esimerkkikoe",
     "eyebrow": "{{code}} · moduulin lopuksi",
     "description": "{{code}} {{title}}: esimerkkikoe, jossa on kurssikokeen tapaan kolme osaa, valintasäännöt, mallivastaukset ja pisteytysohjeet.",
-    "lead": "Tämä on kurssikokeen kaltainen harjoituskoe. Tee se kuin oikea koe: rauhassa ja katsomatta mallivastauksia ennen kuin olet valmis.",
+    "lead": "Tämä on kurssikokeen kaltainen harjoituskoe. Tee se kuin oikea koe: rauhassa ja katsomatta mallivastauksia ennen kuin olet valmis. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
     "rules": "Kokeen rakenne",
     "rule_all": "vastaa kaikkiin kohtiin, enintään {{max}} p.",
     "rule_choose": "vastaa {{choose}} tehtävään {{n}}:stä. Tehtävä on {{points}} p, osasta saa enintään {{max}} p.",
@@ -3563,7 +3649,7 @@
   },
   "kaavat": {
     "title": "Kaavahakemisto",
-    "lead": "Luvuissa nimetyt kaavat opintojaksoittain, MAFY-taulukoiden nimillä. Linkki vie lukuun, jossa kaava esitetään.",
+    "lead": "Luvuissa nimetyt kaavat opintojaksoittain, taulukkokirjan nimillä. Linkki vie lukuun, jossa kaava esitetään.",
     "in": "Luvuissa:",
     "link": "Kaavahakemisto: luvuissa nimetyt kaavat"
   },

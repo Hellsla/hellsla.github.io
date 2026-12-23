@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b74a67ef4721de80
+CONTENT-HASH: dc655d2009ec5bf7
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fi-easy situation texts — the parenthesis separates "hyötyenergiaa" from its value; a separate sentence after the value ("Hyötyenergia on energia, jonka haluamme saada.") would read more easily.
+- [Minor] fi-easy energy situation (1280) — the parenthesis separates "hyötyenergiaa" from its value (carried over) — define it in a sentence after the value.
 
 ## Checked
-- /tmp/claude-0/s/715967074895/scratchpad/vis/fy2-r-hyotysuhde-360.png and fy2-r-hyotysuhde-1280.png (fi | en | fi-easy, solutions open).
-- Delta `git diff HEAD~1 -- content/fi-easy`: the added "(energiaa, jonka haluamme saada)" wraps cleanly in the captured variant; no clipping or overflow seen.
-- Captured fi-easy variants: motor situation (360), kettle with the question text (1280); the other changed texts were read in the diff only.
+- Delta re-review (fi-easy wording only); /tmp/claude-0/s/817344892650/scratchpad/cap-fy2-r-hyotysuhde-360.png and cap-fy2-r-hyotysuhde-1280.png, solutions open.
+- git diff: fi and en templates unchanged since the previous PASS.
+- Changed power Periaate (360): correct, readable, no clipping. 1280 shows the unchanged energy Periaate.
+- The two changed error messages (eta-haviot, teho-haviot) are not shown in any capture; read in the diff only, language correct.

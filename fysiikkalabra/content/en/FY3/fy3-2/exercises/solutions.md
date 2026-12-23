@@ -124,8 +124,8 @@ The result is the same as lifting an object of about $60\,\text{kg}$ by a metre,
 **Formula:** $$\begin{aligned} W &= m g h \\ W &= P t \\ P t &= m g h \\ t &= \dfrac{m g h}{P} \end{aligned}$$
 **Conversions:** The mass, height and power are in SI units, so the time comes out first in seconds. Finally $1\,\text{min} = 60\,\text{s}$.
 **Substitution:** $W = 1000\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 50\,\text{m} = 490\,500\,\text{J}$; $t = \dfrac{490\,500\,\text{J}}{180\,\text{W}} = 2725\,\text{s} = \dfrac{2725}{60}\,\text{min} = 45.42\,\text{min}$
-**Answer:** $45\,\text{min}$, two significant figures like the height $50\,\text{m}$.
-**Reasonableness:** In one hour the panel produces $180\,\text{W} \cdot 3600\,\text{s} = 648\,\text{kJ}$, which is more than the required $490\,\text{kJ}$, so the time is less than an hour. The ratio $\tfrac{490.5}{648} \approx 0.76$ hours is about $45\,\text{min}$, as in the result. This matches everyday experience of solar electricity.
+**Answer:** $46\,\text{min}$. The calculated $45.42\,\text{min}$ is the shortest time that is enough, so it is rounded up.
+**Reasonableness:** In one hour the panel produces $180\,\text{W} \cdot 3600\,\text{s} = 648\,\text{kJ}$, which is more than the required $490\,\text{kJ}$, so the time is less than an hour. The ratio $\tfrac{490.5}{648} \approx 0.76$ hours is about $45.4\,\text{min}$, as in the calculation. This matches everyday experience of solar electricity.
 
 ## fy3-2-L1-06
 **Find:** why the supporting force does no work when a backpack is carried horizontally

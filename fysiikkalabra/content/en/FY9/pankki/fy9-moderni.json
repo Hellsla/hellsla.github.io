@@ -407,7 +407,7 @@
    "ratkaisu": [
     "**From the figure:** The line starts from the horizontal axis at the frequency $f_0 \\approx 5.6 \\cdot 10^{14}\\,\\text{Hz}$.",
     "**Principle:** At the threshold frequency the photon energy is exactly the work function: $W = hf_0$.",
-    "**Substitution:** $W = 4.136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5.6 \\cdot 10^{14}\\,\\text{Hz} = 2.30\\,\\text{eV}$.",
+    "**Substitution:** $W = 4.136 \\cdot 10^{-15}\\,\\text{eV s} \\cdot 5.6 \\cdot 10^{14}\\,\\text{Hz} = 2.32\\,\\text{eV}$.",
     "**Reasonableness:** The work function of the alkali metals is about $2 \\ldots 3\\,\\text{eV}$. The result fits this."
    ]
   },
@@ -711,14 +711,14 @@
      "feedback": "You forgot the power $10^{14}$ of the frequency. The frequency difference is $2.4 \\cdot 10^{14}\\,\\text{Hz}$, not $2.4\\,\\text{Hz}$."
     },
     {
-     "value": 6.408,
+     "value": 6.269,
      "feedback": "You used only one of the points. The fitted line does not pass exactly through the origin, because $eU_\\text{k} \\approx hf$ is an approximate model. Only the slope gives $\\dfrac{h}{e}$, and it is obtained from the difference of two points."
     }
    ],
    "ratkaisu": [
     "**From the figure:** The slope of the line is $k = \\dfrac{\\Delta U_\\text{k}}{\\Delta f} = \\dfrac{2.80\\,\\text{V} - 1.80\\,\\text{V}}{7.0 \\cdot 10^{14}\\,\\text{Hz} - 4.6 \\cdot 10^{14}\\,\\text{Hz}} = 4.17 \\cdot 10^{-15}\\,\\text{V s}$.",
     "**Principle:** In the model $eU_\\text{k} \\approx hf$ the threshold voltage grows with frequency with the slope $k = \\dfrac{h}{e}$, so $h = ek$. The small constant term of the fit does not affect the slope.",
-    "**Substitution:** $h = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4.17 \\cdot 10^{-15}\\,\\text{V s} = 6.67 \\cdot 10^{-34}\\,\\text{J s}$.",
+    "**Substitution:** $h = 1.602 \\cdot 10^{-19}\\,\\text{C} \\cdot 4.17 \\cdot 10^{-15}\\,\\text{V s} = 6.68 \\cdot 10^{-34}\\,\\text{J s}$.",
     "**Reasonableness:** The result differs from the table value $6.626 \\cdot 10^{-34}\\,\\text{J s}$ by less than one percent. The measurement was successful."
    ]
   },
@@ -786,7 +786,7 @@
     }
    ],
    "ratkaisu": [
-    "**From the figure:** The higher peak is at $E = 1332.5\\,\\text{keV} = 1332.5 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 2.135 \\cdot 10^{-13}\\,\\text{J}$.",
+    "**From the figure:** The higher-energy peak is at $E = 1332.5\\,\\text{keV} = 1332.5 \\cdot 10^{3} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = 2.135 \\cdot 10^{-13}\\,\\text{J}$.",
     "**Principle:** The photon energy is $E = \\dfrac{hc}{\\lambda}$, so $\\lambda = \\dfrac{hc}{E}$.",
     "**Substitution:** $\\lambda = \\dfrac{6.626 \\cdot 10^{-34}\\,\\text{J s} \\cdot 3.00 \\cdot 10^{8}\\,\\text{m/s}}{2.135 \\cdot 10^{-13}\\,\\text{J}} = 9.31 \\cdot 10^{-13}\\,\\text{m} = 0.93\\,\\text{pm}$.",
     "**Reasonableness:** The wavelength is much smaller than the size of an atom ($\\approx 10^{-10}\\,\\text{m} = 100\\,\\text{pm}$). Gamma photons are extremely energetic."
@@ -954,7 +954,7 @@
    "choices": [
     {
      "text": "About $1\\,\\text{m}$",
-     "feedback": "The ratio of the size of the atom to the size of the nucleus is $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, not $100$. The atom would be hundreds of times larger than this."
+     "feedback": "The ratio of the size of the atom to the size of the nucleus is $\\dfrac{10^{-10}}{10^{-14}} = 10^{4}$, not $100$. The atom would be a hundred times larger than this."
     },
     {
      "text": "About $100\\,\\text{m}$",

@@ -7,7 +7,10 @@
       "text": "Pitkässä suorassa johtimessa kulkee virta $12\\,\\text{A}$. Kuinka suuri on magneettivuon tiheys $3{,}0\\,\\text{cm}$:n etäisyydellä johtimesta? Anna vastaus mikrotesloina.",
       "answer": 80,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 251.3, "feedback": "Laskusta puuttuu $\\pi$. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
+      ]
     },
     {
       "id": "fy7-3-L1-02",
@@ -16,7 +19,10 @@
       "text": "Käämissä on $500$ kierrosta, ja sen pituus on $25\\,\\text{cm}$. Käämissä kulkee virta $1{,}2\\,\\text{A}$. Käämi on pitkä paksuuteensa verrattuna. Kuinka suuri on magneettivuon tiheys käämin keskellä? Anna vastaus millitesloina.",
       "answer": 3.0,
       "unit": "mT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.754, "feedback": "Et käyttänyt käämin pituutta. Käämin kenttä riippuu siitä, kuinka tiheässä kierrokset ovat."}
+      ]
     },
     {
       "id": "fy7-3-L1-03",
@@ -24,7 +30,10 @@
       "text": "Voimajohdon yhdessä johtimessa kulkee hetkellisesti virta $800\\,\\text{A}$. Oletetaan, että muiden johtimien kentät eivät vaikuta. Kuinka suuri on tämän johtimen magneettivuon tiheys maanpinnalla $16\\,\\text{m}$ johtimen alapuolella? Anna vastaus mikrotesloina.",
       "answer": 10,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 31.42, "feedback": "Laskusta puuttuu $\\pi$. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
+      ]
     },
     {
       "id": "fy7-3-L1-04",
@@ -32,7 +41,10 @@
       "text": "Pöytälampun johdon toisessa johtimessa kulkee virta $2{,}5\\,\\text{A}$. Toisen johtimen vaikutusta ei oteta huomioon. Kuinka suuri on tämän johtimen magneettivuon tiheys $5{,}0\\,\\text{mm}$:n etäisyydellä siitä? Anna vastaus millitesloina.",
       "answer": 0.1,
       "unit": "mT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3142, "feedback": "Laskusta puuttuu $\\pi$. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
+      ]
     },
     {
       "id": "fy7-3-L1-05",
@@ -40,7 +52,10 @@
       "text": "Fysiikan luokan käämissä on $300$ kierrosta, ja sen pituus on $15\\,\\text{cm}$. Käämissä kulkee virta $0{,}40\\,\\text{A}$. Käämi on pitkä paksuuteensa verrattuna. Kuinka suuri on magneettivuon tiheys käämin keskellä? Anna vastaus millitesloina.",
       "answer": 1.0,
       "unit": "mT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1508, "feedback": "Et käyttänyt käämin pituutta. Käämin kenttä riippuu siitä, kuinka tiheässä kierrokset ovat."}
+      ]
     },
     {
       "id": "fy7-3-L1-06",
@@ -60,7 +75,7 @@
         },
         {
           "text": "Kenttäviivat ovat suoria johtimesta poispäin, ja virran kääntö kääntää ne johdinta kohti, koska virta työntää kentän ulos.",
-          "feedback": "Virtajohtimen kenttäviivat eivät ala johtimesta eivätkä pääty siihen. Ne ovat johtimen ympärillä samankeskisiä ympyröitä. Kenttä ei lähde johtimesta ulospäin, kuten sähkövarauksen kenttä."
+          "feedback": "Virtajohtimen kenttäviivat eivät ala johtimesta eivätkä pääty siihen. Ne ovat johtimen ympärillä samankeskisiä ympyröitä. Magneettikenttä ei suuntaudu johtimesta poispäin. Varauksen sähkökenttä suuntautuu varauksesta poispäin tai sitä kohti."
         },
         {
           "text": "Kenttäviivat ovat ympyröitä vastapäivään, ja virran kääntö kääntää kierron, koska suunta määräytyy oikean käden säännöllä.",
@@ -98,7 +113,7 @@
     {
       "id": "fy7-3-L1-09",
       "level": 1,
-      "text": "Pitkässä käämissä on $500$ kierrosta, ja sen pituus on $0{,}25\\,\\text{m}$. Käämissä kulkee virta $2{,}0\\,\\text{A}$. Arvioi ensin päässä, mikä on magneettivuon tiheyden suuruusluokka käämin sisällä teslaa.",
+      "text": "Pitkässä käämissä on $500$ kierrosta, ja sen pituus on $0{,}25\\,\\text{m}$. Käämissä kulkee virta $2{,}0\\,\\text{A}$. Arvioi ensin päässä, mikä on magneettivuon tiheyden suuruusluokka käämin sisällä tesloina.",
       "kind": [
         "model",
         "reasoning"
@@ -109,7 +124,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{T}$",
-          "feedback": "Virhe: kierrosten määrää ei ole jaettu käämin pituudella. Silloin kaavasta puuttuu $\\tfrac{N}{l}$, ja jää $B = \\mu_0 I \\approx 2{,}5 \\cdot 10^{-6}\\,\\text{T}$. Käämin kierrokset kasvattavat kenttää kertoimella $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
+          "feedback": "Virhe: kierrostiheys $\\tfrac{N}{l}$ on unohtunut kokonaan. Silloin jää $B = \\mu_0 I \\approx 2{,}5 \\cdot 10^{-6}\\,\\text{T}$. Käämin kierrokset kasvattavat kenttää kertoimella $\\tfrac{N}{l} = 2000\\,\\tfrac{1}{\\text{m}}$."
         },
         {
           "text": "$10^{-4}\\,\\text{T}$",
@@ -134,7 +149,10 @@
       "text": "Kokeessa tarvitaan käämi, jonka sisällä magneettivuon tiheys on $20\\,\\text{mT}$. Käämissä on $1200$ kierrosta, ja sen pituus on $0{,}30\\,\\text{m}$. Käämi on pitkä paksuuteensa verrattuna. Kuinka suuri virta käämissä on kuljettava?",
       "answer": 4.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.26, "feedback": "Et käyttänyt käämin pituutta. Käämin kenttä riippuu siitä, kuinka tiheässä kierrokset ovat."}
+      ]
     },
     {
       "id": "fy7-3-L2-02",
@@ -142,7 +160,10 @@
       "text": "Pitkässä suorassa johtimessa kulkee virta $6{,}0\\,\\text{A}$. Kuinka kaukana johtimesta sen magneettivuon tiheys on yhtä suuri kuin Maan magneettikentän vaakakomponentti $14\\,\\mu\\text{T}$? Anna vastaus senttimetreinä.",
       "answer": 8.6,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 53.86, "feedback": "Kaavasta puuttuu osa. Kirjoita suoran johtimen kentän kaava kokonaan. Ratkaise siitä etäisyys."}
+      ]
     },
     {
       "id": "fy7-3-L2-03",
@@ -150,7 +171,11 @@
       "text": "Opiskelija kelaa $25\\,\\text{m}$ eristettyä kuparilankaa yhteen kerrokseen pahviputken ympärille. Putken halkaisija on $4{,}0\\,\\text{cm}$, ja valmiin käämin pituus on $0{,}20\\,\\text{m}$. Langan paksuutta ei oteta huomioon. Kuinka suuri on magneettivuon tiheys käämin keskellä, kun siinä kulkee virta $2{,}0\\,\\text{A}$? Anna vastaus millitesloina.",
       "answer": 2.5,
       "unit": "mT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.25, "feedback": "Tarkista yhden kierroksen pituus. Se on ympyrän kehä. Älä sekoita sädettä ja halkaisijaa."},
+        {"value": 5, "feedback": "Tarkista yhden kierroksen pituus. Se on ympyrän kehä. Älä sekoita sädettä ja halkaisijaa."}
+      ]
     },
     {
       "id": "fy7-3-L2-04",
@@ -158,7 +183,11 @@
       "text": "Kaksi pitkää yhdensuuntaista johdinta on $10\\,\\text{cm}$:n etäisyydellä toisistaan. Kummassakin kulkee virta $10\\,\\text{A}$, mutta vastakkaisiin suuntiin. Kuinka suuri on magneettivuon tiheys johtimien puolivälissä? Anna vastaus mikrotesloina.",
       "answer": 80,
       "unit": "µT",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0, "feedback": "Vähensit kentät. Katso oikean käden säännöllä kummankin kentän suunta keskellä. Virrat ovat vastakkaiset."},
+        {"value": 40, "feedback": "Tarkista kaksi asiaa. Kuinka kaukana keskikohta on johtimesta? Ovatko molemmat kentät mukana?"}
+      ]
     },
     {
       "id": "fy7-3-L2-05",
@@ -337,7 +366,12 @@
       "text": "Kompassi on pöydällä, ja sen neula osoittaa pohjoiseen. Suoraan kompassin yläpuolelle, $5{,}0\\,\\text{cm}$:n korkeudelle, viritetään pohjois–eteläsuuntainen johdin.\n\nKun johtimeen kytketään virta, neula kääntyy $30^\\circ$. Maan magneettikentän vaakakomponentti on $14\\,\\mu\\text{T}$. Johtimen kenttä on kompassin kohdalla vaakasuora ja kohtisuorassa Maan kentän vaakakomponenttia vastaan.\n\nKuinka suuri virta johtimessa kulkee?",
       "answer": 2.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.062, "feedback": "Sivujen suhde on väärin päin. Piirrä kolmio ja merkitse annettu kulma. Kumpi kenttä on kulmaa vastapäätä?"},
+        {"value": 3.5, "feedback": "Käytit Maan kenttää johtimen kenttänä. Neula kääntyy vain $30^\\circ$. Mitä se kertoo kenttien koosta?"},
+        {"value": 1.75, "feedback": "Tarkista funktio. Molemmat kentät ovat suorakulmaisen kolmion kateetteja."}
+      ]
     },
     {
       "id": "fy7-3-L3-02",
@@ -345,15 +379,23 @@
       "text": "Magneettikuvauslaitteen suprajohtava käämi tuottaa sisälleen magneettikentän $1{,}5\\,\\text{T}$. Käämin pituus on $1{,}6\\,\\text{m}$, sen halkaisija on $1{,}0\\,\\text{m}$, ja siinä kulkee virta $400\\,\\text{A}$. Oleta käämi pitkäksi. Oleta myös, että kaikkien kierrosten halkaisija on $1{,}0\\,\\text{m}$. Arvioi, kuinka monta kilometriä suprajohtavaa lankaa käämiin tarvitaan.",
       "answer": 15,
       "unit": "km",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 4.775, "feedback": "Tarkista yhden kierroksen pituus. Halkaisija ei ole kehän pituus."},
+        {"value": 30, "feedback": "Tarkista yhden kierroksen pituus. Se on ympyrän kehä. Älä sekoita sädettä ja halkaisijaa."}
+      ]
     },
     {
-      "id": "fy7-3-L3-03",
+      "id": "fy7-3-L3-03", "figure": "fy7-3/task-two-wires",
       "level": 3,
       "text": "Kaksi pitkää yhdensuuntaista johdinta on $10\\,\\text{cm}$:n etäisyydellä toisistaan. Johtimissa kulkevat samansuuntaiset virrat $4{,}0\\,\\text{A}$ ja $6{,}0\\,\\text{A}$. Missä kohdassa johtimien välissä niiden yhteinen magneettikenttä on nolla? Anna vastaus etäisyytenä $4{,}0\\,\\text{A}$:n johtimesta senttimetreinä.",
       "answer": 4.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6, "feedback": "Tarkista, kummasta johtimesta mittasit. Kumman johtimen lähellä nollakohta on?"},
+        {"value": 5, "feedback": "Keskellä kentät ovat yhtä suuret vain, jos virrat ovat yhtä suuret."}
+      ]
     },
     {
       "id": "fy7-3-L3-04",
@@ -363,7 +405,7 @@
         "graph",
         "reasoning"
       ],
-      "text": "Kompassi on pöydällä, ja sen neula osoittaa pohjoiseen. Suoraan kompassin yläpuolelle, $4{,}0\\,\\text{cm}$:n korkeudelle, viritetään pohjois–eteläsuuntainen pitkä johdin. Johtimen kenttä on kompassin kohdalla vaakasuora. Se on kohtisuorassa Maan kentän vaakakomponenttia $B_\\text{h}$ vastaan. Kun johtimeen kytketään virta $I$, neula kääntyy kulman $\\alpha$. Kokeessa virtaa muutetaan viidesti ja jokaisella virralla luetaan neulan kulma. Aineisto on esimerkkiaineisto.\n\na) Etsi suure, jonka kuvaaja virran funktiona on suora, ja perustele valintasi. Sovita pisteisiin suora.\n\nb) Määritä suoran kulmakertoimen avulla Maan magneettikentän vaakakomponentti $B_\\text{h}$ mikrotesloina.\n\nc) Perustele, miksi kulma $\\alpha$ itse ei ole suoraan verrannollinen virtaan. Perustele myös, miksi neulan kulma lähestyy kulmaa $90^\\circ$, vaikka virtaa kasvatettaisiin paljon.\n\nAnna vastauskenttään kohdan b) tulos.",
+      "text": "Kompassi on pöydällä, ja sen neula osoittaa pohjoiseen. Suoraan kompassin yläpuolelle, $4{,}0\\,\\text{cm}$:n korkeudelle, viritetään pohjois–eteläsuuntainen pitkä johdin. Johtimen kenttä on kompassin kohdalla vaakasuora. Se on kohtisuorassa Maan kentän vaakakomponenttia $B_\\text{h}$ vastaan. Kun johtimeen kytketään virta $I$, neula kääntyy kulman $\\alpha$. Kokeessa virtaa muutetaan viidesti ja jokaisella virralla luetaan neulan kulma. Aineisto on esimerkkiaineisto.\n\na) Etsi suure, jonka kuvaaja virran funktiona on suora, ja perustele valintasi. Sovita pisteisiin suora.\n\nb) Määritä suoran kulmakertoimen avulla Maan magneettikentän vaakakomponentti $B_\\text{h}$ mikrotesloina.\n\nc) Perustele, miksi kulma $\\alpha$ itse ei ole suoraan verrannollinen virtaan. Perustele myös, miksi neulan kulma lähestyy kulmaa $90^\\circ$ mutta ei saavuta sitä, vaikka virtaa kasvatettaisiin paljon.\n\nAnna vastauskenttään kohdan b) tulos.",
       "answer": 16,
       "unit": "µT",
       "tolerance": 0.03,
@@ -407,7 +449,12 @@
       "text": "Opiskelija suunnittelee sähkömagneettia. Hänellä on $30\\,\\text{m}$ eristettyä kuparilankaa. Langan metallin halkaisija on $0{,}50\\,\\text{mm}$ ja eristeineen $0{,}55\\,\\text{mm}$. Kuparin resistiivisyys on $\\rho = 1{,}7 \\cdot 10^{-8}\\,\\Omega\\,\\text{m}$. Hän kelaa langan yhteen kerrokseen tiiviisti toistensa viereen pahviputken ympärille. Putken ulkohalkaisija on $3{,}0\\,\\text{cm}$. Yhden kierroksen langan pituus on $\\pi \\cdot 3{,}0\\,\\text{cm}$. Käämi liitetään virtalähteeseen, jonka jännite on $6{,}0\\,\\text{V}$. Oletetaan, että virtalähde antaa tarvittavan virran. Oletetaan myös, että virtapiirin resistanssi on vain langan resistanssi. Käämi on riittävän pitkä, jotta pitkän käämin kaava pätee.\n\na) Laske käämin kierrosten lukumäärä $N$ ja pituus $l$.\n\nb) Laske langan resistanssi $R = \\rho L : A$ ja käämin virta $I$.\n\nc) Laske magneettivuon tiheys käämin keskellä millitesloina.\n\nd) Perustele, mitä käämin keskikentälle tapahtuisi, jos lanka olisi $60\\,\\text{m}$ pitkä ja jännite pysyisi samana. Kasvaako kenttä, pieneneekö se vai pysyykö se ennallaan? Käämi pysyy yksikerroksisena.\n\nAnna vastauskenttään kohdan c) tulos.",
       "answer": 5.3,
       "unit": "mT",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 6.386, "feedback": "Tarkista poikkipinta-ala. Virta kulkee vain metallissa, ei eristeessä."},
+        {"value": 5.806, "feedback": "Tarkista käämin pituus. Kumpi halkaisija kertoo, kuinka paljon tilaa kierros vie?"},
+        {"value": 21.11, "feedback": "Tarkista poikkipinta-ala. Käytitkö halkaisijaa säteen tilalla?"}
+      ]
     }
   ]
 }

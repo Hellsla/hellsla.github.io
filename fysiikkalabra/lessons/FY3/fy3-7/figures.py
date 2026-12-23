@@ -251,8 +251,49 @@ def opt_apart(): return _vapour_option("apart", _VG + "Höyryssä molekyylit ova
 def opt_split(): return _vapour_option("split", _VG + "Höyryssä molekyylit ovat hajonneet: jokaisen hapen vieressä on kaksi vetyä irrallaan, kaukana toisistaan.", "split")
 def opt_bigger(): return _vapour_option("bigger", _VG + "Höyryssä molekyylit ovat samoilla paikoilla mutta noin puolitoista kertaa suurempia, nuolet ovat yhtä lyhyitä.", "bigger")
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import COLD, HOT, INK, MUTED
 
-FIGURES = {"pick-melt-rise": pick_melt_rise, "pick-melt-fall": pick_melt_fall, "pick-melt-hump": pick_melt_hump, "pick-melt-flat": pick_melt_flat,
+
+def psat(t): return 0.61121 * math.exp((18.678 - t / 234.5) * (t / (257.14 + t)))   # kPa, water (Buck)
+MAFY = [(10, 1.227), (20, 2.339), (30, 4.246), (100, 101.325)]
+def saturation():
+    f = _fl.Fig("d3-psat", 820, "Kaksi kuvaajaa mittakaavassa: kylläisen vesihöyryn paine lämpötilan funktiona. Ylempi: käyrä "
+            "nousee jyrkästi, ja se saavuttaa normaalin ilmanpaineen 101,3 kPa (katkoviiva) lämpötilassa 100 °C, "
+            "kiehumispisteessä. Alempi, suurennos välillä 0–40 °C: ilma, jonka lämpötila on 30 °C ja vesihöyryn "
+            "osapaine 2,34 kPa, on käyrän alapuolella (suhteellinen kosteus 55 %). Kun ilma jäähtyy ja osapaine pysyy "
+            "samana, piste siirtyy vasemmalle käyrälle 20 °C:ssa, joka on kastepiste.")
+    ax = _fl.Axes(f, (96, 320), (480, 60), x=(0, 110), y=(0, 140), xticks=[20, 40, 60, 80, 100], yticks=[40, 80, 120],
+              xlabel=r"T\ ({}^\circ\text{C})", ylabel=r"p\ (\text{kPa})")
+    ax.curve(psat, 0, 108, COLD, 3.5)
+    f.line(ax.x0, ax.Y(101.325), ax.x1, ax.Y(101.325), HOT, 2.5, "10 7")
+    f.tex(ax.x0 + 12, ax.Y(101.325) - 20, r"\text{ilmanpaine } 101{,}3\,\text{kPa}", "start", HOT, size=24)
+    ax.point(100, 101.325, HOT, 8)
+    f.line(ax.X(89), ax.Y(88), ax.X(98.5), ax.Y(99), MUTED, 1.5)
+    f.tex(ax.X(88), ax.Y(88), r"\text{kiehumispiste}", "end", size=24)
+    f.tex(ax.X(52), ax.Y(45), r"\text{neste}", "middle", MUTED); f.tex(ax.X(90), ax.Y(18), r"\text{kaasu}", "middle", MUTED)
+    # zoom
+    f.tex(300, 402, r"\text{suurennos } 0\text{–}40\,{}^\circ\text{C}", "middle")
+    z = _fl.Axes(f, (96, 720), (480, 470), x=(0, 40), y=(0, 8), xticks=[10, 20, 30, 40], yticks=[2, 4, 6, 8],
+             xlabel=r"T\ ({}^\circ\text{C})", ylabel=r"p\ (\text{kPa})")
+    z.curve(psat, 0, 39, COLD, 3.5)
+    for t, p in MAFY[:3]: z.point(t, p, COLD, 6)
+    f.line(z.X(30), z.Y(2.339), z.X(30), z.y0, MUTED, 1.5, "6 5")
+    f.line(z.X(20), z.Y(2.339), z.X(20), z.y0, MUTED, 1.5, "6 5")
+    f.arrow(z.X(30) - 8, z.Y(2.339), z.X(20) + 10, z.Y(2.339), INK, 3, 15)
+    z.point(30, 2.339, INK, 8)
+    f.tex(z.X(31), z.Y(1.55), r"\text{ilman höyry}", "start", size=24)
+    f.tex(z.X(25), z.Y(1.55), r"\text{jäähtyy}", "middle", size=24)
+    f.line(z.X(20), z.Y(2.339) - 8, z.X(15), z.Y(4.5), MUTED, 1.5)
+    f.tex(z.X(15), z.Y(5.0), r"\text{kastepiste } 20\,{}^\circ\text{C}", "middle")
+    f.tex(z.X(27), z.Y(6.4), r"\text{kylläinen höyry}", "end", COLD)
+    f.tex(300, 796, r"\text{ilman suhteellinen kosteus: } 2{,}34 : 4{,}25 \approx 55\,\%", "middle", size=24)
+    return f.svg()
+
+
+FIGURES = {"saturation": saturation, "pick-melt-rise": pick_melt_rise, "pick-melt-fall": pick_melt_fall, "pick-melt-hump": pick_melt_hump, "pick-melt-flat": pick_melt_flat,
            "opt-above": opt_above, "opt-half": opt_half, "opt-same": opt_same, "opt-double": opt_double,
            "opt-faster": opt_faster, "opt-apart": opt_apart, "opt-split": opt_split, "opt-bigger": opt_bigger, "hero": hero, "scene": scene, "micro-model": micro_model, "heating-curve": heating_curve, "phase-diagram": phase_diagram, "melting-curve": melting_curve}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative

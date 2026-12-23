@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 404ccc25fca3a2a7
+CONTENT-HASH: 26300cc6435d72d9
+
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-3/exercises/solutions.md:329 — a) "from the fourth second on" can be read as from t = 3 s; say "from t = 4.0 s on", as Reading the graph does.
+- exercises.json (L1-03, first-law reason) — (carried over) the feedback does not say that the skater starts to move — add it.
 
 ## Checked
-- Captures opened: none (one Formula/Substitution rewrite; judged from the diff and solutions.md in context).
-- L3-05 Formula now names the mean symbolically, $F_\text{av} = (F_1 + F_2 + F_3)/3$, then the first law along the motion $\Sigma F = F_\text{av} - F_\text{f} = 0$, then $F_\text{f}$ solved before substitution; signs agree with the forward rope force and backward friction.
-- The undefined $\Sigma F/n$ (sum of readings written with the net-force symbol) is gone; $\Sigma F$ now means only the net force, so the symbol clash is fixed.
-- Substitution: $3.4 + 3.5 + 3.3 = 10.2\,\text{N}$, $10.2/3 = 3.40\,\text{N}$, answer $3.4\,\text{N}$ unchanged; two significant figures match the sensor readings.
-- Principle, Answer c) and Reasonableness unchanged and still agree with the formula (third-law pair rope–cart, the cart accelerating at the start).
-- Hash identical at start and end.
+- Delta only, judged from the source; no captures were opened.
+- L2-06 b: the task now states that the cart goes on at the same velocity. The table ends at 5.0 s and the distance is asked for 6.0 s, so the condition was needed. Recomputed: mean 3.00/6 = 0.500 m/s, s = 3.0 m.
+- L3-05 a: the net force is zero from the instant t = 4.0 s; the table agrees (0.70, 0.71, 0.70 m/s). Friction 10.2/3 = 3.4 N.
+- L1-09 reasonableness: equal magnitudes by the third law, whatever the masses. Right.
+- Hash the same at the start and the end.

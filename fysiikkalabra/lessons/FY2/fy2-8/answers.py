@@ -13,7 +13,7 @@ a["fy2-8-L1-04"] = e_kaasu / e_katto                  # same energy, gas vs roof
 a["fy2-8-L1-05"] = e_kaasu * 2.4 / 1e3                 # gas, laundry, e read off fy2-8/emissions: m = 490 · 2,4 kWh = 1176 g -> 1,2 kg
 # Level 2: a conversion or a rearrangement
 a["fy2-8-L2-01"] = e_biomassa * 2.0e6 / 1e6            # biomass, 2,0 GWh = 2,0·10^6 kWh: m = 230 · 2,0·10^6 g = 4,6·10^8 g -> 460 t
-a["fy2-8-L2-02"] = (e_kivihiili - e_tuuli) * 3600 / 1e6   # switch coal -> wind, 3600 kWh: saving (820 − 12) · 3600 g = 2 908 800 g -> 2,9 t
+a["fy2-8-L2-02"] = (e_kivihiili - e_katto) * 3600 / 1e6   # switch coal -> rooftop PV, 3600 kWh: saving (820 − 41) · 3600 g = 2 804 400 g -> 2,8 t
 a["fy2-8-L2-03"] = 12e6 / e_kaasu                      # 12 t = 12·10^6 g; E = m / e = 12·10^6 g / (490 g/kWh) = 24 490 kWh -> 24 000 kWh
 a["fy2-8-L2-04"] = 69 * 3.6                            # petrol 69 g/MJ · 3,6 MJ/kWh = 248,4 g/kWh -> 250 g/kWh
 # Level 3: reasoning or an unfamiliar context
@@ -31,7 +31,7 @@ a["fy2-8-L2-05"] = (414 - 380) / (2020 - 2005)          # CO2 data (NOAA, rounde
 m10, m20 = 30 + 12 + 10 + 6 + 3, 18 + 10 + 9 + 6 + 2   # sector data: totals 61 Mt and 45 Mt
 a["fy2-8-L2-06"] = (m10 - m20) / m10 * 100             # reduction 16 / 61 = 26,2 % -> 26 %
 k_viim = (414 - 370) / 20                                # last period 2000-2020: 2,2 ppm/a (earlier: 1,1 and 1,55)
-a["fy2-8-L3-04"] = 414 + k_viim * 20                    # forecast 2040: 414 + 44 = 458 ppm (whole-data slope 97/60 gives 446)
+a["fy2-8-L3-04"] = k_viim * 20                          # forecast increase 2020-2040: 2,2 ppm/a · 20 a = 44 ppm, 414 + 44 = 458 ppm (whole-data slope 97/60 gives 32 ppm, 446)
 m_nyt = (820 * 40 + 490 * 30 + 230 * 20 + 12 * 10) * 1e6 / 1e6   # g/kWh · GWh -> t: 52 220 t
 m_uusi = (490 * 40 + 230 * 20 + 12 * 40) * 1e6 / 1e6            # coal -> 30 GWh wind + 10 GWh gas: 24 680 t
 a["fy2-8-L3-05"] = (m_nyt - m_uusi) / m_nyt * 100       # reduction 27 540 / 52 220 = 52,7 % -> 53 %

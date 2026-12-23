@@ -292,7 +292,7 @@
     {
       "id": "fy1-6-L2-07",
       "level": 2,
-      "text": "Students measure the acceleration of free fall with two light gates placed one below the other vertically. The speed of an object $5.0\\,\\text{cm}$ long, dropped from rest, is obtained at each gate from the length of the object and the time $\\Delta t_\\text{light}$ for which the light is blocked.\n\nThe moment of the drop is not known accurately, but a clock measures the moments $t$ when the blocking of the light is halfway in time. At that moment the speed of the object equals its average speed during the blocking.\n\nCalculate the acceleration of free fall from the measurements in the table. Explain why $g$ can be obtained from the speeds at the two gates even though the moment of the drop is not known.",
+      "text": "Students measure the acceleration of free fall with two light gates placed one below the other vertically. The speed of an object $5.0\\,\\text{cm}$ long, dropped from rest, is obtained at each gate from the length of the object and the time $\\Delta t_\\text{light}$ for which the light is blocked.\n\nThe moment of the drop is not known accurately, but a clock records, for each gate, the time $t$ at the midpoint of the interval during which the light is blocked. At that moment the speed of the object equals its average speed during the blocking.\n\nCalculate the acceleration of free fall from the measurements in the table. Explain why $g$ can be obtained from the speeds at the two gates even though the moment of the drop is not known.",
       "figure": "fy1-6/light-gates",
       "kind": [
         "data",
@@ -363,7 +363,7 @@
           "feedback": "This is a common misconception. A heavier ball does not fall faster: the acceleration of free fall $g$ is an experimental result, and it is the same for all objects when there is no air resistance."
         },
         {
-          "text": "The acceleration of free fall $g$ is the same for all objects without air resistance, so the speed $v = g\\,t$ does not depend on mass.",
+          "text": "In a vacuum $g$ is the same for all objects, so the speed $v = g\\,t$ does not depend on mass.",
           "feedback": "Correct: the speed grows by the same amount every second, $g$, regardless of mass, so the balls are equally fast at every moment.",
           "correct": true
         },

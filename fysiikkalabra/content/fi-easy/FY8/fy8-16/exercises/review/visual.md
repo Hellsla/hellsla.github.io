@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f37502858cc80207
+CONTENT-HASH: 36afae29e99b1ac0
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: solutions.md changes "65–72" to "65–71" in the graph-reading solution (a range of two numbers with units in LaTeX, en dash, upright units: renders as the neighbouring ones); read from the diff.
-- Opened fy8-16-open-exercises-L2-1280-5 (neighbouring Hubble task, solution open: layout and maths intact) and fy8-16-fig-9-390 (the data graph: axes with units, points distinct from the fitted line, legible at 390 px).
-- figures.json adds only the aria-label of the binding-energy figure; the figure itself is judged in the lesson report.
-- Hash re-run at the end unchanged.
+- Delta (fi-easy), preview/fi-easy/fy8-16.html, solutions open; captures in scratchpad vis-816/delta.
+- L3-04: fi-easy-360-L3-04, fi-easy-1280-L3-04: the changed sentence is clear and wraps cleanly.
+- L1-01 (511,0 nm, 0,0512): fi-easy-360-L1-01, fi-easy-1280-L1-01. L3-03 (70,0; 1,30·10² Mpc): fi-easy-360-L3-03.
+- No KaTeX or page errors; page width equals viewport at 360 and 1280. The sticky bar across element captures is a capture artefact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

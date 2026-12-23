@@ -524,7 +524,7 @@ hf_0 &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 5{,}562 \cdot 10^{14}\,
 &= 2{,}30\,\text{eV}
 \end{aligned}$$
 
-**Mallivastaus c):** Kun intensiteettia kasvatetaan ja aallonpituus pysyy samana, virta kasvaa, koska fotoneja tulee enemmän ja useampi elektroni irtoaa. Elektronien suurin liike-energia ei muutu: pysäytysjännite pysyy samana. Kun aallonpituutta lyhennetään eli taajuutta kasvatetaan, fotonin energia $hf$ kasvaa ja suurin liike-energia $E_\text{k,max} = hf - W$ kasvaa. Intensiteetti ei esiinny yhtälössä lainkaan.
+**Mallivastaus c):** Kun intensiteettiä kasvatetaan ja aallonpituus pysyy samana, virta kasvaa, koska fotoneja tulee enemmän ja useampi elektroni irtoaa. Elektronien suurin liike-energia ei muutu: pysäytysjännite pysyy samana. Kun aallonpituutta lyhennetään eli taajuutta kasvatetaan, fotonin energia $hf$ kasvaa ja suurin liike-energia $E_\text{k,max} = hf - W$ kasvaa. Intensiteetti ei esiinny yhtälössä lainkaan.
 **Mallivastaus d):** Klassisen aaltomallin mukaan valon energia tulisi pinnalle tasaisesti ja kirkkaampi valo antaisi elektroneille enemmän energiaa. Silloin riittävän kirkas valo irrottaisi elektroneja millä tahansa aallonpituudella, ja intensiteetin kasvattaminen kasvattaisi liike-energiaa. Havainnot ovat toiset: pitkäaaltoinen valo ei irrota elektroneja millään intensiteetillä, ja intensiteetti muuttaa vain virtaa eikä suurinta liike-energiaa.
 
 Fotonimallissa energia tulee $hf$:n kokoisina annoksina, ja yksi annos luovutetaan yhdelle elektronille. Tästä seuraavat raja $hf \geq W$ ja liike-energian riippuvuus taajuudesta.

@@ -232,27 +232,27 @@ o_\text{C} &= 4{,}0\,\text{MW} : 12\,\text{MW} = 0{,}33
 **Järkevyys:** Jos puisto B toimisi koko vuoden nimellisteholla, se tuottaisi $60\,\text{MW} \cdot 8760\,\text{h} = 525\,600\,\text{MWh} \approx 526\,\text{GWh}$, ja $150 : 526 = 0{,}29$. Kaikki osuudet ovat alle yksi ja noin kolmasosan luokkaa, kuten tuulivoimalle on tyypillistä, koska tuuli vaihtelee.
 
 ## fy2-6-L2-07
-**Annettu:** päästökertoimet kivihiili $820\,\text{g/kWh}$ ja tuulivoima $12\,\text{g/kWh}$, kaupungin sähkö $E = 2{,}0\,\text{TWh}$ vuodessa
-**Kysytty:** elinkaaren päästöistä vuoden sähköntuotannolle kuuluva säästyvä päästö miljoonina tonneina hiilidioksidiekvivalenttia, kun kivihiili korvataan tuulivoimalla; paras valinta
-**Periaate:** Päästö on päästökerroin kerrottuna tuotetulla energialla. Säästö on kivihiilen ja tuulivoiman päästöjen erotus, koska energia on molemmissa sama.
-**Kaava:** $m = kE$, joten $\Delta m = m_\text{hiili} - m_\text{tuuli} = k_\text{hiili} E - k_\text{tuuli} E = (k_\text{hiili} - k_\text{tuuli})\, E$
-**Muunnokset:** $2{,}0\,\text{TWh} = 2{,}0 \cdot 10^{9}\,\text{kWh}$. Lopuksi grammat tonneiksi: $1{,}616 \cdot 10^{12}\,\text{g} = 1{,}616 \cdot 10^{12} : 10^{6}\,\text{t} = 1{,}616 \cdot 10^{6}\,\text{t}$.
+**Annettu:** päästökertoimet kivihiili $820\,\text{g/kWh}$ ja aurinkosähkö $45\,\text{g/kWh}$, kaupungin sähkö $E = 2{,}2\,\text{TWh}$ vuodessa
+**Kysytty:** elinkaaren päästöistä vuoden sähköntuotannolle kuuluva säästyvä päästö miljoonina tonneina hiilidioksidiekvivalenttia, kun kivihiili korvataan aurinkosähköllä; paras valinta
+**Periaate:** Päästö on päästökerroin kerrottuna tuotetulla energialla. Säästö on kivihiilen ja aurinkosähkön päästöjen erotus, koska energia on molemmissa sama.
+**Kaava:** $m = kE$, joten $\Delta m = m_\text{hiili} - m_\text{aurinko} = k_\text{hiili} E - k_\text{aurinko} E = (k_\text{hiili} - k_\text{aurinko})\, E$
+**Muunnokset:** $2{,}2\,\text{TWh} = 2{,}2 \cdot 10^{9}\,\text{kWh}$. Lopuksi grammat tonneiksi: $1{,}705 \cdot 10^{12}\,\text{g} = 1{,}705 \cdot 10^{12} : 10^{6}\,\text{t} = 1{,}705 \cdot 10^{6}\,\text{t}$.
 **Sijoitus:** $$
 \begin{aligned}
-\Delta m &= (820\,\text{g/kWh} - 12\,\text{g/kWh}) \\
-&\cdot 2{,}0 \cdot 10^{9}\,\text{kWh} \\
-&= 808\,\text{g/kWh} \cdot 2{,}0 \\
+\Delta m &= (820\,\text{g/kWh} - 45\,\text{g/kWh}) \\
+&\cdot 2{,}2 \cdot 10^{9}\,\text{kWh} \\
+&= 775\,\text{g/kWh} \cdot 2{,}2 \\
 &\cdot 10^{9}\,\text{kWh} \\
-&= 1{,}616 \cdot 10^{12}\,\text{g} \\
-&= 1{,}616 \cdot 10^{6}\,\text{t}
+&= 1{,}705 \cdot 10^{12}\,\text{g} \\
+&= 1{,}705 \cdot 10^{6}\,\text{t}
 \end{aligned}
 $$
-**Vastaus:** Noin $1{,}6$ miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa, kaksi merkitsevää numeroa kuten energiassa $2{,}0\,\text{TWh}$.
+**Vastaus:** Noin $1{,}7$ miljoonaa tonnia hiilidioksidiekvivalenttia vuodessa, kaksi merkitsevää numeroa kuten energiassa $2{,}2\,\text{TWh}$.
 
 Päästöjen ja käyttöiän perusteella paras valinta on ydinvoima: sen päästökerroin $12\,\text{g/kWh}$ on pienin (yhtä pieni kuin tuulivoimalla) ja käyttöikä $60\,\text{a}$ on pisin.
 
 Taulukko ei kerro tehon säädettävyyttä, kustannuksia, sääriippuvuutta, maankäyttöä eikä jätteitä, jotka kaikki vaikuttavat valintaan. Esimerkiksi tuulivoima ja aurinkosähkö ovat sääriippuvaisia ja tarvitsevat säätövoimaa.
-**Järkevyys:** Kivihiilen päästöt ovat $820 : 12 \approx 68$ kertaa tuulivoiman päästöt, joten lähes koko kivihiilen päästö $820\,\text{g/kWh} \cdot 2{,}0 \cdot 10^{9}\,\text{kWh} = 1{,}64 \cdot 10^{6}\,\text{t}$ säästyy, ja $1{,}616 : 1{,}64 = 0{,}99$.
+**Järkevyys:** Kivihiilen päästöt ovat $820 : 45 \approx 18$ kertaa aurinkosähkön päästöt, joten suurin osa kivihiilen päästöstä $820\,\text{g/kWh} \cdot 2{,}2 \cdot 10^{9}\,\text{kWh} = 1{,}804 \cdot 10^{6}\,\text{t}$ säästyy, ja $1{,}705 : 1{,}804 \approx 0{,}95$.
 
 ## fy2-6-L3-01
 **Annettu:** kulutus $11\,\text{GW}$, ydinvoima $3{,}5\,\text{GW}$, tuulivoiman nimellisteho $9{,}0\,\text{GW}$ ja toteutunut teho $4{,}0\,\%$ siitä

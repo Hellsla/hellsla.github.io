@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ef4ec6636fa301c8
+CONTENT-HASH: 3f49a6b0bbd26c03
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md fy8-6-L1-05 — "In the data sets of this chapter" is now in two consecutive sentences — merge: "In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate, by about $0.1\,\text{V}$."
+- [Minor] task 6-13 solution, Reasonableness — "2.30 V − 27.3 : 61.5 V" puts the unit only after the divisor — write 27.3 mA : 61.5 mA/V (for science).
 
 ## Checked
-- fy8-6-open-exercises-L2-1280-8: L2-06 reworded part b) and answer; aligned blocks, fractions and units intact, nothing clipped.
-- fy8-6-open-exercises-L2-1280-14: the answer $\lambda \approx 520\,\text{nm}$ and its solution; the graph-reading section and substitution chain render cleanly.
-- fy8-6-open-exercises-1280-3: level 1 layout around the changed solutions survived.
-- Other changes (L1 infrared sentence, L1-05, figures.json alt text) read from the diff; LaTeX units kept, no plain quantities.
+- Delta: the reworded Substitution sentence of task 6-13 (tolerance change is not visible) and the corrected points of the group-measurement graph.
+- Opened task 6-13 at 1280 px with its solution (preview page), and fy8-6/ryhma at 1280 and 360 px.
+- "Mean point of these five points" reads clearly; calculation rows aligned; graph points follow the six wavelengths; no clipping, KaTeX errors or horizontal overflow at 360 and 1280 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

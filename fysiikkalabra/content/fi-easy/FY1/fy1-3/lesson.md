@@ -87,9 +87,9 @@ Virheet jaetaan kolmeen lajiin: karkeaan virheeseen, satunnaisvirheeseen ja syst
   <foreignObject x="520" y="339.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
   <foreignObject x="74.5" y="239.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\text{oikea arvo}$</div></foreignObject>
   <foreignObject x="351.5" y="239.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{keskiarvo}$</div></foreignObject>
-  <line x1="205.5" y1="288" x2="328.5" y2="288" stroke="#c92a2a" stroke-width="3.25" stroke-linecap="butt"/>
-  <path d="M340.5,288 L323.5,295.5 L328.5,288 L323.5,280.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="238" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\Delta t_\text{sys}$</div></foreignObject>
+  <line x1="205.5" y1="288" x2="328.5" y2="288" stroke="#1f2933" stroke-width="3.25" stroke-linecap="butt"/>
+  <path d="M340.5,288 L323.5,295.5 L328.5,288 L323.5,280.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="238" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta t_\text{sys}$</div></foreignObject>
   <line x1="24" y1="206" x2="576" y2="206" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
 </svg>
 
@@ -162,6 +162,50 @@ Virhearvio on vaihteluvälin puolikas: $\Delta t = \frac{4{,}6\,\text{s} - 4{,}2
 
 Vaihteluvälin puolikas on yksinkertainen arvio tulosten hajonnasta. Se ei ole yleinen tapa määrittää mittausepävarmuutta. Se ei paljasta systemaattista virhettä. Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan. Jos kaikki tulokset ovat samat, hajontaa ei näy. Epävarmuus ei silti ole nolla. Silloin arvioidaan lukeman epävarmuus, kuten alla.
 
+### Kahden tuloksen vertaaminen
+Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Välit ovat $x_1 \pm \Delta x_1$ ja $x_2 \pm \Delta x_2$. Jos välit menevät päällekkäin, mittaukset eivät osoita eroa. Silloin tulokset sopivat yhteen. Jos välit eivät mene päällekkäin, ero on suurempi kuin epävarmuusarviot selittävät. Esimerkiksi $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ ja $3{,}35\,\text{s} \pm 0{,}10\,\text{s}$ sopivat yhteen. Välit $3{,}06$–$3{,}30\,\text{s}$ ja $3{,}25$–$3{,}45\,\text{s}$ menevät nimittäin osittain päällekkäin.
+
+<svg data-fig="compare-intervals" data-style="house" viewBox="0 0 600 370" role="img" aria-label="Kaavakuva on mittakaavassa. Samalla aika-akselilla 3,0 sekunnista 3,5 sekuntiin on kaksi paria vaakasuoria epävarmuusjanoja. Ylemmät janat ovat 3,18 s ± 0,12 s ja 3,35 s ± 0,10 s. Ne menevät osittain päällekkäin, joten tulokset sopivat yhteen. Alempien janojen välissä on rako. Siksi ero on suurempi kuin epävarmuusarviot selittävät." style="max-width:100%;font-size:24px">
+  <foreignObject x="14" y="7.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{sopivat yhteen}$</div></foreignObject>
+  <rect x="280" y="62" width="48" height="82" fill="#b2f2bb"/>
+  <foreignObject x="128" y="37.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$3{,}18\,\text{s} \pm 0{,}12\,\text{s}$</div></foreignObject>
+  <line x1="97.5" y1="80" x2="328" y2="80" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="97.5" y1="70" x2="97.5" y2="90" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="328" y1="70" x2="328" y2="90" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="213" cy="80" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="280" y1="126" x2="472" y2="126" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="280" y1="116" x2="280" y2="136" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="472" y1="116" x2="472" y2="136" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="376" cy="126" r="7" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="291" y="141.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}35\,\text{s} \pm 0{,}10\,\text{s}$</div></foreignObject>
+  <line x1="24" y1="180" x2="576" y2="180" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="14" y="189.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ero on suurempi kuin}$</div></foreignObject>
+  <foreignObject x="14" y="217.5" width="332" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{epävarmuusarviot selittävät}$</div></foreignObject>
+  <line x1="78.5" y1="262" x2="193.5" y2="262" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78.5" y1="252" x2="78.5" y2="272" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="193.5" y1="252" x2="193.5" y2="272" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="136" cy="262" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="318.5" y1="292" x2="453" y2="292" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="318.5" y1="282" x2="318.5" y2="302" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="453" y1="282" x2="453" y2="302" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="385.5" cy="292" r="7" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="28" y1="322" x2="532" y2="322" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <path d="M540,322 L528.5,327 L532,322 L528.5,317 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="40" y1="322" x2="40" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="17.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}0$</div></foreignObject>
+  <line x1="136" y1="322" x2="136" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="113.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}1$</div></foreignObject>
+  <line x1="232" y1="322" x2="232" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="209.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}2$</div></foreignObject>
+  <line x1="328" y1="322" x2="328" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="305.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}3$</div></foreignObject>
+  <line x1="424" y1="322" x2="424" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="401.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}4$</div></foreignObject>
+  <line x1="520" y1="322" x2="520" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="497.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3{,}5$</div></foreignObject>
+  <foreignObject x="546" y="307.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
+</svg>
+
 ### Pyöristys
 Virhearvio pyöristetään yhteen merkitsevään numeroon. Jos sen ensimmäinen numero on 1, virhearvio pyöristetään kahteen merkitsevään numeroon. Tulos pyöristetään samaan desimaaliin: $3{,}18\,\text{s} \pm 0{,}12\,\text{s}$ eikä $3{,}1817\,\text{s} \pm 0{,}12\,\text{s}$. Näin tuloksessa ei ole numeroita, joihin ei voi luottaa epävarmuuden takia.
 
@@ -229,7 +273,7 @@ Kysytään keskiarvoa $\bar{t}$, virhearviota $\Delta t$ ja suhteellista epävar
 
 <!-- vaihe -->
 
-**Sijoitus.** Tulosten summa on $$\begin{aligned} &3{,}12\,\text{s} + 3{,}25\,\text{s} + 3{,}07\,\text{s} + 3{,}31\,\text{s} + 3{,}19\,\text{s} \\ &+ 3{,}15\,\text{s} \\ &= 19{,}09\,\text{s} \end{aligned}$$. Sijoitetaan summa ja muut lukuarvot yksiköineen:
+**Sijoitus.** Tulosten summa on $$\begin{aligned} &3{,}12\,\text{s} + 3{,}25\,\text{s} + 3{,}07\,\text{s} + 3{,}31\,\text{s} + 3{,}19\,\text{s} \\ &+ 3{,}15\,\text{s} \\ &= 19{,}09\,\text{s} \end{aligned}$$. Sijoitetaan summa ja muut lukuarvot yksikköineen:
 ```latex
 \begin{aligned}
 \bar{t} &= \frac{t_1 + t_2 + \dots + t_n}{n} \\
@@ -290,4 +334,5 @@ Moni ajattelee, että tarkka laite tai paljon toistoja takaavat oikean tuloksen.
 - Satunnaisvirhe vaihtelee mittauksesta toiseen ja näkyy hajontana. Keskiarvossa $\bar{x}$ satunnaisvirheen vaikutus vaimenee. Yksittäisten tulosten hajonta ei kuitenkaan pienene. Tällä kurssilla hajontaa arvioidaan likimäärin vaihteluvälin puolikkaalla $\Delta x$. Se on keskiarvolle varovainen epävarmuusarvio.
 - Systemaattinen virhe siirtää kaikkia tuloksia samaan suuntaan. Toistaminen ei poista sitä. Se huomataan vertailuarvolla ja korjataan: $x = x_\text{lukema} - \Delta x_\text{sys}$.
 - Toistettavuus kertoo satunnaisvirheestä ja oikeellisuus systemaattisesta virheestä. Luotettava mittaus on sekä toistettava että oikea.
-- Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$ yksiköineen. Virhearvio pyöristetään yhteen merkitsevään numeroon (kahteen, jos ensimmäinen numero on 1). Tulos pyöristetään samaan desimaaliin.
+- Tulos ilmoitetaan muodossa $\bar{x} \pm \Delta x$ yksikköineen. Virhearvio pyöristetään yhteen merkitsevään numeroon (kahteen, jos ensimmäinen numero on 1). Tulos pyöristetään samaan desimaaliin.
+- Kahta mittaustulosta verrataan niiden epävarmuusväleillä. Jos välit menevät päällekkäin, mittaukset eivät osoita eroa.

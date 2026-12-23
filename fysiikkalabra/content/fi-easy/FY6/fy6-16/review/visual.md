@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 151c9ef890c265ae
+CONTENT-HASH: c6e5a52a80bc6e62
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] Vastaus, vaihevirta: \tfrac-murtoluku $\tfrac{P}{3U}$ pieni 360 px:llä, luettavissa.
+- none
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti -laatikot): pakettikaappaukset eivät sisällä laatikoita, joten renderöin sivun (build.py → preview/fi-easy/fy6-16.html) Chromiumilla 360 px:llä, avasin kaikki aside.stop-think-vastaukset ja mittasin: 3 laatikkoa, ei leikkautumista, ei vaakavieritystä, ei KaTeX-virheitä; avasin kuvakaappaukset laatikoista (yksiköt, desimaalipilkku {,}, \cdot, kaksoispisteet kunnossa). Sisältö hash-vaihto vain fy6-10 ja fy6-13 (yksi vastauslause muutettu kesken, ulkoasuun vaikuttamaton).
+batch delta review: fig-N-390 of the listed figures (montage), zoom of fig-2, fig-row-1280, the text diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

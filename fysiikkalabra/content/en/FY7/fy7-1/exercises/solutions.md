@@ -80,7 +80,7 @@ The same follows from the poles: the north pole of the magnet repels the north e
 **Conversions:** Not needed: the ratio is a plain number, and the distances do not appear in the calculation.
 **Substitution:** $k = \dfrac{\tan 60^\circ}{\tan 10^\circ} = \dfrac{1.732}{0.1763} = 9.82$
 **Answer:** about $9.8$ times, to two significant figures like the angles $60^\circ$ and $10^\circ$.
-**Reasonableness:** When the distance doubles, the field weakens by much more than a half or a quarter, as the field of a magnet does in the simulation of the chapter. The ratio of the angles $60 : 10 = 6$ would be a wrong answer, because the angle is not directly proportional to the field.
+**Reasonableness:** When the distance doubles, the field weakens to much less than a half or even a quarter, as the field of a magnet does in the simulation of the chapter. The ratio of the angles $60 : 10 = 6$ would be a wrong answer, because the angle is not directly proportional to the field.
 
 ## fy7-1-L3-01
 **Given:** north pole of the magnet towards the north, compass east of the magnet at the level of its middle, field of the magnet there $B_\text{m} = 25\,\mu\text{T}$, horizontal component of the Earth's field $B_\text{h} = 14\,\mu\text{T}$ towards the north
@@ -134,7 +134,7 @@ Since the north end of the needle is a north pole and unlike poles attract each 
 
 The needle is a magnet and it is turned by the Earth's magnetic field, not by the rotation of the Earth, gravity or friction.
 
-The correct option is the one that deduces the name of the pole from the attraction between unlike poles; a pole of the same name seeking the needle, the axis of rotation and the absence of poles do not belong in the explanation of the Earth's field.
+The correct option is the one that deduces the name of the pole from the attraction between unlike poles; the needle seeking a pole of the same name, the axis of rotation and the absence of poles do not belong in the explanation of the Earth's field.
 
 ## fy7-1-L1-08
 **Given:** magnetic flux density of the Earth's field $B = 53\,\mu\text{T}$, inclination $I = 76^\circ$ below the horizontal
@@ -163,7 +163,7 @@ b) The field is not inversely proportional to the distance. When the distance do
 The field decreases with increasing distance: $45.8\,\mu\text{T}$, $14.5\,\mu\text{T}$ and $6.23\,\mu\text{T}$ at distances $8.0$, $12$ and $16\,\text{cm}$, as the field of a magnet should. The ratio $7.3$ is close to $2^3 = 8$, like a field that decreases as $1/r^3$.
 
 ## fy7-1-L2-06
-**Given:** components of the magnetometer $(B_x;\ B_y;\ B_z)$: window $(11;\ -5.0;\ -47)\,\mu\text{T}$, sofa $(12;\ -4.0;\ -49)\,\mu\text{T}$ and desk $(31;\ 14;\ -62)\,\mu\text{T}$; the components are perpendicular to each other, the Earth's field in the room is about $50\,\mu\text{T}$
+**Given:** components from the magnetometer $(B_x;\ B_y;\ B_z)$: window $(11;\ -5.0;\ -47)\,\mu\text{T}$, sofa $(12;\ -4.0;\ -49)\,\mu\text{T}$ and desk $(31;\ 14;\ -62)\,\mu\text{T}$; the components are perpendicular to each other, the Earth's field in the room is about $50\,\mu\text{T}$
 **Find:** total field $B$ in each place, especially next to the desk, and the place where there is iron nearby
 **Principle:** The field is the vector sum of its components. The square root of the sum of the squares of perpendicular components is the magnitude of the total field, and the sign disappears in squaring. Near iron or steel the field differs from the Earth's field, because iron becomes magnetised and distorts the field.
 **Formula:** $$\begin{aligned} \overline{B} &= \overline{B}_x + \overline{B}_y + \overline{B}_z \\ B^2 &= B_x^2 + B_y^2 + B_z^2 \\ B &= \sqrt{B_x^2 + B_y^2 + B_z^2} \end{aligned}$$

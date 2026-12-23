@@ -2,7 +2,7 @@
 
 > **Why** can a sled press on the ground beneath it differently when it is pulled upward at an angle by a rope than when it simply stands still?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a winter yard. On the left a sled stands still and has sunk deep into the snow. On the right a child pulls an identical sled by a rope slanting upwards, and the track it leaves in the snow is shallower." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a winter yard. On the left a sled stands still in the snow. On the right a child pulls an identical sled by a rope slanting upwards." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy4/fy4-5-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

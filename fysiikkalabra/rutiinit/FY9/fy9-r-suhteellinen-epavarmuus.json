@@ -126,7 +126,7 @@
    "virheet": [
     {
      "id": "se-abs-ei-prosentteja",
-     "kaava": "eps * x"
+     "kaava": "eps * x * 10"
     },
     {
      "id": "se-abs-ei-muunnosta",

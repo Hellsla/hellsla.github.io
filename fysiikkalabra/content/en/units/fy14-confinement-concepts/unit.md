@@ -35,7 +35,7 @@ The plasma column is unstable: it wriggles into kinks and pinches off into sausa
 
 **Inertial confinement fusion** uses no magnetic field at all. A tiny capsule of frozen deuterium and tritium is squeezed so fast that it fuses before it can fly apart: only its own **inertia** holds it together, for less than a billionth of a second.
 
-<svg data-fig="icf" viewBox="0 0 600 300" role="img" aria-label="Four panels in a row. One: laser beams, green, enter a small gold cylinder, the hohlraum, through its two ends; a tiny fuel capsule sits in its centre. Two: the hot inner wall of the cylinder gives off X-rays, drawn as orange wavy arrows towards the capsule. Three: the outer layer of the capsule boils away outward and pushes the rest inward: red arrows point to the centre. Four: the compressed fuel in the centre ignites, a bright spot, before it can fly apart." style="max-width:100%;font-size:24px">
+<svg data-fig="icf" viewBox="0 0 600 300" role="img" aria-label="Four panels in a row. One: laser beams, green, enter a small gold cylinder, the hohlraum, through its two ends; a tiny fuel capsule sits in its centre. Two: the hot inner wall of the cylinder gives off X-rays, drawn as straight orange lines between the wall and the capsule. Three: the outer layer of the capsule boils away outward and pushes the rest inward: red arrows point to the centre. Four: the compressed fuel in the centre ignites, a bright spot, before it can fly apart." style="max-width:100%;font-size:24px">
   <image href="pics/fy14/fy14-confinement-concepts-icf.webp" x="31.1" y="8.1" width="553" height="284.6" preserveAspectRatio="none"/>
   <foreignObject x="21" y="11.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{1. lasers}$</div></foreignObject>
   <foreignObject x="171" y="11.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{2. X-rays}$</div></foreignObject>
@@ -46,7 +46,7 @@ The plasma column is unstable: it wriggles into kinks and pinches off into sausa
 
 At the **National Ignition Facility (NIF)** in California, 192 laser beams shine into a centimetre-sized gold cylinder, the **hohlraum**. Its hot walls fill it with X-rays, which boil off the outer layer of a peppercorn-sized capsule. Like a rocket, this drives the rest of the capsule inward.
 
-<figure class="unit-photo"><img src="units/fy14/pics/nif.jpg" alt="Colour photograph looking into the spherical target chamber of the National Ignition Facility: a blue-lit inner wall of panels and ports, with a pointed instrument reaching towards the centre." width="1600" height="1065" loading="lazy"><figcaption>Inside the target chamber of the National Ignition Facility in California. In December 2022 its 192 lasers achieved fusion ignition for the first time. <span class="photo-credit">Photo: Lawrence Livermore National Security, CC BY-SA 3.0, via Wikimedia Commons</span></figcaption></figure>
+<figure class="unit-photo"><img src="units/fy14/pics/nif.jpg" alt="Colour photograph looking into the spherical target chamber of the National Ignition Facility: a blue-lit inner wall of panels and ports, with a pointed instrument reaching towards the centre." width="1600" height="1065" loading="lazy"><figcaption>Inside the target chamber of the National Ignition Facility in California. In December 2022 its 192 lasers reached a target gain above one for the first time. <span class="photo-credit">Photo: Lawrence Livermore National Security, CC BY-SA 3.0, via Wikimedia Commons</span></figcaption></figure>
 
 On **5 December 2022** NIF's lasers delivered $2.05\ \text{MJ}$ to a target, and the target released $3.15\ \text{MJ}$ of fusion energy. For the first time, a fusion experiment released more energy than the laser energy delivered to its target: the **target gain** was about $1.5$. By mid-2026 NIF had reached ignition eleven times in all, with target gains up to about $4$.
 
@@ -64,10 +64,10 @@ On **5 December 2022** NIF's lasers delivered $2.05\ \text{MJ}$ to a target, and
   <rect x="220" y="38" width="340" height="32" rx="2" fill="#6c757d"/>
   <foreignObject x="463" y="39.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#ffffff">$\approx 300\ \text{MJ}$</div></foreignObject>
   <foreignObject x="40" y="95.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{laser on target}$</div></foreignObject>
-  <rect x="220" y="94" width="6" height="32" rx="2" fill="#2f9e44"/>
+  <rect x="220" y="94" width="2.32" height="32" fill="#2f9e44"/>
   <foreignObject x="232.5" y="95.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2.05\ \text{MJ}$</span></div></foreignObject>
   <foreignObject x="52" y="151.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{fusion energy}$</div></foreignObject>
-  <rect x="220" y="150" width="6" height="32" rx="2" fill="#e8590c"/>
+  <rect x="220" y="150" width="3.57" height="32" fill="#e8590c"/>
   <foreignObject x="233.5" y="151.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$3.15\ \text{MJ}$</span></div></foreignObject>
 </svg>
 

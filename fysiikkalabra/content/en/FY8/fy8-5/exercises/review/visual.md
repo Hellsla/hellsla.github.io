@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7e979be5267ff1a4
+CONTENT-HASH: 38345b0bf2e8caa2
 
 ## Blocking
 
 ## Polish
-(none)
+- [Minor] solutions.md fy8-5-L1-07 (task 5-7), last paragraph — "every dot" while the task and the rest of the solution say "point" — use "point".
 
 ## Checked
-- Delta: only the `exact` flag was added (no visible text, figure or formula change).
-- Opened fy8-5-stage-exercises-390-1: tasks 5-3 and 5-6 at 390 px: the changed exact-count task (5-3) with its unit (hits) renders cleanly, options as whole rows, nothing clipped.
+- Delta: the reworded model answer of task 5-7; the other change is an "exact" flag with no visible effect.
+- Opened task 5-7 at 360 px with its solution open (preview page).
+- The new sentence reads well and wraps inside the card; no clipping, KaTeX errors or horizontal overflow at 360 and 1280 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

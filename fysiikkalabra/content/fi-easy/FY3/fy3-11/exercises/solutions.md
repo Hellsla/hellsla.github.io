@@ -192,7 +192,7 @@ $$
 ## fy3-11-L2-05
 **Annettu:** polttoaineen lämpöarvo $H = 43\,\text{MJ/kg}$. Teho ja kulutus: $20{,}0\,\text{kW}$ ja $7{,}9\,\text{kg/h}$; $40{,}0\,\text{kW}$ ja $11{,}6\,\text{kg/h}$; $60{,}0\,\text{kW}$ ja $16{,}0\,\text{kg/h}$; $80{,}0\,\text{kW}$ ja $22{,}5\,\text{kg/h}$
 **Kysytty:** moottorin suurin hyötysuhde $\eta$ prosentteina
-**Periaate:** Moottori on lämpövoimakone. Sen hyötysuhde kertoo, kuinka suuri osa polttoaineen palamisessa vapautuvasta tehosta muuttuu mekaaniseksi tehoksi. Polttoaineteho on kulutus kertaa lämpöarvo. Hyötysuhde lasketaan jokaiselle kuormalle erikseen. Sitten valitaan suurin.
+**Periaate:** Moottori on lämpövoimakone. Sen hyötysuhde kertoo, kuinka suuri osa polttoaineen palamisessa vapautuvasta tehosta muuttuu mekaaniseksi tehoksi. Polttoaineteho $P_1$ on kulutus kertaa lämpöarvo. Hyötysuhde lasketaan jokaiselle kuormalle erikseen. Sitten valitaan suurin.
 **Kaava:** $$\begin{aligned} \eta &= \dfrac{P}{P_1} \\
 P_1 &= q_m H \\
 \eta &= \dfrac{P}{q_m H}
@@ -322,7 +322,7 @@ Kone A: $\eta_\text{A} = \dfrac{120\,\text{kJ}}{400\,\text{kJ}} = 0{,}30$
 
 Kone B: $\eta_\text{B} = \dfrac{120\,\text{kJ}}{300\,\text{kJ}} = 0{,}40$
 
-Koneet tekevät saman työn, mutta hyötysuhde ei ole siksi sama. Koneen A ylimääräiset $100\,\text{kJ}$ lämpöä eivät muutu työksi, vaan siirtyvät kylmempään ympäristöön ($Q_2 = Q_1 - W$, eli $280\,\text{kJ}$ ja $180\,\text{kJ}$). Myöskään otetun lämmön suuruus ei yksin ratkaise, vaan vertailuun tarvitaan osuus $W/Q_1$. Tulos on järkevä: molemmat hyötysuhteet jäävät alle $100\,\%$:n, kuten lämpövoimakoneella pitääkin.
+Koneet tekevät saman työn, mutta se ei tarkoita, että niillä olisi sama hyötysuhde. Koneen A ylimääräiset $100\,\text{kJ}$ lämpöä eivät muutu työksi, vaan siirtyvät kylmempään ympäristöön ($Q_2 = Q_1 - W$, eli $280\,\text{kJ}$ ja $180\,\text{kJ}$). Myöskään otetun lämmön suuruus ei yksin ratkaise, vaan vertailuun tarvitaan osuus $W/Q_1$. Tulos on järkevä: molemmat hyötysuhteet jäävät alle $100\,\%$:n, kuten lämpövoimakoneella pitääkin.
 
 ## fy3-11-L1-09
 **Annettu:** paine $p = 1\,\text{atm}$ on vakio. Tilavuuden muutos on $\Delta V = 2{,}0\,\textsf{l}$. Taulukosta (MAFY-taulukko, yksikkömuunnoksia, paine) $1\,\text{atm} = 101\,325\,\text{Pa}$.

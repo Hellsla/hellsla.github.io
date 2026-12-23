@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1932f7d9202acd7d
+CONTENT-HASH: aac54e7f8992c1e7
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- The reasonableness note now separates one photon (unnoticed) from the push of very many photons (measurable); it matches the lesson's radiation-pressure subsection and corrects the earlier overstatement.
-- Judged the text changes since the last verdict; earlier checks stand. No new captures.
+- Delta: only the correct option and the answer of L1-08 changed, "peili saa osan siitä" to "peili saa sitä".
+- The new sentence is true to the physics: a mirror takes up twice the photon's momentum, so "a part of it" was misleading.
+- It stays short and plain; "sitä" refers clearly enough to momentum, and the unchanged feedback and model answer agree with it.
+- The distractors and their feedback are unchanged; the change gives the correct option no new cue.

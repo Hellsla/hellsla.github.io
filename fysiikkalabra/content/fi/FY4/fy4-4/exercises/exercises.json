@@ -116,7 +116,12 @@
       "answer": 0.5,
       "unit": "kg",
       "tolerance": 0.02,
-      "figure": "fy4-4/kuvaaja-ab"
+      "figure": "fy4-4/kuvaaja-ab",
+      "mistakes": [
+        {"value": 1, "feedback": "Tarkista, kumpaa suoraa luit. Kysytään kärryn A massaa."},
+        {"value": 2, "feedback": "Jaoit kiihtyvyyden voimalla. Kirjoita Newtonin toinen laki symboleilla ja ratkaise siitä massa."},
+        {"value": 18, "feedback": "Kerroit voiman ja kiihtyvyyden. Mieti, miten voima, massa ja kiihtyvyys liittyvät toisiinsa."}
+      ]
     }
   ],
   "level2": [
@@ -255,12 +260,12 @@
     {
       "id": "fy4-4-L2-08",
       "level": 2,
-      "text": "Ostoskärryä, jonka massa tavaroineen on $18\\,\\text{kg}$, työnnetään vaakasuoralla lattialla vaakasuoraan $45\\,\\text{N}$:n voimalla. Lattian kitkavoima kärryyn on $9{,}0\\,\\text{N}$, ja ilmanvastus jätetään huomiotta. Oppilas laskee kärryn kiihtyvyyden.\n\nRivi 1: positiivinen suunta on työntövoiman suunta, joten $\\Sigma F = F - F_\\mu$.\n\nRivi 2: $\\Sigma F = 45\\,\\text{N} - 9{,}0\\,\\text{N}$, eli $\\Sigma F = 36\\,\\text{N}$.\n\nRivi 3: $G = mg = 18\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2$, eli $G \\approx 177\\,\\text{N}$.\n\nRivi 4: $a = \\dfrac{\\Sigma F}{G}$, eli $a = \\dfrac{36\\,\\text{N}}{177\\,\\text{N}} \\approx 0{,}20\\,\\text{m/s}^2$.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
+      "text": "Ostoskärryä, jonka massa tavaroineen on $18\\,\\text{kg}$, työnnetään vaakasuoralla lattialla vaakasuoraan $45\\,\\text{N}$:n voimalla. Lattian kitkavoima kärryyn on $9{,}0\\,\\text{N}$, ja ilmanvastus jätetään huomiotta. Oppilas laskee kärryn kiihtyvyyden.\n\nRivi 1: positiivinen suunta on työntövoiman suunta, joten $\\Sigma F = F - F_\\mu$.\n\nRivi 2: $\\Sigma F = 45\\,\\text{N} + 9{,}0\\,\\text{N}$, eli $\\Sigma F = 54\\,\\text{N}$.\n\nRivi 3: $G = mg = 18\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2$, eli $G \\approx 177\\,\\text{N}$.\n\nRivi 4: $a = \\dfrac{\\Sigma F}{m}$, eli $a = \\dfrac{54\\,\\text{N}}{18\\,\\text{kg}} = 3{,}0\\,\\text{m/s}^2$.\n\nTarkista lasku rivi riviltä. Valitse väärä rivi tai viimeinen vaihtoehto, jos laskussa ei ole virhettä.",
       "kind": [
         "error",
         "reasoning"
       ],
-      "answer": "Rivi 4: kiihtyvyyden laskeminen",
+      "answer": "Rivi 2: kokonaisvoiman laskeminen",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
@@ -270,7 +275,7 @@
         },
         {
           "text": "Rivi 2: kokonaisvoiman laskeminen",
-          "feedback": "Rivi 2 on oikein: $45\\,\\text{N} - 9{,}0\\,\\text{N} = 36\\,\\text{N}$. Jos rivin luulee virheelliseksi, ajattelee, että kiihtyvyyden määrää pelkkä työntövoima $45\\,\\text{N}$, vaikka kiihtyvyyden määrää kaikkien voimien summa."
+          "correct": true, "feedback": "Oikein, tämä rivi on väärin: kitka vastustaa liikettä, joten se vähennetään, $\\Sigma F = 45\\,\\text{N} - 9{,}0\\,\\text{N} = 36\\,\\text{N}$. Oikea kiihtyvyys on $a = 36\\,\\text{N} : 18\\,\\text{kg}$, eli $a = 2{,}0\\,\\text{m/s}^2$."
         },
         {
           "text": "Rivi 3: painon laskeminen",
@@ -278,12 +283,11 @@
         },
         {
           "text": "Rivi 4: kiihtyvyyden laskeminen",
-          "correct": true,
-          "feedback": "Oikein, tämä rivi on väärin: kiihtyvyys on kokonaisvoima jaettuna massalla, ei painolla. Oikein on $a = 36\\,\\text{N} : 18\\,\\text{kg}$, eli $a = 2{,}0\\,\\text{m/s}^2$. Yksiköt paljastavat virheen: $\\text{N} : \\text{N}$ ei anna yksikköä $\\text{m/s}^2$."
+          "feedback": "Rivi 4 on laskettu oikein: kokonaisvoima jaetaan massalla. Väärä luku $54\\,\\text{N}$ tulee riviltä 2, jossa kitka on lisätty eikä vähennetty."
         },
         {
           "text": "Laskussa ei ole virhettä",
-          "feedback": "Laskussa on virhe rivillä 4: siinä on käytetty painoa $G$ massan $m$ paikalla. Vaakasuoralla lattialla tukivoima kumoaa painon, ja kiihtyvyyttä pienentää massa, ei paino."
+          "feedback": "Laskussa on virhe rivillä 2: kitka on lisätty työntövoimaan, vaikka se vastustaa liikettä ja pitää vähentää."
         }
       ]
     },
@@ -294,7 +298,11 @@
       "answer": 4.8,
       "unit": "m/s²",
       "tolerance": 0.02,
-      "figure": "fy4-4/kuvaaja-ab"
+      "figure": "fy4-4/kuvaaja-ab",
+      "mistakes": [
+        {"value": 2.4, "feedback": "Tarkista, että luit kärryn A suoraa ja että vastauksesi on kiihtyvyys eikä voima."},
+        {"value": 1.2, "feedback": "Tarkista, miten ratkaisit massan ja kiihtyvyyden Newtonin toisesta laista. Kirjoita kummankin lauseke symboleilla ennen sijoitusta."}
+      ]
     },
     {
       "id": "fy4-4-L2-10",

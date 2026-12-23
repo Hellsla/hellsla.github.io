@@ -73,10 +73,10 @@
       ]
     },
     {
-      "id": "fy6-1-L1-07",
+      "id": "fy6-1-L1-07", "figure": "fy6-1/task-switch",
       "level": 1,
       "core": true,
-      "text": "Imagine a circuit diagram in which a battery, a switch and a lamp are drawn in one loop. The switch is drawn open, that is, the lever is lifted off the contact. What happens in the circuit?",
+      "text": "In the circuit diagram, a battery, a switch and a lamp are in one loop. The switch is drawn open, that is, the lever is lifted off the contact. What happens in the circuit?",
       "kind": [
         "concept"
       ],
@@ -168,7 +168,7 @@
         },
         {
           "text": "$10^{16}$",
-          "feedback": "This corresponds to a current of $1.0\\,\\text{mA}$: then $Q = 0.0010\\,\\text{C}$ and $N = Q : e = 6.2\\cdot10^{15}$. The current is ten milliamperes, however, $10\\,\\text{mA} = 0.010\\,\\text{A}$, not $0.0010\\,\\text{A}$."
+          "feedback": "If you got $N = 6.2\\cdot10^{16}$, the calculation is right, but the factor $6.2$ is above $3$, so the order of magnitude is $10^{17}$. If you got $6.2\\cdot10^{15}$, you used a current of $1.0\\,\\text{mA}$: the current is $10\\,\\text{mA} = 0.010\\,\\text{A}$."
         },
         {
           "text": "$10^{17}$",
@@ -189,7 +189,12 @@
       "text": "A current of $20\\,\\text{mA}$ passes through the LED indicator of a bicycle rear light, and the light is on for $1.5\\,\\text{h}$. How large a charge passes through the light? Give the answer in coulombs.",
       "answer": 108,
       "unit": "C",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.03, "feedback": "The time went in as hours. An ampere is a coulomb per second: which unit must the time be in?"},
+        {"value": 108000, "feedback": "Look at the unit of the current. Is it amperes or milliamperes?"},
+        {"value": 1.8, "feedback": "The time seems to be in minutes. Which unit must it be in when the current is in amperes?"}
+      ]
     },
     {
       "id": "fy6-1-L2-02",
@@ -214,12 +219,15 @@
       "answer": 11,
       "unit": "C",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24, "feedback": "You used one current value for the whole time. Read from the graph how long each current lasts and work out the parts separately."}
+      ],
       "figure": "fy6-1/virta-kuvaaja"
     },
     {
       "id": "fy6-1-L2-05",
       "level": 2,
-      "text": "The table contains example data: a measurement of the current through the lamp of a worn-out battery as the current fades with time. The current has been measured at intervals of $10\\,\\text{s}$.\n\na) Estimate the charge that has passed through the lamp during $60\\,\\text{s}$ by assuming that the current changes steadily during each $10\\,\\text{s}$ interval. The mean current of an interval is then the average of the currents at the ends of the interval.\n\nb) Calculate the average of the current over the whole $60\\,\\text{s}$.\n\nc) A second ammeter is connected into the wire after the lamp. What does it show at the time $30\\,\\text{s}$, and why?\n\nWrite the result of part a) in the answer box.",
+      "text": "The table contains example data: a measurement of the current through a lamp powered by a worn-out battery as the current fades with time. The current has been measured at intervals of $10\\,\\text{s}$.\n\na) Estimate the charge that has passed through the lamp during $60\\,\\text{s}$ by assuming that the current changes steadily during each $10\\,\\text{s}$ interval. The mean current of an interval is then the average of the currents at the ends of the interval.\n\nb) Calculate the average of the current over the whole $60\\,\\text{s}$.\n\nc) A second ammeter is connected into the wire after the lamp. What does it show at the time $30\\,\\text{s}$, and why?\n\nWrite the result of part a) in the answer box.",
       "kind": [
         "data",
         "reasoning"
@@ -332,6 +340,11 @@
       "answer": 140,
       "unit": "J",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 200, "feedback": "Check the area over the interval where the current falls. Is that region a rectangle?"},
+        {"value": 80, "feedback": "Part of the area under the graph is missing. What happens over the interval where the current falls?"},
+        {"value": 35, "feedback": "You worked out the charge. What does the voltage tell you about the energy per coulomb?"}
+      ],
       "figure": "fy6-1/lataus-kuvaaja"
     }
   ],
@@ -350,7 +363,11 @@
       "text": "A small $9.0\\,\\text{V}$ battery can deliver a charge of $0.50\\,\\text{Ah}$, and an AA battery with a voltage of $1.5\\,\\text{V}$ a charge of $2.5\\,\\text{Ah}$. The AA battery thus delivers a charge five times as large. How many times more energy can the $9.0\\,\\text{V}$ battery still transfer than the AA battery?",
       "answer": 1.2,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2, "feedback": "You compared only the charges. The energy also depends on the voltage at which the charge moves."},
+        {"value": 6, "feedback": "You compared only the voltages. The batteries do not deliver the same charge."}
+      ]
     },
     {
       "id": "fy6-1-L3-03",

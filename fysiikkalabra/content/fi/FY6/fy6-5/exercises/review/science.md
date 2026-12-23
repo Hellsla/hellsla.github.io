@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5dc0b31be3d8ead4
+CONTENT-HASH: 8ead52ac2ddde5bd
 
 ## Blocking
 
 ## Polish
-- content/fi/FY6/fy6-5/exercises/solutions.md:5 — L1-01 still writes $\Sigma I_\text{tulo} = \Sigma I_\text{lähtö}$, but the lesson writes $\sum I_\text{tulevat} = \sum I_\text{lähtevät}$. Use the lesson's subscripts.
-- content/fi/FY6/fy6-5/exercises/solutions.md:184 — no full stop after "$630\,\text{V}\,\Omega$" before "Nimittäjä on".
-- content/fi/FY6/fy6-5/exercises/solutions.md:182 — L3-04 loop rows are the rearranged $U_1 - R_1 I_1 - R_2 I_2 = 0$. The Periaate names $\sum \Delta V = 0$, so the form is correct (C). One opening $\sum \Delta V = 0$ row would match L1-02. (carried over; untouched by this change)
 
 ## Checked
-- Delta: exercises.json, 2 task text(s): each changed line differs from the passed version only by the removed prefix "Esimerkkiaineisto: " (and the capital of the next letter), checked mechanically line by line.
-- No number, unit, symbol, table value, answer, tolerance or solution changed; the previous quantitative checks stand.
-- Data provenance: removing the badge follows the teacher's rule (no provenance badge on example or simulated data); no task now claims a real published source it lacks.
-- `reviews.py hash fy6-5 --exercises` the same at start and end.
+- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
+- New figure task-lamps (L3-03), seen rendered: 12 V source, 20 Ω from the plus terminal to the junction, two 60 Ω lamps in parallel back to the minus terminal, which is marked 0 V. It shows the circuit before a lamp is removed, with no unknown potential or current given away. The render was made before the 12 V label moved 12 units right; that move was checked in the code. Its description says the same.
+- L3-03 recomputed with the junction law: 7,2 V with two lamps, 9,0 V with one, change +1,8 V. The task's hint value 9 is the new potential, as its feedback says.
+- One script recomputed all 18 numeric answers (the values read from the graph and figures taken from answers.py); exercises.json and answers.py agree. L3-04: 0,20, 0,30 and 0,10 A, 3,3 W on both sides.
+- Content hash the same at the start and the end.

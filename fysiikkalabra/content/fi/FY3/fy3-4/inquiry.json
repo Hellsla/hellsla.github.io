@@ -110,11 +110,11 @@
       "justify": true,
       "choices": [
         {
-          "text": "Aino: altaassa, koska siinä on enemmän vettä ja vesi painaa enemmän.",
+          "text": "Bea: altaassa, koska siinä on enemmän vettä ja vesi painaa enemmän.",
           "feedback": "Altaan vesi painaa kokonaisuutena enemmän, mutta paino jakautuu myös tuhat kertaa suuremmalle pohjalle. Paine on voima jaettuna alalla, $p = F/A$. Teoriatiivistelmässä vesipatsaan paino jaetaan sen pohjan alalla; katso, mitä alalle käy."
         },
         {
-          "text": "Bea: paine on sama, koska jokaisen pohjan kohdan yläpuolella on yhtä korkea vesipatsas.",
+          "text": "Aino: paine on sama, koska jokaisen pohjan kohdan yläpuolella on yhtä korkea vesipatsas.",
           "correct": true,
           "feedback": "Juuri näin: paine riippuu siitä, kuinka korkea ja kuinka tiheä nestepatsas kohdan yläpuolella on, ei astian leveydestä. Teoriatiivistelmä johtaa tämän vesipatsaan painosta: pinta-ala supistuu pois."
         },
@@ -275,7 +275,7 @@
       "prompt": "Altaan vesi on $4{,}0\\,\\text{m}$ syvää. Opiskelija laskee hydrostaattisen paineen kohdassa, joka on $1{,}0\\,\\text{m}$ altaan pohjan yläpuolella: $$\\begin{aligned} \\rho g h &= 1000\\,\\text{kg/m}^3 \\\\ &\\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 1{,}0\\,\\text{m} \\\\ &\\approx 9{,}8\\,\\text{kPa} \\end{aligned}$$. Missä on virhe?",
       "choices": [
         {
-          "text": "Syvyys mitataan pinnasta, ei pohjasta: $h = 3{,}0\\,\\text{m}$, joten $\\rho g h \\approx 29\\,\\text{kPa}$.",
+          "text": "Syvyys mitataan pinnasta, ei pohjasta.",
           "correct": true,
           "feedback": "Oikein. Paineen ratkaisee kohdan yläpuolinen vesipatsas, ja sen korkeus on $4{,}0\\,\\text{m} - 1{,}0\\,\\text{m} = 3{,}0\\,\\text{m}$. Siten $$\\begin{aligned} \\rho g h &= 1000\\,\\text{kg/m}^3 \\\\ &\\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 3{,}0\\,\\text{m} \\\\ &\\approx 29\\,\\text{kPa} \\end{aligned}$$."
         },
@@ -286,10 +286,6 @@
         {
           "text": "Tulos pitäisi kertoa pohjan pinta-alalla.",
           "feedback": "Pinta-alalla kertominen antaisi voiman, $F = pA$, ei painetta. Paine $\\rho g h$ ei riipu pinta-alasta. Tarkista, mistä syvyys $h$ mitataan."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Lasku on oikein muodoltaan, mutta $h$ on väärä. Syvyys mitataan nesteen pinnasta alaspäin; $1{,}0\\,\\text{m}$ pohjan yläpuolella oleva kohta on $3{,}0\\,\\text{m}$:n syvyydessä."
         }
       ],
       "optional": true

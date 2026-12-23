@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7c93a5461c9c4696
+CONTENT-HASH: 0963780501bd2a18
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- solutions.md inelastic hockey Formula — a capital "The" still follows a semicolon; use a full stop.
-- "changed into other forms" could say "internal energy" (course rule); the text is correct as a step.
+- exercises.json fy4-10-L3-06, mistake 0.018 — the value is the correct energy after the collision, but the feedback opens with 'check the speed after the collision'; replace the first sentence with: 'This is the kinetic energy after the collision.'
 
 ## Checked
-- Round 3, delta (work queue 8g): Formula's last step now reads "so $\Delta E$ equals $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1+m_2)v'^2$", splitting a long inline line with "equals".
-- The formula itself is unchanged and correct; Substitution still gives $v'=3.19\,\text{m/s}$, $\Delta E=717.2\,\text{J}$.
-- No task, answer or tolerance changed. Captures not opened: text-only change.
+- Delta review: L2-05 classification now reads elastic / inelastic / perfectly inelastic, consistent with the glossary and with the solution's 'inelastic but not perfectly inelastic' for run 3.
+- L3-06 new mistake values recomputed: 0.054 (energy before), 0.018 (energy after), 0.048 (mass of B omitted), 0.024 (speed difference); none equals the accepted 0.036 J.
+- No answer disclosed by any mistake feedback.

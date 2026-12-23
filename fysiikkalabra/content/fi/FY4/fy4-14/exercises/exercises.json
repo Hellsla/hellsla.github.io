@@ -163,9 +163,9 @@
     {
       "id": "fy4-14-L2-01",
       "level": 2,
-      "text": "Sulkapallo, jonka massa on $5{,}10\\,\\text{g}$, putoaa rajanopeudella. Kuinka suuri on ilmanvastus?",
-      "answer": 0.050031,
-      "unit": "N",
+      "text": "Sulkapallo, jonka massa on $5{,}10\\,\\text{g}$, putoaa. Eräällä hetkellä ilmanvastus on $60{,}0\\,\\%$ pallon painosta. Kuinka suuri on pallon kiihtyvyys tällä hetkellä?",
+      "answer": 3.92,
+      "unit": "m/s²",
       "tolerance": 0.02,
       "fbd": "equations"
     },
@@ -375,7 +375,12 @@
       "unit": "N",
       "tolerance": 0.05,
       "figure": "fy4-14/hyppy-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 735.8, "feedback": "Laskit painon. Hyppääjän nopeus kasvaa vielä, joten voimat eivät ole tasapainossa."},
+        {"value": 112.5, "feedback": "Tämä on kokonaisvoima. Mitä kaksi voimaa siihen kuuluu, ja kumpi niistä on ilmanvastus?"},
+        {"value": 848.2, "feedback": "Tarkista voimien suunnat: ilmanvastus vastustaa liikettä, joten se osoittaa ylöspäin."}
+      ]
     }
   ],
   "level3": [
@@ -405,7 +410,13 @@
       "unit": "N",
       "tolerance": 0.05,
       "figure": "fy4-14/ex-tangentti",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.472, "feedback": "Laskit painon. Pallon nopeus muuttuu, joten ilmanvastus ei vielä ole painon suuruinen."},
+        {"value": 0.975, "feedback": "Tämä on kokonaisvoima. Kokonaisvoimaan kuuluu paino ja ilmanvastus: ratkaise ilmanvastus."},
+        {"value": 2.447, "feedback": "Tarkista voimien suunnat: ilmanvastus vastustaa liikettä."},
+        {"value": 0.3465, "feedback": "Kulmakertoimessa tarvitaan nopeuden muutos. Tangentti ei ala nollanopeudesta."}
+      ]
     },
     {
       "id": "fy4-14-L3-04",

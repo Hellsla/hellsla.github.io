@@ -8,7 +8,7 @@
 **Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $P = 13{,}5\,\text{V} \cdot 12{,}0\,\text{A} = 162\,\text{W}$, $I_1 = \dfrac{12{,}0\,\text{A}}{10} = 1{,}20\,\text{A}$ ja $R_1 = \dfrac{13{,}5\,\text{V}}{1{,}20\,\text{A}} = 11{,}25\,\Omega$
 **Vastaus:** Lämmittimen teho on $P \approx 162\,\text{W}$, ja yhden raidan resistanssi on $R_1 \approx 11{,}3\,\Omega$. Tarkkuus on kolme merkitsevää numeroa kuten jännitteessä ja virrassa.
-**Järkevyys:** Koko lämmittimen resistanssi on $\tfrac{11{,}25\,\Omega}{10} = 1{,}125\,\Omega$, ja $\tfrac{13{,}5\,\text{V}}{1{,}125\,\Omega} = 12{,}0\,\text{A}$, kuten mitattiin. Muutaman sadan watin teho riittää sulattamaan ohuen huurteen lasista muutamassa minuutissa.
+**Järkevyys:** Koko lämmittimen resistanssi on $\tfrac{11{,}25\,\Omega}{10} = 1{,}125\,\Omega$, ja $\tfrac{13{,}5\,\text{V}}{1{,}125\,\Omega} = 12{,}0\,\text{A}$, kuten mitattiin. Runsaan sadan watin teho riittää sulattamaan ohuen huurteen lasista muutamassa minuutissa.
 
 ### b)
 **Annettu:** raidan resistanssi $R_1 = 11{,}25\,\Omega$ (a-kohta), pituus $l = 1{,}10\,\text{m}$, leveys $b = 3{,}0\,\text{mm}$, resistiivisyys $\rho = 3{,}0 \cdot 10^{-7}\,\Omega\cdot\text{m}$

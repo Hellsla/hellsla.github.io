@@ -15,7 +15,10 @@
       "text": "The resistance of a resistor is $47\\,\\Omega$, and a current of $0.20\\,\\text{A}$ flows through it. How large a power is transformed into internal energy in the resistor?",
       "answer": 1.88,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.4, "feedback": "The current is squared in the power formula. Check that you included the square. What unit would your result have without it?"}
+      ]
     },
     {
       "id": "fy6-6-L1-03",
@@ -23,7 +26,10 @@
       "text": "The heating resistor of an electric kettle has a resistance of $26.5\\,\\Omega$, and the kettle is connected to the $230\\,\\text{V}$ mains voltage. How large is the power of the kettle? Give the answer in kilowatts.",
       "answer": 1.996,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8.679, "feedback": "The voltage is squared in the power formula. Did you include the square?"}
+      ]
     },
     {
       "id": "fy6-6-L1-04",
@@ -40,7 +46,10 @@
       "figure": "fy6-6/ex-pi",
       "answer": 5.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10, "feedback": "The power depends on the square of the current. Try two points of the graph: does your calculation give the same resistance?"}
+      ]
     },
     {
       "id": "fy6-6-L1-06",
@@ -93,7 +102,10 @@
       ],
       "answer": 7.2,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.4, "feedback": "The voltage triples. Does the power grow in the same ratio when the current changes too?"}
+      ]
     }
   ],
   "level2": [
@@ -112,15 +124,23 @@
       "text": "The resistors $R_1 = 10\\,\\Omega$ and $R_2 = 20\\,\\Omega$ are connected in series to a $12\\,\\text{V}$ voltage source. The resistances of the source and the wires are ignored. How large is the power of the resistor $R_2$?",
       "answer": 3.2,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.2, "feedback": "You used the whole source voltage for one part. How much of the voltage is across that part?"},
+        {"value": 1.6, "feedback": "This is the power of the other component. Which one was asked for?"},
+        {"value": 4.8, "feedback": "This is the power of the whole circuit. The question asks for the power of one part."}
+      ]
     },
     {
       "id": "fy6-6-L2-03",
       "level": 2,
       "text": "The resistance of a resistor is $1.0\\,\\text{k}\\Omega$, and the manufacturer gives its maximum permitted power as $0.25\\,\\text{W}$. What is the largest voltage that may be across the resistor?",
-      "answer": 15.8,
+      "answer": 15.4,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 250, "feedback": "You solved for the square of the quantity. Which operation is still needed?"}
+      ]
     },
     {
       "id": "fy6-6-L2-04",
@@ -128,7 +148,10 @@
       "text": "An immersion heater has a power of $200\\,\\text{W}$. It heats $0.80\\,\\text{kg}$ of water, initially at a temperature of $20\\,{}^\\circ\\text{C}$, for $5.0\\,\\text{min}$. Assume that all the electrical energy heats the water and that no water evaporates. The specific heat capacity of water is $4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$. By how much does the temperature of the water rise?",
       "answer": 17.9,
       "unit": "K",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2983, "feedback": "The time seems to be in minutes. Which unit must it be in when the current is in amperes or the power in watts?"}
+      ]
     },
     {
       "id": "fy6-6-L2-05",
@@ -299,7 +322,11 @@
       "figure": "fy6-6/ex-pt",
       "answer": 780,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13, "feedback": "The time went in as minutes. A joule is a watt-second."},
+        {"value": 1200, "feedback": "You used the time readings on the axis as the durations of the stages. How long does each stage last?"}
+      ]
     }
   ],
   "level3": [
@@ -309,7 +336,12 @@
       "text": "Two light bulbs marked $230\\,\\text{V}$, $40\\,\\text{W}$ and $230\\,\\text{V}$, $100\\,\\text{W}$ are connected in series to the $230\\,\\text{V}$ mains voltage. Assume that the resistances of the bulbs stay the same as at the rated voltage. How large is the power of the $40\\,\\text{W}$ bulb in this connection?",
       "answer": 20.4,
       "unit": "W",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 40, "feedback": "The rated power applies at the rated voltage. Does the lamp get the whole mains voltage here?"},
+        {"value": 8.163, "feedback": "This is the power of the other component. Which one was asked for?"},
+        {"value": 28.57, "feedback": "This is the power of the whole circuit. The question asks for the power of one part."}
+      ]
     },
     {
       "id": "fy6-6-L3-02",
@@ -317,7 +349,10 @@
       "text": "A string of Christmas tree lights has $20$ identical bulbs in series, and the string is connected to the $230\\,\\text{V}$ mains voltage. The power of the whole string is $9.2\\,\\text{W}$. How large is the resistance of one bulb when the string is lit?",
       "answer": 287.5,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5750, "feedback": "This is the resistance of the whole circuit. The question asks for the resistance of one part."}
+      ]
     },
     {
       "id": "fy6-6-L3-03",
@@ -325,7 +360,10 @@
       "text": "Two resistors are connected in parallel to a $12\\,\\text{V}$ voltage source. The resistances of the source and the wires are ignored. The resistance of one resistor is $6.0\\,\\Omega$, and the total power of the resistors is $36\\,\\text{W}$. How large is the resistance of the other resistor?",
       "answer": 12.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "This is the resistance of the whole circuit. The question asks for the resistance of one part."}
+      ]
     },
     {
       "id": "fy6-6-L3-04",

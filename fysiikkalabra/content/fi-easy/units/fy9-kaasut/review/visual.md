@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 83aea44594ca9914
+CONTENT-HASH: 347cedd59aa765a8
 
 Delta review (23.12.2026) of the s5 b model answer, warm air: the last relation is now two inline formulas, breaking before ≈; the rest not re-judged.
 

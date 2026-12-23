@@ -255,17 +255,13 @@
           "feedback": "Muunnos ei muuta tulosta. Kun jokaiseen lämpötilaan lisätään 273,15, sama lisäys siirtyy suoraan tulokseen. Tulos on taas $6{,}6\\,{}^\\circ\\text{C}$. Virhe on yhtälön ratkaisemisessa."
         },
         {
-          "text": "Hän siirsi $T$:n termit samalle puolelle vaihtamatta etumerkkejä oikein. Oikea ratkaisu on $$\\begin{aligned} T &= \\dfrac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2} \\\\ &\\approx 30{,}0\\,{}^\\circ\\text{C} \\end{aligned}$$.",
+          "text": "Hän siirsi $T$:n termit samalle puolelle vaihtamatta etumerkkejä oikein.",
           "correct": true,
-          "feedback": "Oikein. Kun sulut kerrotaan auki, saadaan $$\\begin{aligned} &c_1 m_1 T_1 + c_2 m_2 T_2 \\\\ &= (c_1 m_1 + c_2 m_2)T \\end{aligned}$$. Molemmat termit ovat plusmerkkisiä. Tuloksen olisi voinut huomata vääräksi jo ilman algebraa: $6{,}6\\,{}^\\circ\\text{C}$ on alle kummankin alkulämpötilan. Eristetyssä astiassa mikään ei voi jäähtyä kylmemmäksi kuin kylmin osa oli alussa."
+          "feedback": "Oikein. Kun sulut kerrotaan auki, saadaan $$\\begin{aligned} &c_1 m_1 T_1 + c_2 m_2 T_2 \\\\ &= (c_1 m_1 + c_2 m_2)T \\end{aligned}$$. Molemmat termit ovat plusmerkkisiä. Tuloksen olisi voinut huomata vääräksi jo ilman algebraa: $6{,}6\\,{}^\\circ\\text{C}$ on alle kummankin alkulämpötilan. Eristetyssä astiassa mikään ei voi jäähtyä kylmemmäksi kuin kylmin osa oli alussa. Oikea ratkaisu on $$\\begin{aligned} T &= \\dfrac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2} \\\\ &\\approx 30{,}0\\,{}^\\circ\\text{C} \\end{aligned}$$."
         },
         {
           "text": "Lämpömäärien yhtälö on kirjoitettu väärin: oikealla pitäisi olla $(T_2 - T)$.",
           "feedback": "Alkuperäinen yhtälö on oikein. Kylmä vesi lämpenee, joten sen vastaanottama lämpömäärä on $c_2 m_2 (T - T_2)$. Se on positiivinen, kuten vasen puolikin. Virhe syntyy vasta yhtälöä ratkaistaessa."
-        },
-        {
-          "text": "Laskussa ei ole virhettä; vesi jäähtyy, koska alumiinin lämpökapasiteetti on pieni.",
-          "feedback": "Vesi on kylmempi osapuoli, joten se voi vain lämmetä. Loppulämpötilan on oltava alkulämpötilojen $20\\,{}^\\circ\\text{C}$ ja $100\\,{}^\\circ\\text{C}$ välissä; $6{,}6\\,{}^\\circ\\text{C}$ on mahdoton tulos."
         }
       ],
       "optional": true
@@ -301,7 +297,7 @@
       "id": "harjoitukset",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Harjoittele kolmella tasolla. Tason 1 tehtävissä käytetään kaavaa $Q = cm\\Delta T$ suoraan. Tason 2 tehtävissä ratkaistaan tasapainolämpötila tai muu suure. Taso 3 vaatii päättelyä."
+      "text": "Harjoittele kolmella tasolla. Tason 1 tehtävissä käytetään kaavaa $Q = cm\\Delta T$ suoraan. Tason 2 tehtävissä ratkaistaan tasapainolämpötila tai muu suure. Taso 3 vaatii päättelyä. Käytä näitä arvoja, jos tehtävä ei anna muita: ominaislämpökapasiteetit yksikössä $\\text{J/(kg}\\cdot\\text{K)}$: vesi $4190$, jää $2100$, alumiini $900$, hiekka $800$, rauta ja valurauta $450$, kupari $385$."
     },
     {
       "id": "tarkistus-1",

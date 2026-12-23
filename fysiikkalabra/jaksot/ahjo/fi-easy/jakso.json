@@ -682,7 +682,7 @@
             "challenge": "Muuta lukemat jännitteeksi. Kerää mittaussarja. Piirrä kuvaaja yksiköiden kanssa."
           },
           "output": "Anturin lukemat näkyvät sarjaplotterissa. Oma laite, joka reagoi anturiin.",
-          "output_plus": "Kalibroitu mittaussarja ja kuvaaja yksiköineen.",
+          "output_plus": "Kalibroitu mittaussarja ja kuvaaja yksikköineen.",
           "guides": [
             "ahjo-sarjaplotteri",
             "fy6-4",
@@ -3745,7 +3745,7 @@
         "paperi ja kynät tai taulukkolaskentaohjelma"
       ],
       "levels": {
-        "try": "Kokoa luokan paristomittaukset yhteen taulukkoon yksiköineen.",
+        "try": "Kokoa luokan paristomittaukset yhteen taulukkoon yksikköineen.",
         "modify": "Tee tuloksista juliste, jossa kuva kertoo tuloksen ilman pitkää tekstiä.",
         "challenge": "Laske keskiarvo ja vaihteluväli ja merkitse ne julisteeseen."
       }

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7ac25460a754c064
+CONTENT-HASH: 574c3b0fd8089813
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Formula blocks — the aligned blocks are numerous and vertically tall on a phone; acceptable, no change needed.
 
 ## Checked
-- Delta (Formula steps rewritten as aligned display blocks; round 1, lang en). Opened full-size captures in the lesson folder review/shots (current for this hash): fy7-6-open-exercises-L2-1280-6. Equals signs align in one column, fractions and subscripts readable, cards contain the blocks, no clipping, overflow or red KaTeX; Conversions and Substitution blocks keep their layout. No figure captures apply. Unopened captures show the same component with other formulas.
+- Delta: open-exercises-L2-1280-4 (6-12 Reasonableness), L2-1280-5 (6-13 Formula), L2-1280-8 (6-15), L3-1280-6 (6-21 Formula), L3-1280-8 (6-22 Principle).
+- Lower-case "avg" and "sum" render upright and aligned at the equals signs; the new sentences are fluent; nothing clipped.
+- The new common-mistake feedbacks appear only after a wrong answer and are in no capture; their wording was judged from the diff and is clear.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

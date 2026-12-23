@@ -245,8 +245,8 @@ l_0 &= \dfrac{\Delta l}{\alpha \Delta T}
 $$
 **Muunnokset:** $\Delta T = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, sama kelvineinä. Pituuden muutos $10\,\text{mm} = 0{,}010\,\text{m}$, jotta $l_0$ tulee metreinä.
 **Sijoitus:** a) $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1{,}00\,\text{m} \cdot 80\,\text{K} = 0{,}00096\,\text{m} = 0{,}96\,\text{mm}$. c) Vaadittu muutos on $\Delta l = \dfrac{0{,}5\,\text{mm}}{0{,}050} = 10\,\text{mm} = 0{,}010\,\text{m}$, joten
-$l_0 = \dfrac{0{,}010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10{,}4\,\text{m}$
-**Vastaus:** c) $l_0 \approx 10{,}4\,\text{m}$, kolme merkitsevää numeroa laskettuna. Lukematarkkuus $0{,}5\,\text{mm}$ on yhden numeron arvo, joten käytännössä pituus on noin $10\,\text{m}$.
+$l_0 = \dfrac{0{,}010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10{,}42\,\text{m}$
+**Vastaus:** c) Putken pitää olla vähintään $10{,}5\,\text{m}$ pitkä. Laskettu alaraja on $10{,}42\,\text{m}$. Se pyöristetään ylöspäin.
 
 Mallivastaus b): kohdan a) muutos $0{,}96\,\text{mm}$ on vain noin kaksi kertaa mittanauhan lukematarkkuus $0{,}5\,\text{mm}$. Mittausepävarmuus voisi olla yli puolet tuloksesta ($52\,\%$), eikä kerrointa $\alpha$ saataisi luotettavasti.
 
@@ -272,7 +272,7 @@ Tässä $g_\text{raja}$ on talven suurin sallittu rako.
 **Sijoitus:** a)
 $g_\text{min} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 44\,\text{K} = 0{,}0132\,\text{m} = 13{,}2\,\text{mm}$
 b) Talven muutos on $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25{,}0\,\text{m} \cdot 40\,\text{K} = 0{,}0120\,\text{m} = 12{,}0\,\text{mm}$, joten $g_\text{max} = 30\,\text{mm} - 12{,}0\,\text{mm} = 18\,\text{mm}$.
-**Vastaus:** a) $g_\text{min} = 13{,}2\,\text{mm}$ (alaraja pyöristetään ylöspäin: vähintään $14\,\text{mm}$), ja b) $g_\text{max} = 18\,\text{mm}$. Kerroin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on kahden numeron arvo, joten tulokset kelpaavat kahden numeron tarkkuudella; alaraja pyöristetään kuitenkin aina ylöspäin.
+**Vastaus:** a) $g_\text{min} = 13{,}2\,\text{mm}$. Kokonaisina millimetreinä raon on oltava vähintään $14\,\text{mm}$. b) $g_\text{max} = 18\,\text{mm}$. Kerroin $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ on kahden numeron arvo, joten tulokset kelpaavat kahden numeron tarkkuudella; alaraja pyöristetään kuitenkin aina ylöspäin.
 
 Mallivastaus c): rako $15\,\text{mm}$ on välillä $13{,}2\,\text{mm} \ldots 18\,\text{mm}$, joten se kelpaa asennettaessa lämpötilassa $8\,{}^\circ\text{C}$. Kesällä rakoa jää $15\,\text{mm} - 13{,}2\,\text{mm} = 1{,}8\,\text{mm}$. Talvella rako on $$\begin{aligned} &15\,\text{mm} + 12{,}0\,\text{mm} \\ &= 27\,\text{mm} \\ &< 30\,\text{mm} \end{aligned}$$.
 
@@ -298,7 +298,7 @@ $$
 **Muunnokset:** $V_0 = 1{,}00\,\text{cm}^3 = 1000\,\text{mm}^3$, jotta tilavuudet ja kapillaarin ala ovat samassa yksikössä. Lisäksi $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. Kapillaarin ala on $A = \pi \cdot (0{,}30\,\text{mm})^2 = 0{,}283\,\text{mm}^2$.
 **Sijoitus:** $$\begin{aligned} \Delta V_\text{etanoli} &= 1{,}1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 22{,}0\,\text{mm}^3 \end{aligned}$$ ja $$\begin{aligned} \Delta V_\text{pallo} &= 3 \cdot 9{,}0 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 0{,}54\,\text{mm}^3 \end{aligned}$$. Siis
 $h = \dfrac{22{,}0\,\text{mm}^3 - 0{,}54\,\text{mm}^3}{0{,}283\,\text{mm}^2} = 75{,}9\,\text{mm}$
-**Vastaus:** a) $h \approx 75{,}9\,\text{mm}$, kolme merkitsevää numeroa laskettuna. Kertoimet $1{,}1 \cdot 10^{-3}$ ja $9{,}0 \cdot 10^{-6}$ ovat 2–3 numeron arvoja, joten käytännössä nousu on noin $76\,\text{mm}$.
+**Vastaus:** a) $h \approx 75{,}9\,\text{mm}$, kolme merkitsevää numeroa laskettuna. Kertoimet $1{,}1 \cdot 10^{-3}$ ja $9{,}0 \cdot 10^{-6}$ ovat kahden numeron arvoja, joten käytännössä nousu on noin $76\,\text{mm}$.
 
 Mallivastaus b): ilman pallon laajenemista nousu olisi $\dfrac{22{,}0\,\text{mm}^3}{0{,}283\,\text{mm}^2} = 77{,}8\,\text{mm}$. Se on $\dfrac{77{,}8\,\text{mm} - 75{,}9\,\text{mm}}{75{,}9\,\text{mm}} = 2{,}5\,\%$ suurempi. Pallon laajeneminen on siis pieni mutta ei mitätön korjaus.
 

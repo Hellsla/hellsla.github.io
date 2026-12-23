@@ -8,7 +8,7 @@
 **Conversions:** The quantities are in base units, so no conversions are needed.
 **Substitution:** $P = 13.5\,\text{V} \cdot 12.0\,\text{A} = 162\,\text{W}$, $I_1 = \dfrac{12.0\,\text{A}}{10} = 1.20\,\text{A}$ and $R_1 = \dfrac{13.5\,\text{V}}{1.20\,\text{A}} = 11.25\,\Omega$
 **Answer:** The power of the heater is $P \approx 162\,\text{W}$ and the resistance of one strip $R_1 \approx 11.3\,\Omega$, three significant figures like the voltage and the current.
-**Reasonableness:** The resistance of the whole heater is $\tfrac{11.25\,\Omega}{10} = 1.125\,\Omega$, and $\tfrac{13.5\,\text{V}}{1.125\,\Omega} = 12.0\,\text{A}$, as measured. A power of a few hundred watts is enough to melt thin frost off the glass in a few minutes.
+**Reasonableness:** The resistance of the whole heater is $\tfrac{11.25\,\Omega}{10} = 1.125\,\Omega$, and $\tfrac{13.5\,\text{V}}{1.125\,\Omega} = 12.0\,\text{A}$, as measured. A power of somewhat over a hundred watts is enough to melt thin frost off the glass in a few minutes.
 
 ### b)
 **Given:** resistance of a strip $R_1 = 11.25\,\Omega$ (part a), length $l = 1.10\,\text{m}$, width $b = 3.0\,\text{mm}$, resistivity $\rho = 3.0 \cdot 10^{-7}\,\Omega\cdot\text{m}$

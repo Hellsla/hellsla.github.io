@@ -94,7 +94,7 @@
         },
         {
           "text": "About four orders of magnitude.",
-          "feedback": "In the values of the model the difference is eight orders of magnitude: the orbit of Neptune is of the order $10^{13}\\,\\text{m}$ and the Milky Way $10^{21}\\,\\text{m}$. Four orders of magnitude is only the order of the distance between the orbit of Neptune and the nearest star, and the Milky Way is much larger still."
+          "feedback": "In the values of the model the difference is eight orders of magnitude: the orbit of Neptune is of the order $10^{13}\\,\\text{m}$ and the Milky Way $10^{21}\\,\\text{m}$. Four orders of magnitude is only about the difference between the size of Neptune's orbit and the distance to the nearest star, and the Milky Way is much larger still."
         },
         {
           "text": "About eight orders of magnitude.",
@@ -126,6 +126,7 @@
         "L": -9
       },
       "names": {
+        "L": "order of magnitude of the view width",
         "kohdeNimi": "object"
       },
       "locked": [],
@@ -154,6 +155,10 @@
             "feedback": "This is the ratio of the sizes, that is, how many times larger the atom is. What was asked is the number of steps of powers of ten, that is, the difference of the exponents."
           },
           {
+            "value": 100000,
+            "feedback": "This is the ratio of the sizes, that is, how many times larger the atom is. What was asked is the number of steps of powers of ten, that is, the difference of the exponents."
+          },
+          {
             "value": -5,
             "feedback": "The magnitude is right but the sign is not. The atom is larger than its nucleus, so the difference is calculated as the smaller subtracted from the larger: $-10 - (-15) = 5$."
           },
@@ -175,6 +180,7 @@
         "L": 7.7
       },
       "names": {
+        "L": "order of magnitude of the view width",
         "kohdeNimi": "object"
       },
       "locked": [],
@@ -220,6 +226,7 @@
         "L": 27.5
       },
       "names": {
+        "L": "order of magnitude of the view width",
         "kohdeNimi": "object"
       },
       "locked": [],
@@ -271,7 +278,7 @@
             "feedback": "No tape measure is this small, and a proton is not larger than the wavelength of light, so it cannot be seen with a magnifying glass. The size is inferred indirectly from experiments."
           },
           {
-            "text": "In experiments, particles have been fired at protons and the way they scatter has been measured. From a model one calculates what size the proton must be for the scattering to look like this.",
+            "text": "Particles are fired at protons, and the size of the proton is inferred from the scattering with the help of a model.",
             "feedback": "Correct. The size is the combined result of measurements and a model: the measurement tells how the particles are deflected, and the model tells what the deflection means for the size. That is why refining the model can change the estimate of the proton's size inferred from the measurements.",
             "correct": true
           },
@@ -416,12 +423,12 @@
       "stage": "sovella",
       "type": "numeric",
       "title": "Optional: measuring the size of Earth",
-      "prompt": "Two surveyors stand on the same north–south line at a distance of $8.0\\cdot10^{2}\\,\\text{km}$ from each other. At midday the Sun is directly overhead for one, but a vertical stick of the other surveyor casts a shadow showing that the Sun's ray is at an angle of $7.2^\\circ$ to the stick. The Sun is so far away that its rays are parallel, so the angle $7.2^\\circ$ is also the arc angle between the surveyors as seen from the centre of Earth. Earth is a sphere. What is the diameter of Earth? Answer in kilometres.",
+      "prompt": "Two surveyors stand on the same north–south line at a distance of $8.0\\cdot10^{2}\\,\\text{km}$ from each other. At midday the Sun is directly overhead for one, but a vertical stick of the other surveyor casts a shadow showing that the Sun's ray is at an angle of $7.2^\\circ$ to the stick. The Sun is so far away that its rays are parallel, so the angle $7.2^\\circ$ is also the central angle between the surveyors, as seen from the centre of Earth. Earth is a sphere. What is the diameter of Earth? Answer in kilometres.",
       "answer": 12732,
       "unit": "km",
       "tolerance": 0.03,
       "hints": [
-        "Around the whole globe the arc angle is $360^\\circ$. How many times does the angle $7.2^\\circ$ fit in it?",
+        "Around the whole globe the central angle is $360^\\circ$. How many times does the angle $7.2^\\circ$ fit in it?",
         "The circumference is $C = \\dfrac{360^\\circ}{7.2^\\circ}\\cdot s$, where $s$ is the distance between the surveyors. The diameter is found from the circumference of a circle $C = \\pi d$.",
         "$\\dfrac{360^\\circ}{7.2^\\circ} = 50$, so $C = 50\\cdot8.0\\cdot10^{2}\\,\\text{km}$. Then $d = \\dfrac{C}{\\pi}$."
       ],
@@ -439,7 +446,7 @@
           "feedback": "This is the length of one degree on the surface of Earth, $\\dfrac{800\\,\\text{km}}{7.2}$. The whole circumference has 360 degrees, and the diameter is found only from the circumference."
         }
       ],
-      "solution": "**Given:** the distance between the surveyors $s = 8.0\\cdot10^{2}\\,\\text{km}$ and the arc angle $\\alpha = 7.2^\\circ$; Earth is a sphere\n\n**Find:** the diameter of Earth $d$ in kilometres\n\n**Principle:** The distance between the surveyors is the same fraction of the circumference as the angle $7.2^\\circ$ is of the whole turn $360^\\circ$. The diameter is found from the circumference, because the circumference of a circle is $\\pi$ times the diameter.\n\n**Formula:** $\\dfrac{s}{C} = \\dfrac{\\alpha}{360^\\circ}$, so $C = \\dfrac{360^\\circ}{\\alpha}\\,s$, and $C = \\pi d$, so $d = \\dfrac{C}{\\pi} = \\dfrac{360^\\circ\\,s}{\\pi\\,\\alpha}$\n\n**Conversions:** Not needed: the distance is already in kilometres and the angles are in the same unit (degrees), so the angle units cancel.\n\n**Substitution:** $d = \\dfrac{360^\\circ\\cdot8.0\\cdot10^{2}\\,\\text{km}}{\\pi\\cdot7.2^\\circ} = \\dfrac{4.0\\cdot10^{4}\\,\\text{km}}{\\pi} = 1.27\\cdot10^{4}\\,\\text{km}$\n\n**Answer:** $1.3\\cdot10^{4}\\,\\text{km}$, that is, about $13\\,000\\,\\text{km}$, two significant figures like the given measurements ($12\\,700$ also fits in the field).\n\n**Reasonableness:** The known diameter of Earth is $$\\begin{aligned} &1.27\\cdot10^{7}\\,\\text{m} \\\\ &= 1.27\\cdot10^{4}\\,\\text{km} \\end{aligned}$$, and the result agrees. The circumference $4.0\\cdot10^{4}\\,\\text{km}$ is of the order $10^{4}\\,\\text{km}$, which corresponds to the size of the globe.",
+      "solution": "**Given:** the distance between the surveyors $s = 8.0\\cdot10^{2}\\,\\text{km}$ and the central angle $\\alpha = 7.2^\\circ$; Earth is a sphere\n\n**Find:** the diameter of Earth $d$ in kilometres\n\n**Principle:** The distance between the surveyors is the same fraction of the circumference as the angle $7.2^\\circ$ is of the whole turn $360^\\circ$. The diameter is found from the circumference, because the circumference of a circle is $\\pi$ times the diameter.\n\n**Formula:** $\\dfrac{s}{C} = \\dfrac{\\alpha}{360^\\circ}$, so $C = \\dfrac{360^\\circ}{\\alpha}\\,s$, and $C = \\pi d$, so $d = \\dfrac{C}{\\pi} = \\dfrac{360^\\circ\\,s}{\\pi\\,\\alpha}$\n\n**Conversions:** Not needed: the distance is already in kilometres and the angles are in the same unit (degrees), so the angle units cancel.\n\n**Substitution:** $d = \\dfrac{360^\\circ\\cdot8.0\\cdot10^{2}\\,\\text{km}}{\\pi\\cdot7.2^\\circ} = \\dfrac{4.0\\cdot10^{4}\\,\\text{km}}{\\pi} = 1.27\\cdot10^{4}\\,\\text{km}$\n\n**Answer:** $1.3\\cdot10^{4}\\,\\text{km}$, that is, about $13\\,000\\,\\text{km}$, two significant figures like the given measurements ($12\\,700$ is also accepted in the answer box).\n\n**Reasonableness:** The known diameter of Earth is $$\\begin{aligned} &1.27\\cdot10^{7}\\,\\text{m} \\\\ &= 1.27\\cdot10^{4}\\,\\text{km} \\end{aligned}$$, and the result agrees. The circumference $4.0\\cdot10^{4}\\,\\text{km}$ is of the order $10^{4}\\,\\text{km}$, which corresponds to the size of the globe.",
       "optional": true
     },
     {
@@ -491,11 +498,11 @@
           "correct": true
         },
         {
-          "text": "About $10^{11}$ times larger",
+          "text": "About $10^{11}$, that is, a hundred billion times larger",
           "feedback": "You added the exponents: $3+8 = 11$. The ratio of sizes is a division, and when powers of ten are divided, the exponents are subtracted: $10^{8}/10^{3} = 10^{8-3}$."
         },
         {
-          "text": "About $8/3 \\approx 2.7$ times larger",
+          "text": "About $8/3 \\approx 2.7$, that is, almost three times larger",
           "feedback": "You divided the exponents by each other. The size is a power of ten, not an exponent: the ratio is $10^{8}/10^{3}$, and it is the difference of the exponents in the superscript, $10^{8-3} = 10^{5}$."
         }
       ]
@@ -538,7 +545,7 @@
         "I justify by calculation that the Milky Way ($10^{21}\\,\\text{m}$) and an atom ($10^{-10}\\,\\text{m}$) differ by about 31 orders of magnitude, so both cannot fit in the picture.",
         "I say that the simulation is a model that shows one scale at a time and whose sizes are rounded."
       ],
-      "model": "The difference of orders of magnitude tells how many steps of powers of ten the sizes of the objects are apart, and each step is a tenfold size. If the difference is five, the larger object is about $10^{5}$, that is, a hundred thousand times larger. The Milky Way is of the order $10^{21}\\,\\text{m}$ and a hydrogen atom $10^{-10}\\,\\text{m}$, so the difference is $21 - (-10) = 31$ orders of magnitude. If the Milky Way fills the picture, the size of the atom would be a fraction of a pixel, and the other way round. That is why the simulation is a model that draws the objects in the right proportions of size for only one scale at a time. The sizes of the model are rounded values, and their accuracy varies.",
+      "model": "The difference of orders of magnitude tells how many steps of powers of ten the sizes of the objects are apart, and each step is a tenfold size. If the difference is five, the larger object is about $10^{5}$, that is, a hundred thousand times larger. The Milky Way is of the order $10^{21}\\,\\text{m}$ and a hydrogen atom $10^{-10}\\,\\text{m}$, so the difference is $21 - (-10) = 31$ orders of magnitude. If the Milky Way filled the picture, the atom would be a fraction of a pixel in size, and the other way round. That is why the simulation is a model that draws the objects in the right proportions of size for only one scale at a time. The sizes of the model are rounded values, and their accuracy varies.",
       "optional": true
     },
     {

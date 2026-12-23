@@ -358,7 +358,7 @@ Many people think that the colours of a soap bubble arise in the same way as the
 - A reflected wave is inverted, that is, it gets a half-wavelength shift, when the light is reflected at a material of higher refractive index.
 - A soap film in air has one shift: constructive $2nd = (k + \tfrac{1}{2})\lambda$, destructive $2nd = k\lambda$. In reflected light a very thin film therefore looks almost black.
 - In white light a film looks colourful because some wavelengths cancel, and the colour changes with the thickness of the film.
-- An anti-reflection coating has two shifts, and the thinnest destructive coating is $d = \lambda : (4n)$, for example $99.6\,\text{nm}$ for $\text{MgF}_2$ at a wavelength of $550\,\text{nm}$.
+- An anti-reflection coating has two shifts, and the thinnest coating giving destructive interference is $d = \lambda : (4n)$, for example $99.6\,\text{nm}$ for $\text{MgF}_2$ at a wavelength of $550\,\text{nm}$.
 
 <svg data-fig="scene" viewBox="0 0 600 360" role="img" aria-label="Illustration: after rain there is a puddle on the asphalt, with a thin film of oil on its surface. The film shows winding rings of blue, green, yellow and magenta, because the film is thicker in the middle than at the edges. The colours are calculated for an oil film on water." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-14-scene.webp" x="0" y="0" width="600" height="360" preserveAspectRatio="none"/>

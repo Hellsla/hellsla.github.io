@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7cbc01dd977a99b2
+CONTENT-HASH: 1fa0fb8f85348550
 
 ## Blocking
 - none
 
 ## Polish
-- content/fi/FY7/fy7-14/exercises/exercises.json:45 — fy7-14-L1-06: the option drawings show oblique rays while the text says the light comes perpendicularly, and a student may not see that the rays are tilted only to keep them apart — add to the question's first sentence "(kuvissa säteet on piirretty vinoiksi, jotta ne erottuvat)", or leave as is if the lesson's figures use the same convention.
-- content/fi/FY7/fy7-14/exercises/exercises.json — fy7-14-L2-09: the rounding rule for order of magnitude is still not stated (carried over from the earlier report).
+- content/fi/FY7/fy7-14/exercises/exercises.json:11,34,48 (and the other copies) — 'Aallon aallonpituus' is clumsy — 'Aallonpituus ja optinen matka ovat aineessa erilaiset kuin ilmassa.'
 
 ## Checked
-- L3-04 c: 5,7 % is correct (amplitudes 0,190 and 0,050 give a maximum of 5,67 %, a minimum of 2,0 %; water alone 2,0 %); "lähes kolminkertaisesti" still holds.
-- L1-06 option figures (390 px): legible, each matches its option text, the λ/2 mark placement gives no verdict.
-- Each distractor drawing shows one recognisable choice (both, lower, neither), and the option feedback addresses the both-surfaces and lower-surface errors.
-- Language checked: fi. Hash 7cbc01dd977a99b2 at start and end.
+- Delta: mistake values match the named errors (n omitted, one pass through the film, wrong interference condition, thinnest instead of second thinnest, wrong band).
+- Condition feedback asks the student to check each surface and does not give the condition.
+- 1,50 with three figures agrees with 300 nm.
+- No mistake value within tolerance of an answer.
+- Language checked: fi. Hash unchanged at start and end.

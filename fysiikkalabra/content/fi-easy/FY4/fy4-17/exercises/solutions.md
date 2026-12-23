@@ -73,7 +73,7 @@ a 0
 ## fy4-17-L1-06
 **Annettu:** taulukosta lukema ilmassa $T_1 = 21{,}5\,\text{N}$ ja vedessä $T_2 = 6{,}8\,\text{N}$, taulukosta veden tiheys $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kappaleen tilavuus $V$ yksikössä $\text{dm}^3$
-**Periaate:** Ilmassa vaaka kannattaa koko painon, joten $T_1 = G$. Ilman nostetta ei oteta huomioon. Vedessä kappale on levossa, joten jännitysvoiman ja nosteen summa on yhtä suuri kuin paino. Noste on siis lukemien erotus. Kappale on kokonaan veden alla, joten noste on $\rho V g$. Siitä saadaan tilavuus.
+**Periaate:** Ilmassa vaaka kannattaa koko painon, joten $T_1 = G$. Ilman aiheuttamaa nostetta ei oteta huomioon. Vedessä kappale on levossa, joten jännitysvoiman ja nosteen summa on yhtä suuri kuin paino. Noste on siis lukemien erotus. Kappale on kokonaan veden alla, joten noste on $\rho V g$. Siitä saadaan tilavuus.
 **Voimakuvio:** Kappale suorakulmiona vedessä, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas, jännitysvoima $\overline{T}$ ylös ja noste $\overline{F}_\text{noste}$ alapinnasta ylös.
 ```voimakuvio
 G 21,5
@@ -94,7 +94,7 @@ a 0
 
 Väite 5 pätee, koska noste kohdistuu kaikkeen nesteeseen upotettuun esineeseen, myös uppoavaan esineeseen.
 
-Väite 2 on epätosi, koska noste ei riipu esineen aineesta tai painosta. Väite 4 on epätosi, koska noste on yhtä suuri kuin paino vain levossa tai kellumisessa. Uppoavalla esineellä noste on painoa pienempi.
+Väite 2 on epätosi, koska noste ei riipu esineen aineesta tai painosta. Väite 4 on epätosi, koska noste on yhtä suuri kuin paino vain, kun esine on levossa eikä siihen vaikuta muu voima. Näin on kellumisessa. Uppoavalla esineellä noste on painoa pienempi.
 
 ## fy4-17-L1-08
 **Annettu:** $V = 2{,}00\,\text{dm}^3$, veden alla on puolet tilavuudesta, taulukosta $\rho = 1000\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$
@@ -192,12 +192,12 @@ a 0
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $h = \dfrac{1{,}20 \cdot 10^5\,\text{kg}}{1000\,\text{kg/m}^3 \cdot 6{,}00\,\text{m} \cdot 20{,}0\,\text{m}} = \dfrac{1{,}20 \cdot 10^5\,\text{kg}}{1{,}20 \cdot 10^5\,\text{kg/m}} = 1{,}00\,\text{m}$
 **Vastaus:** $1{,}00\,\text{m}$. Vastauksessa on kolme merkitsevää numeroa, kuten massassa ja mitoissa.
-**Järkevyys:** Syrjäytetty tilavuus on $120\,\text{m}^3 \cdot 1{,}00 = 120\,\text{m}^3$, ja sen massa $1{,}20 \cdot 10^5\,\text{kg}$ on sama kuin proomun massa. Metrin syvyys sopii painavalle mutta matalalle proomulle.
+**Järkevyys:** Syrjäytetty tilavuus on $120\,\text{m}^2 \cdot 1{,}00\,\text{m} = 120\,\text{m}^3$, ja sen massa $1{,}20 \cdot 10^5\,\text{kg}$ on sama kuin proomun massa. Metrin syvyys sopii painavalle mutta matalalle proomulle.
 
 ## fy4-17-L2-06
-**Kysytty:** miten laivan syvyys muuttuu, kun laiva siirtyy makeasta vedestä meriveteen.
+**Kysytty:** miten laivan syväys muuttuu, kun laiva siirtyy makeasta vedestä meriveteen.
 **Periaate:** Laiva kelluu levossa, joten noste on yhtä suuri kuin paino, $\rho V_\text{syrj} g = G$. Laivan paino on sama joessa ja meressä, joten tulo $\rho V_\text{syrj}$ pysyy samana. Jos tiheys $\rho$ kasvaa, syrjäytetty tilavuus $V_\text{syrj}$ pienenee.
-**Mallivastaus:** Laiva nousee meressä hieman ylemmäs. Joessa laiva syrjäyttää tilavuuden $V_1 = \dfrac{G}{\rho_1 g}$ ja meressä $V_2 = \dfrac{G}{\rho_2 g}$, ja koska $\rho_2 = 1{,}02 \cdot 10^3\,\text{kg/m}^3$ on suurempi kuin $\rho_1 = 1000\,\text{kg/m}^3$, tilavuus on pienempi, noin kaksi prosenttia. Syvyys ei jää samaksi, koska noste riippuu nesteen tiheydestä. Moni luulee väärin, että laiva painuu suolaisessa vedessä syvemmälle.
+**Mallivastaus:** Laiva nousee meressä hieman ylemmäs. Joessa laiva syrjäyttää tilavuuden $V_1 = \dfrac{G}{\rho_1 g}$ ja meressä $V_2 = \dfrac{G}{\rho_2 g}$, ja koska $\rho_2 = 1{,}02 \cdot 10^3\,\text{kg/m}^3$ on suurempi kuin $\rho_1 = 1000\,\text{kg/m}^3$, tilavuus on pienempi, noin kaksi prosenttia. Syväys ei jää samaksi, koska noste riippuu nesteen tiheydestä. Moni luulee väärin, että laiva painuu suolaisessa vedessä syvemmälle.
 
 ## fy4-17-L2-07
 **Annettu:** kuoren massa $m_0 = 2{,}00\,\text{kg}$, $V = 10{,}0\,\text{m}^3$, $\rho_\text{He} = 0{,}179\,\text{kg/m}^3$, taulukosta $\rho_\text{ilma} = 1{,}29\,\text{kg/m}^3$; $g = 9{,}81\,\text{m/s}^2$

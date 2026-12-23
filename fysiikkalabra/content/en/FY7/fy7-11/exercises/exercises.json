@@ -7,7 +7,10 @@
       "text": "Red light arrives from air at the surface of a calm lake at an angle of incidence of $50.0^\\circ$. The refractive index of water for red light is $1.332$. What is the angle of refraction in the water?",
       "answer": 35.1072,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 37.54, "feedback": "You used the refractive index directly on the angles. In the law of refraction it is the sines of the angles that are proportional, not the angles."}
+      ]
     },
     {
       "id": "fy7-11-L1-02",
@@ -15,7 +18,10 @@
       "text": "The refractive index of crown glass for violet light is $1.530$. At what speed does violet light travel in the glass? The speed of light in vacuum is $3.00 \\cdot 10^8\\,\\text{m/s}$. Give your answer in kilometres per second.",
       "answer": 196078.4314,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 459000, "feedback": "You multiplied by the refractive index. Does light travel faster or slower in a material than in a vacuum?"}
+      ]
     },
     {
       "id": "fy7-11-L1-03",
@@ -23,7 +29,11 @@
       "text": "A student aims the beam of a green laser from air at the surface of a piece of glass at an angle of incidence of $45.0^\\circ$ and measures an angle of refraction of $27.8^\\circ$. What is the refractive index of the glass for green light?",
       "answer": 1.5161,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.619, "feedback": "You used the refractive index directly on the angles. In the law of refraction it is the sines of the angles that are proportional, not the angles."},
+        {"value": 0.6596, "feedback": "Check the size of your result. Light travels more slowly in a material than in a vacuum, and a refractive index is at least 1."}
+      ]
     },
     {
       "id": "fy7-11-L1-04",
@@ -31,7 +41,10 @@
       "text": "The apex angle of a prism is $60.0^\\circ$. A yellow ray enters the prism at an angle of incidence of $45.0^\\circ$ and leaves the second surface at an angle of refraction of $52.0^\\circ$. What is the angle of deviation of the ray?",
       "answer": 37.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 97, "feedback": "You added the angles, but one step is missing: how does the apex angle of the prism affect the deviation?"}
+      ]
     },
     {
       "id": "fy7-11-L1-05",
@@ -39,7 +52,10 @@
       "text": "A ray of light enters a water droplet at an angle of incidence of $55.0^\\circ$ and is refracted in the droplet to an angle of $38.0^\\circ$. The ray is reflected once from the back surface of the droplet and refracted out. At what angle from the direction of the antisolar point is this light seen?",
       "answer": 42.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 138, "feedback": "This is the angle through which the ray has turned. The question asks for the angle from the antisolar point."}
+      ]
     },
     {
       "id": "fy7-11-L1-06",
@@ -78,7 +94,10 @@
       "text": "The wavelength of violet light in vacuum is $405\\,\\text{nm}$. The light enters crown glass whose refractive index for violet light is $1.530$. The frequency of the light does not change at the boundary, and for a wave $v = f\\lambda$. What is the wavelength of violet light in the glass? Give your answer in nanometres.",
       "answer": 264.7059,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 619.6, "feedback": "You multiplied by the refractive index. The frequency does not change at the boundary but the speed drops: what happens to the wavelength?"}
+      ]
     },
     {
       "id": "fy7-11-L1-08",
@@ -89,7 +108,10 @@
       ],
       "answer": 12.3,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 72.3, "feedback": "Draw the situation: the antisolar point is below the horizon. Is its depth added or subtracted?"}
+      ]
     },
     {
       "id": "fy7-11-L1-09",
@@ -143,7 +165,10 @@
       "text": "A short flash of white light is sent through a crown-glass optical fibre $5.00\\,\\text{km}$ long. The refractive index of the glass is $1.5143$ for red light and $1.5302$ for violet.\n\nHow much later does violet light arrive at the other end of the fibre than red? Assume that each colour travels in the fibre at speed $v = c : n$ and along the fibre. Give your answer in nanoseconds.",
       "answer": 265.0,
       "unit": "ns",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 25240, "feedback": "This is the whole travel time of one colour. The question asks for the difference between the arrival times."}
+      ]
     },
     {
       "id": "fy7-11-L2-02",
@@ -152,7 +177,10 @@
       "text": "The apex angle of a glass prism is $60.0^\\circ$, and the refractive index of the glass for yellow light is $1.52$. A yellow ray arrives from air at the first surface of the prism at an angle of incidence of $40.0^\\circ$. At what angle of incidence does the ray hit the second surface of the prism from inside the glass?",
       "answer": 34.983,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 25.02, "feedback": "This is the angle of refraction at the first face. The normal of the second face points elsewhere: draw the prism and the normals."}
+      ]
     },
     {
       "id": "fy7-11-L2-03",
@@ -169,7 +197,11 @@
       "text": "On a summer evening the sun shines from a height of $25.0^\\circ$, and it is raining ahead. The rays at the violet edge of the rainbow enter the droplets at an angle of incidence of $58.8^\\circ$, and the refractive index of water for violet light is $1.343$. The light is reflected once from the back surface of the droplet. How high above the horizon does the top of the violet arc appear to an observer standing on level ground?",
       "answer": 15.6459,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 40.65, "feedback": "This is the angle of the bow from the antisolar point. Where is the antisolar point when the Sun is above the horizon?"},
+        {"value": 65.65, "feedback": "Draw the situation: is the antisolar point above or below the horizon?"}
+      ]
     },
     {
       "id": "fy7-11-L2-05",

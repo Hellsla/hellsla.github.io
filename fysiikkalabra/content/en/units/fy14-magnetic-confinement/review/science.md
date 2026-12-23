@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ac131b526c6a1993
+CONTENT-HASH: 3b7bd4763b6092bd
 
 ## Blocking
-None. The item of the previous report is resolved.
-1. Figure `mirror`, velocity arrow: unit.md now says before the figure that "the velocity is drawn turned into the plane of the page, so that both of its parts can be seen". This is fix (a) of the previous report. At the particle's place, the lowest point of the helix, the real $v_\perp$ is perpendicular to the page; turning it about the field direction keeps $v_\parallel$, the size of $v_\perp$ and theta. So the condition of the drawing is stated, and the sentence is true.
+None.
 
 ## Polish
-- The sentence stands two paragraphs and a formula above the figure, and between "the particle turns back" and "The condition for this", so "this" no longer follows its referent. Directly above or below the figure would be better. The figure's aria-label does not say it.
-- "Pushes the particles towards the centre ... It does not" holds for one particle only (audit B14, open).
+None.
 
 ## Checked
-- Recheck of the uncommitted fix in unit.md, against the bitmap and the label coordinates; the figure itself has not changed. The rest of the delta since f811d9ee was judged in the previous report and has not changed.
-- Theta is drawn between the velocity and the field direction, 55 degrees; 55 > 30 degrees, so the particle is reflected, as drawn.
-- The new sentence does not contradict "the force is perpendicular to the velocity" or the helix paragraph.
-- The rendered page was not opened.
+Delta review: only the changes since the previous PASS (`git diff origin/main`) and the text around them; not a full review. The page was not opened in a browser.
+
+Mirror condition: θ is the pitch angle in the middle, as in the simulation's model. The model code was run in Node (mirror ratio 4, proton, 2.0e6 m/s, 1 T): 10°–29° escape, 31°–80° stay trapped, and exactly 30° escaped or not depending on the device length used, so "Avoid exactly 30°" is justified. Pinch note: the force on a single gyrating particle points to its own circle's centre, while a plasma current gives the plasma a net inward force; it agrees with `fy14-confinement-concepts`, which comes later.

@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 631ccc6ac2265706
+CONTENT-HASH: 5985c724320cb597
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: cards (edited version): loss card now says internal energy transferred as heat to the surroundings (P1 wording) plus outlet kinetic energy; same flow and double head give double power (mgh per m³, ratio 2,0); 100 - 90 = 10 MW; wind card agrees with the text; split stage.
+- Delta only: the criterion on doubling the wind speed (fi-easy also an alt text).
+- Table: 1285/144 = 8.92, so "about eightfold, about 8.9-fold in the table" is right.
+- The criterion agrees with the prediction feedback, the lesson text and the model answer.
+- The rest of the lesson was not reviewed again.
+- Hash 5985c724320cb597 at start and end.

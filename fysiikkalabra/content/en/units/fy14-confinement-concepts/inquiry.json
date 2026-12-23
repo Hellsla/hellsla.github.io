@@ -88,7 +88,7 @@
     {
      "text": "No: making the laser light took far more electricity.",
      "correct": true,
-     "feedback": "The evidence supports this: the theory, the NIF table and the sorting task. The laser pulse of $2.05\\ \\text{MJ}$ took about $300\\ \\text{MJ}$ of electricity, so the fusion energy was only about $1\\ \\%$ of it. The target gain above one was still a real scientific first."
+     "feedback": "The theory supports this. The laser pulse of $2.05\\ \\text{MJ}$ took about $300\\ \\text{MJ}$ of electricity, so the fusion energy was only about $1\\ \\%$ of it. The target gain above one was still a real scientific first."
     },
     {
      "text": "Yes, and since then NIF has supplied electricity to the grid.",
@@ -296,7 +296,7 @@
     },
     {
      "text": "A Z-pinch is a ring, and a theta-pinch is a sphere.",
-     "feedback": "Both were usually straight tubes. The names come from the direction of the current: along the axis $z$ or around it, in the direction of the angle $\\theta$."
+     "feedback": "Pinches were built as straight tubes and also as rings (ZETA was a ring). The names come from the direction of the current: along the axis $z$ or around it, in the direction of the angle $\\theta$."
     },
     {
      "text": "Only the theta-pinch has a magnetic field at all.",

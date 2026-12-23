@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b64b19c74c737ff7
-Round: 2
-Mode: delta
+CONTENT-HASH: b129b4e6baa23d0a
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Every changed Kaava starts from the line p = p1 + k(θ − θ1) (or p = p0 + kθ, T = θ + T0, p/T = vakio), sets p = 0 and solves θ0 = θ1 − p1/k step by step; every row algebraically right.
-- L1-01: θ0 = −p0/k = −272.2 °C; L2-01 and L2-06/L2-07/L2-09 the same two-point form, recomputed (L2-09 −272.7 °C).
-- L2-03: absolute pressure p = p_y + p_ilma added before the fit, as Periaate requires; recomputed 30 − 110/0.3667 = −270 °C.
-- L2-02, L3-01, L3-04: uncertainty as half the interval of the steepest and shallowest lines' zeros; wording "todennäköisesti" stays in Periaate.
-- L2-05: line through the centroid, θ0 = θ_ka − p_ka/k right.
-- L3-05: θ = θ1 + (p − p1)/k, Δθ = Δp/k right.
-- L3-02: p = p0 T/T0 in kelvins only, condition (thin gas, rigid closed vessel) stated.
-- Sijoitus and answers unchanged; hash identical at start and end.
+- Delta only: two sentences, in L2-07 and L3-05.
+- L2-07: the increases are 6.6, 5.4 and 4.0 kPa, so growth falls by 2.6 kPa. Each difference has at most 1.0 kPa of uncertainty; even both together (2.0 kPa) are smaller, so the conclusion holds.
+- L2-07 answer recomputed: −370 °C.
+- L3-05: −17.5 °C recomputed. A 1.0 kPa error in the 36.6 kPa rise changes the slope by 2.7 %, which over 17.5 °C is about 0.5 °C. "Vain asteen osia" is right; the old "muutama aste" was not.
+- The hash was the same at the start and the end.

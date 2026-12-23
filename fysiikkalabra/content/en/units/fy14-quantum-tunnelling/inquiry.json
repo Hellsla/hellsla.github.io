@@ -91,7 +91,7 @@
    "choices": [
     {
      "text": "It always bounces back, from the thin or the wide wall.",
-     "feedback": "This is the classical answer. For an electron and a thin barrier there is a real chance of passing: for a $1\\ \\text{eV}$ barrier $0.25\\ \\text{nm}$ wide, about $7.7\\ \\%$. This is quantum tunnelling."
+     "feedback": "This is the classical answer. For an electron and a thin barrier there is a real chance of passing: for a barrier $0.25\\ \\text{nm}$ wide whose top is $1\\ \\text{eV}$ above the electron's energy, roughly $7.7\\ \\%$. This is quantum tunnelling."
     },
     {
      "text": "It sometimes passes, but far more rarely through the wide one.",

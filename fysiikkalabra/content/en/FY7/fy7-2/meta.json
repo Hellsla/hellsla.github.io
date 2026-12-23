@@ -19,5 +19,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy7-magneettivuon-tiheys": "The strength of a magnetic field is the flux density $B$, unit tesla (T).",
+    "fy6-11": "In an electric field a charge $q$ is acted on by a force of magnitude $F = |q|E$.",
+    "fy6-12": "A particle accelerated from rest through a voltage $U$ gains the energy $|q|U$.",
+    "card:fy4-liike-energia": "Kinetic energy is $E_\\text{k} = \\tfrac12 mv^2$; the speed $v$ can be solved from it.",
+    "card:fy5-normaalikiihtyvyys": "In uniform circular motion the net force $\\tfrac{mv^2}{r}$ points to the centre."
+  }
 }

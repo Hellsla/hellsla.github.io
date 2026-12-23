@@ -532,7 +532,7 @@
         "Sanon, että siirtymä on paikan muutos loppupaikka miinus alkupaikka, ja se on nolla, kun loppupaikka on sama kuin alkupaikka.",
         "Sanon, että matka on reitin pituus eikä riipu suunnasta.",
         "Sanon, että nopeus on kuvaajan kulmakerroin $\\dfrac{\\Delta x}{\\Delta t}$: jyrkkyys kertoo suuruuden ja nousu tai lasku suunnan.",
-        "Käytän yksiköitä oikein: matka ja siirtymä kilometreinä."
+        "Käytän käsitteitä paikka, siirtymä ja nopeus oikein."
       ],
       "model": "Pyöräilijä ajaa kaupalle $2{,}0\\,\\text{km}$ ja takaisin, joten reitin pituus eli matka on $4{,}0\\,\\text{km}$. Siirtymä $\\Delta x = x_2 - x_1$ on kuitenkin paikan muutos alkupaikasta loppupaikkaan. Loppupaikka on sama kuin alkupaikka, joten $\\Delta x = 0$. $(t, x)$-kuvaajassa nopeus on suoran kulmakerroin $v = \\dfrac{\\Delta x}{\\Delta t}$: mitä jyrkempi suora, sitä suurempi on nopeuden suuruus. Nouseva suora tarkoittaa positiivista ja laskeva negatiivista nopeutta. Pyöräilijän kuvaajassa on nouseva osa matkalla kauppaan ja laskeva osa paluumatkalla."
     },

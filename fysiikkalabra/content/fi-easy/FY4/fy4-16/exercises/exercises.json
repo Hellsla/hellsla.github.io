@@ -38,6 +38,7 @@
     },
     {
       "id": "fy4-16-L1-05",
+      "figure": "fy4-16/ex-pulkka",
       "level": 1,
       "text": "Pulkka liukuu suoraa rinnettä alas tasaisella nopeudella. Pulkan ja lumen välinen liukukitkakerroin on $0{,}15$. Ilmanvastus jätetään huomiotta. Kuinka suuri on rinteen kaltevuuskulma?",
       "answer": 8.530766,
@@ -98,7 +99,7 @@
         },
         {
           "text": "Mekaaninen energia säilyy, koska paino ja ilmanvastus ovat yhtä suuret ja kumoavat toisensa",
-          "feedback": "Voimien summa on nolla, joten liike-energia ei muutu. Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä. Sen suuruus on yhtä suuri kuin painon suuruus."
+          "feedback": "Voimien summa on nolla, joten liike-energia ei muutu. Mekaaninen energia silti pienenee, vaikka ilmanvastus on yhtä suuri kuin paino. Ilmanvastus tekee nimittäin matkalla negatiivista työtä."
         },
         {
           "text": "Mekaaninen energia kasvaa, koska paino tekee positiivista työtä koko ajan",
@@ -367,7 +368,11 @@
       "figure": "fy4-16/hissi-kuvaaja",
       "answer": 0.6433,
       "unit": "m/s²",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.167, "feedback": "Jaoit tukivoiman massalla. Ihmiseen vaikuttaa myös paino. Laske ensin kokonaisvoima."},
+        {"value": 38.6, "feedback": "Tämä on kokonaisvoima. Kysytään kiihtyvyyttä. Mikä laki yhdistää voiman ja kiihtyvyyden?"}
+      ]
     }
   ],
   "level3": [
@@ -388,7 +393,12 @@
       "unit": "m/s",
       "tolerance": 0.05,
       "figure": "fy4-16/ex-hissi",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.143, "feedback": "Tämä on kiihtyvyys. Kysytään nopeutta. Kuinka kauan hissi kiihtyy?"},
+        {"value": 3.43, "feedback": "Aika on kiihdytyksen kesto. Vähennä loppuhetkestä alkuhetki."},
+        {"value": 17.33, "feedback": "Kiihtyvyys saadaan kokonaisvoimasta. Muista, että ihmiseen vaikuttaa myös paino."}
+      ]
     },
     {
       "id": "fy4-16-L3-03",

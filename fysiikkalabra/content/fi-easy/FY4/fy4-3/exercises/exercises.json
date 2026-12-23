@@ -6,8 +6,7 @@
       "text": "Kattolamppu roikkuu paikallaan pystysuoran johdon varassa. Lampun paino on $18\\,\\text{N}$. Kuinka suuri on johdon jännitysvoima lamppuun?",
       "answer": 18,
       "unit": "N",
-      "tolerance": 0.02
-    },
+      "tolerance": 0.02, "reason_prompt": "Mikä laki perustelee vastauksen?", "reasons": [{"text": "Newtonin I laki: lamppu on levossa. Siksi jännitysvoima ja paino kumoavat toisensa. Molemmat vaikuttavat lamppuun.", "feedback": "Oikein. Toisensa kumoavat voimat vaikuttavat samaan kappaleeseen.", "correct": true}, {"text": "Newtonin III laki: johdon voima lamppuun on painon vastavoima.", "feedback": "Painon vastavoima on lampun voima Maahan, ei johdon voima."}, {"text": "Newtonin II laki: voima on massa kertaa kiihtyvyys.", "feedback": "Massaa ja kiihtyvyyttä ei tarvita. Lamppu on levossa, joten siihen vaikuttavien voimien summa on nolla."}]},
     {
       "id": "fy4-3-L1-02",
       "level": 1,
@@ -22,8 +21,7 @@
       "text": "Luistelija seisoo jäällä ja työntää kaukalon laitaa käsillään $90\\,\\text{N}$:n voimalla. Kuinka suurella voimalla laita työntää luistelijaa?",
       "answer": 90,
       "unit": "N",
-      "tolerance": 0.02
-    },
+      "tolerance": 0.02, "reason_prompt": "Mikä laki perustelee vastauksen?", "reasons": [{"text": "Newtonin III laki: luistelijan voima laitaan ja laidan voima luistelijaan kuuluvat samaan vuorovaikutukseen.", "feedback": "Oikein. Voimat ovat yhtä suuret, vaikka luistelija lähtisi liukumaan.", "correct": true}, {"text": "Newtonin I laki: luistelija on levossa, joten häneen vaikuttavat voimat kumoavat toisensa.", "feedback": "Nämä kaksi voimaa vaikuttavat eri kappaleisiin: laitaan ja luistelijaan. Siksi ne eivät voi kumota toisiaan."}, {"text": "Newtonin II laki: voima on massa kertaa kiihtyvyys.", "feedback": "Massaa ja kiihtyvyyttä ei tarvita. Vastavoima on aina yhtä suuri kuin voima."}]},
     {
       "id": "fy4-3-L1-04",
       "level": 1,
@@ -120,7 +118,11 @@
       "answer": 4.0,
       "unit": "N",
       "tolerance": 0.04,
-      "figure": "fy4-3/anturit"
+      "figure": "fy4-3/anturit",
+      "mistakes": [
+        {"value": 8, "feedback": "Yhdistit molempien anturien lukemat. Kysytään vain yhtä voimaa: voimaa, joka kohdistuu kärryyn B."},
+        {"value": 0, "feedback": "Kolmannen lain voimat vaikuttavat eri kappaleisiin. Siksi ne eivät kumoa toisiaan. Lue voima, joka kohdistuu kärryyn B hetkellä $0{,}10\\,\\text{s}$."}
+      ]
     }
   ],
   "level2": [
@@ -135,7 +137,7 @@
     {
       "id": "fy4-3-L2-02",
       "level": 2,
-      "text": "Uimari ui suoraan vaakasuunnassa tasaisella nopeudella. Hänen painonsa on $720\\,\\text{N}$, ja veden noste on yhtä suuri. Hän työntää käsillään ja jaloillaan vettä taaksepäin keskimäärin $65\\,\\text{N}$:n voimalla. Kuinka suuri on veden vastus uimariin keskimäärin?",
+      "text": "Uimari ui suoraan vaakasuunnassa tasaisella nopeudella. Hänen painonsa on $720\\,\\text{N}$. Vesi nostaa häntä ylöspäin yhtä suurella voimalla. Tämän voiman nimi on noste. Hän työntää käsillään ja jaloillaan vettä taaksepäin keskimäärin $65\\,\\text{N}$:n voimalla. Kuinka suuri on veden vastus uimariin keskimäärin?",
       "answer": 65,
       "unit": "N",
       "tolerance": 0.02
@@ -207,7 +209,7 @@
     {
       "id": "fy4-3-L2-06",
       "level": 2,
-      "text": "Ilmatyynyradalla kärry liukuu lähes kitkatta suoraan. Kärryyn ei vaikuta muuta vaakasuuntaista voimaa kuin hyvin pieni ilmanvastus. Liikeanturi mittasi kärryn nopeuden. Taulukossa on esimerkkiaineisto mittauksesta.\n\na) Perustele Newtonin ensimmäisellä lailla, miksi kärryyn ei tarvitse vaikuttaa eteenpäin työntävää voimaa.\n\nb) Laske nopeuden keskiarvo mittauksen ajalta. Laske sen avulla kärryn kulkema matka ajassa $6{,}0\\,\\text{s}$.\n\nVastauslaatikkoon tulee kohdan b) matka.",
+      "text": "Ilmatyynyradalla kärry liukuu lähes kitkatta suoraan. Kärryyn ei vaikuta muuta vaakasuuntaista voimaa kuin hyvin pieni ilmanvastus. Liikeanturi mittasi kärryn nopeuden. Taulukossa on esimerkkiaineisto mittauksesta.\n\na) Perustele Newtonin ensimmäisellä lailla, miksi kärryyn ei tarvitse vaikuttaa eteenpäin työntävää voimaa.\n\nb) Laske nopeuden keskiarvo mittauksen ajalta. Oleta, että kärry jatkaa samalla nopeudella. Laske kärryn kulkema matka ajassa $6{,}0\\,\\text{s}$.\n\nVastauslaatikkoon tulee kohdan b) matka.",
       "kind": [
         "data",
         "graph"
@@ -334,14 +336,18 @@
       "answer": 0.1,
       "unit": "s",
       "tolerance": 0.1,
-      "figure": "fy4-3/anturit"
+      "figure": "fy4-3/anturit",
+      "mistakes": [
+        {"value": 0.05, "feedback": "Voima alkaa, kun lukema lähtee nollasta. Se loppuu, kun lukema palaa nollaan. Lue molemmat ajat ja vähennä."},
+        {"value": 0.15, "feedback": "Tämä on hetki kuvaajassa, ei kesto. Kesto = loppuhetki miinus alkuhetki."}
+      ]
     }
   ],
   "level3": [
     {
       "id": "fy4-3-L3-01",
       "level": 3,
-      "text": "Kuumailmapallo laskeutuu suoraan alas tasaisella nopeudella. Pallon, sen sisällä olevan kuuman ilman, korin ja matkustajien yhteinen paino on $4{,}62\\,\\text{kN}$. Ympäröivän ilman noste on $4{,}35\\,\\text{kN}$.\n\nKuinka suuri on ilmanvastus palloon, ja mihin suuntaan se osoittaa? Vastaa suuruus kilonewtoneina ja kerro suunta sanoin. Vain suuruus tarkistetaan.",
+      "text": "Kuumailmapallo laskeutuu suoraan alas tasaisella nopeudella. Pallon, sen sisällä olevan kuuman ilman, korin ja matkustajien yhteinen paino on $4{,}62\\,\\text{kN}$. Ympäröivä ilma myös nostaa palloa ylöspäin. Tämän voiman nimi on noste, ja sen suuruus on $4{,}35\\,\\text{kN}$.\n\nKuinka suuri on ilmanvastus palloon, ja mihin suuntaan se osoittaa? Vastaa suuruus kilonewtoneina ja kerro suunta sanoin. Vain suuruus tarkistetaan.",
       "answer": 0.27,
       "unit": "kN",
       "tolerance": 0.02

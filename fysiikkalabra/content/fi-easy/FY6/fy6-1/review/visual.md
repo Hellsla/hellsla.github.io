@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 00a1db0759d36c47
+CONTENT-HASH: 99415e4faacf118e
 
 ## Blocking
-(none)
+- None.
 
 ## Polish
-(none)
+- None.
 
 ## Checked
-- Delta (sim.js drawing restyle, nine teacher-approved figure pictures, lesson.md): contact sheet 1 (opening, sim at 390 px in t0/t25/t50/t100, figures 1-7), sim-t50-1280, lab-1280 (sim beside experiments), fig-2-390.
-- Sim: A/B rings, cells, lamp glow, switch, electrons and violet current arrows are readable on the new shading; LaTeX labels intact (U, t, Q_A, Q_B); no clipping at 390 or 1280 px. Layout survived.
+- Delta review of the diff.
+- Own 390 px captures from preview/fi-easy (details open, hidden parts revealed; page width 390 px, no KaTeX errors): the changed "Pysähdy" box with its answer and worked-example step 5.
+- No simulation capture reopened: the sim.js change adds only a state field.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

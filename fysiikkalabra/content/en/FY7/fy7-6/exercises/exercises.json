@@ -6,7 +6,10 @@
       "text": "A $40\\,\\text{g}$ neodymium magnet falls in a vertical copper tube at a steady speed. How large is the braking force exerted on the magnet by the eddy currents?",
       "answer": 0.39,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.04, "feedback": "You did not use the acceleration due to gravity. Mass is not a force: how is weight calculated?"}
+      ]
     },
     {
       "id": "fy7-6-L1-02",
@@ -23,7 +26,11 @@
       "text": "An eddy-current brake slows a $450\\,\\text{kg}$ roller-coaster car on a horizontal track from a speed of $22\\,\\text{m/s}$ to a speed of $6.0\\,\\text{m/s}$. Other resistances are ignored. How much energy is converted into internal energy of the copper plates of the brake? Give your answer in kilojoules.",
       "answer": 100,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 57.6, "feedback": "You subtracted the speeds before squaring. Kinetic energy depends on speed squared: find the two energies separately."},
+        {"value": 108.9, "feedback": "This is the car's kinetic energy at the start. Does the car still have kinetic energy at the end?"}
+      ]
     },
     {
       "id": "fy7-6-L1-04",
@@ -31,7 +38,10 @@
       "text": "A $25\\,\\text{g}$ magnet falls in a vertical aluminium tube at a steady speed of $0.30\\,\\text{m/s}$. At what rate does the internal energy of the tube increase? Give your answer in milliwatts.",
       "answer": 74,
       "unit": "mW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.5, "feedback": "You did not use the acceleration due to gravity. Mass is not a force: how is weight calculated?"}
+      ]
     },
     {
       "id": "fy7-6-L1-05",
@@ -108,7 +118,10 @@
       "text": "A coil has $120$ turns. When a magnet is pushed into the coil, the magnetic flux through one turn increases steadily by $2.5\\,\\text{mWb}$ in $0.050\\,\\text{s}$. How large is the induced voltage in the coil?",
       "answer": 6.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.05, "feedback": "You found the voltage of one turn only. The turns of a coil are connected in series."}
+      ]
     }
   ],
   "level2": [
@@ -119,7 +132,10 @@
       "text": "A magnet of mass $20\\,\\text{g}$ is dropped into a vertical copper tube $1.50\\,\\text{m}$ long. It emerges from the lower end of the tube after $10\\,\\text{s}$ and falls at a steady speed for almost the whole distance. At what rate does the internal energy of the tube increase during the fall? Give your answer in milliwatts.",
       "answer": 29,
       "unit": "mW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3, "feedback": "You did not use the acceleration due to gravity. Mass is not a force: how is weight calculated?"}
+      ]
     },
     {
       "id": "fy7-6-L2-02",
@@ -127,7 +143,11 @@
       "text": "A closed coil has $200$ turns and a resistance of $15\\,\\Omega$. When a magnet is pushed into the coil, the magnetic flux through the coil increases steadily from zero to $3.0\\,\\text{mWb}$ in $0.20\\,\\text{s}$. How large is the induced current in the coil?",
       "answer": 0.2,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3, "feedback": "This is the induced voltage. The question asks for the current: how does the resistance come in?"},
+        {"value": 0.001, "feedback": "You used the voltage of one turn only. The turns of a coil are connected in series."}
+      ]
     },
     {
       "id": "fy7-6-L2-03",
@@ -135,7 +155,10 @@
       "text": "A $20\\,\\text{g}$ magnet falling in a copper tube experiences a braking force from eddy currents that is proportional to the speed of the magnet: $F_\\text{j} = k v$, where $k = 1.3\\,\\tfrac{\\text{N}\\cdot\\text{s}}{\\text{m}}$. What final speed does the magnet settle at?",
       "answer": 0.15,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.01538, "feedback": "You did not use the acceleration due to gravity. Mass is not a force: how is weight calculated?"}
+      ]
     },
     {
       "id": "fy7-6-L2-04",
@@ -143,7 +166,10 @@
       "text": "The eddy-current brake of a train exerts a braking force of $60\\,\\text{kN}$ on the train when the speed of the train is $250\\,\\text{km/h}$. At what rate does the brake convert the kinetic energy of the train into internal energy of the brake and the rail at this moment? Give your answer in megawatts.",
       "answer": 4.2,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "Check the unit of the speed."}
+      ]
     },
     {
       "id": "fy7-6-L2-05",
@@ -309,7 +335,10 @@
       "text": "In a physics lesson a $20\\,\\text{g}$ magnet is dropped $50$ times in a row through a vertical copper tube $1.00\\,\\text{m}$ long. Each time it emerges from the lower end at a speed of $0.15\\,\\text{m/s}$. The mass of the tube is $0.35\\,\\text{kg}$, and the specific heat capacity of copper is $385\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. By how much does the temperature of the tube rise if no heat is transferred to the surroundings?",
       "answer": 0.073,
       "unit": "K",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.001454, "feedback": "This is the temperature rise after one drop. How many times is the magnet dropped?"}
+      ]
     },
     {
       "id": "fy7-6-L3-02",

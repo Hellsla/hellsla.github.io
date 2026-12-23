@@ -114,7 +114,7 @@ Rajakulmassa taitekulma on $90^\circ$, ja $\sin 90^\circ = 1$. Sijoitetaan taitt
 ```
 Tässä $\alpha_\text{r}$ on rajakulma, joka mitataan rajapinnan normaalista. Taitekerroin $n_1$ on sen aineen taitekerroin, josta valo tulee. Taitekerroin $n_2$ on sen aineen taitekerroin, johon valo on menossa.
 
-Rajakulma on olemassa vain, kun $n_1 > n_2$. Muuten $n_2 : n_1 \ge 1$, eikä millään kulmalla ole niin suurta sinia. Kun tulokulma on suurempi kuin rajakulma, valo kokonaisheijastuu. Mitä suurempi taitekertoimien ero on, sitä pienempi on rajakulma. Tämä näkyy kuvaajasta.
+Rajakulma on olemassa vain, kun $n_1 > n_2$. Muuten $n_2 : n_1 \ge 1$, eikä millään kulmalla ole niin suurta sinia. Kun tulokulma on suurempi kuin rajakulma, valo kokonaisheijastuu. Mitä pienempi suhde $n_2 : n_1$ on, sitä pienempi on rajakulma. Tämä näkyy kuvaajasta.
 
 <svg data-fig="graph" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: rajakulma asteina on aineen taitekertoimen n1 funktio, kun toinen aine on ilmaa. Ilman taitekerroin on 1,00. Käyrä laskee 90 asteesta, kun n1 on 1,00. Se laskee ensin jyrkästi ja sitten loivemmin. Kuvaajassa on kolme merkittyä pistettä: vesi, n1 = 1,33, rajakulma 48,8 astetta; lasi, n1 = 1,50, rajakulma 41,8 astetta; timantti, n1 = 2,42, rajakulma 24,4 astetta." style="max-width:100%;font-size:24px">
   <line x1="149" y1="290" x2="149" y2="76" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

@@ -73,7 +73,7 @@
       ],
       "reveal": {
         "after": "koe-1",
-        "min": 3
+        "min": 4
       }
     },
     {
@@ -147,7 +147,7 @@
           "label": "asettuva $T\\ ({}^\\circ\\text{C})$"
         }
       ],
-      "min": 3,
+      "min": 4,
       "question": {
         "type": "choice",
         "prompt": "Vertaa taulukon rivejä ja simulaation kuvaa. Mikä selittää, miksi maanpinta on kasvihuonekaasujen kanssa lämpimämpi kuin ilman niitä?",
@@ -380,7 +380,7 @@
       "title": "Perustele: miten kaupunki tuottaa sähkönsä?",
       "prompt": "Kaupunki korvaa vanhan kivihiilivoimalansa ja tuottaa jatkossa $100\\,\\text{GWh}$ sähköä vuodessa. Vaihtoehtoja ovat maakaasuvoimala, tuulivoimala-alue, ydinvoimala tai biomassalla toimiva voimala. Valitse yksi ja kirjoita perustelu seuraavassa järjestyksessä:\n\n1. **Väite:** minkä vaihtoehdon valitset?\n2. **Tieto:** laske vuosittaiset päästöt valitsemallesi tavalle ja vertaa ne yhteen toiseen vaihtoehtoon. Mainitse lisäksi vähintään yksi muu vertailuperuste (esimerkiksi maankäyttö, jäte, turvallisuus, säästä riippuvuus).\n3. **Perustelu:** miksi valittu tapa on ilmaston kannalta parempi tai huonompi, ja mikä on vahvin peruste valintaasi vastaan?",
       "pair": "Vaihtakaa perustelut parin kanssa. Löytyykö parin tekstistä jokainen kolmesta osasta? Mikä oli vahvin peruste, ja muuttaisiko se omaa valintaasi?",
-      "model": "Valitsen tuulivoiman. Päästöt: $$\n\\begin{aligned}\n&12\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 1{,}2 \\cdot 10^{9}\\,\\text{g} \\\\\n&= 1{,}2 \\cdot 10^{9} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 1200\\,\\text{t}\n\\end{aligned}\n$$, kun maakaasulla ne olisivat $$\n\\begin{aligned}\n&490\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 49\\,000\\,\\text{t}\n\\end{aligned}\n$$, noin $41$-kertaiset. Päästökerroin on tuulivoimalla pieni, koska päästöjä syntyy vain valmistuksessa ja rakentamisessa, ei polttamisessa; kaasua poltettaessa hiili yhtyy happeen ja hiilidioksidia vapautuu joka tuotettua kilowattituntia kohti. Muu peruste: tuulivoima vaatii paljon pinta-alaa ja vaikuttaa maisemaan, mutta ei tuota radioaktiivista jätettä eikä tarvitse polttoainekuljetuksia. Vahvin vastaväite on, ettei tuuli aina puhalla ja tuotanto riippuu säästä. Vastaan, että tuulivoimaa voi täydentää esimerkiksi vesivoimalla, jonka tuotantoa voi säätää, ja yhteen kytketyllä sähköverkolla. En väitä tuulivoimaa päästöttömäksi.",
+      "model": "Valitsen tuulivoiman. Päästöt: $$\n\\begin{aligned}\n&12\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 1{,}2 \\cdot 10^{9}\\,\\text{g} \\\\\n&= 1{,}2 \\cdot 10^{9} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 1200\\,\\text{t}\n\\end{aligned}\n$$, kun maakaasulla ne olisivat $$\n\\begin{aligned}\n&490\\,\\text{g/kWh} \\cdot 100 \\cdot 10^{6}\\,\\text{kWh} \\\\\n&= 4{,}9 \\cdot 10^{10}\\,\\text{g} \\\\\n&= 4{,}9 \\cdot 10^{10} \\cdot 10^{-6}\\,\\text{t} \\\\\n&= 49\\,000\\,\\text{t}\n\\end{aligned}\n$$, noin $41$-kertaiset. Päästökerroin on tuulivoimalla pieni, koska päästöt syntyvät valmistuksesta, kuljetuksista, rakentamisesta ja purkamisesta, eivät polttoaineen polttamisesta voimalassa; kaasua poltettaessa hiili yhtyy happeen ja hiilidioksidia vapautuu joka tuotettua kilowattituntia kohti. Muu peruste: tuulivoima vaatii paljon pinta-alaa ja vaikuttaa maisemaan, mutta ei tuota radioaktiivista jätettä eikä tarvitse polttoainekuljetuksia. Vahvin vastaväite on, ettei tuuli aina puhalla ja tuotanto riippuu säästä. Vastaan, että tuulivoimaa voi täydentää esimerkiksi vesivoimalla, jonka tuotantoa voi säätää, ja yhteen kytketyllä sähköverkolla. En väitä tuulivoimaa päästöttömäksi.",
       "criteria": [
         "Esitin selvän väitteen ja valitsin yhden vaihtoehdon.",
         "Laskin päästön kaavalla $m = e \\cdot E$ oikein: muunsin gigawattitunnit kilowattitunneiksi ja grammat tonneiksi, ja vertasin tulosta toiseen vaihtoehtoon.",
@@ -416,7 +416,7 @@
         },
         {
           "text": "Kasvihuoneilmiö tarkoittaa otsonikerroksen ohenemista, joka päästää enemmän auringon säteilyä läpi.",
-          "feedback": "Otsonikato on eri ilmiö: se liittyy ultraviolettisäteilyyn. Kasvihuoneilmiössä on kyse maanpinnan lämpösäteilyn hidastumisesta."
+          "feedback": "Otsonikato on eri ilmiö: se liittyy ultraviolettisäteilyyn. Kasvihuoneilmiössä on kyse siitä, että maanpinnan lämpösäteilyn pääsy avaruuteen hidastuu."
         }
       ]
     },

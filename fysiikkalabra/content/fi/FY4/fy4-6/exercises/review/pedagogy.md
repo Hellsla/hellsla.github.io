@@ -1,17 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 272905bb6f97da37
-SCOPE: delta added-exercise from 525d746e2d9a472a base 7c23a78e2fbb
+CONTENT-HASH: a5827565c72c189c
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY4/fy4-6/exercises/solutions.md:165 — an earlier task still writes the maximum static friction as $F_\text{max}$ (defined there), while L1-10 now writes $F_{\mu 0}$ — align the notation when that task is next edited.
 
 ## Checked
-- L1-10: static friction F = μ0·mg with given μ0 suits level 1; no repeat of L1-07 or the core tasks.
-- Answer 10^3 N (490 N, factor 4,9 > 3) correct; the feedbacks check (14 N, 50, 4,8·10^3 N).
-- Distractors are real slips (ice coefficient, mass instead of weight, g twice); feedback explains the principle.
-- Solution staged, with ± range of μ0 and a lived comparison (≈ 50 kg weight).
-- The wording "vähintään" correctly signals the maximum static friction.
-- Finnish correct.
+- Delta only; unchanged content rests on the previous PASS.
+- L1-10 principle: $F_{\mu 0} = \mu_0 N$ matches the lesson's static friction notation; answer and steps unchanged.
+- No captures needed for a symbol change.

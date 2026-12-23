@@ -64,7 +64,7 @@ Choose the measuring range so that the quantity being measured is clearly larger
 ### Lab record
 A **lab record** is a log made during the experiment, not from memory afterwards. It contains the research question, the date, the equipment and its accuracy, the controlled variables, the measurements as a table with units, and observations, for example "the car veered sideways".
 
-Record the readings as they are, so that the record stays objective and is not shaped by your own expectations. Do not quietly delete or correct a measurement that looks odd: mark it and write down what happened. A short example:
+Record the readings as they are, so that the record stays objective and is not shaped by your own expectations. Do not delete or correct an odd measurement without saying so: mark it and write down what happened. A short example:
 
 | $s\ (\text{m})$ | $t_1\ (\text{s})$ | $t_2\ (\text{s})$ | $t_3\ (\text{s})$ | note |
 |---|---|---|---|---|
@@ -139,7 +139,7 @@ where $\varepsilon$ is the relative uncertainty (often given as a percentage), $
 </svg>
 
 ```pysahdy
-The uncertainty of the time is $0.2\,\text{s}$ and the relative uncertainty may be at most $2.0\,\%$. How long a time must be measured at least?
+The uncertainty of the time is $0.2\,\text{s}$ and the relative uncertainty may be at most $2.0\,\%$. What is the shortest time that must be measured?
 ---
 The time must be at least $t = \Delta t/\varepsilon_\text{max}$, so $t = 0.2\,\text{s}/0.020 = 10\,\text{s}$.
 ```
@@ -192,7 +192,7 @@ s_\text{min} &= v\, t_\text{min} \\
 
 <!-- vaihe -->
 
-**Reasonableness.** Over $1.7\,\text{m}$ the travel time of the car is about $1.7\,\text{m} : 0.42\,\text{m/s} \approx 4.05\,\text{s}$, so $\varepsilon = 0.2\,\text{s} : 4.05\,\text{s} \approx 4.9\,\%$, which is just within the limit. Over $0.50\,\text{m}$ the time would be only $1.2\,\text{s}$ and the uncertainty about $17\,\%$, which is why the short distance was a poor choice.
+**Reasonableness.** Over $1.7\,\text{m}$ the travel time of the car is about $1.7\,\text{m} : 0.42\,\text{m/s} \approx 4.05\,\text{s}$, so $\varepsilon = 0.2\,\text{s} : 4.05\,\text{s} \approx 4.9\,\%$, which is just within the limit. Over $0.50\,\text{m}$ the time would be only $1.2\,\text{s}$ and the uncertainty about $17\,\%$, which is why the short distance would be a poor choice.
 
 ## Common misconception
 Many people think an investigation has failed if the measurement does not support the hypothesis. This is not so: if a measurement disproves the hypothesis, the investigator knows something they did not know before. A failed investigation is one from which nothing can be concluded, because the variables were not controlled or the measurements are too uncertain.

@@ -149,7 +149,7 @@ position in uniformly accelerated linear motion :: x = x_0 + v_0\,t + \tfrac{1}{
 where $x$ is the position at time $t$ ($\text{m}$) and $x_0$ the initial position ($\text{m}$); the other symbols are the same as above. When the time is asked for, this becomes a quadratic equation, and of its solutions you choose the one that fits the situation.
 
 ### Determining the acceleration of free fall from measurements
-The position of a falling object is measured at many moments, for example from a video or with light gates. A quadratic polynomial $s = A\,t^2 + B\,t + C$ is fitted to the measured points with a calculator or a spreadsheet. In real series of measurements the points do not usually lie exactly on one curve because of measurement uncertainty, so the fit uses all the points at once. When the polynomial is compared with the equation of position, the coefficients of $t^2$ are the same, $A = \tfrac{1}{2}\,a$:
+The position of a falling object is measured at many moments, for example from a video or with light gates. A quadratic polynomial $x = A\,t^2 + B\,t + C$ is fitted to the measured points with a calculator or a spreadsheet. In real series of measurements the points do not usually lie exactly on one curve because of measurement uncertainty, so the fit uses all the points at once. When the polynomial is compared with the equation of position, the coefficients of $t^2$ are the same, $A = \tfrac{1}{2}\,a$:
 ```latex
 a = 2A
 ```
@@ -170,7 +170,14 @@ A cyclist reaches the top of a hill at $4.0\,\text{m/s}$ and stops pedalling. On
 
 <!-- vaihe -->
 
-**Formula solved.** Write the equation in the form $\tfrac{1}{2}\,a\,t^2 + v_0\,t - \Delta x = 0$ and solve it with the quadratic formula. The positive solution is
+**Formula solved.** Write the equation in the form $\tfrac{1}{2}\,a\,t^2 + v_0\,t - \Delta x = 0$. This is a quadratic equation $A\,t^2 + B\,t + C = 0$ with the coefficients $A = \tfrac{1}{2}a$, $B = v_0$ and $C = -\Delta x$. The quadratic formula $t = \dfrac{-B \pm \sqrt{B^2 - 4AC}}{2A}$ gives
+```latex
+\begin{aligned}
+t &= \frac{-v_0 \pm \sqrt{v_0^2 - 4\cdot\tfrac{1}{2}a\cdot(-\Delta x)}}{2\cdot\tfrac{1}{2}a} \\
+&= \frac{-v_0 \pm \sqrt{v_0^2 + 2a\,\Delta x}}{a}
+\end{aligned}
+```
+The minus sign would give a negative time, so we choose the plus sign:
 ```latex
 t = \frac{-v_0 + \sqrt{v_0^2 + 2a\,\Delta x}}{a}
 ```

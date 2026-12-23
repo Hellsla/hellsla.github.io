@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e97b3ead0226816b
+CONTENT-HASH: 191c649afe36d780
 
 ## Blocking
 
 ## Polish
-- [Minor] theory-1280-2: the floated microscope photo leaves the "Four models of the photon" heading with a tall empty gap above its text at 1280 px; harmless, but a clear after the caption would tighten it.
-- [Minor] fy8-4-fig-2..5 (carried): the beige box behind the axis-title letter still reads as a stray highlight on a white card; use a transparent or white label background.
+- [Minor] figures.json, hero description — "Next to the table, a counter shows on the screen of a detector": the counter is drawn above the table, and the sentence is awkward — "Above the table, a detector's display shows a count."
 
 ## Checked
-- Delta: recaptioned electron-microscope photo (theory-1280-1, theory-1280-2): the caption reads fluently ("it resolves much smaller details than a light microscope"), credit line present, alt text adequate, photo and caption aligned, no clipping.
-- sim-1280 (initial state), sim-t100-390 (running, hits and histogram drawn): source, slit plate, screen, ticks, units and dashed model curve legible; 390 px layout intact; no overlap.
-- Round-1 drawing changes unchanged in my judgement.
+- Delta: corrected hero picture (slits, filters, laser, screen, counter) and its new description, simulation after the sim.js change.
+- Opened hero-1280 and sim-360 (preview page, idle state).
+- Slits lie one above the other and the fringes on the screen are horizontal, matching the description; no overlaps or clipping; no KaTeX errors or horizontal overflow at 360 and 1280 px.
+- The sim.js change only marks pending values; the visible simulation is unchanged.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4

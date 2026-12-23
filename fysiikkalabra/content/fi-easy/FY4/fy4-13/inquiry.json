@@ -260,7 +260,7 @@
             "feedback": "Tämä on kappaleen paino $G_1$. Kokonaisvoima on jännitysvoiman ja painon erotus $T - G_1$."
           }
         ],
-        "solution": "**Annettu:** taulukosta, kun $m_1 = 0{,}30\\,\\text{kg}$: paino $G_1 = 2{,}94\\,\\text{N}$ ja jännitysvoima $T = 3{,}68\\,\\text{N}$\n\n**Kysytty:** kevyemmän kappaleen kokonaisvoima $\\Sigma F$ yksikössä $\\text{N}$\n\n**Periaate:** Kevyempi kappale kiihtyy ylös. Newtonin toisen lain mukaan sen kokonaisvoima osoittaa silloin ylös. Kappaleella on oma voimakuvio ja oma liikeyhtälö.\n\n**Voimakuvio:** Piirrä kappale suorakulmioksi, positiivinen suunta ylös. Jännitysvoima $\\overline{T}_1$ osoittaa ylös ja paino $\\overline{G}_1$ alas. Nuoli $\\overline{T}_1$ on pidempi.\n```voimakuvio\nG_1 2,943\nT_1 3,68 ylös\na ylös\n```\n\n**Kaava:** $\\Sigma F = T - G_1$\n\n**Muunnokset:** Kaikki voimat ovat newtoneina. Muunnoksia ei tarvita.\n\n**Sijoitus:** $\\Sigma F = 3{,}68\\,\\text{N} - 2{,}94\\,\\text{N} = 0{,}74\\,\\text{N}$\n\n**Vastaus:** $0{,}74\\,\\text{N}$ ylös. Taulukon lukemissa on kolme merkitsevää numeroa, mutta erotuksessa on vain kaksi. Lukemat on annettu sadasosan tarkkuudella.\n\n**Järkevyys:** Liikeyhtälöstä saadaan $m_1 a = 0{,}30\\,\\text{kg} \\cdot 2{,}45\\,\\text{m/s}^2 \\approx 0{,}74\\,\\text{N}$. Tulos on sama. Nousevan kappaleen jännitysvoima on suurempi kuin sen paino, kuten pitääkin."
+        "solution": "**Annettu:** taulukosta, kun $m_1 = 0{,}30\\,\\text{kg}$: paino $G_1 = 2{,}94\\,\\text{N}$ ja jännitysvoima $T = 3{,}68\\,\\text{N}$\n\n**Kysytty:** kevyemmän kappaleen kokonaisvoima $\\Sigma F$ yksikössä $\\text{N}$\n\n**Periaate:** Kevyempi kappale kiihtyy ylös. Newtonin toisen lain mukaan sen kokonaisvoima osoittaa silloin ylös. Kappaleella on oma voimakuvio ja oma liikeyhtälö.\n\n**Voimakuvio:** Piirrä kappale suorakulmioksi, positiivinen suunta ylös. Jännitysvoima $\\overline{T}_1$ osoittaa ylös ja paino $\\overline{G}_1$ alas. Nuoli $\\overline{T}_1$ on pidempi.\n```voimakuvio\nG_1 2,943\nT_1 3,68 ylös\na ylös\n```\n\n**Kaava:** $\\Sigma F = T - G_1$\n\n**Muunnokset:** Kaikki voimat ovat newtoneina. Muunnoksia ei tarvita.\n\n**Sijoitus:** $\\Sigma F = 3{,}68\\,\\text{N} - 2{,}94\\,\\text{N} = 0{,}74\\,\\text{N}$\n\n**Vastaus:** $0{,}74\\,\\text{N}$ ylös. Vastauksessa on kaksi merkitsevää numeroa, koska tulos on lukemien erotus.\n\n**Järkevyys:** Liikeyhtälöstä saadaan $m_1 a = 0{,}30\\,\\text{kg} \\cdot 2{,}45\\,\\text{m/s}^2 \\approx 0{,}74\\,\\text{N}$. Tulos on sama. Nousevan kappaleen jännitysvoima on suurempi kuin sen paino, kuten pitääkin."
       }
     },
     {
@@ -362,7 +362,7 @@
         },
         {
           "text": "Kuvioon pitäisi piirtää myös kärryn nopeus voimana, koska kärry liikkuu.",
-          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Virhe on nuolessa $\\overline{G}_2$. Kärryllä ei ole mitään, mikä aiheuttaisi tämän voiman."
+          "feedback": "Nopeus ei ole voima, eikä sitä piirretä voimakuvioon. Sen voi piirtää kappaleen viereen omalla värillään. Virhe on nuolessa $\\overline{G}_2$. Mikään ei kohdista kärryyn tällaista voimaa."
         },
         {
           "text": "Kuviosta puuttuu kitkavoima, koska kitka vastustaa kärryn liikettä.",

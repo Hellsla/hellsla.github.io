@@ -155,7 +155,7 @@ $$
 **Periaate:** Yhteistuotantolaitoksessa hyödyksi saadaan sekä sähkö että kaukolämpö, joten kokonaishyötysuhteessa lasketaan molemmat. Sama suhde energioina kuin tehoina, koska laitos toimii saman ajan.
 **Kaava:** $\eta_\text{s} = \dfrac{E_\text{s}}{E_\text{o}}$ ja $\eta_\text{kok} = \dfrac{E_\text{s} + E_\text{k}}{E_\text{o}}$
 **Muunnokset:** Kaikki energiat ovat gigawattitunteina, joten yksiköt supistuvat eikä muunnoksia tarvita. Tulokset kerrotaan sadalla prosenteiksi.
-**Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2500} = 32{,}0\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2500} = 88{,}4\,\%$ (2022).
+**Sijoitus:** Vuonna 2023 sähkön ja kaukolämmön summa on $$\begin{aligned} &735\,\text{GWh} + 1470\,\text{GWh} \\ &= 2205\,\text{GWh} \end{aligned}$$, joten $\eta_\text{kok} = \dfrac{2205\,\text{GWh}}{2450\,\text{GWh}} = 0{,}900 = 90{,}0\,\%$. Sähköhyötysuhteet ovat $\eta_\text{s} = \tfrac{840}{2400} = 35{,}0\,\%$ (2021), $\tfrac{800}{2550} = 31{,}4\,\%$ (2022) ja $\tfrac{735}{2450} = 30{,}0\,\%$ (2023). Kokonaishyötysuhteet ovat $\tfrac{2030}{2400} = 84{,}6\,\%$ (2021) ja $\tfrac{2210}{2550} = 86{,}7\,\%$ (2022).
 **Vastaus:** $90{,}0\,\%$, kolme merkitsevää numeroa kuten taulukon energioissa.
 **Järkevyys:** Kokonaishyötysuhde on enintään $100\,\%$ ja suurempi kuin sähköhyötysuhde, kuten pitääkin. Hukkalämpöä jää vuonna 2023 $$\begin{aligned} &2450\,\text{GWh} - 2205\,\text{GWh} \\ &= 245\,\text{GWh} \end{aligned}$$, noin kymmenesosa.
 
@@ -221,7 +221,7 @@ Lähin vaihtoehto on $500\,\text{MW}$. Järkevyys: tulos on noin $42\,\%$ poltto
 ## fy3-15-L3-01
 **Annettu:** $P_\text{o} = 600\,\text{MW}$. Pelkkä sähkö: $P_\text{s,0} = 240\,\text{MW}$. Täysi yhteistuotanto: $P_\text{s,täysi} = 180\,\text{MW}$ ja $P_\text{k,täysi} = 348\,\text{MW}$. Nyt kaukolämpöteho on $P_\text{k} = 200\,\text{MW}$.
 **Kysytty:** sähköteho $P_\text{s}$ megawatteina ja kokonaishyötysuhde $\eta_\text{kok}$
-**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa, joten kaksi ääritilaa määrittävät suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoainetehosta.
+**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa, joten kaksi ääritilaa määrittävät suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoaineteholla.
 **Kaava:** $$\begin{aligned} k &= \dfrac{P_\text{s,0} - P_\text{s,täysi}}{P_\text{k,täysi}} \\
 P_\text{s} &= P_\text{s,0} - k P_\text{k} \\
 \eta_\text{kok} &= \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}
@@ -329,7 +329,7 @@ $$
 ## fy3-15-L2-10
 **Annettu:** sähköteho $P_\text{s} = 200\,\text{MW}$, hyötysuhde $\eta = 0{,}400$, lämpöarvo $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, aika $t = 1\,\text{vrk}$
 **Kysytty:** vuorokaudessa poltetun hiilen massan $m$ suuruusluokka
-**Periaate:** Hyötysuhde yhdistää sähkötehon polttoainetehoon, $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$ ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää, joten tulos pyöristetään lähimpään kymmenpotenssiin.
+**Periaate:** Hyötysuhde yhdistää sähkötehon polttoainetehoon, $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$ ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.
 **Mallivastaus:** Polttoaineteho:
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$

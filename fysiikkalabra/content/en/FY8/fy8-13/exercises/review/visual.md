@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a6c13eeb00693350
+CONTENT-HASH: a6a6b733900cb1e9
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] fy8-13-L1-09 reasonableness: the row $\Delta T = 420/(4190 \cdot 70)$ has no units (J/(kg K), kg); add them for consistency with the other rows.
+- [Minor] Task 13-24 table — the caption wraps to four lines over the narrow table at 360 px — shorten to "Dose rate behind concrete at 1.0 m".
+- [Minor] Task 13-25 graph at 360 px — tick labels are very small for a graph that is read — use a larger type size.
 
 ## Checked
-- fy8-13-open-exercises-1280-7.png and -8.png (task fy8-13-L1-09, solution blocks, answer, reasonableness with the $\Delta T$ block): clean, aligned, no clipping.
-- Delta: only the one added exercise judged; hash re-run at the end: unchanged. The exercise has no figure of its own.
+- Changed cards at 360 and 1280 px: 13-2, 13-4, 13-5, 13-10, 13-11, 13-13, 13-20, 13-21, 13-22 with a mistake value entered; every message wraps inside its card.
+- 13-16 reworded task text; 13-24 and 13-25 with solutions open (table, graph, formula rows, model answers).
+- No clipping seen; scrollWidth equals viewport at both widths.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

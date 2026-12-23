@@ -76,7 +76,7 @@
 **Kaava:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ U^2 &= PR \\ U &= \sqrt{PR} \end{aligned}$$
 **Muunnokset:** $R = 1{,}0\,\text{k}\Omega = 1{,}0 \cdot 1000\,\Omega = 1000\,\Omega$
 **Sijoitus:** $U = \sqrt{0{,}25\,\text{W} \cdot 1000\,\Omega} = \sqrt{250\,\text{V}^2} = 15{,}8\,\text{V}$
-**Vastaus:** $16\,\text{V}$. Vastaus on annettu kahdella merkitsevällä numerolla kuten tehossa ja resistanssissa.
+**Vastaus:** $15\,\text{V}$. Raja-arvo pyöristetään alaspäin, jotta raja ei ylity. Vastaus on annettu kahdella merkitsevällä numerolla kuten tehossa ja resistanssissa.
 **Järkevyys:** Tarkistus: $$(15{,}8\,\text{V})^2 : 1000\,\Omega = 0{,}25\,\text{W}$$. Yksikkö $\sqrt{\text{W} \cdot \Omega} = \sqrt{\text{V}^2} = \text{V}$ on oikea. Tavallisessa $5\,\text{V}$:n tai $9\,\text{V}$:n piirissä vastus on siis turvallisella alueella, vaikka koko jännite olisi vastuksen yli.
 
 ## fy6-6-L2-04
@@ -148,7 +148,7 @@
 **Annettu:** ilman lämpötila $22{,}0\,{}^\circ\text{C}$ ja taulukon mittaukset $(U;\ I;\ T)$: $(3{,}0\,\text{V};\ 0{,}064\,\text{A};\ 24{,}4\,{}^\circ\text{C})$, $(6{,}0\,\text{V};\ 0{,}127\,\text{A};\ 31{,}0\,{}^\circ\text{C})$, $(9{,}0\,\text{V};\ 0{,}192\,\text{A};\ 42{,}6\,{}^\circ\text{C})$, $(12{,}0\,\text{V};\ 0{,}254\,\text{A};\ 58{,}9\,{}^\circ\text{C})$ ja $(15{,}0\,\text{V};\ 0{,}320\,\text{A};\ 80{,}2\,{}^\circ\text{C})$
 **Kysytty:** sovitetun suoran kulmakerroin $k$ eli lämpötilan nousu yhtä wattia kohti yksikössä K/W
 **Periaate:** Vastuksen sähköteho on $P = UI$. Lämpötila vakiintuu, kun ympäristöön siirtyvä teho on yhtä suuri kuin vastukseen tuleva sähköteho. Vastus lämpenee, kunnes ympäristöön siirtyvä teho vie pois kaiken tulevan tehon. Ympäristöön siirtyvä teho on likimain verrannollinen lämpötilaeroon, kun lämpötilaero on pieni. Silloin vakiintunut nousu $\Delta T = T - 22{,}0\,{}^\circ\text{C}$ on verrannollinen tehoon. Kun $P = 0$, on $\Delta T = 0$. Siksi suora kulkee origon kautta.
-**Kuvaajan lukeminen:** Tehot ovat $P = UI$: $0{,}192\,\text{W}$, $0{,}762\,\text{W}$, $1{,}73\,\text{W}$, $3{,}05\,\text{W}$ ja $4{,}80\,\text{W}$. Lämpötilan nousut ovat $2{,}4\,\text{K}$, $9{,}0\,\text{K}$, $20{,}6\,\text{K}$, $36{,}9\,\text{K}$ ja $58{,}2\,\text{K}$. Pisteet $(P;\ \Delta T)$ ovat suoralla. Suoran molemmille puolille jää pisteitä. Sovitettu suora kulkee origon ja pisteen $(4{,}80\,\text{W};\ 58\,\text{K})$ kautta.
+**Kuvaajan lukeminen:** Tehot ovat $P = UI$: $0{,}192\,\text{W}$, $0{,}762\,\text{W}$, $1{,}73\,\text{W}$, $3{,}05\,\text{W}$ ja $4{,}80\,\text{W}$. Lämpötilan nousut ovat $2{,}4\,\text{K}$, $9{,}0\,\text{K}$, $20{,}6\,\text{K}$, $36{,}9\,\text{K}$ ja $58{,}2\,\text{K}$. Pisteet $(P;\ \Delta T)$ ovat likimain suoralla. Suoran molemmille puolille jää pisteitä. Sovitettu suora kulkee origon ja pisteen $(4{,}80\,\text{W};\ 58\,\text{K})$ kautta.
 **Kaava:** $$\begin{aligned} \Delta T &= kP \\ k &= \dfrac{\Delta T}{P} \end{aligned}$$
 **Muunnokset:** Ei tarvita: lämpötilan muutos $1\,{}^\circ\text{C} = 1\,\text{K}$.
 **Sijoitus:** $k = \dfrac{58\,\text{K}}{4{,}80\,\text{W}} = 12{,}1\,\tfrac{\text{K}}{\text{W}}$
@@ -170,7 +170,7 @@ Lamppu kuumenee ja hehkulangan resistanssi kasvaa. Siksi virta kasvaa vähemmän
 ## fy6-6-L2-07
 **Annettu:** sarjassa lamppu A: $U_\text{A} = 9{,}0\,\text{V}$, lamppu B: $U_\text{B} = 3{,}0\,\text{V}$, virta $I = 0{,}50\,\text{A}$ molemmissa
 **Kysytty:** tehojen erotus $P_\text{A} - P_\text{B}$ watteina sekä oppilaan päättelyn virhe
-**Periaate:** Sarjaankytkennässä komponentit ovat samassa silmukassa. Siksi sama virta kulkee niiden kaikkien läpi, eikä virta kulu lampussa loppuun. Oppilaan väite, että kirkkaampi lamppu kuluttaa vähemmän virtaa, on väärä. Taulukon mukaan virta on $0{,}50\,\text{A}$ molemmissa. Teho riippuu virran lisäksi komponentin jännitteestä, $P = UI$. Kirkkaampi lamppu A on se, jonka yli on suurempi jännite. Sen teho on siis suurempi, ei pienempi.
+**Periaate:** Sarjaankytkennässä komponentit ovat samassa silmukassa. Siksi sama virta kulkee niiden kaikkien läpi, eikä virta kulu lampussa. Oppilaan väite, että kirkkaampi lamppu kuluttaa vähemmän virtaa, on väärä. Taulukon mukaan virta on $0{,}50\,\text{A}$ molemmissa. Teho riippuu virran lisäksi komponentin jännitteestä, $P = UI$. Kirkkaampi lamppu A on se, jonka yli on suurempi jännite. Sen teho on siis suurempi, ei pienempi.
 **Kaava:** $$\begin{aligned} P_\text{A} &= U_\text{A} I \\ P_\text{B} &= U_\text{B} I \\ P_\text{A} - P_\text{B} &= (U_\text{A} - U_\text{B})\,I \end{aligned}$$
 **Muunnokset:** Ei tarvita: $\text{V} \cdot \text{A} = \text{W}$.
 **Sijoitus:** $P_\text{A} = 9{,}0\,\text{V} \cdot 0{,}50\,\text{A} = 4{,}5\,\text{W}$ ja $P_\text{B} = 3{,}0\,\text{V} \cdot 0{,}50\,\text{A} = 1{,}5\,\text{W}$, joten $P_\text{A} - P_\text{B} = 3{,}0\,\text{W}$
@@ -198,7 +198,7 @@ Vastuksen $R_1$ teho $1331\,\text{W}$ jää alle rajan $1400\,\text{W}$. Vastuks
 **Sijoitus:** $R_\text{L} = \dfrac{(230\,\text{V})^2}{2000\,\text{W}} = 26{,}45\,\Omega$. Ohut johto: $I = \dfrac{230\,\text{V}}{26{,}45\,\Omega + 2{,}4\,\Omega} = 7{,}97\,\text{A}$ ja $P_\text{o} = 2{,}4\,\Omega \cdot (7{,}97\,\text{A})^2 = 152{,}5\,\text{W}$. Paksu johto: $I = \dfrac{230\,\text{V}}{26{,}45\,\Omega + 0{,}71\,\Omega} = 8{,}47\,\text{A}$ ja $P_\text{p} = 0{,}71\,\Omega \cdot (8{,}47\,\text{A})^2 = 50{,}9\,\text{W}$
 **Vastaus:** $152{,}5\,\text{W}$, pyöristettynä $1{,}5 \cdot 10^{2}\,\text{W}$ eli noin $150\,\text{W}$ ohuessa johdossa ja $51\,\text{W}$ paksussa. Vastaus on annettu kahdella merkitsevällä numerolla kuten resistanssissa $2{,}4\,\Omega$. Virta on molemmilla johdoilla lähes sama, $7{,}97\,\text{A}$ ja $8{,}47\,\text{A}$. Siksi johdon teho $RI^2$ riippuu lähinnä johdon resistanssista.
 
-Ohuen johdon resistanssi on noin $3{,}4$-kertainen ja teho noin kolminkertainen. Rullalla oleva ohut johto jäähtyy huonosti, joten se lämpenee. Kuormitettu johtokela kannattaa kelata auki. Johdon sallittua virtaa ei saa ylittää. Paksussa johdossa muuttuu vähemmän energiaa, joten se pysyy viileämpänä.
+Ohuen johdon resistanssi on noin $3{,}4$-kertainen ja teho noin kolminkertainen. Rullalla oleva ohut johto jäähtyy huonosti, joten se lämpenee. Kun rullalla olevaa johtoa käytetään, se kannattaa kelata kokonaan pois rullalta. Johdon sallittua virtaa ei saa ylittää. Paksussa johdossa muuttuu vähemmän energiaa, joten se pysyy viileämpänä.
 **Järkevyys:** Ohuen johdon kanssa lämmittimen teho on $$\begin{aligned} &26{,}45\,\Omega \cdot (7{,}97\,\text{A})^2 \\ &= 1681\,\text{W} \end{aligned}$$. Yhdessä johdon kanssa teho on $$\begin{aligned} &1681\,\text{W} + 152{,}5\,\text{W} \\ &= 1834\,\text{W} \end{aligned}$$. Tämä on sama kuin lähteen teho $230\,\text{V} \cdot 7{,}97\,\text{A} = 1834\,\text{W}$. Lämmitin saa siis ohuen johdon takia noin $1681\,\text{W}$ nimellistehon $2000\,\text{W}$ sijaan.
 
 ## fy6-6-L2-08

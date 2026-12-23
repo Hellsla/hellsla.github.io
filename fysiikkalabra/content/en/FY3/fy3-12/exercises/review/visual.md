@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 771588436413fa23
+CONTENT-HASH: bee70eca4a4c93a5
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] Formula blocks (all chapters) — the aligned Formula rows put the left sides right-aligned at "=", so short and long left sides sit in a stepped column; this is readable and consistent with the other aligned blocks, no action needed.
+- [Minor] exercises/solutions.md (15-15 Reasonableness, 15-22) — written divisions use a slash ($36/6$, $0.34/1.0$) — use a colon when next edited.
 
 ## Checked
-- Delta: only the Formula step of the model solutions changed to aligned multi-row blocks (solutions.md).
-- 1280 px, solutions open: fy3-12-open-exercises-L2-1280-4 (five-row reflection block; the earlier-passed earth-flows figure was not re-judged beyond the layout).
-- Rows align at "=", fractions are in display style, subscripts and units upright, nothing clipped or overflowing, order principle then symbolic steps then asked quantity is kept, spacing to the Conversions block intact.
-- No 360/390 px capture of an opened solution; judged from 1280 px captures.
-- Hash run at start and end: unchanged.
+- open-exercises-L2-1280-7, -8, -10 (15-15) and L3-1280-6, -7, -8 (albedo, 15-23).
+- Reworded sentences and formulas render; layout intact.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

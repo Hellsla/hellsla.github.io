@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: eb83f9c2dd5b88f6
+CONTENT-HASH: 1b5f9e90c1f458b9
 
 ## Blocking
 None.
 
 ## Polish
-None in the delta.
+None.
 
 ## Checked
-Delta f811d9ee..HEAD: the visible photon range in two places.
-- 1239.8 eV·nm / 750 nm = 1.65 → 1.7 eV; / 380 nm = 3.26 → 3.3 eV. Both places agree, and no 1.6 is left in the unit.
-- The worked example beside it: 1239.8/405 = 3.06 eV, minus 2.29 eV = 0.77 eV; threshold 541 nm. Unchanged and right.
-- Outside the delta, still open from the audit: A6 (contact potential), A8 (intensity as photon rate only for one colour), A9 (multiphoton absorption with a very strong laser).
-- Merge delta (3f43e997) against the version passed above (48e31ba72eda390a): only "your notes" became "your notebook" in the reflection line of one inquiry.json prompt; no physics, number, option or answer changes.
+Delta review: only the changes since the previous PASS (`git diff origin/main`) and the text around them; not a full review. The page was not opened in a browser.
+
+Intensity note (`inquiry.json:130`, `:269`): agrees with the definition in `unit.md` (energy per square metre per second); for one colour it is proportional to the photon number. Planck solution: 1.602e-19 · 1.12 = 1.794e-19 J; divided by 2.72e14 Hz = 6.596e-34 J s, answer 6.60 unchanged. Laser model answer: 1240 : 650 = 1.9 eV, 1240 : 4.3 = 288 nm; "practically always" and "ordinary laser" are right (multiphoton absorption needs very intense pulses). The `{}\cdot` edit changes no value.

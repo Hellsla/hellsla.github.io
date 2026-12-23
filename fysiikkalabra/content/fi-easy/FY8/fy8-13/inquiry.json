@@ -118,7 +118,7 @@
         },
         {
           "text": "Maaperän ja kallion gammasäteilystä, joka tulee ulkoa kehoon.",
-          "feedback": "Maaperän ja rakennusmateriaalien gammasäteily on osa muuta luonnon säteilyä. Muu luonnon säteily antaa yhdessä avaruuden säteilyn ja kehon omien radioaktiivisten aineiden kanssa yhteensä noin $1{,}1\\,\\text{mSv}$ vuodessa. Suurin yksittäinen lähde on sisäilman radon, noin $4\\,\\text{mSv}$ vuodessa."
+          "feedback": "Maaperän ja rakennusmateriaalien gammasäteily on osa muuta luonnon säteilyä. Muu luonnon säteily antaa yhteensä noin $1{,}1\\,\\text{mSv}$ vuodessa. Siihen kuuluvat myös avaruuden säteily ja kehon omat radioaktiiviset aineet. Suurin yksittäinen lähde on sisäilman radon, noin $4\\,\\text{mSv}$ vuodessa."
         },
         {
           "text": "Avaruudesta tulevasta säteilystä, joka ulottuu maanpinnalle asti.",

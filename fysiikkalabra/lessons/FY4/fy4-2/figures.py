@@ -315,7 +315,7 @@ def _car_pick(fid, label, adir):
     elif adir == "up":
         f.arrow(ox, oy, ox, oy - 70, A_COL, 4, 14); f.tex(ox + 18, oy - 62, r"\overline{a}", "start", A_COL)
     else:
-        f.circle(ox, oy, 5, A_COL, INK, 1.5); f.tex(ox + 16, oy - 8, r"\overline{a} = \\overline{0}", "start", A_COL)
+        f.circle(ox, oy, 5, A_COL, INK, 1.5); f.tex(ox + 16, oy - 8, r"\overline{a} = \overline{0}", "start", A_COL)
     f.line(300, 212, 300, 228, MUTED, 1.5)                              # compass along the road
     f.arrow(296, 220, 176, 220, MUTED, 2.5, 11); f.arrow(304, 220, 424, 220, MUTED, 2.5, 11)
     f.tex(166, 220, r"\text{länsi}", "end", MUTED); f.tex(434, 220, r"\text{itä}", "start", MUTED)

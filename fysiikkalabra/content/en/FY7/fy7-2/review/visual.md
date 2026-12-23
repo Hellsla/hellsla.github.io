@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7bafaa8c8cf3e716
+CONTENT-HASH: 85d734b13ae0c110
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-2…5 (opt-radius) — the dashed grey semicircle (original path) is explained only in the aria-label; say it in the prompt or label it.
-- [Minor] fig-2…5 — the field marks have irregular holes (kept clear of all four orbits), so the uniform field looks patchy; a regular grid drawn behind the arcs would read better.
-- [Minor] fig-2…5 — "slit"/"detector" sit at the bottom edge of the figure (the Finnish labels are shaved there); the shared fix should give a 12 px margin.
+- [Minor] lesson.md, formula paragraph — "The time of one revolution…" hangs after the graph and detector sentences — move it before "The graph below".
+- [Minor] same sentence — "orbit" where the paragraph says "path" — use "path".
+- [Minor] fig-2…5 — irregular gaps in the field marks make the uniform field look patchy — draw a regular grid.
 
 ## Checked
-batch delta review: fig-2…5-390 (bottom edges zoomed), open-ennusta-1280-1; radii r/2, r, 2r, 4r read correctly and labels are whole.
+- Delta: theory-1280-1 and -2 (aurora caption, new revolution sentence), intro-1280, stage-herata-390, stage-ennusta-390-1, open-ennusta-1280-1, fig-2…5-390 (enlarged: labels whole, radii r/2, r, 2r, 4r, arrow at slit points up).
+- Prior-knowledge rows judged from source (box closed in captures).
 
 ## Scores
-illustrations 4 · typography 4 · language 4 · accessibility 4
+illustrations 4 · typography 5 · language 4 · accessibility 4

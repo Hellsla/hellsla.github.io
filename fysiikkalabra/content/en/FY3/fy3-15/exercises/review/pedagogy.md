@@ -1,15 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 1072f188a6e4ddb1
+CONTENT-HASH: 5579c8d593307563
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- fy3-15-L2-10: the same solution's Principle (and the feedback of the "always round up" reason in exercises.json, line 322) still says to round to the nearest power of ten (closer to 1 than to 10), while the closing sentence now uses the factor-3 rule. Same result for 1.7, but the student meets two rules; align both with the factor-3 rule.
-- solutions.md fy3-15-L2-10: "the factor 1.7" reads more easily if the mass is written as 1.7·10^3 t rather than 1700 t.
+- content/en/FY3/fy3-15/exercises/exercises.json:238 — L2-08 asks for the "order of magnitude" but offers 500 MW, which under the coefficient rule is order 10^9 W (the fi source words it the same way) — write "Estimate the thermal power P_L transferred from the condenser to the water. Choose the nearest value."
+- content/en/FY3/fy3-15/exercises/solutions.md:68 — the L1-04 check computes 150/350 = 0.43, which is the answer to L2-09 on the same figure — check with another quantity.
+- content/en/FY3/fy3-15/exercises/solutions.md:177 — answers to the explain/justify parts (L2-05c, L2-06c, L3-01 to L3-05) sit under "Reasonableness" — give them their own labelled answer part.
+- content/en/FY3/fy3-15/exercises/exercises.json:278 — L2-10 does not state the coefficient rule its solution uses, and says "heating value" where the other tasks say "heat of combustion" — add the rule and use one term.
+- content/en/FY3/fy3-15/exercises/solutions.md:328 — L3-05 says "Reading the graph" for a table — write "Reading the table".
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L2-10: 1.728·10^3 t has factor 1.7 < 3, so 10^3 t; the rationale is shorter and clearer than before.
-- Hash the same at start and end.
+- Levels: 9, 10 and 5 tasks, above the minimums; L3-02 is close to Level 2.
+- Answers recomputed for the numeric L2 and L3 tasks; they match the answer boxes within tolerance.
+- L2-10 options and reasons follow the coefficient rule.
+- Solutions can be followed step by step; distractors are misconception-based with repairing feedback.
+- The chain-bars description gives the same powers as the tasks need, without losses or efficiencies.
+- Not checked: the lesson brief in the packet is empty (no comparison with the worked example).
+- Not checked: no captures exist, so phone layout and figure legibility were not judged.

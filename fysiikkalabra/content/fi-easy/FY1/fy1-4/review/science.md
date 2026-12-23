@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 386dfb9c7c53a1bf
+CONTENT-HASH: 95bb9b84b900f2c0
 
 ## Blocking
 
 ## Polish
-- inquiry.json ennuste-2, third option: 78,5 g − 16 g is 62,5 g, and the text gives "noin 61–63 g" without saying why it is a range. A short clause would help, for example "mittauspiste ei ole täsmälleen suoralla". Not an error; the Finnish original has the same wording.
 
 ## Checked
-batch delta review: ennuste-2 feedback recomputed from the prompt's six points: 20 ml · 0,80 g/ml = 16 g, 78,5 g − 16 g = 62,5 g; best intercept 61,3 g with the slope locked at 0,80 g/ml, 62,3 g with a free fit (slope 0,787 g/ml), so 61–63 g covers all three and agrees with the "noin 61 g" of the correct option and the koe-2 model answer; still exactly one correct option.
+- Delta, interpolation paragraph: the removed sentence "Sen ulkopuolelta mittaukset eivät kerro mitään" was too absolute and is not in the Finnish original. The rest still says that the measurements support the model only in the measured range, and the next paragraph gives the assumption behind extrapolation and calls the result only an estimate.
+- Delta, slope section: Δ as a change is final value minus initial value, Δx = x_2 − x_1, consistent with k = Δy/Δx above it; "yleensä" leaves room for the uncertainty meaning used again in fy1-8.
+- The reference to fy1-3 is right: there Δx and Δt are the virhearvio, written after ±, for example 4,4 s ± 0,2 s.
+- Both passages say the same as the approved Finnish lesson.
+- Hash 95bb9b84b900f2c0 at the start and the end.

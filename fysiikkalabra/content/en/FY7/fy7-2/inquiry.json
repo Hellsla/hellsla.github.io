@@ -7,7 +7,8 @@
     "calculate the speed of a particle in a velocity selector and its mass in a mass spectrometer."
   ],
   "prior": [
-    "A charged particle in an electric field is acted on by a force of magnitude $F = |q|E$ (chapter *Uniform electric field*), and on travelling across an accelerating voltage $U$ it gains energy $W = |q|U$ (chapter *Potential energy and potential in an electric field*)",
+    "A charged particle in an electric field is acted on by a force of magnitude $F = |q|E$ (chapter *Uniform electric field*)",
+    "On travelling across an accelerating voltage $U$ a charged particle gains energy $W = |q|U$ (chapter *Potential energy and potential in an electric field*)",
     "The strength of a magnetic field is the magnetic flux density $B$, whose unit is the tesla (chapter *Magnets, the magnetic dipole and the magnetic field*)",
     "In uniform circular motion the net force points towards the centre of the path and has magnitude $\\tfrac{mv^2}{r}$ (chapter *Centripetal acceleration and the equation of motion in a circle*)"
   ],

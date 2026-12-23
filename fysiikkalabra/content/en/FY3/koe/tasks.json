@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: force as a measure of interaction and work, the thermodynamic system and temperature, pressure and hydrostatic pressure, internal energy and heat, the warming of matter and changes of state, thermal expansion, changes of state of gases and the equation of state of an ideal gas, heat engines and energy production, and heat transfer and climate change. The constants and material values that the tasks need are given in them. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: force as a measure of interaction and work, the thermodynamic system and temperature, pressure and hydrostatic pressure, internal energy and heat, the warming of matter and changes of state, thermal expansion, gas processes and the equation of state of an ideal gas, heat engines and energy production, and heat transfer and climate change. The constants and material values that the tasks need are given in them. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -503,12 +503,12 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$20\\,\\text{kJ} + 400\\,\\text{kJ} + 503\\,\\text{kJ}$."
+       "detail": "$20.06\\,\\text{kJ} + 399.6\\,\\text{kJ} + 502.8\\,\\text{kJ}$."
       },
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$Q \\approx 920\\,\\text{kJ}$."
+       "detail": "$Q \\approx 922\\,\\text{kJ}$."
       }
      ]
     },
@@ -682,7 +682,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "The network extends to a hill where the pipe is $35\\,\\text{m}$ higher than the pumping station. What is the pressure of the water there when the water is at rest?",
+     "text": "The network extends to a hill where the pipe is $35.0\\,\\text{m}$ higher than the pumping station. What is the pressure of the water there when the water is at rest?",
      "answer": {
       "value": 325,
       "unit": "kPa",
@@ -869,7 +869,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$\\Delta t \\approx 7.6\\,\\text{min} \\approx 457\\,\\text{s}$ and $m_\\text{ice} = 0.400\\,\\text{kg}$."
+       "detail": "$\\Delta t \\approx 7.6\\,\\text{min} = 456\\,\\text{s}$ and $m_\\text{ice} = 0.400\\,\\text{kg}$."
       },
       {
        "key": "units_precision",

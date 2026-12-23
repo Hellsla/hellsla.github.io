@@ -140,7 +140,7 @@ The air has already left, so under the lid there is only water vapour and the wh
 
 **Substitution:** $p = 101\,\text{kPa} + 80\,\text{kPa} = 181\,\text{kPa}$, which is between the rows $169.2\,\text{kPa}$ and $198.7\,\text{kPa}$. $T = 115\,{}^\circ\text{C} + 5\,{}^\circ\text{C} \cdot \dfrac{11.8\,\text{kPa}}{29.5\,\text{kPa}} = 115\,{}^\circ\text{C} + 2.0\,{}^\circ\text{C} = 117\,{}^\circ\text{C}$
 **Answer:** $T \approx 117\,{}^\circ\text{C}$ to the nearest degree: the gauge pressure of the valve is given to two figures, and between the values of the table the curve bends slightly.
-**Reasonableness:** The temperature is between $115\,{}^\circ\text{C}$ and $120\,{}^\circ\text{C}$ of the table and closer to $115\,{}^\circ\text{C}$, just like the pressure lies between theirs. If the gauge pressure $80\,\text{kPa}$ had been read from the table as such, the boiling temperature would have come out below $95\,{}^\circ\text{C}$, which is impossible for a cooker whose pressure is higher than the outside air.
+**Reasonableness:** The temperature is between $115\,{}^\circ\text{C}$ and $120\,{}^\circ\text{C}$ of the table and closer to $115\,{}^\circ\text{C}$, just as the pressure lies relative to the two corresponding table pressures. If the gauge pressure $80\,\text{kPa}$ had been read from the table as such, the boiling temperature would have come out below $95\,{}^\circ\text{C}$, which is impossible for a cooker whose pressure is higher than the outside air.
 
 ### b)
 **Find:** why the boiling temperature is higher and why food cooks faster

@@ -1,18 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 250518ce070eda9b
-SCOPE: delta md-paragraphs,numbers,typography from eabed0026abee629 base 5b3ca4f
+CONTENT-HASH: 0a7eccd46fa1fb7f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Earlier polish items stand unchanged (not touched by this diff).
-- Kaava-lohkon rivit ovat lyhyitä, mahtuvat 360 px:n näyttöön eikä mitään leikkaudu.
+- fy6-15/exercises/solutions.md L3-02 - 'Raja on suuntaa antava' follows two limits, so it is unclear which is meant - 'Nämä rajat ovat vain suuntaa antavia. Joillakin ihmisillä ne ovat pienempiä.'
 
 ## Checked
-- Diff is the queue 8g change: the Kaava/Formula step now starts from basic-principle equations (P_k = UI_k, I = sum of I_k, Ohm's law per part, U = sum of parts, P = RI^2) and ends in the working formula; the order is principle, then derivation, then result, which a student who could not solve the task can follow.
-- Prose changes in solutions are reflow only (one sentence per paragraph); I compared the words removed and added and found no change in meaning, numbers or answers.
-- Series-resistance derivation (U_body + U_k) and the step-voltage lines are consistent with the chapter and with the previous chapter's Ohm's law; no step skipped.
-- Task texts, levels, counts and answers untouched; level mix as passed earlier.
-- Disk check: the aligned blocks render as separate lines in solutions.md (the packet diff shows them collapsed, a display artefact).
-- Hash unchanged at start and end.
+- Delta section of the packet read (previous report, diff, figure list); exercise brief not re-read.
+- The added caveat in L3-02 keeps the conclusion that shoes are not protection and does not alter the answer.
+- No captures opened.

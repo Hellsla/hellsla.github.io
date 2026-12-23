@@ -398,7 +398,7 @@
         "Selitin, että energia otetaan varastoon silloin kun sitä on liikaa ja otetaan käyttöön myöhemmin.",
         "Sanoin, että osa energiasta muuttuu muunnoksissa lämmöksi, joten häviö on siirtohäviön kaltainen."
       ],
-      "model": "Yöllä syntyvä ylimääräinen tuulisähkö voidaan viedä varastoon. Akussa energia varastoituu kemialliseksi energiaksi. Pumppuvoimalassa vesi pumpataan ylempään altaaseen, ja se varastoituu potentiaalienergiaksi. Lämpövarastossa kuuma vesi säilyttää lämpöenergiaa. Päivällä energia otetaan varastosta takaisin käyttöön. Energiaa on siis siirretty ajassa. Varastoinnissa energia muunnetaan toiseen lajiin ja takaisin. Jokaisessa muunnoksessa osa energiasta muuttuu lämmöksi ympäristöön. Siksi takaisin saatu energia on viedystä pienempi. Ero on häviö, kuten siirtohäviössä."
+      "model": "Yöllä syntyvä ylimääräinen tuulisähkö voidaan viedä varastoon. Akussa energia varastoituu kemialliseksi energiaksi. Pumppuvoimalassa vesi pumpataan ylempään altaaseen, ja energia varastoituu veden potentiaalienergiaksi. Lämpövarastossa kuuma vesi säilyttää lämpöenergiaa. Päivällä energia otetaan varastosta takaisin käyttöön. Energiaa on siis siirretty ajassa. Varastoinnissa energia muunnetaan toiseen lajiin ja takaisin. Jokaisessa muunnoksessa osa energiasta muuttuu lämmöksi ympäristöön. Siksi takaisin saatu energia on viedystä pienempi. Ero on häviö, kuten siirtohäviössä."
     },
     {
       "id": "lahtolippu",

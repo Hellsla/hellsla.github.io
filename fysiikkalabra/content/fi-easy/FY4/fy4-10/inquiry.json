@@ -222,7 +222,7 @@
           },
           {
             "text": "Sekä kokonaisliikemäärä että liike-energia säilyvät joka rivillä.",
-            "feedback": "Katso liike-energian sarakkeita. Mallin arvoissa $E_\\text{k}$ on $0{,}072\\,\\text{J}$, mutta $E_\\text{k}'$ on vain $0{,}029$–$0{,}048\\,\\text{J}$. Liikemäärä säilyy, liike-energia ei."
+            "feedback": "Vertaa liike-energian saraketta alkuarvoon. Mallin arvoissa ennen törmäystä $E_\\text{k}$ oli $0{,}072\\,\\text{J}$, mutta $E_\\text{k}'$ on vain $0{,}029$–$0{,}048\\,\\text{J}$. Liikemäärä säilyy, liike-energia ei."
           },
           {
             "text": "Kokonaisliikemäärä pienenee, koska raskaampi vaunu 2 jarruttaa vaunua 1.",
@@ -303,7 +303,7 @@
           {
             "text": "Sekä liikemäärä että liike-energia säilyvät. Massat ratkaisevat vaunujen nopeudet.",
             "correct": true,
-            "feedback": "Oikein. Mallin arvoissa $p_\\text{kok}' = 0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k}' = 0{,}072\\,\\text{J}$ joka rivillä. Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\\,\\text{m/s}$). Samanmassainen vaunu vaihtaa nopeutta. Raskaampi vaunu saa vaunun 1 kimpoamaan takaisin ($v_1' = -0{,}12\\,\\text{m/s}$)."
+            "feedback": "Oikein. Mallin arvoissa $p_\\text{kok}' = 0{,}240\\,\\text{kg}\\cdot\\text{m/s}$ ja $E_\\text{k}' = 0{,}072\\,\\text{J}$ joka rivillä. Kevyempi vaunu 2 lähtee nopeammin kuin vaunu 1 tuli ($0{,}80\\,\\text{m/s}$). Samanmassaiset vaunut vaihtavat nopeudet keskenään. Raskaampi vaunu saa vaunun 1 kimpoamaan takaisin ($v_1' = -0{,}12\\,\\text{m/s}$)."
           },
           {
             "text": "Vaunu 1 pysähtyy aina. Koko liikemäärä siirtyy vaunulle 2, olipa sen massa mikä tahansa.",
@@ -425,7 +425,7 @@
       "type": "choice",
       "title": "Etsi virhe",
       "optional": true,
-      "prompt": "Ilmatyynyradalla $0{,}50\\,\\text{kg}$:n vaunu liikkuu nopeudella $0{,}40\\,\\text{m/s}$ oikealle. $0{,}30\\,\\text{kg}$:n vaunu liikkuu nopeudella $0{,}60\\,\\text{m/s}$ vasemmalle. Vaunut törmäävät ja jäävät kiinni toisiinsa. Opiskelija laskee: $v' = \\dfrac{0{,}50 \\cdot 0{,}40 + 0{,}30 \\cdot 0{,}60}{0{,}80}\\,\\text{m/s} \\approx 0{,}48\\,\\text{m/s}$ oikealle. Missä on virhe?",
+      "prompt": "Ilmatyynyradalla $0{,}50\\,\\text{kg}$:n vaunu liikkuu nopeudella $0{,}40\\,\\text{m/s}$ oikealle. $0{,}30\\,\\text{kg}$:n vaunu liikkuu nopeudella $0{,}60\\,\\text{m/s}$ vasemmalle. Vaunut törmäävät ja jäävät kiinni toisiinsa. Opiskelija laskee: $v' = \\dfrac{0{,}50 \\cdot 0{,}40 + 0{,}30 \\cdot 0{,}60}{0{,}80}\\,\\text{m/s}$ $\\approx 0{,}48\\,\\text{m/s}$ oikealle. Missä on virhe?",
       "choices": [
         {
           "text": "Vasemmalle liikkuvan vaunun nopeus ja liikemäärä ovat negatiivisia: $0{,}30 \\cdot (-0{,}60)$.",

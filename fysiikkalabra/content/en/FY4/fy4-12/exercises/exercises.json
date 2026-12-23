@@ -148,7 +148,13 @@
       "figure": "fy4-12/kaksi-karrya",
       "answer": 3.75,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Check what the distance between the carts is at this moment: read the position of both carts from the graph."},
+        {"value": 6.25, "feedback": "At this moment the distance is right, but the carts have already passed each other. The question asks for the first moment."},
+        {"value": 7.5, "feedback": "The carts move in different directions. Use signs to take the directions of the velocities into account."},
+        {"value": 1.25, "feedback": "The carts do not start from the same place. Include the initial distance."}
+      ]
     },
     {
       "id": "fy4-12-L2-05",
@@ -342,7 +348,7 @@
     {
       "id": "fy4-12-L3-05",
       "level": 3,
-      "text": "Sample situation: a cyclist rides at a constant velocity and passes the stop line of a traffic light at the moment $t = 0$. The position $x$ of the cyclist, measured from the stop line, was measured by video analysis (table, sample data).\n\nA car standing at the stop line starts moving $1.5\\,\\text{s}$ after the cyclist has passed and accelerates uniformly with an acceleration of $2.0\\,\\text{m/s}^2$ in the same direction. The area has a speed limit of $40\\,\\text{km/h}$.\n\na) Determine the velocity of the cyclist from the table.\n\nb) At what place does the car pass the cyclist, and when, counted from the moment the cyclist passed?\n\nc) What is the velocity of the car at the moment of passing, and does the model obey the speed limit? How would the limit change the result?\n\nThe answer box takes the place of passing in part b).",
+      "text": "Sample situation: a cyclist rides at a constant velocity and passes the stop line of a traffic light at the moment $t = 0$. The position $x$ of the cyclist, measured from the stop line, was measured by video analysis (table, sample data).\n\nA car standing at the stop line starts moving $1.5\\,\\text{s}$ after the cyclist has passed the stop line and accelerates uniformly with an acceleration of $2.0\\,\\text{m/s}^2$ in the same direction. The area has a speed limit of $40\\,\\text{km/h}$.\n\na) Determine the velocity of the cyclist from the table.\n\nb) At what place does the car pass the cyclist, and when, counted from the moment $t = 0$?\n\nc) What is the velocity of the car at the moment of passing, and does the model obey the speed limit? How would the limit change the result?\n\nThe answer box takes the place of passing in part b).",
       "kind": [
         "data",
         "model"

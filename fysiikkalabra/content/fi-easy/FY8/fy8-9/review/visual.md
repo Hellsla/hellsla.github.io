@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f2a9c4e680e2ecd6
+CONTENT-HASH: e9730de29572413d
 
 ## Blocking
 (none)
@@ -8,9 +8,9 @@ CONTENT-HASH: f2a9c4e680e2ecd6
 (none)
 
 ## Checked
-- Delta round 2: the diff is one sentence in inquiry.json simulaatio.calc. Read the new text: fluent Finnish, all symbols and the interval in inline LaTeX ($\Delta t$, $\lambda \Delta t$), no plain quantities, the glossary's terms kept. "oli se säilynyt kuinka kauan tahansa" is clear and says what the memorylessness means.
-- Opened sim-t50-390 and sim-1280: the simulation layout, the drawing and the KaTeX readout survived the change, nothing clipped. The calc box (Laskennan selitys) is collapsed in the captures; I judged it from source.
-- Everything else was passed in round 1 and is unchanged.
+- Delta: opening question and reflection prompt ("näin" changed to "niin"; the previous Minor is resolved).
+- Own Playwright viewport captures of preview/fi-easy/fy8-9.html at 360 px only (page top, reflection), viewed as one sheet; the hero figure shows in the top capture.
+- Wording natural; the two places agree; LaTeX renders; page scrollWidth 360. Hook, 1280 px and other sections not reopened.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

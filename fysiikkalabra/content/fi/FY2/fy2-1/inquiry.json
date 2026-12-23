@@ -249,7 +249,7 @@
         "choices": [
           {
             "text": "Mekaaninen energia pienenee ja lämpöenergia kasvaa, ja kokonaisenergia pysyy samana.",
-            "feedback": "Oikein. Mekaaninen energia pienenee noin $981\\,\\text{J}$:sta noin $143\\,\\text{J}$:iin, ja lämpöenergia kasvaa nollasta noin $838\\,\\text{J}$:iin. Kokonaisenergia pysyy $981\\,\\text{J}$:na.",
+            "feedback": "Oikein. Mekaaninen energia pienenee ja lämpöenergia kasvaa. Esimerkiksi hetkellä $16\\,\\text{s}$ mekaaninen energia on enää noin $143\\,\\text{J}$ ja lämpöenergia noin $838\\,\\text{J}$. Kokonaisenergia pysyy $981\\,\\text{J}$:na.",
             "correct": true
           },
           {

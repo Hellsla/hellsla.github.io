@@ -238,7 +238,7 @@ The measurements support the model only in the range that was measured, so estim
 If the points curve systematically around the line, for example the points at the ends are above the line and the points in the middle below it, the linear model does not fit.
 
 ```pysahdy
-The voltage $U$ was measured for the load $x$ in the range $x = 2\ldots 10$. Which result for the voltage $U$ is more reliable, the one at $x = 6$ or the one at $x = 30$?
+The voltage $U$ was measured for the load $x$ in the range $x = 2\ldots 10$, and a straight line was fitted to the points. Which result for the voltage $U$ is more reliable, the one at $x = 6$ or the one at $x = 30$?
 ---
 The one at $x = 6$. It lies within the measured range (interpolation). At $x = 30$ the line is extended beyond that range (extrapolation), so the result is only an estimate.
 ```

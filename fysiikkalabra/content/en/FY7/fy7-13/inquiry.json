@@ -101,8 +101,8 @@
       "stage": "tutki",
       "type": "sim",
       "text": "A laser beam passes through a grating onto a screen. Change the line density of the grating, the wavelength of the light and the distance of the screen, and follow where the dots land.",
-      "howto": "Adjust the line density $N$ of the grating, that is the number of lines per millimetre, the wavelength $\\lambda$ of the laser and the distance $L$ from the grating to the screen. The picture is from above: the laser is on the left, the grating in front of it and the screen on the right. The scale of the screen shows the distance $x$ from the central maximum in centimetres. The arc shows the angle $\\theta_1$ of the first order from the direction of the beam. A faint ray that does not hit the screen is a maximum that goes past the edge of the screen. From the readouts you see the grating spacing $d$, the angles and distances of the first two orders and the number of maxima.",
-      "model": "The laser beam arrives perpendicular to the grating, and the screen is perpendicular to the beam. The light has one wavelength. The picture is to scale: the screen is $1.80\\,\\text{m}$ wide. The model calculates only the directions of the maxima. The dimming of the dots of higher orders is only an illustration, not a calculated value, and the effect of the width of the slits is not shown in the model. The readouts are values calculated by the model, not measurements.",
+      "howto": "Adjust the line density $N$ of the grating, that is the number of lines per millimetre, the wavelength $\\lambda$ of the laser and the distance $L$ from the grating to the screen. The picture is from above: the laser is on the left, the grating in front of it and the screen on the right. The scale of the screen shows the distance $x$ from the central maximum in centimetres. The arc shows the angle $\\theta_1$ of the first order from the direction of the beam. A faint ray that does not hit the screen is a maximum that goes past the edge of the screen. From the readouts you see the grating spacing $d$, the angles and distances of the first two orders and the number of maxima. *Slits* chooses a grating, a double slit or a single slit. The graph shows the intensity of the light on the screen.",
+      "model": "The laser beam arrives perpendicular to the grating, and the screen is perpendicular to the beam. The light has one wavelength. The picture is to scale: the screen is $1.80\\,\\text{m}$ wide. With the grating, the model calculates only the directions of the maxima. The dimming of the dots of higher orders is only an illustration, not a calculated value, and the effect of the width of the slits is not shown with the grating. With the double slit and the single slit, the graph shows the intensity calculated by the model far from the slits. The intensity is given relative to the largest value of the pattern, so the graph does not show that a narrower slit makes the pattern dimmer. The slits are not drawn to scale. The readouts are values calculated by the model, not measurements.",
       "calc": "The grating spacing is calculated from the line density:\n\n$$d = \\frac{1\\,\\text{mm}}{N}$$\n\nThe maximum of order $k$ is in the direction for which $d\\sin\\theta = k\\lambda$. A maximum forms only when $k\\lambda < d$, so the number of maxima is $2k_\\text{max} + 1$, where $k_\\text{max}$ is the largest whole number that satisfies this condition. On the screen the distance of a maximum from the central maximum is $x = L\\tan\\theta$."
     },
     {
@@ -112,16 +112,19 @@
       "title": "Experiment 1: line density of the grating",
       "intro": "Test prediction 1. The wavelength is $650\\,\\text{nm}$ and the distance of the screen is $1.00\\,\\text{m}$; change only the line density $N$. Record at least the values $300$, $600$ and $1000$. Follow the angle $\\theta_1$ and the distance $x_1$.",
       "initial": {
+        "raot": "hila",
         "N": 300,
         "lambda": 650,
-        "L": 1.0
+        "L": 1
       },
       "locked": [
+        "raot",
         "lambda",
         "L"
       ],
       "vary": "N",
       "names": {
+        "raot": "slits",
         "N": "line density N",
         "lambda": "wavelength λ",
         "L": "screen distance L"
@@ -169,16 +172,19 @@
       "title": "Experiment 2: wavelength",
       "intro": "Test prediction 2. The grating has $600$ lines per millimetre and the distance of the screen is $1.00\\,\\text{m}$; change only the wavelength $\\lambda$. Record at least blue $450\\,\\text{nm}$, green $532\\,\\text{nm}$ and red $650\\,\\text{nm}$.",
       "initial": {
+        "raot": "hila",
         "N": 600,
         "lambda": 450,
-        "L": 1.0
+        "L": 1
       },
       "locked": [
+        "raot",
         "N",
         "L"
       ],
       "vary": "lambda",
       "names": {
+        "raot": "slits",
         "N": "line density N",
         "lambda": "wavelength λ",
         "L": "screen distance L"
@@ -230,16 +236,19 @@
       "title": "Extra experiment: distance of the screen",
       "intro": "The grating has $300$ lines per millimetre and the wavelength is $650\\,\\text{nm}$; change only the distance $L$ of the screen. Record at least the values $0.50\\,\\text{m}$, $1.00\\,\\text{m}$ and $2.00\\,\\text{m}$. Does the angle $\\theta_1$ change, and how does the distance $x_1$ change?",
       "initial": {
+        "raot": "hila",
         "N": 300,
         "lambda": 650,
         "L": 0.5
       },
       "locked": [
+        "raot",
         "N",
         "lambda"
       ],
       "vary": "L",
       "names": {
+        "raot": "slits",
         "N": "line density N",
         "lambda": "wavelength λ",
         "L": "screen distance L"

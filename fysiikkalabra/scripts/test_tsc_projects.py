@@ -26,6 +26,9 @@ expect("every card has a picture (file and text alternative) that is a file of k
 expect("the page validates", jaksot.validate_pages(J) == [], jaksot.validate_pages(J))
 expect("each card shows its picture inside the card, with the text alternative", html.count('class="kr-card-fig"') == 12 and html.count('role="img" aria-label=') >= 12)
 expect("each card has an anchor (proj-a1 ...) the table links to", all(f'id="proj-{c["title"].split()[0].lower()}"' in html and f'href="#proj-{c["title"].split()[0].lower()}"' in html for _, c in cards))
+built = [(p["file"], jaksot.page_body(J, d, p["file"])) for p in d["pages"] if p.get("title")]
+labels = [(f, x) for f, h in built for x in re.findall(r'data-label="([^"]*)"', h) if "$" in x or "\\" in x]
+expect("no table card label holds raw LaTeX on any page of the unit", len(built) > 10 and not labels, (len(built), labels[:3]))
 rows = re.findall(r'<tr data-mission="([a-d])"><th scope="row"><a href="#(proj-[a-d]\d)">([^<]*)</a></th><td data-label="[^"]*">([^<]*)</td><td data-label="[^"]*">([^<]*)</td></tr>', html)
 expect("the table has one row per card, in the cards' order, with the project's own title", [(m, t) for m, _, t, _, _ in rows] == [(m, jaksot.esc(c["title"])) for m, c in cards], rows)
 expect("each row's question is the first sentence of the card's own text (nothing written twice)", all(q == jaksot.esc(jaksot._first_sentence(c["text"])) for (_, _, _, _, q), (_, c) in zip(rows, cards)))

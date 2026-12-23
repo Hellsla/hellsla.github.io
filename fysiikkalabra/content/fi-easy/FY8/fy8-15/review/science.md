@@ -1,14 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 6e2bb22260bd5517
+CONTENT-HASH: 93fef00823f88b99
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
-
-## Vanhan sisällön löydökset
-(none)
+- inquiry.json, tarkistus-2 (hint 2, mistake 0,333 and the solution) — "Kvarkin d̄ varaus" calls an antiquark a quark in the very item that tests the difference — "Antikvarkin d̄ varaus".
+- inquiry.json:11 — "Massa ja energia ovat sama asia eri muodossa" is loose — "Massaa vastaa energia E = mc²".
+- Figure skaalat — a faint outline of the removed sixth electron remains at the lower left of the atom; no wrong physics — clean the picture (carried).
 
 ## Checked
-batch delta review: in the quark-combination box (line 233) the charges were recomputed: $u\bar{d} = +e$, $uud = +e$, $ud = +\tfrac{1}{3}e$. The previous Blocking item is fixed: the answer no longer says a detector "cannot see" the charge. It now says $ud$ is neither a meson nor a baryon, so it does not appear as a free particle. That matches the lesson's confinement text (lines 202–204) and its summary (line 501). It is a fair level-C use of the "only qq̄ and qqq" rule. In the decay box (line 384), $Q = (135 - 140)\,\text{MeV} = -5\,\text{MeV}$. The conclusion is correct: a free particle at rest cannot decay into products with a larger total mass. The $Q$ formula and its sign convention match the rest of the lesson.
+- Every line that differs from the fi version read; numbers, reactions and right options are the same as in fi.
+- Changes since the last PASS: the pictures of the hero and `skaalat`.
+- Hero and `skaalat` viewed: they agree with their alt texts; five electrons and five protons, proton uud.
+- The other five figures viewed: charges, 511 keV, 1,022 MeV and the W⁻ vertex right.
+- Recomputed: neutron decay 0,782 MeV; pion decay 33,912 MeV and its mistakes; muon/electron 207; force ratio 1,2·10³⁶; quark masses 1 % of the proton's.
+- q, B and L summed for every reaction of the tables, the electron capture and the exit ticket: as stated.
+- Conditions kept in the easier text: conservation laws necessary, not always sufficient; proton decay not observed.
+- Hash the same at the start and the end. Not checked from sources: PDG values, the proton lifetime limit.

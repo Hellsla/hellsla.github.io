@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3b01f951d4bbbae1
+CONTENT-HASH: ac2431a7bbc0df04
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/en/FY3/fy3-7/exercises/exercises.json:7 (also :15, :23 and the other added-data tasks) — the data sentence (s, r, c) now follows the question and the answer-unit instruction, against "situation first, question last" — move each data sentence before the question.
+
 ## Checked
-- Delta: only the Reasonableness paragraph of the cool-bag solution changed; the rest is as passed.
-- The data are now stated separately (c = 4.19 kJ/(kg·K), m = 2.0 kg, cm = 8.4 kJ/K), so a student can follow the unit step.
-- The closing sentence now ties the 80 K comparison to melting the ice directly, which is a clearer sanity check.
-- Numbers hold: 2.0 kg of ice takes about 670 kJ, and 670 kJ / 8.4 kJ/K is about 80 K.
+- Delta: every task that needs s, r or the c of water now states it, so no task depends on a table the student may not have.
+- Values agree throughout (s = 334 kJ/kg, r = 2260 kJ/kg, c = 4190 J/(kg K)).
+- L3-02: the broken unit of the stones' c is fixed.
+- No answer, level or solution logic changed.

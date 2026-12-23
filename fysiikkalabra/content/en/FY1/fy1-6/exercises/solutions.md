@@ -125,7 +125,7 @@ The same speed is found by first calculating the speed of A and then the time th
 ## fy1-6-L1-06
 **Find:** whether the hammer or the feather hits the surface of the Moon first, or whether they hit it at the same time.
 **Principle:** The Moon has no atmosphere, so there is no air resistance and the objects are in free fall. In free fall the speed of an object that starts from rest is $v = g\,t$, and the acceleration of free fall $g$ is the same for all objects regardless of mass.
-**Model answer:** The hammer and the feather hit the ground at the same time. The speed of both increases by the same amount every second ($1.62\,\text{m/s}$ on the Moon), so they have the same speed the whole way. On Earth the feather falls more slowly only because air slows a light, wide object the most.
+**Model answer:** The hammer and the feather hit the ground at the same time. The speed of both increases by the same amount every second ($1.62\,\text{m/s}$ on the Moon), so their speeds are equal at every moment. On Earth the feather falls more slowly only because air slows a light, wide object the most.
 
 ## fy1-6-L1-07
 **Find:** what the slope $9.8\,\text{m/s}^2$ of the $(t, v)$ line tells.

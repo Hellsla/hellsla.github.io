@@ -75,7 +75,7 @@ Lasi ei johda sähköä, joten muuttuva magneettikenttä ei saa siinä aikaan vi
 ```
 
 ### Miksi kattilan on oltava terästä tai valurautaa
-Tavalliset kotien induktioliedet on suunniteltu kattiloille, joiden pohjassa on ferromagneettista ainetta, kuten terästä tai valurautaa. Induktiolämmitys ei kuitenkaan aina vaadi ferromagneettista ainetta. Myös muut johteet lämpenevät, jos laite on suunniteltu niille. Ferromagneettinen pohja vahvistaa kelan kenttää ja kokoaa vuon itseensä (luku *Magneetit, magneettinen dipoli ja magneettikenttä*).
+Tavalliset kotien induktioliedet on suunniteltu kattiloille, joiden pohjassa on ferromagneettista ainetta, kuten terästä tai valurautaa. Kaikki teräs ei ole ferromagneettista. Osa ruostumattomista teräksistä ei sovi induktioliedelle, jos pohjassa ei ole ferromagneettista kerrosta. Sopivan pohjan tunnistaa siitä, että magneetti tarttuu siihen. Induktiolämmitys ei kuitenkaan aina vaadi ferromagneettista ainetta. Myös muut johteet lämpenevät, jos laite on suunniteltu niille. Ferromagneettinen pohja vahvistaa kelan kenttää ja kokoaa vuon itseensä (luku *Magneetit, magneettinen dipoli ja magneettikenttä*).
 
 Lisäksi teräs johtaa sähköä huonommin kuin alumiini. Pyörrevirrat kulkevat teräksessä vain ohuessa pintakerroksessa, jonka resistanssi on suuri. Siksi pohjan sisäenergia kasvaa nopeasti samalla kelan virralla.
 
@@ -91,7 +91,7 @@ Kokonaisheijastuminen ei hukkaa valoa, mutta lasi itse vaimentaa sitä. Osa valo
 ### Vaimennus rajoittaa yhteyden pituutta
 Yleisen tietoliikennekuidun vaimennus on valmistajan mukaan enintään $0{,}18\,\text{dB/km}$ aallonpituudella $1550\,\text{nm}$ ja $0{,}32\,\text{dB/km}$ aallonpituudella $1310\,\text{nm}$ (Corning, SMF-28 Ultra -kuidun tuotetiedote, 2016). Vaimennus kertoo, kuinka paljon valon teho pienenee.
 
-Desibeli on tuttu luvusta *Intensiteetti ja desibeliasteikko* (FY5). Jokainen $10\,\text{dB}$ tarkoittaa, että teho pienenee kymmenesosaan. Noin $3\,\text{dB}$ puolittaa tehon. Aallonpituudella $1550\,\text{nm}$ teho siis puolittuu noin $17\,\text{km}$:n matkalla. Matkan $100\,\text{km}$ jälkeen tehosta on jäljellä alle $2\,\%$.
+Desibeli on tuttu luvusta *Intensiteetti ja desibeliasteikko* (FY5). Jokainen $10\,\text{dB}$ tarkoittaa, että teho pienenee kymmenesosaan. Noin $3\,\text{dB}$ puolittaa tehon. Aallonpituudella $1550\,\text{nm}$ teho siis puolittuu noin $17\,\text{km}$:n matkalla. Matkan $100\,\text{km}$ jälkeen tehosta on jäljellä vähintään noin $1{,}6\,\%$.
 
 Vastaanotin tunnistaa pulssit vielä hyvin heikostakin valosta. Pitkillä yhteyksillä valo on silti vahvistettava optisella vahvistimella noin $50$–$100\,\text{km}$:n välein.
 

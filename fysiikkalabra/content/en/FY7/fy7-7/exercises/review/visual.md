@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: dc339fa4c0521c5c
+CONTENT-HASH: 1f919a58653d6740
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] Exercise 7-10 Reasonableness — the unit "r/min" is not a project-wide SI-style unit; it is set upright with a thin space in LaTeX, which is fine; the rotation rate in Given still reads "revolutions per minute", consistent enough. No change needed.
 
 ## Checked
-- Delta (solutions.md: Reasonableness line of 7-10 now has "$1200\,\text{r/min}$"). Opened review/shots/fy7-7-open-exercises-L2-1280-1 and -2 at full size: the number and unit render in KaTeX, upright, thin space, inside the card, the aligned blocks around it are intact, no clipping, overflow or red source. Neighbouring solution 7-12 (same capture) layout unchanged. No figures affected.
+- Delta. The earlier Major (7-19 value 40, 7-22 value 113.7) is fixed: the new feedback says plainly that the peak value was used and that average power uses rms values.
+- contact-7 (level 3, 7-18 to 7-22: layout intact, maths renders, nothing clipped) and open-exercises-L3-1280-5 at full size (7-21 Principle, the changed wording reads well).
+- The other added mistake feedback in the diff was read in the source: clear and in one voice. Feedback appears only after a wrong entry, so no capture shows it.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

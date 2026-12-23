@@ -435,7 +435,7 @@
     "Project link: how does one idea from your book improve or challenge your Mission Project? Write it in one sentence for your Mission Log; you can use it in your article, your 2040 story or your pitch."
    ],
    "ordered": true,
-   "lead": "You have $4\\,\\text{min}$ in your reading group, so choose one question and a speaker (the one who has the clearest answer); the speakers then have $8\\,\\text{min}$ in the mixed group. Take a different role from the one you had last time. The project question is the one to answer if you have time for only one."
+   "lead": "You have $4\\,\\text{min}$ in your reading group, so choose one question and a speaker (the one who has the clearest answer); the speakers then have $8\\,\\text{min}$ in the mixed group. If you are not a speaker, listen to a mixed group and write down one difference between the books. Take a different role from the one you had last time. The project question is the one to answer if you have time for only one."
   },
   {
    "type": "lista",
@@ -525,7 +525,7 @@
    "id": "write",
    "title": "Step 2 · Write your section",
    "text": [
-    "Write $80$ to $120$ words for your section with the scaffold and the starters. Write short sentences. Explain each technical word once. Put every number with its unit, and say which values are examples or simulation values. Write the Results part first if you can: the other parts follow from it.",
+    "Write $80$ to $120$ words for your section with the scaffold and the starters. Write short sentences. Explain each technical word once. Put every number with its unit, and say which values are examples or simulation values. Before anyone starts, agree in the team on the numbers of the Results: the other parts use the same numbers.",
     "Use the checklist in Step 3 to look at your own section before anybody else does. Write one sentence in your notebook about what you are not sure about."
    ]
   },
@@ -563,7 +563,7 @@
    "id": "join",
    "title": "Step 4 · Check the whole article",
    "text": [
-    "Put the sections in the order of the scaffold. One student reads the whole article aloud to the team. Check three things. Do the numbers in Results, Discussion and Conclusion match the table? Does the Conclusion answer the Research question? Does the Discussion say one limit? Fix what is wrong. The article is a draft: in Lesson 15 your team checks the facts and edits it."
+    "Put the sections in the order of the scaffold. One student reads the whole article aloud to the team. Check three things. Do the numbers in Results, Discussion and Conclusion match your test records (Lesson 8, and Lesson 12 if you report version 2)? Does the Conclusion answer the Research question? Does the Discussion say one limit? Fix what is wrong. The article is a draft: in Lesson 15 your team checks the facts and edits it."
    ]
   },
   {
@@ -815,7 +815,7 @@
     {
      "type": "teksti",
      "text": [
-      "Answer: the bars look $7.5$ and $1.8$ units tall, so the bare bar looks about $4.2$ times as tall, but the real drop is only about $1.7$ times larger. The chart makes the difference look more than twice as big as it is, because the axis does not start at $0$. Changes: start the vertical axis at $0\\,\\text{K}$ and write the values on the bars (or use a table). Check: with the axis at $0\\,\\text{K}$ the heights are $13.5$ and $7.8$, and their ratio is the real $1.7$."
+      "Answer: the bars look $7.5$ and $1.8$ units tall, so the bare bar looks about $4.2$ times as tall, but the real drop is only about $1.7$ times larger. The chart makes the ratio of the bars look more than twice as large as the real ratio, because the axis does not start at $0$. Changes: start the vertical axis at $0\\,\\text{K}$ and write the values on the bars (or use a table). Check: with the axis at $0\\,\\text{K}$ the heights are $13.5$ and $7.8$, and their ratio is the real $1.7$."
      ]
     }
    ]

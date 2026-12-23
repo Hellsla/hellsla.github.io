@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 14be9aa510d81e87
+CONTENT-HASH: 199a9d4ad977a740
 
 ## Blocking
-- None. Both round 1 items are fixed: fi-easy now explains uncertainty as "arvio siitä, kuinka suuri virhe voi olla" and no longer calls it an error in the solutions; se-x asks for the length of a metal rod (5.0–98 cm), which is possible.
+
+None.
 
 ## Polish
-- se-abs `poyta` still starts at 20.0 cm, short for a table top; 60.0 cm as in se-pros would suit.
-- se-abs-ei-prosentteja: the value also lacks cm → mm; the feedback names only the per cent.
-- se-x step 7: the back-calculation gives the stated ε only approximately ("suunnilleen"), because x is rounded.
+
+- Unchanged: se-abs `poyta` starts near 20 cm, short for a table top.
 
 ## Checked
-- All 12 tests and all 900 rows (answer and both error values) recomputed with my own formulas in Decimal: 0 mismatches.
-- `rutiini-hash` the same at the start and the end.
-- Ranges: se-pros 0.056–2.9 %, se-abs 0.40–30 mm, se-x 2.5–98 cm. Step 7 of se-pros ("a few per cent or less") and se-abs holds in every row.
-- Conversions mm/cm and per cent, and two significant figures, are right. se-x-ei-muunnosta now names both conversions.
-- Figure: x, the ruler and x ± Δx agree with the texts.
+
+- Delta review: one error formula changed (`se-abs-ei-prosentteja`: ε·x → ε·x·10); texts unchanged.
+- ε·x·10 is the value with cm → mm done and the per cent not converted. The feedback names exactly that slip, which removes the earlier Polish item.
+- The value is 100 times the answer and 1000 times `se-abs-ei-muunnosta`: no confusion.
+- All 900 rows of the regenerated table and all 12 tests recomputed with my own formulas: 0 mismatches.
+- Two error values of one row differ by at least 7.9 % (se-pros), so each gets its own feedback.

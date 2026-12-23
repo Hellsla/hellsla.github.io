@@ -41,6 +41,7 @@
     "reading_tips": "Book tips",
     "media_nav": "Listen & Watch",
     "booklets": "Booklets",
+    "materials": "Materials",
     "teacher_nav": "For teachers",
     "reading_loan": "Borrow from Lauri",
     "reading_language": "Language",
@@ -219,6 +220,7 @@
     "notice_legacy": "Prototype version: this lesson was published before the current review process and is waiting to be renewed. The content may still change.",
     "notice_draft": "Draft: this lesson has not been reviewed yet.",
     "why_marker": "Why",
+    "what_marker": "What",
     "goal_note": "Clarification",
     "kc_title": "Key concepts of the chapter",
     "kc_optional": "Optional",
@@ -959,6 +961,9 @@
       "pinta_ala": "$W = \\text{area}$"
     },
     "fy3-3": {
+      "akseli_v": "speed of a particle",
+      "akseli_n": "number",
+      "keskinopeus": "mean speed",
       "nopeus": "Speed",
       "hidas": "slow",
       "normaali": "normal",
@@ -1076,6 +1081,9 @@
       "kiehuu": "$\\text{boils } {{tboil}}\\,\\text{s}$"
     },
     "fy3-8": {
+      "akseli_r": "$\\text{distance between particles }r$",
+      "akseli_ep": "$\\text{potential energy }E_\\text{p}$",
+      "keskietaisyys": "$\\text{mean distance}$",
       "aine": "Substance",
       "pysayta_varahtely": "Stop vibration",
       "jatka_varahtelya": "Resume vibration",
@@ -1323,7 +1331,7 @@
       "hidas": "slow",
       "normaali": "normal",
       "nopea": "fast",
-      "selite": "Blue is device A, orange is device B. The steepness of the line is the power.",
+      "selite": "Blue is device A, orange is device B. The slope is the power.",
       "rivi": "Device {{X}}: $P_\\text{{{X}}} = {{P}}\\,\\text{W}$, $E_\\text{{{X}}} = {{E}} = {{kwh}}\\,\\text{kWh}$"
     },
     "fy2-8": {
@@ -1367,7 +1375,19 @@
       "nopeus": "Speed",
       "hidas": "slow",
       "normaali": "normal",
-      "nopea": "fast"
+      "nopea": "fast",
+      "kuvio_valinta": "Free-body diagram",
+      "valmis": "ready-made",
+      "rakenna": "build it yourself",
+      "tarkista": "Check",
+      "p_paino": "weight $\\overline{G}$",
+      "p_tuki": "normal force $\\overline{N}$",
+      "p_naru": "force of the rope or handle $\\overline{F}$",
+      "p_kitka": "friction $\\overline{F}_\\mu$",
+      "p_liike": "force of motion",
+      "k_voimat": "Every force acting on the object is included, and there are no invented forces.",
+      "k_suunnat": "Every force points in the physically correct direction.",
+      "k_suuruudet": "The arrow lengths are in the right proportion where the sizes are known, and forces are not mixed up with components, velocity or acceleration."
     },
     "fy4-4": {
       "kaynnista": "Start",
@@ -1951,7 +1971,12 @@
       "sulake": "$\\text{fuse blown}$",
       "com": "$\\text{COM}$",
       "vma": "$\\text{V}\\ \\text{mA}$",
-      "a10": "$10\\,\\text{A}$"
+      "a10": "$10\\,\\text{A}$",
+      "pos_ei": "not connected",
+      "sama_johdin_rivi": "Both probes are on the same wire. There is no voltage between them.",
+      "punainen_paa": "red probe",
+      "musta_paa": "black probe",
+      "ei_kytketty_rivi": "The meter is not connected to the circuit"
     },
     "fy6-1": {
       "mittaa": "Measure",
@@ -2100,6 +2125,9 @@
       "lbl_osumia": "$\\text{hits}$"
     },
     "fy8-1": {
+      "jannite": "Retarding voltage $U = {{u}}\\,\\text{V}$",
+      "virta": "Current $I = {{I}}\\,\\text{nA}$",
+      "pysaytys": "Stopping voltage $U_\\text{s} = {{us}}\\,\\text{V}$",
       "aallonpituus": "Wavelength $\\lambda = {{l}}\\,\\text{nm}$",
       "intensiteetti": "Intensity ${{I}}\\,\\%$",
       "metalli": "Metal",
@@ -2269,7 +2297,8 @@
       "vastus": "Series resistor $R = {{R}}\\,\\Omega$",
       "valo": "Irradiance $G = {{G}}\\,\\text{W/m}^2$",
       "kuorma": "Load resistance $R = {{R}}\\,\\Omega$",
-      "selite": "Purple arrow: direction of the electric current. Orange rectangle: power of the solar cell.",
+      "selite_led": "Purple arrow: direction of the electric current.",
+      "selite_kenno": "Purple arrow: direction of the electric current. Orange rectangle: power of the solar cell.",
       "lukemat-led": "<strong>Current $I = {{I}}\\,\\text{mA}$</strong><br>Voltage of the diode $U_\\text{D} = {{UD}}\\,\\text{V}$, voltage of the resistor $U_R = {{UR}}\\,\\text{V}$<br>Power of the diode $P_\\text{D} = {{PD}}\\,\\text{mW}$",
       "lukemat-kenno": "Voltage $U = {{U}}\\,\\text{V}$, current $I = {{I}}\\,\\text{mA}$<br><strong>Power $P = {{P}}\\,\\text{W}$</strong><br>Short-circuit current $I_\\text{sc} = {{Ik}}\\,\\text{mA}$, open-circuit voltage $U_\\text{oc} = {{Ut}}\\,\\text{V}$",
       "ylikuorma": "$\\text{current over } 20\\,\\text{mA}$",
@@ -2359,6 +2388,14 @@
       "varoitus": "<strong>The current exceeds the greatest permitted current of the LED, $30\\,\\text{mA}$: a real LED would be damaged.</strong>"
     },
     "fy7-8": {
+      "values": {"linja": "power line"},
+      "nakyma": "View",
+      "muuntaja": "transformer",
+      "linja": "power line",
+      "n1": "Turns in the primary coil $N_1 = {{n}}$",
+      "n2": "Turns in the secondary coil $N_2 = {{n}}$",
+      "r": "Load resistance $R = {{R}}\\,\\Omega$",
+      "lukemat_muuntaja": "$U_1 = {{u1}}\\,\\text{V}$ (alternating), $U_2 = {{u2}}\\,\\text{V}$<br>$I_1 = {{i1}}\\,\\text{A}$, $I_2 = {{i2}}\\,\\text{A}$, $P = {{p}}\\,\\text{W}$",
       "jannite": "Transmission voltage $U = {{U}}\\,\\text{kV}$",
       "teho": "Power $P = {{P}}\\,\\text{MW}$",
       "pituus": "Length of line $l = {{l}}\\,\\text{km}$",
@@ -2385,7 +2422,11 @@
       "selite": "Green crosses: field into the paper. Blue arrow: velocity of the coil. Darker green: region of the flux.",
       "lukemat": "<strong>Induced voltage $e = {{e}}\\,\\text{mV}$</strong><br>Magnetic flux $\\Phi = {{Phi}}\\,\\text{mWb}$, time $t = {{t}}\\,\\text{s}$",
       "tulos": "<br>Pass: on entry $e = {{e1}}\\,\\text{mV}$ for a time $\\Delta t = {{dt}}\\,\\text{s}$, inside the field $e = {{e2}}\\,\\text{mV}$",
-      "odottaa": "<br>Drive the coil through the field and the readings of the pass appear here."
+      "odottaa": "<br>Drive the coil through the field and the readings of the pass appear here.",
+      "kaami_nimi": "coil",
+      "liike": "Motion",
+      "vakio": "at constant speed",
+      "itse": "move it yourself"
     },
     "fy7-7": {
       "pysayta": "Pause",
@@ -2455,7 +2496,7 @@
       "huippu_uv": "in the ultraviolet region",
       "huippu_nakyva": "in the region of visible light",
       "huippu_ir": "in the infrared region",
-      "alle": "under $0{,}01\\,\\%$",
+      "alle": "under $0.01\\,\\%$",
       "v0": "no visible glow",
       "v1": "dark red",
       "v2": "red",
@@ -2510,6 +2551,13 @@
       "vari": "colour"
     },
     "fy7-13": {
+      "values": {"hila": "grating"},
+      "raot": "Slits",
+      "kaksi": "double slit",
+      "yksi": "single slit",
+      "d": "Slit separation $d = {{d}}\\,\\mu\\text{m}$",
+      "b": "Slit width $b = {{b}}\\,\\mu\\text{m}$",
+      "intensiteetti": "intensity",
       "N": "Line density $N = {{n}}$ lines per millimetre",
       "lambda": "Wavelength $\\lambda = {{l}}\\,\\text{nm}$",
       "L": "Screen distance $L = {{L}}\\,\\text{m}$",
@@ -2749,6 +2797,9 @@
       "ei_kuvaa_kanvas": "$\\text{no image}$"
     },
     "fy4-17": {
+      "F_noste": "$\\overline{F}_\\text{buoyancy}$",
+      "F_sauva": "$\\overline{F}_\\text{rod}$",
+      "F_vastus": "$\\overline{F}_\\text{d}$",
       "kaynnista": "Start",
       "tauko": "Pause",
       "jatka": "Resume",
@@ -2792,7 +2843,7 @@
     "eyebrow": "{{code}} · at the end of the module",
     "page_title": "{{code}} · Challenge tasks",
     "description": "{{code}} {{title}}: exercises to solve independently, model answers and marking guides for self-assessment.",
-    "lead": "In these tasks nobody tells you which formula to use. Decide yourself which phenomena and models belong to the situation, solve the task on paper and justify your solution, as in the matriculation examination.",
+    "lead": "In these tasks nobody tells you which formula to use. Decide yourself which phenomena and models belong to the situation, solve the task on paper and justify your solution, as in the matriculation examination. In calculation tasks, also briefly assess whether the result is reasonable.",
     "howto": "Solve the task yourself first, on paper or on a computer. You may use a calculator, a data booklet and graphing software. Write out your reasoning, formulas, substitutions and answers with units.",
     "points": "{{n}} p",
     "task_n": "task {{n}}",
@@ -3371,8 +3422,32 @@
     "tier_1": "Routine",
     "tier_2": "Basic",
     "tier_3": "Exam style",
-    "heat_comp": {"concept": "Concepts", "math": "Calculation", "graph": "Graphs", "experiment": "Experiments", "communication": "Explaining", "transfer": "Applying"},
-    "heat_unit": {"fy9-koe": "Exam", "fy9-mittaaminen": "Measuring", "fy9-kokeellisuus": "Lab work", "fy9-energia": "Energy", "fy9-lampo": "Heat", "fy9-kaasut": "Gases", "fy9-liike": "Motion", "fy9-voimat": "Forces", "fy9-sailymislait": "Conserv.", "fy9-ympyraliike": "Circular", "fy9-aallot": "Waves", "fy9-tasavirta": "Circuits", "fy9-sahkokentta": "Fields", "fy9-magnetismi-valo": "Magnet.", "fy9-moderni": "Modern", "fy9-harjoituskoe": "Practice"},
+    "heat_comp": {
+      "concept": "Concepts",
+      "math": "Calculation",
+      "graph": "Graphs",
+      "experiment": "Experiments",
+      "communication": "Explaining",
+      "transfer": "Applying"
+    },
+    "heat_unit": {
+      "fy9-koe": "Exam",
+      "fy9-mittaaminen": "Measuring",
+      "fy9-kokeellisuus": "Lab work",
+      "fy9-energia": "Energy",
+      "fy9-lampo": "Heat",
+      "fy9-kaasut": "Gases",
+      "fy9-liike": "Motion",
+      "fy9-voimat": "Forces",
+      "fy9-sailymislait": "Conserv.",
+      "fy9-ympyraliike": "Circular",
+      "fy9-aallot": "Waves",
+      "fy9-tasavirta": "Circuits",
+      "fy9-sahkokentta": "Fields",
+      "fy9-magnetismi-valo": "Magnet.",
+      "fy9-moderni": "Modern",
+      "fy9-harjoituskoe": "Practice"
+    },
     "title": "Coach",
     "description": "The coach suggests review tasks based on what you have already done on this device.",
     "diag": "Start with the diagnostic",
@@ -3530,7 +3605,7 @@
     "title": "Example exam",
     "eyebrow": "{{code}} · end of module",
     "description": "{{code}} {{title}}: an example exam in three parts like a course exam, with selection rules, model answers and marking guides.",
-    "lead": "This is a practice exam like a course exam. Do it as a real exam: calmly, without looking at the model answers until you are done.",
+    "lead": "This is a practice exam like a course exam. Do it as a real exam: calmly, without looking at the model answers until you are done. In calculation tasks, also briefly assess whether the result is reasonable.",
     "rules": "Structure of the exam",
     "rule_all": "answer every item, at most {{max}} p.",
     "rule_choose": "answer {{choose}} of {{n}} tasks. Each task is {{points}} p, the part gives at most {{max}} p.",
@@ -3574,7 +3649,7 @@
   },
   "kaavat": {
     "title": "Formula index",
-    "lead": "The formulas named in the chapters, by module, with the names of the MAFY tables. A link opens the chapter that presents the formula.",
+    "lead": "The formulas named in the chapters, by module, with the names used in the formula table book. A link opens the chapter that presents the formula.",
     "in": "In chapters:",
     "link": "Formula index: the formulas named in the chapters"
   },

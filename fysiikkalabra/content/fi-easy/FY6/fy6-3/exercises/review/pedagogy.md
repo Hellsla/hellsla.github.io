@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4eb3f017e13b48cd
+CONTENT-HASH: 35c6cf87d1133eca
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Diff is punctuation only ("Vastaus. Perustelu:"); numbers and reasoning unchanged.
-- Same numbers as the fi set; short sentences kept in Järkevyys; wrong-choice feedbacks still recompute R correctly.
+- Delta only (packet diff).
+- L1-06: the added graph-reading step says which two things are read and why the slope is U : I.

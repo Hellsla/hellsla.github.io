@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 43181d39726aa6af
+CONTENT-HASH: cea8c5754a92ac4c
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- None required. The potential graph's own labels may still show signed values (-3,0 V, -6,0 V). The text now uses unsigned magnitudes ("laskut 3,0 V ja 6,0 V yhteensä"), which is correct and matches the graph's description.
+(none)
 
 ## Checked
-- Delta only: the two reworded sentences (line 70, line 102) and what they touch.
-- Line 70: "kaksi lähteen kautta kulkevaa silmukkaa" removes the ambiguity about the third loop (R2-R3). It stays consistent with the figure and the following sentence (9,0 V = 3,0 V + 6,0 V in both loops). No answer is disclosed early and no jump is added.
-- Line 102: the source's rise 9,0 V equals the resistors' drops 3,0 V and 6,0 V together. This is clearer for a student reading the graph, and the wording is correct Finnish. It stays in step with the graph's aria-label.
-- Hash identical at start and end.
+- Read in full from the packet: lesson.md, inquiry.json, exit ticket, sim-spec.
+- Predictions before the evidence; experiments can refute them; feedback repairs the misconception.
+- Seven-stage example; transfer, three checks and exit ticket fit the goals.
+- Delta since the last passing report: hero and circuit-q descriptions match the drawings; no answer disclosed.
+- Seen as renders (390 px): circuit-q, task-lamps. Other figures judged from their descriptions only.
+- Not opened: the packet's page captures, the simulation.

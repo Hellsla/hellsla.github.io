@@ -105,7 +105,10 @@ new p5((p) => {
     }
     lSl = p.createElement('label').parent(rView); const lsp = p.createSpan('').parent(lSl); sl = p.createSlider(N_MIN, N_MAX, N_MIN, 0.01).parent(lSl);
     lSel = lsp;
-    sl.elt.addEventListener('input', () => { jump(Math.pow(10, Number(sl.value())) / MOON_KM); });
+    sl.elt.addEventListener('input', () => {
+      if (sliderBusy) sl.value(Math.round(Number(sl.value()) * 10) / 10);   // a finger moves about two steps per pixel: a drag lands on tenths, the arrow keys keep the 0,01 step
+      jump(Math.pow(10, Number(sl.value())) / MOON_KM);
+    });
     sl.elt.addEventListener('pointerdown', () => { sliderBusy = true; });
     for (const ev of ['pointerup', 'pointercancel', 'blur']) sl.elt.addEventListener(ev, () => { sliderBusy = false; });
     const ld = p.createElement('label').parent(rPlaces); p.createSpan(__('voyager_paiva')).parent(ld);
@@ -143,6 +146,8 @@ new p5((p) => {
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { n: { input: sl.elt, unit: '' }, pvm: { input: inDate.elt, unit: '' }, nopeus: { input: selSp.elt, unit: '' } },
       reset, step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
+      // nearer the Sun than the slider's 10^6 km the slider stands at its end and shows no true n: nothing to record there
+      get: () => { const s = { ...window.simState }; if (s.dKm < Math.pow(10, N_MIN) * (1 - 1e-9)) delete s.n; return s; },
     });
   };
 

@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 1d512ee12420595c
+CONTENT-HASH: 4a8aafda5034fd42
 
 ## Blocking
+- None.
 
 ## Polish
-- [Minor] fy6-s1 and fy6-s2 circuit figures: the current arrows are in the momentum purple `#7048e8`; name the implication to the teacher, no change asked.
-- [Minor] fy6-s2 figure: the lamp ratings are small muted grey type; raise to ink colour.
-- [Minor] fy6-s2: the task text could introduce $R_\text{k}$ once.
+- [Minor] sovella — internal resistance is $R_\text{int}$ here, but $R_\text{s}$ in chapters fy6-8, fy6-9 and the example exam — use one symbol, or say they are the same.
+- [Minor] solutions.md fy6-s1 d — the "The size of the creep" paragraph is about 160 words — break it after the definition of creep and drift velocity.
+- [Minor] solutions.md fy6-s1 b Answer (390 px) — first value boxed, then "And $R_\text{int} \approx 1.2\,\Omega$" — begin with words, e.g. "The source voltage is …".
+- [Minor] tasks.json fy6-s4 b — full stop missing before "Or: share" — add it.
+- [Minor] sovella — "rated voltage of the battery" — "nominal voltage of the battery".
 
 ## Checked
-- Round 4 delta: only the fy6-s4 rubric (tasks.json, criterion b/math) changed: `ΔE = 14.85 J − 7.99 J = 6.86 J` is now a two-row aligned block.
-- Rebuilt-preview (preview/, current; site/ was stale) rendered at 360 px with every box open, own Chrome capture of the rubric reveal (.crit-detail of fy6-s4 b): the block shows ΔE = 14.85 J − 7.99 J over = 6.86 J aligned at the equals sign, scrollWidth = clientWidth (276 px), formula right edge 308 px inside the card edge 319 px, page scrollWidth 360, no red KaTeX source. Opened fi and en captures; fi-easy measured identical.
-- Figures and the rest unchanged since my previous PASS.
+- Full review. Read line by line: sovella tasks.json strings, solutions.md, figure texts (en).
+- Own captures of preview/en/FY6-sovella.html, every hint, rubric and solution open: the whole page at 390 px in readable tiles (all 11), and at 1280 px as a scaled-down overview (layout only).
+- 390 and 1280 px: page width = viewport, no KaTeX errors, no raw TeX.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish n/a (English: 4) · accessibility 4

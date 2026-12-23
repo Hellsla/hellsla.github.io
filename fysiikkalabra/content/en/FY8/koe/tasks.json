@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: the photoelectric effect and the photon, spectra and the energy levels of an atom, the hydrogen atom, the quantum mechanical model of the atom, the LED and the laser, the atomic nucleus and radioactive decay, the law of radioactive decay, binding energy, fission and fusion, ionising radiation and radiation doses, radiation in medicine, and the Standard Model. If needed, use these values: the Planck constant $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, the speed of light $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ (so $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$) and the atomic mass unit $1\\,\\text{u} = 931.5\\,\\text{MeV}/c^2$, that is, $1\\,\\text{u} = 1.6605 \\cdot 10^{-27}\\,\\text{kg}$. The energy levels of the hydrogen atom are $E_n = -13.6\\,\\text{eV} / n^2$. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: the photoelectric effect and the photon, spectra and the energy levels of an atom, the hydrogen atom, the quantum mechanical model of the atom, the LED and the laser, the atomic nucleus and radioactive decay, the law of radioactive decay, binding energy, fission and fusion, ionising radiation and radiation doses, radiation in medicine, and the Standard Model. If needed, use these values: the Planck constant $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, the speed of light $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ (so $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$) and the atomic mass unit $1\\,\\text{u} = 931.5\\,\\text{MeV}/c^2$, that is, $1\\,\\text{u} = 1.6605 \\cdot 10^{-27}\\,\\text{kg}$. The energy levels of the hydrogen atom are $E_n = -13.6\\,\\text{eV} / n^2$. A calculator and a spreadsheet are allowed. In marking, the same error reduces the points only once: if you continue correctly with a wrong intermediate result, you get the points for the later steps. In calculation tasks, also assess briefly whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -196,6 +196,7 @@
   },
   {
    "id": "fy8-k2",
+   "rasti": true,
    "title": "LEDs and the Planck constant",
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
@@ -208,7 +209,7 @@
      "text": "Calculate the frequencies of the light and draw the $(f, U_\\text{k})$ graph with error bars. Fit a line to the points.",
      "criteria": [
       {
-       "text": "Calculates the frequencies $f = c / \\lambda$ correctly: about $4.80$, $5.08$, $5.71$, $6.38$ and $6.97 \\cdot 10^{14}\\,\\text{Hz}$.",
+       "text": "I calculated the frequencies $f = c / \\lambda$: about $4.80$, $5.08$, $5.71$, $6.38$ and $6.97 \\cdot 10^{14}\\,\\text{Hz}$.",
        "tag": "math",
        "points": 1
       },
@@ -222,9 +223,14 @@
        "detail": "An error bar $\\pm 0.05\\,\\text{V}$ has been drawn for every point."
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "A line has been fitted to the points so that it passes close to all the error bars; the line is not a broken line."
+       "text": "I drew a straight line through the points and did not join them into a broken line.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I drew the line so that it passes close to all the error bars.",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -268,13 +274,19 @@
      "answer": {
       "value": 6e-35,
       "unit": "J s",
-      "tolerance": 0.2
+      "tolerance": 0.33
      },
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "The steepest and the shallowest line pass through all the error bars; from the slopes we get $h_\\text{max} \\approx 7.4 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ and $h_\\text{min} \\approx 6.2 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$; the uncertainty is half of their difference."
+       "text": "I drew the steepest and the shallowest line through all five error bars and calculated Planck's constant from each.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$h_\\text{max} \\approx 7.4$ and $h_\\text{min} \\approx 6.2 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$."
+      },
+      {
+       "text": "I calculated the uncertainty as half the difference of the extreme values.",
+       "tag": "experiment",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -294,9 +306,16 @@
      "text": "The line of the graph does not pass through the origin, although the model $eU_\\text{k} = hf$ predicts a line through the origin. Name one source of error and explain how it affects the result.",
      "criteria": [
       {
-       "key": "error_sources",
-       "points": 2,
-       "detail": "Names a source of error and deduces its direction correctly (a source with the wrong direction earns at most 1 p): the points are below the model $\\tfrac{hf}{e}$ (the line crosses the vertical axis at about $-0.1\\,\\text{V}$). For example, the spectrum of an LED is wide and the energy gap is smaller than the photon energy at the peak; the effect on the slope must be justified, since an error that changes with the colour can change the slope as well."
+       "text": "I named a source of error and wrote whether it moves the points above or below the model $\\tfrac{hf}{e}$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "For example, the spectrum of an LED is wide and the energy gap is smaller than the photon energy at the peak."
+      },
+      {
+       "text": "I wrote how the error affects the slope of the line and so the value of $h$.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "The line crosses the vertical axis at about $-0.1\\,\\text{V}$. An error that changes with colour can change the slope too."
       }
      ]
     }
@@ -314,10 +333,11 @@
   },
   {
    "id": "fy8-k3",
+   "rasti": true,
    "title": "Decay of a short-lived sample",
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
-   "text": "A student followed the decay of a short-lived radioactive sample with a Geiger counter, which registers a large fraction of the particles emitted by the sample. At the beginning of every minute the student counted the number $N$ of pulses registered during $30\\,\\text{s}$. The contribution of background radiation is negligible.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
+   "text": "A student followed the decay of a short-lived radioactive sample with a Geiger counter, which registers a large fraction of the particles emitted by the sample. Starting at the times in the table, the student counted the number $N$ of pulses registered during $30\\,\\text{s}$. The contribution of background radiation is negligible.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
    "parts": [
     {
      "id": "a",
@@ -334,14 +354,19 @@
        "points": 1
       },
       {
-       "text": "Chooses a model in which the number decreases exponentially: $N = N_0 e^{-\\lambda t}$ or another justified choice.",
+       "text": "I chose an exponentially decreasing model, for example $N = N_0 e^{-\\lambda t}$, or wrote my reason for another model.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "A smooth, decreasing, downward-convex curve that starts at about $800$ has been fitted to the points; the points have not been joined into a broken line."
+       "text": "I fitted a decreasing model (a curve, or a line on a log scale) to the points and did not join them into a broken line.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I drew a smooth, curve that is concave up starting at about $800$ (or a line on a $\\ln N$ graph).",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -357,9 +382,15 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
-       "points": 2,
-       "detail": "Reads the time in which the curve has halved from the initial value $\\approx 800$ to $\\approx 400$; checks with a second halving ($400 \\to 200$)."
+       "text": "I read from the graph the time in which the number halves (for example $800 \\to 400$) and marked the reading points.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "I checked the half-life with a second halving or with the decay constant of the fit.",
+       "tag": "graph",
+       "points": 1,
+       "detail": "For example $400 \\to 200$."
       },
       {
        "key": "units_precision",
@@ -413,7 +444,7 @@
      "id": "d",
      "kind": "calc",
      "points": 3,
-     "text": "The first measurement $N = 803$ is a random variable whose standard deviation is approximately $\\sqrt{N}$. Calculate its relative uncertainty as a percentage and explain why the points are not exactly on the curve even though the law of decay holds.",
+     "text": "The first measurement $N = 803$ is a random variable whose standard deviation is approximately $\\sqrt{N}$. Calculate its relative uncertainty as a percentage. Compare the deviations of the points from the curve with the standard deviation $\\sqrt{N}$ and explain why the points are not exactly on the curve even though the law of decay holds.",
      "answer": {
       "value": 3.5,
       "unit": "%",
@@ -426,12 +457,13 @@
        "detail": "$\\sqrt{803} \\approx 28$, relative uncertainty $28 : 803 \\approx 3.5\\,\\%$."
       },
       {
-       "key": "uncertainty",
+       "text": "I compared the deviations of the points from the curve with the scatter $\\sqrt{N}$.",
+       "tag": "experiment",
        "points": 1,
-       "detail": "The deviations of the points from the curve are at most about the size of $\\sqrt{N}$ ($10$–$20$ pulses)."
+       "detail": "$\\sqrt{88} \\approx 9$ and $\\sqrt{803} \\approx 28$ pulses."
       },
       {
-       "text": "Explains that the decay of a single nucleus is random: the law describes the average behaviour of a large group, so the number varies at random around its expected value.",
+       "text": "I wrote that the decay of a single nucleus is random, so the count varies randomly around the expected value given by the law.",
        "tag": "concept",
        "points": 1
       }
@@ -452,9 +484,10 @@
   },
   {
    "id": "fy8-k4",
+   "rasti": true,
    "title": "Deuterium-tritium fusion",
    "source": "example",
-   "source_note": "The atomic masses are table values (AME2020, rounded), and the heat of combustion of carbon is an approximation.",
+   "source_note": "The atomic masses are table values (AME2020, rounded), and the heat of combustion of coal is an approximation.",
    "text": "It is planned that the fuel of a future fusion power plant will be the isotopes of hydrogen, deuterium and tritium. The reaction is $\\,{}^{2}_{1}\\text{D} + {}^{3}_{1}\\text{T} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$. Atomic masses: $m({}^{1}\\text{H}) = 1.007825\\,\\text{u}$, $m({}^{2}\\text{D}) = 2.014102\\,\\text{u}$, $m({}^{3}\\text{T}) = 3.016049\\,\\text{u}$, $m({}^{4}\\text{He}) = 4.002603\\,\\text{u}$ and the mass of the neutron $m_\\text{n} = 1.008665\\,\\text{u}$. The heat of combustion of coal is approximately $30\\,\\text{MJ/kg}$.",
    "parts": [
     {
@@ -489,7 +522,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$E_\\text{B} \\approx 28.3\\,\\text{MeV}$ and $7.07\\,\\text{MeV}$ per nucleon; both the atomic mass unit and $931.5\\,\\text{MeV}$ and kilograms and $c^2$ are accepted."
+       "detail": "$E_\\text{B} \\approx 28.3\\,\\text{MeV}$ and $7.07\\,\\text{MeV}$ per nucleon; using either atomic mass units with $931.5\\,\\text{MeV}$ or kilograms with $c^2$ is accepted."
       }
      ]
     },
@@ -510,9 +543,16 @@
        "detail": "$Q = (m_\\text{initial} - m_\\text{final})c^2$ with atomic masses; there are equally many electrons on both sides."
       },
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "The sums of the masses are $5.030151\\,\\text{u}$ and $5.011268\\,\\text{u}$, the decrease in mass $0.018883\\,\\text{u}$."
+       "text": "I calculated the total masses of the reactants and the products, or the binding energies of D, T and He-4.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$5.030151\\,\\text{u}$ and $5.011268\\,\\text{u}$, or about $2.22$, $8.48$ and $28.30\\,\\text{MeV}$."
+      },
+      {
+       "text": "I took the difference: the decrease in mass from the sums, or the released energy from the binding energies.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$0.018883\\,\\text{u}$ or about $17.6\\,\\text{MeV}$."
       },
       {
        "key": "units_precision",
@@ -533,7 +573,7 @@
      },
      "criteria": [
       {
-       "text": "Deduces that one D and one T are used per reaction, so the mass of the fuel per reaction is $m_\\text{D} + m_\\text{T}$.",
+       "text": "I wrote that each reaction uses one D and one T, so the fuel mass per reaction is $m_\\text{D} + m_\\text{T}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -561,14 +601,24 @@
      "text": "The binding energy per nucleon is $1.11\\,\\text{MeV}$ for deuterium and $2.83\\,\\text{MeV}$ for tritium. Using these and the value of helium-4 you calculated in part a, explain why the reaction releases energy and why starting fusion requires a temperature of about a hundred million kelvins.",
      "criteria": [
       {
-       "text": "Compares the binding energies per nucleon ($7.07$ vs. $1.11$ and $2.83\\,\\text{MeV}$): the final state is more tightly bound, so its mass is smaller and the mass difference is released as energy.",
+       "text": "I compared the binding energies per nucleon (helium $7.07\\,\\text{MeV}$, deuterium $1.11\\,\\text{MeV}$, tritium $2.83\\,\\text{MeV}$) and wrote that helium is more tightly bound.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Explains that positively charged nuclei repel each other electrically, so the reaction does not start by itself: the nuclei must get close to each other until the short-range strong interaction binds them, and this requires a large kinetic energy, that is, a high temperature.",
+       "text": "I wrote that the final state therefore has less mass, or a greater total binding energy ($28.3\\,\\text{MeV}$ $> 2.2\\,\\text{MeV} + 8.5\\,\\text{MeV}$), and the difference is released as energy.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that the positive nuclei repel each other electrically, so the reaction does not start on its own.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "I wrote that the nuclei must get within range of the strong interaction, which needs a large kinetic energy, that is, a high temperature.",
+       "tag": "concept",
+       "points": 1
       }
      ]
     }
@@ -586,6 +636,7 @@
   },
   {
    "id": "fy8-k5",
+   "rasti": true,
    "title": "Energy states of the hydrogen atom",
    "source": "example",
    "source_note": "The situations and numbers of the task have been made up as an example; the energy levels are given in the task.",
@@ -610,7 +661,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$E \\approx 1.889\\,\\text{eV} = 3.026 \\cdot 10^{-19}\\,\\text{J}$."
+       "detail": "$E \\approx 1.889\\,\\text{eV}$ $= 3.026 \\cdot 10^{-19}\\,\\text{J}$."
       },
       {
        "key": "units_precision",
@@ -636,9 +687,14 @@
      },
      "criteria": [
       {
-       "text": "Explains that an atom absorbs only a photon whose energy is exactly the difference of two energy levels, and of the transitions from the ground state the smallest energy difference is $E_2 - E_1$.",
+       "text": "I wrote that an atom absorbs only a photon whose energy is exactly the difference of two levels, unless the photon ionises the atom.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that the smallest gap from the ground state is $E_2 - E_1$, which exceeds the energy of visible photons.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "equation",
@@ -664,7 +720,7 @@
      },
      "criteria": [
       {
-       "text": "Compares the energy of the photon with the ionisation energy $3.4\\,\\text{eV}$ of the level $n = 2$ and deduces that ionisation occurs, because the energy of the photon is greater.",
+       "text": "I compared the photon energy with the ionisation energy $3.4\\,\\text{eV}$ of level $n = 2$ and wrote that the atom is ionised.",
        "tag": "concept",
        "points": 1
       },
@@ -692,17 +748,17 @@
      "text": "In the wave-mechanical model of the atom the electron does not have a definite orbit as in the Bohr model. Explain what an orbital means and why the energies of an atom are quantised.",
      "criteria": [
       {
-       "text": "States that an orbital is a region where the electron is found with a high probability; it does not describe the path of the electron.",
+       "text": "I wrote that an orbital is a region where the electron is likely to be found, not its path.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Explains that the wave function of an electron confined around the nucleus is a standing wave, for which only certain states fit, so the energies are discrete, that is, quantised.",
+       "text": "I wrote that the wave function of an electron confined around the nucleus is a standing wave that only certain states fit.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "States that each allowed standing wave, that is, state, has an energy of its own, so there are no other energies between the states.",
+       "text": "I wrote that each allowed state has its own energy, so there are no other energies in between.",
        "tag": "communication",
        "points": 1
       }
@@ -722,6 +778,7 @@
   },
   {
    "id": "fy8-k6",
+   "rasti": true,
    "title": "A lead shield for a gamma source",
    "source": "example",
    "source_note": "The measurement results and the dose rate of the source have been made up as an example; the annual dose limit for the public is $1\\,\\text{mSv}$ (Government Decree 1034/2018, section 14).",
@@ -739,7 +796,7 @@
      },
      "criteria": [
       {
-       "text": "Justifies that the background depends neither on the thickness of the lead nor on the source: only the contribution of the source is attenuated in lead, so the background must not be left in.",
+       "text": "I wrote that the background depends on neither the lead nor the source, so it must be subtracted before studying the attenuation.",
        "tag": "concept",
        "points": 1
       },
@@ -762,7 +819,7 @@
      "text": "Use a suitable graph to investigate how the net pulse rate depends on the thickness of the lead.",
      "criteria": [
       {
-       "text": "Chooses variables for which the dependence is a straight line: $\\ln R$ as a function of the thickness $d$. Another justified linearising or exponential fit is also accepted.",
+       "text": "I chose a form that shows the exponential dependence: $\\ln R$ against thickness $d$, or an exponential fit to $R(d)$.",
        "tag": "transfer",
        "points": 1
       },
@@ -777,7 +834,7 @@
       {
        "key": "graph_fit",
        "points": 1,
-       "detail": "A line has been fitted to the points; the points are close to the line."
+       "detail": "The line (or exponential curve) passes close to the points."
       },
       {
        "key": "conclusion",
@@ -807,7 +864,8 @@
      ],
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "I determined the slope from two far-apart points on the line, which I wrote down, or read the attenuation coefficient from the exponent of a fit that I wrote down.",
+       "tag": "graph",
        "points": 1,
        "detail": "The slope is read from the line at two points far apart, for example $(0;\\ 4.78)$ and $(24\\,\\text{mm};\\ 2.05)$."
       },
@@ -839,9 +897,10 @@
      },
      "criteria": [
       {
-       "text": "Calculates the allowed dose rate $1000\\,\\mu\\text{Sv} : 2000\\,\\text{h} = 0.5\\,\\mu\\text{Sv/h}$ and the dose rate without a shield at $3.0\\,\\text{m}$ by the inverse square law, $160 : 9 \\approx 17.8\\,\\mu\\text{Sv/h}$.",
+       "text": "I calculated the allowed dose rate $1000\\,\\mu\\text{Sv} : 2000\\,\\text{h}$ $= 0.5\\,\\mu\\text{Sv/h}$ and the unshielded rate at $3.0\\,\\text{m}$, about $17.8\\,\\mu\\text{Sv/h}$.",
        "tag": "transfer",
-       "points": 1
+       "points": 1,
+       "detail": "Inverse square law: $160 : 9$."
       },
       {
        "key": "equation",
@@ -871,9 +930,16 @@
      },
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Pulses $N = 870$ and background pulses $80$; net $790 \\pm \\sqrt{870 + 80} \\approx 790 \\pm 31$, relative uncertainty $\\approx 3.9\\,\\%$."
+       "text": "I calculated the scatter of the net count using the square root of the counts.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$\\sqrt{870 + 80} \\approx 31$; $\\sqrt{870} \\approx 29.5$ is also accepted."
+      },
+      {
+       "text": "I calculated the relative uncertainty as a percentage.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "About $3.9\\,\\%$."
       },
       {
        "key": "assumptions",
@@ -883,7 +949,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Recommends a safety margin, for example a thicker plate or additional measurements at greater thicknesses."
+       "detail": "A safety margin, for example a thicker plate or more measurements at larger thicknesses."
       }
      ]
     }
@@ -905,6 +971,7 @@
   },
   {
    "id": "fy8-k7",
+   "rasti": true,
    "title": "A PET tracer from outside the hospital",
    "source": "example",
    "source_note": "The situation and the dose coefficient $0.019\\,\\text{mSv/MBq}$ have been made up as an example; the half-life of fluorine-18 is a table value and the average dose of a Finn is from STUK-A263 (2020).",
@@ -914,7 +981,7 @@
      "id": "a",
      "kind": "calc",
      "points": 3,
-     "text": "What fraction of the fluorine-18 nuclei remains when $3.0\\,\\text{h}$ of transport has passed?",
+     "text": "What fraction of the fluorine-18 nuclei present at the start of the transport remains when $3.0\\,\\text{h}$ of transport has passed?",
      "answer": {
       "value": 0.321,
       "unit": "",
@@ -932,7 +999,8 @@
        "detail": "$t = 180\\,\\text{min}$, $\\tfrac{180}{109.8} \\approx 1.64$ half-lives."
       },
       {
-       "key": "units_precision",
+       "text": "I rounded the answer to the precision of the data.",
+       "tag": "math",
        "points": 1,
        "detail": "$\\approx 0.32$, that is, $32\\,\\%$ of the original."
       }
@@ -992,9 +1060,14 @@
      ],
      "criteria": [
       {
-       "text": "Explains that the momentum of the initial state is almost zero, so by conservation of momentum at least two photons are produced and they leave in opposite directions with equal momentum.",
+       "text": "I wrote that the initial momentum is almost zero and momentum is conserved.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "I wrote that therefore at least two photons are produced, leaving in opposite directions with equal momentum.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "equation",
@@ -1051,19 +1124,26 @@
      "text": "Instead of fluorine-18 the hospital could use carbon-11, whose half-life is $20.4\\,\\text{min}$. Estimate which tracer is better suited when the cyclotron is three hours away. Justify with a calculation using the transport ($3.0\\,\\text{h}$) and the whole production–injection time ($4.5\\,\\text{h}$). Also state one assumption you make.",
      "criteria": [
       {
-       "text": "Compares the fraction remaining after $3.0\\,\\text{h}$: fluorine-18 about $0.32$, carbon-11 about $0.002$ ($0.5^{180/20.4}$).",
+       "text": "I compared the fraction remaining after $3.0\\,\\text{h}$: about $0.32$ for fluorine-18 and $0.002$ for carbon-11.",
        "tag": "transfer",
-       "points": 1
+       "points": 1,
+       "detail": "$0.5^{180/20.4}$"
       },
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Names an assumption, for example that the chemistry, production and price of the tracer are similar, or that production and imaging take the same time."
+       "detail": "For example: the chemistry, production and price of the tracers are alike, or production and imaging take the same time."
       },
       {
-       "key": "conclusion",
-       "points": 2,
-       "detail": "Deduces that fluorine-18 is suitable for transport and carbon-11 only next to the cyclotron; notes that about $2.7\\,\\text{TBq}$ of carbon-11 would have to be produced ($2^{270/20.4} \\approx 9.6 \\cdot 10^{3}$), which is impractical."
+       "text": "I wrote that fluorine-18 is suited to transport and carbon-11 only next to the cyclotron.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "For $4.5\\,\\text{h}$ I calculated the remaining fraction of carbon-11 or the amount needed and wrote that carbon-11 is therefore impractical.",
+       "tag": "communication",
+       "points": 1,
+       "detail": "About $1.0 \\cdot 10^{-4}$ remains; about $2.7\\,\\text{TBq}$ would have to be produced."
       }
      ]
     }

@@ -1058,7 +1058,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Suhteellinen epävarmuus $\\tfrac{1{,}2}{30{,}0} \\approx 4{,}1\\,\\%$ antaa $\\Delta x \\approx 0{,}6\\,\\text{cm}$, eli $x = (15{,}0 \\pm 0{,}6)\\,\\text{cm}$."
+       "detail": "Suhteellinen epävarmuus $\\tfrac{1{,}22}{30{,}0} \\approx 4{,}1\\,\\%$ antaa $\\Delta x \\approx 0{,}6\\,\\text{cm}$, eli $x = (15{,}0 \\pm 0{,}6)\\,\\text{cm}$."
       },
       {
        "text": "Arvioi luotettavuutta: voima $4{,}5\\,\\text{N}$ ja venymä $15\\,\\text{cm}$ ovat kuvaajan alueen ($2{,}94\\,\\text{N}$ ja $9{,}8\\,\\text{cm}$) ulkopuolella, joten tulos on ekstrapolointia. Jousi voi ylittää kimmorajansa, ja ilmoitettu epävarmuus kertoo vain kulmakertoimen epävarmuudesta, joten todellinen epävarmuus on suurempi.",

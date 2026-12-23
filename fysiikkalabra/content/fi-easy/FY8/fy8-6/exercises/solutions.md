@@ -6,7 +6,7 @@
 **Muunnokset:** Niitä ei tarvita: $1\,\text{C} \cdot 1\,\text{V} = 1\,\text{J}$.
 **Sijoitus:** $E = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}95\,\text{V} = 3{,}1239 \cdot 10^{-19}\,\text{J}$
 **Vastaus:** $3{,}12 \cdot 10^{-19}\,\text{J}$, kolme merkitsevää numeroa kuten jännitteessä $1{,}95\,\text{V}$.
-**Järkevyys:** Elektronivoltteina energia on täsmälleen $1{,}95\,\text{eV}$, koska $1\,\text{eV}$ on energia, jonka elektroni saa $1\,\text{V}$:n jännitteessä. Se on oranssin valon fotonin energian suuruinen: $$
+**Järkevyys:** Elektronivoltteina energia on täsmälleen $1{,}95\,\text{eV}$, koska $1\,\text{eV}$ on energia, jonka elektroni saa $1\,\text{V}$:n jännitteessä. Se on samaa suuruusluokkaa kuin oranssin valon fotonin energia: $$
 \begin{aligned}
 &1240\,\text{eV}\,\text{nm} : 605\,\text{nm} \\
 &\approx 2{,}0\,\text{eV}
@@ -190,7 +190,7 @@ $$
 **Annettu:** neljän LEDin huippuaallonpituudet ja kynnysjännitteet: $625\,\text{nm}$ ja $1{,}86\,\text{V}$, $590\,\text{nm}$ ja $1{,}97\,\text{V}$, $520\,\text{nm}$ ja $2{,}27\,\text{V}$, $465\,\text{nm}$ ja $2{,}55\,\text{V}$; $c = 2{,}998 \cdot 10^8\,\text{m/s}$, $e = 1{,}602 \cdot 10^{-19}\,\text{C}$
 **Kysytty:** Planckin vakio $h$ yksikössä $\text{J}\,\text{s}$
 **Periaate:** Kynnysjännitteellä $eU_\text{k} \approx hf$. Siksi pisteet $(f, U_\text{k})$ ovat likimain suoralla, jonka kulmakerroin on mallissa noin $\tfrac{h}{e}$. Mittausepävarmuuden vuoksi pisteet eivät yleensä ole täsmälleen samalla suoralla. Suora sovitetaan siis kaikkiin pisteisiin. Jos poikkeama on lähes sama kaikilla LEDeillä, se siirtää lähinnä suoraa. Kulmakerroin ei silloin juuri muutu.
-**Kuvaajan lukeminen:** Taajuudet lasketaan, ja suora sovitetaan Graphical Analysis Pro -ohjelmassa valinnoilla **Käyrän sovitus** ja **Lineaarinen**. Tulosruudussa on $m = 4{,}212 \cdot 10^{-15}\,\tfrac{\text{V}}{\text{Hz}}$ ja $b = -0{,}164\,\text{V}$.
+**Kuvaajan lukeminen:** Taajuudet lasketaan, ja suora sovitetaan Graphical Analysis Pro -⁠ohjelmassa valinnoilla **Käyrän sovitus** ja **Lineaarinen**. Tulosruudussa on $m = 4{,}212 \cdot 10^{-15}\,\tfrac{\text{V}}{\text{Hz}}$ ja $b = -0{,}164\,\text{V}$.
 **Kaava:** $f = \dfrac{c}{\lambda}$ ja $k = \dfrac{h}{e}$, joten $h = ek$
 **Muunnokset:** aallonpituudet metreiksi, esimerkiksi $625\,\text{nm} = 625 \cdot 10^{-9}\,\text{m}$; $\tfrac{\text{V}}{\text{Hz}} = \text{V}\,\text{s}$
 **Sijoitus:** $f_1 = \dfrac{2{,}998 \cdot 10^8\,\text{m/s}}{625 \cdot 10^{-9}\,\text{m}} = 4{,}797 \cdot 10^{14}\,\text{Hz}$. Samalla tavalla $f_2 = 5{,}081 \cdot 10^{14}\,\text{Hz}$, $f_3 = 5{,}765 \cdot 10^{14}\,\text{Hz}$ ja $f_4 = 6{,}447 \cdot 10^{14}\,\text{Hz}$. Sovituksen kulmakertoimesta saadaan $$
@@ -365,7 +365,7 @@ Hänen ylimääräinen noin $0{,}16\,\text{V}$ kumoaa sen, että kynnysjännite 
 $$
 **Muunnokset:** $\lambda_1 = 620 \cdot 10^{-9}\,\text{m}$, $\lambda_2 = 640 \cdot 10^{-9}\,\text{m}$. Energiat muunnetaan jouleista elektronivolteiksi jakamalla luvulla $1{,}602 \cdot 10^{-19}\,\tfrac{\text{J}}{\text{eV}}$.
 **Sijoitus:** $hc = 1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}$, joten $\dfrac{hc}{\lambda_1} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3{,}2040 \cdot 10^{-19}\,\text{J} = 2{,}0000\,\text{eV}$ ja $\dfrac{hc}{\lambda_2} = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{640 \cdot 10^{-9}\,\text{m}} = 3{,}1039 \cdot 10^{-19}\,\text{J} = 1{,}9375\,\text{eV}$, joten $\Delta E = 2{,}0000\,\text{eV} - 1{,}9375\,\text{eV} = 0{,}0625\,\text{eV}$
-**Vastaus:** $\Delta E = 0{,}0625\,\text{eV}$, kolme merkitsevää numeroa kuten aallonpituuksissa. LED ei ole yksivärinen, koska sen fotonien energiat vaihtelevat. Intensiteetti on vähintään puolet maksimista, kun fotonin energia on välillä $1{,}94\,\text{eV}$–$2{,}00\,\text{eV}$. Nämä fotonit muodostavat spektrin pääosan. Huipun fotonin energia on noin $1{,}97\,\text{eV}$. Energia-aukko on materiaalin ominaisuus.
+**Vastaus:** $\Delta E \approx 0{,}06\,\text{eV}$. Energiat ovat lähes yhtä suuret. Siksi niiden erotuksessa merkitseviä numeroita häviää. Jos aallonpituuksissa on $0{,}5\,\text{nm}$:n epävarmuus, erotus on $0{,}059\ldots0{,}066\,\text{eV}$. LED ei ole yksivärinen, koska sen fotonien energiat vaihtelevat. Intensiteetti on vähintään puolet maksimista, kun fotonin energia on välillä $1{,}94\,\text{eV}$–$2{,}00\,\text{eV}$. Nämä fotonit muodostavat spektrin pääosan. Huipun fotonin energia on noin $1{,}97\,\text{eV}$. Energia-aukko on materiaalin ominaisuus.
 
 Elektronit ja aukot ovat kuitenkin vöissä lämpöliikkeen vuoksi hieman eri energioilla. Siksi fotonien energiat jakautuvat kapealle välille energia-aukon kohdalle.
 

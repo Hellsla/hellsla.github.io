@@ -118,7 +118,7 @@
     {
       "id": "fy3-9-L1-09",
       "level": 1,
-      "text": "A sealed air bag is filled at sea level, where the air pressure is $101\\,\\text{kPa}$. The volume of the air in the bag is then $2.0\\,\\textsf{l}$. The bag is carried in a backpack up to a height of $3000\\,\\text{m}$. Assume that the temperature of the air stays the same and no air escapes from the bag.\n\nLook up the air pressure at a height of $3000\\,\\text{m}$ in the MAFY table (mafytaulukot.fi). What is the volume of the air in the bag there?",
+      "text": "A bag is filled with air and sealed at sea level, where the air pressure is $101\\,\\text{kPa}$. The volume of the air in the bag is then $2.0\\,\\textsf{l}$. The bag is carried in a backpack up to a height of $3000\\,\\text{m}$. Assume that the temperature of the air stays the same and no air escapes from the bag.\n\nLook up the air pressure at a height of $3000\\,\\text{m}$ in the MAFY table (mafytaulukot.fi). What is the volume of the air in the bag there?",
       "lookup": "MAFY",
       "answer": 2.9,
       "unit": "l",

@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c72f01073d73c864
+CONTENT-HASH: 819a520ea7e7c999
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: `"exact": true` added to fy8-15-L1-05 and fy8-15-L2-01; no text, number, unit, solution or answers.py line changed.
-- Both answers are whole-number quark counts, so exact matching is right: helium-4 $2 \cdot 2 + 2 \cdot 1 = 6$ u quarks (protons $uud$, neutrons $udd$, both given in the task); carbon-12 $6 \cdot 1 + 6 \cdot 2 = 18$ d quarks (recomputed by script, agrees with answers.py).
-- L2-01 gives only ${}^{12}_{6}\text{C}$; the proton and neutron quark content it needs is the lesson's model, as in the passed version.
-- No other exercise was touched.
-- Hash c72f01073d73c864 at the start and at the end.
+- Delta review of the git diff since the last PASS: `"exact": true` on whole-number answers, mistake hints on four tasks and two word corrections ("Loppu on energiaa", "voisivat olla hadroneja"). Unchanged tasks stand on the earlier PASS.
+- Word corrections: the physics is the same; quark masses are about 1 % of the proton's mass and the rest is energy of the strong interaction.
+- Exact answers recomputed: +2e, −1e, B = −1, +1e, L = −1; L2-05 gives 5 combinations and L2-06 3 reactions.
+- L2-02: 37,841 MeV; 177,4 is the decay without the pion's mass. L2-03: 1,213 pm; 2,427 pm is one rest energy. L3-02: 1,798 · 10¹⁴ J; 0,8988 is one gram only. L3-04: 0,7965 MeV; 1,593 is not shared and 1,308 leaves out the rest energies.
+- The shorter hints name the right errors, and no mistake value lies inside the accepted range of its task.
+- Answers, units, tolerances and exact settings of the changed tasks are the same as in the Finnish set.
+- Hash read once, after the last change of the set.
