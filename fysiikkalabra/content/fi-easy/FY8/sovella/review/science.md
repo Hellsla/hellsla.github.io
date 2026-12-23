@@ -1,18 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: bb056082f0b8e878
+VERDICT: PASS
+CONTENT-HASH: 912b7ad8b9c5772a
 
 ## Blocking
-- tasks.json:425, 433 and 439 (s3 c) — B: the new task text asks only to name the other cause ("Nimeä … toinen epävarmuuden syy"), but tick 2 also requires "Kirjoitin, miten se vaikuttaa pulssitaajuuteen", and tick 3 requires "Kirjoitin, että pidempi aika pienentää suhteellista vaihtelua". A complete answer to the question loses points, which is what the change was meant to remove. — Fix in the task text: "Nimeä satunnaisvaihtelun lisäksi toinen epävarmuuden syy. Kerro, miten se vaikuttaa pulssitaajuuteen. Miten kaukaisten ja lähellä olevien pisteiden mittausta voisi parantaa? Perustele."
+None.
 
 ## Polish
-- solutions.md:324 and 352 (s3 c) — Kysytty still lists "epävarmempi piste", and a common mistake concerns naming it, although the task no longer asks which point is more uncertain. Drop it from Kysytty.
+- solutions.md:324 and 352 (s3 c, carried) — Kysytty still lists "epävarmempi piste", and a common mistake concerns naming it, although the task no longer asks which point is more uncertain. Kysytty also leaves out the other cause of uncertainty and its effect, which the task now asks for.
 - s3 b tick 4 detail (carried) — describes only the fitted line; the tick also accepts the ratio of two distant points.
 - s2 d Periaate (carried) — "kuinka suuri osa lämmöstä muuttuu sähköksi" → "kuinka suuri osa lämpönä siirtyvästä energiasta muuttuu sähköksi".
 
 ## Checked
-- Delta review: judged only the changes since the version I passed: the intro sentence, s2 c, s3 c and s4 b.
-- s2 c: 0.5^(20/5.27) = 0.072, so "noin 7 %" is right. The quoted tick exists in part c.
-- s3 c recomputed: 72 ± 10 1/min (14 %), 3026 ± 55 1/min (1.8 %), 1 mm at 3.3 cm gives about 6 %. The solution itself gives the effect and the reasons that the ticks ask for.
-- s4 b: 1.755/0.245 = 7.163; 7.2 and 7.16 are both inside the tolerance.
-- s5 c: 3.49 a, 43 000. The intro now asks for its reasonableness tick.
-- The changed texts say the same as the Finnish set; practice.py check: OK, 84 points.
+- Delta review: judged only the change since my last report (bb056082f0b8e878), the question text of s3 c. The diff shows no other change in tasks.json, solutions.md, answers.py or figures.py; the rest was judged in the earlier reviews.
+- The earlier blocking item is fixed. The task now asks for everything the three ticks require: the uncertainty of both net rates (tick 1), another cause and how it affects the count rate (tick 2), and improvements for far and near points with reasons (tick 3, "Perustele").
+- The new text says the same as the Finnish one, only split into shorter sentences, as row 885 in docs/hyvaksynnat.md (branch origin/claude/b873-884-kirjaus, not on main yet) requires.
+- The model answer covers all of it: the distance error and its effect on the rate, longer counting with its reason, and a stand for the near points.
+- s3 c recomputed: net rates 3026 and 72 1/min; √94/71.6 = 13.5 % (13.9 % with the background's 2.1 1/min), so "noin 14 %"; √3048/3026 = 1.8 %; 1 mm at 3.3 cm changes the rate by about 6 %; four times the counting time halves the relative variation.
+- Points are unchanged (3 in s3 c); practice.py check: OK, 84 points. The hash was the same at the start and the end.
