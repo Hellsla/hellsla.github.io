@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 0ddfbadf54edb39d
+CONTENT-HASH: 4eb541ca75b48ce3
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
@@ -14,7 +14,8 @@ Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältö
 - full review; auki: kuvat-390-1, kuvat-1280-1…3 (all figures); teoria-390-01…05, 07; tehtavat-390-01, 04, 07, 10, 13, 14, 17, 21, 25, 28.
 - contact-1, 4, 6; stage-tarkista-390-1; enlarged crop of s3-lin.
 - Not opened: other tehtavat and teoria composites, contact-2, 3, 5, the middle-width `kartta-2` layout.
-- Delta 2026-12-23: s3-lin renderöity 390 ja 1280 px: molemmat laput vapaalla alueella, kaikki seitsemän pistettä, sovitussuora ja katkoviivajatke näkyvät (aiempi Major korjattu); s3-kaarikuvaaja; s4 b:n, 353,7:n ja teacher.md:n rivit diffistä.
+- Delta 0bdb018c: s3 b -kuvaaja (pisteet 0,40 ja 0,90, apuviivat, 22 pF, k-lappu), levykuva sekä muuttuneet ratkaisu- ja pisteytysrivit; haku vanhoista arvoista.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

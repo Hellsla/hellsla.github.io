@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: c9ad74b3e485cb2f
+CONTENT-HASH: c007a03adbd804a3
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → 2d2e4b29); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
@@ -17,8 +17,8 @@ Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → 2d2e4b29); muuta sisältö
 - contact-1…4; stage-tarkista-390-1. Tehtävien ratkaisut luettu myös paketista.
 - En katsonut: teoria-390-02, -13…39, muita tehtavat-koosteita, muita 1280 px:n kaappauksia kuin contact-4.
 - Ei leikkautumista, vaakaylivuotoa eikä rikkinäistä KaTeXia nähdyssä.
-- Delta 2026-12-23: Diffin E → W -rivit (inquiry.json, s6 tasks.json ja solutions.md) ja lainausmerkit; renderöidyt kohdat 390 px (vedenkeitin, s6, poistumislippu), tunnistuskaavio 390 px; haku koko jakson jäljelle jääneistä energian E-merkinnöistä.
-- Korjaus bd04c4f4 → 2d2e4b29: poistumislipun vastaus ja s6 d:n pisteytyksen laskurivi ($W$) diffistä ja renderöityinä 390 px; aiempi Major korjattu, ei KaTeX-virheitä eikä vaakaylivuotoa.
+- Delta 0bdb018c: piiri-kuva (assets-kuva; sarjapiiri yhtenäinen, laput selviä) ja s2 b:n aikarivi 1,387 h; haku vanhasta 1,39 h:sta.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
 
 ## Scores
 illustrations 5 · typography 3 · Finnish 4 · accessibility 5

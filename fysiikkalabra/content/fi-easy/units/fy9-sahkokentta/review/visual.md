@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e607297cfe22749a
+CONTENT-HASH: 219131d45f16920c
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → bd04c4f4); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Diffi fi-lähdettä vasten (s3 c, s4 b, teacher.md); s3-lin ja s3-kaarikuvaaja renderöity 390 ja 1280 px: laput eivät peitä pisteitä eivätkä viivoja; ei KaTeX-virheitä eikä vaakaylivuotoa.
+- Delta 0bdb018c: s3 b -kuvaaja, levykuva ja muuttuneet ratkaisu- ja pisteytysrivit; vastaavuus fi-lähteeseen; haku vanhoista arvoista.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

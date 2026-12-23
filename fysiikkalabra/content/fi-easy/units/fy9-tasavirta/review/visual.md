@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5fb28c031394bba4
+CONTENT-HASH: 52cb37db94527c8a
 
-Delta-katselmointi 2026-12-23 (muutokset 6415fca8 → 2d2e4b29); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Diffi fi-lähdettä vasten (W, lainausmerkit); kartta, poistumislippu ja lämpöhäviörivi renderöity 390 px; haku jäljelle jääneistä energian E-merkinnöistä.
-- Korjaus bd04c4f4 → 2d2e4b29: poistumislipun vastaus ja s6 d:n pisteytyksen laskurivi ($W$) diffistä ja renderöityinä 390 px; aiempi Major korjattu, ei KaTeX-virheitä eikä vaakaylivuotoa.
+- Delta 0bdb018c: piiri-kuva (assets-kuva; sarjapiiri yhtenäinen, laput selviä) ja s2 b:n aikarivi 1,387 h; haku vanhasta 1,39 h:sta.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
