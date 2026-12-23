@@ -222,7 +222,7 @@ def spectrum():
     x0, x1, y0, y1 = 45, 555, 160, 250
     X = lambda l: x0 + (x1 - x0) * (l - 400) / 300
     for l in range(400, 700, 4):
-        c = P._cmf(l + 2)
+        c = P._cmf(min(l + 2, 680))
         lin = [max(0.0, sum(P._M[i][j] * c[j] for j in range(3))) for i in range(3)]
         m = max(lin) or 1
         rgb = "#%02x%02x%02x" % tuple(round(255 * (v / m) ** (1 / 2.2)) for v in lin)
@@ -247,7 +247,7 @@ def _coating(f, yt, yb):
 
 
 def coating():
-    f = Fig("kal14-coat", 440, "Lasin pinnalla on heijastuksenestopinnoite: heijastuneet aallot 1 ja 2 kumoavat toisensa.", size=36)
+    f = Fig("kal14-coat", 440, "Lasin pinnalla on heijastuksenestopinnoite: heijastuneet aallot 1 ja 2 heikentävät toisiaan.", size=36)
     yt, yb = 180, 290
     _coating(f, yt, yb)
     A, B, C, up = _rays(f, (230, yt), yb, 70)
@@ -277,7 +277,7 @@ def lens():
 
 
 def coating580():
-    f = Fig("kal14-coat580", 440, "Ohuin pinnoite: paksuus 105 nanometriä, aallonpituus 580 nanometriä kumoutuu heijastuksessa.", size=36)
+    f = Fig("kal14-coat580", 440, "Ohuin pinnoite: paksuus 105 nanometriä, aallonpituus 580 nanometriä heijastuu heikoimmin.", size=36)
     yt, yb = 160, 290
     _coating(f, yt, yb)
     f.tex(300, 40, r"\lambda = 580\,\text{nm}", "middle", INK, 40, 300)
