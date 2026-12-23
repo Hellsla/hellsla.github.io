@@ -199,8 +199,8 @@
    ],
    "right": [
     {
-     "fig": "fy8-11/reaktori",
-     "crop": "20 20 560 340",
+     "fig": "kalvo/reaktori",
+     "crop": "20 20 560 360",
      "f": false
     }
    ],

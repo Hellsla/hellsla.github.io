@@ -76,7 +76,7 @@
      "p": "**B:** the wavelength gets shorter, and the lines come closer and closer to each other."
     }
    ],
-   "notes": "Everyone chooses and gives a reason. Reveal only after the simulation, or come back to this."
+   "notes": "Everyone chooses and gives a reason. The next press shows the answer; then we check it with the simulation."
   },
   {
    "type": "kokeile",
@@ -251,7 +251,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/red-done",
+     "fig": "kalvo/red",
      "f": false
     }
    ],
@@ -278,7 +278,7 @@
     }
    ],
    "cols": "c64",
-   "notes": "Everyone predicts: to level $2$, between levels, ionisation or passing by? We test this next: reveal the answer only after the simulation."
+   "notes": "Everyone predicts: to level $2$, between levels, ionisation or passing by? Collect the predictions before you press on: the next press shows the answer. Then we check it with the simulation."
   },
   {
    "type": "kokeile",

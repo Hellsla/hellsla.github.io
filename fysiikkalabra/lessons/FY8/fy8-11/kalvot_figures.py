@@ -218,3 +218,23 @@ FIGURES = {"title": title, "coal": coal, "pred-small": pred_small, "pred-linear"
 
 # no white tags behind labels: the slide's own colour shows through
 FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
+
+
+def _reaktori():
+    """The page's plant with "turbine" above the turbine (not by the generator) and the condenser named."""
+    svg = PAGE.reaktori()
+    m = next(m for m in re.finditer(r"<foreignObject.*?</foreignObject>", svg, re.S) if ' x="442"' in m[0])
+    w = float(re.search(r' width="([\d.]+)"', m[0])[1])     # the turbine label, by its place: the text is translated
+    moved = re.sub(r' y="[\d.-]+"', ' y="108"', re.sub(r' x="[\d.-]+"', f' x="{420 - w / 2}"', m[0], count=1), count=1)
+    svg = svg[:m.start()] + moved.replace("justify-content:flex-start", "justify-content:center") + svg[m.end():]
+    for g in re.findall(r"<foreignObject.*?</foreignObject>", svg, re.S):     # "steam generator" clear of the condenser
+        x, wd = (float(re.search(rf' {k}="([\d.]+)"', g)[1]) for k in ("x", "width"))
+        if abs(x + wd / 2 - 265) < 1 and float(re.search(r' y="([\d.]+)"', g)[1]) > 300:
+            svg = svg.replace(g, g.replace(f' x="{re.search(chr(32) + "x=.([0-9.]+)", g)[1]}"', f' x="{x - 13}"', 1))
+    f = Fig("kal811-cond", 380, "lauhdutin")
+    f.tex(395, 358, r"\text{lauhdutin}", "middle")
+    return svg.replace("</svg>", re.search(r"<foreignObject.*</foreignObject>", f.svg(), re.S)[0] + "</svg>")
+
+
+FIGURES["reaktori"] = _reaktori
+

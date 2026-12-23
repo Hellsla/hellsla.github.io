@@ -19,5 +19,6 @@
  "lämpöteho": "thermal power",
  "täysi teho": "full power",
  "heti": "immediately",
- "sammutuksen jälkeen": "after shutdown"
+ "sammutuksen jälkeen": "after shutdown",
+ "lauhdutin": "condenser"
 }

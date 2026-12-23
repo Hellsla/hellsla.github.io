@@ -75,7 +75,7 @@
    "id": "simu",
    "title": "Transitions to level 2: where do the lines appear?",
    "poster": "fy8-2/levels",
-   "notes": "Mode emission, lower level 2; change the upper level 3 → 6 and record the wavelengths. Then absorption, lower level 1."
+   "notes": "Mode emission, lower level 2; change the upper level 3 → 6 and record the wavelengths."
   },
   {
    "type": "muistiinpano",
@@ -305,7 +305,7 @@
      "h": "b) Compare with the visible region"
     },
     {
-     "p": "${n:lam_um:2}\\,\\mu\\text{m} > 750\\,\\text{nm}$: the line is infrared."
+     "p": "${n:lam_um:2}\\,\\mu\\text{m} > 750\\,\\text{nm}$: the line is infrared.", "f": "ir"
     },
     {
      "answer": "$\\lambda \\approx {n:lam_um:2}\\,\\mu\\text{m}$; the line cannot be seen."
@@ -314,7 +314,7 @@
    "right": [
     {
      "fig": "kalvo/ex-axis",
-     "f": false
+     "f": "ir"
     }
    ],
    "notes": "Convert electronvolts to joules before substituting. Reasonableness: a small energy difference gives a long wavelength."
