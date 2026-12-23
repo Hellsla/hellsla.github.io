@@ -488,14 +488,10 @@ def answer_label(unit):
     return T("inquiry.answer_in", unit=unit) if unit.strip() else T("inquiry.answer")
 
 
-INPUTMODE = "decimal"   # the keyboard of a number field; render() sets it for the page
-
-
-def inputmode(inquiry):
-    """An iPhone's decimal pad has no minus sign. When some answer of the inquiry is negative, every number field of it opens
-    the full keyboard: the same for all, so that the keyboard does not give the sign away."""
-    nums = [x for a in inquiry["activities"] for x in (a, a.get("question")) if isinstance(x, dict) and isinstance(x.get("answer"), (int, float))]
-    return "text" if any(x["answer"] < 0 for x in nums) else "decimal"
+def minus_keys(html):
+    """An iPhone's decimal pad has no minus sign. When some answer of a page is negative, every number field of the page opens the
+    full keyboard: the same for all, so that the keyboard does not give the sign away. build.py rebase() calls it for each page."""
+    return html.replace('inputmode="decimal"', 'inputmode="text"') if 'data-answer="-' in html else html
 
 
 def numeric_html(a, md, aid):
@@ -510,7 +506,7 @@ def numeric_html(a, md, aid):
     st = answers_shown.step(shown, a["answer"]) if shown else None    # one unit in the shown answer's last digit; the check allows half of it (lesson.js part 1)
     return (f'<div class="numeric">{task_text(inline(md, a["prompt"]), pid=f"{aid}-q")}{fig_of(a)}'
             f'<form class="check" data-answer="{a["answer"]}" data-tol="{a.get("tolerance", 0.02)}" data-unit="{unit}"' + (f' data-step="{st:g}"' if st else "") + (' data-exact="1"' if a.get("exact") else "") + f' data-mistakes=\'{mistakes}\' novalidate>'
-            f'<input type="text" inputmode="{INPUTMODE}" autocomplete="off" enterkeyhint="done" aria-label="{esc(answer_label(a.get("unit", "")))}" aria-describedby="{esc(aid)}-q" placeholder="?">'
+            f'<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-label="{esc(answer_label(a.get("unit", "")))}" aria-describedby="{esc(aid)}-q" placeholder="?">'
             + (f'<span class="unit">{unit}</span>' if unit else "") + f'<button type="submit">{T("lesson.check")}</button><output aria-live="polite"></output></form>'
             f'{hints_html([md(mathlayout.display_chains(h)) for h in a.get("hints", [])])}{sol}</div>')
 
@@ -599,7 +595,7 @@ def experiment_html(a, md, lid):
                    + (f' data-at=\'{esc(json.dumps(pr["at"]))}\'' if pr.get("at") else "") + (' data-hide="1"' if pr.get("hide") else "") + ' novalidate>'
                    f'<div class="exp-predict-q" id="{esc(pid)}">{md(pr["prompt"])}</div>'
                    f'<div class="exp-predict-row"><label for="{esc(pid)}-in">{T("inquiry.predict_label")}</label>'
-                   f'<input type="text" id="{esc(pid)}-in" inputmode="{INPUTMODE}" autocomplete="off" enterkeyhint="done" aria-describedby="{esc(pid)}" placeholder="?">'
+                   f'<input type="text" id="{esc(pid)}-in" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-describedby="{esc(pid)}" placeholder="?">'
                    + (f'<span class="unit">{esc(pu)}</span>' if pu else "") + f'<button type="submit">{T("inquiry.predict_commit")}</button></div>'
                    f'<output aria-live="polite"></output></form>')
         result = '<p class="exp-predict-result" role="status" aria-live="polite" hidden></p>'
@@ -968,7 +964,6 @@ def render(folder, inquiry, parts, md):
     when closed; a theory figure beside its paragraph (build.py fig_rows); each CARD_TYPES task as one .task-card that
     holds its heading, instructions, answers and feedback (the three levels of the page: stage, task, what is inside a
     task; teacher's brief 2026-10-27)."""
-    global INPUTMODE; INPUTMODE = inputmode(inquiry)
     lid = folder.name
     acts = inquiry["activities"]
     by_stage = {s: [] for s in STAGE_IDS}
