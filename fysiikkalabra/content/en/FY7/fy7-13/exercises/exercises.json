@@ -28,7 +28,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1250, "feedback": "Check the order k. It belongs in the grating equation."}
+        {"value": 1250, "feedback": "Check the order $k$. It belongs in the grating equation."}
       ]
     },
     {
@@ -96,7 +96,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 15.43, "feedback": "Check the order k. It belongs in the grating equation."}
+        {"value": 15.43, "feedback": "Check the order $k$. It belongs in the grating equation."}
       ]
     },
     {
@@ -190,7 +190,7 @@
       "unit": "1/mm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1044, "feedback": "Check the distance x. The given distance runs from the maximum k = −1 to the maximum k = 1."},
+        {"value": 1044, "feedback": "Check the distance $x$. The given distance runs from the maximum $k = -1$ to the maximum $k = 1$."},
         {"value": 627.8, "feedback": "You used the tangent in place of the sine. Find the angle from the distances first."}
       ]
     },
@@ -385,7 +385,7 @@
       "unit": "µm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.9777, "feedback": "Check the distance x. The given distance runs from one maximum to the other across the hole."}
+        {"value": 0.9777, "feedback": "Check the distance $x$. The given distance runs from one maximum to the other across the hole."}
       ]
     },
     {

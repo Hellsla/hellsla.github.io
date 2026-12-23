@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 67c743be0344cb80
+CONTENT-HASH: 41d36c46590baf53
 
 ## Blocking
 
 ## Polish
-- content/en/FY7/fy7-14/exercises/solutions.md:47 (outside this delta, reported before) — $\frac{1{,}00}{n_\text{c}}$ has a decimal comma in the English text — write $1.00$.
 
 ## Checked
-- Delta: one number in the solution of fy7-14-L3-04 c), $5.8\,\%$ → $5.7\,\%$, judged in that whole solution; the other exercises were not re-reviewed.
-- New value right: air 1.00 / oil 1.47 / water 1.33 at normal incidence, amplitudes 0.1903 and 0.0500; the strongest reflection is $((0.1903 + 0.0500)/(1 + 0.1903\cdot0.0500))^2 = 5.67\,\%$, so $5.7\,\%$.
-- The old $5.8\,\%$ was the plain sum of the amplitudes squared ($5.77\,\%$), which leaves out the transmission through the upper surface; with it the two-wave sum gives $5.69\,\%$, also $5.7\,\%$.
-- Neighbouring numbers agree: film with $d \to 0$ and bare water both $2.006\,\%$ ("about $2.0\,\%$"); ratio 2.82 ("almost three times"); amplitudes "about 0.19" and "about 0.05".
-- Parts a) and b) of the same solution recomputed: $2nd = 1323\,\text{nm}$, maxima 882, 529.2 and 378 nm, minima 661.5 and 441 nm, $d' = 360.0\,\text{nm}$: unchanged and right.
-- Consistency: no $5.8\,\%$ is left in the English exercises.json or solutions.md; the Finnish solution also says $5.7\,\%$.
-- Figures: the packet lists only the teacher's approval of the figures, with no drawing change; not re-reviewed.
-- Hash 67c743be0344cb80 at the start and at the end.
+- Delta: common-mistake values added to fifteen exercises, one feedback text corrected ("the same order of magnitude") and the answer of fy7-14-L1-08 given as 1.50.
+- 1.50 is right: 2 · 1.33 · 300 : 532 = 1.500, three significant figures like the data.
+- n left out, recomputed: 840, 125, 150, 1.128, 480, 440, 390 and 787.5 nm (1.128 is a ratio). One crossing of the film: 558.6 nm and 0.75.
+- Wrong interference condition (twice the right thickness): 181.2, 225.6, 193.9, 119.6 and 195.7 nm. The feedback points to the inversions, which is the cause in each.
+- L1-02 633 · 1.38 = 873.5 nm; L2-03 thinnest coating 94.2 nm; L2-06 665 nm is the student's destructive wavelength.
+- L3-01: first dark band 221.4 nm, bright band 332.1 nm, answer 442.9 nm. L3-05: 24.85 µm is λ instead of λ/2 per fringe, twice 12.42 µm.
+- All these answers were recomputed and agree. No mistake value falls inside the tolerance of a right answer.
+- Answers, tolerances, mistake values and numbers in the feedback are the same as in Finnish.
+- Hash 41d36c46590baf53 at the start and at the end.

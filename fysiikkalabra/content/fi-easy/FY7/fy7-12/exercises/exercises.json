@@ -517,7 +517,7 @@
         ]
       },
             "mistakes": [
-              {"value": 32.11, "feedback": "Tarkista ytimen säde a. Tehtävässä on annettu halkaisija."}
+              {"value": 32.11, "feedback": "Tarkista ytimen säde $a$. Tehtävässä on annettu halkaisija."}
             ]
     }
   ]

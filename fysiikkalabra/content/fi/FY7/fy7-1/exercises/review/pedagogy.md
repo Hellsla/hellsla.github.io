@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1f0a9987a4c0de9d
+CONTENT-HASH: 8a3df9484a932074
 
 ## Blocking
 (none)
@@ -8,5 +8,9 @@ CONTENT-HASH: 1f0a9987a4c0de9d
 (none)
 
 ## Checked
-- Delta review of the changes since the previous PASS (delta for stale reviews relayed by the launching agent); the rest was not reread.
-- Only a figure description's word changed (mikroteslina to mikrotesloina); correct Finnish, same data, no answer disclosed.
+- Delta review: only the added `mistakes` feedback in exercises.json; the rest was not reread.
+- Each mistake value matches the error its feedback names (wrong component, direct addition, swapped legs, omitted component, wrong trigonometric function, same-direction addition), recomputed from the task data.
+- No mistake value coincides with the correct answer within tolerance.
+- Feedback asks a question that repairs the error (triangle, field lines) without giving the number sought.
+- Finnish is correct; terms (kateetti, vaakakomponentti, pystykomponentti) fit the lesson's wording.
+- L2-07 feedback fits the error-analysis task: it names the given wrong solution and prompts which field is the opposite leg.

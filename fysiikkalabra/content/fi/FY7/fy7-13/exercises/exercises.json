@@ -28,7 +28,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1250, "feedback": "Tarkista kertaluku k. Se kuuluu hilayhtälöön mukaan."}
+        {"value": 1250, "feedback": "Tarkista kertaluku $k$. Se kuuluu hilayhtälöön mukaan."}
       ]
     },
     {
@@ -96,7 +96,7 @@
       "unit": "°",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 15.43, "feedback": "Tarkista kertaluku k. Se kuuluu hilayhtälöön mukaan."}
+        {"value": 15.43, "feedback": "Tarkista kertaluku $k$. Se kuuluu hilayhtälöön mukaan."}
       ]
     },
     {
@@ -190,7 +190,7 @@
       "unit": "1/mm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1044, "feedback": "Tarkista etäisyys x. Annettu väli on maksimista k = −1 maksimiin k = 1."},
+        {"value": 1044, "feedback": "Tarkista etäisyys $x$. Annettu väli on maksimista $k = -1$ maksimiin $k = 1$."},
         {"value": 627.8, "feedback": "Käytit sinin paikalla tangenttia. Laske ensin kulma etäisyyksistä."}
       ]
     },
@@ -385,7 +385,7 @@
       "unit": "µm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.9777, "feedback": "Tarkista etäisyys x. Annettu väli on maksimista toiseen reiän yli."}
+        {"value": 0.9777, "feedback": "Tarkista etäisyys $x$. Annettu väli on maksimista toiseen maksimiin reiän yli."}
       ]
     },
     {
