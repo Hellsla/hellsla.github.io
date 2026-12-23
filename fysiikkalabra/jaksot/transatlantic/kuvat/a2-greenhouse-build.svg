@@ -15,6 +15,6 @@
 <rect x="390" y="150" width="64" height="48" rx="6" fill="var(--surface,#fff)"/>
 <circle cx="422" cy="174" r="9" fill="var(--kr-pink,#FCA5C7)"/>
 <path d="M360 160H390M360 160L320 140M360 188H390M360 188L196 146" stroke-width="3" stroke-dasharray="2 8"/>
-<path d="M422 198V282H130V236" stroke-width="3" stroke-dasharray="2 8"/>
+<path d="M422 198V282H96V214H108" stroke-width="3" stroke-dasharray="2 8"/>
 </g>
 </svg>
