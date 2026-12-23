@@ -46,14 +46,18 @@
   // A typed number (teacher 2026-11-10, FY6 fixes): a decimal comma or point, spaces between digit groups (10 000),
   // a power of ten as 9,99e17, 9,99 · 10^17, 9,99×10^{17}, 9,99*10^-19 or 3,73 × 10⁻¹⁹ (teacher 2026-11-10, FY8), an optional "x =" before it and a unit
   // after it (3 Ω, 2,5 m/s). Anything else that is not one number, such as 2/3 or 2,5,3, is NaN and never another number.
-  // read(s) -> { v, rest } (rest: what is written after the number, the unit) or null; flParse is its number, NaN when it is null.
+  // read(s) -> { v, rest, pow } (rest: what is written after the number, the unit; pow: a power of ten was written after the
+  // coefficient, 9,99e17 or 9,99 · 10^17) or null; flParse is its number, NaN when it is null.
   const plain = (s) => String(s).trim().replace(/[\u00a0\u2009\u202f]/g, ' ').replace(/[−–]/g, '-');
-  const read = (s) => {
+  const read = (s, powUnit) => {
     let t = plain(s);
     // a unit that starts with "1/" (0,023 1/a, 5 1/s): split off before the digit groups are joined, or "5 1/s" reads as 51/s.
     // Only a letter may follow the slash: "2 1/2" stays not a number.
-    const inv = t.match(/^(.*\d[.,]?)\s+(1\s*\/\s*\(?\s*[\p{L}°].*)$/u);
-    if (inv) { const head = read(inv[1]); return head && !head.rest ? { v: head.v, rest: inv[2] } : null; }
+    let inv = t.match(/^(.*\d[.,]?)\s+(1\s*\/\s*\(?\s*[\p{L}°].*)$/u);
+    // powUnit (the task's own unit starts with a power of ten, 10³⁷ 1/s): the number may also end in superscripts or braces, 8,94 · 10³⁷ 1/s.
+    const sup = !inv && powUnit;
+    if (sup) inv = t.match(/^(.*\d\s*(?:[·⋅×xX*]|\\cdot|\\times)\s*10\s*(?:[⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+|\^\s*\{\s*[+-]?\d+\s*\}))\s+(1\s*\/\s*\(?\s*[\p{L}°].*)$/u);
+    if (inv) { const head = read(inv[1]); return head && !head.rest ? { v: head.v, rest: inv[2], pow: head.pow, sup } : null; }
     t = t.replace(/^[^\d+\-.,=≈]*[=≈]\s*/, '').replace(/(\d)\s+(?=\d)/g, '$1');
     t = t.replace(/10\s*([⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, (m, e) => '10^' + [...e].map((c) => '⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).map((i) => '+-0123456789'[i]).join(''));   // 10⁻¹⁹
     const m = t.match(/^([+-]?)()\s*10\s*\^\s*()(\{\s*[+-]?\d+\s*\}|[+-]?\d+)(.*)$/)   // 10^-3
@@ -63,7 +67,7 @@
     if (rest && /^[\d.,/:*·⋅×^+\-=⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹]/.test(rest)) return null;   // 2/3, 2,5,3, 3^2, 2⁵, 2-1: not one number
     const exp = m[3] !== undefined && m[3] !== '' ? Number(m[3]) : m[4] !== undefined ? Number(m[4].replace(/[{}\s]/g, '')) : 0;
     const mant = m[2] === '' ? 1 : Number(m[2].replace(',', '.'));
-    return { v: Number(`${m[1] === '-' ? '-' : ''}${mant}e${exp}`), rest };
+    return { v: Number(`${m[1] === '-' ? '-' : ''}${mant}e${exp}`), rest, pow: m[2] !== '' && (m[3] || m[4]) !== undefined };
   };
   window.flParse = (s) => { const r = read(s); return r ? r.v : NaN; };
   // The task's own unit with a leading power of ten (10¹⁵ 1/s, · 10⁵ m/s), typed after the number: cut off, so the number is judged
@@ -77,8 +81,8 @@
   };
 
   // The unit written after a number (work queue 88.1b, B 416): window.flUnit(text) -> null when the text is not a unit this table
-  // reads, else { kind, dim, f }: dim the exponents of m, kg, s, A, K, mol, cd, rad; f the factor to the SI unit; kind 'si', 'offset'
-  // (a temperature on the Celsius scale, alone) or 'power10' (a leading power of ten, "10⁻⁶ 1/K": the check is off for such a task unit).
+  // reads, else { kind, dim, f, f10 }: dim the exponents of m, kg, s, A, K, mol, cd, rad; f the factor to the SI unit; kind 'si', 'offset'
+  // (a temperature on the Celsius scale, alone) or 'power10' (a leading power of ten, f10, "10⁻⁶ 1/K": the check of the unit is off for such a task unit).
   // The table is the one of scripts/yksikot.py (that file is the proposal and the report, test_yksikko.py keeps the two equal):
   // SI base units, derived units, the prefixes p ... P, products and quotients written as m/s, m s^-1, m·s⁻¹, m*s^-2, J/(kg·K).
   const DIMS = ['m', 'kg', 's', 'A', 'K', 'mol', 'cd', 'rad'];
@@ -163,7 +167,7 @@
         kind = 'power10'; rest = m[2]; f10 = Math.pow(10, parseInt([...e].map((c) => (SUPERS.includes(c) ? PLAIN[SUPERS.indexOf(c)] : c)).join(''), 10));
       }
       const r = rest.trim() ? product(rest) : [NONE, 1];
-      if (r) out = { kind, dim: r[0], f: r[1] * f10 };
+      if (r) out = { kind, dim: r[0], f: r[1] * f10, f10 };
     }
     unitCache[key] = out;
     return out;
@@ -194,14 +198,27 @@
   //   another quantity (22,5 kg for a length): state 'no', mistake 'dim' (the value is not judged);
   //   Celsius against kelvin: state 'no', mistake 'kelvin';
   //   a unit the table does not read (22,5 banaania): state 'hint', unit 'unknown': no attempt, the caller says how to write a unit.
-  // Safety valve: a task whose own unit the table does not read (a count, a currency, a decibel, a leading power of ten), has no unit or is
+  // Safety valve: a task whose own unit the table does not read (a count, a currency, a decibel) or starts with a power of ten, has no unit or is
   // an empty string is judged as before, whatever is written after the number; a wrong rejection is worse than a missed wrong unit.
+  // A task whose unit starts with a power of ten (answer 6,72, unit 10⁻¹¹ N·m²/kg²): the coefficient alone is judged as before. When the
+  // student wrote a power of ten too (6,72 · 10⁻¹¹, 6,72e-11 N·m²/kg²), the whole quantity is compared: the value is converted to the task's
+  // unit. Only with no unit or a unit of the same quantity after it, so 6,72 · 10⁻¹¹ kg is not accepted.
+  const wholeValue = (r, typed, tu) => {
+    const pu = typed ? window.flUnit(typed) : null;
+    if (!r.pow || (typed && (!pu || pu.kind !== 'si' || pu.dim.some((x, i) => x !== tu.dim[i])))) return null;
+    return r.v * (pu ? pu.f : tu.f / tu.f10) / tu.f;
+  };
   window.flJudge = (text, answer, tol, unit, step, exact) => {
-    const own = window.flUnit(unit), r = read(own && own.kind === 'power10' ? cutUnit(text, unit) : text), ans = Number(answer), t = Number(tol), st = Number(step) || 0;
+    const own = window.flUnit(unit), p10 = Boolean(own) && own.kind === 'power10', cut = p10 ? cutUnit(text, unit) : text, r = read(cut, p10), ans = Number(answer), t = Number(tol), st = Number(step) || 0;
     if (!r || !Number.isFinite(r.v) || !Number.isFinite(ans)) return null;
     const typed = r.rest.replace(/\.$/, '').trim();
     const tu = typed ? window.flUnit(unit) : null;
-    if (!typed || !tu || tu.kind === 'power10' || !String(unit || '').trim()) return judgeNumber(r.v, ans, t, unit, st, exact);
+    if (p10) {
+      const j = r.sup ? null : judgeNumber(r.v, ans, t, unit, st, exact);   // r.sup: a form that was not read before, never taken as the coefficient alone
+      const whole = cut === text && (!j || j.state === 'no') ? wholeValue(r, typed, own) : null;   // cut: the task's own power is already taken off
+      return whole === null ? j : judgeNumber(whole, ans, t, unit, st, exact);
+    }
+    if (!typed || !tu || !String(unit || '').trim()) return judgeNumber(r.v, ans, t, unit, st, exact);
     const pu = tu.kind === 'offset' && /^[º°o]?\s*C$/.test(typed) ? tu : window.flUnit(typed);   // 27 C and 27 oC for 27 °C: the usual way to write it
     if (!pu || pu.kind === 'power10') return { value: r.v, state: 'hint', mistake: null, unit: 'unknown' };
     if (pu.dim.some((x, i) => x !== tu.dim[i])) return { value: r.v, state: 'no', mistake: 'dim' };
