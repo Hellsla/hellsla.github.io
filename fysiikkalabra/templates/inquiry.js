@@ -379,7 +379,8 @@
     };
     whenAdapter((A) => {
       const unit = (k) => (A && A.params && A.params[k] && A.params[k].unit ? A.params[k].unit : '');
-      const td = (x, u, k, raw) => (words[k] && String(x) in words[k] ? `<td data-plain="${attr(cell('', words[k][String(x)]))}" data-value="${attr(cell(x, words[k][String(x)]))}">${words[k][String(x)]}</td>`   // a select's value or a switch in words ("values" of the experiment)
+      const td = (x, u, k, raw) => (x == null ? '<td data-plain="–" data-value="">–</td>'   // no value to measure (the ray does not leave the prism, fy7-11): a dash, never the word "null"
+        : words[k] && String(x) in words[k] ? `<td data-plain="${attr(cell('', words[k][String(x)]))}" data-value="${attr(cell(x, words[k][String(x)]))}">${words[k][String(x)]}</td>`   // a select's value or a switch in words ("values" of the experiment)
         : `<td data-plain="${fi(x)}${u ? ' ' + u : ''}" data-value="${attr(cell(raw === undefined ? x : raw, x))}">${fiTex(x, u)}</td>`);   // plain text for the notes, the bare number for the export
       const shown = (x) => (typeof x === 'string' && !(words[vary] && x in words[vary]) && typeof window.__v === 'function' ? window.__v(x) : x);   // a body or material named in the page's language (sim "values")
       const rowEl = (r) => { const tr = document.createElement('tr'); tr.innerHTML = td(shown(r.vary), unit(vary), vary, r.vary) + measure.map((k) => td(r[k], unit(k), k)).join(''); return tr; };

@@ -47,6 +47,21 @@ f = s["fy9"]
 ok(f["units"]["u1"]["types"]["choice"] == 1 and f["units"]["u2"]["types"]["long"] == 1, "FY9 tasks per unit and type")
 ok(f["comps"]["graph"]["long"] == 1 and f["comps"]["math"]["short"] == 1, "FY9 primary competency (a long task by most points)")
 ok(sum(v["short"] + v["long"] for v in f["comps"].values()) == f["tasks"] == 4, "FY9 competencies add up to the tasks")
+# the build's date: with SOURCE_DATE_EPOCH set, two builds on different days write the same date (the CI compares two renders byte for byte)
+import datetime as _dt, os
+def _on(day):
+    class D(_dt.date):
+        @classmethod
+        def today(cls): return cls(2026, 12, day)
+    real, luvut.datetime.date = luvut.datetime.date, D
+    try: return [luvut.today(l) for l in ("fi", "en")]
+    finally: luvut.datetime.date = real
+_old = os.environ.pop("SOURCE_DATE_EPOCH", None)
+ok(_on(22) != _on(23), "without an epoch the date is the day of the build")
+os.environ["SOURCE_DATE_EPOCH"] = "1797984000"
+ok(_on(22) == _on(23), "with one epoch two builds on different days write the same date")
+os.environ.pop("SOURCE_DATE_EPOCH")
+if _old is not None: os.environ["SOURCE_DATE_EPOCH"] = _old
 page = luvut.body(s, LANGS["fi"], "9.12.2026")
 pen = luvut.body(s, LANGS["en"], "2026-12-09")
 ok("Luvut lasketaan rakennuksessa sisällön lähteistä." in page and "Rakennettu 9.12.2026" in page, "source note and build date")

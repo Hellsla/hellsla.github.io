@@ -285,6 +285,10 @@ act = (pathlib.Path(__file__).resolve().parents[2] / ".github/actions/download-b
 check("every built-site / built-preview download goes through the retrying action", not re.findall(r"actions/download-artifact@v4[^\n]*\n(?:        if: [^\n]*\n)?        with: \{ name: built-", wf) and wf.count("uses: ./.github/actions/download-built") >= 20)
 tries = act.split("- uses: actions/download-artifact@v4")[1:]
 check("download-built: three attempts, the last one may fail the job", len(tries) == 3 and all("continue-on-error: true" in t for t in tries[:2]) and "continue-on-error" not in tries[2], str(len(tries)))
+# one build date per run: every job that builds the site takes the commit's time (luvut.py today()), so two renders of a commit cannot differ by the day
+for n in ("plan", "build-preview", "build-site-b"):
+    L = "\n".join(J[n])
+    check(f"{n} sets SOURCE_DATE_EPOCH from the commit before it builds", 'SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)' in L and L.index("SOURCE_DATE_EPOCH=") < L.index("scripts/build.py"))
 check("qa waits for every other job", set(qa) == every, f"missing: {sorted(every - set(qa))}; extra: {sorted(set(qa) - every)}")
 check("inquiry waits for mode and plan only (its workers build their pages)", (needs_of(J["inquiry"]) or []) == ["mode", "plan"], str(needs_of(J["inquiry"])))
 check("layout waits for mode and plan only (plan uploads the site it opens)", (needs_of(J["layout"]) or []) == ["mode", "plan"], str(needs_of(J["layout"])))

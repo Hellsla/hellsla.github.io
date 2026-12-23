@@ -182,6 +182,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -199,6 +201,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # the build reads the exercises' reviewed version from history
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
@@ -234,6 +238,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 0, filter: 'blob:limit=100k' }   # ci_scope.py compares with the base branch
+      - name: one build date for the whole run (site/luvut.html; mainin run 51189193297 had two renders on two days)
+        run: echo "SOURCE_DATE_EPOCH=$(git log -1 --format=%ct)" >> "$GITHUB_ENV"
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install -r requirements-ci.txt
