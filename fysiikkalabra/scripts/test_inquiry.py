@@ -69,7 +69,8 @@ def choice_items(acts):
     return out
 
 
-SETTLE = "(ks) => { const S = (window.simAdapter && window.simAdapter.get()) || {}; return ks.every(k => S[k] !== undefined && S[k] !== null); }"
+READY = "ks.every(k => S[k] !== undefined && S[k] !== null && !(S.pending || []).includes(k)) && !(S.settling === true || S.arrived === false || (S.done === false && !('running' in S)))"   # inquiry.js: waits
+SETTLE = "(ks) => { const S = (window.simAdapter && window.simAdapter.get()) || {}; return " + READY + "; }"
 FASTEST = """() => { const own = new Set(Object.values(window.simAdapter.params).map((p) => typeof p.input === 'string' ? document.querySelector(p.input) : p.input));
   [...document.querySelectorAll('#sim-root label')].filter((l) => /^\\s*Nopeus/.test(l.textContent)).map((l) => l.querySelector('select')).forEach((s) => {
     const i = s ? [...s.options].findIndex((o) => /nopea/i.test(o.text)) : -1;     // the speed control (NOTES 4), never a physics parameter
@@ -308,6 +309,113 @@ def restore_checks(pg, url, lid, ex, loc, want):
     q.close()
 
 
+# The experiments whose reading does not exist yet when Alkutila has set the state: the student has to run or press something
+# first (phone trial 2026-12-23, FY3–FY8). Every other experiment can be recorded at once, also when the reading is 0 (a
+# current switched off, fy7-14 with no film) or has no value at all (fy7-11: the ray does not leave the prism).
+UNMEASURED = {"fy3-5": ["koe-1", "koe-2"], "fy4-3": ["exp-1"], "fy4-4": ["exp-1", "exp-2", "exp-3"],
+              "fy4-7": ["exp-1", "exp-2", "exp-3", "exp-4"], "fy4-8": ["exp-1", "exp-2", "exp-3"], "fy4-9": ["exp-1", "exp-2", "exp-3"],
+              "fy4-10": ["exp-1", "exp-2", "exp-3"], "fy4-11": ["exp-1", "exp-2", "exp-3"], "fy4-14": ["exp-1", "exp-2", "exp-3"],
+              "fy4-17": ["exp-2", "exp-4"], "fy5-3": ["koe-1"], "fy5-6": ["koe-1", "koe-2"],
+              "fy5-11": ["koe-2"], "fy6-12": ["koe-1", "koe-2"], "fy7-5": ["koe-1", "koe-2"],
+              "fy8-12": ["koe-1", "koe-2", "koe-3"],
+              "fy3-11": ["exp-1", "exp-2"], "fy5-1": ["exp-1", "exp-2"], "fy5-10": ["koe-1"], "fy6-1": ["exp-1", "exp-2"],
+              "fy7-6": ["koe-1", "koe-2"], "fy8-4": ["koe-1", "koe-2"], "fy8-14": ["koe-1"]}
+SETTLING = {"fy3-3", "fy3-10"}   # a moving average that fills by itself in a couple of seconds: either answer is right just after Alkutila
+# Sims that get simState.pending (docs/inquiry.md) in their course's own pull request: the check starts when the sim has it
+PENDING_LATER = {"fy3-11", "fy5-1", "fy5-10", "fy6-1", "fy7-6", "fy8-4", "fy8-14"}
+
+
+def start_state_checks(pg, lid, ex, loc):
+    """Kirjaa just after Alkutila: refused while the reading is not measured, accepted when the state itself is the reading."""
+    rows, rec, status = loc.locator(".exp-table tbody tr"), loc.locator(".exp-record"), loc.locator(".exp-status")
+    if lid in SETTLING or rec.is_disabled(): return
+    if lid in PENDING_LATER and not pg.evaluate("'pending' in window.simAdapter.get()"): return
+    refuse = json.loads((LROOT / "lang" / "fi.json").read_text(encoding="utf-8"))["js"]["exp_no_value"]
+    rec.click(); pg.wait_for_timeout(100)
+    if ex["id"] in UNMEASURED.get(lid, []):
+        check(f"{ex['id']}: no row before the measurement is made", rows.count() == 0 and status.inner_text() == refuse, f"{rows.all_inner_texts()} / {status.inner_text()}")
+    else:
+        check(f"{ex['id']}: the set state can be recorded at once", rows.count() == 1, status.inner_text())
+    loc.locator(".exp-reset").click(); loc.locator(".exp-start").click(); pg.wait_for_timeout(200); pg.evaluate(FASTEST)
+
+
+def number_checks(pg, ex, loc):
+    """How a reading is written: rounding noise is 0, and an experiment that needs more digits says how many decimals."""
+    i0, m = next((i, x if isinstance(x, dict) else {"key": x}) for i, x in enumerate(ex["measure"]) if (x["key"] if isinstance(x, dict) else x) != ex["vary"])
+    keys = [x["key"] if isinstance(x, dict) else x for x in ex["measure"]]
+    loc.locator(".exp-start").click(); pg.wait_for_timeout(100)
+    got = []
+    for i, v in enumerate((3.91e-7, -5.8e-13, 247.75)):
+        pg.evaluate("""([k, v, vary, i, keys]) => { const A = window.simAdapter; A.__get = A.__get || A.get; const S = A.__get();
+            const done = Object.fromEntries(keys.map((x) => [x, 1]).concat(Object.entries(S).map(([a, b]) => [a, b === null ? 1 : b])));   // as after a run
+            A.get = () => ({ ...done, pending: [], settling: false, arrived: true, done: true, [k]: v, [vary]: typeof S[vary] === 'number' ? 7000 + i : 'x' + i }); }""", [m["key"], v, ex["vary"], i, keys])
+        n = loc.locator(".exp-table tbody tr").count(); loc.locator(".exp-record").click(); pg.wait_for_timeout(60)
+        if loc.locator(".exp-table tbody tr").count() > n: got.append(loc.locator(".exp-table tbody tr").last.locator("td").nth(1 + i0).get_attribute("data-plain").split(" ")[0])
+    pg.evaluate("() => { window.simAdapter.get = window.simAdapter.__get; }")
+    d = m.get("decimals"); zero = "0," + "0" * (2 if d is None else d) if d != 0 else "0"
+    want = [zero, zero, "248" if d is None else f"{247.75:.{d}f}".replace(".", ",")]
+    check(f"{ex['id']}: rounding noise is written as 0 and {m['key']} with its decimals", got == want, f"{got} != {want}")
+
+
+def offscreen_checks(b, url, lid, acts):
+    """On a phone Kirjaa stands far below the picture: a run started above goes on to its end while the experiment is in view."""
+    ids = [x for x in UNMEASURED.get(lid, []) if x != "koe-1" or lid != "fy5-3"]   # fy5-3 koe-1 ends only when the student cuts the string
+    ex = next((a for a in acts if a["id"] in ids[:1]), None)
+    if not ex: return
+    pg = b.new_page(viewport={"width": 390, "height": 740}); pg.goto(url); pg.wait_for_function("window.simState && window.simAdapter", timeout=20000)
+    keys = [m["key"] if isinstance(m, dict) else m for m in ex["measure"]]
+    pg.locator(f"#{ex['id']} .exp-start").evaluate("(e) => { for (let d = e.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; e.click(); }")
+    pg.wait_for_timeout(1000); pg.evaluate(FASTEST)   # Alkutila scrolls smoothly to the simulation first
+    pg.evaluate("document.querySelector('#sim-root canvas').scrollIntoView({block: 'center', behavior: 'instant'})"); pg.wait_for_timeout(300); pg.evaluate(RUN)
+    pg.locator(f"#{ex['id']} .exp-record").evaluate("(e) => e.scrollIntoView({block: 'center', behavior: 'instant'})")
+    AWAY = "(() => { const r = document.querySelector('#sim-root canvas').getBoundingClientRect(); return r.bottom < -120 || r.top > innerHeight + 120; })()"
+    if pg.evaluate(AWAY):
+        # simState, not simAdapter.get(): that call draws a frame, which would move a resting run on
+        try: pg.wait_for_function("(ks) => { const S = window.simState; return " + READY + "; }", arg=keys, timeout=30000, polling=200); ok = True
+        except Exception: ok = False
+        check(f"{ex['id']}: the run ends while Kirjaa is in view and the picture is not", ok and pg.evaluate(AWAY), "the picture came back into view" if ok else "the run stopped")
+        pg.evaluate("window.scrollTo({top: document.body.scrollHeight, behavior: 'instant'})"); pg.wait_for_timeout(500)
+        far = pg.evaluate("(id) => { const r = document.getElementById(id).getBoundingClientRect(); return r.bottom < 0; }", ex["id"])
+        if far: check(f"{ex['id']}: the simulation rests when the experiment is out of view too", not pg.evaluate("window.flSimInfo().looping"))
+    pg.close()
+
+
+def prompt_clears(pg, a):
+    """The reminder of an empty press goes away when the answer is given (B 888 item 7): it used to stay under the kept answer."""
+    loc = pg.locator(f"#{a['id']}"); btn, out = loc.locator("button.commit").first, loc.locator("output").first
+    if not btn.count() or not btn.is_visible(): return
+    btn.click(); pg.wait_for_timeout(50); asked = out.inner_text()
+    loc.locator("input[type=radio]").first.check(); btn.click(); pg.wait_for_timeout(80)
+    check(f"{a['id']}: the reminder to choose is gone when the answer is kept", bool(asked) and asked not in out.inner_text(), f"{asked!r} -> {out.inner_text()!r}")
+
+
+def locked_state_checks(pg, ex, loc, others):
+    """A row is recorded only in this experiment's own state (trial on a phone 2026-12-23, FY1 and FY2): the sim's Alusta keeps the
+    locked quantities, and a locked control that moved (playback) or another experiment's Alkutila asks for the initial state."""
+    refuse = json.loads((LROOT / "lang" / "fi.json").read_text(encoding="utf-8"))["js"]["exp_start_first"]
+    rows, rec, status = loc.locator(".exp-table tbody tr"), loc.locator(".exp-record"), loc.locator(".exp-status")
+    values = lambda: pg.evaluate(f"(ks) => ks.map((k) => ({CONTROL})(k).value)", ex["locked"])
+    n = rows.count()
+    if ex["locked"]:
+        before = values()
+        if pg.evaluate("""() => { const b = [...document.querySelectorAll('#sim-root button')].find((x) => x.textContent.trim() === window.__('alusta'));
+                if (b) b.click(); return !!b; }"""):
+            pg.wait_for_timeout(150)
+            check(f"{ex['id']}: the simulation's Alusta keeps the locked quantities", values() == before, f"{before} -> {values()}")
+        k = ex["locked"][0]
+        moved = pg.evaluate(f"""(k) => {{ const e = ({CONTROL})(k), v = e.value;
+            if (e.tagName === 'SELECT') e.selectedIndex = (e.selectedIndex + 1) % e.options.length; else e.value = Number(e.value) === Number(e.max) ? e.min : e.max;
+            return e.value !== v; }}""", k)
+        if moved:
+            rec.click(); pg.wait_for_timeout(100)
+            check(f"{ex['id']}: no row when the locked {k} has moved", rows.count() == n and status.inner_text() == refuse, f"{rows.count()} rows / {status.inner_text()}")
+    if others:
+        loc.locator(".exp-start").click(); pg.wait_for_timeout(100)
+        pg.locator(f"#{others[0]} .exp-start").dispatch_event("click"); pg.wait_for_timeout(150)
+        rec.dispatch_event("click"); pg.wait_for_timeout(100)
+        check(f"{ex['id']}: no row in the state of {others[0]}", rows.count() == n and status.inner_text() == refuse, f"{rows.count()} rows / {status.inner_text()}")
+
+
 def export_checks(pg, lid, ex, loc):
     """The table's export after two measurements (teacher 2026-11-03; Lataa CSV dropped 2026-11-04): the copy button on, the rows kept in localStorage as
     ruukkilabra:<page>:koe<n>, plain headings (th[data-plain]), numbers with a decimal comma, the copy
@@ -436,6 +544,7 @@ def generic(lid):
                     except Exception: pass
                     if pg.evaluate(RUN) is None: pg.wait_for_timeout(2000)
                 return False
+            start_state_checks(pg, lid, ex, loc)
             check(f"{ex['id']}: simState gives {', '.join(keys)}", settle())
             pr = ex.get("predict")
             if pr:                                        # the numeric prediction (work queue 53.1): recording waits until it is locked
@@ -462,8 +571,12 @@ def generic(lid):
             check(f"{ex['id']}: a new measurement adds its own row, the earlier row is not rebuilt (2026-11-05)", kept)
             typeset_ok = loc.locator(".exp-table tbody tr").nth(1).evaluate("(tr) => ![...tr.querySelectorAll('td')].some((td) => /\\$/.test(td.textContent))")
             check(f"{ex['id']}: the new row's formulas are typeset", typeset_ok)
+            raw = loc.locator(".exp-table tbody tr").nth(1).evaluate("(tr) => { const c = tr.cloneNode(true); c.querySelectorAll('.katex-mathml').forEach((x) => x.remove()); return tr.querySelector('.katex-error') || c.textContent.includes('\\\\') ? c.textContent : ''; }")
+            check(f"{ex['id']}: no raw LaTeX in the new row", not raw, raw)
+            locked_state_checks(pg, ex, loc, [x["id"] for x in exps if x["id"] != ex["id"]])
             export_checks(pg, lid, ex, loc)
             restore_checks(pg, url, lid, ex, loc, rows.all_text_contents())
+            number_checks(pg, ex, loc)
             loc.locator(".exp-reset").click(); pg.wait_for_timeout(150)
             unlocked = pg.evaluate(f"(ks) => ks.every((k) => !({CONTROL})(k).disabled)", ex["locked"])
             check(f"{ex['id']}: reset unlocks and clears", unlocked and rows.count() == 0)
@@ -479,7 +592,13 @@ def generic(lid):
         pg = b.new_page(viewport={"width": 360, "height": 740}); pg.goto(url); pg.wait_for_timeout(600)
         over = pg.evaluate("document.documentElement.scrollWidth - document.documentElement.clientWidth"); check("no horizontal overflow at 360 px", over <= 0, str(over))
         wide = pg.evaluate("[...document.querySelectorAll('fieldset.choice, .experiment, .reflect, .explain, .activity > .katex-display')].filter(e => e.getBoundingClientRect().right > 361).length"); check("activity boxes fit at 360 px", wide == 0, str(wide))
-        pg.close(); b.close()
+        pg.close(); pg = b.new_context().new_page(); pg.goto(url); pg.wait_for_timeout(400)
+        for a in preds[:1]:
+            pg.locator(f"#{a['id']}").evaluate("(e) => { for (let d = e.closest('details'); d; d = d.parentElement.closest('details')) d.open = true; }"); prompt_clears(pg, a)
+        minus = [(a["id"]) for a in acts if a["type"] == "numeric" and a["answer"] < 0] + [a["id"] for a in acts if isinstance(a.get("question"), dict) and isinstance(a["question"].get("answer"), (int, float)) and a["question"]["answer"] < 0]
+        modes = pg.evaluate("[...document.querySelectorAll('.act-numeric form.check input, .exp-question form.check input, .interpret form.check input, form.exp-predict input')].map((e) => e.inputMode)")
+        check("number fields: a keyboard with a minus sign in every field when some answer is negative (an iPhone's decimal pad has none)", set(modes) <= {"text" if minus else "decimal"}, f"{minus} {modes}")
+        pg.context.close(); offscreen_checks(b, url, lid, acts); b.close()
 
 
 def run_shard(spec):
@@ -901,11 +1020,12 @@ with tempfile.TemporaryDirectory() as tmp:
         txt = " ".join(pg.evaluate("window.simText('#exp-1 .exp-predict-result')").split())
         check("predict: just outside 5 % the prediction and the model value differ (decimal point read, shown with a comma)",
               txt == "Ennustit $1139{,}9\\,\\text{J}$. Simulaatio antaa $1200\\,\\text{J}$. Ero $60{,}1\\,\\text{J}$. Ennuste ja mallin arvo eroavat. Etsi syy ennen seuraavaa mittausta." and res.get_attribute("data-state") == "far", txt)
-        # a value near zero: the absolute margin decides (exp-2: P at t = 5 s, F = 0 gives 0 W; abs 0,2 W)
+        # a value near zero: the absolute margin decides (exp-2: a reading of 0 W; abs 0,2 W)
         ex2 = pg.locator("#exp-2"); in2 = ex2.locator(".exp-predict input"); res2 = ex2.locator(".exp-predict-result")
         check("predict: without hide the adapter is not asked to hide", pg.evaluate("(window.__hideCalls || []).every((c) => c[0][0] === 'W')"))
         in2.fill("0,15"); ex2.locator(".exp-predict button").click(); ex2.locator(".exp-start").click(); pg.wait_for_timeout(150)
-        pg.evaluate("(() => { const r = document.querySelectorAll('#sim-root input[type=range]')[0]; r.disabled = false; r.value = r.min; r.dispatchEvent(new Event('input', {bubbles: true})); })()"); pg.wait_for_timeout(150)
+        # the reading itself is set: a moved locked control is no longer recorded (locked_state_checks)
+        pg.evaluate("(() => { const A = window.simAdapter, get = A.get; A.get = () => ({ ...get(), P: 0 }); })()")
         P0 = pg.evaluate("window.simAdapter.get().P")
         ex2.locator(".exp-record").click(); pg.wait_for_timeout(120)
         near = abs(0.15 - P0) <= max(0.05 * abs(P0), 0.2)
