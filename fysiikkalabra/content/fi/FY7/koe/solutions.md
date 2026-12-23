@@ -431,9 +431,9 @@ Kaksi muuntajaa, joiden häviö on $0{,}5\,\%$ kummallakin, hukkaisi noin $120\,
 **Annettu:** $b = 2{,}76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, kirjallisuuden arvo $2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, $\Delta T = 50\,\text{K}$, $\Delta\lambda = 15\,\text{nm}$
 **Kysytty:** poikkeama, onko se satunnainen vai systemaattinen, ja virhelähde
 **Periaate:** Verrataan poikkeamaa mittauksen satunnaiseen epävarmuuteen: jos poikkeama on suurempi, syy on todennäköisesti systemaattinen.
-**Kaava:** suhteellinen poikkeama $\dfrac{b_\text{kirj} - b}{b_\text{kirj}}$ ja suhteellisten epävarmuuksien summa $\dfrac{\Delta T}{T} + \dfrac{\Delta\lambda}{\lambda}$
+**Kaava:** suhteellinen poikkeama $\dfrac{b_\text{kirj} - b}{b_\text{kirj}}$ ja suhteellisten epävarmuuksien summa $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
 **Muunnokset:** Poikkeama prosentteina: kerrotaan $100\,\%$:lla.
-**Sijoitus:** $\dfrac{2{,}898 - 2{,}76}{2{,}898} = 0{,}048$. Satunnainen epävarmuus pienimmällä lämpötilalla on $\dfrac{50\,\text{K}}{2200\,\text{K}} + \dfrac{15\,\text{nm}}{1262\,\text{nm}} = 0{,}023 + 0{,}012 = 0{,}035$, eli noin $3{,}5\,\%$.
+**Sijoitus:** $\dfrac{2{,}898 - 2{,}76}{2{,}898} = 0{,}048$. Satunnainen epävarmuus pienimmällä lämpötilalla on $\tfrac{50\,\text{K}}{2200\,\text{K}} + \tfrac{15\,\text{nm}}{1262\,\text{nm}} = 0{,}023 + 0{,}012 = 0{,}035$, eli noin $3{,}5\,\%$.
 **Vastaus:** Tulos on noin $4{,}8\,\%$ pienempi kuin kirjallisuuden arvo. Poikkeama on suurempi kuin satunnainen epävarmuus, ja kaikki yksittäiset $\lambda_\text{max} T$-tulot ovat samalla puolella kirjallisuuden arvoa, joten ero on todennäköisesti systemaattinen. Mahdollinen virhelähde on, että volframi ei ole musta kappale: sen emissiokyky pienenee aallonpituuden kasvaessa, jolloin huippu siirtyy hieman lyhyemmälle aallonpituudelle ja $b$ tulee liian pieneksi.
 **Järkevyys:** Vain muutaman prosentin poikkeama on uskottava, kun lanka ei ole täydellinen musta kappale ja lämpötila on arvioitu epäsuorasti.
 
