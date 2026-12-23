@@ -2,7 +2,7 @@
 
 > **Miksi** laserosoittimen säde piirtää seinälle kokonaisen rivin valopisteitä, kun se kulkee ohuen läpinäkyvän kalvon läpi?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: pimeä luokkahuone. Pöydällä vasemmalla on laserosoitin pienellä telineellä, ja sen edessä diakehykseen kiinnitetty ohut läpinäkyvä kalvo. Laserin säde kulkee kalvon läpi, ja kalvosta lähtee viuhkana heikkoja säteitä oikealla olevalle valkoiselle seinätaululle. Taululla on vaakasuora rivi tasavälisiä punaisia valopisteitä; keskimmäinen on kirkkain, ja reunoja kohti pisteet himmenevät." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: pimeä luokkahuone. Pöydällä vasemmalla on laserosoitin pienellä telineellä, ja sen edessä diakehykseen kiinnitetty ohut läpinäkyvä kalvo. Laserin säde kulkee kalvoon, ja kalvosta lähtee viuhkana säteitä valkoiselle varjostimelle. Keskimmäinen säde jatkaa suoraan, ja muut taipuvat symmetrisesti sen molemmille puolille. Varjostimella on vaakasuora rivi punaisia valopisteitä; keskimmäinen on kirkkain, ja reunoja kohti pisteet himmenevät." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-13-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

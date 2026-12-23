@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c818f91745cedb65
+CONTENT-HASH: 1babdd22d82df30f
 
 ## Blocking
 
 ## Polish
+- exercises.json fy7-4-L1-07 (mistake 0.15) — carried over from the previous report, not in this diff: "ei pienene etäisyyden neliössä" is loose — write "ei ole kääntäen verrannollinen etäisyyden neliöön".
 
 ## Checked
-- Delta only: the changed Periaate of L3-03 in solutions.md, and the approved figures of L2-08.
-- L3-03: the horizontal force from the vertical component is $IlB\sin 74^\circ$ = 0,0924 N against the weight 0,0265 N. The ratio is $\tan 74^\circ$ = 3,49, so "noin 3,5 kertaa" is right.
-- L3-03: the weight is balanced by the horizontal component's force alone, and staying at rest now carries its condition (supports that prevent sideways motion). This corrects the earlier unconditional claim.
-- L3-03: the new text agrees with the task (which asks only for the weight to be carried), with $\Sigma F_y = 0$ in Kaava, and with the answer: recomputed 1813 A, 1,8 kA.
-- L2-08 figures (judged from the generator code and descriptions in the packet, no captures): current down and field to the right give a force towards the viewer; the dot-in-circle option matches the correct choice and the other three are wrong.
-- Other exercises were not recomputed in this round: the diff does not touch them.
-- Hash identical at start and end.
+- Delta review: only the three changed feedback lines were judged; the rest stands as approved earlier. Answers, mistake values, units and tolerances are unchanged by the diff.
+- L1-02: "missä kulmassa virta on kenttään nähden" matches the angle $\alpha$ of the lesson's $F = IlB\sin\alpha$; the velocity is gone. Recomputed 0,193 N; without the angle 0,30 N.
+- L2-01: recomputed 3,20 mN; without $\pi$ 10,05 mN, so the feedback names the right error.
+- L3-05: recomputed 54,2 A; without $\pi$ 30,61 A, so the feedback names the right error.
+- All three mistake values lie outside the accepted range of the right answer.
+- The LaTeX form of π changes no meaning.
+- Hash identical at the start and the end.

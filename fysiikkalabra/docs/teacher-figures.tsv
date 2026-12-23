@@ -1540,6 +1540,11 @@ date	figure	hash
 2026-12-23	fy6-1/task-switch	956da8b44777aedd
 2026-12-23	fy6-5/task-lamps	c1fff24d3d1449dd
 2026-12-23	fy6-8/task-cells	864f787336d8e1bf
+2026-12-23	fy7-3/coil-field	db0552b9b5b29d2e
+2026-12-23	fy7-13/hero	18fb9f1bf0cc0595
+2026-12-23	fy7-3/task-two-wires	1768d829bd07a994
+2026-12-23	fy7-4/task-angle	c3867ab943d4ba77
+2026-12-23	fy7-4/task-top-view	c33010c62653210e
 2026-12-23	fy9-mittaaminen/kartta	b3cd6ea84486e1f5
 2026-12-23	fy9-mittaaminen/kartta-2	6e20a4e8face5de1
 2026-12-23	fy9-mittaaminen/kartta-3	0b83e4d7f01a504d
@@ -1582,6 +1587,7 @@ date	figure	hash
 2026-12-23	fy2-7/opt-loss-4	1f6870670aa8e8fa
 2026-12-23	fy8-12/gm	5ae11253ca729950
 2026-12-23	fy8-11/fissio	3eb91c78b476c017
+2026-12-23	fy7-3/coil-field	098dc999ce93ebb3
 2026-12-23	fy2-3/kwh	ae45f7deda352762
 2026-12-23	fy2-6/wind	688717e05b5c0927
 2026-12-23	fy2-6/week	55f8fd16a78c983b
@@ -1591,5 +1597,13 @@ date	figure	hash
 2026-12-23	fy8-11/massat	43d1e17cf7135eb2
 2026-12-23	fy8-12/gm	8c0cfb7ff28dcebb
 2026-12-23	fy8-11/fuusio	89492c4fcca0ba77
+2026-12-23	fy7-15/polariser	fcc36b6d88432a38
+2026-12-23	fy7-4/task-top-view	cc326d20d7fcb5ef
+2026-12-23	fy7-4/swing	b1439067acf00913
+2026-12-23	fy7-4/motor	01b623ff9b6bc677
+2026-12-23	fy7-4/speaker	2e1fa9a015c6e077
+2026-12-23	fy7-5/rod	b8034d729885739a
+2026-12-23	fy7-6/ring	34b523179735953e
+2026-12-23	fy7-6/tube	acd1051085c1db95
 2026-12-23	fy10-hyppy/model	332253fa461c0a62
 2026-12-23	fy10-hissi/ryominta	e418ca3f63acf9fc

@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 73652b446a2beff7
+CONTENT-HASH: b0727d7f660f25b9
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- k7-c: rubric and solution add the relative uncertainties (about 3.5 %). Accept combining them in quadrature (about 2.6 %) under "Also accepted"; the conclusion is the same.
-- k1: in e, f and j the right option is clearly the longest; shorten it or lengthen the distractors.
-- k6 statement: "produces the energy corresponding to the power $12\,\text{MW}$ for $4000\,\text{h}$ a year" is heavy; "produces $12\,\text{MW}$ for $4000\,\text{h}$ a year" is enough.
-- Sijoitus steps do not use the last symbolic form in k3-c, k4-c, k6-a and k6-c (numbers correct).
+- Carried over (tasks.json unchanged): k7-c rubric detail "The sum of the temperature ±50 K and the wavelength ±15 nm" reads as adding kelvins to nanometres; say "the sum of the relative uncertainties".
+- Carried over: k1 items e, f and j have a clearly longest right option; some substitution steps (k3-c, k4-c, k6-a, k6-c) do not use the last symbolic form; "produces the energy corresponding to the power 12 MW" (k6) is heavy.
 
 ## Checked
-- Read the English intro, statements and options and the changed solution and rubric lines; task ids, points, correct keys, figures and answer values match the Finnish exam, and tasks.json numbers match it.
-- Changes since the last PASS (git diff): hilavakio, kuori, magneettivuon tiheys, the given relation in k2-a, the linear sum in k7-c. Terms are consistent; no leftovers; the k2-a hint does not disclose a result or remove the assessed steps (squares, bars, fit).
-- The built preview shows English solution headings. The Finnish captures were used for layout and figures; the English page's layout was not judged.
-- Demand, rubric and workload as in the Finnish exam.
+- Delta: five English wording fixes in solutions.md (k1 i, k1 j, k2 common mistake, k3 accepted alternative, k4 graph reading); the rest was not reread.
+- No value, formula, criterion or conclusion changes. Each sentence is now clearer: the k1 i boundary wording, the k2 error-bar mistake ("used unchanged") and the k4 reading of the peak (17.5 V, midway between 15 V and 20 V).
+- Hash unchanged between the start and the end of the review.

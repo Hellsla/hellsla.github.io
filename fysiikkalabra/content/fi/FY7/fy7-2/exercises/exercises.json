@@ -31,7 +31,10 @@
       "text": "Alfahiukkanen, jonka varaus on $3{,}204 \\cdot 10^{-19}\\,\\text{C}$, kiihdytetään levosta jännitteellä $1{,}5\\,\\text{kV}$. Kuinka suuren liike-energian se saa? Anna vastaus muodossa $\\ldots \\cdot 10^{-16}\\,\\text{J}$.",
       "answer": 4.8,
       "unit": "10⁻¹⁶ J",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.403, "feedback": "Käytit alkeisvarausta. Tarkista, kuinka suuri varaus alfahiukkasella on."}
+      ]
     },
     {
       "id": "fy7-2-L1-05",
@@ -39,7 +42,11 @@
       "text": "Protoni lentää vauhdilla $5{,}0 \\cdot 10^{6}\\,\\text{m/s}$ magneettikentässä, jonka magneettivuon tiheys on $0{,}40\\,\\text{T}$. Nopeuden ja kentän välinen kulma on $30^\\circ$. Protonin varaus on $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Kuinka suuri magneettinen voima protoniin vaikuttaa? Anna vastaus muodossa $\\ldots \\cdot 10^{-13}\\,\\text{N}$.",
       "answer": 1.6,
       "unit": "10⁻¹³ N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.204, "feedback": "Jätit kulman huomiotta. Voima riippuu siitä, missä kulmassa nopeus on kenttään nähden."},
+        {"value": 2.775, "feedback": "Käytit kosinia. Mieti, millä kulman arvolla voima on suurin ja millä nolla, ja valitse funktio sen mukaan."}
+      ]
     },
     {
       "id": "fy7-2-L1-06",
@@ -59,7 +66,7 @@
         },
         {
           "text": "Liike-energia pienenee, koska magneettinen voima osoittaa nopeudelle vastakkaiseen suuntaan ja jarruttaa.",
-          "feedback": "Jarruttava voima olisi nopeuden suuntainen, mutta magneettinen voima on aina kohtisuorassa nopeutta vastaan. Silloin se ei voi hidastaa hiukkasta, vaan kaartaa sen rataa ympyräksi."
+          "feedback": "Jarruttava voima olisi nopeudelle vastakkainen, mutta magneettinen voima on aina kohtisuorassa nopeutta vastaan. Silloin se ei voi hidastaa hiukkasta, vaan kaartaa sen rataa ympyräksi."
         },
         {
           "text": "Liike-energia pysyy samana, koska magneettinen voima on kohtisuorassa nopeutta vastaan eikä tee työtä.",
@@ -86,7 +93,10 @@
       "text": "Elektroni, jonka massa on $9{,}109 \\cdot 10^{-31}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$, lentää vauhdilla $5{,}0 \\cdot 10^{6}\\,\\text{m/s}$ kohtisuoraan homogeenista magneettikenttää vastaan. Magneettivuon tiheys on $0{,}020\\,\\text{T}$. Kuinka kauan elektronilta kuluu yhteen täyteen kierrokseen? Anna vastaus nanosekunteina.",
       "answer": 1.8,
       "unit": "ns",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2843, "feedback": "Laskit ajan, josta puuttuu $2\\pi$. Mikä matka elektronin on kuljettava yhden kierroksen aikana?"}
+      ]
     },
     {
       "id": "fy7-2-L1-09",
@@ -109,7 +119,10 @@
       "text": "Protoni, jonka massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$, kiihdytetään levosta jännitteellä $500\\,\\text{V}$. Sen jälkeen se lentää kohtisuoraan magneettikenttään, jonka magneettivuon tiheys on $0{,}050\\,\\text{T}$. Kuinka suuri on protonin ympyräradan säde? Anna vastaus senttimetreinä.",
       "answer": 6.5,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.57, "feedback": "Tarkista vauhti: kiihdytyksessä saatu liike-energia sisältää tekijän $\\tfrac{1}{2}$."}
+      ]
     },
     {
       "id": "fy7-2-L2-02",
@@ -125,7 +138,11 @@
       "text": "Nopeusvalitsimen levyt ovat $2{,}0\\,\\text{cm}$:n päässä toisistaan, ja niiden välinen jännite on $600\\,\\text{V}$. Levyjen välissä on lisäksi sähkökenttää vastaan kohtisuora magneettikenttä, jonka magneettivuon tiheys on $0{,}15\\,\\text{T}$. Millä vauhdilla ionit kulkevat valitsimen läpi suoraan? Anna vastaus kilometreinä sekunnissa.",
       "answer": 200,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Käytit jännitettä sähkökentän voimakkuuden paikalla. Miten levyjen välinen sähkökenttä saadaan jännitteestä?"},
+        {"value": 2, "feedback": "Tarkista levyjen välimatkan yksikkö."}
+      ]
     },
     {
       "id": "fy7-2-L2-04",
@@ -133,7 +150,10 @@
       "text": "Maan magneettikentän magneettivuon tiheys on Suomessa noin $50\\,\\mu\\text{T}$. Protonin massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$. Kuinka suurella vauhdilla protonin pitäisi liikkua kohtisuoraan Maan kenttää vastaan, jotta siihen vaikuttava magneettinen voima olisi yhtä suuri kuin sen paino? Anna vastaus millimetreinä sekunnissa.",
       "answer": 2.0,
       "unit": "mm/s",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.2089, "feedback": "Et ottanut putoamiskiihtyvyyttä huomioon. Massa ei ole voima: miten paino lasketaan?"}
+      ]
     },
     {
       "id": "fy7-2-L2-05",
@@ -399,7 +419,11 @@
       "text": "Radiohiililaboratorion massaspektrometrissä hiili-12- ja hiili-14-ionit, joilla on sama varaus, kiihdytetään levosta samalla jännitteellä ja ohjataan samaan magneettikenttään. Ionit kulkevat puoliympyrän ja osuvat ilmaisimeen, joka on raon vieressä.\n\nHiili-12-ionien radan säde on $25{,}0\\,\\text{cm}$. Käytä massoina $12{,}0\\,\\text{u}$ ja $14{,}0\\,\\text{u}$.\n\nKuinka kaukana toisistaan ovat hiili-12- ja hiili-14-ionien osumakohdat ilmaisimella? Anna vastaus senttimetreinä.",
       "answer": 4.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.003, "feedback": "Tämä on säteiden erotus. Ionit kulkevat puoliympyrän: kuinka kaukana raosta osumakohta on?"},
+        {"value": 8.333, "feedback": "Oletit, että ioneilla on sama vauhti. Ne kiihdytetään samalla jännitteellä: mikä niillä on silloin sama?"}
+      ]
     },
     {
       "id": "fy7-2-L3-02",
@@ -407,7 +431,10 @@
       "text": "Syklotronissa protonit kiertävät magneettikentässä yhä suurempaa rataa, koska niitä kiihdytetään kahden D-kirjaimen muotoisen elektrodin välissä jokaisella puolikierroksella. Kiihdytysjännitteen on vaihdettava suuntaa samassa tahdissa kuin protonit kiertävät.\n\nProtonin massa on $1{,}673 \\cdot 10^{-27}\\,\\text{kg}$ ja varaus $1{,}602 \\cdot 10^{-19}\\,\\text{C}$.\n\nOsoita, että protonin kierrosaika ei riipu sen vauhdista, ja laske protonien kiertotaajuus, kun magneettivuon tiheys on $1{,}50\\,\\text{T}$. Anna vastaus megahertseinä.",
       "answer": 22.9,
       "unit": "MHz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 143.6, "feedback": "Tarkista tekijä $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri suureita."}
+      ]
     },
     {
       "id": "fy7-2-L3-03",
@@ -468,7 +495,10 @@
       ],
       "answer": 1.05,
       "unit": "µs",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 2.094, "feedback": "Tarkista kierrosten määrä. Kuinka monta kertaa protoni ylittää raon yhden kierroksen aikana?"}
+      ]
     }
   ]
 }

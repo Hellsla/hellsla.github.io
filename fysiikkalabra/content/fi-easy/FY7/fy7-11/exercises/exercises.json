@@ -7,7 +7,10 @@
       "text": "Punainen valo tulee ilmasta tyynen järven pintaan tulokulmassa $50{,}0^\\circ$. Veden taitekerroin punaiselle valolle on $1{,}332$. Kuinka suuri on taitekulma vedessä?",
       "answer": 35.1072,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 37.54, "feedback": "Laskit suoraan kulmilla. Taittumislaissa käytetään kulmien sinejä, ei itse kulmia."}
+      ]
     },
     {
       "id": "fy7-11-L1-02",
@@ -15,7 +18,10 @@
       "text": "Kruunulasin taitekerroin violetille valolle on $1{,}530$. Kuinka suurella nopeudella violetti valo etenee lasissa? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus kilometreinä sekunnissa.",
       "answer": 196078.4314,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 459000, "feedback": "Kerroit taitekertoimella. Kulkeeko valo aineessa nopeammin vai hitaammin kuin tyhjiössä?"}
+      ]
     },
     {
       "id": "fy7-11-L1-03",
@@ -23,7 +29,11 @@
       "text": "Opiskelija suuntaa vihreän laserin säteen ilmasta lasikappaleen pintaan tulokulmassa $45{,}0^\\circ$. Hän mittaa taitekulmaksi $27{,}8^\\circ$. Kuinka suuri on lasin taitekerroin vihreälle valolle?",
       "answer": 1.5161,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.619, "feedback": "Laskit suoraan kulmilla. Taittumislaissa käytetään kulmien sinejä, ei itse kulmia."},
+        {"value": 0.6596, "feedback": "Tarkista tulos. Valo kulkee aineessa hitaammin kuin tyhjiössä. Taitekerroin on vähintään 1."}
+      ]
     },
     {
       "id": "fy7-11-L1-04",
@@ -31,7 +41,10 @@
       "text": "Prisman huippukulma on $60{,}0^\\circ$. Keltainen säde tulee prismaan tulokulmassa $45{,}0^\\circ$ ja lähtee toisesta pinnasta taitekulmassa $52{,}0^\\circ$. Kuinka suuri on säteen poikkeamakulma?",
       "answer": 37.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 97, "feedback": "Yksi vaihe puuttuu. Miten prisman huippukulma vaikuttaa poikkeamaan?"}
+      ]
     },
     {
       "id": "fy7-11-L1-05",
@@ -39,7 +52,10 @@
       "text": "Valonsäde tulee vesipisaraan tulokulmassa $55{,}0^\\circ$ ja taittuu pisarassa kulmaan $38{,}0^\\circ$. Säde heijastuu kerran pisaran takapinnasta ja taittuu ulos. Missä kulmassa vastapisteen suunnasta tämä valo näkyy?",
       "answer": 42.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 138, "feedback": "Tämä on säteen kääntymiskulma. Kysytään kulmaa vastapisteestä."}
+      ]
     },
     {
       "id": "fy7-11-L1-06",
@@ -78,7 +94,10 @@
       "text": "Violetin valon aallonpituus tyhjiössä on $405\\,\\text{nm}$. Valo tulee kruunulasiin. Kruunulasin taitekerroin violetille valolle on $1{,}530$. Valon taajuus ei muutu rajapinnassa. Aallolle pätee $v = f\\lambda$. Mikä on violetin valon aallonpituus lasissa? Anna vastaus nanometreinä.",
       "answer": 264.7059,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 619.6, "feedback": "Kerroit taitekertoimella. Taajuus ei muutu, mutta nopeus pienenee. Mitä aallonpituudelle tapahtuu?"}
+      ]
     },
     {
       "id": "fy7-11-L1-08",
@@ -89,7 +108,10 @@
       ],
       "answer": 12.3,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 72.3, "feedback": "Piirrä kuva. Vastapiste on horisontin alapuolella. Lisätäänkö vai vähennetäänkö tämä kulma?"}
+      ]
     },
     {
       "id": "fy7-11-L1-09",
@@ -98,7 +120,7 @@
         "concept",
         "reasoning"
       ],
-      "text": "Valkoisen valon kapea kimppu tulee ilmasta kruunulasiprismaan. Lasin taitekerroin on punaiselle valolle $1{,}514$ ja violetille $1{,}530$. Valon nopeus tyhjiössä on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.\n\nSateenkaaressa punainen valo näkyy noin $42^\\circ$:n kulmassa vastapisteen suunnasta. Violetti valo näkyy noin $40{,}6^\\circ$:n kulmassa. Vastapiste on taivaan piste, joka on suoraan vastapäätä aurinkoa.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
+      "text": "Valkoisen valon kapea kimppu tulee ilmasta kruunulasiprismaan. Lasin taitekerroin on punaiselle valolle $1{,}514$ ja violetille $1{,}530$. Valon nopeus tyhjiössä on $c = 3{,}00 \\cdot 10^{8}\\,\\text{m/s}$.\n\nSateenkaaressa punainen valo näkyy noin $42^\\circ$:n kulmassa vastapisteen suunnasta. Violetti valo näkyy noin $40{,}6^\\circ$:n kulmassa. Vastapiste on suunta suoraan vastapäätä aurinkoa, oman pään varjon kohdalla.\n\nPäättele, mitkä väitteet ovat tosia ja mitkä epätosia.",
       "answer": "1 epätosi, 2 tosi, 3 epätosi, 4 tosi, 5 tosi, 6 epätosi",
       "unit": "",
       "tolerance": 0.02,
@@ -143,7 +165,10 @@
       "text": "Valkoisen valon lyhyt välähdys lähetetään $5{,}00\\,\\text{km}$ pitkän kruunulasisen valokuidun läpi. Lasin taitekerroin on punaiselle valolle $1{,}5143$ ja violetille valolle $1{,}5302$.\n\nKuinka paljon myöhemmin violetti valo saapuu kuidun toiseen päähän kuin punainen? Oleta, että kumpikin väri etenee kuidussa nopeudella $v = c : n$ ja kulkee kuidun suuntaisesti. Anna vastaus nanosekunteina.",
       "answer": 265.0,
       "unit": "ns",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 25240, "feedback": "Tämä on yhden värin koko aika. Kysytään aikojen eroa."}
+      ]
     },
     {
       "id": "fy7-11-L2-02",
@@ -152,7 +177,10 @@
       "text": "Lasiprisman huippukulma on $60{,}0^\\circ$, ja lasin taitekerroin keltaiselle valolle on $1{,}52$. Keltainen säde tulee prisman ensimmäiseen pintaan ilmasta tulokulmassa $40{,}0^\\circ$. Kuinka suuri on tulokulma, kun säde osuu lasin sisältä prisman toiseen pintaan?",
       "answer": 34.983,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 25.02, "feedback": "Tämä on ensimmäisen pinnan taitekulma. Toisen pinnan normaali on eri suuntaan. Piirrä kuva."}
+      ]
     },
     {
       "id": "fy7-11-L2-03",
@@ -169,7 +197,11 @@
       "text": "Kesäillalla aurinko paistaa $25{,}0^\\circ$:n korkeudelta, ja edessä sataa. Sateenkaaren violetin reunan säteet tulevat pisaroihin tulokulmassa $58{,}8^\\circ$. Veden taitekerroin violetille valolle on $1{,}343$. Valo heijastuu kerran pisaran takapinnasta. Kuinka korkealla horisontin yläpuolella violetin kaaren huippu näkyy katsojalle, joka seisoo tasaisella maalla?",
       "answer": 15.6459,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 40.65, "feedback": "Tämä on kaaren kulma vastapisteestä. Missä vastapiste on?"},
+        {"value": 65.65, "feedback": "Piirrä kuva. Onko vastapiste horisontin yllä vai alla?"}
+      ]
     },
     {
       "id": "fy7-11-L2-05",

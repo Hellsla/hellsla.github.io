@@ -2249,6 +2249,16 @@
           "Täsmennys: Maan magneettikenttä ja kompassi"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "math:vektorit",
+            "use": "Vektorit lasketaan yhteen suuntineen, kohtisuorat vektorit Pythagoraan lauseella."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "$\\cos\\alpha$ = viereinen : hypotenuusa, $\\tan\\alpha$ = vastainen : viereinen kateetti."
+          }
+        ],
         "sim": true,
         "glossary": [
           "magneetti",
@@ -2268,6 +2278,28 @@
         ],
         "prerequisites": [
           "fy7-1"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-magneettivuon-tiheys",
+            "use": "Magneettikentän voimakkuus on vuontiheys $B$, yksikkö tesla (T)."
+          },
+          {
+            "to": "fy6-11",
+            "use": "Sähkökentässä varaukseen $q$ vaikuttaa voima, jonka suuruus on $F = |q|E$."
+          },
+          {
+            "to": "fy6-12",
+            "use": "Kun levosta lähtevä hiukkanen kiihtyy jännitteellä $U$, se saa energian $|q|U$."
+          },
+          {
+            "to": "card:fy4-liike-energia",
+            "use": "Liike-energia on $E_\\text{k} = \\tfrac12 mv^2$; siitä voi ratkaista nopeuden $v$."
+          },
+          {
+            "to": "card:fy5-normaalikiihtyvyys",
+            "use": "Tasaisessa ympyräliikkeessä kokonaisvoima $\\tfrac{mv^2}{r}$ osoittaa keskipisteeseen."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2289,6 +2321,20 @@
         "prerequisites": [
           "fy7-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-magneettikentta",
+            "use": "Kentän suunta on kompassin N-pään suunta; magneetin ulkopuolella viivat kulkevat N→S."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Virran $I$ sovittu suunta on ulkoisessa piirissä plusnavasta miinusnapaan."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin on $\\Delta y / \\Delta x$, ja sen yksikkö tulee akseleista."
+          }
+        ],
         "sim": true,
         "glossary": [
           "virtajohdin",
@@ -2307,6 +2353,28 @@
         "prerequisites": [
           "fy7-3",
           "fy7-2"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-virtajohtimen-magneettikentta",
+            "use": "Suoran johtimen kenttä on $B = \\tfrac{\\mu_0 I}{2\\pi r}$, ja viivat kiertävät johdinta."
+          },
+          {
+            "to": "card:fy7-magneettinen-voima",
+            "use": "Liikkuvaan varaukseen vaikuttava voima on kohtisuorassa $v$:tä ja $B$:tä vastaan."
+          },
+          {
+            "to": "card:fy6-sahkovirta",
+            "use": "Metallijohtimessa virta on elektronien liikettä; virran sovittu suunta on päinvastainen."
+          },
+          {
+            "to": "card:fy5-momentti",
+            "use": "Voiman momentti $M = Fr$ kääntää kappaletta; $r$ on momenttivarsi akselin suhteen."
+          },
+          {
+            "to": "card:fy4-newtonin-kolmas-laki",
+            "use": "Kappaleet vaikuttavat toisiinsa yhtä suurilla, vastakkaisilla voimilla."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2328,6 +2396,24 @@
           "fy7-3",
           "fy7-2"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-magneettivuon-tiheys",
+            "use": "Vuontiheys $B$ (yksikkö T) kuvaa magneettikentän voimakkuutta ja suuntaa."
+          },
+          {
+            "to": "card:fy7-magneettinen-voima",
+            "use": "Kenttää vastaan kohtisuoraan liikkuvaan varaukseen vaikuttaa voima $F = |q|vB$."
+          },
+          {
+            "to": "fy6-11",
+            "use": "Homogeenisessa sähkökentässä jännite on $U = Ed$, kun $d$ on kentän suuntainen matka."
+          },
+          {
+            "to": "card:fy4-tangentin-kulmakerroin",
+            "use": "Suureen muutosnopeus hetkellä $t$ on kuvaajan tangentin kulmakerroin."
+          }
+        ],
         "sim": true,
         "glossary": [
           "induktio",
@@ -2344,6 +2430,28 @@
         ],
         "prerequisites": [
           "fy7-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-faradayn-induktiolaki",
+            "use": "Jännite $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$ saa suljetussa piirissä aikaan virran."
+          },
+          {
+            "to": "card:fy7-kaami",
+            "use": "Virrallinen käämi on magneetti; sen N-napa saadaan oikean käden säännöllä."
+          },
+          {
+            "to": "card:fy2-energian-sailymislaki",
+            "use": "Energia ei synny eikä häviä; se muuntuu muodosta toiseen tai siirtyy."
+          },
+          {
+            "to": "card:fy4-painon-potentiaalienergia",
+            "use": "Jos paino putoaa ilman vastusvoimia, potentiaalienergia $mgh$ muuntuu liike-energiaksi."
+          },
+          {
+            "to": "card:fy2-teho",
+            "use": "Teho on energia aikaa kohti, $P = \\tfrac{E}{t}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2362,6 +2470,24 @@
         ],
         "prerequisites": [
           "fy7-6"
+        ],
+        "prior": [
+          {
+            "to": "fy7-5",
+            "use": "Jännite syntyy, kun vuo muuttuu tai johdin leikkaa kenttää kohtisuoraan ($e=vBl$)."
+          },
+          {
+            "to": "card:fy7-lenzin-laki",
+            "use": "Indusoitunut virta vastustaa muutosta, joka sen aiheuttaa."
+          },
+          {
+            "to": "card:fy5-taajuus",
+            "use": "Taajuus on jaksonajan käänteisluku, $f = \\tfrac1T$."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2383,6 +2509,24 @@
         "prerequisites": [
           "fy7-7"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-faradayn-induktiolaki",
+            "use": "Käämiin indusoituu jännite $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$, kun vuo sen läpi muuttuu."
+          },
+          {
+            "to": "card:fy7-tehollisarvo",
+            "use": "Vaihtovirran $U$ ja $I$ ovat yleensä tehollisarvoja, kuten verkon $230\\,\\text{V}$."
+          },
+          {
+            "to": "card:fy7-lenzin-laki",
+            "use": "Muuttuva magneettikenttä synnyttää metalliin pyörrevirtoja, jotka lämmittävät sitä."
+          },
+          {
+            "to": "card:fy6-sahkoteho",
+            "use": "Sähköteho on $P = UI$; vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "muuntaja",
@@ -2402,6 +2546,28 @@
         ],
         "prerequisites": [
           "fy7-7"
+        ],
+        "prior": [
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallon nopeus, taajuus ja aallonpituus: $v = f\\lambda$."
+          },
+          {
+            "to": "card:fy7-faradayn-induktiolaki",
+            "use": "Muuttuva magneettivuo indusoi johdinsilmukkaan jännitteen."
+          },
+          {
+            "to": "card:fy3-lamposateily",
+            "use": "Kaikki kappaleet lähettävät lämpösäteilyä, kuumat enemmän kuin viileät."
+          },
+          {
+            "to": "card:fy3-kelvinasteikko",
+            "use": "Absoluuttinen lämpötila: $T$ kelvineinä = celsiuslämpötila + 273,15."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Potenssin laskusääntö: $(kx)^n = k^n x^n$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2423,6 +2589,24 @@
         "prerequisites": [
           "fy7-9"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-valon-nopeus",
+            "use": "Valo on sähkömagneettista aaltoa; tyhjiössä $c = 3{,}00\\cdot10^8\\,\\text{m/s}$."
+          },
+          {
+            "to": "card:fy5-heijastuminen",
+            "use": "Heijastuskulma on tulokulman suuruinen; kulmat mitataan pinnan normaalista."
+          },
+          {
+            "to": "card:fy5-aaltoliikkeen-perusyhtalo",
+            "use": "Aallon nopeudelle pätee $v = f\\lambda$."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Suorakulmaisessa kolmiossa $\\sin\\alpha$ on vastainen kateetti jaettuna hypotenuusalla."
+          }
+        ],
         "sim": true,
         "glossary": [
           "heijastuslaki",
@@ -2441,6 +2625,20 @@
         "prerequisites": [
           "fy7-10"
         ],
+        "prior": [
+          {
+            "to": "card:fy7-snellin-laki",
+            "use": "Snellin laki $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$; kulmat mitataan normaalista."
+          },
+          {
+            "to": "card:fy7-taitekerroin",
+            "use": "Aineen taitekerroin on $n = \\tfrac cv$: mitä suurempi $n$, sitä hitaampi valo."
+          },
+          {
+            "to": "card:fy7-sahkomagneettinen-aalto",
+            "use": "Näkyvän valon aallonpituus on noin $400\\text{–}700\\,\\text{nm}$, ja $c = f\\lambda$."
+          }
+        ],
         "sim": false,
         "glossary": [
           "dispersio",
@@ -2456,6 +2654,16 @@
         ],
         "prerequisites": [
           "fy7-10"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-snellin-laki",
+            "use": "Snellin laki $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$; kulmat mitataan normaalista."
+          },
+          {
+            "to": "card:fy7-taitekerroin",
+            "use": "Valon nopeus aineessa on $v = \\tfrac cn$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2474,6 +2682,24 @@
         ],
         "prerequisites": [
           "fy7-10"
+        ],
+        "prior": [
+          {
+            "to": "card:fy5-vahvistava-interferenssi",
+            "use": "Samanvaiheisten lähteiden aallot vahvistuvat, kun matkaero on $k\\lambda$ ($k=0,1,\\ldots$)."
+          },
+          {
+            "to": "card:fy5-diffraktio",
+            "use": "Kapeasta raosta aalto leviää myös sivuille: tätä on diffraktio."
+          },
+          {
+            "to": "card:fy7-sahkomagneettinen-aalto",
+            "use": "Valo on aaltoliikettä; näkyvät aallonpituudet ovat noin $400\\text{–}700\\,\\text{nm}$."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "$\\sin\\alpha$ = vastainen : hypotenuusa, $\\tan\\alpha$ = vastainen : viereinen kateetti."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2494,6 +2720,20 @@
         "prerequisites": [
           "fy7-13"
         ],
+        "prior": [
+          {
+            "to": "card:fy5-vahvistava-interferenssi",
+            "use": "Samanvaiheiset aallot: matkaero $k\\lambda$ vahvistaa, $(k+\\tfrac12)\\lambda$ heikentää."
+          },
+          {
+            "to": "card:fy5-heijastuminen",
+            "use": "Köyden kiinteästä päästä pulssi palaa ylösalaisin, vapaasta päästä oikein päin."
+          },
+          {
+            "to": "card:fy7-taitekerroin",
+            "use": "Aineessa valon nopeus on $v = \\tfrac cn$, mutta taajuus ei muutu."
+          }
+        ],
         "sim": true,
         "glossary": [
           "interferenssi",
@@ -2509,6 +2749,24 @@
         ],
         "prerequisites": [
           "fy7-10"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-sahkomagneettinen-aalto",
+            "use": "Valo on poikittaista aaltoa: sähkökenttä värähtelee kohtisuoraan etenemissuuntaa vastaan."
+          },
+          {
+            "to": "math:vektorit",
+            "use": "Vektorin voi jakaa kahteen toisiaan vastaan kohtisuoraan komponenttiin."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Suorakulmaisessa kolmiossa $\\cos\\theta$ on viereinen kateetti jaettuna hypotenuusalla."
+          },
+          {
+            "to": "card:fy7-snellin-laki",
+            "use": "Snellin laki $n_1\\sin\\alpha_1 = n_2\\sin\\alpha_2$; kulmat mitataan normaalista."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -2529,6 +2787,28 @@
         "prerequisites": [
           "fy7-6",
           "fy7-12"
+        ],
+        "prior": [
+          {
+            "to": "card:fy7-faradayn-induktiolaki",
+            "use": "Muuttuva vuo indusoi käämiin jännitteen $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$."
+          },
+          {
+            "to": "card:fy7-lenzin-laki",
+            "use": "Muuttuva kenttä synnyttää metalliin pyörrevirtoja, jotka lämmittävät sitä."
+          },
+          {
+            "to": "card:fy7-kokonaisheijastus",
+            "use": "Kokonaisheijastus pitää valon kuidussa; valon nopeus kuidussa on $\\tfrac cn$."
+          },
+          {
+            "to": "card:fy5-intensiteettitaso",
+            "use": "Desibeliasteikko on logaritminen: $+10\\,\\text{dB}$ tarkoittaa 10-kertaista intensiteettiä."
+          },
+          {
+            "to": "card:fy6-joulen-laki",
+            "use": "Vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2$."
+          }
         ],
         "sim": false,
         "glossary": []

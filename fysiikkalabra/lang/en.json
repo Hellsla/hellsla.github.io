@@ -2369,6 +2369,14 @@
       "varoitus": "<strong>The current exceeds the greatest permitted current of the LED, $30\\,\\text{mA}$: a real LED would be damaged.</strong>"
     },
     "fy7-8": {
+      "values": {"linja": "power line"},
+      "nakyma": "View",
+      "muuntaja": "transformer",
+      "linja": "power line",
+      "n1": "Turns in the primary coil $N_1 = {{n}}$",
+      "n2": "Turns in the secondary coil $N_2 = {{n}}$",
+      "r": "Load resistance $R = {{R}}\\,\\Omega$",
+      "lukemat_muuntaja": "$U_1 = {{u1}}\\,\\text{V}$ (alternating), $U_2 = {{u2}}\\,\\text{V}$<br>$I_1 = {{i1}}\\,\\text{A}$, $I_2 = {{i2}}\\,\\text{A}$, $P = {{p}}\\,\\text{W}$",
       "jannite": "Transmission voltage $U = {{U}}\\,\\text{kV}$",
       "teho": "Power $P = {{P}}\\,\\text{MW}$",
       "pituus": "Length of line $l = {{l}}\\,\\text{km}$",
@@ -2395,7 +2403,11 @@
       "selite": "Green crosses: field into the paper. Blue arrow: velocity of the coil. Darker green: region of the flux.",
       "lukemat": "<strong>Induced voltage $e = {{e}}\\,\\text{mV}$</strong><br>Magnetic flux $\\Phi = {{Phi}}\\,\\text{mWb}$, time $t = {{t}}\\,\\text{s}$",
       "tulos": "<br>Pass: on entry $e = {{e1}}\\,\\text{mV}$ for a time $\\Delta t = {{dt}}\\,\\text{s}$, inside the field $e = {{e2}}\\,\\text{mV}$",
-      "odottaa": "<br>Drive the coil through the field and the readings of the pass appear here."
+      "odottaa": "<br>Drive the coil through the field and the readings of the pass appear here.",
+      "kaami_nimi": "coil",
+      "liike": "Motion",
+      "vakio": "at constant speed",
+      "itse": "move it yourself"
     },
     "fy7-7": {
       "pysayta": "Pause",
@@ -2465,7 +2477,7 @@
       "huippu_uv": "in the ultraviolet region",
       "huippu_nakyva": "in the region of visible light",
       "huippu_ir": "in the infrared region",
-      "alle": "under $0{,}01\\,\\%$",
+      "alle": "under $0.01\\,\\%$",
       "v0": "no visible glow",
       "v1": "dark red",
       "v2": "red",
@@ -2520,6 +2532,13 @@
       "vari": "colour"
     },
     "fy7-13": {
+      "values": {"hila": "grating"},
+      "raot": "Slits",
+      "kaksi": "double slit",
+      "yksi": "single slit",
+      "d": "Slit separation $d = {{d}}\\,\\mu\\text{m}$",
+      "b": "Slit width $b = {{b}}\\,\\mu\\text{m}$",
+      "intensiteetti": "intensity",
       "N": "Line density $N = {{n}}$ lines per millimetre",
       "lambda": "Wavelength $\\lambda = {{l}}\\,\\text{nm}$",
       "L": "Screen distance $L = {{L}}\\,\\text{m}$",

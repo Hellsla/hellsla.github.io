@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 558dfe0b3b57598e
+CONTENT-HASH: 39fb36d8da7c07c6
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, step 3 — "Osoita peukalo ... kentän suuntaan" is ungrammatical; write "Käännä peukalo osoittamaan silmukan sisällä kentän suuntaan".
-- [Minor] lesson.md, new subsection — "Tulos sopii voimaan" is unclear; write "Tulos sopii yhteen voiman suunnan kanssa".
 
 ## Checked
-batch delta review: fig-1…5-390, sim-390, own 390 px renders of the changed text and of the slit tube while falling (small loops, legible); no clipping or broken maths.
+- Delta: ring and tube figures, and the simulation while falling (two moments), each at 390 and 1280 px.
+- Captures made without a rebuild: the existing fi-easy preview page with the current lesson.md SVGs, pictures and sim.js put in (Chromium, own capture script).
+- Force arrows start on the magnet; G, F, F_j and current labels read clearly; nothing clipped or overlapping in the captures.
+- Not looked at: the magnet at the bottom of the tube, the other materials, and the page layout around the figures (figure sizes unchanged).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -146,12 +146,13 @@ new p5((p) => {
       const draw = m.putki === 'rako' ? slitRings : ring;
       draw(yc + hh / 2 + 10, wgt, 1); draw(yc - hh / 2 - 10, wgt, -1);
     }
-    // the forces on the body while it falls: the weight and the braking force, the same scale (45 px = m g)
+    // the forces on the body while it falls: the weight and the braking force, the same scale (32 px = m g), each
+    // starting on the body (its bottom and top face); the labels stand outside the tube
     if (running) {
-      const S = 45 / (M * g), xa = CX + RO + 10;
-      arrow(xa, yc, xa, yc + M * g * S, RED, 3, 10);
-      lab('$\\overline{G}$', xa + 8, yc + 30, 'l', fh, RED);
-      if (st.Fj * S > 3) { arrow(xa + 18, yc, xa + 18, yc - st.Fj * S, RED, 3, 10); lab('$\\overline{F}_\\text{j}$', xa + 26, yc - 24, 'l', fh, RED); }
+      const S = 32 / (M * g), yg = yc + hh / 2 - 2, yj = yc - hh / 2 + 2, xl = CX + RO + 8;
+      arrow(CX, yg, CX, yg + M * g * S, RED, 3, 10);
+      lab('$\\overline{G}$', xl, yg + 24, 'l', fh, RED);
+      if (st.Fj * S > 3) { arrow(CX, yj, CX, yj - st.Fj * S, RED, 3, 10); lab('$\\overline{F}_\\text{j}$', xl, yj - 10, 'l', fh, RED); }
     }
     lab(__(`n_${m.putki}`), CX, BOT + 44, 'c', fh, INKC);
   }

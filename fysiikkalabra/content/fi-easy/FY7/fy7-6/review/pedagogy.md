@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 558dfe0b3b57598e
+CONTENT-HASH: 39fb36d8da7c07c6
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:48 — the new three-step direction section has no figure of the rails, rod, field and current (the reader must picture the loop from the earlier chapter); add a small one beside the three steps.
-- inquiry.json:49 — "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the ordering before the student commits — move it to the feedback.
-- inquiry.json:269 — "vai loittooko magneetti" is a wrong verb form — "vai loittoneeko magneetti".
-- lesson.md:16 — "Eri nimiset navat" — "Erinimiset navat".
+- content/fi-easy/FY7/fy7-6/inquiry.json:49 — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper/aluminium ordering before the student commits — move it to the feedback.
+- content/fi-easy/FY7/fy7-6/inquiry.json:49 — "ferromagneettinen aine" appears in the prediction before this page explains it — write "Magneetti ei vedä puoleensa kumpaakaan metallia (ne eivät ole ferromagneettisia aineita)."
 
 ## Checked
-- Path: prior induction chapter, hook, two predictions with refuting model values, simulation, two controlled experiments, conclusion, theory, staged example, transfer, checks, exit ticket; the opening question is answered.
-- Changes since the last review read against the Finnish: the three steps are in short, clear instructions; "poikkileikkaus", air-resistance note and slit-loop howto sentences are faithful.
-- Slit-tube simulation run in the fi-easy preview; it behaves as the howto says.
-- Lesson text, inquiry and exit ticket of this language then read in full: same content and order as the Finnish, understandable.
-- Exercises not judged (separate review).
+- Ring figure: each force arrow starts on the magnet, opposes its velocity (repel/attract), and agrees with the text and N/S labels.
+- Tube figure: G and F_j start on the magnet's faces, equal length, labelled; pyörrevirta directions and B_ind unchanged and legible.
+- Sim at 390 and 1280 px (kupari, running): equal G and F_j arrows from the magnet, labels outside the tube, matching the Käyttöohje's description.
+- Sim rako: drop, graph and energy bars work.
+- Learning path, staged example, predictions, experiments, checks and exit ticket fit the slot; the opening question is answered.
+- Captures limited to ring, tube and simulation (screenshot.py timed out here); other figures judged from the packet's descriptions.
+- Exercises not judged.
