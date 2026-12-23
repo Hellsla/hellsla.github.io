@@ -480,7 +480,7 @@
       "mistakes": [
         {
           "value": 183.5,
-          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta ensin: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 16{,}7\\,\\text{m/s}$."
+          "feedback": "Sijoitit nopeuden yksikössä $\\text{km/h}$. Muuta ensin: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s}$ $\\approx 16{,}7\\,\\text{m/s}$."
         },
         {
           "value": 28.32,

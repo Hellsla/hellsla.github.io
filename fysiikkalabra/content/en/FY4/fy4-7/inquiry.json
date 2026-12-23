@@ -480,7 +480,7 @@
       "mistakes": [
         {
           "value": 183.5,
-          "feedback": "You substituted the speed in the unit $\\text{km/h}$. Convert first: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s} \\approx 16.7\\,\\text{m/s}$."
+          "feedback": "You substituted the speed in the unit $\\text{km/h}$. Convert first: $60\\,\\text{km/h} = 60 \\cdot 1000\\,\\text{m} : 3600\\,\\text{s}$ $\\approx 16.7\\,\\text{m/s}$."
         },
         {
           "value": 28.32,
