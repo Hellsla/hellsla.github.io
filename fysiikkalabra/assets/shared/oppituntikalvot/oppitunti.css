@@ -65,7 +65,7 @@
 .has-opts .kbox>.stack.one{justify-content:flex-start;gap:.5em}
 .has-opts .kbox>.stack.one>.opts{flex:1 1 0;max-height:60%}
 .slide ol.opts>li[data-right]{transition:box-shadow .3s}
-.slide:has(.stack.one>p.f.on) ol.opts>li[data-right]{border-color:var(--c,var(--ennusta));box-shadow:0 0 0 .22em var(--ennusta)}
+.slide:has(.stack>p.f.on) ol.opts>li[data-right]{border-color:var(--c,var(--ennusta));box-shadow:0 0 0 .22em var(--ennusta)}
 
 /* ---------- title ---------- */
 .k-title h1{font-size:2.7em}
@@ -177,3 +177,11 @@
 /* an example or its solution with much room left grows a little (nimiot.js) */
 .slide .kbox.grow .cols>.stack:not(.side){font-size:calc(1em * var(--grow,1))}
 @media (max-width:759px){.slide .kbox.grow .cols>.stack:not(.side){font-size:1em}.kbox .fig.photo>img{flex:none}}
+/* as many columns as there are cards, when there are fewer than the usual four */
+@media (min-width:760px){
+ .slide .opts:has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
+ /* wider cards must not grow taller than their row */
+ .slide .opts:not(.text){grid-auto-rows:minmax(0,1fr)}
+ .slide .opts:not(.text)>li{min-height:0;min-width:0}
+ .slide .opts:not(.text):has(>li:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}
+}
