@@ -51,5 +51,9 @@ Viety sisältöön raportin (`FY10.md`) muodossa UUSI: 13, 16, 20, 21, 22, 24, 2
 - NYT: "Vaihtosuureiden mittari näyttää **tehollisen arvon**: se on valittu niin,"
 - UUSI: "Vaihtosuureiden mittari ilmoittaa **tehollisen arvon**. Tavallinen mittari näyttää sen oikein vain, kun vaihtelu on siniaaltoa; true RMS -mittari näyttää sen oikein muulloinkin. Tehollinen arvo on valittu niin,"
 
+Kohta 13 (`fy10-heiluri`) sai katselmoinnin jälkeen selvemmän muodon (koordinaattorin hyväksyntä, B 924): `investigation.json`
+"kulmamittari suuren kulman mittaamiseen tarkistusmittauksessa ja laajennukseen" ja `teacher.md` "Suuren kulman mittaamiseen
+tarkistusmittauksessa ja laajennukseen tarvitaan kulmamittari."
+
 Yhä tekemättä: pariston aloituskuvan johtojen värit (45), `lang/`-teksti (73, oma pull request), epävarmat kohdat 6, 56 ja 70 sekä FY10:n
 tila `planning`.
