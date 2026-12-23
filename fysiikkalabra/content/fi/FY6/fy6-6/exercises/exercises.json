@@ -15,7 +15,10 @@
       "text": "Vastuksen resistanssi on $47\\,\\Omega$, ja sen läpi kulkee virta $0{,}20\\,\\text{A}$. Kuinka suuri teho vastuksessa muuttuu sisäenergiaksi?",
       "answer": 1.88,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.4, "feedback": "Tehon kaavassa virta on toisessa potenssissa. Tarkista, että huomioit neliön. Mikä yksikkö tuloksellesi tulisi ilman neliötä?"}
+      ]
     },
     {
       "id": "fy6-6-L1-03",
@@ -23,7 +26,10 @@
       "text": "Vedenkeittimen lämmitysvastuksen resistanssi on $26{,}5\\,\\Omega$, ja keitin on kytketty $230\\,\\text{V}$:n verkkojännitteeseen. Kuinka suuri on keittimen teho? Vastaa kilowatteina.",
       "answer": 1.996,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8.679, "feedback": "Tehon kaavassa jännite on toisessa potenssissa. Muistitko neliön?"}
+      ]
     },
     {
       "id": "fy6-6-L1-04",
@@ -40,7 +46,10 @@
       "figure": "fy6-6/ex-pi",
       "answer": 5.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 10, "feedback": "Teho riippuu virran neliöstä. Kokeile kahta kuvaajan pistettä: saatko samalla laskulla saman resistanssin?"}
+      ]
     },
     {
       "id": "fy6-6-L1-06",
@@ -93,7 +102,10 @@
       ],
       "answer": 7.2,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.4, "feedback": "Jännite kolminkertaistuu. Kasvaako teho samassa suhteessa, kun myös virta muuttuu?"}
+      ]
     }
   ],
   "level2": [
@@ -112,7 +124,12 @@
       "text": "Vastukset $R_1 = 10\\,\\Omega$ ja $R_2 = 20\\,\\Omega$ on kytketty sarjaan $12\\,\\text{V}$:n jännitelähteeseen. Lähteen ja johtimien resistanssit jätetään huomiotta. Kuinka suuri on vastuksen $R_2$ teho?",
       "answer": 3.2,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.2, "feedback": "Käytit koko lähteen jännitettä yhdelle osalle. Kuinka suuri osa jännitteestä on juuri sen yli?"},
+        {"value": 1.6, "feedback": "Tämä on toisen komponentin teho. Kumpaa kysyttiin?"},
+        {"value": 4.8, "feedback": "Tämä on koko kytkennän teho. Kysyttiin yhden osan tehoa."}
+      ]
     },
     {
       "id": "fy6-6-L2-03",
@@ -120,7 +137,10 @@
       "text": "Vastuksen resistanssi on $1{,}0\\,\\text{k}\\Omega$, ja valmistaja ilmoittaa sen suurimmaksi sallituksi tehoksi $0{,}25\\,\\text{W}$. Kuinka suuri jännite vastuksen yli saa enintään olla?",
       "answer": 15.8,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 250, "feedback": "Ratkaisit suureen neliön. Mitä laskutoimitusta vielä tarvitaan?"}
+      ]
     },
     {
       "id": "fy6-6-L2-04",
@@ -128,7 +148,10 @@
       "text": "Uppokuumentimen teho on $200\\,\\text{W}$. Se lämmittää $0{,}80\\,\\text{kg}$ vettä, jonka lämpötila on aluksi $20\\,{}^\\circ\\text{C}$, $5{,}0\\,\\text{min}$:n ajan. Oleta, että koko sähköenergia lämmittää vettä eikä vettä höyrysty. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg} \\cdot \\text{K}}$. Kuinka paljon veden lämpötila nousee?",
       "answer": 17.9,
       "unit": "K",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2983, "feedback": "Aika näyttää olevan minuutteina. Missä yksikössä sen pitää olla, kun virta on ampeereina tai teho watteina?"}
+      ]
     },
     {
       "id": "fy6-6-L2-05",
@@ -299,7 +322,11 @@
       "figure": "fy6-6/ex-pt",
       "answer": 780,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13, "feedback": "Aika on sijoitettu minuutteina. Joule on wattisekunti."},
+        {"value": 1200, "feedback": "Käytit kuvaajan aika-akselin lukemia vaiheiden kestoina. Kuinka kauan kukin vaihe kestää?"}
+      ]
     }
   ],
   "level3": [
@@ -309,7 +336,12 @@
       "text": "Kaksi hehkulamppua, joiden merkinnät ovat $230\\,\\text{V}$, $40\\,\\text{W}$ ja $230\\,\\text{V}$, $100\\,\\text{W}$, on kytketty sarjaan $230\\,\\text{V}$:n verkkojännitteeseen. Oleta, että lamppujen resistanssit pysyvät samoina kuin nimellisjännitteellä. Kuinka suuri on $40\\,\\text{W}$:n lampun teho tässä kytkennässä?",
       "answer": 20.4,
       "unit": "W",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 40, "feedback": "Lampun nimellisteho pätee nimellisjännitteellä. Saako lamppu tässä koko verkkojännitteen?"},
+        {"value": 8.163, "feedback": "Tämä on toisen komponentin teho. Kumpaa kysyttiin?"},
+        {"value": 28.57, "feedback": "Tämä on koko kytkennän teho. Kysyttiin yhden osan tehoa."}
+      ]
     },
     {
       "id": "fy6-6-L3-02",
@@ -317,7 +349,10 @@
       "text": "Joulukuusen valosarjassa on $20$ samanlaista lamppua sarjassa, ja sarja on kytketty $230\\,\\text{V}$:n verkkojännitteeseen. Koko valosarjan teho on $9{,}2\\,\\text{W}$. Kuinka suuri on yhden lampun resistanssi, kun sarja palaa?",
       "answer": 287.5,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5750, "feedback": "Tämä on koko kytkennän resistanssi. Kysyttiin yhden osan resistanssia."}
+      ]
     },
     {
       "id": "fy6-6-L3-03",
@@ -325,7 +360,10 @@
       "text": "Kaksi vastusta on kytketty rinnan $12\\,\\text{V}$:n jännitelähteeseen. Lähteen ja johtimien resistanssit jätetään huomiotta. Toisen vastuksen resistanssi on $6{,}0\\,\\Omega$, ja vastusten yhteenlaskettu teho on $36\\,\\text{W}$. Kuinka suuri on toisen vastuksen resistanssi?",
       "answer": 12.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Tämä on koko kytkennän resistanssi. Kysyttiin yhden osan resistanssia."}
+      ]
     },
     {
       "id": "fy6-6-L3-04",

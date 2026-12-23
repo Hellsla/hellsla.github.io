@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 870b888366bc5011
-SCOPE: delta numbers from 1f8c74036f192058 base 3076572
+CONTENT-HASH: 6ff87d0c5367655b
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises.json fy6-12-L2-02 (value −300) — the point label is plain text, "Kohta P … kohdassa P" — write "Kohta $P$ … kohdassa $P$".
 
 ## Checked
-- Diff read in full: Kaava steps start from basic equations as `aligned` blocks, one equation per row; numbers, units and substitutions unchanged.
-- Opened at 1280 px: open-exercises-L3-1280-1 (L3-01 energy conservation, five-row Kaava with subscripts `E_{\text{k},A}`, the longest): equals signs aligned, subscripts and roots legible, nothing clipped.
-- Layout checks at 360-1280 px are green in the packet.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-12-1.png (390 px): all 10 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
+- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
+- Standard page captures not opened or regenerated: the hints do not show in them.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 5 · accessibility 4

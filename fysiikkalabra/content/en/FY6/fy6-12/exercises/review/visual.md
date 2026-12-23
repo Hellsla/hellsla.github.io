@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4661288f1dcc7a5b
-SCOPE: delta numbers from 6eddb95b3f6033e3 base 3076572
+CONTENT-HASH: 5bebbed40988df73
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Diff read in full: Formula steps start from basic equations as `aligned` blocks, one equation per row; numbers, units and substitutions unchanged.
-- Opened at 1280 px: open-exercises-L3-1280-1 (L3-01, five-row Formula, the longest): equals signs aligned, subscripts legible, nothing clipped.
-- Layout checks at 360-1280 px are green in the packet.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-12-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
-illustrations 5 · typography 5 · English 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

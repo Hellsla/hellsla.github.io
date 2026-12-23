@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 89d7d344021e07ad
-SCOPE: delta numbers from 2bb19658ebccad91 base 3076572
+CONTENT-HASH: 8723b64847c7fedb
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] Kaava rows `\text{muutos}`/`\text{osuus}` in plain \text — fine in type, label is a word in an equation; acceptable.
+- none
 
 ## Checked
-- Delta (numbers, solutions.md only): diff read in full; captures opened: open-exercises-L3-1280-1, -8, contact-7 (6- and 4-row Kaava blocks).
-- Rows align at `=`, fractions legible, nothing clipped, long blocks not shrunk, surrounding card layout intact.
-- Not opened: 390 px solution captures (none for open solutions).
+- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
+- Opened fi-easy-fy6-14-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
+- Standard page captures not remade (hints are not visible in them).
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 10e7420d7c2eb986
-SCOPE: delta added-exercise from e9e7e93f13bca666 base 7c23a78e2fbb
+CONTENT-HASH: 3729597d2a6e5461
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy6-13-L1-11 solution, Assumptions — straight quotation marks "about"/"noin" in the Assumptions row — use typographic quotes (English “about”, Finnish ”noin”).
+- none
 
 ## Checked
-- Delta: added exercise fy6-13-L1-11 (level 1); opened the last open-exercises captures of level 1 at 1280 px (single 664 px reading column: question, options with feedback, answer, full solution, reasonableness) in lesson review/shots, current for this hash.
-- The packet has no 360 px capture of the new exercise; check_layout.py at 360 px on the page (all three languages, every solution open) passed, so I judged the 664 px column captures for typography and language.
-- Formulas (powers of ten, units upright with thin space, fractions, aligned rows, : for division), order principle, estimate, exact calculation, answer, reasonableness: render cleanly. The set still reads as one.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-13-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

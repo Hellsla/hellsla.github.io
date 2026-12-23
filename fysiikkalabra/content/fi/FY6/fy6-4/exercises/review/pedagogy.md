@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 43cd3baad13c0746
-SCOPE: delta numbers from f3db54128b103065 base e000744
+CONTENT-HASH: 9f3ec8651fee1f25
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- L3 E12 Kaava: `R_sarja = R_a + R_b` is now stated without the `U = RI` step; add `U = (R_a + R_b) I` and `U = R I` (carried over, not blocking).
-- Heater task (I_rinnan / I_sarja): the step from `I = U/R` to `R_sarja / R_rinnan` is still not written out (carried over).
+None.
 
 ## Checked
-- Diff only removes the bare $\Sigma U = 0$ / $\Sigma I = 0$ labels from Kaava rows (all solutions); each row now starts at the plain statement ($I = I_1 + I_2$, $U = U_1 + U_2$, $R_\text{sarja} = R_a + R_b$), so the chapter no longer uses Kirchhoff notation before it is taught: the earlier Polish on this is resolved.
-- Aligned rows (`&=`) stay consistent: every step still follows from the previous one, and the Periaate lines state the same rule in words.
-- No answer, number or figure value changed; the figure tasks (task-parallel, task-mixed) are untouched and still give all values.
-- Levels, task wording, Finnish and phone captures are unchanged from the passed version.
+- Commit 91f30cc2 only: 21 hints in 11 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.
+- Figure-task values (L2-09: 120, 300, 200; L3-01: 150, 54,55) reproduce from the circuit values.

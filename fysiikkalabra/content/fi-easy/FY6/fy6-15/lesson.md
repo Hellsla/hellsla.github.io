@@ -9,7 +9,7 @@
 ## Ydinajatus
 
 ### Sulake suojaa johtoa ylikuumenemiselta
-Kodin sähköt jaetaan sähkökeskuksessa ryhmiin. Jokaisella ryhmällä on oma ryhmäjohto ja oma sulake. Sulake on yleensä $10\,\text{A}$ tai $16\,\text{A}$. Saman ryhmän pistorasiat ja valaisimet on kytketty rinnan. Rinnankytkentä tarkoittaa, että jokaiselle laitteelle tulee oma haara samasta johdosta. Siksi jokaisen laitteen jännite on $230\,\text{V}$, ja laitteiden virrat lasketaan yhteen ryhmäjohdossa (luku *Vastusten sarja- ja rinnankytkennät*). Sulake on ryhmäjohdon alussa, joten sen läpi kulkee koko ryhmän virta. Yksi laite voi olla ehjä, mutta monta laitetta yhdessä ylittää sulakkeen nimellisvirran. Nimellisvirta on suurin virta, jonka sulake saa päästää läpi.
+Kodin sähköt jaetaan sähkökeskuksessa ryhmiin. Jokaisella ryhmällä on oma ryhmäjohto ja oma sulake. Sulake on yleensä $10\,\text{A}$ tai $16\,\text{A}$. Saman ryhmän pistorasiat ja valaisimet on kytketty rinnan. Rinnankytkentä tarkoittaa, että jokaiselle laitteelle tulee oma haara samasta johdosta. Siksi jokaisen laitteen jännite on $230\,\text{V}$, ja laitteiden virrat lasketaan yhteen ryhmäjohdossa (luku *Vastusten sarja- ja rinnankytkennät*). Sulake on ryhmäjohdon alussa, joten sen läpi kulkee koko ryhmän virta. Yksi laite voi olla ehjä, mutta monta laitetta yhdessä ylittää sulakkeen nimellisvirran. Nimellisvirta on suurin virta, jonka sulake kestää jatkuvasti laukeamatta.
 
 <svg data-fig="ryhma" viewBox="0 0 600 340" role="img" aria-label="Piirros virtapiiristä, ei mittakaavassa: kodin yksi sähköryhmä. Vasemmalla vaihtojännitelähde 230 V. Ylempi johdin kulkee lähteestä sulakkeen kautta oikealle, ja siihen on kytketty rinnan kolme laitetta: kaksi vastusta, joiden tehot ovat P1 ja P2, ja lamppu, jonka teho on P3. Laitteiden alapäät on yhdistetty alempaan johtimeen, joka palaa lähteeseen. Violetit nuolet: sulakkeen läpi kulkee koko virta I, ja se jakautuu laitteiden virroiksi I1, I2 ja I3. Alla yhtälö I = I1 + I2 + I3." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-15-ryhma.webp" x="0" y="-1.2" width="600" height="351.2" preserveAspectRatio="none"/>
@@ -242,7 +242,7 @@ I &= \frac{P_1 + P_2 + P_3}{U} \\
 
 <!-- vaihe -->
 
-**Tulos.** Ryhmäjohdossa kulkee noin $20\,\text{A}$:n virta, kaksi merkitsevää numeroa kuten tehoissa. Virta on suurempi kuin sulakkeen nimellisvirta $16\,\text{A}$, joten ryhmä on ylikuormitettu. Näin pieni ylivirta ei katkaise virtaa heti, mutta sulake laukeaa, jos kuormitus jatkuu riittävän kauan. Laitteita kannattaa käyttää vuorotellen.
+**Tulos.** Ryhmäjohdossa kulkee noin $20\,\text{A}$:n virta, kaksi merkitsevää numeroa kuten tehoissa. Virta on suurempi kuin sulakkeen nimellisvirta $16\,\text{A}$, joten ryhmä on ylikuormitettu. Näin pieni ylivirta ei katkaise virtaa heti. Sulake voi toimia vasta pitkän ajan kuluttua tai ei lainkaan. Siksi ylikuormaa ei saa jättää päälle sulakkeen varaan. Laitteita kannattaa käyttää vuorotellen.
 
 <!-- vaihe -->
 

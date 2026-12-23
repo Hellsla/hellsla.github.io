@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: cf7a8a854854967f
-SCOPE: delta wording from 424e9d97bbd2962e base a2442fe
+CONTENT-HASH: fa1f285b084b4bb4
 
 ## Blocking
 
 ## Polish
-- content/en/FY6/fy6-5/exercises/solutions.md:200 — a full stop is still missing after "$630\,\text{V}\,\Omega$", before "The denominator".
 
 ## Checked
-- Hash cf7a8a854854967f at the start and at the end.
-- The delta is one row in fy6-5-L1-02. The opening $\Sigma U = 0$ is now $\sum \Delta V = 0$, which is how the lesson writes the voltage law. The rest of the chain, $U - U_1 - U_2 = 0$ and $U_2 = U - U_1$, is unchanged and correct.
-- L1-02 recomputed: $12.0\,\text{V} - 4.5\,\text{V} = 7.5\,\text{V}$. This agrees with answers.py.
-- L3-04 Formula (line 198) matches the Finnish version:
-  - the loop rows $R_1 I_1 + R_2 I_2 = U_1$ and $R_3 I_3 + R_2 I_2 = U_2$ follow from $\sum \Delta V = 0$, as the Principle states;
-  - the node-equation substitution gives $I_2 = (U_1R_3 + U_2R_1) : D$, which is correct.
-- L3-04 recomputed: $I_2 = 0.30$ A, $I_1 = 0.20$ A, $I_3 = 0.10$ A; the energy balance is 3.3 W = 3.3 W.
+- Hash fa1f285b084b4bb4 at start and end.
+- Scope: only the `mistakes` hints of commit 91f30cc2 with the current corrections. Other differences in the packet belong to the base pull request, which another session reviews; not judged here.
+- One script: all 12 hint values, their tasks, order, answers and tolerances are the same as in the Finnish set, and so are the numbers in those task texts. The Finnish science review recomputed the values (PASS on its current hash); not recomputed again here.
+- No hint value lies inside the accepted answer range.
+- Each feedback read beside the Finnish one and this set's own task text: physics, units and terms are true and equivalent.
+- Potential hints keep the direction and zero point of the Finnish: L2-07 crosses R₁ from the plus terminal, L3-01 crosses R₂ and R₃ to the minus terminal.
+- L2-02: 4 V is the voltage of the 200 Ω resistor; the wire's potential is measured across the 400 Ω one.

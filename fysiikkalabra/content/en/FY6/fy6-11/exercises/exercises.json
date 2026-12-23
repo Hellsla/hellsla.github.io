@@ -163,7 +163,10 @@
       "text": "The voltage between two parallel plates is $4.5\\,\\text{kV}$, and the distance of the plates is $9.0\\,\\text{mm}$. A small ball whose charge is $4.0\\,\\text{nC}$ is brought between the plates. How large is the electric force on the ball? Answer in millinewtons.",
       "answer": 2.0,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.018, "feedback": "The field strength is not the same as the voltage. What role does the plate separation play?"}
+      ]
     },
     {
       "id": "fy6-11-L2-02",
@@ -171,7 +174,10 @@
       "text": "The distance of two parallel plates is $5.0\\,\\text{cm}$. An electric force of $2.4\\,\\text{mN}$ acts on a small ball between the plates, with a charge of $8.0\\,\\text{nC}$. How large is the voltage between the plates? Answer in kilovolts.",
       "answer": 15.0,
       "unit": "kV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 300, "feedback": "The field strength is not the same as the voltage. What role does the plate separation play?"}
+      ]
     },
     {
       "id": "fy6-11-L2-03",
@@ -179,7 +185,10 @@
       "text": "The voltage between the plates of an air purifier is $3.0\\,\\text{kV}$, and the distance of the plates is $6.0\\,\\text{mm}$. A dust particle coming between the plates has a charge of $1.6 \\cdot 10^{-17}\\,\\text{C}$ and a mass of $4.0 \\cdot 10^{-14}\\,\\text{kg}$. How many times larger is the electric force on the particle than its weight?",
       "answer": 20.38736,
       "unit": "times",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 200, "feedback": "Weight is a force, mass is not. What has to be done with the mass?"}
+      ]
     },
     {
       "id": "fy6-11-L2-04",
@@ -187,7 +196,11 @@
       "text": "An electric force of $0.15\\,\\text{mN}$ acts on a charged ball between two plates when the distance of the plates is $6.0\\,\\text{cm}$. The plates are moved closer to each other so that the distance is $2.0\\,\\text{cm}$, and the voltage is kept the same. The ball stays between the plates, far from the ends of the plates. How large is the force on the ball now? Answer in millinewtons.",
       "answer": 0.45,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.05, "feedback": "The plates move closer and the voltage stays. What happens to the field?"},
+        {"value": 1.35, "feedback": "This is a uniform field, not a point charge. How does E depend on the plate separation?"}
+      ]
     },
     {
       "id": "fy6-11-L2-05",
@@ -244,7 +257,10 @@
       ],
       "answer": 0.12,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.48, "feedback": "You got the same result as the student. Find the step in their reasoning that does not hold and redo it."}
+      ]
     },
     {
       "id": "fy6-11-L2-07",
@@ -336,7 +352,10 @@
       "text": "A negative oil droplet hovers at rest between two horizontal plates when the voltage between the plates is $450\\,\\text{V}$ and the positive plate is on top. The charge of the droplet is three elementary charges.\n\nThe droplet gets one extra electron, so that its charge is four elementary charges, but its mass does not change.\n\nHow large a voltage is needed for the droplet to hover at rest again?",
       "answer": 337.5,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 600, "feedback": "The charge grows and the mass stays. Is a larger or a smaller voltage needed to keep it floating?"}
+      ]
     },
     {
       "id": "fy6-11-L3-02",
@@ -344,7 +363,10 @@
       "text": "An electron starts from rest at the negative plate and accelerates in a uniform field to the positive plate. The plates are in vacuum.\n\nThe voltage between the plates is $50\\,\\text{V}$, and the distance of the plates is $1.0\\,\\text{cm}$. The mass of the electron is $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and the magnitude of its charge is $1.602 \\cdot 10^{-19}\\,\\text{C}$.\n\nHow large is the speed of the electron when it arrives at the positive plate? Answer in kilometres per second.",
       "answer": 4193.685952,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2965, "feedback": "The kinetic energy formula has a factor that seems to be missing or applied the wrong way round."}
+      ]
     },
     {
       "id": "fy6-11-L3-03",
@@ -352,7 +374,10 @@
       "text": "A small charged plastic ball with a mass of $2.0\\,\\text{g}$ hangs on an insulating thread in a horizontal uniform electric field whose strength is $1.5 \\cdot 10^{5}\\,\\text{N/C}$. The ball is at rest, and the thread has turned to an angle of $10^\\circ$ from the vertical. How large is the charge of the ball? Answer in nanocoulombs.",
       "answer": 23.063569,
       "unit": "nC",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 130.8, "feedback": "Three forces keep the ball in equilibrium. Draw them and see how the angle comes in."}
+      ]
     },
     {
       "id": "fy6-11-L3-04",
@@ -412,7 +437,10 @@
       ],
       "answer": 1.6667,
       "unit": "mm",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 3.333, "feedback": "Distance in uniformly accelerated motion: check the factor in the formula."}
+      ]
     }
   ]
 }

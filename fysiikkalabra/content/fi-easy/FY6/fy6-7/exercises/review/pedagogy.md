@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7472bc97c979a46f
+CONTENT-HASH: 911d5dfd3980c458
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- "täydellä teholla" added in task and solution; same numbers as fi.
-- Feedback "yli kolme kertaluokkaa suurempi" is correct (factor 3600); "120 min" slip stated clearly.
-- Closing comparison corrected (about 150 times a car's kinetic energy; 5,76e7 / 3,9e5 = 148).
-- Wrong choices name real errors with results computed; sentences stay short and clear.
+- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
+- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
+- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
+- Hash unchanged at start and end.

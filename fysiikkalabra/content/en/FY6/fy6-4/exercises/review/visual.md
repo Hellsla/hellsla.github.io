@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cdf30d1f28121f1a
-SCOPE: delta numbers from 934ed52fd84979e7 base a2442fe
+CONTENT-HASH: 1cb86e61c1970f90
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] 4-21 solution (L3-3) — the last Formula row still writes $R_1/2$ with a slash inside a fraction — write the nested fraction or a colon.
-- [Minor] Formula blocks with fractions in every row (4-21, 4-13) are tight vertically; shared mathlayout row spacing, not a per-lesson fix.
+- [Minor] fy6-4-L1-02, L1-05, L1-08, L2-04 (reciprocal hint) — "1/R" is plain text (house rule NOTES §1 would rate this Major; may wait: teacher-approved text, readable, meaning unchanged) — write "$\dfrac{1}{R}$" as inline maths: "The parallel formula gives $\tfrac{1}{R}$ first."
 
 ## Checked
-- Diff `git diff a2442fe -- content/en/FY6/fy6-4/exercises` read: 11 Formula blocks only, bare $\Sigma U$/$\Sigma I$ labels removed, rows read `X &= ...`.
-- Captures (content/en/FY6/fy6-4/review/shots) opened: open-exercises-L3-1280-3 (4-21, longest block: equals signs in one column, nothing clipped) and the earlier L1/L2/L3 open-solution captures (4-1, 4-10, 4-13, L3-6 corrected circuit); layout survived.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-4-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

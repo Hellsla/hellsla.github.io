@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 06f9a2c2f9c5f7dc
+CONTENT-HASH: 7c2a48b9643ae58e
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises.json fy6-10-L1-02 (value 0,0002107) — the constant is plain text, "Vakio k" — write "Vakio $k$".
 
 ## Checked
-- fy6-10-open-exercises-L2-1280-14/15/16: question, choices, reasons, solution with fractions, Vastaus/Perustelu, a = F : m block.
-- Delta: wording of the new exercise, Vastaus/Perustelu line and feedback texts checked in the captures.
-- No clipping or overflow; layout checks green in the packet.
+- Round 2: the changed hint fy6-10-L3-01 (value 0) in the recaptured sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-10-1.png (390 px): renders, wraps without clipping or overflow, meaning clear.
+- The other hints of this set are unchanged since round 1, where all were inspected on this sheet's previous capture.
+- Scope limited by the caller to the wrong-answer hints; differences from the base pull request were not judged. Standard page captures not opened (hints do not show in them).
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 4 · Finnish 5 · accessibility 4

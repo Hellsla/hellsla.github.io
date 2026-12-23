@@ -31,7 +31,11 @@
       "text": "A charge of $4.0\\,\\mu\\text{C}$ moves in an electric field from point $A$, whose potential is $60\\,\\text{V}$, to point $B$, whose potential is $15\\,\\text{V}$. How much work does the electric field do on the charge? Answer in millijoules.",
       "answer": 0.18,
       "unit": "mJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.24, "feedback": "Work depends on the potential difference. Where did the charge start and where did it end?"},
+        {"value": 0.3, "feedback": "Work depends on the potential difference. Where did the charge start and where did it end?"}
+      ]
     },
     {
       "id": "fy6-12-L1-05",
@@ -113,7 +117,10 @@
       ],
       "answer": 900.0,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 450, "feedback": "Check how many elementary charges the particle carries."}
+      ]
     }
   ],
   "level2": [
@@ -131,7 +138,10 @@
       "text": "The separation of two parallel plates is $2.0\\,\\text{cm}$, and the voltage between them is $300\\,\\text{V}$. The negative plate is the zero point. Point $P$ is between the plates, $0.80\\,\\text{cm}$ from the negative plate. What is the potential energy of an electron at point $P$? Answer in electronvolts with the sign.",
       "answer": -120.0,
       "unit": "eV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": -300, "feedback": "Point P is not on the positive plate. What is the potential at P itself?"}
+      ]
     },
     {
       "id": "fy6-12-L2-03",
@@ -140,7 +150,10 @@
       "text": "The charge of an alpha particle is $+2e$ and its mass is $6.645 \\cdot 10^{-27}\\,\\text{kg}$. The alpha particle starts from rest and travels through a potential difference of $2.0\\,\\text{kV}$. What is its speed? The elementary charge is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Answer in metres per second.",
       "answer": 439166.0,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 310500, "feedback": "Check how many elementary charges the particle carries."}
+      ]
     },
     {
       "id": "fy6-12-L2-04",
@@ -148,7 +161,10 @@
       "text": "In an electron gun, electrons start from rest and are accelerated by a voltage. What voltage is needed for the speed of an electron to be $1.0 \\cdot 10^{7}\\,\\text{m/s}$? Answer in volts. The mass of the electron is $9.109 \\cdot 10^{-31}\\,\\text{kg}$. The elementary charge is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$.",
       "answer": 284.301,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 568.6, "feedback": "The kinetic energy formula has a factor that seems to be missing or applied the wrong way round."}
+      ]
     },
     {
       "id": "fy6-12-L2-05",
@@ -315,7 +331,10 @@
       "text": "An electron passes point $A$ at a speed of $2.0 \\cdot 10^{6}\\,\\text{m/s}$. The potential of point $A$ is $40\\,\\text{V}$. The electron continues to point $B$, whose potential is $160\\,\\text{V}$, and only the electric force acts on it.\n\nWhat is the speed of the electron at point $B$?\n\nThe mass of the electron is $9.109 \\cdot 10^{-31}\\,\\text{kg}$. The elementary charge is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$.",
       "answer": 6797710.0,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7764000, "feedback": "The electron gains energy from the potential difference, not from the potential at the end point."}
+      ]
     },
     {
       "id": "fy6-12-L3-02",
@@ -323,7 +342,10 @@
       "text": "An electron and a proton start from rest and each travels through the same potential difference, each in its own direction. How many times greater is the speed of the electron than the speed of the proton? The mass of the electron is $9.109 \\cdot 10^{-31}\\,\\text{kg}$ and the mass of the proton $1.673 \\cdot 10^{-27}\\,\\text{kg}$.",
       "answer": 42.8561,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1837, "feedback": "The kinetic energies are equal, and the speed is squared in the kinetic energy."}
+      ]
     },
     {
       "id": "fy6-12-L3-03",
@@ -331,7 +353,10 @@
       "text": "The separation of two parallel plates is $2.0\\,\\text{cm}$, and the voltage between them is $600\\,\\text{V}$. A proton starts from a hole in the negative plate toward the positive plate at a speed of $3.0 \\cdot 10^{5}\\,\\text{m/s}$.\n\nHow close to the positive plate does the proton get before it turns back?\n\nThe mass of the proton is $1.673 \\cdot 10^{-27}\\,\\text{kg}$. The elementary charge is $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$. Answer in millimetres.",
       "answer": 4.33521,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15.66, "feedback": "This is the distance the proton travels. The question asks how close it gets to the other plate."}
+      ]
     },
     {
       "id": "fy6-12-L3-04",
@@ -343,7 +368,10 @@
       ],
       "answer": 2.78,
       "unit": "mm",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 5.56, "feedback": "Distance in uniformly accelerated motion: check the factor in the formula."}
+      ]
     },
     {
       "id": "fy6-12-L3-05",

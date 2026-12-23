@@ -129,7 +129,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Ääriviivojen kulmakertoimet poikkeavat toisistaan $\\dfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$. Pelkän hajonnan perusteella $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$."
+              "detail": "Ääriviivan kulmakerroin poikkeaa sovitetun suoran kulmakertoimesta $\\dfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$. Pelkän hajonnan perusteella $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$."
             },
             {
               "text": "Ehdottaa parannuksen, joka vähentää purkautumisen vaikutusta. Virrat voi mitata satunnaisessa järjestyksessä. Piirin voi kytkeä päälle vain lukeman ajaksi. Sarjan voi myös toistaa käänteisessä järjestyksessä ja verrata tuloksia.",
@@ -273,7 +273,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Virta $4{,}3\\,\\text{A}$ on suurempi kuin sulakkeen $3{,}15\\,\\text{A}$ ja kaapelin sallittu $4{,}0\\,\\text{A}$. Sulake todennäköisesti palaa, jos ylivirta jatkuu, ja katkaisee piirin. Sulakkeen toiminta-aika on tässä yksinkertaistettu, koska pieni ylivirta voi kestää hetken. Sulake valitaan suojaamaan piirin heikointa osaa eli kaapelia. Siksi sen nimellisvirta on pienempi kuin kaapelin sallittu virta."
+              "detail": "Virta $4{,}3\\,\\text{A}$ on suurempi kuin sulakkeen $3{,}15\\,\\text{A}$ ja kaapelin sallittu $4{,}0\\,\\text{A}$. Siksi kolmatta lamppua ei pidä kytkeä. Näin pieni ylitys ei välttämättä polta sulaketta pitkään aikaan. Toiminta-aika riippuu sulakkeen tyypistä. Sulake valitaan suojaamaan piirin heikointa osaa eli kaapelia. Siksi sen nimellisvirta on pienempi kuin kaapelin sallittu virta."
             },
             {
               "key": "calculation",
@@ -327,7 +327,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "Paino $mg \\approx 3{,}9 \\cdot 10^{-9}\\,\\text{N}$ on vain noin $2\\,\\%$ sähkövoimasta, joten sen voi jättää huomiotta. Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny."
+              "detail": "Paino $mg \\approx 3{,}9 \\cdot 10^{-9}\\,\\text{N}$ on vain noin $2\\,\\%$ sähkövoimasta, joten sen voi jättää huomiotta. Ilmanvastus on lähtöhetkellä nolla. Se kuitenkin kasvaa, kun nopeus kasvaa, ja voi tulla merkittäväksi (c-kohta). Kenttä on noin kymmenesosa ilman läpilyöntilujuudesta, joten kipinöintiä ei synny."
             }
           ]
         },
@@ -542,7 +542,7 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka on perehtynyt tehtävään? Miksi myös kondensaattorin jännitteettömyyden varmistaminen kuuluu ammattilaiselle?",
+          "text": "Salamalaitteen kondensaattori on ladattu jännitteeseen $300\\,\\text{V}$. Salamaa ei ole vielä käytetty. Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka on perehtynyt tehtävään? Miksi myös kondensaattorin jännitteettömyyden varmistaminen kuuluu ammattilaiselle?",
           "criteria": [
             {
               "text": "Tietää, että kondensaattori säilyttää varauksensa ja energiansa, kun paristo irrotetaan. Se on edelleen $300\\,\\text{V}$:ssa ja siinä on noin $15\\,\\text{J}$, vaikka laitetta syöttää pieni paristo.",

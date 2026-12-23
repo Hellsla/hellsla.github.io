@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a18be3521b5b027b
-SCOPE: delta numbers from 67b7360bddcf5fd7 base 3076572
+CONTENT-HASH: 5d25dac0993c979a
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md Formula blocks — subscripts `\text{k}` (kenkä/body) and `\text{p}` (pääsulake) are Finnish initials; no Finnish words remain in the English maths (grep and captures checked), but `\text{shoe}`/`\text{main}` would read better when next edited.
+- none
 
 ## Checked
-- Delta (solutions.md): the new Kaava/Formula blocks that start from basic-principle equations, as aligned multi-row display maths. Captures opened (1280 px, every solution open): L3-7, L3-8 (house current + cable, 6 rows, Formula/Substitution).
-- Blocks render without red KaTeX, equals signs aligned, fractions and subscripts legible, nothing clipped at 664 px column; the following Muunnokset/Sijoitus blocks survived. English: no Finnish words in the maths of the captured blocks (text-subscript grep over every Formula line too).
-- Not opened: 390 px solution captures (none made for open solutions; check_layout 360 px passes).
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-16-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- The sheet showed fy6-16-L1-05 with plain "100 %" from a stale preview; rebuilt in scratchpad and recaptured (v-16.png): KaTeX renders.
+- fy6-16-L2-03 (13.04) was edited during the review (uncommitted): rebuilt in scratchpad, recaptured (/tmp/claude-0/s/210242946003/scratchpad/v-16.png), judged.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

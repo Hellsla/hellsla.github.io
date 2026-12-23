@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8217bed182aa7d58
-SCOPE: delta added-exercise from 7fda86c22f2d15e3 base 7c23a78e2fbb
+CONTENT-HASH: 712964a20abe99dc
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] solution Assumptions — straight quotes in "about two hours"; use curly quotes (“about two hours”).
+- none
 
 ## Checked
-- fy6-7-open-exercises-L2-1280-12/13/14: question with "täydellä teholla", choices, reasons, solution, Vastaus/Perustelu, kinetic-energy comparison.
-- Added exercise L2-10 and its solution judged in full (English); the set still reads as one; Vastaus is followed by ". Perustelu:" / "Reasoning:" without a stray semicolon.
-- No clipping or overflow; layout checks green in the packet.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-7-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

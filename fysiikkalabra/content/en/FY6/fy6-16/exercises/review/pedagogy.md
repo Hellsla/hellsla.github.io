@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a18be3521b5b027b
-SCOPE: delta md-paragraphs,numbers,reflow,typography,wording from 6c786ed6b0783012 base 98218de
+CONTENT-HASH: 5d25dac0993c979a
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- Earlier polish items stand unchanged (not touched by this diff).
-- The step lines in the long Formula blocks are only a few symbols each; fine at 360 px, nothing clipped.
+- exercises.json, fy6-16-L2-03 and L3-05 hints — "How much is left for the main fuse?" follows the Finnish but is loose — optional: "How much of the main fuse rating is left?"
 
 ## Checked
-- Diff is the queue 8g change: the Kaava/Formula step now starts from basic-principle equations (P_k = UI_k, I = sum of I_k, Ohm's law per part, U = sum of parts, P = RI^2) and ends in the working formula; the order is principle, then derivation, then result, which a student who could not solve the task can follow.
-- Prose changes in solutions are reflow only (one sentence per paragraph); I compared the words removed and added and found no change in meaning, numbers or answers.
-- Series-resistance derivation (U_body + U_k) and the step-voltage lines are consistent with the chapter and with the previous chapter's Ohm's law; no step skipped.
-- Task texts, levels, counts and answers untouched; level mix as passed earlier.
-- Disk check: the aligned blocks render as separate lines in solutions.md (the packet diff shows them collapsed, a display artefact).
-- Hash unchanged at start and end.
+- Scope: only the wrong-answer hints of commit 91f30cc2 and their round 2 edits.
+- Round 2: fy6-16-L2-03 hint at 13.04 now says "sauna heater's current": round 1 finding fixed; same meaning as the Finnish hint.
+- Range: 11.48 A with tolerance 0.042 accepts about 11.00 to 11.96 A, not 12 A; matches the solution.
+- Other hints of the set were checked in round 1; other differences in the packet belong to the base pull request (another session): not judged.

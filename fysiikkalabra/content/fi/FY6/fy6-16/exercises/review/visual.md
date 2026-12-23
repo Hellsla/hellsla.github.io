@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 12b82b09f5af8447
-SCOPE: delta numbers from b985b7a417d021ea base 3076572
+CONTENT-HASH: 0bb3513781b9c15f
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md Formula blocks — consecutive rows of unrelated starting equations share one aligned `=` column, so the left sides drift (e.g. `I_talo + I_a = I_p` sits left of its neighbours); acceptable, no change needed.
+(none)
 
 ## Checked
-- Delta (solutions.md): the new Kaava/Formula blocks that start from basic-principle equations, as aligned multi-row display maths. Captures opened (1280 px, every solution open): L3-6, L3-7 (house current + cable, 6 rows), L3-8.
-- Blocks render without red KaTeX, equals signs aligned, fractions and subscripts legible, nothing clipped at 664 px column; the following Muunnokset/Sijoitus blocks survived. English: no Finnish words in the maths of the captured blocks (text-subscript grep over every Formula line too).
-- Not opened: 390 px solution captures (none made for open solutions; check_layout 360 px passes).
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-16-1.png (390 px): all 19 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
+- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
+- Standard page captures not opened or regenerated: the hints do not show in them.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 5 · accessibility 4

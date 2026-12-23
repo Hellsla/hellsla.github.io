@@ -110,7 +110,12 @@
       "text": "Virta $0{,}040\\,\\text{A}$ kulkee kohdasta $A$ sarjaan kytketyn vastuksen $R_1 = 60\\,\\Omega$ kautta kohtaan $B$ ja sieltä vastuksen $R_2 = 90\\,\\Omega$ kautta kohtaan $C$. Kohdan $A$ potentiaali on $9{,}0\\,\\text{V}$. Mikä on kohdan $C$ potentiaali?",
       "answer": 3.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.6, "feedback": "Tämä on potentiaali vasta ensimmäisen vastuksen jälkeen. Mitä tapahtuu ennen pistettä C?"},
+        {"value": 15, "feedback": "Mihin suuntaan potentiaali muuttuu vastuksessa, kun kuljetaan virran suuntaan?"},
+        {"value": 6, "feedback": "Tämä on potentiaalin muutos. Mistä potentiaalista lähdettiin?"}
+      ]
     }
   ],
   "level2": [
@@ -120,7 +125,11 @@
       "text": "Vastuksen resistanssi on $220\\,\\Omega$, ja sen läpi kulkee virta $25\\,\\text{mA}$. Virta tulee vastukseen kohdasta $A$, jonka potentiaali on $9{,}0\\,\\text{V}$, ja lähtee siitä kohtaan $B$. Mikä on kohdan $B$ potentiaali?",
       "answer": 3.5,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.5, "feedback": "Tämä on potentiaalin muutos. Mistä potentiaalista lähdettiin?"},
+        {"value": 14.5, "feedback": "Mihin suuntaan potentiaali muuttuu vastuksessa, kun kuljetaan virran suuntaan?"}
+      ]
     },
     {
       "id": "fy6-5-L2-02",
@@ -128,7 +137,10 @@
       "text": "Vastukset $200\\,\\Omega$ ja $400\\,\\Omega$ on kytketty sarjaan jännitelähteeseen, jonka jännite on $12{,}0\\,\\text{V}$. Lähteen plusnapa on kytketty $200\\,\\Omega$:n vastukseen ja miinusnapa, joka on nollakohta, $400\\,\\Omega$:n vastukseen. Mikä on vastusten välisen johtimen potentiaali?",
       "answer": 8.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Tämä on toisen vastuksen jännite. Katso, kumman vastuksen yli johdon potentiaali nollakohdasta mitataan."}
+      ]
     },
     {
       "id": "fy6-5-L2-03",
@@ -145,7 +157,10 @@
       "text": "Sarjaankytkennässä on jännitelähde, jonka jännite on $9{,}0\\,\\text{V}$, sekä vastus $R_1 = 120\\,\\Omega$ ja tuntematon vastus $R_2$. Virtamittari näyttää $50\\,\\text{mA}$. Mikä on vastuksen $R_2$ resistanssi?",
       "answer": 60,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 180, "feedback": "Tämä on koko kytkennän resistanssi. Kysyttiin yhden osan resistanssia."}
+      ]
     },
     {
       "id": "fy6-5-L2-05",
@@ -234,7 +249,10 @@
       ],
       "answer": -3.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6, "feedback": "Nollakohta on nyt lähteen plusnavassa. Minkä vastuksen yli kuljet, kun siirryt nollakohdasta kysyttyyn johtoon?"}
+      ]
     },
     {
       "id": "fy6-5-L2-08",
@@ -295,7 +313,11 @@
       "text": "Kolme vastusta, $R_1 = 30\\,\\Omega$, $R_2 = 50\\,\\Omega$ ja $R_3 = 40\\,\\Omega$, on kytketty tässä järjestyksessä sarjaan jännitelähteeseen, jonka jännite on $12\\,\\text{V}$: plusnapa on kytketty vastukseen $R_1$ ja miinusnapa vastukseen $R_3$.\n\nNollakohdaksi valitaan vastusten $R_1$ ja $R_2$ välinen johdin.\n\nMikä on lähteen miinusnavan potentiaali? Anna vastaus etumerkkeineen.",
       "answer": -9.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": -12, "feedback": "Koko lähteen jännite ei ole nollakohdan ja miinusnavan välissä. Kulje nollakohdasta miinusnavalle: minkä vastusten läpi kuljet?"},
+        {"value": -4, "feedback": "Tämä on vain yhden vastuksen jännite. Kulje nollakohdasta miinusnavalle: mitkä vastukset ovat välissä?"}
+      ]
     },
     {
       "id": "fy6-5-L3-02",
@@ -312,7 +334,10 @@
       "text": "Kahden samanlaisen lampun rinnankytkentä on kytketty jännitelähteeseen, jonka jännite on $12\\,\\text{V}$. Vastus $20\\,\\Omega$ on kytketty lähteen plusnavan ja lamppujen väliin.\n\nKummankin lampun resistanssi on $60\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Lähteen ja johtimien resistanssit jätetään huomiotta. Lähteen miinusnapa on nollakohta.\n\nToinen lampuista kierretään irti kannastaan.\n\nKuinka paljon vastuksen ja lamppujen välisen haarautumispisteen potentiaali muuttuu? Anna vastaus etumerkkeineen (positiivinen, jos potentiaali kasvaa).",
       "answer": 1.8,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9, "feedback": "Tämä on uusi potentiaali. Kysyttiin, kuinka paljon se muuttuu."}
+      ]
     },
     {
       "id": "fy6-5-L3-04",
@@ -337,6 +362,9 @@
       "answer": 250,
       "unit": "Ω",
       "tolerance": 0.03,
+      "mistakes": [
+        {"value": 71.43, "feedback": "Tämä on rinnankytkennän yhteinen resistanssi. Mikä on kuorman resistanssi, jos R₂ on sen rinnalla?"}
+      ],
       "data": {
         "caption": "Pisteen $P$ potentiaali eri kuormilla",
         "columns": [

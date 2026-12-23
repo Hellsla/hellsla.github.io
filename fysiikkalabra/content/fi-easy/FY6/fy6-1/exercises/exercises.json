@@ -189,7 +189,12 @@
       "text": "Pyörän takavalon LED-merkkivalon läpi kulkee virta $20\\,\\text{mA}$, ja valo on päällä $1{,}5\\,\\text{h}$. Kuinka suuri varaus valon läpi kulkee? Vastaa coulombeina.",
       "answer": 108,
       "unit": "C",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.03, "feedback": "Laitoit ajan tunteina. Ampeeri on coulombia sekunnissa. Missä yksikössä ajan pitää olla?"},
+        {"value": 108000, "feedback": "Katso virran yksikköä. Onko se ampeeri vai milliampeeri?"},
+        {"value": 1.8, "feedback": "Aika näyttää olevan minuutteina. Missä yksikössä ajan pitää olla?"}
+      ]
     },
     {
       "id": "fy6-1-L2-02",
@@ -214,6 +219,9 @@
       "answer": 11,
       "unit": "C",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24, "feedback": "Käytit yhtä virtaa koko ajalle. Katso kuvaajasta, kuinka kauan kukin virta kestää. Laske osat erikseen."}
+      ],
       "figure": "fy6-1/virta-kuvaaja"
     },
     {
@@ -332,6 +340,11 @@
       "answer": 140,
       "unit": "J",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 200, "feedback": "Katso väliä, jossa virta pienenee. Onko alue suorakulmio?"},
+        {"value": 80, "feedback": "Osa alueesta puuttuu. Mitä tapahtuu, kun virta pienenee?"},
+        {"value": 35, "feedback": "Laskit varauksen. Mitä jännite kertoo energiasta?"}
+      ],
       "figure": "fy6-1/lataus-kuvaaja"
     }
   ],
@@ -350,7 +363,11 @@
       "text": "Pieni paristo, jonka jännite on $9{,}0\\,\\text{V}$, voi luovuttaa varauksen $0{,}50\\,\\text{Ah}$. AA-paristo, jonka jännite on $1{,}5\\,\\text{V}$, voi luovuttaa varauksen $2{,}5\\,\\text{Ah}$. AA-paristo luovuttaa siis viisinkertaisen varauksen. Kuinka monta kertaa enemmän energiaa $9{,}0\\,\\text{V}$:n paristo silti voi siirtää kuin AA-paristo?",
       "answer": 1.2,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2, "feedback": "Vertasit vain varauksia. Energiaan vaikuttaa myös jännite."},
+        {"value": 6, "feedback": "Vertasit vain jännitteitä. Paristoista tulee eri määrä varausta."}
+      ]
     },
     {
       "id": "fy6-1-L3-03",

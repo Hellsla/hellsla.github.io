@@ -7,7 +7,11 @@
       "text": "The source voltage of a battery is $1.58\\,\\text{V}$ and its internal resistance $0.25\\,\\Omega$. A current of $0.80\\,\\text{A}$ is drawn from the battery. What is the terminal voltage of the battery?",
       "answer": 1.38,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2, "feedback": "This is the voltage across the internal resistance. How is it related to the source voltage and the terminal voltage?"},
+        {"value": 1.78, "feedback": "When current is drawn from the battery, is the terminal voltage higher or lower than the source voltage?"}
+      ]
     },
     {
       "id": "fy6-8-L1-02",
@@ -31,7 +35,10 @@
       "text": "Three identical batteries are connected in parallel. The internal resistance of each battery is $0.45\\,\\Omega$. What is the internal resistance of the group of batteries?",
       "answer": 0.15,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.35, "feedback": "You added the internal resistances as if the batteries were in series. How are the batteries connected here?"}
+      ]
     },
     {
       "id": "fy6-8-L1-05",
@@ -109,7 +116,11 @@
       "text": "The source voltage of a new battery is $1.50\\,\\text{V}$. When a current of $0.50\\,\\text{A}$ is drawn from the battery, its terminal voltage is $1.31\\,\\text{V}$. What is the internal resistance of the battery?",
       "answer": 0.38,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.62, "feedback": "Voltage divided by current gives the resistance of the external load. The internal resistance shows in how the terminal voltage changes."},
+        {"value": 3, "feedback": "Source voltage divided by current gives the resistance of the whole circuit. Which part of it is inside the battery?"}
+      ]
     }
   ],
   "level2": [
@@ -119,7 +130,11 @@
       "text": "Two different load resistors are connected to a battery in turn. With the first resistor the current is $0.20\\,\\text{A}$ and the terminal voltage $4.30\\,\\text{V}$, with the second the current is $0.80\\,\\text{A}$ and the terminal voltage $3.70\\,\\text{V}$. What is the internal resistance of the battery?",
       "answer": 1.0,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.5, "feedback": "Voltage divided by current gives the resistance of the external load. The internal resistance shows in how the terminal voltage changes."},
+        {"value": 4.625, "feedback": "Voltage divided by current gives the resistance of the external load. The internal resistance shows in how the terminal voltage changes."}
+      ]
     },
     {
       "id": "fy6-8-L2-02",
@@ -135,7 +150,11 @@
       "text": "A torch lamp with a resistance of $3.0\\,\\Omega$ is connected to a battery whose source voltage is $4.5\\,\\text{V}$ and internal resistance $1.5\\,\\Omega$. The resistance of the lamp is assumed constant. What is the power of the lamp?",
       "answer": 3.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.75, "feedback": "The battery has internal resistance. What does it do to the current?"},
+        {"value": 4.5, "feedback": "This is the power produced by the battery. Not all of it ends up in the lamp."}
+      ]
     },
     {
       "id": "fy6-8-L2-04",
@@ -144,7 +163,11 @@
       "text": "Two batteries are connected in series, and their load is a resistor of $2.4\\,\\Omega$. The source voltage of each battery is $1.5\\,\\text{V}$ and its internal resistance $0.30\\,\\Omega$. What current flows through the resistor?",
       "answer": 1.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.25, "feedback": "The battery has internal resistance. What does it do to the current?"},
+        {"value": 1.111, "feedback": "There are two batteries in series. How many internal resistances does the current pass through?"}
+      ]
     },
     {
       "id": "fy6-8-L2-05",
@@ -347,7 +370,11 @@
       "figure": "fy6-8/ex-graph-car",
       "answer": 0.02,
       "unit": "Ω",
-      "tolerance": 0.04
+      "tolerance": 0.04,
+      "mistakes": [
+        {"value": 0.22, "feedback": "Voltage divided by current gives the resistance of the external load. The internal resistance shows in how the terminal voltage changes."},
+        {"value": 0.028, "feedback": "Voltage divided by current gives the resistance of the external load. The internal resistance shows in how the terminal voltage changes."}
+      ]
     }
   ],
   "level3": [
@@ -357,7 +384,10 @@
       "text": "A camping lantern has two identical batteries in parallel so that the lantern works longer. The source voltage of each battery is $1.5\\,\\text{V}$ and its internal resistance $0.40\\,\\Omega$. The resistance of the lamp of the lantern is $0.80\\,\\Omega$, and it is assumed to stay constant. What current flows through each battery?",
       "answer": 0.75,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.5, "feedback": "This is the current of the lamp. How is the current shared between the batteries in parallel?"}
+      ]
     },
     {
       "id": "fy6-8-L3-02",
@@ -365,7 +395,11 @@
       "text": "Three batteries are put into a torch in series, but one of them is put in the wrong way round by mistake. The source voltage of each battery is $1.5\\,\\text{V}$ and its internal resistance $0.25\\,\\Omega$. The resistance of the lamp is $4.0\\,\\Omega$, and it is assumed to stay constant. What current flows through the lamp?",
       "answer": 0.315789,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.9474, "feedback": "One battery is the wrong way round. Does its source voltage act in the same direction as the others?"},
+        {"value": 0.375, "feedback": "The battery has internal resistance. What does it do to the current?"}
+      ]
     },
     {
       "id": "fy6-8-L3-03",

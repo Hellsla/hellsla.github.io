@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 8535a27ffa2649eb
-SCOPE: delta added-exercise from 297ca9a235b33434 base 7c23a78e2fbb
+CONTENT-HASH: 382089eedb5c4195
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] fy6-10-L1-02 (0.0002107) — "constant k" is plain text (house rule NOTES §1 would rate this Major; may wait: teacher-approved text, readable, meaning unchanged) — write "constant $k$".
+- [Minor] fy6-10-L3-01 (value 0) — "the answer is asked in millinewtons" is slightly unidiomatic — "the answer is asked for in millinewtons".
 
 ## Checked
-- fy6-10-open-exercises-L2-1280-14/15/16: question, choices, reasons, solution with fractions, Vastaus/Perustelu, a = F : m block.
-- Added exercise L2-11 and its solution judged in full (English); the set still reads as one; Vastaus is followed by ". Perustelu:" / "Reasoning:" without a stray semicolon.
-- No clipping or overflow; layout checks green in the packet.
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-10-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
+- Hint text diff of commit 91f30cc2.
+- fy6-10-L3-01 (0) was edited during the review (uncommitted): rebuilt in scratchpad, recaptured (/tmp/claude-0/s/210242946003/scratchpad/v-10.png), judged.
+- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

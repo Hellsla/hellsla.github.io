@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 06f9a2c2f9c5f7dc
-SCOPE: delta added-exercise from 7165b6789e1e247e base 7c23a78e2fbb
+CONTENT-HASH: 7c2a48b9643ae58e
 
 ## Blocking
-None. The previous blocker is fixed: reason 3 and Järkevyys now say only that gravity is negligible, with no 3,6e-47 N or 10^39; L3-02 keeps its answer.
+None.
 
 ## Polish
-- Reason 1 feedback still ends "eikä se vastaa mitään vaihtoehtoa" (tells by elimination): drop it.
+- content/fi/FY6/fy6-10/exercises/exercises.json:418 (fy6-10-L3-01) — a student who answers in newtons reads "Voimat eivät kumoa toisiaan" first — put the sentence "Jos sait hyvin pienen luvun, tarkista yksikkö: vastaus kysytään millinewtoneina." first
 
 ## Checked
-- F = 8,2e-8 N recomputed; wrong choices 8,2e-12 (r exponent -9), 8,2e-10 (-10), 8,2e-4 (cm) each name a real slip and the consequence; they round correctly to 10^-11, 10^-9, 10^-3.
-- Reasons: no square (4,4e-18 N), gravity, 1 C each (3,2e30 N) are genuine misconceptions, each repaired.
-- Question says "noin 5,3e-11 m" once (earlier polish done); question last; level 2 estimate, not a repeat of the other L2 tasks.
-- Solution staged: assumptions, symbolic formula, head estimate, exact value, factor 8,2 > 3 so 10^-7, a = 9e22 m/s² sanity check.
+- Commit 91f30cc2 only: 17 hints in 13 tasks; other packet differences belong to the base pull request and were not reviewed.
+- Each hint value traces to a plausible student slip that the hint addresses.
+- No hint states the answer; each points to a quantity, unit, step or relation to check.
+- No hint value is close to the accepted answer or collides with a different hint.
+- Finnish is understandable for upper secondary students.
+- Round 2: the fy6-10-L3-01 zero hint also catches answers given in newtons (within 0,02 of 0); the added unit sentence serves them.

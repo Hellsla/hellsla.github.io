@@ -6,7 +6,10 @@
       "text": "The energy of the battery of an electric car when fully charged is $64\\,\\text{kWh}$. How much energy has to be stored in the battery when it is charged from a charge level of $15\\,\\%$ to $80\\,\\%$? Answer in kilowatt-hours.",
       "answer": 41.6,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 51.2, "feedback": "The battery already holds energy at the start. Which share has to be added?"}
+      ]
     },
     {
       "id": "fy6-16-L1-02",
@@ -22,7 +25,10 @@
       "text": "The power of a three-phase charging station is $11\\,\\text{kW}$, and it draws an equal current from each of the three phase conductors. The phase voltage is $230\\,\\text{V}$. How large a current flows in one phase conductor?",
       "answer": 15.942029,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 47.83, "feedback": "The charging station has three phases. How is the power shared between them?"}
+      ]
     },
     {
       "id": "fy6-16-L1-04",
@@ -38,7 +44,10 @@
       "text": "According to the meter of the charging station, charging took $50\\,\\text{kWh}$ from the grid, and according to the car $44\\,\\text{kWh}$ was stored in the battery. What was the efficiency of charging? Answer as a percentage.",
       "answer": 88.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 113.6, "feedback": "An efficiency cannot exceed $100\\,\\%$. Which energy is the useful one and which the one taken in?"}
+      ]
     },
     {
       "id": "fy6-16-L1-06",
@@ -86,7 +95,10 @@
       "text": "The combined resistance of the conductors of a charging cable is $0.25\\,\\Omega$ and the charging current is $16\\,\\text{A}$. How much power is converted into internal energy in the cable, that is, heats the cable? Answer in watts.",
       "answer": 64.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "The current is squared in the power formula. Check that you included the square. What unit would your result have without it?"}
+      ]
     }
   ],
   "level2": [
@@ -97,7 +109,10 @@
       "figure": "fy6-16/lataus-ex",
       "answer": 27.5,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 33, "feedback": "You used one power value for the whole charging time. Check in the graph whether the power changes."}
+      ]
     },
     {
       "id": "fy6-16-L2-02",
@@ -106,15 +121,23 @@
       "text": "A single-phase charging station draws a current of $16\\,\\text{A}$ at a voltage of $230\\,\\text{V}$. The energy of the battery of the car is $60\\,\\text{kWh}$, and it is charged from a charge level of $20\\,\\%$ to $80\\,\\%$. The efficiency of charging is $90\\,\\%$, and the power stays constant the whole time. How long does charging take? Answer in hours.",
       "answer": 10.869565,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 9.783, "feedback": "The efficiency is missing. Does the station take more or less energy from the grid than the battery stores?"},
+        {"value": 8.804, "feedback": "The efficiency is applied the wrong way round. The energy taken from the grid is larger than the energy stored."},
+        {"value": 18.12, "feedback": "Check how much of the capacity has to be charged. At which state of charge do you start and stop?"}
+      ]
     },
     {
       "id": "fy6-16-L2-03",
       "level": 2,
       "text": "The main fuses of a detached house are $3 \\cdot 25\\,\\text{A}$. A $9.0\\,\\text{kW}$ sauna heater is on in the sauna, drawing an equal current from each of the three phase conductors. The phase voltage is $230\\,\\text{V}$, and no other devices are assumed to be on. How large a current may a three-phase charging station draw from each phase so that the current of the main fuses is not exceeded?",
-      "answer": 11.5,
+      "answer": 11.48,
       "unit": "A",
-      "tolerance": 0.05
+      "tolerance": 0.042,
+      "mistakes": [
+        {"value": 13.04, "feedback": "This is the sauna heater's current in one phase. How much is left for the main fuse?"}
+      ]
     },
     {
       "id": "fy6-16-L2-04",
@@ -122,7 +145,10 @@
       "text": "A single-phase charging station is connected to the consumer unit with a $30\\,\\text{m}$ long cable whose copper conductors have a cross-sectional area of $2.5\\,\\text{mm}^2$. The charging current of $16\\,\\text{A}$ flows to the station along the phase conductor and returns along the neutral conductor. The resistivity of copper is $1.7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$. How large a voltage is lost in the cable?",
       "answer": 6.528,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.264, "feedback": "The current goes to the station and returns. How long is the whole path in the cable?"}
+      ]
     },
     {
       "id": "fy6-16-L2-05",
@@ -175,7 +201,11 @@
       ],
       "answer": 5.287897,
       "unit": "h",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 8.108, "feedback": "You got the same result as the student. Find the step in their reasoning that does not hold and redo it."},
+        {"value": 4.865, "feedback": "The efficiency is missing. Does the station take more or less energy from the grid than the battery stores?"}
+      ]
     },
     {
       "id": "fy6-16-L2-07",
@@ -264,7 +294,10 @@
       "figure": "fy6-16/talo-ex",
       "answer": 2.72,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17, "feedback": "This is the energy in kilowatt-hours. The question asks for the cost."}
+      ]
     }
   ],
   "level3": [
@@ -274,7 +307,10 @@
       "text": "A family stores a total of $3000\\,\\text{kWh}$ a year in the battery of its car. With a charging cable from an ordinary socket the efficiency of charging is $82\\,\\%$, with a charging station $92\\,\\%$. The electricity costs $15\\,\\text{c/kWh}$ including transmission. How much does the family save in a year if it always charges with the charging station? Answer in euros.",
       "answer": 59.650053,
       "unit": "€",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 45, "feedback": "The difference of the efficiencies does not give the saving directly. Work out the energy from the grid for each case separately."}
+      ]
     },
     {
       "id": "fy6-16-L3-02",
@@ -282,7 +318,11 @@
       "text": "Consider an appropriately dimensioned EV charging cable. The charging current is increased from $10\\,\\text{A}$ to $16\\,\\text{A}$ in the same cable. Assume that the resistance of the cable stays the same. By how many percent does the heating power dissipated in the cable increase?",
       "answer": 156.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "The heating power depends on the square of the current. Does it grow in the same ratio as the current?"},
+        {"value": 256, "feedback": "This compares the new power with the old one. The question asks for the increase."}
+      ]
     },
     {
       "id": "fy6-16-L3-03",
@@ -290,7 +330,11 @@
       "text": "During the night, $40\\,\\text{kWh}$ has to be stored in the battery of a car. Charging starts at $22.00$, and the car has to be ready at $7.00$. The efficiency of charging is $90\\,\\%$.\n\nA three-phase charging station draws an equal current from each phase conductor, and the phase voltage is $230\\,\\text{V}$.\n\nWhat is the smallest charging current needed in one phase conductor when the current is kept constant all night?",
       "answer": 7.156915,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 21.47, "feedback": "The charging station has three phases. How is the power shared between them?"},
+        {"value": 6.441, "feedback": "The efficiency is missing. Does the station take more or less energy from the grid than the battery stores?"}
+      ]
     },
     {
       "id": "fy6-16-L3-04",
@@ -361,7 +405,10 @@
       ],
       "answer": 7.608696,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.39, "feedback": "This is the current of the other appliances. How much is left for the main fuse?"}
+      ]
     }
   ]
 }

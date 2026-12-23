@@ -121,7 +121,7 @@ Of the electric power, heat is produced both in the resistor and inside the batt
 **Answer:** The power transferred to the resistor is $P \approx 2.0\,\text{W}$, and about $13\,\%$ of the electric power of the battery is transferred as heat inside the battery. The result is given to two significant figures like the initial data.
 **Reasonableness:** The terminal voltage is $R I = 4.0\,\text{V}$, which is the same as $$\begin{aligned} &E - R_\text{int} I \\ &= 4.60\,\text{V} - 0.60\,\text{V} \end{aligned}$$, and on the graph the voltage at a current of $0.50\,\text{A}$ is about $4.0\,\text{V}$.
 
-Since the external resistance is more than seven times the internal resistance, only a small part of the power stays inside the battery.
+Since the external resistance is almost seven times the internal resistance, only a small part of the power stays inside the battery.
 
 ### d)
 **Find:** the effect of discharging and warming on the result for the source voltage and the internal resistance, the uncertainty of $R_\text{int}$ caused by the scatter, and an improvement of the measurement
@@ -202,7 +202,7 @@ The sum $$\begin{aligned} &16.7\,\text{W} + 8.3\,\text{W} + 5.0\,\text{W} \\ &= 
 **Substitution:** $R_\text{C} = \dfrac{(12\,\text{V})^2}{36\,\text{W}} = 4.0\,\Omega$ and $\dfrac{1}{R_\text{par}} = \dfrac{1}{6.0\,\Omega} + \dfrac{1}{12\,\Omega} + \dfrac{1}{4.0\,\Omega} = \dfrac{2 + 1 + 3}{12\,\Omega} = \dfrac{1}{2.0\,\Omega}$, so $R_\text{par} = 2.0\,\Omega$. The current is $I = \dfrac{12.0\,\text{V}}{0.80\,\Omega + 2.0\,\Omega} = \dfrac{12.0\,\text{V}}{2.8\,\Omega} = 4.3\,\text{A}$.
 **Answer:** $I \approx 4.3\,\text{A}$.
 
-The current exceeds both the rated current of the fuse, $3.15\,\text{A}$, and the permitted current of the cable, $4.0\,\text{A}$, so the fuse will probably blow if the overcurrent continues and break the circuit (the actual operating time depends on the type of the fuse, so this is a simplification).
+The current exceeds both the rated current of the fuse, $3.15\,\text{A}$, and the permitted current of the cable, $4.0\,\text{A}$, so the third lamp should not be connected. Such a small excess does not necessarily blow the fuse for a long time (the operating time depends on the type of the fuse).
 
 The voltage of the lamps is $R_\text{par} I = 2.0\,\Omega \cdot 4.3\,\text{A} \approx 8.6\,\text{V}$, so they shine dimmer than before.
 
@@ -237,7 +237,7 @@ The significance of the weight is assessed by comparing it with the electric for
 **Conversions:** $20\,\text{cm} = 0.20\,\text{m}$ and $60\,\text{kV} = 60 \cdot 1000\,\text{V} = 6.0 \cdot 10^{4}\,\text{V}$.
 **Substitution:** $E = \dfrac{6.0 \cdot 10^{4}\,\text{V}}{0.20\,\text{m}} = 3.0 \cdot 10^{5}\,\text{V/m}$ and $F = 6.0 \cdot 10^{-13}\,\text{C} \cdot 3.0 \cdot 10^{5}\,\text{V/m} = 1.8 \cdot 10^{-7}\,\text{N}$
 **Answer:** $F \approx 1.8 \cdot 10^{-7}\,\text{N}$ in the direction of the field towards the workpiece, two significant figures as in the initial data.
-**Reasonableness:** The weight of the droplet is $mg = 4.0 \cdot 10^{-10}\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 3.9 \cdot 10^{-9}\,\text{N}$, only about $2\,\%$ of the electric force, so the weight can be ignored. The strength of the field, $$3.0 \cdot 10^{5}\,\text{V/m} = 0.30\,\text{MV/m}$$, is about a tenth of the dielectric strength of air, $3\,\text{MV/m}$, so no sparking occurs.
+**Reasonableness:** The weight of the droplet is $mg = 4.0 \cdot 10^{-10}\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 3.9 \cdot 10^{-9}\,\text{N}$, only about $2\,\%$ of the electric force, so the weight can be ignored. Air resistance is zero at the start, but it grows with the speed and can become significant (part c). The strength of the field, $$3.0 \cdot 10^{5}\,\text{V/m} = 0.30\,\text{MV/m}$$, is about a tenth of the dielectric strength of air, $3\,\text{MV/m}$, so no sparking occurs.
 
 ### b)
 **Given:** $q = 6.0 \cdot 10^{-13}\,\text{C}$, $U = 6.0 \cdot 10^{4}\,\text{V}$, $m = 4.0 \cdot 10^{-10}\,\text{kg}$ and the droplet leaves from rest

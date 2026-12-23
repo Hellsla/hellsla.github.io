@@ -15,7 +15,11 @@
       "text": "Kahden pienen pallon varaukset ovat $+15\\,\\text{nC}$ ja $+25\\,\\text{nC}$, ja pallojen keskipisteiden etäisyys on $4{,}0\\,\\text{cm}$. Kuinka suuri on pallojen välinen sähköinen voima? Vastaa millinewtoneina.",
       "answer": 2.107,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.08426, "feedback": "Coulombin laissa etäisyys on potenssissa kaksi. Tarkista kaava."},
+        {"value": 0.0002107, "feedback": "Tarkista etäisyyden yksikkö. Vakiossa k on metri."}
+      ]
     },
     {
       "id": "fy6-10-L1-03",
@@ -40,7 +44,10 @@
       "text": "Kaksi pistevarausta, $+2{,}0\\,\\mu\\text{C}$ ja $-4{,}0\\,\\mu\\text{C}$, ovat $0{,}50\\,\\text{m}$:n etäisyydellä toisistaan. Kuinka suuri on niiden välinen sähköinen voima?",
       "answer": 0.2876,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.1438, "feedback": "Coulombin laissa etäisyys on potenssissa kaksi. Tarkista kaava."}
+      ]
     },
     {
       "id": "fy6-10-L1-06",
@@ -123,6 +130,9 @@
       "answer": 0.2247,
       "unit": "mN",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.008988, "feedback": "Coulombin laissa etäisyys on potenssissa kaksi. Tarkista kaava."}
+      ],
       "hints": [
         "Arvo löytyy MAFY-taulukon taulukosta *Luonnonvakiot*."
       ]
@@ -135,7 +145,10 @@
       "text": "Kaksi pientä palloa, joiden kummankin varaus on $+30\\,\\text{nC}$, hylkii toisiaan voimalla $2{,}0\\,\\text{mN}$. Kuinka kaukana pallojen keskipisteet ovat toisistaan? Vastaa senttimetreinä.",
       "answer": 6.36,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.4045, "feedback": "Sait suureen toiseen potenssiin. Mitä pitää vielä tehdä?"}
+      ]
     },
     {
       "id": "fy6-10-L2-02",
@@ -143,7 +156,11 @@
       "text": "Kahden varatun pallon keskipisteiden etäisyys on $4{,}0\\,\\text{cm}$, ja niiden välinen voima on $3{,}6\\,\\text{mN}$. Pallot siirretään $10\\,\\text{cm}$:n etäisyydelle toisistaan. Niiden varaukset pysyvät samoina. Kuinka suuri voima on nyt? Vastaa millinewtoneina.",
       "answer": 0.576,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.44, "feedback": "Coulombin laissa etäisyys on potenssissa kaksi. Tarkista kaava."},
+        {"value": 22.5, "feedback": "Pallot ovat kauempana. Kasvaako vai pieneneekö voima?"}
+      ]
     },
     {
       "id": "fy6-10-L2-03",
@@ -151,7 +168,11 @@
       "text": "Kahden samanlaisen metallipallon varaukset ovat $+18\\,\\text{nC}$ ja $-6{,}0\\,\\text{nC}$. Pallot kosketetaan toisiinsa ja erotetaan niin, että niiden keskipisteiden etäisyys on $4{,}0\\,\\text{cm}$. Kuinka suuri on pallojen välinen voima nyt? Vastaa millinewtoneina.",
       "answer": 0.2022,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.6067, "feedback": "Kosketuksessa varaus siirtyy. Mitkä ovat varaukset sen jälkeen?"},
+        {"value": 0.8089, "feedback": "Kokonaisvaraus jakautuu kahdelle pallolle. Kuinka paljon kumpikin saa?"}
+      ]
     },
     {
       "id": "fy6-10-L2-04",
@@ -159,7 +180,10 @@
       "text": "Kahden samanlaisen pienen pallon massa on kummankin $0{,}50\\,\\text{g}$, ja niillä on yhtä suuret varaukset. Pallojen keskipisteiden etäisyys on $5{,}0\\,\\text{cm}$. Pallojen välinen sähköinen voima on yhtä suuri kuin pallon paino. Kuinka suuri varaus palloissa on? Vastaa nanocoulombeina.",
       "answer": 36.94,
       "unit": "nC",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 11.79, "feedback": "Paino on voima. Miten se saadaan massasta?"}
+      ]
     },
     {
       "id": "fy6-10-L2-05",
@@ -264,7 +288,10 @@
       ],
       "answer": 0.9587,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.02876, "feedback": "Sait saman tuloksen kuin opiskelija. Missä hänen virheensä on? Laske uudelleen."}
+      ]
     },
     {
       "id": "fy6-10-L2-08",
@@ -308,7 +335,10 @@
       ],
       "answer": 30.0,
       "unit": "nC",
-      "tolerance": 0.05
+      "tolerance": 0.05,
+      "mistakes": [
+        {"value": 150, "feedback": "Coulombin laissa etäisyys on potenssissa kaksi. Tarkista kaava."}
+      ]
     },
     {
       "id": "fy6-10-L2-10",
@@ -382,7 +412,11 @@
       "text": "Pistevaraus $q_1 = +20\\,\\text{nC}$ on kohdassa $x = 0$ ja pistevaraus $q_2 = -20\\,\\text{nC}$ kohdassa $x = 10\\,\\text{cm}$. Niiden puoliväliin, kohtaan $x = 5{,}0\\,\\text{cm}$, tuodaan pistevaraus $q_3 = +5{,}0\\,\\text{nC}$. Kuinka suuri on varaukseen $q_3$ vaikuttava kokonaisvoima? Vastaa millinewtoneina.",
       "answer": 0.719,
       "unit": "mN",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3595, "feedback": "Laskit vain yhden voiman. Mihin suuntaan toinen varaus vaikuttaa?"},
+        {"value": 0, "feedback": "Voimat eivät aina kumoa toisiaan. Piirrä niiden suunnat. Jos sait hyvin pienen luvun, tarkista yksikkö. Vastaus kysytään millinewtoneina."}
+      ]
     },
     {
       "id": "fy6-10-L3-02",
@@ -398,7 +432,10 @@
       "text": "Pistevaraus $+4{,}0\\,\\text{nC}$ on kohdassa $x = 0$ ja pistevaraus $+1{,}0\\,\\text{nC}$ kohdassa $x = 12\\,\\text{cm}$. Niiden väliselle $x$-akselin kohdalle tuodaan kolmas pistevaraus. Missä kohdassa kolmanteen varaukseen kohdistuva kokonaisvoima on nolla? Vastaa senttimetreinä kohdasta $x = 0$.",
       "answer": 8.0,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4, "feedback": "Kumpaa varausta lähempänä kohta on? Mistä etäisyys mitataan?"}
+      ]
     },
     {
       "id": "fy6-10-L3-04",
@@ -410,7 +447,10 @@
       ],
       "answer": 33.85,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.293, "feedback": "Tässä voimat ovat samaan suuntaan. Tarkista suunnat kolmella alueella."}
+      ]
     },
     {
       "id": "fy6-10-L3-05",
@@ -422,7 +462,10 @@
       ],
       "answer": 40.88,
       "unit": "nC",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20.44, "feedback": "Piirrä kuva. Molemmat langat ovat vinossa. Kuinka kaukana pallot ovat?"}
+      ]
     }
   ]
 }

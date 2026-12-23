@@ -15,7 +15,11 @@
       "text": "Vastukset $40\\,\\Omega$ ja $60\\,\\Omega$ kytketään rinnan. Kuinka suuri on kytkennän kokonaisresistanssi?",
       "answer": 24,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+        {"value": 0.04167, "feedback": "Tulos on käänteisluku. Rinnankytkennän kaava antaa ensin suureen 1/R. Mitä sille pitää vielä tehdä?"}
+      ]
     },
     {
       "id": "fy6-4-L1-03",
@@ -39,7 +43,11 @@
       "text": "Kolme samanlaista $330\\,\\Omega$:n vastusta kytketään rinnan. Kuinka suuri on kytkennän kokonaisresistanssi?",
       "answer": 110,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 990, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+        {"value": 0.009091, "feedback": "Tulos on käänteisluku. Rinnankytkennän kaava antaa ensin suureen 1/R. Mitä sille pitää vielä tehdä?"}
+      ]
     },
     {
       "id": "fy6-4-L1-06",
@@ -108,7 +116,11 @@
       "text": "Vastus $90\\,\\Omega$ ja tuntematon vastus $R_x$ on kytketty rinnan. Kytkennän kokonaisresistanssi on $36\\,\\Omega$. Kuinka suuri on resistanssi $R_x$?",
       "answer": 60,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 54, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+        {"value": 0.01667, "feedback": "Tulos on käänteisluku. Rinnankytkennän kaava antaa ensin suureen 1/R. Mitä sille pitää vielä tehdä?"}
+      ]
     }
   ],
   "level2": [
@@ -119,7 +131,12 @@
       "text": "Vastukset $1{,}2\\,\\text{k}\\Omega$ ja $680\\,\\Omega$ kytketään sarjaan $9{,}0\\,\\text{V}$:n paristoon. Kuinka suuri virta piirissä kulkee? Anna vastaus milliampeereina.",
       "answer": 4.8,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20.74, "feedback": "Laskit kuin vastukset olisivat rinnan. Onko virralla kytkennässä haaroja?"},
+        {"value": 7.5, "feedback": "Laskit vain yhden vastuksen virran. Mitä muuta piirissä vaikuttaa paristosta lähtevään virtaan?"},
+        {"value": 13.24, "feedback": "Laskit vain yhden vastuksen virran. Mitä muuta piirissä vaikuttaa paristosta lähtevään virtaan?"}
+      ]
     },
     {
       "id": "fy6-4-L2-02",
@@ -127,7 +144,11 @@
       "text": "Pieni merkkilamppu toimii oikein, kun sen jännite on $2{,}5\\,\\text{V}$ ja virta $0{,}10\\,\\text{A}$. Lamppu halutaan kytkeä $6{,}0\\,\\text{V}$:n paristoon, joten sen kanssa kytketään sarjaan vastus. Kuinka suuri vastuksen resistanssin on oltava?",
       "answer": 35,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 60, "feedback": "Vastukselle ei jää koko lähteen jännitettä. Mikä osa jännitteestä on jo lampulla, LEDillä tai diodilla?"},
+        {"value": 25, "feedback": "Tämä on toisen komponentin resistanssi. Kysyttiin sarjaan lisättävää vastusta. Mikä jännite on sen yli?"}
+      ]
     },
     {
       "id": "fy6-4-L2-03",
@@ -135,7 +156,10 @@
       "text": "$30\\,\\Omega$:n vastus ja tuntematon vastus on kytketty rinnan $6{,}0\\,\\text{V}$:n paristoon. Paristosta lähtevä virta on $0{,}50\\,\\text{A}$. Kuinka suuri on tuntemattoman vastuksen resistanssi?",
       "answer": 20,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12, "feedback": "Tämä on koko kytkennän resistanssi. Kysyttiin yhden osan resistanssia."}
+      ]
     },
     {
       "id": "fy6-4-L2-04",
@@ -143,7 +167,11 @@
       "text": "Vastukset $2{,}2\\,\\text{k}\\Omega$ ja $3{,}3\\,\\text{k}\\Omega$ kytketään rinnan. Kuinka suuri on kytkennän kokonaisresistanssi? Anna vastaus kilo-ohmeina.",
       "answer": 1.3,
       "unit": "kΩ",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 5.5, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+        {"value": 0.7576, "feedback": "Tulos on käänteisluku. Rinnankytkennän kaava antaa ensin suureen 1/R. Mitä sille pitää vielä tehdä?"}
+      ]
     },
     {
       "id": "fy6-4-L2-05",
@@ -298,7 +326,12 @@
       "figure": "fy6-4/task-parallel",
       "answer": 500,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 120, "feedback": "Laskit kuin vastukset olisivat sarjassa. Katso, kulkeeko sama virta niiden läpi vai onko niillä sama jännite."},
+        {"value": 300, "feedback": "Laskit vain yhden vastuksen virran. Mitä muuta piirissä vaikuttaa paristosta lähtevään virtaan?"},
+        {"value": 200, "feedback": "Laskit vain yhden vastuksen virran. Mitä muuta piirissä vaikuttaa paristosta lähtevään virtaan?"}
+      ]
     }
   ],
   "level3": [
@@ -309,7 +342,11 @@
       "figure": "fy6-4/task-mixed",
       "answer": 50,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 150, "feedback": "Tämä on paristosta lähtevä kokonaisvirta. Mitä virralle tapahtuu haarautumispisteessä?"},
+        {"value": 54.55, "feedback": "Laskit kaikki kolme vastusta sarjaan. Katso kuvasta, mitkä vastukset ovat samojen haarautumispisteiden välissä."}
+      ]
     },
     {
       "id": "fy6-4-L3-02",
@@ -317,7 +354,10 @@
       "text": "Sähkölämmittimessä on kaksi samanlaista $46\\,\\Omega$:n lämmitysvastusta, ja se kytketään $230\\,\\text{V}$:n verkkojännitteeseen. Pienellä teholla vastukset on kytketty sarjaan, suurella teholla rinnan. Kuinka moninkertainen on lämmittimen ottama virta rinnankytkennässä sarjaankytkentään verrattuna? Oleta, että vastusten resistanssi ei muutu.",
       "answer": 4,
       "unit": "kertaa",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.25, "feedback": "Suhde on väärin päin. Kummassa kytkennässä virta on suurempi?"}
+      ]
     },
     {
       "id": "fy6-4-L3-03",
@@ -325,7 +365,10 @@
       "text": "Kahdesta vastuksesta saadaan sarjaan kytkettyinä kokonaisresistanssi $250\\,\\Omega$ ja rinnan kytkettyinä $60\\,\\Omega$. Kuinka suuri on vastuksista suuremman resistanssi?",
       "answer": 150,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 100, "feedback": "Tämä on pienemmän vastuksen resistanssi. Kumpaa kysyttiin?"}
+      ]
     },
     {
       "id": "fy6-4-L3-04",

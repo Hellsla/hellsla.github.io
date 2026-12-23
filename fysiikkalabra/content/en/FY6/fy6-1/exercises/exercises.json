@@ -189,7 +189,12 @@
       "text": "A current of $20\\,\\text{mA}$ passes through the LED indicator of a bicycle rear light, and the light is on for $1.5\\,\\text{h}$. How large a charge passes through the light? Give the answer in coulombs.",
       "answer": 108,
       "unit": "C",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.03, "feedback": "The time went in as hours. An ampere is a coulomb per second: which unit must the time be in?"},
+        {"value": 108000, "feedback": "Look at the unit of the current. Is it amperes or milliamperes?"},
+        {"value": 1.8, "feedback": "The time seems to be in minutes. Which unit must it be in when the current is in amperes or the power in watts?"}
+      ]
     },
     {
       "id": "fy6-1-L2-02",
@@ -214,6 +219,9 @@
       "answer": 11,
       "unit": "C",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24, "feedback": "You used one current value for the whole time. Read from the graph how long each current lasts and work out the parts separately."}
+      ],
       "figure": "fy6-1/virta-kuvaaja"
     },
     {
@@ -332,6 +340,11 @@
       "answer": 140,
       "unit": "J",
       "tolerance": 0.02,
+      "mistakes": [
+        {"value": 200, "feedback": "Check the area over the interval where the current falls. Is that region a rectangle?"},
+        {"value": 80, "feedback": "Part of the area under the graph is missing. What happens over the interval where the current falls?"},
+        {"value": 35, "feedback": "You worked out the charge. What does the voltage tell you about the energy per coulomb?"}
+      ],
       "figure": "fy6-1/lataus-kuvaaja"
     }
   ],
@@ -350,7 +363,11 @@
       "text": "A small $9.0\\,\\text{V}$ battery can deliver a charge of $0.50\\,\\text{Ah}$, and an AA battery with a voltage of $1.5\\,\\text{V}$ a charge of $2.5\\,\\text{Ah}$. The AA battery thus delivers a charge five times as large. How many times more energy can the $9.0\\,\\text{V}$ battery still transfer than the AA battery?",
       "answer": 1.2,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2, "feedback": "You compared only the charges. The energy also depends on the voltage at which the charge moves."},
+        {"value": 6, "feedback": "You compared only the voltages. The batteries do not deliver the same charge."}
+      ]
     },
     {
       "id": "fy6-1-L3-03",
