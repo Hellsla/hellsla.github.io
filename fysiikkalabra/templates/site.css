@@ -565,6 +565,14 @@ p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is
 #sim-root{position:relative}#sim-root canvas{max-width:100%;height:auto!important;display:block;border-radius:10px}
 .sim-canvas{position:relative;margin-inline:auto}.sim-tex-layer{position:absolute;inset:0;pointer-events:none;overflow:visible}.sim-tex{position:absolute;white-space:nowrap;line-height:1.15}.sim-tex .katex{font-size:1em}#sim-root .readout .katex,#sim-root label .katex{font-size:1.05em}
 #sim-root .readout{font-size:var(--fs-ui);line-height:1.5;margin:.6rem 0;font-variant-numeric:tabular-nums}
+/* drag handles over the picture (sim-embed.js flSimDrag, work queue 58.1): a focusable target of at least 40 px at each thing the reader moves; only the handle
+   takes the touch (touch-action:none), so the page scrolls from everywhere else on the canvas; no transition, so nothing moves by itself under reduced motion */
+.sim-handles{position:absolute;inset:0;pointer-events:none}
+.sim-handle{position:absolute;transform:translate(-50%,-50%);min-width:40px;min-height:40px;border-radius:50%;pointer-events:auto;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.sim-handle[hidden]{display:none}.sim-handle.dragging{cursor:grabbing}.sim-handle.locked{cursor:not-allowed}
+.sim-handle:focus{outline:none}.sim-handle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 2px #fff}
+@media (hover:hover){.sim-handle:not(.locked):not(.dragging):hover{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--accent)}}
+@media print{.sim-handles{display:none}}
 #sim-root .note{font-size:var(--fs-small);color:var(--ink-2);margin:.5rem 0 0}
 #sim-root .controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.5rem 1.5rem;margin:.5rem 0}
 #sim-root label{display:flex;flex-direction:column;flex:1 1 11rem;min-width:0;font-size:var(--fs-ui)}
