@@ -8,6 +8,13 @@ from figlib import Fig, Axes, INK, MUTED, WHITE, HEAT, HEAT_LIGHT, COPPER, METAL
 _spec = importlib.util.spec_from_file_location("fy63_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
 
+def nobg(svg):
+    """The figure without the wall or paper painted behind it: the slide's own colour shows (teacher B 825)."""
+    svg, k = re.subn(r'<rect x="0" y="(?:0|-\d+)" width="(?:600|1200)" height="(?:[2-9]\d\d|1[5-9]\d|\d{4})"[^>]*/>', "", svg)
+    assert k, "no background found"
+    return svg
+
+
 
 def crop(svg, x, y, w, h):
     return re.sub(r'viewBox="[^"]*"', f'viewBox="{x} {y} {w} {h}"', svg, count=1)
@@ -132,3 +139,6 @@ def res_circuit():
 
 FIGURES = {"measure": measure, "wire-l": wire_l, "res-circuit": res_circuit, "title": title, "two-wires": two_wires, "series": series, "rho": rho, "lengths": lengths,
            "opt-double": opt_double, "opt-less": opt_less, "opt-more": opt_more, "opt-same": opt_same}
+
+_title = FIGURES["title"]
+FIGURES["title"] = lambda: nobg(_title())

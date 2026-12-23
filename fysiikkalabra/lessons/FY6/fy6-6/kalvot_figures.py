@@ -9,6 +9,13 @@ _spec = importlib.util.spec_from_file_location("fy66_page_figures", pathlib.Path
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
 CUR = page.CUR
 
+def nobg(svg):
+    """The figure without the wall or paper painted behind it: the slide's own colour shows (teacher B 825)."""
+    svg, k = re.subn(r'<rect x="0" y="(?:0|-\d+)" width="(?:600|1200)" height="(?:[2-9]\d\d|1[5-9]\d|\d{4})"[^>]*/>', "", svg)
+    assert k, "no background found"
+    return svg
+
+
 
 def crop(svg, x, y, w, h):
     return re.sub(r'viewBox="[^"]*"', f'viewBox="{x} {y} {w} {h}"', svg, count=1)
@@ -177,3 +184,6 @@ def cord():
 
 FIGURES = {"title": title, "opt-4": opt_4, "opt-8": opt_8, "opt-same": opt_same, "series": series, "series-u": series_u,
            "parallel": parallel, "heater": heater, "heater-i": heater_i, "triple": triple, "cord": cord}
+
+_title = FIGURES["title"]
+FIGURES["title"] = lambda: nobg(_title())

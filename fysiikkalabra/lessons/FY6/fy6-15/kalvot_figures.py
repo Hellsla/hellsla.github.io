@@ -8,6 +8,13 @@ from figlib import Fig, INK, MUTED, WHITE, RULE_LIGHT, SAND, SAND_LIGHT, SAND_DA
 _spec = importlib.util.spec_from_file_location("fy615_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 P = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(P)
 
+def nobg(svg):
+    """The figure without the wall or paper painted behind it: the slide's own colour shows (teacher B 825)."""
+    svg, k = re.subn(r'<rect x="0" y="(?:0|-\d+)" width="(?:600|1200)" height="(?:[2-9]\d\d|1[5-9]\d|\d{4})"[^>]*/>', "", svg)
+    assert k, "no background found"
+    return svg
+
+
 
 def title():
     """The page's opening illustration cut to the group panel, the kettle and the coffee maker."""
@@ -106,3 +113,7 @@ def bird():
 
 
 FIGURES = {"title": title, "limits": limits, "cord": cord, "esim": esim, "ratk": ratk, "boom": boom, "bird": bird}
+
+_title = FIGURES["title"]
+FIGURES["title"] = lambda: nobg(_title())
+FIGURES["hero"] = lambda: nobg(P.hero())
