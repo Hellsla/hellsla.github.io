@@ -75,8 +75,8 @@ def circuit():
     f = Fig("fy9ko-s9-kaavio", 320, "Kytkentäkaavio mittauksesta. Suorakulmion muotoisessa silmukassa on vasemmalla pystyssä paristo, plusnapa ylhäällä, "
             "yläreunassa ampeerimittari eli ympyrä, jossa on A, ja oikeassa reunassa muuttuva vastus eli suorakulmio, jonka läpi on piirretty vino nuoli. "
             "Volttimittari eli ympyrä, jossa on V, on omalla johdollaan muuttuvan vastuksen rinnalla: sen johdot liittyvät pisteissä ampeerimittarin "
-            "oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis pariston ja muuttuvan vastuksen välissä sarjassa, "
-            "eikä se ole volttimittarin ja pariston välissä.")
+            "oikealla puolella olevaan yläreunan johtoon ja alareunan johtoon. Ampeerimittari on siis sarjassa pariston ja "
+            "volttimittarin liitoskohdan välissä.")
     L, R, T, B, XA, XV = 160, 470, 80, 270, 260, 380
     _wire(f, [(L, T), (R, T), (R, B), (L, B), (L, T)])
     _wire(f, [(XV, T), (XV, B)])

@@ -431,7 +431,7 @@
       ],
       "min": 1,
       "review": [
-        "fy2-2"
+        "fy2-3"
       ],
       "nimi": "Kilowatt-hours to megajoules",
       "kysymys": "An electricity meter shows that an appliance has used $2.5\\,\\text{kWh}$ of electricity. Convert the energy to megajoules.",
@@ -759,7 +759,7 @@
       "mistakes": [
         {
           "value": 0.03,
-          "feedback": "Here the time $15$ was not converted to seconds and the power to watts. Use $E = Pt$ in units of $\\text{W}$ and $\\text{s}$."
+          "feedback": "Here the time $15\\,\\text{min}$ was not converted to seconds. Use $E = Pt$ in units of $\\text{W}$ and $\\text{s}$."
         },
         {
           "value": 0.5,
@@ -787,7 +787,7 @@
       ],
       "min": 2,
       "review": [
-        "fy2-2",
+        "fy2-3",
         "fy6-7"
       ],
       "nimi": "Daily energy use of a fridge",
