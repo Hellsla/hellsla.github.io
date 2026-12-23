@@ -154,7 +154,7 @@ Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$. Til
 ## fy6-15-L2-07
 **Annettu:** sulake $16\,\text{A}$, kosketusjännite $U = 230\,\text{V}$, virtatien resistanssi $R = 2{,}00\,\text{k}\Omega$
 **Kysytty:** a) virhe opiskelijan väitteessä ja laite, joka katkaisee pienen virran; b) kehon läpi kulkeva virta $I$ milliampeereina
-**Periaate:** Sulake suojaa johtoa ylikuumenemiselta, ja sen nimellisvirta on kymmeniä ampeereja. Ihmisen läpi kulkeva virta on kymmeniä tai satoja milliampeereja eli satoja kertoja pienempi. Sulake ei huomaa sitä lainkaan. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta. Kehon läpi kulkeva virta saadaan Ohmin laista.
+**Periaate:** Sulake suojaa johtoa ylikuumenemiselta, ja sen nimellisvirta on kymmenen ampeerin suuruusluokkaa. Ihmisen läpi kulkeva virta on kymmeniä tai satoja milliampeereja eli satoja kertoja pienempi. Sulake ei huomaa sitä lainkaan. Ihmisen kautta kulkevan pienen virran katkaisee vikavirtasuoja, joka laukeaa noin $30\,\text{mA}$:n vikavirrasta. Kehon läpi kulkeva virta saadaan Ohmin laista.
 **Kaava:** $U = RI$, josta $I = \dfrac{U}{R}$
 **Muunnokset:** $R = 2{,}00\,\text{k}\Omega = 2{,}00 \cdot 1000\,\Omega = 2000\,\Omega$; $1\,\text{A} = 1000\,\text{mA}$.
 **Sijoitus:** $I = \dfrac{230\,\text{V}}{2000\,\Omega} = 0{,}115\,\text{A} = 115\,\text{mA}$
@@ -233,7 +233,7 @@ Kauempana käyrä loivenee: kohtien $4{,}0\,\text{m}$ ja $6{,}0\,\text{m}$ väli
 ## fy6-15-L3-04
 **Annettu:** johtimien resistanssi $R = 0{,}40\,\Omega$; taulukosta virrat $I = 4{,}0$; $8{,}0$; $12{,}0$; $16{,}0\,\text{A}$ ja lämpötilan nousut $\Delta T = 2{,}1$; $7{,}6$; $17{,}2$; $30{,}4\,\text{K}$; eristeen raja $\Delta T_\text{max} = 50\,\text{K}$
 **Kysytty:** a) kulmakerroin $k$ yksikössä $\text{K/W}$; b) virta $I_\text{max}$, jolla lämpötilan nousu on $50\,\text{K}$, ampeereina; c) riittävätkö $16\,\text{A}$:n ja $25\,\text{A}$:n sulakkeet
-**Periaate:** Johtimen resistanssissa syntyy lämpöteho $P = RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*). Kun lämpötila on pysähtynyt, johto luovuttaa ympäristöön saman tehon, joka siinä syntyy. Mittaus näyttää, että lämpötilan nousu kasvaa tehon mukana.
+**Periaate:** Johtimen resistanssissa syntyy lämpöteho $P = RI^2$ (luku *Sähköteho ja vastuksen lämpeneminen*). Kun lämpötila ei enää muutu, johto luovuttaa ympäristöön saman tehon, joka siinä syntyy. Mittaus näyttää, että lämpötilan nousu kasvaa tehon mukana.
 
 Jos pisteet $(P, \Delta T)$ ovat suoralla, joka kulkee origon kautta, niin $\Delta T = kP$. Silloin lämpötilan nousu on suoraan verrannollinen tehoon. Kun tehoa ei synny, johto on ympäristön lämpötilassa, joten suora kulkee origon kautta.
 **Kuvaajan lukeminen:** Pisteet $(P, \Delta T)$ ovat $(6{,}4\,\text{W};\ 2{,}1\,\text{K})$, $(25{,}6\,\text{W};\ 7{,}6\,\text{K})$, $(57{,}6\,\text{W};\ 17{,}2\,\text{K})$ ja $(102{,}4\,\text{W};\ 30{,}4\,\text{K})$. Ne ovat lähes suoralla, joka kulkee origon kautta. Suhteet $\Delta T : P$ ovat $0{,}33$; $0{,}30$; $0{,}30$ ja $0{,}30\,\text{K/W}$. Ensimmäinen poikkeaa vähän, koska pientä lämpötilan nousua on vaikeampi lukea tarkasti. Kulmakerroin luetaan sovitetulta suoralta, esimerkiksi pisteestä $(100\,\text{W};\ 29{,}7\,\text{K})$: $k = 29{,}7\,\text{K} : 100\,\text{W} \approx 0{,}30\,\text{K/W}$. Laskimen sovitus antaa $0{,}2974\,\text{K/W}$.

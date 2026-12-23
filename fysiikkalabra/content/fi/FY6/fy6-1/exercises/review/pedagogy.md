@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e090e884f74da0f7
+CONTENT-HASH: e366c81611beda71
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- content/fi/FY6/fy6-1/exercises/exercises.json:196 (fy6-1-L2-01) — the minutes hint mentions "teho watteina" in a charge task — "Aika näyttää olevan minuutteina. Ampeeri on coulombia sekunnissa: missä yksikössä ajan pitää olla?"
+- solutions.md:128 and :134 — ”liikkuvat hitaasti lähes samanaikaisesti” reads awkwardly — ”elektronit alkavat liikkua lähes samanaikaisesti kaikkialla piirissä, vaikka ne etenevät hitaasti”.
 
 ## Checked
-- Commit 91f30cc2 only: 9 hints in 4 tasks; other packet differences belong to the base pull request and were not reviewed.
-- Each hint value traces to a plausible student slip that the hint addresses.
-- No hint states the answer; each points to a quantity, unit, step or relation to check.
-- No hint value is close to the accepted answer or collides with a different hint.
-- Finnish is understandable for upper secondary students.
-- Graph hints (L2-04: 24; L2-08: 200, 80, 35) match the figure values in solutions.md.
+- ”Lähes samanaikaisesti” is more accurate than ”yhtä aikaa” and agrees with the brief's Yleinen virhekäsitys.
+- The intermediate value 5,21·10^4 s now carries three figures; the answer of about 14 h is unchanged.
+- Task levels, counts and figures untouched.

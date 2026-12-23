@@ -5,7 +5,7 @@
   "goals": [
     "LOPS FY6: batteries and the charging circuit of a battery",
     "LOPS FY6: electric power and Joule's law",
-    "LOPS FY6: electrical safety: fuse, enclosure rating (IP rating) and dielectric strength",
+    "LOPS FY6: electrical safety: fuse, protection class and dielectric strength",
     "Clarification: an applied chapter, not a review: the ideas of the module are combined in a new, everyday situation"
   ],
   "prerequisites": [

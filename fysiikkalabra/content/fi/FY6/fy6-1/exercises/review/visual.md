@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e090e884f74da0f7
+CONTENT-HASH: e366c81611beda71
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-1-1.png (390 px): all 9 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta, opened and captured at 390 px from the current preview: the "lähes samanaikaisesti" principle text, the drift-time substitution (5,21 · 10^4 s) and the "Jos sait" order-of-magnitude feedback.
+- Calculation rows align and wrap without clipping; LaTeX renders; Finnish fluent.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

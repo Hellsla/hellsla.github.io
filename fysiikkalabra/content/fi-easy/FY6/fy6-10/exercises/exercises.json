@@ -296,7 +296,7 @@
     {
       "id": "fy6-10-L2-08",
       "level": 2,
-      "text": "Kaksi pientä varattua palloa A ja B on eristetangoissa. Pallon A varaus on $+q$ ja pallon B varaus $+2q$. Kun pallojen keskipisteiden etäisyys on $r$, palloon B kohdistuvan sähköisen voiman suuruus on $F$. Voima kohdistuu eli osuu palloon B.\n\nPallon A varaus kasvatetaan arvoon $+2q$, ja pallot siirretään etäisyydelle $3r$. Pallon B varaus ei muutu.\n\nMiten palloon B kohdistuvan sähköisen voiman suuruus muuttuu?",
+      "text": "Kaksi pientä varattua palloa A ja B on eristetangoissa. Pallon A varaus on $+q$ ja pallon B varaus $+2q$. Kun pallojen keskipisteiden etäisyys on $r$, palloon B kohdistuvan sähköisen voiman suuruus on $F$.\n\nPallon A varaus kasvatetaan arvoon $+2q$, ja pallot siirretään etäisyydelle $3r$. Pallon B varaus ei muutu.\n\nMiten palloon B kohdistuvan sähköisen voiman suuruus muuttuu?",
       "kind": [
         "concept",
         "reasoning"

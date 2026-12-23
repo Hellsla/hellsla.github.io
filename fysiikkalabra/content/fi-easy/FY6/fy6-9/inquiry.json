@@ -60,7 +60,7 @@
       "choices": [
         {
           "text": "Virta pysyy $2{,}2\\,\\text{A}$:ssa, kunnes kenno on täynnä, koska laturin jännite ei muutu.",
-          "feedback": "Mallin arvot näyttävät, että näin ei käy: puolen tunnin kuluttua virta on noin $1{,}5\\,\\text{A}$ ja tunnin kuluttua noin $1{,}0\\,\\text{A}$. Virran ei päätä pelkkä laturin jännite. Virran päättää laturin jännitteen ja kennon lähdejännitteen erotus. Lähdejännite kasvaa, kun kenno latautuu."
+          "feedback": "Mallin arvot näyttävät, että näin ei käy: puolen tunnin kuluttua virta on noin $1{,}5\\,\\text{A}$ ja tunnin kuluttua noin $1{,}0\\,\\text{A}$. Pelkkä laturin jännite ei määrää virtaa. Virran määrää laturin jännitteen ja kennon lähdejännitteen erotus. Lähdejännite kasvaa, kun kenno latautuu."
         },
         {
           "text": "Virta kasvaa, koska täyttyvä kenno ottaa vastaan yhä enemmän varausta ja vetää virtaa.",

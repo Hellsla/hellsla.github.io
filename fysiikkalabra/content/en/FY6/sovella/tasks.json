@@ -551,7 +551,7 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "The capacitor of the flash unit has been charged to $300\\,\\text{V}$, and no flash has been fired yet. A repairer removes the battery from the flash unit and opens the unit right after that. Evaluate whether the unit can be opened safely right after the battery is removed, and justify your answer. Estimate by calculation the size of the current through the body in an imagined contact situation in which the resistance of a human body is about $1.0\\,\\text{k}\\Omega$. Why do the safe servicing of the device and making sure that the capacitor is de-energised belong to a professional trained for the task?",
+          "text": "The capacitor of the flash unit has been charged to $300\\,\\text{V}$, and no flash has been fired yet. A repairer removes the battery from the flash unit and opens the unit right after that. Evaluate whether the unit can be opened safely right after the battery is removed, and justify your answer. Estimate by calculation the size of the current through the body in an imagined contact situation in which the resistance of a human body is about $1.0\\,\\text{k}\\Omega$. Why should safe servicing of the device, including checking that the capacitor is de-energised, be left to a professional trained for the task?",
           "criteria": [
             {
               "text": "I wrote that the capacitor keeps its charge and energy (about $15\\,\\text{J}$, $300\\,\\text{V}$) even when the battery is removed.",

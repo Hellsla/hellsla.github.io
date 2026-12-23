@@ -6,7 +6,7 @@
 **Muunnokset:** Ei tarvita, koska kaikki virrat ovat ampeereina.
 **Sijoitus:** $I = 2{,}4\,\text{A} + 0{,}6\,\text{A} - 1{,}8\,\text{A} = 1{,}2\,\text{A}$
 **Vastaus:** $1{,}2\,\text{A}$. Vastaus on annettu yhden desimaalin tarkkuudella kuten annetut virrat.
-**Järkevyys:** Pisteeseen tulee yhteensä $3{,}0\,\text{A}$. Lähtevät virrat $1{,}8\,\text{A}$ ja $1{,}2\,\text{A}$ ovat yhteensä saman $3{,}0\,\text{A}$. Virta on positiivinen, joten se todella lähtee pisteestä.
+**Järkevyys:** Pisteeseen tulee yhteensä $3{,}0\,\text{A}$. Lähtevät virrat $1{,}8\,\text{A}$ ja $1{,}2\,\text{A}$ ovat yhteensä samat $3{,}0\,\text{A}$. Virta on positiivinen, joten se todella lähtee pisteestä.
 
 ## fy6-5-L1-02
 **Annettu:** lähteen jännite $U = 12{,}0\,\text{V}$, ensimmäisen vastuksen jännite $U_1 = 4{,}5\,\text{V}$

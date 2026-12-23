@@ -114,7 +114,7 @@ The line has been extended as a dashed line to the vertical axis so that the poi
 
 According to the loop rule the source voltage is divided between the internal resistance and the resistor: $E - R_\text{int} I - R I = 0$.
 
-Of the electric power, heat is produced both in the resistor and inside the battery, and the whole power of the battery is the sum of these, $E I$.
+Electric power is transferred as heat both in the resistor and inside the battery, and the whole power of the battery is the sum of these, $E I$.
 **Formula:** $$\begin{aligned} E - R_\text{int} I - R I &= 0 \\ I &= \dfrac{E}{R + R_\text{int}} \\ P &= UI \\ &= R I \cdot I \\ &= R I^2 \\ P_\text{int} &= R_\text{int} I^2 \\ \dfrac{P_\text{int}}{P + P_\text{int}} &= \dfrac{R_\text{int} I^2}{R I^2 + R_\text{int} I^2} \\ &= \dfrac{R_\text{int}}{R + R_\text{int}} \end{aligned}$$
 **Conversions:** Not needed, all quantities are in base units.
 **Substitution:** $I = \dfrac{4.60\,\text{V}}{8.0\,\Omega + 1.2\,\Omega} = \dfrac{4.60\,\text{V}}{9.2\,\Omega} = 0.50\,\text{A}$, $P = 8.0\,\Omega \cdot (0.50\,\text{A})^2 = 2.0\,\text{W}$ and $P_\text{int} = 1.2\,\Omega \cdot (0.50\,\text{A})^2 = 0.30\,\text{W}$. The fraction is $\dfrac{0.30\,\text{W}}{2.0\,\text{W} + 0.30\,\text{W}} = 0.13$.
@@ -202,19 +202,18 @@ The sum $$\begin{aligned} &16.7\,\text{W} + 8.3\,\text{W} + 5.0\,\text{W} \\ &= 
 **Substitution:** $R_\text{C} = \dfrac{(12\,\text{V})^2}{36\,\text{W}} = 4.0\,\Omega$ and $\dfrac{1}{R_\text{par}} = \dfrac{1}{6.0\,\Omega} + \dfrac{1}{12\,\Omega} + \dfrac{1}{4.0\,\Omega} = \dfrac{2 + 1 + 3}{12\,\Omega} = \dfrac{1}{2.0\,\Omega}$, so $R_\text{par} = 2.0\,\Omega$. The current is $I = \dfrac{12.0\,\text{V}}{0.80\,\Omega + 2.0\,\Omega} = \dfrac{12.0\,\text{V}}{2.8\,\Omega} = 4.3\,\text{A}$.
 **Answer:** $I \approx 4.3\,\text{A}$.
 
-The current exceeds both the rated current of the fuse, $3.15\,\text{A}$, and the permitted current of the cable, $4.0\,\text{A}$, so the third lamp should not be connected. Such a small excess does not necessarily blow the fuse for a long time (the operating time depends on the type of the fuse).
+The current exceeds both the rated current of the fuse, $3.15\,\text{A}$, and the permitted current of the cable, $4.0\,\text{A}$, so the third lamp should not be connected. Such a small excess does not necessarily blow the fuse for a long time (the operating time depends on the type of the fuse). The current is only about $1.4$ times the rated current of the fuse, so the fuse does not necessarily protect the cable at once.
 
 The voltage of the lamps is $R_\text{par} I = 2.0\,\Omega \cdot 4.3\,\text{A} \approx 8.6\,\text{V}$, so they shine dimmer than before.
 
 The fuse is chosen to protect the weakest part of the circuit, the cable: its rated current is lower than the permitted current of the cable, so that the cable does not warm up dangerously before the circuit is broken.
-**Reasonableness:** The third lamp reduces the resistance of the parallel connection from $4.0\,\Omega$ to $2.0\,\Omega$, so the current must increase from $2.5\,\text{A}$. Without a fuse, $0.80\,\Omega \cdot (4.3\,\text{A})^2 \approx 15\,\text{W}$ would be transferred to the cable as heat, almost three times the earlier $5.0\,\text{W}$.
+**Reasonableness:** The third lamp reduces the resistance of the parallel connection from $4.0\,\Omega$ to $2.0\,\Omega$, so the current must increase from $2.5\,\text{A}$. As long as the fuse has not blown, $0.80\,\Omega \cdot (4.3\,\text{A})^2 \approx 15\,\text{W}$ is transferred to the cable as heat, almost three times the earlier $5.0\,\text{W}$.
 
 The resistances of the lamps were calculated from the rated values, so the result is an estimate.
 
 ### Hyväksytään myös
 - Part a may be calculated from the rated currents of the lamps $I = \tfrac{P}{U}$ and the resistances $R = \tfrac{U}{I}$, as long as the results are the same: $2.0\,\text{A}$ and $1.0\,\text{A}$, $6.0\,\Omega$ and $12\,\Omega$. This earns the ticks *I treated the cable…* (a) and *I substituted the values…* (a).
 - In part b the voltage of the lamp may also be calculated directly as $U_\text{L} = R_\text{par} I = 4.0\,\Omega \cdot 2.5\,\text{A}$. This earns the ticks *I wrote the starting…* (b) and *I substituted the values…* (b).
-- In part d the voltage of the lamps ($8.6\,\text{V}$) may also be calculated and it may be stated that the lamps shine dimmer than before. This earns the tick *I calculated the new…* (d).
 
 ### Yleisiä virheitä
 - The resistances of the lamps are calculated with the formula $R = \tfrac{P}{U}$ or $R = \tfrac{U}{P}$.

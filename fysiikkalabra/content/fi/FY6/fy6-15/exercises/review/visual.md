@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 16dd6a6abe39b062
+CONTENT-HASH: 5b1b42c72a396f14
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-15-1.png (390 px): all 7 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta, opened and captured at 390 px from the current preview: the mains-voltage principle texts, the fuse-rating principle, the slope reading from the fitted line, the substitution, answer and part c.
+- Coordinate pairs, aligned rows and units render and wrap without clipping; Finnish fluent.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Sähköteho tuodaan kotiin. Energia on teho kertaa aika, ja se lasketaan kilowattitunteina. Lasketaan laitteen virta verkkojännitteellä ja sähkölasku mittarin lukemista. Säästökeinoja verrataan energian eikä tehon mukaan.",
   "learn": [
-    "laskemaan, kuinka paljon sähköenergiaa laite käyttää. Laskeminen onnistuu laitteen tehosta ja käyttöajasta kilowattitunteina ja jouleina.",
+    "laskemaan, kuinka paljon sähköenergiaa laite käyttää. Lasket sen laitteen tehosta ja käyttöajasta kilowattitunteina ja jouleina.",
     "laskemaan sähkölaskun mittarin lukemista, kilowattitunnin hinnasta ja perusmaksuista.",
     "vertailemaan säästökeinoja ja selittämään, miksi kulutuksen ratkaisee energia eikä teho."
   ],

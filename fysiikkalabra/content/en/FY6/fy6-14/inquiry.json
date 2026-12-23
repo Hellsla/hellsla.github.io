@@ -184,7 +184,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: forward direction and reverse direction",
-      "intro": "The voltage of the source is $5.0\\,\\text{V}$, the series resistor $330\\,\\Omega$, and the component is a red LED. Change only the direction of the connection and record the current, the voltage of the LED and the voltage of the resistor in both directions. In which direction does the whole voltage of the source appear across the LED?",
+      "intro": "The voltage of the source is $5.0\\,\\text{V}$, the series resistor $330\\,\\Omega$, and the component is a red LED. Change only the direction of the connection and record the current, the voltage of the LED and the voltage of the resistor in both directions. Where is the voltage of the source in the reverse direction?",
       "initial": {
         "piiri": "led",
         "U": 5,
