@@ -148,7 +148,13 @@
       "figure": "fy4-12/kaksi-karrya",
       "answer": 3.75,
       "unit": "s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5, "feedback": "Check what the distance between the carts is at this moment: read the position of both carts from the graph."},
+        {"value": 6.25, "feedback": "At this moment the distance is right, but the carts have already passed each other. The question asks for the first moment."},
+        {"value": 7.5, "feedback": "The carts move in different directions. Use signs to take the directions of the velocities into account."},
+        {"value": 1.25, "feedback": "The carts do not start from the same place. Include the initial distance."}
+      ]
     },
     {
       "id": "fy4-12-L2-05",

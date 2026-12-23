@@ -363,7 +363,13 @@
       "answer": 1.0,
       "unit": "m",
       "tolerance": 0.04,
-      "figure": "fy4-7/pallo-ek"
+      "figure": "fy4-7/pallo-ek",
+      "mistakes": [
+        {"value": 1.835, "feedback": "This is the height at which the ball stops. At the point asked about, the ball still has kinetic energy."},
+        {"value": 0.8155, "feedback": "You used only one of the speeds. Compare the energy at two points: at the start and at the point asked about."},
+        {"value": 0.2039, "feedback": "You used the difference of the speeds. Kinetic energy depends on speed squared, so subtract the energies, not the speeds."},
+        {"value": 0.5097, "feedback": "Potential energy also involves the mass. You can get it from a point on the graph."}
+      ]
     },
     {
       "id": "fy4-8-L2-09",
@@ -376,7 +382,12 @@
       "answer": 2.5,
       "unit": "N",
       "tolerance": 0.05,
-      "figure": "fy4-8/palkit-asteikko"
+      "figure": "fy4-8/palkit-asteikko",
+      "mistakes": [
+        {"value": 6.667, "feedback": "Part of the initial energy is still there as kinetic energy at the end. The work done by friction equals only the mechanical energy that is lost."},
+        {"value": 4.167, "feedback": "Compare the mechanical energy at the start and at the end. The work done by friction is the difference."},
+        {"value": 15, "feedback": "This is the energy taken by friction. The question asks for the friction force: how are work, force and distance related?"}
+      ]
     },
     {
       "id": "fy4-8-L2-10",

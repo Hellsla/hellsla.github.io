@@ -312,7 +312,13 @@
       "unit": "N",
       "tolerance": 0.04,
       "figure": "fy4-13/karry-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.95, "feedback": "Tämä on kiihtyvyys. Kysyttiin jännitysvoimaa: käytä kärryn liikeyhtälöä."},
+        {"value": 7.848, "feedback": "Laskit kärryn painon. Vaakasuunnassa kärryyn vaikuttaa vain langan voima."},
+        {"value": 3.12, "feedback": "Käytit nopeutta kiihtyvyyden paikalla. Kiihtyvyys on kuvaajan kulmakerroin."},
+        {"value": 2.438, "feedback": "Jaoit kiihtyvyyden massalla. Kirjoita Newtonin toinen laki kärrylle ennen sijoitusta."}
+      ]
     }
   ],
   "level3": [
@@ -436,7 +442,11 @@
       "unit": "kg",
       "tolerance": 0.04,
       "figure": "fy4-13/karry-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.509, "feedback": "Tarkista, onko tuloksessasi mukana myös punnuksen massa. Kysytään pelkän kärryn massaa. Kirjoita kärrylle ja punnukselle omat liikeyhtälöt."},
+        {"value": 1.809, "feedback": "Tarkista punnuksen liikeyhtälön merkit. Kumpi voima on suurempi, kun punnus kiihtyy alaspäin?"}
+      ]
     }
   ]
 }

@@ -300,7 +300,12 @@
       "answer": 8.0,
       "unit": "J",
       "tolerance": 0.05,
-      "figure": "fy4-7/pallo-ek"
+      "figure": "fy4-7/pallo-ek",
+      "mistakes": [
+        {"value": 9, "feedback": "This is the kinetic energy at one speed. The question asks for the change: what still has to be subtracted?"},
+        {"value": 4, "feedback": "The change in speed does not give the change in energy directly, because kinetic energy depends on speed squared. Read the energy separately at the initial and final speeds and subtract."},
+        {"value": 10, "feedback": "You added the energies. A change is the final value minus the initial value."}
+      ]
     },
     {
       "id": "fy4-7-L2-09",
@@ -313,7 +318,11 @@
       "answer": 2.0,
       "unit": "kg",
       "tolerance": 0.05,
-      "figure": "fy4-7/ep-kuvaaja"
+      "figure": "fy4-7/ep-kuvaaja",
+      "mistakes": [
+        {"value": 19.5, "feedback": "You calculated the slope of the graph. That is the weight of the object, not its mass. What is still missing?"},
+        {"value": 3.976, "feedback": "You divided the energy only by g. Potential energy also depends on the height."}
+      ]
     },
     {
       "id": "fy4-7-L2-10",

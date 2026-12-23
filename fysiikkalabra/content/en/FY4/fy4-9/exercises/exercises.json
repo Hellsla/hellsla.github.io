@@ -303,7 +303,12 @@
    "figure": "fy4-9/tarkistus-kolmio",
    "answer": 450.0,
    "unit": "N",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 900, "feedback": "This is the maximum force. The force keeps changing, so the average force comes from the impulse."},
+    {"value": 5.4, "feedback": "This is the impulse. The question asks for the average force: divide the impulse by the contact time."},
+    {"value": 5400, "feedback": "This is the area under the graph, not a force. Divide the area by the time and check which unit the time is in."}
+   ]
   },
   {
    "id": "fy4-9-L2-09",
@@ -378,7 +383,14 @@
    "figure": "fy4-9/ex-potku",
    "answer": 3.0,
    "unit": "m/s",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 2, "feedback": "The impulse gives the change in velocity. The sled was already moving before the push."},
+    {"value": 3.5, "feedback": "You treated the area as a rectangle. The force rises and falls at the start and end, so part of that rectangle is not under the graph."},
+    {"value": 2.25, "feedback": "Your impulse is half of the maximum force times the whole time. That works only for a triangular graph. Here the force stays constant for a while. What shape is the area?"},
+    {"value": 2.5, "feedback": "Check two things. The impulse is the whole area under the graph, including under the rising and falling parts. Also, the sled was already moving before the push."},
+    {"value": 48, "feedback": "This is the impulse. The question asks for a speed: how does the impulse change the momentum?"}
+   ]
   },
   {
    "id": "fy4-9-L3-02",

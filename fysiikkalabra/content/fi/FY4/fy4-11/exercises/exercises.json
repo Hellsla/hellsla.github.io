@@ -299,7 +299,13 @@
    "figure": "fy4-11/ex-tv-jarrutus",
    "answer": 45.0,
    "unit": "m",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+    {"value": 25, "feedback": "Laskit vain jarrutusmatkan. Auto kulkee matkaa jo ennen jarrutusta."},
+    {"value": 20, "feedback": "Laskit vain reaktiomatkan. Myös jarrutuksen aikana auto liikkuu."},
+    {"value": 70, "feedback": "Kerroit alkunopeuden koko ajalla. Jarrutuksen aikana nopeus pienenee."},
+    {"value": 35, "feedback": "Laskit niin kuin nopeus pienenisi tasaisesti koko ajan. Kuvaajan alussa nopeus on vakio. Jaa alue kahteen osaan."}
+   ]
   },
   {
    "id": "fy4-11-L2-10",
@@ -440,7 +446,14 @@
    "figure": "fy4-11/ex-tv-tyyny",
    "answer": 10.5,
    "unit": "kN",
-   "tolerance": 0.05
+   "tolerance": 0.05,
+   "mistakes": [
+    {"value": 17.5, "feedback": "Tämä on voima yhdessä kokeessa. Kysyttiin, kuinka paljon suurempi voima on A:ssa kuin B:ssä."},
+    {"value": 7, "feedback": "Tämä on voima yhdessä kokeessa. Laske myös toisen kokeen voima ja vertaa."},
+    {"value": 24.5, "feedback": "Laskit voimat yhteen. Kysyttiin niiden erotusta."},
+    {"value": 11.67, "feedback": "Vähensit ensin pysähtymisajat. Laske kummankin kokeen voima erikseen ja vähennä vasta voimat."},
+    {"value": 10500, "feedback": "Vastaus pyydettiin kilonewtoneina. Tarkista yksikkö."}
+   ]
   }
  ]
 }

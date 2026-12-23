@@ -190,7 +190,12 @@
       "unit": "kg/m³",
       "tolerance": 0.03,
       "fbd": "equations",
-      "figure": "fy4-17/ex-nosto-points"
+      "figure": "fy4-17/ex-nosto-points",
+      "mistakes": [
+        {"value": 1333, "feedback": "You divided the weight by the scale reading. The buoyant force is the difference between the weight and the reading."},
+        {"value": 250, "feedback": "The ratio is the wrong way round. Compare the densities: an object that sinks is denser than water."},
+        {"value": 3000, "feedback": "You used the reading in water in place of the weight. Read the weight when the object is in air."}
+      ]
     },
     {
       "id": "fy4-17-L2-05",
