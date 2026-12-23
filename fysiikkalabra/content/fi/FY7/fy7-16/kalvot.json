@@ -8,7 +8,7 @@
 
     {"type": "ennusta", "id": "ennuste", "title": "Puhelin nostetaan irti laturista. Paljonko jännitteestä jää?", "box": "Ennusta",
      "left": [
-       {"p": "Etäisyys kasvaa: $3\\,\\text{mm} \\to 20\\,\\text{mm}$. Lähetinkäämin virta pysyy samana.", "f": false},
+       {"p": "Etäisyys kasvaa: $3\\,\\text{mm} \\to 20\\,\\text{mm}$. Lähetinkäämin virta pysyy samana. Käämien säde on $20\\,\\text{mm}$.", "f": false},
        {"options": [{"fig": "kalvo/share-all"}, {"fig": "kalvo/share-half"}, {"fig": "kalvo/share-fifth", "right": true}, {"fig": "kalvo/share-none"}], "f": false},
        {"p": "**C:** mallin mukaan ${n:sim-e0-20-3:3}\\,\\text{V} \\to {n:sim-e0-20-20:3}\\,\\text{V}$."}
      ],
@@ -42,14 +42,14 @@
        {"math": "e = -N \\frac{\\Delta\\Phi}{\\Delta t}"},
        {"p": "Sinimuotoisen vuon huippuarvo on $\\Phi_0$. Kuten generaattorissa:"},
        {"math": "e_0 = N \\cdot 2\\pi f \\cdot \\Phi_0", "main": true, "f": "k"},
-       {"symbols": [["$e_0$", "huippujännite ($\\text{V}$)"], ["$N$", "kierroksia"], ["$f$", "taajuus ($\\text{Hz}$)"], ["$\\Phi_0$", "vuon huippu ($\\text{Wb}$)"]], "f": "k"}
+       {"symbols": [["$e_0$", "huippujännite ($\\text{V}$)"], ["$N$", "kierroksia"], ["$f$", "taajuus ($\\text{Hz}$)"], ["$\\Phi_0$", "yhden kierroksen läpi ($\\text{Wb}$)"]], "f": "k"}
      ],
      "right": [{"fig": "kalvo/sine", "f": false}],
      "notes": "Suuri taajuus tekee muutoksesta nopean, joten pienikin vuo riittää. Kuvassa $|e|$ on suurin, kun $\\Phi$ kulkee nollan kautta."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Puhelin laturilla ja vähän sivussa", "box": "Esimerkki 1", "pen": false, "cols": "c64",
      "left": [
-       {"p": "Vastaanotinkäämissä on $14$ kierrosta, ja laturin taajuus on $120\\,\\text{kHz}$.", "f": false},
+       {"p": "Vastaanotinkäämissä on $14$ kierrosta, ja laturin taajuus on $120\\,\\text{kHz}$. Vuo vaihtelee sinimuotoisesti.", "f": false},
        {"p": "**a)** Yhden kierroksen läpi kulkevan vuon huippuarvo on $0{,}55\\,\\mu\\text{Wb}$. Mikä on jännitteen huippuarvo?", "f": false},
        {"p": "**b)** Puhelin siirtyy sivuun, ja vuon huippuarvo on enää $0{,}20\\,\\mu\\text{Wb}$. Mikä on huippuarvo nyt?", "f": false}
      ],
@@ -73,7 +73,8 @@
      "right": [
        {"p": "Vaihtuva kenttä kulkee lasin läpi ja synnyttää pohjaan **pyörrevirtoja**."},
        {"p": "Pohjan resistanssissa sähköenergia muuttuu pohjan sisäenergiaksi."},
-       {"p": "**Lasi ei johda sähköä:** se lämpenee vain kuumasta kattilasta."}
+       {"p": "**Lasi ei johda sähköä:** se lämpenee vain kuumasta kattilasta."},
+       {"p": "Kuvan hetkellä kelan virta kasvaa.", "f": false}
      ],
      "notes": "Kuvan hetkellä kelan virta kasvaa, joten pyörrevirta kiertää vastakkaiseen suuntaan (Lenzin laki). Vaihtovirralla suunnat vaihtuvat koko ajan. Piste: virta ulos paperista, risti: sisään."},
 
@@ -119,7 +120,7 @@
 
     {"type": "esimerkki", "id": "esim2", "title": "Kuinka paljon valoa pääsee perille?", "box": "Esimerkki 2", "pen": false, "cols": "c64",
      "left": [
-       {"p": "Kuituyhteyden pituus on $65\\,\\text{km}$ ja vaimennuskerroin $0{,}22\\,\\text{dB/km}$. Lähetin syöttää kuituun tehon $3{,}0\\,\\text{mW}$.", "f": false},
+       {"p": "Kuituyhteyden pituus on $65\\,\\text{km}$ ja vaimennuskerroin $0{,}22\\,\\text{dB/km}$. Lähetin syöttää kuituun tehon $3{,}0\\,\\text{mW}$. Liitosten vaimennusta ei oteta huomioon.", "f": false},
        {"p": "**a)** Kuinka suuri on yhteyden vaimennus?", "f": false},
        {"p": "**b)** Kuinka suuri teho saapuu vastaanottimeen?", "f": false}
      ],

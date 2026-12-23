@@ -51,8 +51,11 @@ def title():
     f.rect(50, 372, 200, 32, IRON, INK, 3, 8)
     for x in (85, 215):
         f.circle(x, 411, 7, COPPER, INK, 1.5); f.circle(x, 432, 7, COPPER, INK, 1.5)
-    for k in (30, 55):
-        f.path(f"M{150 - k},440 C{150 - k - 25},{390 - k} {150 + k + 25},{390 - k} {150 + k},440", "none", FIELD, 3)
+    # loops round each wire (same direction everywhere inside the coil, back outside it) and the line on the axis
+    for x, out in ((85, -1), (215, 1)):
+        for rx, ry, shift in ((24, 24, 4), (44, 46, 14)):
+            f.add(f'<ellipse cx="{x + out * shift}" cy="432" rx="{rx}" ry="{ry}" fill="none" stroke="{FIELD}" stroke-width="3"/>')
+    f.line(150, 345, 150, 492, FIELD, 3)
     # fibre
     f.rect(320, 350, 260, 120, GLASS, INK, 3, 8)
     f.rect(320, 385, 260, 50, WATER_LIGHT, INK, 2)
@@ -196,6 +199,7 @@ def fibre():
     f.tex(300, 40, r"\text{kokonaisheijastus}", "middle", w=420)
     f.line(350, 65, 402, 154, MUTED, 2.5)
     f.tex(40, 385, r"\text{ydin}", "start", w=160)
+    f.tex(580, 385, r"\text{ei mittakaavassa}", "end", w=330)
     f.line(95, 362, 110, 252, MUTED, 2.5)
     return f.svg()
 
@@ -223,6 +227,7 @@ def loss():
     ax.guide(Lh, 50); ax.point(Lh, 50, RAY)
     f.tex(ax.X(Lh) + 16, ax.Y(50) - 34, r"\approx 17\,\text{km}", "start", w=220)
     f.tex(20, 35, r"P : P_0\ (\%)", "start", w=240)
+    f.tex(550, 35, r"a = 0{,}18\,\text{dB/km}", "end", w=310)
     f.tex(550, 470, r"L\ (\text{km})", "end", w=200)
     return f.svg()
 
