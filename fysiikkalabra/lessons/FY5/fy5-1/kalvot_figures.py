@@ -144,7 +144,7 @@ def seesaw():
 
 
 def seesaw_forces():
-    f = Fig("kal-seesawf", 470, "Laudalle vaikuttavat lasten painot: Ainon paino kiertää vastapäivään ja Eetun paino myötäpäivään.", size=36)
+    f = Fig("kal-seesawf", 470, "Lasten painot laudan päissä: Ainon paino kiertää vastapäivään ja Eetun paino myötäpäivään.", size=36)
     cx, y, s = 300, 160, 130
     xa, xe = cx - 1.8 * s, cx + 1.5 * s
     f.rect(36, y - 9, 528, 18, SAND, GRAIN, 2.5, 4)
