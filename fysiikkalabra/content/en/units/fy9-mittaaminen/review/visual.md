@@ -1,24 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 663e22e3e4480b3f
+CONTENT-HASH: 0dad9e3caf75a0d9
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
-
-## Blocking
-None.
-
-## Polish
-None. Symbols are used consistently in the changed criteria: m, V, ρ, T, t_10, V_0, n, p each keep one meaning (m_punnus and m_weight are the same quantity in fi and en).
-
-## Checked
-All [NEW/CHANGED] criteria texts in the en packet: LaTeX for numbers with units, thin spaces, decimal comma or point, formulas, cross-language wording.
-
-## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+Delta review (23.12.2026) of the added accepted answer in s1 c, the s7 c detail, the slope-uncertainty icon of the recognition chart (error bars, two lines) and its description; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- Display block ends with a comma or full stop at line start of the following text; acceptable, same pattern as other units' sovella aligned blocks.
+None.
 
 ## Checked
-Diff only (solutions.md 1 block, tasks.json 2 blocks): aligned blocks well-formed, `\\` row breaks, units upright with `\,`, numbers identical, sentence continues correctly after the block, the three languages consistent.
+- 360 px captures, theory card (recognition chart, labels in English), tasks s1 and s7 opened; new bullet and 1.22/30.0 read naturally and render.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

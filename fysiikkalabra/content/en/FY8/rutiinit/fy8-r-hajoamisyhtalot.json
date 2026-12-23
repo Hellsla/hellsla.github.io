@@ -1,0 +1,473 @@
+{
+ "v": 1,
+ "nimi": "Decay equations",
+ "variantit": {
+  "alfa-ra226": {
+   "tilanne": "The nucleus radium-226 (${}^{226}_{88}\\text{Ra}$) undergoes alpha decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "radon-222 ($A=222$, $Z=86$)",
+    "t2": "radon-226 ($A=226$, $Z=86$)",
+    "t3": "radium-222 ($A=222$, $Z=88$)",
+    "t4": "polonium-224 ($A=224$, $Z=84$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{226}_{88}\\text{Ra}$ ($A=226$, $Z=88$). Asked: the daughter nucleus.",
+    "**Principle.** An alpha particle has two protons and two neutrons. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=226-4=222\\\\Z'&=88-2=86\\end{aligned}$",
+    "**Answer.** The atomic number $86$ belongs to the element radon, so radon-222 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $222+4=226$ and the charge numbers $86+2=88$ agree on both sides."
+   ]
+  },
+  "alfa-u238": {
+   "tilanne": "The nucleus uranium-238 (${}^{238}_{92}\\text{U}$) undergoes alpha decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "thorium-234 ($A=234$, $Z=90$)",
+    "t2": "thorium-238 ($A=238$, $Z=90$)",
+    "t3": "uranium-234 ($A=234$, $Z=92$)",
+    "t4": "radium-236 ($A=236$, $Z=88$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{238}_{92}\\text{U}$ ($A=238$, $Z=92$). Asked: the daughter nucleus.",
+    "**Principle.** An alpha particle has two protons and two neutrons. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=238-4=234\\\\Z'&=92-2=90\\end{aligned}$",
+    "**Answer.** The atomic number $90$ belongs to the element thorium, so thorium-234 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $234+4=238$ and the charge numbers $90+2=92$ agree on both sides."
+   ]
+  },
+  "alfa-rn222": {
+   "tilanne": "The nucleus radon-222 (${}^{222}_{86}\\text{Rn}$) undergoes alpha decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "polonium-218 ($A=218$, $Z=84$)",
+    "t2": "polonium-222 ($A=222$, $Z=84$)",
+    "t3": "radon-218 ($A=218$, $Z=86$)",
+    "t4": "lead-220 ($A=220$, $Z=82$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{222}_{86}\\text{Rn}$ ($A=222$, $Z=86$). Asked: the daughter nucleus.",
+    "**Principle.** An alpha particle has two protons and two neutrons. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=222-4=218\\\\Z'&=86-2=84\\end{aligned}$",
+    "**Answer.** The atomic number $84$ belongs to the element polonium, so polonium-218 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $218+4=222$ and the charge numbers $84+2=86$ agree on both sides."
+   ]
+  },
+  "alfa-am241": {
+   "tilanne": "The nucleus americium-241 (${}^{241}_{95}\\text{Am}$) undergoes alpha decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "neptunium-237 ($A=237$, $Z=93$)",
+    "t2": "neptunium-241 ($A=241$, $Z=93$)",
+    "t3": "americium-237 ($A=237$, $Z=95$)",
+    "t4": "protactinium-239 ($A=239$, $Z=91$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{241}_{95}\\text{Am}$ ($A=241$, $Z=95$). Asked: the daughter nucleus.",
+    "**Principle.** An alpha particle has two protons and two neutrons. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=241-4=237\\\\Z'&=95-2=93\\end{aligned}$",
+    "**Answer.** The atomic number $93$ belongs to the element neptunium, so neptunium-237 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $237+4=241$ and the charge numbers $93+2=95$ agree on both sides."
+   ]
+  },
+  "alfa-po210": {
+   "tilanne": "The nucleus polonium-210 (${}^{210}_{84}\\text{Po}$) undergoes alpha decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "lead-206 ($A=206$, $Z=82$)",
+    "t2": "lead-210 ($A=210$, $Z=82$)",
+    "t3": "polonium-206 ($A=206$, $Z=84$)",
+    "t4": "mercury-208 ($A=208$, $Z=80$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{210}_{84}\\text{Po}$ ($A=210$, $Z=84$). Asked: the daughter nucleus.",
+    "**Principle.** An alpha particle has two protons and two neutrons. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=210-4=206\\\\Z'&=84-2=82\\end{aligned}$",
+    "**Answer.** The atomic number $82$ belongs to the element lead, so lead-206 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $206+4=210$ and the charge numbers $82+2=84$ agree on both sides."
+   ]
+  },
+  "alfa-th232": {
+   "tilanne": "The nucleus thorium-232 (${}^{232}_{90}\\text{Th}$) undergoes alpha decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "radium-228 ($A=228$, $Z=88$)",
+    "t2": "radium-232 ($A=232$, $Z=88$)",
+    "t3": "thorium-228 ($A=228$, $Z=90$)",
+    "t4": "radon-230 ($A=230$, $Z=86$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{232}_{90}\\text{Th}$ ($A=232$, $Z=90$). Asked: the daughter nucleus.",
+    "**Principle.** An alpha particle has two protons and two neutrons. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=232-4=228\\\\Z'&=90-2=88\\end{aligned}$",
+    "**Answer.** The atomic number $88$ belongs to the element radium, so radium-228 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $228+4=232$ and the charge numbers $88+2=90$ agree on both sides."
+   ]
+  },
+  "alfa-pu239": {
+   "tilanne": "The nucleus plutonium-239 (${}^{239}_{94}\\text{Pu}$) undergoes alpha decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "uranium-235 ($A=235$, $Z=92$)",
+    "t2": "uranium-239 ($A=239$, $Z=92$)",
+    "t3": "plutonium-235 ($A=235$, $Z=94$)",
+    "t4": "thorium-237 ($A=237$, $Z=90$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{239}_{94}\\text{Pu}$ ($A=239$, $Z=94$). Asked: the daughter nucleus.",
+    "**Principle.** An alpha particle has two protons and two neutrons. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=239-4=235\\\\Z'&=94-2=92\\end{aligned}$",
+    "**Answer.** The atomic number $92$ belongs to the element uranium, so uranium-235 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $235+4=239$ and the charge numbers $92+2=94$ agree on both sides."
+   ]
+  },
+  "alfa-po218": {
+   "tilanne": "The nucleus polonium-218 (${}^{218}_{84}\\text{Po}$) undergoes alpha decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "lead-214 ($A=214$, $Z=82$)",
+    "t2": "lead-218 ($A=218$, $Z=82$)",
+    "t3": "polonium-214 ($A=214$, $Z=84$)",
+    "t4": "mercury-216 ($A=216$, $Z=80$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{218}_{84}\\text{Po}$ ($A=218$, $Z=84$). Asked: the daughter nucleus.",
+    "**Principle.** An alpha particle has two protons and two neutrons. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A-4}_{Z-2}\\text{Y}+{}^{4}_{2}\\text{He}$ $\\begin{aligned}A'&=A-4\\\\Z'&=Z-2\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=218-4=214\\\\Z'&=84-2=82\\end{aligned}$",
+    "**Answer.** The atomic number $82$ belongs to the element lead, so lead-214 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $214+4=218$ and the charge numbers $82+2=84$ agree on both sides."
+   ]
+  },
+  "bm-c14": {
+   "tilanne": "The nucleus carbon-14 (${}^{14}_{6}\\text{C}$) undergoes beta minus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "nitrogen-14 ($A=14$, $Z=7$)",
+    "t2": "boron-14 ($A=14$, $Z=5$)",
+    "t3": "carbon-13 ($A=13$, $Z=6$)",
+    "t4": "nitrogen-13 ($A=13$, $Z=7$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{14}_{6}\\text{C}$ ($A=14$, $Z=6$). Asked: the daughter nucleus.",
+    "**Principle.** A neutron turns into a proton, and an electron and an antineutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=14\\\\Z'&=6+1=7\\end{aligned}$",
+    "**Answer.** The atomic number $7$ belongs to the element nitrogen, so nitrogen-14 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $14+0=14$ and the charge numbers $7-1=6$ agree on both sides."
+   ]
+  },
+  "bm-cs137": {
+   "tilanne": "The nucleus caesium-137 (${}^{137}_{55}\\text{Cs}$) undergoes beta minus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "barium-137 ($A=137$, $Z=56$)",
+    "t2": "xenon-137 ($A=137$, $Z=54$)",
+    "t3": "caesium-136 ($A=136$, $Z=55$)",
+    "t4": "barium-136 ($A=136$, $Z=56$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{137}_{55}\\text{Cs}$ ($A=137$, $Z=55$). Asked: the daughter nucleus.",
+    "**Principle.** A neutron turns into a proton, and an electron and an antineutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=137\\\\Z'&=55+1=56\\end{aligned}$",
+    "**Answer.** The atomic number $56$ belongs to the element barium, so barium-137 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $137+0=137$ and the charge numbers $56-1=55$ agree on both sides."
+   ]
+  },
+  "bm-co60": {
+   "tilanne": "The nucleus cobalt-60 (${}^{60}_{27}\\text{Co}$) undergoes beta minus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "nickel-60 ($A=60$, $Z=28$)",
+    "t2": "iron-60 ($A=60$, $Z=26$)",
+    "t3": "cobalt-59 ($A=59$, $Z=27$)",
+    "t4": "nickel-59 ($A=59$, $Z=28$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{60}_{27}\\text{Co}$ ($A=60$, $Z=27$). Asked: the daughter nucleus.",
+    "**Principle.** A neutron turns into a proton, and an electron and an antineutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=60\\\\Z'&=27+1=28\\end{aligned}$",
+    "**Answer.** The atomic number $28$ belongs to the element nickel, so nickel-60 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $60+0=60$ and the charge numbers $28-1=27$ agree on both sides."
+   ]
+  },
+  "bm-sr90": {
+   "tilanne": "The nucleus strontium-90 (${}^{90}_{38}\\text{Sr}$) undergoes beta minus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "yttrium-90 ($A=90$, $Z=39$)",
+    "t2": "rubidium-90 ($A=90$, $Z=37$)",
+    "t3": "strontium-89 ($A=89$, $Z=38$)",
+    "t4": "yttrium-89 ($A=89$, $Z=39$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{90}_{38}\\text{Sr}$ ($A=90$, $Z=38$). Asked: the daughter nucleus.",
+    "**Principle.** A neutron turns into a proton, and an electron and an antineutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=90\\\\Z'&=38+1=39\\end{aligned}$",
+    "**Answer.** The atomic number $39$ belongs to the element yttrium, so yttrium-90 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $90+0=90$ and the charge numbers $39-1=38$ agree on both sides."
+   ]
+  },
+  "bm-i131": {
+   "tilanne": "The nucleus iodine-131 (${}^{131}_{53}\\text{I}$) undergoes beta minus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "xenon-131 ($A=131$, $Z=54$)",
+    "t2": "tellurium-131 ($A=131$, $Z=52$)",
+    "t3": "iodine-130 ($A=130$, $Z=53$)",
+    "t4": "xenon-130 ($A=130$, $Z=54$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{131}_{53}\\text{I}$ ($A=131$, $Z=53$). Asked: the daughter nucleus.",
+    "**Principle.** A neutron turns into a proton, and an electron and an antineutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=131\\\\Z'&=53+1=54\\end{aligned}$",
+    "**Answer.** The atomic number $54$ belongs to the element xenon, so xenon-131 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $131+0=131$ and the charge numbers $54-1=53$ agree on both sides."
+   ]
+  },
+  "bm-p32": {
+   "tilanne": "The nucleus phosphorus-32 (${}^{32}_{15}\\text{P}$) undergoes beta minus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "sulfur-32 ($A=32$, $Z=16$)",
+    "t2": "silicon-32 ($A=32$, $Z=14$)",
+    "t3": "phosphorus-31 ($A=31$, $Z=15$)",
+    "t4": "sulfur-31 ($A=31$, $Z=16$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{32}_{15}\\text{P}$ ($A=32$, $Z=15$). Asked: the daughter nucleus.",
+    "**Principle.** A neutron turns into a proton, and an electron and an antineutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=32\\\\Z'&=15+1=16\\end{aligned}$",
+    "**Answer.** The atomic number $16$ belongs to the element sulfur, so sulfur-32 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $32+0=32$ and the charge numbers $16-1=15$ agree on both sides."
+   ]
+  },
+  "bm-pb214": {
+   "tilanne": "The nucleus lead-214 (${}^{214}_{82}\\text{Pb}$) undergoes beta minus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "bismuth-214 ($A=214$, $Z=83$)",
+    "t2": "thallium-214 ($A=214$, $Z=81$)",
+    "t3": "lead-213 ($A=213$, $Z=82$)",
+    "t4": "bismuth-213 ($A=213$, $Z=83$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{214}_{82}\\text{Pb}$ ($A=214$, $Z=82$). Asked: the daughter nucleus.",
+    "**Principle.** A neutron turns into a proton, and an electron and an antineutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=214\\\\Z'&=82+1=83\\end{aligned}$",
+    "**Answer.** The atomic number $83$ belongs to the element bismuth, so bismuth-214 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $214+0=214$ and the charge numbers $83-1=82$ agree on both sides."
+   ]
+  },
+  "bm-na24": {
+   "tilanne": "The nucleus sodium-24 (${}^{24}_{11}\\text{Na}$) undergoes beta minus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "magnesium-24 ($A=24$, $Z=12$)",
+    "t2": "neon-24 ($A=24$, $Z=10$)",
+    "t3": "sodium-23 ($A=23$, $Z=11$)",
+    "t4": "magnesium-23 ($A=23$, $Z=12$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{24}_{11}\\text{Na}$ ($A=24$, $Z=11$). Asked: the daughter nucleus.",
+    "**Principle.** A neutron turns into a proton, and an electron and an antineutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z+1}\\text{Y}+{}^{0}_{-1}\\text{e}+\\bar{\\nu}$ $\\begin{aligned}A'&=A\\\\Z'&=Z+1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=24\\\\Z'&=11+1=12\\end{aligned}$",
+    "**Answer.** The atomic number $12$ belongs to the element magnesium, so magnesium-24 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $24+0=24$ and the charge numbers $12-1=11$ agree on both sides."
+   ]
+  },
+  "bp-f18": {
+   "tilanne": "The nucleus fluorine-18 (${}^{18}_{9}\\text{F}$) undergoes beta plus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "oxygen-18 ($A=18$, $Z=8$)",
+    "t2": "neon-18 ($A=18$, $Z=10$)",
+    "t3": "oxygen-17 ($A=17$, $Z=8$)",
+    "t4": "oxygen-19 ($A=19$, $Z=8$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{18}_{9}\\text{F}$ ($A=18$, $Z=9$). Asked: the daughter nucleus.",
+    "**Principle.** A proton turns into a neutron, and a positron and a neutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=18\\\\Z'&=9-1=8\\end{aligned}$",
+    "**Answer.** The atomic number $8$ belongs to the element oxygen, so oxygen-18 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $18+0=18$ and the charge numbers $8+1=9$ agree on both sides."
+   ]
+  },
+  "bp-c11": {
+   "tilanne": "The nucleus carbon-11 (${}^{11}_{6}\\text{C}$) undergoes beta plus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "boron-11 ($A=11$, $Z=5$)",
+    "t2": "nitrogen-11 ($A=11$, $Z=7$)",
+    "t3": "boron-10 ($A=10$, $Z=5$)",
+    "t4": "boron-12 ($A=12$, $Z=5$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{11}_{6}\\text{C}$ ($A=11$, $Z=6$). Asked: the daughter nucleus.",
+    "**Principle.** A proton turns into a neutron, and a positron and a neutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=11\\\\Z'&=6-1=5\\end{aligned}$",
+    "**Answer.** The atomic number $5$ belongs to the element boron, so boron-11 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $11+0=11$ and the charge numbers $5+1=6$ agree on both sides."
+   ]
+  },
+  "bp-n13": {
+   "tilanne": "The nucleus nitrogen-13 (${}^{13}_{7}\\text{N}$) undergoes beta plus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "carbon-13 ($A=13$, $Z=6$)",
+    "t2": "oxygen-13 ($A=13$, $Z=8$)",
+    "t3": "carbon-12 ($A=12$, $Z=6$)",
+    "t4": "carbon-14 ($A=14$, $Z=6$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{13}_{7}\\text{N}$ ($A=13$, $Z=7$). Asked: the daughter nucleus.",
+    "**Principle.** A proton turns into a neutron, and a positron and a neutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=13\\\\Z'&=7-1=6\\end{aligned}$",
+    "**Answer.** The atomic number $6$ belongs to the element carbon, so carbon-13 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $13+0=13$ and the charge numbers $6+1=7$ agree on both sides."
+   ]
+  },
+  "bp-o15": {
+   "tilanne": "The nucleus oxygen-15 (${}^{15}_{8}\\text{O}$) undergoes beta plus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "nitrogen-15 ($A=15$, $Z=7$)",
+    "t2": "fluorine-15 ($A=15$, $Z=9$)",
+    "t3": "nitrogen-14 ($A=14$, $Z=7$)",
+    "t4": "nitrogen-16 ($A=16$, $Z=7$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{15}_{8}\\text{O}$ ($A=15$, $Z=8$). Asked: the daughter nucleus.",
+    "**Principle.** A proton turns into a neutron, and a positron and a neutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=15\\\\Z'&=8-1=7\\end{aligned}$",
+    "**Answer.** The atomic number $7$ belongs to the element nitrogen, so nitrogen-15 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $15+0=15$ and the charge numbers $7+1=8$ agree on both sides."
+   ]
+  },
+  "bp-na22": {
+   "tilanne": "The nucleus sodium-22 (${}^{22}_{11}\\text{Na}$) undergoes beta plus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "neon-22 ($A=22$, $Z=10$)",
+    "t2": "magnesium-22 ($A=22$, $Z=12$)",
+    "t3": "neon-21 ($A=21$, $Z=10$)",
+    "t4": "neon-23 ($A=23$, $Z=10$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{22}_{11}\\text{Na}$ ($A=22$, $Z=11$). Asked: the daughter nucleus.",
+    "**Principle.** A proton turns into a neutron, and a positron and a neutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=22\\\\Z'&=11-1=10\\end{aligned}$",
+    "**Answer.** The atomic number $10$ belongs to the element neon, so neon-22 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $22+0=22$ and the charge numbers $10+1=11$ agree on both sides."
+   ]
+  },
+  "bp-ga68": {
+   "tilanne": "The nucleus gallium-68 (${}^{68}_{31}\\text{Ga}$) undergoes beta plus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "zinc-68 ($A=68$, $Z=30$)",
+    "t2": "germanium-68 ($A=68$, $Z=32$)",
+    "t3": "zinc-67 ($A=67$, $Z=30$)",
+    "t4": "zinc-69 ($A=69$, $Z=30$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{68}_{31}\\text{Ga}$ ($A=68$, $Z=31$). Asked: the daughter nucleus.",
+    "**Principle.** A proton turns into a neutron, and a positron and a neutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=68\\\\Z'&=31-1=30\\end{aligned}$",
+    "**Answer.** The atomic number $30$ belongs to the element zinc, so zinc-68 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $68+0=68$ and the charge numbers $30+1=31$ agree on both sides."
+   ]
+  },
+  "bp-al26": {
+   "tilanne": "The nucleus aluminium-26 (${}^{26}_{13}\\text{Al}$) undergoes beta plus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "magnesium-26 ($A=26$, $Z=12$)",
+    "t2": "silicon-26 ($A=26$, $Z=14$)",
+    "t3": "magnesium-25 ($A=25$, $Z=12$)",
+    "t4": "magnesium-27 ($A=27$, $Z=12$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{26}_{13}\\text{Al}$ ($A=26$, $Z=13$). Asked: the daughter nucleus.",
+    "**Principle.** A proton turns into a neutron, and a positron and a neutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=26\\\\Z'&=13-1=12\\end{aligned}$",
+    "**Answer.** The atomic number $12$ belongs to the element magnesium, so magnesium-26 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $26+0=26$ and the charge numbers $12+1=13$ agree on both sides."
+   ]
+  },
+  "bp-k38": {
+   "tilanne": "The nucleus potassium-38 (${}^{38}_{19}\\text{K}$) undergoes beta plus decay.",
+   "kysymys": "Which daughter nucleus is formed?",
+   "vaihtoehdot": {
+    "t1": "argon-38 ($A=38$, $Z=18$)",
+    "t2": "calcium-38 ($A=38$, $Z=20$)",
+    "t3": "argon-37 ($A=37$, $Z=18$)",
+    "t4": "argon-39 ($A=39$, $Z=18$)"
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the parent nucleus ${}^{38}_{19}\\text{K}$ ($A=38$, $Z=19$). Asked: the daughter nucleus.",
+    "**Principle.** A proton turns into a neutron, and a positron and a neutrino leave the nucleus. The sum of the mass numbers and the sum of the charge numbers are conserved.",
+    "**Formula.** ${}^{A}_{Z}\\text{X}\\to{}^{A}_{Z-1}\\text{Y}+{}^{0}_{+1}\\text{e}+\\nu$ $\\begin{aligned}A'&=A\\\\Z'&=Z-1\\end{aligned}$",
+    "**Conversions.** No conversions are needed, because the mass number and atomic number are whole numbers.",
+    "**Substitution.** $\\begin{aligned}A'&=38\\\\Z'&=19-1=18\\end{aligned}$",
+    "**Answer.** The atomic number $18$ belongs to the element argon, so argon-38 is formed. The numbers are counts, so significant figures do not apply.",
+    "**Reasonableness.** Check: the mass numbers $38+0=38$ and the charge numbers $18+1=19$ agree on both sides."
+   ]
+  }
+ },
+ "virheet": {
+  "alfa-a-ei-muutu": "The mass number has not changed. An alpha particle takes four nucleons with it.",
+  "alfa-z-ei-muutu": "The atomic number has not changed. An alpha particle takes two protons with it, so the element changes.",
+  "alfa-vaihdettu": "The changes have been swapped. An alpha particle has mass number four and atomic number two.",
+  "bm-suunta": "The atomic number has changed in the wrong direction. When a neutron turns into a proton, there is one more proton.",
+  "bm-neutroni-lahtee": "The neutron does not leave the nucleus; it turns into a proton. The number of nucleons stays the same, but the atomic number changes.",
+  "bm-a-pienenee": "The mass number has decreased. An electron is not a nucleon, so emitting it does not change the mass number.",
+  "bp-suunta": "The atomic number has changed in the wrong direction. When a proton turns into a neutron, there is one proton fewer.",
+  "bp-protoni-lahtee": "The proton does not leave the nucleus; it turns into a neutron. The number of nucleons stays the same.",
+  "bp-a-kasvaa": "The mass number has increased. A positron is not a nucleon, so the mass number stays the same."
+ }
+}

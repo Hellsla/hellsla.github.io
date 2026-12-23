@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c3d73802b5798866
+CONTENT-HASH: 13f7ceb1e3bd9142
 
 ## Blocking
 
 ## Polish
-- solutions.md:84 (L2-01, Järkevyys) — The unit symbol $\text{r/min}$ appears only here; the task and Annettu say "kierrosta minuutissa". — Write "$1200$ kierrosta minuutissa" or introduce the symbol once, to match the task text.
-- solutions.md:132 (deviation, Kaava) — $\cdot 100\,\%$ still starts its own row after the fraction (carried). — One row would match the substitution row.
 
 ## Checked
-- Delta: the only change adds a unit to the rotation rate $1200$ in L2-01's reasonableness check. The physics is unchanged.
-- Recomputed L2-01: $A = 0{,}060\,\text{m}\cdot 0{,}080\,\text{m} = 0{,}0048\,\text{m}^2$, $f = 1200 : 60\,\text{s} = 20\,\text{Hz}$, $e_0 = NBA\cdot 2\pi f = 22{,}6\,\text{V} \to 23\,\text{V}$ (2 s.f., limited by the coil sides and $B$). This agrees with answers.py.
-- Rounded check: $0{,}19\,\text{Wb}\cdot 125\,\text{s}^{-1}\approx 23\,\text{V}$. The factor in "used as hertz" is right: $1200 : 20 = 60$.
-- Hash identical at start and end.
+- Delta review: only the diff (six feedback texts in exercises.json) was judged; the rest stands as approved earlier. Hash identical at start and end.
+- The diff changes notation only: no task text, `answer`, `unit`, `tolerance` or `value` changed.
+- The previous polish item is fixed: L2-03 now writes $NBA\cdot 2\pi f$, the lesson's own formula for the peak value; the undefined ω is gone.
+- Recomputed from the task text, answer / missing-$2\pi$ value: L1-01 8.48 V / 1.35 V; L2-01 22.6 V / 3.6 V; L2-02 0.127 T / 0.80 T; L2-03 9.00 Hz / 56.6 Hz. Each agrees with the file, so the feedback names the right error.
+- L2-03: the effective value used as the peak gives 6.37 Hz, as the feedback says.
+- L3-01: at $t = 0$ the plane is perpendicular to the field, the flux is greatest and the voltage zero, so sine: 10.0 V; cosine gives 17.3 V.

@@ -68,6 +68,8 @@ DYNAMIC = {
     ("tyokalut/luokkanaytto.html", "k"): ["kiviruukki.tbMore", "kiviruukki.tbEq"],
     ("tyokalut/luokkanaytto.html", "KEY"): ["kiviruukki.lesson", "kiviruukki.wheel"],
     ("tyokalut/luokkanaytto.html", "ROSTER_KEY"): ["kiviruukki.roster"],
+    ("tyokalut/luokkanaytto.html", "markKey(id)"): ["kiviruukki.rev.tunti"],   # the classroom screen's board revision marks (#1917): the teacher's data
+    ("tyokalut/luokkanaytto.html", "markKey(board.id)"): ["kiviruukki.rev.tunti"],
     ("tyokalut/luokkanaytto.html", "DB"): ["kiviruukki-classroom"],
     ("templates/padstore.js", "DB"): ["ruukkilabra-ratkaisut"],
     ("templates/sw.js", "name"): ["fl-sw-1-pages"],

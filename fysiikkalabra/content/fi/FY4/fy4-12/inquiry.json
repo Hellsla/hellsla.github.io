@@ -143,7 +143,7 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Auto A ja pyöräilijä B liikkuvat samalla tiellä. Heidän paikkansa näkyvät yhdellä akselilla ja samassa $(t, x)$-kuvaajassa.",
+      "text": "Kappaleet A ja B liikkuvat samalla tiellä: tapauksissa 1–4 auto ja pyöräilijä, tapauksessa 5 bussi ja juoksija. Niiden paikat näkyvät yhdellä akselilla ja samassa $(t, x)$-kuvaajassa.",
       "howto": "Paina *Käynnistä* tai vedä *Hetki $t$* -liukusäädintä ja valitse *Tapaus*. Sininen nuoli näyttää nopeuden $\\overline{v}$ ja oranssi kiihtyvyyden $\\overline{a}$, ja nuolen pituus kertoo suuruuden. Kuvaajan viiva piirtyy niille hetkille, joissa olet käynyt, ja musta rengas ilmestyy kohtaamiseen, kun olet käynyt kohtaamishetkessä. Tapauksessa 5 kappale $\\text{A}$ on bussi ja kappale $\\text{B}$ juoksija.",
       "model": "Arvot ovat simulaation laskemia mallin arvoja, eivät mittauksia. Kappaleet liikkuvat suoraa tietä pitkin vakiokiihtyvyydellä ($a = 0$ tasaisessa liikkeessä), niitä käsitellään pisteinä, ja ne kulkevat toistensa läpi. Kitkaa ja ilmanvastusta ei huomioida, ja kiihtyvyys saa arvonsa heti lähdössä.",
       "calc": "Kummankin kappaleen paikka lasketaan kaavalla $x = x_0 + v_0 t + \\tfrac12 a t^2$ ja nopeus kaavalla $v = v_0 + a t$. Kappaleet kohtaavat hetkellä, jolloin $x_\\text{A} = x_\\text{B}$. Lukema $x_\\text{B} - x_\\text{A}$ kertoo, kuinka paljon suurempi B:n paikkakoordinaatti on, ja se on nolla kohtaamishetkellä. Kun kappaleet liikkuvat positiiviseen suuntaan, se on B:n etumatka."

@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2abc8a4bf0ab13d2
+CONTENT-HASH: 4e2bb852ef168b24
 
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-2/exercises/solutions.md:79 — (carried from the previous report, still open) the Substitution computes $t \approx 1.529\,\text{s}$, which only the Reasonableness check uses. Say so ("the rise time, for the check below") or move it there.
+- solutions.md, L3-04 Answer: "The graph is convex upwards" can be read the opposite way in English mathematics. — Write "The graph curves downwards (concave down)".
+- (carried from the previous report) solutions.md:79: the Substitution computes $t \approx 1.529\,\text{s}$, which only the Reasonableness check uses. — Say so or move it there.
 
 ## Checked
-- L1-08: the only change is a paragraph split after the display block. The student's numbers are unchanged: $v = 19.6\,\text{m/s}$, $s = vt \approx 39\,\text{m}$, against the correct $\tfrac12 gt^2 = 19.6\,\text{m}$. The error the task targets is unchanged.
-- L3-03: the only change is that the sign convention became its own sentence ("The upward direction is positive"). Recomputed $v = B + 2At = 3.10 - 2 \cdot 4.86 \cdot 0.500 = -1.76\,\text{m/s}$, which equals the answer.
-- No answer, unit, tolerance, id or answers.py line changed in the diff.
+- Delta only: the Substitution row of L3-04 a is split into display rows. The four fractions, their results, the = and ≈ signs and the unit are the same as before the split.
+- Recomputed from the task table with unrounded velocities: 5.00; 3.61; 2.92; 2.36 m/s², which round to the values shown.
+- The same script: interval distances 10.0; 27.2; 40.3; 50.8 m, sum 128.3 m = the answer; the tolerance is unchanged.
+- Captures opened: none (the row's layout belongs to the visual review).
+- The formulas in the changed row are the same as in the Finnish one.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.

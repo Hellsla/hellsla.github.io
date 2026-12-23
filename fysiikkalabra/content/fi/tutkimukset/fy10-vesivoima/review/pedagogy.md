@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 41226f41e1427776
+CONTENT-HASH: d2c430483d44e739
 
 ## Blocking
 
@@ -7,4 +7,8 @@ None.
 
 ## Polish
 
-None. Delta: only the aria-label of the efficiency graph changed ("Kuvaaja:" to "Mallikuvaaja:"). It tells a screen-reader user the figure is a model with no measured points, which fits the description's last sentence; the description still gives no answer away. No other lesson text or physics touched.
+- teacher.md, losses bullet: "ja pieneltä osin ääneksi" reads as belonging to the resistance item. NEW: "sekä pieneltä osin ääneksi".
+
+## Checked (delta, 2026-12-23)
+
+Teacher note's energy-loss list is physically right.

@@ -339,7 +339,7 @@
         {
           "text": "Pituus on sijoitettu senttimetreinä. Metreinä $l = 0{,}25\\,\\text{m}$, jolloin $B \\approx 5{,}0\\,\\text{mT}$.",
           "correct": true,
-          "feedback": "Oikein. Yksikössä $\\mu_0$ on metri, joten pituus on sijoitettava metreinä: $25 \\cdot 0{,}01\\,\\text{m} = 0{,}25\\,\\text{m}$. Tulos kasvaa satakertaiseksi, $5{,}0\\,\\text{mT}$. Se on noin satakertainen Maan kenttään verrattuna."
+          "feedback": "Oikein. Vakion $\\mu_0$ yksikössä on metri, joten pituus on sijoitettava metreinä: $25 \\cdot 0{,}01\\,\\text{m} = 0{,}25\\,\\text{m}$. Tulos kasvaa satakertaiseksi, $5{,}0\\,\\text{mT}$. Se on noin satakertainen Maan kenttään verrattuna."
         },
         {
           "text": "Käämille olisi pitänyt käyttää kaavaa $B = \\tfrac{\\mu_0 I}{2\\pi r}$, koska käämi on kierretty johdin.",
@@ -351,7 +351,7 @@
         },
         {
           "text": "Laskussa ei ole virhettä. Käämin kenttä on tavallisesti yhtä heikko kuin Maan kenttä.",
-          "feedback": "Koulun käämien kentät ovat tyypillisesti millitesloja, satoja kertoja Maan kenttää voimakkaampia. Tarkista yksiköt: yksikkö $\\mu_0$ vaatii pituuden metreinä."
+          "feedback": "Koulun käämien kentät ovat tyypillisesti millitesloja, satoja kertoja Maan kenttää voimakkaampia. Tarkista yksiköt: vakion $\\mu_0$ yksikkö vaatii pituuden metreinä."
         }
       ]
     },

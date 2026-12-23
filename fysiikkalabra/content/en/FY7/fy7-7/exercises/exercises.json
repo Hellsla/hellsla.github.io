@@ -7,7 +7,11 @@
       "text": "The coil of a school generator model has $300$ turns, and its area is $0.0030\\,\\text{m}^2$. The coil rotates in a uniform magnetic field of $0.15\\,\\text{T}$ at a rotation frequency of $10\\,\\text{Hz}$. How large is the peak value of the voltage induced in the coil?",
       "answer": 8.4823,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.35, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."},
+        {"value": 5.998, "feedback": "This is the rms value. The question asks for the peak value."}
+      ]
     },
     {
       "id": "fy7-7-L1-02",
@@ -15,7 +19,10 @@
       "text": "The electrical system of a passenger aircraft has an alternating voltage with an rms value of $115\\,\\text{V}$ and a frequency of $400\\,\\text{Hz}$. How large is the peak value of the voltage?",
       "answer": 162.63456,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 81.32, "feedback": "You converted the wrong way. For a sinusoidal voltage or current, which is larger: the peak value or the rms value?"}
+      ]
     },
     {
       "id": "fy7-7-L1-03",
@@ -23,7 +30,10 @@
       "text": "The sinusoidal alternating current in the element of a kettle has a peak value of $8.5\\,\\text{A}$. How large is the rms value of the current?",
       "answer": 6.010408,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.02, "feedback": "You converted the wrong way. For a sinusoidal voltage or current, which is larger: the peak value or the rms value?"}
+      ]
     },
     {
       "id": "fy7-7-L1-04",
@@ -39,7 +49,10 @@
       "text": "An electric heater is connected to a mains voltage with an rms value of $230\\,\\text{V}$, and the rms value of its current is $4.35\\,\\text{A}$. How large is the average power of the heater? Give the answer in kilowatts.",
       "answer": 1.0005,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.001, "feedback": "You multiplied the peak values of voltage and current. The average power uses rms values, and those are already given."}
+      ]
     },
     {
       "id": "fy7-7-L1-06",
@@ -86,7 +99,10 @@
       "text": "The peak value of a sinusoidal alternating voltage was measured with an oscilloscope as $17.0\\,\\text{V}$. What voltage does a multimeter show when it measures the same voltage?",
       "answer": 12.020815,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 24.04, "feedback": "You converted the wrong way. For a sinusoidal voltage or current, which is larger: the peak value or the rms value?"}
+      ]
     },
     {
       "id": "fy7-7-L1-09",
@@ -131,7 +147,11 @@
       "text": "The rectangular coil of a generator has $150$ turns, and the lengths of its sides are $6.0\\,\\text{cm}$ and $8.0\\,\\text{cm}$. The coil rotates in a uniform magnetic field of $0.25\\,\\text{T}$ and makes $1200$ revolutions per minute. How large is the peak value of the voltage induced in the coil?",
       "answer": 22.619467,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1357, "feedback": "Check the unit of the rotation frequency. It was given in revolutions per minute."},
+        {"value": 3.6, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."}
+      ]
     },
     {
       "id": "fy7-7-L2-02",
@@ -141,7 +161,10 @@
       "figure": "fy7-7/trace",
       "answer": 0.127324,
       "unit": "T",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 0.8, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."}
+      ]
     },
     {
       "id": "fy7-7-L2-03",
@@ -149,7 +172,11 @@
       "text": "A hiker charges a battery with a hand-cranked generator whose voltage must have an rms value of $12\\,\\text{V}$. The coil of the generator has $200$ turns, its area is $0.0050\\,\\text{m}^2$, and the magnetic field is $0.30\\,\\text{T}$. At what rotation frequency must the coil be turned?",
       "answer": 9.003163,
       "unit": "Hz",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.366, "feedback": "You used the rms value as the peak value. The formula $NBA\\cdot 2\\pi f$ gives the peak value."},
+        {"value": 56.57, "feedback": "Check the factor $2\\pi$. The rotation frequency and the angular frequency are different quantities."}
+      ]
     },
     {
       "id": "fy7-7-L2-04",
@@ -233,7 +260,10 @@
             "4.2"
           ]
         ]
-      }
+      },
+            "mistakes": [
+              {"value": 8.4, "feedback": "This is the peak value. The question asks for the rms value."}
+            ]
     },
     {
       "id": "fy7-7-L2-06",
@@ -274,7 +304,10 @@
       ],
       "answer": 0.26087,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3689, "feedback": "This is the faulty solution given in the task. Is the mains voltage $230\\,\\text{V}$ a peak value or an rms value?"}
+      ]
     },
     {
       "id": "fy7-7-L2-08",
@@ -287,7 +320,10 @@
       "text": "Source material: <a href=\"https://phet.colorado.edu/en/simulations/faradays-law\" target=\"_blank\" rel=\"noopener\">PhET – Faraday's Law</a> (read 16 November 2026)\n\nHow is electricity produced with a magnet? Open the simulation and switch on the voltmeter. In the simulation a bar magnet is moved relative to a coil. A bulb and a voltmeter are connected to the coil; the scale of the meter has only the signs $-$ and $+$ and no numerical values.\n\na) Move the magnet relative to the coil and hold it still now and then, also inside the coil. Describe in which situations a voltage is induced in the coil and in which it is not.\n\nb) Investigate how the speed of the magnet and its direction of motion (towards the coil or away from it) affect the deflection of the needle and the brightness of the bulb. Write down your observations.\n\nc) Explain the observations of parts a) and b) with the change of the magnetic flux and the law of induction. Because the meter has no numerical values, also consider an example: assume that the coil has $4$ turns and that the magnetic flux through one turn increases by $0.25\\,\\text{mWb}$ when the magnet is pushed in. Calculate the magnitude of the average voltage induced in the coil when the push takes $2.0\\,\\text{s}$ and when it takes $0.50\\,\\text{s}$.\n\nd) Apply your observations to a generator in which a coil rotates in a magnetic field. Explain why an alternating voltage is produced in the coil and how the generator converts mechanical energy into electrical energy.\n\nIn the answer box, give the magnitude of the average voltage of part c) in millivolts when the push takes $0.50\\,\\text{s}$.",
       "answer": 2.0,
       "unit": "mV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.5, "feedback": "Check both the duration of the push and the number of turns: the question asks for the voltage of the whole coil when the push lasts $0.50\\,\\text{s}$."}
+      ]
     }
   ],
   "level3": [
@@ -297,7 +333,10 @@
       "text": "The coil of a generator rotates steadily, and the peak value of its voltage is $20.0\\,\\text{V}$. At the moment $t = 0$ the plane of the coil is perpendicular to the field. How large is the voltage of the coil when the coil has turned $30^\\circ$ from this position?",
       "answer": 10.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 17.32, "feedback": "Check the voltage at $t = 0$, when the plane of the coil is perpendicular to the field. Choose the function to match."}
+      ]
     },
     {
       "id": "fy7-7-L3-02",
@@ -305,7 +344,10 @@
       "text": "A generator whose voltage has a peak value of $40\\,\\text{V}$ is connected to a $40\\,\\Omega$ resistor. The resistance of the generator itself is so small that it can be ignored. How large is the average power of the resistor?",
       "answer": 20.0,
       "unit": "W",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 40, "feedback": "You used the peak value. The average power is calculated from rms values."}
+      ]
     },
     {
       "id": "fy7-7-L3-03",
@@ -313,7 +355,10 @@
       "text": "In a direct-drive wind turbine a permanent-magnet generator rotates at the same rate as the rotor. The rms value of the generator's voltage is $690\\,\\text{V}$ when the rotor turns at $15$ revolutions per minute.\n\nThe wind weakens, and the rotor now turns at only $9.0$ revolutions per minute. The magnets and coils of the generator are the same, and the frequency converter is not taken into account.\n\nHow large is the rms value of the generator's voltage now?",
       "answer": 414.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1150, "feedback": "The ratio is upside down. Does the voltage grow or shrink when the rotor slows down?"}
+      ]
     },
     {
       "id": "fy7-7-L3-04",
@@ -370,7 +415,11 @@
       ],
       "answer": 56.848921,
       "unit": "W",
-      "tolerance": 0.03
+      "tolerance": 0.03,
+      "mistakes": [
+        {"value": 113.7, "feedback": "You used the peak value. The average power is calculated from rms values."},
+        {"value": 22.21, "feedback": "This is the power at the lower rotation frequency. The answer box asks for the higher frequency."}
+      ]
     }
   ]
 }

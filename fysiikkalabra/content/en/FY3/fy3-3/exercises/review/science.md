@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1044d5e0eb32dd28
+CONTENT-HASH: 8007179b46a14279
 
 ## Blocking
 
 ## Polish
-- solutions.md (fy3-3-L2-08, Formula): $p_0$ here is the intercept at $0\,{}^\circ\text{C}$, but in L3-05 $p_0$ is the atmospheric pressure. The two tasks are separate, but $p_{0\,{}^\circ\text{C}}$ or $p_1$ (as in L2-02) would avoid the clash.
+- exercises.json:60 (fy3-3-L1-05) — same step as L1-03 (300 K to 600 K, factor 2), so the feedback of L1-03 gives its answer — other temperatures, for example 27 °C to 177 °C (factor 1.5). Repeated from the previous report; not part of this delta.
 
 ## Checked
-- The diff changes only the Formula steps and splits paragraphs. I compared the non-Formula text with whitespace removed: it is identical before and after.
-- The Kelvin–Celsius conversion is written with numerical values, $T/\text{K} = \theta/{}^\circ\text{C} + 273.15$, and is solved correctly for $\theta$ (L1-02, L1-03, L1-05, L2-01). In L1-04 the derivation $\Delta T = \Delta\theta$ cancels 273.15 correctly.
-- L3-01 and L3-02: $p_2/p_1 = T_2/T_1$ is solved for $p_2$ and for $T_2$. Its conditions (constant volume and amount of gas) are stated in each principle.
-- L3-03: $E_2/E_1 = T_2/T_1$ for the mean kinetic energy uses kelvins, which is correct.
-- L3-05: the total pressure $p = p_\text{g} + p_0$ is used in the proportionality, and the relative change $\Delta E_\text{k}/E_\text{k,1} = (T_2 - T_1)/T_1$ is right.
-- L2-02 and L2-04: the linear model and the temperature ratio are derived symbolically to their final forms.
-- Recomputed: L3-05 $\theta_3 = 145.46\,{}^\circ\text{C}$, L2-04 ratio $3.9955$. Both match.
-- The hash was the same at the start and the end.
+- Delta review: L2-06, L2-08 and L3-04 in solutions.md, L2-08 tolerance in exercises.json and answers.py.
+- L2-08 recomputed: 25 kPa / 0.275 kPa/°C = 90.9 °C; a least-squares line gives 90.2 °C and interpolation between the last two points 90.4 °C, both accepted.
+- L2-08 tolerance 0.05: band 86.4–95.4 °C, stated as 87 to 95 °C. A last-point reading of 101.5–103.5 kPa gives 94.3–87.7 °C, inside the band; the wrong model p ∝ θ gives 97.6 °C, outside it.
+- L2-08: "pressure at 0 °C" is right, because the vertical axis of the figure is not at 0 °C.
+- L2-06: 10.1/5.8 = 1.74; 10.1/60.0 = 0.168 and 5.8/34.4 = 0.169; cooling water does not go below room temperature: right.
+- L3-04: 37.0 − 36.4 = 0.6 K and 37.6 − 0.6 = 37.0 °C; the new symbol is the expected forehead reading, which the text says.
+- Hash the same at the start and the end.

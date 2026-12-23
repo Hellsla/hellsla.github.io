@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c698d2864c7baf90
+CONTENT-HASH: ae90226e2c713d59
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- [Minor] inquiry.json ZETA solution — "measuring the directions of the neutrons settled where they came from" is slightly awkward — "... settled the question of where they came from".
+None.
 
 ## Checked
-- Delta review of `f811d9ee..HEAD`; captures current for the hash (stamp.txt).
-- Own renders at 390 and 1280 px of the ZETA prompt, its reasonableness check and the model paragraph, 390 viewed; no overflow or KaTeX error. No figure changed.
-
-## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 4 · accessibility 5
+- Delta review (diff against origin/main, working tree), not a full review.
+- Changed prediction feedback (United States and Soviet Union), opened.
+- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.

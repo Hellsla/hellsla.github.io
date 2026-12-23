@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3b01f951d4bbbae1
-SCOPE: delta added-exercise from f349fa81cb155b7b base 7c23a78e2fbb
+CONTENT-HASH: ac2431a7bbc0df04
 
 ## Blocking
+None.
 
 ## Polish
-- exercises.json (fy3-7-L1-10, option $10^{5}$ feedback) — $Q = s : m$ uses the Finnish division colon in English text — write $Q = s/m$.
+1. L1-10 uses 333 kJ/kg and other tasks 334 kJ/kg; both are accepted table values, and the order of magnitude is unaffected.
+2. Some of the added constants stand after the question; before it they would be easier to find.
 
 ## Checked
-- Only `fy3-7-L1-10` was added. It uses $Q = sm$ for ice already at $0\,{}^\circ\text{C}$, and the solution states that no warming is needed. The MAFY value $s = 333\,\text{kJ/kg}$ differs from the lesson's $334\,\text{kJ/kg}$, a small P9 difference and not a contradiction.
-- Recomputed: $Q = 333\,\text{kJ/kg} \cdot 2.0\,\text{kg} = 6.66\cdot10^{5}\,\text{J}$, which gives $10^{6}\,\text{J}$ (mantissa above $3$). The extremes for $1.5\ldots3.0\,\text{kg}$ come to $5.0\cdot10^{5}$ and $9.99\cdot10^{5}\,\text{J}$, both $10^{6}$.
-- Distractors: $666\,\text{J}$ gives $10^{3}$, $s/m = 1.7\cdot10^{5}\,\text{J}$ gives $10^{5}$ and $rm = 4.5\cdot10^{6}\,\text{J}$ gives $10^{7}$. Each feedback is right, and exactly one option is correct.
-- Reasonableness: $\Delta T = 666/(4.19\cdot2.0) = 79.5\,\text{K} \approx 80\,\text{K}$. This is correct.
-- answers.py: the asserts match the solution.
-- The hash was the same at the start and the end.
+- Tasks with added constants recomputed: 400.8 kJ; 0.904, 15.03 and 0.938 MJ; 67.8 and 278.9 kJ; 0.602, 0.398 and 35.9 kg; 9.42 min; 9.68 °C; 27.0 K; 23.5 g.
+- The constants given in the tasks are those used in the solutions and in answers.py.
+- Every stored numeric answer was compared with the answers.py output: all are within tolerance; every choice item has exactly one correct option.

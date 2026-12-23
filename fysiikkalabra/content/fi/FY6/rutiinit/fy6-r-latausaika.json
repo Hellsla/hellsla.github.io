@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Latausaika",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "pistorasia": "Sähköauton akkuun ladataan kotipistorasiasta energiaa ${{W}}\\,\\text{kWh}$. Verkosta otettu teho on ${{P}}\\,\\text{kW}$ ja latauksen hyötysuhde ${{eta}}\\,\\%$.",
+    "kolme": "Sähköauton akkuun ladataan latausasemalta energiaa ${{W}}\\,\\text{kWh}$. Verkosta otettu teho on ${{P}}\\,\\text{kW}$ ja latauksen hyötysuhde ${{eta}}\\,\\%$.",
+    "asema": "Sähköauton akkuun ladataan nopeammalta latausasemalta energiaa ${{W}}\\,\\text{kWh}$. Verkosta otettu teho on ${{P}}\\,\\text{kW}$ ja latauksen hyötysuhde ${{eta}}\\,\\%$."
+   },
+   "kysymys": "Kuinka monta tuntia lataus kestää? Teho oletetaan vakioksi.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $W_\\text{akku}={{W}}\\,\\text{kWh}$, $P={{P}}\\,\\text{kW}$ ja $\\eta={{eta}}\\,\\%$. Kysytty: aika $t$.",
+    "**Periaate.** Hyötysuhde kertoo, mikä osa verkosta otetusta energiasta päätyy akkuun. Verkosta otetaan siis enemmän kuin akkuun menee.",
+    "**Kaava.** $\\eta=\\dfrac{W_\\text{akku}}{W_\\text{verkko}}$ ja $W_\\text{verkko}=Pt$, joten $t=\\dfrac{W_\\text{akku}}{\\eta P}$.",
+    "**Muunnos.** Prosentti kirjoitetaan desimaalilukuna.",
+    "**Sijoitus.** $t=\\dfrac{ {{W}}\\,\\text{kWh} }{ {{eta}}\\,\\%\\cdot {{P}}\\,\\text{kW} }$",
+    "**Vastaus.** $t={{a}}\\,\\text{h}$. Hyötysuhteessa on kaksi merkitsevää numeroa, joten vastauksessa on kaksi.",
+    "**Järkevyys.** $\\text{kWh}:\\text{kW}=\\text{h}$. Hyötysuhteen takia aika on pidempi kuin $W:P$."
+   ]
+  },
+  "energia": {
+   "tilanne": {
+    "pistorasia": "Sähköautoa ladataan kotipistorasiasta ${{t}}\\,\\text{h}$. Verkosta otettu teho on ${{P}}\\,\\text{kW}$ ja hyötysuhde ${{eta}}\\,\\%$.",
+    "kolme": "Sähköautoa ladataan latausasemalta ${{t}}\\,\\text{h}$. Verkosta otettu teho on ${{P}}\\,\\text{kW}$ ja hyötysuhde ${{eta}}\\,\\%$.",
+    "asema": "Sähköautoa ladataan nopeammalta latausasemalta ${{t}}\\,\\text{h}$. Verkosta otettu teho on ${{P}}\\,\\text{kW}$ ja hyötysuhde ${{eta}}\\,\\%$."
+   },
+   "kysymys": "Kuinka paljon energiaa akkuun varastoituu? Teho oletetaan vakioksi.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{h}$, $P={{P}}\\,\\text{kW}$ ja $\\eta={{eta}}\\,\\%$. Kysytty: akkuun varastoitunut energia.",
+    "**Periaate.** Verkosta otettu energia on teho kertaa aika, ja siitä akkuun päätyy hyötysuhteen verran.",
+    "**Kaava.** $W_\\text{akku}=\\eta Pt$",
+    "**Muunnos.** Prosentti kirjoitetaan desimaalilukuna.",
+    "**Sijoitus.** $W_\\text{akku}={{eta}}\\,\\%\\cdot {{P}}\\,\\text{kW}\\cdot {{t}}\\,\\text{h}$",
+    "**Vastaus.** $W_\\text{akku}={{a}}\\,\\text{kWh}$. Hyötysuhteessa on kaksi merkitsevää numeroa, joten vastauksessa on kaksi.",
+    "**Järkevyys.** Akkuun päätyy vähemmän kuin verkosta otetaan."
+   ]
+  }
+ },
+ "virheet": {
+  "aika-ei-hyotysuhdetta": "Hyötysuhde puuttuu: akkuun menee vain osa verkosta otetusta energiasta.",
+  "aika-kerto": "Hyötysuhteella on kerrottu, kun sillä pitää jakaa: verkosta otetaan enemmän kuin akkuun menee.",
+  "energia-ei-hyotysuhdetta": "Laskit verkosta otetun energian. Akkuun päätyy siitä vain hyötysuhteen osa.",
+  "energia-jako": "Hyötysuhteella on jaettu, kun sillä pitää kertoa."
+ }
+}

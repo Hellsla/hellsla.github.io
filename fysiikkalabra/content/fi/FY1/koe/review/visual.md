@@ -1,15 +1,25 @@
 VERDICT: PASS
-CONTENT-HASH: 23c2983a3073bdec
+CONTENT-HASH: b3f5230a8c8dfd33
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] tasks.json k7 a criterion 4 — "lukemalla pinon paksuus kahden asteikon kohdan erotuksena" is stiff, and "suora" is unnamed — "Nollakohdan virhe huomataan siitä, että (N, d)-kuvaajan suora ei kulje origon kautta, tai vältetään määrittämällä paksuus kahden asteikkolukeman erotuksena."
+- [Minor] k7 Common mistakes — the list has nothing on the new part a (air, zero mark); its first item belongs to the replaced design question — add one item on these errors.
+- [Minor] k7 b data table at 360 px — 16 px wider than its list item, reaches the card edge; readable, no page scroll — make it vertical.
+- [Minor] carried, unchanged: k1 d stacked fractions wrap tightly at 360 px (list them one per line); k6 d last substitution line sits left of the aligned rows (start it as "v ≈").
+
+## Known open items (rated Major in the audit; deferred by the coordinator)
+- Self-assessment criteria mix first and third person (k7 a's new criteria are impersonal statements too): queued; may wait because each criterion's scoring content stays clear.
 
 ## Checked
-- Delta from 68ea8e193d: two wording edits (k5 d Vastaus "todennäköisesti" in solutions.md and tasks.json detail; k7 d Vastaus "oletetaan tarkaksi (valmistajan toleranssia ei huomioida)").
-- Opened page-390-43 (k7 d solution, new sentence renders, KaTeX clean, no clipping), page-390-45 and -38 (task cards), page-390-47 (points); figures unchanged and not re-judged.
+- Delta over the full audit (review/audit-visual.md), limited to fix20.diff (fy1-k7 part a replaced).
+- Whole fy1-k7 card with solution and marking open, fi, at 360 and 1280 px, own captures from the preview.
+- New task, model answer and four criteria read; language is natural.
+- No KaTeX errors or page errors; page scroll width equals viewport; graph, equations and controls unclipped (b table noted above).
+- Further delta (fix21.diff, 224bbdd230): rebuilt; 360 px model answer a and criteria 1 and 4 re-read; air error kind now stated; wraps cleanly, no KaTeX errors or new overflow; 1280 px re-measured, not re-viewed.
+- Not reopened: everything outside fy1-k7.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

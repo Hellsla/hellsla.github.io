@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 69985ea23b8f8295
+CONTENT-HASH: 8a3df9484a932074
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json fy7-1-L2-02, mistake 65 — the feedback says "Kentät ovat kohtisuorassa", but the task has three components of one field — "Komponentit ovat kohtisuorassa toisiaan vastaan: …".
 
 ## Checked
-- Delta (8g): every rewritten Kaava read in the source file as aligned blocks (the packet's diff shows them flattened onto one line; the file has the `\\` row breaks).
-- L1-03, L2-02, L2-06, L2-08, L2-09: the vector sum comes first, then B² as the sum of squares for perpendicular components, then B. Each Periaate states the perpendicularity, so the step is valid.
-- L2-04: tan θ₁ = B₁/B_h and tan θ₂ = B₂/B_h, then k = B₁/B₂ with B_h cancelling. Recomputed 9,82.
-- L3-01: B̄ = B̄_h + B̄_m, then B_y = B_h + (−B_m). The sign is right for a magnet field pointing south at the side of the magnet.
-- L3-03: B_h = B cos I for each place, then the ratio. Recomputed 2,03. L3-04: B_h = B cos I, then tan θ, then θ.
-- L3-05: tan θ, B_m = B_h tan θ, k = B_m r³, then k/r₀³ = B_h and r₀ = ∛(k/B_h). The algebra is right.
-- Other changes are paragraph splits in L3-02, L1-06, L1-07 and L3-05 (Sijoitus). Their text is unchanged.
-- No answer, answers.py line or figure changed. Hash identical at start and end.
+- Delta: only `mistakes` were added, to nine tasks (L1-02, L1-03, L1-08, L2-01, L2-02, L2-03, L2-07, L2-08, L3-01); texts, answers and tolerances are unchanged.
+- The nine tasks' answers recomputed from the task texts with my own script: all agree.
+- All ten mistake values recomputed from the error each feedback names: 51.19 = 53 sin 75°; 62 = 14 + 48; 12.82 = 53 cos 76°; 29.25° = atan(14/25); 65 = 12 + 5 + 48; 13 = √(12² + 5²), z left out; 231.2 = 52/cos 77°; 25.02° = atan(14/30); 36.87° = atan(15/20); 39 = 14 + 25.
+- No mistake value lies near the right answer, so a correct answer never gets mistake feedback at the matching tolerance (`templates/inquiry.js`).
+- L1-02, L1-08: B_h is the adjacent side to I and B_v the opposite one; the hint's question leads to the right component.
+- L2-01, L2-08: the angle is from north, so the magnet's field is the opposite side; the hint is right. L2-07: 25° is the faulty result printed in the task.
+- L3-01: beside the magnet's middle its field points from N towards S, here south; 39 is the sum of parallel fields, as the feedback says.
+- No feedback gives the answer.
+- Hash 8a3df9484a932074 at the start and the end.

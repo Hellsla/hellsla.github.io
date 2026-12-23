@@ -6,10 +6,10 @@
   "note": "on load: U = 400 kV, P = 200 MW, l = 150 km, P_h = 1,5 MW (must run before any setup)"
  },
  {
-  "expr": "(() => { const R=document.querySelectorAll('#sim-root input[type=range]'); return R.length===3 && R[0].min==='20' && R[0].max==='400' && R[0].step==='10' && R[1].min==='50' && R[1].max==='500' && R[1].step==='50' && R[2].min==='10' && R[2].max==='300' && R[2].step==='10' ? 1 : 0 })()",
+  "expr": "(() => { const R=document.querySelectorAll('#sim-root input[type=range]'); return R.length===6 && R[0].min==='20' && R[0].max==='400' && R[0].step==='10' && R[1].min==='50' && R[1].max==='500' && R[1].step==='50' && R[2].min==='10' && R[2].max==='300' && R[2].step==='10' && R[3].min==='200' && R[3].max==='1000' && R[3].step==='50' && R[4].min==='50' && R[4].max==='500' && R[4].step==='50' && R[5].min==='20' && R[5].max==='200' && R[5].step==='10' ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "three sliders: U 20–400 kV by 10, P 50–500 MW by 50, l 10–300 km by 10"
+  "note": "sliders: U 20–400 kV by 10, P 50–500 MW by 50, l 10–300 km by 10, and for the transformer N1 200–1000 by 50, N2 50–500 by 50, R 20–200 Ω by 10"
  },
  {
   "expr": "(() => { const k=[...document.getElementById('sim-root').children].map(e=>e.tagName==='CANVAS'?'canvas':e.className); const c=k.findIndex(x=>x==='canvas'||/sim-canvas/.test(x)); return c>=0 && c<k.indexOf('controls') && k.indexOf('controls')<k.indexOf('readout') ? 1 : 0 })()",
@@ -24,10 +24,10 @@
   "note": "no Lisätietoja box; one legend line of at most 15 words"
  },
  {
-  "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='P,U,l' && P.U.unit==='kV' && P.P.unit==='MW' && P.l.unit==='km' ? 1 : 0 })()",
+  "expr": "(() => { const P=window.simAdapter && window.simAdapter.params; return P && Object.keys(P).sort().join(',')==='N1,N2,P,R,U,l,nakyma' && P.U.unit==='kV' && P.P.unit==='MW' && P.l.unit==='km' ? 1 : 0 })()",
   "expected": 1,
   "tol": 0,
-  "note": "adapter declares U (kV), P (MW) and l (km)"
+  "note": "adapter declares nakyma, U (kV), P (MW), l (km), n1, n2 and R"
  },
  {
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],400); I(R[1],200); I(R[2],150);",

@@ -14,7 +14,7 @@ a["fy4-14-L1-04"] = 0.450 * g + 1.20                # rising ball, positive up: 
 a["fy4-14-L1-05"] = 18 + 6.0                        # cyclist at constant velocity: F − F_v − F_r = 0 → F = 24 N
 a["fy4-14-L1-08"] = 1500 - 60.0 * g                 # error analysis: parachute opening, positive down: ΣF = mg − F_v = 588,6 − 1500 = −911,4 N, magnitude 911,4 N up
 # Level 2: two steps, a conversion or a rearrangement
-a["fy4-14-L2-01"] = 5.10e-3 * g                     # shuttlecock 5,10 g = 5,10·10⁻³ kg at terminal velocity: F_v = mg = 0,05003 N
+a["fy4-14-L2-01"] = 0.400 * g                       # shuttlecock, air resistance 60,0 % of the weight: mg − 0,600 mg = ma → a = 0,400 g = 3,92 m/s²
 a["fy4-14-L2-02"] = 70.0 * (g - 6.00)               # mg − F_v = ma → F_v = m(g − a) = 70,0 · 3,81 = 266,7 N
 a["fy4-14-L2-03"] = g + 0.250 / 57.0e-3             # rising tennis ball: −mg − F_v = ma → |a| = g + F_v/m = 14,196 m/s²
 a["fy4-14-L2-04"] = (450 + 180) / 1200              # car coasting: −F_v − F_r = ma → |a| = 630 N : 1200 kg = 0,525 m/s²

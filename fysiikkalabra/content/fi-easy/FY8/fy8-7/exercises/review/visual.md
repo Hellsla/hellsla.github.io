@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d647d5b2f8ebc0f5
+CONTENT-HASH: 49cedfcb442ecaa4
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] exercises.json fy8-7-L2-03 (task 7-13) feedback — "Pienen pisteen fotoneilla on enemmän energiaa" lacks the comparative — "Pienemmän pisteen fotoneilla on enemmän energiaa."
+- [Minor] task 7-18 graph at 360 px (figure unchanged) — tick numbers very small and the point's wavelength hard to read between 100 nm gridlines — widen the figure or add 20 nm minor ticks.
 
 ## Checked
-- Delta round 1: the diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, symbols, formulas or figures changed.
-- Opened (content/fi-easy/FY8/fy8-7/review/shots/): fy8-7-open-exercises-L2-1280-5 (task 7-15, "Lisätietotehtävä." then "Samasta puolijohteesta …").
-- The tag line stays as its own paragraph and the new capital works. The other three changed texts were read in the diff only.
-- Hash re-run at the end: unchanged.
+- Delta only, own captures from preview/fi-easy at 360 and 1280 px: every new mistake feedback (tasks 7-11, 7-12, 7-13, 7-19, 7-20, 7-22), each typed in and checked.
+- Opened solution of 7-19 ("vähintään 1,9 J"); reworded task 7-18 with its graph; reworded part c of 7-22.
+- 7-19 field: 1,81 and 1,9 accepted, 1,8 gives "Melkein oikein".
+- No katex-error, no horizontal overflow, no page errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

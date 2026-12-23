@@ -298,7 +298,7 @@
     {
       "id": "fy1-4-L2-07",
       "level": 2,
-      "text": "From each of two uniform metals, A and B, objects of different volumes made of the same material were produced, and the mass of each was weighed.\n\nPlot the data points of both materials in the same coordinate system and fit a separate line to each. How many times greater is the slope of the line of B than that of A? What does the slope mean in this graph, and which material is denser?",
+      "text": "Several objects of different volumes were made from each of two uniform metals, A and B, and each object was weighed.\n\nPlot the data points of both materials in the same coordinate system and fit a separate line to each. How many times greater is the slope of the line of B than that of A? What does the slope mean in this graph, and which material is denser?",
       "kind": [
         "data",
         "graph",

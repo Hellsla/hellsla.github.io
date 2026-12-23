@@ -37,5 +37,12 @@
       "term": "massaspektrometri",
       "explain": "Laite, joka erottelee hiukkaset massan mukaan. Kun vauhti ja varaus ovat samat, raskaamman hiukkasen rata kaartuu loivemmin."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-magneettivuon-tiheys": "Magneettikentän voimakkuus on $B$. Sen yksikkö on tesla (T).",
+    "fy6-11": "Sähkökenttä vaikuttaa varaukseen voimalla $F = |q|E$.",
+    "fy6-12": "Jännite $U$ antaa levosta lähtevälle hiukkaselle energian $|q|U$.",
+    "card:fy4-liike-energia": "Liike-energia on $\\tfrac12 mv^2$. Siitä voi laskea nopeuden $v$.",
+    "card:fy5-normaalikiihtyvyys": "Ympyräradalla kokonaisvoima on $\\tfrac{mv^2}{r}$. Se osoittaa keskelle."
+  }
 }

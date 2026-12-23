@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Coulombin laki",
+ "variantit": {
+  "co-mikro": {
+   "tilanne": {
+    "pallot": "Kaksi pientä varattua palloa roikkuu langoissa. Niiden varaukset ovat ${{q1}}\\,\\mu\\text{C}$ ja ${{q2}}\\,\\mu\\text{C}$, ja ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{cm}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+    "laatat": "Laboratoriossa on kaksi varattua metallipalloa. Niiden varaukset ovat ${{q1}}\\,\\mu\\text{C}$ ja ${{q2}}\\,\\mu\\text{C}$, ja ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{cm}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$."
+   },
+   "kysymys": "Laske varausten välisen sähköisen voiman suuruus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q_1={{q1}}\\,\\mu\\text{C}$, $Q_2={{q2}}\\,\\mu\\text{C}$, $r={{r}}\\,\\text{cm}$, $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$. Kysytty: voiman suuruus $F_E$.",
+    "**Periaate.** Coulombin laki: pistevarausten välinen voima on verrannollinen varausten tuloon ja kääntäen verrannollinen etäisyyden neliöön.",
+    "**Kaava.** $F_E=k\\,\\dfrac{Q_1Q_2}{r^2}$",
+    "**Muunnokset.** $1\\,\\mu\\text{C}=10^{-6}\\,\\text{C}$ ja $1\\,\\text{cm}=10^{-2}\\,\\text{m}$.",
+    "**Sijoitus.** $F_E=k\\,\\dfrac{Q_1Q_2}{r^2}$, kun $Q_1={{q1}}\\cdot10^{-6}\\,\\text{C}$, $Q_2={{q2}}\\cdot10^{-6}\\,\\text{C}$, $r={{r}}\\cdot10^{-2}\\,\\text{m}$ ja $k={{k}}\\cdot10^{9}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{C}^2}$",
+    "**Vastaus.** $F_E={{a}}\\,\\text{mN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{mN}$ on pienempi kuin sadan gramman kappaleen paino (noin $1\\,\\text{N}$), joten voima sopii pienille kappaleille. Samanmerkkiset varaukset hylkivät toisiaan."
+   ]
+  },
+  "co-nano": {
+   "tilanne": {
+    "muovi": "Kaksi muovinpalaa on saatu varattua hankaamalla. Niiden varaukset ovat ${{q1}}\\,\\text{nC}$ ja ${{q2}}\\,\\text{nC}$, ja ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{cm}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+    "hiukset": "Kaksi pientä styroksipalloa on varattu hankaamalla. Niiden varaukset ovat ${{q1}}\\,\\text{nC}$ ja ${{q2}}\\,\\text{nC}$, ja ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{cm}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$."
+   },
+   "kysymys": "Laske varausten välisen sähköisen voiman suuruus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q_1={{q1}}\\,\\text{nC}$, $Q_2={{q2}}\\,\\text{nC}$, $r={{r}}\\,\\text{cm}$, $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$. Kysytty: voiman suuruus $F_E$.",
+    "**Periaate.** Coulombin laki: pistevarausten välinen voima on verrannollinen varausten tuloon ja kääntäen verrannollinen etäisyyden neliöön.",
+    "**Kaava.** $F_E=k\\,\\dfrac{Q_1Q_2}{r^2}$",
+    "**Muunnokset.** $1\\,\\text{nC}=10^{-9}\\,\\text{C}$ ja $1\\,\\text{cm}=10^{-2}\\,\\text{m}$.",
+    "**Sijoitus.** $F_E=k\\,\\dfrac{Q_1Q_2}{r^2}$, kun $Q_1={{q1}}\\cdot10^{-9}\\,\\text{C}$, $Q_2={{q2}}\\cdot10^{-9}\\,\\text{C}$, $r={{r}}\\cdot10^{-2}\\,\\text{m}$ ja $k={{k}}\\cdot10^{9}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{C}^2}$",
+    "**Vastaus.** $F_E={{a}}\\,\\text{mN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{mN}$ on pienempi kuin sadan gramman kappaleen paino (noin $1\\,\\text{N}$), joten voima sopii pienille kappaleille. Samanmerkkiset varaukset hylkivät toisiaan."
+   ]
+  },
+  "co-metri": {
+   "tilanne": {
+    "vaunut": "Kaksi varattua Van de Graaffin generaattorin palloa on pöydällä. Niiden varaukset ovat ${{q1}}\\,\\mu\\text{C}$ ja ${{q2}}\\,\\mu\\text{C}$, ja ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{m}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$.",
+    "ilmassa": "Kaksi varattua metallikuulaa roikkuu eristävissä langoissa. Niiden varaukset ovat ${{q1}}\\,\\mu\\text{C}$ ja ${{q2}}\\,\\mu\\text{C}$, ja ne ovat samanmerkkiset. Keskipisteiden etäisyys on ${{r}}\\,\\text{m}$. Coulombin vakio on $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$."
+   },
+   "kysymys": "Laske varausten välisen sähköisen voiman suuruus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q_1={{q1}}\\,\\mu\\text{C}$, $Q_2={{q2}}\\,\\mu\\text{C}$, $r={{r}}\\,\\text{m}$, $k={{k}}\\cdot10^{9}\\,\\text{N}\\cdot\\text{m}^2/\\text{C}^2$. Kysytty: voiman suuruus $F_E$.",
+    "**Periaate.** Coulombin laki: pistevarausten välinen voima on verrannollinen varausten tuloon ja kääntäen verrannollinen etäisyyden neliöön.",
+    "**Kaava.** $F_E=k\\,\\dfrac{Q_1Q_2}{r^2}$",
+    "**Muunnokset.** $1\\,\\mu\\text{C}=10^{-6}\\,\\text{C}$, ja etäisyys on jo metreinä.",
+    "**Sijoitus.** $F_E=k\\,\\dfrac{Q_1Q_2}{r^2}$, kun $Q_1={{q1}}\\cdot10^{-6}\\,\\text{C}$, $Q_2={{q2}}\\cdot10^{-6}\\,\\text{C}$, $r={{r}}\\,\\text{m}$ ja $k={{k}}\\cdot10^{9}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{C}^2}$",
+    "**Vastaus.** $F_E={{a}}\\,\\text{mN}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: ${{a}}\\,\\text{mN}$ on pienempi kuin sadan gramman kappaleen paino (noin $1\\,\\text{N}$), joten voima sopii pienille kappaleille. Samanmerkkiset varaukset hylkivät toisiaan."
+   ]
+  }
+ },
+ "virheet": {
+  "co-ilman-nelio": "Etäisyys on jaettava toiseen potenssiin: Coulombin laissa nimittäjässä on $r^2$, ei $r$.",
+  "co-ilman-nelio-n": "Etäisyys on jaettava toiseen potenssiin: Coulombin laissa nimittäjässä on $r^2$, ei $r$.",
+  "co-ilman-nelio-m": "Etäisyys on jaettava toiseen potenssiin: Coulombin laissa nimittäjässä on $r^2$, ei $r$.",
+  "co-etuliite": "Tarkista etuliitteet: $1\\,\\mu\\text{C}=10^{-6}\\,\\text{C}$ ja $1\\,\\text{nC}=10^{-9}\\,\\text{C}$.",
+  "co-etuliite-n": "Tarkista etuliitteet: $1\\,\\mu\\text{C}=10^{-6}\\,\\text{C}$ ja $1\\,\\text{nC}=10^{-9}\\,\\text{C}$.",
+  "co-etuliite-m": "Tarkista etuliitteet: $1\\,\\mu\\text{C}=10^{-6}\\,\\text{C}$ ja $1\\,\\text{nC}=10^{-9}\\,\\text{C}$."
+ }
+}

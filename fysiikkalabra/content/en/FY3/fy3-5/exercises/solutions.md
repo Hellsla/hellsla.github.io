@@ -39,14 +39,14 @@
 **Reasonableness:** Energy leaves the gas by two routes and none comes in, so the internal energy must decrease and the gas must cool. The decrease equals the sum of the transfers out: $180\,\text{J} + 320\,\text{J} = 500\,\text{J}$.
 
 ## fy3-5-L1-05
-**Given:** the system is the escaping air; $W = -85\,\text{J}$ (the air does work on the surroundings), $Q = +15\,\text{J}$ (heat is transferred into the air)
-**Find:** the change in internal energy of the air $\Delta U$ with its sign
-**Principle:** Energy is conserved, so the change in internal energy is the sum of the heat and work. The air expands and does work, so $W$ is negative. Only a little heat has time to be transferred from the surroundings, because the release is fast.
-**Formula:** $\Delta U = Q + W$, and the quantity to find $\Delta U$ is already on the left-hand side of the equation
-**Conversions:** None needed: both transfers are given in joules.
-**Substitution:** $\Delta U = 15\,\text{J} + (-85\,\text{J}) = -70\,\text{J}$
-**Answer:** $-70\,\text{J}$, in whole joules, because both transfers are given in whole joules.
-**Reasonableness:** The expansion work takes away more energy than the heat brings in ($85\,\text{J} > 15\,\text{J}$), so the internal energy must decrease and the air must cool. This is why the valve feels cold when air is let out.
+**Given:** the system is the escaping air; $W = -85\,\text{J}$ (the air does work on the surroundings), $\Delta U = -70\,\text{J}$ (the internal energy decreases)
+**Find:** the quantity of heat $Q$ transferred into the air, with its sign
+**Principle:** Energy is conserved, so the change in internal energy is the sum of the heat and work. The air expands and does work, so $W$ is negative. The internal energy decreases, so $\Delta U$ is also negative.
+**Formula:** $\Delta U = Q + W$, so $Q = \Delta U - W$
+**Conversions:** None needed: both energies are given in joules.
+**Substitution:** $Q = -70\,\text{J} - (-85\,\text{J}) = +15\,\text{J}$
+**Answer:** $+15\,\text{J}$, in whole joules, because both energies are given in whole joules.
+**Reasonableness:** The work takes $85\,\text{J}$ from the air, but the internal energy decreases by only $70\,\text{J}$. So the difference of $15\,\text{J}$ must come in as heat from the surroundings, and $Q$ is positive.
 
 ## fy3-5-L2-01
 **Given:** the system is the air; the force of the piston on the air is given as a function of distance in the graph, $\Delta U = +45\,\text{J}$
@@ -66,7 +66,7 @@
 **Formula:** $$\begin{aligned} \Delta U &= Q + W \\ W &= 0 \\ Q_\text{in} &= Pt \\ Q &= Q_\text{in} - Q_\text{out} \\ \Delta U &= Pt - Q_\text{out} \end{aligned}$$
 **Conversions:** $P = 2.0\,\text{kW} = 2000\,\text{W}$, so that $Pt$ comes out in joules. Finally $1\,\text{kJ} = 1000\,\text{J}$.
 **Substitution:** $Pt = 2000\,\text{W} \cdot 90\,\text{s} = 180\,000\,\text{J} = 180\,\text{kJ}$. So $\Delta U = 180\,\text{kJ} - 20\,\text{kJ} + 0 = 160\,\text{kJ}$
-**Answer:** $160\,\text{kJ}$, two significant figures: the difference $180\,\text{kJ} - 20\,\text{kJ}$ is known to within ten kilojoules, because the heat $20\,\text{kJ}$ is given only that precisely.
+**Answer:** $160\,\text{kJ}$, two significant figures: the difference $180\,\text{kJ} - 20\,\text{kJ}$ is known to within ten kilojoules, because the energy $2.0\,\text{kW} \cdot 90\,\text{s} = 180\,\text{kJ}$ is known to two significant figures.
 **Reasonableness:** About $\tfrac{160}{180} \approx 89\,\%$ of the energy from the heating element stays in the water and only a small part escapes through the casing, which fits a well-insulated kettle. Roughly: $2\,\text{kW}$ for two minutes would be $240\,\text{kJ}$, so $90\,\text{s}$ gives about three quarters of that, or $180\,\text{kJ}$.
 
 ## fy3-5-L2-03
@@ -177,7 +177,7 @@
 **Formula:** $$\begin{aligned} \Delta U_\text{quick} &= Q + W = W \\ W &= \sum_i h\,\dfrac{F_i + F_{i+1}}{2} \\ \Delta U_\text{slow} &= Q_\text{slow} + W_\text{slow} = 0 \\ Q_\text{slow} &= -W_\text{slow} \end{aligned}$$
 **Conversions:** None needed: the force is in newtons and the distance in metres, so $1\,\text{N}\cdot\text{m} = 1\,\text{J}$.
 **Substitution:** Each force has two adjacent intervals around it, except at the ends; that is why half of each end force is taken. The sum is $$\begin{aligned} &25\,\text{N} + 62\,\text{N} + 78\,\text{N} \\ &+ 98\,\text{N} + 125\,\text{N} + 80\,\text{N} \\ &= 468\,\text{N} \end{aligned}$$. So $W = 0.04\,\text{m} \cdot 468\,\text{N} = 18.72\,\text{J}$, and $\Delta U = 0 + 18.72\,\text{J} = 18.72\,\text{J}$. In part c) $Q = -14.0\,\text{J}$.
-**Answer:** a) $W \approx 18.7\,\text{J}$. b) $\Delta U \approx 18.7\,\text{J}$, three significant figures. c) $Q = -14.0\,\text{J}$. In the quick compression there is no time for heat to be transferred out, so all the work stays as internal energy of the air and the temperature rises. In the slow compression the same energy is transferred as heat through the walls of the cylinder to the surroundings, so the internal energy and the temperature stay the same.
+**Answer:** a) $W \approx 19\,\text{J}$. b) $\Delta U \approx 19\,\text{J}$ (calculated $18.72\,\text{J}$), two significant figures like the distance $0.20\,\text{m}$. c) $Q = -14.0\,\text{J}$. In the quick compression there is no time for heat to be transferred out, so all the work stays as internal energy of the air and the temperature rises. In the slow compression the same energy is transferred as heat through the walls of the cylinder to the surroundings, so the internal energy and the temperature stay the same.
 **Reasonableness:** The average force is $\dfrac{18.72\,\text{J}}{0.20\,\text{m}} \approx 94\,\text{N}$, which lies between the initial force $50\,\text{N}$ and the final force $160\,\text{N}$. In the quick compression the internal energy increases more than the work needed in the slow one: $18.7\,\text{J} > 14.0\,\text{J}$. This fits the fact that when the piston is pushed quickly the pump gets hot and the air pressure rises higher, so the compression needs a larger force.
 
 ## fy3-5-L3-05

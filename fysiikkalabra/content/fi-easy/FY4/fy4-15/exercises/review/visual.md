@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d052dda5017415df
+CONTENT-HASH: 972a6b32ff645323
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy4-15-L2-11 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy4-15-L2-11-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the rewritten Periaate (cube of wind speed).
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

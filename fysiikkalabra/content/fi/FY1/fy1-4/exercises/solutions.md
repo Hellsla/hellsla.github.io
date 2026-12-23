@@ -194,6 +194,11 @@ Kuormat $600\,\text{g}$ ja $700\,\text{g}$ poikkeavat suorasta selvästi enemmä
 **Kysytty:** kulmakertoimen epävarmuus prosentteina kulmakertoimesta sekä vertailu omasta sovitetusta suorasta luettuun kulmakertoimeen
 **Periaate:** Jyrkempi ja loivempi suora kulkevat pisteiden kaistan läpi niin, että mittauspisteitä jää kummallekin puolelle, ja ne piirretään kaistan reunoille. Niiden ei tarvitse kulkea mittauspisteiden kautta. Ne rajaavat kulmakertoimelle arvioidun vaihteluvälin. Kulmakertoimen arvo on välin keskikohta ja epävarmuus puolet välin leveydestä, koska väli ulottuu epävarmuuden verran molemmille puolille keskikohdasta. Arvio on yksinkertainen eikä takaa, että todellinen arvo on välillä.
 **Kuvaajan lukeminen:** Piirretyt pisteet asettuvat likimain nousevalle suoralle. Jyrkempi suora nousee hetkien $1{,}0\,\text{s}$ ja $6{,}0\,\text{s}$ välillä $3{,}45\,\text{m} - 0{,}55\,\text{m} = 2{,}90\,\text{m}$ ja loivempi samalla välillä $3{,}05\,\text{m} - 0{,}95\,\text{m} = 2{,}10\,\text{m}$. Pisteiden joukon keskeltä silmämääräisesti piirretystä suorasta luettu kulmakerroin on noin $0{,}5\,\tfrac{\text{m}}{\text{s}}$.
+
+Kuvassa ovat mittauspisteet ja kolme suoraa, joihin voit verrata omaa piirrostasi.
+
+<svg data-fig="fy1-4/three-lines"></svg>
+
 **Kaava:** $$\begin{aligned} k_\text{max} &= \dfrac{\Delta s_\text{max}}{\Delta t} \\ k_\text{min} &= \dfrac{\Delta s_\text{min}}{\Delta t} \\ k &= \dfrac{k_\text{max} + k_\text{min}}{2} \\ \Delta k &= \dfrac{k_\text{max} - k_\text{min}}{2} \\ \varepsilon_k &= \dfrac{\Delta k}{k} \cdot 100\,\% \end{aligned}$$
 **Muunnokset:** Ei tarvita: kulmakertoimet saadaan yksikössä $\text{m/s}$, ja prosenttiosuus on yksikötön suhde kerrottuna luvulla $100$.
 **Sijoitus:** $k_\text{max} = \dfrac{2{,}90\,\text{m}}{5{,}0\,\text{s}} = 0{,}58\,\tfrac{\text{m}}{\text{s}}$ ja $k_\text{min} = \dfrac{2{,}10\,\text{m}}{5{,}0\,\text{s}} = 0{,}42\,\tfrac{\text{m}}{\text{s}}$. Keskiarvo $k = \dfrac{0{,}58 + 0{,}42}{2}\,\tfrac{\text{m}}{\text{s}} = 0{,}50\,\tfrac{\text{m}}{\text{s}}$ ja $\Delta k = \dfrac{0{,}58 - 0{,}42}{2}\,\tfrac{\text{m}}{\text{s}} = 0{,}080\,\tfrac{\text{m}}{\text{s}}$, joten $\dfrac{\Delta k}{k} \cdot 100\,\% = \dfrac{0{,}080}{0{,}50} \cdot 100\,\% = 16\,\%$

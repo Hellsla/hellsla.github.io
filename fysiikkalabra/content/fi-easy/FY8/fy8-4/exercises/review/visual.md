@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 59f5393d5d7185e9
+CONTENT-HASH: aac54e7f8992c1e7
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy8-4-L1-11 Järkevyys — "noin $10^{-21}$-osa siitä" reads slightly stiff — consider "noin $10^{-21}$ kertaa siitä" or "murto-osa $10^{-21}$ siitä".
+- [Minor] exercises.json fy8-4-L1-08 — "peili saa sitä heijastuksessa" is vague ("sitä") — "peili saa heijastuksessa liikemäärää".
+- [Minor] solution figure "liikemaarat" at 360 px — labels and value lines are very small — enlarge the figure text.
 
 ## Checked
-- Delta, changed Järkevyys line of fy8-4-L1-11 in capture fy8-4-open-exercises-1280-10: mosquito comparison ($2\,\text{mg}$, $1\,\text{m/s}$, $2\cdot10^{-6}\,\text{kg m/s}$) is inline LaTeX, units upright, decimal comma, block set apart and legible; surrounding chains and answer unchanged and intact.
-- Hash re-run at the end: unchanged.
+- Current content after the L1-08 change (packet rebuilt, preview rebuilt): the option and its feedback at 360 px (e4-2-0).
+- New momentum-triangle figure in the L3-05 solution, captured at 360 and 1280 px (opened 1280; same drawing seen at 360 in fi): matches the alt text.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

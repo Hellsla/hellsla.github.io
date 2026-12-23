@@ -111,7 +111,7 @@ joten kuvaaja, jonka pystyakselilla on $\ln(T - T_\text{huone})$ ja vaaka-akseli
 Ennen mittaamista päätä ja kirjaa ylös, mitä mittaat, miten ja kuinka pitkään, ja mitä pidät vakiona.
 
 ::: tuki O
-**Ohjattu.** Mittaat veden lämpötilaa $T$ ajan $t$ funktiona ja huoneen lämpötilaa $T_\text{huone}$ mittauksen alussa ja lopussa. Käytä noin $1\,\text{dl}$ vettä lasiastiassa, jonka alla on eristävä alusta, ja aloita, kun veden lämpötila on noin $60\,{}^\circ\text{C}$. Tallenna lämpötila anturilla esimerkiksi $10\,\text{s}$ välein ja jatka mittausta, kunnes veden ja huoneen lämpötilaero on pudonnut noin neljäsosaan alkuperäisestä. Jos käytät lämpömittaria ja kelloa, lue lämpötila minuutin välein. Pidä astia, vesimäärä ja paikka samoina koko mittauksen ajan, äläkä siirrä astiaa.
+**Ohjattu.** Mittaat veden lämpötilaa $T$ ajan $t$ funktiona ja huoneen lämpötilaa $T_\text{huone}$ mittauksen alussa ja lopussa. Käytä noin $1\,\text{dl}$ vettä lasiastiassa, jonka alla on eristävä alusta, ja aloita, kun veden lämpötila on noin $55\,{}^\circ\text{C}$. Tallenna lämpötila anturilla esimerkiksi $10\,\text{s}$ välein ja jatka mittausta, kunnes veden ja huoneen lämpötilaero on pudonnut noin neljäsosaan alkuperäisestä. Jos käytät lämpömittaria ja kelloa, lue lämpötila minuutin välein. Pidä astia, vesimäärä ja paikka samoina koko mittauksen ajan, äläkä siirrä astiaa.
 :::
 
 ::: tuki OO
@@ -152,7 +152,7 @@ Voit käyttää esimerkiksi tällaista taulukkoa. Jos anturi tallentaa satoja lu
 | | | | |
 | | | | |
 
-Kaada kuuma vesi astiaan, aseta anturi paikalleen ja odota hetki, että anturi ja astia ovat lämmenneet veden lämpöisiksi, ennen kuin aloitat ajanoton. Aivan ensimmäisten lukemien aikana lämpötila laskee nopeasti myös siksi, että vesi lämmittää astiaa ja anturia.
+Sekoita kuumaan veteen viileää vettä niin, että lämpötila on hieman yli $60\,{}^\circ\text{C}$. Kaada vesi astiaan, aseta anturi paikalleen ja odota hetki, että anturi ja astia ovat lämmenneet veden lämpöisiksi, ennen kuin aloitat ajanoton. Aivan ensimmäisten lukemien aikana lämpötila laskee nopeasti myös siksi, että vesi lämmittää astiaa ja anturia.
 :::
 
 Muista mittausepävarmuus: kirjaa, kuinka tarkasti mittarit näyttävät lämpötilan, ja mittaa huoneen lämpötila sekä mittauksen alussa että lopussa. [[apua:fy1-3|Mittausepävarmuuden arvioiminen]]

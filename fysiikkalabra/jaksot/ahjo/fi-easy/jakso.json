@@ -85,6 +85,8 @@
     "lesson_teacher": "Opettajalle: valmistelut ja ajankäyttö",
     "lesson_time": "Ajankäyttö",
     "lesson_prep": "Valmistelut",
+    "lesson_predict": "Arvaus",
+    "lesson_decide": "Päätä ja perustele",
     "lesson_levels": [
       "Kokeile",
       "Muokkaa",
@@ -158,6 +160,8 @@
     "lesson_n": "Tunti {n}",
     "lesson_of": "Tunti {n}/{m}",
     "lesson_open": "Avaa tunti {n}",
+    "lesson_timer": "Ajastin 10 min",
+    "lesson_timer_href": "tyokalut/luokka/ajastin.html?min=10",
     "lesson_back": "Takaisin: {t}",
     "lesson_prev": "Edellinen tunti",
     "lesson_next": "Seuraava tunti",
@@ -392,7 +396,10 @@
           ],
           "peer": "Näytä valosi vierustoverille. Kokeilkaa, kenen kuori levittää valoa tasaisimmin. Kerro hänelle yksi oma idea.",
           "goal": "Opit virtapiirin osat. Opit, miksi LED toimii vain toisin päin.",
-          "safety_note": "Nappiparisto on vaarallinen, jos sen nielee. Pidä paristo pöydällä. Älä laita sitä suuhun. Palauta se opettajalle tunnin lopussa. Älä koske pariston molempiin puoliin metallilla. Paristo voi kuumentua."
+          "safety_note": "Nappiparisto on vaarallinen, jos sen nielee. Pidä paristo pöydällä. Älä laita sitä suuhun. Palauta se opettajalle tunnin lopussa. Älä koske pariston molempiin puoliin metallilla. Paristo voi kuumentua.",
+          "predict": "Arvaa ennen kuin käännät LEDin: syttyykö LED myös toisin päin?",
+          "decide": "Valitse kuoren materiaali ja muoto. Valitse se, joka levittää valoa mielestäsi parhaiten. Kirjoita perustelu päiväkirjaan.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Laita LEDit, nappiparistot ja kuorimateriaalit pöydälle. Kokeile itse yksi valo ennen tuntia."}
         },
         {
           "title": "Turvallinen työskentely",
@@ -418,7 +425,10 @@
             "3d-tulostus",
             "onnettomuus"
           ],
-          "goal": "Opit Ahjon säännöt. Opit, mikä ero on perehdytyksellä, ajokortilla ja laitteen käyttöluvalla."
+          "goal": "Opit Ahjon säännöt. Opit, mikä ero on perehdytyksellä, ajokortilla ja laitteen käyttöluvalla.",
+          "predict": "Arvaa ennen etsimistä: mitä viisi turvallisuuteen liittyvää asiaa löydät tilasta?",
+          "decide": "Valitse, mikä vaara tulee ohjekorttiin ensimmäiseksi. Kirjoita, miksi valitsit sen.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Sovi, mihin laitteisiin tällä tunnilla perehdytään ja kuka antaa käyttöluvan. Kerro ennen tuntia, mitä saa kuvata."}
         },
         {
           "title": "3D-mallinnuksen perusteet",
@@ -446,7 +456,10 @@
             "avaimenpera-pohja"
           ],
           "peer": "Näytä keskeneräinen malli vierustoverille. Kysy häneltä yksi asia, jossa tarvitset apua.",
-          "goal": "Opit tekemään 3D-mallin ja tallentamaan sen tulostusta varten."
+          "goal": "Opit tekemään 3D-mallin ja tallentamaan sen tulostusta varten.",
+          "predict": "Arvaa: kuinka monta millimetriä reiän ja reunan väliin jää? Tarkista se mallista.",
+          "decide": "Valitse reiän paikka ja koko. Kirjoita, miksi avaimenperä kestää niillä.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Jaa avaimenperän pohja opiskelijoille. Tarkista Tinkercad-tunnukset. Sovi, mihin STL-tiedostot tallennetaan."}
         },
         {
           "title": "Mittatarkka malli",
@@ -461,7 +474,8 @@
           "output": "Sovitekokeen tulos. Oma kansi tai tulppa 3D-mallina. Mitta on tarkistettu koerenkaalla.",
           "output_plus": "Taulukko siitä, miten välys riippuu tulostussuunnasta.",
           "guides": [
-            "ahjo-3d-mallinnus"
+            "ahjo-3d-mallinnus",
+            "fy1-3"
           ],
           "needs": [
             "tietokone ja Tinkercad",
@@ -477,7 +491,10 @@
             "sovitekoe"
           ],
           "goal": "Opit mittaamaan työntömitalla. Opit tekemään osan, joka sopii toiseen osaan.",
-          "wait": "Jos tulostin on varattu, mittaa sovitekokeen tappi ja reiät työntömitalla. Laske, kuinka suuri rako jää. Tarkista sillä aikaa oman mallisi mitat. Tulosta koerengas, kun tulostin vapautuu."
+          "wait": "Jos tulostin on varattu, mittaa sovitekokeen tappi ja reiät työntömitalla. Laske, kuinka suuri rako jää. Tarkista sillä aikaa oman mallisi mitat. Tulosta koerengas, kun tulostin vapautuu.",
+          "predict": "Arvaa ennen kokeilua: mihin renkaaseen tappi menee tiukasti mutta ilman voimaa?",
+          "decide": "Valitse oman kantesi tai tulppasi välys sovitekokeen avulla. Kirjoita, miksi se sopii käyttöön.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Tulosta sovitekoe ennen tuntia ja kokeile renkaat itse. Varaa työntömitat ja mitattavat esineet."}
         },
         {
           "title": "Mallista tulosteeksi",
@@ -492,7 +509,9 @@
           "output": "Tulostettu palkki. Kerrot, miksi valitsit täytön ja tulostussuunnan. Kerrot, kuinka paljon palkki kantoi.",
           "output_plus": "Kahden palkin vertailu taulukkona: kuorma omaa massaa kohti.",
           "guides": [
-            "ahjo-3d-tulostus"
+            "ahjo-3d-tulostus",
+            "fy5-2",
+            "fy1-7"
           ],
           "needs": [
             "tietokone ja PrusaSlicer",
@@ -511,7 +530,10 @@
             "kuormituskoe"
           ],
           "goal": "Opit, miten täyttö ja tulostussuunta vaikuttavat siihen, kuinka paljon palkki kestää.",
-          "wait": "Jos tulostin on varattu, testaa opettajan valmiiksi tulostamaa palkkia. Katso sillä aikaa PrusaSlicerista, kuinka kauan oma palkkisi tulostuu. Arvaa, kestääkö se enemmän vai vähemmän. Testaa oma palkki, kun se on valmis."
+          "wait": "Jos tulostin on varattu, testaa opettajan valmiiksi tulostamaa palkkia. Katso sillä aikaa PrusaSlicerista, kuinka kauan oma palkkisi tulostuu. Arvaa, kestääkö se enemmän vai vähemmän. Testaa oma palkki, kun se on valmis.",
+          "predict": "Arvaa ennen koetta: kuinka paljon palkki kantaa?",
+          "decide": "Päätä, millä täytöllä ja tulostussuunnalla tekisit palkin. Kirjoita perustelu. Voit kokeilla valintaasi Muokkaa-tasolla.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Tulosta vertailupalkki ennen tuntia ja kokeile kuormituskoe itse. Varaa kirjapinot, pussit ja kuormat."}
         },
         {
           "title": "Tulosteen arviointi ja korjaaminen",
@@ -526,7 +548,8 @@
           "output": "Vertailu ennen ja jälkeen. Kuva ja mitat molemmista versioista. Kerrot, paransiko muutos tulostetta.",
           "output_plus": "Kuvallinen virheopas: virhe, syy ja korjaus.",
           "guides": [
-            "ahjo-3d-tulostus"
+            "ahjo-3d-tulostus",
+            "fy1-3"
           ],
           "needs": [
             "virhelaatikon tulosteet",
@@ -539,12 +562,16 @@
           ],
           "starters": [
             "kalibrointikuutio",
-            "ennen-jalkeen"
+            "ennen-jalkeen",
+            "vertaispalaute"
           ],
-          "peer": "Kerro toiselle parille yksi asia, joka epäonnistui, ja yksi asia, joka onnistui. Mitä muutit? Mitä siitä seurasi?",
+          "peer": "Kerro toiselle parille yksi asia, joka epäonnistui, ja yksi asia, joka onnistui. Mitä muutit? Mitä siitä seurasi? Kirjoita toisen parin työstä korttiin kaksi havaintoa ja yksi kysymys.",
           "goal": "Opit tunnistamaan tulostusvirheitä. Mittaat, paransiko korjaus tulostetta.",
           "wait": "Jos tulostin on varattu, mittaa luokan vanhoja koekuutioita. Vertaa mittoja malliin. Päätä, mitä asetusta muutat. Kirjoita arvaus ennen kuin tulostat.",
-          "safety_note": "Irrota tuloste vasta, kun pöytä on jäähtynyt. Tee niin kuin opettaja näyttää. Älä laita kättä tulostimeen, kun se liikkuu."
+          "safety_note": "Irrota tuloste vasta, kun pöytä on jäähtynyt. Tee niin kuin opettaja näyttää. Älä laita kättä tulostimeen, kun se liikkuu.",
+          "predict": "Arvaa ennen mittausta: kuinka paljon tulosteesi mitta eroaa mallista?",
+          "decide": "Valitse yksi asetus, jota muuttaisit. Valitse kohta, josta mittaat. Kirjoita, miksi valitsit ne.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Kerää virhelaatikkoon epäonnistuneita tulosteita. Varaa työntömitat. Varmista, että koekappaleen ehtii tulostaa."}
         },
         {
           "title": "Virtapiiri ja komponentit",
@@ -553,25 +580,30 @@
           "start": "Laita LED ja 330 ohmin vastus koekytkentälevylle kuvan mukaan. Vie johdot Arduinon 5V-pinniin ja GND-pinniin. Kytke USB-johto. LED syttyy. Ohjelmaa ei tarvita.",
           "levels": {
             "try": "Rakenna piiri kuvan mukaan. Irrota aina USB-johto, kun muutat kytkentää.",
-            "modify": "Lisää toinen LED sarjaan. Sarjassa virta kulkee molempien LEDien läpi peräkkäin. Lisää sitten LED rinnan. Rinnan kummallakin LEDillä on oma reitti. Jokainen rinnan oleva LED tarvitsee oman 330 ohmin vastuksen. Kummassa LEDit loistavat kirkkaammin? Miksi?",
+            "modify": "Lisää toinen LED sarjaan. Sarjassa virta kulkee molempien LEDien läpi peräkkäin. Lisää sitten LED rinnan. Rinnan kummallakin LEDillä on oma reitti. Jokainen rinnan oleva LED tarvitsee oman 330 ohmin vastuksen. Kummassa LEDit loistavat kirkkaammin? Miksi? Vaihda lopuksi toisen haaran 330 ohmin vastuksen tilalle 1 kilo-ohmin vastus. Vertaa kirkkautta.",
             "challenge": "Laske vastus Ohmin lailla. Mittaa virta yleismittarilla. Vertaa mittausta laskuun."
           },
           "output": "LED-piiri, joka toimii. Kerrot, mikä ero on sarjaankytkennällä ja rinnankytkennällä.",
           "output_plus": "Etuvastuksen laskelma Ohmin lailla ja sitä vastaava mitattu virta.",
           "guides": [
             "ahjo-led-piiri",
-            "fy6-3"
+            "fy6-3",
+            "fy6-4"
           ],
           "needs": [
             "Arduino Uno ja USB-kaapeli (vain virtalähteenä)",
             "koekytkentälevy ja 4–6 johdinta",
-            "kaksi LEDiä ja kaksi 330 Ω:n vastusta",
-            "yleismittari haasteeseen"
+            "kaksi punaista LEDiä ja kaksi 330 Ω:n vastusta",
+            "yleismittari haasteeseen",
+            "1 kilo-ohmin vastus"
           ],
           "safety": [
             "elektroniikka"
           ],
-          "goal": "Opit kytkemään LEDin ja vastuksen. Opit, mikä ero on sarjaan- ja rinnankytkennällä."
+          "goal": "Opit kytkemään LEDin ja vastuksen. Opit, mikä ero on sarjaan- ja rinnankytkennällä.",
+          "predict": "Arvaa ennen kytkemistä: miten LEDin kirkkaus muuttuu, jos vastus on suurempi?",
+          "decide": "Valitse, millä vastuksella tekisit oman merkkivalon. Perustele: miten suurempi vastus muuttaa virtaa ja kirkkautta?",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Rakenna malliksi yksi piiri. Laita tarvikkeet valmiiksi pareittain."}
         },
         {
           "title": "Mittaaminen yleismittarilla",
@@ -579,29 +611,36 @@
           "text": "Jännitteen, virran ja resistanssin mittaaminen oikein kytkettynä.",
           "start": "Mittaa uuden AA-pariston jännite. Mittaa käytetyn AA-pariston jännite. Kumpi on uusi?",
           "levels": {
-            "try": "Kytke LED ja 330 ohmin vastus paristokoteloon. Mittaa jännite. Kytke silloin mittari rinnan pariston kanssa. Mittaa virta. Kytke silloin mittari sarjaan piiriin ja valitse mA-alue. Arvioi sitten, kuinka kauan paristo kestää. Jaa pariston kapasiteetti virralla. Kapasiteetti kerrotaan milliampeeritunteina eli mAh. Virta kerrotaan milliampeereina eli mA. Tulos on tunteja. Tulos on vain arvio. Paristo kestää eri ajan eri virralla ja eri lämpötilassa. Lisäksi jännite laskee, kun paristo tyhjenee.",
-            "modify": "Valitse itse laite, esimerkiksi LED, moottori tai summeri. Mittaa sen virta eri tilanteissa.",
-            "challenge": "Mittaa virta myös moottorilla tai summerilla. Vertaa arvioita. Mieti, miksi paristo voi oikeasti kestää eri ajan."
+            "try": "Kytke LED ja 330 ohmin vastus paristokoteloon. Mittaa jännite. Kytke silloin mittari rinnan pariston kanssa. Mittaa virta. Kytke silloin mittari sarjaan piiriin ja valitse mA-alue. Arvioi sitten, kuinka kauan paristo kestää. Jaa pariston kapasiteetti virralla. Kapasiteetti kerrotaan milliampeeritunteina eli mAh. Virta kerrotaan milliampeereina eli mA. Tulos on tunteja. Tulos on vain arvio. Paristo kestää eri ajan eri virralla ja eri lämpötilassa. Lisäksi jännite laskee, kun paristo tyhjenee. Vertaa arvaustasi laskettuun arvioon.",
+            "modify": "Valitse itse laite, esimerkiksi LED tai summeri. Mittaa sen virta eri tilanteissa.",
+            "challenge": "Mittaa virta myös summerilla. Vertaa arvioita. Mieti, miksi paristo voi oikeasti kestää eri ajan."
           },
           "output": "Jännite ja virta mitattuna yksiköiden kanssa. Arvio siitä, kuinka monta tuntia paristo kestää.",
           "output_plus": "Usean laitteen kestoarviot ja pohdinta siitä, miksi arvio ei ole tarkka ennuste.",
           "guides": [
-            "fy6-2"
+            "ahjo-yleismittari",
+            "fy6-2",
+            "fy6-9"
           ],
           "needs": [
             "yleismittari",
-            "uusi ja käytetty AA-paristo",
+            "uusi ja käytetty AA-paristo mittaamiseen, kaksi hyväkuntoista AA-paristoa paristokoteloon",
             "paristokotelo 2 × AA johtimilla",
-            "LED ja 330 Ω:n vastus"
+            "punainen LED ja 330 Ω:n vastus",
+            "3 V:n aktiivinen summeri"
           ],
           "safety": [
             "elektroniikka"
           ],
           "starters": [
-            "pariston-kesto"
+            "pariston-kesto",
+            "itsearviointi"
           ],
           "goal": "Opit mittaamaan jännitteen ja virran yleismittarilla oikein. Arvioit, kuinka kauan paristo kestää.",
-          "safety_note": "Kun mittaat jännitettä, kytke mittari rinnan. Kun mittaat virtaa, kytke mittari sarjaan. Älä koskaan kytke virtaa mittaavaa mittaria suoraan pariston napoihin. Se on oikosulku, ja mittarin sulake voi palaa."
+          "safety_note": "Kun mittaat jännitettä, kytke mittari rinnan. Kun mittaat virtaa, kytke mittari sarjaan. Älä koskaan kytke virtaa mittaavaa mittaria suoraan pariston napoihin. Se on oikosulku, ja mittarin sulake voi palaa.",
+          "predict": "Arvaa ennen mittausta: kuinka monta tuntia paristo jaksaa pitää LEDin päällä?",
+          "decide": "Perustele: miksi mittari on sarjassa, kun mittaat virtaa?",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Tarkista, että mittarit ja niiden virta-alueen sulakkeet toimivat. Erottele uudet ja käytetyt paristot."}
         },
         {
           "title": "Arduinon ensimmäinen ohjelma",
@@ -627,7 +666,10 @@
             "elektroniikka"
           ],
           "peer": "Näytä valorytmisi parille. Arvaako hän, mitä rytmi esittää?",
-          "goal": "Opit ohjelmoimaan Arduinon niin, että LED vilkkuu."
+          "goal": "Opit ohjelmoimaan Arduinon niin, että LED vilkkuu.",
+          "predict": "Arvaa ennen lataamista: miten valo muuttuu, kun pienennät delay-lukua?",
+          "decide": "Valitse oman valorytmisi viiveet. Perustele, miksi valitsit ne.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Asenna Arduino IDE koneille. Kokeile, että Blink latautuu."}
         },
         {
           "title": "Anturit ja syötteet",
@@ -640,9 +682,11 @@
             "challenge": "Muuta lukemat jännitteeksi. Kerää mittaussarja. Piirrä kuvaaja yksiköiden kanssa."
           },
           "output": "Anturin lukemat näkyvät sarjaplotterissa. Oma laite, joka reagoi anturiin.",
-          "output_plus": "Kalibroitu mittaussarja ja kuvaaja yksiköineen.",
+          "output_plus": "Kalibroitu mittaussarja ja kuvaaja yksikköineen.",
           "guides": [
-            "ahjo-sarjaplotteri"
+            "ahjo-sarjaplotteri",
+            "fy6-4",
+            "fy1-4"
           ],
           "needs": [
             "Arduino Uno ja USB-kaapeli",
@@ -656,7 +700,10 @@
           "starters": [
             "sarjaplotteri"
           ],
-          "goal": "Opit lukemaan anturia. Opit lukemaan käyrää sarjaplotterista."
+          "goal": "Opit lukemaan anturia. Opit lukemaan käyrää sarjaplotterista.",
+          "predict": "Arvaa ennen peittämistä: mikä lukema näkyy huoneen valossa? Mikä lukema näkyy, kun anturi on peitetty?",
+          "decide": "Valitse omien mittaustesi avulla raja. Rajaa pienempi lukema tarkoittaa pimeää. Perustele valintasi.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Lataa sarjaplotterin ohjelma ja kokeile kytkentä itse ennen tuntia."}
         },
         {
           "title": "Moottorit ja toimilaitteet",
@@ -672,7 +719,8 @@
           "output_plus": "Valoa seuraava servo.",
           "guides": [
             "ahjo-servo",
-            "fy7-4"
+            "fy7-4",
+            "fy5-1"
           ],
           "needs": [
             "Arduino Uno ja USB-kaapeli",
@@ -683,7 +731,10 @@
             "elektroniikka"
           ],
           "peer": "Jatka toisen parin hahmoa. Lisää siihen yksi liike. Kirjoita päiväkirjaan, kenen työtä jatkoit.",
-          "goal": "Opit ohjaamaan servoa ohjelmalla ja nupilla."
+          "goal": "Opit ohjaamaan servoa ohjelmalla ja nupilla.",
+          "predict": "Arvaa: mihin asentoon servo kääntyy, kun nuppi on puolivälissä?",
+          "decide": "Valitse mekanismisi kulmat ja varren pituus. Perustele valintasi.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Kokeile Knob-esimerkki itse. Varaa pahvia ja teippiä."}
         },
         {
           "title": "Robotti liikkeelle",
@@ -772,7 +823,10 @@
             "tyokalut"
           ],
           "peer": "Lisää luokan ideapankkiin yksi idea, jota et itse valinnut. Joku muu voi tarvita sitä.",
-          "goal": "Opit suunnittelemaan pienen laitteen."
+          "goal": "Opit suunnittelemaan pienen laitteen.",
+          "predict": "Arvaa: mikä kohta miniprojektissa on vaikein?",
+          "decide": "Valitse ongelma ja onnistumisen mittari. Päätä, mitä jätät pois. Kirjoita perustelut päiväkirjaan.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Laita näkyville miniprojektin vaihtoehdot ja opiskelijoiden aiemmat työt. Varaa aikaa suunnitelmien hyväksymiseen."}
         },
         {
           "title": "Miniprojekti",
@@ -803,7 +857,10 @@
           ],
           "peer": "Tunnin puolivälissä on lyhyt näyttö. Näytä keskeneräinen laitteesi. Kysy yksi asia, jossa tarvitset apua.",
           "goal": "Opit rakentamaan, testaamaan ja parantamaan omaa laitetta.",
-          "wait": "Jos tulostin on varattu, tee osa ensin pahvista tai teipistä. Testaa muu laite sen kanssa."
+          "wait": "Jos tulostin on varattu, tee osa ensin pahvista tai teipistä. Testaa muu laite sen kanssa.",
+          "predict": "Arvaa ennen testiä: mitä mittarisi näyttää?",
+          "decide": "Valitse testin avulla yksi muutos. Kirjoita, miksi valitsit sen.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Kerää tarvikkeet ryhmittäin suunnitelmien mukaan. Sovi tulostusjärjestys."}
         },
         {
           "title": "Esittely ja itsearviointi",
@@ -831,7 +888,14 @@
           ],
           "safety_note": "Esittelyssä laite on lähellä yleisöä. Tarkista, ettei siinä ole kuumia osia, teräviä reunoja tai irtonaisia johtoja.",
           "peer": "Kokeile kahden muun laitetta. Kerro kummallekin yksi asia, joka on hyvin. Kerro myös yksi idea, jolla laite voisi parantua.",
-          "goal": "Opit esittelemään työsi ja arvioimaan omaa oppimistasi."
+          "goal": "Opit esittelemään työsi ja arvioimaan omaa oppimistasi.",
+          "starters": [
+            "itsearviointi",
+            "vertaispalaute"
+          ],
+          "predict": "Arvaa: mitä yleisö kysyy laitteestasi ensimmäiseksi?",
+          "decide": "Valitse esitystapa ja yksi tulos, jonka näytät. Perustele valintasi.",
+          "teacher": {"time": "Aloita heti 10 min. Ennuste ja päätös 5 min. Kokeile 20 min. Muokkaa tai Haasta itsesi 25 min. Koonti 10 min. Siivous 5 min.", "prep": "Sovi esittelyjärjestys ja esittelypaikat. Tulosta itsearviointi- ja vertaispalautepohjat tai jaa ne tiedostoina."}
         }
       ],
       "final": {
@@ -891,7 +955,7 @@
           "kokeiletko ja kehitätkö ratkaisuja",
           "kirjaatko työsi ja arvioitko omaa oppimistasi"
         ],
-        "note": "Hieno laite ei yksin ratkaise arviota. Myös kokeilu, joka ei onnistunut, voi saada hyvän arvion, kun perustelet, mitä teit. Arviointi on luonnos. Opettaja päättää painotukset."
+        "note": "Hieno laite ei yksin ratkaise arviota. Myös kokeilu, joka ei onnistunut, voi saada hyvän arvion, kun perustelet, mitä teit. Arviointi on luonnos. Opettaja päättää painotukset.", "criteria": {"caption": "Mitä hyvä osaaminen näyttää", "head": ["Kriteeri", "Taso hyvä", "Näyttö"], "rows": [["Turvallinen työskentely", "Irrotat virran ennen kuin muutat kytkentää. Testaat robotin ensin pyörät ilmassa. Palautat paristot.", "Opettajan havainto, ajokortin kohdat 1–5"], ["Tarkka valmistus", "Mittaat työntömitalla. Kerrot mitan ja yksikön. Vertaat mittaa malliin.", "Tuntien 4 ja 6 mittaukset"], ["Sähkö ja mittaaminen", "Kytket mittarin oikein ilman apua. Selität, miten sarjaankytkentä ja rinnankytkentä eroavat.", "Tunnin 8 mittaukset, suullinen kysymys"], ["Ohjelmointi", "Muutat valmista ohjelmaa. Kerrot, mitä muutos teki.", "Tuntien 9–11 ohjelmat"], ["Kokeilu ja kehittäminen", "Ennustat ja testaat. Teet yhden muutoksen, jonka perustelet. Testaat uudelleen.", "Miniprojektin kehityskierros"], ["Dokumentointi", "Kirjoitat joka tunnilta päivätyn merkinnän: tavoite, päätös ja seuraava askel.", "Projektipäiväkirja"]]}
       }
     },
     {
@@ -2218,6 +2282,16 @@
       "courses": [
         "AHJO1",
         "AHJO2"
+      ]
+    },
+    {
+      "id": "ahjo-yleismittari",
+      "category": "elektroniikka",
+      "title": "Yleismittari: jännite ja virta",
+      "text": "Mittaat pariston jännitteen ja LED-piirin virran. Arvioit, kuinka kauan paristo kestää.",
+      "status": "draft",
+      "courses": [
+        "AHJO1"
       ]
     },
     {
@@ -3671,7 +3745,7 @@
         "paperi ja kynät tai taulukkolaskentaohjelma"
       ],
       "levels": {
-        "try": "Kokoa luokan paristomittaukset yhteen taulukkoon yksiköineen.",
+        "try": "Kokoa luokan paristomittaukset yhteen taulukkoon yksikköineen.",
         "modify": "Tee tuloksista juliste, jossa kuva kertoo tuloksen ilman pitkää tekstiä.",
         "challenge": "Laske keskiarvo ja vaihteluväli ja merkitse ne julisteeseen."
       }
@@ -3930,6 +4004,18 @@
       "id": "testisuunnitelma",
       "file": "testisuunnitelma.csv",
       "title": "Testisuunnitelman pohja (CSV)",
+      "note": "pohja taulukkolaskentaan"
+    },
+    {
+      "id": "itsearviointi",
+      "file": "itsearviointi.csv",
+      "title": "Itsearviointi: ajokortin osaamislista (CSV)",
+      "note": "pohja taulukkolaskentaan"
+    },
+    {
+      "id": "vertaispalaute",
+      "file": "vertaispalaute.csv",
+      "title": "Vertaispalautekortti (CSV)",
       "note": "pohja taulukkolaskentaan"
     },
     {

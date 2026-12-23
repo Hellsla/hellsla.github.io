@@ -1,6 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: bbd7244a0d911e1e
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: d92dad30b529c5ec
 
-1. Blocking: none
-2. Checked: One box (after the "Some rows need more words" paragraph): ten times hotter than the Sun's core. Answer matches the text ($150$ vs $15$ million $^\circ\text{C}$, ratio 10, Sun's core far denser); the conclusion that temperature alone does not decide the fusion rate is correct and follows from the paragraph. Numbers and units in LaTeX. Guardrails: no conflict.
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review only (diff origin/main..4d202cbb, and the text around it); the rest of the unit was not judged again.
+- NIF cell: the target gave 3.15 MJ for 2.05 MJ of laser light, so the new wording is right.
+- Tritium from fission reactors today, bred from lithium in a power plant: right, and the same in the table and the sorting feedback.

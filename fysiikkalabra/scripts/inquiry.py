@@ -275,6 +275,8 @@ def validate(folder, inquiry, lesson_md):
             if not isinstance(a.get("locked"), list): errs.append(f"{path}.locked: the parameters held constant (a list, may be empty)")
             elif isinstance(a.get("vary"), str) and a["vary"] in a["locked"]: errs.append(f"{path}.locked: the varied parameter cannot be locked")
             if not isinstance(a.get("measure"), list) or not a["measure"]: errs.append(f"{path}.measure: the simState keys to record")
+            for i, m in enumerate(a["measure"] if isinstance(a.get("measure"), list) else []):
+                if isinstance(m, dict) and "decimals" in m and (type(m["decimals"]) is not int or not 0 <= m["decimals"] <= 6): errs.append(f"{path}.measure[{i}].decimals: how many decimals the table shows (0–6)")
             if "min" in a and (not isinstance(a["min"], int) or a["min"] < 1): errs.append(f"{path}.min: measurements before the linked predictions are revealed")
             for key in ("units", "names"):
                 if key in a and (not isinstance(a[key], dict) or not all(isinstance(v, str) for v in a[key].values())): errs.append(f"{path}.{key}: {{param: text}}")
@@ -486,6 +488,12 @@ def answer_label(unit):
     return T("inquiry.answer_in", unit=unit) if unit.strip() else T("inquiry.answer")
 
 
+def minus_keys(html):
+    """An iPhone's decimal pad has no minus sign. When some answer of a page is negative, every number field of the page opens the
+    full keyboard: the same for all, so that the keyboard does not give the sign away. build.py rebase() calls it for each page."""
+    return html.replace('inputmode="decimal"', 'inputmode="text"') if 'data-answer="-' in html else html
+
+
 def numeric_html(a, md, aid):
     unit = esc(a.get("unit", ""))
     # a mistake's feedback may carry Markdown (a chapter link "[*…*](fy7-10.html)"): it goes to the page as HTML too
@@ -578,6 +586,8 @@ def experiment_html(a, md, lid):
     vary_plain = plain_label(names.get(a["vary"], a["vary"]) + (f" ({units[a['vary']]})" if units.get(a["vary"]) else ""))
     cols = "".join(f'<th data-plain="{esc(plain_label(l))}">{tex_name(l)}</th>' for l in labels)   # data-plain: the heading in the exported table
     measure = json.dumps([m["key"] if isinstance(m, dict) else m for m in a["measure"]])
+    places = {m["key"]: m["decimals"] for m in a["measure"] if isinstance(m, dict) and "decimals" in m}
+    places_attr = f" data-decimals='{esc(json.dumps(places))}'" if places else ""
     pr, predict, result = a.get("predict"), "", ""
     if pr:   # the numeric prediction (work queue 53.1; inquiry.js part 3d): asked before the first measurement, compared under the table
         pid, pu = f'{a["id"]}-pq', pr.get("unit", "")
@@ -595,7 +605,7 @@ def experiment_html(a, md, lid):
         export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
         export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\''
     return (f'<div class="experiment" data-initial=\'{esc(json.dumps(a["initial"]))}\' data-locked=\'{esc(json.dumps(a["locked"]))}\' '
-            f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\' data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
+            f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\'{places_attr} data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
             f'<div class="intro">{md(a["intro"])}</div>'
             f'<dl class="exp-setup"><div><dt>{T("inquiry.setup").rstrip(":")}</dt><dd>{init}</dd></div>'
             f'<div><dt>{T("inquiry.locked").rstrip(":")}</dt><dd>{locked}</dd></div>'
@@ -634,6 +644,19 @@ def prior_html(item, md):
     return f'<li>{fact}<span class="prior-ref">{T("inquiry.prior_chapter")} {ref}</span></li>'
 
 
+def title_keys(title):
+    """The names a chapter is referred to by: its title, the part before ':' ("Aineen lämpeneminen ja jäähtyminen: Q = cmΔT"),
+    and both without a formula ("Polttoaineet ja lämpöarvo $E = Hm$", 82.3b)."""
+    full = title.strip().lower()
+    names = (full, full.split(":")[0])
+    return {" ".join(t.split()) for n in names for t in (n, re.sub(r"\$[^$]*\$", "", n))} - {""}
+
+
+def same_title(ref, title):
+    """Is `ref`, as written in a *Pohjatiedot* line, the chapter with this title?"""
+    return " ".join(ref.lower().split()) in title_keys(title)
+
+
 def chapter_href(title):
     """The page of the lesson with this title (curriculum.json), or None."""
     try:
@@ -641,8 +664,7 @@ def chapter_href(title):
         for code, mod in courses.curriculum().items():
             if code.startswith("_"): continue
             for l in mod.get("lessons", []):
-                full = l.get("title", "").strip().lower()
-                if title.lower() in (full, full.split(":")[0].strip()):   # "Aineen lämpeneminen ja jäähtyminen: Q = cmΔT"
+                if same_title(title, l.get("title", "")):
                     try: courses.find_lesson(l["id"])
                     except SystemExit: return None
                     return f'{l["id"]}.html'
@@ -655,9 +677,9 @@ def translated_href(title):
     lang = getattr(T, "lang", None)
     if not lang or lang == courses.SOURCE_LANG: return None
     for f in sorted((courses.ROOT / "content" / lang).glob("*/*/meta.json")):
-        try: full = json.loads(f.read_text(encoding="utf-8")).get("title", "").strip().lower()
+        try: full = json.loads(f.read_text(encoding="utf-8")).get("title", "")
         except Exception: continue
-        if title.lower() in (full, full.split(":")[0].strip()): return f"{f.parent.name}.html"
+        if same_title(title, full): return f"{f.parent.name}.html"
     return None
 
 
@@ -698,7 +720,7 @@ def intro_html(intro, inquiry, n_opt, md, shortcuts="", lid=None):
     aside = f'<div class="learn"><h2 class="intro-h">{T("inquiry.learn")}</h2>{goals}</div>'
     more = prior_block(inquiry, md, lid)
     row = (f'<div class="intro-row' + ("" if media else " no-media") + '">' + (f'<div class="intro-media">{media}</div>' if media else "")
-           + f'<aside class="intro-aside">{aside}</aside></div>')
+           + f'<div class="intro-aside">{aside}</div></div>')
     return f'<div class="intro"><div class="intro-head">{head}{shortcuts}</div>{row}' + (f'<div class="intro-more">{more}</div>' if more else "") + '</div>'
 
 

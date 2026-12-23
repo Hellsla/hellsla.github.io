@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 18840f3bc3f94960
+CONTENT-HASH: 35372f1dff82afd6
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- k7-c: accept combining the relative uncertainties in quadrature (about 2,6 % against the linear 3,5 %) under "Hyväksytään myös".
-- k1-f: "suoraviivaista polarisaatiosuodinta" is an unusual term; use "lineaarista" with a short gloss.
-- k5: "keskimaksimi" and "kertaluku" are not explained at first use.
-- k3 has no figure, though part b asks for a direction in the plane; a simple rails figure would help S2 students (it would also change the Finnish exam: teacher's decision).
-- k1: in e, f and j the right option is clearly the longest.
+- tasks.json k1: in items e, f and j the right option is clearly the longest; shorten it or lengthen the distractors (carried over).
+- solutions.md k3-c, k4-c, k6-a, k6-c: substitution steps do not use the last symbolic form; numbers are correct (carried over).
+- tasks.json k5: "keskimaksimi" and "kertaluku" are not explained at first use (carried over).
 
 ## Checked
-- Read the selkosuomi intro, statements and options and the changed solution and rubric lines; task ids, points, correct keys, figures, answer values and all numbers match the Finnish exam.
-- Changes since the last PASS (git diff): hilavakio, kuori, magneettivuon tiheys, the given relation in k2-a, the linear sum in k7-c. Terms are consistent; no leftovers; the k2-a hint does not disclose a result or remove the assessed steps (squares, bars, fit).
-- The added glosses and short sentences do not name the model in the demanding parts or disclose answers. Finnish captures used for layout and figures; the fi-easy page's layout was not judged.
-- Demand, rubric and workload as in the Finnish exam.
+- Delta review of tasks.json and solutions.md since 79fb969f2e; the rest was not reread.
+- Terms "kuori", "magneettivuon tiheys" and "hilavakio" are consistent in both files; no old forms were found by search. "Lineaarinen polarisaatiosuodin" and "varautumaan sähköisesti" keep the tasks' meaning and distractor misconception.
+- k2a: the added relation $\Delta(r^2) \approx 2r\,\Delta r$ supports the error bars without giving a value, the graph or the conclusion; the student still computes and draws them.
+- k7 uncertainty (solution and rubric): the sum of relative uncertainties is simpler to follow, the quadrature result is still accepted, and the conclusion (systematic deviation) is unchanged.
+- k2 common mistake: the steepest and flattest lines are named in plain words.
+- Figure label positions in the k2 solution graph were not judged from a capture (visual review).
+- practice.py check: OK for fi-easy.

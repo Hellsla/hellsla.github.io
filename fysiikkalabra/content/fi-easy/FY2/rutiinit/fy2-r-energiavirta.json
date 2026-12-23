@@ -12,7 +12,7 @@
    "kuva_alt": "Energiavirtakuvio ruutupaperilla. Moottoriin tuleva nuoli E o on 8 ruutua paksu. Vihreä hyötynuoli E a on 2 ruutua paksu. Oranssi häviönuoli E h on 6 ruutua paksu.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E_\\text{o}={{e}}\\,\\text{J}$ ja energiavirtakuva. Kysytty: hyötyenergia $E_\\text{a}$.",
-    "**Periaate.** Energia ei katoa: $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Häviö tarkoittaa energiaa, josta ei ole hyötyä. Nuolen ruutujen suhde on sama kuin energioiden suhde.",
+    "**Periaate.** Energia ei katoa: $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Häviö tarkoittaa energiaa, josta ei ole hyötyä. Nuolen paksuus on verrannollinen energiaan. Siksi nuolten paksuuksien suhde (ruutuina) on sama kuin energioiden suhde.",
     "**Kaava.** $\\dfrac{E_\\text{a}}{E_\\text{o}}=\\dfrac{2}{8}\\ \\Rightarrow\\ E_\\text{a}=\\dfrac{2}{8}E_\\text{o}$",
     "**Muunnokset.** Kuvasta lasketaan ruudut: tuleva nuoli $E_\\text{o}$ on $8$ ruutua, hyötynuoli $E_\\text{a}$ $2$ ruutua ja häviönuoli $E_\\text{h}$ $6$ ruutua. Yksikkö on koko ajan joule, joten mitään ei muunneta.",
     "**Laskeminen.** $E_\\text{a}=\\dfrac{2}{8}\\cdot{{e}}\\,\\text{J}$",
@@ -30,7 +30,7 @@
    "kuva_alt": "Energiavirtakuvio ruutupaperilla. Moottoriin tuleva nuoli E o on 8 ruutua paksu. Vihreä hyötynuoli E a on 2 ruutua paksu. Oranssi häviönuoli E h on 6 ruutua paksu.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E_\\text{o}={{e}}\\,\\text{J}$ ja energiavirtakuva. Kysytty: häviöenergia $E_\\text{h}$.",
-    "**Periaate.** Energia ei katoa: $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Häviö tarkoittaa energiaa, josta ei ole hyötyä. Nuolen ruutujen suhde on sama kuin energioiden suhde.",
+    "**Periaate.** Energia ei katoa: $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Häviö tarkoittaa energiaa, josta ei ole hyötyä. Nuolen paksuus on verrannollinen energiaan. Siksi nuolten paksuuksien suhde (ruutuina) on sama kuin energioiden suhde.",
     "**Kaava.** $\\dfrac{E_\\text{h}}{E_\\text{o}}=\\dfrac{6}{8}\\ \\Rightarrow\\ E_\\text{h}=\\dfrac{6}{8}E_\\text{o}$",
     "**Muunnokset.** Kuvasta lasketaan ruudut: tuleva nuoli $E_\\text{o}$ on $8$ ruutua, hyötynuoli $E_\\text{a}$ $2$ ruutua ja häviönuoli $E_\\text{h}$ $6$ ruutua. Yksikkö on koko ajan joule, joten mitään ei muunneta.",
     "**Laskeminen.** $E_\\text{h}=\\dfrac{6}{8}\\cdot{{e}}\\,\\text{J}$",
@@ -48,7 +48,7 @@
    "kuva_alt": "Energiavirtakuvio ruutupaperilla. Moottoriin tuleva nuoli E o on 8 ruutua paksu. Vihreä hyötynuoli E a on 2 ruutua paksu. Oranssi häviönuoli E h on 6 ruutua paksu.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E_\\text{a}={{u}}\\,\\text{J}$ ja energiavirtakuva. Kysytty: otettu energia $E_\\text{o}$.",
-    "**Periaate.** Energia ei katoa: $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Häviö tarkoittaa energiaa, josta ei ole hyötyä. Nuolen ruutujen suhde on sama kuin energioiden suhde.",
+    "**Periaate.** Energia ei katoa: $E_\\text{o}=E_\\text{a}+E_\\text{h}$. Häviö tarkoittaa energiaa, josta ei ole hyötyä. Nuolen paksuus on verrannollinen energiaan. Siksi nuolten paksuuksien suhde (ruutuina) on sama kuin energioiden suhde.",
     "**Kaava.** $\\dfrac{E_\\text{a}}{E_\\text{o}}=\\dfrac{2}{8}\\ \\Rightarrow\\ E_\\text{o}=\\dfrac{8}{2}E_\\text{a}$",
     "**Muunnokset.** Kuvasta lasketaan ruudut: tuleva nuoli $E_\\text{o}$ on $8$ ruutua, hyötynuoli $E_\\text{a}$ $2$ ruutua ja häviönuoli $E_\\text{h}$ $6$ ruutua. Yksikkö on koko ajan joule, joten mitään ei muunneta.",
     "**Laskeminen.** $E_\\text{o}=\\dfrac{8}{2}\\cdot{{u}}\\,\\text{J}$",

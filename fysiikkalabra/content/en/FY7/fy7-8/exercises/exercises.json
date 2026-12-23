@@ -7,7 +7,10 @@
       "text": "The primary coil of a doorbell transformer has $1200$ turns and the secondary coil $60$ turns. The primary coil is connected to the mains voltage $230\\,\\text{V}$. How large is the secondary voltage? Assume the transformer to be ideal.",
       "answer": 11.5,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4600, "feedback": "The turns ratio is upside down. Which coil has more turns, and which way does the voltage then change?"}
+      ]
     },
     {
       "id": "fy7-8-L1-02",
@@ -15,7 +18,10 @@
       "text": "The ideal transformer of a garden light lowers the mains voltage $230\\,\\text{V}$ to a voltage of $8.00\\,\\text{V}$. The secondary coil has $40$ turns. How many turns does the primary coil have?",
       "answer": 1150.0,
       "unit": "turns",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.391, "feedback": "The turns ratio is upside down. Which coil has more turns, and which way does the voltage then change?"}
+      ]
     },
     {
       "id": "fy7-8-L1-03",
@@ -23,7 +29,10 @@
       "text": "The local substation of a residential area lowers the voltage of the distribution network, $20\\,\\text{kV}$, to $400\\,\\text{V}$. The current going into the low-voltage network is $250\\,\\text{A}$. How large a current flows in the primary coil of the transformer, when the transformer is assumed to be ideal?",
       "answer": 5.0,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12500, "feedback": "The current ratio is upside down. An ideal transformer conserves power: on which side is the current larger?"}
+      ]
     },
     {
       "id": "fy7-8-L1-04",
@@ -31,7 +40,10 @@
       "text": "The total resistance of the conductors of a distribution line is $2.5\\,\\Omega$, and a current of $120\\,\\text{A}$ flows in the line. How large a power becomes internal energy in the line? Give the answer in kilowatts.",
       "answer": 36.0,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.3, "feedback": "You found the voltage drop along the line. The question asks for power: what is still missing?"}
+      ]
     },
     {
       "id": "fy7-8-L1-05",
@@ -39,7 +51,11 @@
       "text": "A current of $800\\,\\text{A}$ flows in each phase conductor of a three-phase $400\\,\\text{kV}$ line of the transmission grid. The voltage $400\\,\\text{kV}$ is the line voltage between the phase conductors, and the power factor is $1$. How large a power does the line transmit? Give the answer in megawatts.",
       "answer": 554.2563,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 320, "feedback": "This is a three-phase line. Check how the power is found from the line voltage and the phase current."},
+        {"value": 960, "feedback": "The voltage $400\\,\\text{kV}$ is the line voltage, not the phase voltage. Check the three-phase power formula."}
+      ]
     },
     {
       "id": "fy7-8-L1-06",
@@ -82,7 +98,11 @@
       ],
       "answer": 210.0,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 420, "feedback": "The power loss is not inversely proportional to the voltage. How does the loss depend on the current?"},
+        {"value": 3360, "feedback": "The loss grew although the voltage was raised. Does the current grow or shrink when the same power is sent at a higher voltage?"}
+      ]
     },
     {
       "id": "fy7-8-L1-08",
@@ -104,7 +124,10 @@
       "text": "A hydroelectric power plant transmits a power of $50\\,\\text{MW}$ at a voltage of $110\\,\\text{kV}$ to a substation. The total resistance of the conductors is $4.0\\,\\Omega$. The transmission is described with the simplified two-wire model. How large a power becomes internal energy in the line? Give the answer in kilowatts.",
       "answer": 826.4463,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3025000, "feedback": "You used the transmission voltage as the voltage drop over the wires. Which quantity is the same all along the line?"}
+      ]
     },
     {
       "id": "fy7-8-L2-02",
@@ -112,7 +135,10 @@
       "text": "A phone charges at a voltage of $5.0\\,\\text{V}$ and a current of $2.0\\,\\text{A}$. Assume that the charger has an ideal transformer that lowers the mains voltage $230\\,\\text{V}$ directly to the charging voltage. How large a current flows in the primary coil of the transformer? Give the answer in milliamperes.",
       "answer": 43.4783,
       "unit": "mA",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 92000, "feedback": "The current ratio is upside down. An ideal transformer conserves power: on which side is the current larger?"}
+      ]
     },
     {
       "id": "fy7-8-L2-03",
@@ -129,7 +155,7 @@
       "figure": "fy7-8/loss-current",
       "answer": 0.8,
       "unit": "Ω",
-      "tolerance": 0.02
+      "tolerance": 0.05
     },
     {
       "id": "fy7-8-L2-05",
@@ -231,7 +257,11 @@
       ],
       "answer": 0.2,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 20, "feedback": "The current ratio is upside down. An ideal transformer conserves power: on which side is the current larger?"},
+        {"value": 2, "feedback": "This is the faulty reasoning given in the task. Can a transformer give out more power than is fed into it?"}
+      ]
     },
     {
       "id": "fy7-8-L2-08",
@@ -239,7 +269,7 @@
       "kind": [
         "reasoning"
       ],
-      "text": "The generator of a wind turbine produces a power of $3.0\\,\\text{MW}$ at a voltage of $690\\,\\text{V}$. The transformer of the turbine raises the voltage to $20\\,\\text{kV}$, and the power is transmitted along a cable to a substation. The total resistance of the conductors of the cable is $0.50\\,\\Omega$. The values are example values, the transformer is assumed to be ideal, and the transmission is described with the simplified two-wire model.\n\nWhat is the order of magnitude of the power loss $P_\\text{h}$ that turns into heat in the cable?",
+      "text": "The generator of a wind turbine produces a power of $3.0\\,\\text{MW}$ at a voltage of $690\\,\\text{V}$. The transformer of the turbine raises the voltage to $20\\,\\text{kV}$, and the power is transmitted along a cable to a substation. The total resistance of the conductors of the cable is $0.50\\,\\Omega$. The values are example values, the transformer is assumed to be ideal, and the transmission is described with the simplified two-wire model.\n\nWhat is the order of magnitude of the power loss $P_\\text{h}$ that becomes internal energy in the cable?",
       "answer": "about $10\\,\\text{kW}$",
       "unit": "",
       "tolerance": 0.02,
@@ -283,7 +313,11 @@
       "text": "Source material: <a href=\"https://www.fingrid.fi/kantaverkko/kehittaminen/suomen-sahkojarjestelma/\" target=\"_blank\" rel=\"noopener\">Fingrid – Suomen sähköjärjestelmä (The power system of Finland; the page is in Finnish)</a> (read 16 November 2026)\n\nWhy is electricity transmitted at a high voltage? Study Fingrid's page, which describes the transmission grid of Finland and its voltage levels.\n\na) Find out from the source material which voltage levels are used in the power lines of the transmission grid (kantaverkko) and how many kilometres of power line there are at each voltage level. Find out also at which voltage levels the distribution networks (jakeluverkot) operate. How many times as large is the highest voltage of the transmission grid as the lowest voltage of the distribution networks?\n\nb) Consider a simplified three-phase transmission in which the transmitted active power is $200\\,\\text{MW}$ and the power factor is $1$. Calculate the current in a phase conductor at the line voltages $110\\,\\text{kV}$ and $400\\,\\text{kV}$. Use the equation $P = \\sqrt{3}\\,UI\\cos\\varphi$.\n\nc) Assume that the resistance of each phase conductor is $4.0\\,\\Omega$ at both voltages. Calculate the power of the transmission losses at both voltages with the equation $P_\\text{h} = 3RI^2$.\n\nd) Compare the results of parts b) and c) and use them to explain why a high transmission voltage reduces the power losses caused by the resistance of the conductors. In addition, assess two simplifications of the model: how do they affect the result?\n\nEnter in the box the power loss of part c) at the line voltage $110\\,\\text{kV}$ in megawatts.",
       "answer": 13.2231,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 39.67, "feedback": "Check the current. The power of a three-phase line is given by the equation in the task."},
+        {"value": 4.408, "feedback": "You found the loss in one conductor. How many phase conductors does the line have?"}
+      ]
     }
   ],
   "level3": [
@@ -293,7 +327,10 @@
       "text": "The generator of a power plant produces a power of $150\\,\\text{MW}$ at a voltage of $20\\,\\text{kV}$. An ideal transformer raises the voltage to $400\\,\\text{kV}$, and the electricity is transmitted along a line whose total conductor resistance is $8.0\\,\\Omega$. The transmission is described with the simplified two-wire model. What percentage of the power becomes internal energy in the line?",
       "answer": 0.75,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 300, "feedback": "You used the generator voltage. At what voltage does the electricity travel along the line?"}
+      ]
     },
     {
       "id": "fy7-8-L3-02",
@@ -309,7 +346,10 @@
       "text": "An old $220\\,\\text{kV}$ power line is converted into a $400\\,\\text{kV}$ line so that the conductors and their resistance remain the same. The transmission is described with the simplified two-wire model. How many times the power can the same line transmit, if the power loss is still to be the same share of the transmitted power as before?",
       "answer": 3.3058,
       "unit": "times",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.818, "feedback": "You assumed the transmitted power is proportional to the voltage. How does the fraction lost depend on power and voltage?"}
+      ]
     },
     {
       "id": "fy7-8-L3-04",
@@ -321,7 +361,11 @@
       ],
       "answer": 1.5149,
       "unit": "million €",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 2.172, "feedback": "This is the value of the lost energy for one option. The question asks for the saving between the options."},
+        {"value": 0.657, "feedback": "This is the value of the lost energy for one option. The question asks for the saving between the options."}
+      ]
     },
     {
       "id": "fy7-8-L3-05",

@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 95f230fe159974d0
+CONTENT-HASH: 0a7d339b9d37b522
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review (23.12.2026) of tolerances (s7 a, s7 d, s8 a, s8 b now show answer fields), the impulse icon, the buffer graph (fy4-9/pysaytys-ilman) and the "difference of the energies" wording; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,5 +10,7 @@ None.
 None.
 
 ## Checked
-- Changed criterion text of fy9-sailymislait (fi): every number carries its unit in LaTeX with a thin space, decimal separator matches the language, formulas well formed, no clipped display blocks.
-- Wording of the changed criterion matches the other language versions and the model solution.
+- 360 px captures, theory card (impulse icon: ball touches wall, labels free), s7 and s8 with the new fields (m, m/s, N s, m/s: aligned, not clipped), puskurit graph, aineisto.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

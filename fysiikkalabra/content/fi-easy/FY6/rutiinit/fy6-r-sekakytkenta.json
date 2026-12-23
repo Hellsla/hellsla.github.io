@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "nimi": "Sekakytkentä",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": "Piirissä $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $R_3={{r3}}\\,\\Omega$.",
+   "kysymys": "Mikä on koko kytkennän resistanssi?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $R_3={{r3}}\\,\\Omega$. Kysytään: kokonaisresistanssi $R$.",
+    "**Idea.** Laske ensin rinnakkain olevat vastukset yhdeksi. Lisää sitten sarjassa oleva vastus.",
+    "**Kaava.** $R=R_1+R_{23}$, ja $R_{23}=\\dfrac{R_2R_3}{R_2+R_3}$",
+    "**Yksiköt.** Kaikki ovat jo ohmeina.",
+    "**Sijoita.** $R_{23}=\\dfrac{ {{r2}}\\cdot {{r3}} }{ {{r2}}+{{r3}} }\\,\\Omega$, ja $R={{r1}}\\,\\Omega+R_{23}$",
+    "**Vastaus.** $R={{a}}\\,\\Omega$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** $R$ on suurempi kuin $R_1$."
+   ],
+   "kuva_alt": "Piirikaavio. Vastus R1 on sarjassa. Vastukset R2 ja R3 ovat rinnan."
+  },
+  "virta": {
+   "tilanne": "Lähteen jännite on ${{U}}\\,\\text{V}$. Lisäksi $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $R_3={{r3}}\\,\\Omega$.",
+   "kysymys": "Kuinka suuri virta kulkee lähteen läpi?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $U={{U}}\\,\\text{V}$, $R_1={{r1}}\\,\\Omega$, $R_2={{r2}}\\,\\Omega$ ja $R_3={{r3}}\\,\\Omega$. Kysytään: virta $I$.",
+    "**Idea.** Laske ensin koko piirin resistanssi. Käytä sitten Ohmin lakia.",
+    "**Kaava.** $R=R_1+\\dfrac{R_2R_3}{R_2+R_3}$ ja $I=\\dfrac{U}{R}$",
+    "**Yksiköt.** Yksiköitä ei tarvitse muuttaa.",
+    "**Sijoita.** $R={{r1}}\\,\\Omega+\\dfrac{ {{r2}}\\cdot {{r3}} }{ {{r2}}+{{r3}} }\\,\\Omega$, ja $I={{U}}\\,\\text{V}:R$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Virta on pienempi kuin $U:R_1$."
+   ],
+   "kuva_alt": "Piirikaavio. Vastus R1 on sarjassa. Vastukset R2 ja R3 ovat rinnan."
+  }
+ },
+ "virheet": {
+  "resistanssi-sarjassa": "$R_2$ ja $R_3$ ovat rinnan, eivät peräkkäin.",
+  "resistanssi-kaanteis": "Muista lopuksi käänteisluku: $R_{23}$ on summan $1:R_2+1:R_3$ käänteisluku.",
+  "virta-sarjassa": "$R_2$ ja $R_3$ ovat rinnan.",
+  "virta-vain-r1": "Käytä koko piirin resistanssia."
+ }
+}

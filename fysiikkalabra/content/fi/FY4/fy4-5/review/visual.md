@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b2aa45f8769ad080
+CONTENT-HASH: e934140442f470cb
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim 360/390 px, Tilannekuva — at 360 px the trees on both sides and the sled's shadow are very small and the rope/handle dot nearly merges with the sky; decorative only, nothing needed for understanding. Optional: slightly larger handle dot at narrow widths.
+- [Minor] fig-17/18/20 (Esimerkki 3, hissi-a, -b, -d) at 390 px — the label N̄ sits across the left edge of the box — move it 10–14 px left.
+- [Minor] fig-20 (hissi-c) — the wrong-option velocity v̄ is drawn red like a force, although velocity is blue everywhere else (also in pick-nopeus) — draw it blue, or keep red only with the teacher's word, as the colour rule says.
+- [Minor] sim build mode, 1280 px — force checkboxes, result and Tarkista come before the Voimakuvio menu that opens them, and are scattered among other controls — order: menu, checkboxes, Tarkista, result.
+- [Minor] inquiry.json howto — "Näytä voiman F komponentit" has a plain F (the control shows $\overline{F}$) — set it as maths; quoted control name in a closed help box, so it may wait.
+- [Minor] lesson.md formula legends — "(m/s²)" plain text — use $\text{m/s}^2$ when next edited.
 
 ## Checked
-- Delta (simulation drawing only): fy4-5-sim-t50-390.png, fy4-5-lab-1280.png (sim in page, 1280 px).
-- Before/after sheets: docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-5-ennen-jalkeen.png (360, 390, 1280 px; pull, push, moving, components, 80 degrees) and fy4-5-koko-360.png.
-- Result: no label, arrow, readout or control moved; force diagram panel keeps labels and arrows (red force, blue velocity, dashed components) legible, the new panel edge is a thin quiet line; sled, ice, rope and handle read clearly; scenery stays behind the phenomenon and does not crowd the middle third; no overflow or clipping in the full sim at 360 px.
+- contact-1…5 (opening, hero, sim, figures, worked examples, stages, experiments, 1280 theory and open states); fig-13, 16–20 composite; sim-390, example-390-1.
+- Own build-mode captures at 390 and 1280 px (all forces checked, Tarkista pressed).
+- lesson.md, inquiry.json, exit-ticket.json Finnish read. Motion frames not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

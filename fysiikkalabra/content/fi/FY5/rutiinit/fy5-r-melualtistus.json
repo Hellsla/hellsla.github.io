@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Melualtistuksen vertailuaika",
+ "variantit": {
+  "aika": {
+   "tilanne": {
+    "*": "Melutaso työntekijän korvan kohdalla on $L={{L}}\\,\\text{dB(A)}$. Ylempi toiminta-arvo $85\\,\\text{dB(A)}$ vastaa kahdeksan tunnin altistusta, ja jokainen $3\\,\\text{dB}$:n nousu puolittaa ajan."
+   },
+   "kysymys": "Kuinka pitkä on vertailuaika tällä melutasolla?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{dB(A)}$, $L_0=85\\,\\text{dB(A)}$, $t_0=8\\,\\text{h}$. Kysytty: vertailuaika $t_\\text{v}$",
+    "**Periaate.** Jokainen $3\\,\\text{dB}$:n lisäys kaksinkertaistaa äänen energian, joten sama annos täyttyy puolessa ajassa.",
+    "**Kaava.** $n=\\dfrac{L-L_0}{3\\,\\text{dB}}$, $t_\\text{v}=\\dfrac{t_0}{2^{n}}$",
+    "**Muunnokset.** Tunnit minuuteiksi: $8\\,\\text{h}=480\\,\\text{min}$",
+    "**Sijoitus.** $t_\\text{v}=\\dfrac{480\\,\\text{min}}{2^{({{L}}-85)/3}}$",
+    "**Vastaus.** $t_\\text{v}={{a}}\\,\\text{min}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Aika on alle kahdeksan tuntia, koska taso ylittää $85\\,\\text{dB(A)}$"
+   ]
+  }
+ },
+ "virheet": {
+  "jaettu-n": "Aika puolittuu $n$ kertaa, joten jaetaan luvulla $2^n$, ei luvulla $n$.",
+  "ilman-askelta": "Yksi puolitus vastaa $3\\,\\text{dB}$: laske ensin $n=(L-L_0)/3\\,\\text{dB}$."
+ }
+}

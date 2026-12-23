@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3c81cd008f9d5321
+CONTENT-HASH: 1d40837417ef888d
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- unit.md:128, Summary: "Wendelstein 7-X set a record triple product for long plasmas" is new in the summary; no theory section teaches it (only step 5 of the 3D component hints at it). Add to the Stellarator section: "In May 2025 it set a record triple product for long plasmas."
+- pred-pulse correct option (inquiry.json:89), "As long as something keeps driving it, not only the coil.", is nearly true by definition and reads as the hedged answer. Write "Much longer than the coil alone allows, with other drives."
+- The component's comparison table and step cards already give most of the compare-talk answer; ask pairs to explain the "why" with the table closed.
+- Theory sections are about 770 words (guide: about 500).
 
 ## Checked
-- Delta f811d9ee..HEAD (unit text, inquiry.json, unit.json, teacher.md): hook wording, ITER pulse 400–600 s and "mainly inductive" in the table, model answer "2039 and later", WEST 2322 s added with its date. The duration question and its solution use 1337 s with the year 2025 stated, so they still hold. The new teacher note tells which figure the tasks use. No answer disclosed early, no change to the activities or the workload. English clear.
-- The fy14 data files in the diff are not referenced by this unit's text or activities.
-- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.
-- Delta 42feddc1..HEAD: the added line under the Investigation 2 table links WEST's 2322 s (December 2026) to the 2025 data, so the calculation is unambiguous. The model answer, French corner, dated 2025 sentence and pulse wording (400-600 s) read clearly; no activity or disclosure changes.
-- Delta cd2200dd: the Investigation 2 source note now dates WEST's December 2026 figure separately; table, question and task unchanged.
+This was a full review. Read in full: unit.json, unit.md, inquiry.json, teacher.md, figures.py; fx/reactors.js in part (header, step texts, table, checks by search; drawing code only partly). Looked at the hero, toroidal-field figure and the 3D component at 390 px (tokamak view; all step texts of the stellarator session). Recomputed: B = 5.29, 7.81, 4.00 T and 0.434 T; B at double R; 1337/390 = 3.43 and the difference 947.
+
+Not checked: Component code of match.js, say.js and order.js (their data was read in each unit).  All of the reactors.js drawing geometry; the sources on the web (WEST 2322 s, W7-X); French audio; photographs at full size; 1280 px layout; feedback mechanics.

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6caf90752b05a4dc
+CONTENT-HASH: 89b9852a3b18ea1a
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] lang/fi.json "howto" and "calculation" (shared file, outside this delta) — still "yksiköineen" on this page — "vastaukset yksikköineen", "lukuarvot yksikköineen".
 
 ## Checked
-- Packet says full; by the caller's instruction only the change since the last PASS (the Peak paragraph of fy2-s1) was judged; the rest was not re-viewed.
-- 390 px: that paragraph (new text substituted into the preview page); the $15$–$20$ MW range stays together, no overflow or KaTeX errors.
+- Delta: only "yksiköineen" to "yksikköineen" since the last report (word diff).
+- The built page predates the commit: at 390 px (?ratkaisut=1, all opened) the word was replaced by script in the open page. Every holding element kept its height, the word stays on one line, no overflow.
+- Opened those elements' captures. The rest of the set was not re-viewed.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

@@ -313,7 +313,7 @@ Harjoituskoe noudattaa fysiikan ylioppilaskokeen yleistä rakennetta. Aikaa on k
 
 Oikeassa kokeessa Osassa II on seitsemän tehtävää, joista valitaan neljä. Tässä harjoituskokeessa tehtäviä on kahdeksan, jotta valinnanvaraa on enemmän.
 
-Kokeen enimmäispistemäärä on $120$ p. Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin. Harjoitusta arvioidessasi toimi samoin: laske mukaan vain niin monta vastausta kuin ohje sallii, ne joiden pistesumma on pienin. Sivu ei laske pisteitä puolestasi.
+Kokeen enimmäispistemäärä on $120$ p. Jos vastaat Osassa II tai III useampaan tehtävään kuin ohje sanoo, oikeassa kokeessa arvioitavaksi lasketaan ne vastaukset, joiden pistesumma on pienin. Harjoitusta arvioidessasi toimi samoin: laske mukaan vain niin monta vastausta kuin ohje sallii, ne joiden pistesumma on pienin. Jos käytät koetilaa, sivu laskee pisteet yhteen, kun olet merkinnyt pisteytysohjeen kohdat. Muuten laske pisteet itse.
 
 ### Osan I pisteet
 Osan I kymmenen kohtaa ovat kukin $2$ p, yhteensä $20$ p:

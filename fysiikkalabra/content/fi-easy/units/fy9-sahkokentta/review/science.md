@@ -1,31 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9731f3837d290bba
+CONTENT-HASH: eb9b3a1358908d31
 
-Full review (round 2): only `unit.json` `key_concepts` "potentiaali" changed after round 1 (my Blocking item 1). I re-checked what that change touches and re-read all five key concepts. The round-1 numeric recomputation still holds because nothing else changed.
+Delta review of the merge of two reviewed branches; the rest is not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-1. (carried from round 1) The kartta figure, row "kondensaattorin energia", writes $E = \tfrac12 CU^2$. The formula section uses $W$, and $E$ is the field strength. Use $W$.
-2. (carried) s4 b: $12\,\text{kV}$ is an RMS value. The peak is about $16\,\text{kV}$, which gives about $5\,\text{mm}$ in the uniform-field model. One clause naming the RMS value would do.
-3. (carried) Ydinajatus, "Siksi varausta on vain noin $0{,}9\,\mu\text{C}$": the definition sentence now sits between the cause and "Siksi". This is optional.
-4. The potentiaali card writes $E_\text{p} = qV$, but the formula section uses $V = E_\text{p}/Q$ with $Q$. The physics is the same, so this is only a symbol choice.
+None.
 
 ## Checked
-- The potentiaali card now reads "Kertoo, kuinka paljon sähköistä potentiaalienergiaa varauksella on yhtä varausyksikköä kohti: $E_\text{p} = qV$." This is correct (potential energy per unit charge). It agrees with unit.md's "sähköinen potentiaalienergia", with the description and contribution ("sähköinen potentiaalienergia ja potentiaali"), with Ydinajatus's "potentiaalienergiaksi" and with the inquiry solutions. "Kahden kohdan potentiaalien erotus on niiden välinen jännite" agrees with $U_{AB} = V_A - V_B$.
-- Re-read of the other key concepts:
-  - sähkökenttä: $\overline{F} = q\overline{E}$, and the force on a positive charge points along the field.
-  - kapasitanssi: $C = Q/U$, unit farad.
-  - kondensaattori: energy stored in the field between the plates, $W = \tfrac12 CU^2$.
-  - läpilyöntilujuus: about $3\,\text{MV/m}$ for air.
-  
-  All five are correct and consistent with the theory and the tasks. No guardrail is broken.
-- Round 1 (unchanged text):
-  - All 80 values were recomputed in one script and agree.
-  - Every choice item has exactly one correct option, and the distractor feedback is right.
-  - The rubric points add up (8 tasks, 125 points).
-  - The s1 force diagram is right.
-  - Significant figures and safe-side rounding are right.
-  - The scope is FY4/FY6.
-- `units.py hash` gave 9731f3837d290bba at the start and at the end.
+- Capacitor energy is W = 1/2 CU^2 in the chart, spark figure, formula list and text; E is kept for the field, also in the plate figure (F = eE along the field, F = -eE against it).
+- s3: (341 - 164)/0.50 = 354.0 pF mm, eps0 = 8.85e-12 F/m, b = 164 - 141.6 = 22.4 pF. Circled points, solution, rubric, answers and answers.py agree; no old reading point is left.
+- s5: 5.67 V x 0.142 A = 0.805 W, so 0.81 W.
+- Flash item: sqrt(2 x 200 / 140e-6) = 1690 V. Mass ratio 1840, square root 43.

@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Rekyyli",
+ "variantit": {
+  "rekyyli-v": {
+   "tilanne": {
+    "jousi": "Kaksi lepäävää vaunua työntyy puristetun jousen voimasta erilleen vaakasuoralla radalla. Vaunun 1 massa on ${{m1}}\\,\\text{kg}$ ja vaunun 2 massa ${{m2}}\\,\\text{kg}$. Vaunu 1 saa nopeuden ${{v1}}\\,\\text{m/s}$. Kitkaa ei oteta huomioon.",
+    "magneetit": "Kahdessa pienessä vaunussa on toisiaan hylkivät magneetit. Vaunut pidetään vaakasuoralla radalla paikoillaan vastakkain ja päästetään irti. Vaunun 1 massa on ${{m1}}\\,\\text{kg}$, vaunun 2 massa ${{m2}}\\,\\text{kg}$, ja vaunu 1 saa nopeuden ${{v1}}\\,\\text{m/s}$. Kitkaa ei oteta huomioon.",
+    "liukurit": "Ilmatyynyradalla kaksi lepäävää liukuvaunua työntyy jousen avulla erilleen. Vaunun 1 massa on ${{m1}}\\,\\text{kg}$ ja vaunun 2 massa ${{m2}}\\,\\text{kg}$. Vaunu 1 saa nopeuden ${{v1}}\\,\\text{m/s}$. Kitkaa ei ole."
+   },
+   "kysymys": "Kuinka suuren nopeuden vaunu 2 saa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $v_1={{v1}}\\,\\text{m/s}$, $m_2={{m2}}\\,\\text{kg}$. Kysytty: vaunun 2 nopeuden suuruus $v_2$.",
+    "**Periaate.** Ulkoisten voimien summa on vaakasuunnassa nolla, joten liikemäärä säilyy. Alussa vaunut ovat levossa ja kokonaisliikemäärä on nolla.",
+    "**Kaava.** Vaunun 1 suunta on positiivinen: $0=m_1v_1-m_2v_2$, joten $v_2=\\dfrac{m_1v_1}{m_2}$.",
+    "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
+    "**Sijoitus.** $v_2=\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s} }{ {{m2}}\\,\\text{kg} }$",
+    "**Vastaus.** $v_2={{a}}\\,\\text{m/s}$, suunta on vastakkainen kuin vaunulla 1. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Liikemäärät ovat yhtä suuret, $m_2v_2=m_1v_1$: kevyempi vaunu saa suuremman nopeuden."
+   ]
+  }
+ },
+ "virheet": {
+  "rekyyli-v-kaanteinen": "Massojen suhde on väärin päin. Liikemäärien suuruudet ovat yhtä suuret, $m_1v_1=m_2v_2$, joten raskaampi vaunu liikkuu hitaammin.",
+  "rekyyli-v-sama": "Annoit kummallekin vaunulle saman nopeuden. Massat ovat eri suuret, joten säilyy liikemäärä $mv$, ei nopeus.",
+  "rekyyli-v-yhteismassa": "Jaoit yhteismassalla. Vaunut eivät liiku yhdessä, vaan erkanevat: kummallakin on oma massansa ja oma nopeutensa, ja $m_1v_1=m_2v_2$."
+ }
+}

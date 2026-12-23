@@ -120,7 +120,7 @@ def mixed_circuit(f, x0, W, values=None, reduced=False):
         f.tex(R - 22, 185, lab["R23"], "end")
     else:
         wire(f, (xa, T), (xa, ym), (R, ym))
-        node(f, xa, T); node(f, xa, ym); node(f, R, T); node(f, R, ym)
+        node(f, xa, T); node(f, R, ym)                       # only where three wires meet, not at the plain corners
         resistor(f, (xa + R) / 2, T, w=60); f.tex((xa + R) / 2, T - 34, lab["R2"], "middle")
         resistor(f, (xa + R) / 2, ym, w=60); f.tex((xa + R) / 2, ym + 36, lab["R3"], "middle")
 

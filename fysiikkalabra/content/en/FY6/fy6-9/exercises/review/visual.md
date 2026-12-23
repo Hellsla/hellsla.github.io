@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 11a5edfc26a94f6a
-SCOPE: delta wording from 750761aac39f869c base a2442fe
+CONTENT-HASH: e9898e6c25bbd077
 
 ## Blocking
-- none
+- None.
 
 ## Polish
-- [Minor] 9-21 task text (L3-3) — the stem's last words run under the expand icon (shared card layout, pre-existing).
-- [Minor] 9-20 Substitution (L3-3) — a ratio row begins with a bare fraction instead of the quantity.
+- [Minor] L2-09 solution — after the boxed "4.2 h" the line reads "Is the shortest charging time." — "This is the shortest charging time."
 
 ## Checked
-- Delta (Formula blocks with \\sum \\Delta V). Captures re-made for this hash. Opened 1280 px: open-exercises-L2-1 (9-11 block), L3-3 (9-20, 9-21), L3-5 (9-19).
-- Rows aligned at `=`, `&+` continuation rows readable, no clipping.
+- Delta review (en): own 390 px captures from preview/en of the full cards L2-06, L2-09 with answers, solutions and option feedback open; page scroll width 390 px, no KaTeX errors. Wrong-number feedback texts were read in the diff only, not triggered.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

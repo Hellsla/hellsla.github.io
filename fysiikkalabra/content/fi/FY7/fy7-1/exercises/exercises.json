@@ -14,7 +14,10 @@
    "text": "Kuopiossa Maan magneettikentän magneettivuon tiheys on noin $53\\,\\mu\\text{T}$, ja kenttä osoittaa $75^\\circ$ vaakatason alapuolelle. Kuinka suuri on kentän vaakakomponentti mikrotesloina?",
    "answer": 13.7,
    "unit": "µT",
-   "tolerance": 0.03
+   "tolerance": 0.03,
+   "mistakes": [
+     {"value": 51.19, "feedback": "Käytit väärää komponenttia. Piirrä kolmio ja merkitse annettu kulma: onko kysytty sivu kulman viereinen vai vastainen?"}
+   ]
   },
   {
    "id": "fy7-1-L1-03",
@@ -23,7 +26,10 @@
    "text": "Kompassin kohdalla Maan magneettikentän vaakakomponentti on $14\\,\\mu\\text{T}$ pohjoiseen ja pöydällä olevan magneetin kenttä $48\\,\\mu\\text{T}$ itään. Kuinka suuri on vaakasuora kokonaiskenttä mikrotesloina?",
    "answer": 50.0,
    "unit": "µT",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 62, "feedback": "Laskit suuruudet suoraan yhteen. Kentät ovat kohtisuorassa toisiaan vastaan: miten kohtisuorat vektorit lasketaan yhteen?"}
+   ]
   },
   {
    "id": "fy7-1-L1-04",
@@ -111,7 +117,10 @@
    ],
    "answer": 51.4,
    "unit": "µT",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 12.82, "feedback": "Käytit väärää komponenttia. Piirrä kolmio ja merkitse annettu kulma: onko kysytty sivu kulman viereinen vai vastainen?"}
+   ]
   },
   {
    "id": "fy7-1-L1-09",
@@ -161,7 +170,10 @@
    "text": "Pöydällä olevan magneetin kenttä kompassin kohdalla on $25\\,\\mu\\text{T}$ itään, ja Maan magneettikentän vaakakomponentti on $14\\,\\mu\\text{T}$ pohjoiseen. Kuinka monta astetta pohjoisesta itään kompassin neula kääntyy?",
    "answer": 60.8,
    "unit": "°",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 29.25, "feedback": "Jaoit kateetit väärin päin. Piirrä kolmio ja merkitse kysytty kulma: kumpi kenttä on sen vastainen kateetti?"}
+   ]
   },
   {
    "id": "fy7-1-L2-02",
@@ -169,7 +181,11 @@
    "text": "Älypuhelimen magnetometrisovellus näyttää Maan magneettikentän komponentit $B_x = 12\\,\\mu\\text{T}$, $B_y = -5{,}0\\,\\mu\\text{T}$ ja $B_z = -48\\,\\mu\\text{T}$. Komponentit ovat kohtisuorassa toisiaan vastaan. Kuinka suuri on Maan magneettikentän magneettivuon tiheys mikrotesloina?",
    "answer": 49.7,
    "unit": "µT",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 65, "feedback": "Laskit suuruudet suoraan yhteen. Kentät ovat kohtisuorassa toisiaan vastaan: miten kohtisuorat vektorit lasketaan yhteen?"},
+     {"value": 13, "feedback": "Jätit yhden komponentin pois. Kenttävektorilla on kolme komponenttia."}
+   ]
   },
   {
    "id": "fy7-1-L2-03",
@@ -177,7 +193,10 @@
    "text": "Rovaniemellä Maan magneettikentän pystykomponentti on noin $52\\,\\mu\\text{T}$, ja kenttä osoittaa $77^\\circ$ vaakatason alapuolelle. Kuinka suuri on kentän magneettivuon tiheys mikrotesloina?",
    "answer": 53.4,
    "unit": "µT",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 231.2, "feedback": "Käytit väärää trigonometrista funktiota. Piirrä kolmio ja merkitse annettu kulma: mikä kolmion sivu on pystykomponentti ja mikä kysytty kenttä?"}
+   ]
   },
   {
    "id": "fy7-1-L2-04",
@@ -281,7 +300,10 @@
    ],
    "answer": 65.0,
    "unit": "°",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 25.02, "feedback": "Tämä on tehtävässä annettu virheellinen ratkaisu. Piirrä kolmio: kumpi kenttä on kulman vastainen kateetti?"}
+   ]
   },
   {
    "id": "fy7-1-L2-08",
@@ -290,7 +312,10 @@
    "figure": "fy7-1/sum-grid",
    "answer": 53.1,
    "unit": "°",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 36.87, "feedback": "Jaoit kateetit väärin päin. Piirrä kolmio ja merkitse kysytty kulma: kumpi kenttä on sen vastainen kateetti?"}
+   ]
   },
   {
    "id": "fy7-1-L2-09",
@@ -309,7 +334,10 @@
    "text": "Sauvamagneetti on pöydällä pohjois–eteläsuunnassa pohjoisnapa $\\text{N}$ pohjoiseen. Kompassi asetetaan magneetin itäpuolelle magneetin keskikohdan kohdalle, jossa magneetin kenttä on $25\\,\\mu\\text{T}$. Maan magneettikentän vaakakomponentti on $14\\,\\mu\\text{T}$ pohjoiseen. Laske vaakasuoran kokonaiskentän pohjoiskomponentti mikrotesloina, kun pohjoinen on positiivinen suunta ja etelä negatiivinen. Mihin suuntaan kompassin neulan pohjoispää osoittaa?",
    "answer": -11,
    "unit": "µT",
-   "tolerance": 0.02
+   "tolerance": 0.02,
+   "mistakes": [
+     {"value": 39, "feedback": "Laskit kentät yhteen samansuuntaisina. Piirrä kenttäviivat: mihin suuntaan magneetin kenttä osoittaa sen sivulla?"}
+   ]
   },
   {
    "id": "fy7-1-L3-02",

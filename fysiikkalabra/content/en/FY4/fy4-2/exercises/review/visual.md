@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3ff7bca0bf35a747
+CONTENT-HASH: 4e2bb852ef168b24
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- [Minor] 2-22 Substitution a) — fraction rows tight at 390 px — add \\[6pt] when next edited.
 
 ## Checked
-- Round 2 delta: opened fy4-2-open-exercises-1280-8.png (L1-10 choices, answer, whole solution). Reasonableness line now ends "needs extra margin"; my earlier polish item is fixed. The reworded 10^2 m feedback ($35\,\text{m/s}\cdot25\,\text{s}\approx875\,\text{m}$, units in LaTeX) is in the source diff; no figure involved.
+- Delta with no changed lines; fresh captures at this hash (--no-motion).
+- contact-7 of the lesson captures (exercises 2-14 to 2-22, solutions open). Tables, formulas and cards intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

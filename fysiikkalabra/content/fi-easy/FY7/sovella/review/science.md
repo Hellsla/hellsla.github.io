@@ -1,17 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 97c516b0e2108e09
+CONTENT-HASH: 21fd1389f4583a37
+
+Delta review of the diff since 79fb969f2e (previous PASS): two lines of solutions.md; tasks.json, answers.py and figures.py unchanged.
 
 ## Blocking
 None.
 
 ## Polish
-- fy7-s2 c, Periaate and Kaava: $e_0 = NBA \cdot 2\pi f$ is the rotating-coil formula. The claw-pole hub dynamo needs only $e_0 \propto f$ (Faraday: the flux changes faster), and the solution uses only that. The constant $\kappa = 28NBA : (\sqrt{2}D)$ gives $N$, $B$ and $A$ a meaning they do not have in this geometry. A sentence saying only the proportionality is used would avoid that (C, not a finding).
-- fy7-s4 a: the solution claims three significant figures because the peak is "on a gridline", but $\lambda_\text{max} = 2{,}0\,\mu\text{m}$ is read to about $\pm 0{,}05\,\mu\text{m}$ (2,5 %). Two figures ($1{,}4 \cdot 10^3\,\text{K}$) or "three, with the uncertainty judged in d" is more honest. The tolerance accepts either.
-- fy7-s4 c: "kolme merkitsevää numeroa, kuten taitekertoimissa". $\theta$ depends on $n_1^2 - n_2^2$, so its real precision is lower. This does not affect the answer check.
+Carried over from the previous report; the delta does not touch them.
+- fy7-s3 d: in m = ρlA, ρ is density, but in part a it is resistivity. Part e writes ρ_Al for density; use it here too.
+- fy7-s5 d: the solution presents only the second order with a further improvement. A "Hyväksytään myös" bullet for the other two improvements would match the tick.
+- fy7-s1 e: the 27,3 kV bullet omits the comparison with the 10 % variation that its tick requires.
+- fy7-s2 c: the peak-value bullet shows numbers only; its tick requires symbols first.
+- fy7-s5 c: the graph-reading bullet does not say whether the equation tick is earned.
+- fy7-s5 d tick 3: the three accepted improvements run together in one comma list. Separate them so that each is clearly enough alone.
 
 ## Checked
-- Kaava steps (work queue 8g) in all 25 parts: each starts from its basic law (energy principle, $F_\text{s} = F_\text{m}$, $F_\text{m} = ma_\text{r}$, $v = s/\Delta t$, $\eta = P_\text{valo}/P_\text{otto}$, $R = \rho l/A$ with $P = UI$, Kirchhoff's voltage sum, $B = \mu_0 I/(2\pi r)$ with $F = IlB$, $m = \rho V$, Snell at $90^\circ$, $\Delta s = 2nd$, slope $= 1/d$). Each simplifies symbolically to the form the numbers are put into. The derived forms are algebraically correct, and $\kappa$ is correct.
-- One script recomputed every number from the task text with my own formulas: $v$, $U_\text{s}$, $B$, $\Delta x$, $v_{10}$, the 0,91 ratio; $f$, $U$, 18,8 and 11,4 km/h, 0,95 N, the >250 km/h error case, the 9 N hill; $R$, 846 kW, 28,0 kW, 17,18 kV, 4540 mm², 7,6 cm, 20 t and 613 t, 0,012 and 8,53 N/m, 3,97 N/m; 1449 K / 1176 °C, ±36 K, $\alpha_\text{r} = 80{,}44^\circ$, $\theta = 13{,}84^\circ$ (also from $\sqrt{n_1^2-n_2^2}$), 362 nm, 1000 nm with strong 500 nm and weak 667/400 nm; the six hydrogen angles match $d = 1666{,}7\,\text{nm}$ to 0,1°, fitted slope 6,003·10⁻⁴ 1/nm, 589,1 nm, ±3 nm, He–Na 0,053° and 0,140°, ±1,0 nm. All agree with the text, the answers and answers.py.
-- Physics: force directions and plate polarity, the analyser bending up, and the Lenz and eddy-current reasoning in s2 d. Repulsion between opposite AC currents, and the grey-body claim (peak not shifted). Both reflections inverting at 1,00→1,38→1,50, and grating against prisma dispersion. All correct, and the stated model assumptions are in the task texts.
-- Scope: within FY7. There is no self-induction (s2 c's "jää käämiin itseensä" names no mechanism), and no photon.
-- Rubrics: every criterion matches its task and solution. Points add up (16 + 16 + 17 + 17 + 17). Other methods are listed under Hyväksytään myös. Invented data is declared in source_note. Figures: the Planck peak is at 1,9998 µm, and the implanter arc and force figure are correct.
+- fy7-s2 e: recomputed, F = (3,0 W : 0,60) : 5,236 m/s = 0,95493 N. The new intermediate value 0,9549 N is right and rounds to the stated 0,95 N; the old 0,955 N invited a second rounding to 0,96 N. The answer, the tick detail (0,95 N), the stored answer 0,95 N and "about a tenth of 10 N" agree with it. No 0,955 is left in tasks.json or solutions.md.
+- fy7-s1 e: only the formula is split before ≈; numbers and signs are the same. 1,6627 : 1,8281 = 0,9095 ≈ 0,91, so about 9 % less energy, inside the 10 % variation. The tick and the 27,3 kV bullet use the same 0,91.
+- The other numbers were not recomputed in this round: the text, tasks and answers.py they come from are unchanged since the previous PASS.
+- Hash same at start and end.

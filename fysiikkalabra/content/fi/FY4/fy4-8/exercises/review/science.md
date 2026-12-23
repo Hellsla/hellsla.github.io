@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c395bf7162fdf0e4
-SCOPE: delta added-exercise from bf5ae79a8c20ac83 base 7c23a78e2fbb
+CONTENT-HASH: 0a74be1135176bd6
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/fy4-8/exercises/exercises.json (L1-10, correct-choice feedback) — "energiaperiaatteen mukaan $mgh = \tfrac12 mv^2$". The solution's Periaate (correctly) calls this mechanical energy conservation ($W = 0$). Use the same name in both: "mekaanisen energian säilymislain mukaan".
-- exercises.json (L1-10, option $10^{2}\,\text{m/s}$ feedback) — "$gh = 9{,}81 \cdot 5{,}0 \approx 49\,\text{m/s}$" attaches m/s to a quantity whose unit is m²/s². Since it describes the student's slip, this is fine, but "luku $49$ luetaan nopeudeksi" would be cleaner.
 
 ## Checked
-- Only L1-10 was added (exercises.json, solutions.md, answers.py lines).
-- Recomputed: $v = \sqrt{2gh} = \sqrt{98{,}1} = 9{,}90\,\text{m/s}$ → $10^{1}\,\text{m/s}$. R1 holds (mantissa $9{,}9$). R2 holds: $h = 4{,}5\ldots5{,}5\,\text{m}$ gives $9{,}40\ldots10{,}4\,\text{m/s}$, all $10^{1}$.
-- Wrong options: $\sqrt{h} = 2{,}24$ → $10^{0}$; $gh = 49$ → $10^{2}$; $gh$ with $h = 500$ → $4{,}9\cdot10^{3}$ → $10^{4}$. All match their options. The checks $h = v^2/2g = 0{,}25\,\text{m}$ and $49 \cdot 3{,}6 \approx 180\,\text{km/h}$ are right.
-- The model's conditions are stated in the task (from rest, air resistance neglected), and the mass cancels as in the lesson brief.
-- Exactly one choice is correct. The solution has its assumptions, the symbolic $v = \sqrt{2gh}$, the estimate, the exact calculation and a range check. The skipped decade $10^{3}$ is allowed (options 10–100 apart).
-- Hash c395bf7162fdf0e4 at start and end.
+- Delta only: mistake hints of L2-08 and L2-09 and the direction of friction in L2-09.
+- Friction "opposite to the motion" is right; the old "against the slope" could be read as the wrong direction. Constant magnitude is stated, so W = −Fs holds.
+- L2-08 recomputed with m = 0.50 kg from the graph: (9.0 − 4.0)/(0.50·9.81) = 1.02 m → 1.0 m.
+- L2-08 mistakes: 1.835 = 9.0/(mg), the turning height; 0.8155 = 4.0/(mg), one speed; 0.2039 = (6.0 − 4.0)²/(2g); 0.5097 = 5.0/g, mass left out. Each hint names that error.
+- L2-09 recomputed: (40 − 25)/6.0 = 2.5 N. Mistakes 40/6.0 = 6.667, 25/6.0 = 4.167 and 15 (the energy in J) match their hints.
+- No mistake value lies in the band of the answer or of another mistake; no answer, unit or tolerance changed.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.

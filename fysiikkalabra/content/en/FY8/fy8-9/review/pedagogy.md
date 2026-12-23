@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 94df3e2274d99526
+CONTENT-HASH: 2afbeee1b74a6af9
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json siirto, hint 3 — ‘order of magnitude’ is the wrong term for bounding. Current: ‘Check the order of magnitude: $4 < 6 < 8$, so …’. Proposed: ‘Make a rough estimate first: $4 < 6 < 8$, so …’.
-- lesson.md:162 — Current: ‘How soon is the activity $100\,\text{MBq}$?’ Proposed: ‘How long does it take for the activity to fall to $100\,\text{MBq}$?’
-- lesson.md symbols paragraph — $N$ has no unit that would tell the meanings apart. Current: ‘The unit tells which is meant:’. Proposed: ‘For $A$ and $\lambda$ the unit tells which is meant:’.
+- inquiry.json:5 — the learning goal on the first screen says the number "always halves in the same time", which hints at Prediction 1. — "explain how randomly decaying nuclei give rise to a regular decay law."
+- inquiry.json:17 — "In the isotope department" is not the English term. — "In the nuclear medicine department of a hospital".
+- inquiry.json (sovitus) — a non-optional task needs Graphical Analysis Pro; only hint 3 lets a student without it finish. — Add: "If you do not have the program, open hint 3."
+- inquiry.json — two predictions, three experiments, a fit and further application tasks make a full hour. — Mark "virhe" optional.
 
 ## Checked
-- Recheck of the fix only: `siirto` now has three `mistakes` (10,8 missing ln 2; 36,1 ratio taken as number of half-lives; 10,0 linear decay).
-- Each value is distinct from the others and from 15,5 h; each feedback names the error and repairs it without stating the answer.
-- The rest of the lesson stands as judged in the previous round (path, predictions and experiments, figures, core tasks, captures).
-- 10,8 feedback now states ln 6,00 / ln 2 ≈ 2,58 against ln 6,00 ≈ 1,79: names the error, repairs it, leaves the last multiplication to the student.
-- Hash the same at the start and the end.
+- Read the packet from the hero figure to its end (lesson, inquiry, exit ticket, sim-spec, instructions); lead from the diff and the preview.
+- The earlier Blocking is resolved: one interval (740 to 370 MBq in six hours) does not answer Prediction 1 (a second half-life).
+- Lead, hook question and reflect prompt no longer say "halves"; the theory answers the opening question.
+- Predictions refutable by the experiments; example staged, numbers agree; exit ticket tests the core.
+- The packet has no English captures: opened the 390 px first screen and the nuclei, decay-law and fit figures from the built preview; labels English and legible. Other layout rests on the passed checks and the Finnish captures.
+- Exercises not judged here.

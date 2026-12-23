@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: c395bf7162fdf0e4
-SCOPE: delta added-exercise from bf5ae79a8c20ac83 base 7c23a78e2fbb
+CONTENT-HASH: 0a74be1135176bd6
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- L1-10: free fall from a 5 m tower by energy conservation suits level 1; differs from L1-09 (roller coaster, 20 m) in setting and in asking for an estimate.
-- Answer 10^1 m/s (9,9 m/s) correct; feedback numbers check (2,2 m/s; 49 m/s; 4,9·10^3).
-- Distractors are real slips (missing 2g, missing square root, cm instead of m); feedback repairs them.
-- Solution staged; 10 m/s = 36 km/h sanity check is sound.
-- Finnish correct.
+- Delta review: new mistake feedback on L2-08 and L2-09 recomputed: 1.835 m (stopping height), 0.8155 m (one speed), 0.2039 m (speed difference), 0.5097 (energy difference divided by g, mass omitted); 6.667 N, 4.167 N and 15 J for the sled.
+- Each message names one recognisable error and does not give the answer (1.0 m; 2.5 N).
+- L2-09 wording 'friction of constant magnitude opposite to the motion' is more precise than 'against the slope'.

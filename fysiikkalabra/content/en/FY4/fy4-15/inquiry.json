@@ -173,7 +173,7 @@
       "criteria": [
         "The answer says that the power of a hydropower plant is proportional to the head, and justifies this with the ratio of the powers and heads of the Vuoksi power plants.",
         "The answer explains that water falling from higher up has more potential energy per kilogram ($mgh$).",
-        "The answer says that the power of a wind turbine grows almost eightfold when the wind speed doubles, and uses values from the table.",
+        "The answer says that the power of a wind turbine grows about eightfold (about $8.9$ times in the table) when the wind speed doubles, and uses values from the table.",
         "The answer explains the eightfold growth by twice as much air flowing through each second and each kilogram having four times the kinetic energy."
       ],
       "model": "The water of the Vuoksi flows through both Tainionkoski and Imatra, so the flow rate is almost the same. The head of Imatra, $24\\,\\text{m}$, is about three times that of Tainionkoski, $7.8\\,\\text{m}$, and the power of Imatra, $192\\,\\text{MW}$, is about three times that of Tainionkoski, $62\\,\\text{MW}$. So the power is proportional to the head, because the potential energy $mgh$ of each kilogram of water is proportional to the height. In addition, the power grows when more water falls each second. When the wind speed of a wind turbine goes from $5\\,\\text{m/s}$ to $10\\,\\text{m/s}$, the power grows from $144\\,\\text{kW}$ to $1285\\,\\text{kW}$, about $8.9$ times. In a doubled wind twice as much air flows through the rotor each second, and each kilogram of air has four times as much kinetic energy $\\tfrac{1}{2}mv^2$, so the power grows about $2 \\cdot 4 = 8$ times."
@@ -245,7 +245,7 @@
       "tolerance": 0.02,
       "hints": [
         "What is the head in this situation, in metres?",
-        "Solve the flow rate $Q$ from the formula for the power of a hydropower plant, $P = \\eta\\rho Q g h$.",
+        "Solve for the flow rate $Q$ from the formula for the power of a hydropower plant, $P = \\eta\\rho Q g h$.",
         "$Q = \\dfrac{P}{\\eta\\rho g h}$, where $P = 75.0 \\cdot 10^{6}\\,\\text{W}$ and $h = 1400\\,\\text{m}$."
       ],
       "mistakes": [
@@ -268,7 +268,7 @@
       "id": "tehtavat",
       "stage": "sovella",
       "type": "exercises",
-      "text": "Practise at three levels. First write which energy is converted into electricity, solve the asked quantity from the formula and convert the units before substituting."
+      "text": "Practise at three levels. First write which energy is converted into electricity, solve the formula for the quantity asked for and convert the units before substituting."
     },
     {
       "id": "check-1",
@@ -327,14 +327,14 @@
       "stage": "tarkista",
       "type": "explain",
       "title": "3. Explain",
-      "prompt": "Two similar wind turbines are in different places. At the first place the wind blows steadily at $6\\,\\text{m/s}$, and at the second at $8\\,\\text{m/s}$. Use the kinetic energy of the wind to explain why the second turbine produces more than twice the power, although the wind is only a third stronger.",
+      "prompt": "Two identical wind turbines are in different places. At the first place the wind blows steadily at $6\\,\\text{m/s}$, and at the second at $8\\,\\text{m/s}$. Use the kinetic energy of the wind to explain why the second turbine produces more than twice the power, although the wind is only a third stronger.",
       "criteria": [
         "The answer says that at the higher wind speed more air flows through the rotor each second, in the ratio $8 : 6$.",
         "The answer says that each kilogram of air has kinetic energy $\\tfrac{1}{2}mv^2$ greater in the ratio $(8 : 6)^2$.",
         "The answer combines these into the power $P \\propto v^3$ and calculates the factor $(8 : 6)^3 \\approx 2.4$.",
-        "The answer mentions the condition: the turbines are similar (the same rotor and efficiency), and the wind is lower than the speed at which the turbine reaches its rated power."
+        "The answer mentions the condition: the turbines are identical (the same rotor and efficiency), and the wind is lower than the speed at which the turbine reaches its rated power."
       ],
-      "model": "The power of a wind turbine is a fraction of the kinetic energy of the air flowing through the rotor each second. When the wind is $8\\,\\text{m/s}$ instead of $6\\,\\text{m/s}$, $8 : 6 \\approx 1.33$ times as much air flows through the rotor each second. In addition, each kilogram of air has kinetic energy $\\tfrac{1}{2}mv^2$ that is $(8 : 6)^2 \\approx 1.78$ times as large. So the power grows by a factor of $(8 : 6)^3 \\approx 2.4$. This holds when the turbines are similar, that is the area of the rotor and the efficiency are the same, and the wind is lower than the speed at which the turbine reaches its rated power."
+      "model": "The power of a wind turbine is a fraction of the kinetic energy of the air flowing through the rotor each second. When the wind is $8\\,\\text{m/s}$ instead of $6\\,\\text{m/s}$, $8 : 6 \\approx 1.33$ times as much air flows through the rotor each second. In addition, each kilogram of air has kinetic energy $\\tfrac{1}{2}mv^2$ that is $(8 : 6)^2 \\approx 1.78$ times as large. So the power grows by a factor of $(8 : 6)^3 \\approx 2.4$. This holds when the turbines are identical, that is the area of the rotor and the efficiency are the same, and the wind is lower than the speed at which the turbine reaches its rated power."
     },
     {
       "id": "lahtolippu",

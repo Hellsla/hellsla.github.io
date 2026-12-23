@@ -108,7 +108,7 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "A box is on a plank whose slope you can change. Left: a snapshot and a graph of the friction force. Right: the free-body diagram of the box, to scale.",
+      "text": "A box is on a plank whose slope you can change. You see a snapshot, a graph of the friction force and the free-body diagram of the box, to scale.",
       "howto": "Adjust the angle $\\alpha$ of the plank with the slider. Choose the *Mass* and the *Surfaces*. The free-body diagram and the readings update at once. If the box slides, press *Start* to see the sliding, and *Reset* to return the box to the start. The graph marks the friction force at every angle you have tried. The box *Show the components of the weight* shows the components as dashed lines. *Speed* slows down or speeds up the motion without changing the readings.",
       "model": "The values are model values calculated by the simulation. The box is at rest at first. It stays in place if the static friction needed is at most $\\mu_0 N$; otherwise it slides, and sliding friction $\\mu N$ acts on it. The coefficients of friction are model values: wood on wood $\\mu_0 = 0.50$ and $\\mu = 0.30$, plastic on wood $\\mu_0 = 0.30$ and $\\mu = 0.20$, rubber on wood $\\mu_0 = 0.80$ and $\\mu = 0.60$. Air drag is ignored. The blue arrow of the velocity is in the snapshot, not in the free-body diagram, because velocity is not a force.",
       "calc": "The components of the weight are $G_x = mg\\sin\\alpha$ down the slope and $G_y = mg\\cos\\alpha$ toward the surface, and $g = 9.81\\,\\text{m/s}^2$. In the direction perpendicular to the surface the box does not accelerate, so $N = mg\\cos\\alpha$. If $G_x \\le \\mu_0 N$, the box stays in place, the static friction is $F_\\mu = G_x$ and $a = 0$. Otherwise $F_\\mu = \\mu N$ and along the slope $G_x - F_\\mu = ma$, so $a = g(\\sin\\alpha - \\mu\\cos\\alpha)$."
@@ -268,7 +268,7 @@
         "hints": [
           "The block moves at a constant velocity, so the force of the balance equals the sliding friction. What is the normal force on a horizontal table?",
           "$N = mg$ and $\\mu = \\dfrac{F_\\mu}{N} = \\dfrac{F}{mg}$ for each row.",
-          "For example from the first row $\\mu = \\dfrac{1.7\\,\\text{N}}{0.50\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2} \\approx 0.35$. Calculate all four and their mean."
+          "For example from the first row $\\mu = \\dfrac{1.7\\,\\text{N}}{0.50\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2}$. Calculate all four rows in the same way, and their mean."
         ],
         "mistakes": [
           {
@@ -374,7 +374,7 @@
       "type": "numeric",
       "title": "Apply to a new situation",
       "fbd": "equations",
-      "prompt": "A moving walkway at an airport carries an $8.0\\,\\text{kg}$ suitcase upward at a constant velocity. The belt is at an angle of $15^\\circ$ to the horizontal, and the suitcase does not slip on the belt. How large is the friction force of the belt on the suitcase? Answer in newtons.",
+      "prompt": "A conveyor belt at an airport carries an $8.0\\,\\text{kg}$ suitcase upward at a constant velocity. The belt is at an angle of $15^\\circ$ to the horizontal, and the suitcase does not slip on the belt. How large is the friction force of the belt on the suitcase? Answer in newtons.",
       "answer": 20.31,
       "unit": "N",
       "tolerance": 0.02,
@@ -485,7 +485,7 @@
           "detail": "$y$: $N - mg\\cos 20^\\circ = 0$ and $x$ up the slope: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, so $T \\approx 113\\,\\text{N}$."
         }
       ],
-      "model": "The Earth, the slope and the rope act on the box. The weight $\\overline{G}$ points straight down from the center. The slope acts from the lower surface with two forces: the normal force $\\overline{N}$ points perpendicular to the surface, outward, and the sliding friction $\\overline{F}_\\mu$ down the slope, because the box slides up. The tension $\\overline{T}$ of the rope points up the slope. The box moves at a constant velocity, so the net force is zero. When $x$ points up the slope and $y$ out of the surface: $y$: $N - mg\\cos 20^\\circ = 0$, so $N = 20\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot\\cos 20^\\circ \\approx 184\\,\\text{N}$ and $F_\\mu = \\mu N \\approx 46\\,\\text{N}$. $x$: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, so $$\\begin{aligned} &T = mg\\sin 20^\\circ \\\\ &+ \\mu mg\\cos 20^\\circ \\\\ &\\approx 67\\,\\text{N} + 46\\,\\text{N} \\\\ &\\approx 113\\,\\text{N} \\end{aligned}$$. The rope has to overcome both the component of the weight along the slope and the friction."
+      "model": "The Earth, the slope and the rope act on the box. The weight $\\overline{G}$ points straight down from the center. The slope acts from the lower surface with two forces: the normal force $\\overline{N}$ points perpendicular to the surface, outward, and the sliding friction $\\overline{F}_\\mu$ down the slope, because the box slides up. The tension $\\overline{T}$ of the rope points up the slope. The box moves at a constant velocity, so the net force is zero. When $x$ points up the slope and $y$ out of the surface: $y$: $N - mg\\cos 20^\\circ = 0$, so $N = 20\\,\\text{kg}\\cdot 9.81\\,\\text{m/s}^2\\cdot\\cos 20^\\circ$ $\\approx 184\\,\\text{N}$ and $F_\\mu = \\mu N \\approx 46\\,\\text{N}$. $x$: $$\\begin{aligned} &T - mg\\sin 20^\\circ - \\mu N \\\\ &= 0 \\end{aligned}$$, so $$\\begin{aligned} &T = mg\\sin 20^\\circ \\\\ &+ \\mu mg\\cos 20^\\circ \\\\ &\\approx 67\\,\\text{N} + 46\\,\\text{N} \\\\ &\\approx 113\\,\\text{N} \\end{aligned}$$. The rope has to overcome both the component of the weight along the slope and the friction."
     },
     {
       "id": "lahtolippu",

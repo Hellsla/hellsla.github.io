@@ -642,7 +642,7 @@
           "id": "a",
           "kind": "word",
           "points": 5,
-          "text": "Arvioi raportin menetelmää ja johtopäätöstä. Nimeä ainakin neljä puutetta. Kerro, miksi kukin puute heikentää tulosta.",
+          "text": "Arvioi raportin menetelmää ja johtopäätöstä. Nimeä viisi puutetta. Kerro, miksi kukin puute heikentää tulosta.",
           "hints": [
             "Käy raportin jokainen vaihe läpi. Kysy jokaisesta: onko tapa perusteltu aineistosta? Mitä yhden pisteen virhe tekee kussakin vaiheessa?",
             "Malli on yksi yhtälö, jonka vakiot sovitetaan koko aineistoon. Tasaisella nopeudella kulkevan auton paikka on $x = x_0 + vt$. Vakiotermi $x_0$ on paikka hetkellä $t = 0$.",
@@ -1058,7 +1058,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Suhteellinen epävarmuus on $\\tfrac{1{,}2}{30{,}0} \\approx 4{,}1\\,\\%$. Se antaa $\\Delta x \\approx 0{,}6\\,\\text{cm}$, joten $x = (15{,}0 \\pm 0{,}6)\\,\\text{cm}$."
+              "detail": "Suhteellinen epävarmuus on $\\tfrac{1{,}22}{30{,}0} \\approx 4{,}1\\,\\%$. Se antaa $\\Delta x \\approx 0{,}6\\,\\text{cm}$, joten $x = (15{,}0 \\pm 0{,}6)\\,\\text{cm}$."
             },
             {
               "text": "Arvioi luotettavuutta. Voima $4{,}5\\,\\text{N}$ ja venymä $15\\,\\text{cm}$ ovat kuvaajan alueen ($2{,}94\\,\\text{N}$ ja $9{,}8\\,\\text{cm}$) ulkopuolella, joten tulos on ekstrapolointia eli arviointia mitatun alueen ulkopuolelle. Jousi voi ylittää kimmorajansa eli rajan, jonka jälkeen se ei enää palaudu entiseen pituuteensa. Epävarmuus kertoo vain kulmakertoimen epävarmuudesta, joten todellinen epävarmuus on suurempi.",
@@ -1479,7 +1479,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Rivit $t = 0\\ldots 2\\,\\text{s}$ ovat reaktioaikaa, vakionopeutta, ja rivit $t = 7$ ja $8\\,\\text{s}$ pysähtyneen auton nopeus $0$: kumpikaan ei kuulu jarrutuksen suoralle, joka on välillä $2\\ldots 7\\,\\text{s}$."
+              "detail": "Välillä $0\\ldots 2\\,\\text{s}$ nopeus on vakio (reaktioaika). Hetkestä $7\\,\\text{s}$ alkaen auto on pysähtynyt. Jarrutuksen suora on vain välillä $2\\ldots 7\\,\\text{s}$. Rivi $t = 2\\,\\text{s}$ on suoran alkupiste. Rivit $t = 0$, $1$ ja $8\\,\\text{s}$ eivät kuulu suoralle."
             },
             {
               "key": "assumptions",

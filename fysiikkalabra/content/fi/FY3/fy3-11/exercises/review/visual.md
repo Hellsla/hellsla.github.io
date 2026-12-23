@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 953b72bdbe61f2f5
+CONTENT-HASH: a5972e50a5261ece
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] solutions.md:202 (same solution, not changed) — "Kuormilla $60{,}0\,\text{kW}$" should be singular — "Kuormalla $60{,}0\,\text{kW}$".
 
 ## Checked
-- Delta (Kaava step of model solutions re-set as aligned blocks, solutions.md only). Opened at 1280 px with every solution open: fy3-11-open-exercises-L2-1280-1 (13-11, four-row Kaava).
-- Kaava blocks read as aligned rows, equals signs in one column, short rows, no clipping, no horizontal overflow; surrounding steps (Muunnokset, Sijoitus, Vastaus, Järkevyys) intact. No quad continuations or array breaks in this set. check_layout at 360/390 is clean per packet.
-- Hash same at start and end.
+- Delta review (Periaate now names $P_1$ in the engine efficiency solution); captures current for this hash.
+- Opened: fy3-11-open-exercises-L2-1280-5 (Periaate, Kaava, Sijoitus), -6, -7 (Vastaus, Järkevyys, following tasks).
+- $P_1$ is introduced before the Kaava uses it; inline symbol renders, rows aligned, nothing clipped. 390 px relies on the packet's layout checks.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

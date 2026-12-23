@@ -236,7 +236,7 @@ komponentit G
 Väite, jonka mukaan kitkaa ei olisi lainkaan, on väärä, koska juuri kitka estää laatikkoa liikkumasta. Väite, jonka mukaan kitka olisi lähtökitkan ja työnnön erotus, on väärä, koska levossa kitka ja työntö ovat yhtä suuret.
 
 ## fy4-6-L1-07
-**Annettu:** $m = 50\,\text{kg}$, $\mu_0 = 0{,}45$, laatikko on levossa vaakasuoralla lattialla; $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** $m = 50{,}0\,\text{kg}$, $\mu_0 = 0{,}450$, laatikko on levossa vaakasuoralla lattialla; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** pienin vaakasuora voima $F$ yksikössä $\text{N}$, jolla laatikko lähtee liikkeelle
 **Periaate:** Laatikko lähtee liikkeelle, kun työntö ylittää lähtökitkan $\mu_0 N$. Rajatapauksessa työntö on yhtä suuri kuin lähtökitka. Pystysuunnassa laatikko ei kiihdy, joten $N = mg$.
 **Voimakuvio:** Laatikko suorakulmiona, $x$ työnnön suuntaan ja $y$ ylös. Työntövoima $\overline{F}$ eteenpäin, lepokitka $\overline{F}_\mu$ taaksepäin ja rajatapauksessa yhtä pitkä, paino $\overline{G}$ alas ja tukivoima $\overline{N}$ ylös yhtä pitkänä.
@@ -251,9 +251,9 @@ akselit 0
 ```
 **Kaava:** $\Sigma\overline{F} = m\overline{a}$, ja rajatapauksessa $\overline{a} = \overline{0}$. $y$: $N - mg = 0$, joten $N = mg$. $x$: $F - F_{\mu 0} = 0$, ja lähtökitka on $\mu_0 N$, joten $F = \mu_0 N = \mu_0 mg$
 **Muunnokset:** Massa on kilogrammoina, joten muunnoksia ei tarvita.
-**Sijoitus:** $F = 0{,}45\cdot 50\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 220{,}7\,\text{N}$
-**Vastaus:** vähintään $2{,}3\cdot 10^2\,\text{N}$ eli $230\,\text{N}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}45$ ja massassa $50\,\text{kg}$. Laskettu raja $220{,}7\,\text{N}$ pyöristetään ylöspäin, koska vähintään-arvo pyöristetään turvalliseen suuntaan: $220\,\text{N}$ ei vielä riittäisi. Rajaa pienemmällä voimalla laatikko pysyy paikallaan.
-**Järkevyys:** Laatikon paino on $490\,\text{N}$, ja tarvittava voima on $0{,}45$-kertainen siihen nähden, kuten kitkakerroin edellyttää. Kun laatikko on lähtenyt liikkeelle, liukukitka on yleensä pienempi kuin $\mu_0 N$, joten liikkeessä pitämiseen riittää pienempi voima.
+**Sijoitus:** $F = 0{,}450\cdot 50{,}0\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 220{,}7\,\text{N}$
+**Vastaus:** vähintään $221\,\text{N}$, kolme merkitsevää numeroa kuten kitkakertoimessa $0{,}450$ ja massassa $50{,}0\,\text{kg}$. Laskettu raja $220{,}7\,\text{N}$ pyöristetään ylöspäin, koska vähintään-arvo pyöristetään turvalliseen suuntaan: $220\,\text{N}$ ei vielä riittäisi. Rajaa pienemmällä voimalla laatikko pysyy paikallaan.
+**Järkevyys:** Laatikon paino on $490\,\text{N}$, ja tarvittava voima on $0{,}450$-kertainen siihen nähden, kuten kitkakerroin edellyttää. Kun laatikko on lähtenyt liikkeelle, liukukitka on yleensä pienempi kuin $\mu_0 N$, joten liikkeessä pitämiseen riittää pienempi voima.
 
 ## fy4-6-L1-08
 **Kysytty:** tukivoiman suuruuden $N$ suhde painon suuruuteen $G$ kaltevalla tasolla levossa olevalle kappaleelle
@@ -280,7 +280,7 @@ Väite, jonka mukaan tukivoima ja paino ovat aina vastakkaiset ja yhtä suuret, 
 **Kuvaajan lukeminen:** Veto kasvaa suoraviivaisesti hetkeen $t = 2{,}5\,\text{s}$ asti, jossa on kuvaajan huippu $3{,}3\,\text{N}$. Huipun jälkeen veto putoaa ja pysyy lähes vakiona, noin $2{,}2\,\text{N}$, kun palikka liikkuu tasaisella nopeudella. Vakiovedon lukemien summa on $2{,}2\,\text{N} + 2{,}1\,\text{N} + 2{,}2\,\text{N} = 6{,}5\,\text{N}$, joten niiden keskiarvo on $6{,}5\,\text{N} : 3 = 2{,}17\,\text{N}$.
 **Kaava:** $\Sigma\overline{F} = m\overline{a}$, $y$: $N - mg = 0$, joten $N = mg$. Huipulla veto on yhtä suuri kuin lähtökitka $\mu_0 N$, joten $\mu_0 = \dfrac{F_{\text{huippu}}}{N}$. Tasaisella nopeudella $a = 0$ ja veto on yhtä suuri kuin liukukitka $\mu N$, joten $\mu = \dfrac{F_{\text{tasainen}}}{N}$
 **Muunnokset:** Massa on kilogrammoina ja voimat newtoneina, joten muunnoksia ei tarvita.
-**Sijoitus:** $N = 0{,}75\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 7{,}36\,\text{N}$, $\mu_0 = \dfrac{3{,}3\,\text{N}}{7{,}36\,\text{N}} = 0{,}449$ ja $\mu = \dfrac{2{,}17\,\text{N}}{7{,}36\,\text{N}} = 0{,}295$
+**Sijoitus:** $N = 0{,}75\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 7{,}36\,\text{N}$, $\mu_0 = \dfrac{3{,}3\,\text{N}}{7{,}36\,\text{N}} = 0{,}449$ ja $\mu = \dfrac{2{,}167\,\text{N}}{7{,}36\,\text{N}} \approx 0{,}294$
 **Vastaus:** liukukitkakerroin on $\mu = 0{,}29$ ja lepokitkakerroin $\mu_0 = 0{,}45$, kaksi merkitsevää numeroa kuten massassa $0{,}75\,\text{kg}$ ja vetovoiman lukemissa.
 **Järkevyys:** Liukukitkakerroin on pienempi kuin lepokitkakerroin, $0{,}29 < 0{,}45$, kuten yleensä. Siksi veto putoaa, kun palikka on lähtenyt liikkeelle: liikkeessä pitämiseen tarvitaan pienempi voima kuin liikkeelle saamiseen. Kertoimet ovat puun ja pöydän välille tavallista suuruusluokkaa.
 
@@ -407,7 +407,7 @@ akselit 0
 
 ## fy4-6-L1-10
 **Kysytty:** liikkeelle lähtöön tarvittavan vaakasuoran voiman $F$ suuruusluokka.
-**Periaate:** Jääkaappi lähtee liikkeelle, kun vetävä voima ylittää suurimman lepokitkan $F_{\max} = \mu_0 N$. Vaakasuoralla lattialla tukivoima on yhtä suuri kuin paino, $N = mg$.
+**Periaate:** Jääkaappi lähtee liikkeelle, kun vetävä voima ylittää suurimman lepokitkan $F_{\mu 0} = \mu_0 N$. Vaakasuoralla lattialla tukivoima on yhtä suuri kuin paino, $N = mg$.
 **Mallivastaus:** Arvio tehdään ensin päässä ja tarkistetaan sitten tarkemmalla laskulla.
 
 **Oletukset.** Massa $m \approx 100\,\text{kg}$ (annettu). Lepokitkakerroin $\mu_0 \approx 0{,}5$ (annettu; järkevä väli $0{,}4\ldots0{,}6$). Putoamiskiihtyvyys $g = 9{,}81\,\text{m/s}^2$. Lattia on vaakasuora ja jääkaappia työnnetään vaakasuoraan.

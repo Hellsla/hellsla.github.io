@@ -92,11 +92,11 @@
         },
         {
           "text": "Tasan puolet, $50\\,\\%$, koska kelluva kappale on aina puoliksi veden alla.",
-          "feedback": "Veden alla oleva osuus riippuu tiheyksistä. Tiheämpi kappale uppoaa syvemmälle ja kevyempi vähemmän: mallin arvoissa jää, jonka tiheys on $917\\,\\text{kg/m}^3$, on veden alla $91{,}7\\,\\%$ ja mänty $45{,}0\\,\\%$."
+          "feedback": "Veden alla oleva osuus riippuu tiheyksistä. Tiheämpi kappale uppoaa syvemmälle ja harvempi vähemmän: mallin arvoissa jää, jonka tiheys on $917\\,\\text{kg/m}^3$, on veden alla $91{,}7\\,\\%$ ja mänty $45{,}0\\,\\%$."
         },
         {
           "text": "Koko kuutio, koska kuutio on tehty puusta, joka imee vettä.",
-          "feedback": "Mallissa kuutio ei imeydy täyteen vettä. Jos koko kuutio olisi veden alla, noste olisi $9{,}81\\,\\text{N}$, joka on suurempi kuin paino $4{,}41\\,\\text{N}$, ja kuutio nousisi pintaan. Se asettuu kellumaan vasta, kun noste on pienentynyt painon suuruiseksi."
+          "feedback": "Mallissa kuutio ei ime itseensä vettä. Jos koko kuutio olisi veden alla, noste olisi $9{,}81\\,\\text{N}$, joka on suurempi kuin paino $4{,}41\\,\\text{N}$, ja kuutio nousisi pintaan. Se asettuu kellumaan vasta, kun noste on pienentynyt painon suuruiseksi."
         }
       ]
     },
@@ -462,7 +462,7 @@
           },
           {
             "text": "Elohopea on metalli eikä vesi, joten Arkhimedeen laki ei päde siihen eikä se aiheuta nostetta.",
-            "feedback": "Noste kohdistuu kaikkeen nesteeseen upotettuun kappaleeseen: se on syrjäytetyn nesteen paino. Elohopeassa nostetta on paljon, koska elohopea on tiheää: koko kuution upottaessa noste olisi $133\\,\\text{N}$, painoa $76{,}5\\,\\text{N}$ suurempi."
+            "feedback": "Noste kohdistuu kaikkeen nesteeseen upotettuun kappaleeseen: se on syrjäytetyn nesteen paino. Elohopeassa nostetta on paljon, koska elohopea on tiheää: koko kuution upottaessa noste olisi $133\\,\\text{N}$, suurempi kuin paino $76{,}5\\,\\text{N}$."
           },
           {
             "text": "Elohopeassa teräksen paino on pienempi, koska putoamiskiihtyvyys on siinä pienempi.",
@@ -545,7 +545,7 @@
           "feedback": "Tämä on veneen oma massa. Kysytään lisäkuormaa, jonka vene voi kantaa oman massansa lisäksi: noste vastaa kokonaisuutta $\\rho V$."
         }
       ],
-      "solution": "**Annettu:** vene $m_\\text{vene} = 12{,}0\\,\\text{kg}$, tilavuus $V = 0{,}300\\,\\text{m}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin lisäkuorman massa $m_\\text{kuorma}$ yksikössä $\\text{kg}$\n\n**Periaate:** Valitaan kappaleeksi vene kuormineen. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kun vene kelluu levossa, kokonaisvoima on nolla, joten noste on yhtä suuri kuin paino. Noste on suurimmillaan, kun vene on kokonaan veden alla, koska se ei voi syrjäyttää enempää kuin koko tilavuutensa verran vettä.\n\n**Voimakuvio:** Vene kuormineen suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$ ja $G = (m_\\text{vene} + m_\\text{kuorma})g$. Enimmäisnoste on $F_\\text{noste} = \\rho V g$, joten $\\rho V g = (m_\\text{vene} + m_\\text{kuorma})g$ ja $m_\\text{kuorma} = \\rho V - m_\\text{vene}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois.\n\n**Sijoitus:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}300\\,\\text{m}^3 = 300\\,\\text{kg}$ ja $m_\\text{kuorma} = 300\\,\\text{kg} - 12{,}0\\,\\text{kg} = 288\\,\\text{kg}$\n\n**Vastaus:** $288\\,\\text{kg}$, kolme merkitsevää numeroa kuten veneen massassa $12{,}0\\,\\text{kg}$ ja tilavuudessa $0{,}300\\,\\text{m}^3$.\n\n**Järkevyys:** Kolmasosa kuutiometriä vettä painaa noin $300\\,\\text{kg}$, joten vene voi kantaa kuormaa lähes tuon verran. Veneen oma massa $12{,}0\\,\\text{kg}$ on pieni verrattuna siihen, joten tulos on vain vähän alle $300\\,\\text{kg}$."
+      "solution": "**Annettu:** vene $m_\\text{vene} = 12{,}0\\,\\text{kg}$, tilavuus $V = 0{,}300\\,\\text{m}^3$, taulukosta veden tiheys $\\rho = 1000\\,\\text{kg/m}^3$; $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin lisäkuorman massa $m_\\text{kuorma}$ yksikössä $\\text{kg}$\n\n**Periaate:** Valitaan kappaleeksi vene kuormineen. Siihen vaikuttavat Maa (paino) ja vesi (noste). Kun vene kelluu levossa, kokonaisvoima on nolla, joten noste on yhtä suuri kuin paino. Noste on suurimmillaan, kun vene on kokonaan veden alla, koska se ei voi syrjäyttää enempää kuin koko tilavuutensa verran vettä.\n\n**Voimakuvio:** Vene kuormineen suorakulmiona, positiivinen suunta ylös. Paino $\\overline{G}$ keskipisteestä alas ja noste $\\overline{F}_\\text{noste}$ alapinnasta ylös, yhtä pitkinä.\n```voimakuvio\nG 2943\nF_noste 2943 ylös työntö @ala\na 0\n```\n\n**Kaava:** $F_\\text{noste} - G = 0$ ja $G = (m_\\text{vene} + m_\\text{kuorma})g$. Enimmäisnoste on $F_\\text{noste} = \\rho V g$, joten $\\rho V g = (m_\\text{vene} + m_\\text{kuorma})g$ ja $m_\\text{kuorma} = \\rho V - m_\\text{vene}$\n\n**Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Putoamiskiihtyvyys $g$ supistuu pois.\n\n**Sijoitus:** $\\rho V = 1000\\,\\text{kg/m}^3 \\cdot 0{,}300\\,\\text{m}^3 = 300\\,\\text{kg}$ ja $m_\\text{kuorma} = 300\\,\\text{kg} - 12{,}0\\,\\text{kg} = 288\\,\\text{kg}$\n\n**Vastaus:** $288\\,\\text{kg}$, kolme merkitsevää numeroa kuten veneen massassa $12{,}0\\,\\text{kg}$ ja tilavuudessa $0{,}300\\,\\text{m}^3$.\n\n**Järkevyys:** Vesimäärän $0{,}300\\,\\text{m}^3$ massa on $300\\,\\text{kg}$, joten vene voi kantaa kuormaa lähes tuon verran. Veneen oma massa $12{,}0\\,\\text{kg}$ on pieni verrattuna siihen, joten tulos on vain vähän alle $300\\,\\text{kg}$."
     },
     {
       "id": "tehtavat",

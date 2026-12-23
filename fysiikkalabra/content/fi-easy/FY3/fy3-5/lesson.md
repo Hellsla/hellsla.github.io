@@ -55,7 +55,7 @@ lämpöopin 1. pääsääntö :: \Delta U = Q + W
 Tässä $\Delta U$ on sisäenergian muutos (J). $Q$ on systeemiin siirtynyt lämpömäärä (J). $W$ on ympäristön systeemiin tekemä työ (J). Merkit kertovat suunnan.
 
 - $Q$ on positiivinen, kun lämpöä siirtyy systeemiin. Se on negatiivinen, kun lämpöä siirtyy pois.
-- $W$ on positiivinen, kun ympäristö tekee työtä systeemiin. Esimerkiksi ympäristö puristaa kaasua. Se on negatiivinen, kun systeemi tekee työtä ympäristöön. Esimerkiksi kaasu laajenee ja työntää mäntää.
+- $W$ on positiivinen, kun ympäristö tekee työtä systeemiin. Esimerkiksi ympäristö puristaa kaasua. $W$ on negatiivinen, kun systeemi tekee työtä ympäristöön. Esimerkiksi kaasu laajenee ja työntää mäntää.
 
 Kaikki termit ovat jouleja. Työn yksikkö oli sama luvussa *Työ ja energia*. Männän kaasuun tekemä työ lasketaan samoin kuin siellä: voima kertaa matka.
 

@@ -1,0 +1,411 @@
+{
+ "v": 1,
+ "id": "fy9-r-johdinvoima",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-magnetismi-valo"
+ ],
+ "taito": "johtimen-voima",
+ "siemen": 20261441,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "voima",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "B": {
+     "yksikko": "mN/A/m",
+     "sn": 2
+    },
+    "I": {
+     "yksikko": "A",
+     "sn": 2
+    },
+    "l": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "koe",
+     "alue": {
+      "B": [
+       "20",
+       "95"
+      ],
+      "I": [
+       "1.5",
+       "9.5"
+      ],
+      "l": [
+       "5.0",
+       "45"
+      ]
+     }
+    },
+    {
+     "id": "tanko",
+     "alue": {
+      "B": [
+       "20",
+       "95"
+      ],
+      "I": [
+       "1.5",
+       "9.5"
+      ],
+      "l": [
+       "5.0",
+       "45"
+      ]
+     }
+    },
+    {
+     "id": "moottori",
+     "alue": {
+      "B": [
+       "20",
+       "95"
+      ],
+      "I": [
+       "1.5",
+       "9.5"
+      ],
+      "l": [
+       "5.0",
+       "45"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "B * I * l",
+    "yksikko": "mN",
+    "sn": [
+     "B",
+     "I",
+     "l"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "voima-cm",
+     "kaava": "B * I * l"
+    },
+    {
+     "id": "voima-mt",
+     "kaava": "B * I * l * 10"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 1.0",
+    "vastaus <= 99"
+   ]
+  },
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "mN",
+     "sn": 2
+    },
+    "B": {
+     "yksikko": "mN/A/m",
+     "sn": 2
+    },
+    "l": {
+     "yksikko": "cm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "koe",
+     "alue": {
+      "F": [
+       "10",
+       "95"
+      ],
+      "B": [
+       "40",
+       "95"
+      ],
+      "l": [
+       "10",
+       "45"
+      ]
+     }
+    },
+    {
+     "id": "tanko",
+     "alue": {
+      "F": [
+       "10",
+       "95"
+      ],
+      "B": [
+       "40",
+       "95"
+      ],
+      "l": [
+       "10",
+       "45"
+      ]
+     }
+    },
+    {
+     "id": "moottori",
+     "alue": {
+      "F": [
+       "10",
+       "95"
+      ],
+      "B": [
+       "40",
+       "95"
+      ],
+      "l": [
+       "10",
+       "45"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F / (B * l)",
+    "yksikko": "A",
+    "sn": [
+     "F",
+     "B",
+     "l"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virta-cm",
+     "kaava": "F / B / l"
+    },
+    {
+     "id": "virta-mn",
+     "kaava": "F / B / l * 100000"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 0.50",
+    "vastaus <= 15"
+   ]
+  },
+  {
+   "id": "pituus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "F": {
+     "yksikko": "mN",
+     "sn": 2
+    },
+    "B": {
+     "yksikko": "mN/A/m",
+     "sn": 2
+    },
+    "I": {
+     "yksikko": "A",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "koe",
+     "alue": {
+      "F": [
+       "20",
+       "95"
+      ],
+      "B": [
+       "40",
+       "95"
+      ],
+      "I": [
+       "1.5",
+       "9.5"
+      ]
+     }
+    },
+    {
+     "id": "tanko",
+     "alue": {
+      "F": [
+       "20",
+       "95"
+      ],
+      "B": [
+       "40",
+       "95"
+      ],
+      "I": [
+       "1.5",
+       "9.5"
+      ]
+     }
+    },
+    {
+     "id": "moottori",
+     "alue": {
+      "F": [
+       "20",
+       "95"
+      ],
+      "B": [
+       "40",
+       "95"
+      ],
+      "I": [
+       "1.5",
+       "9.5"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F / (B * I)",
+    "yksikko": "cm",
+    "sn": [
+     "F",
+     "B",
+     "I"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "pituus-m",
+     "kaava": "F / B / I"
+    },
+    {
+     "id": "pituus-mn",
+     "kaava": "F / B / I * 100000"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 3.0",
+    "vastaus <= 60"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "voima",
+   "syote": {
+    "B": "50",
+    "I": "4.0",
+    "l": "12"
+   },
+   "vastaus": "24"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "B": "25",
+    "I": "1.5",
+    "l": "5.0"
+   },
+   "vastaus": "1.9"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "B": "95",
+    "I": "9.5",
+    "l": "10"
+   },
+   "vastaus": "90"
+  },
+  {
+   "variantti": "voima",
+   "syote": {
+    "B": "43",
+    "I": "3.0",
+    "l": "19"
+   },
+   "vastaus": "25"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "F": "48",
+    "B": "60",
+    "l": "20"
+   },
+   "vastaus": "4.0"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "F": "10",
+    "B": "95",
+    "l": "20"
+   },
+   "vastaus": "0.53"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "F": "95",
+    "B": "40",
+    "l": "16"
+   },
+   "vastaus": "15"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "F": "38",
+    "B": "44",
+    "l": "25"
+   },
+   "vastaus": "3.5"
+  },
+  {
+   "variantti": "pituus",
+   "syote": {
+    "F": "48",
+    "B": "60",
+    "I": "4.0"
+   },
+   "vastaus": "20"
+  },
+  {
+   "variantti": "pituus",
+   "syote": {
+    "F": "20",
+    "B": "95",
+    "I": "6.0"
+   },
+   "vastaus": "3.5"
+  },
+  {
+   "variantti": "pituus",
+   "syote": {
+    "F": "95",
+    "B": "40",
+    "I": "4.0"
+   },
+   "vastaus": "59"
+  },
+  {
+   "variantti": "pituus",
+   "syote": {
+    "F": "43",
+    "B": "61",
+    "I": "2.1"
+   },
+   "vastaus": "34"
+  }
+ ]
+}

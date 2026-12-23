@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: aca89470ffe02a4c
+CONTENT-HASH: 3be49da97b979642
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json (fy4-4-L2-10) — carried over: the order-of-magnitude rule follows the question — put the two rule sentences first.
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L2-10: 1.5·10^5 N has factor 1.5 < 3, so 10^5 N.
-- Hash the same at start and end.
+- Diff (L2): "oikeudenmukainen" replaced by "reilu eli tulokseen vaikuttaa vain tutkittava suure"; correct plain wording.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

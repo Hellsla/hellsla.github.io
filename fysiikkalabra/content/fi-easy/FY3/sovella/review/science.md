@@ -1,18 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 7930c68349d99fde
+CONTENT-HASH: 8292d24667a54818
 
 ## Blocking
+None.
 
 ## Polish
+1. s2 d, solutions.md and the answer in tasks.json: 4190 · 17 : (2,26 · 10^6) = 0,0315, which rounds to 0,032, not 0,031. The answer given (noin 3 %) and the tolerance are unaffected.
+2. s2 d, last criterion: the statement does not ask for a danger or an assumption. A full account of what happens (steam and boiling water burst out) comes close to it, but adding "Mikä vaara siinä on?" would make the point fair.
+3. solutions.md, s3 a: "pienenee noin 2,5-osaan" is unclear; the pressure falls to about 0,4 of its value.
+4. solutions.md, s3 d: the model answer gives no overall judgement of shorter or longer, only one per assumption.
+5. s2 table: 232,3 kPa at 125 °C; steam tables give about 232,2. The row is not used.
 
 ## Checked
-- One script recomputed every number: s1 237 W (0,85 K/min), η 0,594, late slope 0,425 K/min, loss 118,7 W, 5-min check 229 W, mean slope 0,58 K/min, levelling ≈81 °C; s2 181 kPa → 117,0 °C, 0,127 kg, 3,15 %, 43 g, 73 l steam; s3 248,15 kPa, 10,32 cm³, 14,7 l, 725 l, 36,3 min, 89 min at the surface, 37 °C/6 °C volume ratio 1,11.
-- answers.py implements the same models; tasks.json keys agree; every part's points equal its criteria (15 + 15 + 15).
-- s3 a tolerance 0,03 (relative): the key 10,3 accepts answers.py 10,32 and the solution's two-figure answer 10 cm³ (|10 − 10,3| = 0,30 ≤ 0,309); not a long-check unit, so no field depends on it.
-- s3 d: the descent-time bullet now says the time at 15,0 m is shorter than calculated (air is used on the way down), with the whole dive possibly longer: correct direction. The temperature bullet (tank at water temperature, consumption at 37 °C → about 10 % longer) is consistent with c's stated assumption.
-- Models and their conditions stated in the tasks: total pressure under the valve (air expelled), potatoes already at cooker temperature, bubble at water temperature, lung air at body temperature, same temperature in tank and lungs.
-- Diving safety sentence in the guardrail wording; pressure cooker opened only after the pressure has dropped.
-- Rounding reasons right (graph readings two figures, 6,0 l and 4,0 cm³ two figures, 20 l/min two figures; 3 % one figure with the stated bias).
-- Hyväksytään myös: r at 117 °C, a-part read 116–118 °C carried into d; b's accepted range 220–250 W covers the 5–10 min secants (223–229 W).
-- Scope: FY3 only (Q = cmΔT, Q = rm, η, pV = nRT, p = p0 + ρgh); no FY4 physics. Data source notes honest (s1 model-generated, s2 table values).
-- Content hash at the start and at the end: 7930c68349d99fde.
+- Full review: read all of tasks.json (every rubric and detail), solutions.md, figures.json, answers.py and figures.py. No diff was used. Of the standard Finnish original, only the s2 d criterion and value were looked at.
+- Recomputed with my own script from the task data:
+  - s1: 237 W (chords 229 and 223 W, inside the accepted range), 0,594, loss 118,7 W, balance about 61 K above the air. The table follows the declared model within 0,14 K.
+  - s2: 117,0 °C, 0,127 kg (0,130 with r at 117 °C), 3,15 %, 43 g, 2,4 mol, about 70 l.
+  - s3: 248,15 kPa, 10,3 cm³, 14,7 l, 725 l, 36,3 min, 89 min at the surface, warming +11 %.
+- The short sentences keep the conditions: only steam under the lid, potatoes already hot, equal air temperature, total pressure and not gauge pressure.
+- Directions of every assumption in s1 e and s3 d are right. Breathing and lid safety follow the guardrails.
+- Points add up (15 + 15 + 15); scope is FY3; the s1 data are declared as calculated.
+- Figure: drew the model graph; tangent, chord and points agree with the data. Labels were read as source, not typeset; the built page was not opened.
+- Hash the same at the start and the end.

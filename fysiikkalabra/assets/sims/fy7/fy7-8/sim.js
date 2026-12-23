@@ -7,13 +7,16 @@
 // The picture: plant, step-up transformer, pylons with the line (redder as the loss share grows, heat shimmer
 // above it), step-down transformer and the town with lit windows; under it two bars to one scale: the delivered
 // power (green) and the loss (orange). On a narrow screen the canvas grows taller and the labels larger (NOTES §4).
+// The other view (Näkymä) is an ideal transformer: U1 = 230 V, U2 = U1 N2 / N1, I2 = U2 / R (resistive load),
+// P = U2 I2, I1 = P / U1. The flux drawn in the core is an illustration.
 // Static: drawn again on every frame, no animation. Every canvas text goes through lab() (simState.labels).
 new p5((p) => {
   const UG = 20, RKM = 0.040;                                    // generator voltage (kV), line resistance (Ω/km)
   const INKC = [31, 41, 51], MUTEDC = [107, 116, 128], HOT = [201, 42, 42], HEATC = [232, 89, 12], HEATL = [255, 192, 120];
   const GREEN = [43, 138, 62], GREENL = [178, 242, 187], IRONC = [108, 117, 125], ALU = [196, 204, 212], SANDL = [241, 223, 181];
   const SKY = [238, 245, 249], COPPERC = [184, 98, 45];
-  let slU, slP, slL, lU, lP, lL, readout, labels = [];
+  const U1 = 230;                                                // primary voltage of the transformer view (V)
+  let slU, slP, slL, lU, lP, lL, selV, slN1, slN2, slR, lN1, lN2, lR, note, readout, labels = [];
 
   const state = () => {
     const U = Number(slU.value()), P = Number(slP.value()), l = Number(slL.value());
@@ -22,23 +25,41 @@ new p5((p) => {
     return { U, P, l, R, I, Ph, osuus: Ph / P * 100, perille: mahdoton ? 0 : P - Ph, N21: U / UG, mahdoton };
   };
 
+  const trafoState = () => {
+    const N1 = Number(slN1.value()), N2 = Number(slN2.value()), R = Number(slR.value());
+    const U2 = U1 * N2 / N1, I2 = U2 / R, P = U2 * I2;
+    return { N1, N2, R, U1, U2, I2, P, I1: P / U1 };
+  };
+
   p.setup = () => {
     p.createCanvas(600, 400).parent('sim-root');
     const controls = p.createDiv('').parent('sim-root').class('controls');
     readout = p.createDiv('').parent('sim-root').class('readout');
+    const l0 = p.createElement('label').parent(controls); p.createSpan(__('nakyma')).parent(l0); selV = p.createSelect().parent(l0);
+    selV.option(__('muuntaja'), 'muuntaja'); selV.option(__('linja'), 'linja'); selV.selected('linja');
+    selV.elt.addEventListener('change', () => p.redraw());
     const l1 = p.createElement('label').parent(controls); lU = p.createSpan('').parent(l1); slU = p.createSlider(20, 400, 400, 10).parent(l1);
     const l2 = p.createElement('label').parent(controls); lP = p.createSpan('').parent(l2); slP = p.createSlider(50, 500, 200, 50).parent(l2);
     const l3 = p.createElement('label').parent(controls); lL = p.createSpan('').parent(l3); slL = p.createSlider(10, 300, 150, 10).parent(l3);
-    p.createP(__('selite')).parent('sim-root').class('note');
+    const l4 = p.createElement('label').parent(controls); lN1 = p.createSpan('').parent(l4); slN1 = p.createSlider(200, 1000, 500, 50).parent(l4);
+    const l5 = p.createElement('label').parent(controls); lN2 = p.createSpan('').parent(l5); slN2 = p.createSlider(50, 500, 100, 50).parent(l5);
+    const l6 = p.createElement('label').parent(controls); lR = p.createSpan('').parent(l6); slR = p.createSlider(20, 200, 50, 10).parent(l6);
+    note = p.createP(__('selite')).parent('sim-root').class('note');
     p.textFont('Arial');
     if (window.defineSimAdapter) window.defineSimAdapter({
-      params: { U: { input: slU.elt, unit: 'kV' }, P: { input: slP.elt, unit: 'MW' }, l: { input: slL.elt, unit: 'km' } },
-      reset: () => { slU.value(400); slP.value(200); slL.value(150); },
+      params: { nakyma: { input: selV.elt, unit: '' }, U: { input: slU.elt, unit: 'kV' }, P: { input: slP.elt, unit: 'MW' },
+        l: { input: slL.elt, unit: 'km' }, N1: { input: slN1.elt, unit: '' }, N2: { input: slN2.elt, unit: '' }, R: { input: slR.elt, unit: 'Ω' } },
+      reset: () => { selV.selected('linja'); slU.value(400); slP.value(200); slL.value(150); slN1.value(500); slN2.value(100); slR.value(50); },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
 
   p.draw = () => {
+    const trafoView = selV.value() === 'muuntaja';
+    for (const [el, on] of [[slU, !trafoView], [slP, !trafoView], [slL, !trafoView], [slN1, trafoView], [slN2, trafoView], [slR, trafoView]])
+      el.elt.closest('label').style.display = on ? '' : 'none';
+    note.elt.style.display = trafoView ? 'none' : '';
+    if (trafoView) { drawTrafo(); return; }
     const s = state();
     lU.html(__('jannite', { U: tx(s.U, 0) })); lP.html(__('teho', { P: tx(s.P, 0) })); lL.html(__('pituus', { l: tx(s.l, 0) }));
     readout.html(s.mahdoton
@@ -56,6 +77,63 @@ new p5((p) => {
     bars(s, fh, yl + fh * 0.4, H - 10);
     window.simState.labels = labels;
   };
+
+  // --- the transformer view: an AC source, the primary coil, the iron core with its flux, the secondary coil, a load ---
+  // three significant figures (a small current must not read as 0,00 A)
+  const sig = (x) => { const d = 2 - Math.floor(Math.log10(Math.abs(x) || 1)); return d >= 0 ? tx(x, d) : tx(Math.round(x * 10 ** d) / 10 ** d, 0); };
+  function drawTrafo() {
+    const t = trafoState();
+    lN1.html(__('n1', { n: t.N1 })); lN2.html(__('n2', { n: t.N2 })); lR.html(__('r', { R: t.R }));
+    readout.html(__('lukemat_muuntaja', { u1: tx(t.U1, 0), u2: tx(t.U2, t.U2 < 100 ? 1 : 0), i1: sig(t.I1), i2: sig(t.I2), p: sig(t.P) }));
+    const cw = document.getElementById('sim-root').clientWidth || 600, k = Math.max(1, 600 / cw), narrow = cw < 500;
+    const H = narrow ? 450 : 400;
+    if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
+    const fh = narrow ? Math.round(14 * k) : Math.round((k > 1.2 ? 14 : 13) * k);
+    labels = [];
+    const c = p.drawingContext, cy = H / 2;
+    c.save(); const bg = c.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, 'rgb(253,253,254)'); bg.addColorStop(1, 'rgb(243,245,248)'); c.fillStyle = bg; c.fillRect(0, 0, 600, H); c.restore();
+    const X0 = 190, X1 = 410, Y0 = cy - 120, Y1 = cy + 120, T = 40;   // the core's outer edges and leg width
+    // the iron core: a rectangular ring with a lamination shade
+    c.save(); const cg = c.createLinearGradient(X0, Y0, X1, Y1); cg.addColorStop(0, 'rgb(170,178,188)'); cg.addColorStop(1, 'rgb(112,120,130)');
+    c.fillStyle = cg; c.strokeStyle = `rgb(${INKC.join(',')})`; c.lineWidth = 2;
+    c.beginPath(); c.rect(X0, Y0, X1 - X0, Y1 - Y0); c.rect(X0 + T, Y0 + T, X1 - X0 - 2 * T, Y1 - Y0 - 2 * T); c.fill('evenodd'); c.stroke(); c.restore();
+    // the flux inside the core: a dashed loop with arrowheads (illustration)
+    p.noFill(); p.stroke(...GREEN); p.strokeWeight(2.5); c.setLineDash([9, 6]);
+    p.rect(X0 + T / 2, Y0 + T / 2, X1 - X0 - T, Y1 - Y0 - T, 12); c.setLineDash([]);
+    p.noStroke(); p.fill(...GREEN);
+    p.triangle(306, Y0 + T / 2, 294, Y0 + T / 2 - 7, 294, Y0 + T / 2 + 7); p.triangle(294, Y1 - T / 2, 306, Y1 - T / 2 - 7, 306, Y1 - T / 2 + 7);
+    const top = cy - 66, bot = cy + 66;
+    const a = coil(X0, T, top, bot, t.N1, COPPERC), b = coil(X1 - T, T, top, bot, t.N2, [25, 113, 194]);
+    // primary circuit: the AC source on the left
+    wire([[X0 - 5, a.first - 2], [90, a.first - 2], [90, cy - 22]]); wire([[X0 + T + 5, a.last + 2], [X0 + T + 5, bot + 4], [90, bot + 4], [90, cy + 22]]);
+    p.stroke(...INKC); p.strokeWeight(2); p.fill(255); p.circle(90, cy, 44);
+    p.noFill(); p.beginShape(); for (let i = 0; i <= 24; i++) p.vertex(76 + i * 28 / 24, cy - 9 * Math.sin(i / 24 * 2 * Math.PI)); p.endShape();
+    // secondary circuit: the load resistor on the right
+    wire([[X1 + 5, b.first + 2], [510, b.first + 2], [510, cy - 34]]); wire([[X1 - T - 5, b.last - 2], [X1 - T - 5, bot + 4], [510, bot + 4], [510, cy + 34]]);
+    p.stroke(...INKC); p.strokeWeight(2); p.fill(255); p.rect(498, cy - 34, 24, 68, 3);
+    lab(`$U_1$`, 60, cy + fh * 0.35, 'r', fh, INKC);
+    lab(`$U_2$`, 455, top - 10, 'c', fh, INKC);
+    lab(`$R$`, 534, cy + fh * 0.35, 'l', fh, INKC);
+    lab(`$N_1 = ${t.N1}$`, X0 + T / 2, Y1 + fh * 1.25, 'c', fh, COPPERC);
+    lab(`$N_2 = ${t.N2}$`, X1 - T / 2, Y1 + fh * 1.25, 'c', fh, [25, 113, 194]);
+    window.simState = { nakyma: 'muuntaja', N1: t.N1, N2: t.N2, R_load: t.R, U1: t.U1, U2: t.U2, I1: t.I1, I2: t.I2, Pl: t.P,
+      U: null, P: null, l: null, I: null, Ph: null, osuus: null, perille: null, N21: null, mahdoton: false, labels };
+  }
+  // a winding round one leg of the core: turns drawn in proportion to N (one loop for every 50)
+  function coil(x, T, y0, y1, N, col) {                     // returns the heights of the first and last turn
+    const n = Math.round(N / 50), step = (y1 - y0) / Math.max(n, 1);
+    p.noFill();
+    for (let i = 0; i < n; i++) {
+      const y = y0 + (i + 0.5) * step;
+      p.stroke(...INKC); p.strokeWeight(5); p.line(x - 5, y - 2, x + T + 5, y + 2);
+      p.stroke(...col); p.strokeWeight(3); p.line(x - 5, y - 2, x + T + 5, y + 2);
+    }
+    return { first: y0 + 0.5 * step, last: y0 + (n - 0.5) * step };
+  }
+  function wire(pts) {
+    p.noFill(); p.stroke(...INKC); p.strokeWeight(2.5);
+    for (let i = 0; i < pts.length - 1; i++) p.line(pts[i][0], pts[i][1], pts[i + 1][0], pts[i + 1][1]);
+  }
 
   // --- the scene: sky, ground, plant, transformers, pylons, line, town; ground line at y = yg ---
   function scene(s, fh, yg, yl) {

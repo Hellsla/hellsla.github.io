@@ -18,7 +18,7 @@ a number is written in the language's own way, so the author puts the dollar sig
 
   python scripts/rutiini_sivu.py check     the text files against their templates (every variant, context and error has its text)
 """
-import json, pathlib, re, sys
+import concurrent.futures, hashlib, json, multiprocessing, os, pathlib, re, sys, tempfile
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import rutiini, mathlayout
 
@@ -151,10 +151,47 @@ _TABLES = {}   # template content -> its table: generating one takes seconds (ru
 
 def table_json(tpl):
     """The instance table of a template in the compact form the script reads: per variant its answer unit, check and rows
-    [context, {variable: value}, answer, sn, [[error id, value], ...]]. Memoised by the template's content."""
-    key = json.dumps(tpl, sort_keys=True, ensure_ascii=False, default=str)
-    if key not in _TABLES: _TABLES[key] = _table_json(tpl)
+    [context, {variable: value}, answer, sn, [[error id, value], ...]]. Memoised by the template's content, and on disk (_cache_file)."""
+    key = _key(tpl)
+    if key not in _TABLES: _TABLES[key] = _cached(tpl)
     return _TABLES[key]
+
+
+def _key(tpl):
+    return json.dumps(tpl, sort_keys=True, ensure_ascii=False, default=str)
+
+
+def _cache_file(tpl):
+    """Where this template's table is kept between builds: a site build made each table again, and with 150 templates that took tens of minutes
+    in every build, also in the temporary roots the tests build. The name is a hash of everything the table is made from (the template, the unit
+    table, the generator and this module, the picture sizes), so a change to any of them gives a new file."""
+    h = hashlib.sha256(_key(tpl).encode())
+    for f in (rutiini.UNITS_FILE, rutiini.__file__, __file__): h.update(pathlib.Path(f).read_bytes())
+    h.update(json.dumps([rutiini.picture(v, tpl["kurssi"]) for v in tpl["varianttia"]], sort_keys=True, default=str).encode())
+    return pathlib.Path(tempfile.gettempdir()) / "ruukkilabra-rutiini" / f"{h.hexdigest()}.json"
+
+
+def _cached(tpl):
+    f = _cache_file(tpl)
+    try: return json.loads(f.read_text(encoding="utf-8"))
+    except (OSError, ValueError): pass
+    table = _table_json(tpl)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    part = f.with_name(f"{f.stem}.{os.getpid()}.part")
+    part.write_text(json.dumps(table, ensure_ascii=False), encoding="utf-8"); os.replace(part, f)   # whole or not at all
+    return json.loads(f.read_text(encoding="utf-8"))   # the same shape whether it was made now or read back
+
+
+def prewarm(codes, root=None):
+    """Makes the tables of the courses' publishable templates one per process, before the pages are written one after another."""
+    todo = []
+    for code in codes:
+        ok = set(published(code, root)[0])
+        todo += [tpl for tpl, _ in templates(code, root) if tpl["id"] in ok and _key(tpl) not in _TABLES]
+    workers = min(len(todo), os.cpu_count() or 1)
+    if workers > 1 and "fork" in multiprocessing.get_all_start_methods():
+        with concurrent.futures.ProcessPoolExecutor(workers, mp_context=multiprocessing.get_context("fork")) as pool:
+            for tpl, table in zip(todo, pool.map(_cached, todo)): _TABLES[_key(tpl)] = table
 
 
 def _table_json(tpl):
@@ -311,7 +348,7 @@ def page_body(code, d):
     cards = "".join(f'<section class="rutiini-kortti" data-id="{esc(c["id"])}" aria-labelledby="r-{esc(c["id"])}"><h2 id="r-{esc(c["id"])}">{esc(c["nimi"])}</h2>'
                     f'<div class="rutiini-tehtava"></div></section>' for c in d["cards"])
     blob = json.dumps(d, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    return (f'<div class="rutiini">{cards}<p class="rutiini-tyhjenna" hidden><button type="button" id="rutiini-tyhjenna">{esc(d["t"]["clear"])}</button></p></div>'
+    return (f'<div class="rutiini"><h1 class="visually-hidden">{esc(d["t"]["title"])}</h1>{cards}<p class="rutiini-tyhjenna" hidden><button type="button" id="rutiini-tyhjenna">{esc(d["t"]["clear"])}</button></p></div>'
             f'<script id="rutiini-data" type="application/json">{blob}</script>')
 
 

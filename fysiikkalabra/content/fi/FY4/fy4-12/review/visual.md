@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f4803935f76f20b9
+CONTENT-HASH: 5ac44a5de22e9476
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, case 5 at 390 px — the cyclist's velocity arrow (and the white edge) touches the helmet; the car's two arrows sit close above the roof. Unchanged from before, but the new white edge makes it a little busier. Optional: raise the arrows 2–3 px.
-- [Minor] sim canvas at 360 px (koko-360) — the car and cyclist are small; their new details (lamp, spokes, leg) are not visible there, only the silhouette. Harmless, no change needed.
+- [Minor] sim case 5, runner, 390 px — the dark, thin legs are faint on the dark road — use lighter limb colours or a pale edge.
+- [Minor] sim case 5, bus, 390 and 1280 px — the orange $\overline{a}$ arrow lies over the windows; its white edge keeps it readable — it could sit above the roof.
+- [Minor] sim cases 1 and 3, cyclist, 390 px — the blue $\overline{v}$ arrow covers part of the head (not part of this change) — lift it as for the runner.
+- [Minor] for science: the theory paragraph on the $(t,v)$ graph says "Kun takana oleva lähtee hitaampana, etumatka on suurimmillaan …" without the condition the summary bullet has ("kiihtyy lopulta nopeammaksi").
 
 ## Checked
-- extra-fy4-12-ennen-t2-kaynnissa-390 and jalkeen-t2-kaynnissa-390 (before and after): positions, labels, ruler and graph unchanged; white-edged arrows and markers read better; graph card on a phone clean.
-- jalkeen-t5-bussi-390: two meeting rings, glow and present-moment halo do not hide the lines or markers.
-- ennen-t3-kiihtyva-1280 and jalkeen-t3-kiihtyva-1280: arrows sharp, colours kept (v blue, a orange), ruler numbers clear on the pale band, lane kerb face, car lamp, spoked wheels, pedalling leg.
-- jalkeen-koko-360: whole simulation with controls, no clipping or overflow, readout and legend intact.
-- Delta covers only sim.js drawing; lesson text, figures and formulas unchanged (not re-reviewed).
+- Own captures of the built preview page: case 5 at $t = 0, 1, 2, 4, 8, 10, 12\,\text{s}$ (390 px) and $t = 2\,\text{s}$ (1280 px), plus zooms: the blue arrow is clear of the runner's head.
+- Cases 1 and 3 at $t = 4\,\text{s}$, 390 px.
+- Whole simulation card with controls and readout (390 px), and the lead text (390 px): it matches the picture (car and cyclist in cases 1–4, bus and runner in case 5); the Finnish is correct; nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

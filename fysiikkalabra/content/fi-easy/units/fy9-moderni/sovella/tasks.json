@@ -1157,6 +1157,7 @@
         {
           "id": "b",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Kuinka suuri on annosnopeus käytävässä seinän takana?",
           "hints": [
@@ -1228,6 +1229,7 @@
         {
           "id": "d",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Kuinka paksu seinän pitää vähintään olla, jotta vuosiannos ei ylitä enimmäisannosta? Mainitse myös yksi mallin oletus, joka voi tehdä tuloksesta liian pienen, ja kerro sen vaikutus.",
           "hints": [
@@ -1358,6 +1360,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 5,
           "text": "Arvioi, kuinka kauan sitten galaksien väliset etäisyydet olivat nollia. Oleta, että etäisyydet ovat kasvaneet koko ajan samalla nopeudella. Anna vastaus vuosina.",
           "hints": [

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 6e9fb1fd835c8519
+CONTENT-HASH: deec96c7270e9314
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: the changed sentence of the "Unknown metal" solution was recomputed from the table. Line through the origin fitted to all five points: ΣVm/ΣV² = 8.966, so 8.97 g/cm³ as now stated (a free fit gives 8.962 with intercept 0.07 g); two distant points 179.2/20.0 = 8.96; last row 8.97. "Just as good" holds, the answer 8.96 with tolerance 0.02 accepts both, and the text matches the Finnish one and the task's instruction to draw a line through the origin. The option figures of prediction 2 (teacher-approved drawings) were checked from their code: slopes Al 2.70 and Fe 7.87 g/cm³ in opt-steeper, swapped in opt-shallower, nonzero intercepts in opt-offset, one common line in opt-same, whose label is now the language-neutral "Al, Fe"; exactly one option is correct. Hash unchanged at start and end.
+- batch delta review: ratios 2.68–2.72 g/cm³, mean 2.70, all within 0.9 %; increases 15.8, 15.6, 16.1, 15.5 g, slope 0.79 g/cm³, intercept 42.1 g; 0.675 kg; oil 5.4·10^-4 m³ against water 5.0·10^-4 m³ (equal masses stated in the prompt); worst-case difference 0.5 + 0.5 = 1.0 ml is right and stated as a worst case. One correct option in each changed choice. Hash unchanged at start and end.

@@ -23,7 +23,11 @@
       "text": "Uraani-238-ytimen ${}^{238}_{92}\\text{U}$ sidosenergia on $1801{,}7\\,\\text{MeV}$. Kuinka suuri on sen sidosenergia nukleonia kohti? Anna vastaus megaelektronivoltteina.",
       "answer": 7.57,
       "unit": "MeV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 19.58, "feedback": "Nukleoneja ovat sekä protonit että neutronit. Kuinka monta niitä on yhteensä?"},
+        {"value": 12.34, "feedback": "Jako tehdään kaikkien nukleonien määrällä, ei vain neutronien."}
+      ]
     },
     {
       "id": "fy8-10-L1-04",
@@ -137,7 +141,11 @@
       "text": "Rauta-56-atomin ${}^{56}_{26}\\text{Fe}$ massa on $55{,}934936\\,\\text{u}$. Vetyatomin massa on $m_\\text{H} = 1{,}007825\\,\\text{u}$ ja neutronin $m_\\text{n} = 1{,}008665\\,\\text{u}$. Kuinka suuri on rauta-56-ytimen sidosenergia nukleonia kohti? Käytä $1\\,\\text{u} = 931{,}5\\,\\tfrac{\\text{MeV}}{c^2}$. Anna vastaus megaelektronivoltteina.",
       "answer": 8.79,
       "unit": "MeV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 492.3, "feedback": "Tämä on koko ytimen sidosenergia. Mitä kysyttiin nukleonia kohti?"},
+        {"value": 18.93, "feedback": "Nukleoneja ovat myös neutronit. Millä jaetaan?"}
+      ]
     },
     {
       "id": "fy8-10-L2-02",
@@ -231,7 +239,7 @@
             "${}^{238}\\text{U}$",
             "92",
             "238",
-            "238.050788"
+            "238.050787"
           ]
         ]
       }
@@ -369,7 +377,12 @@
       "text": "Kaksi deuteriumydintä yhtyy helium-4-ytimeksi: ${}^{2}_{1}\\text{H} + {}^{2}_{1}\\text{H} \\to {}^{4}_{2}\\text{He}$. Deuteriumin sidosenergia nukleonia kohti on $1{,}112\\,\\text{MeV}$ ja helium-4:n $7{,}074\\,\\text{MeV}$. Kuinka suuri energia reaktiossa vapautuu? Laske se sidosenergioista ilman atomimassoja. Anna vastaus megaelektronivoltteina.",
       "answer": 23.85,
       "unit": "MeV",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5.962, "feedback": "Vähensit energiat nukleonia kohti. Kuinka monta nukleonia reaktiossa on mukana?"},
+        {"value": 26.07, "feedback": "Tarkista lähtöaineet: kuinka monta deuteriumydintä reaktiossa on?"},
+        {"value": 28.3, "feedback": "Myös deuteriumytimillä on sidosenergia. Miten se vaikuttaa vapautuvaan energiaan?"}
+      ]
     },
     {
       "id": "fy8-10-L3-03",
@@ -414,7 +427,7 @@
           [
             "${}^{235}\\text{U}$",
             "235",
-            "235.043930",
+            "235.043928",
             "7.591"
           ]
         ]

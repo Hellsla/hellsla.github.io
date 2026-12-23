@@ -3,7 +3,7 @@
 Golden cases for every error of `needs.check_rows` on a small invented curriculum, the registry and cards read from the files,
 the whole present Pohjatiedot material as a graph (`--from-prior`: no error, no cycle, nothing forward inside a module, at most five),
 the languages check, the coverage gate, and the hash and `prior-moved` rules of reviews.py. Nothing is written."""
-import json, pathlib, sys
+import os, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import needs, reviews, courses
 
@@ -148,6 +148,10 @@ h, w, e = needs.fix_links(li, ".", lambda n: False)
 expect("check 12: a link to a page that is not built is taken out with a warning", 'prior-link' not in h and ">N<" in h and len(w) == 1 and not e, (h, w))
 nolink = '<li class="prior-row" data-page="fy4-4.html"><span class="prior-name">N</span></li>'
 expect("check 12: a built chapter shown without a link is an error", len(needs.fix_links(nolink, ".", lambda n: True)[2]) == 1)
+_err = needs.fix_links(nolink, ".", lambda n: True)[2]   # check 12 and the pages an earlier build left in preview/
+expect("check 12: a single-unit build stops on its own page", needs.fatal_errors(_err, "fy4-3", "fy4-3") == _err and needs.fatal_errors(_err, "fy4-3-tutkimus", "fy4-3") == _err)
+expect("check 12: another unit's page left in preview/ does not stop it", needs.fatal_errors(_err, "fy7-4", "fy4-3") == [] and needs.fatal_errors(_err, "fy4-31", "fy4-3") == [])
+expect("check 12: the site build stops on every page", needs.fatal_errors(_err, "fy7-4", None) == _err)
 expect("check 13: a target the base named that is gone is an error", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}, {"to": "card:zz", "use": "x"}, {"to": "math:v", "use": "x"}]}, {"fy4-4"}) == ["card:zz"])
 expect("check 13: nothing gone, nothing reported", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}]}, {"fy4-4", "fy4-5"}) == [])
 expect("check 13: the real head holds every chapter and card", "fy4-4" in needs.head_ids() and "card:fy4-paikka" in needs.head_ids())
@@ -162,6 +166,14 @@ expect("migrate: the field lands after prerequisites and the file stays valid JS
 r3 = needs._insert_after_prerequisites(CUR, "a1-3", [row("a1-1")])
 expect("migrate: an empty prerequisites list on one line works", r3 and json.loads(r3)["A1"]["lessons"][1]["prior"] == [row("a1-1")], r3)
 expect("migrate: a chapter that has the field, or none, is left alone", needs._insert_after_prerequisites(r2, "a1-2", [row("a1-1")]) is None and needs._insert_after_prerequisites(CUR, "a1-9", []) is None)
+
+# 82.3b: a Pohjatiedot line finds its chapter when the chapter's title ends in a formula
+import inquiry
+for ref, title in (("Polttoaineet ja lämpöarvo", "Polttoaineet ja lämpöarvo $E = Hm$"), ("Teho", "Teho: $P = \\Delta E/\\Delta t$"),
+                   ("Polttoaineet ja  lämpöarvo", "Polttoaineet ja lämpöarvo $E = Hm$"), ("Paine", "Paine")):
+    expect(f"title: '{ref}' names '{title}'", inquiry.same_title(ref, title), inquiry.title_keys(title))
+expect("title: a part of a title does not name it", not inquiry.same_title("Polttoaineet", "Polttoaineet ja lämpöarvo $E = Hm$"))
+expect("title: a formula alone leaves no empty name", "" not in inquiry.title_keys("$E = Hm$"))
 
 print(f"\n{len(failures)} failures" if failures else "\nall passed")
 sys.exit(1 if failures else 0)

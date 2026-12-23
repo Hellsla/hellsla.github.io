@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 31dc88066c50e38c
+CONTENT-HASH: 75bca501a4df2c0c
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 31dc88066c50e38c
 - none
 
 ## Checked
-- Own 390 px captures of preview/en/FY2-koe.html (packet captures stale), all boxes open: the whole page in tiles on two contact images, the bar chart, task 1 at full size (changed options a, b), task 4 intro and table, the June/July paragraph.
-- Options and arrow chains wrap cleanly; no overflow, no KaTeX errors.
+- Delta: fy2-k5 b Kysytty/Find line at 390 px (own captures, ?ratkaisut=1) wraps cleanly, no clipping or overflow. The earlier polish on this line is resolved.
+- Not re-opened: the rest of the exam; earlier findings carried over.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

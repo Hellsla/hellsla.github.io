@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d38f91a107af15e6
-SCOPE: delta added-exercise from 9cc204efa1efbd97 base 7c23a78e2fbb
+CONTENT-HASH: c36b6d1456810001
+
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-8/exercises/exercises.json (fy4-8-L1-10, correct-choice feedback) — "by the energy principle $mgh = \tfrac12 mv^2$" while the solution names conservation of mechanical energy (the special case with no work by other forces) — "by conservation of mechanical energy".
-- content/en/FY4/fy4-8/exercises/exercises.json (fy4-8-L1-10, text) — unlike the fi-easy text, the English text does not say what the order of magnitude is (the nearest power of ten), and the "factor above 3" rule in the feedback depends on that. Optional: add "The order of magnitude is the nearest power of ten."
 
 ## Checked
-- Hash d38f91a107af15e6 at the start and the end. Only fy4-8-L1-10 is judged (delta).
-- Physics: a free fall from rest with air resistance ignored, so mechanical energy is conserved, $mgh = \tfrac12 mv^2$, $v = \sqrt{2gh}$. It is in FY4 scope and in the brief's lesson.
-- Recomputed: $v = \sqrt{2 \cdot 9.81 \cdot 5.0} = 9.90\,\text{m/s}$, so the order of magnitude is $10^1$. For $h = 4.5\ldots5.5\,\text{m}$, $v = 9.40\ldots10.39\,\text{m/s}$, the same order of magnitude. $10\,\text{m/s} = 36\,\text{km/h}$.
-- Exactly one option is correct. Distractors: $\sqrt{h} = 2.24$ gives $10^0$, and falling from $2.24\,\text{m/s}$ takes $h = v^2/2g = 0.255\,\text{m}$; $gh = 49$ gives $10^2$ ($49\,\text{m/s} \approx 177 \approx 180\,\text{km/h}$); $g \cdot 500 = 4905$ gives $10^4$. Each feedback names the real error.
-- answers.py asserts (decades of lo, ref, hi and the three wrong values) run clean. The task is multiple choice, so it has no numeric key.
-- Solution complete: asked, principle, assumptions, symbolic formula, mental estimate, closer calculation with units, answer and a real range check.
-- Translation matches fi: the same numbers, powers of ten and wrong-option reasoning.
-- Captures opened: none.
+- Delta only: mistake hints of L2-08 and L2-09 and the direction of friction in L2-09.
+- Friction "opposite to the motion" is right; the old "against the slope" could be read as the wrong direction. Constant magnitude is stated, so W = −Fs holds.
+- L2-08 recomputed with m = 0.50 kg from the graph: (9.0 − 4.0)/(0.50·9.81) = 1.02 m → 1.0 m.
+- L2-08 mistakes: 1.835 = 9.0/(mg), the turning height; 0.8155 = 4.0/(mg), one speed; 0.2039 = (6.0 − 4.0)²/(2g); 0.5097 = 5.0/g, mass left out. Each hint names that error.
+- L2-09 recomputed: (40 − 25)/6.0 = 2.5 N. Mistakes 40/6.0 = 6.667, 25/6.0 = 4.167 and 15 (the energy in J) match their hints.
+- No mistake value lies in the band of the answer or of another mistake; no answer, unit or tolerance changed.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.

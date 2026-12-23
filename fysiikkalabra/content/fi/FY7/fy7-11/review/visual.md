@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 20dc8e9a28091f31
+CONTENT-HASH: 654d5b6aaf98c946
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: fi sim-390 (default state) and the sim.js diff; the null values reach only simState, the readout uses them only when both rays leave the prism, so nothing visible changes.
+- open-ennusta-1280 (stage layout intact).
+- The changed rainbow feedback and the Tutki model answer are hidden in the captures; judged from the diff and inquiry.json: natural Finnish, maths in LaTeX.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

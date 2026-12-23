@@ -114,7 +114,7 @@ So $\Delta l_\text{B} : \Delta l_\text{A} = 0.5 \cdot 3 = 1.5$, that is, the cha
 
 Estimate: if the coefficient is about $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$, rod A lengthens by about $0.5\,\text{mm}$ and rod B by about $0.7\,\text{mm}$.
 
-The shorter rod lengthens more, because its temperature rises three-fold even though its initial length is only half. The change would triple only if the rods were equally long.
+The shorter rod lengthens more, because its temperature rises by three times as many kelvins even though its initial length is only half. The change would triple only if the rods were equally long.
 
 ## fy3-8-L3-01
 **Given:** steel gear, diameter of the hole $d_0 = 75.000\,\text{mm}$ at the temperature $T_0 = 20\,{}^\circ\text{C}$, diameter of the axle $d = 75.090\,\text{mm}$, $\alpha = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ (given in the problem)
@@ -248,8 +248,8 @@ l_0 &= \dfrac{\Delta l}{\alpha \Delta T}
 $$
 **Conversions:** $\Delta T = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, the same in kelvins. The change in length $10\,\text{mm} = 0.010\,\text{m}$, so that $l_0$ comes out in metres.
 **Substitution:** a) $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1.00\,\text{m} \cdot 80\,\text{K} = 0.00096\,\text{m} = 0.96\,\text{mm}$. c) The required change is $\Delta l = \dfrac{0.5\,\text{mm}}{0.050} = 10\,\text{mm} = 0.010\,\text{m}$, so
-$l_0 = \dfrac{0.010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10.4\,\text{m}$
-**Answer:** c) $l_0 \approx 10.4\,\text{m}$, three significant figures as calculated; the reading accuracy $0.5\,\text{mm}$ is a one-figure value, so in practice the length is about $10\,\text{m}$.
+$l_0 = \dfrac{0.010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10.42\,\text{m}$
+**Answer:** c) The tube must be at least $10.5\,\text{m}$ long. The calculated lower limit $10.42\,\text{m}$ is rounded up.
 
 Model answer b): the change in part a), $0.96\,\text{mm}$, is only about twice the reading accuracy of the tape measure, $0.5\,\text{mm}$, so the measurement uncertainty could be over half of the result ($52\,\%$) and the coefficient $\alpha$ could not be obtained reliably.
 
@@ -274,7 +274,7 @@ Here $g_\text{limit}$ is the greatest gap allowed in winter.
 **Substitution:** a)
 $g_\text{min} = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25.0\,\text{m} \cdot 44\,\text{K} = 0.0132\,\text{m} = 13.2\,\text{mm}$
 b) The change in winter is $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 25.0\,\text{m} \cdot 40\,\text{K} = 0.0120\,\text{m} = 12.0\,\text{mm}$, so $g_\text{max} = 30\,\text{mm} - 12.0\,\text{mm} = 18\,\text{mm}$.
-**Answer:** a) $g_\text{min} = 13.2\,\text{mm}$ (the lower limit is rounded up: at least $14\,\text{mm}$), and b) $g_\text{max} = 18\,\text{mm}$. The coefficient $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is a two-figure value, so the results are good to two figures; a lower limit is still always rounded up.
+**Answer:** a) $g_\text{min} = 13.2\,\text{mm}$. In whole millimetres the gap must be at least $14\,\text{mm}$. b) $g_\text{max} = 18\,\text{mm}$. The coefficient $12 \cdot 10^{-6}\,\tfrac{1}{\text{K}}$ is a two-figure value, so the results are good to two figures; a lower limit is still always rounded up.
 
 Model answer c): the gap $15\,\text{mm}$ is in the range $13.2\,\text{mm} \ldots 18\,\text{mm}$, so it is acceptable when installing at $8\,{}^\circ\text{C}$: in summer a gap of $15\,\text{mm} - 13.2\,\text{mm} = 1.8\,\text{mm}$ is left, and in winter it is $$\begin{aligned} &15\,\text{mm} + 12.0\,\text{mm} \\ &= 27\,\text{mm} \\ &< 30\,\text{mm} \end{aligned}$$.
 
@@ -301,13 +301,13 @@ $$
 **Conversions:** $V_0 = 1.00\,\text{cm}^3 = 1000\,\text{mm}^3$, so that the volumes and the area of the capillary are in the same unit, and $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. The area of the capillary is $A = \pi \cdot (0.30\,\text{mm})^2 = 0.283\,\text{mm}^2$.
 **Substitution:** $$\begin{aligned} \Delta V_\text{ethanol} &= 1.1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 22.0\,\text{mm}^3 \end{aligned}$$ and $$\begin{aligned} \Delta V_\text{bulb} &= 3 \cdot 9.0 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 0.54\,\text{mm}^3 \end{aligned}$$. So
 $h = \dfrac{22.0\,\text{mm}^3 - 0.54\,\text{mm}^3}{0.283\,\text{mm}^2} = 75.9\,\text{mm}$
-**Answer:** a) $h \approx 75.9\,\text{mm}$, three significant figures as calculated; the coefficients $1.1 \cdot 10^{-3}$ and $9.0 \cdot 10^{-6}$ are values with 2–3 figures, so in practice the rise is about $76\,\text{mm}$.
+**Answer:** a) $h \approx 75.9\,\text{mm}$, three significant figures as calculated; the coefficients $1.1 \cdot 10^{-3}$ and $9.0 \cdot 10^{-6}$ are values with two figures, so in practice the rise is about $76\,\text{mm}$.
 
 Model answer b): without the expansion of the bulb the rise would be $\dfrac{22.0\,\text{mm}^3}{0.283\,\text{mm}^2} = 77.8\,\text{mm}$, that is $\dfrac{77.8\,\text{mm} - 75.9\,\text{mm}}{75.9\,\text{mm}} = 2.5\,\%$ greater. So the expansion of the bulb is a small but not negligible correction.
 
 Model answer c): with water $\gamma = 0.21 \cdot 10^{-3}\,\tfrac{1}{\text{K}}$ the growth in volume would be $4.2\,\text{mm}^3$, of which the bulb's share $0.54\,\text{mm}^3$ leaves $3.66\,\text{mm}^3$, that is a rise of only $12.9\,\text{mm}$.
 
-That is less than a fifth of the rise of the ethanol, so the scale would be dense and the uncertainty of reading large. In addition, water shrinks over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ and freezes, so the column would not work correctly in the cold.
+That is less than a fifth of the rise of the ethanol, so the scale marks would be very close together and the uncertainty of reading large. In addition, water shrinks over $0\,{}^\circ\text{C} \ldots 4\,{}^\circ\text{C}$ and freezes, so the column would not work correctly in the cold.
 
 **Reasonableness:** The density of the scale is $\dfrac{75.9\,\text{mm}}{20\,\text{K}} = 3.8\,\tfrac{\text{mm}}{\text{K}}$, so reading one degree is possible, and the length of the column, $76\,\text{mm}$, fits in an ordinary thermometer. The relative growth in the volume of the ethanol is $1.1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \cdot 20\,\text{K} = 2.2\,\%$ and that of the bulb only $0.054\,\%$, so the effect of the bulb is small, as the result shows.
 
@@ -353,7 +353,7 @@ $$
 The area $A$ cancels.
 **Conversions:** The change in temperature is the same in degrees Celsius and in kelvins, so $\Delta T = 0.30\,\text{K}$. The height is in metres, so $\Delta h$ comes out in metres; finally $1\,\text{m} = 1000\,\text{mm}$.
 **Substitution:** a) $$\begin{aligned} v &= \dfrac{\Delta h_\text{sea}}{\Delta t} \\ &= \dfrac{115.8\,\text{mm}}{33.8\,\text{a}} \\ &= 3.43\,\tfrac{\text{mm}}{\text{a}} \end{aligned}$$ c) $$\begin{aligned} \Delta h &= \gamma h_0 \Delta T \\ &= 2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \\ &\cdot 0.30\,\text{K} \\ &= 0.060\,\text{m} \\ &= 60\,\text{mm} \end{aligned}$$
-**Answer:** c) $\Delta h = 60\,\text{mm}$, that is $6.0\,\text{cm}$, two significant figures, like the data $0.30\,{}^\circ\text{C}$ and $2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}}$. a) With this dated material $v \approx 3.4\,\tfrac{\text{mm}}{\text{a}}$. With values read on another day the result can differ slightly from this: the correct answer is the rate calculated correctly from your own readings, when the reading day and the values read are stated.
+**Answer:** c) $\Delta h = 60\,\text{mm}$, that is $6.0\,\text{cm}$, two significant figures, like the data $0.30\,{}^\circ\text{C}$ and $2.0 \cdot 10^{-4}\,\tfrac{1}{\text{K}}$. a) With the data as read on that date $v \approx 3.4\,\tfrac{\text{mm}}{\text{a}}$. With values read on another day the result can differ slightly from this: the correct answer is the rate calculated correctly from your own readings, when the reading day and the values read are stated.
 **Model answer a):** The sea level has risen through the whole measurement period: from the beginning of 1993 to October 2026 by about $116\,\text{mm}$, on average about $3.4\,\text{mm}$ per year.
 
 The curve does not rise evenly: it shows a rise and a fall every year. According to the source, the data includes the seasonal cycle of the sea level. A rate calculated from the two end points tells neither this variation nor whether the rise has become faster during the period.

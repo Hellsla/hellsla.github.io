@@ -81,7 +81,7 @@
 
 **Vastaus:** $32\,\text{kBq}$, kaksi merkitsevää numeroa kuten aktiivisuudessa $37\,\text{kBq}$.
 
-**Järkevyys:** Sata vuotta on alle neljäsosa puoliintumisajasta, joten aktiivisuus ei ehdi puolittua vaan pienenee selvästi alle $50\,\%$: se pieneni noin $15\,\%$. Siksi savuilmaisimen lähde toimii koko laitteen käyttöiän.
+**Järkevyys:** Sata vuotta on alle neljäsosa puoliintumisajasta, joten aktiivisuus ei ehdi puolittua vaan pienenee selvästi vähemmän kuin $50\,\%$: se pieneni noin $15\,\%$. Siksi savuilmaisimen lähde toimii koko laitteen käyttöiän.
 
 ## fy8-14-L2-01
 **Annettu:** elävän puun hiilen aktiivisuus $A_0 = 0{,}23\,\text{Bq}$ grammaa kohti, löydön aktiivisuus $A = 0{,}029\,\text{Bq}$ grammaa kohti, hiili-14:n puoliintumisaika $T_{1/2} = 5700\,\text{a}$
@@ -219,7 +219,7 @@ $$
 
 **Vastaus:** noin $8{,}9$, kaksi merkitsevää numeroa kuten puoliintumispaksuuksissa $1{,}8\,\text{cm}$ ja $0{,}27\,\text{cm}$.
 
-**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta, pehmytkudoksessa olisi ollut noin $0{,}56$, joten säde B puolittuu noin kolme kertaa useammin: $2^3 = 8$. Pienellä energialla kontrasti on suuri, ja siksi pienetkin kalkkeumat näkyvät mammografiassa.
+**Järkevyys:** Kalkkeumassa on noin $3{,}7$ puoliintumispaksuutta, pehmytkudoksessa olisi ollut noin $0{,}56$, joten säde B puolittuu noin kolme kertaa enemmän kuin säde A: $2^3 = 8$. Pienellä energialla kontrasti on suuri, ja siksi pienetkin kalkkeumat näkyvät mammografiassa.
 
 ## fy8-14-L3-03
 **Annettu:** lyijyn puoliintumispaksuus $511\,\text{keV}$:n fotoneille $d_{1/2} = 3{,}9\,\text{mm}$, läpi pääsevä osuus ${I : I_0} = 5{,}0\,\% = 0{,}050$
@@ -387,7 +387,7 @@ Annos optimoidaan käyttämällä pienintä aktiivisuutta, jolla kuva onnistuu.
 
 **Periaate:** Jos säteily vaimenee puoliintumispaksuuden mukaan, jokainen yhtä paksu lisäkerros pienentää laskentataajuutta samalla kertoimella. Laskentataajuus on verrannollinen ilmaisimeen osuvan säteilyn intensiteettiin, joten $R = R_0 \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, ja tuntemattoman paksuuden pitää ratkaista logaritmilla.
 
-**Kuvaajan lukeminen:** Taulukosta luetaan kaikkien levyjen laskentataajuudet. Kohdassa a) lasketaan suhteet $689 : 1006 = 0{,}685$, $468 : 689 = 0{,}679$, $327 : 468 = 0{,}699$ ja $221 : 327 = 0{,}676$. Ne ovat lähes samat, noin $0{,}68$, vaikka mittauksessa on pientä satunnaisvaihtelua. Jokainen $5{,}0\,\text{mm}$ levyä pienentää siis laskentataajuuden samaan murto-osaan, mikä sopii eksponentiaaliseen vaimenemiseen. Kohdassa b) lasketaan puoliintumispaksuus taulukon ensimmäisestä ja viimeisestä rivistä.
+**Taulukon lukeminen:** Taulukosta luetaan kaikkien levyjen laskentataajuudet. Kohdassa a) lasketaan suhteet $689 : 1006 = 0{,}685$, $468 : 689 = 0{,}679$, $327 : 468 = 0{,}699$ ja $221 : 327 = 0{,}676$. Ne ovat lähes samat, noin $0{,}68$, vaikka mittauksessa on pientä satunnaisvaihtelua. Jokainen $5{,}0\,\text{mm}$ levyä pienentää siis laskentataajuuden samaan murto-osaan, mikä sopii eksponentiaaliseen vaimenemiseen. Kohdassa b) lasketaan puoliintumispaksuus taulukon ensimmäisestä ja viimeisestä rivistä.
 
 Tarkistuksena kaikkiin viiteen pisteeseen sovitettu suora $\ln R$:n ja $d$:n välillä antaa $d_{1/2} = 9{,}18\,\text{mm}$ ja $d_x = 12{,}1\,\text{mm}$, eli saman vastauksen.
 

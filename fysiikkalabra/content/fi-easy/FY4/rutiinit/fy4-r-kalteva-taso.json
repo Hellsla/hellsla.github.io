@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "nimi": "Kalteva taso: painon komponentit",
+ "variantit": {
+  "komponentti": {
+   "kysymys": "Kuinka suuri on painon rinteen suuntainen komponentti $G_x$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\alpha={{alpha}}^\\circ$, $g={{g}}\\,\\text{m/s}^2$. Kysytty: komponentti $G_x$.",
+    "**Periaate.** Paino $G=mg$ osoittaa suoraan alas. Jaa se kahteen komponenttiin eli osaan: yksi on rinteen suuntainen ja toinen kohtisuorassa (90 asteen kulmassa) rinnettä vastaan. Painon ja kohtisuoran komponentin välinen kulma on $\\alpha$.",
+    "**Kaava.** $G_x=mg\\sin\\alpha$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja kulma asteina.",
+    "**Laskeminen.** $G_x={{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2\\cdot\\sin {{alpha}}^\\circ$",
+    "**Vastaus.** $G_x={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** $G_x$ on pienempi kuin koko paino $mg$. Se kasvaa, kun rinne jyrkkenee."
+   ],
+   "tilanne": {
+    "kelkka": "Kelkka liukuu jäistä mäkeä alas. Kelkan massa on $m={{m}}\\,\\text{kg}$. Mäki on kalteva eli vino: kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "karry": "Kärry liukuu kaltevaa eli vinoa kiskoa alas. Kärryn massa on $m={{m}}\\,\\text{kg}$. Kiskon kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "laatikko": "Laatikko liukuu liukasta lastaussiltaa alas. Laatikon massa on $m={{m}}\\,\\text{kg}$. Silta on kalteva eli vino: kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kuva_alt": "Vasemmalla laatikko liukuu vinolla tasolla. Tason ja vaakatason välinen kulma on α. Oikealla on laatikon voimakuvio. Paino G osoittaa suoraan alas. Tukivoima N osoittaa kohtisuoraan (90 asteen kulmassa) pinnasta ylöspäin. Painon komponentit ovat G_x rinteen suuntaisesti ja G_y kohtisuoraan pintaa vastaan. Painon ja komponentin G_y välinen kulma on α."
+  },
+  "tukivoima": {
+   "kysymys": "Kuinka suuri on tukivoima?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\alpha={{alpha}}^\\circ$, $g={{g}}\\,\\text{m/s}^2$. Kysytty: tukivoima $N$.",
+    "**Periaate.** Kappale ei liiku eikä kiihdy rinnettä vastaan kohtisuorassa (90 asteen kulmassa) suunnassa. Siksi tukivoima on yhtä suuri kuin painon komponentti $G_y$ tässä suunnassa.",
+    "**Kaava.** $N=G_y=mg\\cos\\alpha$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja kulma asteina.",
+    "**Laskeminen.** $N={{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2\\cdot\\cos {{alpha}}^\\circ$",
+    "**Vastaus.** $N={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Rinteellä tukivoima on pienempi kuin paino $mg$."
+   ],
+   "tilanne": {
+    "kelkka": "Kelkka liukuu jäistä mäkeä alas. Kelkan massa on $m={{m}}\\,\\text{kg}$. Mäki on kalteva eli vino: kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "karry": "Kärry liukuu kaltevaa eli vinoa kiskoa alas. Kärryn massa on $m={{m}}\\,\\text{kg}$. Kiskon kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "laatikko": "Laatikko liukuu liukasta lastaussiltaa alas. Laatikon massa on $m={{m}}\\,\\text{kg}$. Silta on kalteva eli vino: kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kuva_alt": "Vasemmalla laatikko liukuu vinolla tasolla. Tason ja vaakatason välinen kulma on α. Oikealla on laatikon voimakuvio. Paino G osoittaa suoraan alas. Tukivoima N osoittaa kohtisuoraan (90 asteen kulmassa) pinnasta ylöspäin. Painon komponentit ovat G_x rinteen suuntaisesti ja G_y kohtisuoraan pintaa vastaan. Painon ja komponentin G_y välinen kulma on α."
+  }
+ },
+ "virheet": {
+  "kt-vaihdettu": "Käytit kosinia. Painon ja kohtisuoran komponentin $G_y$ välinen kulma on $\\alpha$. Siksi rinteen suuntainen komponentti $G_x$ on kulman $\\alpha$ vastakkainen sivu. Käytä siniä.",
+  "kt-massa": "Käytit massaa painon sijasta. Laske komponentti painosta $G=mg$. Paino on newtoneina.",
+  "kt-paino": "Tämä on koko paino. Rinteen suuntainen komponentti on vain osa siitä. Kerro paino kulman $\\alpha$ sinillä.",
+  "kn-vaihdettu": "Käytit siniä. Tukivoima on yhtä suuri kuin komponentti $G_y$, joka on kohtisuorassa rinnettä vastaan. Se on kulman $\\alpha$ viereinen sivu. Käytä kosinia.",
+  "kn-paino": "Tämä on koko paino. Rinteellä tukivoima on vain yhtä suuri kuin painon komponentti, joka on kohtisuorassa rinnettä vastaan.",
+  "kn-massa": "Käytit massaa painon sijasta. Laske komponentti painosta $G=mg$."
+ }
+}

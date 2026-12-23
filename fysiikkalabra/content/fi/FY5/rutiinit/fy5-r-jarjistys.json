@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Järistyksen etäisyys",
+ "variantit": {
+  "asema": {
+   "tilanne": {
+    "*": "Maanjäristyksen P-aallot etenevät nopeudella ${{vP}}\\,\\text{km/s}$ ja S-aallot nopeudella ${{vS}}\\,\\text{km/s}$. Seismografi havaitsee S-aallot ${{dt}}\\,\\text{s}$ P-aaltojen jälkeen."
+   },
+   "kysymys": "Kuinka kaukana mittausasema on järistyksen alkukohdasta?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v_\\text{P}={{vP}}\\,\\text{km/s}$, $v_\\text{S}={{vS}}\\,\\text{km/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: etäisyys $d$",
+    "**Periaate.** Molemmat aallot kulkevat saman matkan $d$ tasaisella nopeudella, ja hitaampi S-aalto myöhästyy.",
+    "**Kaava.** $\\Delta t=\\dfrac{d}{v_\\text{S}}-\\dfrac{d}{v_\\text{P}}$, $d=\\dfrac{v_\\text{P}v_\\text{S}}{v_\\text{P}-v_\\text{S}}\\,\\Delta t$",
+    "**Muunnokset.** Muunnoksia ei tarvita: nopeudet ovat yksikössä $\\text{km/s}$, joten etäisyys saadaan kilometreinä.",
+    "**Sijoitus.** $d=\\dfrac{ {{vP}}\\,\\text{km/s}\\cdot{{vS}}\\,\\text{km/s} }{ {{vP}}\\,\\text{km/s}-{{vS}}\\,\\text{km/s} }\\cdot{{dt}}\\,\\text{s}$",
+    "**Vastaus.** $d={{a}}\\,\\text{km}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Mitä pidempi aikaero, sitä kauempana järistys on."
+   ],
+   "kuva_alt": "Maan pinta: järistyksen alkukohta tähtenä, mittausasema ja niiden välinen etäisyys d."
+  }
+ },
+ "virheet": {
+  "vain-s": "$v_\\text{S}\\Delta t$ ei ole etäisyys: $\\Delta t$ on aikojen erotus, ei S-aallon kulkuaika.",
+  "erotus": "Nopeuksien erotus kertaa aikaero ei ole matka. Lähde yhtälöstä $\\Delta t=\\dfrac{d}{v_\\text{S}}-\\dfrac{d}{v_\\text{P}}$."
+ }
+}

@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b819b1887ab7e7d5
+CONTENT-HASH: 1c1d2ee4f59dd8ae
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim canvas — the new shading (gradient water, rods, glow) adds depth but the neutron dots are small at 390 px; acceptable, no change required.
 
 ## Checked
-- delta: fy8-11-sim-390 (shaded water, rods and neutron spheres, halo on the current generation: clean, nothing clipped, controls and readout intact, graph axes and labels unchanged).
-- fy8-11-lab-1280 (simulation beside the experiments at laptop width: layout survived, readout and graph legible, rod and neutron shading does not hide the rods' outlines).
-- Diff is code-only (no text or formula changes), so the Finnish/English wording and the figures 1-11 are as passed earlier.
+- Delta: redrawn power-plant figure (separate sea water in and out, feed-water return to the steam generator) and the lowered "sea water" label.
+- Opened reaktori-1280 and reaktori-360 (preview page).
+- Arrow directions form a consistent cycle, the picture matches its description, the label is clear of the arrows; no overlap, clipping, KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

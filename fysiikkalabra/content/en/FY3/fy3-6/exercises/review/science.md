@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3d28316f761b3f87
-SCOPE: delta added-exercise from 3c539493529e1ad9 base 7c23a78e2fbb
+CONTENT-HASH: 9b0bfa55087c27b4
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Only `fy3-6-L1-10` was added. It uses $Q = cm\Delta T$, and the solution states the no-change-of-state condition (guardrail). The given $c = 4.182\,\text{kJ/(kg}\cdot\text{K)}$ is the MAFY value.
-- Recomputed: $Q = 4182 \cdot 150 \cdot 28\,\text{J} = 1.756\cdot10^{7}\,\text{J}$, which gives $10^{7}\,\text{J}$. The extremes come to $1.20\cdot10^{7}\,\text{J}$ and $2.41\cdot10^{7}\,\text{J}$, both $10^{7}$.
-- Distractors: $1.5\,\text{kg}$ gives $1.76\cdot10^{5}\,\text{J}$, $15\,\text{kg}$ gives $1.76\cdot10^{6}\,\text{J}$ and $\Delta T = 311\,\text{K}$ gives $1.95\cdot10^{8}\,\text{J}$. Each matches its stated error and decade, and exactly one option is correct.
-- Reasonableness: $17.6\,\text{MJ} = 4.88\,\text{kWh}$, which a $3\,\text{kW}$ heater delivers in $1.6\,\text{h}$. This is correct.
-- answers.py: the asserts match the solution's reference and extremes.
-- The hash was the same at the start and the end.
+- L3-05 recomputed for all six intervals: k = 0.599, 0.587, 0.612, 0.582, 0.614 and 0.590 W/K, within about 3 % of their mean.
+- The scatter shows no trend, so attributing it to measurement uncertainty and calling the model supported is sound.
+- The heat capacity of the mug and evaporation are stated as ignored.
+- Every stored numeric answer was compared with the answers.py output: all are within tolerance; every choice item has exactly one correct option.

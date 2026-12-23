@@ -1,8 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d1d2bc69e563c49b
+CONTENT-HASH: 6de64a02a1fcd9d6
 
 ## Blocking
-None. The only change since the earlier PASS is the figure descriptions of the model and linear graphs: they now begin "Mallikuvaaja:" and say "Newtonin jäähtymislain mallin mukaan". This makes it clear to a reader who cannot see the figure that the curves are the model, not measurements. The graphs still show the model only and give no student data or answer. The learning path, the prediction and measurement tasks and the phone and laptop use judged in the earlier PASS are unaffected.
+
+None.
 
 ## Polish
-None.
+
+- investigation.md line 155 (guided): the link between mixing to just over 60 °C and starting at about 55 °C is only implied by "odota hetki". NEW end of that sentence: "..., ennen kuin aloitat ajanoton noin $55\,{}^\circ\text{C}$:n lämpötilassa."
+
+## Checked (delta, 2026-12-23)
+
+Guided start temperature and mixing step read together: pouring and waiting explain the drop, so a student is not stopped. Partly guided and independent modes choose their own. Added measuring-jug equipment agrees.

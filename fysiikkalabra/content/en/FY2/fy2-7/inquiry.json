@@ -398,7 +398,7 @@
         "I explained that energy is put into the store when there is too much of it and taken into use later.",
         "I said that in the conversions some of the energy turns into heat, so the loss is like a transmission loss."
       ],
-      "model": "The extra wind electricity produced at night can be put into a store. In a battery the energy is stored as chemical energy, in a pumped-storage plant water is pumped to the upper reservoir and is stored as potential energy, and in a heat store hot water keeps thermal energy. In the daytime the energy is taken back from the store into use, so the energy has been transferred in time. In storage the energy is converted into another form and back, and in every conversion some of it turns into heat in the surroundings. That is why the energy obtained back is smaller than the energy put in, and the difference is a loss, as in transmission loss."
+      "model": "The extra wind electricity produced at night can be put into a store. In a battery the energy is stored as chemical energy, in a pumped-storage plant water is pumped to the upper reservoir and the energy is stored as potential energy of the water, and in a heat store hot water keeps thermal energy. In the daytime the energy is taken back from the store into use, so the energy has been transferred in time. In storage the energy is converted into another form and back, and in every conversion some of it turns into heat in the surroundings. That is why the energy obtained back is smaller than the energy put in, and the difference is a loss, as in transmission loss."
     },
     {
       "id": "lahtolippu",

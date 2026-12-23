@@ -21,7 +21,7 @@ a["fy2-6-L2-03"] = 31e9 / 12e6              # nuclear 31·10^9 kWh : 12·10^6 kW
 a["fy2-6-L2-04"] = 1.6e6 * h_year / 5000 / 1e6   # OL3 at full power 1,6·10^6 kW · 8760 h = 14,0·10^9 kWh; : 5000 kWh = 2,80·10^6 households (millions)
 a["fy2-6-L2-05"] = round(100 * (20.0 / (32.0 + 14.0 + 20.0 + 14.0) - 1.5 / (22.0 + 16.0 + 1.5 + 28.5)))   # wind share 25 % - 2,2 % = 22,8 -> 23 percentage points
 a["fy2-6-L2-06"] = 100 * 35e3 / 8760 / 12   # best farm C: 35 000 MWh : 8760 h = 4,0 MW of 12 MW = 33 % (A 32 %, B 29 %)
-a["fy2-6-L2-07"] = (820 - 12) * 2.0e9 / 1e6 / 1e6   # (820 - 12) g/kWh · 2,0·10^9 kWh = 1,616·10^12 g = 1,616 million t
+a["fy2-6-L2-07"] = (820 - 45) * 2.2e9 / 1e6 / 1e6   # coal -> solar: (820 - 45) g/kWh · 2,2·10^9 kWh = 1,705·10^12 g = 1,705 million t
 # Level 3: reasoning
 a["fy2-6-L3-01"] = 11 - 3.5 - 0.040 * 9.0   # demand 11 GW - nuclear 3,5 GW - wind 4,0 % of 9,0 GW = 7,14 GW
 a["fy2-6-L3-02"] = 0.90 / 0.33              # same rated 600 MW, same year: energy ratio = 0,90 : 0,33 = 2,727

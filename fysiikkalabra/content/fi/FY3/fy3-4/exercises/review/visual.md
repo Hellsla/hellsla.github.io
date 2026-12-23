@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 11e8b3c1e37e8ad7
+CONTENT-HASH: 252c09c0b6feedb9
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md fy3-4-L1-09, Mallivastaus — perustelee yhä "lähempänä arvoa 10^7 kuin arvoa 10^6", ei Periaate-kohdan säännöllä — kirjoita "kerroin $9{,}81$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{Pa}$".
+(none)
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy3-4-L1-09. Finnish changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- open-exercises-L2-1280-6, -7, -8: manometer drawing (5-17), its solution, 5-18 graph.
+- Drawing is clear: levels, reference line, labels; nothing clipped.
+- The reworded wrong-option feedback is not open in any capture; judged from the diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

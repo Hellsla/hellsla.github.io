@@ -200,7 +200,7 @@ G_2 1,177e+04
 T_2 9418 ylös
 a alas
 ```
-**Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. $T - m_1 g = m_1 a$ and $m_2 g - T = m_2 a$, so $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. For the wheel $\Sigma F = 0$, so, $F_\text{axle} - 2T = 0$, so $F_\text{axle} = 2T$
+**Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. $T - m_1 g = m_1 a$ and $m_2 g - T = m_2 a$, so $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. For the wheel $\Sigma F = 0$, that is, $F_\text{axle} - 2T = 0$, so $F_\text{axle} = 2T$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9.81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ and $F_\text{axle} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
 **Answer:** $19000\,\text{N}$, that is $19\,\text{kN}$, two significant figures, because the masses are given to the nearest hundred kilograms.
@@ -399,7 +399,7 @@ c) The new order is $12\,\text{t}$, $18\,\text{t}$, $24\,\text{t}$, and behind t
 **Find:** a) the accelerations and a formula for $m_1$; b) the mean of the mass $m_1$ of the cart in $\text{kg}$; c) the motion of the cart after the hanging mass hits the floor and its speed
 **Principle:** The bodies start from rest and the acceleration is constant, so $s = \tfrac{1}{2}at^2$ gives $a$ from the time.
 
-Each body gets its own equation of motion, and from them $m_1$ can be solved when $a$ and $m_2$ are known.
+Each body gets its own equation of motion, and from them $m_1$ can be solved for when $a$ and $m_2$ are known.
 
 When the string slackens, no force acts on the cart in the horizontal direction any more, so the first law solves part c).
 **Reading the graph:** Four measurements $(m_2, t)$ are read from the table. The time gets shorter as the hanging mass grows, which makes sense, because the acceleration grows.
@@ -497,4 +497,4 @@ a alas
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** a) $m_1 = 0.30\,\text{kg} \cdot \left(\dfrac{9.81\,\text{m/s}^2}{1.95\,\text{m/s}^2} - 1\right) = 0.30\,\text{kg} \cdot 4.031 = 1.21\,\text{kg}$. b) $T = m_1 a = 1.21\,\text{kg} \cdot 1.95\,\text{m/s}^2 = 2.36\,\text{N}$ and $m_2 g = 0.30\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 2.94\,\text{N}$
 **Answer:** a) $m_1 \approx 1.2\,\text{kg}$, two significant figures, because the hanging mass $0.30\,\text{kg}$ and the acceleration read are given to two figures. b) The tension $2.4\,\text{N}$ is smaller than the weight $2.9\,\text{N}$ of the hanging mass. The hanging mass accelerates downward, so its net force $m_2 g - T = m_2 a$ points down and $T < m_2 g$. The tension would equal the weight only if the acceleration were zero.
-**Reasonableness:** The cart is about four times as heavy as the hanging mass. Check: $a = \dfrac{m_2 g}{m_1 + m_2} = \dfrac{2.943\,\text{N}}{1.509\,\text{kg}} = 1.95\,\text{m/s}^2$, which agrees with the value read from the graph.
+**Reasonableness:** The cart is about four times as heavy as the hanging mass, and the acceleration is about a fifth of the acceleration of free fall. Check: $a = \dfrac{m_2 g}{m_1 + m_2} = \dfrac{2.943\,\text{N}}{1.509\,\text{kg}} = 1.95\,\text{m/s}^2$, which agrees with the value read from the graph.

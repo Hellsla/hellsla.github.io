@@ -379,7 +379,7 @@ $$m_\text{w} = \dfrac{0.300 \cdot 45.0}{35.0}\,\text{kg} = 0.386\,\text{kg}$$
 
 **Answer:** a) $23.5\,\text{g}$, three significant figures like the mass $0.300\,\text{kg}$; b) $0.386\,\text{kg}$, which is about $16$ times the mass of the steam.
 
-**Model answer:** One kilogram of steam cooling to $65\,{}^\circ\text{C}$ gives out a total of $2\,406\,650\,\text{J}$, but one kilogram of water at the same temperature gives out only $4190 \cdot 35.0\,\text{J} = 146\,650\,\text{J}$.
+**Model answer:** One kilogram of steam cooling to $65\,{}^\circ\text{C}$ gives out a total of $2\,406\,650\,\text{J}$, but one kilogram of water just as hot as the steam gives out only $4190 \cdot 35.0\,\text{J} = 146\,650\,\text{J}$.
 
 Most of the energy given out by the steam, about $94\,\%$, is released in condensation while the temperature stays constant.
 
@@ -437,7 +437,7 @@ $$
 
 In the simulation this shows as the regular structure of the solid breaking up on heating. The mean kinetic energy of the particles does not increase during this time, so the temperature stays at the melting point until all of the substance has melted. The chemical bonds inside the molecules do not break.
 
-The word “necessarily” is in place: before and after the change of state the same energy increases the kinetic energy of the particles and the temperature rises, and the temperature stays constant only for a pure substance at constant pressure.
+The word “necessarily” is needed: before and after the change of state the same energy increases the kinetic energy of the particles and the temperature rises, and the temperature stays constant only for a pure substance at constant pressure.
 
 **Formula:** $Q = sm$, and the asked $Q$ is already solved.
 

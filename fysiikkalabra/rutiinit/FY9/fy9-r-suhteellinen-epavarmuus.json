@@ -1,0 +1,300 @@
+{
+ "v": 1,
+ "id": "fy9-r-suhteellinen-epavarmuus",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-mittaaminen"
+ ],
+ "taito": "suhteellinen-epavarmuus",
+ "siemen": 20261803,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "se-pros",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-suhteellinen-epavarmuus.webp",
+   "muuttujat": {
+    "x": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "dx": {
+     "yksikko": "mm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "poyta",
+     "alue": {
+      "x": [
+       "60.0",
+       "180"
+      ],
+      "dx": [
+       "1.0",
+       "5.0"
+      ]
+     }
+    },
+    {
+     "id": "putki",
+     "alue": {
+      "x": [
+       "10.0",
+       "50.0"
+      ],
+      "dx": [
+       "0.50",
+       "3.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dx / x",
+    "yksikko": "%",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "se-pros-ei-muunnosta",
+     "kaava": "dx / x * 100"
+    },
+    {
+     "id": "se-pros-kaanteinen",
+     "kaava": "x / dx"
+    }
+   ]
+  },
+  {
+   "id": "se-abs",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-suhteellinen-epavarmuus.webp",
+   "muuttujat": {
+    "eps": {
+     "yksikko": "%",
+     "sn": 2
+    },
+    "x": {
+     "yksikko": "cm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "poyta",
+     "alue": {
+      "eps": [
+       "0.20",
+       "2.0"
+      ],
+      "x": [
+       "20.0",
+       "150"
+      ]
+     }
+    },
+    {
+     "id": "putki",
+     "alue": {
+      "eps": [
+       "0.40",
+       "2.0"
+      ],
+      "x": [
+       "10.0",
+       "50.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "eps * x",
+    "yksikko": "mm",
+    "sn": [
+     "eps",
+     "x"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "se-abs-ei-prosentteja",
+     "kaava": "eps * x * 10"
+    },
+    {
+     "id": "se-abs-ei-muunnosta",
+     "kaava": "eps * x / 100"
+    }
+   ]
+  },
+  {
+   "id": "se-x",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-suhteellinen-epavarmuus.webp",
+   "muuttujat": {
+    "dx": {
+     "yksikko": "mm",
+     "sn": 2
+    },
+    "eps": {
+     "yksikko": "%",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "poyta",
+     "alue": {
+      "dx": [
+       "1.0",
+       "5.0"
+      ],
+      "eps": [
+       "0.20",
+       "2.0"
+      ]
+     }
+    },
+    {
+     "id": "putki",
+     "alue": {
+      "dx": [
+       "0.50",
+       "3.0"
+      ],
+      "eps": [
+       "0.50",
+       "2.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dx / eps",
+    "yksikko": "cm",
+    "sn": [
+     "dx",
+     "eps"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [],
+   "virheet": [
+    {
+     "id": "se-x-ei-muunnosta",
+     "kaava": "dx / eps"
+    },
+    {
+     "id": "se-x-kertolasku",
+     "kaava": "dx * eps"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "se-pros",
+   "syote": {
+    "x": "80.0",
+    "dx": "2.0"
+   },
+   "vastaus": "0.25"
+  },
+  {
+   "variantti": "se-pros",
+   "syote": {
+    "x": "12.0",
+    "dx": "3.0"
+   },
+   "vastaus": "2.5"
+  },
+  {
+   "variantti": "se-pros",
+   "syote": {
+    "x": "180",
+    "dx": "1.0"
+   },
+   "vastaus": "0.056"
+  },
+  {
+   "variantti": "se-pros",
+   "syote": {
+    "x": "64.0",
+    "dx": "1.5"
+   },
+   "vastaus": "0.23"
+  },
+  {
+   "variantti": "se-abs",
+   "syote": {
+    "eps": "0.50",
+    "x": "84.0"
+   },
+   "vastaus": "4.2"
+  },
+  {
+   "variantti": "se-abs",
+   "syote": {
+    "eps": "0.20",
+    "x": "20.0"
+   },
+   "vastaus": "0.40"
+  },
+  {
+   "variantti": "se-abs",
+   "syote": {
+    "eps": "2.0",
+    "x": "150"
+   },
+   "vastaus": "30"
+  },
+  {
+   "variantti": "se-abs",
+   "syote": {
+    "eps": "0.80",
+    "x": "33.0"
+   },
+   "vastaus": "2.6"
+  },
+  {
+   "variantti": "se-x",
+   "syote": {
+    "dx": "2.0",
+    "eps": "0.50"
+   },
+   "vastaus": "40"
+  },
+  {
+   "variantti": "se-x",
+   "syote": {
+    "dx": "1.0",
+    "eps": "2.0"
+   },
+   "vastaus": "5.0"
+  },
+  {
+   "variantti": "se-x",
+   "syote": {
+    "dx": "4.5",
+    "eps": "0.50"
+   },
+   "vastaus": "90"
+  },
+  {
+   "variantti": "se-x",
+   "syote": {
+    "dx": "3.0",
+    "eps": "0.70"
+   },
+   "vastaus": "43"
+  }
+ ]
+}

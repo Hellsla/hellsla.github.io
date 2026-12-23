@@ -36,7 +36,7 @@
     },
     {
      "text": "ITER will make $500\\ \\text{MW}$ of electricity from $50\\ \\text{MW}$.",
-     "feedback": "The $500\\ \\text{MW}$ is heat from fusion, and the $50\\ \\text{MW}$ is heating power into the plasma. Running ITER takes over $300\\ \\text{MW}$ of electricity, and it makes none."
+     "feedback": "The $500\\ \\text{MW}$ is heat from fusion, and the $50\\ \\text{MW}$ is heating power into the plasma. Running ITER takes $110$ to $620\\ \\text{MW}$ of electricity, and it makes none."
     },
     {
      "text": "The plasma stays hot ten times longer than in earlier machines.",
@@ -113,7 +113,7 @@
     },
     {
      "text": "Spent fuel that stays highly radioactive for millennia",
-     "feedback": "That describes fission: its spent fuel holds long-lived fission products. The product of D–T fusion is helium, so there is no long-lived high-level waste from the fuel. The waste comes from the machine, activated by neutrons."
+     "feedback": "That describes fission: its spent fuel holds long-lived nuclei such as plutonium, and some long-lived fission products. The product of D–T fusion is helium, so there is no long-lived high-level waste from the fuel. The waste comes from the machine, activated by neutrons."
     },
     {
      "text": "The helium that fusion produces, which is radioactive",

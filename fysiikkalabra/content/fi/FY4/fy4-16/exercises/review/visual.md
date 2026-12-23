@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8329bbbc066fe2f7
+CONTENT-HASH: a8932b394a246b27
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: 8329bbbc066fe2f7
 (none)
 
 ## Checked
-- Delta only: prefix "Esimerkkiaineisto: " removed, first letter capitalised. Opened fy4-16-open-exercises-L2-1280-8 (task 4-?, sled data task area); text reads naturally, layout (cards, tables, formulas, answer fields) intact, no clipping or overflow.
-- Source diff read for the changed tasks; no numbers, units or formulas changed.
+- Delta: own 390 px element captures from the built preview of the changed spots, details opened: Järkevyys with units in the division.
+- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7c93a5461c9c4696
+CONTENT-HASH: 0963780501bd2a18
+
 ## Blocking
 
 ## Polish
-- content/en/FY4/fy4-10/exercises/solutions.md:71 (L2-02 hockey) — "; The decrease of kinetic energy" still starts with a capital after a semicolon, and English says "decrease in" — e.g. ". The decrease in kinetic energy, which changes into other forms, is".
 
 ## Checked
-- Captures opened: none (one inline formula split with "equals"; judged from the diff in context).
-- "so $\Delta E$ equals $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1 + m_2)\,v'^2$" is the same equation as before; no claim changed.
-- $v' = 85 \cdot 6.0/160 = 3.1875\,\text{m/s}$; $\tfrac12 \cdot 85 \cdot 36 = 1530\,\text{J}$, $\tfrac12 \cdot 160 \cdot 3.1875^2 = 812.8\,\text{J}$, $\Delta E = 717.2\,\text{J}$ unchanged and right.
-- No answer, unit or tolerance changed.
-- Hash identical at start and end.
+- Delta only: L2-05 wording (task b and solution) and the four mistake hints of L3-06, judged with task, figure data and solution.
+- L2-05 recomputed: remaining share 98 %, 61 % and 73 %; experiment 3 separates and loses 27 %, so "inelastic but not perfectly inelastic" is right and matches the glossary (no "partially elastic" class is left in FY4).
+- Principle: elastic / perfectly inelastic / otherwise inelastic covers all cases and does not overlap in the solution.
+- L3-06 recomputed from the graph: v = 0.60, v' = 0.20 m/s, m_B = 0.60 kg, 0.054 − 0.018 = 0.036 J.
+- Mistakes: 0.054 = energy before; 0.018 = energy after, or the change with v' read as 0.40/1.0; 0.048 = mass of B left out; 0.024 = ½·0.30·(0.60 − 0.20)², or v' read as 1.00/3.0. Each two-part hint is true for both its sources.
+- No mistake value lies in the 3 % band of 0.036 or of another mistake; no answer, unit or tolerance changed.

@@ -65,6 +65,7 @@ window.flSimPanels = ({ onChange, names } = {}) => {
   const Base = window.p5;
   if (!Base || Base.__fysiikkalabra) return;
   const W = 600; let H = 400;
+  const own = (o, k) => Object.prototype.hasOwnProperty.call(o, k);
   const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const font = (getComputedStyle(document.body).fontFamily.split(',')[0] || '').replace(/["']/g, '').trim();
   const foldNotes = (root) => {
@@ -105,6 +106,8 @@ window.flSimPanels = ({ onChange, names } = {}) => {
   let fontGen = 0;                             // bumped when a web font (KaTeX's) finishes loading: label sizes measured before it are stale
   const onFont = new Set(), simWakers = new Set();   // the on-demand sims to draw again with new metrics, or after an adapter call
   window.flSimWake = () => simWakers.forEach((f) => f());
+  const simKeepers = new Set();                       // each sim's switch: keep drawing off screen while its experiment is in view
+  window.flSimKeep = (on) => simKeepers.forEach((f) => f(!!on));
   const fontLoaded = () => { fontGen++; onFont.forEach((f) => f()); };
   try { document.fonts.addEventListener('loadingdone', fontLoaded); document.fonts.ready.then(fontLoaded); } catch (e) { /* no FontFaceSet */ }
   // the sims without motion of their own (2026-11-05): checked by scripts/test_sims.py, which fails a listed sim that
@@ -189,6 +192,125 @@ window.flSimPanels = ({ onChange, names } = {}) => {
     };
     Base.Element.prototype.__tex = true;
   }
+
+  // window.flSimDrag(canvas, spec): handles in the picture that a reader drags (work queue 58.1; docs/inquiry.md
+  // "Dragging in the picture"). Each handle is a focusable element over the canvas at the handle's place, at least
+  // 40 px across, so the pointer (mouse, touch, pen), the arrow keys, the focus ring and a screen reader all meet the
+  // same element; the page still scrolls from everywhere else on the canvas (touch-action is none on the handle only).
+  //   spec.handles(): [{ id, x, y, r, label, labelledby, value, params, keys, wrap, disabled }] in sketch coordinates
+  //     (600 wide), read after every frame. r: the drawn radius, when the target should be larger than 40 px.
+  //   Slider mode (the slider is the truth: experiments, locks, tests and the adapter see every move):
+  //     params {name: input}, toParams(x, y, h) -> {name: value}, keys {ArrowLeft: {name: steps}, …}, wrap {name: true}.
+  //     A value is clamped to the slider's range, snapped to its step, written to the input and announced with input
+  //     and change; a locked (disabled) input is never written, and a handle whose inputs are all locked cannot move.
+  //   Callback mode (no slider behind the handle: an arrow tip, a probe, a body moved by hand):
+  //     onDrag(x, y, h, phase, e) with phase 'start' | 'move' | 'end', onKey(dx, dy, h, e) for an arrow key
+  //     (dx, dy in −1, 0, 1 with y down as on the canvas; Shift is in e). Returning false from onKey leaves the key alone.
+  //   spec.params, toParams, keys, wrap, onDrag and onKey are the defaults of every handle; a handle may carry its own.
+  // The name a screen reader says is the handle's label (a text the sim has already), or the labels of its sliders.
+  const drags = [];
+  const dragInputs = (d, h) => Object.entries(h.params || d.spec.params || {}).map(([k, e]) => [k, e && e.elt ? e.elt : e]).filter(([, e]) => e);
+  const dragLocked = (d, h) => { const I = dragInputs(d, h); return !!h.disabled || (I.length > 0 && I.every(([, e]) => e.disabled)); };
+  const dragWrite = (d, h, vals) => {
+    let moved = false;
+    for (const [k, e] of dragInputs(d, h)) {
+      if (e.disabled || !vals || !own(vals, k) || !Number.isFinite(+vals[k])) continue;   // a locked parameter stays (BUG 1 of the 2026-12-05 audit)
+      const lo = +e.min, hi = +e.max, st = +e.step || 1;
+      let v = +vals[k];
+      if ((h.wrap || d.spec.wrap || {})[k]) { const n = hi - lo + st; v = lo + (((v - lo) % n) + n) % n; }
+      v = Math.min(hi, Math.max(lo, lo + Math.round((v - lo) / st) * st));
+      v = +v.toFixed(6);
+      if (+e.value === v) continue;
+      e.value = v; moved = true;
+      e.dispatchEvent(new Event('input', { bubbles: true })); e.dispatchEvent(new Event('change', { bubbles: true }));
+    }
+    return moved;
+  };
+  const dragPoint = (d, e) => { const b = d.cv.getBoundingClientRect(); return [(e.clientX - b.left) / (b.width || 1) * W, (e.clientY - b.top) / (b.height || 1) * H]; };
+  const KEYS = { ArrowLeft: [-1, 0], ArrowRight: [1, 0], ArrowUp: [0, -1], ArrowDown: [0, 1] };
+  const dragElement = (d, id) => {
+    const el = document.createElement('div'); el.className = 'sim-handle'; el.tabIndex = 0; el.setAttribute('role', 'slider'); el.dataset.handle = id;
+    const cur = () => d.now.get(id);
+    let grab = null;
+    el.addEventListener('pointerdown', (e) => {
+      const h = cur();
+      if (!h || dragLocked(d, h) || (e.pointerType === 'mouse' && e.button !== 0)) return;
+      const [x, y] = dragPoint(d, e);
+      grab = { id: e.pointerId, dx: h.x - x, dy: h.y - y };          // the handle keeps its place under the finger: no jump on a press off its centre
+      try { el.setPointerCapture(e.pointerId); } catch (err) { /* a synthetic event */ }
+      el.classList.add('dragging'); el.focus({ preventScroll: true }); e.preventDefault();
+      const f = h.onDrag || d.spec.onDrag; if (f) f(h.x, h.y, h, 'start', e);
+      window.flSimWake();
+    });
+    el.addEventListener('pointermove', (e) => {
+      const h = cur();
+      if (!grab || grab.id !== e.pointerId || !h) return;
+      const [px, py] = dragPoint(d, e), x = px + grab.dx, y = py + grab.dy;
+      const to = h.toParams || d.spec.toParams, f = h.onDrag || d.spec.onDrag;
+      if (to) dragWrite(d, h, to(x, y, h));
+      if (f) f(x, y, h, 'move', e);
+      window.flSimWake();
+    });
+    const end = (e) => {
+      if (!grab || grab.id !== e.pointerId) return;
+      const h = cur(), [px, py] = dragPoint(d, e), x = px + grab.dx, y = py + grab.dy;
+      grab = null; el.classList.remove('dragging');
+      try { el.releasePointerCapture(e.pointerId); } catch (err) { /* released already */ }
+      const f = h && (h.onDrag || d.spec.onDrag); if (f) f(x, y, h, 'end', e);
+      window.flSimWake();
+    };
+    el.addEventListener('pointerup', end); el.addEventListener('pointercancel', end);
+    el.addEventListener('keydown', (e) => {
+      const h = cur(), k = KEYS[e.key];
+      if (!h || !k || e.altKey || e.ctrlKey || e.metaKey || dragLocked(d, h)) return;
+      const keys = h.keys || d.spec.keys, f = h.onKey || d.spec.onKey;
+      let used = false;
+      if (keys && keys[e.key]) {
+        const vals = {};
+        for (const [n, inp] of dragInputs(d, h)) if (own(keys[e.key], n)) vals[n] = +inp.value + keys[e.key][n] * (+inp.step || 1) * (e.shiftKey ? 5 : 1);
+        dragWrite(d, h, vals); used = true;
+      }
+      if (f && f(k[0], k[1], h, e) !== false) used = true;
+      if (used) { e.preventDefault(); window.flSimWake(); }             // the page does not scroll under a handle that took the key
+    });
+    return el;
+  };
+  const dragSync = (d) => {
+    const wrap = d.cv && d.cv.parentElement;
+    if (!wrap || !wrap.classList.contains('sim-canvas')) return;
+    if (!d.layer) { d.layer = document.createElement('div'); d.layer.className = 'sim-handles'; wrap.appendChild(d.layer); }
+    const cw = d.cv.clientWidth || W, ch = d.cv.clientHeight || H, seen = new Set();
+    let list = []; try { list = d.spec.handles() || []; } catch (e) { list = []; }
+    d.now = new Map(list.map((h) => [String(h.id), h]));
+    for (const h of list) {
+      const id = String(h.id); seen.add(id);
+      let el = d.els.get(id);
+      if (!el) { el = dragElement(d, id); d.els.set(id, el); d.layer.appendChild(el); }
+      const size = Math.max(40, 2 * (h.r || 0) * cw / W), inputs = dragInputs(d, h), locked = dragLocked(d, h);
+      const first = inputs[0] && inputs[0][1];
+      const by = h.labelledby || (!h.label && inputs.map(([, e]) => { const s = e.closest('label') && e.closest('label').querySelector('span'); if (s && !s.id) s.id = 'sim-drag-' + (++dragIds); return s ? s.id : ''; }).filter(Boolean).join(' ')) || '';
+      const value = h.value != null ? String(h.value) : inputs.map(([, e]) => e.value).join(', ');
+      const st = [(h.x / W * cw).toFixed(1), (h.y / H * ch).toFixed(1), size.toFixed(1), h.label || '', by, value, locked ? 1 : 0,
+                  first ? [first.min, first.max, first.value].join('/') : ''].join('|');
+      if (el.__st === st) continue;
+      el.__st = st; el.hidden = false;
+      el.style.left = (h.x / W * cw).toFixed(1) + 'px'; el.style.top = (h.y / H * ch).toFixed(1) + 'px'; el.style.width = el.style.height = size.toFixed(1) + 'px';
+      if (h.label) el.setAttribute('aria-label', h.label); else el.removeAttribute('aria-label');
+      if (by) el.setAttribute('aria-labelledby', by); else el.removeAttribute('aria-labelledby');
+      el.setAttribute('aria-valuetext', value);
+      el.setAttribute('aria-valuenow', first ? first.value : '0');
+      if (first) { el.setAttribute('aria-valuemin', first.min); el.setAttribute('aria-valuemax', first.max); }
+      el.setAttribute('aria-disabled', locked ? 'true' : 'false'); el.classList.toggle('locked', locked);
+    }
+    for (const [id, el] of d.els) if (!seen.has(id) && !el.hidden) { el.hidden = true; el.__st = null; }
+  };
+  let dragIds = 0;
+  window.flSimDrag = (canvas, spec) => {
+    const d = { cv: canvas && canvas.elt ? canvas.elt : canvas, spec: spec || {}, els: new Map(), now: new Map(), layer: null };
+    drags.push(d);
+    return { sync: () => dragSync(d), elements: () => [...d.els.values()] };
+  };
+  window.flSimDragSync = () => drags.forEach(dragSync);
 
   class Embedded extends Base {
     constructor(sketch, node) {
@@ -317,7 +439,8 @@ window.flSimPanels = ({ onChange, names } = {}) => {
         const rc = p.resizeCanvas;           // a sketch that stacks its panels on a phone asks for p.resizeCanvas(600, taller): the box keeps its 600 width
         p.resizeCanvas = function (w, h, ...r) {
           if (internal) return rc.call(p, w, h, ...r);
-          if (w === W && h !== H) { H = h; s = 0; fit(); }
+          // asked from inside draw(), the resize drops that frame's scale: draw it again, or its labels stay full size and widen the page
+          if (w === W && h !== H) { H = h; s = 0; fit(); requestAnimationFrame(() => p.redraw()); }
         };
         p.setup = () => {
           keep(document.getElementById('sim-root'), 'clientWidth');
@@ -336,9 +459,12 @@ window.flSimPanels = ({ onChange, names } = {}) => {
           if ('ResizeObserver' in window) new ResizeObserver(resized).observe(root());
           else window.addEventListener('resize', resized);
           if ('IntersectionObserver' in window) {
-            new IntersectionObserver((entries) => {
-              entries.forEach((en) => { if (onDemand && !animated) { if (en.isIntersecting) wake(); } else if (en.isIntersecting) loop.call(p); else p.noLoop(); });
-            }, { rootMargin: '120px 0px' }).observe(p.canvas);
+            // the sketch rests off screen, but not while the experiment that uses it is in view: on a phone Kirjaa is hundreds
+            // of pixels below the picture, and a run left there has to reach its end (inquiry.js calls window.flSimKeep)
+            let seen = false, kept = false;
+            const sync = () => { if (onDemand && !animated) { if (seen || kept) wake(); } else if (seen || kept) loop.call(p); else p.noLoop(); };
+            new IntersectionObserver((entries) => { seen = entries[entries.length - 1].isIntersecting; sync(); }, { rootMargin: '120px 0px' }).observe(p.canvas);
+            simKeepers.add((on) => { if (on !== kept) { kept = on; sync(); } });
           }
           if (reduced) p.frameRate(12);
           if (font && document.fonts && document.fonts.load) {
@@ -405,6 +531,7 @@ window.flSimPanels = ({ onChange, names } = {}) => {
           drawing++;
           try { p.push(); p.scale(s); draw(); p.pop(); } finally { drawing--; if (!drawing) flush(); }   // the page's writes of this frame, at once
           for (let i = used; i < labels.length; i++) labels[i].style.display = 'none';   // a label not drawn this frame
+          if (drags.length) drags.forEach(dragSync);                                       // the drag handles follow the picture (flSimDrag above)
         };
       }, node);
     }
@@ -483,7 +610,7 @@ window.defineSimAdapter = (spec) => {
     },
     get() { if (spec.step) spec.step(); return (spec.get || (() => window.simState))(); },
     set(values) { Object.entries(values).forEach(([k, v]) => { const e = el(k); if (!e) return; if (e.tagName === 'SELECT') e.value = String(v); else e.value = v; fire(e); }); if (spec.step) spec.step(); wake(); },
-    lock(k, on) { const e = el(k); if (!e) return; e.disabled = !!on; e.setAttribute('aria-disabled', on ? 'true' : 'false'); e.closest('label')?.classList.toggle('locked', !!on); },
+    lock(k, on) { const e = el(k); if (!e) return; e.disabled = !!on; e.setAttribute('aria-disabled', on ? 'true' : 'false'); e.closest('label')?.classList.toggle('locked', !!on); if (window.flSimDragSync) window.flSimDragSync(); },
     reset() { Object.keys(params).forEach((k) => adapter.lock(k, false)); if (spec.reset) spec.reset(); if (spec.step) spec.step(); wake(); },
     pause() { if (spec.pause) spec.pause(); }, resume() { if (spec.resume) spec.resume(); wake(); },
   };

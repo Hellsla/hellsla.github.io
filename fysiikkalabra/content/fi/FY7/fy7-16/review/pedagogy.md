@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 824db2506382584f
+CONTENT-HASH: 34ef10f8280bc5cf
 
 ## Blocking
-- none
 
 ## Polish
-- Simulaatio 390 px:n kuvassa tekstit "vastaanotinkäämi" ja "puhelin" ovat kenttäviivojen päällä, ja kun z = 3 mm, vastaanottimen kuparipisteet osuvat lähettimen johdinmerkkien päälle. Geometria on entinen, uusi piirtotapa ei pahenna asiaa.
-- Kuvaajan käyrä alkaa kohdasta z = 3 mm, mutta akselin merkinnät ovat 0, 10, 20 ...; merkintä kohtaan 3 mm auttaisi.
+- inquiry.json:275 — `johtopaatos` lacks `"core": true`, so the conclusion folds into "Lisää tutkittavaa" with Koe 2 — add the flag so it stays in view.
+- inquiry.json:180 — Koe 1's readout and table already show "osuus (%)", so the question "Laske taulukkosi jännitteistä" can be copied without calculating — drop `osuus` from `measure`, or ask something the readout does not show (e.g. the distance where half of the 3 mm voltage remains).
+- lesson.md:18 — one paragraph holds the distance explanation, the figure key and the ferrite plate — start a new paragraph at "Käämien taakse asetetaan ohut ferriittilevy."
+- lesson.md:62 — one long paragraph on steel and aluminium — split before "Alumiini ja kupari eivät ole ferromagneettisia".
 
 ## Checked
-- Luin koko paketin suomeksi, myös jokaisen inquiry.jsonin otsikon, vaihtoehdon, palautteen, vihjeen ja virhearvon, lähtölipun ja simulaation tekstit. Ei käännösvirheitä, eikä mikään teksti paljasta vastausta ennen sitoutumista.
-- Polku vastaa paikkaa: induktio, pyörrevirrat ja kokonaisheijastuminen yhdistetään kolmessa laitteessa. Neljä ennustetta: 1 ja 2 kumoutuvat mallin arvoilla, 3 ja 4 odottavat teoriaa. Väärien vaihtoehtojen palaute korjaa virhekäsityksen.
-- Kokeissa vain yksi suure vaihtuu ja toinen on lukittu. Koe 1 kumoaa vaihtoehdot "lähes kaikki", "puolet" ja "ei mitään", koe 2 kumoaa vaihtoehdon "samankokoinen on paras" etäisyydellä 20 mm. Johtopäätöksen kriteerit ovat havaittavia ja vastaavat mallivastausta. Mittausaineistolla (Ravenscraft) on lähde ja varaus.
-- Esimerkki on porrastettu seitsemään vaiheeseen. Siirtotehtävässä on kolme vihjettä ja todellisia virhearvoja. Tarkistuskysymykset testaavat käsitteitä.
-- Simulaation muutos (vain piirtokoodi, git diffin mukaan): avasin kaikki jälkeen-kuvat (alku z3, z8/R10, z15/R20, z40/R40, koko sim 1280 px). Vastaanottimen läpi kulkevien viivojen hehku säilyttää värin ja viivan paksuuden, joten väri ei ole ainoa tieto. Kuvaajan piste ja käyrä erottuvat paremmin. Tekstit ja paikat ovat ennallaan ja luettavissa, ja 1280 px:n asettelu (sim kokeiden vieressä) toimii.
-- Tiiviste sama alussa ja lopussa.
+- Prerequisites to transfer task: e₀ = N·2πfΦ₀ and Φ = BA are recalled with their chapter names.
+- Opening question answered for all three devices; slot goals covered.
+- Predictions 1–2 can be refuted by the model values of Koe 1–2; 3–4 open after the theory.
+- Real charging data with source and a numeric task with common-mistake feedback.
+- Worked example staged in seven steps, not repeated by checks or transfer.
+- Figures sit beside or after their paragraphs and are legible at 390 px.
+- Simulation controls and readout usable at 390 and 1280 px; texts behind closed boxes.
+- Check and exit ticket test core ideas with misconception-based distractors.
+- Finnish and glossary terms: no errors found in the texts read.

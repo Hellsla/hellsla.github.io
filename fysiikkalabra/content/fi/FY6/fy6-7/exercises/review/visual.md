@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0508d90b39a449f8
+CONTENT-HASH: c501f427722897d0
 
 ## Blocking
-(none)
+-
 
 ## Polish
-(none)
+- [Minor] for science: fy6-7-L1-03 Periaate no longer says that 230 V is the effective (tehollinen) value: 'Verkkojännite 230 V on vaihtojännitettä' — check the omission is intended.
 
 ## Checked
-- fy6-7-open-exercises-L2-1280-12/13/14: question with "täydellä teholla", choices, reasons, solution, Vastaus/Perustelu, kinetic-energy comparison.
-- Delta: wording of the new exercise, Vastaus/Perustelu line and feedback texts checked in the captures.
-- No clipping or overflow; layout checks green in the packet.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-7.html: L1-03, L1-06, L1-08. Contact sheets not reopened. Full lesson captures were refreshed with screenshot.py --no-build first.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations · typography · Finnish · accessibility: 4 · 5 · 4 · 5

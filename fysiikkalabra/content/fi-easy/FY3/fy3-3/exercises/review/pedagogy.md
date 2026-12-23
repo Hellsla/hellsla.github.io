@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1a68fec8b98d05e5
+CONTENT-HASH: 81a24b6f88bc8bd1
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-3/exercises/solutions.md:296 — 5 %:n väli luvusta 90,9 °C on noin 86–95 °C, teksti sanoo 87–95 °C — kirjoita "86–95 °C".
+
 ## Checked
-- Delta: only the Kaava step of the model solutions changed. The packet diff shows the new Kaava lines run together; the files on disk hold them as aligned display blocks (one equation per row, equals signs aligned), so the diff is a flattening artifact and not a defect.
-- Every Kaava block starts from the basic equation or law and ends in the asked quantity solved in symbols before any substitution (CLAUDE.md read-through rule); the brackets and $ delimiters balance.
-- Steps after Kaava (Muunnokset, Sijoitus, Vastaus, Järkevyys) are unchanged and still follow from the new Kaava rows; the principle is still explained in Periaate.
-- Judged from the diff and the solutions file on disk; captures not opened. Hash unchanged at start and end.
+- Delta: L1-09 "kerroin" on selkeä.
+- L2-08: toleranssi 0,05 hyväksyy lukemat 102–103 kPa ja hylkää arvon p ~ theta (97,6 °C).
+- Vesitehtävän ja otsalämpömittarin ratkaisujen muutokset ovat selviä; laskut ennallaan.
+- Kuvakaappauksia ei avattu.

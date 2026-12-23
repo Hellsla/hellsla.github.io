@@ -56,7 +56,7 @@ new p5((p) => {
       
       const fig = document.createElement('figure'); fig.className = 'stl-fig';
       const img = document.createElement('img'); img.src = base + 'img/' + e.img; img.width = e.w; img.height = e.h; img.decoding = 'async';
-      img.alt = e.alt || (e.img.endsWith('.svg') ? '' : ''); if (e.img.endsWith('.svg')) img.alt = ({ 'apollo-11.svg': 'A drawing of a lander standing on the grey Moon, with Earth in the black sky.', 'apollo-17.svg': 'A drawing of a small two-seat rover on the grey Moon beside tracks in the dust.', 'hubble.svg': 'A drawing of a telescope with two solar panels in orbit above the curved edge of Earth.' })[e.img];
+      img.alt = e.alt || (e.img.endsWith('.svg') ? '' : ''); if (e.img.endsWith('.svg')) img.alt = ({ 'apollo-11.svg': 'A drawing of a lander standing on the Moon, with stars and Earth in the sky.', 'apollo-17.svg': 'A drawing of a small two-seat rover on the grey Moon beside tracks in the dust.', 'hubble.svg': 'A drawing of a telescope with two solar panels in orbit above the curved edge of Earth.' })[e.img];
       const cap = document.createElement('figcaption'); cap.textContent = e.c;
       fig.append(img, cap);
       const tx = document.createElement('p'); tx.className = 'stl-text'; tx.textContent = e.t;

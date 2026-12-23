@@ -642,7 +642,7 @@
           "id": "a",
           "kind": "word",
           "points": 5,
-          "text": "Evaluate the method and the conclusion of the report. Name at least four shortcomings and say why each weakens the result.",
+          "text": "Evaluate the method and the conclusion of the report. Name five shortcomings and say why each weakens the result.",
           "hints": [
             "Go through every step of the report and ask: is the method justified by the data? What does an error in one point do at each step?",
             "A model is one equation whose constants are fitted to the whole data. The position of a car moving at constant velocity is $x = x_0 + vt$, and the constant term $x_0$ is the position at $t = 0$.",
@@ -1058,7 +1058,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "The relative uncertainty $\\tfrac{1.2}{30.0} \\approx 4.1\\,\\%$ gives $\\Delta x \\approx 0.6\\,\\text{cm}$, that is $x = (15.0 \\pm 0.6)\\,\\text{cm}$."
+              "detail": "The relative uncertainty $\\tfrac{1.22}{30.0} \\approx 4.1\\,\\%$ gives $\\Delta x \\approx 0.6\\,\\text{cm}$, that is $x = (15.0 \\pm 0.6)\\,\\text{cm}$."
             },
             {
               "text": "Assesses the reliability: the force $4.5\\,\\text{N}$ and the extension $15\\,\\text{cm}$ are outside the range of the graph ($2.94\\,\\text{N}$ and $9.8\\,\\text{cm}$), so the result is an extrapolation. The spring may exceed its elastic limit, and the stated uncertainty comes only from the slope, so the real uncertainty is larger.",
@@ -1479,7 +1479,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The rows $t = 0\\ldots 2\\,\\text{s}$ are the reaction time, constant speed, and the rows $t = 7$ and $8\\,\\text{s}$ are the speed $0$ of a stopped car: neither belongs to the line of the braking, which covers $2\\ldots 7\\,\\text{s}$."
+              "detail": "Over $0\\ldots 2\\,\\text{s}$ the speed is constant (the reaction time), and from $7\\,\\text{s}$ on the car has stopped. The line of the braking covers only $2\\ldots 7\\,\\text{s}$: the row $t = 2\\,\\text{s}$ is its starting point, but the rows $t = 0$, $1$ and $8\\,\\text{s}$ do not belong to it."
             },
             {
               "key": "assumptions",

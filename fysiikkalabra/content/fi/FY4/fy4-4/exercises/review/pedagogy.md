@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d5b69a8b3b378ff9
+CONTENT-HASH: 04130725f75d8bcb
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json (fy4-4-L2-10) — suuruusluokan sääntö on vain ratkaisussa, joten opiskelija näkee sen vasta jälkikäteen — lisää ennen kysymystä: "Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi."
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L2-10: 1.5·10^5 N has factor 1.5 < 3, so 10^5 N.
-- Hash the same at start and end.
+- Diff: the reworded rule in the solution matches the factor 1.5, the feedback ("alle 3") and the answer 10^5 N.
+- The factor is far from the boundary, so no student is misled by the convention.
+- Finnish is correct; text-only change, captures not opened.

@@ -277,7 +277,7 @@
       "min": 2,
       "question": {
         "type": "numeric",
-        "prompt": "Hetkellä $t = 3{,}0\\,\\text{s}$ tangentin vasen pää on likimain pisteessä $(1{,}8\\,\\text{s};\\, 1{,}8\\,\\text{m})$ ja oikea pää pisteessä $(4{,}2\\,\\text{s};\\, 16{,}2\\,\\text{m})$. Piirrä kuvaajasta lukemillasi pisteillä tangentin kulmakerroin ja vastaa, mikä on kärryn hetkellinen nopeus tällä hetkellä. Vastaa yksikössä m/s.",
+        "prompt": "Hetkellä $t = 3{,}0\\,\\text{s}$ tangentin vasen pää on likimain pisteessä $(1{,}8\\,\\text{s};\\, 1{,}8\\,\\text{m})$ ja oikea pää pisteessä $(4{,}2\\,\\text{s};\\, 16{,}2\\,\\text{m})$. Laske kuvaajasta lukemillasi pisteillä tangentin kulmakerroin ja vastaa, mikä on kärryn hetkellinen nopeus tällä hetkellä. Vastaa yksikössä m/s.",
         "answer": 6.0,
         "unit": "m/s",
         "tolerance": 0.05,
@@ -328,7 +328,7 @@
         "unit": "m/s²",
         "tolerance": 0.02,
         "hints": [
-          "Vertaa polynomia paikan yhtälöön $x = x_0 + v_0\\,t + \\tfrac{1}{2}\\,a\\,t^2$. Mikä polynomin kerroin vastaa termiä $\\tfrac{1}{2}\\,a$?",
+          "Vertaa polynomia paikan yhtälöön $s = s_0 + v_0\\,t + \\tfrac{1}{2}\\,a\\,t^2$. Mikä polynomin kerroin vastaa termiä $\\tfrac{1}{2}\\,a$?",
           "Taulukkolaskennassa valitse pisteille toisen asteen polynomisovitus (trendiviiva) ja näytä sen yhtälö. Laskimessa valitse toisen asteen regressio.",
           "Sovituksen kerroin on noin $A \\approx 4{,}9\\,\\text{m/s}^2$. Koska $\\tfrac{1}{2}\\,a = A$, on $a = 2A$."
         ],

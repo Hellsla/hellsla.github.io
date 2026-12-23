@@ -1,13 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 23c2983a3073bdec
+CONTENT-HASH: b3f5230a8c8dfd33
 
 ## Blocking
 None.
 
 ## Polish
-- Earlier Polish points stand unchanged: k5 c rubric 7,1-8,3 versus 8,35 in the solution; k3 c heavy for Osa 2; k6 and k7 are both lab-data tasks in Osa 3.
+- fy1-k7 b "must the line pass through the origin" faintly hints at a's zero-error detection. A student who, after a, answers "ideally yes, but a zero error would give an intercept" should clearly get the b point.
+- fy1-k7 a: the pressing criterion is tagged `math` (self-assessment then points to the maths skill); `experiment` fits. The common mistakes have nothing on a.
+- fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
+- Other audit points stand: k4 a accepts only miscounting; k3 c is heavy; the last k6 a criterion is not asked; Osa 1 lacks a compulsory fy1-4 or fy1-8 item; mixed rubric voice.
 
 ## Checked
-- Round 1 delta (wording): k5 c Vastaus says the density is "todennäköisesti" between 7,1 and 8,3 g/cm³ and brass (8,5) is "epätodennäköinen, mutta vain niukasti". This is more honest about the range being a likely interval, and it keeps the cautious conclusion that a more accurate measurement is needed. No regression.
-- k7 d Vastaus now says the 80 g/m² areal mass is assumed exact (manufacturer tolerance ignored), so the thickness (about 2 %) limits the precision. This states the assumption the task needs, and the result 784 rounded to 780 kg/m³ with about 20 kg/m³ uncertainty is consistent. It matches the "assumptions" criterion. A student can follow it.
-- Sijoitus, Järkevyys, rubric points and numbers are unchanged; answers.py gives 784. practice.py check is OK.
+- Delta over the full audit (review/audit-pedagogy.md, FAIL), not a new full review. Read all of fy1-k7 (stem, parts a-d, rubric) and its solution.
+- The earlier blocking finding (b disclosing a) is resolved: b's stacks, graph and fit give away neither the air effect nor the error kinds; only the faint origin hint remains.
+- a discloses no answer to b: the zero-of-zero-sheets justification and the graph still need doing. Checked the data: free and origin fits both give 102 um/sheet with intercept 0.
+- Other polish carries over unchanged from the previous delta.
+- Second delta (commit 224bbdd230): k7 a model answer and criterion 1 now classify the air error as systematic, and criterion 4 accepts another justified way. The earlier polish on the air error's kind is resolved; no new disclosure or finding.
+- practice.py hash b3f5230a8c8dfd33.

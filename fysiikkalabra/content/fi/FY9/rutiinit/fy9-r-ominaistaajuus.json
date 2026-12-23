@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Kielen ja putken ominaistaajuudet",
+ "variantit": {
+  "om-kieli": {
+   "tilanne": {
+    "kitara": "Kitaran kieli on kiinnitetty molemmista päistään. Kielen pituus on ${{l}}\\,\\text{m}$, ja aalto etenee kielessä nopeudella ${{v}}\\,\\text{m/s}$.",
+    "viulu": "Viulun kieli on kiinnitetty molemmista päistään. Kielen pituus on ${{l}}\\,\\text{m}$, ja aalto etenee kielessä nopeudella ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske kielen perustaajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Kysytty: taajuus $f$.",
+    "**Periaate.** Kielen päissä on solmut. Perustaajuudella kieleen mahtuu puoli aallonpituutta, joten $\\lambda=2L$.",
+    "**Kaava.** $f_1=\\dfrac{v}{2L}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 2\\cdot{{l}}\\,\\text{m} }$",
+    "**Vastaus.** $f_1={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $2Lf=2\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "om-avoin": {
+   "tilanne": {
+    "putki": "Molemmista päistään avoimen putken pituus on ${{l}}\\,\\text{m}$. Äänen nopeus putken ilmassa on ${{v}}\\,\\text{m/s}$.",
+    "huilu": "Huilu toimii kuin molemmista päistään avoin putki, jonka pituus on ${{l}}\\,\\text{m}$. Äänen nopeus huilun ilmassa on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske putken toinen ominaistaajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Kysytty: taajuus $f$.",
+    "**Periaate.** Avoimen putken päissä on kuvut. Toisella ominaistaajuudella putkeen mahtuu yksi aallonpituus, joten $\\lambda=L$.",
+    "**Kaava.** $f_2=\\dfrac{2v}{2L}=\\dfrac{v}{L}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $f_2=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{l}}\\,\\text{m} }$",
+    "**Vastaus.** $f_2={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $f_2L={{a}}\\,\\text{Hz}\\cdot{{l}}\\,\\text{m}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "om-suljettu": {
+   "tilanne": {
+    "urku": "Urkupillin toinen pää on suljettu. Pillin ilmapatsaan pituus on ${{l}}\\,\\text{m}$, ja äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "koeputki": "Koeputken suulle puhalletaan. Sen ilmapatsas on toisesta päästä suljettu putki, jonka pituus on ${{l}}\\,\\text{m}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske putken perustaajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $L={{l}}\\,\\text{m}$. Kysytty: taajuus $f$.",
+    "**Periaate.** Suljetussa päässä on solmu ja avoimessa kupu. Perustaajuudella putkeen mahtuu neljännes aallonpituutta, joten $\\lambda=4L$.",
+    "**Kaava.** $f_1=\\dfrac{v}{4L}$",
+    "**Muunnokset.** Ei tarvita: yksiköt ovat SI-yksiköitä.",
+    "**Sijoitus.** $f_1=\\dfrac{ {{v}}\\,\\text{m/s} }{ 4\\cdot{{l}}\\,\\text{m} }$",
+    "**Vastaus.** $f_1={{a}}\\,\\text{Hz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $4Lf=4\\cdot{{l}}\\,\\text{m}\\cdot{{a}}\\,\\text{Hz}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "om-nelja": "Nimittäjä $4L$ kuuluu toisesta päästä suljetulle putkelle. Kielen molemmissa päissä on solmu.",
+  "om-yksi": "Perustaajuudella kielelle mahtuu vain puoli aallonpituutta, ei kokonaista.",
+  "om-perus": "Tämä on perustaajuus. Kysyttiin toista ominaistaajuutta, jolla putkeen mahtuu yksi aallonpituus.",
+  "om-neljas": "Nimittäjä $4L$ kuuluu toisesta päästä suljetulle putkelle. Tämä putki on avoin molemmista päistä.",
+  "om-avoimena": "Toisesta päästä suljetussa putkessa perustaajuudella putkeen mahtuu vain neljäsosa aallonpituutta.",
+  "om-yksi-s": "Tässä putkeen on ajateltu koko aallonpituus. Suljettuun päähän tulee solmu ja avoimeen kupu."
+ }
+}

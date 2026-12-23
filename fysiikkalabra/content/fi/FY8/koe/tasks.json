@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: valosähköinen ilmiö ja fotoni, spektrit ja atomin energiatasot, vetyatomi, kvanttimekaaninen atomimalli, LED ja laser, atomiydin ja radioaktiivinen hajoaminen, hajoamislaki, sidosenergia, fissio ja fuusio, ionisoiva säteily ja säteilyannokset, säteily lääketieteessä sekä standardimalli. Käytä tarvittaessa arvoja: Planckin vakio $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, valon nopeus $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ (joten $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$) ja atomimassayksikkö $1\\,\\text{u} = 931{,}5\\,\\text{MeV}/c^2$ eli $1\\,\\text{u} = 1{,}6605 \\cdot 10^{-27}\\,\\text{kg}$. Vetyatomin energiatasot ovat $E_n = -13{,}6\\,\\text{eV} / n^2$. Laskin ja taulukkolaskenta ovat sallittuja. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet.",
+ "intro": "Koe kattaa koko moduulin: valosähköinen ilmiö ja fotoni, spektrit ja atomin energiatasot, vetyatomi, kvanttimekaaninen atomimalli, LED ja laser, atomiydin ja radioaktiivinen hajoaminen, hajoamislaki, sidosenergia, fissio ja fuusio, ionisoiva säteily ja säteilyannokset, säteily lääketieteessä sekä standardimalli. Käytä tarvittaessa arvoja: Planckin vakio $h = 6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, valon nopeus $c = 2{,}998 \\cdot 10^{8}\\,\\text{m/s}$, alkeisvaraus $e = 1{,}602 \\cdot 10^{-19}\\,\\text{C}$ (joten $1\\,\\text{eV} = 1{,}602 \\cdot 10^{-19}\\,\\text{J}$) ja atomimassayksikkö $1\\,\\text{u} = 931{,}5\\,\\text{MeV}/c^2$ eli $1\\,\\text{u} = 1{,}6605 \\cdot 10^{-27}\\,\\text{kg}$. Vetyatomin energiatasot ovat $E_n = -13{,}6\\,\\text{eV} / n^2$. Laskin ja taulukkolaskenta ovat sallittuja. Pisteytyksessä sama virhe vähentää pisteitä vain kerran: jos jatkat väärällä välituloksella oikein, saat myöhemmistä vaiheista pisteet. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -196,6 +196,7 @@
   },
   {
    "id": "fy8-k2",
+   "rasti": true,
    "title": "LEDit ja Planckin vakio",
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia.",
@@ -208,7 +209,7 @@
      "text": "Laske valon taajuudet ja piirrä $(f, U_\\text{k})$-kuvaaja virhepalkkeineen. Sovita pisteisiin suora.",
      "criteria": [
       {
-       "text": "Laskee taajuudet $f = c / \\lambda$ oikein: noin $4{,}80$, $5{,}08$, $5{,}71$, $6{,}38$ ja $6{,}97 \\cdot 10^{14}\\,\\text{Hz}$.",
+       "text": "Laskin taajuudet $f = c / \\lambda$: noin $4{,}80$, $5{,}08$, $5{,}71$, $6{,}38$ ja $6{,}97 \\cdot 10^{14}\\,\\text{Hz}$.",
        "tag": "math",
        "points": 1
       },
@@ -222,9 +223,14 @@
        "detail": "Jokaiseen pisteeseen on piirretty virhepalkki $\\pm 0{,}05\\,\\text{V}$."
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "Pisteisiin on sovitettu suora, joka kulkee kaikkien virhepalkkien lähellä; suora ei ole murtoviiva."
+       "text": "Piirsin pisteisiin suoran enkä yhdistänyt pisteitä murtoviivaksi.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Piirsin suoran niin, että se kulkee kaikkien virhepalkkien lähellä.",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -268,13 +274,19 @@
      "answer": {
       "value": 6e-35,
       "unit": "J s",
-      "tolerance": 0.2
+      "tolerance": 0.33
      },
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Jyrkin ja loivin suora kulkevat kaikkien virhepalkkien sisällä; kulmakertoimista lasketaan $h_\\text{max} \\approx 7{,}4 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ ja $h_\\text{min} \\approx 6{,}2 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$; epävarmuus on niiden eron puolikas."
+       "text": "Piirsin jyrkimmän ja loivimman suoran, jotka kulkevat kaikkien viiden virhepalkin sisällä, ja laskin kummastakin Planckin vakion.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$h_\\text{max} \\approx 7{,}4$ ja $h_\\text{min} \\approx 6{,}2 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$."
+      },
+      {
+       "text": "Laskin epävarmuudeksi ääriarvojen eron puolikkaan.",
+       "tag": "experiment",
+       "points": 1
       },
       {
        "key": "calculation",
@@ -294,9 +306,16 @@
      "text": "Kuvaajan suora ei kulje origon kautta, vaikka malli $eU_\\text{k} = hf$ ennustaa suoran origon kautta. Nimeä yksi virhelähde ja selitä, miten se vaikuttaa tulokseen.",
      "criteria": [
       {
-       "key": "error_sources",
-       "points": 2,
-       "detail": "Nimeää virhelähteen ja päättelee sen suunnan oikein (väärän suunnan lähde ansaitsee enintään 1 p): pisteet ovat mallin $\\tfrac{hf}{e}$ alapuolella (suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:ssa). Esimerkiksi LEDin spektri on leveä ja energia-aukko on huipun fotonin energiaa pienempi; vaikutus kulmakertoimeen on perusteltava, sillä värin mukaan muuttuva virhe voi muuttaa myös kulmakerrointa."
+       "text": "Nimesin virhelähteen ja kirjoitin, siirtääkö se pisteitä mallin $\\tfrac{hf}{e}$ ylä- vai alapuolelle.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Esimerkiksi LEDin spektri on leveä ja energia-aukko on huipun fotonin energiaa pienempi."
+      },
+      {
+       "text": "Kirjoitin, miten virhe vaikuttaa suoran kulmakertoimeen ja siten $h$:n arvoon.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:ssa. Jos virhe muuttuu värin mukana, se voi muuttaa myös kulmakerrointa."
       }
      ]
     }
@@ -314,10 +333,11 @@
   },
   {
    "id": "fy8-k3",
+   "rasti": true,
    "title": "Lyhytikäisen näytteen hajoaminen",
    "source": "example",
    "source_note": "Mittaustulokset on laadittu esimerkiksi, eivätkä ne ole oikean mittauksen tuloksia.",
-   "text": "Opiskelija seurasi lyhytikäisen radioaktiivisen näytteen hajoamista Geiger-mittarilla, joka rekisteröi suuren osan näytteen lähettämistä hiukkasista. Hän laski jokaisen minuutin alussa $30\\,\\text{s}$:n aikana rekisteröityjen pulssien lukumäärän $N$. Taustasäteilyn osuus on merkityksetön.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
+   "text": "Opiskelija seurasi lyhytikäisen radioaktiivisen näytteen hajoamista Geiger-mittarilla, joka rekisteröi suuren osan näytteen lähettämistä hiukkasista. Hän laski taulukon hetkistä alkaen $30\\,\\text{s}$:n aikana rekisteröityjen pulssien lukumäärän $N$. Taustasäteilyn osuus on merkityksetön.\n\n| $t\\ (\\text{min})$ | $0$ | $1$ | $2$ | $3$ | $4$ | $6$ | $8$ | $10$ |\n|---|---|---|---|---|---|---|---|---|\n| $N$ | $803$ | $631$ | $535$ | $409$ | $345$ | $205$ | $150$ | $88$ |",
    "parts": [
     {
      "id": "a",
@@ -334,14 +354,19 @@
        "points": 1
       },
       {
-       "text": "Valitsee mallin, jossa lukumäärä pienenee eksponentiaalisesti: $N = N_0 e^{-\\lambda t}$ tai muu perusteltu valinta.",
+       "text": "Valitsin malliksi eksponentiaalisesti pienenevän lukumäärän, esimerkiksi $N = N_0 e^{-\\lambda t}$, tai kirjoitin syyn muulle mallille.",
        "tag": "transfer",
        "points": 1
       },
       {
-       "key": "graph_fit",
-       "points": 2,
-       "detail": "Pisteisiin on sovitettu sileä, laskeva, alaspäin kupera käyrä, joka alkaa noin arvosta $800$; pisteitä ei ole yhdistetty murtoviivaksi."
+       "text": "Sovitin pisteisiin laskevan mallin (käyrän tai logaritmisen suoran) enkä yhdistänyt pisteitä murtoviivaksi.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Piirsin sileän, alaspäin kuperan käyrän, joka alkaa noin arvosta $800$ (tai $\\ln N$ -kuvaajaan suoran).",
+       "tag": "graph",
+       "points": 1
       }
      ]
     },
@@ -357,9 +382,15 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
-       "points": 2,
-       "detail": "Luetaan aika, jossa käyrä on puolittunut alkuarvosta $\\approx 800$ arvoon $\\approx 400$; tarkistus toisella puolittumisella ($400 \\to 200$)."
+       "text": "Määritin kuvaajalta ajan, jossa lukumäärä puolittuu (esimerkiksi $800 \\to 400$), ja merkitsin lukukohdat näkyviin.",
+       "tag": "graph",
+       "points": 1
+      },
+      {
+       "text": "Tarkistin puoliintumisajan toisella puolittumisella tai sovituksen hajoamisvakiosta.",
+       "tag": "graph",
+       "points": 1,
+       "detail": "Esimerkiksi $400 \\to 200$."
       },
       {
        "key": "units_precision",
@@ -413,7 +444,7 @@
      "id": "d",
      "kind": "calc",
      "points": 3,
-     "text": "Ensimmäinen mittaus $N = 803$ on satunnaismuuttuja, jonka hajonta on likimain $\\sqrt{N}$. Laske sen suhteellinen epävarmuus prosentteina ja selitä, miksi pisteet eivät ole täsmälleen käyrällä, vaikka hajoamislaki pätee.",
+     "text": "Ensimmäinen mittaus $N = 803$ on satunnaismuuttuja, jonka hajonta on likimain $\\sqrt{N}$. Laske sen suhteellinen epävarmuus prosentteina. Vertaa pisteiden poikkeamia käyrästä hajontaan $\\sqrt{N}$ ja selitä, miksi pisteet eivät ole täsmälleen käyrällä, vaikka hajoamislaki pätee.",
      "answer": {
       "value": 3.5,
       "unit": "%",
@@ -426,12 +457,13 @@
        "detail": "$\\sqrt{803} \\approx 28$, suhteellinen epävarmuus $28 : 803 \\approx 3{,}5\\,\\%$."
       },
       {
-       "key": "uncertainty",
+       "text": "Vertasin pisteiden poikkeamia käyrästä hajontaan $\\sqrt{N}$.",
+       "tag": "experiment",
        "points": 1,
-       "detail": "Pisteiden poikkeamat käyrästä ovat enintään noin $\\sqrt{N}$:n suuruisia ($10$–$20$ pulssia)."
+       "detail": "$\\sqrt{88} \\approx 9$ ja $\\sqrt{803} \\approx 28$ pulssia."
       },
       {
-       "text": "Selittää, että yksittäisen ytimen hajoaminen on satunnaista: laki kuvaa suuren joukon keskimääräistä käyttäytymistä, joten lukumäärä vaihtelee sattumanvaraisesti odotusarvonsa ympärillä.",
+       "text": "Kirjoitin, että yksittäisen ytimen hajoaminen on satunnaista, joten lukumäärä vaihtelee sattumanvaraisesti lain antaman odotusarvon ympärillä.",
        "tag": "concept",
        "points": 1
       }
@@ -452,6 +484,7 @@
   },
   {
    "id": "fy8-k4",
+   "rasti": true,
    "title": "Deuterium-tritiumfuusio",
    "source": "example",
    "source_note": "Atomimassat ovat taulukkoarvoja (AME2020, pyöristetty), ja hiilen palamislämpö on likiarvo.",
@@ -510,9 +543,16 @@
        "detail": "$Q = (m_\\text{alku} - m_\\text{loppu})c^2$ atomimassoilla; elektronit ovat molemmin puolin yhtä monta."
       },
       {
-       "key": "calculation",
-       "points": 2,
-       "detail": "Massojen summat $5{,}030151\\,\\text{u}$ ja $5{,}011268\\,\\text{u}$, massan väheneminen $0{,}018883\\,\\text{u}$."
+       "text": "Laskin lähtöhiukkasten ja tuotteiden massojen summat tai D:n, T:n ja He-4:n sidosenergiat.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$5{,}030151\\,\\text{u}$ ja $5{,}011268\\,\\text{u}$, tai noin $2{,}22$, $8{,}48$ ja $28{,}30\\,\\text{MeV}$."
+      },
+      {
+       "text": "Laskin erotuksen: massan vähenemisen summista tai vapautuvan energian sidosenergioista.",
+       "tag": "math",
+       "points": 1,
+       "detail": "$0{,}018883\\,\\text{u}$ tai noin $17{,}6\\,\\text{MeV}$."
       },
       {
        "key": "units_precision",
@@ -533,7 +573,7 @@
      },
      "criteria": [
       {
-       "text": "Päättelee, että yhtä reaktiota kohti kuluu yksi D ja yksi T, joten polttoaineen massa reaktiota kohti on $m_\\text{D} + m_\\text{T}$.",
+       "text": "Kirjoitin, että reaktiota kohti kuluu yksi D ja yksi T, joten polttoaineen massa reaktiota kohti on $m_\\text{D} + m_\\text{T}$.",
        "tag": "transfer",
        "points": 1
       },
@@ -561,14 +601,24 @@
      "text": "Sidosenergia nukleonia kohti on deuteriumilla $1{,}11\\,\\text{MeV}$ ja tritiumilla $2{,}83\\,\\text{MeV}$. Selitä näiden ja a-kohdassa laskemasi helium-4:n arvon avulla, miksi reaktio vapauttaa energiaa, ja miksi fuusion käynnistäminen vaatii noin sadan miljoonan kelvinin lämpötilan.",
      "criteria": [
       {
-       "text": "Vertaa sidosenergioita nukleonia kohti ($7{,}07$ vs. $1{,}11$ ja $2{,}83\\,\\text{MeV}$): lopputila on tiukemmin sidottu, joten sen massa on pienempi ja massaero vapautuu energiana.",
+       "text": "Vertasin sidosenergioita nukleonia kohti (helium $7{,}07\\,\\text{MeV}$, deuterium $1{,}11\\,\\text{MeV}$, tritium $2{,}83\\,\\text{MeV}$) ja kirjoitin, että helium on tiukemmin sidottu.",
        "tag": "concept",
-       "points": 2
+       "points": 1
       },
       {
-       "text": "Selittää, että positiivisesti varatut ytimet hylkivät toisiaan sähköisesti, joten reaktio ei käynnisty itsestään: ytimien on päästävä lähelle toisiaan, kunnes lyhyen kantaman vahva vuorovaikutus sitoo ne, ja siihen tarvitaan suuri liike-energia eli korkea lämpötila.",
+       "text": "Kirjoitin, että siksi lopputilan massa on pienempi tai kokonaissidosenergia suurempi ($28{,}3\\,\\text{MeV}$ $> 2{,}2\\,\\text{MeV} + 8{,}5\\,\\text{MeV}$) ja erotus vapautuu energiana.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että positiiviset ytimet hylkivät toisiaan sähköisesti, joten reaktio ei käynnisty itsestään.",
+       "tag": "concept",
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että ytimien on päästävä vahvan vuorovaikutuksen kantaman päähän, mihin tarvitaan suuri liike-energia eli korkea lämpötila.",
+       "tag": "concept",
+       "points": 1
       }
      ]
     }
@@ -586,6 +636,7 @@
   },
   {
    "id": "fy8-k5",
+   "rasti": true,
    "title": "Vetyatomin energiatilat",
    "source": "example",
    "source_note": "Tehtävän tilanteet ja luvut on laadittu esimerkiksi; energiatasot on annettu tehtävänannossa.",
@@ -610,7 +661,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "$E \\approx 1{,}889\\,\\text{eV} = 3{,}026 \\cdot 10^{-19}\\,\\text{J}$."
+       "detail": "$E \\approx 1{,}889\\,\\text{eV}$ $= 3{,}026 \\cdot 10^{-19}\\,\\text{J}$."
       },
       {
        "key": "units_precision",
@@ -636,9 +687,14 @@
      },
      "criteria": [
       {
-       "text": "Selittää, että atomi absorboi vain fotonin, jonka energia on täsmälleen kahden energiatason erotus, ja perustilasta lähtevistä siirtymistä pienin energiaero on $E_2 - E_1$.",
+       "text": "Kirjoitin, että atomi absorboi vain fotonin, jonka energia on täsmälleen kahden tason erotus, ellei fotoni ionisoi atomia.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että perustilasta pienin energiaero on $E_2 - E_1$, joka on suurempi kuin näkyvän valon fotonin energia.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "equation",
@@ -664,7 +720,7 @@
      },
      "criteria": [
       {
-       "text": "Vertaa fotonin energiaa tason $n = 2$ ionisaatioenergiaan $3{,}4\\,\\text{eV}$ ja päättelee, että ionisaatio tapahtuu, koska fotonin energia on suurempi.",
+       "text": "Vertasin fotonin energiaa tason $n = 2$ ionisaatioenergiaan $3{,}4\\,\\text{eV}$ ja kirjoitin, että atomi ionisoituu.",
        "tag": "concept",
        "points": 1
       },
@@ -692,17 +748,17 @@
      "text": "Aaltomekaanisessa atomimallissa elektronilla ei ole Bohrin mallin tapaan tarkkaa rataa. Selitä, mitä orbitaali tarkoittaa ja miksi atomin energiat ovat kvantittuneet.",
      "criteria": [
       {
-       "text": "Kertoo, että orbitaali on alue, jossa elektroni löytyy suurella todennäköisyydellä; se ei kuvaa elektronin rataa.",
+       "text": "Kirjoitin, että orbitaali on alue, jossa elektroni löytyy suurella todennäköisyydellä, eikä elektronin rata.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Selittää, että ytimen ympärillä rajoitetun elektronin aaltofunktio on seisova aalto, jolle sopivat vain tietyt tilat, joten energiat ovat erillisiä eli kvantittuneita.",
+       "text": "Kirjoitin, että ytimen ympärille rajoitetun elektronin aaltofunktio on seisova aalto, jolle sopivat vain tietyt tilat.",
        "tag": "concept",
        "points": 1
       },
       {
-       "text": "Kertoo, että jokaista sallittua seisovaa aaltoa eli tilaa vastaa oma energiansa, joten tilojen välillä ei ole muita energioita.",
+       "text": "Kirjoitin, että jokaisella sallitulla tilalla on oma energiansa, joten tilojen välissä ei ole muita energioita.",
        "tag": "communication",
        "points": 1
       }
@@ -722,6 +778,7 @@
   },
   {
    "id": "fy8-k6",
+   "rasti": true,
    "title": "Lyijysuoja gammalähteelle",
    "source": "example",
    "source_note": "Mittaustulokset ja lähteen annosnopeus on laadittu esimerkiksi; väestön vuosiannosraja on $1\\,\\text{mSv}$ (valtioneuvoston asetus 1034/2018, 14 §).",
@@ -739,7 +796,7 @@
      },
      "criteria": [
       {
-       "text": "Perustelee, että tausta ei riipu lyijyn paksuudesta eikä lähteestä: vain lähteen osuus vaimenee lyijyssä, joten taustaa ei saa jättää mukaan.",
+       "text": "Kirjoitin, että tausta ei riipu lyijystä eikä lähteestä, joten se on vähennettävä ennen vaimenemisen tutkimista.",
        "tag": "concept",
        "points": 1
       },
@@ -762,7 +819,7 @@
      "text": "Tutki sopivan kuvaajan avulla, miten nettopulssinopeus riippuu lyijyn paksuudesta.",
      "criteria": [
       {
-       "text": "Valitsee muuttujat, joilla riippuvuus on suora: $\\ln R$ paksuuden $d$ funktiona. Myös muu perusteltu suoraksi oikaiseva tai eksponentiaalinen sovitus hyväksytään.",
+       "text": "Valitsin esitystavan, jolla eksponentiaalinen riippuvuus näkyy: $\\ln R$ paksuuden $d$ funktiona tai eksponenttisovite $R(d)$:hen.",
        "tag": "transfer",
        "points": 1
       },
@@ -777,7 +834,7 @@
       {
        "key": "graph_fit",
        "points": 1,
-       "detail": "Pisteisiin on sovitettu suora; pisteet ovat lähellä suoraa."
+       "detail": "Suora (tai eksponenttikäyrä) kulkee pisteiden läheltä."
       },
       {
        "key": "conclusion",
@@ -807,7 +864,8 @@
      ],
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "Määritin kulmakertoimen kahdesta kaukana toisistaan olevasta suoran pisteestä, jotka kirjoitin näkyviin, tai luin vaimennuskertoimen sovitteen eksponentista ja kirjoitin sovitteen näkyviin.",
+       "tag": "graph",
        "points": 1,
        "detail": "Kulmakerroin luetaan suoralta kahdesta kaukana toisistaan olevasta pisteestä, esimerkiksi $(0;\\ 4{,}78)$ ja $(24\\,\\text{mm};\\ 2{,}05)$."
       },
@@ -839,9 +897,10 @@
      },
      "criteria": [
       {
-       "text": "Laskee sallitun annosnopeuden $1000\\,\\mu\\text{Sv} : 2000\\,\\text{h} = 0{,}5\\,\\mu\\text{Sv/h}$ ja annosnopeuden ilman suojaa $3{,}0\\,\\text{m}$:n päässä etäisyyden neliölain mukaan, $160 : 9 \\approx 17{,}8\\,\\mu\\text{Sv/h}$.",
+       "text": "Laskin sallitun annosnopeuden $1000\\,\\mu\\text{Sv} : 2000\\,\\text{h}$ $= 0{,}5\\,\\mu\\text{Sv/h}$ ja annosnopeuden ilman suojaa $3{,}0\\,\\text{m}$:n päässä, noin $17{,}8\\,\\mu\\text{Sv/h}$.",
        "tag": "transfer",
-       "points": 1
+       "points": 1,
+       "detail": "Etäisyyden neliölaki: $160 : 9$."
       },
       {
        "key": "equation",
@@ -871,9 +930,16 @@
      },
      "criteria": [
       {
-       "key": "uncertainty",
-       "points": 2,
-       "detail": "Pulsseja $N = 870$ ja taustapulsseja $80$; netto $790 \\pm \\sqrt{870 + 80} \\approx 790 \\pm 31$, suhteellinen epävarmuus $\\approx 3{,}9\\,\\%$."
+       "text": "Laskin nettopulssien hajonnan pulssimäärien neliöjuuren avulla.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "$\\sqrt{870 + 80} \\approx 31$; myös $\\sqrt{870} \\approx 29{,}5$ hyväksytään."
+      },
+      {
+       "text": "Laskin suhteellisen epävarmuuden prosentteina.",
+       "tag": "experiment",
+       "points": 1,
+       "detail": "Noin $3{,}9\\,\\%$."
       },
       {
        "key": "assumptions",
@@ -883,7 +949,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Suosittelee varmuusmarginaalia, esimerkiksi paksumpaa levyä tai lisämittauksia suuremmilla paksuuksilla."
+       "detail": "Varmuusmarginaali, esimerkiksi paksumpi levy tai lisämittauksia suuremmilla paksuuksilla."
       }
      ]
     }
@@ -905,6 +971,7 @@
   },
   {
    "id": "fy8-k7",
+   "rasti": true,
    "title": "PET-merkkiaine sairaalan ulkopuolelta",
    "source": "example",
    "source_note": "Tilanne ja annoskerroin $0{,}019\\,\\text{mSv/MBq}$ on laadittu esimerkiksi; fluori-18:n puoliintumisaika on taulukkoarvo ja suomalaisen keskimääräinen annos on STUK-A263 (2020).",
@@ -914,7 +981,7 @@
      "id": "a",
      "kind": "calc",
      "points": 3,
-     "text": "Kuinka suuri osa fluori-18-ytimistä on jäljellä, kun kuljetuksessa on kulunut $3{,}0\\,\\text{h}$?",
+     "text": "Kuinka suuri osa kuljetuksen alussa olleista fluori-18-ytimistä on jäljellä, kun kuljetuksessa on kulunut $3{,}0\\,\\text{h}$?",
      "answer": {
       "value": 0.321,
       "unit": "",
@@ -932,7 +999,8 @@
        "detail": "$t = 180\\,\\text{min}$, $\\tfrac{180}{109{,}8} \\approx 1{,}64$ puoliintumisaikaa."
       },
       {
-       "key": "units_precision",
+       "text": "Pyöristin vastauksen lähtötietojen tarkkuuden mukaan.",
+       "tag": "math",
        "points": 1,
        "detail": "$\\approx 0{,}32$ eli $32\\,\\%$ alkuperäisestä."
       }
@@ -992,9 +1060,14 @@
      ],
      "criteria": [
       {
-       "text": "Selittää, että alkutilan liikemäärä on lähes nolla, joten liikemäärän säilymisen vuoksi syntyviä fotoneja on vähintään kaksi ja ne lähtevät vastakkaisiin suuntiin yhtä suurella liikemäärällä.",
+       "text": "Kirjoitin, että alkutilan liikemäärä on lähes nolla ja liikemäärä säilyy.",
        "tag": "concept",
-       "points": 2
+       "points": 1
+      },
+      {
+       "text": "Kirjoitin, että siksi fotoneja syntyy vähintään kaksi ja ne lähtevät vastakkaisiin suuntiin yhtä suurella liikemäärällä.",
+       "tag": "concept",
+       "points": 1
       },
       {
        "key": "equation",
@@ -1051,19 +1124,26 @@
      "text": "Sairaala voisi käyttää fluori-18:n sijasta hiili-11:tä, jonka puoliintumisaika on $20{,}4\\,\\text{min}$. Arvioi, kumpi merkkiaine soveltuu paremmin, kun syklotroni on kolmen tunnin matkan päässä. Perustele laskulla kuljetuksen ($3{,}0\\,\\text{h}$) ja koko valmistus–injektio-ajan ($4{,}5\\,\\text{h}$) avulla. Mainitse myös yksi oletus, jonka teet.",
      "criteria": [
       {
-       "text": "Vertaa jäljelle jäävää osuutta $3{,}0\\,\\text{h}$:n kuluttua: fluori-18 noin $0{,}32$, hiili-11 noin $0{,}002$ ($0{,}5^{180/20{,}4}$).",
+       "text": "Vertasin jäljelle jäävää osuutta $3{,}0\\,\\text{h}$:n kuluttua: fluori-18 noin $0{,}32$ ja hiili-11 noin $0{,}002$.",
        "tag": "transfer",
-       "points": 1
+       "points": 1,
+       "detail": "$0{,}5^{180/20{,}4}$"
       },
       {
        "key": "assumptions",
        "points": 1,
-       "detail": "Nimeää oletuksen, esimerkiksi että merkkiaineen kemia, valmistus ja hinta ovat samanlaisia, tai että valmistus ja kuvaus kestävät saman ajan."
+       "detail": "Esimerkiksi: merkkiaineiden kemia, valmistus ja hinta ovat samanlaisia tai valmistus ja kuvaus kestävät saman ajan."
       },
       {
-       "key": "conclusion",
-       "points": 2,
-       "detail": "Päättelee, että fluori-18 soveltuu kuljetukseen, ja hiili-11 vain syklotronin vieressä; huomioi, että hiili-11:tä pitäisi valmistaa noin $2{,}7\\,\\text{TBq}$ ($2^{270/20{,}4} \\approx 9{,}6 \\cdot 10^{3}$), mikä on epäkäytännöllistä."
+       "text": "Kirjoitin, että fluori-18 sopii kuljetettavaksi ja hiili-11 vain syklotronin viereen.",
+       "tag": "communication",
+       "points": 1
+      },
+      {
+       "text": "Laskin $4{,}5\\,\\text{h}$:n ajalle hiili-11:n jäljellä olevan osuuden tai tarvittavan määrän ja kirjoitin, että hiili-11 ei siksi ole käytännöllinen.",
+       "tag": "communication",
+       "points": 1,
+       "detail": "Jäljellä noin $1{,}0 \\cdot 10^{-4}$; valmistettava noin $2{,}7\\,\\text{TBq}$."
       }
      ]
     }

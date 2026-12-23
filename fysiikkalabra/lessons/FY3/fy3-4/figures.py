@@ -18,7 +18,7 @@ def pressure_area():
         top = ground - bh
         f.tex(cx, 24, title, "middle")
         f.rect(cx - bw / 2, top, bw, bh, COPPER, INK, 2.5, 3)
-        f.arrow(cx, top - 62, cx, top - 3, HOT, 4, 18)                  # equal force arrows, equal length; a force is red (teacher 2026-11-11)
+        f.arrow(cx, top - 60, cx, top - 1, HOT, 4, 18)                  # equal force arrows, equal length; a force is red (teacher 2026-11-11)
         f.tex(cx + 14, top - 34, "F", "start", HOT)
         f.line(cx - bw / 2, ground + 1, cx + bw / 2, ground + 1, HEAT, 6)  # the contact area
         by = ground + 36                                                # bracket marking the area A
@@ -146,10 +146,44 @@ def two_liquids():
         ax.point(h, p, COPPER)
     return f.svg()
 
+# Theory figures the teacher approved as drawn (B 781; docs/audits/2026-12-23-teoriakuvat)
+import math
+import figlib as _fl
+from figlib import ALUMINIUM, INK, MUTED, WATER, WATER_LIGHT
 
-FIGURES = {"hero": hero, "scene": scene, "pressure-area": pressure_area, "water-column": water_column, "pressure-depth": pressure_depth, "two-liquids": two_liquids}
+
+def manometer():
+    f = _fl.Fig("d3-mano", 490, "Kaavakuva: U-putkimanometri. Vasen haara on yhdistetty suljettuun kaasusäiliöön, jonka "
+            "paine on p, ja oikea haara on avoin ilmakehään, jonka paine on p_0. Kaasun puoleinen vedenpinta on "
+            "alempana kuin avoimen haaran pinta. Vaakasuora katkoviiva kaasun puoleisen pinnan tasolla on "
+            "vertailutaso, ja pintojen korkeusero Δh mitataan sen yläpuolelta avoimen haaran pintaan.")
+    xl, xr, w, bottom = 200, 360, 56, 420
+    lv_g, lv_o = 300, 190
+    # tube: outer and inner walls as one U
+    outer = f"M{xl},110 V{bottom-40} Q{xl},{bottom+20} {xl+60},{bottom+20} H{xr+w-60} Q{xr+w},{bottom+20} {xr+w},{bottom-40} V90"
+    inner = f"M{xl+w},110 V{bottom-50} Q{xl+w},{bottom-36} {xl+w+20},{bottom-36} H{xr-20} Q{xr},{bottom-36} {xr},{bottom-50} V90"
+    water = (f"M{xl},{lv_g} V{bottom-40} Q{xl},{bottom+20} {xl+60},{bottom+20} H{xr+w-60} Q{xr+w},{bottom+20} {xr+w},{bottom-40} "
+             f"V{lv_o} H{xr} V{bottom-50} Q{xr},{bottom-36} {xr-20},{bottom-36} H{xl+w+20} Q{xl+w},{bottom-36} {xl+w},{bottom-50} V{lv_g} Z")
+    f.path(water, WATER_LIGHT)
+    f.path(outer, stroke=INK, w=3); f.path(inner, stroke=INK, w=3)
+    f.line(xl, lv_g, xl + w, lv_g, WATER, 3); f.line(xr, lv_o, xr + w, lv_o, WATER, 3)
+    # gas tank on the left arm
+    f.rect(40, 24, 216, 90, ALUMINIUM, INK, 3, 14)
+    f.tex(148, 48, r"\text{kaasusäiliö}", "middle"); f.tex(148, 92, r"p", "middle", size=30)
+    f.tex(xr + w / 2, 30, r"\text{ilmakehä}", "middle"); f.tex(xr + w / 2, 68, r"p_0", "middle", size=30)
+    f.line(120, lv_g, 500, lv_g, MUTED, 2.5, "10 7")
+    f.tex(40, lv_g + 30, r"\text{vertailutaso}", "start")
+    f.line(xr + w, lv_o, 500, lv_o, MUTED, 1.5)
+    f.arrow(470, (lv_g + lv_o) / 2, 470, lv_o + 1, INK, 2.5, 14); f.arrow(470, (lv_g + lv_o) / 2, 470, lv_g - 1, INK, 2.5, 14)
+    f.tex(486, (lv_g + lv_o) / 2, r"\Delta h", "start", size=30)
+    f.tex(300, 466, r"\text{vesi}", "middle")
+    return f.svg()
+
+
+FIGURES = {"manometer": manometer, "hero": hero, "scene": scene, "pressure-area": pressure_area, "water-column": water_column, "pressure-depth": pressure_depth, "two-liquids": two_liquids}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "manometer": "safe: the set-up of a U-tube manometer with the gas side lower, symbols only, no values or formula",
     "pressure-area": "reveals: p1 = 3 p2 for the same force",
     "water-column": "reveals: the derivation p = ρgh",
     "pressure-depth": "reveals: about 199 kPa at 10 m",

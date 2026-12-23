@@ -22,6 +22,7 @@ new p5((p) => {
   let G = WIDE, sk = 1, fh = 13, labels = [];
   let selLevels, selMirrors, slP, lP, selSpeed, btnRun, readout, running = true;
   let atoms = [], cavPh = [], spont = [], pumpPh = [], clock = 0;
+  let maxP = 0;   // the highest pump power used with this medium and these mirrors: the graph's curve ends there
 
   // seeded random numbers (mulberry32): the atoms' places are the same on every load
   function rng(s) {
@@ -44,6 +45,7 @@ new p5((p) => {
     const ls = p.createElement('label').parent(controls); p.createSpan(__('nopeus')).parent(ls); selSpeed = p.createSelect().parent(ls);
     selSpeed.option(__('hidas'), '0.5'); selSpeed.option(__('normaali'), '1'); selSpeed.option(__('nopea'), '2'); selSpeed.selected('1');
     p.createP(__('selite')).parent('sim-root').class('note');
+    for (const sel of [selLevels, selMirrors]) sel.elt.addEventListener('change', () => { maxP = 0; });
     for (let i = 0; i < NA; i++) {
       const col = i % 12, row = Math.floor(i / 12);
       atoms.push({ x: 84 + col * 26 + (R() - 0.5) * 10, y: 76 + row * 24 + (R() - 0.5) * 8, up: false, flash: 0 });
@@ -51,7 +53,7 @@ new p5((p) => {
     p.textFont('Arial');
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { levels: { input: selLevels.elt, unit: '' }, mirrors: { input: selMirrors.elt, unit: '' }, P: { input: slP.elt, unit: 'W' } },
-      reset: () => { selLevels.selected('3'); selMirrors.selected('1'); slP.value(0.5); cavPh = []; spont = []; pumpPh = []; },
+      reset: () => { selLevels.selected('3'); selMirrors.selected('1'); slP.value(0.5); maxP = 0; cavPh = []; spont = []; pumpPh = []; },
       step: () => p.redraw(), pause: () => p.noLoop(), resume: () => p.loop(),
     });
   };
@@ -75,6 +77,7 @@ new p5((p) => {
 
   p.draw = () => {
     const S = state();
+    maxP = Math.max(maxP, S.P);
     const dt = running ? Math.min(p.deltaTime, 100) / 1000 * Number(selSpeed.value()) : 0;
     clock += dt;
     animate(S, dt);
@@ -84,7 +87,7 @@ new p5((p) => {
     const narrow = cw < 500, kk = Math.max(1, 600 / cw);
     sk = narrow ? kk : 1; fh = narrow ? Math.round(14 * kk) : 13; G = narrow ? NARROW : WIDE;
     window.simState = { levels: S.levels, mirrors: S.mirrors, P: S.P, n2: S.n2, n1: S.n1, inv: S.inv, Pout: S.Pout, lasing: S.lasing,
-                        photons: cavPh.length, running: running ? 1 : 0, labels: null };
+                        curveTo: maxP, photons: cavPh.length, running: running ? 1 : 0, labels: null };
     if (p.__H !== G.H) { p.__H = G.H; p.resizeCanvas(600, G.H); setTimeout(() => p.redraw(), 0); return; }
     labels = [];
     p.background(255);
@@ -220,7 +223,7 @@ new p5((p) => {
     lab('$N_1 = ' + tx(S.n1, 0) + '\\,\\%$', X(x0 + L + 14), Y(y1 - 12) + 0.36 * fh, 'l', COLDC);
   }
 
-  // --- P_out against P_p: the model curve faint, the current point marked ---
+  // --- P_out against P_p: the model curve faint up to the highest pump power used, the current point marked ---
   function graph(S) {
     const C = G.gr, X = (x) => C.ox + C.s * x, Y = (y) => C.oy + C.s * y;
     const gx0 = 52, gy0 = 166, gx1 = 262, gy1 = 30, PY = 200;
@@ -245,9 +248,9 @@ new p5((p) => {
     lab('$0$', X(gx0) - 8 * sk, Y(gy0) + 5 * sk + 1.05 * fh, 'r', MUTEDC);
     lab('$P_\\text{p}\\ (\\text{W})$', X(gx1 + 4), Y(gy0) - 0.75 * fh, 'r', INKC);
     lab(__('akseli_ulos'), X(gx0) + 10 * sk, Y(gy1 - 16) + 0.36 * fh, 'l', INKC);
-    // the model curve for the chosen medium and mirrors
+    // the model curve for the chosen medium and mirrors, only as far as the student has pumped (maxP): no answer given in advance
     p.noFill(); p.stroke(...LASER, 90); p.strokeWeight(3 * sk); p.beginShape();
-    for (let i = 0; i <= 100; i++) { const P = PMAX * i / 100; p.vertex(px(P), py(model(P, S.levels, S.mirrors).Pout)); }
+    for (let i = 0; i <= 100; i++) { const P = maxP * i / 100; p.vertex(px(P), py(model(P, S.levels, S.mirrors).Pout)); }
     p.endShape();
     halo(px(S.P), py(S.Pout), 13 * sk, LASERL, 0.7);
     ball(px(S.P), py(S.Pout), 5.5 * sk, LASER, [255, 255, 255], 2 * sk);

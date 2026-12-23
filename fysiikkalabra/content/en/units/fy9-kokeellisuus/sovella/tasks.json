@@ -40,7 +40,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Names the instrument and justifies why its resolution is sufficient to detect the difference: the spring balance scale interval $0.2\\,\\text{N}$ and the kitchen scale resolution $1\\,\\text{g}$."
+              "detail": "Names the instrument and justifies why its resolution is sufficient to detect the difference: when tilting, the inclinometer resolution $0.1^\\circ$; when pulling, the spring balance scale interval $0.2\\,\\text{N}$ and the kitchen scale resolution $1\\,\\text{g}$."
             }
           ]
         },
@@ -668,7 +668,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "The relative uncertainty is $\\tfrac{80}{2680} \\approx 3\\,\\%$: ranges can be told apart only if they are more than $3\\,\\%$ apart."
+              "detail": "The relative uncertainty is $\\tfrac{80}{2680} \\approx 3\\,\\%$: the upper limit of the result, $2760\\,\\text{kg/m}^3$, is only $40\\,\\text{kg/m}^3$ below the lower limit of basalt, so an uncertainty of more than $120\\,\\text{kg/m}^3$ (about $4.5\\,\\%$) would extend the interval into the basalt range as well."
             }
           ]
         },
@@ -770,7 +770,7 @@
             {
               "key": "graph_fit",
               "points": 1,
-              "detail": "The points are close to a straight line through the origin, so the assumption is supported; the line passes through the origin because at zero speed the braking distance is zero."
+              "detail": "The points are close to a straight line through the origin, so the assumption is supported; the fitted line passes through the origin within the measurement accuracy, as the model predicts."
             },
             {
               "key": "graph_read",
@@ -1260,7 +1260,7 @@
           "text": "Determine the source voltage and the internal resistance of the battery from the measurements.",
           "hints": [
             "What quantity is the slope when $U$ is plotted as a function of the current $I$? Which point of the line tells the value of $E$?",
-            "$U = E - R I$ is the equation of a straight line whose slope is $-R$. Calculate $\\dfrac{\\Delta U}{\\Delta I}$ using two rows far apart.",
+            "$U = E - R I$ is the equation of a straight line whose slope is $-R$. Fit a line to the points and calculate $\\dfrac{\\Delta U}{\\Delta I}$ from two points of the line far apart.",
             "Solve $E$ from the values of one row: $E = U + R I$."
           ],
           "answer": [
@@ -1408,8 +1408,8 @@
           "text": "Determine the refractive index of the acrylic from the measurements.",
           "hints": [
             "Which model connects $\\sin\\alpha_1$ and $\\sin\\alpha_2$? What quantity is the slope of the line when $\\sin\\alpha_1$ is plotted as a function of $\\sin\\alpha_2$?",
-            "$\\sin\\alpha_1 = n \\sin\\alpha_2$, so $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ using two rows far apart.",
-            "Calculate the sines for the rows $\\alpha_1 = 22^\\circ$ and $72^\\circ$ and $\\alpha_2 = 15^\\circ$ and $41^\\circ$ and their differences."
+            "$\\sin\\alpha_1 = n \\sin\\alpha_2$, so $n = \\dfrac{\\Delta(\\sin\\alpha_1)}{\\Delta(\\sin\\alpha_2)}$ is the slope of the line fitted to the points. Calculate it from two points of the line far apart.",
+            "Here the first and last rows lie almost on the line. Calculate the sines for the rows $\\alpha_1 = 22^\\circ$ and $72^\\circ$ and $\\alpha_2 = 15^\\circ$ and $41^\\circ$ and their differences."
           ],
           "answer": {
             "value": 1.45,

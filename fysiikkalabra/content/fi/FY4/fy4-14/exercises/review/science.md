@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 310dab2b8cd66f1a
+CONTENT-HASH: e21bd85385305f9a
+
 ## Blocking
 
 ## Polish
-- solutions.md:308 (hailstone, $171{,}55\,\text{m/s}$) Kaava b) — the reason $a = g$ ("Ilman ilmanvastusta $\Sigma F = G = mg$ ja $\Sigma F = ma$, joten $a = g$") comes after $v = \sqrt{2gh}$ is already reached. Fix: put it first, then $v^2 = v_0^2 + 2as$ with $a = g$.
-- solutions.md fy4-14-L2-08 Vastaus (carried over, unchanged) — "kolme merkitsevää numeroa kuten massassa" overstates it; the graph reading ($\Delta v = 6{,}0\,\text{m/s}$) limits to two. Fix: $F_\text{v} \approx 6{,}2 \cdot 10^2\,\text{N}$.
-- solutions.md fy4-14-L2-08 Järkevyys (carried over) — "koska tämä hyppääjä putoaa leveämmässä asennossa" states one cause as fact. Fix: "esimerkiksi koska".
+- solutions.md:225 and :285 — the air resistance now ends at the bottom surface, but the lesson's worked example (same situation, canopy opening) still says it "starts from the top surface" because it acts mainly on the parachute. Force, direction, size and equation are the same, so the physics is not wrong, but the student sees two drawings of one case — align the lesson example (text and figure) with the drawing rule; no change here.
 
 ## Checked
-- Captures: none opened (judged from text; the diff is text-only).
-- Every rewritten Kaava now starts from $\Sigma F = ma$ (with $a = 0$ where the motion is steady), names $\Sigma F$ from the force diagram ($G - F_\text{v}$, $-G - F_\text{v}$, $F - F_\text{v} - F_\text{r}$), then solves symbolically; signs agree with each task's positive direction and diagram.
-- Rising ball: $-mg - F_\text{v} = ma$ gives $-14{,}196\,\text{m/s}^2$; rise/fall difference with positive down: $a_1 - a_2 = 2F_\text{v}/m = 6{,}00\,\text{m/s}^2$; right.
-- Halved drag: $F_\text{v} = mg$ before, $a = g/2$ after; right.
-- Parachute opening: $\Sigma F = mg - F_\text{v} = -911{,}4\,\text{N}$ (positive down), magnitude asked; right.
-- L3-04: $a = -17{,}5\,\text{m/s}^2$ with positive down gives $F_\text{v} = m(g + 17{,}5) = 2239\,\text{N}$, $2{,}78\,mg$; at the end $\Sigma F = 0$; right.
-- Car coasting: $a = -(F_\text{v} + F_\text{r})/m = -0{,}525\,\text{m/s}^2$ right.
-- exercises.json: presentation only; paragraph splits change no wording or number; no answer, tolerance or id changed.
-- Hash 310dab2b8cd66f1a at the start and at the end.
+- Delta only: the free-body step text and the drag line of the spec in L1-08 and L3-04; no number or equation changed.
+- Both specs rendered with fbdspec.draw and viewed (labels not typeset): the drag arrow comes from below, its tip on the bottom edge (y = 109); G starts at the centre.
+- The two arrows stand side by side, 18 units apart, not on one line.
+- L1-08 recomputed: G = 588.6 N, net force 911.4 N up, the student's wrong sum 2089 N; drawn lengths 178.5 : 70 = 2.55, forces 2.55.
+- L3-04 recomputed: a = -17.5 m/s², drag 2239 N, G = 804.4 N, ratio 2.78, net force 1435 N up; drawn lengths 195 : 70 = 2.79.
+- Two forces only, no third-law pair; the acceleration (up) and the velocity (down) are beside the body in their own colours.
+- The drag is against the velocity and longer than the weight, which agrees with the upward acceleration.
+- All falling-body diagrams of the set now draw the drag the same way.
+- The rendered diagrams are identical in fi, en and fi-easy.
+- Hash the same at the start and the end.
