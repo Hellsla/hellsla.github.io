@@ -2431,6 +2431,7 @@
       "lukemat": "<strong>Huippujännite $e_0 = {{e0}}\\,\\text{V}$</strong>, tehollinen arvo $U = {{U}}\\,\\text{V}$, jaksonaika $T = {{T}}\\,\\text{s}$<br>Nyt: $\\theta = {{th}}^\\circ$, $\\Phi = {{phi}}\\,\\text{mWb}$, $e = {{e}}\\,\\text{V}$"
     },
     "fy7-8": {
+      "values": {"linja": "siirtolinja"},
       "nakyma": "Näkymä",
       "muuntaja": "muuntaja",
       "linja": "siirtolinja",

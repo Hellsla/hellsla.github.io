@@ -2274,6 +2274,7 @@
       "varoitus": "<strong>The current exceeds the greatest permitted current of the LED, $30\\,\\text{mA}$: a real LED would be damaged.</strong>"
     },
     "fy7-8": {
+      "values": {"linja": "power line"},
       "nakyma": "View",
       "muuntaja": "transformer",
       "linja": "power line",

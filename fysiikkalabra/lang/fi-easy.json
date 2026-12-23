@@ -2274,6 +2274,7 @@
       "akseli_ulos": "$P_\\text{ulos}\\ (\\text{mW})$"
     },
     "fy7-8": {
+      "values": {"linja": "voimajohto"},
       "nakyma": "Näkymä",
       "muuntaja": "muuntaja",
       "linja": "voimajohto",
