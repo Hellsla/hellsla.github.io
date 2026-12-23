@@ -70,18 +70,20 @@ def title():
     for x, y in ((45, 55), (145, 45), (445, 55), (45, 165), (45, 380), (445, 380), (45, 478), (145, 478), (345, 478), (445, 478),
                  (165, 220), (165, 345), (290, 345), (445, 285)):
         dot(f, x, y, 11)
-    f.circle(cx, cy, R, "none", INK, 3)
-    f.circle(cx, cy, 6, INK)
     px, py = cx, cy - R
-    f.line(cx, cy, cx - R * math.cos(math.radians(20)), cy + R * math.sin(math.radians(20)), MUTED, 3, "9 7")
-    f.tex(cx - 90, cy, "r", "middle", INK, 44)
+
+    def orbit():
+        f.circle(cx, cy, R, "none", INK, 3)
+        f.circle(cx, cy, 6, INK)
+        f.line(cx, cy, cx - R * math.cos(math.radians(20)), cy + R * math.sin(math.radians(20)), MUTED, 3, "9 7")
+        f.tex(cx - 90, cy, "r", "middle", INK, 44)
     def v():
         f.arrow(px, py, px + 160, py, VEL, 8, 28)
         f.tex(px + 140, py - 40, r"\overline{v}", "middle", VEL, 46)
     def F():
         f.arrow(px, py, px, py + 115, FORCE, 8, 28)
         f.tex(px + 20, py + 100, r"\overline{F}_\text{m}", "start", FORCE, 46)
-    step(f, "v", v); step(f, "F", F)
+    step(f, "v", v); step(f, "F", lambda: (orbit(), F()))
     charge(f, px, py, True, 22)
     return f.svg()
 

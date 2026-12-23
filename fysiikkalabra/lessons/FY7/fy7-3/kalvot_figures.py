@@ -46,24 +46,16 @@ def _half(f, cx, y, rx, ry, front, w=4):
 
 
 def title():
-    f = Fig("kal-title", 500, "Pystysuora virtajohdin levyn läpi: virta ylöspäin ja sitä kiertävät magneettikentän kenttäviivat.", size=46)
-    cx, ell = 270, [(190, 120, 34), (340, 170, 46)]
-    f.path("M40,300 L560,300 L500,390 L40,390 Z" if False else "M75,300 L525,300 L475,390 L25,390 Z", SAND_LIGHT, SAND, 3)
-    def back():
-        for y, rx, ry in ell: _half(f, cx, y, rx, ry, False)
-    step(f, "B", back)
+    f = Fig("kal-title", 500, "Pystysuora virtajohdin levyn läpi, virta ylöspäin, ja kysymysmerkki: millainen magneettikenttä johdinta ympäröi?", size=46)
+    cx = 270
+    f.path("M75,300 L525,300 L475,390 L25,390 Z", SAND_LIGHT, SAND, 3)
     f.rect(cx - 9, 40, 18, 430, COPPER, INK, 3, 4)
     def I():
         f.arrow(cx + 40, 130, cx + 40, 40, CURRENT, 8, 28)
         f.tex(cx + 66, 74, "I", "start", CURRENT, 52)
-    def B():
-        for y, rx, ry in ell:
-            _half(f, cx, y, rx, ry, True, 5)
-            head(f, cx - 30, y + ry, 0, FIELD, 28)     # front half rightwards: counter-clockwise seen from above
-        f.tex(cx + 184, 300, r"\overline{B}", "start", FIELD, 52)
-    step(f, "I", I); step(f, "B", B)
+    step(f, "I", I)
+    f.tex(cx + 120, 230, r"\text{?}", "middle", FIELD, 120, 120)
     return crop(f.svg(), 20, 15, 560, 465)
-
 
 def dot_cross():
     f = Fig("kal-dotcross", 400, "Kaksi johdinta päästä katsottuna. Vasemmalla virta kohti katsojaa (piste) ja kenttä kiertää vastapäivään; "
@@ -102,11 +94,10 @@ def _wire_p(solved):
     if solved: label += " Pisteessä P magneettikenttä osoittaa paperiin sisään; kenttäviiva kiertää johdinta."
     f = Fig("kal-wirep" + ("v" if solved else ""), 440, label, size=36)
     cx, y, r = 190, 230, 230
-    if solved: _half(f, cx, y, r, 62, False)
+    if solved: step(f, "dir", lambda: _half(f, cx, y, r, 62, False))
     f.rect(cx - 9, 30, 18, 390, COPPER, INK, 3, 4)
     if solved:
-        _half(f, cx, y, r, 62, True, 5)
-        head(f, cx - 40, y + 62, 0, FIELD, 28)
+        step(f, "dir", lambda: (_half(f, cx, y, r, 62, True, 5), head(f, cx - 40, y + 62, 0, FIELD, 28)))
     f.arrow(cx - 42, 150, cx - 42, 45, CURRENT, 8, 28)
     f.tex(cx - 60, 88, r"I = 18\,\text{A}", "end", CURRENT, 36, 190)
     f.line(cx + 9, y, cx + r - 24, y, INK, 3, "9 7")
@@ -115,11 +106,9 @@ def _wire_p(solved):
     else:
         f.tex(cx + 122, y + 28, r"r = 4{,}0\,\text{cm}", "middle", INK, 36, 210)
     px = cx + r
+    f.circle(px, y, 11, INK)
     if solved:
-        cross_in(f, px, y, 22, FIELD)
-        f.tex(px + 4, y - 62, r"\overline{B}", "middle", FIELD, 44)
-    else:
-        f.circle(px, y, 11, INK)
+        step(f, "dir", lambda: (cross_in(f, px, y, 22, FIELD), f.tex(px + 4, y - 62, r"\overline{B}", "middle", FIELD, 44)))
     f.tex(px + 30, y + 40, r"P", "start", INK, 40)
     return crop(f.svg(), -70, 15, 570, 415)
 

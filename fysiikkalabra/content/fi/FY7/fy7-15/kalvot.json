@@ -173,7 +173,7 @@
     },
     {
      "p": "**Valoa tulee taas läpi.** Miksi?"
-    },
+    , "f": "a"},
     {
      "p": "$\\text{P}_2$:n jälkeen valo on polarisoitunut $45^\\circ$:n kulmaan."
     },

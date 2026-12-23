@@ -6,16 +6,16 @@
      "keys": ["Magnetic force $F = IlB\\sin\\alpha$", "Direction from the **right-hand rule**", "Electric motor and loudspeaker"],
      "notes": "Reveal the arrows one at a time: field, current, force. Before the force, ask what happens to the wire."},
 
-    {"type": "kokeile", "id": "vaaka", "title": "Adjust the current $I$. What happens to the balance reading?", "poster": "fy7-4/swing",
-     "notes": "The magnet is on the balance and the wire is between the poles. Ask before adjusting the current: does the reading change, although the wire does not touch the magnet? Adjust the current in both directions."},
-
     {"type": "ennusta", "id": "ennuste", "title": "The current is switched on. Which way is the wire pushed?",
      "left": [
        {"p": "The wire is seen end on. The current in it flows out of the page.", "f": false},
        {"options": [{"fig": "kalvo/opt-left"}, {"fig": "kalvo/opt-right"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-down"}], "f": false},
        {"p": "**C:** upwards. The force is perpendicular to both the current and the field, not along the field lines."}
      ],
-     "notes": "Everyone chooses and justifies before the reveal. Return to the reasons after the right-hand rule."},
+     "notes": "Everyone chooses and gives a reason before the reveal. Check the direction with the simulation on the next slide and come back to the reason after the right-hand rule."},
+
+    {"type": "kokeile", "id": "vaaka", "title": "Adjust the current $I$. What happens to the balance reading?", "poster": "fy7-4/swing",
+     "notes": "The magnet is on the balance and the wire is between the poles. Ask before adjusting the current: does the reading change, although the wire does not touch the magnet? Adjust the current in both directions."},
 
     {"type": "muistiinpano", "id": "voima", "pen": true, "title": "A magnetic field pushes a current-carrying wire", "cols": "c46",
      "left": [

@@ -31,8 +31,8 @@
     {"type": "tilanne", "id": "newton", "title": "Does a prism colour light?", "cols": "c64",
      "left": [{"fig": "kalvo/newton", "f": false}],
      "right": [
-       {"p": "One colour is sent into a second prism."},
-       {"p": "It is refracted but **not split** into new colours."},
+       {"p": "One colour is sent into a second prism.", "f": false},
+       {"p": "It is refracted but **not split** into new colours.", "f": "a"},
        {"p": "The colours are already present in white light. A prism only **separates** them."}
      ],
      "notes": "Isaac Newton's experiment from the 1660s. Ask before the reveal: what comes out of the second prism? The colour difference in the picture is exaggerated."},
@@ -141,7 +141,7 @@
     {"type": "pohdi", "id": "sivukaari", "title": "Why is the secondary bow fainter?", "cols": "c46",
      "left": [
        {"p": "Outside the primary bow a second bow is sometimes seen. In it light is reflected **twice** inside the droplet.", "f": false},
-       {"p": "At each reflection some light escapes, so the light reaching the eye gets weaker."},
+       {"p": "At each reflection some light escapes, so the light reaching the eye gets weaker.", "f": "a"},
        {"p": "In the secondary bow the colours are in reverse order: red is on the inner edge."}
      ],
      "right": [{"fig": "kalvo/secondary", "f": false}],

@@ -16,5 +16,6 @@
  "Vektorikuvio mittakaavassa: Maan kentän vaakakomponentti B_h pohjoiseen, magneetin kenttä B_m itään ja niiden summa B, jonka kulma pohjoisesta on 30 astetta.": "Vector diagram to scale: the horizontal component B_h of the Earth's field to the north, the field B_m of the magnet to the east and their sum B, which is at an angle of 30 degrees from north.",
  "Sivulta nähtynä: Maan magneettikenttä B = 52 mikroteslaa osoittaa pohjoiseen ja 74 astetta vaakatason alapuolelle.": "Seen from the side: the Earth's magnetic field B = 52 microtesla points north and 74 degrees below the horizontal.",
  "Sivulta nähtynä: kenttä B jaettuna vaakakomponenttiin B_h pohjoiseen ja pystykomponenttiin B_v alas; inklinaatio I on B:n ja vaakatason välinen kulma.": "Seen from the side: the field B resolved into the horizontal component B_h to the north and the vertical component B_v downwards; the inclination I is the angle between B and the horizontal.",
- "Ylhäältä nähty kompassi Lapissa: neulan pohjoispää osoittaa noin 15 astetta maantieteellisestä pohjoisesta itään.": "A compass in Lapland seen from above: the north end of the needle points about 15 degrees east of geographic north."
+ "Ylhäältä nähty kompassi Lapissa: neulan pohjoispää osoittaa noin 15 astetta maantieteellisestä pohjoisesta itään.": "A compass in Lapland seen from above: the north end of the needle points about 15 degrees east of geographic north.",
+  "Sauvamagneetti ja kompassi sen kummassakin päässä.": "A bar magnet and a compass at each of its ends."
 }

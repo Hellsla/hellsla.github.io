@@ -31,8 +31,8 @@
     {"type": "tilanne", "id": "newton", "title": "Värjääkö prisma valon?", "cols": "c64",
      "left": [{"fig": "kalvo/newton", "f": false}],
      "right": [
-       {"p": "Yksi väri ohjataan toiseen prismaan."},
-       {"p": "Se taittuu, mutta **ei hajoa** uusiksi väreiksi."},
+       {"p": "Yksi väri ohjataan toiseen prismaan.", "f": false},
+       {"p": "Se taittuu, mutta **ei hajoa** uusiksi väreiksi.", "f": "a"},
        {"p": "Värit ovat valmiina valkoisessa valossa. Prisma vain **erottaa** ne."}
      ],
      "notes": "Isaac Newtonin koe 1660-luvulta. Kysy ennen paljastusta: mitä toisesta prismasta tulee ulos? Kuvassa värien ero on liioiteltu."},
@@ -141,7 +141,7 @@
     {"type": "pohdi", "id": "sivukaari", "title": "Miksi sivukaari on himmeämpi?", "cols": "c46",
      "left": [
        {"p": "Pääkaaren ulkopuolella näkyy joskus toinen kaari. Siinä valo heijastuu pisarassa **kahdesti**.", "f": false},
-       {"p": "Jokaisessa heijastuksessa osa valosta pääsee ulos, joten silmään tuleva valo heikkenee."},
+       {"p": "Jokaisessa heijastuksessa osa valosta pääsee ulos, joten silmään tuleva valo heikkenee.", "f": "a"},
        {"p": "Sivukaaressa värit ovat päinvastaisessa järjestyksessä: punainen on sisäreunalla."}
      ],
      "right": [{"fig": "kalvo/secondary", "f": false}],

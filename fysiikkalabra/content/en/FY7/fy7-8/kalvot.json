@@ -134,7 +134,7 @@
      "left": [
        {"p": "$P = 200\\,\\text{MW}$, $U = 400\\,\\text{kV}$, $R = 6.0\\,\\Omega$. A student calculated: $U^2 : R \\approx {n:virhe-wrong:2}\\,\\text{MW}$.", "f": false},
        {"p": "The power loss cannot be greater than the transmitted power."},
-       {"p": "$U$ is not the voltage across the line. The voltage drop in the line is only $RI = {n:d_RI:2}\\,\\text{kV}$."},
+       {"p": "$U$ is not the voltage across the line. The voltage drop in the line is only $RI = {n:d_RI:2}\\,\\text{kV}$.", "f": "d"},
        {"math": "P_\\text{h} = RI^2 = {n:virhe-right:2}\\,\\text{MW}", "main": true}
      ],
      "right": [{"fig": "kalvo/drop", "f": false}],

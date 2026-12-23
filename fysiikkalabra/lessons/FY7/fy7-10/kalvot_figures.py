@@ -23,7 +23,7 @@ def _water(f, fid, x, y, w, h):
 
 def title():
     a1, a2 = 50, refr(50, 1.00, 1.33)
-    f = Fig("kal710-title", 573, "Valonsäde tulee ilmasta vedenpintaan: osa heijastuu ja osa taittuu kohti normaalia.", width=560, size=38)
+    f = Fig("kal710-title", 573, "Valonsäde tulee ilmasta vedenpintaan. Mihin valo menee?", width=560, size=38)
     cx, cy, L = 280, 270, 260
     _water(f, "kal710-t-w", 0, cy, 560, 303)
     f.line(0, cy, 560, cy, INK, 3)
@@ -32,16 +32,7 @@ def title():
     arc(f, cx, cy, 80, -a1, 0, w=3)
     f.tex(cx - 122 * S(25), cy - 122 * C(25), r"\alpha_1", "middle", size=42)
 
-    def refl():
-        ray(f, cx, cy, cx + L * S(a1), cy - L * C(a1), w=4, head=20)
-        arc(f, cx, cy, 80, 0, a1, w=3)
-        f.tex(cx + 122 * S(25), cy - 122 * C(25), r"\beta", "middle", size=42)
-
-    def refrac():
-        ray(f, cx, cy, cx + 250 * S(a2), cy + 250 * C(a2), w=5.5, head=22)
-        arc(f, cx, cy, 100, 180 - a2, 180, w=3)
-        f.tex(cx + 142 * S(a2 / 2), cy + 142 * C(a2 / 2), r"\alpha_2", "middle", size=42)
-    step(f, "r", refl); step(f, "t", refrac)
+    f.tex(cx + 100 * S(a2), cy + 100 * C(a2) + 20, r"\text{?}", "middle", INK, 90, 90)
     return f.svg()
 
 

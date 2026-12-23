@@ -34,7 +34,7 @@
        {"p": "A magnet's field aligns the domains: the iron becomes **magnetised**."},
        {"p": "Aluminium, copper and wood do not stick to a magnet."}
      ],
-     "right": [{"fig": "fy7-1/domains", "crop": "0 8 596 316"}],
+     "right": [{"fig": "fy7-1/domains", "crop": "0 8 596 316", "f": false}],
      "notes": "Soft iron loses almost all its magnetisation; hard steel and neodymium alloy are made into permanent magnets. In iron, ferromagnetism disappears at about $770\\,^\\circ\\text{C}$."},
 
     {"type": "muistiinpano", "id": "kentta", "title": "Magnetic field and field lines", "cols": "c46", "pen": true,
@@ -44,7 +44,7 @@
        {"p": "The lines are **closed loops**, and they never cross."},
        {"p": "Dense lines: **strong** field."}
      ],
-     "right": [{"fig": "kalvo/field", "crop": "8 8 584 364"}]},
+     "right": [{"fig": "kalvo/field", "crop": "8 8 584 364", "f": false}]},
 
     {"type": "tilanne", "id": "viila", "title": "Why does iron move to a magnet?",
      "left": [{"img": "pics/fy7/horseshoe-magnet-filings.webp", "alt": "Iron filings clinging to and around the poles of a horseshoe magnet.", "f": false}],
@@ -58,7 +58,7 @@
        {"p": "In geomagnetism the same place is called the **magnetic north pole**."},
        {"p": "In Finland the field dips steeply into the ground: the **inclination** is about $73^\\circ\\text{–}79^\\circ$."}
      ],
-     "right": [{"fig": "kalvo/earth", "crop": "40 0 520 376"}],
+     "right": [{"fig": "kalvo/earth", "crop": "40 0 520 376", "f": false}],
      "notes": "The field arises from motions of molten iron in the Earth's outer core and the electric currents associated with them."},
 
     {"type": "muistiinpano", "id": "vuontiheys", "title": "Magnetic flux density", "cols": "c46", "pen": true,

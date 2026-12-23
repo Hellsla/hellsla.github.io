@@ -6,16 +6,16 @@
      "keys": ["Magneettinen voima $F = IlB\\sin\\alpha$", "Suunta **oikean käden säännöllä**", "Sähkömoottori ja kaiutin"],
      "notes": "Paljasta nuolet yksi kerrallaan: kenttä, virta, voima. Kysy ennen voimaa, mitä johtimelle tapahtuu."},
 
-    {"type": "kokeile", "id": "vaaka", "title": "Säädä virtaa $I$. Mitä vaa'an lukemalle tapahtuu?", "poster": "fy7-4/swing",
-     "notes": "Magneetti on vaa'an päällä ja johdin napojen välissä. Kysy ennen kuin säädät virtaa: muuttuuko lukema, vaikka johdin ei kosketa magneettia? Säädä virtaa kumpaankin suuntaan."},
-
     {"type": "ennusta", "id": "ennuste", "title": "Virta kytketään. Mihin voima työntää johdinta?",
      "left": [
        {"p": "Johdin nähdään päästä päin. Virta kulkee siinä paperista ulos.", "f": false},
        {"options": [{"fig": "kalvo/opt-left"}, {"fig": "kalvo/opt-right"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-down"}], "f": false},
        {"p": "**C:** ylöspäin. Voima on kohtisuorassa sekä virtaa että kenttää vastaan, ei kenttäviivojen suuntaan."}
      ],
-     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Palatkaa perusteluun oikean käden säännön jälkeen."},
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Tarkistakaa suunta seuraavan kalvon simulaatiossa ja palatkaa perusteluun oikean käden säännön jälkeen."},
+
+    {"type": "kokeile", "id": "vaaka", "title": "Säädä virtaa $I$. Mitä vaa'an lukemalle tapahtuu?", "poster": "fy7-4/swing",
+     "notes": "Magneetti on vaa'an päällä ja johdin napojen välissä. Kysy ennen kuin säädät virtaa: muuttuuko lukema, vaikka johdin ei kosketa magneettia? Säädä virtaa kumpaankin suuntaan."},
 
     {"type": "muistiinpano", "id": "voima", "pen": true, "title": "Magneettikenttä työntää virtajohdinta", "cols": "c46",
      "left": [

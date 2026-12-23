@@ -11,5 +11,6 @@
  "Magneetti, 25 grammaa, putoaa 1,20 metrin pituisen kupariputken läpi 8,0 sekunnissa.": "A magnet, 25 grams, falls through a copper pipe 1.20 metres long in 8.0 seconds.",
  "Magneetin N-napa työnnetään vastuksella suljettuun käämiin, jossa on 400 kierrosta.": "The N pole of a magnet is pushed into a coil of 400 turns closed through a resistor.",
  "kierrosta": "turns",
- "Käämin magneetin puoleiseen päähän syntyy N-napa, ja käämi hylkii lähestyvää magneettia.": "An N pole forms at the end of the coil facing the magnet, and the coil repels the approaching magnet."
+ "Käämin magneetin puoleiseen päähän syntyy N-napa, ja käämi hylkii lähestyvää magneettia.": "An N pole forms at the end of the coil facing the magnet, and the coil repels the approaching magnet.",
+  "Magneetin N-napa lähestyy kuparirengasta nopeudella v.": "The north pole of a magnet approaches a copper ring with velocity v."
 }

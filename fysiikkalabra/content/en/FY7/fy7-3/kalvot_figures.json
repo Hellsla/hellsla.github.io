@@ -14,5 +14,6 @@
  "Pitkä käämi leikattuna: ylhäällä virta kohti katsojaa, alhaalla poispäin. Sisällä kenttä osoittaa oikealle, ulkona viivat kiertävät oikeasta päästä (N) vasempaan (S) eivätkä leikkaa toisiaan.": "A long coil in section: at the top the current is towards the viewer, at the bottom away. Inside, the field points to the right; outside, the lines curve from the right end (N) to the left (S) and do not cross.",
  " kohti sinua, ": " towards you, ",
  "Käämi sivulta: 600 kierrosta, pituus 15,0 senttimetriä ja virta 2,50 ampeeria.": "A coil from the side: 600 turns, length 15.0 centimetres and current 2.50 amperes.",
- "Käämi sivulta: 600 kierrosta, pituus 15,0 senttimetriä ja virta 2,50 ampeeria. Käämin sisällä magneettikenttä on akselin suuntainen ja osoittaa oikealle.": "A coil from the side: 600 turns, length 15.0 centimetres and current 2.50 amperes. Inside the coil the magnetic field is along the axis and points to the right."
+ "Käämi sivulta: 600 kierrosta, pituus 15,0 senttimetriä ja virta 2,50 ampeeria. Käämin sisällä magneettikenttä on akselin suuntainen ja osoittaa oikealle.": "A coil from the side: 600 turns, length 15.0 centimetres and current 2.50 amperes. Inside the coil the magnetic field is along the axis and points to the right.",
+  "Pystysuora virtajohdin levyn läpi, virta ylöspäin, ja kysymysmerkki: millainen magneettikenttä johdinta ympäröi?": "A vertical current-carrying wire through a board, current upwards, and a question mark: what kind of magnetic field surrounds the wire?"
 }

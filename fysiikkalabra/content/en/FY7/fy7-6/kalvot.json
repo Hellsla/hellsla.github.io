@@ -4,8 +4,8 @@
   "calc": {"coil_e": "400*0.60e-3/0.030"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 6", "fig": "kalvo/title",
-     "keys": ["**Lenz's law**: the induced current opposes the change", "**Eddy currents** in a piece of metal", "Braking power $P = Fv$"],
-     "notes": "Reveal the arrows one at a time: velocity, field of the induced current, force. Each time ask for the direction first."},
+     "keys": ["**Lenz's law**: the induced current opposes the change", "**Eddy currents** in a piece of metal", "Energy and power $P = Fv$"],
+     "notes": "Reveal the velocity. Ask: what happens in the ring as the magnet approaches? Do not give the answer yet."},
 
     {"type": "ennusta", "id": "ennuste", "title": "Which gets through the copper tube first?", "box": "Predict",
      "left": [
@@ -142,10 +142,10 @@
     {"type": "pohdi", "id": "sydan", "title": "Why is a transformer core made of thin plates?",
      "left": [
        {"p": "In the iron core of a transformer the magnetic field varies continuously.", "f": false},
-       {"p": "In a solid core **large eddy currents** would circulate and heat it."},
-       {"p": "In insulated laminations the currents stay **small**, so less energy is wasted."}
+       {"p": "In a solid core **large eddy currents** would circulate and heat it.", "f": "a"},
+       {"p": "In insulated laminations the currents stay **small**, so less energy is wasted.", "f": "b"}
      ],
-     "right": [{"fig": "fy7-6/core", "crop": "34 2 548 336", "f": false}],
+     "right": [{"fig": "kalvo/core", "crop": "34 2 548 336", "f": false}],
      "notes": "The current direction in the figure is at a moment when the field into the page is increasing."}
   ]
 }

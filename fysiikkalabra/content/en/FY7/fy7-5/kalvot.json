@@ -46,10 +46,10 @@
      ],
      "right": [{"fig": "kalvo/flux", "f": false}]},
 
-    {"type": "pohdi", "id": "kaanna", "title": "The field stays constant. Is a voltage induced when the coil is turned?", "cols": "c64",
+    {"type": "pohdi", "id": "kaanna", "title": "The field stays constant. Why does turning the coil produce a voltage?", "cols": "c64",
      "left": [
        {"p": "A coil is in a strong, unchanging field. It is turned gradually so that its plane becomes parallel to the field.", "f": false},
-       {"p": "**Yes.** The **flux** through the coil **changes**, although the field does not."},
+       {"p": "The **flux through the coil changes** from $BA$ to zero, although the field does not change."},
        {"p": "A coil at rest in the same field would get no voltage."}
      ],
      "right": [{"fig": "kalvo/turn", "f": false}]},
@@ -65,10 +65,10 @@
      "right": [{"fig": "kalvo/law", "f": false}],
      "notes": "If the flux changes steadily, the voltage is constant and written $e$. The direction is discussed in the chapter Lenz's law and eddy currents."},
 
-    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "The voltage depends on the slope of the flux graph", "cols": "c46",
+    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "The voltage depends on how steep the flux graph is", "cols": "c46",
      "left": [
        {"p": "A coil ($N = 10$) passes through a region of field.", "f": false},
-       {"p": "$\\Delta\\Phi : \\Delta t$ is the **slope** of the graph $(t, \\Phi)$.", "f": "e"},
+       {"p": "$\\Delta\\Phi : \\Delta t$ is the **slope** of the graph $(t, \\Phi)$, and $e = -N \\cdot \\text{slope}$.", "f": "e"},
        {"p": "Flux grows: the voltage is constant."},
        {"p": "Flux greatest but constant: the voltage is **zero**."},
        {"p": "Flux decreases: an equal voltage of opposite sign."}
@@ -99,7 +99,7 @@
        {"math": "|e| = \\frac{80 \\cdot 0.30\\,\\text{T} \\cdot (0.060\\,\\text{m})^2}{0.30\\,\\text{s}} \\approx {n:e1e:2}\\,\\text{V}"},
        {"answer": "a) ${n:e1dPhi:2}\\,\\text{mWb}$, b) ${n:e1e:2}\\,\\text{V}$"}
      ],
-     "right": [{"fig": "kalvo/ex1s", "f": false}],
+     "right": [{"fig": "kalvo/ex1", "f": false}],
      "notes": "Reasonableness: one turn would give $1.08\\,\\text{mWb} : 0.30\\,\\text{s} = 3.6\\,\\text{mV}$, and $80$ turns give $80$ times that voltage. Two significant figures, as in the given values."},
 
     {"type": "muistiinpano", "id": "tanko", "pen": true, "title": "A moving conductor: $e = vBl$", "cols": "c46",

@@ -244,7 +244,6 @@ def _ex1(solved):
 
 
 def ex1(): return _ex1(False)
-def ex1s(): return _ex1(True)
 
 
 def _rails(f, ytop, ybot, rx):
@@ -266,7 +265,6 @@ def rod():
     f.tex(130, 70, r"\overline{B}", "middle", FIELD, 48)
     _rails(f, ytop, ybot, rx)
     f.arrow(rx - 30, 50, rx + 120, 50, VEL, 8, 28); f.tex(rx + 140, 50, r"\overline{v}", "start", VEL, 48)
-    f.tex(rx + 30, 92, "+", "start", INK, 52); f.tex(rx + 30, 482, "-", "start", INK, 52)
     def E():
         f.arrow(262, 180, 262, 390, EFIELD, 6, 24); f.tex(244, 285, r"\overline{E}", "end", EFIELD, 46)
     def Fm():
@@ -274,7 +272,9 @@ def rod():
     def Fs():
         f.arrow(rx, 265, rx, 178, FORCE, 9, 30); f.tex(rx + 28, 206, r"\overline{F}_\text{s}", "start", FORCE, 46)
     step(f, "Fm", Fm)
-    step(f, "Es", lambda: (E(), Fs()))
+    def signs():
+        f.tex(rx + 30, 92, "+", "start", INK, 52); f.tex(rx + 30, 482, "-", "start", INK, 52)
+    step(f, "Es", lambda: (E(), Fs(), signs()))
     f.circle(rx, 285, 20, WHITE, INK, 3); f.line(rx - 10, 285, rx + 10, 285, INK, 4)
     f.line(540, ytop, 540, ybot, INK, 3); f.line(528, ytop, 552, ytop, INK, 3); f.line(528, ybot, 552, ybot, INK, 3)
     f.tex(562, 285, "l", "start", INK, 48)
@@ -346,5 +346,5 @@ def dynamo():
 
 
 FIGURES = {"title": title, "wholly": wholly, "opt-same": opt_same, "opt-zero": opt_zero, "opt-rev": opt_rev, "opt-max": opt_max,
-           "faraday": faraday, "ways": ways, "flux": flux, "turn": turn, "law": law, "graph": graph, "ex1": ex1, "ex1s": ex1s,
+           "faraday": faraday, "ways": ways, "flux": flux, "turn": turn, "law": law, "graph": graph, "ex1": ex1, 
            "rod": rod, "ex2": ex2, "ex2s": ex2s, "dynamo": dynamo}

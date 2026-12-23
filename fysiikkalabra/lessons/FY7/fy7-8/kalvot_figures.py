@@ -220,15 +220,20 @@ def circuit():
     return f.svg().replace('viewBox="0 0 600 440"', 'viewBox="30 15 540 400"')
 
 
+def step(f, key, draw):
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
 def drop():
     f = Fig("kal-drop", 440, "Siirtojännite U on johtimien välinen jännite, mutta kummankin johtimen resistanssin yli on vain RI/2, pieni osa siirtojännitteestä.", size=36)
     _circuit(f, 120, 320)
     f.line(160, 140, 160, 300, MUTED, 3, "10 8")
     f.tex(178, 220, r"U = 400\,\text{kV}", "start", INK, 36, 240)
-    f.path("M250,88 V72 H350 V88", "none", HEAT, 4)
-    f.path("M250,352 V368 H350 V352", "none", HEAT, 4)
-    f.tex(300, 42, r"RI/2", "middle", HEAT, 40, 130)
-    f.tex(300, 402, r"RI/2", "middle", HEAT, 40, 130)
+    def halves():
+        f.path("M250,88 V72 H350 V88", "none", HEAT, 4)
+        f.path("M250,352 V368 H350 V352", "none", HEAT, 4)
+        f.tex(300, 42, r"RI/2", "middle", HEAT, 40, 130)
+        f.tex(300, 402, r"RI/2", "middle", HEAT, 40, 130)
+    step(f, "d", halves)
     return f.svg().replace('viewBox="0 0 600 440"', 'viewBox="30 10 540 430"')
 
 

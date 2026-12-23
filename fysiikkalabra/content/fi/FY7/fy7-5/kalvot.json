@@ -46,10 +46,10 @@
      ],
      "right": [{"fig": "kalvo/flux", "f": false}]},
 
-    {"type": "pohdi", "id": "kaanna", "title": "Kenttä pysyy vakiona. Syntyykö jännite, kun käämiä käännetään?", "cols": "c64",
+    {"type": "pohdi", "id": "kaanna", "title": "Kenttä pysyy vakiona. Miksi käämin kääntäminen synnyttää jännitteen?", "cols": "c64",
      "left": [
        {"p": "Käämi on voimakkaassa, muuttumattomassa kentässä. Se käännetään vähitellen niin, että sen taso on kentän suuntainen.", "f": false},
-       {"p": "**Kyllä.** Käämin läpi kulkeva **vuo muuttuu**, vaikka kenttä ei muutu."},
+       {"p": "Käämin läpi kulkeva **vuo muuttuu** arvosta $BA$ nollaan, vaikka kenttä ei muutu."},
        {"p": "Paikallaan oleva käämi samassa kentässä ei saisi jännitettä."}
      ],
      "right": [{"fig": "kalvo/turn", "f": false}]},
@@ -65,10 +65,10 @@
      "right": [{"fig": "kalvo/law", "f": false}],
      "notes": "Jos vuo muuttuu tasaisesti, jännite on vakio ja merkitään $e$. Suuntaa käsitellään luvussa Lenzin laki ja pyörrevirrat."},
 
-    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "Jännite on vuon kuvaajan kulmakerroin", "cols": "c46",
+    {"type": "teoria", "id": "kuvaaja", "pen": false, "title": "Jännite riippuu vuon kuvaajan jyrkkyydestä", "cols": "c46",
      "left": [
        {"p": "Käämi ($N = 10$) kulkee kenttäalueen läpi.", "f": false},
-       {"p": "$\\Delta\\Phi : \\Delta t$ on kuvaajan $(t, \\Phi)$ **kulmakerroin**.", "f": "e"},
+       {"p": "$\\Delta\\Phi : \\Delta t$ on kuvaajan $(t, \\Phi)$ **kulmakerroin**, ja $e = -N \\cdot \\text{kulmakerroin}$.", "f": "e"},
        {"p": "Vuo kasvaa: jännite on vakio."},
        {"p": "Vuo suurimmillaan mutta vakio: jännite **nolla**."},
        {"p": "Vuo pienenee: yhtä suuri, vastakkaismerkkinen jännite."}
@@ -99,7 +99,7 @@
        {"math": "|e| = \\frac{80 \\cdot 0{,}30\\,\\text{T} \\cdot (0{,}060\\,\\text{m})^2}{0{,}30\\,\\text{s}} \\approx {n:e1e:2}\\,\\text{V}"},
        {"answer": "a) ${n:e1dPhi:2}\\,\\text{mWb}$, b) ${n:e1e:2}\\,\\text{V}$"}
      ],
-     "right": [{"fig": "kalvo/ex1s", "f": false}],
+     "right": [{"fig": "kalvo/ex1", "f": false}],
      "notes": "Järkevyys: yksi kierros antaisi $1{,}08\\,\\text{mWb} : 0{,}30\\,\\text{s} = 3{,}6\\,\\text{mV}$, ja $80$ kierrosta antaa $80$-kertaisen jännitteen. Kaksi merkitsevää numeroa kuten lähtöarvoissa."},
 
     {"type": "muistiinpano", "id": "tanko", "pen": true, "title": "Liikkuva johdin: $e = vBl$", "cols": "c46",

@@ -4,7 +4,7 @@
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 3", "fig": "kalvo/title",
      "keys": ["The **right-hand rule** gives the direction", "Field of a straight **wire**", "**Coil** and electromagnet"],
-     "notes": "Reveal the current first, then the field lines. Before the second click ask: what shape are the field lines?"},
+     "notes": "Reveal the current. Ask: what does the field around the wire look like? The answer comes on slide 3."},
 
     {"type": "ennusta", "id": "ennuste", "title": "Current flows towards you. How do the compasses turn?", "box": "Predict",
      "left": [
@@ -77,7 +77,7 @@
        {"math": "B = \\frac{\\mu_0 I}{2\\pi r}", "main": true},
        {"math": "B = \\frac{4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\cdot 18\\,\\text{A}}{2\\pi \\cdot 0.040\\,\\text{m}} = {n:wire_B:2}\\,\\mu\\text{T}"},
        {"h": "b) Right-hand rule"},
-       {"p": "Thumb up: to the right of the wire the fingers point **into the page**."},
+       {"p": "Thumb up: to the right of the wire the fingers point **into the page**.", "f": "dir"},
        {"answer": "$B = {n:wire_B:2}\\,\\mu\\text{T}$, into the page."}
      ],
      "right": [{"fig": "kalvo/wire-p-v", "f": false}],
@@ -130,7 +130,7 @@
     {"type": "kokeile", "id": "venytys", "title": "$I = 2.0\\,\\text{A}$, $N = 200$: length $20 \\to 40\\,\\text{cm}$. What happens to the field?", "poster": "fy7-3/coil-dims",
      "notes": "Set the current to $2.0\\,\\text{A}$ and $200$ turns. Ask for a prediction, then change the length $20\\,\\text{cm}$ → $40\\,\\text{cm}$. Finally move the sensor to the end of the coil."},
 
-    {"type": "tilanne", "id": "sahkomagneetti", "title": "A crane's electromagnet: how does the scrap drop?", "cols": "c64",
+    {"type": "tilanne", "id": "sahkomagneetti", "title": "Crane electromagnet: why does the scrap come off when the current is switched off?", "cols": "c64",
      "left": [{"fig": "fy7-3/electromagnet", "crop": "20 6 560 330", "f": false}],
      "right": [
        {"p": "An **electromagnet** is a coil with an iron core. The iron makes the field many times stronger."},

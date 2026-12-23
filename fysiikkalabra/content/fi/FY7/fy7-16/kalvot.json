@@ -132,8 +132,8 @@
        {"h": "a) Samanlainen kuitu koko matkalla"},
        {"math": "A = aL = 0{,}22\\,\\tfrac{\\text{dB}}{\\text{km}} \\cdot 65\\,\\text{km} = {n:c2_A:3}\\,\\text{dB}"},
        {"h": "b) Ratkaistaan $P$ määritelmästä"},
-       {"math": "\\lg \\frac{P_0}{P} = \\frac{A}{10\\,\\text{dB}} \\;\\Rightarrow\\; P = P_0 \\cdot 10^{-\\frac{A}{10\\,\\text{dB}}}", "main": true},
-       {"math": "P = 3{,}0\\,\\text{mW} \\cdot 10^{-\\frac{{n:c2_A:3}\\,\\text{dB}}{10\\,\\text{dB}}} = {n:c2_P:3}\\,\\text{mW}"},
+       {"math": "\\lg \\frac{P_0}{P} = \\frac{A}{10\\,\\text{dB}} \\;\\Rightarrow\\; P = P_0 \\cdot 10^{-A/(10\\,\\text{dB})}", "main": true},
+       {"math": "P = 3{,}0\\,\\text{mW} \\cdot 10^{-1{,}43} = {n:c2_P:3}\\,\\text{mW}"},
        {"answer": "a) $A \\approx {n:c2_A:2}\\,\\text{dB}$, b) $P \\approx {n:c2_P:2}\\,\\text{mW}$"}
      ],
      "right": [{"fig": "kalvo/link", "f": false}],

@@ -5,12 +5,12 @@
            "c_u": "1.602e-19*0.350*(0.213/2)/(7.50e4/0.250)/1.661e-27"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 2", "fig": "kalvo/title",
-     "keys": ["**Magnetic force** turns, an electric field accelerates", "**Circular path** in a magnetic field", "**Velocity selector** and mass spectrometer"],
+     "keys": ["**Magnetic force** turns, an electric field accelerates", "The **path of a particle** in a magnetic field", "**Velocity selector** and mass spectrometer"],
      "notes": "Reveal the arrows one at a time: first velocity, then force. Before the force, ask where it points. Hook: how are carbon-14 atoms separated from ordinary carbon atoms?"},
 
     {"type": "ennusta", "id": "ennuste", "title": "What path does a positive particle follow?",
      "left": [
-       {"p": "A particle enters from the left into a magnetic field that points **into the page** ($\\times$).", "f": false},
+       {"p": "A particle enters from the left into a magnetic field that points **into the page** ($\\times$). In C the radius of the path stays the same, in D it keeps growing.", "f": false},
        {"options": [{"fig": "kalvo/opt-straight"}, {"fig": "kalvo/opt-down"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-spiral"}], "f": false},
        {"p": "**C:** the right-hand rule gives an upward force. The force is constant in size and always perpendicular to the velocity, so the path is a circular arc."}
      ],

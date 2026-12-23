@@ -173,7 +173,7 @@
     },
     {
      "p": "**Light gets through again.** Why?"
-    },
+    , "f": "a"},
     {
      "p": "After $\\text{P}_2$ the light is polarised at $45^\\circ$."
     },

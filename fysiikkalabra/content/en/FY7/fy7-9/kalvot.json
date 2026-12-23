@@ -116,16 +116,16 @@
        {"math": "\\lambda_\\text{max} T = b \\;\\Rightarrow\\; T = \\frac{b}{\\lambda_\\text{max}}"},
        {"math": "T = \\frac{2.898 \\cdot 10^{-3}\\,\\text{m} \\cdot \\text{K}}{850 \\cdot 10^{-9}\\,\\text{m}} \\approx {n:star_k:3} \\cdot 10^{3}\\,\\text{K}"},
        {"h": "b) Compare with visible light"},
-       {"p": "$850\\,\\text{nm} > 750\\,\\text{nm}$: the peak is in the **infrared region**."},
+       {"p": "$850\\,\\text{nm} > 750\\,\\text{nm}$: the peak is in the **infrared region**.", "f": "b"},
        {"answer": "$T \\approx {n:star_k:3} \\cdot 10^{3}\\,\\text{K}$, peak in the infrared"}
      ],
-     "right": [{"fig": "kalvo/star-peak", "f": false}],
+     "right": [{"fig": "kalvo/star-peak", "f": "b"}],
      "notes": "Reasonableness: the peak is at a longer wavelength than the Sun's, so the star is cooler than the Sun."},
 
     {"type": "pohdi", "id": "kamera", "title": "Why does a thermal camera see a person in pitch darkness?", "cols": "c46",
      "left": [
        {"p": "The temperature of the skin is about $34\\,{}^\\circ\\text{C}$.", "f": false},
-       {"p": "A person **radiates by themselves**: the peak is at about $9.4\\,\\mu\\text{m}$ in the infrared."},
+       {"p": "A person **radiates by themselves**: the peak is at about $9.4\\,\\mu\\text{m}$ in the infrared.", "f": "a"},
        {"p": "The camera measures wavelengths of about $8\\text{–}14\\,\\mu\\text{m}$ and turns the radiation into an image. No light is needed."}
      ],
      "right": [{"fig": "kalvo/camera", "f": false}],

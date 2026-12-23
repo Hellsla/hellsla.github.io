@@ -16,28 +16,15 @@ def crop(svg, x, y, w, h):
 
 
 def title():
-    f = Fig("kal71-title", 520, "Sauvamagneetin kenttäviivat kulkevat pohjoisnavasta N etelänapaan S, ja kompassit kääntyvät niiden suuntaisiksi.", size=42)
+    f = Fig("kal71-title", 520, "Sauvamagneetti ja kompassi sen kummassakin päässä.", size=42)
     cx, cy, hw, hh = 300, 260, 100, 30
     poles = [(cx + 78, cy, 1), (cx - 78, cy, -1)]
-    inside = lambda x, y: cx - hw <= x <= cx + hw and cy - hh <= y <= cy + hh
-    box = (14, 14, 586, 506)
-    for deg in (20, 45, 72, 105, 140):
-        for sg in (1, -1):
-            a = math.radians(deg) * sg
-            x, y = cx + 78 + 32 * math.cos(a), cy - 32 * math.sin(a)
-            pts = page.trace(poles, x, y, inside, box)
-            page.polyline(f, pts, w=3)
-            if inside(*pts[-1]) or math.hypot(pts[-1][0] - (cx - 78), pts[-1][1] - cy) < 36:
-                page.head_on(f, pts, 0.5, size=17)
-            else:
-                page.head_on(f, pts, 0.6, size=17)
-                mirror = [(2 * cx - px, py) for px, py in reversed(pts)]
-                page.polyline(f, mirror, w=3); page.head_on(f, mirror, 0.4, size=17)
-    page.bar(f, cx - hw, cy - hh, 2 * hw, 2 * hh)
-    for X, Y in ((540, 260), (300, 96), (300, 424), (60, 260)):
+    for X, Y in ((540, 260), (60, 260)):
         bx, by = page.field_at(poles, X, Y)
         page.compass(f, X, Y, math.atan2(-by, bx), 30)
-    return f.svg()
+    page.bar(f, cx - hw, cy - hh, 2 * hw, 2 * hh)
+    return crop(f.svg(), 14, 180, 572, 160)
+
 
 
 def _needle(f, cx, cy, ang, L, w, sw):
