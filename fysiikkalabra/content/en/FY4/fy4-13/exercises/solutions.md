@@ -355,7 +355,7 @@ a alas
 
 The coupling between cars 1 and 2 pulls car 2 forward, and the cars 2 and 3 behind it resist it, so the force of the coupling accelerates all the cars behind it.
 
-By the third law, car 2 pulls car 1 backward with an equally large force.
+The coupling is light, so it pulls car 1 backward with an equally large force.
 **Reading the graph:** The speed grows steadily by about $2.5\,\text{m/s}$ in each five-second interval ($2.46$; $2.57$; $2.45$; $2.54\,\text{m/s}$), so the $(t, v)$ graph is almost a straight line and the acceleration is constant. The slope from the end points is $a = \dfrac{10.02\,\text{m/s} - 0}{20.0\,\text{s} - 0} = 0.50\,\text{m/s}^2$.
 **Free-body diagram:** The force of the locomotive is marked $\overline{F}$.
 
@@ -363,7 +363,7 @@ Car 3 as a rectangle, positive direction in the direction of motion of the train
 
 In each car the weight and the normal force cancel (in the figure the vertical arrows are drawn shortened).
 
-The arrows $\overline{K}_{12}$ are equally long in cars 1 and 2, and the arrows $\overline{K}_{23}$ are equally long in cars 2 and 3 (third law), and $\overline{K}_{12}$ is longer than $\overline{K}_{23}$.
+The arrows $\overline{K}_{12}$ are equally long in cars 1 and 2, and the arrows $\overline{K}_{23}$ are equally long in cars 2 and 3 (the couplings are light), and $\overline{K}_{12}$ is longer than $\overline{K}_{23}$.
 <svg data-fig="fy4-13/vaunut"></svg>
 **Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. Car 3: $K_{23} = m_3 a$. Car 2: $K_{12} - K_{23} = m_2 a$. Adding gives $K_{12} = (m_2 + m_3)\,a$
 **Conversions:** $m_2 + m_3 = 18\,\text{t} + 12\,\text{t} = 30\,\text{t} = 30\,000\,\text{kg}$ and $1\,\text{kN} = 1000\,\text{N}$.

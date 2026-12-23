@@ -236,6 +236,12 @@ a 0
 **Kysytty:** seinän voima köyteen $F_\text{S}$ yksikössä $\text{N}$ hetkellä, jolloin $F_\text{A}$ on suurin
 **Periaate:** Köysi on levossa, joten ensimmäisen lain mukaan siihen vaikuttavien voimien summa on nolla: seinän voima köyteen on yhtä suuri kuin oppilaan voima köyteen. Kolmannen lain mukaan köysi vetää anturia A ja seinää yhtä suurilla voimilla kuin ne köyttä, joten antureiden lukemat ovat yhtä suuret joka hetki.
 **Kuvaajan lukeminen:** Taulukosta luetaan rivi, jolla $F_\text{A}$ on suurin: $t = 1{,}0\,\text{s}$, $F_\text{A} = 4{,}8\,\text{N}$. Samalla rivillä $F_\text{B} = 4{,}8\,\text{N}$. Muilla riveillä lukemat eroavat enintään $0{,}1\,\text{N}$, mikä on mittauksen satunnaisvaihtelua, ei fysikaalista eroa.
+**Voimakuvio:** Köysi pitkänä suorakulmiona, positiivinen suunta seinää kohti. Oppilaan voima $\overline{F}_\text{A}$ köyden vasemmasta päästä vasemmalle ja seinän voima $\overline{F}_\text{S}$ oikeasta päästä oikealle, yhtä pitkinä.
+```voimakuvio
+F_A 4,8 vasen
+F_S 4,8 oikea
+a 0
+```
 **Kaava:** Ensimmäinen laki: $\Sigma F = F_\text{S} - F_\text{A} = 0$, joten $F_\text{S} = F_\text{A}$
 **Muunnokset:** Voimat ovat newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F_\text{S} = F_\text{A} = 4{,}8\,\text{N}$
@@ -279,6 +285,16 @@ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 **Kysytty:** a) milloin kokonaisvoima on nolla; b) kitkavoima $F_\text{k}$ yksikössä $\text{N}$; c) miksi alussa $F > F_\text{k}$
 **Periaate:** Kun kärryn nopeus on vakio, ensimmäisen lain mukaan kokonaisvoima on nolla, joten köyden voima ja kitka ovat yhtä suuret. Jos nopeus muuttuu, kokonaisvoima ei ole nolla. Kolmannen lain mukaan kärry vetää köyttä yhtä suurella voimalla kuin köysi kärryä. Oppilasta ei vedä kärry vaan köysi.
 **Kuvaajan lukeminen:** Nopeus kasvaa hetkestä $t = 0$ alkaen arvosta $0$ arvoon $0{,}69\,\text{m/s}$ ja pysyy sitten hetkistä $t = 4{,}0\,\text{s}$ alkaen lähes samana, noin $0{,}70\,\text{m/s}$. Kokonaisvoima on nolla hetkistä $t = 4{,}0\,\text{s}$ alkaen. Näiden kolmen hetken anturilukemat ovat $3{,}4\,\text{N}$, $3{,}5\,\text{N}$ ja $3{,}3\,\text{N}$.
+**Voimakuvio:** Kärry suorakulmiona, positiivinen suunta liikkeen suuntaan, tilanne tasaisen nopeuden aikana. Köyden voima $\overline{F}_\text{ka}$ eteenpäin ja kitka $\overline{F}_\text{k}$ taaksepäin, yhtä pitkinä. Paino $\overline{G}$ keskipisteestä alas ja pöydän tukivoima $\overline{N}$ alapinnasta ylös kumoavat toisensa.
+```voimakuvio
+pinta 0
+erikseen
+G 10
+N 10
+F_ka 3,4 oikea
+F_k 3,4 vasen kitka
+a 0
+```
 **Kaava:** Köyden voima on lukemien keskiarvo $F_\text{ka} = \dfrac{F_1 + F_2 + F_3}{3}$. Nopeus on vakio, joten ensimmäisen lain mukaan $\Sigma F = F_\text{ka} - F_\text{k} = 0$, joten $F_\text{k} = F_\text{ka} = \dfrac{F_1 + F_2 + F_3}{3}$
 **Muunnokset:** Voimat ovat newtoneina ja nopeus yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** Lukemien summa $F_1 + F_2 + F_3$ on $10{,}2\,\text{N}$, joten

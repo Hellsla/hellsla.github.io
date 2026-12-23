@@ -339,13 +339,13 @@ a alas
 ## fy4-13-L3-04
 **Annettu:** vaunujen massat $m_1 = 24\,\text{t}$, $m_2 = 18\,\text{t}$ ja $m_3 = 12\,\text{t}$; taulukosta nopeus $v = 0$ hetkellä $t = 0$ ja $v = 10{,}02\,\text{m/s}$ hetkellä $t = 20{,}0\,\text{s}$ (esimerkkiaineisto); kytkimen suurin sallittu voima $20\,\text{kN}$; vastusvoimat jätetään huomiotta
 **Kysytty:** a) junan kiihtyvyys $a$; b) vaunujen 1 ja 2 välisen kytkimen voima $K_{12}$ yksikössä $\text{kN}$; c) kytkimen voima, kun vaunut ovat järjestyksessä $12\,\text{t}$, $18\,\text{t}$, $24\,\text{t}$, ja kestääkö kytkin
-**Periaate:** Vaunut ovat kytketyt, joten ne liikkuvat yhdessä samalla kiihtyvyydellä $a$. Kullekin vaunulle kirjoitetaan oma liikeyhtälö. Kytkin vaunujen 1 ja 2 välillä vetää vaunua 2 eteenpäin ja sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten kytkimen voima kiihdyttää kaikkia sen takana olevia vaunuja. Kolmannen lain mukaan vaunu 2 vetää vaunua 1 taaksepäin yhtä suurella voimalla.
+**Periaate:** Vaunut ovat kytketyt, joten ne liikkuvat yhdessä samalla kiihtyvyydellä $a$. Kullekin vaunulle kirjoitetaan oma liikeyhtälö. Kytkin vaunujen 1 ja 2 välillä vetää vaunua 2 eteenpäin ja sen takana olevat vaunut 2 ja 3 vastustavat sitä, joten kytkimen voima kiihdyttää kaikkia sen takana olevia vaunuja. Kytkin on kevyt, joten se vetää vaunua 1 taaksepäin yhtä suurella voimalla.
 **Kuvaajan lukeminen:** Nopeus kasvaa tasaisesti noin $2{,}5\,\text{m/s}$ jokaisella viiden sekunnin välillä ($2{,}46$; $2{,}57$; $2{,}45$; $2{,}54\,\text{m/s}$), joten $(t, v)$-kuvaaja on lähes suora ja kiihtyvyys on vakio. Kulmakerroin päätepisteistä on $a = \dfrac{10{,}02\,\text{m/s} - 0}{20{,}0\,\text{s} - 0} = 0{,}50\,\text{m/s}^2$.
 **Voimakuvio:** Veturin voima on merkitty $\overline{F}$.
 
 Vaunu 3 suorakulmiona, positiivinen suunta junan liikkeen suuntaan: vaakasuunnassa vain kytkimen voima $\overline{K}_{23}$ eteenpäin. Vaunu 2: $\overline{K}_{12}$ eteenpäin ja $\overline{K}_{23}$ taaksepäin. Vaunu 1: veturin voima eteenpäin ja $\overline{K}_{12}$ taaksepäin. Jokaisessa vaunussa paino ja tukivoima kumoavat toisensa (kuvassa pystynuolet on piirretty lyhennettyinä).
 
-Nuolet $\overline{K}_{12}$ ovat yhtä pitkät vaunuissa 1 ja 2, ja $\overline{K}_{23}$ yhtä pitkät vaunuissa 2 ja 3 (kolmas laki), ja $\overline{K}_{12}$ on pidempi kuin $\overline{K}_{23}$.
+Nuolet $\overline{K}_{12}$ ovat yhtä pitkät vaunuissa 1 ja 2, ja $\overline{K}_{23}$ yhtä pitkät vaunuissa 2 ja 3 (kytkimet ovat kevyet), ja $\overline{K}_{12}$ on pidempi kuin $\overline{K}_{23}$.
 <svg data-fig="fy4-13/vaunut"></svg>
 **Kaava:** Newtonin toinen laki kullekin kappaleelle erikseen, $\Sigma F = ma$, positiivinen suunta liikkeen suuntaan. Vaunu 3: $K_{23} = m_3 a$. Vaunu 2: $K_{12} - K_{23} = m_2 a$. Yhteenlaskusta $K_{12} = (m_2 + m_3)\,a$
 **Muunnokset:** $m_2 + m_3 = 18\,\text{t} + 12\,\text{t} = 30\,\text{t} = 30\,000\,\text{kg}$ ja $1\,\text{kN} = 1000\,\text{N}$.

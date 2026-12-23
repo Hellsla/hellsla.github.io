@@ -373,6 +373,13 @@ Matka $80\,\text{m}$ korkeudelta $8{,}00\,\text{m}$ olisi mittausalueen ulkopuol
 **Kysytty:** hissin kiihtyvyyden suuruus $a$ yksikössä $\text{m/s}^2$
 **Periaate:** Ihmiseen vaikuttavat paino alas ja tukivoima ylös, ja niiden summa antaa kiihtyvyyden Newtonin toisen lain mukaan. Hississä paino on levyn lukema vain, kun hissi ei kiihdy, joten kiihtyvyys saadaan lukeman ja painon erotuksesta.
 **Kuvaajan lukeminen:** Alussa ja tasaisessa liikkeessä lukema on noin $589\,\text{N}$, ihmisen paino. Hetkestä $9{,}0\,\text{s}$ alkaen lukema on ruudukkoviivalla $550\,\text{N}$, painoa pienempi, ja pysyy siinä noin hetkeen $12{,}2\,\text{s}$. Silloin kiihtyvyys osoittaa alas: ylöspäin liikkuva hissi hidastaa.
+**Voimakuvio:** Ihminen suorakulmiona, positiivinen suunta ylös. Paino $\overline{G}$ keskipisteestä alas ja levyn tukivoima $\overline{N}$ alapinnasta ylös, painoa lyhyempänä. Kiihtyvyys osoittaa alas.
+```voimakuvio
+pinta 0
+G 588,6
+N 550 työntö
+a alas
+```
 **Kaava:** Newtonin toinen laki $\Sigma F = ma$. Positiivinen suunta ylös: $N - mg = ma$, joten $a = \dfrac{N - mg}{m}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
 **Sijoitus:** $a = \dfrac{550\,\text{N} - 60{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{60{,}0\,\text{kg}} = \dfrac{550\,\text{N} - 588{,}6\,\text{N}}{60{,}0\,\text{kg}} = -0{,}643\,\text{m/s}^2$

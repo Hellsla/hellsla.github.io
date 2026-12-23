@@ -464,6 +464,13 @@ The result is reasonable: the ratio $h : x \approx 0.10$ is almost the same in e
 **Find:** the magnitude of the acceleration $a$ of the lift in $\text{m/s}^2$
 **Principle:** The weight acts on the person downwards and the normal force upwards, and by Newton's second law their sum gives the acceleration. In a lift the reading of the plate equals the weight only when the lift does not accelerate, so the acceleration comes from the difference between the reading and the weight.
 **Reading the graph:** At the start and at a steady speed the reading is about $589\,\text{N}$, the weight of the person. From $9.0\,\text{s}$ on the reading is on the grid line $550\,\text{N}$, smaller than the weight, and stays there until about $12.2\,\text{s}$. Then the acceleration points down: a lift moving up slows down.
+**Free-body diagram:** The person as a rectangle, positive direction up. The weight $\overline{G}$ down from the centre and the normal force $\overline{N}$ of the plate up from the bottom surface, shorter than the weight. The acceleration points down.
+```voimakuvio
+pinta 0
+G 588,6
+N 550 työntö
+a alas
+```
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $a = \dfrac{550\,\text{N} - 60.0\,\text{kg} \cdot 9.81\,\text{m/s}^2}{60.0\,\text{kg}} = \dfrac{550\,\text{N} - 588.6\,\text{N}}{60.0\,\text{kg}} = -0.643\,\text{m/s}^2$

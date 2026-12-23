@@ -133,7 +133,7 @@ new p5((p) => {
       lab('$m_1$', cx + 32, TOP - 21 + fh * 0.36, 'c', fh, WHITE); lab('$m_2$', PXC + PR, hy + hh / 2 + fh * 0.36, 'c', fh, WHITE);
       motion(cx + 32, 112, v, 14, BLUE, '$\\overline{v}$', fh);
       if (t > 0) motion(cx + 32, 84, M.a, 5.8, ORANGE, '$\\overline{a}$', fh);
-      if (t > 0) fallArrows(PXC + PR + 24, hy, hh, v, M.a, fh, 1);
+      if (t > 0) fallArrows(PXC + PR + 24, hy, hh, v, M.a, fh, 1, true);
     } else {
       const PCX = 190, PCY = 66, PR = 28, X1 = PCX - PR, X2 = PCX + PR;
       p.stroke(...INKC); p.strokeWeight(1.5 * U); p.line(0, 372, SW, 372);
@@ -201,13 +201,14 @@ new p5((p) => {
     lab(name, x2 + Math.sign(val) * 6, y + fh * 0.36, val > 0 ? 'l' : 'r', fh, col);
   }
   // vertical thin arrows beside a hanging body: velocity (blue, nearer the body) and acceleration (orange); val > 0 downward
-  function fallArrows(x, y, h, v, a, fh, side) {
+  function fallArrows(x, y, h, v, a, fh, side, vBeside) {      // vBeside: under its tip the label v would meet the floor
     const yc = y + h / 2;
     const arr = (xx, val, scale, col, name) => {
       if (Math.abs(val) < 0.02) return;
       const L = Math.max(10, Math.min(Math.abs(val) * scale, 44)), d = Math.sign(val), y2 = yc + d * L;
       openArrow(xx, yc, xx, y2, col);
       if (col === ORANGE) lab(name, xx + side * 7, (yc + y2) / 2 + fh * 0.36, side > 0 ? 'l' : 'r', fh, col);
+      else if (vBeside) lab(name, xx + side * 5, (yc + y2) / 2 + fh * 0.36, side > 0 ? 'l' : 'r', fh, col);
       else lab(name, xx, d > 0 ? y2 + 6 + fh * 0.8 : y2 - 6, 'c', fh, col);
     };
     arr(x, v, 14, BLUE, '$\\overline{v}$'); arr(x + side * 24, a, 5.8, ORANGE, '$\\overline{a}$');

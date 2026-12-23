@@ -262,6 +262,12 @@ The force of the rope $\overline{F}_\text{RC}$ points from the child towards the
 
 By the third law the rope pulls sensor A and the wall with forces as large as they pull the rope, so the readings of the sensors are equally large at every moment.
 **Reading the graph:** From the table we read the row where $F_\text{A}$ is largest: $t = 1.0\,\text{s}$, $F_\text{A} = 4.8\,\text{N}$. On the same row $F_\text{B} = 4.8\,\text{N}$. On the other rows the readings differ by at most $0.1\,\text{N}$, which is random variation of the measurement, not a physical difference.
+**Force diagram:** The rope as a long rectangle, positive direction towards the wall. The force of the student $\overline{F}_\text{A}$ from the left end of the rope to the left and the force of the wall $\overline{F}_\text{W}$ from the right end to the right, equally long.
+```voimakuvio
+F_A 4,8 vasen
+F_S 4,8 oikea
+a 0
+```
 **Formula:** First law: $\Sigma F = F_\text{W} - F_\text{A} = 0$, so $F_\text{W} = F_\text{A}$
 **Conversions:** The forces are in newtons, so no conversions are needed.
 **Substitution:** $F_\text{W} = F_\text{A} = 4.8\,\text{N}$
@@ -311,6 +317,16 @@ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 
 By the third law the cart pulls the rope with a force as large as the rope pulls the cart. The student is pulled by the rope, not by the cart.
 **Reading the graph:** The velocity increases from $t = 0$ from $0$ to $0.69\,\text{m/s}$ and then, from $t = 4.0\,\text{s}$ on, stays almost the same, about $0.70\,\text{m/s}$. The net force is zero from $t = 4.0\,\text{s}$ on. The sensor readings at these three moments are $3.4\,\text{N}$, $3.5\,\text{N}$ and $3.3\,\text{N}$.
+**Force diagram:** The cart as a rectangle, positive direction along the motion, during the motion at constant velocity. The force of the rope $\overline{F}_\text{av}$ forwards and the friction $\overline{F}_\text{f}$ backwards, equally long. The weight $\overline{G}$ down from the centre and the normal force $\overline{N}$ of the table up from the bottom surface cancel each other.
+```voimakuvio
+pinta 0
+erikseen
+G 10
+N 10
+F_ka 3,4 oikea
+F_k 3,4 vasen kitka
+a 0
+```
 **Formula:** The force of the rope is the mean of the readings, $F_\text{av} = \dfrac{F_1 + F_2 + F_3}{3}$. The velocity is constant, so by the first law $\Sigma F = F_\text{av} - F_\text{f} = 0$, so $F_\text{f} = F_\text{av} = \dfrac{F_1 + F_2 + F_3}{3}$
 **Conversions:** The forces are in newtons and the velocity in $\text{m/s}$, so no conversions are needed.
 **Substitution:** The sum of the readings $F_1 + F_2 + F_3$ is $10.2\,\text{N}$, so
