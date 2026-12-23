@@ -1,0 +1,295 @@
+{
+ "v": 1,
+ "id": "fy2-r-energiayksikot",
+ "kurssi": "FY2",
+ "luvut": [
+  "fy2-2",
+  "fy2-3"
+ ],
+ "taito": "energian-yksikot",
+ "siemen": 20261223,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kwh-mj",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "kWh",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sauna",
+     "alue": {
+      "E": [
+       "5.00",
+       "12.0"
+      ]
+     }
+    },
+    {
+     "id": "varaaja",
+     "alue": {
+      "E": [
+       "3.00",
+       "9.99"
+      ]
+     }
+    },
+    {
+     "id": "sahkoauto",
+     "alue": {
+      "E": [
+       "10.0",
+       "60.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E",
+    "yksikko": "MJ",
+    "sn": [
+     "E"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kwh-mj-jaettu",
+     "kaava": "E / 3.6"
+    },
+    {
+     "id": "kwh-mj-kilojoule",
+     "kaava": "E * 3600"
+    }
+   ]
+  },
+  {
+   "id": "mj-kwh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "MJ",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ruoka",
+     "alue": {
+      "E": [
+       "7.00",
+       "12.0"
+      ]
+     }
+    },
+    {
+     "id": "takka",
+     "alue": {
+      "E": [
+       "30.0",
+       "150"
+      ]
+     }
+    },
+    {
+     "id": "auto",
+     "alue": {
+      "E": [
+       "100",
+       "998"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E",
+    "yksikko": "kWh",
+    "sn": [
+     "E"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "mj-kwh-kerrottu",
+     "kaava": "E * 3.6"
+    },
+    {
+     "id": "mj-kwh-3600",
+     "kaava": "E / 3600"
+    }
+   ]
+  },
+  {
+   "id": "kj-kwh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "kJ",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keitin",
+     "alue": {
+      "E": [
+       "200",
+       "500"
+      ]
+     }
+    },
+    {
+     "id": "paahdin",
+     "alue": {
+      "E": [
+       "100",
+       "250"
+      ]
+     }
+    },
+    {
+     "id": "kuivain",
+     "alue": {
+      "E": [
+       "300",
+       "900"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E",
+    "yksikko": "kWh",
+    "sn": [
+     "E"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kj-kwh-kerrottu",
+     "kaava": "E * 3600"
+    },
+    {
+     "id": "kj-kwh-36",
+     "kaava": "E / 3.6"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kwh-mj",
+   "syote": {
+    "E": "8.50"
+   },
+   "vastaus": "30.6"
+  },
+  {
+   "variantti": "kwh-mj",
+   "syote": {
+    "E": "3.00"
+   },
+   "vastaus": "10.8"
+  },
+  {
+   "variantti": "kwh-mj",
+   "syote": {
+    "E": "60.0"
+   },
+   "vastaus": "216"
+  },
+  {
+   "variantti": "kwh-mj",
+   "syote": {
+    "E": "7.35"
+   },
+   "vastaus": "26.5"
+  },
+  {
+   "variantti": "kwh-mj",
+   "syote": {
+    "E": "12.0"
+   },
+   "vastaus": "43.2"
+  },
+  {
+   "variantti": "mj-kwh",
+   "syote": {
+    "E": "45.0"
+   },
+   "vastaus": "12.5"
+  },
+  {
+   "variantti": "mj-kwh",
+   "syote": {
+    "E": "7.00"
+   },
+   "vastaus": "1.94"
+  },
+  {
+   "variantti": "mj-kwh",
+   "syote": {
+    "E": "998"
+   },
+   "vastaus": "277"
+  },
+  {
+   "variantti": "mj-kwh",
+   "syote": {
+    "E": "30.0"
+   },
+   "vastaus": "8.33"
+  },
+  {
+   "variantti": "mj-kwh",
+   "syote": {
+    "E": "12.0"
+   },
+   "vastaus": "3.33"
+  },
+  {
+   "variantti": "kj-kwh",
+   "syote": {
+    "E": "360"
+   },
+   "vastaus": "0.100"
+  },
+  {
+   "variantti": "kj-kwh",
+   "syote": {
+    "E": "100"
+   },
+   "vastaus": "0.0278"
+  },
+  {
+   "variantti": "kj-kwh",
+   "syote": {
+    "E": "900"
+   },
+   "vastaus": "0.250"
+  },
+  {
+   "variantti": "kj-kwh",
+   "syote": {
+    "E": "500"
+   },
+   "vastaus": "0.139"
+  },
+  {
+   "variantti": "kj-kwh",
+   "syote": {
+    "E": "250"
+   },
+   "vastaus": "0.0694"
+  }
+ ]
+}

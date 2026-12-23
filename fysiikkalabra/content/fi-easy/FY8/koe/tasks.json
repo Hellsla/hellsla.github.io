@@ -296,7 +296,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Nimeää virhelähteen ja päättelee sen suunnan oikein. Väärän suunnan lähde ansaitsee enintään 1 p. Pisteet ovat mallin $\\tfrac{hf}{e}$ alapuolella: suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:n kohdalla. Esimerkiksi LEDin spektri on leveä, ja kaistaväli on huipun fotonin energiaa pienempi. Kaistaväli on pienin energia, jolla LED alkaa tuottaa valoa. Vaikutus kulmakertoimeen on perusteltava, sillä värin mukaan muuttuva virhe voi muuttaa myös kulmakerrointa."
+       "detail": "Nimeää virhelähteen ja päättelee sen suunnan oikein. Väärän suunnan lähde ansaitsee enintään 1 p. Pisteet ovat mallin $\\tfrac{hf}{e}$ alapuolella: suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:n kohdalla. Esimerkiksi LEDin spektri on leveä, ja energia-aukko on huipun fotonin energiaa pienempi. Energia-aukko on pienin energia, jolla LED alkaa tuottaa valoa. Vaikutus kulmakertoimeen on perusteltava, sillä värin mukaan muuttuva virhe voi muuttaa myös kulmakerrointa."
       }
      ]
     }
@@ -790,7 +790,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä kuvaajan avulla lyijyn vaimennuskerroin ja puoliintumispaksuus. Vaimennuskerroin kertoo, kuinka voimakkaasti lyijy vaimentaa säteilyä. Puoliintumispaksuus on lyijyn paksuus, joka puolittaa pulssinopeuden.",
+     "text": "Määritä kuvaajan avulla lyijyn vaimennuskerroin $\\mu$ ja puoliintumispaksuus. Vaimennuskerroin $\\mu$ on heikennyslain vakio, kun laki kirjoitetaan nettopulssinopeudelle (luku *Ionisoiva säteily ja elimistö*). Se kertoo, kuinka voimakkaasti lyijy vaimentaa säteilyä. Puoliintumispaksuus on lyijyn paksuus, joka puolittaa pulssinopeuden.",
      "answer": [
       {
        "name": "mu",

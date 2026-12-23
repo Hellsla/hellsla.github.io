@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b501361005d1dd83
+CONTENT-HASH: 2cebd03595221588
 
 ## Blocking
 - none
 
 ## Polish
-- none. The Q sentence follows the definition of fusion gain, uses $17.6\ \text{MeV}$ and $\text{D–T}$ in LaTeX with a thin space, and the colon construction is clear. Prior line reads well.
+- none
 
 ## Checked
-- No captures made (no packet for course units; Playwright unavailable). Judged from the source and the diff only, as in fy14-nucleus.
-- Key idea paragraph with the new Q sentence (typography, LaTeX, wording, placement) and the inquiry.json prior line.
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: opening text "at about −269 °C"; sign, unit and wrapping are right. No overflow or KaTeX error.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
+illustrations 4 · typography 5 · English 4 · accessibility 4

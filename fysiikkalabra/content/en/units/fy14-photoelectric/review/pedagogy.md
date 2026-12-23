@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 36ff3a926783f09d
+CONTENT-HASH: eb83f9c2dd5b88f6
 
 ## Blocking
 None.
@@ -8,4 +8,5 @@ None.
 - None.
 
 ## Checked
-- Diff (prior line and review prompt). The review question (packet size grows with f) is answerable without the optional chapter: the prompt now states the Planck idea itself. The prior line is self-contained, gives the year, and the chapter only as "go further". Sentences are short for CLIL; no new term. Hash read at start.
+- Delta review: diff f811d9ee..HEAD only. Visible photon range updated in the theory and the reasonableness check; 3.06 eV still sits near the top of the range, so the check reads the same.
+- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.

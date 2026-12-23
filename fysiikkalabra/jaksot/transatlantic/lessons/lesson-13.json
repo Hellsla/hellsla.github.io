@@ -554,6 +554,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "Feedback for your entry: the peer review that you got and your section as you changed it after the review."
+  },
+  {
    "type": "teksti",
    "id": "join",
    "title": "Step 4 · Check the whole article",
@@ -954,6 +959,7 @@
     "write",
     "checklist",
     "review",
+    "log-row",
     "join",
     "further"
    ]

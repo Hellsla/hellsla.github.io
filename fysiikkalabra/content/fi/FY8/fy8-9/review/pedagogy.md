@@ -1,11 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 9225593630da67d3
+CONTENT-HASH: 9fad561987b74e60
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- inquiry.json siirto, vihje 3 — ”suuruusluokka” on väärä sana rajojen arvioinnille. Nyt: ”Tarkista suuruusluokka: $4 < 6 < 8$, joten …”. Ehdotus: ”Arvioi ensin karkeasti: $4 < 6 < 8$, joten …”.
+- lesson.md:162 — Nyt: ”Kuinka pian aktiivisuus on $100\,\text{MBq}$?” Ehdotus: ”Kuinka pitkän ajan kuluttua aktiivisuus on laskenut arvoon $100\,\text{MBq}$?”
+- lesson.md:65 — $N$:llä ei ole yksikköä, joka erottaisi merkitykset. Nyt: ”Yksikkö kertoo, kummasta on kyse:”. Ehdotus: ”$A$:n ja $\lambda$:n merkityksen näkee yksiköstä:”.
 
 ## Checked
-Delta review, round 2. The only change is one sentence in the simulation's "calc" box. It now says each still-undecayed nucleus decays in the next short interval with probability lambda*dt, "no matter how long it has survived". This is pedagogically an improvement. It states the memorylessness of decay directly, which is the misconception the lesson's prediction work targets (that an old nucleus is "due"). It adds no number or symbol. The text is plain Finnish and uses the lesson's existing terms. The "calc" box stays short and sits behind its named box, so the page form and the 360 px fit are unaffected. The prediction and experiment mechanics, the exercises and the exit ticket are untouched, and my earlier approval of them stands.
+- Recheck of the fix only: `siirto` now has three `mistakes` (10,8 missing ln 2; 36,1 ratio taken as number of half-lives; 10,0 linear decay).
+- Each value is distinct from the others and from 15,5 h; each feedback names the error and repairs it without stating the answer.
+- The rest of the lesson stands as judged in the previous round (path, predictions and experiments, figures, core tasks, captures).
+- 10,8 feedback now states ln 6,00 / ln 2 ≈ 2,58 against ln 6,00 ≈ 1,79: names the error, repairs it, leaves the last multiplication to the student.
+- Hash the same at the start and the end.

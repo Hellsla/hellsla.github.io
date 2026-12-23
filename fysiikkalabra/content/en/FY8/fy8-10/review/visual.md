@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 787517b73dda5356
+CONTENT-HASH: 888605af78727951
 
 ## Blocking
 
 ## Polish
-- [Minor] Ennusta option graphs (carried from the previous report): the beige box behind the axis-title letter reads as a stray highlight on a white card; consider a transparent label background.
+- [Minor] sim-1280, left pan — the rim is cut flat at the canvas's left edge (not from this delta) — move the wide-layout balance a few px right.
+- [Minor] lesson.md, "Mass and energy" — the paragraph is now about 140 words; break it before "When protons and neutrons bind".
 
 ## Checked
-- Delta (sim.js: decimal sign now follows the page language). Opened fy8-10-sim-1280, fy8-10-sim-390, fy8-10-lab-1280 and fig-1-390 (the teacher figure).
-- The English readout, balance labels and graph labels all use a decimal point (4.002603 u, 28.30 MeV, 7.074 MeV, Δm = 0.030377 u). Units are upright with a thin space, and the LaTeX labels (E_B/A, Z m_H + N m_n, m_atom) render cleanly.
-- Layout survived at 390 px (stacked) and 1280 px (beside the experiments): nothing clipped, no overflow.
-- Figure 1 (balance with emitted energy) is legible and consistent with the style.
+- Delta: balance pointer direction and the added rest-energy sentences.
+- fy8-10-sim-390 and sim-1280: with the left pan down the pointer (hanging below the pivot) swings right, as a rigid beam pointer should; labels, readout and graph unclipped, decimal sign right.
+- theory-1280-2 ("Massa ja energia" paragraph): new text reads naturally, symbols and 0.511 MeV set as LaTeX, figure beside it intact.
+- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish (English text) 5 · accessibility 4

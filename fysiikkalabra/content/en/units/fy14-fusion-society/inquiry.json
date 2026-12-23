@@ -40,7 +40,7 @@
     },
     {
      "text": "The plasma stays hot ten times longer than in earlier machines.",
-     "feedback": "$Q$ is a ratio of two powers, not of two times. A long pulse is a different goal: WEST and EAST hold records for duration."
+     "feedback": "$Q$ is a ratio of two powers, not of two times. A long pulse is a different goal: in December 2026 the tokamak WEST held a plasma for more than $38$ minutes."
     }
    ]
   },
@@ -83,11 +83,11 @@
     },
     {
      "text": "About $0.2\\ \\text{g}$ (grams)",
-     "feedback": "A thousand times too much. JET used $0.21\\ \\text{mg}$. A nuclear reaction releases about $17.6\\ \\text{MeV}$, millions of times the few electronvolts of a chemical reaction, so a tiny mass is enough."
+     "feedback": "A thousand times too much. JET used $0.21\\ \\text{mg}$. A nuclear reaction releases about $17.6\\ \\text{MeV}$, millions of times the few electronvolts per atom of a chemical reaction, so a tiny mass is enough."
     },
     {
      "text": "About $20\\ \\text{g}$ (grams)",
-     "feedback": "This would be about a hundred thousand times the real amount, $0.21\\ \\text{mg}$. Compare the energy of one reaction: $17.6\\ \\text{MeV}$ in fusion, a few $\\text{eV}$ when one molecule burns."
+     "feedback": "This would be about a hundred thousand times the real amount, $0.21\\ \\text{mg}$. Compare the energy of one reaction: $17.6\\ \\text{MeV}$ in fusion, a few $\\text{eV}$ for each atom that burns."
     },
     {
      "text": "About $1.5\\ \\text{kg}$ (kilograms)",
@@ -400,7 +400,7 @@
     },
     {
      "text": "The plasma is too cold to release dangerous amounts of energy.",
-     "feedback": "The plasma is the hottest thing on Earth, over $100$ million kelvin. It is safe because it holds very little fuel and stops when it cools, not because it is cold."
+     "feedback": "The plasma is extremely hot, over $100$ million kelvin. It is safe because it holds very little fuel and stops when it cools, not because it is cold."
     }
    ]
   },
@@ -467,7 +467,7 @@
    "stage": "tarkista",
    "type": "explain",
    "title": "4. Write: evaluate a headline",
-   "prompt": "Imagine a news site writes in 2026: *\"Fusion breakthrough: clean energy for everyone by 2035!\"* Write five to seven sentences that evaluate the headline. Say what is an established result, what is a plan or a claim, and what problems are still unsolved. End with a more accurate headline of your own.",
+   "prompt": "Imagine a news site writes in 2026: *\"Fusion breakthrough: clean energy for everyone by 2035!\"* Write five to seven sentences that evaluate the headline. Say what is an established result, what is a plan or a claim, and what problems are still unsolved. End with a more accurate headline of your own.\n\n**Why is fusion still so difficult?** Add one sentence to your notebook: name one difficulty that is not only about plasma physics, for example fuel, materials or cost.\n\n**Put it together.** Read your sentences from all eight sessions. In about five sentences, answer the question of the course: if scientists have understood nuclear fusion for almost a century, why is producing electricity from fusion still so difficult? Use *because* or *so* to link your ideas, and separate what has been shown from what is only planned.",
    "model": "The headline is partly right, because fusion experiments have produced real results: NIF released more energy than its laser light delivered in 2022, and JET released $69\\ \\text{MJ}$ in one pulse in 2023. However, \"by 2035\" is only a plan or a claim, not a result, and no fusion device has yet delivered electricity to a grid. ITER, for example, plans deuterium–tritium operation only from 2039, and it will not make electricity. Fusion also has unsolved problems: breeding enough tritium, materials that survive the neutrons and an affordable cost. \"Clean\" is also too simple, because the machine becomes radioactive, although the waste is short-lived. A more accurate headline would be: \"Fusion records grow, but no one can yet say when fusion electricity will come.\"",
    "criteria": [
     "The answer names at least one established result with its date.",

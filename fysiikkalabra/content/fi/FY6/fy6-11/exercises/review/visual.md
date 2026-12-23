@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 9080d3dd0bccfe1c
-SCOPE: delta added-exercise from 70942c7b519edcb2 base 7c23a78e2fbb
+CONTENT-HASH: 6d194b6dcadc0e02
 
 ## Blocking
-(none)
+- (none)
 
 ## Polish
-- [Minor] task text 11-10 — "kipinä hyppää ilman läpi noin $5\,\text{mm}$:n matkan" and the answer "kymmeniä tuhansia voltteja" for $15\,\text{kV}$ are fine, but "Ilma pettää ja kipinä syntyy" would read better as "Ilma pettää, ja kipinä syntyy".
+- (none)
 
 ## Checked
-- fy6-11-open-exercises-1280-8 and -9 (new task 11-10: text, choices with feedback, full solution).
-- No separate 360 px capture; layout 360 check is green.
+- Delta: only a capital letter after the bold Annettu/Given label (Esimerkkiaineisto: / Example data:) in L2-05, L2-07, L3-04.
+- Opened fi captures open-exercises-L2-1280-5 (L2-05), L3-1280-5 (L3-04), plus L2-1280-3/4/6/7/9 and L3-1280-4/6 for the surrounding layout; L2-07's own card was not separately found among the sampled captures, but it uses the identical template; the Annettu line renders correctly, maths, units and layout intact, no clipping or overflow.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
