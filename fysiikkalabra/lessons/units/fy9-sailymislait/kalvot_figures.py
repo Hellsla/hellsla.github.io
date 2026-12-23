@@ -4,8 +4,9 @@ import importlib.util
 import pathlib
 from figlib import (Fig, INK, MUTED, WHITE, RULE, RULE_LIGHT, HEAT, HEAT_LIGHT, COLD, COLD_LIGHT, GOOD, GOOD_LIGHT,
                     SAND, SAND_LIGHT, ALUMINIUM, IRON, Axes)
-from fbd import VELOCITY
+from fbd import FORCE, VELOCITY
 
+MOMENTUM = "#7048e8"
 _LESSONS = pathlib.Path(__file__).resolve().parents[2]
 
 
@@ -181,6 +182,28 @@ def rocket():
     return f.svg()
 
 
+def interaction():
+    """Two carts pushed apart by a spring; each push comes from outside the cart, its tip on the cart (teacher, B 820)."""
+    f = Fig("kal-sl-vuorovaikutus", 500, "Kaksi vaunua, joiden välissä on jousi. Jousi työntää vaunua 1 vasemmalle ja "
+            "vaunua 2 oikealle yhtä suurella voimalla, ja vaunujen liikemäärät muuttuvat yhtä paljon vastakkaisiin suuntiin.",
+            size=36)
+    f.tex(300, 40, r"\Delta t", "middle", INK, 36, 120)
+    for x, fill, name in ((30, SAND_LIGHT, "1"), (430, ALUMINIUM, "2")):
+        f.rect(x, 110, 140, 80, fill, INK, 3, 6)
+        f.tex(x + 70, 140, name, "middle", INK, 34, 60)
+    f.path("M170,170 L200,170 " + " ".join(f"L{212 + 16 * k},{150 if k % 2 == 0 else 190}" for k in range(11)) + " L400,170 L430,170",
+           "none", MUTED, 4)
+    f.line(10, 194, 590, 194, INK, 5)
+    f.arrow(266, 122, 170, 122, FORCE, 8, 24); f.tex(232, 90, r"-\overline{F}", "middle", FORCE, 38, 140)
+    f.arrow(334, 122, 430, 122, FORCE, 8, 24); f.tex(368, 90, r"\overline{F}", "middle", FORCE, 38, 140)
+    f.arrow(300, 280, 160, 280, MOMENTUM, 8, 24); f.arrow(300, 280, 440, 280, MOMENTUM, 8, 24)
+    f.line(300, 262, 300, 298, INK, 4)
+    f.tex(150, 340, r"\Delta\overline{p}_1 = -\overline{F}\,\Delta t", "middle", MOMENTUM, 34, 290)
+    f.tex(450, 340, r"\Delta\overline{p}_2 = \overline{F}\,\Delta t", "middle", MOMENTUM, 34, 290)
+    f.tex(300, 410, r"\Delta\overline{p}_1 + \Delta\overline{p}_2 = \overline{0}", "middle", INK, 36, 400)
+    return f.svg()
+
+
 FIGURES = {"tunnista": tunnista, "balls": balls, "ramp-cart": ramp_cart, "after": after, "ramp-momentum": ramp_momentum,
-           "speed": speed, "wagons": wagons, "rocket": rocket, "stopping": stopping, "bars": _fy("fy4-8", "palkit"), "interaction": _fy("fy4-10", "vuorovaikutus"),
+           "speed": speed, "wagons": wagons, "rocket": rocket, "stopping": stopping, "bars": _fy("fy4-8", "palkit"), "interaction": interaction,
            "types": _fy("fy4-10", "tyypit"), "valley": _fy("fy4-8", "laakso")}
