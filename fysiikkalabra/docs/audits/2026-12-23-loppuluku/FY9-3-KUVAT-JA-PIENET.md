@@ -238,37 +238,13 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 ## T3
 
-**Miksi:** Vanha virhevastaus oli 4 %:n päässä oikeasta, joten sen palaute ei näkynyt. Lyhimmän langan arvo on 22 %:n päässä.
+**Miksi:** Palaute näkyi, kun resistiivisyys laskettiin 0,80 m:n langasta, mutta ei lyhimmästä langasta (0,611, 22 % liikaa). Nyt se näkyy molemmista.
 
-**fi**, `content/fi/units/fy9-tasavirta/inquiry.json`, aineisto · 1.value
+**fi, en, fi-easy**, `units/fy9-tasavirta/inquiry.json`, Tunnistamaton lanka
 
-**NYT:**
+**NYT:** virhevastaus 0,5203.
 
-> 0.5203
-
-**UUSI:**
-
-> 0.6114
-
-**en**, `content/en/units/fy9-tasavirta/inquiry.json`, aineisto · 1.value
-
-**NYT:**
-
-> 0.5203
-
-**UUSI:**
-
-> 0.6114
-
-**fi-easy**, `content/fi-easy/units/fy9-tasavirta/inquiry.json`, aineisto · 1.value
-
-**NYT:**
-
-> 0.5203
-
-**UUSI:**
-
-> 0.6114
+**UUSI:** virhevastaukset 0,6114 ja 0,5203, molemmilla sama palaute kuin ennen.
 
 ## T4
 
@@ -540,7 +516,7 @@ Vanhassa kuvassa kela pyöri paperin tasossa. Silloin sen läpi kulkeva vuo ei m
 
 ## F5
 
-**Miksi:** Vanha virhevastaus oli 4 %:n päässä oikeasta, joten sen palaute ei näkynyt. Uusi on 6 %:n päässä.
+**Miksi:** Arvo 6,408 (toinen piste) on 4 %:n päässä oikeasta, joten sivu sanoo siitä "Lähellä". Palaute koskee käytännössä ensimmäistä pistettä, jonka arvo on 6,269 (6 %). Lause sanoo nyt "yhtä pistettä", koska "toista" voi tarkoittaa jälkimmäistä. Englanti oli jo selvä.
 
 **fi**, `content/fi/FY9/pankki/fy9-moderni.json`, p-20 · 1.value
 
