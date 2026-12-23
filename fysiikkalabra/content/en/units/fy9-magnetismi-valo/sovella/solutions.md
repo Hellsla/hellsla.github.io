@@ -981,7 +981,7 @@ $$
 In the selector the electric force $qE$ and the magnetic force $qvB_1$ are opposite in direction. Only at the speed $v = E/B_1$ is the sum of the forces zero and the ion continues straight to the opening. A faster ion is deflected in the direction of the magnetic force and a slower one in the direction of the electric force, and neither gets through the opening. All the ions that get through therefore have the same speed, and the radius depends only on the mass.
 
 ### Yleisiä virheitä
-- In part a the distance is not converted from centimetres to metres, so the electric field is a thousand times too small.
+- In part a the distance is not converted from centimetres to metres, so the electric field is a hundred times too small.
 - In part b the number $20$ is used as the mass in kilograms, or the atomic mass unit is used without converting it to kilograms.
 - In part c the difference $r_{22} - r_{20}$ is calculated instead of the difference of the diameters; the impact points are a diameter away from the entry point.
 - In part d the selector is said to "slow down" the ions; it does not change the speed of the ions that get through, but lets through only one speed.
@@ -1153,7 +1153,7 @@ $$
 **Reasonableness:** The time $2.0\,\text{ms}$ is a tenth of the period ($20\,\text{ms}$), so the angle is $36^\circ$ and the voltage is the fraction $\sin 36^\circ = 0.59$ of the peak value. The voltage is smaller than the peak value ($191\,\text{V} < 325\,\text{V}$) and still rising, because the angle $36^\circ$ is smaller than $90^\circ$.
 
 ### Yleisiä virheitä
-- In part a the peak-to-peak value is taken as the peak value, so the effective value is a factor of $\sqrt{2}$ too large ($24.0\,\text{V}$).
+- In part a the peak-to-peak value is taken as the peak value, so the effective value is twice too large ($24.0\,\text{V}$).
 - In part b the average power is calculated with the peak value, or the largest power with the effective value; the average power belongs to the square of the effective value.
 - In part c the mean is said to be zero, but it is concluded from this that the resistor is not heated; the power depends on the square of the voltage.
 - In part d the calculator is in degrees when the angle is given in radians, or the other way round; this gives $$

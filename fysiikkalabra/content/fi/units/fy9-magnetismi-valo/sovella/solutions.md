@@ -981,7 +981,7 @@ $$
 Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkaissuuntaiset. Vain nopeudella $v = E/B_1$ voimien summa on nolla ja ioni jatkaa suoraan aukkoon. Nopeampi ioni taipuu magneettisen voiman suuntaan ja hitaampi sähköisen voiman suuntaan, eikä kumpikaan pääse aukosta. Kaikilla läpi päässeillä ioneilla on siis sama nopeus, ja säde riippuu vain massasta.
 
 ### Yleisiä virheitä
-- a-kohdassa etäisyys jätetään muuntamatta senttimetreistä metreiksi, jolloin sähkökenttä on tuhat kertaa liian pieni.
+- a-kohdassa etäisyys jätetään muuntamatta senttimetreistä metreiksi, jolloin sähkökenttä on sata kertaa liian pieni.
 - b-kohdassa massana käytetään kilogrammoina lukua $20$ tai atomimassayksikköä ilman muunnosta kilogrammoiksi.
 - c-kohdassa lasketaan erotus $r_{22} - r_{20}$ eikä läpimittojen erotusta; osumakohdat ovat läpimitan päässä tulokohdasta.
 - d-kohdassa sanotaan, että valitsin "hidastaa" ioneja; se ei muuta läpi pääsevien ionien nopeutta, vaan päästää läpi vain yhden nopeuden.
@@ -1153,7 +1153,7 @@ $$
 **Järkevyys:** Aika $2{,}0\,\text{ms}$ on kymmenesosa jaksosta ($20\,\text{ms}$), joten kulma on $36^\circ$ ja jännite on huippuarvon osassa $\sin 36^\circ = 0{,}59$. Jännite on huippuarvoa pienempi ($191\,\text{V} < 325\,\text{V}$) ja vielä nousussa, koska kulma $36^\circ$ on pienempi kuin $90^\circ$.
 
 ### Yleisiä virheitä
-- a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona, jolloin tehollinen arvo on $\sqrt{2}$ kertaa liian suuri ($24{,}0\,\text{V}$).
+- a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona, jolloin tehollinen arvo on kaksi kertaa liian suuri ($24{,}0\,\text{V}$).
 - b-kohdassa keskitehoa lasketaan huippuarvolla tai suurimmalle teholle tehollisella arvolla; keskiteho kuuluu tehollisen arvon neliöön.
 - c-kohdassa keskiarvon sanotaan olevan nolla, mutta tästä päätellään, ettei vastus lämpene; teho riippuu jännitteen neliöstä.
 - d-kohdassa laskin on asteissa, kun kulma on annettu radiaaneina, tai päinvastoin; saadaan $$

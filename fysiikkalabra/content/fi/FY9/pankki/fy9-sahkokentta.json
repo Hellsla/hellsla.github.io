@@ -214,7 +214,7 @@
     "**Kuvasta:** Kohdassa $Q = 4{,}0\\,\\text{nC}$ voima on $F = 119\\,\\mu\\text{N}$.",
     "**Periaate:** Kentän voimakkuus on voima varausta kohti: $E = \\dfrac{F}{Q}$.",
     "**Sijoitus:** $E = \\dfrac{119 \\cdot 10^{-6}\\,\\text{N}}{4{,}0 \\cdot 10^{-9}\\,\\text{C}} = 2{,}98 \\cdot 10^{4}\\,\\text{N/C} = 29{,}8\\,\\text{kN/C}$.",
-    "**Järkevyys:** Toinen piste antaa saman: $91\\,\\mu\\text{N}/3{,}0\\,\\text{nC} \\approx 30\\,\\text{kN/C}$. Pisteet ovat origon kautta kulkevalla suoralla, koska kenttä on joka kohdassa sama."
+    "**Järkevyys:** Toinen piste antaa saman: $91\\,\\mu\\text{N}/3{,}0\\,\\text{nC} \\approx 30\\,\\text{kN/C}$. Pisteet ovat origon kautta kulkevalla suoralla, koska pallo on aina samassa kohdassa ja kenttä siinä pysyy samana."
    ]
   },
   {

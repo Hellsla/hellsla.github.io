@@ -279,7 +279,7 @@ Lämpötila nousee siksi paljon korkeammaksi ennen kuin luovutettu teho on yhtä
 **Järkevyys:** Voima vastaa noin $120\,\text{kg}$:n massan painoa. Ikkuna on siis tehtävä paksusta lasista, mikä sopii altaan valaisimiin.
 
 ### e)
-**Kysytty:** miksi valaisin näyttää reunalta katsottuna matalammalla kuin se on
+**Kysytty:** miksi valaisin näyttää reunalta katsottuna olevan lähempänä pintaa kuin se on
 **Periaate:** Valo taittuu vedestä ilmaan poispäin pinnan normaalista. Silmä ja aivot olettavat valon kulkeneen suoraan.
 **Mallivastaus:** Valaisimesta lähtevät säteet taittuvat vedenpinnassa poispäin normaalista, eli niiden suunta loivenee. Kun taittunut säde tulee silmään, silmä jatkaa sitä suoraan taaksepäin, ja jatkeet leikkaavat valaisimen todellista paikkaa ylempänä. Siksi valaisin ja altaan pohja näyttävät olevan lähempänä pintaa kuin $2{,}40\,\text{m}$:n syvyydessä.
 

@@ -1226,6 +1226,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "What is the smallest angle of incidence at which total internal reflection occurs when light goes from acrylic into air?",
           "hints": [
@@ -1717,6 +1718,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "The voltage is $U = N\\,\\dfrac{\\Delta\\Phi}{\\Delta t}$. How large is the change of the flux $\\Delta\\Phi$ through one turn when the magnet moves $1.0\\,\\text{cm}$ in the coil and the voltage is at its maximum?",
           "hints": [
@@ -1786,6 +1788,7 @@
         {
           "id": "e",
           "kind": "calc",
+          "check": false,
           "points": 3,
           "text": "Use the fit to estimate the voltage at a drop height of $1.00\\,\\text{m}$. Is the estimate reliable?",
           "hints": [
@@ -1885,6 +1888,7 @@
         {
           "id": "b",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "What is the radius of the path of a $^{20}\\text{Ne}^+$ ion in the second magnetic field?",
           "hints": [
@@ -1922,6 +1926,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "The ion source also contains $^{22}\\text{Ne}^+$ ions. How far apart do the $^{20}\\text{Ne}^+$ and $^{22}\\text{Ne}^+$ ions hit the detector?",
           "hints": [
@@ -2047,6 +2052,7 @@
         {
           "id": "b",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Determine the magnetic flux density of the magnetic field between the poles.",
           "hints": [
@@ -2111,6 +2117,7 @@
         {
           "id": "d",
           "kind": "calc",
+          "check": false,
           "points": 3,
           "text": "The magnetic field is uniform only over a length of $4.6\\,\\text{cm}$ of the conductor. Calculate the magnetic flux density using this and estimate how much the result changes compared with part b.",
           "hints": [

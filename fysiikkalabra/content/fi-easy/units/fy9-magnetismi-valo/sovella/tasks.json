@@ -1226,6 +1226,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Kuinka suuri on pienin tulokulma, jolla valo heijastuu kokonaan? Valo tulee akryylistä ilmaan.",
           "hints": [
@@ -1717,6 +1718,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Jännite on $U = N\\,\\dfrac{\\Delta\\Phi}{\\Delta t}$. Kuinka suuri on yhden kierroksen läpi kulkevan vuon muutos $\\Delta\\Phi$, kun magneetti liikkuu käämissä $1{,}0\\,\\text{cm}$ ja jännite on suurimmillaan?",
           "hints": [
@@ -1786,6 +1788,7 @@
         {
           "id": "e",
           "kind": "calc",
+          "check": false,
           "points": 3,
           "text": "Arvioi sovituksen avulla jännite pudotuskorkeudella $1{,}00\\,\\text{m}$. Onko arvio luotettava?",
           "hints": [
@@ -1885,6 +1888,7 @@
         {
           "id": "b",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Kuinka suuri on $^{20}\\text{Ne}^+$-ionin radan säde toisessa magneettikentässä?",
           "hints": [
@@ -1922,6 +1926,7 @@
         {
           "id": "c",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Ionilähteessä on myös $^{22}\\text{Ne}^+$-ioneja. Kuinka kaukana toisistaan ilmaisimeen osuvat $^{20}\\text{Ne}^+$- ja $^{22}\\text{Ne}^+$-ionit?",
           "hints": [
@@ -2047,6 +2052,7 @@
         {
           "id": "b",
           "kind": "calc",
+          "check": false,
           "points": 4,
           "text": "Määritä napojen välisen magneettikentän magneettivuon tiheys.",
           "hints": [
@@ -2111,6 +2117,7 @@
         {
           "id": "d",
           "kind": "calc",
+          "check": false,
           "points": 3,
           "text": "Magneettikenttä on tasainen vain $4{,}6\\,\\text{cm}$:n matkalla johtimessa. Laske magneettivuon tiheys tämän pituuden avulla. Arvioi, kuinka paljon tulos muuttuu kohtaan b verrattuna.",
           "hints": [

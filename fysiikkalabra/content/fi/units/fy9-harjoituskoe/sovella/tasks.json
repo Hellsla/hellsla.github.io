@@ -683,7 +683,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Silmä jatkaa taittuneita säteitä suoraan taaksepäin, ja ne näyttävät lähtevän matalammalta."
+       "detail": "Silmä jatkaa taittuneita säteitä suoraan taaksepäin, ja ne näyttävät lähtevän läheltä pintaa, valaisimen todellisen paikan yläpuolelta."
       }
      ]
     }
@@ -1274,7 +1274,7 @@
      "id": "a",
      "kind": "graph",
      "points": 6,
-     "text": "Esitä mittaukset kuvaajana ja sovita niihin malli.",
+     "text": "Esitä mittaukset kuvaajana ja sovita niihin malli. Jatka mallia kuvaajassa syvyyteen $6{,}0\\,\\text{km}$ ja kerro, mitä sovitteen vakiot tarkoittavat.",
      "criteria": [
       {
        "key": "graph_axes",

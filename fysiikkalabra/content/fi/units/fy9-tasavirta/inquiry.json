@@ -439,22 +439,22 @@
    "stage": "tarkista",
    "type": "numeric",
    "title": "2. Laskeminen",
-   "prompt": "Taskulampun paristosta otetaan ensin $0{,}30\\,\\text{A}$, jolloin napajännite on $4{,}40\\,\\text{V}$, ja sitten $0{,}80\\,\\text{A}$, jolloin napajännite on $4{,}10\\,\\text{V}$. Kuinka suuri on pariston lähdejännite?",
-   "answer": 4.58,
+   "prompt": "Taskulampun paristosta otetaan ensin $0{,}50\\,\\text{A}$, jolloin napajännite on $4{,}30\\,\\text{V}$, ja sitten $1{,}00\\,\\text{A}$, jolloin napajännite on $4{,}00\\,\\text{V}$. Kuinka suuri on pariston lähdejännite?",
+   "answer": 4.6,
    "unit": "V",
    "tolerance": 0.02,
    "hints": [
     "Kirchhoffin 2. laki piirin ympäri antaa $U = E - R_\\text{s} I$, ja kumpikin mittaus toteuttaa sen. Montako tuntematonta on?",
     "Kun yhtälöt vähennetään toisistaan, $E$ supistuu pois: $R_\\text{s} = -\\tfrac{\\Delta U}{\\Delta I}$.",
-    "$R_\\text{s} = \\tfrac{4{,}40\\,\\text{V} - 4{,}10\\,\\text{V}}{0{,}80\\,\\text{A} - 0{,}30\\,\\text{A}} = 0{,}60\\,\\Omega$, ja $E = U + R_\\text{s} I$."
+    "$R_\\text{s} = \\tfrac{4{,}30\\,\\text{V} - 4{,}00\\,\\text{V}}{1{,}00\\,\\text{A} - 0{,}50\\,\\text{A}} = 0{,}60\\,\\Omega$, ja $E = U + R_\\text{s} I$."
    ],
    "mistakes": [
     {
-     "value": 4.4,
-     "feedback": "Tämä on napajännite virralla $0{,}30\\,\\text{A}$. Lähdejännite on napajännite ilman virtaa, joten se on suurempi."
+     "value": 4.3,
+     "feedback": "Tämä on napajännite virralla $0{,}50\\,\\text{A}$. Lähdejännite on napajännite ilman virtaa, joten se on suurempi."
     },
     {
-     "value": 4.25,
+     "value": 4.15,
      "feedback": "Laskit napajännitteiden keskiarvon. Lähdejännite on suoran $U = E - R_\\text{s} I$ arvo, kun $I = 0$."
     },
     {
@@ -463,7 +463,7 @@
     }
    ],
    "practice": "Kertaa napajännite ja sisäinen resistanssi luvussa [*Lähdejännite ja sisäinen resistanssi*](fy6-8.html).",
-   "solution": "**Annettu:** $I_1 = 0{,}30\\,\\text{A}$ ja $U_1 = 4{,}40\\,\\text{V}$, $I_2 = 0{,}80\\,\\text{A}$ ja $U_2 = 4{,}10\\,\\text{V}$\n\n**Kysytty:** pariston lähdejännite $E$\n\n**Periaate:** Paristoa kuvataan lähteellä, jonka lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s}$ pysyvät vakioina (luku *Lähdejännite ja sisäinen resistanssi*). Napajännite pienenee sisäisen resistanssin jännitehäviön verran, joten kumpikin mittaus antaa yhtälön, jossa on samat kaksi tuntematonta. Kun yhtälöt vähennetään toisistaan, saadaan ensin $R_\\text{s}$ ja sitten $E$.\n\n**Kaava:** Kirchhoffin 2. laki piirin ympäri: $E - R_\\text{s} I - RI = 0$, missä $R$ on lampun resistanssi. Napajännite on lampun jännite $U = RI$, joten $U = E - R_\\text{s} I$. Mittauksista $U_1 = E - R_\\text{s} I_1$ ja $U_2 = E - R_\\text{s} I_2$, joten $R_\\text{s} = \\dfrac{U_1 - U_2}{I_2 - I_1}$ ja $E = U_1 + R_\\text{s} I_1$\n\n**Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $R_\\text{s} = \\dfrac{4{,}40\\,\\text{V} - 4{,}10\\,\\text{V}}{0{,}80\\,\\text{A} - 0{,}30\\,\\text{A}} = \\dfrac{0{,}30\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}60\\,\\Omega$ ja $E = 4{,}40\\,\\text{V} + 0{,}60\\,\\Omega \\cdot 0{,}30\\,\\text{A} = 4{,}58\\,\\text{V}$\n\n**Vastaus:** $E \\approx 4{,}58\\,\\text{V}$, kolme merkitsevää numeroa kuten napajännitteet: korjaus $0{,}18\\,\\text{V}$ lisätään sadasosan tarkkuudella tunnettuun jännitteeseen.\n\n**Järkevyys:** Toinen mittaus antaa saman: $$\n\\begin{aligned}\n&4{,}10\\,\\text{V} + 0{,}60\\,\\Omega \\cdot 0{,}80\\,\\text{A} \\\\\n&= 4{,}58\\,\\text{V}\n\\end{aligned}\n$$. Kolmen sarjaan kytketyn AA-pariston lähdejännite on noin $4{,}5$–$4{,}8\\,\\text{V}$, ja lähdejännite on suurempi kuin kumpikaan napajännite, kuten pitää."
+   "solution": "**Annettu:** $I_1 = 0{,}50\\,\\text{A}$ ja $U_1 = 4{,}30\\,\\text{V}$, $I_2 = 1{,}00\\,\\text{A}$ ja $U_2 = 4{,}00\\,\\text{V}$\n\n**Kysytty:** pariston lähdejännite $E$\n\n**Periaate:** Paristoa kuvataan lähteellä, jonka lähdejännite $E$ ja sisäinen resistanssi $R_\\text{s}$ pysyvät vakioina (luku *Lähdejännite ja sisäinen resistanssi*). Napajännite pienenee sisäisen resistanssin jännitehäviön verran, joten kumpikin mittaus antaa yhtälön, jossa on samat kaksi tuntematonta. Kun yhtälöt vähennetään toisistaan, saadaan ensin $R_\\text{s}$ ja sitten $E$.\n\n**Kaava:** Kirchhoffin 2. laki piirin ympäri: $E - R_\\text{s} I - RI = 0$, missä $R$ on lampun resistanssi. Napajännite on lampun jännite $U = RI$, joten $U = E - R_\\text{s} I$. Mittauksista $U_1 = E - R_\\text{s} I_1$ ja $U_2 = E - R_\\text{s} I_2$, joten $R_\\text{s} = \\dfrac{U_1 - U_2}{I_2 - I_1}$ ja $E = U_1 + R_\\text{s} I_1$\n\n**Muunnokset:** Suureet ovat perusyksiköissä, joten muunnoksia ei tarvita.\n\n**Sijoitus:** $R_\\text{s} = \\dfrac{4{,}30\\,\\text{V} - 4{,}00\\,\\text{V}}{1{,}00\\,\\text{A} - 0{,}50\\,\\text{A}} = \\dfrac{0{,}30\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}60\\,\\Omega$ ja $E = 4{,}30\\,\\text{V} + 0{,}60\\,\\Omega \\cdot 0{,}50\\,\\text{A} = 4{,}60\\,\\text{V}$\n\n**Vastaus:** $E \\approx 4{,}60\\,\\text{V}$, kolme merkitsevää numeroa kuten napajännitteet: korjaus $0{,}30\\,\\text{V}$ lisätään sadasosan tarkkuudella tunnettuun jännitteeseen.\n\n**Järkevyys:** Toinen mittaus antaa saman: $$\n\\begin{aligned}\n&4{,}00\\,\\text{V} + 0{,}60\\,\\Omega \\cdot 1{,}00\\,\\text{A} \\\\\n&= 4{,}60\\,\\text{V}\n\\end{aligned}\n$$. Kolmen sarjaan kytketyn AA-pariston lähdejännite on noin $4{,}5$–$4{,}8\\,\\text{V}$, ja lähdejännite on suurempi kuin kumpikaan napajännite, kuten pitää."
   },
   {
    "id": "tarkistus-3",
