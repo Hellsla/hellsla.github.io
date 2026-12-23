@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 785679f89624ea50
+CONTENT-HASH: 3562ab9b5c60bf66
 
 ## Blocking
 None.
@@ -14,10 +14,7 @@ None.
 - s3 d, model solution: in m = ρlA the symbol ρ now means density, while the same task uses ρ for resistivity. A distinct symbol or the word "density" at the formula would avoid the confusion.
 
 ## Checked
-- Delta review of the rubric change and its teacher-approved corrections (commits dc34f655, c24ea45f): ticks s3 b1, d1, d2; s4 b3; s5 a1, b1, d3, and the "Hyväksytään myös" sentences naming them. The rest rests on the earlier delta review.
-- Fixed since the last report: the second act in s4 b3; the s3 d ticks now match the 30-fold estimate; s5 b1 now matches its detail and the solution; s3 b1 states the same-power condition.
-- Each changed tick is something a student can see in their own answer; points and part sums unchanged.
-- Naming sentences point to the new tick openings.
-- The changed fi ticks were read with their details.
-- Commit 6b33601a: shortened tick-name quotations in "Hyväksytään myös"; each still identifies its tick.
-- Commit 3982e273: the two s3 formulas with the quantity in front (m =, F/l =) are correct.
+- Delta review from 79fb969f2e: tasks.json unchanged; solutions.md has two changes.
+- s1 (ratio of masses): the split into two maths spans for wrapping keeps the text and reasoning the same; it still reads as one equation.
+- s2 e: the intermediate value 0,9549 N now leads clearly to F ≈ 0,95 N; the earlier 0,955 N invited a student to round to 0,96. A repair, no new step for the student.
+- Neither change touches tasks, rubric ticks, common mistakes, workload or coverage; the earlier reports' findings stand, and the polish above is carried over unchanged.
