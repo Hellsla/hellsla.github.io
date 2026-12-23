@@ -431,9 +431,9 @@ Two transformers with a loss of $0.5\,\%$ each would waste about $120\,\text{kW}
 **Given:** $b = 2.76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, literature value $2.898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$, $\Delta T = 50\,\text{K}$, $\Delta\lambda = 15\,\text{nm}$
 **Find:** the deviation, whether it is random or systematic, and a source of error
 **Principle:** The deviation is compared with the random uncertainty of the measurement: if the deviation is greater, the cause is probably systematic.
-**Formula:** relative deviation $\dfrac{b_\text{lit} - b}{b_\text{lit}}$ and the sum of the relative uncertainties $\tfrac{\Delta T}{T} + \tfrac{\Delta\lambda}{\lambda}$
+**Formula:** relative deviation $\dfrac{b_\text{lit} - b}{b_\text{lit}}$ and the sum of the relative uncertainties $\dfrac{\Delta T}{T} + \dfrac{\Delta\lambda}{\lambda}$
 **Conversions:** The deviation as a percentage: multiply by $100\,\%$.
-**Substitution:** $\dfrac{2.898 - 2.76}{2.898} = 0.048$. The random uncertainty at the lowest temperature is $\tfrac{50\,\text{K}}{2200\,\text{K}} + \tfrac{15\,\text{nm}}{1262\,\text{nm}} = 0.023 + 0.012 = 0.035$, that is, about $3.5\,\%$.
+**Substitution:** $\dfrac{2.898 - 2.76}{2.898} = 0.048$. The random uncertainty at the lowest temperature is $\dfrac{50\,\text{K}}{2200\,\text{K}} + \dfrac{15\,\text{nm}}{1262\,\text{nm}} = 0.023 + 0.012 = 0.035$, that is, about $3.5\,\%$.
 **Answer:** The result is about $4.8\,\%$ smaller than the literature value. The deviation is greater than the random uncertainty, and all the individual products $\lambda_\text{max} T$ are on the same side of the literature value, so the difference is probably systematic. A possible source of error is that tungsten is not a black body: its emissivity decreases as the wavelength increases, so the peak shifts slightly to a shorter wavelength and $b$ comes out too small.
 **Reasonableness:** A deviation of only a few per cent is plausible when the filament is not a perfect black body and the temperature has been estimated indirectly.
 
