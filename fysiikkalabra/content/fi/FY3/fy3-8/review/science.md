@@ -1,23 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2f99e1922f4160a3
+CONTENT-HASH: 9f857abfff9a5128
 
 ## Blocking
 
 ## Polish
-- lesson.md:153 and inquiry.json `olomuodot` correct option and `check-3` model — the gas mechanism is given only as "hiukkaset lähes vapaita, joten … laajenee enemmän". That is fair at this level (C), but at constant pressure a gas expands because its faster particles push harder on the boundary until the pressure is back to the outside pressure, not because bonds are weaker. Consider adding half a sentence on this, pointing ahead to *Kaasujen tilanmuutokset*.
-- lesson.md:265 — "jäätyessään se laajenee. Siksi jää kelluu ja järvet jäätyvät pinnalta": the lake freezes from the top mainly because of the 4 °C density maximum explained at line 155. Ice floating only keeps the ice on top. Suggest "Siksi jää kelluu ja jääkansi pysyy pinnalla".
-- inquiry.json `johtopaatos` model — "Δl = 6,0 mm" and "12,0 mm" use mixed precision, while the predictions' feedback says 6,00 mm and 12,0 mm. Use the same form in both.
-- inquiry.json `pred-3` Aino feedback — this uses the simulation's own assumption (equal particle size) as evidence, which is circular. The physical reason (temperature describes motion, not size; the mass and the particles are unchanged) is already in the last sentence and is enough on its own.
-- inquiry.json `check-3` model — "noin sata kertaa": 3,4·10⁻³ / 3,6·10⁻⁵ ≈ 94. This is acceptable; "lähes sata kertaa" would be exact.
+- sim.js `well()` — with one dashed line (the present mean) and no 20 °C reference, the shift of the mean distance has to be remembered between settings. A pale fixed mark at the 20 °C mean would make exp-1's question about the red line easier to answer.
 
 ## Checked
-- I recomputed every number in one script: the worked example (86,4 mm, 0,072 %, rough estimate 60 mm), pred-1 and pred-2 (6,00 and 12,0 mm, 0,0600 %), the olomuodot table (0,36; 2,1; 11; 34 cm³; air γ = 1/293 K), virhe (27,9 → 1,84 mm, factor 15, 0,7 %), siirto (44 mm; mistakes 0,044 and 110; glass ratio 41, with glass 43 mm), check-2 (23; mistakes 46 and 15,3; second column 23) and the exit ticket (21 mm). All agree.
-- Rounding: the joint gap is rounded up to 87 mm as a minimum value, as the house rule requires. The limiting data are named correctly.
-- Formula conditions (about 100 K for solids; a liquid's γ only near 20 °C) and γ ≈ 3α with its reason are stated where the formulas are used. The scope stays inside the FY3 content on thermal expansion.
-- The micro-model (an asymmetric interaction, so a larger mean spacing; particle size unchanged) is consistent across the theory, the glossary, pred-3, check-3 and the figure.
-- Water anomaly: the theory, check-1 and its distractor feedback are correct.
-- sim.js: ΔT = T − 20, ΔL = αL₀ΔT, drawn ×100, amplitude ∝ √T. The `model` box says the spacing comes from the formula and the vibration is drawn symmetric. The slider range gives ΔT ≤ 100 K. The chart range and the "under 0,3 %" claim (largest is 0,23 %) are right.
-- Experiments: exp-1 locks material and L0 and varies T. exp-2 locks material and T and varies L0. simState holds dT, dL and rel.
-- Each prediction and choice has exactly one correct option. Every distractor's feedback names the actual error.
-- Hole option figures (figures.py): the plate is scaled 102/85 = 1,20 and the hole 46/38 = 1,21, the same factor. The oval and smaller options show their intended errors.
-- The table values (α and γ) match standard references.
+- Round 1 blocker fixed: the `pred-3` feedback now says the lattice is drawn symmetric and the potential energy curve shows the asymmetry; this agrees with the `model` box, the theory and the curve itself.
+- Round 1 polish on the texts fixed: "Potentiaalienergian kuvaaja" is named, "sama kaikille aineille" is stated, and the 20 °C dashed line is limited to the lattice and the rod.
+- Recomputed in one script, all agree: worked example 86,4 mm (at least 87 mm); pred-1 and pred-2 6,00 and 12,0 mm, 0,0600 %; `olomuodot` 0,36, 2,1, 11, 34 cm³; `virhe` 27,9 and 1,84 mm; `siirto` 44 mm (43 mm with glass); check-2 23; exit ticket 21 mm; all listed mistake values.
+- Ran the sim code from the packet at seven settings (three materials, −40 to 120 °C, 1–100 m): dT, dL and rel equal the formula, no page errors; exp-1 and exp-2 give the values the feedback quotes.
+- Bond curve: the sim's time average equals the analytic Morse mean at −40 and 120 °C (0,207; 0,394) and rises with T; turning points are right; stated as qualitative.
+- exp-1 and exp-2 each lock the other two parameters and isolate the varied one.
+- Conditions stated where used: about 100 K for solids, near 20 °C for liquids, constant pressure for gases, γ ≈ 3α for small changes; the largest real change in the sim is 0,23 %, so "alle 0,3 %" holds.
+- Water anomaly, lake freezing, hole and shrink-fit explanations give the right mechanism and agree across theory, summary and checks.
+- Every choice item has exactly one correct option, and each distractor's feedback is right.
+- Figures: particles, flask, rod and the four hole options show the intended physics; exaggeration is stated.

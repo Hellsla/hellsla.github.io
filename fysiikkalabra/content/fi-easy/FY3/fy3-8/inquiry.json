@@ -124,7 +124,7 @@
         {
           "text": "Bea: Hiukkaset värähtelevät voimakkaammin. Niiden on helpompi loitota toisistaan kuin puristua lähemmäs, joten niiden keskimääräinen etäisyys kasvaa.",
           "correct": true,
-          "feedback": "Tämä sopii malliin. Mikromallissa värähtely voimistuu, kun lämpötila nousee. Hiukkasvälit kasvavat samassa suhteessa kuin koko sauva, $\\Delta l/l_0 = \\alpha \\Delta T$. Värähtely kasvattaa keskimääräistä etäisyyttä vain siksi, että heilahdus kauemmas on pidempi kuin heilahdus lähemmäs. Simulaatio ei näytä tätä epäsymmetriaa, koska se piirtää värähtelyn symmetrisenä. Teoriatiivistelmä perustelee sen."
+          "feedback": "Tämä sopii malliin. Mikromallissa värähtely voimistuu, kun lämpötila nousee. Hiukkasvälit kasvavat samassa suhteessa kuin koko sauva, $\\Delta l/l_0 = \\alpha \\Delta T$. Värähtely kasvattaa keskimääräistä etäisyyttä vain siksi, että heilahdus kauemmas on pidempi kuin heilahdus lähemmäs. Simulaation hiukkashila piirtää värähtelyn symmetrisenä. Potentiaalienergian kuvaajassa epäsymmetria näkyy. Hiukkanen heilahtaa kauemmas kuin lähemmäs, ja keskietäisyys kasvaa, kun lämpötila nousee."
         },
         {
           "text": "Cem: Hiukkaset värähtelevät voimakkaammin yhtä paljon kumpaankin suuntaan. Suurempi heilahdus vie enemmän tilaa.",
@@ -141,15 +141,15 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse aine, sauvan alkupituus $l_0$ (mitattu $20\\,{}^\\circ\\text{C}$:ssa) ja lämpötila $T$.",
-      "howto": "Vasemmalla on mikromalli. Oikealla ovat sauva ja $(T, \\Delta l)$-kuvaaja. Muutokset on piirretty sata kertaa liioiteltuina. Todelliset muutokset ovat alle $0{,}3\\,\\%$. Hiukkaset eivät suurene, vaan niiden keskimääräinen etäisyys kasvaa. Kuvaajan ohuet suorat ovat muiden aineiden suorat. Jyrkin on alumiini ja loivin borosilikaattilasi. Katkoviiva on $20\\,{}^\\circ\\text{C}$:n tilanne. *Nopeus* muuttaa vain värähtelyn tahtia, ei pituuksia.",
-      "model": "Lukemat ovat mallin arvoja, joissa kerroin $\\alpha$ oletetaan vakioksi. Ne eivät ole mittauksia oikeasta sauvasta. Mikromallissa hiukkaset värähtelevät piirroksessa yhtä paljon kumpaankin suuntaan. Niiden keskimääräinen etäisyys asetetaan suoraan kaavasta $\\Delta l/l_0 = \\alpha \\Delta T$. Malli näyttää siis, *että* etäisyys kasvaa, mutta ei sitä, *miksi*. Syy on Teoriatiivistelmässä."
+      "howto": "Vasemmalla on mikromalli. Oikealla ovat sauva ja $(T, \\Delta l)$-kuvaaja. Alla on kahden hiukkasen sidoksen potentiaalienergia. Muutokset on piirretty sata kertaa liioiteltuina. Todelliset muutokset ovat alle $0{,}3\\,\\%$. Hiukkaset eivät suurene, vaan niiden keskimääräinen etäisyys kasvaa. Kuvaajan ohuet suorat ovat muiden aineiden suorat. Jyrkin on alumiini ja loivin borosilikaattilasi. Hilan ja sauvan katkoviiva on $20\\,{}^\\circ\\text{C}$:n tilanne. Potentiaalienergian kuvaajassa vaakaviiva näyttää, kuinka lähelle ja kauas toisistaan hiukkaset käyvät. Liikkuva pallo on hiukkanen. Punainen katkoviiva on keskietäisyys. *Nopeus* muuttaa vain värähtelyn tahtia, ei pituuksia.",
+      "model": "Lukemat ovat mallin arvoja, joissa kerroin $\\alpha$ oletetaan vakioksi. Ne eivät ole mittauksia oikeasta sauvasta. Mikromallissa hiukkaset värähtelevät piirroksessa yhtä paljon kumpaankin suuntaan. Niiden keskimääräinen etäisyys asetetaan suoraan kaavasta $\\Delta l/l_0 = \\alpha \\Delta T$. Potentiaalienergian kuvaaja ei ole symmetrinen. Kun hiukkaset värähtelevät enemmän, niiden keskietäisyys kasvaa. Kuvaaja ei anna tarkkoja lukuja. Se on sama kaikille aineille."
     },
     {
       "id": "exp-1",
       "stage": "tutki",
       "type": "experiment",
       "title": "Koe 1: vain lämpötila muuttuu",
-      "intro": "Testaa ennuste 1. Aine ja alkupituus ovat samoja, ja vain lämpötilaa muutetaan. Kirjaa pituuden muutos ainakin kahdessa lämpötilassa, esimerkiksi $70\\,{}^\\circ\\text{C}$ ja $120\\,{}^\\circ\\text{C}$. Kokeile myös pakkasta, esimerkiksi $-30\\,{}^\\circ\\text{C}$. Seuraa samalla, mitä mikromallin hiukkasille ja niiden väleille tapahtuu.",
+      "intro": "Testaa ennuste 1. Aine ja alkupituus ovat samoja, ja vain lämpötilaa muutetaan. Kirjaa pituuden muutos ainakin kahdessa lämpötilassa, esimerkiksi $70\\,{}^\\circ\\text{C}$ ja $120\\,{}^\\circ\\text{C}$. Kokeile myös pakkasta, esimerkiksi $-30\\,{}^\\circ\\text{C}$. Seuraa samalla, mitä mikromallin hiukkasille ja niiden väleille tapahtuu. Katso myös, mihin suuntaan potentiaalienergian kuvaajan punainen katkoviiva siirtyy, kun lämpötila nousee.",
       "initial": {
         "material": "teräs",
         "L0": 10,

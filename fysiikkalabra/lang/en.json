@@ -959,6 +959,9 @@
       "pinta_ala": "$W = \\text{area}$"
     },
     "fy3-3": {
+      "akseli_v": "speed of a particle",
+      "akseli_n": "number",
+      "keskinopeus": "mean speed",
       "nopeus": "Speed",
       "hidas": "slow",
       "normaali": "normal",
@@ -1076,6 +1079,9 @@
       "kiehuu": "$\\text{boils } {{tboil}}\\,\\text{s}$"
     },
     "fy3-8": {
+      "akseli_r": "$\\text{distance between particles }r$",
+      "akseli_ep": "$\\text{potential energy }E_\\text{p}$",
+      "keskietaisyys": "$\\text{mean distance}$",
       "aine": "Substance",
       "pysayta_varahtely": "Stop vibration",
       "jatka_varahtelya": "Resume vibration",

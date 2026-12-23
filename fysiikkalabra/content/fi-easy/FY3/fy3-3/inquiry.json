@@ -137,7 +137,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Simulaatio on kaasun mikromalli. Astiassa liikkuu 80 hiukkasta, jotka kimpoavat seinistä. Kokeile vapaasti, mitä lämpötila ja tilavuus tekevät hiukkasille ja paineelle.",
-      "model": "Malli on yksinkertaistettu. Se on kaksiulotteinen, hiukkaset eivät törmää toisiinsa, ja kaikilla hiukkasilla on sama nopeus, jonka lämpötila määrää. Kun hiukkaset liikkuvat nopeammin, ne osuvat seinään useammin ja kovempaa. Kun astia on pienempi, ne osuvat seinään useammin. Molemmissa tapauksissa paine kasvaa. Mitattu paine vaihtelee hieman teoria-arvon ympärillä.",
+      "model": "Malli on yksinkertaistettu. Se on kaksiulotteinen. Hiukkaset eivät törmää toisiinsa. Niillä on eri nopeudet. Lämpötila määrää keskinopeuden. Kun hiukkaset liikkuvat nopeammin, ne osuvat seinään useammin ja kovempaa. Kun astia on pienempi, ne osuvat seinään useammin. Molemmissa tapauksissa paine kasvaa. Mitattu paine vaihtelee hieman teoria-arvon ympärillä.",
       "calc": "Paine on suhteellinen luku (100 = $300\\,\\text{K}$ ja 1,0 dm³). *Mitattu* paine lasketaan hiukkasten törmäyksistä seinään viimeisen 1,5 sekunnin ajalta, joten se vaihtelee hieman. *Teoria* on mallin laskema arvo. *Nopeus* muuttaa vain animaation tahtia. Paine lasketaan simuloidun ajan mukaan, joten nopeus ei muuta mitattua arvoa."
     },
     {

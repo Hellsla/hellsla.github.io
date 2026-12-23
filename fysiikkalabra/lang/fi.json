@@ -959,6 +959,9 @@
       "pinta_ala": "$W = \\text{pinta-ala}$"
     },
     "fy3-3": {
+      "akseli_v": "hiukkasen nopeus",
+      "akseli_n": "lukumäärä",
+      "keskinopeus": "keskinopeus",
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
@@ -1071,6 +1074,9 @@
       "kiehuu": "$\\text{kiehuu } {{tboil}}\\,\\text{s}$"
     },
     "fy3-8": {
+      "akseli_r": "$\\text{hiukkasten etäisyys }r$",
+      "akseli_ep": "$\\text{potentiaalienergia }E_\\text{p}$",
+      "keskietaisyys": "$\\text{keskietäisyys}$",
       "aine": "Aine",
       "pysayta_varahtely": "Pysäytä värähtely",
       "jatka_varahtelya": "Jatka värähtelyä",

@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f69822f5ae84163b
+CONTENT-HASH: 51b86036523c51e3
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json (pr-pumppu, oikea vaihtoehto): vaihtoehto on "20 °C", mutta palaute päättyy "= 20 K"; lisää lause: "Lämpötilaero on yhtä suuri kelvineinä ja celsiusasteina."
-- Aiemmat Polish-huomiot (ennuste 3, kelvinkappale, nestetyppikuva, toistuva "Oletetaan") jäävät voimaan.
+- `content/fi-easy/FY3/fy3-3/inquiry.json:382` — pilkun jälkeen iso alkukirjain ("$k = …$, Paine") — "$k = …$. Paine on nolla, kun …".
+- `content/fi-easy/FY3/fy3-3/inquiry.json:144` — ennen tasaantumista kirjaaminen sanoo vain "Simulaatio ei anna mitattavaa arvoa" (sama suomeksi, yhteinen teksti) — "Odota hetki. Paine ei ole vielä tasaantunut."
+- `content/fi-easy/FY3/fy3-3/inquiry.json:136` — mikään tehtävä ei käytä nopeushistogrammia — lisää kokeeseen 1: "Katso myös, miten nopeudet ja keskinopeus muuttuvat, kun lämpötila muuttuu."
 
 ## Checked
-- Muutos on vain simulaation piirtokoodi (scene()). Katsoin tilat 450 K / 1,5 dm³ (390 px) ja 100 K / 0,5 dm³ (1280 px).
-- Hiukkasten nopeus näkyy hännistä, tilavuus ja lämpömittari näkyvät selvästi. Väri ei ole ainoa tieto, koska arvot ovat tekstinä.
-- Kuvassa on vain nimiöt ja arvot. Selitykset pysyvät suljetuissa laatikoissa.
-- Mikään säädin, teksti, nimiön paikka tai fysiikka ei muuttunut. Ennusteet ja kokeet voivat edelleen kumota ennusteen.
-- Aiempi sisältö (oppimispolku, kokeet, tehtävätasot, poistumislippu, selkeä suomi) on ennallaan.
+- Muuttunut teksti (eri nopeudet, lämpötila määrää keskinopeuden) on oikein, selkeää ja vastaa histogrammia.
+- Simulaatio 390 ja 1280 px: säätimet, histogrammin nimiöt ja lukemat näkyvät, mikään ei leikkaudu.
+- Koe 1 (390 px): alkutila, lukittu tilavuus ja kaksi kirjausta (300 K, 600 K) antavat paineet noin 95 ja 205 sekä nopeudet 1,00 ja 1,41; koe voi kumota ennusteet 1 ja 3.
+- Polku: ilmiö, ennusteet, koe, johtopäätös, teoria, vaiheistettu esimerkki, tarkistukset; alun kysymykseen vastataan, vain paikan tavoitteet.
+- Väärien vaihtoehtojen palaute korjaa virhekäsityksen; poistumislippu testaa ydinajatusta.
+- Ydinpolku mahtuu yhteen oppituntiin. Tehtäviä ei arvioitu.

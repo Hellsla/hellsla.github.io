@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 2f99e1922f4160a3
+CONTENT-HASH: 9f857abfff9a5128
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 390 px — axis ticks and the "Δl (mm)" label are small after the canvas is scaled down; legible but near the limit (unchanged by this diff).
-- [Minor] inquiry.json, opt-hole-oval feedback — "samassa suhteessa" twice in one sentence (carried over from the earlier report; optional).
+- [Minor] sim canvas, phone (exp-2, T = 70 °C): "välit +0,0600 %" still almost touches the title "potentiaalienergia Ep". Move the bond graph a little lower.
+- [Minor] inquiry.json, `model`: "hiukkasten värähdellessä enemmän niiden keskietäisyys kasvaa" is stiff. Write "joten kun hiukkaset värähtelevät voimakkaammin, niiden keskimääräinen etäisyys kasvaa".
+- [Minor] sim label, `howto`, Bea feedback: "keskietäisyys" and "keskimääräinen etäisyys" alternate. Introduce the short form once in `howto`: "keskietäisyys eli keskimääräinen etäisyys".
+- [Minor] inquiry.json, Bea feedback: "Simulaation hiukkashila" introduces a new name for what the canvas and other texts call "mikromalli". Write "Simulaation mikromalli piirtää värähtelyn symmetrisenä".
+- [Minor] sim canvas, 1280 px: the empty band between the (T, Δl) chart and the bond graph is larger than needed. Tighten it.
 
 ## Checked
-- Delta (sim.js drawing only: shaded particles, rod shadow and highlight, white plot card, line glow, point halo). Opened fy3-8-sim-390, fy3-8-sim-t50-1280, fy3-8-exp-exp-1-390-1 and fy3-8-lab-1280.
-- Particles stay distinct and readable against the dashed reference square; the rod and its fixed support, the dashed reference outline, the five material lines (chosen one thicker with a soft glow) and the red present-point marker are clear. All labels are still LaTeX, nothing is clipped or overlapping, and the page layout around the sim is unchanged. The shading adds no new meaning or colour conflict.
+- Opened: fy3-8-sim-390, sim-1280, lab-1280, exp-exp-1-390-1, exp-exp-2-390-1 (also enlarged), open-ennusta-1280-1.
+- Previous three Major findings are resolved: Bea feedback agrees with the graph, "keskietäisyys" clears the curve at 20 and 70 °C (computed geometry also clear at −40 and 120 °C, not captured), and `model` names the potential energy graph.
+- Changed Koe 1 intro read as rendered. `howto`, `model` and Bea feedback judged from source (closed or unselected in the captures).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

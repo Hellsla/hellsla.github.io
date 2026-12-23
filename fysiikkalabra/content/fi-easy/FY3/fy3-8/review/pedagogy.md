@@ -1,24 +1,27 @@
 VERDICT: PASS
-CONTENT-HASH: 1a032e8a070e9e7d
+CONTENT-HASH: ffed5da2cea05f8b
 
 ## Blocking
+
 (none)
 
 ## Polish
-- lesson.md, Esimerkki stage "Tulos" — merkitsevien numeroiden perustelu (kolme lausetta kertoimesta, asteista ja pituudesta) on raskas Selkeä suomi -oppilaalle ja katkaisee tuloksen. Jätä tulokseen lause "kaksi merkitsevää numeroa, koska $\alpha$ ja $\Delta T$ on annettu kahdella" ja poista loppu.
-- lesson.md, "Eri aineiden lämpölaajeneminen" / "Kaava" — Selkeä suomi: sanat "verrannollinen", "suhteellinen muutos" ja "kaksoismetalliliuska" selitetään vasta esimerkissä tai ei lainkaan. Selitä ne ensimmäisellä kerralla yhdellä lyhyellä sivulauseella (esim. "verrannollinen eli kaksinkertainen syy antaa kaksinkertaisen muutoksen").
-- inquiry.json pred-3 — ennuste paljastuu teorian jälkeen, ei kokeen: simulaatio piirtää värähtelyn symmetrisenä, joten koe ei voi kumota esim. Cemin selitystä. Rehellinen (palaute ja "Mallin oletukset" sanovat sen), mutta Koe 1:n intro voisi kehottaa vertaamaan teorian epäsymmetriakuvaa simulaation symmetriseen hilaan.
-- lesson.md, `scene`-kuva (kiskot) on Tiivistelmän jälkeen eikä selitä sitä; siirrä Ydinajatuksen tai Eri aineiden kohtaan tai poista.
-- Koe 1: aine on lukittu teräkseen, joten oppilas ei itse näe eri aineiden eroa; kuvaajan ohuet suorat näyttävät sen, mutta mikään tehtävä ei käytä niitä. Yksi lisäkysymys optionaaliseen kokeeseen riittäisi.
+
+- content/fi-easy/FY3/fy3-8/lesson.md (Lämpölaajeneminen arjessa; sama Pysähdy-vastauksessa) — "samassa suhteessa kuin valokuvaa suurennettaessa" on vaikea rakenne — "Kappale laajenee kaikkiin suuntiin samassa suhteessa. Näin käy myös, kun valokuvaa suurennetaan."
+- content/fi-easy/FY3/fy3-8/lesson.md (Kaava) — "verrannollinen" selitetään vasta Esimerkissä ja "suhteellinen" ei lainkaan — selitä ensimmäisellä kerralla: "Muutos on verrannollinen alkuperäiseen pituuteen: kaksinkertainen pituus antaa kaksinkertaisen muutoksen."
+- content/fi-easy/FY3/fy3-8/inquiry.json (exp-1, measure) — taulukko kirjaa "Δl (m)", palaute ja mallivastaus käyttävät millimetrejä — kirjaa mm.
+- content/fi-easy/FY3/fy3-8/inquiry.json (johtopaatos) — kriteeriä "Erotin mallin laskemat arvot mittauksesta" ei kysytä tehtävänannossa — lisää kysymys tai poista kriteeri.
+- content/fi-easy/FY3/fy3-8/inquiry.json (simulaatio, howto) — potentiaalienergian käyrän muotoa ei selitetä — lisää "Käyrä on jyrkempi, kun hiukkaset ovat lähekkäin, ja loivempi, kun ne ovat kaukana."
 
 ## Checked
-- Polku: Pohdinta (silta) → kertaus (ΔT kelvineinä) → ennusteet → koe → teoria → esimerkki; avauskysymykseen vastataan vasta sitoutumisen jälkeen.
-- Ennuste 1 ja koe 1: lukittu aine ja l₀, vain T muuttuu, min 2; väärän vaihtoehdon palaute korjaa virheen (T:n lukema vs. ΔT).
-- Johtopäätös-explain: kriteerit havaittavissa, erottaa mallin arvot mittauksesta.
-- Olomuodot-taulukko: arvot tarkistettu (0,36 / 2,1 / 11 / 34 cm³), distraktorit koskevat oikeita virhekäsityksiä.
-- Etsi virhe ja siirtotehtävä (nestelämpömittari): vihjeet etenevät, mistakes-palaute osuu, ratkaisu seitsemänvaiheinen.
-- Tarkista: käsite (veden poikkeus), kuvavaihtoehdot (reikä) ja laskuteht. taulukosta; explain-kriteerit vastaavat kysymystä.
-- Esimerkki porrastettu seitsemään vaiheeseen, symbolinen ratkaisu ennen sijoitusta, järkevyystarkistus.
-- Sim 390 ja 1280 px: lukemat ja kuvaaja selkeät, käyttöohje ja oletukset suljettujen laatikoiden takana, koe vierekkäin simin kanssa.
-- Työmäärä sopii yhteen tuntiin (toinen koe, virhe, siirto, 3. tarkistus valinnaisia).
-- Lähtölippu testaa ydinideaa (Δl = αl₀ΔT) ja eroaa esimerkistä.
+
+- Path from temperature and ΔT to the micro model, α and γ; the opening question is answered only after commitment.
+- Slot goals covered, no more.
+- Predictions, locked variables and reveal order hold; option feedback repairs the misconceptions.
+- New sim texts (howto, assumptions, Bea's feedback, experiment 1) match the graph at 390 px in the built preview (20 and 70 °C).
+- Selkeä suomi: short sentences; lesson terms match the glossary.
+- Worked example staged; transfer hints progressive.
+- Table check, explain criteria and exit ticket match the core idea.
+- One-lesson workload.
+- No screenshots existed for this language; figures judged from their text.
+- Exercises not judged (separate review).

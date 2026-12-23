@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 1a032e8a070e9e7d
+CONTENT-HASH: ffed5da2cea05f8b
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the captures show only T = 20 °C (zero change); the warm and cold colours of the shaded spheres and rod were not captured, so their contrast against the pale backdrop is unchecked — add a capture at 120 °C and −40 °C next time.
+- [Minor] inquiry.json howto, model, feedback — sama suure on sekä "keskimääräinen etäisyys" että "keskietäisyys". Selitä kerran: "Punainen katkoviiva on keskietäisyys eli hiukkasten keskimääräinen etäisyys."
+- [Minor] inquiry.json howto ja palaute — "hila" ja "hiukkashila" ovat selittämättömiä uusia sanoja. Kirjoita "Mikromallin ja sauvan katkoviiva on …" ja "Simulaation mikromalli piirtää värähtelyn symmetrisenä."
+- [Minor] inquiry.json howto — "potentiaalienergia" ja "sidos" tulevat ilman selitystä. Lisää esimerkiksi: "Sidos tarkoittaa voimia, jotka pitävät kaksi hiukkasta yhdessä."
 
 ## Checked
-- Delta (sim.js drawing only: gradient backdrop, shaded spheres, rod with support and shadow, plot on a white card with glow and halo). Opened sim-1280, sim-390, sim-t100-390, sim-t50-1280 and lab-1280. At 390 and 1280 px the canvas text is legible, nothing is clipped or overlapping, the rod, ΔL axis, lines and red point are distinct, the particle shading stays simple and the hierarchy is unchanged. The layout around the sim (controls, readout, closed boxes) survived. The text and the figures did not change.
+- Delta (potential energy graph added to the sim; howto, model, feedback, experiment intro). Captures: sim-390, sim-t100-390, stage-tutki-390-1, open-ennusta-1280-2.
+- Own extra captures at 390 px: canvas with aluminium at 120 °C, and the opened "Käyttöohje" text.
+- Finnish canvas labels are KaTeX; nothing is clipped or overlapping; the layout around the sim survived.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
