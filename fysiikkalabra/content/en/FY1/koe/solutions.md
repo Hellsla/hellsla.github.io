@@ -227,7 +227,7 @@ The relative uncertainty of Elina's speed is $\tfrac{0.2}{3.2} \approx 6\,\%$, b
 **Model answer:** Five results lie between $13.9$ and $14.5\,\text{s}$, but $16.8\,\text{s}$ is more than $2\,\text{s}$ greater, which the variation of the reaction time does not explain. One swing takes about $1.42\,\text{s}$, and $16.8\,\text{s} : 1.42\,\text{s} \approx 12$: the person timing has probably counted two swings too many. The result is checked with the person who did the timing; when the cause is confirmed, the result is left out of the mean, and leaving it out with the reasons is recorded in the report.
 
 ### b)
-**Given:** $t_{10}$: $14.2$; $14.5$; $13.9$; $14.4$; $14.1\,\text{s}$ (gross error removed)
+**Given:** the results $t_{10}$ of students $1$–$5$: $14.2$; $14.5$; $13.9$; $14.4$; $14.1\,\text{s}$
 **Find:** the duration of one swing $T$ and its uncertainty $\Delta T$
 **Principle:** The mean of the repeats is the best estimate. In this course the spread of the results is estimated by half of the range, and it is used as a cautious estimate of the uncertainty. One swing is a tenth of the time of ten swings, so both the mean and the uncertainty are divided by ten.
 **Formula:** $$\begin{aligned} \bar{t}_{10} &= \dfrac{t_1 + \dots + t_5}{5} \\ \Delta t_{10} &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ T &= \dfrac{\bar{t}_{10}}{10} \\ \Delta T &= \dfrac{\Delta t_{10}}{10} \end{aligned}$$

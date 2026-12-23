@@ -227,7 +227,7 @@ Elinan nopeuden suhteellinen epävarmuus on $\tfrac{0{,}2}{3{,}2} \approx 6\,\%$
 **Mallivastaus:** Viisi tulosta on välillä $13{,}9$–$14{,}5\,\text{s}$, mutta $16{,}8\,\text{s}$ on yli $2\,\text{s}$ suurempi. Reaktioajan vaihtelu ei selitä näin suurta eroa. Yksi heilahdus kestää noin $1{,}42\,\text{s}$, ja $16{,}8\,\text{s} : 1{,}42\,\text{s} \approx 12$. Mittaaja on todennäköisesti laskenut kaksi heilahdusta liikaa. Tulos tarkistetaan mittaajalta. Kun syy varmistuu, tulos jätetään pois keskiarvosta, ja poisjättö syineen kirjataan raporttiin.
 
 ### b)
-**Annettu:** $t_{10}$: $14{,}2$; $14{,}5$; $13{,}9$; $14{,}4$; $14{,}1\,\text{s}$ (karkea virhe poistettu)
+**Annettu:** opiskelijoiden $1$–$5$ tulokset $t_{10}$: $14{,}2$; $14{,}5$; $13{,}9$; $14{,}4$; $14{,}1\,\text{s}$
 **Kysytty:** yhden heilahduksen kesto $T$ ja sen epävarmuus $\Delta T$
 **Periaate:** Toistojen keskiarvo on paras arvio. Tällä kurssilla tulosten hajontaa arvioidaan vaihteluvälin puolikkaalla, ja sitä käytetään varovaisena epävarmuusarviona. Yksi heilahdus on kymmenesosa kymmenen heilahduksen ajasta. Siksi sekä keskiarvo että epävarmuus jaetaan kymmenellä.
 **Kaava:** $$\begin{aligned} \bar{t}_{10} &= \dfrac{t_1 + \dots + t_5}{5} \\ \Delta t_{10} &= \dfrac{t_\text{max} - t_\text{min}}{2} \\ T &= \dfrac{\bar{t}_{10}}{10} \\ \Delta T &= \dfrac{\Delta t_{10}}{10} \end{aligned}$$

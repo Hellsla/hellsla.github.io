@@ -461,7 +461,7 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "Assume that the error in the result $16.8\\,\\text{s}$ has been confirmed and the result is left out. Give the duration $T$ of one swing with its uncertainty.",
+     "text": "In this part, use only the results of students $1$–$5$. Give the duration $T$ of one swing with its uncertainty.",
      "answer": [
       {
        "name": "T",
