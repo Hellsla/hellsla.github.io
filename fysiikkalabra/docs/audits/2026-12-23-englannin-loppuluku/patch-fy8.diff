@@ -1,0 +1,820 @@
+diff --git a/fysiikkalabra/content/en/FY8/fy8-1/inquiry.json b/fysiikkalabra/content/en/FY8/fy8-1/inquiry.json
+index 27d9f9532..100a607ed 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-1/inquiry.json
++++ b/fysiikkalabra/content/en/FY8/fy8-1/inquiry.json
+@@ -105,7 +105,7 @@
+       "stage": "tutki",
+       "type": "sim",
+       "text": "Illuminate a metal plate with different wavelengths and intensities. Observe whether electrons are released, how many, and with how much energy.",
+-      "howto": "Energies are in electronvolts ($\\text{eV}$). It is a convenient unit for the small energies of photons and electrons: $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. Adjust the wavelength $\\lambda$ and the intensity of the light and choose the metal. The lamp sends photons as wavy arrows whose colour is the colour of the light; ultraviolet, which the eye cannot see, is drawn in violet. The blue dots are released electrons. On the right (below on a phone) the energies are to scale: the left bar is the energy of one photon $hf$, the right one is the work function $W$ of the electron, and on top of it is the maximum kinetic energy $E_\\text{k,max}$. The readouts show the frequency, the photon energy, the work function, the maximum kinetic energy and the number of electrons released per second in the picture. The *retarding voltage* slows the electrons down. At the stopping voltage the current is zero. *Speed* changes only the pace of the motion in the picture, not the readouts.",
++      "howto": "Energies are in electronvolts ($\\text{eV}$). It is a convenient unit for the small energies of photons and electrons: $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$. Adjust the wavelength $\\lambda$ and the intensity of the light and choose the metal. The lamp sends photons as wavy arrows whose colour is the colour of the light; ultraviolet, which the eye cannot see, is drawn in violet. The blue dots are released electrons. On the right (below on a phone) the energies are to scale: the left bar is the energy of one photon $hf$, the right one is the work function $W$ of the metal, and on top of it is the maximum kinetic energy $E_\\text{k,max}$. The readouts show the frequency, the photon energy, the work function, the maximum kinetic energy and the number of electrons released per second in the picture. The *retarding voltage* slows the electrons down. At the stopping voltage the current is zero. *Speed* changes only the pace of the motion in the picture, not the readouts.",
+       "model": "Light arrives as photons whose energy is $E = hf$. One photon gives all of its energy to one electron; the electron does not collect energy from several photons. In the model every photon with enough energy releases an electron, but in reality only a small fraction of the photons release an electron, and far more electrons are released, by a factor of billions, than in the picture. The kinetic energies of the released electrons vary, because some lose energy on their way to the surface of the metal; the readout shows the maximum. In the model the kinetic energies of the electrons are spread evenly from zero to the maximum. The work functions are typical table values: the cleanliness of a real surface changes them. The intensity of the model is the number of photons per second; in real light of the same power there are fewer photons at a short wavelength, because each photon carries more energy. The readouts are values calculated by the model. The results of the model correspond to what was measured in the experiments of the early 1900s.",
+       "calc": "The frequency of a photon is $f = \\tfrac{c}{\\lambda}$ and its energy is $E = hf = \\tfrac{hc}{\\lambda}$, where $h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$ and $c = 2.998 \\cdot 10^8\\,\\text{m/s}$. The energy in electronvolts is obtained by dividing by $1.602 \\cdot 10^{-19}\\,\\tfrac{\\text{J}}{\\text{eV}}$. If $E \\geq W$, the maximum kinetic energy is $E_\\text{k,max} = E - W$, otherwise no electrons are released. In the picture $0.4$ photons arrive per second for each percentage point of intensity, so at an intensity of $50\\,\\%$ there are $20$ per second."
+     },
+diff --git a/fysiikkalabra/content/en/FY8/fy8-10/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-10/exercises/exercises.json
+index 6460eb18c..eab277d02 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-10/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-10/exercises/exercises.json
+@@ -100,7 +100,7 @@
+       "tolerance": 0.02,
+       "choices": [
+         {
+-          "text": "These nuclei have the greatest binding energy $E_\\text{B}$ of the whole nucleus of all nuclei, even greater than the uranium nucleus, because they are tightly bound.",
++          "text": "These nuclei have the greatest total binding energy $E_\\text{B}$ of all nuclei, even greater than the uranium nucleus, because they are tightly bound.",
+           "feedback": "The binding energy of the whole nucleus grows with the number of nucleons, so for uranium-238 it is about $1800\\,\\text{MeV}$ and for iron-56 only about $490\\,\\text{MeV}$. The peak concerns the binding energy per nucleon."
+         },
+         {
+diff --git a/fysiikkalabra/content/en/FY8/fy8-10/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-10/exercises/solutions.md
+index 4e16b49a1..720f004cf 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-10/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-10/exercises/solutions.md
+@@ -543,15 +543,15 @@ $$
+ $$. Energy is released because helium-4 is much higher in the graph than deuterium: this is the source of the energy of fusion.
+ 
+ ## fy8-10-L3-03
+-**Given:** mass of the water $m = 1.00\,\text{kg}$, initial temperature $80.0\,{}^\circ\text{C}$, final temperature $20.0\,{}^\circ\text{C}$, specific heat capacity $c_\text{v} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, speed of light $c = 2.998 \cdot 10^{8}\,\text{m/s}$
++**Given:** mass of the water $m = 1.00\,\text{kg}$, initial temperature $80.0\,{}^\circ\text{C}$, final temperature $20.0\,{}^\circ\text{C}$, specific heat capacity $c_\text{w} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, speed of light $c = 2.998 \cdot 10^{8}\,\text{m/s}$
+ 
+ **Asked:** the decrease $\Delta m$ of the mass of the water, in the unit $10^{-12}\,\text{kg}$
+ 
+-**Principle:** As it cools, the water gives off heat $Q = c_\text{v} m \Delta T$, and its internal energy decreases by the same amount, because the state of matter does not change. The equivalence of mass and energy applies to every change of energy, so the mass decreases by $\tfrac{Q}{c^2}$.
++**Principle:** As it cools, the water gives off heat $Q = c_\text{w} m \Delta T$, and its internal energy decreases by the same amount, because the state of matter does not change. The equivalence of mass and energy applies to every change of energy, so the mass decreases by $\tfrac{Q}{c^2}$.
+ 
+-**Formula:** $Q = c_\text{v} m \Delta T$ and $Q = \Delta m\,c^2$, so $\Delta m = \dfrac{c_\text{v} m \Delta T}{c^2}$
++**Formula:** $Q = c_\text{w} m \Delta T$ and $Q = \Delta m\,c^2$, so $\Delta m = \dfrac{c_\text{w} m \Delta T}{c^2}$
+ 
+-**Unit conversions:** $c_\text{v} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}}$; the change of temperature is the same in degrees Celsius and in kelvins: $\Delta T = 80.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 60.0\,\text{K}$.
++**Unit conversions:** $c_\text{w} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}}$; the change of temperature is the same in degrees Celsius and in kelvins: $\Delta T = 80.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 60.0\,\text{K}$.
+ 
+ **Substitution:** $\Delta m = \dfrac{4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 1.00\,\text{kg} \cdot 60.0\,\text{K}}{(2.998 \cdot 10^{8}\,\text{m/s})^2} = \dfrac{2.514 \cdot 10^{5}\,\text{J}}{8.988 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2}} = 2.797 \cdot 10^{-12}\,\text{kg}$
+ 
+diff --git a/fysiikkalabra/content/en/FY8/fy8-11/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-11/exercises/solutions.md
+index 82d972185..1aaf0a7df 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-11/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-11/exercises/solutions.md
+@@ -535,7 +535,7 @@ In the products the nucleons are bound more loosely, so the binding energy decre
+ 
+ Carbon-12 is a light nucleus to the left of the peak of the binding energy graph, so its splitting moves nucleons down the graph. The reverse reaction, the fusion of three helium-4 nuclei, releases the same energy.
+ 
+-The reason that the binding energy is released when the nucleus splits is incorrect: binding energy is needed to break the nucleus up. The reason that a splitting always requires energy is incorrect, because the fission of uranium-235 releases energy.
++The argument that the binding energy is released when the nucleus splits is incorrect: binding energy is needed to break the nucleus up. The argument that a splitting always requires energy is incorrect, because the fission of uranium-235 releases energy.
+ 
+ The number of nucleons is $12$ on both sides, but that does not explain the energy, because the energy comes from the change in binding energy.
+ 
+diff --git a/fysiikkalabra/content/en/FY8/fy8-12/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-12/exercises/exercises.json
+index 806abdc22..83e521a06 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-12/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-12/exercises/exercises.json
+@@ -261,7 +261,7 @@
+       "id": "fy8-12-L2-06",
+       "level": 2,
+       "core": true,
+-      "text": "A student studies the ability of lead to attenuate the gamma radiation of caesium-137. She places lead plates between the source and a GM tube and counts the pulses for $60\\,\\text{s}$ (table, example data). The background radiation is $50$ pulses in $60\\,\\text{s}$.\n\na) Subtract the background radiation and calculate the net pulse counts.\n\nb) Draw on paper the net pulse count as a function of the thickness of lead and read from the graph the thickness at which the net pulse count has halved from the original.\n\nc) Calculate the half-value thickness from each measurement with thicknesses $3$–$15\\,\\text{mm}$ using the formula $d_{1/2} = \\dfrac{d \\cdot \\ln 2}{\\ln \\tfrac{N_0 - N_\\text{t}}{N - N_\\text{t}}}$ and take their mean. Here $N_0$ is the pulse count without lead, $N$ the pulse count behind the lead and $N_\\text{t}$ the pulse count of the background radiation.\n\nEnter in the box the mean of part c) in millimetres.",
++      "text": "A student studies the ability of lead to attenuate the gamma radiation of caesium-137. She places lead plates between the source and a GM tube and counts the pulses for $60\\,\\text{s}$ (table, example data). The background radiation is $50$ pulses in $60\\,\\text{s}$.\n\na) Subtract the background radiation and calculate the net pulse counts.\n\nb) Draw on paper the net pulse count as a function of the thickness of lead and read from the graph the thickness at which the net pulse count has halved from the original.\n\nc) Calculate the half-value thickness from each measurement with thicknesses $3$–$15\\,\\text{mm}$ using the formula $d_{1/2} = \\dfrac{d \\cdot \\ln 2}{\\ln \\tfrac{N_0 - N_\\text{b}}{N - N_\\text{b}}}$ and take their mean. Here $N_0$ is the pulse count without lead, $N$ the pulse count behind the lead and $N_\\text{b}$ the pulse count of the background radiation.\n\nEnter in the box the mean of part c) in millimetres.",
+       "kind": [
+         "data",
+         "graph"
+@@ -337,7 +337,7 @@
+     {
+       "id": "fy8-12-L2-08",
+       "level": 2,
+-      "text": "Source material: <a href=\"https://english.autoriteitnvs.nl/latest/news/2021/12/16/do-you-have-a-quantum-pendant-anti%2D5g-pendant-or-a-negative-ion-jewellery-item-or-sleep-mask-if-so-store-it-away-safely\" target=\"_blank\" rel=\"noopener\">ANVS (Authority for Nuclear Safety and Radiation Protection, Netherlands): news item of 16 December 2021, “Do you have a ‘Quantum Pendant’ anti-5G pendant or a ‘negative ion’ jewellery item or sleep mask?”</a> (accessed 16 November 2026)\n\nThe Dutch authority announced ten products sold as jewellery or a sleep mask, for example a “Quantum Pendant” sold as anti-5G, and “negative ion” bracelets, necklaces and a sleep mask. The National Institute for Public Health and the Environment (RIVM) studied the products and found that they contain radioactive materials and emit ionizing radiation continuously. The measured radiation level was low and the risk of health problems low, but wearing one continuously for a long time (a year, $24\\,\\text{h}$ a day) could give the skin an exposure above the strict Dutch limit for skin exposure. The sale of the products is prohibited, and owners are told to stop wearing them, to store them sealed in a closed cabinet and not to throw them in household waste.\n\na) Judging by the names of the products, say what they claimed to do, and say what the authority found. Keep the claim inferred from the names apart from the authority's finding.\n\nb) The 5G signal of a mobile network is a radio wave. Assume that its frequency is $3.5\\,\\text{GHz}$. Calculate the energy of one radio-wave photon $E = hf$ in electronvolts and compare it with the energy needed to remove an electron from an atom, which is of the order of $10\\,\\text{eV}$, and with the energy of a gamma photon of a radioactive substance, which is of the order of $10^5$–$10^6\\,\\text{eV}$. Explain why one of these radiations ionizes and the other does not, however great the intensity of the radio waves.\n\nc) Describe how the radiation exposure of the skin from the product could be measured. Mention the type of instrument and the measuring distance, how the background is taken into account, what is needed of the measured pulse rate or dose rate, and how the type of radiation would be identified.\n\nd) What evidence would be needed for the claimed health effects of the product? Also explain why a pendant cannot protect against 5G radiation, and classify the claim as a physically false claim or a real effect.\n\nEnter in the box the photon energy of part b) in microelectronvolts ($1\\,\\mu\\text{eV} = 10^{-6}\\,\\text{eV}$).",
++      "text": "Source material: <a href=\"https://english.autoriteitnvs.nl/latest/news/2021/12/16/do-you-have-a-quantum-pendant-anti%2D5g-pendant-or-a-negative-ion-jewellery-item-or-sleep-mask-if-so-store-it-away-safely\" target=\"_blank\" rel=\"noopener\">ANVS (Authority for Nuclear Safety and Radiation Protection, Netherlands): news item of 16 December 2021, “Do you have a ‘Quantum Pendant’ anti-5G pendant or a ‘negative ion’ jewellery item or sleep mask?”</a> (accessed 16 November 2026)\n\nThe Dutch authority issued a notice about ten products sold as jewellery or a sleep mask, for example a “Quantum Pendant” sold as anti-5G, and “negative ion” bracelets, necklaces and a sleep mask. The National Institute for Public Health and the Environment (RIVM) studied the products and found that they contain radioactive materials and emit ionizing radiation continuously. The measured radiation level was low and the risk of health problems low, but wearing one continuously for a long time (a year, $24\\,\\text{h}$ a day) could give the skin an exposure above the strict Dutch limit for skin exposure. The sale of the products is prohibited, and owners are told to stop wearing them, to store them sealed in a closed cabinet and not to throw them in household waste.\n\na) Judging by the names of the products, say what they claimed to do, and say what the authority found. Keep the claim inferred from the names apart from the authority's finding.\n\nb) The 5G signal of a mobile network is a radio wave. Assume that its frequency is $3.5\\,\\text{GHz}$. Calculate the energy of one radio-wave photon $E = hf$ in electronvolts and compare it with the energy needed to remove an electron from an atom, which is of the order of $10\\,\\text{eV}$, and with the energy of a gamma photon of a radioactive substance, which is of the order of $10^5$–$10^6\\,\\text{eV}$. Explain why one of these radiations ionizes and the other does not, however great the intensity of the radio waves.\n\nc) Describe how the radiation exposure of the skin from the product could be measured. Mention the type of instrument and the measuring distance, how the background is taken into account, what must be determined from the measured pulse rate or dose rate, and how the type of radiation would be identified.\n\nd) What evidence would be needed for the claimed health effects of the product? Also explain why a pendant cannot protect against 5G radiation, and classify the claim as a physically false claim or a real effect.\n\nEnter in the box the photon energy of part b) in microelectronvolts ($1\\,\\mu\\text{eV} = 10^{-6}\\,\\text{eV}$).",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/en/FY8/fy8-12/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-12/exercises/solutions.md
+index 896acf1a8..3d4a4952c 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-12/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-12/exercises/solutions.md
+@@ -112,17 +112,17 @@ $$
+ $$.
+ 
+ ## fy8-12-L2-01
+-**Given:** pulse count near the source $N = 1260$, pulse count of the background radiation $N_\text{t} = 72$, both in the time $t = 3.00\,\text{min}$
++**Given:** pulse count near the source $N = 1260$, pulse count of the background radiation $N_\text{b} = 72$, both in the time $t = 3.00\,\text{min}$
+ 
+ **Asked:** the pulse rate $R$ caused by the radiation of the source in the unit $\tfrac{1}{\text{s}}$
+ 
+ **Principle:** A GM counter counts all ionising events, so the reading measured near the source also includes background radiation. The contribution of the source, the net pulse count, is obtained by subtracting the pulses of the background, and the pulse rate is the pulse count divided by the measuring time.
+ 
+-**Formula:** $N_\text{net} = N - N_\text{t}$, from which:
++**Formula:** $N_\text{net} = N - N_\text{b}$, from which:
+ 
+ $$\begin{aligned}
+ R &= \dfrac{N_\text{net}}{t} \\
+-&= \dfrac{N - N_\text{t}}{t}
++&= \dfrac{N - N_\text{b}}{t}
+ \end{aligned}$$
+ 
+ **Conversions:** $t = 3.00\,\text{min} = 3.00 \cdot 60\,\text{s} = 180\,\text{s}$
+@@ -134,7 +134,7 @@ R &= \dfrac{N_\text{net}}{t} \\
+ **Reasonableness:** The total pulse rate is ${1260 : 180}\,\text{s} = 7.0\,\tfrac{1}{\text{s}}$ and the background ${72 : 180}\,\text{s} = 0.40\,\tfrac{1}{\text{s}}$; the difference is $6.6\,\tfrac{1}{\text{s}}$. The share of the background is small but not insignificant.
+ 
+ ## fy8-12-L2-02
+-**Given:** thickness of lead $d_\text{Pb} = 10\,\text{mm}$ and half-value thickness $d_{1/2,\text{Pb}} = 5.5\,\text{mm}$, thickness of concrete $d_\text{b} = 20\,\text{cm}$ and half-value thickness $d_{1/2,\text{b}} = 3.9\,\text{cm}$, narrow beam
++**Given:** thickness of lead $d_\text{Pb} = 10\,\text{mm}$ and half-value thickness $d_{1/2,\text{Pb}} = 5.5\,\text{mm}$, thickness of concrete $d_\text{c} = 20\,\text{cm}$ and half-value thickness $d_{1/2,\text{c}} = 3.9\,\text{cm}$, narrow beam
+ 
+ **Asked:** the fraction of radiation passing through both barriers, $\tfrac{I_2}{I_0}$, as a percentage
+ 
+@@ -143,11 +143,11 @@ R &= \dfrac{N_\text{net}}{t} \\
+ **Formula:** $I_1 = I_0 \left(\tfrac{1}{2}\right)^{d_\text{Pb}/d_{1/2,\text{Pb}}}$, from which:
+ 
+ $$\begin{aligned}
+-&I_2 = I_1 \left(\tfrac{1}{2}\right)^{d_\text{b}/d_{1/2,\text{b}}} \\
+-&\dfrac{I_2}{I_0} = \left(\tfrac{1}{2}\right)^{\frac{d_\text{Pb}}{d_{1/2,\text{Pb}}} + \frac{d_\text{b}}{d_{1/2,\text{b}}}}
++&I_2 = I_1 \left(\tfrac{1}{2}\right)^{d_\text{c}/d_{1/2,\text{c}}} \\
++&\dfrac{I_2}{I_0} = \left(\tfrac{1}{2}\right)^{\frac{d_\text{Pb}}{d_{1/2,\text{Pb}}} + \frac{d_\text{c}}{d_{1/2,\text{c}}}}
+ \end{aligned}$$
+ 
+-**Conversions:** $d_\text{b} = 20\,\text{cm} = 200\,\text{mm}$ and $d_{1/2,\text{b}} = 3.9\,\text{cm} = 39\,\text{mm}$; the ratio of each barrier is calculated in the same units. Finally $1 = 100\,\%$.
++**Conversions:** $d_\text{c} = 20\,\text{cm} = 200\,\text{mm}$ and $d_{1/2,\text{c}} = 3.9\,\text{cm} = 39\,\text{mm}$; the ratio of each barrier is calculated in the same units. Finally $1 = 100\,\%$.
+ 
+ **Substitution:** $\dfrac{I_2}{I_0} = \left(\tfrac{1}{2}\right)^{10\,\text{mm} / 5.5\,\text{mm} + 200\,\text{mm} / 39\,\text{mm}} = \left(\tfrac{1}{2}\right)^{1.8182 + 5.1282} = \left(\tfrac{1}{2}\right)^{6.9464} = 0.0081083 = 0.81083\,\%$
+ 
+@@ -156,18 +156,18 @@ $$\begin{aligned}
+ **Reasonableness:** The barriers contain almost seven half-value thicknesses in total, and $\left(\tfrac{1}{2}\right)^{7} = \tfrac{1}{128} \approx 0.78\,\%$. The result is slightly greater, because there are a little under seven half-value thicknesses.
+ 
+ ## fy8-12-L2-03
+-**Given:** pulse count without a barrier $N_0 = 480$, behind lead $N = 105$, background radiation $N_\text{t} = 5$, all in periods of $10\,\text{s}$; thickness of lead $d = 12\,\text{mm}$
++**Given:** pulse count without a barrier $N_0 = 480$, behind lead $N = 105$, background radiation $N_\text{b} = 5$, all in periods of $10\,\text{s}$; thickness of lead $d = 12\,\text{mm}$
+ 
+ **Asked:** the half-value thickness $d_{1/2}$ of lead in millimetres
+ 
+-**Principle:** Lead attenuates only the radiation of the source, not the background, so the net pulse counts $N_0 - N_\text{t}$ and $N - N_\text{t}$ are substituted into the attenuation law. They are proportional to the intensities. The half-value thickness is in the exponent, so it is solved with a logarithm.
++**Principle:** Lead attenuates only the radiation of the source, not the background, so the net pulse counts $N_0 - N_\text{b}$ and $N - N_\text{b}$ are substituted into the attenuation law. They are proportional to the intensities. The half-value thickness is in the exponent, so it is solved with a logarithm.
+ 
+-**Formula:** $N - N_\text{t} = (N_0 - N_\text{t}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
++**Formula:** $N - N_\text{b} = (N_0 - N_\text{b}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
+ 
+ $$\begin{aligned}
+-&\dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = 2^{d/d_{1/2}} \\
+-&\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = \dfrac{d}{d_{1/2}} \ln 2 \\
+-&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}}}
++&\dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = 2^{d/d_{1/2}} \\
++&\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = \dfrac{d}{d_{1/2}} \ln 2 \\
++&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}}}
+ \end{aligned}$$
+ 
+ **Conversions:** Not needed: the pulse counts are from periods of equal length, so their ratio is a pure number, and the thickness is in millimetres.
+@@ -181,20 +181,20 @@ $$\begin{aligned}
+ ## fy8-12-L2-04
+ **Given:** thickness of lead $d_\text{Pb} = 10\,\text{mm}$, half-value thicknesses $5.5\,\text{mm}$ for lead and $39\,\text{mm}$ for concrete
+ 
+-**Asked:** the thickness $d_\text{b}$ of the concrete wall in millimetres
++**Asked:** the thickness $d_\text{c}$ of the concrete wall in millimetres
+ 
+ **Principle:** Two barriers attenuate equally much when they let through the same fraction. The fraction that gets through is $\left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, so the fractions are the same when both barriers contain the same number of half-value thicknesses.
+ 
+-**Formula:** $\left(\tfrac{1}{2}\right)^{d_\text{b}/d_{1/2,\text{b}}} = \left(\tfrac{1}{2}\right)^{d_\text{Pb}/d_{1/2,\text{Pb}}}$, from which:
++**Formula:** $\left(\tfrac{1}{2}\right)^{d_\text{c}/d_{1/2,\text{c}}} = \left(\tfrac{1}{2}\right)^{d_\text{Pb}/d_{1/2,\text{Pb}}}$, from which:
+ 
+ $$\begin{aligned}
+-&\dfrac{d_\text{b}}{d_{1/2,\text{b}}} = \dfrac{d_\text{Pb}}{d_{1/2,\text{Pb}}} \\
+-&d_\text{b} = \dfrac{d_\text{Pb}}{d_{1/2,\text{Pb}}} \cdot d_{1/2,\text{b}}
++&\dfrac{d_\text{c}}{d_{1/2,\text{c}}} = \dfrac{d_\text{Pb}}{d_{1/2,\text{Pb}}} \\
++&d_\text{c} = \dfrac{d_\text{Pb}}{d_{1/2,\text{Pb}}} \cdot d_{1/2,\text{c}}
+ \end{aligned}$$
+ 
+ **Conversions:** Not needed: all thicknesses are in millimetres.
+ 
+-**Substitution:** $d_\text{b} = \dfrac{10\,\text{mm}}{5.5\,\text{mm}} \cdot 39\,\text{mm} = 1.8182 \cdot 39\,\text{mm} = 70.909\,\text{mm}$
++**Substitution:** $d_\text{c} = \dfrac{10\,\text{mm}}{5.5\,\text{mm}} \cdot 39\,\text{mm} = 1.8182 \cdot 39\,\text{mm} = 70.909\,\text{mm}$
+ 
+ **Answer:** $71\,\text{mm}$, two significant figures like the half-value thicknesses.
+ 
+@@ -228,24 +228,24 @@ $$\begin{aligned}
+ $$ and the beta particle about $1.0 \cdot 10^{6} : 34 : 360 \approx 82$ ion pairs; the ratio is about $480$. This is why an alpha particle stops within such a short distance and damages cells in a concentrated way.
+ 
+ ## fy8-12-L3-02
+-**Given:** pulse rate without a shield $R_0 = 2400\,\text{min}^{-1}$, behind $d_1 = 11.0\,\text{mm}$ of lead $R_1 = 630\,\text{min}^{-1}$, background radiation $R_\text{t} = 30\,\text{min}^{-1}$
++**Given:** pulse rate without a shield $R_0 = 2400\,\text{min}^{-1}$, behind $d_1 = 11.0\,\text{mm}$ of lead $R_1 = 630\,\text{min}^{-1}$, background radiation $R_\text{b} = 30\,\text{min}^{-1}$
+ 
+ **Asked:** the thickness $d$ of the lead shield at which the pulse rate caused by the source is $30\,\text{min}^{-1}$
+ 
+ **Principle:** Lead attenuates only the radiation of the source, so the background is subtracted first: the net pulse rates are $2370$ and $600$ pulses per minute. They follow the attenuation law, so the measurements first give the half-value thickness and with it the required thickness. Both are solved with a logarithm.
+ 
+-**Formula:** $R_1 - R_\text{t} = (R_0 - R_\text{t}) \left(\tfrac{1}{2}\right)^{d_1/d_{1/2}}$, from which:
++**Formula:** $R_1 - R_\text{b} = (R_0 - R_\text{b}) \left(\tfrac{1}{2}\right)^{d_1/d_{1/2}}$, from which:
+ 
+ $$\begin{aligned}
+-&\ln \dfrac{R_0 - R_\text{t}}{R_1 - R_\text{t}} = \dfrac{d_1}{d_{1/2}} \ln 2 \\
+-&d_{1/2} = \dfrac{d_1 \ln 2}{\ln \dfrac{R_0 - R_\text{t}}{R_1 - R_\text{t}}}
++&\ln \dfrac{R_0 - R_\text{b}}{R_1 - R_\text{b}} = \dfrac{d_1}{d_{1/2}} \ln 2 \\
++&d_{1/2} = \dfrac{d_1 \ln 2}{\ln \dfrac{R_0 - R_\text{b}}{R_1 - R_\text{b}}}
+ \end{aligned}$$
+ 
+ In the same way the required net count rate $30\,\text{min}^{-1}$ gives the thickness
+ 
+ $$\begin{aligned}
+-&\left(\tfrac{1}{2}\right)^{d/d_{1/2}} = \dfrac{R_\text{t}}{R_0 - R_\text{t}} \\
+-&d = \dfrac{d_{1/2} \ln \dfrac{R_0 - R_\text{t}}{R_\text{t}}}{\ln 2}
++&\left(\tfrac{1}{2}\right)^{d/d_{1/2}} = \dfrac{R_\text{b}}{R_0 - R_\text{b}} \\
++&d = \dfrac{d_{1/2} \ln \dfrac{R_0 - R_\text{b}}{R_\text{b}}}{\ln 2}
+ \end{aligned}$$
+ 
+ **Conversions:** Not needed: all pulse rates are in pulses per minute and the thicknesses in millimetres.
+@@ -283,7 +283,7 @@ $$\begin{aligned}
+ An aluminium plate, a lead plate and a concrete wall are thicker, so they stop beta particles as well as alpha particles. The speed or the small mass of a particle does not prevent it from losing energy by ionising, and stopping is based on ionisation and not on electric repulsion.
+ 
+ ## fy8-12-L1-07
+-**Given:** measuring time $t = 45\,\text{s}$, pulse count $N = 1215$, pulse rate of the background radiation $R_\text{t} = 90\,\text{min}^{-1}$
++**Given:** measuring time $t = 45\,\text{s}$, pulse count $N = 1215$, pulse rate of the background radiation $R_\text{b} = 90\,\text{min}^{-1}$
+ 
+ **Asked:** the pulse rate $R$ caused by the radiation of the source in the unit $\text{min}^{-1}$
+ 
+@@ -292,8 +292,8 @@ An aluminium plate, a lead plate and a concrete wall are thicker, so they stop b
+ **Formula:** $R_\text{tot} = \dfrac{N}{t}$, from which:
+ 
+ $$\begin{aligned}
+-R &= R_\text{tot} - R_\text{t} \\
+-&= \dfrac{N}{t} - R_\text{t}
++R &= R_\text{tot} - R_\text{b} \\
++&= \dfrac{N}{t} - R_\text{b}
+ \end{aligned}$$
+ 
+ **Conversions:** $t = 45\,\text{s} = \dfrac{45}{60}\,\text{min} = 0.75\,\text{min}$, so that the pulse rates are in the same unit.
+@@ -356,7 +356,7 @@ Reasonableness: the iron shield has only two and a half half-value thicknesses,
+ **Reasonableness:** There are ten times as many pulses as in one period, so the relative uncertainty decreases by the factor $\sqrt{10} = 3.16$: $14.4\,\% : 3.16 = 4.5\,\%$, as calculated. So a longer measurement gives a more accurate result.
+ 
+ ## fy8-12-L2-06
+-**Given:** thicknesses of lead $d = 0$, $3$, $6$, $9$, $12$ and $15\,\text{mm}$ and pulses in $60\,\text{s}$ $1850$, $1290$, $890$, $640$, $440$ and $315$; pulse count of the background radiation $N_\text{t} = 50$
++**Given:** thicknesses of lead $d = 0$, $3$, $6$, $9$, $12$ and $15\,\text{mm}$ and pulses in $60\,\text{s}$ $1850$, $1290$, $890$, $640$, $440$ and $315$; pulse count of the background radiation $N_\text{b} = 50$
+ 
+ **Asked:** the half-value thickness $d_{1/2}$ of lead in millimetres (the mean of part c))
+ 
+@@ -366,12 +366,12 @@ Reasonableness: the iron shield has only two and a half half-value thicknesses,
+ 
+ At the value $900$ the curve passes between the thicknesses $3\,\text{mm}$ ($1240$) and $6\,\text{mm}$ ($840$): linear interpolation gives $3\,\text{mm} + \dfrac{1240 - 900}{1240 - 840} \cdot 3\,\text{mm} = 5.6\,\text{mm}$. So the half-value thickness read from the graph is about $5.6\,\text{mm}$.
+ 
+-**Formula:** $N - N_\text{t} = (N_0 - N_\text{t}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
++**Formula:** $N - N_\text{b} = (N_0 - N_\text{b}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
+ 
+ $$\begin{aligned}
+-&\dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = 2^{d/d_{1/2}} \\
+-&\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = \dfrac{d}{d_{1/2}} \ln 2 \\
+-&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}}}
++&\dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = 2^{d/d_{1/2}} \\
++&\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = \dfrac{d}{d_{1/2}} \ln 2 \\
++&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}}}
+ \end{aligned}$$
+ 
+ **Conversions:** Not needed: the pulse counts are from periods of equal length and the thicknesses are in millimetres.
+@@ -448,7 +448,7 @@ So the pendant does not protect against 5G, but it brings ionizing radiation clo
+ **Reasonableness:** Order of magnitude: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, and dividing by $1.6 \cdot 10^{-19}$ gives about $1.5 \cdot 10^{-5}\,\text{eV}$, as calculated. The energy of a radio-frequency photon is millionths of an electronvolt, nowhere near the $10\,\text{eV}$ or more that ionization needs.
+ 
+ ## fy8-12-L3-04
+-**Given:** source caesium-137 ($662\,\text{keV}$), thicknesses $d = 0$, $6$, $12$, $18$, $24$ and $30\,\text{mm}$ and pulses in $60\,\text{s}$ $2640$, $1895$, $1330$, $950$, $685$ and $495$; background $N_\text{t} = 40$; half-value thicknesses of the table: lead $5.5\,\text{mm}$, iron $12\,\text{mm}$, aluminium $34\,\text{mm}$, concrete $39\,\text{mm}$, water $81\,\text{mm}$
++**Given:** source caesium-137 ($662\,\text{keV}$), thicknesses $d = 0$, $6$, $12$, $18$, $24$ and $30\,\text{mm}$ and pulses in $60\,\text{s}$ $2640$, $1895$, $1330$, $950$, $685$ and $495$; background $N_\text{b} = 40$; half-value thicknesses of the table: lead $5.5\,\text{mm}$, iron $12\,\text{mm}$, aluminium $34\,\text{mm}$, concrete $39\,\text{mm}$, water $81\,\text{mm}$
+ 
+ **Asked:** the mean half-value thickness $d_{1/2}$ in millimetres, the material of the plates, the thickness that drops the net pulse count to one per cent, and why the thickest measurement is the most uncertain
+ 
+@@ -460,12 +460,12 @@ The range of beta particles is short, so their pulse count would drop almost to
+ 
+ A steady halving is the attenuation of gamma radiation, and the curve is still clearly above zero at the thickness $30\,\text{mm}$, so it is not a matter of a range. So the radiation is gamma and not beta (part a).
+ 
+-**Formula:** $N - N_\text{t} = (N_0 - N_\text{t}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
++**Formula:** $N - N_\text{b} = (N_0 - N_\text{b}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
+ 
+ $$\begin{aligned}
+-&\dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = 2^{d/d_{1/2}} \\
+-&\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = \dfrac{d}{d_{1/2}} \ln 2 \\
+-&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}}}
++&\dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = 2^{d/d_{1/2}} \\
++&\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = \dfrac{d}{d_{1/2}} \ln 2 \\
++&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}}}
+ \end{aligned}$$
+ 
+ Thickness for a given fraction $p$: $\left(\tfrac{1}{2}\right)^{d/d_{1/2}} = p$, from which $d = d_{1/2} \cdot \dfrac{\ln (1 : p)}{\ln 2}$
+@@ -489,7 +489,7 @@ Justification of part d): with the thickest plate there are few pulses, so the r
+ 
+ Activity is the number of decays per second, and by assumption each decay emits one photon, so the photons per second of the source are obtained by dividing the pulse rate by the fraction that reaches the tube.
+ 
+-**Formula:** $R = \dfrac{N_\text{s,mean} - N_\text{t,mean}}{t}$, from which:
++**Formula:** $R = \dfrac{N_\text{s,mean} - N_\text{b,mean}}{t}$, from which:
+ 
+ $$\begin{aligned}
+ T &= \left(\tfrac{1}{2}\right)^{d/d_{1/2}} \\
+diff --git a/fysiikkalabra/content/en/FY8/fy8-13/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-13/exercises/exercises.json
+index 65fd6b008..6e0fddea0 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-13/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-13/exercises/exercises.json
+@@ -246,7 +246,7 @@
+     {
+       "id": "fy8-13-L2-07",
+       "level": 2,
+-      "text": "An alpha-emitting substance has accumulated in the liver of a worker, with mass $1.8\\,\\text{kg}$. The liver absorbs an energy of $0.63\\,\\text{mJ}$ from alpha radiation in a year. The question is the equivalent dose of the liver.\n\nThe student's solution: $D = \\dfrac{0.63\\,\\text{mJ}}{1.8\\,\\text{kg}} = 0.35\\,\\text{mGy}$. Gray and sievert are the same thing, so the equivalent dose is $0.35\\,\\text{mSv}$.\n\na) What is wrong in the student's reasoning? Explain.\n\nb) Calculate the correct equivalent dose of the liver. The weighting factor of alpha radiation is $20$. Give the answer in millisieverts.\n\nThe answer box takes the result of part b).",
++      "text": "An alpha-emitting substance has accumulated in a worker's liver, which has a mass of $1.8\\,\\text{kg}$. The liver absorbs an energy of $0.63\\,\\text{mJ}$ from alpha radiation in a year. The question is the equivalent dose of the liver.\n\nThe student's solution: $D = \\dfrac{0.63\\,\\text{mJ}}{1.8\\,\\text{kg}} = 0.35\\,\\text{mGy}$. Gray and sievert are the same thing, so the equivalent dose is $0.35\\,\\text{mSv}$.\n\na) What is wrong in the student's reasoning? Explain.\n\nb) Calculate the correct equivalent dose of the liver. The weighting factor of alpha radiation is $20$. Give the answer in millisieverts.\n\nThe answer box takes the result of part b).",
+       "kind": [
+         "error"
+       ],
+@@ -431,7 +431,7 @@
+         "reasoning"
+       ],
+       "figure": "fy8-13/vaimennus",
+-      "text": "The concrete wall of a room with a radiation source is $20\\,\\text{cm}$ thick, and the workstation is right behind the wall. The figure shows the dose rate $\\dot{H}$ behind a concrete wall as a function of the thickness $d$ of the wall, when the distance from the source is the same as at the workstation. The worker's dose during a shift may be at most $20\\,\\mu\\text{Sv}$ (example value). Assume that the dose rate stays constant throughout the shift and that scattering and other radiation sources are ignored.\n\na) Read the dose rate at the workstation from the graph.\n\nb) Calculate how long the worker may stay at the workstation during a shift. Give the answer in hours.\n\nc) The shift lasts $8\\,\\text{h}$. Deduce from the graph how thick the wall must be at least so that the dose limit is not exceeded.\n\nd) Name one assumption of the model and tell why the wall should therefore be made thicker than the value of part c).\n\nThe answer box takes the result of part b).",
++      "text": "The concrete wall of a room with a radiation source is $20\\,\\text{cm}$ thick, and the workstation is right behind the wall. The figure shows the dose rate $\\dot{H}$ behind a concrete wall as a function of the thickness $d$ of the wall, when the distance from the source is the same as at the workstation. The worker's dose during a shift may be at most $20\\,\\mu\\text{Sv}$ (example value). Assume that the dose rate stays constant throughout the shift and that scattering and other radiation sources are ignored.\n\na) Read the dose rate at the workstation from the graph.\n\nb) Calculate how long the worker may stay at the workstation during a shift. Give the answer in hours.\n\nc) The shift lasts $8\\,\\text{h}$. Deduce from the graph how thick the wall must be at least so that the dose constraint is not exceeded.\n\nd) Name one assumption of the model and tell why the wall should therefore be made thicker than the value of part c).\n\nThe answer box takes the result of part b).",
+       "answer": 4.0,
+       "unit": "h",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/en/FY8/fy8-13/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-13/exercises/solutions.md
+index 058425f3b..c7805745a 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-13/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-13/exercises/solutions.md
+@@ -404,11 +404,11 @@ $$, that is, above the reference level $300\,\tfrac{\text{Bq}}{\text{m}^3}$, so
+ **Reasonableness:** Check: $4.0\,\text{mSv} \cdot \dfrac{58.75}{94} \cdot 0.80 = 4.0\,\text{mSv} \cdot 0.625 \cdot 0.80 = 2.0\,\text{mSv}$. The concentration must decrease by about $78\,\%$ (from $270$ to $58.75$), which is a large change but one that radon remediation can achieve.
+ 
+ ## fy8-13-L3-05
+-**Given:** dose rate at a distance of $1.0\,\text{m}$ behind a concrete wall from the table (at thicknesses $0$, $4.0$, $8.0$ and $12.0\,\text{cm}$: $240$, $121$, $60.5$ and $29.8\,\mu\text{Sv/h}$), distance of the workstation $r_2 = 2.0\,\text{m}$, thickness of the wall $d = 10\,\text{cm}$, dose limit $H = 25\,\mu\text{Sv}$
++**Given:** dose rate at a distance of $1.0\,\text{m}$ behind a concrete wall from the table (at thicknesses $0$, $4.0$, $8.0$ and $12.0\,\text{cm}$: $240$, $121$, $60.5$ and $29.8\,\mu\text{Sv/h}$), distance of the workstation $r_2 = 2.0\,\text{m}$, thickness of the wall $d = 10\,\text{cm}$, dose constraint $H = 25\,\mu\text{Sv}$
+ 
+ **Asked:** a) the half-value thickness of concrete $d_{1/2}$, b) the dose rate at the workstation, c) the longest working time $t$ in hours, d) one assumption that may make the working time too long
+ 
+-**Principle:** Concrete halves the dose rate at every half-value thickness, and distance reduces it according to the inverse-square law. The two effects are independent, so their factors are multiplied. The dose rate at the workstation is constant, so the permitted time is the dose limit divided by the dose rate.
++**Principle:** Concrete halves the dose rate at every half-value thickness, and distance reduces it according to the inverse-square law. The two effects are independent, so their factors are multiplied. The dose rate at the workstation is constant, so the permitted time is the dose constraint divided by the dose rate.
+ 
+ **Reading the table:** In the table $$
+ 240 \to 121 \to 60.5 \to 29.8\,\mu\text{Sv/h}
+@@ -434,7 +434,7 @@ $$
+ \end{aligned}
+ $$; c) $t = \dfrac{25\,\mu\text{Sv}}{10.61\,\mu\text{Sv/h}} = 2.357\,\text{h}$
+ 
+-**Answer:** $2.3\,\text{h}$. The exact result $2.357\,\text{h}$ is rounded down because the dose limit $25\,\mu\text{Sv}$ is a maximum: rounding up would give $2.4\,\text{h}$ and a dose of $25.5\,\mu\text{Sv}$, which would exceed the limit. The dose rate in part b) is about $11\,\mu\text{Sv/h}$.
++**Answer:** $2.3\,\text{h}$. The exact result $2.357\,\text{h}$ is rounded down because the dose constraint $25\,\mu\text{Sv}$ is a maximum: rounding up would give $2.4\,\text{h}$ and a dose of $25.5\,\mu\text{Sv}$, which would exceed the limit. The dose rate in part b) is about $11\,\mu\text{Sv/h}$.
+ 
+ **Model answer on part d):** The formula assumes that the photons hitting the concrete are either absorbed or pass through with the same proportion. In reality some of the gamma radiation scatters in the wall and the surroundings, and the scattered radiation can raise the dose rate at the workstation above the calculated value.
+ 
+@@ -532,11 +532,11 @@ $$
+ **Reasonableness:** At the thickness $10\,\text{cm}$ the dose rate is $20\,\mu\text{Sv/h}$ and at $15\,\text{cm}$ it is $10\,\mu\text{Sv/h}$. The thickness $12\,\text{cm}$ lies between them, closer to $10\,\text{cm}$, so straight interpolation would give about $16\,\mu\text{Sv/h}$. The curve is convex and runs below the straight line, so the value is slightly smaller, and the result $15\,\mu\text{Sv/h}$ is reasonable.
+ 
+ ## fy8-13-L3-06
+-**Given:** graph: dose rate behind a concrete wall as a function of thickness, thickness of the wall $d = 20\,\text{cm}$, dose limit $H = 20\,\mu\text{Sv}$, length of the shift $8\,\text{h}$
++**Given:** graph: dose rate behind a concrete wall as a function of thickness, thickness of the wall $d = 20\,\text{cm}$, dose constraint $H = 20\,\mu\text{Sv}$, length of the shift $8\,\text{h}$
+ 
+ **Asked:** a) the dose rate $\dot{H}$ at the workstation, b) the longest working time $t$ in hours, c) the smallest thickness $d$ of the wall for a shift of $8\,\text{h}$, d) one assumption of the model and its effect on the thickness of the wall
+ 
+-**Principle:** The dose rate is assumed constant, so the dose accumulates evenly: $H = \dot{H} t$. The permitted time is the dose limit divided by the dose rate. The smallest thickness of the wall follows from the requirement that the dose rate may not exceed $\dot{H}_\text{max} = H/t$.
++**Principle:** The dose rate is assumed constant, so the dose accumulates evenly: $H = \dot{H} t$. The permitted time is the dose constraint divided by the dose rate. The smallest thickness of the wall follows from the requirement that the dose rate may not exceed $\dot{H}_\text{max} = H/t$.
+ 
+ **Reading the graph:** At $d = 20\,\text{cm}$ the curve is on the grid line $5\,\mu\text{Sv/h}$, so $\dot{H} = 5.0\,\mu\text{Sv/h}$. In part c) the permitted dose rate is $20\,\mu\text{Sv} : 8.0\,\text{h} = 2.5\,\mu\text{Sv/h}$. The curve reaches $2.5\,\mu\text{Sv/h}$ at the right edge of the graph, at $d = 25\,\text{cm}$.
+ 
+@@ -561,11 +561,11 @@ $$
+ \end{aligned}
+ $$
+ 
+-**Answer:** b) $4.0\,\text{h}$, two significant figures like the dose limit $20\,\mu\text{Sv}$ and the dose rate read from the graph, $5.0\,\mu\text{Sv/h}$. In part c) the wall must be at least $25\,\text{cm}$ thick.
++**Answer:** b) $4.0\,\text{h}$, two significant figures like the dose constraint $20\,\mu\text{Sv}$ and the dose rate read from the graph, $5.0\,\mu\text{Sv/h}$. In part c) the wall must be at least $25\,\text{cm}$ thick.
+ 
+ **Model answer on part d):** The model assumes that the dose rate is constant and that only the radiation coming directly through the wall is counted. In reality gamma radiation scatters in the wall and from the surfaces of the room, and the scattered radiation increases the dose rate at the workstation.
+ 
+-The reading accuracy of the graph is also limited. The wall should therefore be made thicker than the $25\,\text{cm}$ of part c), so that there is a margin to the dose limit.
++The reading accuracy of the graph is also limited. The wall should therefore be made thicker than the $25\,\text{cm}$ of part c), so that there is a margin to the dose constraint.
+ 
+ **Reasonableness:** The thickness $20\,\text{cm}$ is four half-value thicknesses ($4 \cdot 5.0\,\text{cm}$), so the dose rate is $80 : 2^4 = 5.0\,\mu\text{Sv/h}$. The time $4.0\,\text{h}$ times the dose rate $5.0\,\mu\text{Sv/h}$ gives $20\,\mu\text{Sv}$. At $25\,\text{cm}$, five half-value thicknesses, the dose rate is $80 : 2^5 = 2.5\,\mu\text{Sv/h}$, and $8.0\,\text{h}$ gives $20\,\mu\text{Sv}$.
+ 
+diff --git a/fysiikkalabra/content/en/FY8/fy8-14/inquiry.json b/fysiikkalabra/content/en/FY8/fy8-14/inquiry.json
+index 3e488002d..a84c0720a 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-14/inquiry.json
++++ b/fysiikkalabra/content/en/FY8/fy8-14/inquiry.json
+@@ -131,7 +131,7 @@
+       "text": "A cross-section of a patient is inside the detector ring of a PET scanner. Collect coincidences and follow how the image on the right is built from the segments and where its brightest spot is.",
+       "howto": "*Start collecting* collects coincidences, and *Pause* stops the collection. *Coincidences* sets the number $N$ of collected coincidences directly between $0$ and $2000$. *Patient* chooses whether the body has one tumour, two tumours or no tumour; the tumour is not drawn in the body, but it is found in the image. *Detection* switches between coincidence detection and counting single photons. On the left, two orange photons fly in opposite directions from the annihilation point, the detectors that were hit flash, and a line segment is drawn between them. On the right is the image calculated from the segments: the more segments pass through a pixel, the brighter it is. *Speed* changes only the pace of the collection.",
+       "model": "The tracer is spread evenly through the body, and $25\\,\\%$ of the annihilations come from the tumour ($20\\,\\%$ from each of two tumours). The radius of the tumour is about $1\\,\\text{cm}$, so its tracer concentration is tens of times that of the rest of the body. The photons leave in exactly opposite directions in a random direction in the plane, and the body neither attenuates nor scatters them. The distance travelled by the positron and random coincidences are not included. The ring is two-dimensional and detects every photon pair. The model does not use the difference in the photons' arrival times. A real scanner collects tens of millions of coincidences. The readings are values of the model, not measurements.",
+-      "calc": "The annihilations are always drawn in the same order, so the same $N$ always gives the same image. A different drawing order would give a different result with small values of $N$, because the random intersections of the segments vary. The image is a grid of $41 \\cdot 41$ points with a spacing of $1\\,\\text{cm}$. Each segment adds one hit to every pixel whose distance from the segment is less than $0.6\\,\\text{cm}$. The brightest spot is the point with the most hits, and the reading *distance from the tumour* is its distance from the centre of the nearest tumour. *Lines through the tumour* is the share of the segments that pass within $1.0\\,\\text{cm}$ of the centre of the tumour. In the detection of single photons, only one photon of each pair is detected, so only the detector is known and not the segment."
++      "calc": "The annihilations are always generated at random in the same sequence, so the same $N$ always gives the same image. A different random sequence would give a different result with small values of $N$, because the random intersections of the segments vary. The image is a grid of $41 \\cdot 41$ points with a spacing of $1\\,\\text{cm}$. Each segment adds one hit to every pixel whose distance from the segment is less than $0.6\\,\\text{cm}$. The brightest spot is the point with the most hits, and the reading *distance from the tumour* is its distance from the centre of the nearest tumour. *Lines through the tumour* is the share of the segments that pass within $1.0\\,\\text{cm}$ of the centre of the tumour. In the detection of single photons, only one photon of each pair is detected, so only the detector is known and not the segment."
+     },
+     {
+       "id": "koe-1",
+diff --git a/fysiikkalabra/content/en/FY8/fy8-14/lesson.md b/fysiikkalabra/content/en/FY8/fy8-14/lesson.md
+index cb4a19a02..a4686571c 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-14/lesson.md
++++ b/fysiikkalabra/content/en/FY8/fy8-14/lesson.md
+@@ -122,7 +122,7 @@ Staff protect themselves with time, distance and shielding (chapter *Radiation d
+ 
+ ### Radiation through several layers
+ 
+-Each layer of tissue attenuates radiation according to its half-value thickness (chapter *Ionising radiation and the body*). When a beam passes first through soft tissue and then through bone, the share of the radiation that got through the soft tissue is passed through the bone in the same proportion. The shares are therefore multiplied:
++Each layer of tissue attenuates radiation according to its half-value thickness (chapter *Ionising radiation and the body*). When a beam passes first through soft tissue and then through bone, the bone lets through its usual share of the radiation that got through the soft tissue. The shares are therefore multiplied:
+ 
+ ```latex
+ I = I_0 \cdot \left(\tfrac{1}{2}\right)^{n_\text{tissue}} \cdot \left(\tfrac{1}{2}\right)^{n_\text{bone}}
+diff --git a/fysiikkalabra/content/en/FY8/fy8-16/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-16/exercises/solutions.md
+index 51eae7635..8df829307 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-16/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-16/exercises/solutions.md
+@@ -425,7 +425,7 @@ Reasonableness: the line of galaxy B has shifted about $3\,\%$ and the line of g
+ 
+ **Asked:** a) the relative changes of the speeds between $10$–$30\,\text{kpc}$; b) the ratio $\tfrac{v_\text{obs}}{v_\text{vis}}$ at the distance $30\,\text{kpc}$; c) the interpretation about mass and dark matter
+ 
+-**Principle:** If all the matter of the galaxy were visible as stars, gas and dust, the orbital speed should fall towards the edges, because the mass further out no longer grows but the distance grows. This is the column $v_\text{vis}$.
++**Principle:** If all the matter of the galaxy were visible as stars, gas and dust, the orbital speed should fall towards the edges, because further out the mass inside the orbit no longer grows, while the distance does. This is the column $v_\text{vis}$.
+ 
+ If the observed speed stays high, the galaxy contains other matter in addition to the visible matter, and it affects the stars through its gravity.
+ 
+diff --git a/fysiikkalabra/content/en/FY8/fy8-2/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-2/exercises/solutions.md
+index af3af4612..b0a8ba7e2 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-2/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-2/exercises/solutions.md
+@@ -341,7 +341,7 @@ However, the atom absorbs only photons whose energy is exactly the difference be
+ 
+ The sixth line is the transition $E_1 \to 0$, that is, the energy $E_1$, so it is not among the measured ones.
+ 
+-The pairs $E_1$ and $E_3 - E_1$, and $E_2$ and $E_3 - E_2$, each have the sum $E_3$; because $E_1$ is missing, its pair $E_3 - E_1$ has been measured without its pair, and the other pair has been measured completely.
++The pairs $E_1$ and $E_3 - E_1$, and $E_2$ and $E_3 - E_2$, each have the sum $E_3$; because $E_1$ is missing, its partner $E_3 - E_1$ has been measured without it, and the other pair has been measured completely.
+ **Formula:** $$\begin{aligned} E &= hf \\
+ c &= f\lambda \\
+ E &= \frac{hc}{\lambda} \\
+@@ -364,7 +364,7 @@ The gaps $1.10\,\text{eV}$, $1.30\,\text{eV}$ and $1.50\,\text{eV}$ add up to $3
+ 
+ ## fy8-2-L3-05
+ **Given:** absorbed light $\lambda_\text{abs}$ and fluorescent light $\lambda_\text{fl}$: A $365\,\text{nm}$ and $450\,\text{nm}$, B $405\,\text{nm}$ and $520\,\text{nm}$, C $450\,\text{nm}$ and $530\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
+-**Find:** the share $p$ of the energy converted to internal energy of the energy of the absorbed photon, in per cent, the greatest of the three
++**Find:** the share $p$ of the absorbed photon's energy that is converted to internal energy, in per cent, the greatest of the three
+ **Principle:** The dye absorbs a photon and emits one fluorescence photon. Energy is conserved, so the energy of the absorbed photon is the sum of the energy of the emitted photon and the energy $Q$ converted to internal energy. The fluorescence photon has a longer wavelength, so its energy is smaller.
+ **Formula:** $$\begin{aligned} E &= hf \\
+ c &= f\lambda \\
+diff --git a/fysiikkalabra/content/en/FY8/fy8-4/exercises/exercises.json b/fysiikkalabra/content/en/FY8/fy8-4/exercises/exercises.json
+index 4f7c02a85..b1215e025 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-4/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY8/fy8-4/exercises/exercises.json
+@@ -46,30 +46,30 @@
+       "id": "fy8-4-L1-06",
+       "level": 1,
+       "core": true,
+-      "text": "In a double-slit experiment the light of a laser is dimmed so that the photons arrive at the slits one at a time. When thousands of hits have accumulated, a stripe pattern has formed on the screen. Which explanation fits the observation?",
++      "text": "In a double-slit experiment the light of a laser is dimmed so that the photons arrive at the slits one at a time. When thousands of hits have accumulated, a fringe pattern has formed on the screen. Which explanation fits the observation?",
+       "kind": [
+         "concept"
+       ],
+-      "answer": "The wave determines the probability of a photon hitting each place, and the most hits accumulate in the bright stripes.",
++      "answer": "The wave determines the probability of a photon hitting each place, and the most hits accumulate in the bright fringes.",
+       "unit": "",
+       "tolerance": 0.02,
+       "choices": [
+         {
+-          "text": "The photons hit each other in the slits and steer each other's directions, so the hits pile up in certain stripes.",
++          "text": "The photons hit each other in the slits and steer each other's directions, so the hits pile up in certain fringes.",
+           "feedback": "The photons arrive one at a time, so there is no second photon in the slits to collide with. The pattern still forms, so its cause is not an interaction between the photons."
+         },
+         {
+-          "text": "Each photon splits into two parts, and the parts hit different places, so even a single photon draws the stripe pattern.",
+-          "feedback": "A photon is always registered as a whole in one place. A single hit is a dot, and the stripe pattern becomes visible only after many hits have accumulated."
++          "text": "Each photon splits into two parts, and the parts hit different places, so even a single photon draws the fringe pattern.",
++          "feedback": "A photon is always registered as a whole in one place. A single hit is a dot, and the fringe pattern becomes visible only after many hits have accumulated."
+         },
+         {
+-          "text": "The wave determines the probability of a photon hitting each place, and the most hits accumulate in the bright stripes.",
+-          "feedback": "Correct: the place where a single photon hits is random, but the wave model gives the probability of detection. Thousands of hits build up a stripe pattern in which the bright stripes get the most hits and the dark ones the fewest.",
++          "text": "The wave determines the probability of a photon hitting each place, and the most hits accumulate in the bright fringes.",
++          "feedback": "Correct: the place where a single photon hits is random, but the wave model gives the probability of detection. Thousands of hits build up a fringe pattern in which the bright fringes get the most hits and the dark ones the fewest.",
+           "correct": true
+         },
+         {
+-          "text": "Each photon travels like a bullet through only one of the slits, and the stripes come from photons reflected off the edges of the slits.",
+-          "feedback": "In the bullet model the hits would be distributed as the sum of two single-slit patterns, and no dark stripes would form. The observed dark stripes, where almost no photons hit, do not fit this model."
++          "text": "Each photon travels like a bullet through only one of the slits, and the fringes come from photons reflected off the edges of the slits.",
++          "feedback": "In the bullet model the hits would be distributed as the sum of two single-slit patterns, and no dark fringes would form. The observed dark fringes, where almost no photons hit, do not fit this model."
+         }
+       ]
+     },
+@@ -423,7 +423,7 @@
+     {
+       "id": "fy8-4-L3-04",
+       "level": 3,
+-      "text": "A double-slit experiment uses a green laser of wavelength $532\\,\\text{nm}$. The light is dimmed with filters so that the power of the light arriving at the slits is $1.5 \\cdot 10^{-15}\\,\\text{W}$. Of the photons arriving at the slits, $20\\,\\%$ pass through the slits and hit the area of the detector, and the detector registers $40\\,\\%$ of the photons that hit it. The length of the apparatus is $1.5\\,\\text{m}$.\n\na) How many photons per second arrive at the slits?\n\nb) How many hits per second does the detector register?\n\nc) How long does it take to collect $5000$ hits?\n\nd) What is the average distance between consecutive photons? Use it to justify why the stripe pattern cannot arise from photons colliding with each other.\n\ne) If a meter told us for each photon through which slit it travelled, the stripe pattern would disappear. On this basis, explain why the stripe pattern cannot arise from each photon travelling, in a way that can be known, through only one of the slits.\n\nGive the result of part c) in the answer box in seconds.",
++      "text": "A double-slit experiment uses a green laser of wavelength $532\\,\\text{nm}$. The light is dimmed with filters so that the power of the light arriving at the slits is $1.5 \\cdot 10^{-15}\\,\\text{W}$. Of the photons arriving at the slits, $20\\,\\%$ pass through the slits and hit the area of the detector, and the detector registers $40\\,\\%$ of the photons that hit it. The length of the apparatus is $1.5\\,\\text{m}$.\n\na) How many photons per second arrive at the slits?\n\nb) How many hits per second does the detector register?\n\nc) How long does it take to collect $5000$ hits?\n\nd) What is the average distance between consecutive photons? Use it to justify why the fringe pattern cannot arise from photons colliding with each other.\n\ne) If a meter told us for each photon through which slit it travelled, the fringe pattern would disappear. On this basis, explain why the fringe pattern cannot arise from each photon going through just one particular slit that could be identified.\n\nGive the result of part c) in the answer box in seconds.",
+       "kind": [
+         "model",
+         "reasoning"
+diff --git a/fysiikkalabra/content/en/FY8/fy8-4/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-4/exercises/solutions.md
+index eb831e076..e1ba2efc9 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-4/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-4/exercises/solutions.md
+@@ -186,11 +186,11 @@ The kinetic energy received by the atom is so small that the energy of the photo
+ It is very small compared with the speeds of the thermal motion of atoms, which at room temperature are kilometres per second, so the recoil does not show in everyday observations. The photon is red light, $656\,\text{nm}$.
+ 
+ ## fy8-4-L1-06
+-**Asked:** which explanation fits the fact that photons arriving one at a time build up a stripe pattern.
+-**Principle:** In the double-slit experiment the wave gives the probability of detection, and when detected, the photon is registered as a whole in one place. The stripe pattern is therefore a distribution of hits and not the trace of a single photon.
+-**Model answer:** The place where a single photon hits is random, but the wave determines the probability with which it is registered at each place. The most hits accumulate in the bright stripes and the fewest in the dark ones, so thousands of hits build up a stripe pattern.
++**Asked:** which explanation fits the fact that photons arriving one at a time build up a fringe pattern.
++**Principle:** In the double-slit experiment the wave gives the probability of detection, and when detected, the photon is registered as a whole in one place. The fringe pattern is therefore a distribution of hits and not the trace of a single photon.
++**Model answer:** The place where a single photon hits is random, but the wave determines the probability with which it is registered at each place. The most hits accumulate in the bright fringes and the fewest in the dark ones, so thousands of hits build up a fringe pattern.
+ 
+-Collisions between photons are not a valid explanation, because the photons arrive one at a time and the pattern still forms. A photon does not split into parts either, nor does it travel like a bullet through only one of the slits, because the bullet model would not produce dark stripes.
++Collisions between photons are not a valid explanation, because the photons arrive one at a time and the pattern still forms. A photon does not split into parts either, nor does it travel like a bullet through only one of the slits, because the bullet model would not produce dark fringes.
+ 
+ ## fy8-4-L1-07
+ **Given:** wavelength $\lambda = 405\,\text{nm}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
+@@ -224,7 +224,7 @@ The push is explained neither by heat nor by a mass of the photon, and momentum
+ ## fy8-4-L2-05
+ **Given:** the numbers of hits in seven bands when $N = 50$, $N = 500$ and $N = 5000$; band 4 in the middle (table). The bright bands are 2, 4 and 6 and the dark bands 1, 3, 5 and 7.
+ **Asked:** a) the share of the hits in band 4 for each value of $N$ as a percentage, b) the ratio of the number of hits in band 4 to that in band 3 when $N = 5000$, c) the smallest $N$ at which the bands are clearly distinguishable
+-**Principle:** The stripe pattern is a distribution of hits. The share is the number of hits in the band divided by the total number of hits $N$, and the hits of two bands are compared by dividing one by the other.
++**Principle:** The fringe pattern is a distribution of hits. The share is the number of hits in the band divided by the total number of hits $N$, and the hits of two bands are compared by dividing one by the other.
+ 
+ With a small number of hits the random variation is large in proportion, so the pattern becomes sharper only when there are many hits.
+ **Formula:** Share $= \dfrac{n_4}{N} \cdot 100\,\%$ and ratio $= \dfrac{n_4}{n_3}$, where $n_4$ and $n_3$ are the numbers of hits in bands 4 and 3.
+@@ -234,14 +234,14 @@ With a small number of hits the random variation is large in proportion, so the
+ c) When $N = 500$, the bright bands have $88$, $248$ and $87$ hits and the dark ones $22$, $18$, $23$ and $14$. When $N = 50$, the bright side bands have $6$ and $7$ hits and the dark ones $3$, $3$, $5$ and $4$.
+ **Answer:** b) about $11$ times (calculated $11.43$). The number of hits is random: with $n$ hits the variation is of the order of $\sqrt{n}$, so $208 \pm 14$ is about $\pm 7\,\%$ and the ratio is known only to two significant figures.
+ 
+-c) The stripes are clearly distinguishable when $N = 500$: the numbers of hits in the bright bands ($88$, $248$, $87$; variation about $\pm 9$ and $\pm 16$) are many times those in the dark ones ($14$–$23$; variation about $\pm 4$).
++c) The fringes are clearly distinguishable when $N = 500$: the numbers of hits in the bright bands ($88$, $248$, $87$; variation about $\pm 9$ and $\pm 16$) are many times those in the dark ones ($14$–$23$; variation about $\pm 4$).
+ 
+-When $N = 50$, the difference between the side bands $6$ and $7$ ($\pm 2.5$) and the dark ones ($3$–$5$; $\pm 2$) is smaller than the variation, so the stripes are not distinguishable.
++When $N = 50$, the difference between the side-band counts $6$ and $7$ ($\pm 2.5$) and the dark ones ($3$–$5$; $\pm 2$) is smaller than the variation, so the fringes are not distinguishable.
+ **Reasonableness:** The numbers of hits in each column add up to $N$, for example $$
+ \begin{aligned}
+ 3 + 6 + 3 + 22 + 5 + 7 + 4 &= 50
+ \end{aligned}
+-$$. The share of the middle band stays at about half of all hits ($44\,\%$, $49.6\,\%$, $47.5\,\%$), but it fluctuates the most with a small $N$. If photons travelled like bullets, about as many hits would land on the dark bands as on the bright side bands, and no dark stripes would form. Now only about $4\,\%$ of the hits land on each dark band (for example $\tfrac{208}{5000} = 4.2\,\%$), about $16\,\%$ on the four together.
++$$. The share of the middle band stays at about half of all hits ($44\,\%$, $49.6\,\%$, $47.5\,\%$), but it fluctuates the most with a small $N$. If photons travelled like bullets, about as many hits would land on the dark bands as on the bright side bands, and no dark fringes would form. Now only about $4\,\%$ of the hits land on each dark band (for example $\tfrac{208}{5000} = 4.2\,\%$), about $16\,\%$ on the four together.
+ 
+ ## fy8-4-L2-06
+ **Given:** wavelength of the incident radiation $\lambda = 71.10\,\text{pm}$ and wavelengths $\lambda'$ of the scattered radiation at the angles $\theta = 30\,{}^\circ$, $60\,{}^\circ$, $90\,{}^\circ$, $120\,{}^\circ$ and $150\,{}^\circ$ (table)
+@@ -310,7 +310,7 @@ According to the wave model, the electron would radiate at the same frequency as
+ 
+ ## fy8-4-L3-04
+ **Given:** wavelength $\lambda = 532\,\text{nm}$, power of the light arriving at the slits $P = 1.5 \cdot 10^{-15}\,\text{W}$. Of the photons arriving at the slits, $20\,\%$ pass through the slits and hit the area of the detector, and the detector registers $40\,\%$ of the photons that hit it; target $5000$ hits, length of the apparatus $1.5\,\text{m}$; $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^8\,\text{m/s}$
+-**Asked:** the time $t$ needed to collect the hits in seconds, the average spacing $d$ of the photons, and a justification of why knowing the path would destroy the stripe pattern
++**Asked:** the time $t$ needed to collect the hits in seconds, the average spacing $d$ of the photons, and a justification of why knowing the path would destroy the fringe pattern
+ **Principle:** Power is the energy of the photons per second, so $\tfrac{P}{hf}$ photons arrive at the slits per second.
+ 
+ Only some of the photons arriving at the slits end up as registered hits: first $20\,\%$ pass through the slits and hit the detector, and of those $40\,\%$ are registered, so the hits are $0.20 \cdot 0.40 = 0.080$ times the number of photons arriving at the slits.
+@@ -338,13 +338,13 @@ $$ and $\dfrac{N}{t} = \dfrac{1.5 \cdot 10^{-15}\,\text{J/s}}{3.734 \cdot 10^{-1
+ 
+ d) The spacing of consecutive photons is about $75\,\text{km}$, which is about $50\,000$ times the length of the apparatus. There is almost always at most one photon in the apparatus at a time, so the photons cannot collide with each other.
+ 
+-The stripe pattern forms anyway, so it is not caused by an interaction between the photons but by the wave determining the probability of a single photon hitting a given place.
++The fringe pattern forms anyway, so it is not caused by an interaction between the photons but by the wave determining the probability of a single photon hitting a given place.
+ 
+-e) The stripe pattern forms when the wave passes through both slits and the combined effect of the waves determines the probability of a hit.
++e) The fringe pattern forms when the wave passes through both slits and the combined effect of the waves determines the probability of a hit.
+ 
+-If a meter reveals the path, the photon has travelled through only one of the slits, there is no combined effect of the waves, and the hits are distributed as the sum of two single-slit patterns without dark stripes.
++If a meter reveals the path, the photon has travelled through only one of the slits, there is no combined effect of the waves, and the hits are distributed as the sum of two single-slit patterns without dark fringes.
+ 
+-The pattern therefore requires that the path is not known, and it cannot arise from each photon travelling, in a way that can be known, through only one of the slits.
++The pattern therefore requires that the path is not known, and it cannot arise from each photon going through just one particular slit that could be identified.
+ **Reasonableness:** Checking the other way round: $321.4\,\tfrac{1}{\text{s}} \cdot 15.56\,\text{s} = 5000$. The registered hits are $0.080 \cdot 4017 \approx 321$, about $8\,\%$ of the photons that arrived at the slits. When about $4000$ photons arrive per second, they arrive on average $0.25\,\text{ms}$ apart, and it takes light only $5\,\text{ns}$ to travel through the $1.5\,\text{m}$ apparatus, so the apparatus is almost always empty.
+ 
+ ## fy8-4-L3-05
+diff --git a/fysiikkalabra/content/en/FY8/fy8-4/inquiry.json b/fysiikkalabra/content/en/FY8/fy8-4/inquiry.json
+index 641bcbb51..5bdf75727 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-4/inquiry.json
++++ b/fysiikkalabra/content/en/FY8/fy8-4/inquiry.json
+@@ -114,7 +114,7 @@
+       "type": "sim",
+       "text": "Send photons or electrons one at a time through two slits and see how a pattern arises from single hits.",
+       "howto": "*Start* sends quanta one at a time: a faint wave spreads from the source through the slits, and the quantum is detected on the screen as a single point. *+1000 hits* adds a thousand hits at once. *Clear* empties the screen. Choose the *Particles*, the *Slits* (only left, both or only right) and the *Path measurement*. When the measurement is on, the lamp next to the slits lights up for the slit the quantum passed through. At the top is the apparatus seen from above, in the middle the screen seen from the front, and at the bottom a bar chart of the hits in $0.5\\,\\text{mm}$ intervals. The slider moves the green counting interval $x_0 \\pm 0.2\\,\\text{mm}$. When you change the particles, the slits or the measurement, the screen is cleared. *Speed* changes only the pace of the animation.",
+-      "model": "The hit positions are drawn from the probability distribution of the model, so the numbers are values of the model, not measurements. The drawing starts from the same point after every clearing, so the same experiment always gives the same numbers. The patterns of photons and electrons are drawn to the same scale to make comparison easier; in real experiments the fringe spacing is quite different. The width and the distance of the slits are drawn enlarged. The path measurement is ideal: it always tells the right slit. There is only one quantum in the apparatus at a time, and no quanta are lost on the way. The faint wave illustrates the probability wave and is not a measurable quantity.",
++      "model": "The hit positions are drawn from the probability distribution of the model, so the numbers are values of the model, not measurements. The random draw starts from the same point after every clearing, so the same experiment always gives the same numbers. The patterns of photons and electrons are drawn to the same scale to make comparison easier; in real experiments the fringe spacing is quite different. The width and the distance of the slits are drawn enlarged. The path measurement is ideal: it always tells the right slit. There is only one quantum in the apparatus at a time, and no quanta are lost on the way. The faint wave illustrates the probability wave and is not a measurable quantity.",
+       "calc": "When both slits are open and the path is not measured, the probability of hits at the point $x$ is proportional to the intensity of the wave model\n\n$$I(x) \\propto \\cos^2\\!\\left(\\frac{\\pi x}{s}\\right) \\cdot \\left(\\frac{\\sin(\\pi x / a)}{\\pi x / a}\\right)^2$$\n\nwhere the fringe spacing is $s = 2.0\\,\\text{mm}$ and the first zero of the one-slit pattern is at $a = 10\\,\\text{mm}$. With one slit or a measured path the first factor is missing, so there are no fringes. A dark fringe is where the $\\cos^2$ factor is zero: $x = \\pm 1.0\\,\\text{mm}, \\pm 3.0\\,\\text{mm}, \\ldots$. The share is $n : N$, where $n$ is the number of hits in the counting interval and $N$ the total number of hits. The dashed line is the expected number of hits: $N$ times the probability of the interval."
+     },
+     {
+@@ -268,7 +268,7 @@
+             "feedback": "This model predicts that the wavelength of the scattered radiation is $0.0711\\,\\text{nm}$ in all directions. In the table it grows with the scattering angle up to $0.0760\\,\\text{nm}$, so the wave model alone is not enough."
+           },
+           {
+-            "text": "Photon model: the photon collides with the electron and gives it part of its energy, the more, the more sharply it rebounds.",
++            "text": "Photon model: the photon collides with the electron and gives it part of its energy; the more sharply it rebounds, the more energy it gives away.",
+             "correct": true,
+             "feedback": "Correct. The energy $hf' = \\tfrac{hc}{\\lambda'}$ of the scattered photon is smaller than that of the incident one, so the wavelength is longer. A photon rebounding straight backwards gives up the most energy and momentum, so its $\\lambda'$ is the greatest. This is the Compton effect."
+           },
+diff --git a/fysiikkalabra/content/en/FY8/fy8-5/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-5/exercises/solutions.md
+index 38c435973..a044311e8 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-5/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-5/exercises/solutions.md
+@@ -250,7 +250,7 @@ If the states are ordered by the absolute value of the energy, the order is turn
+ ## fy8-5-L2-05
+ **Given:** measurements $N = 400$; class width $0.05\,\text{nm}$; counts $k$ of the classes: $118$, $171$, $79$, $23$, $7$ and $2$; radius of the $90\,\%$ boundary $0.14\,\text{nm}$
+ **Find:** a) the most common class, b) the share $P$ of the measurements that land at a distance of less than $0.10\,\text{nm}$, as a percentage, c) whether the data fits the $90\,\%$ boundary
+-**Principle:** The probability is estimated as the share of the measurements that land in the region out of all the measurements, $P \approx \tfrac{k}{N}$. The first two classes belong to less than $0.10\,\text{nm}$. The $90\,\%$ boundary is the distance inside which $90\,\%$ of the measurements land.
++**Principle:** The probability is estimated as the share of the measurements that land in the region out of all the measurements, $P \approx \tfrac{k}{N}$. The first two classes cover the distances below $0.10\,\text{nm}$. The $90\,\%$ boundary is the distance inside which $90\,\%$ of the measurements land.
+ **Reading the graph:** The counts of the classes are read from the table: in the classes $0.00$–$0.05\,\text{nm}$ and $0.05$–$0.10\,\text{nm}$ there are $118$ and $171$ measurements. The class $0.05$–$0.10\,\text{nm}$ is the most common, because it has the greatest count, $171$.
+ **Formula:** $P = \dfrac{k}{N}$, where $k$ is the sum of the measurements that land in the region
+ **Conversions:** The share is converted to a percentage by multiplying by one hundred: $1 = 100\,\%$.
+diff --git a/fysiikkalabra/content/en/FY8/fy8-6/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-6/exercises/solutions.md
+index 46ba4c1a2..6d278276c 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-6/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-6/exercises/solutions.md
+@@ -321,7 +321,7 @@ The line fitted to these five points is $I = k(U - U_\text{k})$ with the slope $
+ 
+ **Conversions:** Not needed in part b); in part c) $\lambda = 650\,\text{nm} = 650 \cdot 10^{-9}\,\text{m}$ and $1\,\tfrac{\text{J}}{\text{C}} = 1\,\text{V}$.
+ 
+-**Substitution:** The fitted line passes through the midpoint of the points $(2.10\,\text{V};\ 14.92\,\text{mA})$, so $U_\text{k} = 2.10\,\text{V} - \dfrac{14.92\,\text{mA}}{61.5\,\text{mA/V}} = 2.10\,\text{V} - 0.243\,\text{V} = 1.857\,\text{V}$. Comparison: $\dfrac{hc}{e\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 650 \cdot 10^{-9}\,\text{m}} = 1.908\,\text{V}$
++**Substitution:** The fitted line passes through the mean point of these five points, $(2.10\,\text{V};\ 14.92\,\text{mA})$, so $U_\text{k} = 2.10\,\text{V} - \dfrac{14.92\,\text{mA}}{61.5\,\text{mA/V}} = 2.10\,\text{V} - 0.243\,\text{V} = 1.857\,\text{V}$. Comparison: $\dfrac{hc}{e\lambda} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.602 \cdot 10^{-19}\,\text{C} \cdot 650 \cdot 10^{-9}\,\text{m}} = 1.908\,\text{V}$
+ 
+ **Answer:** $U_\text{k} = 1.86\,\text{V}$, three significant figures like the voltages. The measured threshold voltage is about $0.05\,\text{V}$ smaller than $\tfrac{hc}{e\lambda} = 1.91\,\text{V}$, which is a usual small difference.
+ 
+diff --git a/fysiikkalabra/content/en/FY8/fy8-7/inquiry.json b/fysiikkalabra/content/en/FY8/fy8-7/inquiry.json
+index f6b2125aa..754a4e19d 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-7/inquiry.json
++++ b/fysiikkalabra/content/en/FY8/fy8-7/inquiry.json
+@@ -405,14 +405,14 @@
+       "stage": "sovella",
+       "type": "numeric",
+       "title": "Apply to a new situation",
+-      "prompt": "In industry, metal is cut with a fibre laser whose beam has the power $1.0\\,\\text{kW}$ and the wavelength $1070\\,\\text{nm}$. The laser is pumped with the light of laser diodes whose wavelength is $976\\,\\text{nm}$. Each pump photon can produce at most one laser photon, and the energy difference becomes internal energy of the fibre. The temperature of the fibre stays constant because the fibre is cooled. At least how large a heating power must be transferred from the fibre to the cooling? Give the answer in watts.",
++      "prompt": "In industry, metal is cut with a fibre laser whose beam has the power $1.0\\,\\text{kW}$ and the wavelength $1070\\,\\text{nm}$. The laser is pumped with the light of laser diodes whose wavelength is $976\\,\\text{nm}$. Each pump photon can produce at most one laser photon, and the energy difference becomes internal energy of the fibre. The temperature of the fibre stays constant because the fibre is cooled. At least how large a thermal power must be transferred from the fibre to the cooling? Give the answer in watts.",
+       "answer": 97,
+       "unit": "W",
+       "tolerance": 0.02,
+       "hints": [
+         "First calculate how much pump power is needed at least. When each pump photon produces one laser photon, there are equally many photons per second.",
+         "With the same number of photons per second, the power is proportional to the energy of a photon $\\tfrac{hc}{\\lambda}$: $P_\\text{p} = P_\\text{L} \\cdot \\tfrac{\\lambda_\\text{L}}{\\lambda_\\text{p}}$.",
+-        "$P_\\text{p} = 1000\\,\\text{W} \\cdot \\tfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} = 1096.3\\,\\text{W}$; the heating power transferred to the cooling is the difference of the pump power and the power of the beam."
++        "$P_\\text{p} = 1000\\,\\text{W} \\cdot \\tfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} = 1096.3\\,\\text{W}$; the thermal power transferred to the cooling is the difference of the pump power and the power of the beam."
+       ],
+       "mistakes": [
+         {
+@@ -421,10 +421,10 @@
+         },
+         {
+           "value": 1096,
+-          "feedback": "This is the smallest pump power. The heating power transferred to the cooling is only the difference of the pump power and the power of the beam."
++          "feedback": "This is the smallest pump power. The thermal power transferred to the cooling is only the difference of the pump power and the power of the beam."
+         }
+       ],
+-      "solution": "**Given:** power of the beam $P_\\text{L} = 1.0\\,\\text{kW}$, wavelength of the laser light $\\lambda_\\text{L} = 1070\\,\\text{nm}$, wavelength of the pump light $\\lambda_\\text{p} = 976\\,\\text{nm}$; one pump photon produces at most one laser photon\n\n**Asked:** the heating power $P_\\text{heat}$ transferred from the fibre to the cooling, in watts, the smallest possible value\n\n**Principle:** Energy is conserved: the power of the pump light divides into the beam and a part that becomes internal energy of the fibre and is transferred to the cooling as heat, because the temperature of the fibre stays constant. The heating power is smallest when each pump photon produces a laser photon. Then there are equally many photons per second, and since $P = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda}$, the powers are in the same ratio as the energies of the photons.\n\n**Formula:** $\\tfrac{N}{t} = \\tfrac{P_\\text{L} \\lambda_\\text{L}}{hc}$ and $P_\\text{p} = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda_\\text{p}} = P_\\text{L} \\cdot \\tfrac{\\lambda_\\text{L}}{\\lambda_\\text{p}}$, so\n\n$$P_\\text{heat} = P_\\text{p} - P_\\text{L} = P_\\text{L} \\left(\\frac{\\lambda_\\text{L}}{\\lambda_\\text{p}} - 1\\right)$$\n\n**Conversions:** $P_\\text{L} = 1.0\\,\\text{kW} = 1.0 \\cdot 1000\\,\\text{W} = 1000\\,\\text{W}$. The wavelengths are in the same unit, so their ratio can be calculated in nanometres.\n\n**Substitution:** $P_\\text{heat} = 1000\\,\\text{W} \\cdot \\left(\\dfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} - 1\\right) = 1000\\,\\text{W} \\cdot 0.096311 = 96.311\\,\\text{W}$\n\n**Answer:** $97\\,\\text{W}$, two significant figures like the power of the beam $1.0\\,\\text{kW}$; rounded up because an at-least value is rounded up ($96.3\\,\\text{W} \\to 97\\,\\text{W}$).\n\n**Reasonableness:** The energies of the pump photon and the laser photon are $1.27\\,\\text{eV}$ and $1.16\\,\\text{eV}$, so they differ by about $10\\,\\%$, and the heating power is about a tenth of the power of the beam. In reality not all the pump photons produce a laser photon, so the heating power is greater."
++      "solution": "**Given:** power of the beam $P_\\text{L} = 1.0\\,\\text{kW}$, wavelength of the laser light $\\lambda_\\text{L} = 1070\\,\\text{nm}$, wavelength of the pump light $\\lambda_\\text{p} = 976\\,\\text{nm}$; one pump photon produces at most one laser photon\n\n**Asked:** the thermal power $P_\\text{heat}$ transferred from the fibre to the cooling, in watts, the smallest possible value\n\n**Principle:** Energy is conserved: the power of the pump light divides into the beam and a part that becomes internal energy of the fibre and is transferred to the cooling as heat, because the temperature of the fibre stays constant. The thermal power is smallest when each pump photon produces a laser photon. Then there are equally many photons per second, and since $P = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda}$, the powers are in the same ratio as the energies of the photons.\n\n**Formula:** $\\tfrac{N}{t} = \\tfrac{P_\\text{L} \\lambda_\\text{L}}{hc}$ and $P_\\text{p} = \\tfrac{N}{t} \\cdot \\tfrac{hc}{\\lambda_\\text{p}} = P_\\text{L} \\cdot \\tfrac{\\lambda_\\text{L}}{\\lambda_\\text{p}}$, so\n\n$$P_\\text{heat} = P_\\text{p} - P_\\text{L} = P_\\text{L} \\left(\\frac{\\lambda_\\text{L}}{\\lambda_\\text{p}} - 1\\right)$$\n\n**Conversions:** $P_\\text{L} = 1.0\\,\\text{kW} = 1.0 \\cdot 1000\\,\\text{W} = 1000\\,\\text{W}$. The wavelengths are in the same unit, so their ratio can be calculated in nanometres.\n\n**Substitution:** $P_\\text{heat} = 1000\\,\\text{W} \\cdot \\left(\\dfrac{1070\\,\\text{nm}}{976\\,\\text{nm}} - 1\\right) = 1000\\,\\text{W} \\cdot 0.096311 = 96.311\\,\\text{W}$\n\n**Answer:** $97\\,\\text{W}$, two significant figures like the power of the beam $1.0\\,\\text{kW}$; rounded up because an at-least value is rounded up ($96.3\\,\\text{W} \\to 97\\,\\text{W}$).\n\n**Reasonableness:** The energies of the pump photon and the laser photon are $1.27\\,\\text{eV}$ and $1.16\\,\\text{eV}$, so they differ by about $10\\,\\%$, and the thermal power is about a tenth of the power of the beam. In reality not all the pump photons produce a laser photon, so the thermal power is greater."
+     },
+     {
+       "id": "harjoitukset",
+diff --git a/fysiikkalabra/content/en/FY8/fy8-8/exercises/solutions.md b/fysiikkalabra/content/en/FY8/fy8-8/exercises/solutions.md
+index f165b9d40..4d2b5f1a5 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY8/fy8-8/exercises/solutions.md
+@@ -111,7 +111,7 @@ $$. $\lambda = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.8796 \cdot 10
+ **Answer:** $1.06\,\text{pm}$, three significant figures; more precisely $1.057\,\text{pm}$, four figures like the energy difference $1173.3\,\text{keV}$.
+ **Reasonableness:** The measured gamma photon is $1173.2\,\text{keV}$, one of the two peaks of the gamma spectrum of cobalt-60; the difference of $0.1\,\text{keV}$ from the level difference $1173.3\,\text{keV}$ comes almost entirely from rounding of the levels (the exact level difference is $1173.24\,\text{keV}$), and the recoil of the nucleus takes only about $0.01\,\text{keV}$.
+ 
+-The difference does not change the wavelength at three-figure precision. Its energy is a little smaller than the $1332.5\,\text{keV}$ of the other photon, so the wavelength is a little longer than its $0.931\,\text{pm}$, as it should be.
++The difference does not change the wavelength at three-figure precision. The energy of this photon is a little smaller than the $1332.5\,\text{keV}$ of the other photon, so the wavelength is a little longer than its $0.931\,\text{pm}$, as it should be.
+ 
+ ## fy8-8-L2-02
+ **Given:** the parent nucleus ${}^{214}_{83}\text{Bi}$; first beta minus decay, then alpha decay
+@@ -125,7 +125,7 @@ The difference does not change the wavelength at three-figure precision. Its ene
+ 
+ ## fy8-8-L2-03
+ **Given:** the energy of the gamma photon $E_\gamma = 661.7\,\text{keV}$, the wavelength of green light $\lambda = 550\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{keV} = 1000\,\text{eV}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
+-**Find:** the ratio of the energies, how many times $E_\gamma$ is the energy $E_\text{g}$ of a green photon
++**Find:** the ratio of the energies, how many times the energy $E_\text{g}$ of a green photon $E_\gamma$ is
+ **Principle:** The energy of each photon depends only on its wavelength or frequency. The energy of the green photon is calculated from the wavelength, and the comparison is made with one division in the same unit.
+ **Formula:** Photon energy $E_\text{g} = hf$ and the wave relation $c = f\lambda$, so: $$
+ \begin{aligned}
+diff --git a/fysiikkalabra/content/en/FY8/fy8-9/inquiry.json b/fysiikkalabra/content/en/FY8/fy8-9/inquiry.json
+index d1b1e2a7c..f76a6441d 100644
+--- a/fysiikkalabra/content/en/FY8/fy8-9/inquiry.json
++++ b/fysiikkalabra/content/en/FY8/fy8-9/inquiry.json
+@@ -361,7 +361,7 @@
+             "feedback": "This is the coefficient $C$ of the fit, that is, the decay constant in the unit $\\tfrac{1}{\\text{s}}$. The half-life is obtained from it: $T_{1/2} = \\tfrac{\\ln 2}{C}$."
+           }
+         ],
+-        "solution": "**Given:** the pulse counts of a protactinium-$234\\text{m}$ sample in periods of $10\\,\\text{s}$ at intervals of $20\\,\\text{s}$ from the time $t = 0$ to the time $t = 400\\,\\text{s}$ ($21$ points in the table), the model $y = A\\,e^{-Ct} + B$\n\n**Asked:** the half-life $T_{1/2}$ in seconds\n\n**Principle:** The number of pulses is proportional to the activity of the sample, which decreases exponentially according to the decay law, and a constant number of pulses of background radiation is added to it. That is why the model has the constant term $B$. The least-squares fit chooses the coefficients $A$, $B$ and $C$ for which the sum of the squares of the vertical deviations of the points is smallest; the coefficient $C$ is the decay constant $\\lambda$.\n\n**Reading the graph:** The points first drop steeply and level off at the end at about $5$–$15$ pulses, which is close to the background. From the result box of the fit we read $A = 376.6$, $C = 0.01013\\,\\tfrac{1}{\\text{s}}$ and $B = 5.54$ pulses in $10\\,\\text{s}$; the points are on both sides of the curve, so the model fits the data.\n\n**Formula:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, from which $C T_{1/2} = \\ln 2$ and $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Conversions:** None are needed: the time is in seconds, so $C$ is obtained in the unit $\\tfrac{1}{\\text{s}}$ and the half-life in seconds.\n\n**Substitution:** $T_{1/2} = \\dfrac{0.69315}{0.01013\\,\\tfrac{1}{\\text{s}}} = 68.43\\,\\text{s}$\n\n**Answer:** $68.4\\,\\text{s}$, three significant figures; that is enough, because owing to the randomness of decay the result of the fit can differ from the true value by a percent or two.\n\n**Reasonableness:** After the background, the number of pulses at the start is about $380 - 5 = 375$, and half of it, $188$, falls, when the background is also subtracted from the values of the table, between the times $60\\,\\text{s}$ $(211 - 5 = 206)$ and $80\\,\\text{s}$ $(165 - 5 = 160)$, that is, at about $68\\,\\text{s}$. The literature value is $1.159\\,\\text{min} = 69.5\\,\\text{s}$, and the difference is about $1.6\\,\\%$."
++        "solution": "**Given:** the pulse counts of a protactinium-$234\\text{m}$ sample in periods of $10\\,\\text{s}$ at intervals of $20\\,\\text{s}$ from the time $t = 0$ to the time $t = 400\\,\\text{s}$ ($21$ points in the table), the model $y = A\\,e^{-Ct} + B$\n\n**Asked:** the half-life $T_{1/2}$ in seconds\n\n**Principle:** The number of pulses is proportional to the activity of the sample, which decreases exponentially according to the decay law, and a constant number of pulses of background radiation is added to it. That is why the model has the constant term $B$. The least-squares fit chooses the coefficients $A$, $B$ and $C$ for which the sum of the squares of the vertical deviations of the points is smallest; the coefficient $C$ is the decay constant $\\lambda$.\n\n**Reading the graph:** The points first drop steeply and level off at the end at about $5$–$15$ pulses, which is close to the background. From the result box of the fit we read $A = 376.6$, $C = 0.01013\\,\\tfrac{1}{\\text{s}}$ and $B = 5.54$ pulses in $10\\,\\text{s}$; the points are on both sides of the curve, so the model fits the data.\n\n**Formula:** $e^{-C T_{1/2}} = \\tfrac{1}{2}$, from which $C T_{1/2} = \\ln 2$ and $T_{1/2} = \\dfrac{\\ln 2}{C}$\n\n**Conversions:** None are needed: the time is in seconds, so $C$ is obtained in the unit $\\tfrac{1}{\\text{s}}$ and the half-life in seconds.\n\n**Substitution:** $T_{1/2} = \\dfrac{0.69315}{0.01013\\,\\tfrac{1}{\\text{s}}} = 68.43\\,\\text{s}$\n\n**Answer:** $68.4\\,\\text{s}$, three significant figures; that is enough, because owing to the randomness of decay the result of the fit can differ from the true value by a percent or two.\n\n**Reasonableness:** After subtracting the background, the number of pulses at the start is about $380 - 5 = 375$, and half of it, $188$, falls, when the background is also subtracted from the values of the table, between the times $60\\,\\text{s}$ $(211 - 5 = 206)$ and $80\\,\\text{s}$ $(165 - 5 = 160)$, that is, at about $68\\,\\text{s}$. The literature value is $1.159\\,\\text{min} = 69.5\\,\\text{s}$, and the difference is about $1.6\\,\\%$."
+       }
+     },
+     {
+diff --git a/fysiikkalabra/content/en/FY8/koe/figures.json b/fysiikkalabra/content/en/FY8/koe/figures.json
+index c1460ed82..ebbf694a9 100644
+--- a/fysiikkalabra/content/en/FY8/koe/figures.json
++++ b/fysiikkalabra/content/en/FY8/koe/figures.json
+@@ -1,7 +1,7 @@
+ {
+  "Kuvaaja: LEDin kynnysjännite $U_\\text{k}$ voltteina valon taajuuden $f$ funktiona, taajuus yksikössä $10^{14}$ hertsiä. Viisi mittauspistettä taajuuksilla 4,8, 5,1, 5,7, 6,4 ja 7,0 kymmenen potenssiin 14 hertsiä, kullakin pystysuora virhepalkki plus miinus 0,05 volttia. Pisteet ovat nousevalla suoralla, joka jatkuu katkoviivana alaspäin ja leikkaa vaaka-akselin lähellä origoa, noin taajuudella 0,26 kymmenen potenssiin 14 hertsiä. Suoran kulmakerroin luetaan pisteistä 5,0 ja 2,02 volttia sekä 6,8 ja 2,78 volttia.": "Graph: threshold voltage $U_\\text{k}$ of an LED in volts as a function of the frequency $f$ of the light, the frequency in units of $10^{14}$ hertz. Five measurement points at the frequencies 4.8, 5.1, 5.7, 6.4 and 7.0 times ten to the power 14 hertz, each with a vertical error bar of plus or minus 0.05 volts. The points lie on a rising line that continues as a dashed line downwards and crosses the horizontal axis near the origin, at about the frequency 0.26 times ten to the power 14 hertz. The slope of the line is read from the points 5.0 and 2.02 volts and 6.8 and 2.78 volts.",
+  "ekstrapolointi": "extrapolation",
+- "Kuvaaja: laskettu hajoamisten lukumäärä $N$ 30 sekunnin aikana ajan $t$ funktiona minuutteina. Kahdeksan mittauspistettä pienenee 803:sta arvoon 88 ajanhetkillä 0–10 minuuttia ja ne ovat laskevalla, alaspäin kuperalla eksponenttikäyrällä. Katkoviivat osoittavat, että käyrä on puolittunut alkuarvostaan arvoon noin 400 3,2 minuutin kohdalla.": "Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, downward-convex exponential curve. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes.",
++ "Kuvaaja: laskettu hajoamisten lukumäärä $N$ 30 sekunnin aikana ajan $t$ funktiona minuutteina. Kahdeksan mittauspistettä pienenee 803:sta arvoon 88 ajanhetkillä 0–10 minuuttia ja ne ovat laskevalla, alaspäin kuperalla eksponenttikäyrällä. Katkoviivat osoittavat, että käyrä on puolittunut alkuarvostaan arvoon noin 400 3,2 minuutin kohdalla.": "Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, exponential curve that is concave up. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes.",
+  "Kuvaaja: nettolaskentanopeuden luonnollinen logaritmi $\\ln R$ lyijykerroksen paksuuden $d$ funktiona millimetreinä. Seitsemän mittauspistettä paksuuksilla 0–24 mm asettuu laskevalle suoralle, jonka kulmakerroin on noin −0,114 per millimetri. Suoran pisteet 0 mm ja 4,78 sekä 24 mm ja 2,05 on merkitty katkoviivoin.": "Graph: natural logarithm $\\ln R$ of the net count rate as a function of the thickness $d$ of the lead layer in millimetres. Seven measurement points at thicknesses 0–24 mm lie on a decreasing line whose slope is about −0.114 per millimetre. The points 0 mm and 4.78, and 24 mm and 2.05, of the line are marked with dashed lines.",
+  "Kuvaaja: pysäytysjännite $U_\\text{s}$ voltteina valon taajuuden $f$ funktiona, taajuus yksikössä $10^{14}$ hertsiä. Neljä mittauspistettä taajuuksilla 6,5, 7,5, 8,5 ja 9,5 kymmenen potenssiin 14 hertsiä on suoralla, joka nousee vasemmalta oikealle. Suora on piirretty vain mittausalueelle, ja se päättyy vasemmalla noin 0,24 voltin korkeudelle taajuudella 6,2 kymmenen potenssiin 14 hertsiä.": "Graph: stopping voltage $U_\\text{s}$ in volts as a function of the frequency $f$ of the light, the frequency in units of $10^{14}$ hertz. Four measurement points at the frequencies 6.5, 7.5, 8.5 and 9.5 times ten to the power 14 hertz lie on a line that rises from left to right. The line is drawn only for the measurement range, and it ends on the left at a height of about 0.24 volts at the frequency 6.2 times ten to the power 14 hertz."
+ }
+\ No newline at end of file
+diff --git a/fysiikkalabra/content/en/FY8/koe/solutions.md b/fysiikkalabra/content/en/FY8/koe/solutions.md
+index 4da9f0c39..456383b45 100644
+--- a/fysiikkalabra/content/en/FY8/koe/solutions.md
++++ b/fysiikkalabra/content/en/FY8/koe/solutions.md
+@@ -194,7 +194,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to
+ **Find:** the $(t, N)$ graph and a model that fits it
+ **Graph:** On the horizontal axis is the time $t$ ($\text{min}$) and on the vertical axis the number of pulses $N$, both with an even scale. The eight points are marked as separate points.
+ 
+-<svg data-fig="fy8-k3-graph" viewBox="0 0 600 420" role="img" aria-label="Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, downward-convex exponential curve. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes." style="max-width:100%;font-size:24px">
++<svg data-fig="fy8-k3-graph" viewBox="0 0 600 420" role="img" aria-label="Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, exponential curve that is concave up. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes." style="max-width:100%;font-size:24px">
+   <line x1="128" y1="380" x2="128" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+   <line x1="166" y1="380" x2="166" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+   <line x1="204" y1="380" x2="204" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+@@ -274,7 +274,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to
+   <foreignObject x="100" y="212" width="60" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$N = 400$</span></div></foreignObject>
+ </svg>
+ 
+-**Model answer:** The points fall quickly at first and more and more slowly, so an exponential decrease $N = N_0 e^{-\lambda t}$ fits as the model and not a line. A smooth, downward-convex curve is fitted to the points; it starts at about $800$ and approaches zero. The points are not joined into a broken line. The points deviate from the curve at random in both directions.
++**Model answer:** The points fall quickly at first and more and more slowly, so an exponential decrease $N = N_0 e^{-\lambda t}$ fits as the model and not a line. A smooth, curve that is concave up is fitted to the points; it starts at about $800$ and approaches zero. The points are not joined into a broken line. The points deviate from the curve at random in both directions.
+ 
+ ### b)
+ **Given:** the curve of part a, initial value $N_0 \approx 800$
+@@ -314,7 +314,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to
+ - It is thought that the law of decay predicts every measurement exactly.
+ 
+ ### Hyväksytään myös
+-- In part a $\ln N$ as a function of time and a line fitted to it; then the negative of the slope is $\lambda$. Earns the ticks *I chose an exponentially decreasing model …* and *I drew a smooth, downward-convex curve …*.
++- In part a $\ln N$ as a function of time and a line fitted to it; then the negative of the slope is $\lambda$. Earns the ticks *I chose an exponentially decreasing model …* and *I drew a smooth, curve that is concave up …*.
+ - In part c an exponential fit to the data (for example with a spreadsheet); the result $\lambda = 0.21\text{–}0.23\,\text{min}^{-1}$ and $N = 26\text{–}35$. Earns the tick *I substituted the values with their …*.
+ 
+ ## fy8-k4
+diff --git a/fysiikkalabra/content/en/FY8/koe/tasks.json b/fysiikkalabra/content/en/FY8/koe/tasks.json
+index 16da39a02..e635c9ee7 100644
+--- a/fysiikkalabra/content/en/FY8/koe/tasks.json
++++ b/fysiikkalabra/content/en/FY8/koe/tasks.json
+@@ -364,7 +364,7 @@
+        "points": 1
+       },
+       {
+-       "text": "I drew a smooth, downward-convex curve starting at about $800$ (or a line on a $\\ln N$ graph).",
++       "text": "I drew a smooth, curve that is concave up starting at about $800$ (or a line on a $\\ln N$ graph).",
+        "tag": "graph",
+        "points": 1
+       }
+@@ -487,7 +487,7 @@
+    "rasti": true,
+    "title": "Deuterium-tritium fusion",
+    "source": "example",
+-   "source_note": "The atomic masses are table values (AME2020, rounded), and the heat of combustion of carbon is an approximation.",
++   "source_note": "The atomic masses are table values (AME2020, rounded), and the heat of combustion of coal is an approximation.",
+    "text": "It is planned that the fuel of a future fusion power plant will be the isotopes of hydrogen, deuterium and tritium. The reaction is $\\,{}^{2}_{1}\\text{D} + {}^{3}_{1}\\text{T} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$. Atomic masses: $m({}^{1}\\text{H}) = 1.007825\\,\\text{u}$, $m({}^{2}\\text{D}) = 2.014102\\,\\text{u}$, $m({}^{3}\\text{T}) = 3.016049\\,\\text{u}$, $m({}^{4}\\text{He}) = 4.002603\\,\\text{u}$ and the mass of the neutron $m_\\text{n} = 1.008665\\,\\text{u}$. The heat of combustion of coal is approximately $30\\,\\text{MJ/kg}$.",
+    "parts": [
+     {
+@@ -522,7 +522,7 @@
+       {
+        "key": "units_precision",
+        "points": 1,
+-       "detail": "$E_\\text{B} \\approx 28.3\\,\\text{MeV}$ and $7.07\\,\\text{MeV}$ per nucleon; both the atomic mass unit and $931.5\\,\\text{MeV}$ and kilograms and $c^2$ are accepted."
++       "detail": "$E_\\text{B} \\approx 28.3\\,\\text{MeV}$ and $7.07\\,\\text{MeV}$ per nucleon; using either atomic mass units with $931.5\\,\\text{MeV}$ or kilograms with $c^2$ is accepted."
+       }
+      ]
+     },
+diff --git a/fysiikkalabra/content/en/FY8/sovella/solutions.md b/fysiikkalabra/content/en/FY8/sovella/solutions.md
+index d5c49ccac..4dd36d814 100644
+--- a/fysiikkalabra/content/en/FY8/sovella/solutions.md
++++ b/fysiikkalabra/content/en/FY8/sovella/solutions.md
+@@ -1,13 +1,13 @@
+ ## fy8-s1
+ 
+ ### a)
+-**Given:** green $\lambda_\text{v} = 557.7\,\text{nm}$, red $\lambda_\text{p} = 630.0\,\text{nm}$, the energy levels of the figure, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ and $c = 2.998 \cdot 10^{8}\,\text{m/s}$
++**Given:** green $\lambda_\text{g} = 557.7\,\text{nm}$, red $\lambda_\text{r} = 630.0\,\text{nm}$, the energy levels of the figure, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ and $c = 2.998 \cdot 10^{8}\,\text{m/s}$
+ **Find:** the transitions corresponding to the colours and the wavelength $\lambda_3$ of the third transition
+ **Principle:** When an atom moves from an upper energy level to a lower one, it emits a photon whose energy is the difference of the levels. We calculate the photon energy of each colour and compare it with the differences of the levels. The third possible transition is from the second excited state directly to the ground state.
+ **Reading the graph:** From the figure we read the ground state $0$, the first excited state $1.97\,\text{eV}$ and the second excited state $4.19\,\text{eV}$. The differences of the levels are $4.19\,\text{eV} - 1.97\,\text{eV} = 2.22\,\text{eV}$, $1.97\,\text{eV} - 0 = 1.97\,\text{eV}$ and $4.19\,\text{eV} - 0 = 4.19\,\text{eV}$.
+ **Formula:** $$\begin{aligned} E &= hf \\ c &= f\lambda \\ f &= \dfrac{c}{\lambda} \\ E &= \dfrac{hc}{\lambda} \\ \lambda_3 &= \dfrac{hc}{E_3} \end{aligned}$$
+-**Conversions:** $\lambda_\text{v} = 557.7 \cdot 10^{-9}\,\text{m}$ and $\lambda_\text{p} = 630.0 \cdot 10^{-9}\,\text{m}$. The electronvolts are converted by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$: $E_3 = 4.19 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 6.712 \cdot 10^{-19}\,\text{J}$.
+-**Substitution:** Green: $$\begin{aligned} E_\text{v} &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{557.7 \cdot 10^{-9}\,\text{m}} \\ &= 3.562 \cdot 10^{-19}\,\text{J} \\ &= \dfrac{3.562 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} \\ &= 2.22\,\text{eV} \end{aligned}$$, so green light is produced in the transition from the second excited state to the lower one. Red: in the same way $E_\text{p} = 3.153 \cdot 10^{-19}\,\text{J} = 1.97\,\text{eV}$, so red light is produced in the transition from the first excited state to the ground state. Third transition: $$\begin{aligned} \lambda_3 &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{6.712 \cdot 10^{-19}\,\text{J}} \\ &= 2.959 \cdot 10^{-7}\,\text{m} \end{aligned}$$
++**Conversions:** $\lambda_\text{g} = 557.7 \cdot 10^{-9}\,\text{m}$ and $\lambda_\text{r} = 630.0 \cdot 10^{-9}\,\text{m}$. The electronvolts are converted by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$: $E_3 = 4.19 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 6.712 \cdot 10^{-19}\,\text{J}$.
++**Substitution:** Green: $$\begin{aligned} E_\text{g} &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{557.7 \cdot 10^{-9}\,\text{m}} \\ &= 3.562 \cdot 10^{-19}\,\text{J} \\ &= \dfrac{3.562 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} \\ &= 2.22\,\text{eV} \end{aligned}$$, so green light is produced in the transition from the second excited state to the lower one. Red: in the same way $E_\text{r} = 3.153 \cdot 10^{-19}\,\text{J} = 1.97\,\text{eV}$, so red light is produced in the transition from the first excited state to the ground state. Third transition: $$\begin{aligned} \lambda_3 &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{6.712 \cdot 10^{-19}\,\text{J}} \\ &= 2.959 \cdot 10^{-7}\,\text{m} \end{aligned}$$
+ **Answer:** Green light is produced in the transition from the second excited state to the lower one and red light from the first excited state to the ground state.
+ 
+ The wavelength of the third transition is $\lambda_3 \approx 296\,\text{nm}$, three significant figures like the energy levels. It is ultraviolet radiation, which the eye cannot see.
+@@ -155,7 +155,7 @@ The result is of the same order of magnitude as the dose limit of the population
+ 
+ ### a)
+ **Find:** a graph whose points should lie on a straight line through the origin according to the assumption, and the conclusion from it
+-**Graph:** The count rate of the background is $R_\text{t} = \dfrac{112}{5.0\,\text{min}} = 22.4\,\tfrac{1}{\text{min}}$. It is subtracted from every reading, which gives the net count rate $R$ of the source.
++**Graph:** The count rate of the background is $R_\text{b} = \dfrac{112}{5.0\,\text{min}} = 22.4\,\tfrac{1}{\text{min}}$. It is subtracted from every reading, which gives the net count rate $R$ of the source.
+ 
+ If the source is a point source and the radiation spreads evenly in all directions, at the distance $r$ the photons are spread over the surface of a sphere whose area is $4\pi r^2$.
+ 
+@@ -371,10 +371,10 @@ Far from the source it is worth counting pulses for longer: a counting time four
+ For the near points the source and the tube should be fixed on a stand where the distance is set accurately.
+ 
+ ### d)
+-**Given:** $K = 3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}$ and $d = 1.3\,\text{cm}$ of part b, background $R_\text{t} = 22.4\,\tfrac{1}{\text{min}}$, dose rate $3.0\,\mu\text{Sv/h}$ at $10\,\text{cm}$
++**Given:** $K = 3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}$ and $d = 1.3\,\text{cm}$ of part b, background $R_\text{b} = 22.4\,\tfrac{1}{\text{min}}$, dose rate $3.0\,\mu\text{Sv/h}$ at $10\,\text{cm}$
+ **Find:** the distance $r$ at which the net count rate equals that of the background, and an evaluation of the reasoning
+ **Principle:** According to the model of part b the net count rate decreases like $\tfrac{1}{(r + d)^2}$. We set it equal to the count rate of the background. The dose rate of a point source decreases in the same way with the square of the distance, so it can be estimated for the same distance.
+-**Formula:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{t} \\ \dfrac{K}{(r + d)^2} &= R_\text{t} \\ r &= \sqrt{\dfrac{K}{R_\text{t}}} - d \end{aligned}$$, and the dose rate $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
++**Formula:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{b} \\ \dfrac{K}{(r + d)^2} &= R_\text{b} \\ r &= \sqrt{\dfrac{K}{R_\text{b}}} - d \end{aligned}$$, and the dose rate $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
+ **Conversions:** Not needed.
+ **Substitution:** $r = \sqrt{\dfrac{3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}}{22.4\,\tfrac{1}{\text{min}}}} - 1.3\,\text{cm} = 37.5\,\text{cm} - 1.3\,\text{cm} = 36.2\,\text{cm}$ and $H = 3.0\,\mu\text{Sv/h} \cdot \left(\dfrac{10\,\text{cm}}{36.2\,\text{cm}}\right)^2 = 0.23\,\mu\text{Sv/h}$
+ **Answer:** The net count rate equals that of the background at a distance of about $r \approx 36\,\text{cm}$, and the dose rate there is about $0.2\,\mu\text{Sv/h}$.
+@@ -476,7 +476,7 @@ The method gives the right order of magnitude, a few minutes, but not the exact
+ **Conversions:** Not needed, because all the times are in years.
+ **Substitution:** $\dfrac{t}{T_{235}} = \dfrac{2.0 \cdot 10^{9}\,\text{a}}{7.04 \cdot 10^{8}\,\text{a}} = 2.841$ and $\dfrac{t}{T_{238}} = \dfrac{2.0 \cdot 10^{9}\,\text{a}}{4.47 \cdot 10^{9}\,\text{a}} = 0.447$. $N_{0,235} = 0.720 \cdot 2^{2.841} = 0.720 \cdot 7.17 = 5.16$ and $N_{0,238} = 99.274 \cdot 2^{0.447} = 99.274 \cdot 1.364 = 135.4$. The proportion is $\dfrac{5.16}{5.16 + 135.4} = 0.0367$.
+ **Answer:** About $3.7\,\%$ of the uranium was uranium-235 $2.0$ billion years ago. The proportion was the same as in the enriched fuel of present-day light-water reactors, so ordinary water was enough as a moderator and a chain reaction was possible. Now natural uranium contains only $0.72\,\%$ uranium-235, and a chain reaction with light water cannot be sustained.
+-**Reasonableness:** Almost three half-lives of uranium-235 have passed, so there was about seven times as much of it as now, and of uranium-238 only about a third more than now. An increase of the proportion to about five times is therefore reasonable. Two significant figures, like the age $2.0 \cdot 10^{9}\,\text{a}$.
++**Reasonableness:** Almost three half-lives of uranium-235 have passed, so there was about seven times as much of it as now, and of uranium-238 only about a third more than now, because less than half of its half-life has passed. An increase of the proportion to about five times is therefore reasonable. Two significant figures, like the age $2.0 \cdot 10^{9}\,\text{a}$.
+ 
+ ### b)
+ **Find:** what the small proportion of uranium-235 tells us and how groundwater started and stopped the reactor
+diff --git a/fysiikkalabra/content/en/FY8/sovella/tasks.json b/fysiikkalabra/content/en/FY8/sovella/tasks.json
+index 7c15adb68..eba1eb909 100644
+--- a/fysiikkalabra/content/en/FY8/sovella/tasks.json
++++ b/fysiikkalabra/content/en/FY8/sovella/tasks.json
+@@ -457,7 +457,7 @@
+             {
+               "key": "equation",
+               "points": 1,
+-              "detail": "$\\dfrac{K}{(r + d)^2} = R_\\text{t}$, so $r = \\sqrt{\\dfrac{K}{R_\\text{t}}} - d$, and $K = \\dfrac{1}{k^2}$ from the slope $k$ of the line of part b."
++              "detail": "$\\dfrac{K}{(r + d)^2} = R_\\text{b}$, so $r = \\sqrt{\\dfrac{K}{R_\\text{b}}} - d$, and $K = \\dfrac{1}{k^2}$ from the slope $k$ of the line of part b."
+             },
+             {
+               "key": "units_precision",
