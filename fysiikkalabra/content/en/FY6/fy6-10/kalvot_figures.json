@@ -12,9 +12,9 @@
  "Pallon 1 varaus on +20 nC ja pallon 2 varaus +40 nC; molempiin vaikuttaa yhtä suuri voima.": "The charge of sphere 1 is +20 nC and that of sphere 2 is +40 nC; a force of equal size acts on both.",
  "Samanmerkkiset varaukset hylkivät toisiaan, erimerkkiset vetävät toisiaan puoleensa.": "Like charges repel each other, unlike charges attract each other.",
  "ennen kosketusta": "before touching",
- "erimerkkiset vetävät": "unlike attract",
+ "erimerkkiset vetävät": "unlike charges attract",
  "kipinä": "spark",
  "kosketuksen jälkeen": "after touching",
- "samanmerkkiset hylkivät": "like repel",
+ "samanmerkkiset hylkivät": "like charges repel",
  "nC": "nC"
 }

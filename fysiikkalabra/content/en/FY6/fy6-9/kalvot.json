@@ -105,7 +105,7 @@
    "right": [{"fig": "kalvo/ex-i", "f": false}],
    "notes": "Reasonableness: $4.20\\,\\text{V} - 0.15\\,\\Omega \\cdot 2.0\\,\\text{A} = 3.90\\,\\text{V}$. Without $E$ the current would be ${n:ex-noE:3}\\,\\text{A}$."},
 
-  {"type": "ennusta", "id": "ennuste2", "title": "What does a too low charger voltage do?", "box": "Predict", "cols": "c46",
+  {"type": "ennusta", "id": "ennuste2", "title": "What happens if the charger voltage is too low?", "box": "Predict", "cols": "c46",
    "left": [
      {"p": "The source voltage of the cell is $4.04\\,\\text{V}$ and the voltage of the charger only $3.6\\,\\text{V}$. The charger has no diode.", "f": false},
      {"p": "**A** The cell charges more slowly.", "f": false},
@@ -144,7 +144,7 @@
 
   {"type": "pohdi", "id": "pikalataus", "title": "What does faster charging cost?", "cols": "c46",
    "left": [
-     {"p": "An empty cell is charged full with a $4.4\\,\\text{V}$, $4.6\\,\\text{V}$ or $5.0\\,\\text{V}$ charger.", "f": false},
+     {"p": "An empty cell is charged to full with a $4.4\\,\\text{V}$, $4.6\\,\\text{V}$ or $5.0\\,\\text{V}$ charger.", "f": false},
      {"p": "Cell of the model: $2.0\\,\\text{Ah}$, $R + R_\\text{s} = 0.50\\,\\Omega$.", "f": false},
      {"p": "Greater voltage: greater current and faster charging.", "f": "a"},
      {"p": "Charging time: ${n:koe3-U4.4-tfull:2}\\,\\text{h}$, ${n:koe3-U4.6-tfull:2}\\,\\text{h}$ and ${n:koe3-U5.0-tfull:2}\\,\\text{h}$", "f": "a"},

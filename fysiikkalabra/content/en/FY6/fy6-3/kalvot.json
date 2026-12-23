@@ -157,7 +157,7 @@
      "f": false
     }
    ],
-   "notes": "At every point R = U : I, that is the slope of the straight line drawn from the origin to the point. Misconception: the resistance of an ohmic resistor does not increase with the voltage when the temperature stays the same."
+   "notes": "At every point R = U : I, that is the slope of the straight line drawn from the origin to the point. Misconception: that the resistance of an ohmic resistor increases when the voltage increases. It stays constant when the temperature stays the same."
   },
   {
    "type": "pohdi",

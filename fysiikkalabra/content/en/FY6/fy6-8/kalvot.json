@@ -95,7 +95,7 @@
      "f": false
     },
     {
-     "p": "**Source voltage** $E$: the energy the battery gives per unit of charge."
+     "p": "**Source voltage** $E$ (electromotive force, emf): the energy the battery gives per unit of charge."
     },
     {
      "p": "**Internal resistance** $R_\\text{s}$: the resistance of the inner parts of the battery."
@@ -438,7 +438,7 @@
      "f": "a"
     },
     {
-     "p": "The headlights are on the same terminals: their power decreases and they dim.",
+     "p": "The headlights are connected to the same terminals: their power decreases and they dim.",
      "f": "a"
     }
    ],

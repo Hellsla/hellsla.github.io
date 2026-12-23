@@ -7,5 +7,7 @@
  "Kytkentäkaavio: vastukset 4 ohmia ja 8 ohmia sarjassa 12 voltin lähteeseen. Vastuksen 8 ohmia jännitettä U2 ei ole annettu.": "Circuit diagram: resistors of 4 ohms and 8 ohms in series on a 12-volt source. The voltage U2 across the 8-ohm resistor is not given.",
  "Sama vastus R kahdesti: ensin virta I ja teho P, sitten virta 3I ja tuntematon teho.": "The same resistor R twice: first current I and power P, then current 3I and an unknown power.",
  "johto ": "cord ",
- "lanka": "wire"
+ "lanka": "wire",
+ "rinnan: sama jännite ": "parallel: same ",
+ "sarjaan: sama virta ": "series: same "
 }

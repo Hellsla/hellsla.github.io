@@ -186,7 +186,7 @@
    "type": "pohdi",
    "id": "virta",
    "title": "How large a current does a kettle draw?",
-   "box": "Consider",
+   "box": "Think",
    "cols": "c46",
    "left": [
     {
@@ -300,23 +300,23 @@
    "left": [
     {
      "img": "pics/fy6/electricity-meter.webp",
-     "alt": "An old black electricity meter on a wall: a number drum, the unit kWh and a spinning disc.",
+     "alt": "An old black electricity meter on a wall: number wheels, the unit kWh and a rotating disc.",
      "f": false
     }
    ],
    "right": [
     {
-     "p": "The number drum shows the reading in **kilowatt-hours**.",
+     "p": "The number wheels show the reading in **kilowatt-hours**.",
      "f": false
     },
     {
-     "p": "The disc spins the faster, the larger the **power** in use in the home."
+     "p": "The disc turns faster the more **power** the home is using."
     },
     {
      "p": "Which one tells about power, which about energy?"
     }
    ],
-   "notes": "Answer: the speed of the disc tells about power, the reading of the number drum about energy."
+   "notes": "Answer: the speed of the disc tells about power, the reading of the number wheels about energy."
   },
   {
    "type": "esimerkki",

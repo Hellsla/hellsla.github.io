@@ -12,8 +12,8 @@
  "Kelattu jatkojohto ja löystynyt liitos vanhassa pistorasiassa: kumpikin kuumenee.": "A coiled extension cord and a loose joint in an old socket: both get hot.",
  "Kolme vaihejohdinta L1, L2, L3 ja nollajohdin N sähkökeskuksesta latausasemalle. Jokaisen vaiheen ja nollan välillä on 230 volttia.": "Three phase conductors L1, L2, L3 and the neutral conductor N from the distribution board to the charging station. There are 230 volts between each phase and the neutral.",
  "L1 yli": "over",
- "Latausajat palkkeina, kolmivaiheinen 1,7 kertaa nopeammin.": "Charging times as bars, three-phase 1.7 times faster.",
- "Latausajat palkkeina, kolmivaiheinen 3 kertaa nopeammin.": "Charging times as bars, three-phase 3 times faster.",
+ "Latausajat palkkeina, kolmivaiheinen 1,7 kertaa nopeammin.": "Charging times as bars, three-phase 1.7 times as fast.",
+ "Latausajat palkkeina, kolmivaiheinen 3 kertaa nopeammin.": "Charging times as bars, three-phase 3 times as fast.",
  "Latausajat palkkeina, kolmivaiheinen hitaammin .": "Charging times as bars, three-phase slower .",
  "Latausajat palkkeina, kolmivaiheinen yhtä nopeasti.": "Charging times as bars, three-phase equally fast.",
  "Lämpenemisteho: 2-kertainen.": "Heating power: 2 times.",
@@ -37,11 +37,11 @@
  "häviöt: sisäenergiaa,": "losses: internal energy,",
  "johto kuumenee": "cable gets hot",
  "kaikki kolme": "all three",
- "keskus": "board",
+ "keskus": "consumer unit",
  "liitos": "joint",
  "lämpönä ympäristöön": "as heat to surroundings",
  "m kelalla": "m on reel",
- "nopeammin": "faster",
+ "nopeammin": "as fast",
  "nopeasti": "fast",
  "oma ryhmä": "own circuit",
  "pistorasia, 8 A": "socket, 8 A",
@@ -53,5 +53,6 @@
  "vain": "only L1",
  "yhtä": "equally",
  "yli rajan": "over the limit",
- "yö, 10 h": "night, 10 h"
+ "yö, 10 h": "night, 10 h",
+ "kiuas": "heater"
 }
