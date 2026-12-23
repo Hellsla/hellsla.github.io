@@ -102,10 +102,10 @@
        {"h": "a) Paikat ovat samat, positiivinen juuri"},
        {"math": "\\tfrac12\\, \\qa{a}\\, t^2 = x_{0\\text{B}} + \\qv{v}\\, t", "main": true},
        {"math": "t = \\frac{\\qv{v} + \\sqrt{\\qv{v}^2 + 2\\,\\qa{a}\\, x_{0\\text{B}}}}{\\qa{a}}"},
-       {"math": "t = \\frac{6{,}0\\,\\text{m/s} + \\sqrt{{n:disc:3}\\,\\text{m}^2/\\text{s}^2}}{2{,}0\\,\\text{m/s}^2} = {n:inq-example-t:2}\\,\\text{s}"},
+       {"math": "t = \\frac{6{,}0\\,\\text{m/s} + \\sqrt{(36 + 64)\\,\\text{m}^2/\\text{s}^2}}{2{,}0\\,\\text{m/s}^2} = {n:inq-example-t:2}\\,\\text{s}"},
        {"h": "b) Sijoitetaan aika auton paikkaan"},
        {"math": "x = \\tfrac12 \\cdot 2{,}0\\,\\text{m/s}^2 \\cdot ({n:inq-example-t:2}\\,\\text{s})^2 = {n:inq-example-x:2}\\,\\text{m}"},
-       {"answer": "$t = {n:inq-example-t:2}\\,\\text{s}$ ja $x = {n:inq-example-x:2}\\,\\text{m}$"}
+       {"answer": "$t = {n:inq-example-t:2}\\,\\text{s}$ ja $x = {n:inq-example-x:2}\\,\\text{m}$", "f": "ans"}
      ],
      "right": [{"fig": "kalvo/solution", "f": false}],
      "notes": "Järkevyys: $16\\,\\text{m} + 6{,}0\\,\\text{m/s} \\cdot {n:inq-example-t:2}\\,\\text{s} = {n:inq-example-xB:2}\\,\\text{m}$. Toinen juuri ${n:inq-example-t-neg:2}\\,\\text{s}$ on ennen lähtöä. Auton nopeus ${n:inq-example-vA:2}\\,\\text{m/s}$ on suurempi kuin pyöräilijän."},
@@ -120,7 +120,7 @@
        {"p": "Bussi saavuttaa juoksijan hetkellä ${n:inq-case5-t2:2}\\,\\text{s}$.", "f": "p"}
      ],
      "right": [{"fig": "kalvo/twice", "f": false}],
-     "notes": "Simulaation tapaus 5. Kysy: kumpi on edellä näiden hetkien välissä? Milloin nopeudet ovat samat?"},
+     "notes": "Simulaation tapaus 5. Kysy: kumpi on edellä näiden hetkien välissä? Milloin nopeudet ovat samat? Pyydä luonnostelemaan kuvaaja ennen paljastusta."},
 
     {"type": "pohdi", "id": "miksi", "title": "Miksi auto saavuttaa pyöräilijän vasta kaukana?", "cols": "c64",
      "left": [{"img": "pics/fy4/fy4-12-hero.webp", "alt": "Auto lähtee liikennevaloista, pyöräilijä polkee jo edellä.", "f": false}],

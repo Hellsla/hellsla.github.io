@@ -9,7 +9,7 @@ from fbd import VELOCITY
 spec = importlib.util.spec_from_file_location("fy410_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
 
-PURPLE = page.PURPLE
+PURPLE, RED = page.PURPLE, page.RED
 glider, track, spring = page.glider, page.track, page.spring
 
 
@@ -108,7 +108,29 @@ def widen(svg, factor=2.0):
 
 
 def vuorovaikutus():
-    return widen(page.vuorovaikutus())
+    """The page's figure "vuorovaikutus" for the slide: a still, with room between the gliders so that each push arrow's
+    tip touches its glider from outside (the teacher's rule for push forces). Equal lengths."""
+    f = Fig("kal410-vv", 340, "Kaavakuva, ei mittakaavassa: kaksi ilmatyynyradan vaunua törmäyksen aikana. Punainen voimanuoli F koskee "
+            "vaunun 2 vasenta reunaa ja osoittaa oikealle, yhtä pitkä voimanuoli −F koskee vaunun 1 oikeaa reunaa ja osoittaa vasemmalle. "
+            "Alhaalla violetit liikemäärien muutokset ovat yhtä pitkät ja vastakkaissuuntaiset.", size=34)
+    y, h, x1, x2, L = 172, 96, 190, 410, 150                 # inner faces of gliders 1 and 2, the arrows' length
+    track(f, 20, 580, y)
+    for x, num, col in ((x1 - 80, "1", SAND_LIGHT), (x2 + 80, "2", ALUMINIUM)):
+        glider(f, x, y, 160, h, col)
+        f.tex(x, y - h / 2, num, "middle", INK, 34, 60)
+    spring(f, x1, x2, y - 49, 5, 9)
+    f.arrow(x2 - L, y - 80, x2, y - 80, RED, 6, 20)          # on glider 2: the tip on its left face
+    f.arrow(x1 + L, y - 18, x1, y - 18, RED, 6, 20)          # on glider 1: the tip on its right face
+    f.tex(x2 - L - 30, y - 80, r"\overline{F}", "middle", RED, 36, 60)
+    f.tex(x1 + L + 34, y - 18, r"-\overline{F}", "middle", RED, 36, 68)
+    f.tex(300, 22, r"\Delta t", "middle", INK, 36, 80)
+    f.line(20, 214, 580, 214, RULE, 2, "6 6")
+    f.arrow(300, 240, 170, 240, PURPLE, 6, 20); f.arrow(300, 240, 430, 240, PURPLE, 6, 20)
+    f.line(300, 226, 300, 254, INK, 2)
+    f.tex(160, 278, r"\Delta\overline{p}_1 = -\overline{F}\,\Delta t", "middle", PURPLE, 34, 280)
+    f.tex(440, 278, r"\Delta\overline{p}_2 = \overline{F}\,\Delta t", "middle", PURPLE, 34, 280)
+    f.tex(300, 322, r"\Delta\overline{p}_1 + \Delta\overline{p}_2 = \overline{0}", "middle", INK, 34, 420)
+    return crop(f.svg(), 10, 0, 580, 346)
 
 
 def tyypit():

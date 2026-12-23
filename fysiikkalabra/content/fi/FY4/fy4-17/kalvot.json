@@ -7,7 +7,7 @@
      "notes": "Paljasta ensin paino, sitten noste. Kysy: mikä voima pitää kuution pinnalla?"},
 
     {"type": "kokeile", "id": "simu", "title": "Uppoaako kuutio vai kelluuko se?", "poster": "fy4-17/ydin",
-     "notes": "Vaihda ainetta ja paina Käynnistä. Kysy ennen käynnistystä, mitä kuutiolle käy."},
+     "notes": "Käytä tässä koivua, mäntyä ja jäätä. Kysy ennen käynnistystä, mitä kuutiolle käy. Alumiinin voit näyttää kalvon 3 jälkeen."},
 
     {"type": "ennusta", "id": "ennuste", "title": "Alumiinikappale vapautetaan veden alla. Mikä voimakuvio?",
      "left": [
@@ -110,7 +110,7 @@
     {"type": "tilanne", "id": "lanka", "title": "Kivi langan varassa vedessä", "cols": "c46",
      "left": [
        {"p": "Kivi on levossa kokonaan veden alla.", "f": false},
-       {"math": "\\qf{T} + \\qf{F_\\text{noste}} = \\qf{G}"},
+       {"math": "\\qf{T} + \\qf{F_\\text{noste}} = \\qf{G}", "f": "fbd"},
        {"math": "\\qf{T} = \\qf{G} - \\qf{F_\\text{noste}}"},
        {"p": "Lanka kannattelee painoa pienemmällä voimalla: **jousivaaka näyttää vähemmän** kuin ilmassa."}
      ],
@@ -118,7 +118,7 @@
      "notes": "Ilman noste jätetään pois. Pyydä piirtämään voimakuvio ennen paljastusta."},
 
     {"type": "kokeile", "id": "simu2", "title": "Vaihda neste: kelluuko teräs?", "poster": "fy4-17/ydin",
-     "notes": "Valitse teräs ja kokeile vettä ja elohopeaa. Kysy ennuste ennen käynnistystä ja perustelu tiheyksillä."},
+     "notes": "Valitse teräs ja kokeile vettä ja elohopeaa. Sano tiheydet: teräs 7800, vesi 1000 ja elohopea 13 530 kg/m³. Kysy ennuste ennen käynnistystä ja perustelu tiheyksillä. Elohopeassa teräksestä on upoksissa noin 58 %."},
 
     {"type": "pohdi", "id": "kertaus", "title": "Kertaus: mikä väitteessä on vikana?", "cols": "c64",
      "left": [

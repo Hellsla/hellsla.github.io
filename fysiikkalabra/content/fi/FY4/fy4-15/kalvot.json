@@ -9,11 +9,11 @@
     {"type": "pohdi", "id": "vuoksi", "title": "Sama vesi, kolminkertainen teho. Miksi?", "cols": "c46",
      "left": [
        {"p": "Vuoksen vesi virtaa ensin **Tainionkosken** ja sitten **Imatran** voimalaitoksen läpi. Virtaama on siis lähes sama.", "f": false},
-       {"p": "Putouskorkeudet: $24\\,\\text{m} : 7{,}8\\,\\text{m} \\approx {n:vuoksi-h-ratio:2}$."},
+       {"p": "Putouskorkeudet: $24\\,\\text{m} : 7{,}8\\,\\text{m} \\approx {n:vuoksi-h-ratio:2}$.", "f": "h"},
        {"p": "Sama virtaama ja lähes sama $\\eta$: teho on verrannollinen korkeuteen $h$. Tehot: $192 : 62 \\approx {n:vuoksi-P-ratio:2}$."}
      ],
      "right": [{"fig": "kalvo/vuoksi", "f": false}],
-     "notes": "Jokainen arvaa selityksen parille ennen paljastusta. Kysy: miksi koski ei voi olla selitys?"},
+     "notes": "Jokainen arvaa selityksen parille ennen paljastusta. Kysy: miksi virtaama ei voi olla selitys?"},
 
     {"type": "tilanne", "id": "ketju", "title": "Vesivoimala muuntaa energiaa", "cols": "c46",
      "left": [
@@ -67,10 +67,19 @@
      "right": [{"img": "pics/fy4/middelgrunden-wind-farm.webp", "alt": "Valkoisia tuulivoimaloita merellä aallonmurtajan takana.", "f": false}],
      "notes": "Teoriakalvo. Kysy: miksi ilmaa ei voi pysäyttää kokonaan?"},
 
+    {"type": "ennusta", "id": "ennuste", "title": "Tuulen nopeus kaksinkertaistuu. Mitä käy teholle?", "cols": "c46",
+     "left": [
+       {"p": "Sama voimala, hyötysuhde pysyy samana ja teho jää alle nimellistehon.", "f": false},
+       {"list": ["**A:** kaksinkertaistuu", "**B:** nelinkertaistuu", "**C:** kahdeksankertaistuu"], "f": false},
+       {"p": "**C:** ilmaa virtaa sekunnissa $2$ kertaa enemmän, ja jokaisella kilogrammalla on $4$ kertaa enemmän liike-energiaa: $2 \\cdot 4 = 2^3 = 8$."}
+     ],
+     "right": [{"fig": "kalvo/double", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta."},
+
     {"type": "tilanne", "id": "lierio", "title": "Kuinka paljon ilmaa kulkee roottorin läpi?", "cols": "c46",
      "left": [
        {"p": "**Häiriötön tuuli** kuljettaisi ajassa $t$ pyyhkäisyalan $A$ läpi lieriön, jonka pituus on $\\qv{v} t$:", "f": false},
-       {"math": "m = \\rho A \\qv{v} t"},
+       {"math": "m = \\rho A \\qv{v} t", "f": "m"},
        {"math": "E_\\text{k} = \\tfrac12 m \\qv{v}^2 = \\tfrac12 \\rho A \\qv{v}^3 t"},
        {"math": "P_\\text{tuuli} = \\tfrac12 \\rho A \\qv{v}^3", "main": true},
        {"p": "Vertailuteho: roottori hidastaa ilmaa, joten todellinen massavirta on pienempi."}
@@ -87,15 +96,6 @@
      ],
      "right": [{"fig": "kalvo/rotor", "f": false}],
      "notes": "Korosta: $v$ on häiriöttömän tuulen nopeus, ei roottorin kohdalla."},
-
-    {"type": "ennusta", "id": "ennuste", "title": "Tuulen nopeus kaksinkertaistuu. Mitä käy teholle?", "cols": "c46",
-     "left": [
-       {"p": "Sama voimala, hyötysuhde pysyy samana ja teho jää alle nimellistehon.", "f": false},
-       {"list": ["**A:** kaksinkertaistuu", "**B:** nelinkertaistuu", "**C:** kahdeksankertaistuu"], "f": false},
-       {"p": "**C:** ilmaa virtaa sekunnissa $2$ kertaa enemmän, ja jokaisella kilogrammalla on $4$ kertaa enemmän liike-energiaa: $2 \\cdot 4 = 2^3 = 8$."}
-     ],
-     "right": [{"fig": "kalvo/double", "f": false}],
-     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta."},
 
     {"type": "tilanne", "id": "tehokayra", "title": "Todellinen voimala: tehokäyrä", "cols": "c46",
      "left": [

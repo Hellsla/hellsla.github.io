@@ -138,10 +138,12 @@ def astro():
     f.path("M205,205 L272,215", stroke=ALUMINIUM, w=26, extra='stroke-linecap="round"')
     f.circle(182, 130, 48, WHITE, INK, 3); f.rect(172, 108, 52, 42, "#245a7a", INK, 2, 18)
     f.rect(370, 190, 110, 70, HOT, WHITE, 3, 8); f.path("M400,190 v-18 h50 v18", stroke=WHITE, w=7)
+    f.add('<g class="f" data-f="v">')                 # what happens after the push: on the step of the text that says it
     f.arrow(160, 60, 85, 60, "#6fb3f2", 7, 22)
     f.tex(195, 58, r"\overline{v}_\text{A}", "middle", "#6fb3f2", 40)
     f.arrow(375, 140, 545, 140, "#6fb3f2", 7, 22)
     f.tex(470, 105, r"\overline{v}_\text{P}", "middle", "#6fb3f2", 40)
+    f.add("</g>")
     return f.svg()
 
 
@@ -303,7 +305,21 @@ def kone_scene():
 
 
 def kone_fbd():
-    return _labels(page.kone(), lambda x, y: x > 300)
+    """The airliner's diagram for the slide: unlike the page's, the two thrusts are pushes from behind with their tips on
+    the rear (teacher's arrow rule), as long as on the page."""
+    f = Fig("kal43-kone", 330, "Matkustajakoneen voimakuvio, kone suorakulmiona. Paino G keskipisteestä alas ja nostovoima ylös, yhtä pitkinä. "
+            "Kahden moottorin työntövoimat F 1 ja F 2 työntävät takaa, kärjet takareunassa. Ilmanvastus F v työntää edestä, kärki etureunassa, "
+            "ja se on yhtä pitkä kuin työntövoimat yhteensä.")
+    f.tex(450, 24, r"\text{voimakuvio}", "middle", MUTED)
+    cx, cy, w, h = 410, 176, 110, 80
+    d = FBD(f, 0.8, body=(cx, cy, w, h), a_dir=(0, 0))
+    d.force("G", (0, -100), (cx, cy), "gravity", lab=(-22, -6))
+    d.force("F_nosto", (0, 100), (cx - 20, cy), "other", tex=r"\overline{F}_\text{nosto}", lab=(-40, 2))
+    d.force("F_1", (48, 0), (cx - w / 2, cy + 2), "applied", tex=r"\overline{F}_1", lab=(-18, -2), push=True)
+    d.force("F_2", (48, 0), (cx - w / 2, cy + 30), "applied", tex=r"\overline{F}_2", lab=(-18, 4), push=True)
+    d.force("F_v", (-96, 0), (cx + w / 2, cy - 28), "drag", v_rel=(1, 0), tex=r"\overline{F}_\text{v}", lab=(-4, -24), push=True)
+    d.draw()
+    return f.svg()
 
 
 FIGURES = {"magnets": magnets, "skaters": skaters, "skaters-fbd": skaters_fbd, "systems": systems, "title": title, "box": box, "interactions": interactions, "bike": bike, "bike-fbd": bike_fbd, "pot": pot,

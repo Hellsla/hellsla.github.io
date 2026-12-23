@@ -2,13 +2,13 @@
   "title": "Newtonin toinen laki",
   "calc": {"cart_a1": "3.0/0.50", "cart_a2": "3.0/1.0", "car_v": "54/3.6", "car_a": "54/3.6/3.0", "car_F": "1100*54/3.6/3.0/1000"},
   "slides": [
-    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 4", "fig": "kalvo/title", "keys": ["**Kokonaisvoima** $\\Sigma\\overline{F}$ muuttaa nopeutta", "**Massa** $m$ vastustaa muutosta", "**Kiihtyvyys** $\\qa{\\overline{a}}$ on kokonaisvoiman suuntainen"], "notes": "Kysy ensin: miksi lastattu auto lähtee hitaammin, vaikka moottori on sama? Paljasta nuolet yksi kerrallaan."},
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 4", "fig": "kalvo/title", "keys": ["**Kokonaisvoima** $\\Sigma\\overline{F}$ muuttaa nopeutta", "**Massa** $m$ vastustaa muutosta", "**Kiihtyvyys** $\\qa{\\overline{a}}$ on kokonaisvoiman suuntainen"], "notes": "Kysy ensin: kumpi auto lähtee nopeammin, kun kokonaisvoima on sama? Älä vielä kerro vastausta. Paljasta kokonaisvoima ja massat."},
 
     {"type": "kokeile", "id": "karry", "title": "Kärry radalla: mikä muuttaa nopeutta?", "poster": "kalvo/cart", "notes": "Aja ensin nollavoimalla: kärry levossa ja liikkeessä. Lisää sitten voima. Mitä (t, v)-kuvaajan kulmakerroin kertoo?"},
 
     {"type": "ennusta", "id": "ennuste-massa", "title": "Massa kaksinkertaistuu, kokonaisvoima sama", "box": "Ennusta", "left": [{"p": "Katkoviiva on kärry ennen lisämassaa. Mikä sininen viiva kuvaa raskaampaa kärryä?", "f": false}, {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-same"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-const"}], "f": false}, {"p": "**C:** kiihtyvyys puolittuu, joten suora on puolet loivempi."}], "notes": "Jokainen valitsee ja perustelee parille. Tarkistetaan seuraavaksi simulaatiolla."},
 
-    {"type": "kokeile", "id": "testaa", "title": "Testaa ennuste: sama voima, eri massa", "poster": "kalvo/cart", "notes": "Aja $F$ samana massoilla 0,50 kg ja 1,0 kg. Vertaa kulmakertoimia."},
+    {"type": "kokeile", "id": "testaa", "title": "Testaa ennuste: sama voima, eri massa", "poster": "kalvo/cart", "notes": "Aja $F$ samana ensin massalla 1,0 kg ja sitten 0,50 kg. Kirjaa kummankin ajon jälkeen $a_x$ taululle, koska kuvaaja tyhjenee, kun massa vaihtuu. Vertaa kulmakertoimia."},
 
     {"type": "muistiinpano", "id": "kokonaisvoima", "title": "Kokonaisvoima", "cols": "c46", "left": [{"p": "**Kokonaisvoima** $\\Sigma\\overline{F}$ on kappaleeseen vaikuttavien voimien **vektorisumma**.", "f": false}, {"p": "Jos $\\Sigma\\overline{F} = \\overline{0}$, nopeus ei muutu."}, {"p": "Jos $\\Sigma\\overline{F} \\neq \\overline{0}$, kappale kiihtyy, hidastuu tai kääntyy."}], "right": [{"fig": "kalvo/pulled", "f": false}], "notes": "Kysy kuvasta: mitkä voimat kumoavat toisensa? Mikä jää jäljelle?"},
 

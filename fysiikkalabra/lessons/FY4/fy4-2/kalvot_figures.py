@@ -52,7 +52,7 @@ def _opt(kind, what):
 def signs():
     f = Fig("kal-signs", 460, "Kaksi kärryä, positiivinen suunta oikealle. Kummankin kiihtyvyys osoittaa vasemmalle. Vasemmalle liikkuvan kärryn nopeus on samaan suuntaan ja vauhti kasvaa, oikealle liikkuvan nopeus on vastakkainen ja vauhti pienenee.", size=34)
     f.arrow(200, 34, 400, 34, INK, 4, 16); f.tex(420, 34, "+", "start", INK, 40)
-    for y, vdir, name in ((195, -1, r"\text{vauhti kasvaa}"), (400, 1, r"\text{vauhti pienenee}")):
+    for y, vdir, key, name in ((195, -1, "kasvaa", r"\text{vauhti kasvaa}"), (400, 1, "pienenee", r"\text{vauhti pienenee}")):
         f.rect(24, y, 552, 10, SAND_LIGHT); f.line(24, y, 576, y, INK, 3)
         f.rect(255, y - 52, 90, 34, ALUMINIUM, INK, 3, 8)
         for wx in (275, 325): f.circle(wx, y - 14, 14, IRON, INK, 3)
@@ -61,7 +61,9 @@ def signs():
         f.tex(vx + vdir * 80, y - 70, r"\overline{v}", "middle", V, 40)
         f.arrow(360, y - 100, 250, y - 100, A, 8, 24)
         f.tex(375, y - 100, r"\overline{a}", "start", A, 40)
+        f.add(f'<g class="f" data-f="{key}">')          # the answer: on the step of the text that says it
         f.tex(300, y + 36, name, "middle", INK, 34, 330)
+        f.add("</g>")
     return crop(f.svg(), 14, 8, 572, 440)
 
 
@@ -202,6 +204,15 @@ def _page(name, box):
     return crop(svg, *box)
 
 
+def tv_graph():
+    """The page's figure with what answers the title (the formula and the signs of a) on a step of its own."""
+    svg = _page("tv-graph", (-20, 0, 660, 315))
+    out, k = re.subn(r'<foreignObject (?:(?!</foreignObject>).)*?</foreignObject>',
+                     lambda m: f'<g class="f" data-f="a">{m[0]}</g>' if re.search(r"a = \\dfrac|a (?:&gt;|&lt;|=|>|<) 0", m[0]) else m[0], svg, flags=re.S)
+    assert out.count('data-f="a"') == 4
+    return out
+
+
 def strobe():
     """The page's figure with the divider a little higher, clear of the enlarged label under it."""
     svg = _page("strobe", (0, 0, 600, 368))
@@ -210,7 +221,7 @@ def strobe():
     return out
 
 
-FIGURES = {"strobe": strobe, "tv-graph": lambda: _page("tv-graph", (-20, 0, 660, 315)), "tangent": lambda: _page("tangent", (30, 0, 560, 340)),
+FIGURES = {"strobe": strobe, "tv-graph": tv_graph, "tangent": lambda: _page("tangent", (30, 0, 560, 340)),
            "title": title, "opt-up": lambda: _opt("up", "kiihtyvyys ylöspäin"), "opt-zero": lambda: _opt("zero", "kiihtyvyys nolla"),
            "opt-down": lambda: _opt("down", "kiihtyvyys g alaspäin"), "opt-less": lambda: _opt("less", "kiihtyvyys alaspäin ja pienempi kuin g"),
            "secant": secant, "signs": signs, "drop": drop, "throw": throw, "fit": fit, "bike": bike, "bridge": bridge, "seconds": seconds}

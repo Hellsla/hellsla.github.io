@@ -95,6 +95,7 @@ def two_carts():
         f.tex(190, yfl - 66, r"\overline{v}", "middle", V, 44, 60)
         t = 0.75
         x, y = foot + t * (top - foot), yfl - t * (yfl - ytop)
+        f.add('<g class="f" data-f="a">')                      # the result: it comes with the text that gives it
         _cart(f, x, y, -ang, 1.6, 0.6)
         if k == 2:
             f.add(f'<g opacity="0.6" transform="rotate({-ang:g} {n(x)} {n(y)})">')
@@ -104,6 +105,7 @@ def two_carts():
         f.line(552, y, 552, yfl, INK, 3)
         f.line(542, y, 562, y, INK, 3)
         f.tex(566, (y + yfl) / 2, "h", "start", INK, 46, 30)
+        f.add("</g>")
     return f.svg()
 
 
@@ -111,6 +113,19 @@ def paths():
     """The chapter's figure of the three paths without its caption, which would give the answer away."""
     spec = importlib.util.spec_from_file_location("fy47_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    class Stepped(Fig):
+        """The three speed arrows and their labels wait for the answer's step."""
+        def _later(self, draw):
+            self.add('<g class="f" data-f="a">'); draw(); self.add("</g>")
+
+        def arrow(self, *a, **k):
+            self._later(lambda: Fig.arrow(self, *a, **k))
+
+        def tex(self, x, y, s, *a, **k):
+            draw = lambda: Fig.tex(self, x, y, s, *a, **k)
+            self._later(draw) if s == r"\overline{v}" else draw()
+
+    page.Fig = Stepped
     svg = page.polut()
     cap = "sama korkeus, sama nopeus"
     cap = re.escape(figlib.TEXTS.get(cap, cap).split(",")[0])
@@ -134,6 +149,7 @@ def zero():
     f.tex(95, Y(0.80) - 30, r"0{,}80\,\text{m}", "middle", MUTED, 32, 140)
     for h in (1.80, 0.80): f.line(172, Y(h), 560, Y(h), MUTED, 2, "8 7")
     for xs, zh, vals, name in ((260, 0.0, ("8{,}8", "3{,}9", "0"), "lattia"), (440, 0.80, ("4{,}9", "0", "-3{,}9"), "pöytä")):
+        f.add('<g class="f" data-f="a">')                      # the scales and values wait: the class is asked first
         f.line(xs, Y(1.80) - 8, xs, yfl, INK, 3)
         f.line(xs - 24, Y(zh), xs + 24, Y(zh), EP, 7)
         for h, v in zip((1.80, 0.80, 0.0), vals):
@@ -141,6 +157,7 @@ def zero():
             f.tex(xs + 16, Y(h) - 26, v + r"\,\text{J}", "start", EP, 36, 130)
         f.tex(xs, yfl + 34, r"\text{nollataso:}", "middle", INK, 34, 180)
         f.tex(xs, yfl + 74, r"\text{%s}" % name, "middle", INK, 34, 180)
+        f.add("</g>")
     return f.svg()
 
 

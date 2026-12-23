@@ -42,13 +42,20 @@ def round_trip():
 
 def jogger_full():
     """The example's graph with the extrapolation to 60 s, taller than on the page so that it stands larger."""
-    f = Fig("k41-jogfull", 520, "(t,x)-kuvaaja: suora paikasta 20 metriä hetkellä 0 paikkaan 120 metriä hetkellä 40 sekuntia, katkoviivana paikkaan 170 metriä hetkellä 60 sekuntia.", width=520, size=34)
-    a = Axes(f, (105, 450), (415, 80), x=(0, 70), y=(0, 190), xticks=[40, 60], yticks=[20, 120, 170], xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})")
+    f = Fig("k41-jogfull", 520, "(t,x)-kuvaaja: suora paikasta 20 metriä hetkellä 0 paikkaan 120 metriä hetkellä 40 sekuntia.", width=520, size=34)
+    a = Axes(f, (105, 450), (415, 80), x=(0, 70), y=(0, 190), xticks=[40, 60], yticks=[20, 120], xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})")
     a.line([(0, 20), (40, 120)], COLD, 6)
-    a.line([(40, 120), (60, 170)], COLD, 6, "14 10")
-    a.guide(40, 120); a.guide(60, 170)
+    a.guide(40, 120)
     a.point(0, 20, COLD); a.point(40, 120, COLD)
-    f.circle(a.X(60), a.Y(170), 10, WHITE, COLD, 5)
+
+    def ahead():
+        """Part b): the extrapolation and its value, on the step of the line that computes it."""
+        a.line([(40, 120), (60, 170)], COLD, 6, "14 10")
+        a.guide(60, 170)
+        f.line(a.x0 - 7, a.Y(170), a.x0, a.Y(170), INK, 2)
+        f.tex(a.x0 - 12, a.Y(170), "170", "end")
+        f.circle(a.X(60), a.Y(170), 10, WHITE, COLD, 5)
+    step(f, "x60", ahead)
     return f.svg()
 
 
