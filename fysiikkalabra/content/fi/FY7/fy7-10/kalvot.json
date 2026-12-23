@@ -20,7 +20,7 @@
     {"type": "muistiinpano", "id": "rajapinta", "title": "Säde, rajapinta ja normaali", "cols": "c46", "pen": true,
      "left": [
        {"p": "**Säde** näyttää valon etenemissuunnan.", "f": false},
-       {"p": "Rajapinnassa osa valosta **heijastuu** ja osa jatkaa toiseen aineeseen ja **taittuu**."},
+       {"p": "Rajapinnassa **yleensä** osa valosta **heijastuu** ja osa jatkaa toiseen aineeseen ja **taittuu**."},
        {"p": "**Normaali** on kohtisuorassa rajapintaa vastaan säteen osumiskohdassa."},
        {"p": "Kulmat mitataan aina **normaalista**: tulokulma $\\alpha_1$, heijastuskulma $\\beta$, taitekulma $\\alpha_2$."}
      ],
@@ -67,8 +67,8 @@
 
     {"type": "muistiinpano", "id": "suunta", "title": "Kumpaan suuntaan säde taittuu?", "cols": "c46", "pen": true,
      "left": [
-       {"p": "**Tiheämpään** aineeseen (ilma → vesi): **kohti normaalia**.", "f": false},
-       {"p": "**Harvempaan** aineeseen (vesi → ilma): **normaalista poispäin**."},
+       {"p": "**Optisesti tiheämpään** aineeseen (ilma → vesi): **kohti normaalia**.", "f": false},
+       {"p": "**Optisesti harvempaan** aineeseen (vesi → ilma): **normaalista poispäin**."},
        {"p": "Valon kulku on **käännettävissä**: vedestä tuleva säde voi kulkea saman reitin takaisin."}
      ],
      "right": [{"fig": "kalvo/directions", "f": false}]},
@@ -107,11 +107,11 @@
 
     {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: vihreä laser akryyliin", "box": "Ratkaisu 2", "cols": "c64", "pen": false,
      "left": [
-       {"h": "a) Aaltoliikkeen perusyhtälö ilmassa, $v \\approx c$"},
+       {"h": "a) Aaltoliikkeen perusyhtälö ilmassa, $v_1 \\approx c$"},
        {"math": "c = f\\lambda_1 \\;\\Rightarrow\\; f = \\frac{c}{\\lambda_1}"},
        {"math": "f = \\frac{3{,}00 \\cdot 10^{8}\\,\\text{m/s}}{532 \\cdot 10^{-9}\\,\\text{m}} \\approx {n:f_g:3} \\cdot 10^{14}\\,\\text{Hz}"},
-       {"h": "b) Taajuus ei muutu, nopeus on $v = c : n_2$"},
-       {"math": "\\lambda_2 = \\frac{v}{f} = \\frac{c}{n_2 f} = \\frac{\\lambda_1}{n_2}"},
+       {"h": "b) Taajuus ei muutu, nopeus on $v_2 = c : n_2$"},
+       {"math": "\\lambda_2 = \\frac{v_2}{f} = \\frac{c}{n_2 f} = \\frac{\\lambda_1}{n_2}"},
        {"math": "\\lambda_2 = \\frac{532\\,\\text{nm}}{1{,}49} \\approx {n:l_ak:3}\\,\\text{nm}"},
        {"answer": "$f \\approx {n:f_g:3} \\cdot 10^{14}\\,\\text{Hz}$, $\\lambda_2 \\approx {n:l_ak:3}\\,\\text{nm}$"}
      ],
@@ -131,9 +131,10 @@
      "left": [{"img": "pics/fy7/fy7-10-hero.webp", "alt": "Kuvitus: vesilasissa on pilli, jonka vedessä oleva osa näyttää siirtyneen sivuun.", "f": false}],
      "right": [
        {"p": "Selitä parille taittumisen avulla, miksi pilli näyttää katkeavan juuri vedenpinnan kohdalla.", "f": false},
-       {"p": "Vedessä olevasta pillistä lähtevä valo **taittuu** pinnassa normaalista poispäin."},
+       {"p": "Kun katsot vinosti ylhäältä vedenpinnan läpi, vedessä olevasta pillistä lähtevä valo **taittuu** pinnassa normaalista poispäin."},
        {"p": "Siksi vedessä oleva osa näyttää nousseen ylemmäs."},
        {"p": "Vinosti katsottuna se näkyy samalla **sivuun siirtyneenä**."}
-     ]}
+     ],
+     "notes": "Sivulta katsottaessa valo taittuu tullessaan lasin seinämän kautta ilmaan."}
   ]
 }

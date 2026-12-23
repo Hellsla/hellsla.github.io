@@ -78,7 +78,8 @@ def interface():
     f.tex(cx + 130 * S(a2 / 2), cy + 130 * C(a2 / 2), r"\alpha_2", "middle", size=40)
     f.tex(cx - 16, 24, r"\text{normaali}", "end", MUTED)
     f.tex(16, cy - 30, r"\text{ilma}", "start")
-    f.tex(16, cy + 36, r"\text{rajapinta, vesi}", "start")
+    f.tex(16, cy + 36, r"\text{vesi}", "start")
+    f.tex(544, cy - 30, r"\text{rajapinta}", "end")
     return f.svg()
 
 
