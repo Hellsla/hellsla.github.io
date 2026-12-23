@@ -1,0 +1,39 @@
+<svg viewBox="0 0 600 450" role="img" aria-label="Sivukuva, korkeus liioiteltu. Kaksi lasilevyä: alempi vaakasuora ja ylempi hieman vino. Vasemmassa reunassa levyt koskettavat toisiaan koskettumisviivalla, ja oikeassa reunassa niiden välissä on folio, jonka paksuus on D, etäisyydellä L koskettumisviivasta. Väliin jää ilmakiila. Valo tulee ylhäältä; yksi osa heijastuu ilmakerroksen yläpinnasta (säde 1) ja toinen alapinnasta (säde 2). Ilmakerroksen paksuus säteiden kohdalla on d." style="max-width:100%;font-size:24px">
+  <rect x="30" y="320" width="540" height="52" fill="#eef5f9" stroke="#1971c2" stroke-width="2.5"/>
+  <path d="M60,320 L550,230.5 L550,178.5 L60,268 Z" fill="#eef5f9" stroke="#1971c2" stroke-width="2.5" stroke-linejoin="round"/>
+  <rect x="520" y="236" width="14" height="84" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <line x1="300" y1="30" x2="300" y2="197" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M300,210 L293.5,196 L306.5,196 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="300" y1="210" x2="300" y2="320" stroke="#1f2933" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="326" y1="246" x2="326" y2="65" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M326,52 L332.5,66 L319.5,66 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <line x1="300" y1="276" x2="326" y2="246" stroke="#1971c2" stroke-width="3.5" stroke-linecap="butt"/>
+  <line x1="356" y1="280" x2="356" y2="65" stroke="#c92a2a" stroke-width="3.5" stroke-linecap="butt"/>
+  <path d="M356,52 L362.5,66 L349.5,66 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="300" y1="320" x2="356" y2="280" stroke="#c92a2a" stroke-width="3.5" stroke-linecap="butt"/>
+  <circle cx="300" cy="276" r="5" fill="#1f2933"/>
+  <circle cx="300" cy="320" r="5" fill="#1f2933"/>
+  <foreignObject x="230" y="25.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{valo}$</div></foreignObject>
+  <foreignObject x="316" y="15.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$1$</div></foreignObject>
+  <foreignObject x="346" y="15.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$2$</div></foreignObject>
+  <line x1="232" y1="304.5" x2="232" y2="296.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M232,288.5 L236,297.5 L228,297.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="232" y1="304.5" x2="232" y2="312" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M232,320 L228,311 L236,311 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="202" y="290" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$d$</div></foreignObject>
+  <foreignObject x="371" y="278.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{ilma}$</div></foreignObject>
+  <foreignObject x="121" y="263" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{lasi}$</div></foreignObject>
+  <foreignObject x="121" y="331.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$\text{lasi}$</div></foreignObject>
+  <foreignObject x="542" y="255.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$D$</div></foreignObject>
+  <foreignObject x="520" y="387.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{folio}$</div></foreignObject>
+  <line x1="568" y1="386" x2="532" y2="308" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="60" y1="318" x2="60" y2="428" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="520" y1="372" x2="520" y2="428" stroke="#6b7480" stroke-width="2" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="290" y1="418" x2="69" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M60,418 L70,413.5 L70,422.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="290" y1="418" x2="511" y2="418" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M520,418 L510,422.5 L510,413.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="280" y="381.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$L$</span></div></foreignObject>
+  <foreignObject x="20" y="165.5" width="208" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{koskettumisviiva}$</div></foreignObject>
+  <line x1="70" y1="198" x2="60" y2="264" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
+</svg>

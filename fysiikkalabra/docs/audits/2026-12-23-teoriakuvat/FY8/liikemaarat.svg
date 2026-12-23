@@ -1,0 +1,18 @@
+<svg viewBox="0 0 600 500" role="img" aria-label="Liikemäärien vektorikolmio mittakaavassa. Tulevan fotonin liikemäärä p osoittaa pisteestä oikealle. Sironneen fotonin liikemäärä p&#x27; lähtee samasta pisteestä 120 asteen kulmassa ylös vasemmalle. Elektronin liikemäärä p_e piirretään vektorin p&#x27; kärjestä vektorin p kärkeen, koska p = p&#x27; + p_e; se on kolmion pisin sivu ja osoittaa oikealle alas." style="max-width:100%;font-size:24px">
+  <line x1="270" y1="320" x2="60" y2="320" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
+  <line x1="270" y1="320" x2="532.5" y2="320" stroke="#e8590c" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M549.5,320 L531.5,328 L531.5,312 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <line x1="270" y1="320" x2="145.5" y2="104.5" stroke="#7048e8" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M137,89.5 L153,101.5 L139,109.5 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <line x1="137" y1="89.5" x2="534.5" y2="311.5" stroke="#1971c2" stroke-width="5" stroke-linecap="butt"/>
+  <path d="M549.5,320 L530,318.5 L538,304 Z" fill="#1971c2" stroke-linejoin="round"/>
+  <path d="M326,320 A56,56 0 0 0 242,271.5" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
+  <foreignObject x="338" y="277.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\theta = 120^\circ$</div></foreignObject>
+  <circle cx="270" cy="320" r="6" fill="#1f2933"/>
+  <foreignObject x="393.5" y="335.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#e8590c">$\overline{p}$</div></foreignObject>
+  <foreignObject x="142.5" y="196.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#7048e8">$\overline{p}'$</div></foreignObject>
+  <foreignObject x="357.5" y="168.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\overline{p}_\text{e}$</div></foreignObject>
+  <foreignObject x="20" y="381.5" width="233" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#e8590c">$p = 9{,}32 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}$</div></foreignObject>
+  <foreignObject x="20" y="417.5" width="245" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$p' = 8{,}86 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}$</div></foreignObject>
+  <foreignObject x="20" y="453.5" width="245" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$p_\text{e} = 15{,}7 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}$</div></foreignObject>
+</svg>

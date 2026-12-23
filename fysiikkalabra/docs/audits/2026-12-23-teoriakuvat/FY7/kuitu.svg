@@ -1,0 +1,29 @@
+<svg viewBox="0 0 600 470" role="img" aria-label="Periaatekuva, ei mittakaavassa: ydin on suurennettu. Suora optinen kuitu tulee vasemmalta ja kääntyy alaspäin ympyränkaarena, jonka keskipiste on O ja akselin säde R; ytimen säde on a. Sisäreunaa pitkin akselin suuntaisesti tuleva säde jatkaa mutkan alussa suoraan ja osuu ulkoreunaan pisteessä P. Keskipisteestä O säteen alkukohtaan T piirretty jana R − a on kohtisuorassa sädettä vastaan, ja jana OP on R + a. Kulma α pisteessä P säteen ja janan PO välissä on tulokulma." style="max-width:100%;font-size:24px">
+  <path d="M20,138 L230,138 A252,252 0 0 1 482,390 L386,390 A156,156 0 0 0 230,234 L20,234 Z" fill="#d9dde2" stroke="#6c757d" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M20,152 L230,152 A238,238 0 0 1 468,390 L400,390 A170,170 0 0 0 230,220 L20,220 Z" fill="#e3f1fc" stroke="#1971c2" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="230" y1="390" x2="230" y2="218" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 5"/>
+  <line x1="230" y1="390" x2="394.5" y2="218" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="8 5"/>
+  <line x1="24" y1="218" x2="394.5" y2="218" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M133,218 L107,228.5 L107,207.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="394.5" y1="218" x2="397.5" y2="280" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
+  <path d="M397,270 L386,246.5 L405.5,245.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M230,238 L250,238 L250,218" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
+  <path d="M348.5,218 A46,46 0 0 0 362.5,251" fill="none" stroke="#7048e8" stroke-width="3" stroke-linejoin="round"/>
+  <foreignObject x="324" y="229.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$\alpha$</div></foreignObject>
+  <circle cx="230" cy="390" r="5" fill="#1f2933"/>
+  <circle cx="230" cy="218" r="5" fill="#1f2933"/>
+  <circle cx="394.5" cy="218" r="5" fill="#1f2933"/>
+  <foreignObject x="196" y="379.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$O$</div></foreignObject>
+  <foreignObject x="198" y="181.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$T$</div></foreignObject>
+  <foreignObject x="406.5" y="187.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$P$</div></foreignObject>
+  <foreignObject x="173" y="299.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$R - a$</div></foreignObject>
+  <foreignObject x="342" y="313.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R + a$</div></foreignObject>
+  <line x1="56" y1="186" x2="56" y2="162" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M56,152 L61,163 L51,163 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="56" y1="186" x2="56" y2="210" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M56,220 L51,209 L61,209 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="66" y="177.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$2a$</span></div></foreignObject>
+  <foreignObject x="24" y="99.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{ydin}\ n_1$</div></foreignObject>
+  <foreignObject x="24" y="243.5" width="99" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6c757d">$\text{kuori}\ n_2$</div></foreignObject>
+  <foreignObject x="395" y="431.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#6b7480">$\text{ydin suurennettu}$</div></foreignObject>
+</svg>
