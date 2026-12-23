@@ -30,7 +30,7 @@ def vel(f, x, y, L, label=r"\overline{v}", size=34, color=VELOCITY):
 
 def title():
     f = Fig("kal410-title", 480, "Kaksi tapahtumaa ilmatyynyradalla: törmäyksessä vaunut liikkuvat toisiaan kohti, "
-            "räjähdyksessä jousi työntää vaunut erilleen.", size=34)
+            "räjähdyksen jälkeen vaunut liikkuvat erilleen.", size=34)
     def row(y, key, draw):
         step(f, key, draw)
     def one():
@@ -159,7 +159,7 @@ def _skater(f, x, y, color, h, arm):
 
 
 def skaters():
-    f = Fig("kal410-skate", 620, "Kaksi luistelijaa jäällä, ennen ja jälkeen työnnön. Ennen työntöä molemmat ovat levossa. Jälkeen 70 kilogramman luistelija liukuu vasemmalle ja 50 kilogramman luistelija oikealle nopeammin.", size=36)
+    f = Fig("kal410-skate", 620, "Kaksi luistelijaa jäällä, ennen ja jälkeen työnnön. Ennen työntöä molemmat ovat levossa. Jälkeen 80 kilogramman luistelija liukuu vasemmalle ja 50 kilogramman luistelija oikealle nopeammin.", size=36)
     f.tex(20, 28, r"\text{ennen: levossa}", "start", INK, 34, 340)
     y = 230
     f.rect(0, y + 3, 600, 14, ICE, ICE_EDGE, 2, 3)
@@ -169,11 +169,11 @@ def skaters():
     y = 540
     f.rect(0, y + 3, 600, 14, ICE, ICE_EDGE, 2, 3)
     _skater(f, 180, y, COLD, 170, 1); _skater(f, 420, y, HOT, 155, -1)
-    f.tex(180, 590, r"70\,\text{kg}", "middle", INK, 34, 180)
+    f.tex(180, 590, r"80\,\text{kg}", "middle", INK, 34, 180)
     f.tex(420, 590, r"50\,\text{kg}", "middle", INK, 34, 180)
     # to scale: 100 units per m/s
-    f.arrow(440, 368, 440 + 140, 368, VELOCITY, 7, 22)
-    f.tex(440, 334, r"1{,}4\,\text{m/s}", "start", VELOCITY, 34, 180)
+    f.arrow(430, 368, 430 + 160, 368, VELOCITY, 7, 22)
+    f.tex(440, 334, r"1{,}6\,\text{m/s}", "start", VELOCITY, 34, 180)
     def heavy():
         f.arrow(150, 368, 150 - 100, 368, VELOCITY, 7, 22)
         f.tex(100, 334, r"\overline{v}_1'", "middle", VELOCITY, 36, 80)
