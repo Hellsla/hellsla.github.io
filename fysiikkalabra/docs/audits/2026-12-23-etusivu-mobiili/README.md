@@ -105,5 +105,5 @@ Uusi kävijä:
 | + vaihtoehto B | 44 px | 138 px | 452 px (−119) |
 
 B:stä jää jäljelle Jatka-laatan kaksi saraketta ja otsikon pienemmät välit (68 px lisää). Vierivää pikalinkkiriviä ei
-enää tarvita. Ilman B:tä FY1-laatasta näkyy 740 px:n ruudulla nimi ja kysymys mutta ei edistymispalkkia; B:n kanssa koko
-FY1-laatta ja FY2:n alku.
+enää tarvita. Jo ilman B:tä koko FY1-laatta mahtuu 740 px:n ruudulle (se päättyy kohtaan 701 px); B:n kanssa näkyy
+lisäksi FY2-laatan alku (FY1 päättyy kohtaan 633 px).
