@@ -271,7 +271,7 @@ Syklotronissa hiukkanen kiertää magneettikentässä kahden D-elektrodin sisäl
   <circle cx="470" cy="72" r="9" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
   <circle cx="470" cy="72" r="3.5" fill="#6b7480"/>
   <foreignObject x="486" y="57.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\overline{B}\ \text{ulos}$</div></foreignObject>
-  <foreignObject x="219" y="232.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$q > 0$</span></div></foreignObject>
+  <foreignObject x="229" y="282.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$q > 0$</div></foreignObject>
 </svg>
 
 Rengaskiihdyttimessä sama hiukkanen kulkee saman kiihdytysvälin läpi yhä uudelleen. Kun vauhti kasvaa, magneettikenttää vahvistetaan. Silloin radan säde $r = mv : (|q|B)$ pysyy samana ja hiukkaset pysyvät renkaassa.

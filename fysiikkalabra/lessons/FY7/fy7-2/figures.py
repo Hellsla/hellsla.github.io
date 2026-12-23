@@ -422,7 +422,7 @@ def syklotroni():
     f.tex(104, 72, r"\text{D-elektrodi}", "middle")
     f.circle(470, 72, 9, WHITE, MUTED, 2); f.circle(470, 72, 3.5, MUTED)
     f.tex(486, 72, r"\overline{B}\ \text{ulos}", "start", MUTED)
-    f.tex(xl - 16, ys[0] - 20, r"q > 0", "end", HOT, bg=True)
+    f.tex(xl - 6, ys[0] + 30, r"q > 0", "end", HOT)
     return f.svg()
 
 

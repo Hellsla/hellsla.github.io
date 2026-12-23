@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 34ef10f8280bc5cf
+CONTENT-HASH: 199806682cf641f4
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] inquiry.json, tarkistus-2, feedback for 94 (older text, shown beside the new feedback for 40) — writes $6\,\text{dB}$ and $10^{-0{,}6}$, while the hints, the solution and the new feedback write $6{,}0\,\text{dB}$ and $10^{-0{,}60}$ — use the latter forms.
+- [Minor] lesson.md, "Miksi kattilan on oltava…" — "Kaikki teräs ei ole ferromagneettista" can be read as "no steel is" — "Kaikki teräkset eivät ole ferromagneettisia".
+- [Minor] inquiry.json, solution changed in this delta — "vain yksi (keskilinjan kummallakin puolella)" attaches the condition to the second count only — "Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\,\text{mm}$:n päässä kuusi kenttäviivaa ja $20\,\text{mm}$:n päässä vain yksi, mikä sopii noin viidesosaan."
+- [Minor] inquiry.json:325 (older text) — "Lisäys verrataan" — "Lisäystä verrataan".
+- [Minor] inquiry.json, tarkistus-2, feedback for 94 (carried) — "$6\,\text{dB}$", "$10^{-0{,}6}$" — "$6{,}0\,\text{dB}$", "$10^{-0{,}60}$".
 
 ## Checked
-- Delta: the added wrong-answer feedback (value 40) of the numeric check "Laske: talon kuitu" and the neighbouring one (94).
-- Stored captures show no wrong-answer state, so I typed 40 and 94 into the built preview/fy7-16.html at 390 px in CI's browser image and opened both card captures: KaTeX renders, decimal commas, no clipping or overflow, Finnish natural.
-- Opened review/shots/contact-4.png, stage-tarkista-390-1.png, open-tarkista-1280-2.png: card and surrounding layout intact.
+- Delta: theory-1280-1…4 (pot paragraph, attenuation sentence, layout), fig-2-390 (charger; drawing unchanged, description read from source). Changed feedback and solution read from source. Captures taken in a scratch copy.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

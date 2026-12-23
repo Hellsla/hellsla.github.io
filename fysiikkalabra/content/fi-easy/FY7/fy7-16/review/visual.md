@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a4cfd247e1bb416c
+CONTENT-HASH: 46d2b151c166aab0
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim canvas (390 px, small z) — the "puhelin" and "vastaanotinkäämi" labels sit over field lines and the glow makes them slightly busier; this was already so before the change — optional label backing.
+- [Minor] lesson.md, "Miksi kattilan on oltava…" — "Kaikki teräs ei ole ferromagneettista." can be read as "no steel is" — "Kaikki teräkset eivät ole ferromagneettisia."
+- [Minor] inquiry.json, readout solution — "vain yksi (keskilinjan kummallakin puolella)" — "Kuvassa keskilinjan kummallakin puolella vastaanottimen läpi kulkee $3\,\text{mm}$:n päässä kuusi kenttäviivaa ja $20\,\text{mm}$:n päässä vain yksi. Tämä sopii noin viidesosaan."
+- [Minor] meta.json, prior card:fy5-intensiteettitaso — "Desibeli: $+10\,\text{dB}$ on 10-kertainen intensiteetti." — "Kun intensiteettitaso kasvaa $10\,\text{dB}$, intensiteetti kymmenkertaistuu."
+- [Minor] inquiry.json:325 (older text) — "Lisäys verrataan" — "Lisäystä verrataan".
+- [Minor] inquiry.json, tarkistus-2, feedback for 94 — "$6\,\text{dB}$", "$10^{-0{,}6}$" — "$6{,}0\,\text{dB}$", "$10^{-0{,}60}$".
 
 ## Checked
-- Opened fi-easy sim-390 and sim-1280; Finnish extras ennen/jalkeen for before/after; delta covers only drawing code in sim.js (gradients, glow, shadow, copper wires): geometry, positions, labels and colours unchanged; labels, readout and sliders intact; field lines, wires and graph point stay distinct and legible at 390 and 1280 px.
+- Delta: theory-1280-1…4 (pan paragraph, attenuation sentence, layout).
+- tarkistus-2 feedback for 40 and 94 typed into the built page at 390 px: KaTeX renders, no clipping.
+- Prior-knowledge rows and changed description read from source; charger drawing unchanged. Captures taken in a scratch copy.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -263,7 +263,7 @@ Syklotronissa hiukkanen kiertää kahden D-elektrodin sisällä magneettikentäs
   <circle cx="470" cy="72" r="9" fill="#ffffff" stroke="#6b7480" stroke-width="2"/>
   <circle cx="470" cy="72" r="3.5" fill="#6b7480"/>
   <foreignObject x="486" y="57.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#6b7480">$\overline{B}\ \text{ulos}$</div></foreignObject>
-  <foreignObject x="219" y="232.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$q > 0$</span></div></foreignObject>
+  <foreignObject x="229" y="282.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$q > 0$</div></foreignObject>
 </svg>
 
 Euroopan hiukkasfysiikan tutkimuskeskuksen CERNin LHC-kiihdyttimen rengas on $26{,}7\,\text{km}$ pitkä. Sen $1232$ suprajohtavaa taivutusmagneettia tuottavat enimmillään noin $8{,}3\,\text{T}$:n kentän, ja protonien energia on vuodesta 2022 ollut $6{,}8\,\text{TeV}$ eli noin $1{,}1 \cdot 10^{-6}\,\text{J}$ protonia kohti (CERN 2017, *LHC the guide*; CERN 2022). Protonit kulkevat lähes valon nopeudella, joten kaava $r = mv : (|q|B)$ ei niille enää sellaisenaan päde, mutta periaate on sama: mitä suurempi energia, sitä voimakkaampi kenttä tai sitä suurempi rengas tarvitaan.
