@@ -31,3 +31,13 @@ All formulas, numbers and answers are correct. Two figures draw objects at false
 - Slides 13 and 14: planets' region 9·10¹² m, Earth–Moon orbit 7.7·10⁸ m, Local Group about 10²³ m, Virgo supercluster about 10²⁴ m, Milky Way 9.5·10²⁰ m, event horizon 2.5·10¹⁰ m, Orion Nebula 2.3·10¹⁷ m: all agree.
 - Slides 15 and 16: force directions are right, the force pairs are equal and opposite, and beta-minus decay has the right products.
 - Slide 7: the person and the ball match the 10 m scale bar.
+
+# Delta re-check
+
+**VERDICT: PASS** (replaces the FAIL above; commit d0893786, renders of 06:48 UTC)
+
+- Must fix 1 and 2: fixed. Slide 4 says "ei mittakaavassa" and slide 14 "kuvakkeet eivät ole mittakaavassa", both also in the alt texts.
+- Polish 3–12: all fixed (slides 1, 2, 5, 8, 11, 12, 13, 15 and 16).
+- The changes broke nothing: no label is cut off or overlaps another, the axis positions and all numbers are unchanged, and the new title and question of slide 16 match the figure and the answer.
+- Optional, not a condition: on slide 15 the foot of the letter F̄ is close to the dashed orbit but does not touch it, and on slide 11 "ei mittakaavassa" is close to "vetyatomi".
+- Checked: the diff of `kalvot.json` and `kalvot_figures.py`, and the new renders of slides 1, 2, 4, 5, 8 and 10–16. The deck and figure code of slides 3, 6, 7 and 9 did not change.

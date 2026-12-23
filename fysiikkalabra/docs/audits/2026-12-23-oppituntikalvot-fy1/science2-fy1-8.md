@@ -22,3 +22,18 @@ VERDICT: FAIL
 - `setup`: the dimension line runs from the start line to the finish line; v points in the direction of motion.
 - `notebook` equals the chapter's table. `cycle`, `checklist`, `report` and `battery` agree with their slides and the chapter.
 - Definitions, the fair test, the LIGO caption and the misconception agree with the chapter. No label is cut off.
+
+## Delta re-check
+
+**PASS** (commit d0893786, renders of 06:50 UTC). This replaces the FAIL verdict above.
+
+Both must-fix findings are corrected:
+- 1: the axes on slides 4, 5 and 16 read s (m) and t (s).
+- 2: slide 11 has its own figure `uncertainty2`: green area t ≥ 10 s, ε ≤ 2,0 %, the point (10 s; 2,0 %) on the curve 20/t. The figure is now a reveal step (`"f": false` removed), so it does not show the answer with the question.
+
+Polish findings 3–9 are corrected. The new figure `setup-q` (slides 12 and 13) has the example's values: v = 0,42 m/s, Δt = 0,2 s, s_min = ?. The changes introduced no physics errors.
+
+New polish, optional:
+- Slide 10: the "%" of the label "ε ≤ 5 %" touches the curve. Move the label left, to `a.X(5.6)`.
+- Slide 11: grid lines run through the labels "ε ≤ 2,0 %" and "t ≥ 10 s". Give them the white background (last argument `True`).
+- Slides 12 and 13: the stopwatch has lost its button and looks like a wall clock. Add the button as in `setup`; the clock must then move down or shrink a little.

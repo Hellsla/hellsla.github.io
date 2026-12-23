@@ -22,3 +22,15 @@ VERDICT: FAIL
 - Figures without error: `title`, `motion` (equal intervals), `three-six` (0, 6 and 18 m to scale), `walker`, `s0`, `graph` (3 m/s, parallel, triangle 2 s and 6 m), `speed` (: 3,6 and · 3,6 the right way), `car90`, `voyager-q`, `voyager` (dish towards the Sun, not to scale stated).
 - Slide 9: opening view of the simulation only; it was not run. Text, signs, |v|, slope and proportionality only when s₀ = 0 agree with the chapter.
 - No other overlapping or cut-off labels.
+
+## Delta re-check
+
+**PASS** (the verdict above was for the version before the fixes). New renders of slides 4, 5, 6, 14 and 15 read as images, with the deck and figure source.
+
+1. Slide 15 `compare`: fixed. The Earth is on the far side of the Sun, so the distance from the Earth is the longer one, as in the text (143,05 AU > 142,6 AU). The orbit is whole, the lines are apart, "ei mittakaavassa" is shown and the aria-label agrees.
+2. Slide 4: fixed ("samalla nopeudella").
+3. Slide 5 `up-down`: fixed; units on both axes, labels clear of the grid line.
+4. Slide 6: fixed ("Paikka pienenee tasaisesti").
+5. Slide 14: **not applied** (polish, does not block). The time row still lacks the unit in the middle and the heading still says "samoihin yksiköihin"; the wording proposed in finding 5 stands.
+
+The changes broke nothing: no new errors, overlaps or cut-off labels on these slides.

@@ -32,3 +32,14 @@ Every number and every sentence of the slides is right. Two of the new figures g
 - `bridge`: arrow down, 1,5 s as in the task. `moon-drop`: equal arrows.
 - Slide 14: the photo matches its text. Slide 10: opening view only; the simulation was not run.
 - No cut-off labels; the near-touching ones are in items 4 and 6.
+
+## Delta re-check
+
+**PASS** (commit d0893786, new renders of slides 2, 4–7, 11–13 and 15). This replaces the FAIL above.
+
+- Item 1 fixed: in `speeds` the arrows point down, lengths 90 : 180 : 270 = 1 : 2 : 3, values and label text right.
+- Item 2 fixed: in `drag` every arrow is named, "ilmanvastus" or "paino".
+- Item 3 fixed: the hammer's air resistance is short (24 px against 120 px), and "nuolet eivät mittakaavassa" is on the figure.
+- Items 4–7 fixed: "levosta" beside the stone; the hammer's and feather's lower ends level; labels and dashed lines clear of each other; "Levosta lähteneen kappaleen nopeus on $g\,t$."
+- Item 8 fixed: `vt5` no longer has `"f": false`, so it is a reveal step and is not shown with the question (checked in kalvot.json; the renders show the slide fully revealed).
+- The changes broke nothing: no new overlaps, cut-off labels or contradictions with the text.

@@ -115,13 +115,13 @@ def displacement():
 
 def bar():
     f = Fig("kal-bar", 380, "Rautapalkki, jonka pituus on 1,20 m ja neliön muotoisen poikkileikkauksen sivu 4,0 cm. Ei mittakaavassa.", size=34)
-    f.path("M20,150 l60,-50 h340 l-60,50 Z", IRON, INK, 3)
-    f.path("M360,150 l60,-50 v80 l-60,50 Z", IRON, INK, 3)
-    f.rect(20, 150, 340, 80, IRON, INK, 3, 0)
-    f.line(20, 270, 360, 270, INK, 3); f.line(20, 256, 20, 284, INK, 3); f.line(360, 256, 360, 284, INK, 3)
-    f.tex(190, 310, r"L = 1{,}20\,\text{m}", "middle", INK, 36, 280)
-    f.tex(428, 140, r"a = 4{,}0\,\text{cm}", "start", INK, 29, 172)
-    f.tex(190, 350, r"\text{ei mittakaavassa}", "middle", MUTED, 30, 300)
+    f.path("M20,150 l60,-50 h300 l-60,50 Z", IRON, INK, 3)
+    f.path("M320,150 l60,-50 v80 l-60,50 Z", IRON, INK, 3)
+    f.rect(20, 150, 300, 80, IRON, INK, 3, 0)
+    f.line(20, 270, 320, 270, INK, 3); f.line(20, 256, 20, 284, INK, 3); f.line(320, 256, 320, 284, INK, 3)
+    f.tex(170, 310, r"L = 1{,}20\,\text{m}", "middle", INK, 36, 280)
+    f.tex(388, 140, r"a = 4{,}0\,\text{cm}", "start", INK, 29, 172)
+    f.tex(170, 350, r"\text{ei mittakaavassa}", "middle", MUTED, 30, 300)
     return f.svg()
 
 

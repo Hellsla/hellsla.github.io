@@ -30,3 +30,11 @@ The slide texts and calculations are correct. The four must-fix items are in the
 - `targets`: the centres of the four groups agree with the intended cases.
 - The simulation was seen only in its opening view; it was not run.
 - The polish items of the first science review are fixed.
+
+## Delta re-check
+
+**PASS** (2026-12-23, commit d0893786; slides 5, 6, 7, 9, 10, 12, 13 and 14 read again as images)
+
+- Must fix 1–4: all fixed. The target labels fit without overlap; the Δx bracket spans 2–2,5 mm; the `sixtimes` axis has "t (s)" and its bracket is clear of the labels; `shifted` shows 20 dots.
+- Polish 5–9: all fixed. The mean in `range` is exactly the midpoint (300), so Δt is half the range; ε = 0,05 % and 50 % are right; all 10 dots of the systematic series are visible (mean 2,585 s, still clearly above 2,40 s).
+- The changes broke nothing: no new wrong value, overlap or cut-off label. No open findings.

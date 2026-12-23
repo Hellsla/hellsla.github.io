@@ -82,7 +82,7 @@ def uncertainty():
     f.tex(a.X(1) + 16, a.Y(21), r"20\,\%", "start", INK, 32, 110, True)
     f.tex(a.X(4) + 6, a.Y(8.6), r"5{,}0\,\%", "start", INK, 32, 130, True)
     f.tex(a.X(10), a.Y(8.6), r"2{,}0\,\%", "middle", INK, 32, 130, True)
-    f.tex(a.X(6.5), a.Y(1.3), r"\varepsilon \le 5\,\%", "middle", GOOD, 30, 170)
+    f.tex(a.X(5.6), a.Y(1.3), r"\varepsilon \le 5\,\%", "middle", GOOD, 30, 170)
     return f.svg()
 
 
@@ -213,8 +213,8 @@ def uncertainty2():
     a.line([(t / 10, 20 / (t / 10)) for t in range(8, 111, 2)], INK, 4)
     a.points([(10, 2)])
     f.tex(a.X(10), a.Y(8.6), r"2{,}0\,\%", "middle", INK, 32, 130, True)
-    f.tex(a.X(7), a.Y(21), r"\varepsilon \le 2{,}0\,\%", "middle", GOOD, 34, 220)
-    f.tex(a.X(7), a.Y(17), r"t \ge 10\,\text{s}", "middle", GOOD, 34, 220)
+    f.tex(a.X(7), a.Y(21), r"\varepsilon \le 2{,}0\,\%", "middle", GOOD, 34, 220, True)
+    f.tex(a.X(7), a.Y(17), r"t \ge 10\,\text{s}", "middle", GOOD, 34, 220, True)
     return f.svg()
 
 
@@ -228,7 +228,7 @@ def setup_q():
     f.tex(330, 160, r"v = 0{,}42\,\text{m/s}", "middle", COLD, 34, 250)
     f.line(80, 290, 500, 290, INK, 3); f.line(80, 274, 80, 306, INK, 3); f.line(500, 274, 500, 306, INK, 3)
     f.tex(290, 334, r"s_\text{min} = \text{?}", "middle", INK, 36, 300)
-    f.circle(300, 66, 46, WHITE, INK, 5); f.line(300, 66, 300, 32, INK, 5); f.line(300, 66, 326, 82, HEAT, 5); f.circle(300, 66, 6, INK)
+    f.circle(300, 72, 42, WHITE, INK, 5); f.rect(289, 12, 22, 16, INK, None, 0, 4); f.line(300, 72, 300, 42, INK, 5); f.line(300, 72, 324, 87, HEAT, 5); f.circle(300, 72, 6, INK)
     f.tex(290, 394, r"\Delta t = 0{,}2\,\text{s}", "middle", INK, 34, 300)
     return f.svg()
 
