@@ -6,7 +6,7 @@
 - Korkeus mitataan lähtökohdassa ja valoportilla auton eri kohdista, mikä näkyy vakioterminä.
 - Kuvaaja $v$ lähtökorkeuden $h$ funktiona yritetään sovittaa suoraksi, vaikka malli ennustaa neliöjuurikäyrää. Linearisointi $v^2$ ja $h$ on tämän työn ydin.
 - Kulmakertoimen odotetaan olevan $g$ eikä $2g$, tai kulmakertoimen yksikkö jätetään pois.
-- Ajatellaan, että raskaampi auto saa samalta korkeudelta selvästi suuremman nopeuden. Häviöttömässä mallissa massa supistuu; laajennuksessa mahdolliset erot johtuvat häviöistä, joiden osuus voi riippua autosta.
+- Ajatellaan, että raskaampi auto saa samalta korkeudelta selvästi suuremman nopeuden. Häviöttömässä mallissa massa supistuu; laajennuksessa mahdolliset erot johtuvat häviöistä ja pyörien pyörimisen energiasta, joiden osuus voi riippua autosta.
 - Pyörien pyörimisen liike-energiaa ei tunnisteta: se ei ole hävinnyt, mutta se ei näy auton nopeudessa.
 - Vakiotermiä ei osata selittää: vaakasuoralla radalla ennen valoporttia menetetty energia on sama joka korkeudelta.
 - Auto työnnetään liikkeelle eikä päästetä levosta.
