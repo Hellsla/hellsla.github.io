@@ -4,23 +4,24 @@ Kaikki komennot ajetaan repositorion juuressa.
 
 | Tiedosto | Kanta | Löydöksiä | Hyväksyntä |
 |---|---|---|---|
+| `patch-turvallisuus-fy5.diff` | haara #1892, `44ca4bda` | 1 | B 845 (sanasta sanaan) |
+| `patch-turvallisuus-fy6.diff` | haara #1894, `e8435f74` | 4 | B 845 (sanasta sanaan) |
 | `patch-fy5.diff` | haara #1892, `44ca4bda` | 70 | A1 |
-| `patch-fy6.diff` | haara #1894, `474fe78a` | 78 | A1 |
-| `patch-turvallisuus.diff` | FY5-osa haaraan #1892, FY6-osa haaraan #1894 | 18 | tarvitsee opettajan B-rivin |
+| `patch-fy6.diff` | haara #1894, `e8435f74` | 75 | A1 |
+| `patch-turvallisuus-odottaa.diff` | #1894 `e8435f74` + `patch-turvallisuus-fy6.diff` | 14 | **ei vielä hyväksytty**, tarvitsee uuden B-rivin |
 
-Turvallisuuspatch otetaan haaraan osissa:
+Rivi B 845 oli tätä kirjoitettaessa PR:ssä #1996 eikä vielä mainissa. CLAUDE.md:n säännön 5 mukaan se on voimassa vasta
+mainissa. Turvallisuuspatchit käyvät ennen kurssin omaa patchia tai sen jälkeen.
 
-- FY5: `git apply --include='*/FY5/*' patch-turvallisuus.diff`
-- FY6: `git apply --include='*/FY6/*' patch-turvallisuus.diff`
-
-Se käy ennen kurssin omaa patchia tai sen jälkeen.
+Haaran #1894 uudessa kärjessä oli jo korjattu kolme FY6-patchin löydöstä (fy6-10/exercises/exercises.json:60 ja 75,
+fy6-10/exercises/solutions.md:124, fy6-15/exercises/exercises.json:278), joten ne eivät enää ole patchissa.
 
 ## Tarkistukset
 
-Ajettu kummassakin haarassa patchin ottamisen jälkeen, turvallisuuspatch erikseen haarojen kärkien päällä:
+Ajettu hyväksytyillä turvallisuuspatcheilla yksin ja kaikilla patcheilla yhdessä (FY5 ja FY6 erikseen):
 
-- `check_i18n.py fi-easy`: 0 virhettä kaikissa neljässä tapauksessa.
-- `practice.py check`: läpi kaikissa neljässä.
+- `check_i18n.py fi-easy`: 0 virhettä.
+- `practice.py check`: läpi.
 - `units.py check`, `answers_shown.py` ja `check_solutions.py --all`: läpi patchien FY5 ja FY6 jälkeen.
 - `lint_lesson.py`, FY5:n ja FY6:n selkoluvut: **ei täysin läpi**. Se antaa kolme virhettä, jotka ovat haaroissa jo ennen
   patcheja: vaihe "Kuvaajan lukeminen" puuttuu ratkaisuista fy5-7-L2-05, fy5-7-L2-07 ja fy6-3-L1-06. Patchit eivät koske
@@ -28,10 +29,11 @@ Ajettu kummassakin haarassa patchin ottamisen jälkeen, turvallisuuspatch erikse
 - Neljä erillistä aliagenttia vertasi A1-patchien tekstit suomeen. Yhdeksän kohtaa korjattiin niiden huomioiden perusteella.
 - Sivuja ei ole rakennettu eikä selaintestejä tai CI:tä ajettu.
 
-## Turvallisuuspatchin sisältö
+## Odottavat turvallisuuskohdat
 
-Mukana ovat raportin kaikki 12 turvallisuuslöydöstä, myös kaksi vakavuudeltaan pientä. Lisäksi siihen on siirretty kuusi
-muuta löydöstä, koska ne muuttavat turvallisuustekstin sanamuotoa:
+`patch-turvallisuus-odottaa.diff` sisältää raportin muut turvallisuuslöydökset, myös kaksi vakavuudeltaan pientä. Kohdasta
+fy6-15/lesson.md:172 siinä on vain loppuosa: "Jos isku kestää lyhyemmän ajan, kammiovärinään tarvitaan suurempi virta."
+Lisäksi siihen on siirretty kuusi muuta löydöstä, koska ne muuttavat turvallisuustekstin sanamuotoa:
 
 - fy6-5/lesson.md:73: ihmisen tilannetta ei voi verrata lintuun
 - fy6-6/exercises/solutions.md:201: johto kelataan pois rullalta

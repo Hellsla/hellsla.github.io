@@ -36,27 +36,10 @@ index 9cbcce9f..ccf52c25 100644
        "calc": "Mittari laskee pisteet, jotka kulkevat poikkileikkauksen läpi, ja kertoo niiden lukumäärän pisteen varauksella $0{,}05\\,\\text{C}$. Virran saat itse laskemalla $I = Q/t$, kun $t = 10{,}0\\,\\text{s}$. Lampun kirkkaus kasvaa lampun tehon mukana."
      },
 diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/exercises.json
-index e0814813..b10fac76 100644
+index a25c51d4..d4d710b9 100644
 --- a/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/exercises.json
 +++ b/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/exercises.json
-@@ -57,7 +57,7 @@
-       "kind": [
-         "concept"
-       ],
--      "answer": "Villa on positiivinen ja sen varaus on yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
-+      "answer": "Villa on positiivinen ja sen varaus on suuruudeltaan sama kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
-       "unit": "",
-       "tolerance": 0.02,
-       "choices": [
-@@ -72,14 +72,14 @@
-           "figure": "fy6-10/pick-wool-negative"
-         },
-         {
--          "text": "Villa on positiivinen ja sen varaus on yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
-+          "text": "Villa on positiivinen ja sen varaus on suuruudeltaan sama kuin sauvan varaus, koska elektroneja siirtyi sauvaan.",
-           "correct": true,
-           "feedback": "Oikein: hierottaessa elektroneja siirtyy kappaleesta toiseen. Sauva sai elektroneja, ja villa menetti yhtä monta. Kappaleiden varaukset ovat siis yhtä suuret mutta vastakkaismerkkiset. Kokonaisvaraus säilyy.",
-           "figure": "fy6-10/pick-wool-equal-positive"
+@@ -79,7 +79,7 @@
          },
          {
            "text": "Villa on positiivinen mutta vähemmän varautunut, koska osa varauksesta muuttui lämmöksi.",
@@ -75,18 +58,9 @@ index e0814813..b10fac76 100644
        "kind": [
          "graph",
 diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/solutions.md
-index 86603d5a..ba64df87 100644
+index 9df2c102..ff3ea97f 100644
 --- a/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/solutions.md
 +++ b/fysiikkalabra/content/fi-easy/FY6/fy6-10/exercises/solutions.md
-@@ -121,7 +121,7 @@
- ## fy6-10-L1-06
- **Kysytty:** mikä väite sauvan ja villan varauksista hieromisen jälkeen on oikein
- **Periaate:** Varaus säilyy. Hierottaessa elektroneja siirtyy kappaleesta toiseen, mutta niitä ei synny eikä katoa. Neutraalien kappaleiden yhteinen varaus on alussa nolla. Sen on oltava nolla myös hieromisen jälkeen. Sauva on saanut ylimääräisiä elektroneja ja on negatiivinen. Villa on menettänyt yhtä monta elektronia ja on positiivinen.
--**Mallivastaus:** Oikea väite on se, jonka mukaan villan varaus on positiivinen ja yhtä suuri kuin sauvan varaus, koska elektroneja siirtyi villasta sauvaan. Väite, jonka mukaan villa jäisi neutraaliksi, on väärä. Sauvan saamat elektronit eivät synny tyhjästä. Väite lämpönä katoavasta varauksesta on väärä.
-+**Mallivastaus:** Oikea väite on se, jonka mukaan villan varaus on positiivinen ja suuruudeltaan sama kuin sauvan varaus, koska elektroneja siirtyi villasta sauvaan. Väite, jonka mukaan villa jäisi neutraaliksi, on väärä. Sauvan saamat elektronit eivät synny tyhjästä. Väite lämpönä katoavasta varauksesta on väärä.
- 
- Varaus säilyy. Väite, jonka mukaan myös villa olisi negatiivinen, on väärä. Molemmat kappaleet eivät voi saada elektroneja, ellei niitä tule jostain.
- 
 @@ -144,9 +144,9 @@ Varaus säilyy. Väite, jonka mukaan myös villa olisi negatiivinen, on väärä
  **Annettu:** taulukon mittaukset $F$ etäisyyksillä $r = 2{,}0$; $3{,}0$; $4{,}0$; $5{,}0$; $6{,}0$ ja $8{,}0\,\text{cm}$. Pallojen varaukset ovat yhtä suuret. $$k = 8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}$$
  **Kysytty:** a) kuvaajan avulla osoitus, että $F \propto r^{-2}$; b) kummankin pallon varaus $q$ nanocoulombeina
@@ -319,19 +293,6 @@ index 1fa93723..db5ec9c1 100644
  **Mallivastaus:** Etuvastus tarvitaan, koska LEDin virta kasvaa jyrkästi, kun LEDin jännite kasvaa vähänkin. Vastus ottaa pariston ylimääräisen jännitteen itselleen ja pitää virran sopivana. Muut vaihtoehdot ovat vääriä: vastus ei lisää virtaa, ei muuta jännitteen lajia eikä estä virtaa väärään suuntaan.
  
  ## fy6-14-L1-08
-diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
-index 561c730f..864d196d 100644
---- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
-+++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
-@@ -275,7 +275,7 @@
-     {
-       "id": "fy6-15-L2-08",
-       "level": 2,
--      "text": "Kuvaajassa näkyy, kuinka suuri on keittiön pistorasiaryhmän laitteiden yhteisteho $30\\,\\text{min}$:n aikana (esimerkkiaineisto). Ryhmän sulake on $16\\,\\text{A}$ ja verkkojännite on $230\\,\\text{V}$.\n\nLue kuvaajasta ryhmän suurin yhteisteho. Kuinka suuri virta ryhmäjohdossa silloin kulkee? Vastaa virta ampeereina.",
-+      "text": "Kuvaajassa näkyy, kuinka suuri on keittiön pistorasiaryhmän laitteiden yhteisteho $30\\,\\text{min}$:n aikana (esimerkkiaineisto). Ryhmän sulake on $16\\,\\text{A}$ ja verkkojännite on $230\\,\\text{V}$.\n\nLue kuvaajasta ryhmän suurin yhteisteho. Kuinka suuri virta ryhmäjohdossa silloin kulkee, ja ylittyykö sulakkeen nimellisvirta? Vastaa virta ampeereina.",
-       "figure": "fy6-15/ex-kuorma",
-       "answer": 17.3913,
-       "unit": "A",
 diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/exercises.json
 index 3cb0bb2e..95540302 100644
 --- a/fysiikkalabra/content/fi-easy/FY6/fy6-16/exercises/exercises.json

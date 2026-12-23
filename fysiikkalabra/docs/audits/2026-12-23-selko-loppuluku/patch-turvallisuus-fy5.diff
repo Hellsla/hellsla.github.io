@@ -1,0 +1,13 @@
+diff --git a/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json b/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
+index 4ffbdad7..4d9cc3dd 100644
+--- a/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
++++ b/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
+@@ -1180,7 +1180,7 @@
+      "id": "e",
+      "kind": "calc",
+      "points": 5,
+-     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat peittävät kuulokkeet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
++     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat kokonaan peittävät kuulonsuojaimet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
+      "answer": {
+       "value": 9.9,
+       "unit": "%",

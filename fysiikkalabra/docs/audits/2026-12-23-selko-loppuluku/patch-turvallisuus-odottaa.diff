@@ -1,16 +1,3 @@
-diff --git a/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json b/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
-index 4ffbdad7..4d9cc3dd 100644
---- a/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
-+++ b/fysiikkalabra/content/fi-easy/FY5/koe/tasks.json
-@@ -1180,7 +1180,7 @@
-      "id": "e",
-      "kind": "calc",
-      "points": 5,
--     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat peittävät kuulokkeet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
-+     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat kokonaan peittävät kuulonsuojaimet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
-      "answer": {
-       "value": 9.9,
-       "unit": "%",
 diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md
 index 88210c2e..31cc502e 100644
 --- a/fysiikkalabra/content/fi-easy/FY6/fy6-13/lesson.md
@@ -25,7 +12,7 @@ index 88210c2e..31cc502e 100644
  ### Läpilyöntilujuus
  Jokainen eriste kestää vain tietyn suuruisen sähkökentän. Eristeen **läpilyöntilujuus** $E_\text{max}$ (MAFY-taulukossa läpilyöntikestävyys) on suurin kenttä, jonka eriste kestää. Kun kenttä ylittää sen, eristeen molekyyleistä irtoaa elektroneja. Eriste alkaa johtaa, ja levyjen välillä purkautuu kipinä. Kondensaattori voi silloin vaurioitua pysyvästi. Siksi jokaiseen kondensaattoriin on merkitty suurin sallittu jännite. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Salama on ilman läpilyönti suuressa mittakaavassa.
 diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
-index 561c730f..6eaf386b 100644
+index eb048b54..fa2e6ac4 100644
 --- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
 +++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/exercises/exercises.json
 @@ -288,7 +288,7 @@
@@ -59,46 +46,24 @@ index 27050ae5..64fed5c2 100644
  
  Väitteessä on kaksi eri asiaa: turvallinen ja sallittu. Kumpikaan ei seuraa siitä, että tuotetta myydään. Kuluttaja voi tarkistaa, kuka tuotteesta vastaa ja onko viranomainen varoittanut siitä. CE-merkintä on valmistajan oma vakuutus siitä, että tuote täyttää vaatimukset. Se ei ole viranomaisen antama hyväksyntä.
  
-diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
-index f74f8612..3ea32b31 100644
---- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
-+++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/inquiry.json
-@@ -144,7 +144,7 @@
-       "title": "Kuiva vai märkä iho?",
-       "source": "example",
-       "source_note": "Keksitty esimerkkiaineisto: virtatien resistanssit ovat suuntaa antavia suuruusluokkia. Vaikutusrajat ovat likimääräisiä arvoja standardin IEC 60479-1 kuvaamista virran vaikutuksista.",
--      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Virta kulkee kädestä kehon kautta jalkoihin ja maahan. Taulukossa on koko virtatien resistanssi kolmessa tilanteessa. Ensimmäinen rivi pätee vain, jos kengät ja lattia ovat kuivat ja ehjät. Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan.\n\n| tilanne | $R$ |\n| --- | --- |\n| kuivat kädet, kumipohjaiset kengät, kuiva lattia | $200\\,\\text{k}\\Omega$ |\n| kuivat kädet, paljaat jalat kuivalla lattialla | $20\\,\\text{k}\\Omega$ |\n| märät kädet, paljaat jalat märällä lattialla | $1{,}0\\,\\text{k}\\Omega$ |\n\nLaske jokaisessa tilanteessa kehon läpi kulkeva virta milliampeereina. Vertaa sitten virtoja suuntaa antaviin vaikutusrajoihin. Noin $0{,}5\\,\\text{mA}$:n virta tuntuu. Noin $10\\,\\text{mA}$:n virrasta ei välttämättä pääse irti. Noin $50\\,\\text{mA}$:sta alkaen sydämen kammiovärinän vaara kasvaa. Kammiovärinä tarkoittaa sitä, että sydän ei pumppaa verta kunnolla.",
-+      "text": "Ihminen koskettaa rikkinäisen laitteen runkoa, jonka jännite maahan nähden on $230\\,\\text{V}$. Virta kulkee kädestä kehon kautta jalkoihin ja maahan. Taulukossa on koko virtatien resistanssi kolmessa tilanteessa. Ensimmäinen rivi pätee vain, jos kengät ja lattia ovat kuivat ja ehjät. Lisäksi ihminen ei saa koskea samalla mihinkään maadoitettuun, kuten hanaan.\n\n| tilanne | $R$ |\n| --- | --- |\n| kuivat kädet, kumipohjaiset kengät, kuiva lattia | $200\\,\\text{k}\\Omega$ |\n| kuivat kädet, paljaat jalat kuivalla lattialla | $20\\,\\text{k}\\Omega$ |\n| märät kädet, paljaat jalat märällä lattialla | $1{,}0\\,\\text{k}\\Omega$ |\n\nLaske jokaisessa tilanteessa kehon läpi kulkeva virta milliampeereina. Vertaa sitten virtoja suuntaa antaviin vaikutusrajoihin. Noin $0{,}5\\,\\text{mA}$:n virta tuntuu. Noin $10\\,\\text{mA}$:n virrasta ei välttämättä pääse irti. Noin $50\\,\\text{mA}$:sta alkaen sydämen kammiovärinän vaara kasvaa. Kammiovärinä tarkoittaa sitä, että sydän vain värisee eikä pumppaa verta. Se on hengenvaarallista.",
-       "question": {
-         "type": "numeric",
-         "prompt": "Kuinka suuri virta kulkee kehon läpi märissä oloissa? Vastaa milliampeereina.",
 diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
-index e296a83f..87d528ca 100644
+index 6512d235..6322fc6a 100644
 --- a/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
 +++ b/fysiikkalabra/content/fi-easy/FY6/fy6-15/lesson.md
-@@ -134,7 +134,7 @@ Jos johdin putoaa maahan, virta leviää maaperään. Maan potentiaali on suurin
- <figure class="unit-photo"><img src="pics/fy6/high-voltage-sign.webp" alt="Keltainen kolmio, jossa on musta salamanuoli."><figcaption>Tämä merkki varoittaa vaarallisesta jännitteestä. Merkki on esimerkiksi sähkökeskuksen kannessa. Kannen takana on osia, joissa on jännite. Niihin ei saa koskea.</figcaption></figure>
- 
- ### Turvallinen toiminta kotona ja työssä
--Suomessa varsinaisia sähköasennustöitä saavat tehdä vain sähköalan ammattilaiset. Sähköasennus on esimerkiksi seinään asennettu pistorasia tai johto. Töitä tekevän yrityksen on oltava Turvallisuus- ja kemikaalivirasto Tukesin rekisterissä sähköurakoitsijana. Maallikko saa tehdä vain erikseen sallittuja vähäisiä sähkötöitä. Maallikko on ihminen, jolla ei ole sähköalan koulutusta. Niitäkin hän saa tehdä vain silloin, kun hän varmasti osaa tehdä työn turvallisesti ja tuntee työn ohjeet. Tällaisia töitä ovat esimerkiksi sulakkeen ja lampun vaihtaminen, lauenneen johdonsuojakatkaisijan tai vikavirtasuojan palauttaminen, yksivaiheisen jatkojohdon korjaaminen, laitteen rikkinäisen yksivaiheisen johdon ja pistotulpan vaihtaminen sekä sisustusvalaisimen liittäminen valaisinliittimellä eli sokeripalalla. Työ tehdään aina niin, että sähkö on katkaistu. Ajantasainen luettelo sallituista töistä on Tukesin verkkosivuilla. Jos et ole varma, jätä työ sähköalan ammattilaiselle.
-+Suomessa varsinaisia sähköasennustöitä saavat tehdä vain sähköalan ammattilaiset. Sähköasennus on esimerkiksi seinään asennettu pistorasia tai johto. Töitä tekevän yrityksen on oltava Turvallisuus- ja kemikaalivirasto Tukesin rekisterissä sähköurakoitsijana. Maallikko saa tehdä vain erikseen sallittuja vähäisiä sähkötöitä. Maallikko on ihminen, jolla ei ole sähköalan koulutusta. Niitäkin hän saa tehdä vain silloin, kun hän varmasti osaa tehdä työn turvallisesti ja tuntee työn ohjeet. Tällaisia töitä ovat esimerkiksi sulakkeen ja lampun vaihtaminen, lauenneen johdonsuojakatkaisijan tai vikavirtasuojan palauttaminen, yksivaiheisen jatkojohdon korjaaminen, laitteen rikkinäisen yksivaiheisen liitäntäjohdon (johdon, jolla laite liitetään pistorasiaan) ja pistotulpan vaihtaminen sekä sisustusvalaisimen liittäminen valaisinliittimellä eli sokeripalalla. Työ tehdään aina niin, että sähkö on katkaistu. Ajantasainen luettelo sallituista töistä on Tukesin verkkosivuilla. Jos et ole varma, jätä työ sähköalan ammattilaiselle.
- 
- Työpaikoilla, kuten rakennustyömailla, jatkojohdot ja laitteet tarkastetaan. Kosteissa paikoissa käytetään vikavirtasuojaa tai suojajännitettä, ja rikkinäinen laite poistetaan käytöstä. Jos laite haisee palaneelta, kuumenee tavallista enemmän tai antaa pieniä sähköiskuja, sen pistotulppa irrotetaan ja laite viedään korjattavaksi. Jos joku jää kiinni jännitteiseen osaan, virta katkaistaan ensin, ennen kuin häneen kosketaan. Sitten soitetaan hätänumeroon $112$.
- 
 @@ -169,7 +169,7 @@ Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva
  | $30\,\text{mA}$ | hengitys vaikeutuu |
  | yli $50\,\text{mA}$ | kammiovärinän vaara |
  
--Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti. Tämä raja on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin. Kammiovärinässä sydän ei pumppaa verta kunnolla. Lyhyempi isku vaatii suuremman virran.
-+Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti. Tämä raja on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin. Kammiovärinässä sydän vain värisee eikä pumppaa verta, ja se on hengenvaarallista. Jos isku kestää lyhyemmän ajan, kammiovärinään tarvitaan suurempi virta.
+-Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti. Tämä raja on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin. Kammiovärinässä sydän vain värisee eikä pumppaa verta. Se on hengenvaarallista. Lyhyempi isku vaatii suuremman virran.
++Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti. Tämä raja on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin. Kammiovärinässä sydän vain värisee eikä pumppaa verta. Se on hengenvaarallista. Jos isku kestää lyhyemmän ajan, kammiovärinään tarvitaan suurempi virta.
  
  Taulukko koskee kodin $50\,\text{Hz}$:n vaihtovirtaa. Vikavirtasuojan tavallinen laukaisuvirta $30\,\text{mA}$ on valittu niin, että suoja yleensä katkaisee virran ennen kuin se ehtii aiheuttaa kammiovärinää. Arvot ovat suuntaa antavia, ja ne perustuvat kansainvälisen standardin IEC 60479-1 kuvaamiin virran vaikutuksiin aikuiseen. Vaikutus riippuu myös virran kestosta ja reitistä sekä ihmisestä. Mitään virtaa ei voi pitää varmasti turvallisena.
  
 diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-16/inquiry.json b/fysiikkalabra/content/fi-easy/FY6/fy6-16/inquiry.json
-index cb1c42c3..2e101cb2 100644
+index 4fc8d739..2e101cb2 100644
 --- a/fysiikkalabra/content/fi-easy/FY6/fy6-16/inquiry.json
 +++ b/fysiikkalabra/content/fi-easy/FY6/fy6-16/inquiry.json
-@@ -4,12 +4,12 @@
+@@ -4,7 +4,7 @@
    "learn": [
      "laskemaan latausajan, verkosta otetun energian ja hinnan akun energian, latausvirran ja hyötysuhteen avulla.",
      "vertailemaan yksivaiheista ja kolmivaiheista latausta sekä selittämään, milloin pääsulakkeiden virta ylittyy, kun laitteita on yhtä aikaa päällä.",
@@ -107,12 +72,6 @@ index cb1c42c3..2e101cb2 100644
    ],
    "prior": [
      "Akun energia on nimellisjännite kertaa kapasiteetti, $W = UQ$. Latauksen hyötysuhde on alle $100\\,\\%$ (luku *Akut ja latauspiiri*)",
-     "Laitteen virta lasketaan kaavalla $I = P : U$. Energia on teho kertaa aika, ja sen yksikkö on kilowattitunti (luku *Sähköenergia kotona*)",
--    "Sulake suojaa johtoa ylikuumenemiselta. Vikavirtasuoja suojaa ihmistä siltä, että virta vuotaa hänen kauttaan maahan (luku *Sähköturvallisuus kotona ja työssä*)"
-+    "Sulake suojaa johtoa ylikuumenemiselta. Vikavirtasuoja suojaa ihmistä: se katkaisee virran, jos virtaa vuotaa esimerkiksi ihmisen kautta maahan (luku *Sähköturvallisuus kotona ja työssä*)"
-   ],
-   "activities": [
-     {
 diff --git a/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md b/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md
 index 945070d5..4722c213 100644
 --- a/fysiikkalabra/content/fi-easy/FY6/fy6-5/lesson.md
