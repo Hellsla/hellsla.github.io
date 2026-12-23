@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: cbaaf8d75aec5ff0
+CONTENT-HASH: d7da807c5835becc
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- Case 5 (exp-3, optional) tells the student A is a bus and B a runner, but the sim draws a car and a cyclist. This was already so before the change. The text is clear, so it only confuses a little. A bus and runner sprite, or a plain note, would fix it.
-- At 390 px the velocity and acceleration arrows sit over the car body. They are readable now, with a white edge, and they carry labels in the legend, so this is not a problem.
+- content/fi-easy/FY4/fy4-12/lesson.md "Miksi auton täytyy saavuttaa kaksinkertainen nopeus?": paragraph over about 120 words; split before "Niin kauan kuin auto on pyöräilijää hitaampi" (carried).
+- Case name lists the runner before the bus; put A (bus) first.
 
 ## Checked
-Read the whole packet: course goals, slot, glossary terms, lesson.md (Ydinajatus, Kaava, Esimerkki in seven stages, Yleinen virhekäsitys, Tiivistelmä), and inquiry.json in full (hook, retrieval, the three predictions, the sim text, experiments 1 to 3, the "no meeting" interpret task, the conclusion, reflect, Etsi virhe, transfer, the three checks), the exit ticket (3 questions) and the sim-spec.
-Opened before and after captures (t3 at 390 px, t5 at 1280 px, and the before t5). The text, positions, labels, controls and values are the same. The new ground and lanes, the car, the cyclist, the white-edged arrows, the ruler markers, the graph glow and the rings make each thing easier to tell apart. Colour never works alone: lines have different markers (circle and square), arrows are labelled in the legend, and the meeting ring is black. The arrow's length and direction are still readable. The graph still draws only the visited moments, and the prediction is not given away before the student acts.
-Learning path, predictions (each wrong option repairs its misconception), experiments (they can refute the predictions, with locked parameters) and the exit ticket are unchanged and sound. Finnish is clear. I did not run the preview; I judged from captures.
+- Scope: changes against origin/main and the report's carried findings; the rest of the packet was not reread.
+- Lead text now names both pairs of bodies (cases 1–4 car and cyclist, case 5 bus and runner) and agrees with How to use.
+- Case 5 simulation (the same drawing as in fi and en; lead text read in the diff): bus and runner told apart by shape, lane letter and colour; velocity arrows visible; meeting ring shown.
+- Summary bullet: the added condition (the one behind eventually becomes faster) makes the greatest-lead claim correct and stays clear.
+- No prediction or experiment answer is newly disclosed.

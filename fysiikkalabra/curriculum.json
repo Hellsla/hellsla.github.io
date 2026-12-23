@@ -802,6 +802,16 @@
           "Taidot: vektorisuureet ja vektorimerkintöjen käyttö"
         ],
         "prerequisites": [],
+        "prior": [
+          {
+            "to": "card:fy1-tasainen-liike",
+            "use": "Tasaisen liikkeen malli $s = vt$ on lähtökohta paikan ja nopeuden kuvaajille."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Suoran kulmakerroin lasketaan kahdesta suoran pisteestä."
+          }
+        ],
         "sim": true,
         "glossary": [
           "paikka",
@@ -822,6 +832,20 @@
         "prerequisites": [
           "fy4-1"
         ],
+        "prior": [
+          {
+            "to": "card:fy4-nopeus",
+            "use": "Kiihtyvyys on nopeuden muutos jaettuna ajalla, ja nopeudella on etumerkki."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "$(t, v)$-kuvaajan suoran kulmakerroin on kiihtyvyys."
+          },
+          {
+            "to": "math:toisen-asteen-yhtalo",
+            "use": "Aika ratkaistaan yhtälöstä $x = x_0 + v_0 t + \\tfrac12 a t^2$ ratkaisukaavalla."
+          }
+        ],
         "sim": true,
         "glossary": [
           "kiihtyvyys",
@@ -841,6 +865,20 @@
           "fy4-1",
           "fy4-2"
         ],
+        "prior": [
+          {
+            "to": "card:fy4-tasainen-liike",
+            "use": "Tasaisessa liikkeessä paikka on $x = x_0 + vt$ yhteisellä akselilla."
+          },
+          {
+            "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
+            "use": "Ohituksessa kiihtyvän kappaleen paikka on $x = x_0 + v_0 t + \\tfrac12 a t^2$."
+          },
+          {
+            "to": "math:toisen-asteen-yhtalo",
+            "use": "Kohtaamisehdosta $x_\\text{A} = x_\\text{B}$ tulee usein toisen asteen yhtälö."
+          }
+        ],
         "sim": true,
         "glossary": [
           "paikka",
@@ -857,6 +895,16 @@
         ],
         "prerequisites": [
           "fy4-1"
+        ],
+        "prior": [
+          {
+            "to": "card:fy4-nopeus",
+            "use": "Nopeudella on suuruus ja suunta, ja kumpikin voi muuttua."
+          },
+          {
+            "to": "math:vektorit",
+            "use": "Voimilla on suunta: vastakkainen vektori merkitään miinusmerkillä."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -882,6 +930,20 @@
           "fy4-2",
           "fy4-3"
         ],
+        "prior": [
+          {
+            "to": "card:fy4-kiihtyvyys",
+            "use": "Toinen laki antaa kiihtyvyyden, josta saadaan nopeuden muutos $\\Delta v = a\\,\\Delta t$."
+          },
+          {
+            "to": "card:fy4-newtonin-ensimmainen-laki",
+            "use": "Kun kokonaisvoima on nolla, kiihtyvyys on nolla."
+          },
+          {
+            "to": "card:fy1-suoraan-verrannollisuus",
+            "use": "Mittauksista päätellään, ovatko suureet suoraan vai kääntäen verrannollisia."
+          }
+        ],
         "sim": true,
         "glossary": [
           "voima",
@@ -906,6 +968,28 @@
         ],
         "prerequisites": [
           "fy4-4"
+        ],
+        "prior": [
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Voimakuvion avulla kirjoitetaan liikeyhtälö $\\Sigma\\overline{F} = m\\overline{a}$."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Voiman $F$ komponentit, kun kulma vaakatasoon on $\\alpha$: $F\\cos\\alpha$ ja $F\\sin\\alpha$."
+          },
+          {
+            "to": "card:fy4-vuorovaikutus",
+            "use": "Kuvioon merkitään vain kappaleeseen kohdistuvat voimat."
+          },
+          {
+            "to": "card:fy3-paino",
+            "use": "Paino $G = mg$ on yksi voimakuvion voimista."
+          },
+          {
+            "to": "math:vektorit",
+            "use": "Voimat lasketaan yhteen ja jaetaan komponentteihin vektoreina."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -935,6 +1019,24 @@
           "fy4-4",
           "fy4-5"
         ],
+        "prior": [
+          {
+            "to": "card:fy4-voimakuvio",
+            "use": "Kummallekin kappaleelle piirretään oma voimakuvio."
+          },
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Kummankin kappaleen liikeyhtälöt lasketaan puolittain yhteen."
+          },
+          {
+            "to": "card:fy4-voima-ja-vastavoima",
+            "use": "Langan kahteen kappaleeseen kohdistamat voimat eivät ole voima ja vastavoima."
+          },
+          {
+            "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
+            "use": "Levosta lähtevän kappaleen kiihtyvyys saadaan yhtälöstä $s = \\tfrac12 a t^2$."
+          }
+        ],
         "sim": true,
         "glossary": [
           "liikeyhtälö",
@@ -957,6 +1059,24 @@
         ],
         "prerequisites": [
           "fy4-5"
+        ],
+        "prior": [
+          {
+            "to": "card:fy4-voimakuvio",
+            "use": "Kuviosta kirjoitetaan $\\Sigma F_x = m a_x$ ja $\\Sigma F_y = m a_y$."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Kaltevalla tasolla paino jaetaan komponentteihin kulman avulla."
+          },
+          {
+            "to": "card:fy4-kiihtyvyys",
+            "use": "Liukuvan kappaleen kiihtyvyys saadaan nopeuden muutoksesta."
+          },
+          {
+            "to": "card:fy1-kulmakerroin",
+            "use": "Mittauspisteiden suoran kulmakerroin kertoo, miten voimat riippuvat toisistaan."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -985,6 +1105,28 @@
         "prerequisites": [
           "fy4-6"
         ],
+        "prior": [
+          {
+            "to": "card:fy1-tiheys",
+            "use": "Massa saadaan tiheydestä ja tilavuudesta: $m = \\rho V$."
+          },
+          {
+            "to": "card:fy4-tasapainoehto",
+            "use": "Kelluessa noste ja paino kumoavat toisensa: $\\Sigma\\overline{F} = \\overline{0}$."
+          },
+          {
+            "to": "card:fy4-paino",
+            "use": "Nostetta verrataan painoon $G = mg$."
+          },
+          {
+            "to": "card:fy3-hydrostaattinen-paine",
+            "use": "Noste syntyy, koska paine kasvaa nesteessä syvyyden mukana."
+          },
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Irti päästetyn kappaleen kiihtyvyys saadaan liikeyhtälöstä."
+          }
+        ],
         "sim": true,
         "glossary": [
           "noste",
@@ -1009,6 +1151,24 @@
           "fy4-4",
           "fy4-6"
         ],
+        "prior": [
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Liikeyhtälössä suunta alaspäin valitaan positiiviseksi."
+          },
+          {
+            "to": "card:fy4-newtonin-ensimmainen-laki",
+            "use": "Kun voimat kumoavat toisensa, nopeus ei muutu."
+          },
+          {
+            "to": "card:fy4-tangentin-kulmakerroin",
+            "use": "$(t, v)$-kuvaajan tangentin kulmakerroin on putoajan kiihtyvyys."
+          },
+          {
+            "to": "card:fy4-paino",
+            "use": "Paino $G = mg$ on putoajaan alaspäin vaikuttava voima."
+          }
+        ],
         "sim": true,
         "glossary": [
           "väliaineen vastus",
@@ -1030,6 +1190,24 @@
         "prerequisites": [
           "fy4-4"
         ],
+        "prior": [
+          {
+            "to": "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka",
+            "use": "Ylös heitetyn kappaleen nousukorkeus lasketaan tällä yhtälöllä."
+          },
+          {
+            "to": "card:fy2-energia",
+            "use": "Energia muuntuu muodosta toiseen, ja sen yksikkö on joule."
+          },
+          {
+            "to": "card:fy3-paino",
+            "use": "Potentiaalienergiassa tarvitaan paino $G = mg$."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Liike-energia riippuu $v^2$:stä, ja nopeus ratkaistaan neliöjuurella."
+          }
+        ],
         "sim": true,
         "glossary": [
           "liike-energia",
@@ -1048,6 +1226,24 @@
         ],
         "prerequisites": [
           "fy4-7"
+        ],
+        "prior": [
+          {
+            "to": "card:fy4-mekaaninen-energia",
+            "use": "Tutkitaan, säilyykö $E_\\text{mek} = E_\\text{k} + E_\\text{p}$."
+          },
+          {
+            "to": "card:fy3-mekaaninen-tyo",
+            "use": "Muiden voimien kuin painon työ muuttaa mekaanista energiaa."
+          },
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Energiaperiaate johdetaan liikeyhtälöstä ja keskinopeudesta."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Nopeus ratkaistaan liike-energiasta neliöjuurella: $v = \\sqrt{2E_\\text{k}/m}$."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1068,6 +1264,28 @@
         "prerequisites": [
           "fy4-8"
         ],
+        "prior": [
+          {
+            "to": "card:fy2-teho",
+            "use": "Voimalan teho lasketaan energiasta ja ajasta: $P = \\tfrac{E}{t}$."
+          },
+          {
+            "to": "card:fy4-painon-potentiaalienergia",
+            "use": "Vesivoimassa putoavalla vedellä on potentiaalienergiaa $mgh$."
+          },
+          {
+            "to": "card:fy4-liike-energia",
+            "use": "Tuulivoimassa tuulen liike-energia on $\\tfrac12 mv^2$."
+          },
+          {
+            "to": "card:fy1-tiheys",
+            "use": "Virtaavan veden tai ilman massa saadaan tiheydestä: $m = \\rho V$."
+          },
+          {
+            "to": "math:potenssit",
+            "use": "Potenssilla lasketaan, miten suure muuttuu, kun nopeus kaksinkertaistuu."
+          }
+        ],
         "sim": false,
         "glossary": [
           "potentiaalienergia",
@@ -1084,6 +1302,24 @@
         ],
         "prerequisites": [
           "fy4-4"
+        ],
+        "prior": [
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Impulssiperiaate johdetaan yhtälöstä $\\Sigma\\overline{F} = m\\overline{a}$."
+          },
+          {
+            "to": "card:fy4-kiihtyvyys",
+            "use": "Kiihtyvyys $a = \\tfrac{\\Delta v}{\\Delta t}$ yhdistää voiman ja nopeuden muutoksen."
+          },
+          {
+            "to": "card:fy4-kuvaajan-pinta-ala",
+            "use": "Impulssi on $(t, F)$-kuvaajan alle jäävä etumerkillinen pinta-ala."
+          },
+          {
+            "to": "math:vektorit",
+            "use": "Liikemäärällä ja impulssilla on suunta, joka merkitään etumerkillä."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1102,6 +1338,24 @@
         "prerequisites": [
           "fy4-9",
           "fy4-8"
+        ],
+        "prior": [
+          {
+            "to": "card:fy4-impulssiperiaate",
+            "use": "Törmäyksessä impulssi muuttaa kummankin kappaleen liikemäärää."
+          },
+          {
+            "to": "card:fy4-newtonin-kolmas-laki",
+            "use": "Törmäysvoimat ovat yhtä suuret ja vastakkaiset."
+          },
+          {
+            "to": "card:fy4-liike-energia",
+            "use": "Törmäyksen laji riippuu siitä, säilyykö $\\tfrac12 mv^2$."
+          },
+          {
+            "to": "card:fy4-energian-sailyminen",
+            "use": "Osa liike-energiasta voi muuttua sisäenergiaksi ja ääneksi."
+          }
         ],
         "sim": true,
         "glossary": [
@@ -1123,6 +1377,28 @@
           "fy4-6",
           "fy4-10"
         ],
+        "prior": [
+          {
+            "to": "card:fy4-kuvaajan-pinta-ala",
+            "use": "Reaktio- ja jarrutusmatka saadaan $(t, v)$-kuvaajan pinta-alana."
+          },
+          {
+            "to": "card:fy4-kitka",
+            "use": "Vaakasuoralla tiellä täysi jarrutus antaa hidastuvuuden $a = \\mu g$."
+          },
+          {
+            "to": "card:fy4-impulssiperiaate",
+            "use": "Impulssiperiaate yhdistää liikemäärän muutoksen, voiman ja ajan."
+          },
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Hidastuvuus ja sen suunta päätellään liikeyhtälöstä."
+          },
+          {
+            "to": "math:toisen-asteen-yhtalo",
+            "use": "Pysähtymismatkasta ratkaistaan nopeus toisen asteen yhtälöllä."
+          }
+        ],
         "sim": true,
         "glossary": [
           "jarrutusmatka",
@@ -1143,7 +1419,31 @@
         ],
         "prerequisites": [
           "fy4-4",
-          "fy4-8"
+          "fy4-6",
+          "fy4-8",
+          "fy4-14"
+        ],
+        "prior": [
+          {
+            "to": "card:fy4-newtonin-toinen-laki",
+            "use": "Hississä ja rinteessä kirjoitetaan $\\Sigma\\overline{F} = m\\overline{a}$."
+          },
+          {
+            "to": "card:fy4-energiaperiaate",
+            "use": "Pulkan loppunopeus lasketaan energiaperiaatteella ja kitkan työllä."
+          },
+          {
+            "to": "math:trigonometria-suorakulmainen",
+            "use": "Rinteen korkeus on $L\\sin\\alpha$ ja tukivoima $mg\\cos\\alpha$."
+          },
+          {
+            "to": "card:fy4-kitka",
+            "use": "Rinteessä pulkkaan vaikuttaa liukukitka $F_\\mu = \\mu N$."
+          },
+          {
+            "to": "card:fy4-rajanopeus",
+            "use": "Rajanopeudella ilmanvastus kumoaa painon."
+          }
         ],
         "sim": false,
         "glossary": [],

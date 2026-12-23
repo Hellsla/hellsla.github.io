@@ -328,7 +328,7 @@
         "unit": "m/s²",
         "tolerance": 0.02,
         "hints": [
-          "Compare the polynomial with the equation of position $x = x_0 + v_0\\,t + \\tfrac{1}{2}\\,a\\,t^2$. Which coefficient of the polynomial corresponds to the term $\\tfrac{1}{2}\\,a$?",
+          "Compare the polynomial with the equation of position $s = s_0 + v_0\\,t + \\tfrac{1}{2}\\,a\\,t^2$. Which coefficient of the polynomial corresponds to the term $\\tfrac{1}{2}\\,a$?",
           "In a spreadsheet, choose a quadratic polynomial fit (trendline) for the points and show its equation. On a calculator, choose quadratic regression.",
           "The coefficient of the fit is about $A \\approx 4.9\\,\\text{m/s}^2$. Since $\\tfrac{1}{2}\\,a = A$, we get $a = 2A$."
         ],

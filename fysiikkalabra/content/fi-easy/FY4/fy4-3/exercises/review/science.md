@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 298637ea9d4e8509
-Mode: delta (round 2)
+CONTENT-HASH: f32ac561dc3aba95
 
 ## Blocking
 
 ## Polish
-- lessons/FY4/fy4-3/figures.py:433 — still open from before: the float $\sin^2\pi > 0$ at $t = T_1$ adds noise, so the readings are not exactly 0 at $0{,}15\,\text{s}$. Test `T0 < t < T1`.
+- exercises.json (L1-03, first-law reason) — (carried over) the feedback does not say that the skater starts to move — add it.
 
 ## Checked
-- Hash 298637ea9d4e8509 at the start and the end. The diff changes only the L3-05 Kaava and the Sijoitus lead-in.
-- L3-05 Kaava: the mean now has its own symbols, $F_\text{ka} = (F_1 + F_2 + F_3)/3$. The step then uses the first law, $\Sigma F = F_\text{ka} - F_\text{k} = 0$, so $F_\text{k} = F_\text{ka}$. The earlier clash, where $\Sigma F$ was both a sum of readings and the net force, is gone. The fix is right.
-- Sijoitus: $F_1 + F_2 + F_3 = 3{,}4 + 3{,}5 + 3{,}3 = 10{,}2\,\text{N}$, and $10{,}2 / 3 = 3{,}40\,\text{N}$. The answer is still 3,4 N with two significant figures. The last symbolic form is what gets substituted.
-- No other number, answer, tolerance or task changed.
-- Captures opened: none. I judged from the diff, the file on disk and the packet.
+- Delta only, judged from the source; no captures were opened.
+- L2-06 b: the task now states that the cart goes on at the same velocity. The table ends at 5.0 s and the distance is asked for 6.0 s, so the condition was needed. Recomputed: mean 3.00/6 = 0.500 m/s, s = 3.0 m.
+- L3-05 a: the net force is zero from the instant t = 4.0 s; the table agrees (0.70, 0.71, 0.70 m/s). Friction 10.2/3 = 3.4 N.
+- L1-09 reasonableness: equal magnitudes by the third law, whatever the masses. Right.
+- Board task (90 N): the force on the skater points away from the board; the drawn diagram agrees.
+- Hash the same at the start and the end.

@@ -695,6 +695,162 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy6-15	content/fi-easy/FY6/fy6-15/inquiry.json	3cdb8ac2d360d502	f194cb28419ba537	B 845 (docs/hyvaksynnat.md, opettaja 2026-12-23 "Hyväksyn kaikki")
 2026-12-23	fi-easy	fy6-15	content/fi-easy/FY6/fy6-15/lesson.md	97182062bdec260b	598d7283d2d9a668	B 845 (docs/hyvaksynnat.md, opettaja 2026-12-23 "Hyväksyn kaikki")
 2026-12-23	fi-easy	fy6-16	content/fi-easy/FY6/fy6-16/inquiry.json	b92e27d678cc8041	02decd252f11a2e5	B 845 (docs/hyvaksynnat.md, opettaja 2026-12-23 "Hyväksyn kaikki")
+2026-12-22	en	fy4-1	content/en/FY4/fy4-1/meta.json	d7190206ccf1ef39	55a623e04f784331	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-1	prior:fy4-1.json	e3b0c44298fc1c14	7f48d68443bad12d	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-1	content/fi-easy/FY4/fy4-1/meta.json	2b04c17404e10948	7d32a8f73cb87271	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-2	content/en/FY4/fy4-2/meta.json	476d3bf3a695dc32	402fcd116cad7ea7	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-2	prior:fy4-2.json	e3b0c44298fc1c14	d23200639d94a870	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-2	content/fi-easy/FY4/fy4-2/meta.json	a144ccde909457c4	026b716552bde5d2	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-3	content/en/FY4/fy4-3/meta.json	c68d15230492a0ba	20558c689120305e	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-3	prior:fy4-3.json	e3b0c44298fc1c14	a72c0a97e1b0a1ff	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-3	content/fi-easy/FY4/fy4-3/meta.json	6c7c34c6b5de3b63	3d8081377cdca1a0	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-4	content/en/FY4/fy4-4/meta.json	64c352247f40ce1e	45b14c525dfb0eae	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-4	prior:fy4-4.json	e3b0c44298fc1c14	76a2e3ea75df332e	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-4	content/fi-easy/FY4/fy4-4/meta.json	832b78649e8a08fa	19fed7400208b44c	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-5	content/en/FY4/fy4-5/meta.json	099813b0f534668e	b80e208c9017db03	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-5	prior:fy4-5.json	e3b0c44298fc1c14	69270180b29184d6	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-5	content/fi-easy/FY4/fy4-5/meta.json	9cce008f260c8618	ecab480e49cb0d86	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-6	content/en/FY4/fy4-6/meta.json	e845295d9bccffcb	7d8c080a1ff6169b	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-6	prior:fy4-6.json	e3b0c44298fc1c14	4c3ef64d9e59c127	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-6	content/fi-easy/FY4/fy4-6/meta.json	04cdac8f4c3fc79c	e9ff80a57c1d5ddc	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-7	content/en/FY4/fy4-7/meta.json	cf6f5ccd8ea2731c	96f0c5ebcb144a1c	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-7	prior:fy4-7.json	e3b0c44298fc1c14	fcfd5b07f42a8dfe	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/meta.json	99dcaa6d135677da	b978da4809ad4afd	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-8	content/en/FY4/fy4-8/meta.json	d29669a02e5ecbe0	2e430ec1465fd66b	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-8	prior:fy4-8.json	e3b0c44298fc1c14	8ebfd42a37e3142e	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-8	content/fi-easy/FY4/fy4-8/meta.json	3ffa142dd530a77b	c4f6409cd2cd6bf5	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-9	content/en/FY4/fy4-9/meta.json	4396409ad00f09b1	5f55831a53dea586	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-9	prior:fy4-9.json	e3b0c44298fc1c14	4a464c1f683acc55	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-9	content/fi-easy/FY4/fy4-9/meta.json	20e76083d36c9237	bc4da9c8d5058dd2	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-10	content/en/FY4/fy4-10/meta.json	021ffa936774e30b	d6536cb88f8bd70d	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-10	prior:fy4-10.json	e3b0c44298fc1c14	7bea07f809c2576b	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-10	content/fi-easy/FY4/fy4-10/meta.json	3409eb7e6e3d6218	066921cb0f610ab3	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-11	content/en/FY4/fy4-11/meta.json	8b0d5a46316f322b	83a998606c3046a8	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-11	prior:fy4-11.json	e3b0c44298fc1c14	7b8d8af0028ee833	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-11	content/fi-easy/FY4/fy4-11/meta.json	ca2b1362e3057eef	35a8812337985146	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-12	content/en/FY4/fy4-12/meta.json	5bb2bd97619d15a0	962d5540eed0980d	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-12	prior:fy4-12.json	e3b0c44298fc1c14	12d975892b44eee0	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/meta.json	c0d84d1fce94d74e	03e31c3b7d5ece7b	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-13	content/en/FY4/fy4-13/meta.json	386587103f7f759e	3d63837c39c04f25	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-13	prior:fy4-13.json	e3b0c44298fc1c14	ad548c969aa5976e	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-13	content/fi-easy/FY4/fy4-13/meta.json	9dff256d732dcb04	edaa2d2257cca43d	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-14	content/en/FY4/fy4-14/meta.json	4cf597866cb12d95	0bea811f01228c00	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-14	prior:fy4-14.json	e3b0c44298fc1c14	a46eea6aac3d1112	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-14	content/fi-easy/FY4/fy4-14/meta.json	bae17aa9873184ff	f72c3ff7140a12fd	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-15	content/en/FY4/fy4-15/meta.json	19e584f5f4df3170	763c718df2b80288	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-15	prior:fy4-15.json	e3b0c44298fc1c14	2ac4329c271c4b2b	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-15	content/fi-easy/FY4/fy4-15/meta.json	2bd7c75f470629da	f75aef2133c1fc04	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-16	content/en/FY4/fy4-16/meta.json	a3e931d9e68c500c	1415f61f67e64553	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-16	prior:fy4-16.json	e3b0c44298fc1c14	912e0c5ff26b428f	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-16	content/fi-easy/FY4/fy4-16/meta.json	4aa0a0e82339ec92	f1a0a74f662c9116	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-17	content/en/FY4/fy4-17/meta.json	4d6b66c4a95004f0	b0cc238d82681dac	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	en	fy4-17	prior:fy4-17.json	e3b0c44298fc1c14	1e3772acdb43ab9f	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/meta.json	2fb7a3f1dbea09a4	7cd6053bb508b956	B 567 (docs/hyvaksynnat.md): opettaja 2026-12-22 "Hyväksyb"
+2026-12-22	fi	fy4-1	content/fi/FY4/fy4-1/exercises/exercises.json	f0f6f122b2376ad9	52c5aace37b7b498	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-1	content/en/FY4/fy4-1/exercises/exercises.json	ed39a4df640d9dfd	acca2aaf3b6ae24e	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-1	content/fi-easy/FY4/fy4-1/exercises/exercises.json	b298cf4eec184d41	8b6999065d85331f	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-3	content/fi/FY4/fy4-3/exercises/exercises.json	86a7bccf1df4b37e	bafe8cec84c17f0e	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-3	content/en/FY4/fy4-3/exercises/exercises.json	8f065fc7678c6a6d	bce464d87017c59c	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-3	content/fi-easy/FY4/fy4-3/exercises/exercises.json	9ea50d4e864d11dc	f61c80357ce51be4	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-4	content/fi/FY4/fy4-4/exercises/exercises.json	984a4f61c4fc8c2a	42925ab9ce28ce94	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-4	content/en/FY4/fy4-4/exercises/exercises.json	d6c0fad76d524b58	7991e8118e5a444d	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-4	content/fi-easy/FY4/fy4-4/exercises/exercises.json	1893d56c21829f53	815584e17a981fe9	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-5	content/fi/FY4/fy4-5/exercises/exercises.json	b7f40787d348d990	8e98fb8d027a5752	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-5	content/en/FY4/fy4-5/exercises/exercises.json	e4dba826aee27ebd	3077644a92b4c685	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-5	content/fi-easy/FY4/fy4-5/exercises/exercises.json	0ae49fd88b119344	da157a04a26c795d	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-6	content/fi/FY4/fy4-6/exercises/exercises.json	6a43c47bdb75da94	e632eabe19d01516	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-6	content/en/FY4/fy4-6/exercises/exercises.json	6d03a11d3bbe2705	838a7b75099a5e95	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-6	content/fi-easy/FY4/fy4-6/exercises/exercises.json	e01392f4e310ee4d	0939993c0f23c29f	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-7	content/fi/FY4/fy4-7/exercises/exercises.json	f9706304b92e1e3a	4c6eb7d9c594e25c	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-7	content/en/FY4/fy4-7/exercises/exercises.json	17445853037067eb	a90fdca8f3fbc52b	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/exercises/exercises.json	3df6888fb3687d1d	4e543b345d2e59a0	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-8	content/fi/FY4/fy4-8/exercises/exercises.json	9f5a6e90d55c0c8b	bcb71dec512a88c4	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-8	content/en/FY4/fy4-8/exercises/exercises.json	19855a5a6f7bb67a	bccff82444dba08c	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-8	content/fi-easy/FY4/fy4-8/exercises/exercises.json	d76c49abc04ead49	921f23e34f4ba5fd	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-9	content/fi/FY4/fy4-9/exercises/exercises.json	2acf3148ae762d3c	1757f781a0425774	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-9	content/en/FY4/fy4-9/exercises/exercises.json	fc2b1b9650ff0acd	88f810984ffdd658	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-9	content/fi-easy/FY4/fy4-9/exercises/exercises.json	031f3105c3f7bba6	37992715ba907bf2	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-10	content/fi/FY4/fy4-10/exercises/exercises.json	574c10bbb16bed63	43f1b340db7de4aa	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-10	content/en/FY4/fy4-10/exercises/exercises.json	41bbd6a28317bffb	74d707379a4c395f	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-10	content/fi-easy/FY4/fy4-10/exercises/exercises.json	5321efeb3ff8e85e	dfa046b39a8f7ce7	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-11	content/fi/FY4/fy4-11/exercises/exercises.json	888cd93b65abe771	9ac20e0205665896	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-11	content/en/FY4/fy4-11/exercises/exercises.json	3e55fd9f6c892eb0	e882a68015b80e48	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-11	content/fi-easy/FY4/fy4-11/exercises/exercises.json	56e9e119413ce9dc	a0fd91eba8f05457	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-12	content/fi/FY4/fy4-12/exercises/exercises.json	6b51ec65068ee91a	02f34d21916b458e	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-12	content/en/FY4/fy4-12/exercises/exercises.json	30d81cdc244ce89d	b9d1e947646d5eb2	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/exercises/exercises.json	80c5b4479e181357	e6a288798743b304	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-13	content/fi/FY4/fy4-13/exercises/exercises.json	ebe8b38b3eb8f0f2	7fb80115587a42ff	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-13	content/en/FY4/fy4-13/exercises/exercises.json	8c263b7fef26d5b4	c022a7506212947c	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-13	content/fi-easy/FY4/fy4-13/exercises/exercises.json	b5a7e04c5f526874	864068097863d19f	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-14	content/fi/FY4/fy4-14/exercises/exercises.json	438e94165c6dd853	35513abe3b0f9a4e	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-14	content/en/FY4/fy4-14/exercises/exercises.json	8b81b5e5c17997d4	ee351e744bc9f0d0	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-14	content/fi-easy/FY4/fy4-14/exercises/exercises.json	4dc4e313b140c476	074b033fc36a7a87	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-15	content/fi/FY4/fy4-15/exercises/exercises.json	0091fbbb4918d79c	34fa4a885f72e7f9	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-15	content/en/FY4/fy4-15/exercises/exercises.json	f5117077bfc2b047	20b26906317ae2e4	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-15	content/fi-easy/FY4/fy4-15/exercises/exercises.json	260e6bb69d5e943d	0ac50f2327151c83	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-16	content/fi/FY4/fy4-16/exercises/exercises.json	9acd2da7c250ba55	712002bcd1e288a4	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-16	content/en/FY4/fy4-16/exercises/exercises.json	a626309ca36fb0b2	6a888e128662a158	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-16	content/fi-easy/FY4/fy4-16/exercises/exercises.json	9fd0d969d730b281	2e9b33d7ac5bdd88	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi	fy4-17	content/fi/FY4/fy4-17/exercises/exercises.json	40299c3065976550	240c457528e2e9c8	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	en	fy4-17	content/en/FY4/fy4-17/exercises/exercises.json	5bfdcc665688c2c1	99e21dfa2bb68ea3	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-22	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/exercises/exercises.json	2b74b5ff45104d07	ebc430291494b8e9	B 575 (docs/hyvaksynnat.md): 88.9 FY4 virhevihjeet, opettaja 2026-12-22 "Hyväksyn"; docs/audits/2026-12-22-fy4-vihjeet/TEKSTIT.md
+2026-12-23	en	fy4-1	content/en/FY4/fy4-1/inquiry.json	552df561c68b888e	3840f8b8665f580f	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-11	content/en/FY4/fy4-11/exercises/solutions.md	8ccbe4adc84b7e27	e9ed204591ebe8b3	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-12	content/en/FY4/fy4-12/figures.json	149511bd47dfc513	4880db23273ae95f	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-12	content/en/FY4/fy4-12/lesson.md	30b54103b55f9be6	f804f1b0f4e929b4	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-13	content/en/FY4/fy4-13/exercises/exercises.json	8c263b7fef26d5b4	ac8b912f1a41e33d	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-13	content/en/FY4/fy4-13/exercises/solutions.md	23ba38e258041fb6	c20658b589583e38	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-13	content/en/FY4/fy4-13/figures.json	a8ea261f30b81b2f	ecf8b95e04e1a80b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-13	content/en/FY4/fy4-13/inquiry.json	226aeab169b82071	6e067e56dac696df	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-13	content/en/FY4/fy4-13/lesson.md	84cf4ef994aa643a	2039d549b12f2e8d	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-14	content/en/FY4/fy4-14/lesson.md	3153647112bad63a	6dde6268798f3a2e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-15	content/en/FY4/fy4-15/exercises/solutions.md	ac14e2431356bea6	14609f35e9542a23	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-15	content/en/FY4/fy4-15/inquiry.json	46a0f52b9ec8bcb9	c4e4ec713fac7ec3	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-17	content/en/FY4/fy4-17/exercises/exercises.json	5bfdcc665688c2c1	849f0b65f0e9d2ae	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-17	content/en/FY4/fy4-17/exercises/solutions.md	9aec31ffe06b8d1a	41bc5f94a3e20858	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-17	content/en/FY4/fy4-17/inquiry.json	485350c7dd779761	dbfc4e25454a6bd1	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-4	content/en/FY4/fy4-4/lesson.md	fe36113fc6d65727	a2931e2690ac2294	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-5	content/en/FY4/fy4-5/exercises/solutions.md	fefdcde0a0f019b6	29d4eaf9085f9c77	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-6	content/en/FY4/fy4-6/exercises/exercises.json	e7cb51b2e8761de1	4962fc31204bce79	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-6	content/en/FY4/fy4-6/inquiry.json	0326c131f46defee	e2c6ee60a548ea86	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-7	content/en/FY4/fy4-7/inquiry.json	d2b887bd19256b6a	5c41ea4a57031175	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy4-9	content/en/FY4/fy4-9/exercises/solutions.md	a349bfb2ae2aa900	5b037ab62aa5437e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi	fy4-15	content/fi/FY4/fy4-15/exercises/exercises.json	755148a15e5ac85a	433e12873cca04e3	Koottu hyväksyntä B 2026-12-23 706, docs/hyvaksynnat.md
+2026-12-23	fi	fy4-17	content/fi/FY4/fy4-17/exercises/exercises.json	40299c3065976550	fc0da38472e0e6dd	Koottu hyväksyntä B 2026-12-23 706, docs/hyvaksynnat.md
+2026-12-23	fi	fy4-17	content/fi/FY4/fy4-17/exercises/solutions.md	d61cb18ca094fb27	9f4e44b3087f7b3b	Koottu hyväksyntä B 2026-12-23 706, docs/hyvaksynnat.md
+2026-12-23	fi	fy4-17	content/fi/FY4/fy4-17/inquiry.json	b1475a5d8d5f0716	8fc90b688cf60700	Koottu hyväksyntä B 2026-12-23 706, docs/hyvaksynnat.md
+2026-12-23	fi	fy4-5	content/fi/FY4/fy4-5/exercises/solutions.md	b242a87cdda557fa	8f891531c9422e73	Koottu hyväksyntä B 2026-12-23 706, docs/hyvaksynnat.md
+2026-12-23	fi	fy4-6	content/fi/FY4/fy4-6/exercises/exercises.json	294105e6c34b45a3	6e9ef9d5ec1753a0	Koottu hyväksyntä B 2026-12-23 706, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy4-1	content/fi-easy/FY4/fy4-1/exercises/solutions.md	431e9f9376ce7001	484cc9a8b8c4ce3e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-11	content/fi-easy/FY4/fy4-11/lesson.md	eeb0ef3a78bc56ec	305f44295c6698b8	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-13	content/fi-easy/FY4/fy4-13/exercises/solutions.md	934d1d615d8d23bf	b8f661b20e83782f	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-14	content/fi-easy/FY4/fy4-14/figures.json	ae0080040cd8cbe4	b60ec3e073813ab4	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-15	content/fi-easy/FY4/fy4-15/exercises/exercises.json	1e3ad79ac8d8a511	9942c777574deba2	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-15	content/fi-easy/FY4/fy4-15/exercises/solutions.md	1c6ebe827265a027	58b4c6b1e0d07d94	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-15	content/fi-easy/FY4/fy4-15/lesson.md	ccb284a806f387c8	07c1f4165cb05c5a	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/exercises/exercises.json	2b74b5ff45104d07	a56147d2bf3adbe0	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/exercises/solutions.md	ca3438d93d1b0698	c7d8ed0a5f1ef252	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/inquiry.json	729334f7f73d7bc8	0db7cb33ef4d873a	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-2	content/fi-easy/FY4/fy4-2/exercises/solutions.md	9f0e8e341c2d61d2	6ab9884363c692d9	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-4	content/fi-easy/FY4/fy4-4/lesson.md	915d3d8f1349f064	47089f61618e223b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-5	content/fi-easy/FY4/fy4-5/exercises/solutions.md	7419d96815e14a54	8249c6320d6b94ac	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-6	content/fi-easy/FY4/fy4-6/exercises/exercises.json	8c0a59fe883d38cb	748830b6cd866d39	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-6	content/fi-easy/FY4/fy4-6/exercises/solutions.md	c2d754b666f438e6	804f6697ce5018ae	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-6	content/fi-easy/FY4/fy4-6/lesson.md	3b29b4d18b8044ee	5d9d7f6b0bd9876f	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/figures.json	a29053f4e0aebac0	fafbf5d711f895bf	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/inquiry.json	7f3980ace1b607c5	d66a455766f2ba54	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-8	content/fi-easy/FY4/fy4-8/inquiry.json	f5fe69611221d659	c6d3a487bb3570fe	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-9	content/fi-easy/FY4/fy4-9/exercises/solutions.md	e3511dce6d5b8ffb	efa157777f5498e0	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy4-9	content/fi-easy/FY4/fy4-9/lesson.md	9796226b8be5fd3c	a1ae0129c951f89f	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi	fy4-5	content/fi/FY4/fy4-5/inquiry.json	f4e6da4d3a3df07a	e2298e6179ca6ee9	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	fi	fy4-5	content/fi/FY4/fy4-5/lesson.md	e0d493168236095c	7bfd417a6c6bda29	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	fi	fy4-5	content/fi/FY4/fy4-5/exercises/solutions.md	b242a87cdda557fa	053b4e98af5a029a	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	en	fy4-5	content/en/FY4/fy4-5/inquiry.json	2c0a08ea97fa3d1e	505526df5bdcfa3f	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	en	fy4-5	content/en/FY4/fy4-5/lesson.md	b334fcc7aa82bb74	ddb40b3704d5c125	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	en	fy4-5	content/en/FY4/fy4-5/exercises/solutions.md	fefdcde0a0f019b6	265c09ea3c599eba	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	fi-easy	fy4-5	content/fi-easy/FY4/fy4-5/inquiry.json	814fbab2ca07f5d1	596cbcbe21e5f7ee	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	fi-easy	fy4-5	content/fi-easy/FY4/fy4-5/lesson.md	fd92e63bfcd0cda9	b9e594db669240e3	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
+2026-12-23	fi-easy	fy4-5	content/fi-easy/FY4/fy4-5/exercises/solutions.md	7419d96815e14a54	e7e0a6ef39c14bf9	koordinaattorin yövaltuus B 635: B 681, B 685, B 695 (docs/hyvaksynnat.md mainissa, 2026-12-23)
 2026-12-22	en	fy8-1	content/en/FY8/fy8-1/meta.json	f171b775c9d4d17d	2155de83d8ff8f62	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
 2026-12-22	en	fy8-1	prior:fy8-1.json	e3b0c44298fc1c14	7bb7601a26e315bb	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
 2026-12-22	fi-easy	fy8-1	content/fi-easy/FY8/fy8-1/meta.json	bca7082f63f4e09a	0af0bfbddb7b2433	B 590 (docs/hyvaksynnat.md, PR #1787): opettaja 2026-12-22 "Kyl"
@@ -1259,6 +1415,46 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/exercises.json	e600e8a1d06e399d	6ac865ac6d31fc2d	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/solutions.md	289d8395e7d0e3ce	8b27a57923ef9c13	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	fi-easy	fy7-16	content/fi-easy/FY7/fy7-16/exercises/exercises.json	8a24b8ba2f645058	6ac865ac6d31fc2d	B 816, docs/hyvaksynnat.md; A1 translation
+2026-12-23	fi	fy4-6	content/fi/FY4/fy4-6/exercises/solutions.md	ff1c2481cf4c41c4	f3ad9525aecb0a1c	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	fi	fy4-11	content/fi/FY4/fy4-11/exercises/exercises.json	9ac20e0205665896	8ba0b43f8ae4f459	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	fi	fy4-11	content/fi/FY4/fy4-11/exercises/solutions.md	7ca9675fec47b966	d721ca23e72882d5	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	en	fy4-6	content/en/FY4/fy4-6/exercises/solutions.md	24932bcf323816f9	cb60d27b24fc9f2f	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	en	fy4-11	content/en/FY4/fy4-11/exercises/exercises.json	e882a68015b80e48	c0ea6cc9f03b0c41	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	en	fy4-11	content/en/FY4/fy4-11/exercises/solutions.md	a3c0a576ba3b704b	0070d914a8a2dc54	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	fi-easy	fy4-6	content/fi-easy/FY4/fy4-6/exercises/solutions.md	f8e0829c532c13bf	5a9ab77856ca5c9a	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	fi-easy	fy4-11	content/fi-easy/FY4/fy4-11/exercises/exercises.json	a0fd91eba8f05457	eceede3c88ee2f78	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	fi-easy	fy4-11	content/fi-easy/FY4/fy4-11/exercises/solutions.md	c01a51b058f417fd	4b3c95a29e17710f	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	en	fy4-9	content/en/FY4/fy4-9/lesson.md	c9827c44cfafcde3	c9d6cd24ca25dc31	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn nipun 1" (B 837, PIENET.md kohdat 1-3 ja 5-11)
+2026-12-23	en	fy4-1	content/en/FY4/fy4-1/exercises/solutions.md	5b1ad284d6062854	1d31fcb4ee55823e	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	en	fy4-10	content/en/FY4/fy4-10/inquiry.json	ffbc3e1ff0b69c97	08ab7988a491aad4	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	en	fy4-11	content/en/FY4/fy4-11/exercises/solutions.md	0070d914a8a2dc54	d424e63025df48d7	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	en	fy4-12	content/en/FY4/fy4-12/exercises/exercises.json	b9d1e947646d5eb2	190bcd3805c331be	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	en	fy4-12	content/en/FY4/fy4-12/exercises/solutions.md	5acb844c6555b428	01d00265b7297ce8	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	en	fy4-16	content/en/FY4/fy4-16/exercises/solutions.md	085b4a3ce4e7ccf2	8d25c4d3f7e8e69c	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	en	fy4-7	content/en/FY4/fy4-7/exercises/solutions.md	b033a4678ac4747c	c028cc93f1ea2f32	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	en	fy4-9	content/en/FY4/fy4-9/exercises/solutions.md	5b037ab62aa5437e	26140f6c004bbc88	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-1	content/fi/FY4/fy4-1/exercises/solutions.md	68e35d3dacc7f5e2	67a17be57bfec4b4	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-10	content/fi/FY4/fy4-10/inquiry.json	bfab8acbee5bca69	ad2ee9ab36dd5522	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-11	content/fi/FY4/fy4-11/exercises/solutions.md	d721ca23e72882d5	b83b2d255c1e6e03	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-12	content/fi/FY4/fy4-12/exercises/exercises.json	02f34d21916b458e	d9321d318f255730	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-12	content/fi/FY4/fy4-12/exercises/solutions.md	2defadcb4d657a9c	baad8ef6735e17ee	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-16	content/fi/FY4/fy4-16/exercises/solutions.md	09f048d2ccf2bf04	deb410288b05c226	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-7	content/fi/FY4/fy4-7/exercises/solutions.md	dace20bcef410159	73ad0c307eb045e8	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-9	content/fi/FY4/fy4-9/exercises/exercises.json	d50778c4446240db	6f7252e80e31d2fd	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi	fy4-9	content/fi/FY4/fy4-9/exercises/solutions.md	d7aeaf3fa675016c	e721aab1d1b99ec1	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-1	content/fi-easy/FY4/fy4-1/exercises/solutions.md	484cc9a8b8c4ce3e	5e2b92579211d40d	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-10	content/fi-easy/FY4/fy4-10/inquiry.json	644bcb69423fd7e3	c9be164e444d7bcd	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-10	content/fi-easy/FY4/fy4-10/meta.json	066921cb0f610ab3	05bb39f5199727fa	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-11	content/fi-easy/FY4/fy4-11/exercises/solutions.md	4b3c95a29e17710f	554b062db0bb62ee	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/exercises/exercises.json	e6a288798743b304	65cf0555e7bf8f21	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-12	content/fi-easy/FY4/fy4-12/exercises/solutions.md	e698b00ef238286c	c9d2e78c2b2c963a	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-16	content/fi-easy/FY4/fy4-16/exercises/solutions.md	26ca20078d262c09	775b744381324fe8	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-17	content/fi-easy/FY4/fy4-17/exercises/exercises.json	6fdd9d0255653a88	a3b7982c8cb6b555	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-3	content/fi-easy/FY4/fy4-3/exercises/exercises.json	54cdef01889cac60	92be6e499151bf6d	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-4	content/fi-easy/FY4/fy4-4/exercises/exercises.json	3edc21fdfb547724	9e91a6d269b9b5e0	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/meta.json	b978da4809ad4afd	696f3d8742d2f4a4	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-7	content/fi-easy/FY4/fy4-7/exercises/solutions.md	ce93eda1a6b12ba7	fdde0d0c6cb2aa92	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
+2026-12-23	fi-easy	fy4-9	content/fi-easy/FY4/fy4-9/exercises/solutions.md	efa157777f5498e0	38e873df56d731e7	Opettajan sana koordinaattorin chatissa 23.12.2026: "Hyväksyn" (B 848, hyvaksyntanippu-2/FY3-4.md kohdat 1-20)
 2026-12-23	fi	fy8-1	content/fi/FY8/fy8-1/exercises/exercises.json	5c4d42d55d523951	cd7d1712ccd72a7a	Koottu hyväksyntä B 2026-12-23 813, docs/hyvaksynnat.md
 2026-12-23	fi	fy8-10	content/fi/FY8/fy8-10/exercises/solutions.md	37bb0561f194a4b2	2d1cfc3a15444dba	Koottu hyväksyntä B 2026-12-23 818, docs/hyvaksynnat.md
 2026-12-23	en	fy8-1	content/en/FY8/fy8-1/exercises/exercises.json	825c839e8b47cf55	42ce68f58a0bc32a	Koottu hyväksyntä B 2026-12-23 813, docs/hyvaksynnat.md

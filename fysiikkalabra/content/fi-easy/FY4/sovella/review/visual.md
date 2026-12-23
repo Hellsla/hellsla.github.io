@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5b99d8f82d884a08
+CONTENT-HASH: 955053f5042eec74
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md fy4-s1 c) Sijoitus — two separate calculations (g sin alpha, g cos alpha) and the two mu values sit in one paragraph; the page lays them out as rows, but a break before the mu rows would read better.
-- [Minor] solutions.md fy4-s1 d) — a chain is hand-written as an aligned block inside the sentence (0,02 m/s^2 : 9,786 m/s^2 approx 0,002); the house rule prefers one inline chain, the layout breaks it itself.
+- [Minor] solutions (task 1 b, 3 e; earlier, not re-checked) — "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] task 1 b skier figure (earlier, not re-checked) — label G_x sits on the box outline — move it outward.
+- [Minor] "Pisteytä oma vastauksesi · enintään … p" (earlier, not re-checked) — may wrap between number and p at 390 px — use a non-breaking space.
 
 ## Checked
-- Opened content/fi/FY4/sovella/review/shots/FY4-sovella-fig-1-390.png (fi capture of the shared graph: axes with units, A solid and B dashed with distinct markers, labels LaTeX, legible at 390 px). fi-easy has no captures of its own; the rest is judged from text and the packet.
-- Read all Kaava/Sijoitus pairs of fy4-s1..s3 (solutions.md lines 184-500): each Kaava now starts from the basic law (Newton II and F_mu = mu N, energy conservation or energy principle, momentum conservation, impulse principle), simplifies symbolically to the end (mass cancels), then Sijoitus substitutes into the last form; numbers, answers and ids unchanged.
-- Notation: decimal comma, \cdot, upright units, \overline{G} vectors, no plain-text quantities found.
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): only the two sentences changed since my PASS at b5d49c8c68677db0 (git diff of md and json): task "mitoittaa eli suunnitella riittävän vahvaksi" and the Periaate "Lisäksi virhelähteet…". The packet says full, but figures and the rest rest on that earlier review.
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 5 · accessibility 4
+
+## Note
+1280 px checked 2026-12-23 (the two changed sentences, task criterion text "mitoittaa eli suunnitella" and the Periaate "Lisäksi virhelähteet", preview build, details opened): render correctly, nothing clipped or overflowing, no KaTeX errors. No finding.

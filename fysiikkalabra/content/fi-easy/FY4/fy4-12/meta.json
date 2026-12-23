@@ -36,5 +36,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-tasainen-liike": "Tasaisessa liikkeessä paikka on $x = x_0 + vt$ samalla akselilla.",
+    "card:fy4-tasaisesti-kiihtyvan-liikkeen-paikka": "Ohituksessa kiihtyvän kappaleen paikka on $x = x_0 + v_0 t + \\tfrac12 a t^2$.",
+    "math:toisen-asteen-yhtalo": "Ehdosta $x_\\text{A} = x_\\text{B}$ tulee usein toisen asteen yhtälö."
+  }
 }

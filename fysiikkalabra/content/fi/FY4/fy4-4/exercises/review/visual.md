@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d5b69a8b3b378ff9
+CONTENT-HASH: 04130725f75d8bcb
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- none
+- [Minor] 5-20 task card — the rule for the order of magnitude is stated only in the solution, while the fi-easy card states it before answering — consider adding the same two sentences to the card when next edited.
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy4-4-L2-10. Finnish changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- Delta: own 390 px element capture of task 5-20 from the built preview: task and reasoning cards, solution open with the new sentences under Periaate (factor 1,5, 10^5 N agrees).
+- Solution text and formulas render, no KaTeX errors, nothing past the card; page width 390 px.
+- Only this changed card was opened; 1280 px and the rest of the set were not re-captured.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

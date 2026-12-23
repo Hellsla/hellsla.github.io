@@ -133,7 +133,7 @@
    "id": "fy4-10-L2-05",
    "level": 2,
    "core": true,
-   "text": "On an air track cart A ($m_\\text{A} = 0.50\\,\\text{kg}$) moves to the right and collides with cart B ($m_\\text{B} = 0.30\\,\\text{kg}$) at rest. The collision was carried out in three different ways, and the velocities were measured with video analysis. Right is the positive direction, friction is neglected and the data is example data.\n\na) Calculate the total momentum before and after in each experiment. Is momentum conserved within the measurement accuracy?\n\nb) Calculate the kinetic energy before and after in experiments 1 and 2 and classify the collisions as elastic, perfectly inelastic or partially elastic.\n\nc) Calculate the fraction of the original kinetic energy that remains in experiment 3 and classify the collision.\n\nThe answer box takes the fraction of part c) as a percentage.",
+   "text": "On an air track cart A ($m_\\text{A} = 0.50\\,\\text{kg}$) moves to the right and collides with cart B ($m_\\text{B} = 0.30\\,\\text{kg}$) at rest. The collision was carried out in three different ways, and the velocities were measured with video analysis. Right is the positive direction, friction is neglected and the data is example data.\n\na) Calculate the total momentum before and after in each experiment. Is momentum conserved within the measurement accuracy?\n\nb) Calculate the kinetic energy before and after in experiments 1 and 2 and classify the collisions as elastic, inelastic or perfectly inelastic.\n\nc) Calculate the fraction of the original kinetic energy that remains in experiment 3 and classify the collision.\n\nThe answer box takes the fraction of part c) as a percentage.",
    "kind": [
     "data",
     "reasoning"
@@ -378,7 +378,13 @@
    "figure": "fy4-10/ex-xt-tarra",
    "answer": 0.036,
    "unit": "J",
-   "tolerance": 0.03
+   "tolerance": 0.03,
+   "mistakes": [
+    {"value": 0.054, "feedback": "This is the kinetic energy before the collision. Subtract the kinetic energy of the carts after the collision."},
+    {"value": 0.018, "feedback": "Check the speed after the collision. The question asks how much the kinetic energy changes: compare the energy before and after the collision."},
+    {"value": 0.048, "feedback": "After the collision both carts move together. Include the mass of cart B too."},
+    {"value": 0.024, "feedback": "Check the speed after the collision: it is the change in position divided by the change in time. Calculate the kinetic energy separately before and after, and subtract the energies, not the speeds."}
+   ]
   }
  ]
 }

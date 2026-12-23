@@ -328,7 +328,7 @@ By the third law the cart pulls the rope with a force as large as the rope pulls
 **Conversions:** The forces are in newtons and the velocity in $\text{m/s}$, so no conversions are needed.
 **Substitution:** The sum of the readings $F_1 + F_2 + F_3$ is $10.2\,\text{N}$, so
 $F_\text{f} = \dfrac{10.2\,\text{N}}{3} = 3.40\,\text{N}$.
-**Answer:** b) $3.4\,\text{N}$, two significant figures like the sensor readings. a) The net force is zero from the moment the velocity is constant, that is, from the fourth second on. c) At the start the velocity increases, so the net force is not zero: the rope pulls the cart forwards more than friction opposes, and at the start the rope pulls the cart with a force of $5.1\,\text{N}$. By the third law the cart pulls the rope with the same $5.1\,\text{N}$ backwards, even though the cart accelerates. The rope in turn pulls the student's hand backwards, and the hand pulls the rope forwards with an equally large force.
+**Answer:** b) $3.4\,\text{N}$, two significant figures like the sensor readings. a) The net force is zero from the moment the velocity is constant, that is, from the moment $t = 4.0\,\text{s}$ on. c) At the start the velocity increases, so the net force is not zero: the rope pulls the cart forwards more than friction opposes, and at the start the rope pulls the cart with a force of $5.1\,\text{N}$. By the third law the cart pulls the rope with the same $5.1\,\text{N}$ backwards, even though the cart accelerates. The rope in turn pulls the student's hand backwards, and the hand pulls the rope forwards with an equally large force.
 **Reasonableness:** The force decreases from $5.1\,\text{N}$ towards $3.4\,\text{N}$ as the acceleration ends. The friction $3.4\,\text{N}$ is smaller than the force at the start, so the cart has speeded up, and equal to the force at constant speed, so the velocity no longer changes.
 
 ## fy4-3-L2-08
@@ -353,7 +353,7 @@ The change in the motion of the car is decided only by the forces that act on th
 **Conversions:** The readings are already in newtons, so no conversions are needed.
 **Substitution:** $F_{AB} = |{+4.0\,\text{N}}| = 4.0\,\text{N}$
 **Answer:** $4.0\,\text{N}$ to the right, two significant figures like the values read from the graph.
-**Reasonableness:** Both sensors give the same magnitude although the carts have different masses: the third law does not depend on mass. The directions are opposite too (sensor A negative, sensor B positive), as a third-law pair requires.
+**Reasonableness:** Both sensors give the same magnitude as the third law requires. The result does not depend on the masses of the carts. The directions are opposite too (sensor A negative, sensor B positive), as a third-law pair requires.
 
 ## fy4-3-L2-09
 **Given:** from the graph both sensors read zero up to $t_1 = 0.05\,\text{s}$ and return to zero at $t_2 = 0.15\,\text{s}$

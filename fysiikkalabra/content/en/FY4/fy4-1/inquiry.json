@@ -7,7 +7,7 @@
     "read the velocity of uniform motion from the slope of a graph of position against time."
   ],
   "prior": [
-    "Velocity from lower secondary school: distance divided by time, $v = s/t$",
+    "Speed from lower secondary school: distance divided by time, $v = s/t$",
     "Reading a coordinate system: axes, units and the steepness of a line"
   ],
   "activities": [
@@ -536,7 +536,7 @@
         "I say that the displacement is the change in position, final position minus initial position, and that it is zero when the final position is the same as the initial position.",
         "I say that the distance is the length of the route and does not depend on the direction.",
         "I say that the velocity is the slope of the graph $\\dfrac{\\Delta x}{\\Delta t}$: the steepness tells the magnitude and rising or falling the direction.",
-        "I use the units correctly: distance and displacement in kilometres."
+        "I use the concepts position, displacement and velocity correctly."
       ],
       "model": "The cyclist rides $2.0\\,\\text{km}$ to the shop and back, so the length of the route, that is the distance, is $4.0\\,\\text{km}$. The displacement $\\Delta x = x_2 - x_1$, however, is the change in position from the initial position to the final position. The final position is the same as the initial position, so $\\Delta x = 0$. In the $(t, x)$ graph the velocity is the slope of the line $v = \\dfrac{\\Delta x}{\\Delta t}$: the steeper the line, the greater the magnitude of the velocity. A rising line means a positive velocity and a falling line a negative one. In the cyclist's graph there is a rising part on the way to the shop and a falling part on the way back."
     },

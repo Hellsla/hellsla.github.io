@@ -51,7 +51,7 @@
 
 ## fy4-1-L2-01
 **Annettu:** $v = 90\,\text{km/h}$, $\Delta t = 12\,\text{s}$; liike on tasaista ja suoraa
-**Kysytty:** siirtymä $\Delta x$ metreinä. Auto ajaa suoraa tietä yhteen suuntaan. Siksi matka $s = v\,\Delta t$ on yhtä suuri
+**Kysytty:** siirtymä $\Delta x$ metreinä. Auto ajaa suoraa tietä yhteen suuntaan. Siksi matka $s = v\,\Delta t$ on yhtä suuri kuin siirtymä.
 **Periaate:** Auto ajaa tasaisella nopeudella suoraa tietä yhteen suuntaan. Siksi siirtymä on nopeus kertaa aika. Nopeus ja aika on ensin saatava samaan yksikköjärjestelmään. Silloin tulos tulee metreinä.
 **Kaava:** $v = \dfrac{\Delta x}{\Delta t}$, joten $\Delta x = v\,\Delta t$
 **Muunnokset:** Yksi $\text{km/h}$ on $\dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3{,}6}\,\text{m/s}$, joten $90\,\text{km/h} = \dfrac{90}{3{,}6}\,\text{m/s} = 25\,\text{m/s}$.
@@ -194,7 +194,7 @@ $$\begin{aligned} v &= \dfrac{5{,}0\,\text{m} - 14\,\text{m}}{16\,\text{s} - 10\
 **Kysytty:** kärryn todellinen nopeus $v$ yksikössä $\text{m/s}$, hetki jolloin todellinen paikka on $6{,}0\,\text{m}$, ja ennusteen luotettavuus
 **Periaate:** Tasaisessa liikkeessä pisteet ovat suoralla, ja nopeus on suoran kulmakerroin. Mittakaavavirhe kertoo kaikki ohjelman antamat pituudet samalla luvulla. Luku saadaan vertaamalla tunnetun pituuden todellista arvoa ohjelman arvoon. Korjaus kertoo myös nopeuden samalla luvulla.
 **Kuvaajan lukeminen:** Pisteet merkitään $(t, x_\text{ohj})$-kuvaajaan, ja niiden läpi sovitetaan suora. Suora kulkee lähellä pisteitä $(0{,}0\,\text{s};\, 0{,}31\,\text{m})$ ja $(5{,}0\,\text{s};\, 3{,}52\,\text{m})$. Niiden avulla ohjelman antama nopeus on $v_\text{ohj} = \dfrac{3{,}52\,\text{m} - 0{,}31\,\text{m}}{5{,}0\,\text{s}} \approx 0{,}64\,\text{m/s}$ ja ohjelman alkupaikka on $0{,}31\,\text{m}$.
-**Kaava:** korjauskerroin $k = \dfrac{\ell_\text{tod}}{\ell_\text{ohj}}$. Kaikki pituudet kasvavat samalla luvulla, joten $x = k\,x_\text{ohj}$ ja $v = k\,v_\text{ohj}$. Ohjelman paikka on $x_\text{ohj} = x_{0,\text{ohj}} + v_\text{ohj}\,t$, joten $x = k\,x_{0,\text{ohj}} + k\,v_\text{ohj}\,t = x_0 + v\,t$, missä $x_0 = k\,x_{0,\text{ohj}}$. Kun tästä ratkaistaan aika, saadaan $t = \dfrac{x - x_0}{v}$
+**Kaava:** korjauskerroin $k = \dfrac{\ell_\text{tod}}{\ell_\text{ohj}}$. Kaikki pituudet kertautuvat samalla luvulla, joten $x = k\,x_\text{ohj}$ ja $v = k\,v_\text{ohj}$. Ohjelman paikka on $x_\text{ohj} = x_{0,\text{ohj}} + v_\text{ohj}\,t$, joten $x = k\,x_{0,\text{ohj}} + k\,v_\text{ohj}\,t = x_0 + v\,t$, missä $x_0 = k\,x_{0,\text{ohj}}$. Kun tästä ratkaistaan aika, saadaan $t = \dfrac{x - x_0}{v}$
 **Muunnokset:** Kaikki pituudet ovat metreinä ja ajat sekunteina, joten yksikkömuunnoksia ei tarvita.
 **Sijoitus:**
 

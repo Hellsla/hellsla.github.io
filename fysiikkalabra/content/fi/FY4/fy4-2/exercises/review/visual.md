@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 29d577a00a4f375b
+CONTENT-HASH: fdfc0ed93afdf0a3
 
 ## Blocking
-
+(none)
 
 ## Polish
-- [Minor] fy4-2-L1-10 vaihtoehdon $10^{2}\,\text{m}$ palaute — "ei $70\,\text{m}$" lukee hieman kömpelösti; harkitse "eikä $70\,\text{m}$".
+- [Minor] 2-22 Sijoitus a) — fraction rows tight at 390 px — add \\[6pt] when next edited.
+- [Minor] 2-22 untouched sentence "kun nopeus oletetaan muuttuvan tasaisesti" — "kun nopeuden oletetaan muuttuvan tasaisesti".
 
 ## Checked
-- Delta (numbers, wording): fy4-2-L1-10 vaihtoehdon palaute lähteestä ja avoin ratkaisu kuvasta fy4-2-open-exercises-1280-8 (1280 px): aiempi Järkevyys-huomautus korjattu, kaavat ja yksiköt LaTeXina, ei leikkautumista; ei kuvia.
+- Delta with no changed lines; fresh captures at this hash (--no-motion).
+- contact-6 of the lesson captures (level 1-2 exercises, solutions open). Graphs, options and solutions stay inside their cards.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

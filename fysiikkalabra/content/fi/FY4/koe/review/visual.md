@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: c8437a8e3387cbf1
+CONTENT-HASH: 4b8f113100c9f127
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] fy4-k4 a/b Sijoitus at 390 px: stacked unit fractions (\tfrac{m}{s}) inside nested fractions are small; legible but dense. Optional: write the unit once on the result row.
-- [Minor] fig-2 (force-diagram options A-D): the labels \overline{v} and \overline{F} in B sit close to the arrow heads at the right edge of their panels; no clipping, but a little tighter than the 12 px margin.
-- [Minor] fy4-k6 graph (fig-6): the "+" and "-" area marks are small relative to the 24 px label standard; they read, but could be larger.
+- [Minor] koe, k4 a first criterion at 390 px: the opening bracket ends a line and its formula starts the next. Reword as "eli ½mv² − μmgs = 0" without brackets.
+- [Minor] solutions.md, k2 "Hyväksytään myös" at 390 px: the range "0–8 s" breaks before the dash. Keep the range in one LaTeX span.
+- [Minor] koe, k7 b first criterion: the hint "Δt = 9,0 ms." only repeats the value already in the criterion. Drop the hint.
+- [Minor] koe, Sijoitus rows at 390 px: stacked unit fractions are small inside nested fractions. Write the unit once on the result row.
 
 ## Checked
-- Opened at readable size: fig-1 (v-t graphs A-D), fig-2 (force diagrams A-D), fig-3 (F-t impulse triangle, axes with units, ticks), fig-4 (k2 v-t graph: points distinct from the fitted line, shaded area, dashed read-off lines), fig-5 (k3 force diagram: force red, v blue, a orange, v and a drawn apart as non-forces), fig-6 (k6 force-plate graph: points, curve, weight line G, signed areas), fig-7 (a-t graph).
-- top-390 (opening, draft banner, intro with g in LaTeX), and contact-3 (#25-#36: osa 2 tasks k3-k5 with open Mallivastaus blocks, Sijoitus chains broken into aligned rows, Järkevyys blocks).
-- No red KaTeX, clipping or horizontal overflow seen in the captures; packet layout and a11y results are clean.
-- Not all 176 captures were opened: only contact-3 of the 15 contact sheets, plus the figures and opening.
-- Delta 88.4b (fi): fy4-k6 b model answer 0,33 s -> 0,34 s checked against git diff: only that number changed, LaTeX unit intact, no other mention or rubric/figure contradicts it; practice.py check FY4/koe OK.
-- Hash: c8437a8e3387cbf1.
+- Full: own 390 px captures of the whole preview page (35 tiles, all boxes open), k1–k7 with criteria and model answers.
+- Figures: k1 a graphs, k1 e free-body options, k1 h F–t, k2 v–t, k3 free-body diagram, k6 F–t, k7 a–t: legible, nothing clipped.
+- Recent text changes (k2 accepted route, k4 c wording, k4 d prompt, k7 b value) render correctly. No KaTeX errors, page width 390 px. 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+
+## Note
+1280 px checked 2026-12-23 (changed spots of koe tasks.json and solutions.md since 74fb528ca8^, preview build, details opened): render correctly, nothing clipped or overflowing, no KaTeX errors. No finding.

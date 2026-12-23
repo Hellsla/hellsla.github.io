@@ -34,7 +34,7 @@ a 0
 **Annettu:** luistelijan voima laitaan $F_{\text{LK}} = 90\,\text{N}$ laitaa kohti
 **Kysytty:** laidan voima luistelijaan $F_{\text{KL}}$ yksikössä $\text{N}$
 **Periaate:** Newtonin kolmas laki: luistelija ja laita vuorovaikuttavat, joten laita vaikuttaa luistelijaan yhtä suurella mutta vastakkaissuuntaisella voimalla. Laki pätee riippumatta siitä, liikkuuko kumpikaan.
-**Voimakuvio:** Valitaan kappaleeksi luistelija, joka piirretään suorakulmiona; positiivinen suunta on laidasta poispäin. Luistelijaan vaikuttavat paino alas, jään tukivoima ylös ja laidan voima $\overline{F}_{\text{KL}}$ luistelijasta poispäin, päättyen luistelijan kylkeen. Hänen oma voimansa laitaan $\overline{F}_{\text{LK}}$ vaikuttaa laitaan, joten se ei kuulu hänen kuvioonsa vaan on kysytyn voiman vastavoima.
+**Voimakuvio:** Valitaan kappaleeksi luistelija, joka piirretään suorakulmiona; positiivinen suunta on laidasta poispäin. Luistelijaan vaikuttavat paino alas, jään tukivoima ylös ja laidan voima $\overline{F}_{\text{KL}}$ laidasta poispäin, päättyen luistelijan kylkeen. Hänen oma voimansa laitaan $\overline{F}_{\text{LK}}$ vaikuttaa laitaan, joten se ei kuulu hänen kuvioonsa vaan on kysytyn voiman vastavoima.
 ```voimakuvio
 pinta 0
 G 590
@@ -45,7 +45,7 @@ a oikea
 **Kaava:** $\overline{F}_{\text{KL}} = -\overline{F}_{\text{LK}}$, joten suuruuksina $F_{\text{KL}} = F_{\text{LK}}$
 **Muunnokset:** Voima on newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F_{\text{KL}} = F_{\text{LK}} = 90\,\text{N}$
-**Vastaus:** $90\,\text{N}$ luistelijasta poispäin laidasta, kaksi merkitsevää numeroa kuten voimassa $90\,\text{N}$.
+**Vastaus:** $90\,\text{N}$ laidasta poispäin, kaksi merkitsevää numeroa kuten voimassa $90\,\text{N}$.
 **Järkevyys:** Luistelija lähtee liukumaan poispäin laidasta, joten häneen on vaikuttanut voima laidasta poispäin. Sen aiheuttaja on laita. Laita ei liiku, koska se on kiinni jäässä ja kaukalon rakenteissa, jotka vaikuttavat siihen omilla voimillaan.
 
 ## fy4-3-L1-04
@@ -296,7 +296,7 @@ $F_\text{t} = 450\,\text{N} + 30\,\text{N} = 480\,\text{N}$.
 **Muunnokset:** Voimat ovat newtoneina ja nopeus yksikössä $\text{m/s}$, joten muunnoksia ei tarvita.
 **Sijoitus:** Lukemien summa $F_1 + F_2 + F_3$ on $10{,}2\,\text{N}$, joten
 $F_\text{k} = \dfrac{10{,}2\,\text{N}}{3} = 3{,}40\,\text{N}$.
-**Vastaus:** b) $3{,}4\,\text{N}$, kaksi merkitsevää numeroa kuten anturin lukemissa. a) Kokonaisvoima on nolla siitä alkaen, kun nopeus on vakio, eli neljännestä sekunnista. c) Alussa nopeus kasvaa, joten kokonaisvoima ei ole nolla: köysi vetää kärryä eteenpäin enemmän kuin kitka vastustaa, ja alussa köysi vetää kärryä $5{,}1\,\text{N}$:n voimalla. Kolmannen lain mukaan kärry vetää köyttä samalla $5{,}1\,\text{N}$:n voimalla taaksepäin, vaikka kärry kiihtyy. Köysi puolestaan vetää oppilaan kättä taaksepäin, ja käsi vetää köyttä yhtä suurella voimalla eteenpäin.
+**Vastaus:** b) $3{,}4\,\text{N}$, kaksi merkitsevää numeroa kuten anturin lukemissa. a) Kokonaisvoima on nolla siitä alkaen, kun nopeus on vakio, eli hetkestä $t = 4{,}0\,\text{s}$ alkaen. c) Alussa nopeus kasvaa, joten kokonaisvoima ei ole nolla: köysi vetää kärryä eteenpäin enemmän kuin kitka vastustaa, ja alussa köysi vetää kärryä $5{,}1\,\text{N}$:n voimalla. Kolmannen lain mukaan kärry vetää köyttä samalla $5{,}1\,\text{N}$:n voimalla taaksepäin, vaikka kärry kiihtyy. Köysi puolestaan vetää oppilaan kättä taaksepäin, ja käsi vetää köyttä yhtä suurella voimalla eteenpäin.
 **Järkevyys:** Voima pienenee $5{,}1\,\text{N}$:sta kohti $3{,}4\,\text{N}$:a samalla, kun kiihtyminen loppuu. Kitka $3{,}4\,\text{N}$ on pienempi kuin alun voima, joten kärry on kiihtynyt, ja yhtä suuri kuin tasaisen vauhdin voima, joten nopeus ei enää muutu.
 
 ## fy4-3-L2-08
@@ -317,7 +317,7 @@ Tarkistus: jos henkilöauton voima olisi pienempi, vuorovaikutuksella olisi kaks
 **Muunnokset:** Lukemat ovat valmiiksi newtoneina, joten muunnoksia ei tarvita.
 **Sijoitus:** $F_{AB} = |{+4{,}0\,\text{N}}| = 4{,}0\,\text{N}$
 **Vastaus:** $4{,}0\,\text{N}$ oikealle, kaksi merkitsevää numeroa kuten kuvaajasta luetuissa arvoissa.
-**Järkevyys:** Molemmat anturit antavat saman suuruuden, vaikka kärryjen massat ovat erilaiset: kolmas laki ei riipu massoista. Myös voiman suunnat ovat vastakkaiset (anturin A lukema negatiivinen, B:n positiivinen), kuten kolmannen lain pari vaatii.
+**Järkevyys:** Molemmat anturit antavat saman suuruuden, kuten kolmas laki vaatii. Tulos ei riipu kärryjen massoista. Myös voiman suunnat ovat vastakkaiset (anturin A lukema negatiivinen, B:n positiivinen), kuten kolmannen lain pari vaatii.
 
 ## fy4-3-L2-09
 **Annettu:** kuvaajasta molempien anturien lukema on nolla hetkeen $t_1 = 0{,}05\,\text{s}$ asti ja palaa nollaan hetkellä $t_2 = 0{,}15\,\text{s}$

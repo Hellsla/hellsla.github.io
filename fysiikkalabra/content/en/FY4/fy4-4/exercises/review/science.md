@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b95e42bc25253cb1
+CONTENT-HASH: a230fb5950eedede
 
 ## Blocking
 
 ## Polish
-- exercises.json:346 (fy4-4-L2-10, reason $F = mg$) — "about 26 times": 3.92·10^6 : 1.48·10^5 = 26.5 — "over 25" or "about 27" is more exact.
+- (carried) exercises.json:354 (L2-10, reason F = mg): the weight is said to be about 26 times the force, but the ratio is 26.5 (3.924·10⁶ / 1.481·10⁵). — Write 27.
+- (carried) exercises.json, L2-10 text: the rule stands only in the solution, while the fi-easy task states it. — Add it to the task.
 
 ## Checked
-- Delta since the version last passed: fy4-4-L2-10 was added (task, options, reasons, solution, answers.py lines), with the changed Principle. All of it was reviewed; the rest was not.
-- Recomputed: 4.0·10^5 kg · 22.2 m/s / 60 s = 1.48·10^5 N, 1.5 < 3 → 10^5 N = key and answers.py; 50…70 s gives 1.27…1.78·10^5 N, still 10^5.
-- Wrong options under the rule: 148 N → 10^2, 1.48·10^4 N → 10^4, 5.33·10^5 N (5.3 > 3) → 10^6; exactly one is correct.
-- The over-3 rule in the Principle agrees with "the factor 1.5 is below 3" in the closer calculation and in the correct option's feedback.
-- Reasons: mv = 8.9·10^6 kg·m/s is not a force; mg = 3.9·10^6 N is vertical and cancelled by the normal force; exactly one reason is correct.
-- Net force = traction minus resistances, equal to the weight of about 15 t (15.1 t): right. The task states uniform horizontal acceleration from rest.
-- answers.py runs. The hash was the same at the start and the end.
+- Delta only: the Principle of L2-10 in solutions.md.
+- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
+- L2-10 recomputed: 1.48·10⁵ N → 10⁵ N; at 50 and 70 s the same. Wrong options 148, 1.48·10⁴ and 5.33·10⁵ N go to 10², 10⁴ and 10⁶ by the same rule.
+- No answer, unit or tolerance changed; one right option remains.
+- Captures opened: none (a text change).
+- Hash the same at the start and the end.

@@ -902,6 +902,15 @@ def data_table(d):
     return f'<table class="exp-table ex-data">{cap}<thead><tr>{head}</tr></thead><tbody>{body}</tbody></table>'
 
 
+def exercise_reason(e):
+    """The second stage of a two-stage task (teacher 2026-11-05): the reason for the answer, chosen from options; after
+    a multiple choice or after a number ("reasons" with its optional "reason_prompt")."""
+    if not e.get("reasons"): return ""
+    md = lambda t: nbsp_units(render_md(t))
+    return inquiry.choice_html({"prompt": e.get("reason_prompt") or T("lesson.choose_reason"), "choices": e["reasons"]},
+                               md, e["id"].rsplit("-L", 1)[0], e["id"] + "-why")
+
+
 def exercise_choice(e):
     """A conceptual multiple-choice exercise ("choices", teacher 2026-11-04): the same component as an inquiry choice
     (inquiry.choice_html, inquiry.js: feedback for the chosen option, one change, then the correct one), in an
@@ -914,9 +923,7 @@ def exercise_choice(e):
         return inquiry.order_html({"prompt": e.get("prompt") or T("lesson.choose_order"), "order": e["order"]}, md, lid, e["id"])
     layout = "figures" if any(c.get("figure") for c in e["choices"]) else "list"   # options drawn as graphs or force diagrams
     html = inquiry.choice_html({"prompt": e.get("prompt") or T("lesson.choose"), "choices": e["choices"], "layout": layout}, md, lid, e["id"])
-    if e.get("reasons"):                                       # two-stage: the answer, then the reason for it (teacher 2026-11-05)
-        html += inquiry.choice_html({"prompt": e.get("reason_prompt") or T("lesson.choose_reason"), "choices": e["reasons"]}, md, lid, e["id"] + "-why")
-    return html
+    return html + exercise_reason(e)
 
 
 
@@ -961,7 +968,8 @@ def exercise_html(e, solution_html, read=None, core=False, num=None, level=None)
     fig = figcat.figure_html(e["figure"], T.lang, read) if e.get("figure") else ""   # a figure by its id (scripts/figcat.py)
     if e.get("data") and fig: fig = f'<div class="data-fig">{data_table(e["data"])}{fig}</div>'   # a small table and a figure in a row: side by side where both fit, stacked on a phone (work queue 22, teacher 2026-11-19)
     else: fig = (data_table(e["data"]) if e.get("data") else "") + fig
-    fig = fig + (exercise_choice(e) if e.get("choices") or e.get("statements") or e.get("order") else "")
+    if e.get("choices") or e.get("statements") or e.get("order"): fig += exercise_choice(e)
+    else: check += exercise_reason(e)   # the answer first, then its reason
     # an exercise's own hints (teacher 2026-11-12, e.g. a MAFY table task: the table's name): closed boxes under the
     # task, opened by a tap, a click or the keyboard, never by hovering (a phone has no pointer to hover with)
     hints = e.get("hints") or []

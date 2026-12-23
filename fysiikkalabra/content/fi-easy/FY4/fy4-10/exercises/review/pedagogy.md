@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: de64c6015046f816
+CONTENT-HASH: b788ae7373d7ce91
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-1. solutions.md ice-hockey Kaava — "; Kappaleiden liike-energian pieneneminen ..." has a capital letter after a semicolon (still open from earlier rounds); use a full stop.
-2. Same Kaava — "joten ... joten ... joten" chain; vary with "eli" or a full stop.
+- exercises.json fy4-10-L3-06, mistake 0.018 — the value is the correct energy after the collision, but the feedback opens with 'check the speed after the collision'; replace the first sentence with: 'Tämä on liike-energia törmäyksen jälkeen.'
 
 ## Checked
-- Only the last formula changed: "joten $\Delta E$ on sama kuin $\tfrac12 m_1 v_1^2 - \tfrac12 (m_1+m_2)v'^2$" replaces the equals-chain; mathematically identical, and it follows the pieneneminen definition on the same line.
-- Sijoitus unchanged and consistent: v' = 3,1875 m/s, ΔE = 717 J.
-- No number, symbol, answer or id changed; hash unchanged at end.
-- Captures: none opened (text-only delta).
+- Delta review: L2-05 classification now reads elastic / inelastic / perfectly inelastic, consistent with the glossary and with the solution's 'inelastic but not perfectly inelastic' for run 3.
+- L3-06 new mistake values recomputed: 0.054 (energy before), 0.018 (energy after), 0.048 (mass of B omitted), 0.024 (speed difference); none equals the accepted 0.036 J.
+- No answer disclosed by any mistake feedback.

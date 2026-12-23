@@ -5,7 +5,7 @@
 **Kaava:** $E_\text{k} = \tfrac{1}{2}\,mv^2$. Kaava on jo ratkaistu kysytyn suureen suhteen.
 **Muunnokset:** Massa ja nopeus ovat SI-yksiköissä, joten tulos tulee jouleina. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** $E_\text{k} = \tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (20{,}0\,\text{m/s})^2 = 600\,\text{kg} \cdot 400\,\text{m}^2/\text{s}^2 = 240\,000\,\text{J} = 240\,\text{kJ}$
-**Vastaus:** $240\,\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $1200\,\text{kg}$.
+**Vastaus:** $240\,\text{kJ}$, kolme merkitsevää numeroa kuten nopeudessa $20{,}0\,\text{m/s}$.
 **Järkevyys:** Pyöristetyillä luvuilla $\tfrac{1}{2} \cdot 1000\,\text{kg} \cdot 400\,\text{m}^2/\text{s}^2 = 200\,\text{kJ}$, joten suuruusluokka on oikea. Nopeus $20\,\text{m/s} = 72\,\text{km/h}$ on tavallinen maantienopeus, ja auton liike-energia on silloin satoja kilojouleja.
 
 ## fy4-7-L1-02
@@ -93,10 +93,10 @@
 **Kysytty:** henkilöauton nopeus $v_1$ yksikössä $\text{km/h}$, kun liike-energiat ovat yhtä suuret
 **Periaate:** Liike-energia on verrannollinen massaan ja nopeuden neliöön. Kevyemmän auton on ajettava nopeammin, mutta koska nopeus on toisessa potenssissa, kymmenkertainen massa korvautuu vain $\sqrt{10}$-kertaisella nopeudella.
 **Kaava:** $\tfrac{1}{2}\,m_1 v_1^2 = \tfrac{1}{2}\,m_2 v_2^2$, joten $v_1^2 = \dfrac{m_2}{m_1}\,v_2^2$ ja $v_1 = v_2\sqrt{\dfrac{m_2}{m_1}}$
-**Muunnokset:** Kaavassa on vain massojen suhde ja nopeus kerrotaan sillä, joten tonneja ei tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$: yksiköt säilyvät.
+**Muunnokset:** Kaavassa on vain massojen suhde ja nopeus kerrotaan sen neliöjuurella, joten tonneja ei tarvitse muuttaa kilogrammoiksi eikä nopeutta yksikköön $\text{m/s}$: yksiköt säilyvät.
 **Sijoitus:** $v_1 = 40{,}0\,\text{km/h} \cdot \sqrt{\dfrac{12{,}0\,\text{t}}{1{,}20\,\text{t}}} = 40{,}0\,\text{km/h} \cdot \sqrt{10{,}0} \approx 126{,}5\,\text{km/h}$
 **Vastaus:** $126\,\text{km/h}$, kolme merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Tarkistus jouleina: $40{,}0\,\text{km/h} = 11{,}11\,\text{m/s}$ ja $126{,}5\,\text{km/h} = 35{,}14\,\text{m/s}$, joten $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11{,}11\,\text{m/s})^2 \approx 741\,\text{kJ}$ ja $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35{,}14\,\text{m/s})^2 \approx 741\,\text{kJ}$. Kaupunkivauhtinen kuorma-auto kantaa siis yhtä paljon liike-energiaa kuin moottoritienopeutta reilusti ylittävä henkilöauto.
+**Järkevyys:** Tarkistus jouleina: $40{,}0\,\text{km/h} = 11{,}11\,\text{m/s}$ ja $126{,}5\,\text{km/h} = 35{,}14\,\text{m/s}$, joten $\tfrac{1}{2} \cdot 12\,000\,\text{kg} \cdot (11{,}11\,\text{m/s})^2 \approx 741\,\text{kJ}$ ja $\tfrac{1}{2} \cdot 1200\,\text{kg} \cdot (35{,}14\,\text{m/s})^2 \approx 741\,\text{kJ}$. Kaupunkivauhtinen kuorma-auto kantaa siis yhtä paljon liike-energiaa kuin moottoritienopeutta hieman ylittävä henkilöauto.
 
 ## fy4-7-L3-02
 **Annettu:** massa $m = 0{,}500\,\text{kg}$, langan pituus $L = 1{,}20\,\text{m}$, langan kulma pystysuoraan nähden $\alpha = 40^\circ$, $g = 9{,}81\,\text{m/s}^2$; nollataso on punnuksen alin kohta
@@ -238,11 +238,11 @@ Kohta c):
 Kohta d): nollataso on $1{,}00\,\text{m}$ lattian yläpuolella, joten korkeudet ovat $h' = h - 1{,}00\,\text{m}$:
 ```latex
 \begin{aligned}
-E_0' &= 0{,}569\,\text{N} \cdot 0{,}50\,\text{m} \\
-&= 0{,}285\,\text{J} \\
-E_4' &= 0{,}569\,\text{N} \cdot (-0{,}58\,\text{m}) \\
+E_0' &= 0{,}56898\,\text{N} \cdot 0{,}50\,\text{m} \\
+&= 0{,}284\,\text{J} \\
+E_4' &= 0{,}56898\,\text{N} \cdot (-0{,}58\,\text{m}) \\
 &= -0{,}330\,\text{J} \\
-E_4' - E_0' &= -0{,}615\,\text{J}
+E_4' - E_0' &= -0{,}614\,\text{J}
 \end{aligned}
 ```
 Muutos on sama kuin lattian nollatasolla, koska $m g\,(h_4' - h_0') = m g\,(h_4 - h_0)$: nollatason korkeus supistuu pois erotuksesta. Mekaanisen energian arvo riippuu nollatasosta, mutta sen muutos ei.
@@ -355,7 +355,7 @@ $$\begin{aligned} v_1 &= 80 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 22{,}22\
 $$\begin{aligned} v_2 &= 92 \cdot 1000\,\text{m} : 3600\,\text{s} \\ &= 25{,}55\ldots\,\text{m/s} \end{aligned}$$
 **Sijoitus:** Kohta a): $80\,\text{km/h}$:n teillä enintään rajoituksen mukaista nopeutta ajaa $100\,\% - 62{,}0\,\% = 38{,}0\,\%$ ajoneuvoista. Enintään $10\,\text{km/h}$ ylinopeutta ajaa $62{,}0\,\% - 13{,}8\,\% = 48{,}2\,\%$ ja yli $10\,\text{km/h}$ ylinopeutta $13{,}8\,\%$ eli noin joka seitsemäs. Suurin ryhmä, lähes puolet ajoneuvoista, ajaa siis enintään $10\,\text{km/h}$ yli rajoituksen.
 
-Yli puolet ajoneuvoista ylittää rajoituksen, ja siksi keskinopeus $82{,}3\,\text{km/h}$ on rajoitusta suurempi.
+Yli puolet ajoneuvoista ylittää rajoituksen, ja myös keskinopeus $82{,}3\,\text{km/h}$ on rajoitusta suurempi.
 $100\,\text{km/h}$:n teillä vastaavat osuudet ovat $100\,\% - 39{,}8\,\% = 60{,}2\,\%$, $39{,}8\,\% - 8{,}1\,\% = 31{,}7\,\%$ ja $8{,}1\,\%$. Keskinopeus $96{,}3\,\text{km/h}$ on rajoitusta pienempi, joten jakauma on rajoitukseen verrattuna alempana. Taulukossa on vain keskiarvo ja kaksi osuutta, joten jakauman tarkkaa muotoa näiden rajojen välillä siitä ei voi lukea.
 Kohta b):
 $$\begin{aligned} E_\text{k,1} &= \tfrac{1}{2} \cdot 1500\,\text{kg} \cdot (22{,}22\ldots\,\text{m/s})^2 \\ &\approx 370\,370\,\text{J} \\ &\approx 0{,}37\,\text{MJ} \end{aligned}$$
