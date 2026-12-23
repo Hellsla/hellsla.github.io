@@ -287,7 +287,8 @@
     },
     {
      "math": "R = \\frac{U - U_\\text{D}}{I} = \\frac{9{,}0\\,\\text{V} - 2{,}2\\,\\text{V}}{0{,}010\\,\\text{A}} = {n:ex-R:2}\\,\\Omega",
-     "main": true
+     "main": true,
+     "f": "a"
     },
     {
      "h": "b) Teho on jännite kertaa virta"
@@ -389,7 +390,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Valo pysyy samana. Vastus: **A** pieni, **B** keskikokoinen, **C** suuri. Oranssin suorakulmion pinta-ala on teho $P = UI$.",
+     "p": "Valo pysyy samana. Vastus: **A** pieni, **B** keskikokoinen, **C** suuri. Teho on $P = UI$.",
      "f": false
     },
     {
@@ -408,7 +409,8 @@
      "f": false
     },
     {
-     "p": "**B:** keskikokoisella vastuksella jännite ja virta ovat kumpikin melko suuria."
+     "p": "**B:** oranssin suorakulmion pinta-ala on teho. Keskikokoisella vastuksella jännite ja virta ovat kumpikin melko suuria.",
+     "f": "a"
     }
    ],
    "notes": "Oikosulussa ja tyhjäkäynnissä teho on nolla."

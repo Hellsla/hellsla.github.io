@@ -153,7 +153,7 @@ def ammeter_across():
     def flow():
         page.current_arrow(f, 160, 130, 0, -1, None, big=True)
         page.current_arrow(f, 340, 140, 0, 1, None, big=True)
-        page.current_arrow(f, x0, 252, 0, -1, r"\text{suuri }I", big=True)
+        page.current_arrow(f, x0, 252, 0, -1, r"\text{suurempi }I", big=True)
     step(f, "v", flow)
     return crop(f.svg(), 36, 14, 428, 366)
 

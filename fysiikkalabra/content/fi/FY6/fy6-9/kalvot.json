@@ -77,10 +77,10 @@
   {"type": "tilanne", "id": "potentiaali", "title": "Potentiaali latauspiirin silmukassa", "cols": "c64",
    "left": [{"fig": "kalvo/potential", "crop": "28 0 572 340", "f": false}],
    "right": [
-     {"p": "Laturissa potentiaali **nousee** $4{,}5\\,\\text{V}$.", "f": false},
+     {"p": "Kohta $A$ on laturin miinusnapa. Laturissa potentiaali **nousee** $4{,}5\\,\\text{V}$.", "f": false},
      {"p": "Vastuksessa $R$ ja sisäisessä resistanssissa se **laskee**."},
-     {"p": "Akussa se laskee vielä $E$:n verran."},
-     {"p": "Akun plusnavassa $3{,}62\\,\\text{V}$ on napajännite."}
+     {"p": "Akussa se laskee kohdan $C$ jälkeen vielä $E$:n verran."},
+     {"p": "Akun plusnavassa (kohta $B$) $3{,}62\\,\\text{V}$ on napajännite."}
    ],
    "notes": "$R = 0{,}40\\,\\Omega$, $R_\\text{s} = 0{,}10\\,\\Omega$, $E = 3{,}40\\,\\text{V}$, $I = 2{,}2\\,\\text{A}$. Nousu $4{,}5\\,\\text{V} = 0{,}88 + 0{,}22 + 3{,}40\\,\\text{V}$."},
 
@@ -146,12 +146,13 @@
    "left": [
      {"p": "Tyhjä kenno ladataan täyteen laturilla $4{,}4\\,\\text{V}$, $4{,}6\\,\\text{V}$ tai $5{,}0\\,\\text{V}$.", "f": false},
      {"p": "Mallin kenno: $2{,}0\\,\\text{Ah}$, $R + R_\\text{s} = 0{,}50\\,\\Omega$.", "f": false},
+     {"p": "Miten latausaika ja sisäenergiaksi muuttuva osuus muuttuvat, kun jännite kasvaa?", "f": false},
      {"p": "Suurempi jännite: suurempi virta ja nopeampi lataus.", "f": "a"},
      {"p": "Latausaika: ${n:koe3-U4.4-tfull:2}\\,\\text{h}$, ${n:koe3-U4.6-tfull:2}\\,\\text{h}$ ja ${n:koe3-U5.0-tfull:2}\\,\\text{h}$", "f": "a"},
      {"p": "Hyötysuhde: ${n:koe3-U4.4-eta:2}\\,\\%$, ${n:koe3-U4.6-eta:2}\\,\\%$ ja ${n:koe3-U5.0-eta:2}\\,\\%$", "f": "b"},
      {"answer": "Suurempi osa energiasta muuttuu sisäenergiaksi.", "f": "b"}
    ],
-   "right": [{"fig": "kalvo/fast", "f": false}],
+   "right": [{"fig": "kalvo/fast", "f": "b"}],
    "notes": "Kysy ensin, mitä suurempi laturin jännite tekee virralle. Luvut ovat mallin laskemia, eivät mittauksia."}
  ]
 }

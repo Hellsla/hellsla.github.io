@@ -183,11 +183,11 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Lähde $6{,}0\\,\\text{V}$, $R_\\text{s} = 0{,}50\\,\\Omega$. Navat yhdistetään johtimella, jonka resistanssi on lähes nolla.",
+     "p": "Lähde $6{,}0\\,\\text{V}$, $R_\\text{s} = 0{,}50\\,\\Omega$. Navat yhdistetään johtimella, jonka resistanssi on lähes nolla. Kuinka suuri virta kulkee?",
      "f": false
     },
     {
-     "answer": "$I_\\text{k} = {n:osa:2}\\,\\text{A}$",
+     "answer": "$I_\\text{k} = \\dfrac{E}{R_\\text{s}} = \\dfrac{6{,}0\\,\\text{V}}{0{,}50\\,\\Omega} = {n:osa:2}\\,\\text{A}$",
      "f": "a"
     },
     {

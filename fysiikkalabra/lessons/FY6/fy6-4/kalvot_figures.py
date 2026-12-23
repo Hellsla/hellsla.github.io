@@ -199,7 +199,25 @@ def branches():
     return f.svg()
 
 
-FIGURES = {"mixed-steps": mixed_steps, "both": both, "branches": branches, "title": title, "series-q": series_q, "par-q": par_q, "broken-series": broken_series, "broken-parallel": broken_parallel,
+def graph():
+    """The page's graph with each curve's name appearing with the text about it."""
+    f = Fig("kal64-graph", 352, "Kuvaaja mittakaavassa: kokonaisresistanssi R ohmeina vastuksen R2 funktiona, kun toinen "
+            "vastus R1 on 100 ohmia. Sarjaankytkennän suora nousee 100 ohmista 300 ohmiin, kun R2 kasvaa nollasta 200 "
+            "ohmiin. Rinnankytkennän käyrä nousee nollasta noin 67 ohmiin ja pysyy aina 100 ohmin katkoviivan alapuolella; "
+            "kohdassa R2 = 100 ohmia se on 50 ohmia.")
+    ax = P.Axes(f, (96, 300), (480, 64), x=(0, 200), y=(0, 300), xticks=[50, 100, 150, 200], yticks=[50, 100, 150, 200, 250, 300],
+              xlabel=r"R_2\ (\Omega)", ylabel=r"R\ (\Omega)")
+    f.line(ax.X(0), ax.Y(100), ax.X(200), ax.Y(100), MUTED, 1.5, "6 5")
+    ax.line([(0, 100), (200, 300)], P.WATER, 3)
+    ax.curve(lambda r: 100 * r / (100 + r), 0, 200, P.HEAT, 3)
+    ax.point(100, 200, P.WATER); ax.point(100, 50, P.HEAT)
+    step(f, "a", lambda: f.tex(ax.X(160), ax.Y(292), r"\text{sarjaan}", "end", P.WATER))
+    step(f, "b", lambda: f.tex(ax.X(200) + 10, ax.Y(200 / 3), r"\text{rinnan}", "start", P.HEAT))
+    f.tex(ax.X(170), ax.Y(100), r"R_1", "middle", MUTED, bg=True)
+    return f.svg()
+
+
+FIGURES = {"graph": graph, "mixed-steps": mixed_steps, "both": both, "branches": branches, "title": title, "series-q": series_q, "par-q": par_q, "broken-series": broken_series, "broken-parallel": broken_parallel,
            "replace": replace, "low-high": low_high, "two-series": two_series, "example": example, "example-i": example_i}
 
 

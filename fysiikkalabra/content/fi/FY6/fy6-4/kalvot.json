@@ -7,8 +7,8 @@
    "eyebrow": "FY6 · luku 4",
    "fig": "kalvo/title",
    "keys": [
-    "**Sarjaankytkentä**: sama virta $I$",
-    "**Rinnankytkentä**: sama jännite $U$",
+    "**Sarjaankytkentä**",
+    "**Rinnankytkentä**",
     "**Kokonaisresistanssi** $R$"
    ],
    "notes": "Paljasta virrat yksi kerrallaan. Kysy, mitkä vastukset ovat samalla reitillä ja mitkä eri haaroissa."
@@ -313,7 +313,7 @@
    ],
    "right": [
     {
-     "fig": "fy6-4/graph",
+     "fig": "kalvo/graph",
      "f": false,
      "crop": "20 0 580 352"
     }

@@ -125,12 +125,15 @@ def _ex(fid, r_label, extra):
     page.head(f, 210, top, "r")
     f.tex(210, bot + 34, r"I = 10\,\text{mA}", "middle", CUR, 34, 220)
     page.head(f, 250, bot, "l")
-    if extra: f.tex(280, top + 44, extra, "middle", INK, 34, 200)
+    def answer():   # covers "R = ?" and adds the voltage, on the step of a)
+        f.tex(280, top - 40, r"R = 680\,\Omega", "middle", INK, 34, 230, True)
+        f.tex(280, top + 44, r"6{,}8\,\text{V}", "middle", INK, 34, 200)
+    if extra: step(f, "a", answer)
     return crop(f.svg(), 30, 24, 530, 366)
 
 
 def ex_q(): return _ex("kal-exq", r"R = \,?", None)
-def ex_s(): return _ex("kal-exs", r"R = 680\,\Omega", r"6{,}8\,\text{V}")
+def ex_s(): return _ex("kal-exs", r"R = \,?", True)
 
 
 def _load(fid, R):
@@ -142,7 +145,7 @@ def _load(fid, R):
         if page.i_pv(1000, m) / 1000 > m / R: lo = m
         else: hi = m
     u = (lo + hi) / 2; i = u / R * 1000
-    ax.area([(0, 0), (0, i), (u, i), (u, 0)], HEAT_LIGHT, 0.75)
+    step(f, "a", lambda: ax.area([(0, 0), (0, i), (u, i), (u, 0)], HEAT_LIGHT, 0.75))   # the power: with the answer
     ax.curve(lambda v: page.i_pv(1000, v), 0, page.u_open(1000), WATER, 6, steps=200)
     ax.point(u, i, INK, 11)
     return crop(f.svg(), 30, 0, 540, 370)

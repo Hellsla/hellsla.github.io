@@ -1,8 +1,9 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). The plates, charges and field lines
 are drawn with the functions of the page's figures.py, so the colours and symbols are the same."""
+import math
 import pathlib
 import importlib.util
-from figlib import Fig, INK, MUTED, WHITE, ALUMINIUM, METAL_EDGE, n
+from figlib import Fig, INK, MUTED, WHITE, RULE, ALUMINIUM, METAL_EDGE, n
 
 _spec = importlib.util.spec_from_file_location("fy611_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 P = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(P)
@@ -80,9 +81,61 @@ def double():
         x = ox + 122
         P.charge(f, x, 130, 1, 18)
         f.tex(x - 24, 130, "q" if k == 1 else "2q", "end", INK, 36, 48, True)
+        if k == 2: f.add('<g class="f" data-f="a">')   # the answer: it appears with the slide's text
         f.arrow(x, 146, x, 146 + 60 * k, FORCE, 8, 24)
         f.tex(x + 14, 150 + 30 * k, r"\overline{F}" if k == 1 else r"2\overline{F}", "start", FORCE, 40, 56, True)
+        if k == 2: f.add('</g>')
     return cut(f.svg(), 10, 30, 580, 320)
+
+
+def lines():
+    """The page's field lines with the pair drawn mirror-symmetric: as many lines end on -Q as start from +Q."""
+    f = Fig("kal611-lines", 340, "Kaksi kenttäviivakuvaa vierekkäin, kaavakuva. Vasemmalla positiivinen pistevaraus, josta "
+            "lähtee tasaisesti joka suuntaan kaksitoista vihreää suoraa kenttäviivaa nuolet ulospäin. Oikealla positiivinen ja "
+            "yhtä suuri negatiivinen varaus vierekkäin. Positiivisesta varauksesta lähtee kaksitoista kenttäviivaa ja "
+            "negatiiviseen päättyy kaksitoista; kuva on peilisymmetrinen. Viivat eivät leikkaa toisiaan.")
+    f.line(240, 20, 240, 320, RULE, 2, "6 6")
+    cx, cy = 125, 165
+    for k in range(12):
+        a = k * math.pi / 6 + math.pi / 12
+        c, s = math.cos(a), math.sin(a)
+        pts = [(cx + c * 32, cy + s * 32), (cx + c * 75, cy + s * 75), (cx + c * 108, cy + s * 108)]
+        P.polyline(f, pts, FIELD, 2)
+        P.head_on(f, pts, FIELD)
+    P.big_charge(f, cx, cy, 1, 22)
+    f.tex(cx, 316, r"+Q", "middle", w=60)
+    mid, half = 420, 65
+    qa, qb = (mid - half, 165), (mid + half, 165)
+
+    def E(x, y):
+        ex = ey = 0.0
+        for (qx, qy), qq in ((qa, 1), (qb, -1)):
+            dx, dy = x - qx, y - qy; r3 = (dx * dx + dy * dy) ** 1.5
+            ex += qq * dx / r3; ey += qq * dy / r3
+        return ex, ey
+
+    def draw(pts):
+        P.polyline(f, pts, FIELD, 2)
+        if len(pts) > 6: P.head_on(f, pts, FIELD)
+    for k in range(12):   # traced from +Q to the middle or the edge; the other half is its mirror image
+        a = k * math.pi / 6 + math.pi / 12
+        x, y = qa[0] + 24 * math.cos(a), qa[1] + 24 * math.sin(a)
+        pts, joins = [(x, y)], False
+        for _ in range(900):
+            ex, ey = E(x, y); e = math.hypot(ex, ey)
+            x, y = x + ex / e * 1.5, y + ey / e * 1.5
+            if x >= mid:
+                joins = True; pts.append((mid, y)); break
+            if not (mid - 170 < x and 36 < y < 294): break
+            pts.append((x, y))
+        pts = pts[::4] + ([pts[-1]] if (len(pts) - 1) % 4 else [])
+        mirror = [(2 * mid - px, py) for px, py in reversed(pts)]
+        if joins: draw(pts + mirror[1:])
+        else: draw(pts); draw(mirror)
+    P.big_charge(f, *qa, 1, 22)
+    P.big_charge(f, *qb, -1, 22)
+    f.tex(mid, 316, r"+Q \text{ ja } -Q", "middle", w=170)
+    return cut(f.svg(), 10, 0, 590, 340)
 
 
 def gap():
@@ -179,6 +232,6 @@ def drop_fbd():
     return cut(f.svg(), 190, 35, 340, 345)
 
 
-FIGURES = {"title": title, "double": double, "gap": gap, "two-gaps": two_gaps, "electron-start": electron_start,
+FIGURES = {"lines": lines, "title": title, "double": double, "gap": gap, "two-gaps": two_gaps, "electron-start": electron_start,
            "purifier": purifier, "drop": drop, "drop-fbd": drop_fbd,
            "testivaraus": testivaraus, "plates": plates, "work": work, "electron": electron}

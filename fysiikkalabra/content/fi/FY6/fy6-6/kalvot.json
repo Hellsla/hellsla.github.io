@@ -361,23 +361,24 @@
    "type": "tilanne",
    "id": "tasaantuu",
    "title": "Lämpeneminen tasaantuu",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
-    {
-     "fig": "fy6-6/lampo",
-     "crop": "0 0 560 326",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "p": "Mitä lämpimämpi vastus on ympäristöönsä verrattuna, sitä enemmän lämpöä siitä siirtyy ympäristöön sekunnissa."
     },
     {
-     "p": "Lämpötila tasaantuu, kun lämpöä siirtyy ympäristöön yhtä nopeasti kuin sähköenergiaa tulee."
+     "p": "Lämpötila tasaantuu, kun lämpöä siirtyy ympäristöön yhtä nopeasti kuin sähköenergiaa tulee.",
+     "f": "a"
     },
     {
      "p": "Siksi vastukselle ilmoitetaan **suurin sallittu teho**, esimerkiksi $0{,}25\\,\\text{W}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/level",
+     "crop": "0 0 560 326",
+     "f": false
     }
    ],
    "notes": "Kysy ensin: miksi lämpötila ei nouse loputtomiin? Suuremmalla teholla tasaantumislämpötila nousisi niin korkeaksi, että vastus vaurioituisi."
