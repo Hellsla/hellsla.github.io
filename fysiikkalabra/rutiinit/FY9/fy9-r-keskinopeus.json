@@ -1,0 +1,350 @@
+{
+ "v": 1,
+ "id": "fy9-r-keskinopeus",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-liike"
+ ],
+ "taito": "keskinopeus",
+ "siemen": 20261401,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kv-ms",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "dx": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keskusta",
+     "alue": {
+      "dx": [
+       "250",
+       "900"
+      ],
+      "dt": [
+       "40.0",
+       "150"
+      ]
+     }
+    },
+    {
+     "id": "kampus",
+     "alue": {
+      "dx": [
+       "250",
+       "900"
+      ],
+      "dt": [
+       "40.0",
+       "150"
+      ]
+     }
+    },
+    {
+     "id": "esikaupunki",
+     "alue": {
+      "dx": [
+       "250",
+       "900"
+      ],
+      "dt": [
+       "40.0",
+       "150"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dx / dt",
+    "yksikko": "m/s",
+    "sn": [
+     "dx",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-ms-kaanteinen",
+     "kaava": "dt / dx"
+    },
+    {
+     "id": "kv-ms-kertolasku",
+     "kaava": "dx * dt"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 3",
+    "vastaus <= 9"
+   ],
+   "kuva": "pics/fy9/fy9-liike-hero.webp"
+  },
+  {
+   "id": "kv-kmh",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "dx": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "dt": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keskusta",
+     "alue": {
+      "dx": [
+       "250",
+       "900"
+      ],
+      "dt": [
+       "40.0",
+       "150"
+      ]
+     }
+    },
+    {
+     "id": "kampus",
+     "alue": {
+      "dx": [
+       "250",
+       "900"
+      ],
+      "dt": [
+       "40.0",
+       "150"
+      ]
+     }
+    },
+    {
+     "id": "esikaupunki",
+     "alue": {
+      "dx": [
+       "250",
+       "900"
+      ],
+      "dt": [
+       "40.0",
+       "150"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dx / dt",
+    "yksikko": "km/h",
+    "sn": [
+     "dx",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-kmh-ei-kmh",
+     "kaava": "dx / dt"
+    },
+    {
+     "id": "kv-kmh-jako36",
+     "kaava": "dx / dt / 3.6"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 10",
+    "vastaus <= 32"
+   ],
+   "kuva": "pics/fy9/fy9-liike-hero.webp"
+  },
+  {
+   "id": "kv-km-min",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "dx": {
+     "yksikko": "km",
+     "sn": 3
+    },
+    "dt": {
+     "yksikko": "min",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "juoksija",
+     "alue": {
+      "dx": [
+       "5.00",
+       "10.0"
+      ],
+      "dt": [
+       "30.0",
+       "50.0"
+      ]
+     }
+    },
+    {
+     "id": "pyoraily",
+     "alue": {
+      "dx": [
+       "8.00",
+       "15.0"
+      ],
+      "dt": [
+       "30.0",
+       "45.0"
+      ]
+     }
+    },
+    {
+     "id": "bussi",
+     "alue": {
+      "dx": [
+       "15.0",
+       "30.0"
+      ],
+      "dt": [
+       "20.0",
+       "40.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dx / dt",
+    "yksikko": "km/h",
+    "sn": [
+     "dx",
+     "dt"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kv-km-min-ei-h",
+     "kaava": "dx / dt"
+    },
+    {
+     "id": "kv-km-min-kerto-h",
+     "kaava": "dx * dt"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 7",
+    "vastaus <= 80"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kv-ms",
+   "syote": {
+    "dx": "500",
+    "dt": "62.5"
+   },
+   "vastaus": "8.00"
+  },
+  {
+   "variantti": "kv-ms",
+   "syote": {
+    "dx": "250",
+    "dt": "40.0"
+   },
+   "vastaus": "6.25"
+  },
+  {
+   "variantti": "kv-ms",
+   "syote": {
+    "dx": "900",
+    "dt": "150"
+   },
+   "vastaus": "6.00"
+  },
+  {
+   "variantti": "kv-ms",
+   "syote": {
+    "dx": "400",
+    "dt": "70.0"
+   },
+   "vastaus": "5.71"
+  },
+  {
+   "variantti": "kv-kmh",
+   "syote": {
+    "dx": "500",
+    "dt": "62.5"
+   },
+   "vastaus": "28.8"
+  },
+  {
+   "variantti": "kv-kmh",
+   "syote": {
+    "dx": "250",
+    "dt": "40.0"
+   },
+   "vastaus": "22.5"
+  },
+  {
+   "variantti": "kv-kmh",
+   "syote": {
+    "dx": "900",
+    "dt": "150"
+   },
+   "vastaus": "21.6"
+  },
+  {
+   "variantti": "kv-kmh",
+   "syote": {
+    "dx": "400",
+    "dt": "70.0"
+   },
+   "vastaus": "20.6"
+  },
+  {
+   "variantti": "kv-km-min",
+   "syote": {
+    "dx": "6.00",
+    "dt": "45.0"
+   },
+   "vastaus": "8.00"
+  },
+  {
+   "variantti": "kv-km-min",
+   "syote": {
+    "dx": "5.00",
+    "dt": "30.0"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "kv-km-min",
+   "syote": {
+    "dx": "30.0",
+    "dt": "40.0"
+   },
+   "vastaus": "45.0"
+  },
+  {
+   "variantti": "kv-km-min",
+   "syote": {
+    "dx": "10.0",
+    "dt": "35.0"
+   },
+   "vastaus": "17.1"
+  }
+ ]
+}

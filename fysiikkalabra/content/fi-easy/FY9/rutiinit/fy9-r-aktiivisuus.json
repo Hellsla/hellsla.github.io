@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Aktiivisuus",
+ "variantit": {
+  "lambda": {
+   "tilanne": {
+    "merkkiaine": "Sairaalassa tehdään radioaktiivista merkkiainetta (ainetta, jonka liikettä voidaan seurata) kehon kuvaamista varten. Hajoamisvakio (kertoo, kuinka nopeasti ytimet hajoavat) on $\\lambda={{lam}}\\,\\text{1/s}$. Tietyllä hetkellä hajoamattomia ytimiä on $N={{N}}$.",
+    "vuoto": "Maan alla olevasta putkesta etsitään vuotoa. Veteen lisätään radioaktiivista merkkiainetta (ainetta, jonka liikettä voidaan seurata). Hajoamisvakio (kertoo, kuinka nopeasti ytimet hajoavat) on $\\lambda={{lam}}\\,\\text{1/s}$. Tietyllä hetkellä hajoamattomia ytimiä on $N={{N}}$.",
+    "tutkimus": "Tutkimuslaboratoriossa näytteeseen on syntynyt radioaktiivisia ytimiä (ne hajoavat itsestään). Hajoamisvakio (kertoo, kuinka nopeasti ytimet hajoavat) on $\\lambda={{lam}}\\,\\text{1/s}$. Tietyllä hetkellä hajoamattomia ytimiä on $N={{N}}$."
+   },
+   "kysymys": "Laske aktiivisuus yksikössä $\\text{MBq}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{1/s}$, $N={{N}}$. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
+    "**Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa. Se on verrannollinen (kasvaa samassa suhteessa) hajoamattomien ytimien määrään.",
+    "**Kaava.** $A=\\lambda N$",
+    "**Muunnokset.** $1\\,\\text{Bq}=1\\,\\text{1/s}$ ja $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Laskeminen.** $A={{lam}}\\,\\text{1/s}\\cdot{ {{N}} }\\cdot\\dfrac{1\\,\\text{MBq}}{10^{6}\\,\\text{1/s}}$",
+    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{A}{\\lambda}=\\dfrac{ {{a}}\\cdot10^{6}\\,\\text{1/s} }{ {{lam}}\\,\\text{1/s} }\\approx{{N}}\\text{.}$"
+   ]
+  },
+  "puoliintumisaika": {
+   "tilanne": {
+    "merkkiaine": "Sairaalassa tehdään radioaktiivista merkkiainetta (ainetta, jonka liikettä voidaan seurata) kehon kuvaamista varten. Puoliintumisaika on $T_{1/2}={{T}}\\,\\text{h}$. Se on aika, jonka kuluessa puolet ytimistä hajoaa. Tietyllä hetkellä hajoamattomia ytimiä on $N={{N}}$.",
+    "vuoto": "Maan alla olevasta putkesta etsitään vuotoa. Veteen lisätään radioaktiivista merkkiainetta (ainetta, jonka liikettä voidaan seurata). Puoliintumisaika on $T_{1/2}={{T}}\\,\\text{h}$. Se on aika, jonka kuluessa puolet ytimistä hajoaa. Tietyllä hetkellä hajoamattomia ytimiä on $N={{N}}$.",
+    "tutkimus": "Tutkimuslaboratoriossa näytteeseen on syntynyt radioaktiivisia ytimiä (ne hajoavat itsestään). Puoliintumisaika on $T_{1/2}={{T}}\\,\\text{h}$. Se on aika, jonka kuluessa puolet ytimistä hajoaa. Tietyllä hetkellä hajoamattomia ytimiä on $N={{N}}$."
+   },
+   "kysymys": "Laske aktiivisuus yksikössä $\\text{MBq}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $T_{1/2}={{T}}\\,\\text{h}$, $N={{N}}$. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
+    "**Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa. Se on verrannollinen (kasvaa samassa suhteessa) hajoamattomien ytimien määrään. Hajoamisvakio saadaan puoliintumisajasta.",
+    "**Kaava.** $A=\\lambda N=\\dfrac{\\ln 2}{T_{1/2}}\\,N$",
+    "**Muunnokset.** $T_{1/2}={{T}}\\cdot3600\\,\\text{s}$, $1\\,\\text{Bq}=1\\,\\text{1/s}$ ja $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Laskeminen.** $A=\\dfrac{ {{N}}\\cdot\\ln 2}{ {{T}}\\cdot3600\\,\\text{s} }\\cdot\\dfrac{1\\,\\text{MBq}}{10^{6}\\,\\text{1/s}}$",
+    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\dfrac{A\\,T_{1/2}}{\\ln 2}\\approx{{N}}$, kun $A={{a}}\\cdot10^{6}\\,\\text{1/s}$ ja $T_{1/2}={{T}}\\cdot3600\\,\\text{s}$."
+   ]
+  },
+  "ytimet": {
+   "tilanne": {
+    "merkkiaine": "Sairaalassa tehdään radioaktiivista merkkiainetta (ainetta, jonka liikettä voidaan seurata) kehon kuvaamista varten. Tietyllä hetkellä merkkiaineen aktiivisuus (hajoamisten määrä sekunnissa) on $A={{A}}\\,\\text{MBq}$. Hajoamisvakio on $\\lambda={{lam}}\\,\\text{1/s}$.",
+    "vuoto": "Maan alla olevasta putkesta etsitään vuotoa. Veteen lisätään radioaktiivista merkkiainetta (ainetta, jonka liikettä voidaan seurata). Tietyllä hetkellä merkkiaineen aktiivisuus (hajoamisten määrä sekunnissa) on $A={{A}}\\,\\text{MBq}$. Hajoamisvakio on $\\lambda={{lam}}\\,\\text{1/s}$.",
+    "tutkimus": "Tutkimuslaboratoriossa näytteeseen on syntynyt radioaktiivisia ytimiä (ne hajoavat itsestään). Tietyllä hetkellä näytteen aktiivisuus (hajoamisten määrä sekunnissa) on $A={{A}}\\,\\text{MBq}$. Hajoamisvakio on $\\lambda={{lam}}\\,\\text{1/s}$."
+   },
+   "kysymys": "Kuinka monta hajoamatonta ydintä sillä hetkellä on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $A={{A}}\\,\\text{MBq}$, $\\lambda={{lam}}\\,\\text{1/s}$. Kysytty: ytimien määrä $N$.",
+    "**Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa. Se on verrannollinen (kasvaa samassa suhteessa) hajoamattomien ytimien määrään.",
+    "**Kaava.** $A=\\lambda N$, joten $N=\\dfrac{A}{\\lambda}$",
+    "**Muunnokset.** $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}=10^{6}\\,\\text{1/s}$.",
+    "**Laskeminen.** $N=\\dfrac{ {{A}}\\cdot10^{6}\\,\\text{1/s} }{ {{lam}}\\,\\text{1/s} }$",
+    "**Vastaus.** $N={{a}}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\lambda N={{lam}}\\,\\text{1/s}\\cdot{ {{a}} }\\approx{{A}}\\cdot10^{6}\\,\\text{Bq}$."
+   ]
+  }
+ },
+ "virheet": {
+  "lambda-ei-mbq": "Tulos on yksikössä $\\text{Bq}$. Kun vastaus halutaan megabecquereleina, jaa miljoonalla: $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+  "lambda-jaettu": "Ytimien määrä on jaettu hajoamisvakiolla. Aktiivisuus on niiden tulo: $A=\\lambda N$.",
+  "puoli-ei-ln2": "Hajoamisvakiosta puuttuu $\\ln 2$. Se on $\\lambda=\\dfrac{\\ln 2}{T_{1/2}}$.",
+  "puoli-ei-tunnit": "Puoliintumisaika on vielä tunteina. Muunna se sekunneiksi: $1\\,\\text{h}=3600\\,\\text{s}$.",
+  "puoli-nurin": "Hajoamisvakio on väärin päin: se on $\\lambda=\\dfrac{\\ln 2}{T_{1/2}}$, ei $\\dfrac{T_{1/2}}{\\ln 2}$.",
+  "ytimet-ei-mbq": "Aktiivisuus on vielä megabecquereleina. Muunna se: $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$."
+ }
+}

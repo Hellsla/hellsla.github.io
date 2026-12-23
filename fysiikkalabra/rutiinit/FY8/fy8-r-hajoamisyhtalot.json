@@ -1,0 +1,831 @@
+{
+ "v": 1,
+ "id": "fy8-r-hajoamisyhtalot",
+ "kurssi": "FY8",
+ "luvut": [
+  "fy8-8"
+ ],
+ "taito": "hajoamisyhtalot",
+ "siemen": 20261483,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "alfa-ra226",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "alfa-a-ei-muutu"
+    },
+    {
+     "id": "t3",
+     "virhe": "alfa-z-ei-muutu"
+    },
+    {
+     "id": "t4",
+     "virhe": "alfa-vaihdettu"
+    }
+   ]
+  },
+  {
+   "id": "alfa-u238",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "alfa-a-ei-muutu"
+    },
+    {
+     "id": "t3",
+     "virhe": "alfa-z-ei-muutu"
+    },
+    {
+     "id": "t4",
+     "virhe": "alfa-vaihdettu"
+    }
+   ]
+  },
+  {
+   "id": "alfa-rn222",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "alfa-a-ei-muutu"
+    },
+    {
+     "id": "t3",
+     "virhe": "alfa-z-ei-muutu"
+    },
+    {
+     "id": "t4",
+     "virhe": "alfa-vaihdettu"
+    }
+   ]
+  },
+  {
+   "id": "alfa-am241",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "alfa-a-ei-muutu"
+    },
+    {
+     "id": "t3",
+     "virhe": "alfa-z-ei-muutu"
+    },
+    {
+     "id": "t4",
+     "virhe": "alfa-vaihdettu"
+    }
+   ]
+  },
+  {
+   "id": "alfa-po210",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "alfa-a-ei-muutu"
+    },
+    {
+     "id": "t3",
+     "virhe": "alfa-z-ei-muutu"
+    },
+    {
+     "id": "t4",
+     "virhe": "alfa-vaihdettu"
+    }
+   ]
+  },
+  {
+   "id": "alfa-th232",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "alfa-a-ei-muutu"
+    },
+    {
+     "id": "t3",
+     "virhe": "alfa-z-ei-muutu"
+    },
+    {
+     "id": "t4",
+     "virhe": "alfa-vaihdettu"
+    }
+   ]
+  },
+  {
+   "id": "alfa-pu239",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "alfa-a-ei-muutu"
+    },
+    {
+     "id": "t3",
+     "virhe": "alfa-z-ei-muutu"
+    },
+    {
+     "id": "t4",
+     "virhe": "alfa-vaihdettu"
+    }
+   ]
+  },
+  {
+   "id": "alfa-po218",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "alfa-a-ei-muutu"
+    },
+    {
+     "id": "t3",
+     "virhe": "alfa-z-ei-muutu"
+    },
+    {
+     "id": "t4",
+     "virhe": "alfa-vaihdettu"
+    }
+   ]
+  },
+  {
+   "id": "bm-c14",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bm-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bm-neutroni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bm-a-pienenee"
+    }
+   ]
+  },
+  {
+   "id": "bm-cs137",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bm-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bm-neutroni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bm-a-pienenee"
+    }
+   ]
+  },
+  {
+   "id": "bm-co60",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bm-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bm-neutroni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bm-a-pienenee"
+    }
+   ]
+  },
+  {
+   "id": "bm-sr90",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bm-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bm-neutroni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bm-a-pienenee"
+    }
+   ]
+  },
+  {
+   "id": "bm-i131",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bm-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bm-neutroni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bm-a-pienenee"
+    }
+   ]
+  },
+  {
+   "id": "bm-p32",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bm-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bm-neutroni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bm-a-pienenee"
+    }
+   ]
+  },
+  {
+   "id": "bm-pb214",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bm-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bm-neutroni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bm-a-pienenee"
+    }
+   ]
+  },
+  {
+   "id": "bm-na24",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bm-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bm-neutroni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bm-a-pienenee"
+    }
+   ]
+  },
+  {
+   "id": "bp-f18",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bp-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bp-protoni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bp-a-kasvaa"
+    }
+   ]
+  },
+  {
+   "id": "bp-c11",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bp-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bp-protoni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bp-a-kasvaa"
+    }
+   ]
+  },
+  {
+   "id": "bp-n13",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bp-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bp-protoni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bp-a-kasvaa"
+    }
+   ]
+  },
+  {
+   "id": "bp-o15",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bp-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bp-protoni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bp-a-kasvaa"
+    }
+   ]
+  },
+  {
+   "id": "bp-na22",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bp-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bp-protoni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bp-a-kasvaa"
+    }
+   ]
+  },
+  {
+   "id": "bp-ga68",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bp-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bp-protoni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bp-a-kasvaa"
+    }
+   ]
+  },
+  {
+   "id": "bp-al26",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bp-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bp-protoni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bp-a-kasvaa"
+    }
+   ]
+  },
+  {
+   "id": "bp-k38",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "emo"
+    }
+   ],
+   "oikea": "t1",
+   "vaihtoehdot": [
+    {
+     "id": "t1"
+    },
+    {
+     "id": "t2",
+     "virhe": "bp-suunta"
+    },
+    {
+     "id": "t3",
+     "virhe": "bp-protoni-lahtee"
+    },
+    {
+     "id": "t4",
+     "virhe": "bp-a-kasvaa"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "alfa-ra226",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "alfa-u238",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "alfa-rn222",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "alfa-am241",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "alfa-po210",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "alfa-th232",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "alfa-pu239",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "alfa-po218",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bm-c14",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bm-cs137",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bm-co60",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bm-sr90",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bm-i131",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bm-p32",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bm-pb214",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bm-na24",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bp-f18",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bp-c11",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bp-n13",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bp-o15",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bp-na22",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bp-ga68",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bp-al26",
+   "syote": {},
+   "vastaus": "t1"
+  },
+  {
+   "variantti": "bp-k38",
+   "syote": {},
+   "vastaus": "t1"
+  }
+ ]
+}

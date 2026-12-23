@@ -69,7 +69,7 @@ Kuinka monta joulea on $4{,}2\,\text{kJ}$? Kuinka monta megajoulea on $3000\,\te
 $4{,}2\,\text{kJ} = 4{,}2 \cdot 1000\,\text{J} = 4200\,\text{J}$. Kun $1\,\text{MJ} = 1000\,\text{kJ}$, niin $3000\,\text{kJ} = 3\,\text{MJ}$.
 ```
 
-Arjen energioiden suuruusluokat on koottu kuvaan, jossa jokainen pieni väli on kymmenkertainen ja jokainen merkitty väli tuhatkertainen (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kun kahden energian kertaluku on hyvin erilainen, vertailuun riittää yksi jakolasku: bensiinilitran $32\,\text{MJ}$ ja päivän ruoan $10\,\text{MJ}$ suhde on $32\,\text{MJ} : 10\,\text{MJ} \approx 3$.
+Arjen energioiden suuruusluokat on koottu kuvaan, jossa jokainen pieni väli on kymmenkertainen ja jokainen merkitty väli tuhatkertainen (luku *Fysiikka tieteenä ja maailmankaikkeuden mittasuhteet*). Kahta energiaa voi verrata yhdellä jakolaskulla, kun ne ovat samassa yksikössä: bensiinilitran $32\,\text{MJ}$ ja päivän ruoan $10\,\text{MJ}$ suhde on $32\,\text{MJ} : 10\,\text{MJ} \approx 3$.
 
 <svg data-fig="tikapuut" viewBox="0 0 600 372" role="img" aria-label="Kuvaaja mittakaavassa: energia jouleina kymmenpotenssiasteikolla 1 J:sta 10 TJ:iin ja yli. Jokainen pieni väli on kymmenkertainen ja jokainen merkitty väli tuhatkertainen. Omena metrin ylös on noin 1 J, palava tulitikku noin 1 kJ, päivän ruoka noin 10 MJ, 50 litran bensiinitankki noin 1,6 GJ ja ydinvoimala Olkiluoto 3 tuottaa vuorokaudessa noin 140 TJ sähköä." style="max-width:100%;font-size:24px">
   <line x1="66" y1="292" x2="574" y2="292" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>

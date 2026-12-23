@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 91733fa7891620ba
+CONTENT-HASH: 2a5f31b6da40a5aa
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
+None.
 
 ## Checked
-- Delta: exercises.json L2-08, feedback of "Rivi 2", only "Joulut" → "Joulet"; no number, symbol or formula changed.
-- Recomputed: 2500 W · 240 s = 600 000 J = 600 kJ; 1 W · 1 s = 1 J, so the sentence about joules and watts is right.
-- Row 2 is still correctly described as right; the one wrong row is row 4 (360/600 = 0,60, not 1,67).
-- Hash 91733fa7891620ba at the start and the end.
+- Delta: answer and options of fy2-4-L2-07 (motors A and B).
+- Recomputed: efficiencies 0,75 (A) and 0,80 (B); loss shares 25 % and 20 %. The correct option's reason (smaller share of losses) is right and follows from E_o = E_a + E_h.
+- "A, because its useful power is many times B's": the premise is true (1500 W and 400 W), the conclusion false; the feedback says why.
+- "Equal, both lose 0,5 kW": false, the losses are 0,5 kW and 100 W. "Cannot be compared": false, a ratio has no size.
+- Exactly one option is correct; `answer` is identical to the correct option, and its feedback still gives both ratios.
+- Hash 2a5f31b6da40a5aa at the start and at the end.

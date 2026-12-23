@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "nimi": "Circular path of a charged particle",
+ "variantit": {
+  "sade": {
+   "tilanne": {
+    "kammio": "A proton moves at ${{v}}\\,\\text{m/s}$ perpendicular to a magnetic field of ${{B}}\\,\\text{T}$. The mass of a proton is $1.673\\cdot10^{-27}\\,\\text{kg}$ and its charge $1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the radius of the proton's path? Answer in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $v={{v}}\\,\\text{m/s}$, $B={{B}}\\,\\text{T}$, $m=1.673\\cdot10^{-27}\\,\\text{kg}$, $q=1.602\\cdot10^{-19}\\,\\text{C}$. Asked: the radius $r$ of the path.",
+    "**Principle.** The magnetic force is perpendicular to the velocity and keeps the proton on a circle. The force causes the normal acceleration.",
+    "**Formula.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; r=\\dfrac{mv}{qB}$",
+    "**Conversions.** The speed is already in m/s. The result is converted to centimetres.",
+    "**Substitution.** $r=\\dfrac{1.673\\cdot10^{-27}\\,\\text{kg}}{1.602\\cdot10^{-19}\\,\\text{C}}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}}{ {{B}}\\,\\text{T}}$",
+    "**Answer.** $r={{a}}\\,\\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The radius is centimetres or tens of centimetres, so the path fits in a research apparatus. A faster proton moves on a larger circle."
+   ],
+   "kuva_alt": "A positive particle moves in a circle in a magnetic field pointing out of the picture. Blue arrows show the velocity and red arrows the force towards the centre."
+  },
+  "nopeus": {
+   "tilanne": {
+    "kammio": "In a magnetic field of ${{B}}\\,\\text{T}$ the radius of a proton's path is ${{r}}\\,\\text{cm}$. The mass of a proton is $1.673\\cdot10^{-27}\\,\\text{kg}$ and its charge $1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What is the speed of the proton? Answer in $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r={{r}}\\,\\text{cm}$, $B={{B}}\\,\\text{T}$, $m=1.673\\cdot10^{-27}\\,\\text{kg}$, $q=1.602\\cdot10^{-19}\\,\\text{C}$. Asked: the speed $v$ of the proton.",
+    "**Principle.** The magnetic force is perpendicular to the velocity and keeps the proton on a circle. The force causes the normal acceleration.",
+    "**Formula.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; v=\\dfrac{qBr}{m}$",
+    "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $v=\\dfrac{1.602\\cdot10^{-19}\\,\\text{C}}{1.673\\cdot10^{-27}\\,\\text{kg}}\\cdot{{B}}\\,\\text{T}\\cdot{{r}}\\cdot0.01\\,\\text{m}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The speed is well below the speed of light, so relativity is not needed."
+   ],
+   "kuva_alt": "A positive particle moves in a circle in a magnetic field pointing out of the picture. Blue arrows show the velocity and red arrows the force towards the centre."
+  },
+  "kentta": {
+   "tilanne": {
+    "kammio": "A proton is to be steered onto a circle of radius ${{r}}\\,\\text{cm}$. Its speed is ${{v}}\\,\\text{m/s}$. The mass of a proton is $1.673\\cdot10^{-27}\\,\\text{kg}$ and its charge $1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "What magnetic flux density is needed?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $r={{r}}\\,\\text{cm}$, $v={{v}}\\,\\text{m/s}$, $m=1.673\\cdot10^{-27}\\,\\text{kg}$, $q=1.602\\cdot10^{-19}\\,\\text{C}$. Asked: the magnetic flux density $B$.",
+    "**Principle.** The magnetic force is perpendicular to the velocity and keeps the proton on a circle. The force causes the normal acceleration.",
+    "**Formula.** $qvB=m\\dfrac{v^2}{r}\\;\\Rightarrow\\; B=\\dfrac{mv}{qr}$",
+    "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $B=\\dfrac{1.673\\cdot10^{-27}\\,\\text{kg}}{1.602\\cdot10^{-19}\\,\\text{C}}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}}{ {{r}}\\cdot0.01\\,\\text{m}}$",
+    "**Answer.** $B={{a}}\\,\\text{T}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Such a field can be produced with an electromagnet."
+   ],
+   "kuva_alt": "A positive particle moves in a circle in a magnetic field pointing out of the picture. Blue arrows show the velocity and red arrows the force towards the centre."
+  }
+ },
+ "virheet": {
+  "sade-kaanteinen": "The formula for the radius is upside down: a fast, heavy particle has a large radius.",
+  "nopeus-cm": "Convert the radius to metres before substituting.",
+  "kentta-cm": "Convert the radius to metres before substituting."
+ }
+}

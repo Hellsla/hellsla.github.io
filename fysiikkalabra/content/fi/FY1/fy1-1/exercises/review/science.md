@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1a0b5a057d0d1bcc
-SCOPE: delta added-exercise from c060a083accc6da4 base a8afc1694213
+CONTENT-HASH: 9e34f2433aad407c
 
 ## Blocking
 
 ## Polish
-- content/fi/FY1/fy1-1/exercises/solutions.md (fy1-1-L1-11, Arvio päässä) — $7\cdot10^{-5}$ is still rounded to $10^{-4}$ in the head estimate with no reason given. The reason ("kerroin 7 > 3") appears only in the next step. — Add the reason here as well.
+- solutions.md:168 (fy1-1-L2-06, Vastaus) — the reason given for $10^{21}$ is still that 9.46 is "closer to 10 than to 1", while the changed Principle uses the limit 3. Same result here, but as a general rule closeness fails for factors 3…5.5 (C) — write "the factor 9.46 is over 3".
+- solutions.md:235 (fy1-1-L1-11, Arvio päässä) — $7\cdot10^{-5}$ is rounded to $10^{-4}$ with no reason given there; the reason (7 > 3) comes only in the next step — add it here.
 
 ## Checked
-- Round-1 blocking finding is fixed: the "melkein ytimen kokoisen" claim is gone. The $10^{8}$ feedback now names the error (atom taken as $10^{-12}\,\text{m} = 1\,\text{pm}$ instead of $100\,\text{pm}$), and its result is right: $7\cdot10^{-5}/10^{-12} = 7\cdot10^{7} \approx 10^{8}$.
-- Recomputed: $N = 7\cdot10^{-5}/10^{-10} = 7\cdot10^{5}$. The mantissa 7 gives $10^{6}$ (R1: 7 lies outside 2,5…3,5). The extremes $4{,}5\cdot10^{5}$ and $1{,}1\cdot10^{6}$ both give $10^{6}$ (R2). answers.py runs and its assert holds.
-- $10^{4}$ feedback: an atom of $7\cdot10^{-9}\,\text{m}$ is 70 times the given one, and the counted step difference is wrong (4 counted instead of 6). Both statements are right.
-- $10^{5}$ feedback: the mantissa was read as the order of magnitude. The factors are right ($10^{6}/7\cdot10^{5} = 1{,}4$ and $7\cdot10^{5}/10^{5} = 7$), and the feedback follows the glossary's limit of 3.
-- Each wrong option comes from an error that can be named. Exactly one option is correct.
-- The assumption ranges hold up (hair $5\cdot10^{-5}\ldots10^{-4}\,\text{m}$, H atom $0{,}9\ldots1{,}1\cdot10^{-10}\,\text{m}$).
-- The solution states the model $d_\text{hius} = N d_\text{atomi}$ and solves it in symbols first. The reasonableness check is a real one.
-- The 360 px layout passed in the deterministic checks.
+- Delta: only the Principle of fy1-1-L2-06 changed ("nearest power of ten" → "a power of ten", limits about 3 kept). The rest was not reviewed again.
+- Recomputed with the factor-3 rule: human 1.7 → 10^0, Earth 1.27 → 10^7, Sun 1.39 → 10^9, Milky Way 9.46 → 10^21 m; difference 21 = key and answers.py.
+- The new Principle agrees with the task, the Substitution row and the reasonableness check (9.46e20/1.7 = 5.6e20 → 10^21).
+- fy1-1-L1-11 uses the same rule: N = 7·10^5, 7 > 3 → 10^6 = key.
+- answers.py runs. The hash was the same at the start and the end.

@@ -1,0 +1,406 @@
+{
+ "v": 1,
+ "id": "fy9-r-momenttiehto",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-ympyraliike"
+ ],
+ "taito": "momenttiehto",
+ "siemen": 20261408,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "mt-voima",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f1": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "r1": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vipu",
+     "alue": {
+      "f1": [
+       "50.0",
+       "300"
+      ],
+      "r1": [
+       "0.200",
+       "0.900"
+      ],
+      "r2": [
+       "0.500",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "keinu",
+     "alue": {
+      "f1": [
+       "200",
+       "400"
+      ],
+      "r1": [
+       "1.00",
+       "2.00"
+      ],
+      "r2": [
+       "1.00",
+       "2.50"
+      ]
+     }
+    },
+    {
+     "id": "orsi",
+     "alue": {
+      "f1": [
+       "10.0",
+       "50.0"
+      ],
+      "r1": [
+       "0.200",
+       "0.600"
+      ],
+      "r2": [
+       "0.200",
+       "0.600"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f1 * r1 / r2",
+    "yksikko": "N",
+    "sn": [
+     "f1",
+     "r1",
+     "r2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "mt-voima-vaarin-pain",
+     "kaava": "f1 * r2 / r1"
+    },
+    {
+     "id": "mt-voima-tulo",
+     "kaava": "f1 * r1"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus <= 900"
+   ]
+  },
+  {
+   "id": "mt-massa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m1": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "r1": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "r2": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keinu",
+     "alue": {
+      "m1": [
+       "20.0",
+       "40.0"
+      ],
+      "r1": [
+       "1.00",
+       "2.00"
+      ],
+      "r2": [
+       "1.00",
+       "2.50"
+      ]
+     }
+    },
+    {
+     "id": "vaaka",
+     "alue": {
+      "m1": [
+       "0.100",
+       "0.500"
+      ],
+      "r1": [
+       "0.200",
+       "0.500"
+      ],
+      "r2": [
+       "0.100",
+       "0.400"
+      ]
+     }
+    },
+    {
+     "id": "orsi",
+     "alue": {
+      "m1": [
+       "1.00",
+       "5.00"
+      ],
+      "r1": [
+       "0.300",
+       "0.900"
+      ],
+      "r2": [
+       "0.300",
+       "0.900"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m1 * r1 / r2",
+    "yksikko": "kg",
+    "sn": [
+     "m1",
+     "r1",
+     "r2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "mt-massa-vaarin-pain",
+     "kaava": "m1 * r2 / r1"
+    },
+    {
+     "id": "mt-massa-tulo",
+     "kaava": "m1 * r1"
+    }
+   ]
+  },
+  {
+   "id": "mt-etaisyys",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m1": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "r1": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "m2": {
+     "yksikko": "kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keinu",
+     "alue": {
+      "m1": [
+       "20.0",
+       "40.0"
+      ],
+      "r1": [
+       "1.50",
+       "2.50"
+      ],
+      "m2": [
+       "50.0",
+       "90.0"
+      ]
+     }
+    },
+    {
+     "id": "orsi",
+     "alue": {
+      "m1": [
+       "2.00",
+       "6.00"
+      ],
+      "r1": [
+       "0.300",
+       "0.900"
+      ],
+      "m2": [
+       "1.00",
+       "8.00"
+      ]
+     }
+    },
+    {
+     "id": "kanto",
+     "alue": {
+      "m1": [
+       "5.00",
+       "15.0"
+      ],
+      "r1": [
+       "0.300",
+       "0.900"
+      ],
+      "m2": [
+       "10.0",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m1 * r1 / m2",
+    "yksikko": "m",
+    "sn": [
+     "m1",
+     "r1",
+     "m2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "mt-etaisyys-vaarin-pain",
+     "kaava": "m2 * r1 / m1"
+    },
+    {
+     "id": "mt-etaisyys-tulo",
+     "kaava": "m1 * r1"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus <= 2.5",
+    "vastaus >= 0.2"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "mt-voima",
+   "syote": {
+    "f1": "200",
+    "r1": "1.50",
+    "r2": "2.00"
+   },
+   "vastaus": "150"
+  },
+  {
+   "variantti": "mt-voima",
+   "syote": {
+    "f1": "50.0",
+    "r1": "0.200",
+    "r2": "0.500"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "mt-voima",
+   "syote": {
+    "f1": "300",
+    "r1": "2.00",
+    "r2": "1.20"
+   },
+   "vastaus": "500"
+  },
+  {
+   "variantti": "mt-voima",
+   "syote": {
+    "f1": "120",
+    "r1": "0.350",
+    "r2": "0.900"
+   },
+   "vastaus": "46.7"
+  },
+  {
+   "variantti": "mt-massa",
+   "syote": {
+    "m1": "30.0",
+    "r1": "1.50",
+    "r2": "2.00"
+   },
+   "vastaus": "22.5"
+  },
+  {
+   "variantti": "mt-massa",
+   "syote": {
+    "m1": "20.0",
+    "r1": "1.00",
+    "r2": "2.50"
+   },
+   "vastaus": "8.00"
+  },
+  {
+   "variantti": "mt-massa",
+   "syote": {
+    "m1": "40.0",
+    "r1": "2.00",
+    "r2": "1.60"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "mt-massa",
+   "syote": {
+    "m1": "0.250",
+    "r1": "0.350",
+    "r2": "0.150"
+   },
+   "vastaus": "0.583"
+  },
+  {
+   "variantti": "mt-etaisyys",
+   "syote": {
+    "m1": "30.0",
+    "r1": "2.00",
+    "m2": "60.0"
+   },
+   "vastaus": "1.00"
+  },
+  {
+   "variantti": "mt-etaisyys",
+   "syote": {
+    "m1": "20.0",
+    "r1": "1.50",
+    "m2": "90.0"
+   },
+   "vastaus": "0.333"
+  },
+  {
+   "variantti": "mt-etaisyys",
+   "syote": {
+    "m1": "40.0",
+    "r1": "2.50",
+    "m2": "50.0"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "mt-etaisyys",
+   "syote": {
+    "m1": "35.0",
+    "r1": "1.80",
+    "m2": "65.0"
+   },
+   "vastaus": "0.969"
+  }
+ ]
+}

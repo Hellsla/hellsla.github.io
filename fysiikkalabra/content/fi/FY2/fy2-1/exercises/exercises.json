@@ -186,7 +186,7 @@
         },
         {
           "text": "$10^{8}\\,\\text{J}$",
-          "feedback": "Oikein: halon massa on noin $1\\,\\text{kg}$, joten $m \\approx 4\\,\\text{kg}$ ja $E = Hm \\approx 6 \\cdot 10^{7}\\,\\text{J}$, eli noin sata miljoonaa joulea.",
+          "feedback": "Oikein: halon massa on noin $1\\,\\text{kg}$, joten $m \\approx 4\\,\\text{kg}$ ja $E = Hm \\approx 6 \\cdot 10^{7}\\,\\text{J}$, eli noin 60 miljoonaa joulea.",
           "correct": true
         },
         {

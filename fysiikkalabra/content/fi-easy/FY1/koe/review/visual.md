@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e09d13778089672d
+CONTENT-HASH: ed0b562c70d5d129
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md fy1-k1 i) — the display chain ends `$$...$$.` with the full stop after the block, so the sentence "Molempien nopeus on siis [chain]. Ajatus…" breaks into a display block mid-sentence — put the chain after "siis:" as its own block and leave the full stop out of it, or write it inline.
-- [Minor] fy1-k3 c) — the Mallivastaus paragraph on relative uncertainty is about 110 words with the percentages in brackets; splitting it before "Syy on se, että" would help S2 readers.
-- [Minor] Method limit: the screenshot tool captures Finnish only, so the fi-easy page was judged from the Finnish captures and the built HTML. The text is cut the same way (same figures, same paragraph breaks), and no KaTeX error appears in the fi-easy build.
+- [Minor] tasks.json k1 a): the rule says what to do when the coefficient is over 3 but leaves the other case implied. An optional addition for S2 readers: "Muuten valitse sama kymmenpotenssi."
 
 ## Checked
-- review/shots/contact-1.png from content/fi/FY1/koe (top, instructions, Osa 1 tasks, opened model answers at 390 px): layout holds, no clipping.
-- fig-3-390 (Elina/Aaro graph): axes, units, ticks and labels are legible, and the intersection is marked. The fi-easy figure labels are the same LaTeX labels as in the Finnish version.
-- preview/fi-easy/FY1-koe.html: 0 katex-error, 5 figure aria-labels read (they give values and say what is shown), headings consistent.
-- tasks.json and solutions.md (fi-easy): script scan found no plain number+unit outside maths and no paragraph over 110 words except the k3 c) one above. Decimal comma, `\cdot` and colon division are used consistently. Choice texts explain "suuruusluokka", "perussuure", "epävarmuusväli" and "paikkansa pitää" where they first appear.
-- check_layout.py for fi-easy at 360 and 768 px: OK (reported by the caller, not repeated).
+- Delta review: only the changed order-of-magnitude sentence in k1 a) was reviewed. The rest of the exam was not re-reviewed; it rests on the previous fi-easy visual PASS, whose polish notes were not rechecked.
+- `git diff origin/main` for content/fi-easy/FY1/koe: the diff is that sentence.
+- Own captures of the k1 a) card from preview/fi-easy/FY1-koe.html at 390 and 1280 px: text wraps cleanly, no clipping or overflow, options and points intact, 0 KaTeX errors.
+- Finnish: short, natural sentences in one voice. The plain "3" (no unit) reads normally. The sentence gives no number to apply the rule to here (the student estimates a ratio from memory); it reads correctly all the same.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

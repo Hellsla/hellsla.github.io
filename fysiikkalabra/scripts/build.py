@@ -12,7 +12,7 @@ so a failed build never leaves site/ incomplete. A lesson that is on the live si
 longer current is left out with a WARNING (an annotation on CI), never silently.
 
 Page anatomy (human decisions 2026-10-25 and 2026-10-26, CLAUDE.md "Lesson page"): the worked example is shown in
-stages split by `<!-- vaihe -->` lines (staged_example); the formula section `## Kaava: <law>` is headed by the
+stages split by `<!-- vaihe -->` lines (staged_example; also `## Syventävä esimerkki`); the formula section `## Kaava: <law>` is headed by the
 law's name (named_sections); a figure sits beside the paragraph it explains on a wide screen (fig_rows). Each
 exercise gets a browser-side answer check and, its complete worked solution from solutions.md behind its
 own "Näytä ratkaisu" button (teacher 2026-10-27: every exercise, meta.solutions "all"; scripts/check_solutions.py); the exercises close the page, after the exit ticket.
@@ -279,8 +279,6 @@ def teacher_page_body(name):
     pal = f'<a href="{FORMS_PAGE}">{esc(forms_title())}</a>' if FORMS else esc(T("teacher.returns_page"))
     return (f'<h1>{esc(T("teacher.title"))}</h1>'
             f'<p class="lead">{esc(T("teacher.lead"))}</p>'
-            + teacher_video()
-            + teacher_pedagogy()
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.luokka_h"))}</h2><p>{esc(T("teacher.luokka_p"))}</p>'
             f'<p><a class="pad-btn" href="tyokalut/luokka/{"en/" if URL.endswith("/en/") else ""}index.html">{esc(T("teacher.luokka_open"))}</a></p></section>'   # Luokkahuonetyökalut (work queue 79.1b, named B 400; the separate classroom-screen card was removed in 79.4, B 422: Ruukkitaulu is one of the tools); the English page links the English start page
             + f'<section class="teacher-tool"><h2>{esc(T("teacher.grading_h"))}</h2>'
@@ -289,6 +287,8 @@ def teacher_page_body(name):
             f'<p>{esc(T("teacher.update_p"))}</p></section>'
             f'<section class="teacher-steps"><h2>{esc(T("teacher.steps_h"))}</h2><ol>'
             + "".join(f'<li>{T(f"teacher.step_{i}", returns=pal)}</li>' for i in range(1, 6)) + '</ol></section>'   # the steps keep their <i> and <b>
+            + teacher_video()
+            + teacher_pedagogy()
             + teacher_examples())
 
 
@@ -425,25 +425,32 @@ def nbsp_units(text):
 
 
 STEP = "<!-- vaihe -->"
+DEEPER = "Syventävä esimerkki"   # a second worked example in an optional box (fy5-14), staged like the first (teacher B 719)
+
+
+def example_heading():
+    """Regex of the <h2> of a staged section, before the page is split into activities: `## Esimerkki`, or the second
+    example `## Syventävä esimerkki` (in English `## Extension example {Syventävä esimerkki}`, kept in data-section)."""
+    return rf'<h2[^>]*>{re.escape(T("sections.Esimerkki"))}</h2>|<h2>{DEEPER}</h2>|<h2 data-section="{DEEPER}">[^<]*</h2>'
 
 
 def staged_example(lesson_html):
-    """Worked example in stages. In lesson.md the solution of `## Esimerkki` is split by lines `<!-- vaihe -->`:
-    the part before the first marker is the problem, each later part one stage of the solution. The page shows
-    the problem and stage 1, and a button reveals the next stage (lesson.js). Without JavaScript, and in print,
-    every stage is visible. The problem sits in its own framed box (.example-task), the steps under it in the reading
-    column at every width (site.css .example, teacher 2026-11-03)."""
-    m = re.search(rf"(<h2[^>]*>{re.escape(T('sections.Esimerkki'))}</h2>)(.*?)(?=<h2|<section|\Z)", lesson_html, flags=re.S)
-    if not m or STEP not in m.group(2): return lesson_html
-    parts = [p.strip() for p in m.group(2).split(STEP)]
-    n = len(parts) - 1
-    steps = "".join(f'<div class="step" data-step="{i}"><p class="step-label">{T("lesson.example_step", i=i, n=n)}</p>{p}</div>'
-                    for i, p in enumerate(parts[1:], 1))
-    body = (f'<div class="example"><div class="example-task"><p class="example-label">{T("lesson.example_task")}</p>{parts[0]}</div>'
-            f'<div class="worked" data-steps="{n}">{steps}'
-            f'<p class="step-controls"><button type="button" class="next-step">{T("lesson.example_next")}</button> '
-            f'<button type="button" class="all-steps">{T("lesson.example_all")}</button></p></div></div>')
-    return lesson_html[:m.start(2)] + body + lesson_html[m.end(2):]
+    """Worked example in stages. In lesson.md the solution of `## Esimerkki` (and of `## Syventävä esimerkki`) is split by
+    lines `<!-- vaihe -->`: the part before the first marker is the problem, each later part one stage of the solution.
+    The page shows the problem and stage 1, and a button reveals the next stage (lesson.js). Without JavaScript, and in
+    print, every stage is visible. The problem sits in its own framed box (.example-task), the steps under it in the
+    reading column at every width (site.css .example, teacher 2026-11-03)."""
+    def stage(m):
+        if STEP not in m.group(2): return m.group(0)
+        parts = [p.strip() for p in m.group(2).split(STEP)]
+        n = len(parts) - 1
+        steps = "".join(f'<div class="step" data-step="{i}"><p class="step-label">{T("lesson.example_step", i=i, n=n)}</p>{p}</div>'
+                        for i, p in enumerate(parts[1:], 1))
+        return (m.group(1) + f'<div class="example"><div class="example-task"><p class="example-label">{T("lesson.example_task")}</p>{parts[0]}</div>'
+                f'<div class="worked" data-steps="{n}">{steps}'
+                f'<p class="step-controls"><button type="button" class="next-step">{T("lesson.example_next")}</button> '
+                f'<button type="button" class="all-steps">{T("lesson.example_all")}</button></p></div></div>')
+    return re.sub(rf"({example_heading()})(.*?)(?=<h2|<section|\Z)", stage, lesson_html, flags=re.S)
 
 
 BOX_SECTIONS = ("Yleinen virhekäsitys", "Tiivistelmä")
@@ -503,7 +510,7 @@ def fig_rows(html):
         before = "".join(out)
         in_box = before.count("<details") > before.count("</details>")
         # the steps of the worked example run in a narrower column under their problem (site.css .example; a grid there gave 298 px to the text): the unit stands stacked
-        in_box = in_box or re.search(rf"<h2[^>]*>{re.escape(T('sections.Esimerkki'))}</h2>(?:(?!<h2).)*\Z", before, flags=re.S) is not None
+        in_box = in_box or re.search(rf"(?:{example_heading()})(?:(?!<h2).)*\Z", before, flags=re.S) is not None
         side = False
         if not in_box:
             h, more = fig_height(fig), ""
@@ -839,15 +846,17 @@ def solution_html(text):
 
 
 def example_md(lesson_md):
-    """The worked example's stages with their long chains in display rows, as in a solution (mathlayout)."""
-    m = re.search(rf"^## {re.escape(T('sections.Esimerkki'))}\n(.*?)(?=^## |\Z)", lesson_md, flags=re.S | re.M)
-    if not m or STEP not in m.group(1): return lesson_md
+    """The worked examples' stages with their long chains in display rows, as in a solution (mathlayout)."""
     def stage(part):
         h = re.match(r"\s*\*\*([^*\n]+?)[:.]\*\*", part)
         if not h or h.group(1).strip() not in T("lesson.solution_display_steps"): return part
         body = mathlayout.display_chains(part[h.end():])
         return part[:h.end()] + ("\n\n" if body.startswith("<div") else " ") + body + "\n\n"   # a block is not set inside the label's paragraph
-    return lesson_md[:m.start(1)] + STEP.join(stage(p) for p in m.group(1).split(STEP)) + lesson_md[m.end(1):]
+    def section(m):
+        if STEP not in m.group(2): return m.group(0)
+        return m.group(1) + STEP.join(stage(p) for p in m.group(2).split(STEP))
+    heads = rf"{re.escape(T('sections.Esimerkki'))}|{DEEPER}|[^\n]*\{{{DEEPER}\}}"
+    return re.sub(rf"^(## (?:{heads})\n)(.*?)(?=^## |\Z)", section, lesson_md, flags=re.S | re.M)
 
 
 def solutions_of(text):
@@ -1570,6 +1579,7 @@ def build_language(lang):
     # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
     # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
     rutiini_built = set(); rutiini_links = {}
+    rutiini_sivu.prewarm([c for c in [*curriculum, *local_courses.load()] if not c.startswith("_")])   # the tables in parallel; data() below reads them
     for code in [*curriculum, *local_courses.load()]:   # the local review course FY9 too (46.9; its link is in the start block, valmentaja.row_html)
         if code.startswith("_"): continue
         for tid, why in rutiini_sivu.published(code)[1]: print(f"WARNING {code} routine template {tid} left out ({why})")   # the three-review gate (46.3, plan part 9)

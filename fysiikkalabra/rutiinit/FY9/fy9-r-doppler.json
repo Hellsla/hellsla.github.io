@@ -1,0 +1,348 @@
+{
+ "v": 1,
+ "id": "fy9-r-doppler",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-aallot"
+ ],
+ "taito": "dopplerin-ilmio",
+ "siemen": 20261503,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "dp-lahestyy",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f0": {
+     "yksikko": "Hz",
+     "sn": 3
+    },
+    "vl": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ambulanssi",
+     "alue": {
+      "f0": [
+       "600",
+       "900"
+      ],
+      "vl": [
+       "15.0",
+       "30.0"
+      ],
+      "v": [
+       "340",
+       "340"
+      ]
+     }
+    },
+    {
+     "id": "juna",
+     "alue": {
+      "f0": [
+       "300",
+       "500"
+      ],
+      "vl": [
+       "20.0",
+       "40.0"
+      ],
+      "v": [
+       "340",
+       "340"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f0 * v / (v - vl)",
+    "yksikko": "Hz",
+    "sn": [
+     "f0",
+     "vl",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "dp-merkki-l",
+     "kaava": "f0 * v / (v + vl)"
+    },
+    {
+     "id": "dp-osoittaja-l",
+     "kaava": "f0 * vl / (v - vl)"
+    }
+   ]
+  },
+  {
+   "id": "dp-loittonee",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f0": {
+     "yksikko": "Hz",
+     "sn": 3
+    },
+    "vl": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "ambulanssi",
+     "alue": {
+      "f0": [
+       "600",
+       "900"
+      ],
+      "vl": [
+       "15.0",
+       "30.0"
+      ],
+      "v": [
+       "340",
+       "340"
+      ]
+     }
+    },
+    {
+     "id": "juna",
+     "alue": {
+      "f0": [
+       "300",
+       "500"
+      ],
+      "vl": [
+       "20.0",
+       "40.0"
+      ],
+      "v": [
+       "340",
+       "340"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f0 * v / (v + vl)",
+    "yksikko": "Hz",
+    "sn": [
+     "f0",
+     "vl",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "dp-merkki-p",
+     "kaava": "f0 * v / (v - vl)"
+    },
+    {
+     "id": "dp-osoittaja-p",
+     "kaava": "f0 * vl / (v + vl)"
+    }
+   ]
+  },
+  {
+   "id": "dp-havaitsija",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f0": {
+     "yksikko": "Hz",
+     "sn": 3
+    },
+    "vh": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "auto",
+     "alue": {
+      "f0": [
+       "400",
+       "600"
+      ],
+      "vh": [
+       "15.0",
+       "30.0"
+      ],
+      "v": [
+       "340",
+       "340"
+      ]
+     }
+    },
+    {
+     "id": "mopo",
+     "alue": {
+      "f0": [
+       "400",
+       "900"
+      ],
+      "vh": [
+       "10.0",
+       "12.5"
+      ],
+      "v": [
+       "340",
+       "340"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f0 * (v + vh) / v",
+    "yksikko": "Hz",
+    "sn": [
+     "f0",
+     "vh",
+     "v"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "dp-merkki-h",
+     "kaava": "f0 * (v - vh) / v"
+    },
+    {
+     "id": "dp-osoittaja-h",
+     "kaava": "f0 * vh / v"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "dp-lahestyy",
+   "syote": {
+    "f0": "750",
+    "vl": "20.0",
+    "v": "340"
+   },
+   "vastaus": "797"
+  },
+  {
+   "variantti": "dp-lahestyy",
+   "syote": {
+    "f0": "600",
+    "vl": "15.0",
+    "v": "340"
+   },
+   "vastaus": "628"
+  },
+  {
+   "variantti": "dp-lahestyy",
+   "syote": {
+    "f0": "500",
+    "vl": "40.0",
+    "v": "340"
+   },
+   "vastaus": "567"
+  },
+  {
+   "variantti": "dp-lahestyy",
+   "syote": {
+    "f0": "440",
+    "vl": "27.5",
+    "v": "340"
+   },
+   "vastaus": "479"
+  },
+  {
+   "variantti": "dp-loittonee",
+   "syote": {
+    "f0": "750",
+    "vl": "20.0",
+    "v": "340"
+   },
+   "vastaus": "708"
+  },
+  {
+   "variantti": "dp-loittonee",
+   "syote": {
+    "f0": "600",
+    "vl": "15.0",
+    "v": "340"
+   },
+   "vastaus": "575"
+  },
+  {
+   "variantti": "dp-loittonee",
+   "syote": {
+    "f0": "500",
+    "vl": "40.0",
+    "v": "340"
+   },
+   "vastaus": "447"
+  },
+  {
+   "variantti": "dp-loittonee",
+   "syote": {
+    "f0": "440",
+    "vl": "27.5",
+    "v": "340"
+   },
+   "vastaus": "407"
+  },
+  {
+   "variantti": "dp-havaitsija",
+   "syote": {
+    "f0": "500",
+    "vh": "20.0",
+    "v": "340"
+   },
+   "vastaus": "529"
+  },
+  {
+   "variantti": "dp-havaitsija",
+   "syote": {
+    "f0": "400",
+    "vh": "10.0",
+    "v": "340"
+   },
+   "vastaus": "412"
+  },
+  {
+   "variantti": "dp-havaitsija",
+   "syote": {
+    "f0": "900",
+    "vh": "12.5",
+    "v": "340"
+   },
+   "vastaus": "933"
+  },
+  {
+   "variantti": "dp-havaitsija",
+   "syote": {
+    "f0": "520",
+    "vh": "25.0",
+    "v": "340"
+   },
+   "vastaus": "558"
+  }
+ ]
+}

@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: fc82c9cd6b6b03e6
+CONTENT-HASH: 51ea5c9e09ad0244
 
 ## Blocking
 
 ## Polish
-- exercises.json:232 (fy1-1-L1-11, option $10^{4}$) — the stated error, "the difference of the powers of ten was counted as four steps", is not a natural slip. The back-computed atom diameter ($7\cdot10^{-9}\,\text{m}$, 70 times too large) is right. — Name a slip a student really makes, for example "the hair taken as $10^{-6}\,\text{m}$ (1 µm) instead of $10^{-4}\,\text{m}$".
+- solutions.md:176 (fy1-1-L2-06, Answer) — the reason given for $10^{21}$ is still that 9.46 is "closer to 10 than to 1", while the changed Principle uses the limit 3. Same result here, but as a general rule closeness fails for factors 3…5.5 (C) — write "the factor 9.46 is over 3".
+- exercises.json:156 (fy1-1-L1-11, option $10^{4}$) — "counted as four steps" is not a natural slip; the back-computed diameter is right — name a slip a student really makes, for example the hair taken as $10^{-6}\,\text{m}$.
 
 ## Checked
-- Recomputed every numeric answer in one script against answers.py and exercises.json, for example L1-04 $2.5\cdot10^{4}$, L2-01 930, L2-04 1.31 million, L2-07 0.102 mm, L3-04 1.19 billion and L3-05 142.5 AU. All agree and the tolerances fit.
-- L1-11: $N = d_\text{hair}/d_\text{atom} = 7\cdot10^{5}$, mantissa 7, so $10^{6}$. This is the one correct option. R1: 7 is outside 2.5…3.5. R2: the extremes $4.5\cdot10^{5}$ and $1.1\cdot10^{6}$ both give $10^{6}$. answers.py asserts this and runs.
-- L1-11 wrong options: $10^{5}$ (7·10⁵ read without rounding up, factors 1.4 and 7 right) and $10^{8}$ (diameter taken as 1 pm, so $7\cdot10^{7}$) each name a real error with the right number.
-- Round 1 polish is fixed: the reasonableness line now says $7\cdot10^{5}$ and six steps, and the "nucleus" remark is gone.
-- The ranges are defensible: hair 50–100 µm, H atom about 0.9–1.1·10⁻¹⁰ m.
-- L1-09 distractor factors (×4 gives 100 times larger, ×0.39 gives about 1000 times, ×39 000 gives 1/100) are right.
-- L2-05: the 1.0 m point is 15.05 AU. Uranus is closest (4.15 AU against 5.47 AU).
-- L3-05: $d_0 = 119.0\,\text{AU}$ is cited (Burlaga 2019). The distance from the Sun against the distance from the Earth (±1 AU) is handled correctly.
-- The solutions are symbolic first, and the order-of-magnitude rule (a > 3) is the glossary's.
-- The options are short powers of ten and fit 360 px.
+- Delta: only the Principle of fy1-1-L2-06 changed ("nearest power of ten" → "a power of ten", limits about 3 kept). The rest was not reviewed again.
+- Recomputed with the factor-3 rule: human 1.7 → 10^0, Earth 1.27 → 10^7, Sun 1.39 → 10^9, Milky Way 9.46 → 10^21 m; difference 21 = key and answers.py.
+- The new Principle agrees with the task, the Substitution row and the reasonableness check (9.46e20/1.7 = 5.6e20 → 10^21).
+- fy1-1-L1-11 uses the same rule: N = 7·10^5, 7 > 3 → 10^6 = key.
+- answers.py runs. The hash was the same at the start and the end.

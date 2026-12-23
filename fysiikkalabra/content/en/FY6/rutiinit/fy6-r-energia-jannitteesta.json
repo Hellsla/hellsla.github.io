@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Energy from a voltage",
+ "variantit": {
+  "ioni": {
+   "tilanne": {
+    "alfa": "An alpha particle (charge $2e$) is accelerated from rest through a voltage of ${{U}}\\,\\text{kV}$.",
+    "ioni": "An ion with charge $3e$ is accelerated from rest through a voltage of ${{U}}\\,\\text{kV}$."
+   },
+   "kysymys": "How much kinetic energy does it gain, in kiloelectronvolts?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{kV}$ and charge $q={{q}}e$. Asked: the kinetic energy.",
+    "**Principle.** The work done by the electric field becomes the particle's kinetic energy.",
+    "**Formula.** $\\Delta E=qU$",
+    "**Conversion.** $1\\,\\text{keV}$ is the energy a charge $e$ gains through $1\\,\\text{kV}$.",
+    "**Substitution.** $\\Delta E={{q}}e\\cdot {{U}}\\,\\text{kV}$",
+    "**Answer.** $\\Delta E={{a}}\\,\\text{keV}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The energy is proportional to both the charge and the voltage."
+   ],
+   "kuva_alt": "Drawing: two oppositely charged plates with field lines and a positive particle between them."
+  },
+  "pallo": {
+   "tilanne": "A small ball with charge $+{{Q}}\\,\\text{nC}$ moves from one plate to the other when the voltage between the plates is ${{U}}\\,\\text{kV}$.",
+   "kysymys": "How much work does the electric field do on the ball? Answer in microjoules.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $q={{Q}}\\,\\text{nC}$ and $U={{U}}\\,\\text{kV}$. Asked: the work $W$.",
+    "**Principle.** The work done by the field is charge times voltage.",
+    "**Formula.** $W=qU$",
+    "**Conversion.** $1\\,\\text{nC}\\cdot 1\\,\\text{kV}=10^{-9}\\,\\text{C}\\cdot 10^{3}\\,\\text{V}=1\\,\\mu\\text{J}$",
+    "**Substitution.** $W={{Q}}\\,\\text{nC}\\cdot {{U}}\\,\\text{kV}$",
+    "**Answer.** $W={{a}}\\,\\mu\\text{J}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** A small charge gives little work even at a high voltage."
+   ],
+   "kuva_alt": "Drawing: two oppositely charged plates with field lines and a positive particle between them."
+  }
+ },
+ "virheet": {
+  "ioni-yksi-e": "The particle carries several elementary charges, not one.",
+  "ioni-kv": "This is in electronvolts. The question asks for kiloelectronvolts.",
+  "pallo-jako": "The charge was divided by the voltage. The work is $W=qU$."
+ }
+}

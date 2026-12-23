@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "nimi": "Kalteva taso: painon komponentit",
+ "variantit": {
+  "komponentti": {
+   "kysymys": "Kuinka suuri on painon rinteen suuntainen komponentti $G_x$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\alpha={{alpha}}^\\circ$, $g={{g}}\\,\\text{m/s}^2$. Kysytty: komponentti $G_x$.",
+    "**Periaate.** Paino $G=mg$ osoittaa suoraan alas. Se jaetaan rinteen suuntaiseen ja rinnettä vastaan kohtisuoraan komponenttiin. Painon ja kohtisuoran komponentin välinen kulma on $\\alpha$.",
+    "**Kaava.** $G_x=mg\\sin\\alpha$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja kulma asteina.",
+    "**Sijoitus.** $G_x={{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2\\cdot\\sin {{alpha}}^\\circ$",
+    "**Vastaus.** $G_x={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** $G_x$ on pienempi kuin koko paino $mg$, ja se kasvaa, kun rinne jyrkkenee."
+   ],
+   "tilanne": {
+    "kelkka": "Kelkka, jonka massa on $m={{m}}\\,\\text{kg}$, liukuu jäistä mäkeä alas. Mäen kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "karry": "Kärry, jonka massa on $m={{m}}\\,\\text{kg}$, liukuu kaltevaa kiskoa alas. Kiskon kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "laatikko": "Laatikko, jonka massa on $m={{m}}\\,\\text{kg}$, liukuu liukasta lastaussiltaa alas. Sillan kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kuva_alt": "Vasemmalla laatikko liukuu kaltevalla tasolla, jonka kulma vaakatasoon nähden on α. Oikealla laatikon voimakuvio: paino G suoraan alas, tukivoima N kohtisuoraan pinnasta ylöspäin sekä painon komponentit G_x rinteen suuntaisesti ja G_y kohtisuoraan pintaa vastaan. Painon ja komponentin G_y välinen kulma on α."
+  },
+  "tukivoima": {
+   "kysymys": "Kuinka suuri on tukivoima?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\alpha={{alpha}}^\\circ$, $g={{g}}\\,\\text{m/s}^2$. Kysytty: tukivoima $N$.",
+    "**Periaate.** Kappale ei liiku eikä kiihdy rinnettä vastaan kohtisuorassa suunnassa. Siksi tukivoima on yhtä suuri kuin painon tätä suuntaa vastaava komponentti $G_y$.",
+    "**Kaava.** $N=G_y=mg\\cos\\alpha$",
+    "**Muunnokset.** Ei tarvita: massa on kilogrammoina ja kulma asteina.",
+    "**Sijoitus.** $N={{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2\\cdot\\cos {{alpha}}^\\circ$",
+    "**Vastaus.** $N={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Rinteellä tukivoima on pienempi kuin paino $mg$."
+   ],
+   "tilanne": {
+    "kelkka": "Kelkka, jonka massa on $m={{m}}\\,\\text{kg}$, liukuu jäistä mäkeä alas. Mäen kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "karry": "Kärry, jonka massa on $m={{m}}\\,\\text{kg}$, liukuu kaltevaa kiskoa alas. Kiskon kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$.",
+    "laatikko": "Laatikko, jonka massa on $m={{m}}\\,\\text{kg}$, liukuu liukasta lastaussiltaa alas. Sillan kaltevuuskulma on $\\alpha={{alpha}}^\\circ$. Kitkaa ja ilmanvastusta ei ole, ja $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kuva_alt": "Vasemmalla laatikko liukuu kaltevalla tasolla, jonka kulma vaakatasoon nähden on α. Oikealla laatikon voimakuvio: paino G suoraan alas, tukivoima N kohtisuoraan pinnasta ylöspäin sekä painon komponentit G_x rinteen suuntaisesti ja G_y kohtisuoraan pintaa vastaan. Painon ja komponentin G_y välinen kulma on α."
+  }
+ },
+ "virheet": {
+  "kt-vaihdettu": "Käytit kosinia. Painon ja kohtisuoran komponentin $G_y$ välinen kulma on $\\alpha$, joten rinteen suuntainen komponentti $G_x$ on kulman $\\alpha$ vastakkainen sivu: käytä siniä.",
+  "kt-massa": "Sijoitit massan painon paikalle. Komponentti lasketaan painosta $G=mg$, joka on newtoneina.",
+  "kt-paino": "Tämä on koko paino. Rinteen suuntainen komponentti on vain osa siitä: kerro paino kulman $\\alpha$ sinillä.",
+  "kn-vaihdettu": "Käytit siniä. Tukivoima vastaa rinnettä vastaan kohtisuoraa komponenttia $G_y$, joka on kulman $\\alpha$ viereinen sivu: käytä kosinia.",
+  "kn-paino": "Tämä on koko paino. Rinteellä tukivoima on vain painon rinnettä vastaan kohtisuoran komponentin suuruinen.",
+  "kn-massa": "Sijoitit massan painon paikalle. Komponentti lasketaan painosta $G=mg$."
+ }
+}

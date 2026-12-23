@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 930b39e0be1a50bf
+CONTENT-HASH: ec13be23da301546
 
 ## Blocking
 
-
 ## Polish
-- [Minor] hero picture flame-size cue: known finding left for the teacher, not failed.
+- [Minor] Pohjatiedot, `1 kWh = 3,6 MJ` item (390/1280 px) — the formula-only link gets no visible underline under KaTeX, unlike the other links, so only its colour shows it is a link — add a few words, e.g. "Yksi kilowattitunti on $1\,\text{kWh} = 3{,}6\,\text{MJ}$".
 
 ## Checked
-- Delta (Ennusta 2 rewording, chocolate example text): fy2-5-stage-ennusta-390-1, open-ennusta-1280-1, theory-1280-1 (figure beside paragraph, layout intact).
-- Maths and units in the changed prompt and feedback are LaTeX with thin space; no plain quantities; choices short and clear.
+- Own captures of the freshly built preview/fy2-5.html (packet captures stale): Prior knowledge box at 390 and 1280 px (two separate items, no stray parentheses, targets fy2-2 and fy2-3); no horizontal overflow or KaTeX errors.
+- 390 px: changed kWh hint, pellet model answer opened (formulas fit).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

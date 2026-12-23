@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: deb663a66b8d6c5b
+CONTENT-HASH: a1c1194c4279a408
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] exercises.json fy1-3-L1-10 — litre as \textsf{l} renders like the digit 1 ("150 l" reads as "1501") — write $\text{L}$ or the word litraa if the project convention allows.
-- [Minor] solutions.md fy1-3-L1-10 Mallivastaus — repeats the formula of Kaava; fine but could carry the estimate.
+- [Minor] solutions.md fy1-3-L1-10, Kysytty — the block now carries the rounding rule, and "Esimerkiksi $10^{2}\,\text{kg}$ on sata kiloa" reads as an example of the rule — move the rule to Periaate and keep the example with the definition.
 
 ## Checked
-- fy1-3-open-exercises-1280-9 and -10 (task 3-10 with feedback, full solution). Numbers and units LaTeX, no clipping, short options. Captures made by me; the rest of the set unchanged.
+- Delta: the changed sentence(s) in the worked solution fy1-3-L1-10. Easy-Finnish sentences are short and clear.
+- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
+- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

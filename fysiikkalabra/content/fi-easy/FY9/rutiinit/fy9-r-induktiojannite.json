@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Induktiojännite",
+ "variantit": {
+  "vuo": {
+   "tilanne": {
+    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$.",
+    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$.",
+    "generaattori": "Pienessä generaattorissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkee magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi). Vuo muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$ ajassa ${{dt}}\\,\\text{ms}$."
+   },
+   "kysymys": "Laske käämiin syntyvän jännitteen suuruus yksikössä $\\text{V}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $\\Delta\\Phi={{dF}}\\,\\text{mWb}$, $\\Delta t={{dt}}\\,\\text{ms}$. Kysytty: jännite $|e|$ yksikössä $\\text{V}$.",
+    "**Periaate.** Induktiolaki: käämiin syntyy jännite (induktiojännite), kun sen läpi kulkeva magneettivuo muuttuu. Kierrokset ovat peräkkäin, joten jännite on $N$ kertaa yhden kierroksen jännite.",
+    "**Kaava.** $|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
+    "**Muunnokset.** $\\Delta\\Phi={{dF}}\\cdot10^{-3}\\,\\text{Wb}$ ja $\\Delta t={{dt}}\\cdot10^{-3}\\,\\text{s}$.",
+    "**Laskeminen.** $|e|={{N}}\\cdot\\dfrac{ {{dF}}\\cdot10^{-3}\\,\\text{Wb} }{ {{dt}}\\cdot10^{-3}\\,\\text{s} }$",
+    "**Vastaus.** $|e|={{a}}\\,\\text{V}$. Kierrosluku on tarkka luku. Muissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksikkö: $\\text{Wb/s}=\\text{V}$. Kun vuo muuttuu nopeammin, jännite on suurempi."
+   ]
+  },
+  "kentta": {
+   "tilanne": {
+    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierrosten tasoa vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$.",
+    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierrosten tasoa vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$.",
+    "sahkomagneetti": "Sähkömagneetin vieressä on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Käämin poikkipinta-ala on ${{A}}\\,\\text{cm}^2$. Kenttä on kohtisuorassa kierrosten tasoa vastaan. Magneettivuon tiheys muuttuu tasaisesti ${{dB}}\\,\\text{mT}$ ajassa ${{dt}}\\,\\text{ms}$."
+   },
+   "kysymys": "Laske käämiin syntyvän jännitteen suuruus yksikössä $\\text{V}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $A={{A}}\\,\\text{cm}^2$, $\\Delta B={{dB}}\\,\\text{mT}$, $\\Delta t={{dt}}\\,\\text{ms}$. Kysytty: jännite $|e|$.",
+    "**Periaate.** Induktiolaki: käämiin syntyy jännite (induktiojännite), kun sen läpi kulkeva magneettivuo muuttuu. Kierrokset ovat peräkkäin, joten jännite on $N$ kertaa yhden kierroksen jännite. Kohtisuorassa kentässä $\\Phi=BA$. Ala $A$ ei muutu, joten $\\Delta\\Phi=A\\,\\Delta B$.",
+    "**Kaava.** $|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}=\\dfrac{NA\\,\\Delta B}{\\Delta t}$",
+    "**Muunnokset.** $A={{A}}\\cdot10^{-4}\\,\\text{m}^2$, $\\Delta B={{dB}}\\cdot10^{-3}\\,\\text{T}$ ja $\\Delta t={{dt}}\\cdot10^{-3}\\,\\text{s}$. Yhdessä $\\text{cm}^2\\cdot\\text{mT}=10^{-4}\\cdot10^{-3}\\,\\text{m}^2\\cdot\\text{T}=10^{-7}\\,\\text{T}\\cdot\\text{m}^2$.",
+    "**Laskeminen.** $|e|=\\dfrac{ {{N}}\\cdot{{A}}\\cdot{{dB}}\\cdot10^{-7}\\,\\text{T}\\cdot\\text{m}^2 }{ {{dt}}\\cdot10^{-3}\\,\\text{s} }$",
+    "**Vastaus.** $|e|={{a}}\\,\\text{V}$. Kierrosluku on tarkka luku. Muissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yksikkö: $\\text{T}\\cdot\\text{m}^2/\\text{s}=\\text{V}$. Suurempi käämi tai nopeampi muutos antaa suuremman jännitteen."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "labra": "Laboratoriokokeessa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$.",
+    "sensori": "Anturissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$.",
+    "generaattori": "Pienessä generaattorissa on käämi (rulla johdinta). Siinä on ${{N}}$ kierrosta. Jokaisen kierroksen läpi kulkeva magneettivuo (kertoo, paljonko kenttää menee kierroksen läpi) muuttuu tasaisesti ${{dF}}\\,\\text{mWb}$. Silloin käämiin syntyy jännite, jonka suuruus on ${{U}}\\,\\text{V}$."
+   },
+   "kysymys": "Laske, kuinka kauan vuon muutos kestää, yksikössä $\\text{ms}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $\\Delta\\Phi={{dF}}\\,\\text{mWb}$, $|e|={{U}}\\,\\text{V}$. Kysytty: aika $\\Delta t$ yksikössä $\\text{ms}$.",
+    "**Periaate.** Induktiolaki: käämiin syntyy jännite (induktiojännite), kun sen läpi kulkeva magneettivuo muuttuu. Kierrokset ovat peräkkäin, joten jännite on $N$ kertaa yhden kierroksen jännite.",
+    "**Kaava.** $|e|=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}\\ \\Rightarrow\\ \\Delta t=\\dfrac{N\\,|\\Delta\\Phi|}{|e|}$",
+    "**Muunnokset.** $\\Delta\\Phi={{dF}}\\cdot10^{-3}\\,\\text{Wb}$. Saat tuloksen sekunteina. Muunna se millisekunneiksi.",
+    "**Laskeminen.** $\\Delta t=\\dfrac{ {{N}}\\cdot{{dF}}\\cdot10^{-3}\\,\\text{Wb} }{ {{U}}\\,\\text{V} }$",
+    "**Vastaus.** $\\Delta t={{a}}\\,\\text{ms}$. Kierrosluku on tarkka luku. Muissa luvuissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Jos sama muutos tapahtuu lyhyemmässä ajassa, jännite on suurempi. Yksikkö: $\\text{Wb/V}=\\text{s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "vuo-mwb": "Vuon muutos on vielä millivebereinä. Muunna se vebereiksi: $1\\,\\text{mWb}=0{,}001\\,\\text{Wb}$.",
+  "vuo-ei-n": "Tämä on vain yhden kierroksen jännite. Kerro se kierrosluvulla $N$.",
+  "kentta-cm2": "Pinta-ala on vielä neliösenttimetreinä. Muunna: $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
+  "kentta-cm2-sata": "Muunnoskerroin on väärä. Pinta-ala on neliö: $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$, ei $10^{-2}\\,\\text{m}^2$.",
+  "kentta-mt": "Luku on vielä milliteslalukuna. Muunna: $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
+  "kentta-ei-n": "Tämä on vain yhden kierroksen jännite. Kerro se kierrosluvulla $N$.",
+  "aika-s": "Tulos on vielä sekunteina. Kysytty yksikkö on millisekunti: $1\\,\\text{s}=1000\\,\\text{ms}$.",
+  "aika-mwb": "Vuon muutos on vielä millivebereinä. Muunna: $1\\,\\text{mWb}=0{,}001\\,\\text{Wb}$."
+ }
+}

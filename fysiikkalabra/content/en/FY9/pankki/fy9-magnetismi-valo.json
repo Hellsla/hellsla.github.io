@@ -842,7 +842,7 @@
     "fy7-8"
    ],
    "nimi": "Power loss in a transmission line",
-   "kysymys": "A power of $5.0\\,\\text{MW}$ is transmitted along a power line at a voltage of $110\\,\\text{kV}$. The resistance of the line is $8.0\\,\\Omega$. Calculate the power loss in the line that is converted to heat, in kilowatts.",
+   "kysymys": "A power of $5.0\\,\\text{MW}$ is transmitted along a power line at a voltage of $110\\,\\text{kV}$. The resistance of the line is $8.0\\,\\Omega$. Calculate the power loss that is converted into internal energy of the line, in kilowatts.",
    "answer": 16.5289,
    "unit": "kW",
    "tolerance": 0.03,

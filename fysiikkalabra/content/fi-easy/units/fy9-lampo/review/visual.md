@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4ce9c3b42266236f
-
-Delta review of the changed tasks under B 312; the rest not re-judged.
+CONTENT-HASH: 5b2d7e99e752de22
 
 ## Blocking
 None.
 
 ## Polish
-- s8 part d units_precision writes the result as $m \approx 0{,}101\,\text{kg}$ (plain m) while the calculation criterion now uses m_jäljellä / m_left; using the same symbol would be tidier (optional).
+- [Minor] sovella s9 (huurtuva juomalasi) — the task now gives $70{,}0\,\%$ and $40{,}0\,\text{m}^3$ (en: decimal points), while hints and solutions still write $70\,\%$ and $40\,\text{m}^3$ — use the same precision in the given-data lines.
 
 ## Checked
-- s8 part d: second formula's left-hand symbol is now m_jäljellä / m_left (matches the model solution); the equation, calculation and units_precision texts are consistent.
-- Changed criteria in s7 and s8: LaTeX for numbers with units, thin spaces, decimal comma / point, no malformed formulas.
+- Delta B 614/616: changed text read in the word diff; teacher-guide or solution text only, no figure or layout change (not screenshotted).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -23,13 +23,19 @@ def strings(node):
         for v in node: yield from strings(v)
 
 code = ROOT / "lessons" / folder.resolve().parent.name / folder.resolve().name
-frags = []
+# the colour macros of the lesson slides (oppituntikalvot.py KATEX_CONFIG), known in kalvot.json only
+SLIDE_MACROS = {chr(92) + n: chr(92) + "htmlClass{" + n + "}{#1}" for n in ("qv", "qa", "qf", "qn")}
+frags, slide_frags = [], []
 for f in sorted(folder.glob("*.md")) + sorted(folder.glob("exercises/*.md")) + (sorted(code.glob("*.md")) if code.is_dir() else []):
     frags += fragments(f.read_text())
 for f in sorted(folder.glob("*.json")) + sorted(folder.glob("exercises/*.json")):
-    for s in strings(json.loads(f.read_text())): frags += fragments(s)
+    for s in strings(json.loads(f.read_text())): (slide_frags if f.name == "kalvot.json" else frags).extend(fragments(s))
 katex = (ROOT / "templates/vendor/katex/katex.min.js").resolve()
-js = "const k=require(%s);let bad=0;for(const s of %s){try{k.renderToString(s,{throwOnError:true})}catch(e){bad++;console.log('BAD:',s,'->',e.message.split('\\n')[0])}}console.log(bad?bad+' bad':'all LaTeX ok ('+%d+' fragments)')" % (json.dumps(str(katex)), json.dumps(frags), len(frags))
+js = ("const k=require(%s);let bad=0;"
+      "const check=(list,o)=>{for(const s of list){try{k.renderToString(s,o())}catch(e){bad++;console.log('BAD:',s,'->',e.message.split('\\n')[0])}}};"
+      "check(%s,()=>({throwOnError:true}));"
+      "check(%s,()=>({throwOnError:true,trust:true,strict:'ignore',macros:%s}));"
+      "console.log(bad?bad+' bad':'all LaTeX ok ('+%d+' fragments)')") % (json.dumps(str(katex)), json.dumps(frags), json.dumps(slide_frags), json.dumps(SLIDE_MACROS), len(frags) + len(slide_frags))
 r = subprocess.run(["node", "-e", js], capture_output=True, text=True)
 print(r.stdout.strip() or r.stderr.strip())
 sys.exit(1 if "BAD:" in r.stdout else 0)

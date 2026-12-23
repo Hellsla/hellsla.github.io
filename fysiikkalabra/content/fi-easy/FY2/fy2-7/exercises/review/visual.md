@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 49df6a58b4ea100d
-SCOPE: delta added-exercise from fdb80f05d22b84c9 base 16be6589b711
+CONTENT-HASH: 238410ca7cc62650
 
 ## Blocking
 - none
@@ -9,7 +8,8 @@ SCOPE: delta added-exercise from fdb80f05d22b84c9 base 16be6589b711
 - none
 
 ## Checked
-- Delta fy2-7-L2-11: fy2-7-open-exercises-L2-1280-14.png (full solution, Järkevyys). Earlier blocking fixed: "Joule on pieni yksikkö" and "gigajoulea" now correct; maths renders cleanly, no clipping. Source text checked for the choices and reasons.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L2-11 card (four reworded options, all feedback).
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

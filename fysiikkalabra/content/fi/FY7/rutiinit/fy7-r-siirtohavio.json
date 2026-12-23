@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "nimi": "Siirtojohdon tehohäviö",
+ "variantit": {
+  "virta": {
+   "tilanne": {
+    "linja": "Voimalaitos lähettää siirtojohtoon tehon ${{P}}\\,\\text{MW}$ jännitteellä ${{U}}\\,\\text{kV}$."
+   },
+   "kysymys": "Kuinka suuri virta johdossa kulkee?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{MW}$, $U={{U}}\\,\\text{kV}$. Kysytty: virta $I$.",
+    "**Periaate.** Sähköteho on jännitteen ja virran tulo.",
+    "**Kaava.** $P=UI\\;\\Rightarrow\\; I=\\dfrac{P}{U}$",
+    "**Muunnokset.** $1\\,\\text{MW}=10^{6}\\,\\text{W}$ ja $1\\,\\text{kV}=1000\\,\\text{V}$.",
+    "**Sijoitus.** $I=\\dfrac{ {{P}}\\cdot10^{6}\\,\\text{W}}{ {{U}}\\cdot1000\\,\\text{V}}$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Suuri jännite pitää virran pienenä, vaikka teho on suuri."
+   ],
+   "kuva_alt": "Sähkönsiirto: voimalaitokselta muuntajan kautta suurjännitelinjaa pitkin muuntoasemille ja kotiin."
+  },
+  "havio": {
+   "tilanne": {
+    "linja": "Voimalaitos lähettää tehon ${{P}}\\,\\text{MW}$ jännitteellä ${{U}}\\,\\text{kV}$. Johtimien yhteisresistanssi (meno ja paluu) on ${{R}}\\,\\Omega$."
+   },
+   "kysymys": "Kuinka suuri on johdon tehohäviö? Vastaa yksikössä $\\text{kW}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $P={{P}}\\,\\text{MW}$, $U={{U}}\\,\\text{kV}$, $R={{R}}\\,\\Omega$. Kysytty: tehohäviö $P_\\text{h}$.",
+    "**Periaate.** Johdossa sähköenergiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön. Häviöteho riippuu virran neliöstä.",
+    "**Kaava.** $I=\\dfrac{P}{U}$ ja $P_\\text{h}=RI^2=R\\left(\\dfrac{P}{U}\\right)^2$",
+    "**Muunnokset.** $1\\,\\text{MW}=10^{6}\\,\\text{W}$ ja $1\\,\\text{kV}=1000\\,\\text{V}$. Tulos muunnetaan kilowateiksi.",
+    "**Sijoitus.** $P_\\text{h}={{R}}\\,\\Omega\\cdot\\left(\\dfrac{ {{P}}\\cdot10^{6}\\,\\text{W}}{ {{U}}\\cdot1000\\,\\text{V}}\\right)^2$",
+    "**Vastaus.** $P_\\text{h}={{a}}\\,\\text{kW}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Häviö on vain pieni osa siirretystä tehosta."
+   ],
+   "kuva_alt": "Sähkönsiirto: voimalaitokselta muuntajan kautta suurjännitelinjaa pitkin muuntoasemille ja kotiin."
+  },
+  "kaksinkertainen": {
+   "tilanne": {
+    "linja": "Sama teho siirretään samaa johtoa pitkin kaksinkertaisella jännitteellä."
+   },
+   "kysymys": "Miten johdon tehohäviö muuttuu?",
+   "vaihtoehdot": {
+    "neljasosa": "Se pienenee neljäsosaan.",
+    "puolet": "Se pienenee puoleen.",
+    "nelja": "Se nelinkertaistuu."
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: sama teho ja johto, jännite kaksinkertainen. Kysytty: häviötehon muutos.",
+    "**Periaate.** Häviöteho on $P_\\text{h}=RI^2$, ja virta on $I=P/U$.",
+    "**Kaava.** $P_\\text{h}=R\\left(\\dfrac{P}{U}\\right)^2$",
+    "**Muunnokset.** Ei tarvita.",
+    "**Sijoitus.** Kun $U$ on kaksinkertainen, $I$ on puolet ja $I^2$ neljäsosa.",
+    "**Vastaus.** Häviöteho pienenee neljäsosaan.",
+    "**Järkevyys.** Siksi sähkö siirretään pitkät matkat suurella jännitteellä."
+   ],
+   "kuva_alt": "Sähkönsiirto: voimalaitokselta muuntajan kautta suurjännitelinjaa pitkin muuntoasemille ja kotiin."
+  }
+ },
+ "virheet": {
+  "virta-etuliite": "Tarkista etuliitteet: mega on miljoona ja kilo tuhat.",
+  "havio-UR": "Siirtojännite ei ole johdossa oleva jännitehäviö. Laske ensin virta ja sitten $RI^2$.",
+  "havio-nelio": "Häviötehossa virta on korotettava toiseen potenssiin."
+ }
+}

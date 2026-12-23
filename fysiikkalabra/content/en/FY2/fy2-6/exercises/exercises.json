@@ -155,7 +155,7 @@
       "answer": 23,
       "unit": "percentage points",
       "tolerance": 0.02,
-      "text": "The table gives, as example figures (an example data set, not the statistics of a real country), the electricity production of a country by source in two years ten years apart. Calculate the share of wind power in the total production for both years and the change in the share. Give the answer as the change in percentage points. Whose energy decreased the most, and what does this tell about the change in the production structure?",
+      "text": "The table gives, as example figures (an example data set, not the statistics of a real country), the electricity production of a country by source in two years ten years apart. Calculate the share of wind power in the total production for both years and the change in the share. Give the answer as the change in percentage points. For which production method did the energy decrease the most, and what does this tell about the change in the production structure?",
       "data": {
         "caption": "Electricity production of an example country by source",
         "columns": [
