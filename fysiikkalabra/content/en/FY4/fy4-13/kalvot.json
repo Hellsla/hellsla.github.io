@@ -25,6 +25,7 @@
   {
    "type": "ennusta",
    "id": "ennuste",
+   "box": "Predict",
    "title": "What is the free-body diagram of the descending mass?",
    "left": [
     {
@@ -58,6 +59,7 @@
   {
    "type": "kokeile",
    "id": "karry",
+   "box": "Try it",
    "title": "Cart and hanging mass: release them",
    "poster": "kalvo/plain",
    "notes": "Ask for a prediction first: do the cart and the hanging mass move the same distance? Start and compare $T$ and $G_2$. Change the masses."
@@ -65,6 +67,7 @@
   {
    "type": "muistiinpano",
    "id": "kytketyt",
+   "box": "Notes",
    "title": "Connected bodies",
    "cols": "c46",
    "left": [
@@ -111,6 +114,7 @@
   {
    "type": "muistiinpano",
    "id": "yhtalot",
+   "box": "Notes",
    "title": "Equations of motion: cart and hanging mass",
    "cols": "c46",
    "left": [
@@ -145,6 +149,7 @@
   {
    "type": "pohdi",
    "id": "pari",
+   "box": "Think about it",
    "title": "Are $T_1$ and $T_2$ an action–reaction pair?",
    "left": [
     {
@@ -168,6 +173,7 @@
   {
    "type": "muistiinpano",
    "id": "saanto",
+   "box": "Notes",
    "title": "The tension is not the weight of the hanging mass",
    "cols": "c46",
    "left": [
@@ -228,6 +234,7 @@
   {
    "type": "kokeile",
    "id": "kaksi",
+   "box": "Try it",
    "title": "Choose two hanging bodies: what about equal masses?",
    "poster": "kalvo/atwood",
    "notes": "Choose the situation 'two hanging bodies'. A prediction before you set $m_1 = m_2 = 0.50\\,\\text{kg}$: $\\qa{a} = 0$ and $\\qf{T} = mg$."
@@ -302,6 +309,7 @@
   {
    "type": "pohdi",
    "id": "raskas",
+   "box": "Think about it",
    "title": "The cart is heavier. How do $a$ and $T$ change?",
    "left": [
     {
@@ -359,6 +367,7 @@
   {
    "type": "pohdi",
    "id": "kertaus",
+   "box": "Think about it",
    "title": "Does the heavier body accelerate more?",
    "left": [
     {

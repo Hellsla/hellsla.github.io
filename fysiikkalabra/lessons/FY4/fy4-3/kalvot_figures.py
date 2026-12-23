@@ -2,6 +2,7 @@
 force diagrams (scripts/fbd.py): velocity blue, force red. Situation pictures carry no forces; forces are on force diagrams."""
 import pathlib
 import importlib.util
+import figlib
 from figlib import (Fig, INK, MUTED, WHITE, RULE, ICE, ICE_EDGE, GLASS, COLD, COLD_LIGHT, HOT, HOT_LIGHT, HEAT_LIGHT,
                     GOOD, SAND_LIGHT, SAND, SAND_DARK, ALUMINIUM, METAL_EDGE, IRON, COPPER)
 from fbd import FBD, ground, VELOCITY
@@ -296,16 +297,18 @@ def _from_body(name, moves):
 
 def auto():
     svg = _from_body("auto", {"F_v": (None, (72, 0))})
-    old = "nuoli tulee edestä, ja sen kärki on etupinnassa, johon ilma painaa"
+    old, new = (figlib.TEXTS.get(s, s) for s in ("nuoli tulee edestä, ja sen kärki on etupinnassa, johon ilma painaa",
+                                               "nuoli lähtee etupinnasta, johon ilma painaa, ja osoittaa taaksepäin"))
     assert old in svg
-    return svg.replace(old, "nuoli lähtee etupinnasta, johon ilma painaa, ja osoittaa taaksepäin")
+    return svg.replace(old, new)
 
 
 def kone():
     svg = _from_body("kone", {"F_v": (None, (106, 0)), "F_nosto": ((374, 176), (-46, 4))})
-    old = "nuoli tulee edestä, sen kärki on etureunassa, johon ilma painaa,"
+    old, new = (figlib.TEXTS.get(s, s) for s in ("nuoli tulee edestä, sen kärki on etureunassa, johon ilma painaa,",
+                                               "nuoli lähtee etureunasta, johon ilma painaa,"))
     assert old in svg
-    return svg.replace(old, "nuoli lähtee etureunasta, johon ilma painaa,")
+    return svg.replace(old, new)
 
 
 FIGURES = {"auto": auto, "kone": kone, "magnets": magnets, "skaters": skaters, "skaters-fbd": skaters_fbd, "systems": systems, "title": title, "box": box, "interactions": interactions, "bike": bike, "bike-fbd": bike_fbd, "pot": pot,

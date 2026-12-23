@@ -6,7 +6,7 @@
      "keys": ["**Hydropower:** from potential energy to electricity", "**Wind power:** from kinetic energy to electricity", "**Power** and **efficiency** $\\eta$"],
      "notes": "Ask: what do the power plants in the picture do to energy? Do they produce it out of nothing?"},
 
-    {"type": "pohdi", "id": "vuoksi", "title": "Same water, three times the power. Why?", "cols": "c46",
+    {"type": "pohdi", "id": "vuoksi", "box": "Think about it", "title": "Same water, three times the power. Why?", "cols": "c46",
      "left": [
        {"p": "The water of the Vuoksi flows first through the **Tainionkoski** and then through the **Imatra** power plant. So the flow rate is almost the same.", "f": false},
        {"p": "Heads: $24\\,\\text{m} : 7.8\\,\\text{m} \\approx {n:vuoksi-h-ratio:2}$."},
@@ -15,7 +15,7 @@
      "right": [{"fig": "kalvo/vuoksi", "f": false}],
      "notes": "Everyone guesses the explanation to a partner before the reveal. Ask: why can the rapids not be the explanation?"},
 
-    {"type": "tilanne", "id": "ketju", "title": "A hydropower plant converts energy", "cols": "c46",
+    {"type": "tilanne", "id": "ketju", "box": "Situation", "title": "A hydropower plant converts energy", "cols": "c46",
      "left": [
        {"p": "In the upper water $E_\\text{p} = mgh$: **potential energy**"},
        {"p": "→ in the pipe **kinetic energy**"},
@@ -26,7 +26,7 @@
      "right": [{"fig": "kalvo/vesivoimala", "crop": "0 30 600 325", "f": false}],
      "notes": "Theory slide. Ask at each stage: which form is the energy in now?"},
 
-    {"type": "muistiinpano", "id": "hyotysuhde", "title": "Efficiency", "cols": "c46",
+    {"type": "muistiinpano", "id": "hyotysuhde", "box": "Notes", "title": "Efficiency", "cols": "c46",
      "left": [
        {"p": "**Efficiency** is the ratio of the output power to the input power:", "f": false},
        {"math": "\\eta = \\frac{W_\\text{a}}{W_\\text{o}} = \\frac{P_\\text{a}}{P_\\text{o}}", "main": true},
@@ -36,7 +36,7 @@
      "right": [{"fig": "kalvo/flow", "f": false}],
      "notes": "Ask first: where does the $10\\,\\text{MW}$ go if energy does not disappear?"},
 
-    {"type": "muistiinpano", "id": "vesiteho", "title": "Power of a hydropower plant", "cols": "c46",
+    {"type": "muistiinpano", "id": "vesiteho", "box": "Notes", "title": "Power of a hydropower plant", "cols": "c46",
      "left": [
        {"p": "In time $t$: $m = \\rho V = \\rho Q t$, so $P_\\text{o} = \\dfrac{mgh}{t} = \\rho Q g h$.", "f": false},
        {"math": "P = \\eta \\rho Q g h", "main": true},
@@ -57,7 +57,7 @@
      "right": [{"fig": "kalvo/small", "f": false}],
      "notes": "Calculate it yourselves before the reveal. Point out: power (MW) and energy (MWh) are different quantities."},
 
-    {"type": "tilanne", "id": "tuuli", "title": "Wind carries kinetic energy", "cols": "c46",
+    {"type": "tilanne", "id": "tuuli", "box": "Situation", "title": "Wind carries kinetic energy", "cols": "c46",
      "left": [
        {"p": "The source of energy of a wind turbine is the **kinetic energy** of moving air.", "f": false},
        {"p": "Air is light: a cubic metre has a mass of about $1.25\\,\\text{kg}$. This is why the rotor has to be **large**."},
@@ -67,7 +67,7 @@
      "right": [{"img": "pics/fy4/middelgrunden-wind-farm.webp", "alt": "White wind turbines at sea behind a breakwater.", "f": false}],
      "notes": "Theory slide. Ask: why can the air not be stopped completely?"},
 
-    {"type": "tilanne", "id": "lierio", "title": "How much air flows through the rotor?", "cols": "c46",
+    {"type": "tilanne", "id": "lierio", "box": "Situation", "title": "How much air flows through the rotor?", "cols": "c46",
      "left": [
        {"p": "The **undisturbed wind** would carry through the swept area $A$ in time $t$ a cylinder of length $\\qv{v} t$:", "f": false},
        {"math": "m = \\rho A \\qv{v} t"},
@@ -78,7 +78,7 @@
      "right": [{"fig": "kalvo/ilmalierio", "crop": "10 55 590 300", "f": false}],
      "notes": "Theory slide. Ask before the reveal: what is the volume of the cylinder?"},
 
-    {"type": "muistiinpano", "id": "tuuliteho", "title": "Power of a wind turbine", "cols": "c46",
+    {"type": "muistiinpano", "id": "tuuliteho", "box": "Notes", "title": "Power of a wind turbine", "cols": "c46",
      "left": [
        {"math": "P = \\tfrac12 \\eta \\rho A \\qv{v}^3", "main": true, "f": false},
        {"symbols": [["$\\eta$", "efficiency $P : P_\\text{wind}$"], ["$\\rho$", "density of air"], ["$A$", "swept area $\\pi r^2$"], ["$\\qv{v}$", "undisturbed wind"]]},
@@ -88,7 +88,7 @@
      "right": [{"fig": "kalvo/rotor", "f": false}],
      "notes": "Stress: $v$ is the speed of the undisturbed wind, not the speed at the rotor."},
 
-    {"type": "ennusta", "id": "ennuste", "title": "The wind speed doubles. What happens to the power?", "cols": "c46",
+    {"type": "ennusta", "id": "ennuste", "box": "Predict", "title": "The wind speed doubles. What happens to the power?", "cols": "c46",
      "left": [
        {"p": "The same turbine, the efficiency stays the same and the power stays below the rated power.", "f": false},
        {"list": ["**A:** it doubles", "**B:** it becomes four times as large", "**C:** it becomes eight times as large"], "f": false},
@@ -97,7 +97,7 @@
      "right": [{"fig": "kalvo/double", "f": false}],
      "notes": "Everyone chooses and justifies the choice to a partner before the reveal."},
 
-    {"type": "tilanne", "id": "tehokayra", "title": "A real turbine: the power curve", "cols": "c46",
+    {"type": "tilanne", "id": "tehokayra", "box": "Situation", "title": "A real turbine: the power curve", "cols": "c46",
      "left": [
        {"p": "Below about $3\\text{–}4\\,\\text{m/s}$: no electricity."},
        {"p": "$5 \\to 10\\,\\text{m/s}$: the power grows ${n:v82-ratio-5-10:2}$ times (the efficiency improves slightly)."},
@@ -129,7 +129,7 @@
      "right": [{"fig": "kalvo/example", "f": false}],
      "notes": "Reasonableness: the power of the undisturbed wind is ${n:Pw:2}\\,\\text{MW}$, and less than half of it becomes electricity. Two significant figures, because $v$ and $\\eta$ are given to two."},
 
-    {"type": "pohdi", "id": "energia", "title": "Does a power plant produce energy?", "cols": "c46",
+    {"type": "pohdi", "id": "energia", "box": "Think about it", "title": "Does a power plant produce energy?", "cols": "c46",
      "left": [
        {"p": "People say that a power plant “produces” electricity. Where does the energy come from?", "f": false},
        {"p": "A power plant **converts** energy: a hydropower plant the $E_\\text{p}$ of water, a wind turbine the $E_\\text{k}$ of the wind."},
@@ -139,7 +139,7 @@
      "right": [{"img": "pics/fy4/fy4-15-hero.webp", "alt": "A hydropower plant in a river valley, wind turbines and a power line.", "f": false}],
      "notes": "Ask: where in the picture is the energy before the power plant, and where does it go?"},
 
-    {"type": "pohdi", "id": "kertaus", "title": "Review: what is doubled?", "cols": "c46",
+    {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "Review: what is doubled?", "cols": "c46",
      "left": [
        {"p": "By what factor does the power grow when the other quantities and $\\eta$ stay the same?", "f": false},
        {"p": "Hydropower plant, $h \\to 2h$: the power **doubles** ($P \\propto h$)."},

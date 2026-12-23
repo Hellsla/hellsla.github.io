@@ -7,7 +7,7 @@
      "keys": ["Position $x$ and displacement $\\Delta x$", "Velocity $v$ and its sign", "A straight line in the $(t, x)$ graph"],
      "notes": "First reveal the change in position in the picture, then the velocity. Ask: what should be measured from the cart so that the graph can be drawn?"},
 
-    {"type": "kokeile", "id": "karryt", "title": "Two carts and their graph", "poster": "kalvo/two-lines",
+    {"type": "kokeile", "id": "karryt", "box": "Try it", "title": "Two carts and their graph", "poster": "kalvo/two-lines",
      "notes": "Case 1. Start and pause in between. Ask: how does the difference in the carts' velocities show in the graph? The velocities are not shown as numbers."},
 
     {"type": "ennusta", "id": "ennuste", "title": "B is faster than A. What are the graphs like?", "box": "Predict",
@@ -18,7 +18,7 @@
      ],
      "notes": "Everyone chooses and gives a reason before the reveal."},
 
-    {"type": "muistiinpano", "id": "paikka", "title": "Position and displacement", "cols": "c46",
+    {"type": "muistiinpano", "id": "paikka", "box": "Notes", "title": "Position and displacement", "cols": "c46",
      "left": [
        {"p": "**Position** $x$ tells where the object is relative to the origin.", "f": false},
        {"p": "**Displacement** is the change in position:"},
@@ -28,7 +28,7 @@
      ],
      "right": [{"fig": "kalvo/displacement", "f": false}]},
 
-    {"type": "pohdi", "id": "kauppa", "title": "To the shop and back: why is the displacement zero?", "cols": "c46",
+    {"type": "pohdi", "id": "kauppa", "box": "Think about it", "title": "To the shop and back: why is the displacement zero?", "cols": "c46",
      "left": [
        {"p": "A cyclist rides $2.0\\,\\text{km}$ from home to the shop and straight back.", "f": false},
        {"p": "How far does she travel? Why is the displacement still zero?", "f": false},
@@ -39,7 +39,7 @@
      "right": [{"fig": "kalvo/round-trip", "f": false}],
      "notes": "Ask what the odometer shows and what position an app that measures from home shows."},
 
-    {"type": "muistiinpano", "id": "nopeus", "title": "Velocity and average velocity", "cols": "c55",
+    {"type": "muistiinpano", "id": "nopeus", "box": "Notes", "title": "Velocity and average velocity", "cols": "c55",
      "left": [
        {"p": "**Velocity** $\\qv{\\overline{v}}$ tells how fast and in which direction the position changes.", "f": false},
        {"math": "\\qv{v_\\text{k}} = \\frac{\\Delta x}{\\Delta t} = \\frac{x_2 - x_1}{t_2 - t_1}", "main": true, "f": "vk"},
@@ -49,7 +49,7 @@
      ],
      "right": [{"img": "pics/fy4/highway-light-trails.webp", "alt": "A night photo of a motorway where vehicle lights draw streaks.", "f": false}]},
 
-    {"type": "tilanne", "id": "etumerkki", "title": "The sign tells the direction", "cols": "c46",
+    {"type": "tilanne", "id": "etumerkki", "box": "Situation", "title": "The sign tells the direction", "cols": "c46",
      "left": [
        {"p": "Which car has the greater speed?", "f": false},
        {"p": "The velocity $-3\\,\\text{m/s}$ is greater in magnitude than $+2\\,\\text{m/s}$."},
@@ -58,7 +58,7 @@
      "right": [{"fig": "kalvo/signs", "f": false}],
      "notes": "Ask first for the speeds, then for the velocities with their signs."},
 
-    {"type": "muistiinpano", "id": "kuvaaja", "title": "The slope is the velocity", "cols": "c46",
+    {"type": "muistiinpano", "id": "kuvaaja", "box": "Notes", "title": "The slope is the velocity", "cols": "c46",
      "left": [
        {"p": "The $(t, x)$ graph of uniform motion is a **straight line**.", "f": false},
        {"p": "The **slope** of the line is the velocity. The sign tells the direction."},
@@ -68,10 +68,10 @@
      "right": [{"fig": "kalvo/graph-slope", "f": false}],
      "notes": "To calculate the slope, choose two points on the line that are far apart."},
 
-    {"type": "kokeile", "id": "edestakaisin", "title": "Case 4: what are the displacement and distance of cart E?", "poster": "kalvo/cart-e",
+    {"type": "kokeile", "id": "edestakaisin", "box": "Try it", "title": "Case 4: what are the displacement and distance of cart E?", "poster": "kalvo/cart-e",
      "notes": "Choose case 4. Ask for a prediction before starting: what kind of graph appears when the cart stops and returns?"},
 
-    {"type": "pohdi", "id": "koira", "title": "What did the dog do? Read it from the graph.", "cols": "c46",
+    {"type": "pohdi", "id": "koira", "box": "Think about it", "title": "What did the dog do? Read it from the graph.", "cols": "c46",
      "left": [
        {"p": "A dog moves along a straight path. Describe the motion and calculate the velocities.", "f": false},
        {"math": "0\\text{–}5\\,\\text{s:}\\quad \\qv{v} = {n:dog_v1:2}\\,\\text{m/s}"},
@@ -82,7 +82,7 @@
      "right": [{"fig": "kalvo/dog", "f": false}],
      "notes": "The values read from the graph are taken as exact. Ask how you can see from the graph that the dog returns."},
 
-    {"type": "tilanne", "id": "alamaki", "title": "A falling line: is the car driving downhill?", "cols": "c46",
+    {"type": "tilanne", "id": "alamaki", "box": "Situation", "title": "A falling line: is the car driving downhill?", "cols": "c46",
      "left": [
        {"p": "The line of the position–time graph slopes downwards to the right.", "f": false},
        {"p": "**A graph is not a picture of the path.**", "f": "road"},
@@ -113,7 +113,7 @@
      "right": [{"fig": "kalvo/jogger-full", "f": false}],
      "notes": "The whole numbers read from the graph are taken as exact. Reasonableness: $2.5\\,\\text{m/s}$ is about $9\\,\\text{km/h}$."},
 
-    {"type": "pohdi", "id": "edella", "title": "Which is ahead, which is faster?", "cols": "c46",
+    {"type": "pohdi", "id": "edella", "box": "Think about it", "title": "Which is ahead, which is faster?", "cols": "c46",
      "left": [
        {"p": "Both move in the positive direction. Look at the moment $t = 2.0\\,\\text{s}$.", "f": false},
        {"p": "**Ahead** is A: $x_\\text{A} = {n:two_A2:2}\\,\\text{m}$ and $x_\\text{B} = {n:two_B2:2}\\,\\text{m}$."},
@@ -123,7 +123,7 @@
      "right": [{"fig": "kalvo/two-lines", "f": false}],
      "notes": "You cannot infer the velocity from the position: the one that is ahead can move more slowly. When moving in the negative direction, the one with the smaller position is ahead."},
 
-    {"type": "pohdi", "id": "kertaus", "title": "A lap around the lake: distance, displacement and average velocity?", "cols": "c46",
+    {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "A lap around the lake: distance, displacement and average velocity?", "cols": "c46",
      "left": [
        {"p": "A cyclist rides once around the path and returns to the starting line.", "f": false},
        {"p": "The **distance** $s$ is the whole length of the path."},

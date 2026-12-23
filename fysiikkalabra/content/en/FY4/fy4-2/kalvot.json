@@ -6,7 +6,7 @@
      "keys": ["**Acceleration** tells how the velocity changes", "The $(t,v)$ graph and the equations of motion", "**Free fall** and $g$"],
      "notes": "Ask: why does a stone dropped from a bridge travel a longer distance during each second than during the second before?"},
 
-    {"type": "kokeile", "id": "karry", "title": "A cart on a straight road", "poster": "fy4-2/strobe",
+    {"type": "kokeile", "id": "karry", "box": "Try it", "title": "A cart on a straight road", "poster": "fy4-2/strobe",
      "notes": "Start from rest with a small acceleration. Ask: how much does the velocity change every second? Compare the distances in each second."},
 
     {"type": "ennusta", "id": "lakipiste", "title": "A ball is thrown straight up. What is the acceleration at the highest point?", "box": "Predict",
@@ -17,7 +17,7 @@
      ],
      "notes": "Everyone chooses and gives a reason before the reveal."},
 
-    {"type": "muistiinpano", "id": "kiihtyvyys", "title": "Acceleration", "cols": "c46",
+    {"type": "muistiinpano", "id": "kiihtyvyys", "box": "Notes", "title": "Acceleration", "cols": "c46",
      "left": [
        {"p": "**Acceleration** tells how much the velocity changes per unit of time.", "f": false},
        {"math": "\\qa{a_\\text{k}} = \\frac{\\Delta \\qv{v}}{\\Delta t}", "main": true},
@@ -27,7 +27,7 @@
      "right": [{"fig": "kalvo/strobe", "f": false}],
      "notes": "What does $2.0\\,\\text{m/s}^2$ mean? The velocity grows by $2.0\\,\\text{m/s}$ every second."},
 
-    {"type": "tilanne", "id": "etumerkki", "title": "Both carts have a negative acceleration", "cols": "c46",
+    {"type": "tilanne", "id": "etumerkki", "box": "Situation", "title": "Both carts have a negative acceleration", "cols": "c46",
      "left": [
        {"p": "$\\qv{\\overline{v}}$ and $\\qa{\\overline{a}}$ in the same direction: the speed **increases**."},
        {"p": "Opposite directions: the speed **decreases**."},
@@ -43,7 +43,7 @@
        {"p": "The **slope** of the line is the acceleration $\\qa{a}$. A horizontal line: $\\qa{a} = 0$."}
      ]},
 
-    {"type": "pohdi", "id": "tangentti", "title": "A line passes through two points of a curve. What does its slope tell?", "cols": "c46",
+    {"type": "pohdi", "id": "tangentti", "box": "Think about it", "title": "A line passes through two points of a curve. What does its slope tell?", "cols": "c46",
      "left": [
        {"p": "It gives the **average velocity** between the points."},
        {"p": "The **instantaneous velocity** is found from the slope of the **tangent** of the curve.", "f": "tan"},
@@ -52,7 +52,7 @@
      "right": [{"fig": "kalvo/secant", "f": false}],
      "notes": "Ask for an answer before the reveal. The tangent appears in the picture on the reveal."},
 
-    {"type": "muistiinpano", "id": "yhtalot", "title": "Equations of uniformly accelerated motion", "cols": "c46",
+    {"type": "muistiinpano", "id": "yhtalot", "box": "Notes", "title": "Equations of uniformly accelerated motion", "cols": "c46",
      "left": [
        {"math": "\\qv{v} = \\qv{v_0} + \\qa{a}\\,t", "main": true},
        {"math": "x = x_0 + \\qv{v_0}\\,t + \\tfrac{1}{2}\\,\\qa{a}\\,t^2", "main": true},
@@ -63,10 +63,10 @@
      "right": [{"fig": "fy4-2/area", "f": false}],
      "notes": "Ask: where do the rectangle and the triangle come from? The area below the time axis is counted as negative."},
 
-    {"type": "kokeile", "id": "kaanto", "title": "Turning back: $v_0 > 0$ and $a < 0$", "poster": "fy4-2/tv-graph",
+    {"type": "kokeile", "id": "kaanto", "box": "Try it", "title": "Turning back: $v_0 > 0$ and $a < 0$", "poster": "fy4-2/tv-graph",
      "notes": "Set $v_0 = 6.0\\,\\text{m/s}$ and $a = -2.0\\,\\text{m/s}^2$. Ask before running: what happens at the moment $3.0\\,\\text{s}$? What is the acceleration then?"},
 
-    {"type": "muistiinpano", "id": "pudotus", "title": "Free fall", "cols": "c46",
+    {"type": "muistiinpano", "id": "pudotus", "box": "Notes", "title": "Free fall", "cols": "c46",
      "left": [
        {"p": "When air resistance is small, **all objects fall with the same acceleration** regardless of mass.", "f": false},
        {"math": "\\qa{g} = 9.81\\,\\text{m/s}^2 \\ \\text{downwards}", "main": true},
@@ -75,7 +75,7 @@
      "right": [{"fig": "kalvo/drop", "f": false}],
      "notes": "Which hits the ground first, the tennis ball or the steel ball? Ask before the slide."},
 
-    {"type": "tilanne", "id": "heitto", "title": "A ball thrown upwards",
+    {"type": "tilanne", "id": "heitto", "box": "Situation", "title": "A ball thrown upwards",
      "left": [{"fig": "kalvo/throw", "f": false}],
      "right": [
        {"p": "The ball is thrown **straight up**. The picture shows three moments.", "f": false},
@@ -129,7 +129,7 @@
      "right": [{"fig": "kalvo/bridge", "f": false}],
      "notes": "Mistake: $h = vt$ with the final velocity gives a result twice too large."},
 
-    {"type": "pohdi", "id": "kertaus", "title": "Why does a stone travel a longer distance every second?", "cols": "c46",
+    {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "Why does a stone travel a longer distance every second?", "cols": "c46",
      "left": [
        {"p": "When air resistance is small, the velocity grows by about $9.8\\,\\text{m/s}$ every second."},
        {"p": "That is why the average velocity in each second is greater than in the one before."},

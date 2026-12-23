@@ -22,6 +22,7 @@
   {
    "type": "kokeile",
    "id": "karry",
+   "box": "Try it",
    "title": "A cart hits a bumper on a frictionless track",
    "poster": "kalvo/cart",
    "notes": "Run it once with the hard bumper. Ask: what happens to the velocity of the cart, and what stops it?"
@@ -64,6 +65,7 @@
   {
    "type": "kokeile",
    "id": "puskurit",
+   "box": "Try it",
    "title": "Hard or soft bumper? (no friction)",
    "poster": "kalvo/cart",
    "notes": "Run the same cart into the hard and the soft bumper. Compare the areas, peaks and durations of the $(t, F_x)$ graphs."
@@ -71,6 +73,7 @@
   {
    "type": "muistiinpano",
    "id": "liikemaara",
+   "box": "Notes",
    "title": "Momentum",
    "cols": "c46",
    "left": [
@@ -103,6 +106,7 @@
   {
    "type": "pohdi",
    "id": "pallot",
+   "box": "Think about it",
    "title": "Same momentum: which one moves faster?",
    "cols": "c46",
    "left": [
@@ -129,6 +133,7 @@
   {
    "type": "muistiinpano",
    "id": "impulssi",
+   "box": "Notes",
    "title": "The impulse–momentum principle",
    "cols": "c46",
    "left": [
@@ -164,6 +169,7 @@
   {
    "type": "tilanne",
    "id": "tyonto",
+   "box": "Situation",
    "title": "Pushing a cart",
    "cols": "c46",
    "left": [
@@ -192,6 +198,7 @@
   {
    "type": "tilanne",
    "id": "muuttuva",
+   "box": "Situation",
    "title": "A changing force: impulse is an area",
    "cols": "c46",
    "left": [
@@ -221,6 +228,7 @@
   {
    "type": "tilanne",
    "id": "pehmea",
+   "box": "Situation",
    "title": "Same impulse, different force and time",
    "cols": "c46",
    "left": [
@@ -249,6 +257,7 @@
   {
    "type": "muistiinpano",
    "id": "kimpoaminen",
+   "box": "Notes",
    "title": "Rebounding: the signs are decisive",
    "cols": "c46",
    "left": [
@@ -278,6 +287,7 @@
   {
    "type": "pohdi",
    "id": "patja",
+   "box": "Think about it",
    "title": "Why does a thick mat save the high jumper?",
    "cols": "c46",
    "left": [
@@ -376,6 +386,7 @@
   {
    "type": "pohdi",
    "id": "virhe",
+   "box": "Think about it",
    "title": "Find the error: “the momentum did not change”",
    "cols": "c46",
    "left": [
@@ -405,6 +416,7 @@
   {
    "type": "pohdi",
    "id": "kertaus",
+   "box": "Think about it",
    "title": "Review: a kick and a $(t, F)$ graph",
    "cols": "c46",
    "left": [

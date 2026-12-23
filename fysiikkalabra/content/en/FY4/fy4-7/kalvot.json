@@ -19,6 +19,7 @@
   {
    "type": "kokeile",
    "id": "ramppi-sim",
+   "box": "Try it",
    "title": "A cart on a ramp: what happens to the bars?",
    "poster": "kalvo/poster",
    "notes": "Run once without friction. Ask: where is the kinetic energy greatest, where the potential energy?"
@@ -30,7 +31,7 @@
    "box": "Predict",
    "left": [
     {
-     "p": "With speed $v$ the cart rises to a height $h$. Now the initial speed is $3v$. There is no friction or air resistance.",
+     "p": "At speed $v$ the cart rises to height $h$. Now the speed is $3v$. No friction or air resistance.",
      "f": false
     },
     {
@@ -60,6 +61,7 @@
   {
    "type": "muistiinpano",
    "id": "energiat",
+   "box": "Notes",
    "title": "Three energies",
    "cols": "c46",
    "left": [
@@ -92,6 +94,7 @@
   {
    "type": "muistiinpano",
    "id": "kaavat",
+   "box": "Notes",
    "title": "Kinetic energy and potential energy",
    "left": [
     {
@@ -148,6 +151,7 @@
   {
    "type": "pohdi",
    "id": "massa",
+   "box": "Think about it",
    "title": "Two carts, the same initial speed. Which rises higher?",
    "cols": "c46",
    "left": [
@@ -173,6 +177,7 @@
   {
    "type": "muistiinpano",
    "id": "nelio",
+   "box": "Notes",
    "title": "Kinetic energy grows with the square of the speed",
    "cols": "c46",
    "left": [
@@ -202,6 +207,7 @@
   {
    "type": "tilanne",
    "id": "liikenne",
+   "box": "Situation",
    "title": "The square of the speed in traffic",
    "left": [
     {
@@ -222,6 +228,7 @@
   {
    "type": "pohdi",
    "id": "reitit",
+   "box": "Think about it",
    "title": "Three routes from the same height. Where is the speed at the bottom greatest?",
    "cols": "c46",
    "left": [
@@ -244,6 +251,7 @@
   {
    "type": "tilanne",
    "id": "palautuuko",
+   "box": "Situation",
    "title": "Does the energy come back as motion?",
    "left": [
     {
@@ -267,6 +275,7 @@
   {
    "type": "tilanne",
    "id": "nollataso",
+   "box": "Situation",
    "title": "The zero level is chosen",
    "left": [
     {
@@ -290,6 +299,7 @@
   {
    "type": "kokeile",
    "id": "kitka-sim",
+   "box": "Try it",
    "title": "Add a little friction. What happens to the mechanical energy?",
    "poster": "kalvo/poster",
    "notes": "Prediction first. Compare the dashed line (mechanical energy at the start) with the bar at the end."
@@ -358,6 +368,7 @@
   {
    "type": "pohdi",
    "id": "kertaus",
+   "box": "Think about it",
    "title": "Review: roller coaster",
    "left": [
     {

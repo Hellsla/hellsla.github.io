@@ -19,6 +19,7 @@
   {
    "type": "kokeile",
    "id": "vaunut",
+   "box": "Try it",
    "title": "Two carts on an air track",
    "poster": "kalvo/poster",
    "notes": "Show the controls: situation, masses, velocities. Do not run the elastic or hook-and-loop case yet: predictions first."
@@ -91,6 +92,7 @@
   {
    "type": "kokeile",
    "id": "testaa",
+   "box": "Try it",
    "title": "Test your predictions",
    "poster": "kalvo/poster",
    "notes": "Run the hook-and-loop tape and the spring bumper with $m = 0.40\\,\\text{kg}$, $v_1 = 0.60\\,\\text{m/s}$, $v_2 = 0$. Read $p_\\text{tot}'$ and $E_\\text{k}'$. Then change the masses."
@@ -124,6 +126,7 @@
   {
    "type": "muistiinpano",
    "id": "sailyminen",
+   "box": "Notes",
    "title": "The law of conservation of momentum",
    "cols": "c46",
    "left": [
@@ -156,6 +159,7 @@
   {
    "type": "muistiinpano",
    "id": "suunnat",
+   "box": "Notes",
    "title": "In one dimension: signs",
    "cols": "c46",
    "left": [
@@ -189,6 +193,7 @@
   {
    "type": "pohdi",
    "id": "autot",
+   "box": "Think about it",
    "title": "Road friction acts on the cars. May momentum be treated as conserved?",
    "cols": "c46",
    "left": [
@@ -217,6 +222,7 @@
   {
    "type": "muistiinpano",
    "id": "lajit",
+   "box": "Notes",
    "title": "Momentum is conserved, kinetic energy not always",
    "cols": "c46",
    "left": [
@@ -363,6 +369,7 @@
   {
    "type": "pohdi",
    "id": "virhe",
+   "box": "Think about it",
    "title": "Find the error: carts collide head-on",
    "cols": "c46",
    "left": [
@@ -398,6 +405,7 @@
   {
    "type": "pohdi",
    "id": "biljardi",
+   "box": "Think about it",
    "title": "Why does the cue ball stop?",
    "cols": "c64",
    "left": [

@@ -6,7 +6,7 @@
      "keys": ["First the **free-body diagram**", "**Equation of motion** $\\Sigma\\overline{F} = m\\overline{a}$", "**Work–energy principle**"],
      "notes": "Review lesson: the same two tools in three situations. Ask: how do you know which one to use?"},
 
-    {"type": "ennusta", "id": "ennuste-pulkat", "title": "Which sled stops farther from the top?", "cols": "c46",
+    {"type": "ennusta", "id": "ennuste-pulkat", "box": "Predict", "title": "Which sled stops farther from the top?", "cols": "c46",
      "left": [
        {"p": "The sleds start from rest at the top of a hill. The slopes are straight, and the sled slides on both. The coefficient of friction is the same all the way, and air resistance and the bend at the foot are small. The distance is measured **horizontally**.", "f": false},
        {"list": ["**A:** the one that went down the steep slope", "**B:** the one that went down the gentle slope", "**C:** equally far"], "f": false},
@@ -15,7 +15,7 @@
      "right": [{"fig": "kalvo/hill", "f": false}],
      "notes": "Everyone chooses and justifies the choice to a partner before the reveal. The justification is calculated later."},
 
-    {"type": "muistiinpano", "id": "tyokalut", "title": "First the free-body diagram, then the tool", "cols": "c64",
+    {"type": "muistiinpano", "id": "tyokalut", "box": "Notes", "title": "First the free-body diagram, then the tool", "cols": "c64",
      "left": [
        {"p": "Choose the body and draw its **free-body diagram**.", "f": false},
        {"p": "A force or acceleration at some moment: the **equation of motion**."},
@@ -27,7 +27,7 @@
      "right": [{"fig": "kalvo/title", "f": false}],
      "notes": "Index 0 is the initial situation. $E_\\text{k} = \\tfrac12 mv^2$ and $E_\\text{p} = mgh$."},
 
-    {"type": "ennusta", "id": "ennuste-hissi", "title": "What does the scale show?",
+    {"type": "ennusta", "id": "ennuste-hissi", "box": "Predict", "title": "What does the scale show?",
      "left": [
        {"p": "A lift moves **upwards at a steady speed** of $2.0\\,\\text{m/s}$. Compared with a lift standing still, the scale shows…", "f": false},
        {"list": ["**A:** more", "**B:** less", "**C:** the same"], "f": false},
@@ -36,7 +36,7 @@
      "right": [{"fig": "kalvo/lift", "f": false}],
      "notes": "Common mistake: the scale shows more because the lift moves up."},
 
-    {"type": "muistiinpano", "id": "hissi", "title": "In a lift a scale measures the normal force", "cols": "c64",
+    {"type": "muistiinpano", "id": "hissi", "box": "Notes", "title": "In a lift a scale measures the normal force", "cols": "c64",
      "left": [
        {"p": "Only the weight and the normal force act on the person. The positive direction is **up**.", "f": false},
        {"math": "\\qf{N} - mg = m\\qa{a}"},
@@ -48,7 +48,7 @@
      "right": [{"fig": "kalvo/lift-fbd", "f": false}],
      "notes": "In the free-body diagram N is longer than the weight, because the acceleration is upward."},
 
-    {"type": "tilanne", "id": "kolme-kiihtyvyytta", "title": "The same person, three accelerations",
+    {"type": "tilanne", "id": "kolme-kiihtyvyytta", "box": "Situation", "title": "The same person, three accelerations",
      "left": [
        {"fig": "kalvo/lift-three", "f": false},
        {"p": "**Acceleration up:** the lift starts upwards **or** slows down while going down.", "f": "y"},
@@ -67,7 +67,7 @@
      "right": [{"fig": "kalvo/brake", "f": false}],
      "notes": "Give 3 min to work alone. Reasonableness: the reading is smaller than the mass, because the acceleration is downward."},
 
-    {"type": "pohdi", "id": "varjo", "title": "Is mechanical energy conserved at terminal velocity?", "cols": "c46",
+    {"type": "pohdi", "id": "varjo", "box": "Think about it", "title": "Is mechanical energy conserved at terminal velocity?", "cols": "c46",
      "left": [
        {"p": "A skydiver ($80\\,\\text{kg}$) descends $100\\,\\text{m}$ under a parachute at **terminal velocity**.", "f": false},
        {"p": "$\\qa{a} = 0$, so $\\qf{F_\\text{d}} = mg$.", "f": "a"},
@@ -78,7 +78,7 @@
      "right": [{"fig": "kalvo/chute", "f": false}],
      "notes": "Theory slide. Both tools: the force from the equation of motion, the change in energy from the work–energy principle."},
 
-    {"type": "muistiinpano", "id": "kitkatyo", "title": "Work done by sliding friction", "cols": "c46",
+    {"type": "muistiinpano", "id": "kitkatyo", "box": "Notes", "title": "Work done by sliding friction", "cols": "c46",
      "left": [
        {"p": "On the slope $\\qf{N} = mg\\cos\\alpha$, on the flat $\\qf{N} = mg$.", "f": false},
        {"math": "W_\\mu = -\\mu m g x", "main": true},
@@ -88,7 +88,7 @@
      "right": [{"fig": "kalvo/friction-work", "f": false}],
      "notes": "Show: $\\mu mg\\cos\\alpha \\cdot L = \\mu mg x_1$, because $x_1 = L\\cos\\alpha$."},
 
-    {"type": "tilanne", "id": "yhta-kauas", "title": "Why do the sleds stop equally far away?", "cols": "c46",
+    {"type": "tilanne", "id": "yhta-kauas", "box": "Situation", "title": "Why do the sleds stop equally far away?", "cols": "c46",
      "left": [
        {"p": "From rest at the top, at height $h$, to the flat. Zero level on the flat:", "f": false},
        {"math": "mgh - \\mu m g\\,(x_1 + x_2) = 0"},
@@ -121,7 +121,7 @@
      "right": [{"fig": "kalvo/example-fbd", "f": false}],
      "notes": "Reasonableness: without friction $\\sqrt{2gh} \\approx {n:esim-v-kitkaton:3}\\,\\text{m/s}$, so friction reduces the speed."},
 
-    {"type": "pohdi", "id": "massa", "title": "Is a heavier sled faster at the foot?", "cols": "c64",
+    {"type": "pohdi", "id": "massa", "box": "Think about it", "title": "Is a heavier sled faster at the foot?", "cols": "c64",
      "left": [
        {"fig": "kalvo/masses", "f": false}
      ],
@@ -132,7 +132,7 @@
      ],
      "notes": "Ask: does the friction force change? Yes, it doubles, but so does the weight."},
 
-    {"type": "pohdi", "id": "tyokalu", "title": "Which tool: equation of motion or work–energy?", "cols": "c46",
+    {"type": "pohdi", "id": "tyokalu", "box": "Think about it", "title": "Which tool: equation of motion or work–energy?", "cols": "c46",
      "left": [{"fig": "kalvo/title", "f": false}],
      "right": [
        {"p": "**1.** The normal force of the floor when a lift accelerates", "f": false},

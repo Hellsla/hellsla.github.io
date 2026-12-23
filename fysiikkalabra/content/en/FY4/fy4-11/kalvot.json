@@ -17,6 +17,7 @@
   {
    "type": "kokeile",
    "id": "simu",
+   "box": "Try it",
    "title": "Will the car stop in time?",
    "poster": "kalvo/start",
    "notes": "Start. Ask: where does the braking begin? What does the area of the (t, v) graph tell?"
@@ -56,6 +57,7 @@
   {
    "type": "kokeile",
    "id": "testaa",
+   "box": "Try it",
    "title": "Test: 50 km/h and 100 km/h",
    "poster": "kalvo/start",
    "notes": "Dry road, reaction time 1.0 s, no obstacle. Change only the speed and compare the reaction distance and the braking distance. Extra test: obstacle at 25 m, 50 and 60 km/h."
@@ -63,6 +65,7 @@
   {
    "type": "muistiinpano",
    "id": "matkat",
+   "box": "Notes",
    "title": "Stopping distance",
    "cols": "c46",
    "left": [
@@ -95,6 +98,7 @@
   {
    "type": "muistiinpano",
    "id": "kaava",
+   "box": "Notes",
    "title": "The stopping distance formula",
    "cols": "c46",
    "left": [
@@ -118,7 +122,7 @@
    ],
    "right": [
     {
-     "fig": "fy4-11/tv",
+     "fig": "kalvo/tv",
      "f": false
     }
    ],
@@ -258,6 +262,7 @@
   {
    "type": "pohdi",
    "id": "renkaat",
+   "box": "Think about it",
    "title": "Is the stopping distance halved?",
    "cols": "c46",
    "left": [
@@ -281,6 +286,7 @@
   {
    "type": "pohdi",
    "id": "vyoton",
+   "box": "Think about it",
    "title": "Why does a passenger without a belt keep moving forward?",
    "cols": "c46",
    "left": [
@@ -332,6 +338,7 @@
   {
    "type": "muistiinpano",
    "id": "voima",
+   "box": "Notes",
    "title": "Longer time, smaller force",
    "cols": "c46",
    "left": [
@@ -361,6 +368,7 @@
   {
    "type": "pohdi",
    "id": "tyyny",
+   "box": "Think about it",
    "title": "Can an airbag replace the seat belt?",
    "cols": "c46",
    "left": [

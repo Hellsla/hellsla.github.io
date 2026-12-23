@@ -19,6 +19,7 @@
   {
    "type": "ennusta",
    "id": "ennuste-kohtaaminen",
+   "box": "Predict",
    "title": "Where do the bodies meet?",
    "left": [
     {
@@ -48,6 +49,7 @@
   {
    "type": "kokeile",
    "id": "testaa-kohtaaminen",
+   "box": "Try it",
    "title": "Test: meeting head-on",
    "poster": "kalvo/start",
    "notes": "Case 1. Start and pause when the positions are equal: $t \\approx {n:inq-case1-t:2}\\,\\text{s}$. Ask: are the velocities then the same?"
@@ -55,6 +57,7 @@
   {
    "type": "muistiinpano",
    "id": "kohtaaminen",
+   "box": "Notes",
    "title": "Meeting",
    "cols": "c46",
    "left": [
@@ -84,6 +87,7 @@
   {
    "type": "tilanne",
    "id": "kuvaaja",
+   "box": "Situation",
    "title": "Meeting in a graph",
    "cols": "c46",
    "left": [
@@ -109,6 +113,7 @@
   {
    "type": "muistiinpano",
    "id": "paikkafunktiot",
+   "box": "Notes",
    "title": "Position as a function of time",
    "cols": "c46",
    "left": [
@@ -142,6 +147,7 @@
   {
    "type": "ennusta",
    "id": "ennuste-ohitus",
+   "box": "Predict",
    "title": "Which one is faster at the moment of overtaking?",
    "left": [
     {
@@ -171,6 +177,7 @@
   {
    "type": "tilanne",
    "id": "ohitus",
+   "box": "Situation",
    "title": "Overtaking from the same place",
    "cols": "c46",
    "left": [
@@ -203,6 +210,7 @@
   {
    "type": "muistiinpano",
    "id": "saanto",
+   "box": "Notes",
    "title": "Same place, not the same velocity",
    "cols": "c46",
    "left": [
@@ -228,6 +236,7 @@
   {
    "type": "pohdi",
    "id": "yhdensuuntaiset",
+   "box": "Think about it",
    "title": "Do the cars meet?",
    "left": [
     {
@@ -254,15 +263,16 @@
   {
    "type": "esimerkki",
    "id": "esim1",
+   "box": "Worked example",
    "title": "A car overtakes a cyclist",
    "cols": "c46",
    "left": [
     {
-     "p": "A cyclist rides along a straight road at a constant velocity of $6.0\\,\\text{m/s}$. At the moment $t = 0$ she is $16\\,\\text{m}$ ahead of the stop line.",
+     "p": "A cyclist rides along a straight road at a constant $6.0\\,\\text{m/s}$. At $t = 0$ she is $16\\,\\text{m}$ ahead of the stop line.",
      "f": false
     },
     {
-     "p": "At the same moment a car standing at the line starts and accelerates uniformly at $2.0\\,\\text{m/s}^2$ in the same direction.",
+     "p": "Then a car at the line starts, accelerating uniformly at $2.0\\,\\text{m/s}^2$ the same way.",
      "f": false
     },
     {
@@ -286,6 +296,7 @@
    "type": "ratkaisu",
    "pen": true,
    "id": "ratk1",
+   "box": "Solution",
    "title": "Solution: the overtaking",
    "cols": "c64",
    "left": [
@@ -327,6 +338,7 @@
   {
    "type": "kokeile",
    "id": "testaa-ohitus",
+   "box": "Try it",
    "title": "Test case 3: the car starts from rest",
    "poster": "kalvo/scene",
    "notes": "Choose case 3 (the same as the worked example). Ask before starting: when is the lead greatest? At ${n:inq-example-eroaika:2}\\,\\text{s}$."
@@ -334,6 +346,7 @@
   {
    "type": "pohdi",
    "id": "kahdesti",
+   "box": "Think about it",
    "title": "Can the bodies meet twice?",
    "left": [
     {
@@ -360,6 +373,7 @@
   {
    "type": "pohdi",
    "id": "miksi",
+   "box": "Think about it",
    "title": "Why does the car catch the cyclist only far down the road?",
    "cols": "c64",
    "left": [

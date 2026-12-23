@@ -51,6 +51,7 @@
   {
    "type": "kokeile",
    "id": "sim",
+   "box": "Try it",
    "title": "Pulling and pushing: check your prediction",
    "poster": "kalvo/pull-push",
    "notes": "Change the angle of the pull and follow the reading N. Switch to pushing: what happens to N? The ice is frictionless in the model."
@@ -58,6 +59,7 @@
   {
    "type": "muistiinpano",
    "id": "voimakuvio",
+   "box": "Notes",
    "title": "Free-body diagram",
    "cols": "c46",
    "left": [
@@ -86,6 +88,7 @@
   {
    "type": "tilanne",
    "id": "vuorovaikutukset",
+   "box": "Theory",
    "title": "Find the interactions",
    "cols": "c46",
    "left": [
@@ -117,6 +120,7 @@
   {
    "type": "pohdi",
    "id": "kiekko",
+   "box": "Think about it",
    "title": "A gliding puck: is there a force forward?",
    "cols": "c64",
    "left": [
@@ -145,6 +149,7 @@
   {
    "type": "muistiinpano",
    "id": "suunnat",
+   "box": "Notes",
    "title": "Directions of forces",
    "cols": "c46",
    "left": [
@@ -172,6 +177,7 @@
   {
    "type": "tilanne",
    "id": "tyonto",
+   "box": "Situation",
    "title": "A sled is pushed by its handle",
    "cols": "c64",
    "left": [
@@ -231,6 +237,7 @@
   {
    "type": "muistiinpano",
    "id": "liikeyhtalo",
+   "box": "Notes",
    "title": "Equation of motion by components",
    "cols": "c64",
    "left": [
@@ -265,6 +272,7 @@
   {
    "type": "pohdi",
    "id": "komponentit",
+   "box": "Think about it",
    "title": "What is wrong with this free-body diagram?",
    "cols": "c46",
    "left": [
@@ -361,6 +369,7 @@
   {
    "type": "pohdi",
    "id": "kertaus",
+   "box": "Think about it",
    "title": "Review: when is $N = G$?",
    "left": [
     {

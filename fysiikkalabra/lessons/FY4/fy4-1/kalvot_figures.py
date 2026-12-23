@@ -3,7 +3,7 @@ cart B blue, cart A orange, path and guides muted."""
 import pathlib
 import importlib.util
 import re
-from figlib import Fig, Axes, INK, MUTED, WHITE, COLD, HEAT, GOOD_LIGHT, SAND, ALUMINIUM, METAL_EDGE, IRON, COLD_LIGHT
+from figlib import fi, Fig, Axes, INK, MUTED, WHITE, COLD, HEAT, GOOD_LIGHT, SAND, ALUMINIUM, METAL_EDGE, IRON, COLD_LIGHT
 
 
 def step(f, key, draw):
@@ -35,7 +35,7 @@ def graph_slope():
 def round_trip():
     """The page's figure without its last two lines, the answers: the slide reveals them as text."""
     svg = _page("round-trip")
-    svg = svg.replace(r"2\,\text{km}", r"2{,}0\,\text{km}")   # as the slide's text writes it
+    svg = svg.replace(r"2\,\text{km}", fi(2, 1) + r"\,\text{km}")   # as the slide's text writes it
     cut = svg.index('<line x1="24" y1="238"')
     return re.sub(r'viewBox="[^"]*"', 'viewBox="20 0 560 232"', svg[:cut] + "</svg>", count=1)
 

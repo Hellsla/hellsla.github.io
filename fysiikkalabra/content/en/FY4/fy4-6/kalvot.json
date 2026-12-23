@@ -14,10 +14,10 @@
      ],
      "notes": "Everyone chooses and explains to a partner. We check with the simulation."},
 
-    {"type": "kokeile", "id": "kallista", "title": "Tilt the plank: when does the box start to move?", "poster": "kalvo/ramp",
+    {"type": "kokeile", "id": "kallista", "box": "Try it", "title": "Tilt the plank: when does the box start to move?", "poster": "kalvo/ramp",
      "notes": "Wood on wood, $2.0\\,\\text{kg}$. Increase the angle gradually and press Start. Follow the $(\\alpha, F_\\mu)$ graph. Then change the mass: does the limiting angle change?"},
 
-    {"type": "muistiinpano", "id": "paino", "title": "Weight", "cols": "c46",
+    {"type": "muistiinpano", "id": "paino", "box": "Notes", "title": "Weight", "cols": "c46",
      "left": [
        {"p": "**Weight** $\\overline{G}$ is the force with which the Earth pulls an object. It always points **straight down**.", "f": false},
        {"math": "\\qf{G} = mg", "main": true},
@@ -35,7 +35,7 @@
      ],
      "notes": "Theory slide (not copied down). A guess before each reveal. $30\\,\\text{N}$ and $50\\,\\text{N}$: static friction equals the pull. $60\\,\\text{N}$: the upper limit ${n:fig-Fmax:2}\\,\\text{N}$ is exceeded, sliding friction ${n:fig-Fkin:2}\\,\\text{N}$."},
 
-    {"type": "muistiinpano", "id": "kitka", "title": "Static friction and sliding friction", "cols": "c46",
+    {"type": "muistiinpano", "id": "kitka", "box": "Notes", "title": "Static friction and sliding friction", "cols": "c46",
      "left": [
        {"p": "**Friction** is parallel to the surface and opposes the **sliding** of surfaces relative to each other.", "f": false},
        {"math": "F_{\\mu 0} \\le \\mu_0 N", "main": true},
@@ -46,12 +46,12 @@
      "right": [{"fig": "fy4-6/kitka", "f": false}],
      "notes": "From the graph: static friction grows with the pull; after the maximum static friction the friction drops and stays roughly constant."},
 
-    {"type": "pohdi", "id": "lava", "title": "A truck accelerates. Which way does friction act on the box?", "cols": "c64",
+    {"type": "pohdi", "id": "lava", "box": "Think about it", "title": "A truck accelerates. Which way does friction act on the box?", "cols": "c64",
      "left": [{"fig": "kalvo/truck", "f": false}, {"p": "The box does not slide on the truck bed. Air drag is ignored.", "f": false}],
      "right": [{"fig": "kalvo/truck-fbd", "f": "k"}, {"p": "**Forward**, in the direction of motion. Friction does not always oppose motion.", "f": "k"}],
      "notes": "Follow-up: in walking, the foot pushes the ground backward, and the static friction of the ground pushes the foot forward."},
 
-    {"type": "muistiinpano", "id": "rinne", "title": "Weight on a slope", "cols": "c46",
+    {"type": "muistiinpano", "id": "rinne", "box": "Notes", "title": "Weight on a slope", "cols": "c46",
      "left": [
        {"p": "We split the weight into **components**: $x$ along the slope, $y$ perpendicular to it.", "f": false},
        {"math": "G_x = mg\\sin\\alpha", "main": true, "f": "k"},
@@ -62,7 +62,7 @@
      "right": [{"fig": "fy4-6/kalteva", "f": false}],
      "notes": "The components are not new forces. Ask: why is the angle $\\alpha$ found also between the weight and $G_y$?"},
 
-    {"type": "pohdi", "id": "jyrkkenee", "title": "The slope gets steeper. Why does the box start to slide?",
+    {"type": "pohdi", "id": "jyrkkenee", "box": "Think about it", "title": "The slope gets steeper. Why does the box start to slide?",
      "left": [
        {"p": "Compare a gentle and a steep slope: what happens to the components and to the maximum static friction?", "f": false},
        {"p": "$G_x$ **grows**, but $G_y$, $N$ and the maximum static friction $\\mu_0 N$ **decrease**.", "f": "k"},
@@ -70,7 +70,7 @@
      ],
      "notes": "Let the pairs answer before the reveal. The box starts to move when $G_x$ exceeds the maximum static friction."},
 
-    {"type": "tilanne", "id": "rajakulma", "title": "The limiting angle gives the coefficient of static friction", "cols": "c46",
+    {"type": "tilanne", "id": "rajakulma", "box": "Theory", "title": "The limiting angle gives the coefficient of static friction", "cols": "c46",
      "left": [{"fig": "kalvo/ramp0", "f": false}],
      "right": [
        {"fig": "kalvo/limit", "f": false},
@@ -102,7 +102,7 @@
      "right": [{"fig": "kalvo/ex-fbd", "f": "a"}],
      "notes": "Substitution: $F_\\mu = 0.30 \\cdot 18\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot \\cos 25^\\circ$. Reasonableness: without friction $g\\sin 25^\\circ \\approx {n:ex-a-nofriction:2}\\,\\text{m/s}^2$, and $F_\\mu < G_x \\approx {n:ex-Gx:2}\\,\\text{N}$."},
 
-    {"type": "pohdi", "id": "liukuri", "title": "Which accelerates more, a light or a heavy rider?", "cols": "c55",
+    {"type": "pohdi", "id": "liukuri", "box": "Think about it", "title": "Which accelerates more, a light or a heavy rider?", "cols": "c55",
      "left": [{"img": "pics/fy4/snow-sledding.webp", "alt": "A child slides down a snowy slope on a yellow sled.", "f": false}],
      "right": [
        {"p": "The same slope and the same sled. Air drag is ignored.", "f": false},
@@ -111,7 +111,7 @@
      ],
      "notes": "Assumptions of the model: the same $\\mu$, no air drag. In reality air drag can make a difference."},
 
-    {"type": "pohdi", "id": "kertaus", "title": "True or false?", "cols": "c64",
+    {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "True or false?", "cols": "c64",
      "left": [{"img": "pics/fy4/fy4-6-hero.webp", "alt": "A moving box on a loading ramp behind a van.", "f": false}],
      "right": [
        {"p": "**1.** Friction is always $\\mu N$.", "f": false},
