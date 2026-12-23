@@ -68,3 +68,75 @@
   if (document.fonts) document.fonts.ready.then(fit);
   fit();
 })();
+/* An example or a solution whose lower part would be empty: its text grows, at most 1,3 times, never past the sheet. */
+(function () {
+  'use strict';
+  var stage = document.getElementById('stage'), timer;
+  var sheets = [].filter.call(document.querySelectorAll('.slide.k-esim .kbox, .slide.k-ratk .kbox'), function (k) { return k.querySelector('.sfig, img'); });
+  function used(s) {
+    var last = s.lastElementChild;
+    return last ? (last.getBoundingClientRect().bottom - s.getBoundingClientRect().top) / s.getBoundingClientRect().height : 1;
+  }
+  function fits(k, s) {
+    return k.scrollHeight <= k.clientHeight + 1 && s.scrollHeight <= s.clientHeight + 1 &&
+      [].every.call(s.querySelectorAll('.step, .math, .sym, .ans'), function (e) { return e.scrollWidth <= e.clientWidth + 1; });
+  }
+  function grow() {
+    sheets.forEach(function (k) {
+      var s = k.querySelector('.cols > .stack:not(.side)');
+      if (!s || !s.clientHeight) return;
+      k.classList.remove('grow');
+      if (used(s) >= 0.6) return;
+      var base = k.closest('.k-esim') ? 1.14 : 1, g = base, max = base * 1.3;
+      k.classList.add('grow');
+      k.style.setProperty('--grow', g);
+      while (g + 0.05 <= max && used(s) < 0.75) {
+        k.style.setProperty('--grow', g + 0.05);
+        if (!fits(k, s)) { k.style.setProperty('--grow', g); break; }
+        g += 0.05;
+      }
+    });
+  }
+  function later() { clearTimeout(timer); timer = setTimeout(grow, 40); }
+  new MutationObserver(later).observe(stage, { subtree: true, attributes: true, attributeFilter: ['class'], attributeOldValue: false });
+  addEventListener('resize', later);
+  addEventListener('beforeprint', grow);
+  if (document.fonts) document.fonts.ready.then(later);
+  later();
+})();
+/* The title's picture: its empty paper is cut off, so the box is as large as what is drawn and no larger. */
+(function () {
+  'use strict';
+  var svg = document.querySelector('.k-title .fig > .sfig');
+  if (!svg || !svg.viewBox.baseVal) return;
+  function crop() {
+    var v = svg.viewBox.baseVal, x0 = 1e9, y0 = 1e9, x1 = -1e9, y1 = -1e9, X = v.x, Y = v.y, W = v.width, H = v.height;
+    [].forEach.call(svg.querySelectorAll('path,line,circle,ellipse,rect,polygon,polyline,text,image,use,foreignObject > *'), function (e) {
+      if (e.closest('defs, marker, clipPath, pattern')) return;
+      var b, pts, m;
+      if (e.namespaceURI !== svg.namespaceURI) {          /* a label: the words, not the wide box they stand in */
+        var fo = e.parentNode, t = e.querySelector('.katex') || e, r = t.getBoundingClientRect(), s = svg.getScreenCTM();
+        if (!r.width || !s) return;
+        s = s.inverse();
+        var p = new DOMPoint(r.left, r.top).matrixTransform(s), q = new DOMPoint(r.right, r.bottom).matrixTransform(s);
+        pts = [p, q];
+      } else {
+        b = e.getBBox();
+        if (!b.width && !b.height) return;
+        if (e.tagName === 'rect' && b.width >= W * 0.97 && b.height >= H * 0.97) return;   /* the paper itself */
+        m = svg.getScreenCTM().inverse().multiply(e.getScreenCTM());
+        pts = [new DOMPoint(b.x, b.y).matrixTransform(m), new DOMPoint(b.x + b.width, b.y + b.height).matrixTransform(m)];
+      }
+      pts.forEach(function (p) { x0 = Math.min(x0, p.x); y0 = Math.min(y0, p.y); x1 = Math.max(x1, p.x); y1 = Math.max(y1, p.y); });
+    });
+    var pad = 0.03 * Math.max(W, H);
+    x0 = Math.max(X, x0 - pad); y0 = Math.max(Y, y0 - pad); x1 = Math.min(X + W, x1 + pad); y1 = Math.min(Y + H, y1 + pad);
+    if (x1 - x0 < W * 0.3 || y1 - y0 < H * 0.3) return;
+    svg.setAttribute('viewBox', [x0, y0, x1 - x0, y1 - y0].join(' '));
+    svg.style.setProperty('--ar', ((x1 - x0) / (y1 - y0)).toFixed(4));
+  }
+  var done = false;
+  function once() { if (!done && svg.getScreenCTM() && svg.getBoundingClientRect().width) { done = true; crop(); } }
+  if (document.fonts) document.fonts.ready.then(function () { setTimeout(once, 60); });
+  else setTimeout(once, 200);
+})();
