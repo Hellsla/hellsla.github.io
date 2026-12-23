@@ -2079,7 +2079,8 @@ for _page in SITE.rglob("*.html"):
     if 'class="prior-link"' in _new or 'class="prior-row"' in _new:   # check 12: a prior-knowledge link must lead to a built page
         _new, _w, _e = needs.fix_links(_new, _page.parent)
         for _m in _w: print(f"WARNING {_page.relative_to(SITE)}: {_m}")
-        if _e and LEFT.get(_page) != _page.stat().st_mtime_ns: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
+        _e = needs.fatal_errors(_e, _page, LEFT)
+        if _e: sys.exit("\n".join(f"{_page.relative_to(SITE)}: {_m}" for _m in _e))
     if tablefit.EN_ONLY in _new and "\u00ad" in _new:   # 71.5: a unit written in English never carries Finnish soft hyphens, in any site language
         sys.exit(f"{_page.relative_to(SITE)}: English-only unit content has soft hyphens (Finnish hyphenation of English words, scripts/tablefit.py finnish_page)")
     if _new != _old: _page.write_text(_new)

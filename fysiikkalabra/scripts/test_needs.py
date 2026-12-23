@@ -3,7 +3,7 @@
 Golden cases for every error of `needs.check_rows` on a small invented curriculum, the registry and cards read from the files,
 the whole present Pohjatiedot material as a graph (`--from-prior`: no error, no cycle, nothing forward inside a module, at most five),
 the languages check, the coverage gate, and the hash and `prior-moved` rules of reviews.py. Nothing is written."""
-import json, pathlib, sys
+import os, json, pathlib, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import needs, reviews, courses
 
@@ -148,6 +148,14 @@ h, w, e = needs.fix_links(li, ".", lambda n: False)
 expect("check 12: a link to a page that is not built is taken out with a warning", 'prior-link' not in h and ">N<" in h and len(w) == 1 and not e, (h, w))
 nolink = '<li class="prior-row" data-page="fy4-4.html"><span class="prior-name">N</span></li>'
 expect("check 12: a built chapter shown without a link is an error", len(needs.fix_links(nolink, ".", lambda n: True)[2]) == 1)
+import tempfile                                        # check 12 and the pages an earlier build left in preview/
+with tempfile.TemporaryDirectory() as _d:
+    pg = pathlib.Path(_d) / "a.html"; pg.write_text(nolink); left = {pg: pg.stat().st_mtime_ns}
+    err = needs.fix_links(nolink, _d, lambda n: True)[2]
+    expect("check 12: a page an earlier build left, not written again, does not stop the build", needs.fatal_errors(err, pg, left) == [])
+    os.utime(pg, ns=(left[pg] + 1_000_000, left[pg] + 1_000_000))
+    expect("check 12: the same page written again by this run stops it", needs.fatal_errors(err, pg, left) == err)
+    expect("check 12: the site build (an empty folder at the start) stops on every page", needs.fatal_errors(err, pg, {}) == err)
 expect("check 13: a target the base named that is gone is an error", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}, {"to": "card:zz", "use": "x"}, {"to": "math:v", "use": "x"}]}, {"fy4-4"}) == ["card:zz"])
 expect("check 13: nothing gone, nothing reported", needs.removed_targets({"a": [{"to": "fy4-4", "use": "x"}]}, {"fy4-4", "fy4-5"}) == [])
 expect("check 13: the real head holds every chapter and card", "fy4-4" in needs.head_ids() and "card:fy4-paikka" in needs.head_ids())

@@ -351,6 +351,13 @@ def fix_links(html, folder, lang_has=None):
     return html, warns, errs
 
 
+def fatal_errors(errs, page, left):
+    """The errors of fix_links that stop the build. `left` is {page: st_mtime_ns} of the pages that were in the output folder before this
+    run (preview/ is never wiped): one this run has not written again may predate a page the run builds, so its row has no link yet.
+    A page written by this run, and every page of the site build (it starts from an empty folder), keeps its errors."""
+    return [] if left.get(page) == page.stat().st_mtime_ns else errs
+
+
 def removed_targets(base_rows, head_ids):
     """Check 13: the targets (chapter ids and card ids) the base's rows named that the head no longer has. head_ids: every chapter id and `card:<id>`."""
     seen = {r["to"] for rs in base_rows.values() for r in rs if kind_of(r["to"]) in ("lesson", "card")}
