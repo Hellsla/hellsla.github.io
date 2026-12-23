@@ -3,7 +3,7 @@
  "vasara": "hammer",
  "höyhen": "feather",
  "Pallo putoaa levosta: paikat hetkillä 0, 1, 2 ja 3 s mittakaavassa (0; 4,9; 19,6 ja 44,1 m). Nopeudet ovat 0; 9,81; 19,6 ja 29,4 m/s.": "A ball falls from rest: positions at 0, 1, 2 and 3 s to scale (0; 4.9; 19.6 and 44.1 m). The speeds are 0; 9.81; 19.6 and 29.4 m/s.",
- "Putoavan pallon nopeusnuoli osoittaa alas ja pitenee joka sekunti yhtä paljon: 9,81, 19,6 ja 29,4 m/s.": "The speed arrow of a falling ball points down and grows by the same amount every second: 9.81, 19.6 and 29.4 m/s.",
+ "Putoavan pallon nopeusnuoli osoittaa alas ja pitenee joka sekunti yhtä paljon: 9,81, 19,6 ja 29,4 m/s.": "The velocity arrow of a falling ball points down and grows by the same amount every second: 9.81, 19.6 and 29.4 m/s.",
  "Kaksi teräspalloa, 1 kg ja 5 kg, putoavat ilman ilmanvastusta yhtä aikaa: ne ovat joka hetki samalla korkeudella.": "Two steel balls, 1 kg and 5 kg, fall together without air resistance: they are at the same height at every instant.",
  "Ilmassa vasaraan ja höyheneen vaikuttaa paino alas ja ilmanvastus ylös; höyhenellä vastus on painoon verrattuna suuri. Nuolet eivät ole mittakaavassa.": "In air a hammer and a feather are acted on by weight downwards and air resistance upwards; on the feather the resistance is large compared with the weight. Arrows are not to scale.",
  "ilmanvastus": "air resistance",
