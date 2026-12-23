@@ -1,9 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7b216e42f07667db
+CONTENT-HASH: 1e85a287edf634f4
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: sm = 66,8 kJ; m = 1500·900/2,26e6 = 0,597 kg and its precision reason; triple point 0,01 °C, 0,61 kPa and sublimation below that pressure are right; the values list covers the tasks (the ice value is given in L2-02 itself). Hash the same at the start and the end.
+- Delta: the prompt of prediction 3; 'vakio-osan eli kuvaajan vaakasuoran osan kesto' names the flat part of the heating curve correctly.
+- At constant power the duration of that part is sm/P, so it grows with the mass: the prompt's premise holds.
+- The question still has the same correct explanation. Hash the same at the start and the end.

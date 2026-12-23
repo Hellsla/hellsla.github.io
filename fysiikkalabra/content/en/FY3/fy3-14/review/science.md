@@ -1,17 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 6bc908f338511412
+CONTENT-HASH: fd621d0ff8150f0b
 
 ## Blocking
 None.
 
 ## Polish
-1. lesson.md:53 and :107, inquiry.json:290, figures.json:13: "does not have time to melt" names time as the limit, but energy is. Better: "there is not enough energy to melt all the ice". The energy reason stands in the same passages, so no wrong conclusion follows.
+- inquiry.json:414 — 'water at 0 °C would cool the drink only by as much as it warms up itself' can be read as equal temperature changes, which is true only for equal masses; the model answer has it right — 'would take in heat only by warming up'.
+- lesson.md:53, lesson.md:156, inquiry.json:290, figures.json:14 — 'have time to melt' names time as the limit, but energy is — 'there is not enough energy to melt all the ice'.
 
 ## Checked
-- Answers recomputed: final temperatures 6.05, 26.57, 10.1 and 40.06 °C (mistakes 56 and 35); ice left or melted 24.7, 62.4, 5.9, 18.5 and 12.6 g; 39.9 g (mistakes 43.9 and 438).
-- The four cases and their boundary conditions agree in the text, the calculation box and solve() of the simulation.
-- Energy balance: an insulated system is stated.
-- Both graphs are to scale by their coordinates.
-- Experiments vary one quantity at a time.
-- Simulation run: 0.3 kg water at 20 °C and 0.1 kg ice at 0 °C give 25 140 J against 33 400 J, 75.3 g melted and 24.7 g left at 0 °C; the button works from the keyboard; no page errors.
-- Limits: the preview page used was the Finnish one (same sim.js; the English build had not finished); captures were not viewed, figures were judged from their source and coordinates.
+- Previous Blocking findings fixed: the text, the `states` figure's axis, its lowest limit and its aria-label now use Q_w, Q_i, Q_i,warm and m_w; no Q_v or m_v is left in the English text.
+- Recomputed with my own enthalpy balance: final temperatures 6.05, 10.07, 40.06 and 40.07 °C; ice left 24.7, 62.4, 5.9, 18.5 and 224.7 g; limit 26.57 °C; difference 12.6 g; exit ticket 12.5 g melted.
+- Lemonade 39.9 g, its mistake values 43.9 and 438 g; tea mistake 56 °C; the misconception's 15 °C and the student's −26 °C.
+- The four cases and their boundaries agree in the text, figure, summary, calculation box and solve() in sim.js.
+- Energy-balance bars (25.1, 2.1, 33.4 kJ) and the T(T_w) graph are to scale; the before-and-after picture's masses are right.
+- Each choice item has exactly one correct option; the feedback's physics and numbers are right.
+- Both experiments vary one quantity; by the code, simState gives Tf and iceLeftG at the stated values.
+- The model's assumptions (insulated container, illustrative pace) are stated with the simulation; ice stays at or below 0 °C and liquid water at or above it.
+- Figures 2–5 and the simulation's end state viewed at 390 px (0.0 °C, 24.7 g, 25.1 and 33.4 kJ); sim.js was read, not run.
+- Hash the same at the start and the end.

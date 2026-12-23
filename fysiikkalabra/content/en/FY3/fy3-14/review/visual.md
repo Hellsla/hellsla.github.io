@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6bc908f338511412
+CONTENT-HASH: fd621d0ff8150f0b
 
 ## Blocking
 
 ## Polish
-- [Minor] lessons/FY3/fy3-14/sim.js (sim-t50-390, sim-t100-1280): decimal commas on the English page. Known issue, handled in a separate pull request.
-- [Minor] content/en/FY3/fy3-14/lesson.md, graph paragraph (theory-1280-3): "at 0 °C" and "at 20 °C" are plain text in untouched prose. Set them as maths.
-- [Minor] lessons/FY3/fy3-14/figures.py, graph (fig-4-390): the label "26.6 °C" sits on the top gridline. Move it just above the plot.
+- [Minor] lesson.md graph paragraph (theory-1280-3) — "0 °C" (ice) and "20 °C" are plain text in untouched prose — set as $0\,{}^\circ\text{C}$ and $20\,{}^\circ\text{C}$.
+- [Minor] states figure footnote (fig-4-390) — "(the lowest: a lot of it too)" reads awkwardly — "the lowest regions are possible only with cold ice (the lowest one only with plenty of it)".
+- [Minor] graph (fig-5-390, theory-1280-3) — the dashed limit line runs right up into the "26.6 °C" label — end the line a few units lower or raise the label.
 
 ## Checked
-- Delta: sim-t50-390, sim-t100-1280 (Mix runs; bars and readout fit).
-- fig-2-390, fig-3-390, fig-4-390, theory-1280-3; open-tarkista-1280-1 (new slush prompt reads well).
-- Summary bullet and the optional lemonade solution are collapsed in the captures: judged from the diff, not seen rendered.
+- fig-4-390, fig-5-390, theory-1280-2 and -3 (plus an enlarged crop of the graph): Q_w, m_w and T_w are consistent, "initial glass" is unclipped; both previous blockers are fixed.
+- stage-exercises-390-1, open-tarkista-1280-1, stage-tutki-390-1, contact-3: changed inquiry text and surrounding layout hold. Collapsed calculation text was judged from the source diff only.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

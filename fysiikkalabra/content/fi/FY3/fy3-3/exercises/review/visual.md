@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 581890d6b8630a5b
+CONTENT-HASH: fdc8dc07f60d3c78
 
 ## Blocking
 (none)
 
 ## Polish
-- none
+(none)
 
 ## Checked
-- fy3-3-open-exercises-1280-4, -5: 3-5 answer box, chip, sentence after it, Järkevyys; neighbours 3-4, 3-7.
-- The answer line no longer splits; layout intact.
-- Hash same at start and end.
+- open-exercises-L2-1280-3…9 (3-14…3-18: water cooling sentence, graph reading, 5 % / 87–95 °C), L3-1280-3…6 (3-22 forehead formula).
+- Changed text and formulas render; layout intact; captures current.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

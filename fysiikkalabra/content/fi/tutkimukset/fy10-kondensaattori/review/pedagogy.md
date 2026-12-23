@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: e70af49046f71fd6
+CONTENT-HASH: d24e2ceb2c014edc
 
 ## Blocking
 
@@ -9,7 +9,6 @@ None.
 
 None.
 
-## Checked (delta 2026-11-16)
+## Checked (delta, 2026-12-23)
 
-- Read the diff against origin/main in context. Thin spaces before units only; no wording changed.
-- Nothing a student needs was lost and no instruction became unclear; no figure changed.
+- Delta: new fy6-2 `why` matches that chapter (parallel voltmeter, range choice); average-of-C, ln-fit and switch-time wording against theory, Raportoi and teacher.md.

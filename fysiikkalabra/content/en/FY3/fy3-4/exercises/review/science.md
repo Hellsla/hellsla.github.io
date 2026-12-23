@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 8f7c1fc782ea1044
+CONTENT-HASH: bd8f060baa444898
 
 ## Blocking
 
 ## Polish
-- solutions.md:279 (fy3-4-L2-09) — the row substitutes 1.01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1.013·10⁵ Pa or F ≈ 1010 N. The order of magnitude does not change.
-- exercises.json:117 (fy3-4-L1-09) — the feedback and the solution now apply the "factor greater than 3" rule, but the task text does not state it — add the same two sentences as in L2-09. The correct option is unambiguous without them.
+- solutions.md:279 (fy3-4-L2-09) — the row substitutes 1.01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1.013·10⁵ Pa or F ≈ 1010 N. Repeated; not part of this delta.
+- exercises.json:117 (fy3-4-L1-09) — the feedback and the solution apply the "factor greater than 3" rule, but the task text does not state it — add the same two sentences as in L2-09. Repeated; not part of this delta.
 
 ## Checked
-- Delta review: fy3-4-L1-09 (feedback, Principle, conclusion) and fy3-4-L2-09 (task text).
-- L1-09 recomputed: 1000 · 9.81 · 1000 = 9.81·10⁶ Pa, factor 9.81 > 3, so 10⁷ Pa; the distractor depths 100 m and 10 km still fit.
-- L2-09 recomputed: 101 325 Pa · 0.010 m² = 1013 N, so 10³ N; extremes 665 N and 1365 N give 10³ N under the new rule.
-- L2-09 distractors 10¹, 10⁵ and 10⁷ follow from the errors named; one correct option and one correct reason.
-- The rule says the same as the Finnish one. Hash the same at the start and the end.
+- Delta review: L2-09 feedback of the 10⁵ N option; figure fy3-4/manometer (L2-07) and its English texts.
+- L2-09: 101 325 Pa · 1 m² = 1.01·10⁵ N, a hundred times the right 1013 N; the feedback names the error correctly.
+- Manometer rendered in English: gas side lower, open side higher, Δh from the reference level to the open surface, so p > p₀; agrees with the task and the solution.
+- The figure description gives the same information as the drawing and no value or formula.
+- L2-07 recomputed: mean 14.5 cm, ρgΔh = 1422 Pa = 1.42 kPa, total 102 kPa.
+- Hash the same at the start and the end.

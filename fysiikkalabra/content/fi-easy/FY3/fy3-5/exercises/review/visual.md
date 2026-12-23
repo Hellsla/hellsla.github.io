@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e36af6c3111c763c
+CONTENT-HASH: 31bea01b1e80d936
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- [Minor] solutions.md pump task (open-exercises-L3-1280-6) — the answer now gives 19 J, but "Järkevyys" compares "18,7 J > 14,0 J" — write "$19\,\text{J} > 14{,}0\,\text{J}$" or keep "laskettu".
 
 ## Checked
-- Delta: fy3-5-L1-05 (now asks Q): open-exercises-1280-4, -5 (Annettu to Järkevyys, answer +15 J).
-- stage-exercises-390-1 for phone layout (it does not show the changed task).
+- Delta: open-exercises 1280 (all parts); pump answer a)–c) renders, nothing clipped.
+- The kettle task fy3-5-L2-02 is a core task with no opened-solution capture: its changed sentences were read from the diff only.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

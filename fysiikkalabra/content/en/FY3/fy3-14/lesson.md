@@ -82,18 +82,18 @@ The possible end states are:
 3. If $Q_\text{w} < Q_\text{i,warm}$, the water cooling to zero degrees is not enough on its own to warm all the ice to the melting point. Then part of the water freezes and gives out energy as it solidifies.
 4. If even the energy released when all the water freezes is not enough to warm the ice to the melting point, the end state is ice only, at a temperature below $0\,{}^\circ\text{C}$.
 
-The figure shows the same comparison on an axis: first find between which limits $Q_\text{v}$ falls.
+The figure shows the same comparison on an axis: first find between which limits $Q_\text{w}$ falls.
 
-<svg data-fig="states" viewBox="0 0 600 820" role="img" aria-label="Schematic, not to scale: on the vertical axis the heat Q_v that the water gives off as it cools to 0 °C, increasing upwards. Three limits divide the axis into four end states. Above the limit Q_j: all the ice melts and the container holds water above 0 °C. Between the limits Q_j,läm and Q_j: 0 °C, ice and water, less ice than at the start. Between the limits Q_j,läm − s·m_v and Q_j,läm: 0 °C, ice and water, more ice than at the start because some of the water freezes. Below the lowest limit: only ice below 0 °C (possible only when there is a lot of cold ice compared with the water). If the ice is at 0 °C at the start, the two lowest regions do not exist." style="max-width:100%;font-size:24px">
+<svg data-fig="states" viewBox="0 0 600 820" role="img" aria-label="Schematic, not to scale: on the vertical axis the heat Q_w that the water gives off as it cools to 0 °C, increasing upwards. Three limits divide the axis into four end states. Above the limit Q_i: all the ice melts and the container holds water above 0 °C. Between the limits Q_i,warm and Q_i: 0 °C, ice and water, less ice than at the start. Between the limits Q_i,warm − s·m_w and Q_i,warm: 0 °C, ice and water, more ice than at the start because some of the water freezes. Below the lowest limit: only ice below 0 °C (possible only when there is a lot of cold ice compared with the water). If the ice is at 0 °C at the start, the two lowest regions do not exist." style="max-width:100%;font-size:24px">
   <line x1="200" y1="730" x2="200" y2="45" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
   <path d="M200,30 L207,46 L193,46 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <foreignObject x="149" y="22" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$Q_\text{v}$</div></foreignObject>
+  <foreignObject x="149" y="22" width="39" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:30px">$Q_\text{w}$</div></foreignObject>
   <line x1="186" y1="200" x2="580" y2="200" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
   <foreignObject x="143" y="185.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i}$</div></foreignObject>
   <line x1="186" y1="380" x2="580" y2="380" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
   <foreignObject x="81" y="365.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm}$</div></foreignObject>
   <line x1="186" y1="560" x2="580" y2="560" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt" stroke-dasharray="9 6"/>
-  <foreignObject x="31" y="545.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm} - s m_\text{v}$</div></foreignObject>
+  <foreignObject x="31" y="545.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$Q_\text{i,warm} - s m_\text{w}$</div></foreignObject>
   <rect x="260" y="88" width="100" height="62" fill="#a9d1f0"/>
   <path d="M260,60 V150 H360 V60" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
   <foreignObject x="380" y="61.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{only water}$</div></foreignObject>
@@ -190,7 +190,7 @@ The mass of ice that is left is $m_\text{i} - m_\text{melt}$. The graph shows ho
   <foreignObject x="108" y="76" width="128" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$\text{ice left over}$</div></foreignObject>
   <foreignObject x="108" y="110" width="128" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$T = 0\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="350" y="256.0" width="220" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:left">$\text{all ice melts}$</div></foreignObject>
-  <foreignObject x="135.0" y="260.0" width="110" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:center">$\text{glass at start}$</div></foreignObject>
+  <foreignObject x="135.0" y="260.0" width="110" height="34"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="text-align:center">$\text{initial glass}$</div></foreignObject>
 </svg>
 
 In case 3 the cold ice freezes some of the water. As long as some water is left, ice and water are present together and the temperature is $0\,{}^\circ\text{C}$. In case 4 all the water freezes, and the temperature of the ice is found from the same energy balance in the Level 3 exercise.

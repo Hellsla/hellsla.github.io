@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 9513edc0c5bdaae2
+CONTENT-HASH: 2a51025bc13f4e17
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/fi-easy/FY3/fy3-12/exercises/exercises.json:128 — "Kun molemmat suunnat lasketaan yhteen" voi kuulostaa siltä, että siirtymät summataan — "Kun molemmat suunnat otetaan huomioon, kaiken kaikkiaan lämpöä siirtyy sisältä ulos, ..." (sama myös riveillä 113 ja 125).
+
 ## Checked
-- Delta: Kaava rows now show the base law (P = UAdeltaT, Q = cm deltaT, E = Pt) before the combined form; paragraph splits keep the text.
-- Solutions still follow the seven steps.
-- Aligned blocks in the file are balanced.
-- Finnish unchanged in the diff apart from sentence splits; short sentences, fits a phone.
+- Delta: L1-08 vastaus, oikea vaihtoehto ja palautteet sanovat saman asian.
+- Palaute korjaa edelleen "yhtä paljon kumpaankin suuntaan" -käsityksen.
+- Vastausta ei paljasteta ennen valintaa.
+- Kuvakaappauksia ei avattu.

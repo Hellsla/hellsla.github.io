@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 581890d6b8630a5b
+CONTENT-HASH: fdc8dc07f60d3c78
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- exercises.json fy3-3-L1-05: sama pari (300 K ja 600 K) kuin juuri edellisessä L1-03:ssa, joka näin paljastaa vastauksen; vaihda esim. 27 °C → 177 °C (vastaus 1,5) ja päivitä ratkaisu ja answers.py.
+- content/fi/FY3/fy3-3/exercises/exercises.json:58 — L1-05 (300 K -> 600 K) toistaa L1-03:n parin ja paljastaa vastauksen — vaihda lämpötilat, esim. 27 °C -> 177 °C (kerroin 1,5).
 
 ## Checked
-- Delta: L1-05 Vastaus-rivi alkaa lukuarvolla ja selittää sen suomeksi selvästi; merkitsevät numerot perusteltu.
-- Kuvakaappauksia ei avattu.
+- Delta: L2-08 toleranssi 0,05 (87–95 °C) vastaa ratkaisutekstiä ja 1 kPa:n lukutarkkuutta, hylkää p ~ θ -virheen.
+- Ratkaisujen sanamuutokset (jäähtyminen, otsalämpötila, p0:n luku kuvaajasta) ovat selviä.

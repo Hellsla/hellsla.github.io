@@ -186,7 +186,7 @@ def ryominta():
     f = Fig("fy10h-ryominta", 470, "Kaksi mallikuvaajaa allekkain, ilman lukuarvoja. Ylempänä nopeus v ajan funktiona: "
             "yhtenäinen viiva on laskettu oikeasta kiihtyvyydestä ja palaa lopussa nollaan. Katkoviiva on laskettu "
             "kiihtyvyydestä, jossa on pieni vakiovirhe: se kulkee aluksi lähes yhtenäisen viivan päällä, mutta erkanee siitä "
-            "tasaisesti, eikä nopeus palaa lopussa nollaan. Jäljelle jäävä nopeus on merkitty v loppu. Alempana matka s: "
+            "tasaisesti, eikä nopeus palaa nollaan, kun hissi pysähtyy. Nopeus pysähtymishetkellä on merkitty v loppu. Alempana matka s: "
             "katkoviivan ja yhtenäisen viivan ero kasvaa yhä nopeammin ajan kuluessa.")
     err = 0.04
     ts, a, v, s = integrate(acc)
@@ -199,10 +199,11 @@ def ryominta():
     curve(f, ts, ve, x0, x1, 210, 150 / vmax, MUTED, 3, "8 6")
     curve(f, ts, s, x0, x1, 440, 160 / smax)
     curve(f, ts, se, x0, x1, 440, 160 / smax, MUTED, 3, "8 6")
-    # the leftover velocity at the end
-    ye = 210 - ve[-1] * 150 / vmax
-    f.line(x1 + 4, ye, x1 + 4, 210, INK, 2); f.line(x1 - 4, ye, x1 + 12, ye, INK, 2)
-    f.tex(x1 + 2, ye - 18, r"v_\text{loppu}", "middle")
+    # the leftover velocity at the moment the lift stops (the text's v_loppu, not the last sample)
+    k = min(range(len(ts)), key=lambda i: abs(ts[i] - PHASES[3]))
+    xe, ye = x0 + ts[k] / T_END * (x1 - x0), 210 - ve[k] * 150 / vmax
+    f.line(xe, ye, xe, 210, INK, 2); f.line(xe - 8, ye, xe + 8, ye, INK, 2)
+    f.tex(xe + 8, ye - 22, r"v_\text{loppu}", "start")
     f.line(x0 + 20, 282, x0 + 58, 282, INK, 3); f.tex(x0 + 66, 282, r"\text{ilman virhettä}", "start", INK, size=20)
     f.line(x0 + 20, 312, x0 + 58, 312, MUTED, 3, "8 6"); f.tex(x0 + 66, 312, r"\text{nollakohdan virhe}", "start", MUTED, size=20)
     return f.svg()

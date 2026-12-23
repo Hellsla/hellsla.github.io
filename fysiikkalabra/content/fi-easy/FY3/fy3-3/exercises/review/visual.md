@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 1f8c99ad862dfdb0
-SCOPE: delta added-exercise from 1a68fec8b98d05e5 base 42feddc133a9
+CONTENT-HASH: 81a24b6f88bc8bd1
+
 ## Blocking
-(none)
+None.
 
 ## Polish
-- none
+- [Minor] solutions.md (thermos task, open-exercises-L2-1280-6) — the answer box shows "1,7" and the next line starts "Kertaa." — write "$1{,}7$. Lasku oli siis $1{,}7$ kertaa suurempi."
 
 ## Checked
-- fy3-3-open-exercises-1280-4, -5: added 3-5 (task, chip, Kaava, Muunnokset, Sijoitus, Vastaus, Järkevyys); neighbours 3-4, 3-7. 3-3 was checked in the previous round and is unchanged by the fix.
-- The answer line no longer splits; set reads as one.
-- Hash same at start and end.
+- Delta: open-exercises 1280 (L1, L2, L3 parts): "kerroin" task text, thermos explanation, graph task (p0 sentence, 5 %, 87–95 °C), otsa formula.
+- Maths, decimal commas and units render; boxes not clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

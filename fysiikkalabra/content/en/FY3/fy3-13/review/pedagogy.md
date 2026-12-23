@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c1c5c625b97c437b
+CONTENT-HASH: fd4a02bd5f12819e
 
 ## Blocking
+(none)
 
 ## Polish
-- None.
+(none)
 
 ## Checked
-batch delta review: Reworded uncertainty check with misconception-based distractors, link to the earlier -270 °C example, result and accepted-value paragraphs, error task.
+- Delta: "solve for p0", reading from the best-fit line, "more precisely" and the real-measurement sentence are clear; values unchanged.
+- Dropping the whole-degree clause leaves the significant-figure reason intact.

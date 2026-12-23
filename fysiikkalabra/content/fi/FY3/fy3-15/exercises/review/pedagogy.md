@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: a655f03f6968b43e
+CONTENT-HASH: 1c7a7a687e234da0
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- fy3-15-L2-08 (unchanged): "order of magnitude" is used for the value 500 MW, which by the factor-3 rule has order 10^9 W; ask for the approximate thermal power instead.
+- content/fi/FY3/fy3-15/exercises/exercises.json:236 — L2-08 kysyy suuruusluokkaa, vaikka haetaan likiarvoa (500 MW) — kysy "noin kuinka suuri".
 
 ## Checked
-Delta: only the changed order-of-magnitude justifications (factor-3 rule, B 769) and the text they touch.
-- L2-10: feedback, the "always round up" reason and the solution's Principle and close now give one rule; 1.7 below 3 gives 10^3 t. The earlier Polish on two rules is fixed.
-- No answer is shown before the student commits.
+- Delta: vuoden 2022 hyötysuhteet (800/2550 = 31,4 %, 2210/2550 = 86,7 %) vastaavat tehtävän taulukkoa.
+- "jaettuna polttoaineteholla" on oikein.
+- Kysytty vastaus 90,0 % ennallaan.

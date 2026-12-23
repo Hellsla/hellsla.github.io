@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 071bec06fdaa1bd5
+CONTENT-HASH: c82ef429a9a4f8e1
+
 ## Blocking
 (none)
+
 ## Polish
 (none)
+
 ## Checked
-- Delta, solutions.md: the cooling-data conclusion now attributes the small spread of k to measurement uncertainty; this is correct and clear, and consistent with the stated spread (under 3 % of the mean).
-- The exercises.json change is marked as teacher-approved text; the packet shows no number or unit change in it.
-- Hash taken before writing; the packet hash matches.
+- Delta: L3-04 b "määrittää kuvaajan alkuosasta" on selvempi kuin "sovittaa".
+- Vastaus 81 W; laskettu 81,3 W, toleranssi 0,02 riittää taulukon arvoilla.
+- Kuvakaappauksia ei avattu.

@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 071bec06fdaa1bd5
+CONTENT-HASH: c82ef429a9a4f8e1
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta: the heat capacities added to the task texts, and one sentence in the solution of fy3-6-L3-05.
-- The added values (water 4190, ice 2100, aluminium 900, copper 385, pan 450, sand 800 J/(kg·K)) are normal table values, and the solutions use the same ones.
-- In the two tasks where water's value is measured, the added number is called a table value, so the answer is not given away.
-- Recomputed L3-05: k = 0.599, 0.587, 0.612, 0.582, 0.614 and 0.590 W/K; the largest deviation from the mean is 2.8 %. "Alle 3 %" is right.
-- Measurement uncertainty is a sound reason for differences of this size.
-- The hash was the same at the start and the end.
+- Delta: one word in the task text of fy3-6-L3-04 (b) and its tolerance (0.04 to 0.02).
+- Recomputed: a) 4286 J/(kg·K); c) 200 W − 4190 · 0.50 · 6.8 / 120 W = 81.3 W, answer 81 W.
+- 2 % accepts 79.4–82.6 W, so 81 and 81.3 W pass; the measured c instead of the table value (78.6 W) is rejected, as the task tells to use the table value.
+- 'Määrittää kuvaajan alkuosasta' is right: heat losses are smallest at the start.
+- All 22 numeric answers agree with answers.py within tolerance. Hash the same at the start and the end.
