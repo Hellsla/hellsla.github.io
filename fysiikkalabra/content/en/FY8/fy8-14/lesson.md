@@ -99,7 +99,7 @@ The treatment is usually divided into many parts: typically the tumour receives 
 
 Medical supplies such as syringes and surgical gloves are **sterilised** in their sealed packages with gamma radiation from cobalt-60 or with an electron beam. The usual dose of $25\,\text{kGy}$ kills microbes even though it would heat water by only about $6\,\text{K}$: the effect is based on ionisation, not on heating, and the product does not become radioactive. In a paper machine's **thickness gauge**, beta radiation passes through the paper web to a detector. The thicker the paper, the less radiation gets through, and the gauge reading continuously controls the adjustment of the machine. In a similar way, gamma radiation is used to measure steel plates, and welds are imaged with a gamma source.
 
-A household **smoke detector** contains about $37\,\text{kBq}$ of americium-241, whose alpha radiation ionises the air in a small chamber, so that a weak electric current flows through the chamber. Smoke particles bind ions, the current decreases and the alarm sounds. The half-life of americium-241 is $432\,\text{a}$, so in ten years its activity decreases by only about $2\,\%$. **Radiocarbon dating** is based on the fact that carbon-14 is constantly produced in the atmosphere and a living organism keeps its share of carbon-14 the same. After death, carbon-14 decays with a half-life of $5700\,\text{a}$, so the age can be calculated from the remaining share up to about $50\,000$ years.
+A household **smoke detector** contains about $37\,\text{kBq}$ of americium-241, whose alpha radiation ionises the air in a small chamber, so that a weak electric current flows through the chamber. Smoke particles bind ions, the current decreases and the alarm sounds. The half-life of americium-241 is $433\,\text{a}$, so in ten years its activity decreases by only about $2\,\%$. **Radiocarbon dating** is based on the fact that carbon-14 is constantly produced in the atmosphere and a living organism keeps its share of carbon-14 the same. After death, carbon-14 decays with a half-life of $5700\,\text{a}$, so the age can be calculated from the remaining share up to about $50\,000$ years.
 
 <svg data-fig="mittari" viewBox="0 0 600 340" role="img" aria-label="Schematic, not to scale: the thickness gauge of a paper machine. A horizontal paper web runs from left to right between two pairs of rollers. Below the web is a beta radiation source, from which electrons travel upwards as blue dots through the paper. Some are stopped in the paper, and some reach the detector above the web. A wire from the detector carries the reading to a controller, which adjusts the pressure of the rollers: the thicker the paper, the less radiation gets through." style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-14-mittari.webp" x="1.2" y="0" width="597" height="348.3" preserveAspectRatio="none"/>
@@ -221,7 +221,7 @@ E_\gamma &= 8.187 \cdot 10^{-14} \\
 &= 5.11 \cdot 10^{5}\,\text{eV} \\
 &= 511\,\text{keV}
 \end{aligned}
-$$. This energy is about $150\,000$ times that of a photon of visible light, and it is the same in every annihilation, so a PET scanner can reject photons whose energy differs clearly from it, because they have scattered on the way.
+$$. This energy is about $150\,000$–$300\,000$ times that of a photon of visible light, and it is the same in every annihilation, so a PET scanner can reject photons whose energy differs clearly from it, because they have scattered on the way.
 
 ## Worked example
 

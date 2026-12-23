@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 78036c61f2dcfb14
+CONTENT-HASH: 7893f2cef22234f0
 
 ## Blocking
 
 ## Polish
-- solutions.md (L2-08, L1-10) — the answer ranges "43–46°" and "260–280 W/m²" still reach just past the tolerances. This is unchanged from the previous round.
+- content/fi-easy/FY7/fy7-15/exercises/solutions.md:240 and 261 — the good-answer ranges "260–280 W/m²" and "43–46°" reach just past the tolerances (268.4 ± 4 % ends at 279.1; 44.2 ± 3 % ends at 45.5); unchanged from the previous round.
 
 ## Checked
-- Hash identical at start and end (78036c61f2dcfb14), the same as the packet's.
-- On disk, each rewritten Kaava step is an aligned block, one relation per row. Each one starts from the basic law: halving at the first polariser, Malus I = I₀cos²θ, Brewster tan α_B = n₂ : n₁, α_B + α₂ = 90°, and the sensor model E = E₀cos²θ + E_t. Each one ends in the form its unchanged Sijoitus substitutes into.
-- Three polarisers: I₃ = ½I₀cos²θ sin²θ = ⅛I₀ sin²2θ, with its maximum at 45° (1/8). Correct.
-- Background-light tasks: E₀ = E_max − E_t, slope E₀ = ΔE : Δ(cos²θ) and cos²θ = (E − E_t) : E₀. All consistent with the brief's measurement section.
-- Recomputed in one script: 264,1 W/m²; 60,0°; 33,69°; 75,0 W/m²; 117 lx; 50,77°; 53,67°; 120 W/m² and 12,5 %; Sun's elevation 36,94°, 7,144 W/m² (glasses at 30 %: 12 W/m²); 268 W/m²; 44,2°. All agree with the unchanged substitutions.
-- The split paragraphs (water-to-air Brewster Periaate, the ethanol check, the fishing-glasses Periaate, L2-09 model answer) change no word, number or sign. Their physics is as passed before.
+- Delta, the principle of L1-06: "Veden pinnasta heijastunut valo on osittain polarisoitunutta pinnan suuntaan" is right; the Fresnel reflectances of water (1.33) and glass (1.50), recomputed at 10–85°, are larger for the oscillation parallel to the surface at every angle, and the other component is zero at Brewster's angle (53.1° and 56.3°). It no longer calls water an insulator.
+- The conclusion still follows: a horizontal water surface gives mostly horizontal polarisation, and the vertical transmission axis absorbs it. The principle, the model answer and the keyed option agree.
+- The other uses of "eriste" (lines 34, 246, 266) concern acrylic and glass and are right.
+- No number, answer, unit or tolerance is in the diff, so the answers were not recomputed.
