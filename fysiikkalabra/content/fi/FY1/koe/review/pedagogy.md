@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 15276b2160d771cc
+CONTENT-HASH: b3f5230a8c8dfd33
 
 ## Blocking
 None.
 
 ## Polish
-- fy1-k7 a asks what kind of error each one is, but the model answer and rubric give the kind only for the zero error. Say that the air error is systematic (always too thick; uneven pressing adds scatter).
 - fy1-k7 b "must the line pass through the origin" faintly hints at a's zero-error detection. A student who, after a, answers "ideally yes, but a zero error would give an intercept" should clearly get the b point.
 - fy1-k7 a: the pressing criterion is tagged `math` (self-assessment then points to the maths skill); `experiment` fits. The common mistakes have nothing on a.
 - fy1-k4 b: the rubric assumes five results and gives no follow-through for a student who in a keeps $16.8\,\text{s}$ until the cause is confirmed.
@@ -16,4 +15,5 @@ None.
 - The earlier blocking finding (b disclosing a) is resolved: b's stacks, graph and fit give away neither the air effect nor the error kinds; only the faint origin hint remains.
 - a discloses no answer to b: the zero-of-zero-sheets justification and the graph still need doing. Checked the data: free and origin fits both give 102 um/sheet with intercept 0.
 - Other polish carries over unchanged from the previous delta.
-- practice.py hash 15276b2160d771cc.
+- Second delta (commit 224bbdd230): k7 a model answer and criterion 1 now classify the air error as systematic, and criterion 4 accepts another justified way. The earlier polish on the air error's kind is resolved; no new disclosure or finding.
+- practice.py hash b3f5230a8c8dfd33.
