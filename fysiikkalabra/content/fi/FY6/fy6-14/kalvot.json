@@ -1,0 +1,455 @@
+{
+ "title": "Puolijohteet, diodi, LED ja aurinkokenno",
+ "calc": {
+  "ok-R": "(3.3-1.8)/0.010",
+  "wrong-I": "(3.3-1.8)/330*1000",
+  "ex-R": "(9.0-2.2)/0.010",
+  "ex-P": "(9.0-2.2)*0.010",
+  "eta": "0.92/(1000*0.0060)*100"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · luku 14",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Diodi** ja **LED**",
+    "LEDin **etuvastus**",
+    "**Aurinkokenno**"
+   ],
+   "notes": "Kysy ensin kuvasta: kaksi samanlaista LEDiä, miksi vain toinen palaa?"
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Miksi LED syttyy vain toisin päin?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/lamps",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Hehkulamppu palaa **kummin päin tahansa**.",
+     "f": false
+    },
+    {
+     "p": "LED palaa **vain oikein päin**, ja sen virtaa on rajoitettava."
+    },
+    {
+     "p": "Mitä LED tekee toisin kuin lamppu?"
+    }
+   ],
+   "notes": "Kerää ideat taululle. Lampun lanka johtaa kumpaankin suuntaan, ja sen resistanssi kasvaa langan kuumetessa. LEDiä ei kytketä paristoon ilman virran rajoitusta: se kuumenisi ja rikkoutuisi."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "LED käännetään toisin päin. Miten 5,0 V jakautuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Punainen LED ja $330\\,\\Omega$:n vastus sarjassa. Oikein päin $U_\\text{D} = 1{,}9\\,\\text{V}$ ja $U_R = 3{,}1\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-c"
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** virtaa ei kulje, joten $U_R = RI = 0$ ja koko lähteen jännite on LEDin yli."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee. Tarkistetaan simulaatiolla kalvolla 5."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "diodi",
+   "title": "Diodi päästää virran vain yhteen suuntaan",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Kolmio** osoittaa suuntaan, johon virta pääsee. Kolmion puoli on **anodi**, poikkiviivan puoli **katodi**.",
+     "f": false
+    },
+    {
+     "p": "**Päästösuunta:** anodi plusnavan puolella, virta kulkee."
+    },
+    {
+     "p": "**Estosuunta:** virtaa ei käytännössä kulje, ja koko lähteen jännite on diodin yli (alle läpilyöntijännitteen)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-14/suunnat",
+     "crop": "0 0 600 352",
+     "f": false
+    }
+   ],
+   "notes": "LED eli hohtodiodi on diodi, joka lähettää valoa, kun virta kulkee päästösuuntaan."
+  },
+  {
+   "type": "kokeile",
+   "id": "led",
+   "title": "Käännä LED ja muuta lähteen jännitettä",
+   "poster": "fy6-14/etuvastus",
+   "notes": "LED-piiri, punainen LED, $330\\,\\Omega$, $5{,}0\\,\\text{V}$. Vaihda ensin estosuuntaan: $I = 0$ ja LEDin jännite $-5{,}0\\,\\text{V}$ (miinus kertoo estosuunnan). Palauta päästösuunta ja säädä $U$ arvoihin $3{,}0$ ja $6{,}0\\,\\text{V}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kynnys",
+   "title": "Piidiodi: jännite 0,30 V. Kulkeeko merkittävä virta?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/curves",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Diodi on päästösuunnassa. Katso piidiodin käyrää.",
+     "f": false
+    },
+    {
+     "p": "**Ei kulje.** Jännite on alle **kynnysjännitteen**, noin $0{,}6$–$0{,}7\\,\\text{V}$.",
+     "f": "a"
+    },
+    {
+     "p": "Kynnyksen yläpuolella pieni jännitteen lisäys kasvattaa virtaa paljon. Diodi **ei noudata Ohmin lakia**."
+    }
+   ],
+   "notes": "LEDin väri näkyy kynnysjännitteessä. Muutaman milliampeerin virralla LEDin jännite on: punainen noin $1{,}8$–$2{,}0\\,\\text{V}$, vihreä noin $2{,}2\\,\\text{V}$, sininen noin $2{,}9$–$3{,}3\\,\\text{V}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksinkertainen",
+   "title": "Lähde 3,0 V → 6,0 V. Mitä LEDin jännitteelle ja virralle käy?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Punainen LED ja $330\\,\\Omega$ sarjassa. Arvaa ensin: kaksinkertaistuvatko molemmat?",
+     "f": false
+    },
+    {
+     "p": "LEDin jännite kasvaa vain $1{,}85 → 1{,}91\\,\\text{V}$.",
+     "f": "a"
+    },
+    {
+     "p": "Virta kasvaa $3{,}5 → 12{,}4\\,\\text{mA}$, yli kolminkertaiseksi.",
+     "f": "a"
+    },
+    {
+     "p": "Lähes koko lisäys tulee **vastuksen** yli."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/points",
+     "f": false
+    }
+   ],
+   "notes": "Vertaa vastukseen, jolla molemmat kaksinkertaistuisivat. Arvot ovat luvun mallista."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "etuvastus",
+   "title": "Etuvastuksen mitoitus",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sama virta kulkee kaikkien läpi: $U = U_R + U_\\text{D}$ ja $U_R = RI$.",
+     "f": false
+    },
+    {
+     "math": "R = \\frac{U - U_\\text{D}}{I}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$R$",
+       "etuvastus ($\\Omega$)"
+      ],
+      [
+       "$U$",
+       "lähde ($\\text{V}$)"
+      ],
+      [
+       "$U_\\text{D}$",
+       "LED ($\\text{V}$)"
+      ],
+      [
+       "$I$",
+       "virta ($\\text{A}$)"
+      ]
+     ],
+     "f": "k"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-14/etuvastus",
+     "crop": "0 0 600 330",
+     "f": false
+    }
+   ],
+   "notes": "LEDin jännitteenä käytetään valmistajan arvoa, koska se muuttuu virran mukana vain vähän. Vastus valitaan niin, että se kestää tehon $P_R = U_R I$."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Aino laskee R = U : I. Mikä menee vikaan?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lähde $3{,}3\\,\\text{V}$, LEDin jännite $1{,}8\\,\\text{V}$, haluttu virta $10\\,\\text{mA}$. Aino saa $R = 330\\,\\Omega$.",
+     "f": false
+    },
+    {
+     "p": "Vastuksen yli on vain $U - U_\\text{D} = 1{,}5\\,\\text{V}$.",
+     "f": "a"
+    },
+    {
+     "p": "Oikea vastus on $R = {n:ok-R:3}\\,\\Omega$.",
+     "f": "a"
+    },
+    {
+     "p": "Liian suurella vastuksella virta on vain ${n:wrong-I:2}\\,\\text{mA}$, ja LED palaa himmeästi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/split",
+     "f": false
+    }
+   ],
+   "notes": "Toinen yleinen virhe: diodia pidetään vastuksena, jolla on vakioresistanssi."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Vihreän LEDin etuvastus",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Vihreä LED kytketään $9{,}0\\,\\text{V}$:n paristoon etuvastuksen kautta. LEDin jännite on $2{,}2\\,\\text{V}$ ja virraksi halutaan $10\\,\\text{mA}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuri etuvastus tarvitaan?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuri teho muuttuu vastuksessa sen sisäenergiaksi?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-q",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk",
+   "title": "Ratkaisu: vihreän LEDin etuvastus",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$I = 10\\,\\text{mA} = 0{,}010\\,\\text{A}$",
+     "f": false
+    },
+    {
+     "h": "a) Sarjassa sama virta, $U = U_R + U_\\text{D}$"
+    },
+    {
+     "math": "R = \\frac{U - U_\\text{D}}{I} = \\frac{9{,}0\\,\\text{V} - 2{,}2\\,\\text{V}}{0{,}010\\,\\text{A}} = {n:ex-R:2}\\,\\Omega",
+     "main": true
+    },
+    {
+     "h": "b) Teho on jännite kertaa virta"
+    },
+    {
+     "math": "P_R = (U - U_\\text{D})\\,I = 6{,}8\\,\\text{V} \\cdot 0{,}010\\,\\text{A} = {n:ex-P:2}\\,\\text{W}"
+    },
+    {
+     "answer": "$R = {n:ex-R:2}\\,\\Omega$ ja $P_R = {n:ex-P:2}\\,\\text{W}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ex-s",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: LEDin teho on $2{,}2\\,\\text{V} \\cdot 0{,}010\\,\\text{A} = 0{,}022\\,\\text{W}$, ja $0{,}022 + 0{,}068 = 0{,}090\\,\\text{W}$ on sama kuin pariston teho $9{,}0\\,\\text{V} \\cdot 0{,}010\\,\\text{A}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "paneeli",
+   "title": "Aurinkopaneeli on tasajännitelähde",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/solar-panels-jyvaskyla.webp",
+     "alt": "Katolla kaksi riviä tummansinisiä aurinkopaneeleja.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Valo tuo energiaa, ja kenno erottaa varaukset: napojen välille syntyy jännite.",
+     "f": false
+    },
+    {
+     "p": "Yksi piikenno antaa vain noin $0{,}5$–$0{,}6\\,\\text{V}$, joten paneelissa on **monta kennoa sarjassa**."
+    },
+    {
+     "p": "Kenno **ei varastoi energiaa**: pimeässä se ei anna virtaa."
+    }
+   ],
+   "notes": "Kysy: miksi aurinkovalaisimessa on akku? Paneelin tasajännite muutetaan verkon vaihtojännitteeksi vaihtosuuntaajalla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kenno",
+   "title": "Aurinkokennon virta, teho ja hyötysuhde",
+   "cols": "",
+   "left": [
+    {
+     "p": "**Oikosulkuvirta** $I_\\text{k}$ on suoraan verrannollinen irradianssiin $G$. **Tyhjäkäyntijännite** $U_\\text{t}$ muuttuu vain vähän.",
+     "f": false
+    },
+    {
+     "math": "P = U I",
+     "main": true,
+     "f": "p"
+    },
+    {
+     "p": "Teho on suurin **maksimitehopisteessä**, käyrän polvessa.",
+     "f": "p"
+    },
+    {
+     "math": "\\eta = \\frac{P}{G A}",
+     "f": "e"
+    },
+    {
+     "symbols": [
+      [
+       "$P$",
+       "maksimiteho ($\\text{W}$)"
+      ],
+      [
+       "$G$",
+       "irradianssi ($\\text{W/m}^2$)"
+      ],
+      [
+       "$A$",
+       "pinta-ala ($\\text{m}^2$)"
+      ]
+     ],
+     "f": "e"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kenno",
+     "f": false
+    }
+   ],
+   "notes": "Kysy kuvasta: valo himmenee puoleen. Mitä käy $I_\\text{k}$:lle ja $U_\\text{t}$:lle? Oikosulkuvirta puolittuu ($200 → 100\\,\\text{mA}$), tyhjäkäyntijännite pienenee vain vähän ($6{,}0 → 5{,}7\\,\\text{V}$)."
+  },
+  {
+   "type": "ennusta",
+   "id": "kuorma",
+   "title": "Millä kuormitusvastuksella paneelin teho on suurin?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Valo pysyy samana. Vastus: **A** pieni, **B** keskikokoinen, **C** suuri. Oranssin suorakulmion pinta-ala on teho $P = UI$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/load-a"
+      },
+      {
+       "fig": "kalvo/load-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/load-c"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** keskikokoisella vastuksella jännite ja virta ovat kumpikin melko suuria."
+    }
+   ],
+   "notes": "Oikosulussa ja tyhjäkäynnissä teho on nolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "teho",
+   "title": "Valitse Aurinkokenno: etsi suurin teho",
+   "poster": "fy6-14/teho",
+   "notes": "Valitse Aurinkokenno, $G = 1000\\,\\text{W/m}^2$. Säädä kuormaa: suurin teho noin $0{,}92\\,\\text{W}$, kun $R ≈ 27\\,\\Omega$. Puolita sitten valo."
+  },
+  {
+   "type": "pohdi",
+   "id": "kilpi",
+   "title": "Miksi paneeli ei anna 6 V · 200 mA = 1,2 W?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/plate",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Kyljessä lukee $6\\,\\text{V}$ ja $200\\,\\text{mA}$. Valo: $G = 1000\\,\\text{W/m}^2$.",
+     "f": false
+    },
+    {
+     "p": "$6\\,\\text{V}$ on tyhjäkäyntijännite $U_\\text{t}$ ja $200\\,\\text{mA}$ oikosulkuvirta $I_\\text{k}$. Ne **eivät esiinny yhtä aikaa**: oikosulussa $U = 0$, tyhjäkäynnissä $I = 0$.",
+     "f": "a"
+    },
+    {
+     "p": "Suurin teho on noin $0{,}92\\,\\text{W}$.",
+     "f": "a"
+    },
+    {
+     "p": "Pinta-ala $60\\,\\text{cm}^2$: $\\eta = \\dfrac{0{,}92\\,\\text{W}}{6{,}0\\,\\text{W}} ≈ {n:eta:2}\\,\\%$",
+     "f": "e"
+    }
+   ],
+   "notes": "Loppukooste: diodin suunta, etuvastus $R = (U - U_\\text{D}) : I$, kennon teho $P = UI$. Tavallisten piikennojen hyötysuhde on noin $15$–$22\\,\\%$."
+  }
+ ]
+}
