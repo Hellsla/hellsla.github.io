@@ -28,7 +28,7 @@ stay in their lesson folders and keep their <id>-sim.js URLs.
 """
 import needs, fnmatch, hashlib, json, os, sys, re, shutil, pathlib, atexit, html as _h, markdown
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent)); from reviews import status as review_status, published_exercises, WorkTree
-import esitykset, virhe_saannot, rutiini_sivu, koetila, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja
+import esitykset, virhe_saannot, rutiini_sivu, koetila, haku, kaavahakemisto, simulaatiogalleria, media_tips, ahjo, answers_shown, figsize, jaksot, kaavat, kilparobo, lumatutor, assigned, booklets, korjaukset, cardgrid, concept_cards, courses, fbdspec, figcat, guides, i18n, inquiry, investigations, local_courses, mathlayout, mixer, module_icons, practice, luvut, reading_tips, stopthink, subpart, svgids, units, tablefit, valmentaja, virtapiirilabra
 from i18n import t as T
 
 ROOT = pathlib.Path(os.environ.get("FYSIIKKALABRA_ROOT") or pathlib.Path(__file__).resolve().parents[1])   # tests build a copy
@@ -1150,8 +1150,10 @@ def coach_parts(code, c, lang, unit_pub, T, rutiini=""):
     return valmentaja.row_html(T, index, rutiini), tile + plan
 
 
-def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built=()):
+def end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built=(), labra_built=False):
     items = concept_cards.module_section(code, T, lang, chapter_titles(code, built_ids), end_img("deck"))
+    if labra_built and code == virtapiirilabra.COURSE:   # Virtapiirilabra (teacher 2026-12-22, B 561)
+        items = cardgrid.card("", T("virtapiirilabra.title"), virtapiirilabra.PAGE, svg=end_img("virtapiirilabra"), cls=" me-tile") + items
     if code in exam_built:
         items += cardgrid.card(exam_built[code], T("exam.title"), practice.page_name(code + practice.EXAM), svg=end_img("exam"), cls=" me-tile")
     if code in practice_built:
@@ -1566,6 +1568,17 @@ def build_language(lang):
         exam_built[code] = T("exam.course_count", max=practice.max_points(practice.load(key, lang)))
         print("built", pname, f"({ps['state']})")
 
+    # Virtapiirilabra (work queue 72.2, B 561): one page, only when its three reviews are current (scripts/virtapiirilabra.py)
+    labra_built = not only and virtapiirilabra.published()
+    if labra_built:
+        for f in virtapiirilabra.FILES:
+            (SITE / virtapiirilabra.PUB).mkdir(parents=True, exist_ok=True); shutil.copy(virtapiirilabra.SRC / f, SITE / virtapiirilabra.PUB / f)
+            if f"{virtapiirilabra.PUB}/{f}" not in assets: assets.append(f"{virtapiirilabra.PUB}/{f}")
+        (out / virtapiirilabra.PAGE).write_text(virtapiirilabra.add_scripts(page(T("virtapiirilabra.title"), virtapiirilabra.body(lang) + strings_block("virtapiirilabra"),
+                                 f'<a href="index.html">{T("site.name")}</a> › <a href="{virtapiirilabra.COURSE}.html">{virtapiirilabra.COURSE}</a> › {T("virtapiirilabra.title")}',
+                                 virtapiirilabra.PAGE, T("virtapiirilabra.desc"), main_class="reading labra-page"), UP))
+    elif not only:
+        print(f"WARNING {virtapiirilabra.PAGE} left out ({virtapiirilabra.status()['reports']})")
     # Rutiiniharjoitukset (work queue 46.2): a course's page of randomised routine tasks, only where the course has templates (rutiinit/<COURSE>/)
     # and this language has their texts; the instance table is generated here from the templates and never committed (decision 14).
     rutiini_built = set(); rutiini_links = {}
@@ -1627,7 +1640,7 @@ def build_language(lang):
                 f'<p class="mod-status">{main_label}{(" · " + extra_label) if extra_label else ""}</p>'
                 + progress_section(code, lang, mod)
                 + resume_box() + f'<h2>{T("site.course_lessons")}</h2>{items}'
-                + end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built) + '<script src="jatka.js"></script>')
+                + end_tiles(code, mod, T, lang, built_ids, exam_built, practice_built, rutiini_built, labra_built) + '<script src="jatka.js"></script>')
         desc = T("site.course_description", code=code, title=mod["title"], done=done, n=len(slots))
         (out / f"{code}.html").write_text(page(T("site.course_title", code=code, title=mod["title"]), body,
                                                 f'<a href="index.html">{T("site.name")}</a> › {code}', f"{code}.html", desc, main_class="reading module-page"))
@@ -1999,7 +2012,7 @@ def build_language(lang):
                 removed.append(lid if lang == i18n.SOURCE else f"{lang}/{lid}")
                 print(f"{'::warning::' if os.environ.get('GITHUB_ACTIONS') else 'WARNING:'} {old_page.relative_to(LIVE)} is on the live site but its reviews are not current ({why}); this build removes it")
     pre = out.relative_to(SITE).as_posix() + "/" if out != SITE else ""
-    expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + mixer_built + pankki_built
+    expected.extend(pre + n for n in ["index.html", ABOUT] + ([PRIVACY] if priv_md else []) + ([luvut.PAGE] if luvut_built else []) + ([TEACHER_PAGE] if teacher_built else []) + ([concept_cards.APP] if concept_cards.modules(concept_cards.data_lang(lang)) else []) + ([reading_tips.PAGE] if reading_tips.SOURCE.is_file() else []) + ([media_tips.PAGE] if media_tips.source_exists() else []) + [booklets.PAGE, STUDY_PAGE] + ([korjaukset.PAGE] if korjaukset.enabled(T) else []) + ahjo_built + kr_built + lt_built + jk_built + [f"{c}.html" for c, _ in modules] + [f"{c}.html" for c in local] + [f"{i}.html" for i in built_ids] + [f"{i}.html" for i in inv_built] + [f"{g}.html" for g in guide_built] + [practice.page_name(c) for c in practice_built] + [practice.page_name(c + practice.EXAM) for c in exam_built] + [rutiini_sivu.page_name(c) for c in rutiini_built] + ([virtapiirilabra.PAGE] if labra_built else []) + mixer_built + pankki_built
                     + [f"{u}.html" for u, ls in unit_pub.items() if lang in ls and not only])
     if SITE.name == "site.tmp" and lang in units.languages():   # a unit that lost its reviews leaves the site only with a warning
         for u in units.ids(lang):

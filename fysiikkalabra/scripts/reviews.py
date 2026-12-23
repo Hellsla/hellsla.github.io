@@ -3,6 +3,7 @@
   python scripts/reviews.py hash <id> [--exercises] [--lang en]   the content hash (reviewers put it in their report)
   python scripts/reviews.py rutiini-hash|rutiini-status <COURSE> [<template>]   the fingerprint and the gate of the routine templates (46.3)
   python scripts/reviews.py pankki-hash|pankki-status [<unit id>...]   the fingerprint and the gate of the FY9 task banks (69.1, scripts/pankki.py)
+  python scripts/reviews.py labra-hash|labra-status   the fingerprint and the gate of the Virtapiirilabra page (72.2)
   python scripts/reviews.py status [<id>]              reviewed | legacy | draft of the lesson and its exercises
   python scripts/reviews.py legacy <id>                write review/legacy.md: prototype content the teacher keeps visible
   python scripts/reviews.py scope <id> [--exercises]   per reviewer: none, delta or full, from what changed since its PASS
@@ -2592,6 +2593,9 @@ if __name__ == "__main__":
         import pankki as _pk
         for i in a[1:] or _pk.units_with_bank():
             print(_pk.content_hash(i) if a[0] == "pankki-hash" else f"{i}: {_pk.status(i)['state']} ({', '.join(f'{n}={v}' for n, v in _pk.status(i)['reports'].items())})")
+    elif a[0] in ("labra-hash", "labra-status"):        # Virtapiirilabra's fingerprint and gate (work queue 72.2, scripts/virtapiirilabra.py)
+        import virtapiirilabra as _vl
+        print(_vl.content_hash() if a[0] == "labra-hash" else _vl.status())
     elif a[0] == "impact": impact(a[1] if len(a) > 1 else "origin/main")
     elif a[0] == "baseline": baseline_init() if a[1:2] == ["init"] else baseline_report()
     elif a[0] == "verify":
