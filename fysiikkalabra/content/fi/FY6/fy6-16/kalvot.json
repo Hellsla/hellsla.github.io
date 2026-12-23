@@ -1,0 +1,147 @@
+{
+  "title": "Sähköauto ja kodin sähköjärjestelmä",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY6 · luku 16", "fig": "kalvo/title",
+     "keys": ["Latausaika ja **hyötysuhde**", "Yksi vaihe vai kolme", "Pääsulake ja **oma ryhmä**"],
+     "notes": "Kysy ensin: kuka lataa autoa kotona, ja millä? Miksi autoa ei kannata ladata jatkojohdolla?"},
+
+    {"type": "tilanne", "id": "ilta", "title": "Talvi-ilta kotona", "cols": "c46",
+     "left": [
+       {"p": "Auto on latausasemassa, kiuas $9{,}0\\,\\text{kW}$ lämpenee ja vesi kiehuu.", "f": false},
+       {"p": "Naapuri lataa autoaan **jatkojohdolla** autotallin pistorasiasta."},
+       {"p": "**Riittävätkö kodin sähköt saunaan ja lataukseen yhtä aikaa?**"}
+     ],
+     "right": [{"img": "pics/fy6/ev-charging-socket.webp", "alt": "Valkoisen auton keulassa avattu latausluukku.", "f": false}],
+     "notes": "Ota arvaukset talteen. Niihin palataan lopussa."},
+
+    {"type": "muistiinpano", "id": "latausaika", "title": "Akku, hyötysuhde ja latausaika",
+     "left": [
+       {"p": "Akun energia", "f": false},
+       {"math": "W = UQ = 400\\,\\text{V} \\cdot 160\\,\\text{Ah} = 64\\,\\text{kWh}", "f": false},
+       {"math": "\\eta = \\frac{W_\\text{akku}}{W_\\text{verkko}} < 100\\,\\%", "f": "e"},
+       {"p": "Teho vakio: $W_\\text{verkko} = Pt$"},
+       {"math": "t = \\frac{W_\\text{akku}}{\\eta P}", "main": true},
+       {"p": "Hinta maksetaan **verkosta** otetusta energiasta: $K = aW_\\text{verkko}$."}
+     ],
+     "right": [{"fig": "kalvo/flow", "f": "e"}],
+     "notes": "Kotilatauksen hyötysuhde on tyypillisesti noin 80–95 %. Loppu muuttuu laturin, johtojen ja akun sisäenergiaksi."},
+
+    {"type": "tilanne", "id": "kayra", "title": "Teho latauksen aikana", "cols": "c46",
+     "left": [
+       {"p": "Malli, ei mittaus: $64\\,\\text{kWh}$:n akku, lataus alkaa $20\\,\\%$:sta.", "f": false},
+       {"p": "Varjostettu pinta-ala on tasaisessa osassa verkosta otettu energia $Pt$."},
+       {"p": "Noin $90\\,\\%$:n jälkeen teho pienenee."},
+       {"p": "$t = \\dfrac{W_\\text{akku}}{\\eta P}$ sopii **tasaiseen osaan**."}
+     ],
+     "right": [{"fig": "kalvo/curve", "f": false}],
+     "notes": "Kysy: miksi teho pienenee lopussa? Akun lähdejännite kasvaa ja ohjauspiiri pienentää virtaa (luku Akut ja latauspiiri)."},
+
+    {"type": "ennusta", "id": "ennuste-vaiheet", "title": "Yksi vaihe vai kolme?", "box": "Ennusta",
+     "left": [
+       {"p": "Molemmat asemat ottavat $16\\,\\text{A}$ jokaisesta käyttämästään vaiheesta. Kuinka nopeasti kolmivaiheinen lataa saman akun?", "f": false},
+       {"options": [{"fig": "kalvo/opt-a"}, {"fig": "kalvo/opt-b"}, {"fig": "kalvo/opt-c", "right": true}, {"fig": "kalvo/opt-d"}], "f": false},
+       {"p": "**C:** noin kolme kertaa nopeammin: jokainen vaihe siirtää yhtä suuren tehon."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vaihejohtimien välistä 400 V:n jännitettä ei tässä tarvita: B on tyypillinen virhe."},
+
+    {"type": "muistiinpano", "id": "kolmivaihe", "title": "Yksi vaihe ja kolme vaihetta",
+     "left": [
+       {"p": "Vaiheen ja nollajohtimen välinen jännite: $U = 230\\,\\text{V}$", "f": false},
+       {"math": "P = UI \\quad\\text{(yksi vaihe)}"},
+       {"math": "P = 3UI \\quad\\text{(kolme vaihetta)}", "main": true},
+       {"p": "$I$ = yhden vaihejohtimen virta, sama kussakin."},
+       {"p": "$16\\,\\text{A}$: noin $3{,}7\\,\\text{kW}$ tai noin $11\\,\\text{kW}$."}
+     ],
+     "right": [{"fig": "kalvo/three", "f": false}],
+     "notes": "Kiuas ja latausasema käyttävät yleensä kaikkia kolmea vaihetta, vedenkeitin yhtä. Virta saadaan tehosta: yhdessä vaiheessa I = P : U. Oletus: virta ja jännite ovat samanvaiheiset (tehokerroin noin 1)."},
+
+    {"type": "pohdi", "id": "tavat", "title": "Mahtuuko $40\\,\\text{kWh}$ yöhön?", "cols": "c46",
+     "left": [
+       {"p": "Akkuun pitää varastoida $40\\,\\text{kWh}$. Hyötysuhde: pistorasia $85\\,\\%$, asema $90\\,\\%$.", "f": false},
+       {"p": "Arvaa ensin, sitten laske.", "f": false},
+       {"math": "t = \\frac{W_\\text{akku}}{\\eta P}", "f": "s1"},
+       {"p": "Vain **kolmivaiheisella** asemalla lataus mahtuu 10 tunnin yöhön.", "f": "s4"}
+     ],
+     "right": [{"fig": "kalvo/times", "f": false}],
+     "notes": "Paljasta palkit yksi kerrallaan. Pistorasia: latauskaapeli rajoittaa virran yleensä noin 8 A:iin, teho noin 1,8 kW. Yksivaiheisen 12 h ei mahdu 10 tunnin yöhön."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Yölataus kotona", "box": "Esimerkki 1", "cols": "c64",
+     "left": [
+       {"p": "Akun energia on $64\\,\\text{kWh}$. Se ladataan $20\\,\\%$:sta $80\\,\\%$:iin kolmivaiheisella asemalla: $16\\,\\text{A}$ joka vaiheessa, $230\\,\\text{V}$, $\\eta = 90\\,\\%$, teho vakio.", "f": false},
+       {"p": "**a)** Kuinka kauan lataus kestää?", "f": false},
+       {"p": "**b)** Paljonko se maksaa, kun sähkö siirtoineen maksaa $15\\,\\text{snt/kWh}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/battery", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: yölataus", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"p": "$W_\\text{akku} = 0{,}60 \\cdot 64\\,\\text{kWh} = 38{,}4\\,\\text{kWh}$", "f": false},
+       {"p": "$P = 3UI = {n:ex-P:4}\\,\\text{kW}$", "f": false},
+       {"h": "a) Häviöt: akkuun menee $\\eta P$"},
+       {"math": "t = \\frac{W_\\text{akku}}{\\eta P} = \\frac{38{,}4\\,\\text{kWh}}{0{,}90 \\cdot {n:ex-P:4}\\,\\text{kW}} \\approx {n:ex-t:3}\\,\\text{h}"},
+       {"h": "b) Maksu verkosta otetusta energiasta"},
+       {"math": "K = \\frac{aW_\\text{akku}}{\\eta}"},
+       {"math": "K = \\frac{0{,}15\\,\\text{€/kWh} \\cdot 38{,}4\\,\\text{kWh}}{0{,}90} = {n:ex-K:3}\\,\\text{€}"},
+       {"answer": "noin ${n:ex-t:2}\\,\\text{h}$ ja ${n:ex-K:2}\\,\\text{€}$"}
+     ],
+     "right": [{"fig": "kalvo/battery", "f": false}],
+     "notes": "Järkevyys: noin 40 kWh noin 10 kW:n teholla kestää noin 4 h. Ilman häviöitä 3,5 h. Verkosta otetaan 42,7 kWh."},
+
+    {"type": "ennusta", "id": "ennuste-sulake", "title": "Kiuas, vedenkeitin ja auto yhtä aikaa", "box": "Ennusta",
+     "left": [
+       {"p": "Pääsulakkeet $3 \\cdot 25\\,\\text{A}$. Päällä: kiuas $9{,}0\\,\\text{kW}$ ja asema $11\\,\\text{kW}$ (3 vaihetta), keitin $2{,}0\\,\\text{kW}$ (L1). Mitä pääsulakkeille käy?", "f": false},
+       {"options": [{"fig": "kalvo/f-a"}, {"fig": "kalvo/f-b", "right": true}, {"fig": "kalvo/f-c"}, {"fig": "kalvo/f-d"}], "f": false},
+       {"p": "**B:** joka vaiheessa yli $25\\,\\text{A}$, joten ilman kuormanhallintaa pääsulake voi palaa."}
+     ],
+     "notes": "Jokainen ryhmä on omalla sulakkeellaan, mutta kaikkien ryhmien virrat kulkevat samojen pääsulakkeiden kautta."},
+
+    {"type": "tilanne", "id": "vaiheet", "title": "Virrat vaiheittain", "cols": "c46",
+     "left": [
+       {"p": "Kiuas $13{,}0\\,\\text{A}$ ja asema $16\\,\\text{A}$ joka vaiheessa, keitin $8{,}7\\,\\text{A}$ (L1).", "f": false},
+       {"p": "L1: $37{,}7\\,\\text{A}$, L2 ja L3: $29{,}0\\,\\text{A}$"},
+       {"p": "**Kuormanhallinta** pienentää latausvirtaa: kiukaan kanssa autolle jää noin $12\\,\\text{A}$."},
+       {"p": "Keittimen kanssa L1:een jää vain noin $3\\,\\text{A}$: lataus keskeytyy hetkeksi."}
+     ],
+     "right": [{"fig": "fy6-16/vaiheet", "f": false}],
+     "notes": "Enintään noin 3 · 230 V · 25 A ≈ 17 kW, ja vain jos kuorma jakautuu tasan. Ratkaisevaa on jokaisen vaiheen oma virta. Pääsulake ei pala heti pienestä ylikuormasta."},
+
+    {"type": "muistiinpano", "id": "ryhma", "title": "Latausasemalla oma ryhmä ja suoja", "cols": "c46",
+     "left": [
+       {"p": "**Sulake** suojaa johtoa. Koko valitaan johdon poikkipinta-alan mukaan.", "f": false},
+       {"p": "Jokaisella latauspisteellä on **oma ryhmä**."},
+       {"p": "Oma **vikavirtasuoja** katkaisee virran, jos osa siitä vuotaa muuta reittiä ja ero on yli $30\\,\\text{mA}$."},
+       {"p": "Lataus on pitkä ja suuri kuorma. Ulkona kaapelin eriste voi vaurioitua."}
+     ],
+     "right": [{"fig": "kalvo/home", "f": false}],
+     "notes": "Sähköasennusstandardi SFS 6000-7-722 edellyttää omaa ryhmää ja vikavirtasuojaa. Ulos asennetun aseman kotelolla on IP-luokka, esimerkiksi IP54."},
+
+    {"type": "ennusta", "id": "ennuste-teho", "title": "Virta kaksinkertaistuu. Entä lämpenemisteho?", "box": "Ennusta",
+     "left": [
+       {"p": "Samassa johdossa virta kasvaa $5\\,\\text{A}$:sta $10\\,\\text{A}$:iin. Lämpenemisteho $P = RI^2$ on", "f": false},
+       {"options": [{"fig": "kalvo/p-a"}, {"fig": "kalvo/p-b"}, {"fig": "kalvo/p-c", "right": true}, {"fig": "kalvo/p-d"}], "f": false},
+       {"p": "**C:** nelinkertainen, koska teho on verrannollinen virran neliöön."}
+     ],
+     "notes": "Virta kulkee vaihejohdinta ja palaa nollajohdinta pitkin, joten kuparia on kaksi kertaa johdon pituus."},
+
+    {"type": "pohdi", "id": "jatkojohto", "title": "Miksi jatkojohto ja löysä liitos kuumenevat?", "cols": "c46",
+     "left": [
+       {"p": "Kelattu $25\\,\\text{m}$ johto, $1{,}5\\,\\text{mm}^2$: $R \\approx 0{,}57\\,\\Omega$. Liitos: $0{,}10\\,\\Omega$. Virta $10\\,\\text{A}$.", "f": false},
+       {"math": "P = RI^2", "main": true},
+       {"p": "Kela: $57\\,\\text{W}$. Kelalta siirtyy huonosti lämpöä ympäristöön: eriste vanhenee."},
+       {"p": "Liitos: $10\\,\\text{W}$ herneen kokoisessa kohdassa."},
+       {"p": "Säännölliseen lataamiseen suositellaan **latausasemaa**, ei jatkojohtoa."}
+     ],
+     "right": [{"fig": "kalvo/reel", "f": false}],
+     "notes": "Kysy: kumpi on vaarallisempi? Vielä vaarallisempi on löystynyt tai hapettunut liitos: teho keskittyy pieneen kohtaan ja lataus kestää tunteja."},
+
+    {"type": "pohdi", "id": "suurempi", "title": "Sulake palaa usein. Vaihdetaanko suurempi?", "cols": "c46",
+     "left": [
+       {"p": "Ystävä ehdottaa: ”Laitetaan vain isompi sulake.”", "f": false},
+       {"p": "**Ei.** Sulake suojaa johtoa, ei laitetta."},
+       {"p": "Suurempi sulake päästää johtoon virran, joka lämmittää sitä enemmän kuin se kestää: eriste voi sulaa tai syttyä."},
+       {"p": "Oikea ratkaisu on **oma ryhmä** tai kuormien **vuorottelu**."}
+     ],
+     "right": [{"fig": "kalvo/fuse", "f": false}],
+     "notes": "Palaa alun kysymykseen: miksi naapurin jatkojohto ei ole hyvä ratkaisu, vaikka se toimii?"}
+  ]
+}
