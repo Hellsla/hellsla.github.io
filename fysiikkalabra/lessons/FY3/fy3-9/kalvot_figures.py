@@ -24,7 +24,7 @@ def title():
     f = Fig("k39-title", 540, "Sama suljettu sipsipussi kahdesti: lentoasemalla löysä ja lentokoneessa pullea.", size=40)
     bag(f, 160, 280, 170, 250)
     bag(f, 440, 280, 221, 250)
-    f.arrow(250, 80, 340, 80, HOT, 9, 30)
+    f.arrow(250, 80, 340, 80, INK, 9, 30)
     f.tex(160, 480, r"\text{maassa}", "middle", INK, 46, 240)
     f.tex(440, 480, r"\text{lennolla}", "middle", INK, 46, 240)
     return f.svg()
