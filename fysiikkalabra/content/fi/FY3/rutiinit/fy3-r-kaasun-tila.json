@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Kaasun tila muuttuu",
+ "variantit": {
+  "paine": {
+   "tilanne": {
+    "sylinteri": "Männällä suljetussa sylinterissä on kaasua, jonka paine on $p_1={{p}}\\,\\text{kPa}$, tilavuus $V_1={{va}}\\,\\text{l}$ ja lämpötila ${{ta}}\\,{}^\\circ\\text{C}$. Kaasu puristetaan tilavuuteen $V_2={{vb}}\\,\\text{l}$, ja sen lämpötila nousee arvoon ${{tb}}\\,{}^\\circ\\text{C}$.",
+    "ruisku": "Kompressorin suljetussa sylinterissä on kaasua, jonka paine on $p_1={{p}}\\,\\text{kPa}$, tilavuus $V_1={{va}}\\,\\text{l}$ ja lämpötila ${{ta}}\\,{}^\\circ\\text{C}$. Kaasu puristetaan tilavuuteen $V_2={{vb}}\\,\\text{l}$, ja sen lämpötila nousee arvoon ${{tb}}\\,{}^\\circ\\text{C}$.",
+    "kokeilu": "Koelaitteen mäntäsylinterissä on kaasua, jonka paine on $p_1={{p}}\\,\\text{kPa}$, tilavuus $V_1={{va}}\\,\\text{l}$ ja lämpötila ${{ta}}\\,{}^\\circ\\text{C}$. Kaasu puristetaan tilavuuteen $V_2={{vb}}\\,\\text{l}$, ja sen lämpötila nousee arvoon ${{tb}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "Mikä on kaasun uusi paine? Anna vastaus kilopascaleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $p_1={{p}}\\,\\text{kPa}$, $V_1={{va}}\\,\\text{l}$, $V_2={{vb}}\\,\\text{l}$, lämpötilat ${{ta}}\\,{}^\\circ\\text{C}$ ja ${{tb}}\\,{}^\\circ\\text{C}$. Kysytty: $p_2$.",
+    "**Periaate.** Kaasu käyttäytyy kuin ideaalikaasu ja sen ainemäärä pysyy samana, joten $\\dfrac{pV}{T}$ on vakio.",
+    "**Kaava.** $\\dfrac{p_1V_1}{T_1}=\\dfrac{p_2V_2}{T_2}$ Siitä ratkaistaan: $p_2=\\dfrac{p_1V_1T_2}{V_2T_1}$",
+    "**Muunnokset.** Lämpötilat muutetaan kelvineiksi: $T=t+273{,}15$. Litrat ja kilopascalit supistuvat, joten niitä ei tarvitse muuntaa.",
+    "**Sijoitus.** Lämpötilojen suhde on: $k=\\dfrac{({{tb}}+273{,}15)\\,\\text{K}}{({{ta}}+273{,}15)\\,\\text{K}}$ Paine on silloin: $p_2={{p}}\\,\\text{kPa}\\cdot\\dfrac{{{va}}\\,\\text{l}}{{{vb}}\\,\\text{l}}\\cdot k$",
+    "**Vastaus.** $p_2\\approx {{a}}\\,\\text{kPa}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Puristus ja lämmitys kasvattavat molemmat painetta, joten $p_2>p_1$."
+   ]
+  }
+ },
+ "virheet": {
+  "celsius": "Kaavaan tarvitaan kelvinlämpötilat. Muuta celsiusasteet kelvineiksi.",
+  "tilavuus": "Tilavuuksien suhde on väärin päin. Kun tilavuus pienenee, paine kasvaa.",
+  "lampo": "Lämpötilan muutos puuttuu. Lämpötila muuttuu, joten se on mukana yhtälössä."
+ }
+}

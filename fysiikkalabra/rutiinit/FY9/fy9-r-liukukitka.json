@@ -1,0 +1,373 @@
+{
+ "v": 1,
+ "id": "fy9-r-liukukitka",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-voimat"
+ ],
+ "taito": "liukukitka",
+ "siemen": 20261804,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "lk-f",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-liukukitka.webp",
+   "muuttujat": {
+    "mu": {
+     "yksikko": "m/m",
+     "sn": 2
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laatikko",
+     "alue": {
+      "mu": [
+       "0.20",
+       "0.60"
+      ],
+      "m": [
+       "5.00",
+       "40.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "mu": [
+       "0.10",
+       "0.30"
+      ],
+      "m": [
+       "10.0",
+       "80.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "mu * m * g",
+    "yksikko": "N",
+    "sn": [
+     "mu",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 100"
+   ],
+   "virheet": [
+    {
+     "id": "lk-f-ei-g",
+     "kaava": "mu * m"
+    },
+    {
+     "id": "lk-f-paino",
+     "kaava": "m * g"
+    }
+   ]
+  },
+  {
+   "id": "lk-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-liukukitka.webp",
+   "muuttujat": {
+    "F": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "mu": {
+     "yksikko": "m/m",
+     "sn": 2
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laatikko",
+     "alue": {
+      "F": [
+       "10.0",
+       "90.0"
+      ],
+      "mu": [
+       "0.20",
+       "0.60"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "F": [
+       "10.0",
+       "60.0"
+      ],
+      "mu": [
+       "0.10",
+       "0.30"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "F / (mu * g)",
+    "yksikko": "kg",
+    "sn": [
+     "F",
+     "mu"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus <= 90"
+   ],
+   "virheet": [
+    {
+     "id": "lk-m-ei-g",
+     "kaava": "F / mu"
+    },
+    {
+     "id": "lk-m-kertolasku",
+     "kaava": "F * mu / g"
+    }
+   ]
+  },
+  {
+   "id": "lk-veto",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy9/fy9-rutiini-liukukitka-veto.webp",
+   "muuttujat": {
+    "mu": {
+     "yksikko": "m/m",
+     "sn": 2
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "m/s^2",
+     "sn": 2
+    },
+    "g": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "laatikko",
+     "alue": {
+      "mu": [
+       "0.20",
+       "0.60"
+      ],
+      "m": [
+       "10.0",
+       "30.0"
+      ],
+      "k": [
+       "0.50",
+       "1.5"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "mu": [
+       "0.10",
+       "0.30"
+      ],
+      "m": [
+       "10.0",
+       "40.0"
+      ],
+      "k": [
+       "0.50",
+       "2.0"
+      ],
+      "g": [
+       "9.81",
+       "9.81"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "mu * m * g + m * k",
+    "yksikko": "N",
+    "sn": [
+     "mu",
+     "k"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 100"
+   ],
+   "virheet": [
+    {
+     "id": "lk-veto-ei-kiihtyvyytta",
+     "kaava": "mu * m * g"
+    },
+    {
+     "id": "lk-veto-ei-kitkaa",
+     "kaava": "m * k"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "lk-f",
+   "syote": {
+    "mu": "0.30",
+    "m": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "59"
+  },
+  {
+   "variantti": "lk-f",
+   "syote": {
+    "mu": "0.10",
+    "m": "5.00",
+    "g": "9.81"
+   },
+   "vastaus": "4.9"
+  },
+  {
+   "variantti": "lk-f",
+   "syote": {
+    "mu": "0.50",
+    "m": "20.0",
+    "g": "9.81"
+   },
+   "vastaus": "98"
+  },
+  {
+   "variantti": "lk-f",
+   "syote": {
+    "mu": "0.25",
+    "m": "12.0",
+    "g": "9.81"
+   },
+   "vastaus": "29"
+  },
+  {
+   "variantti": "lk-m",
+   "syote": {
+    "F": "59.0",
+    "mu": "0.30",
+    "g": "9.81"
+   },
+   "vastaus": "20"
+  },
+  {
+   "variantti": "lk-m",
+   "syote": {
+    "F": "10.0",
+    "mu": "0.50",
+    "g": "9.81"
+   },
+   "vastaus": "2.0"
+  },
+  {
+   "variantti": "lk-m",
+   "syote": {
+    "F": "90.0",
+    "mu": "0.15",
+    "g": "9.81"
+   },
+   "vastaus": "61"
+  },
+  {
+   "variantti": "lk-m",
+   "syote": {
+    "F": "45.0",
+    "mu": "0.25",
+    "g": "9.81"
+   },
+   "vastaus": "18"
+  },
+  {
+   "variantti": "lk-veto",
+   "syote": {
+    "mu": "0.20",
+    "m": "10.0",
+    "k": "1.0",
+    "g": "9.81"
+   },
+   "vastaus": "30"
+  },
+  {
+   "variantti": "lk-veto",
+   "syote": {
+    "mu": "0.30",
+    "m": "20.0",
+    "k": "0.50",
+    "g": "9.81"
+   },
+   "vastaus": "69"
+  },
+  {
+   "variantti": "lk-veto",
+   "syote": {
+    "mu": "0.10",
+    "m": "30.0",
+    "k": "2.0",
+    "g": "9.81"
+   },
+   "vastaus": "89"
+  },
+  {
+   "variantti": "lk-veto",
+   "syote": {
+    "mu": "0.40",
+    "m": "12.0",
+    "k": "1.5",
+    "g": "9.81"
+   },
+   "vastaus": "65"
+  }
+ ]
+}

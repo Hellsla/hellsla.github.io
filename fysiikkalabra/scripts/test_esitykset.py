@@ -1,7 +1,7 @@
 """The presentations of ruukkilab.fi/esitykset (work queue 87.1, teacher 2026-12-13, B 413; plan docs/audits/2026-12-13-esitykset/).
 
-  python scripts/test_esitykset.py                 every presentation, Finnish and English, at 1280x720 and 390x844
-  python scripts/test_esitykset.py --wide          also 1920x1080
+  python scripts/test_esitykset.py                 every presentation, Finnish and English, at 1280x720, 390x844 and 1920x1080
+  python scripts/test_esitykset.py --wide          (kept; 1920x1080 is always run now)
   python scripts/test_esitykset.py --only flare    one presentation (file name without .html)
   python scripts/test_esitykset.py --selftest        plants faults in a copy and checks that the static checks find them
   python scripts/test_esitykset.py --update-baseline   rewrite the slide and step counts in scripts/esitykset_tila/*.json
@@ -20,6 +20,8 @@ In a browser, per presentation, language and width (reduced motion, so no wait f
   - every slide and every reveal state is walked forward with the arrow key until the end: no console error, no failed request, no
     broken image, no horizontal scroll of the page, no element outside its slide (a scrollable box and an SVG excepted), no focusable
     element inside a reveal step that is not shown yet, the smallest text is not under 10 px
+  - on the wide stage (1280 and 1920) no text lies on text, no text leaves its card, no card lies on a heading or on text (check
+    no-overlap; a known exception is named by its slide numbers)
   - the numbers of slides and reveal steps equal scripts/esitykset_tila/<deck>.json (a change of the counts is on purpose or a mistake)
   - ?lang=en#5 opens slide 5 in English; the language button keeps the slide and puts ?lang=fi#5 in the address; the way back to the
     list carries the language (index.html?lang=en)
@@ -126,7 +128,7 @@ def static(names):
 # ---------------------------------------------------------------- browser
 METRICS = """() => {
   const root = document.documentElement, cur = document.querySelector('.slide.cur') || document.querySelector('.slide');
-  const out = {docX: root.scrollWidth > root.clientWidth + 1, over: [], small: 99, hidden: [], broken: [], scrollers: []};
+  const out = {docX: root.scrollWidth > root.clientWidth + 1, over: [], small: 99, hidden: [], broken: [], scrollers: [], clash: []};
   if (!cur) return out;
   const cr = cur.getBoundingClientRect();
   const shown = e => { for (let a = e; a && a !== cur.parentElement; a = a.parentElement) { const s = getComputedStyle(a);
@@ -147,6 +149,26 @@ METRICS = """() => {
     if (e.tagName === 'IMG' && (!e.complete || e.naturalWidth === 0)) out.broken.push(e.getAttribute('src'));
     const cs = getComputedStyle(e);
     if ((/auto|scroll/.test(cs.overflowX)) && e.scrollWidth > e.clientWidth + 2) out.scrollers.push(e.tagName + '.' + e.className);
+  });
+  // text on text, text out of its card, a box over a heading or over text (HTML only: the labels of a drawing are its own business)
+  const leaves = [];
+  cur.querySelectorAll('*').forEach(e => {
+    if (e.closest('svg, aside.notes') || !shown(e) || scrolls(e)) return;
+    const own = [...e.childNodes].filter(n => n.nodeType === 3 && n.textContent.trim().length > 0); if (!own.length) return;
+    const g = document.createRange(), rects = [];
+    own.forEach(n => { g.selectNodeContents(n); rects.push(...[...g.getClientRects()].filter(r => r.width > 2 && r.height > 2)); });
+    if (rects.length) leaves.push({e, rects, t: own.map(n => n.textContent.trim()).join(' ').slice(0, 30)});
+  });
+  const hit = (a, b) => Math.min(a.right, b.right) - Math.max(a.left, b.left) > 4 && Math.min(a.bottom, b.bottom) - Math.max(a.top, b.top) > 0.35 * Math.min(a.height, b.height);
+  for (let i = 0; i < leaves.length; i++) for (let j = i + 1; j < leaves.length; j++) {
+    const a = leaves[i], b = leaves[j]; if (a.e.contains(b.e) || b.e.contains(a.e)) continue;
+    if (a.rects.some(r => b.rects.some(q => hit(r, q)))) out.clash.push(a.t + ' / ' + b.t);
+  }
+  leaves.forEach(a => { const c = a.e.closest('.card'); if (c) { const cr2 = c.getBoundingClientRect(); if (a.rects.some(r => r.right > cr2.right + 3 || r.left < cr2.left - 3)) out.clash.push('out of its card: ' + a.t); } });
+  cur.querySelectorAll('.card, .callout, .hm .c, .stairs > *').forEach(x => {
+    if (!shown(x)) return; const q = x.getBoundingClientRect(); if (!q.width || !q.height) return;
+    leaves.forEach(a => { if (x.contains(a.e) || a.e.contains(x)) return;
+      if (a.rects.some(r => Math.min(r.right, q.right) - Math.max(r.left, q.left) > 4 && Math.min(r.bottom, q.bottom) - Math.max(r.top, q.top) > 0.35 * r.height)) out.clash.push('box over: ' + a.t); });
   });
   cur.querySelectorAll('.f:not(.on) a, .f:not(.on) button, .f:not(.on) input, .f:not(.on) [tabindex]').forEach(e => {
     const s = getComputedStyle(e); if (s.visibility !== 'hidden' && s.display !== 'none') out.hidden.push(e.tagName); });
@@ -248,6 +270,10 @@ def browser(names, base, widths, update=False, update_known=False):
                     check(f"walk:{tag}:inside-slide", not over, f"{over[:3]}", measure=len(over))
                     check(f"walk:{tag}:no-broken-image", not any(m["broken"] for m in ms), str([m["broken"] for m in ms if m["broken"]][:2]))
                     check(f"walk:{tag}:hidden-focus", not any(m["hidden"] for m in ms), "a focusable element in a step not shown yet")
+                    if not mobile:     # M1 (audit 2026-12-23): nothing lies on anything else on the wide stage
+                        bad = [(m["id"], m["clash"][:2]) for m in ms if m["clash"]]
+                        nos = ",".join(str(x) for x in sorted({int(i.split("|")[0]) for i, _ in bad}))
+                        check(f"walk:{tag}:no-overlap", not bad, f"slides {nos}: {bad[:3]}", measure=nos)
                     small = min(m["small"] for m in ms)
                     check(f"walk:{tag}:text-size", small >= 10, f"the smallest text is {small:.1f} px", measure=round(small, 1))
                     if mobile and lang == "fi" and k == "kalvot":
@@ -419,7 +445,7 @@ def main():
     if not names: sys.exit(f"no presentation to test ({'unknown --only ' + a.only if a.only else 'esitykset/ holds none'})")
     static(names)
     srv, base = serve()
-    widths = [(1280, 720), (390, 844)] + ([(1920, 1080)] if a.wide else [])
+    widths = [(1280, 720), (390, 844), (1920, 1080)]     # 1920 always: the overlap check is for both wide sizes
     browser(names, base, widths, update=a.update_baseline, update_known=a.update_known)
     srv.shutdown()
     if not a.only:

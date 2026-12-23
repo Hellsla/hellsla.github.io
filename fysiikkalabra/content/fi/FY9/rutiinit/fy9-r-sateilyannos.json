@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Säteilyannos",
+ "variantit": {
+  "annos": {
+   "tilanne": {
+    "kilpirauhanen": "Kilpirauhasen massa on ${{m}}\\,\\text{kg}$. Se absorboi säteilystä energian $E={{E}}\\,\\text{mJ}$.",
+    "keuhkot": "Keuhkojen massa on ${{m}}\\,\\text{kg}$. Ne absorboivat säteilystä energian $E={{E}}\\,\\text{mJ}$.",
+    "maksa": "Maksan massa on ${{m}}\\,\\text{kg}$. Se absorboi säteilystä energian $E={{E}}\\,\\text{mJ}$."
+   },
+   "kysymys": "Laske absorboitunut annos yksikössä $\\text{mGy}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$. Kysytty: absorboitunut annos $D$ yksikössä $\\text{mGy}$.",
+    "**Periaate.** Absorboitunut annos on kudokseen jäänyt energia massaa kohti.",
+    "**Kaava.** $D=\\dfrac{E}{m}$",
+    "**Muunnokset.** $1\\,\\text{mJ}=10^{-3}\\,\\text{J}$ ja $1\\,\\text{Gy}=1\\,\\text{J/kg}$, joten $1\\,\\text{mJ/kg}=1\\,\\text{mGy}$.",
+    "**Sijoitus.** $D=\\dfrac{ {{E}}\\cdot10^{-3}\\,\\text{J} }{ {{m}}\\,\\text{kg} }$",
+    "**Vastaus.** $D={{a}}\\,\\text{mGy}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $Dm={{a}}\\,\\text{mGy}\\cdot{{m}}\\,\\text{kg}\\approx{{E}}\\,\\text{mJ}$."
+   ]
+  },
+  "energia": {
+   "tilanne": {
+    "kilpirauhanen": "Kilpirauhasen massa on ${{m}}\\,\\text{kg}$ ja sen absorboitunut annos on $D={{D}}\\,\\text{mGy}$.",
+    "keuhkot": "Keuhkojen massa on ${{m}}\\,\\text{kg}$ ja niiden absorboitunut annos on $D={{D}}\\,\\text{mGy}$.",
+    "maksa": "Maksan massa on ${{m}}\\,\\text{kg}$ ja sen absorboitunut annos on $D={{D}}\\,\\text{mGy}$."
+   },
+   "kysymys": "Laske absorboitunut energia yksikössä $\\text{mJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $D={{D}}\\,\\text{mGy}$, $m={{m}}\\,\\text{kg}$. Kysytty: energia $E$ yksikössä $\\text{mJ}$.",
+    "**Periaate.** Absorboitunut annos on kudokseen jäänyt energia massaa kohti.",
+    "**Kaava.** $D=\\dfrac{E}{m}$, joten $E=Dm$",
+    "**Muunnokset.** $1\\,\\text{mGy}=10^{-3}\\,\\text{J/kg}$.",
+    "**Sijoitus.** $E={{D}}\\cdot10^{-3}\\,\\text{J/kg}\\cdot{{m}}\\,\\text{kg}$",
+    "**Vastaus.** $E={{a}}\\,\\text{mJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{E}{m}=\\dfrac{ {{a}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }\\approx{{D}}\\,\\text{mGy}$."
+   ]
+  },
+  "ekvivalentti": {
+   "tilanne": {
+    "keuhkot": "Radonin hajoamistuotteiden alfasäteily aiheuttaa keuhkoihin absorboituneen annoksen $D={{D}}\\,\\text{mGy}$. Annos on koko kudoksen keskiarvo. Alfasäteilyn painotuskerroin on $w_\\text{R}={{w}}$.",
+    "maksa": "Elimistöön joutunut alfasäteilijä aiheuttaa maksaan absorboituneen annoksen $D={{D}}\\,\\text{mGy}$. Annos on koko kudoksen keskiarvo. Alfasäteilyn painotuskerroin on $w_\\text{R}={{w}}$.",
+    "luuydin": "Luustoon kertynyt alfasäteilijä aiheuttaa luuytimeen absorboituneen annoksen $D={{D}}\\,\\text{mGy}$. Annos on koko kudoksen keskiarvo. Alfasäteilyn painotuskerroin on $w_\\text{R}={{w}}$."
+   },
+   "kysymys": "Laske ekvivalenttiannos yksikössä $\\text{mSv}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $D={{D}}\\,\\text{mGy}$, $w_\\text{R}={{w}}$. Kysytty: ekvivalenttiannos $H$ yksikössä $\\text{mSv}$.",
+    "**Periaate.** Sama absorboitunut annos on eri säteilylajeilla eri lailla haitallinen. Painotuskerroin ottaa tämän huomioon.",
+    "**Kaava.** $H=w_\\text{R}D$",
+    "**Muunnokset.** $w_\\text{R}$ on paljas luku ja $1\\,\\text{Sv}=1\\,\\text{J/kg}$, joten $\\text{mGy}$ kertaa $w_\\text{R}$ antaa $\\text{mSv}$.",
+    "**Sijoitus.** $H={{w}}\\cdot{{D}}\\,\\text{mGy}$",
+    "**Vastaus.** $H={{a}}\\,\\text{mSv}$. Annoksessa on {{sn}} merkitsevää numeroa ja $w_\\text{R}$ on sovittu tarkka kerroin, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{H}{w_\\text{R}}=\\dfrac{ {{a}}\\,\\text{mSv} }{ {{w}} }\\approx{{D}}\\,\\text{mGy}$."
+   ]
+  }
+ },
+ "virheet": {
+  "annos-kerrottu": "Energia ja massa on kerrottu keskenään. Absorboitunut annos on energia massaa kohti: $D=\\dfrac{E}{m}$.",
+  "annos-muunnos": "Yksikkömuunnos meni väärin: $1\\,\\text{mJ}=10^{-3}\\,\\text{J}$ ja $1\\,\\text{mJ/kg}=1\\,\\text{mGy}$, joten lukua ei tarvitse kertoa tuhannella.",
+  "energia-jaettu": "Annos on jaettu massalla. Koska $D=\\dfrac{E}{m}$, energia on $E=Dm$.",
+  "energia-nurin": "Massa on jaettu annoksella. Ratkaise yhtälö $D=\\dfrac{E}{m}$ energian suhteen: $E=Dm$.",
+  "ekv-ei-painotusta": "Säteilylajin painotuskerroin puuttuu. Ekvivalenttiannos on $H=w_\\text{R}D$.",
+  "ekv-nurin": "Painotuskerroin on jaettu annoksella. Ekvivalenttiannos on tulo $H=w_\\text{R}D$."
+ }
+}

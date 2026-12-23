@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "nimi": "Amount of substance and mass",
+ "variantit": {
+  "n-a": {
+   "tilanne": "The graph shows the pressure of the gas in two closed rigid vessels against temperature. The vessel of gas A has the volume $V={{v}}\\,\\text{l}$.",
+   "kysymys": "What is the amount of substance of gas A? Give the answer in moles.",
+   "ratkaisu": [
+    "**Given and asked.** $V={{v}}\\,\\text{l}$. From the graph, the point $(400\\,\\text{K};\\,100\\,\\text{kPa})$ of gas A. Asked: $n$.",
+    "**Principle.** The gas is an ideal gas, so it obeys the ideal gas law. Any point on the line can be read.",
+    "**Equation.** $pV=nRT$, so $n=\\dfrac{pV}{RT}$.",
+    "**Conversions.** The temperature is already in kelvins. Pressure and volume need no conversion, because: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Substitution.** The gas constant is: $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$ The amount of substance is: $n=\\dfrac{100\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
+    "**Answer.** $n\\approx {{a}}\\,\\text{mol}$ (three significant figures).",
+    "**Check.** A few litres of gas at such a low pressure hold less than a mole."
+   ],
+   "kuva_alt": "Graph of the pressure p of two gases against temperature T. The line of gas A passes through (200 kelvins, 50 kilopascals) and (400 kelvins, 100 kilopascals), the line of gas B through (200 kelvins, 30 kilopascals) and (400 kelvins, 60 kilopascals)."
+  },
+  "n-b": {
+   "tilanne": "The graph shows the pressure of the gas in two closed rigid vessels against temperature. The vessel of gas B has the volume $V={{v}}\\,\\text{l}$.",
+   "kysymys": "What is the amount of substance of gas B? Give the answer in moles.",
+   "ratkaisu": [
+    "**Given and asked.** $V={{v}}\\,\\text{l}$. From the graph, the point $(400\\,\\text{K};\\,60\\,\\text{kPa})$ of gas B. Asked: $n$.",
+    "**Principle.** The gas is an ideal gas, so it obeys the ideal gas law. Any point on the line can be read.",
+    "**Equation.** $pV=nRT$, so $n=\\dfrac{pV}{RT}$.",
+    "**Conversions.** The temperature is already in kelvins. Pressure and volume need no conversion, because: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Substitution.** The gas constant is: $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$ The amount of substance is: $n=\\dfrac{60\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot 400\\,\\text{K}}$",
+    "**Answer.** $n\\approx {{a}}\\,\\text{mol}$ (three significant figures).",
+    "**Check.** A few litres of gas at such a low pressure hold less than a mole."
+   ],
+   "kuva_alt": "Graph of the pressure p of two gases against temperature T. The line of gas A passes through (200 kelvins, 50 kilopascals) and (400 kelvins, 100 kilopascals), the line of gas B through (200 kelvins, 30 kilopascals) and (400 kelvins, 60 kilopascals)."
+  },
+  "massa": {
+   "tilanne": {
+    "co2": "A bottle holds carbon dioxide ($\\text{CO}_2$) with the molar mass $M={{mm}}\\,\\text{g/mol}$. The gas has the pressure $p={{p}}\\,\\text{kPa}$, the volume $V={{v}}\\,\\text{l}$ and the temperature ${{t}}\\,{}^\\circ\\text{C}$.",
+    "o2": "A bottle holds oxygen ($\\text{O}_2$) with the molar mass $M={{mm}}\\,\\text{g/mol}$. The gas has the pressure $p={{p}}\\,\\text{kPa}$, the volume $V={{v}}\\,\\text{l}$ and the temperature ${{t}}\\,{}^\\circ\\text{C}$.",
+    "n2": "A bottle holds nitrogen ($\\text{N}_2$) with the molar mass $M={{mm}}\\,\\text{g/mol}$. The gas has the pressure $p={{p}}\\,\\text{kPa}$, the volume $V={{v}}\\,\\text{l}$ and the temperature ${{t}}\\,{}^\\circ\\text{C}$.",
+    "he": "A bottle holds helium ($\\text{He}$) with the molar mass $M={{mm}}\\,\\text{g/mol}$. The gas has the pressure $p={{p}}\\,\\text{kPa}$, the volume $V={{v}}\\,\\text{l}$ and the temperature ${{t}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "What is the mass of the gas? Give the answer in grams.",
+   "ratkaisu": [
+    "**Given and asked.** $M={{mm}}\\,\\text{g/mol}$, $p={{p}}\\,\\text{kPa}$, $V={{v}}\\,\\text{l}$, temperature ${{t}}\\,{}^\\circ\\text{C}$. Asked: the mass $m$.",
+    "**Principle.** The ideal gas law gives the amount of substance, and the mass is the amount times the molar mass.",
+    "**Equation.** $pV=nRT$ and $m=nM$, so $m=\\dfrac{MpV}{RT}$.",
+    "**Conversions.** $T=t+273.15$. Pressure and volume need no conversion, because: $1\\,\\text{kPa}\\cdot 1\\,\\text{l}=1\\,\\text{J}$",
+    "**Substitution.** The gas constant is: $R=8.314\\,\\text{J/(mol}\\cdot\\text{K)}$ The amount of substance is: $n=\\dfrac{{{p}}\\,\\text{kPa}\\cdot {{v}}\\,\\text{l}}{R\\cdot({{t}}+273.15)\\,\\text{K}}$ The mass is then: $m={{mm}}\\,\\text{g/mol}\\cdot n$",
+    "**Answer.** $m\\approx {{a}}\\,\\text{g}$ (three significant figures).",
+    "**Check.** A few litres of gas weigh grams, the lightest gases less."
+   ]
+  }
+ },
+ "virheet": {
+  "kelvin": "The temperatures in the graph are already in kelvins. Nothing is added to them.",
+  "kpa": "The pressure in the graph is in kilopascals. When the volume is in cubic metres, change the pressure to pascals.",
+  "moolimassa": "You found the amount of substance. The mass is the amount times the molar mass.",
+  "celsius": "The equation needs the temperature in kelvins, not degrees Celsius."
+ }
+}

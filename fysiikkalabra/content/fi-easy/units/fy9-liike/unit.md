@@ -22,7 +22,7 @@ Mitä $(t,x)$-kuvaajan kulmakerroin kertoo ja mitä $(t,v)$-kuvaajan pinta-ala k
 $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä.
 ```
 
-<svg data-fig="kartta" viewBox="0 0 344 630" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso, mitä tehtävässä tiedetään tai mikä kuvaaja on annettu. Jokaisen tunnusmerkin alla on tilannekuva. Vakionopeus: paikka ajan mukaan on x on x nolla plus v t. Kuvassa auto on aika-akselilla paikassa x nolla ja myöhemmin paikassa x, ja nopeus osoittaa oikealle. Kiihtyvyys on vakio: nopeus ajan mukaan on v on v nolla plus a t. Kuvassa auto on alussa nopeudella v nolla ja myöhemmin suuremmalla nopeudella v, ja kiihtyvyys osoittaa oikealle. Kiihtyvyys on vakio ja matkaa kysytään: paikka on x nolla plus v nolla t plus puolet a t toiseen. Kuvassa auto lähtee paikasta x nolla nopeudella v nolla ja kiihtyy paikkaan x. Vakiokiihtyvyys, a ei tiedossa: keskinopeus, jolloin siirtymä on alku- ja loppunopeuden keskiarvo kertaa aika. Kuvassa on nopeuskuvaaja, jossa suora nousee arvosta v nolla arvoon v ja katkoviiva näyttää keskiarvon. Nopeus paikkakuvaajasta: kulmakerroin, v on delta x per delta t. Kuvassa on paikkakuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta x. Kiihtyvyys nopeuskuvaajasta: kulmakerroin, a on delta v per delta t. Kuvassa on nopeuskuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta v. Matka nopeuskuvaajasta: kuvaajan ja aika-akselin väliin jäävä pinta-ala. Kuvassa nopeuskuvaajan suoran alle jäävä alue on väritetty ja siihen on merkitty delta x." class="fig-rows1" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta" viewBox="0 0 344 638" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso, mitä tehtävässä tiedetään tai mikä kuvaaja on annettu. Jokaisen tunnusmerkin alla on tilannekuva. Vakionopeus: paikka ajan mukaan on x on x nolla plus v t. Kuvassa auto on aika-akselilla paikassa x nolla ja myöhemmin paikassa x, ja nopeus osoittaa oikealle. Kiihtyvyys on vakio: nopeus ajan mukaan on v on v nolla plus a t. Kuvassa auto on alussa nopeudella v nolla ja myöhemmin suuremmalla nopeudella v, ja kiihtyvyys osoittaa oikealle. Kiihtyvyys on vakio ja matkaa kysytään: paikka on x nolla plus v nolla t plus puolet a t toiseen. Kuvassa auto lähtee paikasta x nolla nopeudella v nolla ja kiihtyy paikkaan x. Vakiokiihtyvyys, a ei tiedossa: keskinopeus, jolloin siirtymä on alku- ja loppunopeuden keskiarvo kertaa aika. Kuvassa on nopeuskuvaaja, jossa suora nousee arvosta v nolla arvoon v ja katkoviiva näyttää keskiarvon. Nopeus paikkakuvaajasta: kulmakerroin, v on delta x per delta t. Kuvassa on paikkakuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta x. Kiihtyvyys nopeuskuvaajasta: kulmakerroin, a on delta v per delta t. Kuvassa on nopeuskuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta v. Matka nopeuskuvaajasta: kuvaajan ja aika-akselin väliin jäävä pinta-ala. Kuvassa nopeuskuvaajan suoran alle jäävä alue on väritetty ja siihen on merkitty delta x." class="fig-rows1" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="336" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
   <foreignObject x="4" y="27" width="336" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{kuvaaja vai kaava? katso, mitä tiedät}$</div></foreignObject>
   <path d="M4,51.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
@@ -46,7 +46,7 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="78" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakionopeus}$</div></foreignObject>
   <foreignObject x="78" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paikka ajan mukaan}$</div></foreignObject>
   <rect x="78" y="106" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="109" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
+  <foreignObject x="82" y="107.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
   <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(4,146)">
   <path d="M2,56 L62,56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -70,9 +70,9 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="78" y="140" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys on vakio}$</div></foreignObject>
   <foreignObject x="78" y="165" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{nopeus ajan mukaan}$</div></foreignObject>
   <rect x="78" y="190" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="193" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
+  <foreignObject x="82" y="191.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
   <path d="M4,219.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,230)">
+  <g transform="translate(4,232)">
   <path d="M2,46 L62,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,43.8 L62,46 L58.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M12,43.5 v5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -94,10 +94,10 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   </g>
   <foreignObject x="78" y="224" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys on vakio, matka?}$</div></foreignObject>
   <foreignObject x="78" y="249" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paikka ajan mukaan}$</div></foreignObject>
-  <rect x="78" y="274" width="196" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="78" y="274" width="196" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="277" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + v_0 t + \tfrac12 at^2$</div></foreignObject>
-  <path d="M4,303.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,314)">
+  <path d="M4,307.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,320)">
   <path d="M15,52 V38 L51,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M15,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -110,12 +110,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="50.5" y="6" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$v$</div></foreignObject>
   <foreignObject x="18" y="33" width="30" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\tfrac{v_0+v}{2}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="308" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakiokiihtyvyys, a ei tiedossa}$</div></foreignObject>
-  <foreignObject x="78" y="333" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{keskinopeus}$</div></foreignObject>
-  <rect x="78" y="358" width="132" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="361" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
-  <path d="M4,387.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,398)">
+  <foreignObject x="78" y="312" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakiokiihtyvyys, a ei tiedossa}$</div></foreignObject>
+  <foreignObject x="78" y="337" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{keskinopeus}$</div></foreignObject>
+  <rect x="78" y="362" width="132" height="28" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="365" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
+  <path d="M4,395.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,406)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -127,12 +127,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="392" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nopeus paikkakuvaajasta}$</div></foreignObject>
-  <foreignObject x="78" y="417" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
-  <rect x="78" y="442" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="445" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
-  <path d="M4,471.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,482)">
+  <foreignObject x="78" y="400" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nopeus paikkakuvaajasta}$</div></foreignObject>
+  <foreignObject x="78" y="425" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
+  <rect x="78" y="450" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="451.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
+  <path d="M4,479.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,490)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -144,12 +144,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta v$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="476" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys nopeuskuvaajasta}$</div></foreignObject>
-  <foreignObject x="78" y="501" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
-  <rect x="78" y="526" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="529" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
-  <path d="M4,555.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,560)">
+  <foreignObject x="78" y="484" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys nopeuskuvaajasta}$</div></foreignObject>
+  <foreignObject x="78" y="509" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
+  <rect x="78" y="534" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="535.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
+  <path d="M4,563.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,568)">
   <path d="M16,52 V40 L50,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -160,13 +160,13 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <path d="M16,40 L50,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="26" y="35.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="568" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{siirtymä nopeuskuvaajasta}$</div></foreignObject>
-  <foreignObject x="78" y="593" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kuvaajan alla}$</div></foreignObject>
-  <rect x="229" y="591" width="84" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="233" y="594" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{pinta-ala}$</div></foreignObject>
-  <path d="M4,627.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="576" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{siirtymä nopeuskuvaajasta}$</div></foreignObject>
+  <foreignObject x="78" y="601" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kuvaajan alla}$</div></foreignObject>
+  <rect x="229" y="599" width="84" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="233" y="600.5" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{pinta-ala}$</div></foreignObject>
+  <path d="M4,635.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-2" viewBox="0 0 702 356" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso, mitä tehtävässä tiedetään tai mikä kuvaaja on annettu. Jokaisen tunnusmerkin alla on tilannekuva. Vakionopeus: paikka ajan mukaan on x on x nolla plus v t. Kuvassa auto on aika-akselilla paikassa x nolla ja myöhemmin paikassa x, ja nopeus osoittaa oikealle. Kiihtyvyys on vakio: nopeus ajan mukaan on v on v nolla plus a t. Kuvassa auto on alussa nopeudella v nolla ja myöhemmin suuremmalla nopeudella v, ja kiihtyvyys osoittaa oikealle. Kiihtyvyys on vakio ja matkaa kysytään: paikka on x nolla plus v nolla t plus puolet a t toiseen. Kuvassa auto lähtee paikasta x nolla nopeudella v nolla ja kiihtyy paikkaan x. Vakiokiihtyvyys, a ei tiedossa: keskinopeus, jolloin siirtymä on alku- ja loppunopeuden keskiarvo kertaa aika. Kuvassa on nopeuskuvaaja, jossa suora nousee arvosta v nolla arvoon v ja katkoviiva näyttää keskiarvon. Nopeus paikkakuvaajasta: kulmakerroin, v on delta x per delta t. Kuvassa on paikkakuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta x. Kiihtyvyys nopeuskuvaajasta: kulmakerroin, a on delta v per delta t. Kuvassa on nopeuskuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta v. Matka nopeuskuvaajasta: kuvaajan ja aika-akselin väliin jäävä pinta-ala. Kuvassa nopeuskuvaajan suoran alle jäävä alue on väritetty ja siihen on merkitty delta x." class="fig-rows2" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta-2" viewBox="0 0 702 360" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso, mitä tehtävässä tiedetään tai mikä kuvaaja on annettu. Jokaisen tunnusmerkin alla on tilannekuva. Vakionopeus: paikka ajan mukaan on x on x nolla plus v t. Kuvassa auto on aika-akselilla paikassa x nolla ja myöhemmin paikassa x, ja nopeus osoittaa oikealle. Kiihtyvyys on vakio: nopeus ajan mukaan on v on v nolla plus a t. Kuvassa auto on alussa nopeudella v nolla ja myöhemmin suuremmalla nopeudella v, ja kiihtyvyys osoittaa oikealle. Kiihtyvyys on vakio ja matkaa kysytään: paikka on x nolla plus v nolla t plus puolet a t toiseen. Kuvassa auto lähtee paikasta x nolla nopeudella v nolla ja kiihtyy paikkaan x. Vakiokiihtyvyys, a ei tiedossa: keskinopeus, jolloin siirtymä on alku- ja loppunopeuden keskiarvo kertaa aika. Kuvassa on nopeuskuvaaja, jossa suora nousee arvosta v nolla arvoon v ja katkoviiva näyttää keskiarvon. Nopeus paikkakuvaajasta: kulmakerroin, v on delta x per delta t. Kuvassa on paikkakuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta x. Kiihtyvyys nopeuskuvaajasta: kulmakerroin, a on delta v per delta t. Kuvassa on nopeuskuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta v. Matka nopeuskuvaajasta: kuvaajan ja aika-akselin väliin jäävä pinta-ala. Kuvassa nopeuskuvaajan suoran alle jäävä alue on väritetty ja siihen on merkitty delta x." class="fig-rows2" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="223" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
   <foreignObject x="233" y="4" width="465" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{kuvaaja vai kaava? katso, mitä tiedät}$</div></foreignObject>
   <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
@@ -190,7 +190,7 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakionopeus}$</div></foreignObject>
   <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paikka ajan mukaan}$</div></foreignObject>
   <rect x="78" y="84" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="87" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
+  <foreignObject x="82" y="85.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
   <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
   <g transform="translate(362,40)">
   <path d="M2,56 L62,56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -214,9 +214,9 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys on vakio}$</div></foreignObject>
   <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{nopeus ajan mukaan}$</div></foreignObject>
   <rect x="436" y="84" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
+  <foreignObject x="440" y="85.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
   <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,124)">
+  <g transform="translate(4,126)">
   <path d="M2,46 L62,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,43.8 L62,46 L58.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M12,43.5 v5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -238,10 +238,10 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   </g>
   <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys on vakio, matka?}$</div></foreignObject>
   <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paikka ajan mukaan}$</div></foreignObject>
-  <rect x="78" y="168" width="196" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="78" y="168" width="196" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="82" y="171" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + v_0 t + \tfrac12 at^2$</div></foreignObject>
-  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,124)">
+  <path d="M4,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,126)">
   <path d="M15,52 V38 L51,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M15,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -256,10 +256,10 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   </g>
   <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakiokiihtyvyys, a ei tiedossa}$</div></foreignObject>
   <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{keskinopeus}$</div></foreignObject>
-  <rect x="436" y="168" width="132" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="436" y="168" width="132" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="440" y="171" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
-  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,208)">
+  <path d="M362,201.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,212)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -271,12 +271,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nopeus paikkakuvaajasta}$</div></foreignObject>
-  <foreignObject x="78" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
-  <rect x="78" y="252" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="255" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
-  <path d="M4,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,208)">
+  <foreignObject x="78" y="206" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nopeus paikkakuvaajasta}$</div></foreignObject>
+  <foreignObject x="78" y="231" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
+  <rect x="78" y="256" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="257.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
+  <path d="M4,285.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,212)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -288,12 +288,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta v$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys nopeuskuvaajasta}$</div></foreignObject>
-  <foreignObject x="436" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
-  <rect x="436" y="252" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="255" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
-  <path d="M362,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,286)">
+  <foreignObject x="436" y="206" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys nopeuskuvaajasta}$</div></foreignObject>
+  <foreignObject x="436" y="231" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
+  <rect x="436" y="256" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="257.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
+  <path d="M362,285.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,290)">
   <path d="M16,52 V40 L50,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -304,17 +304,17 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <path d="M16,40 L50,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="26" y="35.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="294" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{siirtymä nopeuskuvaajasta}$</div></foreignObject>
-  <foreignObject x="78" y="319" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kuvaajan alla}$</div></foreignObject>
-  <rect x="229" y="317" width="84" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="233" y="320" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{pinta-ala}$</div></foreignObject>
-  <path d="M4,353.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="298" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{siirtymä nopeuskuvaajasta}$</div></foreignObject>
+  <foreignObject x="78" y="323" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kuvaajan alla}$</div></foreignObject>
+  <rect x="229" y="321" width="84" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="233" y="322.5" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{pinta-ala}$</div></foreignObject>
+  <path d="M4,357.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-3" viewBox="0 0 1060 272" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso, mitä tehtävässä tiedetään tai mikä kuvaaja on annettu. Jokaisen tunnusmerkin alla on tilannekuva. Vakionopeus: paikka ajan mukaan on x on x nolla plus v t. Kuvassa auto on aika-akselilla paikassa x nolla ja myöhemmin paikassa x, ja nopeus osoittaa oikealle. Kiihtyvyys on vakio: nopeus ajan mukaan on v on v nolla plus a t. Kuvassa auto on alussa nopeudella v nolla ja myöhemmin suuremmalla nopeudella v, ja kiihtyvyys osoittaa oikealle. Kiihtyvyys on vakio ja matkaa kysytään: paikka on x nolla plus v nolla t plus puolet a t toiseen. Kuvassa auto lähtee paikasta x nolla nopeudella v nolla ja kiihtyy paikkaan x. Vakiokiihtyvyys, a ei tiedossa: keskinopeus, jolloin siirtymä on alku- ja loppunopeuden keskiarvo kertaa aika. Kuvassa on nopeuskuvaaja, jossa suora nousee arvosta v nolla arvoon v ja katkoviiva näyttää keskiarvon. Nopeus paikkakuvaajasta: kulmakerroin, v on delta x per delta t. Kuvassa on paikkakuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta x. Kiihtyvyys nopeuskuvaajasta: kulmakerroin, a on delta v per delta t. Kuvassa on nopeuskuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta v. Matka nopeuskuvaajasta: kuvaajan ja aika-akselin väliin jäävä pinta-ala. Kuvassa nopeuskuvaajan suoran alle jäävä alue on väritetty ja siihen on merkitty delta x." class="fig-rows3" style="max-width:100%;font-size:19px">
+<svg data-fig="kartta-3" viewBox="0 0 1060 280" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Katso, mitä tehtävässä tiedetään tai mikä kuvaaja on annettu. Jokaisen tunnusmerkin alla on tilannekuva. Vakionopeus: paikka ajan mukaan on x on x nolla plus v t. Kuvassa auto on aika-akselilla paikassa x nolla ja myöhemmin paikassa x, ja nopeus osoittaa oikealle. Kiihtyvyys on vakio: nopeus ajan mukaan on v on v nolla plus a t. Kuvassa auto on alussa nopeudella v nolla ja myöhemmin suuremmalla nopeudella v, ja kiihtyvyys osoittaa oikealle. Kiihtyvyys on vakio ja matkaa kysytään: paikka on x nolla plus v nolla t plus puolet a t toiseen. Kuvassa auto lähtee paikasta x nolla nopeudella v nolla ja kiihtyy paikkaan x. Vakiokiihtyvyys, a ei tiedossa: keskinopeus, jolloin siirtymä on alku- ja loppunopeuden keskiarvo kertaa aika. Kuvassa on nopeuskuvaaja, jossa suora nousee arvosta v nolla arvoon v ja katkoviiva näyttää keskiarvon. Nopeus paikkakuvaajasta: kulmakerroin, v on delta x per delta t. Kuvassa on paikkakuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta x. Kiihtyvyys nopeuskuvaajasta: kulmakerroin, a on delta v per delta t. Kuvassa on nopeuskuvaajan suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta t ja delta v. Matka nopeuskuvaajasta: kuvaajan ja aika-akselin väliin jäävä pinta-ala. Kuvassa nopeuskuvaajan suoran alle jäävä alue on väritetty ja siihen on merkitty delta x." class="fig-rows3" style="max-width:100%;font-size:19px">
   <foreignObject x="4" y="1.5" width="223" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
   <foreignObject x="233" y="4" width="823" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{kuvaaja vai kaava? katso, mitä tiedät}$</div></foreignObject>
   <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,40)">
+  <g transform="translate(4,42)">
   <path d="M2,46 L62,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,43.8 L62,46 L58.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M13,43.5 v5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -331,12 +331,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <path d="M49.2,21.4 L54,24 L49.2,26.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="34" y="7" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{v}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakionopeus}$</div></foreignObject>
-  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paikka ajan mukaan}$</div></foreignObject>
-  <rect x="78" y="84" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="87" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
-  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,40)">
+  <foreignObject x="78" y="36" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakionopeus}$</div></foreignObject>
+  <foreignObject x="78" y="61" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paikka ajan mukaan}$</div></foreignObject>
+  <rect x="78" y="86" width="116" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="87.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + vt$</div></foreignObject>
+  <path d="M4,117.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,42)">
   <path d="M2,56 L62,56" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,53.8 L62,56 L58.1,58.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <rect x="3" y="44" width="18" height="8" rx="2.5" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-dasharray="2.5 2"/>
@@ -355,12 +355,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <path d="M37.2,7.4 L42,10 L37.2,12.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="39" y="2" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\overline{a}$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys on vakio}$</div></foreignObject>
-  <foreignObject x="436" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{nopeus ajan mukaan}$</div></foreignObject>
-  <rect x="436" y="84" width="116" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="87" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
-  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(720,40)">
+  <foreignObject x="436" y="36" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys on vakio}$</div></foreignObject>
+  <foreignObject x="436" y="61" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{nopeus ajan mukaan}$</div></foreignObject>
+  <rect x="436" y="86" width="116" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="87.5" width="108" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = v_0 + at$</div></foreignObject>
+  <path d="M362,117.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,42)">
   <path d="M2,46 L62,46" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M58.1,43.8 L62,46 L58.1,48.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M12,43.5 v5" fill="none" stroke="#1a4b2e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
@@ -382,10 +382,10 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   </g>
   <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys on vakio, matka?}$</div></foreignObject>
   <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{paikka ajan mukaan}$</div></foreignObject>
-  <rect x="794" y="84" width="196" height="24" rx="7" fill="#1a4b2e"/>
+  <rect x="794" y="84" width="196" height="28" rx="7" fill="#1a4b2e"/>
   <foreignObject x="798" y="87" width="188" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$x = x_0 + v_0 t + \tfrac12 at^2$</div></foreignObject>
-  <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,124)">
+  <path d="M720,117.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,130)">
   <path d="M15,52 V38 L51,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M15,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -398,12 +398,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="50.5" y="6" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$v$</div></foreignObject>
   <foreignObject x="18" y="33" width="30" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\tfrac{v_0+v}{2}$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakiokiihtyvyys, a ei tiedossa}$</div></foreignObject>
-  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{keskinopeus}$</div></foreignObject>
-  <rect x="78" y="168" width="132" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="82" y="171" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
-  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(362,124)">
+  <foreignObject x="78" y="122" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vakiokiihtyvyys, a ei tiedossa}$</div></foreignObject>
+  <foreignObject x="78" y="147" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{keskinopeus}$</div></foreignObject>
+  <rect x="78" y="172" width="132" height="28" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="175" width="124" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\Delta x = \tfrac{v_0 + v}{2}\,t$</div></foreignObject>
+  <path d="M4,205.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,130)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -415,12 +415,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nopeus paikkakuvaajasta}$</div></foreignObject>
-  <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
-  <rect x="436" y="168" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="440" y="171" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
-  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(720,124)">
+  <foreignObject x="436" y="124" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nopeus paikkakuvaajasta}$</div></foreignObject>
+  <foreignObject x="436" y="149" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
+  <rect x="436" y="174" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="175.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$v = \Delta x/\Delta t$</div></foreignObject>
+  <path d="M362,205.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,130)">
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M9,52 L9,5" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
@@ -432,12 +432,12 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <foreignObject x="26" y="37.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta t$</div></foreignObject>
   <foreignObject x="46" y="23.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta v$</div></foreignObject>
   </g>
-  <foreignObject x="794" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys nopeuskuvaajasta}$</div></foreignObject>
-  <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
-  <rect x="794" y="168" width="124" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="798" y="171" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
-  <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
-  <g transform="translate(4,202)">
+  <foreignObject x="794" y="124" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kiihtyvyys nopeuskuvaajasta}$</div></foreignObject>
+  <foreignObject x="794" y="149" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kulmakerroin}$</div></foreignObject>
+  <rect x="794" y="174" width="124" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="175.5" width="116" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$a = \Delta v/\Delta t$</div></foreignObject>
+  <path d="M720,205.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,210)">
   <path d="M16,52 V40 L50,16 V52 Z" fill="#dfe6d5" stroke-linejoin="round"/>
   <path d="M9,52 L61,52" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round"/>
   <path d="M57.1,49.8 L61,52 L57.1,54.2" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -448,11 +448,11 @@ $(t,x)$-kuvaajan kulmakerroin on nopeus. $(t,v)$-kuvaajan pinta-ala on siirtymä
   <path d="M16,40 L50,16" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   <foreignObject x="26" y="35.5" width="18" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#1a4b2e">$\Delta x$</div></foreignObject>
   </g>
-  <foreignObject x="78" y="210" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{siirtymä nopeuskuvaajasta}$</div></foreignObject>
-  <foreignObject x="78" y="235" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kuvaajan alla}$</div></foreignObject>
-  <rect x="229" y="233" width="84" height="24" rx="7" fill="#1a4b2e"/>
-  <foreignObject x="233" y="236" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{pinta-ala}$</div></foreignObject>
-  <path d="M4,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <foreignObject x="78" y="218" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{siirtymä nopeuskuvaajasta}$</div></foreignObject>
+  <foreignObject x="78" y="243" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{kuvaajan alla}$</div></foreignObject>
+  <rect x="229" y="241" width="84" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="233" y="242.5" width="76" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$\text{pinta-ala}$</div></foreignObject>
+  <path d="M4,277.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
 Kokeen liiketehtävä alkaa näin. Ensin valitset koordinaatiston. Sitten tunnistat, millaista liike on: onko nopeus vakio eli sama koko ajan, vai onko kiihtyvyys vakio? Vasta sen jälkeen kirjoitat yhtälön.

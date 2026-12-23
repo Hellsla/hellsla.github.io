@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Johtimen resistanssi",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": {
+    "kupari": "Kuparijohtimen pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "Alumiinijohtimen pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "Konstantaanilangan pituus on ${{l}}\\,\\text{m}$ ja poikkipinta-ala ${{A}}\\,\\text{mm}^2$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
+   },
+   "kysymys": "Mikä on johtimen resistanssi?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{m}$, $A={{A}}\\,\\text{mm}^2$ ja $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Kysytty: resistanssi $R$.",
+    "**Periaate.** Resistanssi kasvaa pituuden mukana ja pienenee, kun johdin paksunee.",
+    "**Kaava.** $R=\\rho\\dfrac{l}{A}$",
+    "**Muunnos.** $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$ ja $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$. Kertoimet supistuvat.",
+    "**Sijoitus.** $R={{rho}}\\cdot 10^{-6}\\,\\Omega\\cdot\\text{m}\\cdot\\dfrac{ {{l}}\\,\\text{m} }{ {{A}}\\cdot 10^{-6}\\,\\text{m}^2 }$",
+    "**Vastaus.** $R={{a}}\\,\\Omega$. Resistiivisyydessä on kaksi merkitsevää numeroa, joten vastauksessa on kaksi.",
+    "**Järkevyys.** Johtimen resistanssi on pienempi, jos se on lyhyt, paksu ja hyvää johdetta."
+   ]
+  },
+  "pituus": {
+   "tilanne": {
+    "kupari": "Kuparijohtimen poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "alumiini": "Alumiinijohtimen poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$.",
+    "konstantaani": "Konstantaanilangan poikkipinta-ala on ${{A}}\\,\\text{mm}^2$ ja resistanssi ${{R}}\\,\\Omega$. Aineen resistiivisyys on $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Huomaa, että $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$."
+   },
+   "kysymys": "Kuinka pitkä johdin on?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $R={{R}}\\,\\Omega$, $A={{A}}\\,\\text{mm}^2$ ja $\\rho={{rho}}\\,\\mu\\Omega\\cdot\\text{m}$. Kysytty: pituus $l$.",
+    "**Periaate.** Resistanssi on suoraan verrannollinen johtimen pituuteen.",
+    "**Kaava.** $R=\\rho\\dfrac{l}{A}$, josta $l=\\dfrac{RA}{\\rho}$.",
+    "**Muunnos.** $1\\,\\mu\\Omega\\cdot\\text{m}=10^{-6}\\,\\Omega\\cdot\\text{m}$ ja $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$. Kertoimet supistuvat.",
+    "**Sijoitus.** $l=\\dfrac{ {{R}}\\,\\Omega\\cdot {{A}}\\cdot 10^{-6}\\,\\text{m}^2 }{ {{rho}}\\cdot 10^{-6}\\,\\Omega\\cdot\\text{m} }$",
+    "**Vastaus.** $l={{a}}\\,\\text{m}$. Vastauksessa on kaksi merkitsevää numeroa.",
+    "**Järkevyys.** $\\Omega\\cdot\\text{m}^2:(\\Omega\\cdot\\text{m})=\\text{m}$, joten yksikkö on pituus."
+   ]
+  }
+ },
+ "virheet": {
+  "resistanssi-ei-mm2": "Poikkipinta-alan yksikkö jäi muuntamatta. $1\\,\\text{mm}^2=10^{-6}\\,\\text{m}^2$.",
+  "resistanssi-vaihto": "Pituus ja poikkipinta-ala ovat vaihtaneet paikkaa: $R=\\rho l:A$.",
+  "pituus-vaarin": "Kaava on ratkaistu väärin. Pituus on $l=RA:\\rho$.",
+  "pituus-kertoimet": "Tarkista muunnokset: molemmissa on kerroin $10^{-6}$, ja ne supistuvat."
+ }
+}

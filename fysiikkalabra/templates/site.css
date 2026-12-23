@@ -551,6 +551,8 @@ p.sol-answer{display:inline-block;margin:.1rem 0 .5rem;padding:.35rem .9rem;back
 @media (max-width:600px){.sol-step .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}   /* a phone: a calculation in rows may use the padding of the box around the solution, so a fraction row (fy9-moderni, the minikoe pages: Sijoitus in rontgen) is not clipped 19 px short (2026-11-28) */
 @media (max-width:389px){.eq-chain .katex,.katex.kx-wide{font-size:.95em}}   /* the narrowest phones: a calculation row or a wide inline formula in a solution, hint or feedback 16 px like the display formulas around it (above), so a row 4-9 px too long fits (fy9 pankki pages, fy1-rutiinit en, main run 49205202980) */
 .rutiini-kortti .steps .eq-chain .katex{white-space:normal}   /* a long row of a routine's model solution may break after an operator (46.9: FY9's products with units at 360 px; the global .katex nowrap held it on one line) */
+@media (max-width:600px){.rutiini-kortti .steps .eq-chain{margin-inline:-.45rem;max-width:calc(100% + .9rem);padding-inline:.35rem}}
+@media (max-width:389px){.rutiini-kortti .steps .katex.kx-wide{font-size:.95em}}   /* a routine's wide aligned block (FY8 LED, 6 px cut at 360 px): the size of the other wide formulas on the narrowest phone */   /* a phone: as .sol-step above; a routine's long calculation row was cut by 5-10 px at 360 px (FY5, FY9) */
 @media (max-width:389px){.rutiini-kortti .steps .katex{font-size:1.1em}}   /* a routine's model solution on the narrowest phone: KaTeX's 1.21em is 1.1em (18.7 px, over the 17 px text) because this page has no lesson.js to give a too-wide inline formula its own scrolling line; the cm²→m² chain was 14 px too wide (fy1-rutiinit, main run 49294380967; the page draws its tasks at random, so only some runs met it) */
 @media (max-width:30rem){.kr-open>.kr-open-body{padding-left:.5rem}.kr-open-body .katex-display>.katex{font-size:.95em}}   /* a phone: an opened solution's text and display formulas use the width the indent took (transatlantic-lesson-8/9, 390 px) */
 p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is a line of text, not wider than a reading column (1024-1920 px) */
@@ -565,6 +567,14 @@ p.kt-abitti{max-width:44rem}   /* the link line under a lesson or a bank page is
 #sim-root{position:relative}#sim-root canvas{max-width:100%;height:auto!important;display:block;border-radius:10px}
 .sim-canvas{position:relative;margin-inline:auto}.sim-tex-layer{position:absolute;inset:0;pointer-events:none;overflow:visible}.sim-tex{position:absolute;white-space:nowrap;line-height:1.15}.sim-tex .katex{font-size:1em}#sim-root .readout .katex,#sim-root label .katex{font-size:1.05em}
 #sim-root .readout{font-size:var(--fs-ui);line-height:1.5;margin:.6rem 0;font-variant-numeric:tabular-nums}
+/* drag handles over the picture (sim-embed.js flSimDrag, work queue 58.1): a focusable target of at least 40 px at each thing the reader moves; only the handle
+   takes the touch (touch-action:none), so the page scrolls from everywhere else on the canvas; no transition, so nothing moves by itself under reduced motion */
+.sim-handles{position:absolute;inset:0;pointer-events:none}
+.sim-handle{position:absolute;transform:translate(-50%,-50%);min-width:40px;min-height:40px;border-radius:50%;pointer-events:auto;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.sim-handle[hidden]{display:none}.sim-handle.dragging{cursor:grabbing}.sim-handle.locked{cursor:not-allowed}
+.sim-handle:focus{outline:none}.sim-handle:focus-visible{outline:3px solid var(--accent);outline-offset:2px;box-shadow:0 0 0 2px #fff}
+@media (hover:hover){.sim-handle:not(.locked):not(.dragging):hover{box-shadow:0 0 0 2px #fff,0 0 0 4px var(--accent)}}
+@media print{.sim-handles{display:none}}
 #sim-root .note{font-size:var(--fs-small);color:var(--ink-2);margin:.5rem 0 0}
 #sim-root .controls{display:flex;flex-wrap:wrap;align-items:flex-end;gap:.5rem 1.5rem;margin:.5rem 0}
 #sim-root label{display:flex;flex-direction:column;flex:1 1 11rem;min-width:0;font-size:var(--fs-ui)}
@@ -2204,7 +2214,10 @@ main.kr-team{max-width:68rem}
 .ahjo-unit-n{display:inline-grid;place-items:center;flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--kr-pink);color:var(--kr-navy);font-size:1.05rem;align-self:center}
 .ahjo-unit-r{font:600 var(--fs-ui)/1.3 var(--ahjo-text);color:var(--ink-2)}
 .ahjo-lcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,14.5rem),1fr));gap:1rem;margin:0;padding:0;list-style:none}
-.ahjo-lcard{display:flex;flex-direction:column;height:100%;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;color:var(--ink)!important;text-decoration:none;transition:border-color .15s,box-shadow .15s}
+.ahjo-lcards>li{display:flex;flex-direction:column}
+.ahjo-lcard-timer{align-self:flex-start;display:inline-flex;align-items:center;min-height:44px;padding:0 .25rem;font:700 var(--fs-ui)/1.3 var(--ahjo-head);color:var(--kr-navy)}
+@media print{.ahjo-lcard-timer{display:none}}
+.ahjo-lcard{display:flex;flex-direction:column;flex:1;border:1.5px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;color:var(--ink)!important;text-decoration:none;transition:border-color .15s,box-shadow .15s}
 .ahjo-lcard:hover{border-color:var(--kr-navy);box-shadow:0 4px 14px rgba(1,33,105,.12)}
 .ahjo-lcard:focus-visible{outline:3px solid var(--kr-navy);outline-offset:2px}
 .ahjo-lcard-art .ahjo-art{border-radius:0}
@@ -2264,6 +2277,10 @@ main.kr-team{max-width:68rem}
 .ahjo-step{padding:.85rem 1rem;border:1.5px solid var(--line);border-radius:12px;background:#fff}
 .ahjo-step h3{display:flex;flex-wrap:wrap;align-items:baseline;gap:.5rem;margin:0 0 .3rem;font-size:1.125rem;font-weight:900}
 .ahjo-step p{margin:0;line-height:1.5}
+.ahjo-step .ahjo-own-decide{margin:.5rem 0 0}
+.ahjo-lteacher{margin-bottom:1.5rem}
+@media (min-width:700px){#arviointi .kr-table tbody th{min-width:10rem}}
+.ahjo-predict{margin:0 0 .9rem;padding:.7rem 1rem;border-left:4px solid var(--kr-pink);background:var(--kr-pink-soft);border-radius:0 12px 12px 0;line-height:1.5}
 .ahjo-step .ahjo-level-n{font:600 var(--fs-small)/1.3 var(--ahjo-text);color:var(--ink-2)}
 .ahjo-step-3{border-style:dashed;background:var(--bg-tint)}
 .ahjo-done .ahjo-done-row{margin:0 0 .4rem}
@@ -2739,12 +2756,12 @@ main.local-course>details.fy9-about{max-width:none;margin:1.2rem 0;padding:.2rem
 .act-theory h4{margin-top:1.4rem}
 .hook{font-family:var(--sans)}
 
-/* The stage bar on a phone and Seuraavaksi (design audit 2026-11-10; docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md
-   step 2; lesson.js part 2). Under 700 px the chips give way to one button, "3/7 Tutki", beside Kuuntele; it opens the
+/* The stage bar on a phone or a tablet, and Seuraavaksi (design audit 2026-11-10; docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md
+   step 2; lesson.js part 2). Under 1024 px (teacher B 740; before 700 px, and the last chips went under Kuuntele up to 1023 px) the chips give way to one button, "3/7 Tutki", beside Kuuntele; it opens the
    whole list under the bar, each stage on its own 44 px row with its tick. The line under the bar is the share of done
    stages. Without JavaScript (no .has-now) the bar is the scrolling list as before. */
 .toc-now{display:none}
-@media (max-width:699.98px){
+@media (max-width:1023.98px){
   nav.toc.has-now{flex-wrap:wrap;overflow-x:visible;row-gap:0;background-image:linear-gradient(var(--accent),var(--accent));background-repeat:no-repeat;background-position:left bottom;background-size:calc(var(--p,0) * 100%) 3px}
   nav.toc.has-now>.toc-now{order:0;display:inline-flex;align-items:center;gap:.5rem;min-height:44px;min-width:0;flex:0 1 auto;padding:0 .9rem 0 .7rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);color:var(--ink);font:700 var(--fs-ui) var(--sans);cursor:pointer}
   .toc-now-n{font-variant-numeric:tabular-nums;color:var(--accent-deep)}
@@ -2813,7 +2830,7 @@ ol.lessons.ch-cards:has(>li.ch-theme-row)>li.ch-card>.ch-box{flex:1;min-width:0}
 .level-done[hidden]{display:none}
 .level-done.is-all::before{content:"\2713\00a0"}
 @media print{.level-done{display:none}}
-@media (min-width:600px) and (max-width:699.98px){nav.toc.has-now>.toc-now{max-width:calc(100% - 11.5rem)}}   /* from 600 px Kuuntele shows its word (about 170 px, not the icon's 5.75rem): a long section name pushed it onto a second row and the 98 px bar covered the heading it had scrolled to (fy10-kondensaattori at 640 px, check_layout 2026-11-12) */
+@media (min-width:600px) and (max-width:1023.98px){nav.toc.has-now>.toc-now{max-width:calc(100% - 11.5rem)}}   /* from 600 px Kuuntele shows its word (about 170 px, not the icon's 5.75rem): a long section name pushed it onto a second row and the 98 px bar covered the heading it had scrolled to (fy10-kondensaattori at 640 px, check_layout 2026-11-12) */
 
 details.theory-box{max-width:calc(var(--measure) + 3rem);margin:1.6rem 0 0;border:1px dashed #cfc6b2;border-radius:var(--card-radius);padding:0 1rem;background:transparent}
 details.theory-box>summary{min-height:48px;gap:.2rem;font:600 var(--fs-ui) var(--sans);color:var(--ink-2)}

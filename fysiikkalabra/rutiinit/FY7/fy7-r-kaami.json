@@ -1,0 +1,228 @@
+{
+ "v": 1,
+ "id": "fy7-r-kaami",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-3"
+ ],
+ "taito": "kaamin-kentta",
+ "siemen": 20261704,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "i": {
+     "yksikko": "A",
+     "sn": 3
+    },
+    "mu": {
+     "yksikko": "T*m/A",
+     "sn": 6,
+     "alue": [
+      "0.00000125664",
+      "0.00000125664"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "labra",
+     "alue": {
+      "N": [
+       "150",
+       "900"
+      ],
+      "l": [
+       "15.0",
+       "60.0"
+      ],
+      "i": [
+       "0.200",
+       "5.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "mu * N * i / l",
+    "yksikko": "mT",
+    "sn": [
+     "N",
+     "l",
+     "i"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 30",
+    "vastaus > 0.1"
+   ],
+   "virheet": [
+    {
+     "id": "kentta-cm",
+     "kaava": "mu * N * i / l * 1000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-3-coil-dims.webp"
+  },
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "l": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "B": {
+     "yksikko": "mT",
+     "sn": 3
+    },
+    "mu": {
+     "yksikko": "T*m/A",
+     "sn": 6,
+     "alue": [
+      "0.00000125664",
+      "0.00000125664"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "labra",
+     "alue": {
+      "N": [
+       "150",
+       "900"
+      ],
+      "l": [
+       "15.0",
+       "60.0"
+      ],
+      "B": [
+       "1.00",
+       "9.99"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "B * l / (mu * N)",
+    "yksikko": "A",
+    "sn": [
+     "N",
+     "l",
+     "B"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 20"
+   ],
+   "virheet": [
+    {
+     "id": "virta-N-puuttuu",
+     "kaava": "B * l / mu / 100000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-3-coil-dims.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kentta",
+   "syote": {
+    "N": "288",
+    "l": "44.1",
+    "i": "1.78",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "1.46"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "N": "192",
+    "l": "58.6",
+    "i": "0.256",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "0.105"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "N": "710",
+    "l": "15.5",
+    "i": "4.99",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "28.7"
+  },
+  {
+   "variantti": "kentta",
+   "syote": {
+    "N": "567",
+    "l": "47.4",
+    "i": "1.56",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "2.34"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "N": "346",
+    "l": "43.1",
+    "B": "2.95",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "2.92"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "N": "782",
+    "l": "16.0",
+    "B": "1.10",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "0.179"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "N": "157",
+    "l": "47.1",
+    "B": "8.22",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "19.6"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "N": "810",
+    "l": "52.9",
+    "B": "8.88",
+    "mu": "0.00000125664"
+   },
+   "vastaus": "4.62"
+  }
+ ]
+}

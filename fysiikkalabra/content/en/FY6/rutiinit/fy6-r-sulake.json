@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "nimi": "Fuse and current of a branch circuit",
+ "variantit": {
+  "virta": {
+   "tilanne": "Behind one fuse there are devices with powers ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ and ${{p3}}\\,\\text{W}$. The mains voltage is $230\\,\\text{V}$.",
+   "kysymys": "What current flows through the fuse?",
+   "ratkaisu": [
+    "**Given and asked.** Given: powers ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ and ${{p3}}\\,\\text{W}$ and $U=230\\,\\text{V}$. Asked: the current of the branch circuit.",
+    "**Principle.** The devices are in parallel, so their currents add in the fuse.",
+    "**Formula.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Conversion.** The powers are already in watts.",
+    "**Substitution.** $I=\\dfrac{ {{p1}}\\,\\text{W}+{{p2}}\\,\\text{W}+{{p3}}\\,\\text{W} }{230\\,\\text{V}}$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The more devices are on, the larger the current through the fuse."
+   ],
+   "kuva_alt": "Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3."
+  },
+  "ylikuorma-ei": {
+   "tilanne": "Behind one fuse there are devices with powers ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ and ${{p3}}\\,\\text{kW}$. The mains voltage is $230\\,\\text{V}$. The fuse is rated $16\\,\\text{A}$.",
+   "kysymys": "Is the branch circuit overloaded, that is, is the current larger than the $16\\,\\text{A}$ of the fuse?",
+   "vaihtoehdot": {
+    "ei": "No: the current is below $16\\,\\text{A}$.",
+    "kylla": "Yes: the current is above $16\\,\\text{A}$."
+   },
+   "kuva_alt": "Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3.",
+   "ratkaisu": [
+    "**Given and asked.** Given: powers ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ and ${{p3}}\\,\\text{kW}$ and $U=230\\,\\text{V}$. Asked: the current of the branch circuit.",
+    "**Principle.** The devices are in parallel, so their currents add in the fuse.",
+    "**Formula.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Conversion.** With the voltage in kilovolts, $U=0.230\\,\\text{kV}$, the powers can stay in kilowatts.",
+    "**Substitution.** The total power of the devices is $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Compare it with the power at which the current is $16\\,\\text{A}$: $P_\\text{max}=UI=0.230\\,\\text{kV}\\cdot16\\,\\text{A}=3.68\\,\\text{kW}$.",
+    "**Answer.** $P<3.68\\,\\text{kW}$, so $I<16\\,\\text{A}$ and the circuit is not overloaded.",
+    "**Check.** An overloaded fuse opens the circuit after a while and protects the wire."
+   ]
+  },
+  "ylikuorma-kylla": {
+   "tilanne": "Behind one fuse there are devices with powers ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ and ${{p3}}\\,\\text{kW}$. The mains voltage is $230\\,\\text{V}$. The fuse is rated $16\\,\\text{A}$.",
+   "kysymys": "Is the branch circuit overloaded, that is, is the current larger than the $16\\,\\text{A}$ of the fuse?",
+   "vaihtoehdot": {
+    "ei": "No: the current is below $16\\,\\text{A}$.",
+    "kylla": "Yes: the current is above $16\\,\\text{A}$."
+   },
+   "kuva_alt": "Circuit diagram: an AC source, a fuse and three devices in parallel with powers P1, P2 and P3.",
+   "ratkaisu": [
+    "**Given and asked.** Given: powers ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ and ${{p3}}\\,\\text{kW}$ and $U=230\\,\\text{V}$. Asked: the current of the branch circuit.",
+    "**Principle.** The devices are in parallel, so their currents add in the fuse.",
+    "**Formula.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Conversion.** With the voltage in kilovolts, $U=0.230\\,\\text{kV}$, the powers can stay in kilowatts.",
+    "**Substitution.** The total power of the devices is $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Compare it with the power at which the current is $16\\,\\text{A}$: $P_\\text{max}=UI=0.230\\,\\text{kV}\\cdot16\\,\\text{A}=3.68\\,\\text{kW}$.",
+    "**Answer.** $P>3.68\\,\\text{kW}$, so $I>16\\,\\text{A}$ and the circuit is overloaded.",
+    "**Check.** An overloaded fuse opens the circuit after a while and protects the wire."
+   ]
+  }
+ },
+ "virheet": {
+  "virta-suurin": "You used only one device. All the currents pass through the fuse.",
+  "ylikuorma-ei": "Add up the current of all the devices and compare it with the rating.",
+  "ylikuorma-kylla": "Calculate $I=P:U$ and compare it with the rating. Do not compare watts with amperes."
+ }
+}

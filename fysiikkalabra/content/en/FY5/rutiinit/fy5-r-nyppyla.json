@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Normal force on a hump and in a dip",
+ "variantit": {
+  "notko": {
+   "tilanne": {
+    "*": "A car of mass ${{m}}\\,\\text{t}$ drives at ${{v}}\\,\\text{m/s}$ over the bottom of a dip. The radius of curvature of the road there is ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "How large is the normal force of the road on the car?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{t}$, $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{m}$. Asked: the normal force $N$",
+    "**Principle.** In the dip the centre of the circle is above the car, so the acceleration points up and $N-mg=m\\dfrac{v^2}{r}$",
+    "**Formula.** $N=m\\left(g+\\dfrac{v^2}{r}\\right)$",
+    "**Conversions.** $1\\,\\text{t}=1000\\,\\text{kg}$, so the force comes out directly in kilonewtons.",
+    "**Substitution.** $\\begin{aligned}&N={{m}}\\cdot10^3\\,\\text{kg}\\cdot\\bigg(9.81\\,\\text{m/s}^2\\\\&\\qquad+\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\,\\text{m} }\\bigg)\\end{aligned}$",
+    "**Answer.** $N={{a}}\\,\\text{kN}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** In a dip the normal force is larger than the weight $mg$"
+   ],
+   "kuva_alt": "A car at the bottom of a dip."
+  },
+  "huippu": {
+   "tilanne": {
+    "*": "A car of mass ${{m}}\\,\\text{t}$ drives at ${{v}}\\,\\text{m/s}$ over the top of a hump. The radius of curvature of the road there is ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "How large is the normal force of the road on the car?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{t}$, $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{m}$. Asked: the normal force $N$",
+    "**Principle.** On the hump the centre of the circle is below the car, so the acceleration points down and $mg-N=m\\dfrac{v^2}{r}$",
+    "**Formula.** $N=m\\left(g-\\dfrac{v^2}{r}\\right)$",
+    "**Conversions.** $1\\,\\text{t}=1000\\,\\text{kg}$, so the force comes out directly in kilonewtons.",
+    "**Substitution.** $\\begin{aligned}&N={{m}}\\cdot10^3\\,\\text{kg}\\cdot\\bigg(9.81\\,\\text{m/s}^2\\\\&\\qquad-\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\,\\text{m} }\\bigg)\\end{aligned}$",
+    "**Answer.** $N={{a}}\\,\\text{kN}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** On a hump the normal force is smaller than the weight $mg$"
+   ],
+   "kuva_alt": "A car on top of a hump."
+  }
+ },
+ "virheet": {
+  "etumerkki": "Check the direction of the acceleration: it points to the centre of the circle, up in a dip and down on a hump.",
+  "vain-paino": "On a curved road the normal force is not equal to the weight. Include the acceleration."
+ }
+}

@@ -1,0 +1,140 @@
+{
+ "v": 1,
+ "id": "fy8-r-punasiirtyma",
+ "kurssi": "FY8",
+ "luvut": [
+  "fy8-16"
+ ],
+ "taito": "punasiirtyma-etaisyys",
+ "siemen": 20261224,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "etaisyys",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy8/rutiini-hubble.png",
+   "muuttujat": {
+    "z": {
+     "yksikko": "1",
+     "sn": 3
+    },
+    "c": {
+     "yksikko": "Mm/s",
+     "sn": 4
+    },
+    "H": {
+     "yksikko": "km/s/Mpc",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "spektri",
+     "alue": {
+      "z": [
+       "0.0100",
+       "0.0500"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ],
+      "H": [
+       "72",
+       "72"
+      ]
+     }
+    },
+    {
+     "id": "kartoitus",
+     "alue": {
+      "z": [
+       "0.0100",
+       "0.0500"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ],
+      "H": [
+       "72",
+       "72"
+      ]
+     }
+    },
+    {
+     "id": "vety",
+     "alue": {
+      "z": [
+       "0.0100",
+       "0.0500"
+      ],
+      "c": [
+       "299.8",
+       "299.8"
+      ],
+      "H": [
+       "72",
+       "72"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "c * z / H",
+    "yksikko": "Mpc",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "et-ei-jaettu",
+     "kaava": "c * 1000 * z"
+    },
+    {
+     "id": "et-valonnopeus",
+     "kaava": "c * 1000 / H"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "z": "0.0150",
+    "c": "299.8",
+    "H": "72"
+   },
+   "vastaus": "62.5"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "z": "0.0100",
+    "c": "299.8",
+    "H": "72"
+   },
+   "vastaus": "41.6"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "z": "0.0500",
+    "c": "299.8",
+    "H": "72"
+   },
+   "vastaus": "208"
+  },
+  {
+   "variantti": "etaisyys",
+   "syote": {
+    "z": "0.0250",
+    "c": "299.8",
+    "H": "72"
+   },
+   "vastaus": "104"
+  }
+ ]
+}

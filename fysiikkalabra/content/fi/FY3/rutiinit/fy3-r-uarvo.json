@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Lämpöteho rakenteen läpi",
+ "variantit": {
+  "teho": {
+   "tilanne": {
+    "seina": "Talon ulkoseinän U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja pinta-ala $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "ikkuna": "Ikkunan U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja pinta-ala $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "ovi": "Ulko-oven U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja pinta-ala $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "katto": "Talon yläpohjan U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja pinta-ala $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona $-{{tu}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "Kuinka suuri lämpöteho siirtyy rakenteen läpi ulos? Anna vastaus watteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytty: lämpöteho $P$. Annettu: $A={{ala}}\\,\\text{m}^2$, sisällä ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona $-{{tu}}\\,{}^\\circ\\text{C}$. U-arvo on: $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$",
+    "**Periaate.** U-arvo kertoo, kuinka suuri lämpöteho siirtyy neliömetriä ja yhden asteen lämpötilaeroa kohti.",
+    "**Kaava.** $P=UA\\Delta T$.",
+    "**Muunnokset.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tu}}\\,{}^\\circ\\text{C})=({{ts}}+{{tu}})\\,\\text{K}$",
+    "**Sijoitus.** $P={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}\\cdot {{ala}}\\,\\text{m}^2\\cdot({{ts}}+{{tu}})\\,\\text{K}$",
+    "**Vastaus.** $P\\approx {{a}}\\,\\text{W}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Mitä suurempi U-arvo, ala ja lämpötilaero, sitä suurempi teho."
+   ]
+  }
+ },
+ "virheet": {
+  "erotus": "Ulkona on pakkasta, joten lämpötilaero on lämpötilojen lukuarvojen summa.",
+  "ilman-alaa": "Pinta-ala puuttuu. U-arvo on teho neliömetriä ja astetta kohti."
+ }
+}
