@@ -44,6 +44,133 @@ Kuva ei muutu, vain vaihtoteksti (viivoissa ei ole suuntaa, joten niiden ei sano
 
 Ensiövirran nuoli I1 on käännetty kohti käämiä (WebP ja `figures.py`). Silloin I1, vuo ja I2 sopivat yhteen. Vaihtoteksti ei muutu.
 
+## 7.4 fy7-8 loss-graph-curve (tehtävä 8-17)
+
+Opettajan päätös: tehtäväkäyrä on nyt 4,0 Ω:n johdolle (kulkee pisteen 200 kV; 2,0 % kautta, 100 kV:lla 8,0 %). Teoriakuva `loss-graph` (6,0 Ω) ei muutu, joten vastausta ei voi enää lukea siitä. Vastaus 6,0 Ω -> **4,0 Ω** (P_h = 4,0 MW, I = 1000 A). Päivitetty: `figures.py`, `answers.py`, `exercises.json` ja `solutions.md` (fi, selko, en), vaihtoteksti ja sen käännökset. Huomaa: saman luvun tehtävän L3-02 vastaus on myös 4,0 Ω (eri tilanne, ei näy kuvassa). Arkki: [FY7-74-76.png](FY7-74-76.png) (7.4 ja uusi 7.6).
+
+**Vaihtoteksti, suomi**
+
+- NYT: Kuvaaja mittakaavassa: siirtojohdossa sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta prosentteina siirtojännitteen funktiona kilovoltteina, kun siirretty teho on 200 MW yksinkertaistetussa kaksijohtimisessa mallissa. Laskeva käyrä alkaa jännitteestä 70 kV ja päättyy jännitteeseen 400 kV, ja se kulkee ruudukon pisteen (200 kV; 3,0 %) kautta. Ruudukon väli on 25 kV ja 1 %.
+- UUSI: Kuvaaja mittakaavassa: siirtojohdossa sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta prosentteina siirtojännitteen funktiona kilovoltteina, kun siirretty teho on 200 MW yksinkertaistetussa kaksijohtimisessa mallissa. Laskeva käyrä alkaa jännitteestä 70 kV ja päättyy jännitteeseen 400 kV, ja se kulkee ruudukon pisteen (200 kV; 2,0 %) kautta. Ruudukon väli on 25 kV ja 1 %.
+
+**Vaihtoteksti, englanti**
+
+- NYT: Graph, to scale: the share of the transmitted power that becomes internal energy in a transmission line, as a percentage, as a function of the transmission voltage in kilovolts, when the transmitted power is 200 MW in the simplified two-wire model. The falling curve starts at 70 kV and ends at 400 kV, and it passes through the grid point (200 kV; 3.0 %). The grid spacing is 25 kV and 1 %.
+- UUSI: Graph, to scale: the share of the transmitted power that becomes internal energy in a transmission line, as a percentage, as a function of the transmission voltage in kilovolts, when the transmitted power is 200 MW in the simplified two-wire model. The falling curve starts at 70 kV and ends at 400 kV, and it passes through the grid point (200 kV; 2.0 %). The grid spacing is 25 kV and 1 %.
+
+**Vaihtoteksti, selkosuomi**
+
+- NYT: Kuvaaja mittakaavassa: siirtojohdossa sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta prosentteina. Osuus on siirtojännitteen funktio, ja jännite on kilovoltteina. Siirretty teho on 200 MW, ja laskuissa käytetään yksinkertaistettua kaksijohtimista mallia. Käyrä laskee: se alkaa jännitteestä 70 kV ja päättyy jännitteeseen 400 kV. Käyrä kulkee ruudukon pisteen (200 kV; 3,0 %) kautta. Ruudukon väli on 25 kV ja 1 %.
+- UUSI: Kuvaaja mittakaavassa: siirtojohdossa sisäenergiaksi muuttuvan tehon osuus siirretystä tehosta prosentteina. Osuus on siirtojännitteen funktio, ja jännite on kilovoltteina. Siirretty teho on 200 MW, ja laskuissa käytetään yksinkertaistettua kaksijohtimista mallia. Käyrä laskee: se alkaa jännitteestä 70 kV ja päättyy jännitteeseen 400 kV. Käyrä kulkee ruudukon pisteen (200 kV; 2,0 %) kautta. Ruudukon väli on 25 kV ja 1 %.
+
+**Tehtävän 8-17 ratkaisu ja vastaus, suomi** (vastauskenttä: NYT 6,0 Ω, UUSI 4,0 Ω)
+
+NYT:
+
+> **Kuvaajan lukeminen:** Käyrä kulkee ruudukon pisteen ($200\,\text{kV}$; $3{,}0\,\%$) kautta: jännitteellä $200\,\text{kV}$ häviöteho on $3{,}0\,\%$ siirrettävästä tehosta.
+>
+> **Kaava:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0{,}030\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0{,}030\,P}{(P/U)^2} = \frac{0{,}030\,U^2}{P} \end{aligned}$$
+>
+> **Muunnokset:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ ja $3{,}0\,\% = 0{,}030$.
+>
+> **Sijoitus:** $P_\text{h} = 0{,}030 \cdot 200 \cdot 10^{6}\,\text{W} = 6{,}0 \cdot 10^{6}\,\text{W}$
+>
+> $R = \dfrac{6{,}0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 6{,}0\,\Omega$
+>
+> **Vastaus:** $6{,}0\,\Omega$, kaksi merkitsevää numeroa kuten kuvaajalta luettu osuus $3{,}0\,\%$.
+>
+> **Järkevyys:** Tarkistus toisella käyrän pisteellä: jos jännite puolitetaan arvoon $100\,\text{kV}$, virta kaksinkertaistuu ja häviöteho nelinkertaistuu, joten osuus on $4 \cdot 3{,}0\,\% = 12\,\%$. Juuri tämän arvon käyrä antaa kohdassa $100\,\text{kV}$. Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle.
+>
+
+UUSI:
+
+> **Kuvaajan lukeminen:** Käyrä kulkee ruudukon pisteen ($200\,\text{kV}$; $2{,}0\,\%$) kautta: jännitteellä $200\,\text{kV}$ häviöteho on $2{,}0\,\%$ siirrettävästä tehosta.
+>
+> **Kaava:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0{,}020\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0{,}020\,P}{(P/U)^2} = \frac{0{,}020\,U^2}{P} \end{aligned}$$
+>
+> **Muunnokset:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ ja $2{,}0\,\% = 0{,}020$.
+>
+> **Sijoitus:** $P_\text{h} = 0{,}020 \cdot 200 \cdot 10^{6}\,\text{W} = 4{,}0 \cdot 10^{6}\,\text{W}$
+>
+> $R = \dfrac{4{,}0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 4{,}0\,\Omega$
+>
+> **Vastaus:** $4{,}0\,\Omega$, kaksi merkitsevää numeroa kuten kuvaajalta luettu osuus $2{,}0\,\%$.
+>
+> **Järkevyys:** Tarkistus toisella käyrän pisteellä: jos jännite puolitetaan arvoon $100\,\text{kV}$, virta kaksinkertaistuu ja häviöteho nelinkertaistuu, joten osuus on $4 \cdot 2{,}0\,\% = 8{,}0\,\%$. Juuri tämän arvon käyrä antaa kohdassa $100\,\text{kV}$. Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle.
+>
+
+**Tehtävän 8-17 ratkaisu ja vastaus, selkosuomi** (vastauskenttä: NYT 6,0 Ω, UUSI 4,0 Ω)
+
+NYT:
+
+> **Kuvaajan lukeminen:** Käyrä kulkee ruudukon pisteen ($200\,\text{kV}$; $3{,}0\,\%$) kautta. Jännitteellä $200\,\text{kV}$ sisäenergiaksi muuttuu $3{,}0\,\%$ siirrettävästä tehosta.
+>
+> **Kaava:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0{,}030\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0{,}030\,P}{(P/U)^2} = \frac{0{,}030\,U^2}{P} \end{aligned}$$
+>
+> **Muunnokset:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ ja $3{,}0\,\% = 0{,}030$.
+>
+> **Sijoitus:** $P_\text{h} = 0{,}030 \cdot 200 \cdot 10^{6}\,\text{W} = 6{,}0 \cdot 10^{6}\,\text{W}$
+>
+> $R = \dfrac{6{,}0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 6{,}0\,\Omega$
+>
+> **Vastaus:** $6{,}0\,\Omega$. Vastauksessa on kaksi merkitsevää numeroa, koska luettu osuus $3{,}0\,\%$ on annettu kahdella.
+>
+> **Järkevyys:** Tarkista toisella pisteellä. Jos jännite puolittuu arvoon $100\,\text{kV}$, virta kaksinkertaistuu ja häviöteho nelinkertaistuu. Silloin osuus on $4 \cdot 3{,}0\,\% = 12\,\%$. Käyrä antaa juuri tämän arvon kohdassa $100\,\text{kV}$. Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle.
+>
+
+UUSI:
+
+> **Kuvaajan lukeminen:** Käyrä kulkee ruudukon pisteen ($200\,\text{kV}$; $2{,}0\,\%$) kautta. Jännitteellä $200\,\text{kV}$ sisäenergiaksi muuttuu $2{,}0\,\%$ siirrettävästä tehosta.
+>
+> **Kaava:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0{,}020\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0{,}020\,P}{(P/U)^2} = \frac{0{,}020\,U^2}{P} \end{aligned}$$
+>
+> **Muunnokset:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ ja $2{,}0\,\% = 0{,}020$.
+>
+> **Sijoitus:** $P_\text{h} = 0{,}020 \cdot 200 \cdot 10^{6}\,\text{W} = 4{,}0 \cdot 10^{6}\,\text{W}$
+>
+> $R = \dfrac{4{,}0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 4{,}0\,\Omega$
+>
+> **Vastaus:** $4{,}0\,\Omega$. Vastauksessa on kaksi merkitsevää numeroa, koska luettu osuus $2{,}0\,\%$ on annettu kahdella.
+>
+> **Järkevyys:** Tarkista toisella pisteellä. Jos jännite puolittuu arvoon $100\,\text{kV}$, virta kaksinkertaistuu ja häviöteho nelinkertaistuu. Silloin osuus on $4 \cdot 2{,}0\,\% = 8{,}0\,\%$. Käyrä antaa juuri tämän arvon kohdassa $100\,\text{kV}$. Muutaman ohmin resistanssi sopii satojen kilometrien voimajohdolle.
+>
+
+**Tehtävän 8-17 ratkaisu ja vastaus, englanti** (vastauskenttä: NYT 6,0 Ω, UUSI 4,0 Ω)
+
+NYT:
+
+> **Reading the graph:** The curve passes through the grid point ($200\,\text{kV}$; $3.0\,\%$): at the voltage $200\,\text{kV}$ the power loss is $3.0\,\%$ of the transmitted power.
+>
+> **Formula:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0.030\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0.030\,P}{(P/U)^2} = \frac{0.030\,U^2}{P} \end{aligned}$$
+>
+> **Conversions:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ and $3.0\,\% = 0.030$.
+>
+> **Substitution:** $P_\text{h} = 0.030 \cdot 200 \cdot 10^{6}\,\text{W} = 6.0 \cdot 10^{6}\,\text{W}$
+>
+> $R = \dfrac{6.0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 6.0\,\Omega$
+>
+> **Answer:** $6.0\,\Omega$, two significant figures like the share $3.0\,\%$ read from the graph.
+>
+> **Reasonableness:** A check with another point of the curve: if the voltage is halved to $100\,\text{kV}$, the current doubles and the power loss becomes four times as large, so the share is $4 \cdot 3.0\,\% = 12\,\%$. This is exactly the value the curve gives at $100\,\text{kV}$. A resistance of a few ohms suits a power line hundreds of kilometres long.
+>
+
+UUSI:
+
+> **Reading the graph:** The curve passes through the grid point ($200\,\text{kV}$; $2.0\,\%$): at the voltage $200\,\text{kV}$ the power loss is $2.0\,\%$ of the transmitted power.
+>
+> **Formula:** $$\begin{aligned} P &= U I \\ I &= \frac{P}{U} \\ P_\text{h} &= R I^2 \\ P_\text{h} &= 0.020\,P \\ R &= \frac{P_\text{h}}{I^2} \\ &= \frac{0.020\,P}{(P/U)^2} = \frac{0.020\,U^2}{P} \end{aligned}$$
+>
+> **Conversions:** $200\,\text{MW} = 200 \cdot 10^{6}\,\text{W}$, $200\,\text{kV} = 200 \cdot 10^{3}\,\text{V}$ and $2.0\,\% = 0.020$.
+>
+> **Substitution:** $P_\text{h} = 0.020 \cdot 200 \cdot 10^{6}\,\text{W} = 4.0 \cdot 10^{6}\,\text{W}$
+>
+> $R = \dfrac{4.0 \cdot 10^{6}\,\text{W}}{(1000\,\text{A})^2} = 4.0\,\Omega$
+>
+> **Answer:** $4.0\,\Omega$, two significant figures like the share $2.0\,\%$ read from the graph.
+>
+> **Reasonableness:** A check with another point of the curve: if the voltage is halved to $100\,\text{kV}$, the current doubles and the power loss becomes four times as large, so the share is $4 \cdot 2.0\,\% = 8.0\,\%$. This is exactly the value the curve gives at $100\,\text{kV}$. A resistance of a few ohms suits a power line hundreds of kilometres long.
+>
+
 ## 7.5 fy7-10 kynä vesilasissa
 
 Valokuvaa (Commons, CC BY-SA) ei muokattu; vaihtoteksti ja kuvateksti vastaavat nyt kuvaa. Luvun avauskysymyksen sanamuotoa ("katkeaa juuri vedenpinnan kohdalla") ei muutettu. Jos opettaja haluaa kuvan, jossa katkos on vedenpinnassa, se vaatii uuden valokuvan.
@@ -172,10 +299,6 @@ Kuvat eivät muutu. Viivoja on 6, 4 ja 1 käämin keskilinjan kummallakin puolel
 ## Viimeistelyhaarasta otettu pohja
 
 `origin/claude/fy7-viimeistely` muutti kahta korjattavaa tiedostoa, joten pohjana on sen versio: `fy7-1/figures.py` (yksi sanamuoto sum-grid-vaihtotekstissä) ja `fy7-13/figures.py` (uusi hero). Jälkimmäisen mukana tulivat `fy7-13-hero.webp` ja näiden kahden tekstin käännökset. Luvun muita viimeistelyn muutoksia (esim. sim-tiedostot) ei tuotu.
-
-## Opettajan päätettävä, ei muutettu
-
-- **7.4** (fy7-8, `loss-graph-curve` ja `loss-graph`): tehtävän 8-17 vastaus R = 6,0 Ω lukee saman sivun teoriakuvassa. Ehdotus: tehtäväkäyrään 4,0 Ω, jolloin vastaus ja ratkaisu muuttuvat.
 
 ## Huomattu, ei tehty
 

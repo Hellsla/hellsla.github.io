@@ -298,7 +298,7 @@
       "level": 2,
       "text": "A model of a transmission line: a power plant sends the power $200\\,\\text{MW}$ along the line. The graph shows the share of the transmitted power that becomes internal energy as a function of the transmission voltage. Use the simplified two-wire model. Determine the total resistance $R$ of the conductors. Read the value of the share you need from the curve of the graph.",
       "figure": "fy7-8/loss-graph-curve",
-      "answer": 6.0,
+      "answer": 4.0,
       "unit": "Ω",
       "tolerance": 0.05
     },
