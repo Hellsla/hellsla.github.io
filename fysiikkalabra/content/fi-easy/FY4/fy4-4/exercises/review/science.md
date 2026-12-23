@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 6ca28658dc82f0ee
+CONTENT-HASH: aca89470ffe02a4c
+
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY4/fy4-4/exercises/solutions.md:254 and :261 ($(F, a)$ and $(1/m, a)$ graph tasks) — Kaava now says "Kitkaa ei oteta huomioon", while the Periaate says "Kitka on pieni"; "kitka on niin pieni, että se jätetään huomiotta" in one of them would state the same assumption in the same words.
-- content/fi-easy/FY4/fy4-4/exercises/solutions.md:245-247 (hissi multiple choice) — the new paragraph opens "Väite nollasta kokonaisvoimasta …" without the context of the options above; acceptable, but the break would read more naturally before "Väite, jonka mukaan nopeuden suunta …".
-- content/fi-easy/FY4/fy4-4/exercises/solutions.md:210 — $a = |v - v_0|/\Delta t$ with "ylöspäin" stays outside the signed $\Sigma F = ma$ chain; correct, but $a = \Delta v/\Delta t$ with the chosen positive direction would match the other Kaava steps.
+- exercises.json:346 (fy4-4-L2-10, reason $F = mg$) — "about 26 times": 3.92·10^6 : 1.48·10^5 = 26.5 — "over 25" or "about 27" is more exact.
+- solutions.md:203–205 and :216 ($(F, a)$ and $(1/m, a)$ tasks) — Kaava says "Kitkaa ei oteta huomioon", Periaate "Kitka on pieni" — state the assumption once in the same words.
+- solutions.md:178 (hissi) — the paragraph opens "Väite nollasta kokonaisvoimasta …" without the context of the options (wording).
+- solutions.md:103 — $a = |v - v_0|/\Delta t$ with "ylöspäin" stays outside the signed $\Sigma F = ma$ chain; correct, but $a = \Delta v/\Delta t$ would match the other steps.
 
 ## Checked
-- Delta only: fourteen Kaava rewrites and one paragraph split; no number, answer, tolerance, task or id changed.
-- Every rewritten Kaava step now opens from $\Sigma F = ma$, states the positive direction, writes $\Sigma F$ from the forces and $G = mg$, then solves symbolically; Sijoitus uses the last form.
-- Signs checked: $F - F_\mu$, $T - mg = 0$, $mg - T = ma$ (down positive), $T - mg = ma$, $N - mg = ma$, $-F_\mu = m(v - v_0)/\Delta t$ giving $\Delta t = m(v_0 - v)/F_\mu$: all right.
-- Loaded-truck task: $\Sigma F = 12\,500\,\text{N}$, $\Delta t_2 = 20\,\text{s}$ recomputed.
-- Lift phases: $v_{\max} = 3{,}0\,\text{m/s}$, $a_3 = -0{,}75\,\text{m/s}^2$, $N = 634{,}2\,\text{N}$ recomputed.
-- $(F, a)$ line with friction: $a_1 = k(F_1 - F_\mu)$ gives $F_\mu = F_1 - a_1/k = 1{,}18\,\text{N}$, $m = 2{,}01\,\text{kg}$ recomputed; the added intermediate equation is right.
-- Graph $(F, a)$ through the origin: $k = 2{,}01\,\text{kg}^{-1}$, $m = 0{,}4975\,\text{kg}$; $(1/m, a)$: $F = 1{,}2\,\text{N}$ recomputed.
-- L2-09 with fy4-4/kuvaaja-ab: $m = 3{,}0/6{,}0 = 0{,}50\,\text{kg}$, $a = 4{,}8\,\text{m/s}^2$; figure points on grid crossings, masses not shown.
-- Notation as in the brief ($\Sigma F = ma$, $T$, $G$, $N$, $F_\mu$).
-- Captures opened: none (judged from the text and the packet).
+- Delta: only the Principle of fy4-4-L2-10 changed. The rest was not reviewed again. The earlier Polish item on this Principle is resolved.
+- Recomputed: 4.0·10^5 kg · 22.2 m/s / 60 s = 1.48·10^5 N, 1.5 < 3 → 10^5 N = key and answers.py; 50…70 s gives 1.27…1.78·10^5 N, still 10^5.
+- Wrong options under the rule: 148 N → 10^2, 1.48·10^4 N → 10^4, 5.33·10^5 N (5.3 > 3) → 10^6; exactly one is correct.
+- The over-3 rule in the Principle agrees with "the factor 1.5 is below 3" in the closer calculation and in the correct option's feedback.
+- answers.py runs. The hash was the same at the start and the end.

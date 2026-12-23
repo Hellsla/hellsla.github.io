@@ -1,8 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 84dec66598eb69d3
-Mode: delta (round 2)
+CONTENT-HASH: a8d427d0e0cb27bf
+SCOPE: delta added-exercise from 84dec66598eb69d3 base 267855b7335a
 
 ## Blocking
+- none
 
 ## Polish
 - content/fi-easy/FY4/fy4-9/exercises/solutions.md:185 (L3-04 Kaava) — "pysähtymisaika on $\Delta t_\text{e} = 25\,\text{ms}$" puts a number into the symbolic step. Naming the symbol is enough; the value belongs in Annettu or Muunnokset.
@@ -10,11 +11,6 @@ Mode: delta (round 2)
 - solutions.md:174, 185 — still open: $\Sigma F$ here is the sum of the interior forces, not the net force.
 
 ## Checked
-- Hash 84dec66598eb69d3 at the start and the end.
-- The round 1 Blocking item is fixed. L3-04 Kaava now gives the stopping time on the rigid obstacle its own symbol: $\Delta t_\text{e}$, with $I = F_\text{ka}\,\Delta t_\text{e}$ and $F_\text{ka} = I/\Delta t_\text{e}$.
-- Sijoitus c uses $\Delta t_\text{e} = 0{,}025\,\text{s}$. $\Delta t = 10\,\text{ms}$ stays the strip width in $I = \Delta t \cdot \Sigma F$ and in Muunnokset. The last symbolic form now matches what is substituted.
-- L3-04 numbers recomputed: $981 / 70 = 14{,}01\,\text{m/s} = 50{,}45\,\text{km/h}$, $981 / 0{,}025 = 39\,240\,\text{N}$, and $981 / 0{,}100 = 9{,}81\,\text{kN}$. All unchanged.
-- The other Kaava lines start from $I = \Delta p$, $I = F\,\Delta t$ and $p = mv$, as in round 1. The signs are unchanged.
-- The packet's "$\dfrac{F\,\Delta t}{\Delta v} m$" in L2-09 c is a line-join artifact of the packet. The file (lines 244, 252) reads $m = \dfrac{F\,\Delta t}{\Delta v}$.
-- The L2-09 and L1-06 hunks only split paragraphs, word for word the same.
-- Captures opened: none. I judged from the diff, the file on disk and the packet.
+- Scope: only the changed definition of the order of magnitude in fy4-9-L2-10 was reviewed (a power of ten; a factor over 3 takes the next larger one). The rest of the set was not reviewed again; older Polish items are carried over.
+- L2-10: F = 70·√(2·9.81·1.0)/0.05 = 6.2·10^3 N, factor 6.2 > 3 → 10^4 N, as keyed. Wrong options: 62 → 10^2, 620 → 10^3, 6.2·10^4 → 10^5. Extremes 4.6…8.5·10^3 N stay 10^4.
+- The task's choices, feedback and its solution were read against the rule: no contradiction in any value or in the keyed answer.

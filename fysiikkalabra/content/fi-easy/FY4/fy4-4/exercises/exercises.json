@@ -299,7 +299,7 @@
     {
       "id": "fy4-4-L2-10",
       "level": 2,
-      "text": "Sähköjuna kiihtyy asemalta levosta nopeuteen $80\\,\\text{km/h}$. Siihen menee noin $60\\,\\text{s}$, ja kiihtyvyys on tasainen ja vaakasuora. Junan massa matkustajineen on noin $400\\,\\text{t}$. Arvioi ensin päässä, minkä suuruusluokan kokonaisvoima junaan vaikuttaa. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Sähköjuna kiihtyy asemalta levosta nopeuteen $80\\,\\text{km/h}$. Siihen menee noin $60\\,\\text{s}$, ja kiihtyvyys on tasainen ja vaakasuora. Junan massa matkustajineen on noin $400\\,\\text{t}$. Arvioi ensin päässä, minkä suuruusluokan kokonaisvoima junaan vaikuttaa. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
