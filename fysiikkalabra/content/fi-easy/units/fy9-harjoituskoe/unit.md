@@ -308,8 +308,8 @@ Harjoituskoe on samanlainen kuin fysiikan ylioppilaskoe. Aikaa on kuusi tuntia. 
 | Osa | Mihin vastaat | Pisteet |
 |---|---|---|
 | Osa I | pakollinen, $10$ lyhyttä kohtaa | $20\,\text{p}$ |
-| Osa II | $4$ tehtävää kahdeksasta | $4 \cdot 15$ p |
-| Osa III | $2$ aineistotehtävää kolmesta | $2 \cdot 20$ p |
+| Osa II | $4$ tehtävää kahdeksasta | $4 \cdot 15\,\text{p}$ |
+| Osa III | $2$ aineistotehtävää kolmesta | $2 \cdot 20\,\text{p}$ |
 
 Oikeassa kokeessa Osassa II on seitsemän tehtävää, ja niistä valitaan neljä. Tässä harjoituskokeessa tehtäviä on kahdeksan, jotta valinnanvaraa on enemmän.
 
