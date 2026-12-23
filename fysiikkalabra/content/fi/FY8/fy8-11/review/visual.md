@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b944a3a8d6af1ada
+CONTENT-HASH: cf4dd39c54706019
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] lesson.md worked example, Järkevyys — "tuotteiden $1174$ MeV + $783$ MeV miinus uraanin $1784$ MeV" is spoken-style — "kun tuotteiden sidosenergioiden summasta ($1174\,\text{MeV} + 783\,\text{MeV}$) vähennetään uraanin $1784\,\text{MeV}$, saadaan noin $173\,\text{MeV}$".
+- [Minor] figure "reaktori" — the condenser box has no label, though the alt text names "lauhdutin" — add "lauhdutin" beside it.
 
 ## Checked
-- Delta only, own captures from preview/fy8-11.html at 360 and 1280 px.
-- The new Järkevyys sentence in the worked example (step 7/7).
-- Both redrawn approved pictures, the fission figure and the mass balance: nothing clipped, labels readable, values match the text.
-- Pohjatiedot block. No katex-error, no horizontal overflow, no page errors.
+- Delta: redrawn figure "reaktori" with the lowered "merivesi" label, own captures at 360 and 1280 px (f-0): no overlap with the seawater arrows, loops and labels readable, matches the alt text.
+- Also captured the fission and mass-balance figures (f-1, f-2) as the neighbouring pictures: intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5
