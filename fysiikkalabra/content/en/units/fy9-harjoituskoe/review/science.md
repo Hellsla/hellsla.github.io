@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a366ee56ba19ade4
+CONTENT-HASH: 0a6695b1e2979d83
 
-Delta review of the changed text under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältöä ei arvioitu uudelleen.
+
 ## Blocking
-None.
+- Ei estäviä.
+
 ## Polish
-None.
+- Ei huomautettavaa.
+
 ## Checked
-- Time plan 25 + 60 + 4·35 + 2·55 + 25 = 360 min in the unit.md bullets, the plan figure (aria-label, labels 25/60/140/110/25) and teacher.md; same numbers as fi. Figure geometry at 560 px per 360 min: edges 39, 152.5, 370 px; Part II dividers 206.5, 261, 315.5 px. Part I 60/10 = 6 min per item.
-- teacher.md 75-minute lessons: 25 + 8·6 = 73 min and 55 + 2·6 = 67 min, both at most 75 min.
-- New Rakenne sentence (real exam Part II has seven problems, choose four; this one has eight) has the same meaning as fi and agrees with the table.
-- The translation carries the same numbers and meaning as fi.
-- Plan figure aria-label (unit.md line 335) rechecked: 25, 60, 140 (4 x 35), 110 (2 x 55), 25 min; 25+60+140+110+25 = 360 min = 6 h, matching the bullets.
+- s5 e: ei muutettu. ”Shallower” ja ”nearer the surface” ovat fysiikaltaan oikein (näennäinen syvyys kohtisuoraan 2,40 m / 1,33 = 1,80 m) ja vastaavat korjattua fi-tekstiä.
+- s9 a: ohje pyytää nyt sen, mitä kriteerit pisteyttävät (jatko 6,0 km:iin, vakioiden merkitys; 6 p). Oma sovite T = 17,11 °C/km · z + 6,67 °C, josta T(6,0 km) = 109,4 °C; mallivastaus selittää molemmat vakiot, ja kuvaajassa on katkoviivajatko.
+- unit.md ja teacher.md: templates/koetila.js laskee pisteet yhteen ja tallentaa vain selaimen muistiin, kuten uudet lauseet sanovat (luettu koodista, ei ajettu). Vanhoja väitteitä ei jäänyt jaksoon.

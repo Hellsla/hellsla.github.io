@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd5cfbeeca7fc22
-Delta review of the changed text under B 312; the rest not re-judged.
+CONTENT-HASH: d67a599230051bd6
+
+Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
 ## Checked
-- Time plan 25 + 60 + 4·35 + 2·55 + 25 = 360 min; the same numbers are in the unit.md plan bullets, the plan figure's aria-label, figures.json (key and translation) and teacher.md. A grep finds no "15 min" or "160 min" left in the unit.
-- Figure geometry at 560 px per 360 min: Part I 60 min = 93.5 px, Part II 140 min = 218 px, and the dividers are at 35 min intervals. The figure is to scale.
-- teacher.md 75-minute sessions: 25 + 8·6 = 73 min and 55 + 2·6 = 67 min, both at most 75 min. Part I has 10 items at 6 min each. The closing advice ("kuusi minuuttia kuhunkin") agrees.
-- The new Rakenne sentence (the real exam has seven Part II problems and the student picks four; this one has eight) agrees with the table and with the Finnish unit.
-- All numbers agree with the Finnish unit.
+- s5 e: valaisin näyttää olevan todellisen paikkansa yläpuolella. Oma lasku: näennäinen syvyys on kohtisuoraan katsottuna 2,40 m / 1,33 = 1,80 m ja vinosti katsottuna vielä pienempi. Uusi Kysytty-rivi ja pisteytys sopivat kysymykseen ja mallivastaukseen; vanhaa sanaa ”matalammalla” ei jäänyt tähän tehtävään.
+- s9 a: ohje pyytää nyt sen, mitä kriteerit pisteyttävät (jatko 6,0 km:iin, vakioiden merkitys; 6 p). Oma sovite T = 17,11 °C/km · z + 6,67 °C, josta T(6,0 km) = 109,4 °C; mallivastaus selittää molemmat vakiot, ja kuvaajassa on katkoviivajatko.
+- unit.md ja teacher.md: templates/koetila.js laskee pisteet yhteen ja tallentaa vain selaimen muistiin, kuten uudet lauseet sanovat (luettu koodista, ei ajettu). Vanhoja väitteitä ei jäänyt jaksoon.

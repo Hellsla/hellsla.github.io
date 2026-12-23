@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: de045e32f94a55db
+CONTENT-HASH: cc41689e85c8ad4c
 
-Round 2 delta review, hints only. Ladder checked across all long tasks: hint 1 a guiding question, hint 2 the relation, hint 3 an intermediate step or a reasoning prompt.
+## Blocking
+Ei ole.
 
-Blocking: none.
+## Polish
+Ei ole.
 
-Polish: none required.
-
-Checked:
-1. s2 c h3: terminal voltage now given as emf plus R_s I; no final value stated, work remains.
-2. s3 a/b/c h3 and s6 a h2, s7 b h2: shortened to questions; the evaluation and design parts guide the reasoning without dictating the conclusion; the rubric points are not free.
-3. s5 b h3: area conversion generalised to 1 mm^2; the answer is not given.
-4. fi-easy s3 b h1, c h1: shorter sentences, short-circuit and slope explained.
-5. All three languages say the same physics.
+## Checked
+Delta fe83f213..fd6c6703, Tarkistus 2. E = 4,30 V + 0,60 Ω · 0,50 A = 4,60 V, R_s = 0,60 Ω. Hyväksytty väli on 4,51–4,69 V ja Lähellä 4,37–4,83 V. Virhearvot 4,30, 4,15 ja 0,60 ovat sen ulkopuolella, joten niiden oma palaute näkyy (vanha 4,40 jäi Lähellä-alueelle). Palautteet nimeävät oikean virheen, ja tehtävä, vihje ja ratkaisu käyttävät samoja lukuja. Vanhoja lukuja ei jäänyt. Kolme kieltä vastaavat toisiaan, ja fi-easy on selkeä.

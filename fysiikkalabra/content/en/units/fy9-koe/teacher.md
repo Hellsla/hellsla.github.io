@@ -12,7 +12,7 @@
 ## Using the review test
 - The test is diagnostic, not graded. Ask the students to note in their notebook or their own notes the chapter of every question they got wrong; the feedback names it.
 - At the start of the next lesson collect, by a show of hands or on an anonymous slip, which modules caused the most difficulty, and give them weight in the review lessons of the course.
-- The page does not store answers anywhere; only the students themselves see their results.
+- The page does not send the answers anywhere. It saves them only in the student's own browser, so on a shared computer the next user may see them.
 
 ## Pair work
 - In the Investigate stage one partner marks answer A and the other B, then they swap and compare. Disagreements are settled by the wording of the marking scheme.

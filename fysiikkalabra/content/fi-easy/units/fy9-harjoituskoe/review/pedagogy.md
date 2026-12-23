@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd5cfbeeca7fc22
-
-Delta review of the changed text under B 312; the rest not re-judged.
+CONTENT-HASH: d67a599230051bd6
 
 ## Blocking
-None.
+Ei ole.
 
 ## Polish
-- Uusi lause on taulukon jälkeen; se voisi olla heti taulukon edessä, jolloin "kahdeksasta" ei ehdi hämmentää.
+- Koetilan Osan I laskussa Lähellä antaa 1 p ja väärä tulos 0 p, mutta itsearviointiohje antaa 1 p oikeasta menetelmästä. Uusi lause voisi mainita, että Osan I laskut kannattaa tarkistaa itse.
+- unit.md: virkkeen "Muuten laske pisteet itse" voi lukea viittaavan merkitsemiseen. Selvempi: "Jos et käytä koetilaa, laske pisteet itse."
 
 ## Checked
-- Luvut täsmäävät fi:n kanssa: 25+60+4·35+2·55+25 = 360 min kuvassa (25, 60, 140, 35, 110, 55, 25), aria-labelissa, figures.json:ssa ja teacher.md:ssä; Osan I kohtaa kohti kuusi minuuttia.
-- grep: "15 min" ja "160 min" eivät esiinny unit.md:ssä eivätkä figures.json:ssa.
-- Uusi Rakenne-lause (oikeassa kokeessa seitsemän tehtävää, tässä kahdeksan) on lyhyt ja selkeä, sama merkitys kuin fi:ssä.
-- teacher.md:n 75 min:n jako: 25 + 48 = 73 min ja 55 + 12 = 67 min; toimii opettajalle.
-- Easy-suomi: lyhyet lauseet, aria-label suomeksi ja täydellinen.
+Delta fe83f213..fd6c6703. s9 a: tehtävänanto pyytää nyt jatkon 6,0 km:iin ja vakioiden merkityksen, jotka pisteytys jo vaati; kohdat summautuvat 6 p ja mallivastaus sisältää molemmat. s5 e: tehtävä, pisteytys ja ratkaisu sanovat saman. Koetilan väitteet tarkistettu (templates/koetila.js, selfassess.js, scripts/koetila.py): vastaukset ja omat pisteet tallentuvat vain selaimen localStorageen, ja sivu laskee summan valintasääntöjen mukaan.

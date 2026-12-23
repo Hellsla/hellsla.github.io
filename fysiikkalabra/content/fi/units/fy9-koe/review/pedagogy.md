@@ -1,18 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 9942312e469a9a1d
-
-(one line: delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged)
+CONTENT-HASH: 313f6fd37055c98e
 
 ## Blocking
-None.
+Ei ole.
 
 ## Polish
-- s2 d and s4 c: the merged criterion holds several observations for 2 points. Split of points inside it (for example 1 for the observation, 1 for the cause) is not stated; a student can still self-assess, but a short note would help.
-- s3 c reasonableness: the model comparison (open mug, about ten minutes) is given as one example only; the "any justified comparison" wording keeps it fair and not circular.
-
+- Muutoksen ulkopuolella: teacher.md sanoo yhä, ettei sivu tallenna vastauksia mihinkään, vaikka sivun skriptit tallentavat vastauksia opiskelijan omaan selaimeen (vertaa harjoituskokeen korjattu lause).
 
 ## Checked
-- s2 d (3 p): the intercept observation and its cause are one 2-point criterion, followed by the conclusion criterion. Gradable, no circularity: the observation is read from the graph and the cause explained.
-- s3 c (4 p): the new reasonableness criterion asks for a justified comparison, not a fixed number, so it is fair and checkable by the student. The earlier criteria are unchanged.
-- s4 c (3 p): the uncertainty is folded into the error-source criterion; measures stay a separate criterion. Clear and gradable.
-- Points sum to 15 per task as stated by the caller (not re-counted).
+Delta fe83f213..fd6c6703, kertaustestin kysymys 19. arcsin(sin 48,0°/1,33) = 33,97°. Hyväksytty väli noin 33,3–34,7° ja Lähellä 32,3–35,7°. Virhearvot 36,09° (kulma jaettu) ja 81,26° (kerrottu) ovat sen ulkopuolella, joten oma palaute näkyy. Tehtävä, vihje, ratkaisu ja palautteet ovat yhtäpitäviä, vanhoja lukuja ei jäänyt, ja kolme kieltä vastaavat toisiaan.

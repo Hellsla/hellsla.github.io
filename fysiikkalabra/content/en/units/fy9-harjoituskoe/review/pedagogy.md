@@ -1,14 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: a366ee56ba19ade4
-Delta review of the changed text under B 312; the rest not re-judged.
+CONTENT-HASH: 0a6695b1e2979d83
 
 ## Blocking
-None. The `plan` figure's aria-label is now English with 25/60/140/110/35 min figures; no "15 min" or "160 min" remains in unit.md or figures.json.
+Ei ole.
 
 ## Polish
-None.
+- Koetilan Osan I laskussa Lähellä antaa 1 p ja väärä tulos 0 p, mutta itsearviointiohje antaa 1 p oikeasta menetelmästä. Uusi lause voisi mainita, että Osan I laskut kannattaa tarkistaa itse.
 
 ## Checked
-- grep for old numbers in unit.md and figures.json
-- the plan aria-label
-- the rest of the diff (unit.md, teacher.md, figures.json)
+Delta fe83f213..fd6c6703. s9 a: tehtävänanto pyytää nyt jatkon 6,0 km:iin ja vakioiden merkityksen, jotka pisteytys jo vaati; kohdat summautuvat 6 p ja mallivastaus sisältää molemmat. s5 e: tehtävä, pisteytys ja ratkaisu sanovat saman. Koetilan väitteet tarkistettu (templates/koetila.js, selfassess.js, scripts/koetila.py): vastaukset ja omat pisteet tallentuvat vain selaimen localStorageen, ja sivu laskee summan valintasääntöjen mukaan.

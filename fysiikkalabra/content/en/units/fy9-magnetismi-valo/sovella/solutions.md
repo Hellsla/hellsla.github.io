@@ -1153,7 +1153,7 @@ $$
 **Reasonableness:** The time $2.0\,\text{ms}$ is a tenth of the period ($20\,\text{ms}$), so the angle is $36^\circ$ and the voltage is the fraction $\sin 36^\circ = 0.59$ of the peak value. The voltage is smaller than the peak value ($191\,\text{V} < 325\,\text{V}$) and still rising, because the angle $36^\circ$ is smaller than $90^\circ$.
 
 ### Yleisiä virheitä
-- In part a the peak-to-peak value is taken as the peak value, so the effective value is twice too large ($24.0\,\text{V}$).
+- In part a the peak-to-peak value is taken as the peak value, so the effective value is too large by a factor of two ($24.0\,\text{V}$).
 - In part b the average power is calculated with the peak value, or the largest power with the effective value; the average power belongs to the square of the effective value.
 - In part c the mean is said to be zero, but it is concluded from this that the resistor is not heated; the power depends on the square of the voltage.
 - In part d the calculator is in degrees when the angle is given in radians, or the other way round; this gives $$

@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: a366ee56ba19ade4
-Delta review of the changed text and figure under B 312; the rest not re-judged.
+CONTENT-HASH: 0a6695b1e2979d83
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] none.
+None.
 
 ## Checked
-- shots/fy9-harjoituskoe-stage-sovella-390-2.png and -1280-2.png: plan figure, bullets, Structure area (contact-1 for the rest).
-- Bar is proportional (25+60+140+110+25 = 360 min); dividers and brackets correct; labels legible at 390 px, nothing clipped; bullets match the figure.
-- Plan figure aria-label (unit.md and figures.json) now reads 25/60/140/35 min, matching the figure; grep finds no '15 min' or '160 min' left. Captures predate this aria-only fix, valid for the visual judgement.
-- Rakenne sentence on seven vs eight Part II problems: natural English; minutes carry LaTeX units.
-- Diff of unit.md, figures.json, teacher.md read.
+- Delta fe83f213..fd6c6703 katselmoitu lähdetekstistä; sivua ei renderöity eikä kuvakaappauksia avattu. JSON jäsentyy.
+- en: s9 a:n laajennettu tehtävänanto vastaa pisteytyskriteerejä (katkoviiva 6,0 km:iin, vakioiden merkitys); unit.md:n koetilalause ja teacher.md:n tallennuslause luettu koetila.js:ää vasten.
+- Valaisintehtävän muuttuneet kohdat (fi ja fi-easy) luettu; en:n "shallower" on yksiselitteinen ja yhtäpitävä.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: de045e32f94a55db
+CONTENT-HASH: cc41689e85c8ad4c
 
 ## Blocking
 None.
@@ -8,4 +8,9 @@ None.
 None.
 
 ## Checked
-Built fy9-tasavirta; opened all 90 hints on the Tehtävät cards at 360, 390 and 1280 px (script: no horizontal overflow, no hint element or formula beyond the viewport or its box). Screenshots of a Tehtävät card at 360 and 1280 px viewed (fi 360, en 1280): closed/open hint rows, boxes and formulas (R = ρ l/A, I = P/U, units) intact and readable. s4 a hint 3 is now short and fits without clipping. Language of the changed hints reads naturally.
+- Delta fe83f213..fd6c6703 katselmoitu lähdetekstistä; sivua ei renderöity eikä kuvakaappauksia avattu. JSON jäsentyy.
+- en: tarkistus-2 (luvut 0,50 A / 4,30 V ja 1,00 A / 4,00 V): tehtävä, vihje, virhepalautteet ja ratkaisu yhtäpitävät; R_s = 0,60 ohm ja E = 4,60 V laskettu itse; desimaalipiste ja yksiköt oikein; aligned-lohko ehjä.
+- Tehtävällä ei ole kuvaa; vanhoja lukuja (4,58 V) ei jäänyt jakson lähteisiin.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

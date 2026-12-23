@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3cdbb20d29217efb
+CONTENT-HASH: 126fec11c4918d2f
 
-Delta review of s2 d, s3 c, s4 c under B 312; the rest not re-judged.
+Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-None.
+- Ei huomautettavaa.
 
 ## Checked
-- s2 d: graph_read merged into error_sources (2 p) + conclusion (1 p) = 3; matches model answer (intercept about 0.4 ohm, series contact resistance, systematic, slope unchanged).
-- s3 c: new reasonableness criterion (1 p) matches the solution's check (31 425 J / 600 s is about 52 W, tens of watts; P = 1.45 W, 1.5 W). Criteria 1+1+1+1 = 4.
-- s4 c: uncertainty folded into error_sources (2 p) + suggestions (1 p) = 3; 0.001/0.054 = 1.9 %, about 2 %, matches the solution.
-- Part sums equal task points and every task totals 15 (computed from the JSON).
-- Translations are consistent with fi in all three languages.
+- testi-19 laskettu itse: sin 48,0° = 0,74314; 0,74314 / 1,33 = 0,55876; β = 33,970° ≈ 34,0°. Vastaus oikein.
+- Virhearvot: arcsin(1,33 · sin 48,0°) = 81,26° (kertominen) ja 48,0° / 1,33 = 36,09° (kulman jakaminen). Jälkimmäinen poikkeaa 6,2 %, joten sen palaute näkyy. Palautteet oikein.
+- Ohje, vihje 3 ja ratkaisu käyttävät kulmaa 48,0°; vanhoja lukuja (40,0°; 28,9°; 58,75°; 30,08°) ei jäänyt jaksoon. Luvut ovat samat kolmessa kielessä.

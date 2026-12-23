@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 8f7846df7039553c
+CONTENT-HASH: 5267ad5281c05b79
 
 ## Blocking
-None.
+Ei ole.
 
 ## Polish
-- Rakenne-osion rivi "Kokeessa on 12 tehtävää ... vastaat seitsemään" ja uusi lause (oikeassa kokeessa seitsemän, tässä kahdeksan) sopivat yhteen, mutta lause tulee vasta taulukon jälkeen; se voisi olla heti taulukon edessä, jolloin "kahdeksasta" ei ehdi hämmentää.
-- Edellisen raportin Polish-kohdat (rengas/renkaan, s11 a periaate ennen kaavaa, fi-easy-termit, d-kohdan kolme kysymystä) ovat tämän muutoksen ulkopuolella.
+- Koetilan Osan I laskussa Lähellä antaa 1 p ja väärä tulos 0 p, mutta itsearviointiohje antaa 1 p oikeasta menetelmästä. Uusi lause voisi mainita, että Osan I laskut kannattaa tarkistaa itse.
 
 ## Checked
-- Aikasuunnitelma 25+60+4·35+2·55+25 = 360 min; Osa I 10 kohtaa × 6 min = 60 min, teksti, kuvan aria-label, figures.py ja teacher.md täsmäävät.
-- Redrawn plan-kuva: lohkojen mittasuhteet ja jakoviivat (35 min / 55 min) vastaavat lukuja; värit eivät ole ainoa tieto, minuutit on kirjoitettu.
-- Uusi lause on selkeä, tasoltaan sopiva 16–19-vuotiaille ja selittää kahdeksan tehtävän syyn.
-- Opettajan ohje (aikasuunnitelma, kuusi minuuttia per Osan I kohta) on yhdenmukainen sivun kanssa.
-- teacher.md 75 min -tuntijako: (1) 25 + 8 × 6 = 73 min, (4) 55 + 2 × 6 = 67 min; luvut täsmäävät, kaikki Osan I kymmenen kohtaa tulevat tehdyiksi ja jako mahtuu 75 min:iin, joten opettaja voi käyttää sitä sellaisenaan.
+Delta fe83f213..fd6c6703. s9 a: tehtävänanto pyytää nyt jatkon 6,0 km:iin ja vakioiden merkityksen, jotka pisteytys jo vaati; kohdat summautuvat 6 p ja mallivastaus sisältää molemmat. s5 e: tehtävä, pisteytys ja ratkaisu sanovat saman. Koetilan väitteet tarkistettu (templates/koetila.js, selfassess.js, scripts/koetila.py): vastaukset ja omat pisteet tallentuvat vain selaimen localStorageen, ja sivu laskee summan valintasääntöjen mukaan.

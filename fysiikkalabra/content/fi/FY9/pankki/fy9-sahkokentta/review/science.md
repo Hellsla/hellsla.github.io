@@ -1,19 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 62e845ff956f6783
+CONTENT-HASH: 4bb755dcd3fa2188
 
-Kierros 1. Laskin Python-skriptillä omilla kaavoillani (e = 1,602 · 10⁻¹⁹ C, k = 8,99 · 10⁹ N·m²/C², ε₀ = 8,854 · 10⁻¹² F/m, mₑ = 9,109 · 10⁻³¹ kg) kaikki 16 numeerista vastausta: p-1 400,5; p-3 1,265; p-6 29,75; p-8 5,0; p-9 4,005 · 10⁻¹⁷; p-11 5,0; p-12 5,4; p-14 0,60; p-16 30; p-19 30,02; p-20 1,027 · 10⁷; p-21 25,50; p-22 2,4; p-23 280; p-24 50; p-25 152,8. Kaikki täsmäävät. Jokainen 32 mistakes-arvosta syntyy nimetystä virheestä (esim. p-19 3001,7 = r 9,0 m ja 949,2 = F 1,00 N, p-21 127,5 = A = 0,20 m, p-20 1,055 · 10¹⁴ = v² ilman juurta) ja jää suhteellisen toleranssin (vähintään 2 %) ulkopuolelle. Valintatehtävissä on tasan yksi oikea vastaus, ja harhojen luvut on tarkistettu (p-18 raja 3680 W ja keskiteho 2767 W ≈ 2800 W, p-26 ΔV = 100 V, p-28 Q = 0,6 µC ja W = 1,8 mJ). Kuvien luvut täsmäävät figcat-kuvauksiin: check-graph (5,06 mN / 4,0 cm ja 1,00 mN / 9,0 cm; arvoa 8,0 cm ei ole), ex-pari, fq-graph (119 µN / 4,0 nC), abc (B lähellä +-levyä), ex-vgraph (250 V / 5,0 cm), ex-qu (70 µC; 14 V), ex-kenno (renderöinnissä käyrä on 200 mA:ssa kohdassa 3,0 V), merkki-2, ex-kuorma (porrasarvot), ex-qu2 (120 µC; 8 V), ex-led (2,2 V; 10 mA), ex-askel (600 V ja 400 V), lataus-ex. Mikään kuva ei näytä kysyttyä lukua. en ja fi-easy vastaavat fi:tä kaikissa EXACT-kentissä, mistakes-arvoissa ja oikeissa vaihtoehdoissa; tekstien luvut ovat samat (fi-easy jättää palautteista joitakin välitulosluvuja pois, ei virhe). Merkkijonoissa ei ole ohjausmerkkejä, `\text`-komennot ovat ehjiä ja `$`-parit täsmäävät; `pankki.py check` ok.
+Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- **p-27 (fi, fi-easy, en), B.** Tehtävä sanoo vain "työntää levyjen väliin eristelevyn". Oikea vaihtoehto ja ratkaisu ("kapasitanssi kolminkertaistuu", "jännite pienenee kolmasosaan") pätevät vain, jos eriste täyttää levyjen välin kokonaan; yksikön teksti sanoo itse, että kaava pätee, kun "eriste täyttää välin". Ohuempi levy pienentää jännitettä vähemmän, jolloin oikeaksi merkitty vaihtoehto olisi väärä. Korjaus: "eristelevyn, joka täyttää levyjen välin kokonaan" (en: "that fills the gap completely").
+- Ei estäviä.
 
 ## Polish
-- p-28: ratkaisun lause "Virran kuljettama varaus on häviävän pieni verrattuna vaaralliseen virtaan" vertaa varausta virtaan; kirjoita esim. "Varaus ja energia ovat pieniä ja purkaus kestää vain mikrosekunteja, joten kehon läpi ei kulje vaarallista virtaa riittävän pitkään."
-- p-16: virheen 0,0333 nimi "Jaoit resistanssin jännitteellä" antaa tuloksen 0,0333 vain, jos R on kilo-ohmeina (2,0/60); ohmeina 2000/60 = 33,3. Palautteeseen voi lisätä "(kilo-ohmeina)".
-- p-11: virheen 980 palaute "Tulo QU on energian suuruusluokkaa" on parempi "Tulo QU on kaksi kertaa kondensaattorin energia".
-- p-26: palautteessa "Kun proton lähestyy" (fi) on kirjoitusvirhe "protoni".
+- Ei huomautettavaa.
 
-Kierros 2. Tarkistin muutokset (git diff HEAD~1) kaikissa kolmessa kielessä. p-27: kysymys sanoo nyt, että eriste täyttää levyjen välin kokonaan (fi, fi-easy, en), joten oikea vaihtoehto (jännite kolmasosaan) ja ratkaisu pätevät; merkintä $3{,}0 \cdot C$ on yksiselitteinen. Kierroksen 1 Blocking on korjattu. p-21: C = 2,125 nF ja Q = 2,55 · 10⁻⁸ C ≈ 25,5 nC laskin uudelleen (2,1250 nF, 25,50 nC), ja ne vastaavat answer-arvoa 25,50; Järkevyys-lause on fysiikaltaan oikea. p-26: "protoni" korjattu fi- ja fi-easy-tekstissä. Muutoksia ei ole answer-, tolerance-, mistakes-, oikea-vaihtoehto- tai figure-kentissä; JSON latautuu, merkkijonoissa ei ole ohjausmerkkejä, `\text` on ehjä ja `$`-parit täsmäävät; `pankki.py check` ok. Uusia virheitä ei syntynyt. Kierroksen 1 Polish-kohdat p-28, p-16 ja p-11 jäivät ennalleen (ei estä).
-
-Kierros 3. git diff HEAD~1 -- content muuttaa vain p-19:n ratkaisun Sijoitus-rivin kolmessa kielessä: `\text{N·m}^2` -> `\text{N} \cdot \text{m}^2`. Luvut (0,090 m; 1,00 · 10⁻³ N; 8,99 · 10⁹; 30 nC) ja muut kentät ennallaan; LaTeX on ehjä (`\text`-ryhmät ja `$`-parit täsmäävät). Fysiikka ei muutu; uusia virheitä ei ole.
-
-Delta 2026-12-23 (S1/F1). `git diff origin/main -- content` muuttaa tässä pankissa vain p-24:n ratkaisun Järkevyys-rivin (fi). Vanha lause neuvoi lähestymään pudonnutta johtoa; uusi sanoo, että johdon luota poistutaan pienin askelin tai tasajalkaa hyppien, jalat yhdessä. Se on fysiikaltaan oikein: askeljännite on jalkojen kohtien potentiaaliero, joten se on pieni, kun jalat ovat lähes samalla etäisyydellä kosketuskohdasta. Kuvan malli V = 1200 V·m / r antaa arvot 600 V (2,0 m) ja 400 V (3,0 m), joten I = 200 V / 4000 Ω = 50 mA; virhearvot 150 ja 250 mA täsmäävät. Lause sopii yhteen en- ja fi-easy-version (poistutaan pienin askelin, jalat yhdessä; hyppimistä ne eivät mainitse, ei ristiriitaa), fy6-15:n tekstin ja Sovella-ratkaisun s4 c kanssa. Vastaus, toleranssi, virhearvot ja kuva ovat ennallaan. Ei estäviä, ei uusia huomautuksia.
+## Checked
+- p-6, Järkevyys (fi): uusi perustelu on oikein. F = QE antaa origon kautta kulkevan suoran, kun pallo on aina samassa kohdassa ja kenttä siinä pysyy samana; kentän ei tarvitse olla homogeeninen. Tehtävä sanoo, että pallo on aina samassa kohdassa.
+- Laskettu: 119 µN / 4,0 nC = 29,75 kN/C ja 91 µN / 3,0 nC = 30,3 kN/C ≈ 30 kN/C. Vastaus ja virhearvot (476 ja 29 750) ennallaan ja oikein.
+- en (”the field is the same at the sphere”) ja fi-easy (”kenttä pysyy samana”) sanovat saman eivätkä väitä kentän olevan sama joka kohdassa.

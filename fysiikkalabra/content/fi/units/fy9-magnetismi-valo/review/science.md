@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b02fc9a21bf511e4
+CONTENT-HASH: c71af7f1f2aecd65
+
+Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-- Ei estäviä. Edellisen kierroksen kohta (s16 d, 2. kriteeri) on korjattu ja vastaa nyt 1. kriteeriä ja mallivastausta.
+- Ei estäviä.
 
 ## Polish
-- `solutions.md` s16 d: testaus vertaa vain ehjään putkeen, mutta 4. kriteeri vaatii myös muoviputken ajan. Lisää muoviputki mallivastaukseen.
-- `inquiry.json` putki-ennuste, 3. vaihtoehto: palaute voisi sanoa, että vastusvoima voi olla painon suuruinen, mutta silloin nopeus on vakio eikä nolla (sovella s16 b).
+- Ei huomautettavaa.
 
 ## Checked
-Delta: putki-ennuste (myös 6591e86b0b: tasan yksi oikea vaihtoehto, 3. vaihtoehto fysikaalisesti väärä ja sen palaute oikein), aineisto kolmella putkella (18,7 mW; 35 mW; 0,15 mJ; 118 mJ), s16 b (0,147/2,2 = 6,6 % ≈ 7 %), s16 d, teacher.md. Raollinen rengas (selitystehtävä) on eri tapaus ja oikein.
+- s12, yleinen virhe: 900 V / 0,020 m = 45 000 V/m ja 900 / 2,0 = 450, suhde 100. ”Sata kertaa” oikein.
+- s14, yleinen virhe: 34,0 V / √2 = 24,0 V ja oikea 17,0 V / √2 = 12,0 V, suhde 2. ”Kaksi kertaa” oikein.
+- `"check": false`, 7 kohtaa: s8 c (n), s11 c ja e (k), s12 b ja c (v), s13 b ja d (k) käyttävät aiemman kohdan tulosta, jota tehtäväteksti ei anna. Jokainen perusteltu. Laskin vastaukset: 41,8°; 8,06 µWb; 1,79 V; 62,2 mm; 12,4 mm; 0,179 T; 0,195 T.
+- teacher.md: tasks.json:ssa 16 tehtävää, 2 · 20 + 14 · 15 = 250 p; kohtien ja kriteerien pisteet täsmäävät. 20 pisteen tehtävät ovat nimetyt kaksi. Yhden aloitetun lisäksi jää 15 tehtävää.
