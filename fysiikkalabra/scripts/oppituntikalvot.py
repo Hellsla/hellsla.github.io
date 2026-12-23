@@ -292,7 +292,7 @@ def sim_folder(folder, s, lang):
 def deck_html(deck, figs, lang):
     NOW["lang"] = lang
     slides = "\n".join(slide(n, s, figs, deck) for n, s in enumerate(deck["slides"], 1))
-    title = f'{deck["title"]} ({W("decks")})'
+    title = plain(f'{deck["title"]} ({W("decks")})')
     return f"""<!doctype html>
 <html lang="{lang}" data-kalvot="notes"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><meta name="theme-color" content="#f7f3ec">
@@ -327,7 +327,7 @@ def sim_page(deck, folder, meta, lang):
     css = f'<link rel="stylesheet" href="../{pub}/sim.css">' if kind != "lesson" and (src / "sim.css").is_file() else ""
     return f"""<!doctype html>
 <html lang="{lang}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
-<title>Ruukkilabra | {html.escape(deck["title"])}: {WORDS[lang]["sim_lower"]}</title>
+<title>Ruukkilabra | {html.escape(plain(deck["title"]))}: {WORDS[lang]["sim_lower"]}</title>
 <link rel="stylesheet" href="../vendor/katex/katex.min.css"><link rel="stylesheet" href="../site.css">{css}<link rel="stylesheet" href="simu.css">
 </head><body class="simpage">
 <script id="fl-strings" type="application/json">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>
@@ -381,9 +381,39 @@ def render(path, lang=i18n.SOURCE, missing=None):
     return out
 
 
+def plain(text):
+    """A title without maths markup, for a place that typesets none (the list, a browser tab): "$G = mg$" -> "G = mg"."""
+    def maths(m):
+        t = re.sub(r"\\(?:text|mathrm|mathbf)\{([^{}]*)\}|\\overline\{([^{}]*)\}", lambda x: x[1] or x[2], m[1])
+        for old, new in (("{,}", ","), ("\\,", " "), ("\\cdot", "·"), ("\\Delta", "Δ"), ("\\lambda", "λ"), ("\\mu", "μ"), ("\\Sigma", "Σ"), ("\\%", "%"), ("^2", "²"), ("^3", "³")):
+            t = t.replace(old, new)
+        return re.sub(r"\\([A-Za-z]+)", r"\1", t).replace("{", "").replace("}", "").replace("_", "")
+    return re.sub(r"\$([^$]*)\$", maths, text)
+
+
+INDEX_STYLE = """
+.kl-bar{height:.55rem;background:linear-gradient(90deg,#1a4b2e 0 58%,#44af4d 58% 72%,#b5d92d 72% 83%,#ffc914 83% 92%,#d76a10 92%)}
+body{margin:0}
+main{max-width:76rem;margin:0 auto;padding:1rem clamp(.75rem,3vw,2rem) 3rem}
+h1{margin:.4rem 0 .2rem}
+.kl-nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line);display:flex;flex-wrap:wrap;gap:.35rem;padding:.5rem 0}
+.kl-nav a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0 .7rem;border:1px solid var(--line);border-radius:.5rem;background:var(--surface);text-decoration:none;font-weight:700}
+section{scroll-margin-top:7.5rem}
+h2{margin:1.6rem 0 .6rem;font-size:1.35rem}
+.kl-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:.5rem;max-width:none}
+.kl-list li{display:flex;align-items:stretch;gap:.5rem;margin:0;padding:.15rem .6rem;border:1px solid var(--line);border-radius:.6rem;background:var(--surface);line-height:1.3}
+.kl-list a{display:flex;align-items:center;min-height:44px;text-decoration:none}
+.kl-list a:hover,.kl-list a:focus-visible{text-decoration:underline}
+.kl-name{flex:1;gap:.6rem;min-width:0;padding:.3rem 0;overflow-wrap:break-word;hyphens:manual}
+.kl-n{flex:none;min-width:2rem;font-weight:800;color:var(--hot-text,var(--accent));font-variant-numeric:tabular-nums}
+.kl-lang{flex:none;justify-content:center;min-width:44px;font-size:.85rem}
+"""
+
+
 def index_html(decks):
-    """The teacher's own list of the decks, by course and chapter, each in the languages it has. No page links it (work
-    queue 87.20, B 748). decks: [(folder, deck, lang)]."""
+    """The teacher's own list of the decks, by course and chapter, each in the languages it has: a sticky row of courses
+    and the chapters as compact rows, several columns on a wide screen. No page links it (work queue 87.20, B 748).
+    decks: [(folder, deck, lang)]."""
     by = {}
     for folder, deck, lang in decks:
         if is_unit(folder):
@@ -391,21 +421,28 @@ def index_html(decks):
             code, key, label = u["course"], (u["chapter"], u.get("order", 0)), f'{u["chapter"]}.{u.get("order", 1)}'
         else:
             code = courses.course_of(folder.name); n = int(folder.name.rsplit("-", 1)[1]); key, label = (n, 0), str(n)
-        by.setdefault(code, {}).setdefault((key, label, folder.name), {})[lang] = deck["title"]
+        by.setdefault(code, {}).setdefault((key, label, folder.name), {})[lang] = plain(deck["title"])
+    order = sorted(by, key=lambda c: int(c[2:]))
+    names = {"fi": "Suomi", "en": "English"}
 
     def item(label, lid, titles):
-        first = next(l for l in LANGS if l in titles)
-        rest = "".join(f' <a href="{lid}{suffix(l)}.html" lang="{l}">{l.upper()}</a>' for l in LANGS if l in titles and l != first)
-        return f'<li><a href="{lid}{suffix(first)}.html">{label}. {html.escape(titles[first])}</a>{rest}</li>'
+        first = next(l for l in names if l in titles)
+        href = lambda l: f"{lid}{suffix(l)}.html"
+        links = "".join(f'<a class="kl-lang" href="{href(l)}" lang="{l}">{names[l]}</a>' for l in names if l in titles) if len(titles) > 1 else ""
+        return f'<li><a class="kl-name" href="{href(first)}"><span class="kl-n">{label}</span><span>{html.escape(titles[first])}</span></a>{links}</li>'
 
-    body = "".join(f"<h2>{code}</h2><ul>" + "".join(item(label, lid, t) for (_, label, lid), t in sorted(by[code].items())) + "</ul>"
-                   for code in sorted(by, key=lambda c: int(c[2:])))
+    def head(code):
+        title = courses.curriculum().get(code, {}).get("title", "")
+        return f"{code} · {html.escape(title)}" if title else code
+
+    nav = "".join(f'<a href="#{c}">{c}</a>' for c in order)
+    body = "".join(f'<section id="{c}"><h2>{head(c)}</h2><ul class="kl-list">' + "".join(item(label, lid, t) for (_, label, lid), t in sorted(by[c].items())) + "</ul></section>" for c in order)
     return f"""<!doctype html>
 <html lang="fi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex"><title>Ruukkilabra | Oppituntikalvot</title>
 <link rel="icon" href="../brand/ruukkilabra-32.png"><link rel="stylesheet" href="../site.css">
-<style>main{{max-width:38rem;margin:0 auto;padding:1.5rem 1rem}}li a{{display:inline-block;padding:.55rem .35rem .55rem 0}}</style>
-</head><body><main><h1>Oppituntikalvot</h1>{body}</main></body></html>
+<style>{INDEX_STYLE}</style>
+</head><body><div class="kl-bar" aria-hidden="true"></div><main><h1>Oppituntikalvot</h1><nav class="kl-nav" aria-label="Kurssit">{nav}</nav>{body}</main></body></html>
 """
 
 
