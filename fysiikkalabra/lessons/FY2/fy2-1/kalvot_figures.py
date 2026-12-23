@@ -1,5 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Energy colours as in the page's figures and
 simulation: potential blue, kinetic light orange, thermal red and hatched."""
+import math
 import pathlib
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, SAND, SAND_DARK, ALUMINIUM, METAL_EDGE, COPPER, GLASS, HOT, HOT_LIGHT, COLD, HEAT_LIGHT, IRON, n
@@ -25,8 +26,8 @@ def _ball(f, cx, cy, r=22):
 
 
 def title():
-    f = Fig("kal21-title", 480, "Kuvitus: pomppiva pallo, jonka pomput madaltuvat ja joka lopulta jää lepoon lattialle.", size=30)
-    _bounce(f, 480)
+    f = Fig("kal21-title", 620, "Kuvitus: pomppiva pallo, jonka pomput madaltuvat ja joka lopulta jää lepoon lattialle.", size=30)
+    _bounce(f, 620)
     return f.svg()
 
 
@@ -52,17 +53,84 @@ def bounce():
     return f.svg()
 
 
+def types():
+    """The page's seven icons, larger, in three rows."""
+    page = _page()
+    f = Fig("kal21-types", 640, "Kaavakuva: seitsemän energialajia esimerkein: potentiaali-, liike-, lämpö-, kemiallinen, säteily-, sähkö- ja ydinenergia.", size=34)
+
+    def place(cx, cy, k=1.7):
+        f.add(f'<g transform="translate({cx},{cy}) scale({k})">')
+
+    cells = ((100, 90), (300, 90), (500, 90), (100, 300), (300, 300), (500, 300), (100, 510))
+    # potential: a ball on a ledge
+    place(*cells[0])
+    f.rect(-30, -8, 36, 44, ALUMINIUM, INK, 2); f.rect(-42, 36, 84, 7, SAND, INK, 1.5)
+    page._ball(f, "kal21-tp", -12, -20, 12)
+    f.arrow(22, -14, 22, 34, MUTED, 2, 9)
+    f.add("</g>")
+    # kinetic: a moving ball
+    place(*cells[1])
+    f.rect(-42, 36, 84, 7, SAND, INK, 1.5)
+    page._ball(f, "kal21-tk", 2, 20, 16)
+    for i in range(3): f.line(-42, 8 + i * 12, -22, 8 + i * 12, MUTED, 2)
+    f.arrow(0, -14, 40, -14, HOT, 4, 13)
+    f.add("</g>")
+    # thermal: a hot mug
+    place(*cells[2])
+    f.path("M-26,-6 L-22,34 Q-22,42 -14,42 L14,42 Q22,42 22,34 L26,-6 Z", GLASS, INK, 2.5)
+    f.path("M-24,6 L-21,34 Q-21,40 -14,40 L14,40 Q21,40 21,34 L24,6 Z", HOT_LIGHT, None, 0)
+    f.path("M25,6 Q44,6 44,20 Q44,32 22,32", "none", INK, 2.5)
+    for dx in (-12, 0, 12): f.path(f"M{dx},-14 q-7,-9 0,-18 q7,-9 0,-18", "none", HOT, 2.5)
+    f.add("</g>")
+    place(*cells[3]); page._battery(f, 0, -4); f.add("</g>")
+    place(*cells[4])
+    for i in range(12):
+        c, sn = math.cos(math.radians(30 * i)), math.sin(math.radians(30 * i))
+        f.line(c * 29, sn * 29, c * 43, sn * 43, HOT, 3)
+    f.circle(0, 0, 21, HEAT_LIGHT, HOT, 2.5)
+    f.add("</g>")
+    place(*cells[5])
+    f.path("M8,-42 L-20,4 L-3,4 L-10,42 L22,-8 L5,-8 Z", HEAT_LIGHT, INK, 2.5)
+    f.add("</g>")
+    place(*cells[6])
+    pts = [(0, 0)] + [(18 * math.cos(math.radians(60 * i + 30)), 18 * math.sin(math.radians(60 * i + 30))) for i in range(6)]
+    for i, (dx, dy) in enumerate(pts): f.circle(dx, dy, 10, COPPER if i % 2 == 0 else ALUMINIUM, INK, 2)
+    f.add("</g>")
+    for (cx, cy), name in zip(cells, ("potentiaali", "liike", "lämpö", "kemiallinen", "säteily", "sähkö", "ydin")):
+        f.tex(cx, cy + 112, rf"\text{{{name}}}", "middle", INK, 34, 196)
+    return f.svg()
+
+
+def chain():
+    page = _page()
+    f = Fig("kal21-chain", 620, "Kaavakuva: taskulampussa pariston kemiallinen energia muuttuu sähköenergiaksi ja lamppu muuttaa sen valoksi ja lämpöenergiaksi. Nuolten leveys ei ole mittakaavassa.", size=34)
+    f.add('<g transform="translate(120,180) scale(2.4)">'); page._battery(f, 0, -4); f.add("</g>")
+    f.tex(120, 40, r"\text{paristo}", "middle", INK, 36, 220)
+    f.tex(120, 340, r"\text{kemiallinen}", "middle", INK, 34, 240)
+    f.block_arrow(230, 180, 350, 180, HEAT_LIGHT, shaft=44, head=90, headlen=46)
+    f.tex(290, 100, r"\text{sähkö}", "middle", INK, 34, 160)
+    f.circle(460, 180, 80, GLASS, INK, 5)
+    f.path("M430,190 L445,160 L460,190 L475,160 L490,190", "none", HOT, 6)
+    f.rect(432, 258, 56, 62, ALUMINIUM, INK, 4)
+    for k in range(3): f.line(432, 274 + 16 * k, 488, 274 + 16 * k, INK, 3)
+    f.block_arrow(430, 350, 250, 450, HEAT_LIGHT, shaft=26, head=60, headlen=40)
+    f.block_arrow(490, 350, 490, 470, HOT, shaft=70, head=130, headlen=50)
+    f.tex(200, 520, r"\text{valo}", "middle", INK, 40, 220)
+    f.tex(440, 560, r"\text{lämpöenergia}", "middle", HOT, 40, 320)
+    return f.svg()
+
+
 def mug():
-    f = Fig("kal21-mug", 420, "Kaavakuva: kuuma kahvikuppi, josta energiaa siirtyy lämpönä viileämpään ilmaan.", size=34)
-    cx = 250
-    f.path(f"M{cx - 110},170 L{cx - 95},340 Q{cx - 95},370 {cx - 60},370 L{cx + 60},370 Q{cx + 95},370 {cx + 95},340 L{cx + 110},170 Z", GLASS, INK, 4)
-    f.path(f"M{cx - 104},205 L{cx - 92},338 Q{cx - 92},364 {cx - 60},364 L{cx + 60},364 Q{cx + 92},364 {cx + 92},338 L{cx + 104},205 Z", HOT_LIGHT, None, 0)
-    f.path(f"M{cx + 104},205 Q{cx + 190},205 {cx + 190},260 Q{cx + 190},320 {cx + 96},320", "none", INK, 6)
-    for dx in (-55, 0, 55):
-        f.path(f"M{cx + dx},150 q-18,-22 0,-46 q18,-22 0,-46", "none", HOT, 5)
-    f.line(40, 374, 560, 374, INK, 4)
-    f.block_arrow(410, 150, 540, 90, HEAT_LIGHT, shaft=20, head=44, headlen=34)
-    f.tex(470, 185, r"\text{lämpö}", "middle", INK, 34)
+    f = Fig("kal21-mug", 560, "Kaavakuva: kuuma kahvikuppi, josta energiaa siirtyy lämpönä viileämpään ilmaan.", size=34)
+    cx = 230
+    f.path(f"M{cx - 160},200 L{cx - 138},470 Q{cx - 138},515 {cx - 90},515 L{cx + 90},515 Q{cx + 138},515 {cx + 138},470 L{cx + 160},200 Z", GLASS, INK, 5)
+    f.path(f"M{cx - 150},245 L{cx - 133},468 Q{cx - 133},508 {cx - 90},508 L{cx + 90},508 Q{cx + 133},508 {cx + 133},468 L{cx + 150},245 Z", HOT_LIGHT, None, 0)
+    f.path(f"M{cx + 152},245 Q{cx + 270},245 {cx + 270},330 Q{cx + 270},420 {cx + 140},420", "none", INK, 8)
+    for dx in (-80, 0, 80):
+        f.path(f"M{cx + dx},180 q-26,-32 0,-68 q26,-32 0,-68", "none", HOT, 7)
+    f.line(30, 520, 570, 520, INK, 5)
+    f.block_arrow(430, 190, 560, 90, HEAT_LIGHT, shaft=30, head=70, headlen=46)
+    f.tex(520, 195, r"\text{lämpö}", "middle", INK, 40, 150)
     return f.svg()
 
 
@@ -111,15 +179,15 @@ def _skate(fid, label, end):
     hatch = _hatch(f, fid + "h")
     W, top, HH, cx = 220, 110, 150, 300
     bottom = top + HH
-    f.path(f"M{cx - W - 30},{top} L{cx - W},{top} Q{cx},{2 * bottom - top} {cx + W},{top} L{cx + W + 30},{top} L{cx + W + 30},{bottom + 30} L{cx - W - 30},{bottom + 30} Z", ALUMINIUM)
+    f.path(f"M{cx - W - 30},{top} L{cx - W},{top} Q{cx},{2 * bottom - top} {cx + W},{top} L{cx + W + 30},{top} L{cx + W + 30},{bottom + 70} L{cx - W - 30},{bottom + 70} Z", ALUMINIUM)
     f.path(f"M{cx - W - 30},{top} L{cx - W},{top} Q{cx},{2 * bottom - top} {cx + W},{top} L{cx + W + 30},{top}", "none", INK, 4)
-    page._skater(f, cx - W - 2, top - 2, 0, 1.0)
-    page._skater(f, cx, bottom - 3, 0, 1.0)
-    f.tex(cx - W + 30, 40, r"E_\text{p} = 840\,\text{J}", "start", POT, 36, 300)
-    f.tex(cx, top + 50, r"E_\text{k} = 0{,}72\,\text{kJ}", "middle", INK, 36, 300)
+    page._skater(f, cx - W + 4, top - 2, 0, 2.2)
+    page._skater(f, cx, bottom - 3, 0, 2.2)
+    f.tex(cx - W + 70, 40, r"E_\text{p} = 840\,\text{J}", "start", POT, 36, 300)
+    f.tex(cx, bottom + 48, r"E_\text{k} = 0{,}72\,\text{kJ}", "middle", INK, 36, 300)
     if end:
-        f.rect(cx - 190, 330, 30, 30, hatch, INK, 2.5)
-        f.tex(cx - 140, 346, r"E_\text{lämpö} = 120\,\text{J}", "start", THM, 38, 340)
+        f.rect(cx - 190, 362, 30, 30, hatch, INK, 2.5)
+        f.tex(cx - 140, 378, r"E_\text{lämpö} = 120\,\text{J}", "start", THM, 38, 340)
     return f.svg()
 
 
@@ -161,7 +229,7 @@ def _opt(fid, label, ek):
     f = Fig(fid, 330, label, size=44, width=300)
     base, H = 265, 180 / 981
     f.line(20, base - 981 * H, 280, base - 981 * H, HOT, 4, "12 8")
-    f.tex(175, 30, r"981\,\text{J}", "middle", HOT, 44, 180)
+    f.tex(85, 30, r"981\,\text{J}", "middle", HOT, 44, 170)
     f.line(20, base, 280, base, INK, 4)
     for x, val, col, sym in ((45, 0, POT, r"E_\text{p}"), (175, ek, KIN, r"E_\text{k}")):
         if val > 0: f.rect(x, base - val * H, 80, val * H, col, INK, 3)
@@ -189,4 +257,4 @@ def opt_less():
     return _opt("kal21-o4", _OPT + "Liike-energian pylväs jää katkoviivan alapuolelle.", 650)
 
 
-FIGURES = {"opt-ek-all": opt_all, "opt-ek-zero": opt_zero, "opt-ek-more": opt_more, "opt-ek-less": opt_less, "title": title, "bounce": bounce, "mug": mug, "bars": bars, "conserve": conserve, "skate": skate, "skate-end": skate_end, "throw": throw, "throw-end": throw_end}
+FIGURES = {"types": types, "chain": chain, "opt-ek-all": opt_all, "opt-ek-zero": opt_zero, "opt-ek-more": opt_more, "opt-ek-less": opt_less, "title": title, "bounce": bounce, "mug": mug, "bars": bars, "conserve": conserve, "skate": skate, "skate-end": skate_end, "throw": throw, "throw-end": throw_end}

@@ -6,13 +6,13 @@
      "keys": ["Seitsemän **energialajia**", "Eristetyssä systeemissä energia **säilyy**: $E_\\text{alussa} = E_\\text{lopussa}$", "Kitka muuttaa mekaanista energiaa **lämpöenergiaksi**"],
      "notes": "Kysy ennen aloitusta: missä muodoissa energiaa olette tavanneet? Kerää vastaukset taululle."},
 
-    {"type": "pohdi", "id": "pallo", "title": "Pomppiva pallo pysähtyy. Minne energia meni?",
+    {"type": "pohdi", "id": "pallo", "title": "Pomppiva pallo pysähtyy. Minne energia meni?", "cols": "c46",
      "left": [
        {"p": "Jokainen pomppu on edellistä matalampi, ja lopulta pallo makaa lattialla.", "f": false},
        {"p": "Alussa pallo oli korkealla, lopussa se ei ole korkealla eikä liiku."},
        {"p": "Kirjoita oma arvauksesi muistiin. Palaamme siihen tunnin lopussa."}
      ],
-     "right": [{"fig": "kalvo/bounce", "f": false}],
+     "right": [{"fig": "fy2-1/hero", "f": false}],
      "notes": "Älä vahvista vielä mitään vastausta."},
 
     {"type": "muistiinpano", "id": "energia", "title": "Energia ja joule", "cols": "c46",
@@ -36,11 +36,11 @@
        {"p": "**Ydinenergia**: atomiytimet", "f": "y"},
        {"math": "E_\\text{mek} = E_\\text{p} + E_\\text{k}", "main": true}
      ],
-     "right": [{"fig": "fy2-1/energialajit", "f": false}],
+     "right": [{"fig": "kalvo/types", "f": false}],
      "notes": "Kysy jokaisesta oma esimerkki ennen paljastusta."},
 
     {"type": "tilanne", "id": "lamppu", "title": "Energia muuttaa muotoa", "cols": "c64",
-     "left": [{"fig": "fy2-1/energian-muuttuminen", "f": false}],
+     "left": [{"fig": "kalvo/chain", "f": false}],
      "right": [{"p": "Taskulamppu: **kemiallinen** → **sähköenergia** → **valo** ja **lämpöenergia**."},
        {"p": "Kasvi: säteily → kemiallinen."},
        {"p": "Lihas: kemiallinen → liike-energia ja lämpöenergia."},
@@ -91,7 +91,7 @@
        {"p": "Systeemi on eristetty.", "f": false},
        {"p": "Kuinka paljon kitka muuttaa energiaa lämpöenergiaksi laskun aikana?", "f": false}
      ],
-     "right": [{"fig": "kalvo/skate", "crop": "30 10 540 310", "f": false}],
+     "right": [{"fig": "kalvo/skate", "f": false}],
      "notes": "Luvun tekstin esimerkki. Anna ensin kaksi minuuttia itsenäistä yritystä."},
 
     {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: skeittari", "box": "Ratkaisu 1", "cols": "c64",
@@ -103,7 +103,7 @@
        {"math": "E_\\text{lämpö} = 840\\,\\text{J} - 720\\,\\text{J} = {n:ex_loss:2}\\,\\text{J}"},
        {"answer": "$E_\\text{lämpö} = {n:ex_loss:2}\\,\\text{J}$"}
      ],
-     "right": [{"fig": "kalvo/skate-end", "crop": "30 10 540 370", "f": false}],
+     "right": [{"fig": "kalvo/skate-end", "f": false}],
      "notes": "Järkevyys: positiivinen ja pienempi kuin $840\\,\\text{J}$; $720\\,\\text{J} + 120\\,\\text{J} = 840\\,\\text{J}$. Vastaus kymmenien joulien tarkkuudella, koska $0{,}72\\,\\text{kJ}$ rajaa."},
 
     {"type": "esimerkki", "id": "esim2", "title": "Ylöspäin heitetty pallo", "box": "Esimerkki 2", "cols": "c64",
