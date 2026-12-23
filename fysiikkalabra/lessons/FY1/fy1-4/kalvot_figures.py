@@ -82,15 +82,17 @@ def fit():
     return f.svg()
 
 
-def proportion():
+def proportion(staged=False):
     f = Fig("kal-prop", 470, "Kaksi suoraa: toinen kulkee origon kautta (suoraan verrannolliset suureet), toinen leikkaa pystyakselin kohdassa b.", size=32)
     a = _Ax(f, (0, 7), (0, 7), [2, 4, 6], [2, 4, 6], r"x", r"y")
     a.line([(0, 0), (6.5, 6.5)], COLD, 5)
+    if staged: f.add('<g class="f" data-f="g1">')
     a.line([(0, 2), (6.5, 5.25)], HEAT, 5)
     f.circle(a.X(0), a.Y(2), 10, HEAT, WHITE, 2)
     f.tex(a.X(0) + 16, a.Y(2) - 28, r"b", "start", HEAT, 34, 40)
-    f.tex(a.X(5.0), a.Y(6.35), r"b = 0", "end", COLD, 34, 120, True)
     f.tex(a.X(5.4), a.Y(3.4), r"b \ne 0", "middle", HEAT, 34, 120, True)
+    if staged: f.add("</g>")
+    f.tex(a.X(5.0), a.Y(6.35), r"b = 0", "end", COLD, 34, 120, True)
     return f.svg()
 
 
@@ -141,14 +143,14 @@ def _kettle(fid, label, fitted):
     data = _page().KETTLE
     if fitted:
         a.line([(0, 20), (6, 68)], INK, 4)
-        a.line([(0, 40), (2.5, 40), (2.5, 0)], GOOD, 3, "8 6")
+        _step(f, "v", lambda: a.line([(0, 40), (2.5, 40), (2.5, 0)], GOOD, 3, "8 6"))
     a.points(data)
     if fitted:
         for t, T, name, dx, dy in ((0, 20, "A", 18, 30), (5, 60, "B", 4, 36)):
             cx, cy = a.X(t), a.Y(T)
             f.line(cx - 13, cy - 13, cx + 13, cy + 13, HEAT, 5); f.line(cx - 13, cy + 13, cx + 13, cy - 13, HEAT, 5)
             f.tex(a.X(t) + dx, a.Y(T) + dy, name, "start", HEAT, 34, 40)
-        f.tex(a.X(2.5) + 8, a.Y(6), r"2{,}5\,\text{min}", "start", GOOD, 30, 170, False)
+        _step(f, "v", lambda: f.tex(a.X(2.5) + 8, a.Y(6), r"2{,}5\,\text{min}", "start", GOOD, 30, 170, False))
     return f.svg()
 
 
@@ -238,6 +240,14 @@ def two_points():
 
 
 FIGURES.update({"one-far": one_far, "two-points": two_points})
+
+
+def _step(f, key, draw):
+    """Draw inside a group that appears together with the blocks of the same step ("f": key)."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
+
+FIGURES.update({"origin-q": lambda: proportion(True)})
 
 
 # the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
