@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: bfb7e52d75d32679
+CONTENT-HASH: c71b8548aa1a15db
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- content/fi-easy/FY6/fy6-7/exercises/solutions.md:125 — "Hinta saadaan vasta, kun energia kerrotaan hinnalla" selittää hintaa hinnalla (ennestään) — "Maksettava summa saadaan, kun energia kerrotaan yhden kilowattitunnin hinnalla."
 
 ## Checked
-- Delta since the last passed report; unchanged exercises not re-read.
-- Feedback "Kilowattitunti on energian yksikkö, ei rahan" is correct and names the misconception.
+- Muutettu lause on oikein, lyhyt ja selkeä; se sopii L1-06:n vaihtoehtopalautteeseen ("energian yksikkö, ei rahan").
+- Delta only: unchanged exercises not re-read.

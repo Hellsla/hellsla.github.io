@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ebce2bce9521cd17
+CONTENT-HASH: c501f427722897d0
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: "Kilowattitunti on energian yksikkö, ei rahan" and "oppilaan": right, no answer changes.
-- L1-03: the mains voltage is alternating and the power of a heating device is calculated as with direct voltage: right for this level.
-- Sauna estimate: 5.76e7 J, about 150 times the 3.9e5 J of the car: right.
+- Delta only: one clause of the model answer of fy6-7-L1-06. "Kilowattitunti on energian yksikkö" is right; the old "fysikaalinen suure" confused a unit with a quantity.
+- The reason still holds: the price is the energy times the price of a kilowatt-hour.
+- The model answer now agrees with the task's options, their feedback, the principle step and the lesson's summary; exactly one option is right.
+- The old wording is nowhere else in exercises.json or solutions.md.
+- The diff changes no number, formula or answer, so the numeric answers were not recomputed.

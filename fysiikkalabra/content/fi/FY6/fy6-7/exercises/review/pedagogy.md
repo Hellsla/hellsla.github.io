@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ebce2bce9521cd17
+CONTENT-HASH: c501f427722897d0
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- content/fi/FY6/fy6-7/exercises/solutions.md:125 — "Hinta saadaan vasta kertomalla energia hinnalla" selittää hintaa hinnalla (ennestään) — "Maksettava summa saadaan vasta kertomalla energia yksikköhinnalla."
 
 ## Checked
-- Delta: 'energian yksikkö, ei rahan' is correct Finnish and repairs the money misconception better than before.
-- 'oppilaan' now matches the task text.
+- Muutettu lause "kilowattitunti on energian yksikkö" on fysikaalisesti oikein, hyvää suomea ja sopii L1-06:n vaihtoehtopalautteeseen ("energian yksikkö, ei rahan").
+- Delta only: unchanged exercises not re-read.
