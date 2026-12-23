@@ -227,7 +227,7 @@
       "stage": "sovella",
       "type": "choice",
       "title": "Lue kuvaaja: kova ja pehmeä puskuri",
-      "figure": "fy4-9/pysaytys",
+      "figure": "fy4-9/pysaytys-ilman",
       "prompt": "Kuvaajassa sama $1{,}0\\,\\text{kg}$:n kärry pysähtyy samasta nopeudesta kaksi kertaa: kerran kovaan puskuriin ja kerran pehmeään puskuriin. Lue kuvaajasta suurimmat voimat. Lue myös, kuinka kauan törmäykset kestävät. Mikä väite on oikein?",
       "choices": [
         {
