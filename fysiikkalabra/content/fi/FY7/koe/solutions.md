@@ -36,7 +36,7 @@ Kymmenesosa tulee, kun virran neliöllistä vaikutusta ei huomioida. Häviöteho
 ### h)
 **Perustelu:** Aallonpituus saadaan yhtälöstä $\lambda = c/f$: mikroaalloille $\tfrac{3{,}0 \cdot 10^{8}\,\text{m/s}}{2{,}45 \cdot 10^{9}\,\text{Hz}} \approx 0{,}12\,\text{m}$ ja FM-radiolle $\tfrac{3{,}0 \cdot 10^{8}\,\text{m/s}}{1{,}00 \cdot 10^{8}\,\text{Hz}} \approx 3{,}0\,\text{m}$. Järjestys lyhimmästä pisimpään on röntgensäteily ($0{,}1\,\text{nm}$), punainen valo ($700\,\text{nm}$), mikroaallot ($12\,\text{cm}$) ja FM-radio ($3\,\text{m}$).
 
-Järjestys, jossa mikroaallot ja FM-radio on vaihdettu, vertaa taajuuksia väärin päin: pienempi taajuus tarkoittaa pidempää aallonpituutta. Vaihtoehto, jossa FM-radio on ensimmäisenä, on säteilyt taajuuden kasvun mukaan eikä aallonpituuden: taajuuden kasvaessa aallonpituus pienenee.
+Järjestys, jossa mikroaallot ja FM-radio on vaihdettu, vertaa taajuuksia väärin päin: pienempi taajuus tarkoittaa pidempää aallonpituutta. Vaihtoehdossa, jossa FM-radio on ensimmäisenä, säteilyt on järjestetty taajuuden kasvun mukaan eikä aallonpituuden: taajuuden kasvaessa aallonpituus pienenee.
 
 ### i)
 **Perustelu:** Kokonaisheijastus ytimestä kuoreen alkaa rajakulmasta $\alpha_\text{r}$, jolle $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, joten $\sin\alpha_\text{r} = \tfrac{1{,}44}{1{,}50} = 0{,}96$ ja $\alpha_\text{r} \approx 73{,}7^\circ$. Kulmassa $76^\circ$ kulma on rajakulmaa suurempi, ja valo heijastuu kokonaan; kulmassa $70^\circ$ se on pienempi, ja osa valosta taittuu kuoreen.
@@ -161,7 +161,7 @@ Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}
 ### Yleisiä virheitä
 - Virhepalkiksi merkitään säteen virhe $\pm 1\,\text{mm}$ neliön $r^2$ kuvaajassa sellaisenaan.
 - Kuvaajan kulmakerroin sekoitetaan ominaisvaraukseen: $e/m_\text{e}$ on $\tfrac{2}{B^2 k}$, ei $k$ eikä $\tfrac{k B^2}{2}$.
-- Virheen epävarmuus lasketaan yhdestä pisteestä eikä ääriviivoista.
+- Epävarmuus arvioidaan yhdestä pisteestä eikä ääriarvosuorista.
 - Sanotaan, että magneettikenttä kiihdyttää elektronia nopeammaksi.
 
 ### Hyväksytään myös

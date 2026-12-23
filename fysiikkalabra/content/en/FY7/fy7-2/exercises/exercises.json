@@ -59,7 +59,7 @@
         },
         {
           "text": "The kinetic energy decreases, because the magnetic force points opposite to the velocity and brakes the proton.",
-          "feedback": "A braking force would be in the direction of the velocity, but the magnetic force is always perpendicular to the velocity. So it cannot slow the particle down; it bends the path into a circle."
+          "feedback": "A braking force would be opposite to the velocity, but the magnetic force is always perpendicular to the velocity. So it cannot slow the particle down; it bends the path into a circle."
         },
         {
           "text": "The kinetic energy stays the same, because the magnetic force is perpendicular to the velocity and does no work.",

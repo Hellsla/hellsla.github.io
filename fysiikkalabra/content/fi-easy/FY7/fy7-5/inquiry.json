@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Käämiin syntyy jännite vain, kun sen läpi kulkeva magneettivuo muuttuu. Luvussa on kolme asiaa. Magneettivuo on $\\Phi = BA$. Induktiolaki on $e_\\text{ka} = -N \\cdot \\Delta\\Phi : \\Delta t$, ja jännite on vuon kuvaajan kulmakerroin. Liikkuvan tangon jännite $e = vBl$ johdetaan tangon elektroneihin kohdistuvasta magneettisesta voimasta. Simulaatiossa käämi kulkee kenttäalueen läpi, ja kuvaajat $\\Phi(t)$ ja $e(t)$ piirtyvät.",
+  "contribution": "Käämiin syntyy jännite vain, kun sen läpi kulkeva magneettivuo muuttuu. Luvussa on kolme asiaa. Magneettivuo on $\\Phi = BA$. Induktiolaki on $e_\\text{ka} = -N \\cdot \\Delta\\Phi : \\Delta t$. Siinä $\\Delta\\Phi : \\Delta t$ on vuon kuvaajan kulmakerroin. Liikkuvan tangon jännite $e = vBl$ johdetaan tangon elektroneihin kohdistuvasta magneettisesta voimasta. Simulaatiossa käämi kulkee kenttäalueen läpi, ja kuvaajat $\\Phi(t)$ ja $e(t)$ piirtyvät.",
   "learn": [
     "laskemaan magneettivuon ja käämiin syntyvän induktiojännitteen induktiolain avulla.",
     "päättelemään induktiojännitteen magneettivuon kuvaajan kulmakertoimesta.",

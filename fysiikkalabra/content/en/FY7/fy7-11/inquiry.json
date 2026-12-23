@@ -83,7 +83,7 @@
         {
           "text": "East, with your back to the sun, towards the rain.",
           "correct": true,
-          "feedback": "Correct. In the droplets, light is reflected from the back surface and returns towards the sun, turned by about $42^\\circ$. A rainbow therefore appears as a circle around the antisolar point, the shadow of your own head, on the side opposite the sun."
+          "feedback": "Correct. In the droplets, light is reflected from the back surface and returns towards the sun at an angle of about $42^\\circ$ to the direction from which the light came. A rainbow therefore appears as a circle around the antisolar point, the shadow of your own head, on the side opposite the sun."
         },
         {
           "text": "West, around the sun, because the light comes from there.",

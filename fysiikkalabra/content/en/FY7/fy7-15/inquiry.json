@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "contribution": "Light is a transverse wave, so it can be polarised. On the core path the student finds with the simulation that a polariser halves unpolarised light whatever its position and that the light through a second film depends on the angle between the films and vanishes when they are crossed, and from a sample measurement that the light of a phone display is polarised. The student explains polarised sunglasses, displays and 3D glasses with the polarisation of reflected light. The calculations are an extension: Malus's law $I = I_0 \\cos^2\\theta$, Brewster's law $\\tan\\alpha_\\text{B} = n_2 : n_1$, the worked example, the fit of the measured data and their numerical tasks. The experiment with three polarisers is on the core path: a slanted third film between crossed ones lets light through again.",
+  "contribution": "Light is a transverse wave, so it can be polarised. On the core path the student finds with the simulation that a polariser halves unpolarised light whatever its position and that the light through a second film depends on the angle between the films and vanishes when they are crossed, and from a sample measurement that the light of a phone display is polarised. The student explains how polarised sunglasses reduce the glare of reflected light and how displays and 3D glasses make use of polarisation. The calculations are an extension: Malus's law $I = I_0 \\cos^2\\theta$, Brewster's law $\\tan\\alpha_\\text{B} = n_2 : n_1$, the worked example, the fit of the measured data and their numerical tasks. The experiment with three polarisers is on the core path: a slanted third film between crossed ones lets light through again.",
   "learn": [
     "explain what polarisation is and why it shows that light is a transverse wave.",
     "investigate and explain how one, two or three polarisers change the light that passes through.",
-    "use the polarisation of reflected light to explain why polarised glasses reduce glare and how displays and 3D glasses work."
+    "explain why polarised glasses reduce the glare of reflected light and how displays and 3D glasses make use of polarisation."
   ],
   "prior": [
     "Light is an electromagnetic wave whose electric field oscillates perpendicular to the direction of travel (chapter *Electromagnetic radiation and the black-body spectrum*)",
@@ -496,7 +496,7 @@
         },
         {
           "text": "Light travels in a vacuum, sound only in a medium.",
-          "feedback": "The difference is true, but it does not explain polarisation: a wave on a rope needs a medium, and it can still be polarised with a slit. That a wave can be polarised tells us that the oscillation is perpendicular to the direction of travel, that is, the wave is transverse."
+          "feedback": "The difference is real, but it does not explain polarisation: a wave on a rope needs a medium, and it can still be polarised with a slit. That a wave can be polarised tells us that the oscillation is perpendicular to the direction of travel, that is, the wave is transverse."
         }
       ]
     },

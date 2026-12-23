@@ -59,7 +59,7 @@
         },
         {
           "text": "Liike-energia pienenee, koska magneettinen voima osoittaa nopeudelle vastakkaiseen suuntaan ja jarruttaa.",
-          "feedback": "Jarruttava voima olisi nopeuden suuntainen. Magneettinen voima on kuitenkin aina kohtisuorassa nopeutta vastaan. Silloin se ei voi hidastaa hiukkasta. Se vain kaartaa hiukkasen radan ympyräksi."
+          "feedback": "Jarruttava voima olisi nopeudelle vastakkainen. Magneettinen voima on kuitenkin aina kohtisuorassa nopeutta vastaan. Silloin se ei voi hidastaa hiukkasta. Se vain kaartaa hiukkasen radan ympyräksi."
         },
         {
           "text": "Liike-energia pysyy samana, koska magneettinen voima on kohtisuorassa nopeutta vastaan eikä tee työtä.",
@@ -176,7 +176,7 @@
       "id": "fy7-2-L2-06",
       "level": 2,
       "core": true,
-      "text": "Massaspektrometrin ilmaisimelle osuu ioneja kolmeen kohtaan A, B ja C (esimerkkiaineisto). Ionit ovat magnesiumin ioneja. Kaikilla ioneilla on sama varaus $e$. Ne ovat kulkeneet nopeusvalitsimen läpi samalla vauhdilla. Ne kulkevat samassa magneettikentässä puoliympyrän. Siksi osumakohdan etäisyys raosta on radan halkaisija $d = 2r$. Kohdan A ionin massa tunnetaan: $24{,}0\\,\\text{u}$. Taulukossa on osumakohtien etäisyys raosta ja ilmaisimeen kertynyt osumien lukumäärä $N$. Osumien lukumäärä on verrannollinen siihen, kuinka suuri osuus isotoopilla on ionilähteessä.\n\na) Päättele osumakohtien B ja C ionien massat atomimassayksikköinä.\n\nb) Laske, kuinka monta prosenttia ioneista osui kohtaan A.\n\nAnna vastauskenttään kohdan b) tulos prosentteina.",
+      "text": "Massaspektrometrin ilmaisimelle osuu ioneja kolmeen kohtaan A, B ja C (esimerkkiaineisto). Ionit tulevat ionisuihkusta, joka muistuttaa magnesiumia. Kaikilla ioneilla on sama varaus $e$. Ne ovat kulkeneet nopeusvalitsimen läpi samalla vauhdilla. Ne kulkevat samassa magneettikentässä puoliympyrän. Siksi osumakohdan etäisyys raosta on radan halkaisija $d = 2r$. Kohdan A ionin massa tunnetaan: $24{,}0\\,\\text{u}$. Taulukossa on osumakohtien etäisyys raosta ja ilmaisimeen kertynyt osumien lukumäärä $N$. Osumien lukumäärä on verrannollinen siihen, kuinka suuri osuus isotoopilla on ionilähteessä.\n\na) Päättele osumakohtien B ja C ionien massat atomimassayksikköinä.\n\nb) Laske, kuinka monta prosenttia ioneista osui kohtaan A.\n\nAnna vastauskenttään kohdan b) tulos prosentteina.",
       "kind": [
         "data",
         "reasoning"

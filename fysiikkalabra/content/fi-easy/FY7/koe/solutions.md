@@ -161,7 +161,7 @@ Kun $B^2 = 6{,}4 \cdot 10^{-7}\,\text{T}^2$, jyrkimmälle suoralle $B^2 k = 1{,}
 ### Yleisiä virheitä
 - Virhepalkiksi merkitään säteen virhe $\pm 1\,\text{mm}$ sellaisenaan neliön $r^2$ kuvaajassa.
 - Kuvaajan kulmakerroin sekoitetaan ominaisvaraukseen. Oikein on $e/m_\text{e} = \tfrac{2}{B^2 k}$, ei $k$ eikä $\tfrac{k B^2}{2}$.
-- Epävarmuus lasketaan yhdestä pisteestä eikä ääriviivoista.
+- Epävarmuus arvioidaan vain yhdestä pisteestä eikä jyrkimmän ja loivimman suoran avulla.
 - Sanotaan, että magneettikenttä kiihdyttää elektronin nopeammaksi.
 
 ### Hyväksytään myös

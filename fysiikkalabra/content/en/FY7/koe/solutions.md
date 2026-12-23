@@ -161,7 +161,7 @@ With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190
 ### Yleisiä virheitä
 - The error of the radius, $\pm 1\,\text{mm}$, is marked as such as the error bar in the graph of the square $r^2$.
 - The slope of the graph is confused with the specific charge: $e/m_\text{e}$ is $\tfrac{2}{B^2 k}$, not $k$ or $\tfrac{k B^2}{2}$.
-- The uncertainty is calculated from one point and not from the extreme lines.
+- The uncertainty is estimated from one point and not from the extreme lines.
 - It is said that the magnetic field accelerates the electron to a higher speed.
 
 ### Hyväksytään myös

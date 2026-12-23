@@ -98,7 +98,7 @@
      "text": "Voimakas magneetti pudotetaan pystysuoran kuparisen putken läpi. Sen jälkeen se pudotetaan yhtä pitkän muoviputken läpi. Magneetti putoaa kupariputkessa paljon hitaammin kuin muoviputkessa. Mikä selitys on oikea?",
      "options": [
       "Kuparin tiheys on suuri, joten kupariputken sisällä oleva ilma vastustaa putoamista enemmän kuin muoviputken ilma.",
-      "Putken seinä saa magneetin sähkövaraukseen, ja varausten hylkiminen jarruttaa magneetin liikettä.",
+      "Putken seinä saa magneetin varautumaan sähköisesti, ja varausten hylkiminen jarruttaa magneetin liikettä.",
       "Kupari on ferromagneettista eli rautaa muistuttavan voimakkaasti magneettista, joten putki vetää magneettia ylöspäin ja hidastaa putoamista.",
       "Magneetin liike saa kupariin pyörrevirtoja eli kehässä kiertäviä virtoja. Niiden kenttä vastustaa liikettä, ja magneetin mekaaninen energia muuttuu sisäenergiaksi."
      ],
@@ -109,7 +109,7 @@
      "id": "f",
      "kind": "choice",
      "points": 2,
-     "text": "Kaksi suoraviivaista polarisaatiosuodinta on ristikkäin eli niiden läpäisysuunnat ovat kohtisuorassa toisiaan vastaan. Valoa ei pääse läpi. Kolmas samanlainen suodin asetetaan niiden väliin. Sen läpäisysuunta on $45^\\circ$:n kulmassa kumpaankin suuntaan nähden. Mitä tapahtuu?",
+     "text": "Kaksi lineaarista polarisaatiosuodinta on ristikkäin eli niiden läpäisysuunnat ovat kohtisuorassa toisiaan vastaan. Valoa ei pääse läpi. Kolmas samanlainen suodin asetetaan niiden väliin. Sen läpäisysuunta on $45^\\circ$:n kulmassa kumpaankin suuntaan nähden. Mitä tapahtuu?",
      "options": [
       "Osa valosta pääsee läpi. Keskimmäisen suotimen läpäissyt valo on polarisoitunut sen suuntaan, ja sillä on komponentti viimeisen suotimen läpäisysuunnassa.",
       "Valoa ei pääse läpi. Kolmas suodin vain vaimentaa valoa lisää, eikä se voi päästää läpi sitä, minkä kaksi ensimmäistä pysäyttivät.",

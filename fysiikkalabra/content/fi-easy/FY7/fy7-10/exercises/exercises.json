@@ -128,7 +128,7 @@
     {
       "id": "fy7-10-L2-03",
       "level": 2,
-      "text": "Valo kulkee kohtisuoraan $2{,}0\\,\\text{cm}$ paksun ikkunalasin läpi. Lasin taitekerroin on $1{,}52$. Kuinka paljon kauemmin valolta kuluu aikaa lasin läpi kuin saman matkan kulkemiseen ilmassa? Ilmassa valon nopeus on $3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Anna vastaus pikosekunteina, $1\\,\\text{ps} = 10^{-12}\\,\\text{s}$.",
+      "text": "Valo kulkee kohtisuoraan $2{,}0\\,\\text{cm}$ paksun ikkunalasin läpi. Lasin taitekerroin on $1{,}52$. Kuinka paljon kauemmin valolta kuluu aikaa lasin läpi kulkemiseen kuin saman matkan kulkemiseen ilmassa? Ilmassa valon nopeus on $3{,}00 \\cdot 10^{8}\\,\\text{m/s}$. Anna vastaus pikosekunteina, $1\\,\\text{ps} = 10^{-12}\\,\\text{s}$.",
       "answer": 34.6667,
       "unit": "ps",
       "tolerance": 0.02

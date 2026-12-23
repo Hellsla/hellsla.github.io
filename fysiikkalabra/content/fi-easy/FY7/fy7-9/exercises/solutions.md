@@ -263,7 +263,7 @@ Perusteltu johtopäätös on siis, että asetuksella 4 levyn absoluuttinen lämp
 ## fy7-9-L2-09
 **Annettu:** kuvaajan spektrikäyrä; uusi pintalämpötila $T_2 = 1000\,\text{K}$; Wienin siirtymälain vakio $b = 2{,}898 \cdot 10^{-3}\,\text{m} \cdot \text{K}$; kappale säteilee kuin musta kappale
 **Kysytty:** spektrin huipun siirtymä $\Delta\lambda = \lambda_2 - \lambda_1$ mikrometreinä
-**Periaate:** Mustan kappaleen spektrin huipun aallonpituus riippuu vain pintalämpötilasta (Wienin siirtymälaki). Alkuperäinen huippu luetaan kuvaajasta. Uusi huippu lasketaan lämpötilasta. Siirtymä on näiden kahden erotus.
+**Periaate:** Mustan kappaleen spektrin huipun aallonpituus riippuu vain pintalämpötilasta. Se on kääntäen verrannollinen lämpötilaan (Wienin siirtymälaki). Alkuperäinen huippu luetaan kuvaajasta. Uusi huippu lasketaan lämpötilasta. Siirtymä on näiden kahden erotus.
 **Kuvaajan lukeminen:** Käyrän korkein kohta on pystysuoralla ruudukon viivalla. Ruudukon viivojen väli on $0{,}2\,\mu\text{m}$. Viiva on yhden ruudun ($0{,}2\,\mu\text{m}$) luvun $1$ oikealla puolella. Siis $\lambda_1 = 1{,}2\,\mu\text{m}$.
 **Kaava:** $$\begin{aligned} \lambda_\text{max} T &= b \\ \lambda_2 &= \dfrac{b}{T_2} \\ \Delta\lambda &= \lambda_2 - \lambda_1 \\ \Delta\lambda &= \dfrac{b}{T_2} - \lambda_1 \end{aligned}$$
 **Muunnokset:** $\lambda_1 = 1{,}2\,\mu\text{m} = 1{,}2 \cdot 10^{-6}\,\text{m}$ ja lopuksi $1\,\mu\text{m} = 10^{-6}\,\text{m}$.

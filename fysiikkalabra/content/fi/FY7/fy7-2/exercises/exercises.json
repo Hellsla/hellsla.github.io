@@ -59,7 +59,7 @@
         },
         {
           "text": "Liike-energia pienenee, koska magneettinen voima osoittaa nopeudelle vastakkaiseen suuntaan ja jarruttaa.",
-          "feedback": "Jarruttava voima olisi nopeuden suuntainen, mutta magneettinen voima on aina kohtisuorassa nopeutta vastaan. Silloin se ei voi hidastaa hiukkasta, vaan kaartaa sen rataa ympyräksi."
+          "feedback": "Jarruttava voima olisi nopeudelle vastakkainen, mutta magneettinen voima on aina kohtisuorassa nopeutta vastaan. Silloin se ei voi hidastaa hiukkasta, vaan kaartaa sen rataa ympyräksi."
         },
         {
           "text": "Liike-energia pysyy samana, koska magneettinen voima on kohtisuorassa nopeutta vastaan eikä tee työtä.",

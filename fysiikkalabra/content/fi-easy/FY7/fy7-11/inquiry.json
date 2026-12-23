@@ -83,7 +83,7 @@
         {
           "text": "Itään, selkä aurinkoon päin, kohti sadetta.",
           "correct": true,
-          "feedback": "Oikein. Pisaroissa valo heijastuu takapinnasta ja palaa takaisin aurinkoa kohti, kääntyneenä noin $42^\\circ$. Siksi sateenkaari näkyy ympyränä vastapisteen eli oman pään varjon ympärillä, auringon vastakkaisella puolella."
+          "feedback": "Oikein. Pisaroissa valo heijastuu takapinnasta ja palaa takaisin aurinkoa kohti noin $42^\\circ$:n kulmassa siihen suuntaan nähden, josta valo tuli. Siksi sateenkaari näkyy ympyränä vastapisteen eli oman pään varjon ympärillä, auringon vastakkaisella puolella."
         },
         {
           "text": "Länteen, auringon ympärille, koska valo tulee sieltä.",
