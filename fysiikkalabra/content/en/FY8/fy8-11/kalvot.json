@@ -249,7 +249,7 @@
    "left": [
     {
      "fig": "kalvo/fuusio",
-     "crop": "30 45 540 270",
+     "crop": "10 55 555 270",
      "f": false
     }
    ],
