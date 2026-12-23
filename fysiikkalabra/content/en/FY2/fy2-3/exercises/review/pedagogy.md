@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 44145f9030584dc3
+CONTENT-HASH: 26ec72690e99d07f
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- exercises.json and solutions.md fy2-3-L1-09: 'hv' is the Finnish symbol; the text explains it as metric horsepower, but an English reader may expect 'hv (the Finnish symbol; hp in English)'.
 
 ## Checked
-- Reason options are now parallel in length and form; the correct one is no longer the most detailed.
-- Each distractor keeps one recognisable error and its own feedback still fits (energy as power, eating time only, multiplying).
-- L2 reasonableness: 30 kW / 2 kW = 15, correct.
+- L1-09: hv is used consistently in task and solution and is explained as metric horsepower; the student still looks up the conversion, answer unchanged.
+- L2-09: the added factor-3 rounding rule is clear, does not disclose the answer and agrees with the solution (about 10^2 W).

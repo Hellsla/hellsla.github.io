@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ea818c19a0632bad
+CONTENT-HASH: 61a2062324579270
 
 ## Blocking
 - none
@@ -8,5 +8,4 @@ CONTENT-HASH: ea818c19a0632bad
 - none
 
 ## Checked
-- Check 2: four short parallel options; correct one (heats conductors and air) is no longer cued by length.
-- Each distractor (vanishes, stored, returns to plant) is one misconception and its existing feedback still fits.
+- Third misconception: now states the real error (subtracting the percentage as if it were an amount of energy) and the following sentence repairs it; wording is clear and agrees with the previous paragraph.

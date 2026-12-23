@@ -32,6 +32,64 @@ They slow down the escape of the thermal radiation the ground emits, and they ra
 
 The problem is that the effect is getting stronger. When people add carbon dioxide and methane to the atmosphere, thermal radiation escapes more slowly and the mean temperature of the Earth rises. This long-term change is called **climate change**. Weather is the state of the atmosphere at a given moment and place; climate is the long-term average and variation of weather in an area, usually over at least thirty years. The concentration of carbon dioxide in the atmosphere has grown from about $280\,\text{ppm}$ (before industrialisation) to about $424\,\text{ppm}$ (global mean in 2024, WMO Greenhouse Gas Bulletin 2025). Even so, carbon dioxide is less than half a part per thousand of the air. A small share is enough, because nitrogen and oxygen, the main gases of the air, hardly absorb thermal radiation: it is the few greenhouse gas molecules that decide how easily thermal radiation escapes.
 
+The graph shows annual means from the Mauna Loa measuring station at five-year intervals (NOAA); the dashed line is the pre-industrial level.
+
+<svg data-fig="co2" viewBox="0 0 600 440" role="img" aria-label="Graph: the carbon dioxide concentration of the atmosphere at the Mauna Loa measuring station from 1960 to 2020 at five-year intervals. The concentration rises from 317 ppm to 414 ppm. A dashed line shows the pre-industrial level of 280 ppm. The vertical axis starts at 260 ppm, not at zero." style="max-width:100%;font-size:24px">
+  <line x1="125" y1="340" x2="125" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="240.5" y1="340" x2="240.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="355.5" y1="340" x2="355.5" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="471" y1="340" x2="471" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="308" x2="500" y2="308" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="243.5" x2="500" y2="243.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="179" x2="500" y2="179" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="114.5" x2="500" y2="114.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="96" y1="50" x2="500" y2="50" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="95" y1="340" x2="514" y2="340" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M526,340 L513,346 L513,334 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="341" x2="96" y2="36" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M96,24 L102,37 L90,37 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="125" y1="340" x2="125" y2="347" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="96" y="349.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1960$</div></foreignObject>
+  <line x1="240.5" y1="340" x2="240.5" y2="347" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="211.5" y="349.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1980$</div></foreignObject>
+  <line x1="355.5" y1="340" x2="355.5" y2="347" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="326.5" y="349.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2000$</div></foreignObject>
+  <line x1="471" y1="340" x2="471" y2="347" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="442" y="349.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$2020$</div></foreignObject>
+  <line x1="89" y1="308" x2="96" y2="308" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="293.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$280$</div></foreignObject>
+  <line x1="89" y1="243.5" x2="96" y2="243.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="229" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$320$</div></foreignObject>
+  <line x1="89" y1="179" x2="96" y2="179" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="164.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$360$</div></foreignObject>
+  <line x1="89" y1="114.5" x2="96" y2="114.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="100" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$400$</div></foreignObject>
+  <line x1="89" y1="50" x2="96" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <foreignObject x="39" y="35.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$440$</div></foreignObject>
+  <foreignObject x="110" y="15.5" width="87" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$c\ (\text{ppm})$</span></div></foreignObject>
+  <line x1="96" y1="308" x2="500" y2="308" stroke="#c92a2a" stroke-width="3" stroke-linecap="butt" stroke-dasharray="10 7"/>
+  <foreignObject x="156.5" y="273.5" width="332" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#c92a2a">$\text{pre-industrial level } 280\,\text{ppm}$</div></foreignObject>
+  <polyline points="125,248 153.5,243.5 182.5,233.5 211.5,225.5 240.5,212.5 269,201.5 298,188.5 327,177.5 355.5,163 384.5,146.5 413.5,130.5 442.5,113 471,92" fill="none" stroke="#1f2933" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="125" cy="248" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="153.5" cy="243.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="182.5" cy="233.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="211.5" cy="225.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="240.5" cy="212.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="269" cy="201.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="298" cy="188.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="327" cy="177.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="355.5" cy="163" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="384.5" cy="146.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="413.5" cy="130.5" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="442.5" cy="113" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <circle cx="471" cy="92" r="5" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="102.5" y="209.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$317$</div></foreignObject>
+  <foreignObject x="412" y="61.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$414$</div></foreignObject>
+  <foreignObject x="271" y="381.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{year}$</div></foreignObject>
+</svg>
+
+Source: NOAA Global Monitoring Laboratory and Scripps Institution of Oceanography, annual means from the Mauna Loa measuring station (gml.noaa.gov/ccgg/trends)
+
 The greenhouse effect is treated with calculations on the FY3 course in the chapter *Heat transfer, energy balance and climate change*. Here it is enough to understand what the gases do to radiation and where the extra gases come from.
 
 <figure class="unit-photo wide"><img src="pics/fy2/gistemp-2025-anomaly-map.webp" alt="A world map with colours from pale to dark red. The darkest red is in the northern regions. Below the map there is a colour scale from blue to red."><figcaption>The mean temperature of 2025 compared with the 1951–1980 average, according to NASA's GISTEMP data. Red means warmer than the reference period and blue colder. Grey (“no data” in the key) marks places with no measurements. The map is a visualisation of measured data, not a photograph.</figcaption></figure>
