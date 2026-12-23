@@ -8,7 +8,7 @@ import herolib as H
 
 h, c, e = 6.626e-34, 2.998e8, 1.602e-19
 E_eV = lambda lam_nm: h * c / (lam_nm * 1e-9) / e          # photon energy in eV from λ in nm
-W_NA, W_ZN = 2.28, 4.31
+W_NA, W_ZN = 2.36, 4.34
 UV = "#7048e8"                                              # ultraviolet drawn as violet (it has no colour of its own)
 
 
@@ -79,11 +79,11 @@ def energia():
     k, yb = 60, 222
     ytop = yb - W_NA * k
     f = Fig("fy81-energia", 304, "Energiakaavio mittakaavassa natriumille: alempi vaakaviiva on metallin heikoimmin sidotun elektronin energia, "
-            "ylempi 2,28 elektronivolttia korkeammalla energia, jolla elektroni juuri pääsee irti. Ero on irrotustyö W. Kolme "
+            "ylempi 2,36 elektronivolttia korkeammalla energia, jolla elektroni juuri pääsee irti. Ero on irrotustyö W. Kolme "
             "pystysuoraa fotoninuolta alkavat alemmalta viivalta, ja niiden pituus on fotonin energia hf. Punaisen valon "
             "fotoni, 650 nanometriä ja 1,91 elektronivolttia, jää viivan alle: hf on pienempi kuin W, eikä elektroni irtoa. "
-            "Vihreän valon fotoni, 544 nanometriä, ulottuu juuri viivalle: hf on yhtä suuri kuin W. Violetin valon fotoni, "
-            "405 nanometriä ja 3,06 elektronivolttia, ulottuu viivan yli; ylimenevä osa, 0,78 elektronivolttia, on "
+            "Vihreän valon fotoni, 525 nanometriä, ulottuu juuri viivalle: hf on yhtä suuri kuin W. Violetin valon fotoni, "
+            "405 nanometriä ja 3,06 elektronivolttia, ulottuu viivan yli; ylimenevä osa, 0,70 elektronivolttia, on "
             "elektronin suurin liike-energia E k max, merkitty sinisellä hakasella.")
     f.line(160, yb, 500, yb, INK, 2.5)
     f.line(160, ytop, 500, ytop, INK, 2.5, "8 6")
@@ -92,8 +92,8 @@ def energia():
     # W as a bracket on the right
     f.line(520, ytop, 520, yb, INK, 2); f.line(512, ytop, 528, ytop, INK, 2); f.line(512, yb, 528, yb, INK, 2)
     f.tex(532, (ytop + yb) / 2, "W", "start")
-    for x, lam, rel in ((200, 650, "<"), (320, 544, "="), (440, 405, ">")):
-        E = E_eV(lam) if lam != 544 else W_NA
+    for x, lam, rel in ((200, 650, "<"), (320, 525, "="), (440, 405, ">")):
+        E = E_eV(lam) if lam != 525 else W_NA
         col = spectral(lam)
         photon(f, x, yb - 8, x, yb - E * k, col, period=lam / 40, amp=5)
         electron(f, x, yb, 7)
@@ -113,8 +113,8 @@ def kuvaaja():
     hv = h / e * 1e14                                        # eV per 10^14 Hz
     f = Fig("fy81-kuvaaja", 400, "Kuvaaja mittakaavassa: irtoavien elektronien suurin liike-energia elektronivoltteina valon "
             "taajuuden funktiona, taajuusakseli nollasta 16 kertaa 10 potenssiin 14 hertsiin. Natriumin suora alkaa vaaka-"
-            "akselilta rajataajuudelta 5,5 kertaa 10 potenssiin 14 hertsiä ja nousee arvoon 4,3 elektronivolttia. Sinkin suora "
-            "alkaa rajataajuudelta 10,4 kertaa 10 potenssiin 14 hertsiä ja on natriumin suoran suuntainen. Rajataajuuden "
+            "akselilta rajataajuudelta 5,7 kertaa 10 potenssiin 14 hertsiä ja nousee arvoon 4,3 elektronivolttia. Sinkin suora "
+            "alkaa rajataajuudelta 10,5 kertaa 10 potenssiin 14 hertsiä ja on natriumin suoran suuntainen. Rajataajuuden "
             "alapuolella elektroneja ei irtoa. Natriumin suoralle on piirretty katkoviivoin kulmakerrointa kuvaava kolmio, ja "
             "merkintä kertoo, että kulmakerroin on Planckin vakio h.")
     ax = Axes(f, (96, 340), (420, 56), x=(0, 16), y=(0, 5), xticks=list(range(2, 17, 2)), yticks=[1, 2, 3, 4, 5],
@@ -200,7 +200,7 @@ FIGURES = {"hero": hero, "ilmio": ilmio, "energia": energia, "kuvaaja": kuvaaja,
 REUSE = {
     "hero": "decorative",
     "ilmio": "reveals: red light frees no electrons from zinc, ultraviolet frees them",
-    "energia": "reveals: for sodium hf < W at 650 nm, hf = W at 544 nm, E_k,max = 0,78 eV at 405 nm",
+    "energia": "reveals: for sodium hf < W at 650 nm, hf = W at 525 nm, E_k,max = 0,70 eV at 405 nm",
     "kuvaaja": "reveals: E_k,max(f) lines of sodium and zinc start at f0 = W/h and have slope h",
     "kuvaaja-ab": "safe: E_k,max(f) lines of two unnamed metals A and B on a grid, no f0 values or work functions written",
 }

@@ -305,7 +305,7 @@ Sienilajeilla on rihmasto eri syvyydellä, joten ne saavat cesiumia eri määrä
 
 Mittauksella on myös oma epävarmuutensa. Luotettava arvio vaatii monta näytettä samasta lajista ja paikasta.
 
-**Vastaus:** $40\,\%$ on jäljellä (tarkemmin $39{,}7\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska puoliintumisaika on annettu muodossa "noin $30\,\text{a}$".
+**Vastaus:** $40\,\%$ on jäljellä (tarkemmin $39{,}7\,\%$). Vastauksessa on kaksi merkitsevää numeroa, koska todellinen puoliintumisaika on $30{,}1\,\text{a}$ ja $30\,\text{a}$ on pyöristys.
 
 **Järkevyys:** Neljäkymmentä vuotta on vähän yli yksi puoliintumisaika ($30\,\text{a}$), mutta alle kaksi ($60\,\text{a}$). Jäljellä pitää siis olla alle $50\,\%$ ja yli $25\,\%$. Tulos $40\,\%$ on tällä välillä. Se sopii aineiston tietoon: cesium on yhä mitattavissa, mutta sen määrä on pienentynyt.
 
@@ -393,7 +393,7 @@ $$ eli $80\,\%$ kokonaisaktiivisuudesta. c) Hetkellä $12\,\text{h}$ pitkäikäi
 
 $$. Alkuaktiivisuus $800\,\text{MBq}$ on puolittunut kaksi kertaa ($12\,\text{h} = 2 \cdot 6{,}0\,\text{h}$): $\tfrac{800\,\text{MBq}}{4} = 200\,\text{MBq}$. Se täsmää.
 
-**Vastaus:** $2{,}68\,\text{d}$. Vastauksessa on kolme merkitsevää numeroa kuten taulukon aktiivisuuksissa.
+**Vastaus:** noin $2{,}7\,\text{d}$.
 
 **Järkevyys:** Tulos $2{,}68\,\text{d} = 64{,}4\,\text{h}$ on paljon pidempi kuin $6{,}0\,\text{h}$, kuten tehtävä vaatii. Kolmannella pisteparilla tulos pysyy lähes samana: $A(120\,\text{h}) = 55{,}9\,\text{MBq}$ ja $A(168\,\text{h}) = 32{,}8\,\text{MBq}$ antavat $T_2 = \tfrac{48\,\text{h} \cdot 0{,}69315}{\ln 1{,}704} = 62{,}4\,\text{h} \approx 2{,}6\,\text{d}$. Se on lähellä tulosta, kun otetaan huomioon mittauspisteiden satunnainen vaihtelu.
 
