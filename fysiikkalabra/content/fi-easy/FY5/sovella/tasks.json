@@ -1,5 +1,5 @@
 {
-  "intro": "Neljä tehtävää kokoaa moduulin asiat yhteen: kiertyminen ja tasapaino, ympyräliike ja gravitaatio, värähtely sekä aallot ja ääni. Jokaisessa tehtävässä päätät itse, mitkä mallit sopivat tilanteeseen. Perustelet myös valintasi.",
+  "intro": "Neljä tehtävää kokoaa moduulin asiat yhteen: kiertyminen ja tasapaino, ympyräliike ja gravitaatio, värähtely sekä aallot ja ääni. Jokaisessa tehtävässä päätät itse, mitkä mallit sopivat tilanteeseen. Perustelet myös valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
   "tasks": [
     {
       "id": "fy5-s1",
@@ -44,9 +44,9 @@
           "points": 3,
           "text": "Kuinka suuren kuorman nosturi saa nostaa, kun vaunu on puomin kärjessä?",
           "answer": {
-            "value": 2580,
+            "value": 2540,
             "unit": "kg",
-            "tolerance": 0.04
+            "tolerance": 0.016
           },
           "criteria": [
             {
@@ -70,7 +70,7 @@
           "id": "c",
           "kind": "word",
           "points": 4,
-          "text": "Työmaan mestari ehdottaa: ”Lisätään vastapainoon pari tonnia, niin puomin kärjestä voi nostaa raskaampia kuormia.” Arvioi ehdotusta.",
+          "text": "Työmaan mestari ehdottaa: ”Lisätään vastapainoon pari tonnia, niin puomin kärjestä voi nostaa raskaampia kuormia.” Arvioi ehdotusta laskemalla. Kuinka paljon vastapainoa voi enintään lisätä? Kuinka suuri kärjen suurin kuorma silloin on?",
           "criteria": [
             {
               "text": "Kirjoitin, että suurempi vastapaino kasvattaa puomin kärjen suurinta kuormaa. Se pienentää kuorman puolelle jäävää kokonaismomenttia.",
@@ -213,7 +213,7 @@
           "answer": {
             "value": 1.9e+27,
             "unit": "kg",
-            "tolerance": 0.04
+            "tolerance": 0.06
           },
           "criteria": [
             {
@@ -372,7 +372,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Käsin otetun ajan epävarmuus on noin $0{,}2\\,\\text{s}$. Kun mitataan kymmenen jaksoa, jaksonajan epävarmuus on vain $0{,}02\\,\\text{s}$. Pisteet poikkeavat suorasta enintään noin $0{,}005\\,\\text{s}^2$. Satunnainen vaihtelu ei siis selitä pystyakselin leikkauskohtaa $0{,}028\\,\\text{s}^2$."
+              "detail": "Pisteet poikkeavat suorasta enintään noin $0{,}005\\,\\text{s}^2$. Satunnainen vaihtelu ei siis selitä pystyakselin leikkauskohtaa $0{,}028\\,\\text{s}^2$."
             },
             {
               "key": "error_sources",
@@ -434,7 +434,7 @@
       "rasti": true,
       "source": "example",
       "source_note": "Pilli, signaali ja mittaustulos on keksitty esimerkiksi.",
-      "text": "Urkujen rakentaja tarkistaa kirkon urkujen uutta pilliä. Pilli on putki, joka on avoin molemmista päistä. Mikrofoni muuttaa pillin äänen sähköiseksi signaaliksi. Signaalin kuvaaja on alla.\n\nUrut viritettiin, kun kirkon lämpötila oli $20{,}0\\,{}^\\circ\\text{C}$ ja äänen nopeus ilmassa $343\\,\\text{m/s}$. Äänen nopeus ilmassa pienenee noin $0{,}6\\,\\text{m/s}$, kun lämpötila laskee yhden asteen.",
+      "text": "Urkujen rakentaja tarkistaa kirkon urkujen uutta pilliä. Pilli on putki, joka on avoin molemmista päistä. Mikrofoni muuttaa pillin äänen sähköiseksi signaaliksi. Signaalin kuvaaja on alla.\n\nUrut viritettiin, kun kirkon lämpötila oli $20{,}0\\,{}^\\circ\\text{C}$ ja äänen nopeus ilmassa $343\\,\\text{m/s}$. Signaali mitattiin virityksen aikana. Äänen nopeus ilmassa pienenee noin $0{,}6\\,\\text{m/s}$, kun lämpötila laskee yhden asteen.",
       "figure": "fy5-sovella/fy5-s4-signal",
       "parts": [
         {
@@ -445,7 +445,7 @@
           "answer": {
             "value": 250,
             "unit": "Hz",
-            "tolerance": 0.02
+            "tolerance": 0.04
           },
           "criteria": [
             {

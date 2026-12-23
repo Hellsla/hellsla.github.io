@@ -61,7 +61,7 @@
       "choices": [
         {
           "text": "Maan gravitaatio on $400\\,\\text{km}$:n korkeudella niin heikko, että astronauttiin ei vaikuta juuri mitään voimaa.",
-          "feedback": "Gravitaatio ei ole heikentynyt paljon. Etäisyys Maan keskipisteestä kasvaa vain noin $6\\,\\%$. Siksi gravitaatiovoima on yhä noin $88\\,\\%$ maanpinnan arvosta. Astronautti leijuu, vaikka voima vaikuttaa."
+          "feedback": "Gravitaatio ei ole heikentynyt paljon. Etäisyys Maan keskipisteestä kasvaa vain noin $6\\,\\%$. Siksi gravitaatiovoima on yhä noin $89\\,\\%$ maanpinnan arvosta. Astronautti leijuu, vaikka voima vaikuttaa."
         },
         {
           "text": "Gravitaatiovoima ja asemaa ulospäin vetävä keskipakovoima ovat yhtä suuret ja kumoavat toisensa.",

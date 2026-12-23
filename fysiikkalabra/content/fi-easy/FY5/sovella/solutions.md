@@ -448,7 +448,7 @@ Altistus on todennäköisesti pienempi kuin d-kohdan arvio. Vain mittaus kuitenk
 ### Hyväksytään myös
 - a-kohdassa jaksonajan voi lukea myös kahden tai kolmen jakson kestosta. Vastaukset $240\text{–}260\,\text{Hz}$ hyväksytään. Tämä täyttää rastit *Otin jaksonajaksi koko toistuvan…* (a) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (a).
 - c-kohdassa vastaukset $5\,\text{Hz}$ ja $5{,}2\,\text{Hz}$ hyväksytään. Muutoksen voi laskea myös suhteesta $\dfrac{\Delta f}{f} = \dfrac{\Delta v}{v}$. Tämä täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
-- d-kohdassa tason muutoksen voi laskea myös intensiteeteistä: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8{,}8}$ ja $I_2 = 4I_1$. Tämä täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
+- d-kohdassa tason muutoksen voi laskea myös intensiteeteistä: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8{,}8}$ ja $I_2 = 4I_1$. Tämä täyttää rastit *Kirjoitin, että kun etäisyys puolittuu…* (d), *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
 
 ### Yleisiä virheitä
 - a-kohdassa jaksonajaksi otetaan kahden vierekkäisen huipun väli $2{,}0\,\text{ms}$. Silloin taajuudeksi saadaan $500\,\text{Hz}$.

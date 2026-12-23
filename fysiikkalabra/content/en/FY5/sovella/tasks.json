@@ -1,5 +1,5 @@
 {
-  "intro": "Four tasks bring the module together: rotation and equilibrium, circular motion and gravitation, oscillation, and waves and sound. In each one you decide which models fit the situation and justify your choice.",
+  "intro": "Four tasks bring the module together: rotation and equilibrium, circular motion and gravitation, oscillation, and waves and sound. In each one you decide which models fit the situation and justify your choice. In the calculation tasks, also briefly assess whether the result is reasonable.",
   "tasks": [
     {
       "id": "fy5-s1",
@@ -44,9 +44,9 @@
           "points": 3,
           "text": "How large a load may the crane lift when the trolley is at the tip of the jib?",
           "answer": {
-            "value": 2580,
+            "value": 2540,
             "unit": "kg",
-            "tolerance": 0.04
+            "tolerance": 0.016
           },
           "criteria": [
             {
@@ -70,7 +70,7 @@
           "id": "c",
           "kind": "word",
           "points": 4,
-          "text": "The site foreman suggests: \"Let's add a couple of tonnes to the counterweight so that heavier loads can be lifted from the tip of the jib.\" Evaluate the suggestion.",
+          "text": "The site foreman suggests: \"Let's add a couple of tonnes to the counterweight so that heavier loads can be lifted from the tip of the jib.\" Evaluate the suggestion by calculating. How much can be added to the counterweight at most, and how large is the greatest load at the tip then?",
           "criteria": [
             {
               "text": "I wrote that a larger counterweight increases the greatest load at the tip, because it reduces the total moment on the side of the load.",
@@ -213,7 +213,7 @@
           "answer": {
             "value": 1.9e+27,
             "unit": "kg",
-            "tolerance": 0.04
+            "tolerance": 0.06
           },
           "criteria": [
             {
@@ -372,7 +372,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "An uncertainty of about $0.2\\,\\text{s}$ in hand timing is only $0.02\\,\\text{s}$ in the period when ten periods are timed, and the points deviate from the line by at most about $0.005\\,\\text{s}^2$, so random variation does not explain the intercept of $0.028\\,\\text{s}^2$ on the vertical axis."
+              "detail": "The points deviate from the line by at most about $0.005\\,\\text{s}^2$, so random variation does not explain the intercept of $0.028\\,\\text{s}^2$ on the vertical axis."
             },
             {
               "key": "error_sources",
@@ -434,7 +434,7 @@
       "rasti": true,
       "source": "example",
       "source_note": "The pipe, the signal and the measurement result are made-up examples.",
-      "text": "An organ builder is checking a new pipe of a church organ. The pipe is a tube open at both ends. A microphone converts the sound of the pipe into an electrical signal, whose graph is below.\n\nThe organ was tuned when the temperature of the church was $20.0\\,{}^\\circ\\text{C}$ and the speed of sound in air was $343\\,\\text{m/s}$. The speed of sound in air decreases by about $0.6\\,\\text{m/s}$ when the temperature falls by one degree.",
+      "text": "An organ builder is checking a new pipe of a church organ. The pipe is a tube open at both ends. A microphone converts the sound of the pipe into an electrical signal, whose graph is below.\n\nThe organ was tuned when the temperature of the church was $20.0\\,{}^\\circ\\text{C}$ and the speed of sound in air was $343\\,\\text{m/s}$. The signal was measured during the tuning. The speed of sound in air decreases by about $0.6\\,\\text{m/s}$ when the temperature falls by one degree.",
       "figure": "fy5-sovella/fy5-s4-signal",
       "parts": [
         {
@@ -445,7 +445,7 @@
           "answer": {
             "value": 250,
             "unit": "Hz",
-            "tolerance": 0.02
+            "tolerance": 0.04
           },
           "criteria": [
             {

@@ -44,7 +44,7 @@ Kun suureet ovat SI-yksiköissä ja $r = 1{,}0\,\text{m}$, voima on $F = 6{,}674
 
 Siis $F \approx 2{,}4 \cdot 10^{-7}\,\text{N}$.
 
-Luku $2{,}4$ on lähempänä lukua $1$ kuin lukua $10$. Siksi suuruusluokka on $10^{-7}\,\text{N}$. Voima on niin pieni, ettei sitä huomaa.
+Kerroin $2{,}4$ on alle $3$. Siksi suuruusluokka on $10^{-7}\,\text{N}$. Voima on niin pieni, ettei sitä huomaa.
 
 Vaihtoehto $10^{-11}\,\text{N}$ syntyy, jos etäisyys sijoitetaan senttimetreinä ($2{,}4 \cdot 10^{-11}\,\text{N}$). Vaihtoehto $10^{-1}\,\text{N}$ syntyy, jos massat sijoitetaan grammoina ($0{,}24\,\text{N}$).
 
@@ -376,7 +376,7 @@ Vaaka-akselilla on langan pituus $l\ (\text{m})$ ja pystyakselilla $T^2\ (\text{
 **Kuvaajan lukeminen:** Suoralta luetaan pisteet $(0{,}10\,\text{m};\ 0{,}49\,\text{s}^2)$ ja $(1{,}30\,\text{m};\ 5{,}31\,\text{s}^2)$.
 **Kaava:** $k = \dfrac{\Delta (T^2)}{\Delta l}$ ja $g = \dfrac{4\pi^2}{k}$
 **Muunnokset:** Ei tarvita.
-**Sijoitus:** $k = \dfrac{5{,}31\,\text{s}^2 - 0{,}49\,\text{s}^2}{1{,}30\,\text{m} - 0{,}10\,\text{m}} \approx 4{,}02\,\tfrac{\text{s}^2}{\text{m}}$ ja $g = \dfrac{4\pi^2}{4{,}02\,\text{s}^2/\text{m}} \approx 9{,}83\,\tfrac{\text{m}}{\text{s}^2}$
+**Sijoitus:** $k = \dfrac{5{,}31\,\text{s}^2 - 0{,}49\,\text{s}^2}{1{,}30\,\text{m} - 0{,}10\,\text{m}} \approx 4{,}017\,\tfrac{\text{s}^2}{\text{m}}$ ja $g = \dfrac{4\pi^2}{4{,}017\,\text{s}^2/\text{m}} \approx 9{,}83\,\tfrac{\text{m}}{\text{s}^2}$
 **Vastaus:** Mittauksen mukaan putoamiskiihtyvyys on noin $9{,}8\,\text{m/s}^2$.
 **Järkevyys:** Tulos poikkeaa taulukkoarvosta $9{,}81\,\text{m/s}^2$ vain noin $0{,}2\,\%$. Pienimmän neliösumman suora antaa saman kulmakertoimen $4{,}02\,\tfrac{\text{s}^2}{\text{m}}$. Se on laskettu niin, että pisteiden pystysuorien etäisyyksien neliöiden summa suorasta on mahdollisimman pieni.
 
@@ -484,7 +484,7 @@ Aallon nopeus kielessä on vakio. Siksi vain näitä aallonpituuksia vastaavat t
 **Kaava:** $v = \dfrac{2d}{t}$
 **Muunnokset:** Ei tarvita.
 **Sijoitus:** $v = \dfrac{2 \cdot 15{,}0\,\text{m}}{0{,}090\,\text{s}} \approx 333\,\tfrac{\text{m}}{\text{s}}$
-**Vastaus:** Ääni kulkee ajassa $t$ seinään ja takaisin eli matkan $2d$. Ensimmäisen mittauksen mukaan äänen nopeus on noin $333\,\text{m/s}$.
+**Vastaus:** Ääni kulkee ajassa $t$ seinään ja takaisin eli matkan $2d$. Ensimmäisen mittauksen mukaan äänen nopeus on noin $330\,\text{m/s}$ (laskimen arvo $333\,\text{m/s}$).
 **Järkevyys:** Äänen nopeus ilmassa on noin $330$–$345\,\text{m/s}$, joten tulos on uskottava. Jos kerrointa $2$ ei käytettäisi, nopeudeksi tulisi noin $167\,\text{m/s}$. Se on selvästi liian pieni.
 
 ### b)

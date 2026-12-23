@@ -44,7 +44,7 @@ When the quantities are in SI units and $r = 1.0\,\text{m}$, the force is $F = 6
 
 So $F \approx 2.4 \cdot 10^{-7}\,\text{N}$.
 
-The number $2.4$ is closer to $1$ than to $10$, so the order of magnitude is $10^{-7}\,\text{N}$, so small that it cannot be noticed.
+The factor $2.4$ is less than $3$, so the order of magnitude is $10^{-7}\,\text{N}$, so small that it cannot be noticed.
 
 The option $10^{-11}\,\text{N}$ arises if the distance is substituted in centimetres ($2.4 \cdot 10^{-11}\,\text{N}$), and $10^{-1}\,\text{N}$ if the masses are substituted in grams ($0.24\,\text{N}$).
 
@@ -372,7 +372,7 @@ The horizontal axis shows the length of the string $l\ (\text{m})$ and the verti
 **Reading the graph:** The points $(0.10\,\text{m};\ 0.49\,\text{s}^2)$ and $(1.30\,\text{m};\ 5.31\,\text{s}^2)$ are read from the line.
 **Formula:** $k = \dfrac{\Delta (T^2)}{\Delta l}$ and $g = \dfrac{4\pi^2}{k}$
 **Conversions:** Not needed.
-**Substitution:** $k = \dfrac{5.31\,\text{s}^2 - 0.49\,\text{s}^2}{1.30\,\text{m} - 0.10\,\text{m}} \approx 4.02\,\tfrac{\text{s}^2}{\text{m}}$ and $g = \dfrac{4\pi^2}{4.02\,\text{s}^2/\text{m}} \approx 9.83\,\tfrac{\text{m}}{\text{s}^2}$
+**Substitution:** $k = \dfrac{5.31\,\text{s}^2 - 0.49\,\text{s}^2}{1.30\,\text{m} - 0.10\,\text{m}} \approx 4.017\,\tfrac{\text{s}^2}{\text{m}}$ and $g = \dfrac{4\pi^2}{4.017\,\text{s}^2/\text{m}} \approx 9.83\,\tfrac{\text{m}}{\text{s}^2}$
 **Answer:** According to the measurement the free-fall acceleration is about $9.8\,\text{m/s}^2$.
 **Reasonableness:** The result differs from the table value $9.81\,\text{m/s}^2$ by only about $0.2\,\%$. A least-squares line gives the same slope $4.02\,\tfrac{\text{s}^2}{\text{m}}$.
 
@@ -480,7 +480,7 @@ Because the speed of the wave on the string is constant, only the frequencies $f
 **Formula:** $v = \dfrac{2d}{t}$
 **Conversions:** Not needed.
 **Substitution:** $v = \dfrac{2 \cdot 15.0\,\text{m}}{0.090\,\text{s}} \approx 333\,\tfrac{\text{m}}{\text{s}}$
-**Answer:** In the time $t$ the sound travels to the wall and back, that is the distance $2d$. According to the first measurement the speed of sound is about $333\,\text{m/s}$.
+**Answer:** In the time $t$ the sound travels to the wall and back, that is the distance $2d$. According to the first measurement the speed of sound is about $330\,\text{m/s}$ (calculator value $333\,\text{m/s}$).
 **Reasonableness:** The speed of sound in air is about $330$–$345\,\text{m/s}$, so the result is believable. Without the factor $2$ the speed would be about $167\,\text{m/s}$, which is clearly too small.
 
 ### b)

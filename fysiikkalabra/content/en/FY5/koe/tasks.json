@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: moment and equilibrium, uniform circular motion, gravitation and satellites, oscillations, wave motion, and sound and noise.\n\nUse $g = 9.81\\,\\text{m/s}^2$ for the free-fall acceleration, $\\gamma = 6.674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ for the gravitational constant and $I_0 = 1.0 \\cdot 10^{-12}\\,\\text{W/m}^2$ for the threshold of hearing.\n\nIn the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: moment and equilibrium, uniform circular motion, gravitation and satellites, oscillations, wave motion, and sound and noise.\n\nUse $g = 9.81\\,\\text{m/s}^2$ for the free-fall acceleration, $\\gamma = 6.674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ for the gravitational constant and $I_0 = 1.0 \\cdot 10^{-12}\\,\\text{W/m}^2$ for the threshold of hearing.\n\nIn the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.\n\nIn the calculation tasks, also briefly assess whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -284,7 +284,7 @@
      "id": "c",
      "kind": "calc",
      "points": 3,
-     "text": "The diver walks from the tip of the board towards the rear end. How does the force from the bolt change? How far from the rear end A must the diver stand for the force from the bolt to be zero?",
+     "text": "The diver walks from the tip of the board towards the rear end. How does the force from the bolt change? Justify. How far from the rear end A must the diver stand for the force from the bolt to be zero?",
      "answer": {
       "value": 0.667,
       "unit": "m",
@@ -292,7 +292,7 @@
      },
      "criteria": [
       {
-       "text": "I wrote that the force from the bolt decreases because the lever arm of the diver's force about B gets shorter, and that above the support the board's weight still requires it.",
+       "text": "I wrote that the force from the bolt decreases because the lever arm of the diver's force about B gets shorter.",
        "tag": "concept",
        "points": 1
       },
@@ -623,7 +623,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Slope about $4.02\\,\\text{s}^2/\\text{m}$ and $g \\approx 9.83\\,\\text{m/s}^2$."
+       "detail": "Slope about $4.017\\,\\text{s}^2/\\text{m}$ and $g \\approx 9.83\\,\\text{m/s}^2$."
       },
       {
        "key": "units_precision",
@@ -860,7 +860,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$v \\approx 333\\,\\text{m/s}$."
+       "detail": "$v \\approx 330\\,\\text{m/s}$ or $333\\,\\text{m/s}$."
       }
      ]
     },
@@ -1181,7 +1181,7 @@
      "id": "e",
      "kind": "calc",
      "points": 5,
-     "text": "The organiser considers buying, instead of earplugs, ear defenders for the place $10\\,\\text{m}$ in front of the stage; their real attenuation is $25\\,\\text{dB}$ and a radio can be listened to through them. Calculate the dose that the ear defenders give in a four-hour shift. Recommend a solution to the organiser on the basis of your calculations, and assess which assumptions of the model limit the reliability of the estimate.",
+     "text": "The organiser considers buying, instead of earplugs, ear defenders for the place $10\\,\\text{m}$ in front of the stage; their real attenuation is $25\\,\\text{dB}$ and a radio can be listened to through them. Calculate the dose that the ear defenders give in a four-hour shift. Recommend a solution to the organiser on the basis of the calculations of parts b–e, and also take into account breaks without protectors. Name two assumptions of the model that limit the reliability of the estimate, and say how they affect the result.",
      "answer": {
       "value": 9.9,
       "unit": "%",

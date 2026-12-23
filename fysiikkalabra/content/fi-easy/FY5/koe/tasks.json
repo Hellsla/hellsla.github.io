@@ -1,5 +1,5 @@
 {
- "intro": "Koe kattaa koko moduulin: momentti ja tasapaino, tasainen ympyräliike, gravitaatio ja satelliitit, värähtelyt, aaltoliike sekä ääni ja melu.\n\nKäytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$, gravitaatiovakiona arvoa $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ ja kuulokynnyksenä arvoa $I_0 = 1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$. Kuulokynnys on hiljaisin ääni, jonka ihminen kuulee.\n\nSamasta virheestä menetät pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket loput vaiheet oikein, saat pisteet niistä vaiheista.",
+ "intro": "Koe kattaa koko moduulin: momentti ja tasapaino, tasainen ympyräliike, gravitaatio ja satelliitit, värähtelyt, aaltoliike sekä ääni ja melu.\n\nKäytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$, gravitaatiovakiona arvoa $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$ ja kuulokynnyksenä arvoa $I_0 = 1{,}0 \\cdot 10^{-12}\\,\\text{W/m}^2$. Kuulokynnys on hiljaisin ääni, jonka ihminen kuulee.\n\nSamasta virheestä menetät pisteitä vain kerran. Jos jatkat laskua väärällä välituloksella mutta lasket loput vaiheet oikein, saat pisteet niistä vaiheista.\n\nArvioi laskutehtävissä lyhyesti myös, onko tulos järkevä.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -284,7 +284,7 @@
      "id": "c",
      "kind": "calc",
      "points": 3,
-     "text": "Hyppääjä kävelee laudan kärjestä takapäätä kohti. Miten pultin voima muuttuu? Kuinka kaukana takapäästä A hyppääjän on seistävä, jotta pultin voima on nolla?",
+     "text": "Hyppääjä kävelee laudan kärjestä takapäätä kohti. Miten pultin voima muuttuu? Perustele. Kuinka kaukana takapäästä A hyppääjän on seistävä, jotta pultin voima on nolla?",
      "answer": {
       "value": 0.667,
       "unit": "m",
@@ -292,7 +292,7 @@
      },
      "criteria": [
       {
-       "text": "Kirjoitin, että pultin voima pienenee, koska hyppääjän voiman varsi tuen B suhteen lyhenee. Tuen kohdallakin laudan paino vaatii vielä pultin voiman.",
+       "text": "Kirjoitin, että pultin voima pienenee, koska hyppääjän voiman varsi tuen B suhteen lyhenee.",
        "tag": "concept",
        "points": 1
       },
@@ -623,7 +623,7 @@
       {
        "key": "calculation",
        "points": 1,
-       "detail": "Kulmakerroin noin $4{,}02\\,\\text{s}^2/\\text{m}$ ja $g \\approx 9{,}83\\,\\text{m/s}^2$."
+       "detail": "Kulmakerroin noin $4{,}017\\,\\text{s}^2/\\text{m}$ ja $g \\approx 9{,}83\\,\\text{m/s}^2$."
       },
       {
        "key": "units_precision",
@@ -860,7 +860,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$v \\approx 333\\,\\text{m/s}$."
+       "detail": "$v \\approx 330\\,\\text{m/s}$ tai $333\\,\\text{m/s}$."
       }
      ]
     },
@@ -1181,7 +1181,7 @@
      "id": "e",
      "kind": "calc",
      "points": 5,
-     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat kokonaan peittävät kuulonsuojaimet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua laskujesi perusteella. Arvioi, mitkä mallin oletukset rajoittavat arvion luotettavuutta.",
+     "text": "Järjestäjä harkitsee, että lavan eteen $10\\,\\text{m}$:n päähän hankitaan tulppien sijaan kupusuojaimet eli korvat kokonaan peittävät kuulonsuojaimet. Niiden todellinen vaimennus on $25\\,\\text{dB}$, ja niiden läpi voi kuunnella radiopuhelinta. Laske kupusuojainten antama annos neljän tunnin vuorosta. Suosittele järjestäjälle ratkaisua b–e-kohtien laskujen perusteella. Ota huomioon myös tauot ilman suojaimia. Nimeä kaksi mallin oletusta, jotka rajoittavat arvion luotettavuutta. Kerro, miten ne vaikuttavat tulokseen.",
      "answer": {
       "value": 9.9,
       "unit": "%",

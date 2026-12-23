@@ -61,7 +61,7 @@
       "choices": [
         {
           "text": "Earth's gravity at an altitude of $400\\,\\text{km}$ is so weak that hardly any force acts on the astronaut.",
-          "feedback": "Gravity has not weakened much: the distance from the centre of the Earth grows by only about $6\\,\\%$, so the gravitational force is still about $88\\,\\%$ of its value at the surface. The astronaut floats even though the force acts."
+          "feedback": "Gravity has not weakened much: the distance from the centre of the Earth grows by only about $6\\,\\%$, so the gravitational force is still about $89\\,\\%$ of its value at the surface. The astronaut floats even though the force acts."
         },
         {
           "text": "The gravitational force and the centrifugal force pulling the station outwards are equal and cancel each other.",

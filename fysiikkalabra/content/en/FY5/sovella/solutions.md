@@ -448,7 +448,7 @@ The exposure is probably smaller than the estimate of part d, but only a measure
 ### Hyväksytään myös
 - In part a the period can also be read from the duration of two or three periods; answers of $240\text{–}260\,\text{Hz}$ are accepted. This earns the ticks *I took the period…* (a) and *I wrote the unit…* (a).
 - In part c the answers $5\,\text{Hz}$ and $5.2\,\text{Hz}$ are accepted. The change can also be calculated from the ratio $\dfrac{\Delta f}{f} = \dfrac{\Delta v}{v}$. This earns the ticks *I substituted the values…* (c) and *I wrote the unit…* (c).
-- In part d the change of level can also be calculated from the intensities: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8.8}$ and $I_2 = 4I_1$. This earns the ticks *I wrote the starting…* (d) and *I wrote the unit…* (d).
+- In part d the change of level can also be calculated from the intensities: $I_1 = 10^{-12}\,\tfrac{\text{W}}{\text{m}^2} \cdot 10^{8.8}$ and $I_2 = 4I_1$. This earns the ticks *I wrote that halving the distance quadruples the intensity…* (d), *I wrote the starting…* (d) and *I wrote the unit…* (d).
 
 ### Yleisiä virheitä
 - In part a the distance between two adjacent peaks, $2.0\,\text{ms}$, is taken as the period, which wrongly gives a frequency of $500\,\text{Hz}$.

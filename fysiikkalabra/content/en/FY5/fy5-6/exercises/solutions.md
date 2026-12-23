@@ -105,8 +105,8 @@ The rotation period of Mars is almost the same as that of the Earth, but its mas
 **Find:** the change in the orbital speed $\Delta v = v_2 - v_1$ in metres per second
 **Principle:** The orbit stays nearly a circle all the time, so at both altitudes the orbital speed is the circular-orbit speed determined by gravity. Braking lowers the orbit, and the circular-orbit speed is greater lower down, so the station ends up moving faster.
 **Formula:** $$\begin{aligned} \Sigma F &= m a_\text{n} \\ \gamma\dfrac{Mm}{r^2} &= m\dfrac{v^2}{r} \\ v &= \sqrt{\dfrac{\gamma M}{r}} \\ \Delta v &= v_2 - v_1 \\ v_1 &= \sqrt{\dfrac{\gamma M}{R + h_1}} \\ v_2 &= \sqrt{\dfrac{\gamma M}{R + h_2}} \end{aligned}$$
-**Conversions:** $r_1 = 6771\,\text{km} = 6.771 \cdot 10^{6}\,\text{m}$, $r_2 = 6769\,\text{km} = 6.769 \cdot 10^{6}\,\text{m}$, and $\gamma M = 3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. The two speeds are almost equal and their difference is only about one metre per second, so intermediate results are not rounded before the subtraction: the speeds are calculated to two decimal places and only then subtracted.
-**Substitution:** $v_1 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.771 \cdot 10^{6}\,\text{m}}} = 7671.03\,\text{m/s}$, $v_2 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.769 \cdot 10^{6}\,\text{m}}} = 7672.17\,\text{m/s}$, so $\Delta v = 7672.17\,\text{m/s} - 7671.03\,\text{m/s} = 1.13\,\text{m/s}$
+**Conversions:** $r_1 = 6771\,\text{km} = 6.771 \cdot 10^{6}\,\text{m}$, $r_2 = 6769\,\text{km} = 6.769 \cdot 10^{6}\,\text{m}$, and $\gamma M = 3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2$. The two speeds are almost equal and their difference is only about one metre per second, so intermediate results are not rounded before the subtraction: the speeds are calculated to three decimal places and only then subtracted.
+**Substitution:** $v_1 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.771 \cdot 10^{6}\,\text{m}}} = 7671.033\,\text{m/s}$, $v_2 = \sqrt{\dfrac{3.98438 \cdot 10^{14}\,\text{m}^3/\text{s}^2}{6.769 \cdot 10^{6}\,\text{m}}} = 7672.166\,\text{m/s}$, so $\Delta v = 7672.166\,\text{m/s} - 7671.033\,\text{m/s} = 1.133\,\text{m/s}$
 **Answer:** The orbital speed increases by about $1.13\,\text{m/s}$. Three significant figures as in the mass of the Earth $5.97 \cdot 10^{24}\,\text{kg}$: the altitudes are here treated as exact values of the model, because the task gives no measurement uncertainty for them.
 
 The difference of $2\,\text{km}$ between altitudes measured to the nearest kilometre would have only one significant figure, and the result would be about $1\,\text{m/s}$.
@@ -128,12 +128,12 @@ The real rotation period, about $24\,\text{h}$, is about $17$ times longer, so w
 
 ## fy5-6-L1-06
 **Find:** why the astronaut floats on the space station although the gravity of the Earth acts on him or her.
-**Principle:** At the altitude of the station the distance from the centre of the Earth is about $6\,\%$ greater than at the surface, so the gravitational force is still about $88\,\%$ of its value at the surface.
+**Principle:** At the altitude of the station the distance from the centre of the Earth is about $6\,\%$ greater than at the surface, so the gravitational force is still about $89\,\%$ of its value at the surface.
 
 The station and the astronaut move under gravity alone with the same acceleration, that is, they are in free fall. Weightlessness means the absence of a normal force, not the absence of gravity.
 **Model answer:** The astronaut and the station are in free fall with the same acceleration, so the station does not push the astronaut with a normal force. He or she floats inside the station although the gravitational force acts on him or her.
 
-The option saying that gravity is almost absent at that altitude is wrong, because the force is still about $88\,\%$ of its value at the surface.
+The option saying that gravity is almost absent at that altitude is wrong, because the force is still about $89\,\%$ of its value at the surface.
 
 The centrifugal force is not a force acting on the astronaut in an inertial frame, so it is not needed in the explanation: gravity is the only force and it is the net force of the circular motion, so the forces do not cancel each other.
 
