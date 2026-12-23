@@ -222,7 +222,7 @@
           },
           {
             "text": "Sekä kokonaisliikemäärä että liike-energia säilyvät joka rivillä.",
-            "feedback": "Katso liike-energian sarakkeita. Mallin arvoissa $E_\\text{k}$ on $0{,}072\\,\\text{J}$, mutta $E_\\text{k}'$ on vain $0{,}029$–$0{,}048\\,\\text{J}$. Liikemäärä säilyy, liike-energia ei."
+            "feedback": "Vertaa liike-energian saraketta alkuarvoon. Mallin arvoissa ennen törmäystä $E_\\text{k}$ oli $0{,}072\\,\\text{J}$, mutta $E_\\text{k}'$ on vain $0{,}029$–$0{,}048\\,\\text{J}$. Liikemäärä säilyy, liike-energia ei."
           },
           {
             "text": "Kokonaisliikemäärä pienenee, koska raskaampi vaunu 2 jarruttaa vaunua 1.",

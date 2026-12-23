@@ -526,7 +526,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Estimate the uncertainty of the coefficient of friction from the uncertainties of the measurements.",
+     "text": "Estimate the uncertainty of the coefficient of friction from the uncertainties of the measurements. Hint: Calculate the coefficient also at the extreme values of the measurements.",
      "answer": [
       {
        "name": "min",
@@ -568,7 +568,7 @@
      "id": "c",
      "kind": "word",
      "points": 3,
-     "text": "Which measurement affects the result more, the uncertainty of the speed or that of the distance? Suggest how the accuracy of this measurement could be improved.",
+     "text": "Which measurement affects the result more, the uncertainty of the speed or that of the distance? Suggest how the accuracy of this measurement could be improved. Hint: Calculate how much the coefficient changes when you change only one of the measured values.",
      "criteria": [
       {
        "text": "I compared the relative uncertainties: speed $2\\,\\%$ and distance about $2\\,\\%$.",

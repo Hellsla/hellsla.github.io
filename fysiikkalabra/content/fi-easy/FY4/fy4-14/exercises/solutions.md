@@ -222,10 +222,10 @@ a alas
 **Annettu:** $m = 60{,}0\,\text{kg}$, ilmanvastus $F_\text{v} = 1500\,\text{N}$, hyppääjä liikkuu alas; oppilaan tulos $2089\,\text{N}$; $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** kokonaisvoiman suuruus $\Sigma F$ yksikössä $\text{N}$ ja oppilaan virhe
 **Periaate:** Kokonaisvoima on kaikkien voimien summa. Sen suunta on kiihtyvyyden suunta, ei liikkeen suunta. Ilmanvastus osoittaa nopeutta vastaan eli ylös, vaikka hyppääjä liikkuu alas. Oppilas lisäsi ilmanvastuksen painoon. Hän ajatteli, että ilmanvastus osoittaa alas liikkeen mukana.
-**Voimakuvio:** Hyppääjä on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee alhaalta ylös alapintaan asti, ja se on painoa pidempi. Nopeus alas merkitään erikseen kuvion viereen.
+**Voimakuvio:** Hyppääjä on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee yläpinnasta ylös, koska se vaikuttaa pääosin varjoon. Se on painoa pidempi. Nopeus alas merkitään erikseen kuvion viereen.
 ```voimakuvio
 G 588,6
-F_v 1500 ylös työntö @ala
+F_v 1500 ylös työntö @ylä
 a ylös
 v alas
 ```
@@ -282,10 +282,10 @@ Väite, että kokonaisvoima osoittaa alas, koska liike on alas, sekoittaa voiman
 **Kysytty:** a) ilmanvastus $F_\text{v}$ hetkellä $t = 1{,}0\,\text{s}$ yksikössä $\text{N}$; b) ilmanvastus painon monikertana ja kokonaisvoiman suunta; c) ilmanvastus lopussa
 **Periaate:** Kiihtyvyys on nopeuden muutos jaettuna ajalla. Hetken $1{,}0\,\text{s}$ molemmin puolin olevat pisteet antavat kiihtyvyyden tälle hetkelle. Hyppääjään vaikuttavat vain paino ja ilmanvastus, joten Newtonin toinen laki antaa ilmanvastuksen. Kiihtyvyyden suunta kertoo kokonaisvoiman suunnan.
 **Kuvaajan lukeminen:** Luetaan taulukosta pisteet $(0{,}5\,\text{s};\, 33{,}0\,\text{m/s})$ ja $(1{,}5\,\text{s};\, 15{,}5\,\text{m/s})$. Ne ovat hetken $1{,}0\,\text{s}$ molemmin puolin. Nopeus pienenee, joten kulmakerroin eli kiihtyvyys on negatiivinen. Lopun nopeudet $5{,}7\,\text{m/s}$ ja $5{,}6\,\text{m/s}$ ovat lähes samat. Siellä kiihtyvyys on lähes nolla.
-**Voimakuvio:** Hyppääjä on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee alhaalta ylös alapintaan asti, ja se on selvästi painoa pidempi. Nopeus alas merkitään erikseen kuvion viereen.
+**Voimakuvio:** Hyppääjä on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee yläpinnasta ylös, koska se vaikuttaa pääosin varjoon. Se on selvästi painoa pidempi. Nopeus alas merkitään erikseen kuvion viereen.
 ```voimakuvio
 G 804,4
-F_v 2239 ylös työntö @ala
+F_v 2239 ylös työntö @ylä
 a ylös
 v alas
 ```

@@ -526,7 +526,7 @@
      "id": "b",
      "kind": "calc",
      "points": 4,
-     "text": "Arvioi kitkakertoimen epävarmuus. Käytä apuna mittausten epävarmuuksia.",
+     "text": "Arvioi kitkakertoimen epävarmuus. Käytä apuna mittausten epävarmuuksia. Vihje: Laske kerroin myös mittaustulosten ääriarvoilla eli suurimmilla ja pienimmillä arvoilla.",
      "answer": [
       {
        "name": "min",
@@ -568,7 +568,7 @@
      "id": "c",
      "kind": "word",
      "points": 3,
-     "text": "Kumman mittauksen epävarmuus vaikuttaa tulokseen enemmän: nopeuden vai matkan? Ehdota, miten tämän mittauksen tarkkuutta voisi parantaa.",
+     "text": "Kumman mittauksen epävarmuus vaikuttaa tulokseen enemmän: nopeuden vai matkan? Ehdota, miten tämän mittauksen tarkkuutta voisi parantaa. Vihje: Laske, kuinka paljon kerroin muuttuu, kun muutat vain toista mittaustulosta.",
      "criteria": [
       {
        "text": "Vertasin suhteellisia epävarmuuksia: nopeuden $2\\,\\%$ ja matkan noin $2\\,\\%$.",

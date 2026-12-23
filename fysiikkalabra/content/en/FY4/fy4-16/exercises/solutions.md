@@ -383,7 +383,7 @@ The decrease of potential energy is used up by the negative work of friction, fi
 
 On the slope the friction force comes from the free-body diagram, and its work is $-\mu_1 mg\cos\alpha\cdot L$.
 
-A longer slope would give more speed, so the sled stops next to the fence exactly at the maximum allowed length.
+A longer slope would give more speed, so at the maximum allowed length the sled stops exactly $5.0\,\text{m}$ before the fence.
 **Free-body diagram:** On the slope the sled as a rectangle along the slope: the weight $\overline{G}$ from the centre straight down, the normal force $\overline{N}$ perpendicularly out of the slope, $N = mg\cos\alpha$, and the sliding friction $\overline{F}_\mu$ up the slope.
 
 On the flat the weight down, the normal force up, equally long, and the friction backwards, and the friction is larger there because $\mu_2 > \mu_1$. The velocity is not drawn as a force.

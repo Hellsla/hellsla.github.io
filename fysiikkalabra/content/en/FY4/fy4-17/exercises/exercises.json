@@ -53,7 +53,7 @@
     {
       "id": "fy4-17-L1-04",
       "level": 1,
-      "text": "The total mass of a balloon and its gas is $5.00\\,\\text{g}$ and the volume of the balloon is $5.00\\,\\text{dm}^3$. The balloon is in room air with a density of $1.29\\,\\text{kg/m}^3$ (MAFY, $0^\\circ\\text{C}$). Draw the free-body diagram of the balloon. How large is the buoyant force on the balloon?",
+      "text": "The total mass of a balloon and its gas is $5.00\\,\\text{g}$ and the volume of the balloon is $5.00\\,\\text{dm}^3$. The balloon is outdoors in air at $0\\,{}^\\circ\\text{C}$ with a density of $1.29\\,\\text{kg/m}^3$ (MAFY). Draw the free-body diagram of the balloon. How large is the buoyant force on the balloon?",
       "answer": 0.0632745,
       "unit": "N",
       "tolerance": 0.02,
@@ -71,7 +71,7 @@
     {
       "id": "fy4-17-L1-06",
       "level": 1,
-      "text": "The table gives the reading of a spring scale when a metal body hangs in air and when it is at rest completely under water. The table is example data.\n\nCalculate the volume of the body. Answer in cubic decimetres.",
+      "text": "The table gives the reading of a spring scale when a body hangs in air and when it is at rest completely under water. The table is example data.\n\nCalculate the volume of the body. Answer in cubic decimetres.",
       "kind": [
         "data"
       ],

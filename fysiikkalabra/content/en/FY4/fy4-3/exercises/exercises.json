@@ -209,7 +209,7 @@
     {
       "id": "fy4-3-L2-06",
       "level": 2,
-      "text": "On an air track a cart glides straight with almost no friction. No horizontal force acts on the cart except a very small air resistance. A motion sensor measured the velocity of the cart. The table gives example data of the measurement.\n\na) Justify with Newton’s first law why no forward-pushing force needs to act on the cart.\n\nb) Calculate the mean of the velocity over the measurement and use it to find the distance travelled by the cart in $6.0\\,\\text{s}$.\n\nThe answer box takes the distance of part b).",
+      "text": "On an air track a cart glides straight with almost no friction. No horizontal force acts on the cart except a very small air resistance. A motion sensor measured the velocity of the cart. The table gives example data of the measurement.\n\na) Justify with Newton’s first law why no forward-pushing force needs to act on the cart.\n\nb) Calculate the mean of the velocity over the measurement. Assume that the cart continues at the same velocity, and find the distance travelled by the cart in $6.0\\,\\text{s}$.\n\nThe answer box takes the distance of part b).",
       "kind": [
         "data",
         "graph"

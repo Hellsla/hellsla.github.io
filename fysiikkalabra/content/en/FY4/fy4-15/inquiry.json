@@ -173,7 +173,7 @@
       "criteria": [
         "The answer says that the power of a hydropower plant is proportional to the head, and justifies this with the ratio of the powers and heads of the Vuoksi power plants.",
         "The answer explains that water falling from higher up has more potential energy per kilogram ($mgh$).",
-        "The answer says that the power of a wind turbine grows almost eightfold when the wind speed doubles, and uses values from the table.",
+        "The answer says that the power of a wind turbine grows about eightfold (about $8.9$ times in the table) when the wind speed doubles, and uses values from the table.",
         "The answer explains the eightfold growth by twice as much air flowing through each second and each kilogram having four times the kinetic energy."
       ],
       "model": "The water of the Vuoksi flows through both Tainionkoski and Imatra, so the flow rate is almost the same. The head of Imatra, $24\\,\\text{m}$, is about three times that of Tainionkoski, $7.8\\,\\text{m}$, and the power of Imatra, $192\\,\\text{MW}$, is about three times that of Tainionkoski, $62\\,\\text{MW}$. So the power is proportional to the head, because the potential energy $mgh$ of each kilogram of water is proportional to the height. In addition, the power grows when more water falls each second. When the wind speed of a wind turbine goes from $5\\,\\text{m/s}$ to $10\\,\\text{m/s}$, the power grows from $144\\,\\text{kW}$ to $1285\\,\\text{kW}$, about $8.9$ times. In a doubled wind twice as much air flows through the rotor each second, and each kilogram of air has four times as much kinetic energy $\\tfrac{1}{2}mv^2$, so the power grows about $2 \\cdot 4 = 8$ times."

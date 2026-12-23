@@ -133,7 +133,7 @@
    "id": "fy4-10-L2-05",
    "level": 2,
    "core": true,
-   "text": "On an air track cart A ($m_\\text{A} = 0.50\\,\\text{kg}$) moves to the right and collides with cart B ($m_\\text{B} = 0.30\\,\\text{kg}$) at rest. The collision was carried out in three different ways, and the velocities were measured with video analysis. Right is the positive direction, friction is neglected and the data is example data.\n\na) Calculate the total momentum before and after in each experiment. Is momentum conserved within the measurement accuracy?\n\nb) Calculate the kinetic energy before and after in experiments 1 and 2 and classify the collisions as elastic, perfectly inelastic or partially elastic.\n\nc) Calculate the fraction of the original kinetic energy that remains in experiment 3 and classify the collision.\n\nThe answer box takes the fraction of part c) as a percentage.",
+   "text": "On an air track cart A ($m_\\text{A} = 0.50\\,\\text{kg}$) moves to the right and collides with cart B ($m_\\text{B} = 0.30\\,\\text{kg}$) at rest. The collision was carried out in three different ways, and the velocities were measured with video analysis. Right is the positive direction, friction is neglected and the data is example data.\n\na) Calculate the total momentum before and after in each experiment. Is momentum conserved within the measurement accuracy?\n\nb) Calculate the kinetic energy before and after in experiments 1 and 2 and classify the collisions as elastic, inelastic or perfectly inelastic.\n\nc) Calculate the fraction of the original kinetic energy that remains in experiment 3 and classify the collision.\n\nThe answer box takes the fraction of part c) as a percentage.",
    "kind": [
     "data",
     "reasoning"

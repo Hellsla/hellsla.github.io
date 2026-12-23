@@ -274,9 +274,9 @@
       "level": 2,
       "text": "The graph shows the manufacturer's power curve of a wind turbine as points. The wind blows steadily at $7\\,\\text{m/s}$ for five days, that is $120\\,\\text{h}$. Read the electric power of the turbine at this speed from the graph. How much electrical energy does the turbine produce in this time, in megawatt-hours?",
       "figure": "fy4-15/tehokayra-pisteet",
-      "answer": 61.32,
+      "answer": 61,
       "unit": "MWh",
-      "tolerance": 0.02,
+      "tolerance": 0.05,
       "mistakes": [
         {"value": 61320, "feedback": "Check the unit: the energy was asked in megawatt hours."},
         {"value": 2.555, "feedback": "Check the unit of time. A megawatt hour is a megawatt times an hour."},
@@ -288,9 +288,9 @@
       "level": 2,
       "text": "The graph shows the manufacturer's power curve of a wind turbine as points. The wind speed rises from $9\\,\\text{m/s}$ to $12\\,\\text{m/s}$. Read the electric power at both speeds from the graph and calculate how many times larger the power becomes. Compare the result with the value that power proportional to the cube of the speed would give, and explain the difference.",
       "figure": "fy4-15/tehokayra-pisteet",
-      "answer": 1.6096,
+      "answer": 1.6,
       "unit": "",
-      "tolerance": 0.02,
+      "tolerance": 0.05,
       "mistakes": [
         {"value": 2.37, "feedback": "This is the ratio given by the cubic model. First the question asks for the ratio of the powers read from the graph."},
         {"value": 1.333, "feedback": "This is the ratio of the wind speeds. Read the powers from the graph and compare them."},

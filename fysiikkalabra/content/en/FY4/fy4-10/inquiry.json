@@ -222,7 +222,7 @@
           },
           {
             "text": "Both the total momentum and the kinetic energy are conserved on every row.",
-            "feedback": "Look at the kinetic energy columns: in the model's values $E_\\text{k}$ is $0.072\\,\\text{J}$, but $E_\\text{k}'$ is only $0.029$–$0.048\\,\\text{J}$. Momentum is conserved, kinetic energy is not."
+            "feedback": "Compare the kinetic energy column with the initial value: in the model's values, before the collision $E_\\text{k}$ was $0.072\\,\\text{J}$, but $E_\\text{k}'$ is only $0.029$–$0.048\\,\\text{J}$. Momentum is conserved, kinetic energy is not."
           },
           {
             "text": "The total momentum decreases, because the heavier cart 2 slows down cart 1.",

@@ -209,7 +209,7 @@
     {
       "id": "fy4-3-L2-06",
       "level": 2,
-      "text": "Ilmatyynyradalla kärry liukuu lähes kitkatta suoraan. Kärryyn ei kohdistu muuta vaakasuuntaista voimaa kuin hyvin pieni ilmanvastus. Liikeanturi mittasi kärryn nopeuden. Taulukossa on esimerkkiaineisto mittauksesta.\n\na) Perustele Newtonin ensimmäisellä lailla, miksi kärryyn ei tarvitse vaikuttaa eteenpäin työntävää voimaa.\n\nb) Laske nopeuden keskiarvo mittauksen ajalta ja sen avulla kärryn kulkema matka ajassa $6{,}0\\,\\text{s}$.\n\nVastauslaatikkoon tulee kohdan b) matka.",
+      "text": "Ilmatyynyradalla kärry liukuu lähes kitkatta suoraan. Kärryyn ei kohdistu muuta vaakasuuntaista voimaa kuin hyvin pieni ilmanvastus. Liikeanturi mittasi kärryn nopeuden. Taulukossa on esimerkkiaineisto mittauksesta.\n\na) Perustele Newtonin ensimmäisellä lailla, miksi kärryyn ei tarvitse vaikuttaa eteenpäin työntävää voimaa.\n\nb) Laske nopeuden keskiarvo mittauksen ajalta. Oleta, että kärry jatkaa samalla nopeudella, ja laske kärryn kulkema matka ajassa $6{,}0\\,\\text{s}$.\n\nVastauslaatikkoon tulee kohdan b) matka.",
       "kind": [
         "data",
         "graph"

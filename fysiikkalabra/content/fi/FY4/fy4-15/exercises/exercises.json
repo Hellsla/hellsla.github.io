@@ -274,9 +274,9 @@
       "level": 2,
       "text": "Kuvaajassa on tuulivoimalan valmistajan ilmoittama tehokäyrä pisteinä. Tuuli puhaltaa tasaisesti nopeudella $7\\,\\text{m/s}$ viiden vuorokauden ajan eli $120\\,\\text{h}$. Lue kuvaajasta voimalan sähköteho tällä nopeudella. Kuinka paljon sähköenergiaa voimala tuottaa tänä aikana megawattitunteina?",
       "figure": "fy4-15/tehokayra-pisteet",
-      "answer": 61.32,
+      "answer": 61,
       "unit": "MWh",
-      "tolerance": 0.02,
+      "tolerance": 0.05,
       "mistakes": [
         {"value": 61320, "feedback": "Tarkista yksikkö: energia pyydettiin megawattitunteina."},
         {"value": 2.555, "feedback": "Tarkista ajan yksikkö. Megawattitunti on megawatti kertaa tunti."},
@@ -288,9 +288,9 @@
       "level": 2,
       "text": "Kuvaajassa on tuulivoimalan valmistajan ilmoittama tehokäyrä pisteinä. Tuulen nopeus kasvaa arvosta $9\\,\\text{m/s}$ arvoon $12\\,\\text{m/s}$. Lue kuvaajasta sähköteho molemmilla nopeuksilla ja laske, kuinka monta kertaa suuremmaksi teho kasvaa. Vertaa tulosta arvoon, jonka antaisi teho verrannollisena nopeuden kolmanteen potenssiin, ja selitä ero.",
       "figure": "fy4-15/tehokayra-pisteet",
-      "answer": 1.6096,
+      "answer": 1.6,
       "unit": "",
-      "tolerance": 0.02,
+      "tolerance": 0.05,
       "mistakes": [
         {"value": 2.37, "feedback": "Tämä on kuutiomallin antama suhde. Ensin kysyttiin kuvaajasta luettujen tehojen suhdetta."},
         {"value": 1.333, "feedback": "Tämä on tuulennopeuksien suhde. Lue kuvaajasta tehot ja vertaa niitä."},

@@ -374,7 +374,7 @@
   {
    "id": "fy4-8-L2-09",
    "level": 2,
-   "text": "Kuvassa ovat kelkan energiat rinteen yläpäässä ja alapäässä. Kelkka lähtee levosta ja liukuu rinnettä pitkin matkan $6{,}0\\,\\text{m}$. Paino ja tukivoima eivät ole ainoita voimia: kelkkaan vaikuttaa myös vakiovoimainen kitka rinnettä vastaan. Ilmanvastus jätetään huomiotta. Kuinka suuri on kitkavoima?",
+   "text": "Kuvassa ovat kelkan energiat rinteen yläpäässä ja alapäässä. Kelkka lähtee levosta ja liukuu rinnettä pitkin matkan $6{,}0\\,\\text{m}$. Paino ja tukivoima eivät ole ainoita voimia: kelkkaan vaikuttaa myös suuruudeltaan vakio kitka, joka on liikkeen suuntaa vastaan. Ilmanvastus jätetään huomiotta. Kuinka suuri on kitkavoima?",
    "kind": [
     "data",
     "graph"

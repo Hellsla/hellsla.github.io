@@ -53,7 +53,7 @@
     {
       "id": "fy4-17-L1-04",
       "level": 1,
-      "text": "Ilmapallon ja sen kaasun yhteismassa on $5{,}00\\,\\text{g}$, ja pallon tilavuus on $5{,}00\\,\\text{dm}^3$. Pallo on huoneilmassa, jonka tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY, $0^\\circ\\text{C}$). Piirrä pallon voimakuvio. Kuinka suuri noste palloon kohdistuu?",
+      "text": "Ilmapallon ja sen kaasun yhteismassa on $5{,}00\\,\\text{g}$, ja pallon tilavuus on $5{,}00\\,\\text{dm}^3$. Pallo on ulkona $0\\,{}^\\circ\\text{C}$:n ilmassa. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY). Piirrä pallon voimakuvio. Kuinka suuri noste palloon kohdistuu?",
       "answer": 0.0632745,
       "unit": "N",
       "tolerance": 0.02,
@@ -71,7 +71,7 @@
     {
       "id": "fy4-17-L1-06",
       "level": 1,
-      "text": "Taulukossa on jousivaa'an lukema kahdessa tilanteessa. Ensin metallikappale riippuu ilmassa. Sitten kappale on kokonaan veden alla levossa. Taulukko on esimerkkiaineisto.\n\nLaske kappaleen tilavuus. Vastaa kuutiodesimetreinä.",
+      "text": "Taulukossa on jousivaa'an lukema kahdessa tilanteessa. Ensin kappale riippuu ilmassa. Sitten kappale on kokonaan veden alla levossa. Taulukko on esimerkkiaineisto.\n\nLaske kappaleen tilavuus. Vastaa kuutiodesimetreinä.",
       "kind": [
         "data"
       ],

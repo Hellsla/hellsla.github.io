@@ -291,22 +291,22 @@ The result is reasonable. The power of the wind is $P : \eta \approx 4.9\,\text{
 **Given:** the power curve as points, wind speed $v = 7\,\text{m/s}$, time $t = 120\,\text{h}$
 **Find:** the electrical energy $E$ in $\text{MWh}$
 **Principle:** When the wind blows steadily, the electric power stays constant, so the energy is power times time. The power is read from the manufacturer's power curve, which gives the electric power directly.
-**Reading the graph:** Find the speed $7\,\text{m/s}$ on the horizontal axis and read the height of the point there: $P = 511\,\text{kW}$.
+**Reading the graph:** Find the speed $7\,\text{m/s}$ on the horizontal axis and read the height of the point there: about $P = 510\,\text{kW}$.
 **Formula:** $E = Pt$
-**Conversions:** $P = 511\,\text{kW} = 0.511\,\text{MW}$, and the time is kept in hours, so the energy comes out in megawatt-hours.
-**Substitution:** $E = 0.511\,\text{MW} \cdot 120\,\text{h} = 61.32\,\text{MWh} \approx 61.3\,\text{MWh}$
-**Answer:** $61.3\,\text{MWh}$, three significant figures like the power $511\,\text{kW}$ read from the graph.
+**Conversions:** $P = 510\,\text{kW} = 0.51\,\text{MW}$, and the time is kept in hours, so the energy comes out in megawatt-hours.
+**Substitution:** $E = 0.51\,\text{MW} \cdot 120\,\text{h} = 61.2\,\text{MWh} \approx 61\,\text{MWh}$
+**Answer:** about $61\,\text{MWh}$, two significant figures, because the power can be read from the graph only to about two figures.
 **Reasonableness:** The power is about $0.5\,\text{MW}$ and the time about $100\,\text{h}$, so the energy is about $50\,\text{MWh}$. The energy is simply power times time only because the wind is assumed to be steady: in a varying wind the power changes all the time, and the power read at the mean speed does not give the correct energy.
 
 ## fy4-15-L2-10
 **Given:** the power curve as points, the wind speed rises from $9\,\text{m/s}$ to $12\,\text{m/s}$
 **Find:** the ratio $P_{12} : P_9$ and its comparison with the cubic model
 **Principle:** The reference power of the wind is proportional to the cube of the speed, so with a constant efficiency the electric power would be too. The power curve of a real turbine shows how the electric power really changes.
-**Reading the graph:** At $9\,\text{m/s}$ the height of the point is $P_9 = 1017\,\text{kW}$ and at $12\,\text{m/s}$ it is $P_{12} = 1637\,\text{kW}$. The curve is already bending towards the rated power $1650\,\text{kW}$.
+**Reading the graph:** At $9\,\text{m/s}$ the height of the point is about $P_9 = 1020\,\text{kW}$ and at $12\,\text{m/s}$ it is about $P_{12} = 1640\,\text{kW}$. The curve is already bending towards the rated power $1650\,\text{kW}$.
 **Formula:** the real ratio $k = \dfrac{P_{12}}{P_9}$ and the ratio of the cubic model $k_\text{model} = \left(\dfrac{v_2}{v_1}\right)^3$
 **Conversions:** Both powers are in $\text{kW}$, so the unit cancels and no conversion is needed.
-**Substitution:** $\dfrac{P_{12}}{P_9} = \dfrac{1637\,\text{kW}}{1017\,\text{kW}} = 1.6096$ and the model: $\left(\dfrac{12\,\text{m/s}}{9\,\text{m/s}}\right)^3 = 2.370$
-**Answer:** the power becomes about $1.61$ times larger, three significant figures like the powers read. The cubic model would give $2.37$ times.
+**Substitution:** $\dfrac{P_{12}}{P_9} = \dfrac{1640\,\text{kW}}{1020\,\text{kW}} = 1.608 \approx 1.6$ and the model: $\left(\dfrac{12\,\text{m/s}}{9\,\text{m/s}}\right)^3 = 2.370$
+**Answer:** the power becomes about $1.6$ times larger, two significant figures, because the powers can be read from the graph only to about two figures. The cubic model would give $2.37$ times.
 **Reasonableness:** The difference arises because the power of the turbine approaches the rated power $1650\,\text{kW}$, which the generator cannot exceed, and the blades are turned to let part of the wind pass. Then the efficiency falls and the cubic model no longer holds.
 
 In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the power grows almost as the cube.

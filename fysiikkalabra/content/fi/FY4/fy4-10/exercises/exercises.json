@@ -133,7 +133,7 @@
    "id": "fy4-10-L2-05",
    "level": 2,
    "core": true,
-   "text": "Ilmatyynyradalla vaunu A ($m_\\text{A} = 0{,}50\\,\\text{kg}$) liikkuu oikealle ja törmää levossa olevaan vaunuun B ($m_\\text{B} = 0{,}30\\,\\text{kg}$). Törmäys toteutettiin kolmella eri tavalla, ja nopeudet mitattiin videoanalyysillä. Oikealle on positiivinen suunta, kitka jätetään huomiotta ja aineisto on esimerkkiaineisto.\n\na) Laske kokonaisliikemäärä ennen ja jälkeen jokaisessa kokeessa. Säilyykö liikemäärä mittaustarkkuuden rajoissa?\n\nb) Laske kokeiden 1 ja 2 liike-energia ennen ja jälkeen ja luokittele törmäykset kimmoisiksi, täysin kimmottomiksi tai osittain kimmoisiksi.\n\nc) Laske kokeessa 3 jäljellä oleva osuus alkuperäisestä liike-energiasta ja luokittele törmäys.\n\nVastauslaatikkoon tulee osan c) osuus prosentteina.",
+   "text": "Ilmatyynyradalla vaunu A ($m_\\text{A} = 0{,}50\\,\\text{kg}$) liikkuu oikealle ja törmää levossa olevaan vaunuun B ($m_\\text{B} = 0{,}30\\,\\text{kg}$). Törmäys toteutettiin kolmella eri tavalla, ja nopeudet mitattiin videoanalyysillä. Oikealle on positiivinen suunta, kitka jätetään huomiotta ja aineisto on esimerkkiaineisto.\n\na) Laske kokonaisliikemäärä ennen ja jälkeen jokaisessa kokeessa. Säilyykö liikemäärä mittaustarkkuuden rajoissa?\n\nb) Laske kokeiden 1 ja 2 liike-energia ennen ja jälkeen ja luokittele törmäykset kimmoisiksi, kimmottomiksi tai täysin kimmottomiksi.\n\nc) Laske kokeessa 3 jäljellä oleva osuus alkuperäisestä liike-energiasta ja luokittele törmäys.\n\nVastauslaatikkoon tulee osan c) osuus prosentteina.",
    "kind": [
     "data",
     "reasoning"
