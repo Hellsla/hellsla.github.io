@@ -156,6 +156,11 @@ def tube():
     return f.svg()
 
 
+def clear(svg):
+    """The figure without its pale backdrop: the background is the slide's own colour (teacher, B 825)."""
+    return re.sub(r'(<rect\b[^>]*?)fill="#eef5f9"', r'\1fill="none"', svg)
+
+
 def summary():
     f = Fig("kal13-sum", 480, "Kolme perustaajuuden kuviota allekkain: kieli, molemmista päistä avoin putki ja toisesta päästä "
             "suljettu putki.", size=36)
@@ -164,7 +169,7 @@ def summary():
     _pipe(f, 40, 378, 400, 55, lambda u: math.cos(math.pi * u / 2), True, (1.0,))
     for y, lab in ((80, r"L = \tfrac{\lambda}{2}"), (240, r"L = \tfrac{\lambda}{2}"), (400, r"L = \tfrac{\lambda}{4}")):
         f.tex(430, y, lab, "start", w=170)
-    return f.svg()
+    return clear(f.svg())
 
 
 FIGURES = {"title": title, "opt-big": opt_big, "opt-three": opt_three, "opt-two": opt_two, "opt-mess": opt_mess,

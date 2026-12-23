@@ -3,6 +3,7 @@ the first wave water blue, the second violet, their sum ink; velocity arrows blu
 import math
 import pathlib
 import importlib.util
+import re
 from figlib import Fig, INK, MUTED, WHITE, RULE, WATER, WATER_LIGHT, GLASS, IRON, METAL_EDGE, n
 
 VIOLET = "#7048e8"
@@ -26,7 +27,6 @@ def string(f, y, x0, x1, pulses, color=INK, w=5):
 def title():
     f = Fig("kal12-title", 460, "Aaltoallas ylhäältä: kaksi vierekkäistä lähdettä, joista leviävät ympyränmuotoiset aallot menevät toistensa päälle.", size=34)
     f.defs_add('<clipPath id="kal12-title-clip"><rect x="70" y="0" width="460" height="460" rx="24"/></clipPath>')
-    f.rect(70, 0, 460, 460, GLASS, rx=24)
     g = []
     for sx in (240, 360):
         for k in range(1, 11):
@@ -55,8 +55,13 @@ def _page(name):
         Fig.tex = tex
 
 
+def clear(svg):
+    """The figure without its pale backdrop: the background is the slide's own colour (teacher, B 825)."""
+    return re.sub(r'(<rect\b[^>]*?)fill="#eef5f9"', r'\1fill="none"', svg)
+
+
 def pattern():
-    return _page("pattern")
+    return clear(_page("pattern"))
 
 
 def conditions():

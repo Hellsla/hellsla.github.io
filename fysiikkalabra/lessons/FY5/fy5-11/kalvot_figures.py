@@ -84,7 +84,7 @@ def huygens_why():
 
 def title():
     f = Fig("kal-title", 470, "Aaltoallas ylhäältä: suorat aaltorintamat tulevat seinän rakoon; kysymysmerkki raon takana.", width=460, size=36)
-    f.rect(0, 0, 460, 470, GLASS, None, 0, 16)
+    f.rect(0, 0, 460, 470, "none", None, 0, 16)
     for y in (40, 90, 140, 190):
         front(f, 20, y, 440, y, 5)
     f.tex(230, 345, r"\text{?}", "middle", INK, 120, 100)
@@ -135,7 +135,7 @@ def rope_start():
 def huygens_front():
     """A plane front, wavelet sources on it, and the new front touching every wavelet."""
     f = Fig("kal-huyg", 470, "Huygensin periaate: tasoaallon rintaman pisteistä lähtee alkeisaaltoja, ja uusi rintama sivuaa niitä.", size=34)
-    f.rect(0, 0, 600, 470, GLASS, None, 0, 14)
+    f.rect(0, 0, 600, 470, "none", None, 0, 14)
     x0, r = 170, 170
     front(f, x0, 30, x0, 390, 5)
     for y in (90, 150, 210, 270, 330):
@@ -143,7 +143,7 @@ def huygens_front():
         f.circle(x0, y, 8, INK)
     front(f, x0 + r, 30, x0 + r, 390, 5)
     f.arrow(x0, 210, x0 + r - 4, 210, INK, 3, 16)
-    f.rect(x0 + 36, 158, 66, 40, GLASS, None, 0, 6)
+    f.rect(x0 + 36, 158, 66, 40, "none", None, 0, 6)
     f.tex(x0 + 69, 178, "vt", "middle", INK, 36, 70)
     f.tex(140, 430, r"\text{rintama nyt}", "middle", INK, 34, 240)
     f.tex(430, 430, r"\text{uusi rintama}", "middle", INK, 34, 260)
@@ -155,7 +155,7 @@ def breakwater():
     f = Fig("kal-bw", 420, "Aallonmurtaja ylhäältä: suorat aaltorintamat lähestyvät seinää ja muodostavat sen kanssa 50 asteen kulman.", size=34)
     yw, a = 330, 50
     f.defs_add('<clipPath id="kal-bwclip"><rect x="0" y="0" width="600" height="330"/></clipPath>')
-    f.rect(0, 0, 600, yw, GLASS, None, 0, 14)
+    f.rect(0, 0, 600, yw, "none", None, 0, 14)
     wall_h(f, 0, 600, yw, 32)
     s, c = math.sin(math.radians(a)), math.cos(math.radians(a))
     f.add('<g clip-path="url(#kal-bwclip)">')
@@ -192,7 +192,7 @@ def breakwater_sol():
 
 def _gap_panel(f, x0, half_w, label, q):
     xc, yw = x0 + 145, 190
-    f.rect(x0, 56, 290, 374, GLASS, None, 0, 10)
+    f.rect(x0, 56, 290, 374, "none", None, 0, 10)
     for y in (66, 118, 170):   # spacing 52 = 2,0 cm at 26 units per cm, as the gaps
         front(f, x0 + 10, y, x0 + 280, y, 5)
     wall_h(f, x0, xc - half_w, yw - 9, 18); wall_h(f, xc + half_w, x0 + 290, yw - 9, 18)
@@ -216,7 +216,7 @@ def gap_setup():
 
 
 def _harbour(f, spread):
-    f.rect(0, 0, 600, 440, GLASS, None, 0, 14)
+    f.rect(0, 0, 600, 440, "none", None, 0, 14)
     for y in (30, 110, 190):
         front(f, 20, y, 580, y, 5)
     f.arrow(60, 40, 60, 176, VELOCITY, 8, 26)
@@ -246,6 +246,15 @@ def harbour_sol():
     return f.svg()
 
 
+def clear(svg):
+    """The figure without its pale backdrop: the background is the slide's own colour (teacher, B 825)."""
+    return re.sub(r'(<rect\b[^>]*?)fill="#eef5f9"', r'\1fill="none"', svg)
+
+
+def rintamat(): return clear(_page("rintamat"))
+
+
 FIGURES = {"title": title, "opt-up": opt_up, "opt-down": opt_down, "opt-none": opt_none, "opt-small": opt_small, "rope-start": rope_start,
            "huygens-front": huygens_front, "breakwater": breakwater, "breakwater-sol": breakwater_sol, "gap-setup": gap_setup,
-           "harbour": harbour, "harbour-sol": harbour_sol, "diffraction": diffraction, "law": law, "rope-ends": rope_ends, "huygens-why": huygens_why}
+           "harbour": harbour, "harbour-sol": harbour_sol, "diffraction": diffraction, "law": law, "rope-ends": rope_ends, "huygens-why": huygens_why, "rintamat": rintamat}
+FIGURES = {name: (lambda draw=draw: clear(draw())) for name, draw in FIGURES.items()}

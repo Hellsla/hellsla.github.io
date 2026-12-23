@@ -33,7 +33,6 @@ def _trestle(f, x, top, ground):
 
 def title():
     f = Fig("kal2-title", 500, "Lankku kahden maalauspukin päällä, maalipurkki ulokkeella. Alla lankun ja purkin voimakuvio: painot alas ja tukivoimat ylös.", width=520, size=32)
-    f.rect(0, 0, 520, 500, GLASS, None, 0, 18)
     f.rect(0, 210, 520, 40, GOOD_LIGHT)
     X = lambda x: 40 + 110 * x
     top = 112
@@ -44,7 +43,6 @@ def title():
     f.rect(bx - 25, top - 60, 50, 24, HOT)
     f.rect(bx - 32, top - 86, 64, 10, RULE, INK, 2, 3)
     # the force diagram of the plank, box 10 kg at 3,5 m
-    f.rect(0, 250, 520, 250, WHITE, None, 0, 18)
     GL, Gk = 20 * g, 10 * g
     N2 = (GL * 1.5 + Gk * 3.0) / 2.5; N1 = GL + Gk - N2
     cy, hh = 340, 11
