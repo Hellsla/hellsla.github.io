@@ -9,7 +9,7 @@
       "unit": "µT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 251.3, "feedback": "Lausekkeesta puuttuu tekijä π. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
+        {"value": 251.3, "feedback": "Lausekkeesta puuttuu tekijä $\\pi$. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
       ]
     },
     {
@@ -32,7 +32,7 @@
       "unit": "µT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 31.42, "feedback": "Lausekkeesta puuttuu tekijä π. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
+        {"value": 31.42, "feedback": "Lausekkeesta puuttuu tekijä $\\pi$. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
       ]
     },
     {
@@ -43,7 +43,7 @@
       "unit": "mT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3142, "feedback": "Lausekkeesta puuttuu tekijä π. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
+        {"value": 0.3142, "feedback": "Lausekkeesta puuttuu tekijä $\\pi$. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
       ]
     },
     {
@@ -369,7 +369,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 6.062, "feedback": "Kateettien suhde on väärin päin. Piirrä kolmio ja merkitse annettu kulma: kumpi kenttä on sen vastainen kateetti?"},
-        {"value": 3.5, "feedback": "Käytit johtimen kenttänä Maan kenttää sellaisenaan. Neula kääntyy vain 30°: mitä se kertoo kenttien suuruuksista?"},
+        {"value": 3.5, "feedback": "Käytit johtimen kenttänä Maan kenttää sellaisenaan. Neula kääntyy vain $30^\\circ$: mitä se kertoo kenttien suuruuksista?"},
         {"value": 1.75, "feedback": "Tarkista trigonometrinen funktio. Kumpikin tunnettu ja kysytty kenttä on kolmion kateetti."}
       ]
     },

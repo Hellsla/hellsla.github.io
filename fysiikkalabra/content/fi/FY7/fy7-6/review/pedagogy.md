@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ee37d22a94fd1467
+CONTENT-HASH: 83e629cd45d55d44
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:42 — the three-step direction section has no figure of the rails, rod, field and current; add a small one beside the steps.
-- inquiry.json:49 — "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper and aluminium ordering before the student commits — move it to the feedback.
+- inquiry.json:49 — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper and aluminium ordering before the student commits — move it to the feedback.
 
 ## Checked
-- Delta only: "raon välisessä seinässä" is now "raon ympärillä olevassa seinässä"; meaningful Finnish, resolves the earlier Polish.
-- The sentence fits its paragraph (slit cuts the currents around the tube, smaller ones remain, braking does not vanish); no term or claim changed, nothing disclosed early.
-- The rest of the lesson is as approved earlier; exercises not judged.
+- Delta only: "at ordinary speeds" added to the speed dependence of the braking force, in the brake paragraph and the summary; both places agree.
+- The qualifier reads naturally and fits the following near-standstill sentence; no new concept the student needs, nothing disclosed early.
+- Exercises not judged here.

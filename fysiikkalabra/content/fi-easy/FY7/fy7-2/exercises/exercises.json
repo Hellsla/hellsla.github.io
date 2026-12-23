@@ -44,7 +44,7 @@
       "unit": "10⁻¹³ N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.204, "feedback": "Unohdit kulman. Voima riippuu siitä, missä kulmassa virta tai nopeus on kenttään nähden."},
+        {"value": 3.204, "feedback": "Unohdit kulman. Voima riippuu siitä, missä kulmassa nopeus on kenttään nähden."},
         {"value": 2.775, "feedback": "Käytit kosinia. Mieti, millä kulmalla voima on suurin ja millä nolla. Valitse funktio sen mukaan."}
       ]
     },
@@ -95,7 +95,7 @@
       "unit": "ns",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.2843, "feedback": "Laskusta puuttuu 2π. Kuinka pitkän matkan elektroni kulkee yhdellä kierroksella?"}
+        {"value": 0.2843, "feedback": "Laskusta puuttuu $2\\pi$. Kuinka pitkän matkan elektroni kulkee yhdellä kierroksella?"}
       ]
     },
     {
@@ -121,7 +121,7 @@
       "unit": "cm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4.57, "feedback": "Tarkista nopeus. Liike-energian kaavassa on 1/2."}
+        {"value": 4.57, "feedback": "Tarkista nopeus. Liike-energian kaavassa on $\\tfrac{1}{2}$."}
       ]
     },
     {
@@ -152,7 +152,7 @@
       "unit": "mm/s",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 0.2089, "feedback": "Unohdit putoamiskiihtyvyyden g. Massa ei ole voima. Miten paino lasketaan?"}
+        {"value": 0.2089, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
       ]
     },
     {
@@ -433,7 +433,7 @@
       "unit": "MHz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 143.6, "feedback": "Tarkista 2π. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
+        {"value": 143.6, "feedback": "Tarkista $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
       ]
     },
     {

@@ -1,14 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: dc339fa4c0521c5c
+VERDICT: FAIL
+CONTENT-HASH: e99b79fef75ecb01
 
 ## Blocking
-(none)
+- [Major] exercises.json, mistake feedback of 7-19 (value 40) and 7-22 (value 113.7) — "This is the peak value, or uses it as it is." is garbled: a result does not "use" a value, and "it" is unclear. A student who has just made the mistake cannot tell what to correct. Write: "You calculated the power from peak values. The average power is calculated from rms values."
 
 ## Polish
-- [Minor] Exercise 7-10 Reasonableness — the unit "r/min" is not a project-wide SI-style unit; it is set upright with a thin space in LaTeX, which is fine; the rotation rate in Given still reads "revolutions per minute", consistent enough. No change needed.
 
 ## Checked
-- Delta (solutions.md: Reasonableness line of 7-10 now has "$1200\,\text{r/min}$"). Opened review/shots/fy7-7-open-exercises-L2-1280-1 and -2 at full size: the number and unit render in KaTeX, upright, thin space, inside the card, the aligned blocks around it are intact, no clipping, overflow or red source. Neighbouring solution 7-12 (same capture) layout unchanged. No figures affected.
+- contact-7 (end of level 2, level 3 solutions) and open-exercises-L3-1280-5 (7-21 Principle, new wording: reads well, maths renders, nothing clipped).
+- The new mistake feedback appears only after a wrong entry and is in no capture: judged from the source; inquiry.js typesets feedback containing maths.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 3 · accessibility 4

@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a05b68c7484d355a
+CONTENT-HASH: fba41c66e4216b6e
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, eddy-current paragraph — about 160 words; start a new paragraph at "The eddy currents are the greater".
+- [Minor] lesson.md, brake paragraph — about 160 words and a long block at 390 px; start new paragraphs at "In an induction hob" and "The coil of a metal detector".
 
 ## Checked
-batch delta review: fig-1…5-390, sim-390, own 390 px renders of the changed text and of the slit tube while falling (small loops, legible); no clipping or broken maths.
+- Delta: theory-1280-2, stage-selita-390-4, intro-1280.
+- "at ordinary speeds" reads well; photo, figure and layout intact, nothing clipped.
+- The summary bullet, the simulation's howto ("magnet drop") and the Prior knowledge lines sit in closed boxes and were judged from the diff and meta.json.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

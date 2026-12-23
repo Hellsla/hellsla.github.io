@@ -116,7 +116,7 @@ The eddy currents convert this energy into internal energy of the brake and the 
 **Conversions:** $F = 60\,\text{kN} = 60 \cdot 1000\,\text{N} = 60\,000\,\text{N}$ and $v = 250\,\text{km/h} = 250 \cdot \dfrac{1000\,\text{m}}{3600\,\text{s}} = 69.44\,\text{m/s}$. Finally $1\,\text{MW} = 10^{6}\,\text{W}$.
 **Substitution:** $P = 60\,000\,\text{N} \cdot 69.44\,\text{m/s} = 4\,166\,667\,\text{W} = 4.1667\,\text{MW}$
 **Answer:** $4.2\,\text{MW}$, two significant figures like the force $60\,\text{kN}$.
-**Reasonableness:** The power is large, the equivalent of hundreds of electric sauna heaters, which suits the brake of a heavy train at high speed. As the speed of the train decreases, the power decreases too: $P = F v$, and in addition the force of the eddy-current brake becomes smaller.
+**Reasonableness:** The power is large, the equivalent of hundreds of electric sauna heaters, which suits the brake of a heavy train at high speed. As the speed of the train decreases, the power decreases too: $P = F v$.
 
 ## fy7-6-L2-05
 **Given:** mass of the magnet $m = 20\,\text{g}$, length of the tube $h = 1.00\,\text{m}$, five falling times of the thick-walled tube in the table, mean of the thin-walled tube $4.0\,\text{s}$, $g = 9.81\,\text{m/s}^2$ (example data)

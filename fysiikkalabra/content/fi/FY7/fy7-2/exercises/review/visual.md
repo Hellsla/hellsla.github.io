@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b9882c7e7bed8b24
+CONTENT-HASH: c63b778b6743729c
 
 ## Blocking
 
-
 ## Polish
-- [Minor] solutions.md fy7-2-L2-11 Arvio päässä — $mv\approx 9\cdot10^{-24}$ and $eB\approx 1{,}6\cdot10^{-22}$ have no units in the formula (only "SI-yksiköin" in words) — write $9\cdot10^{-24}\,\text{kg}\cdot\text{m/s}$ and $1{,}6\cdot10^{-22}\,\text{C}\cdot\text{T}$ as in the next row.
+- [Minor] solutions.md L2-20, Arvio päässä — $9\cdot10^{-24}$ ja $1{,}6\cdot10^{-22}$ ilman yksiköitä ("SI-yksiköin") — lisää yksiköt kaavaan.
 
 ## Checked
-- fy7-2-open-exercises-L2-1280-15 and -16: new task 2-20 (text, choices with feedback, reason prompt, solution, all rows). KaTeX renders cleanly, fractions and roots aligned, units upright, no clipping. Changed webp pictures are carried teacher figures, not re-judged. 360/390/768 layout checks ok in packet.
+- Kierros 2: korjatut virhevihjeet (2π kahdesti, 1/2) ladottu KaTeXilla 390 px:ssä omaan kuvaan; ei virheitä.
+- Muu näkyvä sisältö ennallaan: kierroksen 1 kuvat open-exercises-L2-1280-5 ja -6 sekä contact-6, -7, -8 (otettu ennen käärintää, joka muutti vain piilossa olevia vihjeitä).
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

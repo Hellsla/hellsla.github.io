@@ -107,7 +107,7 @@ Voiman suunnan positiiviselle varaukselle antaa **oikean käden sääntö**. Oje
   <foreignObject x="16" y="9.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}\ \text{paperiin}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/aurora-levi.webp" alt="Leveä vihreä revontulivyö tähtitaivaalla Levi-tunturin yllä. Alhaalla on kivinen tunturin rinne ja muutama mänty."><figcaption>Revontulet Levi-tunturin yllä Kittilässä. Auringosta tulee varattuja hiukkasia. Ne kiertävät Maan magneettikentän kenttäviivojen ympäri ja kulkevat niitä pitkin napa-alueille. Ylhäällä ilmakehässä ne törmäävät happi- ja typpiatomeihin, ja atomit lähettävät valoa.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/aurora-levi.webp" alt="Leveä vihreä revontulivyö tähtitaivaalla Levi-tunturin yllä. Alhaalla on kivinen tunturin rinne ja muutama mänty."><figcaption>Revontulet Levi-tunturin yllä Kittilässä. Auringosta tulee varattuja hiukkasia. Ne kiertävät Maan magneettikentän kenttäviivojen ympäri ja kulkevat niitä pitkin napa-alueille. Ylhäällä ilmakehässä ne törmäävät happiatomeihin ja typpimolekyyleihin, ja atomit ja molekyylit lähettävät valoa.</figcaption></figure>
 
 ### Voima ei muuta vauhtia: rata on ympyrä
 Magneettinen voima on joka hetki kohtisuorassa nopeutta vastaan. Siksi se ei tee työtä. Hiukkasen liike-energia ja vauhti pysyvät samoina. Vain liikkeen suunta muuttuu.

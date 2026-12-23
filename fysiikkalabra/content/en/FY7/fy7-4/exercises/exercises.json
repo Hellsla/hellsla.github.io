@@ -17,7 +17,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3, "feedback": "You left out the angle. The force depends on the angle between the current or velocity and the field."},
+        {"value": 0.3, "feedback": "You left out the angle. The force depends on the angle between the current and the field."},
         {"value": 0.2298, "feedback": "You used the cosine. Think about the angle at which the force is largest and at which it is zero, and pick the function to match."}
       ]
     },
@@ -119,7 +119,7 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 10.05, "feedback": "A factor of π is missing. Check the formula for the field of a straight wire in your formula book."}
+        {"value": 10.05, "feedback": "A factor of $\\pi$ is missing. Check the formula for the field of a straight wire in your formula book."}
       ]
     },
     {
@@ -412,7 +412,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 2943, "feedback": "The same current flows in both wires, so it appears twice in the equation. What is still left to do?"},
-        {"value": 30.61, "feedback": "A factor of π is missing. Check the formula for the field of a straight wire in your formula book."}
+        {"value": 30.61, "feedback": "A factor of $\\pi$ is missing. Check the formula for the field of a straight wire in your formula book."}
       ]
     }
   ]

@@ -146,7 +146,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 3, "feedback": "This is the induced voltage. The question asks for the current: how does the resistance come in?"},
-        {"value": 0.001, "feedback": "You found the voltage of one turn only. The turns of a coil are connected in series."}
+        {"value": 0.001, "feedback": "You used the voltage of one turn only. The turns of a coil are connected in series."}
       ]
     },
     {

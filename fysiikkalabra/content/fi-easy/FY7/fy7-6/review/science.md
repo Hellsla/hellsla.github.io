@@ -1,16 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: cb6c101e47f3301a
+CONTENT-HASH: 6c034fef8c2bf28e
 
 ## Blocking
 
 ## Polish
-- lesson.md:55 — "same direction as the original field" holds inside the loop, as step 2 says — add "silmukan sisällä" (C, carried over).
-- lesson.md:99 — braking "the more strongly, the greater the speed" holds below the critical speed — optionally add "tavallisilla vauhdeilla" (C, carried over).
-- inquiry.json:302 — 8.8 m/s² is the average over the distance — add "keskimäärin" (C, carried over).
 
 ## Checked
-Delta review: only the changes since the last PASS were judged; the rest stands as approved then and was not recomputed.
-- lesson.md:110 is unchanged and already says the smaller currents circulate in the wall beside the slit; it agrees with the reworded Finnish sentence, prediction 2 and the simulation.
-- inquiry.json:269 "loittoneeko" and lesson.md:18 "Erinimiset": spelling only; the statements stay right (the ring repels an approaching magnet and attracts a receding one, whichever pole faces it).
-- No number, symbol, formula, figure, option or correct answer changed (diff read against the version passed).
-- Hash cb6c101e47f3301a at start and end.
+- lesson.md:99 and :243 now carry the condition "tavallisilla vauhdeilla": braking grows with speed only below the critical speed. Theory and summary say the same.
+- "Near stopping the speed is small and the braking weakens" and $P = Fv$ stay right with the new condition.
+- The parts marked as approved by the teacher (inquiry.json, figures, meta, prior) carry no diff in the packet and were not judged. The two other polish items of the previous report were not rechecked.
+- Delta review; hash identical at the start and the end.

@@ -104,7 +104,7 @@ Vaihtoehto, jossa alumiini vetää magneettia, on väärä: alumiini ei ole ferr
 **Muunnokset:** $F = 60\,\text{kN} = 60 \cdot 1000\,\text{N} = 60\,000\,\text{N}$ ja $v = 250\,\text{km/h} = 250 \cdot \dfrac{1000\,\text{m}}{3600\,\text{s}} = 69{,}44\,\text{m/s}$. Lopuksi $1\,\text{MW} = 10^{6}\,\text{W}$.
 **Sijoitus:** $P = 60\,000\,\text{N} \cdot 69{,}44\,\text{m/s} = 4\,166\,667\,\text{W} = 4{,}1667\,\text{MW}$
 **Vastaus:** $4{,}2\,\text{MW}$, kaksi merkitsevää numeroa kuten voimassa $60\,\text{kN}$.
-**Järkevyys:** Teho on suuri, satojen sähkökiukaiden verran. Tämä sopii suurella vauhdilla kulkevan raskaan junan jarruun. Kun junan vauhti pienenee, myös teho pienenee: $P = F v$. Lisäksi pyörrevirtajarrun voima pienenee.
+**Järkevyys:** Teho on suuri, satojen sähkökiukaiden verran. Tämä sopii suurella vauhdilla kulkevan raskaan junan jarruun. Kun junan vauhti pienenee, myös teho pienenee: $P = F v$.
 
 ## fy7-6-L2-05
 **Annettu:** magneetin massa $m = 20\,\text{g}$, putken pituus $h = 1{,}00\,\text{m}$, paksuseinäisen putken viisi putoamisaikaa taulukossa, ohutseinäisen putken keskiarvo $4{,}0\,\text{s}$, $g = 9{,}81\,\text{m/s}^2$ (esimerkkiaineisto)
