@@ -192,3 +192,16 @@ def sat_fbd():
 
 FIGURES = {"title": title, "scene": scene, "pair": pair, "graph": graph, "opt-big": opt_big, "opt-small": opt_small, "opt-equal": opt_equal, "opt-one": opt_one,
            "radius": radius, "fall": fall, "fall-fbd": fall_fbd, "sat": sat, "sat2": sat_again, "sat-fbd": sat_fbd, "structures": structures}
+
+
+def _pad(draw, l=0, t=0, r=0, b=0):
+    """The same figure with a little more room round it, so that no label is cut at the edge on a slide."""
+    def wide():
+        def grow(m):
+            x, y, w, h = map(float, m[1].split())
+            return f'viewBox="{x - l:g} {y - t:g} {w + l + r:g} {h + t + b:g}"'
+        return re.sub(r'viewBox="([^"]+)"', grow, draw(), count=1)
+    return wide
+
+
+FIGURES["sat2"] = _pad(FIGURES["sat2"], b=15)

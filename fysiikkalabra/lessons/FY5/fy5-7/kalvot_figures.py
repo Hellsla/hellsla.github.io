@@ -223,3 +223,19 @@ def opt_low():
 
 FIGURES = {"title": title, "offset": offset, "extremes": extremes, "cycle": cycle, "ex-setup": ex_setup, "ex-graph": ex_graph,
            "amplitude": amplitude, "sovitus": sovitus, "opt-high": opt_high, "opt-fast": opt_fast, "opt-slow": opt_slow, "opt-low": opt_low}
+
+
+def _pad(draw, l=0, t=0, r=0, b=0):
+    """The same figure with a little more room round it, so that no label is cut at the edge on a slide."""
+    def wide():
+        def grow(m):
+            x, y, w, h = map(float, m[1].split())
+            return f'viewBox="{x - l:g} {y - t:g} {w + l + r:g} {h + t + b:g}"'
+        return re.sub(r'viewBox="([^"]+)"', grow, draw(), count=1)
+    return wide
+
+
+FIGURES["opt-high"] = _pad(FIGURES["opt-high"], t=7)
+FIGURES["opt-fast"] = _pad(FIGURES["opt-fast"], t=7)
+FIGURES["opt-slow"] = _pad(FIGURES["opt-slow"], t=7)
+FIGURES["opt-low"] = _pad(FIGURES["opt-low"], t=7)
