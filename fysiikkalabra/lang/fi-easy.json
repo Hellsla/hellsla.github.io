@@ -3670,7 +3670,7 @@
     "review_meta": "{{pages}} sivua · A4 · {{size}}",
     "review_download": "Lataa FY9-teoriatiivistelmä (PDF)",
     "print_h": "Näin tulostat",
-    "print_2": "Tulosta A5-sivut vihkotulostuksena tai kaksi sivua arkille. Taita ja nido käsin. Tulosta väreillä, koska kuvissa on värejä."
+    "print_2": "Tulosta vihkotulostuksena. Valitse A4 vaaka ja kaksipuolinen tulostus. Käännä lyhyeltä reunalta. Taita ja nido."
   },
   "korjaukset": {
     "title": "Korjausluettelo",

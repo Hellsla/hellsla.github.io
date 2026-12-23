@@ -10,7 +10,7 @@ whole chapters, module boundaries preferred, the pages of every part a multiple 
 A part is: front cover, inside cover (the course contents, with the parts), the chapters (page numbers run through the course,
 chapter 1 is page 1), blank filler pages, back cover.
 Reads the built site/ pages (not committed), so build the site first. Needs playwright, segno, pypdf and reportlab."""
-import argparse, html, io, json, pathlib, re, sys
+import argparse, datetime, html, io, json, pathlib, re, sys
 
 import segno
 from pypdf import PdfReader, PdfWriter, PageObject, Transformation
@@ -31,13 +31,13 @@ A5 = (148 * MM, 210 * MM)
 TEXT = {
     "fi": {"qr": "Simulaatio, tehtävät ja malliratkaisut verkossa", "toc": "Sisällys",
            "course_qr": "Kurssi verkossa", "note": "Teoria ja esimerkit verkkomateriaalista Ruukkilabra",
-           "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}"},
+           "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}", "edition": "Painos {date}"},
     "fi-easy": {"qr": "Simulaatio, tehtävät ja ratkaisut verkossa", "toc": "Sisällys",
                 "course_qr": "Kurssi verkossa", "note": "Teoria ja esimerkit verkkomateriaalista Ruukkilabra",
-                "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}"},
+                "cover_part": "{course}, osa {k}/{n}", "toc_part": "Osa {k}/{n} · luvut {a}–{b}", "toc_part_one": "Osa {k}/{n} · luku {a}", "edition": "Painos {date}"},
     "en": {"qr": "Simulation, tasks and model solutions online", "toc": "Contents",
            "course_qr": "The course online", "note": "Theory and worked examples from Ruukkilabra",
-           "cover_part": "{course}, part {k}/{n}", "toc_part": "Part {k}/{n} · chapters {a}–{b}", "toc_part_one": "Part {k}/{n} · chapter {a}"},
+           "cover_part": "{course}, part {k}/{n}", "toc_part": "Part {k}/{n} · chapters {a}–{b}", "toc_part_one": "Part {k}/{n} · chapter {a}", "edition": "Edition {date}"},
 }
 
 # The book keeps the opening (title, question, picture, goals), the theory and the worked examples. Everything a
@@ -48,7 +48,11 @@ BOOK_CSS = """
 html,body{background:#fff!important}
 /* the pages of a booklet are white (teacher 2026-12-04): the site's cream behind a drawing (article svg, fig-hero) is white here */
 main svg,svg.fig-hero{background:#fff!important}
+/* KaTeX draws a square root (and braces, long arrows) as an SVG laid over its content: white paper there hid the radicand (2026-12-23) */
+main .katex svg{background:transparent!important}
 main{font-size:9.3pt!important;line-height:1.34!important}main *{font-size:inherit}
+/* half a millimetre free at the right: a box as wide as the page lost half of its right border */
+main{box-sizing:border-box!important;padding-right:.5mm!important}
 main h1{font-size:15pt!important;line-height:1.2!important}main h2{font-size:12pt!important;margin:.9em 0 .35em!important}main h3{font-size:10.5pt!important;margin:.8em 0 .3em!important}
 /* compact (teacher 2026-11-07, "50 A4 arkkia on aika paljon"): the same content in less paper; smaller type and margins,
    figures and photos narrower than the column, tighter spacing (FY3 200 -> about 150 pages) */
@@ -63,13 +67,18 @@ figure.unit-photo{width:62mm!important;margin:.5em auto!important}.intro-media i
 #ennusta,#tutki,#sim,#tarkista,#exercises,nav,.chapter-nav,details.sim-box,details.fold,details.hint,details.answer,
 details.solution,.solution,.pad,.pad-open,button,.stage-no,.skip-link,
 .activity:not(.act-theory):not(.act-hook),details.opt:has(.activity:not(.act-theory):not(.act-hook)),
-a[href*="kasitetakomo"],a[href*="takomo"],#credits,.unit-credits{display:none!important}
+a[href*="kasitetakomo"],a[href*="takomo"],#credits,.unit-credits,.rutiini-linkki{display:none!important}
+/* paper has nothing to open: no disclosure triangle or chevron on a box heading */
+main summary::before,main summary::after{content:none!important;display:none!important}
+main summary::-webkit-details-marker{display:none}
 /* Chromium's PDF output sets this font's word spaces too narrow at book size (\"Q = 0.Siis\", \"J:sisäenergia\"; teacher 2026-12-04):
    a little extra space between words gives the normal look (measured 0.10em; 0.16em is already wide) */
 main{word-spacing:.1em!important}
 /* a "Pysähdy ja mieti" answer is printed upside down in its place (teacher 2026-12-04, B 210), so it is not read at once;
    the label "Vastaus" stays upright. The other answers, solutions and hints are left out of the book altogether. */
 .st-flip{transform:rotate(180deg)!important;text-align:right!important}
+/* a calculation in rows stays one block with its = signs aligned: without this each side took the block's right alignment (2026-12-23) */
+.st-flip .eq-chain{margin-left:auto!important;margin-right:0!important;text-align:left!important}
 /* a formula card inside a coloured box (Pysähdy ja mieti, example, goals, misconception, notice, concept card) has no white
    card, border or shadow of its own in print (teacher 2026-12-04: "no reason for the white background"); a table keeps its white */
 .stop-think .eq-chain,.example .eq-chain,.worked .eq-chain,.intro-aside .eq-chain,details.opt .eq-chain,.notice .eq-chain,.kc .eq-chain,
@@ -82,9 +91,11 @@ main button.kc-term-btn,main .kc-term-btn{display:inline!important;border:0!impo
 table{background:#fff!important;overflow:visible!important}
 /* a box never splits over two pages (a box taller than a page still breaks, there is no other way) */
 blockquote,.katex-display,.notice,table,.eq-chain,.example-task,.intro-aside,.kc,details.opt,.worked .step,.fig,
-figure,.book-qr{break-inside:avoid}
+figure,.book-qr,.stop-think{break-inside:avoid}
+.book-box{margin:1em 0 0;padding:0 3mm 1mm;border:1px solid #d9d2c3;border-radius:2mm;break-inside:avoid}
+.book-box>.book-sum{font-weight:600;break-after:avoid;margin:.6em 0!important}.book-box>.box-body{padding:0!important}
 /* a heading stays with the text after it */
-main h2,main h3,main h4,.theory-h,.example-label,.step-label{break-after:avoid}
+main h2,main h3,main h4,main summary,.theory-h,.example-label,.example-title,.step-label,.stop-think-label,.stop-think-q{break-after:avoid}
 /* a box taller than about half a page may break (print_book.py marks it): moved whole it left a page nearly empty */
 .book-may-break{break-inside:auto!important}
 .intro-row{flex-direction:column!important}svg{max-width:100%;height:auto}img{max-width:100%}
@@ -113,7 +124,8 @@ details.prior{break-inside:avoid}
 
 def qr_svg(url):
     buf = io.BytesIO()
-    segno.make(url, error="m").save(buf, kind="svg", scale=4, border=1, xmldecl=False, svgns=True)
+    # omitsize: a viewBox instead of a fixed size, so the CSS size scales the code; without it the code was cut off (2026-12-23)
+    segno.make(url, error="m").save(buf, kind="svg", scale=4, border=1, xmldecl=False, svgns=True, omitsize=True)
     return buf.getvalue().decode()
 
 
@@ -156,6 +168,14 @@ def render_chapter(page, f, url, label):
       const w = document.createElement('div'); w.className = 'st-flip';
       for (const c of [...d.childNodes]) if (!(c.nodeType === 1 && c.tagName === 'SUMMARY')) w.appendChild(c);
       d.appendChild(w); } }""")
+    # the Tiivistelmä and Yleinen virhekäsitys boxes become plain boxes: Chromium does not keep a <summary> with what follows
+    # it, so a title stayed alone at the foot of a page (2026-12-23)
+    page.evaluate("""() => { for (const d of document.querySelectorAll('main details.theory-box')) {
+      const box = document.createElement('div'); box.className = 'theory-box book-box';
+      for (const c of [...d.childNodes]) {
+        if (c.nodeType === 1 && c.tagName === 'SUMMARY') { const t = document.createElement('p'); t.className = 'book-sum'; t.append(...c.childNodes); box.appendChild(t); }
+        else box.appendChild(c); }
+      d.replaceWith(box); } }""")
     page.add_style_tag(content=BOOK_CSS)
     box = (f'<div class="book-qr">{qr_svg(url)}<p>{html.escape(label)}:<br>'
            f'<span class="u">{html.escape(url.replace("https://", ""))}</span></p></div>')
@@ -229,9 +249,11 @@ html,body{margin:0}body{font-family:"Plus Jakarta Sans",Arial,sans-serif;color:#
 .rule{height:1.6mm;margin:15.45mm 0 9mm;background:linear-gradient(to right,#1a4b2e 0 72%%,#d76a10 72%% 100%%);width:40mm}
 .code{font:700 40pt/1 "Fraunces",Georgia,serif;color:#1a4b2e}
 h1{font:600 20pt/1.22 "Fraunces",Georgia,serif;margin:4mm 0 0;max-width:112mm;color:#14532d}
+.lang-mark{font:700 11pt/1.3 "Plus Jakarta Sans",sans-serif;color:#d76a10;margin:2mm 0 0}
 .illu{display:block;width:58.2mm;height:47.6mm;margin:-1mm 0 0 auto}
 .foot{margin-top:auto;display:flex;align-items:flex-end;justify-content:space-between;gap:6mm}
 .school{width:54mm;height:auto}
+.edition{font-size:8pt;color:#474c5b;white-space:nowrap}
 .back{break-before:page;justify-content:space-between;align-items:center;text-align:center}
 .back .symbol{width:30mm;height:auto;margin-top:10mm}
 .back .note{font-size:9pt;color:#474c5b;margin:6mm 0 0;max-width:90mm;line-height:1.45}
@@ -267,9 +289,22 @@ def cover_illustration(course, part, illu_dir=None):
     return f if f.exists() else None
 
 
-def front_html(course, lang, course_title, titles, starts, bounds, part, illu_dir=None):
+def _lang_mark(t):
+    """The cover line that says which language version the book is (TEXT[lang]["lang_mark"]); no language has one yet: the words
+    need the teacher's approval."""
+    return f'<p class="lang-mark">{html.escape(t["lang_mark"])}</p>' if t.get("lang_mark") else ""
+
+
+def edition_line(lang, date):
+    """The cover's edition line (B 762, teacher 2026-12-23): the booklet's publication day."""
+    text = (f"{date.day} {('January February March April May June July August September October November December').split()[date.month - 1]} "
+            f"{date.year}" if lang == "en" else f"{date.day}.{date.month}.{date.year}" )
+    return TEXT[lang]["edition"].format(date=text)
+
+
+def front_html(course, lang, course_title, titles, starts, bounds, part, illu_dir=None, date=None):
     """The front cover and the inside cover of part `part` (1-based). titles: the chapters' titles as HTML; starts: the page number
-    of each chapter (chapter 1 is page 1); bounds: the parts as (first chapter, end chapter) pairs."""
+    of each chapter (chapter 1 is page 1); bounds: the parts as (first chapter, end chapter) pairs; date: the publication day (today)."""
     t = TEXT[lang]
     n = len(bounds)
     a, b = bounds[part - 1]
@@ -284,9 +319,9 @@ def front_html(course, lang, course_title, titles, starts, bounds, part, illu_di
     ill_html = f'<img class="illu" src="{ill.as_uri()}" alt="">' if ill else ""
     return _doc(lang, f'<div class="cover"><img class="logo" src="{logo.as_uri()}" alt="Ruukkilabra">'
                       f'<div class="rule"></div><div class="code">{course}<span>{html.escape(t["cover_part"].format(course="", k=part, n=n))}</span></div>'
-                      f'<h1>{html.escape(course_title)}</h1><ul class="chs">{chs}</ul>{ill_html}'
+                      f'<h1>{html.escape(course_title)}</h1>{_lang_mark(t)}<ul class="chs">{chs}</ul>{ill_html}'
                       f'<div class="foot"><img class="school" src="{(BRAND / "kiviruukin-lukio-rivi-musta.svg").as_uri()}" '
-                      f'alt="Kiviruukin lukio"></div></div>'
+                      f'alt="Kiviruukin lukio"><span class="edition">{html.escape(edition_line(lang, date or datetime.date.today()))}</span></div></div>'
                       f'<h2>{t["toc"]}</h2><ol>{rows}</ol>')
 
 
@@ -310,6 +345,45 @@ def stamp(pg, number):
     c.save()
     pg.merge_page(PdfReader(buf).pages[0])
     return pg
+
+
+def _drawn_bytes(page):
+    """The size of what a page draws: its content stream and the forms it places (Chromium draws through form XObjects)."""
+    n = len(page.get_contents().get_data()) if page.get_contents() is not None else 0
+    for x in page["/Resources"].get("/XObject", {}).values():
+        x = x.get_object()
+        n += len(x.get_data()) if x["/Subtype"] == "/Form" else 10**9      # an image is content
+    return n
+
+
+def chapter_pages(pdf):
+    """The pages of a printed chapter. A last page that holds only the bottom edge of a box (no text, no picture) is dropped."""
+    pages = list(PdfReader(io.BytesIO(pdf)).pages)
+    while len(pages) > 1 and not pages[-1].extract_text().strip() and _drawn_bytes(pages[-1]) < 5000:
+        pages.pop()
+    return pages
+
+
+def add_chapter(book, pages, start):
+    """Adds a chapter's pages to `book` with their page numbers. The page is stamped after it is in the writer (pypdf 7 refuses
+    to change a page that is not)."""
+    for j, pg in enumerate(pages):
+        stamp(book.add_page(pg), start + j)
+
+
+def write_book(book, path, chapter_texts):
+    """Compresses and writes a part. The order matters with pypdf 7: the page streams first, then the shared objects; the other
+    way round some pages came out blank (2026-12-23). chapter_texts: {page index in the book: the chapter page's text before it
+    was added}; a page that lost its text stops the build."""
+    for pg in book.pages:
+        pg.compress_content_streams()
+    book.compress_identical_objects()
+    with open(path, "wb") as fh:
+        book.write(fh)
+    out = PdfReader(path).pages
+    lost = [i + 1 for i, t in chapter_texts.items() if len(out[i].extract_text().split()) < min(2, len(t.split()))]
+    if lost:
+        sys.exit(f"{pathlib.Path(path).name}: pages {lost} lost their content when the book was written")
 
 
 def choose_parts(course, lang, sizes, max_sheets):
@@ -352,22 +426,23 @@ def main():
         rendered = []
         for cid, f in chs:
             title, pdf = render_chapter(page, f, page_url(a.lang, f.name), label)
-            rendered.append((title, PdfReader(io.BytesIO(pdf))))
-            print(f"{cid}: {len(rendered[-1][1].pages)} pages", file=sys.stderr)
+            rendered.append((title, chapter_pages(pdf)))
+            print(f"{cid}: {len(rendered[-1][1])} pages", file=sys.stderr)
         index = sub / f"{course}.html"
         course_title = course
         if index.exists():
             page.goto(index.as_uri())
             course_title = page.evaluate("() => document.querySelector('main h1')?.textContent.trim() || ''") or course
             course_title = re.sub(rf"^{course}\s*[:·–-]?\s*", "", course_title)
-        sizes = [len(r.pages) for _, r in rendered]
+        sizes = [len(r) for _, r in rendered]
         titles = [t for t, _ in rendered]
         starts = [1 + sum(sizes[:i]) for i in range(len(sizes))]       # chapter 1 is page 1
         bounds = choose_parts(course, a.lang, sizes, a.max_sheets)
         fronts = []
+        today = datetime.date.today()                              # the cover's edition day and booklets.json's
         for k in range(1, len(bounds) + 1):
             front_file = out / f".{course}-{a.lang}-front.html"        # a file, so the page may load KaTeX's file:// CSS
-            front_file.write_text(front_html(course, a.lang, course_title, titles, starts, bounds, k), encoding="utf-8")
+            front_file.write_text(front_html(course, a.lang, course_title, titles, starts, bounds, k, date=today), encoding="utf-8")
             page.goto(front_file.as_uri(), wait_until="networkidle")
             front_file.unlink()
             front = PdfReader(io.BytesIO(page.pdf(format="A5", prefer_css_page_size=True)))
@@ -383,30 +458,26 @@ def main():
     if a.publish:
         import booklets
         booklets.forget(course, a.lang)          # an earlier cut of this course and language is replaced as a whole
-    import datetime
     for k, (fa, fb) in enumerate(bounds, 1):
         book = PdfWriter()
         for pg in fronts[k - 1].pages:
             book.add_page(pg)
         w, h = float(book.pages[0].mediabox.width), float(book.pages[0].mediabox.height)
+        texts = {}
         for i in range(fa, fb):
-            for j, pg in enumerate(rendered[i][1].pages):
-                book.add_page(stamp(pg, starts[i] + j))
+            texts.update({len(book.pages) + j: pg.extract_text() for j, pg in enumerate(rendered[i][1])})
+            add_chapter(book, rendered[i][1], starts[i])
         n, pad = bp.part_pages(sum(sizes[fa:fb]))
         for _ in range(pad):                     # blank filler pages, so that the back cover is the last page of the folded booklet
             book.add_blank_page(width=w, height=h)
         book.add_page(back.pages[0])
         assert len(book.pages) == n and n % 4 == 0 and n <= 4 * a.max_sheets, (course, k, len(book.pages), n)
-        book.compress_identical_objects()
-        for pg in book.pages:
-            pg.compress_content_streams()
         a5 = out / f"{course}-{a.lang}-osa{k}.pdf"
-        with open(a5, "wb") as fh:
-            book.write(fh)
+        write_book(book, a5, texts)
         print(f"{course}-{a.lang} part {k}/{len(bounds)}: chapters {fa + 1}-{fb}, {sum(sizes[fa:fb])} chapter pages, "
               f"{n} A5 pages ({pad} blank), {n // 4} A4 sheets; {a5.name}")
         if a.publish:   # Vihkot (teacher 2026-11-07): the page lists booklets/; build.py copies it to site/vihkot/
-            booklets.record(course, a.lang, k, len(bounds), fa + 1, fb, a5, n, a.max_sheets, datetime.date.today().isoformat())
+            booklets.record(course, a.lang, k, len(bounds), fa + 1, fb, a5, n, a.max_sheets, today.isoformat())
     if a.publish:
         print("published the A5 files to booklets/; rebuild the site (python scripts/build.py)")
 
