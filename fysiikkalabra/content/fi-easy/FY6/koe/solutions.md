@@ -594,7 +594,7 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 **Kaava:** $$\begin{aligned} E - R_\text{s} I_\text{k} &= 0 \\ I_\text{k} &= \dfrac{E}{R_\text{s}} \end{aligned}$$
 **Muunnokset:** $8{,}0\,\text{m}\Omega = 0{,}0080\,\Omega$
 **Sijoitus:** $I_\text{k} = \dfrac{51{,}2\,\text{V}}{0{,}0080\,\Omega} = 6400\,\text{A}$
-**Vastaus:** Oikosulkuvirta voi olla noin $6\,\text{kA}$, noin $50$ kertaa sulakkeen nimellisvirta.
+**Vastaus:** Oikosulkuvirta voi olla noin $6{,}4\,\text{kA}$ (myös noin $6\,\text{kA}$ käy arvioksi), noin $50$ kertaa sulakkeen nimellisvirta.
 
 Sisäenergiaksi muuttuu satoja kilowatteja, enimmäkseen kennojen sisäisessä resistanssissa.
 

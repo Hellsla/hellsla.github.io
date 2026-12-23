@@ -1,5 +1,5 @@
 {
-  "intro": "The four tasks bring the module together: the measurement of a battery, an electric circuit, an electric field and a capacitor. In each one you decide which models suit the situation, and you justify your choice.",
+  "intro": "The four tasks bring the module together: the measurement of a battery, an electric circuit, an electric field and a capacitor. In each one you decide which models suit the situation, and you justify your choice. In calculation tasks, also assess briefly whether the result is reasonable.",
   "tasks": [
     {
       "id": "fy6-s1",
@@ -96,7 +96,7 @@
               "name": "osuus",
               "value": 13,
               "unit": "%",
-              "tolerance": 0.05
+              "tolerance": 0.08
             }
           ],
           "criteria": [
@@ -248,7 +248,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Lamps connected in parallel are not fully independent of each other when the cable has resistance: if the resistance of the cable were zero, the brightness of lamp A would not change."
+              "detail": "Lamp A gets brighter, the current decreases and the cable warms less, because the voltage drop of the cable decreases."
             }
           ]
         },
@@ -375,7 +375,7 @@
           "id": "c",
           "kind": "word",
           "points": 4,
-          "text": "In a measurement the impact speed of the droplets is found to be about $5.0\\,\\text{m/s}$. Explain why the measured speed differs from the result of part b, and conclude where the work done by the electric field goes.",
+          "text": "In a measurement the impact speed of the droplets is found to be about $5.0\\,\\text{m/s}$. Explain why the measured speed differs from the result of part b. Calculate what fraction of the work done by the electric field changes into kinetic energy, and conclude where the rest goes.",
           "criteria": [
             {
               "text": "I wrote that the model of part b left out air resistance, which increases with speed until it is approximately equal to the electric force.",
@@ -523,7 +523,7 @@
           "id": "c",
           "kind": "calc",
           "points": 3,
-          "text": "How large was the average current that flowed from the capacitor during the flash?",
+          "text": "How large was the average current that flowed from the capacitor during the flash? Compare the result with the current that a small battery can supply.",
           "answer": {
             "value": 26.4,
             "unit": "A",

@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: DC circuits and measurements, Ohm's law, connections of resistors and Kirchhoff's laws, electric power and electric energy, source voltage and batteries, Coulomb's law, the uniform electric field and potential, the capacitor, the diode and the LED, and electrical safety. Use, when needed, $g = 9.81\\,\\text{m/s}^2$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and the constant of Coulomb's law $k = 8.99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. The internal resistance of voltage sources is negligible unless the task says otherwise. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: DC circuits and measurements, Ohm's law, connections of resistors and Kirchhoff's laws, electric power and electric energy, source voltage and batteries, Coulomb's law, the uniform electric field and potential, the capacitor, the diode and the LED, and electrical safety. Use, when needed, $g = 9.81\\,\\text{m/s}^2$, the elementary charge $e = 1.602 \\cdot 10^{-19}\\,\\text{C}$ and the constant of Coulomb's law $k = 8.99 \\cdot 10^{9}\\,\\text{N} \\cdot \\text{m}^2/\\text{C}^2$. The internal resistance of voltage sources is negligible unless the task says otherwise. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. In calculation tasks, also assess briefly whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -52,7 +52,7 @@
      "id": "b",
      "kind": "choice",
      "points": 2,
-     "text": "A student wants to measure the current of a lamp but by mistake connects the ammeter across the terminals of the lamp, that is in parallel with the lamp. What happens?",
+     "text": "A student wants to measure the current of a lamp but by mistake connects the ammeter across the terminals of the lamp, that is in parallel with the lamp. What happens? Here the internal resistance of the battery is taken into account.",
      "options": [
       "The lamp goes out, and a large current flows through the ammeter.",
       "The ammeter shows the current of the lamp correctly, but the reading is inaccurate.",
@@ -315,7 +315,7 @@
        "name": "I",
        "value": 0.189,
        "unit": "A",
-       "tolerance": 0.05
+       "tolerance": 0.06
       },
       {
        "name": "U",
@@ -1196,10 +1196,10 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$I_\\text{k} \\approx 6\\,\\text{kA}$."
+       "detail": "$I_\\text{k} \\approx 6.4\\,\\text{kA}$ (about $6\\,\\text{kA}$ is also accepted as an estimate)."
       },
       {
-       "text": "I wrote that the short-circuit current heats the spanner and terminals and risks an arc or fire, so insulated tools are used near the pack.",
+       "text": "I wrote that the short-circuit current heats the spanner and terminals and risks an arc or fire.",
        "tag": "concept",
        "points": 1
       },
@@ -1214,7 +1214,7 @@
      "id": "e",
      "kind": "calc",
      "points": 5,
-     "text": "The same $16$ cells can also be connected as a $12.8\\,\\text{V}$ battery pack with four parallel groups, each group having four cells in series. As in part c), estimate using the nominal voltage the current of this battery pack and the powers that change into internal energy in the cable and in the internal resistance of the battery pack when the inverter takes a power of $5.0\\,\\text{kW}$ along the same cable. Evaluate from the results which connection is better and what limits raising the voltage of the battery pack even higher.",
+     "text": "The same $16$ cells can also be connected as a $12.8\\,\\text{V}$ battery pack with four parallel groups, each group having four cells in series. As in part c), estimate using the nominal voltage the current of this battery pack and the powers that change into internal energy in the cable and in the internal resistance of the battery pack when the inverter takes a power of $5.0\\,\\text{kW}$ along the same cable. Evaluate from the results which connection is better and what limits raising the voltage of the battery pack even higher. Compare the current with the rated current of the cable's fuse.",
      "answer": [
       {
        "name": "I",

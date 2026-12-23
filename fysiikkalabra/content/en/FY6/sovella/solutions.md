@@ -195,7 +195,7 @@ The sum $$\begin{aligned} &16.7\,\text{W} + 8.3\,\text{W} + 5.0\,\text{W} \\ &= 
 
 ### d)
 **Given:** $E = 12.0\,\text{V}$, $R_\text{cable} = 0.80\,\Omega$, $R_\text{A} = 6.0\,\Omega$, $R_\text{B} = 12\,\Omega$, new lamp C $12\,\text{V},\ 36\,\text{W}$, fuse $3.15\,\text{A}$ and cable limit $4.0\,\text{A}$
-**Find:** the current $I$ from the battery bank with three lamps and the operation of the fuse
+**Find:** the current $I$ from the battery bank with three lamps, the operation of the fuse and the voltage of the lamps
 **Principle:** The lamps are still in parallel, so they have a common voltage and the resistances are added as reciprocals. The cable is in series with all of them. The fuse is a protective device of the circuit: it blows and breaks the circuit if the current exceeds its rated current for too long.
 **Formula:** $$\begin{aligned} R_\text{C} &= \dfrac{U_\text{n}^2}{P_\text{C}} \\ I &= I_\text{A} + I_\text{B} + I_\text{C} \\ \dfrac{U}{R_\text{par}} &= \dfrac{U}{R_\text{A}} + \dfrac{U}{R_\text{B}} + \dfrac{U}{R_\text{C}} \\ \dfrac{1}{R_\text{par}} &= \dfrac{1}{R_\text{A}} + \dfrac{1}{R_\text{B}} + \dfrac{1}{R_\text{C}} \\ E - R_\text{cable} I - R_\text{par} I &= 0 \\ I &= \dfrac{E}{R_\text{cable} + R_\text{par}} \end{aligned}$$
 **Conversions:** Not needed.

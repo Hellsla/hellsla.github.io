@@ -592,7 +592,7 @@ Coulomb's law can be used for these spheres when the distance is many times the 
 **Formula:** $$\begin{aligned} E - R_\text{s} I_\text{k} &= 0 \\ I_\text{k} &= \dfrac{E}{R_\text{s}} \end{aligned}$$
 **Conversions:** $8.0\,\text{m}\Omega = 0.0080\,\Omega$
 **Substitution:** $I_\text{k} = \dfrac{51.2\,\text{V}}{0.0080\,\Omega} = 6400\,\text{A}$
-**Answer:** The short-circuit current can be about $6\,\text{kA}$, about $50$ times the rated current of the fuse.
+**Answer:** The short-circuit current can be about $6.4\,\text{kA}$ (about $6\,\text{kA}$ is also accepted as an estimate), about $50$ times the rated current of the fuse.
 
 Hundreds of kilowatts change into internal energy, mostly in the internal resistance of the cells.
 
