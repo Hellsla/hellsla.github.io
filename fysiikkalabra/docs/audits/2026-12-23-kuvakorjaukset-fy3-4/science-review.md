@@ -66,3 +66,11 @@ Class A = error, B = true only under a condition that is not stated.
 ## Checked
 
 Numbers were recomputed from task data and drawing code. Both contact sheets, the parachute sheet, all 1280 px pairs and selected 360 px captures were viewed. The simulations were judged from the code and the captures, not run. The en and fi-easy versions were not reviewed (not drafted).
+
+## Delta (2026-12-23, commit 9dd98c28)
+
+Only the three figures marked FAIL above were looked at again. The verdict line at the top is from the first round.
+
+- **fy3-13 KUVA 5, alt text: PASS.** Both lines are now given by two points. Recomputed: s1 through (10; 104,0) and (85; 133,0) passes all seven ±1 kPa bars; s2 through (10; 103,1) and (100; 140,9) misses at 10, 70, 85 and 100 °C. This agrees with the answer key, and the text does not state the conclusion. TEKSTIT.md and apply.py have the same text.
+- **fy4-3 KUVAT 29-30: PASS.** F_k is 18 units and F_h 13,5 units (40 : 30 at 0,45 units/N), both with a visible shaft and the tip on the front face. The other arrows are unchanged and right.
+- **fy3-11 KUVA 2: PASS.** The whole arrow is visible at 360 and 1280 px, its tip is on the gas side of the piston, the label is below it, and no red pixels are left on the outer face.
