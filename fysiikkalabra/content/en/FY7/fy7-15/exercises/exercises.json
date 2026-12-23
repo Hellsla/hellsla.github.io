@@ -230,7 +230,7 @@
     {
       "id": "fy7-15-L2-05",
       "level": 2,
-      "text": "Extension task.\n\nA student investigated Malus's law with a light sensor. A polariser film was in front of the sensor, and the sensor measured the polarised light of a phone display and the background light of the room. The angle $\\theta$ is the angle between the transmission axis of the film and the polarisation direction of the display, and $E$ is the reading of the sensor in lux.\n\nPlot the reading $E$ as a function of the square of the cosine of the angle, $\\cos^2\\theta$, and fit a straight line to the points. The background light adds the same amount to every reading. Subtract the share of the background light. What is the reading that the polarised light of the display alone gives when the transmission axis of the film is aligned with the polarisation of the display?",
+      "text": "Extension task.\n\nA student investigated Malus's law with a light sensor. A polariser film was in front of the sensor, and the sensor measured the polarised light of a phone display and the background light of the room. The angle $\\theta$ is the angle between the transmission axis of the film and the polarisation direction of the display, and $E$ is the reading of the sensor in lux.\n\nPlot the reading $E$ as a function of the square of the cosine of the angle, $\\cos^2\\theta$, and fit a straight line to the points. The background light adds the same amount to every reading. Subtract the contribution of the background light. What is the reading that the polarised light of the display alone gives when the transmission axis of the film is aligned with the polarisation of the display?",
       "kind": [
         "data",
         "graph",

@@ -158,12 +158,12 @@ The magnet would gain kinetic energy and the ring electrical energy without anyt
 When the product is constant, $e = \dfrac{\text{constant}}{\Delta t}$, so the voltage is inversely proportional to the time. A faster push thus induces a greater voltage.
 
 ## fy7-6-L3-01
-**Given:** mass of the magnet $m = 20\,\text{g}$, length of the tube $h = 1.00\,\text{m}$, number of drops $n = 50$, speed at the end $v = 0.15\,\text{m/s}$, mass of the tube $m_\text{p} = 0.35\,\text{kg}$, specific heat capacity of copper $c = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $g = 9.81\,\text{m/s}^2$
+**Given:** mass of the magnet $m = 20\,\text{g}$, length of the tube $h = 1.00\,\text{m}$, number of drops $n = 50$, speed at the end $v = 0.15\,\text{m/s}$, mass of the tube $m_\text{tube} = 0.35\,\text{kg}$, specific heat capacity of copper $c = 385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$, $g = 9.81\,\text{m/s}^2$
 **Find:** the rise in temperature $\Delta T$ of the tube in kelvins
 **Principle:** Energy is conserved. In each drop, the part of the decrease in the potential energy of the magnet that does not remain as kinetic energy is converted through the eddy currents into internal energy of the tube.
 
 No heat is transferred to the surroundings, so all this energy raises the temperature of the tube, and the state of the copper does not change.
-**Formula:** $$\begin{aligned} m g h &= \frac{m v^2}{2} + Q_1 \\ Q &= n Q_1 \\ Q &= c m_\text{p} \Delta T \\ \Delta T &= \frac{Q}{c m_\text{p}} \\ &= \frac{n \left(m g h - \frac{m v^2}{2}\right)}{c m_\text{p}} \end{aligned}$$
+**Formula:** $$\begin{aligned} m g h &= \frac{m v^2}{2} + Q_1 \\ Q &= n Q_1 \\ Q &= c m_\text{tube} \Delta T \\ \Delta T &= \frac{Q}{c m_\text{tube}} \\ &= \frac{n \left(m g h - \frac{m v^2}{2}\right)}{c m_\text{tube}} \end{aligned}$$
 **Conversions:** $m = 20\,\text{g} = 20 \cdot 0.001\,\text{kg} = 0.020\,\text{kg}$
 **Substitution:** $$\begin{aligned} &m g h - \tfrac{1}{2} m v^2 \\ &= 0.020\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &\cdot 1.00\,\text{m} \\ &- \tfrac{1}{2} \cdot 0.020\,\text{kg} \cdot (0.15\,\text{m/s})^2 \\ &= 0.19620\,\text{J} - 0.000225\,\text{J} \\ &= 0.195975\,\text{J} \end{aligned}$$, so $Q = 50 \cdot 0.195975\,\text{J} = 9.79875\,\text{J}$ and $\Delta T = \dfrac{9.79875\,\text{J}}{385\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0.35\,\text{kg}} = 0.07272\,\text{K}$
 **Answer:** $0.073\,\text{K}$, two significant figures like the mass of the tube $0.35\,\text{kg}$ and the mass of the magnet $20\,\text{g}$.

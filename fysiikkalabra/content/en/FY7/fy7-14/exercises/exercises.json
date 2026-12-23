@@ -138,7 +138,7 @@
         },
         {
           "text": "$d = \\dfrac{\\lambda}{n}$",
-          "feedback": "Here the thickness of the film has been taken as the path difference only once. The wave reflected from the lower surface travels through the film back and forth, so the path difference is $2nd$, not $nd$."
+          "feedback": "Here the path difference has been taken as only one film thickness. The wave reflected from the lower surface travels through the film back and forth, so the path difference is $2nd$, not $nd$."
         },
         {
           "text": "$d = \\dfrac{\\lambda}{2n}$",

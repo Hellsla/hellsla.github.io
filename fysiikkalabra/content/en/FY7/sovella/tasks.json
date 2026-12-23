@@ -631,7 +631,7 @@
               "text": "I named a reason why the pyrometer and thermocouple readings can differ and wrote which way it acts.",
               "tag": "experiment",
               "points": 1,
-              "detail": "The surface cools faster than the interior of the slab, which the thermocouple measures, through radiation and the effect of the rolls and the air, so the surface may really be cooler."
+              "detail": "Through radiation and the effect of the rolls and the air, the surface cools faster than the interior of the slab, which the thermocouple measures, so the surface may really be cooler."
             },
             {
               "key": "assumptions",

@@ -252,7 +252,7 @@
         },
         {
           "text": "The radius grows faster than the speed, so the circumference gets longer by more and a revolution takes more time.",
-          "feedback": "The radius is directly proportional to the speed, $r \\propto v$, not steeper. Double the speed gives exactly double the radius and circumference, so the longer path exactly cancels the greater speed."
+          "feedback": "The radius is directly proportional to the speed, $r \\propto v$, and does not grow any faster than that. Double the speed gives exactly double the radius and circumference, so the longer path exactly cancels the greater speed."
         },
         {
           "text": "The radius grows in the same proportion as the speed, so the circumference gets longer by the same factor and the period stays the same.",

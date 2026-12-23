@@ -204,7 +204,7 @@ Because the power is constant, the lost energy is the power loss multiplied by t
 **Answer:** about $1.5\,\text{million €}$ a year, two significant figures like the power $200\,\text{MW}$. Justification: the transmitted power is the same, but at a higher voltage the current is smaller ($500\,\text{A}$ and not $909\,\text{A}$).
 
 The power loss depends on the square of the current, so it falls to about a third even though the resistance is the same. The high voltage of the transmission grid is therefore economical.
-**Reasonableness:** The ratio of the voltages is $400 : 220 = 1.82$, and the ratio of the losses is its square, $3.3$. Indeed, $$\begin{aligned} &4.959\,\text{MW} : 1.500\,\text{MW} \\ &= 3.3 \end{aligned}$$. The loss in option B is $$\begin{aligned} &1.5\,\text{MW} : 200\,\text{MW} \\ &= 0.75\,\% \end{aligned}$$ and in option A $2.5\,\%$, of the order of magnitude of the transmission grid.
+**Reasonableness:** The ratio of the voltages is $400 : 220 = 1.82$, and the ratio of the losses is its square, $3.3$. Indeed, $$\begin{aligned} &4.959\,\text{MW} : 1.500\,\text{MW} \\ &= 3.3 \end{aligned}$$. The loss in option B is $$\begin{aligned} &1.5\,\text{MW} : 200\,\text{MW} \\ &= 0.75\,\% \end{aligned}$$ and in option A $2.5\,\%$, of the same order of magnitude as the losses of the transmission grid.
 
 ## fy7-8-L3-05
 **Given:** the powers of the table $(P_\text{out};\ P_\text{in})$: $(0.0\,\text{kW};\ 0.6\,\text{kW})$, $(10.0\,\text{kW};\ 10.6\,\text{kW})$, $(20.0\,\text{kW};\ 20.7\,\text{kW})$, $(40.0\,\text{kW};\ 40.9\,\text{kW})$, $(60.0\,\text{kW};\ 61.3\,\text{kW})$ and $(80.0\,\text{kW};\ 81.9\,\text{kW})$, model $P_\text{h} = P_0 + a P_\text{out}^2$

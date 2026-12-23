@@ -101,7 +101,7 @@ $$, so $|e| = 20 \cdot 7.5 \cdot 10^{-4}\,\text{Wb} : 0.20\,\text{s} = 0.075\,\t
 ## fy7-5-L3-01
 **Given:** speed of the train $v = 200\,\text{km/h}$, length of the axle from rail to rail $l = 1524\,\text{mm}$, vertical component of the Earth's magnetic field $B_\text{v} = 50\,\mu\text{T}$
 **Find:** induced voltage $e$ between the ends of the axle in millivolts
-**Principle:** The axle is a metal rod that moves horizontally, perpendicular to itself. The magnetic force on the electrons is perpendicular to the velocity and the field; a component along the axle arises only from the vertical component of the field, because the horizontal component is either parallel to the velocity or gives a vertical force.
+**Principle:** The axle is a metal rod that moves horizontally, perpendicular to its own length. The magnetic force on the electrons is perpendicular to the velocity and the field; a component along the axle arises only from the vertical component of the field, because the horizontal component is either parallel to the velocity or gives a vertical force.
 
 The voltage is therefore given by $e = vB_\text{v}l$.
 **Formula:** $e = vB_\text{v}l$
