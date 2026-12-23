@@ -239,7 +239,7 @@ Perustelut ja laskut: `FY14.md` (PR #1977). Kurssi on vain englanniksi, joten mu
 | Ranskan kohdat (`fr-bonjour`, `fr-cadarache`) | `FY14.md` | – | Ranskan tarkistaja |
 | Fotonin videolinkki; PLT:n rajoitin; Bethen päivä; General Fusion; SPARC | `FY14.md` | – | Lähde tai opettajan valinta |
 
-Katselmoijien pienet ehdotukset, joita ei toteutettu: `iron-curtain` "Sort each statement from the sources" → "Sort each statement" (kaksi väitettä ei ole lähteissä A–E); `quantum-tunnelling` mallivastaus: "a proton with a typical energy" → "two protons with … of kinetic energy between them"; `plasma` "Both parts are wrong." → "Both conclusions are wrong."; `magnetic-confinement` "The condition for this is below" → "The condition for turning back is below".
+Katselmoijien pienet ehdotukset, joita ei toteutettu: `iron-curtain` "Sort each statement from the sources" → "Sort each statement" (kaksi väitettä ei ole lähteissä A–E); `quantum-tunnelling` mallivastaus: "a proton with a typical energy" → "two protons with … of kinetic energy between them"; `plasma` "Both parts are wrong." → "Both conclusions are wrong."; `magnetic-confinement` "The condition for this is below" → "The condition for turning back is below"; `iter-video` tritiumtaulukko: "comes mainly from fission reactors".
 
 **Tarkistin:** `scripts/units.py` ei tarkista `inquiry.json`-tiedostojen upotettua dataa (se etsii lainausmerkkejä raakatekstistä, jossa ne ovat muodossa `\"`). Siksi tyhjä tehtävä pääsi sivulle. Skripti on yhteinen, joten korjaus on oma työnsä.
 

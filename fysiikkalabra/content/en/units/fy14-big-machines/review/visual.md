@@ -1,6 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 58f7c7f235348d17
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 7a834250fd65f4d5
 
-1. Blocking: none
-2. Checked: every stop-think box at 390 and 1280 px (DOM checks: no horizontal overflow, no raw $ or \n, answer details open cleanly; captures of each box with surrounding text/figures); boxes sit after a complete paragraph or figure, none between a sentence and its formula/figure. Consistent look across units. Note: the unit was first built with literal *...* asterisks in boxes of fy14-fr-bonjour/fy14-fr-lire (fixed by the hash change; rebuilt output shows em tags, no asterisks).
+## Blocking
+None.
+
+## Polish
+None.
+
+## Checked
+- Delta review (diff against origin/main, working tree), not a full review.
+- `{}\cdot` unit label of the speed task (renders as a multiplication dot, no overflow) and its prompt. Tolerance change has no visual effect.
+- English-only build of the working tree, opened at 390 and 1280 px; no KaTeX errors and no horizontal overflow.
