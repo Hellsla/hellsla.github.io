@@ -1,0 +1,980 @@
+diff --git a/fysiikkalabra/content/en/FY5/fy5-1/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-1/exercises/exercises.json
+index 0c47a6404..64830058d 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-1/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-1/exercises/exercises.json
+@@ -162,8 +162,8 @@
+       "unit": "Nm",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 30, "feedback": "The force is not perpendicular to the arm. Think about which part of the force causes the rotation."},
+-        {"value": 24.57, "feedback": "Check which direction the angle is measured from. Draw the arm and the perpendicular component of the force."}
++        {"value": 30, "feedback": "The force is not perpendicular to the door. Think about which part of the force causes the rotation."},
++        {"value": 24.57, "feedback": "Check which direction the angle is measured from. Draw the door and the perpendicular component of the force."}
+       ]
+     },
+     {
+@@ -194,7 +194,7 @@
+       "unit": "N",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 200, "feedback": "The force is not perpendicular to the arm. Think about which part of the force causes the rotation."},
++        {"value": 200, "feedback": "The force is not perpendicular to the lever. Think about which part of the force causes the rotation."},
+         {"value": 400, "feedback": "Check which component of the force is perpendicular to the lever. Draw a picture and mark the angle."}
+       ]
+     },
+@@ -298,7 +298,7 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 27, "feedback": "The measurement starts at the end of the spanner, but the axis is elsewhere. Draw it: is the hand's distance from the axis longer or shorter than the measured one?"},
+-        {"value": 24.3, "feedback": "This is the student's result, which contains the error. From which point must the arm be measured?"}
++        {"value": 24.3, "feedback": "This is the student's result, which contains the error. From which point must the lever arm be measured?"}
+       ]
+     }
+   ],
+diff --git a/fysiikkalabra/content/en/FY5/fy5-1/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-1/exercises/solutions.md
+index d87990ec3..f94a0950b 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-1/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-1/exercises/solutions.md
+@@ -39,7 +39,7 @@ The rod itself is slanted in the figure, four squares to the right and three up,
+ **Conversions:** The squares are converted to metres: $r = 3\cdot 0.10\,\text{m} = 0.30\,\text{m}$.
+ **Substitution:** $M = 40\,\text{N}\cdot 0.30\,\text{m} = 12\,\text{Nm}$
+ **Answer:** $12\,\text{Nm}$, two significant figures like the force $40\,\text{N}$; the lever arm is read from the grid exactly, in whole squares.
+-**Reasonableness:** If the length of the rod, $0.50\,\text{m}$, were taken as the lever arm, the moment would be $20\,\text{Nm}$, but that would hold only for a perpendicular force. The horizontal force pulls the rod partly along its own direction, so the moment is smaller. The same result is obtained with the formula $r = d\sin\alpha$: $0.50\,\text{m}\cdot\tfrac{3}{5} = 0.30\,\text{m}$.
++**Reasonableness:** If the length of the rod, $0.50\,\text{m}$, were taken as the lever arm, the moment would be $20\,\text{Nm}$, but that would hold only for a perpendicular force. The horizontal force pulls the rod partly along the direction of the rod, so the moment is smaller. The same result is obtained with the formula $r = d\sin\alpha$: $0.50\,\text{m}\cdot\tfrac{3}{5} = 0.30\,\text{m}$.
+ 
+ ## fy5-1-L1-05
+ **Given:** force $F = 60\,\text{N}$, moment $M = 18\,\text{Nm}$
+@@ -105,7 +105,7 @@ The expression $M d\sin\alpha$ would give a larger force with a longer spanner,
+ **Find:** moment $M$ of the string's force about the hinges in the unit $\text{Nm}$
+ **Principle:** The door rotates about the hinges, so the turning effect of the string is given by its moment $M = Fr$. The string is oblique to the door, so the lever arm is shorter than $d$.
+ 
+-The plane of the door runs from the hinges to the handle, so the angle $35^\circ$ is the angle between the force and the extension of the arm, and $r = d\sin\alpha$.
++The plane of the door runs from the hinges to the handle, so the angle $35^\circ$ is the angle between the force and the extension of this line, and $r = d\sin\alpha$.
+ **Formula:** $$\begin{aligned} M &= Fr \\ r &= d\sin\alpha \\ M &= Fd\sin\alpha \end{aligned}$$
+ **Conversions:** The force is in newtons and the distance in metres, so no conversions are needed.
+ **Substitution:** $M = 40\,\text{N}\cdot 0.75\,\text{m}\cdot\sin 35^\circ = 30\,\text{Nm}\cdot 0.5736 = 17.21\,\text{Nm}$
+diff --git a/fysiikkalabra/content/en/FY5/fy5-1/inquiry.json b/fysiikkalabra/content/en/FY5/fy5-1/inquiry.json
+index 48f493061..73ce1cc64 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-1/inquiry.json
++++ b/fysiikkalabra/content/en/FY5/fy5-1/inquiry.json
+@@ -318,7 +318,7 @@
+         },
+         {
+           "text": "The lever arm is calculated with cosine, $d\\cos 30^\\circ \\approx 0.35\\,\\text{m}$, so $M \\approx 17\\,\\text{Nm}$.",
+-          "feedback": "The angle is between the force and the extension of the arm, so in the right-angled triangle the lever arm is the side opposite the angle, $d\\sin\\alpha$. The expression $Fd\\cos\\alpha$ uses the component of the force along the spanner handle, $F\\cos\\alpha$, which does not rotate the nut. The correct moment is $10\\,\\text{Nm}$."
++          "feedback": "The angle is between the force and the extension of the handle, so in the right-angled triangle the lever arm is the side opposite the angle, $d\\sin\\alpha$. The expression $Fd\\cos\\alpha$ uses the component of the force along the spanner handle, $F\\cos\\alpha$, which does not rotate the nut. The correct moment is $10\\,\\text{Nm}$."
+         },
+         {
+           "text": "The force must be divided by the distance, so $M = \\tfrac{F}{d} = 125\\,\\text{Nm}$.",
+@@ -397,7 +397,7 @@
+       "stage": "tarkista",
+       "type": "numeric",
+       "title": "2. Calculation",
+-      "prompt": "A driver turns a steering wheel whose radius is $0.19\\,\\text{m}$. The left hand pulls the rim along the rim with a force of $25\\,\\text{N}$, which rotates the wheel anticlockwise. The right hand acts on the rim along the rim with a force of $15\\,\\text{N}$, which rotates the wheel clockwise. What is the net moment of the hands' forces about the axis of the steering wheel? Answer in newton metres, with an anticlockwise moment positive.",
++      "prompt": "A driver turns a steering wheel whose radius is $0.19\\,\\text{m}$. The left hand pulls tangentially on the rim with a force of $25\\,\\text{N}$, which rotates the wheel anticlockwise. The right hand acts tangentially on the rim with a force of $15\\,\\text{N}$, which rotates the wheel clockwise. What is the net moment of the hands' forces about the axis of the steering wheel? Answer in newton metres, with an anticlockwise moment positive.",
+       "answer": 1.9,
+       "unit": "Nm",
+       "tolerance": 0.03,
+diff --git a/fysiikkalabra/content/en/FY5/fy5-1/lesson.md b/fysiikkalabra/content/en/FY5/fy5-1/lesson.md
+index 738737eff..d5724f38b 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-1/lesson.md
++++ b/fysiikkalabra/content/en/FY5/fy5-1/lesson.md
+@@ -102,7 +102,7 @@ Often the distance $d$ of the point of application from the axis of rotation is
+ ```latex
+ r = d\sin\alpha
+ ```
+-where $r$ is the lever arm of the force ($\text{m}$), $d$ the distance of the point of application from the axis of rotation ($\text{m}$) and $\alpha$ the angle between the force and the extension of the arm. When $\alpha = 90^\circ$, $r = d$ and the moment is greatest. When $\alpha = 0^\circ$ or $\alpha = 180^\circ$, $r = 0$.
++where $r$ is the lever arm of the force ($\text{m}$), $d$ the distance of the point of application from the axis of rotation ($\text{m}$) and $\alpha$ the angle between the force and the extension of the handle. When $\alpha = 90^\circ$, $r = d$ and the moment is greatest. When $\alpha = 0^\circ$ or $\alpha = 180^\circ$, $r = 0$.
+ 
+ <svg data-fig="kulma" viewBox="0 0 600 340" role="img" aria-label="A right-angled triangle whose vertices are the axis of rotation O, the point of application of the force and the foot of the perpendicular drawn from the axis to the line of action. The hypotenuse is the distance d between the axis and the point of application. The side from the axis to the foot is the lever arm r of the force. The angle at the point of application is alpha, the same as the angle between the force and the extension of the arm. Therefore r is d times sine alpha." style="max-width:100%;font-size:24px">
+   <image href="pics/fy5/fy5-1-kulma.webp" x="0" y="0" width="600" height="347.5" preserveAspectRatio="none"/>
+diff --git a/fysiikkalabra/content/en/FY5/fy5-10/inquiry.json b/fysiikkalabra/content/en/FY5/fy5-10/inquiry.json
+index 8dd174d13..29086ab85 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-10/inquiry.json
++++ b/fysiikkalabra/content/en/FY5/fy5-10/inquiry.json
+@@ -293,7 +293,7 @@
+         "koe-3"
+       ],
+       "prompt": "Write on the basis of your tables: How far did the wave travel in experiment 1, and how much and in which direction did the point $P$ move in the transverse and in the longitudinal wave? Calculate the product $f\\lambda$ for each row of experiment 2 and compare it with the speed $v$. What changed the speed of the wave in experiment 3, and what happened to the wavelength then?",
+-      "model": "In experiment 1 the wave travelled about $6\\,\\text{m}$ in three seconds, but the greatest displacement of the point $P$ was only $5.0\\,\\text{cm}$, the amplitude of the wave. In the transverse wave $P$ moved up and down perpendicular to the rope, in the longitudinal wave back and forth along the spring, but in neither did it travel with the wave. So a wave carries energy, not matter. In experiment 2 the wavelength was $2.0\\,\\text{m}$ at the frequency $1.0\\,\\text{Hz}$ and $1.0\\,\\text{m}$ at $2.0\\,\\text{Hz}$; the product $f\\lambda$ was $2.0\\,\\text{m/s}$ in every row, the same as the speed $v$. In experiment 3 the lower tension reduced the speed to $1.0\\,\\text{m/s}$, and the wavelength shortened to $1.0\\,\\text{m}$ while the frequency stayed the same. The speed is determined by the properties of the medium, for a rope its tension and its mass per unit length. The source determines the frequency, and $v = f\\lambda$. The numbers are values of a model.",
++      "model": "In experiment 1 the wave travelled about $6\\,\\text{m}$ in three seconds, but the greatest displacement of the point $P$ was only $5.0\\,\\text{cm}$, the amplitude of the wave. In the transverse wave $P$ moved up and down perpendicular to the rope, in the longitudinal wave back and forth along the spring, but in neither did it travel with the wave. So a wave carries energy, not matter, as in the ideal wave model. In experiment 2 the wavelength was $2.0\\,\\text{m}$ at the frequency $1.0\\,\\text{Hz}$ and $1.0\\,\\text{m}$ at $2.0\\,\\text{Hz}$; the product $f\\lambda$ was $2.0\\,\\text{m/s}$ in every row, the same as the speed $v$. In experiment 3 the lower tension reduced the speed to $1.0\\,\\text{m/s}$, and the wavelength shortened to $1.0\\,\\text{m}$ while the frequency stayed the same. The speed is determined by the properties of the medium, for a rope its tension and its mass per unit length. The source determines the frequency, and $v = f\\lambda$. The numbers are values of a model.",
+       "criteria": [
+         "The answer compares the distance travelled by the wave with the greatest displacement of the point $P$ and concludes that the matter of the rope does not travel with the wave.",
+         "The answer says that $P$ moved perpendicular to the rope in the transverse wave and parallel to the direction of travel in the longitudinal wave.",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-11/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-11/exercises/exercises.json
+index b7fd673f7..e71acdb85 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-11/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-11/exercises/exercises.json
+@@ -308,7 +308,7 @@
+       "kind": [
+         "graph"
+       ],
+-      "text": "The figure shows the bottom of a ripple tank seen from above: plane waves travel from left to right and hit a wall with a gap in it. The figure shows the waves before the frequency is changed. Then the frequency of the wave generator is doubled, but assume that the speed of the wave stays the same. Read the values you need from the figure. How many times is the width of the gap $b$ the new wavelength $\\lambda$, that is, what is the ratio $\\tfrac{b}{\\lambda}$ at the new frequency?",
++      "text": "The figure shows the bottom of a ripple tank seen from above: plane waves travel from left to right and hit a wall with a gap in it. The figure shows the waves before the frequency is changed. Then the frequency of the wave generator is doubled, but assume that the speed of the wave stays the same. Read the values you need from the figure. How many times the new wavelength $\\lambda$ is the width of the gap $b$, that is, what is the ratio $\\tfrac{b}{\\lambda}$ at the new frequency?",
+       "figure": "fy5-11/rako-ruudukko",
+       "answer": 3.0,
+       "unit": "",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-12/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-12/exercises/solutions.md
+index bec555bc9..c41139bb4 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-12/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-12/exercises/solutions.md
+@@ -54,7 +54,7 @@ The size of the path difference alone does not decide: the larger path differenc
+ **Formula:** $$\begin{aligned} s_\text{A} &= \sqrt{d^2 + s_\text{B}^2} \\ \Delta s &= s_\text{A} - s_\text{B} \\ \Delta s &= \tfrac{1}{2}\lambda \\ \lambda &= 2\Delta s \\ \lambda &= 2\left(\sqrt{d^2 + s_\text{B}^2} - s_\text{B}\right) \end{aligned}$$
+ **Conversions:** None needed: all distances are in metres.
+ **Substitution:** $s_\text{A} = \sqrt{(1.20\,\text{m})^2 + (1.60\,\text{m})^2} = \sqrt{4.00\,\text{m}^2} = 2.00\,\text{m}$, $\lambda = 2 \cdot (2.00\,\text{m} - 1.60\,\text{m}) = 2 \cdot 0.40\,\text{m} = 0.80\,\text{m}$
+-**Answer:** $0.80\,\text{m}$, two significant figures, because the path difference $0.40\,\text{m}$ is the difference of the distances to a centimetre.
++**Answer:** $0.80\,\text{m}$, two significant figures, because the path difference $0.40\,\text{m}$ is a difference of distances known to the nearest centimetre.
+ **Reasonableness:** Check: at the wavelength $0.80\,\text{m}$ the path difference $0.40\,\text{m}$ is exactly half a wavelength, so a crest meets a trough. With a greater wavelength the path difference would be less than a half, and there would be no destructive interference. The wavelength corresponds to a sound of about $\tfrac{340\,\text{m/s}}{0.80\,\text{m}} \approx 430\,\text{Hz}$, an ordinary sound in the audible range.
+ 
+ ## fy5-12-L2-02
+diff --git a/fysiikkalabra/content/en/FY5/fy5-12/inquiry.json b/fysiikkalabra/content/en/FY5/fy5-12/inquiry.json
+index 1ccacbb11..d767deb1a 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-12/inquiry.json
++++ b/fysiikkalabra/content/en/FY5/fy5-12/inquiry.json
+@@ -421,7 +421,7 @@
+       "title": "3. Explain the quiet spots of the loudspeakers",
+       "optional": true,
+       "prompt": "Return to the loudspeakers in the school yard. Explain with the principle of superposition and the path difference why the sound is sometimes loud and sometimes weak as you walk, why at a quiet spot the sound gets louder when one loudspeaker is covered, and what happens to the quiet spots if the frequency of the sound is raised.",
+-      "model": "Both loudspeakers send out the same sound in phase, and at the listener the air pressure variation is the sum of two sound waves. When the difference of the distances is a whole number of wavelengths, $\\Delta s = n\\lambda$, the waves arrive in phase and strengthen each other. When the difference is $\\left(n + \\tfrac{1}{2}\\right)\\lambda$, a compression of one wave arrives at the same time as a rarefaction of the other, and the waves weaken each other: the sound is quiet. As the listener walks, the path difference changes, so these spots alternate. When one loudspeaker is covered, there is no wave to cancel, and the listener hears the sound of one loudspeaker, which is louder than the almost cancelled sum of two. When the frequency is raised, the wavelength $\\lambda = \\tfrac{v}{f}$ gets smaller, so the conditions are met at smaller path differences and the quiet spots move closer together.",
++      "model": "Both loudspeakers send out the same sound in phase, and at the listener the air pressure variation is the sum of two sound waves. When the difference of the distances is a whole number of wavelengths, $\\Delta s = n\\lambda$, the waves arrive in phase and strengthen each other. When the difference is $\\left(n + \\tfrac{1}{2}\\right)\\lambda$, a compression of one wave arrives at the same time as a rarefaction of the other, and the waves weaken each other: the sound is quiet. As the listener walks, the path difference changes, so these spots alternate. When one loudspeaker is covered, there is no wave to cancel it, and the listener hears the sound of one loudspeaker, which is louder than the almost cancelled sum of two. When the frequency is raised, the wavelength $\\lambda = \\tfrac{v}{f}$ gets smaller, so the conditions are met at smaller path differences and the quiet spots move closer together.",
+       "criteria": [
+         "I say that at the listener the sound is the sum of two waves (superposition).",
+         "I give the conditions: a path difference of $n\\lambda$ gives a loud and $\\left(n + \\tfrac{1}{2}\\right)\\lambda$ a weak sound, and the path difference changes as the listener walks.",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
+index 92f7e4d88..1b048b7ac 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-14/exercises/exercises.json
+@@ -101,7 +101,7 @@
+         {
+           "text": "Exactly the siren's own frequency, because the motion of the car changes only the loudness of the sound.",
+           "figure": "fy5-14/pick-same",
+-          "feedback": "The siren vibrates all the time at the frequency $f_0$, but the listener meets the wavefronts more often, because the source moves after them. So the motion changes the frequency heard too, not only the loudness."
++          "feedback": "The siren vibrates all the time at the frequency $f_0$, but the listener meets the wavefronts more often, because the source follows them. So the motion changes the frequency heard too, not only the loudness."
+         },
+         {
+           "text": "Lower than the siren's own, because the motion of the car slows down the sound in air.",
+@@ -111,7 +111,7 @@
+         {
+           "text": "Constant and higher than the siren's own, because the wavefronts are bunched up in front.",
+           "figure": "fy5-14/pick-higher",
+-          "feedback": "Correct: the source moves after its own wavefronts, so the fronts are bunched up in front of it and the wavelength is shorter. The frequency heard $f = \\tfrac{v}{\\lambda}$ is therefore greater than $f_0$ and stays the same until the car passes the listener.",
++          "feedback": "Correct: the source follows its own wavefronts, so the fronts are bunched up in front of it and the wavelength is shorter. The frequency heard $f = \\tfrac{v}{\\lambda}$ is therefore greater than $f_0$ and stays the same until the car passes the listener.",
+           "correct": true
+         }
+       ]
+diff --git a/fysiikkalabra/content/en/FY5/fy5-14/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-14/exercises/solutions.md
+index 3c92cb050..dd3826ba5 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-14/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-14/exercises/solutions.md
+@@ -144,7 +144,7 @@ The missing overtones give the clarinet its dark timbre.
+ 
+ ## fy5-14-L1-07
+ **Find:** what pitch of the siren the listener hears as the car approaches
+-**Principle:** In front of an approaching source the wavefronts are bunched up, because the source moves after its own wavefronts. The wavelength is then shorter and the frequency heard $f = \tfrac{v}{\lambda}$ is greater than the frequency of the source. The frequency heard depends on the speed of the source, not on the distance.
++**Principle:** In front of an approaching source the wavefronts are bunched up, because the source follows its own wavefronts. The wavelength is then shorter and the frequency heard $f = \tfrac{v}{\lambda}$ is greater than the frequency of the source. The frequency heard depends on the speed of the source, not on the distance.
+ **Model answer:** The listener hears the sound of the siren at a constant frequency and higher than the siren's own frequency throughout the approach, because the speed of the car is constant and the wavefronts are bunched up in front of it.
+ 
+ As the distance decreases, only the loudness of the sound grows. At the moment of passing, the frequency heard drops suddenly to below the siren's own frequency. The motion of the source does not slow down the sound: the speed of sound in air is the same.
+diff --git a/fysiikkalabra/content/en/FY5/fy5-14/inquiry.json b/fysiikkalabra/content/en/FY5/fy5-14/inquiry.json
+index 50461edc6..cbe0c9caf 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-14/inquiry.json
++++ b/fysiikkalabra/content/en/FY5/fy5-14/inquiry.json
+@@ -55,7 +55,7 @@
+         "after": "koe-1",
+         "min": 3
+       },
+-      "prompt": "Now the situation is different from the roadside at the start: you stand on the line of the road yourself, like listener A in the simulation, not at the side of the road. An ambulance drives at a steady speed straight towards you with its siren sounding. How does the frequency you hear change during the approach, before the car reaches you?",
++      "prompt": "Now the situation is different from the roadside at the start: you yourself stand in line with the road, like listener A in the simulation, not at the side of the road. An ambulance drives at a steady speed straight towards you with its siren sounding. How does the frequency you hear change during the approach, before the car reaches you?",
+       "choices": [
+         {
+           "text": "The frequency stays the same throughout the approach and is higher than the siren's own frequency.",
+@@ -321,7 +321,7 @@
+       "type": "reflect",
+       "title": "Return to your predictions",
+       "optional": true,
+-      "prompt": "Compare your predictions with the values of the model in the experiments and with the Doppler formulas. How does the situation of prediction 1 (you stand on the line of the car) differ from the roadside at the start, where the frequency slides? Then return to the question at the start: why does the siren sound as if it drops in pitch just at the moment of passing? Why does the siren sound the same to the driver all the time?",
++      "prompt": "Compare your predictions with the values of the model in the experiments and with the Doppler formulas. How does the situation of prediction 1 (you stand directly in the car's path) differ from the roadside at the start, where the frequency slides? Then return to the question at the start: why does the siren sound as if it drops in pitch just at the moment of passing? Why does the siren sound the same to the driver all the time?",
+       "predictions": [
+         "ennuste-1",
+         "ennuste-2"
+diff --git a/fysiikkalabra/content/en/FY5/fy5-14/lesson.md b/fysiikkalabra/content/en/FY5/fy5-14/lesson.md
+index bfa72889a..098d0652a 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-14/lesson.md
++++ b/fysiikkalabra/content/en/FY5/fy5-14/lesson.md
+@@ -424,7 +424,7 @@ Beats are used for tuning instruments. When a string is tightened towards the fr
+ <figure class="unit-photo"><img src="pics/fy5/ambulance-panning.webp" alt="A white ambulance drives along a street. The ambulance is sharp, but the background and the high-rise buildings are blurred horizontally."><figcaption>An ambulance on the move in Toronto. The camera turned with the vehicle, so the background is blurred. As the ambulance approaches, the siren sounds higher, and as it moves away, lower.</figcaption></figure>
+ 
+ ### The Doppler effect when the source moves
+-When a sound source moves, each wavefront starts from the point where the source is at that moment and spreads through the air at speed $v$ in every direction. The period of the source is $T_0 = \tfrac{1}{f_0}$. During that time the previous wavefront travels a distance $v T_0$, but the source travels after it a distance $v_\text{L} T_0$. In front of the source the spacing of the wavefronts, that is, the wavelength, is therefore $(v - v_\text{L}) T_0$, and behind the source it is $(v + v_\text{L}) T_0$. A listener at rest hears the frequency $f = \tfrac{v}{\lambda}$, so an approaching source sounds higher and a receding source lower.
++When a sound source moves, each wavefront starts from the point where the source is at that moment and spreads through the air at speed $v$ in every direction. The period of the source is $T_0 = \tfrac{1}{f_0}$. During that time the previous wavefront travels a distance $v T_0$, but the source follows it and travels a distance $v_\text{L} T_0$. In front of the source the spacing of the wavefronts, that is, the wavelength, is therefore $(v - v_\text{L}) T_0$, and behind the source it is $(v + v_\text{L}) T_0$. A listener at rest hears the frequency $f = \tfrac{v}{\lambda}$, so an approaching source sounds higher and a receding source lower.
+ 
+ <svg data-fig="doppler" viewBox="0 0 600 424" role="img" aria-label="Schematic figure seen from above, two situations one below the other. At the top the source moves to the right at 0.4 times the speed of sound, shown by a blue velocity arrow. The wavefronts are circles that have started from earlier positions of the source, so they are close together in front of the source and far apart behind it. In the direction of listener A on the right the wavelength lambda A is short, and in the direction of listener B on the left the wavelength lambda B is long. At the bottom the source is at rest and the wavefronts are concentric circles at equal intervals. The listener moves to the left towards the source, shown by a blue velocity arrow; the wavelength lambda is the same in all directions." style="max-width:100%;font-size:24px">
+   <image href="pics/fy5/fy5-14-doppler.webp" x="0" y="0" width="600" height="432.5" preserveAspectRatio="none"/>
+@@ -442,7 +442,7 @@ When a sound source moves, each wavefront starts from the point where the source
+ ```pysahdy
+ Why is the wavelength shorter in front of a moving sound source than behind it?
+ ---
+-The source keeps moving forward after the previous wavefront. In front, the wavefronts are therefore closer together, and behind the source they are farther apart.
++The source keeps moving forward behind the previous wavefront. In front, the wavefronts are therefore closer together, and behind the source they are farther apart.
+ ```
+ 
+ ### The Doppler effect when the listener moves
+diff --git a/fysiikkalabra/content/en/FY5/fy5-15/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-15/exercises/exercises.json
+index cd5d3f1e7..6bece7477 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-15/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-15/exercises/exercises.json
+@@ -356,7 +356,7 @@
+     {
+       "id": "fy5-15-L2-10",
+       "level": 2,
+-      "text": "A point-like speaker radiates sound evenly in all directions, and the sound is neither reflected nor absorbed. The speaker's sound power is $1.0\\,\\text{mW}$, and a listener is about $10\\,\\text{m}$ away from it. First estimate in your head the order of magnitude of the intensity at the listener.",
++      "text": "A point-like loudspeaker radiates sound evenly in all directions, and the sound is neither reflected nor absorbed. The loudspeaker's sound power is $1.0\\,\\text{mW}$, and a listener is about $10\\,\\text{m}$ away from it. First estimate in your head the order of magnitude of the intensity at the listener.",
+       "kind": [
+         "model",
+         "reasoning"
+@@ -367,7 +367,7 @@
+       "choices": [
+         {
+           "text": "$10^{-10}\\,\\text{W/m}^2$",
+-          "feedback": "This comes from substituting the distance in centimetres ($r = 1000$) while giving the result in $\\text{W/m}^2$: $I \\approx 8\\cdot10^{-11}\\,\\text{W/m}^2$. The area of an intensity is in square metres, so the distance is substituted in metres."
++          "feedback": "This comes from substituting the distance in centimetres ($r = 1000$) while giving the result in $\\text{W/m}^2$: $I \\approx 8\\cdot10^{-11}\\,\\text{W/m}^2$. The area in the formula for intensity is in square metres, so the distance is substituted in metres."
+         },
+         {
+           "text": "$10^{-6}\\,\\text{W/m}^2$",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-15/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-15/exercises/solutions.md
+index 54e1db7cf..290eab9f6 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-15/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-15/exercises/solutions.md
+@@ -242,7 +242,7 @@ k &= 10^{\,4.0\,\text{dB}/(10\,\text{dB})} \\
+ &= 2.51
+ \end{aligned}
+ ```
+-**Answer:** $2.5$, two significant figures like the mean error $4.0\,\text{dB}$. The phone exceeds the level by $4.0\,\text{dB}$ on average, that is, it estimates the intensity to be about $2.5$ times too great.
++**Answer:** $2.5$, two significant figures like the mean error $4.0\,\text{dB}$. The phone reads $4.0\,\text{dB}$ too high on average, that is, it estimates the intensity to be about $2.5$ times too great.
+ 
+ Result of part c): at $90.0\,\text{dB}$ the error would be expected to be $+4\,\text{dB}$, but the phone shows $1.4\,\text{dB}$ too little, so the reading does not follow the others; the microphone probably saturates (overloads) at a loud sound.
+ **Reasonableness:** Three decibels would correspond to double the intensity and five decibels to an intensity $10^{0.5} = 3.2$ times as great, so $4.0\,\text{dB}$ gives a number between $2$ and $3.2$, and $2.5$ is one. A systematic error is corrected by subtracting about $4\,\text{dB}$ from the readings, but the correction is valid only in the measured range $50\,\text{dB}$–$80\,\text{dB}$.
+@@ -261,7 +261,7 @@ r &= \sqrt{\dfrac{0.3945\,\text{W}}{4\pi \cdot 3.162 \cdot 10^{-7}\,\text{W/m}^2
+ &= 315\,\text{m} \approx 3.2 \cdot 10^{2}\,\text{m}
+ \end{aligned}
+ ```
+-**Answer:** The result of part b) is $3.2 \cdot 10^{2}\,\text{m}$, two significant figures, because the limit $55\,\text{dB}$ is given in whole decibels and $\pm 0.5\,\text{dB}$ changes the distance between $297\,\text{m}$ and $334\,\text{m}$. The result $315\,\text{m}$ is rounded up, to the safe side, because $55\,\text{dB}$ is a limit value. The sound power of part a) is about $0.39\,\text{W}$.
++**Answer:** The result of part b) is $3.2 \cdot 10^{2}\,\text{m}$, two significant figures, because the limit $55\,\text{dB}$ is given in whole decibels and $\pm 0.5\,\text{dB}$ lets the distance vary between $297\,\text{m}$ and $334\,\text{m}$. The result $315\,\text{m}$ is rounded up, to the safe side, because $55\,\text{dB}$ is a limit value. The sound power of part a) is about $0.39\,\text{W}$.
+ **Reasonableness:** The level drops by $6.0\,\text{dB}$ with every doubling of the distance. From the level $72.6\,\text{dB}$ at $40\,\text{m}$ to the level $55\,\text{dB}$ is about $17.6\,\text{dB}$, that is, about $2.9$ doublings, so the distance is about $40\,\text{m} \cdot 2^{2.9} \approx 300\,\text{m}$, which fits the result $3.2 \cdot 10^{2}\,\text{m}$.
+ 
+ **Justification (part c):** A single reading contains measurement error: the power estimates vary between $0.366\,\text{W}$ and $0.428\,\text{W}$, so the mean evens out the error.
+@@ -360,4 +360,4 @@ The factor $7.96$ is greater than $3$, so the value is closer to $10^{-6}$ than
+ 
+ $$\begin{aligned} L &= 10\,\text{dB} \cdot \lg\dfrac{I}{I_0} \\ &= 10\,\text{dB} \cdot \lg\dfrac{7.96\cdot10^{-7}\,\text{W/m}^2}{1.0\cdot10^{-12}\,\text{W/m}^2} \\ &\approx 59\,\text{dB} \end{aligned}$$
+ 
+-This is about that of ordinary speech and fits a speaker of about a milliwatt.
++This is about that of ordinary speech and fits a loudspeaker of about a milliwatt.
+diff --git a/fysiikkalabra/content/en/FY5/fy5-16/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-16/exercises/solutions.md
+index efea0e1dd..0674f5e91 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-16/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-16/exercises/solutions.md
+@@ -117,7 +117,7 @@ Nor is the action value a safety limit, so the measurement does not show working
+ **Formula:** Let $I_\text{ref}$ be the intensity at level $L_0$. $$\begin{aligned} n_i &= \dfrac{L_i - L_0}{3\,\text{dB}} \\ I_i &= 2^{\,n_i}\,I_\text{ref} \\ I_i\,t_{\text{ref},i} &= I_\text{ref}\,t_0 \\ t_{\text{ref},i} &= \dfrac{t_0}{2^{\,n_i}} \\ \text{dose} &= \left(\dfrac{t_1}{t_{\text{ref},1}} + \dfrac{t_2}{t_{\text{ref},2}}\right)\cdot 100\,\% \end{aligned}$$
+ **Conversions:** Not needed: the times are in hours, and the unit cancels.
+ **Substitution:** $n_1 = 1$, so $t_{\text{ref},1} = 8\,\text{h} : 2 = 4.0\,\text{h}$. $n_2 = \dfrac{82\,\text{dB} - 85\,\text{dB}}{3\,\text{dB}} = -1$, so $t_{\text{ref},2} = 8\,\text{h} \cdot 2 = 16\,\text{h}$. The dose $D = \dfrac{4.0\,\text{h}}{4.0\,\text{h}} + \dfrac{4.0\,\text{h}}{16\,\text{h}} = 1 + 0.25 = 1.25 = 125\,\%$
+-**Answer:** $125\,\%$. The times are given to two figures, so the result is an estimate, about $1.3$ times the dose. The daily exposure exceeds the upper action value, so hearing protectors must be used and the noise must be reduced.
++**Answer:** $125\,\%$. The times are given to two figures, so the result is an estimate, about $1.3$ times the reference dose. The daily exposure exceeds the upper action value, so hearing protectors must be used and the noise must be reduced.
+ **Reasonableness:** The $4\,\text{h}$ at the loading dock alone fill the whole dose, so the result must be over $100\,\%$. The share of the packing room is small, because there the intensity is only a quarter of the intensity at the dock.
+ 
+ ## fy5-16-L3-02
+diff --git a/fysiikkalabra/content/en/FY5/fy5-16/inquiry.json b/fysiikkalabra/content/en/FY5/fy5-16/inquiry.json
+index cbf98ffd6..c3b01bf3d 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-16/inquiry.json
++++ b/fysiikkalabra/content/en/FY5/fy5-16/inquiry.json
+@@ -100,7 +100,7 @@
+         },
+         {
+           "text": "The headphones dampen the noise like ordinary headphones: the cups and pads keep the sound out of the ear, and the electronics only adjust it.",
+-          "feedback": "The cups and pads mainly dampen high sounds, and a low hum cannot be dealt with without thick cups. The microphone listens to the noise, and the electronics produce a sound in the opposite phase to it, which cancels the hum by interference."
++          "feedback": "The cups and pads mainly dampen high sounds, and without thick cups they cannot block a low hum. The microphone listens to the noise, and the electronics produce a sound in the opposite phase to it, which cancels the hum by interference."
+         },
+         {
+           "text": "The loudspeaker of the headphones vibrates in step with the noise, and the ear is protected from the strengthened sound.",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-17/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-17/exercises/solutions.md
+index d06e39811..6caa3c3e0 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-17/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-17/exercises/solutions.md
+@@ -6,7 +6,7 @@
+ **Conversions:** $91.0\,\mu\text{s} = 91.0 \cdot 10^{-6}\,\text{s}$; finally $1\,\text{m} = 100\,\text{cm}$.
+ **Substitution:** $d = \dfrac{1540\,\text{m/s} \cdot 91.0 \cdot 10^{-6}\,\text{s}}{2} = 0.070\,07\,\text{m} = 7.007\,\text{cm}$
+ **Answer:** $7.01\,\text{cm}$, three significant figures like the travel time $91.0\,\mu\text{s}$.
+-**Reasonableness:** In round numbers sound travels in tissue about $1.5\,\text{mm}$ in a microsecond, so in $90\,\mu\text{s}$ about $14\,\text{cm}$ there and back and $7\,\text{cm}$ in one direction. A fetus a few centimetres under the abdominal wall is plausibly at this depth.
++**Reasonableness:** In round numbers sound travels in tissue about $1.5\,\text{mm}$ in a microsecond, so in $90\,\mu\text{s}$ about $14\,\text{cm}$ there and back and $7\,\text{cm}$ in one direction. A fetus lying beneath an abdominal wall a few centimetres thick is plausibly at this depth.
+ 
+ ## fy5-17-L1-02
+ **Given:** frequency $f = 7.50\,\text{MHz}$, speed of sound in tissue $v = 1540\,\text{m/s}$
+@@ -69,7 +69,7 @@ The wavelength shortens as the frequency grows, so the lowest acceptable frequen
+ **Conversions:** $\lambda = 0.150\,\text{mm} = 0.150 \cdot 10^{-3}\,\text{m}$; finally $1\,\text{MHz} = 10^{6}\,\text{Hz}$.
+ **Substitution:** $f = \dfrac{1540\,\text{m/s}}{0.150 \cdot 10^{-3}\,\text{m}} = 1.027 \cdot 10^{7}\,\text{Hz} = 10.27\,\text{MHz}$
+ **Answer:** $10.3\,\text{MHz}$, three significant figures like the distance $0.300\,\text{mm}$.
+-**Reasonableness:** According to the table of this chapter the wavelength at $10\,\text{MHz}$ is $0.15\,\text{mm}$, and it is used to image precisely the thyroid gland, which is only a few centimetres deep. A higher frequency would distinguish the structures even better, but it would be attenuated more quickly.
++**Reasonableness:** According to the table of this chapter the wavelength at $10\,\text{MHz}$ is $0.15\,\text{mm}$, and this is exactly the frequency used to image the thyroid gland, which is only a few centimetres deep. A higher frequency would distinguish the structures even better, but it would be attenuated more quickly.
+ 
+ ## fy5-17-L2-03
+ **Given:** greatest imaging depth $d = 20\,\text{cm}$, speed of sound $v = 1540\,\text{m/s}$
+diff --git a/fysiikkalabra/content/en/FY5/fy5-2/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-2/exercises/exercises.json
+index 8768b212b..e317672a5 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-2/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-2/exercises/exercises.json
+@@ -136,7 +136,7 @@
+       "unit": "N",
+       "tolerance": 0.02,
+       "mistakes": [
+-        {"value": 327, "feedback": "Check the pivot: which end is the person closer to? Which end carries more?"},
++        {"value": 327, "feedback": "Check the reference point: which end is the person closer to? Which end carries more?"},
+         {"value": 457.8, "feedback": "The plank has a weight too. Add its moment."}
+       ]
+     },
+@@ -211,7 +211,7 @@
+     {
+       "id": "fy5-2-L2-06",
+       "level": 2,
+-      "text": "A bench has length $2.40\\,\\text{m}$ and mass $14.0\\,\\text{kg}$, and its centre of mass is in the middle. The legs of the bench are $0.20\\,\\text{m}$ and $2.20\\,\\text{m}$ from the left end of the bench, and they support the bench vertically upwards. A person of mass $72.0\\,\\text{kg}$ sits on the bench $0.60\\,\\text{m}$ from the left end.\n\nA student calculates the support force $N_2$ of the right leg like this: “I choose the left leg as the point of moments, so its support force drops out. The force of the person is $F_\\text{h} = 706.3\\,\\text{N}$ and its lever arm is $r_\\text{h} = 0.40\\,\\text{m}$. The lever arm of the right leg is $r_2 = 2.00\\,\\text{m}$. The moment condition is $N_2 r_2 = F_\\text{h} r_\\text{h}$, from which $N_2 = 141.3\\,\\text{N}$.”\n\na) Which force did the student forget? Justify why its moment is not zero about the chosen point of moments.\n\nb) Calculate the support force of the right leg correctly.\n\nThe answer box takes the result of part b).",
++      "text": "A bench has length $2.40\\,\\text{m}$ and mass $14.0\\,\\text{kg}$, and its centre of mass is in the middle. The legs of the bench are $0.20\\,\\text{m}$ and $2.20\\,\\text{m}$ from the left end of the bench, and they support the bench vertically upwards. A person of mass $72.0\\,\\text{kg}$ sits on the bench $0.60\\,\\text{m}$ from the left end.\n\nA student calculates the support force $N_2$ of the right leg like this: “I choose the left leg as the point of moments, so its support force drops out. The force of the person is $F_\\text{pers} = 706.3\\,\\text{N}$ and its lever arm is $r_\\text{pers} = 0.40\\,\\text{m}$. The lever arm of the right leg is $r_2 = 2.00\\,\\text{m}$. The moment condition is $N_2 r_2 = F_\\text{pers} r_\\text{pers}$, from which $N_2 = 141.3\\,\\text{N}$.”\n\na) Which force did the student forget? Justify why its moment is not zero about the chosen point of moments.\n\nb) Calculate the support force of the right leg correctly.\n\nThe answer box takes the result of part b).",
+       "kind": [
+         "error"
+       ],
+@@ -330,7 +330,7 @@
+     {
+       "id": "fy5-2-L3-04",
+       "level": 3,
+-      "text": "A uniform ladder ($5.00\\,\\text{m}$, $12.0\\,\\text{kg}$) leans with its upper end against a smooth vertical wall and with its lower end against a horizontal floor. The ladder makes an angle of $65.0\\,{}^\\circ$ with the floor. The wall is smooth, so the force of the wall is horizontal. The coefficient of static friction between the floor and the ladder is $\\mu_0 = 0.40$.\n\nA person of mass $75.0\\,\\text{kg}$ climbs the ladder. The weight of the person acts along the ladder at the point where the person is.\n\na) Draw the free-body diagram of the ladder when the person is at the middle of the ladder. Name the forces.\n\nb) How far $s$ along the ladder from its lower end can the person climb before the ladder starts to slip?\n\nc) Justify in words why the danger of slipping grows as the person climbs higher.\n\nThe answer box takes the result of part b).",
++      "text": "A uniform ladder ($5.00\\,\\text{m}$, $12.0\\,\\text{kg}$) leans with its upper end against a smooth vertical wall and with its lower end against a horizontal floor. The ladder makes an angle of $65.0\\,{}^\\circ$ with the floor. The wall is smooth, so the force of the wall is horizontal. The coefficient of static friction between the floor and the ladder is $\\mu_0 = 0.40$.\n\nA person of mass $75.0\\,\\text{kg}$ climbs the ladder. The weight of the person acts at the point on the line of the ladder where the person is.\n\na) Draw the free-body diagram of the ladder when the person is at the middle of the ladder. Name the forces.\n\nb) How far $s$ along the ladder from its lower end can the person climb before the ladder starts to slip?\n\nc) Justify in words why the danger of slipping grows as the person climbs higher.\n\nThe answer box takes the result of part b).",
+       "kind": [
+         "model",
+         "reasoning"
+@@ -342,7 +342,7 @@
+     {
+       "id": "fy5-2-L3-05",
+       "level": 3,
+-      "text": "The distance between the front and rear legs of a chair is $0.40\\,\\text{m}$ and the mass of the chair is $8.00\\,\\text{kg}$. The centre of mass of the chair is halfway between the legs. A person of mass $72.0\\,\\text{kg}$ sits on the chair and reaches forward by leaning the upper body. The table gives the horizontal distance $x_\\text{h}$ of the centre of mass of the person from the rear legs as a function of the lean angle $\\theta$ of the upper body. The feet of the person do not reach the floor, so the whole weight of the person rests on the chair. The data is example data. The legs do not slip, and the chair can topple only onto its front legs.\n\na) Calculate how far from the rear legs the centre of mass of the person can be at most so that the chair does not topple.\n\nb) Determine by linear interpolation from the table the lean angle at which the chair starts to topple.\n\nc) Explain in words why reaching forward topples the chair, and think of one change that would allow a longer reach.\n\nThe answer box takes the angle from part b) in degrees.",
++      "text": "The distance between the front and rear legs of a chair is $0.40\\,\\text{m}$ and the mass of the chair is $8.00\\,\\text{kg}$. The centre of mass of the chair is halfway between the legs. A person of mass $72.0\\,\\text{kg}$ sits on the chair and reaches forward by leaning the upper body. The table gives the horizontal distance $x_\\text{pers}$ of the centre of mass of the person from the rear legs as a function of the lean angle $\\theta$ of the upper body. The feet of the person do not reach the floor, so the whole weight of the person rests on the chair. The data is example data. The legs do not slip, and the chair can topple only onto its front legs.\n\na) Calculate how far from the rear legs the centre of mass of the person can be at most so that the chair does not topple.\n\nb) Determine by linear interpolation from the table the lean angle at which the chair starts to topple.\n\nc) Explain in words why reaching forward topples the chair, and think of one change that would allow a longer reach.\n\nThe answer box takes the angle from part b) in degrees.",
+       "kind": [
+         "data",
+         "model",
+@@ -355,7 +355,7 @@
+         "caption": "Position of the centre of mass of the person as a function of the lean",
+         "columns": [
+           "$\\theta\\,({}^\\circ)$",
+-          "$x_\\text{h}\\,(\\text{cm})$"
++          "$x_\\text{pers}\\,(\\text{cm})$"
+         ],
+         "rows": [
+           [
+diff --git a/fysiikkalabra/content/en/FY5/fy5-2/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-2/exercises/solutions.md
+index 4b449277e..b0574bc1b 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-2/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-2/exercises/solutions.md
+@@ -191,19 +191,19 @@ Therefore $N_1$ decreases linearly as $x$ increases: each metre to the right low
+ **Reasonableness:** The line meets the $N_1$ axis at $x = 0$ at the value $556\,\text{N} + 0.50\,\text{m} \cdot 202.5\,\text{N/m} \approx 657\,\text{N}$. Theory gives the same: when the person is on the left sensor, the sensor carries the whole weight of the person and half the weight of the plank, $61.9\,\text{kg} \cdot 9.81\,\text{m/s}^2 + 49.05\,\text{N} = 656.6\,\text{N}$.
+ 
+ ## fy5-2-L2-06
+-**Given:** bench $L = 2.40\,\text{m}$, $m_\text{p} = 14.0\,\text{kg}$, centre of mass in the middle, that is at $1.20\,\text{m}$; legs at $0.20\,\text{m}$ and $2.20\,\text{m}$; person $m_\text{h} = 72.0\,\text{kg}$ at $0.60\,\text{m}$; $g = 9.81\,\text{m/s}^2$
++**Given:** bench $L = 2.40\,\text{m}$, $m_\text{b} = 14.0\,\text{kg}$, centre of mass in the middle, that is at $1.20\,\text{m}$; legs at $0.20\,\text{m}$ and $2.20\,\text{m}$; person $m_\text{pers} = 72.0\,\text{kg}$ at $0.60\,\text{m}$; $g = 9.81\,\text{m/s}^2$
+ **Find:** a) the force the student forgot and the justification; b) the support force $N_2$ of the right leg in newtons
+ **Principle:** The bench is at rest, so the sum of the moments about the left leg is zero.
+ 
+-In the free-body diagram the forces acting on the bench are its weight $G_\text{p}$ from the middle downwards, the force of the person $F_\text{h}$ downwards and the support forces of the legs upwards.
++In the free-body diagram the forces acting on the bench are its weight $G_\text{b}$ from the middle downwards, the force of the person $F_\text{pers}$ downwards and the support forces of the legs upwards.
+ 
+ The student took into account the force of the person and the force of the right leg but forgot the weight of the bench itself.
+ 
+ The centre of mass is $1.20\,\text{m} - 0.20\,\text{m} = 1.00\,\text{m}$ from the left leg, so the lever arm of the weight is not zero, and its moment turns the bench in the same direction as the moment of the force of the person. The right leg turns the bench in the opposite direction.
+-**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ N_2 r_2 - G_\text{p} r_\text{p} - F_\text{h} r_\text{h} &= 0 \\ N_2 r_2 &= G_\text{p} r_\text{p} + F_\text{h} r_\text{h} \\ N_2 &= \dfrac{G_\text{p} r_\text{p} + F_\text{h} r_\text{h}}{r_2} \end{aligned}$$
+-**Conversions:** None needed: the masses are in kilograms and the lever arms in metres. The lever arms from the left leg are $r_\text{p} = 1.00\,\text{m}$, $r_\text{h} = 0.40\,\text{m}$ and $r_2 = 2.00\,\text{m}$.
+-**Substitution:** The weights are $G_\text{p} = 14.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 137.3\,\text{N}$ and $F_\text{h} = 72.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 706.3\,\text{N}$. The moments are $G_\text{p} r_\text{p} = 137.3\,\text{N} \cdot 1.00\,\text{m} = 137.3\,\text{Nm}$ and $F_\text{h} r_\text{h} = 706.3\,\text{N} \cdot 0.40\,\text{m} = 282.5\,\text{Nm}$, together $419.9\,\text{Nm}$. So $N_2 = \dfrac{419.9\,\text{Nm}}{2.00\,\text{m}} = 209.9\,\text{N}$
+-**Answer:** a) The student forgot the weight $G_\text{p}$ of the bench itself. Its lever arm about the left leg is $1.00\,\text{m}$, so its moment is not zero and it must not be left out; only the force of the left leg itself drops out, because its lever arm is zero. b) $210\,\text{N}$, three significant figures like the initial values.
++**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ N_2 r_2 - G_\text{b} r_\text{b} - F_\text{pers} r_\text{pers} &= 0 \\ N_2 r_2 &= G_\text{b} r_\text{b} + F_\text{pers} r_\text{pers} \\ N_2 &= \dfrac{G_\text{b} r_\text{b} + F_\text{pers} r_\text{pers}}{r_2} \end{aligned}$$
++**Conversions:** None needed: the masses are in kilograms and the lever arms in metres. The lever arms from the left leg are $r_\text{b} = 1.00\,\text{m}$, $r_\text{pers} = 0.40\,\text{m}$ and $r_2 = 2.00\,\text{m}$.
++**Substitution:** The weights are $G_\text{b} = 14.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 137.3\,\text{N}$ and $F_\text{pers} = 72.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 706.3\,\text{N}$. The moments are $G_\text{b} r_\text{b} = 137.3\,\text{N} \cdot 1.00\,\text{m} = 137.3\,\text{Nm}$ and $F_\text{pers} r_\text{pers} = 706.3\,\text{N} \cdot 0.40\,\text{m} = 282.5\,\text{Nm}$, together $419.9\,\text{Nm}$. So $N_2 = \dfrac{419.9\,\text{Nm}}{2.00\,\text{m}} = 209.9\,\text{N}$
++**Answer:** a) The student forgot the weight $G_\text{b}$ of the bench itself. Its lever arm about the left leg is $1.00\,\text{m}$, so its moment is not zero and it must not be left out; only the force of the left leg itself drops out, because its lever arm is zero. b) $210\,\text{N}$, three significant figures like the initial values.
+ **Reasonableness:** The total weight is $$86.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 843.7\,\text{N}$$, so from the sum of the forces the left leg carries $$843.7\,\text{N} - 209.9\,\text{N} = 633.8\,\text{N}$$. About the right leg the moments cancel: the moment of the left leg is $$633.8\,\text{N} \cdot 2.00\,\text{m} = 1267.6\,\text{Nm}$$, the moment of the weight of the bench $137.3\,\text{Nm}$ and the moment of the force of the person $$706.3\,\text{N} \cdot 1.60\,\text{m} = 1130.1\,\text{Nm}$$, together $1267.4\,\text{Nm}$. The person sits nearer the left leg, so it carries more.
+ 
+ ## fy5-2-L2-07
+@@ -292,35 +292,35 @@ The rear carrier is chosen as the reference point, so his unknown force drops ou
+ **Reasonableness:** The rear carrier carries $$882.9\,\text{N} - 300\,\text{N} = 582.9\,\text{N}$$, and about the centre of mass the moments cancel: $300\,\text{N} \cdot 2.50\,\text{m} = 750\,\text{Nm}$ and $$\begin{aligned} &582.9\,\text{N} \cdot (2.50 - 1.213)\,\text{m} \\ &= 750\,\text{Nm} \end{aligned}$$. The rear carrier is nearer the centre of mass and carries more.
+ 
+ ## fy5-2-L3-04
+-**Given:** ladder $L = 5.00\,\text{m}$, $m_\text{t} = 12.0\,\text{kg}$, centre of mass in the middle; angle with the floor $\alpha = 65.0^\circ$; person $m_\text{h} = 75.0\,\text{kg}$; coefficient of static friction $\mu_0 = 0.40$; the wall is smooth; $g = 9.81\,\text{m/s}^2$
++**Given:** ladder $L = 5.00\,\text{m}$, $m_\text{lad} = 12.0\,\text{kg}$, centre of mass in the middle; angle with the floor $\alpha = 65.0^\circ$; person $m_\text{pers} = 75.0\,\text{kg}$; coefficient of static friction $\mu_0 = 0.40$; the wall is smooth; $g = 9.81\,\text{m/s}^2$
+ **Find:** b) the distance $s$ from the lower end of the ladder along the ladder when the ladder is at the limit of slipping; a) the free-body diagram and c) the justification
+ **Principle:** The ladder is at rest, so both the sum of the forces and the sum of the moments are zero.
+ 
+-In the free-body diagram the forces acting on the ladder are the weight of the ladder $G_\text{t}$ from the middle downwards, the weight of the person $G_\text{h}$ from the point $s$ downwards, the normal force $N$ of the floor from the lower end upwards, the static friction $f$ of the floor from the lower end horizontally towards the wall and the normal force $N_\text{s}$ of the wall from the upper end horizontally away from the wall.
++In the free-body diagram the forces acting on the ladder are the weight of the ladder $G_\text{lad}$ from the middle downwards, the weight of the person $G_\text{pers}$ from the point $s$ downwards, the normal force $N$ of the floor from the lower end upwards, the static friction $f$ of the floor from the lower end horizontally towards the wall and the normal force $N_\text{w}$ of the wall from the upper end horizontally away from the wall.
+ 
+ The wall is smooth, so the force of the wall is perpendicular to the wall and there is no friction at the wall.
+ 
+ The lower end of the ladder is chosen as the point of moments, so $N$ and $f$ drop out. At the limit of slipping the friction is at its largest, $f = \mu_0 N$.
+ 
+ From the distance $s$ along the ladder, the lever arm of the weight is horizontally $s\cos\alpha$ and the lever arm of the force of the wall vertically $L\sin\alpha$.
+-**Formula:** $$\begin{aligned} \Sigma F_y &= 0 \\ N &= G_\text{t} + G_\text{h} \\ \Sigma F_x &= 0 \\ N_\text{s} &= f = \mu_0 N \\ \Sigma M &= 0 \\ N_\text{s} L \sin\alpha &= G_\text{t}\,\tfrac{L}{2}\cos\alpha \\ &\quad + G_\text{h}\, s \cos\alpha \\ s &= \dfrac{N_\text{s} L \sin\alpha - G_\text{t}\,\tfrac{L}{2}\cos\alpha}{G_\text{h}\cos\alpha} \end{aligned}$$
+-**Conversions:** None needed: the masses are in kilograms and the lengths in metres. The weights are $G_\text{t} = 12.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 117.7\,\text{N}$ and $G_\text{h} = 75.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 735.8\,\text{N}$, and $\sin 65.0^\circ = 0.9063$ and $\cos 65.0^\circ = 0.4226$.
+-**Substitution:** In the vertical direction $N = 117.7\,\text{N} + 735.8\,\text{N} = 853.5\,\text{N}$. At the limit $N_\text{s} = f = \mu_0 N = 0.40 \cdot 853.5\,\text{N} = 341.4\,\text{N}$. The moments are $$\begin{aligned} N_\text{s} L \sin\alpha &= 341.4\,\text{N} \cdot 5.00\,\text{m} \\ &\quad \cdot 0.9063 \\ &= 1547\,\text{Nm} \end{aligned}$$ and $$\begin{aligned} G_\text{t}\,\tfrac{L}{2}\cos\alpha &= 117.7\,\text{N} \cdot 2.50\,\text{m} \\ &\quad \cdot 0.4226 \\ &= 124.4\,\text{Nm} \end{aligned}$$. The denominator is $G_\text{h}\cos\alpha = 735.8\,\text{N} \cdot 0.4226 = 310.9\,\text{N}$. So $s = \dfrac{1547\,\text{Nm} - 124.4\,\text{Nm}}{310.9\,\text{N}} = 4.575\,\text{m}$
+-**Answer:** b) $4.5\,\text{m}$ from the lower end of the ladder, rounded down because this is an upper limit (more precisely $4.58\,\text{m}$). c) The normal force $N$ of the floor is the same all the time, because it carries the combined weight of the ladder and the person, so the largest possible friction $\mu_0 N$ does not change. However, the moment of the weight of the person about the lower end grows with the distance $s$, and to balance it the wall must push the ladder harder and harder. At the same time the friction must grow equally large, $f = N_\text{s}$. When the friction needed exceeds $\mu_0 N$, the ladder slips.
++**Formula:** $$\begin{aligned} \Sigma F_y &= 0 \\ N &= G_\text{lad} + G_\text{pers} \\ \Sigma F_x &= 0 \\ N_\text{w} &= f = \mu_0 N \\ \Sigma M &= 0 \\ N_\text{w} L \sin\alpha &= G_\text{lad}\,\tfrac{L}{2}\cos\alpha \\ &\quad + G_\text{pers}\, s \cos\alpha \\ s &= \dfrac{N_\text{w} L \sin\alpha - G_\text{lad}\,\tfrac{L}{2}\cos\alpha}{G_\text{pers}\cos\alpha} \end{aligned}$$
++**Conversions:** None needed: the masses are in kilograms and the lengths in metres. The weights are $G_\text{lad} = 12.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 117.7\,\text{N}$ and $G_\text{pers} = 75.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 735.8\,\text{N}$, and $\sin 65.0^\circ = 0.9063$ and $\cos 65.0^\circ = 0.4226$.
++**Substitution:** In the vertical direction $N = 117.7\,\text{N} + 735.8\,\text{N} = 853.5\,\text{N}$. At the limit $N_\text{w} = f = \mu_0 N = 0.40 \cdot 853.5\,\text{N} = 341.4\,\text{N}$. The moments are $$\begin{aligned} N_\text{w} L \sin\alpha &= 341.4\,\text{N} \cdot 5.00\,\text{m} \\ &\quad \cdot 0.9063 \\ &= 1547\,\text{Nm} \end{aligned}$$ and $$\begin{aligned} G_\text{lad}\,\tfrac{L}{2}\cos\alpha &= 117.7\,\text{N} \cdot 2.50\,\text{m} \\ &\quad \cdot 0.4226 \\ &= 124.4\,\text{Nm} \end{aligned}$$. The denominator is $G_\text{pers}\cos\alpha = 735.8\,\text{N} \cdot 0.4226 = 310.9\,\text{N}$. So $s = \dfrac{1547\,\text{Nm} - 124.4\,\text{Nm}}{310.9\,\text{N}} = 4.575\,\text{m}$
++**Answer:** b) $4.5\,\text{m}$ from the lower end of the ladder, rounded down because this is an upper limit (more precisely $4.58\,\text{m}$). c) The normal force $N$ of the floor is the same all the time, because it carries the combined weight of the ladder and the person, so the largest possible friction $\mu_0 N$ does not change. However, the moment of the weight of the person about the lower end grows with the distance $s$, and to balance it the wall must push the ladder harder and harder. At the same time the friction must grow equally large, $f = N_\text{w}$. When the friction needed exceeds $\mu_0 N$, the ladder slips.
+ **Reasonableness:** The result is within the length of the ladder, $4.58\,\text{m} < 5.00\,\text{m}$, so the upper end is in the danger zone for slipping: the last $0.4\,\text{m}$ or so are unsafe. A check about a second point of moments, the upper end of the ladder: the moment of the normal force of the floor is $N L \cos\alpha = 1803.5\,\text{Nm}$. The moment of the friction is $1547.0\,\text{Nm}$, that of the weight of the ladder $124.4\,\text{Nm}$ and that of the weight of the person $132.1\,\text{Nm}$, and together these are $1803.5\,\text{Nm}$.
+ 
+ ## fy5-2-L3-05
+-**Given:** distance between the legs $d = 0.40\,\text{m}$; mass of the chair $m_\text{t} = 8.00\,\text{kg}$ and centre of mass at $0.20\,\text{m}$ from the rear legs; person $m_\text{h} = 72.0\,\text{kg}$; points of the table $(\theta;\ x_\text{h})$: $(0^\circ;\ 20.0\,\text{cm})$, $(10^\circ;\ 25.1\,\text{cm})$, $(20^\circ;\ 29.4\,\text{cm})$, $(30^\circ;\ 34.2\,\text{cm})$, $(40^\circ;\ 38.1\,\text{cm})$, $(50^\circ;\ 41.3\,\text{cm})$ and $(60^\circ;\ 44.4\,\text{cm})$; $g = 9.81\,\text{m/s}^2$
+-**Find:** a) the largest distance $x_\text{h}$ of the centre of mass of the person from the rear legs; b) the lean angle $\theta$ at which the chair starts to topple; c) the justification
++**Given:** distance between the legs $d = 0.40\,\text{m}$; mass of the chair $m_\text{c} = 8.00\,\text{kg}$ and centre of mass at $0.20\,\text{m}$ from the rear legs; person $m_\text{pers} = 72.0\,\text{kg}$; points of the table $(\theta;\ x_\text{pers})$: $(0^\circ;\ 20.0\,\text{cm})$, $(10^\circ;\ 25.1\,\text{cm})$, $(20^\circ;\ 29.4\,\text{cm})$, $(30^\circ;\ 34.2\,\text{cm})$, $(40^\circ;\ 38.1\,\text{cm})$, $(50^\circ;\ 41.3\,\text{cm})$ and $(60^\circ;\ 44.4\,\text{cm})$; $g = 9.81\,\text{m/s}^2$
++**Find:** a) the largest distance $x_\text{pers}$ of the centre of mass of the person from the rear legs; b) the lean angle $\theta$ at which the chair starts to topple; c) the justification
+ **Principle:** The feet of the person do not reach the floor, so the whole weight of the person rests on the chair.
+ 
+ The chair topples onto its front legs when the common centre of mass of the chair and the person moves to the front legs: then the support force of the rear legs is zero and the moment of the weights about the front legs is zero.
+ 
+-In the free-body diagram the forces acting on the chair and the person are the weights $m_\text{t} g$ and $m_\text{h} g$ downwards and the support forces of the floor from the legs upwards.
++In the free-body diagram the forces acting on the chair and the person are the weights $m_\text{c} g$ and $m_\text{pers} g$ downwards and the support forces of the floor from the legs upwards.
+ 
+-The common centre of mass is calculated from the masses and positions as for two bodies, and the limit is when it is at the front legs, $0.40\,\text{m}$ from the rear legs. This gives the limiting value of the centre of mass of the person, and the angle is read from the table at the point where $x_\text{h}$ reaches it.
+-**Formula:** $$\begin{aligned} x_\text{cm} &= \dfrac{m_\text{t} x_\text{t} + m_\text{h} x_\text{h}}{m_\text{t} + m_\text{h}} \\ x_\text{cm} &= d \\ (m_\text{t} + m_\text{h})\, d &= m_\text{t} x_\text{t} + m_\text{h} x_\text{h} \\ x_\text{h} &= \dfrac{(m_\text{t} + m_\text{h})\, d - m_\text{t} x_\text{t}}{m_\text{h}} \end{aligned}$$ Linear interpolation between two table points $(\theta_1;\ x_1)$ and $(\theta_2;\ x_2)$: $\theta = \theta_1 + (\theta_2 - \theta_1)\,\dfrac{x_\text{h} - x_1}{x_2 - x_1}$
++The common centre of mass is calculated from the masses and positions as for two bodies, and the limit is when it is at the front legs, $0.40\,\text{m}$ from the rear legs. This gives the limiting value of the centre of mass of the person, and the angle is read from the table at the point where $x_\text{pers}$ reaches it.
++**Formula:** $$\begin{aligned} x_\text{cm} &= \dfrac{m_\text{c} x_\text{c} + m_\text{pers} x_\text{pers}}{m_\text{c} + m_\text{pers}} \\ x_\text{cm} &= d \\ (m_\text{c} + m_\text{pers})\, d &= m_\text{c} x_\text{c} + m_\text{pers} x_\text{pers} \\ x_\text{pers} &= \dfrac{(m_\text{c} + m_\text{pers})\, d - m_\text{c} x_\text{c}}{m_\text{pers}} \end{aligned}$$ Linear interpolation between two table points $(\theta_1;\ x_1)$ and $(\theta_2;\ x_2)$: $\theta = \theta_1 + (\theta_2 - \theta_1)\,\dfrac{x_\text{pers} - x_1}{x_2 - x_1}$
+ **Conversions:** Not needed in the calculation of part a), but the distances in the table are in centimetres: $0.4222\,\text{m} = 42.22\,\text{cm}$.
+-**Substitution:** In part a) the numerator is $80.0\,\text{kg} \cdot 0.40\,\text{m} = 32.0\,\text{kg}\cdot\text{m}$ minus the term of the chair $8.00\,\text{kg} \cdot 0.20\,\text{m} = 1.6\,\text{kg}\cdot\text{m}$, that is $30.4\,\text{kg}\cdot\text{m}$. So $x_\text{h} = \dfrac{30.4\,\text{kg}\cdot\text{m}}{72.0\,\text{kg}} = 0.4222\,\text{m} = 42.2\,\text{cm}$. In the table the limiting value is between the points $(50^\circ;\ 41.3\,\text{cm})$ and $(60^\circ;\ 44.4\,\text{cm})$, so in part b) $\theta = 50^\circ + 10^\circ \cdot \dfrac{42.22 - 41.3}{44.4 - 41.3} = 50^\circ + 2.97^\circ = 52.97^\circ$
+-**Answer:** b) $53^\circ$, two significant figures, because the angle is interpolated between table points. c) When the person reaches forward, the centre of mass of the person moves forward, and with it the common centre of mass of the chair and the person. As long as the common centre of mass is between the legs, the rear legs carry part of the weight and the chair stays in place. When the common centre of mass passes the front legs, the moment of the weights about the front legs turns the chair forward and no force can turn it back, because the support force of the rear legs is already zero. The chair topples. A longer reach would be allowed, for example, by moving the front legs further forward, so that the limiting value $x_\text{h}$ grows: if the distance between the legs were $0.50\,\text{m}$ and the centre of mass of the chair $0.25\,\text{m}$ away, the numerator would be $$80.0 \cdot 0.50 - 8.00 \cdot 0.25 = 38.0$$ and the limit $x_\text{h} = 38.0 / 72.0\,\text{m} = 0.528\,\text{m}$.
++**Substitution:** In part a) the numerator is $80.0\,\text{kg} \cdot 0.40\,\text{m} = 32.0\,\text{kg}\cdot\text{m}$ minus the term of the chair $8.00\,\text{kg} \cdot 0.20\,\text{m} = 1.6\,\text{kg}\cdot\text{m}$, that is $30.4\,\text{kg}\cdot\text{m}$. So $x_\text{pers} = \dfrac{30.4\,\text{kg}\cdot\text{m}}{72.0\,\text{kg}} = 0.4222\,\text{m} = 42.2\,\text{cm}$. In the table the limiting value is between the points $(50^\circ;\ 41.3\,\text{cm})$ and $(60^\circ;\ 44.4\,\text{cm})$, so in part b) $\theta = 50^\circ + 10^\circ \cdot \dfrac{42.22 - 41.3}{44.4 - 41.3} = 50^\circ + 2.97^\circ = 52.97^\circ$
++**Answer:** b) $53^\circ$, two significant figures, because the angle is interpolated between table points. c) When the person reaches forward, the centre of mass of the person moves forward, and with it the common centre of mass of the chair and the person. As long as the common centre of mass is between the legs, the rear legs carry part of the weight and the chair stays in place. When the common centre of mass passes the front legs, the moment of the weights about the front legs turns the chair forward and no force can turn it back, because the support force of the rear legs is already zero. The chair topples. A longer reach would be allowed, for example, by moving the front legs further forward, so that the limiting value $x_\text{pers}$ grows: if the distance between the legs were $0.50\,\text{m}$ and the centre of mass of the chair $0.25\,\text{m}$ away, the numerator would be $$80.0 \cdot 0.50 - 8.00 \cdot 0.25 = 38.0$$ and the limit $x_\text{pers} = 38.0 / 72.0\,\text{m} = 0.528\,\text{m}$.
+ **Reasonableness:** In the initial situation $\theta = 0^\circ$ the centre of mass of the person is at $20.0\,\text{cm}$, that is halfway between the legs, so the chair stands firmly. At the limit the sum of the products of masses and positions is $$\begin{aligned} &8.00 \cdot 20.0 + 72.0 \cdot 42.22 \\ &= 3200 \end{aligned}$$, and divided by the total mass $80.0$ the common centre of mass is $40.0\,\text{cm}$, that is at the front legs, and the front legs then carry the whole weight $$80.0\,\text{kg} \cdot 9.81\,\text{m/s}^2 = 785\,\text{N}$$.
+diff --git a/fysiikkalabra/content/en/FY5/fy5-3/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-3/exercises/exercises.json
+index bc1083bd9..de5a872f7 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-3/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-3/exercises/exercises.json
+@@ -114,31 +114,31 @@
+   {
+    "id": "fy5-3-L1-09",
+    "level": 1,
+-   "text": "A child sits on a roundabout $1.2\\,\\text{m}$ from the centre, and the roundabout rotates steadily at a frequency of rotation of $16\\,\\tfrac{1}{\\text{min}}$. The child moves to the edge of the roundabout, $2.4\\,\\text{m}$ from the centre. At the same time the roundabout slows down, and afterwards it rotates steadily at a frequency of rotation of $8.0\\,\\tfrac{1}{\\text{min}}$. The numbers are example values.\n\nHow does the tangential speed of the child change compared with the initial situation?",
++   "text": "A child sits on a roundabout $1.2\\,\\text{m}$ from the centre, and the roundabout rotates steadily at a frequency of rotation of $16\\,\\tfrac{1}{\\text{min}}$. The child moves to the edge of the roundabout, $2.4\\,\\text{m}$ from the centre. At the same time the roundabout slows down, and afterwards it rotates steadily at a frequency of rotation of $8.0\\,\\tfrac{1}{\\text{min}}$. The numbers are example values.\n\nHow does the speed of the child change compared with the initial situation?",
+    "kind": [
+     "concept",
+     "reasoning"
+    ],
+-   "answer": "The tangential speed stays the same.",
++   "answer": "The speed stays the same.",
+    "unit": "",
+    "tolerance": 0.02,
+    "choices": [
+     {
+-     "text": "The tangential speed doubles.",
+-     "feedback": "Here only the increase of the radius has been taken into account. The tangential speed is $v = 2\\pi r f$, so it depends also on the frequency of rotation, which is halved at the same time."
++     "text": "The speed doubles.",
++     "feedback": "Here only the increase of the radius has been taken into account. The speed is $v = 2\\pi r f$, so it depends also on the frequency of rotation, which is halved at the same time."
+     },
+     {
+-     "text": "The tangential speed stays the same.",
++     "text": "The speed stays the same.",
+      "correct": true,
+-     "feedback": "Correct: the radius doubles and the frequency of rotation is halved, so the product $r f$ and the tangential speed $v = 2\\pi r f$ stay the same."
++     "feedback": "Correct: the radius doubles and the frequency of rotation is halved, so the product $r f$ and the speed $v = 2\\pi r f$ stay the same."
+     },
+     {
+-     "text": "The tangential speed is halved.",
+-     "feedback": "Here only the frequency of rotation has been taken into account, as if all parts of the roundabout had the same tangential speed. At the edge the child goes round a larger circle, so the increase of the radius increases the tangential speed."
++     "text": "The speed is halved.",
++     "feedback": "Here only the frequency of rotation has been taken into account, as if all parts of the roundabout had the same speed. At the edge the child goes round a larger circle, so the increase of the radius increases the speed."
+     },
+     {
+-     "text": "The tangential speed becomes four times as large.",
+-     "feedback": "Here the frequency of rotation has been confused with the period, which doubles. The tangential speed is directly proportional to the frequency of rotation, so halving the frequency decreases the tangential speed."
++     "text": "The speed becomes four times as large.",
++     "feedback": "Here the frequency of rotation has been confused with the period, which doubles. The speed is directly proportional to the frequency of rotation, so halving the frequency decreases the speed."
+     }
+    ]
+   },
+diff --git a/fysiikkalabra/content/en/FY5/fy5-3/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-3/exercises/solutions.md
+index cf72f9c85..6a254e1b0 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-3/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-3/exercises/solutions.md
+@@ -156,8 +156,8 @@ Nor does it point away from the centre, because the distance of the body from th
+ **Reasonableness:** In an hour the tip travels the circumference, about $754\,\text{mm}$. At the constant speed $0.21\,\text{mm/s}$ the distance travelled in an hour is $$\begin{aligned} &0.2094\,\text{mm/s} \cdot 3600\,\text{s} \\ &= 754\,\text{mm} \end{aligned}$$, the same as the circumference. The hand moves so slowly that the motion cannot be seen by eye.
+ 
+ ## fy5-3-L1-09
+-**Find:** how the tangential speed $v$ of the child changes when the radius increases from $1.2\,\text{m}$ to $2.4\,\text{m}$ and the frequency of rotation decreases from $16\,\tfrac{1}{\text{min}}$ to $8.0\,\tfrac{1}{\text{min}}$.
+-**Principle:** In both situations the child is in uniform circular motion, and the tangential speed is $v = 2\pi r f$. The tangential speed is therefore directly proportional to both the radius and the frequency of rotation, and the changes of both must be taken into account.
++**Find:** how the speed $v$ of the child changes when the radius increases from $1.2\,\text{m}$ to $2.4\,\text{m}$ and the frequency of rotation decreases from $16\,\tfrac{1}{\text{min}}$ to $8.0\,\tfrac{1}{\text{min}}$.
++**Principle:** In both situations the child is in uniform circular motion, and the speed is $v = 2\pi r f$. The speed is therefore directly proportional to both the radius and the frequency of rotation, and the changes of both must be taken into account.
+ 
+ When the ratio is calculated, the frequency of rotation does not need to be converted to the unit $\tfrac{1}{\text{s}}$, because the conversion factor cancels.
+ **Model answer:** The radius doubles:
+@@ -168,13 +168,13 @@ The frequency of rotation is halved:
+ 
+ $\dfrac{f_2}{f_1} = \dfrac{8.0\,\tfrac{1}{\text{min}}}{16\,\tfrac{1}{\text{min}}} = 0.50$
+ 
+-The ratio of the tangential speeds:
++The ratio of the speeds:
+ 
+ $\dfrac{v_2}{v_1} = \dfrac{2\pi r_2 f_2}{2\pi r_1 f_1}$
+ 
+ $\dfrac{v_2}{v_1} = 2.0 \cdot 0.50$, that is, $\dfrac{v_2}{v_1} = 1.0$
+ 
+-The tangential speed stays the same. Check: at the start $f_1 = \tfrac{16}{60\,\text{s}} \approx 0.267\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_1 &= 2\pi \cdot 1.2\,\text{m} \cdot 0.267\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. At the end $f_2 = \tfrac{8.0}{60\,\text{s}} \approx 0.133\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_2 &= 2\pi \cdot 2.4\,\text{m} \cdot 0.133\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. The increase of the radius alone would double the tangential speed, and the slowing down alone would halve it. The period doubles, but the tangential speed is proportional to the frequency of rotation and not to the period.
++The speed stays the same. Check: at the start $f_1 = \tfrac{16}{60\,\text{s}} \approx 0.267\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_1 &= 2\pi \cdot 1.2\,\text{m} \cdot 0.267\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. At the end $f_2 = \tfrac{8.0}{60\,\text{s}} \approx 0.133\,\tfrac{1}{\text{s}}$ and $$\begin{aligned} v_2 &= 2\pi \cdot 2.4\,\text{m} \cdot 0.133\,\tfrac{1}{\text{s}} \\ &\approx 2.0\,\text{m/s} \end{aligned}$$. The increase of the radius alone would double the speed, and the slowing down alone would halve it. The period doubles, but the speed is proportional to the frequency of rotation and not to the period.
+ 
+ ## fy5-3-L2-05
+ **Given:** times for ten revolutions $t_{10}$: $41.2\,\text{s}$, $40.6\,\text{s}$, $41.8\,\text{s}$, $40.9\,\text{s}$ and $41.5\,\text{s}$; distance of the seat from the axis $r = 2.1\,\text{m}$
+@@ -218,7 +218,7 @@ v_{\text{geo}} &= \frac{2\pi \cdot 42.16 \cdot 10^{6}\,\text{m}}{86\,160\,\text{
+ 
+ The circumference is $$\begin{aligned} &2\pi \cdot 42.16 \cdot 10^{6}\,\text{m} \\ &= 2.649 \cdot 10^{8}\,\text{m} \end{aligned}$$, and $$\begin{aligned} &3075\,\text{m/s} \cdot 86\,160\,\text{s} \\ &= 2.649 \cdot 10^{8}\,\text{m} \end{aligned}$$.
+ 
+-In the data the circumference grows farther away, but the period grows even more: a revolution in the low orbit is about $15$ times shorter than in the geostationary one, whereas the circumference is only about $6$ times shorter.
++In the data the circumference is longer for the orbits farther out, but the period grows even more: a revolution in the low orbit is about $15$ times shorter than in the geostationary one, whereas the circumference is only about $6$ times shorter.
+ 
+ ## fy5-3-L2-07
+ **Given:** diameter of the tyre $d = 64\,\text{cm}$, rotation frequency $f = 8.0\,\tfrac{1}{\text{s}}$; the result of the student $32\,\text{m/s}$
+@@ -241,7 +241,7 @@ v &= 2\pi \cdot 0.32\,\text{m} \cdot 8.0\,\tfrac{1}{\text{s}} \\
+ **Find:** the speeds of the launch sites, the difference $\Delta v$ between the speeds from Kourou and Plesetsk in $\text{m/s}$, and the speed from Kourou as a percentage of the speed in low orbit
+ **Principle:** The Earth rotates as a rigid body, so every place goes round the axis of the Earth in uniform circular motion with the period $T$.
+ 
+-The path of a place is a circle of latitude whose radius is $r = R\cos\varphi$: the radius $R$ drawn from the centre of the Earth to the place makes the angle $\varphi$ with the plane of the equator, and the distance of the place from the axis is the part of this radius in the direction of the equator, $R\cos\varphi$.
++The path of a place is a circle of latitude whose radius is $r = R\cos\varphi$: the radius $R$ drawn from the centre of the Earth to the place makes the angle $\varphi$ with the plane of the equator, and the distance of the place from the axis is the component of this radius parallel to the equatorial plane, $R\cos\varphi$.
+ 
+ A rocket launched eastwards gets the speed of the place as its initial speed.
+ **Formula:** $$\begin{aligned} r &= R\cos\varphi \\ v &= \dfrac{2\pi r}{T} \\ v &= \dfrac{2\pi R\cos\varphi}{T} \end{aligned}$$
+diff --git a/fysiikkalabra/content/en/FY5/fy5-3/inquiry.json b/fysiikkalabra/content/en/FY5/fy5-3/inquiry.json
+index f22fa1dd0..1506be814 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-3/inquiry.json
++++ b/fysiikkalabra/content/en/FY5/fy5-3/inquiry.json
+@@ -157,7 +157,7 @@
+       "stage": "tutki",
+       "type": "experiment",
+       "title": "Experiment 2: the radius changes",
+-      "intro": "Test prediction 2. The period is $4.0\\,\\text{s}$ and stays constant. Change only the radius and record the speed at least at the radii $1.0\\,\\text{m}$ and $2.0\\,\\text{m}$, and if you like also at $3.0\\,\\text{m}$. Start now and then and compare the length of the blue arrow.",
++      "intro": "Test prediction 2. The period is $4.0\\,\\text{s}$ and stays constant. Change only the radius and record the speed at least at the radii $1.0\\,\\text{m}$ and $2.0\\,\\text{m}$, and if you like also at $3.0\\,\\text{m}$. Press *Start* now and then and compare the length of the blue arrow.",
+       "initial": {
+         "r": 1,
+         "T": 4
+diff --git a/fysiikkalabra/content/en/FY5/fy5-4/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-4/exercises/exercises.json
+index 1cb870ac1..5323251b1 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-4/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-4/exercises/exercises.json
+@@ -358,7 +358,7 @@
+     {
+       "id": "fy5-4-L3-03",
+       "level": 3,
+-      "text": "A road designer dimensions a horizontal bend for a speed of $80\\,\\text{km/h}$. For safety, the friction of the road should not have to give the car a sideways force greater than $0.25$ times the weight of the car, so that the grip is enough also on a wet road. Air resistance and rolling resistance are neglected. How large must the radius of the bend be at least?",
++      "text": "A road engineer is designing a horizontal bend for a speed of $80\\,\\text{km/h}$. For safety, the friction of the road should not have to give the car a sideways force greater than $0.25$ times the weight of the car, so that the grip is enough also on a wet road. Air resistance and rolling resistance are neglected. How large must the radius of the bend be at least?",
+       "answer": 210,
+       "unit": "m",
+       "tolerance": 0.045,
+diff --git a/fysiikkalabra/content/en/FY5/fy5-4/figures.json b/fysiikkalabra/content/en/FY5/fy5-4/figures.json
+index 4e6067fba..05f8b26ed 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-4/figures.json
++++ b/fysiikkalabra/content/en/FY5/fy5-4/figures.json
+@@ -26,10 +26,10 @@
+  "Vuoristoradan vaunun voimakuvio, vaunu suorakulmiona. Keskipisteestä alaspäin osoittaa paino G. Yläpuolelta tuleva tukivoima N osoittaa suoraan alaspäin ja päättyy yläpintaan; se on puolet painon pituudesta. Oikeasta kyljestä lähtee sininen nopeuden nuoli v vaakasuoraan oikealle, yhtä pitkänä kuin tukivoima.": "Free-body diagram of a roller coaster car, the car drawn as a rectangle. The weight G points down from the centre. The support force N coming from above points straight down and ends at the top face; it is half the length of the weight. From the right side a blue velocity arrow v goes horizontally to the right, as long as the support force.",
+  "Kuvaaja mittakaavassa: auton normaalikiihtyvyys a n metreinä sekunnissa toiseen ratanopeuden v funktiona kaarteessa. Vaaka-akselilla ratanopeus nollasta 30 metriin sekunnissa, apuviivat ja lukuarvot viiden välein; pystyakselilla normaalikiihtyvyys nollasta 12:een, apuviivat yhden välein ja lukuarvot kahden välein. Oranssi käyrä nousee origosta yhä jyrkemmin. Käyrälle on merkitty piste apuviivoin: nopeudella 15 normaalikiihtyvyys on 3.": "Graph to scale: the centripetal acceleration a n of a car in metres per second squared as a function of its speed v in a bend. On the horizontal axis the speed goes from zero to 30 metres per second, with gridlines and numbers every five; on the vertical axis the acceleration goes from zero to 12, with gridlines every one and numbers every two. An orange curve rises from the origin ever more steeply. A point is marked on the curve with guide lines: at speed 15 the centripetal acceleration is 3.",
+  "Kuvaaja mittakaavassa: kaarteessa ajavan auton tarvitsema kitkavoima F newtoneina tuhansina eli kilonewtoneina ratanopeuden v funktiona. Vaaka-akselilla ratanopeus nollasta 25 metriin sekunnissa, apuviivat ja lukuarvot viiden välein; pystyakselilla voima nollasta 12 kilonewtoniin, apuviivat yhden välein ja lukuarvot kahden välein. Punainen käyrä nousee origosta yhä jyrkemmin. Käyrälle on merkitty piste apuviivoin: nopeudella 20 voima on 8.": "Graph to scale: the friction force F a car driving in a bend needs, in kilonewtons, as a function of its speed v. On the horizontal axis the speed goes from zero to 25 metres per second, with gridlines and numbers every five; on the vertical axis the force goes from zero to 12 kilonewtons, with gridlines every one and numbers every two. A red curve rises from the origin ever more steeply. A point is marked on the curve with guide lines: at speed 20 the force is 8.",
+- "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli kohti karusellin keskipistettä.": "Option: a carousel turning steadily counterclockwise, seen from above, with a child sitting on it. An arrow of the sum of the forces points from the child towards the centre of the carousel.",
+- "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli lapsen nopeuden suuntaan, radan tangentin suuntaan.": "Option: a carousel turning steadily counterclockwise, seen from above, with a child sitting on it. An arrow of the sum of the forces points from the child in the direction of the child's velocity, along the tangent of the path.",
+- "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli poispäin karusellin keskipisteestä.": "Option: a carousel turning steadily counterclockwise, seen from above, with a child sitting on it. An arrow of the sum of the forces points from the child away from the centre of the carousel.",
+- "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Kokonaisvoiman nuolta ei ole piirretty, ja kokonaisvoima on merkitty nollaksi.": "Option: a carousel turning steadily counterclockwise, seen from above, with a child sitting on it. No arrow of the sum of the forces is drawn, and the sum of the forces is marked as zero.",
++ "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli kohti karusellin keskipistettä.": "Option: a roundabout turning steadily counterclockwise, seen from above, with a child sitting on it. An arrow of the sum of the forces points from the child towards the centre of the roundabout.",
++ "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli lapsen nopeuden suuntaan, radan tangentin suuntaan.": "Option: a roundabout turning steadily counterclockwise, seen from above, with a child sitting on it. An arrow of the sum of the forces points from the child in the direction of the child's velocity, along the tangent of the path.",
++ "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Lapsesta lähtee kokonaisvoiman nuoli poispäin karusellin keskipisteestä.": "Option: a roundabout turning steadily counterclockwise, seen from above, with a child sitting on it. An arrow of the sum of the forces points from the child away from the centre of the roundabout.",
++ "Vaihtoehto: tasaisesti vastapäivään pyörivä karuselli ylhäältä katsottuna ja siinä istuva lapsi. Kokonaisvoiman nuolta ei ole piirretty, ja kokonaisvoima on merkitty nollaksi.": "Option: a roundabout turning steadily counterclockwise, seen from above, with a child sitting on it. No arrow of the sum of the forces is drawn, and the sum of the forces is marked as zero.",
+  "Vuoristoradan vaunu pystysuorassa, ympyrän muotoisessa silmukassa. Vaunu on piirretty silmukan alimpaan kohtaan ja ylimpään kohtaan, jossa se on ylösalaisin. Alhaalla nopeuden nuoli osoittaa oikealle ja nopeus on 27,2 metriä sekunnissa, ylhäällä nuoli osoittaa vasemmalle ja nopeus on 14,0 metriä sekunnissa. Alanuoli on noin kaksi kertaa niin pitkä kuin ylänuoli.": "A roller-coaster car in a vertical circular loop. The car is drawn at the lowest point of the loop and at the highest point, where it is upside down. At the bottom the velocity arrow points to the right and the speed is 27.2 metres per second; at the top the arrow points to the left and the speed is 14.0 metres per second. The lower arrow is about twice as long as the upper one.",
+  "ylhäällä": "top",
+  "alhaalla": "bottom"
+diff --git a/fysiikkalabra/content/en/FY5/fy5-5/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-5/exercises/exercises.json
+index 8cc323c86..ae403feb9 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-5/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-5/exercises/exercises.json
+@@ -54,7 +54,7 @@
+       "tolerance": 0.02,
+       "mistakes": [
+         {"value": 12, "feedback": "Check in the formula which power the distance has. A square seems to be missing."},
+-        {"value": 324, "feedback": "Think about whether the force grows or shrinks as the ships move apart."}
++        {"value": 324, "feedback": "Think about whether the force grows or shrinks as the spacecraft move apart."}
+       ]
+     },
+     {
+@@ -88,7 +88,7 @@
+         {
+           "text": "Not at all, because only a body larger than the Earth can pull another body.",
+           "figure": "fy5-5/pick-none",
+-          "feedback": "All bodies attract each other, the lighter one the heavier one too. Even the Earth accelerates because of the pull of the Moon, although the acceleration is very small."
++          "feedback": "All bodies attract each other; the lighter one attracts the heavier one too. Even the Earth accelerates because of the pull of the Moon, although the acceleration is very small."
+         }
+       ]
+     },
+@@ -125,7 +125,7 @@
+     {
+       "id": "fy5-5-L1-08",
+       "level": 1,
+-      "text": "A student calculates the gravitational force on a satellite. The satellite is at a height of $400\\,\\text{km}$ above the Earth's surface.\n\nThe student substitutes the distance $r = 400\\,\\text{km}$ into Newton's law of gravitation and gets a force that is a multiple of the correct value. What is the student's error?",
++      "text": "A student calculates the gravitational force on a satellite. The satellite is at a height of $400\\,\\text{km}$ above the Earth's surface.\n\nThe student substitutes the distance $r = 400\\,\\text{km}$ into Newton's law of gravitation and gets a force that is many times the correct value. What is the student's error?",
+       "kind": [
+         "error",
+         "concept"
+diff --git a/fysiikkalabra/content/en/FY5/fy5-5/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-5/exercises/solutions.md
+index 624646562..fe68d538e 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-5/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-5/exercises/solutions.md
+@@ -209,7 +209,7 @@ The changes do not cancel, because the effect of the distance is stronger. The c
+ **Principle:** In Newton's law of gravitation $r$ is the distance between the centres of the bodies. A spherically symmetric Earth attracts an outside body as if all its mass were at its centre, so $r$ is measured from the centre of the Earth, not from the surface.
+ **Model answer:** The student uses the height above the surface, although the distance must be measured from the centre of the Earth to the satellite. The correct distance is the radius of the Earth plus the height, about $6378\,\text{km} + 400\,\text{km} \approx 6800\,\text{km}$.
+ 
+-The student's distance is about $17$ times too small, so the force is about $17^2 \approx 290$ times too large, which fits the information in the task that the result is a multiple of the correct one.
++The student's distance is about $17$ times too small, so the force is about $17^2 \approx 290$ times too large, which fits the information in the task that the result is many times the correct one.
+ 
+ The law of gravitation holds in space, the force is not divided by two, and the distance is not given in Earth radii, so these are not errors.
+ 
+diff --git a/fysiikkalabra/content/en/FY5/fy5-6/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-6/exercises/exercises.json
+index 070bd98b5..63622d9d7 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-6/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-6/exercises/exercises.json
+@@ -365,7 +365,7 @@
+     {
+       "id": "fy5-6-L3-02",
+       "level": 3,
+-      "text": "Thin air brakes a space station, and its nearly circular orbit descends over weeks from an altitude of $400\\,\\text{km}$ to an altitude of $398\\,\\text{km}$. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and its radius $6371\\,\\text{km}$. Does the orbital speed of the station increase or decrease, and by how much? Give the change in the orbital speed in metres per second (an increase as positive). Do not round intermediate results before the subtraction.",
++      "text": "Drag from thin air acts on a space station, and its nearly circular orbit descends over weeks from an altitude of $400\\,\\text{km}$ to an altitude of $398\\,\\text{km}$. The mass of the Earth is $5.97 \\cdot 10^{24}\\,\\text{kg}$ and its radius $6371\\,\\text{km}$. Does the orbital speed of the station increase or decrease, and by how much? Give the change in the orbital speed in metres per second (an increase as positive). Do not round intermediate results before the subtraction.",
+       "answer": 1.13,
+       "unit": "m/s",
+       "tolerance": 0.02
+diff --git a/fysiikkalabra/content/en/FY5/fy5-6/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-6/exercises/solutions.md
+index 1e010e267..06aac04f4 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-6/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-6/exercises/solutions.md
+@@ -110,7 +110,7 @@ The rotation period of Mars is almost the same as that of the Earth, but its mas
+ **Answer:** The orbital speed increases by about $1.13\,\text{m/s}$. Three significant figures as in the mass of the Earth $5.97 \cdot 10^{24}\,\text{kg}$: the altitudes are here treated as exact values of the model, because the task gives no measurement uncertainty for them.
+ 
+ The difference of $2\,\text{km}$ between altitudes measured to the nearest kilometre would have only one significant figure, and the result would be about $1\,\text{m/s}$.
+-**Reasonableness:** The radius decreases by only $2\,\text{km}$, about $0.03\,\%$, so the change in speed is small: $1.13\,\text{m/s}$ is about $0.015\,\%$ of the speed $7671\,\text{m/s}$, which fits such a small change in radius. The sign is positive, although the air brakes the station: the orbit descends, and lower down gravity requires a greater speed.
++**Reasonableness:** The radius decreases by only $2\,\text{km}$, about $0.03\,\%$, so the change in speed is small: $1.13\,\text{m/s}$ is about $0.015\,\%$ of the speed $7671\,\text{m/s}$, which fits such a small change in radius. The sign is positive, although the air resists the motion of the station: the orbit descends, and lower down gravity requires a greater speed.
+ 
+ ## fy5-6-L3-03
+ **Given:** mass of the Earth $M = 5.97 \cdot 10^{24}\,\text{kg}$ and radius $R = 6371\,\text{km}$, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; the Earth is assumed to be a sphere
+@@ -217,7 +217,7 @@ The correct orbital period is about $15.7\,\text{d}$, and the listed $7.82\,\tex
+ Explanation: for each revolution two dimmings of brightness have been interpreted as transits (for example also the moment when the planet passes behind the star), or the transits of two different planets have been mixed up, so that the observed interval is half of the real orbital period.
+ **Reasonableness:** The mass of the star is $$\begin{aligned} &1.588 \cdot 10^{30}\,\text{kg} : 1.99 \cdot 10^{30}\,\text{kg} \\ &\approx 0.80 \end{aligned}$$ solar masses, which is of the order of magnitude of an ordinary star.
+ 
+-The corrected orbital period of planet d fits its position in the orbit: it lies between those of planets c ($7.57\,\text{d}$) and e ($31.4\,\text{d}$), just as the orbital radius $17.0 \cdot 10^{9}\,\text{m}$ lies between the radii $10.5 \cdot 10^{9}\,\text{m}$ and $27.0 \cdot 10^{9}\,\text{m}$.
++The corrected orbital period of planet d fits the position of its orbit: it lies between those of planets c ($7.57\,\text{d}$) and e ($31.4\,\text{d}$), just as the orbital radius $17.0 \cdot 10^{9}\,\text{m}$ lies between the radii $10.5 \cdot 10^{9}\,\text{m}$ and $27.0 \cdot 10^{9}\,\text{m}$.
+ 
+ ## fy5-6-L3-05
+ **Given:** altitudes $h_\text{A} = 400\,\text{km}$ and $h_\text{B} = 1000\,\text{km}$, mass of the Earth $M = 5.97 \cdot 10^{24}\,\text{kg}$ and radius $R = 6371\,\text{km}$, $\gamma = 6.674 \cdot 10^{-11}\,\tfrac{\text{N}\cdot\text{m}^2}{\text{kg}^2}$; air resistance and the effect of the masses of the satellites are assumed to be negligible
+diff --git a/fysiikkalabra/content/en/FY5/fy5-6/inquiry.json b/fysiikkalabra/content/en/FY5/fy5-6/inquiry.json
+index 55342f2b5..cc455f8c9 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-6/inquiry.json
++++ b/fysiikkalabra/content/en/FY5/fy5-6/inquiry.json
+@@ -132,7 +132,7 @@
+         },
+         {
+           "text": "Gravity is so weak there that the astronaut does not feel it at all.",
+-          "feedback": "Gravity is not weak: on an astronaut of $70\\,\\text{kg}$ a weight of about $605\\,\\text{N}$ acts on the ISS, compared with $687\\,\\text{N}$ at the surface of the Earth. The floating is due to the astronaut and the station falling together."
++          "feedback": "Gravity is not weak: an astronaut of $70\\,\\text{kg}$ on the ISS has a weight of about $605\\,\\text{N}$, compared with $687\\,\\text{N}$ at the surface of the Earth. The floating is due to the astronaut and the station falling together."
+         },
+         {
+           "text": "The astronaut and the station fall freely with the same acceleration, so the floor does not press on them.",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-6/lesson.md b/fysiikkalabra/content/en/FY5/fy5-6/lesson.md
+index b175bfd51..9ca80dcc4 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-6/lesson.md
++++ b/fysiikkalabra/content/en/FY5/fy5-6/lesson.md
+@@ -200,7 +200,7 @@ The distance of Halley's comet from the Sun is $88\,\text{million km}$ at its sm
+ No. The greatest distance is about $60$ times the smallest, but on a circular orbit the distance from the central body would stay constant.
+ ```
+ 
+-Small deviations from the model show up in precise measurements. The orbital speed of the Moon calculated from measured values, $1.023\,\text{km/s}$, is about $0.5\,\%$ greater than the $1.018\,\text{km/s}$ given by the model, because the mass of the Moon is about $\tfrac{1}{81}$ of the mass of the Earth: the Earth and the Moon go round their common centre of mass, and the Earth does not stay in place. At the altitude of the ISS thin air brakes the station and its orbit slowly descends, so the station is raised with engines regularly.
++Small deviations from the model show up in precise measurements. The orbital speed of the Moon calculated from measured values, $1.023\,\text{km/s}$, is about $0.5\,\%$ greater than the $1.018\,\text{km/s}$ given by the model, because the mass of the Moon is about $\tfrac{1}{81}$ of the mass of the Earth: the Earth and the Moon go round their common centre of mass, and the Earth does not stay in place. At the altitude of the ISS the thin air slows the station down and its orbit slowly descends, so the station is raised with engines regularly.
+ 
+ ## Worked example
+ The International Space Station ISS orbits the Earth in a nearly circular orbit at an altitude of about $420\,\text{km}$. Calculate the orbital speed and the orbital period of the station. The mass of the Earth is $M = 5.97 \cdot 10^{24}\,\text{kg}$ and its radius $R = 6371\,\text{km}$. Air resistance is ignored.
+diff --git a/fysiikkalabra/content/en/FY5/fy5-7/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-7/exercises/solutions.md
+index 37ef64037..dc7576656 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-7/exercises/solutions.md
+@@ -169,7 +169,7 @@ In a right triangle with an angle of $30^\circ$ the opposite leg is half of the
+ **Find:** the distance $x$ of the shadow from the middle of its motion in centimetres
+ **Principle:** The button is in uniform circular motion, and the horizontal light casts on the wall its height above the level of the axis. The height of a point in circular motion oscillates sinusoidally: the amplitude is the radius of the circle and the frequency is the rotation frequency.
+ 
+-The light comes from far away and is parallel, so the shadow is as large as the height of the button above the level of the axis. The time is counted from the pass through the middle going up, so the sine model is used.
++The light comes from far away and is parallel, so the height of the shadow above the middle of its motion equals the height of the button above the level of the axis. The time is counted from the pass through the middle going up, so the sine model is used.
+ **Formula:** $$\begin{aligned} x &= A \sin(2\pi f t) \\ A &= r \\ x &= r \sin(2\pi f t) \end{aligned}$$
+ **Conversions:** $f = 45\,\tfrac{1}{\text{min}} = \dfrac{45}{60\,\text{s}} = 0.75\,\text{Hz}$
+ **Substitution:** $x = 15\,\text{cm} \cdot \sin(2\pi \cdot 0.75\,\text{Hz} \cdot 0.20\,\text{s}) = 15\,\text{cm} \cdot \sin 0.9425 = 15\,\text{cm} \cdot 0.8090 = 12.14\,\text{cm}$
+diff --git a/fysiikkalabra/content/en/FY5/fy5-8/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-8/exercises/exercises.json
+index 75ea32639..abcc2c88d 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-8/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-8/exercises/exercises.json
+@@ -391,7 +391,7 @@
+     {
+       "id": "fy5-8-L3-05",
+       "level": 3,
+-      "text": "The pull force of the string of a crossbow was measured with a force meter when the string was pulled from its rest position to different distances. The table shows example data. The spring of the crossbow is assumed to follow the harmonic force $F_\\text{v} = kx$ over the whole measured range.\n\nAfter that an arrow of mass $25\\,\\text{g}$ was shot horizontally from the crossbow with the string pulled back $50\\,\\text{cm}$. A speed meter showed the launch speed of the arrow to be $47.0\\,\\text{m/s}$.\n\na) Determine the spring constant from a line fitted to the measurement points and use it to calculate the energy stored in the crossbow in the pulled position.\n\nb) Calculate the kinetic energy of the arrow at launch.\n\nc) What percentage of the stored energy changed into the kinetic energy of the arrow? Where did the rest of the energy probably go?\n\nGive the percentage of part c) in the answer box.",
++      "text": "The pull force of the string of a crossbow was measured with a force meter when the string was pulled from its rest position to different distances. The table shows example data. The bow of the crossbow is assumed to follow the harmonic force $F_\\text{v} = kx$ over the whole measured range.\n\nAfter that an arrow of mass $25\\,\\text{g}$ was shot horizontally from the crossbow with the string pulled back $50\\,\\text{cm}$. A speed meter showed the launch speed of the arrow to be $47.0\\,\\text{m/s}$.\n\na) Determine the spring constant from a line fitted to the measurement points and use it to calculate the energy stored in the crossbow in the pulled position.\n\nb) Calculate the kinetic energy of the arrow at launch.\n\nc) What percentage of the stored energy changed into the kinetic energy of the arrow? Where did the rest of the energy probably go?\n\nGive the percentage of part c) in the answer box.",
+       "kind": [
+         "data",
+         "model",
+diff --git a/fysiikkalabra/content/en/FY5/fy5-8/exercises/solutions.md b/fysiikkalabra/content/en/FY5/fy5-8/exercises/solutions.md
+index 7fad719e9..618fda697 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-8/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY5/fy5-8/exercises/solutions.md
+@@ -145,7 +145,7 @@ akselit 0
+ **Principle:** The harmonic force is a model that holds when the spring is not stretched too much. Then the $(x, F_\text{v})$ graph is a line through the origin, and its slope is the spring constant.
+ 
+ At too large an extension the material of the spring begins to stretch in a different way or stays permanently deformed, and the graph bends away from the line.
+-**Model answer:** The expression describes a spring well only when the spring is not stretched too far, because otherwise the force no longer grows steadily with the extension. The position of the spring does not matter: the spring constant of a vertical spring is measured exactly by using the weight of a mass.
++**Model answer:** The expression describes a spring well only when the spring is not stretched too far, because otherwise the force no longer grows steadily with the extension. The orientation of the spring does not matter: the spring constant of a vertical spring is measured exactly by using the weight of a mass.
+ 
+ The expression holds equally well for a stretched and a compressed spring, and the spring constant is constant only in the working range of the spring.
+ 
+@@ -285,7 +285,7 @@ E_\text{k} &= \tfrac{1}{2}\cdot 0.025\,\text{kg}\cdot(47.0\,\text{m/s})^2 \\
+ ```
+ **Answer:** $73\,\%$ of the stored energy changed into the kinetic energy of the arrow, two significant figures like the mass of the arrow $25\,\text{g}$.
+ 
+-The rest, about $27\,\%$ or about $10\,\text{J}$, probably went into the kinetic energy of the spring and the string, vibration and sound, and finally the internal energy of the spring, the string and the air (which is transferred to the surroundings as heat): the spring and the string move themselves and finally stop.
++The rest, about $27\,\%$ or about $10\,\text{J}$, probably went into the kinetic energy of the bow and the string, vibration and sound, and finally the internal energy of the bow, the string and the air (which is transferred to the surroundings as heat): the bow and the string are moving too, and they eventually stop.
+ 
+ The answer is based on the assumption that the graph is a line over the whole draw distance.
+ **Reasonableness:** The efficiency is below $100\,\%$, as it must be, and an efficiency above $70\,\%$ is usual for real crossbows. The speed is checked the other way round: if all of the $37.75\,\text{J}$ went to the arrow, its speed would be
+diff --git a/fysiikkalabra/content/en/FY5/fy5-8/lesson.md b/fysiikkalabra/content/en/FY5/fy5-8/lesson.md
+index 6b5eb68d1..97fb162ca 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-8/lesson.md
++++ b/fysiikkalabra/content/en/FY5/fy5-8/lesson.md
+@@ -123,7 +123,7 @@ Compressed. By $F = -kx$, $F > 0$ only when $x < 0$, and then the spring is shor
+ ```
+ 
+ ### The spring constant from a measurement
+-The spring constant is determined by measuring. Weights are hung from the spring, and for each weight the extension $x$ of the spring is measured. A weight hanging at rest pulls the spring with a force equal to the weight $mg$ of the weight. This is the force stretching the spring, whose magnitude is
++The spring constant is determined by measuring. Weights are hung from the spring, and for each weight the extension $x$ of the spring is measured. A mass hanging at rest pulls the spring with a force equal to the weight $mg$ of the mass. This is the force stretching the spring, whose magnitude is
+ ```latex
+ F_\text{v} = kx
+ ```
+diff --git a/fysiikkalabra/content/en/FY5/fy5-9/exercises/exercises.json b/fysiikkalabra/content/en/FY5/fy5-9/exercises/exercises.json
+index 1d5e76da1..916aa9047 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-9/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY5/fy5-9/exercises/exercises.json
+@@ -436,7 +436,7 @@
+       "unit": "s",
+       "tolerance": 0.03,
+       "mistakes": [
+-        {"value": 0.3475, "feedback": "The whole body and the passenger oscillate. Which mass belongs in the formula?"}
++        {"value": 0.3475, "feedback": "The whole car body and the passenger oscillate. Which mass belongs in the formula?"}
+       ]
+     },
+     {
+diff --git a/fysiikkalabra/content/en/FY5/fy5-9/lesson.md b/fysiikkalabra/content/en/FY5/fy5-9/lesson.md
+index b3788c6f3..79ed7b338 100644
+--- a/fysiikkalabra/content/en/FY5/fy5-9/lesson.md
++++ b/fysiikkalabra/content/en/FY5/fy5-9/lesson.md
+@@ -234,7 +234,7 @@ Many people think that a heavy pendulum bob swings faster, because a greater wei
+ Another mistake is to think that a bigger swing takes longer. For a simple harmonic oscillator the longer distance is covered at a greater speed, so the period stays the same; for a pendulum this holds for small swings. At large swing angles the period of a pendulum grows slightly, as the table above shows. A third mistake is to confuse the cycle with half a cycle: one cycle is a motion back and forth that ends at the same extreme position where it started.
+ 
+ ## Damping {Vaimeneminen}
+-In real oscillators air resistance and friction change some of the mechanical energy into internal energy. The energy $E = \tfrac{1}{2}kA^2$ then decreases, and the amplitude decreases from cycle to cycle. This is called **damping**. When the damping is small, the period stays almost the same as without damping. The period of a pendulum does, however, depend slightly on the amplitude, so in an accurate pendulum clock the amplitude must stay constant. That is why the weight or spring of the clock supplies energy to replace the damping, and the swings are kept small. The amplitude then stays almost the same, and the clock does not run fast or slow. The shock absorbers of a car, on the other hand, are made to damp the oscillation quickly, so that the car does not keep rocking after every pothole.
++In real oscillators air resistance and friction change some of the mechanical energy into internal energy. The energy $E = \tfrac{1}{2}kA^2$ then decreases, and the amplitude decreases from cycle to cycle. This is called **damping**. When the damping is small, the period stays almost the same as without damping. The period of a pendulum does, however, depend slightly on the amplitude, so in an accurate pendulum clock the amplitude must stay constant. That is why the weight or spring of the clock supplies energy to make up for the energy lost through damping, and the swings are kept small. The amplitude then stays almost the same, and the clock does not run fast or slow. The shock absorbers of a car, on the other hand, are made to damp the oscillation quickly, so that the car does not keep rocking after every pothole.
+ 
+ <svg data-fig="vaimeneva" viewBox="0 0 600 320" role="img" aria-label="Diagram: the position x of a damped oscillation as a function of time t. The curve oscillates on both sides of the equilibrium position, and its peaks decrease steadily. Dashed lines through the peaks show how the amplitude decreases. The interval between successive peaks, the period, stays almost the same." style="max-width:100%;font-size:24px">
+   <line x1="80" y1="290" x2="80" y2="181" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+diff --git a/fysiikkalabra/content/en/FY5/koe/figures.json b/fysiikkalabra/content/en/FY5/koe/figures.json
+index 86c9bc631..61f205f86 100644
+--- a/fysiikkalabra/content/en/FY5/koe/figures.json
++++ b/fysiikkalabra/content/en/FY5/koe/figures.json
+@@ -2,7 +2,7 @@
+  "Ylhäällä kuvaaja: jousen päässä värähtelevän kappaleen paikka x ajan t funktiona. Käyrä alkaa suurimmasta positiivisesta arvosta, laskee nollan kautta pienimpään arvoon ja palaa takaisin; kuvassa on kaksi jaksoa. Sen alla neljä kuvaajaa A–D, kussakin nopeus v ajan t funktiona samalla aika-akselilla. A: käyrä alkaa suurimmasta positiivisesta arvosta ja on samanmuotoinen kuin paikan kuvaaja. B: käyrä alkaa nollasta ja nousee ensin positiiviseksi. C: käyrä alkaa nollasta ja laskee ensin negatiiviseksi. D: käyrä alkaa pienimmästä negatiivisesta arvosta ja on paikan kuvaajan peilikuva aika-akselin suhteen.": "At the top a graph of the position x of an object oscillating at the end of a spring as a function of time t. The curve starts from the greatest positive value, falls through zero to the smallest value and returns; the figure shows two periods. Below it four graphs A–D, each showing the velocity v as a function of time t on the same time axis. A: the curve starts from the greatest positive value and has the same shape as the position graph. B: the curve starts from zero and first rises to positive values. C: the curve starts from zero and first falls to negative values. D: the curve starts from the smallest negative value and is the mirror image of the position graph about the time axis.",
+  "Neljä kuvaajaa A–D, kussakin kuultu taajuus f ajan t funktiona. Aika-akselin keskellä on ohitushetki t = 0, ja vaakasuora katkoviiva on sireenin oma taajuus f 0. A: taajuus pysyy koko ajan katkoviivan kohdalla. B: taajuus on aluksi tasaisesti katkoviivan yläpuolella, laskee ohitushetken ympärillä katkoviivan läpi ja pysyy sitten tasaisesti sen alapuolella. C: taajuus on aluksi katkoviivan kohdalla, nousee ohitushetkeä kohti huippuun ja palaa sitten katkoviivan kohdalle. D: taajuus on aluksi tasaisesti katkoviivan alapuolella, nousee ohitushetken ympärillä ja pysyy sitten sen yläpuolella.": "Four graphs A–D, each showing the frequency heard f as a function of time t. In the middle of the time axis is the moment of passing t = 0, and the horizontal dashed line is the siren's own frequency f 0. A: the frequency stays at the dashed line all the time. B: the frequency is at first steadily above the dashed line, falls through the dashed line around the moment of passing and then stays steadily below it. C: the frequency is at first at the dashed line, rises to a peak towards the moment of passing and then returns to the dashed line. D: the frequency is at first steadily below the dashed line, rises around the moment of passing and then stays above it.",
+  "Kaaviokuva hyppylaudasta sivulta. Vasemmalla altaan reuna. Vaakasuoran laudan vasen pää A on kiinnitetty pultilla matalaan jalustaan altaan reunalla. Laudan alla on tuki B, 1,2 metrin päässä päästä A. Lauta on irti altaan reunasta muualla kuin kohdissa A ja B. Laudan oikeassa päässä, 4,0 metrin päässä päästä A, seisoo hyppääjä. Laudan alla on vesi.": "Diagram of a diving board from the side. On the left the edge of the pool. The left end A of the horizontal board is fastened with a bolt to a low base at the edge of the pool. Under the board is the support B, 1.2 metres from the end A. The board is free from the edge of the pool except at A and B. At the right end of the board, 4.0 metres from the end A, stands the diver. Under the board is water.",
+- "Mallikuvio: hyppylaudan voimakuvio. Lauta on pitkä vaakasuora suorakulmio. Vasemmasta päästä A osoittaa alas pultin voima F A. Tuen kohdalta B, 1,2 metrin päästä päästä A, osoittaa ylös tukivoima N, joka on kuvion pisin nuoli. Laudan keskeltä osoittaa alas laudan paino G, lyhyt nuoli. Laudan oikeaan päähän osoittaa ylhäältä alas hyppääjän jalkojen voima F h. Nuolten pituudet ovat mittakaavassa.": "Model figure: free-body diagram of the diving board. The board is a long horizontal rectangle. From the left end A the force from the bolt F A points down. From the support B, 1.2 metres from the end A, the support force N points up; it is the longest arrow in the figure. From the middle of the board the weight of the board G points down, a short arrow. To the right end of the board the force of the diver's feet F h points down from above. The lengths of the arrows are to scale.",
++ "Mallikuvio: hyppylaudan voimakuvio. Lauta on pitkä vaakasuora suorakulmio. Vasemmasta päästä A osoittaa alas pultin voima F A. Tuen kohdalta B, 1,2 metrin päästä päästä A, osoittaa ylös tukivoima N, joka on kuvion pisin nuoli. Laudan keskeltä osoittaa alas laudan paino G, lyhyt nuoli. Laudan oikeaan päähän osoittaa ylhäältä alas hyppääjän jalkojen voima F h. Nuolten pituudet ovat mittakaavassa.": "Model figure: free-body diagram of the diving board. The board is a long horizontal rectangle. From the left end A the force from the bolt F A points down. From the support B, 1.2 metres from the end A, the support force N points up; it is the longest arrow in the figure. From the middle of the board the weight of the board G points down, a short arrow. To the right end of the board the force of the diver's feet F d points down from above. The lengths of the arrows are to scale.",
+  "Mallikuvio: kameran voimakuvio, kun kamera on satelliitin mukana radan ylimmässä kohdassa. Kamera on suorakulmio, jonka läpi kulkee ohut katkoviivalla piirretty kaareva rata. Ainoa voima on kameran keskipisteestä alas kohti Maan keskipistettä osoittava gravitaatiovoima F. Kameran vieressä ohut sininen nopeusnuoli osoittaa vaakasuoraan radan suuntaan ja ohut oranssi kiihtyvyysnuoli alas kohti Maan keskipistettä.": "Model figure: free-body diagram of the camera when the camera is with the satellite at the highest point of the orbit. The camera is a rectangle through which a thin curved orbit drawn with a dashed line passes. The only force is the gravitational force F pointing from the centre of the camera down towards the centre of the Earth. Beside the camera a thin blue velocity arrow points horizontally along the orbit and a thin orange acceleration arrow down towards the centre of the Earth.",
+  "rata": "orbit",
+  "kohti Maan keskipistettä": "towards the centre of the Earth",
+@@ -10,5 +10,6 @@
+  "Mallikuvio: kahdesta päästä kiinnitetyn kielen seisovat aallot. Ylhäällä perustaajuus: kieli värähtelee yhtenä kaarena, jonka ääriasennot on piirretty; solmut S ovat kielen päissä ja kupu K keskellä. Alhaalla seuraava ominaistaajuus kaksinkertaisella taajuudella: kaksi kaarta vastakkaisiin suuntiin, solmut päissä ja keskellä, kuvut neljänneksen ja kolmen neljänneksen kohdalla. Kielen pituus on L.": "Model figure: standing waves of a string fixed at both ends. At the top the fundamental frequency: the string vibrates as one arc whose extreme positions are drawn; the nodes N are at the ends of the string and the antinode A in the middle. At the bottom the next natural frequency at twice the frequency: two arcs in opposite directions, nodes at the ends and in the middle, antinodes at one quarter and three quarters of the length. The length of the string is L.",
+  "S": "N",
+  "K": "A",
+- "Kuvaaja: äänen kulkema matka 2d metreinä ajan t funktiona sekunteina. Kuusi mittauspistettä ovat origon kautta kulkevalla nousevalla suoralla. Suoralta on luettu piste (0,40 s; 134,5 m), ja kulmakertoimeksi eli äänen nopeudeksi on merkitty noin 336 metriä sekunnissa.": "Graph: the distance travelled by the sound 2d in metres as a function of time t in seconds. Six measurement points lie on a rising line through the origin. The point (0.40 s; 134.5 m) has been read from the line, and the slope, that is the speed of sound, has been marked as about 336 metres per second."
+-}
+\ No newline at end of file
++ "Kuvaaja: äänen kulkema matka 2d metreinä ajan t funktiona sekunteina. Kuusi mittauspistettä ovat origon kautta kulkevalla nousevalla suoralla. Suoralta on luettu piste (0,40 s; 134,5 m), ja kulmakertoimeksi eli äänen nopeudeksi on merkitty noin 336 metriä sekunnissa.": "Graph: the distance travelled by the sound 2d in metres as a function of time t in seconds. Six measurement points lie on a rising line through the origin. The point (0.40 s; 134.5 m) has been read from the line, and the slope, that is the speed of sound, has been marked as about 336 metres per second.",
++ "h": "d"
++}
+diff --git a/fysiikkalabra/content/en/FY5/koe/solutions.md b/fysiikkalabra/content/en/FY5/koe/solutions.md
+index 45801c8aa..a2a641cc9 100644
+--- a/fysiikkalabra/content/en/FY5/koe/solutions.md
++++ b/fysiikkalabra/content/en/FY5/koe/solutions.md
+@@ -132,17 +132,17 @@ The board is at rest, so the sum of the forces is zero and the sum of the moment
+ 
+ The direction of the force from the bolt is obtained from the moment condition about the support B.
+ 
+-<svg data-fig="fy5-k2-fbd" viewBox="0 0 600 440" role="img" aria-label="Model figure: free-body diagram of the diving board. The board is a long horizontal rectangle. From the left end A the force from the bolt F A points down. From the support B, 1.2 metres from the end A, the support force N points up; it is the longest arrow in the figure. From the middle of the board the weight of the board G points down, a short arrow. To the right end of the board the force of the diver&#x27;s feet F h points down from above. The lengths of the arrows are to scale." style="max-width:100%;font-size:24px">
++<svg data-fig="fy5-k2-fbd" viewBox="0 0 600 440" role="img" aria-label="Model figure: free-body diagram of the diving board. The board is a long horizontal rectangle. From the left end A the force from the bolt F A points down. From the support B, 1.2 metres from the end A, the support force N points up; it is the longest arrow in the figure. From the middle of the board the weight of the board G points down, a short arrow. To the right end of the board the force of the diver&#x27;s feet F d points down from above. The lengths of the arrows are to scale." style="max-width:100%;font-size:24px">
+   <image href="pics/fy5/fy5-koe-fy5-k2-fbd.webp" x="1.2" y="1.2" width="597" height="441.5" preserveAspectRatio="none"/>
+   <foreignObject x="317.5" y="287" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}$</div></foreignObject>
+   <foreignObject x="223.5" y="42" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+   <foreignObject x="81.5" y="391.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{A}$</div></foreignObject>
+-  <foreignObject x="483.5" y="192.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{h}$</div></foreignObject>
++  <foreignObject x="483.5" y="192.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{F}_\text{d}$</div></foreignObject>
+   <foreignObject x="74" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{A}$</div></foreignObject>
+   <foreignObject x="178" y="213.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$\text{B}$</div></foreignObject>
+ </svg>
+ 
+-**Model answer:** The forces on the board are the weight $\overline{G}$ from the middle of the board downwards, the force of the diver's feet $\overline{F}_\text{h}$ from the tip downwards, the support force $\overline{N}$ of the support from B upwards and the force from the bolt $\overline{F}_\text{A}$ from the rear end A.
++**Model answer:** The forces on the board are the weight $\overline{G}$ from the middle of the board downwards, the force of the diver's feet $\overline{F}_\text{d}$ from the tip downwards, the support force $\overline{N}$ of the support from B upwards and the force from the bolt $\overline{F}_\text{A}$ from the rear end A.
+ 
+ Choose the support B as the point of rotation, so that the support force has no moment.
+ 
+@@ -153,26 +153,26 @@ For the board to stay at rest, the force from the bolt must turn the board in th
+ So the bolt pulls the rear end of the board down, and the support force is the sum of all three downward forces, the longest arrow in the figure.
+ 
+ ### b)
+-**Given:** $m_\text{l} = 40\,\text{kg}$, $m_\text{h} = 60\,\text{kg}$, length of the board $4.0\,\text{m}$, support B $1.2\,\text{m}$ from the rear end, $g = 9.81\,\text{m/s}^2$
++**Given:** $m_\text{b} = 40\,\text{kg}$, $m_\text{d} = 60\,\text{kg}$, length of the board $4.0\,\text{m}$, support B $1.2\,\text{m}$ from the rear end, $g = 9.81\,\text{m/s}^2$
+ **Find:** the force from the bolt $F_\text{A}$ and the support force $N$
+-**Principle:** The moment condition about the support B, because the unknown support force does not appear in it. The weight of the board acts at its middle, $2.0\,\text{m}$ from the rear end, that is $r_G = 0.8\,\text{m}$ from the support. The lever arm of the diver's force is $r_\text{h} = 2.8\,\text{m}$ and that of the force from the bolt $r_\text{A} = 1.2\,\text{m}$. The support force is then obtained from the balance of the vertical forces, with up as the positive direction: $N - F_\text{A} - G - F_\text{h} = 0$.
+-**Formula:** $$\begin{aligned} \Sigma M_\text{B} &= 0 \\ F_\text{A} r_\text{A} &= G r_G + F_\text{h} r_\text{h} \\ F_\text{A} &= \dfrac{G r_G + F_\text{h} r_\text{h}}{r_\text{A}} \\ \Sigma F_y &= 0 \\ N &= F_\text{A} + G + F_\text{h} \end{aligned}$$
++**Principle:** The moment condition about the support B, because the unknown support force does not appear in it. The weight of the board acts at its middle, $2.0\,\text{m}$ from the rear end, that is $r_G = 0.8\,\text{m}$ from the support. The lever arm of the diver's force is $r_\text{d} = 2.8\,\text{m}$ and that of the force from the bolt $r_\text{A} = 1.2\,\text{m}$. The support force is then obtained from the balance of the vertical forces, with up as the positive direction: $N - F_\text{A} - G - F_\text{d} = 0$.
++**Formula:** $$\begin{aligned} \Sigma M_\text{B} &= 0 \\ F_\text{A} r_\text{A} &= G r_G + F_\text{d} r_\text{d} \\ F_\text{A} &= \dfrac{G r_G + F_\text{d} r_\text{d}}{r_\text{A}} \\ \Sigma F_y &= 0 \\ N &= F_\text{A} + G + F_\text{d} \end{aligned}$$
+ **Conversions:** Not needed.
+-**Substitution:** $G = 40\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N}$ and $F_\text{h} = 60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 588.6\,\text{N}$. With the forces in newtons and the lever arms in metres, $F_\text{A} = \dfrac{392.4 \cdot 0.8 + 588.6 \cdot 2.8}{1.2}\,\text{N} \approx 1635\,\text{N}$ and $N = 1635\,\text{N} + 392.4\,\text{N} + 588.6\,\text{N} \approx 2616\,\text{N}$.
++**Substitution:** $G = 40\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 392.4\,\text{N}$ and $F_\text{d} = 60\,\text{kg} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} = 588.6\,\text{N}$. With the forces in newtons and the lever arms in metres, $F_\text{A} = \dfrac{392.4 \cdot 0.8 + 588.6 \cdot 2.8}{1.2}\,\text{N} \approx 1635\,\text{N}$ and $N = 1635\,\text{N} + 392.4\,\text{N} + 588.6\,\text{N} \approx 2616\,\text{N}$.
+ **Answer:** The bolt pulls the board down with a force of about $1.6\,\text{kN}$, and the support pushes it up with a force of about $2.6\,\text{kN}$. Two significant figures, as in the masses and lengths.
+ **Reasonableness:** The moment condition about the rear end A gives the same support force: $N = \dfrac{392.4 \cdot 2.0 + 588.6 \cdot 4.0}{1.2}\,\text{N} \approx 2616\,\text{N}$. The support force is more than two and a half times the combined weight of the board and the diver, $981\,\text{N}$, because the short rear part of the board acts as a lever that the bolt holds down.
+ 
+ ### c)
+-**Given:** $G = 392.4\,\text{N}$, $F_\text{h} = 588.6\,\text{N}$, the centre of mass of the board $r_G = 0.8\,\text{m}$ from the support B on the side of the tip, the support $1.2\,\text{m}$ from the rear end
++**Given:** $G = 392.4\,\text{N}$, $F_\text{d} = 588.6\,\text{N}$, the centre of mass of the board $r_G = 0.8\,\text{m}$ from the support B on the side of the tip, the support $1.2\,\text{m}$ from the rear end
+ **Find:** how the force from the bolt changes, and the position of the diver at which $F_\text{A} = 0$
+-**Principle:** The moment condition about the support B: $$F_\text{A} \cdot 1.2\,\text{m} = G \cdot 0.8\,\text{m} + F_\text{h} r_\text{h}$$, where $r_\text{h}$ is the distance of the diver from the support on the side of the tip.
++**Principle:** The moment condition about the support B: $$F_\text{A} \cdot 1.2\,\text{m} = G \cdot 0.8\,\text{m} + F_\text{d} r_\text{d}$$, where $r_\text{d}$ is the distance of the diver from the support on the side of the tip.
+ 
+-When the diver walks towards the support, $r_\text{h}$ and therefore also the force from the bolt decrease.
++When the diver walks towards the support, $r_\text{d}$ and therefore also the force from the bolt decrease.
+ 
+-Above the support $r_\text{h} = 0$, but the weight of the board still requires a force from the bolt $392.4 \cdot 0.8 : 1.2\,\text{N} \approx 262\,\text{N}$.
++Above the support $r_\text{d} = 0$, but the weight of the board still requires a force from the bolt $392.4 \cdot 0.8 : 1.2\,\text{N} \approx 262\,\text{N}$.
+ 
+ The force from the bolt is zero only when the diver is behind the support at a distance $x$ such that the diver's moment cancels the moment of the weight of the board.
+-**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{h} x &= G r_G \\ x &= \dfrac{G r_G}{F_\text{h}} \end{aligned}$$ The distance from the rear end is $1.2\,\text{m} - x$.
++**Formula:** $$\begin{aligned} \Sigma M &= 0 \\ F_\text{d} x &= G r_G \\ x &= \dfrac{G r_G}{F_\text{d}} \end{aligned}$$ The distance from the rear end is $1.2\,\text{m} - x$.
+ **Conversions:** Not needed.
+ **Substitution:** $x = \dfrac{392.4\,\text{N} \cdot 0.8\,\text{m}}{588.6\,\text{N}} \approx 0.533\,\text{m}$, so the distance from the rear end is $1.2\,\text{m} - 0.533\,\text{m} \approx 0.67\,\text{m}$.
+ **Answer:** The force from the bolt decreases as the diver walks towards the support. It is zero when the diver stands between the support and the rear end about $0.67\,\text{m}$ from the rear end, that is about $0.53\,\text{m}$ behind the support.
+@@ -439,7 +439,7 @@ Because the speed of the wave on the string is constant, only the frequencies $f
+ **Conversions:** Not needed.
+ **Substitution:** $\lambda_1 = 2 \cdot 0.550\,\text{m} = 1.10\,\text{m}$ and $v = 196\,\text{Hz} \cdot 1.10\,\text{m} \approx 216\,\tfrac{\text{m}}{\text{s}}$. The natural frequencies are $f_2 = 2 \cdot 196\,\text{Hz} = 392\,\text{Hz}$ and $f_3 = 3 \cdot 196\,\text{Hz} = 588\,\text{Hz}$.
+ **Answer:** The wave travels along the string at about $216\,\text{m/s}$, and the next two natural frequencies of the string are $392\,\text{Hz}$ and $588\,\text{Hz}$.
+-**Reasonableness:** In the strings of instruments the wave speed is typically about $100$–$400\,\text{m/s}$. The frequency $392\,\text{Hz}$ is an octave higher than the fundamental frequency, which is the second note of the harmonic series.
++**Reasonableness:** In the strings of instruments the wave speed is typically about $100$–$400\,\text{m/s}$. The frequency $392\,\text{Hz}$ is an octave higher than the fundamental frequency; it is the second note of the harmonic series.
+ 
+ ### c)
+ **Given:** $f_1 = 196\,\text{Hz}$, speed of sound in air $343\,\text{m/s}$, wavelength on the string $1.10\,\text{m}$ (part b)
+diff --git a/fysiikkalabra/content/en/FY5/koe/tasks.json b/fysiikkalabra/content/en/FY5/koe/tasks.json
+index db92ca60f..a8be52822 100644
+--- a/fysiikkalabra/content/en/FY5/koe/tasks.json
++++ b/fysiikkalabra/content/en/FY5/koe/tasks.json
+@@ -256,7 +256,7 @@
+        "text": "I wrote the moment condition about support B or about the back end A so that it includes all the forces that cause a moment.",
+        "tag": "math",
+        "points": 1,
+-       "detail": "$F_\\text{A} \\cdot 1.2\\,\\text{m} = G \\cdot 0.8\\,\\text{m}$ $+ F_\\text{h} \\cdot 2.8\\,\\text{m}$, where the weight of the board acts at its middle. Or about A: $N \\cdot 1.2\\,\\text{m} = G \\cdot 2.0\\,\\text{m}$ $+ F_\\text{h} \\cdot 4.0\\,\\text{m}$."
++       "detail": "$F_\\text{A} \\cdot 1.2\\,\\text{m} = G \\cdot 0.8\\,\\text{m}$ $+ F_\\text{d} \\cdot 2.8\\,\\text{m}$, where the weight of the board acts at its middle. Or about A: $N \\cdot 1.2\\,\\text{m} = G \\cdot 2.0\\,\\text{m}$ $+ F_\\text{d} \\cdot 4.0\\,\\text{m}$."
+       },
+       {
+        "text": "I solved the unknown force (the force of the bolt or the support force) from the moment condition in symbols before inserting numbers.",
+@@ -266,7 +266,7 @@
+       {
+        "key": "fbd_equations",
+        "points": 1,
+-       "detail": "In the vertical direction $N - F_\\text{A} - G - F_\\text{h} = 0$."
++       "detail": "In the vertical direction $N - F_\\text{A} - G - F_\\text{d} = 0$."
+       },
+       {
+        "key": "calculation",
+@@ -299,7 +299,7 @@
+       {
+        "key": "equation",
+        "points": 1,
+-       "detail": "When $F_\\text{A} = 0$, the moment condition about the support B is $F_\\text{h} \\cdot x = G \\cdot 0.8\\,\\text{m}$, where $x$ is the distance of the diver from the support B on the side of the rear end."
++       "detail": "When $F_\\text{A} = 0$, the moment condition about the support B is $F_\\text{d} \\cdot x = G \\cdot 0.8\\,\\text{m}$, where $x$ is the distance of the diver from the support B on the side of the rear end."
+       },
+       {
+        "key": "units_precision",
+diff --git a/fysiikkalabra/content/en/FY5/sovella/figures.json b/fysiikkalabra/content/en/FY5/sovella/figures.json
+index f74de5ab5..e1ef870fc 100644
+--- a/fysiikkalabra/content/en/FY5/sovella/figures.json
++++ b/fysiikkalabra/content/en/FY5/sovella/figures.json
+@@ -1,5 +1,5 @@
+ {
+- "Kaaviokuva torninosturista sivulta. Pystysuora torni, jonka akseli on merkitty katkoviivalla. Tornin huipulla vaakasuora puomi: oikealle pitkä puomi, jota pitkin vaunu liikkuu, ja vasemmalle lyhyt vastapuomi, jonka päässä riippuu betoninen vastapaino m v. Vastapainon painopisteen etäisyys tornin akselista on r v. Puomin painopiste, massa m p, on merkitty puomiin oikealle tornista etäisyydelle r p. Vaunusta riippuu vaijerissa kuorma m etäisyydellä r tornin akselista. Tornin akselin ja puomin keskiviivan leikkauskohdassa on piste A: vaakasuora momenttiakseli, joka on kohtisuorassa kuvan tasoa vastaan.": "Schematic side view of a tower crane. A vertical tower whose axis is marked with a dashed line. At the top of the tower a horizontal jib: a long jib to the right, along which the trolley moves, and a short counter-jib to the left, with a concrete counterweight of mass m v hanging at its end. The distance of the centre of mass of the counterweight from the axis of the tower is r v. The centre of mass of the jib, of mass m p, is marked on the jib to the right of the tower at distance r p. A load of mass m hangs on a cable from the trolley at distance r from the axis of the tower. Where the axis of the tower meets the centre line of the jib there is a point A: the horizontal moment axis, perpendicular to the plane of the picture.",
++ "Kaaviokuva torninosturista sivulta. Pystysuora torni, jonka akseli on merkitty katkoviivalla. Tornin huipulla vaakasuora puomi: oikealle pitkä puomi, jota pitkin vaunu liikkuu, ja vasemmalle lyhyt vastapuomi, jonka päässä riippuu betoninen vastapaino m v. Vastapainon painopisteen etäisyys tornin akselista on r v. Puomin painopiste, massa m p, on merkitty puomiin oikealle tornista etäisyydelle r p. Vaunusta riippuu vaijerissa kuorma m etäisyydellä r tornin akselista. Tornin akselin ja puomin keskiviivan leikkauskohdassa on piste A: vaakasuora momenttiakseli, joka on kohtisuorassa kuvan tasoa vastaan.": "Schematic side view of a tower crane. A vertical tower whose axis is marked with a dashed line. At the top of the tower a horizontal jib: a long jib to the right, along which the trolley moves, and a short counter-jib to the left, with a concrete counterweight of mass m c hanging at its end. The distance of the centre of mass of the counterweight from the axis of the tower is r c. The centre of mass of the jib, of mass m j, is marked on the jib to the right of the tower at distance r j. A load of mass m hangs on a cable from the trolley at distance r from the axis of the tower. Where the axis of the tower meets the centre line of the jib there is a point A: the horizontal moment axis, perpendicular to the plane of the picture.",
+  "tornin akseli": "axis of tower",
+  "Kaksi kuvaa. Vasemmalla tilannekuva sivulta: puomin osa ylhäällä, tornin akseli katkoviivana vasemmalla. Vaunusta lähtevä vaijeri on kallistunut niin, että kuorma on vaunua kauempana tornin akselista. Kuorman vieressä oranssi kiihtyvyysnuoli a n osoittaa vaakasuoraan kohti tornin akselia. Oikealla kuorman voimakuvio, kuorma vaijerin suuntaisesti kallistettuna suorakulmiona: paino G keskipisteestä suoraan alas ja vaijerin jännitysvoima S yläpinnasta vaijeria pitkin ylös ja kohti tornin akselia. Jännitysvoima on painoa hieman pidempi, ja sen pystykomponentti on yhtä suuri kuin paino. Erillään oranssi kiihtyvyysnuoli a n vasemmalle. Kulma on piirretty paljon suuremmaksi kuin tehtävässä, jotta nuolet erottuvat.": "Two pictures. On the left a side view of the situation: a part of the jib at the top, the axis of the tower as a dashed line on the left. The cable from the trolley is tilted so that the load is farther from the axis of the tower than the trolley. Next to the load an orange acceleration arrow a n points horizontally towards the axis of the tower. On the right the free-body diagram of the load, the load as a rectangle tilted along the cable: the weight G straight down from the centre and the tension S of the cable from the upper surface along the cable upwards and towards the axis of the tower. The tension is slightly longer than the weight, and its vertical component is equal to the weight. Separately an orange acceleration arrow a n to the left. The angle has been drawn much larger than in the problem so that the arrows can be told apart.",
+  "tilannekuva": "situation",
+@@ -13,5 +13,7 @@
+  "Kuvaaja: mikrofonin signaali ajan t funktiona aikavälillä 0–20 ms, pystyakselilla signaalin suuruus ilman lukuarvoja. Signaali toistuu samanmuotoisena: jokaisessa toistossa on korkea huippu ja sen jälkeen matala huippu. Korkeat huiput ovat kohdissa 1, 5, 9, 13 ja 17 ms ja matalat huiput kohdissa 3, 7, 11, 15 ja 19 ms. Pystysuorat apuviivat ovat millisekunnin välein.": "Graph: the signal of the microphone as a function of time t over the interval 0–20 ms, with the magnitude of the signal on the vertical axis without numerical values. The signal repeats in the same shape: each repetition has a high peak followed by a low peak. The high peaks are at 1, 5, 9, 13 and 17 ms and the low peaks at 3, 7, 11, 15 and 19 ms. The vertical guide lines are one millisecond apart.",
+  "ms": "ms",
+  "signaali": "signal",
+- "A": "A"
++ "A": "A",
++ "v": "c",
++ "p": "j"
+ }
+diff --git a/fysiikkalabra/content/en/FY5/sovella/solutions.md b/fysiikkalabra/content/en/FY5/sovella/solutions.md
+index d26ec2f64..1d19120c8 100644
+--- a/fysiikkalabra/content/en/FY5/sovella/solutions.md
++++ b/fysiikkalabra/content/en/FY5/sovella/solutions.md
+@@ -1,15 +1,15 @@
+ ## fy5-s1
+ 
+ ### a)
+-**Given:** load $m = 2.0\,\text{t} = 2000\,\text{kg}$, jib $m_\text{p} = 4.0\,\text{t}$ and $r_\text{p} = 12\,\text{m}$, counterweight $m_\text{v} = 9.0\,\text{t}$ and $r_\text{v} = 10\,\text{m}$
++**Given:** load $m = 2.0\,\text{t} = 2000\,\text{kg}$, jib $m_\text{j} = 4.0\,\text{t}$ and $r_\text{j} = 12\,\text{m}$, counterweight $m_\text{c} = 9.0\,\text{t}$ and $r_\text{c} = 10\,\text{m}$
+ **Find:** the distance $r$ of the trolley from the axis of the tower when the total moment of the weights is zero
+ **Principle:** Three weights act on the jib: the weight of the load at the trolley (through the cable), the weight of the jib itself at its centre of mass, and the weight of the counterweight. The jib turns about the vertical axis of the tower, but the vertical weights are parallel to this axis and do not turn the jib about it.
+ 
+ The weights tend to tip the jib in its vertical plane, so the moments are calculated about the horizontal moment axis A, which passes through the tower perpendicular to this plane. The lever arm of each weight is the perpendicular distance of its line of action from the axis A.
+ 
+ The weights are vertical and the axis horizontal, so the lever arm is the horizontal distance of the weight from the axis of the tower. The load and the weight of the jib turn the jib towards the side of the load, the counterweight in the opposite direction. In equilibrium with respect to rotation the sum of the moments is zero.
+-**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ \Sigma M &= m_\text{p} g r_\text{p} + m g r - m_\text{v} g r_\text{v} = 0 \\ m g r &= m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ r &= \dfrac{m_\text{v} r_\text{v} - m_\text{p} r_\text{p}}{m} \end{aligned}$$
+-**Conversions:** $1\,\text{t} = 1000\,\text{kg}$, so $m_\text{p} = 4000\,\text{kg}$ and $m_\text{v} = 9000\,\text{kg}$.
++**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ \Sigma M &= m_\text{j} g r_\text{j} + m g r - m_\text{c} g r_\text{c} = 0 \\ m g r &= m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j} \\ r &= \dfrac{m_\text{c} r_\text{c} - m_\text{j} r_\text{j}}{m} \end{aligned}$$
++**Conversions:** $1\,\text{t} = 1000\,\text{kg}$, so $m_\text{j} = 4000\,\text{kg}$ and $m_\text{c} = 9000\,\text{kg}$.
+ **Substitution:** $r = \dfrac{9000\,\text{kg} \cdot 10\,\text{m} - 4000\,\text{kg} \cdot 12\,\text{m}}{2000\,\text{kg}} = \dfrac{42\,000\,\text{kg}\cdot\text{m}}{2000\,\text{kg}} = 21\,\text{m}$
+ **Answer:** $r \approx 21\,\text{m}$, two significant figures like the distances and masses.
+ **Reasonableness:** The moment of the counterweight is about twice the moment of the jib, so the load has to make up the difference. A light load has to be far out, and the point is within the $40\,\text{m}$ length of the jib.
+@@ -18,9 +18,9 @@ The weights are vertical and the axis horizontal, so the lever arm is the horizo
+ **Given:** the data of part a, trolley at the tip of the jib $r_\text{max} = 40\,\text{m}$, permitted total moment $M_\text{max} = 600\,\text{kNm}$ and $g = 9.81\,\text{m/s}^2$
+ **Find:** the greatest load $m$ at the tip of the jib
+ **Principle:** When the load is at the tip, the total moment points towards the side of the load, and with the greatest permitted load it is equal to the limit. The moments are calculated about the moment axis A as in part a, with the positive direction of rotation towards the side of the load.
+-**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ M_\text{max} &= m g r_\text{max} + m_\text{p} g r_\text{p} - m_\text{v} g r_\text{v} \\ m g r_\text{max} &= M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p} \\ m &= \dfrac{M_\text{max} + m_\text{v} g r_\text{v} - m_\text{p} g r_\text{p}}{g r_\text{max}} \end{aligned}$$
++**Formula:** $$\begin{aligned} M &= Fr,\quad F = mg \\ M_\text{max} &= m g r_\text{max} + m_\text{j} g r_\text{j} - m_\text{c} g r_\text{c} \\ m g r_\text{max} &= M_\text{max} + m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j} \\ m &= \dfrac{M_\text{max} + m_\text{c} g r_\text{c} - m_\text{j} g r_\text{j}}{g r_\text{max}} \end{aligned}$$
+ **Conversions:** $M_\text{max} = 600\,\text{kNm} = 600\,000\,\text{Nm}$
+-**Substitution:** $m_\text{p} g r_\text{p} = 4000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 12\,\text{m} = 470\,880\,\text{Nm}$ and $m_\text{v} g r_\text{v} = 9000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} = 882\,900\,\text{Nm}$. The moment of the load may therefore be $600\,000\,\text{Nm} + 882\,900\,\text{Nm}$ $- 470\,880\,\text{Nm}$ $= 1\,012\,020\,\text{Nm}$, so $m = \dfrac{1\,012\,020\,\text{Nm}}{9.81\,\text{m/s}^2 \cdot 40\,\text{m}} = 2579\,\text{kg}$
++**Substitution:** $m_\text{j} g r_\text{j} = 4000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 12\,\text{m} = 470\,880\,\text{Nm}$ and $m_\text{c} g r_\text{c} = 9000\,\text{kg} \cdot 9.81\,\text{m/s}^2 \cdot 10\,\text{m} = 882\,900\,\text{Nm}$. The moment of the load may therefore be $600\,000\,\text{Nm} + 882\,900\,\text{Nm}$ $- 470\,880\,\text{Nm}$ $= 1\,012\,020\,\text{Nm}$, so $m = \dfrac{1\,012\,020\,\text{Nm}}{9.81\,\text{m/s}^2 \cdot 40\,\text{m}} = 2579\,\text{kg}$
+ **Answer:** $m \approx 2.5\,\text{t}$. The load may be at most $2579\,\text{kg}$, so the value is rounded down to two significant figures: $2.6\,\text{t}$ would exceed the limit (total moment $608\,\text{kNm}$).
+ **Reasonableness:** Without a load the total moment is $$\begin{aligned} &882.9\,\text{kNm} - 470.9\,\text{kNm} \\ &= 412\,\text{kNm} \end{aligned}$$ towards the counterweight, so the limit is not exceeded even by the empty crane. The load at the tip is smaller than the load the crane carries closer to the tower, as in the load charts of cranes.
+ 
+diff --git a/fysiikkalabra/content/en/FY5/sovella/tasks.json b/fysiikkalabra/content/en/FY5/sovella/tasks.json
+index d13b17816..560c2101b 100644
+--- a/fysiikkalabra/content/en/FY5/sovella/tasks.json
++++ b/fysiikkalabra/content/en/FY5/sovella/tasks.json
+@@ -29,7 +29,7 @@
+             {
+               "key": "equation",
+               "points": 1,
+-              "detail": "$m_\\text{p} g r_\\text{p} + m g r - m_\\text{v} g r_\\text{v} = 0$, so $r = \\dfrac{m_\\text{v} r_\\text{v} - m_\\text{p} r_\\text{p}}{m}$; $g$ cancels."
++              "detail": "$m_\\text{j} g r_\\text{j} + m g r - m_\\text{c} g r_\\text{c} = 0$, so $r = \\dfrac{m_\\text{c} r_\\text{c} - m_\\text{j} r_\\text{j}}{m}$; $g$ cancels."
+             },
+             {
+               "key": "units_precision",
+@@ -52,7 +52,7 @@
+             {
+               "key": "equation",
+               "points": 1,
+-              "detail": "The total moment in the direction of the load is at most the limit: $$\\begin{aligned} &m g r_\\text{max} + m_\\text{p} g r_\\text{p} - m_\\text{v} g r_\\text{v} \\\\ &= 600\\,\\text{kNm} \\end{aligned}$$, solved for $m$."
++              "detail": "The total moment in the direction of the load is at most the limit: $$\\begin{aligned} &m g r_\\text{max} + m_\\text{j} g r_\\text{j} - m_\\text{c} g r_\\text{c} \\\\ &= 600\\,\\text{kNm} \\end{aligned}$$, solved for $m$."
+             },
+             {
+               "key": "calculation",
