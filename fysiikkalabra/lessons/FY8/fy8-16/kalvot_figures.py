@@ -75,7 +75,7 @@ def center():
         f.arrow(x, cy - 40, x + s * 38 * abs(d), cy - 40, COLD, 6, 18)
     for d in (-2, -1, 1, 2):
         x = 300 + d * 108 + (1 if d > 0 else -1) * 19 * abs(d)
-        f.tex(x, 66, ("2" if abs(d) == 2 else "") + r"\overline{v}", "middle", COLD, 36)
+        f.tex(x, 66, ("2" if abs(d) == 2 else "") + "v", "middle", COLD, 36)
     return f.svg()
 
 
@@ -120,7 +120,7 @@ def cmb():
     f = Fig("kal816-cmb", 450, "Kaavakuva, ei mittakaavassa: taustasäteilyä tulee Maahan joka suunnasta. "
             "Paljastuksessa lyhytaaltoinen säteily venyy pitkäaaltoiseksi.", size=32)
     cx, cy = 300, 145
-    f.circle(cx, cy, 34, "#2f6fbf", INK, 2.5)
+    f.circle(cx, cy, 44, "#2f6fbf", INK, 2.5)
     f.tex(cx, cy, r"\text{Maa}", "middle", WHITE, 28)
     for k in range(8):
         a = math.radians(45 * k + 22.5)
