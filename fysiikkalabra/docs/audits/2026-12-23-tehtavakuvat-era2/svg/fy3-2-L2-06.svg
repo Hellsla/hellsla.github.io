@@ -1,0 +1,60 @@
+<svg data-style="house" viewBox="0 0 600 380" role="img" aria-label="Portaat, joissa on 18 askelmaa, ja niitä nouseva oppilas. Yhden askelman korkeus on 0,17 metriä." style="max-width:100%;font-size:24px">
+  <path d="M40,340 V324 H66 V308 H92 V292 H118 V276 H144 V260 H170 V244 H196 V228 H222 V212 H248 V196 H274 V180 H300 V164 H326 V148 H352 V132 H378 V116 H404 V100 H430 V84 H456 V68 H482 V52 H508 V340 Z" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75" stroke-linejoin="round"/>
+  <circle cx="216" cy="136" r="14" fill="#d9b26a" stroke="#876e42" stroke-width="1.75"/>
+  <line x1="214" y1="150" x2="208" y2="188" stroke="#1f2933" stroke-width="6" stroke-linecap="round"/>
+  <line x1="208" y1="188" x2="196" y2="228" stroke="#1f2933" stroke-width="6" stroke-linecap="round"/>
+  <line x1="208" y1="188" x2="232" y2="212" stroke="#1f2933" stroke-width="6" stroke-linecap="round"/>
+  <line x1="232" y1="212" x2="234" y2="212" stroke="#1f2933" stroke-width="6" stroke-linecap="round"/>
+  <line x1="212" y1="160" x2="234" y2="176" stroke="#1f2933" stroke-width="6" stroke-linecap="round"/>
+  <line x1="390" y1="100" x2="430" y2="100" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="390" y1="84" x2="430" y2="84" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="398" y1="84" x2="398" y2="100" stroke="#1f2933" stroke-width="1.25"/>
+  <line x1="392" y1="84" x2="404" y2="84" stroke="#1f2933" stroke-width="1.25"/>
+  <line x1="392" y1="100" x2="404" y2="100" stroke="#1f2933" stroke-width="1.25"/>
+  <foreignObject x="303" y="77.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0{,}17\,\text{m}$</div></foreignObject>
+  <foreignObject x="51.5" y="45.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$18\ \text{askelmaa}$</div></foreignObject>
+  <line x1="26" y1="341" x2="17" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="38" y1="341" x2="29" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="50" y1="341" x2="41" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="62" y1="341" x2="53" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="74" y1="341" x2="65" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="86" y1="341" x2="77" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="98" y1="341" x2="89" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="110" y1="341" x2="101" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="122" y1="341" x2="113" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="134" y1="341" x2="125" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="146" y1="341" x2="137" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="158" y1="341" x2="149" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="170" y1="341" x2="161" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="182" y1="341" x2="173" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="194" y1="341" x2="185" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="206" y1="341" x2="197" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="218" y1="341" x2="209" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="230" y1="341" x2="221" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="242" y1="341" x2="233" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="254" y1="341" x2="245" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="266" y1="341" x2="257" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="278" y1="341" x2="269" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="290" y1="341" x2="281" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="302" y1="341" x2="293" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="314" y1="341" x2="305" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="326" y1="341" x2="317" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="338" y1="341" x2="329" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="350" y1="341" x2="341" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="362" y1="341" x2="353" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="374" y1="341" x2="365" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="386" y1="341" x2="377" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="398" y1="341" x2="389" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="410" y1="341" x2="401" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="422" y1="341" x2="413" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="434" y1="341" x2="425" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="446" y1="341" x2="437" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="458" y1="341" x2="449" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="470" y1="341" x2="461" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="482" y1="341" x2="473" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="494" y1="341" x2="485" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="506" y1="341" x2="497" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="518" y1="341" x2="509" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="530" y1="341" x2="521" y2="350" stroke="#6b7480" stroke-width="1"/>
+  <line x1="20" y1="340" x2="540" y2="340" stroke="#1f2933" stroke-width="1.75"/>
+</svg>

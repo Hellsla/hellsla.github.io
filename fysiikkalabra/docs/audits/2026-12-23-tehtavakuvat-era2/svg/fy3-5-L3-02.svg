@@ -1,0 +1,52 @@
+<svg data-style="house" viewBox="0 0 600 380" role="img" aria-label="Joulen kokeen kaltainen laitteisto. Eristetyssä vesiastiassa on siipipyörä. Sen akselilta kulkee naru väkipyörän kautta punnukseen, joka riippuu astian vieressä. Punnuksen massa on 5,0 kilogrammaa. Laskeutumiskorkeus h on merkitty kysytyksi." style="max-width:100%;font-size:24px">
+  <rect x="60" y="180" width="230" height="170" rx="6" fill="#f1dfb5" stroke="#857b64" stroke-width="1.75"/>
+  <rect x="76" y="210" width="198" height="124" fill="#d0e6fb"/>
+  <line x1="76" y1="210" x2="274" y2="210" stroke="#1971c2" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M76,188 V334 H274 V188" fill="none" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
+  <line x1="175" y1="130" x2="175" y2="290" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <rect x="119" y="244" width="40" height="46" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <rect x="191" y="244" width="40" height="46" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <rect x="153" y="112" width="44" height="26" rx="4" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <path d="M197,118 L420,62" fill="none" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
+  <circle cx="420" cy="82" r="22" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <circle cx="420" cy="82" r="4" fill="#1f2933"/>
+  <line x1="420" y1="82" x2="420" y2="30" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="390" y1="30" x2="450" y2="30" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="442" y1="82" x2="442" y2="140" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <rect x="410" y="140" width="64" height="56" rx="6" fill="#6c757d" stroke="#43494e" stroke-width="1.75"/>
+  <foreignObject x="488" y="153.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$5{,}0\,\text{kg}$</div></foreignObject>
+  <rect x="410" y="284" width="64" height="56" rx="6" fill="none" stroke="#6b7480" stroke-width="1.25" stroke-dasharray="5 4"/>
+  <line x1="478" y1="196" x2="540" y2="196" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="478" y1="340" x2="540" y2="340" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="530" y1="196" x2="530" y2="340" stroke="#1f2933" stroke-width="1.25"/>
+  <line x1="524" y1="196" x2="536" y2="196" stroke="#1f2933" stroke-width="1.25"/>
+  <line x1="524" y1="340" x2="536" y2="340" stroke="#1f2933" stroke-width="1.25"/>
+  <foreignObject x="542" y="253.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$h$</div></foreignObject>
+  <foreignObject x="65" y="353.5" width="220" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{siipipyörä vedessä}$</div></foreignObject>
+  <foreignObject x="242" y="31.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{väkipyörä}$</div></foreignObject>
+  <line x1="306" y1="345" x2="297" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="318" y1="345" x2="309" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="330" y1="345" x2="321" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="342" y1="345" x2="333" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="354" y1="345" x2="345" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="366" y1="345" x2="357" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="378" y1="345" x2="369" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="390" y1="345" x2="381" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="402" y1="345" x2="393" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="414" y1="345" x2="405" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="426" y1="345" x2="417" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="438" y1="345" x2="429" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="450" y1="345" x2="441" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="462" y1="345" x2="453" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="474" y1="345" x2="465" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="486" y1="345" x2="477" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="498" y1="345" x2="489" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="510" y1="345" x2="501" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="522" y1="345" x2="513" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="534" y1="345" x2="525" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="546" y1="345" x2="537" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="558" y1="345" x2="549" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="570" y1="345" x2="561" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="582" y1="345" x2="573" y2="354" stroke="#6b7480" stroke-width="1"/>
+  <line x1="300" y1="344" x2="588" y2="344" stroke="#1f2933" stroke-width="1.75"/>
+</svg>

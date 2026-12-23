@@ -1,0 +1,27 @@
+<svg data-style="house" viewBox="0 0 600 380" role="img" aria-label="Virtapiiri: säädettävä jännitelähde, suojavastus ja punainen LED on kytketty sarjaan. Virtamittari A on sarjassa piirissä, ja jännitemittari V on kytketty LEDin rinnalle." style="max-width:100%;font-size:24px">
+  <path d="M90,190 V80 H470 V300 H90 V222" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="62" y1="190" x2="118" y2="190" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="76" y1="222" x2="104" y2="222" stroke="#1f2933" stroke-width="6" stroke-linecap="butt"/>
+  <line x1="52" y1="232" x2="125.5" y2="177" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <path d="M132,172 L126,182.5 L125.5,177 L120,175 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="146" y="193.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{lähde}$</div></foreignObject>
+  <rect x="190" y="64" width="100" height="32" fill="#ffffff" stroke="#3a4350" stroke-width="1.75"/>
+  <foreignObject x="167.5" y="25.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{suojavastus}$</div></foreignObject>
+  <circle cx="380" cy="80" r="26" fill="#ffffff" stroke="#3a4350" stroke-width="1.75"/>
+  <foreignObject x="370" y="65.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{A}$</div></foreignObject>
+  <rect x="444" y="156" width="52" height="56" fill="#ffffff"/>
+  <path d="M448,162 H492 L470,200 Z" fill="#f2a69c" stroke="#855b56" stroke-width="1.75" stroke-linejoin="round"/>
+  <line x1="448" y1="202" x2="492" y2="202" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="470" y1="156" x2="470" y2="162" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="470" y1="200" x2="470" y2="214" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="498" y1="172" x2="520" y2="157" stroke="#c92a2a" stroke-width="3.25" stroke-linecap="butt"/>
+  <path d="M530,150 L520.5,165.5 L520,157 L512,153.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <line x1="498" y1="194" x2="520" y2="179" stroke="#c92a2a" stroke-width="3.25" stroke-linecap="butt"/>
+  <path d="M530,172 L520.5,187.5 L520,179 L512,175.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="540" y="175.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{LED}$</div></foreignObject>
+  <path d="M470,128 H360 V252 H470" fill="none" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
+  <circle cx="470" cy="128" r="5" fill="#1f2933"/>
+  <circle cx="470" cy="252" r="5" fill="#1f2933"/>
+  <circle cx="360" cy="190" r="26" fill="#ffffff" stroke="#3a4350" stroke-width="1.75"/>
+  <foreignObject x="350" y="175.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
+</svg>

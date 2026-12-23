@@ -1,0 +1,22 @@
+<svg data-style="house" viewBox="0 0 600 340" role="img" aria-label="Vaakasuora sylinteri, jonka sisällä on kaasua. Sylinterin oikeassa päässä on tiivis liikkuva mäntä, ja männässä on varsi." style="max-width:100%;font-size:24px">
+  <rect x="80" y="100" width="270" height="140" fill="#d0e6fb"/>
+  <circle cx="110" cy="130" r="6" fill="#1971c2"/>
+  <circle cx="150" cy="205" r="6" fill="#1971c2"/>
+  <circle cx="195" cy="150" r="6" fill="#1971c2"/>
+  <circle cx="232" cy="214" r="6" fill="#1971c2"/>
+  <circle cx="270" cy="128" r="6" fill="#1971c2"/>
+  <circle cx="305" cy="180" r="6" fill="#1971c2"/>
+  <circle cx="125" cy="188" r="6" fill="#1971c2"/>
+  <circle cx="245" cy="170" r="6" fill="#1971c2"/>
+  <circle cx="320" cy="132" r="6" fill="#1971c2"/>
+  <circle cx="180" cy="118" r="6" fill="#1971c2"/>
+  <path d="M460,100 H80 V240 H460" fill="none" stroke="#1f2933" stroke-width="5" stroke-linejoin="round"/>
+  <rect x="350" y="103" width="28" height="134" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <rect x="378" y="158" width="150" height="24" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <foreignObject x="180" y="51.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kaasu}$</div></foreignObject>
+  <line x1="215" y1="82" x2="215" y2="140" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt"/>
+  <foreignObject x="329" y="269.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{mäntä}$</div></foreignObject>
+  <line x1="364" y1="268" x2="364" y2="232" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt"/>
+  <foreignObject x="70" y="269.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{sylinteri}$</div></foreignObject>
+  <line x1="130" y1="268" x2="130" y2="243" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt"/>
+</svg>

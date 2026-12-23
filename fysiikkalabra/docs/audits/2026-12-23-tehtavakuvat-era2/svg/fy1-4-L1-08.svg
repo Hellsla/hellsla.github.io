@@ -1,0 +1,16 @@
+<svg data-style="house" viewBox="0 0 600 380" role="img" aria-label="Jousi riippuu telineestä, ja sen alapäässä on punnus. Jousen pituus l on merkitty mittaviivalla jousen yläpäästä alapäähän. Punnuksen massa on m." style="max-width:100%;font-size:24px">
+  <rect x="150" y="30" width="14" height="320" fill="#6c757d" stroke="#43494e" stroke-width="1.75"/>
+  <rect x="150" y="30" width="190" height="14" fill="#6c757d" stroke="#43494e" stroke-width="1.75"/>
+  <rect x="90" y="350" width="150" height="14" rx="3" fill="#6c757d" stroke="#43494e" stroke-width="1.75"/>
+  <path d="M300,44 L300,58 L324,64 L276,72.5 L324,81.5 L276,90 L324,99 L276,107.5 L324,116 L276,125 L324,133.5 L276,142.5 L324,151 L276,160 L324,168.5 L276,177 L324,186 L276,194.5 L324,203.5 L276,212 L300,218 L300,232" fill="none" stroke="#8a96a3" stroke-width="4" stroke-linejoin="round"/>
+  <rect x="266" y="236" width="68" height="56" rx="6" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
+  <foreignObject x="290" y="249.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$m$</div></foreignObject>
+  <line x1="334" y1="44" x2="420" y2="44" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="306" y1="232" x2="420" y2="232" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <line x1="405" y1="44" x2="405" y2="232" stroke="#1f2933" stroke-width="1.25"/>
+  <line x1="399" y1="44" x2="411" y2="44" stroke="#1f2933" stroke-width="1.25"/>
+  <line x1="399" y1="232" x2="411" y2="232" stroke="#1f2933" stroke-width="1.25"/>
+  <foreignObject x="417" y="123.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$l$</div></foreignObject>
+  <foreignObject x="192" y="115.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{jousi}$</div></foreignObject>
+  <foreignObject x="171" y="249.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{punnus}$</div></foreignObject>
+</svg>
