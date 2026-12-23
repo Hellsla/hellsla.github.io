@@ -1,22 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 5f2f3c9c8e7ebc60
+CONTENT-HASH: d2ed53659363b413
 
 ## Blocking
-- none.
+None.
 
 ## Polish
-(Carried over from round 1; the text they concern is unchanged.)
-- solutions.md, fy5-s4, also accepted, part d — the intensity method replaces the first criterion's step, but that tick is not listed, so a student could lose a point — name it, and let the criterion accept 94 dB from I₂ = 4I₁.
-- solutions.md, fy5-s3, also accepted, part b — a calculator fit earns the slope tick, whose text asks for two points — widen it as in fy5-s2 b.
-- tasks.json, fy5-s1 b — the 4 % tolerance reaches 2.6 t, which the solution rejects — use 2579 and a smaller tolerance.
-- solutions.md, fy5-s3 c — 0.02 s in T is 0.02–0.03 s² in T², close to the intercept 0.028 s² — rest the conclusion on the observed scatter (at most 0.005 s²).
-- tasks.json, fy5-s4 — 20.0 °C is given for the tuning, not for the recorded signal that b uses with 343 m/s — say so.
+- solutions.md, fy5-s3 c: a timing uncertainty of 0.02 s in T is 0.02–0.03 s² in T², close to the intercept 0.028 s². The conclusion rests rightly on the observed scatter (at most 0.005 s²); one clause could say that the scatter turned out smaller than the estimate.
 
 ## Checked
-- Round 2. The committed version gives the round 1 PASS hash, and the diff from it is one sentence: fy5-s3 d now asks for "a model that also explains the deviation in part c".
-- The new sentence is right: the deviation (intercept 0.028 s²) is explained by the spring's moving mass, so the task still asks for the effective mass, now without giving it away.
-- Recomputed: 0.433 m/s with a third of the spring's mass (265 g), 0.434 m/s with the graph's 14 g (264 g), 0.446 m/s with a massless spring. The first two round to 0.43 m/s.
-- It agrees with part c, the solution ("the model of the problem"), the three criteria and the accepted answers (14 g in full; a massless spring two points of three, because it does not explain the deviation).
-- A hook-mass explanation in part c, which is accepted, leads to the same model and answer.
-- Not recomputed in this round: the other tasks, answers.py and the figures, all unchanged since the round 1 PASS.
-- practice.py check: OK. The hash was the same at the start and the end.
+- Full review; the packet was full and gave no SCOPE line.
+- All 11 answers recomputed from the task data with my own script; they agree with tasks.json within their tolerances.
+- s1: 21 m, 2579 kg (rounded down to 2.5 t), 1.9 t more counterweight and then 3.0 t at the tip, 0.60°. With the load's own radius (21.16 m) the angle is still 0.60°.
+- s2: γM from each moon separately is 1.266–1.272 · 10¹⁷ m³/s²; mass 1.90 · 10²⁷ kg, synchronous orbit 160 000 km.
+- s3: slope 1.982 s²/kg, k = 19.9 N/m, added mass 14 g, largest residual 0.0047 s², 0.433 m/s. The data are marked as simulated.
+- s4: 250 Hz, 0.686 m, 5.2 Hz, 94 dB, 1.0 h (the same directly from equal energy).
+- The earlier Polish items on s1 b (tolerance), s3 b (calculator fit), s4 (temperature of the signal) and s4 d (tick of the intensity method) are fixed.
+- Rubric points add up to 18, 15, 14 and 17; the criteria match the tasks, and other correct methods are accepted.
+- s1 d force diagram: only weight and tension; the resultant points towards the axis, the acceleration is drawn apart, and the exaggerated angle is stated.
+- All five figures seen in the 390 px captures: axes, points, read points and the signal's 4 ms period are right.
+- Scope is FY5. practice.py check OK; the hash was the same at the start and the end.

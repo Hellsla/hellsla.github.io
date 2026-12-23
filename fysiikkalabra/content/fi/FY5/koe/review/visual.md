@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 68f857152ca27f40
+CONTENT-HASH: cf42bf39ea2e2d32
 
 ## Blocking
 
 ## Polish
-- [Minor] Pisteytysotsikko "… enintään 20 p" — 390 px:llä "p" jää yksin riville — sitomaton välilyönti (jaettu malli).
-- [Minor] Osien ohjerivi "vastaa kaikkiin kohtiin …" alkaa pienellä kirjaimella omalla rivillään — iso alkukirjain (jaettu malli).
-- [Minor] fy5-k3-fbd — $\overline{a}$ alkaa erillään $\overline{F}$:stä ja nuoli näyttää irralliselta — vain, jos kuvaa muutenkin muutetaan.
+- [Minor] Pisteytysotsikot "… enintään 15 p" / "20 p" — 390 px:llä "p" jää yksin riville — sitomaton välilyönti (jaettu malli).
+- [Minor] Osien ohjerivi ("vastaa 2 tehtävään 4:stä …") alkaa omalla rivillään pienellä kirjaimella — iso alkukirjain (jaettu malli).
+- [Minor] solutions.md fy5-k1 a — M₂:n laskuketju nousee erilliseen laatikkoon keskelle virkettä "… = 30 Nm ja [laatikko]." — kirjoita M₂ omaksi virkkeekseen.
 
 ## Checked
-- Round 1:n leikkautunut kaava (fy5-k2 b) on jaettu ja näkyy kokonaan: page-390-14 ja oma rajaus fi-k2b-390.
-- Muutetut tekstit 390 px:llä: fi-k6e-390 (kriteeri) ja fi-k2d-390 (Periaate).
-- contact-1, top-390, figures fig-1…fig-8 (390 px, koostekuvana).
-- Leikkautumismittaus 360, 390 ja 1280 px:llä kaikki avattuna: ei osumia, ei KaTeX-virheitä, ei ylivuotoa.
-- Muita sivun osia en avannut uudelleen; round 1 tarkasti contact-1…6 ja 14…16.
+- Full review, fi: figures fig-1…fig-8 at 390 px.
+- Contact sheets 1–6 and 13–17 (390 px page parts, 1280 px page); top-1280.
+- page-390-7, -14, -16 at full size (k1 solutions, k2 model force diagram and rubric).
+- Contact sheets 7–12 (repeat stage captures) not opened.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

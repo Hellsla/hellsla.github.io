@@ -1,21 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 68f857152ca27f40
+CONTENT-HASH: cf42bf39ea2e2d32
 
 ## Blocking
 None.
 
 ## Polish
-- fy5-k1 d solution: "2,4 on lähempänä lukua 1 kuin lukua 10" gives the right answer, but fy1-1 sets the limit at a factor of about 3. Say "Kerroin 2,4 on alle 3".
-- fy5-k4 c: the substitution shows $4\pi^2 / 4.02$, which is 9.82; 9.83 comes from the unrounded slope 4.0167. Write 9.82 or show the slope with one more figure.
-- fy5-k6 a: $t = 0.090$ s has two significant figures, the answer three. Accept $3.3 \cdot 10^2$ m/s or say why three are kept.
-- fy5-k1 h: say that the loudspeakers are identical (equal power); the faint sound depends on nearly equal amplitudes.
+- tasks.json, fy5-k1 h: the task does not say that the loudspeakers are identical; the faint sound depends on nearly equal amplitudes. Add "samanlaista".
+- solutions.md, fy5-k6, also accepted: the graph with t against 2d has the slope 1/v, but part b asks for a graph whose slope is the speed of sound. Keep the acceptance, or say in the task that the speed is obtained from the slope.
 
 ## Checked
-- Round 1 blocker, fy5-k6 e: the fourth criterion ("Vertasin tulosta …") now asks for the comparison with the temperature value and the uncertainty, a statement of whether the result is reliable, and one improvement. That is what the task asks, and the detail and the model answer show all three. Points still add up to 4.
-- Round 1 blocker, fy5-k2 d: the sum of the spring force and the weight is now the harmonic force, proportional to the displacement from equilibrium. It agrees with $kx = mg$ at equilibrium and with $T = 2\pi\sqrt{m/k}$.
-- Other change, fy5-k2 b detail: a line-break split only; both moment equations are right.
-- k2–k7 recomputed with my own script: every answer agrees, except the rounding in k4 c above.
-- Osa 1: one correct option per item; distractor explanations right.
-- Values, `correct`, points and tolerances match across the languages (script); rubric points add up to 20, 4 × 15 and 2 × 20.
-- Figures (Finnish captures; the other languages share the code): graphs, force directions and arrow lengths right.
-- Model conditions stated; scope is FY5.
+- Full review; the packet was full and gave no SCOPE line.
+- k2–k7 recomputed from the task data with my own script: all 30 answers agree with tasks.json within their tolerances. The fitted lines agree too: k4 slope 4.016 s²/m, intercept 0.088 s² (ball radius 2.2 cm); k6 336.2 m/s through the origin.
+- k7 d: 149.6 % with whole decibels, 151 % with the unrounded level; both round to 150 %.
+- Osa 1: exactly one correct option per item; the reasons and the distractor explanations are right.
+- The earlier Polish items on k1 d, k4 c and k6 a are fixed.
+- k2: moments about B and about A give the same support force; the harmonic force in d is the sum of the spring force and the weight, measured from equilibrium.
+- k3 c, k1 c: no centrifugal force; weightlessness explained as free fall.
+- k7: the 85/2006 action and limit values, the reference dose and the stated assumptions are consistent in the task, solution and rubric.
+- Rubric points add up to 20, 4 × 15 and 2 × 20, and the criteria ask only what the tasks ask.
+- All eight figures seen in the 390 px captures: options C (oscillation) and B (Doppler) are right; force directions, arrow lengths, graph points and nodes are right.
+- Scope is FY5: no angular quantities. practice.py check OK; the hash was the same at the start and the end.
