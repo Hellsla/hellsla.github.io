@@ -95,7 +95,7 @@
       "unit": "ns",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.2843, "feedback": "Laskit ajan, josta puuttuu 2π. Mikä matka elektronin on kuljettava yhden kierroksen aikana?"}
+        {"value": 0.2843, "feedback": "Laskit ajan, josta puuttuu $2\\pi$. Mikä matka elektronin on kuljettava yhden kierroksen aikana?"}
       ]
     },
     {
@@ -121,7 +121,7 @@
       "unit": "cm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 4.57, "feedback": "Tarkista vauhti: kiihdytyksessä saatu liike-energia sisältää tekijän 1/2."}
+        {"value": 4.57, "feedback": "Tarkista vauhti: kiihdytyksessä saatu liike-energia sisältää tekijän $\\tfrac{1}{2}$."}
       ]
     },
     {
@@ -433,7 +433,7 @@
       "unit": "MHz",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 143.6, "feedback": "Tarkista tekijä 2π. Kierrostaajuus ja kulmataajuus ovat eri suureita."}
+        {"value": 143.6, "feedback": "Tarkista tekijä $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri suureita."}
       ]
     },
     {

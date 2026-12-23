@@ -119,7 +119,7 @@
       "unit": "mN",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 10.05, "feedback": "Lausekkeesta puuttuu tekijä π. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
+        {"value": 10.05, "feedback": "Lausekkeesta puuttuu tekijä $\\pi$. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
       ]
     },
     {
@@ -412,7 +412,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 2943, "feedback": "Johtimissa kulkee sama virta, joten virta esiintyy yhtälössä kahdesti. Mitä vielä pitää tehdä?"},
-        {"value": 30.61, "feedback": "Lausekkeesta puuttuu tekijä π. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
+        {"value": 30.61, "feedback": "Lausekkeesta puuttuu tekijä $\\pi$. Tarkista suoran johtimen kentän kaava kaavakokoelmasta."}
       ]
     }
   ]

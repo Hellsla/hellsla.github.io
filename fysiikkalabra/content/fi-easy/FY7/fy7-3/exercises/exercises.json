@@ -9,7 +9,7 @@
       "unit": "µT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 251.3, "feedback": "Laskusta puuttuu π. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
+        {"value": 251.3, "feedback": "Laskusta puuttuu $\\pi$. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
       ]
     },
     {
@@ -32,7 +32,7 @@
       "unit": "µT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 31.42, "feedback": "Laskusta puuttuu π. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
+        {"value": 31.42, "feedback": "Laskusta puuttuu $\\pi$. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
       ]
     },
     {
@@ -43,7 +43,7 @@
       "unit": "mT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3142, "feedback": "Laskusta puuttuu π. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
+        {"value": 0.3142, "feedback": "Laskusta puuttuu $\\pi$. Tarkista suoran johtimen kentän kaava kaavakirjasta."}
       ]
     },
     {
@@ -369,7 +369,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 6.062, "feedback": "Sivujen suhde on väärin päin. Piirrä kolmio ja merkitse annettu kulma. Kumpi kenttä on kulmaa vastapäätä?"},
-        {"value": 3.5, "feedback": "Käytit Maan kenttää johtimen kenttänä. Neula kääntyy vain 30°. Mitä se kertoo kenttien koosta?"},
+        {"value": 3.5, "feedback": "Käytit Maan kenttää johtimen kenttänä. Neula kääntyy vain $30^\\circ$. Mitä se kertoo kenttien koosta?"},
         {"value": 1.75, "feedback": "Tarkista funktio. Molemmat kentät ovat suorakulmaisen kolmion kateetteja."}
       ]
     },

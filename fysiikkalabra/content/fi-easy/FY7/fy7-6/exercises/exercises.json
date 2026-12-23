@@ -8,7 +8,7 @@
       "unit": "N",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.04, "feedback": "Unohdit putoamiskiihtyvyyden g. Massa ei ole voima. Miten paino lasketaan?"}
+        {"value": 0.04, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
       ]
     },
     {
@@ -40,7 +40,7 @@
       "unit": "mW",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 7.5, "feedback": "Unohdit putoamiskiihtyvyyden g. Massa ei ole voima. Miten paino lasketaan?"}
+        {"value": 7.5, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
       ]
     },
     {
@@ -134,7 +134,7 @@
       "unit": "mW",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3, "feedback": "Unohdit putoamiskiihtyvyyden g. Massa ei ole voima. Miten paino lasketaan?"}
+        {"value": 3, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
       ]
     },
     {
@@ -157,7 +157,7 @@
       "unit": "m/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.01538, "feedback": "Unohdit putoamiskiihtyvyyden g. Massa ei ole voima. Miten paino lasketaan?"}
+        {"value": 0.01538, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
       ]
     },
     {

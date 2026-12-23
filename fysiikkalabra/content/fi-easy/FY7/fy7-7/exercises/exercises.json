@@ -9,7 +9,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.35, "feedback": "Tarkista 2π. Kierrostaajuus ja kulmataajuus ovat eri asioita."},
+        {"value": 1.35, "feedback": "Tarkista $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri asioita."},
         {"value": 5.998, "feedback": "Tämä on tehollisarvo. Kysytään huippuarvoa."}
       ]
     },
@@ -150,7 +150,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 1357, "feedback": "Tarkista taajuuden yksikkö. Se annettiin kierroksina minuutissa."},
-        {"value": 3.6, "feedback": "Tarkista 2π. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
+        {"value": 3.6, "feedback": "Tarkista $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
       ]
     },
     {
@@ -163,7 +163,7 @@
       "unit": "T",
       "tolerance": 0.03,
       "mistakes": [
-        {"value": 0.8, "feedback": "Tarkista 2π. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
+        {"value": 0.8, "feedback": "Tarkista $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
       ]
     },
     {
@@ -175,7 +175,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 6.366, "feedback": "Käytit tehollisarvoa huippuarvona. Kaava $NBA\\cdot 2\\pi f$ antaa huippuarvon."},
-        {"value": 56.57, "feedback": "Tarkista 2π. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
+        {"value": 56.57, "feedback": "Tarkista $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri asioita."}
       ]
     },
     {

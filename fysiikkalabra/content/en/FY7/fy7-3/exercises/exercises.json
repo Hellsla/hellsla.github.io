@@ -9,7 +9,7 @@
       "unit": "µT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 251.3, "feedback": "A factor of π is missing. Check the formula for the field of a straight wire in your formula book."}
+        {"value": 251.3, "feedback": "A factor of $\\pi$ is missing. Check the formula for the field of a straight wire in your formula book."}
       ]
     },
     {
@@ -32,7 +32,7 @@
       "unit": "µT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 31.42, "feedback": "A factor of π is missing. Check the formula for the field of a straight wire in your formula book."}
+        {"value": 31.42, "feedback": "A factor of $\\pi$ is missing. Check the formula for the field of a straight wire in your formula book."}
       ]
     },
     {
@@ -43,7 +43,7 @@
       "unit": "mT",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.3142, "feedback": "A factor of π is missing. Check the formula for the field of a straight wire in your formula book."}
+        {"value": 0.3142, "feedback": "A factor of $\\pi$ is missing. Check the formula for the field of a straight wire in your formula book."}
       ]
     },
     {
@@ -369,7 +369,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 6.062, "feedback": "The ratio of the legs is the wrong way round. Draw the triangle and mark the given angle: which field is opposite to it?"},
-        {"value": 3.5, "feedback": "You used the Earth's field as the field of the wire. The needle turns only 30°: what does that say about the sizes of the two fields?"},
+        {"value": 3.5, "feedback": "You used the Earth's field as the field of the wire. The needle turns only $30^\\circ$: what does that say about the sizes of the two fields?"},
         {"value": 1.75, "feedback": "Check the trigonometric function. Both the known field and the unknown field are legs of the triangle."}
       ]
     },
