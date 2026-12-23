@@ -118,8 +118,8 @@ new p5((p) => {
     lab('$m_2$', Math.max(x2 + R2, x1 + D1) + 6 * U, cy + fh * 0.35, 'l', fh, [255, 255, 255]);
     arrow(x1, cy - 7 * U, x1 + D1, cy - 7 * U, RED, 3.2 * U, 12 * U);
     arrow(x2, cy + 7 * U, x2 - D2, cy + 7 * U, RED, 3.2 * U, 12 * U);
-    // the forces with their values above the rocks: side by side when there is room, else F2 a row higher
-    const s1 = `$\\overline{F}_1 = ${sig(M.F1)}\\,\\mu\\text{N}$`, s2 = `$\\overline{F}_2 = ${sig(M.F2)}\\,\\mu\\text{N}$`;
+    // the magnitudes of the forces (no overline) above the rocks: side by side when there is room, else F2 a row higher
+    const s1 = `$F_1 = ${sig(M.F1)}\\,\\mu\\text{N}$`, s2 = `$F_2 = ${sig(M.F2)}\\,\\mu\\text{N}$`;
     p.textSize(fh); const w1 = p.textWidth(s1), w2 = p.textWidth(s2), mid = (c, w) => Math.min(Math.max(c, w / 2 + 6), 594 - w / 2);
     const c1 = mid(x1, w1), c2 = mid(x2, w2), yF = cy - Math.max(R1, R2, 1.1 * fh) - 6 * U;
     lab(s1, c1, yF, 'c', fh, [255, 168, 168]);
