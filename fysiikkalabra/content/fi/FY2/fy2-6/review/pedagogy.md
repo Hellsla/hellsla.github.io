@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6dd11a72a33fe132
+CONTENT-HASH: fa56b4976d116ce6
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- inquiry.json:159 — 8,4 GW on myös torstain rivin oikea tulos, joten väärän rivin lukenut saa vain tuulivoimaa koskevan palautteen — "Saat 8,4 GW, jos unohdat tuulivoiman tai lasket torstain riviltä. Perjantaina tuulivoima tuotti $1{,}1\,\text{GW}$."
 
 ## Checked
-- Feedback now points to the table in the Tutki stage, which exists (2024 production by source), not to bars.
-- Feedback does not add disclosure beyond what it gave before.
+- Koko tutkimusosa luettu lähdetiedostoista (lesson.md, inquiry.json, exit-ticket.json); sivukuvia ei ole, joten kuvia, vaiheistusta ruudulla ja 390/1280 px -asettelua ei katsottu.
+- Perjantain kysymys: vastaus 7,3, vihjeet, kolme virhearvoa, ratkaisu ja lesson-answers.py vastaavat taulukkoa.
+- Viikkokuva (figures.py) näkyy vain ratkaisussa opiskelijan vastauksen jälkeen; jokaisen päivän luku on merkitty.
+- Ennusteet ennen aineistoa; jokaisella vaihtoehdolla oma palaute.
+- Esimerkki on vaiheistettu; Exit ticket testaa ydinajatuksen; työmäärä yhden tunnin, lisäosat valinnaisia.
+- Yhden tuulivoimalan vuosienergiaa koskeva virke vastaa 1,0 MW:n tehtävää.

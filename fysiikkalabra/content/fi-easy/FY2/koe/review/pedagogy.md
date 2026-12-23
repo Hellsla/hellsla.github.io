@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 92f8140e810b9408
+CONTENT-HASH: 5e903e5b7c520ac8
 
 ## Blocking
 - none
@@ -10,6 +10,7 @@ CONTENT-HASH: 92f8140e810b9408
 
 ## Checked
 - Delta-uusintakatselmointi: kaksi muutettua virkettä (B 847) solutions.md:ssä; koko koetta ei luettu uudelleen.
-- HEADin tiiviste on sama kuin edellisessä PASSissa (a8e2d6db5eb3b716), joten muuta ei ole muuttunut.
+- Aiemmassa deltassa (B 847) tiiviste vastasi sitä edeltävää PASSia (a8e2d6db5eb3b716), joten muuta ei ole muuttunut.
 - k3 d: 'viime vuosikymmeninä' vastaa fi-versiota ja arviointikriteeriä; 4 p saa edelleen.
 - k7 d: S2-lukijalle selkeä, sama merkitys kuin fi; kaikki 6 p saa edelleen.
+- Delta B 868: k5 b:n lisäkysymys 'Miksi kaikkea ei saada talteen?' kysyy juuri sen, mistä 1 p:n kriteeri antaa pisteen; mallivastaus vastaa siihen. Koko koetta ei luettu uudelleen.

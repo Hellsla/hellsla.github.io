@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: efa7263c0bbe6b8a
+CONTENT-HASH: 05189ac7de058b96
 
 ## Blocking
 - none
@@ -13,6 +13,7 @@ CONTENT-HASH: efa7263c0bbe6b8a
 
 ## Checked
 - Delta re-review of the one changed sentence (B 847, k7 d) in solutions.md; full exam not re-read.
-- HEAD hash equals the previous PASS (31dc88066c50e38c), so nothing else changed in the hashed files.
+- At the earlier delta (B 847) the hash equalled the PASS before it (31dc88066c50e38c), so nothing else had changed in the hashed files.
 - k7 d: natural English, same meaning as fi (same distance, about a third as much electrical as food energy); all 6 rubric points still earned.
 - k3 d rubric already says 'recent decades', matching fi's corrected model answer; no en change needed.
+- Delta B 868: the question added to k5 b ('Why is it not possible to recover all of it?') asks exactly what the 1 p criterion scores; the model answer answers it. Full exam not re-read.

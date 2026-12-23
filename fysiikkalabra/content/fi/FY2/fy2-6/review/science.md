@@ -1,15 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 6dd11a72a33fe132
+VERDICT: FAIL
+CONTENT-HASH: fa56b4976d116ce6
 
 ## Blocking
-None.
+- inquiry.json:170 (data-viikko, solution, last sentence) — A, error: "joten muiden voimaloiden piti perjantaina nostaa tehoaan moninkertaiseksi, koska tuuli tyyntyi." The sentence was true of Thursday; only the day was changed. By the table and the figure beside it, wind power rose on Friday (0.4 → 1.1 GW) and the other production fell (8.4 → 7.3 GW). Only the comparison with Monday holds (0.6 → 7.3 GW, about 12 times). — New: "joten perjantaina muiden voimaloiden tehon piti olla moninkertainen maanantaihin verrattuna, koska tuuli oli paljon heikompi."
 
 ## Polish
-None.
+- inquiry.json:158–159 — 8.4 is also the right result for the Thursday row (13.1 − 4.3 − 0.4), so a student who read the wrong row is told that wind power was forgotten. The feedback is right for the mistake it names. — add "Saman luvun saat myös torstain riviltä, joten tarkista päivä."
 
 ## Checked
-- Delta: feedback of two options of the prediction in inquiry.json, and one inflection in lesson.md ("tuhat kertaa suurempi").
-- The Tutki stage has a table, not bars, so "Vertaa lukuja taulukossa" is right. The table gives nuclear 31, wind 20,2 and hydro 14,1 TWh, which supports both feedbacks.
-- Exactly one option is correct (nuclear power).
-- "Tuhat kertaa suurempi" changes no claim; the axis statement (one step = tenfold) is unchanged.
-- Hash 6dd11a72a33fe132 at the start and at the end.
+- Full review: read lesson.md, inquiry.json, exit-ticket.json, lesson-answers.py and the figures' texts; the code of the week and fi-bars figures. The exercise set was not judged.
+- Recomputed with own formulas: 7.3 GW; wrong answers 8.4 (nuclear only), 11.6 (wind only), 0.6 (Monday); 2.30 GW; 320; 14.0 TWh; 8.76 GWh; worked example 1598 kW, 0.32, 43.8 GWh. All agree with the texts and lesson-answers.py.
+- Table, lesson-answers.py and week figure hold the same 21 numbers. Figure drawn and looked at (Finnish labels): other production 0.6, 2.5, 6.1, 8.4, 7.3, 3.5, 0.7 GW, Friday 7.3.
+- Old day: no text names Thursday except the figure's description, which rightly says other production is largest then. The conclusion's model answer (0.4–6.4 GW, wind died down while consumption grew) holds for the week.
+- Yearly energy of a single wind turbine: gigawatt-hours is right for 1.0 MW, and no longer contradicts Olkiluoto 3 (14 TWh).
+- Production 2024: rows sum to 79.9 TWh; wind 25 %, nuclear 39 %, fossil and peat 4 %. The statistics were not checked against the source.
+- One correct option in every choice item; distractors and feedback right. Exit ticket agrees with the theory.
+- Numbers and correct options are the same in fi, en and fi-easy; the texts were read in all three.
+- Hash the same at the start and at the end.
