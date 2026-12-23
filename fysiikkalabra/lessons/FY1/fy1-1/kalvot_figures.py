@@ -28,7 +28,7 @@ def cycle():
     names = ["havainto", "kysymys", "malli", "ennuste", "koe"]
     for k, name in enumerate(names):
         y = 16 + k * 118
-        f.rect(70, y, 300, 76, COLD_LIGHT if name == "malli" else WHITE, COLD, 3, 14)
+        f.rect(70, y, 300, 76, COLD_LIGHT if name == "malli" else "none", COLD, 3, 14)
         f.tex(220, y + 40, rf"\text{{{name}}}", "middle", INK, 34)
         if k < 4: f.arrow(220, y + 80, 220, y + 114, INK, 4, 14)
     top, bot = 16 + 2 * 118 + 38, 16 + 4 * 118 + 38
@@ -101,8 +101,8 @@ def stadium():
 def address():
     f = Fig("kal-address", 560, "Maan osoite sisäkkäisinä laatikoina, ei mittakaavassa: havaittava maailmankaikkeus, Virgon superjoukko, Paikallinen ryhmä, "
             "Linnunrata, planeettojen alue sekä Maa ja Kuu.", size=30)
-    levels = [("havaittava maailmankaikkeus", "10^{27}", WHITE), ("Virgon superjoukko", "10^{24}", GLASS), ("Paikallinen ryhmä", "10^{23}", COLD_LIGHT),
-              ("Linnunrata", "10^{21}", ICE), ("planeettojen alue", "10^{13}", HEAT_LIGHT), ("Maa ja Kuu", "10^{9}", WHITE)]
+    levels = [("havaittava maailmankaikkeus", "10^{27}", "none"), ("Virgon superjoukko", "10^{24}", GLASS), ("Paikallinen ryhmä", "10^{23}", COLD_LIGHT),
+              ("Linnunrata", "10^{21}", ICE), ("planeettojen alue", "10^{13}", HEAT_LIGHT), ("Maa ja Kuu", "10^{9}", GOOD_LIGHT)]
     step = 88
     for i, (name, size, col) in enumerate(levels):
         x0, y0 = 4 + i * 9, 6 + i * step
@@ -143,7 +143,7 @@ def forces():
     page = _page()
     f = Fig("kal-forces", 560, "Neljä perusvuorovaikutusta: gravitaatio, sähkömagneettinen, vahva ja heikko vuorovaikutus, esimerkkikuvineen.", size=34)
     for x, y, name in ((0, 0, "gravitaatio"), (300, 0, "sähkömagneettinen"), (0, 285, "vahva"), (300, 285, "heikko")):
-        f.rect(x + 4, y + 4, 292, 271, WHITE, COLD, 2, 14)
+        f.rect(x + 4, y + 4, 292, 271, "none", COLD, 2, 14)
         f.tex(x + 150, y + 36, rf"\text{{{name}}}", "middle", INK, 30, 290)
     # gravitation: the Sun pulls the Earth
     f.add(f'<ellipse cx="135" cy="160" rx="100" ry="58" fill="none" stroke="{MUTED}" stroke-width="2" stroke-dasharray="7 6"/>')
@@ -282,3 +282,11 @@ def sunearth():
 
 
 FIGURES.update({"powers": powers, "bigaxis": bigaxis, "atom": atom, "lightyear": lightyear, "sunearth": sunearth})
+
+
+# the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
+def _paper(draw):
+    return lambda: draw().replace(f"background:{WHITE};", "background:#fffefa;")
+
+
+FIGURES = {name: _paper(draw) for name, draw in FIGURES.items()}
