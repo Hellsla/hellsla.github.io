@@ -47,6 +47,7 @@ DYNAMIC = {
     ("templates/kaikki.js", "k"): ["fl:x", "ruukkilabra:x"],
     ("templates/lesson.js", "k"): ["ruukkilabra:tarkistettu", "ruukkilabra:ratkaistu", "ruukkilabra:tuotu"],
     ("templates/lesson.js", "KEY"): ["ruukkilabra:fy1-1"],
+    ("templates/lesson.js", "key"): ["ruukkilabra:vastaukset:fy1-1", "ruukkilabra:vastaukset:en/fy1-1"],   # ansRead(key = ANS_KEY), this page's and the other languages' (88.3)
     ("templates/omaarvio.js", "'ruukkilabra:itsearvio:' + ch"): ["ruukkilabra:itsearvio:fy1-1"],
     ("templates/padstore.js", "k"): ["fl:x", "ruukkilabra:x"],
     ("templates/palautus.js", "STORE_KEY"): ["ruukkilabra:palautus:fy1-1"],

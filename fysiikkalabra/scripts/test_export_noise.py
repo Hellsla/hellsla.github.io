@@ -90,13 +90,14 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from _browser import launch
 with tempfile.TemporaryDirectory() as tmp:
     troot = pathlib.Path(tmp)
-    for n in ("templates", "lang", "curriculum.json", "competencies.json", "glossary.json"):
+    for n in ("templates", "lang", "yo", "curriculum.json", "competencies.json", "glossary.json"):
         src = ROOT / n
         if src.is_dir(): shutil.copytree(src, troot / n)
         elif src.exists(): shutil.copy(src, troot / n)
     shutil.copytree(folder, troot / "content/fi/FY3/fy3-4", ignore=shutil.ignore_patterns("review", "packet-*"))
     shutil.copytree(ROOT / "lessons/FY3/fy3-4", troot / "lessons/FY3/fy3-4", ignore=shutil.ignore_patterns("__pycache__"))
     shutil.copytree(ROOT / "assets/pics/fy3", troot / "assets/pics/fy3")
+    shutil.copytree(ROOT / "assets/pics/fy2", troot / "assets/pics/fy2")   # the FY2 routine pages' own pictures (101.1)
     (troot / "content/fi/FY3/fy3-4/inquiry.json").write_text(json.dumps(with_exp3(), ensure_ascii=False))
     env = {**os.environ, "FYSIIKKALABRA_ROOT": tmp}
     r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-4"], capture_output=True, text=True, cwd=ROOT, env=env)
