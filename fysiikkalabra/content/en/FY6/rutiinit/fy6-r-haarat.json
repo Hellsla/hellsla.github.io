@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "nimi": "Branching circuit",
+ "variantit": {
+  "paavirta": {
+   "tilanne": "In the parallel branches $R_2={{r2}}\\,\\Omega$, $R_3={{r3}}\\,\\Omega$ and $I_2={{i2}}\\,\\text{A}$.",
+   "kysymys": "What current $I_1$ enters the junction?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $R_2={{r2}}\\,\\Omega$, $R_3={{r3}}\\,\\Omega$ and $I_2={{i2}}\\,\\text{A}$. Asked: $I_1$.",
+    "**Principle.** Parallel branches have the same voltage, and the current into a junction is the sum of the branch currents.",
+    "**Formula.** $U=R_2I_2$, $I_3=\\dfrac{U}{R_3}$ and $I_1=I_2+I_3$",
+    "**Conversion.** No conversions are needed.",
+    "**Substitution.** $U={{r2}}\\,\\Omega\\cdot {{i2}}\\,\\text{A}$, and $I_1={{i2}}\\,\\text{A}+\\dfrac{U}{ {{r3}}\\,\\Omega }$",
+    "**Answer.** $I_1={{a}}\\,\\text{A}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The branch with the smaller resistance carries the larger current."
+   ],
+   "kuva_alt": "Diagram: current I1 enters a junction and splits into two parallel branches: R2 with current I2 above, R3 with current I3 below."
+  },
+  "haaravirta": {
+   "tilanne": "In the parallel branches $R_2={{r2}}\\,\\Omega$, $R_3={{r3}}\\,\\Omega$ and $I_2={{i2}}\\,\\text{A}$.",
+   "kysymys": "What current $I_3$ flows in the lower branch?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $R_2={{r2}}\\,\\Omega$, $R_3={{r3}}\\,\\Omega$ and $I_2={{i2}}\\,\\text{A}$. Asked: $I_3$.",
+    "**Principle.** Parallel branches have the same voltage, and the current into a junction is the sum of the branch currents.",
+    "**Formula.** $U=R_2I_2$ and $I_3=\\dfrac{U}{R_3}$",
+    "**Conversion.** No conversions are needed.",
+    "**Substitution.** $U={{r2}}\\,\\Omega\\cdot {{i2}}\\,\\text{A}$, and $I_3=\\dfrac{U}{ {{r3}}\\,\\Omega }$",
+    "**Answer.** $I_3={{a}}\\,\\text{A}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The branch with the smaller resistance carries the larger current."
+   ],
+   "kuva_alt": "Diagram: current I1 enters a junction and splits into two parallel branches: R2 with current I2 above, R3 with current I3 below."
+  }
+ },
+ "virheet": {
+  "paavirta-sama": "The branches do not carry the same current when the resistances differ. The voltage is the same.",
+  "paavirta-suhde": "The ratio of the resistances is the wrong way round. The branch with the larger resistance carries less current.",
+  "haaravirta-suhde": "The ratio is the wrong way round. $I_3=I_2R_2:R_3$.",
+  "haaravirta-jannite": "This is the branch voltage in volts. Divide it by $R_3$."
+ }
+}

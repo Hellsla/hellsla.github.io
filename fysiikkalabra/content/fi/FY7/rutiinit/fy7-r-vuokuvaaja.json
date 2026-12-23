@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Induktiojännite vuon kuvaajasta",
+ "variantit": {
+  "nouseva": {
+   "tilanne": {
+    "kela": "Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on ${{N}}$ kierrosta."
+   },
+   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $0$–$400\\,\\text{ms}$? Vastaa yksikössä $\\text{V}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, kuvaaja $\\Phi(t)$. Kysytty: induktiojännitteen suuruus $e$.",
+    "**Periaate.** Induktiolain mukaan jännite on kierrosten lukumäärä kertaa vuon muutos jaettuna ajalla. Kuvaajasta luetaan vuon muutos ja aika.",
+    "**Kaava.** $e=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
+    "**Muunnokset.** Kuvaajasta: $|\\Delta\\Phi|=12\\,\\text{mWb}=0{,}012\\,\\text{Wb}$ ja $\\Delta t=0{,}40\\,\\text{s}$.",
+    "**Sijoitus.** $e={{N}}\\cdot\\dfrac{0{,}012\\,\\text{Wb}}{0{,}40\\,\\text{s}}$",
+    "**Vastaus.** $e={{a}}\\,\\text{V}$. Kuvaajasta luetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Mitä jyrkempi kuvaaja, sitä suurempi jännite. Vaakasuoralla osalla jännite on nolla."
+   ],
+   "kuva_alt": "Kuvaaja: magneettivuo ajan funktiona. Vuo kasvaa tasaisesti nollasta arvoon 12 mWb aikavälillä 0–400 ms, pysyy 12 mWb:ssä aikavälillä 400–600 ms ja pienenee tasaisesti nollaan aikavälillä 600–800 ms."
+  },
+  "laskeva": {
+   "tilanne": {
+    "kela": "Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on ${{N}}$ kierrosta."
+   },
+   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $600$–$800\\,\\text{ms}$? Vastaa yksikössä $\\text{V}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, kuvaaja $\\Phi(t)$. Kysytty: induktiojännitteen suuruus $e$.",
+    "**Periaate.** Induktiolain mukaan jännite on kierrosten lukumäärä kertaa vuon muutos jaettuna ajalla. Kuvaajasta luetaan vuon muutos ja aika.",
+    "**Kaava.** $e=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
+    "**Muunnokset.** Kuvaajasta: $|\\Delta\\Phi|=12\\,\\text{mWb}=0{,}012\\,\\text{Wb}$ ja $\\Delta t=0{,}20\\,\\text{s}$.",
+    "**Sijoitus.** $e={{N}}\\cdot\\dfrac{0{,}012\\,\\text{Wb}}{0{,}20\\,\\text{s}}$",
+    "**Vastaus.** $e={{a}}\\,\\text{V}$. Kuvaajasta luetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Mitä jyrkempi kuvaaja, sitä suurempi jännite. Vaakasuoralla osalla jännite on nolla."
+   ],
+   "kuva_alt": "Kuvaaja: magneettivuo ajan funktiona. Vuo kasvaa tasaisesti nollasta arvoon 12 mWb aikavälillä 0–400 ms, pysyy 12 mWb:ssä aikavälillä 400–600 ms ja pienenee tasaisesti nollaan aikavälillä 600–800 ms."
+  },
+  "tasainen": {
+   "tilanne": {
+    "kela": "Kuvaaja näyttää yhden kierroksen läpi kulkevan magneettivuon. Käämissä on useita kierroksia."
+   },
+   "kysymys": "Kuinka suuri induktiojännite käämiin indusoituu aikavälillä $400$–$600\\,\\text{ms}$?",
+   "vaihtoehdot": {
+    "nolla": "$0\\,\\text{V}$, koska vuo ei muutu.",
+    "suuri": "Suurimmillaan, koska vuo on suurimmillaan.",
+    "sama": "Sama kuin aikavälillä $0$–$400\\,\\text{ms}$."
+   },
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: kuvaaja $\\Phi(t)$. Kysytty: jännite välillä $400$–$600\\,\\text{ms}$.",
+    "**Periaate.** Induktiojännite syntyy vain, kun magneettivuo muuttuu.",
+    "**Kaava.** $e=N\\dfrac{|\\Delta\\Phi|}{\\Delta t}$",
+    "**Muunnokset.** Ei tarvita.",
+    "**Sijoitus.** Vuo pysyy arvossa $12\\,\\text{mWb}$, joten $\\Delta\\Phi=0$.",
+    "**Vastaus.** $e=0\\,\\text{V}$.",
+    "**Järkevyys.** Jännite riippuu vuon muutosnopeudesta, ei vuon suuruudesta."
+   ],
+   "kuva_alt": "Kuvaaja: magneettivuo ajan funktiona. Vuo kasvaa tasaisesti nollasta arvoon 12 mWb aikavälillä 0–400 ms, pysyy 12 mWb:ssä aikavälillä 400–600 ms ja pienenee tasaisesti nollaan aikavälillä 600–800 ms."
+  }
+ },
+ "virheet": {
+  "nouseva-N-puuttuu": "Kierroksia on monta: kerro yhden kierroksen jännite kierrosten lukumäärällä.",
+  "nouseva-koko-aika": "Käytä vain kysytyn aikavälin pituutta, älä koko kuvaajan aikaa.",
+  "laskeva-N-puuttuu": "Kierroksia on monta: kerro yhden kierroksen jännite kierrosten lukumäärällä.",
+  "laskeva-koko-aika": "Käytä vain kysytyn aikavälin pituutta, älä koko kuvaajan aikaa."
+ }
+}

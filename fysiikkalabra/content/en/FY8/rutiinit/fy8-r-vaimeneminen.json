@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Attenuation of gamma radiation",
+ "variantit": {
+  "taajuus": {
+   "tilanne": {
+    "mittaus": "Plates of an unknown material are added between a gamma source and a GM tube. The figure shows the net count rate, with the background radiation subtracted, against the total thickness $d$ of the plates. Treat the values read from the figure as exact. The total thickness of the plates is $d={{d}}\\,\\text{mm}$. The unit $\\text{min}^{-1}$ of the answer means pulses per minute.",
+    "koulu": "In a physics experiment, a student adds plates of an unknown material between a gamma source and a GM tube. The figure shows the net count rate, with the background radiation subtracted, against the total thickness $d$ of the plates. Treat the values read from the figure as exact. The total thickness of the plates is $d={{d}}\\,\\text{mm}$. The unit $\\text{min}^{-1}$ of the answer means pulses per minute.",
+    "testi": "A laboratory tests how well plates of an unknown material attenuate gamma radiation. The figure shows the net count rate, with the background radiation subtracted, against the total thickness $d$ of the plates. Treat the values read from the figure as exact. The total thickness of the plates is $d={{d}}\\,\\text{mm}$. The unit $\\text{min}^{-1}$ of the answer means pulses per minute."
+   },
+   "kysymys": "What is the net count rate behind the plates?",
+   "kuva_alt": "Graph: the net count rate (pulses/min) of gamma radiation against the total thickness d (mm) of plates of an unknown material. The curve is at 800 at 0 mm, 400 at 12 mm, 200 at 24 mm, 100 at 36 mm and 50 at 48 mm.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $d={{d}}\\,\\text{mm}$ and the graph. Asked: the net count rate $I$ in $\\text{min}^{-1}$.",
+    "**Principle.** Every half-value thickness of material halves the radiation. The net count rate is proportional to the intensity, so the same law holds for it. **Reading the graph:** without plates the net count rate is $I_0=800\\,\\text{pulses/min}$. Half of that, $400\\,\\text{pulses/min}$, is reached at $12\\,\\text{mm}$, so $d_{1/2}=12\\,\\text{mm}$.",
+    "**Formula.** $I=I_0\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}$",
+    "**Conversions.** None are needed: $d$ and $d_{1/2}$ are both in millimetres, so their ratio is a plain number.",
+    "**Substitution.** $\\begin{aligned}I&=800\\,\\text{min}^{-1}\\\\&\\quad\\cdot\\left(\\tfrac{1}{2}\\right)^{ {{d}}\\,\\text{mm}/12\\,\\text{mm}}\\end{aligned}$",
+    "**Answer.** $I\\approx{{a}}\\,\\text{min}^{-1}$, that is, pulses per minute. The thickness has three significant figures and the values read from the figure are exact, so the answer has three significant figures.",
+    "**Reasonableness.** The thickness is larger than $d_{1/2}=12\\,\\text{mm}$, so the count rate must be below $400\\,\\text{min}^{-1}$."
+   ]
+  },
+  "paksuus": {
+   "tilanne": {
+    "mittaus": "Plates of an unknown material are added between a gamma source and a GM tube. The figure shows the net count rate, with the background radiation subtracted, against the total thickness $d$ of the plates. Treat the values read from the figure as exact. The net count rate should fall to $ {{p}}\\,\\%$ of the original.",
+    "koulu": "In a physics experiment, a student adds plates of an unknown material between a gamma source and a GM tube. The figure shows the net count rate, with the background radiation subtracted, against the total thickness $d$ of the plates. Treat the values read from the figure as exact. The net count rate should fall to $ {{p}}\\,\\%$ of the original.",
+    "testi": "A laboratory tests how well plates of an unknown material attenuate gamma radiation. The figure shows the net count rate, with the background radiation subtracted, against the total thickness $d$ of the plates. Treat the values read from the figure as exact. The net count rate should fall to $ {{p}}\\,\\%$ of the original."
+   },
+   "kysymys": "How thick must the layer of plates be in millimetres?",
+   "kuva_alt": "Graph: the net count rate (pulses/min) of gamma radiation against the total thickness d (mm) of plates of an unknown material. The curve is at 800 at 0 mm, 400 at 12 mm, 200 at 24 mm, 100 at 36 mm and 50 at 48 mm.",
+   "ratkaisu": [
+    "**Given and asked.** Given: the transmitted fraction $I/I_0={{p}}\\,\\%$ and the graph. Asked: the thickness $d$ in $\\text{mm}$.",
+    "**Principle.** Every half-value thickness of material halves the radiation. The thickness follows from the attenuation law with a logarithm. **Reading the graph:** without plates the net count rate is $I_0=800\\,\\text{pulses/min}$. Half of that, $400\\,\\text{pulses/min}$, is reached at $12\\,\\text{mm}$, so $d_{1/2}=12\\,\\text{mm}$.",
+    "**Formula.** $\\begin{aligned}I&=I_0\\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}\\\\[4pt]\\ln\\dfrac{I_0}{I}&=\\dfrac{d}{d_{1/2}}\\ln 2\\\\[4pt]d&=d_{1/2}\\,\\dfrac{\\ln(I_0/I)}{\\ln 2}\\end{aligned}$",
+    "**Conversions.** A per cent is one hundredth, so $I/I_0={{p}}/100$ and $I_0/I=100/ {{p}}$.",
+    "**Substitution.** $d=12\\,\\text{mm}\\cdot\\dfrac{\\ln(100/ {{p}})}{\\ln 2}$",
+    "**Answer.** $d\\approx{{a}}\\,\\text{mm}$. The fraction has three significant figures and the values read from the figure are exact, so the answer has three significant figures.",
+    "**Reasonableness.** Less than half of the radiation gets through, so the thickness must be more than $12\\,\\text{mm}$."
+   ]
+  }
+ },
+ "virheet": {
+  "taa-jako": "Halving is repeated: every half-value thickness halves the radiation again. So the number $d/d_{1/2}$ is an exponent, not a divisor.",
+  "taa-e": "You used the number $e$ as the base with the exponent $-d/d_{1/2}$. With the half-value thickness the base is $\\tfrac{1}{2}$. If you use $e$, the exponent also contains $\\ln 2$.",
+  "pak-lineaarinen": "You assumed that every millimetre removes the same amount of radiation. Every layer of equal thickness removes the same fraction, so a logarithm is needed.",
+  "pak-ln2": "You forgot to divide by $\\ln 2$. From $\\ln(I_0/I)=(d/d_{1/2})\\ln 2$ you get $d=d_{1/2}\\ln(I_0/I)/\\ln 2$."
+ }
+}

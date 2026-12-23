@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Suhteellinen epävarmuus",
+ "variantit": {
+  "se-pros": {
+   "tilanne": {
+    "poyta": "Pöytälevyn pituudeksi mitattiin ${{x}}\\,\\text{cm}$, ja mittauksen absoluuttinen epävarmuus on ${{dx}}\\,\\text{mm}$.",
+    "putki": "Lasiputken pituudeksi mitattiin ${{x}}\\,\\text{cm}$, ja mittauksen absoluuttinen epävarmuus on ${{dx}}\\,\\text{mm}$."
+   },
+   "kysymys": "Laske pituuden suhteellinen epävarmuus prosentteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x={{x}}\\,\\text{cm}$, $\\Delta x={{dx}}\\,\\text{mm}$. Kysytty: suhteellinen epävarmuus $\\varepsilon$.",
+    "**Periaate.** Suhteellinen epävarmuus kertoo, kuinka suuri absoluuttinen epävarmuus on mitattuun arvoon verrattuna.",
+    "**Kaava.** $\\varepsilon=\\dfrac{\\Delta x}{x}$",
+    "**Muunnokset.** Yksiköiden pitää olla samat: ${{dx}}\\,\\text{mm}=\\dfrac{ {{dx}} }{10}\\,\\text{cm}$.",
+    "**Sijoitus.** $\\varepsilon=\\dfrac{ {{dx}}/10\\,\\text{cm} }{ {{x}}\\,\\text{cm} }\\cdot100\\,\\%$",
+    "**Vastaus.** $\\varepsilon={{a}}\\,\\%$. Suhteellinen epävarmuus ilmoitetaan yleensä kahdella merkitsevällä numerolla, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Hyvällä viivaimella mitatun pituuden suhteellinen epävarmuus on pieni, muutama prosentti tai vähemmän."
+   ],
+   "kuva_alt": "Viivain ja sillä mitattava sauva. Sauvan pituus on x, ja pään lukemisen epävarmuus on delta x."
+  },
+  "se-abs": {
+   "tilanne": {
+    "poyta": "Pöytälevyn pituus on ${{x}}\\,\\text{cm}$, ja sen suhteellinen epävarmuus on ${{eps}}\\,\\%$.",
+    "putki": "Lasiputken pituus on ${{x}}\\,\\text{cm}$, ja sen suhteellinen epävarmuus on ${{eps}}\\,\\%$."
+   },
+   "kysymys": "Laske pituuden absoluuttinen epävarmuus yksikössä $\\text{mm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $x={{x}}\\,\\text{cm}$, $\\varepsilon={{eps}}\\,\\%$. Kysytty: absoluuttinen epävarmuus $\\Delta x$.",
+    "**Periaate.** Absoluuttinen epävarmuus on suhteellisen epävarmuuden osoittama osa mitatusta arvosta.",
+    "**Kaava.** $\\varepsilon=\\dfrac{\\Delta x}{x}\\;\\Rightarrow\\;\\Delta x=\\varepsilon x$",
+    "**Muunnokset.** $\\varepsilon=\\dfrac{ {{eps}} }{100}$ ja ${{x}}\\,\\text{cm}={{x}}\\cdot10\\,\\text{mm}$.",
+    "**Sijoitus.** $\\Delta x=\\dfrac{ {{eps}} }{100}\\cdot{{x}}\\cdot10\\,\\text{mm}$",
+    "**Vastaus.** $\\Delta x={{a}}\\,\\text{mm}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Absoluuttinen epävarmuus on pieni verrattuna pituuteen."
+   ],
+   "kuva_alt": "Viivain ja sillä mitattava sauva. Sauvan pituus on x, ja pään lukemisen epävarmuus on delta x."
+  },
+  "se-x": {
+   "tilanne": {
+    "poyta": "Erään mittauksen absoluuttinen epävarmuus on ${{dx}}\\,\\text{mm}$ ja suhteellinen epävarmuus ${{eps}}\\,\\%$. Mitattu suure on metallisauvan pituus.",
+    "putki": "Erään mittauksen absoluuttinen epävarmuus on ${{dx}}\\,\\text{mm}$ ja suhteellinen epävarmuus ${{eps}}\\,\\%$. Mitattu suure on lasiputken pituus."
+   },
+   "kysymys": "Laske pituus yksikössä $\\text{cm}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\Delta x={{dx}}\\,\\text{mm}$, $\\varepsilon={{eps}}\\,\\%$. Kysytty: pituus $x$.",
+    "**Periaate.** Suhteellinen epävarmuus on absoluuttisen epävarmuuden osuus pituudesta, joten pituus voidaan ratkaista.",
+    "**Kaava.** $\\varepsilon=\\dfrac{\\Delta x}{x}\\;\\Rightarrow\\;x=\\dfrac{\\Delta x}{\\varepsilon}$",
+    "**Muunnokset.** $\\varepsilon=\\dfrac{ {{eps}} }{100}$ ja ${{dx}}\\,\\text{mm}=\\dfrac{ {{dx}} }{10}\\,\\text{cm}$.",
+    "**Sijoitus.** $x=\\dfrac{ {{dx}}/10 }{ {{eps}}/100 }\\,\\text{cm}$",
+    "**Vastaus.** $x={{a}}\\,\\text{cm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Takaisin laskettuna $\\Delta x/x$ antaa annetun suhteellisen epävarmuuden."
+   ],
+   "kuva_alt": "Viivain ja sillä mitattava sauva. Sauvan pituus on x, ja pään lukemisen epävarmuus on delta x."
+  }
+ },
+ "virheet": {
+  "se-pros-ei-muunnosta": "Yksiköt ovat eri: $\\Delta x$ on millimetreinä ja $x$ senttimetreinä. Muunna samaan yksikköön ennen jakoa.",
+  "se-pros-kaanteinen": "Jako on väärin päin. Epävarmuus $\\Delta x$ jaetaan mitatulla arvolla $x$.",
+  "se-abs-ei-prosentteja": "Prosentti puuttuu: ${{eps}}\\,\\%$ on sadasosia, joten se jaetaan luvulla $100$.",
+  "se-abs-ei-muunnosta": "Tulos on senttimetreinä. Muunna se millimetreiksi.",
+  "se-x-ei-muunnosta": "Yksiköt ja prosentti jäivät muuntamatta. Muuta prosentti sadasosiksi ja millimetrit senttimetreiksi.",
+  "se-x-kertolasku": "Kerroit epävarmuudet keskenään. Pituus on $x=\\Delta x/\\varepsilon$."
+ }
+}

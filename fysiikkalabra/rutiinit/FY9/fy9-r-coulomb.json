@@ -1,0 +1,396 @@
+{
+ "v": 1,
+ "id": "fy9-r-coulomb",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-sahkokentta"
+ ],
+ "taito": "coulombin-laki",
+ "siemen": 20261504,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "co-mikro",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q1": {
+     "yksikko": "µC",
+     "sn": 3
+    },
+    "q2": {
+     "yksikko": "µC",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "GN*m^2/C^2",
+     "sn": 4
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pallot",
+     "alue": {
+      "q1": [
+       "0.100",
+       "0.500"
+      ],
+      "q2": [
+       "0.100",
+       "0.500"
+      ],
+      "r": [
+       "10.0",
+       "20.0"
+      ],
+      "k": [
+       "8.988",
+       "8.988"
+      ]
+     }
+    },
+    {
+     "id": "laatat",
+     "alue": {
+      "q1": [
+       "0.200",
+       "0.800"
+      ],
+      "q2": [
+       "0.200",
+       "0.800"
+      ],
+      "r": [
+       "10.0",
+       "30.0"
+      ],
+      "k": [
+       "8.988",
+       "8.988"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * q1 * q2 / r^2",
+    "yksikko": "mN",
+    "sn": [
+     "q1",
+     "q2",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "co-ilman-nelio",
+     "kaava": "k * q1 * q2 * 100 / r"
+    },
+    {
+     "id": "co-etuliite",
+     "kaava": "k * q1 * q2 * 10000000000 / r^2"
+    }
+   ]
+  },
+  {
+   "id": "co-nano",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q1": {
+     "yksikko": "nC",
+     "sn": 3
+    },
+    "q2": {
+     "yksikko": "nC",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "cm",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "GN*m^2/C^2",
+     "sn": 4
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "muovi",
+     "alue": {
+      "q1": [
+       "10.0",
+       "50.0"
+      ],
+      "q2": [
+       "10.0",
+       "50.0"
+      ],
+      "r": [
+       "2.50",
+       "6.00"
+      ],
+      "k": [
+       "8.988",
+       "8.988"
+      ]
+     }
+    },
+    {
+     "id": "hiukset",
+     "alue": {
+      "q1": [
+       "20.0",
+       "60.0"
+      ],
+      "q2": [
+       "20.0",
+       "60.0"
+      ],
+      "r": [
+       "3.00",
+       "10.0"
+      ],
+      "k": [
+       "8.988",
+       "8.988"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * q1 * q2 / r^2",
+    "yksikko": "mN",
+    "sn": [
+     "q1",
+     "q2",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "co-ilman-nelio-n",
+     "kaava": "k * q1 * q2 / r / 10000"
+    },
+    {
+     "id": "co-etuliite-n",
+     "kaava": "k * q1 * q2 * 10000 / r^2"
+    }
+   ]
+  },
+  {
+   "id": "co-metri",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q1": {
+     "yksikko": "µC",
+     "sn": 3
+    },
+    "q2": {
+     "yksikko": "µC",
+     "sn": 3
+    },
+    "r": {
+     "yksikko": "m",
+     "sn": 3
+    },
+    "k": {
+     "yksikko": "GN*m^2/C^2",
+     "sn": 4
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vaunut",
+     "alue": {
+      "q1": [
+       "1.00",
+       "5.00"
+      ],
+      "q2": [
+       "1.00",
+       "5.00"
+      ],
+      "r": [
+       "0.500",
+       "1.50"
+      ],
+      "k": [
+       "8.988",
+       "8.988"
+      ]
+     }
+    },
+    {
+     "id": "ilmassa",
+     "alue": {
+      "q1": [
+       "2.00",
+       "8.00"
+      ],
+      "q2": [
+       "2.00",
+       "8.00"
+      ],
+      "r": [
+       "1.00",
+       "3.00"
+      ],
+      "k": [
+       "8.988",
+       "8.988"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "k * q1 * q2 / r^2",
+    "yksikko": "mN",
+    "sn": [
+     "q1",
+     "q2",
+     "r"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "co-ilman-nelio-m",
+     "kaava": "k * q1 * q2 / r"
+    },
+    {
+     "id": "co-etuliite-m",
+     "kaava": "k * q1 * q2 * 1000000 / r^2"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "co-mikro",
+   "syote": {
+    "q1": "0.300",
+    "q2": "0.300",
+    "r": "10.0",
+    "k": "8.988"
+   },
+   "vastaus": "80.9"
+  },
+  {
+   "variantti": "co-mikro",
+   "syote": {
+    "q1": "0.100",
+    "q2": "0.200",
+    "r": "11.0",
+    "k": "8.988"
+   },
+   "vastaus": "14.9"
+  },
+  {
+   "variantti": "co-mikro",
+   "syote": {
+    "q1": "0.500",
+    "q2": "0.500",
+    "r": "20.0",
+    "k": "8.988"
+   },
+   "vastaus": "56.2"
+  },
+  {
+   "variantti": "co-mikro",
+   "syote": {
+    "q1": "0.800",
+    "q2": "0.400",
+    "r": "12.0",
+    "k": "8.988"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "co-nano",
+   "syote": {
+    "q1": "20.0",
+    "q2": "20.0",
+    "r": "5.00",
+    "k": "8.988"
+   },
+   "vastaus": "1.44"
+  },
+  {
+   "variantti": "co-nano",
+   "syote": {
+    "q1": "10.0",
+    "q2": "30.0",
+    "r": "2.60",
+    "k": "8.988"
+   },
+   "vastaus": "3.99"
+  },
+  {
+   "variantti": "co-nano",
+   "syote": {
+    "q1": "50.0",
+    "q2": "40.0",
+    "r": "6.00",
+    "k": "8.988"
+   },
+   "vastaus": "4.99"
+  },
+  {
+   "variantti": "co-nano",
+   "syote": {
+    "q1": "35.0",
+    "q2": "25.0",
+    "r": "4.50",
+    "k": "8.988"
+   },
+   "vastaus": "3.88"
+  },
+  {
+   "variantti": "co-metri",
+   "syote": {
+    "q1": "2.00",
+    "q2": "3.00",
+    "r": "1.50",
+    "k": "8.988"
+   },
+   "vastaus": "24.0"
+  },
+  {
+   "variantti": "co-metri",
+   "syote": {
+    "q1": "1.00",
+    "q2": "1.00",
+    "r": "0.500",
+    "k": "8.988"
+   },
+   "vastaus": "36.0"
+  },
+  {
+   "variantti": "co-metri",
+   "syote": {
+    "q1": "8.00",
+    "q2": "8.00",
+    "r": "3.00",
+    "k": "8.988"
+   },
+   "vastaus": "63.9"
+  },
+  {
+   "variantti": "co-metri",
+   "syote": {
+    "q1": "4.20",
+    "q2": "3.50",
+    "r": "1.20",
+    "k": "8.988"
+   },
+   "vastaus": "91.8"
+  }
+ ]
+}

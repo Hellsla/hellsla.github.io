@@ -1,0 +1,187 @@
+{
+ "v": 1,
+ "id": "fy4-r-pysahtymismatka",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-11"
+ ],
+ "taito": "pysahtymismatka",
+ "siemen": 20261343,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "matka",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-pysahtyminen.webp",
+   "muuttujat": {
+    "v": {
+     "yksikko": "km/h",
+     "sn": 3
+    },
+    "tr": {
+     "yksikko": "s",
+     "sn": 3
+    },
+    "d": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "auto",
+     "alue": {
+      "v": [
+       "30.0",
+       "120"
+      ],
+      "tr": [
+       "0.700",
+       "2.00"
+      ],
+      "d": [
+       "4.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "mopo",
+     "alue": {
+      "v": [
+       "30.0",
+       "45.0"
+      ],
+      "tr": [
+       "0.700",
+       "2.00"
+      ],
+      "d": [
+       "3.00",
+       "6.00"
+      ]
+     }
+    },
+    {
+     "id": "moottoripyora",
+     "alue": {
+      "v": [
+       "40.0",
+       "120"
+      ],
+      "tr": [
+       "0.700",
+       "2.00"
+      ],
+      "d": [
+       "5.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "linja-auto",
+     "alue": {
+      "v": [
+       "30.0",
+       "100"
+      ],
+      "tr": [
+       "0.700",
+       "2.00"
+      ],
+      "d": [
+       "3.00",
+       "6.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v * tr + v^2 / (2 * d)",
+    "yksikko": "m",
+    "sn": [
+     "v",
+     "tr",
+     "d"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ei-muunnosta",
+     "kaava": "v * tr + v^2 / (2 * d)"
+    },
+    {
+     "id": "vain-jarrutus",
+     "kaava": "(v / 3.6)^2 / (2 * d)"
+    },
+    {
+     "id": "vain-reaktio",
+     "kaava": "v / 3.6 * tr"
+    },
+    {
+     "id": "ei-puolta",
+     "kaava": "v / 3.6 * tr + (v / 3.6)^2 / d"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "matka",
+   "syote": {
+    "v": "80.0",
+    "tr": "1.00",
+    "d": "7.00"
+   },
+   "vastaus": "57.5"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "v": "30.0",
+    "tr": "0.700",
+    "d": "9.00"
+   },
+   "vastaus": "9.69"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "v": "120",
+    "tr": "2.00",
+    "d": "5.00"
+   },
+   "vastaus": "178"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "v": "100",
+    "tr": "1.50",
+    "d": "6.00"
+   },
+   "vastaus": "106"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "v": "63.0",
+    "tr": "1.20",
+    "d": "5.40"
+   },
+   "vastaus": "49.4"
+  },
+  {
+   "variantti": "matka",
+   "syote": {
+    "v": "41.0",
+    "tr": "0.900",
+    "d": "4.20"
+   },
+   "vastaus": "25.7"
+  }
+ ]
+}

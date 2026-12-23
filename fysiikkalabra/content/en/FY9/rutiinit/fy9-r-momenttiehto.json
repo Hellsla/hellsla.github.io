@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Moment condition",
+ "variantit": {
+  "mt-voima": {
+   "tilanne": {
+    "vipu": "A horizontal bar is supported at its centre of gravity. On the left, at a distance of ${{r1}}\\,\\text{m}$ from the support, a force of ${{f1}}\\,\\text{N}$ acts downwards. On the right, at a distance of ${{r2}}\\,\\text{m}$ from the support, someone presses down.",
+    "keinu": "On a horizontal seesaw supported at its middle, a child presses the board with ${{f1}}\\,\\text{N}$ at ${{r1}}\\,\\text{m}$ from the support. On the other side the board is pressed at ${{r2}}\\,\\text{m}$.",
+    "orsi": "A rod is supported at its middle. On the left, ${{r1}}\\,\\text{m}$ from the support, hangs an object that pulls the rod with ${{f1}}\\,\\text{N}$. On the right, ${{r2}}\\,\\text{m}$ from the support, another object is hung."
+   },
+   "kysymys": "What force is needed on the other side to keep it horizontal?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $F_1={{f1}}\\,\\text{N}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Asked: the force $F_2$ on the other side.",
+    "**Principle.** The bar is at rest, so the sum of the moments about the pivot is zero. The weight of the bar causes no moment, because the bar is supported at its centre of gravity.",
+    "**Formula.** $\\Sigma M=0$, that is, $F_1r_1=F_2r_2$, so $F_2=\\dfrac{F_1r_1}{r_2}$",
+    "**Conversions.** Not needed: the force is in newtons and the distances in metres.",
+    "**Substitution.** $F_2=\\dfrac{{{f1}}\\,\\text{N}\\cdot{{r1}}\\,\\text{m}}{{{r2}}\\,\\text{m}}$",
+    "**Answer.** $F_2={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{N}\\cdot{{r2}}\\,\\text{m}\\approx F_1r_1$."
+   ]
+  },
+  "mt-massa": {
+   "tilanne": {
+    "keinu": "On a uniform seesaw supported at its middle sits a child of mass ${{m1}}\\,\\text{kg}$ at ${{r1}}\\,\\text{m}$ from the support. A load is placed on the other side at ${{r2}}\\,\\text{m}$, and the board stays horizontal.",
+    "vaaka": "On a uniform balance beam supported at its middle, a weight of mass ${{m1}}\\,\\text{kg}$ hangs at ${{r1}}\\,\\text{m}$ from the support. An object is hung on the other side at ${{r2}}\\,\\text{m}$, and the beam stays horizontal.",
+    "orsi": "A bag of mass ${{m1}}\\,\\text{kg}$ hangs on a uniform rod supported at its middle, ${{r1}}\\,\\text{m}$ from the support. Another bag is hung on the other side at ${{r2}}\\,\\text{m}$, and the rod is horizontal."
+   },
+   "kysymys": "What is the mass of the other object?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $r_2={{r2}}\\,\\text{m}$. Asked: the other mass $m_2$.",
+    "**Principle.** The bar is at rest, so the sum of the moments about the pivot is zero. The weight of the bar causes no moment, because the bar is supported at its centre of gravity.",
+    "**Formula.** $m_1gr_1=m_2gr_2$, so $m_2=\\dfrac{m_1r_1}{r_2}$",
+    "**Conversions.** Not needed: the masses are in kilograms and the distances in metres, and $g$ cancels.",
+    "**Substitution.** $m_2=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{r1}}\\,\\text{m}}{{{r2}}\\,\\text{m}}$",
+    "**Answer.** $m_2={{a}}\\,\\text{kg}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{kg}\\cdot{{r2}}\\,\\text{m}\\approx m_1r_1$."
+   ]
+  },
+  "mt-etaisyys": {
+   "tilanne": {
+    "keinu": "On a uniform seesaw supported at its middle, a child of mass ${{m1}}\\,\\text{kg}$ sits at ${{r1}}\\,\\text{m}$ from the support. An adult of mass ${{m2}}\\,\\text{kg}$ sits on the other side so that the board is horizontal.",
+    "orsi": "A backpack of mass ${{m1}}\\,\\text{kg}$ hangs on a uniform rod supported at its middle, ${{r1}}\\,\\text{m}$ from the support. A bag of mass ${{m2}}\\,\\text{kg}$ is hung on the other side so that the rod is horizontal.",
+    "kanto": "A uniform plank is supported at its middle. On one side is a sack of mass ${{m1}}\\,\\text{kg}$ at ${{r1}}\\,\\text{m}$ from the support. A sack of mass ${{m2}}\\,\\text{kg}$ is put on the other side so that the plank stays balanced and horizontal."
+   },
+   "kysymys": "How far from the support must the load on the other side be?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $r_1={{r1}}\\,\\text{m}$, $m_2={{m2}}\\,\\text{kg}$. Asked: the distance $r_2$.",
+    "**Principle.** The bar is at rest, so the sum of the moments about the pivot is zero. The weight of the bar causes no moment, because the bar is supported at its centre of gravity.",
+    "**Formula.** $m_1gr_1=m_2gr_2$, so $r_2=\\dfrac{m_1r_1}{m_2}$",
+    "**Conversions.** Not needed: the masses are in kilograms and the distance in metres, and $g$ cancels.",
+    "**Substitution.** $r_2=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{r1}}\\,\\text{m}}{{{m2}}\\,\\text{kg}}$",
+    "**Answer.** $r_2={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{m2}}\\,\\text{kg}\\cdot{{a}}\\,\\text{m}\\approx m_1r_1$."
+   ]
+  }
+ },
+ "virheet": {
+  "mt-voima-vaarin-pain": "The ratio is the wrong way round. In the moment condition each force is multiplied by its own lever arm.",
+  "mt-voima-tulo": "A product alone does not give the asked quantity. Set the moments on both sides equal and solve for the asked quantity.",
+  "mt-massa-vaarin-pain": "The ratio is the wrong way round. In the moment condition each force is multiplied by its own lever arm.",
+  "mt-massa-tulo": "A product alone does not give the asked quantity. Set the moments on both sides equal and solve for the asked quantity.",
+  "mt-etaisyys-vaarin-pain": "The ratio is the wrong way round. In the moment condition each force is multiplied by its own lever arm.",
+  "mt-etaisyys-tulo": "A product alone does not give the asked quantity. Set the moments on both sides equal and solve for the asked quantity."
+ }
+}

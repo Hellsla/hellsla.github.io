@@ -1,0 +1,550 @@
+{
+ "v": 1,
+ "id": "fy9-r-newton2",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-voimat"
+ ],
+ "taito": "newton2",
+ "siemen": 20261402,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "n2-f",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "ak": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "m": [
+       "12.0",
+       "40.0"
+      ],
+      "ak": [
+       "0.200",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "pyora",
+     "alue": {
+      "m": [
+       "60.0",
+       "100"
+      ],
+      "ak": [
+       "0.300",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "juoksija",
+     "alue": {
+      "m": [
+       "50.0",
+       "90.0"
+      ],
+      "ak": [
+       "1.00",
+       "4.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * ak",
+    "yksikko": "N",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 1000"
+   ],
+   "virheet": [
+    {
+     "id": "n2-f-summa",
+     "kaava": "m + ak"
+    },
+    {
+     "id": "n2-f-jaettu",
+     "kaava": "m / ak"
+    },
+    {
+     "id": "n2-f-kaanteinen",
+     "kaava": "ak / m"
+    }
+   ]
+  },
+  {
+   "id": "n2-a",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "fk": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "fk": [
+       "15.0",
+       "60.0"
+      ],
+      "m": [
+       "15.0",
+       "40.0"
+      ]
+     }
+    },
+    {
+     "id": "pyora",
+     "alue": {
+      "fk": [
+       "20.0",
+       "150"
+      ],
+      "m": [
+       "60.0",
+       "100"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "fk": [
+       "10.0",
+       "40.0"
+      ],
+      "m": [
+       "20.0",
+       "45.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "fk / m",
+    "yksikko": "m/s^2",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "n2-a-kerrottu",
+     "kaava": "fk * m"
+    },
+    {
+     "id": "n2-a-kaanteinen",
+     "kaava": "m / fk"
+    }
+   ]
+  },
+  {
+   "id": "n2-m",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "fk": {
+     "yksikko": "N",
+     "sn": 3
+    },
+    "ak": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "karry",
+     "alue": {
+      "fk": [
+       "20.0",
+       "40.0"
+      ],
+      "ak": [
+       "1.00",
+       "2.00"
+      ]
+     }
+    },
+    {
+     "id": "pyora",
+     "alue": {
+      "fk": [
+       "80.0",
+       "100"
+      ],
+      "ak": [
+       "1.00",
+       "1.40"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "fk": [
+       "25.0",
+       "45.0"
+      ],
+      "ak": [
+       "0.800",
+       "1.20"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "fk / ak",
+    "yksikko": "kg",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "n2-m-kerrottu",
+     "kaava": "fk * ak"
+    },
+    {
+     "id": "n2-m-kaanteinen",
+     "kaava": "ak / fk"
+    }
+   ]
+  },
+  {
+   "id": "n2-kn",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "m": {
+     "yksikko": "t",
+     "sn": 3
+    },
+    "ak": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "auto",
+     "alue": {
+      "m": [
+       "0.900",
+       "2.00"
+      ],
+      "ak": [
+       "1.00",
+       "4.00"
+      ]
+     }
+    },
+    {
+     "id": "kuorma",
+     "alue": {
+      "m": [
+       "10.0",
+       "30.0"
+      ],
+      "ak": [
+       "0.500",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "juna",
+     "alue": {
+      "m": [
+       "100",
+       "400"
+      ],
+      "ak": [
+       "0.100",
+       "0.500"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "m * ak",
+    "yksikko": "kN",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "n2-kn-ei-kn",
+     "kaava": "m * ak * 1000"
+    },
+    {
+     "id": "n2-kn-t-kg",
+     "kaava": "m * ak / 1000"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "n2-f",
+   "syote": {
+    "m": "12.0",
+    "ak": "0.200"
+   },
+   "vastaus": "2.40"
+  },
+  {
+   "variantti": "n2-f",
+   "syote": {
+    "m": "100",
+    "ak": "2.00"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "n2-f",
+   "syote": {
+    "m": "40.0",
+    "ak": "1.50"
+   },
+   "vastaus": "60.0"
+  },
+  {
+   "variantti": "n2-f",
+   "syote": {
+    "m": "65.0",
+    "ak": "1.30"
+   },
+   "vastaus": "84.5"
+  },
+  {
+   "variantti": "n2-f",
+   "syote": {
+    "m": "73.0",
+    "ak": "1.45"
+   },
+   "vastaus": "106"
+  },
+  {
+   "variantti": "n2-f",
+   "syote": {
+    "m": "90.0",
+    "ak": "4.00"
+   },
+   "vastaus": "360"
+  },
+  {
+   "variantti": "n2-a",
+   "syote": {
+    "fk": "60.0",
+    "m": "20.0"
+   },
+   "vastaus": "3.00"
+  },
+  {
+   "variantti": "n2-a",
+   "syote": {
+    "fk": "15.0",
+    "m": "40.0"
+   },
+   "vastaus": "0.375"
+  },
+  {
+   "variantti": "n2-a",
+   "syote": {
+    "fk": "150",
+    "m": "60.0"
+   },
+   "vastaus": "2.50"
+  },
+  {
+   "variantti": "n2-a",
+   "syote": {
+    "fk": "20.0",
+    "m": "100"
+   },
+   "vastaus": "0.200"
+  },
+  {
+   "variantti": "n2-a",
+   "syote": {
+    "fk": "47.0",
+    "m": "33.0"
+   },
+   "vastaus": "1.42"
+  },
+  {
+   "variantti": "n2-a",
+   "syote": {
+    "fk": "130",
+    "m": "87.0"
+   },
+   "vastaus": "1.49"
+  },
+  {
+   "variantti": "n2-a",
+   "syote": {
+    "fk": "10.0",
+    "m": "45.0"
+   },
+   "vastaus": "0.222"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "20.0",
+    "ak": "2.00"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "40.0",
+    "ak": "1.10"
+   },
+   "vastaus": "36.4"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "33.0",
+    "ak": "1.30"
+   },
+   "vastaus": "25.4"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "27.0",
+    "ak": "1.70"
+   },
+   "vastaus": "15.9"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "45.0",
+    "ak": "0.900"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "25.0",
+    "ak": "1.20"
+   },
+   "vastaus": "20.8"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "38.0",
+    "ak": "1.10"
+   },
+   "vastaus": "34.5"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "80.0",
+    "ak": "1.40"
+   },
+   "vastaus": "57.1"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "100",
+    "ak": "1.10"
+   },
+   "vastaus": "90.9"
+  },
+  {
+   "variantti": "n2-m",
+   "syote": {
+    "fk": "90.0",
+    "ak": "1.30"
+   },
+   "vastaus": "69.2"
+  },
+  {
+   "variantti": "n2-kn",
+   "syote": {
+    "m": "1.20",
+    "ak": "3.00"
+   },
+   "vastaus": "3.60"
+  },
+  {
+   "variantti": "n2-kn",
+   "syote": {
+    "m": "0.900",
+    "ak": "1.10"
+   },
+   "vastaus": "0.990"
+  },
+  {
+   "variantti": "n2-kn",
+   "syote": {
+    "m": "400",
+    "ak": "0.500"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "n2-kn",
+   "syote": {
+    "m": "15.0",
+    "ak": "0.800"
+   },
+   "vastaus": "12.0"
+  },
+  {
+   "variantti": "n2-kn",
+   "syote": {
+    "m": "1.37",
+    "ak": "2.30"
+   },
+   "vastaus": "3.15"
+  },
+  {
+   "variantti": "n2-kn",
+   "syote": {
+    "m": "22.0",
+    "ak": "1.30"
+   },
+   "vastaus": "28.6"
+  },
+  {
+   "variantti": "n2-kn",
+   "syote": {
+    "m": "131",
+    "ak": "0.270"
+   },
+   "vastaus": "35.4"
+  }
+ ]
+}
