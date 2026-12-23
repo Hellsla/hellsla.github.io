@@ -1,15 +1,14 @@
-VERDICT: PASS
-CONTENT-HASH: c3d73802b5798866
+VERDICT: FAIL
+CONTENT-HASH: 13f7ceb1e3bd9142
 
 ## Blocking
+- [Major] exercises.json, mistake feedback of 7-19 (value 40) and 7-22 (value 113.7) — "Tämä on huippuarvo tai käyttää sitä sellaisenaan. Kysytty suure lasketaan tehollisarvoista." is broken Finnish: the result "Tämä" cannot "use" anything, and "sitä" has no clear referent. A student who has just made the mistake cannot tell what went wrong. Write: "Laskit tehon huippuarvoilla. Keskimääräinen teho lasketaan tehollisarvoista."
 
 ## Polish
-- [Minor] 7-15 Kaava: the second block starts with a short "ja" line between two cards; optional to merge.
 
 ## Checked
-- Delta: only the Järkevyys line of fy7-7-L2-01 (task 7-10) changed, $1200\,\text{r/min}$ now with its unit. Opened fy7-7-open-exercises-L2-1280-1 and -2: the unit renders upright with a thin space, the Järkevyys block is not clipped, the layout around it is intact.
-- Also looked at L2-1280-6, -7, -8 and -9 (7-15 and 7-17 solutions) to check the surrounding layout: aligned, no clipping.
-- Captures were found under content/fi/FY7/fy7-7/review/shots/. No 360/390 px exercise capture; the 360/390/768 px layout checks in the packet are ok.
+- contact-6 (level 1 end and level 2 solutions) and open-exercises-L3-1280-5 (7-21 Periaate, new wording: fluent, maths renders, nothing clipped).
+- The new mistake feedback appears only after a wrong entry and is in no capture: judged from the source; inquiry.js typesets feedback containing maths.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 3 · accessibility 4
