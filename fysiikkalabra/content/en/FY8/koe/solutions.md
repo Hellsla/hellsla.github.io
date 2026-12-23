@@ -194,7 +194,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 **Find:** the $(t, N)$ graph and a model that fits it
 **Graph:** On the horizontal axis is the time $t$ ($\text{min}$) and on the vertical axis the number of pulses $N$, both with an even scale. The eight points are marked as separate points.
 
-<svg data-fig="fy8-k3-graph" viewBox="0 0 600 420" role="img" aria-label="Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, downward-convex exponential curve. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes." style="max-width:100%;font-size:24px">
+<svg data-fig="fy8-k3-graph" viewBox="0 0 600 420" role="img" aria-label="Graph: the number of pulses counted $N$ during 30 seconds as a function of the time $t$ in minutes. Eight measurement points decrease from 803 to 88 at the moments 0–10 minutes and lie on a decreasing, exponential curve that is concave up. Dashed lines show that the curve has halved from its initial value to about 400 at 3.2 minutes." style="max-width:100%;font-size:24px">
   <line x1="128" y1="380" x2="128" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="166" y1="380" x2="166" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="204" y1="380" x2="204" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -274,7 +274,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
   <foreignObject x="100" y="212" width="60" height="24" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:20px;color:#6b7480"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$N = 400$</span></div></foreignObject>
 </svg>
 
-**Model answer:** The points fall quickly at first and more and more slowly, so an exponential decrease $N = N_0 e^{-\lambda t}$ fits as the model and not a line. A smooth, downward-convex curve is fitted to the points; it starts at about $800$ and approaches zero. The points are not joined into a broken line. The points deviate from the curve at random in both directions.
+**Model answer:** The points fall quickly at first and more and more slowly, so an exponential decrease $N = N_0 e^{-\lambda t}$ fits as the model and not a line. A smooth, curve that is concave up is fitted to the points; it starts at about $800$ and approaches zero. The points are not joined into a broken line. The points deviate from the curve at random in both directions.
 
 ### b)
 **Given:** the curve of part a, initial value $N_0 \approx 800$
@@ -314,7 +314,7 @@ One cause is that the light of an LED is a wide spectrum, and the LED starts to 
 - It is thought that the law of decay predicts every measurement exactly.
 
 ### Hyväksytään myös
-- In part a $\ln N$ as a function of time and a line fitted to it; then the negative of the slope is $\lambda$. Earns the ticks *I chose an exponentially decreasing model …* and *I drew a smooth, downward-convex curve …*.
+- In part a $\ln N$ as a function of time and a line fitted to it; then the negative of the slope is $\lambda$. Earns the ticks *I chose an exponentially decreasing model …* and *I drew a smooth, curve that is concave up …*.
 - In part c an exponential fit to the data (for example with a spreadsheet); the result $\lambda = 0.21\text{–}0.23\,\text{min}^{-1}$ and $N = 26\text{–}35$. Earns the tick *I substituted the values with their …*.
 
 ## fy8-k4

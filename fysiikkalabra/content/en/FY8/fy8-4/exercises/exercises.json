@@ -46,30 +46,30 @@
       "id": "fy8-4-L1-06",
       "level": 1,
       "core": true,
-      "text": "In a double-slit experiment the light of a laser is dimmed so that the photons arrive at the slits one at a time. When thousands of hits have accumulated, a stripe pattern has formed on the screen. Which explanation fits the observation?",
+      "text": "In a double-slit experiment the light of a laser is dimmed so that the photons arrive at the slits one at a time. When thousands of hits have accumulated, a fringe pattern has formed on the screen. Which explanation fits the observation?",
       "kind": [
         "concept"
       ],
-      "answer": "The wave determines the probability of a photon hitting each place, and the most hits accumulate in the bright stripes.",
+      "answer": "The wave determines the probability of a photon hitting each place, and the most hits accumulate in the bright fringes.",
       "unit": "",
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "The photons hit each other in the slits and steer each other's directions, so the hits pile up in certain stripes.",
+          "text": "The photons hit each other in the slits and steer each other's directions, so the hits pile up in certain fringes.",
           "feedback": "The photons arrive one at a time, so there is no second photon in the slits to collide with. The pattern still forms, so its cause is not an interaction between the photons."
         },
         {
-          "text": "Each photon splits into two parts, and the parts hit different places, so even a single photon draws the stripe pattern.",
-          "feedback": "A photon is always registered as a whole in one place. A single hit is a dot, and the stripe pattern becomes visible only after many hits have accumulated."
+          "text": "Each photon splits into two parts, and the parts hit different places, so even a single photon draws the fringe pattern.",
+          "feedback": "A photon is always registered as a whole in one place. A single hit is a dot, and the fringe pattern becomes visible only after many hits have accumulated."
         },
         {
-          "text": "The wave determines the probability of a photon hitting each place, and the most hits accumulate in the bright stripes.",
-          "feedback": "Correct: the place where a single photon hits is random, but the wave model gives the probability of detection. Thousands of hits build up a stripe pattern in which the bright stripes get the most hits and the dark ones the fewest.",
+          "text": "The wave determines the probability of a photon hitting each place, and the most hits accumulate in the bright fringes.",
+          "feedback": "Correct: the place where a single photon hits is random, but the wave model gives the probability of detection. Thousands of hits build up a fringe pattern in which the bright fringes get the most hits and the dark ones the fewest.",
           "correct": true
         },
         {
-          "text": "Each photon travels like a bullet through only one of the slits, and the stripes come from photons reflected off the edges of the slits.",
-          "feedback": "In the bullet model the hits would be distributed as the sum of two single-slit patterns, and no dark stripes would form. The observed dark stripes, where almost no photons hit, do not fit this model."
+          "text": "Each photon travels like a bullet through only one of the slits, and the fringes come from photons reflected off the edges of the slits.",
+          "feedback": "In the bullet model the hits would be distributed as the sum of two single-slit patterns, and no dark fringes would form. The observed dark fringes, where almost no photons hit, do not fit this model."
         }
       ]
     },
@@ -423,7 +423,7 @@
     {
       "id": "fy8-4-L3-04",
       "level": 3,
-      "text": "A double-slit experiment uses a green laser of wavelength $532\\,\\text{nm}$. The light is dimmed with filters so that the power of the light arriving at the slits is $1.5 \\cdot 10^{-15}\\,\\text{W}$. Of the photons arriving at the slits, $20\\,\\%$ pass through the slits and hit the area of the detector, and the detector registers $40\\,\\%$ of the photons that hit it. The length of the apparatus is $1.5\\,\\text{m}$.\n\na) How many photons per second arrive at the slits?\n\nb) How many hits per second does the detector register?\n\nc) How long does it take to collect $5000$ hits?\n\nd) What is the average distance between consecutive photons? Use it to justify why the stripe pattern cannot arise from photons colliding with each other.\n\ne) If a meter told us for each photon through which slit it travelled, the stripe pattern would disappear. On this basis, explain why the stripe pattern cannot arise from each photon travelling, in a way that can be known, through only one of the slits.\n\nGive the result of part c) in the answer box in seconds.",
+      "text": "A double-slit experiment uses a green laser of wavelength $532\\,\\text{nm}$. The light is dimmed with filters so that the power of the light arriving at the slits is $1.5 \\cdot 10^{-15}\\,\\text{W}$. Of the photons arriving at the slits, $20\\,\\%$ pass through the slits and hit the area of the detector, and the detector registers $40\\,\\%$ of the photons that hit it. The length of the apparatus is $1.5\\,\\text{m}$.\n\na) How many photons per second arrive at the slits?\n\nb) How many hits per second does the detector register?\n\nc) How long does it take to collect $5000$ hits?\n\nd) What is the average distance between consecutive photons? Use it to justify why the fringe pattern cannot arise from photons colliding with each other.\n\ne) If a meter told us for each photon through which slit it travelled, the fringe pattern would disappear. On this basis, explain why the fringe pattern cannot arise from each photon going through just one particular slit that could be identified.\n\nGive the result of part c) in the answer box in seconds.",
       "kind": [
         "model",
         "reasoning"

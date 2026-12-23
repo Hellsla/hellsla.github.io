@@ -543,15 +543,15 @@ $$
 $$. Energy is released because helium-4 is much higher in the graph than deuterium: this is the source of the energy of fusion.
 
 ## fy8-10-L3-03
-**Given:** mass of the water $m = 1.00\,\text{kg}$, initial temperature $80.0\,{}^\circ\text{C}$, final temperature $20.0\,{}^\circ\text{C}$, specific heat capacity $c_\text{v} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, speed of light $c = 2.998 \cdot 10^{8}\,\text{m/s}$
+**Given:** mass of the water $m = 1.00\,\text{kg}$, initial temperature $80.0\,{}^\circ\text{C}$, final temperature $20.0\,{}^\circ\text{C}$, specific heat capacity $c_\text{w} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}}$, speed of light $c = 2.998 \cdot 10^{8}\,\text{m/s}$
 
 **Asked:** the decrease $\Delta m$ of the mass of the water, in the unit $10^{-12}\,\text{kg}$
 
-**Principle:** As it cools, the water gives off heat $Q = c_\text{v} m \Delta T$, and its internal energy decreases by the same amount, because the state of matter does not change. The equivalence of mass and energy applies to every change of energy, so the mass decreases by $\tfrac{Q}{c^2}$.
+**Principle:** As it cools, the water gives off heat $Q = c_\text{w} m \Delta T$, and its internal energy decreases by the same amount, because the state of matter does not change. The equivalence of mass and energy applies to every change of energy, so the mass decreases by $\tfrac{Q}{c^2}$.
 
-**Formula:** $Q = c_\text{v} m \Delta T$ and $Q = \Delta m\,c^2$, so $\Delta m = \dfrac{c_\text{v} m \Delta T}{c^2}$
+**Formula:** $Q = c_\text{w} m \Delta T$ and $Q = \Delta m\,c^2$, so $\Delta m = \dfrac{c_\text{w} m \Delta T}{c^2}$
 
-**Unit conversions:** $c_\text{v} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}}$; the change of temperature is the same in degrees Celsius and in kelvins: $\Delta T = 80.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 60.0\,\text{K}$.
+**Unit conversions:** $c_\text{w} = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}}$; the change of temperature is the same in degrees Celsius and in kelvins: $\Delta T = 80.0\,{}^\circ\text{C} - 20.0\,{}^\circ\text{C} = 60.0\,\text{K}$.
 
 **Substitution:** $\Delta m = \dfrac{4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 1.00\,\text{kg} \cdot 60.0\,\text{K}}{(2.998 \cdot 10^{8}\,\text{m/s})^2} = \dfrac{2.514 \cdot 10^{5}\,\text{J}}{8.988 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2}} = 2.797 \cdot 10^{-12}\,\text{kg}$
 

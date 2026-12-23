@@ -250,7 +250,7 @@ If the states are ordered by the absolute value of the energy, the order is turn
 ## fy8-5-L2-05
 **Given:** measurements $N = 400$; class width $0.05\,\text{nm}$; counts $k$ of the classes: $118$, $171$, $79$, $23$, $7$ and $2$; radius of the $90\,\%$ boundary $0.14\,\text{nm}$
 **Find:** a) the most common class, b) the share $P$ of the measurements that land at a distance of less than $0.10\,\text{nm}$, as a percentage, c) whether the data fits the $90\,\%$ boundary
-**Principle:** The probability is estimated as the share of the measurements that land in the region out of all the measurements, $P \approx \tfrac{k}{N}$. The first two classes belong to less than $0.10\,\text{nm}$. The $90\,\%$ boundary is the distance inside which $90\,\%$ of the measurements land.
+**Principle:** The probability is estimated as the share of the measurements that land in the region out of all the measurements, $P \approx \tfrac{k}{N}$. The first two classes cover the distances below $0.10\,\text{nm}$. The $90\,\%$ boundary is the distance inside which $90\,\%$ of the measurements land.
 **Reading the graph:** The counts of the classes are read from the table: in the classes $0.00$–$0.05\,\text{nm}$ and $0.05$–$0.10\,\text{nm}$ there are $118$ and $171$ measurements. The class $0.05$–$0.10\,\text{nm}$ is the most common, because it has the greatest count, $171$.
 **Formula:** $P = \dfrac{k}{N}$, where $k$ is the sum of the measurements that land in the region
 **Conversions:** The share is converted to a percentage by multiplying by one hundred: $1 = 100\,\%$.

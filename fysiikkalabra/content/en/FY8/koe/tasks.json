@@ -364,7 +364,7 @@
        "points": 1
       },
       {
-       "text": "I drew a smooth, downward-convex curve starting at about $800$ (or a line on a $\\ln N$ graph).",
+       "text": "I drew a smooth, curve that is concave up starting at about $800$ (or a line on a $\\ln N$ graph).",
        "tag": "graph",
        "points": 1
       }
@@ -487,7 +487,7 @@
    "rasti": true,
    "title": "Deuterium-tritium fusion",
    "source": "example",
-   "source_note": "The atomic masses are table values (AME2020, rounded), and the heat of combustion of carbon is an approximation.",
+   "source_note": "The atomic masses are table values (AME2020, rounded), and the heat of combustion of coal is an approximation.",
    "text": "It is planned that the fuel of a future fusion power plant will be the isotopes of hydrogen, deuterium and tritium. The reaction is $\\,{}^{2}_{1}\\text{D} + {}^{3}_{1}\\text{T} \\to {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$. Atomic masses: $m({}^{1}\\text{H}) = 1.007825\\,\\text{u}$, $m({}^{2}\\text{D}) = 2.014102\\,\\text{u}$, $m({}^{3}\\text{T}) = 3.016049\\,\\text{u}$, $m({}^{4}\\text{He}) = 4.002603\\,\\text{u}$ and the mass of the neutron $m_\\text{n} = 1.008665\\,\\text{u}$. The heat of combustion of coal is approximately $30\\,\\text{MJ/kg}$.",
    "parts": [
     {
@@ -522,7 +522,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$E_\\text{B} \\approx 28.3\\,\\text{MeV}$ and $7.07\\,\\text{MeV}$ per nucleon; both the atomic mass unit and $931.5\\,\\text{MeV}$ and kilograms and $c^2$ are accepted."
+       "detail": "$E_\\text{B} \\approx 28.3\\,\\text{MeV}$ and $7.07\\,\\text{MeV}$ per nucleon; using either atomic mass units with $931.5\\,\\text{MeV}$ or kilograms with $c^2$ is accepted."
       }
      ]
     },

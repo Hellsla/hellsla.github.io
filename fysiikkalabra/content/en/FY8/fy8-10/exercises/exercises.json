@@ -100,7 +100,7 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "These nuclei have the greatest binding energy $E_\\text{B}$ of the whole nucleus of all nuclei, even greater than the uranium nucleus, because they are tightly bound.",
+          "text": "These nuclei have the greatest total binding energy $E_\\text{B}$ of all nuclei, even greater than the uranium nucleus, because they are tightly bound.",
           "feedback": "The binding energy of the whole nucleus grows with the number of nucleons, so for uranium-238 it is about $1800\\,\\text{MeV}$ and for iron-56 only about $490\\,\\text{MeV}$. The peak concerns the binding energy per nucleon."
         },
         {

@@ -112,17 +112,17 @@ $$
 $$.
 
 ## fy8-12-L2-01
-**Given:** pulse count near the source $N = 1260$, pulse count of the background radiation $N_\text{t} = 72$, both in the time $t = 3.00\,\text{min}$
+**Given:** pulse count near the source $N = 1260$, pulse count of the background radiation $N_\text{b} = 72$, both in the time $t = 3.00\,\text{min}$
 
 **Asked:** the pulse rate $R$ caused by the radiation of the source in the unit $\tfrac{1}{\text{s}}$
 
 **Principle:** A GM counter counts all ionising events, so the reading measured near the source also includes background radiation. The contribution of the source, the net pulse count, is obtained by subtracting the pulses of the background, and the pulse rate is the pulse count divided by the measuring time.
 
-**Formula:** $N_\text{net} = N - N_\text{t}$, from which:
+**Formula:** $N_\text{net} = N - N_\text{b}$, from which:
 
 $$\begin{aligned}
 R &= \dfrac{N_\text{net}}{t} \\
-&= \dfrac{N - N_\text{t}}{t}
+&= \dfrac{N - N_\text{b}}{t}
 \end{aligned}$$
 
 **Conversions:** $t = 3.00\,\text{min} = 3.00 \cdot 60\,\text{s} = 180\,\text{s}$
@@ -134,7 +134,7 @@ R &= \dfrac{N_\text{net}}{t} \\
 **Reasonableness:** The total pulse rate is ${1260 : 180}\,\text{s} = 7.0\,\tfrac{1}{\text{s}}$ and the background ${72 : 180}\,\text{s} = 0.40\,\tfrac{1}{\text{s}}$; the difference is $6.6\,\tfrac{1}{\text{s}}$. The share of the background is small but not insignificant.
 
 ## fy8-12-L2-02
-**Given:** thickness of lead $d_\text{Pb} = 10\,\text{mm}$ and half-value thickness $d_{1/2,\text{Pb}} = 5.5\,\text{mm}$, thickness of concrete $d_\text{b} = 20\,\text{cm}$ and half-value thickness $d_{1/2,\text{b}} = 3.9\,\text{cm}$, narrow beam
+**Given:** thickness of lead $d_\text{Pb} = 10\,\text{mm}$ and half-value thickness $d_{1/2,\text{Pb}} = 5.5\,\text{mm}$, thickness of concrete $d_\text{c} = 20\,\text{cm}$ and half-value thickness $d_{1/2,\text{c}} = 3.9\,\text{cm}$, narrow beam
 
 **Asked:** the fraction of radiation passing through both barriers, $\tfrac{I_2}{I_0}$, as a percentage
 
@@ -143,11 +143,11 @@ R &= \dfrac{N_\text{net}}{t} \\
 **Formula:** $I_1 = I_0 \left(\tfrac{1}{2}\right)^{d_\text{Pb}/d_{1/2,\text{Pb}}}$, from which:
 
 $$\begin{aligned}
-&I_2 = I_1 \left(\tfrac{1}{2}\right)^{d_\text{b}/d_{1/2,\text{b}}} \\
-&\dfrac{I_2}{I_0} = \left(\tfrac{1}{2}\right)^{\frac{d_\text{Pb}}{d_{1/2,\text{Pb}}} + \frac{d_\text{b}}{d_{1/2,\text{b}}}}
+&I_2 = I_1 \left(\tfrac{1}{2}\right)^{d_\text{c}/d_{1/2,\text{c}}} \\
+&\dfrac{I_2}{I_0} = \left(\tfrac{1}{2}\right)^{\frac{d_\text{Pb}}{d_{1/2,\text{Pb}}} + \frac{d_\text{c}}{d_{1/2,\text{c}}}}
 \end{aligned}$$
 
-**Conversions:** $d_\text{b} = 20\,\text{cm} = 200\,\text{mm}$ and $d_{1/2,\text{b}} = 3.9\,\text{cm} = 39\,\text{mm}$; the ratio of each barrier is calculated in the same units. Finally $1 = 100\,\%$.
+**Conversions:** $d_\text{c} = 20\,\text{cm} = 200\,\text{mm}$ and $d_{1/2,\text{c}} = 3.9\,\text{cm} = 39\,\text{mm}$; the ratio of each barrier is calculated in the same units. Finally $1 = 100\,\%$.
 
 **Substitution:** $\dfrac{I_2}{I_0} = \left(\tfrac{1}{2}\right)^{10\,\text{mm} / 5.5\,\text{mm} + 200\,\text{mm} / 39\,\text{mm}} = \left(\tfrac{1}{2}\right)^{1.8182 + 5.1282} = \left(\tfrac{1}{2}\right)^{6.9464} = 0.0081083 = 0.81083\,\%$
 
@@ -156,18 +156,18 @@ $$\begin{aligned}
 **Reasonableness:** The barriers contain almost seven half-value thicknesses in total, and $\left(\tfrac{1}{2}\right)^{7} = \tfrac{1}{128} \approx 0.78\,\%$. The result is slightly greater, because there are a little under seven half-value thicknesses.
 
 ## fy8-12-L2-03
-**Given:** pulse count without a barrier $N_0 = 480$, behind lead $N = 105$, background radiation $N_\text{t} = 5$, all in periods of $10\,\text{s}$; thickness of lead $d = 12\,\text{mm}$
+**Given:** pulse count without a barrier $N_0 = 480$, behind lead $N = 105$, background radiation $N_\text{b} = 5$, all in periods of $10\,\text{s}$; thickness of lead $d = 12\,\text{mm}$
 
 **Asked:** the half-value thickness $d_{1/2}$ of lead in millimetres
 
-**Principle:** Lead attenuates only the radiation of the source, not the background, so the net pulse counts $N_0 - N_\text{t}$ and $N - N_\text{t}$ are substituted into the attenuation law. They are proportional to the intensities. The half-value thickness is in the exponent, so it is solved with a logarithm.
+**Principle:** Lead attenuates only the radiation of the source, not the background, so the net pulse counts $N_0 - N_\text{b}$ and $N - N_\text{b}$ are substituted into the attenuation law. They are proportional to the intensities. The half-value thickness is in the exponent, so it is solved with a logarithm.
 
-**Formula:** $N - N_\text{t} = (N_0 - N_\text{t}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
+**Formula:** $N - N_\text{b} = (N_0 - N_\text{b}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
 
 $$\begin{aligned}
-&\dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = 2^{d/d_{1/2}} \\
-&\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = \dfrac{d}{d_{1/2}} \ln 2 \\
-&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}}}
+&\dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = 2^{d/d_{1/2}} \\
+&\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = \dfrac{d}{d_{1/2}} \ln 2 \\
+&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}}}
 \end{aligned}$$
 
 **Conversions:** Not needed: the pulse counts are from periods of equal length, so their ratio is a pure number, and the thickness is in millimetres.
@@ -181,20 +181,20 @@ $$\begin{aligned}
 ## fy8-12-L2-04
 **Given:** thickness of lead $d_\text{Pb} = 10\,\text{mm}$, half-value thicknesses $5.5\,\text{mm}$ for lead and $39\,\text{mm}$ for concrete
 
-**Asked:** the thickness $d_\text{b}$ of the concrete wall in millimetres
+**Asked:** the thickness $d_\text{c}$ of the concrete wall in millimetres
 
 **Principle:** Two barriers attenuate equally much when they let through the same fraction. The fraction that gets through is $\left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, so the fractions are the same when both barriers contain the same number of half-value thicknesses.
 
-**Formula:** $\left(\tfrac{1}{2}\right)^{d_\text{b}/d_{1/2,\text{b}}} = \left(\tfrac{1}{2}\right)^{d_\text{Pb}/d_{1/2,\text{Pb}}}$, from which:
+**Formula:** $\left(\tfrac{1}{2}\right)^{d_\text{c}/d_{1/2,\text{c}}} = \left(\tfrac{1}{2}\right)^{d_\text{Pb}/d_{1/2,\text{Pb}}}$, from which:
 
 $$\begin{aligned}
-&\dfrac{d_\text{b}}{d_{1/2,\text{b}}} = \dfrac{d_\text{Pb}}{d_{1/2,\text{Pb}}} \\
-&d_\text{b} = \dfrac{d_\text{Pb}}{d_{1/2,\text{Pb}}} \cdot d_{1/2,\text{b}}
+&\dfrac{d_\text{c}}{d_{1/2,\text{c}}} = \dfrac{d_\text{Pb}}{d_{1/2,\text{Pb}}} \\
+&d_\text{c} = \dfrac{d_\text{Pb}}{d_{1/2,\text{Pb}}} \cdot d_{1/2,\text{c}}
 \end{aligned}$$
 
 **Conversions:** Not needed: all thicknesses are in millimetres.
 
-**Substitution:** $d_\text{b} = \dfrac{10\,\text{mm}}{5.5\,\text{mm}} \cdot 39\,\text{mm} = 1.8182 \cdot 39\,\text{mm} = 70.909\,\text{mm}$
+**Substitution:** $d_\text{c} = \dfrac{10\,\text{mm}}{5.5\,\text{mm}} \cdot 39\,\text{mm} = 1.8182 \cdot 39\,\text{mm} = 70.909\,\text{mm}$
 
 **Answer:** $71\,\text{mm}$, two significant figures like the half-value thicknesses.
 
@@ -228,24 +228,24 @@ $$\begin{aligned}
 $$ and the beta particle about $1.0 \cdot 10^{6} : 34 : 360 \approx 82$ ion pairs; the ratio is about $480$. This is why an alpha particle stops within such a short distance and damages cells in a concentrated way.
 
 ## fy8-12-L3-02
-**Given:** pulse rate without a shield $R_0 = 2400\,\text{min}^{-1}$, behind $d_1 = 11.0\,\text{mm}$ of lead $R_1 = 630\,\text{min}^{-1}$, background radiation $R_\text{t} = 30\,\text{min}^{-1}$
+**Given:** pulse rate without a shield $R_0 = 2400\,\text{min}^{-1}$, behind $d_1 = 11.0\,\text{mm}$ of lead $R_1 = 630\,\text{min}^{-1}$, background radiation $R_\text{b} = 30\,\text{min}^{-1}$
 
 **Asked:** the thickness $d$ of the lead shield at which the pulse rate caused by the source is $30\,\text{min}^{-1}$
 
 **Principle:** Lead attenuates only the radiation of the source, so the background is subtracted first: the net pulse rates are $2370$ and $600$ pulses per minute. They follow the attenuation law, so the measurements first give the half-value thickness and with it the required thickness. Both are solved with a logarithm.
 
-**Formula:** $R_1 - R_\text{t} = (R_0 - R_\text{t}) \left(\tfrac{1}{2}\right)^{d_1/d_{1/2}}$, from which:
+**Formula:** $R_1 - R_\text{b} = (R_0 - R_\text{b}) \left(\tfrac{1}{2}\right)^{d_1/d_{1/2}}$, from which:
 
 $$\begin{aligned}
-&\ln \dfrac{R_0 - R_\text{t}}{R_1 - R_\text{t}} = \dfrac{d_1}{d_{1/2}} \ln 2 \\
-&d_{1/2} = \dfrac{d_1 \ln 2}{\ln \dfrac{R_0 - R_\text{t}}{R_1 - R_\text{t}}}
+&\ln \dfrac{R_0 - R_\text{b}}{R_1 - R_\text{b}} = \dfrac{d_1}{d_{1/2}} \ln 2 \\
+&d_{1/2} = \dfrac{d_1 \ln 2}{\ln \dfrac{R_0 - R_\text{b}}{R_1 - R_\text{b}}}
 \end{aligned}$$
 
 In the same way the required net count rate $30\,\text{min}^{-1}$ gives the thickness
 
 $$\begin{aligned}
-&\left(\tfrac{1}{2}\right)^{d/d_{1/2}} = \dfrac{R_\text{t}}{R_0 - R_\text{t}} \\
-&d = \dfrac{d_{1/2} \ln \dfrac{R_0 - R_\text{t}}{R_\text{t}}}{\ln 2}
+&\left(\tfrac{1}{2}\right)^{d/d_{1/2}} = \dfrac{R_\text{b}}{R_0 - R_\text{b}} \\
+&d = \dfrac{d_{1/2} \ln \dfrac{R_0 - R_\text{b}}{R_\text{b}}}{\ln 2}
 \end{aligned}$$
 
 **Conversions:** Not needed: all pulse rates are in pulses per minute and the thicknesses in millimetres.
@@ -283,7 +283,7 @@ $$\begin{aligned}
 An aluminium plate, a lead plate and a concrete wall are thicker, so they stop beta particles as well as alpha particles. The speed or the small mass of a particle does not prevent it from losing energy by ionising, and stopping is based on ionisation and not on electric repulsion.
 
 ## fy8-12-L1-07
-**Given:** measuring time $t = 45\,\text{s}$, pulse count $N = 1215$, pulse rate of the background radiation $R_\text{t} = 90\,\text{min}^{-1}$
+**Given:** measuring time $t = 45\,\text{s}$, pulse count $N = 1215$, pulse rate of the background radiation $R_\text{b} = 90\,\text{min}^{-1}$
 
 **Asked:** the pulse rate $R$ caused by the radiation of the source in the unit $\text{min}^{-1}$
 
@@ -292,8 +292,8 @@ An aluminium plate, a lead plate and a concrete wall are thicker, so they stop b
 **Formula:** $R_\text{tot} = \dfrac{N}{t}$, from which:
 
 $$\begin{aligned}
-R &= R_\text{tot} - R_\text{t} \\
-&= \dfrac{N}{t} - R_\text{t}
+R &= R_\text{tot} - R_\text{b} \\
+&= \dfrac{N}{t} - R_\text{b}
 \end{aligned}$$
 
 **Conversions:** $t = 45\,\text{s} = \dfrac{45}{60}\,\text{min} = 0.75\,\text{min}$, so that the pulse rates are in the same unit.
@@ -356,7 +356,7 @@ Reasonableness: the iron shield has only two and a half half-value thicknesses, 
 **Reasonableness:** There are ten times as many pulses as in one period, so the relative uncertainty decreases by the factor $\sqrt{10} = 3.16$: $14.4\,\% : 3.16 = 4.5\,\%$, as calculated. So a longer measurement gives a more accurate result.
 
 ## fy8-12-L2-06
-**Given:** thicknesses of lead $d = 0$, $3$, $6$, $9$, $12$ and $15\,\text{mm}$ and pulses in $60\,\text{s}$ $1850$, $1290$, $890$, $640$, $440$ and $315$; pulse count of the background radiation $N_\text{t} = 50$
+**Given:** thicknesses of lead $d = 0$, $3$, $6$, $9$, $12$ and $15\,\text{mm}$ and pulses in $60\,\text{s}$ $1850$, $1290$, $890$, $640$, $440$ and $315$; pulse count of the background radiation $N_\text{b} = 50$
 
 **Asked:** the half-value thickness $d_{1/2}$ of lead in millimetres (the mean of part c))
 
@@ -366,12 +366,12 @@ Reasonableness: the iron shield has only two and a half half-value thicknesses, 
 
 At the value $900$ the curve passes between the thicknesses $3\,\text{mm}$ ($1240$) and $6\,\text{mm}$ ($840$): linear interpolation gives $3\,\text{mm} + \dfrac{1240 - 900}{1240 - 840} \cdot 3\,\text{mm} = 5.6\,\text{mm}$. So the half-value thickness read from the graph is about $5.6\,\text{mm}$.
 
-**Formula:** $N - N_\text{t} = (N_0 - N_\text{t}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
+**Formula:** $N - N_\text{b} = (N_0 - N_\text{b}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
 
 $$\begin{aligned}
-&\dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = 2^{d/d_{1/2}} \\
-&\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = \dfrac{d}{d_{1/2}} \ln 2 \\
-&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}}}
+&\dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = 2^{d/d_{1/2}} \\
+&\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = \dfrac{d}{d_{1/2}} \ln 2 \\
+&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}}}
 \end{aligned}$$
 
 **Conversions:** Not needed: the pulse counts are from periods of equal length and the thicknesses are in millimetres.
@@ -448,7 +448,7 @@ So the pendant does not protect against 5G, but it brings ionizing radiation clo
 **Reasonableness:** Order of magnitude: $6 \cdot 10^{-34}\,\text{J}\,\text{s} \cdot 4 \cdot 10^{9}\,\tfrac{1}{\text{s}} \approx 2 \cdot 10^{-24}\,\text{J}$, and dividing by $1.6 \cdot 10^{-19}$ gives about $1.5 \cdot 10^{-5}\,\text{eV}$, as calculated. The energy of a radio-frequency photon is millionths of an electronvolt, nowhere near the $10\,\text{eV}$ or more that ionization needs.
 
 ## fy8-12-L3-04
-**Given:** source caesium-137 ($662\,\text{keV}$), thicknesses $d = 0$, $6$, $12$, $18$, $24$ and $30\,\text{mm}$ and pulses in $60\,\text{s}$ $2640$, $1895$, $1330$, $950$, $685$ and $495$; background $N_\text{t} = 40$; half-value thicknesses of the table: lead $5.5\,\text{mm}$, iron $12\,\text{mm}$, aluminium $34\,\text{mm}$, concrete $39\,\text{mm}$, water $81\,\text{mm}$
+**Given:** source caesium-137 ($662\,\text{keV}$), thicknesses $d = 0$, $6$, $12$, $18$, $24$ and $30\,\text{mm}$ and pulses in $60\,\text{s}$ $2640$, $1895$, $1330$, $950$, $685$ and $495$; background $N_\text{b} = 40$; half-value thicknesses of the table: lead $5.5\,\text{mm}$, iron $12\,\text{mm}$, aluminium $34\,\text{mm}$, concrete $39\,\text{mm}$, water $81\,\text{mm}$
 
 **Asked:** the mean half-value thickness $d_{1/2}$ in millimetres, the material of the plates, the thickness that drops the net pulse count to one per cent, and why the thickest measurement is the most uncertain
 
@@ -460,12 +460,12 @@ The range of beta particles is short, so their pulse count would drop almost to 
 
 A steady halving is the attenuation of gamma radiation, and the curve is still clearly above zero at the thickness $30\,\text{mm}$, so it is not a matter of a range. So the radiation is gamma and not beta (part a).
 
-**Formula:** $N - N_\text{t} = (N_0 - N_\text{t}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
+**Formula:** $N - N_\text{b} = (N_0 - N_\text{b}) \left(\tfrac{1}{2}\right)^{d/d_{1/2}}$, from which:
 
 $$\begin{aligned}
-&\dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = 2^{d/d_{1/2}} \\
-&\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}} = \dfrac{d}{d_{1/2}} \ln 2 \\
-&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{t}}{N - N_\text{t}}}
+&\dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = 2^{d/d_{1/2}} \\
+&\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}} = \dfrac{d}{d_{1/2}} \ln 2 \\
+&d_{1/2} = \dfrac{d \ln 2}{\ln \dfrac{N_0 - N_\text{b}}{N - N_\text{b}}}
 \end{aligned}$$
 
 Thickness for a given fraction $p$: $\left(\tfrac{1}{2}\right)^{d/d_{1/2}} = p$, from which $d = d_{1/2} \cdot \dfrac{\ln (1 : p)}{\ln 2}$
@@ -489,7 +489,7 @@ Justification of part d): with the thickest plate there are few pulses, so the r
 
 Activity is the number of decays per second, and by assumption each decay emits one photon, so the photons per second of the source are obtained by dividing the pulse rate by the fraction that reaches the tube.
 
-**Formula:** $R = \dfrac{N_\text{s,mean} - N_\text{t,mean}}{t}$, from which:
+**Formula:** $R = \dfrac{N_\text{s,mean} - N_\text{b,mean}}{t}$, from which:
 
 $$\begin{aligned}
 T &= \left(\tfrac{1}{2}\right)^{d/d_{1/2}} \\

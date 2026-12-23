@@ -1,13 +1,13 @@
 ## fy8-s1
 
 ### a)
-**Given:** green $\lambda_\text{v} = 557.7\,\text{nm}$, red $\lambda_\text{p} = 630.0\,\text{nm}$, the energy levels of the figure, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ and $c = 2.998 \cdot 10^{8}\,\text{m/s}$
+**Given:** green $\lambda_\text{g} = 557.7\,\text{nm}$, red $\lambda_\text{r} = 630.0\,\text{nm}$, the energy levels of the figure, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ and $c = 2.998 \cdot 10^{8}\,\text{m/s}$
 **Find:** the transitions corresponding to the colours and the wavelength $\lambda_3$ of the third transition
 **Principle:** When an atom moves from an upper energy level to a lower one, it emits a photon whose energy is the difference of the levels. We calculate the photon energy of each colour and compare it with the differences of the levels. The third possible transition is from the second excited state directly to the ground state.
 **Reading the graph:** From the figure we read the ground state $0$, the first excited state $1.97\,\text{eV}$ and the second excited state $4.19\,\text{eV}$. The differences of the levels are $4.19\,\text{eV} - 1.97\,\text{eV} = 2.22\,\text{eV}$, $1.97\,\text{eV} - 0 = 1.97\,\text{eV}$ and $4.19\,\text{eV} - 0 = 4.19\,\text{eV}$.
 **Formula:** $$\begin{aligned} E &= hf \\ c &= f\lambda \\ f &= \dfrac{c}{\lambda} \\ E &= \dfrac{hc}{\lambda} \\ \lambda_3 &= \dfrac{hc}{E_3} \end{aligned}$$
-**Conversions:** $\lambda_\text{v} = 557.7 \cdot 10^{-9}\,\text{m}$ and $\lambda_\text{p} = 630.0 \cdot 10^{-9}\,\text{m}$. The electronvolts are converted by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$: $E_3 = 4.19 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 6.712 \cdot 10^{-19}\,\text{J}$.
-**Substitution:** Green: $$\begin{aligned} E_\text{v} &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{557.7 \cdot 10^{-9}\,\text{m}} \\ &= 3.562 \cdot 10^{-19}\,\text{J} \\ &= \dfrac{3.562 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} \\ &= 2.22\,\text{eV} \end{aligned}$$, so green light is produced in the transition from the second excited state to the lower one. Red: in the same way $E_\text{p} = 3.153 \cdot 10^{-19}\,\text{J} = 1.97\,\text{eV}$, so red light is produced in the transition from the first excited state to the ground state. Third transition: $$\begin{aligned} \lambda_3 &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{6.712 \cdot 10^{-19}\,\text{J}} \\ &= 2.959 \cdot 10^{-7}\,\text{m} \end{aligned}$$
+**Conversions:** $\lambda_\text{g} = 557.7 \cdot 10^{-9}\,\text{m}$ and $\lambda_\text{r} = 630.0 \cdot 10^{-9}\,\text{m}$. The electronvolts are converted by substituting $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$: $E_3 = 4.19 \cdot 1.602 \cdot 10^{-19}\,\text{J} = 6.712 \cdot 10^{-19}\,\text{J}$.
+**Substitution:** Green: $$\begin{aligned} E_\text{g} &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{557.7 \cdot 10^{-9}\,\text{m}} \\ &= 3.562 \cdot 10^{-19}\,\text{J} \\ &= \dfrac{3.562 \cdot 10^{-19}}{1.602 \cdot 10^{-19}}\,\text{eV} \\ &= 2.22\,\text{eV} \end{aligned}$$, so green light is produced in the transition from the second excited state to the lower one. Red: in the same way $E_\text{r} = 3.153 \cdot 10^{-19}\,\text{J} = 1.97\,\text{eV}$, so red light is produced in the transition from the first excited state to the ground state. Third transition: $$\begin{aligned} \lambda_3 &= 6.626 \cdot 10^{-34}\,\text{J}\,\text{s} \\ &\cdot \dfrac{2.998 \cdot 10^{8}\,\text{m/s}}{6.712 \cdot 10^{-19}\,\text{J}} \\ &= 2.959 \cdot 10^{-7}\,\text{m} \end{aligned}$$
 **Answer:** Green light is produced in the transition from the second excited state to the lower one and red light from the first excited state to the ground state.
 
 The wavelength of the third transition is $\lambda_3 \approx 296\,\text{nm}$, three significant figures like the energy levels. It is ultraviolet radiation, which the eye cannot see.
@@ -155,7 +155,7 @@ The result is of the same order of magnitude as the dose limit of the population
 
 ### a)
 **Find:** a graph whose points should lie on a straight line through the origin according to the assumption, and the conclusion from it
-**Graph:** The count rate of the background is $R_\text{t} = \dfrac{112}{5.0\,\text{min}} = 22.4\,\tfrac{1}{\text{min}}$. It is subtracted from every reading, which gives the net count rate $R$ of the source.
+**Graph:** The count rate of the background is $R_\text{b} = \dfrac{112}{5.0\,\text{min}} = 22.4\,\tfrac{1}{\text{min}}$. It is subtracted from every reading, which gives the net count rate $R$ of the source.
 
 If the source is a point source and the radiation spreads evenly in all directions, at the distance $r$ the photons are spread over the surface of a sphere whose area is $4\pi r^2$.
 
@@ -371,10 +371,10 @@ Far from the source it is worth counting pulses for longer: a counting time four
 For the near points the source and the tube should be fixed on a stand where the distance is set accurately.
 
 ### d)
-**Given:** $K = 3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}$ and $d = 1.3\,\text{cm}$ of part b, background $R_\text{t} = 22.4\,\tfrac{1}{\text{min}}$, dose rate $3.0\,\mu\text{Sv/h}$ at $10\,\text{cm}$
+**Given:** $K = 3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}$ and $d = 1.3\,\text{cm}$ of part b, background $R_\text{b} = 22.4\,\tfrac{1}{\text{min}}$, dose rate $3.0\,\mu\text{Sv/h}$ at $10\,\text{cm}$
 **Find:** the distance $r$ at which the net count rate equals that of the background, and an evaluation of the reasoning
 **Principle:** According to the model of part b the net count rate decreases like $\tfrac{1}{(r + d)^2}$. We set it equal to the count rate of the background. The dose rate of a point source decreases in the same way with the square of the distance, so it can be estimated for the same distance.
-**Formula:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{t} \\ \dfrac{K}{(r + d)^2} &= R_\text{t} \\ r &= \sqrt{\dfrac{K}{R_\text{t}}} - d \end{aligned}$$, and the dose rate $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
+**Formula:** $$\begin{aligned} R &= \dfrac{K}{(r + d)^2} \\ R &= R_\text{b} \\ \dfrac{K}{(r + d)^2} &= R_\text{b} \\ r &= \sqrt{\dfrac{K}{R_\text{b}}} - d \end{aligned}$$, and the dose rate $H = H_{10} \left(\dfrac{10\,\text{cm}}{r}\right)^2$
 **Conversions:** Not needed.
 **Substitution:** $r = \sqrt{\dfrac{3.15 \cdot 10^{4}\,\tfrac{\text{cm}^2}{\text{min}}}{22.4\,\tfrac{1}{\text{min}}}} - 1.3\,\text{cm} = 37.5\,\text{cm} - 1.3\,\text{cm} = 36.2\,\text{cm}$ and $H = 3.0\,\mu\text{Sv/h} \cdot \left(\dfrac{10\,\text{cm}}{36.2\,\text{cm}}\right)^2 = 0.23\,\mu\text{Sv/h}$
 **Answer:** The net count rate equals that of the background at a distance of about $r \approx 36\,\text{cm}$, and the dose rate there is about $0.2\,\mu\text{Sv/h}$.
@@ -476,7 +476,7 @@ The method gives the right order of magnitude, a few minutes, but not the exact 
 **Conversions:** Not needed, because all the times are in years.
 **Substitution:** $\dfrac{t}{T_{235}} = \dfrac{2.0 \cdot 10^{9}\,\text{a}}{7.04 \cdot 10^{8}\,\text{a}} = 2.841$ and $\dfrac{t}{T_{238}} = \dfrac{2.0 \cdot 10^{9}\,\text{a}}{4.47 \cdot 10^{9}\,\text{a}} = 0.447$. $N_{0,235} = 0.720 \cdot 2^{2.841} = 0.720 \cdot 7.17 = 5.16$ and $N_{0,238} = 99.274 \cdot 2^{0.447} = 99.274 \cdot 1.364 = 135.4$. The proportion is $\dfrac{5.16}{5.16 + 135.4} = 0.0367$.
 **Answer:** About $3.7\,\%$ of the uranium was uranium-235 $2.0$ billion years ago. The proportion was the same as in the enriched fuel of present-day light-water reactors, so ordinary water was enough as a moderator and a chain reaction was possible. Now natural uranium contains only $0.72\,\%$ uranium-235, and a chain reaction with light water cannot be sustained.
-**Reasonableness:** Almost three half-lives of uranium-235 have passed, so there was about seven times as much of it as now, and of uranium-238 only about a third more than now. An increase of the proportion to about five times is therefore reasonable. Two significant figures, like the age $2.0 \cdot 10^{9}\,\text{a}$.
+**Reasonableness:** Almost three half-lives of uranium-235 have passed, so there was about seven times as much of it as now, and of uranium-238 only about a third more than now, because less than half of its half-life has passed. An increase of the proportion to about five times is therefore reasonable. Two significant figures, like the age $2.0 \cdot 10^{9}\,\text{a}$.
 
 ### b)
 **Find:** what the small proportion of uranium-235 tells us and how groundwater started and stopped the reactor

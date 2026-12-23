@@ -111,7 +111,7 @@ $$. $\lambda = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{1.8796 \cdot 10
 **Answer:** $1.06\,\text{pm}$, three significant figures; more precisely $1.057\,\text{pm}$, four figures like the energy difference $1173.3\,\text{keV}$.
 **Reasonableness:** The measured gamma photon is $1173.2\,\text{keV}$, one of the two peaks of the gamma spectrum of cobalt-60; the difference of $0.1\,\text{keV}$ from the level difference $1173.3\,\text{keV}$ comes almost entirely from rounding of the levels (the exact level difference is $1173.24\,\text{keV}$), and the recoil of the nucleus takes only about $0.01\,\text{keV}$.
 
-The difference does not change the wavelength at three-figure precision. Its energy is a little smaller than the $1332.5\,\text{keV}$ of the other photon, so the wavelength is a little longer than its $0.931\,\text{pm}$, as it should be.
+The difference does not change the wavelength at three-figure precision. The energy of this photon is a little smaller than the $1332.5\,\text{keV}$ of the other photon, so the wavelength is a little longer than its $0.931\,\text{pm}$, as it should be.
 
 ## fy8-8-L2-02
 **Given:** the parent nucleus ${}^{214}_{83}\text{Bi}$; first beta minus decay, then alpha decay
@@ -125,7 +125,7 @@ The difference does not change the wavelength at three-figure precision. Its ene
 
 ## fy8-8-L2-03
 **Given:** the energy of the gamma photon $E_\gamma = 661.7\,\text{keV}$, the wavelength of green light $\lambda = 550\,\text{nm}$, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$, $c = 2.998 \cdot 10^{8}\,\text{m/s}$, $1\,\text{keV} = 1000\,\text{eV}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
-**Find:** the ratio of the energies, how many times $E_\gamma$ is the energy $E_\text{g}$ of a green photon
+**Find:** the ratio of the energies, how many times the energy $E_\text{g}$ of a green photon $E_\gamma$ is
 **Principle:** The energy of each photon depends only on its wavelength or frequency. The energy of the green photon is calculated from the wavelength, and the comparison is made with one division in the same unit.
 **Formula:** Photon energy $E_\text{g} = hf$ and the wave relation $c = f\lambda$, so: $$
 \begin{aligned}

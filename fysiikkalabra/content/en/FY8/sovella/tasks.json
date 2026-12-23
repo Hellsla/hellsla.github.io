@@ -457,7 +457,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\dfrac{K}{(r + d)^2} = R_\\text{t}$, so $r = \\sqrt{\\dfrac{K}{R_\\text{t}}} - d$, and $K = \\dfrac{1}{k^2}$ from the slope $k$ of the line of part b."
+              "detail": "$\\dfrac{K}{(r + d)^2} = R_\\text{b}$, so $r = \\sqrt{\\dfrac{K}{R_\\text{b}}} - d$, and $K = \\dfrac{1}{k^2}$ from the slope $k$ of the line of part b."
             },
             {
               "key": "units_precision",
