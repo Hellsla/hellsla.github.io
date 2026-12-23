@@ -554,3 +554,11 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/exercises/exercises.json	aac0eb38f5f09a94	bcfd56d5934b2977	Koottu hyväksyntä B 2026-12-23 768, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/exercises/solutions.md	27a58ac847b9d01c	6bdfb1e81002b0ff	Koottu hyväksyntä B 2026-12-23 768, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy8-12	content/fi-easy/FY8/fy8-12/exercises/solutions.md	2148b9089aef910d	baa517bac9ac1ef2	Koottu hyväksyntä B 2026-12-23 768, docs/hyvaksynnat.md
+2026-12-23	fi	fy8-6	content/fi/FY8/fy8-6/exercises/exercises.json	8aba3318be317d42	a5eb447ee095737d	hyvaksynnat.md mainissa: B 593, 615, 708, 724, 768 (#1819, #1928; yövaltuus B 635)
+2026-12-23	fi	fy8-6	content/fi/FY8/fy8-6/exercises/solutions.md	1451601ab05eb225	2cd708de8b043ab9	hyvaksynnat.md mainissa: B 593, 615, 708, 724, 768 (#1819, #1928; yövaltuus B 635)
+2026-12-23	en	fy8-6	content/en/FY8/fy8-6/exercises/exercises.json	7988dec1973bdbe7	2fd90f51ced0553e	hyvaksynnat.md mainissa: B 593, 615, 708, 724, 768 (#1819, #1928; yövaltuus B 635)
+2026-12-23	en	fy8-6	content/en/FY8/fy8-6/exercises/solutions.md	e0d634075ca320cb	b8a3ed13f5cba359	hyvaksynnat.md mainissa: B 593, 615, 708, 724, 768 (#1819, #1928; yövaltuus B 635)
+2026-12-23	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/exercises/exercises.json	aac0eb38f5f09a94	1e8d9e4b6a6c5c28	hyvaksynnat.md mainissa: B 593, 615, 708, 724, 768 (#1819, #1928; yövaltuus B 635)
+2026-12-23	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/exercises/solutions.md	00240693cd646c71	6bdfb1e81002b0ff	hyvaksynnat.md mainissa: B 593, 615, 708, 724, 768 (#1819, #1928; yövaltuus B 635)
+2026-12-23	fi	fy8-12	content/fi/FY8/fy8-12/exercises/solutions.md	48923fd5530ca022	97875d74f968e68e	hyvaksynnat.md mainissa: B 593, 615, 708, 724, 768 (#1819, #1928; yövaltuus B 635)
+2026-12-23	fi-easy	fy8-12	content/fi-easy/FY8/fy8-12/exercises/solutions.md	e73f9a071c9867cd	baa517bac9ac1ef2	hyvaksynnat.md mainissa: B 593, 615, 708, 724, 768 (#1819, #1928; yövaltuus B 635)
