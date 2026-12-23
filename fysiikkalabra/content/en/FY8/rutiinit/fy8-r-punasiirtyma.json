@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Redshift and distance",
+ "variantit": {
+  "etaisyys": {
+   "tilanne": {
+    "spektri": "Astronomers measure the spectrum of a galaxy, and its redshift is $z={{z}}$. The figure shows the recession speed $v$ of nine galaxies against their distance $d$, with a line fitted to the points. The speed of light is $c=2.998\\cdot10^{5}\\,\\text{km/s}$. Treat the values read from the figure as exact.",
+    "kartoitus": "A sky survey finds a galaxy whose redshift is $z={{z}}$. The figure shows the recession speed $v$ of nine galaxies against their distance $d$, with a line fitted to the points. The speed of light is $c=2.998\\cdot10^{5}\\,\\text{km/s}$. Treat the values read from the figure as exact.",
+    "vety": "The hydrogen spectral lines of a galaxy are shifted towards longer wavelengths, and the redshift is $z={{z}}$. The figure shows the recession speed $v$ of nine galaxies against their distance $d$, with a line fitted to the points. The speed of light is $c=2.998\\cdot10^{5}\\,\\text{km/s}$. Treat the values read from the figure as exact."
+   },
+   "kysymys": "Based on the data in the figure, how far away is the galaxy?",
+   "kuva_alt": "Graph: the recession speed v (km/s) of nine galaxies against their distance d (Mpc). The points lie close to a line through the origin, which passes through the point d = 250 Mpc, v = 18,000 km/s.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $z={{z}}$, $c=2.998\\cdot10^{5}\\,\\text{km/s}$ and the graph. Asked: the distance $d$ in $\\text{Mpc}$.",
+    "**Principle.** By the Hubble–Lemaître law, the recession speed of a galaxy is directly proportional to its distance. For a small redshift the speed is $v=cz$. **Reading the graph:** the line goes through the origin and the point where $d=250\\,\\text{Mpc}$ and $v=18\\,000\\,\\text{km/s}$, so its slope is $H_0=72.0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$.",
+    "**Formula.** $\\begin{aligned}v&=cz\\\\[4pt]v&=H_0\\,d\\\\[4pt]d&=\\dfrac{cz}{H_0}\\end{aligned}$",
+    "**Conversions.** None are needed: the speed is in kilometres per second and $H_0$ in $\\tfrac{\\text{km/s}}{\\text{Mpc}}$, so the distance comes out in megaparsecs.",
+    "**Substitution.** $\\begin{aligned}d&=\\dfrac{2.998\\cdot10^{5}\\,\\text{km/s}\\cdot{{z}} }{72.0\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}}\\end{aligned}$",
+    "**Answer.** $d\\approx{{a}}\\,\\text{Mpc}$. The redshift has three significant figures and the values read from the figure are exact, so the answer has three significant figures.",
+    "**Reasonableness.** The redshift is below $0.1$, so $v=cz$ holds approximately. The distance is within the range of the figure, below $300\\,\\text{Mpc}$."
+   ]
+  }
+ },
+ "virheet": {
+  "et-ei-jaettu": "You calculated only the recession speed $cz$. The distance follows when the speed is divided by the Hubble constant: $d=v/H_0$.",
+  "et-valonnopeus": "You used the speed of light as the speed. The recession speed of the galaxy is $v=cz$."
+ }
+}

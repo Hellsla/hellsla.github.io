@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Normaalikiihtyvyys",
+ "variantit": {
+  "an-ms": {
+   "tilanne": {
+    "karuselli": "Lapsi istuu karusellissa. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{m}$.",
+    "auto": "Auto ajaa kaarteessa. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{m}$.",
+    "luistelija": "Luistelija luistelee kaarteessa. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Laske normaalikiihtyvyys.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{m}$. Kysytty: normaalikiihtyvyys $a_\\text{n}$.",
+    "**Periaate.** Ympyräradalla nopeuden suunta muuttuu koko ajan. Siksi kappaleella on normaalikiihtyvyys. Se osoittaa radan keskipisteeseen.",
+    "**Kaava.** $a_\\text{n}=\\dfrac{v^2}{r}$",
+    "**Muunnokset.** Ei tarvita: nopeus on yksikössä $\\text{m/s}$ ja säde metreinä.",
+    "**Laskeminen.** $a_\\text{n}=\\dfrac{({{v}}\\,\\text{m/s})^2}{{{r}}\\,\\text{m}}$",
+    "**Vastaus.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $\\sqrt{ {{a}}\\,\\text{m/s}^{2}\\cdot{{r}}\\,\\text{m}}\\approx{{v}}\\,\\text{m/s}$."
+   ]
+  },
+  "an-kmh": {
+   "tilanne": {
+    "auto": "Auto ajaa kaarteessa. Nopeus on ${{v}}\\,\\text{km/h}$ ja radan säde ${{r}}\\,\\text{m}$.",
+    "pyora": "Pyöräilijä ajaa liikenneympyrässä. Nopeus on ${{v}}\\,\\text{km/h}$ ja radan säde ${{r}}\\,\\text{m}$.",
+    "juna": "Juna ajaa radan kaarteessa. Nopeus on ${{v}}\\,\\text{km/h}$ ja radan säde ${{r}}\\,\\text{m}$."
+   },
+   "kysymys": "Laske normaalikiihtyvyys.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{km/h}$, $r={{r}}\\,\\text{m}$. Kysytty: normaalikiihtyvyys $a_\\text{n}$.",
+    "**Periaate.** Ympyräradalla nopeuden suunta muuttuu koko ajan. Siksi kappaleella on normaalikiihtyvyys. Se osoittaa radan keskipisteeseen.",
+    "**Kaava.** $a_\\text{n}=\\dfrac{v^2}{r}$",
+    "**Muunnokset.** Muunna nopeus yksikköön $\\text{m/s}$: $v=\\dfrac{ {{v}} }{3{,}6}\\,\\text{m/s}$.",
+    "**Laskeminen.** $a_\\text{n}=\\dfrac{(\\frac{ {{v}} }{3{,}6}\\,\\text{m/s})^2}{{{r}}\\,\\text{m}}$",
+    "**Vastaus.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $3{,}6\\cdot\\sqrt{a_\\text{n}r}\\approx{{v}}\\,\\text{km/h}$, kun tulo $a_\\text{n}r$ on yksikössä $\\text{m}^2/\\text{s}^2$."
+   ]
+  },
+  "an-cm": {
+   "tilanne": {
+    "juna": "Leikkijunan veturi ajaa kaarteessa. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{cm}$.",
+    "kiekko": "Pyörivän kiekon reunalla on merkki. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{cm}$.",
+    "pallo": "Palloa pyöritetään narun päässä. Nopeus on ${{v}}\\,\\text{m/s}$ ja radan säde ${{r}}\\,\\text{cm}$."
+   },
+   "kysymys": "Laske normaalikiihtyvyys.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $v={{v}}\\,\\text{m/s}$, $r={{r}}\\,\\text{cm}$. Kysytty: normaalikiihtyvyys $a_\\text{n}$.",
+    "**Periaate.** Ympyräradalla nopeuden suunta muuttuu koko ajan. Siksi kappaleella on normaalikiihtyvyys. Se osoittaa radan keskipisteeseen.",
+    "**Kaava.** $a_\\text{n}=\\dfrac{v^2}{r}$",
+    "**Muunnokset.** Muunna säde metreiksi: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $a_\\text{n}=\\dfrac{({{v}}\\,\\text{m/s})^2}{ {{r}}\\cdot0{,}01\\,\\text{m} }$",
+    "**Vastaus.** $a_\\text{n}={{a}}\\,\\text{m/s}^{2}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: säde on $ {{r}}\\cdot0{,}01\\,\\text{m}$. Tulo $a_\\text{n}r$ on lähes $v^2=({{v}}\\,\\text{m/s})^2$."
+   ]
+  }
+ },
+ "virheet": {
+  "an-ms-ei-neliota": "Korota nopeus toiseen. Kaavassa $a_\\text{n}=\\dfrac{v^2}{r}$ nopeus on toisessa potenssissa.",
+  "an-ms-tulo": "Säde on jakajassa. Kun säde on suurempi, kiihtyvyys on pienempi samalla nopeudella.",
+  "an-kmh-ei-ms": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se yksikköön $\\text{m/s}$: jaa luvulla $3{,}6$.",
+  "an-kmh-ei-neliota": "Korota nopeus toiseen. Kaavassa $a_\\text{n}=\\dfrac{v^2}{r}$ nopeus on toisessa potenssissa.",
+  "an-cm-ei-m": "Säde on vielä senttimetreinä. Muunna se: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+  "an-cm-ei-neliota": "Korota nopeus toiseen. Kaavassa $a_\\text{n}=\\dfrac{v^2}{r}$ nopeus on toisessa potenssissa."
+ }
+}

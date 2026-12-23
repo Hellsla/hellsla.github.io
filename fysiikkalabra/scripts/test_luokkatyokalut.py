@@ -34,7 +34,7 @@ PR 1b (B 400, teacher 2026-12-13): the tools do not carry the Ahjo name (Ahjo is
     (tyokalut/kehaajastin.html and the root copy kehaajastin.html) or the classroom screen (B 400, teacher 2026-12-13: Ahjo is only the makerspace)
   - the ring timer loads no font from the network and draws with the local Lato
 Exit status 1 on any failure."""
-import os, pathlib, sys
+import os, pathlib, re, sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 from courses import ROOT
 from _browser import launch
@@ -408,6 +408,76 @@ with sync_playwright() as pw:
     check(pg.evaluate("document.fonts.check('900 20px Lato')"), "ring timer: Lato 900 is loaded")
     ctx.close()
     check([t[0] for t in seen["fi"]] == [t[0] for t in seen["en"]], "fi and en list the same tools in the same order")
+
+    # ---------- regressions of the 2026-12-23 review (B 754) ----------
+    held = "() => { const e = new Event('beforeunload', {cancelable: true}); dispatchEvent(e); return e.defaultPrevented; }"
+    # K2: the time left in the phase can be seen
+    for w, h, least in ((1920, 1080, 150), (1280, 720, 100), (390, 844, 50)):
+        ctx, pg, log = newpage(TOOLS_PAGES["rytmitys"]["fi"].as_uri(), "fi", viewport={"width": w, "height": h})
+        pg.locator('[data-a="begin"]').click()
+        size = pg.locator('[data-r="time"]').evaluate("e => ({font: parseFloat(getComputedStyle(e).fontSize), w: e.getBoundingClientRect().width, h: e.getBoundingClientRect().height})")
+        check(size["font"] >= least and size["h"] >= least * 0.9 and size["w"] > size["font"], f"pacing {w}px: the time left is visible and large {size}")
+        ctx.close()
+    ctx, pg, log = newpage(TOOLS_PAGES["rytmitys"]["fi"].as_uri(), "fi")
+    check(not pg.evaluate(held), "pacing: a fresh page can be left without a question")
+    check("Vain oppitunnin pohjat tallentuvat, kun painat Tallenna." in pg.locator("[data-luokka-foot]").inner_text(), "footer: says that only lesson templates are saved")
+    # V9: Muokkaa keeps the lesson running
+    pg.locator('[data-a="begin"]').click(); pg.locator('[data-r="sound"]').check()
+    check(pg.evaluate(held), "pacing: the browser asks before a running lesson is thrown away")
+    pg.clock.run_for(10 * 60_000)
+    before = txt(pg, '[data-r="name"]')
+    pg.locator('[data-a="edit"]').click(); pg.clock.run_for(60_000)
+    back = pg.get_by_role("button", name="Palaa tuntiin")
+    (back if back.count() else pg.locator('[data-a="begin"]')).click()
+    check(txt(pg, '[data-r="name"]') == before and tm(pg) == "9:00" and pg.locator('[data-r="sound"]').is_checked(), f"pacing: back to the lesson after editing ({txt(pg, '[data-r=\"name\"]')}, {tm(pg)})")
+    ctx.close()
+    # V7: after a mouse click Space is the stopwatch's again; V8: reset can be undone
+    ctx, pg, log = newpage(TOOLS_PAGES["sekuntikello"]["fi"].as_uri(), "fi")
+    check(not pg.evaluate(held), "stopwatch: a fresh page can be left without a question")
+    pg.locator('[data-r="go"]').click(); pg.clock.run_for(2000); pg.locator('[data-r="lap"]').click()
+    pg.keyboard.press("Space")
+    check("Käynnistä" in txt(pg, '[data-r="go"]') and pg.locator(".laps tbody tr").count() == 1, "stopwatch: Space after a click on Väliaika stops the watch")
+    check(pg.evaluate(held), "stopwatch: the browser asks before laps are thrown away")
+    pg.locator('[data-r="reset"]').click()
+    check(pg.locator(".laps tbody tr").count() == 0, "stopwatch: reset empties the laps")
+    if pg.get_by_role("button", name="Kumoa").count(): pg.get_by_role("button", name="Kumoa").click()
+    check(pg.locator(".laps tbody tr").count() == 1 and tm(pg) == "0:02,00", f"stopwatch: Kumoa brings the laps and the time back ({tm(pg)})")
+    ctx.close()
+    # V7, V8, V10: the ring timer in its frame
+    ctx, pg, log = newpage(TOOLS_PAGES["ajastin"]["fi"].as_uri(), "fi")
+    fr = pg.frame_locator("iframe.ajastin-kehys"); fr.locator("#time").wait_for()
+    inner = next(f for f in pg.frames if "kehaajastin" in f.url)
+    check(not inner.evaluate(held), "timer: a fresh page can be left without a question")
+    pg.keyboard.press("Space"); pg.wait_for_function("() => true"); pg.clock.run_for(2000)
+    check(fr.locator("#time").inner_text() == "4:58", f"timer: Space starts before anything in the frame is clicked ({fr.locator('#time').inner_text()})")
+    check(inner.evaluate(held), "timer: the browser asks before a running time is thrown away")
+    fr.locator('[data-min="1"]').click(); pg.keyboard.press("Space"); pg.clock.run_for(2000)
+    check(fr.locator("#time").inner_text() == "0:58", f"timer: Space starts after a time was clicked ({fr.locator('#time').inner_text()})")
+    pg.clock.run_for(60_000)
+    look = fr.locator("#time").evaluate("e => [e.textContent, getComputedStyle(e).color, getComputedStyle(e).backgroundColor]")
+    check(look[0] == "0:00" and contrast("#%02x%02x%02x" % tuple(int(x) for x in re.findall(r"\d+", look[1])[:3]), "#%02x%02x%02x" % tuple(int(x) for x in re.findall(r"\d+", look[2])[:3])) >= 4.5 and "0, 0, 0, 0" not in look[2], f"timer: the finished time stands out {look}")
+    ctx.close()
+
+    # B 767: the timer's full screen, ?min=, the measurement view's name
+    for w, h in [(360, 740), (1280, 720), (1920, 1080)]:
+        ctx, pg, log = newpage(TOOLS_PAGES["ajastin"]["fi"].as_uri() + "?min=10", "fi", viewport={"width": w, "height": h})
+        fr = pg.frame_locator("iframe.ajastin-kehys"); fr.locator("#time").wait_for()
+        inner = next(f for f in pg.frames if "kehaajastin" in f.url)
+        check(fr.locator("#time").inner_text() == "10:00", f"timer {w}: ajastin.html?min=10 sets the time ({fr.locator('#time').inner_text()})")
+        fr.locator("#fsBtn").click(); pg.wait_for_timeout(600)
+        box = fr.locator("#time").bounding_box()
+        check(box["height"] >= 0.15 * h and box["width"] >= 0.7 * w and box["x"] >= 0 and box["x"] + box["width"] <= w, f"timer {w}: the digits fill the full screen ({box['width']:.0f}x{box['height']:.0f})")
+        check(not fr.locator(".ring").is_visible(), f"timer {w}: no animation in full screen")
+        fr.locator('#startBtn').click(); pg.clock.run_for(601_000)
+        card = inner.evaluate("getComputedStyle(document.querySelector('.card')).backgroundColor")
+        check(fr.locator("#time").inner_text() == "0:00" and card == "rgb(252, 165, 199)", f"timer {w}: time up turns the whole screen pink ({card})")
+        ctx.close()
+    ctx, pg, log = newpage((TOOLS_PAGES["ajastin"]["fi"].parent.parent / "kehaajastin.html").as_uri() + "?min=5", "fi")
+    check(pg.locator("#fsBtn").count() == 1, "ring timer card (Ruukkitaulu): has the full screen button")
+    ctx.close()
+    ctx, pg, log = newpage(TOOLS_PAGES["sekuntikello"]["fi"].as_uri(), "fi")
+    check("Mittausnäkymä" in pg.locator('[data-r="exp"]').inner_text(), "stopwatch: the view is called Mittausnäkymä")
+    ctx.close()
     br.close()
 
 print("\n" + ("FAILED: %d" % len(fails) if fails else "all ok"))

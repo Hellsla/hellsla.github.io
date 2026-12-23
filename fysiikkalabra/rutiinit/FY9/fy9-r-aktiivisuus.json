@@ -1,0 +1,273 @@
+{
+ "v": 1,
+ "id": "fy9-r-aktiivisuus",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-moderni"
+ ],
+ "taito": "aktiivisuus",
+ "siemen": 20261361,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "lambda",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kymmenpotenssit": true,
+   "muuttujat": {
+    "lam": {
+     "yksikko": "s^-1",
+     "sn": 3,
+     "alue": [
+      "2.00e-6",
+      "5.00e-5"
+     ]
+    },
+    "N": {
+     "yksikko": "1",
+     "sn": 3,
+     "alue": [
+      "1.00e11",
+      "9.99e12"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "merkkiaine"
+    },
+    {
+     "id": "vuoto"
+    },
+    {
+     "id": "tutkimus"
+    }
+   ],
+   "vastaus": {
+    "kaava": "lam * N",
+    "yksikko": "MBq",
+    "sn": [
+     "lam",
+     "N"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "lambda-ei-mbq",
+     "kaava": "lam * N"
+    },
+    {
+     "id": "lambda-jaettu",
+     "kaava": "N / lam / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "puoliintumisaika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kymmenpotenssit": true,
+   "muuttujat": {
+    "T": {
+     "yksikko": "h",
+     "sn": 3,
+     "alue": [
+      "1.00",
+      "12.0"
+     ]
+    },
+    "N": {
+     "yksikko": "1",
+     "sn": 3,
+     "alue": [
+      "1.00e11",
+      "5.00e12"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "merkkiaine"
+    },
+    {
+     "id": "vuoto"
+    },
+    {
+     "id": "tutkimus"
+    }
+   ],
+   "vastaus": {
+    "kaava": "ln(2) * N / T",
+    "yksikko": "MBq",
+    "sn": [
+     "T",
+     "N"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puoli-ei-ln2",
+     "kaava": "N / (T * 3600) / 1000000"
+    },
+    {
+     "id": "puoli-ei-tunnit",
+     "kaava": "ln(2) * N / T / 1000000"
+    },
+    {
+     "id": "puoli-nurin",
+     "kaava": "N * T * 3600 / ln(2) / 1000000"
+    }
+   ]
+  },
+  {
+   "id": "ytimet",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kymmenpotenssit": true,
+   "muuttujat": {
+    "A": {
+     "yksikko": "MBq",
+     "sn": 3,
+     "alue": [
+      "1.00",
+      "500"
+     ]
+    },
+    "lam": {
+     "yksikko": "s^-1",
+     "sn": 3,
+     "alue": [
+      "2.00e-6",
+      "5.00e-5"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "merkkiaine"
+    },
+    {
+     "id": "vuoto"
+    },
+    {
+     "id": "tutkimus"
+    }
+   ],
+   "vastaus": {
+    "kaava": "A / lam",
+    "yksikko": "1",
+    "sn": [
+     "A",
+     "lam"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ytimet-ei-mbq",
+     "kaava": "A / lam"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "lambda",
+   "syote": {
+    "lam": "0.0000120",
+    "N": "2500000000000"
+   },
+   "vastaus": "30.0"
+  },
+  {
+   "variantti": "lambda",
+   "syote": {
+    "lam": "0.00000200",
+    "N": "100000000000"
+   },
+   "vastaus": "0.200"
+  },
+  {
+   "variantti": "lambda",
+   "syote": {
+    "lam": "0.0000500",
+    "N": "9980000000000"
+   },
+   "vastaus": "499"
+  },
+  {
+   "variantti": "lambda",
+   "syote": {
+    "lam": "0.0000215",
+    "N": "4650000000000"
+   },
+   "vastaus": "100"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "T": "6.00",
+    "N": "2000000000000"
+   },
+   "vastaus": "64.2"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "T": "12.0",
+    "N": "100000000000"
+   },
+   "vastaus": "1.60"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "T": "1.00",
+    "N": "5000000000000"
+   },
+   "vastaus": "963"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "T": "3.00",
+    "N": "3000000000000"
+   },
+   "vastaus": "193"
+  },
+  {
+   "variantti": "ytimet",
+   "syote": {
+    "A": "40.0",
+    "lam": "0.0000200"
+   },
+   "vastaus": "2000000000000"
+  },
+  {
+   "variantti": "ytimet",
+   "syote": {
+    "A": "1.00",
+    "lam": "0.0000500"
+   },
+   "vastaus": "20000000000"
+  },
+  {
+   "variantti": "ytimet",
+   "syote": {
+    "A": "500",
+    "lam": "0.00000200"
+   },
+   "vastaus": "250000000000000"
+  },
+  {
+   "variantti": "ytimet",
+   "syote": {
+    "A": "7.00",
+    "lam": "0.0000111"
+   },
+   "vastaus": "631000000000"
+  }
+ ]
+}

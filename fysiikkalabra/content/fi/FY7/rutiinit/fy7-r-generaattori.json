@@ -1,0 +1,44 @@
+{
+ "v": 1,
+ "nimi": "Generaattorin jännite",
+ "variantit": {
+  "huippu": {
+   "tilanne": {
+    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$ tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "Mikä on jännitteen huippuarvo?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $A={{A}}\\,\\text{cm}^2$, $f={{f}}\\,\\text{Hz}$, $B={{B}}\\,\\text{T}$. Kysytty: huippuarvo $e_0$.",
+    "**Periaate.** Pyörivässä käämissä magneettivuo muuttuu jatkuvasti, joten käämiin syntyy sinimuotoinen vaihtojännite.",
+    "**Kaava.** $e_0=NBA\\cdot2\\pi f$",
+    "**Muunnokset.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
+    "**Sijoitus.** $e_0={{N}}\\cdot{{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot2\\pi\\cdot{{f}}\\,\\text{Hz}$",
+    "**Vastaus.** $e_0={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Huippuarvo kasvaa, kun kierroksia, kenttää, pinta-alaa tai pyörimistaajuutta lisätään."
+   ],
+   "kuva_alt": "Generaattorin periaate: suorakulmainen silmukka pyörii magneetin napojen välissä. Liukurenkaat ja harjat johtavat virran lamppuun."
+  },
+  "tehollinen": {
+   "tilanne": {
+    "voimala": "Generaattorin käämissä on ${{N}}$ kierrosta, ja sen pinta-ala on ${{A}}\\,\\text{cm}^2$. Käämi pyörii taajuudella ${{f}}\\,\\text{Hz}$ tasaisessa magneettikentässä, joka on kohtisuorassa pyörimisakselia vastaan. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "Mikä on jännitteen tehollinen arvo?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $A={{A}}\\,\\text{cm}^2$, $f={{f}}\\,\\text{Hz}$, $B={{B}}\\,\\text{T}$. Kysytty: tehollinen arvo $U$.",
+    "**Periaate.** Ensin lasketaan huippuarvo. Sinimuotoisen jännitteen tehollinen arvo on huippuarvo jaettuna luvulla $\\sqrt{2}$.",
+    "**Kaava.** $U=\\dfrac{e_0}{\\sqrt2}=\\dfrac{NBA\\cdot2\\pi f}{\\sqrt2}$",
+    "**Muunnokset.** $1\\,\\text{cm}^2=10^{-4}\\,\\text{m}^2$.",
+    "**Sijoitus.** $U=\\dfrac{1}{\\sqrt2}\\cdot{{N}}\\cdot{{B}}\\,\\text{T}\\cdot{{A}}\\cdot10^{-4}\\,\\text{m}^2\\cdot2\\pi\\cdot{{f}}\\,\\text{Hz}$",
+    "**Vastaus.** $U={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tehollinen arvo on noin $71\\,\\%$ huippuarvosta."
+   ],
+   "kuva_alt": "Generaattorin periaate: suorakulmainen silmukka pyörii magneetin napojen välissä. Liukurenkaat ja harjat johtavat virran lamppuun."
+  }
+ },
+ "virheet": {
+  "huippu-2pi": "Huippuarvon kaavassa on kulmanopeus $2\\pi f$, ei pelkkä taajuus.",
+  "huippu-cm2": "Muunna pinta-ala neliömetreiksi ennen sijoitusta.",
+  "tehollinen-huippu": "Tämä on huippuarvo. Jaa se vielä luvulla $\\sqrt2$.",
+  "tehollinen-kertaa": "Tehollinen arvo on huippuarvoa pienempi: jaa, älä kerro."
+ }
+}

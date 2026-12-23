@@ -195,7 +195,8 @@
     // The bar on a phone (design audit 2026-11-10, step 2 of docs/audits/2026-11-10-vaiheiden-kayttoliittyma.md): under
     // 700 px only three of the seven chips fitted, with no sign that the bar scrolled. There the bar is now one button,
     // "3/7 Tutki", that opens the whole list with its ticks under the bar (site.css nav.toc.has-now); the thin line
-    // under the bar is the share of done stages (--p). From 700 px the chips show as before. Without JavaScript the
+    // under the bar is the share of done stages (--p). The one button goes up to 1023 px (B 740: between 700 and 1023 px
+    // the last chips went under Kuuntele); from 1024 px the chips show. Without JavaScript the
     // bar stays the list of links that scrolls sideways.
     let now = null;
     if (pairs.length >= 3) {
@@ -824,8 +825,9 @@
   // exercise drawn on paper and a Sovella itsenäisesti task's model answer and rubric (build.py and practice.py mark
   // them data-written) once the student has written something in the solution editor (part 6, event fl:written; the
   // tick "Olen tehnyt ratkaisun" was removed 2026-11-06 and came back 2026-12-05 for a paper solution of a Sovella or exam task only (B 247 (4), .paper-done); an inquiry explanation's is in inquiry.js). A locked control stays in view,
-  // dimmed, with a lock symbol beside it (the reason as hover and screen-reader text), so the student knows the solution is there. Nothing is kept: a reload locks
-  // again. ?ratkaisut=1 (the teacher) opens every lock on the page.
+  // dimmed, with a lock symbol beside it (the reason as hover and screen-reader text), so the student knows the solution is there. A reload locks
+  // again, except a chapter exercise already counted done (every Tarkista checked once, ruukkilabra:tarkistettu above;
+  // teacher B 740: the lock is for the first attempt only). Nothing new is stored. ?ratkaisut=1 (the teacher) opens every lock on the page.
   const OPEN_ALL = (() => { try { return new URLSearchParams(location.search).get('ratkaisut') === '1'; } catch (e) { return false; } })();
   window.flSolutionsOpen = OPEN_ALL;
   if (OPEN_ALL) {
@@ -870,9 +872,11 @@
     };
   };
   const boxesIn = (el) => [...el.querySelectorAll(':scope > details.answer, :scope > details.solution, :scope > details.reveal')];
+  // only the chapter's exercises: their ids are unique on the site, an activity's (exp-1-q) repeats in every chapter
+  const doneBefore = (() => { try { return JSON.parse(localStorage.getItem(CHECKED) || '{}') || {}; } catch (e) { return {}; } })();
   document.querySelectorAll('form.check:not(.long-check)').forEach((form) => {
     const box = form.closest('#exercises li[id]') || form.closest('.numeric');
-    if (!box) return;
+    if (!box || (box.matches('#exercises li[id]') && doneBefore[box.id] && doneBefore[box.id].done)) return;
     const unlock = lockBoxes(boxesIn(box), 'locked_try');
     form.addEventListener('fl:attempt', unlock);
   });
@@ -1001,11 +1005,14 @@
   const anchor = () => {
     if (window.scrollY < 2) return null;                // at the top of the page it stays at the top
     const y = barBottom() + 6, x0 = main.getBoundingClientRect().left;   // what is seen just under the bar, in the reading column
-    for (const dx of [40, 120, 240]) for (const dy of [0, 24, 60]) {
+    for (const dx of [40, 120, 240]) for (const dy of [0, 24, 60, 120]) {
       const hit = document.elementFromPoint(x0 + dx, y + dy);
       if (!hit || !main.contains(hit) || ex.contains(hit) || hit.closest('.lab-side, #sim')) continue;
       let el = hit.closest('p, li, h1, h2, h3, h4, figure, table, summary, .katex-display, .eq-chain') || hit;
       if (el.getBoundingClientRect().height > window.innerHeight) el = hit;
+      // a container taller than the window is not a place in the text (82.3b): at the start of a stage the point under the
+      // bar is empty and hits the whole lesson, whose top says nothing once the column is narrower
+      if (el.getBoundingClientRect().height > window.innerHeight) continue;
       return [el, el.getBoundingClientRect().top];
     }
     return null;

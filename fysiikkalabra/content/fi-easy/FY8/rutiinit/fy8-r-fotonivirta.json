@@ -1,0 +1,94 @@
+{
+ "v": 1,
+ "nimi": "Fotonivirta",
+ "variantit": {
+  "e4e2": {
+   "tilanne": {
+    "ilmaisin": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Ilmaisimeen (valoa mittaavaan laitteeseen) osuu atomien siirtymässä $E_4\\rightarrow E_2$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymässä $E_4\\rightarrow E_2$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Valokennoon tulee suotimen (tietyn värin läpi päästävän levyn) läpi atomien siirtymässä $E_4\\rightarrow E_2$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Montako fotonia laitteeseen osuu keskimäärin yhdessä nanosekunnissa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: $P={{P}}\\,\\text{nW}$. Kuvasta luetaan $E_4=-2{,}0\\,\\text{eV}$ ja $E_2=-5{,}0\\,\\text{eV}$. Kysytään: fotonien määrä nanosekunnissa $N/t$.",
+    "**Periaate.** Teho kertoo, paljonko energiaa tulee sekunnissa. Yhden fotonin energia on siirtymän tasojen ero.",
+    "**Kaava.** $E_\\text{f}=E_4-E_2$ ja $P=\\dfrac{N}{t}E_\\text{f}$. Siis $\\dfrac{N}{t}=\\dfrac{P}{E_\\text{f}}$.",
+    "**Yksikönmuunnokset.** $E_\\text{f}=-2{,}0\\,\\text{eV}-(-5{,}0\\,\\text{eV})=3{,}0\\,\\text{eV}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$. Teho $P={{P}}\\,\\text{nW}={{P}}\\cdot10^{-9}\\,\\text{J/s}$.",
+    "**Sijoitus.** $\\dfrac{N}{t}=\\dfrac{{{P}}\\cdot10^{-9}\\,\\text{J/s}}{3{,}0\\cdot1{,}602\\cdot10^{-19}\\,\\text{J}}$",
+    "**Vastaus.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. Tehossa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Järkevyys.** Teho on vain nanowatteja, mutta fotoneja tulee miljardeja sekunnissa. Näin on, koska yhden fotonin energia on hyvin pieni."
+   ],
+   "kuva_alt": "Kuvassa on kuvitteellisen atomin energiatasot: E1 = −8,0 eV, E2 = −5,0 eV, E3 = −3,0 eV ja E4 = −2,0 eV."
+  },
+  "e3e1": {
+   "tilanne": {
+    "ilmaisin": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Ilmaisimeen (valoa mittaavaan laitteeseen) osuu atomien siirtymässä $E_3\\rightarrow E_1$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymässä $E_3\\rightarrow E_1$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Valokennoon tulee suotimen (tietyn värin läpi päästävän levyn) läpi atomien siirtymässä $E_3\\rightarrow E_1$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Montako fotonia laitteeseen osuu keskimäärin yhdessä nanosekunnissa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: $P={{P}}\\,\\text{nW}$. Kuvasta luetaan $E_3=-3{,}0\\,\\text{eV}$ ja $E_1=-8{,}0\\,\\text{eV}$. Kysytään: fotonien määrä nanosekunnissa $N/t$.",
+    "**Periaate.** Teho kertoo, paljonko energiaa tulee sekunnissa. Yhden fotonin energia on siirtymän tasojen ero.",
+    "**Kaava.** $E_\\text{f}=E_3-E_1$ ja $P=\\dfrac{N}{t}E_\\text{f}$. Siis $\\dfrac{N}{t}=\\dfrac{P}{E_\\text{f}}$.",
+    "**Yksikönmuunnokset.** $E_\\text{f}=-3{,}0\\,\\text{eV}-(-8{,}0\\,\\text{eV})=5{,}0\\,\\text{eV}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$. Teho $P={{P}}\\,\\text{nW}={{P}}\\cdot10^{-9}\\,\\text{J/s}$.",
+    "**Sijoitus.** $\\dfrac{N}{t}=\\dfrac{{{P}}\\cdot10^{-9}\\,\\text{J/s}}{5{,}0\\cdot1{,}602\\cdot10^{-19}\\,\\text{J}}$",
+    "**Vastaus.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. Tehossa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Järkevyys.** Teho on vain nanowatteja, mutta fotoneja tulee miljardeja sekunnissa. Näin on, koska yhden fotonin energia on hyvin pieni."
+   ],
+   "kuva_alt": "Kuvassa on kuvitteellisen atomin energiatasot: E1 = −8,0 eV, E2 = −5,0 eV, E3 = −3,0 eV ja E4 = −2,0 eV."
+  },
+  "e4e1": {
+   "tilanne": {
+    "ilmaisin": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Ilmaisimeen (valoa mittaavaan laitteeseen) osuu atomien siirtymässä $E_4\\rightarrow E_1$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Himmeästä lampusta tulee mittauslaitteeseen atomien siirtymässä $E_4\\rightarrow E_1$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "Kuvassa on kuvitteellisen atomin energiatasot. Kuvan energiatasojen arvot ovat tarkkoja lukuja. Valokennoon tulee suotimen (tietyn värin läpi päästävän levyn) läpi atomien siirtymässä $E_4\\rightarrow E_1$ syntyneitä fotoneja. Niiden teho on ${{P}}\\,\\text{nW}$. Käytä tätä arvoa: $e=1{,}602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "Montako fotonia laitteeseen osuu keskimäärin yhdessä nanosekunnissa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: $P={{P}}\\,\\text{nW}$. Kuvasta luetaan $E_4=-2{,}0\\,\\text{eV}$ ja $E_1=-8{,}0\\,\\text{eV}$. Kysytään: fotonien määrä nanosekunnissa $N/t$.",
+    "**Periaate.** Teho kertoo, paljonko energiaa tulee sekunnissa. Yhden fotonin energia on siirtymän tasojen ero.",
+    "**Kaava.** $E_\\text{f}=E_4-E_1$ ja $P=\\dfrac{N}{t}E_\\text{f}$. Siis $\\dfrac{N}{t}=\\dfrac{P}{E_\\text{f}}$.",
+    "**Yksikönmuunnokset.** $E_\\text{f}=-2{,}0\\,\\text{eV}-(-8{,}0\\,\\text{eV})=6{,}0\\,\\text{eV}$ ja $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$. Teho $P={{P}}\\,\\text{nW}={{P}}\\cdot10^{-9}\\,\\text{J/s}$.",
+    "**Sijoitus.** $\\dfrac{N}{t}=\\dfrac{{{P}}\\cdot10^{-9}\\,\\text{J/s}}{6{,}0\\cdot1{,}602\\cdot10^{-19}\\,\\text{J}}$",
+    "**Vastaus.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. Tehossa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Järkevyys.** Teho on vain nanowatteja, mutta fotoneja tulee miljardeja sekunnissa. Näin on, koska yhden fotonin energia on hyvin pieni."
+   ],
+   "kuva_alt": "Kuvassa on kuvitteellisen atomin energiatasot: E1 = −8,0 eV, E2 = −5,0 eV, E3 = −3,0 eV ja E4 = −2,0 eV."
+  },
+  "laser": {
+   "tilanne": {
+    "punainen": "Punaisen laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "vihrea": "Vihreän laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "sininen": "Sinisen laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$.",
+    "violetti": "Violetin laserin valon aallonpituus on ${{lam}}\\,\\text{nm}$. Suotimet (valoa heikentävät levyt) heikentävät sädettä. Ilmaisimeen osuu ${{P}}\\,\\text{nW}$:n teho. Käytä näitä arvoja: $h=6{,}626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ ja $c=2{,}998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "Montako fotonia ilmaisimeen osuu keskimäärin yhdessä nanosekunnissa?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Tiedämme: $\\lambda={{lam}}\\,\\text{nm}$, $P={{P}}\\,\\text{nW}$ sekä vakiot $h$ ja $c$. Kysytään: fotonien määrä nanosekunnissa $N/t$.",
+    "**Periaate.** Teho kertoo, paljonko energiaa tulee sekunnissa. Energia tulee fotoneina, joilla kaikilla on sama energia.",
+    "**Kaava.** $\\begin{aligned}E_\\text{f}&=\\dfrac{hc}{\\lambda}\\\\[4pt]P&=\\dfrac{N}{t}E_\\text{f}\\\\[4pt]\\dfrac{N}{t}&=\\dfrac{P\\lambda}{hc}\\end{aligned}$",
+    "**Yksikönmuunnokset.** $\\lambda={{lam}}\\cdot10^{-9}\\,\\text{m}$, $P={{P}}\\cdot10^{-9}\\,\\text{J/s}$ ja $hc=6{,}626\\cdot10^{-34}\\cdot2{,}998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1{,}98647\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$.",
+    "**Sijoitus.** $\\dfrac{N}{t}=\\dfrac{ {{P}}\\cdot10^{-9}\\,\\text{J/s}\\cdot{{lam}}\\cdot10^{-9}\\,\\text{m}}{1{,}98647\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}}$",
+    "**Vastaus.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. Lähtöluvuissa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}}.",
+    "**Järkevyys.** Näkyvän valon fotonin energia on vain muutama elektronivoltti. Siksi jo nanowattien teholla fotoneja tulee miljardeja sekunnissa."
+   ]
+  }
+ },
+ "virheet": {
+  "e4e2-jouleina": "Käytit energiaa elektronivoltteina, vaikka kaavassa tarvitaan jouleja. Muunna ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "e4e2-sekunnissa": "Laskit fotonit sekunnissa. Kysytään nanosekunnissa, ja $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
+  "e4e2-ylempi": "Käytit vain ylemmän tason energiaa. Fotonin energia on kahden tason ero.",
+  "e4e2-alempi": "Käytit vain alemman tason energiaa. Fotonin energia on kahden tason ero.",
+  "e3e1-jouleina": "Käytit energiaa elektronivoltteina, vaikka kaavassa tarvitaan jouleja. Muunna ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "e3e1-sekunnissa": "Laskit fotonit sekunnissa. Kysytään nanosekunnissa, ja $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
+  "e3e1-ylempi": "Käytit vain ylemmän tason energiaa. Fotonin energia on kahden tason ero.",
+  "e3e1-alempi": "Käytit vain alemman tason energiaa. Fotonin energia on kahden tason ero.",
+  "e4e1-jouleina": "Käytit energiaa elektronivoltteina, vaikka kaavassa tarvitaan jouleja. Muunna ensin: $1\\,\\text{eV}=1{,}602\\cdot10^{-19}\\,\\text{J}$.",
+  "e4e1-sekunnissa": "Laskit fotonit sekunnissa. Kysytään nanosekunnissa, ja $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
+  "e4e1-ylempi": "Käytit vain ylemmän tason energiaa. Fotonin energia on kahden tason ero.",
+  "e4e1-alempi": "Käytit vain alemman tason energiaa. Fotonin energia on kahden tason ero.",
+  "laser-sekunnissa": "Laskit fotonit sekunnissa. Kysytään nanosekunnissa, ja $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
+  "laser-elektronivoltit": "Jaoit tehon elektronivoltteina olevalla energialla. Tehossa on jouleja, joten fotonin energian täytyy olla jouleina."
+ }
+}

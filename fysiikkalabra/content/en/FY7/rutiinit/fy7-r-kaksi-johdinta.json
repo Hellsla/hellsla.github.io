@@ -1,0 +1,84 @@
+{
+ "v": 1,
+ "nimi": "Force between two current-carrying wires",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "kisko": "Two long parallel busbars carry currents of ${{i1}}\\,\\text{A}$ and ${{i2}}\\,\\text{A}$. The bars are ${{d}}\\,\\text{cm}$ apart.",
+    "kaapeli": "Two long parallel cables carry currents of ${{i1}}\\,\\text{A}$ and ${{i2}}\\,\\text{A}$. The distance between the cables is ${{d}}\\,\\text{cm}$."
+   },
+   "kysymys": "How large is the force on a ${{l}}\\,\\text{m}$ long part of one wire? Answer in $\\text{mN}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I_1={{i1}}\\,\\text{A}$, $I_2={{i2}}\\,\\text{A}$, $l={{l}}\\,\\text{m}$, $d={{d}}\\,\\text{cm}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Asked: the magnitude of the force $F$.",
+    "**Principle.** The current in one wire creates a magnetic field, which exerts a force on the other wire.",
+    "**Formula.** $F=\\dfrac{\\mu_0 I_1 I_2 l}{2\\pi d}$",
+    "**Conversions.** The distance is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $F=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}{2\\pi}\\cdot{{i1}}\\,\\text{A}\\cdot{{i2}}\\,\\text{A}\\cdot\\dfrac{ {{l}}\\,\\text{m}}{ {{d}}\\cdot0.01\\,\\text{m}}$",
+    "**Answer.** $F={{a}}\\,\\text{mN}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The force is at most tens of millinewtons because $\\mu_0$ is very small. It grows when the currents increase or the wires come closer."
+   ],
+   "kuva_alt": "Cross-sections of two wires in two cases: currents in the same direction and in opposite directions. The circle is a field line of one wire, and the arrows show the field and the forces."
+  },
+  "etaisyys": {
+   "tilanne": {
+    "kaapeli": "Two long parallel wires carry currents of ${{i1}}\\,\\text{A}$ and ${{i2}}\\,\\text{A}$. A ${{l}}\\,\\text{m}$ long part of a wire experiences a force of ${{F}}\\,\\text{mN}$."
+   },
+   "kysymys": "How far apart are the wires? Answer in $\\text{cm}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I_1={{i1}}\\,\\text{A}$, $I_2={{i2}}\\,\\text{A}$, $l={{l}}\\,\\text{m}$, $F={{F}}\\,\\text{mN}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Asked: the distance $d$ between the wires.",
+    "**Principle.** The current in one wire creates a magnetic field, which exerts a force on the other wire.",
+    "**Formula.** $F=\\dfrac{\\mu_0 I_1 I_2 l}{2\\pi d}\\;\\Rightarrow\\; d=\\dfrac{\\mu_0 I_1 I_2 l}{2\\pi F}$",
+    "**Conversions.** The force is in millinewtons: $1\\,\\text{mN}=0.001\\,\\text{N}$. The result is converted to centimetres.",
+    "**Substitution.** $d=\\dfrac{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}}{2\\pi}\\cdot{{i1}}\\,\\text{A}\\cdot{{i2}}\\,\\text{A}\\cdot\\dfrac{ {{l}}\\,\\text{m}}{ {{F}}\\cdot0.001\\,\\text{N}}$",
+    "**Answer.** $d={{a}}\\,\\text{cm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The distance is at most a few tens of centimetres. A smaller force would mean a larger distance."
+   ],
+   "kuva_alt": "Cross-sections of two wires in two cases: currents in the same direction and in opposite directions. The circle is a field line of one wire, and the arrows show the field and the forces."
+  },
+  "suunta-sama": {
+   "tilanne": {
+    "koti": "In two parallel wires the currents flow in the same direction."
+   },
+   "kysymys": "Do the wires attract or repel each other?",
+   "vaihtoehdot": {
+    "veta": "They attract each other.",
+    "hylki": "They repel each other.",
+    "eivoimaa": "There is no force between them."
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the directions of the currents. Asked: the direction of the force.",
+    "**Principle.** The current in a wire creates a magnetic field, and the field exerts a force on the other current-carrying wire.",
+    "**Rule.** The direction of the force follows from the right-hand rule, first for the field and then for the force.",
+    "**Conversions.** Not needed.",
+    "**Reasoning.** First the field: with the thumb of your right hand along the current in wire 1, your curled fingers show the direction of the field at wire 2. Then the force: point your thumb along $I_2$ and your other fingers along that field. The force points out of your palm, here towards wire 1.",
+    "**Answer.** The wires attract each other.",
+    "**Reasonableness.** Each wire experiences a force of the same size in the opposite direction (the law of action and reaction)."
+   ]
+  },
+  "suunta-vasta": {
+   "tilanne": {
+    "koti": "In two parallel wires the currents flow in opposite directions."
+   },
+   "kysymys": "Do the wires attract or repel each other?",
+   "vaihtoehdot": {
+    "veta": "They attract each other.",
+    "hylki": "They repel each other.",
+    "eivoimaa": "There is no force between them."
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the directions of the currents. Asked: the direction of the force.",
+    "**Principle.** The current in a wire creates a magnetic field, and the field exerts a force on the other current-carrying wire.",
+    "**Rule.** The direction of the force follows from the right-hand rule, first for the field and then for the force.",
+    "**Conversions.** Not needed.",
+    "**Reasoning.** First the field: with the thumb of your right hand along the current in wire 1, your curled fingers show the direction of the field at wire 2. Then the force: point your thumb along $I_2$ and your other fingers along that field. The force points out of your palm, here away from wire 1.",
+    "**Answer.** The wires repel each other.",
+    "**Reasonableness.** Each wire experiences a force of the same size in the opposite direction (the law of action and reaction)."
+   ]
+  }
+ },
+ "virheet": {
+  "voima-l-puuttuu": "This is the force per metre. Multiply by the length of the wire as well.",
+  "voima-cm": "Convert the distance from centimetres to metres before substituting.",
+  "etaisyys-kaanteinen": "Solve the distance with symbols first: the distance is in the denominator and changes places with the force."
+ }
+}

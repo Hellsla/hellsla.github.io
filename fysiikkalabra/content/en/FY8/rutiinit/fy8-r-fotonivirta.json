@@ -1,0 +1,94 @@
+{
+ "v": 1,
+ "nimi": "Photon flux",
+ "variantit": {
+  "e4e2": {
+   "tilanne": {
+    "ilmaisin": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A detector receives photons from the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A measuring device receives, from a dim lamp, photons of the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. Through a filter, a photocell receives photons of the atoms' $E_4\\rightarrow E_2$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "How many photons reach the device on average in one nanosecond?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{nW}$, and from the figure $E_4=-2.0\\,\\text{eV}$ and $E_2=-5.0\\,\\text{eV}$. Asked: the number of photons per nanosecond $N/t$.",
+    "**Principle.** Power tells how much energy arrives per second. The energy of one photon is the difference between the levels of the transition.",
+    "**Formula.** $E_\\text{f}=E_4-E_2$ and $P=\\dfrac{N}{t}E_\\text{f}$, so $\\dfrac{N}{t}=\\dfrac{P}{E_\\text{f}}$.",
+    "**Conversions.** $E_\\text{f}=-2.0\\,\\text{eV}-(-5.0\\,\\text{eV})=3.0\\,\\text{eV}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$. Power $P={{P}}\\,\\text{nW}={{P}}\\cdot10^{-9}\\,\\text{J/s}$.",
+    "**Substitution.** $\\dfrac{N}{t}=\\dfrac{{{P}}\\cdot10^{-9}\\,\\text{J/s}}{3.0\\cdot1.602\\cdot10^{-19}\\,\\text{J}}$",
+    "**Answer.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. The power has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Even though the power is only nanowatts, billions of photons arrive per second, because the energy of one photon is very small."
+   ],
+   "kuva_alt": "Energy level diagram of an imaginary atom: levels E1 = −8.0 eV, E2 = −5.0 eV, E3 = −3.0 eV and E4 = −2.0 eV."
+  },
+  "e3e1": {
+   "tilanne": {
+    "ilmaisin": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A detector receives photons from the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A measuring device receives, from a dim lamp, photons of the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. Through a filter, a photocell receives photons of the atoms' $E_3\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "How many photons reach the device on average in one nanosecond?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{nW}$, and from the figure $E_3=-3.0\\,\\text{eV}$ and $E_1=-8.0\\,\\text{eV}$. Asked: the number of photons per nanosecond $N/t$.",
+    "**Principle.** Power tells how much energy arrives per second. The energy of one photon is the difference between the levels of the transition.",
+    "**Formula.** $E_\\text{f}=E_3-E_1$ and $P=\\dfrac{N}{t}E_\\text{f}$, so $\\dfrac{N}{t}=\\dfrac{P}{E_\\text{f}}$.",
+    "**Conversions.** $E_\\text{f}=-3.0\\,\\text{eV}-(-8.0\\,\\text{eV})=5.0\\,\\text{eV}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$. Power $P={{P}}\\,\\text{nW}={{P}}\\cdot10^{-9}\\,\\text{J/s}$.",
+    "**Substitution.** $\\dfrac{N}{t}=\\dfrac{{{P}}\\cdot10^{-9}\\,\\text{J/s}}{5.0\\cdot1.602\\cdot10^{-19}\\,\\text{J}}$",
+    "**Answer.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. The power has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Even though the power is only nanowatts, billions of photons arrive per second, because the energy of one photon is very small."
+   ],
+   "kuva_alt": "Energy level diagram of an imaginary atom: levels E1 = −8.0 eV, E2 = −5.0 eV, E3 = −3.0 eV and E4 = −2.0 eV."
+  },
+  "e4e1": {
+   "tilanne": {
+    "ilmaisin": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A detector receives photons from the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "heikko": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. A measuring device receives, from a dim lamp, photons of the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$.",
+    "kirkas": "The figure shows the energy levels of an imaginary atom. The energy level values in the figure are exact. Through a filter, a photocell receives photons of the atoms' $E_4\\rightarrow E_1$ transition with a power of ${{P}}\\,\\text{nW}$. Use the value $e=1.602\\cdot10^{-19}\\,\\text{C}$."
+   },
+   "kysymys": "How many photons reach the device on average in one nanosecond?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{nW}$, and from the figure $E_4=-2.0\\,\\text{eV}$ and $E_1=-8.0\\,\\text{eV}$. Asked: the number of photons per nanosecond $N/t$.",
+    "**Principle.** Power tells how much energy arrives per second. The energy of one photon is the difference between the levels of the transition.",
+    "**Formula.** $E_\\text{f}=E_4-E_1$ and $P=\\dfrac{N}{t}E_\\text{f}$, so $\\dfrac{N}{t}=\\dfrac{P}{E_\\text{f}}$.",
+    "**Conversions.** $E_\\text{f}=-2.0\\,\\text{eV}-(-8.0\\,\\text{eV})=6.0\\,\\text{eV}$ and $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$. Power $P={{P}}\\,\\text{nW}={{P}}\\cdot10^{-9}\\,\\text{J/s}$.",
+    "**Substitution.** $\\dfrac{N}{t}=\\dfrac{{{P}}\\cdot10^{-9}\\,\\text{J/s}}{6.0\\cdot1.602\\cdot10^{-19}\\,\\text{J}}$",
+    "**Answer.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. The power has {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Even though the power is only nanowatts, billions of photons arrive per second, because the energy of one photon is very small."
+   ],
+   "kuva_alt": "Energy level diagram of an imaginary atom: levels E1 = −8.0 eV, E2 = −5.0 eV, E3 = −3.0 eV and E4 = −2.0 eV."
+  },
+  "laser": {
+   "tilanne": {
+    "punainen": "A red laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "vihrea": "A green laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "sininen": "A blue laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$.",
+    "violetti": "A violet laser emits light with a wavelength of ${{lam}}\\,\\text{nm}$. Filters weaken the beam so that a power of ${{P}}\\,\\text{nW}$ reaches a detector. Use the values $h=6.626\\cdot10^{-34}\\,\\text{J}\\cdot\\text{s}$ and $c=2.998\\cdot10^{8}\\,\\text{m/s}$."
+   },
+   "kysymys": "How many photons reach the detector on average in one nanosecond?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$, $P={{P}}\\,\\text{nW}$ and the constants $h$ and $c$. Asked: the number of photons per nanosecond $N/t$.",
+    "**Principle.** Power tells how much energy arrives per second. The energy arrives as photons, each with the same energy.",
+    "**Formula.** $\\begin{aligned}E_\\text{f}&=\\dfrac{hc}{\\lambda}\\\\[4pt]P&=\\dfrac{N}{t}E_\\text{f}\\\\[4pt]\\dfrac{N}{t}&=\\dfrac{P\\lambda}{hc}\\end{aligned}$",
+    "**Conversions.** $\\lambda={{lam}}\\cdot10^{-9}\\,\\text{m}$, $P={{P}}\\cdot10^{-9}\\,\\text{J/s}$ and $hc=6.626\\cdot10^{-34}\\cdot2.998\\cdot10^{8}\\,\\text{J}\\cdot\\text{m}\\approx1.98647\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}$.",
+    "**Substitution.** $\\dfrac{N}{t}=\\dfrac{ {{P}}\\cdot10^{-9}\\,\\text{J/s}\\cdot{{lam}}\\cdot10^{-9}\\,\\text{m}}{1.98647\\cdot10^{-25}\\,\\text{J}\\cdot\\text{m}}$",
+    "**Answer.** $\\dfrac{N}{t}\\approx{{a}}\\cdot10^{9}\\,\\dfrac{1}{\\text{s}}={{a}}\\,\\dfrac{1}{\\text{ns}}$. The data have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** A photon of visible light has an energy of only a few electron volts, so even a power of nanowatts brings billions of photons per second."
+   ]
+  }
+ },
+ "virheet": {
+  "e4e2-jouleina": "You used the photon energy in electron volts as if it were in joules. Convert the energy first: $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+  "e4e2-sekunnissa": "You calculated the number of photons per second. The question asks for the number per nanosecond, and $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
+  "e4e2-ylempi": "You used only the energy of the upper level. The photon energy is the difference between the two levels of the transition.",
+  "e4e2-alempi": "You used only the energy of the lower level. The photon energy is the difference between the two levels of the transition.",
+  "e3e1-jouleina": "You used the photon energy in electron volts as if it were in joules. Convert the energy first: $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+  "e3e1-sekunnissa": "You calculated the number of photons per second. The question asks for the number per nanosecond, and $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
+  "e3e1-ylempi": "You used only the energy of the upper level. The photon energy is the difference between the two levels of the transition.",
+  "e3e1-alempi": "You used only the energy of the lower level. The photon energy is the difference between the two levels of the transition.",
+  "e4e1-jouleina": "You used the photon energy in electron volts as if it were in joules. Convert the energy first: $1\\,\\text{eV}=1.602\\cdot10^{-19}\\,\\text{J}$.",
+  "e4e1-sekunnissa": "You calculated the number of photons per second. The question asks for the number per nanosecond, and $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
+  "e4e1-ylempi": "You used only the energy of the upper level. The photon energy is the difference between the two levels of the transition.",
+  "e4e1-alempi": "You used only the energy of the lower level. The photon energy is the difference between the two levels of the transition.",
+  "laser-sekunnissa": "You calculated the number of photons per second. The question asks for the number per nanosecond, and $1\\,\\text{s}=10^{9}\\,\\text{ns}$.",
+  "laser-elektronivoltit": "You divided the power by a photon energy given in electron volts. Power is in joules per second, so the photon energy must also be in joules."
+ }
+}

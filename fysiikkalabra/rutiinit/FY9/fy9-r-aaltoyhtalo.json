@@ -1,0 +1,298 @@
+{
+ "v": 1,
+ "id": "fy9-r-aaltoyhtalo",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-aallot"
+ ],
+ "taito": "aaltoliikkeen-perusyhtalo",
+ "siemen": 20261501,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ay-nopeus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "f": {
+     "yksikko": "Hz",
+     "sn": 3
+    },
+    "lam": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vesi",
+     "alue": {
+      "f": [
+       "1.00",
+       "1.30"
+      ],
+      "lam": [
+       "0.200",
+       "0.900"
+      ]
+     }
+    },
+    {
+     "id": "koysi",
+     "alue": {
+      "f": [
+       "2.00",
+       "5.00"
+      ],
+      "lam": [
+       "0.500",
+       "1.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f * lam",
+    "yksikko": "m/s",
+    "sn": [
+     "f",
+     "lam"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ay-jako-f",
+     "kaava": "f / lam"
+    },
+    {
+     "id": "ay-jako-l",
+     "kaava": "lam / f"
+    }
+   ]
+  },
+  {
+   "id": "ay-aallonpituus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "f": {
+     "yksikko": "Hz",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "pilli",
+     "alue": {
+      "v": [
+       "340",
+       "350"
+      ],
+      "f": [
+       "800",
+       "900"
+      ]
+     }
+    },
+    {
+     "id": "allas",
+     "alue": {
+      "v": [
+       "340",
+       "350"
+      ],
+      "f": [
+       "800",
+       "900"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / f",
+    "yksikko": "m",
+    "sn": [
+     "v",
+     "f"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ay-pit-tulo",
+     "kaava": "v * f"
+    },
+    {
+     "id": "ay-pit-kaant",
+     "kaava": "f / v"
+    }
+   ],
+   "kuva": "pics/fy9/fy9-aallot-hero.webp"
+  },
+  {
+   "id": "ay-taajuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "lam": {
+     "yksikko": "m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "urut",
+     "alue": {
+      "v": [
+       "338",
+       "345"
+      ],
+      "lam": [
+       "0.500",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "aanirauta",
+     "alue": {
+      "v": [
+       "338",
+       "345"
+      ],
+      "lam": [
+       "0.400",
+       "0.900"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / lam",
+    "yksikko": "Hz",
+    "sn": [
+     "v",
+     "lam"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ay-taa-tulo",
+     "kaava": "v * lam"
+    },
+    {
+     "id": "ay-taa-kaant",
+     "kaava": "lam / v"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ay-nopeus",
+   "syote": {
+    "f": "2.00",
+    "lam": "0.500"
+   },
+   "vastaus": "1.00"
+  },
+  {
+   "variantti": "ay-nopeus",
+   "syote": {
+    "f": "1.25",
+    "lam": "0.200"
+   },
+   "vastaus": "0.250"
+  },
+  {
+   "variantti": "ay-nopeus",
+   "syote": {
+    "f": "5.00",
+    "lam": "1.50"
+   },
+   "vastaus": "7.50"
+  },
+  {
+   "variantti": "ay-nopeus",
+   "syote": {
+    "f": "2.35",
+    "lam": "0.730"
+   },
+   "vastaus": "1.72"
+  },
+  {
+   "variantti": "ay-aallonpituus",
+   "syote": {
+    "v": "343",
+    "f": "850"
+   },
+   "vastaus": "0.404"
+  },
+  {
+   "variantti": "ay-aallonpituus",
+   "syote": {
+    "v": "340",
+    "f": "800"
+   },
+   "vastaus": "0.425"
+  },
+  {
+   "variantti": "ay-aallonpituus",
+   "syote": {
+    "v": "350",
+    "f": "900"
+   },
+   "vastaus": "0.389"
+  },
+  {
+   "variantti": "ay-aallonpituus",
+   "syote": {
+    "v": "345",
+    "f": "880"
+   },
+   "vastaus": "0.392"
+  },
+  {
+   "variantti": "ay-taajuus",
+   "syote": {
+    "v": "343",
+    "lam": "0.780"
+   },
+   "vastaus": "440"
+  },
+  {
+   "variantti": "ay-taajuus",
+   "syote": {
+    "v": "338",
+    "lam": "1.50"
+   },
+   "vastaus": "225"
+  },
+  {
+   "variantti": "ay-taajuus",
+   "syote": {
+    "v": "345",
+    "lam": "0.420"
+   },
+   "vastaus": "821"
+  },
+  {
+   "variantti": "ay-taajuus",
+   "syote": {
+    "v": "340",
+    "lam": "0.640"
+   },
+   "vastaus": "531"
+  }
+ ]
+}

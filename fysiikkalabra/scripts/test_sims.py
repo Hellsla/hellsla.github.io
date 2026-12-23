@@ -160,7 +160,7 @@ def on_demand(b, page_file, lid, translated):
 
 
 HANDLES_JS = """() => {
-  const cv = document.querySelector('#sim-root canvas'); if (!cv) return [];   // a sim drawn without a canvas has no handles
+  const cv = document.querySelector('#sim-root canvas'); if (!cv) return [];   // a sim without a canvas has no drag handles
   const R = cv.getBoundingClientRect();
   return [...document.querySelectorAll('#sim-root .sim-handle')].filter((e) => !e.hidden).map((e) => { const r = e.getBoundingClientRect();
     const by = (e.getAttribute('aria-labelledby') || '').split(/\\s+/).filter(Boolean).map((i) => (document.getElementById(i) || {}).textContent || '').join(' ');
