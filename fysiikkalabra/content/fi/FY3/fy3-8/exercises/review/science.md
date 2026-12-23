@@ -1,12 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5bd7e8e06877e01d
+CONTENT-HASH: d4a3843f23181385
 
 ## Blocking
 
 ## Polish
+- exercises.json (fy3-8-L2-11, option $10^{1}\,\text{m}$) — the feedback says "Taulukon potenssi", but the task gives $\alpha$ itself — say "Annetun kertoimen potenssi".
+- solutions.md (fy3-8-L2-11, Periaate) — the formula gives the free expansion; a real line is jointed or restrained (a C simplification) — optionally add "kun kiskot saavat laajentua vapaasti".
 
 ## Checked
-- Delta review. Minimum tube length: calculated 10,42 m, rounded up to 10,5 m, right for a minimum; tolerance 3 % (10,19–10,82 m) still accepts 10,4 m.
-- fy3-8-L3-04 recomputed: a) 12·10⁻⁶ · 25,0 · 44 = 13,2 mm; b) 30 − 12,0 = 18 mm; 15 mm lies between them, as c) needs. The field asks for one decimal, which 13,2 mm has.
-- The new rounding reasons (rail, ethanol 75,9 mm) are right.
-- Hash the same at the start and the end.
+- Delta: fy3-8-L2-11 only, the task's order-of-magnitude rule and the solution's mental estimate.
+- The rule in the task (factor over 3, next larger power) is the one the solution and the correct option's feedback use.
+- Mental estimate: $\alpha = 1{,}2\cdot10^{-5}$ goes to $10^{-5}$, $l_0$ is $10^{3}$, and $4\cdot10^{1}$ goes to $10^{2}$ since $4 > 3$. The product is $10^{0}\,\text{m}$. The old tenfold rounding error is gone, and "the more exact calculation confirms" is true.
+- Exact calculation recomputed: $12\cdot10^{-6}\cdot1000\cdot40 = 0{,}48\,\text{m} = 4{,}8\cdot10^{-1}\,\text{m}$, factor over 3, so $10^{0}\,\text{m}$, the keyed answer.
+- Reasonableness: $30$ and $50\,\text{K}$ give $0{,}36$ and $0{,}60\,\text{m}$; the factors $3{,}6$ and $6{,}0$ are both over 3, so $10^{0}\,\text{m}$ throughout. $1{,}2\,\text{cm}$ per kelvin is "about 1 cm".
+- Distractors under the same rule: $0{,}012\,\text{m}$ gives $10^{-2}$, $0{,}048\,\text{m}$ gives $10^{-1}$, $4{,}8\,\text{m}$ gives $10^{1}$. Each slip lands on its own option; one option and one reason are correct.
+- The 313 K reason gives $3{,}76\,\text{m}$, about $3{,}8\,\text{m}$, as its feedback says.
+- The law's condition holds: $40\,\text{K}$ is under about $100\,\text{K}$.
+- answers.py: its decade check agrees with my own computation.
+- The hash was the same at the start and the end.

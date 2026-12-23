@@ -328,7 +328,7 @@
         "model",
         "reasoning"
       ],
-      "text": "A steel railway line is $1\\,\\text{km}$ long in all. The temperature difference between a frosty winter day and a hot summer day is about $40\\,\\text{K}$. The change in length is $\\Delta l = \\alpha l_0 \\Delta T$, and for steel $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. First estimate in your head the order of magnitude by which the line lengthens from winter to summer. The order of magnitude means the nearest power of ten.",
+      "text": "A steel railway line is $1\\,\\text{km}$ long in all. The temperature difference between a frosty winter day and a hot summer day is about $40\\,\\text{K}$. The change in length is $\\Delta l = \\alpha l_0 \\Delta T$, and for steel $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. First estimate in your head the order of magnitude by which the line lengthens from winter to summer. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.",
       "answer": "$10^{0}\\,\\text{m}$",
       "unit": "",
       "tolerance": 0.02,

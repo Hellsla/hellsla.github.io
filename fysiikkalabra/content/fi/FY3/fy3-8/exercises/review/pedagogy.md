@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 5bd7e8e06877e01d
-
+CONTENT-HASH: d4a3843f23181385
 ## Blocking
 (none)
-
 ## Polish
-- content/fi/FY3/fy3-8/exercises/solutions.md:258 — the check uses 10,4 m, which the answer above rejects as too short (at least 10,5 m); it gives 9,98 mm, not quite 10 mm — use 10,42 m.
-
+- exercises.json fy3-8-L2-11, choice $10^{-1}$ m: with the stated rule, the likeliest way to pick it is $0.48 = 4.8\cdot10^{-1}$ with the rule ignored, but the feedback only names reading $\Delta T$ as 4 K. Add: "Jos sait $0{,}48\,\text{m}$, kerroin $4{,}8$ on yli $3$, joten suuruusluokka on $10^{0}\,\text{m}$."
+- solutions.md fy3-8-L2-11, head estimate: the step $4\cdot10^{1} \approx 10^{2}$ does not say why. Add: "Koska $4 > 3$, $4\cdot10^{1}$ pyöristyy arvoon $10^{2}$."
 ## Checked
-- Delta: length is now rounded up to 10,5 m with the lower-bound reason stated; tolerance 0,03 still accepts 10,4.
-- Rail-gap task now says to answer in millimetres to one decimal, matching answer 13,2.
-- Significant figures of the two expansion coefficients corrected to "kahden numeron arvoja".
-- Judged from the diff and solutions text; captures not opened.
+- Delta only: task's order-of-magnitude rule (threshold 3) and the solution's head-estimate paragraph.
+- The rule is stated before the student answers and does not disclose the answer.
+- Head estimate $10^{-5+3+2} = 10^{0}$ m agrees with 0.48 m and the key.
+- All distractors stay consistent under the new rule (0.012, 0.048, 4.8 m).
+- Range check 0.36–0.60 m gives the same order of magnitude.
+- No captures listed; none opened.

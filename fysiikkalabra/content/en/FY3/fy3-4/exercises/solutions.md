@@ -227,7 +227,7 @@ The force on the bottom part is seven times the force on the top part ($F_1 = 12
 ## fy3-4-L1-09
 **Given:** depth $h = 1.0\,\text{km}$, density of water $\rho = 1000\,\text{kg/m}^3$ (constant), $g = 9.81\,\text{m/s}^2$
 **Find:** the order of magnitude of the hydrostatic pressure $\rho g h$ in the unit $\text{Pa}$
-**Principle:** Hydrostatic pressure depends on the depth and the density, $\Delta p = \rho g h$. The order of magnitude is the nearest power of ten, so it is enough to calculate the pressure roughly and see which power of ten it is closest to.
+**Principle:** Hydrostatic pressure depends on the depth and the density, $\Delta p = \rho g h$. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten. It is therefore enough to calculate the pressure roughly.
 **Model answer:** Convert the depth into metres:
 
 $h = 1.0\,\text{km} = 1000\,\text{m}$

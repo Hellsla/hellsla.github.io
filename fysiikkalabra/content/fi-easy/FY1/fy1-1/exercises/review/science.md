@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a8642f37b24ee20c
-SCOPE: delta added-exercise from d972efe1d484b07f base a8afc1694213
+CONTENT-HASH: 2cad8cb1b3343abd
 
 ## Blocking
 
 ## Polish
-- exercises.json (fy1-1-L1-11, option $10^{4}$) — "neljä askelta" names the miscount but not where four comes from; a student may not recognise the slip. Optional: "eksponentit luettiin väärin (esim. $10^{-6}$:sta $10^{-10}$:een)".
+- solutions.md:168 (fy1-1-L2-06, Vastaus) — the reason given for $10^{21}$ is still that 9.46 is "closer to 10 than to 1", while the changed Principle uses the limit 3. Same result here, but as a general rule closeness fails for factors 3…5.5 (C) — write "the factor 9.46 is over 3".
+- exercises.json:156 (fy1-1-L1-11, option $10^{4}$) — "neljä askelta" names the miscount but not where four comes from — optional: name the misread exponent.
 
 ## Checked
-- Round-1 blocker fixed: option $10^{8}$ now names the error (atom taken as $10^{-12}\,\text{m} = 1\,\text{pm}$) and computes its consequence $N = 7\cdot10^{7}\approx10^{8}$; the wrong "melkein ytimen kokoinen" claim is gone.
-- Round-1 polish fixed: every wrong option names a reasoning error ($10^{4}$ exponent miscount, $10^{5}$ mantissa 7 dropped instead of rounded up, $10^{8}$ wrong atom size).
-- Recomputed: $N = 7\cdot10^{-5}/10^{-10} = 7{,}0\cdot10^{5}$, mantissa 7 → $10^{6}$; R1 holds (7 outside 2,5…3,5).
-- R2: extremes $5\cdot10^{-5}/1{,}1\cdot10^{-10} = 4{,}5\cdot10^{5}$ and $10^{-4}/0{,}9\cdot10^{-10} = 1{,}1\cdot10^{6}$, both $10^{6}$; ranges defensible (hair 50–100 µm, H atom ≈ $10^{-10}\,\text{m}$).
-- $10^{4}$ feedback: implied atom $7\cdot10^{-5}/10^{4} = 7\cdot10^{-9}\,\text{m}$, 70 × the H atom: right.
-- $10^{5}$ feedback: ratios $10^{6}/7\cdot10^{5} = 1{,}4$ and $7\cdot10^{5}/10^{5} = 7$: right.
-- Exactly one correct option, matching `answer`; solution solves $N = d_\text{hius}/d_\text{atomi}$ symbolically first, Järkevyys is a real range check.
-- answers.py assertion matches my values; inside FY1 scope (powers of ten, ratio).
-- Options are short ($10^{n}$ kpl) and fit 360 px.
-- Hash the same at start and end.
+- Delta: only the Principle of fy1-1-L2-06 changed ("nearest power of ten" → "a power of ten", limits about 3 kept). The rest was not reviewed again.
+- Recomputed with the factor-3 rule: human 1.7 → 10^0, Earth 1.27 → 10^7, Sun 1.39 → 10^9, Milky Way 9.46 → 10^21 m; difference 21 = key and answers.py.
+- The new Principle agrees with the task, the Substitution row and the reasonableness check (9.46e20/1.7 = 5.6e20 → 10^21).
+- fy1-1-L1-11 uses the same rule: N = 7·10^5, 7 > 3 → 10^6 = key.
+- answers.py runs. The hash was the same at the start and the end.
