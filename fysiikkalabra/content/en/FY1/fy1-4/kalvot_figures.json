@@ -1,0 +1,19 @@
+{
+ "Kärryn matka s ajan t funktiona: kuusi mittauspistettä, jotka eivät ole täsmälleen samalla suoralla.": "The distance s of a cart as a function of time t: six measured points that are not exactly on one straight line.",
+ "Kuvaajan osat: akselit, joiden päässä on suure ja yksikkö, tasavälinen asteikko ja mittauspisteet.": "The parts of a graph: axes with a quantity and unit at the end, an even scale and measured points.",
+ "suure ja yksikkö": "quantity and unit",
+ "Samat pisteet kahdella tavalla: murtoviiva seuraa myös mittausvirheitä (punainen katkoviiva), sovitettu suora kulkee pisteiden joukon keskeltä (musta).": "The same points in two ways: a broken line also follows the measurement errors (red dashed line), the fitted line runs through the middle of the points (black).",
+ "murtoviiva: ei näin": "broken line: not this",
+ "Kuusi pistettä, joista viisi on suoralla ja yksi selvästi sivussa.": "Six points, five on a line and one clearly off it.",
+ "Kaksi suoraa: toinen kulkee origon kautta (suoraan verrannolliset suureet), toinen leikkaa pystyakselin kohdassa b.": "Two lines: one passes through the origin (directly proportional quantities), the other crosses the vertical axis at b.",
+ "Suora on sovitettu pisteisiin ajan 1–6 s väliltä. Mitatulla alueella arviointi on interpolointia, alueen ulkopuolella suoran jatkaminen (katkoviiva) on ekstrapolointia.": "The line is fitted to points between 1 and 6 s. Estimating inside the measured range is interpolation; extending the line outside it (dashed) is extrapolation.",
+ "interpolointi": "interpolation",
+ "ekstra-": "extra-",
+ "polointi": "polation",
+ "Suora y = kx + b, k = 0,5 ja b = 1. Suoralta on valittu kaksi kaukana toisistaan olevaa pistettä P₁ = (2, 2) ja P₂ = (8, 5); kulmakolmion sivut ovat Δx = 6 ja Δy = 3.": "The line y = kx + b with k = 0.5 and b = 1. Two points far apart are chosen on the line, P₁ = (2, 2) and P₂ = (8, 5); the sides of the slope triangle are Δx = 6 and Δy = 3.",
+ "Matka-aikakuvaaja: suora kulkee pisteiden (2,0 s; 3,0 m) ja (6,0 s; 11,0 m) kautta.": "A distance–time graph: the line passes through (2.0 s; 3.0 m) and (6.0 s; 11.0 m).",
+ "Kaksi suoraa: nousevan suoran kulmakerroin on positiivinen, laskevan negatiivinen.": "Two lines: the rising line has a positive slope, the falling line a negative one.",
+ "Veden lämpötila T ajan t funktiona: kuusi mittauspistettä minuutin välein.": "Water temperature T as a function of time t: six measured points one minute apart.",
+ "Sovitettu suora, siltä luetut pisteet A = (0 min; 20 °C) ja B = (5,0 min; 60 °C) sekä 40 °C:n saavuttaminen ajassa 2,5 min.": "The fitted line, the points A = (0 min; 20 °C) and B = (5.0 min; 60 °C) read from it, and reaching 40 °C at 2.5 min.",
+ "Pisteet kaartuvat systemaattisesti suoran ympärillä: päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet alapuolella.": "The points curve systematically around the line: the end points are above it and the middle points below it."
+}
