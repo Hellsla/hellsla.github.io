@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 7156e91a98ec8121
+CONTENT-HASH: da6069ed30c39677
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi/FY4/fy4-9/exercises/exercises.json:392 — 2.5 m/s can be the full rectangle without the initial speed; the feedback does not say the rectangle is too large — add that the sloped ends are triangles, not full rectangles.
+- content/fi/FY4/fy4-9/exercises/exercises.json, palaute arvolle 2,5 — ei sano, että koko suorakulmio on liian suuri (aiempi) — lisää, että vinot päät ovat kolmioita.
 
 ## Checked
-- Delta packet with an empty diff: the hash equals the previous PASS report, so that judgement stands.
-- Task figure descriptions (tarkistus-kolmio, ex-potku) give the needed values and no answer.
+- "Lattialle jäävä pallo" is consistent through part c; "Vastauslaatikkoon tulee b-kohdan tulos" is now a full sentence.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).

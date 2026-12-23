@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5f2d6410921f4e7b
+CONTENT-HASH: d57920b954d385a1
 
 ## Blocking
 None.
@@ -8,6 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta review: the packet's diff is empty and the content hash equals the one passed before; the lesson path is unchanged.
-- Contact sheet 1 spot-checked (first screen, simulation, theory figures, worked example, predictions at 390 px): legible, nothing clipped seen.
-- No answer to the opening question or the predictions is shown before the student commits.
+- Diff: the summary now ties the sign of work to the direction of the force component; more precise.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

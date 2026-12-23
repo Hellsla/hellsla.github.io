@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 61e5bce8c210f727
+CONTENT-HASH: e6551c10e0121e64
 
 ## Blocking
 (none)
@@ -8,9 +8,8 @@ CONTENT-HASH: 61e5bce8c210f727
 (none)
 
 ## Checked
-- Delta: own 390 px element capture of task 2-10 from the built preview: task card with the new two-sentence definition, options, solution open (factor 8,8, 10^3 m agrees with the rule).
-- Solution text and formulas render, no KaTeX errors, nothing past the card; page width 390 px.
-- Only this changed card was opened; 1280 px and the rest of the set were not re-captured.
+- Changed spot at 390 px: the Järkevyys explanation of the metro distance (display equation renders, no overflow).
+- Own captures from the current preview/ build; 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 34f2df25e974d6fb
+CONTENT-HASH: 662b50eb1fd6951e
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- fi-easy: the changed experiment feedback opened by answering the question at 390 px (own capture).
-- fy4-10-intro-1280.png (review/shots); Pohjatiedot / Prior knowledge opened at 390 px.
-- Text reads naturally, maths renders, nothing clipped.
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the experiment feedback (vaunut vaihtavat nopeudet) and the Räjähdys explanation.
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

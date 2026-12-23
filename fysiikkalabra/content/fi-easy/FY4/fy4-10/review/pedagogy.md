@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 34f2df25e974d6fb
+CONTENT-HASH: 662b50eb1fd6951e
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- content/fi-easy/FY4/fy4-10/meta.json, "räjähdys" — "Yhdessä oleva systeemi" is unidiomatic — "Aluksi koossa oleva systeemi hajoaa osiin".
 
 ## Checked
-- Delta review: the only change is the feedback of the 'both conserved' conclusion option; it now compares E_k' with the initial 0.072 J, which makes the comparison explicit and repairs the misconception.
-- Nothing disclosed earlier than before (the feedback is gated on commitment).
+- Diff: the explosion explanation now covers momentum staying the same in general (not only from rest) and the growth of kinetic energy; feedback wording clearer.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

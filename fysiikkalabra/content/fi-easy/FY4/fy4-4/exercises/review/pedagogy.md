@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 577784e032939fca
+CONTENT-HASH: 3be49da97b979642
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json (fy4-4-L2-10) — suuruusluokan sääntö on kysymyksen jälkeen, joten kysymys ei ole viimeisenä — siirrä kaksi sääntölausetta ennen virkettä "Arvioi ensin päässä, ...".
+- exercises.json (fy4-4-L2-10) — carried over: the order-of-magnitude rule follows the question — put the two rule sentences first.
 
 ## Checked
-- Diff: the rule in the task and the solution matches the factor 1.5, the feedback ("alle 3") and the answer 10^5 N.
-- The rule gives the convention without disclosing the answer.
-- Finnish and reading level are fine; text-only change, captures not opened.
+- Diff (L2): "oikeudenmukainen" replaced by "reilu eli tulokseen vaikuttaa vain tutkittava suure"; correct plain wording.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

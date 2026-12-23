@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: edb31bf021e7e9fb
+CONTENT-HASH: d79afe759365990f
 
 ## Blocking
 None.
@@ -9,7 +9,6 @@ None.
 - content/fi-easy/FY4/koe/solutions.md (fy4-k7 d) — carried over: $v^2 = 2as$ uses $a$ as a magnitude without saying so — say that $a$ is the magnitude of the deceleration.
 
 ## Checked
-- Both earlier findings resolved: the k4 c second box states the change in the coefficient once, and k7 d reads $v^2 = 2as$ again, consistent with the positive $a = v^2/(2s)$.
-- k4 a accepted route: $0 = v^2 + 2as$ is consistent with $-\mu mg = ma$.
-- Rest of the diff (k2 c accepted route, k4 d friction assumption, k7 c unrounded value): no new disclosure; points, levels and workload unchanged.
-- Judged on the diff; unchanged tasks rest on the earlier PASS.
+- Diff: the k5 common-mistake line now states the actual error (whole original momentum of wagon A taken as the change); clearer and physically right.
+- Diff: the task now says "Valoportin kohdalta palikka liukui vielä", a concrete starting point instead of "Tämän kohdan jälkeen".
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0006451fe6b8af50
+CONTENT-HASH: f44f44bee0b105e5
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md — a rewritten Kaava step runs several equations in one paragraph; it reads fine, splitting is optional.
+- [Minor] solutions.md — a long Kaava step runs several equations in one paragraph (earlier polish); splitting is optional.
 
 ## Checked
-- Delta (solutions.md Kaava rewrite, SigmaF = ma per axis). Opened at 1280 px in content/fi-easy/FY4/fy4-5/review/shots/: fy4-5-open-exercises-L3-1280-3.png, fy4-5-open-exercises-L3-1280-10.png. Other hunks read from the diff.
-- Principle, derived formula, then substitution; formulas render cleanly, nothing clipped, layout intact. Hash unchanged at the end.
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the Järkevyys and Kaava sentences. The figure description change (figures.json) was found in the HTML; it is not visible text.
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

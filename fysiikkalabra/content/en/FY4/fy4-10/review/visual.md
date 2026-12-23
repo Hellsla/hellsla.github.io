@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5ded4123f2dd8138
+CONTENT-HASH: fcbf224bfd956a78
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json, changed feedback at 390 px — the range "0.029–0.048 J" breaks after the dash — keep the range together if edited again.
+(none)
 
 ## Checked
-- en: the changed experiment feedback opened by answering the question at 390 px (own capture).
-- fy4-10-intro-1280.png (review/shots); Pohjatiedot / Prior knowledge opened at 390 px.
-- Text reads naturally, maths renders, nothing clipped.
+- Changed spot: inquiry feedback on equal-mass carts. It is quiz feedback not shown until answered; wording checked in the built preview's page data and in the diff (not seen rendered). The 390 px capture opened shows the neighbouring model answer only.
+- Own captures from the current preview/ build; 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

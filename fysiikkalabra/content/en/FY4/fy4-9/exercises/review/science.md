@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 33b310f298c7dc63
+CONTENT-HASH: c4ab3672cf1cbf1d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the diff was judged in the current file, with task, figure data and solution.
-- L2-08 recomputed: $I=5.4$ N·s, mean force $450$ N; mistakes $900$, $5.4$ and $5400$ (area in N·ms) match their feedbacks.
-- L3-01 recomputed: $I=48$ N·s, $v=3.0$ m/s; mistakes $2$ ($v_0$ left out), $3.5$ (rectangle), $2.25$ (triangle) and $48$ (impulse) match.
-- L3-01 mistake $2.5$ has two sources, $60/24$ (rectangle without $v_0$) and $1.0+36/24$ (plateau only); the two-part feedback serves both and is true in both.
-- No mistake value lies inside the band of the right answer or of another mistake.
-- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
-- Hash 33b310f298c7dc63 at start and end.
+- L3-05: "the ball that stays on the floor" is what part c asks (no clay ball in the task); v₂ = 0 is right. Own script for the numbers that the changed lines carry or rest on; −4.905 and 3.924 m/s, Δp 5.297 kg·m/s, 447.3 N; part c 2.943 kg·m/s, 251.1 N. All agree; the weight is included in both.
+- Jump estimate: the added sentence that the net force is the sum of the support force and the weight is right (vector sum); F = Δp/Δt = 6.2 kN is the net force, the floor force about 6.9 kN. Consistent with the Reasonableness.
+- Hash the same at start and end. Delta only; captures not opened (text change).

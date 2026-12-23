@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5ded4123f2dd8138
+CONTENT-HASH: fcbf224bfd956a78
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the feedback of one wrong option in the tape experiment.
-- Recomputed (m1 = 0.40 kg, v = 0.60 m/s, m2 = 0.20/0.40/0.60 kg): E_k = 0.072 J before; 0.048, 0.036 and 0.0288 J after. The range 0.029–0.048 J is right.
-- The new wording compares the column E_k' with the initial value, which is the right comparison; past tense for "before the collision" is consistent.
-- The option stays wrong and the feedback names the right reason: momentum is conserved, kinetic energy is not.
+- Recomputed (m1 = 0.40 kg, 0.60 m/s; m2 = 0.20, 0.40, 0.60 kg): v2' = 0.80, 0.60, 0.48 m/s and v1' = 0.20, 0, -0.12 m/s; p = 0.240 kg m/s and Ek = 0.072 J on every row, as the feedback says.
+- Equal masses: v1' = 0 and v2' = 0.60 m/s, so the two carts do exchange velocities with each other. The new wording is right; one cart 'exchanging velocity' was unclear.
+- Only the delta was judged; the rest stands on the previous PASS. Hash the same at the start and the end.

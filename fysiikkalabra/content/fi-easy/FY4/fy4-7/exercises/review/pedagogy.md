@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e4d70c4b4c8c13bd
+CONTENT-HASH: ee76d2f6ecb56777
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta review: significant-figure justification in L1 (240 kJ) now rests on the speed 20,0 m/s, a clearer rule for the student than the two-digit reading of 1200 kg.
-- L3 reasonableness: 'slightly over motorway speed' matches 126 km/h.
-- Energy check: 0,56898 N times 0,50 m = 0,284 J; -0,330 - 0,284 = -0,614 J; the rounding chain is now followable. No task or answer changed.
+- Diff: "neliöjuurella" matches the formula; "Myös keskinopeus" removes a false causal claim. No task or answer changed.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

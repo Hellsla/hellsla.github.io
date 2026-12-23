@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7156e91a98ec8121
+CONTENT-HASH: da6069ed30c39677
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- The packet's diff is empty and the hash equals the version I passed (7156e91a98ec8121): nothing to re-judge, the previous PASS stands.
-- Hash the same at the start and the end.
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.
+- L3-05: "the ball that stays on the floor" is what part c asks (no clay ball in the task); v₂ = 0 is right. Own script for the numbers that the changed lines carry or rest on; −4.905 and 3.924 m/s, Δp 5.297 kg·m/s, 447.3 N; part c 2.943 kg·m/s, 251.1 N. All agree; the weight is included in both.
+- exercises.json: "Vastauslaatikkoon tulee …" changes no physics.
+- Hash the same at start and end. Delta only; captures not opened (text change).

@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: af8740b5a1122c62
+CONTENT-HASH: a8932b394a246b27
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: `mistakes`, the L3 sledge principle and the wording around the L2-09 answer.
-- L2-09: (588.6 - 550)/60 = 0.643 m/s²; mistakes 9.167 (N/m) and 38.6 (net force) match their feedback.
-- L3-02: a = 1.143 m/s² for 2.0 s gives 2.29 m/s; mistakes 1.143, 3.43 (axis time 3.0 s) and 17.33 (N/m times 2) are right.
-- Sledge: L = 16.33 m; at that greatest length it stops 5.0 m before the fence (d = 20.0 m), as the text now says.
-- L1-05 figure: not to scale is stated, only the coefficient 0.15 and the angle symbol are shown; answer 8.53° cannot be read from it.
-- Hash af8740b5a1122c62 at start and end.
+- L1-04 Reasonableness: 6 m/s : 0.8 m/s² = 7.5 s; the units are now right (before, "6 s : 0.8"). 3 m/s · 7.5 s = 22.5 m, exact value 22.94 m: both fit "about 23 m".
+- Hash the same at start and end. Delta only; captures not opened (text change).

@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e4d70c4b4c8c13bd
+CONTENT-HASH: ee76d2f6ecb56777
 
 ## Blocking
+(none)
 
 ## Polish
 - [Minor] solutions.md, tennis-ball task (11-23) d) — uses 0,56898 N while a) shows 0,569 N, with no word about the unrounded value — add "pyöristämättömällä arvolla" / "with the unrounded value".
+(Polish lines carried from the previous report; not re-checked.)
 
 ## Checked
-- Own 390 px captures of the built fi-easy page with solutions open: cards 11-1, 11-20 and 11-23 (all three changed places).
-- New significant-figure sentence, "slightly over motorway speed" clause and the aligned E0′, E4′ rows render cleanly, nothing clipped.
+- Delta: own 390 px element captures from the built preview of the changed spots, details opened: "sen neliöjuurella" and "Myös keskinopeus".
+- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

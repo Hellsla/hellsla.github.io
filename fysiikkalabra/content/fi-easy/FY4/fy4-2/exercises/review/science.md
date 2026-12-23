@@ -1,15 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 61e5bce8c210f727
+CONTENT-HASH: e6551c10e0121e64
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the order-of-magnitude sentence in the task and the text changes in solutions.md, read from git.
-- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
-- L1-10 recomputed: ½·70·25 = 875 m = 8.75·10² → 10³ m; at 22 and 28 s the same. Wrong options 2.8, 70 and 2.19·10⁴ go to 10⁰, 10² and 10⁴ by the same rule.
-- solutions.md L1-09 (Jupiter): "ilmanvastus jätetään huomiotta" agrees with the task, which ignores air resistance; √(40/24.79) = 1.270 s, answer unchanged.
-- No answer, unit or tolerance changed; one right option remains.
-- Captures opened: none (a text change).
-- Hash the same at the start and the end.
+- L3-02: in uniform acceleration from or to rest the train covers half of the distance at full speed: 150 of 300 m and 112.5 of 225 m. The new sentence is right.
+- Own script for the numbers that the changed lines carry or rest on; 1425 − 262.5 = 1162.5 m, equal to the answer.
+- Hash the same at start and end. Delta only; captures not opened (text change).

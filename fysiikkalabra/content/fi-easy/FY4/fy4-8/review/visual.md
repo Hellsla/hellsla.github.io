@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5f2d6410921f4e7b
+CONTENT-HASH: d57920b954d385a1
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig-3-390 (work signs) — the $\overline{v}$ labels sit tight against the velocity arrowheads — move them a few units right.
+- [Minor] fig-3 (work signs, unchanged, not re-captured) — v labels sit tight against the arrowheads — move them a few units right.
 
 ## Checked
-- Packet diff is empty; captures retaken: contact-1, top-390, intro-1280, fig-3-390.
-- Opening, simulation frames, theory figures and worked example on the contact sheet: no clipping or overflow seen.
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the Tiivistelmä bullet on positive and negative work, with its neighbours.
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

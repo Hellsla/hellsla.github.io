@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 0688d4a4bbfd9084
+CONTENT-HASH: e47df0061318ac01
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, k4 “Also accepted” — “In part a a solution” reads as a doubled word — write “In part a, a solution”.
-- [Minor] koe, Sijoitus rows at 390 px (carried over) — stacked unit fractions (m/s, m/s²) are small inside nested fractions — write the unit once on the result row.
 - [Minor] k6 force-plate graph (carried over) — the “+” and “−” area marks are small — enlarge to label size.
 
 ## Checked
-- Full: own 390 px captures of tasks k1–k7 with all boxes open from the en preview, viewed as column sheets; spot crops of the changed lines.
-- Figures inspected: k1 a graphs, k1 e free-body options, k1 h F–t, k2 v–t, k3 crate diagram, k6 F–t, k7 a–t (close-ups from the fi page; same drawings seen in this language's sheets).
-- Changed lines render: k2 accepted route, k3 wording, k4 a equation, k4 c criterion, k4 d prompt, k7 c given value.
-- The preview predates the last edit (13:44 UTC): the doubled k4 c phrase was checked against the current tasks.json (it occurs once) and, for fi and fi-easy, in the page with the duplicate removed; k7 d principle now reads v² = 2as in the source, the earlier passed text.
-- No KaTeX errors, page width 390 px, no figure or table past the edge. 1280 px not captured.
+- Full mode, limited pass: 390 px captures of all seven figures and of the changed sentence on wagon B. The rest of the page was not re-opened; it rests on the previous full visual PASS, and only that sentence changed since. No KaTeX errors, page width 390 px.
+- Own captures from the current preview/ build; 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

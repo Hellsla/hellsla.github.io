@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e51c1a1ee96ed585
+CONTENT-HASH: 931a8aa0ac078f0b
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] solutions.md, tennis-ball task (11-23) d) — uses 0.56898 N while a) shows 0.569 N — say it is the unrounded value.
+- [Minor] solutions.md, task 11-23 d) — 0.56898 N while a) shows 0.569 N (unchanged, earlier polish) — say it is the unrounded value.
 
 ## Checked
-- Own 390 px captures of the built en page with solutions open: cards 11-1, 11-20 and 11-23 (all three changed places).
-- New significant-figure sentence, "slightly over motorway speed" clause and the aligned E0′, E4′ rows render cleanly, nothing clipped.
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the square-root Conversions sentence and the mean-speed sentence.
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b5d49c8c68677db0
+CONTENT-HASH: 955053f5042eec74
 
 ## Blocking
 
 ## Polish
-- fy4-s3 d, Principle — a velocity changes "only when a force acts" — "only when the net force is not zero".
-- fy4-s3 e — the computed value is called a lower limit; that holds only for the one assumption named — name it in the same sentence.
-- fy4-s3 b — the energy "goes into crumpling the metal" — say that it becomes internal energy.
+- fy4-s3 d, Principle (carried over): a velocity changes "only when a force acts" — "only when the net force is not zero".
+- fy4-s3 b (carried over): the energy "goes into crumpling the metal" — say that it becomes internal energy.
 
 ## Checked
-- Tasks, solutions, rubrics and answers.py read; numbers compared with the Finnish version: no differences.
-- Own script, fy4-s1: a₀ = 0.449 m/s², μ = 0.030, 0.045 and 0.024, and the accepted ranges. All agree.
-- Own script, the other tasks: 17.2 N, 29.1 N, 13.57 m/s, 13.64 m/s = 49.1 km/h, 4455 N = 6.7mg. All agree.
-- Friction during the collision has an impulse of 2605 N·s, 11 %: leaving it out is stated and reasonable.
-- Rubric points add up in every part: 3+3+5+3+5, 3+4+3+4 and 4+4+3+3+2.
-- The new first-person criteria ask only what the task asks and the solution shows. The accepted calculator fit and μ from 0.022 to 0.026 are right.
-- Each alternative under the accepted methods is valid, and it says which criterion it fills.
-- Figures viewed as drawn by figures.py: lines, forces and momentum arrows agree with the tasks. Every source note says that the data are calculated from models or made up.
-- Scope: FY4 motion, forces, friction and momentum, with energy from FY2; no later physics.
-- Hash the same at the start and the end.
+- The version passed earlier (b5d49c8c68677db0) was rebuilt from git: since then two sentences changed. They were judged; the rest rests on the earlier review.
+- fy4-s1 d, Principle: the conclusion holds if the difference exceeds the uncertainty and the error sources cannot reverse it: right, and the model answer shows both.
+- fy4-s2 d: "suunnitella riittävän vahvaksi" explains the brake design rightly; the rubric (prepare for the greater speed) still fits the question.
+- Own script, main results: μ = 0.030 and 0.045, reading error 0.002; 17.2 m/s, 29.1 N, 13.57 m/s; 7.86 m/s, 13.64 m/s, 4455 N, friction impulse 2605 N·s. All agree with answers.py.
+- No number, unit, point or criterion changed.
+- Hash the same at start and end. Delta only; captures not opened (text change).

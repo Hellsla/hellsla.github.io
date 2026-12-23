@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 34d3e95a886bf484
+CONTENT-HASH: 80469b75b8af6dcc
 
 ## Blocking
 None.
@@ -8,7 +8,5 @@ None.
 None.
 
 ## Checked
-- Delta only; unchanged content rests on the previous PASS.
-- L1-08 and L2-02 statements and solutions now name static friction, which fits braking as hard as the grip allows; data and answers unchanged.
-- The L1-09 ABS comparison now writes $\mu_0$, resolving the earlier Polish finding; locked wheels keep $\mu$.
-- No captures needed.
+- No-collision condition now compares distance plus the front car's braking distance with the rear car's stopping distance (reaction included), matching the inequality; clearer than before.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).

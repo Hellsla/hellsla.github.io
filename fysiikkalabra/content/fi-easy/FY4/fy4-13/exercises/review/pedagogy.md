@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 673f5270e9e286a1
+CONTENT-HASH: e62cdb16fadd14f2
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: new mistake feedback on the two graph tasks (fy4-13-L2-09, L3-06).
-- Values match recognisable errors (acceleration as tension, cart weight, final speed for acceleration, a divided by m; total mass, sign error) and none overlaps the accepted answer.
-- Feedback names the error and points to the next step without giving the answer.
+- Added condition ("Jos se vetäisi kovemmin") makes the argument followable; naming the weight and T in the last sentence removes the ambiguous "voimien erotus".
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).

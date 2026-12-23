@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d0c5dc6fba314d97
+CONTENT-HASH: b7876d884f3e7a1f
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked
-- Only the change was re-checked (caller's brief); the rest rests on the previous PASS.
-- The hint's "joulet kilojouleiksi" is the correct spelling; nothing else in it changed.
+- Diff: the exit-ticket answer now defines F in W = Fs as the component along the motion; repairs a possible misreading.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

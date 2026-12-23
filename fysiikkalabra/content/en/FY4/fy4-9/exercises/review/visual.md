@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 33b310f298c7dc63
+CONTENT-HASH: c4ab3672cf1cbf1d
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Own Playwright captures at 390 px from preview/en/fy4-9.html: both changed task cards (figure, input, longest feedback open), viewed on contact sheets.
-- All 8 new mistake values entered and Tarkista/Check pressed: each shows its own feedback, no KaTeX errors, page width stays 390 px. Only those feedbacks shown in the captures were inspected visually; the others were read as rendered text and in the diff.
-- Delta only; wider layouts not captured.
+- Delta: own 390 px element captures from the built preview of the changed spots, details opened: "ball that stays on the floor" (Find, explanation c) and the net-force assumption; other rows of that change judged from the diff.
+- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

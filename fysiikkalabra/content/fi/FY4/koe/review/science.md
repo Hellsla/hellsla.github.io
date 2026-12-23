@@ -1,21 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 79782d76f0780c8a
+CONTENT-HASH: 4b8f113100c9f127
 
 ## Blocking
 
 ## Polish
-- content/fi/FY4/koe/solutions.md:450 (k7 b, not new) — a small speed at the end is not in itself why the acceleration is small; the foam's force is — say that the force of the foam is small at the start and the end.
-- content/fi/FY4/koe/solutions.md k7 d (carried over) — F in the work principle is the net stopping force, in c the force of the helmet — say so.
-- content/fi/FY4/koe/solutions.md k5 (carried over) — the second common mistake is unclear.
+- solutions.md:450 (k7 b, carried over) — a small speed at the end is not in itself why the acceleration is small — say that the force of the foam is small at the start and the end.
+- solutions.md k7 d (carried over, not re-examined) — F in the work principle is the net stopping force, in c the force of the helmet — say so.
 
 ## Checked
-- The files were edited during this review: the packet has hash 1a1bed5c0a76d05f. In that version k4 c, criterion 2 had its new phrase twice. Both the packet text and the present files were compared line by line; only that line differs, and it is now right. The verdict is for the present version.
-- All tasks, solutions and criteria read; every number recomputed in one script with own formulas, and all agree.
-- k2 c, new alternative: ½·0.95·8.0² = 30.4 m and 7.6·6.0 = 45.6 m, together 76 m, inside 75–77 m.
-- k4 a, alternative: with a = −μg, 0 = v² + 2as gives μ = v²/(2gs) = 0.249; the signs are now consistent.
-- k4 c: the speed alone changes μ by 0.010 (4 %), the distance by 0.005 (2 %). k4 d: the task now asks for the assumption that criterion 3 marks.
-- k7 c: 5.425/0.0090 = 603 m/s², F = 3063 N; 600 would give 3.0 kN, so the note on 603 is needed. k7 d: 2280 m/s², margin 7 %.
-- Osa 1: one right option in each item; every distractor's reason is right.
-- Force diagrams k1 e (A right, B–D one error each) and k3 a judged from figures.py and the Finnish captures, which are from an earlier version; the figure code is not in this diff.
-- Criteria sum to each part's points (20, 4 × 15, 2 × 20).
-- Hash of the present version the same before and after the comparison.
+- k5 c, common mistake: taking wagon A's whole original momentum as the change gives 24 000 kg * 1.5 m/s : 0.80 s = 45 kN instead of 27 kN. It is a real error, now stated clearly, and agrees with the solution (21 600 N s : 0.80 s).
+- Delta: with practice.py's own hash function commit 74fb528ca8 gives exactly the hash of my previous PASS; its diff to the present files is only the line(s) judged here. The rest stands on that PASS and was not recomputed.
+- Only the delta was judged; the rest stands on the previous PASS. Hash the same at the start and the end.

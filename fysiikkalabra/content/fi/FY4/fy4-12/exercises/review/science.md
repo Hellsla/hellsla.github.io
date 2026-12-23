@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e5167536aa29d01b
+CONTENT-HASH: ab69c82a12f3f6af
 
 ## Blocking
 
 ## Polish
-- L3-04: the margin 33 m is computed from the unrounded 267 m, while the answer now says 270 m; one word could say so (optional).
+- (carried over, not re-examined) L3-04: the margin 33 m is computed from the unrounded 267 m, while the answer now says 270 m; one word could say so (optional).
 
 ## Checked
-- Delta: L3-04 answer and its rounding reason (fi-easy also the principle).
-- L3-04 recomputed: relative distance 27 m, t = 6.0 s, car 147 m, oncoming car 120 m, sum 267 m.
-- 270 m is a lower limit rounded up, so it stays on the safe side; key 267 with 2 % accepts 270.
-- End speed 29 m/s = 104 km/h; 33 m at 49 m/s is about 0.7 s.
-- The needed gain is gap + truck + car; the three languages agree.
-- Hash e5167536aa29d01b at start and end.
+- L3-05: t is now counted from t = 0 at the stop line everywhere (statement, part b, answer), so the bicycle's passing and the car's passing cannot be mixed up. The car starts at 1.5 s, as in the solution.
+- Recomputed: t = 8.74 s, x = 52.5 m, car 14.5 m/s = 52 km/h (with 5.975 m/s: 8.72 s, 52.1 m, 14.4 m/s). The answer 52 m and 8.7 s stand.
+- Only the delta was judged; the rest stands on the previous PASS. Hash the same at the start and the end.

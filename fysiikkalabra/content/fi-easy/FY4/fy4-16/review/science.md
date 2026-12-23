@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d0c5dc6fba314d97
+CONTENT-HASH: b7876d884f3e7a1f
 
 ## Blocking
 
 ## Polish
-- inquiry.json:139, Answer: "koska tulos on erotus" gives only part of the reason: 650/60.0 = 10.8 m/s² is known to one decimal, so 10.8 − 9.81 = 1.0 m/s² (carried from the previous report).
+- content/fi-easy/FY4/fy4-16/inquiry.json, Answer "koska tulos on erotus" (carried over): gives only part of the reason for the figures.
 
 ## Checked
-- Scope of this pass: only the change since the last PASS was re-checked; the rest of the lesson was not reviewed or recomputed again.
-- inquiry.json:266, third hint: "jouleet" → "joulet", a spelling correction; no number, symbol, unit or step changed.
-- The hint's physics holds: the losses mgh and ½m(v₁² − v₂²) are both positive in the descent and are added, then J → kJ.
+- exit-ticket.json: W = Fs with F named as the component along the motion is right; the support force has no such component, so its work is zero. It affects indirectly through μN: right.
+- meta.json `prior`: Σ**F** = m**a**, L sin α, N = mg cos α, F = μN and terminal speed (air resistance balances the weight) are right for the slope and the parachute.
+- Hash the same at start and end. Delta only; captures not opened (text change).

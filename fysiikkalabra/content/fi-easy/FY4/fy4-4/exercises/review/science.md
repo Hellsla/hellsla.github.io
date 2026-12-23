@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 577784e032939fca
+CONTENT-HASH: 3be49da97b979642
 
 ## Blocking
 
 ## Polish
-- (carried) exercises.json:354 (L2-10, reason F = mg): the weight is said to be about 26 times the force, but the ratio is 26.5 (3.924·10⁶ / 1.481·10⁵). — Write 27.
+- content/fi-easy/FY4/fy4-4/exercises/exercises.json, L2-10 (carried over): the weight is 26.5 times the force — "27" or "about 26" is only rounding.
 
 ## Checked
-- Delta only: the order-of-magnitude sentence in the task and in the solution's Principle.
-- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
-- L2-10 recomputed: 1.48·10⁵ N → 10⁵ N; at 50 and 70 s the same. Wrong options 148, 1.48·10⁴ and 5.33·10⁵ N go to 10², 10⁴ and 10⁶ by the same rule.
-- No answer, unit or tolerance changed; one right option remains.
-- Captures opened: none (a text change).
-- Hash the same at the start and the end.
+- The (1/m, a) task: the explanation of a fair test (only the studied quantity affects the result) is right and does not give away which quantities are kept constant.
+- No number, answer or unit changed.
+- Hash the same at start and end. Delta only; captures not opened (text change).

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f64c699410b0bf6a
+CONTENT-HASH: 9ddd9b8c92d95201
 
 ## Blocking
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/12-fi-easy-*.png).
-- Tasks 3-12 (wrong-answer feedback, solution) and 3-20: answer chip and Vastaus now about 270 m with the rounding reason; formulas render, aligned rows, no clipping.
-- 1280 px not re-captured for this delta.
+- Changed spots at 390 px: the start-time sentence, question b), the overtaking answer and the cyclist answer (wording and layout good).
+- Own captures from the current preview/ build; 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

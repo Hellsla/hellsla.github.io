@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d0c5dc6fba314d97
+CONTENT-HASH: b7876d884f3e7a1f
 
 ## Blocking
+(none)
 
 ## Polish
-
+(none)
 
 ## Checked
-- Delta: one word in a hint, "jouleet" to "joulet"; correct Finnish. Judged from the diff and the source file; no captures opened, and a one-letter change does not alter the layout.
+- Changed spot at 390 px: exit-ticket answer 'Työ on W = Fs, missä F on …' (renders, clear).
+- Own captures from the current preview/ build; 1280 px not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

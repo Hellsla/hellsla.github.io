@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 33b310f298c7dc63
+CONTENT-HASH: c4ab3672cf1cbf1d
 
 ## Blocking
 None.
 
 ## Polish
-- content/en/FY4/fy4-9/exercises/exercises.json:392 — 2.5 m/s can be the full rectangle without the initial speed; the feedback does not say the rectangle is too large. — Add that the sloped ends are triangles, not full rectangles.
+- content/en/FY4/fy4-9/exercises/exercises.json, feedback for value 2.5 — does not say a full rectangle is too large (earlier finding) — add that the sloped ends are triangles.
 
 ## Checked
-- New feedback, L2-08 (900, 5.4, 5400) and L3-01 (2, 3.5, 2.25, 2.5, 48): values reproduce the errors; answer not disclosed.
-- Translated feedback matches the Finnish meaning; language is correct and plain.
-- Text-only change; captures not opened.
+- "The ball that stays on the floor" replaces "clay ball" consistently in part c, which keeps it apart from the clay ball of the other task; net force now named as support force plus weight.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).

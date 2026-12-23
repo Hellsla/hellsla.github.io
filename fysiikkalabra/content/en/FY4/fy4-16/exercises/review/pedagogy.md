@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 3e6d1a47b9e6c3cd
+CONTENT-HASH: e3f7f37817a71390
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: new mistake feedback on the two lift tasks; each value is a plausible slip and repairs it without giving the answer.
-- Sled solution now states the sled stops 5.0 m before the fence, which matches the given condition.
+- Toppling-time estimate now carries units (6 m/s : 0.8 m/s^2 = 7.5 s), correct and easier to follow.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).

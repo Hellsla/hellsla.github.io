@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 123a56dff3d093b4
+CONTENT-HASH: 6662a831f3f1cf9a
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta review: the only change is the feedback of the 'both conserved' conclusion option; it now compares E_k' with the initial 0.072 J, which makes the comparison explicit and repairs the misconception.
-- Nothing disclosed earlier than before (the feedback is gated on commitment).
+- Diff: conclusion feedback now says "samanmassaiset vaunut vaihtavat nopeudet keskenään"; clearer, still gated on commitment.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.

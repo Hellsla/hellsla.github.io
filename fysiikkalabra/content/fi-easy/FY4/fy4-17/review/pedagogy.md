@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 7e47be89b04d2c7c
+CONTENT-HASH: b5e841f637f057d2
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Delta: the wood-absorbs-water feedback now says plainly that in the model the cube takes in no water.
-- It still addresses the chosen misconception with the buoyancy and weight comparison.
+- Diff: the air-buoyancy limitation is now a clear sentence; "osittain elohopeassa" avoids the wrong "under water" picture for mercury. Nothing disclosed earlier.
+- Delta review judged on the changed lines; the rest rests on the earlier PASS.
