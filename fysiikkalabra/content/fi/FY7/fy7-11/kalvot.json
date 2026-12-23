@@ -1,6 +1,6 @@
 {
   "title": "Dispersio: prisma ja sateenkaari",
-  "calc": {"sin_p": "sqrt(3)/2/1.5143", "sin_v": "sqrt(3)/2/1.5302", "ex2_v": "3.00e8/1.3375/1e8", "ex2_lam": "486/1.3375"},
+  "calc": {"x70": "70*pi/180", "s70": "x70 - x70**3/6 + x70**5/120 - x70**7/5040 + x70**9/362880 - x70**11/39916800", "sin_p": "s70/1.5143", "sin_v": "s70/1.5302", "z_p": "sin_p/sqrt(2*(1 + sqrt(1 - sin_p**2)))", "a_p": "2*(z_p + z_p**3/6 + 3*z_p**5/40 + 5*z_p**7/112 + 35*z_p**9/1152 + 63*z_p**11/2816)*180/pi", "z_v": "sin_v/sqrt(2*(1 + sqrt(1 - sin_v**2)))", "a_v": "2*(z_v + z_v**3/6 + 3*z_v**5/40 + 5*z_v**7/112 + 35*z_v**9/1152 + 63*z_v**11/2816)*180/pi", "d_a": "a_p - a_v", "ex2_v": "3.00e8/1.3375/1e8", "ex2_lam": "486/1.3375"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY7 · luku 11", "fig": "kalvo/title",
      "keys": ["Taitekerroin riippuu **aallonpituudesta**", "Prisma erottaa valkoisen valon **värit**", "Sateenkaari syntyy **vesipisaroissa**"],
@@ -35,38 +35,40 @@
        {"p": "Se taittuu, mutta **ei hajoa** uusiksi väreiksi."},
        {"p": "Värit ovat valmiina valkoisessa valossa. Prisma vain **erottaa** ne."}
      ],
-     "notes": "Isaac Newtonin koe 1660-luvulta. Kysy ennen paljastusta: mitä toisesta prismasta tulee ulos?"},
+     "notes": "Isaac Newtonin koe 1660-luvulta. Kysy ennen paljastusta: mitä toisesta prismasta tulee ulos? Kuvassa värien ero on liioiteltu."},
 
     {"type": "muistiinpano", "id": "taittumislaki", "title": "Jokainen väri taittuu omalla kertoimellaan", "pen": true,
      "left": [
        {"p": "Taittumislaki ilmasta aineeseen:", "f": false},
        {"math": "\\sin \\alpha_1 = n(\\lambda) \\sin \\alpha_2", "main": true},
-       {"symbols": [["$\\alpha_1$", "tulokulma"], ["$\\alpha_2$", "taitekulma"], ["$n(\\lambda)$", "taitekerroin"], ["$\\lambda$", "aallonpituus"]]},
+       {"symbols": [["$\\alpha_1$", "tulokulma"], ["$\\alpha_2$", "taitekulma"], ["$n(\\lambda)$", "taitekerroin"], ["$\\lambda$", "aallonpituus tyhjiössä"]]},
        {"p": "Suurempi $n$: pienempi taitekulma eli suurempi suunnanmuutos."}
      ],
-     "right": [{"fig": "kalvo/surface", "f": false}]},
+     "right": [{"fig": "kalvo/surface", "f": false}],
+     "notes": "Kuvassa värien ero on liioiteltu."},
 
     {"type": "esimerkki", "id": "esim1", "title": "Valkoinen valo kruunulasiin", "box": "Esimerkki 1", "cols": "c46", "pen": false,
      "left": [
-       {"p": "Valkoinen valo tulee ilmasta kruunulasilevyyn tulokulmassa $60{,}0^\\circ$. $n_\\text{p} = 1{,}5143$ ja $n_\\text{v} = 1{,}5302$.", "f": false},
+       {"p": "Valkoinen valo tulee ilmasta kruunulasilevyyn tulokulmassa $70{,}0^\\circ$. $n_\\text{p} = 1{,}5143$ ja $n_\\text{v} = 1{,}5302$.", "f": false},
        {"p": "**a)** Kuinka suuret ovat punaisen ja violetin taitekulmat?", "f": false},
        {"p": "**b)** Kuinka suuri kulma säteiden välille syntyy?", "f": false}
      ],
-     "right": [{"fig": "kalvo/surface-task", "f": false}]},
+     "right": [{"fig": "kalvo/surface-task", "f": false}],
+     "notes": "Kuvassa värien ero on liioiteltu."},
 
     {"type": "ratkaisu", "id": "ratk1", "title": "Ratkaisu: kaksi väriä lasissa", "box": "Ratkaisu 1", "cols": "c64", "pen": true,
      "left": [
        {"h": "a) Kumpikin väri noudattaa taittumislakia"},
        {"math": "\\sin \\alpha_2 = \\frac{\\sin \\alpha_1}{n}", "main": true},
-       {"math": "\\sin \\alpha_\\text{p} = \\frac{\\sin 60{,}0^\\circ}{1{,}5143} = {n:sin_p:5}"},
-       {"math": "\\sin \\alpha_\\text{v} = \\frac{\\sin 60{,}0^\\circ}{1{,}5302} = {n:sin_v:5}"},
-       {"math": "\\alpha_\\text{p} = {n:ex-p:4}^\\circ, \\quad \\alpha_\\text{v} = {n:ex-v:4}^\\circ"},
+       {"math": "\\sin \\alpha_\\text{p} = \\frac{\\sin 70{,}0^\\circ}{1{,}5143} = {n:sin_p:5}"},
+       {"math": "\\sin \\alpha_\\text{v} = \\frac{\\sin 70{,}0^\\circ}{1{,}5302} = {n:sin_v:5}"},
+       {"math": "\\alpha_\\text{p} = {n:a_p:4}^\\circ, \\quad \\alpha_\\text{v} = {n:a_v:4}^\\circ"},
        {"h": "b) Erotus pyöristämättömistä kulmista"},
-       {"math": "\\Delta\\alpha = \\alpha_\\text{p} - \\alpha_\\text{v} = {n:ex-ero:2}^\\circ"},
-       {"answer": "$\\alpha_\\text{p} = {n:ex-p:3}^\\circ$, $\\alpha_\\text{v} = {n:ex-v:3}^\\circ$, $\\Delta\\alpha = {n:ex-ero:2}^\\circ$"}
+       {"math": "\\Delta\\alpha = \\alpha_\\text{p} - \\alpha_\\text{v} = {n:d_a:2}^\\circ"},
+       {"answer": "$\\alpha_\\text{p} = {n:a_p:3}^\\circ$, $\\alpha_\\text{v} = {n:a_v:3}^\\circ$, $\\Delta\\alpha = {n:d_a:2}^\\circ$"}
      ],
      "right": [{"fig": "kalvo/surface-sol", "f": false}],
-     "notes": "Järkevyys: molemmat kulmat ovat alle tulokulman, ja violetin kulma on pienempi. Ero on alle puoli astetta."},
+     "notes": "Järkevyys: molemmat kulmat ovat alle tulokulman, ja violetin kulma on pienempi. Ero on alle puoli astetta. Kuvassa värien ero on liioiteltu."},
 
     {"type": "muistiinpano", "id": "poikkeama", "title": "Prisma: kaksi taittumista", "cols": "c46", "pen": false,
      "left": [
@@ -125,14 +127,14 @@
        {"p": "Punaisen ympyrä on suurempi: **punainen ulkona**, violetti sisällä."}
      ],
      "right": [{"fig": "fy7-11/observer", "f": false}],
-     "notes": "Jokainen katsoja näkee oman sateenkaarensa: silmään tulee eri pisaroista eri väriä."},
+     "notes": "Jokainen katsoja näkee oman sateenkaarensa: silmään tulee eri pisaroista eri väriä. Kuvan kulmat eivät ole mittakaavassa."},
 
     {"type": "tilanne", "id": "korkeus", "title": "Milloin sateenkaaren voi nähdä?", "cols": "c64",
      "left": [{"fig": "kalvo/height", "f": false}],
      "right": [
        {"p": "Aurinko on korkeudella $h$, joten vastapiste on $h$ horisontin **alapuolella**."},
        {"math": "\\text{huippu} = 42^\\circ - h"},
-       {"p": "Jos $h > 42^\\circ$, kaarta ei näy tasaiselta maalta."}
+       {"p": "Jos $h > 42^\\circ$, pääkaarta ei näy tasaiselta maalta."}
      ],
      "notes": "Kysy: mihin aikaan päivästä sateenkaaria näkyy keskikesällä, ja miksi?"},
 

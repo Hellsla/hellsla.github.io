@@ -50,15 +50,18 @@ def _option(kind):
     f.path(f"M{n(T[0])},{n(T[1])} L{n(B2[0])},{n(B2[1])} L{n(B1[0])},{n(B1[1])} Z", GLASS, INK, 3)
     P, Q = (T[0] - 52, T[1] + 90), (T[0] + 50, T[1] + 87)
     beam(f, (0, P[1] + 42), P)
-    beam(f, P, Q)
     if kind == "C":
+        beam(f, P, Q)
         beam(f, Q, along(Q, direction(22), 225))
         f.tex(300, 325, r"\text{valkoinen}", "middle")
     else:
         angles = {"A": (43, 10), "B": (10, 43), "D": (32, -22)}[kind]      # red, violet (svg degrees, down positive)
-        for a, col, name in zip(angles, (RED, VIOLET), ("punainen", "violetti")):
-            E = along(Q, direction(a), 205)
-            f.line(Q[0], Q[1], E[0], E[1], col, 5)
+        heights = (150, 172) if angles[0] < angles[1] else (172, 150)       # where red, violet meet the right face
+        for a, y, col, name in zip(angles, heights, (RED, VIOLET), ("punainen", "violetti")):
+            R = (T[0] + (y - T[1]) * 0.5 / 0.866, y)
+            f.line(P[0], P[1], R[0], R[1], col, 5)
+            E = along(R, direction(a), 205)
+            f.line(R[0], R[1], E[0], E[1], col, 5)
             if a != min(angles): at = (min(E[0], 340), E[1] + 36)
             elif a > 0: at = (345, Q[1] - 36)                        # above both rays
             else: at = (min(E[0], 340), E[1] - 30)
@@ -124,22 +127,22 @@ def _surface(fid, label, mode):
     f.rect(0, O[1], 600, 260, GLASS)
     f.line(0, O[1], 600, O[1], INK, 2.5)
     f.line(O[0], 20, O[0], O[1] + 190, MUTED, 2.5, "9 7")
-    S = (O[0] - 230 * math.sin(math.radians(60)), O[1] - 230 * math.cos(math.radians(60)))
+    S = (O[0] - 230 * math.sin(math.radians(70)), O[1] - 230 * math.cos(math.radians(70)))
     beam(f, S, O, 10)
     page.arrowhead(f, along(S, page.unit(O[0] - S[0], O[1] - S[1]), 125), page.unit(O[0] - S[0], O[1] - S[1]), INK, 22)
     ends = []
     for nn, col in ((1.40, RED), (1.75, VIOLET)):                   # spread exaggerated (the label says so)
-        b = math.asin(math.sin(math.radians(60)) / nn)
-        E = (O[0] + 235 * math.sin(b), O[1] + 235 * math.cos(b))
+        b = math.asin(math.sin(math.radians(70)) / nn)
+        E = (O[0] + 215 * math.sin(b), O[1] + 215 * math.cos(b))
         f.line(O[0], O[1], E[0], E[1], col, 4); page.arrowhead(f, E, page.unit(E[0] - O[0], E[1] - O[1]), col, 20)
         ends.append((math.degrees(b), E, col))
-    page.arc(f, O, 66, 210, 270, INK, 2.5)
+    page.arc(f, O, 66, 200, 270, INK, 2.5)
     (bp, Ep, _), (bv, Ev, _) = ends
     f.tex(590, O[1] - 36, r"\text{ilma}", "end")
     f.tex(20, O[1] + 40, r"\text{lasi}", "start")
-    f.tex(Ep[0] + 16, Ep[1] - 8, r"\text{punainen}", "start", RED)
+    f.tex(Ep[0] + 10, Ep[1] - 8, r"\text{punainen}", "start", RED)
     f.tex(Ev[0] - 14, Ev[1] + 32, r"\text{violetti}", "end", VIOLET)
-    a1 = r"60{,}0^\circ" if mode == "task" else r"\alpha_1"
+    a1 = r"70{,}0^\circ" if mode == "task" else r"\alpha_1"
     f.tex(O[0] - (74 if mode == "task" else 55), O[1] - 92, a1, "middle")
     if mode == "theory":
         page.arc(f, O, 90, 90, 90 - bp, INK, 2.5)
@@ -157,7 +160,7 @@ def surface():
 
 
 def surface_task():
-    return _surface("kal711-surft", "Valkoinen valo tulee ilmasta kruunulasiin tulokulmassa 60,0 astetta. Punainen ja "
+    return _surface("kal711-surft", "Valkoinen valo tulee ilmasta kruunulasiin tulokulmassa 70,0 astetta. Punainen ja "
                     "violetti säde taittuvat eri kulmiin. Värien ero on piirretty todellista suuremmaksi.", "task")
 
 
