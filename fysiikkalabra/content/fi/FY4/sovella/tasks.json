@@ -131,7 +131,7 @@
           "id": "e",
           "kind": "graph",
           "points": 5,
-          "text": "Piirrä lisämittauksen $(v, a)$-kuvaaja. Määritä kuvaajasta kiihtyvyys, joka hiihtäjällä olisi ilman ilmanvastusta, ja arvioi sen avulla, kuinka paljon ilmanvastus muutti c-kohdan kitkakerrointa $\\mu_\\text{A}$. Poistaisiko laskujen toistaminen tämän virheen?",
+          "text": "Piirrä lisämittauksen $(v, a)$-kuvaaja. Määritä kuvaajasta kiihtyvyys, joka hiihtäjällä olisi ilman ilmanvastusta, ja arvioi sen avulla, kuinka paljon ilmanvastus muutti c-kohdan kitkakerrointa $\\mu_\\text{A}$. Poistaisiko mäenlaskujen toistaminen tämän virheen?",
           "answer": [
             {
               "name": "a0",
