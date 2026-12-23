@@ -326,7 +326,7 @@
   {
    "id": "fy4-9-L2-10",
    "level": 2,
-   "text": "Hyppäät noin $1{,}0\\,\\text{m}$:n korkeudelta kovalle lattialle. Pysähdyt jalat jäykkinä noin $0{,}05\\,\\text{s}$:ssa. Massasi on $70\\,\\text{kg}$, ja ilmanvastus jätetään huomiotta. Arvioi ensin päässä, minkä suuruusluokan keskimääräinen kokonaisvoima pysäyttää sinut. Suuruusluokka on lähin kymmenpotenssi.",
+   "text": "Hyppäät noin $1{,}0\\,\\text{m}$:n korkeudelta kovalle lattialle. Pysähdyt jalat jäykkinä noin $0{,}05\\,\\text{s}$:ssa. Massasi on $70\\,\\text{kg}$, ja ilmanvastus jätetään huomiotta. Arvioi ensin päässä, minkä suuruusluokan keskimääräinen kokonaisvoima pysäyttää sinut. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
    "kind": [
     "model",
     "reasoning"

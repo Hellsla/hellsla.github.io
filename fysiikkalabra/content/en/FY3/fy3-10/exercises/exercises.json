@@ -350,7 +350,7 @@
     {
       "id": "fy3-10-L2-10",
       "level": 2,
-      "text": "Estimate in your head the amount of substance $n$ of the air in a classroom. Estimate the room's volume from its length, width and height. Take the pressure to be $10^{5}\\,\\text{Pa}$ and the temperature room temperature, and use the equation of state $pV = nRT$ with $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. The order of magnitude means the nearest power of ten.",
+      "text": "Estimate in your head the amount of substance $n$ of the air in a classroom. Estimate the room's volume from its length, width and height. Take the pressure to be $10^{5}\\,\\text{Pa}$ and the temperature room temperature, and use the equation of state $pV = nRT$ with $R = 8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.",
       "kind": [
         "model",
         "reasoning"

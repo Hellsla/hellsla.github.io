@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dc92bb68991dad59
+CONTENT-HASH: a729dadc5cd9e9d4
 
-Kierros 2 (delta). Muutetut kohdat p-15 (uusi tekstitehtävä, `figure` poistettu), p-10, p-25 (toleranssi 0.03) ja p-19 (virhearvo 883238400 = 4182 · 1,2 · 88 · 2000, oikein) tarkistettu fi, en ja fi-easy: LaTeX ja tyypografia kunnossa, kielet vastaavat toisiaan. JSON jäsentyy. Kuvaosuus 11/28 (39 %), yli 25 %.
+Delta: uudet mistakes-palautteet, p-2, p-24 (2 uutta kohtaa); fi, en, fi-easy. Arvioitu vain palautteiden kieli, LaTeX, desimaalipilkku/piste ja näkyvän palautteen asettelu (diff ja kuvakaappaukset). LaTeX renderöityy, fi ja fi-easy käyttävät pilkkua ja en pistettä, palaute rivittyy ilman leikkautumista tai ylivuotoa.
+Avatut kuvat: fi ja fi-easy: kaikki 390 px; en: p-2 390 px; p-2 1280 px kolmella kielellä.
 
 ## Blocking
 (ei mitään)
 
 ## Polish
-- [Minor] p-19: ratkaisun 221 s voisi pyöristää kahteen merkitsevään numeroon (220 s); toleranssi hyväksyy molemmat.
-- [Minor] p-15 fi: "Johtumisessa lämpö kulkisi aineessa ilman, että aine itse liikkuu" -> "Johtumisessa lämpö kulkee aineessa, mutta aine itse ei liiku."
+(ei mitään)

@@ -137,7 +137,7 @@
     {
       "id": "fy4-6-L1-10",
       "level": 1,
-      "text": "Jääkaappi on paikallaan vaakasuoralla lattialla. Sen massa on noin $100\\,\\text{kg}$. Lepokitkakerroin jääkaapin ja lattian välillä on noin $0{,}5$. Arvioi ensin päässä, minkä suuruusluokan vaakasuoran voiman tarvitset vähintään, jotta jääkaappi lähtee liikkeelle.",
+      "text": "Jääkaappi on paikallaan vaakasuoralla lattialla. Sen massa on noin $100\\,\\text{kg}$. Lepokitkakerroin jääkaapin ja lattian välillä on noin $0{,}5$. Arvioi ensin päässä, minkä suuruusluokan vaakasuoran voiman tarvitset vähintään, jotta jääkaappi lähtee liikkeelle. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

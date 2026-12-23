@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2cebd03595221588
+CONTENT-HASH: 05cc4ef186d9675e
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 2cebd03595221588
 - none
 
 ## Checked
-- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
-- Viewed: opening text "at about −269 °C"; sign, unit and wrapping are right. No overflow or KaTeX error.
+- Delta (work queue 5d): captures current for the hash; contact-1 of the unit; own renders of the changed boxes from the built preview at 390 and 1280 px.
+- The Q feedback: wraps well before "="; no KaTeX error or overflow.
 
-## Scores
+## Scores (not re-judged)
 illustrations 4 · typography 5 · English 4 · accessibility 4

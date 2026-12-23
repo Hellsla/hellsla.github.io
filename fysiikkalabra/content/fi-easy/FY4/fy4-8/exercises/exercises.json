@@ -154,7 +154,7 @@
     {
       "id": "fy4-8-L1-10",
       "level": 1,
-      "text": "Sukeltaja lähtee levosta viiden metrin hyppytornin reunalta ja putoaa vapaasti vedenpintaan. Tornin korkeus on noin $5{,}0\\,\\text{m}$. Ilmanvastus jätetään huomiotta. Arvioi ensin päässä, minkä suuruusluokan nopeudella sukeltaja osuu veteen. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Sukeltaja lähtee levosta viiden metrin hyppytornin reunalta ja putoaa vapaasti vedenpintaan. Tornin korkeus on noin $5{,}0\\,\\text{m}$. Ilmanvastus jätetään huomiotta. Arvioi ensin päässä, minkä suuruusluokan nopeudella sukeltaja osuu veteen. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

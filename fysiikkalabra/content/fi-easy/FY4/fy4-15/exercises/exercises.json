@@ -301,7 +301,7 @@
     {
       "id": "fy4-15-L2-11",
       "level": 2,
-      "text": "Tuuli puhaltaa nopeudella $50\\,\\text{km/h}$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY). Arvioi ensin päässä, minkä suuruusluokan teho on tuulessa yhden neliömetrin läpi virtaavalla ilmalla. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Tuuli puhaltaa nopeudella $50\\,\\text{km/h}$. Ilman tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY). Arvioi ensin päässä, minkä suuruusluokan teho on tuulessa yhden neliömetrin läpi virtaavalla ilmalla. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

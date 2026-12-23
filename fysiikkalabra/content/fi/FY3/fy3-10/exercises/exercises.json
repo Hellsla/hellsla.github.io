@@ -350,7 +350,7 @@
     {
       "id": "fy3-10-L2-10",
       "level": 2,
-      "text": "Arvioi päässä ilman ainemäärä $n$ luokkahuoneessa. Arvioi huoneen tilavuus sen pituudesta, leveydestä ja korkeudesta. Oleta paineeksi $10^{5}\\,\\text{Pa}$ ja lämpötilaksi huoneenlämpötila. Käytä tilanyhtälöä $pV = nRT$, $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "text": "Arvioi päässä ilman ainemäärä $n$ luokkahuoneessa. Arvioi huoneen tilavuus sen pituudesta, leveydestä ja korkeudesta. Oleta paineeksi $10^{5}\\,\\text{Pa}$ ja lämpötilaksi huoneenlämpötila. Käytä tilanyhtälöä $pV = nRT$, $R = 8{,}31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}}$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

@@ -36,7 +36,7 @@ $$. Vastauksessa on kolme merkitsevää numeroa kuten puoliintumisajassa.
 **Muunnokset:** Lopuksi $1\,\text{Sv} = 1000\,\text{mSv}$.
 **Sijoitus:** Sienestäjä syö $1047{,}6\,\tfrac{\text{Bq}}{\text{kg}} \cdot 5{,}0\,\text{kg} = 5238\,\text{Bq}$, joten $H = 5238\,\text{Bq} \cdot 1{,}3 \cdot 10^{-8}\,\tfrac{\text{Sv}}{\text{Bq}} = 6{,}81 \cdot 10^{-5}\,\text{Sv} = 6{,}81 \cdot 10^{-5} \cdot 1000\,\text{mSv} = 0{,}0681\,\text{mSv}$. Osuus on $0{,}0681\,\text{mSv} : 5{,}9\,\text{mSv} = 0{,}0115 = 1{,}15\,\%$.
 **Vastaus:** Sienestäjä saa sienistä noin $0{,}068\,\text{mSv}$:n annoksen. Vastauksessa on kaksi merkitsevää numeroa kuten massassa $5{,}0\,\text{kg}$ ja annoskertoimessa. Annos on noin $1\,\%$ suomalaisen keskimääräisestä vuosiannoksesta.
-**Järkevyys:** Annos on noin seitsemän hammasröntgenkuvan annos. Yhden kuvan annos on noin $0{,}01\,\text{mSv}$. Annos on pieni verrattuna radoniin, jonka osuus on keskimäärin noin $3\,\text{mSv}$. Tämä sopii siihen, että sienet ovat Suomessa vain pieni annoksen lähde.
+**Järkevyys:** Annos on noin seitsemän hammasröntgenkuvan annos. Yhden kuvan annos on noin $0{,}01\,\text{mSv}$. Annos on pieni verrattuna radoniin, jonka osuus on keskimäärin noin $4\,\text{mSv}$. Tämä sopii siihen, että sienet ovat Suomessa vain pieni annoksen lähde.
 
 ### d)
 **Annettu:** pitoisuus $A = 1047{,}6\,\text{Bq}$ yhdessä kilogrammassa (b-kohta), $T_{1/2} = 30{,}1\,\text{a}$, $1\,\text{a} = 3{,}156 \cdot 10^{7}\,\text{s}$, atomin massa $m_\text{a} = 137\,\text{u}$, $1\,\text{u} = 1{,}66 \cdot 10^{-27}\,\text{kg}$

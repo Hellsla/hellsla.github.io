@@ -332,7 +332,7 @@ The acceleration is $2.0\,\text{m/s}^2$ in the direction of the pushing force, t
 
 ## fy4-4-L2-10
 **Asked:** the order of magnitude of the horizontal net force $F$ acting on the train.
-**Principle:** By Newton's second law the net force is mass times acceleration, $F = ma$. The acceleration is uniform, so $a = \Delta v : \Delta t$. The order of magnitude is the nearest power of ten (a factor below $3$ rounds down).
+**Principle:** By Newton's second law the net force is mass times acceleration, $F = ma$. The acceleration is uniform, so $a = \Delta v : \Delta t$. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
 **Assumptions.** Mass $m \approx 400\,\text{t} = 4.0\cdot10^{5}\,\text{kg}$ (given). The speed changes from $0$ to $80\,\text{km/h}$ in $60\,\text{s}$ (given; a reasonable range is $50\ldots70\,\text{s}$). The acceleration is uniform and horizontal, and the net force is the horizontal force that accelerates the train.
