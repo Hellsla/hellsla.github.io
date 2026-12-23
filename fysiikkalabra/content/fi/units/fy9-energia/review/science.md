@@ -1,11 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2e999059e0e3ca7e
+CONTENT-HASH: dc0b3102ef6a4144
+
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
-- Ei estäviä.
+None.
 
 ## Polish
-- `unit.md` rivi 232: teksti sanoo 198 MW, kuva sen alla 198,5 MW (tarkka 198,45). Opettajan hyväksymä muotoilu sallii tämän; "noin 198 MW" tai 198,5 MW olisi yhtenäinen.
+None.
 
 ## Checked
-Delta: 450 = 202,5 + 247,5; 202,5 = 198,5 + 4,0; 50 + 247,5 + 4,0 + 198,5 = 500; hyötysuhde 0,397 ≈ 0,40. Kuvan luvut ja aria-label täsmäävät.
+- s4 a: 2.0 MWh : 1.2 MW = 1.7 h; the new sentence (production must match consumption at every moment) agrees with the principle line and the second criterion.
