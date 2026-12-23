@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 563f23020ab31b49
+CONTENT-HASH: afd14e48ba4f073d
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] inquiry.json howto — two sentences in a row with "myös", and the arrow keys do not move the compass in screen directions (at 0° the up key moves it east) — "Voit myös vetää kompassia hiirellä tai sormella. Näppäimistöllä valitse ensin kompassi. Ylös- ja alas-nuolet muuttavat etäisyyttä. Vasen ja oikea nuoli muuttavat suuntaa."
-- [Minor] inquiry.json prediction feedback — "nopeammin kuin kääntäen verrannollisesti etäisyyteen tai sen neliöön" is heavy for Selkeä suomi — "Jos kenttä olisi kääntäen verrannollinen etäisyyteen tai sen neliöön, se heikkenisi paljon hitaammin."
-- [Minor] lang/fi-easy.json fy7-1 "selite" and "kuva_alt" — mention only mouse or finger — add the arrow keys.
-- [Minor] sim.js compass handle — accessible name is just the two slider labels, value text is bare numbers ("11, 15") — name the compass and give units.
+- [Minor] figures opt-needle-* at 390 px: each card is about 300 px tall with much empty space in the drawing, so the four options cannot be compared at a glance. Crop the viewBox margins and the compass–magnet gap.
+- [Minor] figures opt-needle-*: which needle end is north rests on red and a slight pointed shape; the student meets this before the simulation's note. Add to the question "Neulan punainen, kärkinen pää on pohjoispää."
+- [Minor] inquiry.json prediction feedback (carried): "nopeammin kuin kääntäen verrannollisesti etäisyyteen tai sen neliöön" is heavy for Selkeä suomi. Fix: "Jos kenttä olisi kääntäen verrannollinen etäisyyteen tai sen neliöön, se heikkenisi paljon hitaammin."
 
 ## Checked
-- Delta. Opened sim-390, sim-1280, stage-tutki-390-1; keyboard operation of the compass handle (arrows write r and φ).
-- preview/fi-easy was built before the last wording fix (old "suoraan verrannollinen" text). Not rebuilt: the current source sentences were substituted into the loaded page in the browser; checked the solution at 390 px (wraps cleanly). The prediction feedbacks show only after measurements; their wording was judged from the diff.
+- Delta: Ennuste 2 with layout "figures" and four option figures (figures.json, inquiry.json).
+- The stored fi-easy captures are stale; nothing was rebuilt. I captured the card from the existing preview/fi-easy into the scratchpad with Playwright, at 390 and 1280 px, before and after answering.
+- Opened: 390 answered, 1280 unanswered.
+- Finnish labels fit; options and figures agree; 1 column at 390, 2×2 at 1280; nothing clipped; no KaTeX errors or page overflow.
+- Aria-labels read from the built page; they match the drawings.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

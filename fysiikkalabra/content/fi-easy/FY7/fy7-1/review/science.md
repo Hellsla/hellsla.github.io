@@ -1,21 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 563f23020ab31b49
+CONTENT-HASH: afd14e48ba4f073d
 
 ## Blocking
 
 ## Polish
-- inquiry.json:349 — "Kulma pohjoisesta on itäkomponentin ja pohjoiskomponentin suhde": the ratio is the tangent of the angle — "Kulman tangentti on itäkomponentin ja pohjoiskomponentin suhde".
-- inquiry.json:263 — "kokonaiskentän suuntaiseksi eli kenttäviivan suuntaiseksi": in exp-1 (Earth's field on) the needle does not follow the drawn lines, which are the magnet's own — "kokonaiskentän kenttäviivan suuntaiseksi".
+- inquiry.json:354 — "Kulma pohjoisesta on itäkomponentin ja pohjoiskomponentin suhde": the ratio is the tangent of the angle — "Kulman tangentti on itäkomponentin ja pohjoiskomponentin suhde".
+- inquiry.json:268 — "kokonaiskentän suuntaiseksi eli kenttäviivan suuntaiseksi": in exp-1 the needle does not follow the drawn lines, which are the magnet's own — "kokonaiskentän kenttäviivan suuntaiseksi".
 - lesson.md:86 — "Kuumenna rautaa riittävän kuumaksi" reads as an instruction to heat iron to 770 °C — "Kun rauta kuumennetaan riittävän kuumaksi, noin …".
-- lesson.md:113 — the caption says each filing turns along the field but not that it becomes magnetised, which is why it turns — "Jokainen pieni rautahippu magnetoituu ja kääntyy kentän suuntaan".
+- lesson.md:113 — the caption does not say that each filing becomes magnetised, which is why it turns — "Jokainen pieni rautahippu magnetoituu ja kääntyy kentän suuntaan".
 
 ## Checked
-- My own two-pole model, one script: exp-1 B_m 30.0 / 15.5 / 9.15 / 2.87 µT and θ 65.0 / 47.9 / 33.2 / 11.6° at 10/12/14/20 cm; ratio 10.449 (stated 10.4; readouts 10.3, inside the tolerance).
-- Exp-2: θ = 90°, 13°, −90°, 167°, 90° at φ = 0°, 45°, 90°, 135°, 180°. Each experiment locks everything except the varied parameter, and simState gives `theta` and `Bm`.
-- Worked example 17.9 → 18 µT, total 22.7 µT; components 14.3 and 50.0 µT; formula figure 24.4 µT at 55.0°; pysähdy 50 µT.
-- virhe 22.8 µT, 52.1°; siirto 37.6°, mistakes 55.0°, 59.0°, 52.4° each matched to its error; exit ticket 5000 µT, 96 times; kertaus 500 m.
-- Simulation run in the fi-easy preview: 128 states (r, φ, magnet direction, Earth on/off) match my model in B_m and θ; the needle settles at θ; no page errors.
-- The changed howto sentence is true: dragging sets r and φ (16 cm, 90°), ↑ ↓ change r by 1 cm, ← → turn φ by 15°.
-- Figures: domains, bar field (S to N inside), Earth (S near geographic north), vector sum, inclination, like poles with a zero in the gap; all agree with their texts.
-- Every choice item has exactly one correct option, and each distractor's feedback gives the right reason.
-- Pole naming agrees in theory, misconceptions, summary and check-1; every formula and number equals the standard Finnish lesson; no para- or diamagnetism.
+- Option figures judged from the shared generator and the Finnish captures (this version has no captures of them): needle west, south, north, east, each as its option says.
+- The figures differ only in the needle, use the same pole colours as the simulation and give no verdict.
+- Prediction 2 has exactly one correct option: my two-pole model gives θ = −90° at φ = 90° without Earth's field; the three distractors are wrong for the reasons their feedback gives.
+- Exp-1 recomputed: B_m 30.0 / 15.5 / 9.15 / 2.87 µT, θ 65.0 / 47.9 / 33.2 / 11.6° at 10/12/14/20 cm; ratio 10.45 (10.3 from the readouts, inside the tolerance).
+- Exp-2 recomputed: θ = 90°, 13°, −90°, 167°, 90° at φ = 0°, 45°, 90°, 135°, 180°.
+- virhe 22.8 µT, 52.1°; siirto 37.6° with mistakes 55.0°, 59.0°, 52.4°; B_h 14.3 and B_v 50.0 µT; total of 14 and 20 µT 24.4 µT at 55.0°.
+- sim.js on disk (code read, not run this round) uses the same two-pole field and scale as my model.
+- Shared drag helper with this sim (code read): r and φ are clamped and snapped to the sliders, φ wraps over 360°, and a slider locked by an experiment is not written, so both experiments still isolate their varied parameter; the howto text agrees.
