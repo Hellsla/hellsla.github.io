@@ -217,7 +217,7 @@ F = \gamma \frac{M m}{r^2}
 
 <!-- vaihe -->
 
-**Järkevyys.** Pyöristetyillä luvuilla $7 \cdot 10^{-11} \cdot \tfrac{6 \cdot 10^{24} \cdot 7 \cdot 10^{22}}{(4 \cdot 10^{8})^2}\,\text{N} \approx 1{,}8 \cdot 10^{20}\,\text{N}$, joten suuruusluokka on oikea. Voima on valtava, mutta Kuun kiihtyvyys on silti vain $a = \tfrac{F}{m} \approx 2{,}7 \cdot 10^{-3}\,\text{m/s}^2$, koska Kuun massa on suuri.
+**Järkevyys.** Pyöristetyillä luvuilla $7 \cdot 10^{-11} \cdot \tfrac{6 \cdot 10^{24} \cdot 7 \cdot 10^{22}}{(4 \cdot 10^{8})^2}\,\text{N} \approx 1{,}8 \cdot 10^{20}\,\text{N}$, joten suuruusluokka on oikea. Voima on valtava, mutta Kuun kiihtyvyys on silti vain $a = \tfrac{F}{m} = \gamma \tfrac{M}{r^2} \approx 2{,}7 \cdot 10^{-3}\,\text{m/s}^2$, koska Kuu on kaukana Maasta. Kuun oma massa supistuu pois.
 
 ## Yleinen virhekäsitys
 ”Maa vetää Kuuta voimakkaammin kuin Kuu Maata, koska Maa on paljon suurempi.” Gravitaatio on vuorovaikutus, joten Newtonin kolmannen lain mukaan voimat ovat aina yhtä suuret ja vastakkaissuuntaiset. Massojen ero näkyy kiihtyvyyksissä: sama voima kiihdyttää kevyempää kappaletta enemmän. Toinen yleinen käsitys on, että gravitaatio loppuu ilmakehän yläpuolella. Se kuitenkin vain heikkenee etäisyyden kasvaessa: esimerkiksi $300\,\text{km}$:n korkeudella kentän voimakkuus on vielä noin $8{,}9\,\text{m/s}^2$.

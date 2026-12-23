@@ -122,17 +122,21 @@
  {
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],1); I(R[1],1); I(R[2],10);",
   "expr": "window.simState.uF",
-  "expected": 0.5,
+  "expected": 200,
   "tol": 0.001,
-  "note": "force scale bar: 0,667 µN gets the 0,5 µN step (arrow 67 px)"
+  "note": "one fixed force scale (10 t and 10 t at 2 m is 175 px): the bar is 200 µN for every pair of masses"
  },
  {
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],2);",
   "expr": "window.simState.uF",
-  "expected": 1000,
+  "expected": 200,
   "tol": 0.001,
-  "note": "force scale bar: 1670 µN gets the 1000 µN step (arrow 83 px)"
+  "note": "force scale bar: the same 200 µN bar at the largest force (arrow 175 px)"
  },
+{"setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],3);", "expr": "window.simState.LF", "expected": 77.78, "tol": 0.05, "note": "same masses, 3 m: 175·(2/3)² px"},
+{"setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],6);", "expr": "window.simState.LF", "expected": 19.44, "tol": 0.05, "note": "same masses, twice as far: a quarter of the arrow"},
+{"setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],2); I(R[2],4);", "expr": "window.simState.LF", "expected": 8.75, "tol": 0.05, "note": "koe 1: 83,4 µN"},
+{"setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],4);", "expr": "window.simState.LF", "expected": 43.75, "tol": 0.05, "note": "koe 1: five times the mass, five times the arrow"},
  {
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],2); document.querySelector('#sim-root button').click(); I(R[2],5); I(R[2],8);",
   "expr": "window.simState.npts",

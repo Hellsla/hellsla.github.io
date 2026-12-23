@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 868be97319692030
+CONTENT-HASH: cd84700621d71f1d
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi/FY5/fy5-5/inquiry.json (koe-2) — the only evidence for prediction 2 is folded into the closed "Lisää tutkittavaa" box — mark it "core": true so it stays in view.
-- content/fi/FY5/fy5-5/lesson.md (Ydinajatus, after the apple paragraph) — the Artemis photo adds no explanation of the force pair and separates that paragraph from the acceleration text — move it to the end of the section.
+- content/fi/FY5/fy5-5/lesson.md:143 — Ungrammatical Cavendish sentence. "Henry Cavendish määritti vuonna 1798 Maan keskitiheyden mittaamalla lyijypallojen välistä heikkoa gravitaatiovuorovaikutusta."
+- content/fi/FY5/fy5-5/inquiry.json:342 (`siirto`, mistake 6378) — Argues with g, which the lesson marks syventävä. Write "koska $F \\propto \\tfrac{1}{r^2}$".
+- assets/sims/fy5/fy5-5/sim.js:75 (`record`) — Koe 2's "Alkutila" leaves a graph point at r = 4,0 m that the student never chose (masses are set before r), although Käyttöohje says points come from visited distances. Record only after all preset values are set, or clear the graph then.
+- assets/sims/fy5/fy5-5/sim.js (force arrows) — At 390 px, Koe 1's start-state forces (83,4 µN) are small red triangles inside the rocks, hard to compare by length. The readout and labels carry the evidence. A longer fixed narrow-layout force scale would help, if it still fits at r = 2 m.
 
 ## Checked
-- Opening question answered: equal forces, unequal accelerations.
-- Both predictions can be refuted by the recorded values; feedback names the evidence and repairs the misconception.
-- Sim at 390 px: force and acceleration arrows distinct, scales and colours explained.
-- Field-strength material is labelled deepening and is outside the core goals.
-- Worked example staged; siirto, three checks and exit ticket test the slot goals.
+- Slot goals covered: gravitation law, weight, field (marked syventävä), cosmic structures. The opening question is answered.
+- Both predictions precede the evidence; each experiment varies one quantity and its readings discriminate between the options.
+- Pohjatiedot (closed) names prerequisites without answering the predictions.
+- Conclusion asks for reasoning from the recorded tables; option feedback names the misconception.
+- Sim moved at 390 px (m1 = 1 and 10 t, r = 2, 6, 10 m): readings, arrows and graph behave sensibly.
+- Worked example is staged in seven steps and can be followed.
+- Theory figures sit beside their paragraphs at 1280 px; no wall of text.
+- Tarkista and exit ticket test core ideas with followable solutions; workload fits one lesson.
