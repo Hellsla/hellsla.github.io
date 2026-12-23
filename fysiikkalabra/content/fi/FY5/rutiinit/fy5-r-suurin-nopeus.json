@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Värähtelijän suurin nopeus",
+ "variantit": {
+  "jousi": {
+   "tilanne": {
+    "*": "Kappale, jonka massa on ${{m}}\\,\\text{kg}$, värähtelee jousen päässä vaakasuoralla, kitkattomalla pinnalla. Jousivakio on ${{k}}\\,\\text{N/m}$ ja amplitudi ${{A}}\\,\\text{cm}$."
+   },
+   "kysymys": "Mikä on kappaleen suurin nopeus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $k={{k}}\\,\\text{N/m}$, $A={{A}}\\,\\text{cm}$. Kysytty: suurin nopeus $v$",
+    "**Periaate.** Mekaaninen energia säilyy. Ääriasennossa kaikki energia on jousen potentiaalienergiaa ja tasapainoasemassa liike-energiaa.",
+    "**Kaava.** $\\tfrac{1}{2}kA^2=\\tfrac{1}{2}mv^2$, $v=A\\sqrt{\\dfrac{k}{m}}$",
+    "**Muunnokset.** Amplitudi metreiksi: $1\\,\\text{cm}=10^{-2}\\,\\text{m}$",
+    "**Sijoitus.** $v={{A}}\\cdot10^{-2}\\,\\text{m}\\cdot\\sqrt{\\dfrac{ {{k}}\\,\\text{N/m} }{ {{m}}\\,\\text{kg} }}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Jäykempi jousi ja suurempi amplitudi antavat suuremman nopeuden."
+   ]
+  }
+ },
+ "virheet": {
+  "cm": "Muunna amplitudi senttimetreistä metreiksi.",
+  "ilman-juurta": "Ratkaise $v^2$ ja ota neliöjuuri.",
+  "nurin": "Juuren alla on $k/m$, ei $m/k$."
+ }
+}

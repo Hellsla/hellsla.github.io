@@ -1,0 +1,41 @@
+{
+ "v": 1,
+ "nimi": "Virta, varaus ja aika",
+ "variantit": {
+  "varaus": {
+   "tilanne": {
+    "lamppu": "Lampun läpi kulkee sähkövirta ${{I}}\\,\\text{A}$. Aika on ${{t}}\\,\\text{min}$.",
+    "laturi": "Laturi lataa akkua virralla ${{I}}\\,\\text{A}$. Aika on ${{t}}\\,\\text{min}$."
+   },
+   "kysymys": "Kuinka paljon sähkövarausta siirtyy?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $I={{I}}\\,\\text{A}$ ja $t={{t}}\\,\\text{min}$. Kysytään: varaus $Q$.",
+    "**Idea.** Sähkövirta kertoo, kuinka paljon varausta kulkee yhdessä sekunnissa.",
+    "**Kaava.** $I=\\dfrac{Q}{t}$, joten $Q=It$.",
+    "**Yksiköt.** Muuta minuutit sekunneiksi: $1\\,\\text{min}=60\\,\\text{s}$.",
+    "**Sijoita.** $Q={{I}}\\,\\text{A}\\cdot {{t}}\\cdot 60\\,\\text{s}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{C}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Varauksen yksikkö on coulombi, $\\text{C}$."
+   ]
+  },
+  "aika": {
+   "tilanne": "Lampun läpi kulkee virta ${{I}}\\,\\text{A}$. Lampun läpi siirtyy varaus ${{Q}}\\,\\text{C}$.",
+   "kysymys": "Kuinka monta minuuttia siihen menee?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $Q={{Q}}\\,\\text{C}$ ja $I={{I}}\\,\\text{A}$. Kysytään: aika $t$.",
+    "**Idea.** Virta on varaus jaettuna ajalla.",
+    "**Kaava.** $I=\\dfrac{Q}{t}$, joten $t=\\dfrac{Q}{I}$.",
+    "**Yksiköt.** Saat ensin sekunnit. Jaa sitten luvulla $60$.",
+    "**Sijoita.** $t=\\dfrac{ {{Q}}\\,\\text{C} }{ {{I}}\\,\\text{A} }$, ja jaa vielä luvulla $60$.",
+    "**Vastaus.** $t={{a}}\\,\\text{min}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** $\\text{C}:\\text{A}=\\text{s}$, joten yksikkö on aika."
+   ]
+  }
+ },
+ "virheet": {
+  "varaus-min": "Aika on vielä minuutteina. Muuta se ensin sekunneiksi.",
+  "varaus-jako": "Jaoit ajan virralla. Ratkaise yhtälöstä $I=Q:t$ varaus: kerro $t$:llä.",
+  "aika-s": "Tämä on sekunteina. Kysytään minuutteja.",
+  "aika-kerto": "Kerroit. Jaa varaus virralla."
+ }
+}

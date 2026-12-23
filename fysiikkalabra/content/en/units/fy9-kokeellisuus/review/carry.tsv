@@ -21,3 +21,15 @@ date	reviewer	from	to	base	categories
 2026-12-05	pedagogy	c8a58a63173a07d5	08d3466d1e3d6017	fcefc899a78b	caption-label,reflow
 2026-12-05	science	c8a58a63173a07d5	6232d370de66a59d	fcefc899a78b	caption-label,reflow
 2026-12-05	pedagogy	c8a58a63173a07d5	6232d370de66a59d	fcefc899a78b	caption-label,reflow
+2026-12-14	visual	6232d370de66a59d	0cd02e76d77d8ef0	2fff47d69b97	caption-label,teacher-figure
+2026-12-14	science	c8a58a63173a07d5	0cd02e76d77d8ef0	fcefc899a78b	caption-label,teacher-figure,reflow
+2026-12-14	pedagogy	c8a58a63173a07d5	0cd02e76d77d8ef0	fcefc899a78b	caption-label,teacher-figure,reflow
+2026-12-22	science	19e8fb6cea9bc37c	4649708f75eb6713	7c97693452b4	caption-label,teacher-figure
+2026-12-22	pedagogy	19e8fb6cea9bc37c	4649708f75eb6713	7c97693452b4	caption-label,teacher-figure
+2026-12-22	visual	19e8fb6cea9bc37c	4649708f75eb6713	7c97693452b4	caption-label,teacher-figure
+2026-12-22	science	19e8fb6cea9bc37c	1f52eb042361d058	7c97693452b4	caption-label,teacher-figure
+2026-12-22	pedagogy	19e8fb6cea9bc37c	1f52eb042361d058	7c97693452b4	caption-label,teacher-figure
+2026-12-22	visual	19e8fb6cea9bc37c	1f52eb042361d058	7c97693452b4	caption-label,teacher-figure
+2026-12-23	science	19e8fb6cea9bc37c	a95e6f4005303325	b86b0030d822	caption-label,teacher-figure
+2026-12-23	pedagogy	19e8fb6cea9bc37c	a95e6f4005303325	b86b0030d822	caption-label,teacher-figure
+2026-12-23	visual	19e8fb6cea9bc37c	a95e6f4005303325	b86b0030d822	caption-label,teacher-figure

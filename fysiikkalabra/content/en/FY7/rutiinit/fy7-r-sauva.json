@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Voltage of a moving conductor",
+ "variantit": {
+  "jannite": {
+   "tilanne": {
+    "kisko": "A rod ${{l}}\\,\\text{cm}$ long moves on rails at ${{v}}\\,\\text{m/s}$ perpendicular to a magnetic field of ${{B}}\\,\\text{T}$."
+   },
+   "kysymys": "How large is the voltage induced between the ends of the rod?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $l={{l}}\\,\\text{cm}$, $v={{v}}\\,\\text{m/s}$, $B={{B}}\\,\\text{T}$. Asked: the induced voltage $e$.",
+    "**Principle.** A voltage is induced between the ends of a rod moving in a field, because the magnetic force moves the charges in the rod.",
+    "**Formula.** $e=vBl$",
+    "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{{l}}\\cdot0.01\\,\\text{m}$",
+    "**Answer.** $e={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The voltage is small, but it grows in direct proportion to the speed."
+   ],
+   "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A meter is connected between the rails, and the segment on the right marks their separation."
+  },
+  "nopeus": {
+   "tilanne": {
+    "kisko": "The voltage ${{e}}\\,\\text{V}$ is measured between the ends of a rod ${{l}}\\,\\text{cm}$ long sliding on rails. The magnetic flux density is ${{B}}\\,\\text{T}$, and the field is perpendicular to the rod and its motion."
+   },
+   "kysymys": "At what speed does the rod move?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $l={{l}}\\,\\text{cm}$, $e={{e}}\\,\\text{V}$, $B={{B}}\\,\\text{T}$. Asked: the speed $v$.",
+    "**Principle.** A voltage is induced between the ends of a rod moving in a field, because the magnetic force moves the charges in the rod.",
+    "**Formula.** $e=vBl\\;\\Rightarrow\\; v=\\dfrac{e}{Bl}$",
+    "**Conversions.** The length is in centimetres: $1\\,\\text{cm}=0.01\\,\\text{m}$.",
+    "**Substitution.** $v=\\dfrac{ {{e}}\\,\\text{V}}{ {{B}}\\,\\text{T}\\cdot{{l}}\\cdot0.01\\,\\text{m}}$",
+    "**Answer.** $v={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** In the same field and with the same rod, a larger voltage means a larger speed."
+   ],
+   "kuva_alt": "A conducting rod moves to the right on two rails in a magnetic field pointing into the picture. A meter is connected between the rails, and the segment on the right marks their separation."
+  }
+ },
+ "virheet": {
+  "jannite-cm": "Convert the length of the rod to metres before substituting.",
+  "nopeus-cm": "Convert the length of the rod to metres before substituting."
+ }
+}

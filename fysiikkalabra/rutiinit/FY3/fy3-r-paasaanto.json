@@ -1,0 +1,262 @@
+{
+ "v": 1,
+ "id": "fy3-r-paasaanto",
+ "kurssi": "FY3",
+ "luvut": [
+  "fy3-5",
+  "fy3-11"
+ ],
+ "taito": "ensimmainen-paasaanto",
+ "siemen": 10309,
+ "varianttia": [
+  {
+   "id": "kuva",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy3/rutiini-pv-isobaari.png",
+   "muuttujat": {
+    "w": {
+     "yksikko": "kJ",
+     "sn": 3,
+     "alue": [
+      "0.750",
+      "0.750"
+     ]
+    },
+    "q": {
+     "yksikko": "kJ",
+     "sn": 3,
+     "alue": [
+      "1.90",
+      "5.00"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sylinteri"
+    }
+   ],
+   "vastaus": {
+    "kaava": "q - w",
+    "yksikko": "kJ",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "merkki",
+     "kaava": "q + w"
+    },
+    {
+     "id": "vain-tyo",
+     "kaava": "w"
+    }
+   ]
+  },
+  {
+   "id": "laajenee",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q": {
+     "yksikko": "kJ",
+     "sn": 3,
+     "alue": [
+      "0.500",
+      "5.00"
+     ]
+    },
+    "w": {
+     "yksikko": "kJ",
+     "sn": 3,
+     "alue": [
+      "0.200",
+      "3.00"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori"
+    },
+    {
+     "id": "hoyrykone"
+    },
+    {
+     "id": "sylinteri"
+    }
+   ],
+   "vastaus": {
+    "kaava": "q - w",
+    "yksikko": "kJ",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "merkki",
+     "kaava": "q + w"
+    },
+    {
+     "id": "vain-tyo",
+     "kaava": "w"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 0.200"
+   ]
+  },
+  {
+   "id": "puristus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q": {
+     "yksikko": "kJ",
+     "sn": 3,
+     "alue": [
+      "0.200",
+      "3.00"
+     ]
+    },
+    "w": {
+     "yksikko": "kJ",
+     "sn": 3,
+     "alue": [
+      "0.500",
+      "5.00"
+     ]
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "diesel"
+    },
+    {
+     "id": "sylinteri"
+    },
+    {
+     "id": "kompressori"
+    }
+   ],
+   "vastaus": {
+    "kaava": "w - q",
+    "yksikko": "kJ",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "merkki",
+     "kaava": "w + q"
+    },
+    {
+     "id": "vain-lampo",
+     "kaava": "q"
+    }
+   ],
+   "rajoitteet": [
+    "vastaus >= 0.200"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kuva",
+   "syote": {
+    "w": "0.750",
+    "q": "2.00"
+   },
+   "vastaus": "1.25"
+  },
+  {
+   "variantti": "kuva",
+   "syote": {
+    "w": "0.750",
+    "q": "1.90"
+   },
+   "vastaus": "1.15"
+  },
+  {
+   "variantti": "kuva",
+   "syote": {
+    "w": "0.750",
+    "q": "5.00"
+   },
+   "vastaus": "4.25"
+  },
+  {
+   "variantti": "kuva",
+   "syote": {
+    "w": "0.750",
+    "q": "3.35"
+   },
+   "vastaus": "2.60"
+  },
+  {
+   "variantti": "laajenee",
+   "syote": {
+    "q": "2.50",
+    "w": "0.800"
+   },
+   "vastaus": "1.70"
+  },
+  {
+   "variantti": "laajenee",
+   "syote": {
+    "q": "0.500",
+    "w": "0.200"
+   },
+   "vastaus": "0.300"
+  },
+  {
+   "variantti": "laajenee",
+   "syote": {
+    "q": "5.00",
+    "w": "3.00"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "laajenee",
+   "syote": {
+    "q": "4.25",
+    "w": "1.70"
+   },
+   "vastaus": "2.55"
+  },
+  {
+   "variantti": "puristus",
+   "syote": {
+    "q": "0.400",
+    "w": "1.50"
+   },
+   "vastaus": "1.10"
+  },
+  {
+   "variantti": "puristus",
+   "syote": {
+    "q": "0.200",
+    "w": "0.500"
+   },
+   "vastaus": "0.300"
+  },
+  {
+   "variantti": "puristus",
+   "syote": {
+    "q": "3.00",
+    "w": "5.00"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "puristus",
+   "syote": {
+    "q": "1.15",
+    "w": "3.40"
+   },
+   "vastaus": "2.25"
+  }
+ ]
+}

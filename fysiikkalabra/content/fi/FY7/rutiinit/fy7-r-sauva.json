@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Liikkuvan johtimen jännite",
+ "variantit": {
+  "jannite": {
+   "tilanne": {
+    "kisko": "${{l}}\\,\\text{cm}$ pitkä sauva liikkuu kiskoilla nopeudella ${{v}}\\,\\text{m/s}$ kohtisuorassa ${{B}}\\,\\text{T}$:n magneettikenttää vastaan."
+   },
+   "kysymys": "Kuinka suuri jännite sauvan päiden välille indusoituu?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{cm}$, $v={{v}}\\,\\text{m/s}$, $B={{B}}\\,\\text{T}$. Kysytty: induktiojännite $e$.",
+    "**Periaate.** Kentässä liikkuvan sauvan päiden välille syntyy induktiojännite, koska magneettinen voima siirtää sauvan varauksia.",
+    "**Kaava.** $e=vBl$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Sijoitus.** $e={{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}$",
+    "**Vastaus.** $e={{a}}\\,\\text{V}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Jännite on pieni, mutta se kasvaa suoraan verrannollisesti nopeuteen."
+   ],
+   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty mittari, ja oikealla oleva jana merkitsee kiskojen väliä."
+  },
+  "nopeus": {
+   "tilanne": {
+    "kisko": "Kiskoilla liukuvan ${{l}}\\,\\text{cm}$ pitkän sauvan päiden välillä mitataan jännite ${{e}}\\,\\text{V}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$ ja kenttä on kohtisuorassa sauvaa ja sen liikettä vastaan."
+   },
+   "kysymys": "Millä nopeudella sauva liikkuu?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $l={{l}}\\,\\text{cm}$, $e={{e}}\\,\\text{V}$, $B={{B}}\\,\\text{T}$. Kysytty: nopeus $v$.",
+    "**Periaate.** Kentässä liikkuvan sauvan päiden välille syntyy induktiojännite, koska magneettinen voima siirtää sauvan varauksia.",
+    "**Kaava.** $e=vBl\\;\\Rightarrow\\; v=\\dfrac{e}{Bl}$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Sijoitus.** $v=\\dfrac{ {{e}}\\,\\text{V}}{ {{B}}\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}}$",
+    "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Mitä suurempi jännite samassa kentässä ja samalla sauvalla, sitä suurempi nopeus."
+   ],
+   "kuva_alt": "Johdinsauva liikkuu oikealle kahden kiskon päällä magneettikentässä, joka osoittaa kuvaan sisään. Kiskojen väliin on kytketty mittari, ja oikealla oleva jana merkitsee kiskojen väliä."
+  }
+ },
+ "virheet": {
+  "jannite-cm": "Muunna sauvan pituus metreiksi ennen sijoitusta.",
+  "nopeus-cm": "Muunna sauvan pituus metreiksi ennen sijoitusta."
+ }
+}

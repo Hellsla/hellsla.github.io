@@ -52,5 +52,8 @@
     if (window.ResizeObserver) new ResizeObserver(setBar).observe(bar); else addEventListener('resize', setBar);
   }
 
-  window.LuokkaUI = { LANG, el, esc, say, big, COLOURS };
+  // the browser asks before a reload, a link or closing throws away what is only on this page (nothing is stored)
+  const keepWork = (has) => addEventListener('beforeunload', (e) => { if (has()) { e.preventDefault(); e.returnValue = ''; } });
+
+  window.LuokkaUI = { LANG, el, esc, say, big, keepWork, COLOURS };
 })();

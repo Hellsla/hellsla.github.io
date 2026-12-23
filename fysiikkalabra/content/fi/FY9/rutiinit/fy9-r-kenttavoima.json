@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Sähkökentän voima varaukseen",
+ "variantit": {
+  "kv-voima": {
+   "tilanne": {
+    "levyt": "Kahden varatun levyn välissä on pieni varattu pallo. Pallon varaus on ${{q}}\\,\\text{nC}$ ja sähkökentän voimakkuus ${{e}}\\,\\text{kV/m}$.",
+    "lanka": "Pieni varattu pallo roikkuu langassa tasaisessa sähkökentässä. Pallon varaus on ${{q}}\\,\\text{nC}$ ja sähkökentän voimakkuus ${{e}}\\,\\text{kV/m}$."
+   },
+   "kysymys": "Laske palloon kohdistuvan sähköisen voiman suuruus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{q}}\\,\\text{nC}$, $E={{e}}\\,\\text{kV/m}$. Kysytty: voiman suuruus $F_E$.",
+    "**Periaate.** Sähkökenttä kohdistaa varaukseen voiman, jonka suuruus on $F_E=QE$.",
+    "**Kaava.** $F_E=QE$",
+    "**Muunnokset.** $1\\,\\text{nC}=10^{-9}\\,\\text{C}$, $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$ ja $1\\,\\text{V/m}=1\\,\\text{N/C}$.",
+    "**Sijoitus.** $F_E={{q}}\\cdot10^{-9}\\,\\text{C}\\cdot{{e}}\\cdot10^{3}\\,\\text{V/m}$",
+    "**Vastaus.** $F_E={{a}}\\,\\mu\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $\\dfrac{F_E}{Q}=\\dfrac{ {{a}}\\cdot10^{-6}\\,\\text{N} }{ {{q}}\\cdot10^{-9}\\,\\text{C} }$ antaa kentän ${{e}}\\,\\text{kV/m}$."
+   ]
+  },
+  "kv-kentta": {
+   "tilanne": {
+    "levyt": "Kahden varatun levyn välissä on pieni varattu pallo. Palloon kohdistuu ${{force}}\\,\\mu\\text{N}$ suuruinen sähköinen voima, ja pallon varaus on ${{q}}\\,\\text{nC}$.",
+    "lanka": "Pieni varattu pallo roikkuu langassa tasaisessa sähkökentässä. Palloon kohdistuu ${{force}}\\,\\mu\\text{N}$ suuruinen sähköinen voima, ja pallon varaus on ${{q}}\\,\\text{nC}$."
+   },
+   "kysymys": "Laske sähkökentän voimakkuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_E={{force}}\\,\\mu\\text{N}$, $Q={{q}}\\,\\text{nC}$. Kysytty: sähkökentän voimakkuus $E$.",
+    "**Periaate.** Sähkökenttä kohdistaa varaukseen voiman, jonka suuruus on $F_E=QE$.",
+    "**Kaava.** $E=\\dfrac{F_E}{Q}$",
+    "**Muunnokset.** $1\\,\\mu\\text{N}=10^{-6}\\,\\text{N}$ ja $1\\,\\text{nC}=10^{-9}\\,\\text{C}$. Lisäksi $1\\,\\text{N/C}=1\\,\\text{V/m}$.",
+    "**Sijoitus.** $E=\\dfrac{ {{force}}\\cdot10^{-6}\\,\\text{N} }{ {{q}}\\cdot10^{-9}\\,\\text{C} }$",
+    "**Vastaus.** $E={{a}}\\,\\text{kV/m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $QE={{q}}\\cdot10^{-9}\\,\\text{C}\\cdot{{a}}\\cdot10^{3}\\,\\text{V/m}$ antaa voiman ${{force}}\\,\\mu\\text{N}$."
+   ]
+  },
+  "kv-varaus": {
+   "tilanne": {
+    "levyt": "Kahden varatun levyn välissä on pieni varattu pallo. Palloon kohdistuu ${{force}}\\,\\mu\\text{N}$ suuruinen sähköinen voima sähkökentässä, jonka voimakkuus on ${{e}}\\,\\text{kV/m}$.",
+    "lanka": "Pieni varattu pallo roikkuu langassa tasaisessa sähkökentässä. Palloon kohdistuu ${{force}}\\,\\mu\\text{N}$ suuruinen sähköinen voima sähkökentässä, jonka voimakkuus on ${{e}}\\,\\text{kV/m}$."
+   },
+   "kysymys": "Laske pallon varauksen suuruus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_E={{force}}\\,\\mu\\text{N}$, $E={{e}}\\,\\text{kV/m}$. Kysytty: pallon varauksen suuruus $Q$.",
+    "**Periaate.** Sähkökenttä kohdistaa varaukseen voiman, jonka suuruus on $F_E=QE$.",
+    "**Kaava.** $Q=\\dfrac{F_E}{E}$",
+    "**Muunnokset.** $1\\,\\mu\\text{N}=10^{-6}\\,\\text{N}$, $1\\,\\text{kV/m}=10^{3}\\,\\text{V/m}$ ja $1\\,\\text{V/m}=1\\,\\text{N/C}$.",
+    "**Sijoitus.** $Q=\\dfrac{ {{force}}\\cdot10^{-6}\\,\\text{N} }{ {{e}}\\cdot10^{3}\\,\\text{V/m} }$",
+    "**Vastaus.** $Q={{a}}\\,\\text{nC}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: $QE={{a}}\\cdot10^{-9}\\,\\text{C}\\cdot{{e}}\\cdot10^{3}\\,\\text{V/m}$ antaa voiman ${{force}}\\,\\mu\\text{N}$."
+   ]
+  }
+ },
+ "virheet": {
+  "kv-jako": "Voima saadaan kertomalla varaus ja kentän voimakkuus, ei jakamalla.",
+  "kv-etuliite": "Tarkista etuliitteet: $1\\,\\text{nC}=10^{-9}\\,\\text{C}$ ja $1\\,\\mu\\text{N}=10^{-6}\\,\\text{N}$.",
+  "kv-tulo": "Kentän voimakkuus on voima jaettuna varauksella, ei niiden tulo.",
+  "kv-kaant": "Jakolasku on väärin päin. Voima jaetaan varauksella.",
+  "kv-tulo2": "Varaus on voima jaettuna kentän voimakkuudella, ei niiden tulo.",
+  "kv-kaant2": "Jakolasku on väärin päin. Voima jaetaan kentän voimakkuudella."
+ }
+}

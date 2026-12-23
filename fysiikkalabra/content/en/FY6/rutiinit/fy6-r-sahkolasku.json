@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "nimi": "Energy on the electricity bill",
+ "variantit": {
+  "tunnit": {
+   "tilanne": "A device has a power of ${{P}}\\,\\text{kW}$ and is on for ${{t}}\\,\\text{h}$ a day.",
+   "kysymys": "How much electrical energy does it use in $30$ days?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{kW}$, ${{t}}\\,\\text{h}$ a day and $30$ days. Asked: the energy $E$.",
+    "**Principle.** Energy is power times the time of use.",
+    "**Formula.** $E=Pt$, where $t$ is the total time of use.",
+    "**Conversion.** Power in kilowatts and time in hours give the energy directly in kilowatt hours.",
+    "**Substitution.** $E=30\\cdot {{P}}\\,\\text{kW}\\cdot {{t}}\\,\\text{h}$",
+    "**Answer.** $E={{a}}\\,\\text{kWh}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** More power or longer use takes more energy."
+   ],
+   "kuva_alt": "Drawing: a radiator, a clock and an electricity meter."
+  },
+  "minuutit": {
+   "tilanne": "A device has a power of ${{P}}\\,\\text{kW}$ and is on for ${{t}}\\,\\text{min}$ a day.",
+   "kysymys": "How much electrical energy does it use in $30$ days?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{kW}$, ${{t}}\\,\\text{min}$ a day and $30$ days. Asked: the energy $E$.",
+    "**Principle.** Energy is power times the time of use.",
+    "**Formula.** $E=Pt$, where $t$ is the total time of use.",
+    "**Conversion.** Convert the time to hours: $1\\,\\text{h}=60\\,\\text{min}$.",
+    "**Substitution.** $E=30\\cdot {{P}}\\,\\text{kW}\\cdot\\dfrac{ {{t}} }{60}\\,\\text{h}$",
+    "**Answer.** $E={{a}}\\,\\text{kWh}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** More power or longer use takes more energy."
+   ],
+   "kuva_alt": "Drawing: a radiator, a clock and an electricity meter."
+  }
+ },
+ "virheet": {
+  "tunnit-vrk": "This is the energy for one day. The question asks for $30$ days.",
+  "minuutit-vrk": "This is the energy for one day. The question asks for $30$ days.",
+  "minuutit-min": "Minutes were used as hours. Convert the time to hours first."
+ }
+}
