@@ -151,7 +151,7 @@ $$\begin{aligned}
 
 When the temperature difference to the room gets smaller, the drop slows down: in the first hour the drop is $10.1 : 60.0 \approx 0.17$ and in the last hour $5.8 : 34.4 \approx 0.17$ of the temperature difference at the start of the hour.
 
-The water tends towards room temperature but does not go past it.
+The water tends towards room temperature but does not cool below it.
 **Reasonableness:** The drop of cooling water slows down, so the ratio must be above $1$, and $1.7 > 1$. Check: the hourly drops are $10.1$, $8.6$, $6.9$ and $5.8\,\text{K}$, a decreasing sequence. The temperature of the water, $48.6\,{}^\circ\text{C}$, is still above the room temperature $20.0\,{}^\circ\text{C}$.
 
 ## fy3-3-L2-07
@@ -239,7 +239,7 @@ s_\text{ear} &= (37.2 - 36.8) : 2 = 0.2\,\text{K} \\
 s_\text{forehead} &= (36.7 - 36.0) : 2 = 0.35\,\text{K} \\
 s_\text{mouth} &= (37.1 - 36.9) : 2 = 0.1\,\text{K} 
 \end{aligned}$$
-$$\theta_\text{forehead,corr} = 37.6 - 0.6 = 37.0\,{}^\circ\text{C}$$
+$$\theta_\text{forehead} = 37.6 - 0.6 = 37.0\,{}^\circ\text{C}$$
 **Answer:** $0.6\,\text{K}$, one significant figure, because the readings are given to the accuracy of $0.1\,\text{K}$. The difference is systematic, because every forehead reading ($36.0\ldots 36.7\,{}^\circ\text{C}$) is lower than every mouth reading ($36.9\ldots 37.1\,{}^\circ\text{C}$), and the difference $0.6\,\text{K}$ is larger than the spread of the forehead thermometer, $0.35\,\text{K}$.
 
 When the mouth shows $37.6\,{}^\circ\text{C}$, the forehead thermometer would show $37.0\,{}^\circ\text{C}$ on average, which is below the fever limit, so the fever would go undetected although the person has a fever.
@@ -313,7 +313,7 @@ Check: $\tfrac{\text{kPa}}{\text{K}} \cdot \text{K} = \text{kPa}$, so $c\,T$ is 
 **Given:** points read from the graph: the first point $(0\,{}^\circ\text{C};\ 75\,\text{kPa})$ is at a grid crossing, and the last point, at $100\,{}^\circ\text{C}$, is a little above the grid line $100\,\text{kPa}$, about $102.5\,\text{kPa}$. The pressure is $p = 100\,\text{kPa}$.
 **Find:** the temperature $\theta$ in degrees Celsius when the pressure is $100\,\text{kPa}$
 **Principle:** When the volume and the amount of the gas stay the same, the pressure depends linearly on the temperature: $p = p_0 + k\theta$. The slope comes from two points far apart, and the temperature at which the pressure is $100\,\text{kPa}$ is solved from it.
-**Reading the graph:** The points lie nearly on one line. The intercept $p_0 = 75\,\text{kPa}$ is read from a grid line. The pressure of the last point is read just above the $100\,\text{kPa}$ line: about $102.5\,\text{kPa}$. The slope is $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
+**Reading the graph:** The points lie nearly on one line. The pressure $p_0 = 75\,\text{kPa}$ at the temperature $0\,{}^\circ\text{C}$ is read from a grid line. The pressure of the last point is read just above the $100\,\text{kPa}$ line: about $102.5\,\text{kPa}$. The slope is $k = \dfrac{(102.5 - 75)\,\text{kPa}}{(100 - 0)\,{}^\circ\text{C}} = 0.275\,\dfrac{\text{kPa}}{{}^\circ\text{C}}$.
 **Formula:** $$\begin{aligned} p &= p_0 + k\theta \\
 \theta &= \dfrac{p - p_0}{k}
 \end{aligned}$$

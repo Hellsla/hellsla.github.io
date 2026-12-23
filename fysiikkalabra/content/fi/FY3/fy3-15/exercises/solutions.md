@@ -221,7 +221,7 @@ Lähin vaihtoehto on $500\,\text{MW}$. Järkevyys: tulos on noin $42\,\%$ poltto
 ## fy3-15-L3-01
 **Annettu:** $P_\text{o} = 600\,\text{MW}$. Pelkkä sähkö: $P_\text{s,0} = 240\,\text{MW}$. Täysi yhteistuotanto: $P_\text{s,täysi} = 180\,\text{MW}$ ja $P_\text{k,täysi} = 348\,\text{MW}$. Nyt kaukolämpöteho on $P_\text{k} = 200\,\text{MW}$.
 **Kysytty:** sähköteho $P_\text{s}$ megawatteina ja kokonaishyötysuhde $\eta_\text{kok}$
-**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa, joten kaksi ääritilaa määrittävät suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoainetehosta.
+**Periaate:** Tehtävän mukaan sähköteho pienenee lineaarisesti, kun kaukolämpöteho kasvaa, joten kaksi ääritilaa määrittävät suoran. Kaukolämpöä otetaan välitilassa, joten sähköteho saadaan siltä suoralta. Kokonaishyötysuhde on sähkön ja kaukolämmön yhteisteho jaettuna polttoaineteholla.
 **Kaava:** $$\begin{aligned} k &= \dfrac{P_\text{s,0} - P_\text{s,täysi}}{P_\text{k,täysi}} \\
 P_\text{s} &= P_\text{s,0} - k P_\text{k} \\
 \eta_\text{kok} &= \dfrac{P_\text{s} + P_\text{k}}{P_\text{o}}

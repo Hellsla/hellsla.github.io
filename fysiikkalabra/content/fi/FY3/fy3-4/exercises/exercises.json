@@ -343,7 +343,7 @@
         },
         {
           "text": "$10^{5}\\,\\text{N}$",
-          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, kun $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Silloin $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
+          "feedback": "Virhe: pinta-alaksi on otettu $1\\,\\text{m}^2$, vaikka $100\\,\\text{cm}^2 = 0{,}01\\,\\text{m}^2$. Väärällä pinta-alalla saadaan $F = 1{,}01\\cdot10^{5}\\,\\text{N}$, sata kertaa liikaa."
         },
         {
           "text": "$10^{7}\\,\\text{N}$",
