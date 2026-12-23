@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: a6bd5b25ad935fd7
+CONTENT-HASH: 5c11e97c45021bc9
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+- [Minor] solutions.md fy4-16-L2-09, Vastaus — ”kaksi merkitsevää numeroa, koska tulos on voimien erotus” on niukka perustelu. Ehdotus: ”koska voimien erotus $38{,}6\,\text{N}$ tunnetaan vain kahden merkitsevän numeron tarkkuudella”. For science: tarkista perustelu.
 
 ## Checked
-- Delta (reflow): Sijoitus of fy4-16-L2-03 (page number 17-11), rendered card with its solution open at 360, 390 and 1280 px (own element captures from the built preview).
-- Phone: seven aligned rows (quantity, substitution in two rows, sums, rounded result) inside the box; nothing clipped, no KaTeX errors.
-- Desktop: the equals signs stand in one column and the continuation term starts with its plus sign; reads well.
-- Rest of the card (task text, force diagram, Vastaus, Järkevyys) intact.
-- contact-5.png: the surrounding level 2 layout survived.
+- Delta: vain fy4-16-L2-09:n (tehtävä 17-17) Vastaus-rivi muuttui. Avasin kortin ratkaisuineen 390 px:ssä itse preview-sivulta (?ratkaisut=1, scratchpad vis/ex.png).
+- Vastaus, Sijoitus-rivit, kuvaaja, Kuvaajan lukeminen ja Järkevyys näkyvät ehjinä, ei leikkautumista eikä KaTeX-virheitä; $0{,}643$ Järkevyydessä on selvästi pyöristämätön välitulos.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 4 · accessibility 5

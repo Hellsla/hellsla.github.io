@@ -1,6 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: dfe32bbcb4f5ba91
+CONTENT-HASH: b520a28cedf9fbfd
+
 ## Blocking
+None.
+
 ## Polish
+None.
+
 ## Checked
-- batch delta review: summary condition for conserving mechanical energy now names paino/jousivoima doing work; clear, consistent with the conservative-force bullet above it.
+- Only the change was re-checked (caller's brief); the rest rests on the previous PASS.
+- The energy bar label now comes from lang/fi-easy.json ($E_\text{mek}$), matching Finnish usage; no captures opened.

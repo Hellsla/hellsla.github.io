@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e7e0fab384459053
+CONTENT-HASH: c088f7f37033ec15
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY4/fy4-14/exercises/exercises.json:164 — L2-01 is now close to the level 1 tasks that compute acceleration from a given drag; only the percentage and mass cancelling set it apart — acceptable, but a graph or two-step variant would suit level 2 better.
 
 ## Checked
-- "Kartion massa" and "1 g:n massan paino" separate mass from weight correctly.
-- "putoaminen kestää noin 190 s" is plainer than the old wording and fits 1500 m at 8,0 m/s.
+- Delta: the new L2-01 and its solution agree (a = 0,400 g = 3,92 m/s^2, diagram before equation); terminal velocity is still practised elsewhere in the set.

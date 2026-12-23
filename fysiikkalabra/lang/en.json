@@ -1423,6 +1423,7 @@
       "lukemat2": "$G_1 = {{G1}}\\,\\text{N}$, $G_2 = {{G2}}\\,\\text{N}$, $T = {{T}}\\,\\text{N}$<br>$\\Sigma F_1 = {{s1}}\\,\\text{N}$, $\\Sigma F_2 = {{s2}}\\,\\text{N}$<br><strong>$a = {{a}}\\,\\text{m/s}^2$</strong>, $v = {{v}}\\,\\text{m/s}$, $t = {{t}}\\,\\text{s}$"
     },
     "fy4-7": {
+      "E_mek": "$E_\\text{mech}$",
       "kaynnista": "Start",
       "tauko": "Pause",
       "alusta": "Reset",
@@ -2676,6 +2677,9 @@
       "ei_kuvaa_kanvas": "$\\text{no image}$"
     },
     "fy4-17": {
+      "F_noste": "$\\overline{F}_\\text{buoyancy}$",
+      "F_sauva": "$\\overline{F}_\\text{rod}$",
+      "F_vastus": "$\\overline{F}_\\text{d}$",
       "kaynnista": "Start",
       "tauko": "Pause",
       "jatka": "Resume",

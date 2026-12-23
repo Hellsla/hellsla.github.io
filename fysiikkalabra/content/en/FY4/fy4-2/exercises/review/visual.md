@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3ff7bca0bf35a747
+CONTENT-HASH: 4e2bb852ef168b24
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+- [Minor] 2-22 Substitution a) — the three fraction rows are tight (a denominator almost meets the next numerator at 390 px), though they no longer overlap — add a little row space (\\[6pt]) when next edited.
 
 ## Checked
-- Round 2 delta: opened fy4-2-open-exercises-1280-8.png (L1-10 choices, answer, whole solution). Reasonableness line now ends "needs extra margin"; my earlier polish item is fixed. The reworded 10^2 m feedback ($35\,\text{m/s}\cdot25\,\text{s}\approx875\,\text{m}$, units in LaTeX) is in the source diff; no figure involved.
+- Own 390 px capture of the built 2-22 (solution open): the accelerations are in display blocks, no overlap, nothing past the card. The earlier Major is fixed.
+- fy4-2-open-exercises-L3-1280-6; fy4-2-fig-10-390 (vector zero renders correctly).
+- Own 390 px captures of 2-7 (22.5 m ≈ 23 m), 2-8 and 2-9 with solutions open: clean.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

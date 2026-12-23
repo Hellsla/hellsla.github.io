@@ -186,7 +186,7 @@ When a soft bumper lengthens the stopping time $\Delta t$, the product must stay
 By the impulse–momentum principle the impulse equals the change in momentum. The positive direction is away from the end, that is, the direction of the force.
 **Reading the graph:** The points are plotted in the $(t, F)$ coordinate system and joined with a broken line, so seven trapezoids lie under the graph. The width of each is $10\,\text{ms}$ and the heights are the values of adjacent measurements.
 
-At the end points $F = 0$, so the sum of the areas of the trapezoids is $\Delta t$ times the sum of the forces at the interior points. The sum of the interior points is $144.0\,\text{N}$.
+The first is $\tfrac{1}{2}(0 + 11.0)\,\text{N} \cdot 0.010\,\text{s} = 0.055\,\text{N}\cdot\text{s}$ and the second $\tfrac{1}{2}(11.0 + 26.0)\,\text{N} \cdot 0.010\,\text{s} = 0.185\,\text{N}\cdot\text{s}$. Each interior point is in two trapezoids as a half, that is, once in total. At the end points $F = 0$, so the sum of the areas of the trapezoids is $\Delta t$ times the sum of the forces at the interior points. The sum of the interior points is $144.0\,\text{N}$.
 **Formula:** The impulse is the area under the graph, $I = \Delta t \cdot \Sigma F$. From the impulse principle $I = \Delta p = m\,\Delta v$, so $\Delta v = \dfrac{I}{m}$
 **Conversions:** $\Delta t = 10\,\text{ms} = 0.010\,\text{s}$
 **Substitution:** $I = 0.010\,\text{s} \cdot 144.0\,\text{N} = 1.44\,\text{N}\cdot\text{s}$ and $\Delta v = \dfrac{1.44\,\text{N}\cdot\text{s}}{0.50\,\text{kg}} = 2.88\,\text{m/s}$

@@ -1,9 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: a12ab6ac73c7470b
+CONTENT-HASH: 94515d6a0bdea108
+
 ## Blocking
+
 ## Polish
+- exercises.json fy4-14-L2-01 — 'ilmanvastus on 60,0 % painosta' makes it close to a level-1 task (one equation, mass cancels); acceptable as is.
+
 ## Checked
-- Cone task Järkevyys now keeps massa and paino apart (mass about 5 g, weight about 0,05 N), which repairs a mass/weight mix.
-- Raindrop task: 'putoaminen kestää noin 190 s' is clearer than the previous wording.
-- figures.json change is teacher-approved figures.
-- Hash unchanged start to end.
+- - Exercise delta since 5df19228de judged with its solution; no captures opened (text changes).
+- The new L2-01 asks for acceleration before terminal speed; the given mass is not needed, and the solution says why. Terminal speed stays covered by L1-01 and L1-06.
+- The solution is staged, with force diagram before the equation and a meaningful sanity check.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a7ce28ca5f2fce8e
+CONTENT-HASH: c6ed7081d0cadd39
 
 ## Blocking
 (none)
@@ -8,5 +8,6 @@ CONTENT-HASH: a7ce28ca5f2fce8e
 (none)
 
 ## Checked
-- L2-10: "net force 620 N (force of the floor about 1.3 kN)" separates net and floor force (620 N + 690 N), helping the student.
-- The 620 N in the choice feedback concerns the stopping force in the same sense and does not conflict; exercises.json change is reflow only.
+- Judged the diff since 5df19228de against the previous PASS; the unchanged text was not reread and no captures were opened.
+- The trapezoid-area formula in both graph tasks gives the needed method without giving the result.
+- The worked sum of the first two trapezoids in the solution (0.055 and 0.185 N s) is right and helps a student follow it.

@@ -1,29 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: f48adac10687c616
+CONTENT-HASH: 86e517156a76c5d5
 
 ## Blocking
 
 ## Polish
-- assets/sims/fy4/fy4-6/sim.js:1121 — The new hinge disc (radius 4U) sits at the foot of the plank, on top of the start of the dashed horizontal reference line and the angle arc's vertex. It does not hide the 90 px arc, but at small angles the vertex is harder to see. — Optional: draw the hinge before the angle arc and the dashed line, or make it slightly smaller.
+- assets/sims/fy4/fy4-6/sim.js, `situation()`, velocity arrow — its length is capped at 70 px, reached at about 2.1 m/s, so late in a fast slide the arrow stops growing while the box still accelerates; the printed v is right — choose a scale that covers the fastest run (about 3.3 m/s).
+- figure `kitka` — the label "static friction" lies across the red line at 30 N — move it left or up.
+- inquiry.json `siirto` — a "moving walkway" carries people; the source means a luggage belt — "conveyor belt".
 
 ## Checked
-- Read the whole packet: course goals and contents, the slot, the glossary, lesson.md, inquiry.json, lesson-answers.py, exit-ticket.json, sim-spec.md, sim.js, the screenshot list, the guardrails and docs/force-diagrams.md.
-- The sim.js diff (`git diff origin/main...HEAD`), judged from the source file. Only drawing changed. `model()`, the controls, the adapter, `simState` keys and every text are the same as before.
-- arrow(): it now draws through the canvas context in a frame rotated along the arrow. The tip stays at `L` (= |vec|·S), as before, so the force lengths are still to scale. A force still has a filled red head and a solid shaft, a component a dashed line with an open head, and velocity a thin blue arrow beside the box. In both screenshots G ≈ N ≈ 165 px and F_μ ≈ 29 px at 10° and 2.0 kg, which matches S = 8.4 px/N.
-- The graph still uses a filled point for rest and a ring for sliding, which agrees with the sim note and sim-spec. The new halo marks only the current angle.
-- The new shadows, the plank shadow, the post gradient and the box shadow are decorative. None of them looks like a force or a vector.
-- Recomputed in one script, against the lesson-answers.py output, with matching results:
-  - worked example: 48.0 N and 1.48 m/s²;
-  - sim friction at 10°, 20° and 26°: 3.41, 6.71 and 8.60 N; sliding friction at 27°: 5.24 N;
-  - the box is at rest at 26° and slides at 27°, so μ0 = tan 26.5° = 0.4986, and the sin/cos mistakes are 0.446 and 0.895;
-  - a(35°) = 3.216 m/s² for all three masses;
-  - spring-balance data: μ = 0.350 (the F/m mistake gives 3.44);
-  - siirto: 20.31 N, with mistakes 75.8 and 78.5 N;
-  - check-2: tan 17° = 0.3057;
-  - check-3: T = 113.2 N;
-  - Moon: 97 N.
-- The graph's y range (YR) covers the largest static friction for every mass and surface: kumi at 2, 3 and 4 kg gives 12.3, 18.4 and 24.5 N.
-- The friction-graph figure is to scale: 50 N at y = 108.5 and 35 N at y = 166.
-- The worked-example diagram and the voimakuvio blocks in the solutions (19.62/17.56/8.754 and 9.81/9.381/2.868) agree with the model.
-- In inquiry.json each prediction has exactly one correct option, and the distractor feedback is right. The experiments lock the right parameters, and `simState` gives Gx, N, Fmu and a.
-- Conditions on N = mg cos α are stated wherever the formula appears. Friction is named per the guardrails: sliding friction, and maximum (fully developed) static friction.
+- Previous blocking item fixed: the friction graph's description now says "The normal force of the floor on the box is 100 newtons", in the page and in its source; it agrees with the text, the graph and the retrieval feedback.
+- Graph seen on the page: rises 1:1 to 50 N, drops to 35 N, as mu0 N and mu N give for N = 100 N.
+- Recomputed with own formulas: 1.48 m/s² and 48.0 N; mu0 0.499; data mean 0.350; belt 20.3 N; tan 17° 0.306; T 113 N; Moon 97 N; the mistake values.
+- Simulation driven on this page: friction 3.41 N at 10°, 8.60 N at 26° (at rest), 5.24 N at 27° (sliding); 3.22 m/s² at 35° for 2 and 4 kg.
+- N = mg cos α and tan α = mu0 stand with their conditions; the limits of the friction law are stated.
+- Friction opposes relative sliding; truck, walking and belt examples point the right way.
+- Force diagrams: theory, example, error and option figures seen on the page; directions, dashed components and lengths right, one error in each wrong option. The rope diagram was checked from its code: T = G_x + F_mu.
+- Choices have one correct option each with right feedback; experiments lock the other parameters; model answers and exit ticket agree with the theory.
+- Hash the same at the start and the end.

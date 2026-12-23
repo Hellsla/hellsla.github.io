@@ -247,7 +247,7 @@
     "data",
     "graph"
    ],
-   "text": "Ilmatyynyradalla kärry liikkuu nopeudella $1{,}50\\,\\text{m/s}$ kohti radan päätyä ja kimpoaa siitä takaisin. Kärryn massa on $0{,}50\\,\\text{kg}$. Päädyn voima-anturi mittasi kymmenen millisekunnin välein voiman $F$, jolla pääty työntää kärryä törmäyksen aikana. Voima osoittaa poispäin päädystä. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä mittauspisteistä $(t, F)$-kuvaaja. Laske sen alle jäävä pinta-ala puolisuunnikkaiden summana. Laske pinta-alan avulla kärryn nopeuden muutoksen suuruus törmäyksessä. Kirjoita vastauslaatikkoon nopeuden muutoksen suuruus.",
+   "text": "Ilmatyynyradalla kärry liikkuu nopeudella $1{,}50\\,\\text{m/s}$ kohti radan päätyä ja kimpoaa siitä takaisin. Kärryn massa on $0{,}50\\,\\text{kg}$. Päädyn voima-anturi mittasi kymmenen millisekunnin välein voiman $F$, jolla pääty työntää kärryä törmäyksen aikana. Voima osoittaa poispäin päädystä. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä mittauspisteistä $(t, F)$-kuvaaja. Laske sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$. Tässä $F_1$ ja $F_2$ ovat vierekkäiset lukemat. Laske pinta-alan avulla kärryn nopeuden muutoksen suuruus törmäyksessä. Kirjoita vastauslaatikkoon nopeuden muutoksen suuruus.",
    "answer": 2.88,
    "unit": "m/s",
    "tolerance": 0.04,
@@ -404,7 +404,7 @@
     "model",
     "reasoning"
    ],
-   "text": "Törmäyskokeessa mitattiin vaakasuuntainen voima $F$, jolla turvatyyny pysäytti kuljettajaa esittävän nuken. Nuken massa on $70\\,\\text{kg}$. Nukke pysähtyi turvatyynyyn kokonaan ajassa $100\\,\\text{ms}$. Voima osoittaa ajosuuntaa vastaan. Taulukko on esimerkkiaineisto. Oletetaan, että vaakasuunnassa nukkeen vaikuttaa vain turvatyynyn voima.\n\na) Piirrä mittauspisteistä $(t, F)$-kuvaaja. Laske sen alle jäävä pinta-ala puolisuunnikkaiden summana.\n\nb) Laske pinta-alan avulla nuken nopeus ennen törmäystä yksikössä $\\text{km/h}$.\n\nc) Nukke olisi voinut osua samalla nopeudella jäykkään ohjauspyörään ja pysähtyä vain ajassa $25\\,\\text{ms}$. Laske tässä tapauksessa keskimääräinen voima. Vertaa sitä taulukon suurimpaan voimaan. Perustele, miksi turvatyyny suojaa.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
+   "text": "Törmäyskokeessa mitattiin vaakasuuntainen voima $F$, jolla turvatyyny pysäytti kuljettajaa esittävän nuken. Nuken massa on $70\\,\\text{kg}$. Nukke pysähtyi turvatyynyyn kokonaan ajassa $100\\,\\text{ms}$. Voima osoittaa ajosuuntaa vastaan. Taulukko on esimerkkiaineisto. Oletetaan, että vaakasuunnassa nukkeen vaikuttaa vain turvatyynyn voima.\n\na) Piirrä mittauspisteistä $(t, F)$-kuvaaja. Laske sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$. Tässä $F_1$ ja $F_2$ ovat vierekkäiset lukemat.\n\nb) Laske pinta-alan avulla nuken nopeus ennen törmäystä yksikössä $\\text{km/h}$.\n\nc) Nukke olisi voinut osua samalla nopeudella jäykkään ohjauspyörään ja pysähtyä vain ajassa $25\\,\\text{ms}$. Laske tässä tapauksessa keskimääräinen voima. Vertaa sitä taulukon suurimpaan voimaan. Perustele, miksi turvatyyny suojaa.\n\nKirjoita vastauslaatikkoon b-kohdan tulos.",
    "answer": 50.45,
    "unit": "km/h",
    "tolerance": 0.03,

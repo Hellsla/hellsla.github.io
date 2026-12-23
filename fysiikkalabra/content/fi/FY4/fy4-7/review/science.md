@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 3ce105334e46bf61
+CONTENT-HASH: 8ed5095044b67ce3
 
 ## Blocking
 
 ## Polish
-- lesson.md, theory "Mekaaninen energia" — the summary now names the condition (only weight or a spring force does work); the theory says only "kitkatonta ramppia". Optional: same condition there.
+- lesson.md:78 — "pienenee joka sekunti määrän $g$": $g$ is an acceleration, not a change of speed — "pienenee joka sekunti $9{,}81\,\text{m/s}$".
 
 ## Checked
-- batch delta review: the condition "vain paino tai jousivoima tekee työtä" with no friction or drag is the right one for constant $E_\text{mek}$; it agrees with the theory's conservative forces and fixes the old wording, which other working forces could break.
+- Scope of this pass: only the change since the last PASS (the energy bar label in sim.js and lang/fi.json) was re-checked; the rest of the lesson was not reviewed or recomputed again. Polish is carried from the previous report.
+- sim.js: only the text of the third bar's label changed; its value, colour, scale and the motion model are untouched.
+- The label is $E_\text{mek}$, the same symbol as in the readout; the bar shows the mechanical energy.
+- Capture at 390 px, 1.0 kg, no friction: 0.40 J + 1.60 J = 2.00 J, and ½·1.0·2.0² = 2.00 J; label unchanged for the reader.

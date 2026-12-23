@@ -1,5 +1,5 @@
 {
-  "intro": "Nämä kolme tehtävää kokoavat moduulin asiat: liikkeen, voimat, energian ja liikemäärän. Jokaisessa tehtävässä päätät itse, mitkä lait ja mallit siihen sopivat. Perustele valintasi.",
+  "intro": "Nämä kolme tehtävää kokoavat moduulin asiat: liikkeen, voimat, energian ja liikemäärän. Jokaisessa tehtävässä päätät itse, mitkä lait ja mallit siihen sopivat. Perustele valintasi. Käytä putoamiskiihtyvyytenä arvoa $g = 9{,}81\\,\\text{m/s}^2$.",
   "tasks": [
     {
       "id": "fy4-s1",

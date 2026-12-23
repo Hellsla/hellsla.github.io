@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d5ef14da4fbce8f0
+CONTENT-HASH: 5f5479c35daa0b11
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- lesson.md (Kinetic energy paragraph): one paragraph carries the ball, the graph area and the ramp argument; split before "On a frictionless ramp" (carried over, not re-read).
 
 ## Checked
-- batch delta review: the summary now states the conservation condition by which forces do work (weight or spring force); clear, and no other "pushed or pulled" wording is left.
+- Only the change was re-checked (caller's brief); the rest rests on the previous PASS.
+- The energy bar now reads E_mech, matching the readout (sim-t50 capture at 390 px), although the packet says full.

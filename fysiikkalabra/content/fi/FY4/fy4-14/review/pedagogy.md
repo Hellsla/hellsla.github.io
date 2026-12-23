@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: b30c92f4366d0ba1
+CONTENT-HASH: 32a5619c17280d4b
 
 ## Blocking
 None.
@@ -8,4 +8,4 @@ None.
 None.
 
 ## Checked
-- batch delta review: the added ninefold head-first case matches the simulation's Asento selector (390 px capture); paragraph stays about 100 words; figure of the three phases still agrees with "kolminkertainen".
+- batch delta review: "noin yhdeksäsosa" matches 5,5 m/s against 47,6 m/s in the lesson and is more accurate than a tenth.

@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5477b9ce16a4a762
+CONTENT-HASH: e81f5af3f1b727c3
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] exercises.json, fy4-9-L1-08 (task 14-8), at 390 px — the opening quotation mark is left alone at the end of the line and "p = mv" starts the next (360 and 1280 px are fine). Fix: tie the quote to the first formula piece in the shared rendering, or start the student's chain on its own line.
+- [Minor] solutions.md, air-track graph task, Kuvaajan lukeminen — the two new chains show as boxes starting with a bare numeric expression ("½(0 + 11,0) N · 0,010 s = …"), against the house rule that a chain starts with the quantity. The lead-in words keep them understandable. Fix: "$A_1 = \tfrac{1}{2}(\dots) = 0{,}055\,\text{N}\cdot\text{s}$" and "$A_2 = \dots$".
 
 ## Checked
-- Delta: the one re-broken chain. Own element captures of the whole card fy4-9-L1-08, task text and solution open, from preview/fy4-9.html at 360, 390 and 1280 px; the packet's opened-state captures are 1280 px only.
-- The chain wraps before "=", unit and closing quote intact; Muunnokset and Sijoitus rows aligned; nothing clipped, no horizontal overflow. Hash same at start and end.
+- Delta: the trapezoid-area sentence in both graph tasks (air track, airbag a), the first two trapezoids in the air-track solution, the knee-bending Järkevyys.
+- Own element captures from preview/fy4-9.html: all four at 390 px, the air-track solution also at 1280 px (packet opened states are 1280 px only).
+- Formulas render and wrap cleanly, decimal commas and units upright, nothing clipped; Finnish clear.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

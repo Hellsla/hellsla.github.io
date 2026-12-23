@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: b30c92f4366d0ba1
+CONTENT-HASH: 32a5619c17280d4b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: ran the simulation's model ($k$ 0,26 / 0,10 → 30 kg/m from 20 s over 3,0 s): largest $F_\text{v}/G$ is 4,6 / 5,0 / 5,3 belly down and 8,0 / 8,6 / 9,1 head down for 60 / 80 / 100 kg, so "noin viisinkertainen" and "jopa noin yhdeksänkertainen" are right. inquiry.json only reflowed.
+- batch delta review: the model's terminal speed is 47,6 m/s for 60 kg, so √(64/60) · 47,6 = 49,2 m/s for 64 kg, and 5,5/49,2 = 1/8,9: "noin yhdeksäsosa" is right (the old "kymmenesosa" was not). F_v = 64,0 · 9,81 = 628 N is unchanged.

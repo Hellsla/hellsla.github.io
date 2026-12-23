@@ -1,16 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d50324318465ce01
+CONTENT-HASH: 84746f5bfb978a8e
 
 ## Blocking
-- (none)
 
 ## Polish
-- (none)
+- [Minor] inquiry.json hissi-data, Vastaus — carried over: "koska tulos on erotus" is a thin reason; for science: consider "koska erotuksen tarkkuus määräytyy desimaalien mukaan".
 
 ## Checked
-- Delta: the one changed word ("Muuta lopuksi joulet kilojouleiksi").
-- Own render of the changed sentence at 360 px (preview/ build, state opened): third hint of the Sovella task "siirto"; correct Finnish plural, renders cleanly, no horizontal overflow.
-- Capture opened: review/shots/fy4-16-stage-sovella-390-2.png (stage layout; the hint itself is not in this part).
+- Delta: one word in a hint, "jouleet" to "joulet"; correct Finnish. Judged from the diff and the source file; the hint is not shown in the captures I looked at (none opened), and a one-letter change does not alter the layout.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

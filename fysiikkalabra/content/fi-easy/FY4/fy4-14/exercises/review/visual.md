@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7b61c71e80ac95f1
+CONTENT-HASH: 801aab9053f01fa6
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md several Kaava — the 'Σ F = ma ja a = 0, joten ...' opening is repeated verbatim in about six solutions and 'Lisäksi' starts three Kaava; acceptable, optional variation.
+(none)
 
 ## Checked
-- Opened fy4-14-open-exercises-L2-1280-6 (end of a car-braking solution with Vastaus, Järkevyys, then task 9-14 with table: layout intact, no clipping).
-- Read all 16 changed lines: Σ F = ma, G = mg, F_v and signs shown before the combined form in each.
-- Delta only (Kaava lines of solutions.md rewritten as basic equation, derived formula, symbolic simplification; numbers, answers and ids untouched). Hash rechecked at the end, unchanged.
+- The earlier blocking finding is fixed: the answer field of task 10-10 (fy4-14-L2-01) shows m/s².
+- fy4-14-open-exercises-L2-1280-1, and own 390 px captures of that card: force diagram ($\overline{F}_\text{v}$ shorter than $\overline{G}$, orange $\overline{a}$ down), aligned Sijoitus, boxed answer, Järkevyys.
+- Own 390 px captures of the cone task (fy4-14-L2-06, new Järkevyys) and the raindrop task (fy4-14-L3-05): no clipping or overflow.
+- Hash run at the start and end: unchanged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5
