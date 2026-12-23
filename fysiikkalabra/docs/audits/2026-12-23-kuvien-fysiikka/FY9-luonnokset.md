@@ -3,7 +3,7 @@
 Luonnokset perustuvat kuvien fysiikan tarkistukseen 23.12.2026 (raportti `FY7-9.md`, haara `claude/kuvien-fysiikka-fy7-9`). Opettaja ei ole vielä hyväksynyt näitä. Vasemmalla kuva ennen, oikealla luonnos.
 Kaikki parit yhdellä arkilla: [FY9-luonnokset-arkki.webp](FY9-luonnokset-arkki.webp)
 
-Kohdat 9.1, 9.2, 9.4 ja 9.5 ovat virheitä, muut harhaanjohtavia. Kohdat 9.3, 9.7, 9.8, 9.10, 9.11 ja 9.12 ovat lopussa omana osanaan, koska niissä opettaja päättää, muutetaanko kuvaa.
+Kohdat 9.1, 9.2, 9.4 ja 9.5 ovat virheitä, muut harhaanjohtavia. Kohdat 9.3, 9.8, 9.11 ja 9.12 ovat lopussa omana osanaan, koska niissä opettaja päättää, muutetaanko kuvaa. Kohdat 9.7 ja 9.10 on jo korjattu `main`-haaran uusissa kaavioissa.
 
 **Tiedekatselmointi:** PASS kaikissa 11 kohdassa, ei vakavia löydöksiä. Pienet huomiot on otettu mukaan. 
 
@@ -220,9 +220,9 @@ Muutos: jokainen voima työntää ovea, ja nuolen kärki koskettaa ovea tai kahv
 
 # Päätettävien kohtien luonnokset
 
-Opettaja ei ole vielä päättänyt näistä. Luonnokset on tehty suosituksen mukaan. Kaavioiden (9.7, 9.8, 9.10 ja 9.12) nykyinen muoto on hyväksytty (B 764), joten jokainen muutos tarvitsee uuden hyväksynnän. Parit yhdellä arkilla: [FY9-luonnokset-arkki-2.webp](FY9-luonnokset-arkki-2.webp)
+Opettaja ei ole vielä päättänyt näistä. Luonnokset on tehty suosituksen mukaan. Tunnistuskaaviot on uusittu `main`-haarassa tämän tarkistuksen jälkeen (B 764). Uusissa kaavioissa kohdat 9.7 ja 9.10 ovat jo oikein, joten niihin ei tarvita muutosta. Kohdat 9.8 ja 9.12 on piirretty uusiin kaavioihin, ja muutos on tiedostossa [FY9-kaaviot-uudet.diff](FY9-kaaviot-uudet.diff). Hyväksyttyjen kaavioiden muutos tarvitsee uuden hyväksynnän. Parit yhdellä arkilla: [FY9-luonnokset-arkki-2.webp](FY9-luonnokset-arkki-2.webp)
 
-**Tiedekatselmointi:** PASS kaikissa kuudessa kohdassa ja uudelleen piirretyissä kohdissa 9.4 ja 9.16, ei vakavia löydöksiä. Pienet huomiot kohdista 9.8 ja 9.11 on korjattu katselmoinnin jälkeen.
+**Tiedekatselmointi:** PASS kohdissa 9.3, 9.8, 9.11 ja 9.12 ja uudelleen piirretyissä kohdissa 9.4 ja 9.16, ei vakavia löydöksiä.
 
 ## 9.3 Kova ja pehmeä puskuri (fy9-sailymislait, tehtävä)
 
@@ -245,17 +245,9 @@ Muutos: uusi tehtäväversio `fy4-9/pysaytys-ilman`, josta puuttuu teksti "yhtä
 - NYT: Kuvaaja mittakaavassa, simulaation mallin arvoja. Kuvaajassa on puskurin kärryyn kohdistaman voiman x-komponentti F_x newtoneina ajan funktiona, kun 1,0 kilogramman kärry pysähtyy nopeudesta 2,0 metriä sekunnissa. Kärry liikkuu positiiviseen suuntaan, mutta voima osoittaa negatiiviseen suuntaan. Siksi käyrät ovat vaaka-akselin alapuolella. Kova puskuri: voima on suurimmillaan miinus 80 newtonia ja törmäys kestää 0,039 sekuntia. Käyrä on kapea ja syvä. Pehmeä puskuri: voima on suurimmillaan vain miinus 20 newtonia, mutta törmäys kestää 0,157 sekuntia. Käyrä on matala ja leveä. Käyrien ja vaaka-akselin väliset alueet on varjostettu. Ne ovat yhtä suuret: kummankin impulssi on miinus 2,0 newtonsekuntia.
 - UUSI: Kuvaaja mittakaavassa, simulaation mallin arvoja. Kuvaajassa on puskurin kärryyn kohdistaman voiman x-komponentti F_x newtoneina ajan funktiona, kun 1,0 kilogramman kärry pysähtyy nopeudesta 2,0 metriä sekunnissa. Kärry liikkuu positiiviseen suuntaan, mutta voima osoittaa negatiiviseen suuntaan. Siksi käyrät ovat vaaka-akselin alapuolella. Kova puskuri: voima on suurimmillaan miinus 80 newtonia ja törmäys kestää 0,039 sekuntia. Käyrä on kapea ja syvä. Pehmeä puskuri: voima on suurimmillaan vain miinus 20 newtonia, mutta törmäys kestää 0,157 sekuntia. Käyrä on matala ja leveä. Käyrien ja vaaka-akselin väliset alueet on varjostettu.
 
-## 9.7 Kaavion kortti "jää sulaa tai vesi jäätyy" (fy9-lampo)
+## 9.8 Kaavion rivi "kulmakertoimen epävarmuus" (fy9-mittaaminen)
 
-Muutos: lämpönuoli Q osoittaa jäähän, ja harmaa nuoli näyttää muutoksen jäästä vedeksi. Sama muutos on kaavion molemmissa asetteluissa.
-
-![9.7: ennen ja luonnos](kuvat/fy9-luonnos-sulaminen.webp)
-
-Vaihtoteksti: ei muutu.
-
-## 9.8 Kaavion kortti "kulmakertoimen epävarmuus" (fy9-mittaaminen)
-
-Muutos: pisteillä on epävarmuusjanat, ja jyrkin ja loivin suora kulkevat niiden kaikkien kautta. Raportti mainitsi myös yksikön fy9-kokeellisuus, mutta siellä tätä kuvaa ei käytetä.
+Muutos: pisteillä on epävarmuusjanat, ja k₁ ja k₂ ovat jyrkin ja loivin suora, jotka kulkevat niiden kaikkien kautta. Nyt suorat eivät osu kaikkiin pisteisiin.
 
 ![9.8: ennen ja luonnos](kuvat/fy9-luonnos-aariviivat.webp)
 
@@ -273,14 +265,6 @@ Muutos: pisteillä on epävarmuusjanat, ja jyrkin ja loivin suora kulkevat niide
 
 - NYT: Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana.
 - UUSI: Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? Katso, mitä tehtävä antaa ja mitä siinä kysytään. Jokaisen tunnusmerkin alla on kuva. Toistettu mittaus: paras arvio on keskiarvo ja hajonta on vaihteluvälin puolikas, tulos on keskiarvo plus miinus epävarmuus. Kuvassa mittaustulokset ovat lukusuoralla ja keskiarvo on katkoviivalla. Kuinka suuri virhe on: suhteellinen epävarmuus on epävarmuus jaettuna keskiarvolla. Kuvassa keskiarvoa kuvaavan palkin päässä on epävarmuuden delta x väli. Yksi poikkeava tulos: karkea virhe, tarkista tulos äläkä poista sitä perustelematta. Kuvassa yksi tulos on kaukana muista ja merkitty ympyrällä. Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden epävarmuusjanojen kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana.
-
-## 9.10 Kaavion kortti "valo irrottaa elektroneja" (fy9-moderni)
-
-Muutos: valo osuu metallilevyn pintaan.
-
-![9.10: ennen ja luonnos](kuvat/fy9-luonnos-valosahko.webp)
-
-Vaihtoteksti: ei muutu.
 
 ## 9.11 Kapasitanssi ja 1/d (fy9-sahkokentta, Sovella 3)
 
@@ -316,9 +300,9 @@ Muutos: kulmakerroin luetaan suoran pisteistä (0,40; 164) ja (0,90; 341), jotka
 | d, vastaus | 22 pF | 22 pF (ei muutu) |
 | c, pisteytys | välitulos 8,84 hyväksytään | välitulos 8,85 hyväksytään, samoin 8,8 |
 
-## 9.12 Kaavion kortti "voima vaikuttaa tietyn ajan" (fy9-sailymislait)
+## 9.12 Kaavion rivi "voima vaikuttaa tietyn ajan" (fy9-sailymislait)
 
-Muutos: pallo koskettaa seinää, ja seinän työntövoiman kärki on pallon pinnassa.
+Muutos: pallo koskettaa seinää, ja seinän työntövoiman kärki on pallon pinnassa. Nyt pallon ja seinän välissä on rako ja nuoli lähtee pallon vapaalta puolelta.
 
 ![9.12: ennen ja luonnos](kuvat/fy9-luonnos-impulssi.webp)
 

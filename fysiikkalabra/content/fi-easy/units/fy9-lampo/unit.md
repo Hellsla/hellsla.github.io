@@ -44,16 +44,13 @@ Kaikki tunnin tehtävät perustuvat energian säilymiseen. Kun aineeseen siirtyy
   <rect x="240" y="352" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
   <foreignObject x="244" y="355" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
   <g transform="translate(64,382) scale(1.6)">
-  <line x1="4" y1="40" x2="25" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M32,40 L24,43.5 L24,36.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="12" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
-  <rect x="32" y="25" width="30" height="30" rx="3" fill="#d0ebff" stroke="#1f2933" stroke-width="2"/>
-  <line x1="38" y1="33" x2="46" y2="29" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-  <line x1="66" y1="40" x2="79" y2="40" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="80" y1="40" x2="72" y2="44.5" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="80" y1="40" x2="72" y2="35.5" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
+  <rect x="16" y="24" width="30" height="30" rx="3" fill="#d0ebff" stroke="#1f2933" stroke-width="2"/>
+  <line x1="22" y1="32" x2="30" y2="28" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="52" y1="40" x2="69" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M76,40 L68,43.5 L68,36.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="60" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
   <path d="M84,54 Q100,40 122,48 Q136,52 128,56 L88,58 Z" fill="#a5d8ff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
-  <foreignObject x="43" y="56.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <foreignObject x="28" y="55.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
   </g>
   <rect x="8" y="522" width="342" height="200" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
   <foreignObject x="22" y="534.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{vesi kiehuu tai höyry tiivistyy}$</div></foreignObject>
@@ -167,16 +164,13 @@ Kaikki tunnin tehtävät perustuvat energian säilymiseen. Kun aineeseen siirtyy
   <rect x="598" y="138" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
   <foreignObject x="602" y="141" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
   <g transform="translate(422,168) scale(1.6)">
-  <line x1="4" y1="40" x2="25" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M32,40 L24,43.5 L24,36.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="12" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
-  <rect x="32" y="25" width="30" height="30" rx="3" fill="#d0ebff" stroke="#1f2933" stroke-width="2"/>
-  <line x1="38" y1="33" x2="46" y2="29" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-  <line x1="66" y1="40" x2="79" y2="40" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
-  <line x1="80" y1="40" x2="72" y2="44.5" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
-  <line x1="80" y1="40" x2="72" y2="35.5" stroke="#6b7480" stroke-width="2" stroke-linecap="round"/>
+  <rect x="16" y="24" width="30" height="30" rx="3" fill="#d0ebff" stroke="#1f2933" stroke-width="2"/>
+  <line x1="22" y1="32" x2="30" y2="28" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+  <line x1="52" y1="40" x2="69" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M76,40 L68,43.5 L68,36.5 Z" fill="#e8590c" stroke-linejoin="round"/>
+  <foreignObject x="60" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
   <path d="M84,54 Q100,40 122,48 Q136,52 128,56 L88,58 Z" fill="#a5d8ff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
-  <foreignObject x="43" y="56.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <foreignObject x="28" y="55.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
   </g>
   <rect x="8" y="308" width="342" height="230" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
   <foreignObject x="22" y="320.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{vesi kiehuu tai höyry tiivistyy}$</div></foreignObject>
