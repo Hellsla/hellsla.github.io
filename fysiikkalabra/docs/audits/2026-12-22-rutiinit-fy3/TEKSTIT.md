@@ -1,6 +1,6 @@
 # FY3:n rutiiniharjoitukset: tekstit hyväksyttäväksi (työjono 103.3, vaihe 2)
 
-Yhdeksän pohjaa, kolme kieltä. Jokaisesta variantista näytetään yksi generaattorin poimima esimerkki: tehtävä, vastaus, ratkaisun seitsemän vaihetta ja virhepalautteet. Muut luvut vaihtuvat arvonnassa, teksti pysyy samana. Muiden kontekstien tilanne on lueteltu erikseen. Katselmointien korjaukset voivat vielä muuttaa tekstejä.
+Yhdeksän pohjaa, kolme kieltä. Jokaisesta variantista näytetään yksi generaattorin poimima esimerkki: tehtävä, vastaus, ratkaisun seitsemän vaihetta ja virhepalautteet. Muut luvut vaihtuvat arvonnassa, teksti pysyy samana. Muiden kontekstien tilanne on lueteltu erikseen. Tiede-, pedagogiikka- ja ulkoasukatselmointi: kaikki yhdeksän PASS.
 
 Puuttuvat tyypit (odottavat generaattorin yksiköitä): sekoituksen loppulämpötila (°C), suhteellinen kosteus (%), voimalaitoksen energiaketju (MWh, %) ja U-arvon energiavariantti (kWh).
 
@@ -656,7 +656,7 @@ Kuvan vaihtoehtoinen teksti: Graph of the pressure p of two gases against temper
 
 **selkosuomi** · Ainemäärä ja massa
 
-Kuva näyttää kahden astian kaasun paineen eri lämpötiloissa. Kuva näyttää kaasun paineen ja lämpötilan. Kaasun A astian tilavuus on $V=5{,}68\,\text{l}$. Kuinka suuri on kaasun A ainemäärä? Anna vastaus mooleina.
+Kahdessa suljetussa, jäykässä astiassa on kaasua. Kuva näyttää kaasun paineen ja lämpötilan. Kaasun A astian tilavuus on $V=5{,}68\,\text{l}$. Kuinka suuri on kaasun A ainemäärä? Anna vastaus mooleina.
 
 1. **Annettu ja kysytty.** $V=5{,}68\,\text{l}$. Kuvasta: kaasun A piste $(400\,\text{K};\,100\,\text{kPa})$. Kysytään $n$.
 2. **Periaate.** Käytä ideaalikaasun tilanyhtälöä. Voit lukea minkä tahansa pisteen suoralta.
@@ -713,7 +713,7 @@ Kuvan vaihtoehtoinen teksti: Graph of the pressure p of two gases against temper
 
 **selkosuomi** · Ainemäärä ja massa
 
-Kuva näyttää kahden astian kaasun paineen eri lämpötiloissa. Kuva näyttää kaasun paineen ja lämpötilan. Kaasun B astian tilavuus on $V=5{,}65\,\text{l}$. Kuinka suuri on kaasun B ainemäärä? Anna vastaus mooleina.
+Kahdessa suljetussa, jäykässä astiassa on kaasua. Kuva näyttää kaasun paineen ja lämpötilan. Kaasun B astian tilavuus on $V=5{,}65\,\text{l}$. Kuinka suuri on kaasun B ainemäärä? Anna vastaus mooleina.
 
 1. **Annettu ja kysytty.** $V=5{,}65\,\text{l}$. Kuvasta: kaasun B piste $(400\,\text{K};\,60\,\text{kPa})$. Kysytään $n$.
 2. **Periaate.** Käytä ideaalikaasun tilanyhtälöä. Voit lukea minkä tahansa pisteen suoralta.
@@ -801,7 +801,7 @@ Virhearvot: `merkki` 4,24; `vain-tyo` 0,750
 
 Sylinterissä olevaan kaasuun siirretään lämpöä $3{,}49\,\text{kJ}$. Kaasu laajenee samalla kuvan mukaisesti. Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.
 
-1. **Annettu ja kysytty.** Kysytty: $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$. Annettu: kuvasta $Q=3{,}49\,\text{kJ}$ ja $p=250\,\text{kPa}$, lisäksi $\Delta U$.
+1. **Annettu ja kysytty.** Kysytty: $\Delta U$. Annettu: $Q=3{,}49\,\text{kJ}$, ja kuvasta $p=250\,\text{kPa}$ sekä $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$
 2. **Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.
 3. **Kaava.** $\Delta U=Q+W$, missä $W$ on kaasuun tehty työ.
 4. **Muunnokset.** Kaasun tekemä työ on: $p\Delta V=250\,\text{kPa}\cdot 3{,}0\,\text{l}=750\,\text{J}$ Siksi kaasuun tehty työ on: $W=-0{,}750\,\text{kJ}$
@@ -818,7 +818,7 @@ Kuvan vaihtoehtoinen teksti: Kuvaaja: kaasun paine tilavuuden funktiona. Paine p
 
 Heat $3.49\,\text{kJ}$ is transferred to the gas in a cylinder. At the same time the gas expands as the graph shows. How much does the internal energy of the gas increase? Give the answer in kilojoules.
 
-1. **Given and asked.** Asked: $\Delta V=4.0\,\text{l}-1.0\,\text{l}=3.0\,\text{l}$. Given: from the graph $Q=3.49\,\text{kJ}$ and $p=250\,\text{kPa}$, and also $\Delta U$.
+1. **Given and asked.** Asked: $\Delta U$. Given: $Q=3.49\,\text{kJ}$, and from the graph $p=250\,\text{kPa}$ and $\Delta V=4.0\,\text{l}-1.0\,\text{l}=3.0\,\text{l}$
 2. **Principle.** The first law of thermodynamics: the change of internal energy is the heat into the gas plus the work done on the gas. Energy going in is positive, energy going out negative.
 3. **Equation.** $\Delta U=Q+W$, where $W$ is the work done on the gas.
 4. **Conversions.** The work done by the gas is: $p\Delta V=250\,\text{kPa}\cdot 3.0\,\text{l}=750\,\text{J}$ So the work done on the gas is: $W=-0.750\,\text{kJ}$
@@ -835,7 +835,7 @@ Kuvan vaihtoehtoinen teksti: Graph of the pressure of a gas against volume. The 
 
 Sylinterissä olevaan kaasuun siirtyy lämpöä $3{,}49\,\text{kJ}$. Kaasu laajenee. Kuva näyttää laajenemisen. Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.
 
-1. **Annettu ja kysytty.** Kysytään $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$. Annettu: kuvasta $Q=3{,}49\,\text{kJ}$ ja $p=250\,\text{kPa}$, lisäksi $\Delta U$.
+1. **Annettu ja kysytty.** Kysytään $\Delta U$. Annettu: $Q=3{,}49\,\text{kJ}$. Kuvasta $p=250\,\text{kPa}$ ja $\Delta V=4{,}0\,\text{l}-1{,}0\,\text{l}=3{,}0\,\text{l}$
 2. **Periaate.** Ensimmäinen pääsääntö: sisäenergia muuttuu lämmön ja työn verran. Sisään tuleva energia on plussaa. Ulos menevä energia on miinusta.
 3. **Kaava.** $\Delta U=Q+W$. Tässä $W$ on kaasuun tehty työ.
 4. **Muunnokset.** Kaasu tekee työn: $p\Delta V=250\,\text{kPa}\cdot 3{,}0\,\text{l}=750\,\text{J}$ Siksi kaasuun tehty työ on: $W=-0{,}750\,\text{kJ}$
@@ -915,7 +915,7 @@ Virhearvot: `merkki` 3,94; `vain-lampo` 0,526
 Männällä suljetussa sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ $3{,}41\,\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön $0{,}526\,\text{kJ}$. Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.
 
 - tilanne `kompressori`: Kompressorin sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ $2{,}66\,\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön $0{,}580\,\text{kJ}$.
-- tilanne `diesel`: Suuren laivadieselin sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ $4{,}56\,\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön $0{,}544\,\text{kJ}$.
+- tilanne `diesel`: Kuorma-auton dieselmoottorin sylinterissä kaasua puristetaan, jolloin kaasuun tehdään työ $4{,}56\,\text{kJ}$. Samalla kaasusta siirtyy lämpöä ympäristöön $0{,}544\,\text{kJ}$.
 
 1. **Annettu ja kysytty.** $W=3{,}41\,\text{kJ}$, lämpöä ympäristöön $0{,}526\,\text{kJ}$. Kysytty: $\Delta U$.
 2. **Periaate.** Lämpöopin ensimmäinen pääsääntö: sisäenergian muutos on kaasuun siirtynyt lämpö ja kaasuun tehty työ yhteensä. Sisään siirtyvä energia on positiivista, ulos siirtyvä negatiivista.
@@ -933,7 +933,7 @@ Männällä suljetussa sylinterissä kaasua puristetaan, jolloin kaasuun tehdä�
 A cylinder closed by a piston compresses gas: work $3.41\,\text{kJ}$ is done on the gas. At the same time the gas transfers heat $0.526\,\text{kJ}$ to the surroundings. How much does the internal energy of the gas increase? Give the answer in kilojoules.
 
 - tilanne `kompressori`: A compressor cylinder compresses gas: work $2.66\,\text{kJ}$ is done on the gas. At the same time the gas transfers heat $0.580\,\text{kJ}$ to the surroundings.
-- tilanne `diesel`: A cylinder of a large ship diesel engine compresses gas: work $4.56\,\text{kJ}$ is done on the gas. At the same time the gas transfers heat $0.544\,\text{kJ}$ to the surroundings.
+- tilanne `diesel`: A cylinder of a truck diesel engine compresses gas: work $4.56\,\text{kJ}$ is done on the gas. At the same time the gas transfers heat $0.544\,\text{kJ}$ to the surroundings.
 
 1. **Given and asked.** $W=3.41\,\text{kJ}$, heat to the surroundings $0.526\,\text{kJ}$. Asked: $\Delta U$.
 2. **Principle.** The first law of thermodynamics: the change of internal energy is the heat into the gas plus the work done on the gas. Energy going in is positive, energy going out negative.
@@ -951,7 +951,7 @@ A cylinder closed by a piston compresses gas: work $3.41\,\text{kJ}$ is done on 
 Männällä suljetussa sylinterissä kaasua puristetaan. Kaasuun tehdään työ $3{,}41\,\text{kJ}$. Kaasusta siirtyy ympäristöön lämpöä $0{,}526\,\text{kJ}$. Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.
 
 - tilanne `kompressori`: Kompressorin sylinterissä kaasua puristetaan. Kaasuun tehdään työ $2{,}66\,\text{kJ}$. Kaasusta siirtyy ympäristöön lämpöä $0{,}580\,\text{kJ}$.
-- tilanne `diesel`: Suuren laivan moottorin sylinterissä kaasua puristetaan. Kaasuun tehdään työ $4{,}56\,\text{kJ}$. Kaasusta siirtyy ympäristöön lämpöä $0{,}544\,\text{kJ}$.
+- tilanne `diesel`: Kuorma-auton moottorin sylinterissä kaasua puristetaan. Kaasuun tehdään työ $4{,}56\,\text{kJ}$. Kaasusta siirtyy ympäristöön lämpöä $0{,}544\,\text{kJ}$.
 
 1. **Annettu ja kysytty.** $W=3{,}41\,\text{kJ}$, lämpöä ympäristöön $0{,}526\,\text{kJ}$. Kysytään $\Delta U$.
 2. **Periaate.** Ensimmäinen pääsääntö: sisäenergia muuttuu lämmön ja työn verran. Sisään tuleva energia on plussaa. Ulos menevä energia on miinusta.
