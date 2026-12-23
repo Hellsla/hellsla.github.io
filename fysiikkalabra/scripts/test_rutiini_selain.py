@@ -59,6 +59,7 @@ _tpl2 = [({"id": "fy2-r-teho", "luvut": ["fy2-%d" % i for i in range(1, 9)]}, No
 expect("101.1a: FY2 links from fy2-3, 2-4, 2-5, 2-7 and 2-8 only (B 531)", set(rutiini_sivu.lesson_links("FY2", _d2, _tpl2)) == {"fy2-3", "fy2-4", "fy2-5", "fy2-7", "fy2-8"})
 expect("101.1a: a template that is not on the page (not reviewed) gets no link", rutiini_sivu.lesson_links("FY2", {"cards": []}, _tpl2) == {} and rutiini_sivu.lesson_links("FY2", None, _tpl2) == {})
 key = rutiini_sivu.storage_key("FY1")
+expect("76.5-G: the routine page has one h1, for screen readers only", rutiini_sivu.page_body("FY9", {"cards": [], "t": {"title": "X", "clear": "Y"}}).count('<h1 class="visually-hidden">X</h1>') == 1)
 expect("the storage key", key == "ruukkilabra:fy1-rutiinit", key)
 pad = (ROOT / "templates" / "padstore.js").read_text(encoding="utf-8")
 expect("the whole-work file carries the key with the module's own (padstore.js KEY_RE, kaikki.js MODULE_ID)",
