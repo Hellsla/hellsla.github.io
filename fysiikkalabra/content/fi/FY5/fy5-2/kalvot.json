@@ -59,10 +59,10 @@
      ],
      "right": [{"fig": "fy5-2/komponentit", "crop": "20 30 560 260", "f": false}]},
 
-    {"type": "tilanne", "id": "lauta", "title": "Hyppylauta: mihin suuntaan pultti vetää lautaa?",
-     "left": [{"fig": "fy5-2/lauta", "f": false}, {"p": "**Alas:** muuten momentit tuen suhteen eivät kumoudu."}],
-     "right": [{"fig": "fy5-2/lauta-voimat", "crop": "40 10 540 380"}],
-     "notes": "Piirtäkää ensin itse. $\\overline{G}$ ja $\\overline{F}_\\text{h}$ kiertävät lautaa tuen suhteen myötäpäivään, joten pultin voiman on kierrettävä vastapäivään."},
+    {"type": "tilanne", "id": "pesulava", "title": "Ikkunanpesijän lava: kumpi köysi jännittyy enemmän?", "cols": "c46",
+     "left": [{"fig": "kalvo/cradle", "f": false}, {"p": "**Köysi 2:** lavan ja pesijän yhteinen painopiste on lähempänä sitä."}],
+     "right": [{"fig": "kalvo/cradle-fbd", "crop": "40 40 520 320"}],
+     "notes": "Kysy ensin arvaus ja perustelu. $\\overline{F}$ on pesijän lavaan kohdistama voima. Kun pesijä kävelee kohti köyttä 1, $T_1$ kasvaa ja $T_2$ pienenee, mutta summa pysyy samana."},
 
     {"type": "muistiinpano", "id": "kaatuminen", "title": "Milloin kappale kaatuu?", "cols": "c46",
      "left": [

@@ -138,6 +138,38 @@ def log_end_fbd():
     return f.svg()
 
 
+def cradle():
+    f = Fig("kal2-cradle", 420, "Ikkunanpesijän lava riippuu päistään kahden pystysuoran köyden varassa talon seinän edessä. Pesijä seisoo lavalla lähellä oikeaa päätä.", size=34)
+    f.rect(20, 20, 560, 390, RULE_LIGHT, None, 0, 14)
+    for x in (130, 320):
+        for y in (70, 210):
+            f.rect(x, y, 100, 90, GLASS, INK, 3, 3); f.line(x + 50, y, x + 50, y + 90, WHITE, 6)
+    f.rect(20, 20, 560, 22, IRON, INK, 2.5, 4)
+    X = lambda x: 80 + 440 / 3.0 * x
+    for x, lab, dx, anchor in ((X(0) + 6, "1", 16, "start"), (X(3) - 6, "2", -16, "end")):
+        f.line(x, 42, x, 330, INK, 4)
+        f.tex(x + dx, 120, r"\text{%s}" % lab, anchor, INK, 34, 40)
+    H.person(f, X(2.4), 330, shirt=COLD, trousers=INK, sc=0.55)
+    f.rect(X(0), 330, 440, 22, SAND_DARK, INK, 3, 3)
+    return f.svg()
+
+
+def cradle_fbd():
+    f = Fig("kal2-cradlef", 420, "Voimakuvio: lavaan vaikuttavat lavan paino G keskellä, pesijän voima F alas lähellä oikeaa päätä sekä köysien jännitysvoimat ylös päissä. Oikean köyden voima T2 on suurempi kuin vasemman T1.", size=36)
+    X = lambda x: 80 + 440 / 3.0 * x
+    cy, hh = 200, 13
+    G, Fh = 40.0 * g, 70.0 * g
+    T2 = (G * 1.5 + Fh * 2.4) / 3.0; T1 = G + Fh - T2
+    d = FBD(f, 0.2, body=(X(1.5), cy, 440, 2 * hh), a_dir=(0, 0))
+    d.force("T_1", (0, T1), (X(0) + 6, cy - hh), kind="tension", rope=(0, 1), tex=r"\overline{T}_1", lab=(34, 14))
+    d.force("T_2", (0, T2), (X(3) - 6, cy - hh), kind="tension", rope=(0, 1), tex=r"\overline{T}_2", lab=(-36, 14))
+    d.force("F_h", (0, -Fh), (X(2.4), cy - hh), kind="normal", surface=0, outward=(0, -1), push=True, tex=r"\overline{F}", lab=(-34, 6))
+    d.force("G", (0, -G), (X(1.5), cy), kind="gravity", lab=(34, 0))
+    d.draw(label_size=38)
+    cmark(f, X(1.5), cy)
+    return f.svg()
+
+
 def _tip(xk, fid):
     f = Fig(fid, 190, "Lankku kahden tuen päällä ja laatikko oikealla puolella.", width=400, size=30)
     X = lambda x: 20 + 90 * x
@@ -156,4 +188,4 @@ def tip_c(): return _tip(3.78, "kal2-tipc")
 
 
 FIGURES = {"title": title, "pair": pair, "centre": centre, "log": log, "log-end": log_end, "log-end-fbd": log_end_fbd,
-           "tip-a": tip_a, "tip-b": tip_b, "tip-c": tip_c}
+           "cradle": cradle, "cradle-fbd": cradle_fbd, "tip-a": tip_a, "tip-b": tip_b, "tip-c": tip_c}
