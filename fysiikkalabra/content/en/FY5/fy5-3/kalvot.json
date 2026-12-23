@@ -247,15 +247,26 @@
      "math": "\\qv{v}_\\text{Aino} = \\frac{2\\pi \\cdot 2.0\\,\\text{m}}{4.0\\,\\text{s}} \\approx {n:sim-v-r2:2}\\,\\text{m/s}"
     },
     {
-     "p": "The same $T$, twice the radius: **twice the speed**.",
-     "f": "vastaus"
+     "p": "The same $T$, twice the radius: **twice the speed**."
     }
    ],
    "right": [
     {
+     "img": "pics/fy5/playground-carousel.webp",
+     "alt": "A red playground roundabout.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "kaksisade",
+   "title": "Same period, twice the radius",
+   "left": [
+    {
      "fig": "kalvo/two-radii",
      "crop": "74 30 494 336",
-     "f": "vastaus"
+     "f": false
     }
    ]
   },

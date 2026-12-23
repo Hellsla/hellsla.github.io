@@ -67,9 +67,11 @@
        {"p": "Karuselli tekee kierroksen $4{,}0\\,\\text{s}$:ssa. Eetu seisoo $1{,}0\\,\\text{m}$:n päässä keskipisteestä, Aino $2{,}0\\,\\text{m}$:n päässä.", "f": false},
        {"math": "\\qv{v}_\\text{Eetu} = \\frac{2\\pi \\cdot 1{,}0\\,\\text{m}}{4{,}0\\,\\text{s}} \\approx {n:sim-v-r1:2}\\,\\text{m/s}"},
        {"math": "\\qv{v}_\\text{Aino} = \\frac{2\\pi \\cdot 2{,}0\\,\\text{m}}{4{,}0\\,\\text{s}} \\approx {n:sim-v-r2:2}\\,\\text{m/s}"},
-       {"p": "Sama $T$, kaksinkertainen säde: **kaksinkertainen ratanopeus**.", "f": "vastaus"}
+       {"p": "Sama $T$, kaksinkertainen säde: **kaksinkertainen ratanopeus**."}
      ],
-     "right": [{"fig": "kalvo/two-radii", "crop": "74 30 494 336", "f": "vastaus"}]},
+     "right": [{"img": "pics/fy5/playground-carousel.webp", "alt": "Punainen leikkipuiston karuselli.", "f": false}]},
+
+    {"type": "tilanne", "id": "kaksisade", "title": "Sama kierrosaika, kaksinkertainen säde", "left": [{"fig": "kalvo/two-radii", "crop": "74 30 494 336", "f": false}]},
 
     {"type": "esimerkki", "id": "esim1", "title": "Linkoava pesukone", "box": "Esimerkki 1", "cols": "c64",
      "left": [
