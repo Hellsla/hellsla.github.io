@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 7061f581c7ba65d3
+CONTENT-HASH: 72b985ef45f9b8ef
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-8-1.png (390 px): all 16 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta. fy6-8/task-cells (fy6-8-L3-02): three cells, the middle one reversed (long plate and + agree), shared values and 4.0 Ω lamp legible at both widths.
+- Own captures of the built preview (fi), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
+- Other changed text and figures.json descriptions read in the diff.
+- Recaptured review/shots open-exercises-L3-1280-2, -3: figure and solution in place in the card.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

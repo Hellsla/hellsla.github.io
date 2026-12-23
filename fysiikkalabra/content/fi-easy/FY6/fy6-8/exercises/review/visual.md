@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 52e99f400984065c
+CONTENT-HASH: 1588f8b883d24999
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy6-8-L1-08, L2-01, L2-09 — 'U : I' is plain text — `$U : I$`.
+- [Minor] fy6-8 feedback (L1-08, L2-01, L2-09; untouched) — 'U : I' is plain text — `$U : I$`.
 
 ## Checked
-- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
-- Opened fi-easy-fy6-8-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
-- Standard page captures not remade (hints are not visible in them).
+- Delta. fy6-8/task-cells (fy6-8-L3-02): three cells, the middle one reversed (long plate and + agree), shared values and 4.0 Ω lamp legible at both widths.
+- Own captures of the built preview (fi-easy), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
+- Other changed text and figures.json descriptions read in the diff.
+- Recaptured review/shots open-exercises-L3-1280-2, -3: figure and solution in place in the card.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 5 · accessibility 5

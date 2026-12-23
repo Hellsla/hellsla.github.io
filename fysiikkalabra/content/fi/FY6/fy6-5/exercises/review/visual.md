@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 31c8c6413ad8650c
+CONTENT-HASH: 8ead52ac2ddde5bd
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- [Minor] exercises.json fy6-5-L3-05 — "R₂" is a Unicode subscript outside KaTeX — write "$R_2$".
+- [Minor] exercises.json fy6-5-L3-05 — 'R₂' is a Unicode subscript outside KaTeX (untouched text) — write `$R_2$`.
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-5-1.png (390 px): all 12 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
-- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
-- Standard page captures not opened or regenerated: the hints do not show in them.
+- Delta. fy6-5/task-lamps (fy6-5-L3-03): 12 V source, 20 Ω, two parallel 60 Ω lamps, junction and 0 V point match the task and do not show the answer; labels legible at both widths.
+- Own captures of the built preview (fi), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
+- Rebuilt preview: fy6-5-L3-04 task and solution at 390 px; recaptured review/shots open-exercises-L3-1280-5, -6. Points M and N shown throughout; rows wrap without clipping.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -525,3 +525,10 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy6-9	content/fi-easy/FY6/fy6-9/inquiry.json	12cb9262e98c4cbc	a4bcdaa25f188420	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	fi-easy	fy6-9	content/fi-easy/FY6/fy6-9/lesson.md	1d51efe09e3a1b7d	69f7c278a01fbd3a	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	fi-easy	fy6-9	content/fi-easy/FY6/fy6-9/exercises/exercises.json	b6d9b9efec7b93a7	743acec689637040	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi	fy6-1	content/fi/FY6/fy6-1/exercises/exercises.json	bed573b6aeb28c97	1b1f1aef4a8f512d	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: koordinaattori hyväksyi 2026-12-23
+2026-12-23	en	fy6-1	content/en/FY6/fy6-1/exercises/exercises.json	72d06a31be686c6c	cc4cc28db66de982	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: koordinaattori hyväksyi 2026-12-23
+2026-12-23	en	fy6-1	content/en/FY6/fy6-1/figures.json	530d570278ebce86	3441b7ca1e8057a9	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: koordinaattori hyväksyi 2026-12-23
+2026-12-23	fi-easy	fy6-1	content/fi-easy/FY6/fy6-1/exercises/exercises.json	c46b51e4ca0da048	7f92651abe926dd6	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: koordinaattori hyväksyi 2026-12-23
+2026-12-23	fi-easy	fy6-1	content/fi-easy/FY6/fy6-1/figures.json	7e8231e861d64de3	6211a6282b341583	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: koordinaattori hyväksyi 2026-12-23
+2026-12-23	en	fy6-8	content/en/FY6/fy6-8/figures.json	923cd8630619e925	7c6eab6546acca9c	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: hyväksytyn kuvan tekstit, koordinaattori hyväksyi 2026-12-23
+2026-12-23	fi-easy	fy6-8	content/fi-easy/FY6/fy6-8/figures.json	3d30f3c7b3d1aa63	d66c4cb8394cf957	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: hyväksytyn kuvan tekstit, koordinaattori hyväksyi 2026-12-23

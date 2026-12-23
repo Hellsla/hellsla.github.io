@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 51295d6b7ab37ae7
+CONTENT-HASH: 8cbb1f071bdd685d
 
 ## Blocking
 - none
@@ -8,9 +8,10 @@ CONTENT-HASH: 51295d6b7ab37ae7
 - none
 
 ## Checked
-- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/en-fy6-8-1.png (390 px): every changed hint of this set triggered; rendering, units, decimal point, clipping, overflow and English.
-- Hint text diff of commit 91f30cc2.
-- Other packet-diff changes belong to the base pull request: not judged. Illustration score not reassessed.
+- Delta. fy6-8/task-cells (fy6-8-L3-02): three cells, the middle one reversed (long plate and + agree), shared values and 4.0 Ω lamp legible at both widths.
+- Own captures of the built preview (en), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
+- Other changed text and figures.json descriptions read in the diff.
+- Recaptured review/shots open-exercises-L3-1280-2, -3: figure and solution in place in the card.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

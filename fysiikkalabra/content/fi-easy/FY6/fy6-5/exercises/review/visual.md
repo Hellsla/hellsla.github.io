@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 06dd683bacf84e65
+CONTENT-HASH: e751f14c4e4f141d
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy6-5-L1-08 (6,6) — 'ennen pistettä C', the task says 'kohta' and C is plain — `Mitä tapahtuu ennen kohtaa $C$?`
-- [Minor] fy6-5-L3-05 — 'R₂:n' is a Unicode subscript in plain text — `$R_2$:n`.
+- [Minor] exercises.json fy6-5-L3-05 — 'R₂' is a Unicode subscript outside KaTeX (untouched text) — write `$R_2$`.
 
 ## Checked
-- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
-- Opened fi-easy-fy6-5-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
-- Standard page captures not remade (hints are not visible in them).
+- Delta. fy6-5/task-lamps (fy6-5-L3-03): 12 V source, 20 Ω, two parallel 60 Ω lamps, junction and 0 V point match the task and do not show the answer; labels legible at both widths.
+- Own captures of the built preview (fi-easy), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
+- Rebuilt preview: fy6-5-L3-04 task and solution at 390 px; recaptured review/shots open-exercises-L3-1280-5, -6. Points M and N shown throughout; rows wrap without clipping.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b24420ef68d159b3
+CONTENT-HASH: df21081793f56084
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md, Järkevyys with 'koko ajan eli $50\,\text{s}$ suurempi arvo' — the inserted time reads as part of the value — `Jos virta olisi ollut koko ajan (eli $50\,\text{s}$) suurempi arvo $0{,}40\,\text{A}$, …`
 
 ## Checked
-- Delta: only the wrong-answer hints of commit 91f30cc2; the packet's other differences belong to the base pull request and were not judged.
-- Opened fi-easy-fy6-1-1.png (390 px, each changed hint triggered in the built page): rendering, units, decimal comma, clipping, overflow, plain Finnish.
-- Standard page captures not remade (hints are not visible in them).
+- Delta. fy6-1/task-switch (fy6-1-L1-07): open switch, symbols and three labels clear, nothing clipped at either width; fits the reworded first sentence.
+- Own captures of the built preview (fi-easy), the task card at 390 and 1280 px; aria-label read, no KaTeX errors in the figure.
+- fy6-1-L1-10 feedback for 10^16 triggered and fy6-1-L3-05 solution (5,2065 · 10^4 s, 14,46 h rows) opened, 390 px: rows wrap without clipping. Other changed hints and wording read in the diff.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
