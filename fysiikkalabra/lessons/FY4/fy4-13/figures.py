@@ -112,26 +112,28 @@ def atwood_scene(f, ox=0, oy=0, m1h=36, m2h=48):
 
 
 # ---------------------------------------------------------------- theory figures
-def _karry(fid, label, m1, m2, S):
-    """The cart on the table with the hanging weight: the situation picture (cart with v and a) and the force diagram of each body."""
+def _karry(fid, label, m1, m2, S, h=340, cy1=108, div=182, cy2=276, oy=0):
+    """The cart on the table with the hanging weight: the situation picture (cart with v and a) and the force diagram of each body.
+    h: figure height; cy1, cy2: the centres of the two free bodies; div: the line between them; oy: how far the situation picture is
+    moved down (the worked example draws its forces at a larger scale and needs the room; the theory figure keeps the defaults)."""
     a = m2 * g / (m1 + m2); T = m1 * a
-    f = Fig(fid, 340, label)
+    f = Fig(fid, h, label)
     f.tex(150, 22, r"\text{tilannekuva}", "middle", MUTED)
-    table_scene(f, 0, 6)
-    FBD(f, 1).motion(r"\overline{v}", (1, 0), (82, 124), 60)
-    FBD(f, 1).motion(r"\overline{a}", (1, 0), (82, 84), 40)
-    f.tex(52, 150, r"m_1", "middle"); f.tex(214, 240, r"m_2", "middle")
-    f.line(300, 12, 300, 332, RULE, 1.5, "6 6")
-    f.line(310, 182, 590, 182, RULE, 1.5, "6 6")
+    table_scene(f, 0, 6 + oy)
+    FBD(f, 1).motion(r"\overline{v}", (1, 0), (82, 124 + oy), 60)
+    FBD(f, 1).motion(r"\overline{a}", (1, 0), (82, 84 + oy), 40)
+    f.tex(52, 150 + oy, r"m_1", "middle"); f.tex(214, 240 + oy, r"m_2", "middle")
+    f.line(300, 12, 300, h - 8, RULE, 1.5, "6 6")
+    f.line(310, div, 590, div, RULE, 1.5, "6 6")
     f.tex(312, 22, r"\text{voimakuvio: kärry}", "start", MUTED)
-    f.tex(312, 202, r"\text{voimakuvio: punnus}", "start", MUTED)
-    cx, cy = 440, 108
+    f.tex(312, div + 20, r"\text{voimakuvio: punnus}", "start", MUTED)
+    cx, cy = 440, cy1
     d = FBD(f, S, body=(cx, cy, 80, 40), m=m1, a=(a, 0))
     d.force("G_1", (0, -m1 * g), (cx, cy), "gravity", lab=(22, -4))
     d.force("N", (0, m1 * g), (cx - 22, cy + 20), "normal", surface=0, lab=(-22, 2))
     d.force("T_1", (T, 0), (cx + 40, cy - 6), "tension", rope=(1, 0), lab=(22, 2))
     d.draw()
-    cx, cy = 440, 276
+    cx, cy = 440, cy2
     d = FBD(f, S, body=(cx, cy, 40, 20), m=m2, a=(0, -a))      # a low box: the short G2 reaches well past it (visual audit 2026-11-01)
     d.force("G_2", (0, -m2 * g), (cx, cy), "gravity", lab=(22, 2))
     d.force("T_2", (0, T), (cx, cy - 10), "tension", rope=(0, 1), lab=(22, 2))
@@ -152,13 +154,14 @@ def esimerkki():
     """Esimerkki: the cart of 1,5 kg and the weight of 0,60 kg."""
     return _karry("fy413-esimerkki", "Esimerkin kärry ja riippuva punnus. Vasemmalla tilannekuva: pöydällä oleva kärry, lanka väkipyörän yli riippuvaan punnukseen, ja kärryn yllä "
                   "sininen nopeus ja oranssi kiihtyvyys oikealle. Oikealla ylhäällä kärryn voimakuvio: paino G1 alas, yhtä pitkä tukivoima N ylös ja jännitysvoima T1 oikealle. "
-                  "Oikealla alhaalla riippuvan punnuksen voimakuvio: paino G2 alas ja lyhyempi jännitysvoima T2 ylös. Nuolet T1 ja T2 ovat yhtä pitkät.", 1.5, 0.60, 4.5)
+                  "Oikealla alhaalla riippuvan punnuksen voimakuvio: paino G2 alas ja lyhyempi jännitysvoima T2 ylös. Nuolet T1 ja T2 ovat yhtä pitkät.", 1.5, 0.60, 12.0,
+                  h=640, cy1=220, div=422, cy2=544, oy=64)   # one scale for every force; each arrow has a clear shaft
 
 
-def _atwood(fid, label, m1, m2, S):
+def _atwood(fid, label, m1, m2, S, h=410):
     """Two bodies over a pulley (m1 < m2): the situation picture and the force diagram of each body."""
     a = (m2 - m1) * g / (m1 + m2); T = 2 * m1 * m2 * g / (m1 + m2)
-    f = Fig(fid, 410, label)
+    f = Fig(fid, h, label)
     f.tex(150, 22, r"\text{tilannekuva}", "middle", MUTED)
     atwood_scene(f, 0, 30, m1h=26 + 18 * m1, m2h=26 + 18 * m2)
     FBD(f, 1).motion(r"\overline{a}", (0, 1), (60, 236), 44, lab=(-22, -4))
@@ -189,7 +192,7 @@ def atwood():
                    "päässä on kevyempi kappale ja oikeassa raskaampi. Kevyemmän vieressä on oranssi nuoli ylös ja raskaamman vieressä yhtä pitkä oranssi nuoli alas: "
                    "kiihtyvyyden suuruus on sama. Oikealla ylhäällä kevyemmän kappaleen voimakuvio, kappale suorakulmiona: langan jännitysvoima T1 yläpinnasta ylös ja "
                    "paino G1 keskipisteestä alas, ja T1 on pidempi kuin G1. Oikealla alhaalla raskaamman kappaleen voimakuvio: T2 yläpinnasta ylös ja G2 keskipisteestä alas, ja "
-                   "G2 on pidempi kuin T2. Nuolet T1 ja T2 ovat yhtä pitkät.", 0.30, 0.60, 14.0)
+                   "G2 on pidempi kuin T2. Nuolet T1 ja T2 ovat yhtä pitkät.", 0.30, 0.60, 14.0, h=416)   # 6 px of room below the weight label G2 at 1280 px
 
 
 # ---------------------------------------------------------------- task figures
