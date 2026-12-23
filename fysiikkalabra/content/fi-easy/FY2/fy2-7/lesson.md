@@ -30,6 +30,43 @@ Energiaa tuotetaan usein kaukana siitä, missä sitä käytetään. Voimalaitos 
 
 Sähkövirta kertoo, kuinka paljon sähkövarausta kulkee johtimessa sekunnissa. Sen yksikkö on ampeeri ($\text{A}$). Jännite kertoo, kuinka paljon energiaa kukin varausmäärä kuljettaa mukanaan. Sen yksikkö on voltti ($\text{V}$). Siirtyvä teho riippuu molemmista. Mitä enemmän energiaa kukin varaus kuljettaa, sitä vähemmän varausta tarvitsee kulkea. Saman tehon voi siirtää kahdella tavalla. Voi käyttää pientä jännitettä ja suurta sähkövirtaa. Voi myös käyttää suurta jännitettä ja pientä sähkövirtaa. Mitä suurempi virta johtimessa kulkee, sitä enemmän johdin lämpenee. Lämmitykseen menevä energia on häviötä. Siksi pitkä matka siirretään suurella jännitteellä. Silloin virta ja häviö jäävät pieniksi. Jännitteen, virran ja häviön tarkka yhteys kuuluu myöhempiin sähkökursseihin.
 
+Kuva on kaaviokuva. Se ei ole mittakaavassa. Johdin on molemmissa samanlainen.
+
+<svg data-fig="lines" viewBox="0 0 600 620" role="img" aria-label="Kaaviokuva, ei mittakaavassa. Kaksi voimalinjaa, joissa on samanlainen johdin, siirtää saman tehon P. Ylemmässä jännite on pieni ja sähkövirta suuri (leveä nuoli). Johdin lämpenee paljon (monta lämpönuolta). Alemmassa jännite on suuri ja sähkövirta pieni (kapea nuoli). Johdin lämpenee vähän (yksi lämpönuoli)." style="max-width:100%;font-size:24px">
+  <foreignObject x="165" y="7" width="270" height="34" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:28px">$\text{sama siirretty teho } P$</div></foreignObject>
+  <foreignObject x="152.5" y="55.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{pieni jännite, suuri virta}$</div></foreignObject>
+  <rect x="20" y="145" width="100" height="90" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="35" y="175.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lähde}$</div></foreignObject>
+  <rect x="480" y="145" width="100" height="90" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="488.5" y="175.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{käyttö}$</div></foreignObject>
+  <line x1="120" y1="190" x2="480" y2="190" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M150,243.5 L420,243.5 L420,256 L450,230 L420,204 L420,216.5 L150,216.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="258.5" y="264.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{virta } I$</div></foreignObject>
+  <path d="M170,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M170,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M235,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M235,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M300,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M300,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M365,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M365,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <path d="M430,178 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M430,116 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="171" y="298.5" width="258" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{johdin lämpenee paljon}$</div></foreignObject>
+  <foreignObject x="152.5" y="355.5" width="295" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{suuri jännite, pieni virta}$</div></foreignObject>
+  <rect x="20" y="445" width="100" height="90" rx="8" fill="#c4ccd4" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="35" y="475.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{lähde}$</div></foreignObject>
+  <rect x="480" y="445" width="100" height="90" rx="8" fill="#eef5f9" stroke="#1f2933" stroke-width="2.5"/>
+  <foreignObject x="488.5" y="475.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{käyttö}$</div></foreignObject>
+  <line x1="120" y1="490" x2="480" y2="490" stroke="#6c757d" stroke-width="8" stroke-linecap="butt"/>
+  <path d="M150,535 L420,535 L420,539 L450,530 L420,521 L420,525 L150,525 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="258.5" y="547.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{virta } I$</div></foreignObject>
+  <path d="M300,478 q-9,-8 0,-16 t0,-16 t0,-16" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round"/>
+  <path d="M300,416 l-7,13 h14 Z" fill="#c92a2a" stroke-linejoin="round"/>
+  <foreignObject x="177.5" y="581.5" width="245" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\text{johdin lämpenee vähän}$</div></foreignObject>
+  <line x1="20" y1="340" x2="580" y2="340" stroke="#c9c2b2" stroke-width="2" stroke-linecap="butt" stroke-dasharray="8 6"/>
+</svg>
+
 Muuntaja nostaa jännitteen voimalaitoksella. Se laskee jännitteen takaisin käyttäjän lähellä. Hyvässä muuntajassa häviö on hyvin pieni.
 
 ```pysahdy
@@ -190,7 +227,7 @@ Moni ajattelee, että siirtohäviössä energia katoaa. Energia ei katoa. Sähk�
 
 Toinen virhe on laskea häviöprosentti perille tulevasta energiasta. Prosentti pitää laskea lähtevästä energiasta. Oletetaan, että häviö on $9{,}0\,\%$ ja perille tulee $245\,\text{MWh}$. Silloin lähtevä energia ei ole $245\,\text{MWh} + 0{,}090 \cdot 245\,\text{MWh}$. Se on $245\,\text{MWh} : 0{,}910$.
 
-Kolmas virhe on ajatella, että häviö vähennetään prosentista yksikkönä. Häviö $4\,\%$ ei tarkoita $4\,\text{MWh}$. Se tarkoittaa neljää sadasosaa lähtevästä energiasta.
+Kolmas virhe on vähentää häviöprosentti energiasta niin kuin se olisi energiamäärä. Häviö $4\,\%$ ei tarkoita $4\,\text{MWh}$. Se tarkoittaa neljää sadasosaa lähtevästä energiasta.
 
 ## Tiivistelmä
 

@@ -38,5 +38,21 @@
  "Vaihtoehto: polttovoimala. Voimalaitosrakennus ja kaksi korkeaa savupiippua, joista nousee tummaa savua; rakennuksen vieressä on polttoainekasa.": "Option: fuel-burning power plant. A power-station building and two tall chimneys with dark smoke rising from them; next to the building is a heap of fuel.",
  "polttovoimala": "fuel-burning power plant",
  "Vaihtoehto: aurinkopaneelit. Kolme vinoa aurinkopaneelia maassa ja kirkas aurinko vasemmassa yläkulmassa.": "Option: solar panels. Three tilted solar panels on the ground and a bright Sun in the upper left corner.",
- "aurinkopaneelit": "solar panels"
+ "aurinkopaneelit": "solar panels",
+ "Kaavakuva keksitystä tuulivoimalan vuodesta: teho ajan funktiona vaihtelee nollan ja nimellistehon 5 MW (katkoviiva) välillä. Vaakaviiva näyttää keskitehon 1,5 MW. Keskitehon yläpuolelle jäävät alueet (oranssi) ovat pinta-alaltaan yhtä suuret kuin alapuolelle jäävät aukot (sininen), joten käyrän alle ja keskitehon viivan alle jää yhtä suuri pinta-ala, sama energia.": "Schematic graph of an invented year of a wind turbine: the power as a function of time varies between zero and the rated power of 5 MW (dashed line). A horizontal line shows the average power of 1.5 MW. The areas above the average power (orange) are as large as the gaps below it (blue), so the area under the curve and the area under the average-power line are equal: the same energy.",
+ "aika (yksi vuosi), keksitty esimerkki": "time (one year), invented example",
+ "nimellisteho ": "rated power ",
+ "keskiteho ": "average power ",
+ "ylitykset": "surplus",
+ "vajeet": "shortfall",
+ "ylitykset ja vajeet: yhtä suuri ala": "surplus and shortfall: equal areas",
+ "Pinottu pylväskuva mittakaavassa: keksitty tammikuinen esimerkkiviikko, vuorokauden keskitehot gigawatteina. Jokaisen päivän pylvään korkeus on kulutus, ja se jakautuu ydinvoimaan (4,3 GW joka päivä), tuulivoimaan ja muulla tuotannolla katettavaan osaan. Muu tuotanto: ma 0,6, ti 2,5, ke 6,1, to 8,4, pe 7,3, la 3,5 ja su 0,7 GW. Torstaina tuulta on vähän ja muun tuotannon osuus suurin.": "Stacked bar chart to scale: an invented example week in January, daily average powers in gigawatts. The height of each day's bar is the consumption, and it divides into nuclear power (4.3 GW every day), wind power and the part covered by other production. Other production: Mon 0.6, Tue 2.5, Wed 6.1, Thu 8.4, Fri 7.3, Sat 3.5 and Sun 0.7 GW. On Thursday there is little wind and the share of other production is largest.",
+ "ma": "Mon",
+ "ti": "Tue",
+ "ke": "Wed",
+ "to": "Thu",
+ "pe": "Fri",
+ "la": "Sat",
+ "su": "Sun",
+ "muu tuotanto (luku pylvään päällä)": "other production (number above the bar)"
 }

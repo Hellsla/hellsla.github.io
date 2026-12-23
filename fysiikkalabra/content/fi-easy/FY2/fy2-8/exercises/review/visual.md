@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bfd28f0c6d0b3ba4
+CONTENT-HASH: 42a77088bc789899
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] solutions.md Periaate — "energia on sama $10\,\text{kWh}$" reads slightly run together — "energia on sama, $10\,\text{kWh}$,".
 
 ## Checked
-- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L2-12 card (reworded options including the inline fractions, all feedback).
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- 390 px: the new Periaate paragraph (rendered into the preview page's paragraph); no overflow or KaTeX errors.
+- Source diff: order-of-magnitude instruction in the task text.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
