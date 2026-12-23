@@ -414,11 +414,48 @@ def scene():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "polariser": polariser, "sheets": sheets, "glare": glare, "components": components,
+
+# --- Kuvavaihtoehdot (työjono 61.7): Ennuste 2, the intensity through the analyser turned from 0° to 90° ---
+# One base graph (axes, ticks, line weight and colour); the options differ only in the curve: a straight line to 0,
+# cos² θ (exact), a constant 1, a drop at once to ½ that stays. I₁ is the intensity after the first film.
+def _opt_kierto(fid, label, fn):
+    f = Fig(fid, 300, label, width=460, size=26)
+    ax = Axes(f, (80, 250), (350, 50), x=(0, 90), y=(0, 1), xticks=[45, 90], yticks=[0.5, 1],
+              xlabel=r"\theta", ylabel=r"I : I_1", xfmt=lambda v: fi(v) + r"^\circ",
+              yfmt=lambda v: r"\tfrac{1}{2}" if v == 0.5 else "1")
+    ax.line(fn, RAY, 4)
+    return f.svg()
+
+
+_KIERTO = "Kuvaaja: analysaattorin läpi tuleva intensiteetti I per I1 (I1 on ensimmäisen kalvon jälkeinen intensiteetti) kulman theeta funktiona nollasta 90 asteeseen. Pystyakselin arvot 0,5 ja 1, vaaka-akselin arvot 45 ja 90 astetta. Vaihtoehto: "
+
+
+def opt_kierto_linear():
+    return _opt_kierto("fy715-opt-linear", _KIERTO + "käyrä laskee suoraan arvosta 1 arvoon 0 kulmassa 90 astetta.", [(0, 1), (90, 0)])
+
+
+def opt_kierto_cos2():
+    return _opt_kierto("fy715-opt-cos2", _KIERTO + "käyrä laskee aluksi loivasti ja sitten jyrkemmin arvosta 1 arvoon 0 kulmassa 90 astetta.",
+                       [(t, math.cos(math.radians(t)) ** 2) for t in range(0, 91)])
+
+
+def opt_kierto_const():
+    return _opt_kierto("fy715-opt-const", _KIERTO + "käyrä pysyy vaakasuorana arvossa 1 koko matkan.", [(0, 1), (90, 1)])
+
+
+def opt_kierto_step():
+    return _opt_kierto("fy715-opt-step", _KIERTO + "käyrä putoaa heti arvosta 1 arvoon 0,5 ja pysyy siinä vaakasuorana.", [(0, 1), (2, 0.5), (90, 0.5)])
+
+
+FIGURES = {"opt-kierto-linear": opt_kierto_linear, "opt-kierto-cos2": opt_kierto_cos2, "opt-kierto-const": opt_kierto_const, "opt-kierto-step": opt_kierto_step, "hero": hero, "polariser": polariser, "sheets": sheets, "glare": glare, "components": components,
            "graph": malus_graph, "brewster": brewster, "scene": scene, "fit": fit,
            "graph-task": malus_task}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "opt-kierto-linear": "safe: one option of Ennuste 2 (a straight line down to 0 at 90°), no verdict",
+    "opt-kierto-cos2": "safe: one option of Ennuste 2 (slowly first, then faster to 0 at 90°), no verdict",
+    "opt-kierto-const": "safe: one option of Ennuste 2 (constant 1), no verdict",
+    "opt-kierto-step": "safe: one option of Ennuste 2 (drops at once to 1/2 and stays), no verdict",
     "polariser": "reveals: a polariser passes half of unpolarised light, polarised along its transmission axis",
     "sheets": "reveals: crossed polarisers (90°) let almost no light through, parallel ones most of it",
     "glare": "reveals: glare from water is partly polarised parallel to the surface and polarised sunglasses block it",
