@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c9f4435e169220fc
+CONTENT-HASH: e896269ab96fc0db
 
 ## Blocking
 none
@@ -8,6 +8,6 @@ none
 none
 
 ## Checked
-- Delta only: solutions.md L1-10, "joulina" to "jouleina".
-- The new form is correct Finnish and matches the unit J; the rest of the solution is unchanged.
-- No captures needed for a one-word change.
+- Delta: L3-02 (three passengers, 240 kg, 800 kg car, 9,5 cm) text, answer 1,29 s and solution agree.
+- Hint value 0,6183 s is the passengers-only mass, the intended error.
+- Car-only result 1,13 s is rejected by the check; context realistic; no captures.

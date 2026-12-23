@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 13c2241389cff1b7
+CONTENT-HASH: a9d97853e22c4bdf
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY5/fy5-1/exercises/solutions.md:149 — L2-06 Kaava splits its last row by hand (`m_B r_B \\ &\qquad - m_C r_C`) — write it on one row (carried over, not part of this diff).
 
 ## Checked
-- Judged the diff only: the L1-07 wording, the `mistakes` of seven tasks, the L3-01 Järkevyys sentence (read from git) and the figure ex-mutteri.
-- L1-07: a horizontal string in the plane of the door, pulling towards the hinges, has a line of action through the hinge axis, so the arm and the moment are zero.
-- Every mistake value recomputed from its wrong model: L2-01 30 and 24,57; L2-03 23 and 15; L2-04 200 and 400; L2-07 27 and 24,3; L3-01 87,5; L3-02 0,16; L3-03 24 and 0. Same values as the Finnish.
-- Each simplified feedback names the error that gives its value ("voiman kohtisuora osa" is the perpendicular component); no value lies within 5 % of the right answer.
-- L3-01: "sama pystysuora voima antaa suurimman momentin, kun kampi on edessä vaakasuorassa" is right and replaces an unsupported claim about how hard a cyclist presses.
-- ex-mutteri (the same drawing as in the Finnish set, opened there): d and α as in the task, no arm, answer not shown.
-- Answers, units, tolerances and figure ids are the same as in the Finnish set (compared by script).
-- Hash the same at the start and the end.
+- Delta judged from the packet and from git (texts and solutions of L2-04 and L3-01), recomputed with my own formulas.
+- L2-04: F = M/(d sin α) = 230.94 N is a lower limit, so rounding up to 2.4 · 10² N is right.
+- L2-04 key 235.9: run through the page's own judge (`flJudge`, step 10), 230.9, 231, 235 and 240 N are accepted, 230 N is "close", 200 N is wrong.
+- L3-01: crank 30° below the horizontal, vertical force: r = d cos 30°, M = 75.78 Nm. With α = 60° from the extension d sin α gives the same; sin 30° would give 43.7 Nm, outside the tolerance.
+- L3-01: greatest moment 87.5 Nm with the crank horizontal, zero when it is vertical; the mistake value 87.5 is still outside the tolerance.
+- Values, units, tolerances and mistake values are the same in the three languages.
+- Hash a9d97853e22c4bdf unchanged at the end.

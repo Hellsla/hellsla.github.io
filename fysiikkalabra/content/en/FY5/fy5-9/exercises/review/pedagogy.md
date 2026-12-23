@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5773751303654bd1
+CONTENT-HASH: e3e481cd31badcdd
 
 ## Blocking
 none
@@ -8,6 +8,6 @@ none
 none
 
 ## Checked
-- Scope: only the diff was judged ("object's path" to "body's path" in two hints, `git diff HEAD`); no screenshots.
-- L1-05 hints (0.03, 0.06): "body" now matches the question's wording; grammar correct.
-- The hints still ask the student to follow the path without giving 4A.
+- Delta: L3-02 (three passengers, 240 kg, 800 kg car, 9,5 cm) text, answer 1,29 s and solution agree.
+- Hint value 0,6183 s is the passengers-only mass, the intended error.
+- Car-only result 1,13 s is rejected by the check; context realistic; no captures.

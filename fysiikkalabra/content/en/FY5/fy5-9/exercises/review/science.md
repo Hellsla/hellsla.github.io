@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 5773751303654bd1
+CONTENT-HASH: e3e481cd31badcdd
 
 ## Blocking
 
 ## Polish
-- exercises.json:427 — L3-01 hint says "object", the task "body" — use "body".
 
 ## Checked
-- Every new `mistakes` value recomputed from the task data with my own formulas (L1-01…L1-05, L1-09, L1-10, L2-01…L2-04, L2-09, L3-01, L3-02): each is the result of the error its feedback describes (missing 2π, missing square root, period for frequency, missing ½ or square, peak-to-peak for amplitude, T not squared, total for added mass, inverted g ratio, square root left out of the g ratio, maximum speed, speed proportional to distance, passenger's mass alone).
-- L1-10 and L2-09 use A = 0.030 m and T = 0.40 s of the graph: 0.054 J and 0.471 m/s.
-- L3-02: k = 80·9.81/0.030 = 26 160 N/m; m = 1280 kg gives 1.390 s, m = 80 kg gives 0.3475 s.
-- None of the values falls inside the tolerance of the right answer; all right answers agree with my recomputation.
-- Values are the same as in the Finnish set; no hint gives the answer.
-- Delta review, round 1. Hash 5773751303654bd1 at the start and the end.
+- Delta judged from the packet and from git (L3-02 text, mistake value and solution), recomputed with my own formulas.
+- L3-02: k = 240 · 9.81/0.095 = 24 783 N/m; m = 1040 kg gives T = 1.2871 s, answer 1.3 s (two figures as in 9.5 cm).
+- L3-02 mistake value 0.6183 s is the period with the passengers' mass alone; the car without them would give 1.129 s, also outside the tolerance.
+- The model (one body, one spring, no damping) is stated in the task; the added load gives k from the change of the equilibrium position, which is right.
+- The reasonableness sentence (about one second, dampers in reality) still holds with the new data.
+- Values, units, tolerances and mistake values are the same in the three languages.
+- Hash e3e481cd31badcdd unchanged at the end.

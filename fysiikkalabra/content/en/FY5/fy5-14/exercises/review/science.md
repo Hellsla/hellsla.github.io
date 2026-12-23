@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 44d911e609959880
+CONTENT-HASH: e645bdb661df85d0
 
 ## Blocking
 
 ## Polish
-- solutions.md:9 (L1-01) — hand timing is said to change the result by “several per cent”; a reaction time of about 0.2 s is some 40 % of 0.505 s — say “tens of per cent”.
-- exercises.json:202 (L1-11, correct option) — “a few tens of centimetres” for 0.17 m; the solution says 17 cm — “about 17 cm”.
-- solutions.md:176 (L2-06) — “the spacing of the peaks” as the fundamental is right for this flute and violin, but reads as a rule for every instrument; the clarinet of L3-03 has spacing 2f₁ — name the condition (all members present).
 
 ## Checked
-- All numeric answers recomputed from the task texts in one script; every one agrees with answers.py, the solution and the tolerance.
-- Common-mistake values recomputed: 170.3, 441, 735, 434.2, 6, 1600, 0.1953, 0.85, 602.2, 0.9509, 127.4.
-- L2-05: 30.41 m/s; single readings give 29.3–31.5 m/s; 30 m/s is inside the tolerance.
-- L3-04: two shifts, v Δf/(2f₀ + Δf) = 0.4753 m/s.
-- L3-05: plucked in the middle, odd harmonics fall as 1/n² (0.11, 0.04), even ones have a node there.
-- L2-08 and L3-02: the direction of the change decides the side; 519 Hz and 444 Hz.
-- L1-06, L1-07, L1-11, L2-08: exactly one correct option, distractors wrong for the reason given; L1-09: statements 2 and 5 true.
-- Figures: spectrum peaks 200–1000 Hz, beat maxima every 0.25 s, the four L1-07 option graphs match their texts.
-- L2-09: the physics and numbers are right; the Yle article itself was not opened.
-- Hash unchanged at the end.
+- Delta judged from the packet and from git (L1-04, L2-03, L2-07 texts, mistakes and solutions), recomputed with my own formulas.
+- L1-04, source receding at 60.0 m/s: 415 · 340/400 = 352.75 Hz, answer 353 Hz; wrong sign gives 503.9 Hz, the listener formula 341.8 Hz (outside the tolerance).
+- L2-03, listener approaching at 180 km/h = 50.0 m/s: 650 · 390/340 = 745.59 Hz, answer 746 Hz; wrong sign 554.4 Hz, source formula 762.1 Hz (outside the 0.3 % tolerance).
+- L2-07, source approaching at 60.0 m/s: 500 · 340/280 = 607.14 Hz, answer 607 Hz; the student's 588 Hz is the listener formula and is rejected.
+- L2-07: a listener beside the track is a fair simplification while the train is far away.
+- Reasonableness figures: 18 % and 15 %, 96 Hz and 15 %, 88 Hz against 107 Hz; all right.
+- The other changed wordings (pitch term, source follows its wavefronts) leave the physics unchanged.
+- Values, units, tolerances and mistake values are the same in the three languages.
+- Hash e645bdb661df85d0 unchanged at the end.

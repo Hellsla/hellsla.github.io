@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f0858aad63b306f4
+CONTENT-HASH: 5315337c95e116f9
 
 ## Blocking
+none
 
 ## Polish
+none
 
 ## Checked
-- Scope narrowed by the coordinator: only the reworded `mistakes` hint(s) (`git diff HEAD`, teacher-approved texts) were judged; no screenshots.
-- L3-01 (0.15): wording is clearer, meaning unchanged, matches the Finnish.
+- Scope: changes since the passed version only; unchanged tasks not re-read, although the regenerated packet says full (a figure changed).
+- L2-06 b now asks to divide half the range by ten; it matches the solution (0,03 s).
+- l1-kuvaaja rendered at 360 px: axis labels -2 to 3 match the corrected description; no answer added.
+- B typeset as a symbol; solution wording changes are consistent.

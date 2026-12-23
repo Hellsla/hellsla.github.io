@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ea023c3e81eb4254
+CONTENT-HASH: 8616043862b95f24
 
 ## Blocking
 none
@@ -8,6 +8,7 @@ none
 none
 
 ## Checked
-- Scope narrowed by the coordinator: only the changed `mistakes` hint (diff against HEAD) was judged; no captures.
-- fy5-7-L3-01, value 0.15 (T/8): the hint now says that rising to half the amplitude does not take half a quarter period; this names the linear-motion error exactly.
-- Meaning is unchanged, the case forms are now correct, and the answer is not stated.
+- Scope: changes since the passed version only; unchanged tasks not re-read, although the regenerated packet says full (a figure changed).
+- L2-06 b now asks to divide half the range by ten; it matches the solution (0,03 s).
+- l1-kuvaaja rendered at 360 px: axis labels -2 to 3 match the corrected description; no answer added.
+- B typeset as a symbol; solution wording changes are consistent.

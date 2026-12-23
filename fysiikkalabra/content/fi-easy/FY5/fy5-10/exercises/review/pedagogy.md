@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 7ce7b40116724a6f
+CONTENT-HASH: 6bc8fbacd322a104
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+- content/fi-easy/FY5/fy5-10/exercises/exercises.json:81 — the option feedback says 'kierteet', the solution now says 'kierrokset' for the same spring coils — use one word in both.
 
 ## Checked
-- Only the added `mistakes` hints were judged (17 added, against origin/claude/5d-fy5); other changes in the diff are reviewed by another session.
-- Each hint against the task and its wrong value: it points to the error without giving the answer.
-- Each hint against the fi hint: same meaning. No screenshots, as instructed.
+- Delta: solution wording and the added diffraction remark in the reasonableness note are clear for S2 readers and disclose no other task's answer; no captures.

@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: dbf6b740e405d1f2
+CONTENT-HASH: 552f926b55ec4a1c
 
 ## Blocking
+none
 
 ## Polish
+none
 
 ## Checked
-- Only the 11 added `mistakes` hints (against origin/claude/5d-fy5) were judged; other changes in the packet diff are reviewed by another session and were not reviewed here.
-- Each wrong value traced to a plausible error; the hint points to what to check without giving the answer.
-- English clarity and same meaning as the Finnish hint.
+- Delta: solution wording fixes are clear.
+- Later commit 63db78de: 89 % and three-decimal intermediates are consistent (7672.166 − 7671.033 = 1.133 m/s).
