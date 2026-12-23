@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e6b4f91d6a0485d5
+CONTENT-HASH: 846f57e699fa6e7e
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: fy3-1-sim-390, lab-1280, exp-exp-2-390-1, contact-1: the removed note and "(sama kaikkialla)" leave the readout and layout intact; the selector shows its names.
-- The changed "prior" line does not show in the captures: judged from source.
+- Delta, own captures of the built preview: #virhe at 360, 390 and 1280 px, before and after answering with the correct choice.
+- Feedback's two-row aligned display renders, aligned at = and ≈, inside its card; no clipping, no horizontal overflow, no raw TeX.
+- Changed picture fy3-1-scene: scene figure at 390 px; both panels intact and legible, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

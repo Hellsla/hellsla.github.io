@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 248b885cecfb55d6
+CONTENT-HASH: 952044414f4ce9e3
 
 ## Blocking
 
 ## Polish
-- [Minor] content/en/FY3/fy3-1/lesson.md, Weight paragraph after G = mg (theory-1280-2): well over 120 words; "The factor is the same number" has no clear referent. Start a new paragraph there: "The value of $g$ is the same number as ...".
+- [Minor] content/en/FY3/fy3-1/lesson.md:99 (carried, unchanged) — "The factor is the same number" has no clear referent in a long paragraph — start a new paragraph: "The value of $g$ is the same number as ...".
 
 ## Checked
-- Delta: sim-390, sim-1280, lab-1280 (note removed, readout without "the same everywhere"; nothing clipped, decimal points).
-- intro-1280, theory-1280-2: layout intact. Prior-knowledge list is collapsed; its shortened item judged from the diff.
+- Delta, own captures of the built preview: #virhe at 360, 390 and 1280 px, before and after answering with the correct choice.
+- Feedback's two-row aligned display renders, aligned at = and ≈, inside its card; no clipping, no horizontal overflow, no raw TeX.
+- Changed picture fy3-1-scene: scene figure at 390 px; both panels intact and legible, nothing clipped.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
