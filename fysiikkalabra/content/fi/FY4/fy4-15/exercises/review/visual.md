@@ -1,14 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: a0231a4da0af5ae3
-SCOPE: delta added-exercise from 6f58dd7af67209e9 base 7c23a78e2fbb
+CONTENT-HASH: 3e07bc1c1f6ff8cc
 
 ## Blocking
-
+(none)
 
 ## Polish
+(none)
 
 ## Checked
-- Added exercise fy4-15-L2-11: tehtävä, valintojen palautteet ja perustelut lähteestä; avoin ratkaisu kuvasta fy4-15-open-exercises-L2-1280-14 (1280 px): aligned-ketju, Vastaus, Perustelu ja Järkevyys ehjät, yksiköt LaTeXina; edellisen kierroksen palaute (125 N on voima, ei teho) korjattu; ei kuvia.
+- Delta (reflow): task text of fy4-15-L2-07 (page number 13-16), rendered card with its solution open at 360, 390 and 1280 px (own element captures from the built preview).
+- Phone: the student's chain breaks before each equals or approximately sign, inside the card; nothing clipped, no KaTeX errors; numbers and units as before.
+- Desktop: the chain sets on one line after "ja teho"; the quotation and the question below are unchanged.
+- Opened solution at all three widths: aligned rows intact.
+- contact-5.png: the surrounding level 2 layout survived.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

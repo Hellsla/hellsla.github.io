@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 330335b9ff1504e3
-SCOPE: delta added-exercise from 84dec66598eb69d3 base 59cea5741c08
+CONTENT-HASH: 16aa020580069eae
 
 ## Blocking
-None.
 
 ## Polish
-None.
+- [Minor] solutions.md, fy4-9-L2-07 Kuvaajan lukeminen — the two new trapezoid rows begin with a bare numeric expression (½(0 + 11,0) N · 0,010 s) — name the quantity, e.g. $A_1 = \tfrac{1}{2}(0 + 11{,}0)\,\text{N} \cdot 0{,}010\,\text{s}$ and $A_2 = …$.
 
 ## Checked
-- Delta round 2: changed feedback and solution text of the order-of-magnitude task. Opened fy4-9-open-exercises-L2-1280-12 (task, answer box, Järkevyys block at 1280 px); changed feedback source read: LaTeX units with thin spaces, decimal comma, no clipping, layout intact. Hash unchanged at the end.
+- Delta: L2-07 task text (fy4-9-stage-exercises-390-1…3) and its solution reading step at 390 px (own Playwright capture of the built preview).
+- L3-04 task text and table (fy4-9-open-exercises-L3-1280-5).
+- L2-09 Järkevyys (fy4-9-open-exercises-L2-1280-13). Nothing clipped.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 018b46dc20a606e5
+CONTENT-HASH: a4099d1d40c39a86
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md — a rewritten Kaava step runs several equations in one paragraph; it reads fine, splitting is optional.
+- [Minor] 11-15 task text — the continuation row "+70 kg · …" sets the plus like a sign, without space — break with {}+ when next edited.
 
 ## Checked
-- Delta (solutions.md Kaava rewrite, energy balance first). Opened at 1280 px in content/fi-easy/FY4/fy4-7/review/shots/: fy4-7-open-exercises-L3-1280-1.png, fy4-7-open-exercises-L3-1280-6.png. Other hunks read from the diff.
-- Energy relations, then derived formula, then substitution; formulas render cleanly, nothing clipped, spacing even. Hash unchanged at the end.
+- Own 390 px capture of the built 11-15 with solution open: the quoted chain breaks into rows, no overflow, solution layout intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

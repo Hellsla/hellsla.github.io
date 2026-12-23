@@ -56,7 +56,7 @@ G 637,65
 N 637,65
 a 0
 ```
-**Formula:** Newton's second law $\Sigma F_y = ma_y$. The person is at rest, so $a_y = 0$ and $N - mg = 0$, so $N = mg$
+**Formula:** Newton's second law $\Sigma F_y = ma_y$. The person's velocity is constant, so $a_y = 0$ and $N - mg = 0$, so $N = mg$
 **Conversions:** The mass is in kilograms, so no conversions are needed.
 **Substitution:** $N = 65\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 637.65\,\text{N}$
 **Answer:** $640\,\text{N}$ or $6.4\cdot 10^{2}\,\text{N}$, two significant figures like the mass $65\,\text{kg}$.

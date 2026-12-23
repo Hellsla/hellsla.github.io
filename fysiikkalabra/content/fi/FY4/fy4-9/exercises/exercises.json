@@ -89,7 +89,7 @@
    "kind": [
     "error"
    ],
-   "text": "Pakettiauton massa on $1800\\,\\text{kg}$ ja nopeus $36\\,\\text{km/h}$.\n\nOpiskelija laski auton liikemäärän näin: ”$p = mv = 1800 \\cdot 36 = 64\\,800\\,\\text{kg}\\cdot\\text{m/s}$.”\n\nMikä on opiskelijan ratkaisun virhe? Laske auton liikemäärä oikein. Vastauslaatikkoon liikemäärän suuruus.",
+   "text": "Pakettiauton massa on $1800\\,\\text{kg}$ ja nopeus $36\\,\\text{km/h}$.\n\nOpiskelija laski auton liikemäärän näin: ”$p = mv$ $= 1800 \\cdot 36 = 64\\,800\\,\\text{kg}\\cdot\\text{m/s}$.”\n\nMikä on opiskelijan ratkaisun virhe? Laske auton liikemäärä oikein. Vastauslaatikkoon liikemäärän suuruus.",
    "answer": 18000.0,
    "unit": "kg·m/s",
    "tolerance": 0.02
@@ -247,7 +247,7 @@
     "data",
     "graph"
    ],
-   "text": "Ilmatyynyradalla kärry, jonka massa on $0{,}50\\,\\text{kg}$, liikkuu nopeudella $1{,}50\\,\\text{m/s}$ kohti radan päätyä ja kimpoaa siitä takaisin. Päädyn voima-anturi mittasi törmäyksen aikana päädyn kärryyn kohdistaman voiman $F$ kymmenen millisekunnin välein. Voima osoittaa poispäin päädystä. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä mittauspisteistä $(t, F)$-kuvaaja ja määritä sen alle jäävä pinta-ala puolisuunnikkaiden summana. Laske pinta-alan avulla kärryn nopeuden muutoksen suuruus törmäyksessä. Vastauslaatikkoon nopeuden muutoksen suuruus.",
+   "text": "Ilmatyynyradalla kärry, jonka massa on $0{,}50\\,\\text{kg}$, liikkuu nopeudella $1{,}50\\,\\text{m/s}$ kohti radan päätyä ja kimpoaa siitä takaisin. Päädyn voima-anturi mittasi törmäyksen aikana päädyn kärryyn kohdistaman voiman $F$ kymmenen millisekunnin välein. Voima osoittaa poispäin päädystä. Taulukko on esimerkkiaineisto. Radan kitka ja ilmanvastus jätetään huomiotta.\n\nPiirrä mittauspisteistä $(t, F)$-kuvaaja ja määritä sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$, missä $F_1$ ja $F_2$ ovat vierekkäiset lukemat. Laske pinta-alan avulla kärryn nopeuden muutoksen suuruus törmäyksessä. Vastauslaatikkoon nopeuden muutoksen suuruus.",
    "answer": 2.88,
    "unit": "m/s",
    "tolerance": 0.04,
@@ -404,7 +404,7 @@
     "model",
     "reasoning"
    ],
-   "text": "Törmäyskokeessa mitattiin, millä vaakasuuntaisella voimalla $F$ turvatyyny pysäytti kuljettajaa esittävän nuken. Nuken massa on $70\\,\\text{kg}$, ja se pysähtyi turvatyynyyn kokonaan $100\\,\\text{ms}$:ssa. Voima osoittaa ajosuunnan vastaiseen suuntaan. Taulukko on esimerkkiaineisto. Oletetaan, että vaakasuunnassa nukkeen vaikuttaa vain turvatyynyn voima.\n\na) Piirrä mittauspisteistä $(t, F)$-kuvaaja ja määritä sen alle jäävä pinta-ala puolisuunnikkaiden summana.\n\nb) Laske pinta-alan avulla nuken nopeus ennen törmäystä yksikössä $\\text{km/h}$.\n\nc) Nukke olisi voinut osua samalla nopeudella jäykkään ohjauspyörään ja pysähtyä vain $25\\,\\text{ms}$:ssa. Laske tässä tapauksessa keskimääräinen voima, vertaa sitä taulukon suurimpaan voimaan ja perustele, miksi turvatyyny suojaa.\n\nVastauslaatikkoon b-kohdan tulos.",
+   "text": "Törmäyskokeessa mitattiin, millä vaakasuuntaisella voimalla $F$ turvatyyny pysäytti kuljettajaa esittävän nuken. Nuken massa on $70\\,\\text{kg}$, ja se pysähtyi turvatyynyyn kokonaan $100\\,\\text{ms}$:ssa. Voima osoittaa ajosuunnan vastaiseen suuntaan. Taulukko on esimerkkiaineisto. Oletetaan, että vaakasuunnassa nukkeen vaikuttaa vain turvatyynyn voima.\n\na) Piirrä mittauspisteistä $(t, F)$-kuvaaja ja määritä sen alle jäävä pinta-ala puolisuunnikkaiden summana. Yhden puolisuunnikkaan pinta-ala on $\\tfrac{1}{2}(F_1 + F_2)\\,\\Delta t$, missä $F_1$ ja $F_2$ ovat vierekkäiset lukemat.\n\nb) Laske pinta-alan avulla nuken nopeus ennen törmäystä yksikössä $\\text{km/h}$.\n\nc) Nukke olisi voinut osua samalla nopeudella jäykkään ohjauspyörään ja pysähtyä vain $25\\,\\text{ms}$:ssa. Laske tässä tapauksessa keskimääräinen voima, vertaa sitä taulukon suurimpaan voimaan ja perustele, miksi turvatyyny suojaa.\n\nVastauslaatikkoon b-kohdan tulos.",
    "answer": 50.45,
    "unit": "km/h",
    "tolerance": 0.03,

@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 559ee81fb7194da8
-SCOPE: delta added-exercise from 4412137b13cd28c7 base 7c23a78e2fbb
+CONTENT-HASH: 931f99376c588dca
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/fi/FY4/fy4-4/exercises/exercises.json:258 — L2-08's error is now a sign slip visible by comparing rows 1 and 2, easier for level 2 than dividing by weight — consider a subtler error (e.g. row 1 and 2 consistent, wrong mass used).
 
 ## Checked
-- L2-10: estimate with unit conversion (t, km/h) suits level 2; no repeat of L2-01 (car, exact value) or the example.
-- Answer 10^5 N (1,5·10^5 N, factor 1,5 < 3) correct; all four choice feedbacks check numerically (150 N, 1,5·10^4 N, 5,3·10^5 N).
-- Reasons test real misconceptions (km/h not converted, F = mv, F = mg) and each feedback repairs rather than restates.
-- Solution staged and the net force is named as net (pull minus resistance); the weight comparison (26 times) is correct.
-- Finnish correct; answers are not disclosed in the task text.
+- Delta: L2-08 answer, all five option feedbacks and the model solution consistently put the error on row 2; a = 2,0 m/s^2.

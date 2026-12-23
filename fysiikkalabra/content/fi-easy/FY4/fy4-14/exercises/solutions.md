@@ -84,20 +84,20 @@ a 0
 **Järkevyys:** Eteenpäin vievä voima on yhtä suuri kuin vastusvoimat yhteensä. Se ei ole suurempi, koska nopeus ei kasva. Kymmenien newtonien voima sopii tavalliseen pyöräilyyn tasaisella tiellä. Suurin osa siitä kuluu ilmanvastukseen.
 
 ## fy4-14-L2-01
-**Annettu:** $m = 5{,}10\,\text{g}$, sulkapallo putoaa rajanopeudella; $g = 9{,}81\,\text{m/s}^2$
-**Kysytty:** ilmanvastus $F_\text{v}$ yksikössä $\text{N}$
-**Periaate:** Rajanopeudella nopeus ei muutu, joten Newtonin toisen lain mukaan kokonaisvoima on nolla. Ilmanvastus on yhtä suuri kuin paino, ja se osoittaa ylös.
-**Voimakuvio:** Sulkapallo on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee alhaalta ylös alapintaan asti. Nuolet ovat yhtä pitkät.
+**Annettu:** $m = 5{,}10\,\text{g}$, ilmanvastus $F_\text{v} = 0{,}600\,mg$; $g = 9{,}81\,\text{m/s}^2$
+**Kysytty:** pallon kiihtyvyys $a$ yksikössä $\text{m/s}^2$
+**Periaate:** Pallon nopeus muuttuu vielä, koska ilmanvastus on painoa pienempi. Newtonin toisen lain mukaan $\Sigma F = ma$.
+**Voimakuvio:** Sulkapallo on suorakulmio, ja positiivinen suunta on alas. Paino $\overline{G}$ lähtee keskipisteestä alas. Ilmanvastus $\overline{F}_\text{v}$ lähtee alhaalta ylös alapintaan asti, ja se on painoa lyhyempi. Kiihtyvyys osoittaa alas.
 ```voimakuvio
 G 0,05003
-F_v 0,05003 ylös työntö @ala
-a 0
+F_v 0,03002 ylös työntö @ala
+a alas
 ```
-**Kaava:** $\Sigma F = ma$ ja $a = 0$, joten $\Sigma F = G - F_\text{v} = mg - F_\text{v} = 0$ ja $F_\text{v} = mg$
-**Muunnokset:** $5{,}10\,\text{g} = 5{,}10 : 1000\,\text{kg} = 5{,}10\cdot 10^{-3}\,\text{kg}$
-**Sijoitus:** $F_\text{v} = 5{,}10\cdot 10^{-3}\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 0{,}050031\,\text{N}$
-**Vastaus:** $0{,}0500\,\text{N}$ eli $50{,}0\,\text{mN}$ ylöspäin. Vastauksessa on kolme merkitsevää numeroa, koska massa $5{,}10\,\text{g}$ on annettu kolmella numerolla.
-**Järkevyys:** Viiden gramman paino on noin $0{,}05\,\text{N}$, joten tulos on oikeaa suuruusluokkaa. Jos grammoja ei muuntaisi kilogrammoiksi, tulos olisi tuhatkertainen, noin $50\,\text{N}$. Se vastaa viiden kilogramman painoa ja on aivan liikaa sulkapallolle.
+**Kaava:** $G - F_\text{v} = ma$, eli $mg - 0{,}600\,mg = ma$. Massa supistuu: $a = 0{,}400\,g$
+**Muunnokset:** Massa supistuu pois, joten grammoja ei tarvitse muuntaa.
+**Sijoitus:** $a = 0{,}400\cdot 9{,}81\,\text{m/s}^2 = 3{,}924\,\text{m/s}^2$
+**Vastaus:** $3{,}92\,\text{m/s}^2$ alaspäin. Vastauksessa on kolme merkitsevää numeroa, kuten prosenttiluvussa $60{,}0\,\%$.
+**Järkevyys:** Kiihtyvyys on pienempi kuin $g$, koska ilmanvastus kumoaa osan painosta. Ilmanvastus voi kasvaa painon suuruiseksi. Silloin kiihtyvyys on nolla, ja pallo putoaa rajanopeudella.
 
 ## fy4-14-L2-02
 **Annettu:** $m = 70{,}0\,\text{kg}$, kiihtyvyys $a = 6{,}00\,\text{m/s}^2$ alaspäin; $g = 9{,}81\,\text{m/s}^2$
@@ -266,7 +266,7 @@ a 0
 **Muunnokset:** $m_4 = 4{,}8\,\text{g} = 4{,}8 \cdot 10^{-3}\,\text{kg}$
 **Sijoitus:** a) $F_\text{v} = 4{,}8 \cdot 10^{-3}\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 0{,}047088\,\text{N}$. b) Ilmanvastuksien suhde on sama kuin massojen suhde: $4{,}8\,\text{g} : 1{,}2\,\text{g} = 4{,}0$. Nopeuksien suhde on $1{,}49\,\text{m/s} : 0{,}72\,\text{m/s} = 2{,}1$.
 **Vastaus:** a) $0{,}047\,\text{N}$ ylöspäin. Vastauksessa on kaksi merkitsevää numeroa kuten massassa $4{,}8\,\text{g}$. b) Ilmanvastus on $4{,}0$ kertaa suurempi, mutta nopeus vain noin $2{,}1$ kertaa suurempi. Ilmanvastus kasvaa siis nopeammin kuin nopeus. Kun nopeus kaksinkertaistuu, ilmanvastus kasvaa noin nelinkertaiseksi.
-**Järkevyys:** Kartion paino on noin $5\,\text{g}$. Painon $1\,\text{g}$ voima on noin $0{,}01\,\text{N}$, joten kartion paino on noin $0{,}05\,\text{N}$. Ilmanvastus rajanopeudella on yhtä suuri. Raskaammalla kartiolla rajanopeus on suurempi, kuten aineisto näyttää: nopeudet kasvavat $0{,}72\,\text{m/s}$:sta $1{,}49\,\text{m/s}$:iin.
+**Järkevyys:** Kartion massa on noin $5\,\text{g}$. Massan $1\,\text{g}$ paino on noin $0{,}01\,\text{N}$, joten kartion paino on noin $0{,}05\,\text{N}$. Ilmanvastus rajanopeudella on yhtä suuri. Raskaammalla kartiolla rajanopeus on suurempi, kuten aineisto näyttää: nopeudet kasvavat $0{,}72\,\text{m/s}$:sta $1{,}49\,\text{m/s}$:iin.
 
 ## fy4-14-L2-07
 **Kysytty:** mikä väite hyppääjään vaikuttavasta kokonaisvoimasta on oikea taulukon aineiston perusteella.
@@ -309,7 +309,7 @@ a 0
 **Muunnokset:** $m = 0{,}0140\,\text{g} = 1{,}40 \cdot 10^{-5}\,\text{kg}$ ja $h = 1{,}50\,\text{km} = 1500\,\text{m}$
 **Sijoitus:** a) $F_\text{v} = 1{,}40 \cdot 10^{-5}\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 1{,}373 \cdot 10^{-4}\,\text{N}$. b) $v = \sqrt{2 \cdot 9{,}81\,\text{m/s}^2 \cdot 1500\,\text{m}} = \sqrt{29430\,\text{m}^2/\text{s}^2} = 171{,}55\,\text{m/s}$
 **Vastaus:** a) $1{,}37 \cdot 10^{-4}\,\text{N}$ ylöspäin. b) $172\,\text{m/s}$. Vastauksessa on kolme merkitsevää numeroa kuten korkeudessa $1{,}50\,\text{km}$. c) Ilman ilmanvastusta nopeus olisi noin $620\,\text{km/h}$. Se on yli $20$-kertainen todelliseen $8{,}0\,\text{m/s}$ verrattuna, ja pisara olisi vaarallinen. Kun pisara putoaa, ilmanvastus kasvaa nopeuden kasvaessa, kunnes se on painon suuruinen. Silloin kokonaisvoima on nolla ja nopeus pysyy vakiona. Pisaran paino on vain noin $1{,}4 \cdot 10^{-4}\,\text{N}$. Pieni ilmanvastus riittää kumoamaan sen jo pienellä nopeudella.
-**Järkevyys:** Kiihtyvyydellä $g$ pisara saavuttaisi nopeuden $8{,}0\,\text{m/s}$ ajassa $$\begin{aligned} &8{,}0\,\text{m/s} : 9{,}81\,\text{m/s}^2 \\ &= 0{,}82\,\text{s} \end{aligned}$$. Se tapahtuisi muutamassa metrissä, vaikka matkaa on $1500\,\text{m}$. Todellisuudessa ilmanvastus rajoittaa nopeuden heti alussa. Pisara kulkee lähes koko matkan vakionopeudella ja putoaa vain noin $190\,\text{s}$. Tulos $171{,}55\,\text{m/s}$ on suuruusluokaltaan oikea, sillä $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
+**Järkevyys:** Kiihtyvyydellä $g$ pisara saavuttaisi nopeuden $8{,}0\,\text{m/s}$ ajassa $$\begin{aligned} &8{,}0\,\text{m/s} : 9{,}81\,\text{m/s}^2 \\ &= 0{,}82\,\text{s} \end{aligned}$$. Se tapahtuisi muutamassa metrissä, vaikka matkaa on $1500\,\text{m}$. Todellisuudessa ilmanvastus rajoittaa nopeuden heti alussa. Pisara kulkee lähes koko matkan vakionopeudella ja putoaminen kestää noin $190\,\text{s}$. Tulos $171{,}55\,\text{m/s}$ on suuruusluokaltaan oikea, sillä $\sqrt{2 \cdot 10 \cdot 1500} \approx 170$.
 
 ## fy4-14-L1-09
 **Kysytty:** mitkä viidestä väitteestä ylös heitetystä ja korkealta pudotetusta lentopallosta ovat tosia.

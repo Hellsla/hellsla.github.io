@@ -462,7 +462,7 @@
           },
           {
             "text": "Elohopea on metalli eikä vesi, joten Arkhimedeen laki ei päde siihen eikä se aiheuta nostetta.",
-            "feedback": "Noste kohdistuu kaikkeen nesteeseen upotettuun kappaleeseen: se on syrjäytetyn nesteen paino. Elohopeassa nostetta on paljon, koska elohopea on tiheää: koko kuution upottaessa noste olisi $133\\,\\text{N}$, painoa $76{,}5\\,\\text{N}$ suurempi."
+            "feedback": "Noste kohdistuu kaikkeen nesteeseen upotettuun kappaleeseen: se on syrjäytetyn nesteen paino. Elohopeassa nostetta on paljon, koska elohopea on tiheää: koko kuution upottaessa noste olisi $133\\,\\text{N}$, suurempi kuin paino $76{,}5\\,\\text{N}$."
           },
           {
             "text": "Elohopeassa teräksen paino on pienempi, koska putoamiskiihtyvyys on siinä pienempi.",

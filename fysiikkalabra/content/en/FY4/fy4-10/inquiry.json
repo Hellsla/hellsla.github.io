@@ -425,7 +425,7 @@
       "type": "choice",
       "title": "Find the error",
       "optional": true,
-      "prompt": "On an air track a $0.50\\,\\text{kg}$ cart moves to the right at $0.40\\,\\text{m/s}$ and a $0.30\\,\\text{kg}$ cart to the left at $0.60\\,\\text{m/s}$. The carts collide and stick together. A student calculates: $v' = \\dfrac{0.50 \\cdot 0.40 + 0.30 \\cdot 0.60}{0.80}\\,\\text{m/s} \\approx 0.48\\,\\text{m/s}$ to the right. Where is the error?",
+      "prompt": "On an air track a $0.50\\,\\text{kg}$ cart moves to the right at $0.40\\,\\text{m/s}$ and a $0.30\\,\\text{kg}$ cart to the left at $0.60\\,\\text{m/s}$. The carts collide and stick together. A student calculates: $v' = \\dfrac{0.50 \\cdot 0.40 + 0.30 \\cdot 0.60}{0.80}\\,\\text{m/s}$ $\\approx 0.48\\,\\text{m/s}$ to the right. Where is the error?",
       "choices": [
         {
           "text": "The velocity and momentum of the cart moving to the left are negative: $0.30 \\cdot (-0.60)$.",

@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: b2aa45f8769ad080
+CONTENT-HASH: e0c25316069c569c
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim 360/390 px, Tilannekuva — at 360 px the trees on both sides and the sled's shadow are very small and the rope/handle dot nearly merges with the sky; decorative only, nothing needed for understanding. Optional: slightly larger handle dot at narrow widths.
+- [Minor] assets/pics/fy4/fy4-5-hero.webp, left sled — only when enlarged about 8×: the left snow ridge has a small step in its blue line, with a faint rectangular patch below it and a slightly jagged outline where the sled meets it; invisible at 358 px and hardly visible at full size — smooth the line and patch if the picture is edited again.
+- [Minor] sim readout during an experiment (exp-exp-1-390-2) — "$|F_y| = ?\,\text{N}$" reads like a missing value or a fault, and nothing says it is withheld on purpose — write e.g. "$|F_y|$: lasket itse".
 
 ## Checked
-- Delta (simulation drawing only): fy4-5-sim-t50-390.png, fy4-5-lab-1280.png (sim in page, 1280 px).
-- Before/after sheets: docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-5-ennen-jalkeen.png (360, 390, 1280 px; pull, push, moving, components, 80 degrees) and fy4-5-koko-360.png.
-- Result: no label, arrow, readout or control moved; force diagram panel keeps labels and arrows (red force, blue velocity, dashed components) legible, the new panel edge is a thin quiet line; sled, ice, rope and handle read clearly; scenery stays behind the phenomenon and does not crowd the middle third; no overflow or clipping in the full sim at 360 px.
+- Hero: current webp at full size, downscaled to 358 px, enlarged crops of the left sled, compared with the round-1 image. Both sleds sit equally deep, only the right one has the rope, no seam visible at reading size. The new aria-label matches the picture.
+- The hero was changed after the page captures, so it was judged from the image itself (the figure is only that image).
+- Captures opened (same sim.js as preview/): sim-390, lab-1280, exp-exp-1-390-1 and -2. The readout shows 50 N with free controls and "?" in the experiment; no clipping or layout break.
+- Not captured: the readout after a checked numeric answer, and the speed above its former cap.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

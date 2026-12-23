@@ -1348,7 +1348,19 @@
       "nopeus": "Nopeus",
       "hidas": "hidas",
       "normaali": "normaali",
-      "nopea": "nopea"
+      "nopea": "nopea",
+      "kuvio_valinta": "Voimakuvio",
+      "valmis": "valmis",
+      "rakenna": "rakenna itse",
+      "tarkista": "Tarkista",
+      "p_paino": "paino $\\overline{G}$",
+      "p_tuki": "tukivoima $\\overline{N}$",
+      "p_naru": "narun tai kahvan voima $\\overline{F}$",
+      "p_kitka": "kitka $\\overline{F}_\\mu$",
+      "p_liike": "liikevoima",
+      "k_voimat": "Kaikki kappaleeseen vaikuttavat voimat ovat mukana, eikä kuviossa ole keksittyjä voimia.",
+      "k_suunnat": "Jokainen voima osoittaa fysikaalisesti oikeaan suuntaan.",
+      "k_suuruudet": "Nuolten pituudet ovat oikeassa suhteessa, kun suuruudet tiedetään, eikä voimia ole sekoitettu komponentteihin, nopeuteen tai kiihtyvyyteen."
     },
     "fy4-12": {
       "kaynnista": "Käynnistä",
@@ -1446,6 +1458,9 @@
       "lukemat": "$G = {{G}}\\,\\text{N}$, $F_\\text{v} = {{Fv}}\\,\\text{N}$, $\\Sigma F = {{sF}}\\,\\text{N}$<br>$t = {{t}}\\,\\text{s}$, $v = {{v}}\\,\\text{m/s}$, $a = {{a}}\\,\\text{m/s}^2$ (positiivinen suunta alas)<br>Hypyn lopussa <strong>$v = {{vT}}\\,\\text{m/s}$</strong>, suurin $F_\\text{v} = {{Fmax}}\\,\\text{N}$"
     },
     "fy4-17": {
+      "F_noste": "$\\overline{F}_\\text{noste}$",
+      "F_sauva": "$\\overline{F}_\\text{p}$",
+      "F_vastus": "$\\overline{F}_\\text{v}$",
       "kaynnista": "Käynnistä",
       "tauko": "Tauko",
       "jatka": "Jatka",
@@ -1569,6 +1584,7 @@
       "liukuu": "laatikko liukuu"
     },
     "fy4-7": {
+      "E_mek": "$E_\\text{mek}$",
       "kaynnista": "Käynnistä",
       "tauko": "Tauko",
       "alusta": "Alusta",

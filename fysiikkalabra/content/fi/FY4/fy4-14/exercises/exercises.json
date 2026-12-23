@@ -163,9 +163,9 @@
     {
       "id": "fy4-14-L2-01",
       "level": 2,
-      "text": "Sulkapallo, jonka massa on $5{,}10\\,\\text{g}$, putoaa rajanopeudella. Kuinka suuri on ilmanvastus?",
-      "answer": 0.050031,
-      "unit": "N",
+      "text": "Sulkapallo, jonka massa on $5{,}10\\,\\text{g}$, putoaa. Eräällä hetkellä ilmanvastus on $60{,}0\\,\\%$ pallon painosta. Kuinka suuri on pallon kiihtyvyys tällä hetkellä?",
+      "answer": 3.92,
+      "unit": "m/s²",
       "tolerance": 0.02,
       "fbd": "equations"
     },

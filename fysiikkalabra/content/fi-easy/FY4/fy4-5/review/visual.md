@@ -1,16 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a102e18532ecd6fe
+CONTENT-HASH: ef9292e834975a74
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim 390 px, Voimakuvio panel — the panel's left edge is now a soft grey shadow line; at 360 px it is barely visible, fine, but keep it from darkening in print.
+- [Minor] sim 1280 px, rakenna itse — voimien valintaruudut ja Tarkista ovat niitä avaavan Voimakuvio-valikon yläpuolella, Nopeus- ja komponenttivalintojen seassa; palaute näkyy kaukana Tarkista-painikkeen yläpuolella. — Järjestys: valikko, ruudut, Tarkista, palaute.
+- [Minor] sim, rakenna itse — kun veto vaihdetaan työnnöksi F̄:n ollessa oletussuunnassa 90°, F̄:n nimi osuu N̄:n kärjen päälle. — Palauta vaihdossa työnnön oletussuunta tai siirrä nimeä.
+- [Minor] inquiry.json howto — "vetämällä sen kärkeä": työnnössä F̄:n tartuntakohta on nuolen alkupäässä. — "Vedä nuolen päässä olevaa rengasta tai käytä nuolinäppäimiä."
+- [Minor] inquiry.json sim text — "Tilannekuva on ylhäällä tai vasemmalla. Sen vieressä tai alla on pulkan voimakuvio." jää S2-lukijalle epäselväksi. — "Leveällä näytöllä voimakuvio on tilannekuvan vieressä. Kapealla näytöllä se on tilannekuvan alla."
+- [Minor] sim readout kokeessa — "|F_y| =? N" on ahdas. — Käytä `{?}`.
 
 ## Checked
-- review/shots/fy4-5-sim-390.png, fy4-5-sim-t50-1280.png (sim with controls, readout, moving state, velocity arrow).
-- docs/audits/2026-12-18-sim-grafiikka-fy4a/fy4-5-ennen-jalkeen.png (360, 390, 1280 px; pull, push, components, steep angle) and fy4-5-koko-360.png (whole sim, before and after).
-- Delta: only drawing changed. Labels, arrow positions and text did not move. Force arrows stay red, velocity blue, labels are LaTeX with vector bars, nothing clipped, scenery is restrained and does not touch the arrows or labels. Rope, handle and sled read clearly. The force diagram's content is unchanged.
+- shots: sim-t50-390, sim-1280, intro-1280, exp-exp-1-390-1.
+- Own build-mode captures from preview/fi-easy: 390 empty, 360 push all, 360 push correct, 1280 pull checked; arrows set by keyboard.
+- lesson.md line 39 re-read after the science fix ("voi aiheuttaa", twice): correct, natural Finnish. The preview and captures predate this two-word edit; it was judged from source (no rebuild).
+- Delta: phone and wide layouts unclipped, LaTeX labels, decimal comma, ✓/✗ feedback readable.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

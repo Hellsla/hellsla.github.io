@@ -1,7 +1,7 @@
 [
   {
     "q": "A cart on a table and a hanging mass are tied by a string over a pulley. Why are the string's forces $\\overline{T}_1$ on the cart and $\\overline{T}_2$ on the hanging mass not an action–reaction pair?",
-    "a": "They act on different bodies but belong to different interactions: $\\overline{T}_1$ to the string–cart pair and $\\overline{T}_2$ to the string–mass pair. The reaction force of $\\overline{T}_1$ is the force of the cart on the string. The forces $\\overline{T}_1$ and $\\overline{T}_2$ are equal because the string is light and the pulley is light and frictionless."
+    "a": "They act on different bodies and belong to different interactions: $\\overline{T}_1$ to the string–cart pair and $\\overline{T}_2$ to the string–mass pair. The reaction force of $\\overline{T}_1$ is the force of the cart on the string. The forces $\\overline{T}_1$ and $\\overline{T}_2$ are equal because the string is light and the pulley is light and frictionless."
   },
   {
     "q": "Write the equation of motion of the hanging mass when it descends with acceleration $a$ and the tension in the string is $T$. What is the positive direction?",

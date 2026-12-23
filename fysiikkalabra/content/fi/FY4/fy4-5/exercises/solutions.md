@@ -56,7 +56,7 @@ G 637,65
 N 637,65
 a 0
 ```
-**Kaava:** Newtonin toinen laki $\Sigma F_y = ma_y$. Henkilö on levossa, joten $a_y = 0$ ja $N - mg = 0$, joten $N = mg$
+**Kaava:** Newtonin toinen laki $\Sigma F_y = ma_y$. Ihmisen nopeus on vakio, joten $a_y = 0$ ja $N - mg = 0$, joten $N = mg$
 **Muunnokset:** Massa on kilogrammoina, joten muunnoksia ei tarvita.
 **Sijoitus:** $N = 65\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 = 637{,}65\,\text{N}$
 **Vastaus:** $640\,\text{N}$ eli $6{,}4\cdot 10^{2}\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $65\,\text{kg}$.

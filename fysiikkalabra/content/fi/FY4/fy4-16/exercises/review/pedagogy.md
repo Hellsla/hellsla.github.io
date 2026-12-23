@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8329bbbc066fe2f7
+CONTENT-HASH: 5c11e97c45021bc9
 
 ## Blocking
 None.
@@ -8,5 +8,4 @@ None.
 None.
 
 ## Checked
-- Task texts begin naturally without the prefix (capital letter correct, sentence grammatical); the task still states what the table or data is and no task now names its method; levels and answers unchanged.
-- Delta limited to removing the prefix "Esimerkkiaineisto: "; no number, symbol, data or question changed.
+- L2-09 answer 0,64 m/s² with the difference reason is clear; tolerance 0,02 accepts both 0,64 and 0,643.

@@ -241,7 +241,7 @@
       "kind": [
         "error"
       ],
-      "text": "A diver whose mass with equipment is $70\\,\\text{kg}$ has jumped into the water from a tower. When he is $1.5\\,\\text{m}$ below the surface of the water, his speed is $4.0\\,\\text{m/s}$. The zero level is the water surface. The task calculates only the mechanical energy $E_\\text{k} + E_\\text{p}$ as defined.\n\nA student calculated the mechanical energy of the diver like this: “$E_\\text{mech} = \\tfrac{1}{2}\\,mv^2 + mgh = \\tfrac{1}{2} \\cdot 70\\,\\text{kg} \\cdot (4.0\\,\\text{m/s})^2 + 70\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.5\\,\\text{m} \\approx 1590\\,\\text{J}$.”\n\na) Explain the student’s error.\n\nb) Calculate the mechanical energy of the diver correctly.\n\nWrite the result of part b) in the answer box.",
+      "text": "A diver whose mass with equipment is $70\\,\\text{kg}$ has jumped into the water from a tower. When he is $1.5\\,\\text{m}$ below the surface of the water, his speed is $4.0\\,\\text{m/s}$. The zero level is the water surface. The task calculates only the mechanical energy $E_\\text{k} + E_\\text{p}$ as defined.\n\nA student calculated the mechanical energy of the diver like this: “$E_\\text{mech}$ $= \\tfrac{1}{2}\\,mv^2 + mgh$ $= \\tfrac{1}{2} \\cdot 70\\,\\text{kg} \\cdot (4.0\\,\\text{m/s})^2$ $+ 70\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot 1.5\\,\\text{m}$ $\\approx 1590\\,\\text{J}$.”\n\na) Explain the student’s error.\n\nb) Calculate the mechanical energy of the diver correctly.\n\nWrite the result of part b) in the answer box.",
       "answer": -470.0,
       "unit": "J",
       "tolerance": 0.03
