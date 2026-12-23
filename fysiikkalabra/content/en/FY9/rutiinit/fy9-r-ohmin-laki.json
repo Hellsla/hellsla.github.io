@@ -1,0 +1,63 @@
+{
+ "v": 1,
+ "nimi": "Ohm's law",
+ "variantit": {
+  "ol-virta": {
+   "tilanne": {
+    "lohko": "On a cold winter day a car's block heater is connected to the mains voltage of ${{u}}\\,\\text{V}$. The resistance of the heating element is ${{rv}}\\,\\Omega$.",
+    "talli": "A garage heater has a heating element of ${{rv}}\\,\\Omega$ connected to the mains voltage of ${{u}}\\,\\text{V}$."
+   },
+   "kysymys": "Calculate the current through the resistor.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{u}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$. Asked: the current $I$.",
+    "**Principle.** For a resistor the voltage equals the resistance times the current (Ohm's law).",
+    "**Formula.** $U=RI$, so $I=\\dfrac{U}{R}$",
+    "**Conversions.** Not needed: $\\dfrac{\\text{V}}{\\Omega}=\\text{A}$.",
+    "**Substitution.** $I=\\dfrac{ {{u}}\\,\\text{V} }{ {{rv}}\\,\\Omega }$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $RI={{rv}}\\,\\Omega\\cdot{{a}}\\,\\text{A}\\approx{{u}}\\,\\text{V}$."
+   ],
+   "kuva_alt": "A winter yard: a warm garage with its door open and a frosty car in the cold."
+  },
+  "ol-jannite": {
+   "tilanne": {
+    "led": "The series resistor of an LED has a resistance of ${{rv}}\\,\\Omega$, and a current of ${{i}}\\,\\text{mA}$ flows through it.",
+    "anturi": "A resistor in a sensor circuit has a resistance of ${{rv}}\\,\\Omega$, and the current is ${{i}}\\,\\text{mA}$."
+   },
+   "kysymys": "Calculate the voltage across the resistor.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $R={{rv}}\\,\\Omega$, $I={{i}}\\,\\text{mA}$. Asked: the voltage $U$.",
+    "**Principle.** For a resistor the voltage equals the resistance times the current (Ohm's law).",
+    "**Formula.** $U=RI$",
+    "**Conversions.** $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+    "**Substitution.** $U={{rv}}\\,\\Omega\\cdot{{i}}\\cdot10^{-3}\\,\\text{A}$",
+    "**Answer.** $U={{a}}\\,\\text{V}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{U}{R}=\\dfrac{ {{a}}\\,\\text{V} }{ {{rv}}\\,\\Omega }\\approx{{i}}\\,\\text{mA}$."
+   ]
+  },
+  "ol-milliampeeri": {
+   "tilanne": {
+    "paristo": "A resistor connected to a battery has a voltage of ${{u}}\\,\\text{V}$ and a resistance of ${{rv}}\\,\\Omega$.",
+    "mittaus": "In a measurement the voltage across a resistor is ${{u}}\\,\\text{V}$ and its resistance is ${{rv}}\\,\\Omega$."
+   },
+   "kysymys": "Calculate the current in milliamperes.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{u}}\\,\\text{V}$, $R={{rv}}\\,\\Omega$. Asked: the current $I$ in milliamperes.",
+    "**Principle.** For a resistor the voltage equals the resistance times the current (Ohm's law).",
+    "**Formula.** $U=RI$, so $I=\\dfrac{U}{R}$",
+    "**Conversions.** The result is in amperes; $1\\,\\text{A}=1000\\,\\text{mA}$.",
+    "**Substitution.** $I=\\dfrac{ {{u}}\\,\\text{V} }{ {{rv}}\\,\\Omega }$",
+    "**Answer.** $I={{a}}\\,\\text{mA}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $RI={{rv}}\\,\\Omega\\cdot{{a}}\\,\\text{mA}\\approx{{u}}\\,\\text{V}$."
+   ]
+  }
+ },
+ "virheet": {
+  "ol-tulo": "The current is the voltage divided by the resistance, not multiplied.",
+  "ol-tulo-m": "The current is the voltage divided by the resistance, not multiplied.",
+  "ol-kaant": "The division is the wrong way round. The voltage is divided by the resistance.",
+  "ol-milli": "Convert the current to amperes: $1\\,\\text{mA}=10^{-3}\\,\\text{A}$.",
+  "ol-jako": "The voltage is the product of resistance and current, not a quotient.",
+  "ol-ampeeri": "That is in amperes. Milliamperes were asked: $1\\,\\text{A}=1000\\,\\text{mA}$."
+ }
+}

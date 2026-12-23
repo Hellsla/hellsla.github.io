@@ -1,0 +1,46 @@
+{
+ "v": 1,
+ "nimi": "Työ kuvaajasta",
+ "variantit": {
+  "tyo": {
+   "tilanne": {
+    "kelkka": "Kelkkaa vedetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää vetävän voiman. Kelkka kulkee alusta matkan $s={{x}}\\,\\text{m}$.",
+    "laatikko": "Laatikkoa työnnetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää työntävän voiman. Laatikko liikkuu alusta matkan $s={{x}}\\,\\text{m}$.",
+    "reki": "Rekeä vedetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää vetävän voiman. Reki liikkuu alusta matkan $s={{x}}\\,\\text{m}$."
+   },
+   "kysymys": "Kuinka suuren työn voima tekee? Anna vastaus jouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kuvasta: $F_1=25\\,\\text{N}$, kun matka on $0$–$6\\,\\text{m}$. Sen jälkeen $F_2=10\\,\\text{N}$. Matka on $s={{x}}\\,\\text{m}$. Kysytään työ $W$.",
+    "**Periaate.** Työ on $(s,F)$-kuvaajan alle jäävä pinta-ala. Voima muuttuu, joten laske kaksi suorakulmiota.",
+    "**Kaava.** $W=F_1 s_1+F_2(s-s_1)$. Tässä $s_1=6\\,\\text{m}$.",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $W=25\\,\\text{N}\\cdot 6\\,\\text{m}+10\\,\\text{N}\\cdot({{x}}\\,\\text{m}-6\\,\\text{m})$",
+    "**Vastaus.** $W\\approx {{a}}\\,\\text{J}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Työ on yli $150\\,\\text{J}$, mutta vähemmän kuin $25\\,\\text{N}$:n voima tekisi koko matkalla."
+   ],
+   "kuva_alt": "Kuvaaja: voima F ja matka s. Voima on 25 newtonia, kun matka on 0–6 metriä. Voima on 10 newtonia, kun matka on 6–10 metriä."
+  },
+  "matka": {
+   "tilanne": {
+    "kelkka": "Kelkkaa vedetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää vetävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$.",
+    "laatikko": "Laatikkoa työnnetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää työntävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$.",
+    "reki": "Rekeä vedetään eteenpäin. Voima on liikkeen suuntainen. Kuva näyttää vetävän voiman. Voima on tehnyt alusta lähtien työn $W={{W}}\\,\\text{J}$."
+   },
+   "kysymys": "Kuinka pitkä matka on kuljettu? Anna vastaus metreinä.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kuvasta: $F_1=25\\,\\text{N}$, kun matka on $0$–$6\\,\\text{m}$. Sen jälkeen $F_2=10\\,\\text{N}$. Työ on $W={{W}}\\,\\text{J}$. Kysytään matka $s$.",
+    "**Periaate.** Työ on kuvaajan alle jäävä pinta-ala. Ensimmäinen osa on $150\\,\\text{J}$. Loput työstä tekee voima $F_2$.",
+    "**Kaava.** $W=F_1 s_1+F_2(s-s_1)$. Ratkaise matka: $s=s_1+\\dfrac{W-F_1 s_1}{F_2}$.",
+    "**Muunnokset.** Muunnoksia ei tarvita: $\\text{J}/\\text{N}=\\text{m}$.",
+    "**Sijoitus.** $s=6\\,\\text{m}+\\dfrac{{{W}}\\,\\text{J}-25\\,\\text{N}\\cdot 6\\,\\text{m}}{10\\,\\text{N}}$",
+    "**Vastaus.** $s\\approx {{a}}\\,\\text{m}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Matka on yli $6\\,\\text{m}$, koska työ on yli $150\\,\\text{J}$. Matka on enintään $10\\,\\text{m}$."
+   ],
+   "kuva_alt": "Kuvaaja: voima F ja matka s. Voima on 25 newtonia, kun matka on 0–6 metriä. Voima on 10 newtonia, kun matka on 6–10 metriä."
+  }
+ },
+ "virheet": {
+  "alku": "Käytit alun voimaa koko matkalle. Voima muuttuu kohdassa $6\\,\\text{m}$. Laske kumpikin osa erikseen.",
+  "loppu": "Käytit lopun voimaa koko matkalle. Alussa voima on suurempi. Laske kumpikin osa erikseen."
+ }
+}

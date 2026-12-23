@@ -1,0 +1,66 @@
+{
+ "v": 1,
+ "nimi": "Paine",
+ "variantit": {
+  "paine-kpa": {
+   "tilanne": {
+    "jalka": "Retkeilijä seisoo yhdellä jalalla. Hän painaa maata voimalla $ {{F}}\\,\\text{N}$, ja kengän pohjan pinta-ala on $ {{A}}\\,\\text{cm}^{2}$.",
+    "manta": "Pumpun mäntää painetaan voimalla $ {{F}}\\,\\text{N}$. Männän pinta-ala on $ {{A}}\\,\\text{cm}^{2}$.",
+    "rengas": "Polkupyörän rengas painaa tietä voimalla $ {{F}}\\,\\text{N}$. Renkaan ja tien kosketuspinnan pinta-ala on $ {{A}}\\,\\text{cm}^{2}$."
+   },
+   "kysymys": "Laske paine yksikössä $\\text{kPa}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $A={{A}}\\,\\text{cm}^{2}$. Kysytty: paine $p$ yksikössä $\\text{kPa}$.",
+    "**Periaate.** Paine on pintaa vasten kohtisuoraan vaikuttavan voiman suuruus jaettuna pinta-alalla.",
+    "**Kaava.** $p=\\dfrac{F}{A}$",
+    "**Muunnokset.** Pinta-ala on neliösenttimetreinä: $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, joten $A={{A}}\\cdot0{,}0001\\,\\text{m}^{2}$. Paine tulee pascaleina, ja $1\\,\\text{kPa}=1000\\,\\text{Pa}$.",
+    "**Laskeminen.** $p=\\dfrac{ {{F}}\\,\\text{N} }{ {{A}}\\cdot0{,}0001\\,\\text{m}^{2} }$ pascaleina; kilopascaleina tulos on tämän tuhannesosa.",
+    "**Vastaus.** $p={{a}}\\,\\text{kPa}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $pA={{a}}\\cdot1000\\,\\text{Pa}\\cdot{{A}}\\cdot0{,}0001\\,\\text{m}^{2}\\approx{{F}}\\,\\text{N}$. Vertailuksi ilmanpaine on noin $101\\,\\text{kPa}$."
+   ]
+  },
+  "paine-pa": {
+   "tilanne": {
+    "kirja": "Kirja lepää pöydällä. Pöytä kantaa kirjaa voimalla $ {{F}}\\,\\text{N}$, ja kirjan alapinnan pinta-ala on $ {{A}}\\,\\text{m}^{2}$.",
+    "patja": "Henkilö makaa ilmapatjalla, joka on lattialla. Lattia tukee patjaa voimalla $ {{F}}\\,\\text{N}$, ja patjan pohjan pinta-ala on $ {{A}}\\,\\text{m}^{2}$.",
+    "laatikko": "Laatikko on lattialla. Laatikko painaa lattiaa voimalla $ {{F}}\\,\\text{N}$, ja sen pohjan pinta-ala on $ {{A}}\\,\\text{m}^{2}$."
+   },
+   "kysymys": "Laske paine yksikössä $\\text{Pa}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $A={{A}}\\,\\text{m}^{2}$. Kysytty: paine $p$ yksikössä $\\text{Pa}$.",
+    "**Periaate.** Paine on pintaa vasten kohtisuoraan vaikuttavan voiman suuruus jaettuna pinta-alalla.",
+    "**Kaava.** $p=\\dfrac{F}{A}$",
+    "**Muunnokset.** Ei tarvita: voima on newtoneina ja pinta-ala neliömetreinä, joten paine tulee suoraan pascaleina: $1\\,\\text{Pa}=1\\,\\text{N/m}^{2}$.",
+    "**Laskeminen.** $p=\\dfrac{ {{F}}\\,\\text{N} }{ {{A}}\\,\\text{m}^{2} }$",
+    "**Vastaus.** $p={{a}}\\,\\text{Pa}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $pA={{a}}\\,\\text{Pa}\\cdot{{A}}\\,\\text{m}^{2}\\approx{{F}}\\,\\text{N}$. Vertailuksi ilmanpaine on noin $101\\,000\\,\\text{Pa}$, ja tässä paine on paljon pienempi."
+   ]
+  },
+  "paine-voima": {
+   "tilanne": {
+    "rengas": "Autonrenkaan sisällä paine on $ {{p}}\\,\\text{kPa}$. Paine vaikuttaa renkaan sisäpinnan osaan, jonka pinta-ala on $ {{A}}\\,\\text{cm}^{2}$.",
+    "manta": "Kaasun paine on $ {{p}}\\,\\text{kPa}$ ja se vaikuttaa pumpun mäntään. Männän pinta-ala on $ {{A}}\\,\\text{cm}^{2}$.",
+    "imukuppi": "Imukupin ja seinän välissä on alipaine, joten ulkoilma painaa kuppia paine-eron $ {{p}}\\,\\text{kPa}$ verran. Kupin pinta-ala on $ {{A}}\\,\\text{cm}^{2}$."
+   },
+   "kysymys": "Laske pinta-alaan kohdistuvan voiman suuruus yksikössä $\\text{N}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $p={{p}}\\,\\text{kPa}$, $A={{A}}\\,\\text{cm}^{2}$. Kysytty: voiman suuruus $F$ yksikössä $\\text{N}$.",
+    "**Periaate.** Paine on pintaa vasten kohtisuoraan vaikuttavan voiman suuruus jaettuna pinta-alalla, joten voima saadaan, kun paine kerrotaan pinta-alalla.",
+    "**Kaava.** $p=\\dfrac{F}{A}$, josta $F=pA$.",
+    "**Muunnokset.** Paine on kilopascaleina ja pinta-ala neliösenttimetreinä: $1\\,\\text{kPa}=1000\\,\\text{Pa}$ ja $1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$, joten $p={{p}}\\cdot1000\\,\\text{Pa}$ ja $A={{A}}\\cdot0{,}0001\\,\\text{m}^{2}$.",
+    "**Laskeminen.** $F={{p}}\\cdot1000\\,\\text{Pa}\\cdot{{A}}\\cdot0{,}0001\\,\\text{m}^{2}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $F/A={{a}}\\,\\text{N}/({{A}}\\cdot0{,}0001\\,\\text{m}^{2})\\approx{{p}}\\cdot1000\\,\\text{Pa}$. Voima on joidenkin kymmenien tai satojen newtonien suuruinen, kun pinta-ala on kymmeniä neliösenttimetrejä."
+   ]
+  }
+ },
+ "virheet": {
+  "paine-kpa-ei-muunnoksia": "Tulos on yksikössä $\\text{N/cm}^{2}$, ei kilopascaleina. Muunna pinta-ala neliömetreiksi ($1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$) ja paine kilopascaleiksi ($1\\,\\text{kPa}=1000\\,\\text{Pa}$).",
+  "paine-kpa-tulo": "Voiman ja pinta-alan tulo ei ole paine. Paine on voima jaettuna pinta-alalla: $p=F/A$.",
+  "paine-kpa-neliokerroin": "Neliösenttimetri ei ole $0{,}01\\,\\text{m}^{2}$. Pinta-alan muunnoskerroin on neliö: $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}=0{,}0001\\,\\text{m}^{2}$.",
+  "paine-pa-kaanteinen": "Tulos on paineen käänteisluku. Paine on voima jaettuna pinta-alalla, ei pinta-ala jaettuna voimalla: $p=F/A$.",
+  "paine-voima-ei-muunnoksia": "Tulos on yksikössä $\\text{kPa}\\cdot\\text{cm}^{2}$, ei newtoneina. Muunna paine pascaleiksi ($1\\,\\text{kPa}=1000\\,\\text{Pa}$) ja pinta-ala neliömetreiksi ($1\\,\\text{cm}^{2}=0{,}0001\\,\\text{m}^{2}$).",
+  "paine-voima-neliokerroin": "Neliösenttimetri ei ole $0{,}01\\,\\text{m}^{2}$. Pinta-alan muunnoskerroin on neliö: $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}=0{,}0001\\,\\text{m}^{2}$.",
+  "paine-voima-jako": "Voima saadaan kertomalla paine pinta-alalla, ei jakamalla: $F=pA$."
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "v": 1,
+ "nimi": "Sisäinen resistanssi",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": {
+    "aa": "AA-pariston napajännite on ${{u1}}\\,\\text{V}$, kun virta on ${{i1}}\\,\\text{A}$, ja ${{u2}}\\,\\text{V}$, kun virta on ${{i2}}\\,\\text{A}$.",
+    "yhdeksan": "Yhdeksän voltin pariston napajännite on ${{u1}}\\,\\text{V}$, kun virta on ${{i1}}\\,\\text{A}$, ja ${{u2}}\\,\\text{V}$, kun virta on ${{i2}}\\,\\text{A}$."
+   },
+   "kysymys": "Mikä on sisäinen resistanssi?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U_1={{u1}}\\,\\text{V}$, $I_1={{i1}}\\,\\text{A}$, $U_2={{u2}}\\,\\text{V}$ ja $I_2={{i2}}\\,\\text{A}$. Kysytty: $R_\\text{s}$.",
+    "**Periaate.** Napajännite pienenee virran kasvaessa, koska sisäisessä resistanssissa on jännitehäviö.",
+    "**Kaava.** $R_\\text{s}=-\\dfrac{\\Delta U}{\\Delta I}=\\dfrac{U_1-U_2}{I_2-I_1}$",
+    "**Muunnos.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $R_\\text{s}=\\dfrac{ {{u1}}\\,\\text{V}-{{u2}}\\,\\text{V} }{ {{i2}}\\,\\text{A}-{{i1}}\\,\\text{A} }$",
+    "**Vastaus.** $R_\\text{s}={{a}}\\,\\Omega$. Jännite-erossa on kaksi merkitsevää numeroa, joten vastauksessa on kaksi.",
+    "**Järkevyys.** Sisäinen resistanssi on paristoissa tyypillisesti murto-osia ohmista tai muutama ohmi, ja lähdejännite on hieman napajännitettä suurempi."
+   ]
+  },
+  "lahdejannite": {
+   "tilanne": {
+    "aa": "AA-pariston napajännite on ${{u1}}\\,\\text{V}$, kun virta on ${{i1}}\\,\\text{A}$, ja ${{u2}}\\,\\text{V}$, kun virta on ${{i2}}\\,\\text{A}$.",
+    "yhdeksan": "Yhdeksän voltin pariston napajännite on ${{u1}}\\,\\text{V}$, kun virta on ${{i1}}\\,\\text{A}$, ja ${{u2}}\\,\\text{V}$, kun virta on ${{i2}}\\,\\text{A}$."
+   },
+   "kysymys": "Mikä on lähdejännite?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $U_1={{u1}}\\,\\text{V}$, $I_1={{i1}}\\,\\text{A}$, $U_2={{u2}}\\,\\text{V}$ ja $I_2={{i2}}\\,\\text{A}$. Kysytty: $E$.",
+    "**Periaate.** Napajännite pienenee virran kasvaessa, koska sisäisessä resistanssissa on jännitehäviö.",
+    "**Kaava.** $E=U_1+R_\\text{s}I_1=U_1+\\dfrac{U_1-U_2}{I_2-I_1}\\,I_1$",
+    "**Muunnos.** Muunnoksia ei tarvita.",
+    "**Sijoitus.** $E={{u1}}\\,\\text{V}+\\dfrac{({{u1}}-{{u2}})\\,\\text{V}}{({{i2}}-{{i1}})\\,\\text{A}}\\cdot {{i1}}\\,\\text{A}$",
+    "**Vastaus.** $E={{a}}\\,\\text{V}$.",
+    "**Järkevyys.** Sisäinen resistanssi on paristoissa tyypillisesti murto-osia ohmista tai muutama ohmi, ja lähdejännite on hieman napajännitettä suurempi."
+   ]
+  }
+ },
+ "virheet": {
+  "resistanssi-osamaara": "Yksittäisen mittauksen $U:I$ on kuorman resistanssi. Käytä jännitteen ja virran muutoksia.",
+  "resistanssi-kaanteis": "Osamäärä on väärin päin: jännitteen muutos jaetaan virran muutoksella.",
+  "lahdejannite-etumerkki": "Lähdejännite on suurempi kuin napajännite: $E=U+R_\\text{s}I$."
+ }
+}

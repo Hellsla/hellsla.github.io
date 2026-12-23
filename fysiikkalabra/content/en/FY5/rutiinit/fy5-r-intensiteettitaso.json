@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Sound intensity level",
+ "variantit": {
+  "taso": {
+   "tilanne": {
+    "*": "The sound intensity at a measuring point is ${{I}}\\,\\text{mW/m}^2\\text{}$."
+   },
+   "kysymys": "What is the sound intensity level?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I={{I}}\\,\\text{mW/m}^2$, $I_0=1.00\\cdot10^{-12}\\,\\text{W/m}^2$. Asked: the intensity level $L$",
+    "**Principle.** The intensity level compares the intensity with that at the threshold of hearing, $I_0$, on a logarithmic scale.",
+    "**Formula.** $L=10\\lg\\dfrac{I}{I_0}\\,\\text{dB}$",
+    "**Conversions.** Milliwatts to watts: $1\\,\\text{mW}=10^{-3}\\,\\text{W}$",
+    "**Substitution.** $L=10\\lg\\dfrac{ {{I}}\\cdot10^{-3}\\,\\text{W/m}^2 }{ 1.00\\cdot10^{-12}\\,\\text{W/m}^2 }\\,\\text{dB}$",
+    "**Answer.** $L={{a}}\\,\\text{dB}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** A conversation is about $60\\,\\text{dB}$ and the threshold of pain about $130\\,\\text{dB}$"
+   ]
+  },
+  "intensiteetti": {
+   "tilanne": {
+    "*": "The sound intensity level at a measuring point is ${{L}}\\,\\text{dB}$."
+   },
+   "kysymys": "What is the sound intensity?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $L={{L}}\\,\\text{dB}$, $I_0=1.00\\cdot10^{-12}\\,\\text{W/m}^2$. Asked: the intensity $I$",
+    "**Principle.** The intensity level compares the intensity with that at the threshold of hearing, $I_0$, on a logarithmic scale.",
+    "**Formula.** $L=10\\lg\\dfrac{I}{I_0}\\,\\text{dB}$, $\\lg\\dfrac{I}{I_0}=\\dfrac{L}{10\\,\\text{dB}}$, $I=I_0\\cdot10^{L/(10\\,\\text{dB})}$",
+    "**Conversions.** At the end watts to milliwatts: $1\\,\\text{W}=1000\\,\\text{mW}$",
+    "**Substitution.** $I=1.00\\cdot10^{-12}\\,\\text{W/m}^2\\cdot10^{ {{L}}\\,\\text{dB}/(10\\,\\text{dB})}$",
+    "**Answer.** $I={{a}}\\,\\text{mW/m}^2$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** A conversation is about $60\\,\\text{dB}$ and the threshold of pain about $130\\,\\text{dB}$"
+   ]
+  }
+ },
+ "virheet": {
+  "ei-kymmenta": "In decibels the logarithm is multiplied by ten.",
+  "ln": "The formula uses the base-ten logarithm $\\lg$, not the natural logarithm.",
+  "milli": "Convert milliwatts to watts before dividing by $I_0$.",
+  "ilman-milli": "The formula gives the intensity in $\\text{W/m}^2$. Convert to milliwatts: $1\\,\\text{W}=1000\\,\\text{mW}$."
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "v": 1,
+ "nimi": "Radiation dose",
+ "variantit": {
+  "d": {
+   "tilanne": {
+    "keuhkot": "The lungs, with a mass of ${{m}}\\,\\text{kg}$, absorb the energy ${{E}}\\,\\text{mJ}$ from radiation.",
+    "maksa": "The liver, with a mass of ${{m}}\\,\\text{kg}$, absorbs the energy ${{E}}\\,\\text{mJ}$ from radiation.",
+    "aivot": "The brain, with a mass of ${{m}}\\,\\text{kg}$, absorbs the energy ${{E}}\\,\\text{mJ}$ from radiation."
+   },
+   "kysymys": "What is the absorbed dose in $\\text{mGy}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$. Asked: the absorbed dose $D$.",
+    "**Principle.** The absorbed dose is the energy absorbed by the tissue divided by its mass.",
+    "**Formula.** $D=\\dfrac{E}{m}$",
+    "**Conversions.** The energy is in millijoules and the mass in kilograms, so the quotient comes out directly in milli-units: $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$.",
+    "**Substitution.** $D=\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
+    "**Answer.** $D={{a}}\\,\\text{mGy}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $Dm$ gives back the energy: ${{a}}\\,\\text{mGy}\\cdot{{m}}\\,\\text{kg}\\approx{{E}}\\,\\text{mJ}$."
+   ]
+  },
+  "ht": {
+   "tilanne": {
+    "keuhkot": "From inhaled radon, the lungs, with a mass of ${{m}}\\,\\text{kg}$, absorb the energy ${{E}}\\,\\text{mJ}$ of alpha radiation. The radiation weighting factor of alpha radiation is $w_\\text{R}={{wr}}$.",
+    "luuydin": "An alpha emitter inside the body gives the red bone marrow, with a mass of ${{m}}\\,\\text{kg}$, the energy ${{E}}\\,\\text{mJ}$. The radiation weighting factor of alpha radiation is $w_\\text{R}={{wr}}$.",
+    "mahalaukku": "A swallowed alpha emitter gives the stomach wall, with a mass of ${{m}}\\,\\text{kg}$, the energy ${{E}}\\,\\text{mJ}$. The radiation weighting factor of alpha radiation is $w_\\text{R}={{wr}}$."
+   },
+   "kysymys": "What is the equivalent dose of the tissue in $\\text{mSv}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$, $w_\\text{R}={{wr}}$. Asked: the equivalent dose $H_\\text{T}$.",
+    "**Principle.** First the absorbed dose is found. The equivalent dose also takes the radiation type into account with the weighting factor $w_\\text{R}$.",
+    "**Formula.** $H_\\text{T}=w_\\text{R}D=w_\\text{R}\\dfrac{E}{m}$",
+    "**Conversions.** Because $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ and $w_\\text{R}$ is a pure number, the result comes out in $\\text{mSv}$.",
+    "**Substitution.** $H_\\text{T}={{wr}}\\cdot\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
+    "**Answer.** $H_\\text{T}={{a}}\\,\\text{mSv}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Alpha radiation leaves a dense ionisation track, so the number of its equivalent dose is $w_\\text{R}={{wr}}$ times that of the absorbed dose."
+   ]
+  },
+  "he": {
+   "tilanne": {
+    "keuhkot": "From inhaled radon, the lungs, with a mass of ${{m}}\\,\\text{kg}$, absorb the energy ${{E}}\\,\\text{mJ}$ of alpha radiation. The radiation weighting factor of alpha radiation is $w_\\text{R}={{wr}}$. The tissue weighting factor is $w_\\text{T}={{wt}}$. No other tissue is irradiated.",
+    "luuydin": "An alpha emitter inside the body gives the red bone marrow, with a mass of ${{m}}\\,\\text{kg}$, the energy ${{E}}\\,\\text{mJ}$. The radiation weighting factor of alpha radiation is $w_\\text{R}={{wr}}$. The tissue weighting factor is $w_\\text{T}={{wt}}$. No other tissue is irradiated.",
+    "mahalaukku": "A swallowed alpha emitter gives the stomach wall, with a mass of ${{m}}\\,\\text{kg}$, the energy ${{E}}\\,\\text{mJ}$. The radiation weighting factor of alpha radiation is $w_\\text{R}={{wr}}$. The tissue weighting factor is $w_\\text{T}={{wt}}$. No other tissue is irradiated."
+   },
+   "kysymys": "What is the effective dose in $\\text{mSv}$?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$, $w_\\text{R}={{wr}}$, $w_\\text{T}={{wt}}$. Asked: the effective dose $H_\\text{E}$.",
+    "**Principle.** The effective dose weights the equivalent dose by the sensitivity of the tissue. Only one tissue is irradiated, so the sum has one term.",
+    "**Formula.** $H_\\text{E}=w_\\text{T}H_\\text{T}=w_\\text{T}w_\\text{R}\\dfrac{E}{m}$",
+    "**Conversions.** Because $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ and the factors are pure numbers, the result comes out in $\\text{mSv}$.",
+    "**Substitution.** $H_\\text{E}={{wt}}\\cdot{{wr}}\\cdot\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
+    "**Answer.** $H_\\text{E}={{a}}\\,\\text{mSv}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The effective dose is smaller than the equivalent dose of the tissue, because $w_\\text{T}={{wt}}<1$."
+   ]
+  },
+  "kuva": {
+   "tilanne": {
+    "seina5": "A worker services a device behind a concrete wall. The wall is $5.0\\,\\text{cm}$ thick. The graph shows the dose rate as a function of concrete thickness. The worker stays behind the wall for ${{t}}\\,\\text{h}$.",
+    "seina10": "A concrete wall stands between a radiation source and the control room. The wall is $10\\,\\text{cm}$ thick. The graph shows the dose rate as a function of concrete thickness. The worker stays behind the wall for ${{t}}\\,\\text{h}$.",
+    "seina15": "A storage worker works behind the concrete wall of a radiation source store. The wall is $15\\,\\text{cm}$ thick. The graph shows the dose rate as a function of concrete thickness. The worker stays behind the wall for ${{t}}\\,\\text{h}$."
+   },
+   "kysymys": "What dose does the worker receive, in $\\mu\\text{Sv}$?",
+   "kuva_alt": "Graph of the dose rate as a function of concrete thickness. The horizontal axis shows the thickness in centimetres, the vertical axis the dose rate in microsieverts per hour. The curve falls and flattens. The curve passes through the grid points (0, 80), (5, 40), (10, 20), (15, 10) and (20, 5).",
+   "ratkaisu": [
+    "**Given and asked.** Given: $t={{t}}\\,\\text{h}$ and the thickness of the wall. Asked: the dose $H$.",
+    "**Principle.** The dose rate stays constant, so the dose is the dose rate times the time. The dose rate behind the wall is read from the graph at the thickness of the wall: $\\dot{H}={{r}}\\,\\mu\\text{Sv/h}$.",
+    "**Formula.** $H=\\dot{H}t$",
+    "**Conversions.** Not needed: the dose rate is in $\\mu\\text{Sv/h}$ and the time in hours.",
+    "**Substitution.** $H={{r}}\\,\\mu\\text{Sv/h}\\cdot{{t}}\\,\\text{h}$",
+    "**Answer.** $H={{a}}\\,\\mu\\text{Sv}$. The answer is given with three significant figures like the time; the value read from the graph lies exactly on a grid line.",
+    "**Reasonableness.** Without the wall the dose rate would be $80\\,\\mu\\text{Sv/h}$, so the dose behind the wall is smaller."
+   ]
+  }
+ },
+ "virheet": {
+  "d-kerrottu": "The energy has been multiplied by the mass. The absorbed dose is energy divided by mass: $D=\\dfrac{E}{m}$.",
+  "d-kaannetty": "The division is the wrong way round. The dose is energy per mass: $D=\\dfrac{E}{m}$.",
+  "ht-ilman-wr": "The radiation weighting factor is missing, so the result is the absorbed dose. The equivalent dose is $H_\\text{T}=w_\\text{R}D$.",
+  "ht-jaettu-wr": "The result has been divided by the weighting factor. More harmful radiation makes the dose larger: $H_\\text{T}=w_\\text{R}D$.",
+  "ht-ilman-massaa": "The energy has not been divided by the mass. First find $D=\\dfrac{E}{m}$, then $H_\\text{T}=w_\\text{R}D$.",
+  "he-ilman-wr": "The radiation weighting factor $w_\\text{R}$ is missing. First $H_\\text{T}=w_\\text{R}D$, then $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
+  "he-ilman-wt": "The tissue weighting factor $w_\\text{T}$ is missing, so the result is the equivalent dose. The effective dose is $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
+  "he-jaettu-wt": "The result has been divided by the tissue weighting factor. It is less than one and makes the dose smaller: $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
+  "he-ilman-massaa": "The energy has not been divided by the mass. A dose is always energy per mass: $D=\\dfrac{E}{m}$.",
+  "kuva-ilman-suojaa": "The dose rate has been read where there is no concrete. Read the graph at the thickness of the wall.",
+  "kuva-jaettu": "The dose rate has been divided by the time. The dose grows with time: $H=\\dot{H}t$."
+ }
+}

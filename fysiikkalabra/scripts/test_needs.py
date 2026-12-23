@@ -163,5 +163,13 @@ r3 = needs._insert_after_prerequisites(CUR, "a1-3", [row("a1-1")])
 expect("migrate: an empty prerequisites list on one line works", r3 and json.loads(r3)["A1"]["lessons"][1]["prior"] == [row("a1-1")], r3)
 expect("migrate: a chapter that has the field, or none, is left alone", needs._insert_after_prerequisites(r2, "a1-2", [row("a1-1")]) is None and needs._insert_after_prerequisites(CUR, "a1-9", []) is None)
 
+# 82.3b: a Pohjatiedot line finds its chapter when the chapter's title ends in a formula
+import inquiry
+for ref, title in (("Polttoaineet ja lämpöarvo", "Polttoaineet ja lämpöarvo $E = Hm$"), ("Teho", "Teho: $P = \\Delta E/\\Delta t$"),
+                   ("Polttoaineet ja  lämpöarvo", "Polttoaineet ja lämpöarvo $E = Hm$"), ("Paine", "Paine")):
+    expect(f"title: '{ref}' names '{title}'", inquiry.same_title(ref, title), inquiry.title_keys(title))
+expect("title: a part of a title does not name it", not inquiry.same_title("Polttoaineet", "Polttoaineet ja lämpöarvo $E = Hm$"))
+expect("title: a formula alone leaves no empty name", "" not in inquiry.title_keys("$E = Hm$"))
+
 print(f"\n{len(failures)} failures" if failures else "\nall passed")
 sys.exit(1 if failures else 0)

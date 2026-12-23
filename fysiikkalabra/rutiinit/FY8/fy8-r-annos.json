@@ -1,0 +1,521 @@
+{
+ "v": 1,
+ "id": "fy8-r-annos",
+ "kurssi": "FY8",
+ "luvut": [
+  "fy8-13"
+ ],
+ "taito": "annos",
+ "siemen": 20261481,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "d",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "mJ",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keuhkot",
+     "alue": {
+      "E": [
+       "1.10",
+       "5.00"
+      ],
+      "m": [
+       "1.10",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "maksa",
+     "alue": {
+      "E": [
+       "1.10",
+       "5.00"
+      ],
+      "m": [
+       "1.20",
+       "1.80"
+      ]
+     }
+    },
+    {
+     "id": "aivot",
+     "alue": {
+      "E": [
+       "1.10",
+       "5.00"
+      ],
+      "m": [
+       "1.20",
+       "1.50"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E / m",
+    "yksikko": "mGy",
+    "sn": [
+     "E",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "d-kerrottu",
+     "kaava": "E * m"
+    },
+    {
+     "id": "d-kaannetty",
+     "kaava": "m / E"
+    }
+   ]
+  },
+  {
+   "id": "ht",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "mJ",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "wr": {
+     "yksikko": "m/m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keuhkot",
+     "alue": {
+      "E": [
+       "1.10",
+       "5.00"
+      ],
+      "m": [
+       "1.10",
+       "1.50"
+      ],
+      "wr": [
+       "20",
+       "20"
+      ]
+     }
+    },
+    {
+     "id": "luuydin",
+     "alue": {
+      "E": [
+       "1.10",
+       "5.00"
+      ],
+      "m": [
+       "1.10",
+       "1.50"
+      ],
+      "wr": [
+       "20",
+       "20"
+      ]
+     }
+    },
+    {
+     "id": "mahalaukku",
+     "alue": {
+      "E": [
+       "0.110",
+       "0.500"
+      ],
+      "m": [
+       "0.140",
+       "0.160"
+      ],
+      "wr": [
+       "20",
+       "20"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "wr * E / m",
+    "yksikko": "mSv",
+    "sn": [
+     "E",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ht-ilman-wr",
+     "kaava": "E / m"
+    },
+    {
+     "id": "ht-jaettu-wr",
+     "kaava": "E / m / wr"
+    },
+    {
+     "id": "ht-ilman-massaa",
+     "kaava": "wr * E"
+    }
+   ]
+  },
+  {
+   "id": "he",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "mJ",
+     "sn": 3
+    },
+    "m": {
+     "yksikko": "kg",
+     "sn": 3
+    },
+    "wr": {
+     "yksikko": "m/m",
+     "sn": 2
+    },
+    "wt": {
+     "yksikko": "m/m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "keuhkot",
+     "alue": {
+      "E": [
+       "1.10",
+       "5.00"
+      ],
+      "m": [
+       "1.10",
+       "1.50"
+      ],
+      "wr": [
+       "20",
+       "20"
+      ],
+      "wt": [
+       "0.12",
+       "0.12"
+      ]
+     }
+    },
+    {
+     "id": "luuydin",
+     "alue": {
+      "E": [
+       "1.10",
+       "5.00"
+      ],
+      "m": [
+       "1.10",
+       "1.50"
+      ],
+      "wr": [
+       "20",
+       "20"
+      ],
+      "wt": [
+       "0.12",
+       "0.12"
+      ]
+     }
+    },
+    {
+     "id": "mahalaukku",
+     "alue": {
+      "E": [
+       "0.110",
+       "0.500"
+      ],
+      "m": [
+       "0.140",
+       "0.160"
+      ],
+      "wr": [
+       "20",
+       "20"
+      ],
+      "wt": [
+       "0.12",
+       "0.12"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "wt * wr * E / m",
+    "yksikko": "mSv",
+    "sn": [
+     "E",
+     "m"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "he-ilman-wr",
+     "kaava": "wt * E / m"
+    },
+    {
+     "id": "he-ilman-wt",
+     "kaava": "wr * E / m"
+    },
+    {
+     "id": "he-jaettu-wt",
+     "kaava": "wr * E / m / wt"
+    },
+    {
+     "id": "he-ilman-massaa",
+     "kaava": "wt * wr * E"
+    }
+   ]
+  },
+  {
+   "id": "kuva",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "r": {
+     "yksikko": "µSv/h",
+     "sn": 2
+    },
+    "t": {
+     "yksikko": "h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "seina5",
+     "alue": {
+      "r": [
+       "40",
+       "40"
+      ],
+      "t": [
+       "1.00",
+       "8.00"
+      ]
+     }
+    },
+    {
+     "id": "seina10",
+     "alue": {
+      "r": [
+       "20",
+       "20"
+      ],
+      "t": [
+       "1.00",
+       "8.00"
+      ]
+     }
+    },
+    {
+     "id": "seina15",
+     "alue": {
+      "r": [
+       "10",
+       "10"
+      ],
+      "t": [
+       "1.00",
+       "8.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "r * t",
+    "yksikko": "µSv",
+    "sn": "t",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kuva-ilman-suojaa",
+     "kaava": "80 * t"
+    },
+    {
+     "id": "kuva-jaettu",
+     "kaava": "r / t"
+    }
+   ],
+   "kuva": "pics/fy8/rutiini-betoni.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "d",
+   "syote": {
+    "E": "2.40",
+    "m": "1.25"
+   },
+   "vastaus": "1.92"
+  },
+  {
+   "variantti": "d",
+   "syote": {
+    "E": "1.10",
+    "m": "1.80"
+   },
+   "vastaus": "0.611"
+  },
+  {
+   "variantti": "d",
+   "syote": {
+    "E": "5.00",
+    "m": "1.10"
+   },
+   "vastaus": "4.55"
+  },
+  {
+   "variantti": "d",
+   "syote": {
+    "E": "1.22",
+    "m": "1.30"
+   },
+   "vastaus": "0.938"
+  },
+  {
+   "variantti": "ht",
+   "syote": {
+    "E": "1.80",
+    "m": "1.20",
+    "wr": "20"
+   },
+   "vastaus": "30.0"
+  },
+  {
+   "variantti": "ht",
+   "syote": {
+    "E": "0.110",
+    "m": "0.150",
+    "wr": "20"
+   },
+   "vastaus": "14.7"
+  },
+  {
+   "variantti": "ht",
+   "syote": {
+    "E": "5.00",
+    "m": "1.10",
+    "wr": "20"
+   },
+   "vastaus": "90.9"
+  },
+  {
+   "variantti": "ht",
+   "syote": {
+    "E": "1.29",
+    "m": "1.30",
+    "wr": "20"
+   },
+   "vastaus": "19.8"
+  },
+  {
+   "variantti": "he",
+   "syote": {
+    "E": "1.80",
+    "m": "1.10",
+    "wr": "20",
+    "wt": "0.12"
+   },
+   "vastaus": "3.93"
+  },
+  {
+   "variantti": "he",
+   "syote": {
+    "E": "0.110",
+    "m": "0.160",
+    "wr": "20",
+    "wt": "0.12"
+   },
+   "vastaus": "1.65"
+  },
+  {
+   "variantti": "he",
+   "syote": {
+    "E": "5.00",
+    "m": "1.10",
+    "wr": "20",
+    "wt": "0.12"
+   },
+   "vastaus": "10.9"
+  },
+  {
+   "variantti": "he",
+   "syote": {
+    "E": "1.20",
+    "m": "1.30",
+    "wr": "20",
+    "wt": "0.12"
+   },
+   "vastaus": "2.22"
+  },
+  {
+   "variantti": "kuva",
+   "syote": {
+    "r": "20",
+    "t": "3.50"
+   },
+   "vastaus": "70.0"
+  },
+  {
+   "variantti": "kuva",
+   "syote": {
+    "r": "40",
+    "t": "1.10"
+   },
+   "vastaus": "44.0"
+  },
+  {
+   "variantti": "kuva",
+   "syote": {
+    "r": "40",
+    "t": "8.00"
+   },
+   "vastaus": "320"
+  },
+  {
+   "variantti": "kuva",
+   "syote": {
+    "r": "40",
+    "t": "2.51"
+   },
+   "vastaus": "100"
+  },
+  {
+   "variantti": "kuva",
+   "syote": {
+    "r": "10",
+    "t": "6.25"
+   },
+   "vastaus": "62.5"
+  }
+ ]
+}

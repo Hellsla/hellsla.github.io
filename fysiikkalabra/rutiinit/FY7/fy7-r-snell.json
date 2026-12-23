@@ -1,0 +1,199 @@
+{
+ "v": 1,
+ "id": "fy7-r-snell",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-10"
+ ],
+ "taito": "taittumislaki",
+ "siemen": 20261712,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "kulma",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "a1": {
+     "yksikko": "°",
+     "sn": 3
+    },
+    "n2": {
+     "yksikko": "1",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "vesi",
+     "alue": {
+      "a1": [
+       "46.1",
+       "74.9"
+      ],
+      "n2": [
+       "1.33",
+       "1.33"
+      ]
+     }
+    },
+    {
+     "id": "lasi",
+     "alue": {
+      "a1": [
+       "46.1",
+       "74.9"
+      ],
+      "n2": [
+       "1.50",
+       "1.50"
+      ]
+     }
+    },
+    {
+     "id": "timantti",
+     "alue": {
+      "a1": [
+       "46.1",
+       "74.9"
+      ],
+      "n2": [
+       "2.42",
+       "2.42"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "arcsin(sin(a1) / n2)",
+    "yksikko": "°",
+    "sn": [
+     "a1",
+     "n2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kulma-jako",
+     "kaava": "a1 / n2"
+    }
+   ]
+  },
+  {
+   "id": "kerroin",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "a1": {
+     "yksikko": "°",
+     "sn": 3
+    },
+    "a2": {
+     "yksikko": "°",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "koe",
+     "alue": {
+      "a1": [
+       "45.1",
+       "75.0"
+      ],
+      "a2": [
+       "10.1",
+       "45.0"
+      ]
+     }
+    }
+   ],
+   "rajoitteet": [
+    "vastaus > 1.2",
+    "vastaus < 2.5"
+   ],
+   "vastaus": {
+    "kaava": "sin(a1) / sin(a2)",
+    "yksikko": "1",
+    "sn": [
+     "a1",
+     "a2"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kerroin-jako",
+     "kaava": "a1 / a2"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "kulma",
+   "syote": {
+    "a1": "63.7",
+    "n2": "1.33"
+   },
+   "vastaus": "42.4"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "a1": "74.9",
+    "n2": "2.42"
+   },
+   "vastaus": "23.5"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "a1": "52.3",
+    "n2": "1.50"
+   },
+   "vastaus": "31.8"
+  },
+  {
+   "variantti": "kulma",
+   "syote": {
+    "a1": "46.1",
+    "n2": "1.33"
+   },
+   "vastaus": "32.8"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "a1": "45.1",
+    "a2": "32.1"
+   },
+   "vastaus": "1.33"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "a1": "45.1",
+    "a2": "17.0"
+   },
+   "vastaus": "2.42"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "a1": "75.0",
+    "a2": "45.0"
+   },
+   "vastaus": "1.37"
+  },
+  {
+   "variantti": "kerroin",
+   "syote": {
+    "a1": "60.3",
+    "a2": "25.1"
+   },
+   "vastaus": "2.05"
+  }
+ ]
+}

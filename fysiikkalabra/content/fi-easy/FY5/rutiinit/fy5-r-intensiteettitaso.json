@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Intensiteettitaso desibeleinä",
+ "variantit": {
+  "taso": {
+   "tilanne": {
+    "*": "Mittauspaikalla äänen intensiteetti (teho neliömetriä kohti) on ${{I}}\\,\\text{mW/m}^2\\text{}$."
+   },
+   "kysymys": "Mikä on äänen intensiteettitaso desibeleinä?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $I={{I}}\\,\\text{mW/m}^2$, $I_0=1{,}00\\cdot10^{-12}\\,\\text{W/m}^2$. Kysytty: intensiteettitaso $L$",
+    "**Periaate.** Intensiteettitaso vertaa ääntä heikoimpaan kuultavaan ääneen $I_0$. Asteikko on logaritminen.",
+    "**Kaava.** $L=10\\lg\\dfrac{I}{I_0}\\,\\text{dB}$",
+    "**Muunnokset.** Muunna milliwatit wateiksi: $1\\,\\text{mW}=10^{-3}\\,\\text{W}$",
+    "**Laskeminen.** $L=10\\lg\\dfrac{ {{I}}\\cdot10^{-3}\\,\\text{W/m}^2 }{ 1{,}00\\cdot10^{-12}\\,\\text{W/m}^2 }\\,\\text{dB}$",
+    "**Vastaus.** $L={{a}}\\,\\text{dB}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Puheen taso on noin $60\\,\\text{dB}$. Noin $130\\,\\text{dB}$ sattuu korviin."
+   ]
+  },
+  "intensiteetti": {
+   "tilanne": {
+    "*": "Mittauspaikalla äänen intensiteettitaso on ${{L}}\\,\\text{dB}$ (desibeliä)."
+   },
+   "kysymys": "Mikä on äänen intensiteetti?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{dB}$, $I_0=1{,}00\\cdot10^{-12}\\,\\text{W/m}^2$. Kysytty: intensiteetti $I$",
+    "**Periaate.** Intensiteettitaso vertaa ääntä heikoimpaan kuultavaan ääneen $I_0$. Asteikko on logaritminen.",
+    "**Kaava.** $L=10\\lg\\dfrac{I}{I_0}\\,\\text{dB}$, $\\lg\\dfrac{I}{I_0}=\\dfrac{L}{10\\,\\text{dB}}$, $I=I_0\\cdot10^{L/(10\\,\\text{dB})}$",
+    "**Muunnokset.** Lopuksi muunna watit milliwateiksi: $1\\,\\text{W}=1000\\,\\text{mW}$",
+    "**Laskeminen.** $I=1{,}00\\cdot10^{-12}\\,\\text{W/m}^2\\cdot10^{ {{L}}\\,\\text{dB}/(10\\,\\text{dB})}$",
+    "**Vastaus.** $I={{a}}\\,\\text{mW/m}^2$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Puheen taso on noin $60\\,\\text{dB}$. Noin $130\\,\\text{dB}$ sattuu korviin."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-kymmenta": "Kerro logaritmi vielä kymmenellä.",
+  "ln": "Käytä logaritmia $\\lg$ (kantaluku 10).",
+  "milli": "Muunna ensin milliwatit wateiksi, ennen kuin jaat luvulla $I_0$.",
+  "ilman-milli": "Kaava antaa tuloksen yksikössä $\\text{W/m}^2$. Muunna se milliwateiksi: $1\\,\\text{W}=1000\\,\\text{mW}$."
+ }
+}

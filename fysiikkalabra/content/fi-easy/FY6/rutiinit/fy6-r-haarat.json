@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "nimi": "Haarautuva virtapiiri",
+ "variantit": {
+  "paavirta": {
+   "tilanne": "Kaksi haaraa on rinnan. $R_2={{r2}}\\,\\Omega$, $R_3={{r3}}\\,\\Omega$ ja $I_2={{i2}}\\,\\text{A}$.",
+   "kysymys": "Kuinka suuri virta $I_1$ tulee haarautumiskohtaan?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $R_2={{r2}}\\,\\Omega$, $R_3={{r3}}\\,\\Omega$ ja $I_2={{i2}}\\,\\text{A}$. Kysytään: $I_1$.",
+    "**Idea.** Rinnakkaisissa haaroissa jännite on sama. Risteykseen tulee yhtä paljon virtaa kuin sieltä lähtee.",
+    "**Kaava.** $U=R_2I_2$, $I_3=\\dfrac{U}{R_3}$ ja $I_1=I_2+I_3$",
+    "**Yksiköt.** Yksiköitä ei tarvitse muuttaa.",
+    "**Sijoita.** $U={{r2}}\\,\\Omega\\cdot {{i2}}\\,\\text{A}$, ja $I_1={{i2}}\\,\\text{A}+\\dfrac{U}{ {{r3}}\\,\\Omega }$",
+    "**Vastaus.** $I_1={{a}}\\,\\text{A}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Pieni resistanssi päästää enemmän virtaa."
+   ],
+   "kuva_alt": "Kuva. Virta I1 jakautuu kahteen haaraan. Ylähaarassa on R2 ja virta I2. Alahaarassa on R3 ja virta I3."
+  },
+  "haaravirta": {
+   "tilanne": "Kaksi haaraa on rinnan. $R_2={{r2}}\\,\\Omega$, $R_3={{r3}}\\,\\Omega$ ja $I_2={{i2}}\\,\\text{A}$.",
+   "kysymys": "Kuinka suuri virta $I_3$ kulkee alahaarassa?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $R_2={{r2}}\\,\\Omega$, $R_3={{r3}}\\,\\Omega$ ja $I_2={{i2}}\\,\\text{A}$. Kysytään: $I_3$.",
+    "**Idea.** Rinnakkaisissa haaroissa jännite on sama. Risteykseen tulee yhtä paljon virtaa kuin sieltä lähtee.",
+    "**Kaava.** $U=R_2I_2$ ja $I_3=\\dfrac{U}{R_3}$",
+    "**Yksiköt.** Yksiköitä ei tarvitse muuttaa.",
+    "**Sijoita.** $U={{r2}}\\,\\Omega\\cdot {{i2}}\\,\\text{A}$, ja $I_3=\\dfrac{U}{ {{r3}}\\,\\Omega }$",
+    "**Vastaus.** $I_3={{a}}\\,\\text{A}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Pieni resistanssi päästää enemmän virtaa."
+   ],
+   "kuva_alt": "Kuva. Virta I1 jakautuu kahteen haaraan. Ylähaarassa on R2 ja virta I2. Alahaarassa on R3 ja virta I3."
+  }
+ },
+ "virheet": {
+  "paavirta-sama": "Vastukset ovat erisuuret, joten virrat ovat erisuuret.",
+  "paavirta-suhde": "Suuri resistanssi päästää vähemmän virtaa.",
+  "haaravirta-suhde": "Laske $I_3=I_2R_2:R_3$.",
+  "haaravirta-jannite": "Tämä on jännite. Jaa se vielä $R_3$:lla."
+ }
+}

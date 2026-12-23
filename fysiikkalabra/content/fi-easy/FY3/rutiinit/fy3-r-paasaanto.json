@@ -1,0 +1,59 @@
+{
+ "v": 1,
+ "nimi": "Lämpöopin ensimmäinen pääsääntö",
+ "variantit": {
+  "kuva": {
+   "tilanne": "Sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Kaasu laajenee. Kuva näyttää laajenemisen.",
+   "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytään $\\Delta U$. Annettu: $Q={{q}}\\,\\text{kJ}$. Kuvasta $p=250\\,\\text{kPa}$ ja $\\Delta V=4{,}0\\,\\text{l}-1{,}0\\,\\text{l}=3{,}0\\,\\text{l}$",
+    "**Periaate.** Ensimmäinen pääsääntö: sisäenergia muuttuu lämmön ja työn verran. Sisään tuleva energia on plussaa. Ulos menevä energia on miinusta.",
+    "**Kaava.** $\\Delta U=Q+W$. Tässä $W$ on kaasuun tehty työ.",
+    "**Muunnokset.** Kaasu tekee työn: $p\\Delta V=250\\,\\text{kPa}\\cdot 3{,}0\\,\\text{l}=750\\,\\text{J}$ Siksi kaasuun tehty työ on: $W=-0{,}750\\,\\text{kJ}$",
+    "**Sijoitus.** $\\Delta U={{q}}\\,\\text{kJ}+(-0{,}750\\,\\text{kJ})$",
+    "**Vastaus.** $\\Delta U\\approx +{{a}}\\,\\text{kJ}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Kaasu tekee työtä. Siksi sisäenergia kasvaa vähemmän kuin $Q$."
+   ],
+   "kuva_alt": "Kuvaaja: kaasun paine ja tilavuus. Paine on koko ajan 250 kilopascalia. Tilavuus kasvaa 1,0 litrasta 4,0 litraan."
+  },
+  "laajenee": {
+   "tilanne": {
+    "moottori": "Moottorin sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Kaasu laajenee. Se tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
+    "sylinteri": "Männällä suljetussa sylinterissä olevaan kaasuun siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Kaasu laajenee. Se tekee ympäristöön työn ${{w}}\\,\\text{kJ}$.",
+    "hoyrykone": "Höyrykoneen sylinterissä olevaan höyryyn siirtyy lämpöä ${{q}}\\,\\text{kJ}$. Kaasu laajenee. Se tekee ympäristöön työn ${{w}}\\,\\text{kJ}$."
+   },
+   "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $Q={{q}}\\,\\text{kJ}$, kaasun tekemä työ ${{w}}\\,\\text{kJ}$. Kysytään $\\Delta U$.",
+    "**Periaate.** Ensimmäinen pääsääntö: sisäenergia muuttuu lämmön ja työn verran. Sisään tuleva energia on plussaa. Ulos menevä energia on miinusta.",
+    "**Kaava.** $\\Delta U=Q+W$. Tässä $W$ on kaasuun tehty työ.",
+    "**Muunnokset.** Kaasu tekee työtä. Siksi $W=-{{w}}\\,\\text{kJ}$.",
+    "**Sijoitus.** $\\Delta U={{q}}\\,\\text{kJ}+(-{{w}}\\,\\text{kJ})$",
+    "**Vastaus.** $\\Delta U\\approx +{{a}}\\,\\text{kJ}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Sisäenergia kasvaa vähemmän kuin $Q$."
+   ]
+  },
+  "puristus": {
+   "tilanne": {
+    "sylinteri": "Männällä suljetussa sylinterissä kaasua puristetaan. Kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Kaasusta siirtyy ympäristöön lämpöä ${{q}}\\,\\text{kJ}$.",
+    "kompressori": "Kompressorin sylinterissä kaasua puristetaan. Kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Kaasusta siirtyy ympäristöön lämpöä ${{q}}\\,\\text{kJ}$.",
+    "diesel": "Kuorma-auton moottorin sylinterissä kaasua puristetaan. Kaasuun tehdään työ ${{w}}\\,\\text{kJ}$. Kaasusta siirtyy ympäristöön lämpöä ${{q}}\\,\\text{kJ}$."
+   },
+   "kysymys": "Kuinka paljon kaasun sisäenergia kasvaa? Anna vastaus kilojouleina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** $W={{w}}\\,\\text{kJ}$, lämpöä ympäristöön ${{q}}\\,\\text{kJ}$. Kysytään $\\Delta U$.",
+    "**Periaate.** Ensimmäinen pääsääntö: sisäenergia muuttuu lämmön ja työn verran. Sisään tuleva energia on plussaa. Ulos menevä energia on miinusta.",
+    "**Kaava.** $\\Delta U=Q+W$. Tässä $W$ on kaasuun tehty työ.",
+    "**Muunnokset.** Lämpöä lähtee kaasusta. Siksi $Q=-{{q}}\\,\\text{kJ}$.",
+    "**Sijoitus.** $\\Delta U=(-{{q}}\\,\\text{kJ})+{{w}}\\,\\text{kJ}$",
+    "**Vastaus.** $\\Delta U\\approx +{{a}}\\,\\text{kJ}$ (kolme merkitsevää numeroa).",
+    "**Tarkistus.** Sisäenergia kasvaa vähemmän kuin $W$."
+   ]
+  }
+ },
+ "virheet": {
+  "merkki": "Etumerkki on väärin. Kun energiaa lähtee kaasusta, sisäenergia pienenee.",
+  "vain-tyo": "Vastaus on pelkkä työ. Myös lämpö muuttaa sisäenergiaa.",
+  "vain-lampo": "Vastaus on pelkkä lämpö. Myös työ muuttaa sisäenergiaa."
+ }
+}
