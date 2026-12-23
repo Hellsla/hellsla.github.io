@@ -31,6 +31,6 @@ Ainoa voima, joten nuolen pituutta ei ole mitoitettu (aseman massaa ei anneta).
 
 **Paikka:** `content/fi/FY5/fy5-2/exercises/solutions.md`, `## fy5-2-L3-04`, kohta a (**Periaate**); myös **Vastaus**-riville maininta a-kohdasta.
 
-Henkilö on tikkaiden keskikohdalla. Voimat ovat mittakaavassa: $G_\text{t} = 118\,\text{N}$, $G_\text{h} = 736\,\text{N}$, $N = 854\,\text{N}$, $f = N_\text{s} = 199\,\text{N}$ (alle rajan $\mu_0 N = 341\,\text{N}$). $G_\text{h}$ on piirretty hieman sivuun painosta $G_\text{t}$, jotta nuolet erottuvat; molemmat vaikuttavat keskikohdassa.
+Kuvassa henkilö on kohdassa $s = 3{,}5\,\text{m}$ tikkaiden alapäästä (kuvaa varten valittu arvo). Voimat ovat mittakaavassa: $G_\text{t} = 118\,\text{N}$, $G_\text{h} = 736\,\text{N}$, $N = 854\,\text{N}$, $f = N_\text{s} = 268\,\text{N}$ (alle rajan $\mu_0 N = 341\,\text{N}$). Kitka on merkitty $f$, kuten nykyisessä ratkaisutekstissä (talon merkintä on $\overline{F}_{\mu}$).
 
 ![Voimakuvio: tikkaat](2026-12-23-fy5-voimakuviot/kuva4-tikkaat.png)
