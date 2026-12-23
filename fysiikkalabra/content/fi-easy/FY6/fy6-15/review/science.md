@@ -1,11 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 5bcc779a6fb068f3
+CONTENT-HASH: 263e73fb194dd88f
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-batch delta review: pysähdy boxes and diff only, numbers recomputed in one script; P = RI² gives 9× (R constant); RCD box matches line 367; (1100 + 700) W / 230 V = 7,83 A → 7,8 A; figure caption wording; worked-example knowns/question split.
+- batch delta review: the earthing paragraph, the RCD paragraph and the formula's conditions. The fuse protects a person only when the fault current returns along the protective conductor: right, and the same as the Finnish text. The limit to the earthing common in Finland is kept. $P = UI$ has the same condition and wording as fy6-7. 230 V · 10 A = 2300 W and 230 V · 16 A = 3680 W recomputed. The explain prompt now says three questions and asks three; the model answer (8.7 + 5.2 = 13.9 A; about 1 mA and 230 mA) and the criteria cover them.

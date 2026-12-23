@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8535a27ffa2649eb
-SCOPE: delta added-exercise from 297ca9a235b33434 base 7c23a78e2fbb
+CONTENT-HASH: c7a18c5aebecfdf1
 
 ## Blocking
-None. The previous blocker is fixed: reason 3 and Reasonableness only say gravity is negligible; no figures from L3-02.
+None.
 
 ## Polish
-- Reason 1 feedback still says "it matches none of the choices": drop the clause.
+- content/en/FY6/fy6-10/exercises/exercises.json (10-20, correct choice feedback): "above 3" states the rounding limit loosely (it is about 3.2) - "The factor $8.2$ is above $\sqrt{10} \approx 3.2$, so the order of magnitude is rounded up."
+- content/en/FY6/fy6-10/exercises/exercises.json (10-20, reason 1 feedback): "and it matches none of the choices" is unnecessary - drop the clause.
+- content/en/FY6/fy6-10/exercises/exercises.json (10-14, capture stage-exercises-390): a lone full stop starts the line after the displayed $k$ - end the sentence before the formula or keep $k$ inline.
 
 ## Checked
-- F = 8.2e-8 N recomputed; wrong choices (r exponent -9, -10, cm) name a real slip with the consequence; roundings to 10^-11, 10^-9, 10^-3 correct.
-- Reasons (no square 4.4e-18 N, gravity, 1 C each 3.2e30 N) are genuine; each feedback repairs.
-- Matches the fi set in numbers; English clear, question last.
-- Solution staged and followed step by step; acceleration check 9e22 m/s² holds.
+- New feedback sentence on 10-20 agrees with F = 8.2e-8 N, order 1e-7 N.
+- 10-6 option figures at 390 px: legible, each matches its own option's charges, none marks the right one.
+- 10-18 graph: values readable from the grid, charges not written, task solvable from it.
+- 10-19 graph: curves A and B labelled and coloured; A at 3 cm and B at 6 cm readable; answer not shown.
+- Level captures at 1280 px and core tasks at 390 px show no clipping.

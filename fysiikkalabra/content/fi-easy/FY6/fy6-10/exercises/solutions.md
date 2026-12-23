@@ -146,9 +146,7 @@ Varaus säilyy. Väite, jonka mukaan myös villa olisi negatiivinen, on väärä
 **Periaate:** Jos Coulombin laki pätee, $F = k\,\dfrac{q^2}{r^2} = k q^2 \cdot \dfrac{1}{r^2}$. Voima on siis suoraan verrannollinen suureeseen $1 : r^2$. Silloin pisteet $(1 : r^2,\, F)$ ovat suoralla, joka kulkee origon kautta. Suoran kulmakerroin on $k q^2$.
 **Kuvaajan lukeminen:** Suureet $1 : r^2$ ovat $2500$; $1111$; $625$; $400$; $278$ ja $156\,\text{m}^{-2}$. Pisteet $(1 : r^2,\, F)$ ovat hajonnan puitteissa origon kautta kulkevalla suoralla. Siksi $F$ on kääntäen verrannollinen etäisyyden neliöön. Suora pakotetaan kulkemaan origon kautta.
 
-Kun $r \to \infty$, niin $1 : r^2 \to 0$, ja Coulombin lain mukaan myös $F \to 0$. Kulmakerrointa ei lueta kahdesta piirretyn suoran pisteestä.
-
-Se on pienimmän neliösumman sovitus origon kautta (suora, joka on mahdollisimman lähellä kaikkia pisteitä): $s = \sum xy : \sum x^2$, missä $x = 1 : r^2$ ja $y = F$. Tulos on $s = 5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$.
+Kun $r \to \infty$, niin $1 : r^2 \to 0$, ja Coulombin lain mukaan myös $F \to 0$. Kulmakerroin luetaan sovitetulta suoralta kaukana origosta olevasta pisteestä, esimerkiksi $(2000\,\text{m}^{-2};\ 11{,}0\,\text{mN})$: $s = 11{,}0 \cdot 10^{-3}\,\text{N} : 2000\,\text{m}^{-2} = 5{,}5 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$. Laskimen tai taulukkolaskennan origon kautta kulkeva sovitus antaa saman, $5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2$.
 **Kaava:** $$\begin{aligned} F &= k q^2 \cdot \dfrac{1}{r^2} \\ s &= k q^2 \\ q &= \sqrt{\dfrac{s}{k}} \end{aligned}$$
 **Muunnokset:** Voimat newtoneina: $F = 13{,}6\,\text{mN} = 13{,}6 \cdot 10^{-3}\,\text{N}$ jne. Etäisyydet metreinä: $r = 2{,}0\,\text{cm} = 0{,}020\,\text{m}$ jne. Lopuksi $1\,\text{C} = 10^{9}\,\text{nC}$.
 **Sijoitus:** $q = \sqrt{\dfrac{5{,}50 \cdot 10^{-6}\,\text{N} \cdot \text{m}^2}{8{,}988 \cdot 10^{9}\,\tfrac{\text{N} \cdot \text{m}^2}{\text{C}^2}}} = \sqrt{6{,}12 \cdot 10^{-16}\,\text{C}^2} = 2{,}47 \cdot 10^{-8}\,\text{C} = 24{,}7\,\text{nC}$

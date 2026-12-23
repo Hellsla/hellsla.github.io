@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: f39261485f39aebc
+CONTENT-HASH: 76b9c5d5677e19c6
+
 ## Blocking
 (none)
+
 ## Polish
-- OLD: nothing new found in the boxes; old text not reviewed in this round.
+- lesson.md:138 — "Tässä kurssissa niidenkin teho ja virta arvioidaan" (teho annetaan, virta arvioidaan) — "Tällä kurssilla niidenkin virta arvioidaan yhtälöstä $P = UI$."
+
 ## Checked
-- Scope: only the three new pysahdy boxes (and what stops them working); old content not judged.
-- Box 1 (RI^2, current x3): comes after the doubling-to-fourfold statement, asks for transfer; the question does not give the answer (9).
-- Box 2 (what the RCD compares): retrieval right after the explanation, answer is a recall of the text; fits a pause box, no premature disclosure.
-- Box 3 (iron + coffee maker): placed right after the formula I=(P1+P2+...)/U; numbers check out (1800 W / 230 V = 7.8 A); a step before the worked example, no repeat of it.
-- Each box has question and answer separated by the --- line; solutions show the principle, not only the number.
-- Boxes are short, one per stage; workload stays one lesson.
-- Hash unchanged at start and end.
+- Delta: vain moottoreita ja elektroniikkaa koskeva virke muuttui.
+- Aiempi huomio korjattu: opiskelija tietää, että mikroaaltouunin ja jääkaapin virrat saa laskea samalla kaavalla.
+- Yksinkertaistus sanotaan käyttökohdassa, ja sen suunta (todellinen virta voi olla suurempi) kerrotaan.
+- Ryhmäjohdon kuormituslaskelma seuraa edelleen loogisesti; ei uutta esitietoa.
+- Ennusteiden vastauksia ei paljastu; suomi on muuten kunnossa.
