@@ -17,9 +17,22 @@ html,body{height:100%;margin:0;background:#fff;overflow:hidden}
  .simpage #sim #sim-root>.readout{font-size:16px}
  .simpage #sim #sim-root label,.simpage #sim #sim-root button,.simpage #sim #sim-root select{font-size:17px}
 }
-/* the drawing fills the frame: the canvas is scaled by CSS only, the simulation is not changed */
+/* the drawing fills the frame and the controls keep a column of their own, whatever their words are: everything in the
+   column wraps inside it. The canvas is scaled by CSS only; the simulation is not changed. */
 @media (min-width:901px){
- .simpage #sim #sim-root>.sim-canvas,.simpage #sim #sim-root>canvas{align-self:center;max-width:none}
+ .simpage #sim #sim-root{grid-template-columns:minmax(0,1fr) 27vw;column-gap:1.2vw}
+ .simpage #sim #sim-root>.sim-canvas,.simpage #sim #sim-root>canvas{align-self:center;justify-self:center;width:100%;max-width:calc((100vh - 18px) * var(--sim-ar-x,1.5))}
  .simpage #sim #sim-root>.sim-canvas canvas{width:100%!important;height:auto!important;max-height:none!important;max-width:none!important}
+ .simpage #sim #sim-root>.controls,.simpage #sim #sim-root>.readout{min-width:0;max-width:100%;overflow-wrap:break-word}
+ .simpage #sim #sim-root .controls :is(div,fieldset,label,select,input,button){min-width:0;max-width:100%;box-sizing:border-box}
+ .simpage #sim #sim-root .controls label{display:block;white-space:normal}
+ .simpage #sim #sim-root .controls select,.simpage #sim #sim-root .controls input[type=range]{display:block}
+ .simpage #sim #sim-root .controls button{width:100%;white-space:normal;height:auto;min-height:1.9em;line-height:1.2;padding:.15em .4em}
+ .simpage #sim #sim-root .controls select,.simpage #sim #sim-root .controls input[type=range]{width:100%}
+ .simpage #sim #sim-root .controls{gap:.35em}
+ .simpage #sim #sim-root>.readout{white-space:normal}
+ .simpage #sim.sim-expanded{display:flex;flex-direction:column;justify-content:safe center}
+ .simpage #sim #sim-root .controls label,.simpage #sim #sim-root .controls button,.simpage #sim #sim-root .controls select{font-size:calc(1.8vw * var(--fit,1))}
+ .simpage #sim #sim-root>.controls,.simpage #sim #sim-root>.readout{font-size:calc(1.65vw * var(--fit,1))}
 }
-@media (min-width:901px){.simpage #sim.sim-expanded{display:flex;flex-direction:column;justify-content:center}}
+@media (min-width:901px){.simpage #sim #sim-root>.readout .katex-html{display:inline-flex;flex-wrap:wrap;max-width:100%;vertical-align:bottom}}
