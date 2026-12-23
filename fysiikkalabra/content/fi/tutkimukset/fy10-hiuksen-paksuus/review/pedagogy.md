@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: e98134b4daccc02f
+CONTENT-HASH: 3aded6394faceb0f
 
 ## Blocking
 
-None. Gate review of current text: the only change since the earlier PASS is `\ ` to `\,` in unit expressions (10 lines of investigation.md; investigation.json and teacher.md unchanged). Nothing pedagogical changed; the earlier report stands.
+None.
 
 ## Polish
 
-None new.
+None.
+
+## Checked (delta, 2026-12-23)
+
+Targets fy7-13, fy5-11 (diffraction behind obstacle), fy5-12 (path difference) match each `why`; teacher note agrees; guided-mode uncertainty box fits the guided slope method.

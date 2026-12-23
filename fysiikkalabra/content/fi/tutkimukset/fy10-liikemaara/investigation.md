@@ -210,7 +210,7 @@ Arvioi, kuinka tarkasti vaaka antaa massan ja kuinka tarkasti luet nopeuden kuva
 Laske jokaisesta törmäyksestä kummankin vaunun liikemäärä sekä kokonaisliikemäärä ennen törmäystä ja sen jälkeen. Esitä vertailu niin, että siitä näkee yhdellä silmäyksellä, säilyykö kokonaisliikemäärä kummassakin törmäystyypissä. Tee laskut laskettuina sarakkeina Graphical Analysis Pro -ohjelmassa.
 
 ::: tuki O
-Lisää taulukkoon sarakkeet $p_\text{kok} = m_1 v_1 + m_2 v_2$, $p_\text{kok}' = m_1 v_1' + m_2 v_2'$ ja niiden erotus $p_\text{kok}' - p_\text{kok}$. Piirrä lisäksi kuvaaja, jonka pystyakselilla on kokonaisliikemäärä törmäyksen jälkeen ja vaaka-akselilla kokonaisliikemäärä ennen törmäystä. Merkitse kimmoiset ja täysin kimmottomat törmäykset eri merkeillä.
+Lisää jälkimmäiseen taulukkoon, jossa nopeuksilla on yhteinen positiivinen suunta, sarakkeet $p_\text{kok} = m_1 v_1 + m_2 v_2$, $p_\text{kok}' = m_1 v_1' + m_2 v_2'$ ja niiden erotus $p_\text{kok}' - p_\text{kok}$. Piirrä lisäksi kuvaaja, jonka pystyakselilla on kokonaisliikemäärä törmäyksen jälkeen ja vaaka-akselilla kokonaisliikemäärä ennen törmäystä. Merkitse kimmoiset ja täysin kimmottomat törmäykset eri merkeillä.
 :::
 
 Vastaa:

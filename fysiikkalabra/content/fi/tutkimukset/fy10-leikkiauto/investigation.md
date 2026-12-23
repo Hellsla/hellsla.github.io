@@ -169,7 +169,7 @@ Kirjoita sovituksen yhtälö ja vastaa:
 4. Kuinka suuri osa auton potentiaalienergiasta näkyy sen nopeudessa?
 
 ::: tuki O OO
-**Miksi juuri nämä akselit?** Malli $v^2 = 2g \cdot h$ on suoran yhtälö $y = ax$, kun pystyakselille valitaan $v^2$ ja vaaka-akselille $h$. Silloin kulmakertoimen yksikkö on $\dfrac{\text{m}^2/\text{s}^2}{\text{m}} = \text{m/s}^2$, kiihtyvyyden yksikkö, ja jos kaikki energia näkyisi auton nopeudessa, kulmakerroin olisi $2g$. Jos kulmakerroin $k$ on pienempi ja suora kulkee origon kautta, osuus $\dfrac{k}{2g}$ potentiaalienergiasta näkyy auton nopeudessa. Jos suoralla on vakiotermi, osuus riippuu korkeudesta: laske se silloin mittauspisteestä lausekkeella $\dfrac{v^2}{2gh}$. Kulmakertoimesta saatu $\dfrac{k}{2g}$ kertoo silloin vain, kuinka suuri osa lisäkorkeuden tuomasta energiasta näkyy nopeudessa.
+**Miksi juuri nämä akselit?** Malli $v^2 = 2g \cdot h$ on suoran yhtälö $y = ax$, kun pystyakselille valitaan $v^2$ ja vaaka-akselille $h$. Silloin kulmakertoimen yksikkö on $\dfrac{\text{m}^2/\text{s}^2}{\text{m}} = \text{m/s}^2$, kiihtyvyyden yksikkö, ja jos kaikki energia näkyisi auton nopeudessa, kulmakerroin olisi $2g$. Jos kulmakerroin $k$ on pienempi ja suora kulkee origon kautta, osuus $\dfrac{k}{2g}$ potentiaalienergiasta näkyy auton nopeudessa. Jos suoralla on vakiotermi, selvitä ensin sen syy. Jos korkeus on mitattu auton eri kohdista, osuus on edelleen $\dfrac{k}{2g}$. Jos auto menettää vaakasuoralla radalla energiaa saman verran joka korkeudelta, osuus riippuu korkeudesta: laske se silloin mittauspisteestä lausekkeella $\dfrac{v^2}{2gh}$. Kulmakertoimesta saatu $\dfrac{k}{2g}$ kertoo tällöin vain, kuinka suuri osa lisäkorkeuden tuomasta energiasta näkyy nopeudessa.
 
 **Vakiotermi.** Jos auto kulkee ennen valoporttia matkan vaakasuoraa rataa, se menettää tällä matkalla energiaa saman verran joka korkeudelta. Silloin suora leikkaa vaaka-akselin hieman origon oikealla puolella: auto tarvitsee pienen lähtökorkeuden päästäkseen ylipäätään portille. Vakiotermi voi johtua myös siitä, että korkeus on mitattu lähtökohdassa ja valoportilla auton eri kohdista.
 
@@ -180,7 +180,7 @@ Kuvaajan sovitukseen ja laskettujen sarakkeiden tekemiseen käytä Graphical Ana
 
 ## Epävarmuus ja luotettavuus
 
-Ilmoita kulmakerroin muodossa $k \pm \Delta k$ ja sen avulla nopeudessa näkyvän energian osuus epävarmuuksineen. Perustele, miten arvioit epävarmuudet.
+Ilmoita kulmakerroin muodossa $k \pm \Delta k$ ja sen avulla nopeudessa näkyvän energian osuus epävarmuuksineen. Jos osuus riippuu korkeudesta, ilmoita, mille lähtökorkeudelle laskit sen. Perustele, miten arvioit epävarmuudet.
 
 ::: tuki O OO
 Kulmakertoimen epävarmuuden voit arvioida jommallakummalla tavalla:
@@ -188,7 +188,7 @@ Kulmakertoimen epävarmuuden voit arvioida jommallakummalla tavalla:
 - **Sovitusohjelman keskivirhe.** Monet ohjelmat ilmoittavat kulmakertoimen keskivirheen. Käytä sitä epävarmuutena $\Delta k$.
 - **Jyrkin ja loivin suora.** Piirrä jyrkin ja loivin suora, jotka vielä sopivat pisteisiin niiden epävarmuuksien rajoissa. Määritä niiden kulmakertoimet $k_\text{max}$ ja $k_\text{min}$ ja arvioi epävarmuus vaihteluvälin puolikkaana: $\Delta k = \dfrac{k_\text{max} - k_\text{min}}{2}$.
 
-Koska $2g$ tunnetaan paljon tarkemmin kuin $k$, osuuden $\dfrac{k}{2g}$ suhteellinen epävarmuus on sama kuin kulmakertoimen: $\dfrac{\Delta k}{k}$. Pyöristä epävarmuus yhteen merkitsevään numeroon ja tulos samaan desimaaliin.
+Koska $2g$ tunnetaan paljon tarkemmin kuin $k$, osuuden $\dfrac{k}{2g}$ suhteellinen epävarmuus on sama kuin kulmakertoimen: $\dfrac{\Delta k}{k}$. Jos laskit osuuden mittauspisteestä, sen suhteellinen epävarmuus on enintään $2\cdot\dfrac{\Delta v}{v} + \dfrac{\Delta h}{h}$. Pyöristä epävarmuus yhteen merkitsevään numeroon ja tulos samaan desimaaliin.
 
 **Liuskan leveys.** Virhe liuskan leveydessä $L$ ei näy pisteiden hajontana, vaan muuttaa kaikkia nopeuksia samassa suhteessa. Koska nopeus korotetaan toiseen, kulmakertoimen suhteellinen virhe on kaksi kertaa leveyden suhteellinen virhe. Sovitus ei sisällä tätä virhettä, joten lisää se sovituksesta saatuun suhteelliseen epävarmuuteen: $\dfrac{\Delta k}{k} = \left(\dfrac{\Delta k}{k}\right)_\text{sovitus} + 2\cdot\dfrac{\Delta L}{L}$.
 :::
@@ -207,7 +207,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 - **Koejärjestely ja menetelmä:** mitä muutit, mitä mittasit ja mitä pidit vakiona, mistä kohdasta autoa mittasit korkeuden ja miten määritit nopeuden.
 - **Tulosten käsittely:** miksi valitsit juuri nämä akselit ja miten valitsemasi akselit testaavat mallia.
 - **Tulos:** kulmakerroin ja nopeudessa näkyvän energian osuus epävarmuuksineen oikein pyöristettyinä.
-- **Johtopäätökset ja luotettavuus:** tukivatko mittaukset hypoteesia, ja mitkä konkreettiset epävarmuuden lähteet ja energiahäviöt selittävät poikkeamat mallista.
+- **Johtopäätökset ja luotettavuus:** tukivatko mittaukset hypoteesia, ja mitkä konkreettiset epävarmuuden lähteet, energiahäviöt ja pyörien pyörimisen energia selittävät poikkeamat mallista.
 
 ## Laajennus: toinen auto tai lisäkuorma
 

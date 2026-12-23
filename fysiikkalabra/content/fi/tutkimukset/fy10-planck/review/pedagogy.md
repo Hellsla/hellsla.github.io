@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: db95bbe75962f18c
+CONTENT-HASH: b82bcec8125e6fac
 
 ## Blocking
-- None.
+
+None.
 
 ## Polish
-- None.
 
-## Checked
-- Diff since the earlier PASS: only `\ ` to `\,` between number and unit (6 lines in investigation.md); no task, prediction, data step, uncertainty or report wording changed.
-- Learning path, variable control, workload and phone/laptop use unchanged from the earlier PASS; thin space does not affect legibility.
+None.
+
+## Checked (delta, 2026-12-23)
+
+Diff read against the whole page and teacher page. Seven prerequisite targets match their chapter titles; adjustable supply (equipment, guided mode) is needed to reach 0 V and agrees with the teacher page and measuring steps; half-difference rule for the threshold uncertainty is correct.

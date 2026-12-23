@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7e8a14b874716819
+CONTENT-HASH: 59ac62c2055814cc
 
 ## Blocking
 None.
@@ -7,6 +7,8 @@ None.
 ## Polish
 None.
 
-## Checked (delta 2026-11-16)
-- Earlier passes (2026-10-31) stand; only the diff against origin/main was judged, each changed line in context.
-- Removed the duplicate "Kirjaa ennusteesi ennen kuin luet tätä osaa": the Ennusta section just above already asks the student to record the prediction first; theory unchanged.
+## Checked (delta, 2026-12-23)
+- Prerequisites link to fy7-10 (refraction law) and fy7-12 (critical angle, total reflection); section headings match each `why`.
+- New guided-mode block (steepest and gentlest line) agrees with the method above it and with the statement that the guided mode fixes the choices.
+- Teacher page: the new FY7 sentence is consistent with the page.
+- sin(beta) = n sin(alpha), slope n, and n = 1/sin(alpha_r) are correct.

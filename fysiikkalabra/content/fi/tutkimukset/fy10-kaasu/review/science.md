@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 899e951758f776fb
+CONTENT-HASH: af49c99ad70d0872
 
 ## Blocking
 None.
@@ -7,15 +7,7 @@ None.
 ## Polish
 None.
 
-## Checked (delta 2026-10-31)
-- `topic` "lampo" fits the physics area.
-- Guides mittausohjelma (pressure/temperature sensors) and the fit guides fit the need.
-- Report link `[[ohje:tvt-tyoselostus|Kuvaajat ja tulokset työselostukseen]]` fits the report task; no physics changed.
-- F2/E3 unchanged.
-
-## Delta 2 (2026-10-31)
-- Raportoi: the tvt-tyoselostus link moved to its own sentence; wording only, no physics changed.
-
-## Delta 4 (2026-10-31)
-
-- Tool wording now names Graphical Analysis Pro (teacher 2026-10-31) and the tvt-taulukkolaskenta link reads *Taulukko ja lasketut sarakkeet*; no physics changed; grammar checked.
+## Checked (delta, 2026-12-23)
+- Clamp added: a closed 100 ml flask of about 60 g displaces about 127 g of water (estimate), so it floats; the clamp and the equipment line agree.
+- "kummankin ruiskusarjan": $pV/T = nR$ is comparable between the two syringe series only (the flask holds another amount of gas). Correct.
+- Page read in full; dead-volume directions, the unit mJ and the below-0 K extrapolation are right. fy3-3 and fy3-4 teach what `why` says.

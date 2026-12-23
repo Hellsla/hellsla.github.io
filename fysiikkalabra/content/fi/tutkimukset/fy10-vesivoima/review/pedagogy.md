@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 41226f41e1427776
+CONTENT-HASH: b12e5f131a931c8e
 
 ## Blocking
 
@@ -7,4 +7,8 @@ None.
 
 ## Polish
 
-None. Delta: only the aria-label of the efficiency graph changed ("Kuvaaja:" to "Mallikuvaaja:"). It tells a screen-reader user the figure is a model with no measured points, which fits the description's last sentence; the description still gives no answer away. No other lesson text or physics touched.
+None.
+
+## Checked (delta, 2026-12-23)
+
+Recomputed the corrected method: constant flow by nozzle size gives the turbine the higher-head jet, the tap is excluded with a correct reason, and the fallback (flow varies, measured and reported) is sound. Read with the rest of the page and teacher page; equipment and targets fy6-6, fy6-2 agree.

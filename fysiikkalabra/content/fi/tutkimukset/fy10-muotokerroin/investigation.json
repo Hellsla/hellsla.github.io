@@ -41,7 +41,7 @@
       "kind": "physics",
       "level": "essential",
       "target": "fy4-14",
-      "why": "Rajanopeudella pallon nopeus ei enää muutu, koska voimat kumoavat toisensa. Luku ei käsittele kevyen pallon nostetta eikä ilmanvastuksen riippuvuutta nopeudesta: ne on selitetty tällä sivulla kohdassa Teoriaa lyhyesti."
+      "why": "Rajanopeudella pallon nopeus ei enää muutu, koska voimat kumoavat toisensa. Luku ei käsittele kevyen pallon nostetta eikä ilmanvastuksen yhtälöä: ne on selitetty tällä sivulla kohdassa Teoriaa lyhyesti."
     },
     {
       "kind": "physics",
@@ -101,7 +101,7 @@
     }
   ],
   "equipment": [
-    "kevyt ja kooltaan suuri pallo, esimerkiksi ilmapallo tai kevyt jumppapallo",
+    "kevyt ja kooltaan suuri pallo, esimerkiksi täytetty ilmapallo",
     "puhelin tai kamera ja jalusta",
     "tunnetun pituinen mitta, esimerkiksi metrimitta, pallon putoamislinjan viereen",
     "vaaka, jonka tarkkuus riittää kevyen pallon punnitsemiseen",
