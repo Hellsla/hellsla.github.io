@@ -200,7 +200,7 @@ Vain lausekkeen $UQ$ yksikkö on energian yksikkö. Se on myös akun energian ka
 ## fy6-9-L2-09
 **Annettu:** nimellisjännite $U = 36\,\text{V}$, kapasiteetti $Q = 14\,\text{Ah}$, latausteho $P = 120\,\text{W}$; kaksi latausohjetta, jotka opiskelija on valinnut lukemastaan aineistosta ([Tukes – Litiumioniakkujen turvallinen käyttäminen](https://tukes.fi/litiumioniakkujen-turvallinen-kayttaminen))
 **Kysytty:** a) akun energia $W$ wattitunteina ja jouleina; b) lyhin latausaika $t$ tunteina; c) miksi todellinen latausaika on pidempi; d) fysikaalinen syy kahdelle latausohjeelle
-**Periaate:** Akun energia on nimellisjännite kertaa kapasiteetti. Syy on se, että sähkökentän tekemä työ on $W = UQ$, kun varaus $Q$ siirtyy jännitteen $U$ yli. Teho kertoo, kuinka paljon energiaa siirtyy aikayksikössä. Kun teho on vakio, $W = Pt$ (luku *Sähköteho ja vastuksen lämpeneminen*).
+**Periaate:** Akun energia on nimellisjännite kertaa kapasiteetti. Syy on se, että jännite kertoo energian varausyksikköä kohti: $W = UQ$. Teho kertoo, kuinka paljon energiaa siirtyy aikayksikössä. Kun teho on vakio, $W = Pt$ (luku *Sähköteho ja vastuksen lämpeneminen*).
 
 Häviö tarkoittaa energiaa, joka ei varastoidu akkuun. Kun häviöitä ei ole, kaikki laturin antama energia varastoituu akkuun. Siksi laskettu aika on lyhin mahdollinen.
 **Kaava:** $$\begin{aligned} W &= UQ \\ W &= Pt \\ Pt &= UQ \\ t &= \dfrac{UQ}{P} \end{aligned}$$

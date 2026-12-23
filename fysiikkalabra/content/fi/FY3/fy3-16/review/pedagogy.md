@@ -1,7 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: d6968ca1a5bf1007
+CONTENT-HASH: c2e1a8fa1d8be2d4
 
 ## Blocking
+- Ei ole.
 
 ## Polish
 - lesson.md (Esimerkki, last stage) — the "Järkevyys" stage carries a second, unrequested calculation (heat capacity C and 19 K/h) that is not staged and not asked in the problem — move it into the Teoria text or a stage of its own, or drop it.
@@ -11,12 +12,5 @@ CONTENT-HASH: d6968ca1a5bf1007
 - lesson.md (Esimerkki, Järkevyys) — "tulos on kohtuullisen vähän lyhyempi" is vague; write "13 % lyhyempi, koska juomat sulattavat 13 % jäästä".
 
 ## Checked
-- Path: prerequisites (Q = cmΔT, s and r, P = UAΔT) all used; the hook question (why cold for hours, then warm quickly) is answered by graph, table and conclusion.
-- Pred-1: four named models, one right; feedback of wrong options repairs (ice gives no cold, no heat means no melting); the Tutki graph can refute each.
-- Pred-2: the table (Pt constant) refutes the tempting "equal percent" model.
-- Figures: hero, cool-bag bars, graph, circuit diagram legible at 390 px, descriptions carry the data; check-1 option graphs distinct without colour.
-- Theory graph (t0 = 2,4 h) vs Tutki graph (3,7 h) are marked as different bags; values consistent with table (UA = 0,90 W/K).
-- Worked example: seven stages, symbolic first, units converted, sensible check.
-- Check-1 to check-3 and the exit ticket: the misconceptions tested are real (cold flows, sublimation-free reasoning, one-target energy); model answer matches the criteria; numbers verified (67/452 kJ, 389 kJ, 213 kJ, 175,5 kJ).
-- Workload about one lesson: optional items (retrieval, virhe, siirto, löyly, reflect) keep the core path short.
-- Finnish reads correctly; terms fit the glossary-style usage.
+- Delta: laskutehtävän virhepalautteessa "joulut" -> "joulet". Muoto on oikea, ohjaus ja sisältö ennallaan; vastausta ei paljasteta aiempaa enempää.
+- Numerot, symbolit ja rakenne ennallaan.

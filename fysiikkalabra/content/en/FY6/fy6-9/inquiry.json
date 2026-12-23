@@ -317,7 +317,7 @@
         },
         {
           "text": "The method is otherwise right, but the internal resistance of the battery must be left out, because it is inside the battery.",
-          "feedback": "The internal resistance belongs in the loop just like the resistance of the charger, and the current passes through it. Leaving it out would change the result by about $15\\,\\%$; the real error is that the source voltage of the battery, $12.4\\,\\text{V}$, is missing from the calculation."
+          "feedback": "The internal resistance belongs in the loop just like the resistance of the charger, and the current passes through it. Leaving it out would change the result by about $14\\,\\%$; the real error is that the source voltage of the battery, $12.4\\,\\text{V}$, is missing from the calculation."
         }
       ]
     },

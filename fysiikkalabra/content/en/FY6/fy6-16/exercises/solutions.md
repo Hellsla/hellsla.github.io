@@ -11,7 +11,7 @@
 ## fy6-16-L1-02
 **Given:** voltage $U = 230\,\text{V}$, charging current $I = 8.0\,\text{A}$
 **Find:** charging power $P$ taken from the grid in kilowatts
-**Principle:** A socket uses one phase, so the power is voltage times current, like the power of any single-phase device. The mains voltage $230\,\text{V}$ is the effective value of an alternating voltage. The power factor of the charging equipment is assumed to be approximately one, so the power is calculated as with a direct voltage.
+**Principle:** A socket uses one phase, so the power is voltage times current, like the power of any single-phase device. The mains voltage $230\,\text{V}$ is an alternating voltage, and the power of the charging equipment is calculated with it as with a direct voltage.
 **Formula:** $P = UI$
 **Conversions:** The result in watts is converted to kilowatts: $1\,\text{W} = 0.001\,\text{kW}$.
 **Substitution:** $P = 230\,\text{V} \cdot 8.0\,\text{A} = 1840\,\text{W} \approx 1.8\,\text{kW}$

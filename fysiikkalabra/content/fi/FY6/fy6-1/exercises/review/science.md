@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a3d1c7fa361643eb
+CONTENT-HASH: 6506e0800c86d566
+SCOPE: delta added-exercise from 4a6a45e6ddeaa9ce base 7c23a78e2fbb
 
 ## Blocking
 
 ## Polish
-- solutions.md:129 — the Periaate of the same task still says the electrons move "kaikkialla piirissä yhtä aikaa", while line 136 now says "lähes samanaikaisesti". It is a fair simplification (C); use the same words in both.
-- solutions.md:203 — L3-05 b) shows 14,5 h and then answers 14 h. The unrounded value is 14,46 h, so the answer is right; write 14,46 h (carried over).
+- solutions.md:241 — the range $9{,}5\ldots10{,}5\,\text{mA}$ is only ±5 % around a given value, so it shows R2 only narrowly. This is harmless, because the current is given and the mantissa 6,2 is far from 3. A wider honest range ($8\ldots12\,\text{mA}$) still gives $10^{17}$ ($5{,}0\ldots7{,}5\cdot10^{16}$) — optional.
+- solutions.md:201 — L3-05 b) $14{,}5\,\text{h}$ intermediate (carried over; untouched by this change).
 
 ## Checked
-- Delta only: fy6-1-L1-06, solutions.md:136, "yhtä aikaa" → "lähes samanaikaisesti".
-- The new wording is physically better: the switching signal travels fast but at a finite speed. It agrees with the lesson's brief, L3-05 c) and the feedback in exercises.json ("lähes heti").
-- The option judged is still wrong, and the reason given is right: the wire already holds free electrons, and they do not move at the speed of light.
-- L3-05 recomputed: v = 0,0192 mm/s, t = 14,46 h.
-- Hash the same at the start and at the end.
+- Delta only: fy6-1-L1-10 (choices, solution, answers.py lines).
+- Law: $Q = It$, $Q = Ne$, so $N = It : e$, as the brief teaches. $e = 1{,}602\cdot10^{-19}\,\text{C}$ is MAFY's value.
+- I recomputed it in my own script: $N = 6{,}24\cdot10^{16}$, so the decade is 17. R1: the mantissa 6,24 is not in 2,5…3,5. R2: 9,5 mA and 10,5 mA give $5{,}93$ and $6{,}55\cdot10^{16}$, both $10^{17}$.
+- Wrong choices, recomputed: $10\,\mu\text{A}$ gives $6{,}2\cdot10^{13}$ (decade 14), $1{,}0\,\text{mA}$ gives $6{,}2\cdot10^{15}$ (16), $1{,}0\,\text{A}$ gives $6{,}2\cdot10^{18}$ (19). Every stated consequence is right, and so is "sata kertaa vähemmän".
+- There is exactly one correct choice, and `answer` matches its text.
+- The solution is solved in symbols first, has the conversion 10 mA → 0,010 A, and gives a rounding reason (6,2 > 3). Its reasonableness check is a real comparison.
+- answers.py's asserts match my values.
+- Hash read at the start and at the end: the same.

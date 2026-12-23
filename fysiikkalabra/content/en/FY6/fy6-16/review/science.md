@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 03c5d5d563164802
+CONTENT-HASH: be30e903a2a0f858
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- lesson.md:5 — the hero's description puts the charging inlet below the front door, but the new picture has it on the front wing beside the headlight — correct the description (no physics in it).
 
 ## Checked
-- batch delta review: 85 % stored, 15 % internal energy; I = P : 3U = 6900 W : 690 V = 10 A; t = 20 kWh : (0.90 x 5.0 kW) = 4.4 h (recomputed).
+- batch delta review: the paragraph before $P = 3UI$. Calculating the charging power as with a direct voltage is stated as this chapter's model, and the equal current in each phase conductor is still a condition. It agrees with the summary and with fy6-7. The hero and home-system pictures were viewed: three main fuses, three-phase circuits to the heater and the charger, one phase to the kettle, and an RCD on the charger's circuit, as described.

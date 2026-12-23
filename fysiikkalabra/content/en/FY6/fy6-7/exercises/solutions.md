@@ -21,7 +21,7 @@
 ## fy6-7-L1-03
 **Given:** rated power $P = 1200\,\text{W}$, voltage $U = 230\,\text{V}$
 **Find:** the current $I$ in amperes
-**Principle:** Electric power is voltage times current. The mains voltage $230\,\text{V}$ is the effective value of an alternating voltage, so the power of a heating device is calculated with it as with a direct voltage.
+**Principle:** Electric power is voltage times current. The mains voltage $230\,\text{V}$ is an alternating voltage, and the power of a heating device is calculated with it as with a direct voltage.
 **Formula:** $P = UI$, so $I = \dfrac{P}{U}$
 **Conversions:** Not needed: $1\,\text{W} : 1\,\text{V} = 1\,\text{A}$.
 **Substitution:** $I = \dfrac{1200\,\text{W}}{230\,\text{V}} = 5.217\,\text{A}$

@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8297b7fcb30b7981
+CONTENT-HASH: a80bd7242720ff5e
+SCOPE: delta md-paragraphs,numbers,typography from 46bbe628c686170c base 5b3ca4f
 
 ## Blocking
 
 ## Polish
-- solutions.md:269 — part c) asks whether the 16 A fuse is enough to protect the cord ("riittääkö … suojaamaan"), and the answer now says it "sopii tälle johdolle". Answer in the task's own terms, for example "riittää, koska sen nimellisvirta on johdon sallimaa virtaa pienempi". Optional.
+- exercises.json (fy6-15-L2-09 a) — the task still asks "mitä vaaroja se nimeää", which only the notice can answer; the solution handles it ("Aineisto nimeää vaarat; fysiikan perusteella…"). Unchanged from the last round, not blocking.
 
 ## Checked
-- Delta only: fy6-15-L3-04 c), the reason for the 16 A fuse.
-- Recomputed with my own script: k = 0,2974 K/W, I_max = 20,50 A (21 A), ΔT(16 A) = 30,4 K, ΔT(25 A) = 74,3 K.
-- The new reason compares the rated current with the cord's allowed current (16 A < 21 A). This is the right selection rule and matches the lesson ("johto määrää, kuinka suuren virran sulake saa päästää läpi").
-- It no longer implies that a 16 A fuse trips just above 16 A, which agrees with the lesson's worked example.
-- The 25 A conclusion is right: 25 A > 21 A, so the cord could overheat without the fuse acting.
-- Rounding (50 K, two figures), the answer and its tolerance are unchanged and fit.
-- Hash the same at the start and at the end.
+- Group-current Kaava steps (L1 P_max, P_lisä, pair task): now start from $P_k = UI_k$ and the parallel sum $I = I_1 + I_2 + \dots$, then $I \le I_\text{s}$ → $P_\text{max} = UI_\text{s}$; the same law and symbols as the lesson's Kaava ($I_k = P_k : U$, $I_\text{s}$). The equality $I_1 + I_2 + I_\text{lisä} = I_\text{s}$ is the right boundary for the largest added power.
+- Extension cable: $P = UI$ → $I = P/U$ → $P_\text{j} = RI^2$; recomputed 8,696 A and 22,68 W.
+- Ratio task: $P_2/P_1 = RI_2^2 / RI_1^2 = I_2^2/I_1^2$, R cancels correctly; 4,84 recomputed.
+- Body current and RCD task: series derivation from $U_\text{keho} = R_\text{keho}I$, $U_\text{k} = R_\text{k}I$, $U = U_\text{keho} + U_\text{k}$ is correct (same current through series parts); 2,3 mA, $R_\text{e}$ limit 6167 Ω and weekly currents 0,26 / 1,89 / 5,54 / 17,0 / 41,8 mA recomputed.
+- Step voltage: $U = V_1 - V_2$, $U = RI$ → $I = (V_1 - V_2)/R$ = 50 mA recomputed from the figure model 1200 V·m / r.
+- L3-04: $P = RI^2$, $\Delta T = kP$ → $I_\text{max} = \sqrt{\Delta T_\text{max}/(kR)}$; k = 0,2974 K/W and 20,50 A recomputed.
+- Every new Kaava chain starts from a basic law and is solved symbolically before substitution; substitutions and answers unchanged.
+- Paragraph splits in L2-09 a), c), d), the step-voltage check and L3-05's answer: the wording, numbers and claims are unchanged.
+- Hash read at start and end: unchanged.

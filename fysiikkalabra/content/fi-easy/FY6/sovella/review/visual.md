@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9531f6927031d399
+CONTENT-HASH: 77589f86871628a6
 
 ## Blocking
 
 ## Polish
-- [Minor] tasks.json fy6-s1 text: the situation paragraph is about 170 words; split it into set-up, series and last reading.
-- [Minor] fy6-s3 d: the aligned block is followed by a lone full stop; move it into the sentence.
-- [Minor] fy6-s1 graph description: say the data are illustrative.
+- [Minor] solutions.md s1b Vastaus — only E is boxed and the next line starts "Ja R_s ≈ 1,2 Ω. …". Both values stay visible together, so this does not block — "Lähdejännite on $E \approx …$ ja sisäinen resistanssi $R_\text{s} \approx …$."
+- [Minor] tasks.json s2d calculation criterion at 390 px — "36 W" and "12,0 V" of consecutive lines almost touch (still readable) — put the I equation in its own $$…$$.
+- [Minor] tasks.json s3 text — "jonka ilma kestää ilman kipinää" (ilma/ilman wordplay) — "jonka ilma kestää niin, ettei synny kipinää".
+- [Minor] fy6-s1-graph — the line beyond the last point is solid — dash the extrapolation.
+- [Minor] s1d criteria and "Hyväksytään myös" — "ääriviiva" is not explained — "ääriviiva eli jyrkin tai loivin suora, joka vielä sopii pisteisiin".
 
 ## Checked
-- Round 4 delta: only the fy6-s4 rubric (tasks.json, criterion b/math) changed: `ΔE = 14,85 J − 7,99 J = 6,86 J` is now a two-row aligned block.
-- Rebuilt-preview (preview/, current; site/ was stale) rendered at 360 px with every box open, own Chrome capture of the rubric reveal (.crit-detail of fy6-s4 b): the block shows ΔE = 14,85 J − 7,99 J over = 6,86 J aligned at the equals sign, scrollWidth = clientWidth (276 px), formula right edge 308 px inside the card edge 319 px, page scrollWidth 360, no red KaTeX source. Opened fi and en captures; fi-easy measured identical.
-- Figures and the rest unchanged since my previous PASS.
+- own captures of preview/fi-easy/FY6-sovella.html, every box open: 390 px parts 1–44, all
+- 1280 px whole page, reduced (layout; the last part of the page is cut off in that overview)
+- fig-2 alone (ΔI label now clear of the line); figures 1, 3, 4 in the page
+- overlap, KaTeX-error and page-width probe at 390 and 1280 px; inline fraction collisions of the last round are gone
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Selkeä suomi 4 · accessibility 4

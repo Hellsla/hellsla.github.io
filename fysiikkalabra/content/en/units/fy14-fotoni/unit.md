@@ -267,7 +267,7 @@ Compare these results with your own worksheet.
 
 ## Key idea
 
-Each station shows a result that classical physics could not explain. Light gives and takes energy in **quanta** $hf$: the photoelectric effect, line spectra and the shape of the filament's spectrum all need Planck's constant. Electrons are particles with a fixed charge $e$ and a fixed ratio $e/m$. And single photons behave like particles when they are detected and like waves when they travel. This is the **wave–particle duality** of modern physics.
+Most stations show a result that classical physics could not explain; the electron-beam station shows the classical motion of a charged particle and gives the ratio $e/m$. Light gives and takes energy in **quanta** $hf$: the photoelectric effect, line spectra and the shape of the filament's spectrum all need Planck's constant. Electrons are particles with a fixed charge $e$ and a fixed ratio $e/m$. And single photons behave like particles when they are detected and like waves when they travel. This is the **wave–particle duality** of modern physics.
 
 The same physics is a tool in fusion research. A charged particle circles around a magnetic field line and slides along it. Your electron beam shows the circling part, because it moves perpendicular to the field. A tokamak bends the field lines into closed loops inside the vessel, so the hot plasma stays away from the walls. Spectrometers measure the light of the plasma: at ITER, spectroscopic instruments cover the range from visible light to X-rays and measure, for example, which impurities the plasma contains and the temperature of its ions.
 
