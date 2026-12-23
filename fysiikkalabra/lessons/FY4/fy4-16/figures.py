@@ -402,8 +402,6 @@ def ex_pulkka():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "kolme": kolme, "kitkatyo": kitkatyo, "esimerkki": esimerkki, "malli-laukku": malli_laukku,
-           "hissi-kuvaaja": hissi_kuvaaja, "ex-hissi": ex_hissi, "ex-pulkka": ex_pulkka}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ex-pulkka": "safe: situation picture of task fy4-16-L1-05; the slope angle is not to scale, no forces",
@@ -424,4 +422,5 @@ def kitka_tosi():
     finally: fbdspec.MIN_SHOWN = old
 
 
-FIGURES["kitka-tosi"] = kitka_tosi
+FIGURES = {"hero": hero, "kolme": kolme, "kitkatyo": kitkatyo, "esimerkki": esimerkki, "malli-laukku": malli_laukku,
+           "hissi-kuvaaja": hissi_kuvaaja, "ex-hissi": ex_hissi, "ex-pulkka": ex_pulkka, "kitka-tosi": kitka_tosi}

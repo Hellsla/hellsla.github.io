@@ -306,7 +306,6 @@ def ex_kaksi_koetta():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "ex-atwood": "safe: situation picture of task fy4-13-L2-04 (0,60 kg, a = 2,0 m/s2, heavier mass unknown); no forces",
@@ -351,4 +350,4 @@ def vaunut():
     return f.svg()
 
 
-FIGURES["vaunut"] = vaunut
+FIGURES = {"hero": hero, "tilanne": tilanne, "esimerkki": esimerkki, "atwood": atwood, "virhe": virhe, "malli-atwood": malli_atwood, "malli-ketju": malli_ketju, "karry-vt-points": karry_vt_points, "ex-atwood": ex_atwood, "ex-kaksi-koetta": ex_kaksi_koetta, "vaunut": vaunut}

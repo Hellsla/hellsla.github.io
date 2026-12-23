@@ -450,11 +450,6 @@ def opt_crate_back():
                          "alapinnasta ylös, yhtä pitkinä. Lisäksi hihnan kitkavoima F µ lähtee alapinnan takakulmasta taaksepäin eli vasemmalle.", "back")
 
 
-FIGURES = {"hero": hero, "curling": curling, "luistelijat": luistelijat, "systeemit": systeemit, "auto": auto, "kone": kone,
-           "anturit": anturit, "malli-lamppu": malli_lamppu,
-           "opt-cart-b-larger": opt_cart_b_larger, "opt-cart-a-larger": opt_cart_a_larger, "opt-cart-equal": opt_cart_equal,
-           "opt-crate-none": opt_crate_none, "opt-crate-fwd": opt_crate_fwd, "opt-crate-back": opt_crate_back,
-           "opt-cart-a-only": opt_cart_a_only, "opt-crate-both": opt_crate_both}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative: the chapter's opening illustration (a curling stone gliding after release)",
@@ -519,4 +514,8 @@ def karry_hevonen():
     return f.svg()
 
 
-FIGURES["karry-hevonen"] = karry_hevonen
+FIGURES = {"hero": hero, "curling": curling, "luistelijat": luistelijat, "systeemit": systeemit, "auto": auto, "kone": kone,
+           "anturit": anturit, "malli-lamppu": malli_lamppu,
+           "opt-cart-b-larger": opt_cart_b_larger, "opt-cart-a-larger": opt_cart_a_larger, "opt-cart-equal": opt_cart_equal,
+           "opt-crate-none": opt_crate_none, "opt-crate-fwd": opt_crate_fwd, "opt-crate-back": opt_crate_back,
+           "opt-cart-a-only": opt_cart_a_only, "opt-crate-both": opt_crate_both, "karry-hevonen": karry_hevonen}
