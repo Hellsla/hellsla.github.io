@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e36918203c3961c9
+CONTENT-HASH: e1dbc8f0bb9f75a9
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- None. Numbers carry units in LaTeX with thin spaces, colon division, decimal comma/point as per language, no malformed formulas.
+None.
 
 ## Checked
-- All [NEW/CHANGED] criteria texts in packet-en.md (s1 a-b, s3 b-c, s4 a/c, s5 a, s6 c, s8 d).
-- LaTeX units, spacing, operators, wording parity with the other language versions.
+- Changed Sovella lines of the delta for this language: wording, LaTeX and parity with fi, en, fi-easy (source diff; drawings unchanged).

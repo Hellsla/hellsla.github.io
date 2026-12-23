@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Activity",
+ "variantit": {
+  "lambda": {
+   "tilanne": {
+    "merkkiaine": "A hospital prepares a radioactive tracer for medical imaging. The decay constant is $\\lambda={{lam}}\\,\\text{1/s}$. At a certain moment there are $N={{N}}$ undecayed nuclei.",
+    "vuoto": "A leak in an underground pipe is searched for by adding a radioactive tracer to the water. The decay constant is $\\lambda={{lam}}\\,\\text{1/s}$. At a certain moment there are $N={{N}}$ undecayed nuclei.",
+    "tutkimus": "In a research laboratory radioactive nuclei have been produced in a sample. The decay constant is $\\lambda={{lam}}\\,\\text{1/s}$. At a certain moment there are $N={{N}}$ undecayed nuclei."
+   },
+   "kysymys": "Calculate the activity in $\\text{MBq}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{1/s}$, $N={{N}}$. Asked: the activity $A$ in $\\text{MBq}$.",
+    "**Principle.** Activity is the number of decays per second. It is proportional to the number of undecayed nuclei.",
+    "**Formula.** $A=\\lambda N$",
+    "**Conversions.** $1\\,\\text{Bq}=1\\,\\text{1/s}$ and $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Substitution.** $A={{lam}}\\,\\text{1/s}\\cdot{ {{N}} }\\cdot\\dfrac{1\\,\\text{MBq}}{10^{6}\\,\\text{1/s}}$",
+    "**Answer.** $A={{a}}\\,\\text{MBq}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{A}{\\lambda}=\\dfrac{ {{a}}\\cdot10^{6}\\,\\text{1/s} }{ {{lam}}\\,\\text{1/s} }\\approx{{N}}\\text{.}$"
+   ]
+  },
+  "puoliintumisaika": {
+   "tilanne": {
+    "merkkiaine": "A hospital prepares a radioactive tracer for medical imaging. The half-life is $T_{1/2}={{T}}\\,\\text{h}$. At a certain moment there are $N={{N}}$ undecayed nuclei.",
+    "vuoto": "A leak in an underground pipe is searched for by adding a radioactive tracer to the water. The half-life is $T_{1/2}={{T}}\\,\\text{h}$. At a certain moment there are $N={{N}}$ undecayed nuclei.",
+    "tutkimus": "In a research laboratory radioactive nuclei have been produced in a sample. The half-life is $T_{1/2}={{T}}\\,\\text{h}$. At a certain moment there are $N={{N}}$ undecayed nuclei."
+   },
+   "kysymys": "Calculate the activity in $\\text{MBq}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $T_{1/2}={{T}}\\,\\text{h}$, $N={{N}}$. Asked: the activity $A$ in $\\text{MBq}$.",
+    "**Principle.** Activity is the number of decays per second. It is proportional to the number of undecayed nuclei. The decay constant follows from the half-life.",
+    "**Formula.** $A=\\lambda N=\\dfrac{\\ln 2}{T_{1/2}}\\,N$",
+    "**Conversions.** $T_{1/2}={{T}}\\cdot3600\\,\\text{s}$, $1\\,\\text{Bq}=1\\,\\text{1/s}$ and $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Substitution.** $A=\\dfrac{ {{N}}\\cdot\\ln 2}{ {{T}}\\cdot3600\\,\\text{s} }\\cdot\\dfrac{1\\,\\text{MBq}}{10^{6}\\,\\text{1/s}}$",
+    "**Answer.** $A={{a}}\\,\\text{MBq}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\dfrac{A\\,T_{1/2}}{\\ln 2}\\approx{{N}}$, when $A={{a}}\\cdot10^{6}\\,\\text{1/s}$ and $T_{1/2}={{T}}\\cdot3600\\,\\text{s}$."
+   ]
+  },
+  "ytimet": {
+   "tilanne": {
+    "merkkiaine": "A hospital prepares a radioactive tracer for medical imaging. At a certain moment the activity of the tracer is $A={{A}}\\,\\text{MBq}$ and the decay constant is $\\lambda={{lam}}\\,\\text{1/s}$.",
+    "vuoto": "A leak in an underground pipe is searched for by adding a radioactive tracer to the water. At a certain moment the activity of the tracer is $A={{A}}\\,\\text{MBq}$ and the decay constant is $\\lambda={{lam}}\\,\\text{1/s}$.",
+    "tutkimus": "In a research laboratory radioactive nuclei have been produced in a sample. At a certain moment the activity of the sample is $A={{A}}\\,\\text{MBq}$ and the decay constant is $\\lambda={{lam}}\\,\\text{1/s}$."
+   },
+   "kysymys": "How many undecayed nuclei are there at that moment?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $A={{A}}\\,\\text{MBq}$, $\\lambda={{lam}}\\,\\text{1/s}$. Asked: the number of nuclei $N$.",
+    "**Principle.** Activity is the number of decays per second. It is proportional to the number of undecayed nuclei.",
+    "**Formula.** $A=\\lambda N$, so $N=\\dfrac{A}{\\lambda}$",
+    "**Conversions.** $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}=10^{6}\\,\\text{1/s}$.",
+    "**Substitution.** $N=\\dfrac{ {{A}}\\cdot10^{6}\\,\\text{1/s} }{ {{lam}}\\,\\text{1/s} }$",
+    "**Answer.** $N={{a}}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: $\\lambda N={{lam}}\\,\\text{1/s}\\cdot{ {{a}} }\\approx{{A}}\\cdot10^{6}\\,\\text{Bq}$."
+   ]
+  }
+ },
+ "virheet": {
+  "lambda-ei-mbq": "The result is in $\\text{Bq}$. For megabecquerels divide by a million: $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+  "lambda-jaettu": "The number of nuclei has been divided by the decay constant. Activity is their product: $A=\\lambda N$.",
+  "puoli-ei-ln2": "$\\ln 2$ is missing from the decay constant. It is $\\lambda=\\dfrac{\\ln 2}{T_{1/2}}$.",
+  "puoli-ei-tunnit": "The half-life is still in hours. Convert it to seconds: $1\\,\\text{h}=3600\\,\\text{s}$.",
+  "puoli-nurin": "The decay constant is upside down: it is $\\lambda=\\dfrac{\\ln 2}{T_{1/2}}$, not $\\dfrac{T_{1/2}}{\\ln 2}$.",
+  "ytimet-ei-mbq": "The activity is still in megabecquerels. Convert it: $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$."
+ }
+}

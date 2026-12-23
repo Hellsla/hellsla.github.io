@@ -1,0 +1,298 @@
+{
+ "v": 1,
+ "id": "fy9-r-akun-kesto",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-tasavirta"
+ ],
+ "taito": "akun-kapasiteetti",
+ "siemen": 20261510,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "ak-kesto",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q": {
+     "yksikko": "A*h",
+     "sn": 3
+    },
+    "i": {
+     "yksikko": "A",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "valot",
+     "alue": {
+      "q": [
+       "60.0",
+       "99.0"
+      ],
+      "i": [
+       "0.300",
+       "0.900"
+      ]
+     }
+    },
+    {
+     "id": "kylma",
+     "alue": {
+      "q": [
+       "60.0",
+       "99.0"
+      ],
+      "i": [
+       "3.00",
+       "5.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "q / i",
+    "yksikko": "h",
+    "sn": [
+     "q",
+     "i"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ak-tulo",
+     "kaava": "q * i"
+    },
+    {
+     "id": "ak-kaant",
+     "kaava": "i / q"
+    }
+   ],
+   "kuva": "pics/fy9/fy9-tasavirta-hero.webp"
+  },
+  {
+   "id": "ak-virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "q": {
+     "yksikko": "A*h",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "puhelin",
+     "alue": {
+      "q": [
+       "2.00",
+       "5.00"
+      ],
+      "t": [
+       "8.00",
+       "30.0"
+      ]
+     }
+    },
+    {
+     "id": "kuuloke",
+     "alue": {
+      "q": [
+       "0.300",
+       "0.900"
+      ],
+      "t": [
+       "5.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "q / t",
+    "yksikko": "mA",
+    "sn": [
+     "q",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ak-tulo-v",
+     "kaava": "q * t"
+    },
+    {
+     "id": "ak-ampeeri",
+     "kaava": "q / t"
+    }
+   ]
+  },
+  {
+   "id": "ak-kapasiteetti",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "i": {
+     "yksikko": "mA",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "anturi",
+     "alue": {
+      "i": [
+       "20.0",
+       "90.0"
+      ],
+      "t": [
+       "10.0",
+       "90.0"
+      ]
+     }
+    },
+    {
+     "id": "lamppu",
+     "alue": {
+      "i": [
+       "100",
+       "500"
+      ],
+      "t": [
+       "5.00",
+       "20.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "i * t",
+    "yksikko": "A*h",
+    "sn": [
+     "i",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "ak-milli",
+     "kaava": "i * t"
+    },
+    {
+     "id": "ak-jako",
+     "kaava": "i / t"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "ak-kesto",
+   "syote": {
+    "q": "70.0",
+    "i": "0.500"
+   },
+   "vastaus": "140"
+  },
+  {
+   "variantti": "ak-kesto",
+   "syote": {
+    "q": "60.0",
+    "i": "0.900"
+   },
+   "vastaus": "66.7"
+  },
+  {
+   "variantti": "ak-kesto",
+   "syote": {
+    "q": "99.0",
+    "i": "3.00"
+   },
+   "vastaus": "33.0"
+  },
+  {
+   "variantti": "ak-kesto",
+   "syote": {
+    "q": "85.0",
+    "i": "4.20"
+   },
+   "vastaus": "20.2"
+  },
+  {
+   "variantti": "ak-virta",
+   "syote": {
+    "q": "3.00",
+    "t": "15.0"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "ak-virta",
+   "syote": {
+    "q": "2.00",
+    "t": "8.00"
+   },
+   "vastaus": "250"
+  },
+  {
+   "variantti": "ak-virta",
+   "syote": {
+    "q": "0.600",
+    "t": "16.0"
+   },
+   "vastaus": "37.5"
+  },
+  {
+   "variantti": "ak-virta",
+   "syote": {
+    "q": "4.20",
+    "t": "27.0"
+   },
+   "vastaus": "156"
+  },
+  {
+   "variantti": "ak-kapasiteetti",
+   "syote": {
+    "i": "50.0",
+    "t": "40.0"
+   },
+   "vastaus": "2.00"
+  },
+  {
+   "variantti": "ak-kapasiteetti",
+   "syote": {
+    "i": "20.0",
+    "t": "10.0"
+   },
+   "vastaus": "0.200"
+  },
+  {
+   "variantti": "ak-kapasiteetti",
+   "syote": {
+    "i": "500",
+    "t": "20.0"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "ak-kapasiteetti",
+   "syote": {
+    "i": "250",
+    "t": "12.6"
+   },
+   "vastaus": "3.15"
+  }
+ ]
+}

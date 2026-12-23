@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "nimi": "Inclined plane: components of weight",
+ "variantit": {
+  "komponentti": {
+   "kysymys": "How large is the component $G_x$ of the weight along the slope?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $\\alpha={{alpha}}^\\circ$, $g={{g}}\\,\\text{m/s}^2$. Asked: the component $G_x$.",
+    "**Principle.** The weight $G=mg$ points straight down. It is split into a component along the slope and a component perpendicular to the slope. The angle between the weight and the perpendicular component is $\\alpha$.",
+    "**Formula.** $G_x=mg\\sin\\alpha$",
+    "**Conversions.** None needed: the mass is in kilograms and the angle in degrees.",
+    "**Substitution.** $G_x={{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2\\cdot\\sin {{alpha}}^\\circ$",
+    "**Answer.** $G_x={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** $G_x$ is smaller than the whole weight $mg$, and it grows as the slope gets steeper."
+   ],
+   "tilanne": {
+    "kelkka": "A sledge of mass $m={{m}}\\,\\text{kg}$ is sliding down an icy hill. The angle of inclination of the hill is $\\alpha={{alpha}}^\\circ$. There is no friction or air resistance, and $g={{g}}\\,\\text{m/s}^2$.",
+    "karry": "A cart of mass $m={{m}}\\,\\text{kg}$ is sliding down an inclined track. The angle of inclination of the track is $\\alpha={{alpha}}^\\circ$. There is no friction or air resistance, and $g={{g}}\\,\\text{m/s}^2$.",
+    "laatikko": "A box of mass $m={{m}}\\,\\text{kg}$ is sliding down a slippery loading ramp. The angle of inclination of the ramp is $\\alpha={{alpha}}^\\circ$. There is no friction or air resistance, and $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kuva_alt": "Left: a box slides on an inclined plane that makes the angle α with the horizontal. Right: the free-body diagram of the box: the weight G straight down, the normal force N perpendicular to the surface, outward, and the components of the weight, G_x along the slope and G_y perpendicular to the surface. The angle between the weight and the component G_y is α."
+  },
+  "tukivoima": {
+   "kysymys": "How large is the normal force?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $\\alpha={{alpha}}^\\circ$, $g={{g}}\\,\\text{m/s}^2$. Asked: the normal force $N$.",
+    "**Principle.** The body does not move or accelerate perpendicular to the slope. So the normal force is as large as the component $G_y$ of the weight in that direction.",
+    "**Formula.** $N=G_y=mg\\cos\\alpha$",
+    "**Conversions.** None needed: the mass is in kilograms and the angle in degrees.",
+    "**Substitution.** $N={{m}}\\,\\text{kg}\\cdot {{g}}\\,\\text{m/s}^2\\cdot\\cos {{alpha}}^\\circ$",
+    "**Answer.** $N={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** On a slope the normal force is smaller than the weight $mg$."
+   ],
+   "tilanne": {
+    "kelkka": "A sledge of mass $m={{m}}\\,\\text{kg}$ is sliding down an icy hill. The angle of inclination of the hill is $\\alpha={{alpha}}^\\circ$. There is no friction or air resistance, and $g={{g}}\\,\\text{m/s}^2$.",
+    "karry": "A cart of mass $m={{m}}\\,\\text{kg}$ is sliding down an inclined track. The angle of inclination of the track is $\\alpha={{alpha}}^\\circ$. There is no friction or air resistance, and $g={{g}}\\,\\text{m/s}^2$.",
+    "laatikko": "A box of mass $m={{m}}\\,\\text{kg}$ is sliding down a slippery loading ramp. The angle of inclination of the ramp is $\\alpha={{alpha}}^\\circ$. There is no friction or air resistance, and $g={{g}}\\,\\text{m/s}^2$."
+   },
+   "kuva_alt": "Left: a box slides on an inclined plane that makes the angle α with the horizontal. Right: the free-body diagram of the box: the weight G straight down, the normal force N perpendicular to the surface, outward, and the components of the weight, G_x along the slope and G_y perpendicular to the surface. The angle between the weight and the component G_y is α."
+  }
+ },
+ "virheet": {
+  "kt-vaihdettu": "You used the cosine. The angle between the weight and the perpendicular component $G_y$ is $\\alpha$, so the component $G_x$ along the slope is the side opposite to $\\alpha$: use the sine.",
+  "kt-massa": "You put the mass in place of the weight. The component is calculated from the weight $G=mg$, which is in newtons.",
+  "kt-paino": "This is the whole weight. The component along the slope is only part of it: multiply the weight by the sine of $\\alpha$.",
+  "kn-vaihdettu": "You used the sine. The normal force matches the component $G_y$ perpendicular to the slope, which is the side adjacent to $\\alpha$: use the cosine.",
+  "kn-paino": "This is the whole weight. On a slope the normal force is only as large as the component of the weight perpendicular to the slope.",
+  "kn-massa": "You put the mass in place of the weight. The component is calculated from the weight $G=mg$."
+ }
+}

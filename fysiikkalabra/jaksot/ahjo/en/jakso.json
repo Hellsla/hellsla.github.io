@@ -84,6 +84,8 @@
     "lesson_teacher": "For the teacher: preparation and timing",
     "lesson_time": "Timing",
     "lesson_prep": "Preparation",
+    "lesson_predict": "Prediction",
+    "lesson_decide": "Decide and give your reason",
     "lesson_levels": [
       "Try",
       "Modify",
@@ -157,6 +159,8 @@
     "lesson_n": "Lesson {n}",
     "lesson_of": "Lesson {n}/{m}",
     "lesson_open": "Open lesson {n}",
+    "lesson_timer": "10-minute timer",
+    "lesson_timer_href": "tyokalut/luokka/en/ajastin.html?min=10",
     "lesson_back": "Back to {t}",
     "lesson_prev": "Previous lesson",
     "lesson_next": "Next lesson",
@@ -391,7 +395,10 @@
           ],
           "peer": "Show your light to the person next to you. Try whose shell spreads the light most evenly, and swap one idea.",
           "goal": "You recognise the parts of a circuit and why an LED works only one way round.",
-          "safety_note": "A coin cell is dangerous if swallowed. Keep it on the table, never put it in your mouth and give it back to the teacher at the end of the lesson. Do not join the cell's terminals with metal, as the cell can heat up."
+          "safety_note": "A coin cell is dangerous if swallowed. Keep it on the table, never put it in your mouth and give it back to the teacher at the end of the lesson. Do not join the cell's terminals with metal, as the cell can heat up.",
+          "predict": "Predict before you turn the LED round: will it light the other way too?",
+          "decide": "Choose the material and shape of the case that you think spread the light best, and write your reason in the journal.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Set out the LEDs, coin cells and case materials on a table. Make one light yourself beforehand."}
         },
         {
           "title": "Working safely",
@@ -417,7 +424,10 @@
             "3d-tulostus",
             "onnettomuus"
           ],
-          "goal": "You know Ahjo's rules and how the space induction, the Makerspace licence and a device permit differ."
+          "goal": "You know Ahjo's rules and how the space induction, the Makerspace licence and a device permit differ.",
+          "predict": "Predict before you look which five things to do with safety you will find in the space.",
+          "decide": "Choose which hazard goes first on the instruction card, and write down why.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Agree which devices are introduced in this lesson and who gives permission to use them. Say before the lesson what may be photographed."}
         },
         {
           "title": "Basics of 3D modelling",
@@ -445,7 +455,10 @@
             "avaimenpera-pohja"
           ],
           "peer": "Show your unfinished model to the person next to you and ask one question you need help with.",
-          "goal": "You model an object from basic shapes and save it for printing."
+          "goal": "You model an object from basic shapes and save it for printing.",
+          "predict": "Predict how many millimetres will be left between the hole and the edge, and check it on the model.",
+          "decide": "Choose the place and size of the hole and write down why the key ring will hold with them.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Share the key fob base with the students and check their Tinkercad accounts. Agree where the STL files are saved."}
         },
         {
           "title": "A model to measure",
@@ -460,7 +473,8 @@
           "output": "The fit test result, your own lid or plug modelled, and its size checked with a test ring.",
           "output_plus": "A table of how the clearance depends on the print orientation.",
           "guides": [
-            "ahjo-3d-mallinnus"
+            "ahjo-3d-mallinnus",
+            "fy1-3"
           ],
           "needs": [
             "computer and Tinkercad",
@@ -476,7 +490,10 @@
             "sovitekoe"
           ],
           "goal": "You measure with a calliper and design a part with a suitable clearance.",
-          "wait": "If the printer is busy, measure the diameters of the fit test's pin and holes with a calliper and work out each ring's clearance. Meanwhile check your own model's dimensions in Tinkercad, and print the test ring when the printer is free."
+          "wait": "If the printer is busy, measure the diameters of the fit test's pin and holes with a calliper and work out each ring's clearance. Meanwhile check your own model's dimensions in Tinkercad, and print the test ring when the printer is free.",
+          "predict": "Predict before you try which ring the pin goes into snugly but without force.",
+          "decide": "Choose the clearance of your own lid or plug from the fit test, and write down why it suits its use.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Print the fit test beforehand and try the rings yourself. Have callipers and objects to measure ready."}
         },
         {
           "title": "From model to print",
@@ -491,7 +508,9 @@
           "output": "A printed beam, reasoned infill and orientation, and the load test result: how much the beam carried.",
           "output_plus": "A table comparing two beams: load per own mass.",
           "guides": [
-            "ahjo-3d-tulostus"
+            "ahjo-3d-tulostus",
+            "fy5-2",
+            "fy1-7"
           ],
           "needs": [
             "computer and PrusaSlicer",
@@ -510,7 +529,10 @@
             "kuormituskoe"
           ],
           "goal": "You slice a model and find out how infill and print orientation affect the beam's strength.",
-          "wait": "If the printer is busy, do the load test with a beam the teacher printed in advance. Meanwhile record from PrusaSlicer your own beam's print time and mass, and a guess whether it holds more or less. Your own beam is tested when it is ready."
+          "wait": "If the printer is busy, do the load test with a beam the teacher printed in advance. Meanwhile record from PrusaSlicer your own beam's print time and mass, and a guess whether it holds more or less. Your own beam is tested when it is ready.",
+          "predict": "Predict before the test how much the beam will carry.",
+          "decide": "Decide which infill and print orientation you would use for the beam, and write down your reason. You can try your choice at the Modify level.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Print a comparison beam beforehand and try the load test yourself. Have the piles of books, bags and loads ready."}
         },
         {
           "title": "Judging and fixing a print",
@@ -525,7 +547,8 @@
           "output": "A before and after comparison: measurements and a photo of both versions, and a conclusion on whether the setting change improved the print.",
           "output_plus": "An illustrated defect guide: the defect, the cause and the fix.",
           "guides": [
-            "ahjo-3d-tulostus"
+            "ahjo-3d-tulostus",
+            "fy1-3"
           ],
           "needs": [
             "prints from the error box",
@@ -538,12 +561,16 @@
           ],
           "starters": [
             "kalibrointikuutio",
-            "ennen-jalkeen"
+            "ennen-jalkeen",
+            "vertaispalaute"
           ],
-          "peer": "Tell another pair about one failure and one success: what did you change and what happened?",
+          "peer": "Tell another pair about one failure and one success: what did you change and what happened? Write two observations and one question about the other pair's work on the card.",
           "goal": "You recognise print defects and check by measuring whether a fix improved the print.",
           "wait": "If the printer is busy, measure the class's earlier test cubes at the same points and compare them with the model. Work out from the measurements which setting is worth changing, and record a prediction before your own print.",
-          "safety_note": "Remove a print as the teacher shows only once the bed has cooled. Do not reach into the printer while it moves."
+          "safety_note": "Remove a print as the teacher shows only once the bed has cooled. Do not reach into the printer while it moves.",
+          "predict": "Before you measure, predict how much one dimension of your print differs from the model.",
+          "decide": "Choose one setting you would change and the spot you will measure, and write down why.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Collect failed prints in the box of mistakes. Have callipers ready and make sure there is printing time for the test piece."}
         },
         {
           "title": "Circuits and components",
@@ -552,25 +579,30 @@
           "start": "Connect an LED and a 330 Ω resistor on the breadboard as in the wiring picture and take the wires to the Arduino's 5V and GND pins. The LED lights when you plug in the USB cable. No program is needed.",
           "levels": {
             "try": "Build the circuit as in the wiring picture. Always make changes with the USB cable unplugged.",
-            "modify": "Add a second LED first in series and then in parallel. In parallel each LED gets its own 330 Ω resistor. In which circuit do the LEDs shine brighter, and why?",
+            "modify": "Add a second LED first in series and then in parallel. In parallel each LED gets its own 330 Ω resistor. In which circuit do the LEDs shine brighter, and why? Finally, replace the 330 Ω resistor in one branch with a 1 kΩ resistor and compare the brightness.",
             "challenge": "Size the series resistor with Ohm's law and compare the measured current with your calculation."
           },
           "output": "A working LED circuit and an observation of the difference between series and parallel.",
           "output_plus": "The series resistor worked out with Ohm's law and the matching measured current.",
           "guides": [
             "ahjo-led-piiri",
-            "fy6-3"
+            "fy6-3",
+            "fy6-4"
           ],
           "needs": [
             "Arduino Uno and USB cable (as a power source only)",
             "breadboard and 4–6 wires",
-            "two LEDs and two 330 Ω resistors",
-            "multimeter for the challenge"
+            "two red LEDs and two 330 Ω resistors",
+            "multimeter for the challenge",
+            "a 1 kΩ resistor"
           ],
           "safety": [
             "elektroniikka"
           ],
-          "goal": "You connect an LED and a series resistor and explain the difference between series and parallel circuits."
+          "goal": "You connect an LED and a series resistor and explain the difference between series and parallel circuits.",
+          "predict": "Predict before you connect it how the LED's brightness would change with a larger resistor.",
+          "decide": "Choose the resistor you would use for your own indicator light, and explain how a larger resistor affects the current and the brightness.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Build one circuit as an example and set out the parts for each pair."}
         },
         {
           "title": "Measuring with a multimeter",
@@ -578,29 +610,36 @@
           "text": "Measuring voltage, current and resistance connected the right way.",
           "start": "Measure the voltage of a new and a used AA battery. Which is which?",
           "levels": {
-            "try": "Connect an LED and a 330 Ω resistor to the battery holder. Measure the voltage by connecting the multimeter in parallel with the battery and the current by connecting it in series in the circuit on the mA range. Then estimate the battery life: the capacity in milliampere-hours divided by the current in milliamperes gives the hours. The result is a rough estimate, because a battery's real capacity depends on the current and the temperature, and its voltage drops as it runs down.",
-            "modify": "Choose a device yourself, such as an LED, a motor or a buzzer, and measure its current in different situations.",
-            "challenge": "Measure the current with a motor or a buzzer too and compare the estimates. Think about why the real life can differ from the estimate."
+            "try": "Connect an LED and a 330 Ω resistor to the battery holder. Measure the voltage by connecting the multimeter in parallel with the battery and the current by connecting it in series in the circuit on the mA range. Then estimate the battery life: the capacity in milliampere-hours divided by the current in milliamperes gives the hours. The result is a rough estimate, because a battery's real capacity depends on the current and the temperature, and its voltage drops as it runs down. Compare your prediction with the calculated estimate.",
+            "modify": "Choose a device yourself, such as an LED or a buzzer, and measure its current in different situations.",
+            "challenge": "Measure the current with a buzzer too and compare the estimates. Think about why the real life can differ from the estimate."
           },
           "output": "Voltage and current measurements with units, and a rough estimate of how many hours the battery would last.",
           "output_plus": "Estimates for several devices and a reflection on why an estimate is not an exact forecast.",
           "guides": [
-            "fy6-2"
+            "ahjo-yleismittari",
+            "fy6-2",
+            "fy6-9"
           ],
           "needs": [
             "multimeter",
-            "a new and a used AA battery",
+            "a new and a used AA battery to measure, two good AA batteries for the battery holder",
             "battery holder for 2 × AA with wires",
-            "LED and 330 Ω resistor"
+            "red LED and 330 Ω resistor",
+            "3 V active buzzer"
           ],
           "safety": [
             "elektroniikka"
           ],
           "starters": [
-            "pariston-kesto"
+            "pariston-kesto",
+            "itsearviointi"
           ],
           "goal": "You measure voltage and current with a multimeter connected the right way and estimate a battery's life.",
-          "safety_note": "Measure voltage by connecting the meter in parallel with the part you measure. Measure current only by connecting the meter in series in the circuit. Never connect a meter set to a current range straight across the battery's terminals: that is a short circuit and can blow the meter's fuse."
+          "safety_note": "Measure voltage by connecting the meter in parallel with the part you measure. Measure current only by connecting the meter in series in the circuit. Never connect a meter set to a current range straight across the battery's terminals: that is a short circuit and can blow the meter's fuse.",
+          "predict": "Predict before you measure how many hours the battery could keep the LED lit.",
+          "decide": "Explain why the meter is in series when you measure current.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Check that the meters and the fuses of their current ranges work. Sort new and used batteries."}
         },
         {
           "title": "A first Arduino program",
@@ -626,7 +665,10 @@
             "elektroniikka"
           ],
           "peer": "Show your light rhythm to a partner. Can they tell what it shows?",
-          "goal": "You program an Arduino output pin and change the program's timing."
+          "goal": "You program an Arduino output pin and change the program's timing.",
+          "predict": "Predict before you upload how the light changes when you make the delay number smaller.",
+          "decide": "Choose the delays of your own light rhythm and explain why just those.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Install the Arduino IDE on the computers and check that Blink uploads."}
         },
         {
           "title": "Sensors and inputs",
@@ -641,7 +683,9 @@
           "output": "Sensor readings in the serial plotter and your own device that reacts to the sensor.",
           "output_plus": "A calibrated series of measurements and a graph with units.",
           "guides": [
-            "ahjo-sarjaplotteri"
+            "ahjo-sarjaplotteri",
+            "fy6-4",
+            "fy1-4"
           ],
           "needs": [
             "Arduino Uno and USB cable",
@@ -655,7 +699,10 @@
           "starters": [
             "sarjaplotteri"
           ],
-          "goal": "You read a sensor with an analogue input and interpret the readings in the serial plotter."
+          "goal": "You read a sensor with an analogue input and interpret the readings in the serial plotter.",
+          "predict": "Before you cover the sensor, predict the reading in room light and when it is covered.",
+          "decide": "From your own measurements, choose a threshold below which a reading means dark, and give your reason.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Upload the serial plotter sketch and try the circuit yourself beforehand."}
         },
         {
           "title": "Motors and actuators",
@@ -671,7 +718,8 @@
           "output_plus": "A light-following servo.",
           "guides": [
             "ahjo-servo",
-            "fy7-4"
+            "fy7-4",
+            "fy5-1"
           ],
           "needs": [
             "Arduino Uno and USB cable",
@@ -682,7 +730,10 @@
             "elektroniikka"
           ],
           "peer": "Develop another pair's figure further: add one movement and note in your project diary whose work you built on.",
-          "goal": "You control a servo with a program and a potentiometer."
+          "goal": "You control a servo with a program and a potentiometer.",
+          "predict": "Predict which position the servo turns to when the knob is halfway.",
+          "decide": "Choose the angles of your mechanism and the length of its arm, and give your reason.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Try the Knob example yourself. Have cardboard and tape ready."}
         },
         {
           "title": "Getting the robot moving",
@@ -771,7 +822,10 @@
             "tyokalut"
           ],
           "peer": "Add one idea you did not choose to the class's shared idea bank. Someone else may need it.",
-          "goal": "You plan a small device: the problem, the measure of success and the supplies."
+          "goal": "You plan a small device: the problem, the measure of success and the supplies.",
+          "predict": "Predict which part of the mini project will turn out hardest.",
+          "decide": "Choose the problem and the measure of success, and decide what you leave out. Write your reasons in the journal.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Put the mini project options and the students' earlier work on show. Set aside time for approving the plans."}
         },
         {
           "title": "Mini project",
@@ -802,7 +856,10 @@
           ],
           "peer": "A short show and tell halfway through the lesson: show your unfinished device and ask one question you need help with.",
           "goal": "You build, test and improve your own device for one development round.",
-          "wait": "If the printer is busy, make a cardboard or tape version of the part and test the rest of the device with it. Record what the printed part has to withstand or fit."
+          "wait": "If the printer is busy, make a cardboard or tape version of the part and test the rest of the device with it. Record what the printed part has to withstand or fit.",
+          "predict": "Before the test, predict what your measure will show.",
+          "decide": "From the test, choose one change and write down why that one.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Gather the supplies for each group according to their plans and agree the printing order."}
         },
         {
           "title": "Presentation and self-assessment",
@@ -830,7 +887,14 @@
           ],
           "safety_note": "At the show your device is close to the audience. Check that it has no hot parts, sharp edges or loose wires.",
           "peer": "Try two other people's devices and leave each one a compliment and one idea for improvement.",
-          "goal": "You present your work and assess your own learning."
+          "goal": "You present your work and assess your own learning.",
+          "starters": [
+            "itsearviointi",
+            "vertaispalaute"
+          ],
+          "predict": "Predict what the audience will ask about your device first.",
+          "decide": "Choose how you present and one result you will show, and give your reason.",
+          "teacher": {"time": "Start now 10 min, prediction and decision 5 min, Try 20 min, Modify or Challenge yourself 25 min, wrap-up 10 min, tidying up 5 min.", "prep": "Agree the order of presentations and the presentation spots. Print the self-assessment and peer feedback templates or share them as files."}
         }
       ],
       "final": {
@@ -890,7 +954,7 @@
           "trying out and developing solutions",
           "documenting the work and assessing your own learning"
         ],
-        "note": "Technical flair or a working device alone does not decide the assessment. A failed attempt can also show excellent skills when the design, the testing and the decisions are justified. The assessment is a draft, and the teacher decides on the weighting."
+        "note": "Technical flair or a working device alone does not decide the assessment. A failed attempt can also show excellent skills when the design, the testing and the decisions are justified. The assessment is a draft, and the teacher decides on the weighting.", "criteria": {"caption": "What good skills look like", "head": ["Criterion", "Good level", "Evidence"], "rows": [["Working safely", "You disconnect the power before changing the wiring, test a robot first with the wheels in the air and return the batteries.", "The teacher's observation, licence points 1–5"], ["Accurate making", "You measure with a calliper, give the dimension with its unit and compare it with the model.", "The measurements of lessons 4 and 6"], ["Electricity and measuring", "You connect the meter correctly without help and explain the difference between series and parallel connections.", "The measurements of lesson 8, an oral question"], ["Programming", "You change a ready-made program and say what the change did.", "The programs of lessons 9–11"], ["Trying and developing", "You predict, test, make one reasoned change and test again.", "The development round of the mini project"], ["Documenting", "You make a dated entry for every lesson: goal, decision and next step.", "Project journal"]]}
       }
     },
     {
@@ -2217,6 +2281,16 @@
       "courses": [
         "AHJO1",
         "AHJO2"
+      ]
+    },
+    {
+      "id": "ahjo-yleismittari",
+      "category": "elektroniikka",
+      "title": "Multimeter: voltage and current",
+      "text": "You measure a battery's voltage and an LED circuit's current and estimate how long the battery lasts.",
+      "status": "draft",
+      "courses": [
+        "AHJO1"
       ]
     },
     {
@@ -3929,6 +4003,18 @@
       "id": "testisuunnitelma",
       "file": "testisuunnitelma.csv",
       "title": "Test plan template (CSV)",
+      "note": "spreadsheet template"
+    },
+    {
+      "id": "itsearviointi",
+      "file": "itsearviointi.csv",
+      "title": "Self-assessment: the licence skills list (CSV)",
+      "note": "spreadsheet template"
+    },
+    {
+      "id": "vertaispalaute",
+      "file": "vertaispalaute.csv",
+      "title": "Peer feedback card (CSV)",
       "note": "spreadsheet template"
     },
     {

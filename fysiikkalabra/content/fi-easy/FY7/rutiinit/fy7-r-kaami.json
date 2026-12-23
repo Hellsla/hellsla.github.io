@@ -1,0 +1,42 @@
+{
+ "v": 1,
+ "nimi": "Käämin magneettikenttä",
+ "variantit": {
+  "kentta": {
+   "tilanne": {
+    "labra": "Pitkässä käämissä on ${{N}}$ kierrosta, sen pituus on ${{l}}\\,\\text{cm}$ ja siinä kulkee virta ${{i}}\\,\\text{A}$."
+   },
+   "kysymys": "Mikä on magneettivuon tiheys käämin sisällä? Vastaa yksikössä $\\text{mT}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $l={{l}}\\,\\text{cm}$, $I={{i}}\\,\\text{A}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: magneettivuon tiheys $B$.",
+    "**Periaate.** Pitkän käämin sisällä kenttä on lähes sama joka kohdassa. Se riippuu virrasta ja kierrosten määrästä metriä kohti.",
+    "**Kaava.** $B=\\mu_0\\dfrac{N}{l}I$",
+    "**Muunnokset.** Pituus on senttimetreinä: $1\\,\\text{cm}=0{,}01\\,\\text{m}$.",
+    "**Laskeminen.** $B=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot\\dfrac{ {{N}} }{ {{l}}\\cdot0{,}01\\,\\text{m}}\\cdot{{i}}\\,\\text{A}$",
+    "**Vastaus.** $B={{a}}\\,\\text{mT}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Käämin kenttä on paljon vahvempi kuin suoran johtimen kenttä senttimetrin päässä, kun virta on sama."
+   ],
+   "kuva_alt": "Pitkä käämi. Yläpuolella oleva viiva näyttää käämin pituuden. Alanuoli näyttää virran ja sisällä oleva nuoli magneettikentän."
+  },
+  "virta": {
+   "tilanne": {
+    "labra": "Pitkässä käämissä on ${{N}}$ kierrosta ja sen pituus on ${{l}}\\,\\text{cm}$."
+   },
+   "kysymys": "Kuinka suuri virta tarvitaan, jotta magneettivuon tiheys käämin sisällä on ${{B}}\\,\\text{mT}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $N={{N}}$, $l={{l}}\\,\\text{cm}$, $B={{B}}\\,\\text{mT}$, $\\mu_0=4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. Kysytty: virta $I$.",
+    "**Periaate.** Pitkän käämin sisällä kenttä on lähes sama joka kohdassa. Se riippuu virrasta ja kierrosten määrästä metriä kohti.",
+    "**Kaava.** $B=\\mu_0\\dfrac{N}{l}I\\;\\Rightarrow\\; I=\\dfrac{Bl}{\\mu_0 N}$",
+    "**Muunnokset.** $1\\,\\text{cm}=0{,}01\\,\\text{m}$ ja $1\\,\\text{mT}=0{,}001\\,\\text{T}$.",
+    "**Laskeminen.** $I=\\dfrac{ {{B}}\\cdot0{,}001\\,\\text{T}\\cdot{{l}}\\cdot0{,}01\\,\\text{m}}{4\\pi\\cdot10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}\\cdot{{N}}}$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tällaisia virtoja saadaan koulun ja teollisuuden virtalähteistä."
+   ],
+   "kuva_alt": "Pitkä käämi. Yläpuolella oleva viiva näyttää käämin pituuden. Alanuoli näyttää virran ja sisällä oleva nuoli magneettikentän."
+  }
+ },
+ "virheet": {
+  "kentta-cm": "Muunna käämin pituus metreiksi ennen sijoitusta.",
+  "virta-N-puuttuu": "Kierrosten lukumäärä kuuluu nimittäjään: mitä enemmän kierroksia, sitä pienempi virta riittää."
+ }
+}

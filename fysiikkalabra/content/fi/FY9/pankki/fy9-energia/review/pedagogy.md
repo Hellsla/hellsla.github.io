@@ -1,5 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: dc94180a4d9031d0
+CONTENT-HASH: 981fb379da41f8aa
+
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
 None.
@@ -8,4 +10,4 @@ None.
 None.
 
 ## Checked
-Combined bank after the merge: the p-1 wording (support force equal in size to the weight, motion horizontal) does not give the answer away. The new mistake hints (p-8, p-13, p-22, p-23, p-28; reviewed with PR 1893) each name what to check (direction of division, unit, weight or mass) without giving the answer.
+p-13 and p-23 review link fy2-3 teaches kWh; p-22 feedback matches value 0.03 (0.030 MJ). fi, en, fi-easy.

@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Liukukitka vaakasuoralla alustalla",
+ "variantit": {
+  "lk-f": {
+   "tilanne": {
+    "laatikko": "Laatikkoa vedetään vaakasuoralla lattialla. Vetävä voima on vaakasuora. Nopeus pysyy samana. Laatikon massa on ${{m}}\\,\\text{kg}$ ja liukukitkakerroin ${{mu}}$.",
+    "kelkka": "Kelkkaa vedetään vaakasuoralla lumella. Vetävä voima on vaakasuora. Nopeus pysyy samana. Kelkan massa on ${{m}}\\,\\text{kg}$ ja liukukitkakerroin ${{mu}}$."
+   },
+   "kysymys": "Laske liukukitka.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\mu={{mu}}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: liukukitka $F_\\mu$.",
+    "**Periaate.** Kappale ei liiku ylös eikä alas. Siksi tukivoima $N$ on yhtä suuri kuin paino $G=mg$.",
+    "**Kaava.** $F_\\mu=\\mu N=\\mu mg$",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Laskeminen.** $F_\\mu={{mu}}\\cdot{{m}}\\,\\text{kg}\\cdot{{g}}\\,\\text{m/s}^{2}$",
+    "**Vastaus.** $F_\\mu={{a}}\\,\\text{N}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kitka on pienempi kuin paino, koska $\\mu<1$."
+   ],
+   "kuva_alt": "Laatikko vaakasuoralla lattialla. Vetävä voima F eteen, liukukitka F mu taakse, tukivoima N ylös ja paino G alas."
+  },
+  "lk-m": {
+   "tilanne": {
+    "laatikko": "Laatikkoa vedetään vaakasuoralla lattialla vaakasuoralla voimalla ${{F}}\\,\\text{N}$. Nopeus pysyy samana. Liukukitkakerroin on ${{mu}}$.",
+    "kelkka": "Kelkkaa vedetään vaakasuoralla lumella vaakasuoralla voimalla ${{F}}\\,\\text{N}$. Nopeus pysyy samana. Liukukitkakerroin on ${{mu}}$."
+   },
+   "kysymys": "Laske kappaleen massa.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F={{F}}\\,\\text{N}$, $\\mu={{mu}}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: massa $m$.",
+    "**Periaate.** Nopeus pysyy samana. Siksi vetävä voima on yhtä suuri kuin kitka.",
+    "**Kaava.** $F=F_\\mu=\\mu mg\\;\\Rightarrow\\;m=\\dfrac{F}{\\mu g}$",
+    "**Muunnokset.** $\\text{N}=\\text{kg}\\cdot\\text{m/s}^{2}$, joten tulos on kilogrammoina.",
+    "**Laskeminen.** $m=\\dfrac{ {{F}}\\,\\text{N} }{ {{mu}}\\cdot{{g}}\\,\\text{m/s}^{2} }$",
+    "**Vastaus.** $m={{a}}\\,\\text{kg}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Kun lasket $\\mu mg$ tällä massalla, saat annetun voiman."
+   ],
+   "kuva_alt": "Laatikko vaakasuoralla lattialla. Vetävä voima F eteen, liukukitka F mu taakse, tukivoima N ylös ja paino G alas."
+  },
+  "lk-veto": {
+   "tilanne": {
+    "laatikko": "Laatikkoa vedetään vaakasuoralla lattialla. Massa on ${{m}}\\,\\text{kg}$, liukukitkakerroin ${{mu}}$ ja kiihtyvyys ${{k}}\\,\\text{m/s}^{2}$.",
+    "kelkka": "Kelkkaa vedetään vaakasuoralla lumella. Massa on ${{m}}\\,\\text{kg}$, liukukitkakerroin ${{mu}}$ ja kiihtyvyys ${{k}}\\,\\text{m/s}^{2}$."
+   },
+   "kysymys": "Laske vaakasuora vetävä voima.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $\\mu={{mu}}$, $a={{k}}\\,\\text{m/s}^{2}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: vetävä voima $F$.",
+    "**Periaate.** Newtonin II laki: kokonaisvoima on $ma$. Kokonaisvoima on vetävä voima miinus kitka.",
+    "**Kaava.** $F-F_\\mu=ma\\;\\Rightarrow\\;F=\\mu mg+ma$",
+    "**Muunnokset.** Muunnoksia ei tarvita.",
+    "**Laskeminen.** $F={{mu}}\\cdot{{m}}\\cdot{{g}}\\,\\text{N}+{{m}}\\cdot{{k}}\\,\\text{N}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Vetävä voima on suurempi kuin kitka, koska kappale kiihtyy."
+   ],
+   "kuva_alt": "Laatikko vaakasuoralla lattialla. Vetävä voima F eteen, liukukitka F mu taakse, tukivoima N ylös ja paino G alas."
+  }
+ },
+ "virheet": {
+  "lk-f-ei-g": "Massa ei ole voima. Tukivoima on $N=mg$, joten $g$ puuttuu.",
+  "lk-f-paino": "Tämä on paino. Kitka on vain $\\mu$ kertaa tukivoima: $F_\\mu=\\mu N$.",
+  "lk-m-ei-g": "$F/\\mu$ on voima eikä massa. Jaa myös luvulla $g$.",
+  "lk-m-kertolasku": "Kitkakertoimella jaetaan: $m=F/(\\mu g)$.",
+  "lk-veto-ei-kiihtyvyytta": "Tämä on vain kitka. Lisää vielä $ma$.",
+  "lk-veto-ei-kitkaa": "Tämä on vain $ma$. Lisää vielä kitka $\\mu mg$."
+ }
+}
