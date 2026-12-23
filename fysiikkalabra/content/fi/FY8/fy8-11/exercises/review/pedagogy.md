@@ -1,22 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: 570893d762371f20
+VERDICT: PASS
+CONTENT-HASH: f8c242a147aeb278
 
 ## Blocking
-- exercises/exercises.json:332 (figure `fy8-11/sidosenergia-luku`; description in lessons/FY8/fy8-11/figures.py:68-71) — L2-09 asks for E_B/A at A = 200 and A = 100, but the description gives no values, only the shape, so a student who cannot see the figure cannot do the task — add readings to the description, e.g. A = 60: 8,8; 100: 8,7; 150: 8,3; 200: 7,9; 240: 7,6 MeV (the data, not the 160 MeV answer). The lesson's Tarkista uses the same figure and reads A = 118 and 236: leave those out, or make a task variant.
 
 ## Polish
-- exercises.json:434 — a 5 h fission product "in interim storage" is physically implausible (science reviewer's call) — "Laboratoriossa tutkitaan erään lyhytikäisen fissiotuotteen näytettä."
-- exercises.json:370 — "Aika $t$ lasketaan noin $10$ vuotta poiston jälkeen" — "Ajan $t$ nollakohta on noin $10$ vuotta poiston jälkeen."
-- solutions.md:533 — "Kaksi ... pistettä ... antaa" — "antavat".
-- solutions.md:154 — "ja $E = Q$ josta" — "Yhden reaktion energia on $E = Q$. Tästä saadaan".
-- solutions.md:542 — internal id "tehtävää L3-01" in student text; drop the parenthesis. L3-03 is also light for level 3 (one formula); counts still hold without it.
+- exercises/solutions.md:154 — "ja $E = Q$ josta" — "Yhden reaktion energia on $E = Q$. Tästä saadaan".
+- exercises/solutions.md:533 — subject-verb agreement in the two-point check, if "antaa" still follows "Kaksi ... pistettä" — "antavat".
+- exercises/solutions.md:542 — internal id "tehtävää L3-01" in student text — drop the parenthesis.
 
 ## Checked
-- Read the whole packet (exercises.json, solutions.md, brief).
-- Counts 8/9/6 = 23; minimums met.
-- No task repeats the worked example; goals covered (reactor, fusion, Finnish plants, Onkalo).
-- Multiple-choice distractors are misconceptions; feedback repairs them.
-- Data tasks L2-05, L2-06, L3-04 require use of the data.
-- Solutions are followable step by step.
-- L2-09 figure viewed at 360 px: legible, readings 7,9 and 8,7 obtainable.
-- fy8-9/aktiivisuus judged from its description only; no other captures viewed.
+- Delta review: read the fi packet (header, brief, previous report, diff, figure section) and, for en and fi-easy, the diff and figure parts (command output was partly truncated; not every hunk or the full previous report re-read).
+- Previous Blocking fixed: the sidosenergia-luku description now gives 60: 8.8; 100: 8.7; 150: 8.3; 200: 7.9; 240: 7.6 MeV.
+- L2-09 is solvable from the description; the 160 MeV answer and the lesson check's A = 118 and 236 are not given.
+- New answer 4.53 kg and the significant-figure lines are consistent.
+- New short-lived-sample context for the fy8-9 activity task removes the implausible interim-storage wording; the half-life is still read from data.
+- New numeric-mistake feedback guides without giving the answer.
+- No captures viewed; lesson, inquiry and simulation not opened.

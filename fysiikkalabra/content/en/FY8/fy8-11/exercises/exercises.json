@@ -431,7 +431,7 @@
     "reasoning"
    ],
    "figure": "fy8-9/aktiivisuus",
-   "text": "Spent nuclear fuel is cooled in an interim storage before final disposal in Onkalo. The figure shows the activity of a sample of one fission product in the storage as a function of time. The values are example values. Assume that the activity of the sample follows the decay law also beyond the figure, and that the sample can be handled safely once its activity has fallen to $0.1\\,\\%$ of the initial value.\n\na) Read the half-life of the nuclide from the graph.\n\nb) How long does it take for the activity to fall to $0.1\\,\\%$ of its initial value?\n\nThe answer box takes the time of part b) in hours.",
+   "text": "A short-lived sample's activity is measured in a nuclear power plant laboratory. The figure shows the activity of a sample of one short-lived radionuclide as a function of time. The values are example values. Assume that the activity of the sample follows the decay law also beyond the figure, and that the sample can be handled safely once its activity has fallen to $0.1\\,\\%$ of the initial value.\n\na) Read the half-life of the nuclide from the graph.\n\nb) How long does it take for the activity to fall to $0.1\\,\\%$ of its initial value?\n\nThe answer box takes the time of part b) in hours.",
    "answer": 50,
    "unit": "h",
    "tolerance": 0.05

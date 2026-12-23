@@ -1,23 +1,20 @@
-VERDICT: FAIL
-CONTENT-HASH: 1e8e4c02fa330d49
+VERDICT: PASS
+CONTENT-HASH: 770538296068b525
 
 ## Blocking
-- exercises/exercises.json:308 (L2-08, first reason's feedback) — B: "the same energy is needed to break the nucleus into parts" holds only for splitting into separate nucleons. The option's "parts" are the product nuclei: C-12 → 3 He-4 needs 7.3 MeV, not 92 MeV, and U-235 fission releases energy, as the next feedback says. Fix: "…to break the nucleus into separate nucleons." Same condition at exercises/solutions.md:538.
-- exercises/solutions.md:432 (L1-08) — A: "three significant figures like the conversion factor", but 1.602 has four. Fix: "like the energy 200 MeV".
-- exercises/solutions.md:143 (L2-01) and :341 (L3-01) — A: "two significant figures like the power 4300 MW" breaks the guardrail that a rated value's trailing zeros are significant (four here). L2-01's stored answer is 1.51 kg, its solution says 1.5 kg. Fix: 1.51 kg; L3-01 4.53 kg, three figures as in 200 MeV (also exercises.json).
+(none)
 
 ## Polish
-- exercises/solutions.md:627 (L2-09) — 160 MeV is of the order of hundreds of millions of electronvolts, not millions.
-- exercises/exercises.json:434 (L3-06) — a fission product with a 5 h half-life has decayed long before the fuel reaches interim storage; say "a fresh sample" or drop the storage.
-- Figure fy8-11/sidosenergia-luku — the description gives no readings, so L2-09 cannot be done without seeing it; add a few points other than A = 100 and 200.
-- answers.py:30 — the comment says 8,95e37; the value is 8,94e37.
+- exercises/solutions.md:143 (L2-01) — "three significant figures, as in the time 365 d": a time span the task sets is exact by the guardrail, so it is not strictly the limiting datum. 1.51 kg is right to three figures; "three figures are enough" would be a better reason.
+- lessons/FY8/fy8-11/answers.py — two stale comments: L3-01 "4,53 kg -> 4,5 kg" (the answer is now 4,53) and L3-02 "8,95e37" (the value is 8,94e37).
 
 ## Checked
-- Read all exercise and solution text. The course rules, answers.py, figure code and guardrails are identical to the Finnish packet's by diff and were read there.
-- The packet's exercise brief is empty in English; notation was judged against the Finnish brief.
+- Read the English diff and previous report, the changed tasks and the L3-06 solution. Course rules, brief, figure code and guardrails were read in the Finnish packet only; unchanged tasks were not re-read.
+- Previous blocking items, all fixed: L2-08 feedback and solution now say separate nucleons; L1-08 rounding refers to 200 MeV; L2-01 is 1.51 kg and L3-01 4.53 kg in both the solution and exercises.json.
+- Searched the set for the old wordings and the old values 1.5 kg and 4.5 kg: none left.
+- Recomputed with own formulas: L2-01 1.5087 kg, L3-01 4.5257 kg, L1-08 3.204e-11 J, L3-02 8.944e37 1/s, L3-03 2.402e5 a, L3-06 49.83 h.
+- Mistake values: 9000 = 1000·0.90·10, 387.4 = 1000·0.90^9, 1.746e-5 kg = time left in days, 241 = ten halvings in thousands of years; each feedback fits.
+- answers.py run: every stored numeric answer agrees within its tolerance; the numeric answers are the same in the three languages.
+- L3-06 new setting (laboratory sample, 5 h half-life) is realistic and agrees with its solution.
+- L2-09 figure description now gives readings at A = 60, 100, 150, 200 and 240 (Finnish generator read; figure not re-rendered).
 - Hash the same at start and end.
-- All 19 numeric answers recomputed from the task data with own formulas: all within tolerance; the English data equal the Finnish.
-- L3-04 own least squares: 30.3 a and 249.7 a. L3-05: 1536 MW, 1029 MW, 543 kg, 1.54·10⁶ t.
-- L2-08: 12 · (7.074 − 7.680) = −7.27 MeV.
-- Choice tasks: exactly one correct option each; the mistake values match their feedback.
-- Both graphs rendered from the Finnish generators, without LaTeX labels: the readings the tasks need can be made.

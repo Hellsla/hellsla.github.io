@@ -1,21 +1,18 @@
-VERDICT: FAIL
-CONTENT-HASH: bbb26f9a2fd4a0dd
+VERDICT: PASS
+CONTENT-HASH: d817987e0ba91575
 
 ## Blocking
-- exercises/exercises.json:332 (figure `fy8-11/sidosenergia-luku`; description source lessons/FY8/fy8-11/figures.py:68-71 and its easy-Finnish version) — L2-09 asks for E_B/A at A = 200 and A = 100, but the description gives no values, so a student who cannot see the figure cannot do the task — add readings, e.g. A = 60: 8,8; 100: 8,7; 150: 8,3; 200: 7,9; 240: 7,6 MeV (the data, not the answer). Leave out A = 118 and 236 (the lesson's Tarkista), or make a task variant.
 
 ## Polish
-- exercises.json:434 — a 5 h fission product in storage is implausible (science reviewer's call) — "Laboratoriossa tutkitaan lyhytikäisen fissiotuotteen näytettä."
-- exercises.json:370 — "Aika $t$ lasketaan noin $10$ vuotta poiston jälkeen" — "Aika $t = 0$ on noin $10$ vuotta poiston jälkeen."
-- solutions.md:535 — "Kaksi ... pistettä ... antaa" — "antavat".
-- solutions.md:154 — "ja $E = Q$ josta" — "Yhden reaktion energia on $E = Q$. Tästä saadaan".
-- solutions.md:546 — drop "(tehtävä jatkaa tehtävää L3-01 ...)"; line 439 "paljaita lukuja" — "pelkkiä lukuja".
+- exercises/solutions.md:154 — "ja $E = Q$ josta" — "Yhden reaktion energia on $E = Q$. Tästä saadaan".
+- exercises/solutions.md:535 — "Kaksi ... pistettä ... antaa" — "antavat".
+- exercises/solutions.md:546 — internal id "tehtävää L3-01" in student text — drop the parenthesis.
 
 ## Checked
-- Read the whole packet (exercises.json, solutions.md, brief).
-- Counts 8/9/6 = 23; minimums met; goals covered.
-- No task repeats the worked example.
-- Short sentences; terms (nukleoni, puoliintumisaika, ekstrapoloida) explained.
-- Distractors and feedback address misconceptions.
-- Solutions are followable step by step.
-- Figure legibility checked on the Finnish 360 px page only; no easy-Finnish capture viewed.
+- Delta review: read every hunk of this packet's diff, the previous report and the figure section.
+- Previous Blocking fixed: the sidosenergia-luku description now gives 60: 8.8; 100: 8.7; 150: 8.3; 200: 7.9; 240: 7.6 MeV (translation in figures.json checked).
+- L2-09 is solvable from the description; the 160 MeV answer and the lesson check's A = 118 and 236 are not given.
+- New answer 4.53 kg and the significant-figure lines are consistent.
+- New short-lived-sample context for the fy8-9 activity task removes the implausible interim-storage wording; the half-life is still read from data.
+- New numeric-mistake feedback guides without giving the answer.
+- No captures viewed; lesson, inquiry and simulation not opened.
