@@ -58,9 +58,9 @@ def kaiku():
 
 
 def taajuus():
-    f = Fig("fy517-taajuus", 372, "Kaavakuva: kaksi ultraäänianturia vierekkäin lähettää pulssin samaan kudokseen. Vasemmalla "
+    f = Fig("fy517-taajuus", 404, "Kaavakuva: kaksi ultraäänianturia vierekkäin lähettää pulssin samaan kudokseen. Vasemmalla "
             "taajuus on 3 MHz ja aallonpituus noin 0,5 mm, oikealla taajuus 12 MHz ja aallonpituus noin 0,13 mm. Aaltorintamien "
-            "välit on suurennettu, mutta niiden suhde neljä yhteen on oikea. Vasemman aallon rintamat haalistuvat hitaasti ja "
+            "välit on suurennettu noin 30-kertaisiksi, mutta niiden suhde neljä yhteen on oikea. Vasemman aallon rintamat haalistuvat hitaasti ja "
             "ulottuvat noin 17 cm:n syvyyteen, oikean aallon rintamat haalistuvat jo noin 4 cm:n syvyydellä. Syvyysasteikko "
             "vasemmalla on senttimetreinä.")
     top, per_cm = 76, 16.0                     # tissue starts at y = 76, 16 units per centimetre
@@ -90,6 +90,7 @@ def taajuus():
         f.line(cx - 96, yr, cx + 96, yr, MUTED, 1.5, "6 5")
     f.tex(230, 356, r"\lambda \approx 0{,}5\,\text{mm}", "middle", w=170)
     f.tex(450, 356, r"\lambda \approx 0{,}13\,\text{mm}", "middle", w=180)
+    f.tex(300, 388, r"\text{aaltorintamien välit suurennettu noin 30-kertaisiksi}", "middle", MUTED, w=530)
     return f.svg()
 
 

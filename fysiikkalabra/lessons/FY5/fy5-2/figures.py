@@ -406,15 +406,18 @@ def shelf():
     f.path(f"M{n(px)},{n(py - r)} A{r},{r} 0 0 1 {n(px + r * sa)},{n(py - r * ca)}", stroke=INK, w=1.5)
     f.tex(px + r * sa + 26, py - r * ca - 4, r"\alpha", "middle")
     f.tex(px + 14, py + 36, r"\text{etureuna }P", "start")
-    # half the depth, under the floor: from the foot of M to P
-    f.line(mx, my + 2, mx, py + 26, MUTED, 1.5, "4 4")
-    dim(f, mx, px, py + 26, r"\tfrac{d}{2}", above=False)
-    # half the height, beside the front face
-    o = (34 * ca, 34 * sa)
-    f.line(px + o[0], py + o[1], cx + o[0], cy + o[1], INK, 1.5)
-    for q in ((px, py), (cx, cy)):
-        f.line(q[0] + o[0] - 7 * u[0], q[1] + o[1] - 7 * u[1], q[0] + o[0] + 7 * u[0], q[1] + o[1] + 7 * u[1], INK, 1.5)
-    f.tex((px + cx) / 2 + o[0] + 24, (py + cy) / 2 + o[1], r"\tfrac{h}{2}", "start")
+    # half the depth, along the tilted base: from the middle of the base M to P, 26 units below it
+    b0, b1 = P(d / 2, -26), P(0, -26)
+    for q, e in (((mx, my), P(d / 2, -33)), ((px, py), P(0, -33))): f.line(*q, *e, MUTED, 1.5, "4 4")
+    f.line(*b0, *b1, INK, 1.5)
+    for q in (b0, b1): f.line(q[0] - 7 * v[0], q[1] - 7 * v[1], q[0] + 7 * v[0], q[1] + 7 * v[1], INK, 1.5)
+    f.tex((b0[0] + b1[0]) / 2 - 22 * v[0], (b0[1] + b1[1]) / 2 - 22 * v[1], r"\tfrac{d}{2}", "middle")
+    # half the height, parallel to the front face: from the level of P to the level of the centre of mass
+    h0, h1 = P(-34, 0), P(-34, h / 2)
+    for t in (0, h / 2): f.line(*P(-5 if t else -8, t), *P(-41, t), MUTED, 1.5, "4 4")
+    f.line(*h0, *h1, INK, 1.5)
+    for q in (h0, h1): f.line(q[0] - 7 * u[0], q[1] - 7 * u[1], q[0] + 7 * u[0], q[1] + 7 * u[1], INK, 1.5)
+    f.tex((h0[0] + h1[0]) / 2 + 16, (h0[1] + h1[1]) / 2, r"\tfrac{h}{2}", "start")
     return f.svg()
 
 

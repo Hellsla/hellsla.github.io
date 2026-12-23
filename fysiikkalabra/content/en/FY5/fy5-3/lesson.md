@@ -2,7 +2,7 @@
 
 > **Why** does a child standing at the edge of a roundabout rush along much faster than a child standing next to the centre pole, even though both complete a turn equally fast?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a playground roundabout turning on a summer day. One child stands at the edge of the roundabout, another near the centre pole. At each child there is a blue arrow in the direction of motion, along the tangent of the path; the arrow of the child at the edge is twice as long as that of the child near the centre." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a playground roundabout turning on a summer day. One child stands at the edge of the roundabout, another near the centre pole." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

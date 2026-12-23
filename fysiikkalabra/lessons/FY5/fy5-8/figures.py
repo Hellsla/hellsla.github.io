@@ -218,7 +218,7 @@ def kulmakerroin():
     f.line(ax.X(x2), ax.Y(F1), ax.X(x2), ax.Y(F2), MUTED, 2, "6 5")
     f.tex((ax.X(x1) + ax.X(x2)) / 2, ax.Y(F1) + 20, r"\Delta x", "middle", MUTED)
     f.tex(ax.X(x2) + 12, (ax.Y(F1) + ax.Y(F2)) / 2, r"\Delta F_\text{v}", "start", MUTED)
-    for (px, py) in [(0.02, 0.85), (0.04, 1.55), (0.06, 2.45), (0.08, 3.15), (0.10, 4.05)]:
+    for (px, py) in [(0.02, 0.85), (0.04, 1.55), (0.06, 2.45), (0.08, 3.15), (0.11, 4.45)]:
         ax.point(px, py)
     for (px, py) in [(x1, F1), (x2, F2)]:
         f.circle(ax.X(px), ax.Y(py), 8, "none", HOT, 2.5)

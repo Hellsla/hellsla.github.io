@@ -2,7 +2,7 @@
 
 > **Miksi** karusellin reunalla seisova lapsi kiitää paljon lujempaa kuin keskitangon vieressä seisova, vaikka molemmat tekevät kierroksen yhtä nopeasti?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: leikkikentän karuselli pyörii kesäpäivänä. Toinen lapsi seisoo karusellin reunalla, toinen lähellä keskitankoa. Kummankin kohdalla on sininen nuoli liikkeen suuntaan radan tangentin suuntaisesti; reunalla seisovan lapsen nuoli on kaksi kertaa niin pitkä kuin keskellä seisovan." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: leikkikentän karuselli pyörii kesäpäivänä. Toinen lapsi seisoo karusellin reunalla, toinen lähellä keskitankoa." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
