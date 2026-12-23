@@ -136,5 +136,5 @@ def _room(figure, left=0, right=0):
     return draw
 
 FIGURES["maadoitus"] = _room(P.FIGURES["maadoitus"], left=8)
-FIGURES["vikavirtasuoja"] = _room(P.FIGURES["vikavirtasuoja"], left=42)
-FIGURES["vaikutukset"] = _room(P.FIGURES["vaikutukset"], right=26)
+FIGURES["vikavirtasuoja"] = _room(P.FIGURES["vikavirtasuoja"], left=64)
+FIGURES["vaikutukset"] = _room(P.FIGURES["vaikutukset"], right=60)

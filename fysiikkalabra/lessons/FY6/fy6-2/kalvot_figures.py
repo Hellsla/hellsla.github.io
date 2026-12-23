@@ -261,4 +261,4 @@ def _room(figure, left=0, right=0):
         return re.sub(r'viewBox="[^"]*"', f'viewBox="{x - left:g} {y:g} {w + left + right:g} {h:g}"', svg, count=1)
     return draw
 
-FIGURES["bands"] = _room(FIGURES["bands"], right=10)
+FIGURES["bands"] = _room(FIGURES["bands"], right=30)
