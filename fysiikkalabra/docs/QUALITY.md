@@ -75,8 +75,14 @@ teacher's approval of a figure, of a plan, or of a material content change: the 
   row of `shots.md` with the simState numbers read at that moment; a `Motion, <w> px:` line says how the sim was driven or that nothing moved).
   The visual packet lists them with the rest. A visual reviewer who sees them does not fail with "verification incomplete" for lack of motion;
   a sim with no motion found has the note and only its initial state. `--no-motion` leaves them out; `test_sim_motion.py` tests the logic.
+- Simulations on a phone (work queue 53.2): `scripts/sim_mobile.py` measures every page with a simulation at 360×740 and 390×844 (M1 the picture's
+  share of the window, M2 picture, control and readout together, M3 scroll, text and touch size; `--canvas-hash` for M4); it reports and never fails
+  until work queue 53.8 (`--strict`). CI runs it on the plan's 12 pages; `test_sim_mobile.py` checks the measurements on made-up pages,
+  `test_sim_panel.py` the panel swap button (`sim-embed.js` `flSimPanels`).
 - `reviews.py verify` in CI re-derives every carry; a carry written by hand fails there, so never write one.
 - A presentation-only change (reflow, paragraphs, caption label) in `en` or `fi-easy`, cut exactly as the Finnish text, needs the visual review of the Finnish page only (`reviews.py scope` category `fi-layout`, work queue 0e; the rule awaits the teacher's approval); `check_layout.py` still runs on every language's page in CI, and a page it passes only with a warning (a known clipped formula) is reviewed in its own language.
 - `reviews.py check-report <id> [--lang L] [--exercises]` (and `verify`) rejects a report with a free-form `SCOPE:` line or, in a translation, the Finnish source's hash; run it before accepting a reviewer's report (work queue 0c).
 
 Progress transfer (work queue 80.1): `scripts/test_edistyminen.py` (CI, browser, two profiles as two devices) checks the file `ruukkilabra-edistyminen` v1: what leaves and arrives (the planned keys only), merging, the later self-assessment, the restore point, Korvaa, a task brought from another device, and that a broken, foreign, newer, malicious or oversized file changes nothing. A change to the storage key of a part that is exported (`lesson.js`, `tehty.js`, `inquiry.js`, `kortit.js`, `rutiini.js`, `valmentaja.js`) is a change to its group in `templates/edistyminen.js`.
+
+Deleting the learning data (work queue 88.8): `scripts/test_poista.py` (CI) reads every localStorage, sessionStorage, IndexedDB and Cache Storage access in the code and fails when a key has no rule in `templates/poista.js` (remove, or keep with a reason); in a browser it checks that the button on Tietosuoja asks twice, offers the files first and deletes the learning data and nothing else, at 360 px, by keyboard and in three languages.
