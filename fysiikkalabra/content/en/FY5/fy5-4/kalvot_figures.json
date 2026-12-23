@@ -9,7 +9,7 @@
  "suurin kitka": "max friction",
  "Tilannekuva ylhäältä: karusellin lattialla seisova laatikko kiertää vastapäivään, ja nopeus on radan tangentin suuntainen.": "View from above: a box standing on the floor of a carousel circles anticlockwise, and its velocity is along the tangent of the path.",
  "Voimakuvio sivulta: laatikko suorakulmiona. Paino G keskipisteestä alas, lattian tukivoima N alapinnasta ylös yhtä pitkänä ja lepokitka vasemmalle kohti karusellin keskipistettä.": "Free-body diagram from the side: the box as a rectangle. The weight G downwards from the centre, the normal force N of the floor upwards from the bottom face, equally long, and static friction to the left, towards the centre of the carousel.",
- "Voimakuvio autosta takaa kaarteessa: paino G, tukivoima N, kitka kohti keskipistettä ja lisäksi erillinen keskeisvoiman nuoli kohti keskipistettä.": "Free-body diagram of a car from behind in a bend: weight G, normal force N, friction towards the centre and in addition a separate arrow of a centripetal force towards the centre.",
+ "Voimakuvio autosta takaa kaarteessa: paino G alas, tukivoima N ylös sekä vasemmalle kaksi nuolta, F µ ja F keskeis.": "Force diagram of a car in a curve, seen from behind: the weight G down, the normal force N up and two arrows to the left, F µ and F central.",
  "keskeis": "centripetal",
  "Tilannekuva ylhäältä: auto ajaa vasemmalle kaartuvassa kaarteessa, jonka säde on 45 metriä, nopeudella 54 kilometriä tunnissa.": "View from above: a car drives in a left-hand bend of radius 45 metres at 54 kilometres per hour.",
  "km/h": "km/h",
