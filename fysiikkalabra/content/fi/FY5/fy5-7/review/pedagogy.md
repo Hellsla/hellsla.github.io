@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: e85c84d1301c3df7
+CONTENT-HASH: c4712c6533c4a5d3
 
 ## Blocking
-(none)
+none
 
 ## Polish
-(none)
+- inquiry.json: koe-3 (fit the model yourself to aineisto 3), the strongest investigation, is folded into "Lisää tutkittavaa" with koe-2, so prediction 2 may never be tested; mark koe-2 "core" or move its comparison into koe-1.
 
 ## Checked
-- Delta: vain sinin argumentin selitys (lesson.md:201) muuttui.
-- Radiaani määritellään nyt ennen käyttöä (täysi kierros 2π eli 360°, 1 rad noin 57,3°); tämä korjaa aiemman huomion, että käsite tuli ilman esitietoja.
-- RAD- ja DEG-ohje on konkreettinen ja sopii esimerkin ja virhepalautteiden laskinohjeisiin.
-- Kulmasuureita (ω, rad/s) ei tuoda lukuun; laajuus pysyy.
-- Ennen ennusteita tai kokeita ei paljastu mitään; suomi on kunnossa.
+- Phenomenon, retrieval and predictions lead into the fit; theory follows the evidence.
+- Predictions on amplitude and period are refutable with the simulation; controls locked as stated.
+- Option figures for the predictions are legible and do not mark the answer.
+- Theory figures (amplitude, T from graph, circle to sine, fit) sit with their ideas and are uncluttered.
+- Worked example staged in seven steps with a reasonableness check.
+- Simulation usable at 390 px; text behind named boxes.
+- Exercise levels rise from reading f and T to sine-model reasoning.

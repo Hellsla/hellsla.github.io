@@ -1,22 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 53c1e7dfff23d048
+CONTENT-HASH: f6ae5281c5d5cf1e
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md:203 — toistaa kohdan lesson.md:174 (yläilmakehä jarruttaa ISS:ää, rataa nostetaan moottoreilla) — poista rivin 203 kaksi viimeistä virkettä.
-- lesson.md:149 — lihavoituna on kolme virkettä — lihavoi vain määritelmän ensimmäinen virke.
-- inquiry.json `ennuste-2` — väärien vaihtoehtojen palaute kertoo heti vastauksen — aloita ohjaamalla taulukkoon: "Katso kokeen 2 taulukosta, muuttuiko kiertoaika."
+- content/fi/FY5/fy5-6/inquiry.json (tarkistus-3) — the draw task asks for exactly the case the theory figure "orbit" already shows (satellite at the top, F, v, a_n) — put the satellite at another point of the orbit, with a matching model figure.
+- content/fi/FY5/fy5-6/inquiry.json (data) — with three predictions, two experiments and three theory parts the lesson is long — mark "Todellisia ratoja" optional.
+- assets/sims/fy5/fy5-6 (Lähtökorkeus) — at 390 px the selected value is cut to "400 km (kuten IS" — give the select the full row or shorten the option.
 
 ## Checked
-- Alun kysymys (mikä pitää ISS:n radalla, miksi leijutaan) vastataan teoriassa; laajuus pysyy paikassaan (ei Keplerin lakeja, potentiaalienergiaa eikä kulmanopeutta).
-- Ennusteet ennen näyttöä; koe 1 voi kumota "putoaa suoraan" ja "pienempi ympyrä", koe 2 massariippuvuuden; ennuste 3 avautuu teorian jälkeen.
-- Muuttujien hallinta kunnossa (lukitut h, m tai h, v); rata syntyy numeerisesta integroinnista.
-- Simulaatio 390 ja 1280 px: kuva, korkeuskuvaaja ja lukemat luettavia, selitykset suljettujen laatikoiden takana.
-- Teoriakuvat (voima- ja nopeusnuolet, kolme rataa, v(r), voimakuviot, kaksi rataa) selkeitä, väri ei yksin kanna merkitystä.
-- Esimerkki porrastettu seitsemään vaiheeseen; siirto (Hubble) ja Tarkista eivät toista sitä.
-- Siirron ja datatehtävän vihjeet ja virhepalautteet korjaavat todelliset virheet (h vs r, minuutit).
-- Voimakuvion piirtotehtävä: oma piirros ennen mallikuvaa, havaittavat kriteerit, ei keskipakoisvoimaa.
-- Poistumislippu testaa painottomuuden ja mallin rajat.
-- Tehtäväsarjaa ei arvioitu (katselmoidaan erikseen).
+- Opening question answered: gravity as the only force, and weightlessness as shared free fall.
+- Predictions precede the evidence; the computed orbit can refute prediction 1; prediction 3 opens only after its theory.
+- Option figures of prediction 1 show four distinct paths.
+- Johtopäätös follows both experiments; feedback repairs the misconceptions.
+- Worked example staged, symbolic before numbers; checks and exit ticket test the goals.

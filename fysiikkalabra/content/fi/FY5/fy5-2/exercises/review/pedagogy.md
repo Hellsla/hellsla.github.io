@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3bac1368ad8b9caf
+CONTENT-HASH: 5b14f7638715dbbe
 
 ## Blocking
-none
 
 ## Polish
-none
+- content/fi/FY5/fy5-2/exercises/solutions.md (fy5-2-L3-04) — task a) asks the student to draw the force diagram, but the solution only describes it in words — add a voimakuvio block before the equations.
+- content/fi/FY5/fy5-2/exercises/exercises.json (fy5-2-L3-05) — "Jalat eivät liu'u" follows a sentence about the person's legs — "Tuolin jalat eivät liu'u, ja tuoli voi kaatua vain etujalkojensa varaan."
+- content/fi/FY5/fy5-2/exercises/solutions.md (fy5-2-L2-07 Järkevyys, L3-05 c and Järkevyys) — products and sums written without units — add kg, g, cm, m.
 
 ## Checked
-- L3-04: mu_0 is used consistently in the task and the solution for static friction.
-- L3-04: 4.575 m computed; the stated 4.5 m is rounded to the safe side with the reason given and the more precise 4.58 m shown; both 4.5 and 4.6 fall within the 2 % tolerance.
-- L2 b): "linearly" correctly replaces "in direct proportion", since N1 does not pass through zero at x = 0.
-- Teacher-approved figures (lankku, purkki, sorkkarauta): descriptions give the needed data and no answer.
-- Finnish capture of L1-01: sorkkarauta drawing legible, no force on the nail drawn.
+- 8 + 8 + 5 tasks; levels fit, none repeats the carried-beam worked example; both equilibrium conditions, support forces, centre of mass and tipping are practised.
+- Error-analysis and multiple-choice distractors are misconception-based with feedback that repairs them.
+- Solutions state the principle, the moment point and the forces before symbols and numbers; followable.
+- Task figures described without giving answers; captures sampled (L1-01, L2-02, L3-02) legible, nothing clipped.

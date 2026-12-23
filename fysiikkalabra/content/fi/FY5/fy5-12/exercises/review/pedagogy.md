@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 90e7ee541ca1ca56
+CONTENT-HASH: 3b43b96a5b61d54f
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Diff only: the principle step of L3-01 now says the path difference grows from zero towards d moving away from the perpendicular bisector to either side; this is correct (the old left-to-right wording was not) and a student can follow it.
-- It agrees with the task's walking path and with the count of quiet spots on each side.
-- No captures needed.
+- Delta only: four-digit intermediate values in the path-difference task now let a student reproduce lambda and both frequency estimates; the answer is unchanged.
+- The ratio check 0,5994/0,1994 = 3,0 and the closing estimate comparison stay consistent.

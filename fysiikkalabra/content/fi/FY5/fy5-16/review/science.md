@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 30e0b1ee403bdc1e
+CONTENT-HASH: 98c4bf2c8e51f46e
 
 ## Blocking
 
 ## Polish
-- lesson.md:172 — raised voices are given as the only cause of a reverberant room feeling noisy, while the canteen block and *Reflection* also name the reverberant sound level — name the reflected sound's higher level here too.
-- lesson.md:164 — the description says the reflected sounds are drawn dashed, but in the picture only the part before the reflection is dashed; after it the ray is solid — adjust the description.
-- lesson.md:66 — the noise control programme is tied to the upper action value being "reached or exceeded"; from memory the decree requires the programme when it is exceeded (protector use when reached or exceeded). Not checked against the decree text here — check the wording at Finlex.
+- content/fi/FY5/fy5-16/lesson.md:66 — hearing protection is compulsory when the upper action value is reached or exceeded, but as I recall 85/2006 (not looked up) the noise-control programme is required only when it is exceeded — check the decree and separate the two if so.
+- content/fi/FY5/fy5-16/inquiry.json:251 — "24 dB olisi hiljaisempi kuin kuiskaus" fits this chapter's whisper, 30 dB, but fy5-15's scale puts it at 20 dB — use one value in both chapters.
 
 ## Checked
-- Recomputed with own formulas: 93 dB, 94 dB → 1 h, 103 dB → 7,5 min, 100 dB → 15 min, 115 dB → 28 s, example 9 dB, transfer 4,0 h (exact inverse square 4,05 h, inside tolerance), earplugs 2,0 h, exit ticket 48 min, loudspeaker 0,5 W; all agree.
-- Every common-mistake value matches the mistake its feedback names (15; 3,75; 0,25; 1,0; 16; 0,0625; 4,0).
-- Each choice task has exactly one right option; the feedback of every distractor is right.
-- Invented field and classroom data: the field follows inverse square; the classroom fits direct plus a constant reverberant level within 0,5 dB.
-- Reference time is said to be neither permitted nor safe; action values and limit value kept apart in theory, summary and tasks.
-- Graphs to scale: decibel ladder, exposure bars and decay lines (60 dB in 1,2 s and 0,6 s) recomputed from the coordinates.
-- Pictures viewed: reflection angles, waves bending over the barrier, coil around the pole, sound arriving at the diaphragm are right.
-- Energy wording (internal energy of coil and absorber), destructive interference and its limit at high frequencies are right; scope inside FY5.
+- Full review. Reference time 8 h/2ⁿ recomputed: 7,5 min at 103 dB, 28 s at 115 dB, 2,0 h at 91 dB, 47,6 min at 95 dB.
+- The exact 3,01 dB and the 3 dB rule are kept apart; siirto by the exact law gives 4,04 h, inside the tolerance.
+- The reference time is said not to be a safe or permitted time.
+- Worked example 9 dB, with a real check (eightfold dose).
+- Room data: 7 dB indoors against 18 dB outdoors, explained by reflected sound; marked as invented.
+- Mistake values recomputed (16 h from 82 dB, 0,0625 h without plugs).
+- Every choice has exactly one correct option.
+- Figures rendered: scale, bars and decay lines match their numbers; reflections obey the law; anti-noise in opposite phase.
+- Loudspeaker and microphone: coil on the magnet's pole, energy chains in opposite directions, 1 % efficiency.
+- Hash the same at the start and the end.

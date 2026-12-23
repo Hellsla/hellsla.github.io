@@ -1,14 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 87a3c75d337b06e1
+CONTENT-HASH: 7aa45bd87b652afc
 
 ## Blocking
-none
 
 ## Polish
-none
 
 ## Checked
-- Scope narrowed by the coordinator: only the `mistakes` hints added against origin/claude/5d-fy5 were judged; the other changes in the packet's diff were not reviewed here (another session).
-- Each added hint read against its task text and the wrong value: the likely error behind the number matches what the hint says.
-- Hints guide towards the error without stating the correct number.
-- Finnish clarity and correctness of the added hints.
+- Delta only: 89 % at 400 km (feedback and L1-06) is right and consistent across both places; the separate 410 km task keeps 88 %, which is right for it.
+- Three-decimal intermediate speeds make the 1,133 m/s difference followable; the answer 1,13 m/s is unchanged.

@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c24efa7647528e01
+CONTENT-HASH: 2169a94803eae92d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: start of the x(t) curve, vertical spring, shadow of circular motion, small-angle example.
-- Phase: a release from x = A at t = 0 gives a cosine, equal to A sin(2πt/T) shifted by T/4 (checked numerically). The figure's curve starts at x = A as the text says.
-- Vertical spring: kx₀ = mg; at x below equilibrium k(x₀ + x) − mg = kx upwards. The directions are right, and this justifies "paino siirtää vain tasapainoasemaa".
-- Circular motion: v = 2πA/T and a_n = v²/A = 4π²A/T². The component along the wall is the fraction x/A of it, towards the middle, so a = −(4π²/T²)x (checked numerically). Setting 4π²/T² = k/m gives T = 2π√(m/k).
-- Small angle: 10° = 0,1745 rad and sin 10° = 0,1736. Both are right.
-- Scope: no ω and no rad/s; normaalikiihtyvyys as in the earlier chapter.
-- Hash the same at the start and at the end.
+- Full review. Pendulum periods recomputed from the exact solution (AGM), not the small-angle formula: 2,010 s at 10°, 2,0215 s at 20°, 2,153 s at 60°; the sim's code integrates the same exact equation.
+- Spring model: T independent of A, 0,993 s for 0,50 kg and 20 N/m; energies and v_max agree.
+- Worked example k = 24,7 N/m; siirto 73,8 kg; tarkistus-2 61,7 N/m; g = 9,83 m/s² from T = 2,004 s.
+- Mistake values follow from the errors named in their feedback.
+- Every choice has exactly one correct option; distractor feedback judged.
+- Each experiment varies one quantity and holds the others.
+- Pendulum force diagram: only S and G act; components dashed; G_t = G sin α along the tangent; S = G_n at the turning point.
+- Spring figure: F and a towards equilibrium, both zero at x = 0, v largest there.
+- Figures rendered from source: energy curve 0,025 J of 0,10 J at 5 cm; kuvaaja-k T = 0,40 s.
+- Hash the same at the start and the end.

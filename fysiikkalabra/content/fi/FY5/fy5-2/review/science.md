@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f5a73db47d764594
+CONTENT-HASH: 9fa7ec3c62b83341
+
 ## Blocking
-- none
+
 ## Polish
-- inquiry.json ennuste-1 option figure `fy5-2/opt-moved` — carried over from the previous report, not rechecked in this delta: draws N1 : N2 at about 1 : 2,5, while the feedback gives 1 : 3 — draw it 1 : 3 next time the figure is redrawn.
+- inquiry.json ennuste-1, figure `fy5-2/opt-moved` — N1 : N2 is drawn about 1 : 2,4 (it fits the arms drawn), while the feedback gives 1 : 3 — draw 1 : 3 when the figure is next redrawn.
+
 ## Checked
-- Delta only: the three sentences added to "Momenttipisteen valinta" (lesson.md:64); the rest stands as passed.
-- The perpendicular component's arm is the distance r from the hinge to the point of application: right, since the component is perpendicular to the rod and the hinge is on the rod's line.
-- The whole force's arm is r sin α: right; M = F · r sin α equals M = F sin α · r. Recomputed with the cross product: 50 N, 0,80 m, 30° gives 20,0 Nm all three ways; 120 N, 1,5 m, 65° gives 163 Nm all three ways.
-- Figure "komponentit": F, α, both components and r (hinge to the rod's end) match the new sentences.
-- Consistent with "r on voiman varsi" in the formula section: the text now says which force's arm r is.
-- Not verified: that the chapter "Momentti: voiman kiertävä vaikutus" writes this length as d. The packet does not carry that chapter's notation and other lessons are outside this review; compare the symbol there before merging.
-- Hash the same at the start and at the end.
+- Full review; own recomputation in one script, key values agree.
+- Example N_B = 392,4 N, N_A = 196,2 N; koe 1 and koe 2 tables, limit 3,5 m; diving board 1079,1 N and 1962 N with mistakes 981 and 883 N; seesaw 294,3 N; Etsi virhe 78,5 and 117,7 N.
+- Sim code: moments about the supports; the plank tips when N1 would become negative. The drawing part of sim.js was not read in full.
+- Figures: every current picture rendered from the packet and lessons/FY5/fy5-2/figures.py (the shots are older than the last picture change): lankku, hirsi, virhe, lauta-voimat, keinu-voimat show only forces on the object, balanced in length; virhe holds only the meant error (equal N1 and N2 with unequal arms).
+- kaatuu: at 30° the gravity line falls inside the low box's base and outside the tall box's.
+- One correct option in every choice item; distractor feedback right.
+- Exercise set: a report for the current hash already exists; my recomputation agrees with it.
+- Hash the same at the start and the end.
