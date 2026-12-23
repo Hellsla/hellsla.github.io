@@ -158,8 +158,10 @@ def outlier():
 def shifted():
     f = Fig("kal-shift", 320, "Koko pisteryhmä on siirtynyt oikean arvon vasemmalle puolelle: systemaattinen virhe.", size=34)
     X = _dots(f, 200, 0, 10, (2.4,) * 5 + (2.9,) * 5 + (3.4,) * 5 + (3.9,) * 5)
+    f.add('<g class="f" data-f="g1">')
     f.line(X(6.5), 80, X(6.5), 220, GOOD, 5, "10 8")
-    _t(f, X(6.5), 50, "oikea arvo", GOOD, 34, 240); _t(f, X(3.2), 270, "kaikki tulokset", INK, 34, 320)
+    _t(f, X(6.5), 50, "oikea arvo", GOOD, 34, 240); f.add("</g>")
+    _t(f, X(3.2), 270, "kaikki tulokset", INK, 34, 320)
     return f.svg()
 
 
@@ -195,13 +197,16 @@ def relative():
     return f.svg()
 
 
-def sixtimes():
+def sixtimes(staged=False):
     f = Fig("kal-six", 360, "Kuusi ajanottoa 3,07–3,31 s akselilla; keskiarvo 3,18 s ja vaihteluvälin puolikas 0,12 s.", size=34)
     X = _dots(f, 210, 3.0, 3.4, (3.12, 3.25, 3.07, 3.31, 3.19, 3.15), step=0.1, fmt="{:.1f}")
+    if staged: f.add('<g class="f" data-f="g1">')
     f.line(X(19.09 / 6), 120, X(19.09 / 6), 222, GOOD, 5)
     _m(f, X(19.09 / 6), 92, r"\bar{t}", GOOD, 40, 60)
+    if staged: f.add('</g><g class="f" data-f="g2">')
     f.line(X(3.07), 298, X(3.31), 298, HEAT, 4); f.line(X(3.07), 286, X(3.07), 310, HEAT, 4); f.line(X(3.31), 286, X(3.31), 310, HEAT, 4)
     _m(f, X(3.19), 338, r"2\,\Delta t", HEAT, 34, 120)
+    if staged: f.add("</g>")
     _m(f, 560, 160, r"t\ (\text{s})", INK, 32, 110)
     return f.svg()
 
@@ -229,6 +234,14 @@ def half_step():
 
 
 FIGURES.update({"half-step": half_step})
+
+
+def _step(f, key, draw):
+    """Draw inside a group that appears together with the blocks of the same step ("f": key)."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
+
+FIGURES.update({"sixtimes-sol": lambda: sixtimes(True)})
 
 
 # the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour

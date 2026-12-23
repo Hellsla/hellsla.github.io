@@ -241,8 +241,10 @@ def bigaxis():
     for e in (4, 5, 6, 7):
         f.line(X(e), 156, X(e), 184, INK, 4); _m(f, X(e), 226, rf"10^{{{e}}}\,\text{{m}}", INK, 34, 150)
     x = X(5.623)
+    f.add('<g class="f" data-f="g1">')
     f.circle(x, 170, 14, HEAT, WHITE, 3)
     _m(f, x, 100, r"4{,}2\cdot10^{5}\,\text{m}", HEAT, 36, 320)
+    f.add("</g>")
     return f.svg()
 
 
@@ -282,6 +284,12 @@ def sunearth():
 
 
 FIGURES.update({"powers": powers, "bigaxis": bigaxis, "atom": atom, "lightyear": lightyear, "sunearth": sunearth})
+
+
+def _step(f, key, draw):
+    """Draw inside a group that appears together with the blocks of the same step ("f": key)."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
 
 
 # the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour

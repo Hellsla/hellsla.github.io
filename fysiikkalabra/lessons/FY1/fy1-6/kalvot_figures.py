@@ -68,12 +68,14 @@ def free_fall():
     return f.svg()
 
 
-def same_fall():
+def same_fall(staged=False):
     f = Fig("kal-same", 520, "Kaksi teräspalloa, 1 kg ja 5 kg, putoavat ilman ilmanvastusta yhtä aikaa: ne ovat joka hetki samalla korkeudella.", size=34)
     for y, t in ((90, "0"), (172.5, "1"), (420, "2")):
+        if staged and t == "1": f.add('<g class="f" data-f="g1">')
         f.line(84, y, 560, y, RULE, 3, "10 8")
         f.tex(20, y, rf"{t}\,\text{{s}}", "start", INK, 34, 70)
         f.circle(220, y, 20, IRON, INK, 3); f.circle(420, y, 34, IRON, INK, 3)
+    if staged: f.add("</g>")
     f.tex(220, 24, r"1\,\text{kg}", "middle", INK, 34, 120); f.tex(420, 24, r"5\,\text{kg}", "middle", INK, 34, 120)
     return f.svg()
 
@@ -152,13 +154,17 @@ def moon_drop():
 
 def drag():
     f = Fig("kal-drag", 540, "Ilmassa vasaraan ja höyheneen vaikuttaa paino alas ja ilmanvastus ylös; höyhenellä vastus on painoon verrattuna suuri. Nuolet eivät ole mittakaavassa.", size=34)
-    f.rect(120, 190, 90, 46, IRON, INK, 3, 6); f.line(165, 236, 165, 300, IRON, 14)
-    f.path("M420,160 q60,40 10,150 q-60,-60 -10,-150 Z", WHITE, INK, 3)
-    f.arrow(165, 224, 165, 390, HEAT, 8, 26); f.circle(165, 224, 9, HEAT, WHITE, 2); f.arrow(165, 190, 165, 164, COLD, 8, 14)
-    f.arrow(424, 235, 424, 355, HEAT, 8, 22); f.circle(424, 235, 9, HEAT, WHITE, 2); f.arrow(422, 160, 422, 100, COLD, 8, 22)
-    _t(f, 165, 120, "ilmanvastus", COLD, 32, 260); _t(f, 428, 60, "ilmanvastus", COLD, 32, 260)
-    _t(f, 245, 350, "paino", HEAT, 32, 130); _t(f, 505, 320, "paino", HEAT, 32, 130)
-    _t(f, 165, 452, "vasara", INK, 34, 180); _t(f, 428, 452, "höyhen", INK, 34, 180)
+    f.rect(160, 190, 90, 46, IRON, INK, 3, 6); f.line(205, 236, 205, 300, IRON, 14)
+    f.path("M470,160 q60,40 10,150 q-60,-60 -10,-150 Z", WHITE, INK, 3)
+    f.arrow(205, 224, 205, 390, HEAT, 8, 26); f.circle(205, 224, 9, HEAT, WHITE, 2)
+    f.arrow(474, 235, 474, 355, HEAT, 8, 22); f.circle(474, 235, 9, HEAT, WHITE, 2)
+    _t(f, 270, 372, "paino", HEAT, 32, 120); _t(f, 544, 320, "paino", HEAT, 32, 110)
+    # air resistance: the tip touches the object from outside (below), the arrow pushes upwards
+    f.add('<g class="f" data-f="g1">')
+    f.arrow(180, 262, 180, 236, COLD, 8, 14); f.arrow(457, 338, 457, 278, COLD, 8, 22)
+    _t(f, 90, 300, "ilmanvastus", COLD, 32, 180); _t(f, 412, 396, "ilmanvastus", COLD, 32, 200)
+    f.add("</g>")
+    _t(f, 205, 452, "vasara", INK, 34, 180); _t(f, 474, 452, "höyhen", INK, 34, 180)
     _t(f, 300, 506, "nuolet eivät mittakaavassa", MUTED, 30, 520)
     return f.svg()
 
@@ -195,6 +201,14 @@ def bridge():
 
 
 FIGURES.update({"moon-drop": moon_drop, "drag": drag, "speeds": speeds, "vt5": vt_from5, "bridge": bridge})
+
+
+def _step(f, key, draw):
+    """Draw inside a group that appears together with the blocks of the same step ("f": key)."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
+
+FIGURES.update({"same-fall-q": lambda: same_fall(True)})
 
 
 # the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour

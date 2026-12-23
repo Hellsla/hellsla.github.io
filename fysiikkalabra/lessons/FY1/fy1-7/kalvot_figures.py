@@ -93,12 +93,13 @@ def graph():
     return f.svg()
 
 
-def container():
+def container(staged=False):
     f = Fig("kal-offset", 500, "Nestettä astiassa: kokonaismassa tilavuuden funktiona on suora, joka leikkaa pystyakselin tyhjän astian massan m₀ kohdalla.", size=32)
     a = _Ax(f, (0, 100), (0, 140), [20, 40, 60, 80], [45, 90, 135], r"V\ (\text{cm}^3)", r"m_\text{yht}\ (\text{g})", h=500)
     a.line([(0, 45), (95, 140)], INK, 4)
     f.circle(a.X(0), a.Y(45), 10, HEAT, WHITE, 2)
-    f.tex(a.X(0) + 18, a.Y(45) + 30, r"m_0", "start", HEAT, 36, 70)
+    mass = lambda: f.tex(a.X(0) + 18, a.Y(45) + 30, r"m_0", "start", HEAT, 36, 70)
+    _step(f, "g1", mass) if staged else mass()
     f.tex(a.X(0) - 14, a.Y(0), r"0", "end", INK, 30, 40)
     return f.svg()
 
@@ -239,6 +240,28 @@ def graph3():
 
 
 FIGURES.update({"graph3": graph3})
+
+
+def _step(f, key, draw):
+    """Draw inside a group that appears together with the blocks of the same step ("f": key)."""
+    f.add(f'<g class="f" data-f="{key}">'); draw(); f.add("</g>")
+
+
+def triple():
+    f = Fig("kal-triple", 500, "Kaksi samasta aineesta tehtyä kuutiota: pienen tilavuus on V ja massa m, ison tilavuus 3V.", size=34)
+    for x, s in ((60, 100), (330, 144)):
+        y, d = 320 - s, s / 3
+        f.path(f"M{x},{y} l{d},{-d} h{s} l{-d},{d} Z", ALUMINIUM, INK, 3)
+        f.path(f"M{x + s},{y} l{d},{-d} v{s} l{-d},{d} Z", ALUMINIUM, INK, 3)
+        f.rect(x, y, s, s, ALUMINIUM, INK, 3, 0)
+    f.tex(110, 370, r"V", "middle", INK, 36, 100); f.tex(402, 370, r"3V", "middle", INK, 36, 100)
+    f.tex(110, 420, r"m", "middle", INK, 36, 100)
+    _step(f, "g1", lambda: f.tex(402, 420, r"3m", "middle", HEAT, 36, 100))
+    _step(f, "g2", lambda: f.tex(256, 468, r"\rho = \frac{m}{V} = \frac{3m}{3V}", "middle", GOOD, 36, 330))
+    return f.svg()
+
+
+FIGURES.update({"container-q": lambda: container(True), "triple": triple})
 
 
 # the slides have no white behind the labels (teacher, B 825): the patch that hides gridlines takes the slide's paper colour
