@@ -1,21 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ee30fb8e0ed548f1
+CONTENT-HASH: 6ab522b34aa77e92
 
 ## Blocking
 None.
 
 ## Polish
 - lesson.md:121 — "Hajonta on sama asia kuin satunnaisvirheen suuruus" equates two terms the chapter otherwise keeps apart (C) — "Hajonta kertoo, kuinka suuri satunnaisvirhe on".
-- lesson.md:3 — "kaikki käyttävät samaa kelloa", but the hero shows ten stopwatches and the hook says "samanlainen käsikello" — "samanlaista kelloa".
-- inquiry.json:38 — "Merkitsevien numeroiden määrä kertoo, mihin asti tulokseen voi luottaa" sits awkwardly beside the correct option's feedback (hand timing is far less certain than the last digit) — "… millä tarkkuudella tulos on ilmoitettu".
+- lesson.md:3 — "kaikki käyttävät samaa kelloa", but the hook says "samanlainen käsikello" — "samanlaista kelloa".
 
 ## Checked
-- All numbers recomputed in one script from the task data and the fixed series in sim.js.
-- Experiment 1: n = 1: 2,18 s, −0,22 s; half-range 0,25 s (n = 5), 0,26 s (n = 40); |mean − T| = 0,0005 s. Hook readings are the first five.
-- Experiment 2: mean 2,6995 s (table 2,70), error 0,30 s. Experiment 3: 0,525/0,085 = 6,18. Setups lock the other parameters; simState gives mean, puoli, vir.
-- Worked example: 19,09 s, 3,18 s ± 0,12 s, 3,8 %; only 3,31 s falls outside.
-- Gross error: shift 0,19 s; half-range 0,09 → 0,62 s (6,9 times).
-- Transfer 5,44 g and its mistakes 5,6; 27,2; 4,8; 28. Check 2,08 %. Ice 1,5 and 0,1 °C. Exit ticket 19,9 g, 2 %.
-- Figures: dot means 2,41 and 2,59 s; intervals and overlap 3,25–3,30 s to scale; range bar and mean right; scale 48,7 − 1,2 = 47,5 g. Hero shows ball, ramp and differing watch hands as described.
-- Error, uncertainty, resolution and the three error kinds agree with the guardrails; half-range is called a cautious estimate for the mean, outliers need a documented cause.
-- Every choice has one correct option; distractor feedback is right. Sim limits and model values stated; FY1 scope kept.
+- Delta review: only the changed feedback (inquiry.json:38) was judged, in its context; the rest stands as passed at ee30fb8e0ed548f1 and was not recomputed.
+- The new feedback is right: the digits of 2,40 s show the display step (resolution), not the closeness to the true value. The word "tässä" limits the claim to this reading.
+- "Epävarmuus on paljon suurempi kuin sadasosa" agrees with lesson.md:217 and the check at inquiry.json:496–513 (about 0,2 s, tenths of a second) and with the guardrails.
+- It agrees with the feedback of the other three options; exactly one option is still correct, and this distractor is still wrong for the stated reason.
+- It resolves the previous polish item on inquiry.json:38. The Finnish chapter's feedback makes the same claims.
+- lesson.md: the packet lists the figure change as teacher-approved and shows no diff of it; the figures were not judged again.
