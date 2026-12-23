@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2676589cf312b49b
-SCOPE: delta added-exercise from 33cd8c4bcb59ab68 base 16be6589b711
+CONTENT-HASH: b7e0997da6f9c418
 
 ## Blocking
 - none
@@ -11,7 +10,8 @@ SCOPE: delta added-exercise from 33cd8c4bcb59ab68 base 16be6589b711
 - [Minor] fy2-8-L2-12 Kaava symbolein — fractions set with \tfrac on their own row; \dfrac would read better.
 
 ## Checked
-- Delta fy2-8-L2-12: fy2-8-open-exercises-L2-1280-14.png and -15.png (choices, feedback, full solution); no clipping, rows aligned.
+- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy2-8-L2-12 (teacher-approved wording B 588).
+- Looked at: fi-easy-fy2-8-L2-12-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 5

@@ -1,20 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e09d13778089672d
+CONTENT-HASH: ed0b562c70d5d129
 
-Blocking
-- None.
+## Blocking
+None.
 
-Polish
-- fy1-k1 b (the question you asked): the option explanations do not give the answer away in a way that makes the item trivial. All four options carry a parallel "eli ..." gloss, so none stands out. Only a mild cue remains: "sähkövarausten välinen voima" is the one gloss a student can link to the electron's charge, and "ytimen osia yhdessä pitävä" lets a student drop the strong force by the word "ytimen". Still, the student must know that electrons and the nucleus carry opposite charges. This is a fair Selkeä suomi aid and a recognisable gloss pattern. Optionally make the glosses equally short (e.g. gravitaatio eli massojen välinen vetovoima / heikko vuorovaikutus eli beetahajoamisen voima). Other glosses (a: suuruusluokka, f: merkitsevät numerot, g: epävarmuusväli, h: levossa, i: merkityksetön) explain terms and do not point to an option.
-- Solutions (fi-easy) use a few unexplained words: "syrjäyttävät" (k5 a), "videoanalyysi", "kahvinsuodatin", "ilmanvastus" (k6), "kulmakerroin" (explained in lessons, not here). Add a short gloss on first use.
-- k3 c (5 p) is demanding for a basic task: the student must see why the relative uncertainty of the meeting place is more than double. The rubric accepts the ± result for 3 p, so this is fair; it may be better as a Soveltava part.
-- k6 d: "luotettava" is judged only by the extrapolation and air resistance. This is correct but the rubric could also accept "alle 1 % ero g:ssä".
+## Polish
+These are optional. The wording is teacher-approved (B 588), so any change to it goes to the teacher.
+- k1 a: "kerroin kymmenpotenssin edessä" is not explained. A short example would help an S2 reader: "Luvussa $2 \cdot 10^4$ kerroin on 2."
+- k1 a: the sentence says when to choose the next larger power, but leaves the other case implicit. "Muuten valitse sama kymmenpotenssi" would close it.
 
-Checked
-- Structure fits the guideline: 10 two-point items (20 p), four 15 p tasks (choose two), two 20 p tasks (choose one); max 70 p; 120 min is realistic for the chosen set.
-- Osa 1 has a mix of order of magnitude, unit analysis, prefix, significant figures, uncertainty overlap, graph reading, a misconception (heavy falls faster) and ranking. The distractors are real errors (nano and mikro, 16,80, reading s as v, mixing units).
-- Osa 2 and 3 cover a graph from data, extrapolation, uncertainty, reliability, systematic error, density and the linear model. A student who picks any two Osa 2 tasks still meets the core. k6 and k7 differ in kind (video data and model limits, against experiment design).
-- No task names its model. The statements give the situation first and the question last. Each part's points follow the rubric.
-- Solutions have Annettu, Kysytty, Periaate, Kaava (symbols first), Muunnokset, Sijoitus, Vastaus and Järkevyys. The common mistakes are real. Numbers match answers.py.
-- The Finnish is short and clear. Terms are explained on first use (suuruusluokka, ekstrapolointi, karkea virhe). Phone use was not tested here.
-- practice.py check: OK. Hash matches at the end (e09d13778089672d).
+## Checked
+- Only the changed sentence was reviewed: the order-of-magnitude definition in fy1-k1 a (diff against origin/main), with its options and model solution. The rest of the exam was not reviewed again; it rests on the earlier fi-easy PASS (hash e09d13778089672d).
+- A 16–19-year-old S2 student can follow it: three short sentences, one idea each, with one "Jos" clause. "Kerroin" and "kymmenpotenssi" are school terms.
+- The definition does not reveal the answer. The options differ by several powers of ten, so the threshold of 3 cannot make two options defensible. The solution's choice ($10^5$) stays consistent.

@@ -297,7 +297,7 @@ Poikkeava tulos voi kuitenkin olla merkki uudesta fysiikasta, joten sitä ei hyl
 **Järkevyys:** Valo kulkee kilometrin noin $3{,}3\,\mu\text{s}$:ssa, joten $730\,\text{km}$:iin kuluu noin $730 \cdot 3{,}3\,\mu\text{s} \approx 2{,}4\,\text{ms}$. Poikkeama $60\,\text{ns}$ on noin $40\,000$ kertaa pienempi kuin kulkuaika, mikä vastaa suhdetta $2{,}5\cdot10^{-5}$. Siksi tulosta pidettiin uskottavana vasta, kun ajoituksen tarkkuus oli varmistettu.
 
 ## fy1-3-L1-10
-**Kysytty:** ammeessa olevan veden massa $m$ suuruusluokkana. Suuruusluokka tarkoittaa lähintä kymmenpotenssia, esimerkiksi $10^{2}\,\text{kg}$ on sata kiloa.
+**Kysytty:** ammeessa olevan veden massa $m$ suuruusluokkana. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Esimerkiksi $10^{2}\,\text{kg}$ on sata kiloa.
 **Periaate:** Yksi litra vettä painaa noin $1\,\text{kg}$ (tehtävänanto), joten veden massa kilogrammoina on litrojen määrä kertaa $1\,\text{kg/l}$. Suuruusluokan arvioon riittää, että tilavuus on oikeaa kymmenpotenssia.
 **Mallivastaus:** Arvio tehdään kaavalla $m = V\cdot1\,\text{kg/l}$.
 **Oletukset.** Täyteen ammeeseen mahtuu $V \approx 150\,\textsf{l}$ (arkikokemus: vesiämpäri on noin $10\,\textsf{l}$ ja amme vie noin $15$ ämpärillistä; järkevä väli $100\ldots250\,\textsf{l}$). Tarkistus: MAFY-taulukon mukaan veden tiheys on $998{,}2\,\text{kg/m}^3$ ($20\,{}^\circ\text{C}$), joten litran massa on $0{,}998\,\text{kg}$.
