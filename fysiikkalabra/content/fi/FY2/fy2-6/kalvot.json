@@ -149,7 +149,14 @@
     {
      "p": "**Oikea on B:** ydinvoima, noin $31\\,\\text{TWh}$."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sources",
+     "f": false
+    }
+   ],
+   "cols": "c46"
   },
   {
    "type": "tilanne",
@@ -179,7 +186,7 @@
    "type": "muistiinpano",
    "id": "energia",
    "title": "Voimalan energia",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
      "p": "Kun teho on vakio, tuotettu energia on teho kertaa aika.",
@@ -207,9 +214,7 @@
     },
     {
      "p": "Kilowatit ja tunnit antavat kilowattitunnit."
-    }
-   ],
-   "right": [
+    },
     {
      "p": "Tavallisessa vuodessa $t = 8760\\,\\text{h}$."
     },
@@ -219,13 +224,19 @@
     {
      "p": "$1\\,\\text{TWh} = 10^{9}\\,\\text{kWh}$"
     }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/area",
+     "f": false
+    }
    ]
   },
   {
    "type": "muistiinpano",
    "id": "keskiteho",
    "title": "Nimellisteho ja keskiteho",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
      "p": "**Nimellisteho** $P_\\text{nim}$ on suurin teho, jolla voimala voi toimia.",
@@ -240,14 +251,18 @@
     },
     {
      "p": "Osuus $P_\\text{ka} : P_\\text{nim}$ kertoo, kuinka suuri osa nimellistehosta on keskimäärin käytössä."
-    }
-   ],
-   "right": [
+    },
     {
      "p": "Tuulivoimalan teho vaihtelee tuulen mukaan."
     },
     {
      "p": "Siksi nimellisteho ei kerro, kuinka paljon sähköä voimala tuottaa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/average",
+     "f": false
     }
    ]
   },

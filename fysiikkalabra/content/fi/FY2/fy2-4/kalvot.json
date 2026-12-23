@@ -113,7 +113,14 @@
      "p": "**Oikea on C:** noin $25\\,\\%$ tasaisessa maantieajossa."
     }
    ],
-   "notes": "Arvo on tyypillinen tasaisessa maantieajossa; kaupunkiajossa hyötysuhde on pienempi."
+   "notes": "Arvo on tyypillinen tasaisessa maantieajossa; kaupunkiajossa hyötysuhde on pienempi.",
+   "right": [
+    {
+     "fig": "kalvo/car",
+     "f": false
+    }
+   ],
+   "cols": "c46"
   },
   {
    "type": "muistiinpano",
@@ -147,9 +154,7 @@
        "tehot ($\\text{W}$)"
       ]
      ]
-    }
-   ],
-   "right": [
+    },
     {
      "p": "Prosentteina: kerro luvulla $100\\,\\%$, esim. $0{,}30 \\cdot 100\\,\\% = 30\\,\\%$."
     },
@@ -159,7 +164,14 @@
     {
      "p": "$\\eta \\le 100\\,\\%$, koska energia säilyy."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/eta",
+     "f": false
+    }
+   ],
+   "cols": "c64"
   },
   {
    "type": "muistiinpano",
@@ -177,9 +189,7 @@
     {
      "p": "$E_\\text{h}$ ja $P_\\text{h}$ ovat häviöt.",
      "f": false
-    }
-   ],
-   "right": [
+    },
     {
      "p": "Kun hyötysuhde tunnetaan:"
     },
@@ -189,7 +199,14 @@
     {
      "math": "E_\\text{o} = \\frac{E_\\text{a}}{\\eta}"
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balance",
+     "f": false
+    }
+   ],
+   "cols": "c64"
   },
   {
    "type": "tilanne",
@@ -221,27 +238,7 @@
    "title": "Tyypillisiä hyötysuhteita",
    "left": [
     {
-     "p": "Hehkulamppu (valo) $5\\,\\%$",
-     "f": false
-    },
-    {
-     "p": "Ledilamppu (valo) $30\\,\\%$",
-     "f": false
-    },
-    {
-     "p": "Vedenkeitin (veden lämpö) $90\\,\\%$",
-     "f": false
-    },
-    {
-     "p": "Sähkömoottori (liike) $90\\,\\%$",
-     "f": false
-    },
-    {
-     "p": "Bensiinimoottori (liike) $25\\,\\%$",
-     "f": false
-    },
-    {
-     "p": "Aurinkopaneeli (sähkö) $20\\,\\%$",
+     "fig": "kalvo/efficiencies",
      "f": false
     }
    ],
@@ -252,7 +249,8 @@
     {
      "p": "Sähkölämmittimen hyötysuhde on lähes $100\\,\\%$."
     }
-   ]
+   ],
+   "cols": "c64"
   },
   {
    "type": "esimerkki",
@@ -394,7 +392,14 @@
     {
      "p": "Suuri teho ei tarkoita hyvää hyötysuhdetta: $100\\,\\text{W}$:n ja $60\\,\\text{W}$:n hehkulampun $\\eta$ on sama $5\\,\\%$."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lampbar",
+     "f": false
+    }
+   ],
+   "cols": "c64"
   }
  ]
 }

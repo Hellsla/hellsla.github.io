@@ -91,7 +91,13 @@
     {
      "p": "**Oikea on C:** bensiini noin $43\\,\\text{MJ/kg}$, ilmakuiva puu noin $15\\,\\text{MJ/kg}$."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fuels"
+    }
+   ],
+   "cols": "c64"
   },
   {
    "type": "muistiinpano",
@@ -205,7 +211,14 @@
     {
      "p": "Lämpöarvo ei ole lämpötila."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/boiler",
+     "f": false
+    }
+   ],
+   "cols": "c46"
   },
   {
    "type": "esimerkki",

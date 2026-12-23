@@ -371,7 +371,7 @@
      "p": "Teho kertoo vauhdin, **energia = teho · aika**."
     },
     {
-     "p": "\"Teho on $2\\,\\text{kWh}$\" on virhe: teho on watteina, energia kilowattitunteina."
+     "p": "\"Teho on $2\\,\\text{kWh}$\" on virhe: teho ilmoitetaan watteina, ja kilowattitunti on energian yksikkö."
     }
    ],
    "right": [

@@ -91,7 +91,14 @@
     {
      "p": "**Oikea on B:** noin $4\\,\\%$ sähkön kulutuksesta vuonna 2024."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/pylons",
+     "f": false
+    }
+   ],
+   "cols": "c46"
   },
   {
    "type": "muistiinpano",
@@ -125,20 +132,14 @@
    "cols": "c64",
    "left": [
     {
-     "p": "$10\\,\\text{MW}$ siirretään $10\\,\\text{km}$ samanlaisilla johtimilla.",
+     "fig": "kalvo/voltages",
      "f": false
-    },
-    {
-     "p": "$20\\,\\text{kV}$: häviö $0{,}80\\,\\text{MW}$ eli $8{,}0\\,\\%$"
-    },
-    {
-     "p": "$110\\,\\text{kV}$: häviö $0{,}026\\,\\text{MW}$ eli $0{,}26\\,\\%$"
-    },
-    {
-     "p": "$400\\,\\text{kV}$: häviö $0{,}0020\\,\\text{MW}$ eli $0{,}020\\,\\%$"
     }
    ],
    "right": [
+    {
+     "p": "$10\\,\\text{MW}$ siirretään $10\\,\\text{km}$ samanlaisilla johtimilla."
+    },
     {
      "p": "Arvot ovat mallin laskemia esimerkkejä, eivät todellisen linjan mittauksia."
     },
@@ -221,9 +222,7 @@
     },
     {
      "p": "Erotus $3{,}3\\,\\text{TWh}$ eli noin $9\\,\\%$ (arvio)."
-    }
-   ],
-   "right": [
+    },
     {
      "p": "Kuuma vesi on ympäristöä selvästi lämpimämpää."
     },
@@ -232,6 +231,12 @@
     },
     {
      "p": "Lähteet: Energiateollisuus, 2024."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heatnet",
+     "f": false
     }
    ]
   },
@@ -253,7 +258,14 @@
     {
      "p": "Häviö on käyttäjälle hyödytöntä, mutta energia säilyy."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/leaks",
+     "f": false
+    }
+   ],
+   "cols": "c46"
   },
   {
    "type": "muistiinpano",

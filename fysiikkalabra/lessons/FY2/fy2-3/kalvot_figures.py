@@ -83,7 +83,7 @@ def kwh():
 
 
 def powers():
-    f = Fig("kal23-powers", 640, "Vaakapylväät samassa mittakaavassa: tyypillisiä tehoja LED-lampusta 8 W sähkökiukaaseen 8 kW.", size=36, width=760)
+    f = Fig("kal23-powers", 640, "Vaakapylväät: tyypillisiä tehoja LED-lampusta 8 W sähkökiukaaseen 8 kW. Pienimmät pylväät on piirretty näkyvään vähimmäisleveyteen.", size=36, width=760)
     for i, (name, val, lab) in enumerate((("LED-lamppu", 8, r"8\,\text{W}"), ("kannettava", 50, r"50\,\text{W}"), ("televisio", 80, r"80\,\text{W}"),
             ("jääkaappi", 100, r"100\,\text{W}"), ("hiustenkuivain", 1800, r"1800\,\text{W}"), ("vedenkeitin", 2000, r"2000\,\text{W}"), ("sähkökiuas", 8000, r"8\,\text{kW}"))):
         y = 30 + 88 * i

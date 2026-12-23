@@ -1,5 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>")."""
-from figlib import Fig, INK, COPPER, HOT, HEAT_LIGHT
+import math
+from figlib import Fig, INK, MUTED, HOT, HEAT_LIGHT, COPPER, COLD
 
 def _split(fid, label, src, total, useful_name, useful, heat, part):
     """One energy stream splitting into a useful part and losses; the widths are to scale."""
@@ -65,4 +66,98 @@ def pair():
     return f.svg()
 
 
-FIGURES = {"lamp": lamp, "pair": pair, "kettle": kettle, "kettle-end": kettle_end, "drill": drill, "drill-end": drill_end}
+def _vbars(fid, label, rows, top):
+    f = Fig(fid, 600, label, size=42)
+    base = 480
+    for i, (name, val, text, color) in enumerate(rows):
+        x = 90 + i * 260
+        h = 360 * val / top
+        f.rect(x, base - h, 160, h, color, INK, 3)
+        f.tex(x + 80, base - h - 35, text, "middle", INK, 42, 250)
+        f.tex(x + 80, base + 55, rf"\text{{{name}}}", "middle", INK, 40, 260)
+    f.line(40, base, 560, base, INK, 4)
+    return f.svg()
+
+
+def _hbars(fid, label, rows, top, width=600):
+    f = Fig(fid, 640, label, size=36, width=width)
+    step = 600 / len(rows)
+    for i, (name, val, text) in enumerate(rows):
+        y = 25 + step * i
+        w = max(330 * val / top, 4)
+        f.tex(20, y + 14, rf"\text{{{name}}}", "start", INK, 36, 460)
+        f.rect(20, y + 40, w, 40, HEAT_LIGHT, INK, 2.5)
+        f.tex(36 + w, y + 60, text, "start", INK, 36, 200)
+    return f.svg()
+
+
+def _smoke(f, x, y, s=1.0, color="#adb5bd"):
+    for dx, dy, r in ((0, 0, 34), (38, -28, 44), (90, -40, 52), (140, -20, 40)):
+        f.circle(x + dx * s, y + dy * s, r * s, color, None, 0)
+
+
+def _windmill(f, x, y, s=1.0):
+    f.line(x, y, x, y + 190 * s, INK, 10 * s)
+    for a in (-90, 30, 150):
+        f.line(x, y, x + 100 * s * math.cos(math.radians(a)), y + 100 * s * math.sin(math.radians(a)), INK, 12 * s, cap="round")
+    f.circle(x, y, 14 * s, HEAT_LIGHT, INK, 3)
+
+
+def car():
+    f = Fig("kal24-car", 520, "Kaavakuva: auto, jonka bensiinimoottorin ottoteho on 60 kW.", size=44)
+    f.path("M60,330 L90,240 L190,225 L250,140 H410 L470,230 L550,250 V370 H60 Z", COLD, INK, 7)
+    f.path("M262,165 H325 V225 H220 Z M345,165 H398 L435,225 H345 Z", "#fffdf8", INK, 4)
+    for x in (170, 450):
+        f.circle(x, 375, 55, "#495057", INK, 6)
+        f.circle(x, 375, 20, "#ced4da", INK, 3)
+    f.line(20, 434, 580, 434, INK, 5)
+    f.tex(300, 70, r"60\,\text{kW}", "middle", INK, 52, 300)
+    f.tex(300, 490, r"\text{liikkeeseen: ?}", "middle", INK, 44, 400)
+    return f.svg()
+
+
+def eta():
+    f = Fig("kal24-eta", 640, "Kaavakuva: otettu energia jakautuu hyötyenergiaksi ja häviöiksi.", size=46)
+    f.tex(300, 45, r"E_\text{o}", "middle", INK, 56, 200)
+    f.block_arrow(300, 90, 300, 270, COPPER, shaft=170, head=230, headlen=60)
+    f.block_arrow(235, 300, 130, 480, HEAT_LIGHT, shaft=60, head=120, headlen=50)
+    f.block_arrow(365, 300, 470, 480, HOT, shaft=110, head=170, headlen=50)
+    f.tex(130, 540, r"E_\text{a}", "middle", INK, 56, 200)
+    f.tex(130, 600, r"\text{hyöty}", "middle", INK, 42, 240)
+    f.tex(470, 540, r"E_\text{h}", "middle", HOT, 56, 200)
+    f.tex(470, 600, r"\text{häviöt}", "middle", HOT, 42, 240)
+    return f.svg()
+
+
+def balance():
+    f = Fig("kal24-balance", 620, "Pylväät: otettu energia on yhtä suuri kuin hyötyenergia ja häviöt yhteensä.", size=46)
+    f.rect(90, 80, 160, 440, COPPER, INK, 3)
+    f.rect(350, 80, 160, 310, HOT, INK, 3)
+    f.rect(350, 390, 160, 130, HEAT_LIGHT, INK, 3)
+    f.line(40, 80, 560, 80, INK, 3, "10 8")
+    f.line(40, 520, 560, 520, INK, 4)
+    f.tex(170, 565, r"E_\text{o}", "middle", INK, 52, 200)
+    f.tex(430, 565, r"E_\text{a} + E_\text{h}", "middle", INK, 48, 260)
+    f.tex(540, 455, r"E_\text{a}", "start", INK, 46, 60)
+    f.tex(540, 235, r"E_\text{h}", "start", HOT, 46, 60)
+    return f.svg()
+
+
+def lampbar():
+    f = Fig("kal24-lampbar", 620, "Pylväs: hehkulampun 60 W:sta 3 W on valotehoa ja 57 W lämpötehoa.", size=44)
+    per = 8
+    f.rect(100, 540 - 57 * per, 180, 57 * per, HOT, INK, 3)
+    f.rect(100, 540 - 60 * per, 180, 3 * per, HEAT_LIGHT, INK, 3)
+    f.line(40, 540, 340, 540, INK, 4)
+    f.tex(310, 48, r"\text{valo }3\,\text{W}", "start", INK, 46, 280)
+    f.tex(310, 310, r"\text{lämpö }57\,\text{W}", "start", HOT, 46, 280)
+    f.tex(190, 590, r"60\,\text{W}", "middle", INK, 46, 200)
+    return f.svg()
+
+
+def efficiencies():
+    return _hbars("kal24-eff", "Vaakapylväät: tyypillisiä hyötysuhteita.", (("Hehkulamppu (valo)", 5, r"5\,\%"), ("Ledilamppu (valo)", 30, r"30\,\%"),
+        ("Vedenkeitin (veden lämpö)", 90, r"90\,\%"), ("Sähkömoottori (liike)", 90, r"90\,\%"), ("Bensiinimoottori (liike)", 25, r"25\,\%"), ("Aurinkopaneeli (sähkö)", 20, r"20\,\%")), 100)
+
+
+FIGURES = {"efficiencies": efficiencies, "car": car, "eta": eta, "balance": balance, "lampbar": lampbar, "lamp": lamp, "pair": pair, "kettle": kettle, "kettle-end": kettle_end, "drill": drill, "drill-end": drill_end}

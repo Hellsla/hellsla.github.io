@@ -58,7 +58,7 @@
    ],
    "right": [
     {
-     "fig": "fy2-8/greenhouse",
+     "fig": "kalvo/greenhouse",
      "f": false
     }
    ]
@@ -93,7 +93,14 @@
     {
      "p": "**Oikea on B:** lämpösäteily pääsisi lähes esteettä avaruuteen."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/nogreen",
+     "f": false
+    }
+   ],
+   "cols": "c46"
   },
   {
    "type": "muistiinpano",
@@ -128,7 +135,7 @@
    "type": "muistiinpano",
    "id": "polttaminen",
    "title": "Miksi polttaminen lisää hiilidioksidia?",
-   "cols": "c64",
+   "cols": "c46",
    "left": [
     {
      "p": "Fossiiliset polttoaineet ovat muinaisten eliöiden kemiallista energiaa.",
@@ -143,11 +150,15 @@
     },
     {
      "p": "Biomassankin poltto vapauttaa hiilidioksidia; uusi kasvu sitoo sen vasta vuosikymmenten kuluessa."
+    },
+    {
+     "p": "Vedyn palaessa syntyy vain vettä."
     }
    ],
    "right": [
     {
-     "p": "Vedyn palaessa syntyy vain vettä."
+     "fig": "kalvo/burning",
+     "f": false
     }
    ]
   },
@@ -180,7 +191,13 @@
     {
      "p": "**Oikea on C:** $820 : 12 \\approx 68$."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lifecycle"
+    }
+   ],
+   "cols": "c64"
   },
   {
    "type": "muistiinpano",
@@ -237,7 +254,7 @@
    "type": "muistiinpano",
    "id": "kaava",
    "title": "Päästön laskeminen",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
     {
      "math": "m = eE",
@@ -258,9 +275,7 @@
        "energia"
       ]
      ]
-    }
-   ],
-   "right": [
+    },
     {
      "p": "Yksiköt: $m$ ($\\text{g}$), $e$ ($\\text{g/kWh}$), $E$ ($\\text{kWh}$)."
     },
@@ -270,6 +285,12 @@
     },
     {
      "p": "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mass-eq",
+     "f": false
     }
    ]
   },
@@ -291,7 +312,14 @@
     {
      "p": "**Kestävä energiatalous** täyttää nykyiset tarpeet viemättä tulevilta sukupolvilta mahdollisuuksia."
     }
-   ]
+   ],
+   "right": [
+    {
+     "fig": "kalvo/choices",
+     "f": false
+    }
+   ],
+   "cols": "c46"
   },
   {
    "type": "esimerkki",
