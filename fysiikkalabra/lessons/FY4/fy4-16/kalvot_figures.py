@@ -40,8 +40,9 @@ XL, XR = SX - H / math.tan(math.radians(52)), SX + H / math.tan(math.radians(30)
 
 def _hill(f, gid):
     _snow(f, f"M8,{YB} H{n(XL)} L{SX},{SY} L{n(XR)},{YB} H592 V{YB + 24} H8 Z", gid)
-    for deg, side, x, face, coat, sid in ((52, -1, SX - 30, True, COLD, gid + "a"), (-30, 1, SX + 50, False, GOOD, gid + "b")):
-        y = SY + abs(x - SX) * math.tan(math.radians(abs(deg)))
+    for deg, side, x, face, coat, sid in ((52, -1, SX, True, COLD, gid + "a"), (-30, 1, SX, False, GOOD, gid + "b")):
+        y = SY + 36                                   # both sleds at the same height, 36 below the summit
+        x += side * 36 / math.tan(math.radians(abs(deg)))
         page.sled(f, x, y, deg, 0.62, sid, coat=coat, face_left=face)
 
 
@@ -124,11 +125,14 @@ def brake():
     f = Fig("kal-brake", 420, "Vasemmalla hissi, joka nousee ja hidastaa: nopeus ylös, kiihtyvyys alas. Oikealla ihmisen voimakuvio: paino G alas "
             "ja tukivoima N ylös, painoa lyhyempänä.", size=32)
     floor = page.cabin(f, 20, 60, 150, 300)
-    page.person(f, 95, floor, 190)
+    f.rect(60, floor - 12, 70, 12, "#dde1e6", INK, 2.5, 4)
+    page.person(f, 95, floor - 12, 190)
     page.vline(f, 205, 190, 205, 100, sym=r"\overline{v}", lab=(30, 0))
+    f.add('<g class="f" data-f="r">')                  # the answer: a downward, N < G
     page.vline(f, 205, 250, 205, 320, col="#e8590c", sym=r"\overline{a}", lab=(30, 0))
     f.line(265, 20, 265, 400, RULE, 1.5, "6 6")
     _person_fbd(f, 400, 215, 45.0, -1.40, 0.34, 74, 110)
+    f.add("</g>")
     return page_crop(f.svg(), 8, 40, 488, 366)
 
 
@@ -139,14 +143,16 @@ def chute():
     page.canopy(f, 120, 250, 1.35, 150, "kc-c")
     page.skydiver_hang(f, 120, 250, 1.35)
     page.vline(f, 190, 250, 190, 350, sym=r"\overline{v}", lab=(28, 0))
+    f.add('<g class="f" data-f="a">')
     f.line(260, 20, 260, 400, RULE, 1.5, "6 6")
     m = 80.0; G = m * g; cx, cy, w, h = 390, 215, 90, 80
     d = FBD(f, 0.19, body=(cx, cy, w, h), m=m, a=(0, 0))
     d.force("F_v", (0, G), (cx - 22, cy - h / 2), "drag", v_rel=(0, -1), tex=r"\overline{F}_\text{v}", lab=(-38, 16))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(28, -6))
     d.draw()
-    f.tex(465, 160, r"a = 0", "middle", MUTED, 32, 130)
-    return page_crop(f.svg(), 14, 20, 516, 388)
+    f.tex(485, 135, r"a = 0", "middle", MUTED, 32, 130)
+    f.add("</g>")
+    return page_crop(f.svg(), 14, 20, 532, 388)
 
 
 def scene():

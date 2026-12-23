@@ -56,10 +56,10 @@
      ],
      "notes": "Teoriakalvo. Kysy ennen paljastusta: millaisessa liikkeessä kiihtyvyys osoittaa ylös?"},
 
-    {"type": "pohdi", "id": "jarrutus", "title": "Hissi nousee ja hidastaa", "box": "Esimerkki 2",
+    {"type": "pohdi", "id": "jarrutus", "title": "Hissi nousee ja hidastaa", "box": "Pohdi",
      "left": [
        {"p": "Ihmisen massa on $45{,}0\\,\\text{kg}$. Hissi nousee ja hidastaa: kiihtyvyyden suuruus on $1{,}40\\,\\text{m/s}^2$. Mitä vaaka näyttää?", "f": false},
-       {"p": "Suunta ylös positiivinen: $\\qa{a} = -1{,}40\\,\\text{m/s}^2$."},
+       {"p": "Suunta ylös positiivinen: $\\qa{a} = -1{,}40\\,\\text{m/s}^2$.", "f": "r"},
        {"math": "\\qf{N} = m(g + \\qa{a})"},
        {"math": "\\qf{N} = 45{,}0\\,\\text{kg} \\cdot (9{,}81 - 1{,}40)\\,\\text{m/s}^2 \\approx {n:brake_N:3}\\,\\text{N}"},
        {"answer": "Vaaka näyttää ${n:brake_kg:3}\\,\\text{kg}$."}
@@ -143,6 +143,6 @@
        {"p": "**Energiaperiaate**", "f": "3"},
        {"p": "Molemmat alkavat **voimakuviosta**.", "f": "4"}
      ],
-     "notes": "Exit: jokainen kertoo parille yhden tilanteen ja siihen sopivan työkalun."}
+     "notes": "Exit: jokainen kertoo parille yhden tilanteen ja siihen sopivan työkalun. Kohdassa 3 myös liikeyhtälöperustelu kelpaa: $\\qf{F_\\text{v}} = mg$, joten $W_\\text{v} = -\\qf{F_\\text{v}} h$."}
   ]
 }

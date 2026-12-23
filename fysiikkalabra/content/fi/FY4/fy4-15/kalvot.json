@@ -48,11 +48,11 @@
 
     {"type": "pohdi", "id": "esim2", "title": "Pienvesivoimalan teho ja energia", "box": "Esimerkki 2", "cols": "c64",
      "left": [
-       {"p": "$h = 5{,}5\\,\\text{m}$, $Q = 18\\,\\text{m}^3/\\text{s}$, $\\eta = 0{,}88$. Oletetaan, että virtaama ja teho pysyvät vakioina.", "f": false},
+       {"p": "$h = 5{,}5\\,\\text{m}$, $Q = 18\\,\\text{m}^3/\\text{s}$, $\\eta = 0{,}88$. Oletetaan, että virtaama ja teho pysyvät vakioina. Laske sähköteho ja vuorokaudessa ($24\\,\\text{h}$) saatava energia.", "f": false},
        {"math": "P = \\eta\\rho Q g h"},
        {"math": "P = 0{,}88 \\cdot 1000\\,\\tfrac{\\text{kg}}{\\text{m}^3} \\cdot 18\\,\\tfrac{\\text{m}^3}{\\text{s}} \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 5{,}5\\,\\text{m}", "f": "s"},
-       {"math": "P = {n:P2:3}\\,\\text{MW} \\approx {n:P2:2}\\,\\text{MW}", "f": "s"},
-       {"math": "E = Pt = {n:P2:3}\\,\\text{MW} \\cdot 24\\,\\text{h} \\approx {n:E2:2}\\,\\text{MWh}"}
+       {"math": "P = {n:P2:4}\\,\\text{MW} \\approx {n:P2:2}\\,\\text{MW}", "f": "s"},
+       {"math": "E = Pt = {n:P2:4}\\,\\text{MW} \\cdot 24\\,\\text{h} \\approx {n:E2:2}\\,\\text{MWh}"}
      ],
      "right": [{"fig": "kalvo/small", "f": false}],
      "notes": "Laskekaa itse ennen paljastusta. Huomauta: teho (MW) ja energia (MWh) ovat eri suureita."},
@@ -83,7 +83,7 @@
        {"math": "P = \\tfrac12 \\eta \\rho A \\qv{v}^3", "main": true, "f": false},
        {"symbols": [["$\\eta$", "hyötysuhde $P : P_\\text{tuuli}$"], ["$\\rho$", "ilman tiheys"], ["$A$", "pyyhkäisyala $\\pi r^2$"], ["$\\qv{v}$", "häiriötön tuuli"]]},
        {"p": "Kun $\\eta$ pysyy samana, teho on verrannollinen $A$:han ja $\\qv{v}^3$:een."},
-       {"p": "**Malli** pätee, kun voimala ei ole saavuttanut **nimellistehoaan**."}
+       {"p": "**Malli** sopii likimain, kun voimala on käynnissä ja teho on selvästi alle **nimellistehon**."}
      ],
      "right": [{"fig": "kalvo/rotor", "f": false}],
      "notes": "Korosta: $v$ on häiriöttömän tuulen nopeus, ei roottorin kohdalla."},

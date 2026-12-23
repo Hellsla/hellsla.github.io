@@ -227,23 +227,23 @@ def air_fbd():
     f.tex(460, 20, r"\text{punnus}", "middle", MUTED, 28)
     f.line(330, 8, 330, 322, RULE, 2, "7 7")
     _cart_fbd(f, 150, 180, 48, m1, T)
-    _hang_fbd(f, 450, 170, 80, m2, T)
+    _hang_fbd(f, 450, 180, 48, m2, T)
     return crop(f.svg(), 40, 0, 500, 330)
 
 
 def sleds():
-    f = Fig("kal13-sled", 200, "Tilannekuva: kaksi kelkkaa jäällä narulla toisiinsa sidottuina. Etummaista kelkkaa, 4,0 kg, vedetään toisella narulla 18 newtonin voimalla; takimmaisen massa on 2,0 kg.", size=34)
+    f = Fig("kal13-sled", 200, "Tilannekuva: kaksi kelkkaa jäällä narulla toisiinsa sidottuina. Etummaista kelkkaa, 4,0 kg, vedetään toisella narulla 18 newtonin voimalla; takimmaisen massa on 2,0 kg. Molemmat narut ovat vaakasuorat.", size=34)
     f.rect(0, 150, 600, 26, ICE, ICE_EDGE, 2)
     def sled(x, w):
         f.path(f"M{x},144 H{x + w} q22,0 22,-24", "none", INK, 5)
         for lx in (x + 16, x + w - 16): f.line(lx, 144, lx, 122, INK, 5)
         f.rect(x, 92, w, 30, SAND_DARK, GRAIN, 2.5, 4)
     sled(30, 120); sled(260, 160)
-    f.path("M172,120 L260,108", "none", COPPER, 5)
-    f.path("M442,120 L580,92", "none", COPPER, 5)
-    f.tex(90, 56, r"2{,}0\,\text{kg}", "middle", INK, 34, 180)
-    f.tex(340, 56, r"4{,}0\,\text{kg}", "middle", INK, 34, 180)
-    f.tex(520, 56, r"18\,\text{N}", "middle", INK, 34, 130)
+    f.path("M150,107 H260", "none", COPPER, 5)
+    f.path("M420,107 H580", "none", COPPER, 5)
+    f.tex(120, 56, r"m_2 = 2{,}0\,\text{kg}", "middle", INK, 30, 220)
+    f.tex(354, 56, r"m_1 = 4{,}0\,\text{kg}", "middle", INK, 30, 220)
+    f.tex(540, 56, r"18\,\text{N}", "middle", INK, 34, 130)
     return crop(f.svg(), 14, 24, 580, 160)
 
 

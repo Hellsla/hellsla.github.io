@@ -55,7 +55,7 @@
     {"type": "tilanne", "id": "kuvaaja", "title": "Massa ja muoto ratkaisevat", "cols": "c46",
      "left": [
        {"p": "Raskaamman nopeus ehtii kasvaa suuremmaksi ennen kuin $\\qf{F_\\text{v}} = G$. Vatsa alaspäin mallin arvot ovat noin ${n:sim-vT-60:2}\\,\\text{m/s}$ ja ${n:sim-vT-100:2}\\,\\text{m/s}$.", "f": false},
-       {"p": "**Pää edellä** poikkipinta-ala on pienempi ja muoto virtaviivaisempi: rajanopeus on suurempi."}
+       {"p": "**Pää edellä** saman hyppääjän poikkipinta-ala on pienempi ja muoto virtaviivaisempi: rajanopeus on suurempi."}
      ],
      "right": [{"fig": "kalvo/vt", "f": false}],
      "notes": "Teoriakalvo. Alussa käyrät ovat yhtä jyrkät. Kysy: miksi ne eroavat myöhemmin?"},
@@ -93,7 +93,7 @@
     {"type": "tilanne", "id": "varjo", "title": "Varjo aukeaa",
      "cols": "c46",
      "left": [
-       {"p": "$\\qf{F_\\text{v}} > G$: kokonaisvoima ja $\\qa{\\overline{a}}$ osoittavat **ylös**, nopeus yhä **alas**.", "f": false},
+       {"p": "**Aukeamisen aikana** $\\qf{F_\\text{v}} > G$: kokonaisvoima ja $\\qa{\\overline{a}}$ osoittavat **ylös**, nopeus yhä **alas**.", "f": false},
        {"p": "Nopeus pienenee, joten $\\qf{F_\\text{v}}$ pienenee, kunnes taas $\\qf{F_\\text{v}} = G$."},
        {"p": "Kuvassa $\\qf{F_\\text{v}} = 3G$. Kerroin riippuu varjosta ja hetkestä."}
      ],
