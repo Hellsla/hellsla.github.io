@@ -114,7 +114,7 @@ new p5((p) => {
     p.fill(...RED); p.noStroke(); p.rect(ax - 2.5, a0, 5, aLen - hl);      // G starts at the weight (teacher B 815)
     p.triangle(ax, a0 + aLen, ax - hw, a0 + aLen - hl, ax + hw, a0 + aLen - hl);
     p.drawingContext.shadowBlur = 0;
-    p.textAlign(p.LEFT, p.CENTER); p.textSize(ts(12)); p.textStyle(p.BOLD); p.text('$G$', ax + 7, a0 + aLen / 2); p.textStyle(p.NORMAL);
+    p.textAlign(p.LEFT, p.CENTER); p.textSize(ts(12)); p.textStyle(p.BOLD); p.text('$G$', ax + 11, Math.max(a0 + aLen / 2, by + bh + 8)); p.textStyle(p.NORMAL);
 
     drawChart(idx, m, bars, chartFull);
     drawLegend(idx);
