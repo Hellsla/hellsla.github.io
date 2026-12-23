@@ -53,7 +53,7 @@
      "f": false
     },
     {
-     "p": "**B:** kappale lähtee ääriasennosta ja käy kummallakin puolella. Vauhti ei ole vakio, joten käyrä on pehmeä."
+     "p": "**B:** kappale lähtee ääriasennosta ja käy kummallakin puolella. Vauhti muuttuu vähitellen ja on ääriasennossa nolla, joten käyrä kääntyy pehmeästi."
     }
    ],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Huomio: A:ssa vauhti olisi vakio."
@@ -121,6 +121,10 @@
    "id": "jousi",
    "title": "Jousen ja kappaleen jaksonaika",
    "left": [
+    {
+     "p": "Kun ainoa liikkeen suuntainen voima on jousen voima (kitkaton):",
+     "f": false
+    },
     {
      "math": "T = 2\\pi\\sqrt{\\frac{m}{k}}",
      "main": true,
@@ -211,7 +215,7 @@
      "f": false
     }
    ],
-   "notes": "Kuva: Foucault'n heiluri Saitaman nuorisotiedemuseossa. Pienillä kulmilla $\\sin\\alpha \\approx \\alpha$, joten palauttava voima on verrannollinen poikkeamaan."
+   "notes": "Kuva: Foucault'n heiluri Saitaman nuorisotiedemuseossa. Pienillä kulmilla $\\sin\\alpha \\approx \\alpha$ ($\\alpha$ radiaaneina), joten palauttava voima on verrannollinen poikkeamaan."
   },
   {
    "type": "pohdi",
@@ -258,7 +262,11 @@
      "main": true
     },
     {
-     "p": "Ääriasennossa kaikki on **potentiaalienergiaa**, tasapainoasemassa **liike-energiaa**."
+     "p": "Ääriasennossa kaikki on **jousen potentiaalienergiaa**, tasapainoasemassa **liike-energiaa**."
+    },
+    {
+     "p": "Kuvaajassa $k = 20\\,\\text{N/m}$ ja $A = 10\\,\\text{cm}$.",
+     "f": false
     }
    ],
    "right": [
@@ -384,13 +392,13 @@
      "h": "a) Matemaattinen heiluri, pienet heilahdukset"
     },
     {
-     "math": "T = 2\\pi\\sqrt{\\frac{l}{g}} = 2\\pi\\sqrt{\\frac{12\\,\\text{m}}{9{,}81\\,\\text{m/s}^2}} = {n:T2:3}\\,\\text{s}"
+     "math": "T = 2\\pi\\sqrt{\\frac{l}{g}} = 2\\pi\\sqrt{\\frac{12\\,\\text{m}}{9{,}81\\,\\text{m/s}^2}} = {n:T2:4}\\,\\text{s}"
     },
     {
      "h": "b) Minuutti jaettuna jaksonajalla"
     },
     {
-     "math": "N = \\frac{60\\,\\text{s}}{{n:T2:3}\\,\\text{s}} = {n:N2:3}"
+     "math": "N = \\frac{60\\,\\text{s}}{{n:T2:4}\\,\\text{s}} = {n:N2:3}"
     },
     {
      "answer": "$T \\approx {n:T2:2}\\,\\text{s}$; minuutissa noin ${n:N2:2}$ jaksoa"

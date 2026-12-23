@@ -105,7 +105,7 @@ def pend_sit():
     angle(f, 270, 46, 35, 100)
     f.tex(299, 181, r"\alpha", "middle", INK, 40)
     f.tex(385, 150, "l", "middle", INK, 44)
-    return f.svg().replace('viewBox="0 0 600 420"', 'viewBox="70 14 400 400"')
+    return f.svg().replace('viewBox="0 0 600 420"', 'viewBox="70 14 410 400"')
 
 
 def _person(f, x, seat, standing):
