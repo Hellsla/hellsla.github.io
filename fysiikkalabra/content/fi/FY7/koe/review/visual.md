@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 207a4a659690be07
+CONTENT-HASH: 82739a073f98acb2
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fy7-k7 c) substitution (page-390-58) — the inline \tfrac fractions with units are still very small — use \dfrac.
-- [Minor] solutions.md fy7-k5 a) Järkevyys — "Hilavakio on muutaman aallonpituuden kokoinen, ja vastaa" has a wrong comma (shared subject) — "kokoinen ja vastaa".
+- [Minor] solutions.md k2 c) Sijoitus (390 px) — the new chain is wider than the column (333 of 298 px), so the last unit "/kg" is hidden behind a sideways scroll. NYT `$\approx 0{,}084 \cdot 10^{11}\,\text{C/kg} \approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$` UUSI `$\approx 0{,}084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$`.
+- [Minor] solutions.md "Hyväksytään myös" — append to the new "Kohdassa c poikkeama …" bullet: "Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa kysymykseen …*." (the other two bullets name their tick).
 
 ## Checked
-- Delta: terms kuori, magneettivuon tiheys, hilavakio; Δ(r²) sentence; k7 c uncertainty sum; moved graph labels.
-- fig-2-390: both point labels now clear of the fit line and points (earlier Polish fixed).
-- page-390-13, -53, -58; contact-2 and contact-5: layout intact, no clipping seen.
-- 1280 px not re-inspected; unchanged layout relies on the last PASS.
+- Delta: `git diff 9aeae7cdca` of fi koe tasks.json and solutions.md.
+- Own Playwright crops of a fresh preview build, details and solutions opened: 11 changed passages and the Δ(e/m) substitution at 390 and 1280 px, plus the new ≈ chain at 360 and 390 px (scroll width measured).
+- No KaTeX errors, no horizontal page overflow.
+- Figures and unchanged text not re-judged; they rely on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

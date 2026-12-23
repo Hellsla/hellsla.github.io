@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 85d734b13ae0c110
+CONTENT-HASH: 81208fb24c6d05ff
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, formula paragraph — "The time of one revolution…" hangs after the graph and detector sentences — move it before "The graph below".
-- [Minor] same sentence — "orbit" where the paragraph says "path" — use "path".
-- [Minor] fig-2…5 — irregular gaps in the field marks make the uniform field look patchy — draw a regular grid.
+- [Minor] syklotroni — B marks are grey, E arrows purple and the path red (the force colour) — B green, E brown as in the spectrometer, path purple.
+- [Minor] lesson.md, cyclotron sentence — repeats the photo caption and leaves the growing radius unsaid — add ", so the radius of its path grows."
 
 ## Checked
-- Delta: theory-1280-1 and -2 (aurora caption, new revolution sentence), intro-1280, stage-herata-390, stage-ennusta-390-1, open-ennusta-1280-1, fig-2…5-390 (enlarged: labels whole, radii r/2, r, 2r, 4r, arrow at slit points up).
-- Prior-knowledge rows judged from source (box closed in captures).
+- Delta on the previous FAIL: jalkeen-en-360 and -1280 (syklotroni). "q > 0" no longer covers the path, the particle or the arrowheads; the spiral is unbroken and the label readable.
 
 ## Scores
-illustrations 4 · typography 5 · language 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: b0727d7f660f25b9
+CONTENT-HASH: efe910d05cfccbb2
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] 3-360/3-1280 (k-errors passage) — "Lenz's" appears with both a straight and a curly apostrophe — use one form.
+- [Minor] solutions.md k2 c) Sijoitus (390 px) — the new chain is wider than the column (333 of 298 px), so the last unit "/kg" is hidden behind a sideways scroll. NYT `$\approx 0.084 \cdot 10^{11}\,\text{C/kg} \approx 0.08 \cdot 10^{11}\,\text{C/kg}$` UUSI `$\approx 0.084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0.08 \cdot 10^{11}\,\text{C/kg}$`.
+- [Minor] solutions.md "Hyväksytään myös" — append to the new "In part c the deviation …" bullet: "Earns the tick *I wrote a conclusion that answers the question …*." (the other two bullets name their tick).
 
 ## Checked
-- Delta since rev 88dd137528: wording only, five sentences in solutions.md (1 i, 1 j, k-errors list, "also accepted", k4 b reading of graph), all clear and idiomatic, terms consistent.
-- Viewed all ten captures of the new wording (preview built after the change), 0–4 at 360 and 1280: the five passages wrap cleanly, mathematics renders, no clipping at the sides or overflow. The top edge under the sticky bar in 0-360 and 1-360 is scroll position in the capture, not a layout fault.
-- Old preview at 390 px, hints/solutions opened (own Node Playwright renders): 1 i) justification and k4 b) worked solution viewed; no clipping, page width 390, no KaTeX errors.
-- Figures unchanged; previous PASS relied on.
+- Delta: `git diff 9aeae7cdca` of en koe tasks.json and solutions.md.
+- Own Playwright crops of a fresh preview build, details and solutions opened: 11 changed passages and the Δ(e/m) substitution at 390 and 1280 px, plus the new ≈ chain at 360 and 390 px (scroll width measured).
+- No KaTeX errors, no horizontal page overflow.
+- Figures and unchanged text not re-judged; they rely on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4

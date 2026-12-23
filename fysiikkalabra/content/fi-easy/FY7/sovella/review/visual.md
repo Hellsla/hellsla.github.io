@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 21fd1389f4583a37
+CONTENT-HASH: d65544249047ee3d
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- [Minor] tasks.json dynamo e) — NYT "…3,0 W:n tehon ja dynamon hyötysuhde on 60 %." UUSI "…3,0 W:n tehon. Dynamon hyötysuhde on 60 %."
+- [Minor] tasks.json intro — "myös" in two consecutive sentences. NYT "Perustelet myös valintasi. Arvioi laskutehtävissä lyhyesti myös, onko tulos järkevä." UUSI "Perustelet myös valintasi. Arvioi laskutehtävissä lyhyesti, onko tulos järkevä."
 
 ## Checked
-- Delta (diff from 79fb969f2e, solutions.md): fy7-s1 e) isotope ratio split before ≈; fy7-s2 e) force value 0,955 N → 0,9549 N.
-- Own captures of the built fi-easy page, solutions open: ratio paragraph at 360, 390, 1280 px (phone wraps before ≈, laptop one line).
-- s2 e) Sijoitus at 360 and 390 px: aligned rows, equals signs in one column, 0,9549 N, then Vastaus 0,95 N.
-- s2 e) Vastaus and Järkevyys at 1280 px (Sijoitus last row visible): layout intact.
-- No KaTeX errors and no horizontal page overflow at 360, 390, 1280 px.
-- Figures untouched by the delta, not re-judged.
+- Delta: `git diff 9aeae7cdca` of fi-easy sovella tasks.json and solutions.md.
+- Own Playwright crops of a fresh preview build, details and solutions opened: 5 changed passages at 390 and 1280 px.
+- No KaTeX errors, no horizontal page overflow.
+- Figures and unchanged text not re-judged; they rely on the previous PASS.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

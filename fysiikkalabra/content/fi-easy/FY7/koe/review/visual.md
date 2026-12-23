@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 35372f1dff82afd6
+CONTENT-HASH: be17fb2d6f7d3ef9
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] k7 c) substitution and Kaava (390 and 1280 px) — the \tfrac uncertainty sum with units is very small — use \dfrac.
+- [Minor] solutions.md k2 c) Sijoitus (390 px) — the new chain is wider than the column (333 of 298 px), so the last unit "/kg" is hidden behind a sideways scroll. NYT `$\approx 0{,}084 \cdot 10^{11}\,\text{C/kg} \approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$` UUSI `$\approx 0{,}084 \cdot 10^{11}\,\text{C/kg}$ $\approx 0{,}08 \cdot 10^{11}\,\text{C/kg}$`.
+- [Minor] solutions.md "Hyväksytään myös" — append to the new "Kohdassa c poikkeama …" bullet: "Täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa kysymykseen …*." (the other two bullets name their tick).
 
 ## Checked
-- Delta: changed option, task and solution wordings; the k2 graph label move; the new k7 uncertainty text.
-- Figures fig-1 to fig-4 at 390 px; the k2 point labels are now clear of the line and points.
-- 390 px: copper-pipe options, polariser and fibre tasks, fibre solution, k2 a) task, common-mistakes list, k2 b) Kysytty, k3 300 viivaa note, k7 Kaava, Sijoitus and criterion.
-- 1280 px: k3 parts b–d, k7 Sijoitus.
-- Captures made with my own Playwright (Node) script from preview/fi-easy/FY7-koe.html, built after the edits (screenshot.py and build.py could not run here). No KaTeX errors, page width 390 px.
+- Delta: `git diff 9aeae7cdca` of fi-easy koe tasks.json and solutions.md.
+- Own Playwright crops of a fresh preview build, details and solutions opened: 11 changed passages and the Δ(e/m) substitution at 390 and 1280 px, plus the new ≈ chain at 360 and 390 px (scroll width measured).
+- No KaTeX errors, no horizontal page overflow.
+- Figures and unchanged text not re-judged; they rely on the previous PASS.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
