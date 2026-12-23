@@ -271,9 +271,9 @@ Tämä on systemaattinen virhe. Se muuttaa tulosta aina samaan suuntaan, eikä l
 Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän. Siksi voide A liukuu paremmin myös korjauksen jälkeen.
 
 ### Hyväksytään myös
-- c-kohdassa kulmakertoimen saa myös laskimen tai taulukkolaskentaohjelman suoran sovituksesta ($0{,}390$ ja $0{,}245\,\text{m/s}^2$) tai suoran kahdesta muusta pisteestä, jotka ovat kaukana toisistaan. Kulmakertoimet $0{,}37\text{–}0{,}41\,\text{m/s}^2$ ja $0{,}23\text{–}0{,}26\,\text{m/s}^2$ hyväksytään.
-- b-kohdassa ilmanvastuksen $\overline{F}_\text{v}$ saa piirtää rinnettä ylös, kun se on nimetty. Tehtävä ei kuitenkaan vaadi sitä.
-- e-kohdassa käyrän ja pystyakselin leikkauskohdaksi hyväksytään $a_0 = 0{,}43\text{–}0{,}47\,\text{m/s}^2$. Siitä laskettu $\mu_\text{A} \approx 0{,}022\text{–}0{,}026$ hyväksytään.
+- c-kohdassa kulmakertoimen saa myös laskimen tai taulukkolaskentaohjelman suoran sovituksesta ($0{,}390$ ja $0{,}245\,\text{m/s}^2$) tai suoran kahdesta muusta pisteestä, jotka ovat kaukana toisistaan. Kulmakertoimet $0{,}37\text{–}0{,}41\,\text{m/s}^2$ ja $0{,}23\text{–}0{,}26\,\text{m/s}^2$ hyväksytään. Tällä saa c-kohdan rastin *Luin kulmakertoimen tai muun …*.
+- b-kohdassa ilmanvastuksen $\overline{F}_\text{v}$ saa piirtää rinnettä ylös, kun se on nimetty. Tehtävä ei kuitenkaan vaadi sitä. Silloinkin saat b-kohdan rastin *Piirsin jokaisen kappaleeseen vaikuttavan …*.
+- e-kohdassa käyrän ja pystyakselin leikkauskohdaksi hyväksytään $a_0 = 0{,}43\text{–}0{,}47\,\text{m/s}^2$. Siitä laskettu $\mu_\text{A} \approx 0{,}022\text{–}0{,}026$ hyväksytään. Tällä saa e-kohdan rastit *Jatkoin käyrää nopeuteen …* ja *Laskin $a_0$:n avulla …*.
 
 ### Yleisiä virheitä
 - Kitkakertoimeksi lasketaan $\mu = a : g$ kuten vaakasuoralla alustalla. Rinteen kaltevuus unohtuu. Silloin voide A näyttäisi liukuvan huonommin, koska sen kiihtyvyys on suurempi.
@@ -333,8 +333,8 @@ Hitaammassa laskussa B ilmanvastus vaikuttaa vähemmän. Siksi voide A liukuu pa
 - d-kohdassa sanotaan vain, että "raskas menee nopeammin" tai "massa ei vaikuta". Kumpaakaan väitettä ei verrata vastusvoimiin.
 
 ### Hyväksytään myös
-- b- ja c-kohdassa saa käyttää pyöristettyä vastusvoimaa $F_\text{vast} = 29\,\text{N}$. Silloin $$\begin{aligned} &F_\text{vast}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, ja c-kohdan nopeudeksi tulee taas $13{,}6\,\text{m/s} \approx 14\,\text{m/s}$. c-kohdassa hyväksytään $13{,}6\,\text{m/s}$ ja $14\,\text{m/s}$.
-- d-kohdassa johtopäätöksen saa perustella c-kohdan arviolla $14\,\text{m/s}$ tai kitkattoman mallin vertailuarvolla $17{,}2\,\text{m/s}$. Kumpikin perusteltu valinta saa johtopäätöksen pisteen.
+- b- ja c-kohdassa saa käyttää pyöristettyä vastusvoimaa $F_\text{vast} = 29\,\text{N}$. Silloin $$\begin{aligned} &F_\text{vast}\,s = 29\,\text{N} \cdot 180\,\text{m} \\ &= 5220\,\text{J} \end{aligned}$$, ja c-kohdan nopeudeksi tulee taas $13{,}6\,\text{m/s} \approx 14\,\text{m/s}$. c-kohdassa hyväksytään $13{,}6\,\text{m/s}$ ja $14\,\text{m/s}$. Tällä saa c-kohdan rastit *Sijoitin lukuarvot yksiköineen ja …* ja *Kirjoitin vastaukseen yksikön ja …*.
+- d-kohdassa johtopäätöksen saa perustella c-kohdan arviolla $14\,\text{m/s}$ tai kitkattoman mallin vertailuarvolla $17{,}2\,\text{m/s}$. Kumpikin perusteltu valinta saa johtopäätöksen pisteen. Tällä saa d-kohdan rastin *Kirjoitin johtopäätöksen, joka vastaa …*.
 
 ## fy4-s3
 
@@ -407,8 +407,8 @@ Kuljettajan nopeuden muutos $\Delta v$ on sama, onpa selkänoja jäykkä tai jou
 Johtopäätös rajoituksen ylittymisestä on silti vahva. Kitkan vaikutus törmäyksen aikana kasvattaa arviota. Lisäksi kitkakertoimen pitäisi olla selvästi pienempi kuin $0{,}75$, jotta nopeus olisi alle $40\,\text{km/h}$.
 
 ### Hyväksytään myös
-- a-kohdan voi ratkaista myös Newtonin toisella lailla ja tasaisesti hidastuvan liikkeen kaavalla: $a = \mu g$ ja $v'^2 = 2as$.
-- b- ja c-kohdassa saa käyttää a-kohdan pyöristettyä tulosta, esimerkiksi $7{,}9\,\text{m/s}$. Silloin tulokset $13{,}5\text{–}14\,\text{m/s}$ ja $4{,}4\text{–}4{,}5\,\text{kN}$ hyväksytään.
+- a-kohdan voi ratkaista myös Newtonin toisella lailla ja tasaisesti hidastuvan liikkeen kaavalla: $a = \mu g$ ja $v'^2 = 2as$. Tällä saa a-kohdan rastin *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn …*.
+- b- ja c-kohdassa saa käyttää a-kohdan pyöristettyä tulosta, esimerkiksi $7{,}9\,\text{m/s}$. Silloin tulokset $13{,}5\text{–}14\,\text{m/s}$ ja $4{,}4\text{–}4{,}5\,\text{kN}$ hyväksytään. Silloinkin voit saada b- ja c-kohdan kaikki rastit.
 
 ### Yleisiä virheitä
 - b-kohdassa käytetään liike-energian säilymistä, vaikka autot jäävät kiinni toisiinsa ja osa liike-energiasta kuluu rutistumiseen. Silloin $v_\text{B}$ tulee liian pieneksi.
