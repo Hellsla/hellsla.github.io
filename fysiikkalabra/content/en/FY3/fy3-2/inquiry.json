@@ -70,8 +70,7 @@
           "text": "The work becomes four times as large.",
           "feedback": "The model values show a doubling, not a fourfold increase. Four times the work would need both the force and the distance to double; now only the distance changed."
         }
-      ],
-      "optional": true
+      ]
     },
     {
       "id": "pred-2",
@@ -407,6 +406,7 @@
           "feedback": "You forgot the second part. The area of the triangle is $\\tfrac{1}{2} \\cdot 30\\,\\text{N} \\cdot 4.0\\,\\text{m} = 60\\,\\text{J}$."
         }
       ],
+      "optional": true,
       "solution": "**Given:** force $F = 30\\,\\text{N}$ (in the direction of motion) constant over the distance $s_1 = 4.0\\,\\text{m}$ (0–$4.0\\,\\text{m}$); then the force falls steadily to zero over the distance $s_2 = 4.0\\,\\text{m}$ (4.0–$8.0\\,\\text{m}$)\n\n**Find:** work $W$ done over the whole $8.0\\,\\text{m}$ in joules\n\n**Principle:** The force changes, so the formula $W = F s$ does not apply to the whole distance. The work is the area under the $(s,F)$ graph, and it can be calculated in parts: the constant-force part is a rectangle and the part falling steadily to zero is a triangle.\n\n**Reading the graph:** The graph has a horizontal segment at the height $30\\,\\text{N}$ from $0\\ldots 4.0\\,\\text{m}$ and, continuing from it, a straight segment down to zero from $4.0\\ldots 8.0\\,\\text{m}$. The rectangle has height $30\\,\\text{N}$ and width $4.0\\,\\text{m}$. The triangle has height $30\\,\\text{N}$ and base $4.0\\,\\text{m}$.\n\n**Formula:** $W = A_\\text{rectangle} + A_\\text{triangle}$, so\n\n$$W = F s_1 + \\tfrac{1}{2} F s_2$$\n\n**Conversions:** The force is in newtons and the distances in metres, so no conversions are needed: $\\text{N}\\cdot\\text{m} = \\text{J}$.\n\n**Substitution:** $$\\begin{aligned} W &= 30\\,\\text{N} \\cdot 4.0\\,\\text{m} \\\\ &+ \\tfrac{1}{2} \\cdot 30\\,\\text{N} \\cdot 4.0\\,\\text{m} \\\\ &= 120\\,\\text{J} + 60\\,\\text{J} \\\\ &= 180\\,\\text{J} \\end{aligned}$$\n\n**Answer:** $180\\,\\text{J}$, two significant figures like the given values $30\\,\\text{N}$ and $4.0\\,\\text{m}$.\n\n**Reasonableness:** The average force is $\\tfrac{180\\,\\text{J}}{8.0\\,\\text{m}} = 22.5\\,\\text{N}$, which lies between the peak value $30\\,\\text{N}$ and zero. The work is less than $30\\,\\text{N} \\cdot 8.0\\,\\text{m} = 240\\,\\text{J}$ and greater than the rectangle alone, $120\\,\\text{J}$, because the force is not zero over the latter distance."
     },
     {

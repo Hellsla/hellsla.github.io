@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: e2e8adac531387fa
+CONTENT-HASH: bcd3facddf743c56
 
 ## Blocking
 None.
 
 ## Polish
-- solutions.md fy3-6-L2-08: ”Kysytty: mikä oppilaan laskun riveistä on väärin” presupposes an error; write ”Kysytty: onko jokin laskun riveistä väärin, ja mikä”.
+- content/fi/FY3/fy3-6/exercises/solutions.md:205 — (fy3-6-L2-08, pre-existing) presupposes an error — ”Kysytty: onko jokin laskun riveistä väärin, ja mikä.”
 
 ## Checked
-- Delta: L2-08 is now a correct calculation and ”Laskussa ei ole virhettä” is the key; L2-07 still has a real error to find.
-- Each rejected row has feedback naming the misconception; the no-error option stays last on the page (choice_order).
-- Solution walks all four rows; captures not available.
+- Delta: only the reason (Q = cmΔT) in fy3-6-L3-03 moved to its own row; derivation, values and answer unchanged and followable.
+- Captures not opened; layout checks at 360 px ok.

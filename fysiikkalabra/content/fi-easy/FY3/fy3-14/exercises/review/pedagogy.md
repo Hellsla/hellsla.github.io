@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: e661a78b5d3bbe95
+CONTENT-HASH: 6d8a5a014a7c2ec6
 
 ## Blocking
 None.
 
 ## Polish
-- exercises.json fy3-14-L3-04: toleranssin muutos ei vaikuta. templates/virhe.js judgeNumber hyväksyy suurimman arvoista 2 %, tehtävän toleranssi ja puoli yksikköä, joten 331 (a-kohdan mittaus 1) kelpaa yhä c-kohdan vastaukseksi (ajettu flJudge). Hylkäys vaatii mittausaineiston muutoksen, esim. mittauksen 1 loppulämpötila 8,4 °C antaa noin 327 kJ/kg ("Lähellä"); päivitä ratkaisu ja answers.py kaikissa kolmessa kielessä. Varsinainen virhearvo 373 hylätään jo.
-- solutions.md fy3-14-L3-03 Kaava: selittävä kappale on laskun jälkeen ja päättyy ilman pistettä; siirrä se ennen kaavaa ja lisää piste.
+- content/fi-easy/FY3/fy3-14/exercises/solutions.md:277 — (fy3-14-L3-04) the last term is left as c m ΔT / m with the ice mass uncancelled — write it as c ΔT (c_ice times ΔT_ice).
+- content/fi-easy/FY3/fy3-14/exercises/solutions.md:168 — (fy3-14-L3-03, unchanged) the sentences naming the heat terms follow the finished derivation and end without a full stop — move them before the first block and punctuate.
+- content/fi-easy/FY3/fy3-14/exercises/exercises.json:339 — (fy3-14-L3-04, pre-existing) 331 from part a) is still within the accepted range for part c) — only a change of measurement data would separate them.
 
 ## Checked
-- Delta: tolerance 0.005; effective acceptance unchanged (335, 340 accepted; 373 rejected), so no student is newly rejected.
-- L3-04 solution gives 331, 373 and 335 consistently.
-- Captures not opened.
+- Delta: the split formula rows are algebraically equivalent to the previous ones and follow step by step; words and values unchanged.
+- L3-04 tolerance 0.02 (as in main): 335 accepted, 373 (forgot the ice warming) rejected.
+- Captures not opened; layout checks at 360 px ok.

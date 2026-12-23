@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b677283fa1888272
+CONTENT-HASH: c0b148fbfe8d8a78
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- exercises.json fy3-6-L2-08 (rivi 4) ja solutions.md: nyt kun laskussa ei ole virhettä, 243 kJ on kolmen numeron tulos, vaikka m = 3,0 kg on kaksinumeroinen; oppilas voi pitää sitä virheenä. Kirjoita "noin 0,24 MJ (240 kJ)".
+- content/fi-easy/FY3/fy3-6/exercises/exercises.json:277 — (fy3-6-L2-08, pre-existing) 243 kJ has three figures although m = 3,0 kg has two; a student may read it as the error — write ”noin 0,24 MJ (240 kJ)”.
 
 ## Checked
-- Delta: L2-08 vastaus nyt "ei virhettä": palautteet ja ratkaisu johdonmukaiset; vaihtoehto pysyy viimeisenä (choice_order).
-- Kuvakaappauksia ei avattu.
+- Delta: only the reason (Q = cmΔT) in fy3-6-L3-03 moved to its own row; derivation, values and answer unchanged and followable.
+- Captures not opened; layout checks at 360 px ok.

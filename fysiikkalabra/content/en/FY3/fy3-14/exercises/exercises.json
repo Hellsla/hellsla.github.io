@@ -338,7 +338,7 @@
       ],
       "answer": 335,
       "unit": "kJ/kg",
-      "tolerance": 0.005,
+      "tolerance": 0.02,
       "data": {
         "caption": "Calorimeter measurements",
         "columns": [

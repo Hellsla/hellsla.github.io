@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: c1a734a08c7e883c
+CONTENT-HASH: f5a7644602e7ac9a
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- none
+None.
 
 ## Checked
-- fy3-14-open-exercises-L3-1280-6 (full size): revealed Answer chip of 3-14-L3-04 shows 335 kJ/kg, the part c) value; aligned Formula.
-- L3-1280-3 to -8 and L2-1280-3 to -8 as montages: re-set Formula blocks in one column, nothing clipped.
-- Hash same at start and end.
+- open-exercises L2-1280-4..6 and L3-1280-1..9: the re-set Formula steps render, operators correct, nothing clipped.
+- At 1280 px the split rows rejoin; no capture shows the solutions at phone width, so that rests on the diff and check_layout (360/390 px OK).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish (English text) 5 · accessibility 4

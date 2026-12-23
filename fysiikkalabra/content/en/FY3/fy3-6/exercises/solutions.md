@@ -250,7 +250,8 @@ $$
 **Find:** the volume of sand $V_\text{s}$ that stores as much energy as the water store
 **Principle:** When the heat $Q = c m \Delta T$ is transferred to the store, its internal energy increases by the same amount, and when it cools it gives out the same energy. When $Q$ and $\Delta T$ are the same, the heat capacities $c m$ are the same. The volume is obtained from the mass with the help of the density.
 **Formula:** $$\begin{aligned} Q_\text{s} &= Q_\text{w} \\
-c_\text{s} m_\text{s} \Delta T &= c_\text{w} m_\text{w} \Delta T \qquad (Q = c m \Delta T) \\
+c_\text{s} m_\text{s} \Delta T &= c_\text{w} m_\text{w} \Delta T \\
+&{}\qquad (Q = c m \Delta T) \\
 m_\text{s} &= \dfrac{c_\text{w} m_\text{w}}{c_\text{s}} \\
 \rho_\text{s} &= \dfrac{m_\text{s}}{V_\text{s}} \\
 V_\text{s} &= \dfrac{m_\text{s}}{\rho_\text{s}}

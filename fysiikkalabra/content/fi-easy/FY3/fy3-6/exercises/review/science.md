@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: b677283fa1888272
+CONTENT-HASH: c0b148fbfe8d8a78
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- L2-08: ΔT = −180 K, Q = 450·3,0·(−180) = −243 000 J, and negative Q means the plate gives 243 kJ to the surroundings. All four rows are now right, so "Laskussa ei ole virhettä" is the only correct option.
-- The feedback of rows 1–4 says each row is right and names the misconception; the solution says the same. Hash the same at the start and the end.
+- L3-03: only the note (Q = c m ΔT) moved to its own row; the equation is unchanged. Recomputed 5237.5 kg and 3.27 m³, answer 3.3 m³.
+- Delta review; hash the same at the start and the end.

@@ -1,18 +1,16 @@
-VERDICT: PASS
-CONTENT-HASH: e2e8adac531387fa
+VERDICT: FAIL
+CONTENT-HASH: bcd3facddf743c56
 
 ## Blocking
-(none)
+- [Major] solutions.md fy3-6-L3-03 Formula / fy3-6-open-exercises-L3-1280-4 — on wide screens the row reads "c_h m_h ΔT = c_v m_v ΔT(Q = cmΔT)": the reason has no gap and abuts ΔT — it reads as a further factor multiplying the right side (ambiguous notation) — `join_wide` (scripts/mathlayout.py) treats a row starting `& \qquad` as a continuation, rejoins it and drops the `\qquad`. Fix: write the new row as `&{}\qquad (Q = c m \Delta T) \\`, which is not rejoined and stays on its own row at every width; rebuild, then recapture at 1280 and check 360 px.
 
 ## Polish
-- [Minor] fy3-6-L2-08 choice "Rivi 4" feedback: "Jos rivin luulee virheelliseksi, ajattelee, että …" is awkward. Fix: "Riviä voi erehtyä pitämään virheellisenä, jos ajattelee levyyn siirtyvän energiaa, vaikka se jäähtyy."
-- [Minor] fy3-6-L2-08 solution: "Kysytty: mikä … riveistä on väärin" presumes an error; fix: "onko laskussa virhettä ja millä rivillä". "Rivi 4 on oikein: … levy luovuttaa energiaa, joten levy luovuttaa …" repeats itself; drop "joten levy luovuttaa" and write "eli $243\,\text{kJ}$ ympäristöön".
+- none
 
 ## Checked
-- Delta: L2-08 (7-18) task with rewritten line 4, choices, feedback and model answer, 1280 px.
-- fy3-6-open-exercises-L2-1280-8, -9, and -10 (next task and figure, layout intact).
-- "Laskussa ei ole virhettä" is shown last, as the task text promises.
-- Hash same at start and end.
+- Delta: fy3-6-L3-03 (7-23), fy3-6-open-exercises-L3-1280-3 and -4 (current captures); layout around it intact, KaTeX renders.
+- Cause confirmed by running `join_wide` on the Finnish block (same source structure in all three languages).
+- No phone capture of the opened solution; 360 px relies on the packet's layout check.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 3 · Finnish 4 · accessibility 4

@@ -1,6 +1,6 @@
 # Työ ja energia
 
-> **Miksi** painavan repun kantaminen tasaista käytävää pitkin ei fysiikan mielessä ole työtä, vaikka olkapäät väsyvät?
+> **Miksi** painava reppu väsyttää olkapäät, kun kävelet tasaista käytävää pitkin? Onko kantaminen silloin fysiikan mielessä työtä?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: opiskelija kävelee koulun tasaista käytävää pitkin painava reppu selässään. Lattia on vaakasuora, ja katkoviivanuoli lattian suuntaisesti näyttää kulkusuunnan. Taustalla on kaappirivi ja ikkunoita." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

@@ -1,6 +1,6 @@
 # Work and energy
 
-> **Why** is carrying a heavy backpack along a level corridor not work in the physics sense, even though your shoulders get tired?
+> **Why** does a heavy backpack tire your shoulders when you walk along a level corridor? Is carrying it then work in the physics sense?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a student walks along a level school corridor with a heavy backpack on their back. The floor is horizontal, and a dashed arrow parallel to the floor shows the direction of travel. In the background there is a row of lockers and some windows." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>

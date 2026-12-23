@@ -106,9 +106,12 @@ $$\begin{aligned} t &= \dfrac{8400\,\text{J} + 133\,600\,\text{J}}{800\,\tfrac{\
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} (T_\text{v} - T) &= s m_\text{j} \\
 &\quad + c_\text{v} m_\text{j} T \\
-s m_\text{j} &= c_\text{v} m_\text{v} (T_\text{v} - T) \\
+s m_\text{j} &= c_\text{v} m_\text{v} \\
+&\quad \cdot (T_\text{v} - T) \\
 &\quad - c_\text{v} m_\text{j} T \\
-s &= \dfrac{c_\text{v}\,\bigl[\,m_\text{v} (T_\text{v} - T) - m_\text{j} T\,\bigr]}{m_\text{j}}
+s &= \dfrac{c_\text{v}}{m_\text{j}} \\
+&\quad \cdot \bigl[\,m_\text{v} (T_\text{v} - T) \\
+&\qquad - m_\text{j} T\,\bigr]
 \end{aligned}$$
 **Muunnokset:** Lämpötilaerot ovat samat kelvineinä: $T_\text{v} - T = 30{,}0 - 8{,}1 = 21{,}9\,\text{K}$ ja $T - 0 = 8{,}1\,\text{K}$. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** Hakasulkeiden lauseke on $$\begin{aligned} &0{,}200\,\text{kg} \cdot 21{,}9\,\text{K} - 0{,}0500\,\text{kg} \cdot 8{,}1\,\text{K} \\ &= 4{,}380\,\text{kg}\cdot\text{K} - 0{,}405\,\text{kg}\cdot\text{K} \\ &= 3{,}975\,\text{kg}\cdot\text{K} \end{aligned}$$. Siis
@@ -264,9 +267,14 @@ Astiassa on jäätä ja vettä yhtä aikaa, joten lämpötila on $0\,{}^\circ\te
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} (T_\text{v} - T) &= c_\text{j} m_\text{j} \Delta T_\text{j} \\
 &\quad + s m_\text{j} + c_\text{v} m_\text{j} T \\
-s m_\text{j} &= c_\text{v} m_\text{v} (T_\text{v} - T) \\
-&\quad - c_\text{v} m_\text{j} T - c_\text{j} m_\text{j} \Delta T_\text{j} \\
-s &= \dfrac{c_\text{v}\,\bigl[\,m_\text{v} (T_\text{v} - T) - m_\text{j} T\,\bigr] - c_\text{j} m_\text{j} \Delta T_\text{j}}{m_\text{j}}
+s m_\text{j} &= c_\text{v} m_\text{v} \\
+&\quad \cdot (T_\text{v} - T) \\
+&\quad - c_\text{v} m_\text{j} T \\
+&\quad - c_\text{j} m_\text{j} \Delta T_\text{j} \\
+s &= \dfrac{c_\text{v}}{m_\text{j}} \\
+&\quad \cdot \bigl[\,m_\text{v} (T_\text{v} - T) \\
+&\qquad - m_\text{j} T\,\bigr] \\
+&\quad - \dfrac{c_\text{j} m_\text{j} \Delta T_\text{j}}{m_\text{j}}
 \end{aligned}$$. Kohdassa a) on $\Delta T_\text{j} = 0$.
 **Muunnokset:** Lämpötilan muutokset ovat samat celsiusasteina ja kelvineinä: $T_\text{v} - T_1 = 21{,}8\,\text{K}$ ja $T_\text{v} - T_2 = 23{,}8\,\text{K}$. Mittauksen 2 jäälle $\Delta T_\text{j} = 0\,{}^\circ\text{C} - (-18{,}0\,{}^\circ\text{C}) = 18{,}0\,\text{K}$. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** a) Mittaus 1: 

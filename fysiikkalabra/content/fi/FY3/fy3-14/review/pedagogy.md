@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fb23b9d02fb51c3f
+CONTENT-HASH: 9ecde54ba858fb32
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 None.
 
 ## Checked
-batch delta review: 0 °C written into the balance and solution, exercise-instruction values, shortened virhe option.
+- Delta: the melted-ice mass formula in the summary and in the simulation calc text now states its condition (Q_w at least the ice warming heat), otherwise some water freezes.
+- Condition agrees with the four cases taught in the lesson; the all-water-freezes exception is kept.
+- No new disclosure before prediction or experiments; captures not opened (text-only change, layout checks ok).

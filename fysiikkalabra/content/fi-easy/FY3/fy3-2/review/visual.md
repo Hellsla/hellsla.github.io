@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d30ee62fffd04e22
+CONTENT-HASH: 3c9ec2c226ba01f6
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md, Ydinajatus, Joule paragraph — with the three new sentences it is a long block at 390 px (stage-selita-390-1) — start a new paragraph at "Kokeissa veden lämpeneminen …".
+- [Minor] inquiry (stage-ennusta-390-1, stage-tutki-390-2) — core Koe 2 tests Ennuste 2, which sits under "Lisää ennusteita" — consider moving Ennuste 2 to the core path (for pedagogy).
 
 ## Checked
-- batch delta review: sim, fig-1–6, fig-row, theory-1280-1–3, open-ennusta/tarkista/exit, stage-selita, stage-sovella. No capture shows the opened "Etsi virhe" item: its changed text was judged from the diff (same choice/feedback component as the opened tasks seen).
+- Delta: top-390, intro-1280 (new Miksi question: two short, clear sentences, suitable for Selkeä suomi; no clipping, hero intact), stage-ennusta-390-1 (Ennuste 1 now outside the fold), stage-tutki-390-2 (Koe 2 marked Ydintehtävä, layout intact).
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

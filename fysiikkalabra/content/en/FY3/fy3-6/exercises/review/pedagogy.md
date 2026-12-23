@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 0862c5a7e6e5ddad
+CONTENT-HASH: 3b8c0c8a43cd0326
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/en/FY3/fy3-6/exercises/solutions.md (fy3-6-L2-08) — **Find** says "which of the lines is wrong" although none is — write "whether any line is wrong".
+- content/en/FY3/fy3-6/exercises/solutions.md:206 — (fy3-6-L2-08, pre-existing) presupposes an error — "Find: whether any line of the calculation is wrong, and which."
 
 ## Checked
-- L2-08 now has no error: the task text offers that option, each line distractor names its misconception.
-- Model answer walks all four lines and the check.
-- Error analysis stays a sound level 2 task.
+- Delta: only the reason (Q = cmΔT) in fy3-6-L3-03 moved to its own row; derivation, values and answer unchanged and followable.
+- Captures not opened; layout checks at 360 px ok.

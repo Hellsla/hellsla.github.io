@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d0c7b00cd5d09634
+CONTENT-HASH: 1dd62aa028306745
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] inquiry.json harjoitukset — the added "Käytä näitä arvoja …" text never appears on the page (inquiry.py drops the exercises lead text); values remain in the theory table — remove it, or place values where they render.
-- [Minor] theory-390, energy bar figure — the zoom button covers the ends of the top-right mass and temperature labels (the figure capture alone is clean) — leave room at that corner when next redrawn.
-- [Minor] inquiry.json virhe feedback — "Tässä vesi voi luovuttaa …" comes after the closing sanity remark — move it before "Tuloksen olisi voinut …".
+- [Minor] lesson.md summary bullet — the second "Jos $Q_\text{v}$ on vähintään …" does not show that it narrows the first condition — write "Jos lisäksi …".
 
 ## Checked
-- batch delta review: sim-390, fig-1..4-390, fig-row-1280, stage-selita-390 (new equations fit), stage-sovella-390, stage-exercises-390-1, open-exercises-1280-1, open-tarkista-1280. The opened 'virhe' card is in no capture: its shortened choice and feedback were read from the diff.
+- theory-1280-3, stage-selita-390-3/-4, stage-sovella-390-1, sim-390: layout intact, formulas and graph legible.
+- The changed summary bullet and the sim's calculation text are collapsed in these captures: judged from the diff plus the packet's layout checks (360 to 1280 px).
+
+## Scores
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4
