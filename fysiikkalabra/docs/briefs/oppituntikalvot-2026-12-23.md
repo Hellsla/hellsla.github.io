@@ -25,23 +25,29 @@ kautta.
 
 Jokaisella laatikkotyypillä on oma väri, kuvake ja nimi, joten ne erottuvat ilman väriäkin.
 
-| `type` | Nimi kalvolla | Kynä | Käyttö |
+| `type` | Nimi kalvolla | Kynä oletuksena | Käyttö |
 | --- | --- | --- | --- |
-| `title` | (otsikkokalvo) | selite | luvun numero ja nimi, 3 käsitettä, iso kuva, nuolet yksi kerrallaan |
-| `muistiinpano` | Muistiinpano | kyllä | määritelmä, kaava, suureet, pieni kuva |
-| `esimerkki` | Esimerkki | kyllä | tehtävänanto a ja b, kuva |
-| `ratkaisu` | Ratkaisu | kyllä | vaiheet a ja b, periaate, yhtälö, sijoitus, vastaus |
-| `ennusta` | Ennusta | ei | vaihtoehdot A–D, oikea paljastuu |
-| `pohdi` | Pohdi | ei | kysymys ja perustelu |
+| `title` | (otsikkokalvo) | selite | luvun numero ja nimi, 3 käsitettä, iso kuva |
+| `muistiinpano` | Muistiinpano | kyllä | ydinasia vihkoon: määritelmä, kaava, suureet, pieni kuva |
+| `teoria` | Teoria | ei | sama kuin muistiinpano, mutta ei kirjoiteta |
+| `esimerkki` | Esimerkki | ei | tehtävänanto a ja b, kuva |
+| `ratkaisu` | Ratkaisu | ei | vaiheet a ja b, periaate, yhtälö, sijoitus, vastaus |
+| `ennusta` | Ennusta | ei | vaihtoehdot A–D (kuvat tai teksti), oikea korostuu |
+| `pohdi` | Pohdi | ei | kysymys ja perustelu, mieluiten kuvan kanssa |
 | `tilanne` | Tilanne | ei | sama ilmiö eri tilanteessa, voimakuvio |
 | `kokeile` | Kokeile | ei | luvun simulaatio koko kalvolla, otsikolla tai ilman |
 
 ### Kynän sääntö
 
-Kynä tarkoittaa aina ja vain: **kirjoita vihkoon** (ruudunlukijan nimi "Kirjoita vihkoon"). Kynäkalvot ovat
-ruutupaperia, jossa on marginaaliviiva ja taite tekstin ja kuvan välissä. Muut kalvot (kysymys, keskustelu, tilanne,
-simulaatio) ovat sileitä ja ilman kynää. Tyyppiä ei vaihdeta ulkoasun takia: jos kalvo pitää kirjoittaa, se on
-`muistiinpano`, `esimerkki` tai `ratkaisu`.
+Kynä tarkoittaa aina ja vain: **kirjoita vihkoon** (ruudunlukijan nimi "Kirjoita vihkoon"). Opettaja 23.12.2026
+(sanatarkasti): "Huom jokaisessa kalvossa ei voi olla kynä" ja "Yksi esim kynä". Kynä on siis harvinainen:
+
+- kalvon `"pen": true|false` ratkaisee; oletus on kynä vain `muistiinpano`-kalvolla;
+- enintään 5 kynää lukua kohti ja enintään kolmasosa kalvoista, ei kolmella peräkkäisellä kalvolla;
+- täsmälleen yhden esimerkin ratkaisukalvolla on kynä (`"pen": true`), muilla ei;
+- teoria, jota ei kirjoiteta, on `teoria`, ei `muistiinpano`.
+
+Kynäkalvot ovat ruutupaperia marginaaliviivalla, muut kalvot sileitä. Testi kaataa rajojen ylityksen.
 
 ### Tyylin luokat (`assets/shared/oppituntikalvot/oppitunti.css`)
 
@@ -53,7 +59,8 @@ Työntekijä ei kirjoita CSS:ää; luokat syntyvät lähteestä: `.slide.k-<tyyp
 
 `kalvot.json`: `id`, `title`, `calc` (lisälaskut Python-lausekkeina) ja `slides`. Kalvolla on `type`, `title`, `left` ja
 `right` (lohkot) sekä `notes` (opettajan muistiinpano, ei näy kalvolla). Lohkot: `p`, `h`, `math` (`"key": true`
-pääkaavalle), `answer`, `symbols`, `list`, `fig`, `img`, `options`. Jokainen lohko on oma paljastusvaiheensa, ellei
+pääkaavalle), `answer`, `symbols`, `list`, `fig`, `img`, `options`
+(`[{"fig": …} tai {"text": …, "right": true}]`; `"thick": true` paksuntaa ohuet viivapiirrokset). Jokainen lohko on oma paljastusvaiheensa, ellei
 `"f": false`; sama `"f": "nimi"` yhdistää lohkot.
 
 - **Kotitehtävän ratkaisua ei näytetä tunnilla:** esimerkki ei saa olla luvun tehtävä (ei sama teksti eikä samat
@@ -72,6 +79,15 @@ pääkaavalle), `answer`, `symbols`, `list`, `fig`, `img`, `options`. Jokainen l
    voimakuvioon (`fbd.py`), vektorit `\overline`, värit sivun mukaan.
 5. Jätä rajaukseen sama vähintään 30 yksikön marginaali joka puolelle.
 - Kaavoissa `\qv \qa \qf` värittävät nopeuden, kiihtyvyyden ja voiman samoin kuin kuvissa.
+### Opit pilotista (koskevat jokaista lukua)
+
+- Teksti ja kuva täyttävät kalvon: kuva isoksi (`crop` pois tyhjä paperi), palstat alkavat samalta riviltä. Kuvaton
+  kalvo kasvattaa tekstinsä itse; kuvallisella kalvolla testi varoittaa, kun yli 45 % arkista on tyhjää.
+- Myös `pohdi`-kalvolle kuva, kun tilanteen voi piirtää.
+- Desimaalipilkku kuten sivulla (`{,}` kaavoissa); luvut aina `{n:…}`-kentillä.
+- Vastaukset ja ratkaisuvaiheet omina paljastusvaiheinaan: mitään vastausta ei näy ennen painallusta.
+- Simulaatiolle ei tehdä mitään: ohjaimet sovittuvat kehykseen (kutistuvat tai asettuvat kahteen palstaan), ja testi
+  kaataa, jos ohjain jää kehyksen ulkopuolelle. Myös FY3:n luvun oma `sim.js` toimii.
 - Simulaatio latautuu vasta kalvolla. Page Down ja Page Up toimivat myös, kun kohdistus on simulaatiossa.
 
 en ja fi-easy: sama rakenne tiedostoon `content/<kieli>/…/kalvot.json`; pilotti on vain suomeksi.
@@ -128,8 +144,7 @@ Ennen FY1:tä tämä haara (tyyli A, tumma teema ja puhelin tarkistettu) pitää
 3. Erä 3: FY6–FY8.
 4. Erä 4: FY9 ja FY14. FY14:n lähde ja kieli (englanti) vaativat pienen muutoksen skriptiin.
 
-Rajat nyt: luvun oma `sim.js` (FY3, 12 lukua) ei vielä toimi `kokeile`-kalvolla (korjaus ennen FY3:a). Skripti hakee
-lähteet `content/`-kansiosta FY-kursseille; yksiköille (FY9, FY14) pitää lisätä polku.
+Rajat nyt: skripti hakee lähteet `content/`-kansiosta FY-kursseille; yksiköille (FY9, FY14) pitää lisätä polku.
 
 ## 8. Työntekijän ohje (annetaan sellaisenaan, kurssi vaihdetaan)
 

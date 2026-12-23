@@ -22,7 +22,7 @@
 .kbox{--c:var(--muisti);flex:1;min-height:0;display:flex;flex-direction:column;gap:.55em;position:relative;
  border-radius:.25em;padding:.55em 1em .7em;background-color:var(--paper);
  box-shadow:0 .06em .15em rgba(31,41,51,.14),0 .25em .8em rgba(31,41,51,.08)}
-.k-muisti .kbox,.k-esim .kbox,.k-ratk .kbox{padding-left:3em;
+.haspen .kbox{padding-left:3em;
  background-image:linear-gradient(90deg,transparent 2.2em,var(--accent) 2.2em,var(--accent) 2.28em,transparent 2.28em),
   linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
  background-size:100% 100%,1.15em 1.15em,1.15em 1.15em}
@@ -34,9 +34,7 @@
 .badge{display:inline-flex;align-items:center;gap:.35em;font:800 .62em/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--c,var(--kokeile));flex:none}
 .pen{position:absolute;right:.6em;top:-.1em;color:var(--c);line-height:0}.pen .ik{width:3.4em;height:3.4em;transform:rotate(-6deg)}
 .cols{gap:1.6em;align-items:stretch}
-.kbox .cols>.stack{justify-content:flex-start;gap:.7em}
-.k-tilanne .cols>.stack,.k-ennusta .cols>.stack{justify-content:center}
-.kbox .cols>.stack.side{justify-content:center}
+.kbox .cols>.stack{justify-content:flex-start;gap:.7em}   /* the two columns start on the same line */
 .k-muisti .cols>.stack.side,.k-esim .cols>.stack.side,.k-ratk .cols>.stack.side{border-left:.07em solid var(--fold);padding-left:.4em}
 .kbox .stack.one{flex:1;justify-content:center;gap:.4em}
 .slide p{margin:0;line-height:1.3}
@@ -73,7 +71,8 @@
 .k-title h1{font-size:2.7em}
 .k-title .title-grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);gap:1.2em;align-items:center}
 .k-title .fig{width:100%;height:100%;min-height:0;display:flex;align-items:center;justify-content:center}
-.k-title .fig>.sfig{width:auto;max-width:100%}
+.k-title .fig{container-type:size}
+.k-title .fig>.sfig{width:min(100cqw,100cqh * var(--ar,1));height:min(100cqh,100cqw / var(--ar,1));max-width:none;max-height:none}
 .k-title .keys{font-size:1.05em;margin:1em 0 .8em}
 .penline{display:flex;align-items:center;gap:.4em;font-weight:700;color:var(--accent)}
 
@@ -96,7 +95,7 @@
 @media (max-width:759px){
  .js .slide{font-size:17px}
  .opts{grid-template-columns:repeat(2,1fr)}
- .k-muisti .kbox,.k-esim .kbox,.k-ratk .kbox{padding-left:2.9em}
+ .haspen .kbox{padding-left:2.9em}
  .kbox .cols>.stack.side{border-left:0!important;padding-left:0!important}
  .pen .ik{width:2.2em;height:2.2em}
  .k-title .title-grid,.cols{display:flex;flex-direction:column}
@@ -135,7 +134,7 @@
 .bare .kh{left:1em;top:.8em}
 @media (prefers-reduced-motion:reduce){.js .slide .f,.js .slide .f.on{transition:none}}
 /* the pencil has its corner to itself */
-.k-muisti .cols>.stack.side,.k-esim .cols>.stack.side,.k-ratk .cols>.stack.side{padding-top:1.4em}
+.haspen .cols>.stack.side{padding-top:1.4em}
 /* a phone: the sheet is as tall as what is on it, and nothing is wider than it */
 @media (max-width:759px){
  .kbox{flex:none}
@@ -146,10 +145,19 @@
  .k-esim .cols>.stack:not(.side){font-size:1em}
 }
 /* the four options: the drawing fills its card, the paths are heavy enough for the back row */
-.opts .sfig path,.opts .sfig line{stroke-width:5}.opts .sfig circle{stroke-width:4}
+.opts.thick .sfig path,.opts.thick .sfig line{stroke-width:5}.opts.thick .sfig circle{stroke-width:4}
 .has-opts .kbox>.stack.one>.opts{max-height:66%}
 .opts .sfig{height:100%;max-height:100%}
 /* a situation: two large pictures, the sentence right under the force diagram */
-.k-tilanne .cols>.stack{justify-content:center;gap:.6em;min-height:0}
+.k-tilanne .cols>.stack{gap:.6em;min-height:0}
 .k-tilanne .cols>.stack.side>.fig{flex:0 1 auto}
 .k-tilanne .cols>.stack.side>.fig>.sfig{height:auto}
+/* text options: a card each, two by two */
+.opts.text{grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr}
+.slide .opts.text li{justify-content:flex-start;padding:.5em .8em .5em 2.6em;color:#1f2933;min-height:3em}
+.opts.text .opt-k{top:50%;transform:translateY(-50%);left:.7em}
+.opt-t{font-size:1.15em;line-height:1.3}
+/* a sheet with no picture: the text starts under the heading and grows to fill the sheet (nimiot.js sets --grow) */
+.kbox.nofig .cols>.stack,.kbox.nofig>.stack.one{justify-content:flex-start;font-size:calc(1em * var(--grow,1))}
+@media (max-width:759px){.kbox.nofig .cols>.stack,.kbox.nofig>.stack.one{font-size:1em}.opts.text{grid-template-columns:1fr}
+ .k-title .fig{container-type:normal}.k-title .fig>.sfig{width:100%;height:auto}}
