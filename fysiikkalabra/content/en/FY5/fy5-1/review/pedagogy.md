@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 53e2f91528aea2e8
+CONTENT-HASH: a4b9376bd063c90c
 
 ## Blocking
 None.
@@ -8,4 +8,7 @@ None.
 None.
 
 ## Checked
-batch delta review: "component of the force along the spanner handle" removes the earlier ambiguity with the lever arm; feedback still names and repairs the cosine slip.
+- Full review: lesson, inquiry and exit ticket in English; path from hook to conclusion answers the opening question.
+- Two predictions are committed before the experiments that can refute them; option feedback repairs each misconception.
+- Terms (moment, lever arm, line of action, axis of rotation) used consistently.
+- Simulation at 390 px: English labels and controls legible, nothing clipped.

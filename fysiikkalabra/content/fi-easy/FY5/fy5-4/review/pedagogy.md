@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: e295b99e889b9f86
+CONTENT-HASH: fb05fd017b4d3db2
 
 ## Blocking
+None.
 
 ## Polish
-- lesson.md:148 — "nyppylä" and "notko" are not explained where the theory first uses them (only the exit ticket glosses "nyppylä") — "Kun auto ajaa tasaisella vauhdilla nyppylän eli pienen mäen huipun yli …" and "Notko on tien kuoppa, kahden mäen välinen matala kohta."
-- lesson.md:265 — the misconception box is one paragraph of about 170 words for an S2 reader — split it before "Auton mukana kääntyvässä koordinaatistossa" and before "Toinen virhe".
+- content/fi-easy/FY5/fy5-4/lesson.md (Nyppylä ja notko) — "nyppylä" ja "notko" selittämättä ensimmäisessä käytössä — "Nyppylä on pieni mäki. Notko on tien kuoppa kahden mäen välissä."
+- content/fi-easy/FY5/fy5-4/lesson.md (Yleinen virhekäsitys) — noin 170 sanan kappale — jaa ennen kohtia "Auton mukana kääntyvässä" ja "Toinen virhe".
 
 ## Checked
-- Read the whole full packet (lines 1–890): lesson text, inquiry, exit ticket, sim spec.
-- Captures: contact sheets 1 and 3 and koe 1 at 390 px. Exercises not judged.
-- Path from the direction of Δv to $a_\text{n}$, Newton's second law, hill and dip is followable; both opening questions are answered; slot goals covered.
-- Predictions precede evidence; koe 1 values (3,0 and 12 kN, limit 11,8 kN) refute the wrong options; the slide model states its simplification.
-- Locked variables are right; secondary experiment and third prediction are optional.
-- Force diagrams: error, selection and unaided drawing tasks; one recognisable error per distractor; feedback names it.
-- Theory figure does not precede the predictions; diagrams come before equations in solutions.
-- Worked example is staged and complete; numeric solutions, limits and significant figures follow.
-- Checks and exit ticket test the core idea; workload is full but fits one lesson with the optional parts left out.
+- Full review: selkeä suomi in lesson, inquiry, exit ticket and sim spec; same physics and path as the Finnish text.
+- Difficult words (tangentti, vektori, normaali, keskeisvoima, lähtökitka) explained where used.
+- Predictions precede the evidence; feedback repairs each misconception.
+- Force-diagram tasks and worked example followable; diagrams precede equations in the transfer and experiment solutions.
+- Simulation at 390 px: Finnish labels, decimal commas, nothing clipped.
