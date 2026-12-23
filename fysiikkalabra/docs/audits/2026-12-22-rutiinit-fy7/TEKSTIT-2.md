@@ -22,7 +22,7 @@ Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/teksti
 - Ratkaisu 4: **Muunnokset.** Ei tarvita: arvot ovat SI-yksiköissä.
 - Ratkaisu 5: **Sijoitus.** $F={{q}}\,\text{C}\cdot{{v}}\,\text{m/s}\cdot{{B}}\,\text{T}\cdot\sin {{al}}^\circ$
 - Ratkaisu 6: **Vastaus.** $F={{a}}\,\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Järkevyys.** Voima on hyvin pieni, koska hiukkasen varaus on pieni. Hiukkaseen se vaikuttaa silti voimakkaasti, koska hiukkasen massa on vielä pienempi.
+- Ratkaisu 7: **Järkevyys.** Voima on hyvin pieni, koska hiukkasen varaus on pieni. Hiukkasen kiihtyvyys on silti suuri, koska sen massa on hyvin pieni.
 - Virhepalaute voima-ei-sin (`q * v * B`): Muista kulma: vain kenttää vastaan kohtisuora nopeuden osa vaikuttaa, joten kaavassa on $\sin\alpha$.
 - Virhepalaute voima-cos (`q * v * B * cos(al)`): Kulman $\alpha$ kanssa käytetään siniä, ei kosinia: voima on suurin, kun nopeus on kohtisuorassa kenttää vastaan.
 
@@ -38,7 +38,7 @@ Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/teksti
 - Ratkaisu 4: **Conversions.** None needed: the values are in SI units.
 - Ratkaisu 5: **Substitution.** $F={{q}}\,\text{C}\cdot{{v}}\,\text{m/s}\cdot{{B}}\,\text{T}\cdot\sin {{al}}^\circ$
 - Ratkaisu 6: **Answer.** $F={{a}}\,\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.
-- Ratkaisu 7: **Reasonableness.** The force is very small because the charge is small. It still affects the particle strongly, because the mass is even smaller.
+- Ratkaisu 7: **Reasonableness.** The force is very small because the charge is small. The particle still has a large acceleration, because its mass is very small.
 - Virhepalaute voima-ei-sin (`q * v * B`): Remember the angle: only the part of the velocity perpendicular to the field counts, so the formula has $\sin\alpha$.
 - Virhepalaute voima-cos (`q * v * B * cos(al)`): Use the sine of $\alpha$, not the cosine: the force is largest when the velocity is perpendicular to the field.
 
@@ -54,7 +54,7 @@ Tiedosto on koottu pohjista (`python3 docs/audits/2026-12-22-rutiinit-fy7/teksti
 - Ratkaisu 4: **Muunnokset.** Ei tarvita. Arvot ovat SI-yksiköissä.
 - Ratkaisu 5: **Laskeminen.** $F={{q}}\,\text{C}\cdot{{v}}\,\text{m/s}\cdot{{B}}\,\text{T}\cdot\sin {{al}}^\circ$
 - Ratkaisu 6: **Vastaus.** $F={{a}}\,\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.
-- Ratkaisu 7: **Onko järkevä?** Voima on hyvin pieni, koska varaus on pieni. Hiukkanen on silti hyvin kevyt, joten voima vaikuttaa siihen paljon.
+- Ratkaisu 7: **Onko järkevä?** Voima on hyvin pieni, koska varaus on pieni. Hiukkasen kiihtyvyys on silti suuri, koska massa on hyvin pieni.
 - Virhepalaute voima-ei-sin (`q * v * B`): Muista kulma. Vain kenttää vastaan kohtisuora nopeuden osa vaikuttaa. Siksi kaavassa on $\sin\alpha$.
 - Virhepalaute voima-cos (`q * v * B * cos(al)`): Käytä kulman $\alpha$ siniä, älä kosinia. Voima on suurin, kun nopeus on kohtisuorassa kenttää vastaan.
 

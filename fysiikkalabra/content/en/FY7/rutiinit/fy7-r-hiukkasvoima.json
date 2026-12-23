@@ -16,7 +16,7 @@
     "**Conversions.** None needed: the values are in SI units.",
     "**Substitution.** $F={{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ$",
     "**Answer.** $F={{a}}\\,\\text{N}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The force is very small because the charge is small. It still affects the particle strongly, because the mass is even smaller."
+    "**Reasonableness.** The force is very small because the charge is small. The particle still has a large acceleration, because its mass is very small."
    ]
   },
   "nopeus": {

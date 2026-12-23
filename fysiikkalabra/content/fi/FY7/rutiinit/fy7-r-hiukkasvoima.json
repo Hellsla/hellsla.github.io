@@ -16,7 +16,7 @@
     "**Muunnokset.** Ei tarvita: arvot ovat SI-yksiköissä.",
     "**Sijoitus.** $F={{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ$",
     "**Vastaus.** $F={{a}}\\,\\text{N}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Voima on hyvin pieni, koska hiukkasen varaus on pieni. Hiukkaseen se vaikuttaa silti voimakkaasti, koska hiukkasen massa on vielä pienempi."
+    "**Järkevyys.** Voima on hyvin pieni, koska hiukkasen varaus on pieni. Hiukkasen kiihtyvyys on silti suuri, koska sen massa on hyvin pieni."
    ]
   },
   "nopeus": {

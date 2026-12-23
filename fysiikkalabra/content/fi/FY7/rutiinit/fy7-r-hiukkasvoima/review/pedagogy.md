@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 630322955bd02517
+CONTENT-HASH: 066737857c0dae2d
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 630322955bd02517
 - No figure; a sketch of v, B and the angle would help.
 
 ## Checked
-Delta: |q| in substitution matches the formula (fi, fi-easy, en diffs).
+Delta: reasonableness sentence (fi, fi-easy, en) now links small mass to large acceleration; correct for all three particles.

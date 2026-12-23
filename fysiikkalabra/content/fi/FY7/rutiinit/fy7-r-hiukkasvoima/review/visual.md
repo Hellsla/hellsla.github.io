@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 630322955bd02517
+CONTENT-HASH: 066737857c0dae2d
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] variant `voima`: line breaks between mantissa and power of ten; keep the number whole.
+None.
 
 ## Checked
-- Delta d0ea9006..2236c487; {fi,en,fi-easy} captures: |q| shown, nothing clipped.
+- Delta diff; 390 px voima-solution captures fi, en, fi-easy (scratch preview build): sentence natural, wraps, nothing clipped.
