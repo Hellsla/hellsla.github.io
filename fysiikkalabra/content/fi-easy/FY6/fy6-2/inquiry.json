@@ -335,7 +335,7 @@
       "criteria": [
         "Kerroin, että virtamittarin lukema oli molemmissa sarjapaikoissa sama. Selitin sen sillä, ettei varausta katoa.",
         "Kerroin jännitemittarin lukemat rinnalla ($1{,}50\\,\\text{V}$, lamppu palaa) ja sarjassa ($4{,}50\\,\\text{V}$, lamppu sammuu).",
-        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa. Selitin myös, että virtamittarin pieni resistanssi ohittaa lampun rinnalla.",
+        "Selitin, että jännitemittarin suuri resistanssi pysäyttää virran sarjassa. Selitin myös, että rinnalle kytketyn virtamittarin pienen resistanssin takia virta ohittaa lampun.",
         "Totesin, että lukemat ovat mallin arvoja."
       ]
     },

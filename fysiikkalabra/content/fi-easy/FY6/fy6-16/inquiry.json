@@ -4,7 +4,7 @@
   "learn": [
     "laskemaan latausajan, verkosta otetun energian ja hinnan akun energian, latausvirran ja hyötysuhteen avulla.",
     "vertailemaan yksivaiheista ja kolmivaiheista latausta sekä selittämään, milloin pääsulakkeiden virta ylittyy, kun laitteita on yhtä aikaa päällä.",
-    "selittämään Joulen lain avulla, miksi latausasemalla on oma ryhmä ja vikavirtasuoja ja miksi jatkojohto ja liitos kuumenevat."
+    "selittämään Joulen lain avulla, miksi latausasemalla on oma ryhmä ja vikavirtasuoja ja miksi jatkojohto ja löystynyt liitos kuumenevat."
   ],
   "prior": [
     "Akun energia on nimellisjännite kertaa kapasiteetti, $W = UQ$. Latauksen hyötysuhde on alle $100\\,\\%$ (luku *Akut ja latauspiiri*)",

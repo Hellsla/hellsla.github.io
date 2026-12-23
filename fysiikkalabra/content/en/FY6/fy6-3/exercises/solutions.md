@@ -131,6 +131,8 @@ That is why the wire most often breaks right when the lamp is switched on.
 **Find:** what a characteristic curve that is a straight line through the origin tells about the component.
 **Principle:** The characteristic curve shows how the voltage and the current depend on each other. If the curve is a straight line through the origin, the voltage is directly proportional to the current: when one doubles, the other doubles too.
 
+**Reading the graph:** Two things are read from the graph: the curve is a straight line, and it passes through the origin. The current $I$ is on the horizontal axis and the voltage $U$ on the vertical axis, so the slope of the line is the ratio $U : I$.
+
 Then the ratio $R = U : I$ is the same at every point, and the slope of the line is the resistance.
 **Model answer:** The component obeys Ohm's law, because the voltage is directly proportional to the current and the resistance $R = U : I$ is constant.
 

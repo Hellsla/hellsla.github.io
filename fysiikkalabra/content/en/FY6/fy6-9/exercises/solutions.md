@@ -259,7 +259,7 @@ If a cell is damaged and a short circuit forms inside it, the current passes thr
 
 The battery heats up strongly and may catch fire. A person who is present notices the heating in time and can unplug the charger, if that can be done safely.
 
-A non-combustible surface does not catch fire from a battery that heats up. As a third example, a cold battery is typically not charged; this solution does not claim a reason for it as the source's reason, and it lies outside the physics of this chapter.
+A non-combustible surface does not catch fire from a battery that heats up. As a third example, a cold battery is typically not charged; no reason for it is given here, because it lies outside the physics of this chapter.
 **Answer:** $4.2\,\text{h}$ is the shortest charging time. The energy of the battery is $504\,\text{Wh} \approx 0.50\,\text{kWh}$, that is, $1.8\,\text{MJ}$. The results have two significant figures like the voltage $36\,\text{V}$ and the capacity $14\,\text{Ah}$.
 **Reasonableness:** The same time follows by another route: the charging current would be $I = 120\,\text{W} : 36\,\text{V} \approx 3.33\,\text{A}$, and $t = 14\,\text{Ah} : 3.33\,\text{A} \approx 4.2\,\text{h}$.
 

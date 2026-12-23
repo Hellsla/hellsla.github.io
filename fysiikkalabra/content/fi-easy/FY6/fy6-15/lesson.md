@@ -118,7 +118,7 @@ Johtojen muovikuori, pistotulpan runko ja suurjännitejohtojen eristimet erottav
 Tasaisessa kentässä eristekerros, jonka paksuus on $d$, kestää jännitteen $E_\text{max} d$. Siksi suurempi jännite vaatii paksumman eristeen tai pidemmän ilmavälin. Eristeen pitää myös olla ehjä: halkeama, kosteus tai lika heikentää eristystä.
 
 ### Suurjännitejohdot ja askeljännite
-Sähkö siirretään voimalaitoksilta suurella jännitteellä, kantaverkossa jopa $400\,\text{kV}$:lla. Samalla teholla suuri jännite tarkoittaa pientä virtaa, ja siksi johdoissa syntyy vain pieniä lämpöhäviöitä $RI^2$. Suurjännitejohtimet ovat paljaita, ja niitä eristää ympäröivä ilma. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Siksi johdinta ei tarvitse koskettaa, jotta saa iskun: valokaari voi hypätä johtimesta lähelle tuotuun esineeseen. Esine voi olla esimerkiksi nostokoneen puomi, onkivapa tai leijan naru. Junien ajojohdossa jännite on $25\,\text{kV}$, joten vaunujen katolle ei kiivetä.
+Sähkö siirretään voimalaitoksilta suurella jännitteellä, kantaverkossa jopa $400\,\text{kV}$:lla. Samalla teholla suuri jännite tarkoittaa pientä virtaa, ja siksi johdoissa syntyy vain pieniä lämpöhäviöitä $RI^2$. Suurjännitejohtimet ovat paljaita, ja niitä eristää ympäröivä ilma. Ilman läpilyöntilujuus on noin $3\,\text{MV/m}$. Siksi johdinta ei tarvitse koskettaa, jotta saa iskun: valokaari voi hypätä johtimesta lähelle tuotuun esineeseen. Esine voi olla esimerkiksi nostokoneen puomi, onkivapa tai leijan naru. Junien ajojohdossa, joka kulkee radan yläpuolella, jännite on $25\,\text{kV}$, joten vaunujen katolle ei saa kiivetä.
 
 Lintu voi istua paljaalla johtimella, koska sen molemmat jalat ovat lähes samassa potentiaalissa. Potentiaali tarkoittaa tässä sitä, kuinka suuri jännite paikassa on maahan verrattuna. Jalkojen välinen potentiaaliero on hyvin pieni. Siksi linnun kautta kulkee vain erittäin pieni virta. Vaara syntyy, kun keho yhdistää kaksi kohtaa, joiden potentiaali on eri. Tällainen yhdistelmä on esimerkiksi johdin ja maa.
 
@@ -169,7 +169,7 @@ Kengät pienentävät virtaa vain, jos ne ovat ehjät ja kuivat, lattia on kuiva
 | $30\,\text{mA}$ | hengitys vaikeutuu |
 | yli $50\,\text{mA}$ | kammiovärinän vaara |
 
-Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti. Tämä raja on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin. Kammiovärinässä sydän vain värisee eikä pumppaa verta. Se on hengenvaarallista. Lyhyempi isku vaatii suuremman virran.
+Noin $0{,}5\,\text{mA}$ on tuntokynnys. Noin $10\,\text{mA}$:n virta kouristaa lihakset niin, ettei otteesta välttämättä pääse irti. Tämä raja on irrottamiskynnys. Yli $50\,\text{mA}$:n virta voi aiheuttaa sydämen kammiovärinän, jos se kestää noin sekunnin. Kammiovärinässä sydän vain värisee eikä pumppaa verta. Se on hengenvaarallista. Jos isku kestää lyhyemmän ajan, kammiovärinään tarvitaan suurempi virta.
 
 Taulukko koskee kodin $50\,\text{Hz}$:n vaihtovirtaa. Vikavirtasuojan tavallinen laukaisuvirta $30\,\text{mA}$ on valittu niin, että suoja yleensä katkaisee virran ennen kuin se ehtii aiheuttaa kammiovärinää. Arvot ovat suuntaa antavia, ja ne perustuvat kansainvälisen standardin IEC 60479-1 kuvaamiin virran vaikutuksiin aikuiseen. Vaikutus riippuu myös virran kestosta ja reitistä sekä ihmisestä. Mitään virtaa ei voi pitää varmasti turvallisena.
 

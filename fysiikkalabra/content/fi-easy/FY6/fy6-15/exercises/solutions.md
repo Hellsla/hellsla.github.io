@@ -85,7 +85,7 @@ $I_\text{D} = 1000\,\text{V} : 25\,\text{k}\Omega = 40\,\text{mA}$
 
 Virta $I_\text{C}$ on ilmoitettu kahdella merkitsevällä numerolla, kuten resistanssi $1{,}6\,\text{k}\Omega$. Virran mukaan pienimmästä suurimpaan järjestys on A, B, D, C.
 
-Jännitteen mukaan järjestys olisi eri, A, B ja C, D. Tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise. Tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
+Jännitteen mukaan järjestys olisi eri: ensin A, sitten B ja C, joiden jännite on sama, ja viimeisenä D. Tilanteen D jännite $1000\,\text{V}$ on suurin, mutta märän käden pieni resistanssi tekee tilanteen C virrasta suurimman. Pelkkä resistanssikaan ei ratkaise. Tilanteen A resistanssi on pienempi kuin tilanteiden B ja D, mutta sen jännite on niin pieni, että virta jää pienimmäksi.
 
 Tilanteen A virta ylittää vain tuntokynnyksen eli rajan, jolla virran vasta tuntee. Tilanteen B virta jää näillä arvoilla alle irrottamiskynnyksen $10\,\text{mA}$. Kenkiä ei kuitenkaan voi pitää sähköiskulta suojaavina. Märkä lattia, vaurioitunut kenkä tai samanaikainen hanan kosketus ohittaa ne. Mitään virtaa ei voi pitää varmasti turvallisena.
 
@@ -176,7 +176,7 @@ Tilanteen D virta ylittää hengityksen vaikeutumisen rajan $30\,\text{mA}$. Til
 **Annettu:** aineistosta ([Tukesin tiedote](https://tukes.fi/-/ala-kayta-pistorasiaan-kytkettavaa-aurinkopaneelia)): tiedotteen otsikko ”Älä käytä pistorasiaan kytkettävää aurinkopaneelia”; tehtävästä teho $P = 800\,\text{W}$, jännite $U = 230\,\text{V}$, teho lasketaan kuten tasajännitteellä, sulakkeen nimellisvirta $I_\text{s} = 16\,\text{A}$ ja se, että verkkokauppa myy tällaisia paneeleja
 **Kysytty:** a) millaisesta järjestelmästä tiedote varoittaa, mitkä vaarat se nimeää ja mihin suuntaan energia siirtyy; b) tehoa vastaava virta $I$ ampeereina; c) miten sähköisku ja ylikuumeneminen voivat syntyä ja kuinka suuri virta ryhmäjohdon osassa voi kulkea; d) arvio väitteestä
 **Periaate:** Verkkojännite $230\,\text{V}$ on vaihtojännitettä. Teho lasketaan kaavalla $P = UI$ kuten tasajännitteellä. Ryhmän laitteet ovat rinnan, joten niiden virrat summautuvat ryhmäjohdossa. Sulake huomaa vain sen virran, joka kulkee sulakkeen itsensä läpi.
-**Kohta a):** Tiedote koskee aurinkopaneeleja, jotka kytketään pistotulpalla tavalliseen pistorasiaan. Tiedotteen otsikko kehottaa olemaan käyttämättä tällaista paneelia. Aineisto nimeää vaarat. Fysiikan perusteella vaaroja on ainakin kaksi: sähköisku ja ylikuumeneminen eli palovaara. Tavallinen sähkölaite ottaa energiaa verkosta. Energia siirtyy sähkökeskukselta ryhmäjohtoa pitkin pistorasiaan ja siitä laitteeseen.
+**Kohta a):** Tiedote koskee aurinkopaneeleja, jotka kytketään pistotulpalla tavalliseen pistorasiaan. Tiedotteen otsikko sanoo: älä käytä tällaista paneelia. Aineisto nimeää vaarat. Fysiikan perusteella vaaroja on ainakin kaksi: sähköisku ja ylikuumeneminen eli palovaara. Tavallinen sähkölaite ottaa energiaa verkosta. Energia siirtyy sähkökeskukselta ryhmäjohtoa pitkin pistorasiaan ja siitä laitteeseen.
 
 Sähkökeskus on kaappi, jossa talon sulakkeet ovat. Paneelin vaihtosuuntaaja syöttää energiaa päinvastaiseen suuntaan eli pistorasian kautta ryhmäjohtoon. Ryhmällä on silloin kaksi syöttöä: sähkökeskus ja paneeli.
 **Kaava:** Kohta b): $P = UI$, josta $I = \dfrac{P}{U}$
@@ -189,7 +189,7 @@ Paneelin jälkeen se kulkee kuitenkin samassa johdossa kuin keskukselta tuleva v
 Johdin lämpenee teholla $P = RI^2$. Lämpöteho on siis $\left(\dfrac{19{,}478\,\text{A}}{16\,\text{A}}\right)^2 \approx 1{,}48$-kertainen verrattuna virtaan $16\,\text{A}$, jolle sulake on valittu. Johto voi ylikuumentua eli kuumentua liikaa, vaikka sulake ei laukea. Sähköiskun vaara: pistotulpassa on paljaat metalliset nastat.
 
 Jos vaihtosuuntaaja ei lopeta syöttöä heti, kun pistotulppa irrotetaan, nastoissa voi olla jännite. Samasta syystä ryhmä voi jäädä jännitteiseksi, vaikka sen sulake on kytketty pois sähkötyön ajaksi. Ryhmän suojaus on suunniteltu tilanteeseen, jossa sähkö tulee ryhmään vain sähkökeskukselta.
-**Kohta d):** Väite ei pidä paikkaansa. Tehtävän mukaan verkkokauppa myy tällaisia paneeleja. Tiedotteen otsikko on viranomaisen kehotus olla käyttämättä tällaista tuotetta. Se, että tuote on myynnissä, ei siis osoita, että joku ulkopuolinen on tarkastanut sen. Se ei myöskään osoita, että tuotteen käyttö on sallittua.
+**Kohta d):** Väite ei pidä paikkaansa. Tehtävän mukaan verkkokauppa myy tällaisia paneeleja. Tiedotteen otsikossa viranomainen sanoo: älä käytä tällaista tuotetta. Se, että tuote on myynnissä, ei siis osoita, että joku ulkopuolinen on tarkastanut sen. Se ei myöskään osoita, että tuotteen käyttö on sallittua.
 
 Väitteessä on kaksi eri asiaa: turvallinen ja sallittu. Kumpikaan ei seuraa siitä, että tuotetta myydään. Kuluttaja voi tarkistaa, kuka tuotteesta vastaa ja onko viranomainen varoittanut siitä. CE-merkintä on valmistajan oma vakuutus siitä, että tuote täyttää vaatimukset. Se ei ole viranomaisen antama hyväksyntä.
 

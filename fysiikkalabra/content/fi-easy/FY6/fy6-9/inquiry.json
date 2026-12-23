@@ -211,7 +211,7 @@
       "type": "experiment",
       "title": "Koe 3: pikalataus ja häviöt",
       "optional": true,
-      "intro": "Lataa kenno tyhjästä täyteen eri laturin jännitteillä. Latauksen kesto on $4{,}0$ tuntia, jolloin kenno ehtii täyttyä. Resistanssi pysyy samana. Muuta vain laturin jännitettä välillä $4{,}4$–$5{,}0\\,\\text{V}$. Kirjaa latausaika, laturin antama energia ja hyötysuhde. Kennoon varastoituu joka kerta sama energia, $7{,}6\\,\\text{Wh}$. Mitä nopeampi lataus maksaa?",
+      "intro": "Lataa kenno tyhjästä täyteen eri laturin jännitteillä. Latauksen kesto on $4{,}0$ tuntia, jolloin kenno ehtii täyttyä. Resistanssi pysyy samana. Muuta vain laturin jännitettä välillä $4{,}4$–$5{,}0\\,\\text{V}$. Kirjaa latausaika, laturin antama energia ja hyötysuhde. Kennoon varastoituu joka kerta sama energia, $7{,}6\\,\\text{Wh}$. Mitä haittaa nopeammasta latauksesta on?",
       "initial": {
         "t": 4.0,
         "Ulat": 4.4,

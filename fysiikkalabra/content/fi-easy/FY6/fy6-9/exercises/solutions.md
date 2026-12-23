@@ -224,7 +224,7 @@ Toinen tyypillinen ohje on, että akkua ladataan, kun joku on paikalla, ja palam
 
 Oikosulku tarkoittaa, että virta pääsee kulkemaan hyvin pienen resistanssin läpi. Jos kenno on vaurioitunut, sen sisälle voi syntyä oikosulku. Silloin varastoitunut energia muuttuu nopeasti sisäenergiaksi. Akku kuumenee voimakkaasti ja voi syttyä. Kun ihminen on paikalla, hän huomaa kuumenemisen ajoissa.
 
-Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty, vaikka akku kuumenee. Kolmas esimerkki: kylmää akkua ei tyypillisesti ladata. Sen syytä ei tässä väitetä aineiston syyksi, ja se jää tämän luvun fysiikan ulkopuolelle.
+Hän voi irrottaa laturin, jos se onnistuu turvallisesti. Palamaton alusta ei syty, vaikka akku kuumenee. Kolmas esimerkki: kylmää akkua ei tyypillisesti ladata. Syytä tähän ei anneta, koska se jää tämän luvun fysiikan ulkopuolelle.
 **Vastaus:** $4{,}2\,\text{h}$ on lyhin latausaika. Akun energia on $504\,\text{Wh} \approx 0{,}50\,\text{kWh}$ eli $1{,}8\,\text{MJ}$. Tuloksissa on kaksi merkitsevää numeroa kuten jännitteessä $36\,\text{V}$ ja kapasiteetissa $14\,\text{Ah}$.
 **Järkevyys:** Sama aika saadaan toista reittiä. Latausvirta olisi $I = 120\,\text{W} : 36\,\text{V} \approx 3{,}33\,\text{A}$, ja $t = 14\,\text{Ah} : 3{,}33\,\text{A} \approx 4{,}2\,\text{h}$. Energia $504\,\text{Wh}$ riittäisi $1000\,\text{W}$:n vedenkeittimelle noin puoleksi tunniksi, koska $504\,\text{Wh} : 1000\,\text{W} \approx 0{,}50\,\text{h}$. Sähköpyörän akku ladataan tavallisesti muutamassa tunnissa, joten suuruusluokka on oikea.
 

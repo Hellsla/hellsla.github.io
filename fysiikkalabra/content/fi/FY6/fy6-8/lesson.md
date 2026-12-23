@@ -46,6 +46,8 @@ Paristossa kemialliset reaktiot erottavat varauksia toisistaan ja ylläpitävät
   <path d="M438,284 L458,276 L458,292 Z" fill="#7048e8" stroke-linejoin="round"/>
 </svg>
 
+Lähteen ja sisäisen resistanssin järjestyksellä ei ole merkitystä: napajännite on sama.
+
 ### Napajännite pienenee, kun virta kasvaa
 Pariston napojen välistä jännitettä sanotaan **napajännitteeksi** $U$. Kun paristosta otetaan virta $I$, potentiaali nousee ideaalisessa lähteessä lähdejännitteen $E$ verran, mutta se laskee sisäisessä resistanssissa jännitteen $R_\text{s} I$ verran kuten missä tahansa vastuksessa. Plusnavan potentiaali miinusnapaan nähden on siksi $E - R_\text{s} I$. Energian kannalta lähde antaa jokaiselle coulombille $E$ joulea. Siitä $R_\text{s} I$ joulea muuttuu pariston omaksi sisäenergiaksi, ja vain loput $U$ joulea siirtyy ulkoiseen piiriin. Siksi paristo lämpenee, kun siitä otetaan suuri virta.
 

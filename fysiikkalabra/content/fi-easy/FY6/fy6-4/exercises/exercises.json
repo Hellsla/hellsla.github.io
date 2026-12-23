@@ -83,7 +83,7 @@
       "id": "fy6-4-L1-07",
       "level": 1,
       "core": true,
-      "text": "Ideaaliseen paristoon (sen jännite ei laske, vaikka virta kasvaa) on kytketty kaksi samanlaista lamppua rinnan. Sitten paristoon kytketään vielä kolmas samanlainen lamppu rinnan kahden ensimmäisen kanssa. Mitä tapahtuu kytkennän kokonaisresistanssille ja paristosta lähtevälle virralle?",
+      "text": "Ihanteelliseen paristoon (sen jännite ei laske, vaikka virta kasvaa) on kytketty kaksi samanlaista lamppua rinnan. Sitten paristoon kytketään vielä kolmas samanlainen lamppu rinnan kahden ensimmäisen kanssa. Mitä tapahtuu kytkennän kokonaisresistanssille ja paristosta lähtevälle virralle?",
       "kind": [
         "concept"
       ],
@@ -106,7 +106,7 @@
         },
         {
           "text": "Resistanssi pienenee ja virta pienenee, koska paristo joutuu syöttämään useampaa lamppua.",
-          "feedback": "Resistanssi todella pienenee. Ohmin lain $I = U : R$ mukaan virta kuitenkin kasvaa, kun jännite pysyy samana ja resistanssi pienenee. Ideaalisen pariston jännite ei laske, vaikka kuormitus kasvaa."
+          "feedback": "Resistanssi todella pienenee. Ohmin lain $I = U : R$ mukaan virta kuitenkin kasvaa, kun jännite pysyy samana ja resistanssi pienenee. Ihanteellisen pariston jännite ei laske, vaikka kuormitus kasvaa."
         }
       ]
     },

@@ -551,7 +551,7 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "Salamalaitteen kondensaattori on ladattu jännitteeseen $300\\,\\text{V}$. Salamaa ei ole vielä käytetty. Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka on perehtynyt tehtävään? Miksi myös kondensaattorin jännitteettömyyden varmistaminen kuuluu ammattilaiselle?",
+          "text": "Salamalaitteen kondensaattori on ladattu jännitteeseen $300\\,\\text{V}$. Salamaa ei ole vielä käytetty. Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka tuntee tämän työn hyvin? Miksi ammattilaisen pitää myös varmistaa, että kondensaattorissa ei ole enää jännitettä?",
           "criteria": [
             {
               "text": "Kirjoitin, että kondensaattori säilyttää varauksensa ja energiansa, vaikka paristo irrotetaan. Siinä on noin $15\\,\\text{J}$ energiaa, ja sen jännite on $300\\,\\text{V}$.",
@@ -564,7 +564,7 @@
               "points": 1
             },
             {
-              "text": "Kirjoitin, että huollossa kondensaattorin energia poistetaan hallitusti. Jännitteettömyys varmistetaan. Tähän tarvitaan pätevyys ja välineet.",
+              "text": "Kirjoitin, että huollossa kondensaattorin energia poistetaan hallitusti ja että varmistetaan, ettei jännitettä ole. Kirjoitin myös, että tähän tarvitaan pätevyys eli riittävä osaaminen ja oikeat välineet.",
               "tag": "concept",
               "points": 1
             },

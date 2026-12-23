@@ -46,6 +46,8 @@ In a battery, chemical reactions separate charges from each other and maintain a
   <path d="M438,284 L458,276 L458,292 Z" fill="#7048e8" stroke-linejoin="round"/>
 </svg>
 
+The order of the source and the internal resistance does not matter: the terminal voltage is the same.
+
 ### The terminal voltage decreases as the current grows
 The voltage between the terminals of a battery is called the **terminal voltage** $U$. When a current $I$ is drawn from the battery, the potential rises in the ideal source by the source voltage $E$, but it drops in the internal resistance by the voltage $R_\text{s} I$, as in any resistor. The potential of the positive terminal relative to the negative terminal is therefore $E - R_\text{s} I$. In terms of energy, the source gives each coulomb $E$ joules. Of these, $R_\text{s} I$ joules are changed into internal energy of the battery itself, and only the remaining $U$ joules are transferred to the external circuit. That is why a battery warms up when a large current is drawn from it.
 
