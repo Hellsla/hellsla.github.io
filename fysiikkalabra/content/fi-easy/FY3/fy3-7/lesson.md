@@ -217,15 +217,15 @@ Lämpenemiskäyrä näyttää lämpötilan siirretyn energian funktiona. Nousevi
 <svg data-fig="heating-curve" viewBox="0 0 600 350" role="img" aria-label="Veden lämpenemiskäyrä, kaavakuva: lämpötila siirretyn energian Q funktiona. Jää lämpenee jyrkästi. Se sulaa vaakasuoralla osalla 0 asteessa (Q = sm). Vesi lämpenee loivemmin 0:sta 100 asteeseen. Se kiehuu pitkällä vaakasuoralla osalla 100 asteessa (Q = rm). Höyry lämpenee jyrkästi. Jään ja höyryn osat ovat noin kaksi kertaa jyrkempiä kuin veden osa. Vaakasuorien osien pituudet ovat mittakaavassa. Kiehuminen vaatii noin 6,8 kertaa niin paljon energiaa kuin sulaminen." style="max-width:100%;font-size:24px">
   <line x1="96" y1="237" x2="476" y2="237" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="96" y1="119" x2="476" y2="119" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="95" y1="296" x2="490" y2="296" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M502,296 L489,302 L489,290 Z" fill="#1f2933" stroke-linejoin="round"/>
-  <line x1="96" y1="297" x2="96" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <line x1="95" y1="301" x2="490" y2="301" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
+  <path d="M502,301 L489,307 L489,295 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="96" y1="302" x2="96" y2="46" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M96,34 L102,47 L90,47 Z" fill="#1f2933" stroke-linejoin="round"/>
   <line x1="89" y1="237" x2="96" y2="237" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="64" y="222.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <line x1="89" y1="119" x2="96" y2="119" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="39" y="104.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$100$</div></foreignObject>
-  <foreignObject x="508" y="281.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$Q$</div></foreignObject>
+  <foreignObject x="508" y="286.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$Q$</div></foreignObject>
   <foreignObject x="86" y="3.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$T\ (^\circ\text{C})$</div></foreignObject>
   <polyline points="96,272.5 103.5,237 144.5,237 195.5,119 471,119 476,95.5" fill="none" stroke="#c92a2a" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/>
   <foreignObject x="484" y="79" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#c92a2a">$\text{höyry}$</div></foreignObject>

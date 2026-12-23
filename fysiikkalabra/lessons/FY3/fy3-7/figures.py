@@ -35,7 +35,8 @@ def heating_curve():
             "kiehuu pitkällä vaakasuoralla osalla 100 asteessa (Q = rm) ja höyry lämpenee jyrkästi. Jään ja höyryn "
             "osien jyrkkyys on noin kaksinkertainen veden osaan verrattuna. Vaakasuorien osien pituudet ovat "
             "mittakaavassa: kiehuminen vaatii noin 6,8 kertaa niin paljon energiaa kuin sulaminen.")
-    ax = Axes(f, (96, 296), (476, 60), x=(0, 380), y=(-50, 150), xticks=[], yticks=[0, 100],
+    # the y axis reaches 5 px below -50 degrees (same scale), so the label "sulaa Q = sm" stays clear of the Q axis
+    ax = Axes(f, (96, 301), (476, 60), x=(0, 380), y=(-50 - 5 / 1.18, 150), xticks=[], yticks=[0, 100],
               xlabel=r"Q", ylabel=r"T\ (^\circ\text{C})", origin_label=False)
     pts = [(0, -30), (7.6, 0), (48.4, 0), (99.5, 100), (375.1, 100), (380.0, 120)]
     ax.line(pts, HOT, 3.5)
