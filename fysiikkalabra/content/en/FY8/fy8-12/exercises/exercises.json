@@ -90,7 +90,7 @@
       "tolerance": 0.02,
       "mistakes": [
         {"value": 1620, "feedback": "The reading includes the background. What should you do with it?"},
-        {"value": 1125, "feedback": "The measurement lasted less than a minute, but the background is given per minute. How many counts does the meter record in one minute?"}
+        {"value": 1125, "feedback": "The measurement lasted less than a minute, but the background is given per minute. How many pulses does the counter record in one minute?"}
       ]
     },
     {
@@ -163,7 +163,7 @@
       "unit": "1/s",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 7, "feedback": "The counts include the background. Take it away before you answer."}
+        {"value": 7, "feedback": "The pulses include the background. Take it away before you answer."}
       ]
     },
     {

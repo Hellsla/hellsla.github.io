@@ -209,7 +209,7 @@ Piirretään usean eri värisen LEDin kynnysjännitteet kuvaajaksi $(f, U_\text{
 ```latex
 h \approx ek
 ```
-Tässä $k$ on sovitetun suoran kulmakerroin ($\tfrac{\text{V}}{\text{Hz}} = \text{V}\,\text{s}$) ja $e$ on alkeisvaraus. Yksiköt sopivat yhteen: $\text{C} \cdot \text{V}\,\text{s} = \text{J}\,\text{s}$. Kulmakerroin luetaan sovitetulta suoralta, ei kahdesta mittauspisteestä. Graphical Analysis Pro -ohjelmassa suora sovitetaan valinnoilla **Käyrän sovitus** ja **Lineaarinen**. Tulosruudun $m$ on kulmakerroin.
+Tässä $k$ on sovitetun suoran kulmakerroin ($\tfrac{\text{V}}{\text{Hz}} = \text{V}\,\text{s}$) ja $e$ on alkeisvaraus. Yksiköt sopivat yhteen: $\text{C} \cdot \text{V}\,\text{s} = \text{J}\,\text{s}$. Kulmakerroin luetaan sovitetulta suoralta, ei kahdesta mittauspisteestä. Graphical Analysis Pro -⁠ohjelmassa suora sovitetaan valinnoilla **Käyrän sovitus** ja **Lineaarinen**. Tulosruudun $m$ on kulmakerroin.
 
 ```pysahdy
 Kuvaajaan $(f, U_\text{k})$ sovitetun suoran kulmakerroin on $4{,}2 \cdot 10^{-15}\,\text{V}\,\text{s}$. Mikä arvo saadaan Planckin vakiolle?

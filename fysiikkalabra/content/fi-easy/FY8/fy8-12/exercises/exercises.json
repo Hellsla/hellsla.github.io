@@ -177,7 +177,7 @@
       "mistakes": [
         {"value": 28.36, "feedback": "Otit huomioon vain yhden esteen. Säteily menee vielä toisenkin läpi."},
         {"value": 2.859, "feedback": "Otit huomioon vain yhden esteen. Säteily menee ensin toisen läpi."},
-        {"value": 31.22, "feedback": "Toinen este heikentää vain ensimmäisestä päässyttä säteilyä. Miten osuudet yhdistetään?"}
+        {"value": 31.22, "feedback": "Toinen este heikentää vain sitä säteilyä, joka pääsi ensimmäisen esteen läpi. Miten osuudet yhdistetään?"}
       ]
     },
     {
