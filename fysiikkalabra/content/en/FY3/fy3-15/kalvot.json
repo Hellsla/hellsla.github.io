@@ -209,10 +209,12 @@
      "f": false
     },
     {
-     "p": "A hydropower plant **is not a heat engine**: the turbine takes the kinetic energy of the water directly."
+     "p": "A hydropower plant **is not a heat engine**: the turbine takes the kinetic energy of the water directly.",
+     "f": "g1"
     },
     {
-     "p": "A heat engine must release heat to a colder environment."
+     "p": "A heat engine must release heat to a colder environment.",
+     "f": "g2"
     },
     {
      "p": "The numbers cannot be compared directly: for a hydropower plant the denominator is the **power of flowing water**, not the fuel power."

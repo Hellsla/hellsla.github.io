@@ -359,7 +359,8 @@
      "f": false
     },
     {
-     "p": "**No.** In a unit of time, as many particles vaporise as condense: a **dynamic equilibrium**."
+     "p": "**No.** In a unit of time, as many particles vaporise as condense: a **dynamic equilibrium**.",
+     "f": "g1"
     },
     {
      "p": "The vapour is then **saturated**, and its pressure is the saturated vapour pressure."

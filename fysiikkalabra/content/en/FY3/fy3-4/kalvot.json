@@ -22,7 +22,7 @@
    "keys": [
     "Pressure: **force per unit area**, $p = F/A$",
     "In a liquid the pressure increases with **depth**",
-    "Why is the wall of a dam thick at the bottom?"
+    "What kind of wall does a dam need?"
    ]
   },
   {
@@ -246,30 +246,6 @@
    "notes": "The graph is a straight line: the constant term is the pressure at the surface, the slope is ρg."
   },
   {
-   "type": "muistiinpano",
-   "id": "saanto",
-   "title": "Pressure in a liquid at rest",
-   "cols": "c46",
-   "left": [
-    {
-     "p": "Depends only on the **depth**, the **density** and the **pressure at the surface**, not on the shape of the container.",
-     "f": false
-    },
-    {
-     "p": "Acts equally **in every direction**."
-    },
-    {
-     "p": "The force caused by pressure is **perpendicular** to the surface."
-    }
-   ],
-   "right": [
-    {
-     "fig": "kalvo/shapes",
-     "f": false
-    }
-   ]
-  },
-  {
    "type": "pohdi",
    "id": "putki",
    "title": "A narrow tube or a wide pool?",
@@ -300,6 +276,30 @@
     }
    ],
    "notes": "Vote first: the tube, the pool or the same."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "saanto",
+   "title": "Pressure in a liquid at rest",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Depends only on the **depth**, the **density** and the **pressure at the surface**, not on the shape of the container.",
+     "f": false
+    },
+    {
+     "p": "Acts equally **in every direction**."
+    },
+    {
+     "p": "The force caused by pressure is **perpendicular** to the surface."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/shapes",
+     "f": false
+    }
+   ]
   },
   {
    "type": "pohdi",

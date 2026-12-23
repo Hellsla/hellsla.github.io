@@ -226,7 +226,8 @@
      "f": false
     },
     {
-     "p": "Pressure comes from **collisions with the walls**."
+     "p": "Pressure comes from **collisions with the walls**.",
+     "f": "g1"
     },
     {
      "p": "The temperature in kelvins is proportional to the **mean kinetic energy** of the particles."
