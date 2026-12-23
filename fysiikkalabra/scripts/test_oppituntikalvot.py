@@ -4,7 +4,7 @@ into a temporary folder and served from there.
   python scripts/test_oppituntikalvot.py            every deck
   python scripts/test_oppituntikalvot.py --shots DIR  also a screenshot of every slide, all steps shown, at 1920x1080
 
-Static: every source renders; the answers the slides quote are the page's (lesson-answers.py, answers.py); noindex; no
+Static: every source renders, its numbers are filled in; no exercise of the chapter is used on a slide; noindex; no
 address outside the folder; no page of the site's sources and not the presentations' catalogue links a deck.
 Browser: at 1920x1080 (full screen: no bar, no padding) no console error, nothing outside its slide or scrolled, running
 text at least 36 px and figure labels at least as large as the running text; the simulation's frame is loaded only on its slide, and Page Down
@@ -71,9 +71,15 @@ def main():
             if key in nums: check(f"{folder.name}: {key} is computed", nums[key] > 0)
         import json
         exs = json.loads((folder / "exercises/exercises.json").read_text())
-        for e in (x for v in exs.values() if isinstance(v, list) for x in v):
-            if e["id"] in (p.read_text()):
-                check(f"{e['id']}: the slide's answer is the task's", abs(nums[e["id"]] - e["answer"]) <= e["tolerance"] * abs(e["answer"]) + 1e-9, (nums[e["id"]], e["answer"]))
+        source = p.read_text()
+        given = [e for v in exs.values() if isinstance(v, list) for e in v]
+        check(f"{folder.name}: no exercise is used on a slide (its solution would be shown in class)", not [e["id"] for e in given if e["id"] in source])
+        # nor under another name: no two-number set of a task's text stands on one example slide
+        num = lambda s: set(re.findall(r"\d+(?:\{,\}\d+)?(?=\\,\\text)", s))
+        for s in (s for s in deck["slides"] if s["type"] == "esimerkki"):
+            mine = num(json.dumps(s.get("left", []), ensure_ascii=False).replace("\\\\", "\\"))
+            same = [e["id"] for e in given if len(num(e.get("text", ""))) > 1 and num(e.get("text", "")) <= mine]
+            check(f"{folder.name} {s['id']}: the example is no task of the chapter", not same, same)
     linked = [f.relative_to(ROOT).as_posix() for d in ("templates", "content", "assets/shared/esitykset") for f in (ROOT / d).rglob("*")
               if f.suffix in (".html", ".js", ".md") and f.is_file() and "vendor" not in f.parts and re.search(r"""["'(/]kalvot/[a-z]+\d*-\d+""", f.read_text(errors="ignore"))]
     check("no page or the presentations' catalogue links a deck", not linked, linked[:3])

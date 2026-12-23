@@ -186,7 +186,7 @@ def drum_v():
 
 
 def wheel():
-    f = Fig("kal-wheel", 460, "Maailmanpyörä, halkaisija 40 metriä, gondolin nopeus radan tangentin suuntaan.", size=30)
+    f = Fig("kal-wheel", 460, "Maailmanpyörä, halkaisija 30 metriä, gondolin nopeus radan tangentin suuntaan.", size=30)
     cx, cy, R = 280, 225, 160
     f.path(f"M{cx - 110},430 L{cx},{cy} L{cx + 110},430", "none", IRON, 10)
     f.line(cx - 160, 430, cx + 160, 430, INK, 4)
@@ -201,7 +201,7 @@ def wheel():
     f.tex(x + 16, y - 100, r"\overline{v}", "start", VELOCITY, 40)
     f.line(cx - R, 22, cx + R, 22, INK, 2.5)
     for xx in (cx - R, cx + R): f.line(xx, 12, xx, 32, INK, 2.5)
-    f.tex(cx, 46, r"d = 40\,\text{m}", "middle", INK, 30, 220, True)
+    f.tex(cx, 46, r"d = 30\,\text{m}", "middle", INK, 30, 220, True)
     return f.svg()
 
 

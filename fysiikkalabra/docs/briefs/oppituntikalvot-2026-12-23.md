@@ -56,8 +56,10 @@ Työntekijä ei kirjoita CSS:ää; luokat syntyvät lähteestä: `.slide.k-<tyyp
 pääkaavalle), `answer`, `symbols`, `list`, `fig`, `img`, `options`. Jokainen lohko on oma paljastusvaiheensa, ellei
 `"f": false`; sama `"f": "nimi"` yhdistää lohkot.
 
+- **Kotitehtävän ratkaisua ei näytetä tunnilla:** esimerkki ei saa olla luvun tehtävä (ei sama teksti eikä samat
+  lukuarvot). Käytä luvun tekstin esimerkkiä tai uusia lukuarvoja; testi kaataa, jos kalvolla on tehtävä.
 - Luvut eivät ole käsin kirjoitettuja: `{n:avain:merkitsevät}` haetaan luvun `lesson-answers.py`- ja
-  `answers.py`-laskuista tai `calc`-kentästä. Testi vertaa tehtävän vastausta `exercises.json`-arvoon.
+  `answers.py`-laskuista tai `calc`-kentästä. Vastaus lasketaan, ei kirjoiteta.
 - Kuvat: `"fy5-3/nimi"` on luvun oma kuva (`figures.py`), `"kalvo/nimi"` vain kalvojen kuva.
 
 ### Kuvien uudelleenkäyttö
@@ -96,7 +98,7 @@ ratkaisut. Tätä varten ei ole tehty salasanaa eikä kirjautumista (kielletty).
 
 ## 6. Katselmointi
 
-1. `test_oppituntikalvot.py`: 12–17 kalvoa; numerot täytetty ja vastaukset samat kuin tehtävissä; 1920×1080:lla mikään
+1. `test_oppituntikalvot.py`: 12–17 kalvoa; numerot täytetty; yksikään kalvo ei käytä luvun tehtävää; 1920×1080:lla mikään
    ei mene yli, leipäteksti vähintään 36 px ja kuvan nimiöt vähintään leipätekstin kokoisia; 1920×1080 ja 1280×720 ilman päällekkäisyyksiä;
    puhelimessa ei sivuttaisvieritystä; tulostus; simulaation näppäimet.
 2. Työntekijä katsoo jokaisen kalvon kuvana kaikki vaiheet näkyvissä (`--shots`).
@@ -156,7 +158,7 @@ ja sivunvaihto pysyvät ennallaan. Toteutetaan vain, jos opettaja haluaa.
 - Luvun nimessä on "jaksonaika", tekstissä "kierrosaika", eikä luku itse yhdistä niitä. Kalvolla: "Kierrosaika T (luvun
   nimessä *jaksonaika*)". Luvun tekstiin voisi lisätä saman; sitä ei muutettu.
 - Tilanne-esimerkit (auto ja lepokitka, satelliitti ja vetovoima) ja lyhyet tekstit ovat uusia: hyväksy tai korjaa.
-- Esimerkki 2 (maailmanpyörä) on luvun kotitehtävä fy5-3-L2-02; vaihdetaanko?
+- Esimerkki 2 (maailmanpyörä) sai uudet lukuarvot (30 m, 0,45 m/s), koska alkuperäiset olivat kotitehtävästä.
 - Moottori (`kalvot.js`, jaettu esitysten kanssa): Home ja End eivät kutsu `preventDefault`ia; korjataan moottorin
   omassa muutoksessa. 1280×720:lla tekstit pienenevät kalvon mukana (leipäteksti noin 26 px); testi vaatii vähintään
   15 px.

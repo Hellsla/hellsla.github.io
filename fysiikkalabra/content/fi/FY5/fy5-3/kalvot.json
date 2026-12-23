@@ -1,6 +1,6 @@
 {
   "title": "Ympyrärata: jaksonaika ja ratanopeus",
-  "calc": {"rum_r": "0.46/2", "wheel_r": "40/2", "wheel_T": "2*pi*40/2/0.35", "wheel_C": "2*pi*40/2"},
+  "calc": {"rum_r": "0.46/2", "wheel_r": "30/2", "wheel_T": "2*pi*30/2/0.45", "wheel_C": "2*pi*30/2", "wheel_min": "2*pi*30/2/0.45/60"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY5 · luku 3", "fig": "kalvo/title",
      "keys": ["Nopeus radan **tangentin** suuntaan", "Kierrosaika $T$ ja pyörimistaajuus $f$", "Ratanopeus $v$"],
@@ -98,21 +98,21 @@
 
     {"type": "esimerkki", "id": "esim2", "title": "Maailmanpyörä", "box": "Esimerkki 2", "cols": "c64",
      "left": [
-       {"p": "Maailmanpyörän halkaisija on $40\\,\\text{m}$. Pyörän reunalla oleva gondoli kulkee ympyrärataa tasaisella vauhdilla $0{,}35\\,\\text{m/s}$.", "f": false},
+       {"p": "Pienemmän maailmanpyörän halkaisija on $30\\,\\text{m}$, ja sen reunalla oleva gondoli liikkuu tasaisella vauhdilla $0{,}45\\,\\text{m/s}$.", "f": false},
        {"p": "Kuinka kauan yksi kierros kestää? Anna vastaus minuutteina.", "f": false}
      ],
      "right": [{"fig": "kalvo/wheel", "f": false}]},
 
     {"type": "ratkaisu", "id": "ratk2", "title": "Ratkaisu: maailmanpyörä", "box": "Ratkaisu 2", "cols": "c64",
      "left": [
-       {"p": "$r = \\dfrac{40\\,\\text{m}}{2} = 20\\,\\text{m}$, $\\ \\qv{v} = 0{,}35\\,\\text{m/s}$", "f": false},
+       {"p": "$r = \\dfrac{30\\,\\text{m}}{2} = 15\\,\\text{m}$, $\\ \\qv{v} = 0{,}45\\,\\text{m/s}$", "f": false},
        {"h": "Ratkaistaan kierrosaika ratanopeuden kaavasta"},
        {"math": "\\qv{v} = \\frac{2\\pi r}{T} \\;\\Rightarrow\\; T = \\frac{2\\pi r}{\\qv{v}}"},
-       {"math": "T = \\frac{2\\pi \\cdot 20\\,\\text{m}}{0{,}35\\,\\text{m/s}} = {n:wheel_T:4}\\,\\text{s}"},
-       {"math": "T = {n:wheel_T:4} \\cdot \\tfrac{1}{60}\\,\\text{min} = {n:fy5-3-L2-02:3}\\,\\text{min}"},
-       {"answer": "Yksi kierros kestää noin ${n:fy5-3-L2-02:2}\\,\\text{min}$."}
+       {"math": "T = \\frac{2\\pi \\cdot 15\\,\\text{m}}{0{,}45\\,\\text{m/s}} = {n:wheel_T:4}\\,\\text{s}"},
+       {"math": "T = {n:wheel_T:4} \\cdot \\tfrac{1}{60}\\,\\text{min} = {n:wheel_min:3}\\,\\text{min}"},
+       {"answer": "Yksi kierros kestää noin ${n:wheel_min:2}\\,\\text{min}$."}
      ],
      "right": [{"fig": "kalvo/wheel", "f": false}],
-     "notes": "Järkevyys: kehä on noin $126\\,\\text{m}$, ja $0{,}35\\,\\text{m}$ sekunnissa vie noin $360\\,\\text{s}$."}
+     "notes": "Järkevyys: kehä on noin $94\\,\\text{m}$, ja $0{,}45\\,\\text{m}$ sekunnissa vie noin $210\\,\\text{s}$."}
   ]
 }
