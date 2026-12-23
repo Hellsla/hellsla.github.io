@@ -205,14 +205,14 @@ $W = 521{,}7\,\text{N} \cdot 0{,}0512\,\text{m} \approx 26{,}7\,\text{J}$
 **Periaate:** Lumi lämpenee ensin sulamispisteeseen $0\,{}^\circ\text{C}$, sulaa sitten vakiolämpötilassa ja lopuksi vesi lämpenee kiehumispisteeseen. Kunkin vaiheen lämpömäärät lasketaan yhteen.
 **Kaava:** $$\begin{aligned} Q_1 &= c_\text{j}m\,\Delta T_1 \\ Q_2 &= sm \\ Q_3 &= c_\text{v}m\,\Delta T_2 \\ Q &= Q_1 + Q_2 + Q_3 \\ &= c_\text{j}m\,\Delta T_1 + sm + c_\text{v}m\,\Delta T_2 \end{aligned}$$
 **Muunnokset:** $\Delta T_1 = 8{,}0\,\text{K}$ ja $\Delta T_2 = 100\,\text{K}$
-**Sijoitus:** $Q_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 8{,}0\,\text{K} \approx 20\,\text{kJ}$
+**Sijoitus:** $Q_1 = 2{,}09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 8{,}0\,\text{K} \approx 20{,}06\,\text{kJ}$
 
-$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1{,}20\,\text{kg} \approx 400\,\text{kJ}$
+$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1{,}20\,\text{kg} \approx 399{,}6\,\text{kJ}$
 
-$Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 100\,\text{K} \approx 503\,\text{kJ}$
+$Q_3 = 4{,}19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1{,}20\,\text{kg} \cdot 100\,\text{K} \approx 502{,}8\,\text{kJ}$
 
-$Q = 20\,\text{kJ} + 400\,\text{kJ} + 503\,\text{kJ} \approx 922\,\text{kJ}$
-**Vastaus:** Lumi ja vesi saavat energiaa noin $920\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
+$Q = 20{,}06\,\text{kJ} + 399{,}6\,\text{kJ} + 502{,}8\,\text{kJ} \approx 922\,\text{kJ}$
+**Vastaus:** Lumi ja vesi saavat energiaa $922\,\text{kJ}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla, kuten massa.
 **Järkevyys:** Sulaminen vie lähes yhtä paljon energiaa kuin veden lämmittäminen nollasta kiehuvaksi, mikä sopii siihen, että $333\,\tfrac{\text{kJ}}{\text{kg}}$ on lähes yhtä suuri kuin $419\,\tfrac{\text{kJ}}{\text{kg}}$ sadan asteen lämpenemiseen.
 
 ### b)
@@ -278,16 +278,16 @@ Yhteensä noin $250\,\text{kJ}$, eli noin puolet banaanin ravintoenergiasta. Pak
 U:n muotoinen mutka joustaa: sen sakarat taipuvat hieman, joten pituuden muutos ei siirry putken kiinnityksiin ja laitteisiin. Jos putki olisi kiinnitetty jäykästi suoraksi, lämpölaajeneminen synnyttäisi niin suuret voimat, että putki voisi taipua mutkalle tai sen kiinnitykset ja liitokset voisivat rikkoutua.
 
 ### c)
-**Annettu:** kokonaispaine $p_1 = 650\,\text{kPa}$, $h = 35\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ ja $g = 9{,}81\,\text{m/s}^2$
+**Annettu:** kokonaispaine $p_1 = 650\,\text{kPa}$, $h = 35{,}0\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ ja $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** veden paine $p_2$ mäen kohdalla
 **Periaate:** Levossa olevassa nesteessä paine kasvaa alaspäin ja pienenee ylöspäin hydrostaattisen paineen $\rho g h$ verran. Putken muodolla ei ole merkitystä, vain korkeuserolla.
 **Kaava:** $$\begin{aligned} p_\text{h} &= \rho g h \\ p_1 &= p_2 + p_\text{h} \\ p_2 &= p_1 - p_\text{h} \\ &= p_1 - \rho g h \end{aligned}$$
 **Muunnokset:** $p_1 = 650\,000\,\text{Pa}$
-**Sijoitus:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35\,\text{m} \approx 325\,000\,\text{Pa}$
+**Sijoitus:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35{,}0\,\text{m} \approx 325\,000\,\text{Pa}$
 
 $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
-**Vastaus:** Paine mäen kohdalla on noin $325\,\text{kPa}$ eli noin puolet pumppaamon paineesta. Tulos on kolmen merkitsevän numeron tarkkuudella, koska paineet on annettu kolmella.
-**Järkevyys:** Jokainen $10\,\text{m}$ korkeutta pienentää painetta noin $93\,\text{kPa}$, joten $35\,\text{m}$ vastaa noin $325\,\text{kPa}$. Paine on yhä selvästi suurempi kuin $169\,\text{kPa}$, joten vesi ei kiehu.
+**Vastaus:** Paine mäen kohdalla on noin $325\,\text{kPa}$ eli noin puolet pumppaamon paineesta. Tulos on kolmen merkitsevän numeron tarkkuudella, koska paineet, tiheys ja korkeus on annettu kolmella.
+**Järkevyys:** Jokainen $10\,\text{m}$ korkeutta pienentää painetta noin $93\,\text{kPa}$, joten $35{,}0\,\text{m}$ vastaa noin $325\,\text{kPa}$. Paine on yhä selvästi suurempi kuin $169\,\text{kPa}$, joten vesi ei kiehu.
 
 ### d)
 **Annettu:** $p_1 = 650\,\text{kPa}$, kiehumispaine $p_\text{k} = 169\,\text{kPa}$, $\rho = 947\,\text{kg/m}^3$
@@ -297,7 +297,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 **Muunnokset:** $p_1 - p_\text{k} = 650\,000\,\text{Pa} - 169\,000\,\text{Pa} = 481\,000\,\text{Pa}$
 **Sijoitus:** $h_\text{max} = \dfrac{481\,000\,\text{Pa}}{947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2}} \approx 51{,}8\,\text{m}$
 **Vastaus:** Levossa olevan veden mallin mukaan putki voi kulkea enintään noin $51\,\text{m}$ pumppaamoa ylempänä. Todellinen raja on matalampi: virtaavan veden paine pienenee putken kitkan vuoksi matkan varrella, joten mäellä paine on pienempi kuin c-kohdan mallissa. Siksi verkossa pidetään varmuusmarginaali, esimerkiksi lisäpumppaamolla tai suuremmalla paineella.
-**Järkevyys:** Tulos on suurempi kuin c-kohdan $35\,\text{m}$, jossa paine oli vielä $325\,\text{kPa}$, ja jäljellä oleva $156\,\text{kPa}$ vastaa noin $17\,\text{m}$ lisää korkeutta.
+**Järkevyys:** Tulos on suurempi kuin c-kohdan $35{,}0\,\text{m}$, jossa paine oli vielä $325\,\text{kPa}$, ja jäljellä oleva $156\,\text{kPa}$ vastaa noin $17\,\text{m}$ lisää korkeutta.
 
 ### Yleisiä virheitä
 - Lämpötilan muutoksena käytetään loppulämpötilaa $115\,\text{K}$.
@@ -410,12 +410,12 @@ $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0{,}500\,\text{kg} \
 **Kysytty:** jään ominaissulamislämpö $s$
 **Periaate:** Sulamisen aikana vastuksen koko energia kului jään sulattamiseen, ja vastuksen teho oli sama kuin lämpenemisvaiheessa.
 **Kaava:** $$\begin{aligned} Q &= P\,\Delta t \\ Q &= sm_\text{jää} \\ s &= \dfrac{Q}{m_\text{jää}} \\ &= \dfrac{P\,\Delta t}{m_\text{jää}} \end{aligned}$$
-**Muunnokset:** $\Delta t = 7{,}6 \cdot 60\,\text{s} \approx 457\,\text{s}$
-**Sijoitus:** $Q = 277\,\text{W} \cdot 457\,\text{s} \approx 126\,000\,\text{J}$
+**Muunnokset:** $\Delta t = 7{,}6 \cdot 60\,\text{s} = 456\,\text{s}$
+**Sijoitus:** $Q = 277\,\text{W} \cdot 456\,\text{s} \approx 126\,300\,\text{J}$
 
-$s = \dfrac{126\,000\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
+$s = \dfrac{126\,300\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
 **Vastaus:** Jään ominaissulamislämpö on mittauksen mukaan noin $320\,\tfrac{\text{kJ}}{\text{kg}}$. Kaksi merkitsevää numeroa, kuten teho ja kuvaajalta luettu aika.
-**Järkevyys:** Tulos on samaa suuruusluokkaa kuin taulukkokirjan arvo, ja sulaminen vaatii noin $75$ kertaa niin paljon energiaa kuin kilogramman vettä lämmittäminen yhdellä asteella.
+**Järkevyys:** Tulos on samaa suuruusluokkaa kuin taulukkokirjan arvo, ja kilogramman sulattaminen vaatii noin $75$ kertaa niin paljon energiaa kuin vesikilogramman lämmittäminen yhdellä asteella.
 
 ### e)
 **Kysytty:** mittauksen luotettavuus, eron selitykset ja niiden vaikutussuunnat
@@ -459,7 +459,7 @@ $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac
 **Sijoitus:** $Q_1 = 12{,}3\,\text{MWh} + 8{,}0\,\text{MWh} \approx 20{,}3\,\text{MWh}$
 
 $W = \dfrac{20{,}3\,\text{MWh}}{3{,}0} \approx 6{,}8\,\text{MWh}$
-**Vastaus:** Talo tarvitsee lämpöä noin $20\,\text{MWh}$ vuodessa. Maalämpöpumpulla lämmitykseen kuluu sähköä noin $6{,}8\,\text{MWh}$ ja suoralla sähkölämmityksellä noin $20\,\text{MWh}$, eli lähes kolme kertaa niin paljon.
+**Vastaus:** Talo tarvitsee lämpöä noin $20\,\text{MWh}$ vuodessa. Maalämpöpumpulla lämmitykseen kuluu sähköä noin $6{,}8\,\text{MWh}$ ja suoralla sähkölämmityksellä noin $20\,\text{MWh}$, eli kolme kertaa niin paljon.
 **Järkevyys:** Noin $20\,\text{MWh}$ vuodessa on vanhan omakotitalon tavallinen lämmitysenergian tarve.
 
 ### c)

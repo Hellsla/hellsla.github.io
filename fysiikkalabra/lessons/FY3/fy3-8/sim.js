@@ -8,6 +8,9 @@
 // the particles themselves keep their size. The vibration phase is fixed by the particle index and time (no randomness).
 // Speed control: the vibration clock advances by (real frame time)·speed ("Nopeus"), a pace for the picture only;
 // ΔL, L and every value depend on T, L₀ and the material, never on time.
+// Under them a qualitative bond between two particles: an asymmetric (Morse-shaped) potential energy E_p(r), the
+// energy level rising in proportion to T in kelvins, the turning points and the time average of the distance,
+// computed numerically. No scale: it shows only that the mean distance grows because the curve is asymmetric.
 // The chart's ΔL axis is scaled to the steepest line (aluminium) at the current L₀ and printed. The readout is DOM text.
 // p5.js 1.9 instance mode, 600×400 canvas inside #sim-root. Exposes window.simState every frame.
 new p5((p) => {
@@ -19,6 +22,7 @@ new p5((p) => {
   const CH = { x0: 335, x1: 575, y0: 330, y1: 160 };             // chart area (axes at x0 and y0)
   const ROD = { x: 280, y: 90, h: 22, w: 220 };                  // rod at 20 °C: 220 px
   const LAT = { cx: 125, cy: 210, n: 5, d0: 36, r: 7, a0: 6.5 }; // lattice: spacing at 20 °C, particle radius, amplitude at 20 °C (px)
+  const WELL = { x0: 60, x1: 560, y0: 590, y1: 440, rMin: -0.9, rMax: 2.6 };   // the bond's graph (r − r₀ in model units)
   let sL, lL, sT, lT, sel, sSp, btn, readout, tAnim = 0, running = true;
 
   const slider = (parent, min, max, val, step) => {
@@ -60,6 +64,46 @@ new p5((p) => {
     });
   };
 
+  // the bond: E_p = D((1 − e^(−x))² − 1) with D = 1, x = r − r₀; the energy above the bottom is 0,3 · T/293 K
+  const bond = (TK) => {
+    const eps = 0.3 * TK / (T_REF + 273.15), q = Math.sqrt(eps);
+    const a = -Math.log(1 + q), b = -Math.log(1 - q), n = 200, c = (a + b) / 2, h = (b - a) / 2;
+    let t = 0, m = 0; const cum = [0], xs = [];
+    for (let i = 0; i < n; i++) {                                // midpoint rule in x = c − h cos θ: no singularity at the ends
+      const th = Math.PI * (i + 0.5) / n, x = c - h * Math.cos(th), u = (1 - Math.exp(-x)) ** 2;
+      const dt = h * Math.sin(th) / Math.sqrt(Math.max(1e-12, eps - u));
+      t += dt; m += x * dt; cum.push(t); xs.push(x);
+    }
+    return { eps, a, b, mean: m / t, cum, xs };
+  };
+  // where the particle is at phase 0…1 of a whole vibration (out and back), by the time spent at each distance
+  const posAt = (B, phase) => {
+    const f = phase % 1, half = f < 0.5 ? f * 2 : 2 - f * 2, target = half * B.cum[B.cum.length - 1];
+    let lo = 0; while (lo < B.xs.length - 1 && B.cum[lo + 1] < target) lo++;
+    return B.xs[lo];
+  };
+  function well(T, col, ts) {
+    const B = bond(T + 273.15);
+    const X = (x) => WELL.x0 + (WELL.x1 - WELL.x0) * (x - WELL.rMin) / (WELL.rMax - WELL.rMin);
+    const U = (x) => (1 - Math.exp(-x)) ** 2 - 1;
+    const Y = (u) => WELL.y0 - (WELL.y0 - WELL.y1) * (u + 1) / 1.1;
+    p.stroke(60); p.strokeWeight(2); p.line(WELL.x0, WELL.y0, WELL.x1, WELL.y0); p.line(WELL.x0, WELL.y0, WELL.x0, WELL.y1 - 10);
+    p.noFill(); p.stroke(31, 41, 51); p.strokeWeight(2.5); p.beginShape();
+    for (let x = WELL.rMin; x <= WELL.rMax; x += 0.02) if (U(x) < 0.12) p.vertex(X(x), Y(U(x)));
+    p.endShape();
+    p.stroke(col); p.strokeWeight(2.5); p.line(X(B.a), Y(-1 + B.eps), X(B.b), Y(-1 + B.eps));       // the energy level, between the turning points
+    p.strokeWeight(1.5); p.drawingContext.setLineDash([5, 4]);
+    p.stroke(200, 50, 40); p.line(X(B.mean), WELL.y0, X(B.mean), Y(-1 + B.eps) - 60);               // the mean distance
+    p.drawingContext.setLineDash([]);
+    const c = [p.red(col), p.green(col), p.blue(col)], yb = Y(-1 + B.eps);
+    ball(X(posAt(B, 0.7 * tAnim)), yb, LAT.r, c);                                                    // the particle moving in the well
+    p.noStroke(); p.fill(200, 50, 40); p.textSize(ts(12)); p.textAlign(p.LEFT);
+    p.text(__('keskietaisyys'), X(B.mean) + 6, yb - 54);
+    p.fill(60); p.text(__('akseli_ep'), WELL.x0 + 8, WELL.y1 - 4);
+    p.textAlign(p.CENTER); p.text(__('akseli_r'), (WELL.x0 + WELL.x1) / 2, WELL.y0 + ts(20));
+    return B;
+  }
+
   p.draw = () => {
     const material = sel.value(), alpha = MATERIALS.find((m) => m[0] === material)[1];
     const L0 = Number(sL.value()), T = Number(sT.value());
@@ -85,6 +129,8 @@ new p5((p) => {
 
     const k = Math.max(1, 600 / (document.getElementById('sim-root').clientWidth || 600));   // keep canvas text legible when scaled
     const ts = (n) => Math.round(n * k);
+    const H = k > 1.2 ? 640 : 620;
+    if (p.__H !== H) { p.__H = H; p.resizeCanvas(600, H); setTimeout(() => p.redraw(), 0); return; }
     backdrop();
     const col = tempColor(T);
     p.noStroke(); p.fill(40); p.textAlign(p.CENTER); p.textSize(ts(13));
@@ -154,6 +200,8 @@ new p5((p) => {
     p.noStroke(); p.fill(200, 50, 40, 46); p.circle(X(T), Y(dL * 1000), 24);                    // halo of the present point
     p.stroke(255); p.strokeWeight(2); p.fill(200, 50, 40); p.circle(X(T), Y(dL * 1000), 12);
     p.noStroke(); p.fill(255, 255, 255, 150); p.circle(X(T) - 1.6, Y(dL * 1000) - 1.8, 3.4);
+    const B = well(T, col, ts);
+    Object.assign(window.simState, { bondEps: B.eps, bondMean: B.mean, bondLow: B.a, bondHigh: B.b });
   };
 
   // --- drawing only (work queue 91): raw canvas gradients inside save/restore, so p5's own state is untouched ---
@@ -161,9 +209,9 @@ new p5((p) => {
   function backdrop() {
     const c = p.drawingContext; c.save();
     const g = c.createLinearGradient(0, 0, 0, 400); g.addColorStop(0, 'rgb(253,253,254)'); g.addColorStop(1, 'rgb(240,243,247)');
-    c.fillStyle = g; c.fillRect(0, 0, 600, 400);
+    c.fillStyle = g; c.fillRect(0, 0, 600, p.__H || 400);
     const l = c.createRadialGradient(90, 40, 10, 90, 40, 380); l.addColorStop(0, 'rgba(255,255,255,0.9)'); l.addColorStop(1, 'rgba(255,255,255,0)');
-    c.fillStyle = l; c.fillRect(0, 0, 600, 400); c.restore();
+    c.fillStyle = l; c.fillRect(0, 0, 600, p.__H || 400); c.restore();
   }
   // a particle as a small lit sphere in the temperature colour, with a soft shadow and the old white rim
   function ball(x, y, r, col) {

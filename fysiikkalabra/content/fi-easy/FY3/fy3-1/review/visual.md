@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bb3c144358af50f0
+CONTENT-HASH: a774e6ab3ae9b754
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout, 390 px — the line "Palkkikaavion asteikko 0–248 N on tämän massan paino Jupiterissa" is heavy for S2 readers on other bodies; consider "Palkkikaavion suurin arvo on tämän massan paino Jupiterissa." (optional, carried from the previous report)
+- [Minor] content/fi-easy/FY3/fy3-1/lesson.md:99 — "Kerroin on sama luku kuin …": kappaleessa ei ole nimetty kerrointa — "Kaavan $G = mg$ kerroin $g$ on sama luku kuin …".
 
 ## Checked
-- Delta (inquiry.json: two self-check items removed from the Testaa ja arvioi lists, wording only; no figure, formula or number changed).
-- Opened fy3-1-stage-tarkista-390-3 and fy3-1-open-tarkista-1280-3 and -4: the remaining self-assessment items (numbered 1-3) render in order, the five coloured level buttons sit on one row at 1280 px and wrap cleanly at 390 px, nothing clipped, no gap left by the removed items; worked solution above renders correctly (KaTeX, aligned chain, units upright).
-- Hash recomputed with --lang fi-easy: matches the packet.
+- Delta: sim-390, lab-1280, exp-exp-1-390, stage-herata-390.
+- Poistettu huomautus ja "(sama kaikkialla)": asettelu ehjä, lukemat luettavat, ei leikkautumista.
+- prior-luettelon muutos: luettu diffistä.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

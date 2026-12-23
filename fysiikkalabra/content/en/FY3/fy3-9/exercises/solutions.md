@@ -49,7 +49,7 @@
 **Answer:** $p_2 \approx 87.3\,\text{kPa}$, three significant figures. The pressure $101\,\text{kPa}$ and the temperatures in kelvins, $295\,\text{K}$ and $255\,\text{K}$ (from whole degrees $22\,{}^\circ\text{C}$ and $-18\,{}^\circ\text{C}$), all have three figures.
 **Reasonableness:** The absolute temperature decreases by about $14\,\%$, so the pressure decreases by the same amount: $101\,\text{kPa} \cdot 0.86 \approx 87\,\text{kPa}$. The pressure drops by about $14\,\text{kPa}$, so the outside air pushes on the lid harder than the inside air.
 
-A completely tight lid of half a square metre would experience an extra force of about $14\,\text{kPa} \cdot 0.5\,\text{m}^2 \approx 7\,\text{kN}$. In practice air leaks past the seals, and the lid opens again after a moment.
+A completely tight lid of half a square metre would experience an extra force of about $14\,\text{kPa} \cdot 0.5\,\text{m}^2 \approx 7\,\text{kN}$. In practice air leaks past the seals, and the lid can be opened again after a moment.
 
 ## fy3-9-L2-01
 **Given:** $V_1 = 6.8\,\textsf{l}$, $p_1 = 300.0\,\text{bar}$, $p_2 = 101\,\text{kPa}$, $1\,\text{bar} = 100\,\text{kPa}$, temperature constant
@@ -70,7 +70,7 @@ At such a high pressure air no longer follows Boyle's law exactly: the product $
 **Formula:** $$\begin{aligned} \dfrac{p_1}{T_1} &= \dfrac{p_2}{T_2} \\ T_2 &= \dfrac{T_1 p_2}{p_1} \\ \theta_2 &= T_2 - 273.15\,\text{K} \end{aligned}$$
 **Conversions:** $T_1 = (20 + 273.15)\,\text{K} = 293.15\,\text{K}$. At the end the kelvins are converted back to degrees Celsius by subtracting $273.15$. The pressures do not need to be converted because they are in the same unit.
 **Substitution:** $T_2 = \dfrac{293.15\,\text{K} \cdot 125\,\text{kPa}}{101\,\text{kPa}} = 362.81\,\text{K}$, so $\theta_2 = (362.81 - 273.15)\,{}^\circ\text{C} = 89.66\,{}^\circ\text{C}$
-**Answer:** $\theta_2 \approx 90\,{}^\circ\text{C}$, in whole degrees Celsius. The temperature in kelvins, $T_2 = 362.8\,\text{K} \approx 363\,\text{K}$, has three figures, because the pressures $101\,\text{kPa}$ and $125\,\text{kPa}$ and $T_1 = 293\,\text{K}$ (from the whole degree $20\,{}^\circ\text{C}$) have three figures. When $273.15\,\text{K}$ is subtracted, the precision of the temperature is in units, so the result is given in whole degrees: $90\,{}^\circ\text{C}$.
+**Answer:** $\theta_2 \approx 90\,{}^\circ\text{C}$, in whole degrees Celsius. The temperature in kelvins, $T_2 = 362.8\,\text{K} \approx 363\,\text{K}$, has three figures, because the pressures $101\,\text{kPa}$ and $125\,\text{kPa}$ and $T_1 = 293\,\text{K}$ (from the whole degree $20\,{}^\circ\text{C}$) have three figures. When $273.15\,\text{K}$ is subtracted, the temperature is precise only to the nearest degree, so the result is given in whole degrees: $90\,{}^\circ\text{C}$.
 **Reasonableness:** The pressure increases by a factor of $125/101 \approx 1.24$, so the temperature in kelvins must increase by $24\,\%$: $293\,\text{K} \cdot 1.24 \approx 363\,\text{K}$. The sauna benches are often at 80–$90\,{}^\circ\text{C}$, so the cork can really pop out.
 
 If the calculation were done in degrees Celsius, the result would be $20\,{}^\circ\text{C} \cdot \dfrac{125}{101} \approx 25\,{}^\circ\text{C}$, and the cork would pop out already in a room. That is not true.
@@ -127,9 +127,9 @@ The lungs cannot stretch that much, and lung tissue can be damaged by far smalle
 
 The proportionality applies to the total pressure, not to the gauge pressure of the meter: the gauge pressure is the total pressure minus the atmospheric pressure, and there is still air in the tyre even when the gauge shows zero.
 **Formula:** $$\begin{aligned} p_1 &= \Delta p_1 + p_0 \\ \dfrac{p_1}{T_1} &= \dfrac{p_2}{T_2} \\ p_2 &= \dfrac{p_1 T_2}{T_1} \\ \Delta p_2 &= p_2 - p_0 \end{aligned}$$
-**Conversions:** The total pressure $p_1 = 250.0\,\text{kPa} + 101\,\text{kPa} = 351\,\text{kPa}$ (the precision of the sum is in units, because $101\,\text{kPa}$ is given to the precision of units). The temperatures in kelvins: $T_1 = (20 + 273.15)\,\text{K} = 293.15\,\text{K}$ and $T_2 = (-20 + 273.15)\,\text{K} = 253.15\,\text{K}$.
+**Conversions:** The total pressure $p_1 = 250.0\,\text{kPa} + 101\,\text{kPa} = 351\,\text{kPa}$ (the sum is precise to the nearest kilopascal, because $101\,\text{kPa}$ is given to the nearest kilopascal). The temperatures in kelvins: $T_1 = (20 + 273.15)\,\text{K} = 293.15\,\text{K}$ and $T_2 = (-20 + 273.15)\,\text{K} = 253.15\,\text{K}$.
 **Substitution:** $p_2 = \dfrac{351\,\text{kPa} \cdot 253.15\,\text{K}}{293.15\,\text{K}} = 303.11\,\text{kPa}$, so $\Delta p_2 = 303.11\,\text{kPa} - 101\,\text{kPa} = 202.11\,\text{kPa}$
-**Answer:** $\Delta p_2 \approx 202\,\text{kPa}$, three significant figures. The atmospheric pressure $101\,\text{kPa}$ is given to the precision of units, so both the total pressure $351\,\text{kPa}$ and $p_2 = 303\,\text{kPa}$ are known to the precision of units (three figures); also $T_1 = 293\,\text{K}$ and $T_2 = 253\,\text{K}$ have three figures. The difference $303 - 101$ keeps the units, so $202\,\text{kPa}$ has three figures.
+**Answer:** $\Delta p_2 \approx 202\,\text{kPa}$, three significant figures. The atmospheric pressure $101\,\text{kPa}$ is given to the nearest kilopascal, so both the total pressure $351\,\text{kPa}$ and $p_2 = 303\,\text{kPa}$ are known to the nearest kilopascal (three figures); also $T_1 = 293\,\text{K}$ and $T_2 = 253\,\text{K}$ have three figures. The difference $303 - 101$ is also precise to the nearest kilopascal, so $202\,\text{kPa}$ has three figures.
 **Reasonableness:** The total pressure decreases by about $14\,\%$ ($253/293 \approx 0.86$): $351\,\text{kPa} \cdot 0.86 \approx 303\,\text{kPa}$. If the reading were substituted directly into the formula, the result would be $250\,\text{kPa} \cdot 0.86 \approx 216\,\text{kPa}$, which is wrong, because the gauge pressure is not proportional to the temperature.
 
 The reading drops from $250\,\text{kPa}$ to $202\,\text{kPa}$, almost a fifth, so it is worth checking the tyres in frosty weather.
@@ -262,7 +262,7 @@ $$\begin{aligned}
 &= -276.1\,{}^\circ\text{C}
 \end{aligned}$$
 
-**Answer:** $\theta_0 \approx -276\,{}^\circ\text{C}$, three significant figures like the pressures. Reading from a graph and extrapolating are estimates, so $\pm 3\,\%$ is accepted.
+**Answer:** $\theta_0 \approx -276\,{}^\circ\text{C}$, three significant figures. The accuracy is limited by reading the graph and by extrapolating, so $\pm 3\,\%$ is accepted.
 **Reasonableness:** When $\theta = -276\,{}^\circ\text{C}$, the pressure is $$\begin{aligned} &100.1\,\text{kPa} \\ &+ 0.3625\,\tfrac{\text{kPa}}{\text{K}} \cdot (-276.1\,\text{K}) \\ &\approx 0\,\text{kPa} \end{aligned}$$. The result is close to the known value $-273.15\,{}^\circ\text{C}$. If the result were, for example, $-100\,{}^\circ\text{C}$ or $-500\,{}^\circ\text{C}$, the slope would have been read wrongly.
 
 ## fy3-9-L3-04
@@ -299,7 +299,7 @@ T_2 &= \dfrac{293.15\,\text{K} \cdot 481\,\text{kPa}}{404\,\text{kPa}} \\
 \end{aligned}$$
 
 so $\theta_2 = (349.0 - 273.15)\,{}^\circ\text{C} = 75.9\,{}^\circ\text{C}$.
-**Answer:** $\theta_2 \approx 76\,{}^\circ\text{C}$, in whole degrees Celsius. The pressure $481\,\text{kPa}$ has three figures, and the initial temperature $20.0\,{}^\circ\text{C}$ limits the result to whole degrees.
+**Answer:** $\theta_2 \approx 76\,{}^\circ\text{C}$, in whole degrees Celsius. The pressure $481\,\text{kPa}$ has three figures, and the result is given in whole degrees.
 **Reasonableness:** The temperature rises by about $56\,\text{K}$ when the compression is fast and the volume decreases to a quarter. A bicycle pump gets warm when pumping, so the order of magnitude is reasonable.
 
 Check: when the gas cools back to $293.15\,\text{K}$ at constant volume, the pressure is $481\,\text{kPa} \cdot \dfrac{293.15}{349.0} \approx 404\,\text{kPa}$, the same as the pressure given by Boyle's law.

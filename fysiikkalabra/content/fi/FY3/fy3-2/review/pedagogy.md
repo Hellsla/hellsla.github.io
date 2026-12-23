@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: ddcdf20a0e7b4612
+CONTENT-HASH: ad4d2c0641b050a1
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- The diff is one clause in the model answer of an optional explain item on the lift: "Kun hissi nousee tasaisella nopeudella, sen nostovoima on kuorman painon suuruinen".
-- The clause states the condition under which F = G, so the model answer is now physically correct. It uses no FY4 concept (no Newton's laws, no E_p).
-- Finnish is correct and the reading level suits a 17-year-old.
-- The rest of the explanation (W = Fs = Gh does not depend on time, P = W/t, 1 W = 1 J/s) is unchanged. The task, its criteria and its link to the lift example still match the model answer.
-- Earlier Polish items (E_p in the crane caption, "komponentti", "Teoriatiivistelmä") are outside this diff and remain as I noted them.
+- The opening question (backpack) is raised without its answer; pred-3 takes a position on it and theory with the carry-lift figure answers it.
+- pred-1 and pred-2 are each testable by an experiment that changes one variable; pred-3 says openly that the simulation cannot test it.
+- Joule table gives a data-reading task with misconception-based distractors and is labelled example data.
+- Simulation (390 px captures, animation frames): box, force arrow and (s,F) area fill together; W and P readable; experiments record distance and time rows.
+- Figures sit with their text and are legible at 390 px; work carries colour plus labels.
+- Worked example is staged and handles the varying force, with the 8,0 J error explained.
+- Core checks test graph area and the carrying case; exit ticket tests graph area.

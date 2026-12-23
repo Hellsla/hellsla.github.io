@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: df3c5326e240cc62
+CONTENT-HASH: bd8f060baa444898
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] solutions.md fy3-4-L1-09, model answer — still argues "9.81·10^6 is closer to 10^7 than to 10^6", not with the rule just stated in Principle — write "the factor 9.81 is greater than 3".
+(none)
 
 ## Checked
-- Delta: the changed sentence(s) in the worked solution fy3-4-L1-09. English changed sentences read naturally.
-- Opened the solution card at 390 px: maths renders (no KaTeX errors), no overflow or clipping.
-- The preview page held older solution text, so the current solutions.md was rendered with build.py's solution functions into that page's card (the card frame in the capture differs; not judged). Also measured at 1280 px (no overflow).
+- open-exercises-L2-1280-6, -7, -8: manometer drawing and solution (5-17), 5-18 graph.
+- English labels fit; nothing clipped.
+- The reworded wrong-option feedback is not open in any capture; judged from the diff.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

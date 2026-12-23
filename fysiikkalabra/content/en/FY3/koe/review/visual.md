@@ -1,21 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 55b5a0bfd2d16188
+CONTENT-HASH: cf54e55f14f9f3cd
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] solutions.md fy3-k1 d) — the display `$$\begin{aligned}…$$` sits mid-sentence and is followed by ". The option…", so the full stop lands on its own line. The Finnish has the same layout. Fix: end the sentence before the display, or put the full stop in the display.
-- [Minor] solutions.md — the source headings `### Yleisiä virheitä` (7 matches) are Finnish. The built page maps them to "Common mistakes", so readers do not see them. This is a source-hygiene note only.
-- [Minor] solutions.md fy3-k1 c) — "the specific heat capacity of metal per unit mass is in fact smaller than that of wood" is fine as wording. "for science:" check that it holds for the spoon materials (the Finnish says the same).
-- [Minor] solutions.md 17 and 158 — "metre" and "litre" are British spellings, and the rest of the file is consistent. Fine.
+- [Minor] tasks.json:629 (5a, untouched text) — 'water at $115$ degrees' — write $115\,{}^\circ\text{C}$.
+- [Minor] tasks.json:309 and solutions.md:130 — the rubric says the shift changes the result 'by about 10 °C', the model answer 'about 9 °C' — use one value.
+- [Minor] tasks.json:1083 (7e rubric) — a display block with small fractions splits the sentence — set inline or use \dfrac.
+- [Minor] lang/en.json:3482 — 'Skills from chapters' while the page label reads 'Skills from the chapters' — match the label.
+- [Minor] solutions.md:247 (4d) — substitutions omit the units inside the product — write units with each factor.
 
 ## Checked
-- The English tasks.json, solutions.md and figures.json against the Finnish originals: line count (1114 and 509 lines) and every number per line are identical. There is no decimal comma and no `\times`, `×` or `÷`. No plain-text quantity with a unit sits outside `$…$` in solutions.md.
-- The two SVGs (k2 and k6 graphs) in en/solutions.md. The aria-labels are English and match the Finnish figure descriptions, with numbers equal. The axis titles and ticks are LaTeX (`\text{mm}`, `\text{min}`, `{}^\circ\text{C}`).
-- Finnish figures and layout are the reference: preview/FY3-koe.html. No English captures exist, so no English screenshot was opened.
-- `practice.py check`: OK for en, fi and fi-easy.
-- Delta (task 88.4b, fy3-k5 d): the diff against the base branch changes only solutions.md (substitution 51.8 m, answer "at most about 51 m") and the tasks.json units_precision detail. Both are in LaTeX with `\,\text{m}`, no decimal comma. No other mention of 52 m remains. The reasonableness line (35 m + about 17 m = about 52 m) is compatible with 51.8 m. `practice.py check FY3/koe`: OK. No capture was opened (text-only change).
-- The hash was run at the start and at the end: 55b5a0bfd2d16188.
+- screenshot.py does not capture translated exams, so I took my own Playwright captures of preview/en/FY3-koe.html with solutions opened, not rebuilding the page.
+- page-1280-01..49 and page-390-01..64 (all tiles), fig-1..4-390.
+- All four graphs are labelled and legible at 390; no clipping, horizontal overflow, KaTeX errors or raw dollar signs.
+- Hash re-run at start and end; unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 5

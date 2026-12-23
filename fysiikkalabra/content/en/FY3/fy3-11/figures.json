@@ -18,5 +18,15 @@
  "kaasu laajenee": "gas expands",
  "Kuvaaja mittakaavassa: sylinterissä olevan kaasun paine p tilavuuden V funktiona. Paine pysyy vakiona, kun kaasu laajenee: kuvaaja on vaakasuora jana pisteestä (1,0 l; 250 kPa) pisteeseen (4,0 l; 250 kPa), ja nuoli osoittaa laajenemisen suuntaa. Ruudukon väli on 1,0 l ja 50 kPa.": "Graph to scale: the pressure p of the gas in a cylinder as a function of the volume V. The pressure stays constant while the gas expands: the graph is a horizontal line segment from the point (1.0 l; 250 kPa) to the point (4.0 l; 250 kPa), and an arrow shows the direction of the expansion. The grid spacing is 1.0 l and 50 kPa.",
  "kylmä ulkoilma": "cold outdoor air",
- "lämmin sisätila": "warm indoor space"
+ "lämmin sisätila": "warm indoor space",
+ "(V, p)-kaaviokuva lämpövoimakoneen kierrosta: (1) kaasua lämmitetään, ja se laajenee suuremmassa paineessa, (2) kaasu jäähdytetään samassa tilavuudessa pienempään paineeseen, (3) kaasua jäähdytetään, ja se puristetaan takaisin pienemmässä paineessa ja (4) kaasu lämmitetään samassa tilavuudessa takaisin suurempaan paineeseen. Kierron rajaama suorakulmion ala on kaasun nettotyö: laajenemisessa tehty työ on suurempi kuin paluuseen kuluva työ.": "Schematic (V, p) graph of a heat engine cycle: (1) the gas is heated and expands at the higher pressure, (2) the gas is cooled at the same volume to a lower pressure, (3) the gas is cooled and compressed back at the lower pressure and (4) the gas is heated at the same volume back to the higher pressure. The area of the rectangle enclosed by the cycle is the net work of the gas: the work done in expansion is larger than the work needed for the return.",
+ "1. laajeneminen": "1. expansion",
+ "lämmitys": "heating",
+ "3. puristus": "3. compression",
+ "jäähdytys": "cooling",
+ "nettotyö": "net work",
+ "ala = laajenemisen työ": "area = work of expansion",
+ "ala = laajenemisen työ ": "area = work of expansion ",
+ " paluun työ": " work of return",
+ "paluun työ": "work of return"
 }

@@ -1,4 +1,5 @@
 {
+ "v": "w",
  "Kuvitus: pöydällä on korkea lasi kylmää juomaa, jossa kelluu jääpaloja ja pilli. Lasin ulkopinnalle on tiivistynyt vesipisaroita, ja lasin vieressä on jääpalarasia.": "Illustration: a tall glass of a cold drink stands on a table, with ice cubes and a straw floating in it. Water droplets have condensed on the outside of the glass, and a box of ice cubes stands next to the glass.",
  "Pylväskuvaaja mittakaavassa: kolme lämpömäärää kilojouleina samasta seoksesta, jossa on vettä ja pakkasessa ollutta jäätä. Ruudukon väli on 5 kJ ja numerot joka 10 kJ:n kohdalla. Ylin pylväs, veden luovuttama lämpömäärä sen jäähtyessä 0 °C:seen, päättyy kohtaan 25 kJ. Keskimmäinen, jään lämmittämiseen 0 °C:seen tarvittava lämpömäärä, päättyy kohtaan 5 kJ. Alin, kaiken jään sulattamiseen tarvittava lämpömäärä, päättyy kohtaan 60 kJ.": "Bar chart drawn to scale: three quantities of heat in kilojoules for the same mixture of water and ice that has been in a freezer. The grid spacing is 5 kJ and the numbers are at every 10 kJ. The top bar, the quantity of heat given out by the water as it cools to 0 °C, ends at 25 kJ. The middle bar, the quantity of heat needed to warm the ice to 0 °C, ends at 5 kJ. The bottom bar, the quantity of heat needed to melt all the ice, ends at 60 kJ.",
  "vesi luovuttaa jäähtyessään ": "water gives out as it cools to ",
@@ -10,10 +11,22 @@
  "vesi ": "water ",
  "jää ": "ice ",
  "tasapainossa": "at equilibrium",
- "Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25.1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2.1 kJ ja sulamiseen 33.4 kJ eli yhteensä 35.5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa.": "Energy balance bars drawn to scale, in kilojoules: 0.30 kg of water at 20 °C gives out 25.1 kJ when it cools to 0 °C. 0.10 kg of ice at −10 °C needs 2.1 kJ to warm to 0 °C and 33.4 kJ to melt, 35.5 kJ in total. The heat from the water is not enough: the pale part of the bar shows the ice that does not have time to melt.",
+ "Energiataseen palkit mittakaavassa, kilojouleina: 0,30 kg vettä lämpötilassa 20 °C luovuttaa jäähtyessään 0 °C:seen 25,1 kJ. 0,10 kg jäätä lämpötilassa −10 °C tarvitsee lämpenemiseen 0 °C:seen 2,1 kJ ja sulamiseen 33,4 kJ eli yhteensä 35,5 kJ. Veden lämpö ei riitä: palkin vaalea osa kuvaa jäätä, joka ei ehdi sulaa.": "Energy balance bars drawn to scale, in kilojoules: 0.30 kg of water at 20 °C gives out 25.1 kJ when it cools to 0 °C. 0.10 kg of ice at −10 °C needs 2.1 kJ to warm to 0 °C and 33.4 kJ to melt, 35.5 kJ in total. The heat from the water is not enough: the pale part of the bar shows the ice that does not have time to melt.",
  "jäätä jää": "ice left over",
  "j": "i",
  "lämmitys": "warming",
  "vesi luovuttaa": "water gives out",
- "jää tarvitsee": "ice needs"
+ "jää tarvitsee": "ice needs",
+ "Kaavakuva, ei mittakaavassa: pystyakselilla lämpö Q_v, jonka vesi luovuttaa jäähtyessään 0 °C:seen ja joka kasvaa ylöspäin. Kolme rajaa jakaa akselin neljään lopputilaan. Rajan Q_j yläpuolella: kaikki jää sulaa ja astiassa on vettä yli 0 °C:ssa. Rajojen Q_j,läm ja Q_j välissä: 0 °C, jäätä ja vettä, jäätä vähemmän kuin alussa. Rajojen Q_j,läm − s·m_v ja Q_j,läm välissä: 0 °C, jäätä ja vettä, jäätä enemmän kuin alussa, koska osa vedestä jäätyy. Alimman rajan alapuolella: pelkkää jäätä alle 0 °C:ssa (mahdollista vain, kun kylmää jäätä on paljon veteen verrattuna). Jos jää on alussa 0 °C:ssa, kahta alinta aluetta ei ole.": "Schematic, not to scale: on the vertical axis the heat Q_w that the water gives off as it cools to 0 °C, increasing upwards. Three limits divide the axis into four end states. Above the limit Q_i: all the ice melts and the container holds water above 0 °C. Between the limits Q_i,warm and Q_i: 0 °C, ice and water, less ice than at the start. Between the limits Q_i,warm − s·m_w and Q_i,warm: 0 °C, ice and water, more ice than at the start because some of the water freezes. Below the lowest limit: only ice below 0 °C (possible only when there is a lot of cold ice compared with the water). If the ice is at 0 °C at the start, the two lowest regions do not exist.",
+ "vain vettä": "only water",
+ "kaikki jää sulaa": "all the ice melts",
+ "jäätä ja vettä": "ice and water",
+ "jäätä sulaa": "some ice melts",
+ "vettä jäätyy": "some water freezes",
+ "vain jäätä": "only ice",
+ "kaikki vesi jäätyy": "all the water freezes",
+ "alku: vesi ": "start: water ",
+ "alimmat alueet ovat mahdollisia vain,": "the lowest regions are possible only",
+ "kun jää on kylmää (alin: myös paljon)": "with cold ice (the lowest: a lot of it too)",
+ "j,läm": "i,warm"
 }

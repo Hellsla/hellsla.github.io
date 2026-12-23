@@ -1,20 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 764f55af5cabb8ef
+CONTENT-HASH: fd621d0ff8150f0b
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, floating cubes (t100-1280) — the cubes now sit almost fully submerged, only about 8 % above the surface, so they read as small blue ticks on the waterline. This is physically right for ice; optionally give the cubes a slightly lighter outline so they stay visible on the blue water.
-- [Minor] sim canvas at 1280 px — the legend still sits close to the vessel bottom and the chart box edge (carried from the previous report, optional spacing).
-- [Minor] sim canvas, cold-ice states — the readout "ice − 17,7 °C" still has a wide gap after the minus sign (carried from the previous report). Use `{-}` when the sim is next edited.
+- [Minor] lesson.md graph paragraph (theory-1280-3) — "0 °C" (ice) and "20 °C" are plain text in untouched prose — set as $0\,{}^\circ\text{C}$ and $20\,{}^\circ\text{C}$.
+- [Minor] states figure footnote (fig-4-390) — "(the lowest: a lot of it too)" reads awkwardly — "the lowest regions are possible only with cold ice (the lowest one only with plenty of it)".
+- [Minor] graph (fig-5-390, theory-1280-3) — the dashed limit line runs right up into the "26.6 °C" label — end the line a few units lower or raise the label.
 
 ## Checked
-- Delta: sim.js only (the FLOAT constant for the cubes' depth, the arrows' new start and end, and the extra colour stop in tempColor).
-- Opened sim-390 (start state: cubes on the rack above the vessel), sim-t50-390 (melting), sim-t25-1280 (melting), sim-t100-1280 (end state).
-- The cubes now float with a small part above the surface. The orange heat arrows end at the cubes' undersides and stay inside the water. Bars, legend and readout are unchanged, legible and not clipped.
-- The new pale-cream colour stop is not visible in these states, which hold water at 0–20 °C. The tint is a presentation detail, so I did not open a mid-temperature capture.
-- Page layout around the sim is intact at 390 and 1280 px (readouts, sliders, closed boxes).
-- Not opened: the figures, worked example and exercises, which the diff does not touch.
+- fig-4-390, fig-5-390, theory-1280-2 and -3 (plus an enlarged crop of the graph): Q_w, m_w and T_w are consistent, "initial glass" is unclipped; both previous blockers are fixed.
+- stage-exercises-390-1, open-tarkista-1280-1, stage-tutki-390-1, contact-3: changed inquiry text and surrounding layout hold. Collapsed calculation text was judged from the source diff only.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

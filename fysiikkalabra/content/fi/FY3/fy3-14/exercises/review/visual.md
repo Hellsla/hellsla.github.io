@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bdcb6b144c13c1bb
+CONTENT-HASH: 37b4ae15cd1920e4
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- [Minor] solutions.md, L3-05 (9-23) Kaava — the sentence after the equations, "Raja on $T_\text{v,min}$", has no final period — add one.
 
 ## Checked
-- Delta (every Kaava re-set as `X &= Y` rows; round 1 Major items 9-13, 9-21, 9-22 re-checked). Captures in content/fi/FY3/fy3-14/review/shots, 1280 px, solutions open.
-- L2-1280-4 (9-13): six aligned rows, new symbol K, final fraction c_v K / m_j whole, equals signs in one column, no clipping.
-- L3-1280-4/-5 (9-21 and 9-22): all Kaava rows aligned, N defined as its own row, fraction N/(c_j(m_j+m_v)) intact, no stacked array numerators.
-- L3-1280-9 (9-23, eight rows), L3-1280-1/-2 (9-19, 9-20), L2-1280-5/-7 and L3-1280-8 (neighbouring tasks and the energy-bars figure beside 9-18): layout intact.
-- Hash same at start and end.
+- open-exercises L3-1280-1..10 (from the lesson folder's shots): 9-23 Kaava re-split rows rejoin, $\cdot$ and brackets correct, aligned at the equals signs, nothing clipped.
+- No capture shows this solution at phone width; that rests on the diff, which only shortens rows.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4
