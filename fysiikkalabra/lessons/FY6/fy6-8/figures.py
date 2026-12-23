@@ -301,7 +301,7 @@ def ex_graph_car():
 OPT_I = [0.25 * k for k in range(1, 9)]
 OPT_SHAPES = {
     "flat": ("tasaisesti vaakasuoralla suoralla, napajännite ei muutu virran kasvaessa",
-             lambda i: 1.6),
+             lambda i: 1.5),
     "line-down": ("tasaisesti laskevalla suoralla, napajännite pienenee saman verran jokaista virran lisäampeeria kohti",
                   lambda i: 1.6 - 0.2 * i),
     "rise": ("nousevalla suoralla, napajännite kasvaa virran kasvaessa",

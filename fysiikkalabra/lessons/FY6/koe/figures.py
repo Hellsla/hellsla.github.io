@@ -170,7 +170,7 @@ IRONLIKE = "#9aa3ad"
 U2 = [0.0, 0.50, 1.0, 2.0, 3.0, 4.0, 5.0, 6.0]
 IR2 = [0, 28, 55, 112, 166, 223, 277, 334]
 IL2 = [0, 76, 112, 165, 204, 241, 270, 300]
-I2D = 190                                                 # mA, the series current (answers.py)
+I2D = 190                                                 # mA, the series current (answers.py: 188.6, rounded)
 
 
 def characteristics():
