@@ -237,3 +237,23 @@ def xt():
 
 FIGURES = {"jousi": jousi, "heiluri": heiluri, "xt": xt, "title": title, "opt-tri": opt_tri, "opt-cos": opt_cos, "opt-sin": opt_sin, "opt-abs": opt_abs, "spring-mk": spring_mk,
            "pend": pend_sit, "swings": swings, "ex-spring": ex_spring, "tall": tall}
+
+
+def _pad(draw, l=0, t=0, r=0, b=0):
+    """The same figure with a little more room round it, so that no label is cut at the edge on a slide."""
+    def wide():
+        def grow(m):
+            x, y, w, h = map(float, m[1].split())
+            return f'viewBox="{x - l:g} {y - t:g} {w + l + r:g} {h + t + b:g}"'
+        return re.sub(r'viewBox="([^"]+)"', grow, draw(), count=1)
+    return wide
+
+
+FIGURES["opt-tri"] = _pad(FIGURES["opt-tri"], l=22)
+FIGURES["opt-cos"] = _pad(FIGURES["opt-cos"], l=22)
+FIGURES["opt-sin"] = _pad(FIGURES["opt-sin"], l=22)
+FIGURES["opt-abs"] = _pad(FIGURES["opt-abs"], l=22)
+FIGURES["xt"] = _pad(FIGURES["xt"], l=6)
+_spec = importlib.util.spec_from_file_location("fy59_page_vaimeneva", pathlib.Path(__file__).with_name("figures.py"))
+_page_figures = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(_page_figures)
+FIGURES["vaimeneva"] = _pad(_page_figures.FIGURES["vaimeneva"], r=6)

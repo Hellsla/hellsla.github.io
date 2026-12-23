@@ -222,3 +222,16 @@ def graphs():
 
 FIGURES = {"birth": birth, "graphs": graphs, "title": title, "pulse": pulse, "lambda": lam, "opt-same": opt_same, "opt-long": opt_long, "opt-short": opt_short,
            "opt-amp": opt_amp, "media": media, "yard": yard, "yard-wave": yard_wave, "start": start, "front": front}
+
+
+def _pad(draw, l=0, t=0, r=0, b=0):
+    """The same figure with a little more room round it, so that no label is cut at the edge on a slide."""
+    def wide():
+        def grow(m):
+            x, y, w, h = map(float, m[1].split())
+            return f'viewBox="{x - l:g} {y - t:g} {w + l + r:g} {h + t + b:g}"'
+        return re.sub(r'viewBox="([^"]+)"', grow, draw(), count=1)
+    return wide
+
+
+FIGURES["graphs"] = _pad(FIGURES["graphs"], b=8)

@@ -194,3 +194,16 @@ def two_wrenches():
 
 FIGURES = {"title": title, "al0": _angle(0), "al30": _angle(30), "al90": _angle(90), "al150": _angle(150), "door": door, "door-arms": door_arms,
            "perp": perp, "nut": nut_situation, "seesaw": seesaw, "seesaw-forces": seesaw_forces, "two-wrenches": two_wrenches, "suunta": suunta}
+
+
+def _pad(draw, l=0, t=0, r=0, b=0):
+    """The same figure with a little more room round it, so that no label is cut at the edge on a slide."""
+    def wide():
+        def grow(m):
+            x, y, w, h = map(float, m[1].split())
+            return f'viewBox="{x - l:g} {y - t:g} {w + l + r:g} {h + t + b:g}"'
+        return re.sub(r'viewBox="([^"]+)"', grow, draw(), count=1)
+    return wide
+
+
+FIGURES["two-wrenches"] = _pad(FIGURES["two-wrenches"], b=8)
