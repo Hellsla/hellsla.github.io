@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 48cf9b68339bd012
+CONTENT-HASH: 0065bf6e94895144
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi/FY3/fy3-8/exercises/solutions.md:258 — the check still uses 10,4 m, shorter than the stated minimum length — use 10,42 m.
+- content/fi/FY3/fy3-8/exercises/solutions.md:312 — "yhden kelvinin väli on 3,8 mm/K": an interval is a length — "yhtä kelviniä vastaa asteikolla 3,8 mm".
+- content/fi/FY3/fy3-8/exercises/solutions.md:258 — the check uses 10,4 m, below the stated minimum — use 10,42 m.
 
 ## Checked
-- Delta: rail task L2-11 states the coefficient rule; 0.48 m gives 10^0 m in answer, feedback and solution.
-- The head estimate (4e1 K rounds to 1e2 K) now agrees with the exact result.
-- All four distractor powers and their feedback hold under the rule.
-- Judged from the diff and the exercise files; captures not opened.
+- Delta: L2-07 now states the rounding (tenth of a metre, upwards); answer 10,5 m and the Vastaus line agree.
+- L3-03 answer 457 with tolerance 0,02 still accepts the solution's 460 cm³.
+- L3-04 and the thermometer task: rewording followable; tolerance 0,02 accepts 76 mm.
+- NASA link spelling corrected.

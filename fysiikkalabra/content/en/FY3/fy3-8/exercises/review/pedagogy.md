@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 2bffcbd6d2379854
+CONTENT-HASH: cfc5dbbdbd9b15d7
 
 ## Blocking
 (none)
 
 ## Polish
-- content/en/FY3/fy3-8/exercises/solutions.md:258 — the check still uses 10.4 m, shorter than the stated minimum length — use 10.42 m.
+(none)
 
 ## Checked
-- Delta: rail task L2-11 states the coefficient rule; 0.48 m gives 10^0 m in answer, feedback and solution.
-- The head estimate (4e1 K rounds to 1e2 K) now agrees with the exact result.
-- All four distractor powers and their feedback hold under the rule.
-- Judged from the diff and the exercise files; captures not opened.
+- Delta: rounding instructions and answer lines of the lower-limit tasks are clearer and consistent.
+- Petrol answer 457 cm³ with tolerance 0.02 also accepts the stated 460 cm³.
+- Thermometer task: tighter tolerance and wording fixes; scale-spacing explanation correct.
+- Source link spelling fixed (sea-level). Judged from the diff and files; captures not opened.

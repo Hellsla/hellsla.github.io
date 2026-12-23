@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c25c95fcdd72dadb
+CONTENT-HASH: 3b24b269afacee34
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] content/fi-easy/FY3/fy3-8/inquiry.json:316 — "Oikein. … Oikein $$…$$": toinen "Oikein" toistaa eikä muodosta virkettä — "Oikein lasketaan näin: $$…$$".
+None.
 
 ## Checked
-- Delta: open-ennusta-1280-1 ja -2, stage-sovella-390-3.
-- Nimet Bea/Aino näkyvät oikein, 2x2-asettelu ehjä, muualla ei viittauksia vanhoihin nimiin (grep).
-- Etsi virhe -kortti ei näy avattuna; lyhennetty valinta arvioitu diffistä.
+- sim-390, sim-1280, sim-t100-390, sim-t50-1280: bond graph clear of the spacing text, no overlap.
+- example-390-1/2: 'yksikköineen'.
+- Delta review; hash run at start and end, unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b9f480672db9f251
+CONTENT-HASH: ee6eede508ba0b1f
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- content/fi/FY3/fy3-16/exercises/exercises.json:29 — (L1-04 ym.) vakiot tulevat kysymyksen jälkeen — siirrä ennen kysymystä.
+None.
 
 ## Checked
-- Delta: L3-05 toleranssi 0,02 (578–602 kW) hyväksyy pyöristämättömän 592 kW ja ilmoitetun 590 kW.
+- Delta: the losses sentence in the Järkevyys text is clear, and its direction is right (with losses the true c is smaller).
+- No task, answer or figure changed.

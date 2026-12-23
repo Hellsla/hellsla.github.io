@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5d41ca4c9c25e1cd
+CONTENT-HASH: b22bf5aa6a9fe392
 
 ## Blocking
 (none)
 
 ## Polish
-- content/en/FY3/fy3-16/exercises/exercises.json:29 — (L1-04 and others) data sentence follows the question — move it before the question.
+(none)
 
 ## Checked
-- Delta: L3-05 tolerance 0.02 (578 to 602 kW) accepts the unrounded 592 kW and the stated 590 kW.
+- Delta: the reasonableness sentence about neglected losses is clearer and keeps the direction of the error.

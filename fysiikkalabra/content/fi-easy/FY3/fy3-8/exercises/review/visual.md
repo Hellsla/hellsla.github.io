@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 0e984e19aec2170d
+CONTENT-HASH: cf5ab8b3b57d5de5
 
 ## Blocking
 None.
@@ -8,8 +8,8 @@ None.
 None.
 
 ## Checked
-- Delta: open-exercises 1280 L2 and L3 parts: steel-pipe rounding instruction, rail-gap sentence, gasoline and ethanol solutions with their answer chips.
-- Sentences read naturally; units and aligned equations intact.
+- open-exercises-L2-1280-13..15 (10-19, 10-20), L3-1280-9/10 (10-25 Järkevyys): render cleanly. The link URL fix is not visible in a capture.
+- Delta review; hash run at start and end, unchanged.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

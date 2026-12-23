@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2bffcbd6d2379854
+CONTENT-HASH: cfc5dbbdbd9b15d7
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: fy3-8-L2-11 task text and "Estimate in your head"; captures current for this hash.
-- Opened: open-exercises-L2-1280-15, -16, -17 (side by side).
-- The new sentences read naturally; the exponents (10^2, 10^(-5+3+2), 10^0) and units render legibly; the aligned calculation is intact, nothing clipped.
+- open-exercises-L2-1280-6..17 and L3-1280-3..10 (triaged at half size; L3-9/10 full): 10-16, 10-17, 10-19, 10-23, 10-24, 10-25 changes render cleanly.
+- Delta review; hash run at start and end, unchanged.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5
