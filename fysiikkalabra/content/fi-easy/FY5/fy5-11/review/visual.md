@@ -1,14 +1,15 @@
-VERDICT: FAIL
-CONTENT-HASH: 9a20bb6c44bd5a90
+VERDICT: PASS
+CONTENT-HASH: d7231ca5554df4ae
 
 ## Blocking
-- [Major] fy5-11 figure "koysi", free end, "after" panel (360, 390, 1280 px) — the arrowhead runs through the v-bar label — the velocity vector symbol is struck through. The arrows are in the picture file (tip at about x=443), not at the figures.py position (460); moving the label from x=407 to 419 pushed it onto the arrow (ink about 439–451) — set the right label at x="401" (ink ends about 433), the left one at 115–119; in figures.py set the label apart from xc.
 
 ## Polish
+- [Minor] figure "koysi" — the v-bar labels sit very close to the arrowheads (fixed end "ennen", free end "jälkeen"), without touching; uneven against the other two — next time the picture or label is redrawn, give all four the same gap.
+- [Minor] figure "koysi" — "ennen" and "jälkeen" start about 6–8 viewBox units from the left edge and the divider, under the 12-unit margin; nothing is clipped — widen the margin when the figure is redrawn.
 
 ## Checked
-- Delta (c8e480ef46), own captures of the current preview page: figure "koysi" at 360, 390, 1280 px (all 9 renders over fi/en/fi-easy viewed; 3x zoom of fi 360 and en 1280; label boxes measured).
-- Fixed-end "after" label and both "before" labels are clear; no page overflow or KaTeX errors.
+- Delta: own captures of figure "koysi" from the current preview page (fi-easy) at 360, 390 and 1280 px; 2x enlargement of fi 360.
+- All four v-bar labels clear of the arrowheads; "ennen"/"jälkeen" clear of arrows, divider and edge; no page overflow, KaTeX or script errors.
 
 ## Scores
-illustrations 3 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
