@@ -14,11 +14,51 @@ def probe(f, x, y, w=120, h=60):
     f.rect(x + 5, y + h - 14, w - 10, 11, METAL_EDGE)
 
 
-def taajuus():
-    """The page's figure with the two wavelength labels a little lower, clear of the dashed depth line."""
+def _page():
     spec = importlib.util.spec_from_file_location("fy517_page_figures", pathlib.Path(__file__).with_name("figures.py"))
     page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
-    svg = page.taajuus()
+    return page
+
+
+def maapallo():
+    """The page's figure with the S ray that meets the outer core ending (with its cross) where it first meets it."""
+    svg = _page().maapallo()
+    cx, cy, R = 214, 196, 166                       # as in figures.py
+    rc = R * 3480 / 6371
+    ex, ey = cx, cy - R
+    x2, y2 = cx - rc / 2, cy + rc * math.sqrt(3) / 2
+    dx, dy = x2 - ex, y2 - ey
+    a, b, c = dx * dx + dy * dy, 2 * ((ex - cx) * dx + (ey - cy) * dy), (ex - cx) ** 2 + (ey - cy) ** 2 - rc * rc
+    t = (-b - math.sqrt(b * b - 4 * a * c)) / (2 * a)
+    hx, hy = ex + t * dx, ey + t * dy
+
+    def move(svg, old, new):
+        tags = [m for m in re.finditer(r"<line [^>]*/>", svg)
+                if all(f'{k}="{n(v)}"' in m[0] for k, v in zip(("x1", "y1", "x2", "y2"), old))]
+        assert len(tags) == 1, (old, len(tags))
+        tag = tags[0][0]
+        for k, v in zip(("x1", "y1", "x2", "y2"), new):
+            tag = re.sub(rf' {k}="[^"]*"', f' {k}="{n(v)}"', tag)
+        return svg[:tags[0].start()] + tag + svg[tags[0].end():]
+
+    svg = move(svg, (ex, ey, x2, y2), (ex, ey, hx, hy))
+    svg = move(svg, (x2 - 8, y2 - 8, x2 + 8, y2 + 8), (hx - 8, hy - 8, hx + 8, hy + 8))
+    return move(svg, (x2 - 8, y2 + 8, x2 + 8, y2 - 8), (hx - 8, hy + 8, hx + 8, hy - 8))
+
+
+def kulkuaika():
+    """The page's figure with the Δt label higher, clear of the P line."""
+    page = _page()
+    svg = page.kulkuaika()
+    svg, k = re.subn(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\Delta)',
+                     lambda m: f'<foreignObject x="{m[1]}" y="{float(m[2]) - 10:g}"', svg, flags=re.S)
+    assert k == 1, k
+    return svg
+
+
+def taajuus():
+    """The page's figure with the two wavelength labels a little lower, clear of the dashed depth line."""
+    svg = _page().taajuus()
     svg, k = re.subn(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\lambda)',
                      lambda m: f'<foreignObject x="{m[1]}" y="{float(m[2]) + 24:g}"', svg, flags=re.S)
     assert k == 2, k
@@ -46,8 +86,8 @@ def _opt(fid, depth_label, depth, extra=None):
     f.line(70, 100, 430, 100, INK, 5)
     probe(f, 190, 40, 120, 60)
     if extra:
-        f.tex(250, 210, r"d = \,?", "middle", INK, 60, 300)
-        f.tex(250, 310, extra, "middle", INK, 56, 340)
+        for k, text in enumerate(extra):
+            f.tex(250, 200 + 70 * k, r"\text{" + text + "}", "middle", INK, 44, 356)
     else:
         y = 100 + depth
         f.line(70, y, 430, y, INK, 7)
@@ -70,7 +110,7 @@ def opt25():
 
 
 def optf():
-    return _opt("kal-of", "ei määräydy ilman taajuutta", 0, r"f = \,?")
+    return _opt("kal-of", "ei voi päätellä ilman taajuutta", 0, ("Ei voi", "päätellä ilman", "taajuutta"))
 
 
 def geeli():
@@ -169,5 +209,5 @@ def summary():
     return f.svg()
 
 
-FIGURES = {"taajuus": taajuus, "title": title, "opt-10": opt10, "opt-5": opt5, "opt-25": opt25, "opt-f": optf, "geeli": geeli, "luotain": luotain,
+FIGURES = {"maapallo": maapallo, "kulkuaika": kulkuaika, "taajuus": taajuus, "title": title, "opt-10": opt10, "opt-5": opt5, "opt-25": opt25, "opt-f": optf, "geeli": geeli, "luotain": luotain,
            "ascan": ascan, "ascan-2": ascan2, "quake": quake, "summary": summary}

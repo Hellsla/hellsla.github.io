@@ -27,7 +27,7 @@
 
     {"type": "muistiinpano", "pen": false, "box": "Teoria", "id": "kuva", "title": "Kaiuista kuvaksi", "cols": "c46",
      "left": [
-       {"p": "**A-kuvaus** (kaikukäyrä): vaaka-akselilla aika, pystyakselilla kaiun voimakkuus. Piikki on rajapinta.", "f": false},
+       {"p": "**A-kuvaus** (kaikukäyrä): vaaka-akselilla aika, pystyakselilla kaiun voimakkuus. Kaiun piikki on rajapinta (lähtöpulssi ei ole).", "f": false},
        {"p": "**B-kuva:** pulsseja lähetetään moneen suuntaan."},
        {"p": "Kaikujen **syvyyksistä** ja **voimakkuuksista** syntyy harmaasävykuva."}
      ],
@@ -66,15 +66,15 @@
 
     {"type": "esimerkki", "pen": false, "id": "esim1", "title": "Kaikukäyrä", "box": "Esimerkki 1", "cols": "c46",
      "left": [
-       {"p": "Anturi on iholla. Kaiku A näkyy kaikukäyrässä hetkellä $30\\,\\mu\\text{s}$, ja $v = 1540\\,\\text{m/s}$.", "f": false},
+       {"p": "Anturi on iholla. Kaiun piikki A näkyy kaikukäyrässä hetkellä $30\\,\\mu\\text{s}$, ja $v = 1540\\,\\text{m/s}$.", "f": false},
        {"p": "**a)** Kuinka syvällä rajapinta A on?", "f": false},
-       {"p": "**b)** Toinen rajapinta B on $4{,}0\\,\\text{cm}$:n syvyydellä. Millä hetkellä sen kaiku näkyy?", "f": false}
+       {"p": "**b)** Toinen rajapinta B on $4{,}0\\,\\text{cm}$:n syvyydellä. Millä hetkellä sen kaiun piikki näkyy?", "f": false}
      ],
      "right": [{"fig": "kalvo/ascan", "crop": "0 20 660 390", "f": false}]},
 
     {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: kaikukäyrä", "box": "Ratkaisu 1", "cols": "c64",
      "left": [
-       {"h": "a) Kaiku kulkee edestakaisin"},
+       {"h": "a) Kaiun piikki: pulssi kulki edestakaisin"},
        {"math": "d_\\text{A} = \\frac{vt}{2} = \\frac{1540\\,\\text{m/s} \\cdot 30 \\cdot 10^{-6}\\,\\text{s}}{2}"},
        {"math": "d_\\text{A} \\approx 0{,}023\\,\\text{m} = {n:ex1-d:2}\\,\\text{cm}"},
        {"h": "b) Ratkaistaan aika"},
@@ -92,23 +92,23 @@
        {"p": "S-aalto ei etene nesteessä. P-aalto etenee."},
        {"p": "**Pinta-aallot** ovat hitaimpia, mutta niiden amplitudi on suurin."}
      ],
-     "right": [{"fig": "fy5-17/maapallo", "crop": "30 10 560 368", "f": false}],
+     "right": [{"fig": "kalvo/maapallo", "crop": "30 10 560 368", "f": false}],
      "notes": "Kerrosten säteet ovat mittakaavassa, säteiden kaarevuus suuntaa antava."},
 
     {"type": "muistiinpano", "id": "etaisyys", "title": "Järistyksen etäisyys", "cols": "c46",
      "left": [
-       {"p": "Asema mittaa saapumisaikojen eron $\\Delta t$.", "f": false},
+       {"p": "Asema mittaa saapumisaikojen eron $\\Delta t$. Sama suora reitti, tasaiset nopeudet.", "f": false},
        {"math": "\\Delta t = \\frac{d}{v_\\text{S}} - \\frac{d}{v_\\text{P}}"},
        {"math": "d = \\frac{v_\\text{P} v_\\text{S}}{v_\\text{P} - v_\\text{S}}\\,\\Delta t", "main": true},
        {"p": "**Mitä pidempi matka, sitä suurempi aikaero.**"}
      ],
-     "right": [{"fig": "fy5-17/kulkuaika", "crop": "20 30 650 320", "f": false}],
+     "right": [{"fig": "kalvo/kulkuaika", "crop": "20 30 650 320", "f": false}],
      "notes": "Oletus: aallot kulkevat samaa suoraa reittiä tasaisilla nopeuksilla."},
 
     {"type": "esimerkki", "pen": false, "id": "esim2", "title": "Kuinka kaukana järisi?", "box": "Esimerkki 2", "cols": "c46",
      "left": [
        {"p": "P-aalto saapuu asemalle klo $08\\,\\text{h}\\ 15\\,\\text{min}\\ 24\\,\\text{s}$ ja S-aalto $08\\,\\text{h}\\ 15\\,\\text{min}\\ 56\\,\\text{s}$.", "f": false},
-       {"p": "Ylimmässä maankuoressa $v_\\text{P} = 5{,}8\\,\\text{km/s}$ ja $v_\\text{S} = 3{,}36\\,\\text{km/s}$.", "f": false},
+       {"p": "Sama suora reitti, tasaiset nopeudet. Ylimmässä maankuoressa $v_\\text{P} = 5{,}8\\,\\text{km/s}$ ja $v_\\text{S} = 3{,}36\\,\\text{km/s}$.", "f": false},
        {"p": "**a)** Kuinka kaukana asemasta järisi?", "f": false},
        {"p": "**b)** Kauanko P-aalto oli matkalla?", "f": false}
      ],
