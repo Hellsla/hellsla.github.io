@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b2662c2dc2d80dc7
+CONTENT-HASH: a2ddcd6343e1a5b8
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] fy4-5 L3-04 (task 6-24) Kaava — the inline $a_y = \dfrac{T - mg}{m}$ sits on tight lines; the denominator m touches the next line (h_1, h_2, h_3). Legible; a display line would be cleaner. Same pattern in a few other long Kaava paragraphs.
-- [Minor] fy4-5 L2 (task 6-13 and similar) Sijoitus — the new symbolic form is simplified to one display, good; no issue, noted only that the Kaava step of 6-24 is now a long paragraph (still under 120 words).
+- [Minor] solutions 6-2x figures (6-14, 6-16) — component labels carry vector bars and, in 6-14, an italic B ($\overline{F}_{By}$) beside the upright $F_\text{B}$ of the text and force label — use $\text{B}$ in the component subscripts.
+- [Minor] solutions 6-14, 6-16, 6-21 — degrees written with a gap ("60 °", source `60\,{}^\circ`) while 6-5, 6-10, 6-12 set "30°" — use `^\circ` throughout.
+- [Minor] 6-9 (L1-09) options — shown in the order C, D, A, B, so lettered diagrams read out of sequence — keep lettered options in A–D order.
+- [Minor] Kaava of 6-4 (also 6-1, 6-3, 6-20) — "joten … joten" twice in one sentence — "Ihmisen nopeus on vakio, joten $a_y = 0$ ja $N - mg = 0$. Siis $N = mg$".
 
 ## Checked
-- Delta: solutions.md Kaava and two Sijoitus changes; hash same at start and end.
-- Opened fy4-5-open-exercises-1280-2.png (6-2: Kaava now opens with the vector sum ΣF = F_1 + F_2 + F_3 + F_4 as a display with overlines; the figure above is unchanged), fy4-5-open-exercises-L2-1280-6.png (a = sqrt(F_1^2 + F_2^2)/m: Sijoitus starts with a, one aligned chain, Vastaus and Järkevyys intact; start of 6-14), fy4-5-open-exercises-L3-1280-9.png (6-24 Kaava with Newton's law, h_1..h_3 and h = h_1 + h_2 + h_3, then Muunnokset and Sijoitus).
-- Section order kept, spacing even, nothing clipped; overlines on vectors and magnitudes plain as in the house rule; units and decimal commas unchanged. 1280 px captures; packet layout checks passed at all widths.
+- Full mode; 6-4 solution (Periaate, Voimakuvio, figure, Kaava, Sijoitus, Vastaus, Järkevyys) read in captures open-exercises-1280-3/-4: clear.
+- open-exercises-1280-1…8; L2-1280-1, -2, -3, -5, -8, -9; L3-1280-1, -4, -6, -9; contact-7, -8 for the remaining L2/L3 pages.
+- Phone: stage-exercises-390-1, -2 (tasks closed). Opened solutions were inspected at 1280 px; 390 px layout rests on the packet's passing layout check.
+- Task and solution figures: nothing clipped or misleading seen.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 5
