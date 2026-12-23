@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 824db2506382584f
+CONTENT-HASH: 34ef10f8280bc5cf
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] sim canvas (390 px, small z) — the "puhelin" and "vastaanotinkäämi" labels sit over field lines and the glow makes them slightly busier; this was already so before the change — optional label backing.
+- [Minor] inquiry.json, tarkistus-2, feedback for 94 (older text, shown beside the new feedback for 40) — writes $6\,\text{dB}$ and $10^{-0{,}6}$, while the hints, the solution and the new feedback write $6{,}0\,\text{dB}$ and $10^{-0{,}60}$ — use the latter forms.
 
 ## Checked
-- Opened fi sim-390, sim-1280 and extras (jalkeen z3/z8/z40, ennen z3/z8); delta covers only drawing code in sim.js (gradients, glow, shadow, copper wires): geometry, positions, labels and colours unchanged; labels, readout and sliders intact; field lines, wires and graph point stay distinct and legible at 390 and 1280 px.
+- Delta: the added wrong-answer feedback (value 40) of the numeric check "Laske: talon kuitu" and the neighbouring one (94).
+- Stored captures show no wrong-answer state, so I typed 40 and 94 into the built preview/fy7-16.html at 390 px in CI's browser image and opened both card captures: KaTeX renders, decimal commas, no clipping or overflow, Finnish natural.
+- Opened review/shots/contact-4.png, stage-tarkista-390-1.png, open-tarkista-1280-2.png: card and surrounding layout intact.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

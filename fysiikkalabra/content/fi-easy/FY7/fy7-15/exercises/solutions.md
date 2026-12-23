@@ -5,7 +5,7 @@
 **Kaava:** $I_1 = \tfrac{1}{2} I_0$
 **Muunnokset:** Niitä ei tarvita: intensiteetti pysyy yksikössä $\text{W/m}^2$.
 **Sijoitus:** $I_1 = \tfrac{1}{2} \cdot 640\,\text{W/m}^2 = 320\,\text{W/m}^2$
-**Vastaus:** $320\,\text{W/m}^2$. Vastauksessa on kaksi tai kolme merkitsevää numeroa, kuten intensiteetissä $640\,\text{W/m}^2$.
+**Vastaus:** $320\,\text{W/m}^2$. Vastauksessa on kolme merkitsevää numeroa, kuten intensiteetissä $640\,\text{W/m}^2$.
 **Järkevyys:** Läpi tullut valo on polarisoitunutta, ja sen intensiteetti on pienempi kuin tulevan valon. Todellinen kalvo päästäisi läpi hieman vähemmän, koska se absorboi eli imee itseensä vähän myös läpäisysuuntaista valoa.
 
 ## fy7-15-L1-02
@@ -237,7 +237,7 @@ Brewsterin kulmassa heijastunut valo on täysin polarisoitunutta pinnan suuntaan
 **Kaava:** $$\begin{aligned} \frac{I}{I_0} &= \cos^2\theta \\ I &= I_0 \cdot \frac{I}{I_0} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita: intensiteetti pysyy yksikössä $\text{W/m}^2$, ja osuudella ei ole yksikköä.
 **Sijoitus:** $I = 400\,\text{W/m}^2 \cdot 0{,}67 = 268\,\text{W/m}^2$
-**Vastaus:** $270\,\text{W/m}^2$ (kuvaajalta luettuna $268\,\text{W/m}^2$). Hyvä vastaus on $260\text{–}280\,\text{W/m}^2$.
+**Vastaus:** $270\,\text{W/m}^2$ (kuvaajalta luettuna $268\,\text{W/m}^2$). Vastauksessa on kaksi tai kolme merkitsevää numeroa lukematarkkuuden mukaan. Hyvä vastaus on $260\text{–}280\,\text{W/m}^2$.
 **Järkevyys:** Kulmalla $30^\circ$ osuus on $0{,}75$ ja kulmalla $45^\circ$ se on $0{,}50$. Tulos $268\,\text{W/m}^2$ on siis välillä $300\,\text{W/m}^2$ ja $200\,\text{W/m}^2$. Tarkistus laskemalla: $$\begin{aligned} &400\,\text{W/m}^2 \cdot \cos^2 35^\circ \\ &= 268{,}4\,\text{W/m}^2 \end{aligned}$$.
 
 ## fy7-15-L1-11
@@ -258,7 +258,7 @@ Brewsterin kulmassa heijastunut valo on täysin polarisoitunutta pinnan suuntaan
 **Kaava:** $$\begin{aligned} E &= E_0 \cos^2\theta + E_\text{t} \\ \cos^2\theta &= \frac{E - E_\text{t}}{E_0} \\ \theta &= \cos^{-1}\sqrt{\frac{E - E_\text{t}}{E_0}} \end{aligned}$$
 **Muunnokset:** Niitä ei tarvita: kaikki lukemat ovat luksiyksikössä, ja $\cos^2\theta$:lla ei ole yksikköä.
 **Sijoitus:** $\cos^2\theta = \dfrac{200\,\text{lx} - 15\,\text{lx}}{360\,\text{lx}} = 0{,}514$ ja $\theta = \cos^{-1}\sqrt{0{,}514} = \cos^{-1} 0{,}717 = 44{,}2^\circ$
-**Vastaus:** $44^\circ$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajan lukutarkkuus on rajallinen. Hyvä vastaus on $43\text{–}46^\circ$.
+**Vastaus:** $44^\circ$. Vastauksessa on kaksi merkitsevää numeroa, koska kuvaajan lukutarkkuus on rajallinen. Hyvä vastaus on $43\text{–}45^\circ$.
 **Järkevyys:** Lukema $195\,\text{lx}$ vastaa kulmaa $45^\circ$ ($\cos^2 45^\circ = 0{,}50$). Lukema $200\,\text{lx}$ on vähän suurempi, joten kulman pitää olla vähän alle $45^\circ$. Tarkistus: $360\,\text{lx} \cdot \cos^2 44{,}2^\circ + 15\,\text{lx} = 360\,\text{lx} \cdot 0{,}514 + 15\,\text{lx} = 200\,\text{lx}$.
 
 ## fy7-15-L2-09

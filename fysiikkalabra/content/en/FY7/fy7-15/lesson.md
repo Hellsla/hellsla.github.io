@@ -26,27 +26,27 @@ A **polariser** is a film or filter that has a **transmission axis**. An ordinar
   <line x1="118" y1="168" x2="118" y2="112" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
   <path d="M118,106 L121.5,113 L114.5,113 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <path d="M118,174 L121.5,167 L114.5,167 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <line x1="104.5" y1="164.5" x2="131.5" y2="115.5" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M134,110 L134,118 L128,114.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <path d="M102,170 L108,165.5 L102,162 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <line x1="90" y1="140" x2="146" y2="140" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M152,140 L145,143.5 L145,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <path d="M84,140 L91,143.5 L91,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <line x1="104.5" y1="115.5" x2="131.5" y2="164.5" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M134,170 L128,165.5 L134,162 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <path d="M102,110 L102,118 L108,114.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="108.5" y1="157" x2="127.5" y2="123" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M130,117.5 L130,125.5 L123.5,122 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M106,162.5 L112.5,158 L106,154.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="112.5" y1="140" x2="123.5" y2="140" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M129.5,140 L122.5,143.5 L122.5,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M106.5,140 L113.5,143.5 L113.5,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="108.5" y1="123" x2="127.5" y2="157" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M130,162.5 L123.5,158 L130,154.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M106,117.5 L106,125.5 L112.5,122 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <line x1="178" y1="168" x2="178" y2="112" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
   <path d="M178,106 L181.5,113 L174.5,113 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <path d="M178,174 L181.5,167 L174.5,167 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <line x1="164.5" y1="164.5" x2="191.5" y2="115.5" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M194,110 L194,118 L188,114.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <path d="M162,170 L168,165.5 L162,162 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <line x1="150" y1="140" x2="206" y2="140" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M212,140 L205,143.5 L205,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <path d="M144,140 L151,143.5 L151,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <line x1="164.5" y1="115.5" x2="191.5" y2="164.5" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
-  <path d="M194,170 L188,165.5 L194,162 Z" fill="#8a5f22" stroke-linejoin="round"/>
-  <path d="M162,110 L162,118 L168,114.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="168.5" y1="157" x2="187.5" y2="123" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M190,117.5 L190,125.5 L183.5,122 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M166,162.5 L172.5,158 L166,154.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="172.5" y1="140" x2="183.5" y2="140" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M189.5,140 L182.5,143.5 L182.5,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M166.5,140 L173.5,143.5 L173.5,136.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <line x1="168.5" y1="123" x2="187.5" y2="157" stroke="#8a5f22" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M190,162.5 L183.5,158 L190,154.5 Z" fill="#8a5f22" stroke-linejoin="round"/>
+  <path d="M166,117.5 L166,125.5 L172.5,122 Z" fill="#8a5f22" stroke-linejoin="round"/>
   <ellipse cx="262" cy="140" rx="26.5" ry="78" fill="#9aa0a6" fill-opacity="0.45"/>
   <g clip-path="url(#fy715p-clip)">
   <line x1="239.5" y1="218" x2="239.5" y2="62" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
@@ -255,7 +255,7 @@ By Malus's law $I = I_0 \cos^2\theta = 200\,\text{W/m}^2 \cdot \cos^2 60^\circ =
 ```
 
 ### Investigating Malus's law by measuring
-Malus's law can be investigated, for example, with a phone display, whose light is polarised. A polarising film is placed in front of the display and a light sensor behind the film. The film is turned in steps of, for example, $15^\circ$, and the angle and the reading of the sensor are recorded. When the readings are plotted as a function of $\cos^2\theta$, the points should lie on a straight line. The sensor measures illuminance $E$ in lux ($\text{lx}$), which is proportional to the intensity of the light. The background light of the room raises all readings by the same amount, so the line does not pass through the origin. The constant term of the line is the share of the background light, and the gradient is the reading that the polarised light of the display alone gives when the film is aligned with the polarisation of the display. The uncertainty of the angle $\Delta\theta$ is of the order of a few degrees, because the transmission axis of the film is not known accurately. In real sets of measurements the data points do not usually lie exactly on one line because of measurement uncertainty.
+Malus's law can be investigated, for example, with a phone display, whose light is polarised. A polarising film is placed in front of the display and a light sensor behind the film. The film is turned in steps of, for example, $15^\circ$, and the angle and the reading of the sensor are recorded. When the readings are plotted as a function of $\cos^2\theta$, the points should lie on a straight line. The sensor measures illuminance $E$ in lux ($\text{lx}$), which is proportional to the intensity of the light. The background light of the room raises all readings by the same amount, so the line does not pass through the origin. The constant term of the line is the contribution of the background light, and the gradient is the reading that the polarised light of the display alone gives when the film is aligned with the polarisation of the display. The uncertainty of the angle $\Delta\theta$ is of the order of a few degrees, because the transmission axis of the film is not known accurately. In real sets of measurements the data points do not usually lie exactly on one line because of measurement uncertainty.
 
 ### Brewster's law
 When light goes from a substance with refractive index $n_1$ into a substance with refractive index $n_2$, the reflected light is completely polarised at one angle of incidence, **Brewster's angle** $\alpha_\text{B}$. The reflected and the refracted ray are then perpendicular to each other, so the angle of refraction is $\alpha_2 = 90^\circ - \alpha_\text{B}$ and $\sin\alpha_2 = \cos\alpha_\text{B}$. Substituting this into the law of refraction (chapter *Reflection and refraction of light*) gives

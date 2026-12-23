@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 758c489bb579f75b
+CONTENT-HASH: 8eaaa08ff412a728
 
 ## Blocking
 
 ## Polish
-- [Minor] pick-figures — the current arrow I is violet, close to the momentum colour (project colour convention, for the teacher).
+- [Minor] exercises.json L2-06 — "How long a part of the wire is inside the magnetic field?" is awkward — "What length of the wire is inside the magnetic field?"
 
 ## Checked
-- Own 390 px renders from preview/: all four L2-08 (4-16) option figures: same base drawing, only the force mark differs; B, I, F labels legible; arrow, dot, cross and F = 0 distinct without colour; no clipping.
-- Own 390 px render of the 4-20 solution with the changed Periaate: wraps cleanly, maths intact.
+- Delta: the new common-mistake feedback on the numeric exercises.
+- The standard captures do not show it, so I submitted all 19 wrong values in the built preview page at 360 px (own Playwright script): each showed its feedback, no horizontal overflow, no raw LaTeX.
+- Own screenshots opened of feedback with π and the longest sign feedback: wraps cleanly, KaTeX renders.
+- Captures opened: contact-5 (exercise solutions), stage-exercises-390-1. No figures changed.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

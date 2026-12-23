@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 4b637af1a0d56663
+CONTENT-HASH: afc0bd8c8cd27f98
 
 ## Blocking
 
 ## Polish
-- [Minor] solution, closer calculation — "The factor 5.8" and similar plain-font factors are not set as maths; wrap in $…$ for consistency.
+- [Minor] solutions.md, closer calculation of the order-of-magnitude task — "The factor 5.8" is plain text — set it as $5.8$.
 
 ## Checked
-- Delta: added exercise fy7-2-L2-11 (order of magnitude), solution and feedback. Opened at full size: fy7-2-open-exercises-L2-1280-16 and -17 (task, choices, reasons, feedback, solution). The four teacher-approved pick-* pictures in the diff were not opened; they carry as teacher-figure. KaTeX renders, display fractions and the aligned estimate/closer-calculation rows are readable, equals signs aligned, units upright with thin spaces, answer boxed, no clipping or overflow; the set still reads as one with the other estimation tasks. Other tasks untouched.
+- Round 2: corrected mistake feedback (2π twice, 1/2) typeset with KaTeX at 390 px in my own capture; no errors.
+- Other visible content unchanged: round-1 captures open-exercises-L2-1280-5 and -6 (taken before the wrap, which changed only hidden feedback).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · language 4 · accessibility 4

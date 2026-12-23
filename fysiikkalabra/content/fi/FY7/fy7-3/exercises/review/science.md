@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 5e14cfdc65bf0e28
+CONTENT-HASH: b817bba88266b735
 
 ## Blocking
 
 ## Polish
-- solutions.md:205 (L3-04 Vastaus) — the table's angles have three significant figures (17,5°), so "kuten … kulmat" is not the reason for two — name the height 4,0 cm and the currents (1,0 A) instead.
-- solutions.md:255 (L2-09) — the drawn fit has the intercept 0,035 mT, so the line passes the origin only approximately — write "likimain origosta".
-- solutions.md:70 (L1-08 Kaava) — the last row is a tautology (carried) — simplify it to $\dfrac{2\pi r N}{l}$.
-- solutions.md:85 (L1-09 Arvio päässä) — "noin $10^{-3}\ldots10^{-2}$" is vaguer than needed (carried) — use $\mu_0 \approx 1{,}3\cdot10^{-6}$, which gives $5\cdot10^{-3}\,\text{T}$.
+- solutions.md:205 (L3-04 Vastaus) — the angles have three significant figures, so "ja kulmat" is not a reason for two — name the height 4,0 cm and the currents (unchanged text).
+- solutions.md:255 (L2-09) — the drawn fit has the intercept 0,035 mT — write "kulkee likimain origosta" (unchanged text).
+- figures.py `wire_graph_task` (L2-10) — the description gives the distances but no value of B, so a reader who cannot see the graph cannot solve the task — give B at 1,0, 2,0 and 4,0 cm (unchanged text).
 
 ## Checked
-- L2-05: the slope is $k$ in the task (parts a and b) and in the solution's Periaate, Kuvaajan lukeminen, Kaava and Muunnokset; no slope symbol $A$ is left. The $A$ that remains in the set is the wire's cross-section in L3-05, or the ampere.
-- $k = \mu_0 N/l$ and $\mu_0 = kl:N$ are the brief's own symbols and relation; L2-09 uses $k$ the same way. The rename also removes the clash with the unit A.
-- Recomputed L2-05 by least squares: $k = 2{,}512\,\text{mT/A}$, intercept 0,059 mT, $\mu_0 = 1{,}256\,\mu\text{Vs/(Am)}$; the solution's 2,51 and 1,26 and the ±4 % range agree.
-- Data, answer, unit and tolerance of L2-05 are unchanged by the diff; in answers.py only a comment changed, and the file runs with its asserts passing.
+- Delta review: the four feedback lines, the new figure and the tasks they touch; the rest stands as approved earlier.
+- L1-01, L1-03, L1-04: 80 µT, 10 µT and 0,10 mT recomputed; without the π of the denominator 251,3, 31,42 and 0,3142, so "puuttuu tekijä π" is right. Only the notation changed.
+- L3-01: 2,02 A; mistakes 6,06 (inverted ratio), 3,5 (wire's field = Earth's) and 1,75 (sine) agree with their feedback; 30° is unchanged.
+- task-two-wires in L3-03: parallel wires 10 cm apart, 4,0 A left, 6,0 A right, both arrows up; same as the task text and the solution.
+- L3-03 recomputed: x = 4,0 · 10 : (4,0 + 6,0) = 4,0 cm; between the wires same-direction currents give opposite fields, so the zero point exists there.
+- The figure and its description give every value and do not mark or name the zero point; seen in the rendered capture, the current arrows stand beside the wires and cannot be read as forces.
+- coil-fit: least squares from the drawn points gives 2,465 mT/A and 0,035 mT, as FIT; L2-09's reading 2,5 mT/A gives 497 turns, and the exact slope 490 is inside the tolerance.
+- wire-graph-task: B · r = 120 µT cm gives 6,0 A, the answer of L2-10.
 - Hash identical at the start and the end.

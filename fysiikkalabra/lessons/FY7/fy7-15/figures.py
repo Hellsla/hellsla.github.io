@@ -91,7 +91,8 @@ def star(f, x, y, L):
     """Unpolarised light in oblique view: oscillations in many directions across the beam."""
     for a in (0, 45, 90, 135):
         dx, dy = math.sin(math.radians(a)) * SQ * 1.6, -math.cos(math.radians(a))
-        dbl(f, x, y, dx, dy, L, w=2, head=7)
+        # dbl() normalises the direction, so the arrow is foreshortened here, as much as the polariser's ellipse is
+        dbl(f, x, y, dx, dy, L * math.hypot(math.sin(math.radians(a)) * SQ, math.cos(math.radians(a))), w=2, head=7)
 
 
 def lamp(f, x, y):

@@ -105,7 +105,7 @@ Magneettikenttä $\overline{B}$ (luku *Magneetit, magneettinen dipoli ja magneet
   <foreignObject x="16" y="9.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}\ \text{paperiin}$</div></foreignObject>
 </svg>
 
-<figure class="unit-photo"><img src="pics/fy7/aurora-levi.webp" alt="Leveä vihreä revontulivyö tähtitaivaalla Levitunturin yllä. Alhaalla on kivikkoinen tunturinrinne ja muutamia mäntyjä."><figcaption>Revontulet Levin yllä Kittilässä. Auringosta tulevat varatut hiukkaset kiertävät Maan magneettikentän kenttäviivojen ympäri ja kulkevat niitä pitkin napa-alueille. Yläilmakehässä ne törmäävät happi- ja typpiatomeihin, jotka lähettävät valoa.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy7/aurora-levi.webp" alt="Leveä vihreä revontulivyö tähtitaivaalla Levitunturin yllä. Alhaalla on kivikkoinen tunturinrinne ja muutamia mäntyjä."><figcaption>Revontulet Levin yllä Kittilässä. Auringosta tulevat varatut hiukkaset kiertävät Maan magneettikentän kenttäviivojen ympäri ja kulkevat niitä pitkin napa-alueille. Yläilmakehässä ne törmäävät happiatomeihin ja typpimolekyyleihin, jotka lähettävät valoa.</figcaption></figure>
 
 ### Voima ei muuta vauhtia: rata on ympyrä
 Koska magneettinen voima on joka hetki kohtisuorassa nopeutta vastaan, se ei tee työtä. Hiukkasen liike-energia ja vauhti pysyvät samoina; vain liikkeen suunta muuttuu. Kun hiukkanen liikkuu kohtisuorassa homogeenista kenttää vastaan, voima on koko ajan yhtä suuri ja osoittaa kohti samaa pistettä. Hiukkanen on silloin tasaisessa ympyräliikkeessä, ja magneettinen voima toimii sen keskeisvoimana (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*).
@@ -143,7 +143,7 @@ Kun hiukkanen liikkuu kohtisuorassa homogeenista magneettikenttää vastaan, mag
 r &= \frac{m v}{|q| B}
 \end{aligned}
 ```
-missä $r$ on ympyräradan säde (m) ja $m$ hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin ja kääntäen verrannollinen varauksen suuruuteen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti, voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna. Alla oleva kuvaaja näyttää säteen $r$; simulaation ilmaisimella osumakohdan etäisyys raosta on halkaisija $d = 2r$.
+missä $r$ on ympyräradan säde (m) ja $m$ hiukkasen massa (kg). Säde on suoraan verrannollinen hiukkasen massaan ja vauhtiin ja kääntäen verrannollinen varauksen suuruuteen ja kenttään. Raskas tai nopea hiukkanen kaartuu loivasti, voimakas kenttä taivuttaa radan tiukalle. Kaava pätee, kun vauhti on pieni valon nopeuteen verrattuna. Alla oleva kuvaaja näyttää säteen $r$; simulaation ilmaisimella osumakohdan etäisyys raosta on halkaisija $d = 2r$. Kierrosaika on radan pituus jaettuna vauhdilla.
 
 <svg data-fig="r-graph" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: ympyräradan säde r senttimetreinä hiukkasen vauhdin v funktiona, kun magneettikenttä on 0,20 teslaa. Protonin suora nousee origosta arvoon 10,4 cm vauhdilla 2,0 miljoonaa metriä sekunnissa, deuteronin suora kaksi kertaa jyrkemmin arvoon 20,9 cm. Säde on suoraan verrannollinen vauhtiin ja massaan. Kuvaaja näyttää säteen r, ei halkaisijaa 2r." style="max-width:100%;font-size:24px">
   <line x1="178" y1="286" x2="178" y2="52" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

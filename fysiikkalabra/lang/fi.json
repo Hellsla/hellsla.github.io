@@ -2520,6 +2520,14 @@
       "lukemat": "<strong>Huippujännite $e_0 = {{e0}}\\,\\text{V}$</strong>, tehollinen arvo $U = {{U}}\\,\\text{V}$, jaksonaika $T = {{T}}\\,\\text{s}$<br>Nyt: $\\theta = {{th}}^\\circ$, $\\Phi = {{phi}}\\,\\text{mWb}$, $e = {{e}}\\,\\text{V}$"
     },
     "fy7-8": {
+      "values": {"linja": "siirtolinja"},
+      "nakyma": "Näkymä",
+      "muuntaja": "muuntaja",
+      "linja": "siirtolinja",
+      "n1": "Ensiökäämin kierroksia $N_1 = {{n}}$",
+      "n2": "Toisiokäämin kierroksia $N_2 = {{n}}$",
+      "r": "Kuorman resistanssi $R = {{R}}\\,\\Omega$",
+      "lukemat_muuntaja": "$U_1 = {{u1}}\\,\\text{V}$ (vaihtojännite), $U_2 = {{u2}}\\,\\text{V}$<br>$I_1 = {{i1}}\\,\\text{A}$, $I_2 = {{i2}}\\,\\text{A}$, $P = {{p}}\\,\\text{W}$",
       "jannite": "Siirtojännite $U = {{U}}\\,\\text{kV}$",
       "teho": "Teho $P = {{P}}\\,\\text{MW}$",
       "pituus": "Johdon pituus $l = {{l}}\\,\\text{km}$",
@@ -2546,7 +2554,11 @@
       "selite": "Vihreät ristit: kenttä paperiin päin. Sininen nuoli: käämin nopeus. Tummempi vihreä: vuon alue.",
       "lukemat": "<strong>Induktiojännite $e = {{e}}\\,\\text{mV}$</strong><br>Magneettivuo $\\Phi = {{Phi}}\\,\\text{mWb}$, aika $t = {{t}}\\,\\text{s}$",
       "tulos": "<br>Läpikulku: sisääntulossa $e = {{e1}}\\,\\text{mV}$ ajan $\\Delta t = {{dt}}\\,\\text{s}$, kentän sisällä $e = {{e2}}\\,\\text{mV}$",
-      "odottaa": "<br>Aja käämi kentän läpi, niin läpikulun lukemat näkyvät tässä."
+      "odottaa": "<br>Aja käämi kentän läpi, niin läpikulun lukemat näkyvät tässä.",
+      "kaami_nimi": "käämi",
+      "liike": "Liike",
+      "vakio": "vakiovauhdilla",
+      "itse": "liikuta itse"
     },
     "fy7-9": {
       "lampotila": "Pintalämpötila $T = {{T}}\\,\\text{K}$",
@@ -2643,6 +2655,13 @@
       "lahetin": "lähetinkäämi"
     },
     "fy7-13": {
+      "values": {"hila": "hila"},
+      "raot": "Raot",
+      "kaksi": "kaksi rakoa",
+      "yksi": "yksi rako",
+      "d": "Rakojen väli $d = {{d}}\\,\\mu\\text{m}$",
+      "b": "Raon leveys $b = {{b}}\\,\\mu\\text{m}$",
+      "intensiteetti": "intensiteetti",
       "N": "Viivatiheys $N = {{n}}$ viivaa millimetrillä",
       "lambda": "Aallonpituus $\\lambda = {{l}}\\,\\text{nm}$",
       "L": "Varjostimen etäisyys $L = {{L}}\\,\\text{m}$",

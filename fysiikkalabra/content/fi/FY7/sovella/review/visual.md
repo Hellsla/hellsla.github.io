@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: f74428be12fa4613
+CONTENT-HASH: 3562ab9b5c60bf66
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] solutions.md, "Alumiinin määrä" (v-1280-0, v-390-0, v-360-0) — the second formula now begins with `\cdot`, which KaTeX sets as an ordinary symbol: at 1280 it reads "m ·150", with a gap before the dot and none after, and on a phone the second line starts with a tight "·150" — end the first formula instead: `$2700\,\text{kg/m}^3 \cdot 5{,}0 \cdot 10^{4}\,\text{m} \cdot {}$ $150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$` (the same in en and fi-easy).
+- none
 
 ## Checked
-- Delta: the diff of fi solutions.md (three formulas split, nothing else).
-- d5/fi-360-0, fi-390-0 (boron mass ratio) and fi-360-2, fi-390-2 (short-circuit force): both wrap before ≈, readable, nothing clipped, spacing sound.
-- Own renders of the aluminium mass paragraph at 360, 390 and 1280 px (scratchpad v-*-0.png): wraps at the split, nothing clipped, units and exponents intact.
-- Figures and the rest of the page are unchanged and were not reopened.
+- Delta: `git diff 79fb969f2e` of fi solutions.md (boron mass ratio wraps before ≈; dynamo force 0,955 N → 0,9549 N); captures current for this hash.
+- page-390-11 and page-1280-9 (task 1 e): the ratio wraps at the split on the phone and stays on one line at 1280; nothing clipped.
+- page-390-22 and -23 (task 2 e): Kaava, Sijoitus, Vastaus and the text after them; decimal comma, units and alignment fine, layout intact.
+- contact-1, -2, -12, -13 for triage around the changes.
+- Figures unchanged; not opened at full size in this delta.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

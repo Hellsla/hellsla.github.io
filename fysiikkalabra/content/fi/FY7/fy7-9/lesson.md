@@ -2,7 +2,7 @@
 
 > **Miksi** ahjossa kuumeneva rautatanko hehkuu ensin punaisena ja sitten yhä keltaisempana, ja miksi lämpökamera näkee ihmisen pilkkopimeässäkin?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: hämärässä pajassa ahjon hiillos hehkuu. Ahjosta lähtee pitkä rautatanko kohti oikealla olevaa alasinta. Tangon kuuma pää hiilloksessa on lähes valkoinen, ja siitä poispäin tanko hehkuu keltaisena, oranssina ja punaisena, kunnes kylmä pää alasimen päällä on tumman harmaa. Tangon kuuman osan yllä väreilee lämpö." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: hämärässä pajassa ahjon hiillos hehkuu. Ahjosta lähtee pitkä rautatanko kohti oikealla olevaa alasinta. Tangon kuuma pää hiilloksessa on lähes valkoinen, ja siitä poispäin tanko hehkuu keltaisena, oranssina ja punaisena, kunnes kylmä pää alasimen päällä on tummanharmaa. Tangon kuuman osan yllä väreilee lämpö." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-9-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

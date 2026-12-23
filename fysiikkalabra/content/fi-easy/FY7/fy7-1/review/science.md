@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 321bf51bf0ac4d06
+CONTENT-HASH: d907c6336ba5d01f
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY7/fy7-1/inquiry.json:272 — "Lähellä magneettia magneetin kenttä on paljon suurempi": at the nearest point, 10 cm, it is 30 µT against 14 µT — "noin kaksi kertaa niin suuri".
-- lessons/FY7/fy7-1/lesson-answers.py:41 — comment: θ(16 cm) 22,9° and θ(24 cm) 6,2° should be 22,8° and 6,6°. No student text uses them.
+- inquiry.json:354 — "Kulma pohjoisesta on itäkomponentin ja pohjoiskomponentin suhde": the ratio is the tangent of the angle (the formula after it is right) — "Kulman tangentti on itäkomponentin ja pohjoiskomponentin suhde". Not changed since the last round.
+- inquiry.json:268 — "kokonaiskentän suuntaiseksi eli kenttäviivan suuntaiseksi": in exp-1 the needle does not follow the drawn lines, which are the magnet's own — "kokonaiskentän kenttäviivan suuntaiseksi". Not changed since the last round.
+- lesson.md:113 — the caption does not say that each filing becomes magnetised, which is why it turns — "Jokainen pieni rautahippu magnetoituu ja kääntyy kentän suuntaan". Not changed since the last round.
 
 ## Checked
-- Round 2: the diff since round 1 is inquiry.json lines 57, 62 and 187 only. All three now say inverse proportionality (ratio 2), which is right, next to the inverse square (4) and the model (10.4); no direct-proportion wording is left. The items below are from round 1, on unchanged content.
-- All numbers recomputed with my own two-pole model. exp-1: B_m 30.0 / 15.5 / 9.15 / 2.87 µT, θ 65.0 / 47.9 / 33.2 / 11.6°. Ratio 10.449, so the answer 10.4 is right, and 10.3 from the readouts is accepted.
-- exp-2: θ = 90, 13.3, −90, 166.7, 90° at φ = 0, 45, 90, 135, 180°.
-- Worked example 17.9 → 18 µT, total 22.7 µT; B_h 14.3 and B_v 50.0 µT; error task 22.8 µT, 52.1°; transfer 37.6° with mistakes 55.0, 59.0, 52.4°; exit ticket 5000 µT, 96.
-- Simulation code: pole model, field-line tracing and mirroring, needle dynamics and simState implement the stated model; its limits are in the model box.
-- Changed drag code, run on this preview at 390 and 1280 px: the compass follows the pointer, and with φ disabled a drag changes only r.
-- Experiments isolate r and φ; each choice task has exactly one correct option. No para- or diamagnetism is taught.
-- Figures: vector-sum and inclination are to scale; compasses, field arrows, domains and Earth's S pole are right; two-magnets shows like poles without arrows.
-- Clear-Finnish text: the shortened sentences and the key concepts keep the physics (poles, domains, field-line direction, Earth's pole, units).
+- Delta review: the packet's diff and the approved changes in figures.json and meta.json, read from git; the rest stands as passed earlier.
+- Heating sentence: ferromagnetism disappears above the Curie temperature, about 770 °C for iron. The value is right and is tied to iron only, and the meaning agrees with the Finnish chapter. The earlier polish item (an instruction to heat iron) is fixed.
+- "Alkeisalueiden järjestys menee sekaisin" is a fair simplification at this level (C), the same as in the Finnish chapter.
+- figures.json: only the word form "mikrotesloina" changed; the grid (5 µT per square) and the directions (B_h north, B_m east) are the same.
+- meta.json `prior`: Pythagoras for perpendicular vectors, cos α = adjacent : hypotenuse and tan α = opposite : adjacent are right and are what the vector sum needs.

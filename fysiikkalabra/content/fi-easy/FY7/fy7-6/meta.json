@@ -29,5 +29,12 @@
       "term": "induktiojarru",
       "explain": "Jarru, jossa pyörrevirrat hidastavat liikettä ilman kosketusta. Liike-energia muuttuu metallin sisäenergiaksi."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-faradayn-induktiolaki": "Induktiojännite on $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$. Suljetussa piirissä kulkee silloin virta.",
+    "card:fy7-kaami": "Virrallinen käämi on magneetti. N-napa saadaan oikean käden säännöllä.",
+    "card:fy2-energian-sailymislaki": "Energia ei synny eikä häviä. Se muuttaa muotoaan tai siirtyy.",
+    "card:fy4-painon-potentiaalienergia": "Jos paino putoaa ilman vastusvoimia, potentiaalienergia $mgh$ muuttuu liike-energiaksi.",
+    "card:fy2-teho": "Teho on energia jaettuna ajalla: $P = \\tfrac{E}{t}$."
+  }
 }

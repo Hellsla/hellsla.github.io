@@ -39,12 +39,12 @@ One tenth is obtained if the square dependence on the current is not taken into 
 The order in which microwaves and FM radio are swapped compares the frequencies the wrong way round: a lower frequency means a longer wavelength. The option in which FM radio is first lists the radiations in order of increasing frequency and not of wavelength: as the frequency increases, the wavelength decreases.
 
 ### i)
-**Justification:** Total internal reflection from the core to the cladding begins at the critical angle $\alpha_\text{r}$, for which $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, so $\sin\alpha_\text{r} = \tfrac{1.44}{1.50} = 0.96$ and $\alpha_\text{r} \approx 73.7^\circ$. At $76^\circ$ the angle is greater than the critical angle, and the light is totally reflected; at $70^\circ$ it is smaller, and some of the light is refracted into the cladding.
+**Justification:** Total internal reflection at the boundary between the core and the cladding begins at the critical angle $\alpha_\text{r}$, for which $n_1\sin\alpha_\text{r} = n_2\sin 90^\circ$, so $\sin\alpha_\text{r} = \tfrac{1.44}{1.50} = 0.96$ and $\alpha_\text{r} \approx 73.7^\circ$. At $76^\circ$ the angle is greater than the critical angle, and the light is totally reflected; at $70^\circ$ it is smaller, and some of the light is refracted into the cladding.
 
 Coming from the optically denser medium is a necessary but not a sufficient condition, so the claim of total reflection in both cases does not work. A smaller angle does not increase total reflection: on the contrary.
 
 ### j)
-**Justification:** When light is reflected from air onto a denser medium, the wave changes phase by half a wavelength, but at the back surface of the film (from film to air) the phase does not change. When the film is much thinner than the wavelength, the path difference is almost zero, so the waves reflected from the two surfaces are in opposite phases and cancel each other for all wavelengths: the edge is black.
+**Justification:** When light travelling in air is reflected from a denser medium, the wave changes phase by half a wavelength, but at the back surface of the film (from film to air) the phase does not change. When the film is much thinner than the wavelength, the path difference is almost zero, so the waves reflected from the two surfaces are in opposite phases and cancel each other for all wavelengths: the edge is black.
 
 The film does not absorb light; the light passes through it and cancels only in the reflection. The option in which cancellation requires the thickness $\tfrac{\lambda}{2}$ is wrong: because of the one phase change, the reflection is strongest at the thickness $\tfrac{\lambda}{4n}$, and at the thickness $\tfrac{\lambda}{2n}$ the path difference $2nd = \lambda$ cancels only that one wavelength, not all of them; the edge, however, is much thinner than a wavelength.
 
@@ -124,8 +124,8 @@ The film does not absorb light; the light passes through it and cancels only in 
   <line x1="100" y1="284.5" x2="218.5" y2="284.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="455" y1="112" x2="455" y2="370" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="100" y1="112" x2="455" y2="112" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
-  <foreignObject x="228.5" y="246" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(80;\ 1.4)$</span></div></foreignObject>
-  <foreignObject x="321" y="125.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(240;\ 4.3)$</span></div></foreignObject>
+  <foreignObject x="230.5" y="298" width="112" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(80;\ 1.4)$</span></div></foreignObject>
+  <foreignObject x="319" y="71.5" width="124" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px"><span style="background:#ffffff;padding:0 5px;border-radius:3px">$(240;\ 4.3)$</span></div></foreignObject>
 </svg>
 
 **Model answer:** The points lie on a rising line, so $r^2$ is approximately directly proportional to the voltage $U$. The line passes close to all the error bars, and the points are not joined into a broken line. The error bar $\pm 2r\Delta r$ is obtained because squaring doubles the relative error: $\Delta(r^2) = 2r\Delta r$.
@@ -159,13 +159,13 @@ With $B^2 = 6.4 \cdot 10^{-7}\,\text{T}^2$, for the steepest line $B^2 k = 1.190
 **Model answer:** The force is always perpendicular to the velocity, so it changes only the direction of the velocity. Because the magnitude of the force, $evB$, is constant and it always points towards the centre, it acts as a centripetal force and the electron moves in a circular path. A force perpendicular to the direction of motion does no work, so the kinetic energy and the magnitude of the velocity stay constant; only the accelerating voltage gives the electron energy.
 
 ### Yleisiä virheitä
-- The error of the radius, $\pm 1\,\text{mm}$, is marked as such as the error bar in the graph of the square $r^2$.
+- The error of the radius, $\pm 1\,\text{mm}$, is used unchanged as the error bar in the graph of the square $r^2$.
 - The slope of the graph is confused with the specific charge: $e/m_\text{e}$ is $\tfrac{2}{B^2 k}$, not $k$ or $\tfrac{k B^2}{2}$.
-- The uncertainty is calculated from one point and not from the extreme lines.
+- The uncertainty is estimated from one point and not from the extreme lines.
 - It is said that the magnetic field accelerates the electron to a higher speed.
 
 ### Hyväksytään myös
-- In part b the slope from the least-squares fit of a computing program ($1.74 \cdot 10^{11}\,\text{C/kg}$) instead of the slope read from the graph, when the result is in the interval $(1.65\text{–}1.83) \cdot 10^{11}\,\text{C/kg}$.
+- In part b the slope from the least-squares fit of a computing program ($1.74 \cdot 10^{11}\,\text{C/kg}$) instead of the slope read from the graph, when the result is in the interval $(1.65\text{–}1.83) \cdot 10^{11}\,\text{C/kg}$. Earns the tick *I determined the slope from two …*.
 
 ## fy7-k3
 
@@ -210,7 +210,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
 - It is said that the induced current "creates energy" (d).
 
 ### Hyväksytään myös
-- In part b the direction of the current from the force on the charges, $q\overline{v} \times \overline{B}$, when the result is upwards in the rod and the justification is clear; the justification by Lenz's law is still being assessed.
+- In part b the direction of the current from the force on the charges, $q\overline{v} \times \overline{B}$, when the result is upwards in the rod and the justification is clear; the justification by Lenz's law is still assessed. Earns the tick *I wrote that by Lenz's law …*, when the reasoning with Lenz’s law is also written.
 
 ## fy7-k4
 
@@ -218,7 +218,7 @@ The electrical power $eI = 0.30\,\text{V} \cdot 0.50\,\text{A} = 0.15\,\text{W}$
 **Given:** a graph of the voltage $e(t)$
 **Find:** the peak value $e_0$, the period $T$, the frequency $f$ and the rms voltage $U$
 **Principle:** The peak value and the period of a sinusoidal alternating voltage are read from the graph. The frequency is the reciprocal of the period, and the rms voltage is the peak value divided by $\sqrt{2}$.
-**Reading the graph:** The top of the curve is on the grid of five volts between $15\,\text{V}$ and $20\,\text{V}$, in the middle: $e_0 = 17.5\,\text{V}$. The curve rises from zero and returns to zero at $12.5\,\text{ms}$ and completes one period at $25\,\text{ms}$: $T = 25\,\text{ms}$.
+**Reading the graph:** On the grid with five-volt squares, the top of the curve is midway between $15\,\text{V}$ and $20\,\text{V}$: $e_0 = 17.5\,\text{V}$. The curve rises from zero and returns to zero at $12.5\,\text{ms}$ and completes one period at $25\,\text{ms}$: $T = 25\,\text{ms}$.
 **Formula:** $f = \dfrac{1}{T}$ and $U = \dfrac{e_0}{\sqrt{2}}$
 **Conversions:** $T = 25\,\text{ms} = 0.025\,\text{s}$
 **Substitution:** $f = \dfrac{1}{0.025\,\text{s}} = 40\,\text{Hz}$ and $U = \dfrac{17.5\,\text{V}}{\sqrt{2}} = 12.4\,\text{V}$
@@ -466,5 +466,6 @@ In the measured temperature range $2200$–$3000\,\text{K}$ the peak is at wavel
 - Extrapolation (e) is considered as reliable as the measured range.
 
 ### Hyväksytään myös
-- In part a a graph $(1/\lambda_\text{max}, T)$ with $T$ on the vertical axis: the line passes through the origin and its slope is $b$.
+- In part a a graph $(1/\lambda_\text{max}, T)$ with $T$ on the vertical axis: the line passes through the origin and its slope is $b$. Earns the ticks *I chose variables that give a …* and *I drew the line through the …*.
 - In part b the slope from the fit of a computing program through the origin ($2.76 \cdot 10^{-3}\,\text{m} \cdot \text{K}$) instead of two read points.
+ Earns the tick *I determined the slope from two …*.

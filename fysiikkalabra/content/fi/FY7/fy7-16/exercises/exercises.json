@@ -15,7 +15,11 @@
       "text": "Valon teho kuidun alussa on $2{,}0\\,\\text{mW}$ ja lopussa $0{,}50\\,\\text{mW}$. Kuinka suuri on kuidun vaimennus desibeleinä?",
       "answer": 6.0206,
       "unit": "dB",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 12.04, "feedback": "Käytit desibelikaavassa kerrointa 20. Se koskee amplitudeja: mikä kerroin kuuluu tehojen suhteelle?"},
+        {"value": 13.86, "feedback": "Käytit luonnollista logaritmia. Desibeliasteikko käyttää kymmenkantaista logaritmia."}
+      ]
     },
     {
       "id": "fy7-16-L1-03",
@@ -23,7 +27,10 @@
       "text": "Oletetaan, että induktiolieden kattilan pohjan pyörrevirrat voidaan kuvata yhtenä virtasilmukkana, jonka resistanssi on $0{,}010\\,\\Omega$ ja jossa kulkee vaihtovirta, jonka tehollinen arvo on $400\\,\\text{A}$. Kuinka suurella teholla pyörrevirrat muuttavat sähköenergiaa pohjan sisäenergiaksi? Vastaa kilowatteina.",
       "answer": 1.6,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.004, "feedback": "Laskit jännitteen silmukassa. Kysytään tehoa: miten teho riippuu virrasta?"}
+      ]
     },
     {
       "id": "fy7-16-L1-04",
@@ -39,7 +46,11 @@
       "text": "Oletetaan, että langaton laturi ottaa pistorasiasta tehon $10{,}0\\,\\text{W}$ ja puhelimen akkuun siirtyy teho $7{,}2\\,\\text{W}$. Kuinka suuri on latauksen hyötysuhde? Vastaa prosentteina.",
       "answer": 72.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 138.9, "feedback": "Suhde on väärin päin. Voiko hyötysuhde olla yli $100\\,\\%$?"},
+        {"value": 28, "feedback": "Tämä on häviöiden osuus. Kysytään hyötysuhdetta."}
+      ]
     },
     {
       "id": "fy7-16-L1-06",
@@ -78,7 +89,10 @@
       "text": "Kuidun alkuun syötetään teho $4{,}0\\,\\text{mW}$. Kuidun vaimennuskerroin on $0{,}20\\,\\text{dB/km}$ ja pituus $45\\,\\text{km}$. Kuinka suuri teho on kuidun lopussa? Vastaa milliwatteina.",
       "answer": 0.5036,
       "unit": "mW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.419, "feedback": "Käytit desibelikaavassa kerrointa 20. Se koskee amplitudeja: mikä kerroin kuuluu tehojen suhteelle?"}
+      ]
     },
     {
       "id": "fy7-16-L1-08",
@@ -86,7 +100,10 @@
       "text": "Kuidun vaimennuskerroin on $0{,}20\\,\\text{dB/km}$. Kuinka pitkän matkan kuluessa valon teho kuidussa puolittuu?",
       "answer": 15.0515,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 30.1, "feedback": "Käytit desibelikaavassa kerrointa 20. Se koskee amplitudeja: mikä kerroin kuuluu tehojen suhteelle?"}
+      ]
     }
   ],
   "level2": [
@@ -96,7 +113,12 @@
       "text": "Puhelimen vastaanotinkäämissä on $10$ kierrosta. Laturin taajuus on $140\\,\\text{kHz}$, ja yhden kierroksen läpi kulkeva magneettivuo vaihtelee sinimuotoisesti huippuarvolla $0{,}40\\,\\mu\\text{Wb}$. Kuinka suuri on käämiin indusoituvan jännitteen huippuarvo?",
       "answer": 3.5186,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.56, "feedback": "Tarkista tekijä $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri suureita."},
+        {"value": 0.3519, "feedback": "Laskit vain yhden kierroksen jännitteen. Käämissä kierrokset ovat sarjassa."},
+        {"value": 2.488, "feedback": "Tämä on tehollisarvo. Kysytään huippuarvoa."}
+      ]
     },
     {
       "id": "fy7-16-L2-02",
@@ -105,7 +127,10 @@
       "text": "Kuituyhteyden lähetin syöttää kuituun tehon $1{,}0\\,\\text{mW}$, ja vastaanotin tunnistaa pulssit, kun teho on vähintään $1{,}0\\,\\mu\\text{W}$. Kuidun vaimennuskerroin on $0{,}20\\,\\text{dB/km}$. Kuinka pitkä yhteys voi enintään olla ilman vahvistinta? Liitosten vaimennusta ei oteta huomioon.",
       "answer": 150.0,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 300, "feedback": "Käytit desibelikaavassa kerrointa 20. Se koskee amplitudeja: mikä kerroin kuuluu tehojen suhteelle?"}
+      ]
     },
     {
       "id": "fy7-16-L2-03",
@@ -113,7 +138,11 @@
       "text": "Induktiolieden keittoalue ottaa sähköverkosta tehon $2{,}0\\,\\text{kW}$. Oletetaan, että $85\\,\\%$ tehosta siirtyy kattilan veteen. Kattilassa on $1{,}5\\,\\text{kg}$ vettä, jonka lämpötila on $15\\,{}^\\circ\\text{C}$. Kuinka kauan kestää lämmittää vesi kiehumispisteeseen $100\\,{}^\\circ\\text{C}$? Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Vastaa minuutteina.",
       "answer": 5.2375,
       "unit": "min",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 4.452, "feedback": "Kaikki sähköteho ei siirry veteen."},
+        {"value": 3.784, "feedback": "Hyötysuhde on väärin päin. Pidentääkö vai lyhentääkö hukkateho lämmitysaikaa?"}
+      ]
     },
     {
       "id": "fy7-16-L2-04",
@@ -121,7 +150,10 @@
       "text": "Mittauksessa (Ravenscraft, OneZero, 2020) puhelimen lataaminen tyhjästä täyteen otti pistorasiasta johtolaturilla $14{,}26\\,\\text{Wh}$ ja latausalustalla $21{,}01\\,\\text{Wh}$ energiaa. Oletetaan, että puhelin ladataan tyhjästä täyteen kerran päivässä vuoden ajan ($365$ päivää). Kuinka paljon enemmän energiaa latausalusta kuluttaa vuodessa kuin johtolaturi? Vastaa kilowattitunteina.",
       "answer": 2.4638,
       "unit": "kWh",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 6.75, "feedback": "Tämä on yhden päivän ero. Kysytään koko vuotta kilowattitunteina."}
+      ]
     },
     {
       "id": "fy7-16-L2-05",
@@ -221,7 +253,11 @@
       ],
       "answer": 1.0,
       "unit": "%",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 80, "feedback": "Tämä on tehtävässä annettu virheellinen päätelmä. Desibeli on logaritminen asteikko."},
+        {"value": 10, "feedback": "Käytit desibelikaavassa kerrointa 20. Se koskee amplitudeja: mikä kerroin kuuluu tehojen suhteelle?"}
+      ]
     },
     {
       "id": "fy7-16-L2-08",
@@ -296,7 +332,10 @@
       "text": "Induktiolieden kela taajuudella $25\\,\\text{kHz}$ synnyttää kattilan pohjaan sinimuotoisesti vaihtelevan magneettikentän, jonka magneettivuon tiheyden huippuarvo on $4{,}0\\,\\text{mT}$.\n\nOletetaan, että kenttä on homogeeninen ja kohtisuorassa pohjaa vastaan, että pohjan pyörrevirrat voidaan kuvata yhtenä silmukkana, jonka säde on $8{,}0\\,\\text{cm}$ ja resistanssi $0{,}050\\,\\Omega$, ja että pyörrevirran oma magneettikenttä jätetään huomiotta.\n\nKuinka suurella keskimääräisellä teholla pohja lämpenee? Vastaa kilowatteina.",
       "answer": 1.596,
       "unit": "kW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3.192, "feedback": "Laskit tehon huippuarvoilla. Keskimääräinen teho lasketaan tehollisarvoista."}
+      ]
     },
     {
       "id": "fy7-16-L3-03",
@@ -304,7 +343,11 @@
       "text": "Kuituyhteyden lähetin syöttää kuituun tehon $1{,}0\\,\\text{mW}$, ja vastaanotin tarvitsee vähintään tehon $10\\,\\mu\\text{W}$. Kuidun vaimennuskerroin on $0{,}20\\,\\text{dB/km}$, ja yhteydessä on neljä liitosta, joista kukin vaimentaa $0{,}50\\,\\text{dB}$.\n\nKuidun lasin taitekerroin on $1{,}47$.\n\nKuinka kauan valopulssilta kestää kulkea pisimmän mahdollisen yhteyden päästä päähän, kun pulssi kulkee kuidun akselin suuntaisesti? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Vastaa millisekunteina.",
       "answer": 0.441,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.49, "feedback": "Myös liitokset vaimentavat valoa. Paljonko vaimennusta jää itse kuidulle?"},
+        {"value": 0.3, "feedback": "Käytit valon nopeutta tyhjiössä. Kuidun lasissa valo etenee hitaammin."}
+      ]
     },
     {
       "id": "fy7-16-L3-04",
@@ -380,7 +423,10 @@
             "0.080"
           ]
         ]
-      }
+      },
+            "mistakes": [
+              {"value": 60, "feedback": "Oletit, että teho on suoraan verrannollinen taajuuteen. Miten induktiojännite ja teho riippuvat taajuudesta?"}
+            ]
     }
   ]
 }

@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ba09d8013b6d4db9
+CONTENT-HASH: 4b9aaf58505d0439
 
 ## Blocking
 
 ## Polish
-- solutions.md:120 (L3-02) — after $|\Delta\Phi| = 2BA$ the next row reads $|e| = N\,\Delta\Phi/\Delta t$ without the absolute value. — Write $|e| = N\,|\Delta\Phi|/\Delta t$.
-- solutions.md:130 (L3-03) — $|A|$ for the area under the $(t, e)$ graph shares its letter with the coil area $A$. — Use $|A_\text{a}|$ as in L3-05.
 
 ## Checked
-- L1-03 Principle, the changed line: the force is now $|q|vB$, the same as the Formula row $F_\text{m} = |q|vB$ and the lesson's form. $e$ now means only the voltage.
-- L1-03 physics: $|q|E = |q|vB$ gives $E = vB$ and $e = El = vBl$. The task states that rod, velocity and field are perpendicular. Recomputed 0.20 V, as in the answer.
-- No $evB$ is left in exercises.json or solutions.md.
-- Hash identical at the start and at the end, and the same as in the packet.
+- Delta review: only the diff was judged; the rest stands as approved earlier. Hash identical at start and end.
+- Every new `mistakes` value recomputed from the task text with my own formulas, beside the correct answer: all 12 agree, each arises from the error its feedback names, and none falls in the accepted range.
+- L3-02: half a turn reverses the flux, $|\Delta\Phi| = 2BA$, so 50 µT; $BA$ alone gives 100 µT. The feedback states the mechanism rightly.
+- L3-03: triangle area over 300 turns gives 0,060 mWb; a rectangle 0,12 mWb; without the turns 18 mWb.
+- L2-01: 16 mV and 64 mV use only the final or only the initial area.
+- solutions.md: the packet reports only a text change approved by the teacher; nothing to judge.
+- lessons/FY7/fy7-5/answers.py runs with its asserts passing.

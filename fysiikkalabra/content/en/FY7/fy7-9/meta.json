@@ -19,5 +19,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy5-aaltoliikkeen-perusyhtalo": "Wave speed, frequency and wavelength: $v = f\\lambda$.",
+    "card:fy7-faradayn-induktiolaki": "A changing magnetic flux induces an emf in a loop of wire.",
+    "card:fy3-lamposateily": "All bodies emit thermal radiation, hot ones more than cool ones.",
+    "card:fy3-kelvinasteikko": "Absolute temperature: $T$ in kelvins = Celsius temperature + 273.15.",
+    "math:potenssit": "A rule of powers: $(kx)^n = k^n x^n$."
+  }
 }

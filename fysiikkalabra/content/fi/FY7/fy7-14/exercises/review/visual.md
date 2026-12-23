@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7cbc01dd977a99b2
+CONTENT-HASH: 1fa0fb8f85348550
 
 ## Blocking
 
 ## Polish
-- [Minor] Task figures with layer labels (from the previous review) — the n labels reach the frame's right border; add margin.
+- [Minor] Task figures with layer labels (carried from before) — the n labels reach the frame's right border; add margin.
 
 ## Checked
-Delta: opened open-exercises-L3-1280-4 to -8 (at half scale); the changed 5,7 % in the 14-22 solution renders correctly and the layout holds.
+- contact-6 and open-exercises-1280-6 (14-8: answer "1,50" and its reason render cleanly).
+- New mistake feedbacks are not shown in captures; read from the diff: natural Finnish, no plain quantities or symbols.
 
 ## Scores
 illustrations 4 · typography 5 · Finnish 5 · accessibility 4

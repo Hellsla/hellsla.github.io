@@ -6,7 +6,10 @@
       "text": "Light travels in ethanol at the speed $2.20 \\cdot 10^{8}\\,\\text{m/s}$. What is the refractive index of ethanol? The speed of light in a vacuum is $3.00 \\cdot 10^{8}\\,\\text{m/s}$.",
       "answer": 1.3636,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.7333, "feedback": "Check the size of your result. Light travels more slowly in a material than in a vacuum, and a refractive index is at least 1."}
+      ]
     },
     {
       "id": "fy7-10-L1-02",
@@ -14,7 +17,10 @@
       "text": "The refractive index of diamond is $2.42$. At what speed does light travel in diamond? Give the answer in the form $\\ldots \\cdot 10^{8}\\,\\text{m/s}$, that is, write the coefficient as the answer.",
       "answer": 1.2397,
       "unit": "· 10⁸ m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.26, "feedback": "You multiplied by the refractive index. Does light travel faster or slower in a material than in a vacuum?"}
+      ]
     },
     {
       "id": "fy7-10-L1-03",
@@ -22,7 +28,11 @@
       "text": "A ray of light hits a plane mirror. The angle between the incident and the reflected ray is $76^\\circ$. What is the angle of incidence?",
       "answer": 38.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 76, "feedback": "This is the angle between the two rays. From which line is the angle of incidence measured, and how does the angle of reflection relate to it?"},
+        {"value": 52, "feedback": "You used an angle measured from the surface. In the laws of reflection and refraction, angles are measured from the normal."}
+      ]
     },
     {
       "id": "fy7-10-L1-04",
@@ -31,7 +41,11 @@
       "text": "A ray of light arrives from the air at window glass at an angle of incidence of $60.0^\\circ$. The refractive index of air is $1.00$ and that of the glass $1.52$. What is the angle of refraction?",
       "answer": 34.733,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 39.47, "feedback": "You used the refractive index directly on the angles. In the law of refraction it is the sines of the angles that are proportional, not the angles."},
+        {"value": 19.2, "feedback": "You used an angle measured from the surface. In the laws of reflection and refraction, angles are measured from the normal."}
+      ]
     },
     {
       "id": "fy7-10-L1-05",
@@ -39,7 +53,11 @@
       "text": "A ray from a lamp at the bottom of a pool hits the surface of the water at an angle of incidence of $40.0^\\circ$ and continues into the air. The refractive index of water is $1.33$ and that of air $1.00$. What is the angle of refraction in air?",
       "answer": 58.7495,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 28.9, "feedback": "The ratio of refractive indices is the wrong way round. Check which material is optically denser and whether the ray bends towards the normal or away from it."},
+        {"value": 53.2, "feedback": "You used the refractive index directly on the angles. In the law of refraction it is the sines of the angles that are proportional, not the angles."}
+      ]
     },
     {
       "id": "fy7-10-L1-06",
@@ -59,7 +77,7 @@
         },
         {
           "text": "The ray continues straight in the same direction, because the frequency of light does not change at the boundary.",
-          "feedback": "The frequency really does stay the same, but the direction changes, because the speed and the wavelength change. Light arriving obliquely at a boundary is always refracted when the refractive indices of the materials are different."
+          "feedback": "The frequency really does stay the same, but the direction changes, because the speed and the wavelength change. Light arriving obliquely from air into glass is always refracted."
         },
         {
           "text": "The ray is refracted towards the normal, because light travels more slowly in glass than in air.",
@@ -81,7 +99,10 @@
       ],
       "answer": 416.4474,
       "unit": "nm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 962.2, "feedback": "You multiplied by the refractive index. The frequency does not change at the boundary but the speed drops: what happens to the wavelength?"}
+      ]
     },
     {
       "id": "fy7-10-L1-08",
@@ -92,7 +113,10 @@
       ],
       "answer": 25.4996,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 28.1, "feedback": "You used the refractive index directly on the angles. In the law of refraction it is the sines of the angles that are proportional, not the angles."}
+      ]
     },
     {
       "id": "fy7-10-L1-09",
@@ -104,7 +128,10 @@
       "tolerance": 0.02,
       "hints": [
         "The value is in the MAFY table *Taitekertoimia* (refractive indices)."
-      ]
+      ],
+        "mistakes": [
+          {"value": 39.01, "feedback": "You used the refractive index directly on the angles. In the law of refraction it is the sines of the angles that are proportional, not the angles."}
+        ]
     }
   ],
   "level2": [
@@ -114,7 +141,11 @@
       "text": "A laser beam hits the surface of a glass plate from the air so that the angle between the ray and the surface is $25.0^\\circ$. The refractive index of the glass is $1.52$ and that of air $1.00$. What is the angle of refraction in the glass measured from the normal?",
       "answer": 36.6022,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 16.14, "feedback": "You used an angle measured from the surface. In the laws of reflection and refraction, angles are measured from the normal."},
+        {"value": 53.4, "feedback": "You gave the angle measured from the surface. The task asks for the angle to the normal."}
+      ]
     },
     {
       "id": "fy7-10-L2-02",
@@ -123,7 +154,10 @@
       "text": "A student directs a laser beam from the air into a piece of plastic. The angle of incidence is $40.0^\\circ$ and the angle of refraction $25.4^\\circ$. The refractive index of air is $1.00$. At what speed does light travel in the plastic? Give the answer in the form $\\ldots \\cdot 10^{8}\\,\\text{m/s}$, that is, write the coefficient as the answer.",
       "answer": 2.0019,
       "unit": "· 10⁸ m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.499, "feedback": "This is the refractive index of the plastic. The question asks for the speed of light in it."}
+      ]
     },
     {
       "id": "fy7-10-L2-03",
@@ -131,7 +165,10 @@
       "text": "Light travels perpendicularly through window glass $2.0\\,\\text{cm}$ thick. The refractive index of the glass is $1.52$. How much longer does it take the light to pass through the glass than to travel the same distance in air? In air the speed of light can be taken to be $3.00 \\cdot 10^{8}\\,\\text{m/s}$. Give the answer in picoseconds, $1\\,\\text{ps} = 10^{-12}\\,\\text{s}$.",
       "answer": 34.6667,
       "unit": "ps",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 101.3, "feedback": "This is the whole travel time in the glass. The question asks how much longer than in air."}
+      ]
     },
     {
       "id": "fy7-10-L2-04",
@@ -140,7 +177,10 @@
       "figure": "fy7-10/protractor",
       "answer": 1.5321,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.6527, "feedback": "Check the size of your result. Light travels more slowly in a material than in a vacuum, and a refractive index is at least 1."}
+      ]
     },
     {
       "id": "fy7-10-L2-05",
@@ -190,7 +230,10 @@
             "38.5"
           ]
         ]
-      }
+      },
+            "mistakes": [
+              {"value": 0.6673, "feedback": "Check the size of your result. Light travels more slowly in a material than in a vacuum, and a refractive index is at least 1."}
+            ]
     },
     {
       "id": "fy7-10-L2-06",
@@ -201,7 +244,10 @@
       ],
       "answer": 35.1678,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 37.59, "feedback": "This is the faulty solution given in the task. Which quantities are proportional in the law of refraction?"}
+      ]
     },
     {
       "id": "fy7-10-L2-07",
@@ -212,7 +258,10 @@
       ],
       "answer": 0.0379,
       "unit": "",
-      "tolerance": 0.03
+      "tolerance": 0.06,
+      "mistakes": [
+        {"value": 0.07575, "feedback": "This is the whole difference between the largest and smallest values. How does the task ask you to estimate the uncertainty?"}
+      ]
     },
     {
       "id": "fy7-10-L2-08",
@@ -256,7 +305,7 @@
       "figure": "fy7-10/fit",
       "answer": 22.48145,
       "unit": "°",
-      "tolerance": 0.03
+      "tolerance": 0.04
     }
   ],
   "level3": [
@@ -266,7 +315,10 @@
       "text": "Two plane mirrors are perpendicular to each other. A ray of light hits the first mirror at an angle of incidence of $30.0^\\circ$, is reflected and then hits the second mirror. What is the angle of incidence at the second mirror? The ray travels in the plane of the normals of the mirrors.",
       "answer": 60.0,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 30, "feedback": "The normal of the second mirror points in a different direction from the first. Draw the ray and both normals."}
+      ]
     },
     {
       "id": "fy7-10-L3-02",
@@ -274,7 +326,10 @@
       "text": "At the bottom of a swimming pool there is a lamp at a depth of $2.0\\,\\text{m}$. A ray from the lamp hits the surface of the water at a point $1.5\\,\\text{m}$ away horizontally from the point above the lamp, and continues into the air. The refractive index of water is $1.33$ and that of air $1.00$. What angle does the ray make with the normal of the surface in the air?",
       "answer": 52.9395,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 36.87, "feedback": "This is the angle of the ray in the water. What happens to the ray at the surface?"}
+      ]
     },
     {
       "id": "fy7-10-L3-03",
@@ -282,7 +337,10 @@
       "text": "Light travels in material A at the speed $2.25 \\cdot 10^{8}\\,\\text{m/s}$ and in material B at the speed $1.97 \\cdot 10^{8}\\,\\text{m/s}$. A ray of light passes from material A into material B at an angle of incidence of $40.0^\\circ$. What is the angle of refraction?",
       "answer": 34.2494,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 47.24, "feedback": "The speeds are the wrong way round in the law of refraction. Does a ray that slows down bend towards the normal or away from it?"}
+      ]
     },
     {
       "id": "fy7-10-L3-04",
@@ -332,7 +390,11 @@
       ],
       "answer": 19.4742,
       "unit": "mm",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15.64, "feedback": "The ray also moves sideways inside the glass plate."},
+        {"value": 37.13, "feedback": "The ray refracts at the boundaries. Use each layer's own angle."}
+      ]
     }
   ]
 }
