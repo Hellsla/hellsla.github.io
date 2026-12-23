@@ -203,7 +203,7 @@ a alas
 **Formula:** Newton's second law for each body separately, $\Sigma F = ma$, with the positive direction along the motion. $T - m_1 g = m_1 a$ and $m_2 g - T = m_2 a$, so $T = \dfrac{2 m_1 m_2}{m_1 + m_2}\cdot g$. For the wheel $\Sigma F = 0$, that is, $F_\text{axle} - 2T = 0$, so $F_\text{axle} = 2T$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $$\begin{aligned} &T \\ &= \dfrac{2 \cdot 800\,\text{kg} \cdot 1200\,\text{kg}}{800\,\text{kg} + 1200\,\text{kg}} \\ &\cdot 9.81\,\text{m/s}^2 \\ &= 960\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\ &= 9418\,\text{N} \end{aligned}$$ and $F_\text{axle} = 2 \cdot 9418\,\text{N} = 18\,835\,\text{N}$
-**Answer:** $19000\,\text{N}$, that is $19\,\text{kN}$, two significant figures, because the masses are given to the nearest hundred kilograms.
+**Answer:** $18\,800\,\text{N}$, that is $18.8\,\text{kN}$, three significant figures like the mass $800\,\text{kg}$.
 **Reasonableness:** The weights are $m_1 g \approx 7850\,\text{N}$ and $m_2 g \approx 11\,770\,\text{N}$, and $T = 9418\,\text{N}$ lies between them. The force on the axle, $18\,835\,\text{N}$, is smaller than the sum of the weights, $19\,620\,\text{N}$, because the counterweight accelerates downward.
 
 ## fy4-13-L3-02

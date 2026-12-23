@@ -107,7 +107,7 @@ a ylös
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$. When the reading is $L = \tfrac{N}{g}$, $N = Lg$ and $a = g\left(\dfrac{L}{m} - 1\right)$
 **Conversions:** The reading is changed into the normal force by multiplying by $g$: $N = 66.5\,\text{kg}\cdot 9.81\,\text{m/s}^2 = 652.4\,\text{N}$.
 **Substitution:** $a = 9.81\,\text{m/s}^2\cdot\left(\dfrac{66.5\,\text{kg}}{60.0\,\text{kg}} - 1\right) = 9.81\,\text{m/s}^2\cdot 0.10833 = 1.063\,\text{m/s}^2$
-**Answer:** $1.06\,\text{m/s}^2$ upwards, three significant figures like the mass $60.0\,\text{kg}$ and the reading $66.5\,\text{kg}$.
+**Answer:** $1.1\,\text{m/s}^2$ upwards, two significant figures, because the difference $66.5\,\text{kg} - 60.0\,\text{kg} = 6.5\,\text{kg}$ is known to two figures.
 **Reasonableness:** The reading is about $11\,\%$ larger than the mass, so the acceleration is about $11\,\%$ of the acceleration of free fall, about $1\,\text{m/s}^2$. The lift either starts up or slows down while moving down: both give an acceleration pointing up.
 
 ## fy4-16-L2-02

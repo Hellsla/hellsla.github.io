@@ -257,7 +257,7 @@ $s_2 = 32\,\text{m} - 16\,\text{m}$, that is $s_2 = 16\,\text{m}$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $t = \sqrt{\dfrac{2 \cdot 20\,\text{m}}{24.79\,\text{m/s}^2}} = \sqrt{1.614\,\text{s}^2} \approx 1.270\,\text{s}$
 **Answer:** $1.27\,\text{s}$. The height $20\,\text{m}$ is taken as exact, and the table value $24.79\,\text{m/s}^2$ has four significant figures. The result is still given with three, because different tables differ already in the fourth figure, and the answer is accepted within about $\pm 4\,\%$.
-**Reasonableness:** On Earth the same drop would take $$\sqrt{2 \cdot 20\,\text{m} : 9.81\,\text{m/s}^2} \approx 2.02\,\text{s}$$. Jupiter's free-fall acceleration is about $2.5$ times as large, and the time is $\sqrt{2.5} \approx 1.6$ times shorter: $2.02\,\text{s} : 1.6 \approx 1.27\,\text{s}$.
+**Reasonableness:** On Earth the same drop would take $$\sqrt{2 \cdot 20\,\text{m} : 9.81\,\text{m/s}^2} \approx 2.02\,\text{s}$$. Jupiter's free-fall acceleration is about $2.53$ times as large, and the time is $\sqrt{2.53} \approx 1.59$ times shorter: $2.02\,\text{s} : 1.59 \approx 1.27\,\text{s}$.
 
 ## fy4-2-L1-10
 **Asked:** the order of magnitude of the distance $s$ travelled along the runway.

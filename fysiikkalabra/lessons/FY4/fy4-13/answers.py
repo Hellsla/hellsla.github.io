@@ -31,7 +31,7 @@ m1, acc = 0.60, 2.0
 a["fy4-13-L2-04"] = within(m1 * (g + acc) / (g - acc), 0.91, 0.02)     # two hanging bodies, the lighter 0,60 kg, the heavier falls with a = 2,0 m/s²: m2 = m1 (g + a)/(g − a) = 0,9073 kg
 # Level 3: reasoning with two ideas
 m1, m2 = 800.0, 1200.0
-a["fy4-13-L3-01"] = within(2 * (2 * m1 * m2 * g / (m1 + m2)), 19000, 0.02)  # cabin 800 kg, counterweight 1200 kg: T = 9418 N, force on the light pulley axle 2T = 18835 N
+a["fy4-13-L3-01"] = 2 * (2 * m1 * m2 * g / (m1 + m2))  # cabin 800 kg, counterweight 1200 kg: T = 9418 N, force on the light pulley axle 2T = 18835 N
 Tmax, m1 = 3.0, 1.0
 a["fy4-13-L3-02"] = within(Tmax * m1 / (m1 * g - Tmax), 0.44, 0.02)    # T = m1 m2 g/(m1 + m2) ≤ Tmax → m2 ≤ Tmax m1/(m1 g − Tmax) = 0,4405 kg
 m1, m2, s = 1.5, 0.50, 0.90

@@ -103,16 +103,16 @@ The resistive force points against the motion all the way, so its work is $-F_\t
 **Reasonableness:** The resistive forces took $3.3\,\text{kJ}$, about a third of the potential energy $9.4\,\text{kJ}$. At a speed of about $13\,\text{m/s}$ the air resistance on a cyclist is a few tens of newtons, so the average $22\,\text{N}$ for the whole hill is believable.
 
 ## fy4-8-L3-02
-**Given:** $m = 500\,\text{kg}$, height of the first top $h_1 = 35.0\,\text{m}$, speed there $v_1 = 2.0\,\text{m/s}$, track distance $s = 120\,\text{m}$, resistive force $F_\text{res} = 150\,\text{N}$, $g = 9.81\,\text{m/s}^2$
+**Given:** $m = 500\,\text{kg}$, height of the first top $h_1 = 35.0\,\text{m}$, speed there $v_1 = 6.0\,\text{m/s}$, track distance $s = 120\,\text{m}$, resistive force $F_\text{res} = 150\,\text{N}$, $g = 9.81\,\text{m/s}^2$
 **Find:** the greatest height $h_2$ of the next hill in $\text{m}$
 **Principle:** The weight, the normal force of the track and the resistive force act on the car. The normal force does no work, and the resistive force does the work $-F_\text{res} s$, so we use the work–energy principle.
 
 The car reaches the highest possible hill when its speed at the top is just zero. The zero level is chosen at the ground.
 **Formula:** Work–energy principle: $E_{\text{p}0} + E_{\text{k}0} + W = E_\text{p} + E_\text{k}$. The zero level is at the ground: $E_{\text{p}0} = mgh_1$, $E_{\text{k}0} = \tfrac{1}{2} mv_1^2$, $E_\text{p} = mgh_2$ and at the top $E_\text{k} = 0$. The resistive force opposes the motion, so $W = -F_\text{res} s$. Hence $$\begin{aligned} &mgh_1 + \tfrac{1}{2} mv_1^2 - F_\text{res} s \\ &= mgh_2 \end{aligned}$$, so $h_2 = h_1 + \dfrac{v_1^2}{2 \cdot g} - \dfrac{F_\text{res} s}{mg}$
 **Conversions:** The quantities are in SI units, so no conversions are needed.
-**Substitution:** $\dfrac{v_1^2}{2g} = \dfrac{(2.0\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 0.204\,\text{m}$ and $\dfrac{F_\text{res} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9.81\,\text{m/s}^2} = 3.670\,\text{m}$, so $h_2 = (35.0 + 0.204 - 3.670)\,\text{m} = 31.53\,\text{m}$
-**Answer:** at most $31.5\,\text{m}$, three significant figures like the height $35.0\,\text{m}$.
-**Reasonableness:** The resistive force takes $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, which corresponds to a height of about $3.7\,\text{m}$ for a $500\,\text{kg}$ car, and the small initial speed adds only $0.2\,\text{m}$. So the hill is a little lower than the previous one, as in roller coasters.
+**Substitution:** $\dfrac{v_1^2}{2g} = \dfrac{(6.0\,\text{m/s})^2}{2 \cdot 9.81\,\text{m/s}^2} = 1.835\,\text{m}$ and $\dfrac{F_\text{res} s}{mg} = \dfrac{150\,\text{N} \cdot 120\,\text{m}}{500\,\text{kg} \cdot 9.81\,\text{m/s}^2} = 3.670\,\text{m}$, so $h_2 = (35.0 + 1.835 - 3.670)\,\text{m} = 33.165\,\text{m}$
+**Answer:** at most $33.1\,\text{m}$. The result is given with three significant figures like the height $35.0\,\text{m}$, and an upper limit is rounded down so that the car certainly reaches the top.
+**Reasonableness:** The resistive force takes $150\,\text{N} \cdot 120\,\text{m} = 18\,\text{kJ}$, which corresponds to a height of about $3.7\,\text{m}$ for a $500\,\text{kg}$ car, and the speed at the first top adds $1.8\,\text{m}$. So the hill is a little lower than the previous one, as in roller coasters.
 
 In reality the hill is made even lower so that the car goes over the top at speed.
 

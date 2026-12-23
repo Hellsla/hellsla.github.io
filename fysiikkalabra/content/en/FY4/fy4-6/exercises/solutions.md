@@ -97,24 +97,24 @@ komponentit G
 **Reasonableness:** At $30^\circ$ the sine is exactly $0.5$, so the component along the slope is half of the weight $118\,\text{N}$. The component is always smaller than the weight itself.
 
 ## fy4-6-L2-01
-**Given:** $\alpha = 12^\circ$, the sled starts from rest, $v = 3.0\,\text{m/s}$ in the time $t = 4.0\,\text{s}$, the acceleration is constant, air drag is ignored; $g = 9.81\,\text{m/s}^2$
+**Given:** $\alpha = 20^\circ$, the sled starts from rest, $v = 8.0\,\text{m/s}$ in the time $t = 4.0\,\text{s}$, the acceleration is constant, air drag is ignored; $g = 9.81\,\text{m/s}^2$
 **Find:** the coefficient of sliding friction $\mu$ (no unit)
 **Principle:** The acceleration is obtained from the change of velocity, and Newton's second law along the slope gives the friction. The sled slides, so sliding friction $F_\mu = \mu N$ acts on it. In the perpendicular direction the sled does not accelerate.
 **Free-body diagram:** The sled as a rectangle along the slope, $x$ down the slope and $y$ perpendicular to the surface, outward. The weight $\overline{G}$ straight down and its components dashed, the normal force $\overline{N}$ perpendicular to the surface, outward, and the sliding friction $\overline{F}_\mu$ up the slope. The acceleration $\overline{a}$ is drawn separately as an orange arrow down the slope.
 ```voimakuvio
-pinta -12
+pinta -20
 G 196,2
-N 191,9
-F_mu 25,79 ylös
+N 184,4
+F_mu 27,10 ylös
 a alas
-akselit -12
+akselit -20
 komponentit G
 ```
 **Formula:** Acceleration $a = \dfrac{\Delta v}{\Delta t} = \dfrac{v - 0}{t}$. $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, so $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, and $F_\mu = \mu N = \mu mg\cos\alpha$. So $mg\sin\alpha - \mu mg\cos\alpha = ma$, the mass cancels, and $\mu = \dfrac{g\sin\alpha - a}{g\cos\alpha}$
 **Conversions:** All quantities are in SI units, so no conversions are needed, and the mass cancels.
-**Substitution:** $a = \dfrac{3.0\,\text{m/s}}{4.0\,\text{s}} = 0.75\,\text{m/s}^2$ and $\mu = \dfrac{9.81\,\text{m/s}^2\cdot\sin 12^\circ - 0.75\,\text{m/s}^2}{9.81\,\text{m/s}^2\cdot\cos 12^\circ} = \dfrac{2.040 - 0.75}{9.596} = 0.134$
-**Answer:** $0.13$, two significant figures like the velocity $3.0\,\text{m/s}$ and the time $4.0\,\text{s}$.
-**Reasonableness:** Without friction the acceleration would be $g\sin 12^\circ \approx 2.0\,\text{m/s}^2$, so friction reduces it, as it should. The coefficient $0.13$ is smaller than $\tan 12^\circ = 0.21$, at which the sled would slide at a constant velocity, and it fits between a plastic sled and snow ($0.05$–$0.3$).
+**Substitution:** $a = \dfrac{8.0\,\text{m/s}}{4.0\,\text{s}} = 2.0\,\text{m/s}^2$ and $\mu = \dfrac{9.81\,\text{m/s}^2\cdot\sin 20^\circ - 2.0\,\text{m/s}^2}{9.81\,\text{m/s}^2\cdot\cos 20^\circ} = \dfrac{3.355 - 2.0}{9.218} = 0.147$
+**Answer:** $0.15$, two significant figures like the velocity $8.0\,\text{m/s}$ and the time $4.0\,\text{s}$.
+**Reasonableness:** Without friction the acceleration would be $g\sin 20^\circ \approx 3.4\,\text{m/s}^2$, so friction reduces it, as it should. The coefficient $0.15$ is smaller than $\tan 20^\circ = 0.36$, at which the sled would slide at a constant velocity, and it fits between a plastic sled and snow ($0.05$–$0.3$).
 
 ## fy4-6-L2-02
 **Given:** $m = 40\,\text{kg}$, the horizontal tension of the rope $T = 150\,\text{N}$, $\mu = 0.30$; $g = 9.81\,\text{m/s}^2$
