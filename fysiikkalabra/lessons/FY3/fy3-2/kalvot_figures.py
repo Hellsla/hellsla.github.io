@@ -251,3 +251,17 @@ def forces():
 FIGURES = {"carry-lift": lambda: page_figure("carry-lift"), "joule": lambda: page_figure("joule", 1.6),
            "work-graphs": lambda: page_figure("work-graphs", 1.6), "lift": lift, "graph": graph, "title": title, "opt-hold": opt_hold, "opt-carry": opt_carry, "opt-lift": opt_lift, "opt-wall": opt_wall,
            "component": component, "double": double, "spring": spring, "clocks": clocks, "stairs": stairs, "forces": forces}
+
+
+def _padded(draw, left, top, right, bottom):
+    """The same figure with a little more room at its edges, so that no label is cut off."""
+    def wider():
+        def box(m):
+            x, y, w, h = map(float, m.group(1).split())
+            return f'viewBox="{x - left:g} {y - top:g} {w + left + right:g} {h + top + bottom:g}"'
+        return re.sub(r'viewBox="([^"]*)"', box, draw(), count=1)
+    return wider
+
+
+for _name, _pad in (("component", (0, 0, 50, 0)),):
+    FIGURES[_name] = _padded(FIGURES[_name], *_pad)

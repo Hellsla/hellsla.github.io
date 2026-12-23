@@ -1,5 +1,8 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures."""
 import math
+import re
+import importlib.util
+import pathlib
 from figlib import (Fig, Axes, INK, MUTED, WHITE, COLD, COLD_LIGHT, HOT, HOT_LIGHT, ALUMINIUM, METAL_EDGE, IRON,
                     GLASS, WATER, WATER_LIGHT, SAND, SAND_DARK, HEAT, n)
 
@@ -258,3 +261,17 @@ FIGURES = {"title": title, "opt-100": opt_100, "opt-150": opt_150, "opt-200": op
            "squeeze": syringe_question, "micro": micro, "types": three_types, "areas": boyle_areas, "pv-points": pv_points,
            "inv-points": inv_points, "bags": bags, "bag-free": bag_free, "heating": heating, "two": two_processes,
            "rigid": rigid, "zero": zero, "summary": summary}
+
+
+def _padded(draw, left, top, right, bottom):
+    """The same figure with a little more room at its edges, so that no label is cut off."""
+    def wider():
+        def box(m):
+            x, y, w, h = map(float, m.group(1).split())
+            return f'viewBox="{x - left:g} {y - top:g} {w + left + right:g} {h + top + bottom:g}"'
+        return re.sub(r'viewBox="([^"]*)"', box, draw(), count=1)
+    return wider
+
+
+for _name, _pad in (("areas", (0, 18, 0, 0)),):
+    FIGURES[_name] = _padded(FIGURES[_name], *_pad)
