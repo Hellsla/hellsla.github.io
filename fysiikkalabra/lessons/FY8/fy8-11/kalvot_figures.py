@@ -144,7 +144,7 @@ def pred_linear():
 
 
 def pred_exp():
-    return _option("c", [(g, 1000 * 1.04 ** g) for g in range(31)], r"N_{30} \approx 3000")
+    return _option("c", [(g, 1000 * 1.04 ** g) for g in range(31)], r"N_{30} \approx 3200")
 
 
 def pred_explode():
