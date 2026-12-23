@@ -115,7 +115,7 @@
       "unit": "V",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.56, "feedback": "Tarkista tekijä 2π. Kierrostaajuus ja kulmataajuus ovat eri suureita."},
+        {"value": 0.56, "feedback": "Tarkista tekijä $2\\pi$. Kierrostaajuus ja kulmataajuus ovat eri suureita."},
         {"value": 0.3519, "feedback": "Laskit vain yhden kierroksen jännitteen. Käämissä kierrokset ovat sarjassa."},
         {"value": 2.488, "feedback": "Tämä on tehollisarvo. Kysytään huippuarvoa."}
       ]
@@ -334,7 +334,7 @@
       "unit": "kW",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 3.192, "feedback": "Tämä on huippuarvo tai käyttää sitä sellaisenaan. Kysytty suure lasketaan tehollisarvoista."}
+        {"value": 3.192, "feedback": "Laskit tehon huippuarvoilla. Keskimääräinen teho lasketaan tehollisarvoista."}
       ]
     },
     {
