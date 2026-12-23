@@ -44,10 +44,11 @@ def title():
     return crop(svg, 395, 50, 665, 515)
 
 
-def _opt(fid, temp, ice):
+def _opt(fid, temp, ice, more=None):
     f = Fig(fid, 330, "Vaihtoehto: lasi lopputilassa, jäätä tai ei, ja lämpötila.", width=300, size=40)
     glass(f, 150, 20, 190, 230, 0.7, ice=ice)
-    f.tex(150, 295, temp, "middle", INK, 42, 290)
+    f.tex(150, 295 if more is None else 278, temp, "middle", INK, 42, 290)
+    if more: f.tex(150, 316, more, "middle", INK, 36, 298)
     return f.svg()
 
 
@@ -55,7 +56,7 @@ ICE3 = ((-62, -18, 46), (-12, -8, 46), (30, -22, 42))
 
 
 def opt_a(): return _opt("k314-oa", r"15\,{}^\circ\text{C}", ())
-def opt_b(): return _opt("k314-ob", r"\text{yli }0\,{}^\circ\text{C}", ())
+def opt_b(): return _opt("k314-ob", r"\text{yli }0\,{}^\circ\text{C}", (), r"\text{mutta alle }15\,{}^\circ\text{C}")
 def opt_c(): return _opt("k314-oc", r"0\,{}^\circ\text{C}", ((-40, -10, 34), (8, -14, 32)))
 def opt_d(): return _opt("k314-od", r"\text{alle }0\,{}^\circ\text{C}", ICE3)
 
@@ -106,8 +107,11 @@ def ice_path():
     for x, y in ((80, 390), (160, 270), (440, 270), (540, 150)):
         f.circle(x, y, 8, INK)
     f.tex(150, 365, r"\text{jää lämpenee}", "start", INK, 34, 260)
+    f.add('<g class="f" data-f="melt">')
     f.tex(300, 235, r"\text{jää sulaa}", "middle", INK, 36, 240)
+    f.add('</g><g class="f" data-f="warm">')
     f.tex(550, 100, r"\text{sulamisvesi lämpenee}", "end", INK, 34, 370)
+    f.add("</g>")
     return crop(f.svg(), -12, 10, 612, 485)
 
 

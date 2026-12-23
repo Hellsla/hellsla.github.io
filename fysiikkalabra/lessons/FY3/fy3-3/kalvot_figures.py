@@ -64,10 +64,12 @@ def tyre():
         f.circle(x, y, 8, WATER, WHITE, 2)
     f.line(cx + 150, cy - 30, 505, 150, INK, 2.5); f.circle(cx + 150, cy - 30, 5, INK)
     f.tex(512, 118, r"\text{ilma}", "middle", INK, 40, 120)
+    f.add('<g class="f" data-f="env">')
     f.line(cx + 190, cy + 80, 505, 390, INK, 2.5); f.circle(cx + 190, cy + 80, 5, WHITE)
     f.tex(520, 426, r"\text{kumi}", "middle", INK, 40, 120)
     f.tex(cx, cy, r"\text{vanne}", "middle", INK, 40, 140)
     f.line(cx, cy + 30, cx, cy + 108, INK, 2.5); f.circle(cx, cy + 108, 5, INK)
+    f.add("</g>")
     return crop(f.svg(), 30, 40, 570, 460)
 
 
@@ -139,8 +141,8 @@ def rule():
         f.tex(x0 - 20, Y(p), pl, "end", INK, 40, 70)
     f.tex(x0 - 20, y0 + 30, "0", "end", INK, 36)
     f.tex(x0 + 24, 42, "p", "start", INK, 44)
-    f.tex(545, y0 - 34, r"T\,(\text{K})", "middle", INK, 36, 110)
-    return crop(f.svg(), 30, 15, 570, 460)
+    f.tex(556, y0 + 70, r"T\,(\text{K})", "middle", INK, 36, 110)
+    return crop(f.svg(), 30, 15, 585, 485)
 
 
 def thermo():

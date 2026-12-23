@@ -79,7 +79,7 @@ def phase():
     f.tex(48, 36, "p", "middle", INK, 40, 40)
     f.tex(565, 448, "T", "middle", INK, 40, 40)
     f.tex(92, 160, r"\text{jää}", "start", INK, 34, 70)
-    f.tex(232, 205, r"\text{neste}", "middle", INK, 36, 140)
+    f.tex(232, 150, r"\text{neste}", "middle", INK, 36, 140)
     f.tex(420, 390, r"\text{kaasu}", "middle", INK, 36, 140)
 
     def bez(t):

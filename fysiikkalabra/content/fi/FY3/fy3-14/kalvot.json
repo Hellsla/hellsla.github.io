@@ -129,10 +129,12 @@
      "f": false
     },
     {
-     "p": "**2.** Jää sulaa. Lämpötila pysyy vakiona."
+     "p": "**2.** Jää sulaa. Lämpötila pysyy vakiona.",
+     "f": "melt"
     },
     {
-     "p": "**3.** Sulamisvesi lämpenee lopputilan lämpötilaan $T$."
+     "p": "**3.** Sulamisvesi lämpenee lopputilan lämpötilaan $T$.",
+     "f": "warm"
     },
     {
      "p": "Vaihe 3 tapahtuu vain, jos **kaikki** jää sulaa."
@@ -157,7 +159,7 @@
      "f": false
     },
     {
-     "p": "Vesi jäähtyy ja jää lämpenee $0\\,{}^\\circ\\text{C}$:seen:",
+     "p": "Vesi jäähtyy $0\\,{}^\\circ\\text{C}$:seen; jää lämpenee $0\\,{}^\\circ\\text{C}$:seen ja sulaa:",
      "f": false
     },
     {
@@ -284,7 +286,7 @@
    "id": "ratk",
    "title": "Ratkaisu: sulaako kaikki jää?",
    "box": "Ratkaisu",
-   "cols": "c64",
+   "cols": "c73",
    "pen": true,
    "left": [
     {
@@ -295,7 +297,7 @@
      "f": "a1"
     },
     {
-     "math": "Q_\\text{j} = c_\\text{j} m_\\text{j} \\Delta T_\\text{j} + s m_\\text{j} \\approx {n:qjl:2}\\,\\text{kJ} + {n:qjs:4}\\,\\text{kJ} = {n:qj:4}\\,\\text{kJ}",
+     "math": "\\begin{aligned} Q_\\text{j} &= c_\\text{j} m_\\text{j} \\Delta T_\\text{j} + s m_\\text{j} \\\\ &= 2{,}10\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}040\\,\\text{kg} \\cdot 8{,}0\\,\\text{K} + 334\\,\\tfrac{\\text{kJ}}{\\text{kg}} \\cdot 0{,}040\\,\\text{kg} \\\\ &\\approx {n:qjl:2}\\,\\text{kJ} + {n:qjs:4}\\,\\text{kJ} = {n:qj:4}\\,\\text{kJ} \\end{aligned}",
      "f": "a2"
     },
     {
@@ -311,11 +313,7 @@
      "f": "b1"
     },
     {
-     "math": "T = \\frac{Q_\\text{v} - Q_\\text{j}}{c_\\text{v} (m_\\text{v} + m_\\text{j})}",
-     "f": "b2"
-    },
-    {
-     "math": "T = \\frac{ {n:qv:4}\\,\\text{kJ} - {n:qj:4}\\,\\text{kJ}}{4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}290\\,\\text{kg}} \\approx {n:T:2}\\,{}^\\circ\\text{C}",
+     "math": "T = \\frac{Q_\\text{v} - Q_\\text{j}}{c_\\text{v} (m_\\text{v} + m_\\text{j})} = \\frac{ {n:qv:4}\\,\\text{kJ} - {n:qj:4}\\,\\text{kJ}}{4{,}19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}290\\,\\text{kg}} \\approx {n:T:2}\\,{}^\\circ\\text{C}",
      "f": "b3"
     },
     {

@@ -58,7 +58,7 @@
   {
    "type": "tilanne",
    "id": "omena",
-   "title": "Maa vetää omenaa",
+   "title": "Miksi omena putoaa?",
    "box": "Ajattele",
    "left": [
     {
@@ -272,12 +272,12 @@
       [
        "$m$",
        "massa (kg)"
+      ],
+      [
+       "$g$",
+       "putoamiskiihtyvyys ($\\text{m/s}^2$)"
       ]
      ]
-    },
-    {
-     "p": "$g$ putoamiskiihtyvyys ($\\text{m/s}^2$)",
-     "f": false
     },
     {
      "p": "Maan pinnalla $g = 9{,}81\\,\\text{m/s}^2$."

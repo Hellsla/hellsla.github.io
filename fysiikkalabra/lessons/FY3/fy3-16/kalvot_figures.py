@@ -262,7 +262,7 @@ def cooling():
     pic(f, "cooling-circuit", 0, 0, 600, 347.5, (70, 40, 515, 260))
     f.tex(150, 318, r"\text{moottori}", "middle", INK, 34, 200)
     f.tex(450, 318, r"\text{jäähdytin}", "middle", INK, 34, 220)
-    f.tex(118, 227, "P", "start", WHITE, 42, 50)
+    f.tex(118, 212, "P", "start", WHITE, 42, 50)
     f.tex(526, 110, "P", "start", INK, 42, 50)
     f.tex(300, 76, "T_2", "middle", HOT, 40, 80)
     f.tex(260, 250, "T_1", "middle", COLD, 40, 80)

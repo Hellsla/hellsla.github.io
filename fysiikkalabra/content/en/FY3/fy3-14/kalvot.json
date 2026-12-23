@@ -129,10 +129,12 @@
      "f": false
     },
     {
-     "p": "**2.** The ice melts. The temperature stays constant."
+     "p": "**2.** The ice melts. The temperature stays constant.",
+     "f": "melt"
     },
     {
-     "p": "**3.** The meltwater warms to the final temperature $T$."
+     "p": "**3.** The meltwater warms to the final temperature $T$.",
+     "f": "warm"
     },
     {
      "p": "Stage 3 happens only if **all** the ice melts."
@@ -157,7 +159,7 @@
      "f": false
     },
     {
-     "p": "The water cools and the ice warms to $0\\,{}^\\circ\\text{C}$:",
+     "p": "The water cools to $0\\,{}^\\circ\\text{C}$; the ice warms to $0\\,{}^\\circ\\text{C}$ and melts:",
      "f": false
     },
     {
@@ -284,7 +286,7 @@
    "id": "ratk",
    "title": "Solution: does all the ice melt?",
    "box": "Solution",
-   "cols": "c64",
+   "cols": "c73",
    "pen": true,
    "left": [
     {
@@ -295,7 +297,7 @@
      "f": "a1"
     },
     {
-     "math": "Q_\\text{i} = c_\\text{i} m_\\text{i} \\Delta T_\\text{i} + s m_\\text{i} \\approx {n:qjl:2}\\,\\text{kJ} + {n:qjs:4}\\,\\text{kJ} = {n:qj:4}\\,\\text{kJ}",
+     "math": "\\begin{aligned} Q_\\text{i} &= c_\\text{i} m_\\text{i} \\Delta T_\\text{i} + s m_\\text{i} \\\\ &= 2.10\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.040\\,\\text{kg} \\cdot 8.0\\,\\text{K} + 334\\,\\tfrac{\\text{kJ}}{\\text{kg}} \\cdot 0.040\\,\\text{kg} \\\\ &\\approx {n:qjl:2}\\,\\text{kJ} + {n:qjs:4}\\,\\text{kJ} = {n:qj:4}\\,\\text{kJ} \\end{aligned}",
      "f": "a2"
     },
     {
@@ -311,11 +313,7 @@
      "f": "b1"
     },
     {
-     "math": "T = \\frac{Q_\\text{w} - Q_\\text{i}}{c_\\text{w} (m_\\text{w} + m_\\text{i})}",
-     "f": "b2"
-    },
-    {
-     "math": "T = \\frac{ {n:qv:4}\\,\\text{kJ} - {n:qj:4}\\,\\text{kJ}}{4.19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.290\\,\\text{kg}} \\approx {n:T:2}\\,{}^\\circ\\text{C}",
+     "math": "T = \\frac{Q_\\text{w} - Q_\\text{i}}{c_\\text{w} (m_\\text{w} + m_\\text{i})} = \\frac{ {n:qv:4}\\,\\text{kJ} - {n:qj:4}\\,\\text{kJ}}{4.19\\,\\tfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}} \\cdot 0.290\\,\\text{kg}} \\approx {n:T:2}\\,{}^\\circ\\text{C}",
      "f": "b3"
     },
     {

@@ -88,7 +88,8 @@
      "f": false
     },
     {
-     "p": "**Surroundings:** the rubber, the rim and the outside air, that is, everything outside the system."
+     "p": "**Surroundings:** the rubber, the rim and the outside air, that is, everything outside the system.",
+     "f": "env"
     },
     {
      "p": "When the valve is closed and the tyre does not leak, the system is **closed**."

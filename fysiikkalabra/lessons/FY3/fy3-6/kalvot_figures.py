@@ -167,12 +167,12 @@ def mix():
         f.path(f"M{x},{top} V200 H{x + w} V{top}", stroke=INK, w=5)
         f.tex(x + w / 2, top + h / 2 + 8, m + r"\,\text{kg}", "middle", INK, 38, 140)
         f.tex(x + w / 2, top - 30, T + r"\,{}^\circ\text{C}", "middle", HOT if T == "80" else COLD, 44, 140)
-    f.rect(212, 326, 176, 80, WATER_LIGHT)
-    f.path("M200,270 V410 H400 V270", stroke=INK, w=8)
-    f.tex(300, 366, r"T = \,?", "middle", INK, 46, 150)
+    f.rect(154, 343, 292, 125, WATER_LIGHT)     # 4,0 kg: 4/3 of the 3,0 kg area
+    f.path("M150,285 V472 H450 V285", stroke=INK, w=8)
+    f.tex(300, 405, r"T = \,?", "middle", INK, 46, 150)
     f.arrow(120, 212, 195, 290, INK, 6, 22)
     f.arrow(445, 212, 405, 290, INK, 6, 22)
-    return crop(f.svg(), 30, 0, 540, 420)
+    return crop(f.svg(), 30, 0, 540, 485)
 
 
 def lever():

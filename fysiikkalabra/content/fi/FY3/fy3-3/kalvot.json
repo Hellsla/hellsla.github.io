@@ -88,7 +88,8 @@
      "f": false
     },
     {
-     "p": "**Ympäristö:** kumi, vanne ja ulkoilma, eli kaikki systeemin ulkopuolella."
+     "p": "**Ympäristö:** kumi, vanne ja ulkoilma, eli kaikki systeemin ulkopuolella.",
+     "f": "env"
     },
     {
      "p": "Kun venttiili on kiinni eikä rengas vuoda, systeemi on **suljettu**."

@@ -58,7 +58,7 @@
   {
    "type": "tilanne",
    "id": "omena",
-   "title": "The Earth pulls an apple",
+   "title": "Why does an apple fall?",
    "box": "Think",
    "left": [
     {
@@ -272,12 +272,12 @@
       [
        "$m$",
        "mass (kg)"
+      ],
+      [
+       "$g$",
+       "acceleration of free fall ($\\text{m/s}^2$)"
       ]
      ]
-    },
-    {
-     "p": "$g$ acceleration of free fall ($\\text{m/s}^2$)",
-     "f": false
     },
     {
      "p": "At the surface of the Earth $g = 9.81\\,\\text{m/s}^2$."

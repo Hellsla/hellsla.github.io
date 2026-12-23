@@ -217,7 +217,7 @@
      "f": "g2"
     },
     {
-     "p": "The numbers cannot be compared directly: for a hydropower plant the denominator is the **power of flowing water**, not the fuel power."
+     "p": "The figures cannot be compared directly: for hydropower the denominator is the **power of the flowing water**."
     }
    ],
    "right": [
@@ -477,8 +477,7 @@
    ],
    "right": [
     {
-     "img": "pics/fy3/fy3-15-scene.webp",
-     "alt": "A winter evening at home: a warm radiator under the window, snow falling outside.",
+     "fig": "kalvo/room",
      "f": false
     }
    ],
