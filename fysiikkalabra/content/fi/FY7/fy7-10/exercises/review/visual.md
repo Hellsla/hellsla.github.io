@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 238e593134987e6b
-SCOPE: delta numbers,teacher-figure from dc09b0ce9519b96f base 146d1b7
+CONTENT-HASH: 6c4ef90044441b83
 
 ## Blocking
 
 ## Polish
-- [Minor] 10-13 protractor figure: the incident ray at 50° falls between the printed 40 and 60 marks, so the reader must interpolate; the task text says so, fine. Optional only.
+- [Minor] exercises.json, two-mirror mistake feedback — "Toisen peilin normaali on eri suuntaan kuin ensimmäisen." — write "Toisen peilin normaali osoittaa eri suuntaan kuin ensimmäisen."
 
 ## Checked
-- Delta, hash current. Opened L3-1280-5 and -6 (10-22: Kaava is now a five-row aligned block, = signs aligned, arctan fraction and n_ka fraction well set; Sijoitus sum shown as a single aligned row "…= 5,3205," then n_ka row; layout survived).
-- Opened L2-1280-3 (10-13 protractor figure: new image legible, scale numbers readable, rays distinct, half-cylinder and labels clear) and L2-1280-4 (its solution, unchanged).
-- Contact-5 and contact-6 for surrounding pages.
-- Hash identical at start and end.
+- contact-5, contact-6; open-exercises-1280-4; open-exercises-L2-1280-10 (the 0,5° accuracy sentence renders, layout intact).
+- New mistake feedbacks and the changed option feedback are not shown in any capture; read from the diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

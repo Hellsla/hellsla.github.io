@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fe3e5b97c9a9210c
+CONTENT-HASH: 277c8c172a6fb87f
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim-1280 — the View select sits below the sliders it swaps — place it first.
-- [Minor] inquiry.json howto — "In the transformer you adjust the turns of the coils" — "In the transformer view you adjust the numbers of turns of the coils and the load resistance."; move the two View sentences to the start.
+- none
 
 ## Checked
-- Own captures of the experiment 1 area from preview/en/fy7-8.html at 390 and 1280: the Initial state box now reads "view = power line", matching the select; no page errors.
-- Also opened: review/shots exp-koe-1-390-1, lab-1280, sim-390, theory-1280-3 (changed sentence, formulas, graph intact).
-- The review/shots experiment captures predate the lang change (still "linja"); the box was judged from the rebuilt preview.
-- Transformer view and other changed wording: judged in the previous round, not reopened.
+- Delta: fy7-8 contact-3.png and theory-1280-2.png: the reworded transmission-loss paragraph sits beside its grid figure, photo and next figure intact.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

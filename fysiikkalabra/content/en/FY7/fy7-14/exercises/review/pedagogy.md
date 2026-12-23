@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 67c743be0344cb80
+CONTENT-HASH: 41d36c46590baf53
 
 ## Blocking
+(none)
 
 ## Polish
-- content/en/FY7/fy7-14/exercises/exercises.json:336 — "The result has same order of magnitude" lacks the article (carried over from the previous report); write "The result has the same order of magnitude".
+(none)
 
 ## Checked
-- Delta only: solutions.md L3-04 c) reflectance changed from 5.8 % to 5.7 %.
-- 5.7 % agrees with the exact thin-film maximum (5.67 %) for indices 1.00, 1.47 and 1.33; the minimum 2.0 % matches.
-- "Almost three times as strongly" still holds (5.7 : 2.0 is about 2.8).
-- The fi and fi-easy solutions give the same 5,7 %.
-- Figures and drawings: teacher approval only, no content change to judge.
-- Language checked: en. Hash 67c743be0344cb80 at start and end.
+- Delta only: common-mistake feedback added; values match the slips (no refractive index, single crossing, wrong condition, first stripe).
+- Feedback asks the student to examine each surface or condition, without giving the answer.
+- The "same order of magnitude" article is fixed (earlier polish).
+- Solution now gives 1.50 wavelengths with three figures.
+- Language checked: en. Hash 41d36c46590baf53 at start and end.

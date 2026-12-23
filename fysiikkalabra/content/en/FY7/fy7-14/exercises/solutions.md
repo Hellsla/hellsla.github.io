@@ -44,7 +44,7 @@
 **Principle:** The more the refractive indices at an interface differ, the stronger the reflected wave is. When the waves reflected from the upper and lower surfaces of the coating are equally strong, they can cancel each other completely.
 
 At normal incidence this happens when the refractive index of the coating is the square root of the refractive index of the lens material, as stated in the chapter: then $1.00 : n_\text{c} = n_\text{c} : n_\text{plastic}$.
-**Formula:** $$\begin{aligned} \frac{1{,}00}{n_\text{c}} &= \frac{n_\text{c}}{n_\text{plastic}} \\ n_\text{c}^2 &= n_\text{plastic} \\ n_\text{c} &= \sqrt{n_\text{plastic}} \end{aligned}$$
+**Formula:** $$\begin{aligned} \frac{1.00}{n_\text{c}} &= \frac{n_\text{c}}{n_\text{plastic}} \\ n_\text{c}^2 &= n_\text{plastic} \\ n_\text{c} &= \sqrt{n_\text{plastic}} \end{aligned}$$
 **Conversions:** Not needed: the refractive indices have no unit.
 **Substitution:** $n_\text{c} = \sqrt{1.60} = 1.2649$
 **Answer:** $1.26$, three significant figures like the refractive index $1.60$.

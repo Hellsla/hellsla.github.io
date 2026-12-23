@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 73950f664ba92b5a
+CONTENT-HASH: bc8035089b049989
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] task 12-17 at 768 px — figures in the 2x2 grid still sit at different heights because the option texts differ in length; align figures to the card bottom.
-- [Minor] incident angle drawn about 45 deg, task says 50 deg from the normal; say schematic in the description.
+- none
 
 ## Checked
-delta round 2: own rebuild (build.py fy7-12) and captures of task 12-17 at 360 and 768 px (element and 2x figure crops). Reflected ray is symmetric to the incident ray, base drawing equal in all four, ilma/vesi LaTeX, no overflow, solution open fits the card.
+- Delta: fy7-12 (fi) open-exercises captures at 1280 px, every solution open (montages: 12-9 to 12-24): 1,42 minimum, R_min, reworded acceptance-angle and laser tasks, 12-19 feedback; no clipping.
+- Captures predate only the `$…$` wrapping of hidden feedback strings (stamp equals the HEAD hash; git diff shows nothing else).
+- Other feedback strings read in the packet diff: natural Finnish.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 20dc8e9a28091f31
+CONTENT-HASH: 654d5b6aaf98c946
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-- templates/inquiry.js:44 (seen in fy7-11 koe-2) — if the student records an incidence angle below the suggested range (α1 = 30°, A = 60°), the violet cell prints the literal word "null" (the sim now returns null when a colour cannot leave; verified in the fi preview). The listed angles 40°–80° are unaffected and the readout explains the case. Show a dash for null (shared template).
+- content/fi/FY7/fy7-11/inquiry.json:143 — 'Kun n sin α3 lähestyy ykköstä' does not say why that matters — add 'eli toisen pinnan taitekulma $\alpha_4$ lähestyy $90^\circ$'.
 
 ## Checked
-- Change since the previous PASS (git diff of lesson sources): sim.js now returns null instead of 0 for a colour that cannot leave the prism; nothing else in the fi lesson changed.
-- The sim readout then states that some colours are reflected back and shows no false 0° deviation (code and preview).
-- On-load sim capture: prism, rays, labels, readout legible at 390 px; suggested experiment settings give numbers in both columns.
-- Learning path, predictions, experiments, staged example, checks and exit ticket are unchanged; opening question answered only after commitment.
+- Delta: the feedback now says what the 42° is measured from.
+- The model answer no longer relies on the critical angle, which is taught only in the next chapter.
+- Rest of the lesson unchanged since the previous PASS.
+- Language checked: fi. Hash unchanged at start and end.
