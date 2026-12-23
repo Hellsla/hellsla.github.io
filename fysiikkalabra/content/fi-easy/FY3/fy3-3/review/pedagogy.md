@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 51b86036523c51e3
+CONTENT-HASH: 6411a5652582cd39
 
 ## Blocking
 None.
 
 ## Polish
-- `content/fi-easy/FY3/fy3-3/inquiry.json:382` — pilkun jälkeen iso alkukirjain ("$k = …$, Paine") — "$k = …$. Paine on nolla, kun …".
-- `content/fi-easy/FY3/fy3-3/inquiry.json:144` — ennen tasaantumista kirjaaminen sanoo vain "Simulaatio ei anna mitattavaa arvoa" (sama suomeksi, yhteinen teksti) — "Odota hetki. Paine ei ole vielä tasaantunut."
-- `content/fi-easy/FY3/fy3-3/inquiry.json:136` — mikään tehtävä ei käytä nopeushistogrammia — lisää kokeeseen 1: "Katso myös, miten nopeudet ja keskinopeus muuttuvat, kun lämpötila muuttuu."
+- `content/fi-easy/FY3/fy3-3/inquiry.json:280` — as an answer to "Where is the error?" this option reads as a description of what was done, although the student did no addition — "Paineeseen pitäisi lisätä lämpötilan nousu: …".
 
 ## Checked
-- Muuttunut teksti (eri nopeudet, lämpötila määrää keskinopeuden) on oikein, selkeää ja vastaa histogrammia.
-- Simulaatio 390 ja 1280 px: säätimet, histogrammin nimiöt ja lukemat näkyvät, mikään ei leikkaudu.
-- Koe 1 (390 px): alkutila, lukittu tilavuus ja kaksi kirjausta (300 K, 600 K) antavat paineet noin 95 ja 205 sekä nopeudet 1,00 ja 1,41; koe voi kumota ennusteet 1 ja 3.
-- Polku: ilmiö, ennusteet, koe, johtopäätös, teoria, vaiheistettu esimerkki, tarkistukset; alun kysymykseen vastataan, vain paikan tavoitteet.
-- Väärien vaihtoehtojen palaute korjaa virhekäsityksen; poistumislippu testaa ydinajatusta.
-- Ydinpolku mahtuu yhteen oppituntiin. Tehtäviä ei arvioitu.
+- Diff: two speakers swapped names (Cem now correct, Bea the heat-substance claim); no other text refers to the names.
+- Etsi virhe: the correct option no longer gives away itself by carrying the worked ratio and result; the calculation is in its feedback, shown after commitment.
+- The removed "no error" option: the prompt asks where the error is, so nothing refers to it; three options remain, each wrong one with repairing feedback.
+- The task is optional; the core path and workload are unchanged.
+- Transfer hint: comma corrected to a full stop; reads correctly.
+- lesson.md change is marked in the packet as approved by the teacher; not reviewed here.
+- Delta only; captures and simulation not reopened.

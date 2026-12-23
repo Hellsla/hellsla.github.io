@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1f4beb723ae7fe57
+CONTENT-HASH: eb38e3cb843d1a1c
 
 ## Blocking
 None.
 
 ## Polish
-- `lessons/FY3/fy3-3/sim.js` (English readout and canvas) — shows decimal commas ("V = 1,0 dm³", "v = 1,00·v300K") beside "1.0 dm³" in the same readout and "1.00" in the feedback — use a decimal point in English.
-- `content/en/FY3/fy3-3/inquiry.json:144` — "wait a couple of seconds", but recording earlier only says "The simulation gives no value to measure" (same in Finnish; shared text) — say that the pressure is still settling.
-- `content/en/FY3/fy3-3/inquiry.json:136` — no task uses the speed histogram (as in Finnish) — add to experiment 1: "Watch also how the speed distribution and the mean speed change with temperature."
-- `content/en/FY3/fy3-3/lesson.md` "Limits of the model" — one dense paragraph — split in two.
+- `content/en/FY3/fy3-3/inquiry.json:280` — as an answer to "Where is the error?" this option reads as a description of what was done, although the student did no addition — "The rise in temperature should be added to the pressure: …".
 
 ## Checked
-- Changed text since the last pass (model assumption: different speeds, temperature sets the mean speed) is correct, clear and matches the histogram.
-- Simulation at 390 and 1280 px: controls, histogram labels, readout in English, nothing clipped.
-- Experiment 1 at 390 px: set-up, locked volume, two records (300 K, 600 K) give about 95/208 and speed 1.00/1.41, so it can refute predictions 1 and 3.
-- Path: hook, predictions, experiment, conclusion, theory, staged example, checks, exit ticket; opening question answered, slot goals only.
-- Wrong-option feedback repairs misconceptions; exit ticket tests the core idea.
-- Core workload fits one lesson. Exercises not judged.
+- Diff: two speakers swapped names (Cem now correct, Bea the heat-substance claim); no other text refers to the names.
+- Etsi virhe: the correct option no longer gives away itself by carrying the worked ratio and result; the calculation is in its feedback, shown after commitment.
+- The removed "no error" option: the prompt asks where the error is, so nothing refers to it; three options remain, each wrong one with repairing feedback.
+- The task is optional; the core path and workload are unchanged.
+- lesson.md change is marked in the packet as approved by the teacher; not reviewed here.
+- Delta only; captures and simulation not reopened.

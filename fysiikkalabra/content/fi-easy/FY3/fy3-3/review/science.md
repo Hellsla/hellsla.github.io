@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 51b86036523c51e3
+CONTENT-HASH: 6411a5652582cd39
 
 ## Blocking
 
 ## Polish
-- content/fi-easy/FY3/fy3-3/inquiry.json:18 — "Ainoa muutos on ilman lämpötila": the pressure has changed too — e.g. "Ilmaa ei ole lisätty. Sen lämpötila on noussut."
-- content/fi-easy/FY3/fy3-3/inquiry.json:382 — "$k = …$, Paine on nolla": comma before a new sentence — full stop.
-- content/fi-easy/FY3/fy3-3/inquiry.json:225 — "$300\,\text{K}$:stä" — "$300\,\text{K}$:sta", as elsewhere in the file.
-- content/fi-easy/FY3/fy3-3/inquiry.json:395 — "kolme merkitsevää numeroa, kuten taulukon lämpötiloissa": 27 °C has two — "asteen tarkkuudella, kuten taulukon lämpötilat".
-- lang/fi-easy.json:420 `exp_no_value` (shared) — shown when recording while the pressure settles, without saying that waiting helps — add "vielä. Odota hetki."
+- content/fi-easy/FY3/fy3-3/inquiry.json:18 — the temperature is called the only change, but the pressure has changed too — "Ilmaa ei ole lisätty. Sen lämpötila on noussut." (open from the previous report)
+- content/fi-easy/FY3/fy3-3/inquiry.json:391 — three significant figures "like the temperatures in the table", but 27 °C has two — "asteen tarkkuudella" (open from the previous report).
+- content/fi-easy/FY3/fy3-3/lesson.md:48 — alt text "Asteikolla näkyvät luvut 36–39": 35 is visible too — "35–39".
 
 ## Checked
-- One script recomputed the numbers: gas table (100; 107.3; 114.6; 122.0; 129.3; 136.6), k = 0.37, θ₀ = −270.3 °C, −23.15 °C, 1.035, pred-1 2.00 and 1.41, pred-2 50 → 100, virhe 128.2, siirto 121.7, mistakes 404 and 83.8, check-2 −273.
-- Every choice item has exactly one correct option; the distractors are wrong and their feedback gives the right reason.
-- Theory conditions stated: closed rigid container, dilute gas far from liquefying; limits for liquids and solids; absolute zero is minimum energy, not no motion.
-- Sim code read: each speed scales with √T and mean square speed is 1 in model units, so the pressure expectation is T/V; the histogram range holds every particle at 100–600 K.
-- Independent port with random seeds, mean (theory): 49.8 (50), 99.5 (100), 198.5 (200); V = 2.0 dm³ 49.8 (50); V = 0.5 dm³, 600 K 395 (400).
-- After a change of T or V the sim gives no pRel until its 1.5 s window is full (read in the code; not run in a browser here); the experiment texts tell the student to wait.
-- exp-1 locks V and exp-2 locks T; simState gives the measured keys. Translated readout and axis texts say the same as the model text (different speeds, T sets the mean).
-- Extrapolation points and the kelvin-scale ticks are to scale; micro-model has equal boxes and particle counts.
+- Delta only: `pred-3` names, `virhe` options, the `check-2` hint and the photo texts in lesson.md.
+- `virhe` recomputed: p₂ = 120 kPa · 313,15/293,15 = 128,2 kPa, rise 6,8 % (text: 128 kPa, about 7 %); the student's 240 kPa and the distractor's 140 kPa are wrong.
+- `virhe`: the shortened option is still the one correct answer and names the error the prompt shows; its feedback keeps the calculation. The prompt asks "where is the error", so removing "no error" loses nothing.
+- `virhe`: the rigid closed tank is stated; the two remaining distractors are wrong and their feedback is right.
+- `pred-3`: names swapped only; faster particles, more frequent and harder hits is the one correct option; the feedback still belongs to its own option, and no other text refers to a student by name.
+- `check-2` hint: k = 100/300 per °C gives θ₀ = 27 − 300 = −273 °C; the full stop fixes the earlier polish item.
+- Nitrogen photo opened: liquid pours from the dish, so the new caption and alt text are right; the mist is condensed water droplets.
