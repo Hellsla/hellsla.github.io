@@ -196,7 +196,7 @@ def pari():
     f.tex(307, y - 30, r"\overline{F}_\text{v}", "middle", FORCE)
     f.tex(160, y + 54, r"\text{käsi vetää jousta}", "middle")
     hand(f, 470, y, -1)
-    f.arrow(462, y, 372, y, FORCE, 4, 18)
+    f.arrow(466, y, 376, y, FORCE, 4, 18)
     f.tex(417, y - 30, r"\overline{F}", "middle", FORCE)
     f.tex(470, y + 54, r"\text{jousi vetää kättä}", "middle")
     return f.svg()
