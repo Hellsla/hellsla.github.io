@@ -54,6 +54,10 @@
         {
           "value": 350.15,
           "feedback": "You added $273.15$. Going from kelvin to Celsius you subtract."
+        },
+        {
+          "value": 196.1,
+          "feedback": "The subtraction is the wrong way round. Start from $T = \\theta + 273.15$ and solve for $\\theta$."
         }
       ],
       "ratkaisu": [
@@ -808,6 +812,10 @@
         {
           "value": 40,
           "feedback": "That is the mean of the temperatures. The masses differ, so the final temperature is weighted by the larger mass."
+        },
+        {
+          "value": 44,
+          "feedback": "The masses seem to be swapped. Check which mass belongs to the hot water."
         }
       ],
       "ratkaisu": [

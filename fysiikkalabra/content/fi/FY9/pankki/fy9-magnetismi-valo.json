@@ -842,7 +842,7 @@
     "fy7-8"
    ],
    "nimi": "Siirtojohdon häviöteho",
-   "kysymys": "Voimalinjaa pitkin siirretään teho $5{,}0\\,\\text{MW}$ jännitteellä $110\\,\\text{kV}$. Johdon resistanssi on $8{,}0\\,\\Omega$. Laske johdossa lämmöksi muuttuva häviöteho kilowatteina.",
+   "kysymys": "Voimalinjaa pitkin siirretään teho $5{,}0\\,\\text{MW}$ jännitteellä $110\\,\\text{kV}$. Johdon resistanssi on $8{,}0\\,\\Omega$. Laske johdossa sisäenergiaksi muuttuva häviöteho kilowatteina.",
    "answer": 16.5289,
    "unit": "kW",
    "tolerance": 0.03,

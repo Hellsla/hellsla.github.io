@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 1c9ab36f0276f19a
+CONTENT-HASH: fcce277d17215056
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
 ## Blocking
 None.
+
 ## Polish
-- [Minor] s8 b: criteria "calculation" and "units_precision" both show $\theta_0 \approx -273\,{}^\circ\text{C}$ (calculation also gives it without the approximation sign); symbols $p_1, T_1, k, T_0, \theta_0$ are used consistently, no symbol serves two quantities.
+None.
+
 ## Checked
-- Changed criteria of s8 a-c and s9 a (en): all numbers carry units in LaTeX, \textsf{l}, thin spaces, decimal separator right for the language, formulas well-formed.
-- Wording of the [NEW/CHANGED] criteria matches across the three language versions.
+- Delta B 614/616: changed text read in the word diff; teacher-guide or solution text only, no figure or layout change (not screenshotted).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -261,6 +261,10 @@
         {
           "value": 3000,
           "feedback": "Here the energy was multiplied by the time. Power is energy divided by time."
+        },
+        {
+          "value": 0.008333,
+          "feedback": "The division is the wrong way round. Power tells how much energy is converted in one second."
         }
       ],
       "ratkaisu": [
@@ -438,6 +442,10 @@
         {
           "value": 0.69,
           "feedback": "Here the number was divided instead of multiplied. One kilowatt-hour is $3.6\\,\\text{MJ}$, so the $\\text{kWh}$ value is multiplied by $3.6$."
+        },
+        {
+          "value": 9000000,
+          "feedback": "You gave the energy in joules. The answer was asked for in megajoules."
         }
       ],
       "ratkaisu": [
@@ -752,6 +760,14 @@
         {
           "value": 0.03,
           "feedback": "Here the time $15$ was not converted to seconds and the power to watts. Use $E = Pt$ in units of $\\text{W}$ and $\\text{s}$."
+        },
+        {
+          "value": 0.5,
+          "feedback": "You calculated the energy in kilowatt-hours. Convert it to megajoules."
+        },
+        {
+          "value": 1800000,
+          "feedback": "You gave the energy in joules. The answer was asked for in megajoules."
         }
       ],
       "ratkaisu": [
@@ -783,6 +799,10 @@
         {
           "value": 0.21,
           "feedback": "Here the number was divided instead of multiplied. One kilowatt-hour is $3.6\\,\\text{MJ}$, so the number is multiplied by $3.6$."
+        },
+        {
+          "value": 2700000,
+          "feedback": "You gave the energy in joules. The answer was asked for in megajoules."
         }
       ],
       "ratkaisu": [
@@ -954,6 +974,14 @@
         {
           "value": 29.4,
           "feedback": "This is the lifting work in kilojoules. Power is found by dividing the work by the time."
+        },
+        {
+          "value": 1472,
+          "feedback": "You gave the power in watts. The answer was asked for in kilowatts."
+        },
+        {
+          "value": 0.15,
+          "feedback": "The lifting force is the weight of the load, not its mass. What is missing from the expression for work?"
         }
       ],
       "ratkaisu": [

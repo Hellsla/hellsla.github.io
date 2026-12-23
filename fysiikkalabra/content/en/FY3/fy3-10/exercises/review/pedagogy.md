@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2df36472e10b6147
+CONTENT-HASH: c0e8c9bc56dece84
+
 ## Blocking
-(none)
+- none
+
 ## Polish
-(none)
+- fy3-10-L2-10 text: the task asks to estimate n and only then defines the order of magnitude; optional: say that the order of magnitude of n is asked.
+
 ## Checked
-- Delta: only one distractor feedback in L2-10 changed.
-- Dropping "n = 41 mol" fixes my earlier polish point: the feedback no longer assumes one fixed room, while it still shows why volume matters.
-- The feedback still names the misconception (ignoring V) and repairs it ("even a closet").
-- Nothing else touched; the earlier pass stands.
+- Only the changed sentence in the task text of fy3-10-L2-10 was reviewed: the factor-3 rule is clear, the student can apply it, it does not give the answer away, and it agrees with the stated answer and its solution.

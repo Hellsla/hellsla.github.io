@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 884d8aef8218d1b3
+CONTENT-HASH: b95e42bc25253cb1
+
 ## Blocking
 
 ## Polish
+- exercises.json:346 (fy4-4-L2-10, reason $F = mg$) — "about 26 times": 3.92·10^6 : 1.48·10^5 = 26.5 — "over 25" or "about 27" is more exact.
 
 ## Checked
-- Captures opened: none (text and formula changes only; judged from the files and the packet).
-- Every rewritten Formula step starts from Newton's second law $\Sigma F = ma$, writes the net force with signs along a stated positive direction, adds $G = mg$ or $a = \Delta v/\Delta t$ as a basic law, and solves for the unknown before substitution; the directions agree with each force diagram.
-- Lifts and crane: down positive $mg - T = ma \Rightarrow T = m(g - a) = 7479\,\text{N}$; up positive $T = m(g + a) = 1297.2\,\text{N}$ and $9028.2\,\text{N}$; scale $a = (N - mg)/m = -0.981\,\text{m/s}^2$; all unchanged.
-- Sled with friction only: $\Sigma F = -F_\mu$ with the direction of motion positive, $-F_\mu = m(v - v_0)/\Delta t \Rightarrow \Delta t = m(v_0 - v)/F_\mu = 6.67\,\text{s}$; signs consistent.
-- Trucks: $\Sigma F = m_1\Delta v/\Delta t_1 = 12\,500\,\text{N}$, $\Delta t_2 = m_2\Delta v/\Sigma F = 20\,\text{s}$.
-- $(F, a)$ with friction: $a = k(F - F_\mu)$ at $(F_1, a_1)$ gives $F_\mu = F_1 - a_1/k = 1.18\,\text{N}$, $m = 1/k = 2.01\,\text{kg}$; the new step is a correct derivation of the formula already used.
-- $(F, a)$ through the origin and $(1/m, a)$: $k = 1/m$ and $k = F$ follow from $\Sigma F = F$ without friction; $0.4975\,\text{kg}$ and $1.2\,\text{N}$ unchanged.
-- Elevator phases: $v_\text{max} = a_1\Delta t_1$, $a_3 = -0.75\,\text{m/s}^2$, $N = m(g + a_3) = 634.2\,\text{N}$, unchanged.
-- Paragraph splits in free-body diagrams, Principle and Model answer change no wording, number or claim.
-- answers.py run: every numeric answer agrees with exercises.json within rounding; answers, units and tolerances identical to content/fi; git diff origin/main touches no task text, answer, unit, tolerance, id or answers.py.
+- Delta since the version last passed: fy4-4-L2-10 was added (task, options, reasons, solution, answers.py lines), with the changed Principle. All of it was reviewed; the rest was not.
+- Recomputed: 4.0·10^5 kg · 22.2 m/s / 60 s = 1.48·10^5 N, 1.5 < 3 → 10^5 N = key and answers.py; 50…70 s gives 1.27…1.78·10^5 N, still 10^5.
+- Wrong options under the rule: 148 N → 10^2, 1.48·10^4 N → 10^4, 5.33·10^5 N (5.3 > 3) → 10^6; exactly one is correct.
+- The over-3 rule in the Principle agrees with "the factor 1.5 is below 3" in the closer calculation and in the correct option's feedback.
+- Reasons: mv = 8.9·10^6 kg·m/s is not a force; mg = 3.9·10^6 N is vertical and cancelled by the normal force; exactly one reason is correct.
+- Net force = traction minus resistances, equal to the weight of about 15 t (15.1 t): right. The task states uniform horizontal acceleration from rest.
+- answers.py runs. The hash was the same at the start and the end.

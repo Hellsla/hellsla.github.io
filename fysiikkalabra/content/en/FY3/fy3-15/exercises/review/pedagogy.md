@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7d50ade4747619cc
-SCOPE: delta added-exercise from af6e1c0f678902a1 base 7c23a78e2fbb
+CONTENT-HASH: 1072f188a6e4ddb1
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- fy3-15-L2-10 is close to L1-08 (fuel power over a day, mass of fuel) with one added efficiency step; a different context (biomass, nuclear fuel) would add variety.
-- The 10^6 t feedback says about 20 000 wagons; 1.7e6 t is about 34 000; write 'tens of thousands'.
-- The text says 'Choose the nearest value and justify by calculating'; the question sentence could be last.
+- fy3-15-L2-10: the same solution's Principle (and the feedback of the "always round up" reason in exercises.json, line 322) still says to round to the nearest power of ten (closer to 1 than to 10), while the closing sentence now uses the factor-3 rule. Same result for 1.7, but the student meets two rules; align both with the factor-3 rule.
+- solutions.md fy3-15-L2-10: "the factor 1.7" reads more easily if the mass is written as 1.7·10^3 t rather than 1700 t.
+
 ## Checked
-- Choices: errors are named and numbers check (72 t per hour, 17 000 t, 1.7e9 kg); correct 1.73e6 kg, 1728 t.
-- Reasons: the reason that leaves out efficiency gives the same order of magnitude yet is marked wrong; this tests reasoning, not the answer.
-- Solution: fuel power, day in seconds, symbolic m = P_o t / H, then substitution; reasonableness with kg/s and wagons.
-- Fits the slot (efficiency, energy chain, condensing plant).
-- Delta: only the added exercise judged; the rest is as passed. Captures not opened (judged from the packet's JSON and solution).
+Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
+- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
+- L2-10: 1.728·10^3 t has factor 1.7 < 3, so 10^3 t; the rationale is shorter and clearer than before.
+- Hash the same at start and end.
