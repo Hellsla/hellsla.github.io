@@ -45,7 +45,7 @@
     {
       "id": "fy7-5-L1-05",
       "level": 1,
-      "text": "An induced voltage of $12\\,\\text{mV}$ is measured between the ends of a metal rod sliding on two rails. The distance between the rails is $0.30\\,\\text{m}$, and the magnetic flux density of the field perpendicular to the plane of the rails is $0.080\\,\\text{T}$. The rod moves perpendicular to itself. How large is the speed of the rod?",
+      "text": "An induced voltage of $12\\,\\text{mV}$ is measured between the ends of a metal rod sliding on two rails. The distance between the rails is $0.30\\,\\text{m}$, and the magnetic flux density of the field perpendicular to the plane of the rails is $0.080\\,\\text{T}$. The rod moves perpendicular to its own length. How large is the speed of the rod?",
       "answer": 0.5,
       "unit": "m/s",
       "tolerance": 0.02

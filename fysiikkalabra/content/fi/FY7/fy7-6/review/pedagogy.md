@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 83e629cd45d55d44
+CONTENT-HASH: 85a47d1933e65089
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json:49 — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper and aluminium ordering before the student commits — move it to the feedback.
+- lesson.md:ring figure — the force arrows now lie mostly on top of the magnet, and only a short tip shows beyond its end at 390 px — a somewhat longer arrow would make the direction of F easier to see.
+- inquiry.json:ennuste-putket — (carried) "Kupari johtaa sähköä paremmin kuin alumiini" nearly gives away the copper and aluminium order before the student commits — move it to the feedback.
 
 ## Checked
-- Delta only: "at ordinary speeds" added to the speed dependence of the braking force, in the brake paragraph and the summary; both places agree.
-- The qualifier reads naturally and fits the following near-standstill sentence; no new concept the student needs, nothing disclosed early.
-- Exercises not judged here.
+- Ring figure: forces start on the magnet, repulsion and attraction directions correct, labels clear.
+- Tube figure: weight and braking force start on the magnet, equal length, labels outside the tube, distinct from the green B arrows.
+- Simulation at 390 and 1280 px (copper, mid-fall): arrows touch the magnet, labels clear of the tube, howto text still matches.
+- Path, predictions before evidence, experiments, staged example, transfer task, checks and exit ticket: no new finding.
+- Captures made with Node Playwright from the existing preview (ring, tube, sim only); screenshot.py and build.py lack Python modules here.
+- Exercises not judged.

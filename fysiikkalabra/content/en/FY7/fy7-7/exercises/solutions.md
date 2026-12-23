@@ -244,15 +244,15 @@ The peak value of graph D is correct, but its period is $40\,\text{ms}$: the num
 
 ## fy7-7-L2-08
 **Given:** the simulation ([PhET – Faraday's Law](https://phet.colorado.edu/en/simulations/faradays-law)) with a bar magnet, a coil, a bulb and a voltmeter without numerical values; in the example of part c) the number of turns $N = 4$, the change of the flux through one turn $\Delta\Phi = 0.25\,\text{mWb}$ and the durations of the push $\Delta t_1 = 2.0\,\text{s}$ and $\Delta t_2 = 0.50\,\text{s}$
-**Find:** a) when a voltage is induced in the coil; b) the effect of the speed and the direction of motion; c) the explanation of the observations and the magnitude of the average voltage $|e_\text{ka}|$ in millivolts for both durations; d) how the alternating voltage arises and how energy is converted in a generator
+**Find:** a) when a voltage is induced in the coil; b) the effect of the speed and the direction of motion; c) the explanation of the observations and the magnitude of the average voltage $|e_\text{avg}|$ in millivolts for both durations; d) how the alternating voltage arises and how energy is converted in a generator
 **Principle:** By the law of induction, a voltage is produced in a coil only when the magnetic flux through the coil changes (chapter *Electromagnetic induction*). The magnitude of the voltage depends on the rate of change of the flux and on the number of turns, not on the size of the flux.
 
 The meter of the simulation shows only the direction and the deflection of the needle, so the observations are qualitative and the numbers of part c) are assumptions of the task.
 
 In the example the change of the flux is the same both times, so only the time taken by the change differs.
-**Formula:** $e_\text{ka} = -N\dfrac{\Delta\Phi}{\Delta t}$, so the magnitude is $|e_\text{ka}| = \dfrac{N \cdot |\Delta\Phi|}{\Delta t}$
+**Formula:** $e_\text{avg} = -N\dfrac{\Delta\Phi}{\Delta t}$, so the magnitude is $|e_\text{avg}| = \dfrac{N \cdot |\Delta\Phi|}{\Delta t}$
 **Conversions:** $\Delta\Phi = 0.25\,\text{mWb} = 0.25 \cdot 0.001\,\text{Wb} = 0.00025\,\text{Wb}$. The result is converted into millivolts: $1\,\text{V} = 1000\,\text{mV}$.
-**Substitution:** Slow push: $|e_\text{ka}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{2.0\,\text{s}} = 0.00050\,\text{V} = 0.50\,\text{mV}$. Fast push: $|e_\text{ka}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{0.50\,\text{s}} = 0.0020\,\text{V} = 2.0\,\text{mV}$
+**Substitution:** Slow push: $|e_\text{avg}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{2.0\,\text{s}} = 0.00050\,\text{V} = 0.50\,\text{mV}$. Fast push: $|e_\text{avg}| = \dfrac{4 \cdot 0.00025\,\text{Wb}}{0.50\,\text{s}} = 0.0020\,\text{V} = 2.0\,\text{mV}$
 **Part a):** The observations are the student's own. Example observations from the simulation on 16 November 2026: when the magnet is at rest, the needle is at zero and the bulb is dark.
 
 This is so both far from the coil and inside the coil. The needle deflects and the bulb lights only when the magnet moves relative to the coil. A voltage is therefore induced when the magnet moves, not because the magnet is near.

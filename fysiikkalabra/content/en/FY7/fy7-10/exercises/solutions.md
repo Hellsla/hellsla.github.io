@@ -173,7 +173,7 @@
 **Conversions:** Not needed: the angles are in degrees and the refractive indices have no unit.
 **Substitution:** $n = \dfrac{1.00 \cdot \sin 45.0^\circ}{\sin 28.0^\circ} = 1.506$; $n_\text{max} = \dfrac{\sin 45.5^\circ}{\sin 27.5^\circ} = 1.545$; $n_\text{min} = \dfrac{\sin 44.5^\circ}{\sin 28.5^\circ} = 1.469$; $\Delta n = \dfrac{1.545 - 1.469}{2} = 0.038$
 **Answer:** $\Delta n \approx 0.038$, two significant figures; an uncertainty is given with one or two significant figures, so the result is $n = 1.51 \pm 0.04$.
-**Reasonableness:** The relative uncertainty is $0.038 : 1.506 = 0.025 = 2.5\,\%$. A reading of $0.5^\circ$ in the angle of refraction affects the relative value of the sine by about $1.6\,\%$ and in the angle of incidence by about $0.9\,\%$, in total about $2.5\,\%$, so the uncertainty is of the same order of magnitude. The tabulated refractive index of acrylic, $1.49$, is between $1.469$ and $1.545$.
+**Reasonableness:** The relative uncertainty is $0.038 : 1.506 = 0.025 = 2.5\,\%$. A reading uncertainty of $0.5^\circ$ in the angle of refraction affects the relative value of the sine by about $1.6\,\%$ and in the angle of incidence by about $0.9\,\%$, in total about $2.5\,\%$, so the uncertainty is of the same order of magnitude. The tabulated refractive index of acrylic, $1.49$, is between $1.469$ and $1.545$.
 
 ## fy7-10-L3-04
 **Given:** depth of the object $d = 60.0\,\text{cm}$, viewing angles $\alpha_2 = 10.0^\circ;\ 20.0^\circ;\ 30.0^\circ;\ 40.0^\circ$ and apparent depths $h' = 44.9;\ 43.8;\ 42.0;\ 39.6\,\text{cm}$, refractive index of air $n_2 = 1.00$

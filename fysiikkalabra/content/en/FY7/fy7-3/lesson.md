@@ -2,7 +2,7 @@
 
 > **Why** can the magnet of a scrapyard crane lift a tonne of scrap car into the air and drop it at the press of a button, when a fridge magnet never lets go?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a scrapyard crane. From the end of the boom of the crane a round grey electromagnet hangs on chains; it holds a rusty scrap car by its bottom and lifts it off a heap of scrap. In the background are heaps of scrap and the sky." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a scrapyard crane. From the end of the boom of the crane a round grey electromagnet hangs on chains; it holds a rusty scrap car against its underside and lifts it off a heap of scrap. In the background are heaps of scrap and the sky." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-3-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
@@ -128,7 +128,7 @@ magnetic flux density of a long solenoid :: B = \mu_0 \frac{N I}{l}
 ```
 where $N$ is the number of turns of the coil, $I$ the current (A) and $l$ the length of the coil (m). The field depends on the turn density $N : l$, that is, on how many turns there are per metre, and not on the thickness of the coil. The formula holds when the coil is much longer than it is wide and has only air inside it. At the ends of the coil the field is about half of its value at the centre, and an iron core makes the field many times stronger.
 
-<svg data-fig="coil-dims" viewBox="0 0 600 330" role="img" aria-label="Schematic figure, not to scale: a coil seen from the side. The coil has N turns of copper wire over a length l. A current I, marked with a purple arrow, flows from the ends of the wire. Inside the coil a green arrow points along the axis; its label B is on the left of the coil, level with the arrow." style="max-width:100%;font-size:24px">
+<svg data-fig="coil-dims" viewBox="0 0 600 330" role="img" aria-label="Schematic figure, not to scale: a coil seen from the side. The coil has N turns of copper wire over a length l. A current I, marked with a purple arrow, flows through the ends of the wire. Inside the coil a green arrow points along the axis; its label B is on the left of the coil, level with the arrow." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-3-coil-dims.webp" x="0" y="1.2" width="597" height="338.3" preserveAspectRatio="none"/>
   <foreignObject x="73" y="135.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\overline{B}$</div></foreignObject>
   <foreignObject x="60" y="253.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>

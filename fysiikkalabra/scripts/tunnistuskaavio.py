@@ -193,56 +193,68 @@ def sign_lines(row):
     return [rf"\text{{{s[:k]}}}", rf"\text{{{s[k + 1:]}}}"]
 
 
-def _text_height(row):
-    return SIGN_H * len(sign_lines(row)) + LINE_H + (0 if _inline(row) else PILL_H + 4)
+def _pill(law, mid):
+    """The pill's height and where the law's centre goes from the pill's. KaTeX's line box hangs low in it (a subscript or a
+    fraction's denominator reaches the foot): with `mid` the law is raised, and a fraction gets a taller pill."""
+    if not mid: return PILL_H, 1
+    return (PILL_H + 4, -1) if re.search(r"\\[td]?frac", law) else (PILL_H, -0.5)
 
 
-def row_height(row):
-    return max(IC, _text_height(row)) + 2 * RPAD
+def _text_height(row, mid=False):
+    ph = _pill(row[2], mid)[0]
+    return SIGN_H * len(sign_lines(row)) + LINE_H + (ph - PILL_H if _inline(row) else ph + 4)
 
 
-def _row(f, row, x0, y, h):
+def row_height(row, mid=False):
+    return max(IC, _text_height(row, mid)) + 2 * RPAD
+
+
+def _row(f, row, x0, y, h, slack=0, mid=False):
     sign, choice, law, pw, icon = row
     f.add(f'<g transform="translate({n(x0)},{n(y + (h - IC) / 2)})">'); icon(f); f.add("</g>")
     inline, lines = _inline(row), sign_lines(row)
-    tx, ty = x0 + IC + IGAP, y + (h - _text_height(row)) / 2
+    ph, dy = _pill(law, mid)
+    tx, ty = x0 + IC + IGAP, y + (h - _text_height(row, mid)) / 2
     held = figlib.TEXTS, figlib.DECIMAL                  # the lines are in the page's language already
     figlib.TEXTS, figlib.DECIMAL = {}, "{,}"
     try:
-        for k, line in enumerate(lines): f.tex(tx, ty + SIGN_H * (k + 0.5), line, "start", INK, size=18, w=RTW)
+        for k, line in enumerate(lines): f.tex(tx, ty + SIGN_H * (k + 0.5), line, "start", INK, size=18, w=RTW + slack)
     finally: figlib.TEXTS, figlib.DECIMAL = held
     ty += SIGN_H * len(lines)
     cy = ty + LINE_H / 2
     cw = choice_width(row)
     f.tex(tx, cy, choice, "start", MUTED, size=17, w=cw if inline else RTW)
-    px, py = (tx + cw + 8, cy) if inline else (tx, ty + LINE_H + 2 + PILL_H / 2)
-    f.rect(px, py - PILL_H / 2, pw, PILL_H, G, None, 0, 7)
-    f.tex(px + pw / 2, py + 1, law, "middle", WHITE, size=17, w=pw - 8)
+    px, py = (tx + cw + 8, cy) if inline else (tx, ty + LINE_H + 2 + ph / 2)
+    f.rect(px, py - ph / 2, pw, ph, G, None, 0, 7)
+    f.tex(px + pw / 2, py + dy, law, "middle", WHITE, size=17, w=pw - 8)
 
 
 def row_width(cols): return 2 * RM + cols * RCW + (cols - 1) * RGAP
 
 
-def rivit(fid, aria, title, question, rows, cols=1):
+def rivit(fid, aria, title, question, rows, cols=1, slack=0, qsize=17, mid=False):
     """The compact chart as one <svg class="fig-rows{cols}">: the question as a heading row (one line from two columns
     on, two lines in one column), a hairline under it, then the rows in `cols` columns in reading order (1 2 3 / 4 5 6)
-    with a hairline under each; the rows of a line are as tall as the tallest of them."""
+    with a hairline under each; the rows of a line are as tall as the tallest of them. The boxes of the texts are estimates:
+    where the built page measures a heading or a sign a few units wider (test_tunnistuskaavio.py), `slack` widens those boxes
+    without moving anything; `qsize` sets the question smaller where one column cannot hold it in a language; `mid` centres the
+    laws in their pills (_pill)."""
     assert cols in (1, 2, 3), "one column, two for a tablet or three for a wide screen (B 301, 3)"
     W = row_width(cols)
     head = 52 if cols == 1 else 30
     groups = [rows[k:k + cols] for k in range(0, len(rows), cols)]
-    hs = [max(row_height(r) for r in g) for g in groups]
+    hs = [max(row_height(r, mid) for r in g) for g in groups]
     ys = [head + sum(hs[:k]) for k in range(len(groups))]
     f = Fig(fid if cols == 1 else f"{fid}-{cols}", ys[-1] + hs[-1] + 2, aria, width=W, size=19, cls=f"fig-rows{cols}")
     if cols == 1:
-        f.tex(RM, 13, title, "start", INK, w=RCW); f.tex(RM, 37, question, "start", MUTED, size=17, w=RCW)
+        f.tex(RM, 13, title, "start", INK, w=RCW); f.tex(RM, 37, question, "start", MUTED, size=qsize, w=RCW)
     else:
         tw = math.ceil(visible_len(translate(title)) * 19 * 0.56 + 10)
-        f.tex(RM, 13, title, "start", INK, w=tw); f.tex(RM + tw + 6, 14, question, "start", MUTED, size=17, w=W - 2 * RM - tw - 6)
+        f.tex(RM, 13, title, "start", INK, w=tw + slack); f.tex(RM + tw + 6, 14, question, "start", MUTED, size=qsize, w=W - 2 * RM - tw - 6)
     hair = lambda x, y, w: f.add(f'<path d="M{n(x)},{n(y)} h{n(w)}" fill="none" stroke="#e3dccb" stroke-width="1" {HAIR}/>')
     hair(RM, head - 0.5, W - 2 * RM)
     for g, y, h in zip(groups, ys, hs):
         for c, r in enumerate(g):
             x = RM + c * (RCW + RGAP)
-            _row(f, r, x, y, h); hair(x, y + h - 0.5, RCW)
+            _row(f, r, x, y, h, slack, mid); hair(x, y + h - 0.5, RCW)
     return f.svg()

@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Heat power through a structure",
+ "variantit": {
+  "teho": {
+   "tilanne": {
+    "seina": "An outer wall of a house has the U-value $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ and the area $A={{ala}}\\,\\text{m}^2$. It is ${{ts}}\\,{}^\\circ\\text{C}$ inside and $-{{tu}}\\,{}^\\circ\\text{C}$ outside.",
+    "ikkuna": "A window has the U-value $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ and the area $A={{ala}}\\,\\text{m}^2$. It is ${{ts}}\\,{}^\\circ\\text{C}$ inside and $-{{tu}}\\,{}^\\circ\\text{C}$ outside.",
+    "ovi": "A front door has the U-value $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ and the area $A={{ala}}\\,\\text{m}^2$. It is ${{ts}}\\,{}^\\circ\\text{C}$ inside and $-{{tu}}\\,{}^\\circ\\text{C}$ outside.",
+    "katto": "The roof of a house has the U-value $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ and the area $A={{ala}}\\,\\text{m}^2$. It is ${{ts}}\\,{}^\\circ\\text{C}$ inside and $-{{tu}}\\,{}^\\circ\\text{C}$ outside."
+   },
+   "kysymys": "How much heat power passes out through the structure? Give the answer in watts.",
+   "ratkaisu": [
+    "**Given and asked.** Asked: the heat power $P$. Given: $A={{ala}}\\,\\text{m}^2$, inside ${{ts}}\\,{}^\\circ\\text{C}$ and outside $-{{tu}}\\,{}^\\circ\\text{C}$. The U-value is: $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$",
+    "**Principle.** The U-value tells how much heat power passes per square metre and per degree of temperature difference.",
+    "**Equation.** $P=UA\\Delta T$.",
+    "**Conversions.** $\\Delta T={{ts}}\\,{}^\\circ\\text{C}-(-{{tu}}\\,{}^\\circ\\text{C})=({{ts}}+{{tu}})\\,\\text{K}$",
+    "**Substitution.** $P={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}\\cdot {{ala}}\\,\\text{m}^2\\cdot({{ts}}+{{tu}})\\,\\text{K}$",
+    "**Answer.** $P\\approx {{a}}\\,\\text{W}$ (three significant figures).",
+    "**Check.** The larger the U-value, area and temperature difference, the larger the power."
+   ]
+  }
+ },
+ "virheet": {
+  "erotus": "It is below zero outside, so the temperature difference is the sum of the two magnitudes.",
+  "ilman-alaa": "The area is missing. The U-value is the power per square metre and per degree."
+ }
+}

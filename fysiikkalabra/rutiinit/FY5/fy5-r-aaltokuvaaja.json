@@ -1,0 +1,489 @@
+{
+ "v": 1,
+ "id": "fy5-r-aaltokuvaaja",
+ "kurssi": "FY5",
+ "luvut": [
+  "fy5-10"
+ ],
+ "taito": "aallon-kuvaaja",
+ "siemen": 20261709,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "nopeus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-valokuva.png",
+   "muuttujat": {
+    "f": {
+     "yksikko": "Hz",
+     "sn": 3
+    },
+    "lam": {
+     "yksikko": "m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "naru",
+     "alue": {
+      "f": [
+       "1.10",
+       "8.00"
+      ],
+      "lam": [
+       "1.5",
+       "1.5"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f * lam",
+    "yksikko": "m/s",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puolikas",
+     "kaava": "f * lam / 2"
+    },
+    {
+     "id": "jaettu",
+     "kaava": "f / lam"
+    }
+   ]
+  },
+  {
+   "id": "nopeus-b",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-valokuva-b.png",
+   "muuttujat": {
+    "f": {
+     "yksikko": "Hz",
+     "sn": 3
+    },
+    "lam": {
+     "yksikko": "m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "naru",
+     "alue": {
+      "f": [
+       "1.10",
+       "8.00"
+      ],
+      "lam": [
+       "2.0",
+       "2.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f * lam",
+    "yksikko": "m/s",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puolikas",
+     "kaava": "f * lam / 2"
+    },
+    {
+     "id": "jaettu",
+     "kaava": "f / lam"
+    }
+   ]
+  },
+  {
+   "id": "nopeus-c",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-valokuva-c.png",
+   "muuttujat": {
+    "f": {
+     "yksikko": "Hz",
+     "sn": 3
+    },
+    "lam": {
+     "yksikko": "m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "naru",
+     "alue": {
+      "f": [
+       "1.10",
+       "8.00"
+      ],
+      "lam": [
+       "2.5",
+       "2.5"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "f * lam",
+    "yksikko": "m/s",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puolikas",
+     "kaava": "f * lam / 2"
+    },
+    {
+     "id": "jaettu",
+     "kaava": "f / lam"
+    }
+   ]
+  },
+  {
+   "id": "taajuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-valokuva.png",
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "lam": {
+     "yksikko": "m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "naru",
+     "alue": {
+      "v": [
+       "2.00",
+       "12.0"
+      ],
+      "lam": [
+       "1.5",
+       "1.5"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / lam",
+    "yksikko": "Hz",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puolikas",
+     "kaava": "v / (lam / 2)"
+    },
+    {
+     "id": "kerrottu",
+     "kaava": "v * lam"
+    }
+   ]
+  },
+  {
+   "id": "taajuus-b",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-valokuva-b.png",
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "lam": {
+     "yksikko": "m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "naru",
+     "alue": {
+      "v": [
+       "2.00",
+       "12.0"
+      ],
+      "lam": [
+       "2.0",
+       "2.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / lam",
+    "yksikko": "Hz",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puolikas",
+     "kaava": "v / (lam / 2)"
+    },
+    {
+     "id": "kerrottu",
+     "kaava": "v * lam"
+    }
+   ]
+  },
+  {
+   "id": "taajuus-c",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy5/rutiini-valokuva-c.png",
+   "muuttujat": {
+    "v": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "lam": {
+     "yksikko": "m",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "naru",
+     "alue": {
+      "v": [
+       "2.00",
+       "12.0"
+      ],
+      "lam": [
+       "2.5",
+       "2.5"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v / lam",
+    "yksikko": "Hz",
+    "sn": 2,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "puolikas",
+     "kaava": "v / (lam / 2)"
+    },
+    {
+     "id": "kerrottu",
+     "kaava": "v * lam"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "f": "3.40",
+    "lam": "1.5"
+   },
+   "vastaus": "5.1"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "f": "1.20",
+    "lam": "1.5"
+   },
+   "vastaus": "1.8"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "f": "8.00",
+    "lam": "1.5"
+   },
+   "vastaus": "12"
+  },
+  {
+   "variantti": "nopeus",
+   "syote": {
+    "f": "5.15",
+    "lam": "1.5"
+   },
+   "vastaus": "7.7"
+  },
+  {
+   "variantti": "nopeus-b",
+   "syote": {
+    "f": "3.40",
+    "lam": "2.0"
+   },
+   "vastaus": "6.8"
+  },
+  {
+   "variantti": "nopeus-b",
+   "syote": {
+    "f": "1.20",
+    "lam": "2.0"
+   },
+   "vastaus": "2.4"
+  },
+  {
+   "variantti": "nopeus-b",
+   "syote": {
+    "f": "8.00",
+    "lam": "2.0"
+   },
+   "vastaus": "16"
+  },
+  {
+   "variantti": "nopeus-b",
+   "syote": {
+    "f": "5.15",
+    "lam": "2.0"
+   },
+   "vastaus": "10"
+  },
+  {
+   "variantti": "nopeus-c",
+   "syote": {
+    "f": "3.40",
+    "lam": "2.5"
+   },
+   "vastaus": "8.5"
+  },
+  {
+   "variantti": "nopeus-c",
+   "syote": {
+    "f": "1.20",
+    "lam": "2.5"
+   },
+   "vastaus": "3.0"
+  },
+  {
+   "variantti": "nopeus-c",
+   "syote": {
+    "f": "8.00",
+    "lam": "2.5"
+   },
+   "vastaus": "20"
+  },
+  {
+   "variantti": "nopeus-c",
+   "syote": {
+    "f": "5.15",
+    "lam": "2.5"
+   },
+   "vastaus": "13"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "v": "4.20",
+    "lam": "1.5"
+   },
+   "vastaus": "2.8"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "v": "2.00",
+    "lam": "1.5"
+   },
+   "vastaus": "1.3"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "v": "12.0",
+    "lam": "1.5"
+   },
+   "vastaus": "8.0"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "v": "7.35",
+    "lam": "1.5"
+   },
+   "vastaus": "4.9"
+  },
+  {
+   "variantti": "taajuus-b",
+   "syote": {
+    "v": "4.20",
+    "lam": "2.0"
+   },
+   "vastaus": "2.1"
+  },
+  {
+   "variantti": "taajuus-b",
+   "syote": {
+    "v": "2.00",
+    "lam": "2.0"
+   },
+   "vastaus": "1.0"
+  },
+  {
+   "variantti": "taajuus-b",
+   "syote": {
+    "v": "12.0",
+    "lam": "2.0"
+   },
+   "vastaus": "6.0"
+  },
+  {
+   "variantti": "taajuus-b",
+   "syote": {
+    "v": "7.35",
+    "lam": "2.0"
+   },
+   "vastaus": "3.7"
+  },
+  {
+   "variantti": "taajuus-c",
+   "syote": {
+    "v": "4.20",
+    "lam": "2.5"
+   },
+   "vastaus": "1.7"
+  },
+  {
+   "variantti": "taajuus-c",
+   "syote": {
+    "v": "2.00",
+    "lam": "2.5"
+   },
+   "vastaus": "0.80"
+  },
+  {
+   "variantti": "taajuus-c",
+   "syote": {
+    "v": "12.0",
+    "lam": "2.5"
+   },
+   "vastaus": "4.8"
+  },
+  {
+   "variantti": "taajuus-c",
+   "syote": {
+    "v": "7.35",
+    "lam": "2.5"
+   },
+   "vastaus": "2.9"
+  }
+ ]
+}

@@ -138,7 +138,7 @@ The eddy currents heat the metal and brake the rotation in accordance with Lenz'
 ### e)
 **Given:** power of the light $P_\text{lamp} = 3.0\,\text{W}$, efficiency of the dynamo $\eta = 60\,\% = 0.60$, speed $v = 5.236\,\text{m/s}$ (part b) and air resistance and rolling resistance together about $10\,\text{N}$
 **Find:** the extra braking force $F$ of the dynamo and its significance
-**Principle:** The dynamo converts the cyclist's work into electrical energy. The light receives the fraction of the power taken by the dynamo given by the efficiency, so the power taken by the dynamo is $P_\text{lamp} : \eta$.
+**Principle:** The dynamo converts the cyclist's work into electrical energy. The efficiency gives the fraction of the dynamo's input power that reaches the light, so the power taken by the dynamo is $P_\text{lamp} : \eta$.
 
 When the braking force acts on a wheel moving at speed $v$, the power of the work it does is $P = Fv$, as in an eddy-current brake.
 **Formula:** $$\begin{aligned} \eta &= \dfrac{P_\text{lamp}}{P_\text{in}} \\ P_\text{in} &= \dfrac{P_\text{lamp}}{\eta} \\ P_\text{in} &= Fv \\ Fv &= \dfrac{P_\text{lamp}}{\eta} \\ F &= \dfrac{P_\text{lamp}}{\eta v} \end{aligned}$$

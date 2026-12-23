@@ -127,7 +127,7 @@ The thickness is $1.2$ times as great, and $1.2 \cdot 532\,\text{nm}$ is $638.4\
 
 ## fy7-14-L2-03
 **Given:** refractive index of the coating $n = 1.38$, of the glass $1.52$, wavelength $\lambda = 520\,\text{nm}$, normal incidence
-**Find:** the thickness $d$ of the second thinnest destructive coating, in nanometres
+**Find:** the thickness $d$ of the second thinnest coating giving destructive interference, in nanometres
 **Principle:** Both reflections invert the wave ($1.00 \to 1.38 \to 1.52$), so the inversions cancel each other, and the waves weaken each other when $2nd = (k + \tfrac{1}{2})\lambda$. The thinnest coating is $k = 0$, so the second thinnest is given by $k = 1$.
 **Formula:** $$\begin{aligned} 2nd &= (k + \tfrac{1}{2})\lambda \\ k = 1:\ 2nd &= \tfrac{3}{2}\lambda \\ d &= \frac{3\lambda}{4n} \end{aligned}$$
 **Conversions:** Not needed: the wavelength and the thickness are both in nanometres.

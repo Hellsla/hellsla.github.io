@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "nimi": "Series resistor of an LED",
+ "variantit": {
+  "resistanssi": {
+   "tilanne": "An LED is connected to a ${{U}}\\,\\text{V}$ source. The LED voltage is ${{ud}}\\,\\text{V}$ and the current must be ${{I}}\\,\\text{mA}$.",
+   "kysymys": "What series resistance is needed?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $U_\\text{D}={{ud}}\\,\\text{V}$ and $I={{I}}\\,\\text{mA}$. Asked: the resistance $R$.",
+    "**Principle.** In a series circuit the source voltage is shared between the resistor and the LED.",
+    "**Formula.** $U_R=U-U_\\text{D}$ and $R=\\dfrac{U-U_\\text{D}}{I}$",
+    "**Conversion.** $1\\,\\text{mA}=10^{-3}\\,\\text{A}$",
+    "**Substitution.** $R=\\dfrac{ {{U}}\\,\\text{V}-{{ud}}\\,\\text{V} }{ {{I}}\\cdot 10^{-3}\\,\\text{A} }$",
+    "**Answer.** $R={{a}}\\,\\Omega$. The data give the answer {{sn}} significant figures.",
+    "**Check.** The voltage across the resistor is smaller than the source voltage."
+   ],
+   "kuva_alt": "Circuit diagram: a source U, a series resistor R and an LED with voltage U_D."
+  },
+  "virta": {
+   "tilanne": "An LED and a ${{R}}\\,\\Omega$ series resistor are connected to a ${{U}}\\,\\text{V}$ source. The LED voltage is ${{ud}}\\,\\text{V}$.",
+   "kysymys": "What current flows through the LED, in milliamperes?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U={{U}}\\,\\text{V}$, $U_\\text{D}={{ud}}\\,\\text{V}$ and $R={{R}}\\,\\Omega$. Asked: the current $I$.",
+    "**Principle.** The resistor voltage is the source voltage minus the LED voltage, and the current is the same in series.",
+    "**Formula.** $I=\\dfrac{U-U_\\text{D}}{R}$",
+    "**Conversion.** $1\\,\\text{A}=1000\\,\\text{mA}$",
+    "**Substitution.** $I=\\dfrac{ {{U}}\\,\\text{V}-{{ud}}\\,\\text{V} }{ {{R}}\\,\\Omega }$",
+    "**Answer.** $I={{a}}\\,\\text{mA}$. The data give the answer {{sn}} significant figures.",
+    "**Check.** A larger resistor gives a smaller current."
+   ],
+   "kuva_alt": "Circuit diagram: a source U, a series resistor R and an LED with voltage U_D."
+  }
+ },
+ "virheet": {
+  "resistanssi-ei-vahennysta": "Subtract the LED voltage from the source voltage: $U_R=U-U_\\text{D}$.",
+  "resistanssi-lisays": "The LED voltage is subtracted, not added.",
+  "virta-ei-vahennysta": "Subtract the LED voltage before dividing."
+ }
+}
