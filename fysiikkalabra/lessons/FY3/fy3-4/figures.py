@@ -18,7 +18,7 @@ def pressure_area():
         top = ground - bh
         f.tex(cx, 24, title, "middle")
         f.rect(cx - bw / 2, top, bw, bh, COPPER, INK, 2.5, 3)
-        f.arrow(cx, top - 62, cx, top - 3, HOT, 4, 18)                  # equal force arrows, equal length; a force is red (teacher 2026-11-11)
+        f.arrow(cx, top - 60, cx, top - 1, HOT, 4, 18)                  # equal force arrows, equal length; a force is red (teacher 2026-11-11)
         f.tex(cx + 14, top - 34, "F", "start", HOT)
         f.line(cx - bw / 2, ground + 1, cx + bw / 2, ground + 1, HEAT, 6)  # the contact area
         by = ground + 36                                                # bracket marking the area A
