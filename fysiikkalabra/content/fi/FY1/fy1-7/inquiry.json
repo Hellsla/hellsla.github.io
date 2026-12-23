@@ -183,7 +183,7 @@
       "feedback": "Kun tilavuus on nolla, kokonaismassa on silti $42{,}1\\,\\text{g}$, ja suhteet $m_\\text{yht} : V$ ovat $2{,}9$, $1{,}8$, $1{,}5$ ja $1{,}3\\,\\text{g/cm}^3$, eli ne eivät ole vakioita. Verrannollisessa riippuvuudessa suora kulkisi origon kautta."
      },
      {
-      "text": "Ei ole suoraan verrannollinen: massa kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\\,\\text{g}$.",
+      "text": "Kokonaismassa ei ole suoraan verrannollinen: se kasvaa tasaisesti, mutta tyhjän mittalasin massa on noin $42\\,\\text{g}$.",
       "correct": true,
       "feedback": "Oikein. Lisäykset ovat $15{,}8$, $15{,}6$, $16{,}1$ ja $15{,}5\\,\\text{g}$. Tilavuus ja massa riippuvat toisistaan lineaarisesti: $m_\\text{yht} = \\rho V + m_0$. Suoran kulmakerroin $$\\begin{aligned} &(105{,}1 - 42{,}1)\\,\\text{g} \\\\ &: 80\\,\\text{cm}^3 \\\\ &\\approx 0{,}79\\,\\text{g/cm}^3 \\end{aligned}$$ on nesteen tiheys, ja suoran ja pystyakselin leikkauskohta $m_0 \\approx 42\\,\\text{g}$ on mittalasin massa."
      },
