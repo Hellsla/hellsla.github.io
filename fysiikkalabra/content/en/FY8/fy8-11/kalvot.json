@@ -406,13 +406,13 @@
      "f": false
     },
     {
-     "p": "The nucleons of the products are bound more tightly: the mass decreases, and the energy corresponding to the difference is released."
+     "p": "The products’ nucleons are bound more tightly: mass decreases, and the matching energy is released."
     },
     {
      "p": "One gram of uranium-235 contains $2.56 \\cdot 10^{21}$ nuclei. If all of them undergo fission and each releases $200\\,\\text{MeV}$, the energy released is about ${n:miksi-E-GJ:2}\\,\\text{GJ}$."
     },
     {
-     "p": "In burning, the bonds of electrons change (**eV**); in a nuclear reaction the energies are **millions of eV** per reaction."
+     "p": "Burning changes electron bonds (**eV**); a nuclear reaction releases **millions of eV**."
     }
    ],
    "right": [

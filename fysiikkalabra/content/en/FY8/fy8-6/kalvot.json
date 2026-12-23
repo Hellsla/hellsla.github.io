@@ -8,10 +8,10 @@
 
     {"type": "ennusta", "id": "ennuste1", "title": "Six LEDs, the same voltage. How do the currents differ?", "cols": "c46",
      "left": [
-       {"p": "The voltage between the terminals of each LED is $2.20\\,\\text{V}$ (the protective resistors are left out of the picture).", "f": false},
+       {"p": "Each LED has $2.20\\,\\text{V}$ across it (protective resistors not drawn).", "f": false},
        {"p": "**A** The same current flows through all of them.", "f": false},
-       {"p": "**B** The current of the red one is the greatest, and those of the blue and violet ones are almost zero.", "f": false},
-       {"p": "**C** The currents of the blue and violet ones are the greatest, and that of the red one the smallest.", "f": false},
+       {"p": "**B** Red has the greatest current; blue and violet almost none.", "f": false},
+       {"p": "**C** Blue and violet have the greatest currents, red the smallest.", "f": false},
        {"answer": "**B.** $2.20\\,\\text{eV}$ is enough for a red photon (about $2.0\\,\\text{eV}$) but not for a blue one (about $2.6\\,\\text{eV}$)."}
      ],
      "right": [{"fig": "kalvo/six", "f": false}],

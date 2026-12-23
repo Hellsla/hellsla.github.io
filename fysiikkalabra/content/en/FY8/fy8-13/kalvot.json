@@ -39,13 +39,13 @@
 
     {"type": "muistiinpano", "id": "painotettu", "title": "Equivalent dose and effective dose",
      "left": [
-       {"p": "**Type of radiation** taken into account: $H_\\text{T} = w_\\text{R} D_\\text{T}$", "f": false},
+       {"p": "**Radiation type**: $H_\\text{T} = w_\\text{R} D_\\text{T}$", "f": false},
        {"p": "$w_\\text{R}$: gamma, X-ray and beta radiation $1$, alpha radiation $20$, neutrons $2.5$–$20$", "f": false},
-       {"p": "**Sensitivity of tissues** taken into account:"},
+       {"p": "**Tissue sensitivity**:"},
        {"math": "H_\\text{E} = w_{\\text{T}1} H_{\\text{T}1} + w_{\\text{T}2} H_{\\text{T}2} + \\ldots", "main": true},
-       {"p": "The unit is the sievert, $\\text{Sv}$. $H_\\text{E}$ estimates the long-term cancer risk of small doses for an average person, not anyone's individual risk."}
+       {"p": "Unit: sievert, $\\text{Sv}$. $H_\\text{E}$ estimates an average person’s long-term cancer risk from small doses, not an individual’s."}
      ],
-     "right": [{"fig": "kalvo/weights", "f": false}, {"p": "$H_\\text{T}$ equivalent dose of the tissue, $D_\\text{T}$ absorbed dose of the tissue, $H_\\text{E}$ effective dose, $w_\\text{T}$ tissue weighting factor", "f": false}],
+     "right": [{"fig": "kalvo/weights", "f": false}, {"p": "$H_\\text{T}$ equivalent and $D_\\text{T}$ absorbed tissue dose, $H_\\text{E}$ effective dose, $w_\\text{T}$ weighting factor", "f": false}],
      "notes": "The weighting factors are agreed rounded values (ICRP 2007). The tissue factors add up to 1."},
 
     {"type": "tilanne", "id": "radon", "title": "Radon: an invisible gas from the bedrock",
