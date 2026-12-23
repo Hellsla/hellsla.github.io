@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d3ee1af09f79b345
+CONTENT-HASH: e61997c5044876b3
 
 ## Blocking
 
 ## Polish
+- [Minor] exercises.json 12-11 (value 31.22) feedback — "vain ensimmäisestä päässyttä säteilyä" is a compact participle phrase for S2 readers — "Toinen este heikentää vain sitä säteilyä, joka pääsi ensimmäisen esteen läpi."
 
 ## Checked
-- Delta only (commit af5450bb): the reworded answer paragraph on significant figures.
-- Own 390 px clip of the opened answer step (rebuilt preview): $1530\,\text{min}^{-1}$, $\sqrt{1215} \approx 35$ and $50\,\text{min}^{-1}$ render; short clear sentences, no clipping or overflow (page width 390 px).
-- The full screenshot set was not taken; nothing outside this passage was judged.
+- Delta only, fi-easy: the new mistake feedback on 12-1, 12-3, 12-4, 12-7 (two), 12-10 and 12-11 (three).
+- Own captures from the rebuilt preview: nine wrong values entered and checked, task card shot at 390 px and 1280 px (18 card states, viewed as two contact grids).
+- All messages appear inside their own card and wrap cleanly in short plain sentences; no clipping, no page overflow, no page errors.
+- Solutions, figures and the rest of the set were not opened or judged.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

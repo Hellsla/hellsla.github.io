@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 43c972323ddebaa0
+CONTENT-HASH: e61997c5044876b3
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md, L3-07 Formula — the nested fraction $\dfrac{\ln R_0/R}{\ln 2}$ is set small in the aligned block; acceptable, untouched layout.
-- [Minor] solutions.md — units as stacked fractions in running text (carried over, untouched text).
-- [Minor] No true 390 px capture of opened solutions; phone wrapping rests on check_layout.py.
+- [Minor] exercises.json 12-7 (value 1125) and 12-10 feedback — "counts" and "meter", while the tasks say "pulses" and "GM counter" — use "pulses" and "counter" ("How many pulses does the counter record in one minute?").
 
 ## Checked
-- Diff read: only decimal commas changed to decimal points in two solutions (L2-09 and L3-07), as required for English.
-- Opened fy8-12-open-exercises-L2-1280-12 (substitution rows aligned, 2.5 and 0.17678, answer box) and fy8-12-open-exercises-L3-1280-13 (formula block, substitution chain, 67.73 → 68, reasonableness): no clipping, consistent decimal point, units upright with thin spaces.
-- Captures are newer than solutions.md; no figure changed.
+- Delta only, en: the new mistake feedback on 12-1, 12-3, 12-4, 12-7 (two), 12-10, 12-11 (three), and the reworded significant-figures paragraph of 12-7.
+- Own captures from the rebuilt preview: nine wrong values entered and checked, cards at 390 px and 1280 px (two contact grids); 12-7 with answer and solution open at 390 px and 1280 px.
+- Messages wrap inside their cards; decimal points correct; no KaTeX errors, page errors or page overflow. Figures and the rest of the set not judged.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5
