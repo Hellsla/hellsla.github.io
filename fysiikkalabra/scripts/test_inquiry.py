@@ -643,7 +643,25 @@ try:
 except Exception as ex:
     print("skipped browser tests:", ex); print(f"\n{passed} passed, {failed} failed, browser part skipped"); sys.exit(1 if failed else 0)
 
-url = (ROOT / "preview/fy3-2.html").as_uri()
+# the page the browser part drives: a copy of fy3-2 as it was before B 686 (teacher 2026-12-23: the first prediction is
+# required and experiment 2 stays in view), so the optional box and the "one task in view" behaviour stay tested; the chapter
+# itself is tested by the generic run
+pilot = pathlib.Path(tempfile.mkdtemp())
+for n in ("templates", "lang", "yo", "curriculum.json", "competencies.json", "glossary.json"):
+    src = ROOT / n
+    if src.is_dir(): shutil.copytree(src, pilot / n)
+    elif src.exists(): shutil.copy(src, pilot / n)
+shutil.copytree(folder, pilot / "content/fi/FY3/fy3-2", ignore=shutil.ignore_patterns("review", "packet-*"))
+shutil.copytree(ROOT / "lessons/FY3/fy3-2", pilot / "lessons/FY3/fy3-2", ignore=shutil.ignore_patterns("__pycache__"))
+shutil.copytree(ROOT / "assets/pics", pilot / "assets/pics")
+_d = json.loads((pilot / "content/fi/FY3/fy3-2/inquiry.json").read_text())
+next(x for x in _d["activities"] if x["id"] == "pred-1")["optional"] = True
+next(x for x in _d["activities"] if x["id"] == "exp-2").pop("core", None)
+(pilot / "content/fi/FY3/fy3-2/inquiry.json").write_text(json.dumps(_d, ensure_ascii=False))
+r = subprocess.run([PY, ROOT / "scripts/build.py", "fy3-2"], capture_output=True, text=True, cwd=ROOT, env={**os.environ, "FYSIIKKALABRA_ROOT": str(pilot)})
+check("the browser pilot builds", r.returncode == 0, why(r))
+shutil.copy(pilot / "preview/fy3-2.html", ROOT / "preview/fy3-2-pilotti.html")   # beside the site's own files (vendor, scripts, pictures)
+url = (ROOT / "preview/fy3-2-pilotti.html").as_uri()
 with sync_playwright() as pw:
     b = launch(pw)
     pg = b.new_page(viewport={"width": 1280, "height": 900})
