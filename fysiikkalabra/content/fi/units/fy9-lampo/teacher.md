@@ -2,7 +2,7 @@
 
 - **0–5 min, Pohdinta.** Lumi juomavedeksi nuotiolla. Opiskelijat arvioivat parin kanssa sanallisesti, kumpi vie enemmän energiaa: kilon lumen sulattaminen vai saman veden kuumentaminen kiehuvaksi. Vastausta ei anneta vielä: se on teoriatiivistelmän Kaava-osassa ($Q = sm = 334\,\text{kJ}$ ja $Q = cm\Delta T = 419\,\text{kJ}$, lumen lämmittäminen nollaan asteeseen vain noin $21\,\text{kJ}$).
 - **5–15 min, Ennusta (lähtötasotesti).** Kuusi kysymystä yksin, ilman muistiinpanoja. Opiskelijat kirjoittavat vihkoon väärin menneiden kysymysten numerot.
-- **15–25 min, Tutki.** Jääpalan lämpenemiskäyrä pareittain: kumpikin lukee käyrästä yhden vaiheen ajan ja lämpötilat, ja pari laskee jään ominaislämpökapasiteetin. Pura yhdessä: miksi käyrässä on vaakasuora osa ja miksi jään osa on jyrkempi kuin veden.
+- **15–25 min, Tutki.** Jääpalan lämpenemiskäyrä pareittain: kumpikin lukee käyrästä yhden vaiheen energian ja lämpötilat, ja pari laskee jään ominaislämpökapasiteetin. Pura yhdessä: miksi käyrässä on vaakasuora osa ja miksi jään osa on jyrkempi kuin veden.
 - **25–35 min, Teoriatiivistelmä.** Käy tunnistuskaavio ja lämpenemiskäyrä läpi. Kysy kunkin rivin kohdalla yksi arkinen esimerkki opiskelijoilta. Palaa Pohdintaan.
 - **35–55 min, Sovella.** Neljä monivalintaa pareittain (noin $6\,\text{min}$), sitten neljä laskua yksin. Nopeat jatkavat ilman vihjeitä, hitaat käyttävät vihjeitä yksi kerrallaan.
 - **55–65 min, Tarkista osaamisesi ja exit ticket.** Yksin. Selitystehtävä arvioidaan itse kriteerien avulla.
