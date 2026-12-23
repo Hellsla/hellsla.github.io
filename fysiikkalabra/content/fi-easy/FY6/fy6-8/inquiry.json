@@ -167,11 +167,13 @@
       "measure": [
         {
           "key": "I",
-          "label": "I (A)"
+          "label": "I (A)",
+          "decimals": 3
         },
         {
           "key": "U",
-          "label": "U (V)"
+          "label": "U (V)",
+          "decimals": 3
         }
       ],
       "min": 3,
@@ -244,11 +246,13 @@
       "measure": [
         {
           "key": "I",
-          "label": "I (A)"
+          "label": "I (A)",
+          "decimals": 3
         },
         {
           "key": "U",
-          "label": "U (V)"
+          "label": "U (V)",
+          "decimals": 3
         }
       ],
       "min": 3
@@ -298,11 +302,13 @@
       "measure": [
         {
           "key": "I",
-          "label": "I (A)"
+          "label": "I (A)",
+          "decimals": 3
         },
         {
           "key": "U",
-          "label": "U (V)"
+          "label": "U (V)",
+          "decimals": 3
         }
       ],
       "min": 3
