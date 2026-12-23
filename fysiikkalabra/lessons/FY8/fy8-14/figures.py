@@ -130,7 +130,7 @@ def sadehoito():
             "kautta kehon läpi. Keilat leikkaavat vain kasvaimen kohdalla, joten kasvain saa viiden keilan annoksen, "
             "5 kertaa 0,40 graytä eli 2,0 graytä. Terve kudos keilan varrella saa vain yhden keilan annoksen, noin 0,40 graytä.")
     T = (252, 180)
-    f.add(f'<ellipse cx="250" cy="184" rx="168" ry="112" fill="{TISSUE}" stroke="{INK}" stroke-width="2.5"/>')
+    f.add(f'<ellipse cx="250" cy="184" rx="130" ry="112" fill="{TISSUE}" stroke="{INK}" stroke-width="2.5"/>')
     for k in range(5):
         a = math.radians(-90 + 72 * k); ux, uy = math.cos(a), math.sin(a); px, py = -uy, ux
         L1, L2, wb = 146, 140, 17

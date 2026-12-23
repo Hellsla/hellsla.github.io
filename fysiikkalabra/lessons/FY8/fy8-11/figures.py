@@ -156,9 +156,11 @@ def reaktori():
     # condenser and sea water
     f.path("M395,226 L395,280", stroke=MUTED, w=6)
     f.rect(350, 280, 90, 50, COLD_LIGHT, INK, 3, 8)
-    f.arrow(440, 300, 560, 300, COLD, 5, 16)
-    f.tex(452, 336, r"\text{merivesi}", "start", COLD)
-    f.path("M350,305 L300,305 L300,262", stroke=COLD, w=5)
+    f.arrow(560, 292, 442, 292, COLD, 5, 16)          # sea water in
+    f.arrow(440, 318, 560, 318, COLD, 5, 16)          # sea water out
+    f.tex(452, 350, r"\text{merivesi}", "start", COLD)
+    f.path("M350,305 L326,305 L326,245 L312,245", stroke=MUTED, w=6)   # feed water back, the secondary circuit
+    f.arrow(316, 245, 301, 245, MUTED, 6, 14)
     return f.svg()
 
 

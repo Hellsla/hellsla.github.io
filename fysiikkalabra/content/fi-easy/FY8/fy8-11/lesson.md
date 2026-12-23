@@ -134,7 +134,7 @@ Reaktoria pystytään säätämään, koska pieni osa neutroneista vapautuu vast
   <foreignObject x="205" y="315.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{höyrystin}$</div></foreignObject>
   <foreignObject x="442" y="113.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{turbiini}$</div></foreignObject>
   <foreignObject x="421" y="235.5" width="158" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{generaattori}$</div></foreignObject>
-  <foreignObject x="452" y="321.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{merivesi}$</div></foreignObject>
+  <foreignObject x="452" y="335.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$\text{merivesi}$</div></foreignObject>
 </svg>
 
 ### Fuusio
