@@ -246,12 +246,13 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "Luin vastuksen suoralta kaksi kaukana toisistaan olevaa pistettä, sovitin suoran laskimella tai laskin mittauspisteiden $U : I$ -arvot.",
+       "tag": "graph",
        "points": 1,
        "detail": "Kulmakerroin luetaan suoralta, esimerkiksi pisteistä $(0;\\ 0)$ ja $(300\\,\\text{mA};\\ 5{,}4\\,\\text{V})$."
       },
       {
-       "text": "Laskin resistanssin suoralta luettujen jännite-eron ja virtaeron suhteena $R = \\Delta U : \\Delta I$.",
+       "text": "Laskin resistanssin suhteena $\\Delta U : \\Delta I$, sovitetun suoran kulmakertoimena tai $U : I$ -arvojen keskiarvona.",
        "tag": "graph",
        "points": 1
       },
@@ -592,7 +593,7 @@
      },
      "criteria": [
       {
-       "text": "Kirjoitin, että sähköisen voiman työ $eU$ muuttuu liike-energiaksi: $eU = \\tfrac{1}{2}mv^2$.",
+       "text": "Kirjoitin yhtälön, josta nopeus saadaan: $eU = \\tfrac{1}{2}mv^2$, tai $a = \\tfrac{eE}{m}$ ja $v^2 = 2ad$.",
        "tag": "math",
        "points": 1,
        "detail": "Sähköinen voima tekee ioniin työn $eU$, joka muuttuu liike-energiaksi: $eU = \\tfrac{1}{2}mv^2$."
@@ -821,7 +822,7 @@
        "points": 1
       },
       {
-       "text": "Vertasin lopun ja alun virtaa ja kirjoitin, että jännite laskee lopussa yli kaksi kertaa niin nopeasti kuin alussa.",
+       "text": "Vertasin lopun ja alun virtaa lukuarvoilla ja yhdistin vertailun siihen, että jännite laskee lopussa nopeammin.",
        "tag": "concept",
        "points": 1
       }
@@ -964,7 +965,8 @@
      },
      "criteria": [
       {
-       "key": "graph_read",
+       "text": "Luin kulmakertoimen origon kautta kulkevalta suoralta kaukana origosta olevasta pisteestä (tai kahdesta pisteestä), tai sovitin suoran pienimmän neliösumman menetelmällä.",
+       "tag": "graph",
        "points": 1,
        "detail": "Kulmakerroin $\\approx 5{,}6 \\cdot 10^{-6}\\,\\text{N} \\cdot \\text{m}^2$, esimerkiksi suoran pisteestä $(400\\,\\text{m}^{-2};\\ 2{,}24\\,\\text{mN})$."
       },
@@ -1235,17 +1237,17 @@
      ],
      "criteria": [
       {
-       "text": "Laskin virran $12{,}8\\,\\text{V}$:n akustossa, noin $390\\,\\text{A}$, ja kirjoitin, että se ylittää sulakkeen nimellisvirran $125\\,\\text{A}$.",
+       "text": "Laskin virran $12{,}8\\,\\text{V}$:n akustossa, noin $390\\,\\text{A}$ (tarkemmin $470\\,\\text{A}$), ja kirjoitin, että se ylittää sulakkeen nimellisvirran $125\\,\\text{A}$.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Laskin, että kaapelin lämpöteho kasvaa $16$-kertaiseksi, noin $610\\,\\text{W}$:iin.",
+       "text": "Laskin kaapelin lämpötehon, noin $610\\,\\text{W}$ (tarkemmin $870\\,\\text{W}$), ja vertasin sitä c-kohdan tulokseen.",
        "tag": "math",
        "points": 1
       },
       {
-       "text": "Laskin akuston sisäisen resistanssin $0{,}50\\,\\text{m}\\Omega$ ja kirjoitin, että akuston lämpöteho pysyy samana, noin $76\\,\\text{W}$.",
+       "text": "Laskin akuston sisäisen resistanssin $0{,}50\\,\\text{m}\\Omega$ ja akuston lämpötehon, noin $76\\,\\text{W}$ (tarkemmin $110\\,\\text{W}$).",
        "tag": "transfer",
        "points": 1
       },

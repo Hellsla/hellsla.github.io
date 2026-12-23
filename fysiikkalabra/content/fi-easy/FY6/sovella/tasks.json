@@ -58,9 +58,10 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "Määritin kulmakertoimen suoralta kahdesta pisteestä, jotka ovat kaukana toisistaan ja merkitty näkyviin. Tai määritin sen laskimen suoran sovituksella.",
+              "tag": "graph",
               "points": 1,
-              "detail": "Kulmakerroin $\\dfrac{\\Delta U}{\\Delta I} \\approx -1{,}2\\,\\text{V/A}$ on luettu piirretyn suoran kahdesta pisteestä, jotka ovat kaukana toisistaan. Pisteet ovat esimerkiksi $(0{,}10\\,\\text{A};\\ 4{,}48\\,\\text{V})$ ja $(0{,}60\\,\\text{A};\\ 3{,}88\\,\\text{V})$. Kulmakerrointa ei ole luettu vierekkäisistä mittauspisteistä."
+              "detail": "Kulmakerroin $\\tfrac{\\Delta U}{\\Delta I} \\approx -1{,}2\\,\\text{V/A}$ on luettu piirretyn suoran kahdesta pisteestä, jotka ovat kaukana toisistaan. Pisteet ovat esimerkiksi $(0{,}10\\,\\text{A};\\ 4{,}48\\,\\text{V})$ ja $(0{,}60\\,\\text{A};\\ 3{,}88\\,\\text{V})$. Kulmakerrointa ei ole luettu vierekkäisistä mittauspisteistä."
             },
             {
               "key": "equation",
@@ -70,7 +71,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$R_\\text{s} = \\dfrac{0{,}60\\,\\text{V}}{0{,}50\\,\\text{A}}$ ja $E = 4{,}48\\,\\text{V} + R_\\text{s} \\cdot 0{,}10\\,\\text{A}$ tai leikkauskohta luettuna suoralta."
+              "detail": "$R_\\text{s} = \\tfrac{0{,}60\\,\\text{V}}{0{,}50\\,\\text{A}}$ ja $E = 4{,}48\\,\\text{V} + R_\\text{s} \\cdot 0{,}10\\,\\text{A}$ tai leikkauskohta luettuna suoralta. Tai: arvot suoraan sovituksesta."
             },
             {
               "key": "units_precision",
@@ -102,7 +103,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$I = \\dfrac{E}{R + R_\\text{s}}$. Vastuksen teho on $P = R I^2$ ja pariston sisällä $P_\\text{s} = R_\\text{s} I^2$. Osuus on $\\dfrac{P_\\text{s}}{P + P_\\text{s}}$."
+              "detail": "$I = \\tfrac{E}{R + R_\\text{s}}$. Vastuksen teho on $P = R I^2$ ja pariston sisällä $P_\\text{s} = R_\\text{s} I^2$. Osuus on $\\tfrac{P_\\text{s}}{P + P_\\text{s}}$."
             },
             {
               "key": "calculation",
@@ -130,7 +131,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "Ääriviivan kulmakerroin poikkeaa sovitetun suoran kulmakertoimesta $\\dfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$. Pelkän hajonnan perusteella $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$."
+              "detail": "Ääriviivan kulmakerroin poikkeaa sovitetun suoran kulmakertoimesta $\\tfrac{2 \\cdot 0{,}02\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}08\\,\\Omega$. Pelkän hajonnan perusteella $R_\\text{s} = (1{,}20 \\pm 0{,}08)\\,\\Omega$."
             },
             {
               "text": "Ehdotin parannusta, joka vähentää pariston purkautumisen vaikutusta. Virrat voi esimerkiksi mitata satunnaisessa järjestyksessä, tai sarjan voi toistaa käänteisessä järjestyksessä.",
@@ -140,7 +141,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "Jännite laski sarjan aikana noin $0{,}03\\,\\text{V}$. Siksi kulmakerroin on enintään noin $\\dfrac{0{,}03\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}06\\,\\Omega$ liian suuri. Se on samaa suuruusluokkaa kuin hajonnan $0{,}08\\,\\Omega$. $R_\\text{s}$ on noin $1{,}1\\ldots1{,}2\\,\\Omega$, ja arvo $1{,}2\\,\\Omega$ on pikemmin yläraja."
+              "detail": "Jännite laski sarjan aikana noin $0{,}03\\,\\text{V}$. Siksi kulmakerroin on enintään noin $\\tfrac{0{,}03\\,\\text{V}}{0{,}50\\,\\text{A}} = 0{,}06\\,\\Omega$ liian suuri. Se on samaa suuruusluokkaa kuin hajonnan $0{,}08\\,\\Omega$. $R_\\text{s}$ on noin $1{,}1\\ldots1{,}2\\,\\Omega$, ja arvo $1{,}2\\,\\Omega$ on pikemmin yläraja."
             }
           ]
         }
@@ -181,7 +182,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\dfrac{1}{R_\\text{r}} = \\dfrac{1}{R_\\text{A}} + \\dfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{r}$ ja $I = \\dfrac{E}{R}$. Ratkaisee kaavat ennen lukuarvoja."
+              "detail": "$\\tfrac{1}{R_\\text{r}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{r}$ ja $I = \\tfrac{E}{R}$. Ratkaisee kaavat ennen lukuarvoja."
             },
             {
               "key": "calculation",
@@ -209,12 +210,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Silmukkasääntö $E - R_\\text{k} I - U_\\text{L} = 0$ antaa lamppujen jännitteen $U_\\text{L} = E - R_\\text{k} I$. Lampun teho on $P = \\dfrac{U_\\text{L}^2}{R_\\text{A}}$."
+              "detail": "Silmukkasääntö $E - R_\\text{k} I - U_\\text{L} = 0$ antaa lamppujen jännitteen $U_\\text{L} = E - R_\\text{k} I$. Lampun teho on $P = \\tfrac{U_\\text{L}^2}{R_\\text{A}}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} U_\\text{L} &= 12{,}0\\,\\text{V} - 0{,}80\\,\\Omega \\cdot 2{,}5\\,\\text{A} \\\\ &= 10{,}0\\,\\text{V} \\end{aligned}$$ ja $P_\\text{A} = \\dfrac{(10{,}0\\,\\text{V})^2}{6{,}0\\,\\Omega} = 16{,}7\\,\\text{W}$."
+              "detail": "$$\\begin{aligned} U_\\text{L} &= 12{,}0\\,\\text{V} - 0{,}80\\,\\Omega \\cdot 2{,}5\\,\\text{A} \\\\ &= 10{,}0\\,\\text{V} \\end{aligned}$$ ja $P_\\text{A} = \\tfrac{(10{,}0\\,\\text{V})^2}{6{,}0\\,\\Omega} = 16{,}7\\,\\text{W}$."
             },
             {
               "key": "reasonableness",
@@ -265,13 +266,13 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Kolme rinnakkaista lamppua: $\\dfrac{1}{R_\\text{r}} = \\dfrac{1}{R_\\text{A}} + \\dfrac{1}{R_\\text{B}} + \\dfrac{1}{R_\\text{C}}$ ja $I = \\dfrac{E}{R_\\text{k} + R_\\text{r}}$."
+              "detail": "Kolme rinnakkaista lamppua: $\\tfrac{1}{R_\\text{r}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}} + \\tfrac{1}{R_\\text{C}}$ ja $I = \\tfrac{E}{R_\\text{k} + R_\\text{r}}$."
             },
             {
               "text": "Laskin lampun C resistanssin $4{,}0\\,\\Omega$. Laskin akustosta tulevan virran $4{,}3\\,\\text{A}$.",
               "tag": "math",
               "points": 1,
-              "detail": "$R_\\text{C} = \\dfrac{(12\\,\\text{V})^2}{36\\,\\text{W}} = 4{,}0\\,\\Omega$, $R_\\text{r} = 2{,}0\\,\\Omega$ ja $I = \\dfrac{12{,}0\\,\\text{V}}{2{,}8\\,\\Omega} = 4{,}3\\,\\text{A}$."
+              "detail": "$R_\\text{C} = \\tfrac{(12\\,\\text{V})^2}{36\\,\\text{W}} = 4{,}0\\,\\Omega$, $R_\\text{r} = 2{,}0\\,\\Omega$ ja $I = \\tfrac{12{,}0\\,\\text{V}}{2{,}8\\,\\Omega} = 4{,}3\\,\\text{A}$."
             },
             {
               "key": "conclusion",
@@ -317,12 +318,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Homogeenisessa kentässä $E = \\dfrac{U}{d}$, ja pisaraan vaikuttaa voima $F = qE$."
+              "detail": "Homogeenisessa kentässä $E = \\tfrac{U}{d}$, ja pisaraan vaikuttaa voima $F = qE$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$E = \\dfrac{60\\,000\\,\\text{V}}{0{,}20\\,\\text{m}} = 3{,}0 \\cdot 10^{5}\\,\\text{V/m}$"
+              "detail": "$E = \\tfrac{60\\,000\\,\\text{V}}{0{,}20\\,\\text{m}} = 3{,}0 \\cdot 10^{5}\\,\\text{V/m}$"
             },
             {
               "key": "units_precision",
@@ -349,19 +350,19 @@
           },
           "criteria": [
             {
-              "text": "Käytin energiaperiaatetta: sähkökentän työ $qU$ muuttuu liike-energiaksi. Kirjoitin oletuksen, että paino ja ilmanvastus jätetään pois.",
+              "text": "Käytin energiaperiaatetta tai voiman antamaa kiihtyvyyttä. Kirjoitin oletuksen, että paino ja ilmanvastus jätetään pois.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$q U = \\dfrac{1}{2} m v^2$, josta $v = \\sqrt{\\dfrac{2 q U}{m}}$. Tässä $U$ on suutinlevyn ja työkappaleen potentiaaliero."
+              "detail": "$q U = \\tfrac{1}{2} m v^2$, josta $v = \\sqrt{\\tfrac{2 q U}{m}}$. Tässä $U$ on suutinlevyn ja työkappaleen potentiaaliero. Tai: $a = \\tfrac{F}{m}$ ja $v = \\sqrt{2ad}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} qU &= 6{,}0 \\cdot 10^{-13}\\,\\text{C} \\cdot 6{,}0 \\cdot 10^{4}\\,\\text{V} \\\\ &= 3{,}6 \\cdot 10^{-8}\\,\\text{J} \\end{aligned}$$ ja $v = \\sqrt{\\dfrac{2 \\cdot 3{,}6 \\cdot 10^{-8}\\,\\text{J}}{4{,}0 \\cdot 10^{-10}\\,\\text{kg}}}$."
+              "detail": "$$\\begin{aligned} qU &= 6{,}0 \\cdot 10^{-13}\\,\\text{C} \\cdot 6{,}0 \\cdot 10^{4}\\,\\text{V} \\\\ &= 3{,}6 \\cdot 10^{-8}\\,\\text{J} \\end{aligned}$$ ja $v = \\sqrt{\\tfrac{2 \\cdot 3{,}6 \\cdot 10^{-8}\\,\\text{J}}{4{,}0 \\cdot 10^{-10}\\,\\text{kg}}}$."
             },
             {
               "key": "units_precision",
@@ -412,7 +413,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Coulombin laki pistemäisille varauksille: $F = k\\dfrac{q_1 q_2}{r^2}$."
+              "detail": "Coulombin laki pistemäisille varauksille: $F = k\\tfrac{q_1 q_2}{r^2}$."
             },
             {
               "key": "calculation",
@@ -461,17 +462,17 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Kondensaattorin energia on $E = \\dfrac{1}{2} C U^2$."
+              "detail": "Kondensaattorin energia on $W = \\tfrac{1}{2} C U^2$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Muunnos $330\\,\\mu\\text{F} = 330 \\cdot 10^{-6}\\,\\text{F}$. Sitten $$\\begin{aligned} E &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (300\\,\\text{V})^2 \\end{aligned}$$."
+              "detail": "Muunnos $330\\,\\mu\\text{F} = 330 \\cdot 10^{-6}\\,\\text{F}$. Sitten $$\\begin{aligned} W &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (300\\,\\text{V})^2 \\end{aligned}$$."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$E \\approx 14{,}9\\,\\text{J}$ (kolme merkitsevää numeroa)"
+              "detail": "$W \\approx 14{,}9\\,\\text{J}$ (kolme merkitsevää numeroa)"
             }
           ]
         },
@@ -482,7 +483,7 @@
           "text": "Kuinka suuri energia siirtyi salamaan? Kuinka suuri osa varastoidusta energiasta tämä on? Vertaa osuutta jännitteen suhteelliseen pienenemiseen ja selitä ero.",
           "answer": [
             {
-              "name": "E",
+              "name": "W",
               "value": 6.86,
               "unit": "J",
               "tolerance": 0.03
@@ -496,25 +497,25 @@
           ],
           "criteria": [
             {
-              "text": "Laskin salamaan siirtyneen energian kondensaattorin energian muutoksena ennen salamaa ja sen jälkeen. En käyttänyt pelkkää jännitteen muutosta $\\Delta U$.",
+              "text": "Laskin siirtyneen energian tai sen osuuden jännitteiden neliöiden avulla. En käyttänyt pelkkää jännitteen muutosta $\\Delta U$.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\Delta E = \\dfrac{1}{2} C U_1^2 - \\dfrac{1}{2} C U_2^2$"
+              "detail": "$\\Delta W = \\tfrac{1}{2} C U_1^2 - \\tfrac{1}{2} C U_2^2$ Tai: osuus $= 1 - \\left(\\tfrac{U_2}{U_1}\\right)^2$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} E_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta E &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7{,}99\\,\\text{J} \\end{aligned}$$ ja $$\\begin{aligned} \\Delta W &= 14{,}85\\,\\text{J} - 7{,}99\\,\\text{J} \\\\ &= 6{,}86\\,\\text{J} \\end{aligned}$$. Tai: $\\Delta W = 0{,}462 \\cdot 14{,}85\\,\\text{J} = 6{,}86\\,\\text{J}$."
             },
             {
               "text": "Vertasin energian osuutta (noin $46\\,\\%$) jännitteen pienenemiseen (noin $27\\,\\%$). Kirjoitin, että energia riippuu jännitteen neliöstä.",
               "tag": "math",
               "points": 1,
-              "detail": "Osuus on noin $46{,}2\\,\\%$, vaikka jännite pieneni vain noin $27\\,\\%$. Syy on se, että energia riippuu jännitteen neliöstä: $1 - \\left(\\dfrac{220}{300}\\right)^2 \\approx 0{,}46$."
+              "detail": "Osuus on noin $46{,}2\\,\\%$, vaikka jännite pieneni vain noin $27\\,\\%$. Syy on se, että energia riippuu jännitteen neliöstä: $1 - \\left(\\tfrac{220}{300}\\right)^2 \\approx 0{,}46$."
             }
           ]
         },
@@ -532,7 +533,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$I = \\dfrac{\\Delta Q}{\\Delta t}$, missä siirtynyt varaus on $\\Delta Q = C\\,\\Delta U$."
+              "detail": "$I = \\tfrac{\\Delta Q}{\\Delta t}$, missä siirtynyt varaus on $\\Delta Q = C\\,\\Delta U$."
             },
             {
               "key": "calculation",
@@ -542,7 +543,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "$I \\approx 26\\,\\text{A}$ ja keskiteho $\\dfrac{6{,}9\\,\\text{J}}{1{,}0\\,\\text{ms}} \\approx 6{,}9\\,\\text{kW}$. Pieni paristo ei voisi antaa näin suurta virtaa ja tehoa näin lyhyessä pulssissa. Siksi energia varastoidaan ensin kondensaattoriin."
+              "detail": "$I \\approx 26\\,\\text{A}$ ja keskiteho $\\tfrac{6{,}9\\,\\text{J}}{1{,}0\\,\\text{ms}} \\approx 6{,}9\\,\\text{kW}$. Pieni paristo ei voisi antaa näin suurta virtaa ja tehoa näin lyhyessä pulssissa. Siksi energia varastoidaan ensin kondensaattoriin."
             }
           ]
         },
@@ -550,7 +551,7 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka on perehtynyt tehtävään? Miksi myös kondensaattorin jännitteettömyyden varmistaminen kuuluu ammattilaiselle?",
+          "text": "Salamalaitteen kondensaattori on ladattu jännitteeseen $300\\,\\text{V}$. Salamaa ei ole vielä käytetty. Korjaaja irrottaa salamalaitteesta pariston ja avaa laitteen heti sen jälkeen. Arvioi, voiko laitteen avata turvallisesti heti pariston irrottamisen jälkeen. Perustele. Kuvitellaan tilanne, jossa ihminen koskettaa kondensaattoria. Ihmisen kehon resistanssi on noin $1{,}0\\,\\text{k}\\Omega$. Arvioi laskemalla, kuinka suuri virta kulkisi kehon läpi. Miksi laitteen turvallinen huolto kuuluu ammattilaiselle, joka on perehtynyt tehtävään? Miksi myös kondensaattorin jännitteettömyyden varmistaminen kuuluu ammattilaiselle?",
           "criteria": [
             {
               "text": "Kirjoitin, että kondensaattori säilyttää varauksensa ja energiansa, vaikka paristo irrotetaan. Siinä on noin $15\\,\\text{J}$ energiaa, ja sen jännite on $300\\,\\text{V}$.",
@@ -558,7 +559,7 @@
               "points": 1
             },
             {
-              "text": "Laskin virran kehon läpi: $I = \\dfrac{U}{R} = 0{,}30\\,\\text{A}$. Vertasin sitä muutamaan kymmeneen milliampeeriin, jotka voivat olla vaarallisia.",
+              "text": "Laskin virran kehon läpi: $I = \\tfrac{U}{R} = 0{,}30\\,\\text{A}$. Vertasin sitä muutamaan kymmeneen milliampeeriin, jotka voivat olla vaarallisia.",
               "tag": "math",
               "points": 1
             },

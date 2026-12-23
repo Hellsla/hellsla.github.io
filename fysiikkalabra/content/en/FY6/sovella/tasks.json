@@ -58,9 +58,10 @@
           ],
           "criteria": [
             {
-              "key": "graph_read",
+              "text": "I determined the slope from two marked points far apart on the line or with the line fit of a calculator.",
+              "tag": "graph",
               "points": 1,
-              "detail": "The slope $\\dfrac{\\Delta U}{\\Delta I} \\approx -1.2\\,\\text{V/A}$ has been read from two points of the drawn line that are far apart, for example $(0.10\\,\\text{A};\\ 4.48\\,\\text{V})$ and $(0.60\\,\\text{A};\\ 3.88\\,\\text{V})$, not from adjacent measurement points."
+              "detail": "The slope $\\tfrac{\\Delta U}{\\Delta I} \\approx -1.2\\,\\text{V/A}$ has been read from two points of the drawn line that are far apart, for example $(0.10\\,\\text{A};\\ 4.48\\,\\text{V})$ and $(0.60\\,\\text{A};\\ 3.88\\,\\text{V})$, not from adjacent measurement points."
             },
             {
               "key": "equation",
@@ -70,7 +71,7 @@
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$R_\\text{int} = \\dfrac{0.60\\,\\text{V}}{0.50\\,\\text{A}}$ and $E = 4.48\\,\\text{V} + R_\\text{int} \\cdot 0.10\\,\\text{A}$, or the intercept read from the line."
+              "detail": "$R_\\text{int} = \\tfrac{0.60\\,\\text{V}}{0.50\\,\\text{A}}$ and $E = 4.48\\,\\text{V} + R_\\text{int} \\cdot 0.10\\,\\text{A}$, or the intercept read from the line. Or: the values directly from the fit."
             },
             {
               "key": "units_precision",
@@ -102,7 +103,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$I = \\dfrac{E}{R + R_\\text{int}}$, the power of the resistor $P = R I^2$ and inside the battery $P_\\text{int} = R_\\text{int} I^2$; the fraction is $\\dfrac{P_\\text{int}}{P + P_\\text{int}}$."
+              "detail": "$I = \\tfrac{E}{R + R_\\text{int}}$, the power of the resistor $P = R I^2$ and inside the battery $P_\\text{int} = R_\\text{int} I^2$; the fraction is $\\tfrac{P_\\text{int}}{P + P_\\text{int}}$."
             },
             {
               "key": "calculation",
@@ -130,7 +131,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "The slope of an extreme line differs from that of the fitted line by $\\dfrac{2 \\cdot 0.02\\,\\text{V}}{0.50\\,\\text{A}} = 0.08\\,\\Omega$, so on the basis of the scatter alone $R_\\text{int} = (1.20 \\pm 0.08)\\,\\Omega$."
+              "detail": "The slope of an extreme line differs from that of the fitted line by $\\tfrac{2 \\cdot 0.02\\,\\text{V}}{0.50\\,\\text{A}} = 0.08\\,\\Omega$, so on the basis of the scatter alone $R_\\text{int} = (1.20 \\pm 0.08)\\,\\Omega$."
             },
             {
               "text": "I suggested an improvement that reduces the effect of the battery discharging, for example a random order of measurements or repeating the series in reverse order.",
@@ -140,7 +141,7 @@
             {
               "key": "conclusion",
               "points": 1,
-              "detail": "The voltage dropped by about $0.03\\,\\text{V}$ during the series, so the slope is at most about $\\dfrac{0.03\\,\\text{V}}{0.50\\,\\text{A}} = 0.06\\,\\Omega$ too large. This is of the same order of magnitude as the $0.08\\,\\Omega$ from the scatter, so $R_\\text{int}$ is about $1.1\\ldots1.2\\,\\Omega$ and the value $1.2\\,\\Omega$ is rather an upper limit."
+              "detail": "The voltage dropped by about $0.03\\,\\text{V}$ during the series, so the slope is at most about $\\tfrac{0.03\\,\\text{V}}{0.50\\,\\text{A}} = 0.06\\,\\Omega$ too large. This is of the same order of magnitude as the $0.08\\,\\Omega$ from the scatter, so $R_\\text{int}$ is about $1.1\\ldots1.2\\,\\Omega$ and the value $1.2\\,\\Omega$ is rather an upper limit."
             }
           ]
         }
@@ -181,7 +182,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\dfrac{1}{R_\\text{par}} = \\dfrac{1}{R_\\text{A}} + \\dfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{par}$ and $I = \\dfrac{E}{R}$ solved before the numerical values."
+              "detail": "$\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{par}$ and $I = \\tfrac{E}{R}$ solved before the numerical values."
             },
             {
               "key": "calculation",
@@ -209,12 +210,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "The loop rule $E - R_\\text{k} I - U_\\text{L} = 0$ gives the voltage of the lamps $U_\\text{L} = E - R_\\text{k} I$; the power of the lamp is $P = \\dfrac{U_\\text{L}^2}{R_\\text{A}}$."
+              "detail": "The loop rule $E - R_\\text{k} I - U_\\text{L} = 0$ gives the voltage of the lamps $U_\\text{L} = E - R_\\text{k} I$; the power of the lamp is $P = \\tfrac{U_\\text{L}^2}{R_\\text{A}}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} U_\\text{L} &= 12.0\\,\\text{V} - 0.80\\,\\Omega \\cdot 2.5\\,\\text{A} \\\\ &= 10.0\\,\\text{V} \\end{aligned}$$ and $P_\\text{A} = \\dfrac{(10.0\\,\\text{V})^2}{6.0\\,\\Omega} = 16.7\\,\\text{W}$."
+              "detail": "$$\\begin{aligned} U_\\text{L} &= 12.0\\,\\text{V} - 0.80\\,\\Omega \\cdot 2.5\\,\\text{A} \\\\ &= 10.0\\,\\text{V} \\end{aligned}$$ and $P_\\text{A} = \\tfrac{(10.0\\,\\text{V})^2}{6.0\\,\\Omega} = 16.7\\,\\text{W}$."
             },
             {
               "key": "reasonableness",
@@ -265,13 +266,13 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Three parallel lamps: $\\dfrac{1}{R_\\text{par}} = \\dfrac{1}{R_\\text{A}} + \\dfrac{1}{R_\\text{B}} + \\dfrac{1}{R_\\text{C}}$ and $I = \\dfrac{E}{R_\\text{k} + R_\\text{par}}$."
+              "detail": "Three parallel lamps: $\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}} + \\tfrac{1}{R_\\text{C}}$ and $I = \\tfrac{E}{R_\\text{k} + R_\\text{par}}$."
             },
             {
               "text": "I calculated the resistance of lamp C, $4.0\\,\\Omega$, and the current from the battery bank, $4.3\\,\\text{A}$.",
               "tag": "math",
               "points": 1,
-              "detail": "$R_\\text{C} = \\dfrac{(12\\,\\text{V})^2}{36\\,\\text{W}} = 4.0\\,\\Omega$, $R_\\text{par} = 2.0\\,\\Omega$ and $I = \\dfrac{12.0\\,\\text{V}}{2.8\\,\\Omega} = 4.3\\,\\text{A}$."
+              "detail": "$R_\\text{C} = \\tfrac{(12\\,\\text{V})^2}{36\\,\\text{W}} = 4.0\\,\\Omega$, $R_\\text{par} = 2.0\\,\\Omega$ and $I = \\tfrac{12.0\\,\\text{V}}{2.8\\,\\Omega} = 4.3\\,\\text{A}$."
             },
             {
               "key": "conclusion",
@@ -317,12 +318,12 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "In a uniform field $E = \\dfrac{U}{d}$ and the force $F = qE$ acts on the droplet."
+              "detail": "In a uniform field $E = \\tfrac{U}{d}$ and the force $F = qE$ acts on the droplet."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$E = \\dfrac{60\\,000\\,\\text{V}}{0.20\\,\\text{m}} = 3.0 \\cdot 10^{5}\\,\\text{V/m}$"
+              "detail": "$E = \\tfrac{60\\,000\\,\\text{V}}{0.20\\,\\text{m}} = 3.0 \\cdot 10^{5}\\,\\text{V/m}$"
             },
             {
               "key": "units_precision",
@@ -349,19 +350,19 @@
           },
           "criteria": [
             {
-              "text": "I used the principle of energy, in which the work $qU$ of the field becomes kinetic energy, and wrote the assumption that weight and air resistance are left out.",
+              "text": "I used the energy principle or the acceleration given by the force and wrote the assumption that weight and air resistance are left out.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$q U = \\dfrac{1}{2} m v^2$, so $v = \\sqrt{\\dfrac{2 q U}{m}}$; $U$ is the potential difference between the nozzle plate and the workpiece."
+              "detail": "$q U = \\tfrac{1}{2} m v^2$, so $v = \\sqrt{\\tfrac{2 q U}{m}}$; $U$ is the potential difference between the nozzle plate and the workpiece. Or: $a = \\tfrac{F}{m}$ and $v = \\sqrt{2ad}$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} qU &= 6.0 \\cdot 10^{-13}\\,\\text{C} \\cdot 6.0 \\cdot 10^{4}\\,\\text{V} \\\\ &= 3.6 \\cdot 10^{-8}\\,\\text{J} \\end{aligned}$$ and $v = \\sqrt{\\dfrac{2 \\cdot 3.6 \\cdot 10^{-8}\\,\\text{J}}{4.0 \\cdot 10^{-10}\\,\\text{kg}}}$."
+              "detail": "$$\\begin{aligned} qU &= 6.0 \\cdot 10^{-13}\\,\\text{C} \\cdot 6.0 \\cdot 10^{4}\\,\\text{V} \\\\ &= 3.6 \\cdot 10^{-8}\\,\\text{J} \\end{aligned}$$ and $v = \\sqrt{\\tfrac{2 \\cdot 3.6 \\cdot 10^{-8}\\,\\text{J}}{4.0 \\cdot 10^{-10}\\,\\text{kg}}}$."
             },
             {
               "key": "units_precision",
@@ -412,7 +413,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Coulomb's law for point charges: $F = k\\dfrac{q_1 q_2}{r^2}$."
+              "detail": "Coulomb's law for point charges: $F = k\\tfrac{q_1 q_2}{r^2}$."
             },
             {
               "key": "calculation",
@@ -461,17 +462,17 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "The energy of a capacitor $E = \\dfrac{1}{2} C U^2$."
+              "detail": "The energy of a capacitor $W = \\tfrac{1}{2} C U^2$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "Conversion $330\\,\\mu\\text{F} = 330 \\cdot 10^{-6}\\,\\text{F}$; $$\\begin{aligned} E &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (300\\,\\text{V})^2 \\end{aligned}$$."
+              "detail": "Conversion $330\\,\\mu\\text{F} = 330 \\cdot 10^{-6}\\,\\text{F}$; $$\\begin{aligned} W &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\\\ &\\cdot (300\\,\\text{V})^2 \\end{aligned}$$."
             },
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$E \\approx 14.9\\,\\text{J}$ (three significant figures)"
+              "detail": "$W \\approx 14.9\\,\\text{J}$ (three significant figures)"
             }
           ]
         },
@@ -482,7 +483,7 @@
           "text": "How much energy was transferred to the flash? What fraction of the stored energy is this? Compare the fraction with the relative decrease in voltage and explain the difference.",
           "answer": [
             {
-              "name": "E",
+              "name": "W",
               "value": 6.86,
               "unit": "J",
               "tolerance": 0.03
@@ -496,25 +497,25 @@
           ],
           "criteria": [
             {
-              "text": "I calculated the energy transferred to the flash by subtracting the energy after the flash from the energy before it, not from the voltage change $\\Delta U$ alone.",
+              "text": "I calculated the transferred energy or its share using the squares of the voltages, not only the change in voltage $\\Delta U$.",
               "tag": "transfer",
               "points": 1
             },
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\Delta E = \\dfrac{1}{2} C U_1^2 - \\dfrac{1}{2} C U_2^2$"
+              "detail": "$\\Delta W = \\tfrac{1}{2} C U_1^2 - \\tfrac{1}{2} C U_2^2$ Or: share $= 1 - \\left(\\tfrac{U_2}{U_1}\\right)^2$."
             },
             {
               "key": "calculation",
               "points": 1,
-              "detail": "$$\\begin{aligned} E_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7.99\\,\\text{J} \\end{aligned}$$ and $$\\begin{aligned} \\Delta E &= 14.85\\,\\text{J} - 7.99\\,\\text{J} \\\\ &= 6.86\\,\\text{J} \\end{aligned}$$."
+              "detail": "$$\\begin{aligned} W_2 &= \\dfrac{1}{2} \\cdot 330 \\cdot 10^{-6}\\,\\text{F} \\cdot (220\\,\\text{V})^2 \\\\ &= 7.99\\,\\text{J} \\end{aligned}$$ and $$\\begin{aligned} \\Delta W &= 14.85\\,\\text{J} - 7.99\\,\\text{J} \\\\ &= 6.86\\,\\text{J} \\end{aligned}$$. Or: $\\Delta W = 0.462 \\cdot 14.85\\,\\text{J} = 6.86\\,\\text{J}$."
             },
             {
               "text": "I compared the share of the energy (about $46\\,\\%$) with the drop in voltage (about $27\\,\\%$) and wrote that the energy depends on the square of the voltage.",
               "tag": "math",
               "points": 1,
-              "detail": "The fraction is about $46.2\\,\\%$, although the voltage decreased by only about $27\\,\\%$, because energy depends on the square of the voltage: $1 - \\left(\\dfrac{220}{300}\\right)^2 \\approx 0.46$."
+              "detail": "The fraction is about $46.2\\,\\%$, although the voltage decreased by only about $27\\,\\%$, because energy depends on the square of the voltage: $1 - \\left(\\tfrac{220}{300}\\right)^2 \\approx 0.46$."
             }
           ]
         },
@@ -532,7 +533,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$I = \\dfrac{\\Delta Q}{\\Delta t}$, where the transferred charge is $\\Delta Q = C\\,\\Delta U$."
+              "detail": "$I = \\tfrac{\\Delta Q}{\\Delta t}$, where the transferred charge is $\\Delta Q = C\\,\\Delta U$."
             },
             {
               "key": "calculation",
@@ -542,7 +543,7 @@
             {
               "key": "reasonableness",
               "points": 1,
-              "detail": "$I \\approx 26\\,\\text{A}$ and the average power $\\dfrac{6.9\\,\\text{J}}{1.0\\,\\text{ms}} \\approx 6.9\\,\\text{kW}$ are much larger than a small battery could supply in such a short pulse; that is why the energy is first stored in the capacitor."
+              "detail": "$I \\approx 26\\,\\text{A}$ and the average power $\\tfrac{6.9\\,\\text{J}}{1.0\\,\\text{ms}} \\approx 6.9\\,\\text{kW}$ are much larger than a small battery could supply in such a short pulse; that is why the energy is first stored in the capacitor."
             }
           ]
         },
@@ -550,7 +551,7 @@
           "id": "d",
           "kind": "word",
           "points": 4,
-          "text": "A repairer removes the battery from the flash unit and opens the unit right after that. Evaluate whether the unit can be opened safely right after the battery is removed, and justify your answer. Estimate by calculation the size of the current through the body in an imagined contact situation in which the resistance of a human body is about $1.0\\,\\text{k}\\Omega$. Why do the safe servicing of the device and making sure that the capacitor is de-energised belong to a professional trained for the task?",
+          "text": "The capacitor of the flash unit has been charged to $300\\,\\text{V}$, and no flash has been fired yet. A repairer removes the battery from the flash unit and opens the unit right after that. Evaluate whether the unit can be opened safely right after the battery is removed, and justify your answer. Estimate by calculation the size of the current through the body in an imagined contact situation in which the resistance of a human body is about $1.0\\,\\text{k}\\Omega$. Why do the safe servicing of the device and making sure that the capacitor is de-energised belong to a professional trained for the task?",
           "criteria": [
             {
               "text": "I wrote that the capacitor keeps its charge and energy (about $15\\,\\text{J}$, $300\\,\\text{V}$) even when the battery is removed.",
@@ -558,7 +559,7 @@
               "points": 1
             },
             {
-              "text": "I calculated the current through the body, $I = \\dfrac{U}{R} = 0.30\\,\\text{A}$, and compared it with the few tens of milliamperes that can be dangerous.",
+              "text": "I calculated the current through the body, $I = \\tfrac{U}{R} = 0.30\\,\\text{A}$, and compared it with the few tens of milliamperes that can be dangerous.",
               "tag": "math",
               "points": 1
             },

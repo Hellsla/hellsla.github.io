@@ -20,3 +20,6 @@ date	reviewer	from	to	base	categories
 2026-11-17	science	ccb98e9a17ea30ff	990a1684173dd0c7	5b3ca4f81c77	caption-label,md-paragraphs,typography
 2026-11-17	pedagogy	ccb98e9a17ea30ff	990a1684173dd0c7	5b3ca4f81c77	caption-label,md-paragraphs,typography
 2026-12-02	visual	11a5edfc26a94f6a	5aead1b0a6495138	45044e4107ae	answers
+2026-12-23	science	5aead1b0a6495138	d1bcda5aa7868a49	9d9aa4d9dbec	teacher-text
+2026-12-23	pedagogy	5aead1b0a6495138	d1bcda5aa7868a49	9d9aa4d9dbec	teacher-text
+2026-12-23	visual	11a5edfc26a94f6a	d1bcda5aa7868a49	9143a68fb01c	answers,teacher-text

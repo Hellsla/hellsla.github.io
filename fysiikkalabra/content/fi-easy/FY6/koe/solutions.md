@@ -246,7 +246,7 @@ Laitteiden määrä ei ratkaise vaan niiden yhteinen teho.
 - Kohdassa d lampun resistanssiksi otetaan $20\,\Omega$, jolloin virraksi saadaan $6{,}0\,\text{V} : 38\,\Omega \approx 0{,}16\,\text{A}$. Lampun resistanssi on kuitenkin pienempi, koska sen jännite on sarjakytkennässä pienempi kuin $6{,}0\,\text{V}$.
 
 ### Hyväksytään myös
-- Kohdassa b pienimmän neliösumman suoran kulmakerroin tai yksittäisten pisteiden $U : I$ -arvojen keskiarvo, kun tulos on $17{,}5\text{–}18{,}5\,\Omega$. Tämä täyttää rastin *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- Kohdassa b pienimmän neliösumman suoran kulmakerroin tai yksittäisten pisteiden $U : I$ -arvojen keskiarvo, kun tulos on $17{,}5\text{–}18{,}5\,\Omega$. Tämä täyttää rastit *Luin vastuksen suoralta kaksi…* (b), *Laskin resistanssin suhteena $\Delta U : \Delta I$, sovitetun…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 - Kohdassa d summakäyrän piirtäminen. Tulos on $0{,}18\text{–}0{,}20\,\text{A}$ ja $2{,}4\text{–}2{,}8\,\text{V}$. Tämä täyttää rastit *Etsin kuvaajista virran, jolla…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).
 
 ## fy6-k3
@@ -355,7 +355,7 @@ Jos energiaa on säästettävä, esimerkiksi paristokäytössä, kytkentä 2 on 
 - Vuorokaudeksi otetaan $24\,\text{s}$ tai $1440\,\text{s}$.
 
 ### Hyväksytään myös
-- Kohdassa b liikeyhtälö: $a = \tfrac{eE}{m}$ ja tasaisesti kiihtyvän liikkeen yhtälö $v^2 = 2ad$. Ne antavat saman nopeuden. Tämä täyttää rastit *Ratkaisin nopeuden kirjaimilla ennen…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
+- Kohdassa b liikeyhtälö: $a = \tfrac{eE}{m}$ ja tasaisesti kiihtyvän liikkeen yhtälö $v^2 = 2ad$. Ne antavat saman nopeuden. Tämä täyttää rastit *Kirjoitin yhtälön, josta nopeus…* (b), *Ratkaisin nopeuden kirjaimilla ennen…* (b) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (b).
 
 ## fy6-k5
 
@@ -408,7 +408,7 @@ Vaihtoehto 2 on kuitenkin parempi. Se antaa pidemmän ajan, eikä kondensaattori
 - Kohdassa c virta lasketaan Ohmin lailla vakioresistanssista, vaikka ohjauselektroniikka pitää valon tehon vakiona.
 
 ### Hyväksytään myös
-- Kohdassa c selitys ilman jännitteen muutosnopeuden lukuarvoja, kun virtojen ja jännitteen pienenemisen yhteys perustellaan. Tämä täyttää rastin *Kirjoitin, että suurempi virta…* (c).
+- Kohdassa c selitys ilman jännitteen muutosnopeuden lukuarvoja, kun virtojen ja jännitteen pienenemisen yhteys perustellaan. Tämä täyttää rastit *Kirjoitin, että suurempi virta…* (c) ja *Vertasin lopun ja alun…* (c).
 - Kohdassa d valinta, jossa otetaan huomioon myös kondensaattorin koko tai hinta, kun molemmat paloajat on laskettu ja jännitteen raja-arvon riski arvioitu. Tämä täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa…* (d).
 
 ## fy6-k6
@@ -549,10 +549,10 @@ Coulombin lakia voi käyttää näihin palloihin, kun etäisyys on monta kertaa 
 - Kulmakertoimesta lasketaan $q$ unohtamalla neliöjuuri.
 
 ### Hyväksytään myös
-- Kohdassa b tulon $Fr^2$ laskeminen jokaiselle mittaukselle, kun todetaan sen olevan vakio etäisyyksillä $r \ge 5\,\text{cm}$, tai logaritminen kuvaaja, jonka kulmakerroin on $-2$. Tämä täyttää rastit *Valitsin muuttujat, joilla kuvaajasta…* (b) ja *Kirjoitin johtopäätöksen, joka vastaa…* (b).
+- Kohdassa b tulon $Fr^2$ laskeminen jokaiselle mittaukselle, kun todetaan sen olevan vakio etäisyyksillä $r \ge 5\,\text{cm}$, tai logaritminen kuvaaja, jonka kulmakerroin on $-2$. Tämä täyttää rastit *Valitsin muuttujat, joilla kuvaajasta…* (b) ja *Kirjoitin johtopäätöksen, joka vastaa…* (b). Kuvaajarastit saa vain kuvaajasta.
 - Kohdissa b ja e opiskelijan oma perusteltu sovitus. E-kohdan prosenttiero lasketaan oman suoran ennusteesta. Tämä täyttää rastit *Piirsin pisteisiin sopivan suoran…* (b) ja *Laskin eron suoran ennusteeseen…* (e).
 - Kohdassa d luotettavimmiksi rajattu väli $6\text{–}10\,\text{cm}$, kun rajaus perustellaan. Tämä täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa…* (d).
-- Kohdassa c kulmakerroin pienimmän neliösumman suorasta. Tulos on $24\text{–}26\,\text{nC}$. Tämä täyttää rastit *Sijoitin lukuarvot yksiköineen ja laskin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
+- Kohdassa c kulmakerroin pienimmän neliösumman suorasta. Tulos on $24\text{–}26\,\text{nC}$. Tämä täyttää rastit *Luin kulmakertoimen origon kautta…* (c), *Sijoitin lukuarvot yksiköineen ja laskin…* (c) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (c).
 - Kohdassa e lisäselityksenä varauksen vuotaminen ilmaan, kun todetaan, ettei se yksin selitä, miksi poikkeama on vain lyhyillä etäisyyksillä.
 
 ## fy6-k7
@@ -648,5 +648,5 @@ Siksi tehoa siirretään suurella jännitteellä myös sähköverkossa.
 
 ### Hyväksytään myös
 - Kohdassa c virran tarkempi arvio, noin $100\,\text{A}$, kun napajännitteen pieneneminen otetaan huomioon. Tämä täyttää rastit *Laskin akuston sisäisen resistanssin…* (c) ja *Sijoitin lukuarvot yksiköineen ja laskin…* (c).
-- Kohdassa e tarkempi ratkaisu yhtälöstä $P = (E - RI)\,I$: virta noin $470\,\text{A}$, kaapelin lämpöteho noin $870\,\text{W}$ ja akuston noin $110\,\text{W}$. Tämä täyttää rastin *Kirjoitin johtopäätöksen, joka vastaa…* (e).
+- Kohdassa e tarkempi ratkaisu yhtälöstä $P = (E - RI)\,I$: virta noin $470\,\text{A}$, kaapelin lämpöteho noin $870\,\text{W}$ ja akuston noin $110\,\text{W}$. Tämä täyttää rastit *Laskin virran $12{,}8\,\text{V}$:n akustossa…* (e), *Laskin kaapelin lämpötehon, noin…* (e), *Laskin akuston sisäisen resistanssin…* (e) ja *Kirjoitin johtopäätöksen, joka vastaa…* (e).
 - Kohdassa d oikosulkuvirta, johon on lisätty kaapelin tai jakoavaimen resistanssi, kun valinta perustellaan. Tämä täyttää rastit *Kirjoitin lähtöyhtälön. Ratkaisin kysytyn…* (d) ja *Kirjoitin vastaukseen yksikön ja pyöristin…* (d).

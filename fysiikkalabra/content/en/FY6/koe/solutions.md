@@ -246,7 +246,7 @@ The number of appliances does not decide; their total power does.
 - In part d the resistance of the lamp is taken to be $20\,\Omega$, which gives the current $6.0\,\text{V} : 38\,\Omega \approx 0.16\,\text{A}$. The resistance of the lamp is, however, smaller, because its voltage in the series connection is less than $6.0\,\text{V}$.
 
 ### Hyväksytään myös
-- In part b the slope of a least-squares line or the mean of the $U : I$ values of individual points, when the result is $17.5\text{–}18.5\,\Omega$. This earns the tick *I wrote the unit…* (b).
+- In part b the slope of a least-squares line or the mean of the $U : I$ values of individual points, when the result is $17.5\text{–}18.5\,\Omega$. This earns the ticks *I read two points…* (b), *I calculated the resistance…* (b) and *I wrote the unit…* (b).
 - In part d drawing the sum curve; the result $0.18\text{–}0.20\,\text{A}$ and $2.4\text{–}2.8\,\text{V}$. This earns the ticks *I found from the graphs…* (d) and *I wrote the unit…* (d).
 
 ## fy6-k3
@@ -355,7 +355,7 @@ If energy has to be saved, for example on battery power, connection 2 is justifi
 - $24\,\text{s}$ or $1440\,\text{s}$ is taken as a day.
 
 ### Hyväksytään myös
-- In part b the equation of motion: $a = \tfrac{eE}{m}$ and the equation of uniformly accelerated motion $v^2 = 2ad$, which gives the same speed. This earns the ticks *I solved for the speed…* (b) and *I wrote the unit…* (b).
+- In part b the equation of motion: $a = \tfrac{eE}{m}$ and the equation of uniformly accelerated motion $v^2 = 2ad$, which gives the same speed. This earns the ticks *I wrote an equation…* (b), *I solved for the speed…* (b) and *I wrote the unit…* (b).
 
 ## fy6-k5
 
@@ -406,7 +406,7 @@ If energy has to be saved, for example on battery power, connection 2 is justifi
 - In part c the current is calculated from Ohm's law with a constant resistance, even though the control electronics keep the power of the light constant.
 
 ### Hyväksytään myös
-- In part c an explanation without the numerical values of the rate of change of the voltage, when the connection between the currents and the decrease of the voltage is justified. This earns the tick *I wrote that a larger…* (c).
+- In part c an explanation without the numerical values of the rate of change of the voltage, when the connection between the currents and the decrease of the voltage is justified. This earns the ticks *I wrote that a larger…* (c) and *I compared the currents…* (c).
 - In part d a choice that also takes into account the size or price of the capacitor, when both burning times have been calculated and the risk of the voltage limit has been evaluated. This earns the tick *I wrote a conclusion…* (d).
 
 ## fy6-k6
@@ -547,10 +547,10 @@ Coulomb's law can be used for these spheres when the distance is many times the 
 - $q$ is calculated from the slope by forgetting the square root.
 
 ### Hyväksytään myös
-- In part b calculating the product $Fr^2$ for each measurement, when it is observed to be constant at the distances $r \ge 5\,\text{cm}$, or a logarithmic graph whose slope is $-2$. This earns the ticks *I chose variables that…* (b) and *I wrote a conclusion…* (b).
+- In part b calculating the product $Fr^2$ for each measurement, when it is observed to be constant at the distances $r \ge 5\,\text{cm}$, or a logarithmic graph whose slope is $-2$. This earns the ticks *I chose variables that…* (b) and *I wrote a conclusion…* (b). The graph ticks can only be earned with a graph.
 - In parts b and e the student's own justified fit; the percentage difference of part e is calculated from the prediction of the student's own line. This earns the ticks *I drew a straight…* (b) and *I calculated the difference…* (e).
 - In part d the interval $6\text{–}10\,\text{cm}$ chosen as the most reliable, when the choice is justified. This earns the tick *I wrote a conclusion…* (d).
-- In part c the slope of a least-squares line; the result $24\text{–}26\,\text{nC}$. This earns the ticks *I substituted the values…* (c) and *I wrote the unit…* (c).
+- In part c the slope of a least-squares line; the result $24\text{–}26\,\text{nC}$. This earns the ticks *I read the slope…* (c), *I substituted the values…* (c) and *I wrote the unit…* (c).
 - In part e the leakage of charge into the air as an additional explanation, when it is observed that it alone does not explain why the deviation occurs only at short distances.
 
 ## fy6-k7
@@ -646,5 +646,5 @@ That is why power is transmitted at a high voltage in the electricity grid too.
 
 ### Hyväksytään myös
 - In part c a more accurate estimate of the current, about $100\,\text{A}$, when the decrease of the terminal voltage is taken into account. This earns the ticks *I calculated the internal…* (c) and *I substituted the values…* (c).
-- In part e a more accurate solution from the equation $P = (E - RI)\,I$: a current of about $470\,\text{A}$, a heating power of the cable of about $870\,\text{W}$ and of the battery pack about $110\,\text{W}$. This earns the tick *I wrote a conclusion…* (e).
+- In part e a more accurate solution from the equation $P = (E - RI)\,I$: a current of about $470\,\text{A}$, a heating power of the cable of about $870\,\text{W}$ and of the battery pack about $110\,\text{W}$. This earns the ticks *I calculated the current…* (e), *I calculated the heating…* (e), *I calculated the internal…* (e) and *I wrote a conclusion…* (e).
 - In part d a short-circuit current to which the resistance of the cable or the spanner has been added, when the choice is justified. This earns the ticks *I wrote the starting…* (d) and *I wrote the unit…* (d).

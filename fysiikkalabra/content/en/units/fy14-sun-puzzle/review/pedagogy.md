@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 692ed7484981a80d
+CONTENT-HASH: 8f7e8b6a9e804a4b
 
 ## Blocking
 None.
@@ -8,4 +8,6 @@ None.
 - None.
 
 ## Checked
-- Diff (prior line and review prompt). The review prompt (He-4 has less mass than its four free nucleons: what does it mean?) is answerable from the prompt and the mass-energy link in the prior line, without the optional chapter. Wording is short, no new term.
+- Delta review (git diff f811d9ee HEAD of this unit only; earlier parts not re-judged).
+- The burning-time solution ("about a hundred thousand times older"), the contraction solution (half radiated, half heats the star, GM^2/R kept as an order of magnitude) and the find-error feedback ("about a third less bright") are short, plain additions. The contraction note explains why the formula is still used, with no new step for the student.
+- All three sit in solutions or option feedback, so nothing is shown before the student acts.
