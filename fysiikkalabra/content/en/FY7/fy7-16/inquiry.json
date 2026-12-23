@@ -159,7 +159,7 @@
         {
           "text": "About $1$–$2\\,\\%$, because the glass attenuates the light in the same proportion on every kilometre.",
           "correct": true,
-          "feedback": "Correct. The attenuation is at most $0.18\\,\\text{dB/km}$, so over $100\\,\\text{km}$ it is $18\\,\\text{dB}$, and $10^{-1.8} \\approx 1.6\\,\\%$ of the power is left. The receiver still detects the pulses, and on longer links the light is amplified on the way."
+          "feedback": "Correct. The attenuation is at most $0.18\\,\\text{dB/km}$, so over $100\\,\\text{km}$ it is at most $18\\,\\text{dB}$, and at least $10^{-1.8} \\approx 1.6\\,\\%$ of the power is left. The receiver still detects the pulses, and on longer links the light is amplified on the way."
         },
         {
           "text": "Practically none, because the light is attenuated completely within a few kilometres.",
