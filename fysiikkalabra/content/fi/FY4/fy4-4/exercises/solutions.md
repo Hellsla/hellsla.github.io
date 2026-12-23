@@ -182,10 +182,10 @@ Väite nollasta kokonaisvoimasta pätisi vain tasaisessa nousussa. Väite, jonka
 **Kysytty:** kokonaisvoima $\Sigma F$ yksikössä $\text{N}$
 **Periaate:** Newtonin toisen lain mukaan kiihtyvyys syntyy kokonaisvoimasta: $\Sigma F = ma$. Kiekon kiihtyvyys ja massa tunnetaan, joten kokonaisvoima saadaan, kun massa on ensin kilogrammoina.
 **Kaava:** $\Sigma F = ma$
-**Muunnokset:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0{,}17\,\text{kg}$
-**Sijoitus:** $\Sigma F = 0{,}17\,\text{kg}\cdot 400\,\text{m/s}^2 = 68\,\text{N}$
-**Vastaus:** $68\,\text{N}$ liikkeen suuntaan, kaksi merkitsevää numeroa kuten massassa $170\,\text{g}$.
-**Järkevyys:** Kiekon paino on $0{,}17\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \approx 1{,}7\,\text{N}$, joten isku on noin $40$ kertaa painon suuruinen, kun kiihtyvyys on noin $40$ kertaa putoamiskiihtyvyys: $400 : 9{,}81 \approx 41$. Pieni kiekko tarvitsee suuren voiman, koska kiihtyvyys on suuri.
+**Muunnokset:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0{,}170\,\text{kg}$
+**Sijoitus:** $\Sigma F = 0{,}170\,\text{kg}\cdot 400\,\text{m/s}^2 = 68{,}0\,\text{N}$
+**Vastaus:** $68{,}0\,\text{N}$ liikkeen suuntaan, kolme merkitsevää numeroa kuten lähtötiedoissa.
+**Järkevyys:** Kiekon paino on $0{,}170\,\text{kg}\cdot 9{,}81\,\text{m/s}^2 \approx 1{,}67\,\text{N}$, joten isku on noin $40$ kertaa painon suuruinen, kun kiihtyvyys on noin $40$ kertaa putoamiskiihtyvyys: $400 : 9{,}81 \approx 41$. Pieni kiekko tarvitsee suuren voiman, koska kiihtyvyys on suuri.
 
 ## fy4-4-L1-08
 **Annettu:** $\Sigma F = 0{,}60\,\text{kN}$, $a = 1{,}5\,\text{m/s}^2$

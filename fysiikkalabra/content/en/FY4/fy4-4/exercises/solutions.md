@@ -188,10 +188,10 @@ The statement that the force of the rope is always greater than the weight holds
 **Find:** the net force $\Sigma F$ in $\text{N}$
 **Principle:** By Newton's second law the acceleration is produced by the net force: $\Sigma F = ma$. The acceleration and the mass of the puck are known, so the net force is obtained once the mass is first in kilograms.
 **Formula:** $\Sigma F = ma$
-**Conversions:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0.17\,\text{kg}$
-**Substitution:** $\Sigma F = 0.17\,\text{kg}\cdot 400\,\text{m/s}^2 = 68\,\text{N}$
-**Answer:** $68\,\text{N}$ in the direction of motion, two significant figures like the mass $170\,\text{g}$.
-**Reasonableness:** The weight of the puck is $0.17\,\text{kg}\cdot 9.81\,\text{m/s}^2 \approx 1.7\,\text{N}$, so the hit is about $40$ times the weight, since the acceleration is about $40$ times the free-fall acceleration: $400 : 9.81 \approx 41$. A small puck needs a large force because the acceleration is large.
+**Conversions:** $170\,\text{g} = 170 : 1000\,\text{kg} = 0.170\,\text{kg}$
+**Substitution:** $\Sigma F = 0.170\,\text{kg}\cdot 400\,\text{m/s}^2 = 68.0\,\text{N}$
+**Answer:** $68.0\,\text{N}$ in the direction of motion, three significant figures like the data.
+**Reasonableness:** The weight of the puck is $0.170\,\text{kg}\cdot 9.81\,\text{m/s}^2 \approx 1.67\,\text{N}$, so the hit is about $40$ times the weight, since the acceleration is about $40$ times the free-fall acceleration: $400 : 9.81 \approx 41$. A small puck needs a large force because the acceleration is large.
 
 ## fy4-4-L1-08
 **Given:** $\Sigma F = 0.60\,\text{kN}$, $a = 1.5\,\text{m/s}^2$
