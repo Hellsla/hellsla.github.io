@@ -1,0 +1,455 @@
+{
+ "title": "Voima vuoro­vaikutuksen mittana ja paino $G = mg$",
+ "calc": {
+  "x12": "3.0*12/4.0",
+  "kilos": "70*9.81",
+  "GMaa_k": "120*9.81/1000",
+  "GMars": "120*3.71",
+  "moon": "1.62/9.81"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 1",
+   "fig": "kalvo/title",
+   "keys": [
+    "Voima ja **vuorovaikutus**",
+    "**Voimamittari** ja jousen venymä",
+    "Massa, paino ja $G = mg$"
+   ],
+   "notes": "Kysy: miksi sama reppu venyttää jousta Kuussa vähemmän? Palataan vastaukseen tunnin lopussa."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Astronautti viedään Kuuhun. Mikä muuttuu?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**A** Massa pienenee, paino ei muutu.",
+     "f": false
+    },
+    {
+     "p": "**B** Massa ja paino pienenevät.",
+     "f": false
+    },
+    {
+     "p": "**C** Paino pienenee, massa ei muutu.",
+     "f": false
+    },
+    {
+     "p": "**D** Kumpikaan ei muutu.",
+     "f": false
+    },
+    {
+     "p": "**C.** Massa kertoo aineen määrän. Kuun ja astronautin välinen vuorovaikutus on heikompi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-1/hero",
+     "f": false,
+     "crop": "300 20 800 560"
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta."
+  },
+  {
+   "type": "tilanne",
+   "id": "omena",
+   "title": "Maa vetää omenaa",
+   "box": "Ajattele",
+   "left": [
+    {
+     "fig": "kalvo/apple",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Kaksi kappaletta, jotka vaikuttavat toisiinsa, ovat **vuorovaikutuksessa**.",
+     "f": false
+    },
+    {
+     "p": "Mitkä kaksi kappaletta tässä vuorovaikuttavat?"
+    },
+    {
+     "p": "**Maa ja omena.** Mitä suurempi voima, sitä voimakkaampi vuorovaikutus."
+    }
+   ],
+   "notes": "Pyydä lisää esimerkkejä vuorovaikutuksista ja nimeämään aina molemmat kappaleet."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "voima",
+   "title": "Voima",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Voima** kertoo, kuinka voimakas kahden kappaleen **vuorovaikutus** on.",
+     "f": false
+    },
+    {
+     "p": "Voiman yksikkö on **newton** (N)."
+    },
+    {
+     "p": "Noin $1\\,\\text{N}$ on sadan gramman omenan paino Maassa."
+    },
+    {
+     "p": "**Paino** $G$ on voima: se kuvaa Maan ja kappaleen välisen vuorovaikutuksen voimakkuutta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/apple",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "mittari",
+   "title": "Voimamittari",
+   "box": "Ilmiö",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Voimamittarissa on **jousi**: mitä suurempi voima, sitä suurempi venymä.",
+     "f": false
+    },
+    {
+     "p": "Venymä on **suoraan verrannollinen** voimaan, kun jousta ei venytetä liikaa."
+    },
+    {
+     "p": "Asteikko tehdään punnuksilla: noin $100\\,\\text{g}$:n punnus vetää jousta Maassa noin $1\\,\\text{N}$:n voimalla."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-1/forcemeter",
+     "f": false,
+     "crop": "40 5 480 395"
+    }
+   ],
+   "notes": "Näytä oikea voimamittari, jos sellainen on: ripusta yksi ja sitten kaksi samanlaista punnusta."
+  },
+  {
+   "type": "pohdi",
+   "id": "venyma",
+   "title": "Kuinka paljon jousi venyy?",
+   "left": [
+    {
+     "p": "$4{,}0\\,\\text{N}$:n voima venyttää jousta $3{,}0\\,\\text{cm}$.",
+     "f": false
+    },
+    {
+     "p": "Kuinka paljon se venyy $12\\,\\text{N}$:n voimalla?",
+     "f": false
+    },
+    {
+     "p": "Voima on kolminkertainen, joten myös venymä on kolminkertainen.",
+     "f": "v"
+    },
+    {
+     "math": "x = 3 \\cdot 3{,}0\\,\\text{cm} = {n:x12:2}\\,\\text{cm}",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-springs",
+     "f": false
+    }
+   ],
+   "notes": "Anna parille minuutti. Simulaatio sopii tähän."
+  },
+  {
+   "type": "tilanne",
+   "id": "kuvaaja",
+   "title": "Venymä voiman funktiona",
+   "box": "Tutki",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy3-1/force-extension",
+     "f": false,
+     "crop": "20 5 560 325"
+    }
+   ],
+   "right": [
+    {
+     "p": "Mitä kuvaajan muoto kertoo?",
+     "f": false
+    },
+    {
+     "p": "Suora origon kautta: venymä on **suoraan verrannollinen** voimaan."
+    },
+    {
+     "p": "Kuinka paljon tämä jousi venyy, kun voima on $7{,}5\\,\\text{N}$?"
+    },
+    {
+     "p": "$3{,}0\\,\\text{cm}$"
+    }
+   ],
+   "notes": "Kuvaajan jousi on eri jousi kuin edellisellä kalvolla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "massa-paino",
+   "title": "Massa ja paino ovat eri asioita",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Massa** $m$ kertoo aineen määrän. Yksikkö on kilogramma (kg). **Sama kaikkialla.**",
+     "f": false
+    },
+    {
+     "p": "**Paino** $G$ on voima. Yksikkö on newton (N). **Riippuu paikasta.**"
+    },
+    {
+     "p": "Voimamittari mittaa voimaa, ei massaa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-1/scene",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "kiloa",
+   "title": "”Painan 70 kiloa.” Mikä on vialla?",
+   "left": [
+    {
+     "p": "Mieti: mikä suure mitataan kilogrammoina?",
+     "f": false
+    },
+    {
+     "p": "Kilogramma on **massan** yksikkö: $m = 70\\,\\text{kg}$."
+    },
+    {
+     "p": "Paino Maassa on voima: $G \\approx {n:kilos:2}\\,\\text{N}$."
+    },
+    {
+     "p": "Entä tämä vaaka Kuussa?"
+    },
+    {
+     "p": "Se näyttäisi vain noin kuudesosan massasta, koska vaaka mittaa voimaa ja asteikko on tehty Maassa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bathroom",
+     "f": false
+    }
+   ],
+   "notes": "Arkikielen ilmaus on tavallinen. Kysy, mitä massalle tapahtuu Kuussa: ei mitään."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "paino",
+   "title": "Paino",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kaksinkertainen massa, kaksinkertainen paino.",
+     "f": false
+    },
+    {
+     "math": "G = m g",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$G$",
+       "paino (N)"
+      ],
+      [
+       "$m$",
+       "massa (kg)"
+      ]
+     ]
+    },
+    {
+     "p": "$g$ putoamiskiihtyvyys ($\\text{m/s}^2$)",
+     "f": false
+    },
+    {
+     "p": "Maan pinnalla $g = 9{,}81\\,\\text{m/s}^2$."
+    },
+    {
+     "p": "$1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bodies",
+     "f": false
+    }
+   ],
+   "notes": "Taulukon arvot koskevat taivaankappaleen pintaa (Jupiterissa pilvien yläpinnan tasoa). Yksikköyhteys perustellaan FY4:ssä."
+  },
+  {
+   "type": "pohdi",
+   "id": "suorat",
+   "title": "Miksi Jupiterin suora on jyrkin?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy3-1/weight-mass",
+     "f": false,
+     "crop": "15 0 545 340"
+    }
+   ],
+   "right": [
+    {
+     "p": "Paino massan funktiona neljällä taivaankappaleella.",
+     "f": false
+    },
+    {
+     "p": "Jupiterissa $g$ on suurin: **sama massa painaa enemmän**."
+    },
+    {
+     "p": "Kuun $g$ on noin **kuudesosa** Maan arvosta."
+    }
+   ],
+   "notes": "Kysy ensin, mitä suoran jyrkkyys tarkoittaa."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Tutkimusrobotti",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Tutkimusrobotin massa on $1{,}20 \\cdot 10^2\\,\\text{kg}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on sen paino Maassa?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä on sen paino Marsissa?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/robot",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: tutkimusrobotti",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$m = 1{,}20 \\cdot 10^2\\,\\text{kg}$",
+     "f": false
+    },
+    {
+     "p": "$g_\\text{Maa} = 9{,}81\\,\\text{m/s}^2$, $g_\\text{Mars} = 3{,}71\\,\\text{m/s}^2$",
+     "f": false
+    },
+    {
+     "p": "Sama massa, vain $g$ vaihtuu."
+    },
+    {
+     "h": "a) Paino Maassa"
+    },
+    {
+     "math": "G_\\text{Maa} = m g_\\text{Maa} = 1{,}20 \\cdot 10^2\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2"
+    },
+    {
+     "math": "G_\\text{Maa} \\approx {n:GMaa_k:3}\\,\\text{kN}"
+    },
+    {
+     "h": "b) Paino Marsissa"
+    },
+    {
+     "math": "G_\\text{Mars} = m g_\\text{Mars} = 1{,}20 \\cdot 10^2\\,\\text{kg} \\cdot 3{,}71\\,\\text{m/s}^2"
+    },
+    {
+     "math": "G_\\text{Mars} \\approx {n:GMars:3}\\,\\text{N}"
+    },
+    {
+     "answer": "Maassa ${n:GMaa_k:3}\\,\\text{kN}$, Marsissa ${n:GMars:3}\\,\\text{N}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/weights",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: $1\\,\\text{kg}$ painaa Maassa noin $10\\,\\text{N}$, joten $120\\,\\text{kg}$ noin $1200\\,\\text{N}$. Marsin $g$ on vähän yli kolmasosa Maan arvosta. Kolme merkitsevää numeroa, koska lähtöarvot on annettu niin."
+  },
+  {
+   "type": "tilanne",
+   "id": "asema",
+   "title": "Leijuuko astronautti ilman painoa?",
+   "box": "Sovellus",
+   "cols": "c46",
+   "left": [
+    {
+     "img": "pics/fy3/iss-cupola.webp",
+     "alt": "Astronautti leijuu avaruusaseman ikkunakupolissa, ikkunoista näkyy Maa.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Astronautti kansainvälisellä avaruusasemalla vuonna 2022.",
+     "f": false
+    },
+    {
+     "p": "Vetääkö Maa häntä puoleensa siellä?"
+    },
+    {
+     "p": "**Vetää.** Asema ja astronautti putoavat yhdessä Maan ympäri, siksi hän leijuu."
+    }
+   ],
+   "notes": "Kuva: NASA, vapaasti käytettävä. Ympyräliikettä ei käsitellä tässä tarkemmin."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteenveto",
+   "title": "Miksi Kuussa painaa vain kuudesosan?",
+   "box": "Yhteenveto",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Selitä parille käsitteillä **massa**, **paino** ja **vuorovaikutus**.",
+     "f": false
+    },
+    {
+     "p": "Massa pysyy samana."
+    },
+    {
+     "p": "Sama $m$, joten painojen suhde on sama kuin $g$:n suhde."
+    },
+    {
+     "p": "Kuun ja astronautin vuorovaikutus on heikompi: Kuun $g = 1{,}62\\,\\text{m/s}^2$."
+    },
+    {
+     "math": "\\frac{g_\\text{Kuu}}{g_\\text{Maa}} = \\frac{1{,}62}{9{,}81} \\approx {n:moon:2} \\approx \\frac{1}{6}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scene-again",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen kirjaa halutessaan yhden asian, joka jäi vielä epäselväksi."
+  }
+ ]
+}
