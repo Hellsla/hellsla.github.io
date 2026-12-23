@@ -1,0 +1,255 @@
+{
+ "v": 1,
+ "id": "fy8-r-vaimeneminen",
+ "kurssi": "FY8",
+ "luvut": [
+  "fy8-12"
+ ],
+ "taito": "gamman-vaimeneminen",
+ "siemen": 20261223,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "taajuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy8/rutiini-vaimennus.png",
+   "muuttujat": {
+    "d": {
+     "yksikko": "mm",
+     "sn": 3
+    },
+    "i0": {
+     "yksikko": "min^-1",
+     "sn": 3
+    },
+    "dh": {
+     "yksikko": "mm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "mittaus",
+     "alue": {
+      "d": [
+       "13.0",
+       "45.0"
+      ],
+      "i0": [
+       "800",
+       "800"
+      ],
+      "dh": [
+       "12",
+       "12"
+      ]
+     }
+    },
+    {
+     "id": "koulu",
+     "alue": {
+      "d": [
+       "13.0",
+       "45.0"
+      ],
+      "i0": [
+       "800",
+       "800"
+      ],
+      "dh": [
+       "12",
+       "12"
+      ]
+     }
+    },
+    {
+     "id": "testi",
+     "alue": {
+      "d": [
+       "13.0",
+       "45.0"
+      ],
+      "i0": [
+       "800",
+       "800"
+      ],
+      "dh": [
+       "12",
+       "12"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "i0 * exp(-ln(2) * d / dh)",
+    "yksikko": "min^-1",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "taa-jako",
+     "kaava": "i0 * dh / (2 * d)"
+    },
+    {
+     "id": "taa-e",
+     "kaava": "i0 * exp(-d / dh)"
+    }
+   ],
+   "rajoitteet": [
+    "d != 24",
+    "d != 36"
+   ]
+  },
+  {
+   "id": "paksuus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy8/rutiini-vaimennus.png",
+   "muuttujat": {
+    "p": {
+     "yksikko": "%",
+     "sn": 3
+    },
+    "dh": {
+     "yksikko": "mm",
+     "sn": 2
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "mittaus",
+     "alue": {
+      "p": [
+       "2.00",
+       "40.0"
+      ],
+      "dh": [
+       "12",
+       "12"
+      ]
+     }
+    },
+    {
+     "id": "koulu",
+     "alue": {
+      "p": [
+       "2.00",
+       "40.0"
+      ],
+      "dh": [
+       "12",
+       "12"
+      ]
+     }
+    },
+    {
+     "id": "testi",
+     "alue": {
+      "p": [
+       "2.00",
+       "40.0"
+      ],
+      "dh": [
+       "12",
+       "12"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "dh * ln(1 / p) / ln(2)",
+    "yksikko": "mm",
+    "sn": 3,
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "pak-lineaarinen",
+     "kaava": "2 * dh * (1 - p / 100)"
+    },
+    {
+     "id": "pak-ln2",
+     "kaava": "dh * ln(100 / p)"
+    }
+   ],
+   "rajoitteet": [
+    "p != 25",
+    "p != 12.5",
+    "p != 6.25",
+    "p != 3.125"
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "d": "30.0",
+    "i0": "800",
+    "dh": "12"
+   },
+   "vastaus": "141"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "d": "18.0",
+    "i0": "800",
+    "dh": "12"
+   },
+   "vastaus": "283"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "d": "45.0",
+    "i0": "800",
+    "dh": "12"
+   },
+   "vastaus": "59.5"
+  },
+  {
+   "variantti": "taajuus",
+   "syote": {
+    "d": "17.4",
+    "i0": "800",
+    "dh": "12"
+   },
+   "vastaus": "293"
+  },
+  {
+   "variantti": "paksuus",
+   "syote": {
+    "p": "10.0",
+    "dh": "12"
+   },
+   "vastaus": "39.9"
+  },
+  {
+   "variantti": "paksuus",
+   "syote": {
+    "p": "2.00",
+    "dh": "12"
+   },
+   "vastaus": "67.7"
+  },
+  {
+   "variantti": "paksuus",
+   "syote": {
+    "p": "40.0",
+    "dh": "12"
+   },
+   "vastaus": "15.9"
+  },
+  {
+   "variantti": "paksuus",
+   "syote": {
+    "p": "17.0",
+    "dh": "12"
+   },
+   "vastaus": "30.7"
+  }
+ ]
+}

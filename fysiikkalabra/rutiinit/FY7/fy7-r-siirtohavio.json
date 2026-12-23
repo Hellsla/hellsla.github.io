@@ -1,0 +1,224 @@
+{
+ "v": 1,
+ "id": "fy7-r-siirtohavio",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-8"
+ ],
+ "taito": "siirtohavio",
+ "siemen": 20261709,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "MW",
+     "sn": 3
+    },
+    "U": {
+     "yksikko": "kV",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "linja",
+     "alue": {
+      "P": [
+       "2.00",
+       "50.0"
+      ],
+      "U": [
+       "101",
+       "449"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "P / U",
+    "yksikko": "A",
+    "sn": [
+     "P",
+     "U"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 500"
+   ],
+   "virheet": [
+    {
+     "id": "virta-etuliite",
+     "kaava": "P / U"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-8-grid.webp"
+  },
+  {
+   "id": "havio",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "P": {
+     "yksikko": "MW",
+     "sn": 3
+    },
+    "U": {
+     "yksikko": "kV",
+     "sn": 3
+    },
+    "R": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "linja",
+     "alue": {
+      "P": [
+       "2.00",
+       "50.0"
+      ],
+      "U": [
+       "101",
+       "449"
+      ],
+      "R": [
+       "2.00",
+       "30.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "R * (P / U)^2",
+    "yksikko": "kW",
+    "sn": [
+     "P",
+     "U",
+     "R"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 999",
+    "vastaus > 1"
+   ],
+   "virheet": [
+    {
+     "id": "havio-UR",
+     "kaava": "U^2 / R * 1000"
+    },
+    {
+     "id": "havio-nelio",
+     "kaava": "R * P / U"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-8-grid.webp"
+  },
+  {
+   "id": "kaksinkertainen",
+   "tyyppi": "valinta",
+   "paino": 1,
+   "muuttujat": {},
+   "kontekstit": [
+    {
+     "id": "linja"
+    }
+   ],
+   "vaihtoehdot": [
+    {
+     "id": "neljasosa"
+    },
+    {
+     "id": "puolet"
+    },
+    {
+     "id": "nelja"
+    }
+   ],
+   "oikea": "neljasosa",
+   "kuva": "pics/fy7/fy7-8-grid.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "9.65",
+    "U": "313"
+   },
+   "vastaus": "30.8"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "2.02",
+    "U": "429"
+   },
+   "vastaus": "4.71"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "50.0",
+    "U": "101"
+   },
+   "vastaus": "495"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "P": "9.32",
+    "U": "447"
+   },
+   "vastaus": "20.9"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "P": "5.23",
+    "U": "256",
+    "R": "23.5"
+   },
+   "vastaus": "9.81"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "P": "7.32",
+    "U": "390",
+    "R": "2.86"
+   },
+   "vastaus": "1.01"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "P": "39.8",
+    "U": "184",
+    "R": "20.9"
+   },
+   "vastaus": "978"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "P": "4.85",
+    "U": "119",
+    "R": "4.47"
+   },
+   "vastaus": "7.43"
+  },
+  {
+   "variantti": "kaksinkertainen",
+   "syote": {},
+   "vastaus": "neljasosa"
+  }
+ ]
+}

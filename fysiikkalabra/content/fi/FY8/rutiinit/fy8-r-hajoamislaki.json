@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Hajoamislaki",
+ "variantit": {
+  "aktiivisuus": {
+   "tilanne": {
+    "ruisku": "PET-kuvausta varten täytetyssä ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\\,\\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\\,\\text{min}$.",
+    "odotus": "Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\\,\\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\\,\\text{min}$.",
+    "kuvaus": "Sairaalan isotooppiosastolla täytetään ruisku fluori-18:lla merkityllä merkkiaineella (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\\,\\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Täytöstä on kulunut $ {{t}}\\,\\text{min}$."
+   },
+   "kysymys": "Mikä on ruiskun aktiivisuus silloin?",
+   "kuva_alt": "Kuvaaja: FDG-ruiskun aktiivisuus A (MBq) ajan t (min) funktiona. Käyrä laskee yhä loivemmin. Se alkaa arvosta 480 MBq, on 240 MBq kohdassa 110 min, 120 MBq kohdassa 220 min ja 60 MBq kohdassa 330 min.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{min}$, $T_{1/2}=110\\,\\text{min}$ ja kuvaaja. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
+    "**Periaate.** Jokaisella fluori-18-ytimellä on sama hajoamistodennäköisyys aikayksikössä. Siksi aktiivisuus puolittuu aina samassa ajassa, puoliintumisajassa $T_{1/2}$. **Kuvaajan lukeminen:** käyrä alkaa arvosta $A_0=480\\,\\text{MBq}$.",
+    "**Kaava.** $A=A_0\\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}$",
+    "**Muunnokset.** Ei tarvita: $t$ ja $T_{1/2}$ ovat molemmat minuutteina, joten suhde $t/T_{1/2}$ on paljas luku.",
+    "**Sijoitus.** $\\begin{aligned}A&=480\\,\\text{MBq}\\\\&\\quad\\cdot\\left(\\tfrac{1}{2}\\right)^{ {{t}}\\,\\text{min}/110\\,\\text{min}}\\end{aligned}$",
+    "**Vastaus.** $A\\approx{{a}}\\,\\text{MBq}$. Ajassa ja puoliintumisajassa on kolme merkitsevää numeroa ja kuvasta luettu arvo on tarkka, joten vastauksessa on kolme merkitsevää numeroa.",
+    "**Järkevyys.** Aikaa on kulunut yli yksi puoliintumisaika, joten aktiivisuuden pitää olla alle $240\\,\\text{MBq}$. Tuloksen voi tarkistaa kuvasta kohdassa $t={{t}}\\,\\text{min}$."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "ruisku": "PET-kuvausta varten täytetyssä ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\\,\\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\\,\\text{MBq}$.",
+    "odotus": "Potilas odottaa PET-kuvausta, ja hänelle varatussa ruiskussa on fluori-18:lla merkittyä merkkiainetta (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\\,\\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\\,\\text{MBq}$.",
+    "kuvaus": "Sairaalan isotooppiosastolla täytetään ruisku fluori-18:lla merkityllä merkkiaineella (FDG). Kuvassa on ruiskun aktiivisuus $A$ ajan $t$ funktiona, kun $t=0$ on täyttöhetki. Fluori-18:n puoliintumisaika on $110\\,\\text{min}$. Käsittele kuvasta luettuja arvoja tarkkoina. Ruiskun aktiivisuus on pudonnut arvoon $A={{A}}\\,\\text{MBq}$."
+   },
+   "kysymys": "Kuinka monta minuuttia täytöstä on kulunut?",
+   "kuva_alt": "Kuvaaja: FDG-ruiskun aktiivisuus A (MBq) ajan t (min) funktiona. Käyrä laskee yhä loivemmin. Se alkaa arvosta 480 MBq, on 240 MBq kohdassa 110 min, 120 MBq kohdassa 220 min ja 60 MBq kohdassa 330 min.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $A={{A}}\\,\\text{MBq}$, $T_{1/2}=110\\,\\text{min}$ ja kuvaaja. Kysytty: kulunut aika $t$ yksikössä $\\text{min}$.",
+    "**Periaate.** Aktiivisuus puolittuu aina yhdessä puoliintumisajassa $T_{1/2}$. Aika saadaan hajoamislaista logaritmin avulla. **Kuvaajan lukeminen:** käyrä alkaa arvosta $A_0=480\\,\\text{MBq}$.",
+    "**Kaava.** $\\begin{aligned}A&=A_0\\left(\\tfrac{1}{2}\\right)^{t/T_{1/2}}\\\\[4pt]\\ln\\dfrac{A_0}{A}&=\\dfrac{t}{T_{1/2}}\\ln 2\\\\[4pt]t&=T_{1/2}\\,\\dfrac{\\ln(A_0/A)}{\\ln 2}\\end{aligned}$",
+    "**Muunnokset.** Ei tarvita: $T_{1/2}$ on minuutteina ja suhde $A_0/A$ on paljas luku.",
+    "**Sijoitus.** $t=110\\,\\text{min}\\cdot\\dfrac{\\ln\\dfrac{480\\,\\text{MBq}}{ {{A}}\\,\\text{MBq}}}{\\ln 2}$",
+    "**Vastaus.** $t\\approx{{a}}\\,\\text{min}$. Aktiivisuudessa ja puoliintumisajassa on kolme merkitsevää numeroa ja kuvasta luettu arvo on tarkka, joten vastauksessa on kolme merkitsevää numeroa.",
+    "**Järkevyys.** Aktiivisuus on alle puolet alkuarvosta, joten aikaa on pitänyt kulua yli $110\\,\\text{min}$. Tuloksen voi tarkistaa kuvasta."
+   ]
+  }
+ },
+ "virheet": {
+  "akt-e": "Käytit potenssissa lukua $e$ ja eksponenttina $-t/T_{1/2}$. Puoliintumisajalla kantaluku on $\\tfrac{1}{2}$. Jos käytät lukua $e$, eksponentissa on myös $\\ln 2$.",
+  "akt-kaannetty": "Eksponentissa on osamäärä väärin päin. Puoliintumisaikojen määrä on $t/T_{1/2}$ eli kulunut aika jaettuna puoliintumisajalla.",
+  "aika-lineaarinen": "Oletit, että aktiivisuus vähenee saman verran joka minuutti. Aktiivisuus vähenee samalla osuudella, joten tarvitaan logaritmi.",
+  "aika-kaannetty": "Osamäärä on väärin päin. Yhtälöstä $\\ln(A_0/A)=(t/T_{1/2})\\ln 2$ saadaan $t=T_{1/2}\\ln(A_0/A)/\\ln 2$."
+ }
+}

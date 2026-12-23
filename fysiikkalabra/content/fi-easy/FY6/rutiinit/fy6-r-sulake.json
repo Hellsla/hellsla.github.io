@@ -1,0 +1,61 @@
+{
+ "v": 1,
+ "nimi": "Sulake ja virta",
+ "variantit": {
+  "virta": {
+   "tilanne": "Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ ja ${{p3}}\\,\\text{W}$. Jännite on $230\\,\\text{V}$.",
+   "kysymys": "Kuinka suuri virta kulkee sulakkeen läpi?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\\,\\text{W}$, ${{p2}}\\,\\text{W}$ ja ${{p3}}\\,\\text{W}$ ja $U=230\\,\\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.",
+    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.",
+    "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Yksiköt.** Tehot ovat jo watteina.",
+    "**Sijoita.** $I=\\dfrac{ {{p1}}\\,\\text{W}+{{p2}}\\,\\text{W}+{{p3}}\\,\\text{W} }{230\\,\\text{V}}$",
+    "**Vastaus.** $I={{a}}\\,\\text{A}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Mitä useampi laite on päällä, sitä suurempi virta on."
+   ],
+   "kuva_alt": "Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3."
+  },
+  "ylikuorma-ei": {
+   "tilanne": "Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$. Jännite on $230\\,\\text{V}$. Sulakkeen raja on $16\\,\\text{A}$.",
+   "kysymys": "Ylikuormittuuko johto? Toisin sanoen: onko virta suurempi kuin $16\\,\\text{A}$?",
+   "vaihtoehdot": {
+    "ei": "Ei. Virta on alle $16\\,\\text{A}$.",
+    "kylla": "Kyllä. Virta on yli $16\\,\\text{A}$."
+   },
+   "kuva_alt": "Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$ ja $U=230\\,\\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.",
+    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.",
+    "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Yksiköt.** Muuta jännite kilovolteiksi: $U=0{,}230\\,\\text{kV}$. Tehot voivat olla kilowatteina.",
+    "**Sijoita.** Laitteiden teho yhteensä on $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Vertaa sitä tehoon, jolla virta on $16\\,\\text{A}$: $P_\\text{max}=UI=0{,}230\\,\\text{kV}\\cdot16\\,\\text{A}=3{,}68\\,\\text{kW}$.",
+    "**Vastaus.** $P<3{,}68\\,\\text{kW}$, joten $I<16\\,\\text{A}$. Johto ei ylikuormitu.",
+    "**Tarkista.** Jos virta on liian suuri, sulake katkaisee sen jonkin ajan kuluttua."
+   ]
+  },
+  "ylikuorma-kylla": {
+   "tilanne": "Yhden sulakkeen takana on kolme laitetta. Niiden tehot ovat ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$. Jännite on $230\\,\\text{V}$. Sulakkeen raja on $16\\,\\text{A}$.",
+   "kysymys": "Ylikuormittuuko johto? Toisin sanoen: onko virta suurempi kuin $16\\,\\text{A}$?",
+   "vaihtoehdot": {
+    "ei": "Ei. Virta on alle $16\\,\\text{A}$.",
+    "kylla": "Kyllä. Virta on yli $16\\,\\text{A}$."
+   },
+   "kuva_alt": "Piirikaavio. Sulakkeen takana on kolme laitetta rinnan: P1, P2 ja P3.",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: tehot ${{p1}}\\,\\text{kW}$, ${{p2}}\\,\\text{kW}$ ja ${{p3}}\\,\\text{kW}$ ja $U=230\\,\\text{V}$. Kysytään: sulakkeen läpi kulkeva virta.",
+    "**Idea.** Laitteet ovat rinnan. Sulakkeessa niiden virrat lasketaan yhteen.",
+    "**Kaava.** $I=\\dfrac{P_1+P_2+P_3}{U}$",
+    "**Yksiköt.** Muuta jännite kilovolteiksi: $U=0{,}230\\,\\text{kV}$. Tehot voivat olla kilowatteina.",
+    "**Sijoita.** Laitteiden teho yhteensä on $P=({{p1}}+{{p2}}+{{p3}})\\,\\text{kW}$. Vertaa sitä tehoon, jolla virta on $16\\,\\text{A}$: $P_\\text{max}=UI=0{,}230\\,\\text{kV}\\cdot16\\,\\text{A}=3{,}68\\,\\text{kW}$.",
+    "**Vastaus.** $P>3{,}68\\,\\text{kW}$, joten $I>16\\,\\text{A}$. Johto ylikuormittuu eli siinä on liikaa virtaa.",
+    "**Tarkista.** Jos virta on liian suuri, sulake katkaisee sen jonkin ajan kuluttua."
+   ]
+  }
+ },
+ "virheet": {
+  "virta-suurin": "Laske kaikkien laitteiden virrat yhteen.",
+  "ylikuorma-ei": "Laske kaikki virrat yhteen ja vertaa rajaan.",
+  "ylikuorma-kylla": "Laske ensin virta $I=P:U$."
+ }
+}
