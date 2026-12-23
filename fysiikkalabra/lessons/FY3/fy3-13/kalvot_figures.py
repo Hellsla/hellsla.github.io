@@ -153,7 +153,7 @@ def formula():
     _line(f, wx(-p0 / k), wy(0), wx(100), wy(p0 + k * 100), INK, 5)
     f.circle(wx(0), wy(p0), 9, INK, WHITE, 2)
     f.tex(wx(0) + 14, wy(p0) + 34, "p_0", "start", INK, 40, 70)
-    a, b = -230, -90
+    a, b = -200, -90
     f.path(f"M{n(wx(a))},{n(wy(p0 + k * a))} H{n(wx(b))} V{n(wy(p0 + k * b))}", "none", COLD, 4)
     f.tex(wx((a + b) / 2), wy(p0 + k * a) + 32, r"\Delta\theta", "middle", COLD, 40, 110)
     f.tex(wx(b) + 14, wy(p0 + k * (a + b) / 2), r"\Delta p", "start", COLD, 40, 100)

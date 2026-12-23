@@ -81,3 +81,6 @@ Vain vaiheistus tms., valmis näkymä ennallaan: fy9-aallot k6, fy9-energia k9, 
 Vertailu: hyväksytyt 163 kalvon arkit (68a25d91) ja nykyinen. 113 kalvoa: pienten löydösten haarat FY1–FY3 (#2022)
 ja FY4–FY5 (#2006), fy8-11:n vaihtoehto C (≈ 3200) ja vastauksen alleviivaus murtoluvun alle (yksi esimerkki, fy6-8;
 sama tyyli koskee kaikkia murtolukuvastauksia).
+
+LISA-arkeilla on neljä paria rinnakkain. KORJAUS-2.jpg: tarkastuksessa huomatut fy3-12 k13 ja fy3-13 k7 (nimiöt
+irti viivoista), ennen = hyväksytty 68a25d91.

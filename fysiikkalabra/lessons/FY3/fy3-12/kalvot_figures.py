@@ -208,9 +208,9 @@ def greenhouse():
     f.tex(122, 50, r"\text{Aurinko}", "start", INK, 32, 150)
     f.tex(298, 40, r"\text{heijastuu}", "start", INK, 32, 160)
     f.tex(450, 80, r"\text{CO}_2", "middle", INK, 34, 90)
-    f.tex(594, 164, r"\text{takaisin}", "end", INK, 26, 104)       # beside the ray coming down
-    f.tex(284, 216, r"\text{lämpö-}", "middle", INK, 27, 100)      # beside the ray going up
-    f.tex(284, 246, r"\text{säteily}", "middle", INK, 27, 100)
+    f.tex(494, 226, r"\text{takaisin}", "end", INK, 26, 104)       # left of the ray coming down
+    f.tex(312, 162, r"\text{lämpö-}", "middle", INK, 27, 100)      # above and left of the ray going up
+    f.tex(312, 192, r"\text{säteily}", "middle", INK, 27, 100)
     f.tex(300, 310, r"\text{maanpinta}", "middle", INK, 32, 200)
     return f.svg()
 
