@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 088a188f27f82f2a
+CONTENT-HASH: c703f976f8c387fe
 
 ## Blocking
 None.
 
 ## Polish
-- $g=9{,}81\,\text{m/s}^2$ is listed under "Annettu", but the situation never gives it (all three languages). Not blocking: it is a table constant, and the passed templates (nyppyla, tukivoimat, jaksonaika) do the same. Naming it in the situation would make "given" true.
+- $g=9{,}81\,\text{m/s}^2$ is listed under "Annettu" but the situation does not give it. It is a table constant and the passed templates do the same (unchanged from round 1).
 - The reasonableness line is a general statement and does not test the answer.
 
 ## Checked
-- Own code: 4 hand tests, 300 rows, 600 error values; no deviation. Error values are at least 90 % from the answer.
-- `massa` = m/Δl with Δl in metres (weight replaced by mass) and `cm` = mg/Δl with Δl in centimetres: both match their feedback in fi, en and fi-easy.
-- kΔl = mg holds for a mass at rest; the text says extension from the unstretched length, and says the mass is at rest.
-- Picture: Δl is drawn between the ends of the unloaded and the loaded spring, as defined.
+- Changed: the fi-easy situation (extension measured from the unstretched length, i.e. the length without the mass) and the fi and fi-easy picture descriptions. The loaded spring is the longer one by Δl, as drawn. Right.
+- The template and generator are unchanged since round 1, so its recomputation stands: 4 hand tests, 300 rows, 600 error values; no deviation.

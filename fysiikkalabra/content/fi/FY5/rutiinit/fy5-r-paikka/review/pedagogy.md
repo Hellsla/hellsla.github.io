@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dc50ee49a7ced3e8
+CONTENT-HASH: 2a653534ef494efb
 
 ## Blocking
 - none
 
 ## Polish
-- "Periaate" says the position is "sinimuotoinen"; adding that x = 0 at t = 0 and first increases, hence sine rather than cosine, would help the student choose.
+- "Periaate" could add in one clause that x = 0 and increasing at t = 0 gives sine rather than cosine.
 
 ## Checked
-Checked: packet, fi/en/fi-easy texts, 360 px capture with the solution open (fi; further languages where noted). No figure needed; one answer checked (1.78 cm); degree-mode and missing-2π errors are realistic and the feedback names them; radian mode is stated in the solution.
+Checked: round 2 diff of the fi, en and fi-easy texts. The new wording ("ajan sinifunktio", "kuvaaja on sinikäyrä") is correct, and the degree-mode feedback now says what to change.

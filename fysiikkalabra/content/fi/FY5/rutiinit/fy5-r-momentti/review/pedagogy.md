@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4cf1b3e2ba56e2ca
+CONTENT-HASH: cc1b610c7827e113
 
 ## Blocking
 - none
@@ -8,4 +8,4 @@ CONTENT-HASH: 4cf1b3e2ba56e2ca
 - none
 
 ## Checked
-Checked: packet, fi/en/fi-easy texts, 360 px capture with the solution open (fi; further languages where noted). Figure shows axis, d, F and α measured from the bar's extension; lever-arm principle precedes the equation; one answer checked (16.6 Nm, the lesson's unit spelling); missing sine and cosine errors have specific feedback.
+Checked: round 2 diff of the fi, en and fi-easy texts. Alt texts now name d as the distance to the point of application; "Aseta laskin astetilaan" and "m:n" are correct. Solution path and error feedback stand as passed.

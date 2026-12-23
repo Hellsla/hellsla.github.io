@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: c99ac1aaac713c75
+CONTENT-HASH: 6021b4090e1fe48c
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] rutiini-jarjistys.png — the label d shrinks to about 10 px at 360 px and sits away from its dimension line — enlarge it about 1,5 times and place it just above the line, below the ground.
-- [Minor] fi-easy Muunnokset — "Nopeus on km/s" — "Nopeudet ovat yksikössä $\text{km/s}$, joten vastaus on kilometreinä."
-- [Minor] for science: the star marks the source on the ground surface while the text says "alkukohta" (a source is usually below ground) — confirm the simplification.
+- [Minor] rutiini-jarjistys.png — the letter d touches the lower edge of the ground band — move the dimension line and label a few units down.
 
 ## Checked
-- Picture rutiini-jarjistys.png: source, wave arcs, station and distance d read without words; nothing clipped.
-- 360 px captures with solution open: fy5-r-jarjistys-fi-1, -en-1, -fi-easy-1; JSON texts and alt texts in three languages.
+- Round 2 delta (diff from 203731f0ca). New picture opened at full size and in fi and fi-easy captures: waves now spread into the ground, d sits on its dimension line and is legible, nothing clipped. fi-easy unit sentence fixed.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

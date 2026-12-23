@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 088a188f27f82f2a
+CONTENT-HASH: c703f976f8c387fe
 
 ## Blocking
 - none
 
 ## Polish
-- fi-easy "Se on pituuden Δl verran pidempi" (alt) could say which spring: "Punnuksella kuormitettu jousi on Δl verran pidempi".
+- none
 
 ## Checked
-Checked: packet, fi/en/fi-easy texts, 360 px capture with the solution open (fi; further languages where noted). The unstretched-length reference line makes Δl readable; one answer checked (135 N/m); the mass-for-force and cm errors are real and their feedback names them.
+Checked: round 2 diff of the fi, en and fi-easy texts, alt-text rewording only in fi and fi-easy; the round 1 fi-easy polish (which spring is longer) is fixed. Figure, solution path and error feedback stand as passed in round 1.

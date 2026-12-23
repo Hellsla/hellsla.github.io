@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d7091dedc6efe735
+CONTENT-HASH: 307bb34853daa126
 
 ## Blocking
 None.
 
 ## Polish
-- $g=9{,}81\,\text{m/s}^2$ is listed under "Annettu", but the situation never gives it (all three languages). Not blocking: it is a table constant, and the passed templates (nyppyla, tukivoimat, jaksonaika) do the same. Naming it in the situation would make "given" true.
+- $g=9{,}81\,\text{m/s}^2$ is listed under "Annettu" but the situation does not give it. It is a table constant and the passed templates do the same (unchanged from round 1).
 
 ## Checked
-- Own code: 8 hand tests, 600 rows, 1200 error values; no deviation. Error values are at least 68 % from the answer.
-- `ilman-juurta`, `ilman-juurta-kmh`, `ilman-g` and `ei-muunnosta` compute what their feedback says, in all three languages.
-- Model: horizontal road stated, N = mg, fully developed static friction gives the normal acceleration at the greatest speed; the mass cancels. Conditions are stated.
-- The km/h variant asks for the unit and converts by 3.6.
-- Picture: r runs from the centre to the middle of the lane.
+- Changed: the km/h substitution now carries the factor (3.6 km/h)/(1 m/s) in fi, en and fi-easy. Units cancel to km/h and the expression gives the stated answer (μ₀ = 0.450, r = 65.0 m: 16.94 m/s, 61.0 km/h).
+- The conversion step and the `ei-muunnosta` feedback agree with it. The m/s variant is rightly without the factor.
+- The fi picture description matches the picture: r is drawn from the centre of the curve.
+- The template and generator are unchanged since round 1, so its recomputation stands: 8 hand tests, 600 rows, 1200 error values; no deviation.

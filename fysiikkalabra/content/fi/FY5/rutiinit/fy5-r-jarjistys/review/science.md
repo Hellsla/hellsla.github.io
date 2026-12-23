@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: c99ac1aaac713c75
+VERDICT: PASS
+CONTENT-HASH: 6021b4090e1fe48c
 
 ## Blocking
-1. **A** `assets/pics/fy5/rutiini-jarjistys.png`: the wave arcs around the star are drawn only above the ground surface, in the air, and none in the ground. P and S waves travel in the ground, and S waves cannot travel in air at all. The picture shows the wrong medium for the very waves the task times. Fix: draw the arcs inside the ground (below the surface), spreading from the star.
-
-## Polish
 None.
 
+## Polish
+- The label d touches the lower edge of the ground in the new picture.
+
 ## Checked
-- Own code, from d/vS − d/vP = Δt: 4 hand tests, 300 rows, 600 error values; no deviation. Closest error value 34 % from the answer.
-- `vain-s` = vS·Δt and `erotus` = (vP − vS)·Δt match their feedback in all three languages.
-- Both speeds and Δt are given; constant speed and equal paths are stated in the principle; units km/s · s = km are right. Speeds and distances are realistic.
-- The texts and the template need no change.
+- Round 1 Blocking fixed: the wave arcs are now inside the ground, spreading from the star, and none is in the air. The medium is right for P and S waves.
+- In the picture d runs from the star to the middle of the station, as the text defines it, and the picture descriptions still fit.
+- fi-easy: the speeds are in km/s, so the distance is in kilometres. Right.
+- The template and generator are unchanged since round 1, so its recomputation stands: 4 hand tests, 300 rows, 600 error values; no deviation.

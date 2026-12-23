@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b6a21803b415778e
+CONTENT-HASH: b1b098430558fd80
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fi-easy virheet.ilman-askelta — "3 dB välein" lacks the case ending used elsewhere in this template — "$3\,\text{dB}$:n välein".
-- [Minor] all Järkevyys — the full stop is missing and the unit is "dB" where the rest has "dB(A)" — "$85\,\text{dB(A)}$."
-- [Minor] fi tilanne — "Melutaso työntekijän korvalla" — "Melutaso työntekijän korvan kohdalla".
+- [Minor] fi-easy tilanne — the object-first sentence "Ylempää toiminta-arvoa … vastaa" is hard for an S2 reader — "Ylempi toiminta-arvo $85\,\text{dB(A)}$ vastaa kahdeksan tunnin altistusta."
+- [Minor] fi-easy tilanne — "toiminta-arvo" and "annos" are not explained — add "(raja, jonka jälkeen työnantajan pitää toimia)" and "(melun kokonaismäärä)".
+- [Minor] all Järkevyys — the full stop is still missing after "$85\,\text{dB(A)}$".
 
 ## Checked
-- No picture; the exponent in the substitution is small but legible at 360 px.
-- 360 px captures with solution open: fy5-r-melualtistus-fi-1, -en-1, -fi-easy-1; JSON texts and alt texts in three languages.
+- Round 2 delta (diff from 203731f0ca). fi and fi-easy captures seen: new stem, question and dB(A) wrap cleanly.
 
 ## Scores
 illustrations – (none) · typography 4 · Finnish 4 · accessibility 5
