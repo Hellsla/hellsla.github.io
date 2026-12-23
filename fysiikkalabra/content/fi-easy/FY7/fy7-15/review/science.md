@@ -1,18 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: ec497d50cf044e18
+CONTENT-HASH: 04e5291407e63677
 
 ## Blocking
-None.
 
 ## Polish
-- lesson.md (Malusin laki) — the decrease slows down again after 45°, as the graph and the conclusion's model answer (12,5 / 25 / 12,5 percentage points) show. NYT: "Kuvaajasta näkyy, että intensiteetti pienenee aluksi hitaasti ja vasta sitten nopeammin." -> UUSI: "Kuvaajasta näkyy, että intensiteetti pienenee aluksi hitaasti, nopeimmin $45^\circ$:n kohdalla ja lähellä $90^\circ$:ta taas hitaasti."
+- inquiry.json, `ennuste-kierto` (correct option), and lesson.md, Malusin laki — "aluksi hitaasti ja vasta sitten nopeammin" leaves out that the decrease slows again near 90° — add "ja lähellä $90^\circ$:ta taas hitaasti". (Repeated.)
+- inquiry.json, `tarkistus-3`, last criterion — asks for reading the table, which the prompt does not — accept a calculated 12,5 % too. (Repeated.)
 
 ## Checked
-- Read in full: lesson.md, inquiry.json, exit-ticket.json, lesson-answers.py, sim-spec.md, assets/sims/fy7/fy7-15/sim.js. Also meta.json in full; figures.json only in part (long alt texts cut at 900 characters).
-- Computed myself: cos² at 30, 45, 60, 90°; two polarisers at 0–90° and three at 0–90°; Brewster 53,1° and 56,3°, refraction 36,9°; worked example 281,8 W/m²; malus-koe with its three mistakes; sovitus by least squares from the table (360,7 lx, 14,6 lx, ΔA 2,4 lx); siirto 2,128 m with both mistakes; tarkistus-2 2,066 mW with its three mistakes.
-- By hand only: pysahdy answers (300 and 50 W/m²), virhe (25 W/m²), tarkistus-3 (12,5 %).
-- Simulation: code implements halving, then Malus between successive axes, amplitude proportional to √I. simState on the page matches my values at 13 settings, covering all three experiments; the limits (ideal polarisers, not to scale, model values) are stated.
-- Scope: Malus and Brewster are marked syventävä; the core path is qualitative.
-- Assessment: one correct option each; 3D glasses at 90° and 45°, tilted sunglasses, tinted versus polarised lens and the crossed third film are right.
-- Figures viewed: polariser, sheets, polarisaattorit (vector lengths follow cos 30° and cos 60°), glare, components, graph, brewster, fit, four options, scene. The hero was partly covered in the capture.
-- Not judged: the exercise set and its figures.
+- Changed assertion (simState.d = 20 for θ1 = 170°, θ3 = 10°) is right: a transmission axis is a line, so 160° apart is the acute angle 20°; cos² 160° = cos² 20° = 0.883 and I3 = 44.15 % either way.
+- Run on this page: 170°/10° shows 20°, 180°/0° shows 0°, 0°/90° shows 90°, 0°/95° shows 85°; I3 and cos² agree with each. `test_sims.py fy7-15` passes.
+- No text, `calc` box or experiment contradicts the acute angle; the experiments with two films use 0–90°.
+- lesson.md, inquiry.json and exit ticket read against the Finnish: same physics. Numbers of inquiry.json (solutions included) and the exit ticket compared by script: no differences. The solutions' prose was compared by numbers only.
+- Figures: judged on the Finnish page; this page's labels were not viewed.
+- Recomputed: Malus shares, two- and three-film series, Brewster 53.1° and 56.3°, worked example 281.8 W/m², fit 360.7 lx, 14.6 lx and ±2.4 lx, lake 2.128 m, laser 2.066 mW, every listed mistake value.
+- Experiments: each locks the other parameters that matter and varies one; model limits are stated.
+- One correct option in each choice task; distractors and feedback right.
