@@ -1,23 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 1f5176e2a26d53d4
+CONTENT-HASH: 8284ef22e9fb338d
 
 ## Blocking
 
 ## Polish
-- lesson.md "Yleinen virhekäsitys" (35 °C derivation and the weighted-average line) — the sentence "Viimeisen ryhmän ensimmäisellä rivillä yhtälö on jaettu puolittain kilogrammalla…" is hard to follow, and the colon used as a division sign ("&: 4,0 kg") is unfamiliar to S2 readers — fix: show the cancelling in the rows themselves and write the division as a fraction.
-- inquiry.json "check-c2" (Lämpötasapaino check) — it repeats the lesson's misconception example exactly (1,0 kg 80 °C + 3,0 kg 20 °C = 35 °C), so it tests recall, not understanding — fix: change the masses and temperatures, e.g. 2,0 kg at 90 °C and 1,0 kg at 30 °C.
-- inquiry.json "virhe" — the correct option is the only one that carries the full corrected solution, so it can be picked by its length — fix: move the corrected result into the feedback and keep the option to one sentence.
-- Goal "kalorimetrinen mittaus" — in the investigation the student only predicts the mixing temperature. Finding an unknown c from measurements happens only in the example and the check — fix: an optional experiment where the sim hides the substance and the student calculates c from T.
-- lesson.md Ydinajatus, "Siksi vesi on myös hyvä lämmönsiirtoaine" — "Siksi" does not follow from the preceding sentence about coastal temperatures — fix: "Veden suuri ominaislämpökapasiteetti tekee siitä myös hyvän lämmönsiirtoaineen."
+- inquiry.json:329 "check-c2" — repeats the misconception example exactly (1,0 kg at 80 °C + 3,0 kg at 20 °C = 35 °C), so it tests recall — use 2,0 kg at 90 °C and 1,0 kg at 30 °C (answer 70 °C), and update the options and feedback.
+- lesson.md:14 — "Tärkeä syy on tämä" does not say what it explains, and the later "Siksi vesi on myös…" does not follow from the sentence before it — "Tärkeä syy hiekan kuumuuteen on tämä: …"; "Veden suuri ominaislämpökapasiteetti tekee siitä myös hyvän lämmönsiirtoaineen lämmitysputkissa."
+- lesson.md:211 — "Viimeisen ryhmän ensimmäisellä rivillä…" is hard to follow, and ":" as a division sign on separate rows is unfamiliar — "Kilogrammat supistuvat pois, ja sulut kerrotaan auki."; write the weighted average as a fraction.
+- inquiry.json:116 "koe-1" — "kumpi lämpömittari liikkuu enemmän": the sim draws no thermometers, and one run does not compare sand with water — "Paina välillä Upota ja seuraa, kuinka paljon veden lämpötila nousee."
+- Goal "kalorimetrinen mittaus" — in the investigation the student never determines an unknown c; that happens only in the example and check 4 — add to koe-1 or the conclusion: "Laske yhden kokeen T:stä kappaleen c ja vertaa valittuun arvoon."
 
 ## Checked
-- Path: hook, optional retrieval, two predictions, then two experiments, a conclusion, theory, an example. The Miksi question is answered in the Ydinajatus text after the student has committed.
-- Predictions: both can be refuted by the model values. The wrong options' feedback names the misconception (equal energy, averaging temperatures, hot water "active"). I recalculated the numbers (26,8; 44,0; 40,0; 63,1) and they are right.
-- Variable control: koe-1 locks everything except c, koe-2 varies only the hot water mass. Both have min 2 and measured columns.
-- Sim at 390 and 1280 px: readable, text sits behind Käyttöohje, Mallin oletukset and Laskennan selitys, and the speed control is present. Model assumptions are stated.
-- The figures (hero, water-sand, calorimeter, c-bars) are legible. Their aria-labels carry the data without giving the answer to the task. The c-bars figure is to scale.
-- Worked example: seven stages, one step each. Symbolic first, then substitution. Includes a reasonableness check and a comparison with the sim.
-- Siirto and tarkistus-2: answers 29,1 and 891 are right. The mistake values (220; 21,3; 768; 501) match real error paths. Hints are progressive and the solutions are complete.
-- Exit ticket: tests Q = cmΔT and the meaning of c. Explain criteria are observable and match the question.
-- Finnish is clear selkokieli; terms agree with the glossary. Units are in LaTeX.
-- Exercises were not judged (reviewed apart).
+- Path: hook, retrieval, predictions, two experiments, conclusion, theory, staged example; the Miksi question is answered.
+- Predictions are refutable by model values; wrong-option feedback names each misconception.
+- Variable control: koe-1 varies only the substance, koe-2 only the hot-water mass.
+- Sim at 390 and 1280 px, initial and running: readable, readouts consistent, model text behind the named boxes.
+- Figures legible; water-sand and calorimeter figures sit beside their paragraphs at 1280 px.
+- Worked example: seven stages, symbols before numbers, reasonableness check.
+- Check 4 and siirto: hints progressive, solutions followable.
+- Exit ticket tests Q = cmΔT and the meaning of c.
+- Captures taken for this review (fi-easy had none).
+- Exercises not judged (reviewed apart).

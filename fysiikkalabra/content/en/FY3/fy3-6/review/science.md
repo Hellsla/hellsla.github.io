@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: a070c20fd656fc34
+CONTENT-HASH: 46a063cd45e1eb5e
 
 ## Blocking
 
 ## Polish
-- lesson.md:107 — "sand … gets many times hotter with the same energy" can read as a ratio of temperatures — write "its temperature rises many times as much".
-- lesson.md:103 — "Experiments show that the quantity of heat … is directly proportional" holds while $c$ is about constant over the range (C, fine at this level) — optionally "within everyday temperature ranges".
+- lesson.md:43–44 — the calorimeter figure labels the water $T_\text{v}$, $m_\text{v}$, but the worked example and the simulation write $T_\text{w}$, $m_\text{w}$ — use the subscript w in the English figure.
+- lesson.md:45 — the "after" panel shows a heat arrow $Q$ beside "same $T$ everywhere"; at equilibrium no net heat is transferred — say in a caption that $Q$ was transferred before equilibrium was reached.
+- lesson.md:14 — "sand … gets many times hotter with the same energy" can read as a ratio of temperatures and omits equal masses — "the temperature of an equal mass of sand rises about five times as much".
 
 ## Checked
-- Definitions: heat as energy in transfer, internal energy, $c$, $C = cm$, thermal equilibrium, calorimeter. They agree with the prerequisite chapter (kertaus: $\Delta U = Q$ when no work is done). The condition that the phase does not change is stated at the formula, in the summary and in the worked example.
-- Signs: $Q$ and $\Delta T$ are negative on cooling, and the balance equation uses positive heats on both sides. The derivation of the weighted mean is correct, and so is the claim that the plain mean holds only for equal heat capacities.
-- I recomputed every number in one script: prediction 1 (26.8 °C / 44.0 °C, 8.5 kJ / 30 kJ, 838 J/K and 160 J/K), prediction 2 (40.0, 55.0, 63.1 °C), the worked example (5656.5 J, 374.6 J/(kg·K); 24.6 °C gives 383; a copper object gives 24.6 °C; $C_\text{m} \approx 75$ J/K), the misconception (35 °C; water vs iron ×9.3), find-the-error (wrong 6.6 °C, kelvin route also 6.6 °C, right 30.0 °C), siirto (29.09 kg; mistakes 220 and 21.3), check 3 (890.6; mistakes 768 and 501; 134 J/K, ratio 6.3), checks 1 and 2 (4500 vs 838 J/K; 35 °C, 65 °C) and the exit ticket (419 kJ; ×9.3). All match.
-- Significant figures: the worked example gives 2 s.f. because the 4.5 K difference limits it, siirto gives 2 s.f. because of the 8.0 K difference, and check 3 gives 3 s.f. because of the 11.0 K difference. Each choice is justified correctly. All answers are inside the tolerance.
-- Each prediction has exactly one correct option. Every distractor's feedback names the right physics with model values. Find-the-error has one correct option, and its kelvin-conversion feedback is correct (the shift of 273.15 passes straight to the result).
-- Simulation: `Teq`, `Q` and `QW` implement $c_1m_1(T_1-T)=c_2m_2(T-T_2)$, and $Q = QW$. The 1280 px capture shows the default state (Cu 0.20 kg at 100 °C, 0.30 kg of water at 20 °C): 24.6 °C, 5.80 kJ, 4.6 K and 75.4 K, which matches the worked example's "try it in the simulation". The exponential approach is labelled as illustration only, the speed control changes only the pace, and the model box states insulation, no container heat capacity and no phase change.
-- Experiments: koe-1 locks mW, TW0, mB and TB0 and varies only cB (option values "800" and "4190" exist). koe-2 locks all but mB, and the slider range 0.05–1.00 kg covers 0.20, 0.50 and 0.80 kg. `simState` exposes Teq and CB. The koe-1 capture shows 26.8 °C for sand.
-- The conclusion and lake explain model answers agree with the theory. The conclusion calls its numbers model values and states the no-loss assumption.
-- Figures: water vs sand with the same Q has ΔT about ×5 (800/4190 = 0.19). The bar chart values match the table. The calorimeter figure's numbers match the worked example and the figure is labelled "not to scale".
-- Scope: inside FY3 "aineen lämpeneminen ja jäähtyminen" and the calorimetric measurement. Nothing comes from later courses.
+- Definitions: heat as energy in transfer, $c$, $C = cm$, thermal equilibrium and calorimeter are right; "phase does not change" is stated at the formula, in the summary and in the worked example.
+- Model: the balance equation, its signs, the derived weighted mean and the no-loss assumption are correct and stated where used.
+- Recomputed in one script, all match: worked example 5656.5 J, 374.6 J/(kg·K) (24.6 °C gives 383), 35 °C mixture, find-the-error 6.6 °C (also in kelvins) and 30.0 °C, bathtub 29.09 kg (mistakes 220, 21.3), check 3 890.6 (mistakes 768, 501), exit ticket 419 kJ and ×9.3.
+- Predictions, checks and find-the-error: exactly one correct option each; every distractor is wrong and its feedback gives the right physics and numbers.
+- Significant figures: each answer is limited by the temperature difference the text names; accepted tolerances contain the rounded answers.
+- Simulation run in the English preview: 26.8, 44.0, 40.0, 55.0, 63.1 and 24.6 °C, with $Q$ given out equal to $Q$ received; a cold object (5 °C in 50 °C water) gives the right negative sign.
+- Changed code: Immerse now starts from a click event; Enter on the button starts the run, both temperatures approach and end at 24.618 °C. The assertion change replaces mousedown with click only; expected values and tolerances are the same.
+- Experiments: each locks everything but the varied parameter, and `simState` gives Teq and CB at those values.
+- Figures: measured in the images, the $\Delta T$ brackets are about 1 : 5.1 (theory 5.2) and the bars fit the axis; the calorimeter's numbers match the worked example.
+- Scope: inside FY3; the exponential approach is stated to be illustration only.
