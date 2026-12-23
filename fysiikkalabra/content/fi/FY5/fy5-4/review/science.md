@@ -1,18 +1,18 @@
 VERDICT: FAIL
-CONTENT-HASH: 0d071886b61840ef
+CONTENT-HASH: e361e355a194c81b
 
 ## Blocking
-- **A (assessment)** `inquiry.json:193` (exp-1 question, answer 19.81 m/s, tolerance 0.02) — the accepted band is 19.41–20.21 m/s, so the answer **20 m/s** is marked correct. That is the one table speed at which the prompt itself says the grip does *not* hold, and the solution says "taulukon nopeus 20 m/s ylittää sen". A student who copies the number from the prompt without calculating is told it is right. A smaller tolerance does not help: the page accepts at least ±2 %. — Fix: move the limit away from the table speeds. For example, ask for the limit on wet asphalt (μ₀ = 0.50, r = 50 m): v = √(0.50 · 9.81 m/s² · 50 m) = 15.66 m/s, band 15.35–15.97, so 15 and 20 are both rejected. Change with it the prompt, hints, mistakes (no μ₀: 22.15; v²: 245.3), the solution with its force diagram (F_mu = 0.50 · 14715 N = 7358 N), the rounding sentence, the reasonableness check, and lesson-answers.py.
+- **A (assessment, limit value)** `inquiry.json:193-211` (exp-1 question: tolerance, `solution` Vastaus and Järkevyys) — the task asks for the *largest* speed at which the car still stays on the track. The exact limit is 15,660 m/s, but the solution answers "15,7 m/s … 16 m/s", both above it. At 15,7 m/s the car needs 7395 N and at 16 m/s 7680 N, while the road gives at most 7357,5 N, so at the stated answers the car slides. This breaks the guardrail "a limit value is rounded to the safe side: an 'enintään' value down", which the fy5-15 solutions already follow. The tolerance 0,025 (15,27–16,05) also marks 16 as right. — Fix: Vastaus "$15{,}6\,\text{m/s}$ eli noin $56\,\text{km/h}$; tulos pyöristetään alaspäin, koska kysytään suurinta nopeutta", without the 16 m/s sentence; the check with 15,6 m/s: about 7,3 kN, just below the lähtökitka 7,36 kN; tolerance 0,02 (15,35–15,97, which rejects 15, 16 and 20).
 
 ## Polish
-None.
+- inquiry.json:87 (pred-2, right option's feedback) — after the grip fails the friction in the model is perpendicular to the car's velocity, so it no longer points exactly at the track's centre — "Kitka kääntää autoa yhä sisäänpäin mutta ei riitä kääntämään sitä radan tahtiin".
 
 ## Checked
-- Read: the whole packet (lesson.md, inquiry.json, lesson-answers.py, exit ticket, sim-spec, sim.js, guardrails, force-diagram rules).
-- Looked at: 14 figure captures and the simulation at 1280 and 390 px. The exercise set was not judged.
-- Recalculated: exp-1 19.81 by script; the example 6.0 kN and μ₀ 0.51, siirto 15.34 m/s, check-2 148 N and check-3 0.765 N by hand.
-- Accepted bands of all three numeric tasks against the listed mistakes: none inside. The only obvious wrong value inside is the 20 m/s above.
-- Figure 3: Δv = v₂ − v₁ points to the centre. Figure 5: 2 and 8 m/s² at 10 and 20 m/s with r = 50 m.
-- Force diagrams: friction towards the centre, N < G on the crest, N > G in the dip; acceleration drawn apart from the forces; the wrong options differ by the intended error only.
-- Simulation: F = mv²/r and μ₀mg agree with the readouts (6.75 kN and 11.77 kN at 15 m/s); the slide limits are stated.
-- Experiments: each locks everything except its varied quantity.
+- The previous Blocking (19,81 m/s, where 20 was accepted) is gone: wet asphalt, answer 15,66 recomputed; mistakes 22,15 and 245,25 agree with their feedback.
+- Definitions and causality: Δv, the limit of a short interval, a_n perpendicular to v, keskeisvoima as a sum of real forces, keskipakoisvoima only in the rotating frame: right and the same in theory, summary and feedback.
+- Worked example: 6000 N, μ₀ ≥ 0,5097, stated as 0,51 (rounded up, as a minimum should be).
+- Experiment 1: 750, 3000, 6750, 12 000, 18 750, 27 000 N against 11 772 N; experiment 2: ratio 0,920 for every mass; each locks everything but its varied quantity.
+- Transfer 15,34 m/s (18,79; 10,85), check 2 148,0 N (47,12; 294,3), check 3 0,765 N and 1,67 N.
+- Force diagrams: friction towards the centre, N < G on the crest, N > G in the dip, acceleration apart from the forces; each wrong option has only its intended error.
+- Graph a_n(v): 2,0, 8,0 and 4,0 m/s² at the marked places.
+- sim.js: F_μ = min(mv²/r, μ₀mg), slide radius v²/(μ₀g); the simplification of the slide is stated in the model box.
