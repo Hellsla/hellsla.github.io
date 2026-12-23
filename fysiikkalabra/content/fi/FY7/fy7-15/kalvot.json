@@ -3,7 +3,7 @@
  "calc": {
   "I1": "720/2",
   "I2": "720/2*(sqrt(3)/2)**2",
-  "a2": "90-60",
+  "aB": "90-30",
   "n2": "sqrt(3)"
  },
  "slides": [
@@ -26,7 +26,7 @@
    "box": "Ennusta",
    "left": [
     {
-     "p": "Lampun valo kulkee kahden polarisaattorikalvon läpi. Jälkimmäistä kierretään: kalvojen kulma $\\theta$ kasvaa $0^\\circ \\to 90^\\circ$.",
+     "p": "Lampun valo kulkee kahden polarisaattorikalvon läpi. Jälkimmäistä kierretään: kalvojen kulma $\\theta$ kasvaa $0^\\circ \\to 90^\\circ$. $I_1$ on intensiteetti ensimmäisen kalvon jälkeen.",
      "f": false
     },
     {
@@ -51,7 +51,7 @@
      "p": "**C:** aluksi hitaasti, sitten nopeammin. Kulmalla $90^\\circ$ ihanteellisten kalvojen läpi ei tule valoa."
     }
    ],
-   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kuvaajissa I on toisen kalvon jälkeinen intensiteetti, 1 = arvo kulmalla 0°."
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kuvaajissa I on toisen kalvon jälkeinen intensiteetti."
   },
   {
    "type": "kokeile",
@@ -305,7 +305,7 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: I2 on pienempi kuin I1, mutta yli puolet siitä, koska kulma on alle 45°. Yksikkömuunnoksia ei tarvita."
+   "notes": "Järkevyys: I2 on pienempi kuin I1, mutta yli puolet siitä, koska kulma on alle 45°. Yksikkömuunnoksia ei tarvita. Malusin lain tuleva valo on tässä I1."
   },
   {
    "type": "tilanne",
@@ -383,11 +383,11 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Valo tulee ilmasta läpinäkyvään levyyn. Kun tulokulma on $60{,}0^\\circ$, heijastunut valo on täysin polarisoitunutta. Ilman taitekerroin on $1{,}00$.",
+     "p": "Valo tulee ilmasta läpinäkyvään levyyn, ja heijastunut valo on täysin polarisoitunutta. Taittunut säde kulkee levyssä $30{,}0^\\circ$:n kulmassa normaaliin nähden. Ilman taitekerroin on $1{,}00$.",
      "f": false
     },
     {
-     "p": "**a)** Kuinka suuri on taitekulma?",
+     "p": "**a)** Kuinka suuri on tulokulma?",
      "f": false
     },
     {
@@ -412,14 +412,14 @@
    "cols": "c64",
    "left": [
     {
-     "p": "$\\alpha_\\text{B} = 60{,}0^\\circ$, $\\ n_1 = 1{,}00$. Kysytään $\\alpha_2$ ja $n_2$.",
+     "p": "$\\alpha_2 = 30{,}0^\\circ$, $\\ n_1 = 1{,}00$. Kysytään $\\alpha_\\text{B}$ ja $n_2$.",
      "f": false
     },
     {
      "h": "a) Heijastunut ja taittunut säde ovat kohtisuorassa"
     },
     {
-     "math": "\\alpha_2 = 90^\\circ - \\alpha_\\text{B} = 90^\\circ - 60{,}0^\\circ = {n:a2:3}^\\circ"
+     "math": "\\alpha_\\text{B} = 90^\\circ - \\alpha_2 = 90^\\circ - 30{,}0^\\circ = {n:aB:3}^\\circ"
     },
     {
      "h": "b) Brewsterin laista ratkaistaan taitekerroin"
@@ -429,10 +429,10 @@
      "main": true
     },
     {
-     "math": "n_2 = 1{,}00\\cdot\\tan 60{,}0^\\circ = {n:n2:3}"
+     "math": "n_2 = 1{,}00\\cdot\\tan 60{,}0^\\circ \\approx {n:n2:3}"
     },
     {
-     "answer": "$\\alpha_2 = {n:a2:3}^\\circ$ ja $n_2 \\approx {n:n2:3}$"
+     "answer": "$\\alpha_\\text{B} = {n:aB:3}^\\circ$ ja $n_2 \\approx {n:n2:3}$"
     }
    ],
    "right": [
@@ -442,7 +442,7 @@
      "f": false
     }
    ],
-   "notes": "Tarkistus taittumislailla: 1,00 · sin 60,0° = 1,73 · sin 30,0°. Yksikkömuunnoksia ei tarvita."
+   "notes": "Tarkistus taittumislailla: 1,00 · sin 60,0° ≈ 1,73 · sin 30,0°. Yksikkömuunnoksia ei tarvita."
   },
   {
    "type": "pohdi",

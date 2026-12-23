@@ -60,7 +60,7 @@ def _opt(fid, label, pts):
     f.tex(x0 - 14, y0, "0", "end", INK, 40, 40)
     f.tex(X(90), y0 + 40, r"90^\circ", "middle", INK, 40, 90)
     f.tex((x0 + X(90)) / 2 - 10, y0 + 40, r"\theta", "middle", INK, 40, 40)
-    f.tex(x0 + 22, y1 - 50, r"I", "start", INK, 40, 40)
+    f.tex(x0 + 22, y1 - 50, r"I : I_1", "start", INK, 40, 140)
     return f.svg()
 
 
@@ -163,7 +163,7 @@ def _brew(fid, solved):
     page.ray(f, [(hx, ys), (hx + L * math.sin(a2), ys + L * math.cos(a2))], w=4, arrow_at=0)
     page.arc(f, hx, ys, 65, -150, -90, w=3)
     page.arc(f, hx, ys, 100, 60, 90, w=3)
-    f.tex(hx - 40, ys - 115, r"60{,}0^\circ", "end", INK, 36, 140)
+    f.tex(hx - 40, ys - 115, r"60{,}0^\circ" if solved else r"\alpha_\text{B} = \,?", "end", INK, 36, 180)
     f.tex(20, ys - 40, r"\text{ilma}", "start", INK, 36, 90)
     f.tex(20, ys + 200, r"\text{levy},\ n_2" + (r" \approx 1{,}73" if solved else r" = \,?"), "start", INK, 36, 240)
     if solved:
@@ -171,7 +171,7 @@ def _brew(fid, solved):
         f.path(f"M{n(hx + r1[0] * s)},{n(ys + r1[1] * s)} L{n(hx + (r1[0] + r2[0]) * s)},{n(ys + (r1[1] + r2[1]) * s)} "
                f"L{n(hx + r2[0] * s)},{n(ys + r2[1] * s)}", "none", INK, 3)
         f.tex(hx + 52, ys + 34, r"90^\circ", "start", INK, 36, 90)
-    f.tex(hx + 140, ys + 130, r"\alpha_2 = " + (r"30{,}0^\circ" if solved else r"\,?"), "start", INK, 36, 180)
+    f.tex(hx + 140, ys + 130, r"\alpha_2 = 30{,}0^\circ", "start", INK, 36, 180)
     return f.svg()
 
 
