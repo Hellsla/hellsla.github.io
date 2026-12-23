@@ -2,15 +2,19 @@ VERDICT: PASS
 CONTENT-HASH: 71338a3df1f75cbd
 
 ## Blocking
-(none)
 
 ## Polish
-- content/fi/FY5/fy5-3/inquiry.json (koe-2 measure) — the columns s and t depend only on when the student records and do not help test the prediction — record v only, or v and 2πr.
-- content/fi/FY5/fy5-3/lesson.md (Nopeuden muutos) — that the net force points to the centre side is asserted, not read from the Δv figure — add "samaan suuntaan kuin nopeuden muutos Δv" and show Δv at the arc's midpoint pointing inward.
+- exit-ticket.json:1-10 — neither question tests the core idea (direction changes, tangent departure); both are rate arithmetic — replace q1 with e.g. "Karuselli pyörii tasaisesti. Miksi lapsen nopeus muuttuu, vaikka vauhti on vakio, ja mihin suuntaan irronnut hattu lähtee?"
+- lesson.md:44 (Kaava, first paragraph) — the title says *jaksonaika*, the text only *kierrosaika* — "kierrosaika eli jaksonaika $T$".
+- inquiry.json koe-1 intro — one block of over 100 words before the buttons — cut the list of table columns (the table shows them).
+- inquiry.json koe-1 intro — "radan ylä- ja vasemmassa reunassa" — "radan yläreunassa ja vasemmassa reunassa".
 
 ## Checked
-- Opening question is answered by koe-1, koe-2 and the theory; both predictions can be refuted.
-- Four option figures show four distinct paths; none marks the answer.
-- Theory and its release figure come after the predictions.
-- Sim at 390 px: controls, velocity-change panel and readout understandable.
-- Worked example staged, symbolic before numbers; checks and exit ticket test the core ideas.
+- Read: the whole packet (lines 1-789); captures contact-1, -2, -3, sim-1280, theory-1280-1, lab-1280. Exercises not judged.
+- Predictions precede evidence; distractor figures show four distinct paths; option feedback repairs each misconception.
+- Koe 1 and 2 separate the alternatives; T locked while r varies. Both are model results (Newton 1, v = 2πr/T built in), labelled as model values.
+- Koe 2 and the conclusion sit under the shared "Lisää tutkittavaa" box although not optional (template behaviour, not a lesson fault).
+- Theory figures sit beside their paragraphs and are legible; velocity blue and labelled.
+- Worked example: seven stages, symbolic first, followable.
+- Simulation at 1280 and 390 px: controls and readout understandable, explanations behind closed boxes.
+- Opening question is answered in Kaava and release sections.
