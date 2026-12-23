@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 2673ca14252234e8
+CONTENT-HASH: 80e661aefd37ed10
 
-Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 - Ei estäviä.
@@ -10,9 +10,6 @@ Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältö
 - Ei huomautettavaa.
 
 ## Checked
-- testi-19 laskettu itse: sin 48,0° = 0,74314; 0,74314 / 1,33 = 0,55876; β = 33,970° ≈ 34,0°. Vastaus oikein.
-- Virhearvot: arcsin(1,33 · sin 48,0°) = 81,26° (kertominen) ja 48,0° / 1,33 = 36,09° (kulman jakaminen). Jälkimmäinen poikkeaa 6,2 %, joten sen palaute näkyy. Palautteet oikein.
-- Ohje, vihje 3 ja ratkaisu käyttävät kulmaa 48,0°; vanhoja lukuja (40,0°; 28,9°; 58,75°; 30,08°) ei jäänyt jaksoon. Luvut ovat samat kolmessa kielessä.
-
-**Toinen delta (fd6c6703 → 79a4b6f0)**
-- teacher.md: templates/lesson.js tallentaa kenttiin syötetyt vastaukset selaimen localStorageen (ruukkilabra:vastaukset:<sivu>) ja palauttaa ne sivun avautuessa, joten uusi lause ”tallentaa vain opiskelijan omaan selaimeen” pitää paikkansa (luettu koodista, ei ajettu). Vanhaa väitettä ei jäänyt jaksoon.
+- s2 a: kulmakerroin 2,49 Ω/m · 0,2…1,2 m = 0,50…2,99 Ω eli noin 0,5–3 Ω. Kuparilla (1/29) 0,017–0,10 Ω.
+- ”Erottuu kosketusresistanssista” sopii d-kohdan vakiotermiin noin 0,4 Ω; vanha ”selvästi suurempi” ei pitänyt paikkaansa lyhyimmällä langalla. Ratkaisu, pisteytys, periaate ja vihjeet sanovat saman.
+- Muuttuneiden rivien luvut ja väitteet vastaavat suomenkielistä lähdettä.

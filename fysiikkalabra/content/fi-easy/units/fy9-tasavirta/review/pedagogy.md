@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d7b6a3dfa033bd79
+CONTENT-HASH: 3ddddc9e94e27139
 
 ## Blocking
-Ei ole.
+none
 
 ## Polish
-Ei ole.
+1. inquiry.json, *Tunnistamaton lanka* (kaikki kielet): virhearvo 0,6114 osuu nyt lyhimmän langan virheeseen (22 %, palaute näkyy). Samalla 0,80 m:n pisteen virhe (0,528; 5,7 %) ei enää saa palautetta, vaikka vanha arvo 0,5203 kattoi sen. Korjaus: pidä molemmat virhearvot, sama palaute.
 
 ## Checked
-Delta fe83f213..fd6c6703, Tarkistus 2. E = 4,30 V + 0,60 Ω · 0,50 A = 4,60 V, R_s = 0,60 Ω. Hyväksytty väli on 4,51–4,69 V ja Lähellä 4,37–4,83 V. Virhearvot 4,30, 4,15 ja 0,60 ovat sen ulkopuolella, joten niiden oma palaute näkyy (vanha 4,40 jäi Lähellä-alueelle). Palautteet nimeävät oikean virheen, ja tehtävä, vihje ja ratkaisu käyttävät samoja lukuja. Vanhoja lukuja ei jäänyt. Kolme kieltä vastaavat toisiaan, ja fi-easy on selkeä.
+Delta 2026-12-23 (7ab19d66..f4a2cd24). Virhearvon palaute sopii virheeseen (R/l yhdestä pisteestä). Kuva T1 ja vaihtoteksti (E, R_s) yhtenäiset teorian kanssa, epsilonia ei jää. 162 W -lause ja vihjeen "lähdeteholla" ymmärrettäviä, myös fi-easyssä.

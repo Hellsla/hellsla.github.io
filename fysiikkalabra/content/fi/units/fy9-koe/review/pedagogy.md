@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 25bf2f22fc6f4336
+CONTENT-HASH: bc79fda9ade260c9
 
 ## Blocking
-Ei ole.
+none
 
 ## Polish
-Ei ole.
+1. sovella/tasks.json s2 a ja solutions.md: "noin 0,5–3 Ω, joten se erottuu kosketusresistanssista" on perusteluna heikko, koska kosketusresistanssi on noin 0,4 Ω eli samaa luokkaa kuin lyhin lanka.
 
 ## Checked
-Delta fe83f213..fd6c6703, kertaustestin kysymys 19. arcsin(sin 48,0°/1,33) = 33,97°. Hyväksytty väli noin 33,3–34,7° ja Lähellä 32,3–35,7°. Virhearvot 36,09° (kulma jaettu) ja 81,26° (kerrottu) ovat sen ulkopuolella, joten oma palaute näkyy. Tehtävä, vihje, ratkaisu ja palautteet ovat yhtäpitäviä, vanhoja lukuja ei jäänyt, ja kolme kieltä vastaavat toisiaan.
-
-Toinen delta fd6c6703..79a4b6f0: teacher.md:n tallennusväite korjattu. Pitää paikkansa: templates/lesson.js (ANS_KEY) tallentaa vastaukset localStorageen, eikä templates-skripteistä löytynyt niitä lähettävää kutsua. Kolme kieltä vastaavat toisiaan.
+Delta 2026-12-23 (7ab19d66..f4a2cd24). s2 a: pisteytyskohta, periaate ja mallivastaus ovat keskenään yhtäpitävät; vanhaa "muutaman ohmin" -ilmausta ei jää. Virheellinen väite "selvästi suurempi kuin kosketusresistanssi" on poistunut.

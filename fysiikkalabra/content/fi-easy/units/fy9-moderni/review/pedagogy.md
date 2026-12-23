@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: dc38ee09dee9ff5b
+CONTENT-HASH: 4ceb68cf4699aa35
 
 ## Blocking
-Ei ole.
+none
 
 ## Polish
-Ei ole.
+none
 
 ## Checked
-Delta fe83f213..fd6c6703. Tarkistus 3:n mallivastaus ei enää väitä vedyn ja heliumin näkyvän kuvaajassa, ja fuusion perustelu on ymmärrettävä. Kentän poisto on perusteltu: s8 b ja d käyttävät a:n kerrointa μ, s9 c a:n Hubblen vakiota; s8 c ja s9 b eivät saa kenttää jo nyt. Opettajan sivu: 9 tehtävää, 20 + 8 · 15 = 140 p, fuusiotehtävän aineisto todellinen (lähde statistics). Kolme kieltä vastaavat toisiaan, fi-easy on selkeä.
+Delta 2026-12-23 (7ab19d66..f4a2cd24). Gammalähteen "noin 50–300 kertaa niin suuri" (laskettu: 53–320), s1 b:n järkevyyslause (vähän alle 1200) ja s3 d:n "lyhyemmät mitatut aallonpituudet (365–505 nm)" (vastaa taulukkoa). Lauseet ovat ymmärrettäviä.

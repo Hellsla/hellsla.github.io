@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: f7223a49fda1e36a
+CONTENT-HASH: 78f66e374232172b
 
 ## Blocking
 None.
@@ -8,10 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta fe83f213..fd6c6703 katselmoitu lähdetekstistä; sivua ei renderöity eikä kuvakaappauksia avattu. JSON jäsentyy.
-- en: tehtävä 19 (tulokulma 48,0°): taitekulma 34,0°, virhearvot 81,26 ja 36,09 laskettu itse; vihje ja ratkaisu yhtäpitävät; desimaalipiste oikein.
-- Tehtävällä ei ole kuvaa; vanhoja lukuja (40,0°, 28,9°) ei jäänyt tehtävään.
-- Toinen delta fd6c6703..79a4b6f0: teacher.md:n tallennuslause; kieli, välimerkit ja ladonta kunnossa. Lähdetekstin tarkistus, ei renderöintiä.
+- Delta 7ab19d66..f4a2cd24. Kieli en; vertailtu muuttuneet rivit fi-lähteeseen.
+- Tekstit: konstantaanilangan resistanssiväli $0{,}5$–$3\,\Omega$ sekä ratkaisussa että pisteytysperusteessa; lauseet yhtäpitävät.
+- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

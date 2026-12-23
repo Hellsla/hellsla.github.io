@@ -1,15 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8e64e6c3a1c418
+CONTENT-HASH: 08bc94e5ef8dff76
 
-Delta review: the hints on the 30 written parts of sovella/tasks.json (s1–s8), against the rubric, model solution and answers.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
+- Ei estäviä.
 
 ## Polish
-1. s7 b, hint 2 (en): $F_E = QE$, $Q = 2e$ where the rubric writes $F = qE$; optional: "The electric force is $F = qE$ ... The charge of the alpha particle is $q = 2e$."
+- Ei huomautettavaa.
 
 ## Checked
-- Each hint says the same physics as fi, with the rubric's model, symbols and sign conventions (s1 small-angle ratio route, s2 constant $Q$ after disconnection, s3 linearisation in $1/d$ with intercept, s4 $12\,\text{kV}$ to earth, s5 simultaneous $U$ and $I$, s6 $F = 2P/v$, s7 zero-level shift, s8 rounding $R_\text{min}$ up).
-- Numbers recomputed: $5.0\cdot10^{-4}\,\text{kg}$, $3.00\cdot10^{-3}\,\text{m}$, $1\,\text{pF·mm} = 10^{-15}\,\text{F·m}$, $0.0400\,\text{m}^2$, $5\cdot10^{-5}\,\text{km}$, $0.0060\,\text{m}^2$, $30\cdot24\cdot3600\,\text{s}$, $0.030\,\text{A}$: all correct.
-- No hint gives a final answer; decimal points; LaTeX.
+- Tunnistuskaavio (S3): W = ½CU², nuolen nimiö W ja vaihtotekstin ”energiaa W” sopivat yhteen ja teorian kaavaan; E jää kentän voimakkuudelle.
+- Massasuhde: m_p/m_e = 1836 ≈ 1840 ja √1840 = 42,9 ≈ 43. Vanhaa arvoa 1800 ei jäänyt jaksoon.
+- Defibrillaattori: √(2 · 200 J / 140 µF) = 1690,3 V ≈ 1690 V, kolme numeroa kuten lähtöarvoissa. Q = 0,237 C ja ½QU = 200 J täsmäävät.
+- s5 a: 5,67 V · 0,142 A = 0,805 W ≈ 0,81 W. Muut tehot (0,44; 0,87; 0,99; 0,96; 0,57; 0,36 W) oikein, suurin yhä 0,989 W.
+- Muuttuneiden rivien luvut ja väitteet vastaavat suomenkielistä lähdettä.

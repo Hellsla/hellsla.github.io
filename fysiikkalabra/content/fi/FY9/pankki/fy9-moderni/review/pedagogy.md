@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 5bf39d7196130bed
+CONTENT-HASH: 213bdd1dbd8a93d2
 
 ## Blocking
-None.
+none
 
 ## Polish
-- p-20 (approved wording): giving "slope = h/e" leaves only h = ek to the student. A later version could give the model eU_k ≈ hf and let the student infer the slope.
+1. p-20: uusi virhearvo 6,269 on ensimmäisen pisteen virhe (6,1 %), ja palaute näkyy. fi-easyn "Käytit vain toista pistettä" voidaan lukea "jälkimmäistä pistettä"; selvempi on "vain yhtä pistettä" (fi: "pelkkää yhtä pistettä").
 
-Delta 2026-12-23 (S1/F1). Tarkistettu p-26:n vaihtoehdon "Noin 0,9 MeV" palaute (git diff origin/main), muu pankki ennallaan. Virke on ymmärrettävä, "kasvu" viittaa selvästi nukleonia kohti laskettuun kasvuun, ja palaute ohjaa seuraavaan vaiheeseen (kerro nukleonien lukumäärällä) samalla tasolla kuin muut palautteet. Sisältö vastaa fi-easy- ja en-versioita. Polish: en-version "the energy must be multiplied by all of them" on kömpelö (parempi: "the increase must be multiplied by the number of nucleons"). Ei Blocking-löydöksiä.
+## Checked
+Delta 2026-12-23 (7ab19d66..f4a2cd24). p-20: virhearvo ja palaute, sijoituksen 6,68. Toisen pisteen virhe (6,408, 4,0 %) saa "Lähellä" kuten ennenkin. p-11: 2,32 eV. p-27: "sata kertaa" on oikea ja selvä. Kolme kieltä.

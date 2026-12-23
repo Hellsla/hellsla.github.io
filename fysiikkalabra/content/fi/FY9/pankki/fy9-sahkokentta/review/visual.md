@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 4bb755dcd3fa2188
+CONTENT-HASH: 8c41d8dc13bd2a13
 
 ## Blocking
 None.
@@ -8,9 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta fe83f213..fd6c6703: vain fi p-6:n Järkevyys-virke; kieli ja ladonta kunnossa, $-parit ehjät, JSON jäsentyy.
-- en ja fi-easy p-6 luettu: eivät muuttuneet eivätkä ole ristiriidassa (kenttä sama pallon kohdalla / pysyy samana).
-- Katselmointi lähdetekstistä; sivua ei renderöity, kuvaa p-6 ei avattu (ei muutosta).
+- Delta 7ab19d66..f4a2cd24. Pankki, kolme kieltä.
+- Tarkistettu ”jouleina/jouleiksi”, ”verrannollinen lukuun $1/d$” ja ”välin täyttää” (fi; fi-easy:n kaksi vastaavaa korjausta); en ei muuttunut.
+- Katselmointi lähdetekstistä (sivua ei renderöity, kuvia ei muutettu); desimaalierotin, merkinnät, oikeinkirjoitus ja JSON kunnossa.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

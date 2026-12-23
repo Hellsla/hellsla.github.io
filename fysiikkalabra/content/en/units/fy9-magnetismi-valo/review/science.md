@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 95577a1898e79630
+CONTENT-HASH: 0b64a5fe1f225a12
 
-Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältöä ei arvioitu uudelleen.
+Delta-katselmointi 2026-12-23 (muutokset 7ab19d66 → f4a2cd24); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
 - Ei estäviä.
@@ -10,10 +10,10 @@ Delta-katselmointi 2026-12-23 (muutokset fe83f213 → fd6c6703); muuta sisältö
 - Ei huomautettavaa.
 
 ## Checked
-- s12, yleinen virhe: 900 V / 0,020 m = 45 000 V/m ja 900 / 2,0 = 450, suhde 100. ”Sata kertaa” oikein.
-- s14, yleinen virhe: 34,0 V / √2 = 24,0 V ja oikea 17,0 V / √2 = 12,0 V, suhde 2. ”Kaksi kertaa” oikein.
-- `"check": false`, 7 kohtaa: s8 c (n), s11 c ja e (k), s12 b ja c (v), s13 b ja d (k) käyttävät aiemman kohdan tulosta, jota tehtäväteksti ei anna. Jokainen perusteltu. Laskin vastaukset: 41,8°; 8,06 µWb; 1,79 V; 62,2 mm; 12,4 mm; 0,179 T; 0,195 T.
-- teacher.md: tasks.json:ssa 16 tehtävää, 2 · 20 + 14 · 15 = 250 p; kohtien ja kriteerien pisteet täsmäävät. 20 pisteen tehtävät ovat nimetyt kaksi. Yhden aloitetun lisäksi jää 15 tehtävää.
-
-**Toinen delta (fd6c6703 → 79a4b6f0)**
-- s14, yleinen virhe: ”too large by a factor of two” on oikein, 24,0 V / 12,0 V = 2, ja vastaa fi-tekstiä.
+- Generaattori (M5), kuva katsottu: akseli on kelan tasossa ja kohtisuorassa paperiin menevää kenttää vastaan, joten vuo Φ = BA cos ωt muuttuu ja u₀ = NAB · 2πf pätee. ω-nuoli kiertää akselin ympäri. Vaihtoteksti vastaa kuvaa.
+- Poistetut virhearvot: siipi 0,4066 V (4,0 %) ja Sirius 9652 (2,8 %) jäivät ”Lähellä”-rajaan. Vihjeet ja ratkaisu käsittelevät pystykomponentin; Siriuksessa kysytään yksikössä K. Jäljelle jäänyt virhearvo on kummassakin oikea.
+- s3 c: 1,268 ± 4 % = 1,217–1,319, joten väli 1,22–1,31 mahtuu kokonaan rajoihin.
+- s5 b: vihje osoittaa hilaa koskevaan johtopäätökseen, kuten kriteeri ja mallivastaus.
+- s7 a: kehän pituus on nyt l kaikkialla, kuten kaavassa Nl/t; 11 245 · 26 659 m/s = 0,99996c.
+- s16 d: mallivastaus vertaa ehjään putkeen ja muoviputkeen, kuten kriteeri vaatii.
+- Muuttuneiden rivien luvut ja väitteet vastaavat suomenkielistä lähdettä.

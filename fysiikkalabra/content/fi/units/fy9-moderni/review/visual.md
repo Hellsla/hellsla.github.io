@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 8c37b484234e8f34
+CONTENT-HASH: 67def37049c77f49
 
 ## Blocking
 None.
@@ -8,10 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta fe83f213..fd6c6703 katselmoitu lähdetekstistä; sivua ei renderöity eikä kuvakaappauksia avattu. JSON jäsentyy.
-- fi (lähde): check:false kohdissa s8 b, s8 d ja s9 c perusteltu (jatkavat aiempaa kohtaa); tehtävätekstit eivät viittaa vastauskenttään.
-- tarkistus-3:n mallivastaus vastaa kuvaa fy8-11/sidosenergia-luku (A = 20–240, joten H ja He eivät näy; tarkistettu figures.py:n kuvauksesta).
-- teacher.md: 1 x 20 p + 8 x 15 p = 140 p vastaa tasks.jsonia; fuusiokokeen poikkeus ja päiväys oikein.
+- Delta 7ab19d66..f4a2cd24. Kieli fi; vertailtu muuttuneet rivit fi-lähteeseen.
+- Tekstit: taustasäteilyvertailu $50$–$300$, cesiumtehtävän järkevyystarkistus (2400:n puolikas 1200), aallonpituusväli $365$–$505$ nm.
+- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,10 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8e64e6c3a1c418
-
-Checked: Tehtävät cards (task 1, hints closed and open) at 390 and 1280 px, fi, fi-easy and en; no horizontal overflow, no clipped formulas in ol.parts; open hint boxes readable, formulas (fractions, units, \cdot) typeset cleanly; language and typography of the new texts read through.
+CONTENT-HASH: 08bc94e5ef8dff76
 
 ## Blocking
 None.
 
 ## Polish
-1. All parts, 390 px: the three closed hints stack on three rows (the labels do not fit one row at that width); at 1280 px two fit on the first row and the third wraps. Harmless; optional: shorten the labels on narrow screens. (Shared: templates/site.css ol.parts>li>.hints.)
+None.
+
+## Checked
+- Delta 7ab19d66..f4a2cd24. Kieli en; vertailtu muuttuneet rivit fi-lähteeseen.
+- Ennen/jälkeen-kuva S3 avattu (fi) ja uusi kaavio renderöity 350 px:n leveydellä tällä kielellä KaTeXilla: kondensaattorikortin nimiöt $W$ eivät peitä nuolta eivätkä viivoja, koko luettava. `units.py figures --check`: ajan tasalla. aria-label vastaa kuvaa.
+- Tekstit: kertoimet $1840$ ja $\sqrt{1840}$, latausjännitteen vastaus $1690$ V kolmella numerolla (vanhaa 1,7 kV:n mainintaa ei jäänyt inquiry-tiedostoon), tehoarvo 0,81.
+- Muut muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d77d0bc420712e3f
+CONTENT-HASH: 3a61d7c78129107a
 
 ## Blocking
 None.
@@ -8,10 +8,9 @@ None.
 None.
 
 ## Checked
-- Delta fe83f213..fd6c6703 katselmoitu lähdetekstistä; sivua ei renderöity eikä kuvakaappauksia avattu. JSON jäsentyy.
-- fi-easy: s9 a:n laajennettu tehtävänanto vastaa pisteytyskriteerejä (katkoviiva 6,0 km:iin, vakioiden merkitys); unit.md:n koetilalause ja teacher.md:n tallennuslause luettu koetila.js:ää vasten.
-- Valaisintehtävän muuttuneet kohdat (fi ja fi-easy) luettu; en:n "shallower" on yksiselitteinen ja yhtäpitävä.
-- Toinen delta fd6c6703..79a4b6f0: teacher.md:n tallennuslause ja unit.md:n pisteidenlaskulause; kieli, välimerkit ja ladonta kunnossa. Lähdetekstin tarkistus, ei renderöintiä.
+- Delta 7ab19d66..f4a2cd24. Kieli fi-easy; vertailtu muuttuneet rivit fi-lähteeseen.
+- Tekstit: kerrannaiset 196 Hz ja 327 Hz; ”renkaassa/renkaan” korjattu.
+- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

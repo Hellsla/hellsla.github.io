@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 4bb755dcd3fa2188
+CONTENT-HASH: 8c41d8dc13bd2a13
 
 ## Blocking
-Ei ole.
+none
 
 ## Polish
-Ei ole.
+none
 
 ## Checked
-Delta fe83f213..fd6c6703, p-6:n järkevyysrivi (fi). Uusi perustelu on oikea: pallo pysyy samassa kohdassa, joten kenttä on sen kohdalla sama ja voima verrannollinen varaukseen. Se ei enää väitä kenttää joka paikassa samaksi ja sopii kysymykseen. en ja fi-easy (ennallaan) sanovat saman ydinasian. Muuta pankkia ei arvioitu uudelleen.
+Delta 2026-12-23 (7ab19d66..f4a2cd24). Pankki, kolme kieltä: "jouleina / jouleiksi", "lukuun 1/d" ja "välin täyttää eriste". Palautteet ovat ymmärrettäviä ja osoittavat samat virheet kuin ennen.

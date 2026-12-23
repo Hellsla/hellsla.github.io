@@ -712,7 +712,7 @@
     },
     {
      "value": 6.269,
-     "feedback": "Käytit vain toista pistettä. Suora ei kulje aivan origon kautta, koska $eU_\\text{k} \\approx hf$ on likimääräinen malli. Vain kulmakerroin antaa $\\dfrac{h}{e}$. Kulmakerroin saadaan kahden pisteen erotuksesta."
+     "feedback": "Käytit vain yhtä pistettä. Suora ei kulje aivan origon kautta, koska $eU_\\text{k} \\approx hf$ on likimääräinen malli. Vain kulmakerroin antaa $\\dfrac{h}{e}$. Kulmakerroin saadaan kahden pisteen erotuksesta."
     }
    ],
    "ratkaisu": [

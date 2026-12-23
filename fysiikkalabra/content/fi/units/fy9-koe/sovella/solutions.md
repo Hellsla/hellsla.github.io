@@ -60,7 +60,7 @@
 
 ### a)
 **Kysytty:** miksi mittaukseen valittiin konstantaanilanka eikä kuparilanka
-**Periaate:** Langan resistanssi $R = \rho\,\tfrac{L}{A}$ on sitä suurempi, mitä suurempi on aineen resistiivisyys $\rho$. Mitattavan resistanssin pitää erottua kosketusresistanssista ja olla selvästi suurempi kuin mittarien erotuskyky.
+**Periaate:** Langan resistanssi $R = \rho\,\tfrac{L}{A}$ on sitä suurempi, mitä suurempi on aineen resistiivisyys $\rho$. Mitattavan resistanssin pitää olla suurempi kuin kosketusresistanssi ja selvästi suurempi kuin mittarien erotuskyky.
 **Mallivastaus:** Konstantaanin resistiivisyys on noin $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, noin 30 kertaa kuparin ($\approx 1{,}7\cdot 10^{-8}\,\Omega\cdot\text{m}$). Samanpaksuisen $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on siksi konstantaanilla noin $0{,}5$–$3\,\Omega$, mutta kuparilla vain noin $0{,}02$–$0{,}1\,\Omega$. Kuparilangan resistanssi hukkuisi pihtien ja johtojen kosketusresistanssiin sekä mittarien erotuskykyyn. Lisäksi konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän, joten virran aiheuttama lämpeneminen ei muuta lukemia. Kuparilangan resistiivisyys sen sijaan kasvaa lämpötilan noustessa.
 
 ### b)

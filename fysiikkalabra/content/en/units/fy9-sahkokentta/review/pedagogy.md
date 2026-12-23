@@ -1,16 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2c8e64e6c3a1c418
+CONTENT-HASH: 08bc94e5ef8dff76
 
-Ladders (30 parts, three hints each, same physics in all three languages) follow question, relation, intermediate step, and agree with rubrics and model solutions. No hint states a final answer.
-
-Blocking
+## Blocking
 none
 
-Polish
-1. s3 b, hint 2 (en): Hint 2 gives $C = \varepsilon_0 A\cdot\frac1d$, i.e. the quantity $1/d$ (a rubric point). Drop that line; ask only which quantity is $x$.
-2. s5 b, hint 1 (en): "Mitataanko nämä kaksi lukemaa yhtä aikaa" and "Vertaa taulukon tehoihin" hand over the main error_sources point (2 p). Let the student find it: ask only what the product of open-circuit voltage and short-circuit current describes. Hint 3's significant-figure question is acceptable.
-3. s8 a, hint 3: "käyrä on lähes pystysuora" gives the graph_read point; ask what the curve does between 5 and 30 mA.
-4. s2 d, hint 3: it names discharging as the safety step; ask first, keep as is if the teacher prefers.
-5. s1 d, hint 3: dividing the equations is the whole method; acceptable as a last rung.
+## Polish
+none
 
-Checked: ladder order and length, evaluation and design parts (s4, s5 b-c, s8 d) guide without dictating; fi-easy sentences short (longest 16 words), physics intact; en matches fi.
+## Checked
+Delta 2026-12-23 (7ab19d66..f4a2cd24). Tunnistuskaavion kondensaattorin energia W (kuva S3, vaihtoteksti ja sen käännös): yhtenäinen teorian kanssa. Massasuhde 1840 valinnan ja virhearvon palautteessa. Defibrillaattorin vastaus 1690 V on ymmärrettävä eikä tehtävän muuhun ratkaisuun jää vanhaa 1,7 kV:tä. s5:n pisteytyksen 0,81 W. Huom. edellisen raportin hash ei vastannut jaksoa jo commitissa 7ab19d66; tässä on katsottu vain diff siitä alkaen.
