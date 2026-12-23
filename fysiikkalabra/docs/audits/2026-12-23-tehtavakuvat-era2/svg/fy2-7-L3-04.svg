@@ -12,15 +12,15 @@
   <path d="M216,322 L216,334 L211,334 L220,346 L229,334 L224,334 L224,322 Z" fill="#ffc078" stroke-linejoin="round"/>
   <path d="M300,290 V150 L410,70 L520,150 V290 Z" fill="#ffffff" stroke="#3a4350" stroke-width="1.75" stroke-linejoin="round"/>
   <path d="M300,150 H520" fill="none" stroke="#1f2933" stroke-width="1.75" stroke-linejoin="round"/>
-  <rect x="428" y="184" width="60" height="50" fill="#eef5f9" stroke="#3a4350" stroke-width="1.75"/>
-  <line x1="458" y1="184" x2="458" y2="234" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
-  <rect x="456" y="248" width="40" height="42" fill="#e9c98a" stroke="#806f4c" stroke-width="1.75"/>
+  <rect x="428" y="204" width="60" height="44" fill="#eef5f9" stroke="#3a4350" stroke-width="1.75"/>
+  <line x1="458" y1="204" x2="458" y2="248" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <rect x="456" y="256" width="40" height="34" fill="#e9c98a" stroke="#806f4c" stroke-width="1.75"/>
   <rect x="336" y="236" width="32" height="36" rx="4" fill="#c4ccd4" stroke="#6c7075" stroke-width="1.75"/>
-  <path d="M415,184 L415,130 L422,130 L410,112 L398,130 L405,130 L405,184 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <path d="M389,184 L389,130 L396,130 L384,112 L372,130 L379,130 L379,184 Z" fill="#ffc078" stroke-linejoin="round"/>
   <path d="M324,185 L270,185 L270,178 L252,190 L270,202 L270,195 L324,195 Z" fill="#ffc078" stroke-linejoin="round"/>
-  <path d="M488,214 L542,214 L542,221 L560,209 L542,197 L542,204 L488,204 Z" fill="#ffc078" stroke-linejoin="round"/>
-  <foreignObject x="430" y="154.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{yläpohja}$</div></foreignObject>
+  <path d="M488,231 L542,231 L542,238 L560,226 L542,214 L542,221 L488,221 Z" fill="#ffc078" stroke-linejoin="round"/>
+  <foreignObject x="404" y="155.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{yläpohja}$</div></foreignObject>
   <foreignObject x="158" y="149.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{ulkoseinä}$</div></foreignObject>
-  <foreignObject x="530" y="169.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ikkuna}$</div></foreignObject>
+  <foreignObject x="530" y="187.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ikkuna}$</div></foreignObject>
   <foreignObject x="372" y="319.5" width="195" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{kaukolämpöputki}$</div></foreignObject>
 </svg>
