@@ -274,7 +274,7 @@
         {
           "text": "The formula $Q = cm\\Delta T$ applies to warming, not to a change of state.",
           "correct": true,
-          "feedback": "Correct. On the horizontal part of a heating curve $\\Delta T = 0$, but energy is transferred all the time: it changes the interactions between the particles and increases the interaction energy between them. That is why melting has its own formula, $Q = sm$. Here $Q = sm = 334\\,\\text{kJ/kg} \\cdot 0.20\\,\\text{kg} \\approx 66.8\\,\\text{kJ}$."
+          "feedback": "Correct. On the horizontal part of a heating curve $\\Delta T = 0$, but energy is transferred all the time: it changes the interactions between the particles and increases the interaction energy between them. That is why melting has its own formula, $Q = sm$. Here $Q = sm = 334\\,\\text{kJ/kg} \\cdot 0.20\\,\\text{kg}$ $\\approx 66.8\\,\\text{kJ}$."
         },
         {
           "text": "The temperature change should be taken as $273\\,\\text{K}$, because $0\\,{}^\\circ\\text{C}$ is $273\\,\\text{K}$.",

@@ -271,7 +271,7 @@
         {
           "text": "Kaava $Q = cm\\Delta T$ koskee lämpenemistä, ei olomuodon muutosta.",
           "correct": true,
-          "feedback": "Oikein. Lämpenemiskäyrän vaakasuoralla osalla $\\Delta T = 0$, mutta energiaa siirtyy koko ajan: se muuttaa hiukkasten keskinäisiä vuorovaikutuksia ja kasvattaa niiden välistä vuorovaikutusenergiaa. Siksi sulamiseen käytetään omaa kaavaa $Q = sm$. Tässä $Q = sm = 334\\,\\text{kJ/kg} \\cdot 0{,}20\\,\\text{kg} \\approx 66{,}8\\,\\text{kJ}$."
+          "feedback": "Oikein. Lämpenemiskäyrän vaakasuoralla osalla $\\Delta T = 0$, mutta energiaa siirtyy koko ajan: se muuttaa hiukkasten keskinäisiä vuorovaikutuksia ja kasvattaa niiden välistä vuorovaikutusenergiaa. Siksi sulamiseen käytetään omaa kaavaa $Q = sm$. Tässä $Q = sm = 334\\,\\text{kJ/kg} \\cdot 0{,}20\\,\\text{kg}$ $\\approx 66{,}8\\,\\text{kJ}$."
         },
         {
           "text": "Lämpötilan muutokseksi pitäisi ottaa $273\\,\\text{K}$, koska $0\\,{}^\\circ\\text{C}$ on $273\\,\\text{K}$.",
