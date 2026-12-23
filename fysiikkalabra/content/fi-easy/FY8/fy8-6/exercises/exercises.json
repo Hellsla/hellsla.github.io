@@ -35,7 +35,7 @@
       "unit": "nm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 1.399e-16, "feedback": "Tulos on aivan liian pieni. Missä yksikössä energian pitää olla?"}
+        {"value": 1.399e-16, "feedback": "Tulos on aivan liian pieni. Missä yksikössä energian pitää olla, kun käytät $h$:ta ja $c$:tä?"}
       ]
     },
     {
