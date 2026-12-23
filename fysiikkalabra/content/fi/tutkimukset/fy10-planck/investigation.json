@@ -115,7 +115,7 @@
     "jännitemittari",
     "virtamittari",
     "kytkentäalusta ja johtoja",
-    "LEDien aallonpituustiedot (tietolehti) tai väline aallonpituuden määrittämiseen, esimerkiksi spektrometri tai hila"
+    "LEDien aallonpituustiedot (tietolehti) tai väline aallonpituuden määrittämiseen, esimerkiksi spektrometri tai hila; hilan kanssa tarvitaan myös kapea rako, mitta-asteikko ja mittanauha"
   ],
   "safety": [
     "Kytke LEDin kanssa sarjaan aina vastus, joka rajoittaa sähkövirtaa. Opettaja kertoo sopivan vastuksen.",
