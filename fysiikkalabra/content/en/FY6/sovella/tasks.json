@@ -182,7 +182,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "$\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{k} + R_\\text{par}$ and $I = \\tfrac{E}{R}$ solved before the numerical values."
+              "detail": "$\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}}$, $R = R_\\text{cable} + R_\\text{par}$ and $I = \\tfrac{E}{R}$ solved before the numerical values."
             },
             {
               "key": "calculation",
@@ -210,7 +210,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "The loop rule $E - R_\\text{k} I - U_\\text{L} = 0$ gives the voltage of the lamps $U_\\text{L} = E - R_\\text{k} I$; the power of the lamp is $P = \\tfrac{U_\\text{L}^2}{R_\\text{A}}$."
+              "detail": "The loop rule $E - R_\\text{cable} I - U_\\text{L} = 0$ gives the voltage of the lamps $U_\\text{L} = E - R_\\text{cable} I$; the power of the lamp is $P = \\tfrac{U_\\text{L}^2}{R_\\text{A}}$."
             },
             {
               "key": "calculation",
@@ -266,7 +266,7 @@
             {
               "key": "equation",
               "points": 1,
-              "detail": "Three parallel lamps: $\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}} + \\tfrac{1}{R_\\text{C}}$ and $I = \\tfrac{E}{R_\\text{k} + R_\\text{par}}$."
+              "detail": "Three parallel lamps: $\\tfrac{1}{R_\\text{par}} = \\tfrac{1}{R_\\text{A}} + \\tfrac{1}{R_\\text{B}} + \\tfrac{1}{R_\\text{C}}$ and $I = \\tfrac{E}{R_\\text{cable} + R_\\text{par}}$."
             },
             {
               "text": "I calculated the resistance of lamp C, $4.0\\,\\Omega$, and the current from the battery bank, $4.3\\,\\text{A}$.",

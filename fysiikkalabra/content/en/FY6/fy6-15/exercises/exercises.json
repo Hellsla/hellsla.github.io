@@ -91,8 +91,8 @@
           "feedback": "This describes class I, whose metal frame is protectively earthed. A class II device has no protective earthing but double or reinforced insulation."
         },
         {
-          "text": "The device operates at a low safety voltage, so there is no dangerous voltage in it at all.",
-          "feedback": "This describes class III, where the device operates at a low safety voltage. A class II device is connected to the mains voltage $230\\,\\text{V}$, and its protection lies in the insulation."
+          "text": "The device operates at a protective extra-low voltage, so there is no dangerous voltage in it at all.",
+          "feedback": "This describes class III, where the device operates at a protective extra-low voltage. A class II device is connected to the mains voltage $230\\,\\text{V}$, and its protection lies in the insulation."
         },
         {
           "text": "The casing of the device is tight and watertight, so it can be used safely in a shower.",
@@ -116,7 +116,7 @@
     {
       "id": "fy6-15-L1-09",
       "level": 1,
-      "text": "In four situations a person's body is part of an electric circuit. The contact voltages $U$ and the resistances $R$ of the current paths are example values.\n\nSituation A: a dry hand touches a part with protective low voltage, $U = 24\\,\\text{V}$ and $R = 20\\,\\text{k}\\Omega$.\n\nSituation B: a dry hand touches a live casing, shoes on, $U = 230\\,\\text{V}$ and $R = 46\\,\\text{k}\\Omega$.\n\nSituation C: a wet hand touches a live casing, $U = 230\\,\\text{V}$ and $R = 1.6\\,\\text{k}\\Omega$.\n\nSituation D: a person stands near a fallen conductor, step voltage $U = 1000\\,\\text{V}$ and $R = 25\\,\\text{k}\\Omega$.\n\nIn which order are the situations, from the smallest to the greatest current through the body?",
+      "text": "In four situations a person's body is part of an electric circuit. The contact voltages $U$ and the resistances $R$ of the current paths are example values.\n\nSituation A: a dry hand touches a part at protective extra-low voltage, $U = 24\\,\\text{V}$ and $R = 20\\,\\text{k}\\Omega$.\n\nSituation B: a dry hand touches a live casing, shoes on, $U = 230\\,\\text{V}$ and $R = 46\\,\\text{k}\\Omega$.\n\nSituation C: a wet hand touches a live casing, $U = 230\\,\\text{V}$ and $R = 1.6\\,\\text{k}\\Omega$.\n\nSituation D: a person stands near a fallen conductor, step voltage $U = 1000\\,\\text{V}$ and $R = 25\\,\\text{k}\\Omega$.\n\nIn which order are the situations, from the smallest to the greatest current through the body?",
       "kind": [
         "model",
         "reasoning"
@@ -320,7 +320,7 @@
     {
       "id": "fy6-15-L3-03",
       "level": 3,
-      "text": "The graph shows the potential of the ground around a conductor that has fallen to the ground, in a calculated model. A person stands with their feet $1.0\\,\\text{m}$ apart directly away from the point of contact: the nearer foot is at a distance of $2.0\\,\\text{m}$ and the farther at $3.0\\,\\text{m}$. The resistance of the current path from one foot to the other, shoes included, is $4.0\\,\\text{k}\\Omega$.\n\nRead the needed values from the graph. How large a current flows from one foot to the other? Answer in milliamperes.",
+      "text": "The graph shows the potential of the ground around a conductor that has fallen to the ground, in a calculated model. A person stands with their feet $1.0\\,\\text{m}$ apart along a line pointing directly away from the point of contact: the nearer foot is at a distance of $2.0\\,\\text{m}$ and the farther at $3.0\\,\\text{m}$. The resistance of the current path from one foot to the other, shoes included, is $4.0\\,\\text{k}\\Omega$.\n\nRead the needed values from the graph. How large a current flows from one foot to the other? Answer in milliamperes.",
       "figure": "fy6-15/ex-askel",
       "answer": 50.0,
       "unit": "mA",
@@ -367,7 +367,7 @@
     {
       "id": "fy6-15-L3-05",
       "level": 3,
-      "text": "The protective earth conductor of a washing machine has broken, so the frame of the machine is not earthed. The insulation of the heating element has started to weaken: if the live conductor leaks through the insulation to the frame, the resistance $R_\\text{e}$ of the leakage path is in series with the person touching the frame. The insulation resistance was measured at two-week intervals (example data).\n\nAssume that a person standing on a wet floor touches the frame and the resistance of their current path is $R_\\text{k} = 1.5\\,\\text{k}\\Omega$. The voltage is $230\\,\\text{V}$, and the residual current device trips when the current to the ground exceeds $30\\,\\text{mA}$.\n\na) Calculate the current through the person in each measurement week.\n\nb) In which measurement does the residual current device trip? Justify from the data why the residual current device alone still does not make the situation safe in the earlier weeks.\n\nc) Calculate the greatest insulation resistance $R_\\text{e}$ at which the residual current device still trips. Answer in kilohms.\n\nWrite the result of part c) in the answer box.",
+      "text": "The protective earth conductor of a washing machine has broken, so the frame of the machine is not earthed. The insulation of the heating element has started to weaken: if the live conductor leaks through the insulation to the frame, the resistance $R_\\text{ins}$ of the leakage path is in series with the person touching the frame. The insulation resistance was measured at two-week intervals (example data).\n\nAssume that a person standing on a wet floor touches the frame and the resistance of their current path is $R_\\text{body} = 1.5\\,\\text{k}\\Omega$. The voltage is $230\\,\\text{V}$, and the residual current device trips when the current to the ground exceeds $30\\,\\text{mA}$.\n\na) Calculate the current through the person in each measurement week.\n\nb) In which measurement does the residual current device trip? Justify from the data why the residual current device alone still does not make the situation safe in the earlier weeks.\n\nc) Calculate the greatest insulation resistance $R_\\text{ins}$ at which the residual current device still trips. Answer in kilohms.\n\nWrite the result of part c) in the answer box.",
       "kind": [
         "data",
         "model",
@@ -380,10 +380,10 @@
         {"value": 7.667, "feedback": "This is the resistance of the whole current path. Which part of it belongs to the other components?"}
       ],
       "data": {
-        "caption": "Insulation resistance $R_\\text{e}$ of the heating element",
+        "caption": "Insulation resistance $R_\\text{ins}$ of the heating element",
         "columns": [
           "Week",
-          "$R_\\text{e}\\,(\\text{k}\\Omega)$"
+          "$R_\\text{ins}\\,(\\text{k}\\Omega)$"
         ],
         "rows": [
           [

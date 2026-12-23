@@ -227,7 +227,7 @@
     {
       "id": "fy6-1-L2-05",
       "level": 2,
-      "text": "The table contains example data: a measurement of the current through the lamp of a worn-out battery as the current fades with time. The current has been measured at intervals of $10\\,\\text{s}$.\n\na) Estimate the charge that has passed through the lamp during $60\\,\\text{s}$ by assuming that the current changes steadily during each $10\\,\\text{s}$ interval. The mean current of an interval is then the average of the currents at the ends of the interval.\n\nb) Calculate the average of the current over the whole $60\\,\\text{s}$.\n\nc) A second ammeter is connected into the wire after the lamp. What does it show at the time $30\\,\\text{s}$, and why?\n\nWrite the result of part a) in the answer box.",
+      "text": "The table contains example data: a measurement of the current through a lamp powered by a worn-out battery as the current fades with time. The current has been measured at intervals of $10\\,\\text{s}$.\n\na) Estimate the charge that has passed through the lamp during $60\\,\\text{s}$ by assuming that the current changes steadily during each $10\\,\\text{s}$ interval. The mean current of an interval is then the average of the currents at the ends of the interval.\n\nb) Calculate the average of the current over the whole $60\\,\\text{s}$.\n\nc) A second ammeter is connected into the wire after the lamp. What does it show at the time $30\\,\\text{s}$, and why?\n\nWrite the result of part a) in the answer box.",
       "kind": [
         "data",
         "reasoning"

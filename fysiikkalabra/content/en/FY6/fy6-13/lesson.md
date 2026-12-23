@@ -89,7 +89,7 @@ Moving charge from one plate to the other requires work, because the positive pl
 ### Dielectric strength
 Every insulator withstands only an electric field of a certain size. When the field exceeds the **dielectric strength** $E_\text{max}$ (in the MAFY table *läpilyöntikestävyys*) of the insulator, electrons are torn from the molecules of the insulator, the insulator starts to conduct and a spark discharges between the plates. The capacitor may then be permanently damaged. That is why the greatest allowed voltage is marked on every capacitor. The dielectric strength of air is about $3\,\text{MV/m}$, and lightning is a dielectric breakdown of air on a large scale.
 
-A large capacitor can keep a dangerous voltage for a long time after the device has been disconnected from the mains. For example, the capacitors of a microwave oven and of a flash unit can give an electric shock, so an opened device is not touched until the capacitors have been discharged.
+A large capacitor can keep a dangerous voltage for a long time after the device has been disconnected from the mains. For example, the capacitors of a microwave oven and of a flash unit can give an electric shock, so an opened device must not be touched until the capacitors have been discharged.
 
 ## Formula: Capacitance and the energy of a capacitor
 The capacitance of a capacitor is the ratio of the charge to the voltage:

@@ -59,7 +59,7 @@ The short-circuit current was not measured but is obtained by extending the line
 **Conversions:** Not needed: $1\,\text{V} : 1\,\text{A} = 1\,\Omega$.
 **Substitution:** $R_\text{s} = \dfrac{4.30\,\text{V} - 3.70\,\text{V}}{0.80\,\text{A} - 0.20\,\text{A}} = \dfrac{0.60\,\text{V}}{0.60\,\text{A}} = 1.0\,\Omega$
 **Answer:** $1.0\,\Omega$, two significant figures like the differences $0.60\,\text{V}$ and $0.60\,\text{A}$.
-**Reasonableness:** The source voltage is $E = 4.30\,\text{V} + 1.0\,\Omega \cdot 0.20\,\text{A} = 4.50\,\text{V}$, and the second measurement gives the same: $$\begin{aligned} &3.70\,\text{V} + 1.0\,\Omega \cdot 0.80\,\text{A} \\ &= 4.50\,\text{V} \end{aligned}$$. It may be a flat $4.5\,\text{V}$ battery, whose internal resistance is of the order of an ohm.
+**Reasonableness:** The source voltage is $E = 4.30\,\text{V} + 1.0\,\Omega \cdot 0.20\,\text{A} = 4.50\,\text{V}$, and the second measurement gives the same: $$\begin{aligned} &3.70\,\text{V} + 1.0\,\Omega \cdot 0.80\,\text{A} \\ &= 4.50\,\text{V} \end{aligned}$$. It may be a flat-pack $4.5\,\text{V}$ battery, whose internal resistance is of the order of an ohm.
 
 ## fy6-8-L2-02
 **Given:** source voltage $E = 6.0\,\text{V}$, internal resistance $R_\text{s} = 0.50\,\Omega$, load resistance $R = 5.5\,\Omega$

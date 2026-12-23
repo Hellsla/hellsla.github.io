@@ -4,7 +4,7 @@
   "learn": [
     "calculate the charging time, the energy from the grid and the cost of charging from the battery energy, current and efficiency.",
     "compare single-phase and three-phase charging and explain when simultaneous loads exceed the current of the main fuses.",
-    "explain with Joule's law why a charger has its own circuit and why extension cords and loose joints heat up."
+    "explain with Joule's law why a charging station has its own circuit and residual current device, and why extension cords and loose joints heat up."
   ],
   "prior": [
     "The energy of a battery is the nominal voltage times the capacity, $W = UQ$, and the efficiency of charging is below $100\\,\\%$ (chapter *Batteries and the charging circuit*)",
@@ -95,7 +95,7 @@
           "feedback": "The calculations in the table support this: the heater draws $13.0\\,\\text{A}$ from each phase and the station $16\\,\\text{A}$, so phases $\\text{L}_2$ and $\\text{L}_3$ carry $29.0\\,\\text{A}$ and phase $\\text{L}_1$ with the kettle $37.7\\,\\text{A}$. Load management reduces the charging current so that this does not happen."
         },
         {
-          "text": "Only the current of phase $\\text{L}_1$ is exceeded, because the kettle is on that phase only.",
+          "text": "Only phase $\\text{L}_1$ exceeds the limit, because the kettle is on that phase only.",
           "feedback": "The kettle increases the current of phase $\\text{L}_1$ the most, but the heater and the station together already draw $13.0\\,\\text{A} + 16\\,\\text{A} = 29.0\\,\\text{A}$ from every phase, which is over $25\\,\\text{A}$ in all three phases."
         },
         {

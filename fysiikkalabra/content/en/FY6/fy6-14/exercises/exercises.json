@@ -367,7 +367,7 @@
     {
       "id": "fy6-14-L3-04",
       "level": 3,
-      "text": "A solar panel array with a total area of $24\\,\\text{m}^2$ is planned for the roof of a detached house. The combined efficiency of the panels and the inverter is $19\\,\\%$, and it is assumed to stay constant throughout the year.\n\nThe table shows the energy of solar radiation per square metre $H$ falling on the surface of the panels and the electricity consumption of the house $E_\\text{kul}$ for each month (example data, not a measurement result).\n\na) Calculate the annual production of the panel array.\n\nb) Calculate the degree of self-sufficiency, that is, the share of the annual production in the annual consumption of the house. Give the answer as a percentage.\n\nc) Calculate the monthly production and deduce in which months the panel array produces less than the house consumes. Why does the degree of self-sufficiency alone not tell how much electricity the house buys from the grid?\n\nThe result of part b is written in the answer box.",
+      "text": "A solar panel array with a total area of $24\\,\\text{m}^2$ is planned for the roof of a detached house. The combined efficiency of the panels and the inverter is $19\\,\\%$, and it is assumed to stay constant throughout the year.\n\nThe table shows the energy of solar radiation per square metre $H$ falling on the surface of the panels and the electricity consumption of the house $E_\\text{cons}$ for each month (example data, not a measurement result).\n\na) Calculate the annual production of the panel array.\n\nb) Calculate the degree of self-sufficiency, that is, the share of the annual production in the annual consumption of the house. Give the answer as a percentage.\n\nc) Calculate the monthly production and deduce in which months the panel array produces less than the house consumes. Why does the degree of self-sufficiency alone not tell how much electricity the house buys from the grid?\n\nThe result of part b is written in the answer box.",
       "kind": [
         "data",
         "model",
@@ -381,7 +381,7 @@
         "columns": [
           "Month",
           "$H\\,(\\text{kWh/m}^2)$",
-          "$E_\\text{kul}\\,(\\text{kWh})$"
+          "$E_\\text{cons}\\,(\\text{kWh})$"
         ],
         "rows": [
           [

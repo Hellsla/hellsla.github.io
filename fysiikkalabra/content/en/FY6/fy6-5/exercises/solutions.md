@@ -216,7 +216,7 @@ When a load is connected, by the current law the current of the resistor $R_1$ d
 
 The load decreases the resistance of the branch, the total current increases, the voltage of the resistor $R_1$ increases and by the voltage law $V_P = U - R_1 I$ decreases.
 
-The asked resistance is obtained by inverting the divider formula: first the resistance $R_\text{p}$ of the branch, from which the load.
+The asked resistance is obtained by inverting the divider formula: first find the resistance $R_\text{p}$ of the branch, and from it the load resistance.
 **Formula:** Unloaded: $$\begin{aligned} I &= \dfrac{U}{R_1 + R_2} \\ V_P &= R_2 I \\ V_P &= \dfrac{R_2}{R_1 + R_2}\, U \end{aligned}$$
 
 Loaded: $$\begin{aligned} \dfrac{1}{R_\text{p}} &= \dfrac{1}{R_2} + \dfrac{1}{R_\text{L}} \\ I &= \dfrac{U}{R_1 + R_\text{p}} \\ V_P &= R_\text{p} I \\ V_P &= \dfrac{R_\text{p}}{R_1 + R_\text{p}}\, U \end{aligned}$$
@@ -242,13 +242,13 @@ The currents in the branches are $5.0\,\text{V} : 100\,\Omega = 0.050\,\text{A}$
 **Find:** the current $I_3$ through the resistor $R_3$ when the current of the main wire is $0.30\,\text{A}$, and the reason that explains it.
 **Principle:** Across parallel branches there is the same voltage $U$. According to Kirchhoff's current law the currents of the branches add up to the current $I$ of the main wire.
 
-The voltage is obtained from the total resistance $R_\text{k}$ of the parallel connection and Ohm's law $U = R_\text{k} I$, and the current of each branch is $\tfrac{U}{R}$.
+The voltage is obtained from the total resistance $R_\text{tot}$ of the parallel connection and Ohm's law $U = R_\text{tot} I$, and the current of each branch is $\tfrac{U}{R}$.
 **Model answer:** The total resistance:
 
 $$\begin{aligned}
-&\frac{1}{R_\text{k}} = \frac{1}{20\,\Omega} + \frac{1}{30\,\Omega} + \frac{1}{60\,\Omega} \\
-&\frac{1}{R_\text{k}} = \frac{6}{60\,\Omega} \\
-&R_\text{k} = 10\,\Omega
+&\frac{1}{R_\text{tot}} = \frac{1}{20\,\Omega} + \frac{1}{30\,\Omega} + \frac{1}{60\,\Omega} \\
+&\frac{1}{R_\text{tot}} = \frac{6}{60\,\Omega} \\
+&R_\text{tot} = 10\,\Omega
 \end{aligned}$$
 
 The common voltage of the branches is $U = 10\,\Omega \cdot 0.30\,\text{A} = 3.0\,\text{V}$. The currents of the branches are

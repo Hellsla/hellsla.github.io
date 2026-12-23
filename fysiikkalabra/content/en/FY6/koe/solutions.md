@@ -100,7 +100,7 @@ Graph B is the graph of the voltage or the charge of the capacitor, not of the c
 A constant current (A) or an increasing current (D) would not decrease even though the voltage of the capacitor increases.
 
 ### j)
-**Justification:** The currents of appliances connected in parallel are added, so the current of the group is $I = \tfrac{P_1 + P_2 + \dots}{U}$.
+**Justification:** The currents of appliances connected in parallel are added, so the current of the circuit is $I = \tfrac{P_1 + P_2 + \dots}{U}$.
 
 The rated current of the fuse corresponds to the total power $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$.
 

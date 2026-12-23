@@ -138,7 +138,7 @@ I = \frac{P_1 + P_2 + P_3 + \dots}{U}
 where $I$ is the total current of the circuit cable ($\text{A}$), $P_1, P_2, \dots$ are the powers of the devices that are on at the same time ($\text{W}$) and $U$ is the mains voltage $230\,\text{V}$. It is an alternating voltage. In heating devices, such as a kettle and a sauna heater, the power is calculated with this value in the same way as with a direct voltage: $P = UI$. In motors and electronics the calculation is more complicated, and the real current can be larger than $P : U$. In this course their power and current are also estimated with $P = UI$. The circuit is not overloaded when $I$ is at most the rated current of the fuse $I_\text{f}$. The total power of the devices may therefore be at most $230\,\text{V} \cdot 10\,\text{A} = 2300\,\text{W}$ in a $10\,\text{A}$ circuit and $230\,\text{V} \cdot 16\,\text{A} = 3680\,\text{W}$ in a $16\,\text{A}$ circuit.
 
 ```pysahdy
-An iron ($1.1\,\text{kW}$) and a coffee maker ($0.70\,\text{kW}$) are on in the same group. What is the current in the group cable?
+An iron ($1.1\,\text{kW}$) and a coffee maker ($0.70\,\text{kW}$) are on in the same circuit. What is the current in the circuit cable?
 ---
 $I = \tfrac{P_1 + P_2}{U}$. Substituting: $\tfrac{1100\,\text{W} + 700\,\text{W}}{230\,\text{V}} \approx 7.8\,\text{A}$.
 ```

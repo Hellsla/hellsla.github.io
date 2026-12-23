@@ -167,7 +167,7 @@
      "id": "j",
      "kind": "choice",
      "points": 2,
-     "text": "The group cable of a home is protected by a $10\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. The appliances of the group are in parallel, and their powers are the powers they take from the mains. In which case do the appliances switched on at the same time overload the group, that is, is their total current greater than the rated current of the fuse?",
+     "text": "The circuit cable of a home is protected by a $10\\,\\text{A}$ fuse, and the mains voltage is $230\\,\\text{V}$. The appliances on the circuit are in parallel, and their powers are the powers they take from the mains. In which case do the appliances switched on at the same time overload the circuit, that is, is their total current greater than the rated current of the fuse?",
      "options": [
       "three $700\\,\\text{W}$ heaters",
       "a vacuum cleaner $1600\\,\\text{W}$ and a television $150\\,\\text{W}$",
@@ -498,7 +498,7 @@
      "id": "d",
      "kind": "word",
      "points": 3,
-     "text": "The voltage of an LED varies from one individual to another: the voltage of each LED can be $1.9\\text{–}2.1\\,\\text{V}$. Estimate how much this can change the current of the LEDs in each connection. Which connection do you recommend? Justify your answer.",
+     "text": "The voltage varies from one LED to another: the voltage of each LED can be $1.9\\text{–}2.1\\,\\text{V}$. Estimate how much this can change the current of the LEDs in each connection. Which connection do you recommend? Justify your answer.",
      "criteria": [
       {
        "text": "I calculated the range of the current in connection 2, about $12\\text{–}18\\,\\text{mA}$.",
@@ -868,7 +868,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "Option 2 is better: the burning time is longer, and the capacitor is not charged to its greatest permitted voltage, exceeding which as the voltage of the dynamo varies could damage the capacitor."
+       "detail": "Option 2 is better: the burning time is longer, and the capacitor is not charged to its greatest permitted voltage, and exceeding that voltage, which could happen because the dynamo voltage varies, could damage the capacitor."
       }
      ]
     }
