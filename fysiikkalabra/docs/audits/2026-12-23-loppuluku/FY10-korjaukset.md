@@ -25,6 +25,7 @@ Kuvat 1 ja 2 rinnakkain: `FY10-kuvat-nyt-uusi.png`.
 
 - Raportin kohta 73: yhteinen `lang/`-tiedosto tarvitsee oman PR:n.
 - Pienet (23) ja epävarmat (3) kohdat eivät kuuluneet tehtävään.
+- Katselmoijien pienet sanamuotoehdotukset, jotka eivät estä julkaisua, ovat sivujen `review/`-raporteissa.
 - `fy10-valaistus`: valaistusvoimakkuudelle ei löytynyt lukua, joten linkkiä ei ole; väite FY7-luvusta poistettiin.
 
 ## Esitietolinkit
