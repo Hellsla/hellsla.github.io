@@ -4,7 +4,7 @@
 
 - Massaa ei tarvita: $v_0 = g\cdot\dfrac{I}{G}$, joten ryhmä voi ilmoittaa voimat painon monikertoina eikä hyppääjän painoa tarvitse kirjata raporttiin.
 - Impulssiksi lasketaan koko käyrän ja aika-akselin välinen pinta-ala, eli tukivoiman impulssi, eikä painoa vähennetä. Lähtönopeudesta tulee silloin aivan liian suuri.
-- Painon alapuolelle jäävä pinta-ala (kyykistymisen alku) jätetään pois tai lasketaan positiiviseksi.
+- Painon alapuolelle jäävä pinta-ala (kyykistymisen alku ja ponnistuksen loppu) jätetään pois tai lasketaan positiiviseksi.
 - Pinta-alan laskeminen aloitetaan kaukaa ennen liikkeen alkua. Pienikin virhe painon lukemisessa kertautuu silloin koko ajalla, ja tulos voi muuttua selvästi.
 - Hyppääjä liikkuu jo mittauksen alussa, jolloin paino luetaan väärin tai alkunopeus ei ole nolla.
 - Ajatellaan, että levy mittaa painon koko hypyn ajan, tai että tukivoima on lennon aikana yhtä suuri kuin paino.
