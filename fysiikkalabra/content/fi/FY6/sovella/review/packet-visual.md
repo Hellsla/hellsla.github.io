@@ -1,5 +1,5 @@
 # Packet: FY6-sovella (Sovella itsenäisesti, fi)
-Role: **visual** (`.claude/agents/visual-editorial-reviewer.md`). Mode: **full**. Content hash now: `c8cd574216e8a441`.
+Role: **visual** (`.claude/agents/visual-editorial-reviewer.md`). Mode: **full**. Content hash now: `69bb735f4d768b35`.
 House rules: `CLAUDE.md` (in your context). This is not a lesson: no inquiry stages, no exercises; judge the page as the Sovella itsenäisesti it is (an investigation: the student's working instructions by working mode, the figures and set-up sketches, the data tables and graphs, the teacher's notes; a guide: the screenshots of the software are the school's own and are judged for legibility and fit, not redrawn).
 
 ## Your standard (docs/EDITORIAL_QUALITY_STANDARD.md: severity and dimensions 7–10)
@@ -585,7 +585,7 @@ whitespace anywhere.
               "points": 1
             },
             {
-              "text": "Laskin todellisen liike-energian $5{,}0 \\cdot 10^{-9}\\,\\text{J}$ ja vertasin sitä kentän tekemään työhön $3{,}6 \\cdot 10^{-8}\\,\\text{J}$.",
+              "text": "Laskin todellisen liike-energian $5{,}0 \\cdot 10^{-9}\\,\\text{J}$ ja sen, että se on noin $14\\,\\%$ kentän tekemästä työstä $3{,}6 \\cdot 10^{-8}\\,\\text{J}$.",
               "tag": "math",
               "points": 1
             },
