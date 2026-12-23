@@ -2,11 +2,11 @@
  "title": "Intensiteetti ja desibeliasteikko",
  "calc": {
   "I1": "10**(76/10)*1e-12*1e5",
-  "I2": "10**(73/10)*1e-12*1e5",
-  "Is": "10**(76/10)*1e-7+10**(73/10)*1e-7",
-  "Ls": "10*((10**7.6+10**7.3)**1e-7-1)/(10**1e-7-1)",
+  "I2": "10**(71/10)*1e-12*1e5",
+  "Is": "10**(76/10)*1e-7+10**(71/10)*1e-7",
+  "Ls": "10*((10**7.6+10**7.1)**1e-7-1)/(10**1e-7-1)",
   "Ldiff": "10*((4)**1e-7-1)/(10**1e-7-1)",
-  "Ld": "10*((10**7.6+10**7.3)**1e-7-1)/(10**1e-7-1)-10*((4)**1e-7-1)/(10**1e-7-1)",
+  "Ld": "10*((10**7.6+10**7.1)**1e-7-1)/(10**1e-7-1)-10*((4)**1e-7-1)/(10**1e-7-1)",
   "ex_Im": "1000*1e-12*10**(96/10)",
   "d2": "10*((2)**1e-7-1)/(10**1e-7-1)"
  },
@@ -192,7 +192,7 @@
      "p": "Intensiteetti kaksinkertaiseksi: taso kasvaa noin $3\\,\\text{dB}$."
     },
     {
-     "p": "Etäisyys kaksinkertaiseksi: $I$ putoaa neljäsosaan ja taso pienenee noin $6\\,\\text{dB}$.",
+     "p": "Etäisyys pistemäisestä lähteestä kaksinkertaiseksi, ei heijastuksia: $I$ putoaa neljäsosaan ja taso pienenee noin $6\\,\\text{dB}$.",
      "f": "g"
     }
    ],
@@ -291,7 +291,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Ulkoilmakonsertissa mittari näyttää $96\\,\\text{dB}$, kun se on $10\\,\\text{m}$:n päässä kaiutintornista. Torni säteilee tasaisesti joka suuntaan, eikä ääni heijastu tai vaimene.",
+     "p": "Ulkoilmakonsertissa mittari näyttää $96\\,\\text{dB}$, kun se on $10\\,\\text{m}$:n päässä kaiutintornista. Torni säteilee tasaisesti joka suuntaan, eikä ääni heijastu tai vaimene. Lukemaa käsitellään intensiteettitasona.",
      "f": false
     },
     {
@@ -361,7 +361,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Pihalla mittarin kohdalle puhallin tuottaa yksinään $76\\,\\text{dB}$ ja pumppu yksinään $73\\,\\text{dB}$. Laitteet ovat vierekkäin, eikä ääni heijastu.",
+     "p": "Pihalla mittarin kohdalle puhallin tuottaa yksinään $76\\,\\text{dB}$ ja pumppu yksinään $71\\,\\text{dB}$. Laitteet ovat vierekkäin ja säteilevät toisistaan riippumatta tasaisesti joka suuntaan, eikä ääni heijastu tai vaimene.",
      "f": false
     },
     {
@@ -419,7 +419,7 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: yhteistaso on vähän kovemman lähteen tasoa suurempi mutta alle $3\\,\\text{dB}$:n verran, ei $149\\,\\text{dB}$.",
+   "notes": "Järkevyys: yhteistaso on vähän kovemman lähteen tasoa suurempi mutta alle $3\\,\\text{dB}$:n verran, ei $147\\,\\text{dB}$.",
    "pen": false
   },
   {

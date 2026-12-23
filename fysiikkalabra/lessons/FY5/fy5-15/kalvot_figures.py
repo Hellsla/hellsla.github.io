@@ -73,7 +73,7 @@ def tenfold():
     f.arrow(140, 180, 140, 250, HEAT, 8, 24)
     f.tex(160, 215, r"\cdot\,10", "start", INK, 36, 100)
     f.arrow(470, 180, 470, 250, HEAT, 8, 24)
-    f.tex(490, 215, r"+10", "start", INK, 36, 100)
+    f.tex(450, 215, r"+10\,\text{dB}", "end", INK, 36, 150)
     return f.svg()
 
 
@@ -128,7 +128,7 @@ def tower():
 
 
 def fans():
-    f = Fig("kal-fans", 480, "Puhallin, yksinään 76 desibeliä, ja pumppu, yksinään 73 desibeliä, käyvät vierekkäin; desibelimittari mittaa niiden yhteistä ääntä.", size=36)
+    f = Fig("kal-fans", 480, "Puhallin, yksinään 76 desibeliä, ja pumppu, yksinään 71 desibeliä, käyvät vierekkäin; desibelimittari mittaa niiden yhteistä ääntä.", size=36)
     f.circle(105, 135, 75, ALUMINIUM, INK, 4)
     for k in range(3):
         a = math.radians(120 * k)
@@ -141,7 +141,7 @@ def fans():
     _arcs(f, 180, 345, (35, 80, 125), 0.6)
     _meter(f, 500, 250, floor=440)
     f.tex(105, 30, r"76\,\text{dB}", "middle", INK, 38, 200)
-    f.tex(105, 430, r"73\,\text{dB}", "middle", INK, 38, 200)
+    f.tex(105, 430, r"71\,\text{dB}", "middle", INK, 38, 200)
     return f.svg()
 
 
