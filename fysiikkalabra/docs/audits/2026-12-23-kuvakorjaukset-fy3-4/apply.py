@@ -390,10 +390,13 @@ sub(p, "b = FBD(f, 0.76, body=(bx, by, bw, bh), a_dir=(0, 0))      # the sum of 
 figures("fy4-3")
 
 # fy4-6 KUVA 19: kortin kitka = painon rinteen suuntainen komponentti; N = G cos α
-p = "kortit/kuvat/fy4-kalteva-taso.svg"
-sub(p, 'x1="185" y1="149.5" x2="158" y2="93"', 'x1="185" y1="149.5" x2="156.4" y2="90.4"')
-sub(p, 'x1="108" y1="181"', 'x1="128.9" y1="170.9"')
-sub(p, '<text x="58" y="178"', '<text x="100" y="176"')
+# kitka ei ole työntö (B 820): nuoli alkaa kappaleesta, kosketuspinnan yläreunasta, ja osoittaa rinnettä ylös; pituus 31,8
+for p in ("kortit/kuvat/fy4-kalteva-taso.svg", "../kuvat/fy4-kalteva-taso.svg"):
+    if p.startswith("..") and not (ROOT / p).exists(): continue      # git archive fysiikkalabra: juuren kopio puuttuu
+    sub(p, 'x1="185" y1="149.5" x2="158" y2="93"', 'x1="185" y1="149.5" x2="156.4" y2="90.4"')
+    sub(p, "<!-- kitkavoima: tason suuntaisesti, kärki kappaleessa -->", "<!-- kitkavoima: alkaa kosketuspinnan yläreunasta, rinnettä ylös -->")
+    sub(p, 'x1="108" y1="181" x2="157.5" y2="157"', 'x1="208.4" y1="132.6" x2="237" y2="118.8"')
+    sub(p, '<text x="58" y="178"', '<text x="232" y="111"')
 
 # fy4-16 KUVA 28: kitkat mittakaavassa (fbdspec ilman 15 %:n vähimmäispituutta tässä kuviossa)
 p = "content/fi/FY4/fy4-16/exercises/solutions.md"
@@ -446,6 +449,8 @@ sub(p, "const dir = Math.sign(val), room = dir > 0 ? W - 8 - x0 : x0 - 6;\n    c
     "const dir = Math.sign(val), L = dir * Math.max(10, Math.abs(val) * scale);\n    x0 = dir > 0 ? Math.min(x0, W - 8 - L) : Math.max(x0, 6 - L);               // near the edge the tail moves, the length stays\n    const x2 = x0 + L;")
 p = "assets/sims/fy4/fy4-12/sim.js"
 sub(p, "(Math.abs(v) * 2.8 + 6)", "(Math.abs(v) * 3.6)")
+sub(p, "arrow(cx, y + 11, cx + Math.sign(v) * (Math.abs(v) * 3.6), y + 11, BLUE)",                 # B:n nopeusnuoli pyöräilijän pään yli
+    "arrow(cx, y + (who === 'A' ? 11 : 3), cx + Math.sign(v) * (Math.abs(v) * 3.6), y + (who === 'A' ? 11 : 3), BLUE)")
 sub(p, "(Math.abs(cart.a) * 16 + 6)", "(Math.abs(cart.a) * 19)")
 p = "assets/sims/fy4/fy4-13/sim.js"
 s = (ROOT / p).read_text(encoding="utf-8")
@@ -455,6 +460,10 @@ s, n2 = re.subn(r"(motion\([^;]*?, M\.a, )(12|9)(, ORANGE)", r"\g<1>5.8\3", s)
 assert "arr(x, v, 16, BLUE" in s and "arr(x + side * 24, a, 9, ORANGE" in s
 s = s.replace("arr(x, v, 16, BLUE", "arr(x, v, 14, BLUE").replace("arr(x + side * 24, a, 9, ORANGE", "arr(x + side * 24, a, 5.8, ORANGE")
 print("fy4-13 sim motion-kertoimet", n1, n2)
+old = "lab(name, xx, d > 0 ? y2 + 6 + fh * 0.8 : y2 - 6, 'c', fh, col);"
+assert s.count(old) == 1                                             # a-kirjain nuolen viereen: alapuolella se osui lattiaviivaan
+s = s.replace(old, "if (col === ORANGE) lab(name, xx + side * 7, (yc + y2) / 2 + fh * 0.36, side > 0 ? 'l' : 'r', fh, col);\n"
+                   "      else " + old)
 (ROOT / p).write_text(s, encoding="utf-8")
 # fy3-1 simulaatio: vain käyttöohjeen teksti
 sub("content/fi/FY3/fy3-1/inquiry.json",
