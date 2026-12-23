@@ -1,17 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: d0a4b5e5e07db54a
+VERDICT: PASS
+CONTENT-HASH: 10e558ce68f8862b
 
 ## Blocking
-- [Major] fy4-13/ex-kaksi-koetta (task 7-16), English page — the figure labels read "koe 1" and "koe 2" (lessons/FY4/fy4-13/figures.py, scene labels) — Finnish words in the English figure that the task text calls the first and second experiment — add "koe 1"/"koe 2" translations to content/en/FY4/fy4-13/figures.json.
-- [Major] fy4-13/ex-kaksi-koetta and fy4-13/ex-atwood, preview/en/fy4-13.html — the figures' aria-labels are the Finnish descriptions ("Kaksi koetta vierekkäin…", "Katosta riippuvan väkipyörän…") — a screen-reader user of the English page gets no usable description of an essential figure — add the English descriptions to content/en/FY4/fy4-13/figures.json.
+(none)
 
 ## Polish
-- [Minor] solutions.md, task 7-18 Substitution at 390 px — the chain for T breaks with a lone "T" on the first line and "· 9.81 m/s²" on its own line — use \dfrac{2 m_1 m_2}{m_1+m_2}\,g as one step or a separate line for the masses.
+- [Minor] 7-9 solution model picture at 390 px — panel titles and force labels are small (about 11–12 px) — enlarge the labels in the picture layout.
 
 ## Checked
-- Delta: own 390 px captures from the built preview of the changed task cards, solutions open (scratchpad vc/cards/13-en-*.png).
-- Tasks 7-12, 7-16, 7-17, 7-18, 7-22 and 7-23; figure aria-labels compared between preview/fi and preview/en.
-- 1280 px not re-captured for this delta.
+- Own 390 px captures from the rebuilt preview (scratchpad visfix/), not screenshot.py; solutions open; no KaTeX errors in the captured page.
+- 7-9 (model picture), 7-12 (ex-atwood), 7-16 ("experiment 1/2" now English), 7-17, 7-18, 7-22, 7-23.
+- The earlier FAIL is fixed: English labels and English descriptions on ex-kaksi-koetta and ex-atwood (read from the page).
+- New wrong-answer feedback read in the packet diff, not triggered on the page. 1280 px not captured.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 2
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

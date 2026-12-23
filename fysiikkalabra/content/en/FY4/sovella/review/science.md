@@ -1,23 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 9ac250c89bdec6f3
+CONTENT-HASH: d313c0945fcd76cd
 
 ## Blocking
 
 ## Polish
-- tasks.json, fy4-s3 d, criterion 3 — $F_\text{ka}$ is the Finnish symbol; the English solution and part c use $F_\text{avg}$, so the student meets an undefined symbol — write $F_\text{avg}$.
 - fy4-s3 d, Principle — a velocity changes "only when a force acts" — "only when the net force is not zero".
 - fy4-s3 e — the computed value is called a lower limit; that holds only for the one assumption named — name it in the same sentence.
-- fy4-s3 b — the energy "goes into crumpling the metal" — say that it becomes internal energy.
+- fy4-s3 b — the kinetic energy "is used in crumpling the bodywork" — say that it becomes internal energy.
 - fy4-s3 c, Reasonableness — "typical" and "the body can withstand it" have no source — leave them out.
 
 ## Checked
-- Tasks, solutions, rubrics and answers.py read; numbers compared with the Finnish version: no differences.
-- Own script, fy4-s1: a₀ = 0.449 m/s², μ = 0.030, 0.045 and 0.024, and the accepted ranges. All agree.
-- Own script, the other tasks: 17.2 N, 29.1 N, 13.57 m/s, 13.64 m/s = 49.1 km/h, 4455 N = 6.7mg. All agree.
-- Friction during the collision has an impulse of 2605 N·s, 11 %: leaving it out is stated and reasonable.
+- The change since the last PASS (9ac250c89bdec6f3): fy4-s3 d, criterion 3, now has $F_\text{avg}$. It matches the symbol in part c, its criteria and the solution of d; the relation $F_\text{avg} = m\,\Delta v : \Delta t$ is right. Putting the old symbol back gives the old hash exactly, so nothing else in the hashed files has changed.
+- No $F_\text{ka}$ is left in the English tasks or solutions.
+- Tasks, solutions, rubrics and answers.py read again from the packet.
+- Own script, fy4-s1: slopes 0.390 and 0.245 m/s², μ = 0.030 and 0.045, a₀ = 0.449 m/s², corrected μ = 0.024, accepted range 0.022–0.026. All agree.
+- Own script, fy4-s2: 17.2 m/s, 29.1 N, 13.6 m/s (also with 29 N). All agree.
+- Own script, fy4-s3: 7.86 m/s, 13.6 m/s = 49 km/h, 158 kJ and 91 kJ, 4455 N = 6.7mg, friction impulse 2605 N·s = 11 %, at most 15 m/s. All agree. The speed would be under 40 km/h only if μ were below 0.50, so "clearly smaller than 0.75" is right.
 - Rubric points add up in every part: 3+3+5+3+5, 3+4+3+4 and 4+4+3+3+2.
-- The new first-person criteria ask only what the task asks and the solution shows. The accepted calculator fit and μ from 0.022 to 0.026 are right.
-- Each alternative under the accepted methods is valid, and it says which criterion it fills.
-- Figures viewed as drawn by figures.py: lines, forces and momentum arrows agree with the tasks. Every source note says that the data are calculated from models or made up.
-- Scope: FY4 motion, forces, friction and momentum, with energy from FY2; no later physics.
-- Hash the same at the start and the end.
+- Scope: FY4 motion, forces, friction, energy and momentum; no later physics. Source notes say that the data are calculated or made up.
+- The figures were not viewed again: the hash shows figures.py is unchanged since the last PASS, when they were viewed.
+- practice.py check: OK. Hash the same at the start and the end.

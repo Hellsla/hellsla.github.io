@@ -1,14 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 6b83d86fc1a1e43c
+VERDICT: PASS
+CONTENT-HASH: 90d465ea1a1a79a2
 
 ## Blocking
-- [Major] 8-18 (fy4-6-L2-08), figure fy4-6/ex-laatikot — panels B and D are labelled "levossa" in Finnish on the English page — an English reader cannot tell that boxes B and D are at rest, which decides the friction type, from the picture — add "levossa": "at rest" to content/en/FY4/fy4-6/figures.json (the label comes from lessons/FY4/fy4-6/figures.py lines 402 and 414) and rebuild.
-
-## Polish
 (none)
 
+## Polish
+- [Minor] figure fy4-6/ex-laatikot description — says "kinetic friction" while the task says "sliding friction" — use "sliding friction".
+- [Minor] 8-16 data table at 390 px — the caption is squeezed into a very narrow column and wraps to seven lines — let the caption use the box width.
+
 ## Checked
-- Delta: own 390 px captures from preview of 8-10 (correct option and feedback), 8-16, 8-18 (ex-laatikot figure) and 8-22, solutions open; no KaTeX errors, width 390 px.
+- Own 390 px captures from the rebuilt preview (scratchpad visfix/), not screenshot.py; solutions open; no KaTeX errors in the captured page.
+- 8-10 (options, opened feedback, solution), 8-16 (table, new substitution 2.167 N), 8-18 (figure: "at rest" on boxes B and D, the earlier FAIL is fixed; description, solution).
+- 1280 px not captured for this delta.
 
 ## Scores
-illustrations 3 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4
