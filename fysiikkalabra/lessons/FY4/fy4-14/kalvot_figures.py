@@ -13,6 +13,40 @@ g = 9.81
 FV_TEX = r"\overline{F}_\text{v}"
 
 
+class _OnBody(FBD):
+    """Every force starts on the body (teacher, B 815): an air resistance that a figure draws as a push from outside starts at the
+    face the air presses on instead. A short one is labelled beside its tail, so that the label stays clear of the rectangle."""
+    def force(self, sym, vec, at, kind="other", push=False, lab=None, **kw):
+        L = abs(vec[1]) * self.s
+        if push and L < self.body[3]: lab = (-28, L + 20 if vec[1] > 0 else -L - 18)
+        elif push and lab: lab = (lab[0] - 6, lab[1] - 10)
+        return super().force(sym, vec, at, kind, lab=lab, **kw)
+
+
+class _Rise(_OnBody):
+    """The thrown ball: the net force starts on the body, right of the weight, so the weight is labelled on the left."""
+    def force(self, sym, vec, at, kind="other", **kw):
+        if kind == "gravity": kw["lab"] = (-22, -2)
+        return super().force(sym, vec, at, kind, **kw)
+
+    def net(self, at, lab=None):
+        if abs(sum(x["vec"][1] for x in self.forces)) * self.s < 60: lab = (36, -8)
+        return super().net((self.body[0] + 20, self.body[1]), lab)
+
+
+class _Chute(_OnBody):
+    """The opening canopy: the net force starts on the body, beside the weight."""
+    def net(self, at, lab=None):
+        return super().net((self.body[0] + 15, self.body[1]), lab)
+
+
+def _page(fig, cls):
+    """A page figure (figures.py) drawn with the slide's force rules."""
+    page.FBD = cls
+    try: return fig()
+    finally: page.FBD = FBD
+
+
 def _sky(f, x, y, w, h):
     f.rect(x, y, w, h, ICE, None, 0, 16)
 
@@ -40,7 +74,7 @@ def _plane(f, x, y, s=1.0):
 def _diagram(f, cx, cy, Fv_k, px=110, w=100, h=56, a_at=None, a_len=None):
     """A falling jumper's force diagram: G = px figure units, F_v = Fv_k times G from the lower face, to scale."""
     m = 80.0; G = m * g
-    d = FBD(f, px / G, body=(cx, cy, w, h), m=m, a=(0, -(1 - Fv_k) * g))
+    d = _OnBody(f, px / G, body=(cx, cy, w, h), m=m, a=(0, -(1 - Fv_k) * g))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(28, -4))
     if Fv_k: d.force("F_v", (0, Fv_k * G), (cx - 24, cy + h / 2), "drag", v_rel=(0, -1), tex=FV_TEX, lab=(-36, 0), push=True)
     d.draw()
@@ -62,7 +96,7 @@ def title():
     cx, cy, w, h, px = 390, 455, 100, 56, 100
     m = 80.0; G = m * g
     f.rect(cx - w / 2, cy - h / 2, w, h, "#f6f1e6", INK, 2.5)
-    d = FBD(f, px / G, body=(cx, cy, w, h), m=m, a=(0, -0.5 * g), draw_body=False)
+    d = _OnBody(f, px / G, body=(cx, cy, w, h), m=m, a=(0, -0.5 * g), draw_body=False)
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(30, -4))
     d.force("F_v", (0, 0.5 * G), (cx - 24, cy + h / 2), "drag", v_rel=(0, -1), tex=FV_TEX, lab=(-36, 0), push=True)
     if d.conventions() + d.check(): raise ValueError("title diagram")
@@ -214,7 +248,7 @@ def _widen(svg, text, w, dx=0, dy=0):
 
 
 def phases():
-    svg = page.pudotus()
+    svg = _page(page.pudotus, _OnBody)
     svg = _widen(svg, r"\text{alussa}", 180); svg = _widen(svg, r"\text{kiihtyy}", 180); svg = _widen(svg, r"\text{rajanopeus}", 196)
     for t in (r"$F_\text{v} = 0$", r"$F_\text{v} &lt; G$", r"$F_\text{v} < G$", r"$F_\text{v} = G$", r"$a = 0$", r"$v = 0$"):
         svg = _widen(svg, t, 150)
@@ -230,13 +264,13 @@ def vt():
 
 
 def ylos():
-    svg = page.ylos()
+    svg = _page(page.ylos, _Rise).replace("Erillään vihreä ontto", "Keskipisteestä vihreä ontto")
     svg = _widen(svg, r"\text{nousee}", 180); svg = _widen(svg, r"\text{putoaa}", 180)
     return svg
 
 
 def chute():
-    svg = page.varjo()
+    svg = _page(page.varjo, _Chute).replace("Erillään vihreä ontto kokonaisvoiman nuoli ylös ja oranssi", "Keskipisteestä vihreä ontto kokonaisvoiman nuoli ylös, erillään oranssi")
     svg = _widen(svg, r"$\text{rajanopeus}$", 190); svg = _widen(svg, r"\text{varjo aukeaa}", 196); svg = _widen(svg, r"\text{uusi rajanopeus}", 200)
     svg = _widen(svg, r"$a = 0$", 110, 8)
     # the first column's "a = 0" clear of the column divider
