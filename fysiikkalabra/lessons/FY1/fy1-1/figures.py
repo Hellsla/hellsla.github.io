@@ -289,7 +289,7 @@ def interactions():
     f.circle(sx, sy, 20, HEAT_LIGHT, HEAT, 2.5)
     ex, ey = sx + 96, sy
     f.circle(ex, ey, 10, WATER, INK, 2)
-    f.arrow(ex - 13, ey, sx + 32, sy, HOT, 3, 12)
+    f.arrow(ex - 9, ey, sx + 32, sy, HOT, 3, 12)
     f.tex(sx + 66, sy - 22, r"\overline{F}", "middle", HOT, w=30)
     f.tex(x + W / 2, y + 176, r"\text{Maa kiertää Aurinkoa}", "middle")
     # electromagnetic: a nucleus (+) and an electron (−) attract
@@ -298,7 +298,7 @@ def interactions():
     f.circle(nx, ny, 18, HOT, INK, 2); f.tex(nx, ny, r"+", "middle", WHITE, w=24)
     ex = x + 210
     f.circle(ex, ny, 11, COLD, INK, 2); f.tex(ex, ny, r"-", "middle", WHITE, w=20)
-    f.arrow(ex - 14, ny, ex - 52, ny, HOT, 3, 12); f.arrow(nx + 21, ny, nx + 59, ny, HOT, 3, 12)
+    f.arrow(ex - 10, ny, ex - 52, ny, HOT, 3, 12); f.arrow(nx + 17, ny, nx + 59, ny, HOT, 3, 12)
     f.tex(nx, ny + 38, r"\text{ydin}", "middle"); f.tex(ex, ny + 36, r"\text{elektroni}", "middle")
     f.tex(x + W / 2, y + 176, r"\text{atomi pysyy koossa}", "middle")
     # strong: a nucleus and, magnified, a proton with its quarks
