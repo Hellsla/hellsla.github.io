@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: dc92bb68991dad59
+CONTENT-HASH: a729dadc5cd9e9d4
 
-Muutokset (fi, en, fi-easy) ovat pedagogisesti selkeitä ja kolmella kielellä vastaavat. p-15: kuvaton uudelleenkirjoitus on itsenäinen arkitilanne (lämmitin, nouseva lämmin ja vajoava viileä ilma); kuva ei ole tarpeen, eikä kysymys paljasta vastausta, sillä ilmavirta on tilanteen kuvaus, ei nimeä konvektiota. Palautteet erottavat johtumisen (aine ei liiku) ja säteilyn (sähkömagneettinen säteily) ja ratkaisu etenee tilanne, periaate, päätelmä. p-10, p-25: toleranssi 0,03. p-19: virhearvo 883238400 on kokonaisuus, ei pedagogista ongelmaa. Muuta ei ole muuttunut.
+Delta: vain uudet 'mistakes'-kohdat (fi, en, fi-easy), B 593.
 
 ## Blocking
 Ei ole.
 
 ## Polish
 Ei ole.
+
+## Checked
+p-2 (196,1), p-24 (44). Palautteet ohjaavat yhtälöön ja massojen sijoitukseen antamatta vastausta; kolme kieltä vastaavat toisiaan. Ruutukuva: en p-2 (390 px).

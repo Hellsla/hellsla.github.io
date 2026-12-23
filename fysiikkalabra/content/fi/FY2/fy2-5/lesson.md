@@ -87,6 +87,8 @@ Taulukossa on yleisten polttoaineiden lämpöarvoja. Ne ovat tehollisia lämpöa
 | polttopuu (ilmakuiva) | 15 |
 | turve (jyrsinturve) | 10 |
 
+Eri taulukoiden arvot poikkeavat hieman.
+
 Lähteet: polttopuu ($13\text{–}15\,\text{GJ/t}$, kosteus $20\text{–}25\,\%$) ja jyrsinturve ($9\text{–}11\,\text{GJ/t}$, kosteus $40\text{–}50\,\%$): Tilastokeskus, *Polttoaineluokitus, määritelmät* (2017). Maakaasu $48{,}0\,\text{MJ/kg}$: IPCC, *2006 Guidelines for National Greenhouse Gas Inventories*, osa 2, oletuslämpöarvojen taulukko (2006). Tyypillisiä arvoja: kivihiili (IPCC 2006: $25{,}8\,\text{MJ/kg}$), diesel (IPCC 2006: $43{,}0\,\text{MJ/kg}$), bensiini ($43\,\text{MJ/kg}$; puhtaan bensiinin IPCC 2006 -arvo on $44{,}3\,\text{MJ/kg}$, mutta suomalaisessa bensiinissä on etanolia, jonka lämpöarvo on pienempi) ja puupelletti (julkaistu tyypillinen arvo). Arvot on pyöristetty.
 
 <svg data-fig="lampoarvot" viewBox="0 0 600 372" role="img" aria-label="Vaakapylväskaavio polttoaineiden lämpöarvoista yksikössä MJ/kg, pyöristettyjä arvoja: maakaasu 48, bensiini 43, diesel 43, kivihiili 26, puupelletti 17, polttopuu (ilmakuiva) 15 ja turve 10. Pylväiden pituudet ovat mittakaavassa: maakaasun pylväs on noin viisi kertaa turpeen pylvään pituinen." style="max-width:100%;font-size:24px">
@@ -140,7 +142,7 @@ Massa kilogrammoina on $0{,}250\,\text{kg}$, koska lämpöarvo on energiaa kilog
 ```
 
 ### Kosteus ja polttoaineen laatu
-Märkä puu antaa kilogrammaa kohti vähemmän energiaa kuin kuiva, koska osa sen massasta on vettä, joka ei pala, ja lisäksi osa vapautuvasta energiasta kuluu tämän veden höyrystämiseen. Siksi taulukon polttopuu on ilmakuivaa (kosteus $20\text{–}25\,\%$) ja turve jyrsinturvetta, jonka kosteus on $40\text{–}50\,\%$. Kuivemmasta puusta saa enemmän: MAFY-taulukossa kuivan puun lämpöarvo on $16{,}2\,\text{MJ/kg}$.
+Märkä puu antaa kilogrammaa kohti vähemmän energiaa kuin kuiva, koska osa sen massasta on vettä, joka ei pala, ja lisäksi osa vapautuvasta energiasta kuluu tämän veden höyrystämiseen. Siksi taulukon polttopuu on ilmakuivaa (kosteus $20\text{–}25\,\%$) ja turve jyrsinturvetta, jonka kosteus on $40\text{–}50\,\%$. Kuivemmasta puusta saa enemmän: MAFY-taulukossa kuivan puun lämpöarvo on $16{,}2\,\text{MJ/kg}$. Täysin kuivan puun lämpöarvo on vielä suurempi, noin $19\,\text{MJ/kg}$.
 
 ```pysahdy
 Kaksi polttopuukiloa on yhtä suuria, mutta toinen on kuivaa ja toinen märkää. Kummasta vapautuu enemmän energiaa ja miksi?

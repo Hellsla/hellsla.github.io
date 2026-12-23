@@ -175,7 +175,7 @@
         "prompt": "What does the table show about the half-pipe without friction?",
         "choices": [
           {
-            "text": "$E_\\text{p}$ decreases and $E_\\text{k}$ increases by the same amount, so the sum stays the same.",
+            "text": "When $E_\\text{p}$ decreases, $E_\\text{k}$ increases by the same amount, and the other way round, so the sum stays the same.",
             "feedback": "Correct. On every row the sum $E_\\text{p} + E_\\text{k} + E_\\text{thermal}$ is $981\\,\\text{J}$. Energy only changes form between potential energy and kinetic energy, and no thermal energy is produced.",
             "correct": true
           },

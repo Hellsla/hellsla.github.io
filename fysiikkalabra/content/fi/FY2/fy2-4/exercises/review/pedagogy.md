@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 91733fa7891620ba
+CONTENT-HASH: 2a5f31b6da40a5aa
 
 ## Blocking
-- Ei ole.
+- none
 
 ## Polish
-- exercises.json fy2-4-L3-01 — the question ("Selvitä laskemalla, mikä häviö…") is followed by two more sentences; state the engineer's idea first and end with one question sentence.
-- solutions.md fy2-4-L3-01 — field "Kuvaajan lukeminen" is used for a table; "Taulukon lukeminen" fits.
-- solutions.md fy2-4-L3-01 — the answer is long; split the justification (kJ comparison) and the percentage-point remark into two short paragraphs for 360 px reading.
+- none
 
 ## Checked
-- Delta: rivin 2 palautteessa "Joulut" -> "Joulet". Muoto on oikea, palautteen sisältö ja virhekäsitystä korjaava perustelu ennallaan.
-- Numerot, symbolit ja rakenne ennallaan.
+- L2-07 correct option (B, smaller loss share: 20 % vs 25 %) is right and tests reasoning, not reading off numbers.
+- Distractors keep one misconception each (bigger power, equal loss, not comparable); feedback still fits each.
+- Option lengths are comparable, so no length cue.

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 10dcc37622894418
-
-Delta review of the changed tasks under B 312; the rest not re-judged.
+CONTENT-HASH: 7d67bfea3494665d
 
 ## Blocking
 None.
 
 ## Polish
-- None.
+None.
 
 ## Checked
-- Changed criteria s7 b/c/d and s8 a/c: LaTeX for every number with unit, formulas well-formed, wording consistent across languages (fi-easy).
+- Delta B 614/616: changed text read in the word diff; teacher-guide or solution text only, no figure or layout change (not screenshotted).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

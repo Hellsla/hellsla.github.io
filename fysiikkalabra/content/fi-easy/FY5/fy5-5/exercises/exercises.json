@@ -394,7 +394,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Kuu on pallon muotoinen, joten laske sen keskipisteestä. Arvioi ensin päässä, kuinka suuri putoamiskiihtyvyys on Kuun pinnalla. Valitse suuruusluokka. Suuruusluokka on lähin kymmenpotenssi.",
+      "text": "Kuun massa on $7{,}346\\cdot10^{22}\\,\\text{kg}$ ja säde $1737\\,\\text{km}$. Gravitaatiovakio on $\\gamma = 6{,}674 \\cdot 10^{-11}\\,\\tfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}$. Kuu on pallon muotoinen, joten laske sen keskipisteestä. Arvioi ensin päässä, kuinka suuri putoamiskiihtyvyys on Kuun pinnalla. Valitse suuruusluokka. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "answer": "$10^{0}\\,\\text{m/s}^2$",
       "unit": "",
       "tolerance": 0.02,
