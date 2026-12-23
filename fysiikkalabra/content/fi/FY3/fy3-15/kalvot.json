@@ -217,7 +217,7 @@
      "f": "g2"
     },
     {
-     "p": "Lukuja ei voi verrata suoraan: vesivoimalassa nimittäjä on **virtaavan veden teho**, ei polttoaineteho."
+     "p": "Lukuja ei voi verrata suoraan: vesivoimalan nimittäjä on **virtaavan veden teho**."
     }
    ],
    "right": [
@@ -477,8 +477,7 @@
    ],
    "right": [
     {
-     "img": "pics/fy3/fy3-15-scene.webp",
-     "alt": "Talvi-ilta kotona: ikkunan alla lämmin patteri, ulkona sataa lunta.",
+     "fig": "kalvo/room",
      "f": false
     }
    ],

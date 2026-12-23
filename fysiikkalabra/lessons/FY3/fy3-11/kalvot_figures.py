@@ -154,7 +154,8 @@ def return_ways():
             ax.line([(1, 200), (2, 200)], HEAT, 7)
             f.arrow(ax.X(1.4), ax.Y(200) - 22, ax.X(1.65), ax.Y(200) - 22, HEAT, 6, 22)
             def back():
-                f.arrow(ax.X(2), ax.Y(200) + 16, ax.X(1), ax.Y(200) + 16, COLD, 7, 24)
+                ax.line([(2, 200), (1, 200)], COLD, 7, "14 14")     # back along the same pressure
+                f.arrow(ax.X(1.65), ax.Y(200) + 18, ax.X(1.35), ax.Y(200) + 18, COLD, 6, 22)
                 f.tex(ax.X(1.5), ax.Y(100), r"W = 0", "middle", INK, 40, 180)
             step(f, key, back)
         else:

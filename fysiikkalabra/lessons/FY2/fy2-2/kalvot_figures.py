@@ -35,7 +35,7 @@ def chain():
     def icon(draw, cx, cy, k):
         f.add(f'<g transform="translate({cx},{cy}) scale({k})">'); draw(f, 0, 0); f.add("</g>")
 
-    icon(page.sun, 130, 120, 2.6); f.tex(130, 250, r"\text{säteily}", "middle", INK, 40, 240)
+    icon(page.sun, 130, 120, 2.6); f.tex(130, 265, r"\text{säteily}", "middle", INK, 40, 240)
     icon(page.porridge, 470, 120, 2.4); f.tex(470, 250, r"\text{kemiallinen}", "middle", INK, 40, 250)
     icon(page.bike, 470, 420, 2.4); f.tex(470, 540, r"\text{liike}", "middle", INK, 40, 240)
     icon(page.thermo, 130, 420, 2.6); f.tex(130, 570, r"\text{lämpöenergia}", "middle", HOT, 40, 270)
@@ -48,7 +48,7 @@ def chain():
 def breakfast():
     page = _page()
     f = Fig("kal22-breakfast", 520, "Kaavakuva: puurokulho ja pyörä, jonka jarrut lämpenevät.", size=36)
-    f.add('<g transform="translate(150,200) scale(3.2)">'); page.porridge(f, 0, 0); f.add("</g>")
+    f.add('<g transform="translate(185,200) scale(3.2)">'); page.porridge(f, 0, 0); f.add("</g>")
     f.add('<g transform="translate(380,380) scale(3.2)">'); page.bike(f, 0, 0); f.add("</g>")
     for x in (370, 420, 470): f.path(f"M{x},250 q-20,-28 0,-56 q20,-28 0,-56", "none", HOT, 7)
     return f.svg()

@@ -97,6 +97,9 @@ def types():
     for i, (dx, dy) in enumerate(pts): f.circle(dx, dy, 10, COPPER if i % 2 == 0 else ALUMINIUM, INK, 2)
     f.add("</g>")
     for (cx, cy), name in zip(cells, ("potentiaali", "liike", "lämpö", "kemiallinen", "säteily", "sähkö", "ydin")):
+        if name == "lämpö":   # the mug's energy is thermal energy, not heat (slide kahvi)
+            f.tex(cx - 4, cy + 112, r"\text{lämpöenergia}", "middle", INK, 32, 208)
+            continue
         f.tex(cx, cy + 112, rf"\text{{{name}}}", "middle", INK, 34, 196)
     return f.svg()
 
@@ -129,8 +132,10 @@ def mug():
     for dx in (-80, 0, 80):
         f.path(f"M{cx + dx},180 q-26,-32 0,-68 q26,-32 0,-68", "none", HOT, 7)
     f.line(30, 520, 570, 520, INK, 5)
+    f.add('<g class="f" data-f="l">')
     f.block_arrow(430, 190, 560, 90, HEAT_LIGHT, shaft=30, head=70, headlen=46)
-    f.tex(520, 195, r"\text{lämpö }", "middle", INK, 40, 150)
+    f.tex(520, 210, r"\text{lämpö }", "middle", INK, 40, 150)
+    f.add("</g>")
     return f.svg()
 
 

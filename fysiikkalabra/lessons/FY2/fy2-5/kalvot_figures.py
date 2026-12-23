@@ -95,7 +95,7 @@ def boiler():
     f.rect(260, 110, 80, 120, "#ced4da", INK, 6)
     _smoke(f, 245, 80, 0.7)
     f.block_arrow(455, 400, 575, 400, HEAT_LIGHT, shaft=50, head=110, headlen=50)
-    f.tex(515, 500, r"\text{hyöty}", "middle", INK, 42, 180)
+    f.tex(525, 500, r"\text{hyöty}", "middle", INK, 42, 180)
     f.tex(485, 90, r"\text{hukka}", "middle", HOT, 42, 180)
     f.tex(300, 560, r"\text{takka}", "middle", INK, 42, 200)
     return f.svg()

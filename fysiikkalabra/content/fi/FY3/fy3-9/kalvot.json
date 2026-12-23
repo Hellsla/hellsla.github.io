@@ -319,7 +319,7 @@
      "p": "Ehdot: **harva** kaasu, **määrä sama**."
     },
     {
-     "p": "$T = \\theta + 273{,}15\\,\\text{K}$, missä $\\theta$ on celsiuslämpötilan lukuarvo."
+     "p": "$T = (\\theta + 273{,}15)\\,\\text{K}$, missä $\\theta$ on celsiuslämpötilan lukuarvo."
     }
    ],
    "right": [
@@ -420,8 +420,11 @@
    "cols": "c46",
    "left": [
     {
+     "p": "Suljettu kaasu:",
+     "f": false
+    },
+    {
      "list": [
-      "Suljettu kaasu:",
       "$T$ vakio: $p_1 V_1 = p_2 V_2$.",
       "$p$ tai $V$ vakio: verrannollisuus **kelvinlämpötilaan**.",
       "$T$ vakio: suora syntyy, kun $p$ piirretään $1/V$:n funktiona."

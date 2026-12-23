@@ -2,6 +2,7 @@
 "Vaihtoehto: lasi lopputilassa, jäätä tai ei, ja lämpötila.": "Option: the glass in the final state, ice or not, and the temperature.",
 "yli ": "above ",
 "alle ": "below ",
+"mutta alle ": "but below ",
 "Kaksi samanlaista lasia mehua: toiseen lisätään nollan asteen jäätä, toiseen yhtä paljon nollan asteen vettä.": "Two identical glasses of juice: ice at zero degrees is added to one, the same amount of water at zero degrees to the other.",
 "jäätä ": "ice ",
 "vettä ": "water ",

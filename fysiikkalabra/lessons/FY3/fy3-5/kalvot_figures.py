@@ -158,7 +158,7 @@ def isolated():
     f.tex(175, 235, r"\text{kuuma}", "middle", INK, 40, 150)
     f.tex(425, 235, r"\text{kylmä}", "middle", INK, 40, 150)
     f.block_arrow(262, 235, 340, 235, HEAT, 20, 48, 34)
-    f.tex(300, 186, "Q", "middle", INK, 46, 60)
+    f.tex(300, 176, "Q", "middle", INK, 46, 60)
     f.tex(300, 455, r"\text{eriste: ei lämpöä, ei työtä}", "middle", INK, 40, 580)
     return f.svg()
 

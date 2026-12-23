@@ -186,7 +186,7 @@ def vt_from5():
     a.line([(0, 5), (2.8, 32.5 - 0.1)], INK, 4)
     a.points([(0, 5)])
     f.circle(a.X(2), a.Y(24.6), 13, HEAT, WHITE, 3)
-    _m(f, a.X(2) + 20, a.Y(21), r"?", HEAT, 44, 60, "start")
+    _m(f, a.X(2) + 20, a.Y(21), r"25\,\text{m/s}", HEAT, 34, 160, "start")
     return f.svg()
 
 

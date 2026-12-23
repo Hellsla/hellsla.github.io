@@ -145,7 +145,7 @@ def compare():
     f.rect(400, 70, 110, 270, ALUMINIUM, INK, 3); f.rect(428, 92, 20, 226, GLASS, METAL_EDGE, 2); f.rect(462, 92, 20, 226, GLASS, METAL_EDGE, 2)
     f.tex(125, 372, r"\text{seinä}", "middle", INK, 36, 120); f.tex(455, 372, r"\text{ikkuna}", "middle", INK, 36, 140)
     f.tex(125, 418, r"U = 0{,}17", "middle", INK, 34, 200); f.tex(455, 418, r"U = 1{,}0", "middle", INK, 34, 200)
-    for x in (125, 455): f.tex(x, 462, r"\text{W/(m}^2\text{K)}", "middle", INK, 32, 200)
+    for x in (125, 455): f.tex(x, 462, r"\text{W/(m}^2\cdot\text{K)}", "middle", INK, 32, 200)
     def arrows():
         f.block_arrow(30, 205, 260, 205, HEAT, 8, 26, 24)
         f.block_arrow(340, 205, 590, 205, HEAT, 8 * 1.0 / 0.17, 86, 50)
@@ -208,8 +208,9 @@ def greenhouse():
     f.tex(122, 50, r"\text{Aurinko}", "start", INK, 32, 150)
     f.tex(298, 40, r"\text{heijastuu}", "start", INK, 32, 160)
     f.tex(450, 80, r"\text{CO}_2", "middle", INK, 34, 90)
-    f.tex(446, 202, r"\text{takaisin}", "middle", INK, 28, 120)
-    f.tex(442, 253, r"\text{lämpösäteily}", "middle", INK, 28, 176)
+    f.tex(594, 164, r"\text{takaisin}", "end", INK, 26, 104)       # beside the ray coming down
+    f.tex(284, 216, r"\text{lämpö-}", "middle", INK, 27, 100)      # beside the ray going up
+    f.tex(284, 246, r"\text{säteily}", "middle", INK, 27, 100)
     f.tex(300, 310, r"\text{maanpinta}", "middle", INK, 32, 200)
     return f.svg()
 

@@ -87,10 +87,12 @@ def micro():
             f.circle(px, py, 10, COLD)
             L = math.hypot(vx, vy)
             f.arrow(px + vx / L * 10, py + vy / L * 10, px + vx / L * 34, py + vy / L * 34, HEAT, 3.5, 12)
+        if x == 340: f.add('<g class="f" data-f="r">')     # the smaller volume's hits come with the sentence
         for hx in hits:
             cx, cy, r, q = x + hx * w, top + 9, 15, 5
             pts = [(cx, cy - r), (cx + q, cy - q), (cx + r, cy), (cx + q, cy + q), (cx, cy + r), (cx - q, cy + q), (cx - r, cy), (cx - q, cy - q)]
             f.path("M" + " L".join(f"{n(a)},{n(b)}" for a, b in pts) + " Z", INK)
+        if x == 340: f.add("</g>")
     f.tex(150, 450, r"V,\; p", "middle", INK, 46, 220)
     step(f, "r", lambda: f.tex(450, 450, r"\tfrac{V}{2},\; 2p", "middle", HOT, 46, 240))
     return f.svg()

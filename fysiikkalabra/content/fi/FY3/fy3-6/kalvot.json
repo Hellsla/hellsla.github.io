@@ -406,7 +406,7 @@
      "h": "a) Vesi lämpenee ${n:dTv:2}\\,\\text{K}$"
     },
     {
-     "math": "Q_\\text{v} = c_\\text{v} m_\\text{v} \\Delta T_\\text{v} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}300\\,\\text{kg} \\cdot {n:dTv:2}\\,\\text{K} \\approx {n:Qv:2}\\,\\text{J}"
+     "math": "\\begin{aligned} Q_\\text{v} &= c_\\text{v} m_\\text{v} \\Delta T_\\text{v} \\\\ &= 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}300\\,\\text{kg} \\cdot {n:dTv:2}\\,\\text{K} \\approx {n:Qv:2}\\,\\text{J} \\end{aligned}"
     },
     {
      "h": "b) Energia säilyy, metalli jäähtyy ${n:dTm:3}\\,\\text{K}$"
