@@ -125,7 +125,7 @@ hc &= 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s} \\
 \end{aligned}
 $$, joten $hf = \dfrac{1{,}9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{550 \cdot 10^{-9}\,\text{m}} = 3{,}6118 \cdot 10^{-19}\,\text{J}$ ja $P = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}} \cdot 3{,}6118 \cdot 10^{-19}\,\text{J} = 8{,}668 \cdot 10^{-15}\,\text{W}$
 **Vastaus:** $8{,}67 \cdot 10^{-15}\,\text{W}$, kolme merkitsevää numeroa kuten fotonimäärässä $2{,}40 \cdot 10^4$ ja aallonpituudessa $550\,\text{nm}$.
-**Järkevyys:** Teho on äärimmäisen pieni, yli satatuhatta kertaa pienempi kuin yksi miljardisosa wattia. Tällainen valo on silmälle näkymättömän heikkoa. Tarkistus toisin päin: $\tfrac{8{,}668 \cdot 10^{-15}\,\text{W}}{3{,}6118 \cdot 10^{-19}\,\text{J}} = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
+**Järkevyys:** Teho on vain noin $10^{-14}\,\text{W}$. Valo on siis hyvin heikkoa. Tarkistus toisin päin: $\tfrac{8{,}668 \cdot 10^{-15}\,\text{W}}{3{,}6118 \cdot 10^{-19}\,\text{J}} = 2{,}40 \cdot 10^4\,\tfrac{1}{\text{s}}$.
 
 ## fy8-4-L3-01
 **Annettu:** aallonpituus $\lambda = 589\,\text{nm}$, atomin massa $m = 3{,}82 \cdot 10^{-26}\,\text{kg}$, alkunopeus $v_0 = 3{,}00 \cdot 10^2\,\text{m/s}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$
@@ -360,7 +360,7 @@ $$.
 &= 3{,}66\,\text{pm}
 \end{aligned}
 $$ tunnetaan kolmella numerolla. Liike-energian kaksi arvoa, $850\,\text{eV}$ ja $854\,\text{eV}$, poikkeavat toisistaan vain noin $0{,}5\,\%$. Ne sopivat siis yhteen: liikemäärän säilyminen ja energian säilyminen antavat saman tuloksen. Pieni ero johtuu siitä, että aallonpituuden muutos $3{,}66\,\text{pm}$ tunnetaan vain kolmen numeron tarkkuudella.
-**Järkevyys:** Kolmion sivun $p_\text{e}$ pitää olla suurempi kuin fotonien liikemäärien erotus ja pienempi kuin niiden summa: $0{,}456 \cdot 10^{-23} < 1{,}575 \cdot 10^{-23} < 1{,}818 \cdot 10^{-23}$ (yksikkö $\text{kg}\cdot\text{m/s}$). Kulma $120\,{}^\circ$ on lähellä takaisinsirontaa. Tulos on siksi lähempänä summaa, kuten pitääkin. Elektroni sai noin $850\,\text{eV}$. Se on noin $5\,\%$ tulevan fotonin energiasta $17{,}4\,\text{keV}$ ($E = \dfrac{hc}{\lambda} = 2{,}794 \cdot 10^{-15}\,\text{J}$). Aallonpituus kasvoi myös noin $5\,\%$, joten luvut ovat samaa suuruusluokkaa.
+**Järkevyys:** Kolmion sivun $p_\text{e}$ pitää olla suurempi kuin fotonien liikemäärien erotus ja pienempi kuin niiden summa: $0{,}046 \cdot 10^{-23} < 1{,}575 \cdot 10^{-23} < 1{,}818 \cdot 10^{-23}$ (yksikkö $\text{kg}\cdot\text{m/s}$). Kulma $120\,{}^\circ$ on lähellä takaisinsirontaa. Tulos on siksi lähempänä summaa, kuten pitääkin. Elektroni sai noin $850\,\text{eV}$. Se on noin $5\,\%$ tulevan fotonin energiasta $17{,}4\,\text{keV}$ ($E = \dfrac{hc}{\lambda} = 2{,}794 \cdot 10^{-15}\,\text{J}$). Aallonpituus kasvoi myös noin $5\,\%$, joten luvut ovat samaa suuruusluokkaa.
 
 ## fy8-4-L1-09
 **Annettu:** kuvasta luettu vihreän viivan aallonpituus $\lambda = 546\,\text{nm}$; $h = 6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$

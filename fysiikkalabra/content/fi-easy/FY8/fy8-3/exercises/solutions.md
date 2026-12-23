@@ -139,7 +139,7 @@ Viritystilasta atomi voi palata suoraan tai välitasojen kautta. Jokainen eri ta
 **Kaava:** viritysenergia $E_n - E_1 = 13{,}6\,\text{eV} - \dfrac{13{,}6\,\text{eV}}{n^2}$. Taso on saavutettavissa, jos $E_n - E_1 \leq 12{,}5\,\text{eV}$
 **Muunnokset:** Ei tarvita, koska kaikki energiat ovat elektronivoltteina.
 **Sijoitus:** $E_2 - E_1 = 13{,}6\,\text{eV} - 3{,}40\,\text{eV} = 10{,}2\,\text{eV}$, $E_3 - E_1 = 13{,}6\,\text{eV} - 1{,}511\,\text{eV} = 12{,}09\,\text{eV}$ ja $E_4 - E_1 = 13{,}6\,\text{eV} - 0{,}850\,\text{eV} = 12{,}75\,\text{eV}$. Tasot $2$ ja $3$ ovat saavutettavissa. Taso $4$ ei ole, koska $12{,}75\,\text{eV} > 12{,}5\,\text{eV}$. Mahdolliset siirtymät ovat $3 \to 1$, $3 \to 2$ ja $2 \to 1$.
-**Vastaus:** $3$ eri aallonpituutta: $3 \to 1$ ($102\,\text{nm}$), $2 \to 1$ ($122\,\text{nm}$) ja $3 \to 2$ ($656\,\text{nm}$).
+**Vastaus:** $3$ eri aallonpituutta: $3 \to 1$ ($103\,\text{nm}$), $2 \to 1$ ($122\,\text{nm}$) ja $3 \to 2$ ($656\,\text{nm}$).
 **Järkevyys:** Kaasu hehkuisi näkyvässä valossa vain punaisena, koska vain siirtymä $3 \to 2$ päättyy tasolle $2$. Muut kaksi siirtymää ovat ultraviolettia. Jos elektronien energia olisi vähintään $12{,}75\,\text{eV}$, myös taso $4$ ja syaani viiva tulisivat mukaan.
 
 ## fy8-3-L3-02

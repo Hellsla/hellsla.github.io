@@ -196,6 +196,7 @@ Yksi syy on, että LEDin valo on leveä spektri. LED alkaa tuottaa valoa energia
 - Kohdassa d muu perusteltu virhelähde, esimerkiksi mittarin nollavirhe tai suojavastuksen jännitehäviö. Sen vaikutuksen suunta on perusteltava oikein. Täyttää rastit *Nimesin virhelähteen. Kirjoitin, siirtääkö se pisteitä …* ja *Kirjoitin, miten virhe vaikuttaa kulmakertoimeen ja …*.
 - Kohdassa b pienimmän neliösumman suoran kulmakerroin. Tulos on $6{,}5\text{–}7{,}1 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Luin kulmakertoimen tai muun suureen kuvaajasta …*.
 - Kohdassa c epävarmuuden arviointi muulla perustellulla tavalla, kun tulos on $0{,}5\text{–}1{,}0 \cdot 10^{-34}\,\text{J}\,\text{s}$. Täyttää rastin *Laskin epävarmuudeksi ääriarvojen eron puolikkaan*.
+- Kohdassa d perusteltu huomio, että poikkeama mahtuu mittausepävarmuuteen. Jyrkin ja loivin suora kohdassa c leikkaavat pystyakselin origon eri puolilla. Siksi myös origon kautta kulkeva suora sopii virhepalkkeihin. Se ansaitsee samat pisteet. Täyttää rastit *Nimesin virhelähteen. Kirjoitin, siirtääkö se pisteitä …* ja *Kirjoitin, miten virhe vaikuttaa kulmakertoimeen ja …*.
 
 ## fy8-k3
 

@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: da85bfe8d2b500e9
+CONTENT-HASH: 5d0eb5c117902076
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-Delta review of the exercise diff only: 'Graphical Analysis Pro -ohjelma' forms and two solution sentences (fitted line through the centre of the points). Tasks, numbers, levels and solutions otherwise unchanged; wording is clear and discloses nothing.
+- Delta review of the changed text (last commit, end-of-course corrections).
+- LED colour names (590 nm yellow, 570 nm yellow-green) now match the wavelengths; no remaining use of the old names, data and answers unchanged.

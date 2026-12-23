@@ -270,7 +270,7 @@ $h \approx ek = 1{,}602 \cdot 10^{-19}\,\text{C} \cdot 4{,}2 \cdot 10^{-15}\,\te
   <foreignObject x="60" y="327.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
   <foreignObject x="452" y="307.5" width="137" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$f\ (10^{14}\,\text{Hz})$</div></foreignObject>
   <foreignObject x="80" y="7.5" width="74" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$U_\text{k}\ (\text{V})$</div></foreignObject>
-  <polyline points="106.5,313.5 267.5,197" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
+  <polyline points="90,325.5 267.5,197" fill="none" stroke="#1f2933" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" stroke-dasharray="7 6"/>
   <polyline points="267.5,197 416,89.5" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <line x1="296" y1="176.5" x2="379" y2="176.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
   <line x1="379" y1="176.5" x2="379" y2="116.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt" stroke-dasharray="6 5"/>
@@ -320,17 +320,17 @@ h = ek = \frac{e\,(U_2 - U_1)}{f_2 - f_1}
 \begin{aligned}
 &h = \frac{e\,(U_2 - U_1)}{f_2 - f_1} \\
 &= \frac{1{,}602 \cdot 10^{-19}\,\text{C} \cdot 1{,}22\,\text{V}}{3{,}00 \cdot 10^{14}\,\tfrac{1}{\text{s}}} \\
-&= 6{,}515 \cdot 10^{-34}\,\text{J}\,\text{s}
+&= 6{,}5148 \cdot 10^{-34}\,\text{J}\,\text{s}
 \end{aligned}
 ```
 
 <!-- vaihe -->
 
-**Tulos.** Ryhmän arvo Planckin vakiolle on $h = 6{,}52 \cdot 10^{-34}\,\text{J}\,\text{s}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla. Jännitteiden erotuksessa $1{,}22\,\text{V}$ ja taajuuksien erotuksessa $3{,}00 \cdot 10^{14}\,\text{Hz}$ on nimittäin kolme merkitsevää numeroa.
+**Tulos.** Ryhmän arvo Planckin vakiolle on $h = 6{,}51 \cdot 10^{-34}\,\text{J}\,\text{s}$. Tulos ilmoitetaan kolmella merkitsevällä numerolla. Jännitteiden erotuksessa $1{,}22\,\text{V}$ ja taajuuksien erotuksessa $3{,}00 \cdot 10^{14}\,\text{Hz}$ on nimittäin kolme merkitsevää numeroa.
 
 <!-- vaihe -->
 
-**Järkevyys.** Planckin vakion hyväksytty arvo on $6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$. Ryhmän tulos poikkeaa siitä $(6{,}515 - 6{,}626) : 6{,}626 \approx -1{,}7\,\%$. Ero on pieni, kun kynnysjännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella. Arvio pyöreillä luvuilla: $1{,}2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, ja $1{,}6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6{,}4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
+**Järkevyys.** Planckin vakion hyväksytty arvo on $6{,}626 \cdot 10^{-34}\,\text{J}\,\text{s}$. Ryhmän tulos poikkeaa siitä $(6{,}5148 - 6{,}626) : 6{,}626 \approx -1{,}7\,\%$. Ero on pieni, kun kynnysjännitteet ja aallonpituudet tunnetaan vain muutaman prosentin tarkkuudella. Arvio pyöreillä luvuilla: $1{,}2\,\text{V} : (3 \cdot 10^{14}\,\text{Hz}) = 4 \cdot 10^{-15}\,\text{V}\,\text{s}$, ja $1{,}6 \cdot 10^{-19}\,\text{C} \cdot 4 \cdot 10^{-15}\,\text{V}\,\text{s} \approx 6{,}4 \cdot 10^{-34}\,\text{J}\,\text{s}$.
 
 ## Yleinen virhekäsitys
 Moni ajattelee, että LEDin valo muuttuu sinisemmäksi, kun jännitettä kasvatetaan. Ajatellaan, että elektronit saavat silloin enemmän energiaa. Fotonin energian määrää kuitenkin puolijohteen energia-aukko, ei jännite. Kynnysjännitettä suurempi jännite kasvattaa virtaa. Silloin fotoneja syntyy enemmän ja LED loistaa kirkkaammin. Jokaisen fotonin energia on kuitenkin yhä likimain $E_\text{g}$. Ylimääräinen energia lämmittää LEDiä. Punaisesta LEDistä ei siksi saa sinistä valoa millään jännitteellä. Liian suuri virta vain rikkoo LEDin.

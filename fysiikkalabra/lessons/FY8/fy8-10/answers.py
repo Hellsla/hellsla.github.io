@@ -24,7 +24,7 @@ a["fy8-10-L2-03"] = dm_kg * C ** 2 / 1e-11             # E_B = 2,04479e-11 J -> 
 a["fy8-10-L2-04"] = 3.83e26 * 24 * 3600 / C ** 2 / 1e14   # Sun 3,83e26 W for one day: Δm = 3,682e14 kg -> 3,68 · 10¹⁴ kg
 # Level 2 additions: table, error analysis (the two multiple-choice tasks L1-06, L1-08, L2-07 have text answers, no number)
 masses = {4: (2, 4.002603), 12: (6, 12.000000), 20: (10, 19.992440), 40: (20, 39.962591),
-          62: (28, 61.928345), 120: (50, 119.902202), 138: (56, 137.905247), 238: (92, 238.050788)}   # A: (Z, atomic mass in u)
+          62: (28, 61.928345), 120: (50, 119.902202), 138: (56, 137.905247), 238: (92, 238.050787)}   # A: (Z, atomic mass in u)
 eb_per_a = {A: (Z * M_H + (A - Z) * M_N - m) * U_MEV / A for A, (Z, m) in masses.items()}   # E_B/A of each nuclide
 a["fy8-10-L2-05"] = max(eb_per_a.values())             # largest E_B/A is Ni-62: 8,7946 MeV -> 8,795 MeV
 dm_li = 3 * M_H + 3 * M_N - 6.015123                   # Li-6 with hydrogen atoms: 0,034347 u
@@ -34,9 +34,9 @@ a["fy8-10-L3-01"] = (3.016029 + M_N - 4.002603) * U_MEV   # He-4 -> He-3 + n: 0,
 a["fy8-10-L3-02"] = 4 * 7.074 - 2 * 2 * 1.112          # H-2 + H-2 -> He-4 from E_B/A: 28,296 - 4,448 = 23,848 MeV -> 23,85 MeV
 a["fy8-10-L3-03"] = 4190 * 1.00 * (80.0 - 20.0) / C ** 2 / 1e-12   # 1,00 kg of water cools by 60,0 K: Δm = 2,797e-12 kg -> 2,80 · 10⁻¹² kg
 # Level 3 additions: fission Q from masses (and from E_B/A), energy of 1,00 g; star with L = 1e28 W
-q_u = (235.043930 + M_N - 140.914403 - 91.926173 - 3 * M_N) * U_MEV   # n + U-235 -> Ba-141 + Kr-92 + 3n: 0,186024 u, 173,28 MeV
+q_u = (235.043928 + M_N - 140.914403 - 91.926173 - 3 * M_N) * U_MEV   # n + U-235 -> Ba-141 + Kr-92 + 3n: 0,186022 u, 173,28 MeV
 q_eb = 141 * 8.326 + 92 * 8.513 - 235 * 7.591          # same Q from the table's E_B/A: 173,28 MeV (rounded table values)
-n_u = 1.00e-3 / (235.043930 * U_KG)                    # nuclei in 1,00 g of U-235: 2,562e21
+n_u = 1.00e-3 / (235.043928 * U_KG)                    # nuclei in 1,00 g of U-235: 2,562e21
 a["fy8-10-L3-04"] = n_u * q_u * 1.602177e-13 / 1e10    # E = N Q = 7,113e10 J -> 7,11 · 10¹⁰ J
 dm_year = 1.0e28 * 365.25 * 24 * 3600 / C ** 2         # L t / c²: 3,511e18 kg per year
 f_h = (4 * M_H - 4.002603) / (4 * M_H)                 # 0,028697 u / 4,031300 u = 0,007119 of the hydrogen mass becomes energy

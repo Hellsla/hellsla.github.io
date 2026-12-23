@@ -1,12 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 173a60e96e09d058
+CONTENT-HASH: 6e17c629042d435e
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Task texts begin naturally without the prefix (capital letter correct, sentence grammatical); the task still states what the table or data is and no task now names its method; levels and answers unchanged.
-- Delta limited to removing the prefix "Esimerkkiaineisto: "; no number, symbol, data or question changed.
+- Delta review of the changed text (last commit, end-of-course corrections).
+- L1-07: the answer unit is 1/s, matching the question (photons per second).

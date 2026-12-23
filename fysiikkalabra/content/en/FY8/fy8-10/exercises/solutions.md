@@ -600,11 +600,11 @@ $$, where $E_\text{B} = A \cdot \tfrac{E_\text{B}}{A}$; c) the number of nuclei 
 
 \begin{aligned}
 
-m_\text{U} &= 235.043930 \\
+m_\text{U} &= 235.043928 \\
 
 &\cdot 1.66054 \cdot 10^{-27}\,\text{kg} \\
 
-&= 3.90302 \cdot 10^{-25}\,\text{kg}
+&= 3.90300 \cdot 10^{-25}\,\text{kg}
 
 \end{aligned}
 
@@ -616,7 +616,7 @@ $$ and $1.00\,\text{g} = 1.00 \cdot 10^{-3}\,\text{kg}$.
 
 &m_\text{initial} - m_\text{final} \\
 
-&= 235.043930\,\text{u} \\
+&= 235.043928\,\text{u} \\
 
 &- 140.914403\,\text{u} \\
 
@@ -624,11 +624,11 @@ $$ and $1.00\,\text{g} = 1.00 \cdot 10^{-3}\,\text{kg}$.
 
 &- 2 \cdot 1.008665\,\text{u} \\
 
-&= 0.186024\,\text{u}
+&= 0.186022\,\text{u}
 
 \end{aligned}
 
-$$, so $Q = 0.186024 \cdot 931.5\,\text{MeV} = 173.28\,\text{MeV}$. b) $$
+$$, so $Q = 0.186022 \cdot 931.5\,\text{MeV} = 173.28\,\text{MeV}$. b) $$
 
 \begin{aligned}
 
@@ -648,7 +648,7 @@ Q &= 141 \cdot 8.326\,\text{MeV} \\
 
 \end{aligned}
 
-$$. c) $N = \dfrac{1.00 \cdot 10^{-3}\,\text{kg}}{3.90302 \cdot 10^{-25}\,\text{kg}} = 2.562 \cdot 10^{21}$ and $$
+$$. c) $N = \dfrac{1.00 \cdot 10^{-3}\,\text{kg}}{3.90300 \cdot 10^{-25}\,\text{kg}} = 2.562 \cdot 10^{21}$ and $$
 
 \begin{aligned}
 

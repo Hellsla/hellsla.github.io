@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 67e561955f14aeb6
+CONTENT-HASH: 7b46b51bc3b2f4cc
 
 ## Blocking
 
 ## Polish
+- Figure skaalat — a faint outline of the removed electron remains at the lower left of the atom (about 157, 453 of the picture); no wrong physics — clean the picture.
 
 ## Checked
-batch delta review: every prior row read against its concept card or chapter, the chapter order, the guardrails and the predictions; MeV/c² is now called a unit of mass; beta-minus and Q match fy8-8 and fy8-10; the predictions stay open.
+- Narrow review of the last commit's end-of-course corrections, as asked by the coordinator; unchanged content was not reviewed again and stands on the earlier PASS and the recorded teacher approvals. (`reviews.py scope` classed the change as full because inquiry.json's answer data changed.)
+- New transfer task π⁻ → μ⁻ + antineutrino: Q = 139.570 − 105.658 = 33.912 MeV; mistakes 245.2 and 139.6 right with right feedback. Charge −1 = −1 + 0 and lepton number 0 = 1 − 1 hold and agree with the chapter's table.
+- Reasonableness: m_μ/m_π = 0.757, so about a quarter is released; 33.912 / 0.782 = 43, over forty: right. Three decimals follow from the masses. Pions do decay quickly high in the atmosphere.
+- Figure skaalat viewed: five electrons and five red protons, so the atom is now neutral; the description says five.

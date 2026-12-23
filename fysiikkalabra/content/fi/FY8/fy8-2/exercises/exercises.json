@@ -166,7 +166,7 @@
       "id": "fy8-2-L2-05",
       "level": 2,
       "core": true,
-      "text": "Tuntemattoman kaasupurkauslampun spektristä mitattiin spektroskoopilla kolme kirkasta viivaa: $435{,}7\\,\\text{nm}$ (violetti), $546{,}3\\,\\text{nm}$ (vihreä) ja $577{,}2\\,\\text{nm}$ (keltainen). Taulukossa on neljän alkuaineen kirkkaimpien emissioviivojen aallonpituudet (esimerkkiaineisto).\n\na) Mikä alkuaine lampussa on? Perustele vertaamalla kaikkia kolmea viivaa taulukkoon.\n\nb) Kuinka suuri on lampun vihreän viivan fotonin energia? Anna vastaus elektronivoltteina.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
+      "text": "Tuntemattoman kaasupurkauslampun spektristä mitattiin spektroskoopilla kolme kirkasta viivaa: $435{,}7\\,\\text{nm}$ (sininen), $546{,}3\\,\\text{nm}$ (vihreä) ja $577{,}2\\,\\text{nm}$ (keltainen). Taulukossa on neljän alkuaineen kirkkaimpien emissioviivojen aallonpituudet (esimerkkiaineisto).\n\na) Mikä alkuaine lampussa on? Perustele vertaamalla kaikkia kolmea viivaa taulukkoon.\n\nb) Kuinka suuri on lampun vihreän viivan fotonin energia? Anna vastaus elektronivoltteina.\n\nVastauslaatikkoon tulee kohdan b) tulos.",
       "kind": [
         "data",
         "reasoning"
