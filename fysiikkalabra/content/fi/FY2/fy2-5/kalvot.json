@@ -69,7 +69,7 @@
   {
    "type": "ennusta",
    "id": "ennuste",
-   "title": "Kilo bensiiniä vai kilo puuta: kummasta vapautuu enemmän?",
+   "title": "Kilo bensiiniä vai kilo ilmakuivaa puuta: kummasta vapautuu enemmän?",
    "box": "Ennusta",
    "left": [
     {
@@ -125,6 +125,9 @@
     },
     {
      "p": "Yksiköt $\\text{MJ}$, $\\text{MJ/kg}$ ja $\\text{kg}$."
+    },
+    {
+     "p": "Kuvion arvot ovat tehollisia ja pyöristettyjä; polttopuu ilmakuivaa."
     }
    ],
    "right": [
@@ -149,6 +152,9 @@
     },
     {
      "p": "Lisäksi osa vapautuvasta energiasta kuluu veden höyrystämiseen."
+    },
+    {
+     "p": "Kuvassa louhitaan ruskohiiltä, joka on kosteaa ja jonka lämpöarvo on pieni."
     }
    ],
    "right": [
@@ -187,7 +193,7 @@
   {
    "type": "muistiinpano",
    "id": "hyoty",
-   "title": "Vapautunut energia ei ole hyötyä",
+   "title": "Vapautunut energia ei ole sama kuin hyötyenergia",
    "left": [
     {
      "p": "Kattilassa, takassa ja moottorissa osa energiasta menee hukkaan.",
@@ -311,6 +317,9 @@
     },
     {
      "h": "b) Massa energiasta"
+    },
+    {
+     "math": "E = Hm_2"
     },
     {
      "math": "m_2 = \\frac{E}{H} = \\frac{{n:e2:2}\\,\\text{MJ}}{15\\,\\text{MJ/kg}} = {n:m2:2}\\,\\text{kg}"

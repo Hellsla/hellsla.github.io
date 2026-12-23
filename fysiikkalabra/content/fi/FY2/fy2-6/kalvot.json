@@ -1,0 +1,448 @@
+{
+ "title": "Energian­tuotanto­tavat ja niiden vertailu",
+ "calc": {
+  "pk": "14e6/8760",
+  "os": "14e6/8760/5000",
+  "sk": "1900/8760",
+  "so": "1900/8760/2.0"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · luku 6",
+   "fig": "fy2-6/hero",
+   "keys": [
+    "**Voimalaitos** muuttaa luonnonvaran energian sähköksi",
+    "$E = Pt$",
+    "**Nimellisteho** ja **keskiteho**"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Miksi tarvitaan monta erilaista voimalaa?",
+   "left": [
+    {
+     "p": "Pakkasaamuna kello kahdeksan sähköä kuluu paljon.",
+     "f": false
+    },
+    {
+     "p": "Tuulee heikosti, ja aurinko ei ole vielä noussut."
+    },
+    {
+     "p": "Mistä sähkö silloin tulee?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-6/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ydin",
+   "title": "Voimalaitos muuntaa energiaa",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Voimalaitos **ei tuota energiaa tyhjästä**, vaan muuttaa luonnonvaran energian sähköksi.",
+     "f": false
+    },
+    {
+     "p": "Useimmissa turbiini pyörittää **generaattoria**. Aurinkopaneeli tuottaa sähköä suoraan."
+    },
+    {
+     "p": "Osa energiasta päätyy aina lämpönä ympäristöön."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-6/plants",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "uusiutuva",
+   "title": "Uusiutuva vai uusiutumaton?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Uusiutuvia:** vesi, tuuli, auringonsäteily ja puu, kun uusi metsä kasvaa tilalle.",
+     "f": false
+    },
+    {
+     "p": "**Uusiutumattomia:** kivihiili, öljy, maakaasu ja uraani."
+    },
+    {
+     "p": "Turve uusiutuu niin hitaasti, että se rinnastetaan päästölaskennassa fossiilisiin."
+    },
+    {
+     "p": "Uusiutuva ei tarkoita aina saatavilla olevaa."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/summa-wind-turbines.webp",
+     "alt": "Tuulivoimaloita meren rannalla.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ominaisuudet",
+   "title": "Miten voimala toimii verkossa?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Sähkön tuotannon on vastattava kulutusta **joka hetki**.",
+     "f": false
+    },
+    {
+     "p": "**Sääriippuvainen** (tuuli, aurinko): teho vaihtelee sään mukaan."
+    },
+    {
+     "p": "**Säädettävä** (vesi, polttoaine): tehoa voidaan säätää."
+    },
+    {
+     "p": "**Perusvoima** (ydinvoima): teho lähes vakio, mutta sitä voi tarvittaessa laskea."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/olkiluoto.webp",
+     "alt": "Olkiluodon ydinvoimalaitos.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Mikä tuotti Suomessa eniten sähköä vuonna 2024?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "**A:** tuulivoima",
+     "f": false
+    },
+    {
+     "p": "**B:** ydinvoima",
+     "f": false
+    },
+    {
+     "p": "**C:** vesivoima",
+     "f": false
+    },
+    {
+     "p": "**D:** fossiiliset polttoaineet",
+     "f": false
+    },
+    {
+     "p": "**Oikea on B:** ydinvoima, noin $31\\,\\text{TWh}$."
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "suomi",
+   "title": "Suomen sähköntuotanto 2024",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy2-6/fi-bars",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Yhteensä noin $80\\,\\text{TWh}$ (Tilastokeskus).",
+     "f": false
+    },
+    {
+     "p": "Tuulivoima tuotti noin neljänneksen."
+    },
+    {
+     "p": "Fossiilisten polttoaineiden ja turpeen osuus oli vain muutama prosentti."
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energia",
+   "title": "Voimalan energia",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kun teho on vakio, tuotettu energia on teho kertaa aika.",
+     "f": false
+    },
+    {
+     "math": "E = Pt",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$E$",
+       "energia"
+      ],
+      [
+       "$P$",
+       "teho"
+      ],
+      [
+       "$t$",
+       "aika"
+      ]
+     ]
+    },
+    {
+     "p": "Kilowatit ja tunnit antavat kilowattitunnit."
+    }
+   ],
+   "right": [
+    {
+     "p": "Tavallisessa vuodessa $t = 8760\\,\\text{h}$."
+    },
+    {
+     "p": "$1\\,\\text{GWh} = 10^{6}\\,\\text{kWh}$"
+    },
+    {
+     "p": "$1\\,\\text{TWh} = 10^{9}\\,\\text{kWh}$"
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "keskiteho",
+   "title": "Nimellisteho ja keskiteho",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Nimellisteho** $P_\\text{nim}$ on suurin teho, jolla voimala voi toimia.",
+     "f": false
+    },
+    {
+     "p": "**Keskiteho** on vuoden energia jaettuna vuoden tunneilla."
+    },
+    {
+     "math": "P_\\text{ka} = \\frac{E}{t}",
+     "main": true
+    },
+    {
+     "p": "Osuus $P_\\text{ka} : P_\\text{nim}$ kertoo, kuinka suuri osa nimellistehosta on keskimäärin käytössä."
+    }
+   ],
+   "right": [
+    {
+     "p": "Tuulivoimalan teho vaihtelee tuulen mukaan."
+    },
+    {
+     "p": "Siksi nimellisteho ei kerro, kuinka paljon sähköä voimala tuottaa."
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "suuruus",
+   "title": "Yksittäisten voimaloiden tehot",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy2-6/unit-power",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Akselin jokainen väli on **kymmenkertainen**.",
+     "f": false
+    },
+    {
+     "p": "Olkiluoto 3 on noin $320$ kertaa $5\\,\\text{MW}$:n tuulivoimala."
+    },
+    {
+     "p": "Arvot ovat suuntaa antavia."
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "viikko",
+   "title": "Esimerkkiviikko tammikuussa",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/week",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Pylvään korkeus on kulutus.",
+     "f": false
+    },
+    {
+     "p": "Ydinvoima pysyy samana, tuulivoima vaihtelee."
+    },
+    {
+     "p": "Torstaina tuulee vähän: muista lähteistä tarvitaan $8{,}4\\,\\text{GW}$."
+    },
+    {
+     "p": "Arvot ovat keksittyjä ja pyöristettyjä."
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Tuulivoimalan keskiteho",
+   "box": "Esimerkki 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Esimerkkinä olevan tuulivoimalan nimellisteho on $5{,}0\\,\\text{MW}$, ja se tuottaa vuodessa $14\\,\\text{GWh}$.",
+     "f": false
+    },
+    {
+     "p": "Mikä on keskiteho, ja kuinka suuri osa nimellistehosta se on?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/turbine",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: tuulivoimalan keskiteho",
+   "box": "Ratkaisu 1",
+   "cols": "c64",
+   "notes": "Järkevyys: osuus on alle yksi, koska tuuli ei puhalla aina.",
+   "left": [
+    {
+     "p": "$E = 14\\,\\text{GWh} = 14 \\cdot 10^{6}\\,\\text{kWh}$, $\\ t = 8760\\,\\text{h}$",
+     "f": false
+    },
+    {
+     "p": "**Periaate:** energia on teho kertaa aika."
+    },
+    {
+     "math": "E = P_\\text{ka}t",
+     "main": true
+    },
+    {
+     "math": "P_\\text{ka} = \\frac{E}{t} = \\frac{14 \\cdot 10^{6}\\,\\text{kWh}}{8760\\,\\text{h}} = {n:pk:4}\\,\\text{kW}"
+    },
+    {
+     "math": "\\frac{P_\\text{ka}}{P_\\text{nim}} = \\frac{{n:pk:4}\\,\\text{kW}}{5000\\,\\text{kW}} = {n:os:2}"
+    },
+    {
+     "answer": "$P_\\text{ka} \\approx 1{,}6\\,\\text{MW}$, osuus $32\\,\\%$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/turbine-end",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Aurinkopuisto",
+   "box": "Esimerkki 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Esimerkkinä olevan aurinkopuiston nimellisteho on $2{,}0\\,\\text{MW}$, ja se tuottaa vuodessa $1{,}9\\,\\text{GWh}$.",
+     "f": false
+    },
+    {
+     "h": "a) Mikä on keskiteho, ja kuinka suuri osa nimellistehosta se on?"
+    },
+    {
+     "h": "b) Kuinka monen $18\\,\\text{MWh}$ vuodessa kuluttavan omakotitalon vuosikulutusta tuotanto vastaa?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/solar",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Ratkaisu: aurinkopuisto",
+   "box": "Ratkaisu 2",
+   "cols": "c64",
+   "notes": "Vastaavuus koskee vuosienergiaa: talvella aurinkosähköä saadaan juuri silloin vähän, kun sitä kuluu paljon.",
+   "left": [
+    {
+     "p": "$E = 1{,}9\\,\\text{GWh}$, $\\ P_\\text{nim} = 2{,}0\\,\\text{MW}$",
+     "f": false
+    },
+    {
+     "h": "a) Keskiteho"
+    },
+    {
+     "math": "P_\\text{ka} = \\frac{E}{t} = \\frac{1{,}9 \\cdot 10^{3}\\,\\text{MWh}}{8760\\,\\text{h}} = {n:sk:2}\\,\\text{MW}",
+     "main": true
+    },
+    {
+     "math": "\\frac{P_\\text{ka}}{P_\\text{nim}} = \\frac{{n:sk:3}\\,\\text{MW}}{2{,}0\\,\\text{MW}} = {n:so:2}"
+    },
+    {
+     "h": "b) Talojen määrä"
+    },
+    {
+     "math": "N = \\frac{1{,}9 \\cdot 10^{3}\\,\\text{MWh}}{18\\,\\text{MWh}} \\approx 110"
+    },
+    {
+     "answer": "a) $0{,}22\\,\\text{MW}$, $11\\,\\%$ b) noin $110$ talon kulutus"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/solar-end",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "lopuksi",
+   "title": "Miksi nimellistehoista ei voi päätellä tuotantoa?",
+   "left": [
+    {
+     "p": "Tuulivoimaa oli Suomessa vuoden 2024 lopussa noin $8\\,\\text{GW}$.",
+     "f": false
+    },
+    {
+     "p": "Keskiteho vuonna 2024 oli noin $2{,}30\\,\\text{GW}$."
+    },
+    {
+     "p": "Seuraavaksi: energiantuotanto, ympäristö ja ilmasto."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-6/hero",
+     "f": false
+    }
+   ]
+  }
+ ]
+}

@@ -1,21 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>")."""
 from figlib import Fig, INK, COPPER, HOT, HEAT_LIGHT
 
-def _split(fid, label, src, total, useful_name, useful, heat):
-    """One energy stream splitting into a useful part and losses; the widths are not to scale."""
-    f = Fig(fid, 420, label, size=34)
-    f.block_arrow(40, 210, 290, 210, COPPER, shaft=90, head=130, headlen=50)
-    f.tex(40, 118, rf"\text{{{src}}}", "start", INK, 34, 260)
-    f.tex(40, 310, total, "start", INK, 34, 260)
-    f.block_arrow(310, 185, 450, 80, HEAT_LIGHT, shaft=30, head=62, headlen=40)
-    f.block_arrow(310, 235, 450, 340, HOT, shaft=56, head=100, headlen=44)
-    f.tex(580, 40, rf"\text{{{useful_name}}}", "end", INK, 34, 320)
-    f.tex(580, 130, useful, "end", INK, 34, 220)
-    f.tex(580, 270, heat, "end", HOT, 34, 220)
-    f.tex(580, 398, r"\text{häviöt}", "end", HOT, 34, 320)
-    return f.svg()
-
-
 def mass():
     return _mass("kal25-m", r"E = ?")
 
@@ -41,7 +26,7 @@ def chocolate():
     f.rect(60, 120, 250, 150, COPPER, INK, 4, 10)
     for k in range(1, 4): f.line(60 + 62 * k, 120, 60 + 62 * k, 270, INK, 2)
     f.line(60, 195, 310, 195, INK, 2)
-    f.tex(400, 140, r"m = 150\,\text{g}", "start", INK, 34, 200)
+    f.tex(400, 140, r"m_1 = 150\,\text{g}", "start", INK, 34, 200)
     f.tex(400, 220, r"e = 22\,\tfrac{\text{MJ}}{\text{kg}}", "start", INK, 34, 200)
     return f.svg()
 

@@ -2,7 +2,7 @@
 from figlib import Fig, INK, COPPER, HOT, HEAT_LIGHT
 
 def _split(fid, label, src, total, useful_name, useful, heat, part):
-    """One energy stream splitting into a useful part and losses; the widths are not to scale."""
+    """One energy stream splitting into a useful part and losses; the widths are to scale."""
     f = Fig(fid, 420, label, size=34)
     f.block_arrow(40, 210, 290, 210, COPPER, shaft=90, head=130, headlen=50)
     f.tex(40, 118, rf"\text{{{src}}}", "start", INK, 34, 260)
@@ -43,9 +43,9 @@ def _flow(f, y, total_w, part, name, inp, out, loss):
     """A Sankey strip: widths to scale (input total_w, useful part, the rest)."""
     up = total_w * part
     f.rect(40, y, 190, total_w, "#d9d2c3", INK, 2)
-    f.rect(230, y, 250, max(up, 4), GREEN, INK, 1.5)
     f.block_arrow(230, y + up + (total_w - up) / 2, 500, y + up + (total_w - up) / 2, HOT,
                   shaft=total_w - up, head=(total_w - up) + 24, headlen=34)
+    f.rect(230, y, 250, max(up, 4), GREEN, INK, 1.5)
     f.tex(40, y - 66, rf"\text{{{name}}}", "start", INK, 34, 320)
     f.tex(40, y - 26, inp, "start", INK, 34, 220)
     f.tex(590, y - 26, out, "end", GREEN, 34, 300)

@@ -110,7 +110,7 @@
      "f": false
     },
     {
-     "p": "**Oikea on C:** noin $25\\,\\%$. Suurin osa polttoaineen energiasta muuttuu lämpöenergiaksi."
+     "p": "**Oikea on C:** noin $25\\,\\%$ tasaisessa maantieajossa."
     }
    ],
    "notes": "Arvo on tyypillinen tasaisessa maantieajossa; kaupunkiajossa hyötysuhde on pienempi."
@@ -221,27 +221,27 @@
    "title": "Tyypillisiä hyötysuhteita",
    "left": [
     {
-     "p": "Hehkulamppu $5\\,\\%$",
+     "p": "Hehkulamppu (valo) $5\\,\\%$",
      "f": false
     },
     {
-     "p": "Ledilamppu $30\\,\\%$",
+     "p": "Ledilamppu (valo) $30\\,\\%$",
      "f": false
     },
     {
-     "p": "Vedenkeitin $90\\,\\%$",
+     "p": "Vedenkeitin (veden lämpö) $90\\,\\%$",
      "f": false
     },
     {
-     "p": "Sähkömoottori $90\\,\\%$",
+     "p": "Sähkömoottori (liike) $90\\,\\%$",
      "f": false
     },
     {
-     "p": "Bensiinimoottori $25\\,\\%$",
+     "p": "Bensiinimoottori (liike) $25\\,\\%$",
      "f": false
     },
     {
-     "p": "Aurinkopaneeli $20\\,\\%$",
+     "p": "Aurinkopaneeli (sähkö) $20\\,\\%$",
      "f": false
     }
    ],
