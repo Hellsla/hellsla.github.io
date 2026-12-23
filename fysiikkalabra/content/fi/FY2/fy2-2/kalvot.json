@@ -33,11 +33,12 @@
    ],
    "right": [
     {
-     "fig": "fy2-2/hero",
+     "fig": "kalvo/breakfast",
      "f": false
     }
    ],
-   "notes": "Kerää ketjuja ennen seuraavaa kalvoa."
+   "notes": "Kerää ketjuja ennen seuraavaa kalvoa.",
+   "cols": "c46"
   },
   {
    "type": "muistiinpano",
@@ -61,7 +62,7 @@
    ],
    "right": [
     {
-     "fig": "fy2-2/ketju",
+     "fig": "kalvo/chain",
      "f": false
     }
    ]
@@ -88,7 +89,13 @@
      "p": "**Oikea on B:** litra bensiiniä on noin $32\\,\\text{MJ}$ ja päivän ruoka noin $10\\,\\text{MJ}$."
     }
    ],
-   "notes": "Jokainen valitsee ennen paljastusta."
+   "notes": "Jokainen valitsee ennen paljastusta.",
+   "cols": "c64",
+   "right": [
+    {
+     "fig": "kalvo/fuel"
+    }
+   ]
   },
   {
    "type": "muistiinpano",
@@ -121,31 +128,13 @@
    "title": "Kerrannaisyksiköt",
    "left": [
     {
-     "p": "Jokainen on tuhatkertainen edelliseen verrattuna:",
+     "p": "Jokainen porras on **tuhatkertainen** edelliseen verrattuna.",
      "f": false
     },
     {
      "math": "1\\,\\text{kJ} = 1000\\,\\text{J}",
-     "main": true,
-     "f": "a"
+     "main": true
     },
-    {
-     "math": "1\\,\\text{MJ} = 1000\\,\\text{kJ}",
-     "main": true,
-     "f": "a"
-    },
-    {
-     "math": "1\\,\\text{GJ} = 1000\\,\\text{MJ}",
-     "main": true,
-     "f": "b"
-    },
-    {
-     "math": "1\\,\\text{TJ} = 1000\\,\\text{GJ}",
-     "main": true,
-     "f": "b"
-    }
-   ],
-   "right": [
     {
      "p": "Etuliite **korvataan sen arvolla**:"
     },
@@ -159,7 +148,14 @@
      "p": "Laske yhteen vasta, kun energiat ovat **samassa yksikössä**."
     }
    ],
-   "notes": "Väärä lasku: $1{,}5\\,\\text{MJ} + 300\\,\\text{kJ} = 301{,}5$. Etuliite on kerroin."
+   "right": [
+    {
+     "fig": "kalvo/steps",
+     "f": false
+    }
+   ],
+   "notes": "Väärä lasku: $1{,}5\\,\\text{MJ} + 300\\,\\text{kJ} = 301{,}5$. Etuliite on kerroin.",
+   "cols": "c46"
   },
   {
    "type": "tilanne",
@@ -168,7 +164,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy2-2/tikapuut",
+     "fig": "kalvo/ladder",
      "f": false
     }
    ],
@@ -205,6 +201,13 @@
     },
     {
      "p": "**Oikea on B:** tunnin auringonsäteily on noin $6{,}2 \\cdot 10^{20}\\,\\text{J}$, suunnilleen ihmiskunnan yhden vuoden käyttö."
+    }
+   ],
+   "cols": "c64",
+   "right": [
+    {
+     "fig": "kalvo/sun",
+     "f": false
     }
    ]
   },
@@ -348,10 +351,11 @@
    ],
    "right": [
     {
-     "fig": "fy2-2/ketju",
+     "fig": "kalvo/battery",
      "f": false
     }
-   ]
+   ],
+   "cols": "c64"
   }
  ]
 }
