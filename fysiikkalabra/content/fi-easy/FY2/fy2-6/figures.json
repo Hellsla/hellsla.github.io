@@ -38,5 +38,21 @@
  "Vaihtoehto: polttovoimala. Voimalaitosrakennus ja kaksi korkeaa savupiippua, joista nousee tummaa savua; rakennuksen vieressä on polttoainekasa.": "Vaihtoehto: polttovoimala. Voimalaitosrakennus ja kaksi korkeaa savupiippua, joista nousee tummaa savua. Rakennuksen vieressä on polttoainekasa.",
  "polttovoimala": "polttovoimala",
  "Vaihtoehto: aurinkopaneelit. Kolme vinoa aurinkopaneelia maassa ja kirkas aurinko vasemmassa yläkulmassa.": "Vaihtoehto: aurinkopaneelit. Kolme vinoa aurinkopaneelia maassa ja kirkas aurinko vasemmassa yläkulmassa.",
- "aurinkopaneelit": "aurinkopaneelit"
+ "aurinkopaneelit": "aurinkopaneelit",
+ "Kaavakuva keksitystä tuulivoimalan vuodesta: teho ajan funktiona vaihtelee nollan ja nimellistehon 5 MW (katkoviiva) välillä. Vaakaviiva näyttää keskitehon 1,5 MW. Keskitehon yläpuolelle jäävät alueet (oranssi) ovat pinta-alaltaan yhtä suuret kuin alapuolelle jäävät aukot (sininen), joten käyrän alle ja keskitehon viivan alle jää yhtä suuri pinta-ala, sama energia.": "Kaavakuva keksitystä tuulivoimalan vuodesta. Teho vaihtelee ajan kuluessa nollan ja nimellistehon 5 MW (katkoviiva) välillä. Vaakaviiva näyttää keskitehon 1,5 MW. Keskitehon yläpuoliset alueet (oranssi) ovat yhtä suuria kuin alapuoliset aukot (sininen). Siksi käyrän alle ja keskitehon viivan alle jää yhtä suuri pinta-ala eli sama energia.",
+ "aika (yksi vuosi), keksitty esimerkki": "aika (yksi vuosi), keksitty esimerkki",
+ "nimellisteho ": "nimellisteho ",
+ "keskiteho ": "keskiteho ",
+ "ylitykset": "ylitykset",
+ "vajeet": "vajeet",
+ "ylitykset ja vajeet: yhtä suuri ala": "ylitykset ja vajeet: yhtä suuri ala",
+ "Pinottu pylväskuva mittakaavassa: keksitty tammikuinen esimerkkiviikko, vuorokauden keskitehot gigawatteina. Jokaisen päivän pylvään korkeus on kulutus, ja se jakautuu ydinvoimaan (4,3 GW joka päivä), tuulivoimaan ja muulla tuotannolla katettavaan osaan. Muu tuotanto: ma 0,6, ti 2,5, ke 6,1, to 8,4, pe 7,3, la 3,5 ja su 0,7 GW. Torstaina tuulta on vähän ja muun tuotannon osuus suurin.": "Pinottu pylväskuva mittakaavassa: keksitty esimerkkiviikko tammikuussa. Tehot ovat vuorokauden keskiarvoja gigawatteina. Jokaisen päivän pylvään korkeus on kulutus. Se jakautuu ydinvoimaan (4,3 GW joka päivä), tuulivoimaan ja muuhun tuotantoon. Muu tuotanto: ma 0,6, ti 2,5, ke 6,1, to 8,4, pe 7,3, la 3,5 ja su 0,7 GW. Torstaina tuulta on vähän, ja muun tuotannon osuus on suurin.",
+ "ma": "ma",
+ "ti": "ti",
+ "ke": "ke",
+ "to": "to",
+ "pe": "pe",
+ "la": "la",
+ "su": "su",
+ "muu tuotanto (luku pylvään päällä)": "muu tuotanto (luku pylvään päällä)"
 }

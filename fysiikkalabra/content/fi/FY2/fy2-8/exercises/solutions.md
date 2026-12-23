@@ -310,7 +310,7 @@ d) Päästökerroin kertoo vain kasvihuonekaasupäästön tuotettua sähköenerg
 ## fy2-8-L2-11
 **Annettu:** taulukosta tuulivoima $P_\text{t}$, tuotanto $P$ ja kulutetun sähkön päästöarvio $e$ kolmena hetkenä (Fingrid, Sähköjärjestelmän tila, näkymä Tänään, luettu 16. marraskuuta 2026), sekä energia $E = 10\,\text{kWh}$
 **Kysytty:** a) tuulivoiman osuus tuotannosta prosentteina; b) päästö $m$ yksikössä $\text{g}$ jokaisena hetkenä (vastauskenttään klo 10:00); c) miksi $e$ on pienin, kun tuulivoiman osuus on suurin
-**Periaate:** Osuus on tuulivoiman teho jaettuna tuotannon kokonaisteholla. Päästö on päästökerroin kertaa energia, $m = eE$, koska $e$ kertoo päästön kulutettua kilowattituntia kohti. Vertaamme kolmea hetkeä, jolloin sama energia $10\,\text{kWh}$ on aina sama, joten päästön ero tulee vain $e$:stä.
+**Periaate:** Osuus on tuulivoiman teho jaettuna tuotannon kokonaisteholla. Päästö on päästökerroin kertaa energia, $m = eE$, koska $e$ kertoo päästön kulutettua kilowattituntia kohti. Vertaamme kolmea hetkeä, joissa kulutettu energia $10\,\text{kWh}$ on sama, joten päästön ero tulee vain $e$:stä.
 **Kaava:** osuus $= \dfrac{P_\text{t}}{P} \cdot 100\,\%$ ja $m = eE$
 **Muunnokset:** Osuudessa yksikkö $\text{MW}$ supistuu pois. Päästö saadaan suoraan grammoina, koska $\text{g/kWh} \cdot \text{kWh} = \text{g}$.
 **Sijoitus:**
