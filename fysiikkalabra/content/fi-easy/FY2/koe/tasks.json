@@ -476,7 +476,7 @@
    "title": "Aurinkopaneelit katolla",
    "source": "example",
    "source_note": "Tuotantoluvut on laadittu esimerkiksi eteläsuomalaisen talon aurinkovoimalan mukaan.",
-   "text": "Omakotitalon katolla on aurinkopaneelijärjestelmä. Sen huipputeho on $6{,}0\\,\\text{kW}$. Huipputeho on suurin teho, jonka järjestelmä voi tuottaa. Taulukossa on järjestelmän tuottama sähköenergia jokaisena kuukautena. Jokaisen taulukon lukeman epävarmuus on $\\pm 20\\,\\text{kWh}$. Epävarmuus kertoo, kuinka paljon oikea arvo voi poiketa lukemasta. Talo käyttää sähköä noin $15\\,000\\,\\text{kWh}$ vuodessa.\n\n| kuukausi | $E\\ (\\text{kWh})$ |\n|---|---|\n| tammikuu | $40$ |\n| helmikuu | $150$ |\n| maaliskuu | $420$ |\n| huhtikuu | $680$ |\n| toukokuu | $870$ |\n| kesäkuu | $880$ |\n| heinäkuu | $860$ |\n| elokuu | $700$ |\n| syyskuu | $440$ |\n| lokakuu | $210$ |\n| marraskuu | $60$ |\n| joulukuu | $15$ |",
+   "text": "Omakotitalon katolla on aurinkopaneelijärjestelmä. Sen huipputeho on $6{,}0\\,\\text{kW}$. Huipputeho on suurin teho, jonka järjestelmä voi tuottaa. Taulukossa on järjestelmän tuottama sähköenergia jokaisena kuukautena. Kesäkuun, heinäkuun ja syyskuun lukemien epävarmuus on $\\pm 20\\,\\text{kWh}$. Epävarmuus kertoo, kuinka paljon oikea arvo voi poiketa lukemasta. Talo käyttää sähköä noin $15\\,000\\,\\text{kWh}$ vuodessa.\n\n| kuukausi | $E\\ (\\text{kWh})$ |\n|---|---|\n| tammikuu | $40$ |\n| helmikuu | $150$ |\n| maaliskuu | $420$ |\n| huhtikuu | $680$ |\n| toukokuu | $870$ |\n| kesäkuu | $880$ |\n| heinäkuu | $860$ |\n| elokuu | $700$ |\n| syyskuu | $440$ |\n| lokakuu | $210$ |\n| marraskuu | $60$ |\n| joulukuu | $15$ |",
    "parts": [
     {
      "id": "a",
@@ -620,14 +620,15 @@
     "fy2-3",
     "fy2-6",
     "fy2-8",
-    "fy1-4"
+    "fy1-4",
+    "fy1-3"
    ],
    "links": {
     "graph": "fy1-4",
     "communication": "fy2-8",
     "math": "fy2-3",
     "concept": "fy2-6",
-    "experiment": "fy2-3"
+    "experiment": "fy1-3"
    }
   },
   {

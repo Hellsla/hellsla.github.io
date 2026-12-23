@@ -155,7 +155,7 @@ Jyrkkyys ei ole kokonaisenergia, koska kokonaisenergia luetaan suoran korkeudest
 **Muunnokset:** $3{,}6\,\text{MJ} = 3{,}6 \cdot 10^{6}\,\text{J}$ ja $2{,}0\,\text{min} = 2{,}0 \cdot 60\,\text{s} = 120\,\text{s}$. Lopuksi $1\,\text{W} = 10^{-3}\,\text{kW}$.
 **Sijoitus:** $P = \dfrac{3{,}6 \cdot 10^{6}\,\text{J}}{120\,\text{s}} = 30\,000\,\text{J/s} = 30\,000\,\text{W} = 30\,000 \cdot 10^{-3}\,\text{kW} = 30\,\text{kW}$
 **Vastaus:** $30\,\text{kW}$, kaksi merkitsevää numeroa kuten lähtötiedoissa.
-**Järkevyys:** Pyöristetyillä luvuilla $4\,\text{MJ} : 100\,\text{s} = 40\,\text{kW}$, joten tulos on oikeaa suuruusluokkaa. Teho on kymmeniä kertoja vedenkeittimen teho, mikä sopii sähköauton tai pienen työkoneen moottorille.
+**Järkevyys:** Pyöristetyillä luvuilla $4\,\text{MJ} : 100\,\text{s} = 40\,\text{kW}$, joten tulos on oikeaa suuruusluokkaa. Teho on noin 15-kertainen vedenkeittimen tehoon ($2\,\text{kW}$) verrattuna, mikä sopii sähköauton tai pienen työkoneen moottorille.
 
 ## fy2-3-L2-05
 **Annettu:** taulukon laitteet: jääkaappi $100\,\text{W}$ ja $8{,}0\,\text{h}$, televisio $80\,\text{W}$ ja $3{,}5\,\text{h}$, kannettava tietokone $50\,\text{W}$ ja $6{,}0\,\text{h}$, vedenkeitin $2000\,\text{W}$ ja $0{,}20\,\text{h}$, hiustenkuivain $1800\,\text{W}$ ja $0{,}10\,\text{h}$

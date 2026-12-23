@@ -155,7 +155,7 @@ The slope is not the total energy, because the total energy is read from the hei
 **Conversions:** $3.6\,\text{MJ} = 3.6 \cdot 10^{6}\,\text{J}$ and $2.0\,\text{min} = 2.0 \cdot 60\,\text{s} = 120\,\text{s}$. Finally $1\,\text{W} = 10^{-3}\,\text{kW}$.
 **Substitution:** $P = \dfrac{3.6 \cdot 10^{6}\,\text{J}}{120\,\text{s}} = 30\,000\,\text{J/s} = 30\,000\,\text{W} = 30\,000 \cdot 10^{-3}\,\text{kW} = 30\,\text{kW}$
 **Answer:** $30\,\text{kW}$, two significant figures as in the given data.
-**Reasonableness:** With rounded numbers $4\,\text{MJ} : 100\,\text{s} = 40\,\text{kW}$, so the result is of the right order of magnitude. The power is tens of times the power of a kettle, which suits the motor of an electric car or a small machine.
+**Reasonableness:** With rounded numbers $4\,\text{MJ} : 100\,\text{s} = 40\,\text{kW}$, so the result is of the right order of magnitude. The power is about 15 times the power of a kettle ($2\,\text{kW}$), which suits the motor of an electric car or a small machine.
 
 ## fy2-3-L2-05
 **Given:** the appliances in the table: fridge $100\,\text{W}$ and $8.0\,\text{h}$, television $80\,\text{W}$ and $3.5\,\text{h}$, laptop $50\,\text{W}$ and $6.0\,\text{h}$, kettle $2000\,\text{W}$ and $0.20\,\text{h}$, hair dryer $1800\,\text{W}$ and $0.10\,\text{h}$

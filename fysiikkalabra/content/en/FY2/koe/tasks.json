@@ -476,7 +476,7 @@
    "title": "Solar panels on the roof",
    "source": "example",
    "source_note": "The production figures have been made up as an example of the solar power plant of a house in southern Finland.",
-   "text": "A detached house has a solar panel system on its roof with a peak power of $6.0\\,\\text{kW}$. The table shows the electrical energy produced by the system in each month. Every reading in the table has been measured with an uncertainty of $\\pm 20\\,\\text{kWh}$. The house uses about $15\\,000\\,\\text{kWh}$ of electricity per year.\n\n| month | $E\\ (\\text{kWh})$ |\n|---|---|\n| January | $40$ |\n| February | $150$ |\n| March | $420$ |\n| April | $680$ |\n| May | $870$ |\n| June | $880$ |\n| July | $860$ |\n| August | $700$ |\n| September | $440$ |\n| October | $210$ |\n| November | $60$ |\n| December | $15$ |",
+   "text": "A detached house has a solar panel system on its roof with a peak power of $6.0\\,\\text{kW}$. The table shows the electrical energy produced by the system in each month. The uncertainty of the June, July and September readings is $\\pm 20\\,\\text{kWh}$. The house uses about $15\\,000\\,\\text{kWh}$ of electricity per year.\n\n| month | $E\\ (\\text{kWh})$ |\n|---|---|\n| January | $40$ |\n| February | $150$ |\n| March | $420$ |\n| April | $680$ |\n| May | $870$ |\n| June | $880$ |\n| July | $860$ |\n| August | $700$ |\n| September | $440$ |\n| October | $210$ |\n| November | $60$ |\n| December | $15$ |",
    "parts": [
     {
      "id": "a",
@@ -620,14 +620,15 @@
     "fy2-3",
     "fy2-6",
     "fy2-8",
-    "fy1-4"
+    "fy1-4",
+    "fy1-3"
    ],
    "links": {
     "graph": "fy1-4",
     "communication": "fy2-8",
     "math": "fy2-3",
     "concept": "fy2-6",
-    "experiment": "fy2-3"
+    "experiment": "fy1-3"
    }
   },
   {
