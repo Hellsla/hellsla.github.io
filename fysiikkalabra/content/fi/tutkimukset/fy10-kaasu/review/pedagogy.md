@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 38c3c6b32491f083
+CONTENT-HASH: f1b4dd7f6f2f6e1e
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-- Setup figure shows no stand or clamp for the submerged flask although the text requires one (carried over from the previous report; figure unchanged, teacher decides).
+None.
 
 ## Checked (delta, 2026-12-23)
 
-Delta to origin/main and the newest help-link edit at the analysis text; stand, equipment and syringe-series wording agree.
+Diff, both picture assets and the before/after picture: `hero` shows the stand and clamp on the flask neck and all three sensor cables reaching the laptop; its aria-label agrees. In `setup` the `vesihaude` label is clear of the flask (earlier polish item resolved). Drafts await the teacher.

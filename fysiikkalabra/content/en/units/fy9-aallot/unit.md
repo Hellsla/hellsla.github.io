@@ -468,7 +468,7 @@ wave equation :: v = f\lambda
 where $v$ is the speed of the wave ($\text{m/s}$), $\lambda$ the wavelength ($\text{m}$) and $\Delta s$ the path difference from two sources oscillating in phase ($\text{m}$), $n = 0, 1, 2, \ldots$ The first condition gives constructive and the second destructive interference. Diffraction is strong when the width of the gap or obstacle is about the wavelength or smaller. In reflection the angle of incidence equals the angle of reflection, when the angles are measured from the normal to the surface.
 
 ```pysahdy
-Two sources oscillating in phase are at a path difference of $\Delta s = \tfrac12\lambda$ from the observation point. Does the wave get stronger or weaker?
+The paths from two sources oscillating in phase to the observation point differ by $\Delta s = \tfrac12\lambda$. Does the wave get stronger or weaker?
 ---
 It gets weaker. A path difference $\left(n + \tfrac12\right)\lambda$ ($n = 0$) is the condition for destructive interference.
 ```

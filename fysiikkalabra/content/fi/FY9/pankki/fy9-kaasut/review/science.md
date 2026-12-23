@@ -1,18 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2a7adfca3e786685
+CONTENT-HASH: 8dbdb63d954c22f5
 
-Delta review: 5 new mistake entries. Scope: only the new `mistakes` entries (B 593) in fi, en and fi-easy. The rest of the bank, and the Polish items of earlier rounds, were not judged again.
-
+Delta review of the question of p-19 in fi, en and fi-easy; round 2: the term "gauge pressure" in the English tyre gauge task; the rest not re-judged.
 ## Blocking
 None.
-
 ## Polish
 None.
-
 ## Checked
-I recomputed every wrong value from the task text in Python:
-- p-4, 346 250: 101 000 + 1000 · 9,81 · 25 Pa, the right pressure in pascals. p-4, 126: 101 + 1000 · 25 / 1000 kPa, so g is missing. "One factor is missing" is true and does not name it.
-- p-8, 250: 100 kPa · 50/20, pressure taken as proportional to volume. The figure's points fall, so the hint to look at the figure works.
-- p-9, 90: 120 kPa · 300/400. p-9, 122,5: 140 kPa · 350/400. Both are inverted ratios from points in the figure and give a pressure that falls on heating. The task states a closed, rigid vessel, so direct proportionality to the kelvin temperature holds.
-
-The values are the same in all three languages, and the feedback says the same thing in each. No feedback states the answer. An entry applies within the task's own tolerance (templates/inquiry.js part 4), so normally rounded forms of these values match too. The content hash was the same at the start and at the end.
+p-19: A = π · (0.0090 m)² = 2.545·10⁻⁴ m², p = 40 N / A = 157.2 kPa. This is the pressure the plunger adds, that is, the gauge pressure (the total would be 258 kPa), so the question now has one meaning and the key 157 fits. Mistake values: 40/0.018² = 123.5 kPa and 40/(π · 0.018²) = 39.3 kPa. The three languages say the same.
+Round 2: the English tyre gauge task now says "gauge pressure" in all three places, the same term as p-19 and the unit. 180 + 101 = 281 kPa; the definition (difference from atmospheric pressure) is right, and fi and fi-easy are unchanged.

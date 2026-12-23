@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 2405a2d928fa181e
+CONTENT-HASH: 5a71d0bb1362982b
 
 ## Blocking
 
@@ -11,4 +11,4 @@ None.
 
 ## Checked (delta, 2026-12-23)
 
-Newest edit: guided-mode uncertainty sentence.
+New metal-wire reflection warning is clear and fits the wire test and the page's laser safety.

@@ -278,7 +278,7 @@
     "**Given and asked:** $v = 12\\,\\text{m/s}$ and $r = 36\\,\\text{m}$; $a_\\text{n}$ is asked.",
     "**Principle:** In uniform circular motion the normal acceleration is $a_\\text{n} = \\dfrac{v^2}{r}$ and it points towards the centre of the path.",
     "**Substitution:** $a_\\text{n} = \\dfrac{(12\\,\\text{m/s})^2}{36\\,\\text{m}} = 4.0\\,\\text{m/s}^2$.",
-    "**Reasonableness:** The acceleration is about a third of the acceleration of free fall, which is typical for a fairly sharp curve."
+    "**Reasonableness:** The acceleration is about $40\\,\\%$ of the acceleration of free fall, which is typical for a fairly sharp curve."
    ]
   },
   {

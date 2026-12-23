@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 86954175885e3144
+CONTENT-HASH: be9d57cd573aa1bd
 
 ## Blocking
 None.
 
 ## Polish
-- investigation.md line 106: the whole curve crosses the weight line again after landing, so "viimeksi" is exact only before take-off. NOW "älä vain siihen, missä kuvaaja viimeksi leikkaa painon viivan" NEW "älä vain siihen, missä kuvaaja leikkaa painon viivan viimeisen kerran ennen irtoamista". Not blocking: the same sentence sets the limit at take-off.
+None.
 
 ## Checked (delta, 2026-12-23)
-- Figure `model`: both negative areas before take-off are shaded and signed; the smaller first minus sign sits inside its area. Picture looked at; the SVG on the page equals the figure code's output.
-- Areas from the curve (round 2, curve unchanged): -0.075 + 0.420 - 0.061 = 0.2835 = half the flight time, in units of G s.
+- Both tables now have five rows, as the guided mode asks for at least five jumps. Columns are unchanged.
+- teacher.md: the mass need not be told to others or written in the report. This now agrees with the safety text, the report section and v0 = g I/G, which needs only the impulse as a multiple of the weight.
+- Figure and formulas unchanged since round 4.
