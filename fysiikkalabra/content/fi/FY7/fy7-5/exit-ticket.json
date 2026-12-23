@@ -5,6 +5,6 @@
   },
   {
     "q": "Käämin läpi kulkeva magneettivuo kasvaa, kääntyy tasaisesti kaartuen huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä. Kuinka suuri induktiojännite käämissä on hetkellä $t_1$?",
-    "a": "Nolla. Huipun kohdalla vuon kuvaajan $(t, \\Phi)$ tangentin kulmakerroin on nolla, joten vuon muutosnopeus $\\Delta\\Phi : \\Delta t$ ja jännite $e = -N \\cdot \\Delta\\Phi : \\Delta t$ ovat nolla. Suuri vuo ei tarkoita suurta jännitettä."
+    "a": "Nolla. Huipun kohdalla vuon kuvaajan $(t, \\Phi)$ tangentin kulmakerroin on nolla, joten vuon muutosnopeus sillä hetkellä ja siksi myös jännite ovat nolla. Suuri vuo ei tarkoita suurta jännitettä."
   }
 ]

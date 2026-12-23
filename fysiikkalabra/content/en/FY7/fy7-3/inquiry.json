@@ -76,6 +76,7 @@
       "id": "ennuste-2",
       "stage": "ennusta",
       "type": "choice",
+      "layout": "figures",
       "title": "Prediction 2: the end of the coil",
       "justify": true,
       "reveal": {
@@ -86,19 +87,23 @@
       "choices": [
         {
           "text": "Equal, because inside the coil the field is uniform right up to the ends.",
+          "figure": "fy7-3/opt-axis-flat",
           "feedback": "The values of the model contradict this: at the centre $B = 2.46\\,\\text{mT}$, at the end only $1.25\\,\\text{mT}$. The field is almost uniform in the middle part, but at the end there are no turns on the other side any more, and the field lines spread out."
         },
         {
           "text": "About half of the value at the centre, because there are turns on one side only.",
+          "figure": "fy7-3/opt-axis-half",
           "correct": true,
           "feedback": "The values of the model support this: at the centre $B = 2.46\\,\\text{mT}$ and at the end $1.25\\,\\text{mT}$, about half. At the centre there are turns on both sides, at the end on one side only."
         },
         {
           "text": "Almost zero, because the end of the coil is already outside the coil.",
+          "figure": "fy7-3/opt-axis-zero",
           "feedback": "The values of the model contradict this: at the end $B = 1.25\\,\\text{mT}$, about half of the value $2.46\\,\\text{mT}$ at the centre. The field weakens quickly only outside the coil: at $2\\,\\text{cm}$ beyond the end it is only about $0.36\\,\\text{mT}$."
         },
         {
           "text": "Greater than at the centre, because the field lines are densest at the poles.",
+          "figure": "fy7-3/opt-axis-up",
           "feedback": "The values of the model contradict this: at the end $B = 1.25\\,\\text{mT}$ is smaller than at the centre, $2.46\\,\\text{mT}$. At the end of the coil the field lines do not get denser but spread out as they turn to the outside."
         }
       ]
@@ -243,7 +248,7 @@
       "title": "Measurement: the permeability of free space from a coil",
       "source": "example",
       "figure": "fy7-3/coil-fit",
-      "text": "A group measured the magnetic flux density at the centre of a coil with a magnetic field sensor. The coil has $N = 320$ turns, and its length was measured with a ruler: $l = 16.0\\,\\text{cm}$, uncertainty $\\Delta l = 0.2\\,\\text{cm}$. The diameter of the coil is $3.0\\,\\text{cm}$. The current was varied with a power supply, and the readings were recorded at each current.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0.00$ | $0.04$ |\n| $0.50$ | $1.27$ |\n| $1.00$ | $2.51$ |\n| $1.50$ | $3.69$ |\n| $2.00$ | $4.99$ |\n| $2.50$ | $6.20$ |\n\nVernier Graphical Analysis fitted a straight line $B = A I + B_0$ to the points and gave the slope $A = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$, its uncertainty $\\Delta A = 0.012\\,\\tfrac{\\text{mT}}{\\text{A}}$ and the constant term $B_0 = 0.035\\,\\text{mT}$. In real series of measurements the points are not usually exactly on one straight line because of measurement uncertainty.",
+      "text": "A group measured the magnetic flux density at the centre of a coil with a magnetic field sensor. The coil has $N = 320$ turns, and its length was measured with a ruler: $l = 16.0\\,\\text{cm}$, uncertainty $\\Delta l = 0.2\\,\\text{cm}$. The diameter of the coil is $3.0\\,\\text{cm}$. The current was varied with a power supply, and the readings were recorded at each current.\n\n| $I$ (A) | $B$ (mT) |\n| --- | --- |\n| $0.00$ | $0.04$ |\n| $0.50$ | $1.27$ |\n| $1.00$ | $2.51$ |\n| $1.50$ | $3.69$ |\n| $2.00$ | $4.99$ |\n| $2.50$ | $6.20$ |\n\nVernier Graphical Analysis fitted a straight line $B = k I + B_0$ to the points and gave the slope $k = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$, its uncertainty $\\Delta k = 0.012\\,\\tfrac{\\text{mT}}{\\text{A}}$ and the constant term $B_0 = 0.035\\,\\text{mT}$. In real series of measurements the points are not usually exactly on one straight line because of measurement uncertainty.",
       "question": {
         "type": "numeric",
         "prompt": "Determine the permeability of free space $\\mu_0$ from the measurement. Give the answer in the form $\\ldots \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$, that is, write the coefficient as your answer.",
@@ -251,8 +256,8 @@
         "unit": "· 10⁻⁶ Vs/(Am)",
         "tolerance": 0.02,
         "hints": [
-          "In the middle of a long coil $B = \\mu_0 \\tfrac{N}{l} I$. When $B$ is plotted against the current $I$, which factor is the slope $A$ of the line?",
-          "The slope is $A = \\mu_0 \\tfrac{N}{l}$, so $\\mu_0 = A l : N$. First convert $A$ to the unit $\\tfrac{\\text{T}}{\\text{A}}$ and $l$ to metres.",
+          "In the middle of a long coil $B = \\mu_0 \\tfrac{N}{l} I$. When $B$ is plotted against the current $I$, which factor is the slope $k$ of the line?",
+          "The slope is $k = \\mu_0 \\tfrac{N}{l}$, so $\\mu_0 = k l : N$. First convert $k$ to the unit $\\tfrac{\\text{T}}{\\text{A}}$ and $l$ to metres.",
           "$$\\begin{aligned} \\mu_0 &= 2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}} \\cdot 0.160\\,\\text{m} \\\\ &: 320 \\end{aligned}$$."
         ],
         "mistakes": [
@@ -262,10 +267,10 @@
           },
           {
             "value": 1233,
-            "feedback": "Check the millitesla: $A = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}} = 2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}}$, and the answer to write is the coefficient, which is multiplied by $10^{-6}$."
+            "feedback": "Check the millitesla: $k = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}} = 2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}}$, and the answer to write is the coefficient, which is multiplied by $10^{-6}$."
           }
         ],
-        "solution": "**Given:** turns $N = 320$, length of the coil $l = 16.0\\,\\text{cm}$, slope of the fitted line $A = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$\n\n**Find:** permeability of free space $\\mu_0$ in the unit $\\tfrac{\\text{Vs}}{\\text{Am}}$\n\n**Principle:** At the centre of a long coil $B = \\mu_0 \\tfrac{N}{l} I$, so $B$ is directly proportional to the current and the slope of the line is $\\mu_0 \\tfrac{N}{l}$. The slope is read from the fitted line and not from two measured points, because the line takes all the points into account. The constant term $B_0$ does not affect the slope.\n\n**Reading the graph:** The fitted line passes approximately through the points $(0;\\ 0.04\\,\\text{mT})$ and $(2.5\\,\\text{A};\\ 6.2\\,\\text{mT})$, so the slope is about $(6.2 - 0.04)\\,\\text{mT} : 2.5\\,\\text{A} \\approx 2.46\\,\\tfrac{\\text{mT}}{\\text{A}}$; the exact value from the program is $2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$.\n\n**Formula:** $A = \\mu_0 \\dfrac{N}{l}$, from which $\\mu_0 = \\dfrac{A l}{N}$\n\n**Conversions:** $A = 2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}}$ and $l = 16.0 \\cdot 0.01\\,\\text{m} = 0.160\\,\\text{m}$. Unit: $\\tfrac{\\text{T}\\cdot\\text{m}}{\\text{A}} = \\tfrac{\\text{Vs}}{\\text{m}^2} \\cdot \\tfrac{\\text{m}}{\\text{A}} = \\tfrac{\\text{Vs}}{\\text{Am}}$.\n\n**Substitution:** $\\mu_0 = \\dfrac{2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}} \\cdot 0.160\\,\\text{m}}{320} = 1.2326 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$\n\n**Answer:** $\\mu_0 \\approx 1.23 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$, three significant figures like the length $16.0\\,\\text{cm}$.\n\n**Reasonableness:** The table value is $4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} = 1.257 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. The measurement gives a value about $2\\,\\%$ smaller. The difference is slightly greater than the measurement uncertainty, and its cause is found in the next task. A small difference is to be expected, because at the centre of a short coil the field is slightly smaller than the formula for a long coil gives."
+        "solution": "**Given:** turns $N = 320$, length of the coil $l = 16.0\\,\\text{cm}$, slope of the fitted line $k = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$\n\n**Find:** permeability of free space $\\mu_0$ in the unit $\\tfrac{\\text{Vs}}{\\text{Am}}$\n\n**Principle:** At the centre of a long coil $B = \\mu_0 \\tfrac{N}{l} I$, so $B$ is directly proportional to the current and the slope of the line is $\\mu_0 \\tfrac{N}{l}$. The slope is read from the fitted line and not from two measured points, because the line takes all the points into account. The constant term $B_0$ does not affect the slope.\n\n**Reading the graph:** The fitted line passes approximately through the points $(0;\\ 0.04\\,\\text{mT})$ and $(2.5\\,\\text{A};\\ 6.2\\,\\text{mT})$, so the slope is about $(6.2 - 0.04)\\,\\text{mT} : 2.5\\,\\text{A} \\approx 2.46\\,\\tfrac{\\text{mT}}{\\text{A}}$; the exact value from the program is $2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$.\n\n**Formula:** $k = \\mu_0 \\dfrac{N}{l}$, from which $\\mu_0 = \\dfrac{k l}{N}$\n\n**Conversions:** $k = 2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}}$ and $l = 16.0 \\cdot 0.01\\,\\text{m} = 0.160\\,\\text{m}$. Unit: $\\tfrac{\\text{T}\\cdot\\text{m}}{\\text{A}} = \\tfrac{\\text{Vs}}{\\text{m}^2} \\cdot \\tfrac{\\text{m}}{\\text{A}} = \\tfrac{\\text{Vs}}{\\text{Am}}$.\n\n**Substitution:** $\\mu_0 = \\dfrac{2.465 \\cdot 10^{-3}\\,\\tfrac{\\text{T}}{\\text{A}} \\cdot 0.160\\,\\text{m}}{320} = 1.2326 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$\n\n**Answer:** $\\mu_0 \\approx 1.23 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$, three significant figures like the length $16.0\\,\\text{cm}$.\n\n**Reasonableness:** The table value is $4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}} = 1.257 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$. The measurement gives a value about $2\\,\\%$ smaller. The difference is slightly greater than the measurement uncertainty, and its cause is found in the next task. A small difference is to be expected, because at the centre of a short coil the field is slightly smaller than the formula for a long coil gives."
       }
     },
     {
@@ -273,14 +278,14 @@
       "stage": "tutki",
       "type": "numeric",
       "title": "Uncertainty of the result",
-      "prompt": "Estimate the relative uncertainty of the result $\\mu_0$ of the previous measurement. Take into account the uncertainty of the slope $\\Delta A = 0.012\\,\\tfrac{\\text{mT}}{\\text{A}}$ and the uncertainty of the length $\\Delta l = 0.2\\,\\text{cm}$; the number of turns is known exactly. Add together the relative uncertainties of the factors. Give the answer as a percentage.",
+      "prompt": "Estimate the relative uncertainty of the result $\\mu_0$ of the previous measurement. Take into account the uncertainty of the slope $\\Delta k = 0.012\\,\\tfrac{\\text{mT}}{\\text{A}}$ and the uncertainty of the length $\\Delta l = 0.2\\,\\text{cm}$; the number of turns is known exactly. Add together the relative uncertainties of the factors. Give the answer as a percentage.",
       "answer": 1.7,
       "unit": "%",
       "tolerance": 0.05,
       "hints": [
-        "The result is $\\mu_0 = A l : N$. When quantities are multiplied or divided, which uncertainties are added together?",
-        "A simple estimate: the relative uncertainty of a product and a quotient is the sum of the relative uncertainties of the factors, $\\tfrac{\\Delta \\mu_0}{\\mu_0} = \\tfrac{\\Delta A}{A} + \\tfrac{\\Delta l}{l}$.",
-        "$\\tfrac{\\Delta A}{A} = 0.012 : 2.465$ and $\\tfrac{\\Delta l}{l} = 0.2 : 16.0$."
+        "The result is $\\mu_0 = k l : N$. When quantities are multiplied or divided, which uncertainties are added together?",
+        "A simple estimate: the relative uncertainty of a product and a quotient is the sum of the relative uncertainties of the factors, $\\tfrac{\\Delta \\mu_0}{\\mu_0} = \\tfrac{\\Delta k}{k} + \\tfrac{\\Delta l}{l}$.",
+        "$\\tfrac{\\Delta k}{k} = 0.012 : 2.465$ and $\\tfrac{\\Delta l}{l} = 0.2 : 16.0$."
       ],
       "mistakes": [
         {
@@ -292,7 +297,7 @@
           "feedback": "You took into account only the uncertainty of the length. Add the relative uncertainty of the slope $0.012 : 2.465 \\approx 0.49\\,\\%$."
         }
       ],
-      "solution": "**Given:** $A = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$, $\\Delta A = 0.012\\,\\tfrac{\\text{mT}}{\\text{A}}$, $l = 16.0\\,\\text{cm}$, $\\Delta l = 0.2\\,\\text{cm}$, $N = 320$ exactly; from the previous task $\\mu_0 = 1.23 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$\n\n**Find:** relative uncertainty $\\Delta \\mu_0 : \\mu_0$ as a percentage\n\n**Principle:** The result is calculated as a product and a quotient, $\\mu_0 = A l : N$. A simple estimate of the uncertainty is found by adding the relative uncertainties of the factors. The number of turns is counted, so it adds no uncertainty.\n\n**Formula:** $\\dfrac{\\Delta \\mu_0}{\\mu_0} = \\dfrac{\\Delta A}{A} + \\dfrac{\\Delta l}{l}$\n\n**Conversions:** None needed: in each quotient the units cancel, because the numerator and the denominator are in the same unit.\n\n**Substitution:** $\\dfrac{\\Delta \\mu_0}{\\mu_0} = \\dfrac{0.012\\,\\tfrac{\\text{mT}}{\\text{A}}}{2.465\\,\\tfrac{\\text{mT}}{\\text{A}}} + \\dfrac{0.2\\,\\text{cm}}{16.0\\,\\text{cm}} = 0.00487 + 0.0125 = 0.0174$\n\n**Answer:** about $1.7\\,\\%$, two significant figures, because the uncertainty is itself an estimate. So $$\\begin{aligned} \\Delta \\mu_0 &\\approx 0.017 \\cdot 1.23 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\\\ &\\approx 0.02 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\end{aligned}$$ and the result is $\\mu_0 = (1.23 \\pm 0.02) \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$.\n\n**Reasonableness:** The measurement of the length is the greatest source of uncertainty, which is plausible: $2\\,\\text{mm}$ is more than one per cent of $16\\,\\text{cm}$. The table value $1.257 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ lies slightly outside the interval $1.21$–$1.25$. The difference points to a systematic error: the diameter of the coil is $3.0\\,\\text{cm}$, so it is not very long compared with its width, and at its centre the field is about $98\\,\\%$ of the value given by the formula for a long coil. When this is taken into account, the result is about $1.25 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$."
+      "solution": "**Given:** $k = 2.465\\,\\tfrac{\\text{mT}}{\\text{A}}$, $\\Delta k = 0.012\\,\\tfrac{\\text{mT}}{\\text{A}}$, $l = 16.0\\,\\text{cm}$, $\\Delta l = 0.2\\,\\text{cm}$, $N = 320$ exactly; from the previous task $\\mu_0 = 1.23 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$\n\n**Find:** relative uncertainty $\\Delta \\mu_0 : \\mu_0$ as a percentage\n\n**Principle:** The result is calculated as a product and a quotient, $\\mu_0 = k l : N$. A simple estimate of the uncertainty is found by adding the relative uncertainties of the factors. The number of turns is counted, so it adds no uncertainty.\n\n**Formula:** $\\dfrac{\\Delta \\mu_0}{\\mu_0} = \\dfrac{\\Delta k}{k} + \\dfrac{\\Delta l}{l}$\n\n**Conversions:** None needed: in each quotient the units cancel, because the numerator and the denominator are in the same unit.\n\n**Substitution:** $\\dfrac{\\Delta \\mu_0}{\\mu_0} = \\dfrac{0.012\\,\\tfrac{\\text{mT}}{\\text{A}}}{2.465\\,\\tfrac{\\text{mT}}{\\text{A}}} + \\dfrac{0.2\\,\\text{cm}}{16.0\\,\\text{cm}} = 0.00487 + 0.0125 = 0.0174$\n\n**Answer:** about $1.7\\,\\%$, two significant figures, because the uncertainty is itself an estimate. So $$\\begin{aligned} \\Delta \\mu_0 &\\approx 0.017 \\cdot 1.23 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\\\ &\\approx 0.02 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}} \\end{aligned}$$ and the result is $\\mu_0 = (1.23 \\pm 0.02) \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$.\n\n**Reasonableness:** The measurement of the length is the greatest source of uncertainty, which is plausible: $2\\,\\text{mm}$ is more than one per cent of $16\\,\\text{cm}$. The table value $1.257 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ lies slightly outside the interval $1.21$–$1.25$. The difference points to a systematic error: the diameter of the coil is $3.0\\,\\text{cm}$, so it is not very long compared with its width, and at its centre the field is about $98\\,\\%$ of the value given by the formula for a long coil. When this is taken into account, the result is about $1.25 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$."
     },
     {
       "id": "teoria-osa",
@@ -387,24 +392,29 @@
       "id": "tarkistus-1",
       "stage": "tarkista",
       "type": "choice",
+      "layout": "figures",
       "title": "1. Direction of the field",
       "prompt": "A vertical wire passes through a table top, and a strong current flows up in it. Four compasses are placed on the table around the wire, one in each compass direction. The field of the wire is much stronger than the Earth's field. How do the compass needles settle, seen from above?",
       "choices": [
         {
           "text": "They settle along the tangent of the circle round the wire, and the north ends go round anticlockwise.",
+          "figure": "fy7-3/opt-wire-ccw",
           "correct": true,
           "feedback": "Correct. The field lines are circles round the wire. Put the thumb of the right hand up, in the direction of the current, and the fingers curl anticlockwise seen from above."
         },
         {
           "text": "They settle along the tangent of the circle round the wire, and the north ends go round clockwise.",
+          "figure": "fy7-3/opt-wire-cw",
           "feedback": "The field goes round the wire, but the direction is wrong. Put the thumb of the right hand up, in the direction of the current: seen from above the fingers curl anticlockwise. The field would go round clockwise if the current flowed down."
         },
         {
           "text": "They point straight away from the wire, like the electric field lines from a charged wire.",
+          "figure": "fy7-3/opt-wire-out",
           "feedback": "The magnetic field lines of a current-carrying wire do not start from the wire; they are closed circles round the wire. That is why the needles settle across the radius."
         },
         {
           "text": "They all point in the same direction, because the field of the wire is uniform, like inside a coil.",
+          "figure": "fy7-3/opt-wire-same",
           "feedback": "The field of a straight wire is not uniform: its direction goes round the wire and its magnitude decreases as the distance grows. A uniform field is found inside a long coil."
         }
       ]

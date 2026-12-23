@@ -47,7 +47,7 @@ def bracket(f, x0, x1, y, up=True, color=INK, w=2.5):
 def quantity():
     f = Fig("fy12-q", 322, "Kaavakuva: suureen arvo on lukuarvo kertaa yksikkö. Kynän pituutta mitataan viivaimella: kynän kärki on nollakohdassa "
             "ja päätyreuna 12,0 cm:n kohdalla, joten pituuden arvo on $l = 12{,}0\\,\\text{cm}$. Alla arvo on jaettu osiin: $l$ on suure, "
-            "$12{,}0$ lukuarvo ja $\\text{cm}$ yksikkö. Viivain ja kynä on piirretty mittakaavassa, vaakasuunnassa 1 cm on 40 yksikköä.")
+            "$12{,}0$ lukuarvo ja $\\text{cm}$ yksikkö. Viivain ja kynä on piirretty mittakaavassa, vaakasuunnassa 1 cm on noin 39 yksikköä.")
     f.defs_add(f'<linearGradient id="fy12-wood" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="{SAND_LIGHT}"/><stop offset="1" stop-color="{SAND}"/></linearGradient>')
     f.defs_add(f'<linearGradient id="fy12-pencil" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{HEAT_LIGHT}"/><stop offset="1" stop-color="{HEAT}"/></linearGradient>')
     # pencil, 12,0 cm long: tip at the 0 mark, eraser end at 12 cm (40 units per cm)
