@@ -1,0 +1,480 @@
+{
+ "id": "fy3-6",
+ "title": "Aineen lämpeneminen ja jäähtyminen",
+ "calc": {
+  "prop_a": "4190*1.0*10/1000",
+  "prop_b": "4190*2.0*10/1000",
+  "C_pot": "450*10",
+  "C_glass": "4190*0.20",
+  "Tmix": "(1.0*80+3.0*20)/(1.0+3.0)",
+  "Qv": "4190*0.300*(24.5-20.0)",
+  "dTm": "100.0-24.5",
+  "dTv": "24.5-20.0",
+  "cm": "4190*0.300*(24.5-20.0)/(0.200*(100.0-24.5))"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY3 · luku 6",
+   "fig": "kalvo/title",
+   "keys": [
+    "Ominaislämpökapasiteetti $c$",
+    "Lämpömäärä $Q = cm\\Delta T$",
+    "Miksi hiekka polttaa, kun vesi on viileää?"
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Minkä lämpötila nousee eniten?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Jokaisessa on $1\\,\\text{kg}$ ainetta, ja jokaiseen siirtyy **yhtä suuri lämpömäärä** $Q$. Olomuoto ei muutu.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/b-water"
+      },
+      {
+       "fig": "kalvo/b-alu"
+      },
+      {
+       "fig": "kalvo/b-sand"
+      },
+      {
+       "fig": "kalvo/b-copper",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**D: kupari.** Se tarvitsee vähiten energiaa yhtä kelviniä kohti."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee. Kysy perustelu ennen paljastusta; taulukko on seuraavalla kalvolla."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ominais",
+   "title": "Ominaislämpökapasiteetti c",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Ominaislämpökapasiteetti** $c$ kertoo, kuinka paljon energiaa tarvitaan, kun $1\\,\\text{kg}$ ainetta lämpenee $1\\,\\text{K}$.",
+     "f": false
+    },
+    {
+     "p": "Sama energia vapautuu, kun aine jäähtyy $1\\,\\text{K}$."
+    },
+    {
+     "math": "[c] = \\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}"
+    },
+    {
+     "p": "Esim. vesi $4190\\,\\text{J/(kg}\\cdot\\text{K)}$ ja kupari $385\\,\\text{J/(kg}\\cdot\\text{K)}$. $c$ riippuu **aineesta**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-6/c-bars",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "ranta",
+   "title": "Miksi hiekka polttaa jalkapohjia, mutta vesi on viileää?",
+   "left": [
+    {
+     "fig": "kalvo/beach",
+     "f": false
+    },
+    {
+     "p": "Aurinko on paistanut molempiin yhtä kauan.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/water-sand"
+    },
+    {
+     "p": "Hiekan $c$ on noin viidesosa veden arvosta."
+    },
+    {
+     "p": "Lisäksi aurinko lämmittää hiekasta vain ohutta **pintakerrosta**, vedessä lämpeneminen ulottuu syvemmälle."
+    }
+   ],
+   "notes": "Parikeskustelu ensin. Kuvassa on sama lämpömäärä ja sama massa; rannalla massat eivät ole samat, siksi myös pintakerros."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Lämpömäärä",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kun aineen **olomuoto ei muutu**:",
+     "f": false
+    },
+    {
+     "math": "Q = c m \\Delta T",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$Q$",
+       "lämpömäärä ($\\text{J}$)"
+      ],
+      [
+       "$c$",
+       "ominaislämpökapasiteetti ($\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$)"
+      ],
+      [
+       "$m$",
+       "massa ($\\text{kg}$)"
+      ],
+      [
+       "$\\Delta T$",
+       "lämpötilan muutos ($\\text{K}$)"
+      ]
+     ]
+    },
+    {
+     "math": "\\Delta T = T_\\text{loppu} - T_\\text{alku}"
+    },
+    {
+     "p": "Lämpenee: $Q > 0$. Jäähtyy: $Q < 0$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heating",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "verrannollisuus",
+   "title": "Kuinka paljon energiaa vesi tarvitsee?",
+   "box": "Ajattele",
+   "left": [
+    {
+     "p": "Vertaa kattiloita B ja C kattilaan A. Montako kertaa enemmän energiaa veteen pitää siirtää?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/three-pots",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "math": "Q_\\text{A} = c m \\Delta T = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 1{,}0\\,\\text{kg} \\cdot 10\\,\\text{K} \\approx {n:prop_a:2}\\,\\text{kJ}"
+    },
+    {
+     "math": "Q_\\text{B} = Q_\\text{C} \\approx {n:prop_b:2}\\,\\text{kJ}"
+    },
+    {
+     "p": "Kaksinkertainen massa **tai** kaksinkertainen $\\Delta T$: kaksinkertainen lämpömäärä."
+    }
+   ],
+   "notes": "Ensin suhteet ilman laskinta, sitten paljastus."
+  },
+  {
+   "type": "pohdi",
+   "id": "lampokapasiteetti",
+   "title": "Rautapata vai vesilasi?",
+   "left": [
+    {
+     "p": "Kumman lämpötilan nostaminen $1\\,\\text{K}$ vaatii enemmän energiaa?",
+     "f": false
+    },
+    {
+     "fig": "kalvo/pot-glass",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Lämpökapasiteetti** koskee koko kappaletta:"
+    },
+    {
+     "math": "C = c m",
+     "main": true,
+     "f": "C"
+    },
+    {
+     "p": "$[C] = \\text{J/K}$",
+     "f": "C"
+    },
+    {
+     "math": "C_\\text{pata} = 450\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 10\\,\\text{kg} = {n:C_pot:2}\\,\\tfrac{\\text{J}}{\\text{K}}"
+    },
+    {
+     "math": "C_\\text{vesi} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}20\\,\\text{kg} \\approx {n:C_glass:2}\\,\\tfrac{\\text{J}}{\\text{K}}"
+    },
+    {
+     "p": "**Pata**, vaikka raudan $c$ on pieni."
+    }
+   ],
+   "notes": "Erota $c$ (aineen ominaisuus) ja $C$ (tietyn kappaleen ominaisuus). Lasin omaa lämpökapasiteettia ei oteta huomioon."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Etsi virhe",
+   "left": [
+    {
+     "p": "Vesi lämpenee $20\\,{}^\\circ\\text{C}$:sta $30\\,{}^\\circ\\text{C}$:seen. Opiskelija kirjoittaa:",
+     "f": false
+    },
+    {
+     "math": "\\Delta T = (30 - 20 + 273)\\,\\text{K} = 283\\,\\text{K}",
+     "f": false
+    },
+    {
+     "p": "Mikä meni vikaan?",
+     "f": false
+    },
+    {
+     "p": "Lämpötilan **muutos** on yhtä suuri celsiusasteina ja kelvineinä: lukua $273$ ei lisätä."
+    },
+    {
+     "math": "\\Delta T = 30\\,{}^\\circ\\text{C} - 20\\,{}^\\circ\\text{C} = 10\\,\\text{K}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/thermo",
+     "f": false
+    }
+   ],
+   "notes": "Vertaa: absoluuttinen lämpötila muunnetaan kelvineiksi lisäämällä $273{,}15$, muutosta ei."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tasapaino",
+   "title": "Lämpötasapaino",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Eristetyssä** astiassa lämpöä siirtyy kuumemmasta kylmempään, kunnes lämpötila on sama.",
+     "f": false
+    },
+    {
+     "math": "Q_\\text{luovutettu} = Q_\\text{vastaanotettu}",
+     "main": true
+    },
+    {
+     "p": "Kun olomuoto ei muutu:"
+    },
+    {
+     "math": "c_1 m_1 (T_1 - T) = c_2 m_2 (T - T_2)"
+    },
+    {
+     "p": "$T_1$, $T_2$ alkulämpötilat, $T$ loppulämpötila. Astian lämpökapasiteettia ei oteta huomioon."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/exchange",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "sekoitus",
+   "title": "Mihin lämpötila asettuu?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Vedet kaadetaan eristettyyn astiaan. Astia ei ota lämpöä.",
+     "f": false
+    },
+    {
+     "list": [
+      "**A:** $35\\,{}^\\circ\\text{C}$",
+      "**B:** $50\\,{}^\\circ\\text{C}$",
+      "**C:** $65\\,{}^\\circ\\text{C}$",
+      "**D:** $80\\,{}^\\circ\\text{C}$"
+     ],
+     "f": false
+    },
+    {
+     "p": "**A.** Kylmää vettä on kolme kertaa enemmän, joten sen lämpötila muuttuu vähemmän."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mix",
+     "f": false
+    }
+   ],
+   "notes": "Äänestys ennen paljastusta. Yleisin virhe on keskiarvo $50\\,{}^\\circ\\text{C}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "painotettu",
+   "title": "Painotettu keskiarvo",
+   "box": "Ajattele",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Lämpötasapainon yhtälöstä:",
+     "f": false
+    },
+    {
+     "math": "T = \\frac{c_1 m_1 T_1 + c_2 m_2 T_2}{c_1 m_1 + c_2 m_2}"
+    },
+    {
+     "p": "Sama aine, joten $c$ supistuu:"
+    },
+    {
+     "math": "T = \\frac{m_1 T_1 + m_2 T_2}{m_1 + m_2} = {n:Tmix:2}\\,{}^\\circ\\text{C}"
+    },
+    {
+     "p": "Tavallinen keskiarvo vain, kun lämpökapasiteetit $cm$ ovat yhtä suuret."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lever",
+     "f": false
+    }
+   ],
+   "notes": "Simulaatio sopii tähän. Keinulauta: suurempi lämpökapasiteetti vetää loppulämpötilaa puoleensa."
+  },
+  {
+   "type": "esimerkki", "pen": false,
+   "id": "esim",
+   "title": "Mitä metallia kappale on?",
+   "box": "Esimerkki",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Kalorimetrissä on $0{,}300\\,\\text{kg}$ vettä lämpötilassa $20{,}0\\,{}^\\circ\\text{C}$. Siihen upotetaan $0{,}200\\,\\text{kg}$:n metallikappale, jonka lämpötila on $100{,}0\\,{}^\\circ\\text{C}$. Lämpötila asettuu arvoon $24{,}5\\,{}^\\circ\\text{C}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka suuren lämpömäärän vesi vastaanottaa?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä on metallin ominaislämpökapasiteetti?",
+     "f": false
+    },
+    {
+     "p": "Lämpöhäviöt ja kalorimetrin lämpökapasiteetti jätetään huomiotta.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cal",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: metallikappale",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Vesi lämpenee ${n:dTv:2}\\,\\text{K}$"
+    },
+    {
+     "math": "Q_\\text{v} = c_\\text{v} m_\\text{v} \\Delta T_\\text{v} = 4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}300\\,\\text{kg} \\cdot {n:dTv:2}\\,\\text{K} \\approx {n:Qv:2}\\,\\text{J}"
+    },
+    {
+     "h": "b) Energia säilyy, metalli jäähtyy ${n:dTm:3}\\,\\text{K}$"
+    },
+    {
+     "math": "Q_\\text{luovutettu} = Q_\\text{vastaanotettu}"
+    },
+    {
+     "math": "c_\\text{m} m_\\text{m} \\Delta T_\\text{m} = Q_\\text{v} \\;\\Rightarrow\\; c_\\text{m} = \\frac{Q_\\text{v}}{m_\\text{m} \\Delta T_\\text{m}}",
+     "main": true
+    },
+    {
+     "math": "c_\\text{m} = \\frac{{n:Qv:5}\\,\\text{J}}{0{,}200\\,\\text{kg} \\cdot {n:dTm:3}\\,\\text{K}} \\approx {n:cm:2}\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}"
+    },
+    {
+     "answer": "$Q_\\text{v} \\approx 5{,}7\\,\\text{kJ}$ ja $c_\\text{m} \\approx {n:cm:2}\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, lähellä kuparia ($385\\,\\text{J/(kg}\\cdot\\text{K)}$)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/cal-after",
+     "f": false
+    }
+   ],
+   "notes": "Kaksi merkitsevää numeroa, koska veden lämpötilan muutos $4{,}5\\,\\text{K}$ tunnetaan kahden numeron tarkkuudella. Tässä $\\Delta T_\\text{m}$ ja $\\Delta T_\\text{v}$ ovat muutosten suuruudet."
+  },
+  {
+   "type": "pohdi",
+   "id": "jarvi",
+   "title": "Miksi syysyöt ovat järven rannalla lauhoja?",
+   "left": [
+    {
+     "fig": "kalvo/lake",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Selitä käsitteillä $c$, $m$ ja $Q$.",
+     "f": false
+    },
+    {
+     "p": "Veden $c$ on suuri ja järvessä on paljon vettä, joten $C = cm$ on hyvin suuri."
+    },
+    {
+     "p": "Järvi jäähtyy hitaasti. Se on yöllä ilmaa lämpimämpi, joten siitä siirtyy rannan ilmaan paljon lämpöä."
+    },
+    {
+     "p": "Keväällä sama järvi lämpenee hitaasti, on ilmaa kylmempi ja viilentää rantaa."
+    }
+   ],
+   "notes": "Sama ominaisuus tekee vedestä hyvän lämmönsiirtoaineen lämmitysputkissa."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhteen",
+   "title": "Kerro parille",
+   "box": "Kokoa yhteen",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kiukaalle heitetään vettä. Sitä ennen kivet on lämmitetty.",
+     "f": false
+    },
+    {
+     "list": [
+      "Mitä ero on suureilla $c$ ja $C$?",
+      "Mitä tarvitset, jotta voit laskea kivien lämmittämiseen tarvittavan energian?",
+      "Miksi tasapainolämpötila ei yleensä ole alkulämpötilojen tavallinen keskiarvo?"
+     ]
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy3-6/scene",
+     "f": false
+    }
+   ],
+   "notes": "Vastaukset: $c$ aineelle kilogrammaa kohti, $C = cm$ koko kappaleelle; $c$, $m$ ja $\\Delta T$; painoina ovat lämpökapasiteetit."
+  }
+ ]
+}
