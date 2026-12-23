@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d851c6b8f267c458
+CONTENT-HASH: 86954175885e3144
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- investigation.md line 106: the whole curve crosses the weight line again after landing, so "viimeksi" is exact only before take-off. NOW "älä vain siihen, missä kuvaaja viimeksi leikkaa painon viivan" NEW "älä vain siihen, missä kuvaaja leikkaa painon viivan viimeisen kerran ennen irtoamista". Not blocking: the same sentence sets the limit at take-off.
 
-## Checked (delta 2026-11-23)
-Diff since 6f7dff5c0a~3: only the forces figure's aria-label (investigation.md and figures.py) gained the prefix "Kaaviokuva:". The description still matches the physics: at rest N = G (equal arrows, G from the centre down, N from the contact surface up); during the push N > G and the acceleration a points up, drawn as a separate orange arrow beside the body, not as a force. investigation.json and teacher.md unchanged. No physics or mathematics changed; earlier PASS (9fdb422985439073) stands.
+## Checked (delta, 2026-12-23)
+- Figure `model`: both negative areas before take-off are shaded and signed; the smaller first minus sign sits inside its area. Picture looked at; the SVG on the page equals the figure code's output.
+- Areas from the curve (round 2, curve unchanged): -0.075 + 0.420 - 0.061 = 0.2835 = half the flight time, in units of G s.
