@@ -1,0 +1,127 @@
+{
+  "title": "Liikeyhtälö kytketyille kappaleille",
+  "calc": {"air_a": "0.10*9.81/(0.25+0.10)", "air_T": "0.25*0.10*9.81/(0.25+0.10)", "air_G2": "0.10*9.81", "sled_a": "18/(4.0+2.0)", "sled_T": "2.0*18/(4.0+2.0)", "air_sum": "0.10*9.81-0.25*0.10*9.81/(0.25+0.10)", "air_ma": "0.10*0.10*9.81/(0.25+0.10)"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 13", "fig": "kalvo/title",
+     "keys": ["Oma **voimakuvio** kummallekin", "Yhteinen **kiihtyvyys** $\\qa{a}$", "Langan **jännitysvoima** $\\qf{T}$"],
+     "notes": "Kysy: miksi punnus putoaa hitaammin kuin vapaasti pudotessaan? Paljasta ensin nopeudet, sitten kiihtyvyydet."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "Mikä on laskevan punnuksen voimakuvio?",
+     "left": [
+       {"p": "Punnus kiihtyy alas ja vetää kärryä. Ei kitkaa eikä ilmanvastusta; kevyt, venymätön lanka, kevyt, kitkaton väkipyörä.", "f": false},
+       {"options": [{"fig": "kalvo/opt-equal"}, {"fig": "kalvo/opt-less", "right": true}, {"fig": "kalvo/opt-more"}, {"fig": "kalvo/opt-none"}], "f": false},
+       {"p": "**B:** kiihtyvyys on alas, joten kokonaisvoima osoittaa alas: $\\qf{T} < \\qf{G_2}$."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Palataan tähän kaavan jälkeen."},
+
+    {"type": "kokeile", "id": "karry", "title": "Kärry ja punnus: päästä liikkeelle", "poster": "kalvo/plain",
+     "notes": "Pyydä ensin ennuste: liikkuvatko kärry ja punnus saman matkan? Käynnistä ja vertaa $T$ ja $G_2$. Vaihda massoja."},
+
+    {"type": "muistiinpano", "id": "kytketyt", "title": "Kytketyt kappaleet", "cols": "c46",
+     "left": [
+       {"p": "Kappaleet on sidottu toisiinsa **langalla** ja ne liikkuvat yhdessä.", "f": false},
+       {"p": "Kireä, **venymätön** lanka: sama matka samassa ajassa, joten sama kiihtyvyyden suuruus $\\qa{a}$."},
+       {"p": "**Kevyt** lanka ja **kevyt, kitkaton** väkipyörä: sama jännitysvoiman suuruus"},
+       {"math": "\\qf{T_1} = \\qf{T_2} = \\qf{T}", "main": true}
+     ],
+     "right": [{"fig": "kalvo/same-s", "f": false}]},
+
+    {"type": "tilanne", "id": "kuviot", "title": "Kummallekin kappaleelle oma voimakuvio", "box": "Teoria",
+     "left": [
+       {"p": "Kitkaton pöytä, ei ilmanvastusta. Lanka vetää **kumpaakin** kappaletta itseään kohti.", "f": false},
+       {"fig": "fy4-13/tilanne", "crop": "8 4 582 334", "f": false}
+     ],
+     "notes": "Kysy: mitkä voimat vaikuttavat kärryyn? Entä punnukseen? Miksi punnuksen paino ei ole kärryn kuviossa?"},
+
+    {"type": "muistiinpano", "id": "yhtalot", "title": "Liikeyhtälöt: kärry ja punnus", "cols": "c46",
+     "left": [
+       {"p": "Ei kitkaa eikä ilmanvastusta; kevyt, venymätön lanka, kevyt, kitkaton väkipyörä.", "f": false},
+       {"math": "\\begin{aligned}\\qf{T} &= m_1 \\qa{a}\\\\ m_2 g - \\qf{T} &= m_2 \\qa{a}\\end{aligned}"},
+       {"p": "Yhteenlaskussa $\\qf{T}$ supistuu:"},
+       {"math": "\\qa{a} = \\frac{m_2}{m_1 + m_2}\\,g", "main": true, "f": "r"},
+       {"math": "\\qf{T} = m_1 \\qa{a} = \\frac{m_1 m_2}{m_1 + m_2}\\,g", "main": true, "f": "r"}
+     ],
+     "right": [{"fig": "kalvo/pair", "f": false}]},
+
+    {"type": "pohdi", "id": "pari", "title": "Ovatko $T_1$ ja $T_2$ voima ja vastavoima?",
+     "left": [
+       {"p": "Lanka vetää kärryä voimalla $\\qf{\\overline{T}_1}$ ja punnusta voimalla $\\qf{\\overline{T}_2}$, ja $\\qf{T_1} = \\qf{T_2}$ (kevyt lanka, kevyt ja kitkaton väkipyörä).", "f": false},
+       {"p": "**Eivät ole.** Ne kuuluvat eri vuorovaikutuksiin: lanka ja kärry, lanka ja punnus."},
+       {"p": "$\\qf{\\overline{T}_1}$:n vastavoima $\\qf{\\overline{F}}$ on voima, jolla **kärry vetää lankaa**."}
+     ],
+     "right": [{"fig": "kalvo/action", "f": false}]},
+
+    {"type": "muistiinpano", "id": "saanto", "title": "Jännitysvoima ei ole punnuksen paino", "cols": "c46",
+     "left": [
+       {"p": "Punnus laskee kiihtyen (ei ilmanvastusta), joten kokonaisvoima osoittaa alas:", "f": false},
+       {"math": "m_2 g - \\qf{T} = m_2 \\qa{a} > 0"},
+       {"math": "\\qf{T} < m_2 g", "main": true},
+       {"p": "$\\qf{T} = m_2 g$ vain, kun kappaleet **eivät kiihdy**, esimerkiksi kun kärryä pidetään paikallaan."}
+     ],
+     "right": [{"fig": "kalvo/rest-fall", "f": false}]},
+
+    {"type": "tilanne", "id": "atwood", "title": "Kaksi riippuvaa kappaletta", "box": "Teoria", "cols": "c46",
+     "left": [
+       {"p": "Kevyt, venymätön lanka, kevyt, kitkaton väkipyörä, ei ilmanvastusta. $m_2 > m_1$.", "f": false},
+       {"math": "\\begin{aligned}\\qf{T} - m_1 g &= m_1 \\qa{a}\\\\ m_2 g - \\qf{T} &= m_2 \\qa{a}\\end{aligned}"},
+       {"math": "\\qa{a} = \\frac{m_2 - m_1}{m_1 + m_2}\\,g", "f": "r"},
+       {"math": "\\qf{T} = \\frac{2 m_1 m_2}{m_1 + m_2}\\,g", "f": "r"}
+     ],
+     "right": [{"fig": "fy4-13/atwood", "crop": "8 4 584 406", "f": false}],
+     "notes": "Kysy: miksi kevyemmän jännitysvoima on painoa suurempi ja raskaamman painoa pienempi?"},
+
+    {"type": "kokeile", "id": "kaksi", "title": "Valitse kaksi riippuvaa: entä samat massat?", "poster": "kalvo/atwood",
+     "notes": "Valitse tilanne 'kaksi riippuvaa kappaletta'. Ennuste ennen kuin asetat $m_1 = m_2 = 0{,}50\\,\\text{kg}$: $\\qa{a} = 0$ ja $\\qf{T} = mg$."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Liuku ilmatyynyradalla", "box": "Esimerkki 1", "cols": "c46",
+     "left": [
+       {"p": "Ilmatyynyradalla (ei kitkaa) on $0{,}25\\,\\text{kg}$:n liuku. Kevyt, venymätön lanka kulkee kevyen, kitkattoman väkipyörän yli $0{,}10\\,\\text{kg}$:n punnukseen. Ilmanvastus jätetään huomiotta.", "f": false},
+       {"p": "**a)** Kuinka suuri on liu'un kiihtyvyys?", "f": false},
+       {"p": "**b)** Kuinka suuri on langan jännitysvoima?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/air", "f": false}],
+     "notes": "Ensin voimakuviot vihkoon, sitten yhtälöt."},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: liuku ilmatyynyradalla", "box": "Ratkaisu 1", "cols": "c64",
+     "left": [
+       {"p": "Ei kitkaa eikä ilmanvastusta: liu'ulle $\\qf{T} = m_1 \\qa{a}$, punnukselle $m_2 g - \\qf{T} = m_2 \\qa{a}$.", "f": false},
+       {"h": "a) Lasketaan yhteen"},
+       {"math": "\\qa{a} = \\frac{m_2 g}{m_1 + m_2}"},
+       {"math": "\\qa{a} = \\frac{0{,}10\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2}{0{,}25\\,\\text{kg} + 0{,}10\\,\\text{kg}} \\approx {n:air_a:3}\\,\\text{m/s}^2"},
+       {"h": "b) Liu'un yhtälöstä"},
+       {"math": "\\qf{T} = m_1 \\qa{a} = 0{,}25\\,\\text{kg} \\cdot {n:air_a:4}\\,\\text{m/s}^2 \\approx {n:air_T:3}\\,\\text{N}"},
+       {"answer": "$\\qa{a} \\approx {n:air_a:2}\\,\\text{m/s}^2$ ja $\\qf{T} \\approx {n:air_T:2}\\,\\text{N}$"}
+     ],
+     "right": [{"fig": "kalvo/air-fbd", "f": false}],
+     "notes": "Järkevyys: $\\qa{a} < g$, koska punnus kiihdyttää myös liukua. $\\qf{T}$ on pienempi kuin $m_2 g \\approx {n:air_G2:2}\\,\\text{N}$, ja erotus ${n:air_sum:2}\\,\\text{N}$ on $m_2 a$."},
+
+    {"type": "pohdi", "id": "raskas", "title": "Kärry on raskaampi. Miten $a$ ja $T$ muuttuvat?",
+     "left": [
+       {"p": "Sama punnus $m_2 = 0{,}50\\,\\text{kg}$, ei kitkaa eikä ilmanvastusta, kevyt venymätön lanka, kevyt kitkaton väkipyörä.", "f": false},
+       {"math": "m_1 = 0{,}50\\,\\text{kg}{:}\\; \\qa{a} \\approx {n:exp1-a-0.5:2}\\,\\text{m/s}^2,\\; \\qf{T} \\approx {n:exp1-T-0.5:2}\\,\\text{N}"},
+       {"math": "m_1 = 1{,}5\\,\\text{kg}{:}\\; \\qa{a} \\approx {n:exp1-a-1.5:2}\\,\\text{m/s}^2,\\; \\qf{T} \\approx {n:exp1-T-1.5:2}\\,\\text{N}"},
+       {"p": "$\\qa{a}$ **pienenee** ja $\\qf{T}$ **kasvaa** kohti painoa $m_2 g \\approx {n:fig-G2:2}\\,\\text{N}$."}
+     ],
+     "right": [{"fig": "kalvo/two-carts", "f": false}],
+     "notes": "Kysy ensin suunnat ilman laskuja. Kokeile simulaatiolla kalvolla 3."},
+
+    {"type": "tilanne", "id": "veto", "title": "Kelkkoja vedetään: ulkoinen voima", "box": "Lisäesimerkki", "cols": "c46",
+     "left": [
+       {"p": "Etummaista kelkkaa vedetään vaakasuoraan $18\\,\\text{N}$:n voimalla. Kitka ja ilmanvastus pois, narut vaakasuorat, kevyet ja venymättömät. Kuinka suuri on välinarun jännitysvoima?", "f": false},
+       {"fig": "kalvo/sleds", "f": false},
+       {"math": "\\qa{a} = \\frac{\\qf{F}}{m_1 + m_2} = \\frac{18\\,\\text{N}}{4{,}0\\,\\text{kg} + 2{,}0\\,\\text{kg}} = {n:sled_a:2}\\,\\text{m/s}^2"},
+       {"math": "\\qf{T} = m_2 \\qa{a} = 2{,}0\\,\\text{kg} \\cdot {n:sled_a:2}\\,\\text{m/s}^2 = {n:sled_T:2}\\,\\text{N}"}
+     ],
+     "right": [{"fig": "kalvo/sleds-fbd", "f": false}],
+     "notes": "Ulkoinen voima $F$ kuuluu vain vedettävän kelkan kuvioon. Yhteenlaskussa sisäinen voima $T$ supistuu."},
+
+    {"type": "pohdi", "id": "kertaus", "title": "Kiihtyykö raskaampi kappale enemmän?",
+     "left": [
+       {"p": "Langan päissä $m_2$ on paljon raskaampi kuin $m_1$. Lanka on kevyt ja venymätön, väkipyörä kevyt ja kitkaton, eikä ilmanvastusta ole.", "f": false},
+       {"p": "**Ei.** Venymättömän langan päissä kiihtyvyyden **suuruus** $\\qa{a}$ on sama."},
+       {"p": "Suunnat ovat vastakkaiset: $m_2$ alas, $m_1$ ylös."},
+       {"p": "Jännitysvoima on painojen välissä: $m_1 g < \\qf{T} < m_2 g$."}
+     ],
+     "right": [{"fig": "kalvo/atwood", "f": false}]}
+  ]
+}

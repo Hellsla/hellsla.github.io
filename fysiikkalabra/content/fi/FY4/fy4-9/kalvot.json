@@ -1,0 +1,434 @@
+{
+ "title": "Liikemäärä ja impulssi",
+ "calc": {
+  "exF2": "0.058*(35+25)/0.0040/100",
+  "v_after": "1.0+4.0*0.50/2.0",
+  "kick_I": "0.5*800*0.010",
+  "kick_v": "0.5*800*0.010/0.50"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · luku 9",
+   "fig": "kalvo/title",
+   "keys": [
+    "Liikemäärä $\\overline{p} = m\\overline{v}$",
+    "Voiman impulssi $\\overline{I} = \\overline{F}\\,\\Delta t$",
+    "Impulssiperiaate $\\overline{I} = \\Delta\\overline{p}$"
+   ],
+   "notes": "Kysy: miksi korkeushyppääjä voi pudota patjalle loukkaamatta itseään, vaikka kovalle maalle putoaminen olisi vaarallista?"
+  },
+  {
+   "type": "kokeile",
+   "id": "karry",
+   "title": "Kärry osuu puskuriin kitkattomalla radalla",
+   "poster": "kalvo/cart",
+   "notes": "Käynnistä kerran kovalla puskurilla. Kysy: mitä kärryn nopeudelle tapahtuu ja mikä sen pysäyttää?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Kumpi puskuri antaa kärrylle suuremman impulssin?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kärry pysähtyy sekä **kovaan** että **pehmeään** puskuriin. Massa ja alkunopeus ovat samat. Kitka ja ilmanvastus jätetään huomiotta.",
+     "f": false
+    },
+    {
+     "p": "**A** kova puskuri",
+     "f": false
+    },
+    {
+     "p": "**B** pehmeä puskuri",
+     "f": false
+    },
+    {
+     "p": "**C** yhtä suuren",
+     "f": false
+    },
+    {
+     "p": "**C:** liikemäärä muuttuu yhtä paljon, joten impulssi on yhtä suuri. Vain voima ja aika ovat erilaiset."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-bumpers",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta."
+  },
+  {
+   "type": "kokeile",
+   "id": "puskurit",
+   "title": "Kova vai pehmeä puskuri? (ei kitkaa)",
+   "poster": "kalvo/cart",
+   "notes": "Aja sama kärry kovalla ja pehmeällä puskurilla. Vertaa $(t, F_x)$-kuvaajien pinta-aloja, huippuja ja kestoja."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "liikemaara",
+   "title": "Liikemäärä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Liikemäärä on **massan ja nopeuden tulo**.",
+     "f": false
+    },
+    {
+     "math": "\\overline{p} = m\\qv{\\overline{v}}",
+     "main": true
+    },
+    {
+     "p": "$m$ massa ($\\text{kg}$), $\\qv{\\overline{v}}$ nopeus ($\\text{m/s}$)."
+    },
+    {
+     "p": "Yksikkö $\\text{kg}\\cdot\\text{m/s}$."
+    },
+    {
+     "p": "**Vektori**, jolla on nopeuden suunta. Suoralla $p = mv$: etumerkki kertoo suunnan."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/momentum",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: mikä on levossa olevan kappaleen liikemäärä?"
+  },
+  {
+   "type": "pohdi",
+   "id": "pallot",
+   "title": "Sama liikemäärä: kumpi liikkuu nopeammin?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Jalkapallon ja keilapallon liikemäärä on $9{,}0\\,\\text{kg}\\cdot\\text{m/s}$.",
+     "f": false
+    },
+    {
+     "p": "Kumpi liikkuu nopeammin ja miksi?",
+     "f": false
+    },
+    {
+     "p": "**Jalkapallo.** Pienemmällä massalla yhtä suuri tulo $mv$ vaatii suuremman nopeuden."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balls",
+     "f": false
+    }
+   ],
+   "notes": "Parikeskustelu 1 min ennen paljastusta."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "impulssi",
+   "title": "Impulssiperiaate",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Impulssi** (vakiovoima): $\\overline{I} = \\qf{\\overline{F}}\\,\\Delta t$",
+     "f": false
+    },
+    {
+     "p": "Newtonin II laista:"
+    },
+    {
+     "math": "\\Sigma\\qf{\\overline{F}}\\,\\Delta t = m\\qv{\\overline{v}} - m\\qv{\\overline{v}_0}"
+    },
+    {
+     "math": "\\overline{I} = \\Delta\\overline{p}",
+     "main": true
+    },
+    {
+     "p": "$\\overline{I}$: kokonaisvoiman impulssi. $\\Delta\\overline{p}$: liikemäärän muutos."
+    },
+    {
+     "p": "$1\\,\\text{N}\\cdot\\text{s} = 1\\,\\text{kg}\\cdot\\text{m/s}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/push",
+     "f": false
+    }
+   ],
+   "notes": "Kuvassa $\\overline{I} = \\Delta\\overline{p}$ käytännössä: seuraava kalvo laskee sen."
+  },
+  {
+   "type": "tilanne",
+   "id": "tyonto",
+   "title": "Työnnetään kärryä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Nopeudella $1{,}0\\,\\text{m/s}$ liikkuvaa $2{,}0\\,\\text{kg}$:n kärryä työnnetään liikkeen suuntaan $4{,}0\\,\\text{N}$:n voimalla $0{,}50\\,\\text{s}$. Kitka ja ilmanvastus jätetään huomiotta.",
+     "f": false
+    },
+    {
+     "math": "I = F\\,\\Delta t = 4{,}0\\,\\text{N}\\cdot 0{,}50\\,\\text{s} = {n:kaava-I:2}\\,\\text{N}\\cdot\\text{s}"
+    },
+    {
+     "math": "\\Delta v = \\frac{I}{m} = \\frac{{n:kaava-I:2}\\,\\text{N}\\cdot\\text{s}}{2{,}0\\,\\text{kg}} = {n:kaava-dv:2}\\,\\text{m/s}"
+    },
+    {
+     "p": "Uusi nopeus: $v = v_0 + \\Delta v = {n:v_after:2}\\,\\text{m/s}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/push-fbd",
+     "f": false
+    }
+   ],
+   "notes": "Teoriakalvo. Paino ja tukivoima kumoavat toisensa, joten kokonaisvoima on työntövoima."
+  },
+  {
+   "type": "tilanne",
+   "id": "muuttuva",
+   "title": "Muuttuva voima: impulssi on pinta-ala",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Törmäyksessä voima kasvaa ja pienenee. Impulssi on $(t, F)$-kuvaajan ja aika-akselin välinen **etumerkillinen pinta-ala**.",
+     "f": false
+    },
+    {
+     "p": "**Keskimääräinen voima** antaisi samassa ajassa saman impulssin. Sen suuruus:"
+    },
+    {
+     "math": "F_\\text{ka} = \\frac{|\\Delta p|}{\\Delta t}",
+     "main": true
+    },
+    {
+     "p": "Suurin voima on aina keskimääräistä suurempi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-9/keskivoima",
+     "f": false
+    }
+   ],
+   "notes": "Teoriakalvo. Kysy: miksi suorakulmion pinta-ala on sama kuin käyrän alle jäävä?"
+  },
+  {
+   "type": "tilanne",
+   "id": "pehmea",
+   "title": "Sama impulssi, eri voima ja aika",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$1{,}0\\,\\text{kg}$:n kärry pysähtyy nopeudesta $2{,}0\\,\\text{m/s}$. Positiivinen suunta on alkunopeuden suunta. Kitka ja ilmanvastus jätetään huomiotta.",
+     "f": false
+    },
+    {
+     "p": "**Kova** puskuri: suuri voima, lyhyt aika."
+    },
+    {
+     "p": "**Pehmeä** puskuri: pieni voima, pitkä aika."
+    },
+    {
+     "p": "Pinta-alat ovat **yhtä suuret**: $I_x = {n:exp1-kova-I:2}\\,\\text{N}\\cdot\\text{s}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-9/pysaytys",
+     "f": false
+    }
+   ],
+   "notes": "Teoriakalvo. Positiivinen suunta on kärryn alkunopeuden suunta, joten voima ja impulssi ovat negatiivisia."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kimpoaminen",
+   "title": "Kimpoaminen: etumerkit ratkaisevat",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Pallo kimpoaa suoraan takaisin **samalla vauhdilla**. **Positiivinen suunta**: kohti seinää.",
+     "f": false
+    },
+    {
+     "math": "p_0 = mv, \\quad p = -mv"
+    },
+    {
+     "math": "\\Delta p = -mv - mv = -2mv",
+     "main": true
+    },
+    {
+     "p": "Muutoksen suuruus on **kaksi kertaa** niin suuri kuin pysähtyessä, joten impulssikin on kaksinkertainen."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bounce",
+     "f": false
+    }
+   ],
+   "notes": "Muutos ja seinän voima osoittavat poispäin seinästä."
+  },
+  {
+   "type": "pohdi",
+   "id": "patja",
+   "title": "Miksi paksu patja pelastaa korkeushyppääjän?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Hyppääjä pysähtyy sekä kovalle maalle että patjalle samasta nopeudesta.",
+     "f": false
+    },
+    {
+     "p": "Mikä on sama ja mikä muuttuu?",
+     "f": false
+    },
+    {
+     "p": "**Sama:** $\\Delta\\overline{p}$ ja kokonaisvoiman impulssi."
+    },
+    {
+     "p": "**Muuttuu:** patja pidentää pysähtymisaikaa, joten keskimääräinen kokonaisvoima on pienempi."
+    },
+    {
+     "p": "Samoin polvien koukistus, nyrkkeilyhanskat ja kypärän vaahtomuovi."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy4/punching-bag.webp",
+     "alt": "Nyrkkeilijä lyö hanskalla nyrkkeilysäkkiä.",
+     "f": false
+    }
+   ],
+   "notes": "Virhekäsitys: patja ei pienennä impulssia eikä ime liikemäärää."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Tennispallo mailasta",
+   "box": "Esimerkki 1",
+   "cols": "",
+   "left": [
+    {
+     "p": "Tennispallo ($58\\,\\text{g}$) lentää vaakasuoraan nopeudella $25\\,\\text{m/s}$ kohti mailaa ja lähtee suoraan takaisin nopeudella $35\\,\\text{m/s}$.",
+     "f": false
+    },
+    {
+     "p": "Kosketus kestää $4{,}0\\,\\text{ms}$. Pallon painon vaikutus lyönnin aikana jätetään huomiotta.",
+     "f": false
+    },
+    {
+     "p": "Kuinka suuri on mailan keskimääräinen voima palloon?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tennis",
+     "f": false
+    }
+   ],
+   "notes": "Anna oppilaiden valita positiivinen suunta ennen ratkaisua."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: tennispallo",
+   "box": "Ratkaisu 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$+$ lähtösuuntaan: $v_0 = -25\\,\\text{m/s}$, $v = +35\\,\\text{m/s}$, $m = 0{,}058\\,\\text{kg}$, $\\Delta t = 0{,}0040\\,\\text{s}$. Painoa ei huomioida.",
+     "f": false
+    },
+    {
+     "math": "F_\\text{ka}\\,\\Delta t = mv - mv_0"
+    },
+    {
+     "math": "F_\\text{ka} = \\frac{m(v - v_0)}{\\Delta t}",
+     "main": true
+    },
+    {
+     "math": "m(v - v_0) = 0{,}058\\,\\text{kg}\\cdot(35 + 25)\\,\\tfrac{\\text{m}}{\\text{s}} = {n:ex-dp:3}\\,\\text{kg}\\cdot\\tfrac{\\text{m}}{\\text{s}}"
+    },
+    {
+     "math": "F_\\text{ka} = \\frac{{n:ex-dp:3}\\,\\text{kg}\\cdot\\text{m/s}}{0{,}0040\\,\\text{s}} = {n:ex-F:3}\\,\\text{N}"
+    },
+    {
+     "answer": "$F_\\text{ka} \\approx {n:exF2:2}\\cdot 10^2\\,\\text{N}$ pallon lähtösuuntaan"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tennis-sol",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: pallon paino on noin $0{,}57\\,\\text{N}$, noin $1500$ kertaa pienempi. Etumerkkivirhe $35 - 25$ antaisi vain $145\\,\\text{N}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Etsi virhe: ”liikemäärä ei muuttunut”",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$0{,}40\\,\\text{kg}$:n pallo osuu seinään nopeudella $5{,}0\\,\\text{m/s}$ ja kimpoaa suoraan takaisin samalla vauhdilla.",
+     "f": false
+    },
+    {
+     "p": "Opiskelija: ”Vauhti ei muuttunut, joten $\\Delta p = 0$.” Onko näin?",
+     "f": false
+    },
+    {
+     "p": "**Ei.** Liikemäärä on vektori; positiivinen suunta on kohti seinää."
+    },
+    {
+     "math": "\\Delta p = m(-5{,}0\\,\\tfrac{\\text{m}}{\\text{s}}) - m(5{,}0\\,\\tfrac{\\text{m}}{\\text{s}}) = {n:virhe-oikea:2}\\,\\text{kg}\\cdot\\tfrac{\\text{m}}{\\text{s}}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/wall",
+     "f": false
+    }
+   ],
+   "notes": "Liikemäärä on vektori, liike-energia skalaari."
+  },
+  {
+   "type": "pohdi",
+   "id": "kertaus",
+   "title": "Kertaa: potku ja $(t, F)$-kuvaaja",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Levossa oleva $0{,}50\\,\\text{kg}$:n jalkapallo potkaistaan. Painon vaikutus potkun aikana jätetään huomiotta.",
+     "f": false
+    },
+    {
+     "p": "Kuinka suuri on pallon nopeus potkun jälkeen?",
+     "f": false
+    },
+    {
+     "math": "I = \\tfrac{1}{2}\\cdot 800\\,\\text{N}\\cdot 0{,}010\\,\\text{s} = {n:kick_I:2}\\,\\text{N}\\cdot\\text{s}"
+    },
+    {
+     "math": "v = \\frac{I}{m} = \\frac{{n:kick_I:2}\\,\\text{N}\\cdot\\text{s}}{0{,}50\\,\\text{kg}} = {n:kick_v:2}\\,\\text{m/s}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kick",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ennen paljastusta: mikä on pinta-ala?"
+  }
+ ]
+}

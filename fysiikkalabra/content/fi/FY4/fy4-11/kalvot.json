@@ -1,0 +1,385 @@
+{
+ "title": "Liikenne­turvallisuus: jarrutus, turvavyö ja turvatyyny",
+ "calc": {},
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · luku 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Pysähtymismatka** $s_\\text{p} = s_\\text{r} + s_\\text{j}$",
+    "Autoa hidastaa tien **kitka**",
+    "**Turvavyö** pidentää törmäysaikaa"
+   ],
+   "notes": "Kysy ensin: mitä tapahtuu sen jälkeen, kun kuljettaja huomaa vaaran? Paljasta kuvan osat yksi kerrallaan."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Pysähtyykö auto ajoissa?",
+   "poster": "kalvo/start",
+   "notes": "Käynnistä. Kysy: missä kohdassa jarrutus alkaa? Mitä (t, v)-kuvaajan pinta-ala kertoo?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Nopeus kaksinkertaistuu. Entä jarrutusmatka?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Nopeus on $50\\,\\text{km/h}$ tai $100\\,\\text{km/h}$. Vaakasuora tie ja sama hidastuvuus, ilmanvastus jätetään huomiotta.",
+     "f": false
+    },
+    {
+     "list": [
+      "**A:** ei muutu",
+      "**B:** $2$-kertainen",
+      "**C:** $4$-kertainen",
+      "**D:** $8$-kertainen"
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** pysäyttäminen kestää $2$ kertaa kauemmin, ja auto liikkuu sen ajan $2$ kertaa nopeammin."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/speeds",
+     "f": false
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta."
+  },
+  {
+   "type": "kokeile",
+   "id": "testaa",
+   "title": "Testaa: 50 km/h ja 100 km/h",
+   "poster": "kalvo/start",
+   "notes": "Kuiva tie, reaktioaika 1,0 s, ei estettä. Vaihda vain nopeus ja vertaa reaktiomatkaa ja jarrutusmatkaa. Lisäkoe: este 25 m, 50 ja 60 km/h."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "matkat",
+   "title": "Pysähtymismatka",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Reaktioaika** $t_\\text{r}$: aika ennen kuin jarrutus alkaa, noin $1\\,\\text{s}$.",
+     "f": false
+    },
+    {
+     "p": "**Reaktiomatka** $s_\\text{r}$: nopeus pysyy samana."
+    },
+    {
+     "p": "**Jarrutusmatka** $s_\\text{j}$: auto hidastuu ja pysähtyy."
+    },
+    {
+     "math": "s_\\text{p} = s_\\text{r} + s_\\text{j}",
+     "main": true
+    },
+    {
+     "p": "$s_\\text{p}$: **pysähtymismatka**"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stop",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: mikä pidentää reaktioaikaa? (Väsymys, alkoholi, puhelin.)"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Pysähtymismatkan kaava",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "s_\\text{r} = \\qv{v_0}\\,t_\\text{r}",
+     "f": false
+    },
+    {
+     "math": "s_\\text{j} = \\frac{\\qv{v_0}^2}{2\\qa{a}}"
+    },
+    {
+     "math": "s_\\text{p} = \\qv{v_0}\\,t_\\text{r} + \\frac{\\qv{v_0}^2}{2\\qa{a}}",
+     "main": true
+    },
+    {
+     "p": "$\\qv{v_0}$: alkunopeus ($\\text{m/s}$), $\\qa{a}$: hidastuvuus"
+    },
+    {
+     "p": "Oletukset: vaakasuora tie, vakio hidastuvuus, ilmanvastus jätetään huomiotta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-11/tv",
+     "f": false
+    }
+   ],
+   "notes": "Pinta-alat: suorakulmio on reaktiomatka, kolmio jarrutusmatka. Jarrutusaika on v0 jaettuna hidastuvuudella."
+  },
+  {
+   "type": "tilanne",
+   "id": "nopeus",
+   "title": "Matkat mittakaavassa",
+   "box": "Tilanne",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/scale",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Reaktiomatka **kaksinkertaistuu**."
+    },
+    {
+     "p": "Jarrutusmatka **nelinkertaistuu**."
+    },
+    {
+     "p": "$t_\\text{r} = 1{,}0\\,\\text{s}$, $\\qa{a} = 9{,}0\\,\\text{m/s}^2$, vaakasuora tie, ilmanvastus jätetään huomiotta. Autot eivät ole mittakaavassa.",
+     "f": false
+    }
+   ],
+   "notes": "Teoriakalvo. Kysy: kuinka moninkertaiseksi pysähtymismatka kasvaa? (Lähes kolminkertaiseksi.)"
+  },
+  {
+   "type": "tilanne",
+   "id": "kitka",
+   "title": "Tie pysäyttää auton kitkalla",
+   "box": "Tilanne",
+   "left": [
+    {
+     "fig": "kalvo/brake",
+     "f": false
+    },
+    {
+     "p": "Vaakasuoralla tiellä kitka on ainoa vaakasuora voima, kun ilmanvastus jätetään huomiotta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/brake-fbd"
+    },
+    {
+     "p": "Kun jarrutetaan niin lujaa kuin pito sallii:",
+     "f": "k"
+    },
+    {
+     "math": "\\mu m g = m\\qa{a} \\;\\Rightarrow\\; \\qa{a} = \\mu g",
+     "f": "k"
+    },
+    {
+     "p": "$\\mu$: renkaiden ja tien välinen kitkakerroin",
+     "f": "k"
+    }
+   ],
+   "notes": "Teoriakalvo. Kitkakerroin μ pätee, kun jarrutetaan niin lujaa kuin pito sallii. Kysy: miksi jarrutusmatka on jäällä pidempi?"
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Vilkaisu puhelimeen",
+   "box": "Esimerkki",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Auto ajaa kuivalla, vaakasuoralla tiellä nopeudella $80\\,\\text{km/h}$. Kuljettajan reaktioaika on $2{,}0\\,\\text{s}$ ja auton hidastuvuus $9{,}0\\,\\text{m/s}^2$. Ilmanvastus jätetään huomiotta.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka pitkä on reaktiomatka?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka pitkä on pysähtymismatka?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/phone",
+     "f": false
+    }
+   ],
+   "notes": "Anna 5 minuuttia itse. Ensin yksikkömuunnos, sitten symboliset kaavat."
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk1",
+   "title": "Ratkaisu: vilkaisu puhelimeen",
+   "box": "Ratkaisu",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$\\qv{v_0} = 80\\,\\text{km/h} = \\dfrac{80}{3{,}6}\\,\\text{m/s} \\approx {n:ex-v:4}\\,\\text{m/s}$",
+     "f": false
+    },
+    {
+     "h": "a) Reaktioajan nopeus on vakio",
+     "f": "a"
+    },
+    {
+     "math": "s_\\text{r} = \\qv{v_0}\\,t_\\text{r} = {n:ex-v:4}\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} \\approx {n:ex-sr:2}\\,\\text{m}"
+    },
+    {
+     "h": "b) Vakio hidastuvuus, ilmanvastus jätetään huomiotta"
+    },
+    {
+     "math": "s_\\text{p} = s_\\text{r} + s_\\text{j} = \\qv{v_0}\\,t_\\text{r} + \\frac{\\qv{v_0}^2}{2\\qa{a}}",
+     "main": true
+    },
+    {
+     "math": "s_\\text{p} = {n:ex-sr:4}\\,\\text{m} + \\frac{({n:ex-v:4}\\,\\text{m/s})^2}{2 \\cdot 9{,}0\\,\\text{m/s}^2}"
+    },
+    {
+     "math": "s_\\text{p} = {n:ex-sr:4}\\,\\text{m} + {n:ex-sj:4}\\,\\text{m}"
+    },
+    {
+     "answer": "$s_\\text{r} \\approx {n:ex-sr:2}\\,\\text{m}$, $s_\\text{p} \\approx {n:ex-sp:2}\\,\\text{m}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/phone-dims",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: reaktioajalla 1,0 s pysähtymismatka olisi noin 50 m. Puhelin lisää noin 22 m, vaikka jarrutusmatka on sama."
+  },
+  {
+   "type": "pohdi",
+   "id": "renkaat",
+   "title": "Puolittuuko pysähtymismatka?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Paremmin pitävät renkaat **puolittavat jarrutusmatkan**. Nopeus ja reaktioaika pysyvät samoina, tie on vaakasuora ja ilmanvastus jätetään huomiotta.",
+     "f": false
+    },
+    {
+     "p": "**Ei puolitu.** Renkaat eivät muuta reaktiomatkaa $\\qv{v_0}\\,t_\\text{r}$.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/tyres",
+     "f": false
+    }
+   ],
+   "notes": "Oppilaat vastaavat ensin parille. Kysy lopuksi: mikä lyhentäisi reaktiomatkaa?"
+  },
+  {
+   "type": "pohdi",
+   "id": "vyoton",
+   "title": "Miksi vyötön matkustaja jatkaa eteenpäin?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Auto on törmännyt seinään ja hidastuu.",
+     "f": false
+    },
+    {
+     "p": "Mikään voima ei vielä hidasta vyötöntä matkustajaa: **Newtonin I laki**."
+    },
+    {
+     "p": "Hän pysähtyy vasta osuessaan auton sisustaan, sekunnin sadasosissa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/crash",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: työntääkö jokin matkustajaa eteenpäin? (Ei.)"
+  },
+  {
+   "type": "tilanne",
+   "id": "aika",
+   "title": "Sama nopeuden muutos, eri törmäysaika",
+   "box": "Tilanne",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/vt",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Vyössä matkustaja hidastuu auton rypistyvän keulan mukana."
+    },
+    {
+     "p": "Nopeuden muutos on **sama**, **törmäysaika** $\\Delta t$ on eri."
+    },
+    {
+     "p": "Pyöristetyt esimerkkiarvot.",
+     "f": false
+    }
+   ],
+   "notes": "Teoriakalvo. Lue kuvaajasta: milloin kumpikin alkaa hidastua ja kauanko se kestää?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "voima",
+   "title": "Pidempi aika, pienempi voima",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kun sama matkustaja pysähtyy samasta nopeudesta, **liikemäärän muutos on sama** vyön kanssa ja ilman.",
+     "f": false
+    },
+    {
+     "math": "F_\\text{ka} = \\frac{m\\,\\Delta v}{\\Delta t}",
+     "main": true
+    },
+    {
+     "p": "$F_\\text{ka}$: keskimääräinen voima, $\\Delta t$: törmäysaika"
+    },
+    {
+     "p": "**Turvavyö** ja **turvatyyny** pidentävät aikaa $\\Delta t$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/Ft",
+     "f": false
+    }
+   ],
+   "notes": "Esimerkkiarvot 75 kg ja 50 km/h: liikemäärän muutos noin 1040 kg·m/s. Pinta-alat ovat yhtä suuret. Suurin voima on keskimääräistä suurempi."
+  },
+  {
+   "type": "pohdi",
+   "id": "tyyny",
+   "title": "Voiko turvatyyny korvata turvavyön?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Ei.** Vyö pitää matkustajan paikallaan, ja tyyny toimii yhdessä vyön kanssa."
+    },
+    {
+     "p": "Tyyny pidentää pään ja ylävartalon pysähtymisaikaa."
+    },
+    {
+     "p": "Se jakaa voiman **suurelle alalle**, joten paine kehoon on pienempi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/airbag",
+     "f": false
+    }
+   ],
+   "notes": "Lopuksi: selitä parille liikemäärän avulla, miksi vyö suojaa."
+  }
+ ]
+}

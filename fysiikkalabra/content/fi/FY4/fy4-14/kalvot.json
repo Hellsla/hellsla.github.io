@@ -1,0 +1,140 @@
+{
+  "title": "Ilmanvastus ja putoaminen ilmassa",
+  "calc": {"ex-a-abs": "sqrt((85.0*9.81-2400)**2)/85.0"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 14", "fig": "kalvo/title",
+     "keys": ["Ilmanvastus $\\qf{\\overline{F}_\\text{v}}$ vastustaa liikettä", "**Rajanopeus:** $F_\\text{v} = G$", "Liikeyhtälö $\\overline{G} + \\overline{F}_\\text{v} = m\\overline{a}$"],
+     "notes": "Kysy: miksi hyppääjän nopeus lakkaa kasvamasta, vaikka paino vetää koko ajan alas? Paljasta nuolet: nopeus, paino, ilmanvastus ja kiihtyvyys."},
+
+    {"type": "ennusta", "id": "ennuste-nopeus", "title": "Miten nopeus muuttuu, kun varjoa ei avata?",
+     "left": [
+       {"p": "Hyppääjä lähtee ilman suhteen levosta ja putoaa $40\\,\\text{s}$ vatsa alaspäin. Ilman tiheys pysyy samana.", "f": false},
+       {"options": [{"fig": "fy4-14/pred-line"}, {"fig": "fy4-14/pred-peak"}, {"fig": "fy4-14/pred-levels", "right": true}, {"fig": "fy4-14/pred-flat"}], "f": false},
+       {"p": "**C:** nopeus kasvaa yhä hitaammin ja asettuu vakioksi."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Testaa sitten seuraavalla kalvolla."},
+
+    {"type": "kokeile", "id": "testaa-hyppy", "title": "Testaa: hyppy koneesta", "poster": "kalvo/poster",
+     "notes": "Käynnistä. Kysy ennuste ennen kuin kuvaaja piirtyy loppuun."},
+
+    {"type": "muistiinpano", "id": "ilmanvastus", "title": "Väliaineen vastus: ilmanvastus", "cols": "c46",
+     "left": [
+       {"p": "Ilmassa liikkuvaan kappaleeseen vaikuttaa **ilmanvastus** $\\qf{\\overline{F}_\\text{v}}$.", "f": false},
+       {"p": "Se osoittaa **nopeutta $\\qv{\\overline{v}}$ vastaan**, kun ilma on tyyntä."},
+       {"p": "Se **kasvaa**, kun nopeus ilman suhteen kasvaa."},
+       {"p": "Samalla nopeudella se on suurempi, jos **poikkipinta-ala** on suuri tai muoto huonosti virtaviivainen."}
+     ],
+     "right": [{"fig": "kalvo/drag", "f": false}],
+     "notes": "Kysy: miksi ilmanvastusta ei ole heti hypyn jälkeen? Koneen vauhti jätetään huomiotta."},
+
+    {"type": "tilanne", "id": "vaiheet", "title": "Pudotuksen kolme vaihetta", "cols": "c46",
+     "left": [
+       {"p": "**Alussa** on vain paino: $\\qa{a} = g$.", "f": false},
+       {"p": "**Kiihtyy:** $\\qf{F_\\text{v}}$ kasvaa, joten kokonaisvoima ja kiihtyvyys pienenevät."},
+       {"p": "**Lopulta** $\\qf{F_\\text{v}} = G$: nopeus pysyy vakiona."}
+     ],
+     "right": [{"fig": "kalvo/phases", "f": false}],
+     "notes": "Teoriakalvo. Paino pysyy samana koko ajan. Kysy: miksi nopeus kasvaa yhä, vaikka kiihtyvyys pienenee?"},
+
+    {"type": "muistiinpano", "id": "rajanopeus", "title": "Rajanopeus", "cols": "c46",
+     "left": [
+       {"p": "**Rajanopeudella** ilmanvastus on yhtä suuri kuin paino:", "f": false},
+       {"math": "\\qf{F_\\text{v}} = G = mg", "main": true},
+       {"p": "Silloin $\\Sigma\\overline{F} = \\overline{0}$ ja $\\qa{a} = 0$."},
+       {"p": "Nopeus pysyy **vakiona** (Newtonin I laki)."}
+     ],
+     "right": [{"fig": "kalvo/terminal", "f": false}],
+     "notes": "Korosta: voimia on yhä kaksi, ne ovat vain yhtä suuret ja vastakkaiset."},
+
+    {"type": "ennusta", "id": "ennuste-massa", "title": "Kumpi putoaa lopussa nopeammin?",
+     "left": [
+       {"p": "Samanlainen asento vatsa alaspäin, massa varusteineen $60\\,\\text{kg}$ tai $100\\,\\text{kg}$. Ilma on tyyntä, pudotus pitkä, eikä varjoa avata.", "f": false},
+       {"list": ["**A:** $60\\,\\text{kg}$:n hyppääjä", "**B:** $100\\,\\text{kg}$:n hyppääjä", "**C:** yhtä nopeasti"], "f": false},
+       {"p": "**B:** painavamman rajanopeus on suurempi."}
+     ],
+     "right": [{"fig": "kalvo/masses", "f": false}],
+     "notes": "Pyydä perustelu ehdon $F_\\text{v} = G$ avulla. Kuvaaja näyttää seuraavaksi; testaa myös luvun sivun simulaatiolla."},
+
+    {"type": "tilanne", "id": "kuvaaja", "title": "Massa ja muoto ratkaisevat", "cols": "c46",
+     "left": [
+       {"p": "Raskaamman nopeus ehtii kasvaa suuremmaksi ennen kuin $\\qf{F_\\text{v}} = G$. Vatsa alaspäin mallin arvot ovat noin ${n:sim-vT-60:2}\\,\\text{m/s}$ ja ${n:sim-vT-100:2}\\,\\text{m/s}$.", "f": false},
+       {"p": "**Pää edellä** saman hyppääjän poikkipinta-ala on pienempi ja muoto virtaviivaisempi: rajanopeus on suurempi."}
+     ],
+     "right": [{"fig": "kalvo/vt", "f": false}],
+     "notes": "Teoriakalvo. Alussa käyrät ovat yhtä jyrkät. Kysy: miksi ne eroavat myöhemmin?"},
+
+    {"type": "pohdi", "id": "paperi", "title": "Miksi arkki putoaa hitaammin kuin pallo?",
+     "left": [
+       {"p": "Paperiarkki ja yhtä painava, rutistettu paperipallo pudotetaan ilmassa levosta. Perustele voimien avulla.", "f": false},
+       {"p": "Laaja arkki saa samalla nopeudella **suuremman ilmanvastuksen**."},
+       {"p": "Se kasvaa painon suuruiseksi jo pienellä nopeudella: **rajanopeus on pienempi**."}
+     ],
+     "right": [{"fig": "kalvo/paper", "f": false}],
+     "notes": "Kokeile oikeasti kahdella arkilla. Kysy: mitä tapahtuisi ilman ilmaa?"},
+
+    {"type": "muistiinpano", "id": "liikeyhtalo", "title": "Liikeyhtälö ilmanvastuksen kanssa", "cols": "c46",
+     "left": [
+       {"math": "\\overline{G} + \\overline{F}_\\text{v} = m\\overline{a}", "main": true, "f": false},
+       {"p": "**Putoaa**, suunta alas on positiivinen:"},
+       {"math": "mg - \\qf{F_\\text{v}} = m\\qa{a}", "f": "p"},
+       {"p": "**Nousee**, suunta ylös on positiivinen:"},
+       {"math": "-mg - \\qf{F_\\text{v}} = m\\qa{a}", "f": "n"},
+       {"p": "Nousevan hidastuvuus on suurempi kuin $g$."}
+     ],
+     "right": [{"fig": "kalvo/ylos", "f": false}],
+     "notes": "Ensin kappale, voimakuvio ja positiivinen suunta, sitten yhtälö. Vihreä nuoli on kokonaisvoima, ei erillinen voima."},
+
+    {"type": "ennusta", "id": "ennuste-varjo", "title": "Mitä tapahtuu, kun varjo aukeaa?",
+     "left": [
+       {"p": "Hyppääjä putoaa rajanopeudella tyynessä ilmassa ja avaa varjonsa. Mitä tapahtuu aukeamisen aikana?", "f": false},
+       {"list": ["**A:** hän nousee hetken ylöspäin", "**B:** hän liikkuu alas ja hidastuu", "**C:** hänen nopeutensa alas kasvaa"], "f": false},
+       {"p": "**B:** ilmanvastus on hetken painoa suurempi."}
+     ],
+     "right": [{"fig": "kalvo/opening", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee. Kysy erikseen: mihin kokonaisvoima osoittaa?"},
+
+    {"type": "tilanne", "id": "varjo", "title": "Varjo aukeaa",
+     "cols": "c46",
+     "left": [
+       {"p": "**Aukeamisen aikana** $\\qf{F_\\text{v}} > G$: kokonaisvoima ja $\\qa{\\overline{a}}$ osoittavat **ylös**, nopeus yhä **alas**.", "f": false},
+       {"p": "Nopeus pienenee, joten $\\qf{F_\\text{v}}$ pienenee, kunnes taas $\\qf{F_\\text{v}} = G$."},
+       {"p": "Kuvassa $\\qf{F_\\text{v}} = 3G$. Kerroin riippuu varjosta ja hetkestä."}
+     ],
+     "right": [{"fig": "kalvo/chute", "f": false}],
+     "notes": "Teoriakalvo. Kokonaisvoima kertoo kiihtyvyyden suunnan, ei nopeuden."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Varjo avautuu", "cols": "c46",
+     "left": [
+       {"p": "Hyppääjän massa varusteineen on $85{,}0\\,\\text{kg}$. Eräällä hetkellä varjon auetessa ilmanvastus on $2{,}40\\,\\text{kN}$, ja hyppääjä liikkuu yhä alaspäin.", "f": false},
+       {"p": "**a)** Kuinka suuri on kiihtyvyys?", "f": false},
+       {"p": "**b)** Mihin suuntaan se osoittaa?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex-scene", "f": false}],
+     "notes": "Anna oppilaiden piirtää ensin voimakuvio itse."},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: varjo avautuu", "cols": "c64",
+     "left": [
+       {"p": "$\\qf{F_\\text{v}} = 2{,}40\\,\\text{kN} = 2400\\,\\text{N}$. Vain paino ja ilmanvastus; suunta alas on positiivinen.", "f": false},
+       {"h": "a) Newtonin II laki"},
+       {"math": "mg - \\qf{F_\\text{v}} = m\\qa{a} \\;\\Rightarrow\\; \\qa{a} = \\frac{mg - \\qf{F_\\text{v}}}{m}"},
+       {"math": "\\qa{a} = \\frac{85{,}0\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 - 2400\\,\\text{N}}{85{,}0\\,\\text{kg}} \\approx {n:ex-a:3}\\,\\text{m/s}^2"},
+       {"h": "b) Etumerkki kertoo suunnan"},
+       {"p": "$\\qa{a} < 0$: kiihtyvyys osoittaa **ylös**, hyppääjä hidastuu."},
+       {"answer": "${n:ex-a-abs:3}\\,\\text{m/s}^2$ ylöspäin"}
+     ],
+     "right": [{"fig": "kalvo/ex-fbd", "f": false}],
+     "notes": "Järkevyys: $F_\\text{v}$ on noin ${n:ex-ratio:2}$ kertaa paino, joten kiihtyvyys on noin kaksi kertaa $g$ ylöspäin."},
+
+    {"type": "kokeile", "id": "testaa-varjo", "title": "Testaa: varjo aukeaa", "poster": "kalvo/poster-chute",
+     "notes": "Valitse Laskuvarjo: avataan 20 s kohdalla. Kysy: mihin kokonaisvoima osoittaa heti avaamisen jälkeen?"},
+
+    {"type": "pohdi", "id": "video", "title": "Nouseeko hyppääjä, kun varjo aukeaa?",
+     "left": [
+       {"p": "Videolla hyppääjä näyttää nousevan. Kuvaaja putoaa vielä ilman avattua varjoa. Selitä parille.", "f": false},
+       {"p": "**Ei nouse.** Maahan nähden hän liikkuu koko ajan alas.", "f": "v"},
+       {"p": "Hän vain hidastuu, ja kuvaaja putoaa hänen ohitseen.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/video", "f": false}],
+     "notes": "Lopuksi: piirrä voimakuvio rajanopeudella uudella, pienellä nopeudella varjon varassa."}
+  ]
+}

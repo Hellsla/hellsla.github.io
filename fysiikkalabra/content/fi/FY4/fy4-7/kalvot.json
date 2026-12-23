@@ -1,0 +1,391 @@
+{
+ "title": "Liike-energia, potentiaali­energia ja mekaaninen energia",
+ "calc": {
+  "emek_kJ": "(0.5*68*12**2+68*9.81*25)/1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · luku 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Liike-energia** $E_\\text{k}$",
+    "**Potentiaalienergia** $E_\\text{p}$",
+    "**Mekaaninen energia** $E_\\text{mek}$"
+   ],
+   "notes": "Kysy: miksi kaksi kertaa nopeampi rullalautailija nousee rampissa neljä kertaa korkeammalle?"
+  },
+  {
+   "type": "kokeile",
+   "id": "ramppi-sim",
+   "title": "Kärry rampissa: mitä pylväille tapahtuu?",
+   "poster": "kalvo/poster",
+   "notes": "Aja kerran ilman kitkaa. Kysy: missä kohdassa liike-energia on suurin, missä potentiaalienergia?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Lähtönopeus kolminkertaistuu. Kuinka korkealle kärry nousee?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Nopeudella $v$ kärry nousee korkeudelle $h$. Nyt lähtönopeus on $3v$. Kitkaa ja ilmanvastusta ei ole.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-3"
+      },
+      {
+       "fig": "kalvo/opt-6"
+      },
+      {
+       "fig": "kalvo/opt-9",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-1"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** korkeus $h = \\dfrac{v^2}{2g}$ kasvaa nopeuden neliössä, ja $3^2 = 9$."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testaa sitten simulaatiolla nopeuksilla 1,0 ja 3,0 m/s."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energiat",
+   "title": "Kolme energiaa",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Liike-energia** $E_\\text{k}$ on liikkuvan kappaleen energiaa.",
+     "f": false
+    },
+    {
+     "p": "**Potentiaalienergia** $E_\\text{p}$ on kappaleen asemaan sidottua energiaa. Korkeus mitataan **nollatasosta**."
+    },
+    {
+     "p": "**Mekaaninen energia** on niiden summa:"
+    },
+    {
+     "math": "E_\\text{mek} = E_\\text{k} + E_\\text{p}",
+     "main": true
+    },
+    {
+     "p": "Summa pysyy samana, kun kitkaa ja ilmanvastusta ei ole eikä kappaletta työnnetä tai vedetä."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "notes": "Kysy: mitä mekaaniselle energialle tapahtuu kitkattomassa rampissa?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaavat",
+   "title": "Liike-energia ja potentiaalienergia",
+   "left": [
+    {
+     "p": "Painovoiman potentiaalienergia Maan pinnan lähellä:",
+     "f": false
+    },
+    {
+     "math": "E_\\text{p} = m g h",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "Liike-energia:",
+     "f": "k"
+    },
+    {
+     "math": "E_\\text{k} = \\tfrac{1}{2}\\,m \\qv{v}^2",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$m$",
+       "massa ($\\text{kg}$)"
+      ],
+      [
+       "$h$",
+       "korkeus nollatasosta ($\\text{m}$)"
+      ],
+      [
+       "$g$",
+       "$9{,}81\\,\\text{m/s}^2$"
+      ],
+      [
+       "$\\qv{v}$",
+       "nopeus ($\\text{m/s}$)"
+      ]
+     ],
+     "f": "s"
+    },
+    {
+     "p": "Yksikkö on joule: $\\text{N} \\cdot \\text{m} = \\text{J}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/height",
+     "f": false
+    }
+   ],
+   "notes": "Perustelu: kitkaton kärry nousee korkeudelle v²/(2g), jolloin mgh = ½mv². Kysy, voiko energia olla negatiivinen."
+  },
+  {
+   "type": "pohdi",
+   "id": "massa",
+   "title": "Kaksi kärryä, sama lähtönopeus. Kumpi nousee korkeammalle?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Toisen kärryn massa on $m$, toisen $2m$. Kitkaa ja ilmanvastusta ei ole.",
+     "f": false
+    },
+    {
+     "p": "Molemmat nousevat **yhtä korkealle**: $h = \\dfrac{v^2}{2g}$ ei riipu massasta."
+    },
+    {
+     "p": "Raskaammalla kärryllä on silti **kaksinkertainen energia**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-carts",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ensin arvaukset. Mitä tapahtuisi, jos lähtönopeus olisi 2v? Korkeus 4h."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "nelio",
+   "title": "Liike-energia kasvaa nopeuden neliössä",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$E_\\text{k}$ on verrannollinen **massaan** ja **nopeuden neliöön**.",
+     "f": false
+    },
+    {
+     "math": "\\qv{v} \\to 2\\qv{v} \\;\\Rightarrow\\; E_\\text{k} \\to 4E_\\text{k}",
+     "main": true
+    },
+    {
+     "math": "\\qv{v} \\to 3\\qv{v} \\;\\Rightarrow\\; E_\\text{k} \\to 9E_\\text{k}"
+    },
+    {
+     "p": "Liike-energia ei ole koskaan negatiivinen eikä riipu liikkeen suunnasta."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy4-7/ek-kuvaaja",
+     "f": false
+    }
+   ],
+   "notes": "Lukekaa kuvaajasta: 2,0 m/s ja 4,0 m/s. Kappaleen massa on 1,0 kg."
+  },
+  {
+   "type": "tilanne",
+   "id": "liikenne",
+   "title": "Nopeuden neliö liikenteessä",
+   "left": [
+    {
+     "fig": "kalvo/cars",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/car-bars"
+    },
+    {
+     "p": "$\\left(\\tfrac{70}{50}\\right)^2 \\approx {n:traffic-ratio:2}$: liike-energia on lähes **kaksinkertainen**."
+    }
+   ],
+   "notes": "Kysy: mitä tälle energialle tapahtuu jarrutuksessa tai törmäyksessä?"
+  },
+  {
+   "type": "pohdi",
+   "id": "reitit",
+   "title": "Kolme reittiä samalta korkeudelta. Missä nopeus on alhaalla suurin?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Kitkaa ja ilmanvastusta ei ole, ja kaikki lähtevät levosta.",
+     "f": false
+    },
+    {
+     "p": "**Nopeus on kaikilla sama.** Painovoima on **konservatiivinen voima**: energia riippuu vain korkeudesta, ei reitistä."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/paths",
+     "f": false
+    }
+   ],
+   "notes": "Kysy ennuste ja perustelu ennen paljastusta."
+  },
+  {
+   "type": "tilanne",
+   "id": "palautuuko",
+   "title": "Palautuuko energia liikkeeksi?",
+   "left": [
+    {
+     "fig": "kalvo/spring",
+     "f": false
+    },
+    {
+     "p": "**Jousivoima** on konservatiivinen: energia palaa liike-energiaksi."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/friction"
+    },
+    {
+     "p": "**Kitka** ei ole konservatiivinen: liike-energia muuttuu sisäenergiaksi eikä palaa. Kitkaan ei liity potentiaalienergiaa."
+    }
+   ],
+   "notes": "Muita konservatiivisia: sähkövarausten välinen voima. Myös ilmanvastus ei ole konservatiivinen."
+  },
+  {
+   "type": "tilanne",
+   "id": "nollataso",
+   "title": "Nollataso valitaan",
+   "left": [
+    {
+     "fig": "kalvo/zero",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Kirjan massa on $0{,}50\\,\\text{kg}$."
+    },
+    {
+     "p": "$E_\\text{p}$:n arvo riippuu nollatasosta. Nollatason alapuolella se on **negatiivinen**."
+    },
+    {
+     "p": "**Vain muutoksella $\\Delta E_\\text{p}$ on fysikaalista merkitystä.** Se on kummallakin valinnalla sama."
+    }
+   ],
+   "notes": "Kysy ensin: paljonko kirjan potentiaalienergia on? Vastaus: riippuu siitä, mistä mitataan."
+  },
+  {
+   "type": "kokeile",
+   "id": "kitka-sim",
+   "title": "Lisää pieni kitka. Mitä mekaaniselle energialle käy?",
+   "poster": "kalvo/poster",
+   "notes": "Ennuste ensin. Vertaa katkoviivaa (mekaaninen energia alussa) pylvääseen lopussa."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Lumilautailija rinteessä",
+   "box": "Esimerkki",
+   "left": [
+    {
+     "p": "Lumilautailijan massa varusteineen on $68\\,\\text{kg}$. Kun hän on $25\\,\\text{m}$ rinteen alapään yläpuolella, hänen nopeutensa on $12\\,\\text{m/s}$.",
+     "f": false
+    },
+    {
+     "p": "Kuinka suuri on hänen mekaaninen energiansa? Nollataso on rinteen alapää.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rider",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu", "pen": true,
+   "id": "ratk",
+   "title": "Ratkaisu: lumilautailija",
+   "box": "Ratkaisu",
+   "left": [
+    {
+     "p": "$m = 68\\,\\text{kg}$, $\\ \\qv{v} = 12\\,\\text{m/s}$, $\\ h = 25\\,\\text{m}$",
+     "f": false
+    },
+    {
+     "h": "Mekaaninen energia on liike- ja potentiaalienergian summa"
+    },
+    {
+     "math": "E_\\text{mek} = \\tfrac{1}{2}\\,m \\qv{v}^2 + m g h",
+     "main": true
+    },
+    {
+     "math": "E_\\text{k} = \\tfrac{1}{2} \\cdot 68\\,\\text{kg} \\cdot (12\\,\\text{m/s})^2 = {n:ex-Ek:4}\\,\\text{J}"
+    },
+    {
+     "math": "E_\\text{p} = 68\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\cdot 25\\,\\text{m} = {n:ex-Ep:5}\\,\\text{J}",
+     "f": "p"
+    },
+    {
+     "math": "E_\\text{mek} = {n:ex-Ek:4}\\,\\text{J} + {n:ex-Ep:5}\\,\\text{J} = {n:ex-Emek:5}\\,\\text{J}"
+    },
+    {
+     "answer": "$E_\\text{mek} \\approx {n:emek_kJ:2}\\,\\text{kJ}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rider",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: pyöristetyillä luvuilla noin 5 kJ + 17,5 kJ eli noin 23 kJ. Kaikki suureet ovat SI-yksiköissä."
+  },
+  {
+   "type": "pohdi",
+   "id": "kertaus",
+   "title": "Kertaus: vuoristorata",
+   "left": [
+    {
+     "p": "Kitkattomalla radalla vaunun liike-energia pienenee $30\\,\\text{kJ}$. Mitä tapahtuu potentiaalienergialle ja mekaaniselle energialle?",
+     "f": false
+    },
+    {
+     "p": "$E_\\text{p}$ **kasvaa** $30\\,\\text{kJ}$."
+    },
+    {
+     "p": "$E_\\text{mek}$ **pysyy samana**."
+    },
+    {
+     "p": "Entä oikealla radalla, jossa on kitkaa ja ilmanvastusta?",
+     "f": "q"
+    },
+    {
+     "p": "$E_\\text{mek}$ pienenee: osa muuttuu sisäenergiaksi.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy4/roller-coaster-loop.webp",
+     "alt": "Punainen vuoristoradan silmukka sinistä taivasta vasten.",
+     "f": false
+    }
+   ]
+  }
+ ]
+}
