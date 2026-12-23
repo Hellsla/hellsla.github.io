@@ -1294,7 +1294,7 @@ P &= 0.012\,\text{kg} \cdot 9.81\,\text{m/s}^2 \\
 \end{aligned}
 $$
 **Answer:** The speed is $v \approx 0.15\,\text{m/s}$ and the power $P \approx 17\,\text{mW}$. The results have two significant figures, like the mass and the time.
-**Reasonableness:** The speed is about $3\,\%$ of the final speed of free fall ($4.4\,\text{m/s}$), which corresponds to the ratio of the times $0.45/6.8$. The power is small because the magnet is light and the motion is slow. Unit: $\text{kg} \cdot \text{m/s}^2 \cdot \text{m/s} = \text{W}$.
+**Reasonableness:** The speed is about $7\,\%$ of the average speed in free fall ($2.2\,\text{m/s}$), which corresponds to the ratio of the times $0.45/6.8$. The power is small because the magnet is light and the motion is slow. Unit: $\text{kg} \cdot \text{m/s}^2 \cdot \text{m/s} = \text{W}$.
 
 ### c)
 **Find:** why the magnet falls slowly in the copper tube and what its potential energy becomes
@@ -1308,7 +1308,7 @@ Potential energy is not lost. The eddy currents flow through the resistance of t
 ### d)
 **Find:** the falling time in a slit tube and the effect of turning the magnet
 **Principle:** An eddy current needs a closed path (chapter *Lenz's law and eddy currents*). Lenz's law opposes the change of the flux regardless of the direction of the field.
-**Model answer:** A longitudinal slit cuts the copper rings, so the current cannot circulate around the tube. The eddy currents weaken and flow only as small loops next to the slit. The drag force is small, and the magnet falls almost freely: the falling time is close to $0.45\,\text{s}$, a little over.
+**Model answer:** A longitudinal slit stops the current from circulating all the way around the tube, but the eddy currents do not vanish. Above the magnet the current circulates one way and below it the opposite way, so the current can close along the edges of the slit. Its path becomes only a little longer, so the drag force decreases somewhat: the magnet falls faster than in the intact tube but clearly more slowly than in free fall.
 
 If the magnet is turned the other way round, the flux changes at the same rate, only the direction of the field is the other. The direction of circulation of the induced current changes, but by Lenz's law its field still opposes the change of the flux, so the drag force and the falling time stay the same.
 

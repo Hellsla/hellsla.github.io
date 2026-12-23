@@ -13,7 +13,7 @@
         "fy3-2"
       ],
       "nimi": "Tekeekö kannatteleva voima työtä",
-      "kysymys": "Opiskelija kantaa reppua vaakasuoraan tasaisella nopeudella. Repun painon suuntainen kannatteleva voima on ylöspäin ja liike vaakasuoraan. Tekeekö kannatteleva voima työtä?",
+      "kysymys": "Opiskelija kantaa reppua vaakasuoraan tasaisella nopeudella. Kannatteleva voima on repun painon suuruinen ja osoittaa ylöspäin, ja liike on vaakasuoraa. Tekeekö kannatteleva voima työtä?",
       "choices": [
         {
           "text": "Tekee, koska reppu on painava ja opiskelija väsyy.",

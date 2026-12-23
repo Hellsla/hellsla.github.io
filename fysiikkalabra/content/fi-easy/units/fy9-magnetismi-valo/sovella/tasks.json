@@ -2648,7 +2648,7 @@
           ],
           "criteria": [
             {
-              "text": "Ennustaa, että putoamisaika on selvästi lyhyempi kuin ehjässä putkessa ja lähellä vapaata pudotusta. Rako katkaisee pyörrevirtojen renkaat.",
+              "text": "Ennustaa, että putoamisaika lyhenee vähän. Se on silti selvästi pidempi kuin vapaassa pudotuksessa, koska virrat pääsevät yhä kiertämään seinämässä.",
               "tag": "concept",
               "points": 1
             },
@@ -2663,7 +2663,7 @@
               "points": 1
             },
             {
-              "text": "Toteaa, että ennusteen voi testata mittaamalla putoamisajan ja vertaamalla sitä ehjän putken aikaan. Rakoputkessa todellinen putoamisaika on silti hieman yli $0{,}45\\,\\text{s}$.",
+              "text": "Toteaa, että ennusteen voi testata. Putoamisaika mitataan rakoputkessa, ja sitä verrataan ehjän putken ja muoviputken aikoihin.",
               "tag": "experiment",
               "points": 1
             }
