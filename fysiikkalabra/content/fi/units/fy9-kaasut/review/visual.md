@@ -1,7 +1,7 @@
 VERDICT: PASS
-CONTENT-HASH: 44ee9770f34aec0a
+CONTENT-HASH: 5cc0f2c874c46565
 
-Delta review (23.12.2026) of the suction-pad force diagram (s6 a) and its description, the pressure icon of the recognition chart, pumppu and s3 wording; the rest not re-judged.
+Delta review (23.12.2026) of the s5 b model answer, warm air: the last relation is now two inline formulas, breaking before ≈; the rest not re-judged.
 
 ## Blocking
 None.
@@ -10,7 +10,7 @@ None.
 None.
 
 ## Checked
-- 360 px captures, theory card, s6 (force diagram at reading size: F_p tip touches the lower face, separate from G, labels free), s3, pumppu and manta.
+- s5b-fi-360, -390, -1280: formula fully visible at full size, nothing clipped; breaks before ≈ at 360/390 px, one line at 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
