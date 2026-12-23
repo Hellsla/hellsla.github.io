@@ -1,18 +1,20 @@
-VERDICT: PASS
+VERDICT: FAIL
 CONTENT-HASH: 5b4396256a89fa1d
 
 ## Blocking
+- **A** solutions.md:450 (k7 b, Answer) — "lopussa nopeus on jo pieni. Siksi kiihtyvyys on näinä hetkinä pieni" gives a small speed as the cause of a small acceleration. That is false (acceleration follows from the force, not from the speed), it is the very confusion k1 b corrects (v = 0 at the top, a = 9.81 m/s²), and part b asks for this reason — for example: "kuvaajan mukaan vaahtomuovin voima on iskun alussa ja lopussa pieni. Siksi myös kiihtyvyys on silloin pieni". The rubric criterion is right.
 
 ## Polish
-- tasks.json, intro — it now asks for an assessment of reasonableness, but no criterion in k2–k7 gives a point for it — say that it is not marked separately, or leave as is.
-- solutions.md:450 (k7 b, carried over) — a small speed at the end is not in itself why the acceleration is small — say that the force of the foam is small at the start and the end.
-- solutions.md k7 d (carried over, not re-examined) — F in the work principle is the net stopping force, in c the force of the helmet — say so.
-- k4, statement (carried over) — the block goes "läpi", not "ohi", the light gate.
+- solutions.md:394 (k6 c) — "kahden lähes yhtä suuren luvun erotus": the numbers are 447 and 275; part e says "two large numbers" — use that wording here too.
+- solutions.md:416 (k6 e) — the task asks which method is worth improving; the answer says both. Name one with a reason, for example the video, whose uncertainty (14 %) is the one known.
+- solutions.md k7 d — F in the work principle is the net force, in part c the helmet's force — say so.
+- tasks.json, k4 statement — the block passes "läpi" the light gate, not "ohi".
 
 ## Checked
-- k6 c, tolerance 0.07: own trapezium sum gives 2.462 m/s; the window 2.29–2.63 m/s holds the accepted 2.3–2.6 m/s (deviations 6.5 % and 5.7 %; the old 0.06 left 2.3 out).
-- k6 d, tolerance 0.13: h = v²/(2g) = 0.309 m; 2.3–2.6 m/s gives 0.2696–0.3445 m, inside the window 0.269–0.349 m (the old 0.1 left both ends out).
-- k7 d, tolerance 0.06: 2.4 · 950 = 2280 m/s²; the window 2143–2417 m/s² holds the accepted 2200–2400 m/s² (the old 0.05 left 2400 out) and stays below the limit 2450 m/s², so no accepted value changes the conclusion.
-- Intro: every calculation part has a reasonableness line in its model solution.
-- Delta only: the content hash of commit c6e8d1d572 is d79afe759365990f, the version passed before, so its diff to the present files is the whole change. answers.py and figures.py are unchanged; the rest stands on that PASS and captures were not opened.
-- practice.py check: OK in the packet. Hash the same at the start and the end.
+- Full reading, not a delta: every task, option, rubric and solution in this language, on the text of this hash. Earlier reports had the Blocking item as Polish.
+- Own script: all 20 answers agree within 0.2 %. k2 0.95 m/s², 76 m, 30.4 kN; k3 3.92, 5.0, 2.94 m/s²; k4 0.249 (0.234–0.265); k5 0.60 m/s, 16.2 kJ, 27 kN (from wagon A); k6 70.0 kg, 2.46 m/s, 0.309 m, 0.294 m; k7 5.42 m/s, 603 m/s², 3063 N, 2280 m/s².
+- k7 data agree with each other: the half sine gives 5.44 m/s and 2.44 cm; peak/average 1.55; 25 km/h gives 1.64 times the energy.
+- Osa 1: one correct option in each item; the distractors' reasons are right.
+- Points: 20 + 4 · 15 + 2 · 20 = 120 offered, 70 maximum; criteria sum to each part. Invented data are marked.
+- Figures drawn from the code and the two force-diagram pictures opened: k1 e has one error in each of B–D; k3 has N = G and friction 0.26 G, as ma needs; graphs match the data. Built page not opened.
+- Scope: FY4 only. practice.py check OK. Hash the same at the start and the end.

@@ -5,9 +5,8 @@ CONTENT-HASH: 04130725f75d8bcb
 None.
 
 ## Polish
-- exercises.json (fy4-4-L2-10) — suuruusluokan sääntö on vain ratkaisussa, joten opiskelija näkee sen vasta jälkikäteen — lisää ennen kysymystä: "Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi."
+- exercises/exercises.json:310 (fy4-4-L2-10) — the order-of-magnitude rule is only in the solution, so the student meets it after answering (carried from the previous report). — Add before the question: "Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi."
 
 ## Checked
-- Diff: the reworded rule in the solution matches the factor 1.5, the feedback ("alle 3") and the answer 10^5 N.
-- The factor is far from the boundary, so no student is misled by the convention.
-- Finnish is correct; text-only change, captures not opened.
+- Delta review (packet mode: delta): the diff is empty and the hash equals the previously passed one.
+- No captures opened; no content changed, so the previous judgement stands.

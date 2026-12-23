@@ -1,16 +1,18 @@
-VERDICT: PASS
-CONTENT-HASH: 32d944b17e8bef16
+VERDICT: FAIL
+CONTENT-HASH: dac63e15f3a3c2b3
 
 ## Blocking
+- A — inquiry.json:115 (`howto`: "pisin nuoli on aina tiellä näkyvissä") and assets/sims/fy4/fy4-2/sim.js, `road()`, the velocity arrow (`L = v / vmax * …`, drawn from the cart) — the claim is false: near the edge of the road the longest velocity arrow runs off the canvas and loses its head (seen in the browser). Width 390: v₀ = 0, a = 2, t = 6 s, which is where *Käynnistä* in Koe 1 ends (tip at about x = 654 of 600). Widths 1280 and 390: v₀ = 0, a = −2, t = 6 s, and v₀ = 6, a = −3, t = 6 s (tips at about x = −34 and −49 at 1280). — Keep the whole arrow on the canvas without changing its length ratio (move the tail near an edge, as `motion()` in the fy4-4 sim does, or shorten the common scale). Removing the claim alone leaves the cut arrow. The en and fi-easy texts make the same claim.
 
 ## Polish
-- lesson.md:5 — (carried over, picture not remeasured) the aria-label says the velocity arrow grows equally each time, but the drawn arrows do not grow in equal steps — correct the arrows or drop the claim.
-- inquiry.json:326 — (partly closed: the hint now uses s too) the theory (lesson.md:152) still fits x = At² + Bt + C — say once that the fall distance s is here the position measured downwards.
+- lesson.md, "Putoamiskiihtyvyyden määrittäminen mittauksista" — (carried over) the theory fits x = At² + Bt + C but the data task uses s — say once that s is here the position measured downwards.
 
 ## Checked
-- Delta: the first hint of the data task now writes the equation of position as s = s₀ + v₀t + ½at². It is the right equation, with the same symbols as the prompt's polynomial s = At² + Bt + C, the table and the solution.
-- Term by term: A = ½a, B = v₀, C = s₀; the question about the term ½a leads to a = 2A, as the third hint and the solution say.
-- Own least-squares fit of the nine points: A = 4.884 m/s², B = 0.126 m/s, C = 0.001 m, so a = 9.77 m/s²; the mistake values 4.88 and 10.4 also agree.
-- Only the delta was judged, from the source; the packet has no screenshots and none were opened. The rest stands on the previous PASS.
+- Mode: full. lesson.md, inquiry.json, exit ticket, lesson-answers.py and sim.js read in full.
+- All numbers recomputed: the worked example (9.44 s, 8.72 m/s, rejected −25.4 s), siirto 1.875 m/s², check-2 32 m, the 1 : 3 : 5 distances and every mistake value agree.
+- Own least-squares fit: A = 4.884 m/s², B = 0.126 m/s, C = 0.001 m, so a = 9.77 m/s²; residuals at most 2.4 mm.
+- Simulation: x and v equal v₀t + ½at² and v₀ + at at seven settings on both widths; the experiments isolate t; the tangent ends of Koe 3 are (1.8; 1.8) and (4.2; 16.2).
+- Choices: one right option each, and every distractor is wrong for the reason its feedback gives.
+- New opening picture measured: the arrows grow in nearly equal steps and the distances go about as 1 : 3 : 5 : 7. Earlier polish item closed.
+- Strobe picture measured: gaps 1 : 3 : 5, velocity arrows 1 : 2 : 3, acceleration arrows equal. check-tv and fall-points match their data.
 - Hash the same at the start and the end.
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the judgement above stands; nothing was judged again.

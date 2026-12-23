@@ -5,11 +5,16 @@ CONTENT-HASH: 5b4396256a89fa1d
 None.
 
 ## Polish
-- content/fi-easy/FY4/koe/tasks.json (intro) — the new request to assess reasonableness has no points or criterion of its own — say whether it affects the score.
-- content/fi-easy/FY4/koe/solutions.md (fy4-k4 c) — carried over: the model answer compares relative uncertainties while the hint asks for the change in the coefficient — show the two changes there too.
-- content/fi-easy/FY4/koe/solutions.md (fy4-k7 d) — carried over: $v^2 = 2as$ uses $a$ as a magnitude without saying so — say that $a$ is the magnitude of the deceleration.
+- content/fi-easy/FY4/koe/tasks.json (intro) — the exam claims to cover the whole module, but no item tests buoyancy (fy4-17), falling with air resistance or connected bodies — swap in an item for at least buoyancy.
+- content/fi-easy/FY4/koe/tasks.json (intro) — the reasonableness request earns no points — say whether it affects the score.
+- content/fi-easy/FY4/koe/solutions.md (fy4-k4 c) — the hint asks how much the coefficient changes, the model answer compares relative uncertainties — show both changes (0.010 and 0.005) there.
+- content/fi-easy/FY4/koe/solutions.md (fy4-k6 c, reasonableness) — average force, acceleration and speed re-run the same calculation, so it checks nothing — compare with the flight-time speed (about 2.4 m/s).
+- content/fi-easy/FY4/koe/tasks.json (fy4-k6 e) — 0.49 s is not a whole number of frames at 30 frames per second — state that it is a mean, or use 0.50 s and recompute.
+- content/fi-easy/FY4/koe/tasks.json (fy4-k1 j) — the added definition of impulse (force times time) hands the key relation to the item, unlike the standard version — keep only the definition of momentum.
 
 ## Checked
-- Intro: asking for a brief reasonableness check is a sound habit, and the model solutions already show one for calculations; nothing is disclosed.
-- Tolerances widened slightly (fy4 calc parts read from graphs): fairer to graph reading, demand unchanged.
-- Delta review of the changes since c6e8d1d572; the rest rests on the earlier PASS.
+- Full reading, not a delta: all tasks, parts, options, rubric, every solution, answers.py and figure code; hash unchanged at the end.
+- Ten choice items test concepts with real misconception distractors; no statement or task figure gives away an answer, and source notes of example data are not shown on the page.
+- Osa 2 and 3 rise in demand, ask for graphs, force diagram drawn alone, uncertainty, explanation and judgement; diagrams precede equations; rubrics are observable; workload fits 120 minutes.
+- Task figures (graphs A–D, diagrams A–D, impulse, helmet pulse) viewed at 390 px: legible, one recognisable error per distractor; no page overflow.
+- Easy Finnish explains hard words without changing the physics, points or demand (except the note on k1 j).

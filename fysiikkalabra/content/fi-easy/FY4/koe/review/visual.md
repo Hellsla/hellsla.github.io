@@ -1,17 +1,20 @@
-VERDICT: PASS
+VERDICT: FAIL
 CONTENT-HASH: 5b4396256a89fa1d
 
 ## Blocking
-(none)
+- [Major] "Kokeen osat" box (lang/fi-easy.json, exam "max" string) — "mutta kaikki tehtävät eivät lasketa" is ungrammatical — a plain error in the exam's key instruction, on a page meant for readers who need easy Finnish — write "Kaikkia tehtäviä ei lasketa mukaan." as its own sentence (shared file: check the other courses' easy exams too).
 
 ## Polish
-- [Minor] k6 force-plate graph (carried, not re-checked): the “+” and “−” area marks are small — enlarge to label size.
-- [Minor] solutions.md, k2 c "Hyväksytään myös" (carried, not re-checked): range "75–77 m" breaks after the dash — keep it in one LaTeX span.
+- [Minor] k4 a first tick at 390 px: "(" ends a line and the formula starts the next — drop the brackets.
+- [Minor] rubric and model answers: ranges such as "75–77 m" and "0–8 s" may break at the dash — keep each in one LaTeX span.
+- [Minor] k7 b first tick: hint "Δt = 9,0 ms." repeats the tick — drop it.
+- [Minor] k1 e figure D: label N touches its arrow — move the label clear.
+- [Minor] stacked unit fractions in the Sijoitus rows are very small at 390 px — write the unit once on the result.
 
 ## Checked
-- Targeted check at the coordinator's request, not a full review: only the spots changed in `git diff c6e8d1d572`. Figures and the rest of the page were not reopened; they rest on the previous PASS.
-- Own captures at 390 and 1280 px from the built preview/ (details opened; not screenshot.py): intro with the new assessment sentence. The tolerance changes have no visible text.
-- Changed spots render; nothing clipped or overflowing, page width 390 px, no .katex-error or script errors.
+- Full reading of the whole page (not a delta), own Playwright captures of preview/ (not screenshot.py): 390 px top to bottom, every box open, multiple choice committed where present.
+- All seven figures also enlarged.
+- 1280 px: whole page at reduced scale, for layout only (not proofread there). No .katex-error, page width equals viewport, no script errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

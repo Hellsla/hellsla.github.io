@@ -1,17 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 67f1391882d20ac0
+CONTENT-HASH: c8488d1ba3ab19a8
 
 ## Blocking
 
 ## Polish
-- inquiry.json, check-1 feedbacks — the prompt now has a compressed spring, but the feedback says "stretched spring" and "depends only on the stretch" (C: the energy argument is unchanged) — for example "a compressed spring", "depends only on how much the spring is deformed".
+- inquiry.json:508 and 520 — check-1 asks about a compressed spring, but the feedback speaks of a "stretched spring" and "the stretch of the spring" (C: the energy argument holds) — "a compressed spring", "depends only on how much the spring is deformed".
+- lesson.md, "A conservative force returns the energy" — "a frictionless object ... falls straight down" leaves out air resistance, which only the figure description below excludes (C) — "without friction or air resistance".
 
 ## Checked
-- Transfer task recomputed with own formula: (60/3.6)²/(2·9.81) = 14.158 m; the key 14.16, the solution 14.2 → 14 m (two figures, like 60 km/h) and the 2 % band (13.9–14.4 m) agree.
-- Mistakes: 60²/(2g) = 183.5 (no conversion) and v²/g = 28.32 (no ½) match their feedback and lie outside the band. Hints: 16.7 m/s.
-- Reasonableness: 14.2 m / 3 m ≈ 4.7 storeys, about the fifth; 17²/20 = 14.45 ≈ 14.
-- pr-nousu feedback: 3.0/9.81 = 0.306 s, 9.0/19.62 = 0.459 m. The new ending no longer gives away the ramp result, and the next activity is the ramp prediction, as it says.
-- lesson-answers.py gives the same three values; no 50 km/h value of the old task is left (50 → 70 km/h in the theory is another example).
-- Hero description (lesson.md, figures.json): v/2 at 3/4 h, "the first three quarters of the rise", is right: v² falls to a quarter.
-- check-1 with a spring gun: elastic energy returns as kinetic energy; one correct option.
-- Only the changes since the last PASS were judged; the rest stands on that report. Hash the same at the start and the end.
+- Full reading at the coordinator's request, although the packet's mode is none: lesson.md, inquiry.json, exit ticket, meta, figure texts, sim code and strings. The exercise set was not judged.
+- Derivation: h = v²/(2g) for the throw and for the ramp (g sin α, distance times sin α), then mgh = ½mv². Conditions near Earth, no friction and only weight or spring force doing work are stated.
+- Conservative force, zero level and "only the change matters" agree across theory, summary, options and exit ticket; friction gives internal energy, never "heat".
+- Recomputed: rises 0.459 and 1.83 m, retrieval mistakes 0.92, 0.31, 0.15; car 50 kJ (648, 1296, 18 kJ); transfer 14.16 m (183.5; 28.3); check-2 0.50 kg (0.25; 2.0); (70/50)² = 1.96.
+- Book 8.8, 3.9 and 4.9 J; snowboarder 4896 + 16 677 = 21 573 J, 22 kJ.
+- Simulation run in the browser, 8 settings, against my own formulas and a step-by-step integration: h 0.051, 0.204, 0.459 m; 0.459 m and 3.0 m/s on both ramps; with friction 0.378 m, 2.41 m/s, 2.91 J.
+- Experiments: each varies one parameter, the others are locked, and the measured keys exist. The 16 J scale and the ramp height hold the largest run.
+- Every choice item has exactly one right option; distractor feedback is right.
+- Figures: hero v/2 at 3/4 h, h : 4h, the parabola points, the energy scales and the ball graph match their numbers.
+- Hash the same at the start and the end.

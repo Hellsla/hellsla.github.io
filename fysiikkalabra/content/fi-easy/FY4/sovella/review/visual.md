@@ -5,15 +5,16 @@ CONTENT-HASH: 9b89414aa97646f2
 (none)
 
 ## Polish
-- [Minor] task 3 e: "laskujen toistaminen" can be read as repeating calculations, especially after "laskutehtävissä" in the intro — "mäenlaskujen toistaminen".
-- [Minor] solutions (task 1 b, task 3 e; carried, not re-checked): "- " lists show as hyphen lines — use real markdown lists.
-- [Minor] "Pisteytä oma vastauksesi · enintään … p" (carried, not re-checked): may wrap between number and p at 390 px — non-breaking space.
-- [Minor] task 1 b skier figure (carried, not re-checked): label G_x sits on the box outline — move it outward.
+- [Minor] model answers (task 1 b, task 3 e): "- " lists show as hyphen lines — use real markdown lists.
+- [Minor] task 1 b skier figure: label G_x sits on the box outline — move it outward.
+- [Minor] task 2 "Hyväksytään myös" quotes the tick as "yksikköineen", the tick itself reads "yksiköineen" — make lang/ use "yksikköineen".
+- [Minor] for science: task 3 "Yleisiä virheitä" blames c-kohta for a wrong km/h conversion, but c has none — point it to b.
+- [Minor] "Pisteytä oma vastauksesi · enintään … p" wraps before "p" at 390 px — non-breaking space.
 
 ## Checked
-- Targeted check at the coordinator's request, not a full review: only the spots changed in `git diff c6e8d1d572`. Figures and the rest of the page were not reopened; they rest on the previous PASS.
-- Own captures at 390 and 1280 px from the built preview/ (details opened; not screenshot.py): intro sentence, task 3 e question, "Hyväksytään myös" with "yksikköineen".
-- Changed spots render; nothing clipped or overflowing, page width 390 px, no .katex-error or script errors.
+- Full reading of the whole page (not a delta), own Playwright captures of preview/ (not screenshot.py): 390 px top to bottom, every box open, multiple choice committed where present.
+- All five figures also enlarged: (t, v) graph, skier diagram, slope diagram, (v, a) graph, collision before/after.
+- 1280 px: whole page at reduced scale, for layout only (not proofread there). No .katex-error, page width equals viewport, no script errors.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 5 · accessibility 4
