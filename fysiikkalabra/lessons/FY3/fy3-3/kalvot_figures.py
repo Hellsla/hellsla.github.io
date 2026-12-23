@@ -176,7 +176,7 @@ def vessel():
     _thermometer(f, 430, 90, 370, 220)
     f.tex(155, 105, "p", "middle", INK, 52)
     f.tex(495, 140, r"\theta", "middle", INK, 52)
-    f.tex(135, 420, r"\text{vesi}", "middle", INK, 40, 90)
+    f.tex(122, 420, r"\text{vesi}", "middle", INK, 40, 90)
     return crop(f.svg(), 70, 30, 470, 440)
 
 

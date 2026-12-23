@@ -203,11 +203,8 @@ def pump_example():
 
 
 def pump_example_a():
-    svg = pump_example()
-    f = Fig("k35-exa", 540, "", size=42)
-    f.tex(490, 60, r"\text{a)}", "middle", INK, 52, 90)
-    label = re.search(r"<foreignObject.*</foreignObject>", f.svg(), re.S)[0]
-    return svg.replace("</svg>", label + "\n</svg>")
+    """The same picture on the solution slide, with its own ids."""
+    return pump_example().replace("k35-ex", "k35-ex-a")
 
 
 FIGURES = {"pump-example-a": pump_example_a, "title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,

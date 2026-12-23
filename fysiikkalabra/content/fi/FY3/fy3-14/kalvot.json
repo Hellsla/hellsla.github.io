@@ -260,7 +260,7 @@
    "pen": false,
    "left": [
     {
-     "p": "Kalorimetrissä on $0{,}250\\,\\text{kg}$ vettä ($24{,}0\\,{}^\\circ\\text{C}$). Veteen pudotetaan $0{,}040\\,\\text{kg}$ jäätä ($-8{,}0\\,{}^\\circ\\text{C}$). Kalorimetri ja ympäristö eivät ota lämpöä.",
+     "p": "Kalorimetrissä on $0{,}250\\,\\text{kg}$ vettä, jonka lämpötila on $24{,}0\\,{}^\\circ\\text{C}$. Veteen pudotetaan $0{,}040\\,\\text{kg}$ jäätä, jonka lämpötila on $-8{,}0\\,{}^\\circ\\text{C}$. Kalorimetri ja ympäristö eivät ota lämpöä.",
      "f": false
     },
     {
