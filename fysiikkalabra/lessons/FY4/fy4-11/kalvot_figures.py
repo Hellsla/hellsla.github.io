@@ -287,7 +287,7 @@ def speed_graph():
     ax.line([(0, v), (0.10, 0)], VELOCITY, 4)
     ax.line([(0, v), (0.09, v), (0.10, 0)], COPPER, 4)
     f.tex(ax.X(0.004), ax.Y(17.2), r"\text{ilman vyötä: }\Delta t = 0{,}010\,\text{s}", "start", COPPER, 30, 470)
-    f.tex(ax.X(0.003), ax.Y(1.8), r"\text{vyössä: }\Delta t = 0{,}10\,\text{s}", "start", VELOCITY, 30, 300)
+    f.tex(ax.X(0.003), ax.Y(1.8), r"\text{vyössä: }\Delta t = 0{,}10\,\text{s}", "start", VELOCITY, 30, 420)
     return f.svg()
 
 
@@ -310,5 +310,15 @@ def force_graph():
     return f.svg()
 
 
-FIGURES = {"scale": scale, "vt": speed_graph, "Ft": force_graph, "title": title, "start": start, "speeds": speeds, "stop": stop, "brake": brake_scene, "brake-fbd": brake_fbd,
+def stop_graph():
+    """The page's (t,v) figure with a wider box for its last tick label, so that it does not wrap."""
+    svg = page.tv()
+    def rep(m):
+        if " + t_" not in m[0]: return m[0]
+        x, w = float(m[1]), float(m[2])
+        return m[0].replace(f'x="{m[1]}"', f'x="{x - w / 4:g}"', 1).replace(f'width="{m[2]}"', f'width="{w * 1.5:g}"', 1)
+    return re.sub(r'<foreignObject x="([\d.-]+)" y="[\d.-]+" width="([\d.]+)"(?:(?!</foreignObject>).)*</foreignObject>', rep, svg, flags=re.S)
+
+
+FIGURES = {"tv": stop_graph, "scale": scale, "vt": speed_graph, "Ft": force_graph, "title": title, "start": start, "speeds": speeds, "stop": stop, "brake": brake_scene, "brake-fbd": brake_fbd,
            "phone": phone, "phone-dims": phone_dims, "tyres": tyres, "crash": crash, "airbag": airbag}

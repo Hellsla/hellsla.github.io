@@ -5,6 +5,7 @@ import math
 import re
 import pathlib
 import importlib.util
+import figlib
 from figlib import (Fig, Axes, fi, INK, MUTED, WHITE, RULE, METAL_EDGE, ALUMINIUM, IRON, SAND, SAND_LIGHT, GOOD, GOOD_LIGHT,
                     GLASS, ICE, WATER, WATER_LIGHT, HEAT, HEAT_LIGHT, COLD, COLD_LIGHT, n)
 
@@ -14,6 +15,7 @@ page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
 
 def _widen(svg, text, w, dx=0, dy=0):
     """The label holding `text` in a page figure: a wider box (so it does not wrap when enlarged), moved by dx, dy."""
+    text = figlib.TEXTS.get(text, text)
     for m in re.finditer(r'<foreignObject x="([\d.-]+)" y="([\d.-]+)" width="([\d.]+)"[^>]*>(?:(?!</foreignObject>).)*</foreignObject>', svg):
         if text in m[0]:
             x = float(m[1]) - (w - float(m[3])) / 2 if "justify-content:center" in m[0] else float(m[1])

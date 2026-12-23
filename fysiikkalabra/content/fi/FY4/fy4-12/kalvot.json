@@ -25,7 +25,7 @@
        {"math": "x_\\text{A}(t) = x_\\text{B}(t)", "main": true},
        {"p": "**Ohitus:** takana kulkeva tavoittaa edellä kulkevan ja menee ohi."}
      ],
-     "right": [{"fig": "kalvo/tilanne", "f": false}],
+     "right": [{"fig": "kalvo/tilanne", "crop": "4 0 600 420", "f": false}],
      "notes": "Kuvassa A ja B liikkuvat vastakkain tasaisesti. Kysy: miten välimatka muuttuu ennen kohtaamista?"},
 
     {"type": "tilanne", "id": "kuvaaja", "title": "Kohtaaminen kuvaajassa", "cols": "c46",
@@ -45,7 +45,7 @@
        {"math": "x = x_0 + \\qv{v_0}\\, t + \\tfrac12\\, \\qa{a}\\, t^2", "main": true},
        {"p": "Liike on **suoraviivaista**. Kohtaamishetki saadaan yhtälöstä $x_\\text{A}(t) = x_\\text{B}(t)$, paikka sijoittamalla $t$ paikkafunktioon."}
      ],
-     "right": [{"fig": "kalvo/types", "f": false}],
+     "right": [{"fig": "kalvo/types", "crop": "30 27 480 400", "f": false}],
      "notes": "Jos toinen kappale kiihtyy, yhtälö on toisen asteen yhtälö. Negatiivinen juuri on ennen lähtöä eikä kuulu tilanteeseen."},
 
     {"type": "ennusta", "id": "ennuste-ohitus", "title": "Kumpi on ohitushetkellä nopeampi?",

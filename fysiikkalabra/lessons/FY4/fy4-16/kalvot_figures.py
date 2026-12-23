@@ -2,6 +2,7 @@
 person, canopy, sled) are the page's own (figures.py); forces are FBDs (scripts/fbd.py) with lengths to scale."""
 import math
 import pathlib
+import re
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, RULE, ICE_EDGE, COLD, COLD_LIGHT, GOOD, n
 from fbd import FBD, VELOCITY
@@ -182,7 +183,10 @@ def friction_work():
 
 def example_fbd():
     """The page's force diagram of the worked example alone (the right half of its figure)."""
-    return page_crop(page.esimerkki(), 314, 40, 252, 338)
+    # the left half's labels and the heading are left out: the crop would only cut them
+    svg = re.sub(r'<foreignObject x="([\d.-]+)" y="([\d.-]+)".*?</foreignObject>',
+                 lambda m: m[0] if float(m[1]) > 300 and float(m[2]) > 20 else "", page.esimerkki(), flags=re.S)
+    return page_crop(svg, 314, 40, 252, 338)
 
 
 def masses():

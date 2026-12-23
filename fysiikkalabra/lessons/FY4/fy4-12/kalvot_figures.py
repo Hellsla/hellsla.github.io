@@ -6,6 +6,7 @@ import pathlib
 import importlib.util
 from figlib import Fig, Axes, INK, MUTED, WHITE, METAL_EDGE, GOOD, GOOD_LIGHT, SAND, SAND_DARK, HOT, COLD, n
 import herolib as H
+import figlib
 
 _spec = importlib.util.spec_from_file_location("fy412_page_figures", pathlib.Path(__file__).with_name("figures.py"))
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
@@ -160,7 +161,7 @@ def tilanne():
 
 def overtake():
     """The page's figure with the word "lähtö" lifted off the graphs."""
-    return _widen(page.kaava(), r"\text{lähtö}", 110, 0, -55)
+    return _widen(page.kaava(), r"\text{%s}" % figlib.TEXTS.get("lähtö", "lähtö"), 110, 0, -55)
 
 
 def gap():

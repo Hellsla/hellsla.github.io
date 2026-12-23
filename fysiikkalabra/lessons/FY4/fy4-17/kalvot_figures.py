@@ -1,12 +1,18 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures and
 force diagrams (scripts/fbd.py): velocity blue, force red, acceleration orange; water and materials as in figures.py."""
 import re
+import figlib
 from figlib import Fig, INK, MUTED, WHITE, SAND, GRAIN, GLASS, COLD, WATER, WATER_LIGHT, ALUMINIUM, IRON, ICE, METAL_EDGE, n
 from fbd import FBD, FORCE
 import herolib as H
 from herolib import grad
 
 FN = r"\overline{F}_\text{noste}"
+
+
+def place(fi, other):
+    """A force label's place: `other` when "noste" is translated to a longer word (the arrows stay where they are)."""
+    return fi if figlib.TEXTS.get("noste", "noste") == "noste" else other
 
 
 def crop(svg, x, y, w, h):
@@ -103,7 +109,7 @@ def depth():
     """Same rigid metal cube on a thread at two depths; the same three forces, so the same buoyancy."""
     f = Fig("kal-depth", 430, "Sama metallikuutio langassa kahdella syvyydellä. Molemmissa voimakuvioissa paino alas sekä jännitysvoima ja noste ylös, "
             "samanpituisina kuvioiden välillä.", width=750, size=34)
-    tank(f, 30, 40, 330, 370, 90, "kal-d-w")
+    tank(f, 30, 40, place(330, 310), 370, 90, "kal-d-w")
     for x, y, lab in ((100, 130, "1"), (240, 300, "2")):
         f.line(x + 30, 20, x + 30, y, INK, 3)
         f.rect(x, y, 60, 60, ALUMINIUM, INK, 3, 3)
@@ -137,7 +143,7 @@ def states():
         d.force("G", (0, -Gn), (ox + 100, 300), "gravity", lab=(38, -6))
         d.force("F_noste", (0, Fn), (ox + 78, 322), "buoyancy", tex=FN, lab=(-36 if ox == 0 else -24, 24), push=True)
         d.draw()
-        f.tex(ox + 100, 512, rel, "middle", INK, 30, 190)
+        f.tex(ox + 100, 512, rel, "middle", INK, place(30, 26), 190)
     f.line(200, 40, 200, 520, "#c9c2b2", 2, "6 6"); f.line(400, 40, 400, 530, "#c9c2b2", 2, "6 6")
     return f.svg()
 

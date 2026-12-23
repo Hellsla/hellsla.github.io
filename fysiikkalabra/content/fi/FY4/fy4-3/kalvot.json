@@ -28,8 +28,8 @@
      "notes": "Kysy jokaisesta kuvasta: mikä kappale vaikuttaa mihin?"},
 
     {"type": "tilanne", "id": "curling", "title": "Curlingkivi irrotuksen jälkeen",
-     "left": [{"fig": "fy4-3/curling", "crop": "14 100 276 185", "f": false}],
-     "right": [{"fig": "fy4-3/curling", "crop": "316 50 250 240"}, {"p": "Kitka hidastaa kiveä **hyvin vähitellen**."}],
+     "left": [{"fig": "kalvo/curling-scene", "crop": "14 100 276 185", "f": false}],
+     "right": [{"fig": "kalvo/curling-fbd", "crop": "316 50 250 240"}, {"p": "Kitka hidastaa kiveä **hyvin vähitellen**."}],
      "notes": "Paino ja jään tukivoima kumoavat toisensa. Kitkan nuoli on piirretty selvyyden vuoksi todellista pidemmäksi."},
 
     {"type": "muistiinpano", "id": "laki1", "title": "Newtonin I laki eli jatkavuuden laki", "cols": "c64",
@@ -39,7 +39,7 @@
        {"p": "Voimaa tarvitaan liikkeen **muuttamiseen**, ei sen ylläpitämiseen."},
        {"p": "**Inertia** eli hitaus: kappaleen taipumus säilyttää liiketilansa."}
      ],
-     "right": [{"fig": "fy4-3/auto", "crop": "325 72 245 208", "f": false}, {"p": "Auto ajaa tasaisella nopeudella. Vierimisvastus jätetään huomiotta.", "f": false}],
+     "right": [{"fig": "kalvo/auto-fbd", "crop": "325 72 245 208", "f": false}, {"p": "Auto ajaa tasaisella nopeudella. Vierimisvastus jätetään huomiotta.", "f": false}],
      "notes": "Kysy: mitä tapahtuu, jos ilmanvastus on suurempi kuin eteenpäin vievä voima?"},
 
     {"type": "pohdi", "id": "pyora", "title": "Poljet, lakkaat ja pysähdyt. Kuluiko liikkeen voima loppuun?",
@@ -99,7 +99,7 @@
        {"p": "Kone lentää vaakasuoraan suoraan eteenpäin tasaisella nopeudella $850\\,\\text{km/h}$. Kumpikin kahdesta suihkumoottorista työntää ilmaa ja palokaasuja taaksepäin $48\\,\\text{kN}$:n voimalla.", "f": false},
        {"p": "Kuinka suuri on koneeseen kohdistuva ilmanvastus?", "f": false}
      ],
-     "right": [{"fig": "fy4-3/kone", "crop": "30 100 252 160", "f": false}]},
+     "right": [{"fig": "kalvo/kone-scene", "crop": "30 10 252 330", "f": false}]},
 
     {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: matkustajakone", "box": "Ratkaisu", "cols": "c64",
      "left": [
@@ -109,7 +109,7 @@
        {"math": "\\qf{F_\\text{v}} = 2 \\cdot 48\\,\\text{kN} = {n:ex-Fv-kN:2}\\,\\text{kN}"},
        {"answer": "Ilmanvastus on ${n:ex-Fv-kN:2}\\,\\text{kN}$, ja se osoittaa taaksepäin."}
      ],
-     "right": [{"fig": "fy4-3/kone", "crop": "300 74 262 200", "f": false}],
+     "right": [{"fig": "kalvo/kone-fbd", "crop": "300 74 262 200", "f": false}],
      "notes": "Nopeuden arvoa ei tarvita: riittää, että se ei muutu. Pystysuunnassa nostovoima ja paino kumoavat toisensa."},
 
     {"type": "pohdi", "id": "astronautti", "title": "Astronautti työntää työkalupakin irti. Mitä sitten?",

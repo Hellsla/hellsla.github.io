@@ -54,7 +54,7 @@
        {"p": "$\\qf{F_\\text{noste}} > \\qf{G}$: kokonaan veden alla oleva kappale **nousee**."},
        {"p": "$\\qf{F_\\text{noste}} = \\qf{G}$: levossa oleva kappale **kelluu** osittain upoksissa."}
      ],
-     "right": [{"fig": "kalvo/states", "f": false}],
+     "right": [{"fig": "kalvo/states", "crop": "-15 0 600 540", "f": false}],
      "notes": "Nousevan kappaleen noste pienenee, kun se työntyy pinnan yläpuolelle, kunnes se on painon suuruinen. Uppoavan ja nousevan kuvat ovat hetkeltä, jolloin veden vastus on pieni."},
 
     {"type": "tilanne", "id": "kelluva", "title": "Kuinka suuri osa on veden alla?", "cols": "c46",
