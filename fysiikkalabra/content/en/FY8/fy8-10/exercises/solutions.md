@@ -329,7 +329,7 @@ $$
 
 $$, so $E_\text{B} = 0.585365 \cdot 931.5\,\text{MeV} = 545.27\,\text{MeV}$ and $\dfrac{E_\text{B}}{A} = \dfrac{545.27\,\text{MeV}}{62} = 8.7946\,\text{MeV}$.
 
-The others in the same way: ${}^{4}\text{He}$ $0.030377\,\text{u}$, $28.30\,\text{MeV}$, $7.074\,\text{MeV}$; ${}^{12}\text{C}$ $0.098940\,\text{u}$, $92.16\,\text{MeV}$, $7.680\,\text{MeV}$; ${}^{20}\text{Ne}$ $0.172460\,\text{u}$, $160.6\,\text{MeV}$, $8.032\,\text{MeV}$; ${}^{40}\text{Ca}$ $0.367209\,\text{u}$, $342.1\,\text{MeV}$, $8.551\,\text{MeV}$; ${}^{120}\text{Sn}$ $1.095598\,\text{u}$, $1020.5\,\text{MeV}$, $8.505\,\text{MeV}$; ${}^{138}\text{Ba}$ $1.243483\,\text{u}$, $1158.3\,\text{MeV}$, $8.394\,\text{MeV}$; ${}^{238}\text{U}$ $1.934202\,\text{u}$, $1801.7\,\text{MeV}$, $7.570\,\text{MeV}$.
+The others in the same way: ${}^{4}\text{He}$ $0.030377\,\text{u}$, $28.30\,\text{MeV}$, $7.074\,\text{MeV}$; ${}^{12}\text{C}$ $0.098940\,\text{u}$, $92.16\,\text{MeV}$, $7.680\,\text{MeV}$; ${}^{20}\text{Ne}$ $0.172460\,\text{u}$, $160.6\,\text{MeV}$, $8.032\,\text{MeV}$; ${}^{40}\text{Ca}$ $0.367209\,\text{u}$, $342.1\,\text{MeV}$, $8.551\,\text{MeV}$; ${}^{120}\text{Sn}$ $1.095598\,\text{u}$, $1020.5\,\text{MeV}$, $8.505\,\text{MeV}$; ${}^{138}\text{Ba}$ $1.243483\,\text{u}$, $1158.3\,\text{MeV}$, $8.394\,\text{MeV}$; ${}^{238}\text{U}$ $1.934203\,\text{u}$, $1801.7\,\text{MeV}$, $7.570\,\text{MeV}$.
 
 Order from smallest to largest: ${}^{4}\text{He}$, ${}^{238}\text{U}$, ${}^{12}\text{C}$, ${}^{20}\text{Ne}$, ${}^{138}\text{Ba}$, ${}^{120}\text{Sn}$, ${}^{40}\text{Ca}$, ${}^{62}\text{Ni}$.
 
