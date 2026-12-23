@@ -256,7 +256,7 @@
       "unit": "Wh",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 12.6, "feedback": "Sait saman tuloksen kuin opiskelija. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."},
+        {"value": 12.6, "feedback": "Sait saman tuloksen kuin oppilas. Etsi hänen päättelystään kohta, joka ei pidä, ja laske se uudelleen."},
         {"value": 11.1, "feedback": "Tämä on akun lähdejännitettä vastaava energia. Kysyttiin resistanssien sisäenergiaksi muuttuvaa osaa."}
       ]
     },

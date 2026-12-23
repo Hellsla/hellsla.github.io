@@ -256,7 +256,7 @@
       "unit": "Wh",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 12.6, "feedback": "Sait saman tuloksen kuin opiskelija. Missä hänen virheensä on? Laske uudelleen."},
+        {"value": 12.6, "feedback": "Sait saman tuloksen kuin oppilas. Missä hänen virheensä on? Laske uudelleen."},
         {"value": 11.1, "feedback": "Tämä energia menee akkuun. Kysytään resistanssien sisäenergiaksi muuttuvaa osaa."}
       ]
     },
