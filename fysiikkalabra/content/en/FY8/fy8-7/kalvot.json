@@ -1,0 +1,156 @@
+{
+  "id": "fy8-7",
+  "title": "Lasers and quantum structures",
+  "calc": {
+    "pulse_keV": "6.626e-34*2.998e8/650e-9/1.602e-19",
+    "r650": "1.0e-3*650e-9/(6.626e-34*2.998e8)/1e15",
+    "r405": "1.0e-3*405e-9/(6.626e-34*2.998e8)/1e15",
+    "ex_J": "2.10*1.602",
+    "ex_lam": "6.626e-34*2.998e8/(2.10*1.602e-19)*1e9",
+    "ex_rate": "3.0e-3/(2.10*1.602e-19)/1e15",
+    "hc": "6.626e-34*2.998e8/1e-25"
+  },
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · Chapter 7", "fig": "kalvo/title",
+     "keys": ["**Stimulated** emission", "**Population inversion** and mirrors", "Size and colour of a **quantum dot**"],
+     "notes": "Reveal the concepts one at a time."},
+
+    {"type": "pohdi", "id": "ilmio", "title": "Why does laser light stay narrow?", "cols": "c46",
+     "left": [
+       {"p": "The light of a laser pointer shows on the wall as a small bright dot.", "f": false},
+       {"p": "The light of a torch spreads into a large dim patch, although its power is many times greater.", "f": false},
+       {"p": "**What makes the beam of a laser narrow and monochromatic?**", "f": false}
+     ],
+     "right": [{"img": "pics/fy8/fy8-7-hero.webp", "alt": "The narrow red beam of a laser pointer and the wide beam of a torch on the same screen.", "f": false}],
+     "notes": "Collect guesses; the question is returned to at the end. Only low-power lasers are used at school, and nobody looks into the beam or its mirror reflection or points it at people."},
+
+    {"type": "muistiinpano", "id": "tapahtumat", "title": "Atom and photon: three events", "cols": "c46",
+     "left": [
+       {"p": "**Absorption:** an atom receives a photon whose energy is the difference of the levels and moves to a higher level."},
+       {"p": "**Spontaneous emission:** an excited atom emits a photon by itself in a random direction."},
+       {"p": "**Stimulated emission:** an incoming photon, $hf = E_2 - E_1$, makes an excited atom emit a second photon with **the same energy, direction and phase**."}
+     ],
+     "right": [{"fig": "fy8-7/processes", "f": false}],
+     "notes": "The incoming photon is not absorbed in stimulated emission: it continues on its way. The energy of the new photon comes from the excited atom."},
+
+    {"type": "pohdi", "id": "pulssi", "title": "A light pulse is amplified", "cols": "c46",
+     "left": [
+       {"p": "The medium has plenty of excited atoms. The pulse contains $1000$ photons, and each causes **one** stimulated emission.", "f": false},
+       {"p": "How many photons come out? How much energy does the medium give to the light? ($hc = 1240\\,\\text{eV}\\,\\text{nm}$)", "f": false},
+       {"p": "$2000$ photons come out."},
+       {"math": "1000 \\cdot \\frac{hc}{\\lambda} = 1000 \\cdot {n:pulse_keV:3}\\,\\text{eV} \\approx {n:pulse_keV:2}\\,\\text{keV}"}
+     ],
+     "right": [{"fig": "kalvo/pulse", "f": false}],
+     "notes": "Energy is conserved: the extra energy of the light comes from the atoms that drop from the level E2 to the level E1."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "The pumping is increased from zero. How does the power of the beam change?", "box": "Predict",
+     "left": [
+       {"p": "The laser medium has three energy levels, and the mirrors are in place. **Pumping** brings energy to the atoms. $P_\\text{p}$ = pump power, $P_\\text{L}$ = power of the beam.", "f": false},
+       {"options": [{"fig": "fy8-7/opt-suora"}, {"fig": "fy8-7/opt-kynnys", "right": true}, {"fig": "fy8-7/opt-tasaantuu"}, {"fig": "fy8-7/opt-kiihtyva"}], "f": false},
+       {"p": "**B:** a beam is produced only when the pumping exceeds the **threshold**. After that the power grows steadily."}
+     ],
+     "notes": "Everyone chooses, gives a reason and writes down their prediction. Move to the simulation with Shift + right arrow so that the answer is not revealed yet; return to this after the simulation. In the simulation the power of the beam is P_out."},
+
+    {"type": "kokeile", "id": "koe", "title": "Increase the pump power: when does the beam appear?", "poster": "fy8-7/cavity",
+     "notes": "Predictions are written down before this slide: the faint model curve shows the threshold at once. Set: three-level medium, mirrors in place. Adjust the pump power 1.0 – 1.5 – 2.0 – 3.0 W and record the power of the beam (0; 12.5; 35; 80 mW). Follow the share N2. Also try the two-level medium. The values are calculated by the model."},
+
+    {"type": "muistiinpano", "id": "inversio", "title": "Light is amplified only in an inversion", "cols": "c46",
+     "left": [
+       {"p": "Light is amplified only if the upper laser level has more atoms than the lower one:", "f": false},
+       {"math": "N_2 > N_1", "main": true},
+       {"p": "This is called **population inversion**."},
+       {"p": "It is obtained by **pumping**. Ruby uses three levels, of which $E_2$ is long-lived."}
+     ],
+     "right": [{"fig": "kalvo/inversion", "f": false}],
+     "notes": "Normally almost all atoms are in the ground state, so a photon is much more likely to be absorbed than multiplied. Heating does not produce an inversion."},
+
+    {"type": "pohdi", "id": "kaksitaso", "title": "Are two levels enough?", "cols": "c46",
+     "left": [{"fig": "kalvo/two-level", "f": false}],
+     "right": [
+       {"p": "The medium has only two levels, and it is pumped with light whose photon energy is exactly $E_2 - E_1$.", "f": false},
+       {"p": "How large a share of the atoms can be brought to the upper level?", "f": false},
+       {"p": "**At most half:** the same pump light makes atoms of the upper state emit just as likely as it excites atoms of the lower state.", "f": "b"}
+     ]},
+
+    {"type": "tilanne", "id": "peilit", "title": "Mirrors make light into a beam", "cols": "c46",
+     "left": [
+       {"p": "Light along the axis passes through the medium hundreds of times and is multiplied."},
+       {"p": "Photons leaving sideways exit."},
+       {"p": "The laser works when the amplification makes up for the losses: the pumping exceeds the **threshold**."},
+       {"p": "The light is **nearly monochromatic**, **directional** and **coherent** (in step)."}
+     ],
+     "right": [{"fig": "kalvo/cavity", "f": false}]},
+
+    {"type": "muistiinpano", "id": "fotonit", "title": "Laser photons and power", "cols": "c64",
+     "left": [
+       {"p": "All the photons are produced in the same transition:", "f": false},
+       {"math": "hf = \\frac{hc}{\\lambda} = E_2 - E_1", "main": true},
+       {"p": "The power is the number of photons per second multiplied by the energy of one photon:"},
+       {"math": "P = \\frac{N}{t} \\cdot hf", "main": true, "f": "f2"},
+       {"symbols": [["$E_2$", "upper laser level"], ["$E_1$", "lower laser level"], ["$\\lambda$", "wavelength"], ["$P$", "power of the laser"], ["$\\tfrac{N}{t}$", "photons per second"], ["$h$", "Planck constant"], ["$f$", "frequency"], ["$c$", "speed of light"]], "f": "f2"}
+     ],
+     "right": [{"fig": "kalvo/laser", "f": false}]},
+
+    {"type": "pohdi", "id": "maara", "title": "The same power, more energetic photons", "cols": "c46",
+     "left": [
+       {"p": "The power of a laser is kept the same, but the photon energy doubles.", "f": false},
+       {"p": "What happens to the number of photons leaving per second?", "f": false},
+       {"math": "\\frac{N}{t} = \\frac{P}{hf}", "f": "b"},
+       {"p": "The number is **halved**.", "f": "b"},
+       {"p": "$1.0\\,\\text{mW}$: red ($650\\,\\text{nm}$) about ${n:r650:2} \\cdot 10^{15}$ and violet ($405\\,\\text{nm}$) about ${n:r405:2} \\cdot 10^{15}$ photons per second.", "f": "c"}
+     ],
+     "right": [{"fig": "kalvo/rate", "f": false}],
+     "notes": "Graph: with the same power, a laser of a longer wavelength emits more photons."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Wavelength and photons of a laser", "box": "Example", "cols": "c64",
+     "left": [
+       {"p": "The energy difference of the laser levels of a certain laser is $2.10\\,\\text{eV}$, and the power of the laser is $3.0\\,\\text{mW}$.", "f": false},
+       {"p": "**a)** What is the wavelength of the laser light?", "f": false},
+       {"p": "**b)** How many photons does the laser emit per second?", "f": false},
+       {"p": "$h = 6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s}$, $c = 2.998 \\cdot 10^{8}\\,\\text{m/s}$, $1\\,\\text{eV} = 1.602 \\cdot 10^{-19}\\,\\text{J}$", "f": false}
+     ],
+     "right": [{"fig": "kalvo/example", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Solution: wavelength and photons", "box": "Solution", "cols": "c64",
+     "left": [
+       {"p": "$E_2 - E_1 = 2.10\\,\\text{eV} = {n:ex_J:5} \\cdot 10^{-19}\\,\\text{J}$, $P = 3.0\\,\\text{mW}$", "f": false},
+       {"h": "a) The photon energy is the difference of the levels"},
+       {"math": "\\frac{hc}{\\lambda} = E_2 - E_1 \\;\\Rightarrow\\; \\lambda = \\frac{hc}{E_2 - E_1}"},
+       {"math": "\\lambda = \\frac{{n:hc:5} \\cdot 10^{-25}\\,\\text{J}\\,\\text{m}}{{n:ex_J:5} \\cdot 10^{-19}\\,\\text{J}} \\approx {n:ex_lam:3}\\,\\text{nm}"},
+       {"h": "b) Power = photons per second · photon energy"},
+       {"math": "P = \\frac{N}{t}(E_2 - E_1) \\;\\Rightarrow\\; \\frac{N}{t} = \\frac{P}{E_2 - E_1}"},
+       {"math": "\\frac{N}{t} = \\frac{3.0 \\cdot 10^{-3}\\,\\text{W}}{{n:ex_J:5} \\cdot 10^{-19}\\,\\text{J}} \\approx {n:ex_rate:2} \\cdot 10^{15}\\,\\tfrac{1}{\\text{s}}"},
+       {"answer": "$\\lambda \\approx {n:ex_lam:3}\\,\\text{nm}$, $\\ \\tfrac{N}{t} \\approx {n:ex_rate:2} \\cdot 10^{15}\\,\\tfrac{1}{\\text{s}}$"}
+     ],
+     "right": [{"fig": "kalvo/example", "f": false}],
+     "notes": "Reasonableness: 590 nm is orange-yellow visible light, and W/J = 1/s."},
+
+    {"type": "pohdi", "id": "pisteet", "title": "Which one glows at a shorter wavelength?", "cols": "c46",
+     "left": [
+       {"p": "Two quantum dots are made of the same material, cadmium selenide. Their diameter is $d$.", "f": false},
+       {"p": "The **smaller dot** emits a shorter wavelength.", "f": "b"},
+       {"p": "In a more confined space the allowed energies are farther apart, like the vibrations of a short string: the **energy gap** is larger.", "f": "b"},
+       {"p": "Photon energy: ${n:qd-2.0:3}\\,\\text{eV} > {n:qd-6.0:3}\\,\\text{eV}$", "f": "b"}
+     ],
+     "right": [{"fig": "kalvo/dots", "f": false}],
+     "notes": "Cyan 480 nm and red 620 nm, invented example data. A thin layer is a quantum well, a nanocrystal confined in every direction is a quantum dot."},
+
+    {"type": "tilanne", "id": "sovellukset", "title": "Quantum structures in use", "cols": "c46",
+     "left": [
+       {"p": "**Quantum dot display:** the dots absorb blue light and emit pure green or red."},
+       {"p": "**Laser diodes** are mostly quantum well lasers."},
+       {"p": "Quantum dot layers are being studied for **solar cells**."},
+       {"p": "**Qubits** are made, for example, of electrons confined in quantum dots."}
+     ],
+     "right": [{"fig": "kalvo/display", "f": false}]},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Why is a laser narrow and monochromatic, but a torch is not?", "cols": "c46",
+     "left": [
+       {"img": "pics/fy8/fy8-7-hero.webp", "alt": "The narrow red beam of a laser pointer and the wide beam of a torch on the same screen.", "f": false},
+       {"p": "The photons are produced **in the same transition**: nearly one colour.", "f": "b"},
+       {"p": "Between the mirrors only light **along the axis** is amplified: a narrow beam.", "f": "b"}
+     ],
+     "right": [{"fig": "kalvo/waves", "f": false}],
+     "notes": "The waves of a laser are also in step (coherent). The light of a torch contains many wavelengths, and it leaves in different directions and out of step."}
+  ]
+}

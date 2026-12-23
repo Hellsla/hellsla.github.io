@@ -1,0 +1,131 @@
+{
+  "title": "Radiation dose and radiation safety in Finland",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · Chapter 13", "fig": "kalvo/title",
+     "keys": ["**Absorbed dose** in grays", "**Effective dose** in sieverts", "Protection: **time, distance and shielding**"],
+     "notes": "Opening question: why do nuclear power plants give a Finn only a negligible part of their radiation dose, and where does the rest come from?"},
+
+    {"type": "ennusta", "id": "ennuste-lahde", "title": "Where does most of a Finn's radiation dose come from?",
+     "left": [
+       {"options": [{"fig": "kalvo/opt-air", "right": true}, {"fig": "kalvo/opt-xray"}, {"fig": "kalvo/opt-rock"}, {"fig": "kalvo/opt-space"}], "f": false},
+       {"p": "**A:** radon in indoor air, on average about $4\\,\\text{mSv}$ per year."}
+     ],
+     "notes": "Everyone chooses and gives a reason before the answer is revealed. The soil option means gamma radiation that reaches the body from outside."},
+
+    {"type": "tilanne", "id": "lahteet", "title": "On average about $5.9\\,\\text{mSv}$ per year", "cols": "c46",
+     "left": [
+       {"p": "About $5.1\\,\\text{mSv}$, or about $85\\,\\%$, comes from nature."},
+       {"p": "Nuclear power plants, the Chernobyl fallout and nuclear weapons tests together less than $0.1\\,\\text{mSv}$."},
+       {"p": "An average: an individual's dose depends above all on the radon concentration of their home."}
+     ],
+     "right": [{"fig": "fy8-13/lahteet", "f": false}],
+     "notes": "Source: STUK-A263 (2020), an estimate of the situation in 2018. Other natural radiation: soil and buildings, space, the body's own substances."},
+
+    {"type": "muistiinpano", "id": "absorboitunut", "title": "Absorbed dose",
+     "left": [
+       {"p": "The radiation energy absorbed by tissue divided by its mass.", "f": false},
+       {"math": "D = \\frac{E}{m}", "main": true},
+       {"p": "$D$ absorbed dose ($\\text{Gy}$), $E$ absorbed energy ($\\text{J}$), $m$ mass of the tissue ($\\text{kg}$)"},
+       {"p": "$1\\,\\text{Gy} = 1\\,\\tfrac{\\text{J}}{\\text{kg}}$. $D$ does not tell what kind of radiation it was."}
+     ],
+     "right": [{"fig": "kalvo/energy", "f": false}]},
+
+    {"type": "pohdi", "id": "palat", "title": "Which piece has the greater absorbed dose?",
+     "left": [
+       {"p": "Two pieces of tissue absorb the same radiation energy. One has twice the mass.", "f": false},
+       {"p": "**The lighter one, twice as great.** Every kilogram of it receives twice the energy."}
+     ],
+     "right": [{"fig": "kalvo/pieces", "f": false}]},
+
+    {"type": "muistiinpano", "id": "painotettu", "title": "Equivalent dose and effective dose",
+     "left": [
+       {"p": "**Type of radiation** taken into account: $H_\\text{T} = w_\\text{R} D_\\text{T}$", "f": false},
+       {"p": "$w_\\text{R}$: gamma, X-ray and beta radiation $1$, alpha radiation $20$, neutrons $2.5$–$20$", "f": false},
+       {"p": "**Sensitivity of tissues** taken into account:"},
+       {"math": "H_\\text{E} = w_{\\text{T}1} H_{\\text{T}1} + w_{\\text{T}2} H_{\\text{T}2} + \\ldots", "main": true},
+       {"p": "The unit is the sievert, $\\text{Sv}$. $H_\\text{E}$ estimates the long-term cancer risk of small doses for an average person, not anyone's individual risk."}
+     ],
+     "right": [{"fig": "kalvo/weights", "f": false}, {"p": "$H_\\text{T}$ equivalent dose of the tissue, $D_\\text{T}$ absorbed dose of the tissue, $H_\\text{E}$ effective dose, $w_\\text{T}$ tissue weighting factor", "f": false}],
+     "notes": "The weighting factors are agreed rounded values (ICRP 2007). The tissue factors add up to 1."},
+
+    {"type": "tilanne", "id": "radon", "title": "Radon: an invisible gas from the bedrock",
+     "left": [{"fig": "kalvo/radon", "f": false}],
+     "right": [
+       {"p": "In winter warm indoor air rises and leaks out, and the underpressure sucks radon-containing soil air in through gaps in the foundations."},
+       {"p": "The solid decay products of radon remain in the airways and emit **alpha radiation** into the cells of the lungs."},
+       {"p": "The reference level for dwellings is $300\\,\\tfrac{\\text{Bq}}{\\text{m}^3}$."},
+       {"p": "The concentration can be reduced by improving ventilation, sealing gaps and sucking air away from under the house."}
+     ],
+     "notes": "Average concentration about 94 Bq/m³, reference level for new buildings 200 Bq/m³. Measurement: a radon detector can for two months during the heating season."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Radon and the lungs", "cols": "c64",
+     "left": [
+       {"p": "The mass of the lungs is $1.2\\,\\text{kg}$. In a year they absorb energy $2.0\\,\\text{mJ}$ from alpha radiation.", "f": false},
+       {"p": "Assume simply that the radiation is spread evenly over the whole lungs. For the lungs $w_\\text{T} = 0.12$.", "f": false},
+       {"p": "**a)** How large is the equivalent dose of the lungs?", "f": false},
+       {"p": "**b)** How large an effective dose does this cause?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/lungs", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Solution: radon and the lungs", "cols": "c64",
+     "left": [
+       {"h": "a) First energy per unit mass, then the type of radiation"},
+       {"math": "D = \\frac{E}{m} = \\frac{0.0020\\,\\text{J}}{1.2\\,\\text{kg}} \\approx {n:ex-D-mGy:2}\\,\\text{mGy}"},
+       {"math": "H_\\text{T} = w_\\text{R} D = 20 \\cdot \\frac{0.0020\\,\\text{J}}{1.2\\,\\text{kg}} \\approx {n:ex-H-mSv:2}\\,\\text{mSv}"},
+       {"h": "b) Only the lungs are irradiated"},
+       {"math": "H_\\text{E} = w_\\text{T} H_\\text{T}", "main": true},
+       {"math": "H_\\text{E} = 0.12 \\cdot 20 \\cdot \\frac{0.0020\\,\\text{J}}{1.2\\,\\text{kg}} = {n:ex-HE-mSv:2}\\,\\text{mSv}"},
+       {"answer": "$H_\\text{T} \\approx {n:ex-H-mSv:2}\\,\\text{mSv}$ and $H_\\text{E} \\approx {n:ex-HE-mSv:2}\\,\\text{mSv}$ per year"}
+     ],
+     "right": [{"fig": "kalvo/lungs", "f": false}],
+     "notes": "Reasonableness: the same order of magnitude as the average radon dose of a Finn, about 4 mSv per year. The even distribution is a rough model assumption."},
+
+    {"type": "ennusta", "id": "ennuste-etaisyys", "title": "Double the distance. What does the meter show?",
+     "left": [
+       {"p": "The dose rate of a gamma source at a distance of $1.0\\,\\text{m}$ is $40\\,\\mu\\text{Sv/h}$. The meter is moved to $2.0\\,\\text{m}$. The source is a point source, and the air does not attenuate the radiation.", "f": false},
+       {"options": [{"fig": "kalvo/m40"}, {"fig": "kalvo/m20"}, {"fig": "kalvo/m10", "right": true}], "f": false},
+       {"p": "**C:** the radiation is spread over four times the area."}
+     ],
+     "notes": "Prediction and reason first. Check with the simulation."},
+
+    {"type": "ennusta", "id": "ennuste-suoja", "title": "Twice as much lead. What does the meter show?",
+     "left": [
+       {"p": "$6\\,\\text{mm}$ of lead reduces the dose rate from $40\\,\\mu\\text{Sv/h}$ to $20\\,\\mu\\text{Sv/h}$. What about $12\\,\\text{mm}$? The distance of the meter does not change.", "f": false},
+       {"options": [{"fig": "kalvo/m20"}, {"fig": "kalvo/m10", "right": true}, {"fig": "kalvo/m0"}], "f": false},
+       {"p": "**B:** the second layer halves the radiation that got through the first."}
+     ]},
+
+    {"type": "kokeile", "id": "sim", "title": "Model: move the meter and add lead", "poster": "fy8-13/etaisyys",
+     "notes": "Without lead: r = 1.0; 2.0; 4.0 m. Then r = 1.0 m and lead 0, 6, 12, 18 mm. Finally Start time. The readings are values from the model, not measurements."},
+
+    {"type": "muistiinpano", "id": "suojautuminen", "title": "Time, distance and shielding",
+     "left": [
+       {"p": "**Time** (constant dose rate): $H = \\dot{H} t$", "f": false},
+       {"p": "**Distance** (small source, the air attenuates only a little):"},
+       {"math": "\\dot{H}_2 = \\dot{H}_1 \\left(\\frac{r_1}{r_2}\\right)^2", "main": true},
+       {"p": "**Shielding:** every half-value thickness $d_{1/2}$ halves the dose rate of gamma radiation. $d_{1/2}$ depends on the material and on the energy of the gamma radiation."},
+       {"math": "\\dot{H} = \\dot{H}_0 \\left(\\tfrac{1}{2}\\right)^{d/d_{1/2}}"},
+       {"p": "The model is simplified: in a real shield some of the scattered photons still get through."}
+     ],
+     "right": [{"fig": "kalvo/halving", "f": false}],
+     "notes": "In reality a shield is dimensioned with a safety margin."},
+
+    {"type": "tilanne", "id": "lajit", "title": "The shield depends on the type of radiation",
+     "left": [{"fig": "kalvo/shields", "f": false}],
+     "right": [
+       {"p": "**Alpha:** stopped by paper or the dead surface layer of the skin."},
+       {"p": "**Beta:** stopped by a plastic or aluminium plate a few millimetres thick."},
+       {"p": "**Gamma:** lead and concrete attenuate it, but no layer stops it completely."},
+       {"p": "**Internal sources:** the substances are prevented from entering the body."}
+     ]},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Why does the largest dose come from home, and why can someone working near a source still receive a small dose?",
+     "left": [
+       {"p": "The effective dose of a person doing radiation work may be at most $20\\,\\text{mSv}$ per year.", "f": false},
+       {"p": "The dose of the public from the use of radiation may be at most $1\\,\\text{mSv}$ per year. The limit does not apply to natural radiation or to a patient's own medical examinations.", "f": false},
+       {"p": "**At home:** the decay products of radon remain in the airways and emit alpha radiation ($w_\\text{R} = 20$) directly into the cells of the lungs."},
+       {"p": "**At work:** the dose is reduced with time, distance and shielding."}
+     ],
+     "right": [{"fig": "kalvo/title", "f": false}]}
+  ]
+}

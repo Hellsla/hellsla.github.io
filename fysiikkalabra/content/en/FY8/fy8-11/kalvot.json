@@ -1,0 +1,427 @@
+{
+ "title": "Fission, fusion and nuclear power",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY8 · Chapter 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Fission**: a heavy nucleus splits",
+    "**Fusion**: light nuclei join",
+    "**Chain reaction** and the nuclear reactor"
+   ],
+   "notes": "Recall binding energy and $1\\,\\text{u} \\leftrightarrow 931.5\\,\\text{MeV}$ from the previous chapters."
+  },
+  {
+   "type": "pohdi",
+   "id": "alku",
+   "title": "Why is one gram enough?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "One gram of uranium-235 releases as much energy in fission as about $2.8$ tonnes of coal do when burned.",
+     "f": false
+    },
+    {
+     "p": "**Why?** Write down your own guess.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coal",
+     "f": false
+    }
+   ],
+   "notes": "Do not answer yet. We return to the question on the last slide."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "fissio-fuusio",
+   "title": "Fission and fusion",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Fission**: a heavy nucleus splits into two medium-heavy nuclei.",
+     "f": false
+    },
+    {
+     "p": "**Fusion**: two light nuclei join to form a heavier nucleus."
+    },
+    {
+     "p": "Energy is **released** when the nucleons in the products are **bound more tightly** than those in the starting materials."
+    },
+    {
+     "p": "$\\tfrac{E_\\text{B}}{A}$ is the binding energy per nucleon."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/binding",
+     "crop": "40 0 520 362",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "rauta",
+   "title": "What about iron-56?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Why does neither splitting an iron-56 nucleus nor joining two iron-56 nuclei release energy?",
+     "f": false
+    },
+    {
+     "p": "Iron-56 is at the **peak** of the graph: the products lie lower on the graph, so their nucleons are bound less tightly."
+    },
+    {
+     "p": "The reaction needs energy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/binding",
+     "crop": "40 0 520 362",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "uraani",
+   "title": "The fission of uranium-235",
+   "left": [
+    {
+     "fig": "kalvo/fissio",
+     "crop": "5 25 590 265",
+     "f": false
+    },
+    {
+     "math": "{}^{1}_{0}\\text{n} + {}^{235}_{92}\\text{U} \\rightarrow {}^{141}_{56}\\text{Ba} + {}^{92}_{36}\\text{Kr} + 3\\,{}^{1}_{0}\\text{n}"
+    },
+    {
+     "p": "The picture is a schematic. Mass number and charge are conserved: $236 = 141 + 92 + 3$ and $92 = 56 + 36$."
+    }
+   ],
+   "notes": "A slow neutron hits the nucleus. Uranium-236 stretches and pinches in two. This is one of hundreds of ways to split."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "1000 neutrons, on average $4\\,\\%$ more in each generation than in the previous one. How many after 30 generations?",
+   "box": "Predict",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "kalvo/pred-small"
+      },
+      {
+       "fig": "kalvo/pred-linear"
+      },
+      {
+       "fig": "kalvo/pred-exp",
+       "right": true
+      },
+      {
+       "fig": "kalvo/pred-explode"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** the growth compounds, $N_{30} = 1000 \\cdot 1.04^{30} \\approx {n:k104-g30:2}$."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. We test it with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "reaktorisimu",
+   "title": "Control rods and the chain reaction",
+   "poster": "kalvo/ketju",
+   "notes": "Set the draw to series 1 and the rods $20\\,\\%$ in ($k = 1.04$): run generations $0$–$30$ ($N_{30} = {n:koe2-N-30:4}$). Then rods $0\\,\\%$, $25\\,\\%$ and $50\\,\\%$, generation $20$. In generation $20$ the model's values are $39\\,387$ ($0\\,\\%$), $934$ ($25\\,\\%$) and $7$ ($50\\,\\%$). The numbers are values of the model: the picture shows at most $160$ neutrons, there are no delayed neutrons, and a real generation lasts about a ten-thousandth of a second."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ketju",
+   "title": "Chain reaction",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Multiplication factor** $k$: how many neutrons of the next generation one neutron produces on average.",
+     "f": false
+    },
+    {
+     "math": "N_g = N_0 k^g",
+     "main": true
+    },
+    {
+     "p": "$N_0$ and $N_g$: the neutrons in generations $0$ and $g$ (on average, when $k$ stays the same)."
+    },
+    {
+     "p": "$k < 1$: the chain dies out"
+    },
+    {
+     "p": "$k = 1$: **critical**, fissions at a steady rate"
+    },
+    {
+     "p": "$k > 1$: the growth is exponential"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ketju",
+     "crop": "5 5 590 345",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "reaktori",
+   "title": "A nuclear reactor is kept critical",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Moderator** (water in a light-water reactor): a slow neutron splits uranium-235 much more probably than a fast one.",
+     "f": false
+    },
+    {
+     "p": "**Control rods** (e.g. boron) absorb neutrons: pushed in deeper, $k$ decreases."
+    },
+    {
+     "p": "**Coolant** (the same water) carries the heat away."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy8-11/reaktori",
+     "crop": "20 20 560 340",
+     "f": false
+    }
+   ],
+   "notes": "The delayed neutrons (about $0.65\\,\\%$) slow down changes, so the control has time to act. The fuel contains about $3$–$5\\,\\%$ uranium-235, nuclear weapons about $90\\,\\%$: a light-water reactor cannot explode like a nuclear weapon."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "reaktioenergia",
+   "title": "Reaction energy",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The energy released is obtained from the difference in masses:",
+     "f": false
+    },
+    {
+     "math": "Q = (m_\\text{initial} - m_\\text{final})\\,c^2",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$m_\\text{initial}$: mass of the starting materials, $m_\\text{final}$: mass of the products, $c$: speed of light."
+    },
+    {
+     "p": "When $Q > 0$, energy is released."
+    },
+    {
+     "math": "1\\,\\text{u} = 931.5\\,\\tfrac{\\text{MeV}}{c^2}"
+    },
+    {
+     "p": "Atomic masses can be used when the sum of the atomic numbers is conserved (the electrons cancel)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/balance",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "tilanne",
+   "id": "fuusio",
+   "title": "Fusion: deuterium and tritium",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/fuusio",
+     "crop": "30 45 540 270",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The positive nuclei **repel** each other: the fuel must be heated into a plasma, about $1.5 \\cdot 10^{8}\\,\\text{K}$."
+    },
+    {
+     "p": "About $3.5\\,\\text{MeV}$ is released per nucleon, in fission about $0.85\\,\\text{MeV}$."
+    },
+    {
+     "p": "There is **no fusion power plant yet**."
+    }
+   ],
+   "notes": "The goal of the ITER experimental reactor is $500\\,\\text{MW}$ of fusion power with a heating power of $50\\,\\text{MW}$. This is not electric power: ITER does not supply electricity to the grid."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "The energy released in fission",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Uranium-235 captures a slow neutron and splits in the reaction of the picture. Atomic masses:",
+     "f": false
+    },
+    {
+     "p": "U-235 $235.0439282\\,\\text{u}$, Ba-141 $140.9144033\\,\\text{u}$,",
+     "f": false
+    },
+    {
+     "p": "Kr-92 $91.9261731\\,\\text{u}$, n $1.0086649\\,\\text{u}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** By how much does the mass decrease?",
+     "f": false
+    },
+    {
+     "p": "**b)** How much energy is released (MeV)?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/reaction",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: the energy of fission",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Masses of the starting materials and the products"
+    },
+    {
+     "math": "\\begin{aligned} m_\\text{initial} &= m_\\text{n} + m_\\text{U} = 236.0525931\\,\\text{u} \\\\ m_\\text{final} &= m_\\text{Ba} + m_\\text{Kr} + 3m_\\text{n} = 235.8665711\\,\\text{u} \\\\ \\Delta m &= m_\\text{initial} - m_\\text{final} \\approx {n:ex-dm:4}\\,\\text{u} \\end{aligned}"
+    },
+    {
+     "h": "b) The energy corresponding to the mass difference"
+    },
+    {
+     "math": "Q = \\Delta m\\,c^2",
+     "main": true
+    },
+    {
+     "math": "\\begin{aligned} Q &= 0.1860220 \\cdot 931.5\\,\\tfrac{\\text{MeV}}{c^2} \\cdot c^2 \\\\ &\\approx {n:ex-Q:3}\\,\\text{MeV} \\end{aligned}"
+    },
+    {
+     "answer": "$\\Delta m \\approx {n:ex-dm:4}\\,\\text{u}$ and $Q \\approx {n:ex-Q:3}\\,\\text{MeV}$"
+    },
+    {
+     "p": "When the later decays of the fission products are included, a fission releases about $200\\,\\text{MeV}$ on average."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/massat",
+     "crop": "20 5 560 300"
+    }
+   ],
+   "notes": "Reasonableness: $0.19 \\cdot 900\\,\\text{MeV} \\approx 171\\,\\text{MeV}$. The mass decreases by only about $0.08\\,\\%$. The number of nucleons is conserved ($236$)."
+  },
+  {
+   "type": "pohdi",
+   "id": "jalkilampo",
+   "title": "The reactor is shut down. Why is it still cooled?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The control rods are lowered in, and the chain reaction stops.",
+     "f": false
+    },
+    {
+     "p": "The fission products **keep decaying** and produce **residual heat**.",
+     "f": "g1"
+    },
+    {
+     "p": "The short-lived ones decay first, so the residual heat decreases."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/decay-heat",
+     "f": "g1"
+    }
+   ],
+   "notes": "The percentages are shares of the earlier thermal power. At Fukushima in 2011 a tsunami cut off the cooling, and the residual heat melted fuel."
+  },
+  {
+   "type": "tilanne",
+   "id": "suomi",
+   "title": "Nuclear power and spent fuel in Finland",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Five reactors**: two at Loviisa, three at Olkiluoto.",
+     "f": false
+    },
+    {
+     "p": "About $39\\,\\%$ of the electricity produced in Finland (2024)."
+    },
+    {
+     "p": "The half-life of plutonium-239 is $24\\,100\\,\\text{a}$: the fuel must be isolated for hundreds of thousands of years."
+    },
+    {
+     "p": "**Onkalo**: the copper canisters are to be placed at a depth of about $430\\,\\text{m}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy8-11/onkalo",
+     "crop": "6 6 584 352",
+     "f": false
+    }
+   ],
+   "notes": "The Government granted the operating licence on 22 October 2026. Actual final disposal can begin only after STUK has inspected the facility and found it ready for operation."
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "Back to the start: why is one gram enough?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Tell your partner: where does the energy come from?",
+     "f": false
+    },
+    {
+     "p": "The nucleons of the products are bound more tightly: the mass decreases, and the energy corresponding to the difference is released."
+    },
+    {
+     "p": "One gram of uranium-235 contains $2.56 \\cdot 10^{21}$ nuclei. If all of them undergo fission and each releases $200\\,\\text{MeV}$, the energy released is about ${n:miksi-E-GJ:2}\\,\\text{GJ}$."
+    },
+    {
+     "p": "In burning, the bonds of electrons change (**eV**); in a nuclear reaction the energies are **millions of eV** per reaction."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/coal",
+     "f": false
+    }
+   ],
+   "notes": "The heating value of coal is about $29\\,\\tfrac{\\text{MJ}}{\\text{kg}}$, so the same energy is obtained from about $2.8$ tonnes of coal."
+  }
+ ]
+}

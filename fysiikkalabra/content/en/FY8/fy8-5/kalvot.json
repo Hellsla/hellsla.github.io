@@ -1,0 +1,124 @@
+{
+  "title": "The wave-mechanical model of the atom and orbitals",
+  "calc": {"dE": "13.6/4 - 13.6/9", "dE19": "(13.6/4 - 13.6/9)*1.602", "hc25": "6.626*2.998/10"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · Chapter 5", "fig": "kalvo/title",
+     "keys": ["The state of an electron is a **standing wave**", "**Probability** of detecting the electron", "**Orbitals** and electron shells"],
+     "notes": "The figure shows measurement results for a 2p orbital. Ask what one dot means, but do not answer yet."},
+
+    {"type": "pohdi", "id": "kysymys", "title": "What does the picture of an orbital in a chemistry book show?", "cols": "c46",
+     "left": [
+       {"p": "In a chemistry book the electrons of a carbon atom are drawn as blue clouds and not as orbits.", "f": false},
+       {"p": "In the Bohr model the electron goes round the nucleus on a circular orbit.", "f": false},
+       {"p": "In the wave model the electron **has no orbit**. The cloud tells where the electron is **likely to be detected**."}
+     ],
+     "right": [{"fig": "kalvo/hook", "crop": "25 30 560 325", "f": false}],
+     "notes": "Everyone writes down their own guess before the reveal. Review: electrons form an interference pattern behind a double slit."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "The distance of a 1s electron from the nucleus is measured 5000 times", "box": "Predict",
+     "left": [
+       {"p": "What is the distribution of the distances like?", "f": false},
+       {"options": [{"fig": "fy8-5/opt-piikki"}, {"fig": "fy8-5/opt-kumpu", "right": true}, {"fig": "fy8-5/opt-laskeva"}, {"fig": "fy8-5/opt-tasainen"}], "crop": "0 0 372 300", "f": false},
+       {"p": "**B:** the distances vary, and the most common of them is about $0.053\\,\\text{nm}$."}
+     ],
+     "notes": "Everyone chooses and gives a reason before the reveal. Then compare with the histogram of the simulation."},
+
+    {"type": "kokeile", "id": "raja", "title": "Do 90 % of the measurements always hit inside the 90 % boundary?", "poster": "fy8-5/cloud",
+     "notes": "Ask for a prediction on the title question before you open this slide. Set the state to 1s and the boundary to 90 %. Then N = 10, New measurement series a few times, and the same with N = 1000."},
+
+    {"type": "muistiinpano", "id": "orbitaali", "title": "Orbital and probability", "cols": "c64",
+     "left": [
+       {"p": "An **orbital** describes the quantum state of the electron, that is, an allowed standing wave of the atom.", "f": false},
+       {"p": "It sets the probability of detecting the electron at different points."},
+       {"p": "From many measurements:", "f": "p"},
+       {"math": "P \\approx \\frac{k}{N}", "main": true, "f": "p"},
+       {"symbols": [["$k$", "number of measurements that landed in the region"], ["$N$", "number of all measurements"]], "f": "p"},
+       {"p": "The boundary, for example $90\\,\\%$, is an **agreed threshold**, not a wall."}
+     ],
+     "right": [{"fig": "kalvo/boundary", "f": false}],
+     "notes": "The estimate becomes more accurate as N grows. The figure is a see-through projection: some of the grey dots are in front of or behind the boundary."},
+
+    {"type": "kokeile", "id": "etaisyys", "title": "How far away is the electron detected?", "poster": "fy8-5/cloud",
+     "notes": "Set N = 5000 and the boundary to 90 %. Compare the states 1s, 2s and 2p: the most common distance and the greatest distance R of the boundary."},
+
+    {"type": "pohdi", "id": "kuori", "title": "The cloud is densest at the nucleus. Why is the most common distance not zero?",
+     "left": [
+       {"p": "Compare a small sphere around the nucleus with a thin spherical shell farther away.", "f": false},
+       {"p": "A spherical shell holds **more volume**, but the cloud thins out farther away."},
+       {"p": "That is why a $1\\text{s}$ electron is detected most often at a distance of about $0.053\\,\\text{nm}$. This is the radius of the smallest orbit in the Bohr model."},
+       {"p": "It is the **most common distance**, not a path that the electron travels."}
+     ],
+     "right": [{"fig": "kalvo/shells", "f": false}]},
+
+    {"type": "tilanne", "id": "kieli", "title": "A guitar string and an atom",
+     "left": [{"fig": "fy8-5/string", "crop": "55 30 550 300", "f": false}],
+     "right": [
+       {"p": "The ends of the string stay in place, so only **certain standing waves** are possible.", "f": false},
+       {"p": "In the same way, the wave of an electron bound by the nucleus can only have certain shapes."},
+       {"p": "Each shape has its own energy: the energy is **quantised**."}
+     ],
+     "notes": "Ask: can the string vibrate as one and a half antinodes? In an atom the wave is three-dimensional, and the nodes are surfaces."},
+
+    {"type": "pohdi", "id": "solmut", "title": "The wave of a state has two nodes. What is $n$?", "cols": "c46",
+     "left": [
+       {"p": "A state of the shell $n$ has $n - 1$ nodes. The electron is not detected on a nodal surface.", "f": false},
+       {"p": "In the hydrogen atom, more nodes mean a greater energy.", "f": false},
+       {"p": "$n - 1 = 2$, so **$n = 3$**."},
+       {"p": "The energy is **greater** than in the states $n = 2$."}
+     ],
+     "right": [{"fig": "fy8-5/nodes", "crop": "40 60 545 285", "f": false}, {"p": "Schematic figure, not to scale.", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kuoret", "title": "Energy levels and shells of the hydrogen atom", "cols": "c46",
+     "left": [
+       {"math": "E_n = -\\frac{13.6\\,\\text{eV}}{n^2}", "main": true, "f": false},
+       {"p": "In the hydrogen atom the energy depends only on the principal quantum number $n$."},
+       {"p": "The subshells s, p, d and f have $1$, $3$, $5$ and $7$ orbitals.", "f": "a"},
+       {"p": "The shell $n$ has $n^2$ orbitals.", "f": "a"},
+       {"p": "An orbital holds at most two electrons, and they have opposite spins (Pauli exclusion principle).", "f": "b"},
+       {"math": "N_\\text{max} = 2n^2", "f": "b"}
+     ],
+     "right": [{"fig": "kalvo/levels", "f": false}],
+     "notes": "Ask: how many electrons fit in the 3p subshell? (Three orbitals, at most 6.) For the shells 1–4: 2, 8, 18 and 32 electrons."},
+
+    {"type": "tilanne", "id": "hiili", "title": "The six electrons of carbon",
+     "left": [{"fig": "kalvo/carbon", "f": false}],
+     "right": [
+       {"p": "In an atom with many electrons the electrons repel each other, so $2\\text{s}$ is lower than $2\\text{p}$.", "f": false},
+       {"p": "In the ground state the orbitals fill starting from the lowest energy.", "f": false},
+       {"math": "1\\text{s}^2\\,2\\text{s}^2\\,2\\text{p}^2", "f": "c2p"},
+       {"p": "The **valence electrons** of the outermost shell decide what kind of bonds the atom forms."}
+     ],
+     "notes": "Reveal one subshell at a time and ask before each one how many electrons it gets."},
+
+    {"type": "esimerkki", "id": "esim", "title": "A photon from hydrogen", "box": "Example",
+     "left": [
+       {"p": "The electron of a hydrogen atom moves from the $3\\text{d}$ orbital to the $2\\text{p}$ orbital, and the atom emits a photon.", "f": false},
+       {"p": "**a)** What is the energy of the photon in electronvolts?", "f": false},
+       {"p": "**b)** What is the wavelength of the photon?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/transition-q", "crop": "5 55 550 340", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Solution: a photon from hydrogen", "box": "Solution", "cols": "c64",
+     "left": [
+       {"h": "a) Energy is conserved: the photon gets the energy difference of the states"},
+       {"math": "hf = E_3 - E_2 = -\\frac{13.6\\,\\text{eV}}{3^2} + \\frac{13.6\\,\\text{eV}}{2^2} = {n:dE:5}\\,\\text{eV}"},
+       {"h": "b) Solve for the wavelength"},
+       {"math": "hf = \\frac{hc}{\\lambda} \\;\\Rightarrow\\; \\lambda = \\frac{hc}{E_3 - E_2}", "main": true},
+       {"math": "E_3 - E_2 = {n:dE:5} \\cdot 1.602 \\cdot 10^{-19}\\,\\text{J} = {n:dE19:5} \\cdot 10^{-19}\\,\\text{J}"},
+       {"math": "\\lambda = \\frac{6.626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2.998 \\cdot 10^{8}\\,\\text{m/s}}{{n:dE19:5} \\cdot 10^{-19}\\,\\text{J}}"},
+       {"math": "\\lambda \\approx {n:ex-lambda-nm:3}\\,\\text{nm}"},
+       {"answer": "$E \\approx {n:dE:3}\\,\\text{eV}$ and $\\lambda \\approx {n:ex-lambda-nm:3}\\,\\text{nm}$"}
+     ],
+     "right": [{"fig": "kalvo/transition", "crop": "5 55 550 340", "f": false}],
+     "notes": "Reasonableness: 656 nm is the red line of the spectrum of hydrogen. The transition 3s → 2p would give the same line, because the energy of the initial state is the same."},
+
+    {"type": "pohdi", "id": "tuuletin", "title": "“The electron whizzes so fast that its orbit looks like a cloud.” Is that so?",
+     "left": [{"fig": "kalvo/fan", "f": false}],
+     "right": [
+       {"p": "**No.** In the wave model the electron has no orbit that could blur."},
+       {"p": "One position measurement gives **one point**."},
+       {"p": "The cloud appears when the measurement is made in many atoms in the same state."}
+     ],
+     "notes": "To finish: return to the opening question. What does the picture of an orbital show?"}
+  ]
+}

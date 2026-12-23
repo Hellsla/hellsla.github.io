@@ -1,0 +1,146 @@
+{
+  "title": "The evolution of the universe",
+  "calc": {"v4": "2.998e5*(679.3-656.3)/656.3/10000", "vt": "2.998e5*(679.3-656.3)/656.3//1000", "vr": "2.998e5*(679.3-656.3)/656.3%1000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · Chapter 16", "fig": "kalvo/title",
+     "keys": ["**Redshift** $z$", "The Hubble–Lemaître law", "The **Big Bang** and background radiation"],
+     "notes": "Ask: what can be deduced from the starry sky about the past of the universe?"},
+
+    {"type": "pohdi", "id": "viivat", "title": "The hydrogen lines are in the wrong places",
+     "left": [
+       {"p": "The spectrum of a distant galaxy shows the familiar absorption lines of hydrogen, but at different wavelengths.", "f": false},
+       {"p": "Is the shift the same size for both lines?", "f": false},
+       {"p": "Not in nanometres. However, each shift is $2.0\\,\\%$ of the line's own wavelength."},
+       {"p": "This shift to longer wavelengths is called **redshift**."}
+     ],
+     "right": [{"fig": "kalvo/hook", "f": false}],
+     "notes": "Let pairs work out the shifts from the picture before the answer is revealed."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "How does the speed of a galaxy depend on its distance?", "box": "Predict",
+     "left": [
+       {"p": "On the horizontal axis the distance $d$ of a galaxy, on the vertical axis the recession speed $v$.", "f": false},
+       {"options": [{"fig": "fy8-16/opt-vaakasuora"}, {"fig": "fy8-16/opt-laskeva"}, {"fig": "fy8-16/opt-suora", "right": true}, {"fig": "fy8-16/opt-hajonta"}], "f": false},
+       {"p": "**C:** the speed is directly proportional to the distance."}
+     ],
+     "notes": "Everyone chooses and gives a reason before the answer is revealed. Then test with the simulation."},
+
+    {"type": "kokeile", "id": "galaksit", "title": "Collect the galaxies into a graph", "poster": "fy8-16/spektri",
+     "notes": "Choose galaxies 1–8 one at a time. Then adjust the slider $H_0$ (50 at the start) until the line runs through the middle of the points. The readings are values from the model. $1/H_0$ is a rough estimate of the age of the universe (extension); with the line $H_0 \\approx 70$ it is about $14 \\cdot 10^{9}\\,\\text{a}$."},
+
+    {"type": "muistiinpano", "id": "punasiirtyma", "title": "Redshift", "cols": "c46",
+     "left": [
+       {"p": "**Redshift** is the change in wavelength relative to the wavelength in the laboratory:", "f": false},
+       {"math": "z = \\frac{\\lambda - \\lambda_0}{\\lambda_0} = \\frac{\\Delta\\lambda}{\\lambda_0}", "main": true},
+       {"p": "The same $z$ for every line of the spectrum."},
+       {"p": "If $z$ is small ($z < 0.1$), the recession speed is approximately", "f": "v"},
+       {"math": "v = c\\,z", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/spectrum", "f": false}]},
+
+    {"type": "muistiinpano", "id": "hubble", "title": "The Hubble–Lemaître law", "cols": "c46",
+     "left": [
+       {"math": "v = H_0\\,d", "main": true, "f": false},
+       {"p": "The present speed is directly proportional to the distance.", "f": false},
+       {"p": "$v$: recession speed ($\\text{km/s}$)", "f": false},
+       {"p": "$d$: distance of the galaxy ($\\text{Mpc}$)", "f": false},
+       {"p": "$H_0$: the Hubble constant", "f": false},
+       {"math": "H_0 \\approx 70\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}"},
+       {"p": "$1\\,\\text{Mpc}$: light travels it in about $3.26$ million years."}
+     ],
+     "right": [{"fig": "kalvo/hubble", "f": false}],
+     "notes": "The points do not lie exactly on the line: galaxies also have motion of their own."},
+
+    {"type": "pohdi", "id": "keskipiste", "title": "Are we at the centre of the universe?",
+     "left": [
+       {"p": "Almost all galaxies are receding from us, and faster the farther away they are.", "f": false},
+       {"p": "Which explanation fits the observation?", "f": false},
+       {"p": "**We are not at the centre.** Space itself is expanding, so seen from any galaxy, distant galaxies recede on average in the same way."}
+     ],
+     "right": [{"fig": "kalvo/center", "f": false}],
+     "notes": "Listen to the explanations before the answer is revealed."},
+
+    {"type": "muistiinpano", "id": "laajenee", "title": "The universe is expanding", "cols": "c46",
+     "left": [
+       {"p": "**Space itself is expanding:** the distances between distant galaxies grow on average in the same proportion.", "f": false},
+       {"p": "The expansion has **no centre** and no edge."},
+       {"p": "Galaxies and stars do not themselves expand, because gravity holds them together."},
+       {"p": "The expansion also stretches the wavelength of light on its journey: this gives rise to **redshift**."}
+     ],
+     "right": [{"fig": "kalvo/expansion", "f": false}]},
+
+    {"type": "pohdi", "id": "punainen", "title": "Is a redshifted galaxy red in colour?",
+     "left": [
+       {"p": "The redshift of a galaxy is $z = 0.050$. Which line shifts by more nanometres, the blue-green one or the red one?", "f": false},
+       {"p": "**The red line**: the shift is the same fraction of the line's own wavelength, $\\Delta\\lambda = z\\,\\lambda_0$.", "f": "d"},
+       {"p": "Redshift means the shift of the lines, not the colour of the galaxy."}
+     ],
+     "right": [{"fig": "kalvo/two-lines", "f": false}]},
+
+    {"type": "esimerkki", "id": "esim", "title": "A galaxy and the Hubble constant", "cols": "c46",
+     "left": [
+       {"p": "The $\\text{H}\\alpha$ line of hydrogen is at $656.3\\,\\text{nm}$ in the laboratory and at $679.3\\,\\text{nm}$ in the light of a galaxy. The distance of the galaxy has been measured in another way: $150\\,\\text{Mpc}$.", "f": false},
+       {"p": "**a)** What is the recession speed of the galaxy?", "f": false},
+       {"p": "**b)** What value do you get for the Hubble constant?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/example", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk", "title": "Solution: a galaxy and the Hubble constant", "cols": "c64",
+     "left": [
+       {"h": "a) Redshift and speed"},
+       {"math": "z = \\frac{679.3\\,\\text{nm} - 656.3\\,\\text{nm}}{656.3\\,\\text{nm}} \\approx {n:ex-z:5}"},
+       {"p": "$z < 0.1$, so $v = cz$."},
+       {"math": "v = c\\,z = 2.998 \\cdot 10^{5}\\,\\text{km/s} \\cdot {n:ex-z:5} \\approx {n:vt:2}\\,{n:vr:3}\\,\\text{km/s}"},
+       {"h": "b) From the Hubble–Lemaître law"},
+       {"math": "v = H_0\\,d \\;\\Rightarrow\\; H_0 = \\frac{v}{d}", "main": true},
+       {"math": "H_0 = \\frac{{n:vt:2}\\,{n:vr:3}\\,\\text{km/s}}{150\\,\\text{Mpc}} \\approx {n:ex-H0:3}\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}"},
+       {"answer": "$v \\approx {n:v4:3} \\cdot 10^{4}\\,\\text{km/s}$ and $H_0 \\approx {n:ex-H0:3}\\,\\tfrac{\\text{km/s}}{\\text{Mpc}}$"}
+     ],
+     "right": [{"fig": "kalvo/solution", "f": false}],
+     "notes": "Reasonableness: the speed is about $3.5\\,\\%$ of the speed of light, so $z$ is small and $v = cz$ holds."},
+
+    {"type": "tilanne", "id": "alkurajahdys", "title": "The Big Bang and the cooling universe", "cols": "c46",
+     "left": [
+       {"p": "Following the expansion backwards leads to a very dense and hot state about $13.8$ billion years ago.", "f": false},
+       {"p": "It was not an explosion at one point: space began to expand everywhere."},
+       {"p": "In the fusion of the first minutes about $25\\,\\%$ of the mass of ordinary matter ended up as helium and about $75\\,\\%$ remained hydrogen."}
+     ],
+     "right": [{"fig": "kalvo/timeline", "f": false}]},
+
+    {"type": "pohdi", "id": "taustasateily", "title": "Why is the background radiation now microwaves?",
+     "left": [
+       {"p": "After about $380\\,000$ years electrons and protons formed hydrogen atoms. Radiation was hardly scattered by free electrons any more, because there were few of them. The temperature of the gas was about $3000\\,\\text{K}$.", "f": false},
+       {"p": "Now the radiation arrives almost evenly from every direction, as microwaves.", "f": false},
+       {"p": "**The expansion** has stretched the wavelengths by a factor of about $1100$.", "f": "s"},
+       {"p": "The spectrum now corresponds to a body at a temperature of $2.725\\,\\text{K}$: the **cosmic background radiation**.", "f": "s"}
+     ],
+     "right": [{"fig": "kalvo/cmb", "f": false}]},
+
+    {"type": "tilanne", "id": "alkuaineet", "title": "Stars make the heavier elements", "cols": "c46",
+     "left": [
+       {"p": "In very massive stars fusion continues all the way to iron and releases energy.", "f": false},
+       {"p": "The binding energy per nucleon is greatest in the region of iron and nickel."},
+       {"p": "Elements heavier than iron, such as gold, form mainly in **neutron capture**."},
+       {"p": "Supernovae and stellar winds spread the elements into space: the carbon in our bodies was made inside earlier stars."}
+     ],
+     "right": [{"fig": "fy8-16/alkuaineet", "f": false}]},
+
+    {"type": "pohdi", "id": "pimea", "title": "Why do stars at the edges of a galaxy orbit so fast?",
+     "left": [
+       {"p": "Stars and gas orbit the centre of a galaxy. Based on the gravity of the visible matter, the orbital speed far out should decrease. The measured speed, however, stays almost constant.", "f": false},
+       {"p": "Galaxies have much more mass than can be seen: **dark matter**.", "f": "p"},
+       {"p": "The expansion of the universe is accelerating. The cause is called **dark energy**.", "f": "e"}
+     ],
+     "right": [{"fig": "kalvo/rotation", "f": false}, {"fig": "kalvo/composition", "f": "e"}],
+     "notes": "What dark matter is made of and what dark energy is are not known."},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "To finish: what does redshift tell us?",
+     "left": [
+       {"p": "Why have the spectral lines of distant galaxies shifted towards red, and the more so the farther away the galaxy is?", "f": false},
+       {"p": "Space expands while the light travels and stretches the wavelength of the light."},
+       {"p": "The farther away the galaxy is, the longer the light travels and the more it is stretched."},
+       {"p": "In the past the galaxies were closer to each other."}
+     ],
+     "right": [{"img": "pics/fy8/hubble-deep-field.webp", "alt": "The Hubble Ultra Deep Field: a black sky full of different galaxies.", "f": false}],
+     "notes": "Everyone first writes two sentences."}
+  ]
+}
