@@ -2,7 +2,7 @@
 
 > **Why** does a sheet of paper stop alpha radiation while gamma radiation passes through the whole human body, and why is a substance that emits alpha radiation nevertheless especially harmful when it gets inside the body?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a table in a school physics laboratory. On the left is a shield built of lead bricks, with a small radiation source in its side. Violet and blue particles and orange wavy lines leave the source towards the right. In their way are three plates in a holder: paper, aluminium and lead; the violet particles stop at the paper, the blue ones at the aluminium, and the orange waves continue. On the right a Geiger–Müller tube is fixed to a stand, its cable leads to a counter, and the counter&#x27;s display shows spikes representing pulses." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a table in a school physics laboratory. On the left is a shield built of lead bricks, with a small radiation source in its side. Violet and blue particles and orange wavy lines leave the source towards the right. In their way are three plates in a holder: paper, aluminium and lead. On the right a Geiger–Müller tube is fixed to a stand, its cable leads to a counter, and the counter&#x27;s display shows spikes representing pulses." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-12-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

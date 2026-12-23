@@ -2,7 +2,7 @@
 
 > **Miksi** paperiarkki pysäyttää alfasäteilyn mutta gammasäteily läpäisee koko ihmisen kehon, ja miksi alfasäteilyä lähettävä aine on silti erityisen haitallista, kun sitä joutuu elimistön sisään?
 
-<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: koulun fysiikan laboratorion pöytä. Vasemmalla lyijytiilistä kasattu suoja, jonka kyljessä on pieni säteilylähde. Lähteestä lähtee oikealle violetteja ja sinisiä hiukkasia ja oransseja aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy; violetit hiukkaset pysähtyvät paperiin, siniset alumiiniin, ja oranssit aallot jatkavat. Oikealla telineeseen kiinnitetty Geigerin ja Müllerin putki, jonka johto menee laskuriin, ja laskurin näytössä on pulsseja kuvaavia piikkejä." class="fig-hero" style="max-width:100%;font-size:24px">
+<svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: koulun fysiikan laboratorion pöytä. Vasemmalla lyijytiilistä kasattu suoja, jonka kyljessä on pieni säteilylähde. Lähteestä lähtee oikealle violetteja ja sinisiä hiukkasia ja oransseja aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy. Oikealla telineeseen kiinnitetty Geigerin ja Müllerin putki, jonka johto menee laskuriin, ja laskurin näytössä on pulsseja kuvaavia piikkejä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy8/fy8-12-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 

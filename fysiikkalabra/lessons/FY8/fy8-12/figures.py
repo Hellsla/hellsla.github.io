@@ -216,8 +216,7 @@ def hero():
     a Geiger-Müller tube on a stand and its counter; radiation from the source, part of it stopped by the plates."""
     f = H.hero("fy812-hero", "Kuvitus: koulun fysiikan laboratorion pöytä. Vasemmalla lyijytiilistä kasattu suoja, jonka "
                "kyljessä on pieni säteilylähde. Lähteestä lähtee oikealle violetteja ja sinisiä hiukkasia ja oransseja "
-               "aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy; violetit hiukkaset "
-               "pysähtyvät paperiin, siniset alumiiniin, ja oranssit aallot jatkavat. Oikealla telineeseen kiinnitetty "
+               "aaltoviivoja. Niiden tiellä on telineessä kolme levyä: paperi, alumiini ja lyijy. Oikealla telineeseen kiinnitetty "
                "Geigerin ja Müllerin putki, jonka johto menee laskuriin, ja laskurin näytössä on pulsseja kuvaavia piikkejä.")
     H.tiles(f, 470, 75, RULE_LIGHT, PAPER)
     f.rect(0, 470, 1200, 130, H.grad(f, "fy812h-floor", RULE_LIGHT, RULE, y1=470, y2=600))   # the floor under the table
@@ -237,14 +236,14 @@ def hero():
     f.rect(490, 250, 10, 206, WHITE, INK, 3)
     f.rect(560, 250, 22, 206, ALUMINIUM, INK, 3)
     f.rect(620, 250, 34, 206, IRON, INK, 3)
-    # radiation from the source
-    for k, (y, kind) in enumerate(((346, "a"), (366, "b"), (386, "g"), (326, "g"))):
+    # radiation from the source, drawn only up to the first plate: what gets through is the student's prediction
+    for y, kind in ((346, "a"), (366, "b"), (386, "g"), (326, "g")):
         if kind == "a":
-            f.line(420, y, 484, y, ALPHA, 4, cap="round"); f.circle(486, y, 8, ALPHA, WHITE, 2)
+            f.line(420, y, 462, y, ALPHA, 4, cap="round"); f.circle(464, y, 8, ALPHA, WHITE, 2)
         elif kind == "b":
-            f.line(420, y, 552, y, BETA, 3, cap="round"); f.circle(554, y, 6, BETA, WHITE, 2)
+            f.line(420, y, 462, y, BETA, 3, cap="round"); f.circle(464, y, 6, BETA, WHITE, 2)
         else:
-            photon(f, 420, y, 620, y, GAMMA, 3.5, 6, 1); photon(f, 654, y, 760, y, GAMMA, 3, 6, 16)
+            photon(f, 420, y, 474, y, GAMMA, 3.5, 6, 14)
     # the GM tube on a stand
     f.rect(900, 456, 140, 14, METAL_EDGE, INK, 3, 3)
     f.rect(960, 190, 14, 266, ALUMINIUM, INK, 3)
