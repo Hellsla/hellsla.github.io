@@ -62,7 +62,7 @@
         },
         {
           "text": "Autot ovat silloin samassa paikassa, koska kuvaajat kohtaavat toisensa.",
-          "feedback": "Kuvaajat kohtaavat, kun nopeudet ovat yhtä suuret. Paikat eivät silloin ole samat. Kohtaamisen näkee vain $(t,x)$-kuvaajasta."
+          "feedback": "Kuvaajat kohtaavat, kun nopeudet ovat yhtä suuret. Paikat voivat silti olla eri. Kohtaamisen näkee vain $(t,x)$-kuvaajasta."
         },
         {
           "text": "Autot ovat silloin kulkeneet saman matkan, koska ne ovat ajaneet yhtä kauan.",
