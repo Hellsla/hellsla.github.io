@@ -10,7 +10,7 @@
 // simState: m1, m2 (t), r (m), F1, F2 (µN), a1, a2 (nm/s²), Fr2 (µN·m²), npts, uF (µN per bar), uA (nm/s² per bar).
 // Every canvas text goes through lab(), which pushes its ink box to simState.labels. p5.js 1.9 instance mode.
 new p5((p) => {
-  const GAMMA = 6.674e-11, RHO = 3000, PPM = 40, BAR = 50, LMAX = 130, FMAX = 70;
+  const GAMMA = 6.674e-11, RHO = 3000, PPM = 40, BAR = 50, LMAX = 130, FMAX = 110;
   const RED = [201, 42, 42], ORANGE = [232, 89, 12], INKC = [31, 41, 51], MUTEDC = [107, 116, 128], RULEC = [227, 220, 203];
   const WIDE = { H: 400, x1: 95, yS1: 16, yS2: 38, yF1: 40, yF2: 66, cy: 122, yA1: 178, yA2: 200, yR: 222, gTop: 236,
                  gx0: 70, gy0: 368, gy1: 274, gx1: 470 };
@@ -110,20 +110,25 @@ new p5((p) => {
       if (i % 9 === 0) { p.fill(255, 255, 255, 30); p.circle(sx, sy, 5 * d); p.stroke(255, 255, 255, al * 0.6); p.strokeWeight(0.7); p.line(sx - 3 * d, sy, sx + 3 * d, sy); p.line(sx, sy - 3 * d, sx, sy + 3 * d); }
     }
     rock(x1, cy, R1, 1); rock(x2, cy, R2, 2);
-    lab('$m_1$', x1 - R1 - 6 * U, cy + fh * 0.35, 'r', fh, [255, 255, 255]);
-    lab('$m_2$', x2 + R2 + 6 * U, cy + fh * 0.35, 'l', fh, [255, 255, 255]);
-    // forces: from above each centre, towards the other body, the same scale
-    const LF1 = M.F1 * kF, LF2 = M.F2 * kF;
+    // forces: each starts at its body's centre line and is drawn over the rocks, F1 a little above it and F2 below (teacher B 815);
+    // a very small force still gets a short arrow, so its direction shows
+    const LF1 = M.F1 * kF, LF2 = M.F2 * kF, D1 = Math.max(LF1, 8 * U), D2 = Math.max(LF2, 8 * U);
     window.simState.LF = LF1;
-    arrow(x1, cy - 5 * U, x1 + LF1, cy - 5 * U, RED, 3.2 * U, 12 * U);                   // a force starts in the body (teacher B 815)
-    arrow(x2, cy + 5 * U, x2 - LF2, cy + 5 * U, RED, 3.2 * U, 12 * U);
-    lab('$\\overline{F}_1$', x1 - 2 * U, cy - Math.max(R1, R2, 1.1 * fh) - 6 * U, 'r', fh, [255, 168, 168]);
-    lab('$\\overline{F}_2$', x2 + 4 * U, cy + Math.max(R1, R2, 1.1 * fh) + fh * 0.9, 'l', fh, [255, 168, 168]);
+    lab('$m_1$', Math.min(x1 - R1, x2 - D2) - 6 * U, cy + fh * 0.35, 'r', fh, [255, 255, 255]);
+    lab('$m_2$', Math.max(x2 + R2, x1 + D1) + 6 * U, cy + fh * 0.35, 'l', fh, [255, 255, 255]);
+    arrow(x1, cy - 7 * U, x1 + D1, cy - 7 * U, RED, 3.2 * U, 12 * U);
+    arrow(x2, cy + 7 * U, x2 - D2, cy + 7 * U, RED, 3.2 * U, 12 * U);
+    // the forces with their values above the rocks: side by side when there is room, else F2 a row higher
+    const s1 = `$\\overline{F}_1 = ${sig(M.F1)}\\,\\mu\\text{N}$`, s2 = `$\\overline{F}_2 = ${sig(M.F2)}\\,\\mu\\text{N}$`;
+    p.textSize(fh); const w1 = p.textWidth(s1), w2 = p.textWidth(s2), mid = (c, w) => Math.min(Math.max(c, w / 2 + 6), 594 - w / 2);
+    const c1 = mid(x1, w1), c2 = mid(x2, w2), yF = cy - Math.max(R1, R2, 1.1 * fh) - 6 * U;
+    lab(s1, c1, yF, 'c', fh, [255, 168, 168]);
+    lab(s2, c2, c2 - c1 > (w1 + w2) / 2 + 12 ? yF : yF - 1.45 * fh, 'c', fh, [255, 168, 168]);
     // accelerations: from below each centre, towards the other body, the same scale
     const LA1 = M.a1 * kA, LA2 = M.a2 * kA;
     guide(x1, cy + R1, L.yA1); guide(x2, cy + R2, L.yA2);
-    arrow(x1, L.yA1, x1 + Math.max(LA1, 1), L.yA1, ORANGE, 2.6 * U, 10 * U, true);
-    arrow(x2, L.yA2, x2 - Math.max(LA2, 1), L.yA2, ORANGE, 2.6 * U, 10 * U, true);
+    arrow(x1, L.yA1, x1 + Math.max(LA1, 8 * U), L.yA1, ORANGE, 2.6 * U, 10 * U, true);
+    arrow(x2, L.yA2, x2 - Math.max(LA2, 8 * U), L.yA2, ORANGE, 2.6 * U, 10 * U, true);
     lab('$\\overline{a}_1$', x1 - 8 * U, L.yA1 + fh * 0.35, 'r', fh, [255, 192, 120]);
     lab('$\\overline{a}_2$', x2 + 8 * U, L.yA2 + fh * 0.35, 'l', fh, [255, 192, 120]);
     // the distance between the centres
@@ -166,7 +171,7 @@ new p5((p) => {
     }
     p.strokeCap(p.SQUARE); p.stroke(...DK); p.strokeWeight(w + 2.6); p.line(xa, ya, xb - s * h * 0.8, yb);
     p.stroke(...col); p.strokeWeight(w); p.line(xa, ya, xb - s * h * 0.8, yb); p.strokeCap(p.ROUND);
-    p.stroke(...DK); p.strokeWeight(1.3); p.strokeJoin(p.MITER); p.fill(...col); const hw = Math.max(h * 0.45, H * 0.3);   // the head stays wide enough to see when the force is small
+    p.stroke(...DK); p.strokeWeight(1.3); p.strokeJoin(p.MITER); p.fill(...col); const hw = Math.max(h * 0.45, H * 0.38);   // the head stays wide enough to see when the force is small
     p.triangle(xb, yb, xb - s * h, yb - hw, xb - s * h, yb + hw);
     p.strokeJoin(p.ROUND); p.noStroke();
   }

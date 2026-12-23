@@ -122,19 +122,19 @@
  {
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],1); I(R[1],1); I(R[2],10);",
   "expr": "window.simState.uF",
-  "expected": 10,
+  "expected": 5,
   "tol": 0.001,
-  "note": "force scale set by the masses (16,7 µN at 2 m is 70 px): bar 10 µN, arrow at 10 m 2,8 px"
+  "note": "force scale set by the masses (16,7 µN at 2 m is 110 px): bar 5 µN, arrow at 10 m drawn as the shortest one"
  },
  {
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],2);",
   "expr": "window.simState.uF",
-  "expected": 1000,
+  "expected": 500,
   "tol": 0.001,
-  "note": "force scale bar: 1000 µN step (arrow at 2 m is 70 px, not past the other centre)"
+  "note": "force scale bar: 500 µN step (arrow at 2 m is 110 px)"
  },
-{"setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],3);", "expr": "window.simState.LF", "expected": 31.11, "tol": 0.05, "note": "same masses, 3 m: 70·(2/3)² px"},
-{"setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],6);", "expr": "window.simState.LF", "expected": 7.78, "tol": 0.05, "note": "same masses, twice as far: a quarter of the arrow"},
+{"setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],3);", "expr": "window.simState.LF", "expected": 48.89, "tol": 0.05, "note": "same masses, 3 m: 110·(2/3)² px"},
+{"setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],6);", "expr": "window.simState.LF", "expected": 12.22, "tol": 0.05, "note": "same masses, twice as far: a quarter of the arrow"},
  {
   "setup": "const R=[...document.querySelectorAll('#sim-root input[type=range]')]; const I=(e,v)=>{e.value=v; e.dispatchEvent(new Event('input',{bubbles:true})); e.dispatchEvent(new Event('change',{bubbles:true}));}; I(R[0],10); I(R[1],10); I(R[2],2); document.querySelector('#sim-root button').click(); I(R[2],5); I(R[2],8);",
   "expr": "window.simState.npts",
