@@ -17,9 +17,10 @@ def title():
     art = _page().hero()
     label = re.search(r'aria-label="[^"]*"', art).group(0)
     body = art[art.index(">") + 1:art.rindex("</svg>")]
+    again = re.sub(r'(id="|url\(#|href="#)', r'\1b-', body)   # the second copy gets ids of its own
     return (f'<svg data-style="house" viewBox="0 0 600 615" role="img" {label}><rect width="600" height="615" fill="#f6f1e6"/>'
             f'<svg x="0" y="10" width="600" height="232" viewBox="0 150 764 300">{body}</svg>'
-            f'<svg x="120" y="245" width="360" height="360" viewBox="796 108 384 384">{body}</svg></svg>')
+            f'<svg x="120" y="245" width="360" height="360" viewBox="796 108 384 384">{again}</svg></svg>')
 
 
 def cycle():
@@ -249,7 +250,7 @@ def atom():
     f.circle(470, 210, 80, HEAT_LIGHT, HEAT, 4)
     f.line(207, 204, 420, 148, MUTED, 3, "8 6"); f.line(207, 216, 420, 272, MUTED, 3, "8 6")
     _t(f, 200, 416, "vetyatomi"); _t(f, 470, 330, "protoni", INK, 34, 200)
-    _t(f, 470, 436, "ei mittakaavassa", MUTED, 30, 260)
+    _t(f, 470, 60, "ei mittakaavassa", MUTED, 30, 260)
     return f.svg()
 
 

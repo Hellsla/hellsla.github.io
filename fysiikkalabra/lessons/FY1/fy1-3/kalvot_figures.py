@@ -201,3 +201,18 @@ def threetimes():
 
 
 FIGURES.update({"watches": watches, "truth": truth, "outlier": outlier, "shifted": shifted, "targets": targets, "relative": relative, "sixtimes": sixtimes, "threetimes": threetimes})
+
+
+def half_step():
+    f = Fig("kal-half", 330, "Viivaimen lukema: asteikkoväli 1 mm, lukeman epävarmuus puoli väliä 0,5 mm.", size=34)
+    _ruler(f, 60, 130, 480, 4, 70)
+    for i in range(5):
+        _m(f, 60 + i * 120, 236, str(i), INK, 34, 80)
+    f.arrow(330, 56, 330, 124, HEAT, 5, 18)
+    f.line(180, 280, 300, 280, INK, 4); f.line(180, 266, 180, 294, INK, 4); f.line(300, 266, 300, 294, INK, 4)
+    _m(f, 240, 318, r"d = 1\,\text{mm}", INK, 32, 220)
+    _m(f, 430, 40, r"\Delta x = 0{,}5\,\text{mm}", HEAT, 34, 260)
+    return f.svg()
+
+
+FIGURES.update({"half-step": half_step})
