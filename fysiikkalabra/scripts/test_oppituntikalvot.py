@@ -108,6 +108,7 @@ def main():
               and re.search(r"""["'/]kalvot/""", f.read_text(errors="ignore"))]
     check("no script (the search index and the front pages among them) writes an address of a deck", not others, others)
     unlisted()
+    published()
     parallel(paths, a.shots, max(1, a.jobs))
     browser([], a.shots)                 # the kinds of slide that no deck may happen to have
     report()
@@ -151,6 +152,21 @@ def english():
         left = sorted({m.group(1) for m in FINNISH.finditer(seen)})
         check(f"{key} en: no Finnish on the slides", not left, left)
         check(f"{key} en: says it is English", '<html lang="en"' in page)
+
+
+def published():
+    """Only the Finnish decks are published until the teacher approves the English ones (B 810)."""
+    build = (ok.ROOT / "scripts/build.py").read_text(encoding="utf-8")
+    check("build: the lesson slides are written in Finnish only", re.findall(r"oppituntikalvot\.write\(([^)]*)\)", build) == ['SITE, lang="fi"'])
+    deck = next((p for p in ok.sources(lang="en")), None)
+    if deck is None: return
+    with tempfile.TemporaryDirectory() as tmp:
+        made = ok.write(tmp, deck.parent.name, lang="fi")
+        english = [m for m in made if m.endswith("-en.html")]
+        check("Finnish only: no English deck is written", made and not english, english or made)
+        links = [f.name for f in (pathlib.Path(tmp) / ok.OUT_DIR).glob("*.html")
+                 if re.search(r'-en\.html|<html lang="en"', f.read_text(encoding="utf-8"))]
+        check("Finnish only: neither the list nor a deck links an English one", not links, links)
 
 
 def unlisted():
