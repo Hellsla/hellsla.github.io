@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 138b74e6cd6705e0
+CONTENT-HASH: 09da182113cf9568
 
 ## Blocking
 None.
 
 ## Polish
-- fy6-s2 d: the reasonableness line "if there were no fuse" reads as if the fuse removed the 15 W at once, though the answer now says it may not blow for a long time; write "as long as the fuse has not blown".
-- fy6-s2 d: the task asks whether the protection works, but neither the solution nor the rubric says it outright; add that the fuse does not reliably protect the cable against this overload. The conclusion point also bundles three claims into 1 point.
-- fy6-s3 a: the pointer to part c in the solution and rubric tells a student who opens a before doing c what c is about; drop the pointer and keep the sentence.
-- fy6-s1: the aside on drift velocity of charge carriers (task and d solution) does not serve any part; shorten or remove.
+- fy6-s2 d, solutions "Also accepted": "the voltage of the lamps (8.6 V) may also be calculated" is stale, since the task and rubric now require it. Delete the line.
+- fy6-s2 d (Reasonableness): "Without a fuse, ... 15 W" suggests the fuse removes this at once, although the answer says it may not blow for a long time. Write "As long as the fuse has not blown".
+- fy6-s2 d: the task asks whether the protection works, but neither solution nor rubric says outright that the fuse does not reliably protect the cable against this overload. The conclusion point also bundles three claims.
+- fy6-s3 a: the pointer "(part c)" in solution and rubric tells a student what c is about before doing it. Drop the pointer, keep the sentence.
+- fy6-s1: the drift-velocity aside (task text and d solution) serves no part and lengthens a long stem.
+- fy6-s4 d: "Why do the safe servicing ... and making sure ... belong to a professional" is heavy English. Write "Why should safe servicing, including checking that the capacitor is de-energised, be left to a trained professional?"
 
 ## Checked
-- Changes since the round 4 PASS: s2 d fuse verdict (now physically careful), s3 a air-resistance sentence, s4 d opening sentence (removes the 300 V / 220 V ambiguity), s1 c and d wording. None discloses an answer before the student acts in the same part.
-- Independent application: four unfamiliar situations, four connected parts each of rising demand; no heading or prompt names the model or formula. s1 requires reading raw data and graphing.
+- Independent application: four unfamiliar situations, four connected parts each with rising demand; no heading or prompt names the model or formula. s1 requires choosing a model from raw data and graphing.
 - Rubrics are specific and observable, solutions symbolic before numbers, common mistakes real.
-- Workload fits a module-end set of a 2 op course; contexts and competencies vary.
-- `docs/coverage/FY6.md` does not exist in this tree, so coverage was judged only against the packet's course goals and contents.
+- s2 d now asks and scores the lamp voltage; the fuse verdict is physically careful.
+- Workload suits a module-end set of a 2 op course; contexts and competencies vary.
+- `docs/coverage/FY6.md` does not exist, so coverage was judged only against the packet's course goals and contents.
