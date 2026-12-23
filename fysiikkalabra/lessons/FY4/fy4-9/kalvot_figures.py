@@ -46,7 +46,7 @@ def cart_start():
     f.rect(0, 0, 600, 300, "#f7f3ec", None, 0, 14)
     track(f, 220)
     cart(f, 80, 220, 160, 74)
-    bumper(f, 466, 220, True)
+    bumper(f, 466, 220, False)
     f.arrow(100, 98, 250, 98, VELOCITY, 7, 22)
     f.tex(268, 98, r"\overline{v}", "start", VELOCITY, 40)
     f.arrow(230, 270, 370, 270, INK, 2.5, 14); f.tex(382, 270, "+x", "start")
@@ -201,7 +201,10 @@ def _page():
 
 def title():
     """The chapter's high jumper, cut to the jumper, bar and mat."""
-    return crop(_page().hero(), 370, 20, 570, 590)
+    # without the dashed flight path: it runs below the jumper and does not match the jump
+    svg, count = re.subn(r'<path [^>]*stroke-dasharray="10 9"[^>]*/>', "", _page().hero())
+    assert count == 1
+    return crop(svg, 370, 20, 570, 590)
 
 
 def bounce():

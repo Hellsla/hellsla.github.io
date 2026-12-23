@@ -200,7 +200,7 @@
      "f": false
     },
     {
-     "p": "**Keskimääräinen voima** antaisi samassa ajassa saman impulssin:"
+     "p": "**Keskimääräinen voima** antaisi samassa ajassa saman impulssin. Sen suuruus:"
     },
     {
      "math": "F_\\text{ka} = \\frac{|\\Delta p|}{\\Delta t}",
@@ -253,7 +253,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "Valitse **positiivinen suunta**: kohti seinää.",
+     "p": "Pallo kimpoaa suoraan takaisin **samalla vauhdilla**. **Positiivinen suunta**: kohti seinää.",
      "f": false
     },
     {
@@ -379,7 +379,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "$0{,}40\\,\\text{kg}$:n pallo osuu seinään nopeudella $5{,}0\\,\\text{m/s}$ ja kimpoaa takaisin samalla vauhdilla.",
+     "p": "$0{,}40\\,\\text{kg}$:n pallo osuu seinään nopeudella $5{,}0\\,\\text{m/s}$ ja kimpoaa suoraan takaisin samalla vauhdilla.",
      "f": false
     },
     {
