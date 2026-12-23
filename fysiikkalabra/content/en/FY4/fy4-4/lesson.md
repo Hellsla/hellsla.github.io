@@ -9,7 +9,7 @@
 ## Key idea
 
 ### The net force changes the velocity
-In the chapter *Interaction and force: Newton's first and third laws* you learned that an object's velocity stays unchanged when the forces acting on it cancel each other. The object is then at rest or moves in a straight line at constant velocity. When the forces do not cancel, the velocity changes: the object speeds up, slows down or turns. What matters is not any single force but the combined effect of all the forces acting on the object, the **net force** $\Sigma\overline{F}$. It is the vector sum of the forces, not just one force added to another.
+In the chapter *Interaction and force: Newton's first and third laws* you learned that an object's velocity stays unchanged when the forces acting on it cancel each other. The object is then at rest or moves in a straight line at constant velocity. When the forces do not cancel, the velocity changes: the object speeds up, slows down or turns. What matters is not any single force but the combined effect of all the forces acting on the object, the **net force** $\Sigma\overline{F}$. It is the vector sum of the forces, not an additional force.
 
 On the left of the figure a box rests on the floor. The weight $\overline{G}$ and the normal force $\overline{N}$ from the floor are equal and opposite, so the net force is zero. On the right the box is pulled by a rope. The vertical forces still cancel, but horizontally the tension $\overline{T}$ in the rope is greater than the friction force $\overline{F}_\mu$ from the floor. The net force points to the right, and the box accelerates to the right.
 

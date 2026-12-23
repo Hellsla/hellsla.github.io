@@ -96,9 +96,9 @@ Simulaation mallin arvot kärrylle näyttävät kaksi sääntöä. Kun kokonaisv
 Tästä saadaan vastaus alun kysymykseen. Moottori pyörittää vetäviä pyöriä, ja tie työntää renkaita eteenpäin. Tämä voima on yhtä suuri lastatussa ja tyhjässä autossa. Lastatun auton massa on paljon suurempi, joten sen kiihtyvyys jää pieneksi. Lastin paino ei vedä autoa taaksepäin, koska tien tukivoima kumoaa sen. Raskas lasti kyllä kasvattaa renkaiden vierimisvastusta, mutta pääsyy hitaaseen lähtöön on suuri massa.
 
 ```pysahdy
-Sama voima työntää tyhjää ja täyttä kauppakärryä. Kumpi lähtee liikkeelle nopeammin ja miksi?
+Sama kokonaisvoima vaikuttaa tyhjään ja täyteen kauppakärryyn. Kumpi kiihtyy enemmän ja miksi?
 ---
-Tyhjä kärry, koska sen massa on pienempi. Suuri massa vastustaa enemmän nopeuden muuttumista.
+Tyhjä kärry, koska sen massa on pienempi. Suuri massa vastustaa enemmän nopeuden muuttumista. Kaksinkertainen massa puolittaa kiihtyvyyden.
 ```
 
 ## Kaava: Newtonin toinen laki

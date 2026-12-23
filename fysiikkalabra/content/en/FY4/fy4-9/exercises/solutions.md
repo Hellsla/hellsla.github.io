@@ -314,7 +314,7 @@ Reasonableness: $80\,\text{kg}$ is of the order of the mass of an adult, and wit
 **Principle:** In the fall the speed grows to $v = \sqrt{2gh}$. When you stop, the momentum changes from $mv$ to zero, and the average net force is the change in momentum per unit of time, $F = \Delta p : \Delta t$.
 **Model answer:** The estimate is made first in the head and then checked with a closer calculation.
 
-**Assumptions.** Height $h \approx 1.0\,\text{m}$ (given; a reasonable range is $0.8\ldots1.2\,\text{m}$). Stopping time $\Delta t \approx 0.05\,\text{s}$ (given; a reasonable range is $0.04\ldots0.06\,\text{s}$). Mass $m = 70\,\text{kg}$ (given). Only gravity acts during the fall, with $g = 9.81\,\text{m/s}^2$. The force is constant during the stop.
+**Assumptions.** Height $h \approx 1.0\,\text{m}$ (given; a reasonable range is $0.8\ldots1.2\,\text{m}$). Stopping time $\Delta t \approx 0.05\,\text{s}$ (given; a reasonable range is $0.04\ldots0.06\,\text{s}$). Mass $m = 70\,\text{kg}$ (given). Only gravity acts during the fall, with $g = 9.81\,\text{m/s}^2$. The force is constant during the stop, and the net force is the sum of the support force of the floor and the weight.
 
 **Formula in symbols.** $v = \sqrt{2gh}$, $p = mv$ and $F = \dfrac{\Delta p}{\Delta t}$.
 

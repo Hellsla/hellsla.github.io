@@ -2,7 +2,7 @@
   "version": 1,
   "contribution": "Tutkit vuoristoradan simulaatiota ja löydät kaksi asiaa. Ilman vastusvoimaa nopeus laakson pohjalla ei riipu massasta eikä radan muodosta. Vastusvoiman kanssa mekaaninen energia pienenee täsmälleen vastusvoiman työn $-F s$ verran. Sen jälkeen johdetaan, että kokonaisvoiman työ on liike-energian muutos. Lisäksi paino ja kitka erotetaan konservatiiviseksi ja ei-konservatiiviseksi voimaksi.",
   "learn": [
-    "selittämään, milloin mekaaninen energia säilyy ja miksi se muuttuu, kun kitka tai ilmanvastus tekee työtä.",
+    "selittämään, milloin mekaaninen energia säilyy ja mihin se muuttuu, kun kitka tai ilmanvastus tekee työtä.",
     "laskemaan nopeuden tai korkeuden mekaanisen energian säilymislailla.",
     "laskemaan muiden voimien kuin painon tekemän työn energiaperiaatteella."
   ],

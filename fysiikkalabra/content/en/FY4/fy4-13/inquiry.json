@@ -441,7 +441,7 @@
       "tolerance": 0.02,
       "hints": [
         "Draw the free-body diagram of each body and choose the positive direction along the motion.",
-        "Cart: $T = m_1 a$. Hanging mass: $m_2 g - T = m_2 a$. Solve $a$ first.",
+        "Cart: $T = m_1 a$. Hanging mass: $m_2 g - T = m_2 a$. Solve for $a$ first.",
         "$a = \\dfrac{m_2 g}{m_1 + m_2}$ and $T = m_1 a$."
       ],
       "mistakes": [

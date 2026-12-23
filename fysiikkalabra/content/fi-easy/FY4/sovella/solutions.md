@@ -167,7 +167,7 @@ Mallikuvan katkoviivanuolet $G_x$ ja $G_y$ ovat painon komponentit. Komponentti 
 Mallikuvassa rinne on piirretty jyrkemmäksi ja kitka suuremmaksi kuin tehtävässä, jotta nuolet erottuvat toisistaan: $4{,}0^\circ$:n rinteessä tukivoima on lähes yhtä suuri kuin paino ja kitka hyvin lyhyt.
 
 ### c)
-**Annettu:** rinteen kaltevuuskulma $\alpha = 4{,}0^\circ$, $g = 9{,}81\,\text{m/s}^2$ a-kohdan kuvaaja ja massa $m = 72\,\text{kg}$
+**Annettu:** rinteen kaltevuuskulma $\alpha = 4{,}0^\circ$, $g = 9{,}81\,\text{m/s}^2$, a-kohdan kuvaaja ja massa $m = 72\,\text{kg}$
 **Kysytty:** kummankin voiteen liukukitkakerroin, $\mu_\text{A}$ ja $\mu_\text{B}$
 **Periaate:** Kuvaajat ovat suoria, joten kiihtyvyys on vakio. Kiihtyvyys on suoran kulmakerroin. Newtonin toisen lain mukaan kiihtyvyyden aiheuttaa voimien summa. Siksi kiihtyvyydestä päätellään kitkavoima ja siitä kitkakerroin. Rinteessä akselit kannattaa valita rinteen suuntaisesti, koska liike on rinteen suuntaista.
 **Voimakuvio:** Käytetään b-kohdan kuviota. $x$-akseli osoittaa rinnettä alas ja $y$-akseli kohtisuoraan rinteestä ulos. Painon komponentit ovat $G_x = mg\sin\alpha$ rinnettä alas ja $G_y = mg\cos\alpha$ rinnettä kohti. Tukivoima osoittaa $y$-akselin suuntaan ja kitka $x$-akselia vastaan.

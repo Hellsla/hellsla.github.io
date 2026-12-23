@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1759202874711a07
+CONTENT-HASH: eaaea679449e715d
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi/FY4/fy4-15/exercises/exercises.json:298 — 0.6213 is the inverted ratio 1017/1637, but the feedback warns against using the difference. — Say: the ratio is the wrong way round; divide the later power by the earlier one (in the language of the file).
+None.
 
 ## Checked
-- New feedback, L2-09 (61320, 2.555, 511) and L2-10 (2.37, 1.333, 0.6213, 620): values reproduce errors; answer not disclosed.
-- Finnish in the changed text is correct.
-- Text-only change; captures not opened.
+- Delta: one distractor's feedback now reads "jokaisesta vesikilogrammasta saatava energia kasvaa"; the case is correct.
+- The feedback still names the wrong idea (more flow) and explains the gain per kilogram; no change to tasks, levels or answers.

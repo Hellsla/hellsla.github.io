@@ -156,7 +156,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{N}$",
-          "feedback": "Oikein: tukivoima on $N \\approx 981\\,\\text{N}$ ja suurin lepokitka on $F = \\mu_0 N \\approx 490\\,\\text{N}$, eli satoja newtoneita.",
+          "feedback": "Oikein: tukivoima on $N \\approx 981\\,\\text{N}$ ja suurin lepokitka on $F = \\mu_0 N \\approx 490\\,\\text{N}$, eli $4{,}9\\cdot10^{2}\\,\\text{N}$. Kerroin $4{,}9$ on yli $3$, joten suuruusluokka on $10^{3}\\,\\text{N}$.",
           "correct": true
         },
         {

@@ -500,7 +500,7 @@
       "stage": "tarkista",
       "type": "choice",
       "title": "1. Käsite",
-      "prompt": "Jousipyssyn jousi jännitetään ja nuoli ammutaan. Toisessa tilanteessa lattialla liukuva laatikko pysähtyy kitkan takia. Kumpaan voimaan liittyy potentiaalienergia?",
+      "prompt": "Jousipyssyn jousi jännitetään ja pallo ammutaan. Toisessa tilanteessa lattialla liukuva laatikko pysähtyy kitkan takia. Kumpaan voimaan liittyy potentiaalienergia?",
       "choices": [
         {
           "text": "Jousivoimaan, koska jousi palauttaa siihen siirretyn energian liikkeeksi.",

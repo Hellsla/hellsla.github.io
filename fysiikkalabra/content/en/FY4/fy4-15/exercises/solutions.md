@@ -51,7 +51,7 @@
 ## fy4-15-L2-01
 **Given:** electric power $P = 10.0\,\text{MW}$, head $h = 12.0\,\text{m}$, efficiency $\eta = 0.880$; density of water $\rho = 1000\,\text{kg/m}^3$, $g = 9.81\,\text{m/s}^2$
 **Find:** the flow rate $Q$ in $\text{m}^3\text{/s}$
-**Principle:** Falling water loses potential energy, and the plant converts the fraction $\eta$ of it into electricity. We solve the flow rate that gives the desired power from the formula for the power of a hydropower plant.
+**Principle:** Falling water loses potential energy, and the plant converts the fraction $\eta$ of it into electricity. We solve for the flow rate that gives the desired power from the formula for the power of a hydropower plant.
 **Formula:** $E_\text{p} = mgh$, $m = \rho V = \rho Q t$, $P_\text{o} = \dfrac{E_\text{p}}{t} = \dfrac{\rho Q t g h}{t} = \rho Q g h$ and $\eta = \dfrac{P}{P_\text{o}}$, so $P = \eta P_\text{o} = \eta\rho Q g h$, from which $Q = \dfrac{P}{\eta\rho g h}$
 **Conversions:** $P = 10.0\,\text{MW} = 10.0 \cdot 10^{6}\,\text{W}$
 **Substitution:** The quantities are in SI units, and $\tfrac{\text{W}}{\text{kg/m}^3 \cdot \text{m/s}^2 \cdot \text{m}} = \tfrac{\text{m}^3}{\text{s}}$, so $Q = \dfrac{10.0 \cdot 10^{6}}{0.880 \cdot 1000 \cdot 9.81 \cdot 12.0}\,\tfrac{\text{m}^3}{\text{s}} = 96.53\,\tfrac{\text{m}^3}{\text{s}}$
@@ -229,7 +229,7 @@ The turbine cannot produce more than its rated power; the blades are turned to l
 ## fy4-15-L3-05
 **Given:** surplus powers $40$, $52$, $62$, $58$, $48$ and $40\,\text{MW}$ over six hours, as the mean of each hour (example data); lifting height $h = 85.0\,\text{m}$, efficiency of the pumps $\eta = 0.800$, volume of the upper reservoir $1.20 \cdot 10^{6}\,\text{m}^3$, consumption $40.0\,\text{MW}$; $\rho = 1000\,\text{kg/m}^3$, $g = 9.81\,\text{m/s}^2$
 **Find:** a) the volume $V$ of the pumped water in $\text{m}^3$; b) whether the water fits into the upper reservoir; c) how long the stored energy lasts for a consumption of $40.0\,\text{MW}$
-**Principle:** The surplus electric energy is power times time. The pumps convert the fraction $\eta$ of it into the potential energy $mgh$ of the water, from which the mass of the lifted water is solved, and then the volume $V = m/\rho$.
+**Principle:** The surplus electric energy is power times time. The pumps convert the fraction $\eta$ of it into the potential energy $mgh$ of the water, from which the mass of the lifted water is solved for, and then the volume $V = m/\rho$.
 **Formula:** $E = \sum P t$, $\eta E = mgh$, so $m = \dfrac{\eta E}{gh}$ and $V = \dfrac{m}{\rho}$
 **Conversions:** The power of each hour is constant, so $E$ comes out in megawatt-hours. Finally $1\,\text{MWh} = 10^{6}\,\text{W} \cdot 3600\,\text{s} = 3.6 \cdot 10^{9}\,\text{J}$.
 **Substitution:** The sum of the powers is $$\begin{aligned} &40 + 52 + 62 + 58 + 48 \\ &+ 40 \\ &= 300\,\text{MW} \end{aligned}$$, and each power lasts one hour, so $E = 300\,\text{MWh} = 300 \cdot 3.6 \cdot 10^{9}\,\text{J} = 1.08 \cdot 10^{12}\,\text{J}$. The energy transferred to the water is $\eta E = 0.800 \cdot 1.08 \cdot 10^{12}\,\text{J} = 8.64 \cdot 10^{11}\,\text{J}$. The mass and the volume are
@@ -296,7 +296,7 @@ The result is reasonable. The power of the wind is $P : \eta \approx 4.9\,\text{
 **Conversions:** $P = 511\,\text{kW} = 0.511\,\text{MW}$, and the time is kept in hours, so the energy comes out in megawatt-hours.
 **Substitution:** $E = 0.511\,\text{MW} \cdot 120\,\text{h} = 61.32\,\text{MWh} \approx 61.3\,\text{MWh}$
 **Answer:** $61.3\,\text{MWh}$, three significant figures like the power $511\,\text{kW}$ read from the graph.
-**Reasonableness:** The power is about $0.5\,\text{MW}$ and the time about $100\,\text{h}$, so the energy is about $50\,\text{MWh}$. The estimate fits only because the wind is assumed to be steady.
+**Reasonableness:** The power is about $0.5\,\text{MW}$ and the time about $100\,\text{h}$, so the energy is about $50\,\text{MWh}$. The energy is simply power times time only because the wind is assumed to be steady: in a varying wind the power changes all the time, and the power read at the mean speed does not give the correct energy.
 
 ## fy4-15-L2-10
 **Given:** the power curve as points, the wind speed rises from $9\,\text{m/s}$ to $12\,\text{m/s}$

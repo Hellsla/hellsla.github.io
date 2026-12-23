@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2311d2e581c4f9fe
+CONTENT-HASH: 5806c9dc13492b03
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY4/fy4-15/exercises/exercises.json:298 — 0.6213 is the inverted ratio 1017/1637, but the feedback warns against using the difference. — Say: the ratio is the wrong way round; divide the later power by the earlier one (in the language of the file).
+- solutions.md fy4-15-L2-09 Järkevyys — "Energia on tehon ja ajan tulo vain siksi" can suggest that E = Pt fails altogether in a varying wind — "Yhtä tehon arvoa voi käyttää koko ajalle vain siksi, että tuuli on oletettu tasaiseksi."
 
 ## Checked
-- New feedback, L2-09 (61320, 2.555, 511) and L2-10 (2.37, 1.333, 0.6213, 620): values reproduce errors; answer not disclosed.
-- Translated feedback matches the Finnish meaning; language is correct and plain.
-- Text-only change; captures not opened.
+- Delta: the distractor now says "korkeammalta pudotessaan", which ties it to the situation; it stays one clear misconception (mass grows) and its feedback still repairs it.
+- L2-09 Järkevyys now says why the steady-wind assumption matters, in short sentences; it follows the solution and discloses nothing before the answer.
+- Answers, levels and task texts are unchanged.

@@ -224,7 +224,7 @@ A skydiver whose mass with equipment is $85.0\,\text{kg}$ opens the parachute. A
   <foreignObject x="550" y="269.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$y$</div></foreignObject>
 </svg>
 
-From the diagram we write the net force $mg - F_\text{v}$ and solve the acceleration:
+From the diagram we write the net force $mg - F_\text{v}$ and solve for the acceleration:
 ```latex
 \begin{aligned}
 &mg - F_\text{v} = ma \\

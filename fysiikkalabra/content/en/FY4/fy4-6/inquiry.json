@@ -374,7 +374,7 @@
       "type": "numeric",
       "title": "Apply to a new situation",
       "fbd": "equations",
-      "prompt": "A moving walkway at an airport carries an $8.0\\,\\text{kg}$ suitcase upward at a constant velocity. The belt is at an angle of $15^\\circ$ to the horizontal, and the suitcase does not slip on the belt. How large is the friction force of the belt on the suitcase? Answer in newtons.",
+      "prompt": "A conveyor belt at an airport carries an $8.0\\,\\text{kg}$ suitcase upward at a constant velocity. The belt is at an angle of $15^\\circ$ to the horizontal, and the suitcase does not slip on the belt. How large is the friction force of the belt on the suitcase? Answer in newtons.",
       "answer": 20.31,
       "unit": "N",
       "tolerance": 0.02,

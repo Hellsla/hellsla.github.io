@@ -156,7 +156,7 @@
         },
         {
           "text": "$10^{3}\\,\\text{N}$",
-          "feedback": "Correct: the normal force is $N \\approx 981\\,\\text{N}$ and the largest static friction is $F = \\mu_0 N \\approx 490\\,\\text{N}$, hundreds of newtons.",
+          "feedback": "Correct: the normal force is $N \\approx 981\\,\\text{N}$ and the largest static friction is $F = \\mu_0 N \\approx 490\\,\\text{N}$, that is $4.9\\cdot10^{2}\\,\\text{N}$. The factor $4.9$ is greater than $3$, so the order of magnitude is $10^{3}\\,\\text{N}$.",
           "correct": true
         },
         {

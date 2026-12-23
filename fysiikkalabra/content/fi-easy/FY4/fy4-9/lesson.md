@@ -128,7 +128,7 @@ Sama pätee pysäyttämiseen. Kun liikkuva kappale pysäytetään, sen liikemä�
 </svg>
 
 ```pysahdy
-Kärry pysähtyy kovaan ja pehmeään puskuriin. Miksi pehmeä puskuri antaa kärryyn pienemmän voiman?
+Kärry pysähtyy kovaan ja pehmeään puskuriin. Miksi pehmeä puskuri kohdistaa kärryyn pienemmän voiman?
 ---
 Kummassakin liikemäärän muutos ja impulssi ovat yhtä suuret. Pehmeä puskuri pysäyttää kärryn pidemmässä ajassa, joten voima on pienempi.
 ```

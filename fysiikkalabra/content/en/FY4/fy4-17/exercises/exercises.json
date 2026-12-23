@@ -126,7 +126,7 @@
         {
           "text": "The buoyant force always equals the weight of the object.",
           "true": false,
-          "feedback": "False: the buoyant force equals the weight only when the object is at rest in the liquid or floats. For a sinking object the buoyant force is smaller than the weight and for a rising one greater."
+          "feedback": "False: the buoyant force equals the weight only when the object is at rest and no other force (a string, a rod, the bottom) acts on it, as for a floating object. For a sinking object the buoyant force is smaller than the weight and for a rising one greater."
         },
         {
           "text": "A buoyant force acts on the object even when it sinks.",
@@ -209,7 +209,7 @@
     {
       "id": "fy4-17-L2-06",
       "level": 2,
-      "text": "A ship moves from a river into the sea. In the river the water is fresh and in the sea salty, so the density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$, slightly greater than that of fresh water. The mass of the ship with its cargo does not change. What happens to the depth of the ship?",
+      "text": "A ship moves from a river into the sea. In the river the water is fresh and in the sea salty, so the density of sea water is $1.02 \\cdot 10^3\\,\\text{kg/m}^3$, slightly greater than that of fresh water. The mass of the ship with its cargo does not change. What happens to the draught of the ship?",
       "kind": [
         "concept",
         "reasoning"
@@ -228,12 +228,12 @@
           "feedback": "Correct: the buoyant force equals the weight of the ship, $\\rho V_\\text{disp} g = G$. When the density $\\rho$ increases and the weight stays the same, the displaced volume $V_\\text{disp}$ decreases."
         },
         {
-          "text": "The depth of the ship does not change, because the weight of the ship does not change",
+          "text": "The draught of the ship does not change, because the weight of the ship does not change",
           "feedback": "The weight does not change, but the buoyant force also depends on the density of the liquid. With the same displaced volume sea water would give a buoyant force greater than the weight, so the ship rises until the buoyant force again equals the weight."
         },
         {
           "text": "The ship sinks deeper, because waves in the sea press it down",
-          "feedback": "Even in a calm sea the depth of the ship changes because of the density. The buoyant force is caused by the pressure of the liquid, and a greater density gives the same buoyant force with a smaller submersion; waves are not part of this problem."
+          "feedback": "Even in a calm sea the draught of the ship changes because of the density. The buoyant force is caused by the pressure of the liquid, and a greater density gives the same buoyant force with a smaller submersion; waves are not part of this problem."
         }
       ]
     },

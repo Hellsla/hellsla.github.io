@@ -222,7 +222,7 @@ a alas
 akselit -30
 komponentit G
 ```
-**Kaava:** $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, joten $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, ja $F_\mu = \mu N = \mu mg\cos\alpha$, joten $a = g(\sin\alpha - \mu\cos\alpha)$. Maassa tästä saadaan $\mu = \tan\alpha - \dfrac{a_\text{Maa}}{g\cos\alpha}$. Kuussa sama laki antaa $a_\text{Kuu} = g_\text{Kuu}(\sin\alpha - \mu\cos\alpha)$. Sulkulauseke on sama molemmissa paikoissa, $a_\text{Kuu} = a_\text{Maa}\cdot\dfrac{g_\text{Kuu}}{g}$
+**Kaava:** $\Sigma\overline{F} = m\overline{a}$. $y$: $N - mg\cos\alpha = 0$, joten $N = mg\cos\alpha$. $x$: $mg\sin\alpha - F_\mu = ma$, ja $F_\mu = \mu N = \mu mg\cos\alpha$, joten $a = g(\sin\alpha - \mu\cos\alpha)$. Maassa tästä saadaan $\mu = \tan\alpha - \dfrac{a_\text{Maa}}{g\cos\alpha}$. Kuussa sama laki antaa $a_\text{Kuu} = g_\text{Kuu}(\sin\alpha - \mu\cos\alpha)$. Sulkulauseke on sama molemmissa paikoissa, joten $a_\text{Kuu} = a_\text{Maa}\cdot\dfrac{g_\text{Kuu}}{g}$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita. Massa supistuu.
 **Sijoitus:** $\mu = \tan 30^\circ - \dfrac{2{,}0\,\text{m/s}^2}{9{,}81\,\text{m/s}^2\cdot\cos 30^\circ} = 0{,}577 - 0{,}235 = 0{,}342$, ja $$\begin{aligned} &a_\text{Kuu} \\ &= 1{,}62\,\text{m/s}^2\cdot(\sin 30^\circ \\ &- 0{,}342\cdot\cos 30^\circ) \\ &= 0{,}330\,\text{m/s}^2 \end{aligned}$$. Suoraan suhteesta: $2{,}0\,\text{m/s}^2\cdot\dfrac{1{,}62}{9{,}81} = 0{,}330\,\text{m/s}^2$
 **Vastaus:** $0{,}33\,\text{m/s}^2$. Vastauksessa on kaksi merkitsevää numeroa kuten Maan kiihtyvyydessä $2{,}0\,\text{m/s}^2$.
