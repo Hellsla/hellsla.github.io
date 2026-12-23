@@ -39,7 +39,7 @@ Kaikki aine koostuu atomeista. Atomeissa on positiivisesti varattuja protoneja j
 Aine, jossa varaukset pääsevät liikkumaan, on **johde**. Metalleissa osa elektroneista ei ole sidottu yhteen atomiin. Ne liikkuvat vapaasti metalli-ionien välissä. Niitä kutsutaan vapaiksi elektroneiksi. Siksi kupari, alumiini ja muut metallit johtavat hyvin sähköä. Aine, jossa varaukset eivät pääse liikkumaan, on **eriste**. Eristeitä ovat muovi, kumi, lasi ja kuiva puu. Sähköjohdossa on kuparinen johdin, jonka ympärillä on muovinen eristekuori. Eriste estää virtaa kulkemasta sinne, minne sen ei kuulu kulkea.
 
 ```pysahdy
-Sähkömies käyttää kumikäsineitä. Miksi kumi suojaa sähkövirralta?
+Sähkömies käyttää jännitetyöhön tehtyjä, ehjiä eristäviä käsineitä. Miksi niiden kumi suojaa sähkövirralta?
 ---
 Kumi on eriste. Sen varaukset eivät pääse liikkumaan. Siksi virta ei pääse käsineen läpi.
 ```
@@ -85,8 +85,8 @@ Virtapiiri piirretään **kytkentäkaaviona**. Siinä jokaisella osalla on oma p
   <foreignObject x="416" y="125.5" width="183" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{suljettu kytkin}$</div></foreignObject>
   <foreignObject x="416" y="203.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{johdin}$</div></foreignObject>
   <foreignObject x="416" y="281.5" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{liitoskohta}$</div></foreignObject>
-  <foreignObject x="347" y="329.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
-  <foreignObject x="416" y="329.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{volttimittari}$</div></foreignObject>
+  <foreignObject x="347" y="341.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{V}$</div></foreignObject>
+  <foreignObject x="416" y="341.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{volttimittari}$</div></foreignObject>
 </svg>
 
 Kaavio näyttää, mitkä osat on kytketty toisiinsa. Se ei näytä, miltä laitteet näyttävät tai kuinka pitkiä johdot ovat. Samasta virtapiiristä voi siksi piirtää monta oikean näköistä kaaviota. Tärkeää on, että virta kulkee kaaviossa samojen osien kautta samassa järjestyksessä kuin todellisessa piirissä. Virran suunta merkitään johtimen viereen nuolella plusnavasta miinusnapaan.
@@ -199,7 +199,7 @@ Kysytään lampun läpi kulkenutta varausta $Q$.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan lukuarvot yksiköineen. Muista, että $1\,\text{A}\cdot\text{s} = 1\,\text{C}$:
+**Sijoitus.** Sijoitetaan lukuarvot yksikköineen. Muista, että $1\,\text{A}\cdot\text{s} = 1\,\text{C}$:
 ```latex
 \begin{aligned}
 Q &= I t \\
@@ -217,7 +217,7 @@ Q &= I t \\
 **Järkevyys.** Joka sekunti lampun läpi kulkee neljäsosa coulombia. Ajassa $720\,\text{s}$ neljäsosa luvusta $720$ on $180$. Elektroneina varaus on $$180\,\text{C} : (1{,}602 \cdot 10^{-19}\,\text{C}) \approx 1{,}1 \cdot 10^{21}$$ elektronia. Se on valtava määrä, mutta johdossa niitä on vielä paljon enemmän.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että lamppu kuluttaa sähkövirtaa. Silloin lampun jälkeen johdossa kulkisi vähemmän virtaa kuin ennen lamppua. Näin ei ole. Sama varaus, joka tulee lamppuun, lähtee siitä ja palaa paristoon. Siksi virta on yhtä suuri lampun molemmin puolin. Lamppu muuttaa varauksen kuljettaman sähköisen energian valoksi ja hehkulangan sisäenergiaksi. Toinen virhekäsitys on, että elektronit lähtevät paristosta ja kulkevat lamppuun asti, ennen kuin lamppu syttyy. Johto on kuitenkin valmiiksi täynnä vapaita elektroneja. Ne alkavat liikkua kaikkialla piirissä yhtä aikaa.
+Moni ajattelee, että lamppu kuluttaa sähkövirtaa. Silloin lampun jälkeen johdossa kulkisi vähemmän virtaa kuin ennen lamppua. Näin ei ole. Sama varaus, joka tulee lamppuun, lähtee siitä ja palaa paristoon. Siksi virta on yhtä suuri lampun molemmin puolin. Lamppu muuttaa varauksen kuljettaman sähköisen energian valoksi ja hehkulangan sisäenergiaksi. Toinen virhekäsitys on, että elektronit lähtevät paristosta ja kulkevat lamppuun asti, ennen kuin lamppu syttyy. Johto on kuitenkin valmiiksi täynnä vapaita elektroneja. Ne alkavat liikkua kaikkialla piirissä lähes samanaikaisesti.
 
 ## Tiivistelmä
 - Sähkövirta on varauksen liikettä. Metallijohtimessa liikkuvat vapaat elektronit. Eristeessä varaukset eivät pääse liikkumaan.

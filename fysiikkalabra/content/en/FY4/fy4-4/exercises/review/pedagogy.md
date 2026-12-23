@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b95e42bc25253cb1
+CONTENT-HASH: a230fb5950eedede
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json (fy4-4-L2-10) — the order-of-magnitude rule appears only in the solution, so the student sees it afterwards — add before the question: "The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten."
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- L2-10: 1.5·10^5 N has factor 1.5 < 3, so 10^5 N.
-- Hash the same at start and end.
+- Diff: the reworded rule in the solution matches the factor 1.5, the feedback ("below 3") and the answer 10^5 N.
+- The factor is far from the boundary, so no student is misled by the convention.
+- The English matches the Finnish; text-only change, captures not opened.

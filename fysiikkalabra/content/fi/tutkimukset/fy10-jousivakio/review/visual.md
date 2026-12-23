@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6a30731e361c5e97
+CONTENT-HASH: 25ebc7eac3964f3e
 
 ## Blocking
 (none)
@@ -8,4 +8,4 @@ CONTENT-HASH: 6a30731e361c5e97
 (none)
 
 ## Checked (delta, 2026-12-23)
-- Contact sheet 1; full size page-390-2 (prerequisite list): "Jousivoiman laki" now has its subject; chapter titles read well.
+- Fresh captures, opening paragraph: page-390-1, page-1280-1.

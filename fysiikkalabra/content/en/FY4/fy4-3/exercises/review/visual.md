@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 404ccc25fca3a2a7
+CONTENT-HASH: 26300cc6435d72d9
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None new. Round 1's polish (double use of $\Sigma F$ in the sensor task) is fixed: the readings are now $F_1 + F_2 + F_3$ and $\Sigma F$ means only the net force.
+- [Minor] 4-23 Answer a) — "from the moment … that is, from the moment t = 4.0 s on" repeats — "…, that is, from t = 4.0 s on".
+- [Minor] 4-15 (untouched) — the mean velocity is $v_\text{k}$ (Finnish subscript) in English — use $v_\text{av}$ as in 4-23.
 
 ## Checked
-- Round 2 delta (solutions.md, task 4-23 Formula and Substitution). Opened content/en/FY4/fy4-3/review/shots/fy4-3-open-exercises-L3-1280-6.png (cart/horse Formula, unchanged neighbour) and fy4-3-open-exercises-L3-1280-7.png (4-23 table, Given, Find, Principle, start of the new Formula).
-- The new Formula chain reads: mean of readings, then first law $\Sigma F = F_\text{av} - F_\text{f} = 0$, then solved form; Substitution now starts from "the sum of the readings". Layout fine, nothing clipped. Hash unchanged at end.
+- Delta: own 390 px captures from preview of 4-15 (L2-06), 4-3 (L1-03), 4-23 (L3-05), 4-9 (L1-09), every solution open; no KaTeX errors, width 390 px. Wider layouts not captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

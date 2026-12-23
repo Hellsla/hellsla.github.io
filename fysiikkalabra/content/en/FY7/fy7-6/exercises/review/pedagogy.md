@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7ac25460a754c064
+CONTENT-HASH: 574c3b0fd8089813
 
 ## Blocking
 (none)
 
 ## Polish
-- solutions.md:125,127 and 202 — Formula uses t_{\text{AVG}}, \text{SUM}, Substitution uses t_{\text{avg}}, 'sum': unify to lowercase (carried from round 0). Round-1 blocking v_r/v_t is fixed: v_t throughout.
+- solutions.md (fy7-6-L3-05, Principle) — "The field is proportional" can be read as the magnetic field, which is given as constant — write "The induced electric field is proportional to the thickness of the sheet, so ...".
 
 ## Checked
-- Delta: Formula rows now run basic law, derived formula, symbolic simplification, then Substitution uses the last symbolic form; symbols match between rows.
-- ΣF=0, mg−kv_t=0, e=vBl→I→F=IlB→(Bl)²v/R, energy balance E_k1=E_k2+Q: symbols consistent with Substitution.
-- No Finnish subscripts in the formulas now.
+- Mistake values (all added entries) match the error each feedback names; feedback points to the repair without stating the answer.
+- L2-04 and L2-05 reasonableness rewrites are correct and followable.
+- "Electric sauna heaters" and lowercase avg/sum fix the earlier Polish.
+- L3-05's E-field reasoning only backs the given quadratic relation; the calculation does not depend on it.
 - Language checked: en.

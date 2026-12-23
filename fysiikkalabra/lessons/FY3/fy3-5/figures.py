@@ -27,7 +27,7 @@ def two_ways():
     f.tex(60, 128, "W", "middle")
     pts = [(160, 142, 22, -8), (216, 140, 24, 8), (254, 188, -22, 12), (176, 196, 20, -18), (150, 176, 22, -10), (222, 214, -24, -4)]
     for x, y, dx, dy in pts:
-        f.arrow(x, y, x + dx, y + dy, HOT, 2, 9)
+        f.arrow(x, y, x + dx, y + dy, INK, 2, 9)
     particles(f, [(x, y) for x, y, _, _ in pts])
     f.tex(175, 276, r"\text{ilma kuumenee}", "middle")
     f.line(300, 20, 300, 292, MUTED, 2, "6 6")
@@ -66,10 +66,10 @@ def work_sign():
     f.tex(175, 28, r"\text{puristus}", "middle")
     f.tex(455, 28, r"\text{laajeneminen}", "middle")
     cylinder(f, 70, 280, 100, 210, 126, GLASS)
-    f.block_arrow(22, 155, 122, 155, HEAT, 14, 30, 22)
+    f.block_arrow(22, 155, 126, 155, HEAT, 14, 30, 22)
     particles(f, [(168, 124), (212, 130), (252, 150), (186, 160), (232, 186), (166, 192), (206, 108 + 70)])
     cylinder(f, 330, 580, 100, 210, 400, GLASS)
-    f.block_arrow(396, 155, 336, 155, HEAT, 14, 30, 22)
+    f.block_arrow(400, 155, 340, 155, HEAT, 14, 30, 22)
     particles(f, [(450, 122), (520, 128), (556, 158), (478, 156), (536, 190), (448, 190), (500, 108 + 70)])
     f.line(300, 20, 300, 292, MUTED, 2, "6 6")
     f.tex(175, 246, r"W > 0", "middle")

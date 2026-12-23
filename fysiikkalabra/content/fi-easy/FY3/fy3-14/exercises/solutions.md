@@ -106,11 +106,12 @@ $$\begin{aligned} t &= \dfrac{8400\,\text{J} + 133\,600\,\text{J}}{800\,\tfrac{\
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} (T_\text{v} - T) &= s m_\text{j} \\
 &\quad + c_\text{v} m_\text{j} T \\
-s m_\text{j} &= c_\text{v} m_\text{v} (T_\text{v} - T) \\
+s m_\text{j} &= c_\text{v} m_\text{v} \\
+&\quad \cdot (T_\text{v} - T) \\
 &\quad - c_\text{v} m_\text{j} T \\
-K &= m_\text{v} (T_\text{v} - T) - m_\text{j} T \\
-s m_\text{j} &= c_\text{v} K \\
-s &= \dfrac{c_\text{v} K}{m_\text{j}}
+s &= \dfrac{c_\text{v}}{m_\text{j}} \\
+&\quad \cdot \bigl[\,m_\text{v} (T_\text{v} - T) \\
+&\qquad - m_\text{j} T\,\bigr]
 \end{aligned}$$
 **Muunnokset:** Lämpötilaerot ovat samat kelvineinä: $T_\text{v} - T = 30{,}0 - 8{,}1 = 21{,}9\,\text{K}$ ja $T - 0 = 8{,}1\,\text{K}$. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** Hakasulkeiden lauseke on $$\begin{aligned} &0{,}200\,\text{kg} \cdot 21{,}9\,\text{K} - 0{,}0500\,\text{kg} \cdot 8{,}1\,\text{K} \\ &= 4{,}380\,\text{kg}\cdot\text{K} - 0{,}405\,\text{kg}\cdot\text{K} \\ &= 3{,}975\,\text{kg}\cdot\text{K} \end{aligned}$$. Siis
@@ -154,11 +155,16 @@ m_\text{s} &= \dfrac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 Q_\text{luovutettu} &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
 &\quad + s m_\text{v} + c_\text{j} m_\text{v} (0 - T) \\
-Q_\text{vastaanotettu} &= c_\text{j} m_\text{j} (T - T_\text{j}) \\
-N &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
-&\quad + s m_\text{v} + c_\text{j} m_\text{j} T_\text{j} \\
-N &= c_\text{j} (m_\text{j} + m_\text{v}) T \\
-T &= \dfrac{N}{c_\text{j} (m_\text{j} + m_\text{v})}
+Q_\text{vastaanotettu} &= c_\text{j} m_\text{j} (T - T_\text{j})
+\end{aligned}$$
+
+Siirretään $T$:n termit oikealle ja muut vasemmalle:
+
+$$\begin{aligned} &c_\text{v} m_\text{v} \Delta T_\text{v} + s m_\text{v} - c_\text{j} m_\text{v} T \\
+&\quad = c_\text{j} m_\text{j} T - c_\text{j} m_\text{j} T_\text{j} \\
+&c_\text{v} m_\text{v} \Delta T_\text{v} + s m_\text{v} + c_\text{j} m_\text{j} T_\text{j} \\
+&\quad = c_\text{j} (m_\text{j} + m_\text{v})\,T \\
+T &= \dfrac{c_\text{v} m_\text{v} \Delta T_\text{v} + s m_\text{v} + c_\text{j} m_\text{j} T_\text{j}}{c_\text{j} (m_\text{j} + m_\text{v})}
 \end{aligned}$$. Vesi luovuttaa jäähtyessään $0\,{}^\circ\text{C}$:seen lämpömäärän $c_\text{v} m_\text{v} \Delta T_\text{v}$, jäätyessään $s m_\text{v}$ ja syntyneen jään jäähtyessä lämpötilaan $T$ lämpömäärän $c_\text{j} m_\text{v} (0 - T)$. Alkuperäinen jää ottaa lämmetessään lämpötilasta $T_\text{j}$ lämpötilaan $T$ lämpömäärän $c_\text{j} m_\text{j} (T - T_\text{j})$
 **Muunnokset:** Lämpötilaerot ovat samat kelvineinä: veden lasku on $10\,\text{K}$ ja jään nousu on $0 - (-40) = 40\,\text{K}$. Sulamislämpö on $334\,\tfrac{\text{kJ}}{\text{kg}} = 334\,000\,\tfrac{\text{J}}{\text{kg}}$.
 **Sijoitus:** Vesi luovuttaa enintään $$\begin{aligned} &4190 \cdot 0{,}100 \cdot 10{,}0\,\text{J} \\ &+ 334\,000 \cdot 0{,}100\,\text{J} \\ &= 37\,590\,\text{J} \end{aligned}$$. Jään lämmittäminen $0\,{}^\circ\text{C}$:seen vaatii kuitenkin $$\begin{aligned} &2100 \cdot 0{,}500 \cdot 40{,}0\,\text{J} \\ &= 42\,000\,\text{J} \end{aligned}$$. Siksi kaikki vesi jäätyy.
@@ -261,13 +267,14 @@ Astiassa on jäätä ja vettä yhtä aikaa, joten lämpötila on $0\,{}^\circ\te
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} (T_\text{v} - T) &= c_\text{j} m_\text{j} \Delta T_\text{j} \\
 &\quad + s m_\text{j} + c_\text{v} m_\text{j} T \\
-s m_\text{j} &= c_\text{v} m_\text{v} (T_\text{v} - T) \\
-&\quad - c_\text{v} m_\text{j} T - c_\text{j} m_\text{j} \Delta T_\text{j} \\
-K &= m_\text{v} (T_\text{v} - T) - m_\text{j} T \\
-N &= c_\text{v} K \\
+s m_\text{j} &= c_\text{v} m_\text{v} \\
+&\quad \cdot (T_\text{v} - T) \\
+&\quad - c_\text{v} m_\text{j} T \\
 &\quad - c_\text{j} m_\text{j} \Delta T_\text{j} \\
-s m_\text{j} &= N \\
-s &= \dfrac{N}{m_\text{j}}
+s &= \dfrac{c_\text{v}}{m_\text{j}} \\
+&\quad \cdot \bigl[\,m_\text{v} (T_\text{v} - T) \\
+&\qquad - m_\text{j} T\,\bigr] \\
+&\quad - \dfrac{c_\text{j} m_\text{j} \Delta T_\text{j}}{m_\text{j}}
 \end{aligned}$$. Kohdassa a) on $\Delta T_\text{j} = 0$.
 **Muunnokset:** Lämpötilan muutokset ovat samat celsiusasteina ja kelvineinä: $T_\text{v} - T_1 = 21{,}8\,\text{K}$ ja $T_\text{v} - T_2 = 23{,}8\,\text{K}$. Mittauksen 2 jäälle $\Delta T_\text{j} = 0\,{}^\circ\text{C} - (-18{,}0\,{}^\circ\text{C}) = 18{,}0\,\text{K}$. Lopuksi $1\,\text{kJ} = 1000\,\text{J}$.
 **Sijoitus:** a) Mittaus 1: 
@@ -289,7 +296,7 @@ $$\begin{aligned} s_2' &= \dfrac{4190 \cdot 4{,}45\,\text{J} - 1890\,\text{J}}{0
 
 **Vastaus:** a) Alkuperäiset tulokset ovat mittaukselle 1 noin $331\,\tfrac{\text{kJ}}{\text{kg}}$ ja mittaukselle 2 noin $373\,\tfrac{\text{kJ}}{\text{kg}}$. Jälkimmäinen poikkeaa taulukkoarvosta noin $12\,\%$ ylöspäin. b) Pakastimesta otetun jään lämmittäminen $0\,{}^\circ\text{C}$:seen vei osan veden luovuttamasta lämmöstä. Lasku katsoi sen kuitenkin sulamisen lämmöksi, joten $s$ tuli liian suureksi. c) Korjattu sulamislämpö on $335\,\tfrac{\text{kJ}}{\text{kg}}$. Vastauksessa on kolme merkitsevää numeroa, kuten massoissa ja lämpötiloissa.
 
-Se poikkeaa taulukkoarvosta alle $1\,\%$.
+Korjattu tulos poikkeaa taulukkoarvosta alle $1\,\%$.
 **Järkevyys:** Korjaus on suuruusluokaltaan oikea. Jään lämmittäminen vaatii $1890\,\text{J}$ ja sulattaminen $$\begin{aligned} &0{,}0500 \cdot 334\,000\,\text{J} \\ &= 16\,700\,\text{J} \end{aligned}$$. Lämmitys on siis noin $11\,\%$ sulatuksen lämmöstä, ja virhe $373 - 335 = 38\,\tfrac{\text{kJ}}{\text{kg}}$ on suunnilleen sen verran. Korjattu tulos on lähellä mittauksen 1 tulosta ($331\,\tfrac{\text{kJ}}{\text{kg}}$). Molemmat ovat lähellä taulukkoarvoa, kuten pitääkin, kun sama aine mitataan kahdesti.
 
 ## fy3-14-L3-05
@@ -301,9 +308,11 @@ Rajalla $T_\text{v,min}$ veden luovuttama lämpö $c_\text{v} m_\text{v} (T_\tex
 
 **Kaava:** $$\begin{aligned} Q_\text{luovutettu} &= Q_\text{vastaanotettu} \\
 c_\text{v} m_\text{v} \Delta T_\text{v} &= Q_\text{j} \\
-&\quad + c_\text{v} (m_\text{v} + m_\text{j}) (T - 0\,{}^\circ\text{C}) \\
+&\quad + c_\text{v} (m_\text{v} + m_\text{j}) \\
+&\qquad \cdot (T - 0\,{}^\circ\text{C}) \\
 Q_\text{j} &= c_\text{v} m_\text{v} \Delta T_\text{v} \\
-&\quad - c_\text{v} (m_\text{v} + m_\text{j}) (T - 0\,{}^\circ\text{C}) \\
+&\quad - c_\text{v} (m_\text{v} + m_\text{j}) \\
+&\qquad \cdot (T - 0\,{}^\circ\text{C}) \\
 Q_\text{j} &= c_\text{j} m_\text{j} \Delta T_\text{j} \\
 &\quad + s m_\text{j} \\
 \Delta T_\text{j} &= \dfrac{Q_\text{j} - s m_\text{j}}{c_\text{j} m_\text{j}} \\

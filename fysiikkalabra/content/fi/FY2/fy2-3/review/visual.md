@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: bdade215d89493f1
+CONTENT-HASH: 22635203009fcbbd
 
 ## Blocking
-
-## Polish
 - none
 
+## Polish
+- [Minor] inquiry.json howto (fy2-3 simulation) — "15 minuutin välein" is a plain quantity; "$15\,\text{min}$:n välein" matches the rest of the paragraph. Not blocking: the unit is a written word, not a symbol, and the meaning is clear.
+
 ## Checked
-- batch delta review: diff adds pysahdy blocks only; checked the rendered block style in fy2-2 theory-1280-2 (maths, units, openable Vastaus fine) and fig-row-1280 for fy2-5 and fy2-8; the other lessons' own captures not individually opened, no literal markup in their block sources.
+- Now (delta B 936, HEAD 403c36aeb0): captured at 390 and 1280 px from the current built page, images viewed: task tarkistus-3 with the new prompt, a typed answer, model answer and criteria open. Wraps cleanly, no overflow or math errors, language and punctuation correct; the new sentence agrees with the model answer and criteria.
+- Carried over from the earlier report, not re-opened: simulation slider (390 px touch drags, one 1280 px check) and how-to text, model note, 13 W feedback, figures, theory. Not tested on a real phone.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

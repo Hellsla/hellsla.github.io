@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 20ab545702aac615
+CONTENT-HASH: f5028637d0bb907f
 
 ## Blocking
 None.
 
 ## Polish
-None. (Kierros 2, delta; ylikirjoittaa kierroksen 1 raportin, hash 44099b192e964299. Kierroksen 1 Polish-kohdat ovat edelleen vapaaehtoisia.)
+None. (Delta; aiemmat raportit korvattu.)
 
 ## Checked
-- Metallikappaleen tiheys 2,70-9,99 g/cm³: realistinen (alumiinista ylöspäin), kapea ja pinnallinen vaihtelu, rakenne ei muutu; ei tuota vaikeaa arvoa, vastaukset pysyvät alueella 1-998.
-- Matka-variantin "Liikkumiseen kuluu aikaa" fi, fi-easy ja en ("The movement takes"): luonteva, lyhyt, tilanne ennen kysymystä; en vastaa fi:tä.
-- Mitään uutta ei syntynyt: fi-easy ennallaan, palaute ja ratkaisu ennallaan, ei painetta.
-- Hash alussa ja lopussa 20ab545702aac615.
+- Muutokset (git diff b9b0c503): vain fi-easy; fi, en ja rutiinit/FY1-pohja ennallaan.
+- "Ratkaise ensin kysytty suure kaavasta symboleilla ja sijoita luvut vasta sitten" (neljä varianttia): korjaa aiemman virheellisen "ratkaise ... symbolit"; selvä, ja sama ohje kuin fi:n "ensin symbolein, vasta sitten luvut" ja en:n "first in symbols, then with numbers".
+- "Tarkista kertolaskulla" (tilavuusvariantti): selkeämpi kuin "Kerro takaisin", vastaa muiden varianttien "Tarkista:"-riviä.
+- Ratkaisun askeleet, kaavat ja vastaukset eivät muuttuneet; mitään ei paljastu ennen opiskelijan vastausta.
+- Hash alussa ja lopussa f5028637d0bb907f.

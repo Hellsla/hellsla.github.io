@@ -134,7 +134,7 @@ A unit is chosen so that the numerical value is easy to read. In the chapter *Ph
 
 | Structure | Size or distance | Unit | Value of the unit |
 |---|---|---|---|
-| **Atomic nucleus** | about $10^{-15}\,\text{m}$ | femtometre | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
+| **Atomic nucleus** | $10^{-15}$–$10^{-14}\,\text{m}$ | femtometre | $1\,\text{fm} = 10^{-15}\,\text{m}$ |
 | **Atom** | about $10^{-10}\,\text{m}$ | nanometre | $1\,\text{nm} = 10^{-9}\,\text{m}$ |
 | **Red blood cell** | about $10^{-5}\,\text{m}$ | micrometre | $1\,\mu\text{m} = 10^{-6}\,\text{m}$ |
 | **Earth** | about $10^{7}\,\text{m}$ | kilometre | $1\,\text{km} = 10^{3}\,\text{m}$ |
@@ -158,6 +158,41 @@ When you change a unit, the quantity does not change, only the way of writing it
 ```
 
 In the other direction $1\,\text{m} = 0.001\,\text{km}$, so $350\,\text{m} = 350\cdot0.001\,\text{km} = 0.35\,\text{km}$. Always check the result by reasoning: in a smaller unit the numerical value is greater, because more of the small units are needed. For area, the unit is a product of two lengths, so $$\begin{aligned} 1\,\text{km}^2 &= 1000\,\text{m}\cdot1000\,\text{m} \\ &= 10^{6}\,\text{m}^2 \end{aligned}$$.
+
+When the side is $1000$ times longer, the area is $1000 \cdot 1000$ times larger.
+
+<svg data-fig="km2" viewBox="0 0 600 600" role="img" aria-label="Schematic diagram: a square with a side of 1 km, that is 1000 m, is divided into squares with a side of 1 m. There are 1000 squares in one row and 1000 rows, so there are 1000 · 1000 = 1 000 000 = 10^6 squares, that is 1 km² = 10^6 m². The figure is not to scale: only a few squares are shown." style="max-width:100%;font-size:24px">
+  <rect x="120" y="80" width="400" height="400" fill="#eef5f9"/>
+  <rect x="120" y="80" width="400" height="56" fill="#d0e6fb"/>
+  <rect x="120" y="80" width="56" height="56" fill="#ffc078"/>
+  <line x1="176" y1="80" x2="176" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="232" y1="80" x2="232" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="288" y1="80" x2="288" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="464" y1="80" x2="464" y2="480" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="136" x2="520" y2="136" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="192" x2="520" y2="192" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="248" x2="520" y2="248" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <line x1="120" y1="424" x2="520" y2="424" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
+  <rect x="120" y="80" width="400" height="400" fill="none" stroke="#1f2933" stroke-width="3"/>
+  <foreignObject x="366" y="93.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\cdots$</div></foreignObject>
+  <foreignObject x="366" y="205.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\cdots$</div></foreignObject>
+  <foreignObject x="138" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\vdots$</div></foreignObject>
+  <foreignObject x="250" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\vdots$</div></foreignObject>
+  <foreignObject x="366" y="321.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\ddots$</div></foreignObject>
+  <foreignObject x="119" y="93.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1\,\text{m}^2$</div></foreignObject>
+  <line x1="280" y1="50" x2="133" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M121,50 L134,44 L134,56 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="360" y1="50" x2="507" y2="50" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M519,50 L506,56 L506,44 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="278.5" y="35.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\,\text{m}$</div></foreignObject>
+  <line x1="80" y1="232" x2="80" y2="93" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M80,81 L86,94 L74,94 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="80" y1="328" x2="80" y2="467" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
+  <path d="M80,479 L74,466 L86,466 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="38.5" y="265.5" width="83" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\,\text{m}$</div></foreignObject>
+  <foreignObject x="148" y="495.5" width="344" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$1000\ \text{squares in a row},\ 1000\ \text{rows}$</div></foreignObject>
+  <foreignObject x="157.5" y="540" width="325" height="36" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:30px">$1000 \cdot 1000 = 10^{6}\ \text{squares}$</div></foreignObject>
+</svg>
 
 In astronomy the kilometre is too small a unit. The **astronomical unit** $\text{AU}$ is an agreed unit of length that is close to the mean distance between the Earth and the Sun: $$\begin{aligned} 1\,\text{AU} &= 149\,597\,870.7\,\text{km} \\ &\approx 1.496\cdot10^{8}\,\text{km} \end{aligned}$$. The light-year is also a unit of length, not of time: it is the distance light travels in a vacuum in a year, about $9.46\cdot10^{12}\,\text{km}$.
 

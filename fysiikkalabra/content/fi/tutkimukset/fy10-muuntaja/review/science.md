@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d5c108bae7d8587b
+CONTENT-HASH: e117d96e96b3f982
 
 ## Blocking
 None.
@@ -8,6 +8,6 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- $U_1I_1$ against real input power: the difference is large at small load, because the magnetising current dominates. Correct; agrees with the extension hint and teacher.md, and $\eta$ stays a lower bound.
-- Measuring $U_1$ also without load, and comparing $U_2/U_1$: separates a change of the source voltage from the transformer's own voltage drop. Correct; instruction, table note and question 4 agree.
-- fy6-2, fy6-6, fy6-15, fy7-5, fy7-7 and fy7-8 teach what `why` says.
+- Line 50: correct. An ordinary meter scales the mean of the rectified value for a sine wave. Computed: ratio to the true value 1.00 for a sine and 0.82 for a peaked current with a 40 % third harmonic. This agrees with teacher.md, which asks for a true RMS meter at least for the primary current.
+- Hint, line 270: correct. The flux follows the primary voltage, which is kept nearly constant, so eddy-current and magnetisation-reversal losses are about the same at all loads; winding losses grow with current. "Suunnilleen" is needed and is there. Same two core losses as in the conclusions.
+- Part B: switching off before adding the load and meters, then showing the circuit, matches the safety list and the planning text.

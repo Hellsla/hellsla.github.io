@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f534f162374df703
+CONTENT-HASH: 71f9066adcb82697
 
 ## Blocking
-(none)
+-
 
 ## Polish
-(none)
+- [Minor] exercise 3-15 (fy6-3-L2-05) — 'Opiskelija mittasi' while other sets now say 'oppilas' — 'Oppilas mittasi'.
 
 ## Checked
-- fy6-3-open-exercises-L2-1280-12/13: the whole solution incl. fraction and U = RI block.
-- Delta: only the Vastaus line changed; ". Perustelu:" now reads correctly, no stray semicolon.
-- No clipping or overflow; layout checks green in the packet.
+- Delta. Opened the changed task cards at 390 px with solutions (and one choice feedback where present) open, captured from preview/fy6-3.html: L1-06, L2-05. Contact sheets not reopened.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations · typography · Finnish · accessibility: 4 · 5 · 5 · 5

@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: d3e968b464dd284d
+CONTENT-HASH: 403a89cdee1cd4c9
 
 ## Blocking
 None.
 
 ## Polish
-- Stacked fraction lines in the multi-line P = ΔE/Δt and t = E/P boxes nearly touch at 360 px.
-- The graph reading sits under "Muunnokset"; a clearer lead such as "Luetaan kuvaajasta" would help.
+- Stacked fraction lines nearly touch at 360 px (carried over; layout unchanged).
 
 ## Checked
-Packet (template, fi/en/fi-easy texts, sample rows) and the 360 px capture in three languages: one skill, situation then question, feedback names the slip without giving the answer, seven-step solution, en matches fi; the graph is needed, legible, and its description gives the data without the answer.
+Delta re-review: read `git diff` of fi-easy in place in the solution steps against the Finnish. The HEAD copy gives the previous PASS hash, and in the working tree only the fi-easy file of this template differs. No new capture or full packet read.
+
+The new principle (same in four variants) is correct, natural and matches the Finnish: the slope is the power, a steeper line means more power, read from one clear grid intersection. It does not say which line or value to use beyond the task.

@@ -96,7 +96,7 @@
       "choices": [
         {
           "text": "The terminal voltage doubles, because there are two batteries.",
-          "feedback": "The readings of the model refute this: with one battery the terminal voltage is $1.333\\,\\text{V}$ and with two in parallel $1.455\\,\\text{V}$, not double. The rises of potential of batteries in parallel are not added, because the charge passes through only one battery. A series connection gives a doubled source voltage."
+          "feedback": "The readings of the model refute this: with one battery the terminal voltage is $1.333\\,\\text{V}$ and with two in parallel $1.455\\,\\text{V}$, not double. The rises of potential of batteries in parallel are not added, because each charge passes through only one battery. A series connection gives a doubled source voltage."
         },
         {
           "text": "The terminal voltage stays exactly the same, because in a parallel connection the source voltage is the same as for one battery.",
@@ -127,7 +127,7 @@
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 1: terminal voltage as a function of the current",
-      "intro": "Test prediction 1. The new battery, one battery and a closed switch are kept constant; change only the load resistance $R$. Record the terminal voltage and the current with at least three resistances, for example $1.0\\,\\Omega$, $2.0\\,\\Omega$, $4.0\\,\\Omega$ and $8.0\\,\\Omega$, and mark each point on the graph too. How does the terminal voltage change as the current grows?",
+      "intro": "Test prediction 1. Keep these settings unchanged: new battery, one battery and closed switch; change only the load resistance $R$. Record the terminal voltage and the current with at least three resistances, for example $1.0\\,\\Omega$, $2.0\\,\\Omega$, $4.0\\,\\Omega$ and $8.0\\,\\Omega$, and mark each point on the graph too. How does the terminal voltage change as the current grows?",
       "initial": {
         "paristo": "uusi",
         "kennot": "yksi",
@@ -167,11 +167,13 @@
       "measure": [
         {
           "key": "I",
-          "label": "I (A)"
+          "label": "I (A)",
+          "decimals": 3
         },
         {
           "key": "U",
-          "label": "U (V)"
+          "label": "U (V)",
+          "decimals": 3
         }
       ],
       "min": 3,
@@ -244,11 +246,13 @@
       "measure": [
         {
           "key": "I",
-          "label": "I (A)"
+          "label": "I (A)",
+          "decimals": 3
         },
         {
           "key": "U",
-          "label": "U (V)"
+          "label": "U (V)",
+          "decimals": 3
         }
       ],
       "min": 3
@@ -259,7 +263,7 @@
       "type": "experiment",
       "title": "Experiment 3: the used battery",
       "optional": true,
-      "intro": "The used battery, one battery and a closed switch are kept constant; change only the load resistance. Record the terminal voltage and the current with at least three resistances and mark the points on the graph. Finally open the switch and look at what the voltmeter shows. How does the line of the used battery differ from the line of the new battery?",
+      "intro": "Keep these settings unchanged: used battery, one battery and closed switch; change only the load resistance. Record the terminal voltage and the current with at least three resistances and mark the points on the graph. Finally open the switch and look at what the voltmeter shows. How does the line of the used battery differ from the line of the new battery?",
       "initial": {
         "paristo": "kaytetty",
         "kennot": "yksi",
@@ -298,11 +302,13 @@
       "measure": [
         {
           "key": "I",
-          "label": "I (A)"
+          "label": "I (A)",
+          "decimals": 3
         },
         {
           "key": "U",
-          "label": "U (V)"
+          "label": "U (V)",
+          "decimals": 3
         }
       ],
       "min": 3

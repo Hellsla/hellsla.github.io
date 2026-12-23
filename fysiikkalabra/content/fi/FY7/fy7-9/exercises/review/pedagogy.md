@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cca5a03ce618c26d
-SCOPE: delta added-exercise from 78e62a186299e842 base 80871a5bf658
+CONTENT-HASH: 2fb70d3e59701e40
 
 ## Blocking
 - none
 
 ## Polish
-- fy7-9-L1-10 — rounding rule (over 3 up) only in the solution; 9,35·10^-6 is safe under any rule, but add the rule to the task or lesson (shared note).
-- Arvio päässä: b ≈ 3·10^-3 and T ≈ 300 K are used; also note why the head estimate gives 10^-5 exactly, one clause is enough.
-- Feedback of 10^-5 repeats the formula 'λ_max = b : T' twice in one sentence ('eli λ_max = b : T = …'); shorten.
+- content/fi/FY7/fy7-9/exercises/solutions.md:206 — Järkevyys still says 6,0·10^3 K while Vastaus now says 6,04·10^3 K — write $6{,}04 \cdot 10^{3}\,\text{K}$.
 
 ## Checked
-- Added exercise fy7-9-L1-10: level, wording (situation first, question last), solution steps (Kaava symbolein, Arvio päässä, Tarkempi lasku, Järkevyys), option and reason feedback.
-- Task needs only the Wien constant given and kelvin conversion (not needed since 310 K given); distractors (nm/µm, °C instead of K, product instead of quotient) are real misconceptions; the 10^0 option feedback is correct.
-- Shared: the rounding rule for order of magnitude is stated only inside the solutions, not in the tasks or the lesson briefs.
-- Language checked: fi. Hash cca5a03ce618c26d at start and end.
+- Delta: mistake feedback (inverted division, round trip, Celsius in Wien's law, wrong end of the camera band); values match the errors.
+- Three-figure answers in solutions are consistent with 290, 350 and 830/480/260 nm.
+- The packet lists a layout FAIL; rerun of check_layout.py fy7-9 during this review passed in fi, en and fi-easy at 360, 390 and 1280 px (768 not rerun).
+- Language checked: fi. Hash unchanged at start and end.

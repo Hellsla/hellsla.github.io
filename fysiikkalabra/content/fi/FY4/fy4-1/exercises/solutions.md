@@ -51,7 +51,7 @@
 
 ## fy4-1-L2-01
 **Annettu:** $v = 90\,\text{km/h}$, $\Delta t = 12\,\text{s}$; liike on tasaista ja suoraa
-**Kysytty:** siirtymä $\Delta x$ metreinä; auto ajaa suoraa tietä yhteen suuntaan, joten matka $s = v\,\Delta t$ on yhtä suuri
+**Kysytty:** siirtymä $\Delta x$ metreinä; auto ajaa suoraa tietä yhteen suuntaan, joten matka $s = v\,\Delta t$ on yhtä suuri kuin siirtymä
 **Periaate:** Auto ajaa tasaisella nopeudella suoraa tietä yhteen suuntaan, joten siirtymä on nopeus kertaa aika. Nopeus ja aika on ensin saatava samaan yksikköjärjestelmään, jotta tulos tulee metreinä.
 **Kaava:** $v = \dfrac{\Delta x}{\Delta t}$, joten $\Delta x = v\,\Delta t$
 **Muunnokset:** Yksi $\text{km/h}$ on $\dfrac{1000\,\text{m}}{3600\,\text{s}} = \dfrac{1}{3{,}6}\,\text{m/s}$, joten $90\,\text{km/h} = \dfrac{90}{3{,}6}\,\text{m/s} = 25\,\text{m/s}$.

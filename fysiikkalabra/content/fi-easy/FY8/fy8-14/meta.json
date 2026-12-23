@@ -31,5 +31,12 @@
       "term": "sädehoito",
       "explain": "Syövän hoitoa ionisoivalla säteilyllä. Suuri annos vaurioittaa syöpäsolujen DNA:ta niin, että solut kuolevat."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy8-puoliintumispaksuus": "Jokainen puoliintumispaksuus puolittaa säteilyn.",
+    "card:fy8-puoliintumisaika": "Aktiivisuus: $A = A_0(\\tfrac12)^{t/T_{1/2}}$.",
+    "card:fy8-sievert": "Annoksen yksikkö on $\\text{Sv}$. Suojautua voi ajalla, etäisyydellä ja suojalla.",
+    "card:fy8-beeta-hajoaminen-2": "$\\beta^+$-hajoamisessa lähtee positroni.",
+    "card:fy6-potentiaaliero": "Jännite $U$ antaa elektronille liike-energian $eU$."
+  }
 }

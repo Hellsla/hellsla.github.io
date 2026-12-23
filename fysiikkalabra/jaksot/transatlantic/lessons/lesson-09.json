@@ -579,7 +579,7 @@
     "One possible source of error and which way it pushes the result.",
     "What we cannot conclude: one claim your data does not support, and why. Then say why further testing is needed."
    ],
-   "lead": "Write five or six sentences, one for each part. Use the frames in “English for results”. Each part must be about your own numbers. Then read your paragraph aloud to a teammate, who stops you where a measured value has no unit.",
+   "lead": "Write six to eight sentences; every part needs at least one. Use the frames in “English for results”. Each part must be about your own numbers. Then read your paragraph aloud to a teammate, who stops you where a measured value has no unit.",
    "ordered": true
   },
   {
@@ -806,7 +806,7 @@
    "id": "ex5",
    "title": "Exercise 5 · Level 3",
    "text": [
-    "A team wrote this results paragraph: “We tested the wool cup and the foil cup. The foil cup cooled by 10 and the wool cup by 7. This proves that wool is the best material. There were no sources of error.” Find four problems. Then write a better paragraph of five or six sentences from the data of Table 1."
+    "A team wrote this results paragraph: “We tested the wool cup and the foil cup. The foil cup cooled by 10 and the wool cup by 7. This proves that wool is the best material. There were no sources of error.” Find four problems. Then write a better paragraph of six or seven sentences from the data of Table 1."
    ]
   },
   {
@@ -824,7 +824,7 @@
     {
      "type": "teksti",
      "text": [
-      "Better paragraph: “We tested whether the wrapping of a cup changes how fast warm water cools. We measured the drop in temperature after $10\\,\\text{min}$, five times for each cup. The mean drop was $9.7\\pm0.8\\,\\text{K}$ for the foil cup and $7.2\\pm0.8\\,\\text{K}$ for the wool cup. The ranges do not overlap, so our results suggest that the wool cup cools less. One possible source of error is that the thermometer was read by eye. Further testing is needed because only two materials were tested.”",
+      "Better paragraph: “We tested whether the wrapping of a cup changes how fast warm water cools. We measured the drop in temperature after $10\\,\\text{min}$, five times for each cup. The mean drop was $9.7\\pm0.8\\,\\text{K}$ for the foil cup and $7.2\\pm0.8\\,\\text{K}$ for the wool cup. The ranges do not overlap, so our results suggest that the wool cup cools less. One possible source of error is that the thermometer was read by eye, which spreads the readings by about half a step. What we cannot conclude: that wool is the best material, because only two materials were tested in one set-up. Further testing is needed with other materials.”",
       "Answer: the better paragraph has units, a mean and an uncertainty, an interval comparison, “suggest”, an error and a limit. Check: each number is in Table 1, and no sentence claims more than two materials can show."
      ]
     }

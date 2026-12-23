@@ -377,4 +377,4 @@ The model assumes a steady power for all four hours and the same market price in
 
 **Answer:** $10^{2}\,\text{W}$.
 
-**Reasonableness:** With different assumptions ($\Delta E = 8\ldots12\,\text{MJ}$) the power is $93\ldots139\,\text{W}$, always the same order of magnitude. The result makes sense: a person has about the power of one bright light bulb, which is why a full room warms up.
+**Reasonableness:** With different assumptions ($\Delta E = 8\ldots12\,\text{MJ}$) the power is $93\ldots139\,\text{W}$, always the same order of magnitude. The result makes sense: a person gives off heat at about the same power as one bright incandescent light bulb uses, which is why a full room warms up.

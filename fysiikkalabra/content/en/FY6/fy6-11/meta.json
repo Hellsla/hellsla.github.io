@@ -18,5 +18,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-coulombin-laki": "Charges act on each other with a force that weakens as the distance grows.",
+    "card:fy6-jannite": "Voltage is energy per unit charge: $1\\,\\text{V} = 1\\,\\text{J/C}$.",
+    "card:fy4-newtonin-toinen-laki": "The force gives the acceleration: $\\Sigma\\overline{F} = m\\overline{a}$.",
+    "card:fy4-newtonin-ensimmainen-laki": "When a particle stays at rest, the forces on it cancel each other.",
+    "card:fy3-mekaaninen-tyo": "The work done by a constant force is $W = Fs$."
+  }
 }

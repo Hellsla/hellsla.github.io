@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bc8bf714e0733a08
+CONTENT-HASH: e99b79fef75ecb01
 
 ## Blocking
 
 ## Polish
-- solutions.md:132 (Kaava row of the deviation, not changed in this round) — the factor $\cdot 100\,\%$ still starts its own row after the fraction; it reads correctly, but one row would match the substitution row below it.
 
 ## Checked
-- Delta round 2: compared with the version passed in round 1 (commit 1ec494e0df) with the row markup (aligned, row breaks, alignment marks, formula delimiters) stripped: exercises.json and solutions.md are character-identical apart from that markup; no number, sign, unit or word changed. answers.py unchanged.
-- L2-07 task text: the quoted student calculation now reads $I = P : U$ $= 60\,\text{W} : 163\,\text{V}$ $= 0.37\,\text{A}$ as three adjacent formulas inside the quotation; same chain, same planted error, $60 : 163 = 0.368$.
-- solutions.md:113 (share of nominal power): rows are now "$= \dfrac{2.254 \cdot 10^{9}\,\text{W}}{8358 \cdot 10^{6}\,\text{W}} \cdot 100\,\%$" and "$= 26.97\,\%$"; the factor $100\,\%$ stays with its fraction. Recomputed: $19.8 \cdot 10^{12}\,\text{Wh} : 8784\,\text{h} = 2.254 \cdot 10^{9}\,\text{W}$, share $26.97\,\%$.
-- solutions.md:134 (deviation): rows "$= \dfrac{|8.2\,\text{V} - 8.0\,\text{V}|}{8.2\,\text{V}} \cdot 100\,\%$" and "$= 2.44\,\%$"; recomputed $2.44\,\%$. Each row starts with its relation and the chain reads correctly.
-- Hash identical at start and end.
+- Delta review: only the diff (six feedback texts in exercises.json) was judged; the rest stands as approved earlier. Hash identical at start and end.
+- The diff changes notation only: no task text, `answer`, `unit`, `tolerance` or `value` changed.
+- The previous polish item is fixed: L2-03 now writes $NBA\cdot 2\pi f$, the lesson's own formula for the peak value; the undefined ω is gone.
+- Recomputed from the task text, answer / missing-$2\pi$ value: L1-01 8.48 V / 1.35 V; L2-01 22.6 V / 3.6 V; L2-02 0.127 T / 0.80 T; L2-03 9.00 Hz / 56.6 Hz. Each agrees with the file, so the feedback names the right error.
+- L2-03: the effective value used as the peak gives 6.37 Hz, as the feedback says.
+- L3-01: at $t = 0$ the plane is perpendicular to the field, the flux is greatest and the voltage zero, so sine: 10.0 V; cosine gives 17.3 V.

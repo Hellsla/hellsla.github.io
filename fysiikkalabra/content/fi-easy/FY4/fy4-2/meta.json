@@ -42,5 +42,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy4-nopeus": "Kiihtyvyys on nopeuden muutos jaettuna ajalla. Nopeudella on etumerkki.",
+    "card:fy1-kulmakerroin": "$(t, v)$-kuvaajan suoran kulmakerroin on kiihtyvyys.",
+    "math:toisen-asteen-yhtalo": "Aika lasketaan yhtälöstä $x = x_0 + v_0 t + \\tfrac12 a t^2$ ratkaisukaavalla."
+  }
 }

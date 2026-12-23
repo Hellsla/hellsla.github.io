@@ -62,10 +62,10 @@ def lenz_ring():
         # the velocity of the magnet and the force on it
         if approach:
             f.arrow(mx + 30, my - 22, mx + 92, my - 22, VEL, 3.5, 13); f.tex(mx + 98, my - 22, r"\overline{v}", "start", VEL)
-            f.arrow(mx + 50, my + mh + 24, mx - 6, my + mh + 24, FORCE, 3.5, 13); f.tex(mx + 56, my + mh + 24, r"\overline{F}", "start", FORCE)
+            f.arrow(mx + 75, my + 36, mx - 5, my + 36, FORCE, 3.5, 13); f.tex(mx + 2, my + mh + 24, r"\overline{F}", "start", FORCE)
         else:
             f.arrow(mx + 82, my - 22, mx + 20, my - 22, VEL, 3.5, 13); f.tex(mx + 88, my - 22, r"\overline{v}", "start", VEL)
-            f.arrow(mx + 56, my + mh + 24, mx + 112, my + mh + 24, FORCE, 3.5, 13); f.tex(mx + 50, my + mh + 24, r"\overline{F}", "end", FORCE)
+            f.arrow(mx + 44, my + 36, mx + 124, my + 36, FORCE, 3.5, 13); f.tex(mx + 110, my + mh + 24, r"\overline{F}", "end", FORCE)
         f.tex(x0 + 150, 330, r"\text{rengas hylkii}" if approach else r"\text{rengas vetää}", "middle", w=170)
     return f.svg()
 
@@ -99,8 +99,9 @@ def tube():
     f.line(cx - ro - 34, yb + 22, cx - 8, yb + 4, MUTED, 1.5)
     # the forces on the magnet and its velocity, beside the tube
     xa = cx + ro + 26
-    f.arrow(xa, my, xa, my + 78, FORCE, 3.5, 13); f.tex(xa + 10, my + 66, r"\overline{G}", "start", FORCE)
-    f.arrow(xa, my, xa, my - 78, FORCE, 3.5, 13); f.tex(xa + 10, my - 66, r"\overline{F}_\text{j}", "start", FORCE)
+    xf = cx + 16                                        # the force arrows start on the magnet, beside its labels and B_ind
+    f.arrow(xf, my + mh / 2 - 2, xf, my + mh / 2 + 74, FORCE, 3.5, 13); f.tex(cx + ro + 10, my + 50, r"\overline{G}", "start", FORCE)
+    f.arrow(xf, my - mh / 2 + 2, xf, my - mh / 2 - 74, FORCE, 3.5, 13); f.tex(cx + ro + 10, my - 50, r"\overline{F}_\text{j}", "start", FORCE)
     f.arrow(xa + 64, my - 30, xa + 64, my + 30, VEL, 3.5, 13); f.tex(xa + 74, my + 22, r"\overline{v}", "start", VEL)
     f.line(330, 24, 330, 356, RULE, 2, "6 6")
     # right: the lower ring seen from above, the current anticlockwise, the field out of the page (up)

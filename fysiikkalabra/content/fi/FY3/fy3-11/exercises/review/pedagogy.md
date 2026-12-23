@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 953b72bdbe61f2f5
+CONTENT-HASH: a5972e50a5261ece
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-None.
+(none)
 
 ## Checked
-- Each Kaava step now starts from the basic equation(s) or law and reaches the solved symbolic form that Sijoitus uses; no combined formula opens a derivation.
-- The derivation steps are consistent with the quantities named in Sijoitus; answers, units and Sijoitus unchanged.
-- Added paragraph breaks and moved remarks in long model answers help reading and change no content.
-- Aligned blocks are short enough for a phone.
+- Delta: the engine-efficiency solution now names the symbol P_1 for the fuel power in Periaate, before Kaava uses it; this helps the student follow.
+- Judged from the diff; captures not opened.

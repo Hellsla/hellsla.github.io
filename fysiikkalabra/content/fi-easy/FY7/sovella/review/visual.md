@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 6a25badf2e4e8caf
+CONTENT-HASH: 21fd1389f4583a37
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md line 193 (Alumiinin määrä) — the second formula starts with `\cdot`, so KaTeX treats it as a leading sign: "·150" has no space after the dot, visible at 360/390 px and in mid-line at 1280 px ("m ·150"). — Write `${}\cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$`.
+(none)
 
 ## Checked
-- Delta: the three split formulas (diff against origin/main); nothing else judged.
-- fi-easy-360-0, -390-0 (isotope ratio), fi-easy-360-2, -390-2 (short-circuit force): wrap before ≈, readable.
-- Own captures of the built page: Alumiinin määrä at 360, 390, 1280 px (wraps before the dot); the other two splits at 1280 px, one line, reading naturally.
-- Page horizontal overflow 0 px at 360, 390, 1280.
+- Delta (diff from 79fb969f2e, solutions.md): fy7-s1 e) isotope ratio split before ≈; fy7-s2 e) force value 0,955 N → 0,9549 N.
+- Own captures of the built fi-easy page, solutions open: ratio paragraph at 360, 390, 1280 px (phone wraps before ≈, laptop one line).
+- s2 e) Sijoitus at 360 and 390 px: aligned rows, equals signs in one column, 0,9549 N, then Vastaus 0,95 N.
+- s2 e) Vastaus and Järkevyys at 1280 px (Sijoitus last row visible): layout intact.
+- No KaTeX errors and no horizontal page overflow at 360, 390, 1280 px.
+- Figures untouched by the delta, not re-judged.
 
 ## Scores
 illustrations 5 · typography 4 · Finnish 4 · accessibility 4

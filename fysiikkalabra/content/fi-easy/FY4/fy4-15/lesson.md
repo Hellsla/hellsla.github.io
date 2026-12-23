@@ -54,7 +54,7 @@ Ilmassa on paljon energiaa. Miksi tuulivoimalan roottori on silti valtava?
 Ilma on kevyttä. Iso roottori päästää sekunnissa läpi paljon ilmaa, ja vain niin energiaa saadaan talteen tarpeeksi.
 ```
 
-<figure class="unit-photo"><img src="pics/fy4/middelgrunden-wind-farm.webp" alt="Valkoisia tuulivoimaloita meren rannalla. Edessä on merta ja veneitä."><figcaption>Merituulipuisto Kööpenhaminan edustalla Tanskassa.</figcaption></figure>
+<figure class="unit-photo"><img src="pics/fy4/middelgrunden-wind-farm.webp" alt="Valkoisia tuulivoimaloita merellä aallonmurtajan takana. Edessä on merta ja veneitä."><figcaption>Merituulipuisto Kööpenhaminan edustalla Tanskassa.</figcaption></figure>
 
 ## Kaava: Vesi- ja tuulivoimalan teho
 

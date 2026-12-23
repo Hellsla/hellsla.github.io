@@ -1,12 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 565f5925b05dbbe2
+CONTENT-HASH: e004e6a8fb79f15b
 
 ## Blocking
 
 ## Polish
-- exit-ticket.json:3 — for a laser diode, "threshold" usually means the lasing threshold current — say "the voltage at which it starts to conduct" (carried over).
-- inquiry.json:306 — "about 0.1 V lower for every LED": the data give 0.06–0.12 V — write "0.06–0.12 V lower" (carried over).
-- inquiry.json simulaatio `model` — "as in real LEDs" is unconditional — "as in many real LEDs" (carried over).
+- The three polish items of the previous report (exit ticket "threshold"; "about 0.1 V lower"; "as in real LEDs") concern text this diff does not change.
 
 ## Checked
-- batch delta review: empty diff; the content hash is the one that passed before, so the earlier verification stands. Hash unchanged at start and end.
+- Delta review. Read: the diff, the previous report, the start of the theory, and by search the reflection prompt and the threshold-voltage passages of lesson.md. The rest of the lesson was not read again.
+- The new question "why do LEDs of different colours light up at different voltages" is true in the lesson's model: colour sets hf ≈ E_g, and eU_k ≈ hf, so the threshold voltage differs. The theory and the summary answer it.
+- It no longer says which colour needs the higher voltage; the summary still teaches the direction (shorter wavelength, greater threshold voltage).
+- The reflection prompt repeats the same question, and both say the same as the Finnish.
+- No number, formula, option or experiment is in the diff. No screenshot opened.
+- Hash the same at the start and the end.

@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 38c3c6b32491f083
+CONTENT-HASH: 3c43974d50bf3a61
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] figure `setup`: the flask is clamped in the text and equipment list but drawn unheld; add the clamp when the figure is next edited (teacher decides).
+- [Minor] (still open) hero webp: 1-2 px step at the laptop base seam, visible only enlarged.
 
 ## Checked (delta, 2026-12-23)
-- Contact sheets 1-2; full size page-390-3 (equipment), 390-9 (flask sentence), 390-10 (help link now its own line, sentence whole: earlier blocking finding resolved), 390-11, 390-13 (ruiskusarja wording), 390-14.
+- Fresh captures, new safety bullet and Lasiastia bullet: page-390-4, 9; page-1280-3, 6. Both figures' aria-labels (stand clamp) and the equipment row agree with the new sentence.

@@ -145,7 +145,7 @@ def sovitus(fit=True):
               yticks=[0.5, 1.0, 1.5, 2.0, 2.5, 3.0, 3.5], xlabel=r"f\ (10^{14}\,\text{Hz})", ylabel=r"U_\text{k}\ (\text{V})",
               yfmt=lambda v: fi(v, 1))
     if fit:
-        ax.line([(0.4, k * 0.4 + b), (4.3, k * 4.3 + b)], INK, 2, "7 6")
+        ax.line([(0, b), (4.3, k * 4.3 + b)], INK, 2, "7 6")
         ax.line([(4.3, k * 4.3 + b), (7.9, k * 7.9 + b)], INK, 3)
         ya, yb = k * 5.0 + b, k * 7.0 + b
         f.line(ax.X(5), ax.Y(ya), ax.X(7), ax.Y(ya), MUTED, 1.5, "6 5")
@@ -176,7 +176,7 @@ def ryhma():
     k = 1.0 / 2.4                                               # V per 10^14 Hz: through (4,6; 1,80) and (7,0; 2,80)
     line = lambda x: 1.80 + k * (x - 4.6)
     ax.line([(4.2, line(4.2)), (7.8, line(7.8))], INK, 3)
-    for lam, d in ((650, 0.03), (590, -0.02), (560, 0.02), (505, -0.03), (470, 0.01), (430, -0.01)):
+    for lam, d in ((630, 0.019), (605, -0.021), (560, 0.009), (490, -0.020), (450, 0.011), (405, 0.002)):
         x = f14(lam)
         ax.point(x, line(x) + d, spectral(lam), 6.5)
     return f.svg()

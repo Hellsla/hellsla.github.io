@@ -180,7 +180,7 @@
       ],
       "answer": 1.96,
       "unit": "kWh",
-      "tolerance": 0.02,
+      "tolerance": 0.03,
       "data": {
         "caption": "Laitteiden teho ja käyttöaika vuorokaudessa",
         "columns": [

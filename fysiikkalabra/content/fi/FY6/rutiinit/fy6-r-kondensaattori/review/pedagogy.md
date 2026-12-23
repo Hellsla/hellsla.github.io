@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 94b1e130ae386a23
+CONTENT-HASH: 51c365e8d71616cb
 
 ## Blocking
-- Ei.
+(none)
 
 ## Polish
-- varaus: Muunnos antaa vain µF → F, vaikka vastaus on millicoulombeina; lisää 1 mC = 10^-3 C.
-- Kortti yhdistää Q = CU:n ja U = Ed:n (hyväksytty luettelo).
+- Muunnoksitta kertova (Q·U) saa nyt vain yleisen palautteen; hyväksyttävää.
 
 ## Checked
-Diff: kysymys on nyt läpilyöntijännite kolmella kielellä; Periaate, palaute ja fi-easy-selitys ("jännite, jolla eriste pettää") ovat linjassa. Muut variantit ennallaan.
+Delta-katselmointi: kapasitanssi-kerto Q·U·1000 on tulos, kun opiskelija kertoo mutta muuntaa yksiköt kuten oikeassa ratkaisussa (mC, V, µF); palaute sopii.

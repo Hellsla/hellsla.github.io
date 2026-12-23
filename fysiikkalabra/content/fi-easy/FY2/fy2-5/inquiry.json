@@ -192,7 +192,7 @@
             "feedback": "Jaoit energian megajouleina luvulla $100$ eli grammoilla. Massa pitää kuitenkin ilmoittaa kilogrammoina: $100\\,\\text{g} = 100 \\cdot (1 : 1000)\\,\\text{kg} = 0{,}100\\,\\text{kg}$."
           }
         ],
-        "solution": "**Annettu:** energia $2200\\,\\text{kJ}$ massaa $100\\,\\text{g}$ kohti\n\n**Kysytty:** energiasisältö $e$ yksikössä $\\text{MJ/kg}$\n\n**Periaate:** Energiasisältö on energia yhtä kilogrammaa kohti. Pakkausmerkintä antaa sadalle grammalle energian, jonka elimistö pystyy hyödyntämään. Merkintä muutetaan siis yksikköön megajoulea kilogrammaa kohti. Lämpöarvokin ilmoitetaan samalla tavalla.\n\n**Kaava:** $e = \\dfrac{E}{m}$\n\n**Muunnokset:** $2200\\,\\text{kJ} = 2200 \\cdot (1 : 1000)\\,\\text{MJ} = 2{,}2\\,\\text{MJ}$ ja $100\\,\\text{g} = 100 \\cdot (1 : 1000)\\,\\text{kg} = 0{,}100\\,\\text{kg}$.\n\n**Sijoitus:** $e = 2{,}2\\,\\text{MJ} : 0{,}100\\,\\text{kg} = 22\\,\\text{MJ/kg}$\n\n**Vastaus:** $22\\,\\text{MJ/kg}$, kaksi merkitsevää numeroa kuten luvussa $2200\\,\\text{kJ}$.\n\n**Järkevyys:** Polttopuun lämpöarvo on $15\\,\\text{MJ/kg}$ ja bensiinin $43\\,\\text{MJ/kg}$. Suklaan energiasisältö on näiden välissä. Tulos on uskottava, koska suklaa sisältää paljon rasvaa ja sokeria. Luvut eivät ole aivan sama suure. Suuruusluokan vertailuun ne kuitenkin käyvät."
+        "solution": "**Annettu:** energia $2200\\,\\text{kJ}$ massaa $100\\,\\text{g}$ kohti\n\n**Kysytty:** energiasisältö $e$ yksikössä $\\text{MJ/kg}$\n\n**Periaate:** Energiasisältö on energia yhtä kilogrammaa kohti. Pakkausmerkinnässä kerrotaan, kuinka paljon energiaa elimistö pystyy hyödyntämään sadasta grammasta. Merkintä muutetaan siis yksikköön megajoulea kilogrammaa kohti. Lämpöarvokin ilmoitetaan samalla tavalla.\n\n**Kaava:** $e = \\dfrac{E}{m}$\n\n**Muunnokset:** $2200\\,\\text{kJ} = 2200 \\cdot (1 : 1000)\\,\\text{MJ} = 2{,}2\\,\\text{MJ}$ ja $100\\,\\text{g} = 100 \\cdot (1 : 1000)\\,\\text{kg} = 0{,}100\\,\\text{kg}$.\n\n**Sijoitus:** $e = 2{,}2\\,\\text{MJ} : 0{,}100\\,\\text{kg} = 22\\,\\text{MJ/kg}$\n\n**Vastaus:** $22\\,\\text{MJ/kg}$, kaksi merkitsevää numeroa kuten luvussa $2200\\,\\text{kJ}$.\n\n**Järkevyys:** Polttopuun lämpöarvo on $15\\,\\text{MJ/kg}$ ja bensiinin $43\\,\\text{MJ/kg}$. Suklaan energiasisältö on näiden välissä. Tulos on uskottava, koska suklaa sisältää paljon rasvaa ja sokeria. Luvut eivät ole aivan sama suure. Suuruusluokan vertailuun ne kuitenkin käyvät."
       }
     },
     {
@@ -361,7 +361,7 @@
           "feedback": "Oikein. Ruoan energiasisältö ja polttoaineen lämpöarvo voidaan ilmoittaa yksikössä $\\text{MJ/kg}$. Ravintoarvomerkintä kertoo energian, jonka elimistö voi hyödyntää. Lämpöarvo kertoo energian, joka vapautuu palamisessa."
         },
         {
-          "text": "Luvut kertovat samaa energiaa, joten suklaa olisi lämmitykseen parempi polttoaine kuin puu.",
+          "text": "Luvut tarkoittavat samaa energiaa, joten suklaa olisi lämmitykseen parempi polttoaine kuin puu.",
           "feedback": "Sama yksikkö ei tarkoita, että luvut kertovat samaa asiaa. Ravintoarvomerkintä kertoo energian, jonka elimistö voi hyödyntää. Lämpöarvo kertoo palamisessa vapautuvan energian. Polttoaineita verrataan lämpöarvoilla, ei ravintoarvomerkinnöillä."
         },
         {

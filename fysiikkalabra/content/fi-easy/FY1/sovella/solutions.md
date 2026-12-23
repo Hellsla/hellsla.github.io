@@ -88,7 +88,7 @@ Sovelluksen näyttämä $0{,}1\,\text{mm}$:n numero syntyy laskennasta, kun kuva
 
 Sama näkyy pisteiden sironnassa: lattialla pisteet poikkeavat sovitetusta suorasta enintään noin $2\,\text{mm}$ eli alle kuvapisteen.
 
-Nopeus määritettiin $1{,}12\,\text{m}$:n matkasta. Matkan epävarmuus on muutama millimetri eli alle prosentti. Siksi nopeus ilmoitetaan muodossa $v = 0{,}80\,\text{m/s}$. Pienimmän neliösumman sovitus antaa $0{,}799\,\text{m/s}$. Kolmas merkitsevä numero on vielä perusteltavissa, mutta neljäs ei ole.
+Nopeus määritettiin $1{,}12\,\text{m}$:n matkasta. Matkan epävarmuus on muutama millimetri eli alle prosentti. Siksi nopeus ilmoitetaan muodossa $v = 0{,}80\,\text{m/s}$. Pienimmän neliösumman sovitus pisteisiin $t \geq 0{,}4\,\text{s}$ antaa $0{,}800\,\text{m/s}$ ja pisteisiin $t \geq 0{,}6\,\text{s}$ $0{,}799\,\text{m/s}$. Kolmas merkitsevä numero on vielä perusteltavissa, mutta neljäs ei ole.
 
 ### d)
 **Kysytty:** arvio ekstrapoloinnista (suoran jatkamisesta mittausvälin ulkopuolelle) ja selitys suoran vakiotermille
@@ -140,7 +140,7 @@ Keskiarvojen ero on $2{,}40\,\text{s} - 2{,}37\,\text{s} = 0{,}03\,\text{s}$.
 **Mallivastaus:** Mittauksissa ei havaittu, että kuulan massa vaikuttaisi vierimisaikaan. Mahdollinen ero jäi mittausepävarmuutta pienemmäksi. Teräskuulan ($110\,\text{g}$) vierimisaika oli $(2{,}37 \pm 0{,}08)\,\text{s}$ ja muovikuulan ($16\,\text{g}$) $(2{,}40 \pm 0{,}07)\,\text{s}$. Ero $0{,}03\,\text{s}$ on pienempi kuin mittausten epävarmuus. Siksi hypoteesi raskaan kuulan nopeammasta vierimisestä ei saanut tukea. Tulos koskee samankokoisia umpinaisia kuulia tällä rampilla. Pienemmän eron havaitsemiseen tarvittaisiin tarkempi ajanotto, esimerkiksi valoportit.
 
 ### Hyväksytään myös
-- Epävarmuuden voi arvioida muullakin perustellulla tavalla, esimerkiksi keskiarvon keskivirheellä. Päätelmä on sama: ero on epävarmuutta pienempi.
+- Epävarmuuden voi arvioida muullakin perustellulla tavalla, esimerkiksi keskiarvon keskivirheellä. Päätelmä on sama: ero ei ole selvästi epävarmuutta suurempi.
 - Mikä tahansa muu aiheellinen puute kelpaa, kun siihen on perustelu ja korjaus. Neljä riittää.
 
 ### Yleisiä virheitä

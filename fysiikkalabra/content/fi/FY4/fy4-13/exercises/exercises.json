@@ -149,6 +149,7 @@
     },
     {
       "id": "fy4-13-L2-04",
+      "figure": "fy4-13/ex-atwood",
       "level": 2,
       "text": "Väkipyörän yli kulkevan kevyen ja venymättömän langan päissä roikkuu kaksi kappaletta. Kevyemmän massa on $0{,}60\\,\\text{kg}$. Kappaleet päästetään liikkeelle, ja raskaampi laskee kiihtyvyydellä $2{,}0\\,\\text{m/s}^2$. Väkipyörä on kevyt ja kitkaton, ja ilmanvastus jätetään huomiotta. Piirrä kummankin kappaleen voimakuvio. Kuinka suuri on raskaamman kappaleen massa?",
       "answer": 0.91,
@@ -255,6 +256,7 @@
     },
     {
       "id": "fy4-13-L2-08",
+      "figure": "fy4-13/ex-kaksi-koetta",
       "level": 2,
       "kind": [
         "concept",
@@ -312,7 +314,13 @@
       "unit": "N",
       "tolerance": 0.04,
       "figure": "fy4-13/karry-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.95, "feedback": "Tämä on kiihtyvyys. Kysyttiin jännitysvoimaa: käytä kärryn liikeyhtälöä."},
+        {"value": 7.848, "feedback": "Laskit kärryn painon. Vaakasuunnassa kärryyn vaikuttaa vain langan voima."},
+        {"value": 3.12, "feedback": "Käytit nopeutta kiihtyvyyden paikalla. Kiihtyvyys on kuvaajan kulmakerroin."},
+        {"value": 2.438, "feedback": "Jaoit kiihtyvyyden massalla. Kirjoita Newtonin toinen laki kärrylle ennen sijoitusta."}
+      ]
     }
   ],
   "level3": [
@@ -436,7 +444,11 @@
       "unit": "kg",
       "tolerance": 0.04,
       "figure": "fy4-13/karry-vt-points",
-      "fbd": "equations"
+      "fbd": "equations",
+      "mistakes": [
+        {"value": 1.509, "feedback": "Tarkista, onko tuloksessasi mukana myös punnuksen massa. Kysytään pelkän kärryn massaa. Kirjoita kärrylle ja punnukselle omat liikeyhtälöt."},
+        {"value": 1.809, "feedback": "Tarkista punnuksen liikeyhtälön merkit. Kumpi voima on suurempi, kun punnus kiihtyy alaspäin?"}
+      ]
     }
   ]
 }

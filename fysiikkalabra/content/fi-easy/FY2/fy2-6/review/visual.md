@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 74eb35626a8b2691
+CONTENT-HASH: d49b1c95c921db80
 
 ## Blocking
 - none
 
 ## Polish
-- none
+- [Minor] lesson.md figure "wind" — the legend swatches, especially vajeet/shortfall, are paler than the areas they name — give swatches the same fill and opacity as the areas.
 
 ## Checked
-- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: Ennusta 1 card (picture options, the two changed feedback texts).
-- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
+- Delta: data-viikko (Friday: hints, solution, bar chart, 7.3 GW) and the wind-turbine sentence in tarkistus-2; layout intact.
+- Opened: s6-fie-data-viikko-390-1; own 390 px composites of the tarkistus-2 solution and of the theory figure "wind" (teacher-approved, added since the base).
+- Own Playwright run: the four data-viikko feedback texts read as page text; overflow 0 and KaTeX errors 0 at 390 and 1280.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

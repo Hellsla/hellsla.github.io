@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ecbab63f107df8cd
+CONTENT-HASH: 0e984e19aec2170d
+
 ## Blocking
 (none)
+
 ## Polish
-- exercises.json fy3-8-L2-11, choice $10^{-1}$ m: with the stated rule, the likeliest way to pick it is $0.48 = 4.8\cdot10^{-1}$ with the rule ignored, but the feedback only names reading $\Delta T$ as 4 K. Add: "Saitko $0{,}48\,\text{m}$? Kerroin $4{,}8$ on yli $3$. Siksi suuruusluokka on $10^{0}\,\text{m}$."
-- solutions.md fy3-8-L2-11, head estimate: the step $4\cdot10^{1} \approx 10^{2}$ does not say why. Add: "Luku $4$ on yli $3$. Siksi $4\cdot10^{1}$ pyöristyy arvoon $10^{2}$."
+- content/fi-easy/FY3/fy3-8/exercises/solutions.md:254 — tarkistus käyttää 10,4 m, joka on alle vaaditun vähimmäispituuden (ennallaan) — käytä 10,42 m.
+
 ## Checked
-- Delta only: task's order-of-magnitude rule (threshold 3) and the solution's head-estimate paragraph.
-- The rule is stated before the student answers and does not disclose the answer.
-- Head estimate $10^{-5+3+2} = 10^{0}$ m agrees with 0.48 m and the key.
-- All distractors stay consistent under the new rule (0.012, 0.048, 4.8 m).
-- Range check 0.36–0.60 m gives the same order of magnitude.
-- No captures listed; none opened.
+- Delta: L2-07 pyöristysohje ylöspäin vastaa vastausta 10,5 m.
+- L3-03: 475 − 18 = 457 cm³; toleranssi hyväksyy myös 460 cm³.
+- L3-04 lause auringon lämmittämästä kiskosta on selvempi.
+- Toleranssin 0,02 muutos (75,9 mm) sopii.
+- Kuvakaappauksia ei avattu.

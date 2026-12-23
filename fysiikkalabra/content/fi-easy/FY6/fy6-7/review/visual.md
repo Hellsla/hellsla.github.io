@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 89f895171b86e189
+CONTENT-HASH: 002441f145688541
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+- none
 
 ## Checked
-batch delta review (round 2, scope: Pysähdy ja mieti -laatikot): pakettikaappaukset eivät sisällä laatikoita, joten renderöin sivun (build.py → preview/fi-easy/fy6-7.html) Chromiumilla 360 px:llä, avasin kaikki aside.stop-think-vastaukset ja mittasin: 3 laatikkoa, ei leikkautumista, ei vaakavieritystä, ei KaTeX-virheitä; avasin kuvakaappaukset laatikoista (yksiköt, desimaalipilkku {,}, \cdot, kaksoispisteet kunnossa). Sisältö hash-vaihto vain fy6-10 ja fy6-13 (yksi vastauslause muutettu kesken, ulkoasuun vaikuttamaton).
+batch delta review: fig-N-390 of the listed figures (montage), fig-row-1280, the text diff.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

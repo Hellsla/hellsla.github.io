@@ -13,7 +13,7 @@
    "kuva_alt": "Pylväskaavio sähköntuotannon päästökertoimista (g CO₂-ekv./kWh): kivihiili 820, maakaasu 490, biomassa 230, aurinko 41–48, vesivoima 24, ydinvoima 12 ja tuuli 11–12.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{kWh}$ ja päästökerroin kuvasta. Kysytty: päästö $m$ kilogrammoina.",
-    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa päästöjä tulee yhtä kilowattituntia kohti. Kun energiaa on enemmän, päästöä on enemmän. Hiilidioksidiekvivalentti tarkoittaa, että kaikki kasvihuonekaasut on muunnettu hiilidioksidiksi.",
+    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Päästö on verrannollinen energiaan. Hiilidioksidiekvivalentti tarkoittaa, että kaikkien kasvihuonekaasujen yhteisvaikutus on laskettu hiilidioksidin määräksi.",
     "**Kaava.** $m=eE$",
     "**Muunnokset.** Kuvan kerroin on grammoina kilowattituntia kohti. Kilogrammoina $e={{e}}\\,\\text{kg/kWh}$, koska $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
     "**Laskeminen.** $m=eE={{e}}\\,\\text{kg/kWh}\\cdot{{E}}\\,\\text{kWh}$",
@@ -23,16 +23,16 @@
   },
   "energia": {
    "tilanne": {
-    "kivihiili": "Sähkö tehdään kivihiilellä. Päästö on ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia (kaikki kasvihuonekaasut muunnettuna hiilidioksidiksi).",
-    "maakaasu": "Sähkö tehdään maakaasulla. Päästö on ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia (kaikki kasvihuonekaasut muunnettuna hiilidioksidiksi).",
-    "vesivoima": "Sähkö tehdään vesivoimalla (virtaavan veden avulla). Päästö on ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia (kaikki kasvihuonekaasut muunnettuna hiilidioksidiksi).",
-    "ydinvoima": "Sähkö tehdään ydinvoimalla. Päästö on ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia (kaikki kasvihuonekaasut muunnettuna hiilidioksidiksi)."
+    "kivihiili": "Sähkö tehdään kivihiilellä. Päästö on ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia (kaikkien kasvihuonekaasujen yhteisvaikutus hiilidioksidin määränä).",
+    "maakaasu": "Sähkö tehdään maakaasulla. Päästö on ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia (kaikkien kasvihuonekaasujen yhteisvaikutus hiilidioksidin määränä).",
+    "vesivoima": "Sähkö tehdään vesivoimalla (virtaavan veden avulla). Päästö on ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia (kaikkien kasvihuonekaasujen yhteisvaikutus hiilidioksidin määränä).",
+    "ydinvoima": "Sähkö tehdään ydinvoimalla. Päästö on ${{m}}\\,\\text{kg}$ hiilidioksidiekvivalenttia (kaikkien kasvihuonekaasujen yhteisvaikutus hiilidioksidin määränä)."
    },
    "kysymys": "Kuinka paljon sähköenergiaa tehtiin? Anna vastaus kilowattitunteina.",
    "kuva_alt": "Pylväskaavio sähköntuotannon päästökertoimista (g CO₂-ekv./kWh): kivihiili 820, maakaasu 490, biomassa 230, aurinko 41–48, vesivoima 24, ydinvoima 12 ja tuuli 11–12.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: päästö $m={{m}}\\,\\text{kg}$ ja päästökerroin kuvasta. Kysytty: energia $E$ kilowattitunteina.",
-    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa päästöjä tulee yhtä kilowattituntia kohti. Kun energiaa on enemmän, päästöä on enemmän.",
+    "**Periaate.** Päästökerroin $e$ kertoo, kuinka monta grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Päästö on verrannollinen energiaan.",
     "**Kaava.** $m=eE\\ \\Rightarrow\\ E=\\dfrac{m}{e}$",
     "**Muunnokset.** Kuvan kerroin on grammoina kilowattituntia kohti. Kilogrammoina $e={{e}}\\,\\text{kg/kWh}$, koska $1\\,\\text{g}=0{,}001\\,\\text{kg}$.",
     "**Laskeminen.** $E=\\dfrac{m}{e}=\\dfrac{ {{m}}\\,\\text{kg} }{ {{e}}\\,\\text{kg/kWh} }$",

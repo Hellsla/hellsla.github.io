@@ -163,7 +163,8 @@
         } else if (j.state === 'close') { text = J.check_near; input.setAttribute('aria-invalid', 'false'); }
         else {
           input.setAttribute('aria-invalid', 'true');
-          const m = mist.find((x) => Math.abs(j.value - x.value) <= Math.max(0.02 * Math.abs(x.value), x.step / 2));
+          const m = mist.filter((x) => Math.abs(j.value - x.value) <= Math.max(0.02 * Math.abs(x.value), x.step / 2))
+            .sort((x, y) => Math.abs(j.value - x.value) - Math.abs(j.value - y.value))[0];   // two windows can overlap (step / 2): the nearest
           if (m && C.virheet[m.id]) text = C.virheet[m.id];
           else if (j.mistake) text = J['check_mistake_' + j.mistake];
           else if (Math.abs(j.value) > 0 && A !== 0 && (Math.abs(j.value / A) > 900 || Math.abs(A / j.value) > 900)) text = J.check_magnitude;

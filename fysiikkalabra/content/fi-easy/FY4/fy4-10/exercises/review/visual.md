@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: de64c6015046f816
+CONTENT-HASH: b788ae7373d7ce91
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] ice-hockey Kaava (14-10) — semicolon followed by capital 'Kappaleiden' (carried from earlier rounds); use a full stop.
-- [Minor] same Kaava — 'liike-energian pieneneminen muuttuu muuksi energiaksi' is slightly clumsy (carried).
+- [Minor] exercises/solutions.md, hockey-type Kaava of the air-track task (15-13) — a capital "Liike-energia" follows a semicolon (unchanged line) — use a full stop.
 
 ## Checked
-- Opened (content/fi-easy/FY4/fy4-10/review/shots/): fy4-10-open-exercises-L2-1280-2.png (14-10 ice-hockey Kaava: 'ΔE on sama kuin ...' now on its own line, nothing clipped, Sijoitus below intact), fy4-10-open-exercises-L2-1280-1.png, fy4-10-open-exercises-L2-1280-9.png (neighbouring tasks, layout fine).
-- Only one changed hunk; no regression.
+- Own 390 px captures of the built fi-easy page: card 15-13 (changed statement, Periaate and Järkevyys classification) and card 15-24 with the solution open.
+- All 4 new mistake values entered and checked: each shows its own feedback; wraps inside the card, no KaTeX errors, page width 390 px.
+- figures.json changes (translated descriptions) were not a visual matter.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

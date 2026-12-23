@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cca5a03ce618c26d
-SCOPE: delta added-exercise from 78e62a186299e842 base 80871a5bf658
+CONTENT-HASH: 2fb70d3e59701e40
 
 ## Blocking
 
-
 ## Polish
-- [Minor] exercises.json fy7-9-L1-10 correct feedback — "$\lambda_\text{max} = b : T$, eli $\lambda_\text{max} = b : T = 9{,}3\cdot10^{-6}\,\text{m}$" repeats the formula — write "$\lambda_\text{max} = b : T = 9{,}3\cdot10^{-6}\,\text{m}$".
-- [Minor] same task, wrong choice $10^{-4}\,\text{m}$ — "celsiusasteet $37$" has no unit — "$37\,^\circ\text{C}$".
+- [Minor] solutions.md, 9-25 Järkevyys — "lämpötila $6{,}0 \cdot 10^{3}\,\text{K}$" now differs in precision from the answer's $6{,}04 \cdot 10^{3}\,\text{K}$ — write $6{,}04 \cdot 10^{3}\,\text{K}$.
 
 ## Checked
-- fy7-9-open-exercises-1280-8 and -9: new task 9-10 (text, choices, feedback, full solution); renders cleanly, no clipping.
+- contact-5, contact-6, contact-7; open-exercises-L3-1280-5 and -6 (changed three-figure answers render and wrap cleanly).
+- New mistake feedbacks are not shown in captures; read from the diff.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

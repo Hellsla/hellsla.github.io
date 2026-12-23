@@ -1,16 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: d0adac9f9c5840c1
+CONTENT-HASH: e6b4f91d6a0485d5
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json (explain-kriteerit, johtopäätös) — the removed criterion "Erotin simulaation laskemat arvot mittauksista" leaves the model-value versus measurement distinction unassessed; fine for the slot, but if the course wants it kept, assess it in the optional kalibrointi task instead.
-- The earlier Polish items (sim readout lines that state the conclusion, check-2 title without a graph, ISS caption, long virhekäsitys sentence) are not touched by this diff and still stand as optional.
+- content/fi/FY3/fy3-1/inquiry.json:80 — the Ennusta stage shows "Ennuste 2" first and folds the optional "Ennuste 1" below it, while Koe 1 then asks to test prediction 1 — make the core prediction the first in number (swap the titles and the two "Testaa ennuste …" references), or make both predictions core.
 
 ## Checked
-- Diff is two removed self-assessment criteria; no question, option, feedback, figure or number changed.
-- Remaining criteria in both explain tasks are observable (mass vs weight, unit, G = mg, Kuun g about one sixth) and match what the questions ask.
-- The model answers still state the removed ideas (spring stretches one sixth; sim values are model values), so no criterion is left without support and nothing is disclosed earlier.
-- Removing a criterion that the question did not ask for ("voimamittari mittaa painoa") makes the rubric fairer to the astronaut-comparison question.
-- Workload and learning path unchanged from the version I passed.
+- Opening question (spring, place) is committed on before the investigation; theory and the Moon explanation answer it.
+- Experiments isolate mass and place in turn; the G/m conclusion follows both.
+- Calibration table with an unknown load gives a data task with misconception-based distractors.
+- Simulation moved at 10, 30, 100 kg: spring stretch, pointer and arrow change visibly; bar labels and axis follow mass.
+- Theory figures sit with their text and are legible at 390 px; worked example staged, seven steps.
+- Force figure and weight graph disclose nothing the student is later asked to derive.
+- Exit ticket tests proportionality and mass versus weight.
+- The prior-knowledge line without the parentheses reads well.

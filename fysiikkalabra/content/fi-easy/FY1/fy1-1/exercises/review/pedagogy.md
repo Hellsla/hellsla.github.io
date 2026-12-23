@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 2cad8cb1b3343abd
+CONTENT-HASH: 2820e59fdebf5fcd
 
 ## Blocking
-None.
+- none
 
 ## Polish
-None.
+- none
 
 ## Checked
-Delta: only the changed order-of-magnitude sentence in solutions.md was judged, with the text it touches. 
-- The factor-3 rule is clear, usable by the student and consistent with the stated order of magnitude. A solution sentence discloses nothing before the student acts.
-- Hash the same at start and end.
+- L2-03 sanity check: the 2 m bound (2,0·10^7) and the direction of the correction are followable and agree with 2,4·10^7.
+- L2-06 principle: still consistent with the order-of-magnitude rule applied in the substitution.
+- L2-07 uncertainty: two-sentence version is clearer; 0,5 mm, 0,25 mm and 0,001 mm per sheet agree with the given data.
+- L1-10 sanity check: 10^6 km and 10^4 km follow the factor-3 rule; ratio 10^2 matches 109.
+- Delta only (solutions.md diff); captures not reopened; hash run with --lang fi-easy.

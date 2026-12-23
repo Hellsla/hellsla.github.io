@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: b735f3d0ac92b639
+CONTENT-HASH: 9e0282f89e0876f0
+Delta review of the merge (23.12.2026): only the combination of the two branches was judged; the rest is not re-judged.
 
 ## Blocking
 None.
@@ -8,4 +9,7 @@ None.
 None.
 
 ## Checked
-Built fy9-tasavirta; opened all 90 hints on the Tehtävät cards at 360, 390 and 1280 px (script: no horizontal overflow, no hint element or formula beyond the viewport or its box). Screenshots of a Tehtävät card at 360 and 1280 px viewed (fi 360, en 1280): closed/open hint rows, boxes and formulas (R = ρ l/A, I = P/U, units) intact and readable. s4 a hint 3 is now short and fits without clipping. Language of the changed hints reads naturally.
+- 360 px captures: teoriatiivistelma (chart and battery circuit with E and R_s, wires unbroken) and s2 (t = 1.387 h in solution and marking), s3, s4; E/R_s notation consistent between figures, text and tasks.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

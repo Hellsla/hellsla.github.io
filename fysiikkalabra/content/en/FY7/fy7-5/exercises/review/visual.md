@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3146e8f469d22bb5
+CONTENT-HASH: e5f851505ac9c006
 
 ## Blocking
 
 ## Polish
-- [Minor] solutions.md 5-3, Reasonableness (unchanged text) — at 390 px the next line starts with ": Faraday's law gives the same voltage."; end the sentence after the chain and start "Faraday's law …".
+- none
 
 ## Checked
-- Own 390 px renders from preview/: Periaate of task 5-3 with |q|vB (renders correctly, lines wrap cleanly) and the rest of the opened 5-3 and 5-4 solutions; no overflow.
+- Own 390 px renders from preview/: the new mistake feedback triggered with a wrong value in all ten changed tasks (5-1, 5-2, 5-4, 5-7, 5-10, 5-12, 5-13, 5-18, 5-19, 5-20); 5-6 answer and solution opened.
+- Feedback stays inside its card, wraps cleanly, no overflow.
+- Delta only; other tasks and solutions not reopened.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 5

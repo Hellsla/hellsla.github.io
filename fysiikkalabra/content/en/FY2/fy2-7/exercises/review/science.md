@@ -1,16 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 06f7ceccc42b525e
+CONTENT-HASH: f3cf541ae24f431e
 
 ## Blocking
+None.
 
 ## Polish
-- content/en/FY2/fy2-7/exercises/solutions.md (fy2-7-L2-11, Reasonableness) — carried: "a year takes tens of gigajoules", but the result is 16 GJ (range 7.9–28 GJ). — "about ten to thirty gigajoules" (C).
+- solutions.md:411 fy2-7-L2-11 Reasonableness — carried: "a year takes tens of gigajoules", but the result is 16 GJ (range 7.9–28 GJ). — "about ten to thirty gigajoules" (C).
+- exercises.json fy2-7-L2-11, correct reason — "When the time is in hours, E = Pt gives kilowatt-hours" also needs the power in kilowatts; the task gives it so (C).
 
 ## Checked
-- Hash 06f7ceccc42b525e at the start and the end. Delta judged: L1-09, L2-09, L2-11, L3-04.
-- L1-09: 0.040 · 500 kWh = 20 kWh = 72 MJ. L2-09: (0.09 - 0.04) · 250 MWh = 12.5 MWh. Both agree with answers.py.
-- L3-04: savings 6000, 3600 and 4500 kWh; 6.0 MWh / 0.910 = 6.59 MWh. "Roof (top-floor ceiling)" is the same in the task, table and solution; 1.5 kW and 60 % are unchanged. No "upper floor" is left.
-- E_in is now E_sent in L1-09 and L2-09, the symbol L3-04 uses. The formulas stay right and no E_in is left.
-- L2-11: 0.5 kW · 8760 h = 4380 kWh = 1.58·10^10 J; extremes 7.9·10^9 and 2.84·10^10 J, same order of magnitude. "Large flat" suits 4380 kWh without electric heating, and the solution says the same.
-- L2-11 feedback: 1 kWh is the energy used at 1 kW in one hour, 3.6·10^6 J. This corrects the earlier wording, which called 1 kWh a power.
-- The figure fy2-7/sankey gives 4 % and 9 %, as L2-09 needs.
+- Delta judged: the git diff of exercises.json, solutions.md and answers.py since 19a3d9d.
+- L3-04 recomputed: savings A 6000, B 3600, C 4500 kWh; 6.0 MWh : 0.80 = 7.5 MWh; the network's part 1.5 MWh = 20 % of 7.5 MWh. Task, solution and answers.py agree; the total 8.0 kW matches the table. The fixed loss share is stated as an assumption and its limit is said in the solution; "small" network makes 20 % plausible beside the lesson's 9.0 %.
+- Answer check for L3-04: 7.5 is accepted; 6.0 (loss forgotten) and 4.8 (multiplied by 0.80) are rejected; 7.2 (20 % added to the house's saving) gets "close" and is not accepted.
+- L2-11, the four shortened reasons: exactly one is right. 0.5 kW · 3.2·10⁷ s = 1.6·10⁷ kJ, not joules; 5 kW gives 43 800 kWh = 1.6·10¹¹ J; 4380 · 3600 J = 1.6·10⁷ J. The feedback of each still fits.
+- Every numeric answer of the set lies within its tolerance of the answers.py output; answer and tolerance of the shared tasks are the same in fi, en and fi-easy. The unchanged tasks were not read again.
+- Answer checks computed from the rule in templates/virhe.js; the built page was not opened in a browser.

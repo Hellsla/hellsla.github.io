@@ -1,6 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 704b4f14fe8576b4
-SCOPE: delta numbers,teacher-figure from e4f008bdc749a0ff base 146d1b7
+CONTENT-HASH: d9209dd56f142594
 
 ## Blocking
 - none
@@ -9,9 +8,9 @@ SCOPE: delta numbers,teacher-figure from e4f008bdc749a0ff base 146d1b7
 - none
 
 ## Checked
-- Delta, 1280 px captures with every solution open: fy7-10-open-exercises-L3-1280-5 (changed apparent-depth Formula, now an aligned display block with upright arctan, legible fractions, nothing clipped); L3-1280-2 and -3 (neighbouring tasks, layout intact).
-- Not opened: the protractor figure (teacher-approved per packet); no 390 px captures in the packet.
-- Hash identical at start and end.
+- Delta: fy7-10-open-exercises-L2/L3 captures at 1280 px, every solution open (montages covering 10-15 to 10-22): graph-reading answer with the new 0.5°, aligned chains, graph and tables intact.
+- Feedback strings shown only after a wrong answer were read in the packet diff, not in captures.
+- No 390 px exercise captures exist; phone layout rests on check_layout.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish n/a (English: 5) · accessibility 5

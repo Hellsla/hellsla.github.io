@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 6a30731e361c5e97
+CONTENT-HASH: 25ebc7eac3964f3e
 
 ## Blocking
 None.
@@ -8,5 +8,5 @@ None.
 None.
 
 ## Checked (delta, 2026-12-23)
-- Prerequisite wording "Jousivoiman laki antaa mallin ..." is correct; fy5-8 (spring force) and fy5-9 (spring oscillator) exist and were matched to their `why` texts in the previous report.
-- Page read: F = mg at rest, slope k, swapped axes 1/k, hanger handling, preload, T^2 = (4 pi^2/k) m and the relative uncertainty are correct.
+- Line 9: "jousen pituus muuttuu sitä enemmän, mitä suurempi voima sitä venyttää tai puristaa" is correct, and better than the old wording, because car suspension springs are compressed. It does not give away proportionality.
+- The rest of the page studies stretching only (x = l − l0, F = kx) and does not conflict.

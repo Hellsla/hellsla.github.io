@@ -1,22 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ea3a0d1b18152fb5
+CONTENT-HASH: d79afe759365990f
 
 ## Blocking
-None.
 
 ## Polish
-- fy4-k3 c and d solutions: the original's "lähtökitka" is written as "jonka lepokitka voi enintään antaa" and "lepokitkan suurin arvo". The physics is right, but the term named in fy4-k1 f is not used again. Prefer "lähtökitka".
-- fy4-k3 a solution: "Kitka vastustaa tätä liukumista" (original: liukumistaipumusta). The crate does not slide; "Kitka estää tämän liukumisen" is exact.
-- fy4-k1 j: "keskimääräisen voiman" now shares its wording with the correct option, a small cue. Acceptable.
-- fy4-k7 text: "pään muotoiseen painoon" uses "paino" for an object, although paino is a force in this exam. Use "kappaleeseen".
-- fy4-k4 text and c rubric: a body passes through a light gate ("läpi"), not past it ("ohi").
-- fy4-k7 c: "vaikuttaa päämalliin kypärästä" is unclear; "Kuinka suurella keskimääräisellä voimalla kypärä vaikuttaa päämalliin" keeps the meaning.
+- solutions.md:450 (k7 b, carried over) — a small speed at the end is not in itself why the acceleration is small — say that the force of the foam is small at the start and the end.
+- solutions.md k7 d (carried over, not re-examined) — F in the work principle is the net stopping force, in c the force of the helmet — say so.
+- k4, statement (carried over) — the block goes "läpi", not "ohi", the light gate.
 
 ## Checked
-- Delta review of one approved correction (B 535), fy4-k6 b model answer: "noin hetkestä 0,33 s alkaen" is now "0,34 s". The version at HEAD hashes to 79d5ec3f18be64e4, the version passed earlier, and the diff shows only this number changed.
-- Recomputed: the straight line from 1100 N (0,30 s) to 600 N (0,35 s) crosses 687 N at 0,341 s. The smooth curve drawn in the solution figure crosses the weight line at about 0,342 s. Both round to 0,34 s.
-- The notation `$0{,}34\,\text{s}$` is right, and the Finnish and English versions have the same value.
-- No other mention of the crossing time in tasks.json, the criteria, answers.py, the figure or the common mistakes, so nothing contradicts it. The other 0,34 values in fy4-k6 are heights in metres.
-- Recomputed fy4-k6 c and d from the table: area 447 N·s, v = 2,46 m/s, h = 0,31 m; they do not use the crossing time.
-- The findings of the earlier full review of the other tasks stand; they were not reviewed again.
-- practice.py check FY4/koe: OK in all three languages. Hash the same at the start and the end.
+- k5 c, common mistake: taking wagon A's whole original momentum as the change gives 24 000 kg * 1.5 m/s : 0.80 s = 45 kN instead of 27 kN. It is a real error, now stated clearly, and agrees with the solution (21 600 N s : 0.80 s).
+- k4, statement: the distance 0.46 m is counted from the light gate, where v = 1.50 m/s was measured. This is what μ = v²/(2gs) = 0.249 needs.
+- Delta: with practice.py's own hash function commit 74fb528ca8 gives exactly the hash of my previous PASS; its diff to the present files is only the line(s) judged here. The rest stands on that PASS and was not recomputed.
+- Only the delta was judged; the rest stands on the previous PASS. Hash the same at the start and the end.

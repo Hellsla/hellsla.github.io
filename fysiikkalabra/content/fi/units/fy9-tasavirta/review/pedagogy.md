@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b735f3d0ac92b639
+CONTENT-HASH: 9e0282f89e0876f0
 
-Round 2 delta review, hints only. Ladder checked across all long tasks: hint 1 a guiding question, hint 2 the relation, hint 3 an intermediate step or a reasoning prompt.
+Delta review of the merge of two FY9 change sets (23.12.2026); only their combination is judged, the rest is not re-judged.
 
-Blocking: none.
+## Blocking
+None.
 
-Polish: none required.
+## Polish
+None.
 
-Checked:
-1. s2 c h3: terminal voltage now given as emf plus R_s I; no final value stated, work remains.
-2. s3 a/b/c h3 and s6 a h2, s7 b h2: shortened to questions; the evaluation and design parts guide the reasoning without dictating the conclusion; the rubric points are not free.
-3. s5 b h3: area conversion generalised to 1 mm^2; the answer is not given.
-4. fi-easy s3 b h1, c h1: shorter sentences, short-circuit and slope explained.
-5. All three languages say the same physics.
+## Checked
+- Battery circuit (piiri): one unbroken series circuit with E and R_s; same symbols in figure, theory, derivation and s2; no old emf or r symbols left.
+- s2 b: 1,387 h agrees in solution and rubric and gives 27,7 km.
+- Both change sets present (every added line survives); figures match figures.py.

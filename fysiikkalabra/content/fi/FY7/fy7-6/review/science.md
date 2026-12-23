@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4b12d65f6315baf5
+CONTENT-HASH: 85a47d1933e65089
 
 ## Blocking
 
 ## Polish
-- lesson.md:49 — "same direction as the original field" holds inside the loop, as step 2 says — add "silmukan sisällä" (C).
-- lesson.md:82 — braking "the more strongly, the greater the speed" holds below the critical speed, which a fast train's brake can exceed; right for the lesson's cases — optionally add "tavallisilla vauhdeilla" (C).
-- inquiry.json:302 — 8.8 m/s² is the average over the distance; with $F \propto v$ it is larger at 25 m/s — add "keskimäärin" (C).
 
 ## Checked
-- New subsection, recomputed with vectors: flux into the page grows; induced field out of the page inside the loop; anticlockwise current, upwards in the rod (right side of the loop); force on the rod to the left, against the motion. All stated correctly.
-- Right-hand rule: step 3 matches the coil rule of fy7-3 (fingers with the current, thumb along the field inside); the force agrees with the open-hand rule of fy7-4, and the text names the right chapter for each.
-- Agreement with fy7-5: same rod, rails and field; its figure's positive upper end gives the same upward current in the rod.
-- Ring, tube and core pictures: ×/•, field, velocity and force arrows agree with Lenz's law, the alt texts, the misconception, check-1, virhe and the exit ticket.
-- Sim change: the slit tube draws small wall loops whose width grows with the force; howto says so. Model and simState are unchanged.
-- Sim values, Euler integration against simState on this page's preview: plastic 0.452 s, 4.43 m/s; Al 4.24 s, 195.6 mJ; Cu 6.68 s, 196.0 mJ; slit 0.819 s, 173.9 mJ; steel free fall.
-- Worked example 0.15 m/s, 0.29402 J → 0.29 J, share 0.096 %, 0.0025 K; pysähdy 0.059 W; energy figure to scale.
-- siirto 21 kN (mistakes 25, 9, 42), 8.75 m/s², 630 kJ; tarkistus-2 42.4 → 42 mW (mistakes 4.32, 0.518).
-- Each choice item has exactly one correct option and its feedback is right; koe-1 and koe-2 lock the object and vary the tube.
-- Mechanisms, energy wording and FY7 scope (no self-induction) hold; the air-resistance condition is now stated with the energy formula.
+- Hash identical at start and end. Every number of the lesson, inquiry and sim texts recomputed with own formulas; the falls by numerical integration of ma = mg − kv.
+- Fall times 0,45 / 4,24 / 6,68 / 0,82 s, end speeds 4,43 / 0,24 / 0,15 / 1,49 m/s and Q 0 / 195,6 / 196,0 / 173,9 mJ (plastic / aluminium / copper / slit) agree with the feedback and the model answer.
+- Worked example 0,15 m/s, 0,294 J, 0,003 K; siirto 21 kN (mistakes 25, 9, 42); check 2 42 mW (mistakes 4,32 and 0,518); all right.
+- Ring figure (picture and label coordinates in the source): F now starts on the magnet, points left on approach and right on withdrawal, against v in both; currents and B_ind follow the right-hand rule.
+- Tube figure: G down and F_j up both start on the magnet and are equally long, as constant speed requires; v is separate and blue; the lower current is anticlockwise from above with B_ind up, the upper one reversed.
+- Simulation, from the code: the diff moves only the force arrows and labels and changes their common scale (45 to 32 px for mg); G and F_j keep one scale, F_j = kv, and the steel piece and the plastic tube have no F_j. The equations of motion and simState are unchanged.
+- The page and the simulation were not rendered in this review: Playwright and the CI container were not available in this session. Label placement on the page is for the visual review.
+- Rod on rails: flux in and growing, current anticlockwise, force to the left; right.
+- Inquiry: one correct option in each choice, distractor feedback right, experiments lock the body and vary only the tube.
+- Model limits (F_j = kv, slit k estimated, no end effects or air resistance) are stated in the model box.

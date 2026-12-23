@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "contribution": "Luku tuo fotonin energian mittaamisen sähköisesti: LEDin toiminta puolijohteen energia-aukon ja fotonin avulla, kynnysjännite ja yhtälö $eU_\\text{k} \\approx hf = \\tfrac{hc}{\\lambda}$, kynnysjännitteen määrittäminen $(U, I)$-kuvaajasta, Planckin vakio kuvaajan $(f, U_\\text{k})$ kulmakertoimesta Graphical Analysis Pro -ohjelmalla sekä LEDin, laserdiodin ja hehkulampun spektrien vertailu.",
+  "contribution": "Luku tuo fotonin energian mittaamisen sähköisesti: LEDin toiminta puolijohteen energia-aukon ja fotonin avulla, kynnysjännite ja yhtälö $eU_\\text{k} \\approx hf = \\tfrac{hc}{\\lambda}$, kynnysjännitteen määrittäminen $(U, I)$-kuvaajasta, Planckin vakio kuvaajan $(f, U_\\text{k})$ kulmakertoimesta Graphical Analysis Pro -⁠ohjelmalla sekä LEDin, laserdiodin ja hehkulampun spektrien vertailu.",
   "learn": [
     "selittämään, miksi LEDin kynnysjännite riippuu sen valon aallonpituudesta.",
     "määrittämään LEDin kynnysjännitteen virta-jännitekuvaajasta.",
@@ -195,7 +195,7 @@
       "min": 5,
       "question": {
         "type": "numeric",
-        "prompt": "Piirrä mittauksistasi kuvaaja $(U, I)$ paperille tai Graphical Analysis Pro -ohjelmaan. Sovita suora niihin pisteisiin, joissa virta kasvaa suoraviivaisesti (noin $2{,}0$–$2{,}4\\,\\text{V}$), ja jatka sitä jänniteakselille. Mikä on punaisen LEDin kynnysjännite? Vastaa voltteina.",
+        "prompt": "Piirrä mittauksistasi kuvaaja $(U, I)$ paperille tai Graphical Analysis Pro -⁠ohjelmaan. Sovita suora niihin pisteisiin, joissa virta kasvaa suoraviivaisesti (noin $2{,}0$–$2{,}4\\,\\text{V}$), ja jatka sitä jänniteakselille. Mikä on punaisen LEDin kynnysjännite? Vastaa voltteina.",
         "answer": 1.88,
         "unit": "V",
         "tolerance": 0.03,
@@ -236,7 +236,7 @@
       "stage": "tutki",
       "type": "interpret",
       "title": "Planckin vakio kuuden LEDin aineistosta",
-      "text": "Taulukossa ovat simulaation kuuden LEDin kynnysjännitteet. Ne on määritetty samalla tavalla kuin kokeessa 2: kunkin LEDin kuvaajan $(U, I)$ suora osa on jatkettu jänniteakselille. Jos koulussa on LED-sarja ja mittauslaitteet, voit mitata omat arvosi ja käyttää niitä.\n\n| LED | $\\lambda$ (nm) | $U_\\text{k}$ (V) |\n|---|---|---|\n| punainen | 630 | 1,88 |\n| oranssi | 605 | 1,95 |\n| keltainen | 590 | 2,00 |\n| vihreä | 525 | 2,30 |\n| sininen | 470 | 2,52 |\n| violetti | 405 | 2,95 |\n\nKäsittele aineisto Graphical Analysis Pro -ohjelmassa:\n\n1. Valitse aloitusikkunasta **Manuaalinen syöttö** ja kirjoita taulukkoon sarakkeet $\\lambda$ ja $U_\\text{k}$ yksiköineen.\n2. Lisää taajuuden sarake valinnalla **Lisää laskettu sarake**. Kirjoita lauseke, joka jakaa valon nopeuden $2{,}998 \\cdot 10^8\\,\\text{m/s}$ aallonpituudella metreinä: muista, että $1\\,\\text{nm} = 10^{-9}\\,\\text{m}$.\n3. Valitse kuvaajan vaaka-akselille $f$ ja pystyakselille $U_\\text{k}$.\n4. Sovita suora kuvaajatyökaluista valinnoilla **Käyrän sovitus**, **Lineaarinen** ja **Ota käyttöön**. Tulosruudun $m$ on kulmakerroin $k$; ohjelma käyttää desimaalipistettä.",
+      "text": "Taulukossa ovat simulaation kuuden LEDin kynnysjännitteet. Ne on määritetty samalla tavalla kuin kokeessa 2: kunkin LEDin kuvaajan $(U, I)$ suora osa on jatkettu jänniteakselille. Jos koulussa on LED-sarja ja mittauslaitteet, voit mitata omat arvosi ja käyttää niitä.\n\n| LED | $\\lambda$ (nm) | $U_\\text{k}$ (V) |\n|---|---|---|\n| punainen | 630 | 1,88 |\n| oranssi | 605 | 1,95 |\n| keltainen | 590 | 2,00 |\n| vihreä | 525 | 2,30 |\n| sininen | 470 | 2,52 |\n| violetti | 405 | 2,95 |\n\nKäsittele aineisto Graphical Analysis Pro -⁠ohjelmassa:\n\n1. Valitse aloitusikkunasta **Manuaalinen syöttö** ja kirjoita taulukkoon sarakkeet $\\lambda$ ja $U_\\text{k}$ yksikköineen.\n2. Lisää taajuuden sarake valinnalla **Lisää laskettu sarake**. Kirjoita lauseke, joka jakaa valon nopeuden $2{,}998 \\cdot 10^8\\,\\text{m/s}$ aallonpituudella metreinä: muista, että $1\\,\\text{nm} = 10^{-9}\\,\\text{m}$.\n3. Valitse kuvaajan vaaka-akselille $f$ ja pystyakselille $U_\\text{k}$.\n4. Sovita suora kuvaajatyökaluista valinnoilla **Käyrän sovitus**, **Lineaarinen** ja **Ota käyttöön**. Tulosruudun $m$ on kulmakerroin $k$; ohjelma käyttää desimaalipistettä.",
       "source": "simulated",
       "source_note": "tämän luvun simulaation mallin kynnysjännitteet, eivät oikean mittauksen tuloksia",
       "question": {
@@ -278,7 +278,7 @@
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
       "optional": true,
-      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yhtälöön $eU_\\text{k} \\approx hf$. Palaa sitten alun kysymykseen: miksi sininen LED tarvitsee syttyäkseen suuremman jännitteen kuin punainen?",
+      "prompt": "Vertaa ennusteitasi kokeiden mallin arvoihin ja yhtälöön $eU_\\text{k} \\approx hf$. Palaa sitten alun kysymykseen: miksi eriväriset LEDit syttyvät eri jännitteillä?",
       "predictions": [
         "ennuste-1",
         "ennuste-2"

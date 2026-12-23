@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 298637ea9d4e8509
+CONTENT-HASH: caea0f4e9bde28bc
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md L3 Kaava — the lead 'Ensimmäinen laki, voimien summa on nolla' still opens several Kaava; optional to vary.
+- [Minor] 4-23 Vastaus a) (unchanged, earlier polish) — "siitä alkaen … alkaen" repeats — "Kokonaisvoima on nolla, kun nopeus on vakio, eli hetkestä $t = 4{,}0\,\text{s}$ alkaen."
 
 ## Checked
-- Opened (content/fi-easy/FY4/fy4-3/review/shots/): fy4-3-open-exercises-L3-1280-7.png, fy4-3-open-exercises-L3-1280-8.png (rope/cart task: new Kaava with mean F_ka = (F1+F2+F3)/3, first-law SigmaF row, Sijoitus with the sum; aligned rows, no clipping), fy4-3-open-exercises-L3-1280-3.png, fy4-3-open-exercises-L3-1280-4.png.
-- L3-05 mean symbols fixed: F_ka named by its formula, F_k = F_ka chain reads cleanly.
-- Round 2 delta: round-1 fixes verified in the diff and captures; no layout regression. Hash re-run at the end: unchanged.
+- Delta: own 390 px captures from the built preview (details opened, not screenshot.py): the two task statements introducing noste (4-11, 4-19).
+- Text and maths render, nothing clipped in the captured spots; no .katex-error on the page. 1280 px and the rest not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

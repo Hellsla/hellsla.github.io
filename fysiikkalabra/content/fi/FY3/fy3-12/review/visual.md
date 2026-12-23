@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: e45741223081c582
+CONTENT-HASH: 31fe111c7441bb99
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] Option figures carry no visible caption; the correct option is told apart only by its text, which is right for a prediction and check task, so nothing to change.
+- [Minor] inquiry.json hook (stage-herata-390) — with "Maassa sama ero näkyy pienessä mittakaavassa" removed, the text jumps from the Moon's night to an Earth winter night — add a link, e.g. "Maassakin yöt jäähtyvät eri tavoin: kirkkaana talviyönä …".
 
 ## Checked
-- batch delta review: the new option figures at 390 px (all four per question) and the opened figure-layout question card; figures legible, consistent with the chapter palette, distinct from each other, nothing clipped.
+- batch delta review: fig-1…4 and 12…15-390, stage-herata-390, stage-ennusta-390, stage-sovella-390, stage-tarkista-390; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.

@@ -119,7 +119,7 @@ $= 3449\,\text{km/s}$
 ## fy7-2-L2-05
 **Annettu:** $B = 0{,}050\,\text{T}$ paperiin sisään; kaikilla ioneilla $v = 2{,}0 \cdot 10^{5}\,\text{m/s}$ oikealle ja $q = 1{,}602 \cdot 10^{-19}\,\text{C}$; radat: 1 kaartuu ylös, $r_1 = 4{,}1\,\text{cm}$, 2 alas, $r_2 = 4{,}2\,\text{cm}$, 3 ylös, $r_3 = 8{,}4\,\text{cm}$; protonin massa $m_\text{p} = 1{,}673 \cdot 10^{-27}\,\text{kg}$
 **Kysytty:** a) ionien varauksen merkit, b) radan 1 ionin suhde $m : q$ muodossa $\ldots \cdot 10^{-8}\,\text{kg/C}$ ja ionin tunnistus, c) radan 3 ja radan 1 suhteiden $m : q$ suhde
-**Periaate:** a) Oikean käden säännössä peukalo osoittaa nopeuden suuntaan eli oikealle, etusormi kentän suuntaan eli paperiin sisään, ja keskisormi osoittaa ylös. Positiiviseen varaukseen vaikuttaa siis voima ylöspäin ja negatiiviseen alaspäin. Rata kaartuu voiman suuntaan.
+**Periaate:** a) Oikean käden säännössä peukalo osoittaa nopeuden suuntaan eli oikealle, ja muut sormet kentän suuntaan eli paperiin sisään, jolloin kämmen työntää ylös. Positiiviseen varaukseen vaikuttaa siis voima ylöspäin ja negatiiviseen alaspäin. Rata kaartuu voiman suuntaan.
 
 b) Magneettinen voima on keskeisvoima, $qvB = mv^2 : r$, joten $m : q$ saadaan säteestä, kun vauhti ja kenttä tunnetaan.
 

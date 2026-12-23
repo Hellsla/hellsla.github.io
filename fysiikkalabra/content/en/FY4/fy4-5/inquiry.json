@@ -7,7 +7,7 @@
     "form the equations of motion with the help of a free-body diagram."
   ],
   "prior": [
-    "Newton's second law $\\Sigma\\overline{F} = m\\overline{a}$ from the chapter *Newton's second law*",
+    "Newton's second law $\\Sigma\\overline{F} = m\\overline{a}$ (chapter *Newton's second law*)",
     "The sine and cosine of a right triangle"
   ],
   "activities": [
@@ -119,8 +119,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "In the simulation a sled on ice is pulled by a rope or pushed from a handle. On the left is the situation diagram and on the right the free-body diagram of the sled, with the lengths of the arrows to scale.",
-      "howto": "Choose *Situation* (pull or push) and adjust the force $F$ and the angle $\\alpha$. The free-body diagram updates immediately. Press *Start* and the sled starts to move; press *Reset* and it stops at the start. The *Show the components of the force F* box shows the components of the force $F$ with dashed lines. *Speed* slows down or speeds up the motion without changing the readings. The readings are under the picture.",
+      "text": "In the simulation a sled on ice is pulled by a rope or pushed from a handle. Beside the situation diagram, or below it on a narrow screen, is the free-body diagram of the sled, with the lengths of the arrows to scale.",
+      "howto": "Choose *Situation* (pull or push) and adjust the force $F$ and the angle $\\alpha$. The free-body diagram updates immediately. In *build it yourself*, add the forces and set the direction and length of each by dragging the tip of the arrow or with the arrow keys. Then press *Check*. Press *Start* and the sled starts to move; press *Reset* and it stops at the start. The *Show the components of the force F* box shows the components of the force $F$ with dashed lines. *Speed* slows down or speeds up the motion without changing the readings. The readings are under the picture.",
       "model": "The values are model values calculated by the simulation. The ice is horizontal and friction is ignored, so only the weight $\\overline{G}$, the normal force $\\overline{N}$ from the ice and the force $\\overline{F}$ of the rope or handle act on the sled. The rope's force is the rope's tension, usually written $\\overline{T}$; here it and the handle's push share the symbol $\\overline{F}$, because the simulation switches between pulling and pushing. The force is so small that the sled does not lift off the ice. There is no air drag. The blue arrow of the velocity is in the situation diagram, not in the free-body diagram, because velocity is not a force.",
       "calc": "The components of the force are $F_x = F\\cos\\alpha$ and $F_y = F\\sin\\alpha$. In a pull $F_y$ points up and in a push down. Vertically the sled does not accelerate, so $N + F_y - G = 0$ in a pull and $N - F_y - G = 0$ in a push, with $G = mg$ and $g = 9.81\\,\\text{m/s}^2$. Horizontally $F_x = ma$, so $a = \\dfrac{F\\cos\\alpha}{m}$."
     },

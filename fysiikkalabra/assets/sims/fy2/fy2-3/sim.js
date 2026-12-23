@@ -24,7 +24,13 @@ new p5((p) => {
     };
     const time = () => {
       const l = p.createElement('label').parent(controls), span = p.createSpan('').parent(l);
-      return [p.createSlider(1, 1440, 1, 1).parent(l), span];
+      const s = p.createSlider(1, 1440, 1, 1).parent(l);
+      // five minutes per pixel on a phone: a drag lands on quarters of an hour (900 min, 30 min), the arrow keys keep the 1 min step
+      let held = false;
+      s.elt.addEventListener('pointerdown', () => { held = true; });
+      for (const ev of ['pointerup', 'pointercancel', 'blur']) s.elt.addEventListener(ev, () => { held = false; });
+      s.elt.addEventListener('input', () => { if (held) s.value(Math.max(1, Math.round(Number(s.value()) / 15) * 15)); });
+      return [s, span];
     };
     selA = dev('A'); [slA, lA] = time();
     selB = dev('B'); [slB, lB] = time();

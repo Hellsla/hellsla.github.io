@@ -51,7 +51,7 @@
 ## fy4-15-L2-01
 **Given:** electric power $P = 10.0\,\text{MW}$, head $h = 12.0\,\text{m}$, efficiency $\eta = 0.880$; density of water $\rho = 1000\,\text{kg/m}^3$, $g = 9.81\,\text{m/s}^2$
 **Find:** the flow rate $Q$ in $\text{m}^3\text{/s}$
-**Principle:** Falling water loses potential energy, and the plant converts the fraction $\eta$ of it into electricity. We solve the flow rate that gives the desired power from the formula for the power of a hydropower plant.
+**Principle:** Falling water loses potential energy, and the plant converts the fraction $\eta$ of it into electricity. We solve for the flow rate that gives the desired power from the formula for the power of a hydropower plant.
 **Formula:** $E_\text{p} = mgh$, $m = \rho V = \rho Q t$, $P_\text{o} = \dfrac{E_\text{p}}{t} = \dfrac{\rho Q t g h}{t} = \rho Q g h$ and $\eta = \dfrac{P}{P_\text{o}}$, so $P = \eta P_\text{o} = \eta\rho Q g h$, from which $Q = \dfrac{P}{\eta\rho g h}$
 **Conversions:** $P = 10.0\,\text{MW} = 10.0 \cdot 10^{6}\,\text{W}$
 **Substitution:** The quantities are in SI units, and $\tfrac{\text{W}}{\text{kg/m}^3 \cdot \text{m/s}^2 \cdot \text{m}} = \tfrac{\text{m}^3}{\text{s}}$, so $Q = \dfrac{10.0 \cdot 10^{6}}{0.880 \cdot 1000 \cdot 9.81 \cdot 12.0}\,\tfrac{\text{m}^3}{\text{s}} = 96.53\,\tfrac{\text{m}^3}{\text{s}}$
@@ -229,7 +229,7 @@ The turbine cannot produce more than its rated power; the blades are turned to l
 ## fy4-15-L3-05
 **Given:** surplus powers $40$, $52$, $62$, $58$, $48$ and $40\,\text{MW}$ over six hours, as the mean of each hour (example data); lifting height $h = 85.0\,\text{m}$, efficiency of the pumps $\eta = 0.800$, volume of the upper reservoir $1.20 \cdot 10^{6}\,\text{m}^3$, consumption $40.0\,\text{MW}$; $\rho = 1000\,\text{kg/m}^3$, $g = 9.81\,\text{m/s}^2$
 **Find:** a) the volume $V$ of the pumped water in $\text{m}^3$; b) whether the water fits into the upper reservoir; c) how long the stored energy lasts for a consumption of $40.0\,\text{MW}$
-**Principle:** The surplus electric energy is power times time. The pumps convert the fraction $\eta$ of it into the potential energy $mgh$ of the water, from which the mass of the lifted water is solved, and then the volume $V = m/\rho$.
+**Principle:** The surplus electric energy is power times time. The pumps convert the fraction $\eta$ of it into the potential energy $mgh$ of the water, from which the mass of the lifted water is solved for, and then the volume $V = m/\rho$.
 **Formula:** $E = \sum P t$, $\eta E = mgh$, so $m = \dfrac{\eta E}{gh}$ and $V = \dfrac{m}{\rho}$
 **Conversions:** The power of each hour is constant, so $E$ comes out in megawatt-hours. Finally $1\,\text{MWh} = 10^{6}\,\text{W} \cdot 3600\,\text{s} = 3.6 \cdot 10^{9}\,\text{J}$.
 **Substitution:** The sum of the powers is $$\begin{aligned} &40 + 52 + 62 + 58 + 48 \\ &+ 40 \\ &= 300\,\text{MW} \end{aligned}$$, and each power lasts one hour, so $E = 300\,\text{MWh} = 300 \cdot 3.6 \cdot 10^{9}\,\text{J} = 1.08 \cdot 10^{12}\,\text{J}$. The energy transferred to the water is $\eta E = 0.800 \cdot 1.08 \cdot 10^{12}\,\text{J} = 8.64 \cdot 10^{11}\,\text{J}$. The mass and the volume are
@@ -291,22 +291,22 @@ The result is reasonable. The power of the wind is $P : \eta \approx 4.9\,\text{
 **Given:** the power curve as points, wind speed $v = 7\,\text{m/s}$, time $t = 120\,\text{h}$
 **Find:** the electrical energy $E$ in $\text{MWh}$
 **Principle:** When the wind blows steadily, the electric power stays constant, so the energy is power times time. The power is read from the manufacturer's power curve, which gives the electric power directly.
-**Reading the graph:** Find the speed $7\,\text{m/s}$ on the horizontal axis and read the height of the point there: $P = 511\,\text{kW}$.
+**Reading the graph:** Find the speed $7\,\text{m/s}$ on the horizontal axis and read the height of the point there: about $P = 510\,\text{kW}$.
 **Formula:** $E = Pt$
-**Conversions:** $P = 511\,\text{kW} = 0.511\,\text{MW}$, and the time is kept in hours, so the energy comes out in megawatt-hours.
-**Substitution:** $E = 0.511\,\text{MW} \cdot 120\,\text{h} = 61.32\,\text{MWh} \approx 61.3\,\text{MWh}$
-**Answer:** $61.3\,\text{MWh}$, three significant figures like the power $511\,\text{kW}$ read from the graph.
-**Reasonableness:** The power is about $0.5\,\text{MW}$ and the time about $100\,\text{h}$, so the energy is about $50\,\text{MWh}$. The estimate fits only because the wind is assumed to be steady.
+**Conversions:** $P = 510\,\text{kW} = 0.51\,\text{MW}$, and the time is kept in hours, so the energy comes out in megawatt-hours.
+**Substitution:** $E = 0.51\,\text{MW} \cdot 120\,\text{h} = 61.2\,\text{MWh} \approx 61\,\text{MWh}$
+**Answer:** about $61\,\text{MWh}$, two significant figures, because the power can be read from the graph only to about two figures.
+**Reasonableness:** The power is about $0.5\,\text{MW}$ and the time about $100\,\text{h}$, so the energy is about $50\,\text{MWh}$. The energy is simply power times time only because the wind is assumed to be steady: in a varying wind the power changes all the time, and the power read at the mean speed does not give the correct energy.
 
 ## fy4-15-L2-10
 **Given:** the power curve as points, the wind speed rises from $9\,\text{m/s}$ to $12\,\text{m/s}$
 **Find:** the ratio $P_{12} : P_9$ and its comparison with the cubic model
 **Principle:** The reference power of the wind is proportional to the cube of the speed, so with a constant efficiency the electric power would be too. The power curve of a real turbine shows how the electric power really changes.
-**Reading the graph:** At $9\,\text{m/s}$ the height of the point is $P_9 = 1017\,\text{kW}$ and at $12\,\text{m/s}$ it is $P_{12} = 1637\,\text{kW}$. The curve is already bending towards the rated power $1650\,\text{kW}$.
+**Reading the graph:** At $9\,\text{m/s}$ the height of the point is about $P_9 = 1020\,\text{kW}$ and at $12\,\text{m/s}$ it is about $P_{12} = 1640\,\text{kW}$. The curve is already bending towards the rated power $1650\,\text{kW}$.
 **Formula:** the real ratio $k = \dfrac{P_{12}}{P_9}$ and the ratio of the cubic model $k_\text{model} = \left(\dfrac{v_2}{v_1}\right)^3$
 **Conversions:** Both powers are in $\text{kW}$, so the unit cancels and no conversion is needed.
-**Substitution:** $\dfrac{P_{12}}{P_9} = \dfrac{1637\,\text{kW}}{1017\,\text{kW}} = 1.6096$ and the model: $\left(\dfrac{12\,\text{m/s}}{9\,\text{m/s}}\right)^3 = 2.370$
-**Answer:** the power becomes about $1.61$ times larger, three significant figures like the powers read. The cubic model would give $2.37$ times.
+**Substitution:** $\dfrac{P_{12}}{P_9} = \dfrac{1640\,\text{kW}}{1020\,\text{kW}} = 1.608 \approx 1.6$ and the model: $\left(\dfrac{12\,\text{m/s}}{9\,\text{m/s}}\right)^3 = 2.370$
+**Answer:** the power becomes about $1.6$ times larger, two significant figures, because the powers can be read from the graph only to about two figures. The cubic model would give $2.37$ times.
 **Reasonableness:** The difference arises because the power of the turbine approaches the rated power $1650\,\text{kW}$, which the generator cannot exceed, and the blades are turned to let part of the wind pass. Then the efficiency falls and the cubic model no longer holds.
 
 In weaker wind, for example at speeds $5\,\text{m/s}$ and $10\,\text{m/s}$, the power grows almost as the cube.

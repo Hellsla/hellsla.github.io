@@ -53,7 +53,7 @@
     {
       "id": "fy4-17-L1-04",
       "level": 1,
-      "text": "Ilmapallon ja sen kaasun yhteismassa on $5{,}00\\,\\text{g}$ ja pallon tilavuus $5{,}00\\,\\text{dm}^3$. Pallo on huoneilmassa, jonka tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY, $0^\\circ\\text{C}$). Piirrä pallon voimakuvio. Kuinka suuri noste palloon kohdistuu?",
+      "text": "Ilmapallon ja sen kaasun yhteismassa on $5{,}00\\,\\text{g}$ ja pallon tilavuus $5{,}00\\,\\text{dm}^3$. Pallo on ulkona $0\\,{}^\\circ\\text{C}$:n ilmassa, jonka tiheys on $1{,}29\\,\\text{kg/m}^3$ (MAFY). Piirrä pallon voimakuvio. Kuinka suuri noste palloon kohdistuu?",
       "answer": 0.0632745,
       "unit": "N",
       "tolerance": 0.02,
@@ -71,7 +71,7 @@
     {
       "id": "fy4-17-L1-06",
       "level": 1,
-      "text": "Taulukossa on jousivaa'an lukema, kun metallikappale riippuu ilmassa ja kun se on kokonaan veden alla levossa. Taulukko on esimerkkiaineisto.\n\nLaske kappaleen tilavuus. Vastaa kuutiodesimetreinä.",
+      "text": "Taulukossa on jousivaa'an lukema, kun kappale riippuu ilmassa ja kun se on kokonaan veden alla levossa. Taulukko on esimerkkiaineisto.\n\nLaske kappaleen tilavuus. Vastaa kuutiodesimetreinä.",
       "kind": [
         "data"
       ],
@@ -126,7 +126,7 @@
         {
           "text": "Noste on aina yhtä suuri kuin esineen paino.",
           "true": false,
-          "feedback": "Epätosi: noste on yhtä suuri kuin paino vain, kun esine on levossa nesteessä tai kelluu. Uppoavalla esineellä noste on painoa pienempi ja nousevalla suurempi."
+          "feedback": "Epätosi: noste on yhtä suuri kuin paino vain, kun esine on levossa eikä siihen vaikuta muu voima (lanka, tanko, pohja), kuten kelluvalla esineellä. Uppoavalla esineellä noste on painoa pienempi ja nousevalla suurempi."
         },
         {
           "text": "Esineeseen kohdistuu noste myös silloin, kun se uppoaa.",
@@ -190,7 +190,12 @@
       "unit": "kg/m³",
       "tolerance": 0.03,
       "fbd": "equations",
-      "figure": "fy4-17/ex-nosto-points"
+      "figure": "fy4-17/ex-nosto-points",
+      "mistakes": [
+        {"value": 1333, "feedback": "Jaoit painon vaa'an lukemalla. Noste on painon ja lukeman erotus."},
+        {"value": 250, "feedback": "Suhde on väärin päin. Vertaa tiheyksiä: uppoava kappale on vettä tiheämpi."},
+        {"value": 3000, "feedback": "Käytit painon paikalla vaa'an lukemaa vedessä. Paino luetaan silloin, kun kappale on ilmassa."}
+      ]
     },
     {
       "id": "fy4-17-L2-05",
@@ -204,7 +209,7 @@
     {
       "id": "fy4-17-L2-06",
       "level": 2,
-      "text": "Laiva siirtyy joesta mereen. Joessa vesi on makeaa ja meressä suolaista, jolloin meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$ eli hieman makeaa vettä suurempi. Laivan massa lasteineen ei muutu. Mitä laivan syvyydelle tapahtuu?",
+      "text": "Laiva siirtyy joesta mereen. Joessa vesi on makeaa ja meressä suolaista, jolloin meriveden tiheys on $1{,}02 \\cdot 10^3\\,\\text{kg/m}^3$ eli hieman makeaa vettä suurempi. Laivan massa lasteineen ei muutu. Mitä laivan syväykselle tapahtuu?",
       "kind": [
         "concept",
         "reasoning"
@@ -223,12 +228,12 @@
           "feedback": "Oikein: noste on yhtä suuri kuin laivan paino, $\\rho V_\\text{syrj} g = G$. Kun tiheys $\\rho$ kasvaa ja paino pysyy samana, syrjäytetty tilavuus $V_\\text{syrj}$ pienenee."
         },
         {
-          "text": "Laivan syvyys ei muutu, koska laivan paino ei muutu",
+          "text": "Laivan syväys ei muutu, koska laivan paino ei muutu",
           "feedback": "Paino ei muutu, mutta noste riippuu myös nesteen tiheydestä. Samalla syrjäytetyllä tilavuudella merivesi antaisi suuremman nosteen kuin paino, joten laiva nousee, kunnes noste on taas painon suuruinen."
         },
         {
           "text": "Laiva painuu syvemmälle, koska meressä aallot painavat sitä alas",
-          "feedback": "Tyynessäkin meressä laivan syvyys muuttuu tiheyden takia. Nosteen aiheuttaa nesteen paine, ja suurempi tiheys antaa saman nosteen pienemmällä upotuksella; aallot eivät ole tässä tehtävässä mukana."
+          "feedback": "Tyynessäkin meressä laivan syväys muuttuu tiheyden takia. Nosteen aiheuttaa nesteen paine, ja suurempi tiheys antaa saman nosteen pienemmällä upotuksella; aallot eivät ole tässä tehtävässä mukana."
         }
       ]
     },

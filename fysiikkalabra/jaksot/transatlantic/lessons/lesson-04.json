@@ -86,7 +86,7 @@
         [
           "comparable test",
           "a test that two groups can run in the same way and compare",
-          "We both measure the same cup with the same thermometer."
+          "Both schools use the same kind of cup and read the temperature every $5\\,\\text{min}$."
         ],
         [
           "idiom",
@@ -101,7 +101,7 @@
         [
           "time zone",
           "a region that keeps the same clock time",
-          "A partner school in another country is in a different time zone."
+          "New York is in a different time zone from Helsinki."
         ],
         [
           "editor",
@@ -184,7 +184,7 @@
       "type": "teksti",
       "id": "clock",
       "text": [
-        "If your partner school is in another country, you are in different time zones. As an example, take a partner on the east coast of the United States. From spring to autumn, Finland is on $\\text{UTC}+3$ and that partner on $\\text{UTC}-4$, so Finland is seven hours ahead (the United States has several time zones, so check your own partner):",
+        "If your partner school is in another country, you may be in different time zones. As an example, take a partner on the east coast of the United States. From spring to autumn, Finland is on $\\text{UTC}+3$ and that partner on $\\text{UTC}-4$, so Finland is seven hours ahead (the United States has several time zones, so check your own partner):",
         "$$t_\\text{partner}=t_\\text{Finland}-7\\,\\text{h}$$",
         "The two countries change their clocks on different days, so for one to three weeks twice a year the gap is six hours. In winter Finland is on $\\text{UTC}+2$ and the example partner on $\\text{UTC}-5$, and the gap is again seven hours. Always check the gap for the exact date on a world-clock page before you plan a call.",
         "School years differ too. Term dates, holidays and exam weeks in the two countries do not match, so a partner may be on a break when you are in class. Ask your teacher for the dates when both schools are in session, and use the asynchronous route for the rest. Pick call times that fall inside both school days. A live call is never required for the course to work."
@@ -522,7 +522,7 @@
       ],
       "title": "Book Club I questions",
       "ordered": true,
-      "lead": "You have $10\\,\\text{min}$, so choose three of the questions. Use the frame “In my opinion …, because …”."
+      "lead": "Each of you takes one reading role from the Book Club page. You have $10\\,\\text{min}$, so choose three of the questions. Use the frame “In my opinion …, because …”."
     },
     {
       "type": "lista",
@@ -540,7 +540,7 @@
       "id": "challenge",
       "text": [
         "Challenge: write your team's first project idea and the editorial responsibilities. Use one page and clear English.",
-        "Do the challenge as the result of steps 3 to 5; finish it before the next lesson if you need more time ($10\\,\\text{min}$). The idea is preliminary: you choose your Mission Project in Lesson 6, and you may change it then. A Mission Project is one of four: Moon and Mars Startups, Satellite Challenge, Disaster Response with Ground Robots and Simulations, or AI-Assisted Mission Control."
+        "The challenge puts together what you did in Today's work: your team, your research question and your roles. Finish it before the next lesson if you need more time ($10\\,\\text{min}$). The idea is preliminary: you choose your Mission Project in Lesson 6, and you may change it then. A Mission Project is one of four: Moon and Mars Startups, Satellite Challenge, Disaster Response with Ground Robots and Simulations, or AI-Assisted Mission Control."
       ],
       "title": "Challenge: your team's first plan"
     },
@@ -665,7 +665,7 @@
         {
           "type": "teksti",
           "text": [
-            "Principle: a polite disagreement keeps the partner's face. It has three parts: agreement, a reason, and an alternative.",
+            "Principle: a polite disagreement shows respect for the partner. It has three parts: agreement, a reason, and an alternative.",
             "Model answer: “I agree that we need a clear and strong test. I see your point, but I am not sure about boiling water, because we should use warm water only for safety. Could we both use warm water from the tap and check the temperature with a thermometer?”",
             "Check: the answer uses the frames “I agree”, “I see your point, but …” and “Could we …?”. The reason is a real safety rule and the alternative gives both schools the same start."
           ]

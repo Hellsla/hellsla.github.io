@@ -207,5 +207,11 @@
   "expected": 1,
   "tol": 0,
   "note": "readout at t = 0: v = 0 and v/t not yet defined"
+ },
+ {
+  "expr": "(() => { const A=window.simAdapter, b=document.querySelector('#sim-root button'); A.reset(); A.set({t:3}); A.lock('t',true); A.get(); b.click(); const t0=performance.now(); while (performance.now()-t0<3600) A.get(); const v=A.get().vA; A.lock('t',false); A.reset(); return v })()",
+  "expected": 29.43,
+  "tol": 1e-06,
+  "note": "a locked clock (t = 3 s): Pudota replays the fall and stops at 3 s, v = 9,81 · 3 = 29,43 m/s, not at 4 s"
  }
 ]

@@ -158,7 +158,7 @@ Lähde 1 on hallitustenvälisen ilmastopaneelin IPCC:n arviointiraportin liite. 
 Lähde 2 on energiayhtiön verkkosivu. Sillä yhtiö esittelee tuulipuistojaan. Sivun tarkoitus on kertoa asiakkaille yhtiön tuotannosta ja markkinoida sitä. Siksi sivu kertoo tuulivoiman eduista. Se ei välttämättä kerro, miten luku on laskettu.
 
 ### b)
-**Kysytty:** lähteiden julkaisuaika, aineiston ajanjakso sekä luvut suureineen ja yksiköineen samassa yksikössä
+**Kysytty:** lähteiden julkaisuaika, aineiston ajanjakso sekä luvut suureineen ja yksikköineen samassa yksikössä
 **Periaate:** Julkaisuaika ja aineiston ajanjakso ovat eri asioita. Uusi julkaisu voi käyttää vanhaa aineistoa. Tuotantotavat ja niiden laitteet muuttuvat. Siksi eri vuosien luvut voivat erota toisistaan. Lukuja voi verrata vain, kun ne ovat samaa suuretta ja samassa yksikössä. Päästökertoimen yksikkö muunnetaan näin: muunnetaan sekä massan etuliite että energian etuliite.
 **Mallivastaus:** *Rakenne.* Kirjoita kummastakin lähteestä julkaisuvuosi ja aineiston vuodet. Kirjoita luku, sen suure ja yksikkö. Muunna luku tarvittaessa samaan yksikköön.
 

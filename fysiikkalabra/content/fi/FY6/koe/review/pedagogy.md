@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2b004e45c0abcf7b
+CONTENT-HASH: 933216c0fc5b0ac4
 
 ## Blocking
 None.
 
 ## Polish
-The Polish items of the round-1 report that are still open stay as they were: k4 and k5 have no graph or uncertainty part, k6 e is tight for 4 p, k7 c and e name the method, k3 b gives 13,5 mA where a gives 13,6 mA, the correct option in k1 b is the longest, and k1 g should say "pallon A kokema voima". Nothing new comes from this round.
+- k5-a: "calculation" and "units_precision" have the same detail, so one result earns two points. Calculation could be "Q = 0,47 F · 4,5 V ja W = ½ · 0,47 F · (4,5 V)²".
+- Intro asks for a reasonableness check, but no rubric row awards it.
+- k3-a: the first criterion's detail already contains the second criterion.
+- k2-d prompt "Etsi virta, jolla jännitteiden summa on 6,0 V" gives away part of the method that the rubric scores.
+- k6-e criterion "hylkivät toisiaan pallojen kauimmaisille puolille" is awkward: "toisiaan hylkivät samanmerkkiset varaukset siirtyvät pallojen kauimmaisille puolille".
+- k6 setup figure: the label "vaaka" overlaps the balance's right edge.
 
 ## Checked
-- Round 2 is a delta review. The only change since the PASS is the k1 b solution. It now says why the option "näyttää nollaa, eikä lamppu muutu" describes a meter with very high resistance and not an ammeter. This repairs the misconception and does not just restate the answer. It names the wrong option and says why it fails.
-- The structure, rubrics, solutions and answers.py numbers were not re-judged. practice.py check is OK.
-- The hash was read at the start and matches the one above.
-- Delta (B 536) from b1a896e1400b409c; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.
+Read the whole Finnish packet's brief, every task, rubric, solution, instruction and figures.py; not the answers.py code section. Captures: the seven task figures at 390 px and contact-1 only. Sections, choice rules and 120 min fit; distractors rest on real misconceptions; applied tasks give unfamiliar, data-based situations; solutions complete.

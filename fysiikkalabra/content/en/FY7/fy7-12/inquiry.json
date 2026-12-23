@@ -36,7 +36,7 @@
         },
         {
           "text": "It does not refract, because $30^\\circ$ is a small angle of incidence.",
-          "feedback": "A ray always refracts when it meets obliquely a boundary with different refractive indices on its two sides. Only a ray that arrives perpendicularly carries straight on. The law of refraction gives an angle of refraction of about $19.7^\\circ$."
+          "feedback": "A ray that comes obliquely from air into glass is always refracted. Only a ray that arrives perpendicularly carries straight on. The law of refraction gives an angle of refraction of about $19.7^\\circ$."
         }
       ],
       "optional": true
@@ -60,7 +60,7 @@
         {
           "text": "When the angle exceeds a certain limit, light starts to leak from the core into the cladding.",
           "correct": true,
-          "feedback": "Correct. When the angle grows, the angle of incidence at the wall becomes smaller, and when it drops below the critical angle, light starts to leak into the cladding. Experiment 1 shows where the limit is. Steeper light meets the wall at a shallower angle, that is at a smaller angle of incidence."
+          "feedback": "Correct. When the angle grows, the angle of incidence at the wall becomes smaller, and when it drops below the critical angle, light starts to leak into the cladding. Experiment 1 shows where the limit is. Steeper light also meets the wall more steeply, that is at a smaller angle of incidence."
         },
         {
           "text": "The smaller the angle, the more light leaks, because the light meets the wall at a very oblique angle.",
@@ -299,7 +299,7 @@
         },
         {
           "value": 0.0057428,
-          "feedback": "You substituted the distance in kilometres. First convert $1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m}$."
+          "feedback": "Check the units: either the distance was left in kilometres or the time in seconds. First convert $1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m}$."
         }
       ],
       "solution": "**Given:** length of the cable $s = 1172\\,\\text{km}$, refractive index of the glass $n = 1.47$, speed of light in a vacuum $c = 3.00 \\cdot 10^8\\,\\text{m/s}$\n\n**Find:** the travel time $t$ of the light pulse in milliseconds\n\n**Principle:** In glass light travels at a constant speed $v = c : n$, which is smaller than the speed of light in a vacuum. The pulse travels along the axis, so the distance it covers is the length of the cable, and the travel time is the distance divided by the speed.\n\n**Formula:** $v = \\dfrac{c}{n}$ and $t = \\dfrac{s}{v}$, so $t = \\dfrac{n s}{c}$\n\n**Conversions:** $s = 1172\\,\\text{km} = 1172 \\cdot 1000\\,\\text{m} = 1.172 \\cdot 10^6\\,\\text{m}$. At the end $1\\,\\text{s} = 1000\\,\\text{ms}$.\n\n**Substitution:** $t = \\dfrac{1.47 \\cdot 1.172 \\cdot 10^6\\,\\text{m}}{3.00 \\cdot 10^8\\,\\text{m/s}} = 5.743 \\cdot 10^{-3}\\,\\text{s} = 5.743\\,\\text{ms}$\n\n**Answer:** $5.74\\,\\text{ms}$, three significant figures like the refractive index $1.47$ and the speed of light.\n\n**Reasonableness:** Light travels in glass at about $2 \\cdot 10^8\\,\\text{m/s}$, that is $200\\,\\text{km}$ in a millisecond, so a distance of $1172\\,\\text{km}$ takes about $6\\,\\text{ms}$. In a vacuum the time would be $3.91\\,\\text{ms}$, and in glass it is $1.47$ times as long."

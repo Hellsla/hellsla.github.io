@@ -69,7 +69,7 @@ a vasen
 **Conversions:** The quantities are in SI units, so no conversions are needed. The mass cancels.
 **Substitution:** $s = \dfrac{(6.0\,\text{m/s})^2}{2\cdot 0.080\cdot 9.81\,\text{m/s}^2} = \dfrac{36\,\text{m}^2/\text{s}^2}{1.5696\,\text{m/s}^2} = 22.94\,\text{m}$
 **Answer:** $23\,\text{m}$, two significant figures like the speed $6.0\,\text{m/s}$ and the coefficient of friction $0.080$.
-**Reasonableness:** The deceleration is $\mu g \approx 0.8\,\text{m/s}^2$, so stopping takes about $6\,\text{s} : 0.8 \approx 7.5\,\text{s}$, and at the average speed $3\,\text{m/s}$ the distance is about $23\,\text{m}$. On the flat of a sledding hill this is a usual sliding distance.
+**Reasonableness:** The deceleration is $\mu g \approx 0.8\,\text{m/s}^2$, so stopping takes about $6\,\text{m/s} : 0.8\,\text{m/s}^2 \approx 7.5\,\text{s}$, and at the average speed $3\,\text{m/s}$ the distance is about $23\,\text{m}$. On the flat of a sledding hill this is a usual sliding distance.
 
 ## fy4-16-L1-05
 **Given:** $\mu = 0.15$, the speed is constant, air resistance is ignored
@@ -145,7 +145,7 @@ v alas
 **Principle:** By the work–energy principle the change in mechanical energy is the work done by forces other than the weight, here the negative work done by air resistance. Both the kinetic energy and the potential energy decrease, and the change in both is counted.
 **Formula:** Mechanical energy $E_\text{mech} = E_\text{k} + E_\text{p}$, where $E_\text{k} = \tfrac12 mv^2$ and $E_\text{p} = mgh$. Zero level at the height of the final situation: $E_\text{initial} = \tfrac12 mv_1^2 + mgh$ and $E_\text{final} = \tfrac12 mv_2^2$. The change is $\Delta E_\text{mech} = E_\text{final} - E_\text{initial}$, so $|\Delta E_\text{mech}| = \dfrac{m\left(v_1^2 - v_2^2\right)}{2} + mgh$
 **Conversions:** We calculate in joules and finally change to kilojoules: $1\,\text{kJ} = 1000\,\text{J}$.
-**Substitution:** $|\Delta E_\text{mech}| = \tfrac12\cdot 80.0\,\text{kg}\cdot\left(52.0^2 - 6.0^2\right)\,\text{m}^2/\text{s}^2 + 80.0\,\text{kg}\cdot 9.81\,\text{m/s}^2\cdot 145\,\text{m} = 106\,720\,\text{J} + 113\,796\,\text{J} = 220\,516\,\text{J} \approx 221\,\text{kJ}$
+**Substitution:** $$\begin{aligned} &|\Delta E_\text{mech}| \\ &= \tfrac12\cdot 80.0\,\text{kg}\cdot\left(52.0^2 - 6.0^2\right)\,\text{m}^2/\text{s}^2 \\ &+ 80.0\,\text{kg}\cdot 9.81\,\text{m/s}^2\cdot 145\,\text{m} \\ &= 106\,720\,\text{J} + 113\,796\,\text{J} \\ &= 220\,516\,\text{J} \\ &\approx 221\,\text{kJ} \end{aligned}$$
 **Answer:** $221\,\text{kJ}$, three significant figures like the mass $80.0\,\text{kg}$ and the speed $52.0\,\text{m/s}$.
 **Reasonableness:** Each part is about $110\,\text{kJ}$: the kinetic energy decreases almost completely ($\tfrac12\cdot 80\cdot 52^2\,\text{J} \approx 108\,\text{kJ}$), and the potential energy decreases by $mgh \approx 800\,\text{N}\cdot 145\,\text{m} \approx 116\,\text{kJ}$. The energy does not disappear but turns into motion of the air and finally into internal energy.
 
@@ -383,7 +383,7 @@ The decrease of potential energy is used up by the negative work of friction, fi
 
 On the slope the friction force comes from the free-body diagram, and its work is $-\mu_1 mg\cos\alpha\cdot L$.
 
-A longer slope would give more speed, so the sled stops next to the fence exactly at the maximum allowed length.
+A longer slope would give more speed, so at the maximum allowed length the sled stops exactly $5.0\,\text{m}$ before the fence.
 **Free-body diagram:** On the slope the sled as a rectangle along the slope: the weight $\overline{G}$ from the centre straight down, the normal force $\overline{N}$ perpendicularly out of the slope, $N = mg\cos\alpha$, and the sliding friction $\overline{F}_\mu$ up the slope.
 
 On the flat the weight down, the normal force up, equally long, and the friction backwards, and the friction is larger there because $\mu_2 > \mu_1$. The velocity is not drawn as a force.
@@ -479,5 +479,5 @@ The result is reasonable: the ratio $h : x \approx 0.10$ is almost the same in e
 **Formula:** Newton's second law $\Sigma F = ma$. Positive direction up: $N - mg = ma$, so $a = \dfrac{N - mg}{m}$
 **Conversions:** All quantities are in SI units, so no conversions are needed.
 **Substitution:** $a = \dfrac{550\,\text{N} - 60.0\,\text{kg} \cdot 9.81\,\text{m/s}^2}{60.0\,\text{kg}} = \dfrac{550\,\text{N} - 588.6\,\text{N}}{60.0\,\text{kg}} = -0.643\,\text{m/s}^2$
-**Answer:** the magnitude of the acceleration is $0.643\,\text{m/s}^2$ and its direction is down, three significant figures like the mass $60.0\,\text{kg}$.
+**Answer:** the magnitude of the acceleration is $0.64\,\text{m/s}^2$ and its direction is down, two significant figures, because the result is a difference of forces.
 **Reasonableness:** The reading is only about $7\,\%$ smaller than the weight, so the acceleration is a small part of the free-fall acceleration: $0.643 : 9.81 \approx 0.066$. A lift usually slows down at about $0.5\ldots1\,\text{m/s}^2$, so the result fits.

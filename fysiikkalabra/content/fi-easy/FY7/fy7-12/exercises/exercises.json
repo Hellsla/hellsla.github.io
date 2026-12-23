@@ -7,7 +7,10 @@
       "text": "Uima-altaan pohjalla oleva lamppu lähettää valoa vedenpintaa kohti. Veden taitekerroin on $1{,}33$ ja ilman $1{,}00$. Kuinka suuri on veden ja ilman rajapinnan rajakulma?",
       "answer": 48.7535,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 41.25, "feedback": "Kulma on mitattu pinnasta tai funktio on väärä. Kirjoita taittumislaki rajakulmalle. Mikä taitekulma on silloin?"}
+      ]
     },
     {
       "id": "fy7-12-L1-02",
@@ -15,7 +18,10 @@
       "text": "Timantin taitekerroin on $2{,}42$. Kuinka suuri on timantin ja ilman rajapinnan rajakulma?",
       "answer": 24.4075,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 65.59, "feedback": "Kulma on mitattu pinnasta tai funktio on väärä. Kirjoita taittumislaki rajakulmalle. Mikä taitekulma on silloin?"}
+      ]
     },
     {
       "id": "fy7-12-L1-03",
@@ -23,7 +29,11 @@
       "text": "Akvaarion lasiseinän taitekerroin on $1{,}52$. Sen sisäpintaa vasten on vettä, jonka taitekerroin on $1{,}33$. Kuinka suuri on rajakulma, kun valo tulee lasista veteen?",
       "answer": 61.045,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 41.14, "feedback": "Käytit ilmaa. Mihin aineeseen valo tässä menee?"},
+        {"value": 28.96, "feedback": "Kulma on mitattu pinnasta tai funktio on väärä. Kirjoita taittumislaki rajakulmalle. Mikä taitekulma on silloin?"}
+      ]
     },
     {
       "id": "fy7-12-L1-04",
@@ -31,7 +41,10 @@
       "text": "Valokuidun lasin taitekerroin on $1{,}47$. Kuinka suuri on valon nopeus kuidun lasissa? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus kilometreinä sekunnissa.",
       "answer": 204081.6327,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 441000, "feedback": "Kerroit taitekertoimella. Kulkeeko valo aineessa nopeammin vai hitaammin kuin tyhjiössä?"}
+      ]
     },
     {
       "id": "fy7-12-L1-05",
@@ -78,7 +91,10 @@
       "text": "Akryylilevyn taitekerroin on $1{,}49$. Levy on veden alla. Veden taitekerroin on $1{,}33$. Kuinka suuri on rajakulma, kun valo tulee akryylistä veteen?",
       "answer": 63.204,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 42.16, "feedback": "Käytit ilmaa. Mihin aineeseen valo tässä menee?"}
+      ]
     },
     {
       "id": "fy7-12-L1-08",
@@ -86,7 +102,10 @@
       "text": "Valokuidun lasin taitekerroin on $1{,}45$. Valopulssi etenee kuidun akselin suuntaisesti $0{,}500\\,\\text{ms}$. Kuinka pitkän matkan se kulkee kuidussa? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus kilometreinä.",
       "answer": 103.4483,
       "unit": "km",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 150, "feedback": "Käytit valon nopeutta tyhjiössä. Lasissa valo kulkee hitaammin."}
+      ]
     },
     {
       "id": "fy7-12-L1-09",
@@ -106,7 +125,10 @@
       "text": "Valokuidun ytimen taitekerroin on $1{,}47$. Ytimen ja kuoren rajapinnan rajakulma on $82{,}0^\\circ$. Kuinka suuri on kuoren taitekerroin?",
       "answer": 1.4557,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.2046, "feedback": "Käytit kosinia. Kirjoita taittumislaki rajakulmalle. Mitä kulmia siinä on?"}
+      ]
     },
     {
       "id": "fy7-12-L2-02",
@@ -114,7 +136,10 @@
       "text": "Kiikarissa valo käännetään lasiprismalla. Prisman poikkileikkaus on suorakulmainen tasakylkinen kolmio. Valo tulee prismaan pitkän sivutahkon läpi. Prisman sisällä valo osuu lyhyelle sivutahkolle (kateettitahkolle) tulokulmassa $45^\\circ$. Valon pitää kokonaisheijastua siitä. Prisman ulkopuolella on ilmaa. Kuinka suuri prisman lasin taitekertoimen on vähintään oltava?",
       "answer": 1.4142,
       "unit": "",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.7071, "feedback": "Tarkista tulos. Valo kulkee aineessa hitaammin kuin tyhjiössä. Taitekerroin on vähintään 1."}
+      ]
     },
     {
       "id": "fy7-12-L2-03",
@@ -122,7 +147,10 @@
       "text": "Läpinäkyvän muovisauvan ja ilman rajapinnan rajakulmaksi mitattiin $42{,}0^\\circ$. Kuinka suuri on valon nopeus muovissa? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus kilometreinä sekunnissa.",
       "answer": 200739.1819,
       "unit": "km/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 448300, "feedback": "Tulos on suurempi kuin valon nopeus tyhjiössä. Tarkista, miten rajakulma ja taitekerroin liittyvät."}
+      ]
     },
     {
       "id": "fy7-12-L2-04",
@@ -130,7 +158,10 @@
       "text": "Kahden kaupungin välinen valokuitu on $250\\,\\text{km}$ pitkä. Kuidun lasin taitekerroin on $1{,}46$. Kuinka kauan kuidun akselin suuntaisesti kulkevalta valopulssilta kestää kulkea kaupungista toiseen? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus millisekunteina.",
       "answer": 1.2167,
       "unit": "ms",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.8333, "feedback": "Käytit valon nopeutta tyhjiössä. Lasissa valo kulkee hitaammin."}
+      ]
     },
     {
       "id": "fy7-12-L2-05",
@@ -245,7 +276,11 @@
       "text": "Opiskelija ratkaisee tehtävän. Valo tulee ilmasta lasiin ($n = 1{,}50$) tulokulmassa $70{}^\\circ$. Tehtävässä kysytään, mitä valolle tapahtuu.\n\nHänen ratkaisunsa: ”Rajakulma on $\\alpha_\\text{r} = \\sin^{-1}(1{,}00 : 1{,}50) = 41{,}8{}^\\circ$. Tulokulma $70{}^\\circ$ on suurempi kuin rajakulma, joten valo kokonaisheijastuu eikä mene lasiin.”\n\na) Selitä, mikä opiskelijan päättelyssä on väärin.\n\nb) Laske, kuinka suuressa kulmassa normaaliin nähden valo jatkaa lasissa.\n\nAnna vastauskenttään kohdan b) tulos.",
       "answer": 38.7896,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 13.18, "feedback": "Käytit pinnasta mitattua kulmaa. Kulma mitataan pinnan normaalista eli kohtisuorasta viivasta."},
+        {"value": 46.67, "feedback": "Laskit suoraan kulmilla. Taittumislaissa käytetään kulmien sinejä, ei itse kulmia."}
+      ]
     },
     {
       "id": "fy7-12-L2-08",
@@ -325,7 +360,7 @@
       "choices": [
         {
           "text": "$10^{-6}\\,\\text{s}$",
-          "feedback": "Tämä tulee, kun pituus sijoitetaan metreinä: $t = nL : c = 4{,}9\\cdot10^{-7}\\,\\text{s}$. Pituus on kuitenkin $100\\,\\text{km} = 1{,}00\\cdot10^{5}\\,\\text{m}$. Siksi tulos on tuhat kertaa suurempi."
+          "feedback": "Tämä tulee, kun kilometrejä ei muunneta metreiksi vaan pituudeksi sijoitetaan luku $100$: $t = nL : c = 4{,}9\\cdot10^{-7}\\,\\text{s}$. Pituus on kuitenkin $100\\,\\text{km} = 1{,}00\\cdot10^{5}\\,\\text{m}$. Siksi tulos on tuhat kertaa suurempi."
         },
         {
           "text": "$10^{-4}\\,\\text{s}$",
@@ -370,7 +405,11 @@
       "text": "Uima-altaan pohjalla on pieni lamppu syvyydellä $1{,}80\\,\\text{m}$. Veden taitekerroin on $1{,}33$. Pimeällä altaan yläpuolelta katsottuna lampun valoa tulee vedenpinnasta ulos vain ympyrän muotoiselta alueelta. Ympyrän keskipiste on suoraan lampun yläpuolella. Ympyrän ulkopuolella pinta näyttää tummalta. Kuinka suuri on ympyrän säde?",
       "answer": 2.0528,
       "unit": "m",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 1.353, "feedback": "Tarkista funktio. Syvyys ja säde ovat kolmion kateetit."},
+        {"value": 4.106, "feedback": "Tämä on halkaisija. Kysytään sädettä."}
+      ]
     },
     {
       "id": "fy7-12-L3-02",
@@ -378,7 +417,10 @@
       "text": "Valokuidun ytimen taitekerroin on $1{,}480$ ja kuoren $1{,}460$.\n\nKuituun lähetetään lyhyt valopulssi. Osa valosta kulkee kuidun akselin suuntaisesti. Osa etenee siksakkia niin, että se osuu ytimen ja kuoren rajapintaan juuri rajakulmassa.\n\nKuinka paljon myöhemmin siksakkia kulkeva valo saapuu $1{,}00\\,\\text{km}$:n pituisen suoran kuidun päähän kuin akselin suuntainen valo? Valon nopeus tyhjiössä on $3{,}00 \\cdot 10^8\\,\\text{m/s}$. Anna vastaus nanosekunteina.",
       "answer": 67.5799,
       "unit": "ns",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 5001, "feedback": "Tämä on siksak-valon koko aika. Kysytään eroa suoraan kulkevaan valoon."}
+      ]
     },
     {
       "id": "fy7-12-L3-03",
@@ -386,7 +428,10 @@
       "text": "Paljaassa lasisauvassa ($n = 1{,}50$) etenevä valonsäde osuu sauvan kylkeen tulokulmassa $60^\\circ$. Ilmaa vasten säde kokonaisheijastuu. Sauvan kylkeen tarttuu kuitenkin vesipisara ($n = 1{,}33$) juuri siihen kohtaan, johon säde osuu. Kuinka suuressa kulmassa normaaliin nähden säde jatkaa vesipisarassa?",
       "answer": 77.6128,
       "unit": "°",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 50.16, "feedback": "Taitekertoimet ovat väärin päin. Kumpi aine on optisesti tiheämpää? Taittuuko säde normaalia kohti vai siitä poispäin?"}
+      ]
     },
     {
       "id": "fy7-12-L3-04",
@@ -396,7 +441,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Valokuidun ydin on lasia. Sitä ympäröi kuori, jonka taitekerroin on hieman pienempi. Kuitu päättyy tasaiseen päätypintaan ilmassa. Ilman taitekerroin on $1{,}00$.\n\nValo pysyy ytimessä vain, jos se kokonaisheijastuu ytimen ja kuoren rajapinnassa. Siksi päätypintaan voi osua valoa vain tulokulmaan $\\theta_\\text{max}$ asti. Tulokulma mitataan kuidun akseliin nähden. Tämä on kuidun vastaanottokulma.\n\nTaulukossa on kolmen kuitutyypin taitekertoimet (esimerkkiaineisto).\n\na) Laske kuidun B vastaanottokulma $\\theta_\\text{max}$. Etsi ensin suurin kulma, jossa ytimessä etenevä säde voi osua ytimen ja kuoren rajapintaan. Päättele siitä, kuinka suuri kulma säteellä on akseliin nähden. Taita sitten säde päätypinnalla.\n\nb) Laske vastaanottokulma myös kuiduille A ja C.\n\nc) Mitä suurempi ytimen ja kuoren taitekertoimien ero on, sitä enemmän valoa kuitu ottaa vastaan. Silloin pulssi myös leviää enemmän pitkällä matkalla. Perustele tämä laskemalla kolmelle kuidulle luku $\\dfrac{n_1}{n_2} - 1$. Luku kertoo, kuinka paljon myöhemmin siksakkia kulkeva valo saapuu akselin suuntaiseen valoon verrattuna (suhteellinen viive).\n\nAnna vastauskenttään kohdan a) tulos.",
+      "text": "Valokuidun ydin on lasia. Sitä ympäröi kuori, jonka taitekerroin on hieman pienempi. Kuitu päättyy tasaiseen päätypintaan ilmassa. Ilman taitekerroin on $1{,}00$.\n\nValo pysyy ytimessä vain, jos se kokonaisheijastuu ytimen ja kuoren rajapinnassa. Siksi ytimessä pysyy vain valo, joka osuu päätypintaan enintään tulokulmassa $\\theta_\\text{max}$. Tulokulma mitataan kuidun akseliin nähden. Tämä on kuidun vastaanottokulma.\n\nTaulukossa on kolmen kuitutyypin taitekertoimet (esimerkkiaineisto).\n\na) Laske kuidun B vastaanottokulma $\\theta_\\text{max}$. Etsi ensin suurin kulma, jossa ytimessä etenevä säde voi osua ytimen ja kuoren rajapintaan. Päättele siitä, kuinka suuri kulma säteellä on akseliin nähden. Taita sitten säde päätypinnalla.\n\nb) Laske vastaanottokulma myös kuiduille A ja C.\n\nc) Mitä suurempi ytimen ja kuoren taitekertoimien ero on, sitä enemmän valoa kuitu ottaa vastaan. Silloin pulssi myös leviää enemmän pitkällä matkalla. Perustele tämä laskemalla kolmelle kuidulle luku $\\dfrac{n_1}{n_2} - 1$. Luku kertoo, kuinka paljon myöhemmin siksakkia kulkeva valo saapuu akselin suuntaiseen valoon verrattuna (suhteellinen viive).\n\nAnna vastauskenttään kohdan a) tulos.",
       "answer": 17.3673,
       "unit": "°",
       "tolerance": 0.02,
@@ -470,7 +515,10 @@
             "99"
           ]
         ]
-      }
+      },
+            "mistakes": [
+              {"value": 32.11, "feedback": "Tarkista ytimen säde $a$. Tehtävässä on annettu halkaisija."}
+            ]
     }
   ]
 }

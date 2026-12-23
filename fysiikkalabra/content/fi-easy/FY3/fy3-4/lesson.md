@@ -7,7 +7,7 @@
 </svg>
 
 ## Ydinajatus
-Kun voima jakautuu pinnalle, sen vaikutus riippuu pinta-alasta eli siitä, kuinka suurelle alueelle voima jakautuu. Nastan terävä kärki uppoaa seinään. Sama voima ei jätä jälkeäkään nastan tylppään kantaan. Sukset kantavat hangella, mutta kengät uppoavat. Tätä kuvaava suure on paine. Paine on voima jaettuna sillä pinta-alalla, jolle voima jakautuu. Paineen yksikkö on pascal (Pa), ja $1\,\text{Pa} = 1\,\text{N/m}^2$. Pascal on pieni yksikkö. Siksi arjessa käytetään kilopascalia: $1\,\text{kPa} = 1000\,\text{Pa}$.
+Kun voima jakautuu pinnalle, sen vaikutus riippuu pinta-alasta eli siitä, kuinka suurelle alueelle voima jakautuu. Nastan terävä kärki uppoaa seinään. Jos tylppä kanta painaa seinää samalla voimalla, se ei jätä jälkeäkään. Sukset kantavat hangella, mutta kengät uppoavat. Tätä kuvaava suure on paine. Paine on voima jaettuna sillä pinta-alalla, jolle voima jakautuu. Paineen yksikkö on pascal (Pa), ja $1\,\text{Pa} = 1\,\text{N/m}^2$. Pascal on pieni yksikkö. Siksi arjessa käytetään kilopascalia: $1\,\text{kPa} = 1000\,\text{Pa}$.
 
 ```pysahdy
 Voima $60\,\text{N}$ kohdistuu pinta-alalle $2{,}0\,\text{cm}^2$. Kuinka suuri on paine?
@@ -76,7 +76,7 @@ Nesteessä syvyydessä $h$ paine on
 ```kaavat
 hydrostaattinen paine :: p = p_0 + \rho g h
 ```
-Tässä $p_0$ on paine nesteen pinnalla, yleensä ilmanpaine (Pa). Lisäksi $\rho$ on nesteen tiheys (kg/m³), $g = 9{,}81\,\text{m/s}^2$ ja $h$ on syvyys pinnasta (m). Termi $\rho g h$ on hydrostaattinen paine eli ylipaine $\Delta p = p - p_0$. Ylipaine kertoo, kuinka paljon paine on suurempi kuin paine pinnalla. Kuvaaja $(h, p)$ on suora. Suoran kulmakerroin on $\rho g$ ja vakiotermi on $p_0$. Vakiotermi on paine pinnalla, jossa syvyys on nolla. Malli on samanlainen kuin FY1:n lineaarinen malli $y = kx + b$. Vedelle $\rho = 1000\,\text{kg/m}^3$. Silloin paine kasvaa $9{,}81\,\text{kPa}$ jokaista metriä kohti.
+Tässä $p_0$ on paine nesteen pinnalla, yleensä ilmanpaine (Pa). Lisäksi $\rho$ on nesteen tiheys (kg/m³), $g = 9{,}81\,\text{m/s}^2$ ja $h$ on syvyys pinnasta (m). MAFY-taulukoissa koko lausekkeen $p = p_0 + \rho g h$ nimi on hydrostaattinen paine. Tässä kirjassa ja sen tehtävissä hydrostaattinen paine tarkoittaa nesteen omaa osuutta $\rho g h$. Summaa $p$ sanotaan kokonaispaineeksi. Termi $\rho g h$ on hydrostaattinen paine eli ylipaine $\Delta p = p - p_0$. Ylipaine kertoo, kuinka paljon paine on suurempi kuin paine pinnalla. Kuvaaja $(h, p)$ on suora. Suoran kulmakerroin on $\rho g$ ja vakiotermi on $p_0$. Vakiotermi on paine pinnalla, jossa syvyys on nolla. Malli on samanlainen kuin FY1:n lineaarinen malli $y = kx + b$. Vedelle $\rho = 1000\,\text{kg/m}^3$. Silloin paine kasvaa $9{,}81\,\text{kPa}$ jokaista metriä kohti.
 
 <svg data-fig="pressure-depth" viewBox="0 0 600 340" role="img" aria-label="Kuvaaja mittakaavassa: veden paine p kilopascaleina syvyyden h funktiona, kun h on 0–10 m. Paine on nouseva suora. Pinnalla paine on ilmanpaine 101 kPa. 10 metrin syvyydessä paine on noin 199 kPa. Suoran ja katkoviivan väli on hydrostaattinen paine ρgh." style="max-width:100%;font-size:24px">
   <line x1="173" y1="285" x2="173" y2="70" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>

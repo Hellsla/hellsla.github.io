@@ -1,0 +1,237 @@
+{
+ "v": 1,
+ "id": "fy6-r-kuormitettu-paristo",
+ "kurssi": "FY6",
+ "luvut": [
+  "fy6-8"
+ ],
+ "taito": "kuormitettu-paristo",
+ "siemen": 20262406,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "virta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "rs": {
+     "yksikko": "Ω",
+     "sn": 2
+    },
+    "R": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "aa",
+     "alue": {
+      "E": [
+       "1.40",
+       "1.60"
+      ],
+      "rs": [
+       "0.20",
+       "0.50"
+      ],
+      "R": [
+       "1.00",
+       "9.99"
+      ]
+     }
+    },
+    {
+     "id": "yhdeksan",
+     "alue": {
+      "E": [
+       "8.80",
+       "9.60"
+      ],
+      "rs": [
+       "1.0",
+       "2.0"
+      ],
+      "R": [
+       "10.0",
+       "47.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E/(R+rs)",
+    "yksikko": "A",
+    "sn": [
+     "E",
+     "rs"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "virta-ei-sisainen",
+     "kaava": "E/R"
+    },
+    {
+     "id": "virta-vain-sisainen",
+     "kaava": "E/rs"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-paristo.png"
+  },
+  {
+   "id": "napajannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "E": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "rs": {
+     "yksikko": "Ω",
+     "sn": 2
+    },
+    "R": {
+     "yksikko": "Ω",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "aa",
+     "alue": {
+      "E": [
+       "1.40",
+       "1.60"
+      ],
+      "rs": [
+       "0.20",
+       "0.50"
+      ],
+      "R": [
+       "1.00",
+       "9.99"
+      ]
+     }
+    },
+    {
+     "id": "yhdeksan",
+     "alue": {
+      "E": [
+       "8.80",
+       "9.60"
+      ],
+      "rs": [
+       "1.0",
+       "2.0"
+      ],
+      "R": [
+       "10.0",
+       "47.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "E*R/(R+rs)",
+    "yksikko": "V",
+    "sn": [
+     "E",
+     "rs"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "napajannite-lahde",
+     "kaava": "E"
+    },
+    {
+     "id": "napajannite-havio",
+     "kaava": "E*rs/(R+rs)"
+    }
+   ],
+   "kuva": "pics/fy6/rutiini-paristo.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "virta",
+   "syote": {
+    "E": "1.50",
+    "rs": "0.30",
+    "R": "4.00"
+   },
+   "vastaus": "0.35"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "E": "1.40",
+    "rs": "0.20",
+    "R": "1.00"
+   },
+   "vastaus": "1.2"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "E": "9.00",
+    "rs": "1.5",
+    "R": "22.0"
+   },
+   "vastaus": "0.38"
+  },
+  {
+   "variantti": "virta",
+   "syote": {
+    "E": "1.59",
+    "rs": "0.36",
+    "R": "2.29"
+   },
+   "vastaus": "0.60"
+  },
+  {
+   "variantti": "napajannite",
+   "syote": {
+    "E": "1.40",
+    "rs": "0.20",
+    "R": "1.00"
+   },
+   "vastaus": "1.2"
+  },
+  {
+   "variantti": "napajannite",
+   "syote": {
+    "E": "9.00",
+    "rs": "1.5",
+    "R": "22.0"
+   },
+   "vastaus": "8.4"
+  },
+  {
+   "variantti": "napajannite",
+   "syote": {
+    "E": "1.59",
+    "rs": "0.36",
+    "R": "2.29"
+   },
+   "vastaus": "1.4"
+  },
+  {
+   "variantti": "napajannite",
+   "syote": {
+    "E": "1.51",
+    "rs": "0.42",
+    "R": "2.64"
+   },
+   "vastaus": "1.3"
+  }
+ ]
+}

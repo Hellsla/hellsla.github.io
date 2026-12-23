@@ -1,22 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8133c2d74cbb88d9
+CONTENT-HASH: 1fc63bf34ab66ad1
 
 ## Blocking
 None.
 
 ## Polish
-- inquiry.json:185/250 — no experiment is `"core": true`, so at 390 px only Koe 1 is in view; the mass experiments (slot goal), which pred-2 waits for, and the conclusion are under "Lisää tutkittavaa". — Mark `exp-3` (air, where the result emerges) or `exp-2` as core.
-- inquiry.json:357 — "arvoja, en mittauksia" is ungrammatical, and the prompt does not ask about it. — "Sanon, että luvut ovat simulaation mallin arvoja, eivät mittauksia." and add "Kerro myös, mistä luvut ovat peräisin." to the prompt.
-- assets/sims/fy1/fy1-6/sim.js — in vacuum the B series covers A completely, so the graph shows one line although the legend names two. — Draw A wider or B dashed so the overlap is visible.
-- inquiry.json (hook) and lesson.md (Miksi) — the simultaneous Moon landing largely answers pred-2 before commitment; the student still has to transfer it to 1 kg vs 8 kg, so acceptable.
+- Major, not fully resolved (hero / prediction 2): the text no longer states the Moon result, but the hero picture still shows it. Hammer and feather fall side by side to one dashed line, and the alt text says they are at the same height at every moment. A student who knows the Moon has no air can read off "same speed" before predicting. I hold this below Blocking: it takes reading the picture and carrying it over to two balls of 1 kg and 8 kg. The image is teacher-approved and unchanged; a later version could show only the moment of release, with matching alt text.
+- Minor: the hero's growing gaps (also in the alt text) hint that the speed increases, though not that it does so steadily (prediction 1).
+- Earlier point stands: experiments 2 and 3 (the mass comparison) are behind "more to explore" on a phone.
+- Earlier point stands: the start-state box names the parameter differently from the control ("environment").
+- Exit ticket does not test the mass idea.
 
 ## Checked
-- Slot goals: v = gt as a linear (t,v) model (formula section, graph with slope, Koe 1, optional noisy data) and falling bodies of different mass (Koe 2, Koe 3).
-- Prerequisite retrieval on s/t fits the phenomenon; each wrong option's feedback names its error.
-- Predictions precede evidence; option feedback repairs the misconception from the table.
-- Variable control: air and masses locked in Koe 1; only m_B varies in Koe 2 and 3. Koe 3 values emerge from the drag model and can refute "mass never matters"; vacuum results are labelled model values.
-- Figures sit beside their paragraphs at 1280 px and are legible at 390 px.
-- Worked example staged in seven steps, symbolic first, conversion explained, plausibility check.
-- Simulation at 390 px: controls and readout readable, explanations in closed boxes, locked parameters marked.
-- Checks use misconception-based distractors; graph options have text equivalents; exit ticket tests v = gt with another g.
-- Finnish and glossary terms otherwise consistent; workload fits one lesson.
+- Delta review over the previous PASS (1ee3a2b5937c7010): the opening question and the hook text, not a new full review.
+- Hook, opening question and review question (pr-matka) no longer state that hammer and feather land together.
+- Hero image viewed; its alt text read.
+- Later text still fits: the conclusion prompt does not refer to the opening; the reflect prompt returns to the hammer and feather after the experiments and theory, where "equally fast on the Moon" is established.
+- reviews.py hash 1fc63bf34ab66ad1.

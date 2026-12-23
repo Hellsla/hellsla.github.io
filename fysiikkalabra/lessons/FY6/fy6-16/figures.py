@@ -99,11 +99,15 @@ def home():
             cable(f, 167, y, 227, y, 3)
             rcd(f, 250, y)
             f.tex(250, y - 40, r"30\,\text{mA}", "middle", w=74)
-            cable(f, 273, y, 486, y, 3)
+            cable(f, 273, y, 502, y, 3)
             f.tex(392, y - 26, name, "middle", w=150)
             icon(f, 528, y - 6)
         else:
-            cable(f, 167, y, 486, y, ph)
+            cable(f, 167, y, 492 if ph == 3 else 446, y, ph)
+            if ph == 1:                                       # the socket the kettle is plugged into
+                f.rect(446, y - 14, 28, 28, WHITE, INK, 2, 5); f.circle(460, y, 9, "none", INK, 1.5)
+                f.circle(456.5, y, 1.6, INK); f.circle(463.5, y, 1.6, INK)
+                f.path(f"M474,{y} q12,0 12,14 q0,18 14,18", stroke=INK, w=3)
             f.tex(392, y - 26, name, "middle", w=150)
             icon(f, 528, y + (6 if ph == 1 else 6))
     return f.svg()
@@ -173,7 +177,7 @@ def curve():
     ax.line(pts, HEAT, 3)
     f.tex(ax.X(t1 / 2), ax.Y(5.5), r"W_\text{verkko} = Pt", "middle", w=190, bg=True)
     for t, p, lab, anchor, dx, dy in ((0, 11, r"\text{varaus}\ 20\,\%", "start", 10, -22), (t1, 11, r"\text{varaus}\ 90\,\%", "middle", 0, -22),
-                                      (tend, P(tend), r"\text{varaus}\ 99\,\%", "middle", 0, -30)):
+                                      (tend, P(tend), r"\text{varaus}\ 99\,\%", "start", 10, -22)):
         ax.point(t, p, HEAT)
         f.tex(ax.X(t) + dx, ax.Y(p) + dy, lab, anchor, w=150, bg=True)
     return f.svg()
@@ -267,6 +271,7 @@ def task_house():
     ax = Axes(f, (84, 290), (470, 60), x=(18, 22), y=(0, 8), xticks=[18, 19, 20, 21, 22],
               yticks=[1, 2, 3, 4, 5, 6, 7, 8], xlabel=r"t\ (\text{h})", ylabel=r"P\ (\text{kW})",
               xfmt=lambda v: str(int(round(v))))
+    f.tex(84, 314, "18", "middle")   # Axes draws no number at the start of a time axis that does not begin at 0
     ax.line([(18, 2), (19, 2), (19, 5), (20, 5), (20, 7), (21, 7), (21, 3), (22, 3)], HEAT, 3)
     return f.svg()
 

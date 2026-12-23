@@ -42,5 +42,9 @@
       "term": "magneettivuon tiheys",
       "explain": "Suure, joka kertoo magneettikentän voimakkuuden ja suunnan. Sen yksikkö on tesla."
     }
-  ]
+  ],
+  "prior": {
+    "math:vektorit": "Vektoreilla on suunta. Kohtisuorat lasketaan yhteen Pythagoraan lauseella.",
+    "math:trigonometria-suorakulmainen": "$\\cos\\alpha$ = viereinen : hypotenuusa. $\\tan\\alpha$ = vastainen : viereinen kateetti."
+  }
 }

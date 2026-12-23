@@ -122,7 +122,7 @@ Staff protect themselves with time, distance and shielding (chapter *Radiation d
 
 ### Radiation through several layers
 
-Each layer of tissue attenuates radiation according to its half-value thickness (chapter *Ionising radiation and the body*). When a beam passes first through soft tissue and then through bone, the share of the radiation that got through the soft tissue is passed through the bone in the same proportion. The shares are therefore multiplied:
+Each layer of tissue attenuates radiation according to its half-value thickness (chapter *Ionising radiation and the body*). When a beam passes first through soft tissue and then through bone, the bone lets through its usual share of the radiation that got through the soft tissue. The shares are therefore multiplied:
 
 ```latex
 I = I_0 \cdot \left(\tfrac{1}{2}\right)^{n_\text{tissue}} \cdot \left(\tfrac{1}{2}\right)^{n_\text{bone}}

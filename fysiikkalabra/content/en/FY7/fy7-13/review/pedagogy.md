@@ -1,11 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b42642db112c5ea0
+CONTENT-HASH: aab7c4802fd55814
 
 ## Blocking
 (none)
 
 ## Polish
-- lesson.md, Grating equation — the paragraph is now about 135 words; start a new one at "When light arrives perpendicular".
+(none)
 
 ## Checked
-batch delta review: added link to the superposition condition and the change from n to k; clear and consistent with the grating formula and tasks; "film" matches the opening; recoloured figures read well with labels.
+- Delta only: "and it is almost dark between them" fixes the grammar of the grating paragraph.
+- Teacher-approved figures, hero picture and meta text are not re-judged.
+- Rest of the lesson unchanged since the previous PASS.
+- Hash aab7c4802fd55814 at start and end.

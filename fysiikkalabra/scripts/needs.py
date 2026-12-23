@@ -351,6 +351,13 @@ def fix_links(html, folder, lang_has=None):
     return html, warns, errs
 
 
+def fatal_errors(errs, page, only):
+    """The errors of fix_links that stop the build. `page` is the built page's file name without .html, `only` the unit a single-unit
+    build was asked for (None: the site or --all build, every page stops it). preview/ is never wiped, so a page of an earlier build may
+    predate a page this run builds and have no link yet: only the asked unit's own pages stop a single-unit build."""
+    return errs if only is None or page == only or page.startswith(only + "-") else []
+
+
 def removed_targets(base_rows, head_ids):
     """Check 13: the targets (chapter ids and card ids) the base's rows named that the head no longer has. head_ids: every chapter id and `card:<id>`."""
     seen = {r["to"] for rs in base_rows.values() for r in rs if kind_of(r["to"]) in ("lesson", "card")}

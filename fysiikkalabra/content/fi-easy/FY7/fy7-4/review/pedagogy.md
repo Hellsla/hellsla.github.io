@@ -1,12 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: f8e8f50d8b1a3a19
+CONTENT-HASH: 57db8ccbdd6cd196
 
 ## Blocking
+
 (none)
 
 ## Polish
-- lesson.md, parallel wires — "Voiman suunnan saat" follows the sentence about the force on wire 1, but the steps give the force on wire 2 — "Johtimeen 2 kohdistuvan voiman suunnan saat".
-- lesson.md — the parallel-wires paragraph is about 140 words; split before "Voiman suunnan saat".
+
+(none)
 
 ## Checked
-batch delta review: added rule contrast and two-step force direction on parallel wires, loudspeaker model answer, recap feedback wording; consistent with figure 6 and clear; recoloured figures read well with labels.
+
+- Delta: "jotka kulkevat kentän poikki" now says which two sides of the loop carry the opposite currents that get forces; the sentence is clear and matches the Finnish page.
+- The cutaway caption's "kohdistaa voiman roottorin johtimiin" is correct Finnish and matches the term used for force elsewhere in the lesson.
+- Redrawn motor, loudspeaker and swing pictures are teacher-approved.
+- Hash identical at start and end. Exercises not judged.

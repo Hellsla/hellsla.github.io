@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 018b46dc20a606e5
+CONTENT-HASH: ee76d2f6ecb56777
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md — a rewritten Kaava step runs several equations in one paragraph; it reads fine, splitting is optional.
+- [Minor] solutions.md, tennis-ball task (11-23) d) — uses 0,56898 N while a) shows 0,569 N, with no word about the unrounded value — add "pyöristämättömällä arvolla" / "with the unrounded value".
+(Polish lines carried from the previous report; not re-checked.)
 
 ## Checked
-- Delta (solutions.md Kaava rewrite, energy balance first). Opened at 1280 px in content/fi-easy/FY4/fy4-7/review/shots/: fy4-7-open-exercises-L3-1280-1.png, fy4-7-open-exercises-L3-1280-6.png. Other hunks read from the diff.
-- Energy relations, then derived formula, then substitution; formulas render cleanly, nothing clipped, spacing even. Hash unchanged at the end.
+- Delta: own 390 px element captures from the built preview of the changed spots, details opened: "sen neliöjuurella" and "Myös keskinopeus".
+- The changed text reads naturally, maths renders, nothing clipped or overflowing. 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

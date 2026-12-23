@@ -23,7 +23,7 @@ Refractive indices of water at $20\,{}^\circ\text{C}$: M. Daimon and A. Masumura
 <figure class="unit-photo"><img src="pics/fy7/prism-dispersion.webp" alt="A vertical band of light on a grey wall, its colours changing from left to right from red through yellow and green to blue."><figcaption>White light that has passed through a prism, falling on a wall. The prism refracts violet and blue light more than red, so the colours spread out into a spectrum.</figcaption></figure>
 
 ```pysahdy
-White light arrives from air in crown glass. Which colour is slowed down more in the glass, red or violet, and why?
+White light enters crown glass from air. Which colour is slowed down more in the glass, red or violet, and why?
 ---
 Violet is slowed down more, because its refractive index ($1.5302$) is greater than that of red ($1.5143$).
 ```
@@ -84,7 +84,7 @@ The top is at a height of $42^\circ - 30^\circ = 12^\circ$, because the antisola
 Outside the primary bow a fainter **secondary bow** is sometimes seen. In it the light is reflected twice inside the droplet, and the order of the colours is reversed: red is on the inner edge at about $50^\circ$ and violet on the outer edge at about $54^\circ$ from the direction of the antisolar point. At each reflection some of the light escapes from the droplet, so the secondary bow is fainter. The sky between the arcs is darker, because the droplets of the primary bow light only the inside of the arc and those of the secondary bow only the outside.
 
 ## Formula: Law of refraction for different wavelengths
-When light arrives from air in a material, each wavelength is refracted according to its own refractive index:
+When light enters a material from air, each wavelength is refracted according to its own refractive index:
 ```latex
 \sin \alpha_1 = n(\lambda) \sin \alpha_2
 ```

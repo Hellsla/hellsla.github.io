@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 9271fec62217a95b
+CONTENT-HASH: f02b61c68b9b2d62
 
 ## Blocking
+None.
 
 ## Polish
+- content/fi-easy/FY4/fy4-16/exercises/exercises.json, "Mekaaninen energia säilyy..." -palaute — "pienenee, vaikka ilmanvastus on yhtä suuri kuin paino" toistaa alun ja "vaikka" hämää — "Mekaaninen energia silti pienenee, koska ilmanvastus tekee matkalla negatiivista työtä."
 
 ## Checked
-- Capitalisation and sentence grammar after the change are correct in every edited task (e.g. fy8-5 mid-text removal reads "Kielen pituus on ...").
-- Diff only removes the prefix "Esimerkkiaineisto: " and capitalises the next word; no numbers, data, criteria or answers changed.
-- The tasks still open with the situation and end with the question; the data is plainly given, so the prefix label was redundant.
+- Units in the time estimate are correct. The tönäisy explanation now says what would otherwise be measured (lepokitka), a clearer reason.
+- Delta only; unchanged content rests on the previous PASS. Captures not opened (text-only change).

@@ -37,5 +37,11 @@
       "term": "suurjännite",
       "explain": "Hyvin suuri jännite, jolla sähköä siirretään kantaverkossa. Kun siirretty teho on sama, virta on silloin pieni ja häviöt pienet."
     }
-  ]
+  ],
+  "prior": {
+    "card:fy7-faradayn-induktiolaki": "Muuttuva vuo saa aikaan käämiin jännitteen $e = -N\\tfrac{\\Delta\\Phi}{\\Delta t}$.",
+    "card:fy7-tehollisarvo": "Vaihtovirrasta ilmoitetaan yleensä tehollisarvo, kuten $230\\,\\text{V}$.",
+    "card:fy7-lenzin-laki": "Muuttuva magneettikenttä saa metalliin pyörrevirtoja. Ne lämmittävät metallia.",
+    "card:fy6-sahkoteho": "Sähköteho on $P = UI$. Vastuksessa sisäenergiaksi muuttuva teho on $P = RI^2$."
+  }
 }

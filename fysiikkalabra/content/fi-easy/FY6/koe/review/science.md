@@ -1,20 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: dca457f510cc5a3a
+CONTENT-HASH: 6ea1543f28f0644e
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- Minor, k7 d: "suuri energia, jonka oikosulku vapauttaa hetkessä": at about 330 kW, 10 kWh takes about 2 min. Better: "jota oikosulku vapauttaa hyvin suurella teholla".
+- Minor, k7 d Järkevyys: "Arvio on yläraja" holds for the nominal 51.2 V; at full charge (58 V) the current would be larger. Add "nimellisjännitteellä laskettuna".
+- Minor, k3 d Hyväksytään myös: "virran vaihtelulla ja tehon kulutuksella", but the criterion accepts either: "tai".
+- Minor, k5 a: the criteria calculation and units_precision have the same detail.
 
 ## Checked
-- **Delta (B 536) from 90022d3c133db139; earlier checks stand.** Only fy6-k7 d changed: a short circuit "can release a large part of" the $10\,\text{kWh}$ as an arc and heat. This is right: a short need not empty the pack, and "can" is kept. It agrees with the $6.4\,\text{kA}$ of the same part. No number changed. Hash dca457f510cc5a3a at start and end.
-Delta re-review of the version `ef373dd34d9993c8`, which failed on two blockers.
-- fy6-k7 c, task text: "eli lämmöksi" is gone. The text now says only "sisäenergiaksi" and is identical to the Finnish. It agrees with the solution, where the energy then "siirtyy lämpönä ympäristöön". Blocker 1 is fixed.
-- fy6-k7 d, task text: "Suojajänniteraja on jännite, jota pienempi jännite ei yleensä aiheuta vaarallista sähköiskua kuivissa oloissa." The gloss now names the risk (electric shock) and the condition (dry). It no longer calls the battery harmless, and it agrees with the solution and the rubric (skin moisture, current path, stored energy, short circuit). Blocker 2 is fixed.
-- fy6-k6 e, last criterion: the charge is now "jakautunut pallossa joka suunnassa samalla tavalla keskipisteestä katsottuna", which is a correct description of spherical symmetry.
-- Nothing else changed: putting the three old lines back into `tasks.json` in memory gives exactly the hash `ef373dd34d9993c8`. `solutions.md`, `figures.json`, `figures.py` and `answers.py` are therefore the versions already reviewed.
-- Compared `tasks.json` with `content/fi/FY6/koe` again by script: same structure, and every number, answer, tolerance, point value and correct-option index is identical.
-- Recomputed the parts touched: $5000/51{,}2 = 97{,}7\,\text{A}$, $0{,}012 \cdot 97{,}7^2 = 114\,\text{W}$, $51{,}2/0{,}0080 = 6400\,\text{A}$; all agree with the solutions.
-- The earlier full check (all calculated answers, options, rubrics, scope) still holds for the unchanged content. Rendered figures were not viewed.
-- Hash the same at the start and the end.
+- FULL review of this language: read every task, rubric and solution and the figure labels (figures.json). The wording carries the same physics as the Finnish text; numbers, points, correct options and criterion keys were also compared by script.
+- answers.py and figures.py are the same files as for Finnish and were read there.
+- Not seen: this language's figures as rendered (no captures); only the Finnish captures were looked at, all correct.
+- Recomputed from the task data with my own script; every value agrees. k2: 18.0 ohm, 8.9 and 20 ohm, 0.19 A, 2.6 V. k3: 200 ohm, 13.6 mA, 13.55 +/- 0.84 mA, 136 and 73.5 mW, 40 and 80 %, 11.8-17.6 and 13.2-14.1 mA. k4: 1.375e6 V/m, 2.20e-13 N, 40.2 km/s, 1.10e19 1/s, 0.207 kg, 1936 W. k5: 2.115 C, 4.76 J, 3.82 J, 255 s, 3.33 and 7.5 mA, 411 and 542 s. k6: 2.24 mN, slope 5.62e-6, 25.0 nC, deviation 12 % (plausible for conducting spheres). k7: 10.24 kWh, 7.58 kWh, 97.7 A, 114 W, 6400 A, 391 A, 610 W, 76 W; exact 467 A, 874 W, 109 W.
+- k1 a-j: exactly one correct option each; the justifications are right. Rubrics: k2-k5 15 p, k6-k7 20 p.
+- practice.py check: OK. Content hash the same at the start and at the end.

@@ -471,7 +471,7 @@ $$, sama tulos. Kiihtyvyys on valtava, koska protonin massa on hyvin pieni ja vo
 ## fy9-magnetismi-valo-s7
 
 ### a)
-**Annettu:** aineistosta (CERN, tarkistettu 16.11.2026) LHC:n kehän pituus $\ell = 26\,659\,\text{m}$ ja kierrosten määrä $N = 11\,245$ ajassa $t = 1\,\text{s}$; valon nopeus $c = 2{,}99792458 \cdot 10^8\,\text{m/s}$
+**Annettu:** aineistosta (CERN, tarkistettu 16.11.2026) LHC:n kehän pituus $l = 26\,659\,\text{m}$ ja kierrosten määrä $N = 11\,245$ ajassa $t = 1\,\text{s}$; valon nopeus $c = 2{,}99792458 \cdot 10^8\,\text{m/s}$
 **Kysytty:** protonien vauhti $v$ ja sen vertailu valon nopeuteen
 **Periaate:** Kiihdytyksen jälkeen protonit kiertävät rengasta vakiovauhdilla, joten vauhti on kuljettu matka jaettuna siihen kuluneella ajalla (luku *Ympyrärata: jaksonaika ja ratanopeus*). Yhdellä kierroksella protoni kulkee kehän pituuden, joten sekunnissa se kulkee matkan $s = Nl$.
 **Kaava:** $v = \dfrac{s}{t} = \dfrac{Nl}{t}$
@@ -981,7 +981,7 @@ $$
 Valitsimessa sähköinen voima $qE$ ja magneettinen voima $qvB_1$ ovat vastakkaissuuntaiset. Vain nopeudella $v = E/B_1$ voimien summa on nolla ja ioni jatkaa suoraan aukkoon. Nopeampi ioni taipuu magneettisen voiman suuntaan ja hitaampi sähköisen voiman suuntaan, eikä kumpikaan pääse aukosta. Kaikilla läpi päässeillä ioneilla on siis sama nopeus, ja säde riippuu vain massasta.
 
 ### Yleisiä virheitä
-- a-kohdassa etäisyys jätetään muuntamatta senttimetreistä metreiksi, jolloin sähkökenttä on tuhat kertaa liian pieni.
+- a-kohdassa etäisyys jätetään muuntamatta senttimetreistä metreiksi, jolloin sähkökenttä on sata kertaa liian pieni.
 - b-kohdassa massana käytetään kilogrammoina lukua $20$ tai atomimassayksikköä ilman muunnosta kilogrammoiksi.
 - c-kohdassa lasketaan erotus $r_{22} - r_{20}$ eikä läpimittojen erotusta; osumakohdat ovat läpimitan päässä tulokohdasta.
 - d-kohdassa sanotaan, että valitsin "hidastaa" ioneja; se ei muuta läpi pääsevien ionien nopeutta, vaan päästää läpi vain yhden nopeuden.
@@ -1153,7 +1153,7 @@ $$
 **Järkevyys:** Aika $2{,}0\,\text{ms}$ on kymmenesosa jaksosta ($20\,\text{ms}$), joten kulma on $36^\circ$ ja jännite on huippuarvon osassa $\sin 36^\circ = 0{,}59$. Jännite on huippuarvoa pienempi ($191\,\text{V} < 325\,\text{V}$) ja vielä nousussa, koska kulma $36^\circ$ on pienempi kuin $90^\circ$.
 
 ### Yleisiä virheitä
-- a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona, jolloin tehollinen arvo on $\sqrt{2}$ kertaa liian suuri ($24{,}0\,\text{V}$).
+- a-kohdassa huipusta huippuun -arvoa pidetään huippuarvona, jolloin tehollinen arvo on kaksi kertaa liian suuri ($24{,}0\,\text{V}$).
 - b-kohdassa keskitehoa lasketaan huippuarvolla tai suurimmalle teholle tehollisella arvolla; keskiteho kuuluu tehollisen arvon neliöön.
 - c-kohdassa keskiarvon sanotaan olevan nolla, mutta tästä päätellään, ettei vastus lämpene; teho riippuu jännitteen neliöstä.
 - d-kohdassa laskin on asteissa, kun kulma on annettu radiaaneina, tai päinvastoin; saadaan $$
@@ -1312,7 +1312,7 @@ Potentiaalienergia ei katoa. Pyörrevirrat kulkevat kuparin resistanssin läpi, 
 
 Jos magneetti käännetään toisin päin, vuo muuttuu samalla nopeudella, vain kentän suunta on toinen. Induktiovirran kiertosuunta vaihtuu, mutta Lenzin lain mukaan sen kenttä vastustaa edelleen vuon muutosta, joten vastusvoima ja putoamisaika pysyvät samoina.
 
-Ennusteen voi testata mittaamalla putoamisajan rakoputkessa ja vertaamalla sitä ehjän putken aikaan.
+Ennusteen voi testata mittaamalla putoamisajan rakoputkessa ja vertaamalla sitä ehjän putken ja muoviputken aikoihin.
 
 ### Yleisiä virheitä
 - a-kohdassa putoamisaika lasketaan kaavalla $t = \sqrt{s/g}$ tai $t = s/g$.

@@ -162,7 +162,7 @@ $$ ja $\dfrac{\Delta L}{L_0} = \dfrac{-3{,}62 \cdot 10^{-4}\,\text{m}}{1{,}31\,\
 **Periaate:** Seisovan aallon solmut ja kuvut määräytyvät putken päistä: suljetussa päässä ilma ei pääse liikkumaan, joten siellä on solmu, ja avoimessa päässä on kupu.
 **Mallivastaus:** Tulpatun pillin suljetussa päässä on solmu ja avoimessa kupu, joten perusvärähtelyssä pillin pituus on vain neljäsosa aallonpituudesta: $\lambda_1 = 4L$. Perustaajuus on $f_1 = \tfrac{v}{4L} = \tfrac{343{,}2\,\text{m/s}}{4 \cdot 1{,}31\,\text{m}} \approx 65{,}5\,\text{Hz}$ eli puolet avoimen pillin perustaajuudesta, joten sävel on oktaavin matalampi.
 
-Lisäksi tulpatussa pillissä voi syntyä vain perustaajuuden parittomia kerrannaisia $3f_1, 5f_1, \ldots$ ($197\,\text{Hz}$, $328\,\text{Hz}$, …), koska suljetussa päässä on aina oltava solmu. Avoimessa pillissä syntyvät kaikki kerrannaiset. Siksi tulpatun pillin sointiväri on erilainen, pehmeämpi ja ontomman kuuloinen.
+Lisäksi tulpatussa pillissä voi syntyä vain perustaajuuden parittomia kerrannaisia $3f_1, 5f_1, \ldots$ ($196\,\text{Hz}$, $327\,\text{Hz}$, …), koska suljetussa päässä on aina oltava solmu. Avoimessa pillissä syntyvät kaikki kerrannaiset. Siksi tulpatun pillin sointiväri on erilainen, pehmeämpi ja ontomman kuuloinen.
 
 ### Yleisiä virheitä
 - a-kohdassa avoimelle putkelle käytetään neljäsosa-aallonpituutta, jolloin taajuudeksi tulee $65{,}5\,\text{Hz}$.
@@ -279,7 +279,7 @@ Lämpötila nousee siksi paljon korkeammaksi ennen kuin luovutettu teho on yhtä
 **Järkevyys:** Voima vastaa noin $120\,\text{kg}$:n massan painoa. Ikkuna on siis tehtävä paksusta lasista, mikä sopii altaan valaisimiin.
 
 ### e)
-**Kysytty:** miksi valaisin näyttää reunalta katsottuna matalammalla kuin se on
+**Kysytty:** miksi valaisin näyttää reunalta katsottuna olevan lähempänä pintaa kuin se on
 **Periaate:** Valo taittuu vedestä ilmaan poispäin pinnan normaalista. Silmä ja aivot olettavat valon kulkeneen suoraan.
 **Mallivastaus:** Valaisimesta lähtevät säteet taittuvat vedenpinnassa poispäin normaalista, eli niiden suunta loivenee. Kun taittunut säde tulee silmään, silmä jatkaa sitä suoraan taaksepäin, ja jatkeet leikkaavat valaisimen todellista paikkaa ylempänä. Siksi valaisin ja altaan pohja näyttävät olevan lähempänä pintaa kuin $2{,}40\,\text{m}$:n syvyydessä.
 
@@ -760,7 +760,7 @@ Samassa koejärjestelyssä raskaampi pino tarvitsee pidemmän matkan rajanopeude
 **Muunnokset:** Ei tarvita: lämpötilan muutos on sama celsiusasteina ja kelvineinä.
 **Sijoitus:** $k = \dfrac{58{,}0\,{}^\circ\text{C} - 6{,}7\,{}^\circ\text{C}}{3{,}0\,\text{km} - 0\,\text{km}} = \dfrac{51{,}3\,{}^\circ\text{C}}{3{,}0\,\text{km}} = 17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}}$
 **Vastaus:** Lämpötila nousee noin $17{,}1\,\tfrac{{}^\circ\text{C}}{\text{km}}$, kolme merkitsevää numeroa kuten lämpötiloissa.
-**Järkevyys:** Kallioperän lämpötila nousee Suomessa tyypillisesti noin $15$–$20$ astetta kilometriä kohti, ja tulos on tällä välillä.
+**Järkevyys:** Kallioperän lämpötila nousee Suomessa noin $12$–$16$ astetta kilometriä kohti (GTK). Tulos on hieman suurempi mutta samaa suuruusluokkaa.
 
 ### c)
 **Annettu:** sovite $T = 17{,}11\,\tfrac{{}^\circ\text{C}}{\text{km}} \cdot z + 6{,}67\,{}^\circ\text{C}$, syvyys $z = 6{,}0\,\text{km}$
@@ -899,7 +899,7 @@ Suoraa ei pakoteta origon kautta, koska myös jousi itse värähtelee.
 
 ### c)
 **Annettu:** a-kohdan suora: kulmakerroin $1{,}578\,\tfrac{\text{s}^2}{\text{kg}}$, vakiotermi $b = 0{,}0324\,\text{s}^2$; jousen massa $61\,\text{g}$
-**Kysytty:** miksi suora ei kulje origon kautta ja kuinka suuri jousen massa $m_\text{j}$ värähtelee punnuksen mukana
+**Kysytty:** miksi suora ei kulje origon kautta ja kuinka monta grammaa ($m_\text{j}$) jousen omasta massasta värähtelee punnuksen mukana
 **Periaate:** Punnuksen lisäksi myös jousi liikkuu: sen alapää liikkuu punnuksen mukana ja yläpää on paikallaan. Jousen liike vaikuttaa siis kuin osa sen massasta olisi punnuksessa, ja värähtelevä massa on $m + m_\text{j}$. Silloin $T^2 = \tfrac{4\pi^2}{k}(m + m_\text{j})$, ja suora leikkaa massa-akselin kohdassa $m = -m_\text{j}$.
 **Kuvaajan lukeminen:** Kun $T^2 = 0$, sovitteesta $0 = 1{,}578\,\tfrac{\text{s}^2}{\text{kg}} \cdot m + 0{,}0324\,\text{s}^2$, joten suora leikkaa massa-akselin kohdassa $m = -\tfrac{b}{\text{kulmakerroin}}$.
 **Kaava:** $T^2 = \dfrac{4\pi^2}{k}(m + m_\text{j}) = am + am_\text{j}$, joten $b = am_\text{j}$ ja $m_\text{j} = \dfrac{b}{a}$

@@ -178,6 +178,10 @@
             "feedback": "You used the diameter as the radius, which made the cross-sectional area four times too large. The radius is $0.15\\,\\text{mm}$."
           },
           {
+            "value": 0.6114,
+            "feedback": "You calculated the resistivity from a single point as the ratio $\\tfrac{R}{l}$, which includes the resistance of the measuring leads. Use the slope $\\tfrac{\\Delta R}{\\Delta l}$."
+          },
+          {
             "value": 0.5203,
             "feedback": "You calculated the resistivity from a single point as the ratio $\\tfrac{R}{l}$, which includes the resistance of the measuring leads. Use the slope $\\tfrac{\\Delta R}{\\Delta l}$."
           }
@@ -439,22 +443,22 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "2. Calculation",
-      "prompt": "When $0.30\\,\\text{A}$ is drawn from a torch battery, its terminal voltage is $4.40\\,\\text{V}$; when $0.80\\,\\text{A}$ is drawn, it is $4.10\\,\\text{V}$. What is the emf of the battery?",
-      "answer": 4.58,
+      "prompt": "When $0.50\\,\\text{A}$ is drawn from a torch battery, its terminal voltage is $4.30\\,\\text{V}$; when $1.00\\,\\text{A}$ is drawn, it is $4.00\\,\\text{V}$. What is the emf of the battery?",
+      "answer": 4.6,
       "unit": "V",
       "tolerance": 0.02,
       "hints": [
         "Kirchhoff's second law around the circuit gives $U = E - R_\\text{s} I$, and both measurements satisfy it. How many unknowns are there?",
         "When one equation is subtracted from the other, $E$ cancels out: $R_\\text{s} = -\\tfrac{\\Delta U}{\\Delta I}$.",
-        "$R_\\text{s} = \\tfrac{4.40\\,\\text{V} - 4.10\\,\\text{V}}{0.80\\,\\text{A} - 0.30\\,\\text{A}} = 0.60\\,\\Omega$, and $E = U + R_\\text{s} I$."
+        "$R_\\text{s} = \\tfrac{4.30\\,\\text{V} - 4.00\\,\\text{V}}{1.00\\,\\text{A} - 0.50\\,\\text{A}} = 0.60\\,\\Omega$, and $E = U + R_\\text{s} I$."
       ],
       "mistakes": [
         {
-          "value": 4.4,
-          "feedback": "This is the terminal voltage at a current of $0.30\\,\\text{A}$. The emf is the terminal voltage without a current, so it is larger."
+          "value": 4.3,
+          "feedback": "This is the terminal voltage at a current of $0.50\\,\\text{A}$. The emf is the terminal voltage without a current, so it is larger."
         },
         {
-          "value": 4.25,
+          "value": 4.15,
           "feedback": "You calculated the mean of the terminal voltages. The emf is the value of the line $U = E - R_\\text{s} I$ when $I = 0$."
         },
         {
@@ -463,7 +467,7 @@
         }
       ],
       "practice": "Review terminal voltage and internal resistance in the chapter [*Electromotive force and internal resistance*](fy6-8.html).",
-      "solution": "**Given:** $I_1 = 0.30\\,\\text{A}$ and $U_1 = 4.40\\,\\text{V}$, $I_2 = 0.80\\,\\text{A}$ and $U_2 = 4.10\\,\\text{V}$\n\n**Find:** the emf $E$ of the battery\n\n**Principle:** The battery is described by a source whose emf $E$ and internal resistance $R_\\text{s}$ stay constant (chapter *Electromotive force and internal resistance*). The terminal voltage is smaller by the voltage drop across the internal resistance, so each measurement gives an equation with the same two unknowns. Subtracting one equation from the other gives first $R_\\text{s}$ and then $E$.\n\n**Formula:** Kirchhoff's second law around the circuit: $E - R_\\text{s} I - RI = 0$, where $R$ is the resistance of the lamp. The terminal voltage is the voltage across the lamp, $U = RI$, so $U = E - R_\\text{s} I$. The measurements give $U_1 = E - R_\\text{s} I_1$ and $U_2 = E - R_\\text{s} I_2$, so $R_\\text{s} = \\dfrac{U_1 - U_2}{I_2 - I_1}$ and $E = U_1 + R_\\text{s} I_1$\n\n**Conversions:** The quantities are in base units, so no conversions are needed.\n\n**Substitution:** $R_\\text{s} = \\dfrac{4.40\\,\\text{V} - 4.10\\,\\text{V}}{0.80\\,\\text{A} - 0.30\\,\\text{A}} = \\dfrac{0.30\\,\\text{V}}{0.50\\,\\text{A}} = 0.60\\,\\Omega$ and $E = 4.40\\,\\text{V} + 0.60\\,\\Omega \\cdot 0.30\\,\\text{A} = 4.58\\,\\text{V}$\n\n**Answer:** $E \\approx 4.58\\,\\text{V}$, three significant figures like the terminal voltages: the correction $0.18\\,\\text{V}$ is added to a voltage known to the nearest hundredth.\n\n**Reasonableness:** The second measurement gives the same: $$\n\\begin{aligned}\n&4.10\\,\\text{V} + 0.60\\,\\Omega \\cdot 0.80\\,\\text{A} \\\\\n&= 4.58\\,\\text{V}\n\\end{aligned}\n$$. The emf of three AA batteries in series is about $4.5$–$4.8\\,\\text{V}$, and the emf is larger than either terminal voltage, as it should be."
+      "solution": "**Given:** $I_1 = 0.50\\,\\text{A}$ and $U_1 = 4.30\\,\\text{V}$, $I_2 = 1.00\\,\\text{A}$ and $U_2 = 4.00\\,\\text{V}$\n\n**Find:** the emf $E$ of the battery\n\n**Principle:** The battery is described by a source whose emf $E$ and internal resistance $R_\\text{s}$ stay constant (chapter *Electromotive force and internal resistance*). The terminal voltage is smaller by the voltage drop across the internal resistance, so each measurement gives an equation with the same two unknowns. Subtracting one equation from the other gives first $R_\\text{s}$ and then $E$.\n\n**Formula:** Kirchhoff's second law around the circuit: $E - R_\\text{s} I - RI = 0$, where $R$ is the resistance of the lamp. The terminal voltage is the voltage across the lamp, $U = RI$, so $U = E - R_\\text{s} I$. The measurements give $U_1 = E - R_\\text{s} I_1$ and $U_2 = E - R_\\text{s} I_2$, so $R_\\text{s} = \\dfrac{U_1 - U_2}{I_2 - I_1}$ and $E = U_1 + R_\\text{s} I_1$\n\n**Conversions:** The quantities are in base units, so no conversions are needed.\n\n**Substitution:** $R_\\text{s} = \\dfrac{4.30\\,\\text{V} - 4.00\\,\\text{V}}{1.00\\,\\text{A} - 0.50\\,\\text{A}} = \\dfrac{0.30\\,\\text{V}}{0.50\\,\\text{A}} = 0.60\\,\\Omega$ and $E = 4.30\\,\\text{V} + 0.60\\,\\Omega \\cdot 0.50\\,\\text{A} = 4.60\\,\\text{V}$\n\n**Answer:** $E \\approx 4.60\\,\\text{V}$, three significant figures like the terminal voltages: the correction $0.30\\,\\text{V}$ is added to a voltage known to the nearest hundredth.\n\n**Reasonableness:** The second measurement gives the same: $$\n\\begin{aligned}\n&4.00\\,\\text{V} + 0.60\\,\\Omega \\cdot 1.00\\,\\text{A} \\\\\n&= 4.60\\,\\text{V}\n\\end{aligned}\n$$. The emf of three AA batteries in series is about $4.5$–$4.8\\,\\text{V}$, and the emf is larger than either terminal voltage, as it should be."
     },
     {
       "id": "tarkistus-3",

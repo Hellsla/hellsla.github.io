@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6f344b963464a77e
+CONTENT-HASH: db72d0f4ff1e0637
 
 ## Blocking
 
 ## Polish
-- [Minor] Simulation at -10 C (ice state, 390 px): the point and its halo sit under the "sulaa 167 s" label box, which clips the halo slightly. Existing layout, not new; optional: nudge the label right while the point is left of it.
 
 ## Checked
-- Delta (sim.js drawing only): extra captures ice (jaa-390), melting (sulaa-390), boiling running (kiehuu-ajo-390 and 1280), steam (hoyry-390), end (loppu-390). The new gradients, glass, heater halo, white plot panel, curve glow and point halo all render cleanly. Labels, units and the temperature colour code (blue to red) are unchanged and legible, and nothing is clipped. Every position is as before.
+- Delta: the "find the error" feedback (inquiry.json, activity virhe), split into two inline formulas.
+- review/shots/fy3-7-stage-sovella-390-2.png: page layout intact; the card is in the closed optional box, so no review capture shows the feedback.
+- Extra read-only element captures from the built preview page, saved in the scratchpad (vis-fy37/), feedback opened: opened fi-360.png, fi-1280.png. The line wraps before the approximation sign, nothing is clipped, KaTeX renders, no horizontal overflow.
+- Measured at 360 and 390 px: both formulas fit the feedback box; only at 360 px the first uses the house narrow-phone size (16 px).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 7cbc01dd977a99b2
+CONTENT-HASH: 1fa0fb8f85348550
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Scope of this round: the diff only (solutions.md:244, L3-04 c, $5{,}8\,\%$ changed to $5{,}7\,\%$) and the figure approvals.
-- L3-04 c recomputed with my own film formula ($r_1 = -0{,}190$, $r_2 = +0{,}050$, all reflections in the film included): the maximum at $529{,}2\,\text{nm}$, $d = 450\,\text{nm}$ is $5{,}67\,\%$, so $5{,}7\,\%$ is right. The old $5{,}8\,\%$ is the two-beam estimate $(0{,}190 + 0{,}050)^2 = 5{,}77\,\%$.
-- The same model gives $2{,}01\,\%$ for $d \to 0$, equal to bare water, so $2{,}0\,\%$ in the same sentence is right and both numbers now come from one model.
-- The text around it still agrees: the ratio $5{,}67 : 2{,}01 = 2{,}8$ is "lähes kolminkertaisesti", and the amplitudes $0{,}19$ and $0{,}05$ are right.
-- The value $5{,}8\,\%$ is not left anywhere in exercises.json, solutions.md or answers.py.
-- L3-04 b is untouched and right: $2nd' = 2\lambda$ gives $360\,\text{nm}$; answers.py runs and gives the same.
-- Figures pick-both, pick-low, pick-up, pick-none (code read, not the captures): for air–film–air only the upper reflection inverts, so exactly one option (pick-up) is correct; the descriptions give no verdict.
-- The earlier Polish item (L3-05, the unnamed $n$ of air) is settled: the principle states $n = 1{,}00$ (solutions.md:252).
-- The hash was the same at the start and the end.
+- Scope: the diff only, judged with the task texts it belongs to.
+- All 21 common-mistake values recomputed from the task texts with my own formulas: each is the result of the error its feedback names, and none lies within 5 % of the right answer.
+- Conditions behind the feedback: one inverted reflection for soap film, oil on water and TiO₂ on glass; two for MgF₂ on glass. Each hint asks about the right surfaces.
+- L1-08: $798 : 532 = 1{,}50$; three figures are right, since $300\,\text{nm}$ has three.
+- L2-03: $94{,}2\,\text{nm}$ is the thinnest coating ($k = 0$), $282{,}6\,\text{nm}$ the second.
+- L3-01: $221{,}4\,\text{nm}$ is the first dark band, $332{,}1\,\text{nm}$ a bright one ($k = 1$).
+- L3-05: $24{,}85\,\mu\text{m}$ takes $\lambda$ per band instead of $\lambda : 2$.
+- answers.py runs. Hash the same at the start and the end.

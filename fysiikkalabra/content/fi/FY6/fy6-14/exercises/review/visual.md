@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5bb4e6ce076f9a5c
-SCOPE: delta numbers from e00653423e23ee26 base 3076572
+CONTENT-HASH: 73c9cc0d5a08c2df
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- [Minor] Kaava rows `\text{muutos}`/`\text{osuus}` in plain \text — fine in type, label is a word in an equation; acceptable.
+(none)
 
 ## Checked
-- Delta (numbers, solutions.md only): diff read in full; captures opened: open-exercises-L3-1280-1, -8, contact-7 (6- and 4-row Kaava blocks).
-- Rows align at `=`, fractions legible, nothing clipped, long blocks not shrunk, surrounding card layout intact.
-- Not opened: 390 px solution captures (none for open solutions).
+- Sheet /tmp/claude-0/s/210242946003/scratchpad/caps/fi-fy6-14-1.png (390 px): all 9 wrong-answer hints of this set, each triggered in the built page. Rendering, units, decimal comma, wrapping (no clipping or overflow) and Finnish are sound.
+- Scope limited by the caller to the hints of commit 91f30cc2 (diff read); other differences in the packet's diff belong to the base pull request, reviewed by another session, and were not judged.
+- Standard page captures not opened or regenerated: the hints do not show in them.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish 4 · accessibility 4
+illustrations n/a · typography 5 · Finnish 5 · accessibility 4

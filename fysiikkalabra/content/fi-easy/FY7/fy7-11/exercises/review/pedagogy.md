@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 494809aa821182e9
+CONTENT-HASH: 5acbc47e86e743f7
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta round 2: fy7-11-L1-05 Kaava first row split into two lines (&+ continuation); no maths, numbers or answers changed.
-- Derivation order (basic law, derived formula, Sijoitus) and the formula used in Sijoitus unchanged.
-- Layout-only change; layout checks green. Hash identical at start and end.
+- Delta: mistake values recomputed (sine omitted, inverted ratio, missing apex angle, deviation vs antisolar angle, one time vs difference); messages fit.
+- Messages give a next step, not the answer.
+- Reworded antisolar-point definition (head's shadow) is clearer and consistent with the lesson.
+- Language checked: fi-easy.

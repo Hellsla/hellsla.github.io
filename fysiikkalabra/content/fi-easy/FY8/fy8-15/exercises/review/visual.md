@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c72f01073d73c864
+CONTENT-HASH: 819a520ea7e7c999
 
 ## Blocking
 (none)
@@ -8,8 +8,7 @@ CONTENT-HASH: c72f01073d73c864
 (none)
 
 ## Checked
-- Delta: the diff only adds `exact: true` to integer-answer tasks; no wording, figure or formula changed.
-- Opened fy8-15-open-exercises-L2-1280-1 (task 15-11, L2-01) (a changed task with its answer box, opened Vastaus and Näytä ratkaisu): layout, KaTeX, units and decimal commas intact, nothing clipped.
+- Delta: new mistake feedbacks; typed 1,593 into task 15-22 on the fi-easy page at 360 and 1280 px: the plain feedback appears as written. Other new texts and the reworded quiz feedback read in the diff: short, natural Finnish.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -221,6 +221,34 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Piirrä
                'Satelliitti kiertää: gravitaatio kaartaa rataa, gamma M m per r toiseen on m v toiseen per r. Kuvassa satelliitti kiertää planeettaa M ympyräradalla, nopeus v on radan tangentin suuntainen ja gravitaatio osoittaa planeettaan.')
 
 
+# coarse coastlines (longitude east, latitude) of the land north of the equator, for the Earth seen from above the North Pole
+_LANDS = [
+    [(-9, 43), (-9, 37), (0, 38), (10, 44), (16, 38), (24, 37), (28, 41), (36, 36), (35, 30), (44, 13), (58, 22), (56, 27), (67, 25), (77, 8), (88, 22),
+     (98, 10), (104, 1), (106, 10), (109, 20), (121, 29), (122, 40), (128, 35), (131, 43), (142, 54), (156, 51), (163, 60), (180, 66), (180, 69), (150, 71), (113, 75), (100, 78), (70, 72),
+     (45, 68), (26, 71), (12, 65), (6, 60), (8, 54), (-2, 48)],                                                            # Eurasia
+    [(-6, 36), (11, 37), (20, 31), (33, 31), (43, 11), (51, 11), (42, 0), (10, 0), (8, 4), (-8, 4), (-17, 15), (-10, 30)],  # Africa
+    [(-168, 66), (-156, 71), (-125, 70), (-95, 72), (-82, 68), (-94, 60), (-82, 53), (-78, 62), (-65, 59), (-56, 52), (-66, 44), (-75, 36), (-81, 26), (-90, 30), (-97, 25),
+     (-90, 21), (-83, 10), (-78, 8), (-85, 12), (-105, 20), (-117, 32), (-124, 42), (-130, 55), (-150, 60), (-164, 56)],    # North America
+    [(-45, 60), (-54, 68), (-68, 76), (-60, 82), (-30, 83), (-20, 76), (-24, 70), (-38, 65)],                               # Greenland
+    [(-77, 8), (-62, 10), (-51, 4), (-50, 0), (-80, 0)],                                                                    # South America
+]
+
+
+def _earth_north(f, pre, cx, cy, r, turn):
+    """The Earth seen from far above the North Pole (orthographic): the pole in the middle, the equator at the edge, east anticlockwise;
+    the meridian of Greenwich points to the angle `turn` (degrees)."""
+    f.defs_add(f'<radialGradient id="{pre}-sea" cx="0.4" cy="0.4" r="0.75"><stop offset="0" stop-color="{H.WATER_LIGHT}"/><stop offset="1" stop-color="{H.WATER}"/></radialGradient>')
+    f.circle(cx, cy, r, f"url(#{pre}-sea)")
+    P = lambda lo, la: (cx + r * math.cos(math.radians(la)) * math.cos(math.radians(lo + turn)), cy - r * math.cos(math.radians(la)) * math.sin(math.radians(lo + turn)))
+    for land in _LANDS:
+        pts = []
+        for (a, b), (c, d) in zip(land, land[1:] + land[:1]):                 # steps along the edges: a line of latitude is an arc here
+            pts += [P(a + (c - a) * k / 6, b + (d - b) * k / 6) for k in range(6)]
+        f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts) + " Z", SAND_DARK)
+    f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in (P(k * 10, 80 + 2 * math.sin(math.radians(30 * k))) for k in range(36))) + " Z", WHITE)   # the polar ice
+    f.circle(cx, cy, r, "none", H.WATER, 1.2)
+
+
 def geo():
     """The hook to scale, seen from above the North Pole: the Earth (radius 35 units) and the geostationary orbit
     (radius 6,62 times as large, dashed). Both turn anticlockwise in 23 h 56 min. The satellite now, with its velocity
@@ -230,13 +258,13 @@ def geo():
     f = Fig("fy9yl-geo", 600, "Kaavakuva pohjoisnavan suunnasta, säteet mittakaavassa. Keskellä Maa, jonka ympäri kulkee katkoviivalla "
             "geostationaarinen rata. Radan säde r on noin 42 200 km eli noin 6,6 Maan sädettä. Maa pyörii ja satelliitti kiertää "
             "samaan suuntaan, vastapäivään, ja kumpikin tekee kierroksen ajassa T = 23 h 56 min. Satelliitin sininen nopeusnuoli on "
-            "radan tangentin suuntainen ja punainen gravitaatiovoiman nuoli osoittaa Maan keskipisteeseen. Maan pinnalla on antennin "
-            "paikka, josta katkoviiva kulkee satelliittiin. Kuuden tunnin kuluttua antenni ja satelliitti ovat kumpikin kiertyneet "
+            "radan tangentin suuntainen ja punainen gravitaatiovoiman nuoli osoittaa Maan keskipisteeseen. Maan pinnalla, päiväntasaajan "
+            "ja navan välissä, on antennin paikka, josta katkoviiva kulkee satelliittiin. Kuuden tunnin kuluttua antenni ja satelliitti ovat kumpikin kiertyneet "
             "neljänneskierroksen: himmeästi piirretty uusi näkösuora on sama viiva kiertyneenä.", size=26)
     cx, cy, Rg = 300, 318, 232
     Re = Rg * R_E / R_GEO                                                  # 35 units
     f.add(f'<circle cx="{cx}" cy="{cy}" r="{Rg}" fill="none" stroke="{MUTED}" stroke-width="2" stroke-dasharray="8 7"/>')
-    H.earth(f, "fy9yl-geo", cx, cy, Re)
+    _earth_north(f, "fy9yl-geo", cx, cy, Re, 70 - 25)                       # the dish: 25° E, 60° N, now at the angle 70°
     # the Earth's rotation: a curved arrow outside it
     ra = Re + 18
     a0, a1 = math.radians(200), math.radians(320)
@@ -247,13 +275,14 @@ def geo():
     f.path(f"M{n(ex + 12 * tx)},{n(ey + 12 * ty)} L{n(ex - 6 * ty)},{n(ey + 6 * tx)} L{n(ex + 6 * ty)},{n(ey - 6 * tx)} Z", INK)
 
     def place(th, faint=False):
-        """The dish (on the Earth at angle th) and the satellite above it (on the orbit, 25° ahead) with their line."""
+        """The dish (on the Earth at 60° N, at angle th) and the satellite above it (on the orbit, 25° ahead) with their line."""
         op = ' stroke-opacity="0.35"' if faint else ""
-        ax, ay = cx + Re * math.cos(th), cy - Re * math.sin(th)
+        rd = Re * math.cos(math.radians(60))                               # from above the pole: at 60° N half the Earth's radius out
+        ax, ay = cx + rd * math.cos(th), cy - rd * math.sin(th)
         ph = th + math.radians(25)
         sx, sy = cx + Rg * math.cos(ph), cy - Rg * math.sin(ph)
         f.add(f'<line x1="{n(ax)}" y1="{n(ay)}" x2="{n(sx)}" y2="{n(sy)}" stroke="{INK}" stroke-width="2" stroke-dasharray="5 6"{op}/>')
-        f.add(f'<circle cx="{n(ax)}" cy="{n(ay)}" r="6" fill="{HOT}" stroke="{WHITE}" stroke-width="2"{" fill-opacity=\"0.4\"" if faint else ""}/>')
+        f.add(f'<circle cx="{n(ax)}" cy="{n(ay)}" r="5" fill="{HOT}" stroke="{WHITE}" stroke-width="1.5"{" fill-opacity=\"0.4\"" if faint else ""}/>')
         f.add(f'<rect x="{n(sx - 10)}" y="{n(sy - 10)}" width="20" height="20" rx="3" fill="{SAND_DARK}" stroke="{INK}" stroke-width="2"'
               f'{" fill-opacity=\"0.4\" stroke-opacity=\"0.4\"" if faint else ""}/>')
         return (ax, ay), (sx, sy), ph
@@ -265,15 +294,16 @@ def geo():
     f.arrow(sx + 14 * tx, sy + 14 * ty, sx + 92 * tx, sy + 92 * ty, COLD, 3, 14)
     f.tex(sx + 92 * tx - 4, sy + 92 * ty - 22, r"\overline{v}", "middle", COLD)
     ux, uy = (cx - sx) / Rg, (cy - sy) / Rg
-    f.arrow(sx + 14 * ux, sy + 14 * uy, sx + 84 * ux, sy + 84 * uy, HOT, 4, 18)
+    f.arrow(sx + 10 * ux, sy + 10 * uy, sx + 84 * ux, sy + 84 * uy, HOT, 4, 18)
     f.tex(sx + 84 * ux + 28, sy + 84 * uy, r"\overline{F}", "middle", HOT)
     # labels
-    f.tex(ax + 14, ay - 26, r"\text{antenni}", "start", INK)
-    f.tex(cx - Rg + 10, cy - 40, r"\text{6 h myöhemmin}", "start", MUTED, bg=True)
+    f.line(ax + 5, ay - 3, cx + 58, cy - 48, INK, 1.5); f.tex(cx + 62, cy - 54, r"\text{antenni}", "start", INK)
+    f.tex(cx - Rg + 26, cy - 72, r"\text{6 h myöhemmin}", "start", MUTED, size=22)
     f.line(cx, cy, cx + Rg * math.cos(math.radians(-35)), cy - Rg * math.sin(math.radians(-35)), MUTED, 1.5)
     f.tex(cx + 116, cy + 112, r"r \approx 6{,}6\,R", "start", INK, bg=True)
     f.tex(cx, 26, r"T = 23\,\text{h}\;56\,\text{min}", "middle", INK)
     f.tex(cx, cy + Rg + 30, r"\text{radan säde } r \approx 42\,200\,\text{km}", "middle", MUTED)
+    f.tex(cx, cy + 178, r"\text{pohjoisnavan suunnasta}", "middle", MUTED, size=20)
     return f.svg()
 
 

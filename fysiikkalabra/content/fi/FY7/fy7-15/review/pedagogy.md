@@ -1,22 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: d5bced09c65d5633
+CONTENT-HASH: e58b44db72323e98
 
 ## Blocking
 
-(none)
-
 ## Polish
-
-- inquiry.json:148 (koe-1) — `theta1` on lukittu, joten ennusteen 1 väite asennon vaikutuksesta jää ohjatussa kokeessa testaamatta (palaute vain kehottaa kokeilemaan) — lisää ohjeeseen rivi, jossa P1:tä kierretään, tai lyhyt toinen koe.
-- inquiry.json:452 — "kuvaaja järven rannalla" luetaan fysiikassa graafiksi — "valokuvaaja järven rannalla".
-- figures.py `_opt_kierto` — vaihtoehtokuvaajien asteikkotekstit ovat 1280 px:llä pieniä — suurenna tekstikokoa.
+- `inquiry.json` (tarkistus-3, fourth criterion) — "Luen kokeen 1 taulukosta…" scores where the value came from, not the answer; a correct 12,5 % reached otherwise would fail it. — "Kerron, että $60^\circ$:n kulmalla läpi pääsee $12{,}5\,\%$ (kokeen 1 taulukko)."
+- `lesson.md` (second pysahdy) and `inquiry.json` (esimerkki-lasit) — Both ask the tilted-head glare question, so Esimerkki 1 is mostly recall. — Change the pysahdy situation, e.g. to glare from a vertical window.
+- `inquiry.json` (koe-2) — The three-film experiment is folded although `contribution` calls it core. — Correct `contribution` or bring it onto the visible path.
+- `inquiry.json` (koe-1 `locked`) — The unused "P₂ (pois)" slider stays active. — Add `theta2` to `locked`.
+- `lesson.md` (Polarisaattori, Näytöt ja 3D-elokuvat) — Paragraphs exceed about 120 words. — Split; in the latter at "3D-elokuvassa".
+- `lesson.md` (Yleinen virhekäsitys) — "Siksi kulmalla ei ole merkitystä ensimmäisessä polarisaattorissa." repeats the preceding sentences. — Delete it.
 
 ## Checked
-
-- New option graphs (Ennuste 2): four distinct shapes matching their texts, one error each with its own feedback; no verdict in figure or description; legible at 390 px.
-- The theory cos² graph comes after the experiment.
-- Simulation change (no beam at zero intensity) fits the model; 390 and 1280 px captures readable, decimal comma.
-- Predictions 2 and 3 are refutable by koe-1 and koe-2; feedback gated.
-- Opening question answered; extension material marked; slot goals covered, nothing beyond.
-- Worked example staged; exit ticket and checks test the core ideas.
-- Hash unchanged at the end.
+- Delta 31e413f714.
+- Blocking 1 fixed: koe-1 (analyser angle) is the first investigation, so it stays in view with the core Johtopäätös that uses its table (`tutki_split`; inquiry tests pass). ennuste-kierto is the first prediction; koe-kalvo, folded, reveals ennuste-yksi; numbering and cross-references agree.
+- Blocking 2 fixed: tarkistus-3 needs no Malus's law; 60° is a required row of the core koe-1 table.
+- The new first prediction discloses nothing about the one-film prediction (graphs are relative to I₁).
+- malus-koe and pohdi follow the new order.
+- Ennusta captures predate the commit; order was judged from the JSON.

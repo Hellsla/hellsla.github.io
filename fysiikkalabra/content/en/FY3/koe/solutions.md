@@ -205,14 +205,14 @@ $W = 521.7\,\text{N} \cdot 0.0512\,\text{m} \approx 26.7\,\text{J}$
 **Principle:** The snow first warms to the melting point $0\,{}^\circ\text{C}$, then melts at constant temperature and finally the water warms to the boiling point. The amounts of heat of the stages are added together.
 **Formula:** $$\begin{aligned} Q_1 &= c_\text{i}m\,\Delta T_1 \\ Q_2 &= sm \\ Q_3 &= c_\text{w}m\,\Delta T_2 \\ Q &= Q_1 + Q_2 + Q_3 \\ &= c_\text{i}m\,\Delta T_1 + sm + c_\text{w}m\,\Delta T_2 \end{aligned}$$
 **Conversions:** $\Delta T_1 = 8.0\,\text{K}$ and $\Delta T_2 = 100\,\text{K}$
-**Substitution:** $Q_1 = 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 8.0\,\text{K} \approx 20\,\text{kJ}$
+**Substitution:** $Q_1 = 2.09\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 8.0\,\text{K} \approx 20.06\,\text{kJ}$
 
-$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1.20\,\text{kg} \approx 400\,\text{kJ}$
+$Q_2 = 333\,\tfrac{\text{kJ}}{\text{kg}} \cdot 1.20\,\text{kg} \approx 399.6\,\text{kJ}$
 
-$Q_3 = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 100\,\text{K} \approx 503\,\text{kJ}$
+$Q_3 = 4.19\,\tfrac{\text{kJ}}{\text{kg} \cdot \text{K}} \cdot 1.20\,\text{kg} \cdot 100\,\text{K} \approx 502.8\,\text{kJ}$
 
-$Q = 20\,\text{kJ} + 400\,\text{kJ} + 503\,\text{kJ} \approx 922\,\text{kJ}$
-**Answer:** The snow and the water receive about $920\,\text{kJ}$ of energy. The result is given with three significant figures, as the mass.
+$Q = 20.06\,\text{kJ} + 399.6\,\text{kJ} + 502.8\,\text{kJ} \approx 922\,\text{kJ}$
+**Answer:** The snow and the water receive $922\,\text{kJ}$ of energy. The result is given with three significant figures, as the mass.
 **Reasonableness:** Melting takes almost as much energy as heating water from zero to boiling, which fits the fact that $333\,\tfrac{\text{kJ}}{\text{kg}}$ is almost as great as $419\,\tfrac{\text{kJ}}{\text{kg}}$ for warming by a hundred degrees.
 
 ### b)
@@ -275,19 +275,19 @@ The total is about $250\,\text{kJ}$, about half of the food energy of a banana. 
 **Principle:** Thermal expansion changes the length of the pipe whenever the temperature of the water changes. If the change in length is prevented, large forces arise in the pipe.
 **Model answer:** The pipe becomes longer when it warms, in the case of part a already over a distance of $120$ metres by about $15\,\text{cm}$, and shorter again when it cools, for example when the temperature of the water is lowered for the summer or the network is repaired.
 
-A U-shaped bend is flexible: its arms bend slightly, so the change in length is not transferred to the supports and devices of the pipe. If the pipe were fixed rigidly straight, thermal expansion would create such large forces that the pipe could buckle at a bend or its supports and joints could break.
+A U-shaped bend is flexible: its arms bend slightly, so the change in length is not transferred to the supports and devices of the pipe. If the pipe were fixed rigidly straight, thermal expansion would create such large forces that the pipe could buckle into a bend or its supports and joints could break.
 
 ### c)
-**Given:** total pressure $p_1 = 650\,\text{kPa}$, $h = 35\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ and $g = 9.81\,\text{m/s}^2$
+**Given:** total pressure $p_1 = 650\,\text{kPa}$, $h = 35.0\,\text{m}$, $\rho = 947\,\text{kg/m}^3$ and $g = 9.81\,\text{m/s}^2$
 **Find:** the pressure of the water $p_2$ at the hill
 **Principle:** In a liquid at rest the pressure increases downwards and decreases upwards by the hydrostatic pressure $\rho g h$. The shape of the pipe does not matter, only the difference in height.
 **Formula:** $$\begin{aligned} p_\text{h} &= \rho g h \\ p_1 &= p_2 + p_\text{h} \\ p_2 &= p_1 - p_\text{h} \\ &= p_1 - \rho g h \end{aligned}$$
 **Conversions:** $p_1 = 650\,000\,\text{Pa}$
-**Substitution:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35\,\text{m} \approx 325\,000\,\text{Pa}$
+**Substitution:** $\rho g h = 947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2} \cdot 35.0\,\text{m} \approx 325\,000\,\text{Pa}$
 
 $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
-**Answer:** The pressure at the hill is about $325\,\text{kPa}$, about half of the pressure at the pumping station. The result is given to three significant figures, because the pressures are given with three.
-**Reasonableness:** Every $10\,\text{m}$ of height reduces the pressure by about $93\,\text{kPa}$, so $35\,\text{m}$ corresponds to about $325\,\text{kPa}$. The pressure is still clearly greater than $169\,\text{kPa}$, so the water does not boil.
+**Answer:** The pressure at the hill is about $325\,\text{kPa}$, about half of the pressure at the pumping station. The result is given to three significant figures, because the pressures, the density and the height are given with three.
+**Reasonableness:** Every $10\,\text{m}$ of height reduces the pressure by about $93\,\text{kPa}$, so $35.0\,\text{m}$ corresponds to about $325\,\text{kPa}$. The pressure is still clearly greater than $169\,\text{kPa}$, so the water does not boil.
 
 ### d)
 **Given:** $p_1 = 650\,\text{kPa}$, boiling pressure $p_\text{b} = 169\,\text{kPa}$, $\rho = 947\,\text{kg/m}^3$
@@ -297,7 +297,7 @@ $p_2 = 650\,000\,\text{Pa} - 325\,000\,\text{Pa} = 325\,000\,\text{Pa}$
 **Conversions:** $p_1 - p_\text{b} = 650\,000\,\text{Pa} - 169\,000\,\text{Pa} = 481\,000\,\text{Pa}$
 **Substitution:** $h_\text{max} = \dfrac{481\,000\,\text{Pa}}{947\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9.81\,\tfrac{\text{m}}{\text{s}^2}} \approx 51.8\,\text{m}$
 **Answer:** According to the model of water at rest, the pipe can run at most about $51\,\text{m}$ above the pumping station. The real limit is lower: the pressure of flowing water decreases along the way because of friction in the pipe, so at the hill the pressure is lower than in the model of part c. That is why a safety margin is kept in the network, for example with an additional pumping station or a higher pressure.
-**Reasonableness:** The result is greater than the $35\,\text{m}$ of part c, where the pressure was still $325\,\text{kPa}$, and the remaining $156\,\text{kPa}$ corresponds to about $17\,\text{m}$ more height.
+**Reasonableness:** The result is greater than the $35.0\,\text{m}$ of part c, where the pressure was still $325\,\text{kPa}$, and the remaining $156\,\text{kPa}$ corresponds to about $17\,\text{m}$ more height.
 
 ### Yleisiä virheitä
 - The final temperature $115\,\text{K}$ is used as the change in temperature.
@@ -410,12 +410,12 @@ $P = 4190\,\tfrac{\text{J}}{\text{kg} \cdot \text{K}} \cdot 0.500\,\text{kg} \cd
 **Find:** the specific latent heat of fusion of ice $s$
 **Principle:** During melting all the energy of the heating element was used in melting the ice, and the power of the heating element was the same as in the warming phase.
 **Formula:** $$\begin{aligned} Q &= P\,\Delta t \\ Q &= sm_\text{ice} \\ s &= \dfrac{Q}{m_\text{ice}} \\ &= \dfrac{P\,\Delta t}{m_\text{ice}} \end{aligned}$$
-**Conversions:** $\Delta t = 7.6 \cdot 60\,\text{s} \approx 457\,\text{s}$
-**Substitution:** $Q = 277\,\text{W} \cdot 457\,\text{s} \approx 126\,000\,\text{J}$
+**Conversions:** $\Delta t = 7.6 \cdot 60\,\text{s} = 456\,\text{s}$
+**Substitution:** $Q = 277\,\text{W} \cdot 456\,\text{s} \approx 126\,300\,\text{J}$
 
-$s = \dfrac{126\,000\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
+$s = \dfrac{126\,300\,\text{J}}{0.400\,\text{kg}} \approx 316\,000\,\tfrac{\text{J}}{\text{kg}}$
 **Answer:** According to the measurement, the specific latent heat of fusion of ice is about $320\,\tfrac{\text{kJ}}{\text{kg}}$. Two significant figures, as the power and the time read from the graph.
-**Reasonableness:** The result is of the same order of magnitude as the value in the data book, and melting requires about $75$ times as much energy as warming a kilogram of water by one degree.
+**Reasonableness:** The result is of the same order of magnitude as the value in the data book, and melting a kilogram of ice requires about $75$ times as much energy as warming a kilogram of water by one degree.
 
 ### e)
 **Find:** the reliability of the measurement, the explanations for the difference and their directions of effect
@@ -459,7 +459,7 @@ $P = (56 + 25 + 40)\,\tfrac{\text{W}}{\text{K}} \cdot 20\,\text{K} = 121\,\tfrac
 **Substitution:** $Q_1 = 12.3\,\text{MWh} + 8.0\,\text{MWh} \approx 20.3\,\text{MWh}$
 
 $W = \dfrac{20.3\,\text{MWh}}{3.0} \approx 6.8\,\text{MWh}$
-**Answer:** The house needs about $20\,\text{MWh}$ of heat a year. With a ground-source heat pump heating uses about $6.8\,\text{MWh}$ of electricity, and with direct electric heating about $20\,\text{MWh}$, almost three times as much.
+**Answer:** The house needs about $20\,\text{MWh}$ of heat a year. With a ground-source heat pump heating uses about $6.8\,\text{MWh}$ of electricity, and with direct electric heating about $20\,\text{MWh}$, three times as much.
 **Reasonableness:** About $20\,\text{MWh}$ a year is a typical heating energy demand of an old detached house.
 
 ### c)

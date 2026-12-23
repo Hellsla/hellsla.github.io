@@ -132,7 +132,7 @@ new p5((p) => {
   }
 
   function star(x, y, L) {
-    for (const a of [0, 45, 90, 135]) dbl(x, y, Math.sin(rad(a)) * SQ * 1.6, -Math.cos(rad(a)), L * 0.55, 2, 7);
+    for (const a of [0, 45, 90, 135]) dbl(x, y, Math.sin(rad(a)) * SQ * 1.6, -Math.cos(rad(a)), L * 0.55 * Math.hypot(Math.sin(rad(a)) * SQ, Math.cos(rad(a))), 2, 7);   // foreshortened like the discs: dbl() normalises the direction
   }
 
   // a double arrow through (x, y) along the screen direction (dx, dy) with half-length L

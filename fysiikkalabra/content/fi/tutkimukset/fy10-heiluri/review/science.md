@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 073f1b49cded14fc
+CONTENT-HASH: ee9961732fa08e3e
 
 ## Blocking
 None.
 
 ## Polish
-- Laajennus, Vihjeitä (pre-existing): "mittaa harvempien heilahdusten aika" now pulls against the corrected check measurement, which keeps ten swings so that the small difference shows. Fewer swings enlarge $\Delta T = \Delta t/N$ exactly where the threshold angle is sought. A minimum number of swings would settle it.
+None.
 
 ## Checked (delta, 2026-12-23)
-- Ten swings at 40°: exact ratio $T/T_0 = 1{,}031$, so $10T$ grows by 0,44 s (0,5 m) to 0,62 s (1,0 m), against 0,13–0,19 s for three swings. The new reason is right, and starting at once limits the loss of amplitude.
-- The exception to "odota pari heilahdusta" is stated in the text.
-- `fy5-7` defines the period; `fy5-9` derives $T = 2\pi\sqrt{l/g}$ for small angles and treats the 40° case. The `why` texts hold.
+- Equipment line and teacher.md now give the angle meter to the check measurement and the extension. Both use large angles (about 40 degrees in the check measurement), and the extension's hint names the angle meter.
+- The guided block can also set the angle without it: 60 % of the length sideways gives about 40 degrees (sin 40° = 0.643).
+- Nothing else differs from main.

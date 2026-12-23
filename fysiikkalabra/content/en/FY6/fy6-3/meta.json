@@ -19,5 +19,12 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "fy6-2": "An ammeter is connected in series and a voltmeter in parallel with the component.",
+    "card:fy6-sahkovirta": "In the external circuit, current runs from plus to minus; electrons move the opposite way.",
+    "card:fy1-suoraan-verrannollisuus": "The graph of directly proportional quantities is a straight line through the origin.",
+    "card:fy1-kulmakerroin": "The slope of a line is the vertical change divided by the horizontal change.",
+    "card:fy1-kerrannaisyksikko": "When converting an area unit, the prefix factor is squared as well."
+  }
 }

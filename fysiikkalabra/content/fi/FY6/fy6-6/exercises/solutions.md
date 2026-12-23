@@ -76,7 +76,7 @@
 **Kaava:** $$\begin{aligned} P &= UI \\ U &= RI \\ P &= \dfrac{U^2}{R} \\ U^2 &= PR \\ U &= \sqrt{PR} \end{aligned}$$
 **Muunnokset:** $R = 1{,}0\,\text{k}\Omega = 1{,}0 \cdot 1000\,\Omega = 1000\,\Omega$
 **Sijoitus:** $U = \sqrt{0{,}25\,\text{W} \cdot 1000\,\Omega} = \sqrt{250\,\text{V}^2} = 15{,}8\,\text{V}$
-**Vastaus:** $16\,\text{V}$, kaksi merkitsevää numeroa kuten tehossa ja resistanssissa.
+**Vastaus:** $15\,\text{V}$, kaksi merkitsevää numeroa kuten tehossa ja resistanssissa. Raja-arvo pyöristetään alaspäin, jotta raja ei ylity.
 **Järkevyys:** Tarkistus: $$(15{,}8\,\text{V})^2 : 1000\,\Omega = 0{,}25\,\text{W}$$. Yksikkö $\sqrt{\text{W} \cdot \Omega} = \sqrt{\text{V}^2} = \text{V}$ on oikea. Tavallisessa $5\,\text{V}$:n tai $9\,\text{V}$:n piirissä vastus on siis turvallisella alueella, vaikka koko jännite olisi vastuksen yli.
 
 ## fy6-6-L2-04

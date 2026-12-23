@@ -148,9 +148,9 @@ new p5((p) => {
     p.stroke(...(M.q > 0 ? INKC : [255, 255, 255])); p.strokeWeight(2 * sk); p.line(pxc - r * 0.5, py, pxc + r * 0.5, py); if (M.q > 0) p.line(pxc, py - r * 0.5, pxc, py + r * 0.5);
     const dir = M.q > 0 ? 1 : -1;                            // down for a positive particle, up for the electron
     const picH = narrow ? G.sepy : G.H, clampY = (y) => Math.min(Math.max(y, 10), picH - 10);
-    const fe = clampY(py + dir * Math.min(44 * sk, gap * 0.42));
-    arrow(pxc - 15 * sk, py, pxc - 15 * sk, fe, FORCEC, 3 * sk, 11 * sk);
-    lab('$\\overline{F}$', pxc - 22 * sk, (py + fe) / 2 + 0.36 * fh, 'r', FORCEC, true);
+    const fe = clampY(py + dir * (r + Math.min(44 * sk, gap * 0.42) - 6 * sk));
+    arrow(pxc, py + dir * (r - 1 * sk), pxc, fe, FORCEC, 3 * sk, 11 * sk);      // from the particle's edge (teacher B 815)
+    lab('$\\overline{F}$', pxc - 8 * sk, (py + fe) / 2 + 0.36 * fh, 'r', FORCEC, true);
     const vEnd = Math.sqrt(2 * M.a * M.d);
     if (st.v > 0) {
       const vl = Math.max(st.v / vEnd * 70 * sk, 12 * sk), ye = clampY(py + dir * vl);

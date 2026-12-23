@@ -1,14 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 963273a6027383af
+CONTENT-HASH: 3814541b4a010ebd
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json:428 (transfer `model`) — "constant speed" is the right condition for F = G, but a student may not see why a constant speed makes the force equal to the weight (that is Newton's first law, which is FY4). Optional: add "(no acceleration, so the lifting force just balances the weight)" so the condition is not left as a bare phrase.
-- The earlier Polish items (potential energy in the crane caption, "component" in the Key idea, the length of the simulation lead, exp-1 and exp-2 that cannot refute their predictions, and the glossary entries for work, energy and power) are untouched by this diff and still stand.
+- content/en/FY3/fy3-2/lesson.md:20 — carry-lift figure: the right-hand label "motion" is cut at the figure's right edge — move the label inward.
+- content/en/FY3/fy3-2/lesson.md:50 — the crane caption brings in potential energy (FY4) — "As the load rises, the lifting force does work and transfers energy to the load."
+- content/en/FY3/fy3-2/inquiry.json:120 — prediction 3: only the correct option carries a full physical argument — shorten to "Aino: W = 0, because the force is perpendicular to the motion."
 
 ## Checked
-- The diff is one clause in the transfer task's model answer, in an optional task. It adds the condition that the lift rises at a constant speed, which makes the F = G claim correct.
-- The change removes a hidden assumption and does not disclose an answer or add a term outside FY3 scope.
-- The rest of the lesson is unchanged and stays as I approved it.
+- Opening question answered by theory, not disclosed before predicting.
+- Predictions 1 and 2 are refutable with isolated variables; prediction 3 says the sim cannot test it.
+- Sim at 390 and 1280 px: controls, W and P readout usable; no page errors.
+- Worked example staged; graph-area goal practised; workload one lesson.
+- Captures taken by me from preview/en.

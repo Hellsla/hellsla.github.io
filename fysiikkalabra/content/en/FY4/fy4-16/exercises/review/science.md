@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 9b8a703eee5722e7
+CONTENT-HASH: e3f7f37817a71390
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: a script compared each removed and added line of the diff. Each pair differs only by the removed prefix and the capitalised first letter. No number, symbol, unit, table or figure changed, and the label does not appear again.
-- The sled task now reads as a students' measurement series. That fits a classroom data task, and per the teacher's rule (no provenance badge on example data) it is a C simplification, not a finding. It matches the Finnish set that passed.
-- Answers, solutions and answers.py are untouched, so the previous recomputation still holds. Hash recomputed at the start and the end, same value.
+- L1-04 Reasonableness: 6 m/s : 0.8 m/s² = 7.5 s; the units are now right (before, "6 s : 0.8"). 3 m/s · 7.5 s = 22.5 m, exact value 22.94 m: both fit "about 23 m".
+- Hash the same at start and end. Delta only; captures not opened (text change).

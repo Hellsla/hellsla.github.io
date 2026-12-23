@@ -37,5 +37,10 @@
   ],
   "sim": true,
   "solutions": "all",
-  "image": false
+  "image": false,
+  "prior": {
+    "card:fy6-sahkovirta": "Sähkövirta on varauksen virtausta johtimessa. Sen yksikkö on ampeeri.",
+    "card:fy6-jannite": "Jännite on kahden pisteen välinen suure. Sen yksikkö on voltti.",
+    "card:fy1-mittalaitteen-tarkkuus": "Resoluutio on pienin askel, jonka mittalaite voi näyttää."
+  }
 }

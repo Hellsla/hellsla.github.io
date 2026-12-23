@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 86954175885e3144
+CONTENT-HASH: 7184fb9036e92ada
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig `model`: the first minus sign is clearly smaller and fainter than the second at 390 px; enlarge it if it fits.
+(none)
 
 ## Checked (delta, 2026-12-23)
-- contact-1; page-390-6 (corrected sentence on the area up to take-off).
+- Fresh captures, equipment row: page-390-3, page-1280-2; misconception bullet: page-390-14, page-1280-10.

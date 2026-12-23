@@ -118,8 +118,8 @@
 **Kaava:** $$\begin{aligned} W &= m g h \\ W &= P t \\ P t &= m g h \\ t &= \dfrac{m g h}{P} \end{aligned}$$
 **Muunnokset:** Massa, korkeus ja teho ovat SI-yksiköissä. Siksi aika tulee ensin sekunteina. Lopuksi muunnetaan minuuteiksi: $1\,\text{min} = 60\,\text{s}$.
 **Sijoitus:** $W = 1000\,\text{kg} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 50\,\text{m} = 490\,500\,\text{J}$; $t = \dfrac{490\,500\,\text{J}}{180\,\text{W}} = 2725\,\text{s} = \dfrac{2725}{60}\,\text{min} = 45{,}42\,\text{min}$
-**Vastaus:** $45\,\text{min}$. Vastauksessa on kaksi merkitsevää numeroa, kuten korkeudessa $50\,\text{m}$.
-**Järkevyys:** Paneeli tuottaa tunnissa $180\,\text{W} \cdot 3600\,\text{s} = 648\,\text{kJ}$. Se on enemmän kuin tarvittava $490\,\text{kJ}$. Aika on siis alle tunnin. Suhde $\tfrac{490{,}5}{648} \approx 0{,}76$ tuntia on noin $45\,\text{min}$, kuten tulos. Tämä sopii arkikokemukseen aurinkosähköstä.
+**Vastaus:** $46\,\text{min}$. Laskettu $45{,}42\,\text{min}$ on lyhin riittävä aika. Siksi se pyöristetään ylöspäin.
+**Järkevyys:** Paneeli tuottaa tunnissa $180\,\text{W} \cdot 3600\,\text{s} = 648\,\text{kJ}$. Se on enemmän kuin tarvittava $490\,\text{kJ}$. Aika on siis alle tunnin. Suhde $\tfrac{490{,}5}{648} \approx 0{,}76$ tuntia on noin $45{,}4\,\text{min}$, kuten laskussa. Tämä sopii arkikokemukseen aurinkosähköstä.
 
 ## fy3-2-L1-06
 **Kysytty:** miksi kantava voima ei tee työtä, kun reppua kannetaan vaakasuoraan

@@ -189,9 +189,10 @@ def _da_kulmakerroin(f):
 
 def _da_aariviivat(f):
     K.iaxes(f, r"x", r"y")
-    for x, y in PTS[:5]: f.circle(x, y, 2.8, L, G, 1.3)
-    iline(f, "M12,54 L50,14", O, 2, "4 3"); iline(f, "M12,44 L50,30", Q, 2, "4 3")
-    it(f, 57, 12, r"k_1", "middle", 11, 14); it(f, 57, 31, r"k_2", "middle", 11, 14)
+    for x, y in PTS[:5]:                                   # the error bars ±4,5: the steepest and the gentlest line through all of them
+        iline(f, f"M{x},{y - 4.5} V{y + 4.5} M{x - 2},{y - 4.5} h4 M{x - 2},{y + 4.5} h4", G, 1.2); f.circle(x, y, 2, L, G, 1.2)
+    iline(f, "M12,50.5 L50,12.5", O, 2, "4 3"); iline(f, "M12,40.2 L50,26.6", Q, 2, "4 3")
+    it(f, 57, 11, r"k_1", "middle", 11, 14); it(f, 57, 28, r"k_2", "middle", 11, 14)
 
 
 def _da_st2(f):
@@ -226,7 +227,7 @@ ARIA_KARTTA = ('Tunnistuskaavio: mistä tunnistan, mitä menetelmää käytän? 
                'Poikkeama aina samaan suuntaan: systemaattinen virhe, toisto ei poista sitä. Kuvassa kaikki tulokset ovat samalla puolella oikeaa arvoa x nolla. '
                'Pisteet asettuvat suoralle: sovita suora, y on k x plus b. Kuvassa mittauspisteet ovat lähellä suoraa kuvaajassa. '
                'Kysytään kuvaajan jyrkkyyttä: kulmakerroin luetaan suoran kahdesta kaukana toisistaan olevasta pisteestä, k on delta y jaettuna delta x:llä. Kuvassa on suora ja sen kulmakertoimen kolmio, jonka sivut ovat delta x ja delta y. '
-               'Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. '
+               'Kulmakertoimen epävarmuus: piirrä ääriviivat, epävarmuus on suurimman ja pienimmän kulmakertoimen erotuksen puolikas. Kuvassa pisteiden epävarmuusjanojen kautta kulkee kaksi suoraa, jyrkin k yksi ja loivin k kaksi. '
                'Pisteet muodostavat käyrän: muuta akselin suuretta, esimerkiksi matka ajan neliön funktiona, jolloin kuvaaja on suora. Kuvassa on matka s ajan neliön t toiseen funktiona suorana.')
 
 

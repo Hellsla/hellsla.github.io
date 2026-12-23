@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7e979be5267ff1a4
-SCOPE: delta wording from da32a3af6a2cd795 base 29052af
+CONTENT-HASH: 38345b0bf2e8caa2
 
 ## Blocking
+None.
 
 ## Polish
+- content/en/FY8/fy8-5/exercises/solutions.md:416 — "there are $3$ $2\text{p}$ orbitals" puts two numbers side by side — "the task says there are three $2\text{p}$ orbitals" (carried over).
 
 ## Checked
-- Delta only: `"exact": true` added to answers that are whole counts (orders, dots, electrons, orbitals, levels, transitions); no text, number, unit, tolerance or solution changed.
-- Each flagged answer is a count or an index that cannot sensibly be rounded, so the exact check fits the task and does not make it harder to read.
-- No effect on the learning path, levels, figures, Finnish wording or phone layout; the earlier PASS stands.
-- Language checked: en. Hash 7e979be5267ff1a4 at start and end.
+- Delta: fy8-5-L2-08 "exact": true suits an electron count (10).
+- fy8-5-L1-07 solution now rejects "noise in the measuring device", which matches the wording of that distractor in the task; the reason (every dot is an equally valid result) repairs the misconception.
+- Hash identical at start and end.

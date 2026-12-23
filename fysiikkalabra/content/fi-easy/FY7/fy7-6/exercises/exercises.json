@@ -6,7 +6,10 @@
       "text": "Neodyymimagneetin massa on $40\\,\\text{g}$. Magneetti putoaa pystysuorassa kupariputkessa tasaisella vauhdilla. Kuinka suuri jarruttava voima pyörrevirroista kohdistuu magneettiin?",
       "answer": 0.39,
       "unit": "N",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.04, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
+      ]
     },
     {
       "id": "fy7-6-L1-02",
@@ -23,7 +26,11 @@
       "text": "Pyörrevirtajarru hidastaa $450\\,\\text{kg}$:n vuoristoratavaunua vaakasuoralla radalla. Vaunun vauhti pienenee arvosta $22\\,\\text{m/s}$ arvoon $6{,}0\\,\\text{m/s}$. Muut vastukset jätetään huomiotta. Kuinka paljon energiaa muuttuu jarrun kuparilevyjen sisäenergiaksi? Anna vastaus kilojouleina.",
       "answer": 100,
       "unit": "kJ",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 57.6, "feedback": "Vähensit nopeudet ensin. Laske liike-energia alussa ja lopussa erikseen."},
+        {"value": 108.9, "feedback": "Tämä on liike-energia alussa. Liikkuuko vaunu vielä lopussa?"}
+      ]
     },
     {
       "id": "fy7-6-L1-04",
@@ -31,7 +38,10 @@
       "text": "Magneetin massa on $25\\,\\text{g}$. Se putoaa pystysuorassa alumiiniputkessa tasaisella vauhdilla $0{,}30\\,\\text{m/s}$. Kuinka suurella teholla putken sisäenergia kasvaa? Anna vastaus milliwatteina.",
       "answer": 74,
       "unit": "mW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 7.5, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
+      ]
     },
     {
       "id": "fy7-6-L1-05",
@@ -108,7 +118,10 @@
       "text": "Käämissä on $120$ kierrosta. Kun magneetti työnnetään käämiin, yhden kierroksen läpi kulkeva magneettivuo kasvaa tasaisesti $2{,}5\\,\\text{mWb}$ ajassa $0{,}050\\,\\text{s}$. Kuinka suuri induktiojännite käämiin syntyy?",
       "answer": 6.0,
       "unit": "V",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.05, "feedback": "Laskit vain yhden kierroksen jännitteen. Käämissä kierrokset ovat sarjassa."}
+      ]
     }
   ],
   "level2": [
@@ -119,7 +132,10 @@
       "text": "Magneetti, jonka massa on $20\\,\\text{g}$, pudotetaan $1{,}50\\,\\text{m}$:n pituiseen pystysuoraan kupariputkeen. Magneetti tulee putken alapäästä ulos $10\\,\\text{s}$:n kuluttua. Se putoaa lähes koko matkan tasaisella vauhdilla. Kuinka suurella teholla putken sisäenergia kasvaa putoamisen aikana? Anna vastaus milliwatteina.",
       "answer": 29,
       "unit": "mW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
+      ]
     },
     {
       "id": "fy7-6-L2-02",
@@ -127,7 +143,11 @@
       "text": "Suljetussa käämissä on $200$ kierrosta, ja sen resistanssi on $15\\,\\Omega$. Magneetti työnnetään käämiin. Käämin läpi kulkeva magneettivuo kasvaa tasaisesti nollasta arvoon $3{,}0\\,\\text{mWb}$ ajassa $0{,}20\\,\\text{s}$. Kuinka suuri induktiovirta käämissä kulkee?",
       "answer": 0.2,
       "unit": "A",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 3, "feedback": "Tämä on jännite. Kysytään virtaa. Mihin tarvitset resistanssia?"},
+        {"value": 0.001, "feedback": "Käytit vain yhden kierroksen jännitettä. Käämissä kierrokset ovat sarjassa."}
+      ]
     },
     {
       "id": "fy7-6-L2-03",
@@ -135,7 +155,10 @@
       "text": "Kupariputkessa putoavan $20\\,\\text{g}$:n magneetin vauhti kasvaa aluksi. Pyörrevirroista syntyy magneettiin jarruttava voima, joka on verrannollinen magneetin vauhtiin: $F_\\text{j} = k v$, missä $k = 1{,}3\\,\\tfrac{\\text{N}\\cdot\\text{s}}{\\text{m}}$. Mihin arvoon magneetin vauhti lopulta asettuu?",
       "answer": 0.15,
       "unit": "m/s",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.01538, "feedback": "Unohdit putoamiskiihtyvyyden $g$. Massa ei ole voima. Miten paino lasketaan?"}
+      ]
     },
     {
       "id": "fy7-6-L2-04",
@@ -143,7 +166,10 @@
       "text": "Junan pyörrevirtajarru kohdistaa junaan $60\\,\\text{kN}$:n jarruttavan voiman, kun junan vauhti on $250\\,\\text{km/h}$. Kuinka suurella teholla jarru muuttaa junan liike-energiaa jarrun ja kiskon sisäenergiaksi tällä hetkellä? Anna vastaus megawatteina.",
       "answer": 4.2,
       "unit": "MW",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 15, "feedback": "Tarkista nopeuden yksikkö."}
+      ]
     },
     {
       "id": "fy7-6-L2-05",
@@ -309,7 +335,10 @@
       "text": "Fysiikan tunnilla $20\\,\\text{g}$:n magneetti pudotetaan $50$ kertaa peräkkäin $1{,}00\\,\\text{m}$:n pituisen pystysuoran kupariputken läpi. Joka kerta se tulee alapäästä ulos vauhdilla $0{,}15\\,\\text{m/s}$. Putken massa on $0{,}35\\,\\text{kg}$. Kuparin ominaislämpökapasiteetti on $385\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Kuinka paljon putken lämpötila nousee, jos lämpöä ei siirry ympäristöön?",
       "answer": 0.073,
       "unit": "K",
-      "tolerance": 0.02
+      "tolerance": 0.02,
+      "mistakes": [
+        {"value": 0.001454, "feedback": "Tämä on yhden pudotuksen lämpeneminen. Montako kertaa magneetti pudotetaan?"}
+      ]
     },
     {
       "id": "fy7-6-L3-02",

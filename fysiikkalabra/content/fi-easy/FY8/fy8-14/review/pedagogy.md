@@ -1,17 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: c73239ed5cba5398
+CONTENT-HASH: c9b8b613e21a624c
 
 ## Blocking
-(none)
 
 ## Polish
-- inquiry.json calc — "kasvaimen keskipisteestä" for the line share reads as one tumour; with two tumours the share now counts lines near either, so "jommankumman kasvaimen" would say it.
-- The earlier Polish items stand.
+- lang/fi-easy.json:2749 — "Kasvainta ei ole. Siksi merkkiaine on jakautunut tasaisesti" turns the evidence round. — "Merkkiaine on jakautunut tasaisesti: kasvainta ei ole."
 
 ## Checked
-- Judged the changes since the last PASS: Am-241 half-life 433 a, the photon energy ratio 150 000–300 000, and the sim.js share reading (any tumour).
-- The range matches visible photons of about 1.7–3.3 eV against 511 keV and supports the same point about rejecting scattered photons.
-- The share change affects only the two-tumour case. Predictions 1–2 and Koe use one tumour, so the quoted values (32 % at N = 200) and the refutation stay valid.
-- The reading now agrees with the distance reading, which already used the nearest tumour.
-- 433 a is consistent in the lesson and the exercise set; the "about 2 % in ten years" conclusion holds.
-- No answer is disclosed earlier; figures and activities are otherwise unchanged.
+- Judged as the change since the last figure review (git diff): two lines in figures.py and five new prior-knowledge lines in meta.json; lesson.md, inquiry.json and exit ticket not in the diff.
+- The prior-knowledge lines are short, plain and relevant; they give no answer to a prediction.
+- The changed X-ray figure is shared with the Finnish version and was viewed there at 390 px.

@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 82f36f1570996348
+CONTENT-HASH: 5ff755fb95f10bcf
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json hook — the sentence pairs *pääsateenkaareksi* with *sivukaareksi* — use a parallel pair, e.g. "Kirkkaampaa kaarta sanotaan pääkaareksi ja himmeämpää sivukaareksi", with the question changed to match.
 
 ## Checked
-batch delta review: fi-easy sim-390 (default state) and the sim.js diff; the null values reach only simState, the readout uses them only when both rays leave the prism, so nothing visible changes. Hook wording *sivukaari* matches the lesson text.
+- theory-1280-1…5: text, table, figures and photos, layout intact.
+- Text only in wrong-answer feedback or closed boxes was read from the diff, not seen in a capture.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

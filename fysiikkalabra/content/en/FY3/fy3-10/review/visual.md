@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 014c0a014622b09b
+CONTENT-HASH: 589353c33ab5fef2
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas at 390 px — the labels (slow/fast legend, "hit on the wall", axis ticks) are small, as before; the new shading does not reduce their contrast. No change asked.
+- [Minor] lessons/FY3/fy3-10/sim.js (sim-390, sim-t50-390, sim-t100-1280): decimal commas (1,00; 1,4 s; axis 0,5) on the English page. Known issue, handled in a separate pull request.
+- [Minor] content/en/FY3/fy3-10, experiment table header (exp-exp-1-390-2): "number of par-ticles" breaks mid-word. Use a shorter header.
 
 ## Checked
-- Delta: only sim.js drawing changed (pale backdrop, cylinder shadow and bolts, lit-sphere particles, gauge bevel, bar card). Text, formulas and figures unchanged.
-- Opened fy3-10-sim-1280, sim-t100-1280, lab-1280 (sim beside the experiments) and sim-t50-390 (phone). Particles read as spheres in the speed colours, the wall flashes and the dashed 1,0 line stay clear, the gauge, bar and labels are not clipped or overlapped, the layout around the canvas is intact.
+- Delta: sim-390 ("measurement settling…", no number shown), sim-t50-390, sim-t100-1280 (value returns after settling).
+- exp-exp-1-390-2 (table and Record intact). The refusal of a row while settling is behaviour, not visible in a still.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b5a975b864472d94
+CONTENT-HASH: f923c8296a78c885
 
 ## Blocking
 
 ## Polish
-- [Minor] fig-2…5 (opt-radius) — the dashed grey semicircle (original path) is explained only in the aria-label — say it in the prompt or label it.
-- [Minor] fig-2…5 — the field marks have irregular holes, so the uniform field looks patchy — draw a regular grid behind the arcs.
+- [Minor] lesson.md, Kaava-kappale — "Kierrosaika on radan pituus jaettuna vauhdilla." tulee säteen selityksen perään ilman siltaa, eikä sanaa "kierrosaika" selitetä — kirjoita omaksi kappaleeksi: "Kierrosaika on aika, joka kuluu yhteen kierrokseen. Se on radan pituus jaettuna vauhdilla."
 
 ## Checked
-- delta: fig-2…5-390, stage-ennusta-390-2, open-ennusta-1280-1: "rako" and "ilmaisin" whole in all four options; radii r/2, r, 2r, 4r read correctly.
+- Delta: theory-1280-1, -2 ja -3 (revontulikuvateksti, elektronisuihkukuva, Kierrosaika-lause, r-kuvaaja), stage-herata-390.
+- Pohjatiedot-rivit ja elektronisuihkukuvan vaihtoteksti arvioitu lähteestä. Leikkautumista tai ylivuotoa ei näy avatuissa kuvissa.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

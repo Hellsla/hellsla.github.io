@@ -22,7 +22,7 @@
 **Annettu:** kuvaaja, jossa kävelijän paikka $s$ on ajan $t$ funktiona suora viiva origosta; liike jatkuu tasaisena kuvaajan ulkopuolella; matka $s = 150\,\text{m}$
 **Kysytty:** aika $t$ sekunteina, kun matka on $150\,\text{m}$
 **Periaate:** Suora viiva origosta tarkoittaa tasaista liikettä. Viivan kulmakerroin on nopeus. Kun nopeus tunnetaan, aika saadaan jakamalla matka nopeudella. Näin saa ajan myös kuvaajan ulkopuolella.
-**Kuvaajan lukeminen:** Viiva kulkee ruudukon risteyksen kautta, jossa $t_1 = 0\,\text{s}$ ja $s_1 = 0\,\text{m}$ (origo). Se kulkee myös risteyksen kautta, jossa $t_2 = 8\,\text{s}$ ja $s_2 = 20\,\text{m}$. Muut risteykset ovat esimerkiksi $(4\,\text{s};\,10\,\text{m})$ ja $(10\,\text{s};\,25\,\text{m})$. Lukema on tarkka ruudukosta. Siksi vastauksen hyväksytään poikkeavan korkeintaan $3\,\%$.
+**Kuvaajan lukeminen:** Viiva kulkee ruudukon risteyksen kautta, jossa $t_1 = 0\,\text{s}$ ja $s_1 = 0\,\text{m}$ (origo). Se kulkee myös risteyksen kautta, jossa $t_2 = 8\,\text{s}$ ja $s_2 = 20\,\text{m}$. Muut risteykset ovat esimerkiksi $(4\,\text{s};\,10\,\text{m})$ ja $(10\,\text{s};\,25\,\text{m})$. Lukema on tarkka ruudukosta. Siksi hyväksytään vastaus, joka poikkeaa enintään $3\,\%$.
 **Kaava:** $$\begin{aligned} v &= \dfrac{\Delta s}{\Delta t} \\ s &= vt \\ t &= \dfrac{s}{v} \end{aligned}$$
 **Muunnokset:** Ei tarvita. Matka on metreinä ja aika sekunteina.
 **Sijoitus:** $v = \dfrac{20\,\text{m} - 0\,\text{m}}{8\,\text{s} - 0\,\text{s}} = 2{,}5\,\dfrac{\text{m}}{\text{s}}$ ja $t = \dfrac{150\,\text{m}}{2{,}5\,\frac{\text{m}}{\text{s}}} = 60\,\text{s}$
@@ -224,7 +224,7 @@ Kuvaajassa A suora nousee. Silloin paikka kasvaisi ja kävelijä menisi poispäi
 
 ## fy1-5-L2-09
 **Kysytty:** kävelyyn kuluvan ajan $t$ suuruusluokka sekunteina.
-**Periaate:** Tasaisessa liikkeessä matka on vauhti kertaa aika, $s = vt$. Siksi aika on matka jaettuna vauhdilla. Kävely on tasaista eikä taukoja ole. Suuruusluokan arvioon riittää oikea kymmenen potenssi.
+**Periaate:** Tasaisessa liikkeessä matka on vauhti kertaa aika, $s = vt$. Siksi aika on matka jaettuna vauhdilla. Kävely on tasaista eikä taukoja ole. Suuruusluokan arvioon riittää oikea kymmenpotenssi.
 **Mallivastaus:** Aika saadaan matkasta ja vauhdista. Lasku tehdään vaihe vaiheelta.
 **Oletukset.** Matka $s = 180\,\text{km}$ (annettu). Tavallinen kävelyvauhti on $v \approx 5\,\text{km/h}$ (arkikokemus: noin viisi kilometriä tunnissa, järkevä väli $4\ldots6\,\text{km/h}$).
 **Muunnos.** $1\,\text{h} = 3600\,\text{s}$, joten $36\,\text{h} = 36 \cdot 3600\,\text{s}$.

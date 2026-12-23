@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f32e2283409f1d1b
-SCOPE: delta added-exercise from 1ace0703ffbec0e1 base 86e9f24666d2
+CONTENT-HASH: 1e7a62dd4c99b1a1
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] solutions.md fy4-6-L1-10, Closer calculation: the aligned block ends in a stray comma ("≈ 490 N,") because the sentence continues "that is ..."; end the block with a full stop or fold the sentence.
+(none)
 
 ## Checked
-- Added exercise fy4-6-L1-10: opened fy4-6-open-exercises-1280-10.png and -11.png (choices, feedback colours, full solution, reasonableness). Typography, units in LaTeX, layout fine; the set still reads as one.
+- Delta: own 390 px capture of card 8-10 (fy4-6-L1-10) from the built en preview, hint and solution open (not screenshot.py).
+- F_μ0 = μ0 N renders with its subscript and matches the chapter's notation; rest of the solution intact.
+- No KaTeX errors, page width 390 px. Other cards and 1280 px not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

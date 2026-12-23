@@ -1,20 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: cc94f8cb8852a727
+CONTENT-HASH: 10585f6d8af25412
 
 ## Blocking
+None.
 
 ## Polish
-- s3 b: the `graph_read` detail says the intercept is read "sovitetulta suoralta", but Hyväksytään myös also accepts $d$ from $\sqrt{R_{r_1}/R_{r_2}}$ of two distant data points (2,0 and 20 cm give $1{,}27\,\text{cm}$, inside the band). Add that route to the criterion so the two agree.
-- Carried from earlier rounds: also mark $(2{,}0;\ 1{,}86)$ in the s3 b figure; say that s3 d's $36\,\text{cm}$ is extrapolated beyond the data; s5 d criteria 3 and 4 overlap; s2 c "satoja miljoonia kilogrammoja": the actual figure is $1{,}8 \cdot 10^{8}\,\text{kg}$.
+- solutions.md:320 and 348 (s3 c, carried) — Kysytty still lists "epävarmempi piste", and a common mistake concerns naming it, although the task no longer asks which point is more uncertain. Kysytty also leaves out the other cause of uncertainty and its effect, which the task now asks for.
+- s3 b tick 4 detail (carried) — describes only the fitted line; the tick also accepts the ratio of two distant points.
 
 ## Checked
-- The hash was cc94f8cb8852a727 at the start and at the end. Full review (round 2). The only content change since round 1 is the s3 Yleisiä virheitä line.
-- **The round-1 finding is fixed.** From the task data, $1/\sqrt{R}$ is $3{,}609$ at 5,0 cm and $4{,}101 \cdot 10^{-2}\,\sqrt{\text{min}}$ at 6,0 cm. That gives slope $0{,}492$ per cm and $d = 3{,}609/0{,}492 - 5{,}0 = 2{,}34\,\text{cm}$, so "$d \approx 2{,}3\,\text{cm}$" is right. It is clearly off the fitted $1{,}31\,\text{cm}$, so the example makes its point. The other neighbouring pairs give 1,31, 1,07, 0,47, 2,11, −0,85, 1,68 and 3,37 cm.
-- One script recomputed every number from the task data with my own formulas:
-  - s1: 2,223 and 1,968 eV; 295,9 nm; 1193; 1107 nm; 0,827 eV.
-  - s2: $\Delta m = 0{,}006005\,\text{u}$, 5,594 MeV, $2{,}232 \cdot 10^{15}\,\text{Bq}$, 3,523 kg, 4,231 kg, 83,3 %, 0,568 W/g, 1791 W, 98,5 W, 0,160, $5{,}10 \cdot 10^{7}$, 0,566 mSv (0,556 with $E_\alpha = 5{,}5\,\text{MeV}$).
-  - s3: the $R$, $Rr^2$ and $1/\sqrt{R}$ tables. Least squares gives $d = 1{,}31$; the solution's line points give $1{,}30$; $K = 31\,506$; 36,2 cm; 0,23 and 0,27 µSv/h; 13,9 %; 6 %.
-  - s4: 0,782 MeV, 7,16, 0,8575, 135,1 s, 0,735, 270,5 s, 14 % and 26 %.
-  - s5: 7,165, 1,364, 3,67 %, 3,49 a, $4{,}73 \cdot 10^{17}\,\text{J}$, 5,77 t, 82 988 half-lives.
-  - All agree with answers.py, the text and the tolerances.
-- Physics, models and their conditions, scope (FY8), units, rounding reasons and the accepted methods are as in round 1. The rubric points add up (practice.py check OK, 84 points).
+- Delta review: judged only the change since my last report (3568948ee3859f74), the question text of s3 c. The diff shows no other change in tasks.json, solutions.md, answers.py or figures.py; the rest was judged in the earlier reviews.
+- The earlier blocking item is fixed. The task now asks for everything the three ticks require: the uncertainty of both net rates (tick 1), another cause and how it affects the count rate (tick 2), and improvements for far and near points with reasons (tick 3, "Perustele").
+- The new text is the wording of row 885 in docs/hyvaksynnat.md on branch origin/claude/b873-884-kirjaus. That row is not on main yet.
+- The model answer covers all of it: the distance error and its effect on the rate, longer counting with its reason, and a stand for the near points.
+- s3 c recomputed: net rates 3026 and 72 1/min; √94/71.6 = 13.5 % (13.9 % with the background's 2.1 1/min), so "noin 14 %"; √3048/3026 = 1.8 %; 1 mm at 3.3 cm changes the rate by about 6 %; four times the counting time halves the relative variation.
+- Points are unchanged (3 in s3 c); practice.py check: OK, 84 points. The hash was the same at the start and the end.

@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 7ac25460a754c064
+CONTENT-HASH: 574c3b0fd8089813
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta round 1 (work queue 8g, Formula step rewritten as basic law, derived formula, symbolic simplification): hash identical at start and end.
-- 16 Formula steps re-derived (equilibrium $\Sigma F = 0$ to $F = mg$, $P = Fv = mgv$, $e = N\,\Delta\Phi/\Delta t$, $I = N\Delta\Phi/(R\Delta t)$, $F = (Bl)^2 v/R$, terminal speed $k = mg/v_\text{t}$, energy balance to $\Delta T$): algebra correct.
-- English against Finnish by script: every Formula step's LaTeX is identical to the Finnish `**Kaava:**` once the subscripts are translated (only `text{}` labels differ, e.g. käämi/coil, ka/AVG, raja/limit); no Finnish subscript is left in the English set.
-- Every number in every solution section is the same multiset as in the Finnish one (decimal comma normalised); exercises.json ids, numeric answers, tolerances and figures unchanged and equal to Finnish.
-- The other changed lines are paragraph splits only: removed and added text identical after whitespace normalisation.
-- Substitutions, answers and rounding unchanged from the version passed, so the earlier recomputation stands.
+- Delta review: only the diff and what it touches were judged. Hash identical at the start and the end.
+- L2-04: the claim that the braking force also falls is gone. "The power falls as the speed falls: P = Fv" holds for an eddy-current brake below and above its critical speed. The answer 4.17 MW is right (hundreds of heaters of 6-10 kW).
+- L2-02, value 0.001: 0.015 V / 15 ohm = 0.001 A, so "you used the voltage of one turn only" now names the right error.
+- All 11 `mistakes` values in 9 tasks recomputed in one script from the task text: each is the result of the error its feedback names, and none is within the tolerance of the right answer. The 9 answers agree within 1.5 %.
+- Both Polish items of the previous report are settled.

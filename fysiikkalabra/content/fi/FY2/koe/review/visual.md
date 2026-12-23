@@ -1,21 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 847b6eabc221dbae
+CONTENT-HASH: 4357f7192cb6de92
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] tasks.json fy2-k6 c and its criterion — "Loppu vaje" is a split compound — "Loppuvaje".
-- [Minor] fy2-k4 a) graph — tick labels are small on a phone and the x axis says only "kk" — larger text, "kuukausi".
-- [Minor] fy2-k4 b) Järkevyys — "900 kWh kilowattia kohti" is terse — "noin 900 kWh huipputehon kilowattia kohti vuodessa".
-- [Minor] fy2-k6 b) Sijoitus — the house count (≈ 4600) has no lead-in — add "Talojen määrä:".
-- [Minor] fy2-k2 c) — "hinta" is split from "= 42,7 kWh · …" — set it as one formula.
+- [Minor] tasks.json fy2-k6 c criterion (carried) — "Loppu vaje" is a split compound — "Loppuvaje".
 
 ## Checked
-- Full review: all page-390 tiles 1–52 (every part and box open), so every monivalinta option at phone width.
-- page-1280-1..3, fig-1-390.
-- Not opened: other 1280 tiles and stage captures (same content).
-- Lengthened options (a, b) and the reworded fy2-k4 text wrap cleanly; no clipping or overflow.
+- Delta: fy2-k5 b Kysytty/Find line at 390 px and 1280 px (own captures, ?ratkaisut=1) wraps cleanly, no clipping or overflow. The earlier polish on this line is resolved.
+- Not re-opened: the rest of the exam; earlier findings carried over.
 
 ## Scores
 illustrations 3 · typography 4 · Finnish 4 · accessibility 4

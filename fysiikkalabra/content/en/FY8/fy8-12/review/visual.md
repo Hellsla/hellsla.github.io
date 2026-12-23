@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2d9180d3e7f7f383
+CONTENT-HASH: c829b8e1097e62a5
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas — the colour key still lives only in the closed How to use box (carried over).
-- [Minor] sim canvas, 390 px — the gradient trails behind alpha and beta particles are only a few pixels wide and fade; they add little at phone size. Optional.
+- [Minor] figure vuorovaikutukset and the interaction table — the electron-mass subscript is upright in the figure and italic in the table (m_e) — use the upright form in both.
+- [Minor] figure gm (carried; for science) — the wire crosses the right end wall with no insulator drawn.
 
 ## Checked
-- Diff read in full: only the sim's drawing code changed (gradients, soft shadows, shaded particles, trails, glow). Labels, colours' roles and physics are untouched.
-- Opened fy8-12-sim-t25-1280 and fy8-12-sim-t100-390: the bench, source holder, GM tube, counter and gamma photons render cleanly. The white halo keeps the photons legible on the tube and holder. Labels and N, t readouts are unclipped, and the layout and controls survived.
-- Opened docs/audits/2026-12-19-sim-grafiikka-fy8/fy8-12-ennen-jalkeen.png (Finnish page, 360, 390 and 1280 px, before and after): the alpha (purple), beta (blue) and gamma (orange) particles with their trails, the plates, the paper and the avalanche glow are clearer than before. Colours stay distinct, the particles are not mistaken for labels, and nothing overlaps.
-- Not opened: the other contact sheets and the exercise captures. The diff does not touch them.
-- Captures match hash 2d9180d3e7f7f383.
+- Delta: new hero, redrawn Geiger–Müller figure with moved labels, new three-interactions figure with its lead-in sentence, added figure translations.
+- Opened hero-1280, gm-1280, gm-360, vv-1280, vv-360 and ctx-360 (preview page).
+- Pictures match their descriptions; labels legible at 360 px with no overlaps; electron arrows blue, positron red; no KaTeX errors or horizontal overflow.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 4
