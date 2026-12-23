@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 5ca4c53b3858fce1
+CONTENT-HASH: 11e5e1943d026ef4
 
 ## Blocking
 None.
@@ -12,6 +12,7 @@ None.
 - Ennen/jälkeen-kuva T1 avattu (fi) ja uusi kaavio renderöity 350 px:n leveydellä tällä kielellä KaTeXilla: silmukka- ja sisäisen resistanssin korteissa $E$ ja $R_\text{s}$ mahtuvat, ei päällekkäisyyksiä tai leikkautumista, nuolenkärjet ja viivat ehjät. `units.py figures --check`: ajan tasalla. aria-label vastaa kuvaa.
 - Tekstit: virhearvo 0,6114 (ei näkyvää tekstiä), ”runsaan sadan watin teho” (en: somewhat over a hundred watts). Vanhaa merkintää $\varepsilon$ tai $r$ ei jäänyt jaksoon.
 - Muut muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
+- Toinen delta f4a2cd24..0b27a439, vain lähdetekstistä (ei renderöintiä): virhearvo 0,5203 palautettu 0,6114:n rinnalle; palaute, desimaalierotin, $-merkinnät ja JSON kunnossa. Aiemmin kirjattu kaavion tarkastus koskee edelleen samaa kuvaa (unit.md ei muuttunut).
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

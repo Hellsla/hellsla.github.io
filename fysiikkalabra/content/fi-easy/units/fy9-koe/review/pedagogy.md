@@ -1,11 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 80e661aefd37ed10
+CONTENT-HASH: 29f7de5546b25c5f
 
 ## Blocking
 none
 
 ## Polish
-1. sovella/tasks.json s2 a ja solutions.md: "noin 0,5–3 Ω, joten se erottuu kosketusresistanssista" on perusteluna heikko, koska kosketusresistanssi on noin 0,4 Ω eli samaa luokkaa kuin lyhin lanka. fi-easyssä "erottua" ja "erotuskyky" samassa virkkeessä voivat sekoittua.
+none
 
 ## Checked
-Delta 2026-12-23 (7ab19d66..f4a2cd24). s2 a: pisteytyskohta, periaate ja mallivastaus ovat keskenään yhtäpitävät; vanhaa "muutaman ohmin" -ilmausta ei jää. Virheellinen väite "selvästi suurempi kuin kosketusresistanssi" on poistunut.
+Delta 2026-12-23 (7ab19d66..f4a2cd24). s2 a: pisteytyskohta, periaate ja mallivastaus ovat keskenään yhtäpitävät; vanhaa "muutaman ohmin" -ilmausta ei jää. Virheellinen väite "selvästi suurempi kuin kosketusresistanssi" on poistunut. Toinen delta (f4a2cd24..0b27a439): s2 a:n pisteytyskohta ja periaate sanovat nyt, että langan resistanssi on suurempi kuin kosketusresistanssi (0,50 Ω > noin 0,4 Ω). Lause on ymmärrettävä, ja aiempi Polish-huomio on korjattu.
