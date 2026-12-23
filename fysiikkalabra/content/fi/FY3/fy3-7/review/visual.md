@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 998b0187972a2b6e
+CONTENT-HASH: db72d0f4ff1e0637
 
 ## Blocking
 
 ## Polish
-- [Minor] lesson.md triple-point sentence — "kiinteä, neste ja kaasu" reads incomplete — "kiinteä aine, neste ja kaasu".
-- [Minor] inquiry.json practice intro — "veden $c_\text{v} = \ldots$" gives a bare symbol beside named quantities — "veden ominaislämpökapasiteetti $c_\text{v} = 4190\,\text{J/(kg}\cdot\text{K)}$".
 
 ## Checked
-- batch delta review: figures and sim-390 (contact grid), theory-1280 (triple point beside phase diagram), stage-sovella, stage-exercises-390-1, fig-row-1280; diff read in source. Answered choice feedback in the changed tasks is not shown in the captures: judged from source.
+- Delta: the "find the error" feedback (inquiry.json, activity virhe), split into two inline formulas.
+- review/shots/fy3-7-stage-sovella-390-2.png: page layout intact; the card is in the closed optional box, so no review capture shows the feedback.
+- Extra read-only element captures from the built preview page, saved in the scratchpad (vis-fy37/), feedback opened: opened fi-360.png, fi-1280.png. The line wraps before the approximation sign, nothing is clipped, KaTeX renders, no horizontal overflow.
+- Measured at 360 and 390 px: both formulas fit the feedback box; only at 360 px the first uses the house narrow-phone size (16 px).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 5
