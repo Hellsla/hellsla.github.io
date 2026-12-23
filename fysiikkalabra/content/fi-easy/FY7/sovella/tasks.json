@@ -649,7 +649,7 @@
           "id": "e",
           "kind": "calc",
           "points": 3,
-          "text": "Suojaikkunan kalvo on suunniteltu niin, että ikkuna heijastaa mahdollisimman vähän levyn spektrin huipun aallonpituudella (a-kohta), kun valo tulee kohtisuoraan. Kuinka paksu on ohuin kalvo, joka toimii näin? Asentaja huomaa, että ikkunasta heijastuu päivänvalossa vihertävää valoa. Hän epäilee, että kalvo on väärä. Arvioi epäilyä.",
+          "text": "Suojaikkunan kalvo on suunniteltu niin, että ikkuna heijastaa mahdollisimman vähän aihion spektrin huipun aallonpituudella (a-kohta), kun valo tulee kohtisuoraan. Kuinka paksu on ohuin kalvo, joka toimii näin? Asentaja huomaa, että ikkunasta heijastuu päivänvalossa vihertävää valoa. Hän epäilee, että kalvo on väärä. Arvioi epäilyä.",
           "answer": {
             "value": 362,
             "unit": "nm",
