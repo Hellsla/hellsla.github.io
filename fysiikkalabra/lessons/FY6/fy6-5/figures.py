@@ -286,3 +286,28 @@ REUSE = {
     "ex-branch": "safe: 6,0 V source with 20 and 30 ohm in parallel, ammeter reading unknown",
     "ex-branch2": "safe: 12 V source, ammeter 0,20 A, R1 = 40 ohm, then 60 ohm in parallel with an unknown R3",
 }
+
+
+# --- task figures (teacher B 725): only the given situation ---
+def task_lamps():
+    f = Fig("fy65-task-lamps", 330, "Kytkentäkaavio: 12 V:n jännitelähde, plusnavasta lähtevässä johdossa 20 ohmin vastus ja sen jälkeen "
+            "haarautumispiste, josta kaksi 60 ohmin lamppua on kytketty rinnan takaisin miinusnapaan. Miinusnavan potentiaali on 0 V.")
+    def line(*p):
+        f.add('<polyline points="' + " ".join(f"{x},{y}" for x, y in p) + f'" fill="none" stroke="{INK}" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>')
+    line((110, 157), (110, 60), (480, 60), (480, 270), (110, 270), (110, 173)); line((340, 60), (340, 270))
+    f.line(84, 157, 136, 157, INK, 3); f.line(97, 173, 123, 173, INK, 7)
+    f.rect(190, 48, 72, 24, WHITE, INK, 3)
+    for x in (340, 480):
+        f.circle(x, 165, 22, WHITE, INK, 3)
+        d = 15.5
+        f.line(x - d, 165 - d, x + d, 165 + d, INK, 2.5); f.line(x - d, 165 + d, x + d, 165 - d, INK, 2.5)
+    f.circle(340, 60, 6, INK); f.circle(340, 270, 6, INK); f.circle(110, 270, 6, INK)
+    f.tex(76, 148, r"+", "end", w=20)
+    f.tex(76, 184, r"-", "end", w=20)
+    f.tex(136, 165, r"12\,\text{V}", "start", w=80)
+    f.tex(226, 30, r"20\,\Omega", "middle", w=90)
+    f.tex(310, 165, r"60\,\Omega", "end", w=80)
+    f.tex(512, 165, r"60\,\Omega", "start", w=80)
+    f.tex(110, 300, r"0\,\text{V}", "middle", w=70)
+    return f.svg()
+FIGURES["task-lamps"] = task_lamps

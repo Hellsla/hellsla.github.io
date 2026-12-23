@@ -349,3 +349,30 @@ REUSE = {
     "opt-rise": "safe: one option of prediction 1 (four (I, U) graphs of a new AA battery on identical axes), no verdict",
     "opt-cliff": "safe: one option of prediction 1 (four (I, U) graphs of a new AA battery on identical axes), no verdict",
 }
+
+
+# --- task figures (teacher B 725): only the given situation ---
+def task_cells():
+    f = Fig("fy68-task-cells", 320, "Kytkentäkaavio: kolme paristoa sarjassa ja lamppu yhdessä silmukassa. Jokaisen pariston lähdejännite on "
+            "1,5 V ja sisäinen resistanssi 0,25 ohmia. Vasemmanpuoleisen ja oikeanpuoleisen pariston plusnapa on oikealle, "
+            "keskimmäisen vasemmalle. Lampun resistanssi on 4,0 ohmia.")
+    wire(f, (78, 90), (30, 90), (30, 250), (570, 250), (570, 90), (522, 90))
+    for x0, right in ((78, True), (236, False), (394, True)):
+        outline(f, x0 - 8, 52, 144, 76)
+        cx, rx = (x0 + 40, x0 + 96) if right else (x0 + 88, x0 + 32)
+        a, b = sorted([cx - 7, cx + 7])
+        ra, rb = rx - 24, rx + 24
+        if right: wire(f, (x0 - 8, 90), (a, 90)); wire(f, (b, 90), (ra, 90)); wire(f, (rb, 90), (x0 + 136, 90))
+        else:     wire(f, (x0 - 8, 90), (ra, 90)); wire(f, (rb, 90), (a, 90)); wire(f, (b, 90), (x0 + 136, 90))
+        long_x, short_x = (b, a) if right else (a, b)
+        f.line(long_x, 68, long_x, 112, INK, 3); f.line(short_x, 79, short_x, 101, INK, 7)
+        resistor(f, rx, 90, length=48, width=22)
+        f.tex(long_x + (14 if right else -14), 68, r"+", "middle", w=20)
+    for x0 in (214, 372): wire(f, (x0, 90), (x0 + 14, 90))
+    f.tex(300, 24, r"\text{jokainen: }1{,}5\,\text{V},\ 0{,}25\,\Omega", "middle", w=380)
+    f.circle(300, 250, 22, WHITE, INK, 3)
+    d = 15.5
+    f.line(300 - d, 250 - d, 300 + d, 250 + d, INK, 2.5); f.line(300 - d, 250 + d, 300 + d, 250 - d, INK, 2.5)
+    f.tex(300, 296, r"4{,}0\,\Omega", "middle", w=90)
+    return f.svg()
+FIGURES["task-cells"] = task_cells

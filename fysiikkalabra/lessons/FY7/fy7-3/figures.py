@@ -387,3 +387,18 @@ REUSE = {
     "coil-dims": "safe: a coil with N, l, I and B labelled, no values",
     "coil-fit": "safe: example data B against I in a coil (six points and a fitted line), slope not written",
 }
+
+
+# --- task figures (teacher B 725): only the given situation ---
+def task_two_wires():
+    f = Fig("fy73-task-wires", 320, "Kaavakuva: kaksi pitkää yhdensuuntaista suoraa johdinta 10 cm:n etäisyydellä toisistaan. "
+            "Vasemman johtimen virta on 4,0 A ja oikean 6,0 A, ja virrat ovat samansuuntaiset.")
+    for x, t in ((180, r"4{,}0\,\text{A}"), (420, r"6{,}0\,\text{A}")):
+        f.line(x, 30, x, 240, COPPER, 8, cap="round")
+        f.arrow(x + 24, 170, x + 24, 90, CURRENT, 3, 14)
+        f.tex(x + 38, 130, t, "start", CURRENT, w=90)
+    f.arrow(300, 274, 184, 274, INK, 2, 12); f.arrow(300, 274, 416, 274, INK, 2, 12)
+    f.line(180, 254, 180, 290, INK, 1.5); f.line(420, 254, 420, 290, INK, 1.5)
+    f.tex(300, 300, r"10\,\text{cm}", "middle", w=90)
+    return f.svg()
+FIGURES["task-two-wires"] = task_two_wires
