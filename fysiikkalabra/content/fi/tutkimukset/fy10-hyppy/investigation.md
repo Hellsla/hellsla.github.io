@@ -202,12 +202,16 @@ Voit käyttää esimerkiksi tällaisia taulukoita. Ensimmäiseen kirjaat kuvaaja
 | 1. | | |
 | 2. | | |
 | 3. | | |
+| 4. | | |
+| 5. | | |
 
 | Hyppy | $v_0\ (\text{m/s})$ | $h_\text{imp}\ (\text{m})$ | $h_\text{lento}\ (\text{m})$ |
 |---|---|---|---|
 | 1. | | | |
 | 2. | | | |
 | 3. | | | |
+| 4. | | | |
+| 5. | | | |
 
 Lue paino $G$ keskiarvona siltä ajalta, jolloin hyppääjä seisoo paikallaan ennen hyppyä; sitä ei tarvitse kirjata taulukkoon. Rajaa pinta-alan laskeminen niin, että se alkaa juuri ennen kuin voima alkaa muuttua ja päättyy irtoamishetkeen, jolloin lukema putoaa nollaan. Lentoaika on irtoamishetken ja alastulohetken välinen aika.
 

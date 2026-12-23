@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 51cbc644090175ea
+CONTENT-HASH: e1518bcb8be6e24d
 
 ## Blocking
 
@@ -7,8 +7,8 @@ None.
 
 ## Polish
 
-None.
+- investigation.md, guided box (teacher decides, wording is approved): "mieluiten suuttimen koolla" could be put in parentheses so it does not read as preferring flow over height.
 
 ## Checked (delta, 2026-12-23)
 
-Newest edits (nozzle wording, separate paragraph, five values of the varied quantity) read with the whole box.
+The tap sentence now follows "Pidä toinen niistä ja kuorma vakiona.", so "niistä" refers to flow and height (earlier polish item resolved); the paragraph reads consistently.
