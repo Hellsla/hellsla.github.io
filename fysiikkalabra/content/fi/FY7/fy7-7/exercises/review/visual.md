@@ -1,14 +1,14 @@
-VERDICT: FAIL
-CONTENT-HASH: 13f7ceb1e3bd9142
+VERDICT: PASS
+CONTENT-HASH: 8d920b6ac39b93ba
 
 ## Blocking
-- [Major] exercises.json, mistake feedback of 7-19 (value 40) and 7-22 (value 113.7) — "Tämä on huippuarvo tai käyttää sitä sellaisenaan. Kysytty suure lasketaan tehollisarvoista." is broken Finnish: the result "Tämä" cannot "use" anything, and "sitä" has no clear referent. A student who has just made the mistake cannot tell what went wrong. Write: "Laskit tehon huippuarvoilla. Keskimääräinen teho lasketaan tehollisarvoista."
 
 ## Polish
 
 ## Checked
-- contact-6 (level 1 end and level 2 solutions) and open-exercises-L3-1280-5 (7-21 Periaate, new wording: fluent, maths renders, nothing clipped).
-- The new mistake feedback appears only after a wrong entry and is in no capture: judged from the source; inquiry.js typesets feedback containing maths.
+- Delta. The earlier Major (7-19 value 40, 7-22 value 113.7) is fixed: the new feedback says plainly that the peak value was used and that average power uses rms values.
+- contact-7 (level 3, 7-18 to 7-22: layout intact, maths renders, nothing clipped) and open-exercises-L3-1280-5 at full size (7-21 Principle, the changed wording reads well).
+- The other added mistake feedback in the diff was read in the source: clear and in one voice. Feedback appears only after a wrong entry, so no capture shows it.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 3 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
