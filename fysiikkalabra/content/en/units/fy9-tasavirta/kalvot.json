@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "The switch is closed. How does lamp $\\text{L}_1$ change?", "cols": "c46",
    "left": [{"p": "The source is ideal: its terminal voltage stays the same.", "f": false},
-     {"options": [{"text": "Gets brighter"}, {"text": "Gets dimmer"}, {"text": "Does not change"}], "f": false},
+     {"options": [{"text": "Gets brighter"}, {"text": "Gets dimmer"}, {"text": "Does not change", "right": true}], "f": false},
      {"p": "**No change:** the voltage across $\\text{L}_1$ is still the same. The current from the source does increase."}],
    "right": [{"fig": "kalvo/kytkin", "f": false}],
    "notes": "Everyone chooses and justifies before the reveal."},

@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Kytkin suljetaan. Miten lamppu $\\text{L}_1$ muuttuu?", "cols": "c46",
    "left": [{"p": "Lähde on ihanteellinen, eli sen napajännite pysyy samana.", "f": false},
-     {"options": [{"text": "Kirkastuu"}, {"text": "Himmenee"}, {"text": "Ei muutu"}], "f": false},
+     {"options": [{"text": "Kirkastuu"}, {"text": "Himmenee"}, {"text": "Ei muutu", "right": true}], "f": false},
      {"p": "**Ei muutu:** $\\text{L}_1$:n yli on edelleen sama jännite. Lähteen antama virta kuitenkin kasvaa."}],
    "right": [{"fig": "kalvo/kytkin", "f": false}],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},

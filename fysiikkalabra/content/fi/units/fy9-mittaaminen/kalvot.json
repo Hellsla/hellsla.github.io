@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Kumpi tapa antaa tarkemman jaksonajan?", "cols": "c46",
    "left": [{"p": "Heilurin jaksonaika mitataan sekuntikellolla käsin.", "f": false},
-     {"options": [{"text": "Yksi jakso"}, {"text": "Kymmenen jaksoa, jaetaan kymmenellä"}, {"text": "Yhtä tarkat"}], "f": false},
+     {"options": [{"text": "Yksi jakso"}, {"text": "Kymmenen jaksoa, jaetaan kymmenellä", "right": true}, {"text": "Yhtä tarkat"}], "f": false},
      {"p": "**Kymmenen jaksoa:** reaktioajan virhe jakautuu kymmenelle jaksolle."}],
    "right": [{"fig": "kalvo/pendulum", "f": false}]},
 

@@ -35,8 +35,7 @@
        "text": "Normal force on the book"
       },
       {
-       "text": "The book's pull on the Earth"
-      },
+       "text": "The book's pull on the Earth", "right": true},
       {
        "text": "None"
       }

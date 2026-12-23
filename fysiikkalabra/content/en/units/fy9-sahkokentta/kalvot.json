@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "What is the electric field at point P?", "cols": "c46",
    "left": [{"p": "Two equal positive charges. P is exactly halfway between them.", "f": false},
-     {"options": [{"text": "Zero"}, {"text": "Points to the right"}, {"text": "Points to the left"}], "f": false},
+     {"options": [{"text": "Zero", "right": true}, {"text": "Points to the right"}, {"text": "Points to the left"}], "f": false},
      {"p": "**Zero:** the fields of the two charges are equally strong and point in opposite directions."}],
    "right": [{"fig": "kalvo/kaksi", "f": false}],
    "notes": "Everyone chooses and justifies before the reveal. Fields are added as vectors."},

@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Millainen on sähkökenttä pisteessä P?", "cols": "c46",
    "left": [{"p": "Kaksi yhtä suurta positiivista varausta. P on täsmälleen niiden puolivälissä.", "f": false},
-     {"options": [{"text": "Nolla"}, {"text": "Osoittaa oikealle"}, {"text": "Osoittaa vasemmalle"}], "f": false},
+     {"options": [{"text": "Nolla", "right": true}, {"text": "Osoittaa oikealle"}, {"text": "Osoittaa vasemmalle"}], "f": false},
      {"p": "**Nolla:** kummankin varauksen kenttä on yhtä voimakas ja ne osoittavat vastakkaisiin suuntiin."}],
    "right": [{"fig": "kalvo/kaksi", "f": false}],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kentät lasketaan yhteen vektoreina."},

@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Mikä on painon $\\overline{G}$ vastavoima?", "cols": "c46",
    "left": [{"p": "Kirja lepää pöydällä.", "f": false},
-     {"options": [{"text": "Tukivoima kirjaan"}, {"text": "Kirjan vetovoima Maahan"}, {"text": "Ei mikään"}], "f": false},
+     {"options": [{"text": "Tukivoima kirjaan"}, {"text": "Kirjan vetovoima Maahan", "right": true}, {"text": "Ei mikään"}], "f": false},
      {"p": "**B.** Vastavoima vaikuttaa **toiseen kappaleeseen** (Maahan). Tukivoima ja paino vaikuttavat kumpikin kirjaan."}],
    "right": [{"fig": "kalvo/book", "f": false}],
    "notes": "Jokainen valitsee ennen paljastusta. Yleisin vastaus on A."},

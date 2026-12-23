@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Kumpi käyttää enemmän energiaa?", "cols": "c46",
    "left": [{"p": "Sähkökiuas on päällä tunnin. Pienen akvaarion lämmittimen keskiteho on $100\\,\\text{W}$, ja se on päällä viikon.", "f": false},
-     {"options": [{"text": "Kiuas"}, {"text": "Akvaarion lämmitin"}, {"text": "Yhtä paljon"}], "f": false},
+     {"options": [{"text": "Kiuas"}, {"text": "Akvaarion lämmitin", "right": true}, {"text": "Yhtä paljon"}], "f": false},
      {"p": "**Lämmitin:** $0{,}100\\,\\text{kW} \\cdot 168\\,\\text{h} \\approx {n:Ek:2}\\,\\text{kWh}$, kiuas vain $6{,}0\\,\\text{kWh}$."}],
    "right": [{"fig": "kalvo/devices", "f": false}],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Teho ei yksin ratkaise; aika on mukana."},

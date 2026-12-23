@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Kumpi kärry on edellä hetkellä $t_1$?", "cols": "c46",
    "left": [{"p": "Kärryt lähtevät samasta kohdasta hetkellä $t = 0$. Suorat leikkaavat hetkellä $t_1$.", "f": false},
-     {"options": [{"text": "A on edellä"}, {"text": "B on edellä"}, {"text": "Ne ovat samassa kohdassa"}], "f": false},
+     {"options": [{"text": "A on edellä", "right": true}, {"text": "B on edellä"}, {"text": "Ne ovat samassa kohdassa"}], "f": false},
      {"p": "**A** on edellä: A:n alle jäävä pinta-ala on kaksi kertaa suurempi. Leikkauspisteessä vain nopeudet ovat samat."}],
    "right": [{"fig": "kalvo/racers", "f": false}],
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. A:n ala on suorakulmio v·t₁, B:n kolmio puolet siitä."},

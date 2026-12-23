@@ -7,7 +7,7 @@
 
   {"type": "ennusta", "id": "ennuste", "title": "Kumpi saa lattiasta suuremman impulssin?", "cols": "c46",
    "left": [{"p": "Samanmassaiset pallot osuvat lattiaan samalla vauhdilla. Toinen kimpoaa yhtä suurella vauhdilla, toinen jää paikalleen.", "f": false},
-     {"options": [{"text": "Kumipallo"}, {"text": "Vahapallo"}, {"text": "Yhtä suuren"}], "f": false},
+     {"options": [{"text": "Kumipallo", "right": true}, {"text": "Vahapallo"}, {"text": "Yhtä suuren"}], "f": false},
      {"p": "**Kumipallo:** sen liikemäärän muutos on kaksinkertainen, koska nopeus kääntyy, $|\\Delta p| = 2mv$."}],
    "right": [{"fig": "kalvo/balls", "f": false}],
    "notes": "Painon impulssi on lyhyen törmäyksen aikana pieni. Etumerkki: ylös positiivinen."},

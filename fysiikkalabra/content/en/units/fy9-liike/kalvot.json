@@ -32,8 +32,7 @@
     {
      "options": [
       {
-       "text": "A is ahead"
-      },
+       "text": "A is ahead", "right": true},
       {
        "text": "B is ahead"
       },
