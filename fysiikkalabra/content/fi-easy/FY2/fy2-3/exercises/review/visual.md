@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 3c9d072630bd7e68
+CONTENT-HASH: ce16553fa173ed49
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-3-L2-09 Kaava symbolein — the display fraction $P=\tfrac{\Delta E}{\Delta t}$ is set small (\tfrac) on its own row — use \dfrac.
-- [Minor] fy2-3-L2-09 reason 4 feedback — unit "J s" written as plain text inside \text — use $\text{J}\cdot\text{s}$.
-- [Minor] fy2-3-L2-09 Tarkempi lasku — "Kerroin 1,2 on alle 3" has plain numbers — write $1{,}2$ and $3$ as in the other new tasks.
+- none
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy2-3-L2-09 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy2-3-L2-09-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L2-09 card (reworded options, all feedback); Järkevyys paragraph ("noin 15-kertainen").
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

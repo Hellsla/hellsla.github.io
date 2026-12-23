@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 59eb805ce830a217
+CONTENT-HASH: fb179a5af8d62bce
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: 59eb805ce830a217
 - none
 
 ## Checked
-- Delta: only the order-of-magnitude definition sentence(s) in the task text of fy2-5-L1-10 (teacher-approved wording B 588).
-- Looked at: fi-easy-fy2-5-L1-10-390.png. Finnish correct, numbers in LaTeX, wrapping clean, no clipping.
+- Own 390 px captures of the built preview/fi-easy page (packet captures stale), every details and feedback opened: L1-06 card (reworded option, feedback); Mallivastaus block with its aligned chain.
+- Options wrap inside their boxes; no page or element overflow, no KaTeX errors.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

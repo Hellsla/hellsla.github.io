@@ -1,7 +1,7 @@
 [
   {
-    "q": "Mikä on energian yksikkö, ja kuinka monta joulea on yhdessä kilojoulessa?",
-    "a": "Energian yksikkö on joule (J). Yksi kilojoule on $1000\\,\\text{J}$."
+    "q": "Voimala tuottaa vuorokaudessa $0{,}14\\,\\text{TJ}$ ja kotitalous käyttää $50\\,\\text{MJ}$. Kuinka monen kotitalouden vuorokauden tarpeen tuotanto kattaa?",
+    "a": "$0{,}14\\,\\text{TJ} = 140\\,000\\,\\text{MJ}$, ja $140\\,000\\,\\text{MJ} : 50\\,\\text{MJ} = 2800$, joten tuotanto kattaa $2800$ kotitalouden vuorokauden tarpeen."
   },
   {
     "q": "Taskulampun paristo luovuttaa $12\\,\\text{kJ}$, josta $3\\,\\text{kJ}$ muuttuu valoksi. Mihin loput $9\\,\\text{kJ}$ muuttuvat ja miksi energiaa ei ole kadonnut?",

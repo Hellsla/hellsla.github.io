@@ -27,4 +27,5 @@ a["inq-siirto"] = 360 - 9 - 0.30 * 1000            # 360 GJ − 9 GJ − 0,30 TJ
 a["inq-tarkistus-2"] = (1.0 * 1000) / 10           # 1,0 GJ = 1000 MJ; 1000 MJ : 10 MJ = 100
 # Error-spotting item: 2,5 kJ
 a["inq-virhe-oikea"] = 2.5 * 1000                  # 2,5 kJ = 2,5 · 1000 J = 2500 J
+a["lippu-kotitaloudet"] = 0.14 * 1000000 / 50     # exit ticket 1: 0,14 TJ = 140 000 MJ; : 50 MJ = 2800
 print(json.dumps(a))

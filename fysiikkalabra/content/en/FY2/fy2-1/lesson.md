@@ -183,7 +183,7 @@ E_\text{thermal} &= E_\text{p} - E_\text{k} \\
 
 <!-- vaihe -->
 
-**Reasonableness.** The thermal energy is positive and smaller than the initial energy $840\,\text{J}$, as it should be with friction. The energy is accounted for: $720\,\text{J} + 120\,\text{J} = 840\,\text{J} = E_\text{initial}$. Less than a fifth of the initial energy changed into thermal energy, which is a believable amount on a smooth half-pipe.
+**Reasonableness.** The thermal energy is positive and smaller than the initial energy $840\,\text{J}$, as it should be with friction. The energy is accounted for: $720\,\text{J} + 120\,\text{J} = 840\,\text{J} = E_\text{initial}$. Less than a fifth of the initial energy changed into thermal energy, which is a believable amount for a half-pipe with little friction.
 
 ## Common misconception
 Energy does not disappear or get used up. When a ball stops or a device uses energy, the energy has changed into another form, usually thermal energy that has been transferred as heat into the surroundings. Another mistake is to calculate only the mechanical energy. In motion with friction $E_\text{p} + E_\text{k}$ decreases, but the total energy stays the same when thermal energy is included. Friction does not create energy but changes it from one form to another.
