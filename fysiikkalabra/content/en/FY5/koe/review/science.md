@@ -1,21 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: fbb1dc55c98e6354
+CONTENT-HASH: 3d20c2f310ff0400
 
 ## Blocking
 None.
 
 ## Polish
-- fy5-k1 d solution: "2.4 is closer to 1 than to 10" gives the right answer, but fy1-1 sets the limit at a factor of about 3. Say "the factor 2.4 is below 3".
-- fy5-k4 c: the substitution shows $4\pi^2 / 4.02$, which is 9.82; 9.83 comes from the unrounded slope 4.0167. Write 9.82 or show the slope with one more figure.
-- fy5-k6 a: $t = 0.090$ s has two significant figures, the answer three. Accept $3.3 \cdot 10^2$ m/s or say why three are kept.
-- fy5-k1 h: say that the loudspeakers are identical (equal power); the faint sound depends on nearly equal amplitudes.
+- tasks.json, fy5-k1 h: the task does not say that the loudspeakers are identical; the faint sound depends on nearly equal amplitudes. Say "Two identical loudspeakers".
+- solutions.md, fy5-k6 d: "as long as the echo still stands out clearly" can be read as a condition, not as the upper limit of the distance. Say "as long as possible while the echo still stands out clearly".
+- solutions.md, fy5-k6, also accepted: a graph with t against 2d has the slope 1/v, but part b asks for a graph whose slope is the speed of sound. Keep the acceptance, or say in the task that the speed is obtained from the slope.
 
 ## Checked
-- Round 1 blocker, fy5-k6 e: the fourth criterion now asks for the comparison with the temperature value and the uncertainty and for one improvement. That is what the task asks, and the detail and the model answer show both. Points still add up to 4.
-- Round 1 blocker, fy5-k2 d: the sum of the spring force and the weight is now the harmonic force, proportional to the displacement from equilibrium. It agrees with $kx = mg$ at equilibrium and with $T = 2\pi\sqrt{m/k}$.
-- Other change, fy5-k2 b detail: a line-break split only; both moment equations are right.
-- k2–k7 recomputed with my own script: every answer agrees, except the rounding in k4 c above.
-- Osa 1: one correct option per item; distractor explanations right.
-- Values, `correct`, points and tolerances match across the languages (script); rubric points add up to 20, 4 × 15 and 2 × 20.
-- Figures (Finnish captures; the other languages share the code): graphs, force directions and arrow lengths right.
-- Model conditions stated; scope is FY5.
+- Full review; the packet gave no SCOPE line. The hash was the same at the start and the end.
+- k2–k7 recomputed from the task data with my own script: all answers agree with tasks.json within their tolerances. Fits: k4 slope 4.016 s²/m, intercept 0.088 s² (ball radius 2.2 cm); k6 336.2 m/s through the origin.
+- k7 d: 149.6 % with whole decibels, 151 % with the unrounded level; both round to 150 %.
+- Against the passed Finnish exam (script): correct options, answers, tolerances and points are the same, and no number in a statement, criterion or solution step is changed.
+- Osa 1: exactly one correct option per item; reasons and distractor explanations are right.
+- k2: moments about B and A give the same support force; the harmonic force in d is the sum of spring force and weight, measured from equilibrium.
+- k1 c, k3 c: no centrifugal force; weightlessness is explained as free fall.
+- k7: the 85/2006 values, the reference dose and the assumptions agree in the task, solution and rubric.
+- Rubric points add up to 20, 4 × 15 and 2 × 20; the criteria ask only what the tasks ask.
+- Figures: seen in the Finnish 390 px captures (shared drawing code), not in this language's own. Options C and B, force directions, arrow lengths, points and nodes are right. The translated labels (N and A for node and antinode, F_d) and descriptions agree with the text.
+- Scope is FY5: no angular quantities.
