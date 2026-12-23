@@ -40,13 +40,13 @@
   <rect x="92" y="221" width="340" height="30" fill="#f6f1e6" stroke="#1f2933" stroke-width="2.5" transform="rotate(-65 262 236)"/>
   <line x1="262" y1="236" x2="262" y2="242.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M262,259.5 L253.5,241.5 L270,241.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="251.5" y="271" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_\text{t}$</div></foreignObject>
+  <foreignObject x="199.5" y="233" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_\text{t}$</div></foreignObject>
   <line x1="290.5" y1="174.5" x2="290.5" y2="304.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M290.5,321.5 L282.5,303.5 L298.5,303.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="296" y="295" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{G}_\text{h}$</div></foreignObject>
   <line x1="190" y1="390" x2="190" y2="236.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M190,219.5 L198,237.5 L182,237.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="149.5" y="213" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
+  <foreignObject x="191.5" y="268" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{N}$</div></foreignObject>
   <line x1="203.5" y1="396.5" x2="240" y2="396.5" stroke="#c92a2a" stroke-width="4" stroke-linecap="butt"/>
   <path d="M257,396.5 L239,404.5 L239,388 Z" fill="#c92a2a" stroke-linejoin="round"/>
   <foreignObject x="256.5" y="366" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\overline{f}$</div></foreignObject>
@@ -60,7 +60,7 @@
   <line x1="104" y1="350" x2="112" y2="342.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="204.5" y1="134" x2="204" y2="145" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="204.5" y1="134" x2="196.5" y2="141.5" stroke="#6b7480" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="54.5" y="175.5" width="95" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$s = 3{,}5\,\text{m}$</div></foreignObject>
+  <foreignObject x="124" y="227.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$s$</div></foreignObject>
   <line x1="480" y1="390" x2="540" y2="390" stroke="#6b7480" stroke-width="2" stroke-linecap="butt"/>
   <path d="M527,396.5 L540,390 L527,383.5" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
   <foreignObject x="546" y="375.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#6b7480">$x$</div></foreignObject>
