@@ -173,7 +173,7 @@ The ratio of the given orders of magnitude is exactly $10^{4}$, but it does not 
 **Substitution:** Human $1.7 < 3$, so $10^{0}\,\text{m}$. Earth $1.27 < 3$, so $10^{7}\,\text{m}$. Sun $1.39 < 3$, so $10^{9}\,\text{m}$. Milky Way $9.46 > 3$, so $10^{20+1} = 10^{21}\,\text{m}$. Thus $\text{steps} = 21 - 0 = 21$.
 **Answer:** $21$, that is, there are $21$ orders of magnitude between a human and the Milky Way; the number is an integer because the orders of magnitude are whole powers of ten.
 
-The order of magnitude of the Milky Way is $10^{21}\,\text{m}$ because the factor $9.46$ is closer to $10$ than to $1$: $9.46\cdot10^{20}\,\text{m}$ is closer to $10^{21}\,\text{m}$ than to $10^{20}\,\text{m}$.
+The order of magnitude of the Milky Way is $10^{21}\,\text{m}$ because the factor $9.46$ is greater than $3$.
 **Reasonableness:** The Milky Way is about $10^{21}\,\text{m}$ and a human about $1\,\text{m}$, so the ratio is $$\begin{aligned} &9.46\cdot10^{20}\,\text{m} : 1.7\,\text{m} \\ &\approx 5.6\cdot10^{20} \end{aligned}$$, that is, about $10^{21}$. This fits 21 steps.
 
 ## fy1-1-L2-07
