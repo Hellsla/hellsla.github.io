@@ -300,7 +300,7 @@ R &= R_\text{tot} - R_\text{t} \\
 
 **Substitution:** $R = \dfrac{1215}{0.75\,\text{min}} - 90\,\text{min}^{-1} = 1620\,\text{min}^{-1} - 90\,\text{min}^{-1} = 1530\,\text{min}^{-1}$
 
-**Answer:** $1530\,\text{min}^{-1}$, three significant figures like the pulse count $1215$ and the background $90$.
+**Answer:** $1530\,\text{min}^{-1}$, three significant figures. No more can be given, because the random variation of the pulse count, about $\sqrt{1215} \approx 35$ pulses or about $50\,\text{min}^{-1}$, already shows in the third figure.
 
 **Reasonableness:** The total pulse rate $1620\,\text{min}^{-1}$ is about $27\,\tfrac{1}{\text{s}}$, and the background $90\,\text{min}^{-1}$ is only about $1.5\,\tfrac{1}{\text{s}}$. So the background is a small part of the total, and the share of the source, $1530$, is slightly below the total $1620$.
 
