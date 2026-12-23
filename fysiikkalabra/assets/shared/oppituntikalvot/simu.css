@@ -2,12 +2,12 @@
    allows and the controls in a column beside it, so that its labels can be read from the back of a room.
    "sim-expanded" is the lesson page's own enlarged state (templates/sim-embed.js): the canvas may grow past 600 px. */
 html,body{height:100%;margin:0;background:#fff;overflow:hidden}
-.simpage #sim.sim-expanded{position:static;inset:auto;margin:0;border:0;border-radius:0;padding:6px 10px;background:#fff;width:100%;max-width:none;height:100%;box-sizing:border-box;overflow:auto;font-size:28px;line-height:1.35;box-shadow:none}
-.simpage #sim #sim-root{display:grid;grid-template-columns:minmax(0,calc((100vh - 14px) * 1.5)) minmax(0,1fr);grid-template-rows:auto 1fr;column-gap:22px;align-items:start;justify-content:center;width:100%;max-width:none;height:auto}
+.simpage #sim.sim-expanded{position:static;inset:auto;margin:0;border:0;border-radius:0;padding:6px 10px;background:#fff;width:100%;max-width:none;height:100%;box-sizing:border-box;overflow:auto;font-size:1.8vw;line-height:1.35;box-shadow:none}
+.simpage #sim #sim-root{display:grid;grid-template-columns:minmax(0,calc((100vh - 14px) * 1.5)) minmax(22vw,1fr);grid-template-rows:auto 1fr;column-gap:22px;align-items:start;justify-content:center;width:100%;max-width:none;height:auto}
 .simpage #sim #sim-root>.sim-canvas,.simpage #sim #sim-root>canvas{grid-column:1;grid-row:1/span 2;width:100%;margin:0}
 .simpage #sim #sim-root>.controls{grid-column:2;grid-row:1;flex-direction:column;align-items:stretch;gap:14px;margin:0}
-.simpage #sim #sim-root>.readout{grid-column:2;grid-row:2;margin:16px 0 0;line-height:1.4;font-size:26px}
-.simpage #sim #sim-root label,.simpage #sim #sim-root button,.simpage #sim #sim-root select{font-size:28px;flex:none}
+.simpage #sim #sim-root>.readout{grid-column:2;grid-row:2;margin:10px 0 0;line-height:1.35;font-size:1.65vw}
+.simpage #sim #sim-root label,.simpage #sim #sim-root button,.simpage #sim #sim-root select{font-size:1.8vw;flex:none}
 .simpage #sim #sim-root button{min-height:56px}
 .simpage #sim #sim-root details,.simpage #sim #sim-root .note,.simpage .fl-big,.simpage .sim-big,.simpage #sim>button{display:none}
 /* a narrow frame (a phone): the picture and the controls under one another, the page scrolls */
@@ -17,3 +17,9 @@ html,body{height:100%;margin:0;background:#fff;overflow:hidden}
  .simpage #sim #sim-root>.readout{font-size:16px}
  .simpage #sim #sim-root label,.simpage #sim #sim-root button,.simpage #sim #sim-root select{font-size:17px}
 }
+/* the drawing fills the frame: the canvas is scaled by CSS only, the simulation is not changed */
+@media (min-width:901px){
+ .simpage #sim #sim-root>.sim-canvas,.simpage #sim #sim-root>canvas{align-self:center;max-width:none}
+ .simpage #sim #sim-root>.sim-canvas canvas{width:100%!important;height:auto!important;max-height:none!important;max-width:none!important}
+}
+@media (min-width:901px){.simpage #sim.sim-expanded{display:flex;flex-direction:column;justify-content:center}}

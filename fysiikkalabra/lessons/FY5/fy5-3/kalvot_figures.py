@@ -199,10 +199,10 @@ def wheel():
     x, y = pos(cx, cy, R, 0)
     f.arrow(x, y - 12, x, y - 130, VELOCITY, 6, 20)
     f.tex(x + 16, y - 100, r"\overline{v}", "start", VELOCITY, 40)
-    f.line(cx - R, 22, cx + R, 22, INK, 2.5)
-    for xx in (cx - R, cx + R): f.line(xx, 12, xx, 32, INK, 2.5)
-    f.tex(cx, 46, r"d = 30\,\text{m}", "middle", INK, 30, 220, True)
-    return f.svg()
+    f.line(cx - R, 20, cx + R, 20, INK, 2.5)
+    for xx in (cx - R, cx + R): f.line(xx, 10, xx, 30, INK, 2.5)
+    f.tex(cx, -14, r"d = 30\,\text{m}", "middle", INK, 30, 220)
+    return crop(f.svg(), 100, -44, 396, 482)
 
 
 FIGURES = {"two-radii": two_radii, "title": title, "puck": puck, "puck-fbd": puck_fbd, "car": car, "car-fbd": car_fbd, "sat": sat, "sat-fbd": sat_fbd,
