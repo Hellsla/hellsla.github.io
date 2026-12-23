@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6cc8cc119510fdc1
+CONTENT-HASH: e8ae6e1e2b5d6fc1
 
 ## Blocking
+None.
 
 ## Polish
-- solutions.md L3-03 Vastaus — the rounding reason still names 240 J (three significant figures by the house rule); the limiting data are η = 90 % and the square readings (2 and 8); name those (carried from the previous report, outside this diff).
+- solutions.md L3-03 Vastaus — the rounding reason names 240 J (three significant figures); the limiting data are the two-figure ones; name those (carried from the previous report, outside this diff).
 
 ## Checked
-- Hash 6cc8cc119510fdc1 at the start and the end; delta judged against the current L3-01 task, table, solution and answers.py.
-- Recomputed in one script: halving gives 150, 40, 10 (A) and 20, 100 kJ (B), greatest 150 kJ = answer (unit kJ, tolerance 2 %, unchanged in answers.py and exercises.json); η_A 50 % → 68,75 % ≈ 69 %, η_B 40 % → 65 %; rises 18,75 ≈ 19 and 25 percentage points, as the new Vastaus says; A after the change 550 + 150 + 80 + 20 = 800 kJ.
-- The added condition {'fi': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"', 'en': '"The values of both pumps cover the same running time"', 'fi-easy': '"Kummankin pumpun arvot koskevat samaa käyntiaikaa"'} is exactly the one the cross-pump comparison of kilojoules needs (my earlier Polish item, now closed, B fixed).
-- The new justification (gain in kJ per pump) matches the question the task now asks; the Kysytty line in solutions.md was changed to match, so task, solution and answer agree.
-- "Efficiency tells the useful share, not the size of a loss in joules" is right; the contrast "B gains more percentage points, A gains more useful energy because it takes in more energy" is correct physics and a fair distractor-explaining point.
-- The table data and the assumptions (input energy unchanged, the halved loss becomes useful) are unchanged; scope stays at one device's efficiency.
+- Delta: exercises.json L1-06, one distractor and its feedback; no answer or number elsewhere changed.
+- New distractor ("aina tasan 100 %") is false: conservation gives E_o = E_a + E_h, so the efficiency is below 100 % whenever there are losses. The feedback says so, and "yleensä" leaves room for a heater's near 100 %.
+- "Mahdoton on vain yli 100 %" agrees with the correct option's E_a ≤ E_o and the lesson's upper limit.
+- Exactly one option is correct; the other two distractors are unchanged and false.
+- Hash e8ae6e1e2b5d6fc1 at the start and at the end.

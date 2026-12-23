@@ -29,9 +29,9 @@
     {
       "id": "fy2-5-L1-04",
       "level": 1,
-      "text": "$400\\,\\text{kg}$ of milled peat with a heat of combustion of $10\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ is taken from the storage of a heating plant to be burnt. How much energy is released from the peat? Give the answer in megajoules.",
-      "answer": 4000,
-      "unit": "MJ",
+      "text": "How many kilograms of milled peat ($10\\,\\tfrac{\\text{MJ}}{\\text{kg}}$) have to be burnt to release as much energy as $1.0\\,\\text{kg}$ of petrol ($43\\,\\tfrac{\\text{MJ}}{\\text{kg}}$)? Give the answer in kilograms.",
+      "answer": 4.3,
+      "unit": "kg",
       "tolerance": 0.02
     },
     {
@@ -55,15 +55,15 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Petrol burns with a hotter flame than other fuels, and the number $43\\,\\text{MJ}$ tells the temperature of the flame.",
+          "text": "The number $43$ describes the temperature of the petrol flame.",
           "feedback": "The heat of combustion is not a temperature. It tells the amount of energy released per unit of mass, not how hot the fuel burns."
         },
         {
-          "text": "To obtain one megajoule of energy, $43\\,\\text{kg}$ of petrol always has to be burned, regardless of the amount.",
+          "text": "To obtain one megajoule, $43\\,\\text{kg}$ of petrol has to be burned.",
           "feedback": "The interpretation is the wrong way round: one kilogram releases $43\\,\\text{MJ}$, not $43\\,\\text{kg}$ one megajoule."
         },
         {
-          "text": "Every kilogram of petrol burned creates $43\\,\\text{MJ}$ of new energy that did not exist before burning.",
+          "text": "Burning a kilogram creates $43\\,\\text{MJ}$ of energy that did not exist before.",
           "feedback": "Energy is not created from nothing. The chemical energy of petrol is transformed into heat and light when it burns."
         },
         {
@@ -427,7 +427,7 @@
     {
       "id": "fy2-5-L3-05",
       "level": 3,
-      "text": "A housing company needs $36\\,000\\,\\text{MJ}$ of useful energy per year for heating (example data). The table gives three boiler options. The fuel is assumed to burn completely and the efficiency of the boiler to stay constant.\n\na) For each option, calculate the mass of fuel needed in a year.\n\nb) How many kilograms more firewood than pellets are used in a year? Use the unrounded masses from part a).\n\nc) As the pellet boiler ages, its efficiency drops to $75\\,\\%$. Calculate the consumption of pellets then and explain how the efficiency affects the amount of fuel needed.\n\nd) Justify why the mass of oil used is clearly smaller than the mass of wood, even though the efficiencies of the boilers are of the same order of magnitude.\n\nEnter the result of part b) in kilograms in the answer box.",
+      "text": "A housing company needs $36\\,000\\,\\text{MJ}$ of useful energy per year for heating (example data). The table gives three boiler options. The fuel is assumed to burn completely and the efficiency of the boiler to stay constant.\n\na) For each option, calculate the mass of fuel needed in a year.\n\nb) How many kilograms more firewood than pellets are used in a year? Use the unrounded masses from part a).\n\nc) Justify why the mass of oil used is clearly smaller than the mass of wood, even though the efficiencies of the boilers are of the same order of magnitude.\n\nEnter the result of part b) in kilograms in the answer box.",
       "kind": [
         "data",
         "model",

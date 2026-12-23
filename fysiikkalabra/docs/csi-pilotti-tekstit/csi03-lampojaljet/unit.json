@@ -1,0 +1,14 @@
+{
+ "id": "csi03-lampojaljet",
+ "course": "CSI",
+ "chapter": 3,
+ "order": 2,
+ "title": "Lämpöjäljet ja lämpötilahistoria",
+ "description": "Mitataan veden jäähtymistä, määritetään aikavakio ja mallin rajat ja arvioidaan laitteen lämpötila-aineistosta muutoksen alku aikahaarukkana laitteen kellolla.",
+ "kind": "common",
+ "minutes": 150,
+ "subjects": [
+  "physics"
+ ],
+ "sources": []
+}

@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 86f7d1dbadcfe8ae
+CONTENT-HASH: 17e6707b82b10dd2
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md fy2-5-L1-10 Järkevyys — "oppitunnin energiatikapuut" refers to a lesson figure the brief does not show, and "oppitunnin" is a wrong word for a student (use a chapter name); say instead "bensiinitankillinen sisältää noin $1{,}6\,\text{GJ}$ (luvun *Polttoaineet ja lämpöarvo* vertailu)" or drop the parenthesis.
-- exercises.json fy2-5-L1-10 — the feedback says "noin $1500\,\text{MJ}$", elsewhere $1600\,\text{MJ}$ (38 kg · 40 = 1520, rounds to 1500; the solution gives 1,6·10^3); harmless, but one value in both places would avoid confusion.
+- exercises.json fy2-5-L1-04 — equating two energies and solving for a mass is two steps with a rearrangement, so it fits level 2 better than level 1 (level counts stay met either way) — move it, or add a first step 'Kuinka paljon energiaa bensiinistä vapautuu?'.
+- exercises.json fy2-5-L1-04 — opens with bare 'Poltetaan' and no everyday situation — e.g. 'Kattilassa voidaan polttaa bensiinin sijaan jyrsinturvetta ...' or a more realistic fuel pair.
+- exercises.json fy2-5-L1-06 choice 1 — 'Bensiinin liekin lämpötilaa kuvaa luku $43$.' is stiff — 'Luku $43$ kertoo bensiinin liekin lämpötilan.'
 
 ## Checked
-- Previous Polish done: the Järkevyys line is added; it checks out: 50 l at 6 l/100 km gives about 830 km, so "noin 800 km" is fair.
-- Feedback fix: 500 l is 3,1 barrels of 159 l, so "yli kolmen öljytynnyrin verran" is right. The "megajoulejaa" slip is corrected to "megajoulea".
-- Solution "Tarkempi lasku" now says E ≈ 1,6·10^3 MJ instead of 1627,5: consistent with the rounding rule.
-- Level, context and task order unchanged. The hash is the same at start and end.
+- Delta: L1-04 answer 4,3 kg recomputed; data and solution steps complete and followable.
+- L1-06 shortened distractors keep one misconception each (temperature, inverted ratio, energy created); feedback still matches; lengths comparable to the correct option.
+- L3-05: former part c removed consistently from text, solution and answers.py; a) to c) match, asked value 940 kg unchanged.
+- Direct E = Hm practice remains in L1-01 to L1-03.

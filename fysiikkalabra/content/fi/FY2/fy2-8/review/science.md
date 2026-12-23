@@ -1,21 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 5218d1d40f22f48b
+CONTENT-HASH: d68e9dd76371bcd5
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:59 (ennuste-1, "Se nousisi" feedback) — "ei lisäisi Auringosta maanpinnalle tulevaa energiaa" is too absolute, since water vapour and clouds also absorb or reflect some sunlight — write "ei juuri lisäisi".
-- inquiry.json:383 (perustele model) — "päästöjä syntyy vain valmistuksessa ja rakentamisessa" leaves out transport and dismantling, which the theory and `alkupera` list — add them.
-- inquiry.json:357–361 (siirto hint 3 and solution) — the aligned chain breaks inside one product (`· 100 \\ · 10^6 kWh`) — keep the product on one row, as in the perustele model answer.
-- lesson.md Esimerkki, Tulos — the two significant figures rest on 490 being a rounded median — add "(pyöristetty mediaani)", as the `aineisto` solution does.
+None.
 
 ## Checked
-- I recomputed all 22 numbers of lesson-answers.py in one script with my own formulas, and all match.
-- The table values match IPCC AR5 WG III Annex III medians. The note that combustion CO₂ of biomass is counted as zero is consistent across the theory, summary, ennuste-2, check-c2 and kuljetus.
-- The bar chart is to scale (0,44 px per g/kWh, every bar within 0,5 px).
-- Sim levels: 14 + 3·log₂(420/280) ≈ 15,8, shown as +16 °C settled. It starts from the measured +15 °C, and 560 ppm gives +17 °C (ECS 3 °C). The halving time of 2,1 s matches "noin kahdessa sekunnissa". The model box says the temperatures are source values, that −18 °C is the effective radiating temperature, and that the absorbed share is exaggerated.
-- The sim.js change is drawing only. step(), LEV and simState are unchanged. The 1280 px capture shows the thermometer ticks at the right values and a readout that matches Teq.
-- koe-1: Teq equals the source value at each select value, speed does not affect Teq, and at 0 ppm water vapour is removed too, as the intro says.
-- Every choice item has exactly one correct option, and the distractor feedback is right. Wood does emit at least as much CO₂ per unit of energy as coal.
-- The greenhouse mechanism is described the same way throughout the lesson.
-- Scope: no radiative-balance calculation (that is FY3), and "lämpöenergia" is allowed in FY2.
+- Delta: one added theory sentence (lesson.md:12) names the calculation as the radiative balance model and its result as the effective radiating temperature. Both terms are used correctly.
+- Recomputed with S = 1361 W/m² and albedo 0.30: -18.6 °C, so "about -18 °C" holds; the difference to +15 °C is about 33 K.
+- The model's conditions (radiated energy equals energy received, no thermal radiation held back) stand in the sentence just before the name; the caveat that -18 °C is not an exact prediction of the surface temperature stays.
+- Consistency: lesson.md:196, :199 and inquiry.json:116, :502, :506 use the same terms and numbers; the theory now introduces them, so the polish item of the previous report is resolved.
+- Scope: the model is only named, without a formula or a calculation for the student, so the FY2 limit (no radiative energy-balance model taught) is kept.
+- Hash the same at the start and the end.

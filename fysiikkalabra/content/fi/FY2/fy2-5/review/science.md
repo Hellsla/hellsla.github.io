@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 930b39e0be1a50bf
+CONTENT-HASH: d2480b75acb16991
 
 ## Blocking
+None.
 
 ## Polish
-- None.
+- exit-ticket.json, item 2 answer: "Loppu siirtyy savukaasujen mukana ympäristöön" names the only loss path; part of the loss also leaves through the boiler's surfaces. Write "pääosin savukaasujen mukana" (C).
 
 ## Checked
-- Delta: Ennuste 2 now asks only which number is larger per kilogram: 2200 kJ / 0,100 kg = 22 MJ/kg > 15 MJ/kg, recomputed; exactly one correct option ("Suklaan luku on suurempi"), both distractors really wrong and their feedback gives the right conversion.
-- The correct option's feedback still states the guardrail distinction (ravintoarvomerkintä = elimistön hyödynnettävissä oleva energia, lämpöarvo = palamisessa vapautuva) and that fuels are compared by heating values.
-- Removed sentence in the chocolate investigation text: the distinction is still taught in lesson.md:242, the investigation's solution (inquiry.json:194), the explain criterion (:208) and the concept check (:355-368), so no guardrail statement is lost.
-- Figures unchanged (teacher-approved).
+- batch delta review: exit ticket 2 recomputed, 17 · 10 = 170 MJ, · 0,85 = 144,5 MJ, rounded to 1,4 · 10^2 MJ (two figures); lesson-answers.py matches. Teacher-approved text changes were not shown in the packet and not judged.

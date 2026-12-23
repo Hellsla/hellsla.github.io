@@ -29,7 +29,7 @@ The **electricity grid** carries electrical energy from the power plant to the h
 
 ### Why long distances use high voltage
 
-The same power can be transferred in two ways: with a low voltage and a large electric current, or with a high voltage and a small electric current. A wire gets hotter the larger the current in it is, and the energy used for heating is a loss. So long distances are covered with a high voltage, which keeps the current and the loss small. The exact connection between voltage, current and loss belongs to later courses on electricity.
+Electric current tells how much electric charge flows through a wire in a second; its unit is the ampere ($\text{A}$). Voltage tells how much energy each amount of charge carries with it; its unit is the volt ($\text{V}$). The power transferred depends on both: the more energy each charge carries, the less charge needs to flow. The same power can be transferred in two ways: with a low voltage and a large electric current, or with a high voltage and a small electric current. A wire gets hotter the larger the current in it is, and the energy used for heating is a loss. So long distances are covered with a high voltage, which keeps the current and the loss small. The exact connection between voltage, current and loss belongs to later courses on electricity.
 
 A transformer raises the voltage at the power plant and lowers it again close to the user. In a good transformer the loss is very small.
 

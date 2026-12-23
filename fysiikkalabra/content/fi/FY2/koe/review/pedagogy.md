@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: e2e6029bdf0523d7
+CONTENT-HASH: 6f85610ecedfd3c8
 
 ## Blocking
 None.
 
 ## Polish
-- fy2-k5 b rubric: "laskenta ei varastoi merkittävästi energiaa" reads more naturally as "palvelin ei varastoi".
-- Osa 3: both tasks are number-and-judgement; no experimental or data-driven design task. Acceptable (k6 reads a table, k7 builds a model); consider an experimental variant later.
-- fy2-k1-d "Sitä ei voi päätellä" is a weak distractor and k1-i is a bare multiplication; the real errors carry the items.
-- fy2-k6-d is 7 p in one calc part; the rubric splits it, but it is long. Fair for Osa 3.
+- tasks.json fy2-k5 b: the 1 p criterion "kaikkea ei saada talteen" is not asked by "Mihin ... lopulta päätyy?"; move the point to the conservation reasoning.
+- tasks.json fy2-k5 c, k6 b, k7 b: the "reasonableness" detail only repeats the answer; name an actual check (comparison, estimate) that earns the point.
+- tasks.json fy2-k4 a: criterion 2 accepts points, criterion 3 requires a bar chart and says points are not joined; make criterion 3 "perustelee valintansa: erilliset jaksot, pisteitä ei yhdistetä".
+- solutions.md fy2-k2 b: "Muunnokset: 0,88 h = 53 min" converts a value that has not yet appeared; move it after Sijoitus. In k4 b, show the sum of the twelve months.
+- tasks.json fy2-k7 d: the 2 p chain criterion and the 1 p "sähkön tuotantotapa ... ruoan tuotanto" criterion overlap; make the second about something else or merge them.
 
 ## Checked
-- Delta (88.4b, B 535): k6 d Vastaus now "vaihtelee voimakkaasti vuorokauden aikana" and k5 b rubric 3 "Osa lämmöstä karkaa"; only these two lines changed (git diff), applied identically in fi, en, fi-easy. Both match the data (900-5600 MW of 9000 MW, three times of day; 30 % heat not recovered). No other mention, answer, rubric or figure contradicts them. practice.py check FY2/koe OK.
-- Round 3 change only: the k4 e) model answer now shows the two differences as aligned display rows with ΔE (880 − 860 = 20 kWh; 880 − 440 = 440 kWh). The numbers, the uncertainty bound 40 kWh and the conclusions are unchanged and match answers.py (k4-e-diff). The layout is clearer and the symbol is named before the numbers.
-- Earlier rounds still hold. Structure: Osa 1 10 x 2 p, Osa 2 two of four at 15 p, Osa 3 one of two at 20 p; maximum 70 p, 120 min realistic. practice.py check OK.
-- Osa 1 tests understanding with misconception distractors. Osa 2 meets the core whichever two tasks are chosen (P = E : t, eta, E = Hm, graph from data, uncertainty, explanations). Osa 3 is authentic, labelled source: example, names no formula, and starts accessibly.
-- Solutions follow Annettu to Järkevyys with real common mistakes. Scope respected (no work, Q = cmΔT, chained efficiencies).
-- Hash unchanged at the end.
+- Osa 1: ten items over all eight chapters; distractors are real errors; changed items c (12 Wh) and j (three parallel distractors) work and match solutions and answers.py.
+- Osa 2 and 3: parts rise in demand, no prompt names the model or formula, points sum to 15 and 20.
+- Graph from data, uncertainty, explanation and energy model are covered; k6 reads a table, k7 judges a comparison.
+- Solutions are followable and common mistakes realistic; workload fits 120 min.
+- practice.py check OK (per packet).

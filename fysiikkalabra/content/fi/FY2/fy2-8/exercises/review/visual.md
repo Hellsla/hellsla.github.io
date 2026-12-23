@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 4c63c6d4de31e665
-SCOPE: delta added-exercise from 742c0b0431692fe6 base 16be6589b711
+CONTENT-HASH: 02af8cee349cf80a
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-8-L2-12 third reason feedback — the sentence 'kaasun energia on 64 800 MJ (1379 kg kerrottuna lämpöarvolla)' is hard to follow — write 'Kaasun energia on 1379 kg · 47 MJ/kg = 64 800 MJ, josta hyötyyn menee 90 % eli 58 320 MJ = 16 200 kWh, vähemmän kuin tarvittavat 20 000 kWh.'
+- [Minor] solutions.md fy2-8-L2-11, Järkevyys (open-exercises-L2-1280-13) — "tarkkaa kerrointa ei voi laskea" can be read as päästökerroin, and "ja Fingridin arvio ei ole" is clipped Finnish — "Luku 820 on elinkaariarvo, toisin kuin Fingridin arvio, joten päästöjen tarkkaa suhdetta ei voi laskea".
 
 ## Checked
-- fy2-8-open-exercises-L2-1280-14.png (task card, feedback, reasons, solution start), -L2-1280-15.png (solution, answer, reasonableness); set still reads as one.
+- stage-exercises-390-1..3 (L1-06 options and the four pick figures: legible, unclipped).
+- open-exercises-1280-1..8 (L1-08 new task and solution), L2-1280-1..15 (layout; -13 at full size).
+- open-tarkista-1280-1..5. L1-06 feedback read from the diff (closed in captures).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

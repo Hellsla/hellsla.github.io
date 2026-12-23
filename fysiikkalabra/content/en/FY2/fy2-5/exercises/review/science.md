@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 92ce78f9ea543246
-SCOPE: delta added-exercise from dcbba2c0d74162dd base 16be6589b711
+CONTENT-HASH: 0c069ac70834bd2d
 
 ## Blocking
 
 ## Polish
-- content/en/FY2/fy2-5/exercises/solutions.md (fy2-5-L1-10, Closer calculation) — the extremes sentence (1250 and 2031 MJ) still sits in "Closer calculation", not in Reasonableness. — Optional: move it into Reasonableness (C; the content is right where it is).
+- solutions.md fy2-5-L3-05 Substitution — "3429 kg - 2491 kg = 938 kg", but the task asks for unrounded masses: 3428.57 - 2491.35 = 937.2 kg (answers.py 937). — Write 937 kg; the answer 940 kg stays (outside the diff's change).
+- solutions.md fy2-5-L3-05 b) — two figures are justified by 36 000 MJ; by the house rule its zeros count, and the limiting data are H = 15 and 17 MJ/kg and the efficiencies (not changed here).
 
 ## Checked
-- Hash 92ce78f9ea543246 at the start and the end. Delta judged: fy2-5-L1-10 only.
-- Previous Blocking fixed: a **Reasonableness:** paragraph now checks the result physically (about 1.6 GJ per tank; at 6 l/100 km a tank lasts 50/6·100 ≈ 830 km, "about 800 km" is right).
-- Recomputed E = HρV: 43.4 MJ/kg × 0.75 kg/l × 50 l = 1627.5 MJ → 10^3 MJ (mantissa 1.6 < 3); extremes 1250 and 2031 MJ, same decade; agrees with answers.py and the key.
-- Distractors recomputed: 5 l 163 MJ → 10^2; 500 l 1.63·10^4 MJ → 10^4; mass in grams 1.63·10^6 MJ → 10^6. Each feedback correct; exactly one option correct.
-- m = ρV (FY1 prerequisite) and E = Hm inside FY2 scope; H = 43.4 MJ/kg is MAFY's petrol LHV; 50 l tank and 0.75 kg/l realistic.
-- Solution symbolic first (E = HρV), units right, answer as a power of ten with its unit.
+- Hash the same at the start and the end. Delta judged: L1-04, L1-06, L3-05 and answers.py.
+- L1-04 recomputed: 43 · 1.0 / 10 = 4.3 kg, equal to the key and answers.py; tolerance 2 %, two figures right; solution symbolic first; the check 10 · 4.3 = 43 MJ is right; within E = Hm.
+- L1-06: the three shortened distractors are still false (temperature, inverted ratio, energy created) and their feedback fits; one correct option.
+- L3-05 recomputed: wood 3429 kg, pellets 2491 kg, oil 985 kg, difference 937 kg, answer 940 kg.
+- L3-05 after removing the old part c: task, Find, Conversions, Substitution, parts a–c and Reasonableness agree, with no leftover of η = 0.75. Oil's H is 2.7 times that of wood and 2.4 times that of pellets, so "more than twice" holds.

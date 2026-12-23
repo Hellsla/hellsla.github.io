@@ -374,6 +374,11 @@
    ]
   },
   {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "When you get a question about your work, note it and your answer for your final entry."
+  },
+  {
    "type": "taulukko",
    "id": "listener",
    "title": "Listener card",
@@ -748,7 +753,7 @@
    "title": "Wrap-up: final Mission Log entry",
    "items": [
     "What did we show at the Summit, and what was our best evidence? Two sentences, with a number and a unit.",
-    "What did we learn about our own work from the questions and the feedback? One or two sentences.",
+    "What did we learn about our own work from the questions and the feedback, and what did we learn from another team? Two sentences.",
     "What skill of the course will I keep using, and what is my next step? Two sentences."
    ],
    "lead": "Time: $5\\,\\text{min}$, then the self-check ($2\\,\\text{min}$) and the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep it with your documents. Nothing on this page saves or sends what you write.",
@@ -908,6 +913,7 @@
     "safety",
     "step1",
     "step2",
+    "log-row",
     "listener",
     "step3",
     "recognitions",

@@ -66,7 +66,7 @@ But a tokamak current can also be driven **without induction**:
 - **radio-frequency waves**, such as lower hybrid waves, push electrons along the field;
 - the **bootstrap current**: the plasma's own pressure gradient drives part of the current.
 
-On 12 February 2025 the French tokamak WEST held a plasma for $1337\ \text{s}$, about 22 minutes, with its current driven by lower hybrid waves. A stellarator needs no driven current, so it can run steadily by design.
+On 12 February 2025 the French tokamak WEST held a plasma for $1337\ \text{s}$, about 22 minutes, with its current driven by lower hybrid waves; on 10 December 2026 it went further, to $2322\ \text{s}$ (about 39 minutes). A stellarator needs no driven current, so it can run steadily by design.
 
 <figure class="unit-photo"><img src="units/fy14/pics/west.jpg" alt="Colour photograph of the ring-shaped inside of the WEST tokamak, lined with metal tiles." width="1600" height="1199" loading="lazy"><figcaption>The vacuum chamber of WEST at CEA Cadarache, France, in 2018. WEST tests the tungsten wall components that ITER will use. <span class="photo-credit">Photo: Christophe Roux / IRFM, CC BY 4.0, via Wikimedia Commons</span></figcaption></figure>
 

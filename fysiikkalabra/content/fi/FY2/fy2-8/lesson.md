@@ -9,7 +9,7 @@
 ## Ydinajatus
 Aurinko lämmittää maanpintaa säteilemällä sille energiaa, näkyvänä valona ja lähi-infrapunasäteilynä. Ilmakehä päästää tämän säteilyn suurelta osin läpi. Lämmin maanpinta lähettää energiaa takaisin avaruuteen lämpösäteilynä, ja sitä ilmakehän **kasvihuonekaasut** imevät. Tärkeimpiä niistä ovat vesihöyry, hiilidioksidi $\text{CO}_2$ ja metaani $\text{CH}_4$. Ne säteilevät energian uudelleen joka suuntaan, joten osa siitä palaa takaisin maanpinnalle.
 
-Kasvihuonekaasut siis päästävät auringon säteilyn läpi mutta hidastavat lämpösäteilyn pääsyä pois. Maanpinta pysyy lämpimämpänä kuin ilman niitä. Maan yksinkertaisesta säteilytasapainomallista saadaan efektiiviseksi säteilylämpötilaksi noin $-18\,{}^\circ\text{C}$, mutta maanpinnan keskilämpötila on noin $+15\,{}^\circ\text{C}$. Ero havainnollistaa **kasvihuoneilmiön** merkitystä. Lukua $-18\,{}^\circ\text{C}$ ei kuitenkaan pidä lukea täsmälliseksi ennusteeksi pintalämpötilasta, jos kasvihuonekaasut poistettaisiin, sillä silloin muuttuisivat myös esimerkiksi pilvet ja jääpeite. Luonnollinen kasvihuoneilmiö pitää maapallon asuttavana, sillä ilman sitä merien vesi olisi jäässä.
+Kasvihuonekaasut siis päästävät auringon säteilyn läpi mutta hidastavat lämpösäteilyn pääsyä pois. Maanpinta pysyy lämpimämpänä kuin ilman niitä. Jos lasketaan lämpötila, jossa Maa säteilisi avaruuteen yhtä paljon energiaa kuin se saa Auringosta eikä ilmakehä pidättäisi lämpösäteilyä, saadaan noin $-18\,{}^\circ\text{C}$. Tällaista laskua kutsutaan säteilytasapainomalliksi ja sen antamaa lämpötilaa efektiiviseksi säteilylämpötilaksi. Maanpinnan keskilämpötila on noin $+15\,{}^\circ\text{C}$. Ero havainnollistaa **kasvihuoneilmiön** merkitystä. Lukua $-18\,{}^\circ\text{C}$ ei kuitenkaan pidä lukea täsmälliseksi ennusteeksi pintalämpötilasta, jos kasvihuonekaasut poistettaisiin, sillä silloin muuttuisivat myös esimerkiksi pilvet ja jääpeite. Luonnollinen kasvihuoneilmiö pitää maapallon asuttavana, sillä ilman sitä merien vesi olisi jäässä.
 
 ```pysahdy
 Mikä kasvihuonekaasuissa saa maanpinnan pysymään lämpimänä, vaikka ne päästävät auringon säteilyn läpi?
@@ -79,7 +79,7 @@ m = e \cdot E
 ```
 missä $m$ on päästö ($\text{g}$ tai $\text{kg}$ hiilidioksidiekvivalenttia), $e$ **päästökerroin** ($\text{g/kWh}$) ja $E$ energia ($\text{kWh}$).
 
-Päästökerroin kertoo, montako grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Yksikkö kulkee mukana: kun $\text{g/kWh}$ kerrotaan kilowattitunneilla, jäljelle jäävät grammat. Kilowattitunti on energian yksikkö, $1\,\text{kWh} = 1000\,\text{W} \cdot 3600\,\text{s} = 3{,}6\,\text{MJ}$. Samalla tavalla lasketaan myös polttoaineen päästö, kun kerroin on esimerkiksi $\text{g/MJ}$ ja energia megajoulina.
+Päästökerroin kertoo, montako grammaa hiilidioksidiekvivalenttia syntyy yhtä kilowattituntia kohti. Yksikkö kulkee mukana: kun $\text{g/kWh}$ kerrotaan kilowattitunneilla, jäljelle jäävät grammat. Kilowattitunti on energian yksikkö, $1\,\text{kWh} = 1000\,\text{W} \cdot 3600\,\text{s} = 3{,}6\,\text{MJ}$. Samalla tavalla lasketaan myös polttoaineen päästö, kun kerroin on esimerkiksi $\text{g/MJ}$ ja energia megajouleina.
 
 | Tuotantotapa | $e\ (\text{g/kWh})$ |
 |---|---|

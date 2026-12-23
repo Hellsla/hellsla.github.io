@@ -155,7 +155,7 @@ e_\text{DT} &= \frac{2.820 \cdot 10^{-12}\ \text{J}}{8.355 \cdot 10^{-27}\ \text
 
 <!-- vaihe -->
 
-**Reasonableness:** JET's record pulse released $69.26\ \text{MJ}$ from $0.21\ \text{mg}$ of fuel, which is ${69.26 \cdot 10^{6}\ \text{J} : 0.21 \cdot 10^{-6}\ \text{kg}}$ ${\approx 3.3 \cdot 10^{14}\ \text{J/kg}}$, the same as our result. A chemical reaction releases a few electronvolts per molecule, a nuclear reaction millions of electronvolts, so a ratio of millions is expected. (ITER's website says "nearly four million times" compared with coal, oil or gas; such comparisons depend on the fuel chosen and on what mass is counted, but every version gives millions.)
+**Reasonableness:** JET's record pulse released $69.26\ \text{MJ}$ from $0.21\ \text{mg}$ of fuel, which is ${69.26 \cdot 10^{6}\ \text{J} : 0.21 \cdot 10^{-6}\ \text{kg}}$ ${\approx 3.3 \cdot 10^{14}\ \text{J/kg}}$, the same as our result. A chemical reaction releases a few electronvolts for each atom that takes part, a nuclear reaction millions of electronvolts, so a ratio of millions is expected. (ITER's website says "nearly four million times" compared with coal, oil or gas; such comparisons depend on the fuel chosen and on what mass is counted, but every version gives millions.)
 
 ## Common misconception
 

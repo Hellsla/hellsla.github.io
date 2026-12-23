@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 644cf015613dcfed
+CONTENT-HASH: fc259c4c0deca275
 
 ## Blocking
 
 ## Polish
-- content/en/FY2/fy2-5/inquiry.json:83 — the prompt says "heating value" while the correct feedback and the lesson say "heat of combustion"; one term throughout would be cleaner (glossary term).
+- exit-ticket.json item 2 — "The rest goes into the surroundings with the flue gases" names the main loss only; some heat also escapes through the boiler casing. — "mostly with the flue gases" (C).
 
 ## Checked
-- Delta: Prediction 2 now asks only which number is larger per kilogram: 2200 kJ / 0.100 kg = 22 MJ/kg > 15 MJ/kg, recomputed; exactly one correct option ("The chocolate's number is larger"), both distractors really wrong, their feedback gives the right conversion.
-- The correct option's feedback keeps the guardrail distinction (label = energy the body can use; heat of combustion = energy released in burning) and that fuels are compared by heat of combustion.
-- Removed sentence in the chocolate investigation text: the distinction is still taught in lesson.md:242, the investigation solution (inquiry.json:194), the explain criterion (:208) and the concept check (:355-368).
-- Same physics and numbers as the Finnish version.
+- batch delta review: exit ticket recomputed: 17 · 10 = 170 MJ, · 0.85 = 144.5 MJ, given as 1.4 · 10^2 MJ (two figures), equal to lesson-answers.py; H = 17 MJ/kg is the lesson's table value. Teacher-approved text also read: completely dry wood about 19 MJ/kg against 16.2 for dry wood is right; "firewood" matches the 10–15 MJ/kg range.

@@ -177,7 +177,7 @@
         "hints": [
           "The share of losses is the share of the loss energy in the energy taken. Choose one row of the table and read $E_\\text{h}$ and $E_\\text{o}$ from it.",
           "The share is $\\dfrac{E_\\text{h}}{E_\\text{o}}$. Convert the ratio to a percentage by multiplying it by $100\\,\\%$.",
-          "For example, in the row $t = 10\\,\\text{s}$ the energy taken is $600\\,\\text{kJ}$ and the loss energy $450\\,\\text{kJ}$, so $450 : 600 = 0.75$."
+          "Choose one row of your own table and divide the number in the $E_\\text{h}$ column by the number in the $E_\\text{o}$ column. Check with another row: the result should be the same."
         ],
         "mistakes": [
           {
@@ -407,7 +407,7 @@
         },
         {
           "text": "About $50\\,\\%$, because the wires and the heater get warm and some of the energy is wasted.",
-          "feedback": "Not quite. The job of a heater is to produce heat, so the warming of the heater and its wires is useful, not a loss: in practice all the electrical energy taken ends up in the room. The efficiency is almost $100\\,\\%$."
+          "feedback": "Not quite. The job of a heater is to produce heat, so the warming of the heater and of the wires inside the room is useful, not a loss: in practice all the electrical energy taken ends up in the room. The efficiency is almost $100\\,\\%$."
         },
         {
           "text": "Over $100\\,\\%$, because more heat is produced than electricity is used.",

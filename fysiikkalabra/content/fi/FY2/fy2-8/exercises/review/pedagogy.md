@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4c63c6d4de31e665
-SCOPE: delta added-exercise from 742c0b0431692fe6 base 16be6589b711
+CONTENT-HASH: 02af8cee349cf80a
 
 ## Blocking
-- none
 
 ## Polish
-- exercises.json fy2-8-L2-12 reason 3 feedback — the sentence '(1379 kg kerrottuna lämpöarvolla)' is hard to parse; fix: 'Kaasun energia olisi 379\,\text{kg}\cdot 47\,\text{MJ/kg} = 64\,800\,\text{MJ}$, ja siitä hyötyyn menee 90 % eli 58 320 MJ = 16 200 kWh, vähemmän kuin tarvittavat 20 000 kWh.'
+- exercises.json fy2-8-L1-08: the asked ratio 820 : 12 ≈ 68 is printed in the lesson's Kaava text ("noin 70-kertainen ... (820 : 12 ≈ 68)"), so the task can be read off; ask it with another pair, e.g. gas (490) against hydro (24), and update answers.py.
+- exercises.json fy2-8-L1-08: no situation, and "ennen kuin päästö on sama" is awkward; "Kuinka monta kilowattituntia tuulisähköä ($12\,\text{g/kWh}$) tuottaa yhtä suuren päästön kuin yksi kilowattitunti kivihiilisähköä ($820\,\text{g/kWh}$)?" after one sentence of context.
+- solutions.md fy2-8-L1-06 Mallivastaus still says "säteilytasapainomalli ... efektiiviseksi säteilylämpötilaksi"; use the plain wording of the new choice feedback.
+- solutions.md Fingrid task, Järkevyys: "tarkkaa kerrointa ei voi laskea" reads as päästökerroin; write "tarkkaa suhdetta ei voi laskea".
 
 ## Checked
-- L2-12 level: efficiency and heating value combined with kWh to MJ and a head estimate; fits level 2 and the E = Hm and efficiency goals, with a Sankey-free calculation.
-- Distractors: 142 kg (one month), 1,7e4 kg (36 MJ per kWh), 1,7e6 kg (3600 MJ per kWh) check out.
-- Reason 2 (divide by efficiency) correct; the multiply-by-eta slip gives 1,4e3 kg and its feedback correctly shows the heat then falls short (16 200 kWh); product m = HE and 'tens of kilos' (3 %) also right.
-- Solution staged: 72 000 MJ, 80 000 MJ, 1702 kg, 13 kWh per kg sanity.
-- Wide-range check 1,2e3-2,3e3 kg is correct.
-- Hash at start and end identical; only the added exercise judged, set progression checked from the list.
+- L1-06: all four choices now start with "Kasvihuonekaasut", so no wording cue; one error each, feedback still repairs it.
+- L1-06 correct feedback explains -18 °C in plain language, matching the lesson.
+- L1-08: 68 kWh agrees with answers.py; solution symbolic first with a working check.
+- Fingrid Järkevyys no longer compares unlike factors as a number; good scientific care.
+- Delta only; approved figures not re-judged; no captures existed.

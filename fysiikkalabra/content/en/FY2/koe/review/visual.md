@@ -1,23 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 05b279ee6a53ec00
+CONTENT-HASH: 0adc12bb231bdc39
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] solutions.md fy2-k4 bar chart — the axis title `$\text{month}$` box runs x 522–592, so it sits 8 px from the figure edge (house margin 12 px; the Finnish `kk` box is 33 px wide) — shorten the box width to about 62.
-- [Minor] tasks.json fy2-k7 text — "his muscles" and "the cyclist ... his food" assume a male cyclist; the Finnish text is neutral — write "the muscles" / "the cyclist's food".
-- [Minor] tasks.json fy2-k2 text — "$12$ cents per kilowatt-hour" is a quantity with unit written half in words; consider "$12\,\text{c/kWh}$", as the solution does.
-- [Minor] bar chart colour — the bars are velocity-blue `#1971c2`. This is the same as the approved Finnish figure, so it is not a translation matter. For science: none.
+- [Minor] solutions.md k4 a) chart (en-390-19) — tick labels are small on a phone, and there are no gridlines, so bar values are hard to read off — enlarge the labels and add gridlines every 200 kWh.
+- [Minor] solutions.md k7 a) — "turns the pedals in the muscles" misplaces the phrase — "In the muscles, the chemical energy of food becomes kinetic energy that turns the pedals, but most of it ...".
+- [Minor] solutions.md k6 c), d) — "The power of wind power" is awkward — "The wind power output fell ..."; "Although the installed wind capacity is larger ...".
+- [Minor] exam score note (en-390-41) — refers to "Skills from chapters", but the label reads "Skills from the chapters" — match the label.
+- [Minor] part subtitles (en-390-00, -05) — "answer every item ..." starts in lower case under its own heading — capitalise.
 
 ## Checked
-- Delta 88.4b (B 535): `git diff origin/main` shows only fy2-k6 part d "varies strongly during the day" (solutions.md) and fy2-k5 b rubric "Part of the heat escapes" (tasks.json); numbers, LaTeX units and formatting untouched; no other mention (hourly, small part) or figure contradicts them; `practice.py check FY2/koe` OK. No screenshots.
-- No screenshots (the tool only captures Finnish). Judged the translation from the source files, the Finnish preview and the figure source (the SVG's geometry in `solutions.md`).
-- Figure fy2-k4-bars: bar heights match the table at 0.3 px/kWh, ticks and axes follow the graph rules, every label is LaTeX, and the aria-label is translated through figures.json.
-- Numbers and formulas compared with the Finnish text, token by token: they match except for decimal punctuation (decimal point in English, as it should be).
-- Units: `\,\text{}` throughout, `\cdot` only, no ×/÷, no plain quantities except the one in the Polish list.
-- The headings "Yleisiä virheitä" and "Hyväksytään myös" are left in Finnish, as in the FY1 English reference (they are structural keys).
-- Language: fluent, consistent terms (efficiency, heating value, base load, regulating power), one instructional voice.
+- All 390 px slices en-390-00 to -41, model answers and marking opened.
+- 1280 px sample: en-1280-00, -08, -16, -27.
+- Chart, both tables, display maths and option rows: nothing clipped, overflowing or showing raw LaTeX.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · Finnish 4 (English editorial) · accessibility 4

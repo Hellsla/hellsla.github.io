@@ -63,8 +63,8 @@
           "feedback": "Huolellinen rakentaminen voi vain pienentää häviöitä. Hyötysuhde voi lähestyä arvoa $100\\,\\%$, mutta se ei ylitä sitä. Hyötyenergiaa ei voi olla enemmän kuin otettua energiaa."
         },
         {
-          "text": "Väite on mahdollinen, jos laite muuttaa osan energiasta uudeksi energiaksi.",
-          "feedback": "Energiaa ei synny eikä katoa. Se muuttuu muodosta toiseen. Jos laite antaisi enemmän energiaa kuin se ottaa, energiaa syntyisi tyhjästä. Se on mahdotonta."
+          "text": "Väite on mahdoton, koska energia säilyy ja hyötysuhde on siksi aina tasan $100\\,\\%$.",
+          "feedback": "Energia säilyy. Osa siitä muuttuu kuitenkin häviöiksi. Siksi hyötysuhde on yleensä alle $100\\,\\%$. Mahdoton on vain yli $100\\,\\%$."
         },
         {
           "text": "Väite on mahdollinen, jos laite käy pitkään, koska silloin hyötyenergia kasvaa.",
@@ -280,7 +280,7 @@
         },
         {
           "text": "Rivi 2: otetun energian laskeminen",
-          "feedback": "Rivi 2 on oikein: kun teho on tasainen, energia on teho kerrottuna ajalla, $2500 \\cdot 240 = 600\\,000$. Lisäksi $600\\,000\\,\\text{J} = 600\\,\\text{kJ}$. Joulut ja watit sopivat yhteen, koska $1\\,\\text{W} \\cdot 1\\,\\text{s} = 1\\,\\text{J}$."
+          "feedback": "Rivi 2 on oikein: kun teho on tasainen, energia on teho kerrottuna ajalla, $2500 \\cdot 240 = 600\\,000$. Lisäksi $600\\,000\\,\\text{J} = 600\\,\\text{kJ}$. Joulet ja watit sopivat yhteen, koska $1\\,\\text{W} \\cdot 1\\,\\text{s} = 1\\,\\text{J}$."
         },
         {
           "text": "Rivi 3: häviöenergian laskeminen",

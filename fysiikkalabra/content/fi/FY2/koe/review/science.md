@@ -1,18 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: e2e6029bdf0523d7
+CONTENT-HASH: 6f85610ecedfd3c8
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] fy2-k3 c): the `calculation` criterion still names the fuel energies "$76\,200\,\text{MJ}$ ja $72\,000\,\text{MJ}$", which the solution's Sijoitus does not show. The values are correct and both routes are valid. Carried.
-- [Minor] fy2-k4: the uniform $\pm 20\,\text{kWh}$ on December's $15\,\text{kWh}$ allows a negative value. This does not matter for e). Carried.
-- Carried, unchanged: in fy2-k7 c) the `math` criterion says $400\,\text{Wh}$, which Sijoitus does not show. fy2-k2 a) has a number in its Kaava row.
-- [Minor] fy2-k4 e): $\Delta E$ names a difference between two months' production, while elsewhere in this course it means the energy in $P = \Delta E/\Delta t$. The meaning is clear from the line before it. Carried.
+- solutions.md fy2-k1 j) — uses "säteilytasapainomalli" and "efektiivinen säteilylämpötila", which chapter fy2-8 now explains in plain words; use the chapter's sentence (same number and claim).
+- fy2-k3 c): the `calculation` criterion names the fuel energies 76 200 MJ and 72 000 MJ, which Sijoitus does not show (carried).
+- fy2-k4: a uniform ±20 kWh on December's 15 kWh allows a negative value; no effect on e) (carried).
+- fy2-k7 c): the `math` criterion says 400 Wh, which Sijoitus does not show (carried).
 
 ## Checked
-- Round 4, delta (task 88.4b, B 535). The committed version still has the hash of my previous PASS (25c574449d0388fd). Since then only two lines differ: one in solutions.md and one in tasks.json. Both match the approved wording exactly; LaTeX, points and tags are unchanged.
-- fy2-k6 d) Vastaus, "vaihtelee voimakkaasti vuorokauden aikana, kuten taulukosta näkyy": the table gives wind $5600$, $2100$ and $900\,\text{MW}$ at $3$, $9$ and $18$, which is about $62\,\%$, $23\,\%$ and $10\,\%$ of $9000\,\text{MW}$. The table supports the new claim; it did not support "lähes nollasta täyteen tehoon". It agrees with c), with the rubric ("tuuli ei tuota tasaisesti", "vaihtelevasti") and with the calm-weather conclusion.
-- fy2-k6 d) numbers recomputed: $0{,}30 \cdot 9000 \cdot 8760 \to 23{,}7\,\text{TWh}$ and $0{,}90 \cdot 4400 \cdot 8760 \to 34{,}7\,\text{TWh}$. Unchanged and correct.
-- fy2-k5 b) third criterion, "Osa lämmöstä karkaa ympäristöön": consistent with the task's $70\,\%$ recovery ($30\,\%$ not recovered) and with the Mallivastaus ("Osa lämmöstä karkaa ilmaan ja rakennuksiin"). c) still gives $0{,}70 \cdot 175{,}2\,\text{GWh} \approx 122{,}6\,\text{GWh}$, about $8200$ houses.
-- No other mention of the old wordings remains in tasks.json or solutions.md, and nothing else contradicts the new ones.
-- practice.py check: OK. The hash was e2e6029bdf0523d7 at the start and at the end.
+- Delta since the passed version, from git: fy2-k1 c) (15 Wh → 12 Wh, options, solution, answers.py) and fy2-k1 j) (options). The whole packet was also read and its numbers recomputed.
+- k1 c): 12 · 3600 = 43 200 J ≈ 43 kJ; the distractors are 432 J, 12 kJ and 43 MJ; only option 3 is right, and the solution's reason for 12 kJ fits.
+- k1 j): option 1 is true. Options 2 (gases stop sunlight), 3 (let thermal radiation through, warmer without them) and 4 (ozone thinning) are false; the solution still answers them.
+- k2: 38,4 and 42,7 kWh, 3,88 h, 5,12 €. k3: 4484 and 1686 kg, 8538 and 5328 kg CO₂.
+- k4: 5325 kWh, 35,5 %, 0,61 kW, 10,1 %; differences 20 and 440 kWh against at most 40 kWh.
+- k5: 175,2 GWh, 8176 → 8200 houses. k6: 40,9 % and 7,8 %, 69,6 GWh, 4640 houses, 23,7 and 34,7 TWh. k7: 2,16 MJ, 4,8 bananas, 2,67 h.
+- All agree with tasks.json, solutions.md and answers.py; rubric points add up (practice.py check OK in the packet).
+- Scope: no later-course physics; invented data are marked as examples.
+- Hash 6f85610ecedfd3c8 at the start and at the end.

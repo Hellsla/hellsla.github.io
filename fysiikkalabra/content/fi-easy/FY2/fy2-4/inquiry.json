@@ -177,7 +177,7 @@
         "hints": [
           "Häviöiden osuus on häviöenergian osuus otetusta energiasta. Valitse yksi taulukon rivi. Lue siitä $E_\\text{h}$ ja $E_\\text{o}$.",
           "Osuus on $\\dfrac{E_\\text{h}}{E_\\text{o}}$. Muuta suhdeluku prosenteiksi kertomalla se luvulla $100\\,\\%$.",
-          "Esimerkiksi rivillä $t = 10\\,\\text{s}$ otettu energia on $600\\,\\text{kJ}$ ja häviöenergia $450\\,\\text{kJ}$. Silloin $450 : 600 = 0{,}75$."
+          "Valitse oman taulukkosi yksi rivi. Jaa sarakkeen $E_\\text{h}$ luku sarakkeen $E_\\text{o}$ luvulla. Tarkista toisella rivillä. Tuloksen pitää olla sama."
         ],
         "mistakes": [
           {
@@ -407,7 +407,7 @@
         },
         {
           "text": "Noin $50\\,\\%$, koska johdot ja patteri lämpenevät ja osa energiasta menee hukkaan.",
-          "feedback": "Ei osu. Patterin tehtävä on tuottaa lämpöä. Siksi patterin ja johtojen lämpeneminen on hyötyä eikä häviötä. Huoneeseen siirtyy käytännössä kaikki otettu sähköenergia. Hyötysuhde on lähes $100\\,\\%$."
+          "feedback": "Ei osu. Patterin tehtävä on tuottaa lämpöä. Siksi patterin ja huoneessa olevien johtojen lämpeneminen on hyötyä eikä häviötä. Huoneeseen siirtyy käytännössä kaikki otettu sähköenergia. Hyötysuhde on lähes $100\\,\\%$."
         },
         {
           "text": "Yli $100\\,\\%$, koska lämpöä syntyy enemmän kuin sähköä kuluu.",

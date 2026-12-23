@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 644cf015613dcfed
+CONTENT-HASH: fc259c4c0deca275
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] inquiry.json Esimerkit table header "per 100 g" — plain quantity in a table header (unchanged text; also figures.json label) — write "per $100\,\text{g}$".
 
 ## Checked
-- Delta (Predict 2 rewording): en fy2-5-open-ennusta-1280-1 (the prompt now says "per hundred grams" in words, KaTeX values; feedback boxes render well); fy2-5-stage-sovella-390-2 (layout around the edited example intact).
+- batch delta review: fig-1..4-390, fig-row-1280, open-exit-1280 (new pellet question, E = Hm rows).
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

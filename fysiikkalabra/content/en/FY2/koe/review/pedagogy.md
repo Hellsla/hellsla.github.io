@@ -1,23 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 05b279ee6a53ec00
+CONTENT-HASH: 0adc12bb231bdc39
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-1. solutions.md keeps the Finnish headings "### Yleisiä virheitä" and "### Hyväksytään myös" (lines 33, 87, 147, 153 and others). I assume these are parser keys, as in the FY1 translation. If the page shows them, an English reader sees Finnish. Check the built page, or have the build map them to "Common mistakes" and "Also accepted".
-2. The translation is more verbose than the Finnish: solutions.md is about 5100 words against about 3700. Nothing is wrong, but k4 and k7 could be tightened.
-3. k6 intro: "fictional example data" and "The figures are not real measurement results" say the same thing twice. One sentence is enough.
-4. k3 c criterion: "IPCC default emission factors" is fine. Check the term "emission factor" against the English chapter fy2-8 for consistency.
-5. k1 f: the options are only prefixes on 1.6 (kW, MW, GW, TW). That is acceptable as an order-of-magnitude item. It is the same as the Finnish.
+- tasks.json fy2-k7-d — criteria 2 and 3 reward the same idea (how food and electricity are produced); merge them or give the third point to a separate idea.
+- tasks.json fy2-k7-b — the reasonableness criterion "About five bananas" is just the answer; ask for a comparison such as with the daily food energy of about $10\,\text{MJ}$, as in the solution.
+- tasks.json fy2-k2-d — a point is tied to "About $4.3\,\text{kWh}$" although the question asks for no number; give the point for naming heat in the charger, cables and battery.
+- tasks.json fy2-k6 table — write the column heads as times ("03:00", "09:00", "18:00"); "at $3$" reads badly.
 
 ## Checked
-- Structure: tasks.json minus the prose fields equals the Finnish exactly. That covers ids, kinds, points, answers, tolerances, correct indices, skills, links and criterion keys. There are 10 items of 2 p in Part 1, four tasks (choose 2) in Part 2 and two tasks (choose 1) in Part 3, with a maximum of 70 p and 120 min.
-- Numbers in the prose, options and criteria match the Finnish after the decimal comma changes to a point (for example 42.7, 3.6 MJ, 175.2, 8200). They also match answers.py.
-- The meaning of the distractors is preserved. The error-based options in k1 c (540 J, 15 kJ), k1 e (30 %, 3.3), k1 i and k1 g are intact, and the correct option in each is unchanged.
-- Rubrics: each criterion is observable, and the point sums per part are unchanged. The reuse of intermediate results is kept. The "either conclusion" openness of k3 d and k5 d is kept.
-- Terms: heating value, efficiency, base load, greenhouse effect, power versus energy. They are correct and consistent with the course. There is no formula naming in the demanding parts, as in the original.
-- Solutions follow the Given, Find, Principle, Formula, Conversions, Substitution, Answer, Reasonableness form. The seven Common mistakes sections are present and the Also accepted sections are present. k4 a keeps its Graph step.
-- The figure description and the axis label "kk" are translated ("month").
-- Delta check (88.4b, B 535): git diff shows only two lines changed. In k6 d the Answer now reads "varies strongly during the day, as the table shows", and in k5 b the third criterion now reads "Part of the heat escapes ...". Both match the approved wording. No other mention contradicts them: the k5 b model answer already says "Part of the heat", and the k6 table and its note are consistent. `practice.py check FY2/koe` is OK in all three languages.
-- Hash checked at the start and the end: 05b279ee6a53ec00.
+- Structure and points match the guideline: 10 items, four 15 p tasks (choose two), two 20 p tasks (choose one), maximum 70; fits 120 minutes.
+- Chapter spread fy2-1 to fy2-8; distractors are real errors; no demanding part names its formula.
+- Parts rise from accessible to judgement; k6 and k7 differ in kind and end with evaluation.
+- Solutions are staged, principles explained, tolerances accept the rounded answers; common mistakes are realistic.
+- k4 graph, uncertainty and data-reading parts are answerable from the given data.
+- Full exam in the packet read; practice.py check OK. Page captures not opened.

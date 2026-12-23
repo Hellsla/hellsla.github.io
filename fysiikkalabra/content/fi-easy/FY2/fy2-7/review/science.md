@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2f7540c135beade0
+CONTENT-HASH: 34090325d36b9e6a
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Recomputed in one script: loss arrow widths 0,1 / 4 / 25 / 50 px of a 100 px input, delivered + loss = input in each (lamp_flow: Ta = eta H, Th = (1 - eta) H); captions' fractions 1/1000, 1/25, 1/4, 1/2 match.
-- Screenshots fig-2 to fig-5: each option's loss arrow matches its option text; the correct option (about 4 %) shows a thin but visible loss arrow, consistent with the lesson's to-scale Sankey figure (96 / 4 %).
-- The 0,1 % arrow renders as an outline plus a fixed-size arrowhead; the caption says it is almost invisibly thin, so no wrong picture (C).
-- Pipe options (fig-12 to fig-15): thin-insulation pipe has the long arrows in the correct option, the reverse, equal and none in the distractors; arrows point outward from hot water through steel and insulation, matching every option text and feedback.
-- No option text, correct flag or feedback changed; exactly one correct option in each task; figures add no verdict.
-- Grid loss 4 % of about 80 TWh is about 3 TWh; district loss 100 - 91 = 9 %, as in the feedback.
+- batch delta review: current as charge per second (A) and voltage as energy carried per amount of charge (V) are right at this level, and the same power with a higher voltage needs a smaller current; 'muuttuu lämmöksi, lämpö siirtyy ympäristöön' is now the same in theory, misconception, summary, options and exit ticket and agrees with the standard Finnish chapter. The guardrail against 'lämmöksi' covers FY3–FY9, and FY2's scope has no internal energy, so it is no finding here.
+- Hash the same at the start and the end.

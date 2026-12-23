@@ -63,8 +63,8 @@
           "feedback": "Careful building can only reduce the losses. The efficiency approaches $100\\,\\%$ but does not exceed it, because there cannot be more useful energy than energy taken."
         },
         {
-          "text": "The claim is possible if the device turns some of the energy into new energy.",
-          "feedback": "Energy is neither created nor destroyed; it changes from one form to another. If a device gave more energy than it takes, energy would appear out of nothing, which is impossible."
+          "text": "The claim is impossible, because energy is conserved and so the efficiency is always exactly $100\\,\\%$.",
+          "feedback": "Energy is conserved, but part of it turns into losses, so the efficiency is usually below $100\\,\\%$. Only more than $100\\,\\%$ is impossible."
         },
         {
           "text": "The claim is possible if the device runs for a long time, because then the useful energy grows.",

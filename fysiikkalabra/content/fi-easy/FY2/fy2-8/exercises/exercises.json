@@ -55,24 +55,24 @@
       "tolerance": 0.02,
       "choices": [
         {
-          "text": "Ilmakehän kaasut heijastavat suurimman osan Auringon säteilystä takaisin avaruuteen ennen maanpintaa.",
+          "text": "Kasvihuonekaasut heijastavat suurimman osan Auringon säteilystä takaisin avaruuteen.",
           "figure": "fy2-8/pick-reflect",
           "feedback": "Ei näin. Suuri osa Auringon säteilystä kulkee ilmakehän läpi maanpinnalle ja lämmittää sen. Kasvihuonekaasut vaikuttavat etenkin lämpösäteilyyn, jonka maanpinta lähettää."
         },
         {
-          "text": "Ilmakehä imee kaiken Auringon säteilyn itseensä ja lämmittää sillä maanpintaa alhaalta päin.",
+          "text": "Kasvihuonekaasut imevät kaiken Auringon säteilyn ja lämmittävät sillä maanpintaa.",
           "figure": "fy2-8/pick-absorb",
           "feedback": "Ilmakehä ei imekään kaikkea säteilyä. Suuri osa Auringon säteilystä pääsee suoraan maanpinnalle ja lämmittää sen."
         },
         {
-          "text": "Ilmakehä tuottaa itse lämpöenergiaa ja lämmittää sillä maanpintaa sekä päivällä että yöllä.",
+          "text": "Kasvihuonekaasut tuottavat itse lämpöenergiaa ja lämmittävät sillä maanpintaa.",
           "figure": "fy2-8/pick-source",
           "feedback": "Ilmakehä ei ole energianlähde. Maanpinnan lämmittävä energia tulee Auringosta. Ilmakehä vain hidastaa energian poistumista."
         },
         {
           "text": "Kasvihuonekaasut päästävät Auringon säteilyn läpi mutta hidastavat maanpinnan lämpösäteilyn poistumista.",
           "figure": "fy2-8/pick-pass",
-          "feedback": "Oikein: Auringon säteily lämmittää maanpinnan, ja maanpinta lähettää lämpösäteilyä. Kasvihuonekaasut hidastavat sen poistumista. Siksi maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$. Yksinkertainen säteilytasapainomalli antaa Maan efektiiviseksi säteilylämpötilaksi noin $-18\\,{}^\\circ\\text{C}$.",
+          "feedback": "Oikein: Auringon säteily lämmittää maanpinnan, ja maanpinta lähettää lämpösäteilyä. Kasvihuonekaasut hidastavat sen poistumista. Lasketaan lämpötila, jossa Maa säteilisi avaruuteen yhtä paljon energiaa kuin se saa Auringosta. Lisäksi oletetaan, ettei ilmakehä pidätä lämpösäteilyä. Silloin saadaan noin $-18\\,{}^\\circ\\text{C}$. Maanpinnan keskilämpötila on noin $+15\\,{}^\\circ\\text{C}$.",
           "correct": true
         }
       ]
@@ -110,9 +110,9 @@
     {
       "id": "fy2-8-L1-08",
       "level": 1,
-      "text": "Esimerkkikoulu käyttää sähköä $40\\,000\\,\\text{kWh}$ vuodessa. Sähkö tuotetaan ydinvoimalla, jonka elinkaaren päästökerroin on $12\\,\\text{g/kWh}$. Kuinka paljon hiilidioksidiekvivalenttia koulun sähkönkäytöstä syntyy vuodessa? Anna vastaus kilogrammoina.",
-      "answer": 480,
-      "unit": "kg",
+      "text": "Tuulisähkön päästökerroin on $12\\,\\text{g/kWh}$ ja kivihiilisähkön $820\\,\\text{g/kWh}$. Kuinka monta kilowattituntia tuulisähköä voi tuottaa, ennen kuin päästö on sama kuin yhdestä kilowattitunnista kivihiilisähköä? Anna vastaus kilowattitunteina.",
+      "answer": 68,
+      "unit": "kWh",
       "tolerance": 0.02
     },
     {
