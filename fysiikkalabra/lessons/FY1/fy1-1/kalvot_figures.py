@@ -250,7 +250,7 @@ def atom():
     f.circle(470, 210, 80, HEAT_LIGHT, HEAT, 4)
     f.line(207, 204, 420, 148, MUTED, 3, "8 6"); f.line(207, 216, 420, 272, MUTED, 3, "8 6")
     _t(f, 200, 416, "vetyatomi"); _t(f, 470, 330, "protoni", INK, 34, 200)
-    _t(f, 470, 60, "ei mittakaavassa", MUTED, 30, 260)
+    _t(f, 400, 34, "ei mittakaavassa", MUTED, 30, 390)
     return f.svg()
 
 
