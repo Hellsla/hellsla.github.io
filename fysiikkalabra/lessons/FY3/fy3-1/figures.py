@@ -8,8 +8,8 @@ from figstyle import Fig as HouseFig
 def forcemeter():
     f = Fig("fy31-meter", 410, "Voimamittari, periaatekuva, ei mittakaavassa. Kaksi samanlaista jousta ripustettu "
             "telineeseen: vasemmanpuoleiseen on ripustettu kappale, jonka massa on m, oikeanpuoleiseen kaksi samanlaista "
-            "kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Kunkin kappaleen paino G on "
-            "alaspäin osoittava nuoli.")
+            "kappaletta. Kaksinkertainen paino venyttää jousta kaksinkertaisen matkan. Alaspäin osoittava nuoli on vasemmalla kappaleen paino G "
+            "ja oikealla kahden kappaleen yhteinen paino 2G, kaksi kertaa niin pitkä.")
     f.defs_add('<pattern id="fy31-hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">'
                f'<line x1="0" y1="0" x2="0" y2="10" stroke="{MUTED}" stroke-width="2"/></pattern>')
     f.rect(60, 20, 420, 16, "url(#fy31-hatch)")

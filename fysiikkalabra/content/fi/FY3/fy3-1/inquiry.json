@@ -109,7 +109,7 @@
       "stage": "tutki",
       "type": "sim",
       "text": "Valitse taivaankappale ja säädä massaa.",
-      "howto": "Seuraa jousen venymää, punaista painon nuolta ja palkkikaaviota, jossa sama massa on punnittu kaikilla neljällä taivaankappaleella.",
+      "howto": "Seuraa jousen venymää ja palkkikaaviota, jossa sama massa on punnittu kaikilla neljällä taivaankappaleella. Punainen nuoli näyttää painon suunnan; alle $70\\,\\text{N}$:n painoilla sen pituus ei ole mittakaavassa.",
       "model": "Lukemat ovat mallin arvoja, jotka simulaatio laskee kaavasta: se olettaa, että putoamiskiihtyvyys on taivaankappaleen pinnalla vakio."
     },
     {

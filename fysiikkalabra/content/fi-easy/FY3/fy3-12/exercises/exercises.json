@@ -128,7 +128,7 @@
           "text": "Kun molemmat suunnat lasketaan yhteen, lämpöä siirtyy sisältä ulos, koska lämpötilaero siirtää energiaa lämpimämmästä kylmempään.",
           "figure": "fy3-12/pick-wall-net",
           "correct": true,
-          "feedback": "Oikein: kun molemmat suunnat lasketaan yhteen, energiaa siirtyy lämpimästä sisältä kylmään ulos. Lämpösäteilyä lähtee kyllä myös kylmästä ulkoa sisälle, mutta lämpimämmästä lähtee enemmän."
+          "feedback": "Oikein: kun molemmat suunnat lasketaan yhteen, energiaa siirtyy lämpimästä sisältä kylmään ulos."
         },
         {
           "text": "Lämpöä siirtyy sisältä ulos vain, jos seinässä on aukko, koska umpinaisen seinän läpi ei johdu lämpöä.",

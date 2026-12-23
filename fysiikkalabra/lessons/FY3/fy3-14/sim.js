@@ -146,7 +146,7 @@ new p5((p) => {
       grect(bx - 96, plateY, 192, 7, [[236, 238, 242], [190, 194, 200]], 3);
       for (const dx of offs) cube(bx + dx - side / 2, plateY - side, side);
     } else {
-      if (iceNow > 0.0005 && running && u < 0.97) {             // heat flows from the water up into the ice: arrows, orange
+      if (Qend > 0 && iceNow > 0.0005 && running && u < 0.97) {             // heat flows from the water up into the ice: arrows, orange
         const t = p.millis() / 1000;
         const cb = wTop + side * (1 - FLOAT), run = Math.max(8, Math.min(34, inB - cb - 12));   // the arrows end at the cubes' undersides and stay inside the water
         for (const dx of [-44, 0, 44]) { const ph = (t * 0.9 + (dx + 44) / 132) % 1, ya = cb - 4 + run * (1 - ph); arrow(bx + dx, ya + 14, ya, [232, 89, 12]); }
