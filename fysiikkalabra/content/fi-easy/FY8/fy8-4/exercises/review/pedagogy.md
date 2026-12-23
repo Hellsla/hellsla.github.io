@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 87bddeb416e06c0a
+CONTENT-HASH: aac54e7f8992c1e7
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Read the full diff since the last PASS (task text, new common-mistake feedback, solution wording, momentum-triangle figure); unchanged tasks were not reread.
-- New mistake feedback in L2-01, L2-03, L3-03 and L3-04 names each error and asks a guiding question without giving the answer.
-- The momentum triangle added to the L3-05 solution matches the text and was viewed in the Finnish build.
-- The corrected lower bound 0,046 makes the reasonableness check followable.
+- Delta: only the correct option and the answer of L1-08 changed, "peili saa osan siitä" to "peili saa sitä".
+- The new sentence is true to the physics: a mirror takes up twice the photon's momentum, so "a part of it" was misleading.
+- It stays short and plain; "sitä" refers clearly enough to momentum, and the unchanged feedback and model answer agree with it.
+- The distractors and their feedback are unchanged; the change gives the correct option no new cue.
