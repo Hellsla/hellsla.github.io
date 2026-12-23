@@ -125,6 +125,14 @@
         {
           "value": 245.25,
           "feedback": "Tämä on vain veden aiheuttama paine. Mukaan kuuluu myös paine pinnalla."
+        },
+        {
+          "value": 346250,
+          "feedback": "Annoit paineen pascaleina. Vastaus pitää antaa kilopascaleina."
+        },
+        {
+          "value": 126,
+          "feedback": "Tarkista kaava $\\rho g h$. Yksi luku puuttuu laskusta."
         }
       ],
       "ratkaisu": [
@@ -261,6 +269,10 @@
         {
           "value": 100,
           "feedback": "Tämä on kuvan paine tilavuudella $20\\,\\text{ml}$. Nyt tilavuus on $50\\,\\text{ml}$. Kun tilavuus kasvaa, paine pienenee."
+        },
+        {
+          "value": 250,
+          "feedback": "Laskit niin, että paine kasvaa, kun tilavuus kasvaa. Katso kuvasta, miten paine muuttuu."
         }
       ],
       "ratkaisu": [
@@ -292,6 +304,14 @@
         {
           "value": 140,
           "feedback": "Tämä on kuvan viimeinen piste lämpötilassa $350\\,\\text{K}$. Nyt lämpötila on $400\\,\\text{K}$, joten paine on vielä suurempi."
+        },
+        {
+          "value": 90,
+          "feedback": "Laskit niin, että paine pienenee, kun kaasu lämpenee. Jäykässä astiassa paine kasvaa samassa suhteessa kuin kelvinlämpötila."
+        },
+        {
+          "value": 122.5,
+          "feedback": "Laskit niin, että paine pienenee, kun kaasu lämpenee. Jäykässä astiassa paine kasvaa samassa suhteessa kuin kelvinlämpötila."
         }
       ],
       "ratkaisu": [

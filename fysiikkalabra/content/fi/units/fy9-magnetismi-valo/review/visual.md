@@ -1,10 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 7d66b199c543f320
-
-Delta review (Malusin laki poisto), scope: fi unit. Valo kaavat block now 4 rows (no stray separators; fenced block closes cleanly), the symbol paragraph after it: Malus-law sentence and I_0 clause removed, the list ends with a full stop and the next sentence (thin film) follows naturally; no number/unit or decimal-comma issues, no figure changed.
+CONTENT-HASH: b02fc9a21bf511e4
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- none
+- [Minor] sovella/solutions.md, part d (slit tube), last sentence of the model answer — the test compares only with the intact tube, the marking criterion also with the plastic tube — add the plastic tube to the sentence.
+
+## Checked
+- Delta B 614/616: changed text read in the word diff; also B 734 and the later uncommitted s16 d criterion (and fi teacher.md).
+- Captures: ennuste with three choices and feedback (own preview build, fi/en/fi-easy 390, fi 1280; no horizontal overflow); data table with three tubes (fi/en/fi-easy 390, fi 1280).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
