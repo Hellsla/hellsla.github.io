@@ -505,7 +505,7 @@
         {
           "text": "With the spring force, because the spring returns the energy put into it as motion.",
           "correct": true,
-          "feedback": "Correct. The spring force is conservative: the energy of a stretched spring returns as kinetic energy, and it depends only on the stretch of the spring. Friction changes the kinetic energy of the box into internal energy, which does not return as motion, so no potential energy is associated with friction."
+          "feedback": "Correct. The spring force is conservative: the energy of a compressed spring returns as kinetic energy, and it depends only on how much the spring is deformed. Friction changes the kinetic energy of the box into internal energy, which does not return as motion, so no potential energy is associated with friction."
         },
         {
           "text": "With friction, because the kinetic energy of the stopped box is stored in the surface of the floor.",
@@ -517,7 +517,7 @@
         },
         {
           "text": "With neither, because potential energy is associated only with gravity and height.",
-          "feedback": "Gravitational potential energy is not the only kind of potential energy. A stretched spring has the potential energy of a spring, because the spring force is conservative and returns the energy as kinetic energy."
+          "feedback": "Gravitational potential energy is not the only kind of potential energy. A compressed spring has the potential energy of a spring, because the spring force is conservative and returns the energy as kinetic energy."
         }
       ]
     },
