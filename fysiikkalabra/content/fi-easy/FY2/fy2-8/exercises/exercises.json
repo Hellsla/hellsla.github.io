@@ -475,7 +475,7 @@
     {
       "id": "fy2-8-L2-12",
       "level": 2,
-      "text": "Omakotitalo lämmitetään maakaasukattilalla. Talo tarvitsee vuodessa tyypillisesti lämpöä $15\\,000\\ldots25\\,000\\,\\text{kWh}$. Käytä keskimmäistä arvoa $20\\,000\\,\\text{kWh}$. Kattilan hyötysuhde on $90\\,\\%$. Se tarkoittaa, että $90\\,\\%$ polttoaineen energiasta menee lämmitykseen. Maakaasun lämpöarvo on $H = 47\\,\\text{MJ/kg}$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Polttoaineesta vapautuva energia on $E = Hm$. Arvioi ensin päässä, minkä suuruusluokan massan maakaasua talo polttaa vuodessa. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "text": "Omakotitalo lämmitetään maakaasukattilalla. Talo tarvitsee vuodessa tyypillisesti lämpöä $15\\,000\\ldots25\\,000\\,\\text{kWh}$. Käytä keskimmäistä arvoa $20\\,000\\,\\text{kWh}$. Kattilan hyötysuhde on $90\\,\\%$. Se tarkoittaa, että $90\\,\\%$ polttoaineen energiasta menee lämmitykseen. Maakaasun lämpöarvo on $H = 47\\,\\text{MJ/kg}$ ja $1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$. Polttoaineesta vapautuva energia on $E = Hm$. Arvioi ensin päässä, minkä suuruusluokan massan maakaasua talo polttaa vuodessa. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

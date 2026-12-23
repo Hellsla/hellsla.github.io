@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: b8de8808ed129f23
-SCOPE: delta added-exercise from 250da0413dc684b5 base 7c23a78e2fbb
+CONTENT-HASH: 710147c4ac6ac8d3
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy3-8-L2-11 — $\alpha$ is set as a stacked fraction $\tfrac{1}{\text{K}}$ inside running text, which sits cramped in the line; consider $\text{K}^{-1}$ if the set's other solutions allow.
+- [Minor] fy3-8-L2-11 task — "The order of magnitude is a power of ten." reads as a bare statement; clearer: "Give the order of magnitude as a power of ten."
+- [Minor] fy3-8-L2-11 More exact calculation (not changed here) — the aligned block ends with a comma and the sentence continues below; a full stop and a new sentence would read cleaner.
 
 ## Checked
-- Delta: only the added exercise fy3-8-L2-11. Captures current for this hash (stamp.txt matches).
-- Opened at 1280 px with answers, feedback and solution open: fy3-8-open-exercises-L2-1280-16, fy3-8-open-exercises-L2-1280-17.
-- Question, options, reason options, feedback, solution blocks (asked, principle, assumptions, formula, estimate, calculation, answer, reasonableness) render as KaTeX, aligned rows, no clipping or overflow; units upright with thin space; the new exercise reads like its neighbours. No figure is shown by it.
-- No 390 px open-solution capture exists; layout at 360 px is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Delta: fy3-8-L2-11 (task 10-20), the new definition sentences in the task and the "mental estimate" paragraph of the solution; diff read for this language.
+- Own Playwright captures of li#fy3-8-L2-11 from the built preview, answer and solution opened, 390 and 1280 px: task, both choice sets, whole solution. No .katex-error, no clipping or overflow; the sticky bar crossing the options is a capture artefact.
+- No figure in this exercise. Layout at 360 px reported as passed by the caller.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

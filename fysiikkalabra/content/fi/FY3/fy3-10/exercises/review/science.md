@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: fcef4760da7dd749
+CONTENT-HASH: dd4a32ae9241c78b
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Diff (exercises.json:384, fy3-10-L2-10, feedback on the reason "$n = p/(RT)$"): the wrong "$n = 41\,\text{mol}$" is gone. My previous Polish item asked for this, because $p/(RT) = 41\,\text{mol/m}^3$ is an amount per volume, not an amount.
-- The new wording ("ilman sitä tulos olisi sama mille tahansa huoneelle, vaikka komerolle") is physically right: without $V$ the result does not depend on the room's size. The reason stays wrong, and its feedback says why.
-- Recomputed: $10^{5}\cdot168/(8{,}31\cdot293{,}15) = 6{,}90\cdot10^{3}\,\text{mol}$, order of magnitude $10^{4}\,\text{mol}$. Nothing else changed, so exactly one option and one reason are still correct.
-- The hash was the same at the start and the end.
+- Hash dd4a32ae9241c78b, the same at the start and the end.
+- Delta: only the definition of the order of magnitude in the task text was changed and reviewed; the rest was not reviewed again.
+- fy3-10-L2-10: 10^5 · 168 / (8.31 · 293.15) = 6.90·10^3 mol, factor 6.9, over 3 → 10^4 mol = key. The extremes 4.24·10^3 and 1.00·10^4 mol → 10^4 mol.
+- Distractors under the rule: 2.3·10^3 → 10^3; 1.0·10^5 → 10^5; 6.9·10^5 → 10^6. Each matches its option; exactly one is correct.
+- The rule is now the same as the one the solution applies ("factor under/over 3"), and no option, feedback or solution step contradicts it. Finnish and English say the same.

@@ -167,7 +167,7 @@ The ratio of the given orders of magnitude is exactly $10^{4}$, but it does not 
 ## fy1-1-L2-06
 **Given:** from the table $d = a\cdot10^{n}\,\text{m}$: human $1.7\cdot10^{0}$, Earth $1.27\cdot10^{7}$, Sun $1.39\cdot10^{9}$ and Milky Way $9.46\cdot10^{20}$
 **Find:** the orders of magnitude of the objects and the difference in orders of magnitude between a human and the Milky Way
-**Principle:** The order of magnitude of the number $a\cdot10^{n}$ is the nearest power of ten: it is $10^{n}$ when $a$ is less than about $3$, and $10^{n+1}$ when $a$ is more than about $3$. The difference in orders of magnitude is the difference of the exponents.
+**Principle:** The order of magnitude of the number $a\cdot10^{n}$ is a power of ten: it is $10^{n}$ when $a$ is less than about $3$, and $10^{n+1}$ when $a$ is more than about $3$. The difference in orders of magnitude is the difference of the exponents.
 **Formula:** $$\begin{aligned} \text{steps} &= n_\text{larger} - n_\text{smaller} \\ &= n_\text{Milky Way} - n_\text{human} \end{aligned}$$ Here $n$ is the exponent of the order of magnitude.
 **Conversions:** Not needed: the exponents are numbers without a unit.
 **Substitution:** Human $1.7 < 3$, so $10^{0}\,\text{m}$. Earth $1.27 < 3$, so $10^{7}\,\text{m}$. Sun $1.39 < 3$, so $10^{9}\,\text{m}$. Milky Way $9.46 > 3$, so $10^{20+1} = 10^{21}\,\text{m}$. Thus $\text{steps} = 21 - 0 = 21$.

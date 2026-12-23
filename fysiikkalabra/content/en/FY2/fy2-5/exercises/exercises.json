@@ -110,7 +110,7 @@
     {
       "id": "fy2-5-L1-10",
       "level": 1,
-      "text": "The petrol tank of a passenger car holds about $50\\,\\textsf{l}$. The density of petrol is about $0.75\\,\\text{kg/l}$ and its heating value is $H = 43.4\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (MAFY). The energy released in burning is $E = Hm$. Estimate in your head the order of magnitude of the energy released when a full tank of petrol burns. The order of magnitude is the nearest power of ten.",
+      "text": "The petrol tank of a passenger car holds about $50\\,\\textsf{l}$. The density of petrol is about $0.75\\,\\text{kg/l}$ and its heating value is $H = 43.4\\,\\tfrac{\\text{MJ}}{\\text{kg}}$ (MAFY). The energy released in burning is $E = Hm$. Estimate in your head the order of magnitude of the energy released when a full tank of petrol burns. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.",
       "kind": [
         "model",
         "reasoning"

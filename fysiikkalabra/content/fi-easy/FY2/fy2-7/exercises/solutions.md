@@ -367,7 +367,7 @@ Malli olettaa, että teho pysyy tunnin samana. Kulutus kuitenkin muuttuu koko aj
 ## fy2-7-L2-11
 **Kysytty:** kotitalouden vuotuisen sähköenergian $E$ suuruusluokka jouleina.
 
-**Periaate:** Energia on teho kertaa aika, $E = Pt$. Tässä käytetään keskitehoa, joka kuvaa koko vuoden kulutusta. Kilowattitunti muunnetaan jouleiksi, koska suuruusluokka kysytään jouleina. Suuruusluokka on lähin kymmenpotenssi. Tarkka luku ei ole tärkeä.
+**Periaate:** Energia on teho kertaa aika, $E = Pt$. Tässä käytetään keskitehoa, joka kuvaa koko vuoden kulutusta. Kilowattitunti muunnetaan jouleiksi, koska suuruusluokka kysytään jouleina. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Tarkka luku ei ole tärkeä.
 
 **Mallivastaus:** Energia arvioidaan keskitehosta ja vuoden pituudesta.
 
