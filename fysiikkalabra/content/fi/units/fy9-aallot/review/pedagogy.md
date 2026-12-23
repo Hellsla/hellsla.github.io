@@ -1,13 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: ebe58471eaf9d8f6
-
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+CONTENT-HASH: e9b14736d29e4891
 
 ## Blocking
 None.
 
 ## Polish
 None.
-
-## Checked
-- This round changes no lesson, inquiry or exercise file of this unit.

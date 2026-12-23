@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: ab51f32f0915136e
+CONTENT-HASH: 5b197db226a82089
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
 
 ## Checked
-- Captures kuvat3/en-puhelin~1–3 (360 px): prompt, hints, solution typeset, decimal mark, no overflow.
-- Mistake feedback (18 m) read from the source diff.
+- Changed criteria texts in packet-en.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.

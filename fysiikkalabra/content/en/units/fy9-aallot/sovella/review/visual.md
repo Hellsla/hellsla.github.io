@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e52c3182da01203e
+CONTENT-HASH: 968bb01c9c6d09ec
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- None.
 
 ## Checked
-- Captures kuvat4/en-fy9-aallot-s2-c (360 px; solution crops rechecked after recapture): wrapping, formulas, units, decimal mark, language, no overflow.
-- Changed scoring details read from the source diff.
+- Changed criteria s7 b/c/d and s8 a/c: LaTeX for every number with unit, formulas well-formed, wording consistent across languages (en).

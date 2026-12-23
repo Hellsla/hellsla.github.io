@@ -616,14 +616,14 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "By what percentage did the total momentum decrease in test 2?",
+          "text": "By what percentage did the total momentum change in test 2?",
           "hints": [
             "Which quantity is compared before and after the collision, and which trolleys are moving in each situation?",
             "Before the collision only trolley A moves: $p = m_\\text{A} v_\\text{A}$. Afterwards the trolleys move together: $p' = (m_\\text{A} + m_\\text{B})\\,v'$. The relative change is $\\dfrac{p' - p}{p}$.",
-            "Use the values of the row of test 2. First calculate $p$ and $p'$ separately in $\\text{kg} \\cdot \\text{m/s}$ and then convert the change to a percentage. A negative change means that the momentum decreased. Give the answer as a positive number."
+            "Use the values of the row of test 2. First calculate $p$ and $p'$ separately in $\\text{kg} \\cdot \\text{m/s}$ and then convert the change to a percentage. The sign tells the direction."
           ],
           "answer": {
-            "value": 6.32,
+            "value": -6.32,
             "unit": "%",
             "tolerance": 0.05
           },
@@ -641,7 +641,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "Change about $-6.3\\,\\%$, so the momentum decreased by about $6.3\\,\\%$."
+              "detail": "Change about $-6.3\\,\\%$, so the momentum decreased by about $6\\,\\%$."
             }
           ]
         },

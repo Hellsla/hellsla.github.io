@@ -38,7 +38,7 @@ f_wall = f0 * v2 / (v2 - vb)                       # the wall hears a moving sou
 f_echo = f_wall * (v2 + vb) / v2                   # the bat is a moving listener of the wall's echo
 out.update({f"{S}-s2-a": round(1000 * lam2, 3), f"{S}-s2-b": round(d2, 4), f"{S}-s2-b-moved": round(moved, 4),
             f"{S}-s2-b-share": round(100 * moved / d2, 2), f"{S}-s2-c-wall": round(f_wall / 1000, 4),
-            f"{S}-s2-c-f": round(f_echo / 1000, 4), f"{S}-s2-c": round((f_echo - f0) / 1000, 4), f"{S}-s2-c-df": round(f_echo - f0, 1),
+            f"{S}-s2-c": round(f_echo / 1000, 4), f"{S}-s2-c-df": round(f_echo - f0, 1),
             f"{S}-s2-d-lam3k": round(v2 / 3000, 4)})
 
 # s3: the pendulum (invented data: g 9,81 m/s^2, the true length 1,5 cm longer than measured, hand-timing noise)

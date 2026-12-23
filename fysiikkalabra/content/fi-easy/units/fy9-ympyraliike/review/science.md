@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d62504cab0a49bf6
+CONTENT-HASH: caaa97e3630ee7bd
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
-- None.
+None.
 
 ## Polish
-- None.
+- s9a: criterion shows T ≈ 383 N and then T ≈ 380 N; matches the model solution (382,6 N, two sf), only a rounding step.
 
 ## Checked
-Inquiry, phone: 3.6·sqrt(0.40·9.81·18) = 30.26 km/h. Mistake values 8.40, 70.63 and 42.79 recomputed; feedback matches. The band 29.65–30.87 accepts 30 and rejects 31, where the coefficient needed is 0.42. Solution consistent. Sovella s3 c is back to the mass, 1.95/(4π²·0.250) = 0.1976 kg.
+Recomputed s9: T = 382,6 N; H = 331,3 N, V = 14,7 N, F = 331,7 N, angle 2,5°; m_s = 29,1 kg; T' = 270,5 N (-29 %); sums 5+4+3+3=15.
+New calculation (a) and units_precision (b) criteria match the model solution; the moment check about the outer end (V·L = m_t g L/2) is correct.

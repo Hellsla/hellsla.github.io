@@ -616,14 +616,14 @@
      "id": "a",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka monta prosenttia kokonaisliikemäärä pieneni kokeessa 2?",
+     "text": "Kuinka monta prosenttia kokonaisliikemäärä muuttui kokeessa 2?",
      "hints": [
       "Mitä suuretta verrataan ennen ja jälkeen törmäyksen, ja mitkä kärryt liikkuvat kummassakin tilanteessa?",
       "Ennen törmäystä liikkuu vain kärry A: $p = m_\\text{A} v_\\text{A}$. Jälkeen kärryt liikkuvat yhdessä: $p' = (m_\\text{A} + m_\\text{B})\\,v'$. Suhteellinen muutos on $\\dfrac{p' - p}{p}$.",
-      "Käytä kokeen 2 rivin arvoja. Laske ensin $p$ ja $p'$ erikseen yksikössä $\\text{kg} \\cdot \\text{m/s}$ ja muuta muutos prosenteiksi. Negatiivinen muutos tarkoittaa, että liikemäärä pieneni. Anna vastaus positiivisena lukuna."
+      "Käytä kokeen 2 rivin arvoja. Laske ensin $p$ ja $p'$ erikseen yksikössä $\\text{kg} \\cdot \\text{m/s}$ ja muuta muutos prosenteiksi. Etumerkki kertoo suunnan."
      ],
      "answer": {
-      "value": 6.32,
+      "value": -6.32,
       "unit": "%",
       "tolerance": 0.05
      },
@@ -641,7 +641,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "Muutos noin $-6{,}3\\,\\%$, eli liikemäärä pieneni noin $6{,}3\\,\\%$."
+       "detail": "Muutos noin $-6{,}3\\,\\%$, eli liikemäärä pieneni noin $6\\,\\%$."
       }
      ]
     },

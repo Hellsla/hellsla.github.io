@@ -1,4 +1,4 @@
-# FY9:n vastausruudut: 18 tehtävää (NYT → UUSI)
+# FY9:n vastausruudut: 15 tehtävää (NYT → UUSI)
 
 Opettajan hyväksyttäväksi. Mitään ei ole vielä hyväksytty. Haara `claude/fy9-vastausrajat` jatkaa jo yhdistetystä yhteisjunasta #1946. Kaikki muutokset ovat kolmella kielellä (suomi, englanti, helppo suomi).
 
@@ -20,13 +20,7 @@ Opettajan hyväksyttäväksi. Mitään ei ole vielä hyväksytty. Haara `claude/
 | Voimat, Sovella 7 c | 3 % | 2 % | väärä 47,3 m/s kelpasi |
 | Moderni fysiikka, Sovella 5 a | 4 % | 2 % | väärä 157,1 s kelpasi. Pisteytys: "tulokset 147–159 s hyväksytään" → "150–156 s" |
 
-## B. Ruutuun kysytään muuta tai oikea vastaus muuttuu (4)
-
-**Säilymislait, Sovella 5 a.** Miinusmerkin unohtaminen hylkäsi oikean prosentin.
-- NYT: "Kuinka monta prosenttia kokonaisliikemäärä muuttui kokeessa 2?" Oikea −6,32 %.
-- UUSI: "Kuinka monta prosenttia kokonaisliikemäärä pieneni kokeessa 2?" Oikea 6,32 %.
-- Vihje: "Etumerkki kertoo suunnan." → "Negatiivinen muutos tarkoittaa, että liikemäärä pieneni. Anna vastaus positiivisena lukuna."
-- Pisteytys: "pieneni noin 6 %" → "pieneni noin 6,3 %".
+## B. Ruutuun kysytään muuta tai oikea vastaus muuttuu (2)
 
 **Voimat, Sovella 1 c.** Kysytään pienintä kulmaa, jolla vene lähtee liukumaan. 19° kelpasi, vaikka vene silloin vielä pysyy.
 - NYT: oikea 19,29° ± 3 %. Vastaus "vähintään noin 19°".
@@ -37,20 +31,11 @@ Opettajan hyväksyttäväksi. Mitään ei ole vielä hyväksytty. Haara `claude/
 - NYT: oikea 126,7 Ω ± 4 %, joten 122 Ω kelpasi.
 - UUSI: kelpaavat 127 Ω, ylöspäin pyöristetty 130 Ω ja käyrän lukematarkkuuden vuoksi 125 Ω, mutta 122 Ω ei. Tekstit eivät muutu.
 
-**Aallot, Sovella 2 c.** Kaiun taajuus 31,08 kHz on lähellä pulssin 30,0 kHz:ä, joten vain toisen Doppler-vaiheen laskeva (30,54 kHz) sai lähes oikean luvun.
-- NYT: "Minkä taajuisena se kuulee seinästä heijastuneen kaiun?" Oikea 31,08 kHz.
-- UUSI: "Lepakko kuulee seinästä heijastuneen kaiun. Kuinka paljon suurempi kaiun taajuus on kuin lepakon lähettämän pulssin taajuus?" Oikea 1,08 kHz ± 3 %.
-- Vihjeen loppuun: "Vähennä lopuksi pulssin taajuus f₀." Vastaus: "Kaiun taajuus on noin 1,08 kHz suurempi kuin lähetetyn pulssin. Nopeudessa 6,0 m/s on kaksi merkitsevää numeroa, joten sen tarkkuudella ero on noin 1,1 kHz. Lepakko kuulee kaiun taajuudella f ≈ 31,1 kHz."
-
-## C. Lähtöluku tai ratkaisun luku muuttuu (3)
+## C. Lähtöluku tai ratkaisun luku muuttuu (2)
 
 **Säilymislait, pyöräilijä.** Alkunopeuden unohtaminen antoi lähes oikean vastauksen.
 - NYT: alkunopeus 3,0 m/s, vastaus 13 m/s (49 km/h). UUSI: 5,0 m/s, vastaus 14 m/s (51 km/h).
 - Uusi virhepalaute: "Unohdit alkunopeuden. Pyöräilijällä on jo mäen päällä liike-energiaa ½mv₁², ja se kuuluu energiaperiaatteeseen."
-
-**Ympyräliike, puhelin kojelaudalla.** Kysytään suurinta nopeutta: 28 km/h kelpasi, vaikka puhelin silloin jo liukuu.
-- NYT: säde 15 m, vastaus 27 km/h, hyväksyy ± 3 %. UUSI: säde 18 m, vastaus 30 km/h, hyväksyy ± 2 %.
-- Järkevyys: "joten tulos on tavallisen vauhdin sisällä" → "… tavallisen vauhdin ylärajalla".
 
 **Tehtäväpankki, ympyräliike 21 (hyllyn kaatumiskulma).** Oikea vastaus on 12,5°, mutta ratkaisun lopussa luki 13°, jota ruutu ei hyväksy.
 - NYT: "Kulma on pieni, α ≈ 13°." UUSI: "Kulma on pieni, α ≈ 12,5°." Hyväksymisraja pysyy 2 %:ssa, koska väljempi raja päästäisi läpi väärän kaavan (12,84°).
@@ -63,5 +48,6 @@ Suositus: jätetään näin, koska vertailu punnittuun massaan on tehtävän tar
 
 ## Jää tekemättä
 
-- `fy9-aallot-s1` c ja `fy9-magnetismi-valo-s15` a: vaativat muutoksen tarkistimeen, joka on kaikkien kurssien yhteinen.
+- Aallot, Sovella 1 c ja 2 c, ympyräliikkeen puhelintehtävä ja säilymislait, Sovella 5 a: ne korjataan PR:ssä #1985 opettajan jo hyväksymällä tavalla (B 856).
+- `fy9-magnetismi-valo-s15` a: vaatii muutoksen tarkistimeen, joka on kaikkien kurssien yhteinen.
 - `fy9-sahkokentta`n koko Sovella-sarjalla ei ole fysiikan eikä pedagogiikan katselmointia. Tässä katsottiin vain kohta 8 c.

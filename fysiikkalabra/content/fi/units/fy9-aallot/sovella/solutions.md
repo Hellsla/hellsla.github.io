@@ -85,14 +85,14 @@ $$, koska nopeus on sama.
 
 ### c)
 **Annettu:** pulssin taajuus $f_0 = 30{,}0\,\text{kHz}$, lepakon nopeus $v_\text{L} = 6{,}0\,\text{m/s}$ kohti seinää, äänen nopeus $v = 340\,\text{m/s}$, seinä paikallaan
-**Kysytty:** kuinka paljon lepakon kuuleman kaiun taajuus $f$ on pulssin taajuutta suurempi, $\Delta f = f - f_0$
+**Kysytty:** lepakon kuuleman kaiun taajuus $f$
 **Periaate:** Dopplerin ilmiö tapahtuu kahdesti (luku *Ääni aaltona: korkeus, sointiväri ja Dopplerin ilmiö*). Lepakko on ensin lähde ja sitten kuulija, ja sen nopeus on lähteenä $v_\text{L}$ ja kuulijana $v_\text{H} = v_\text{L}$.
 
 Ensin lepakko on liikkuva lähde ja seinä paikallaan oleva vastaanottaja: lähestyvän lähteen edessä aallonpituus lyhenee. Seinä heijastaa vastaanottamansa taajuuden paikallaan olevana lähteenä, ja lepakko on nyt kuulija, joka lähestyy sitä ja kohtaa rintamat useammin. Kummassakin vaiheessa lähestyminen nostaa taajuutta.
 **Kaava:** $f_\text{s} = f_0 \cdot \dfrac{v}{v - v_\text{L}}$ ja $f = f_\text{s} \cdot \dfrac{v + v_\text{H}}{v}$, ja koska $v_\text{H} = v_\text{L}$, $f = f_0 \cdot \dfrac{v + v_\text{L}}{v - v_\text{L}}$
 **Muunnokset:** Taajuus pysyy yksikössä $\text{kHz}$, koska nopeuksien suhde on yksikötön.
-**Sijoitus:** $f_\text{s} = 30{,}0\,\text{kHz} \cdot \dfrac{340\,\text{m/s}}{334\,\text{m/s}} = 30{,}54\,\text{kHz}$ ja $f = 30{,}54\,\text{kHz} \cdot \dfrac{346\,\text{m/s}}{340\,\text{m/s}} = 31{,}08\,\text{kHz}$, joten $\Delta f = 31{,}08\,\text{kHz} - 30{,}0\,\text{kHz} = 1{,}08\,\text{kHz}$
-**Vastaus:** Kaiun taajuus on noin $1{,}08\,\text{kHz}$ suurempi kuin lähetetyn pulssin. Nopeudessa $6{,}0\,\text{m/s}$ on kaksi merkitsevää numeroa, joten sen tarkkuudella ero on noin $1{,}1\,\text{kHz}$. Lepakko kuulee kaiun taajuudella $f \approx 31{,}1\,\text{kHz}$.
+**Sijoitus:** $f_\text{s} = 30{,}0\,\text{kHz} \cdot \dfrac{340\,\text{m/s}}{334\,\text{m/s}} = 30{,}54\,\text{kHz}$ ja $f = 30{,}54\,\text{kHz} \cdot \dfrac{346\,\text{m/s}}{340\,\text{m/s}} = 31{,}08\,\text{kHz}$
+**Vastaus:** $f \approx 31{,}1\,\text{kHz}$ eli noin $1{,}1\,\text{kHz}$ lähetettyä pulssia korkeampi, kolme merkitsevää numeroa kuten taajuus $30{,}0\,\text{kHz}$.
 **Järkevyys:** Pienillä nopeuksilla kumpikin vaihe nostaa taajuutta noin osuudella $\tfrac{v_\text{L}}{v} = \tfrac{6{,}0}{340} \approx 1{,}8\,\%$, yhteensä noin $3{,}5\,\%$, ja $$
 30{,}0\,\text{kHz} \cdot 1{,}035 \approx 31{,}1\,\text{kHz}
 $$. Kuultu taajuus on suurempi kuin $f_0$, kuten lähestyttäessä kuuluu.
@@ -106,7 +106,7 @@ Ultraäänen aallonpituus $11\,\text{mm}$ on hyttysen kokoluokkaa, joten hyttyne
 
 ### Yleisiä virheitä
 - b-kohdassa etäisyys lasketaan $d = vt \approx 4{,}1\,\text{m}$ jakamatta kahdella.
-- c-kohdassa lasketaan vain toinen vaihe, jolloin tulos on $30{,}5\,\text{kHz}$ ja ero vain $0{,}5\,\text{kHz}$, tai valitaan etumerkit niin, että lähestyvä lepakko kuulee matalamman taajuuden.
+- c-kohdassa lasketaan vain toinen vaihe, jolloin tulos on $30{,}5\,\text{kHz}$, tai valitaan etumerkit niin, että lähestyvä lepakko kuulee matalamman taajuuden.
 - c-kohdassa lepakon nopeus lisätään äänen nopeuteen ilman Dopplerin kaavaa ja aallonpituus jätetään samaksi.
 - d-kohdassa vedotaan siihen, että matala ääni on heikompi; ratkaiseva on aallonpituuden ja kohteen koon suhde.
 

@@ -1,13 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: ebe58471eaf9d8f6
-
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+CONTENT-HASH: e9b14736d29e4891
 
 ## Blocking
-- None.
+- Ei estäviä.
 
 ## Polish
-- None.
+- Ei huomautettavaa.
 
 ## Checked
-The only change under this unit is Sovella s2 c. Recomputed: 31.08 kHz, difference 1.078 kHz. The inquiry is untouched. The band 1.048–1.112 kHz rejects the wrong-sign 1.04.
+Delta: 8 tehtävää, 20 + 7 · 15 = 125 pistettä.

@@ -424,10 +424,10 @@
    "stage": "sovella",
    "type": "numeric",
    "title": "Puhelin liikenneympyrässä",
-   "prompt": "Puhelin on auton kojelaudalla liukuestematon päällä. Puhelimen ja maton välinen lepokitkakerroin on $0{,}40$. Auto ajaa vaakasuorassa liikenneympyrässä tasaisella vauhdilla, ja puhelin kulkee ympyrää, jonka säde on $18\\,\\text{m}$. Millä suurimmalla nopeudella auto voi ajaa, ettei puhelin lähde liukumaan? Vastaa kilometreinä tunnissa.",
-   "answer": 30.26,
+   "prompt": "Puhelin on auton kojelaudalla liukuestematon päällä. Puhelimen ja maton välinen lepokitkakerroin on $0{,}40$. Auto ajaa vaakasuorassa liikenneympyrässä tasaisella vauhdilla, ja puhelin kulkee ympyrää, jonka säde on $15\\,\\text{m}$. Millä suurimmalla nopeudella auto voi ajaa, ettei puhelin lähde liukumaan? Vastaa kilometreinä tunnissa.",
+   "answer": 27.62,
    "unit": "km/h",
-   "tolerance": 0.02,
+   "tolerance": 0.03,
    "hints": [
     "Mikä voima pitää puhelimen ympyräradalla auton mukana? Mihin suuntaan se osoittaa?",
     "Lepokitka on puhelimen ainoa vaakasuora voima: $F_{\\mu 0} = m\\tfrac{v^2}{r}$, ja se voi olla enintään $\\mu_0 N = \\mu_0 mg$.",
@@ -435,19 +435,19 @@
    ],
    "mistakes": [
     {
-     "value": 8.4,
+     "value": 7.67,
      "feedback": "Tämä on nopeus metreinä sekunnissa. Muunna: $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$."
     },
     {
-     "value": 70.63,
+     "value": 58.86,
      "feedback": "Laskit nopeuden neliön $\\mu_0 g r$ yksikössä $\\text{m}^2/\\text{s}^2$. Ota neliöjuuri ja muunna kilometreiksi tunnissa."
     },
     {
-     "value": 42.79,
-     "feedback": "Käytit ympyrän halkaisijaa. Liikeyhtälössä $m\\tfrac{v^2}{r}$ on radan säde $18\\,\\text{m}$."
+     "value": 39.06,
+     "feedback": "Käytit ympyrän halkaisijaa. Liikeyhtälössä $m\\tfrac{v^2}{r}$ on radan säde $15\\,\\text{m}$."
     }
    ],
-   "solution": "**Annettu:** lepokitkakerroin $\\mu_0 = 0{,}40$, radan säde $r = 18\\,\\text{m}$, vaakasuora rata ja tasainen vauhti, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin nopeus $v$, jolla puhelin ei liu'u, kilometreinä tunnissa\n\n**Periaate:** Puhelin kulkee auton mukana tasaisessa ympyräliikkeessä, joten siihen vaikuttavien voimien summa osoittaa radan keskipisteeseen. Pystysuunnassa paino ja tukivoima kumoavat toisensa, $N = mg$. Vaakasuunnassa ainoa voima on maton lepokitka, joten se on keskeisvoima. Lepokitka voi olla enintään $\\mu_0 N$, ja suurimmalla nopeudella se on juuri tämän suuruinen (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*).\n\n**Kaava:** Newtonin 2. laki $\\Sigma F = ma$, kun tasaisessa ympyräliikkeessä $a = a_\\text{n} = \\dfrac{v^2}{r}$: $\\mu_0 mg = m\\dfrac{v^2}{r}$, joten massa supistuu ja $v = \\sqrt{\\mu_0 g r}$\n\n**Muunnokset:** Nopeus saadaan yksikössä $\\text{m/s}$ ja muunnetaan sijoittamalla $1\\,\\text{m} = 0{,}001\\,\\text{km}$ ja $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$, eli $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$.\n\n**Sijoitus:** $v = \\sqrt{0{,}40 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 18\\,\\text{m}} = \\sqrt{70{,}63\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 8{,}404\\,\\text{m/s} = 8{,}404 \\cdot 3{,}6\\,\\text{km/h} = 30{,}3\\,\\text{km/h}$\n\n**Vastaus:** $v \\approx 30\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}40$ ja säteessä $18\\,\\text{m}$. Suurin sallittu nopeus pyöristetään alaspäin, jotta raja ei ylity.\n\n**Järkevyys:** Liikenneympyrässä ajetaan tavallisesti $20\\text{–}30\\,\\text{km/h}$, joten tulos on tavallisen vauhdin ylärajalla: nopeassa ajossa puhelin voi liukua kojelaudalla jo ennen kuin auto menettää pitonsa. Nopeudella $31\\,\\text{km/h}$ tarvittaisiin kerroin $\\tfrac{v^2}{gr} \\approx 0{,}42 > 0{,}40$, joten puhelin liukuisi. Normaalikiihtyvyys on rajalla $\\mu_0 g \\approx 3{,}9\\,\\text{m/s}^2$. Massa supistui, joten raskas ja kevyt puhelin lähtevät liukumaan samalla nopeudella."
+   "solution": "**Annettu:** lepokitkakerroin $\\mu_0 = 0{,}40$, radan säde $r = 15\\,\\text{m}$, vaakasuora rata ja tasainen vauhti, $g = 9{,}81\\,\\text{m/s}^2$\n\n**Kysytty:** suurin nopeus $v$, jolla puhelin ei liu'u, kilometreinä tunnissa\n\n**Periaate:** Puhelin kulkee auton mukana tasaisessa ympyräliikkeessä, joten siihen vaikuttavien voimien summa osoittaa radan keskipisteeseen. Pystysuunnassa paino ja tukivoima kumoavat toisensa, $N = mg$. Vaakasuunnassa ainoa voima on maton lepokitka, joten se on keskeisvoima. Lepokitka voi olla enintään $\\mu_0 N$, ja suurimmalla nopeudella se on juuri tämän suuruinen (luku *Normaalikiihtyvyys ja ympyräliikkeen liikeyhtälö*).\n\n**Kaava:** Newtonin 2. laki $\\Sigma F = ma$, kun tasaisessa ympyräliikkeessä $a = a_\\text{n} = \\dfrac{v^2}{r}$: $\\mu_0 mg = m\\dfrac{v^2}{r}$, joten massa supistuu ja $v = \\sqrt{\\mu_0 g r}$\n\n**Muunnokset:** Nopeus saadaan yksikössä $\\text{m/s}$ ja muunnetaan sijoittamalla $1\\,\\text{m} = 0{,}001\\,\\text{km}$ ja $1\\,\\text{s} = \\tfrac{1}{3600}\\,\\text{h}$, eli $1\\,\\text{m/s} = 3{,}6\\,\\text{km/h}$.\n\n**Sijoitus:** $v = \\sqrt{0{,}40 \\cdot 9{,}81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 15\\,\\text{m}} = \\sqrt{58{,}86\\,\\tfrac{\\text{m}^2}{\\text{s}^2}} = 7{,}672\\,\\text{m/s} = 7{,}672 \\cdot 3{,}6\\,\\text{km/h} = 27{,}6\\,\\text{km/h}$\n\n**Vastaus:** $v \\approx 27\\,\\text{km/h}$, kaksi merkitsevää numeroa kuten kitkakertoimessa $0{,}40$ ja säteessä $15\\,\\text{m}$. Suurin sallittu nopeus pyöristetään alaspäin, jotta raja ei ylity.\n\n**Järkevyys:** Liikenneympyrässä ajetaan tavallisesti $20\\text{–}30\\,\\text{km/h}$, joten tulos on tavallisen vauhdin sisällä: nopeassa ajossa puhelin voi liukua kojelaudalla jo ennen kuin auto menettää pitonsa. Nopeudella $28\\,\\text{km/h}$ tarvittaisiin kerroin $\\tfrac{v^2}{gr} \\approx 0{,}41 > 0{,}40$, joten puhelin liukuisi. Normaalikiihtyvyys on rajalla $\\mu_0 g \\approx 3{,}9\\,\\text{m/s}^2$. Massa supistui, joten raskas ja kevyt puhelin lähtevät liukumaan samalla nopeudella."
   },
   {
    "id": "tiedesatelliitti",

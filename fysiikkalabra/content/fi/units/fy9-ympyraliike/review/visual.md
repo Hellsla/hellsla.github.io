@@ -1,14 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 25f05992a2cc952e
+CONTENT-HASH: 5d9fde5469618679
 
-Delta review of the answer-key and tolerance changes; the rest not re-judged.
+Delta review of the changed tasks under B 312; the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] phone task, reasonableness: the automatic formula split puts "≈ 0,42 > 0,40" on two lines and the comma before "joten" is not shown; renderer behaviour, not introduced here.
+None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
 
 ## Checked
-- Captures kuvat3/fi-puhelin~1–3 (360 px): prompt, hints, solution typeset, decimal mark, no overflow.
-- Mistake feedback (18 m) read from the source diff.
+- Changed criteria texts in packet-fi.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.
