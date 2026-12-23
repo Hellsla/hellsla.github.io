@@ -4,7 +4,7 @@
   "learn": [
     "calculate the charging time, the energy from the grid and the cost of charging from the battery energy, current and efficiency.",
     "compare single-phase and three-phase charging and explain when simultaneous loads exceed the current of the main fuses.",
-    "explain with Joule's law why a charging station has its own circuit and residual current device, and why extension cords and loose joints heat up."
+    "explain with Joule's law a charging station's own circuit and residual current device, and why extension cords and loose joints heat up."
   ],
   "prior": [
     "The energy of a battery is the nominal voltage times the capacity, $W = UQ$, and the efficiency of charging is below $100\\,\\%$ (chapter *Batteries and the charging circuit*)",
