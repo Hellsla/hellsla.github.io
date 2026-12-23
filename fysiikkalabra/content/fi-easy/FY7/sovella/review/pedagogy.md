@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 182dcd469591ab8d
+CONTENT-HASH: 21fd1389f4583a37
 
 ## Blocking
 None.
@@ -15,9 +15,7 @@ None.
 - s3 d, model solution: in m = ρlA the symbol ρ now means density, while the same task uses ρ for resistivity. A distinct symbol or the word "density" at the formula would avoid the confusion.
 
 ## Checked
-- Delta review of the rubric change and its teacher-approved corrections (commits dc34f655, c24ea45f): ticks s3 b1, d1, d2; s4 b3; s5 a1, b1, d3, and the "Hyväksytään myös" sentences naming them. The rest rests on the earlier delta review.
-- Fixed since the last report: the second act in s4 b3; the s3 d ticks now match the 30-fold estimate; s5 b1 now matches its detail and the solution; s3 b1 states the same-power condition.
-- Each changed tick is something a student can see in their own answer; points and part sums unchanged.
-- Naming sentences point to the new tick openings.
-- fi-easy changed ticks and naming sentences match fi.
-- Commit 3982e273: the two s3 formulas with the quantity in front (m =, F/l =) are correct.
+- Delta review from 79fb969f2e: tasks.json is unchanged; solutions.md changes on two lines.
+- s1 e: the ratio line is split before "≈ 0,91" for wrapping. Numbers, order and reasoning are unchanged, and the sentence still reads as one chain.
+- s2 e: the substitution now gives 0,9549 N (was 0,955 N). It matches answers.py, and the stated answer 0,95 N now follows without an apparent double rounding.
+- No rubric, prompt, point or common-mistake text is touched, so the learning demand and self-assessment are as before. The Polish items above are carried over from the previous report and still apply.
