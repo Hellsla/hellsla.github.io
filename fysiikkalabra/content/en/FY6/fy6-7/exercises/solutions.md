@@ -128,7 +128,7 @@ The electrical energy becomes the internal energy of the resistor, which is tran
 The unit therefore belongs to the quantity that is power times time.
 **Model answer:** The kilowatt-hour measures energy, because it is power multiplied by the time of use: $1\,\text{kWh} = 1\,\text{kW} \cdot 1\,\text{h}$. Power is not the right answer, because power tells the rate and its unit, the kilowatt, does not have time as a factor.
 
-Current is not the right answer, because its unit is the ampere and an electricity bill charges for energy. Price is not the right answer, because the kilowatt-hour is a physical quantity, and a price is obtained only by multiplying the energy by a price.
+Current is not the right answer, because its unit is the ampere and an electricity bill charges for energy. Price is not the right answer, because the kilowatt-hour is a unit of energy, and a price is obtained only by multiplying the energy by a price.
 
 ## fy6-7-L1-07
 **Given:** power $P = 0.90\,\text{kW}$, time of use $15\,\text{min}$ a day, $30$ days, price $a = 18\,\text{c/kWh}$
