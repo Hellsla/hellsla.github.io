@@ -90,7 +90,6 @@ Feature freeze: vain virhe-, pedagogiikka- ja saavutettavuuskorjauksia, ei uusia
 
 ## 79. Ahjo – opettajan työkalut / Luokkahuonetyökalut (opettaja 2026-12-12; brief `docs/audits/2026-12-12-ahjo-opettajan-tyokalut/BRIEF.md`; loki §79)
 79.1 (#1338) ja 79.1b (#1354, B 400, B 404) ja 79.2 (#1343, ajanhallinta) yhdistetty mainin git login mukaan (EPÄVARMA: tiedostossa 79.2 oli merkitty Varattu). 79.3 (onnenpyörä, ryhmäjako, pisteet; #1345 suljettu, sisältö on #1430:ssa) ja 79.4 **Varattu: claude/79-4-luokkatyokalut-yhteenveto (PR #1430, sisältää 79.3:n; yhdistetään ensin ja yksin)** (B 422): etusivun Luokkanäyttö-kortti pois, toisto pois Luokkahuonetyökalut-sivulta, Kehäajastin ja Ajastin yhdeksi, Onnenpyörä omaksi kortikseen; ennen/jälkeen-kuvat opettajalle. 79.5–79.10 kirjataan `SUUNNITELMA.md`:n mukaan koordinaattorin kautta.
-79.11 (B 754) Opettajan työkalujen korjaukset (tarkistus #1915: K1, K2, V1–V3, V5–V12, S2) **Varattu: claude/opetyokalut-korjaukset**
 
 ## 80–82. Edistyminen, CSI, käytettävyys (loki §80–§82)
 - 80 (brief `docs/audits/2026-12-12-edistyminen-vienti-tuonti/BRIEF.md`): 80.1 PR A tehty (#1341, B 374). 80.2 QR-siirto (PR B) omana PR:nään.

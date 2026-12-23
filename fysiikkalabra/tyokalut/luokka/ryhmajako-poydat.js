@@ -8,7 +8,7 @@
   'use strict';
   const mount = document.getElementById('tool');
   if (!mount || !window.LuokkaGroups) return;
-  const { LANG, el, esc, say, COLOURS } = window.LuokkaUI, R = window.LuokkaRandom, G = window.LuokkaGroups;
+  const { LANG, el, esc, say, keepWork, COLOURS } = window.LuokkaUI, R = window.LuokkaRandom, G = window.LuokkaGroups;
   const T = {
     fi: { view: 'Näkymä', lists: 'Ryhmät', tables: 'Pöydät', tcount: 'Pöytiä', seats: 'Paikkoja pöydässä', place: 'Jaa pöytiin', again: 'Jaa uudelleen',
       png: 'Lataa PNG', svg: 'Lataa SVG', sel: 'Valittu pöytä', table: 'Pöytä {n}', tname: 'Pöydän {n} nimi', move: 'Siirrä', moveLbl: 'Siirrä pöytää: {t}',
@@ -64,13 +64,14 @@
     area.innerHTML = tables.map((t, i) => {
       const chips = Array.from({ length: t.seats }, (_, k) => t.people[k] != null
         ? `<li>${esc(t.people[k])}</li>` : `<li class="empty" aria-label="${esc(T.empty)}"><span aria-hidden="true">–</span></li>`).join('');
-      return `<div class="tbl${i === sel ? ' sel' : ''}${t.locked ? ' lk' : ''}" data-id="${t.id}" style="left:${t.x.toFixed(2)}%;top:${t.y.toFixed(2)}%;--c:${COLOURS[t.colour][2]};--tink:${COLOURS[t.colour][3]}">` +
+      return `<div class="tbl${G.who() === 'list' ? ' names' : ''}${i === sel ? ' sel' : ''}${t.locked ? ' lk' : ''}" data-id="${t.id}" style="left:${t.x.toFixed(2)}%;top:${t.y.toFixed(2)}%;--c:${COLOURS[t.colour][2]};--tink:${COLOURS[t.colour][3]}">` +
         `<div class="thead"><input class="tn" type="text" maxlength="20" value="${esc(t.name)}" aria-label="${esc(f(T.tname, { n: i + 1 }))}" data-i="${i}" autocomplete="off">` +
         `<button type="button" class="thandle" data-i="${i}" aria-label="${esc(f(T.moveLbl, { t: t.name }))}" aria-pressed="${i === sel}"><span aria-hidden="true">✥</span> ${esc(T.move)}</button></div>` +
         `<ul class="tseats">${chips}</ul>${t.locked ? `<p class="tlock">${esc(T.locked)}</p>` : ''}</div>`;
     }).join('');
     $('tcount').textContent = tables.length; $('tadd').disabled = tables.length >= MAXT; $('tdel').disabled = tables.length <= 1;
     editor();
+    area.classList.toggle('names', G.who() === 'list');
     unseated();
   }
   // after a seat or a table has been taken away, say at once how many are left without a seat
@@ -167,6 +168,7 @@
   $('v-lists').addEventListener('click', () => view('lists'));
   $('v-tables').addEventListener('click', () => view('tables'));
   mount.dataset.view = 'lists';
+  keepWork(() => tables.some((t) => t.locked || t.moved));
 
   // ---- the picture of the map (PNG, SVG) --------------------------------------------------------------------
   // one list of shapes and texts, drawn by canvas for the PNG and written as SVG text for the SVG: the same picture

@@ -933,6 +933,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     "väärin": "wrong",
     "Arvotut": "Drawn",
     "Poistetaanko tallennettu nimilista?": "Delete the saved name list?",
+    "Taulu on muuttunut toisessa ikkunassa. Lataa sivu uudelleen.": "The board was changed in another window. Reload the page.",
     "Voit liittää luokkalistan: nimet näytetään muodossa Etunimi S.": "You can paste a class list: names are shown as First name S.",
     "Lista on tyhjä": "The list is empty",
     "Kaikki on arvottu": "Everything has been drawn",
@@ -2011,6 +2012,10 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
   }
   editor.addEventListener('mousedown', () => setAllSelected(false));
   editor.addEventListener('blur', () => setAllSelected(false));
+  // Tab indents; Esc and then Tab / Shift+Tab moves the focus out of the text
+  let tabLeaves = false;
+  editor.addEventListener('mousedown', () => { tabLeaves = false; });
+  editor.addEventListener('blur', () => { tabLeaves = false; });
   editor.addEventListener('keydown', e => {
     if (e.target.closest('.img-label')){ requestAnimationFrame(placeImgBar); return; }
     const mod = e.ctrlKey || e.metaKey;
@@ -2022,7 +2027,16 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       }
       if (!['Shift', 'Control', 'Meta', 'Alt'].includes(e.key)) setAllSelected(false);
     }
+    const leave = tabLeaves;
+    if (e.key !== 'Shift') tabLeaves = e.key === 'Escape' && !e.target.closest('.math-editor');
     if (e.key === 'Tab' && !e.ctrlKey && !e.altKey && !e.metaKey && !e.target.closest('.math-editor')){
+      if (leave){
+        // the browser moves the focus; for that moment nothing inside the text is a stop on the way
+        const inner = [...editor.querySelectorAll('textarea,[contenteditable="true"],[tabindex],a[href]')].map(x => [x, x.getAttribute('tabindex')]);
+        inner.forEach(([x]) => x.setAttribute('tabindex', '-1'));
+        setTimeout(() => inner.forEach(([x, v]) => v === null ? x.removeAttribute('tabindex') : x.setAttribute('tabindex', v)));
+        return;
+      }
       e.preventDefault();
       const sel = getSelection();
       if (sel.rangeCount) indentLines(sel.getRangeAt(0), e.shiftKey ? -1 : 1);
@@ -3050,7 +3064,12 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     const typing=e.target.isContentEditable || e.target.closest('input,textarea,select,[contenteditable="true"],.math-editor');
     if(typing || e.ctrlKey || e.metaKey || e.altKey) return;
     if(e.target.closest('#wheel,#lesson')) return; // Space and Enter belong to the wheel's own buttons
-    if(e.code==='Space'){e.preventDefault();toggleTimer();}
+    if(e.code==='Space'){
+      if(e.target.closest('button,summary,a[href],[role="button"]')) return; // Space presses the focused control
+      e.preventDefault();
+      if(!cardState.timer.open) setCard('timer', true);
+      toggleTimer();
+    }
     else if(e.key.toLowerCase()==='r') resetTimer();
     else if(e.key.toLowerCase()==='f') toggleFullscreen();
     else if(e.key.toLowerCase()==='l') toggleCard('calc');
@@ -3269,7 +3288,19 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
     function req(r){ return new Promise((res, rej) => { r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
     function tx(mode){ return db.transaction(STORE, mode).objectStore(STORE); }
     function warn(msg){ noteFooter.textContent = msg; noteFooter.classList.add('warn'); }
+    // Each change of a board's content leaves a mark in localStorage, which all windows share. A window whose own mark
+    // is not the latest has an old copy: it does not write over the newer one.
+    const marks = new Map(), written = new Map();   // board id -> this window's mark / the content it last had
+    const markKey = id => 'kiviruukki.rev.' + id;
+    const readMark = id => { try{ return localStorage.getItem(markKey(id)) || ''; }catch(_){ return ''; } };
+    const content = b => JSON.stringify([b.name, b.html || '', b.strokes || []]);
     function put(board){
+      if (readMark(board.id) !== (marks.get(board.id) || '')){ warn(t('Taulu on muuttunut toisessa ikkunassa. Lataa sivu uudelleen.')); return Promise.resolve(); }
+      const now = content(board);
+      if (written.get(board.id) !== now){
+        const mark = uid();
+        try{ localStorage.setItem(markKey(board.id), mark); marks.set(board.id, mark); written.set(board.id, now); }catch(_){}
+      }
       return req(tx('readwrite').put(board)).then(() => { noteFooter.classList.remove('warn'); noteFooter.textContent = ''; })
         .catch(() => warn(t('Taulun tallennus ei onnistunut: selaimen tallennustila on täynnä. Poista kuvia tai vanhoja tauluja.')));
     }
@@ -3407,6 +3438,8 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
         if (same && cleanString(same.html) === html && JSON.stringify(same.strokes || []) === JSON.stringify(strokesIn)) continue;
         const b = {id: same ? uid() : (src.id || uid()), name: String(src.name || nextName()).slice(0, 80),
           html, strokes: strokesIn, created: Date.now() + added, updated: src.updated || Date.now()};
+        // an id new to this window (a deleted board brought back from a file) may have an old mark
+        marks.set(b.id, readMark(b.id)); written.delete(b.id);
         list.push(b); await put(b); added++;
         if (!first) first = b;
       }
@@ -3431,6 +3464,7 @@ body:fullscreen .topbar:hover,body:fullscreen .topbar:focus-within,body:-webkit-
       r.onsuccess = async () => {
         db = r.result;
         list = (await req(tx('readonly').getAll()).catch(() => [])).sort((a, b) => a.created - b.created);
+        list.forEach(b => { marks.set(b.id, readMark(b.id)); written.set(b.id, content(b)); });
         if (!list.length){
           // first run: move the existing note and drawing into "Taulu 1"
           const old = {id: uid(), name: t('Taulu') + ' 1', html: serialize(), strokes: strokes.slice(), created: Date.now()};

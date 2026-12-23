@@ -8,6 +8,14 @@
   const full = () => document.fullscreenElement === frame;
   let want = false;
   const settle = () => { if (!want && full() && document.exitFullscreen) document.exitFullscreen().catch(() => {}); };
+  // Space and F work also before the frame has been clicked: they are passed on to the ring timer
+  addEventListener('keydown', (e) => {
+    if (e.ctrlKey || e.metaKey || e.altKey || e.repeat || (e.target !== document.body && e.target !== document.documentElement)) return;
+    const key = e.key.toLowerCase();
+    if (key !== ' ' && key !== 'f') return;
+    e.preventDefault();
+    frame.contentWindow.postMessage({ kehaajastin: 'key', key }, '*');
+  });
   addEventListener('message', (e) => {
     if (e.source !== frame.contentWindow || !e.data) return;
     if (e.data.kehaajastin === 'h' && !full() && e.data.h > 0) frame.style.height = e.data.h + 'px';
