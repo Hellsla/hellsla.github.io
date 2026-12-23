@@ -305,7 +305,7 @@
    "reasons": [
     {
      "text": "Kun ydin jakautuu osiin, sen sidosenergia vapautuu syntyvien ytimien liike-energiaksi.",
-     "feedback": "Sidosenergia ei ole ytimeen varastoitunutta energiaa. Se vapautui, kun ydin muodostui. Sama energia tarvitaan, kun ydin hajotetaan osiin."
+     "feedback": "Sidosenergia ei ole ytimeen varastoitunutta energiaa. Se vapautui, kun ydin muodostui. Sama energia tarvitaan, kun ydin hajotetaan erillisiksi nukleoneiksi."
     },
     {
      "text": "Ytimen jakautuminen vaatii aina energiaa, koska vahva vuorovaikutus sitoo nukleonit yhteen.",
@@ -341,14 +341,14 @@
    "id": "fy8-11-L3-01",
    "level": 3,
    "text": "Olkiluoto 3:n reaktorin lämpöteho on $4300\\,\\text{MW}$. Kussakin uraani-235:n fissiossa vapautuu keskimäärin $200\\,\\text{MeV}$. Uraani-235:n atomimassa on $235{,}0439282\\,\\text{u}$, ja $1\\,\\text{u} = 1{,}66054 \\cdot 10^{-27}\\,\\text{kg}$. Oleta, että koko lämpöteho syntyy uraani-235:n fissioista. Kuinka monta kilogrammaa uraani-235:tä fissioituu reaktorissa vuorokaudessa?",
-   "answer": 4.5,
+   "answer": 4.53,
    "unit": "kg",
    "tolerance": 0.02
   },
   {
    "id": "fy8-11-L3-02",
    "level": 3,
-   "text": "Auringon säteilyteho on $3{,}83 \\cdot 10^{26}\\,\\text{W}$. Energia syntyy Auringon ytimessä fuusiossa. Kokonaisreaktiossa neljästä vetyytimestä syntyy yksi helium-4-ydin.\n\nVapautuva energia saadaan neljän vetyatomin ja yhden heliumatomin massojen erotuksesta. Vetyatomin massa on $1{,}0078250\\,\\text{u}$ ja helium-4-atomin massa $4{,}0026033\\,\\text{u}$.\n\nKuinka monta heliumydintä Auringossa syntyy sekunnissa? Oleta, että kaikki vapautuva energia päätyy säteilytehoksi. Anna vastaus yksikössä $10^{37}\\,\\tfrac{1}{\\text{s}}$.",
+   "text": "Auringon säteilyteho on $3{,}83 \\cdot 10^{26}\\,\\text{W}$. Energia syntyy Auringon ytimessä fuusiossa. Kokonaisreaktiossa neljästä vety-ytimestä syntyy yksi helium-4-ydin.\n\nVapautuva energia saadaan neljän vetyatomin ja yhden heliumatomin massojen erotuksesta. Vetyatomin massa on $1{,}0078250\\,\\text{u}$ ja helium-4-atomin massa $4{,}0026033\\,\\text{u}$.\n\nKuinka monta heliumydintä Auringossa syntyy sekunnissa? Oleta, että kaikki vapautuva energia päätyy säteilytehoksi. Anna vastaus yksikössä $10^{37}\\,\\tfrac{1}{\\text{s}}$.",
    "answer": 8.94,
    "unit": "10³⁷ 1/s",
    "tolerance": 0.02

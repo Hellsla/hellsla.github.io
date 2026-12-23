@@ -305,7 +305,7 @@
    "reasons": [
     {
      "text": "When a nucleus splits into parts, its binding energy is released as the kinetic energy of the nuclei that are formed.",
-     "feedback": "The binding energy is not energy stored in the nucleus. It was released when the nucleus formed, and the same energy is needed to break the nucleus into parts."
+     "feedback": "The binding energy is not energy stored in the nucleus. It was released when the nucleus formed, and the same energy is needed to break the nucleus into separate nucleons."
     },
     {
      "text": "The splitting of a nucleus always requires energy, because the strong interaction binds the nucleons together.",
@@ -341,7 +341,7 @@
    "id": "fy8-11-L3-01",
    "level": 3,
    "text": "The thermal power of the reactor of Olkiluoto 3 is $4300\\,\\text{MW}$. Each fission of uranium-235 releases $200\\,\\text{MeV}$ on average. The atomic mass of uranium-235 is $235.0439282\\,\\text{u}$, and $1\\,\\text{u} = 1.66054 \\cdot 10^{-27}\\,\\text{kg}$. Assume that all the thermal power comes from the fissions of uranium-235. How many kilograms of uranium-235 undergo fission in the reactor in a day?",
-   "answer": 4.5,
+   "answer": 4.53,
    "unit": "kg",
    "tolerance": 0.02
   },

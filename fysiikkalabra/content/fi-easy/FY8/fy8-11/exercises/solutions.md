@@ -140,7 +140,7 @@ $$. Tulos on noin viidesosa deuteriumin ja tritiumin fuusion energiasta. Tämä 
 
 **Sijoitus:** $\Delta m = \dfrac{4300 \cdot 10^{6}\,\text{W} \cdot 31\,536\,000\,\text{s}}{(2{,}998 \cdot 10^{8}\,\tfrac{\text{m}}{\text{s}})^2} = \dfrac{1{,}3560 \cdot 10^{17}\,\text{J}}{8{,}9880 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2}} = 1{,}5087\,\text{kg}$
 
-**Vastaus:** $1{,}5\,\text{kg}$. Vastauksessa on kaksi merkitsevää numeroa, kuten tehossa $4300\,\text{MW}$.
+**Vastaus:** $1{,}51\,\text{kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten ajassa $365\,\text{d}$.
 
 **Järkevyys:** Arviolla $4 \cdot 10^{9}\,\text{W} \cdot 3 \cdot 10^{7}\,\text{s} : 9 \cdot 10^{16}\,\tfrac{\text{m}^2}{\text{s}^2} \approx 1{,}3\,\text{kg}$. Reaktorissa on yli sata tonnia uraania, joten massan muutos on pieni. Silti se vastaa valtavaa energiaa. Yksikkö: $\tfrac{\text{J}}{\text{m}^2/\text{s}^2} = \text{kg}$.
 
@@ -336,7 +336,7 @@ m &= 1{,}1596 \cdot 10^{25} \\
 
 $$
 
-**Vastaus:** $4{,}5\,\text{kg}$. Vastauksessa on kaksi merkitsevää numeroa, kuten tehossa $4300\,\text{MW}$.
+**Vastaus:** $4{,}53\,\text{kg}$. Vastauksessa on kolme merkitsevää numeroa, kuten energiassa $200\,\text{MeV}$.
 
 **Järkevyys:** Luvun mukaan yksi gramma uraani-235:tä vapauttaa noin $82\,\text{GJ}$. Vuorokaudessa reaktori tuottaa $4{,}3 \cdot 10^{9}\,\text{W} \cdot 86\,400\,\text{s} \approx 3{,}7 \cdot 10^{14}\,\text{J}$. Lisäksi $3{,}7 \cdot 10^{14}\,\text{J} : 8{,}2 \cdot 10^{10}\,\tfrac{\text{J}}{\text{g}} \approx 4500\,\text{g}$. Tulos täsmää.
 
@@ -421,7 +421,7 @@ $$
 
 **Sijoitus:** $Q = 200 \cdot 10^{6} \cdot 1\,\text{eV} = 200 \cdot 10^{6} \cdot 1{,}602 \cdot 10^{-19}\,\text{J} = 3{,}204 \cdot 10^{-11}\,\text{J}$
 
-**Vastaus:** $3{,}20 \cdot 10^{-11}\,\text{J}$ eli $3{,}20$ yksikössä $10^{-11}\,\text{J}$. Vastauksessa on kolme merkitsevää numeroa, kuten muuntokertoimessa.
+**Vastaus:** $3{,}20 \cdot 10^{-11}\,\text{J}$ eli $3{,}20$ yksikössä $10^{-11}\,\text{J}$. Vastauksessa on kolme merkitsevää numeroa, kuten energiassa $200\,\text{MeV}$.
 
 **Järkevyys:** Gramma uraani-235:tä sisältää $2{,}56 \cdot 10^{21}$ ydintä. Jos se fissioituisi kokonaan, se vapauttaisi $2{,}56 \cdot 10^{21} \cdot 3{,}2 \cdot 10^{-11}\,\text{J} \approx 8{,}2 \cdot 10^{10}\,\text{J}$. Tämä on luvun $82\,\text{GJ}$ suuruinen, joten yhden fission energia on oikeaa suuruusluokkaa.
 
@@ -517,7 +517,7 @@ $Q \approx -7{,}27\,\text{MeV}$
 
 Tuotteissa nukleonit ovat löyhemmin sidottuja, joten sidosenergia pienenee noin $7{,}3\,\text{MeV}$. Tämä energia on tuotava reaktioon, esimerkiksi gammafotonina. Tuotteiden yhteismassa on suurempi kuin hiili-12-atomin massa. Hiili-12 on kevyt ydin sidosenergiakuvaajan huipun vasemmalla puolella. Siksi sen jakautuminen siirtää nukleoneja alaspäin kuvaajalla. Käänteinen reaktio, kolmen helium-4-ytimen fuusio, vapauttaa saman energian.
 
-Perustelu, että sidosenergia vapautuu ytimen jakautuessa, on virheellinen: sidosenergiaa tarvitaan ytimen hajottamiseen. Perustelu, että jakautuminen vaatii aina energiaa, on virheellinen, koska uraani-235:n fissio vapauttaa energiaa. Nukleonien määrä on molemmin puolin $12$, mutta se ei selitä energiaa, koska energia tulee sidosenergian muutoksesta.
+Perustelu, että sidosenergia vapautuu ytimen jakautuessa, on virheellinen: sidosenergiaa tarvitaan ytimen hajottamiseen erillisiksi nukleoneiksi. Perustelu, että jakautuminen vaatii aina energiaa, on virheellinen, koska uraani-235:n fissio vapauttaa energiaa. Nukleonien määrä on molemmin puolin $12$, mutta se ei selitä energiaa, koska energia tulee sidosenergian muutoksesta.
 
 ## fy8-11-L3-04
 **Annettu:** aktiivisuus tonnia kohti ajan funktiona (taulukko, esimerkkiaineisto; $t$ lasketaan noin $10$ vuotta poiston jälkeen), tavoitearvo $A_\text{raja} = 100\,\tfrac{\text{TBq}}{\text{t}}$, plutonium-239:n puoliintumisaika $24\,100\,\text{a}$
@@ -602,7 +602,7 @@ Siksi hiiltä tarvitaan noin $2{,}8$ miljoonaa kertaa enemmän massaa kuin uraan
 
 **Vastaus:** $160\,\text{MeV}$. Lukemat ovat ruudukon tarkkuudella, joten tulos on arvio. Sen epävarmuus on noin $\pm 20\,\text{MeV}$. Kaksi merkitsevää numeroa riittää.
 
-**Järkevyys:** Oletetaan, että uraani-235:n jakautuessa ei vapautuisi neutroneja. Silloin sidosenergia nukleonia kohti kasvaisi noin $0{,}9\,\text{MeV}$. Silloin $0{,}9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, mikä on lähellä arvoa $200\,\text{MeV}$. Kevyemmällä ytimellä kasvu on pienempi, ja energiaa vapautuu vähän vähemmän. Energia on positiivinen ja miljoonien elektronivolttien luokkaa, kuten ydinreaktioissa.
+**Järkevyys:** Oletetaan, että uraani-235:n jakautuessa ei vapautuisi neutroneja. Silloin sidosenergia nukleonia kohti kasvaisi noin $0{,}9\,\text{MeV}$. Silloin $0{,}9\,\text{MeV} \cdot 236 \approx 210\,\text{MeV}$, mikä on lähellä arvoa $200\,\text{MeV}$. Kevyemmällä ytimellä kasvu on pienempi, ja energiaa vapautuu vähän vähemmän. Energia on positiivinen ja satojen miljoonien elektronivolttien luokkaa, kuten ydinreaktioissa.
 
 ## fy8-11-L3-06
 **Annettu:** kuvaaja aktiivisuudesta ajan funktiona, alkuaktiivisuus $A_0 = 720\,\text{kBq}$, tavoite $A = 0{,}1\,\%\,A_0$

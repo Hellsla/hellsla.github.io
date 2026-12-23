@@ -47,7 +47,7 @@ def sidosenergia():
             "hiili-12 7,7, rauta-56 8,8, krypton-92 8,5, barium-141 8,3 ja uraani-235 7,6 megaelektronivolttia. Käyrä "
             "nousee jyrkästi kevyillä ytimillä, on korkeimmillaan raudan kohdalla ja laskee loivasti raskaita ytimiä kohti. "
             "Vasemmalla nuoli kevyistä ytimistä viistosti oikealle ylöspäin kohti huippua: fuusio. Oikealla nuoli uraanista "
-            "viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio.")
+            "viistosti vasemmalle ylöspäin keskiraskaisiin ytimiin: fissio. Käyrältä luettuna E_B/A on massaluvulla 60 noin 8,8, 100: 8,7, 150: 8,3, 200: 7,9 ja 240: 7,6 megaelektronivolttia.")
     ax = Axes(f, (96, 318), (500, 72), x=(0, 240), y=(0, 10), xticks=[40, 80, 120, 160, 200, 240], yticks=[2, 4, 6, 8, 10],
               xlabel="A", ylabel=r"E_\text{B}/A\ (\text{MeV})")
     ax.curve(semf, 16, 240, HEAT_LIGHT, 3)
