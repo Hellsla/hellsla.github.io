@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ea596c40bc02bbd1
+CONTENT-HASH: 041df763279c8dbf
 
 ## Blocking
+None.
 
 ## Polish
 
 ## Checked
-- Full review; all 19 numeric answers recomputed with my own formulas, all inside the tolerance.
-- L3-04: mean power 0,3945 W, r = 315 m, rounded up as a smallest distance; L3-05: 84,93 dB, 44,6 m rounded up to 45 m.
-- L3-01, L2-02, L2-04, L1-07: intensities added, never decibels.
-- L2-06 3,96 dB above the free-field model, explained by reflections; L2-07 factor 2,51.
-- L2-10: the order-of-magnitude rule is stated in the task; 7,96·10⁻⁷ W/m² gives 10⁻⁶ from 8 to 12 m.
-- Four choice tasks and L2-10's reasons: exactly one correct option, distractors' numbers follow from their errors.
-- Figure kuvaaja-tehtava (from its source): 80,0, 74,0 and 68,0 dB at 2, 4 and 8 m.
-- L3-03 self-assessment asks only what the task asks.
-- One correct option in every choice; hash the same at the start and the end.
+- Delta: L3-01 now asks the rise of the level; the other changes in the diff are wording.
+- L3-01 recomputed: 42 + 10 lg 12 000 = 82,79 dB for the shouts; with 80 dB added as intensities 84,63 dB; rise 4,63 dB. Text, answer, solution and answers.py agree, and the stated answer 4,6 dB is accepted by the tolerance.
+- The solution adds intensities, never decibels, and says so.
+- The solution's reasonableness check holds: a quieter source adds less than 3 dB to the shouts, here about 2 dB.
+- Hash the same at the end.

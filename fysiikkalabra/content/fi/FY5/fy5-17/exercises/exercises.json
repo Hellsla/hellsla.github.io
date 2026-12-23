@@ -395,7 +395,7 @@
       "text": "Ihon alla on $4{,}0\\,\\text{cm}$ paksu rasvakerros, jossa ääni etenee nopeudella $1450\\,\\text{m/s}$, ja sen alla lihas, jossa ääni etenee nopeudella $1580\\,\\text{m/s}$. Lihaskerroksen alapinnalta palaa kaiku $80{,}0\\,\\mu\\text{s}$ pulssin lähettämisen jälkeen. Kuinka paksu lihaskerros on? Anna vastaus senttimetreinä.",
       "answer": 1.96,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.021
     },
     {
       "id": "fy5-17-L3-03",

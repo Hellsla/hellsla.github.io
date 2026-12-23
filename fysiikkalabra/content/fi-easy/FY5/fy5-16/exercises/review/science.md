@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7bdee8b5525f9576
+CONTENT-HASH: f895684a67d41565
 
 ## Blocking
+None.
 
 ## Polish
 
 ## Checked
-- Delta, round 2: only the packet's diff was judged, in the context of its tasks and solutions.
-- L2-04 hint: the reverberation time is a 60 dB drop and the measured drop is 30 dB, so "larger or smaller than the measured drop" points at the inverted ratio 0.45 · 30/60 = 0.225 s. The right value is 0.45 · 60/30 = 0.90 s. The hint agrees with the task and the solution and does not state the answer.
-- Script comparison: numeric answers, units, tolerances, mistake values and the positions of the correct options equal the Finnish set.
-- Hash the same at the start and the end.
+- Delta: wording only; no answer, unit, tolerance or formula changed in the diff.
+- Action values: hearing protectors must be used when the upper action value is reached or exceeded; the noise-control programme and the marking of areas are required when it is exceeded. The simplified text keeps this difference.
+- "Vertailuannos" is the energy dose of the upper action value over eight hours; the wording matches the 3 dB halving used in the solutions.
+- I did not open the source page or the regulation in this round.
+- Hash the same at the end.

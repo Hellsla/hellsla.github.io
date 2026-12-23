@@ -1,24 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: bc830b2810cc392f
+CONTENT-HASH: d26c48ea2829e7bd
 
 ## Blocking
 None.
 
 ## Polish
-- assets/sims/fy5/fy5-5/sim.js:173 — at koe 1's start (10 t, 2 t, 4,0 m) the force arrows are 8,75 canvas px long: a head with no shaft. They now point clearly towards the other boulder, but on a phone they look like small triangles, not arrows — a shorter head for short arrows would leave a visible shaft.
-- assets/sims/fy5/fy5-5/sim.js:78 — "Aseta alkutila" of koe 2 leaves an unvisited point (4 m, 417 µN) in the graph, because the masses are set before r — clear the points after the initial state is set.
-- content/fi-easy/FY5/fy5-5/lesson.md:139 — the Sun's mass and radius come from the Sun Fact Sheet (lesson-answers.py), not the planet table — name both sources.
-- content/fi-easy/FY5/fy5-5/inquiry.json:350 — the only datum, 6378 km, has four figures, so it supports 2642 km; no reason is given for 2640 km — put 2642 km first or give the reason.
-- content/fi-easy/FY5/fy5-5/lesson.md:117 — weight is defined as the Earth's pull, but the table and check 1 use weight on the Moon — add "tai muun taivaankappaleen".
+- inquiry.json:224 (`kuukoe`) — g = 9,80 m/s² is calculated from the mass and radius, but stands under a NASA source note — say that it is calculated.
+- inquiry.json:214 (`koe-2` solution) — "lukemat on pyöristetty kolmeen numeroon" does not justify two figures — refer to the distances 3,0 m and 6,0 m.
+- inquiry.json:342 (`siirto`, mistake 6378) — the task is about force, but the feedback argues with g ∝ 1/r² — write F ∝ 1/r².
+- inquiry.json:332 (`siirto`) — "Jos säteessä on neljä numeroa" reads as a condition although 6378 km has four figures — put 2642 km first or give the reason for 2640 km.
 
 ## Checked
-- The previous Blocking item is fixed: the longest arrow is 175 px and the head at most 1,3 times as wide as long; directions read correctly at 1280 and 390 px.
-- Sim run at both widths, 8 settings each (1–10 t, 2,0–10 m): F₁, F₂, a₁, a₂ and F·r² match my own model; no page errors.
-- Fixed scales: arrow length is proportional to F and a, except the stated shortest arrow; the scale bars are right; arrows stay on the canvas.
-- All numbers of the text, table, example, predictions, experiments, Moon test, transfer, checks and exit ticket recomputed: they agree.
-- The law, its conditions (point masses, spherical symmetry), centre distance, units and γ are right.
-- Newton III and the accelerations agree in text, feedback, model answers and summary.
-- Experiments isolate m₂ and r; the start states give the quoted readings.
-- One right option in each choice; distractors, feedback and mistake values are right.
-- Text figures: graph points, planet arrows, field arrows and force pairs are right.
-- Scope: orbital speed is left to the next chapter; field strength is marked as deepening.
+- Full review: lesson.md, inquiry.json, exit-ticket.json and the changed sim.js parts read; numbers agree with the Finnish text in a script comparison.
+- Recomputed: 83,4, 250, 417, 742, 185 and 82,4 µN; 8,34 and 41,7 nm/s²; 1,99·10²⁰ N; 2,724 and 2,698 mm/s²; 2641,9 km; 8,93 m/s²; the g table.
+- Simulation run in the fi-easy preview at 1280 and 390 px, seven states each: F₁ = F₂, a = F/m and F·r² constant, as in my model; no page errors.
+- Force scale is constant within an experiment (bar 100 µN in experiment 1, 500 µN in experiment 2), as the text says; the shortest-arrow rule is stated.
+- Capture of experiment 1's start at 390 px viewed: the arrows point towards the other body.
+- Conditions of the law (point masses, spherical symmetry, centre distance) are stated.
+- Experiments isolate m₂ and r; one correct option in each choice.
+- Hash the same at the end.

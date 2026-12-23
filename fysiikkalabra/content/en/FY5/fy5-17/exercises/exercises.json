@@ -395,7 +395,7 @@
       "text": "Under the skin there is a layer of fat $4.0\\,\\text{cm}$ thick, in which sound travels at a speed of $1450\\,\\text{m/s}$, and under it muscle, in which sound travels at a speed of $1580\\,\\text{m/s}$. An echo returns from the lower surface of the muscle layer $80.0\\,\\mu\\text{s}$ after the pulse is sent. How thick is the muscle layer? Give the answer in centimetres.",
       "answer": 1.96,
       "unit": "cm",
-      "tolerance": 0.02
+      "tolerance": 0.021
     },
     {
       "id": "fy5-17-L3-03",

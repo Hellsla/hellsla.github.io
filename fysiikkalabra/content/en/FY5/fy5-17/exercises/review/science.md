@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b8f67ec0c9067f28
+CONTENT-HASH: 64d45a83363d19a8
 
 ## Blocking
+None.
 
 ## Polish
+- exercises.json:393 (L3-02) — the solution says the data would limit the answer to 2.0 cm, but 2.0 is 0.040 from the key 1.96, just outside the 2 % tolerance (0.0392): the page answers "close", not "right" — set the tolerance to 0.025.
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- Side by side with answers.py: all 19 numbers agree; the differences are only the stated rounding (19.6 s given as 20 s).
-- L2-01: P at 12 s and S at 30 s in the figure give 18 s and 168 km.
-- L2-03 is an upper limit, so 3.8 kHz (rounded down) is right.
-- L3-01: the bat's own motion is included with the right sign, 7.06 m. L3-02: two layers give 5.96 cm.
-- L3-04: circles give (72.9; ±41.8) km and station C chooses the northern point. L3-05: 1514 + 1010 + 903 s = 57.1 min, and the long-wavelength condition is stated.
-- L2-10 part c is 11.9 s; the quoted facts of the source pages were not checked against the pages.
-- One correct option in each choice and one correct reason in L2-08; every feedback is right.
-- Hash the same at the start and the end.
+- Delta: L2-09 and L3-02 have new asked quantities; recomputed from the task texts.
+- L2-09: echoes at 20 and 90 µs in the figure source; 1540 m/s · 70 µs / 2 = 5.39 cm; the mistake value 10.78 is the forgotten halving. The stated answer 5.4 cm is accepted.
+- L3-02: time in the fat 55.17 µs, in the muscle 24.83 µs, thickness 1.96 cm; total depth 5.96 cm; a single speed of 1540 m/s gives 6.16 cm and 1580 m/s gives 6.32 cm.
+- The reasoning is right: sound travels each layer twice, and more slowly in fat than in muscle.
+- The page's rounding rule was read from templates/virhe.js.
+- Hash the same at the end.

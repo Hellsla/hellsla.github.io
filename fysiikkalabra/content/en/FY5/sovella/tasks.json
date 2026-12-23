@@ -399,7 +399,7 @@
           "answer": {
             "value": 0.433,
             "unit": "m/s",
-            "tolerance": 0.03
+            "tolerance": 0.02
           },
           "criteria": [
             {

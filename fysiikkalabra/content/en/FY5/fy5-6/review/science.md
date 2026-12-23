@@ -1,16 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 27fa132b1cd998f3
+CONTENT-HASH: de439f1b045bdec8
 
 ## Blocking
+None.
 
 ## Polish
-- inquiry.json:153 — "from the highest point of its orbit" holds only below the circular speed; above it the launch point is the lowest — "from the top of the picture" (carried over; the Finnish says the same).
+- inquiry.json:153 (howto) — "from the highest point of its orbit" holds only below the circular speed; above it the launch point is the lowest — "from the top of the picture".
 - lesson.md:138 — 3.0 km/s with a period of 4.0 h (r about 6900 km) cannot be an Earth satellite, and no central body is named — name another body or change the numbers.
+- lesson.md:144 — the period fixes the radius only around one and the same central body — add it.
 
 ## Checked
-- Every numeric answer recomputed from the task text in one script with own formulas; all agree with the file.
-- 7.67 km/s at 400 km, GPS 3.87 km/s, Hubble 544 km, Mars 6.43·10²³ kg, worked example 7.66 km/s and 5570 s.
-- Gravity is the only force on the satellite; weightlessness is explained by free fall, not by missing gravity.
-- Figures: v(r) curve and its three points, ellipse touching the start circle when too slow, Halley's axes ratio about 0.25 are right.
-- Simulation reads 8.69 kN and 8.69 m/s² for 1000 kg at 6771 km; own two-body energy calculation gives the texts' lowest and highest altitudes.
-- Hash the same at the start and the end.
+- Full review: lesson.md, inquiry.json and exit-ticket.json read; numbers agree with the Finnish text in a script comparison.
+- The feedback of 7.67 km/s was edited during my review (47a4e096cd); read from the diff and right: γM = 3.984·10¹⁴ m³/s² and r = 6771 km give 7.671 km/s.
+- Changed experiment 1 question recomputed with orbital energy, lowest/highest altitude: 7.60 → 155/400 km, 7.67 → 396/400, 7.70 → 400/503, 7.75 → 400/686, 8.00 → 400/1700; 7.00 hits the Earth. One option is right.
+- The speed slider's step 0.01 km/s reaches every option.
+- Recomputed: 8.69 N, 8.69 kN, 3.65 MN; ISS 7.660 km/s and 5571 s; 605 N; GPS 3.874 km/s; Hubble 544 km; Mars 6.43·10²³ kg.
+- Weightlessness is explained by free fall, not by missing gravity.
+- The simulation's code has not changed since the previous review; I did not rerun it.
+- Hash the same at the end.

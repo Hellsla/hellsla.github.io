@@ -1,17 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0f43f558936f7721
+CONTENT-HASH: e0e8d3fa9993c374
 
 ## Blocking
+None.
 
 ## Polish
 
 ## Checked
-- Delta judged from the packet and from git (L1-04, L2-03, L2-07 texts, mistakes and solutions), recomputed with my own formulas.
-- L1-04, source receding at 60.0 m/s: 415 · 340/400 = 352.75 Hz, answer 353 Hz; wrong sign gives 503.9 Hz, the listener formula 341.8 Hz (outside the tolerance).
-- L2-03, listener approaching at 180 km/h = 50.0 m/s: 650 · 390/340 = 745.59 Hz, answer 746 Hz; wrong sign 554.4 Hz, source formula 762.1 Hz (outside the 0.3 % tolerance).
-- L2-07, source approaching at 60.0 m/s: 500 · 340/280 = 607.14 Hz, answer 607 Hz; the student's 588 Hz is the listener formula and is rejected.
-- L2-07: a listener beside the track is a fair simplification while the train is far away.
-- Reasonableness figures: 18 % and 15 %, 96 Hz and 15 %, 88 Hz against 107 Hz; all right.
-- The other changed wordings (pitch term, source follows its wavefronts) leave the physics unchanged.
-- Values, units, tolerances and mistake values are the same in the three languages.
-- Hash 0f43f558936f7721 unchanged at the end.
+- Delta: L2-09 (new asked quantity), the L1-01 wording and the `exact` flag of L2-01 and L3-02.
+- L2-09 recomputed: 343/432 − 343/440 m = 0,79398 − 0,77955 m = 1,44 cm; text, answer, unit and solution agree. The difference of the rounded wavelengths, 1,4 cm, is also accepted by the 3 % tolerance.
+- L2-01: 262 − 15/5,0 = 259 Hz; L3-02: 440 + 4 = 444 Hz, because tightening raises the beat frequency. Both are whole numbers that follow exactly from the data, so exact checking is fair.
+- L1-01: 0,2/0,505 is about 40 %, as written.
+- Hash the same at the end.
