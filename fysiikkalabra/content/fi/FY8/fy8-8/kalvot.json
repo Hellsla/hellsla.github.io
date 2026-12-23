@@ -1,0 +1,160 @@
+{
+  "title": "Atomiydin ja radioaktiivinen hajoaminen",
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY8 · luku 8", "fig": "kalvo/title",
+     "keys": ["Ytimen **nukleonit**: $Z$, $N$ ja $A$", "**Alfa-, beeta- ja gammahajoaminen**", "Massaluku ja varausluku **säilyvät**"],
+     "notes": "Kysy: onko kotonanne savuilmaisin, ja mitä arvelette sen sisällä olevan?"},
+
+    {"type": "tilanne", "id": "savuilmaisin", "title": "Mitä savuilmaisimen sisällä tapahtuu?", "cols": "c46",
+     "left": [
+       {"p": "Monessa savuilmaisimessa on pieni **americium-241**-näyte.", "f": false},
+       {"p": "Siitä lähtee joka sekunti kymmeniätuhansia **alfahiukkasia**, jotka ionisoivat ilmaa kahden metallilevyn välissä."},
+       {"p": "Näyte toimii näin vuosikymmeniä."},
+       {"p": "Mitä americiumytimelle tapahtuu, kun hiukkanen lähtee?"}
+     ],
+     "right": [{"fig": "kalvo/chamber", "f": false}],
+     "notes": "Kerää veikkaukset taululle. Niihin palataan viimeisellä kalvolla."},
+
+    {"type": "muistiinpano", "id": "ydin", "title": "Ydin koostuu nukleoneista", "cols": "c46",
+     "left": [
+       {"p": "Protonit ja neutronit ovat **nukleoneja**.", "f": false},
+       {"p": "**Järjestysluku** $Z$: protonien määrä. Se määrää alkuaineen."},
+       {"p": "**Massaluku** $A$: nukleonien määrä. Neutroniluku:"},
+       {"math": "N = A - Z, \\qquad {}^{A}_{Z}\\text{X}", "main": true},
+       {"p": "**Isotoopit:** sama alkuaine, eri määrä neutroneja."}
+     ],
+     "right": [{"fig": "kalvo/isotopes", "f": false}],
+     "notes": "Ytimen halkaisija on luokkaa $10^{-15}$–$10^{-14}\\,\\text{m}$, atomin noin $10^{-10}\\,\\text{m}$."},
+
+    {"type": "ennusta", "id": "ennuste1", "title": "Uraaniytimestä lähtee alfahiukkanen. Mitä jää jäljelle?", "cols": "c46",
+     "left": [
+       {"p": "Alfahiukkanen on heliumydin: $2$ protonia ja $2$ neutronia.", "f": false},
+       {"p": "**A** $Z = 92$, $A = 234$", "f": false},
+       {"p": "**B** $Z = 90$, $A = 234$", "f": false},
+       {"p": "**C** $Z = 90$, $A = 236$", "f": false},
+       {"p": "**D** $Z = 88$, $A = 234$", "f": false},
+       {"p": "**B:** jäljelle jää toriumydin ${}^{234}_{\\phantom{1}90}\\text{Th}$, siis **toinen alkuaine**.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/u238", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
+
+    {"type": "ennusta", "id": "ennuste2", "title": "Toriumytimestä lähtee elektroni. Miten $Z$ ja $A$ muuttuvat?", "cols": "c46",
+     "left": [
+       {"p": "Beeta miinus -hajoamisessa lähtee elektroni ja antineutriino.", "f": false},
+       {"p": "**A** $Z$ kasvaa yhdellä, $A$ pysyy.", "f": false},
+       {"p": "**B** $Z$ pienenee yhdellä, $A$ pysyy.", "f": false},
+       {"p": "**C** $Z$ ja $A$ pysyvät.", "f": false},
+       {"p": "**D** $A$ pienenee yhdellä.", "f": false},
+       {"p": "**A:** neutroni muuttuu protoniksi. Syntyy ${}^{234}_{\\phantom{1}91}\\text{Pa}$.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/th234", "f": false}],
+     "notes": "Jokainen valitsee ja perustelee. Ennusteet testataan seuraavaksi simulaatiolla."},
+
+    {"type": "kokeile", "id": "sarja", "title": "Uraani-238:n hajoamissarja: mihin ydin siirtyy?", "poster": "fy8-8/shifts",
+     "notes": "Aloita vaiheesta $k = 0$ ja paina Hajoa vaihe kerrallaan. Kysy joka kerta: kuinka $Z$, $N$ ja $A$ muuttuivat? Sarja päättyy pysyvään lyijy-206:een ($8$ alfa- ja $6$ beetahajoamista)."},
+
+    {"type": "tilanne", "id": "vyo", "title": "Miksi osa ytimistä hajoaa?", "cols": "c46",
+     "left": [
+       {"p": "Protonit hylkivät toisiaan sähköisesti. **Vahva vuorovaikutus** pitää ytimen koossa, mutta vain hyvin lyhyellä etäisyydellä.", "f": false},
+       {"p": "Neutronit lisäävät vetoa lisäämättä hylkimistä, joten raskaissa pysyvissä ytimissä on enemmän neutroneja kuin protoneja."},
+       {"p": "Pysyvien ytimien vyön ulkopuolinen ydin on **radioaktiivinen**: se hajoaa ajan myötä itsestään."},
+       {"p": "Yksittäisen ytimen hajoamishetkeä ei voi ennustaa."}
+     ],
+     "right": [{"fig": "kalvo/chart", "f": false}],
+     "notes": "Näytä kartalta, millä puolella vyötä kumpikin beetahajoaminen tapahtuu."},
+
+    {"type": "muistiinpano", "id": "yhtalot", "title": "Hajoamisyhtälöt",
+     "left": [
+       {"p": "**Massaluku ja varausluku säilyvät.**", "f": false},
+       {"p": "Alfa:"},
+       {"math": "{}^{A}_{Z}\\text{X} \\to {}^{A-4}_{Z-2}\\text{Y} + {}^{4}_{2}\\text{He}", "f": "a"},
+       {"p": "Beeta miinus ja beeta plus:", "f": "b"},
+       {"math": "{}^{A}_{Z}\\text{X} \\to {}^{A}_{Z+1}\\text{Y} + {}^{0}_{-1}\\text{e} + \\bar{\\nu}", "f": "b"},
+       {"math": "{}^{A}_{Z}\\text{X} \\to {}^{A}_{Z-1}\\text{Y} + {}^{0}_{+1}\\text{e} + \\nu", "f": "b"},
+       {"p": "Gamma:", "f": "g"},
+       {"math": "{}^{A}_{Z}\\text{X}^{\\ast} \\to {}^{A}_{Z}\\text{X} + \\gamma", "f": "g"}
+     ],
+     "right": [{"fig": "kalvo/decays", "f": false}],
+     "notes": "Mainitse myös elektroninsieppaus: ydin sieppaa elektronin ja lähettää neutriinon, jolloin $Z$ pienenee yhdellä. Tähti tarkoittaa viritystilaa."},
+
+    {"type": "tilanne", "id": "sumukammio", "title": "Hiukkasten jäljet sumukammiossa",
+     "left": [
+       {"img": "pics/fy8/cloud-chamber-alpha.webp", "alt": "Sumukammiossa lyhyitä, paksuja ja suoria jälkiä eri suuntiin.", "f": false},
+       {"p": "**Alfa** ionisoi ilmaa voimakkaasti: jälki on lyhyt, paksu ja suora."}
+     ],
+     "right": [
+       {"img": "pics/fy8/cloud-chamber-beta.webp", "alt": "Sumukammiossa ohuita, mutkittelevia jälkiä säteilylähteen kohdalta.", "f": false},
+       {"p": "**Beeta:** kevyt elektroni ionisoi vähemmän: jälki on ohut, pitkä ja mutkittelee."}
+     ],
+     "notes": "Kysy ensin: kummassa kuvassa on alfahiukkasia? Perustele. Haarautuvassa kuviossa jokainen haara on oma suora jälkensä, ja kummassakin kuvassa näkyy myös muita hiukkasia."},
+
+    {"type": "pohdi", "id": "elektroni", "title": "Ytimessä ei ole elektroneja. Mistä elektroni tulee?", "cols": "c46",
+     "left": [
+       {"p": "Perustele myös, miksi $Z$ kasvaa.", "f": false},
+       {"p": "Ytimen **neutroni muuttuu protoniksi** (heikko vuorovaikutus).", "f": "v"},
+       {"p": "Elektroni ja antineutriino **syntyvät** tässä muutoksessa.", "f": "v"},
+       {"p": "Protoneja on nyt yksi enemmän, joten $Z$ kasvaa yhdellä.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/birth", "f": false}]},
+
+    {"type": "pohdi", "id": "spektri", "title": "Koboltti-60:n gammaspektri: mitä kaksi piikkiä kertovat?", "cols": "c46",
+     "left": [
+       {"p": "Beetahajoamisen jälkeen nikkeli-60-ydin palaa viritystilasta perustilaan lähettämällä nämä kaksi fotonia peräkkäin.", "f": false},
+       {"p": "Miksi piikit ovat erillisiä? (Kuva on kaavamainen.)", "f": false},
+       {"p": "Erilliset piikit: ytimen energia on **kvantittunut**.", "f": "v"}
+     ],
+     "right": [{"fig": "fy8-8/spectrum", "f": false}],
+     "notes": "Kuva on kaavamainen: energiat ovat mitattuja arvoja, piikkien muoto ja korkeus piirretty. Jatkuva tausta syntyy fotoneista, jotka luovuttavat ilmaisimeen vain osan energiastaan."},
+
+    {"type": "muistiinpano", "id": "tasot", "title": "Ytimen energiatasot ja gammafotoni", "cols": "c46",
+     "left": [
+       {"p": "Ytimen energia on kvantittunut, joten gammaspektri on **viivaspektri**.", "f": false},
+       {"p": "Ylemmän (y) ja alemman (a) tason erotus:"},
+       {"math": "E_\\gamma = E_\\text{y} - E_\\text{a}", "main": true},
+       {"math": "\\lambda = \\frac{hc}{E_\\gamma}", "main": true},
+       {"p": "Tasojen erot ovat tyypillisesti kymmeniä kiloelektronivoltteja tai enemmän, atomissa elektronivoltteja."}
+     ],
+     "right": [{"fig": "fy8-8/levels", "f": false}],
+     "notes": "Fotonienergioiden summa $2505{,}7\\,\\text{keV}$ jää tasosta noin $0{,}1\\,\\text{keV}$: enimmäkseen pyöristystä, rekyyli on vain noin $0{,}03\\,\\text{keV}$."},
+
+    {"type": "pohdi", "id": "gamma", "title": "Viritetty teknetiumydin lähettää gammafotonin. Vaihtuuko alkuaine?", "cols": "c46",
+     "left": [
+       {"p": "Perustele ytimen protonien ja neutronien avulla.", "f": false},
+       {"p": "**Ei vaihdu.** Fotonin massaluku ja varaus ovat nolla.", "f": "v"},
+       {"p": "Ydin pysyy teknetiumina. Vain sen energia pienenee.", "f": "v"}
+     ],
+     "right": [{"fig": "kalvo/technetium", "f": false}],
+     "notes": "Teknetium-99m:ää käytetään sairaalan isotooppitutkimuksissa. Merkintä m: ydin on pitkäikäisessä (metastabiilissa) viritystilassa."},
+
+    {"type": "esimerkki", "id": "esim", "title": "Cesium-137:n hajoaminen", "box": "Esimerkki", "cols": "c64",
+     "left": [
+       {"p": "Cesium-137 ${}^{137}_{\\phantom{1}55}\\text{Cs}$ hajoaa beeta miinus -hajoamisella. Tytärydin syntyy useimmiten viritystilaan ja lähettää gammafotonin, jonka energia on $661{,}7\\,\\text{keV}$.", "f": false},
+       {"p": "**a)** Mikä tytärydin on?", "f": false},
+       {"p": "**b)** Kuinka suuri on gammafotonin aallonpituus?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/cesium", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk", "title": "Ratkaisu: cesium-137", "box": "Ratkaisu", "cols": "c64",
+     "left": [
+       {"h": "a) Massaluku ja varausluku säilyvät"},
+       {"math": "A' = 137, \\quad Z' = 55 + 1 = 56"},
+       {"math": "{}^{137}_{\\phantom{1}55}\\text{Cs} \\to {}^{137}_{\\phantom{1}56}\\text{Ba}^{\\ast} + {}^{\\phantom{-}0}_{-1}\\text{e} + \\bar{\\nu}"},
+       {"h": "b) Fotonin energiasta aallonpituus"},
+       {"math": "E_\\gamma = \\frac{hc}{\\lambda} \\;\\Rightarrow\\; \\lambda = \\frac{hc}{E_\\gamma}", "main": true},
+       {"math": "E_\\gamma = 661{,}7 \\cdot 1000 \\cdot 1{,}602 \\cdot 10^{-19}\\,\\text{J} = {n:ex-E-J-e13:5} \\cdot 10^{-13}\\,\\text{J}"},
+       {"math": "\\lambda = \\frac{6{,}626 \\cdot 10^{-34}\\,\\text{J}\\,\\text{s} \\cdot 2{,}998 \\cdot 10^{8}\\,\\text{m/s}}{{n:ex-E-J-e13:5} \\cdot 10^{-13}\\,\\text{J}} = {n:ex-lambda-pm:4}\\,\\text{pm}"},
+       {"answer": "**a)** ${}^{137}_{\\phantom{1}56}\\text{Ba}$ (barium), **b)** $\\lambda \\approx {n:ex-lambda-pm:4}\\,\\text{pm}$"}
+     ],
+     "right": [{"fig": "kalvo/cesium", "f": false}],
+     "notes": "Järkevyys: näkyvän valon $500\\,\\text{nm}$ on noin $270\\,000$ kertaa pidempi, joten fotonin energia on satojatuhansia kertoja suurempi."},
+
+    {"type": "pohdi", "id": "lopuksi", "title": "Mitä americiumytimelle tapahtuu savuilmaisimessa?", "cols": "c46",
+     "left": [
+       {"p": "Entä miksi ytimestä voi tulla lisäksi gammasäteilyä?", "f": false},
+       {"p": "Alfahajoamisessa $Z$ pienenee kahdella ja $A$ neljällä: syntyy **toinen alkuaine**.", "f": "v"},
+       {"p": "Tytärydin voi jäädä **viritystilaan**. Alemmalle tasolle siirtyessään se lähettää gammafotonin.", "f": "g"}
+     ],
+     "right": [{"fig": "kalvo/americium", "f": false}],
+     "notes": "Palaa alun veikkauksiin. Tytärytimen ja yhtälön selvittäminen jää kotitehtäväksi."}
+  ]
+}
