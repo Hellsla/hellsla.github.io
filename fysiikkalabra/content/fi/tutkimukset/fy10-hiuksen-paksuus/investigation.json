@@ -42,16 +42,20 @@
     {
       "kind": "physics",
       "level": "essential",
-      "text": "Valon diffraktio",
-      "missing": "FY7: Valon interferenssi ja diffraktio",
+      "target": "fy7-13",
       "why": "Työssä tarvittava diffraktion malli selitetään lyhyesti tällä sivulla kohdassa Teoriaa lyhyesti."
     },
     {
       "kind": "physics",
       "level": "helpful",
-      "text": "Aaltojen diffraktio ja interferenssi",
-      "missing": "FY5: Diffraktio ja interferenssi",
-      "why": "Sama ilmiö mekaanisilla aalloilla auttaa ymmärtämään, miksi aallot voivat vahvistaa tai heikentää toisiaan."
+      "target": "fy5-11",
+      "why": "Sama ilmiö mekaanisilla aalloilla: aalto taipuu raon reunoilla ja kapean esteen taakse."
+    },
+    {
+      "kind": "physics",
+      "level": "helpful",
+      "target": "fy5-12",
+      "why": "Aaltojen yhteisvaikutus: matkaero ratkaisee, vahvistavatko vai heikentävätkö aallot toisiaan."
     },
     {
       "kind": "experiment",
