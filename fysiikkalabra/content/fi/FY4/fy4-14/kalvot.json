@@ -3,8 +3,8 @@
   "calc": {"ex-a-abs": "sqrt((85.0*9.81-2400)**2)/85.0"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY4 · luku 14", "fig": "kalvo/title",
-     "keys": ["Ilmanvastus $\\qf{\\overline{F}_\\text{v}}$ vastustaa liikettä", "**Rajanopeus:** $F_\\text{v} = G$", "Liikeyhtälö $\\overline{G} + \\overline{F}_\\text{v} = m\\overline{a}$"],
-     "notes": "Kysy: miksi hyppääjän nopeus lakkaa kasvamasta, vaikka paino vetää koko ajan alas? Paljasta nuolet: nopeus, paino, ilmanvastus ja kiihtyvyys."},
+     "keys": ["Ilmanvastus $\\qf{\\overline{F}_\\text{v}}$ vastustaa liikettä", "**Voimakuvio:** paino ja ilmanvastus", "Liikeyhtälö $\\overline{G} + \\overline{F}_\\text{v} = m\\overline{a}$"],
+     "notes": "Kysy: mitkä voimat vaikuttavat putoavaan hyppääjään? Paljasta nuolet: nopeus, paino, ilmanvastus ja kiihtyvyys."},
 
     {"type": "ennusta", "id": "ennuste-nopeus", "title": "Miten nopeus muuttuu, kun varjoa ei avata?",
      "left": [

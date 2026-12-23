@@ -65,15 +65,14 @@ def motion(f, x, y, L=110, label=True):
 
 def title():
     """The force diagram of a pulled sled: the arrows appear one at a time."""
-    f = Fig("kal45-title", 470, "Pulkan voimakuvio: pulkka suorakulmiona, paino alas, tukivoima ylös, narun voima vinosti ylös eteenpäin ja kitka taaksepäin.", size=34, width=500)
+    f = Fig("kal45-title", 470, "Pulkan voimakuvio: pulkka suorakulmiona, paino alas, tukivoima ylös, narun voima vaakasuoraan eteenpäin ja kitka taaksepäin.", size=34, width=500)
     cx, cy, w, h = 230, 240, 200, 80
-    al = math.radians(35)
-    G, T, Fm = 118.0, 80.0, 30.0
-    N = G - T * math.sin(al)
+    G, T, Fm = 118.0, 80.0, 30.0        # a horizontal pull, so N = G: the next slide asks about an oblique one
+    N = G
     s = 1.55
     forces = [("G", (0, -G), (cx, cy), "gravity", dict(lab=(34, -6))),
               ("N", (0, N), (cx + 30, cy + h / 2), "normal", dict(surface=0, lab=(-32, 8))),
-              ("T", (T * math.cos(al), T * math.sin(al)), (cx + w / 2, cy - h / 2), "tension", dict(rope=(math.cos(al), math.sin(al)), lab=(6, -22))),
+              ("T", (T, 0), (cx + w / 2, cy), "tension", dict(rope=(1, 0), lab=(-4, -26))),
               ("F_mu", (-Fm, 0), (cx - w / 2, cy + h / 2), "friction", dict(surface=0, lab=(-10, -28)))]
     check = FBD(Fig("kal45-chk", 470, "x"), s, body=(cx, cy, w, h), a_dir=(1, 0))
     for sym, vec, at, kind, kw in forces:
@@ -84,7 +83,7 @@ def title():
         d = FBD(f, s, body=(cx, cy, w, h), draw_body=False, wrong="one arrow per step; the whole set is checked above")
         d.force(sym, vec, at, kind, **kw)
         step(f, sym, lambda: d.draw())
-    return crop(f.svg(), 20, 50, 440, 400)
+    return crop(f.svg(), 20, 50, 460, 400)
 
 
 def pull_push():

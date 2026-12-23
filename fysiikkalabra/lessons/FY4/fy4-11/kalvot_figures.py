@@ -86,9 +86,12 @@ def _person(f, x, y, lean=0):
     f.path(f"M{hx - 14 + lean * 0.8},{y - 145} L{x + 40 + lean * 0.5},{y - 120}", "none", "#2f6fbf", 14, 'stroke-linecap="round"')
 
 
-def _belt(f, x, y):
+def _belt(f, x, y, lean=0):
     hx, hy = x - 20, y - 74
-    for d in (f"M{hx - 36},{y - 178} L{hx + 14},{hy - 4}", f"M{hx - 24},{hy - 6} L{hx + 24},{hy - 12}"):
+    # a leaning passenger: the strap runs from behind over the shoulder and down across the chest to the hip
+    shoulder = (f"M{hx - 36},{y - 188} L{hx - 18 + lean + 3},{y - 170} L{hx + 14},{hy - 4}" if lean
+                else f"M{hx - 36},{y - 178} L{hx + 14},{hy - 4}")
+    for d in (shoulder, f"M{hx - 24},{hy - 6} L{hx + 24},{hy - 12}"):
         f.path(d, "none", HOT, 10, 'stroke-linecap="round"')
 
 
@@ -248,10 +251,10 @@ def airbag():
     f.rect(20, 380, 560, 16, METAL_EDGE, INK, 2.5)
     _seat(f, 190, 380)
     _person(f, 190, 380, 45)
-    _belt(f, 190, 380)
+    _belt(f, 190, 380, 45)
     f.path("M405,160 L480,190 Q560,215 560,300 V380 H500 L480,265 L415,225 Z", ALUMINIUM, INK, 3)
     f.path("M250,200 Q245,120 335,115 Q430,110 440,195 Q450,280 360,285 Q258,290 250,200 Z", WHITE, INK, 4)
-    f.line(180, 245, 70, 300, INK, 2.5)
+    f.line(194, 253, 70, 300, INK, 2.5)
     f.tex(62, 325, r"\text{vyö}", "middle", INK, 42, 130)
     f.line(375, 118, 420, 70, INK, 2.5)
     f.tex(430, 45, r"\text{turvatyyny}", "middle", INK, 42, 280)

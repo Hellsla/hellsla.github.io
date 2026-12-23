@@ -183,13 +183,18 @@ def types():
 def solution():
     """The worked example's (t,x) graph with few, large ticks."""
     f = Fig("kal-sol", 500, "(t,x)-kuvaaja: auton paraabeli ja pyöräilijän suora, joka alkaa paikasta 16 m, leikkaavat hetkellä 8,0 s paikassa 64 m.", size=32)
-    ax = Axes(f, (96, 436), (450, 78), x=(0, 10), y=(0, 100), xticks=[4, 8], yticks=[16, 64], xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})")
+    ax = Axes(f, (96, 436), (450, 78), x=(0, 10), y=(0, 100), xticks=[4], yticks=[16], xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})")
     ax.curve(lambda t: t * t, 0, 10, A_COL, 5)
     ax.line([(0, 16), (10, 76)], B_COL, 5)
-    ax.guide(8, 64)
-    ax.point(0, 16, B_COL, 9); ax.point(0, 0, A_COL, 9); ax.point(8, 64, INK, 10)
+    ax.point(0, 16, B_COL, 9); ax.point(0, 0, A_COL, 9)
     f.tex(ax.X(10) + 10, ax.Y(100), r"x_\text{A}", "start", A_COL)
     f.tex(ax.X(10) + 10, ax.Y(76), r"x_\text{B}", "start", B_COL)
+    f.add('<g class="f" data-f="ans">')                  # the answer: its guides, numbers and point
+    ax.guide(8, 64)
+    f.line(ax.X(8), ax.y0, ax.X(8), ax.y0 + 7, INK, 2); f.tex(ax.X(8), ax.y0 + 24, "8", "middle")
+    f.line(ax.x0 - 7, ax.Y(64), ax.x0, ax.Y(64), INK, 2); f.tex(ax.x0 - 12, ax.Y(64), "64", "end")
+    ax.point(8, 64, INK, 10)
+    f.add("</g>")
     return f.svg()
 
 
@@ -198,11 +203,11 @@ def twice():
     f = Fig("kal-twice", 440, "(t,x)-kuvaaja: levosta lähtevän bussin A paraabeli ja juoksijan B suora leikkaavat kaksi kertaa, noin hetkillä 1,6 s ja 6,4 s.", size=30)
     ax = Axes(f, (92, 370), (480, 62), x=(0, 8), y=(-8, 32), xticks=[2, 4, 6, 8], yticks=[0, 10, 20, 30],
               xlabel=r"t\ (\text{s})", ylabel=r"x\ (\text{m})", x_at=0, origin_label=False, ticks_below=True)
+    f.add('<g class="f" data-f="p">')                    # only the axes before the reveal
     ax.curve(lambda t: 0.5 * t * t, 0, 8, A_COL, 4.5)
     ax.line([(0, -5), (8, 27)], B_COL, 4.5)
     f.tex(ax.X(8) + 10, ax.Y(32), r"x_\text{A}", "start", A_COL)
     f.tex(ax.X(8) + 10, ax.Y(25), r"x_\text{B}", "start", B_COL)
-    f.add('<g class="f" data-f="p">')
     for t in (4 - 6 ** 0.5, 4 + 6 ** 0.5):
         ax.point(t, 0.5 * t * t, INK, 10)
     f.add("</g>")

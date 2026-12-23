@@ -29,8 +29,8 @@
 
     {"type": "tilanne", "id": "etumerkki", "title": "Kummankin kärryn kiihtyvyys on negatiivinen", "cols": "c46",
      "left": [
-       {"p": "Samansuuntaiset $\\qv{\\overline{v}}$ ja $\\qa{\\overline{a}}$: vauhti **kasvaa**."},
-       {"p": "Vastakkaissuuntaiset: vauhti **pienenee**."},
+       {"p": "Samansuuntaiset $\\qv{\\overline{v}}$ ja $\\qa{\\overline{a}}$: vauhti **kasvaa**.", "f": "kasvaa"},
+       {"p": "Vastakkaissuuntaiset: vauhti **pienenee**.", "f": "pienenee"},
        {"p": "$\\qa{a} < 0$ ei aina tarkoita hidastumista."}
      ],
      "right": [{"fig": "kalvo/signs", "f": false}],
@@ -39,8 +39,8 @@
     {"type": "tilanne", "id": "tvkuvaaja", "title": "Mitä $(t,v)$-suoran jyrkkyys kertoo?", "box": "Kuvaaja",
      "left": [
        {"fig": "kalvo/tv-graph", "f": false},
-       {"p": "**Tasaisesti kiihtyvä liike:** kiihtyvyys on vakio, kuvaaja on suora."},
-       {"p": "Suoran **kulmakerroin** on kiihtyvyys $\\qa{a}$. Vaakasuora suora: $\\qa{a} = 0$."}
+       {"p": "**Tasaisesti kiihtyvä liike:** kiihtyvyys on vakio, kuvaaja on suora.", "f": false},
+       {"p": "Suoran **kulmakerroin** on kiihtyvyys $\\qa{a}$. Vaakasuora suora: $\\qa{a} = 0$.", "f": "a"}
      ]},
 
     {"type": "pohdi", "id": "tangentti", "title": "Suora kulkee käyrän kahden pisteen kautta. Mitä sen kulmakerroin kertoo?", "cols": "c46",

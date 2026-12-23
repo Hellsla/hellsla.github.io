@@ -47,7 +47,7 @@
      "left": [
        {"p": "Lanka vetää kärryä voimalla $\\qf{\\overline{T}_1}$ ja punnusta voimalla $\\qf{\\overline{T}_2}$, ja $\\qf{T_1} = \\qf{T_2}$ (kevyt lanka, kevyt ja kitkaton väkipyörä).", "f": false},
        {"p": "**Eivät ole.** Ne kuuluvat eri vuorovaikutuksiin: lanka ja kärry, lanka ja punnus."},
-       {"p": "$\\qf{\\overline{T}_1}$:n vastavoima $\\qf{\\overline{F}}$ on voima, jolla **kärry vetää lankaa**."}
+       {"p": "$\\qf{\\overline{T}_1}$:n vastavoima $\\qf{\\overline{F}}$ on voima, jolla **kärry vetää lankaa**.", "f": "F"}
      ],
      "right": [{"fig": "kalvo/action", "f": false}]},
 

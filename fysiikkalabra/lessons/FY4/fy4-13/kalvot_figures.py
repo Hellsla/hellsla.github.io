@@ -174,11 +174,13 @@ def action():
     d.force("T_1", (110, 0), (215, 100), "tension", rope=(1, 0), lab=(0, -32))
     d.draw()
     f.tex(150, 160, r"\text{kärry}", "middle", MUTED, 28)
+    f.add('<g class="f" data-f="F">')                    # the reaction: the slide's answer
     f.tex(200, 214, r"\text{kärry vetää lankaa}", "middle", INK, 30, 360)
     d = FBD(f, 1, body=(290, 280, 150, 22))
     d.force("F", (-110, 0), (215, 280), "applied", tex=r"\overline{F}", lab=(0, -32))
     d.draw()
     f.tex(290, 320, r"\text{lanka}", "middle", MUTED, 28)
+    f.add("</g>")
     return crop(f.svg(), 10, 0, 390, 345)
 
 

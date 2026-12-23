@@ -236,11 +236,11 @@ def sled_fbd():
             outward=(math.sin(a), math.cos(a)), lab=(48, 6))
     d.force("F_mu", (-fr * math.cos(a), fr * math.sin(a)), P(-w / 2, -h / 2), kind="friction", surface=-20,
             outward=(math.sin(a), math.cos(a)), lab=(-30, 46))
-    d.force("F_v", (-air * math.cos(a), air * math.sin(a)), P(-w / 2, 0), kind="drag", v_rel=(math.cos(a), -math.sin(a)),
-            tex=r"\overline{F}_\text{v}", lab=(-34, -38))
+    d.force("F_v", (-air * math.cos(a), air * math.sin(a)), P(w / 2, 0), kind="drag", v_rel=(math.cos(a), -math.sin(a)),
+            tex=r"\overline{F}_\text{v}", lab=(48, 12), push=True)
     # heavier strokes: the figure is tall, so it is drawn smaller than the others
     plain = f.arrow
-    f.arrow = lambda x1, y1, x2, y2, color, w, head: plain(x1, y1, x2, y2, color, 6, 19)
+    f.arrow = lambda x1, y1, x2, y2, color, w, head: plain(x1, y1, x2, y2, color, 6, min(19, 0.6 * math.hypot(x2 - x1, y2 - y1)))   # a short arrow keeps a shaft
     d.draw()
     return re.sub(r'viewBox="[^"]*"', 'viewBox="40 60 530 700"', f.svg(), count=1)
 
