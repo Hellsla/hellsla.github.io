@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Distance in accelerating motion",
+ "variantit": {
+  "alkunopeus": {
+   "tilanne": {
+    "auto": "A car is moving at ${{v0}}\\,\\text{m/s}$ and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ for a time of ${{t}}\\,\\text{s}$.",
+    "pyora": "A cyclist is moving at ${{v0}}\\,\\text{m/s}$ and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ for a time of ${{t}}\\,\\text{s}$.",
+    "raitiovaunu": "A tram is moving at ${{v0}}\\,\\text{m/s}$ and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ for a time of ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "How far does it travel in this time?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the initial velocity $v_0={{v0}}\\,\\text{m/s}$, the acceleration $a={{acc}}\\,\\text{m/s}^2$ and the time $t={{t}}\\,\\text{s}$. Asked: the distance $s$.",
+    "**Principle.** In uniformly accelerated motion the distance is the area under the $(t, v)$ graph: the rectangle of the initial velocity and the triangle of the velocity increase.",
+    "**Formula.** $s=v_0t+\\dfrac{1}{2}at^2$",
+    "**Conversions.** None needed: the values are already in $\\text{m/s}$, $\\text{m/s}^2$ and $\\text{s}$.",
+    "**Substitution.** $s={{v0}}\\,\\text{m/s}\\cdot {{t}}\\,\\text{s}+\\dfrac{1}{2}\\cdot {{acc}}\\,\\text{m/s}^2\\cdot({{t}}\\,\\text{s})^2$",
+    "**Answer.** $s={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** An accelerating body gets farther than one that keeps its initial velocity, so the result must be larger than $v_0t$."
+   ],
+   "kuva_alt": "A sketch in (t, v) axes: the velocity grows in a straight line from v₀ to v during the time t. The area under the line is shaded."
+  },
+  "levosta": {
+   "tilanne": {
+    "auto": "A car starts from rest and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ for a time of ${{t}}\\,\\text{s}$.",
+    "pyora": "A cyclist starts from rest and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ for a time of ${{t}}\\,\\text{s}$.",
+    "kelkka": "A sledge starts from rest on a hill and accelerates uniformly with acceleration ${{acc}}\\,\\text{m/s}^2$ for a time of ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "How far does it travel in this time?",
+   "ratkaisu": [
+    "**Given and asked.** Given: the initial velocity $v_0=0$, the acceleration $a={{acc}}\\,\\text{m/s}^2$ and the time $t={{t}}\\,\\text{s}$. Asked: the distance $s$.",
+    "**Principle.** The body starts from rest, so its initial velocity is zero. The distance is the area of the triangle under the $(t, v)$ graph.",
+    "**Formula.** $s=v_0t+\\dfrac{1}{2}at^2=\\dfrac{1}{2}at^2$",
+    "**Conversions.** None needed: the values are already in $\\text{m/s}^2$ and $\\text{s}$.",
+    "**Substitution.** $s=\\dfrac{1}{2}\\cdot {{acc}}\\,\\text{m/s}^2\\cdot({{t}}\\,\\text{s})^2$",
+    "**Answer.** $s={{a}}\\,\\text{m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The distance is half of what the body would travel if it moved all the time at its final velocity $at$."
+   ]
+  }
+ },
+ "virheet": {
+  "km-puoli": "The factor one half is missing. The area of the accelerating part is a triangle, so take half of it: $\\dfrac{1}{2}at^2$.",
+  "km-nelio": "The time was not squared. The accelerating term is $\\dfrac{1}{2}at^2$: the velocity increase $at$ is multiplied by the time once more.",
+  "km-v0": "The initial velocity is missing. The body already has a velocity at the start, so the distance also includes the rectangle $v_0t$.",
+  "kl-puoli": "The factor one half is missing. The distance from rest is the area of a triangle, so take half of it: $\\dfrac{1}{2}at^2$.",
+  "kl-nelio": "The time was not squared. The distance is $\\dfrac{1}{2}at^2$, where the time is to the second power."
+ }
+}

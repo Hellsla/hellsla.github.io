@@ -1,0 +1,263 @@
+{
+ "v": 1,
+ "id": "fy4-r-kiihtyva-matka",
+ "kurssi": "FY4",
+ "luvut": [
+  "fy4-2"
+ ],
+ "taito": "kiihtyva-matka",
+ "siemen": 20261403,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "alkunopeus",
+   "tyyppi": "numero",
+   "paino": 1,
+   "kuva": "pics/fy4/rutiini-matka.webp",
+   "muuttujat": {
+    "v0": {
+     "yksikko": "m/s",
+     "sn": 3
+    },
+    "acc": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "auto",
+     "alue": {
+      "v0": [
+       "4.00",
+       "15.0"
+      ],
+      "acc": [
+       "0.500",
+       "3.00"
+      ],
+      "t": [
+       "3.00",
+       "10.0"
+      ]
+     }
+    },
+    {
+     "id": "pyora",
+     "alue": {
+      "v0": [
+       "2.00",
+       "6.00"
+      ],
+      "acc": [
+       "0.500",
+       "0.800"
+      ],
+      "t": [
+       "3.00",
+       "8.00"
+      ]
+     }
+    },
+    {
+     "id": "raitiovaunu",
+     "alue": {
+      "v0": [
+       "2.00",
+       "10.0"
+      ],
+      "acc": [
+       "0.500",
+       "1.20"
+      ],
+      "t": [
+       "4.00",
+       "12.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "v0 * t + acc * t^2 / 2",
+    "yksikko": "m",
+    "sn": [
+     "v0",
+     "acc",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 10",
+    "vastaus <= 200"
+   ],
+   "virheet": [
+    {
+     "id": "km-puoli",
+     "kaava": "v0 * t + acc * t^2"
+    },
+    {
+     "id": "km-nelio",
+     "kaava": "v0 * t + acc * t / 2"
+    },
+    {
+     "id": "km-v0",
+     "kaava": "acc * t^2 / 2"
+    }
+   ]
+  },
+  {
+   "id": "levosta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "acc": {
+     "yksikko": "m/s^2",
+     "sn": 3
+    },
+    "t": {
+     "yksikko": "s",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "auto",
+     "alue": {
+      "acc": [
+       "1.50",
+       "4.00"
+      ],
+      "t": [
+       "3.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "pyora",
+     "alue": {
+      "acc": [
+       "0.500",
+       "1.00"
+      ],
+      "t": [
+       "5.00",
+       "10.0"
+      ]
+     }
+    },
+    {
+     "id": "kelkka",
+     "alue": {
+      "acc": [
+       "1.00",
+       "3.00"
+      ],
+      "t": [
+       "3.00",
+       "8.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "acc * t^2 / 2",
+    "yksikko": "m",
+    "sn": [
+     "acc",
+     "t"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 10",
+    "vastaus <= 200"
+   ],
+   "virheet": [
+    {
+     "id": "kl-puoli",
+     "kaava": "acc * t^2"
+    },
+    {
+     "id": "kl-nelio",
+     "kaava": "acc * t / 2"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "alkunopeus",
+   "syote": {
+    "v0": "4.00",
+    "acc": "1.50",
+    "t": "6.00"
+   },
+   "vastaus": "51.0"
+  },
+  {
+   "variantti": "alkunopeus",
+   "syote": {
+    "v0": "2.00",
+    "acc": "0.500",
+    "t": "4.00"
+   },
+   "vastaus": "12.0"
+  },
+  {
+   "variantti": "alkunopeus",
+   "syote": {
+    "v0": "15.0",
+    "acc": "2.00",
+    "t": "8.00"
+   },
+   "vastaus": "184"
+  },
+  {
+   "variantti": "alkunopeus",
+   "syote": {
+    "v0": "7.30",
+    "acc": "1.25",
+    "t": "5.20"
+   },
+   "vastaus": "54.9"
+  },
+  {
+   "variantti": "levosta",
+   "syote": {
+    "acc": "2.00",
+    "t": "5.00"
+   },
+   "vastaus": "25.0"
+  },
+  {
+   "variantti": "levosta",
+   "syote": {
+    "acc": "1.50",
+    "t": "4.00"
+   },
+   "vastaus": "12.0"
+  },
+  {
+   "variantti": "levosta",
+   "syote": {
+    "acc": "4.00",
+    "t": "9.00"
+   },
+   "vastaus": "162"
+  },
+  {
+   "variantti": "levosta",
+   "syote": {
+    "acc": "1.35",
+    "t": "6.70"
+   },
+   "vastaus": "30.3"
+  }
+ ]
+}

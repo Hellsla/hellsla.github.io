@@ -1,0 +1,48 @@
+{
+ "v": 1,
+ "nimi": "Kiihtyvän liikkeen matka",
+ "variantit": {
+  "alkunopeus": {
+   "tilanne": {
+    "auto": "Auton nopeus on ${{v0}}\\,\\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$.",
+    "pyora": "Pyöräilijän nopeus on ${{v0}}\\,\\text{m/s}$, ja hän kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$.",
+    "raitiovaunu": "Raitiovaunun nopeus on ${{v0}}\\,\\text{m/s}$, ja se kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Kuinka pitkän matkan se kulkee tänä aikana?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: alkunopeus $v_0={{v0}}\\,\\text{m/s}$, kiihtyvyys $a={{acc}}\\,\\text{m/s}^2$ ja aika $t={{t}}\\,\\text{s}$. Kysytty: matka $s$.",
+    "**Periaate.** Tasaisesti kiihtyvässä liikkeessä matka on $(t, v)$-kuvaajan alle jäävä ala: alkunopeuden suorakulmio ja nopeuden kasvun kolmio.",
+    "**Kaava.** $s=v_0t+\\dfrac{1}{2}at^2$",
+    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m/s}$, $\\text{m/s}^2$ ja $\\text{s}$.",
+    "**Sijoitus.** $s={{v0}}\\,\\text{m/s}\\cdot {{t}}\\,\\text{s}+\\dfrac{1}{2}\\cdot {{acc}}\\,\\text{m/s}^2\\cdot({{t}}\\,\\text{s})^2$",
+    "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Kiihtyvä kappale ehtii pidemmälle kuin se, joka pitää alkunopeutensa, joten tuloksen on oltava suurempi kuin $v_0t$."
+   ],
+   "kuva_alt": "Kaaviokuva (t, v)-koordinaatistossa: nopeus kasvaa suoraviivaisesti arvosta v₀ arvoon v ajassa t. Kuvaajan alle jäävä ala on väritetty."
+  },
+  "levosta": {
+   "tilanne": {
+    "auto": "Auto lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$.",
+    "pyora": "Pyöräilijä lähtee levosta ja kiihdyttää tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$.",
+    "kelkka": "Kelkka lähtee levosta mäestä ja kiihtyy tasaisesti kiihtyvyydellä ${{acc}}\\,\\text{m/s}^2$ ajan ${{t}}\\,\\text{s}$."
+   },
+   "kysymys": "Kuinka pitkän matkan se kulkee tänä aikana?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: alkunopeus $v_0=0$, kiihtyvyys $a={{acc}}\\,\\text{m/s}^2$ ja aika $t={{t}}\\,\\text{s}$. Kysytty: matka $s$.",
+    "**Periaate.** Kappale lähtee levosta, joten alkunopeus on nolla. Matka on $(t, v)$-kuvaajan alle jäävä kolmion ala.",
+    "**Kaava.** $s=v_0t+\\dfrac{1}{2}at^2=\\dfrac{1}{2}at^2$",
+    "**Muunnokset.** Ei tarvita: arvot ovat jo yksiköissä $\\text{m/s}^2$ ja $\\text{s}$.",
+    "**Sijoitus.** $s=\\dfrac{1}{2}\\cdot {{acc}}\\,\\text{m/s}^2\\cdot({{t}}\\,\\text{s})^2$",
+    "**Vastaus.** $s={{a}}\\,\\text{m}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Matka on puolet siitä, mitä kappale kulkisi koko ajan loppunopeudellaan $at$."
+   ]
+  }
+ },
+ "virheet": {
+  "km-puoli": "Puolikas jäi pois. Kiihtyvän osan ala on kolmio, joten siitä otetaan puolet: $\\dfrac{1}{2}at^2$.",
+  "km-nelio": "Aika jäi neliöimättä. Kiihtyvän osan termi on $\\dfrac{1}{2}at^2$: nopeuden kasvu $at$ kertautuu vielä ajalla.",
+  "km-v0": "Alkunopeus puuttuu. Kappaleella on jo alussa nopeus, joten matkaan kuuluu myös suorakulmio $v_0t$.",
+  "kl-puoli": "Puolikas jäi pois. Levosta lähtevän matka on kolmion ala, joten siitä otetaan puolet: $\\dfrac{1}{2}at^2$.",
+  "kl-nelio": "Aika jäi neliöimättä. Matka on $\\dfrac{1}{2}at^2$, jossa aika on toisessa potenssissa."
+ }
+}
