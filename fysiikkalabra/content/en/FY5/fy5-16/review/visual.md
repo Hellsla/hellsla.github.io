@@ -1,17 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 8bdf79b54402e34b
+CONTENT-HASH: 21f00a21c41a098e
 
 ## Blocking
 
 ## Polish
-- [Minor] 2nd block — "The noise level at the ear is $115\,\text{dB}$": the formula uses the A-weighted level; consider $115\,\text{dB(A)}$.
-- [Minor] 3rd block — the answer largely repeats the reverberation paragraph just above; acceptable as retrieval.
-
-## Old-content findings (Vanhan sisällön löydökset)
-- none noted.
+- [Minor] fig-5-390 (room): the reflected rays are dashed only up to the wall or floor and solid after it, while the description says the reflected sounds are drawn dashed; dash the whole reflected path at the next figure change.
 
 ## Checked
-Preview render of the English page at 360 px (no horizontal overflow, no KaTeX errors) with all three "Stop and think" blocks and answers opened: layout, maths ($30\,\text{dB} : 3\,\text{dB} = 10$, $8\,\text{h} : 2^{10} \approx 28\,\text{s}$) and wording clean; fluent English, "reverberation time" consistent; the blocks match the Finnish ones in meaning and placement. The Finnish captures (theory 1280, selita 390) were used for placement.
-
-## Scores
-illustrations 5 · typography 5 · Finnish (English) 5 · accessibility 5
+batch delta review: contact-1 (figures 1-9, example), fig-1, -4, -5, -6, -8 at 390 px, fig-row-1280, room picture file; two-row energy chains in figure 8 read well, figure descriptions compared in source.

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 12dd3f98fbb4cec7
+CONTENT-HASH: 30e0b1ee403bdc1e
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, the changed headphone feedback — "eikä matalaa huminaa saada kuntoon" is colloquial — "eikä matalaa huminaa saada vaimennettua".
+- [Minor] inquiry.json, headphone feedback — "eikä matalaa huminaa saada kuntoon" is colloquial — "saada vaimennettua".
 
 ## Checked
-- batch delta review: fy5-16: open-ennusta-1280-1/2, contact-1, fig-row-1280. The two changed feedbacks stay hidden until answering; judged from the source ("paksuja kupuja", "se on vain kaksi" are correct).
+- batch delta review: fy5-16: fig-8-390 (captions on two rows, clear and unclipped), theory-1280-2 (layout context).

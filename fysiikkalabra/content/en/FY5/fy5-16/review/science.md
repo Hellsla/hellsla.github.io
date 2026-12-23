@@ -1,19 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 8bdf79b54402e34b
+CONTENT-HASH: 21f00a21c41a098e
 
 ## Blocking
 
 ## Polish
+- lesson.md:172 — raised voices are given as the only cause of a reverberant room feeling noisy, while the canteen block and *Reflection* also name the reverberant sound level — name the reflected sound's higher level here too.
+- lesson.md:164 — the description says the reflected sounds are drawn dashed, but in the picture only the part before the reflection is dashed; after it the ray is solid — adjust the description.
+- lesson.md:66 — the noise control programme is tied to the upper action value being "reached or exceeded"; from memory the decree requires the programme when it is exceeded (protector use when reached or exceeded). Not checked against the decree text here — check the wording at Finlex.
+- inquiry.json:313 — reads as if the panel turned all the incident sound energy into internal energy; the Finnish text says part of it ("energiaa") — say "some of the energy".
 
 ## Checked
-- Round 1 Blocking 1 fixed: lesson.md:208-211 now uses 115 dB. Recomputed: n = (115 dB - 85 dB) : 3 dB = 10, t_v = 8 h : 2^10 = 28,1 s ≈ 28 s. Correct, and consistent with t_v = t_0/2^n just above it.
-- 115 dB, 28 s and n = 10 appear in no exercise, solution, inquiry item or exit ticket (grep), so the block no longer gives away fy5-16-L2-07 (109 dB) or any other task.
-- Round 1 Blocking 2 fixed: lesson.md:341-344 (canteen block). The question no longer says nobody speaks louder. The answer names the mechanism first: reflected sound fills the room and dies away slowly, so the same speech gives a higher level everywhere and the syllables run together. Raised voices come only after that, as an added effect. This is answerable from lesson.md:258 (reverberant field) and the Jälkikaiunta paragraph just before the block. No contradiction now.
-- Block 1 (pain at about 120 dB, hair cells strained at lower levels and not regenerating) is unchanged and still agrees with lesson.md:89, the glossary and the exit ticket.
-- Worked example stage 1: only split into two paragraphs (the question last), numbers unchanged.
-- All three language versions have the same three blocks with the same numbers.
-- Deterministic checks, including layout at 360 px, pass (packet).
-- Hash recomputed at the start and the end: unchanged.
-
-## Vanhan sisällön löydökset
-- lesson.md:282 (Jälkikaiunta): this gives raised voices as the only reason a reverberant room feels noisy. The new block now also names the reverberant level, but the paragraph could name it too (not blocking).
+- Recomputed with own formulas: 93 dB, 94 dB → 1 h, 103 dB → 7,5 min, 100 dB → 15 min, 115 dB → 28 s, example 9 dB, transfer 4,0 h (exact inverse square 4,05 h, inside tolerance), earplugs 2,0 h, exit ticket 48 min, loudspeaker 0,5 W; all agree.
+- Every common-mistake value matches the mistake its feedback names (15; 3,75; 0,25; 1,0; 16; 0,0625; 4,0).
+- Each choice task has exactly one right option; the feedback of every distractor is right.
+- Invented field and classroom data: the field follows inverse square; the classroom fits direct plus a constant reverberant level within 0,5 dB.
+- Reference time is said to be neither permitted nor safe; action values and limit value kept apart in theory, summary and tasks.
+- Graphs to scale: decibel ladder, exposure bars and decay lines (60 dB in 1,2 s and 0,6 s) recomputed from the coordinates.
+- Pictures viewed: reflection angles, waves bending over the barrier, coil around the pole, sound arriving at the diaphragm are right.
+- Energy wording (internal energy of coil and absorber), destructive interference and its limit at high frequencies are right; scope inside FY5.
+- Numbers, answers and claims agree with the Finnish version, except the point under Polish.

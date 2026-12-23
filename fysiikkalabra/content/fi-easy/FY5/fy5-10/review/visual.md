@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: d6dc759ba2c06ae9
+CONTENT-HASH: 18999f2b07d53ce9
 
 ## Blocking
 
 ## Polish
-- [Minor] example box title "Esimerkki 1: Pulssi narussa" (example-390-1) — the changed problem and steps say "köysi" — rename to "Pulssi köydessä" (example-names.json).
+- [Minor] inquiry.json, feedback for 25 s: the unit "m/s" after "nopeuden yksikkö" is plain text beside LaTeX units; set it as $\text{m/s}$.
+- [Minor] sim-390: the velocity arrow is labelled $v$, the theory figures use $\overline{v}$ (fy5-11 now does in its sim).
+- [Minor] example box title "Pulssi narussa": the problem and steps say "köysi"; rename to "Pulssi köydessä" (example-names.json).
 
 ## Checked
-- batch delta review: fig-1…8, 10, 12-390, fig-row-1280, sim-390, sim-t25/t50/t100-390, sim-1280, stage-selita-390-1…5, example-390-1…2.
+- batch delta review: fig-row-1280, sim-390; 25 s feedback from diff and source (hidden until answered).

@@ -1,10 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 0534ac5be9dd2fae
+CONTENT-HASH: 06593b0ac88e48c9
 
 ## Blocking
 
 ## Polish
-- [Minor] sim-390: the speed arrow is labelled plain $v$ while figures 6 and 7 use $\overline{v}$; unify at the next sim change.
+- [Minor] sim-390: the speed arrow is labelled plain $v$, figure 6 uses $\overline{v}$; unify at the next sim change.
 
 ## Checked
-- batch delta review: fig-1 to -8, -10, -12 and sim at 390 px, example-390-1 and -2, fig-row-1280; reworded rope problem reads naturally.
+batch delta review: sim-390, contact-1 and -2 (figures 1-8, 10, 12, example, predictions), fig-row-1280; rope-problem feedback read in source (not opened in any capture).

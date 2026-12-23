@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 852b71b70964846b
+CONTENT-HASH: 390e1dc597ff1bba
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: 852b71b70964846b
 - None.
 
 ## Checked
-- batch delta review: fig-1 to -12 and sim at 390 px, stage-sovella-390-1 and -2 (violin example, extension boxes); the beats-graph wording ("tallest") matches the figure.
+batch delta review: contact-1 and -2 (sim, figures 1-12), fig-3-390, fig-row-1280; "height ... shrinks" description matches the beats graph.

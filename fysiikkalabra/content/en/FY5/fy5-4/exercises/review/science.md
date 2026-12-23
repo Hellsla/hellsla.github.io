@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 681a4c96cd3987cd
+CONTENT-HASH: c7b7c22d56a71a1f
 
 ## Blocking
 
 ## Polish
-- content/en/FY5/fy5-4/exercises/solutions.md:178 (L3-03) — "about 450 m" is a smallest allowed radius (exactly 453 m), so by the rounding rule it would be 460 m — optional (carried over).
 
 ## Checked
-- Judged the diff only. The hash was the same at the start and the end.
-- Every new `mistakes` value recomputed from the task text with my own formulas in one script; all 16 tasks agree to within rounding, and so do their answers. Examples: L2-01 m(g − v²/r) = 0,465 kN, mv²/r = 0,32 kN, mg = 0,785 kN; L2-03 m(g + v²/r) = 17,53 kN; L3-01 √(μ₀r) = 8,82 km/h and v² = 211,9; L3-02 v/r = 8,84; L3-03 with v left in km/h 2610 m.
-- Each feedback names the error that really gives its number (missing square, net force given for the normal force, N = mg on a curved path, double-counted centrifugal force) and does not give the answer.
-- No mistake value lies in the accepted or "near" range of its answer.
-- L2-01 and L2-03 feedback agrees with the brief: N > mg in the dip, N < mg on the hill.
-- L2-07 feedback asks for the real horizontal forces: consistent with "no real centrifugal force" in the ground frame.
-- Script comparison: answers, units, tolerances, mistake values and correct options are the same as in the Finnish set.
+- Delta, round 2: only the packet's diff was judged, in the context of its tasks and solutions.
+- L3-03 recomputed: r = v²/(0.25g) = 201.4 m at 80 km/h; 2.25 times that, or directly (120/3.6)²/(0.25g), is 453.05 m. "At least 460 m (453 m rounded up)" is right: a smallest allowed value is rounded up, as in the answer 210 m. The earlier Polish item is resolved.
+- "Normal force" → "support force" in four hints: wording only, the physics is unchanged; no "normal force" is left in exercises.json or solutions.md.
+- figures.json: the added loop description gives the same speeds (27.2 m/s bottom, 14.0 m/s top) and directions as the figure, with no radius or forces given away.
+- Script comparison: numeric answers, units, tolerances, mistake values and the positions of the correct options equal the Finnish set.
+- Hash the same at the start and the end.

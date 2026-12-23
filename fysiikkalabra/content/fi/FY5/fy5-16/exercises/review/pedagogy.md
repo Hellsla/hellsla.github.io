@@ -1,13 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: a9da56c4fba6cb7f
+CONTENT-HASH: 01858094911ec4b7
 
 ## Blocking
-none
 
 ## Polish
-none
 
 ## Checked
-- Scope narrowed by the coordinator: only the two changed `mistakes` hints (diff against HEAD) were judged; no captures.
-- fy5-16-L1-01, values 4 and 7.473: "vertailuajan" is the lesson's term (Kaava: Melualtistuksen vertailuaika) and is more precise than "sallitun ajan".
-- Both hints still address the step-counting error without stating the answer; Finnish is correct.
+- Delta only: the reworded L2-04 hint (value 0.225) points at the inverted ratio by asking which level drop the reverberation time refers to and how it compares with the measured one; gives no number; language clear. solutions.md change is teacher-approved.

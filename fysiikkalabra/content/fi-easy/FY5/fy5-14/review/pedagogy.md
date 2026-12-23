@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 89d4bbf506bd4733
+CONTENT-HASH: 07fb1549987587cb
 
 ## Blocking
+None.
 
 ## Polish
-- lessons/FY5/fy5-14/figures.py:254 (spektri-tehtava) — the FFT y-axis is labelled "korkeus", which in this chapter reads as äänenkorkeus, the very thing the question asks about. — Label it "voimakkuus" (and in the alt text "piikin suhteellinen voimakkuus"); approved-figure rules apply.
-- lesson.md, figure pitkittainen — the two-headed particle arrow sits right after the label "harventuma" and reads as part of it. — Move the arrow away from the label.
-- lesson.md, Esimerkki — "$f_\\text{rauta}$" can be read as iron. — Use "$f_\\text{äänirauta}$".
+1. content/fi-easy/FY5/fy5-14/inquiry.json:212 (johtopaatos) — the prompt says before koe-2 is run that the two cases differ, part of prediction 2 — "Vertaa liikkuvan lähteen ja liikkuvan kuulijan taajuuksia samalla nopeudella. Ovatko ne samat? Perustele."
+2. lessons/FY5/fy5-14/figures.py:254 (spektri-tehtava) — the y-axis label "korkeus" reads as pitch in a chapter about pitch, in the very task that asks for it — label it "voimakkuus" (alt text too; approved-figure rules apply).
 
 ## Checked
-- Hook, two predictions before the experiments, conclusion, FFT and beat-graph tasks: the student acts on data and a model; the slot goals are covered.
-- Figures sit with their paragraphs and are legible at 390 and 1280 px; captions and labels are in clear Finnish.
-- Worked example staged in seven steps; the second observation resolves 437/443 Hz.
-- Simulation and experiment captures at 390 and 1280 px: nothing clipped, controls and readout understandable, fixed controls marked.
-- Checks and exit ticket test core ideas; distractors are real misconceptions.
-- Selkeä suomi: short sentences, glossary terms used consistently.
-- Packet notes check_lesson.py was not run; deterministic checks were not verified here.
+- Opening question answered in the Doppler theory; slot goals covered (FFT made and read, beats, speed of sound, Doppler).
+- Both predictions precede the experiments; koe-1/koe-2 values can refute each wrong option.
+- Figures sit beside their paragraphs and are legible in the captures; worked example staged in seven steps.
+- Simulation and experiment captures at phone width: nothing clipped, controls and readouts understandable.
+- Distractors and feedback repair real misconceptions; exit ticket tests beats and speed of sound.
+- One-lesson workload with the extensions optional.

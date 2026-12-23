@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 2be2207ee2d8d33c
+CONTENT-HASH: 02488944eccf4a37
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: fig-1…7-390, fig-row-1280, sim-390, stage-selita-390-2…4 (ripple photo and caption).
+- batch delta review: sim-390, exp-koe-1…4-390 (both parts): the $\overline{v}$ labels render unclipped on rope and tank; closed calculation box judged from diff.

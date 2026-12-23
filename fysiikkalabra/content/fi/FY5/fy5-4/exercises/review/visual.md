@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: bcc86417535d9df9
+CONTENT-HASH: 89b4fae9d79282de
 
 ## Blocking
 (none)
@@ -8,9 +8,9 @@ CONTENT-HASH: bcc86417535d9df9
 (none)
 
 ## Checked
-- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
-- fy5-4-open-exercises-L3-1280-6 (task 4-21, new figure ex-silmukka, table, solution start).
-- contact-8 (level 3 layout). Figure clear: velocity arrows blue, to scale, LaTeX labels.
+- Delta; captures current for this hash.
+- open-exercises-L3-1280-4 and -5 (task 4-20: the changed reasonableness sentence, "vähintään 460 m (453 m ylöspäin pyöristettynä)", renders cleanly; layout intact).
+- contact-7 (levels 2 and 3 layout).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 4

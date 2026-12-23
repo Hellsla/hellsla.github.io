@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ff87297006f06e42
+CONTENT-HASH: 2c2c6c93e3811d80
 
 ## Blocking
 
@@ -7,4 +7,4 @@ CONTENT-HASH: ff87297006f06e42
 - None.
 
 ## Checked
-- batch delta review: fy5-14: stage-tutki-390-5 (changed sentence with its graph), fig-3-390, stage-tutki-390-4, fig-row-1280, sim-390, contact-1.
+- batch delta review: fy5-14: fig-3-390; only its description changed ("korkeus ... madaltuu"), which matches the picture.

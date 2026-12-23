@@ -1,18 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 8bdf79b54402e34b
+CONTENT-HASH: 21f00a21c41a098e
 
 ## Blocking
+None.
 
 ## Polish
-- Block 3 (canteen): the answer largely restates the jälkikaiunta paragraph just above, so it is a recall check, not a reasoning one. Acceptable for a stop-and-think; if wanted, ask what happens to the level at the far end of the room.
-
-## Vanhan sisällön löydökset
-- inquiry.json ennuste-1/ennuste-2 `pending`: "Teoriatiivistelmän" instead of the house stage name "Teoria" (CLAUDE.md Lesson page 5).
+- content/en/FY5/fy5-16/lesson.md:66 — the "Noise at work in law" paragraph is well over 120 words — split before the A-weighting sentences.
+- content/en/FY5/fy5-16/lesson.md:293 — the example uses t, the formula box t_ref — connect them (t_ref = t).
+- content/en/FY5/fy5-16/inquiry.json:56,88,227 — "Theory summary" — the stage is "Theory".
+- content/en/FY5/fy5-16/lesson.md:144,153 — figure says "ear protector", text "hearing protectors" — use one term.
+- content/en/FY5/fy5-16/inquiry.json (johtopaatos) — conclusion is folded under the extra-investigations box — consider "core": true with Tutki 2.
 
 ## Checked
-Scope: only the three pysahdy blocks (teacher 2026-11-20). English text matches the Finnish blocks.
-- Block 1 (pain, after the hearing-damage paragraph and scale figure): answerable from the paragraph (pain only at about 120 dB, hair cells do not regenerate); does not give away the hook's answer (level and time).
-- Block 2 (115 dB, after the formula and exposure figure): n = 30/3 = 10, 8 h / 1024 = 28,1 s correct; uses the just-taught formula; differs from the 94 dB of the prediction and the 100 dB of the worked example, so nothing later is given away.
-- Block 3 (canteen, after the decay figure): physics correct (reflections fill the room, slow decay, raised voices); consistent with the text; sits in Teoria, after the Tutki stage, so it does not pre-empt the investigation.
-- Rendering at 360 px with answers opened: no overflow (page width 360), 17 px text, summary 40 px high, formulas intact (checked block 2 visually).
-- Hash at start and end equal.
+- Path: hook, recap, two predictions, table and measurement data, theory, staged example (7 stages), error item, transfer, three checks, exit ticket; opening question and slot goals answered; one lesson.
+- Theory figures sit by their paragraphs and read at 390 px; colour is paired with labels or line style.
+- Predictions can be refuted by the tables and theory; wrong options get feedback that repairs the misconception; no answer disclosed before commitment.
+- Numeric tasks and exit ticket have followable solutions; explain criteria are observable.
+- The matriculation-exam box shows a Finnish description on the English page (shared exam data, not a lesson file).

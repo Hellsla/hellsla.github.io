@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: ad969aaa6f80b65d
+CONTENT-HASH: c4ccc1ee6f113759
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: fig-1…8-390, fig-row-1280, open-ennusta-1280-1…2; feedback wording (paksuja kupuja) judged from the diff, hidden until answered.
+- batch delta review: fig-8-390, stage-selita-390-5…7: the two-line energy chains are legible and unclipped.

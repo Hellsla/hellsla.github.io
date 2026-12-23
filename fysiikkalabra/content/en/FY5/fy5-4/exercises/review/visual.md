@@ -1,16 +1,17 @@
-VERDICT: FAIL
-CONTENT-HASH: 681a4c96cd3987cd
+VERDICT: PASS
+CONTENT-HASH: c7b7c22d56a71a1f
 
 ## Blocking
-- [Major] fy5-4-open-exercises-L3-1280-6, figure ex-silmukka (task 4-21) — the labels read "ylhäällä" and "alhaalla" on the English page, and the figure's aria-label is entirely Finnish — an English reader, and a screen-reader user above all, cannot match the figure to the table rows "top"/"bottom" — add to content/en/FY5/fy5-4/figures.json "ylhäällä": "top", "alhaalla": "bottom" and an English translation of the aria-label; rebuild and recapture.
-- [Major] exercises.json new feedback (L2-01, L2-03, L3-01) — says "normal force" where the chapter, tasks and solutions say "support force" — a second name for the asked quantity, in the very hint meant to redirect the student — replace "normal force" with "support force" in these feedback strings.
+(none)
 
 ## Polish
 - [Minor] exercises.json feedback — "Check in the formula which power the speed has" is unidiomatic — "Check which power of the speed appears in the formula. A square seems to be missing."
 
 ## Checked
-- Delta: new mistake feedback read in exercises.json (shown only after a wrong answer, so not in captures; no maths in it).
-- fy5-4-open-exercises-L3-1280-6 (task 4-21, new figure ex-silmukka, table, solution start).
+- Delta; captures current for this hash.
+- open-exercises-L3-1280-1, -2, -4, -5 (tasks 4-18 to 4-20, changed reasonableness sentence), -6 (ex-silmukka: "top"/"bottom").
+- preview/en/fy5-4.html: ex-silmukka aria-label English; "normal force" gone from exercises.json. Previous blockers fixed.
+- New wrong-answer feedback judged from the diff.
 
 ## Scores
-illustrations 3 · typography 5 · Finnish (English) 3 · accessibility 3
+illustrations 5 · typography 5 · language 4 · accessibility 4

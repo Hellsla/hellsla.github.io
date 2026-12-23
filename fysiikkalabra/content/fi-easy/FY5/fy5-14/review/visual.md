@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 89d4bbf506bd4733
+CONTENT-HASH: 07fb1549987587cb
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- batch delta review: fig-1…12-390, fig-row-1280, sim-390, stage-selita-390-2…6, stage-tutki-390-1…5, example-390, stage-sovella-390-1…2.
+- batch delta review: fig-3-390, stage-tutki-390-1…5 (task text and graph agree on "korkeus"); alt text from diff.
