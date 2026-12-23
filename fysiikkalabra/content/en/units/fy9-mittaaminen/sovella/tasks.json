@@ -1058,7 +1058,7 @@
             {
               "key": "uncertainty",
               "points": 1,
-              "detail": "The relative uncertainty $\\tfrac{1.2}{30.0} \\approx 4.1\\,\\%$ gives $\\Delta x \\approx 0.6\\,\\text{cm}$, that is $x = (15.0 \\pm 0.6)\\,\\text{cm}$."
+              "detail": "The relative uncertainty $\\tfrac{1.22}{30.0} \\approx 4.1\\,\\%$ gives $\\Delta x \\approx 0.6\\,\\text{cm}$, that is $x = (15.0 \\pm 0.6)\\,\\text{cm}$."
             },
             {
               "text": "Assesses the reliability: the force $4.5\\,\\text{N}$ and the extension $15\\,\\text{cm}$ are outside the range of the graph ($2.94\\,\\text{N}$ and $9.8\\,\\text{cm}$), so the result is an extrapolation. The spring may exceed its elastic limit, and the stated uncertainty comes only from the slope, so the real uncertainty is larger.",

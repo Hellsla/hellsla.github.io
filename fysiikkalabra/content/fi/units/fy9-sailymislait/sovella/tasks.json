@@ -921,7 +921,7 @@
      "answer": {
       "value": 2.039,
       "unit": "m",
-      "tolerance": 0.06
+      "tolerance": 0.03
      },
      "criteria": [
       {
@@ -956,13 +956,13 @@
        "name": "W",
        "value": -15.0,
        "unit": "J",
-       "tolerance": 0.5
+       "tolerance": 0.03
       },
       {
        "name": "F",
        "value": 2.5,
        "unit": "N",
-       "tolerance": 0.1
+       "tolerance": 0.03
       }
      ],
      "criteria": [
@@ -1003,13 +1003,13 @@
        "name": "v",
        "value": 5.0,
        "unit": "m/s",
-       "tolerance": 0.1
+       "tolerance": 0.03
       },
       {
        "name": "v0",
        "value": 6.325,
        "unit": "m/s",
-       "tolerance": 0.1
+       "tolerance": 0.03
       }
      ],
      "criteria": [
@@ -1043,7 +1043,7 @@
      "answer": {
       "value": 5.0,
       "unit": "m/s",
-      "tolerance": 0.1
+      "tolerance": 0.03
      },
      "criteria": [
       {
@@ -1102,7 +1102,7 @@
      "answer": {
       "value": 5.4,
       "unit": "N s",
-      "tolerance": 0.2
+      "tolerance": 0.03
      },
      "criteria": [
       {
@@ -1135,7 +1135,7 @@
      "answer": {
       "value": 12.558,
       "unit": "m/s",
-      "tolerance": 0.4
+      "tolerance": 0.03
      },
      "criteria": [
       {
@@ -1170,13 +1170,13 @@
        "name": "Ek",
        "value": 33.91,
        "unit": "J",
-       "tolerance": 1.0
+       "tolerance": 0.03
       },
       {
        "name": "h",
        "value": 8.038,
        "unit": "m",
-       "tolerance": 0.3
+       "tolerance": 0.03
       }
      ],
      "criteria": [
@@ -1217,13 +1217,13 @@
        "name": "W",
        "value": -6.49,
        "unit": "J",
-       "tolerance": 0.5
+       "tolerance": 0.03
       },
       {
        "name": "F",
        "value": 0.998,
        "unit": "N",
-       "tolerance": 0.1
+       "tolerance": 0.03
       }
      ],
      "criteria": [
