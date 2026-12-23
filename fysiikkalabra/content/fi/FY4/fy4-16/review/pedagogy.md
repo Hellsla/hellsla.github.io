@@ -1,7 +1,8 @@
 VERDICT: PASS
-CONTENT-HASH: fbde69362b709559
+CONTENT-HASH: d50324318465ce01
 
 ## Blocking
+- Ei ole.
 
 ## Polish
 - inquiry.json (pred-2, kelkka-taulukko) — the sled table is the evidence for the lesson's own Miksi question and for pred-2, but it sits in the closed "Lisää tutkittavaa" box under the lift graph; a student who skips the box has no evidence to test pred-2 or the conclusion's second half — fix: keep as is only if the box opens by default, or name the table in the lift task's neighbourhood (e.g. open the box when pred-2 is revealed).
@@ -11,13 +12,5 @@ CONTENT-HASH: fbde69362b709559
 - lesson.md Ydinajatus — the first paragraph is dense (about 130 words); split after "Kuviosta nähdään, mitkä voimat vaikuttavat ja mihin suuntiin."
 
 ## Checked
-- Path: prerequisites (fy4-4, fy4-8) are enough; the Miksi question is answered only in "Miksi pulkat pysähtyvät yhtä kauas" after the table and predictions.
-- Predictions are committed, argued with misconception-based distractors, and the graph and the table can refute each of them; feedback names evidence.
-- Variable control and honesty: table marked as model values, simplifications (constant mu, no air resistance, short bend) stated at point of use.
-- Force diagrams: draw task (laukku hississä) with observable criteria, equations tasks start from a diagram, solutions put the diagram first; the lesson's figure "kolme" shows v, a and forces in separate styles and gives no numeric answer.
-- Hissi graph (capture 390): legible, readable 650 N plateau, description carries the same data without the answer.
-- Worked example: seven stages, one step each, symbolic first, check by the equation of motion and the frictionless limit.
-- Feedback and mistakes (numeric distractor values) repair the misconception rather than restate it; check-1..3 test concepts, not recall.
-- Exit ticket tests the core ideas (normal force does no work, tool choice, mass cancels).
-- Finnish and units in LaTeX read correctly; no spelling slip found.
-- Phone captures at 390 px: nothing clipped; sources not opened beyond the packet and captures.
+- Delta: siirtotehtävän kolmannessa vihjeessä "jouleet" -> "joulet". Muoto on oikea, ohjaus ja sisältö ennallaan; vastausta ei paljasteta aiempaa enempää.
+- Numerot, symbolit ja rakenne ennallaan.

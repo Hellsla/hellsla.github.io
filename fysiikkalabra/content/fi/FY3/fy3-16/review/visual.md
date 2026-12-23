@@ -1,10 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d6968ca1a5bf1007
+CONTENT-HASH: c2e1a8fa1d8be2d4
 
 ## Blocking
+- (none)
 
 ## Polish
-- [Minor] Option figures carry no visible caption; the correct option is told apart only by its text, which is right for a prediction and check task, so nothing to change.
+- (none)
 
 ## Checked
-- batch delta review: the new option figures at 390 px (all four per question) and the opened figure-layout question card; figures legible, consistent with the chapter palette, distinct from each other, nothing clipped.
+- Delta: the one changed word ("… joulet muutetaan kilojouleiksi").
+- Own render of the changed sentence at 360 px (preview/ build, state opened): feedback after entering 92,5 in the graph task; correct Finnish plural, renders cleanly, no horizontal overflow.
+- Capture opened: review/shots/fy3-16-stage-tutki-390-1.png (the task and its field).
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

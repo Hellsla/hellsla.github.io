@@ -45,7 +45,7 @@ window.FX.binding = (el, d, A) => {
     const rsel = h('select', { id: idp + 'rx' }, h('option', { value: '' }, 'No reaction'), ...reactions.map((r) => h('option', { value: r.id }, r.label)));
     const info = h('div', { class: 'fx-be-info', 'aria-live': 'polite' });
     const calc = h('div', { class: 'fx-be-calc', 'aria-live': 'polite' });
-    const caption = h('p', { class: 'fx-note fx-be-cap', html: 'Binding energy per nucleon $B/A$ against mass number $A$ (AME2020). ● stable, ○ radioactive; the line joins the stable and long-lived nuclides. The shaded band is the peak: $^{62}\\text{Ni}$ ($8.79\\ \\text{MeV}$) and $^{56}\\text{Fe}$ are the most tightly bound nuclei. Nuclei to the left can release energy by fusion, nuclei far to the right by fission.' });
+    const caption = h('p', { class: 'fx-note fx-be-cap', html: 'Binding energy per nucleon $B/A$ against mass number $A$ (AME2020). ● stable, ○ radioactive; the line joins the stable and long-lived nuclides. The shaded band is the peak: $^{62}\\text{Ni}$ ($8.79\\ \\text{MeV}$) and $^{56}\\text{Fe}$ are among the most tightly bound nuclei. Nuclei to the left can release energy by fusion, nuclei far to the right by fission.' });
     root.append(
       h('div', { class: 'fx-be-bar' },
         h('div', { class: 'fx-steps', role: 'group', 'aria-label': 'Range of the graph' }, viewBtns),

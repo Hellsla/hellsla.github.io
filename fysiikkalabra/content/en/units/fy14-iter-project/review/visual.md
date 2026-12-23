@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 53fe96268455fad8
+CONTENT-HASH: 11cc0c56f088af0f
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] unit.md line 11 — two blank lines after the Essential background paragraph — harmless in Markdown, tidy to one.
+- [Minor] teacher source note (unit.json) — "about 75 km north of Marseille. The page says about 60 km" reads as a self-contradiction at first — begin with "The source says about 75 km north …".
 
 ## Checked
-- No captures made (no packet for course units; Playwright unavailable). Judged from the source and the diff only, as in fy14-nucleus.
-- Essential background paragraph (bold lead, same form as fy14-fusion-reactions, placed first under the Why heading, bold terms tokamak and stellarator consistent with house style, no maths to typeset); inquiry.json prior line wording.
+- Delta `HEAD~1..HEAD` (cd2200dd); hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), outside requests blocked.
+- Viewed: site paragraph ($60\ \text{km}$ typeset, wraps cleanly). Page width 390 px; no KaTeX error. Source note unchanged (read in source).
+- Resolved: the plain "60 km" item ("104 km" beside it is untouched text).
 
 ## Scores
 illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4

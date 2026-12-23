@@ -10,7 +10,7 @@
 
 In 1909 Hans Geiger and the 20-year-old student Ernest Marsden worked in Ernest Rutherford's laboratory in Manchester. They shot **alpha particles**, fast and heavy positive particles from a radioactive source, at very thin metal foils. Each alpha particle that hit a zinc sulfide screen made a tiny flash of light. In a darkened room they counted the flashes through a microscope, for hours at a time.
 
-Most alpha particles went through the foil and were turned aside by only a small angle. But a few bounced back: from a thin platinum foil, about one alpha particle in 8000 was turned through more than $90^\circ$. Nobody had expected this. Rutherford later said that it was "almost as incredible as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you".
+Most alpha particles went through the foil and were turned aside by only a small angle. But a few bounced back: from a platinum reflector, about one alpha particle in 8000 was turned through more than $90^\circ$. Nobody had expected this. Rutherford later said that it was "almost as incredible as if you fired a 15-inch shell at a piece of tissue paper and it came back and hit you".
 
 <figure class="unit-photo"><img src="units/fy14/pics/rutherford.jpg" alt="Black-and-white portrait photograph of Ernest Rutherford, a man with a moustache wearing a suit." width="1185" height="1600" loading="lazy"><figcaption>Ernest Rutherford (1871–1937) discovered the atomic nucleus in 1911 from the scattering of alpha particles by gold foil. <span class="photo-credit">Photo: Bain News Service, publisher, public domain, via Wikimedia Commons</span></figcaption></figure>
 
@@ -33,7 +33,7 @@ Most alpha particles pass far from any nucleus and feel only a weak electric for
 
 A **gas discharge tube** contains a thin gas, and a high voltage between its ends makes the gas glow. When you look at the glow of hydrogen through a **diffraction grating** or a spectroscope, you do not see a rainbow. You see a **line spectrum**: four bright, thin lines of visible light, always at the same wavelengths.
 
-<svg data-fig="lines" viewBox="0 0 600 250" role="img" aria-label="The visible spectrum of hydrogen gas as seen through a grating, on a wavelength scale from 380 to 720 nanometres. On a dark background there are only four thin bright lines: violet at 410 nanometres, blue at 434, turquoise at 486 and red at 656 nanometres. Between them there is no light." style="max-width:100%;font-size:24px">
+<svg data-fig="lines" viewBox="0 0 600 250" role="img" aria-label="The visible spectrum of hydrogen gas as seen through a grating, on a wavelength scale from 380 to 720 nanometres. On a dark background there are four thin bright lines: violet at 410 nanometres, blue at 434, turquoise at 486 and red at 656 nanometres. Weaker lines below 400 nanometres are not drawn." style="max-width:100%;font-size:24px">
   <rect x="40" y="60" width="520" height="90" fill="#15191e" stroke="#1f2933" stroke-width="2"/>
   <rect x="459.5" y="60" width="6" height="90" fill="#e03131"/>
   <rect x="199.5" y="60" width="6" height="90" fill="#15aabf"/>

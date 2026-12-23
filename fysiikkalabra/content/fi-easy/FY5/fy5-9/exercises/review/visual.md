@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 083059e3b97a61b2
+CONTENT-HASH: 771525de916448e8
 
 ## Blocking
-- none
+- (none)
 
 ## Polish
-- [Minor] solutions.md 9-22 Periaate — "ajan $T$, jonka jakso kesti keväällä" is a little roundabout; "kevään jaksonajan $T$" read more directly (optional).
+- (none)
 
 ## Checked
-- Delta, Periaate rewrite of the clock-pendulum task (solutions.md 118-120). Opened L3-1280-4 (Periaate, Kaava 7 rows aligned at "=", Muunnokset) and L3-1280-5 (Sijoitus, answer, Järkevyys).
-- Layout survived at 1280 px: no clipping or overlap, units upright with thin space, fractions legible, symbols $T$, $T'$, $t$ in inline maths. No pictures changed.
+- Delta: the one changed word ("värähtelyn energia $E$ jouleina").
+- Own render of the changed sentence at 360 px (preview/ build, state opened): solution of fy5-9-L1-10, Kysytty line; correct Finnish plural, renders cleanly, no horizontal overflow.
+- Capture opened: review/shots/fy5-9-open-exercises-1280-7.png (solution layout; a neighbouring task, not L1-10) (lesson folder).
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

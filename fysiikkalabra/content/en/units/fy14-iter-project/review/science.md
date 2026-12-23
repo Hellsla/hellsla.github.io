@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 53fe96268455fad8
+CONTENT-HASH: 11cc0c56f088af0f
 
 ## Blocking
 None.
 
 ## Polish
-- Essential background: "charged particles circle along its field lines" would be more exact as "spiral along its field lines": they gyrate around a field line and move freely along it. This is C, not wrong.
-- "A field of this kind alone cannot hold the plasma" gives no reason. One clause would help: in a purely toroidal field, particles drift upwards or downwards, ions and electrons in opposite directions, and the plasma drifts outwards. Leaving it out is an acceptable level simplification.
+None.
 
 ## Checked
-- I read the diff: the new Essential background paragraph and the reworded `prior` line in inquiry.json.
-- The toroidal field from coils around the ring is right.
-- That a toroidal field alone does not confine is right.
-- The plasma current is driven inductively by a changing current in the central solenoid, with the plasma as the transformer secondary. This is right, and it agrees with the central-solenoid photo caption in this unit and with *Inside ITER* (15 MA).
-- The current's poloidal field together with the toroidal field gives helical (twisted) field lines that confine the plasma. This is right.
-- The stellarator gets its twist from the shape of its external coils and needs no plasma current. This is right, and it is consistent with *Secret fusion* (Spitzer's figure-eight).
-- The poloidal field coils that shape the plasma and hold it in place are not mentioned. This is C: the twist mechanism is stated correctly, and *Inside ITER* covers the coils.
-- No other text in the unit contradicts the paragraph.
+- Delta review of commit 902f2b15 (WEST record, ITER figures). The unit's own files are unchanged; its hash changes only through the shared timeline.json.
+- The changed card `west-1337-2025` is not shown in this unit, and it was judged right in fy14-fusion-timeline.
+- The unit mentions neither WEST's record nor the removed 80 % figure, so nothing contradicts them and all answers hold.
+- Delta 42feddc1..HEAD (C6, C2). "About 60 km north-east of Marseille": from coordinates 56.5 km, bearing 36 degrees, so right as a rounded straight-line distance; it agrees with the map in fy14-fr-cadarache (25 km + 35 km).
+- The source note in unit.json says why this differs from the source's 75 km. iter.org was not opened.
+- The changed timeline card (1909) is not among the eight events shown here.
+- Delta cd2200dd: "60 km" is now set as a formula, $60\ \text{km}$; the value and the unit are unchanged and right.

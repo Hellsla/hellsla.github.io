@@ -61,10 +61,10 @@
   "ek-t-ei-tonnia": "Massa on vielä tonneina. Muunna se kilogrammoiksi: $1\\,\\text{t}=1000\\,\\text{kg}$.",
   "ek-t-ei-nelio": "Nopeutta ei ole korotettu toiseen potenssiin. Liike-energiassa nopeus on neliössä: $E_\\text{k}=\\tfrac12mv^2$.",
   "ek-t-ei-puolta": "Kerroin $\\tfrac12$ puuttuu. Liike-energia on $E_\\text{k}=\\tfrac12mv^2$, ei $mv^2$.",
-  "ek-t-ei-kj": "Tulos on joulina. Kun vastaus halutaan kilojouleina, jaa tuhannella: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
+  "ek-t-ei-kj": "Tulos on jouleina. Kun vastaus halutaan kilojouleina, jaa tuhannella: $1\\,\\text{kJ}=1000\\,\\text{J}$.",
   "ek-kmh-ei-muunnosta": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se: $1\\,\\text{km/h}=\\dfrac{1}{3{,}6}\\,\\text{m/s}$, ja sijoita vasta sitten.",
   "ek-kmh-ei-nelio": "Nopeutta ei ole korotettu toiseen potenssiin. Liike-energiassa nopeus on neliössä: $E_\\text{k}=\\tfrac12mv^2$.",
   "ek-kmh-ei-puolta": "Kerroin $\\tfrac12$ puuttuu. Liike-energia on $E_\\text{k}=\\tfrac12mv^2$, ei $mv^2$.",
-  "ek-kmh-ei-kj": "Tulos on joulina. Kun vastaus halutaan kilojouleina, jaa tuhannella: $1\\,\\text{kJ}=1000\\,\\text{J}$."
+  "ek-kmh-ei-kj": "Tulos on jouleina. Kun vastaus halutaan kilojouleina, jaa tuhannella: $1\\,\\text{kJ}=1000\\,\\text{J}$."
  }
 }

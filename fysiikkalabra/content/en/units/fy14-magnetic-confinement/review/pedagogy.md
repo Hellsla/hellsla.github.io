@@ -1,7 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 0fb5ed28dd755d9a
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: ac131b526c6a1993
 
-1. Blocking: none
-   Polish: box 1 is answered by the single sentence 'A charge that moves along the field feels no force' (a restatement); box 2 is close to the sentence just before it ('more of its motion turns into circling'), though it explains why, which is worthwhile and does not duplicate pred-mirror (which asks which protons turn back).
-2. Checked: git diff: 13 additions only. Both boxes follow the figure for their section, not splitting formula from figure; one idea each; no duplicate of pred-field, pred-mirror or no-work choice; no later task disclosed. Hash same at start and end.
+## Blocking
+None.
+
+## Polish
+- 'Drawn turned into the plane of the page' may be read as 'into the page', which this chapter uses for the field symbol. Suggested: 'the velocity is drawn rotated so that it lies flat in the plane of the page'.
+
+## Checked
+- Delta review: diff f811d9ee..HEAD only. Redrawn mirror figure at 390 and 1280 px: both turning points are labelled with arrows, velocity and its two components and the angle are separate and legible, and it follows its paragraph. New sentence on the drawing, the figure description, the simulation's model text and the corrected distractor ('the same size'), which now matches the student's claim in the prompt.

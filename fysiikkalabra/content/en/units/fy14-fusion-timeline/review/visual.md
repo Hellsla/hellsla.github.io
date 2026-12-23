@@ -1,6 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 11541701db072d03
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 2d5a24e98edb9592
 
-1. Blocking: none
-2. Checked: built page HTML placement of every box (each follows a complete paragraph or list, none between a sentence and its formula/figure, no raw markup), captures of the stage tiles; fusion-reactions selita-390-2 opened for layout around the box
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta `42feddc1..HEAD`; hash from `units.py hash`. Own 390 px renders of the fresh preview (not the stored captures), tiles blocked.
+- Viewed: the Geiger and Marsden timeline card. Natural wording, wraps cleanly; no overflow or KaTeX error.
+
+## Scores
+illustrations 4 · typography 5 · Finnish (English wording) 5 · accessibility 4
