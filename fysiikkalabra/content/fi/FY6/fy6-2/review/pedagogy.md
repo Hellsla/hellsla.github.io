@@ -1,19 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 3ae45e922d19b8c4
+CONTENT-HASH: cc2306df64cd8e4b
 
 ## Blocking
 
 ## Polish
-- inquiry.json:125 (koe-1) — "mitä mittarille tapahtuu?" viittaa sulakkeen palamiseen, mutta mallin arvoilla (3 paristoa, lamppu 15 Ω, vastus 30 Ω, mittari 1,0 Ω) rinnalle kytketyn mittarin virta on noin 136 mA eli alle 200 mA: mittarille ei tapahdu mitään, vaikka teoria puhuu sulakkeesta. — "Kokeile lopuksi myös *lampun rinnalle*: mitä lampulle tapahtuu ja mitä mittari näyttää? Kokeile sitten *vastuksen rinnalle*: mitä mittarille tapahtuu?"
-- inquiry.json:189 (koe-2) — puhelimessa jännitemittarin koe jää suljettuun "Lisää tutkittavaa" -laatikkoon, vaikka johtopäätös ja luvun tavoite tarvitsevat sitä. — Lisää "core": true.
-- exit-ticket.json:1 — kumpikaan kysymys ei testaa luvun ydinasiaa (sarjaan vai rinnalle ja miksi). — Vaihda OL-kysymys: "Virtamittari kytketään vahingossa pariston napojen väliin. Mitä tapahtuu ja miksi?"
+- content/fi/FY6/fy6-2/lesson.md:62 — ”Sen yksikkö on ohmi” voi hetkeksi viitata edellisen virkkeen viimeiseen sanaan (sähkövirta). Korjaus: ”Resistanssin yksikkö on ohmi ($\Omega$) …”
+- content/fi/FY6/fy6-2/inquiry.json:125 (aiempi huomio, yhä voimassa) — ”mitä mittarille tapahtuu?” koskee lampun rinnalle kytkentää, jossa mallissa mittarille ei tapahdu mitään (136 mA, alue 200 mA). Korjaus: ”… mitä lampulle tapahtuu ja mitä mittari näyttää? Kokeile sitten *vastuksen rinnalle*: mitä mittarille tapahtuu?”
 
 ## Checked
-- Learning path: prerequisites suffice; opening question answered (theory, conclusion task); resistance introduced only qualitatively.
-- Predictions precede evidence; koe-1 and koe-2 can refute them; locked variables appropriate.
-- Simulation at 390 and 1280 px: controls, readout and meter legible.
-- Theory figures sit beside their paragraphs at 1280 px; legible at 390 px; meter connections recognisable.
-- Worked example staged (7 steps), no overlap problem.
-- Retrieval, error-spotting, transfer and checks: misconception-based feedback.
-- Workload fits one lesson (extras optional or folded).
-- Exercise findings are in exercises/review/pedagogy.md.
+- Diff: ohm and MΩ are now defined where $10\,\text{M}\Omega$ first appears in the theory; this closes a small gap for the prerequisites.
+- Full resistance theory is still deferred to its own chapter; slot scope unchanged.
+- Changed photo caption (voltage range condition) is correct and prevents reading that any probe placement measures voltage.
+- No answer to a prediction or experiment is newly disclosed.

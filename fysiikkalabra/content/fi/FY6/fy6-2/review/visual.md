@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: aa654f67d8e181f2
+CONTENT-HASH: cc2306df64cd8e4b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] content/fi-easy/FY6/fy6-2/lesson.md, breadboard caption — "Valitsin on jännitealueella." uses a term the chapter otherwise words as "mittausalue" and reads abstractly for an S2 student — "Valitsin on käännetty jännitteen mittausalueelle."
+- [Minor] content/fi/FY6/fy6-2/lesson.md, "Mittari vaikuttaa piiriin" — after "…kuinka voimakkaasti se vastustaa sähkövirtaa. Sen yksikkö on ohmi", "Sen" can be read as the component or the current — "Resistanssin yksikkö on ohmi ($\Omega$)".
 
 ## Checked
-- Delta: breadboard photo caption. Temporary renders of preview pages at 360, 390 and 1280 px in fi, en, fi-easy (element captures), plus 1280 px page context in all three.
-- fi and en: new condition reads naturally; no clipping or overflow; theory layout intact beside the "Pysähdy" card and error-limit section.
-- preview/fi-easy predates the last source edit: the added sentence was inserted into the rendered caption in the browser and checked at 360 px (element captures also made at 390 and 1280).
-- Stored review/shots are from hash 3ae45e922d19b8c4 and were not relied on.
+- Delta: the added unit sentence in the first paragraph of "Mittari vaikuttaa piiriin".
+- Current captures opened: theory-1280-1, theory-1280-2, stage-selita-390-1, stage-selita-390-2.
+- $\Omega$ and the MΩ equation render in KaTeX, thousands grouped with thin spaces, unbroken at 390 px; the unit is given before $10\,\text{M}\Omega$; layout and the figures beside the text are intact.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

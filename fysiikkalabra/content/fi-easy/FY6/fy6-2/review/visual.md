@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 898610673bef8abe
+CONTENT-HASH: 1021bd9c62ef1aa5
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] inquiry.json howto: after the new sentences, "Ne voivat olla sarjassa…" has no clear referent. Write "Mittapäät voivat olla sarjassa…".
-- [Minor] sim, probes, 390 px: the draggable tips are only tiny dots, so nothing shows they can be dragged until focused. Add a short probe grip in the lead colour.
-- [Minor] sim, "ei kytketty": the parked red tip's handle ring covers the label "vastus". Park it further left.
+- [Minor] content/fi-easy/FY6/fy6-2/lesson.md, "Mittari vaikuttaa piiriin" — "Sen yksikkö on ohmi" follows "…osa vastustaa sähkövirtaa", so an S2 student can take ohm as the unit of the current or of the component — "Resistanssin yksikkö on ohmi ($\Omega$)".
 
 ## Checked
-- Delta, redone after lesson.md changed during the review (5b806cea5f9d337c to 898610673bef8abe: "Tällaista virtatietä").
-- Captures: sim-390, sim-1280, lab-1280; own 390 px captures of not connected, negative reading (keyboard), opened Käyttöohje / oletukset / selitys.
-- The preview predates the new caption sentence and "Tällaista": not rebuilt (as instructed); both texts were inserted into the open page and captured at 390 px. They wrap without clipping.
-- Mouse and touch dragging not tried; experiment table rows not recorded.
+- Delta: the added unit sentence in the first paragraph of "Mittari vaikuttaa piiriin".
+- Stored captures missing for this language; own captures of the existing preview/fi-easy page (no rebuild; it contains the new sentence) at 360, 390 and 1280 px, opened in all three.
+- $\Omega$ and the MΩ equation render, no clipping or horizontal overflow; the unit is given before $10\,\text{M}\Omega$; the wrong-connections figure still sits beside its paragraph at 1280 px.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4
