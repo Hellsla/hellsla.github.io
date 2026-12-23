@@ -647,7 +647,7 @@
         "fy3-4"
       ],
       "nimi": "Pressure in a syringe",
-      "kysymys": "The plunger of a syringe has a diameter of $1.8\\,\\text{cm}$. It is pushed with a force of $40\\,\\text{N}$. Calculate the pressure of the liquid in kilopascals.",
+      "kysymys": "The plunger of a syringe has a diameter of $1.8\\,\\text{cm}$. It is pushed with a force of $40\\,\\text{N}$. Calculate the pressure that the plunger causes in the liquid (the gauge pressure) in kilopascals.",
       "answer": 157.0,
       "unit": "kPa",
       "tolerance": 0.02,

@@ -222,7 +222,7 @@
       "stage": "tutki",
       "type": "numeric",
       "title": "The period of the geostationary satellite",
-      "prompt": "Read the radius of the orbit and the orbital speed of the geostationary satellite from the graph. How long is its period? Answer in hours and check whether the result matches the condition from which the radius $42\\,200\\,\\text{km}$ was obtained.",
+      "prompt": "Read the radius of the orbit and the orbital speed of the geostationary satellite from the graph. How long is its period? Answer in hours. How does the result explain why the satellite seems to stay still?",
       "answer": 24.0,
       "unit": "h",
       "tolerance": 0.07,
@@ -425,7 +425,7 @@
       "type": "numeric",
       "title": "A phone on a roundabout",
       "prompt": "A phone lies on a non-slip mat on the dashboard of a car. The coefficient of static friction between the phone and the mat is $0.40$. The car drives round a level roundabout at a constant speed, and the phone moves in a circle of radius $15\\,\\text{m}$. What is the greatest speed at which the car can drive without the phone starting to slide? Answer in kilometres per hour.",
-      "answer": 27.62,
+      "answer": 27,
       "unit": "km/h",
       "tolerance": 0.03,
       "hints": [

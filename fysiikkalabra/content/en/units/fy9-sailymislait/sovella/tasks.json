@@ -616,7 +616,7 @@
           "id": "a",
           "kind": "calc",
           "points": 4,
-          "text": "By what percentage did the total momentum change in test 2?",
+          "text": "By what percentage did the total momentum change in test 2? Give the answer with its sign.",
           "hints": [
             "Which quantity is compared before and after the collision, and which trolleys are moving in each situation?",
             "Before the collision only trolley A moves: $p = m_\\text{A} v_\\text{A}$. Afterwards the trolleys move together: $p' = (m_\\text{A} + m_\\text{B})\\,v'$. The relative change is $\\dfrac{p' - p}{p}$.",

@@ -222,7 +222,7 @@
       "stage": "tutki",
       "type": "numeric",
       "title": "Geostationaarisen satelliitin kiertoaika",
-      "prompt": "Lue kuvaajasta geostationaarisen satelliitin radan säde ja ratanopeus. Kuinka pitkä on sen kiertoaika? Vastaa tunteina. Tarkista, vastaako tulos ehtoa, josta radan säde $42\\,200\\,\\text{km}$ saatiin.",
+      "prompt": "Lue kuvaajasta geostationaarisen satelliitin radan säde ja ratanopeus. Kuinka pitkä on sen kiertoaika? Vastaa tunteina. Miten tulos selittää, että satelliitti näyttää pysyvän paikallaan?",
       "answer": 24.0,
       "unit": "h",
       "tolerance": 0.07,
@@ -425,7 +425,7 @@
       "type": "numeric",
       "title": "Puhelin liikenneympyrässä",
       "prompt": "Puhelin on auton kojelaudalla liukuestematon päällä. Liukuestematto on matto, joka estää liukumista. Puhelimen ja maton välinen lepokitkakerroin on $0{,}40$. Auto ajaa vaakasuorassa liikenneympyrässä tasaisella vauhdilla. Puhelin kulkee ympyrää, jonka säde on $15\\,\\text{m}$. Millä suurimmalla nopeudella auto voi ajaa niin, että puhelin ei lähde liukumaan? Vastaa kilometreinä tunnissa.",
-      "answer": 27.62,
+      "answer": 27,
       "unit": "km/h",
       "tolerance": 0.03,
       "hints": [
