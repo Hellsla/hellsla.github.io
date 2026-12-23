@@ -1,0 +1,442 @@
+{
+ "title": "Electrical safety at home and at work",
+ "calc": {
+  "ex_I": "(1600+900)/230"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 15",
+   "fig": "kalvo/title",
+   "keys": [
+    "A **fuse** protects the cable",
+    "**Earthing** and the **residual current device**",
+    "Current through the body $I = U : R$"
+   ],
+   "notes": "Reveal the concepts one at a time. Ask what the students already know about fuses."
+  },
+  {
+   "type": "pohdi",
+   "id": "keittio",
+   "title": "Why does the kitchen fuse trip when no device is broken?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Many devices are on at the same time."
+    },
+    {
+     "p": "Together they **exceed the rated current of the fuse**."
+    }
+   ],
+   "notes": "Let pairs discuss before the reveal. In the picture one circuit breaker has tripped."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ryhma",
+   "title": "A fuse protects the cable from overheating",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The devices of one circuit are connected in **parallel**: the voltage of each is $230\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "The currents of the devices **add up** in the circuit cable."
+    },
+    {
+     "p": "The fuse is at the start of the circuit cable, so the current of the whole circuit flows through it."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-15/ryhma",
+     "f": false
+    }
+   ],
+   "notes": "Show in the picture that the whole current I flows through the fuse."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kaava",
+   "title": "Current of a circuit",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "I = \\frac{P_1 + P_2 + P_3 + \\dots}{U}",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$I$",
+       "total current ($\\text{A}$)"
+      ],
+      [
+       "$P_1, P_2, \\dots$",
+       "powers ($\\text{W}$)"
+      ],
+      [
+       "$U$",
+       "mains voltage $230\\,\\text{V}$"
+      ]
+     ],
+     "f": false
+    },
+    {
+     "p": "The circuit is not overloaded when $I \\le I_\\text{f}$ (rated current of the fuse)."
+    },
+    {
+     "p": "Assumption: the current and the voltage are in phase (power factor about 1)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/limits",
+     "f": false
+    }
+   ],
+   "notes": "$230\\,\\text{V} \\cdot 10\\,\\text{A} = 2300\\,\\text{W}$ and $230\\,\\text{V} \\cdot 16\\,\\text{A} = 3680\\,\\text{W}$. This chapter considers devices whose current and voltage are in phase, such as heating devices, or whose power factor is assumed to be approximately one."
+  },
+  {
+   "type": "pohdi",
+   "id": "lampo",
+   "title": "The current triples. What about the cable's thermal power?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/cord",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The thermal power is $P = RI^2$, so it is proportional to the square of the current."
+    },
+    {
+     "p": "The power becomes $3^2 = 9$ times as large."
+    },
+    {
+     "p": "If the current is larger for a long time, the cable and its connections heat up, the insulation is damaged and a fire can start. The fuse cuts off the current before that happens."
+    }
+   ],
+   "notes": "Ask for a prediction (3 or 9) before the reveal. The size of the fuse is chosen according to the cable: the cable determines how large a current the fuse may let through."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Iron and vacuum cleaner",
+   "box": "Example",
+   "cols": "c55",
+   "left": [
+    {
+     "p": "An iron ($1.6\\,\\text{kW}$) and a vacuum cleaner ($0.90\\,\\text{kW}$) are connected to the same circuit, protected by a $10\\,\\text{A}$ fuse. The devices are on mains voltage (figure), and their power factor is assumed to be approximately one.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large a current flows in the circuit cable?",
+     "f": false
+    },
+    {
+     "p": "**b)** Is the rated current exceeded? What if the devices were on a $16\\,\\text{A}$ circuit?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/esim",
+     "f": false
+    }
+   ],
+   "notes": "The students first calculate on their own."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: iron and vacuum cleaner",
+   "box": "Solution",
+   "left": [
+    {
+     "p": "The devices are in parallel, so their currents add up in the fuse.",
+     "f": false
+    },
+    {
+     "h": "a) Current of the circuit cable"
+    },
+    {
+     "math": "I = \\frac{P_1 + P_2}{U}"
+    },
+    {
+     "math": "I = \\frac{1600\\,\\text{W} + 900\\,\\text{W}}{230\\,\\text{V}} = {n:ex_I:3}\\,\\text{A}"
+    },
+    {
+     "h": "b) Comparison with the fuse"
+    },
+    {
+     "p": "${n:ex_I:3}\\,\\text{A} > 10\\,\\text{A}$: overload. ${n:ex_I:3}\\,\\text{A} < 16\\,\\text{A}$: no overload."
+    },
+    {
+     "answer": "$I \\approx {n:ex_I:2}\\,\\text{A}$: $10\\,\\text{A}$ is exceeded, $16\\,\\text{A}$ is not."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/ratk",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: the devices' own currents are about $7.0\\,\\text{A}$ and $3.9\\,\\text{A}$, the sum is the same. A small overcurrent does not cut off the current at once."
+  },
+  {
+   "type": "tilanne",
+   "id": "maadoitus",
+   "title": "Earthing leads the fault current away from the person",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/maadoitus",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "If the insulation of the line conductor fails and the metal frame becomes live, the protective conductor gives the fault current a low-resistance path back to the supply."
+    },
+    {
+     "p": "The large fault current makes the fuse or the circuit breaker cut off the current quickly."
+    }
+   ],
+   "notes": "First ask about the picture on the left: which path does the current take? The explanation applies to the TN system common in Finland."
+  },
+  {
+   "type": "ennusta",
+   "id": "luokat",
+   "title": "Which sign belongs to protection class II?",
+   "left": [
+    {
+     "options": [
+      {
+       "fig": "kalvo/merkki-3"
+      },
+      {
+       "fig": "kalvo/merkki-1"
+      },
+      {
+       "fig": "kalvo/merkki-2",
+       "right": true
+      }
+     ],
+     "crop": "60 10 180 180",
+     "f": false
+    },
+    {
+     "p": "**C:** class II, **double insulation**. A is class III (protective extra-low voltage), B class I (protective earthing)."
+    }
+   ],
+   "notes": "Justification: a class II device has no earthing; instead the insulation is double or reinforced."
+  },
+  {
+   "type": "ennusta",
+   "id": "kumpi",
+   "title": "A current of $0.1\\,\\text{A}$ flows through a person to the ground. What cuts it off?",
+   "cols": "c46",
+   "left": [
+    {
+     "img": "pics/fy6/residual-current-device.webp",
+     "alt": "A residual current device.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "p": "The circuit has a $10\\,\\text{A}$ fuse and a $30\\,\\text{mA}$ residual current device.",
+     "f": false
+    },
+    {
+     "p": "**The residual current device.** $0.1\\,\\text{A} = 100\\,\\text{mA}$ exceeds $30\\,\\text{mA}$.",
+     "f": "a"
+    },
+    {
+     "p": "For the fuse the current is small: one hundredth of its rated current."
+    }
+   ],
+   "notes": "A common misconception: a fuse protects a person. A fuse protects the cables."
+  },
+  {
+   "type": "tilanne",
+   "id": "vvs",
+   "title": "The residual current device compares two currents",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/vikavirtasuoja",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "It compares the current in the line conductor and in the neutral conductor."
+    },
+    {
+     "p": "When the difference exceeds the tripping current, usually $30\\,\\text{mA}$, the device cuts off the current in a fraction of a second."
+    },
+    {
+     "p": "An RCD does not prevent all shocks."
+    },
+    {
+     "p": "If a person touches the line conductor and the neutral conductor at the same time, the current returns along the neutral conductor, and there is no difference between the currents of the line and neutral conductors. For this reason live parts are never touched, even if the circuit has an RCD."
+    }
+   ],
+   "notes": "Ask first: when are the currents of the line and neutral conductors equal?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "keho",
+   "title": "The current through the body",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "I = \\frac{U}{R}",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$I$",
+       "current through the body ($\\text{A}$)"
+      ],
+      [
+       "$U$",
+       "touch voltage ($\\text{V}$)"
+      ],
+      [
+       "$R$",
+       "resistance of the whole current path ($\\Omega$)"
+      ]
+     ],
+     "f": false
+    },
+    {
+     "p": "Wet skin reduces the resistance, and a current of just tens of milliamperes can be life-threatening."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/vaikutukset",
+     "f": false
+    }
+   ],
+   "notes": "With wet skin $230\\,\\text{V} : 1\\,\\text{k}\\Omega \\approx 230\\,\\text{mA}$. The effect also depends on the duration and path of the current and on the person, and no current can be regarded as certainly safe."
+  },
+  {
+   "type": "tilanne",
+   "id": "eriste",
+   "title": "Dielectric strength and the electric arc",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/boom",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "An insulator withstands an electric field only up to its **dielectric strength**."
+    },
+    {
+     "p": "In a uniform field, an insulating layer of thickness $d$ withstands a voltage $E_\\text{max} d$."
+    },
+    {
+     "p": "High-voltage conductors are bare, and they are insulated by the surrounding air."
+    },
+    {
+     "p": "The dielectric strength of air is about $3\\,\\text{MV/m}$, so you do not need to touch a conductor to get a shock: an electric arc can jump from the conductor to an object brought near it, such as the boom of a crane, a fishing rod or the string of a kite."
+    }
+   ],
+   "notes": "The insulator must be intact: a crack, moisture or dirt weakens the insulation."
+  },
+  {
+   "type": "pohdi",
+   "id": "lintu",
+   "title": "Why can a bird sit on a bare conductor?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/bird",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Both feet are at almost the same potential.",
+     "f": "a"
+    },
+    {
+     "p": "Only a very small current flows through the bird."
+    },
+    {
+     "p": "The danger arises when a body connects two points at different potentials, for example a conductor and the ground."
+    }
+   ],
+   "notes": "Compare: a person who touches a conductor and the ground at the same time."
+  },
+  {
+   "type": "tilanne",
+   "id": "askel",
+   "title": "Step voltage near a fallen conductor",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-15/askel",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The voltage between a person's feet is called the **step voltage**: it is the larger, the closer to the point of contact you are and the longer your step is."
+    },
+    {
+     "p": "You move away from a fallen conductor with short steps, feet together, or by hopping with both feet together; you do not approach the conductor, and you report the damage to the emergency number $112$."
+    }
+   ],
+   "notes": "Ask: which person has the greater voltage between their feet, and why?"
+  },
+  {
+   "type": "tilanne",
+   "id": "toiminta",
+   "title": "Safe action at home",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/hero",
+     "f": false,
+     "crop": "0 60 320 340"
+    }
+   ],
+   "right": [
+    {
+     "p": "In Finland, actual electrical installation work belongs to electrical professionals."
+    },
+    {
+     "p": "A layperson may do only specifically permitted minor jobs, such as replacing a fuse, and only if they know how to do the job safely."
+    },
+    {
+     "p": "The work is always done with the circuit de-energised."
+    },
+    {
+     "p": "When in doubt, the job is left to an electrical professional."
+    }
+   ],
+   "notes": "An up-to-date list of the permitted jobs is on the website of Tukes."
+  }
+ ]
+}

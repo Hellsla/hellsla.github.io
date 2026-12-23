@@ -2,6 +2,7 @@
 the colours are those of the page's figures (figures.py, whose pieces are called here): positive charges red, negative
 blue, field lines green, energy orange."""
 import re
+from figlib import translate
 import pathlib
 import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, RULE, HEAT, HEAT_LIGHT, GLASS, ALUMINIUM, GOOD, PAPER, n
@@ -41,7 +42,7 @@ def structure():
     old = re.search(r'<line x1="447" y1="294"[^>]*/>', svg)
     assert old
     svg = svg.replace(old[0], f'<line x1="447" y1="58" x2="346" y2="110" stroke="{MUTED}" stroke-width="1.5"/>')
-    label = re.search(r'<foreignObject x="452" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{eriste\})', svg)
+    label = re.search(r'<foreignObject x="452" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*' + re.escape(translate(r"\text{eriste}")) + r')', svg)
     assert label
     return svg[:label.start()] + f'<foreignObject x="452" y="{float(label[1]) - 236:g}"' + svg[label.end():]
 
@@ -49,7 +50,7 @@ def structure():
 def energy():
     """The page's graph with the voltage label above the axis head instead of on it."""
     svg = page.energy()
-    m = re.search(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{jännite\})', svg)
+    m = re.search(r'<foreignObject x="([\d.]+)" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*' + re.escape(translate(r"\text{jännite}")) + r')', svg)
     assert m
     svg = svg[:m.start()] + f'<foreignObject x="{m[1]}" y="{float(m[2]) - 16:g}"' + svg[m.end():]
     return crop(svg, 50, -10, 545, 346)
