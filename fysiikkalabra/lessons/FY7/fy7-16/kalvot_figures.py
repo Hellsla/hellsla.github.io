@@ -114,7 +114,7 @@ def _coil(fid, label, phi, tex_phi):
     for x in phi:
         f.arrow(x, 320, x, 180, FIELD, 6, 22)
     f.tex(300, 35, r"\text{puhelin}:\ N = 14", "middle", w=340)
-    f.tex(300, 462, r"\text{laturi}:\ f = 120\,\text{kHz}", "middle", w=380)
+    f.tex(300, 462, r"\text{laturi}:\ f = 120\,\text{kHz}", "middle", w=480)
     f.tex(300, 250, tex_phi, "middle", FIELD, 36, 200, bg=True)
     return f.svg()
 

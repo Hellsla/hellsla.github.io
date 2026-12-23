@@ -1,0 +1,129 @@
+{
+  "title": "Force on a wire: motor and loudspeaker",
+  "calc": {"sin50": "0.766044443", "e1F": "3.5*0.080*0.12*1000", "e1G": "3.5*0.080*0.12*sin50*1000"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY7 · chapter 4", "fig": "kalvo/title",
+     "keys": ["Magnetic force $F = IlB\\sin\\alpha$", "Direction from the **right-hand rule**", "Electric motor and loudspeaker"],
+     "notes": "Reveal the arrows one at a time: field, current, force. Before the force, ask what happens to the wire."},
+
+    {"type": "kokeile", "id": "vaaka", "title": "Adjust the current $I$. What happens to the balance reading?", "poster": "fy7-4/swing",
+     "notes": "The magnet is on the balance and the wire is between the poles. Ask before adjusting the current: does the reading change, although the wire does not touch the magnet? Adjust the current in both directions."},
+
+    {"type": "ennusta", "id": "ennuste", "title": "The current is switched on. Which way is the wire pushed?",
+     "left": [
+       {"p": "The wire is seen end on. The current in it flows out of the page.", "f": false},
+       {"options": [{"fig": "kalvo/opt-left"}, {"fig": "kalvo/opt-right"}, {"fig": "kalvo/opt-up", "right": true}, {"fig": "kalvo/opt-down"}], "f": false},
+       {"p": "**C:** upwards. The force is perpendicular to both the current and the field, not along the field lines."}
+     ],
+     "notes": "Everyone chooses and justifies before the reveal. Return to the reasons after the right-hand rule."},
+
+    {"type": "muistiinpano", "id": "voima", "pen": true, "title": "A magnetic field pushes a current-carrying wire", "cols": "c46",
+     "left": [
+       {"p": "An electric current is charges in motion. The field exerts a force on the moving electrons, and they pass it on to the wire.", "f": false},
+       {"p": "The force $\\qf{\\overline{F}}$ is **perpendicular** to both the current and the magnetic field $\\overline{B}$."},
+       {"p": "There is no force on a wire parallel to the field."}
+     ],
+     "right": [{"fig": "kalvo/swing", "f": false}]},
+
+    {"type": "muistiinpano", "id": "saanto", "pen": true, "title": "Right-hand rule", "cols": "c46",
+     "left": [
+       {"p": "**Thumb** in the direction of the current $I$.", "f": false},
+       {"p": "Other **fingers** in the direction of the field $\\overline{B}$."},
+       {"p": "The force $\\qf{\\overline{F}}$ points **out of the palm**."},
+       {"p": "Reverse the current or the field, and the force reverses."}
+     ],
+     "right": [{"fig": "kalvo/hand", "f": false}],
+     "notes": "Everyone tries it with their own right hand. The fingers are outstretched: a different rule from the curled-finger rule for the wire's own field."},
+
+    {"type": "pohdi", "id": "kaanna", "title": "The current is reversed. Which way does the force point?", "cols": "c46",
+     "left": [
+       {"p": "In the upper figure the force points upwards. In the lower one the current is reversed and the field is unchanged.", "f": false},
+       {"p": "**Downwards.** The force reverses, but its magnitude stays the same.", "f": "vast"},
+       {"p": "What if the field is reversed too?"},
+       {"p": "Two reversals: the force points **upwards** again."}
+     ],
+     "right": [{"fig": "kalvo/reverse", "f": false}]},
+
+    {"type": "muistiinpano", "id": "kaava", "pen": true, "title": "Force on a straight current-carrying wire",
+     "left": [
+       {"p": "A straight wire in a uniform field:", "f": false},
+       {"math": "\\qf{F} = I l B \\sin\\alpha", "main": true, "f": false},
+       {"symbols": [["$\\qf{F}$", "force ($\\text{N}$)"], ["$I$", "current ($\\text{A}$)"], ["$l$", "length in field ($\\text{m}$)"], ["$B$", "flux density ($\\text{T}$)"]], "f": "s"},
+       {"p": "$\\alpha$\u2003angle between wire and field", "f": "s"},
+       {"p": "Only the component $B\\sin\\alpha$ perpendicular to the wire produces a force."},
+       {"p": "$\\alpha = 90^\\circ$: greatest force. $\\alpha = 0^\\circ$: the force is zero."},
+       {"math": "1\\,\\text{T} = 1\\,\\tfrac{\\text{N}}{\\text{A}\\cdot\\text{m}}"}
+     ],
+     "right": [{"fig": "kalvo/angle", "f": false}],
+     "notes": "Ask: how large is the force at $30^\\circ$ compared with the greatest? Half, because $\\sin 30^\\circ = 0.5$."},
+
+    {"type": "esimerkki", "id": "esim1", "pen": false, "title": "A wire between a magnet's poles", "box": "Example 1", "cols": "c64",
+     "left": [
+       {"p": "A length of $8.0\\,\\text{cm}$ of a straight wire is in a uniform magnetic field of flux density $0.12\\,\\text{T}$. The wire carries a current of $3.5\\,\\text{A}$.", "f": false},
+       {"p": "How large is the force on the wire when it\u00a0is", "f": false},
+       {"p": "**a)** perpendicular to the field", "f": false},
+       {"p": "**b)** at an angle of $50^\\circ$ to the field?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/ex1", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk1", "pen": true, "title": "Solution: wire between a magnet's poles", "box": "Solution 1", "cols": "c64",
+     "left": [
+       {"p": "$l = 8.0\\,\\text{cm} = 0.080\\,\\text{m}$, $\\ I = 3.5\\,\\text{A}$, $\\ B = 0.12\\,\\text{T}$", "f": false},
+       {"h": "a) Perpendicular: $\\sin 90^\\circ = 1$"},
+       {"math": "\\qf{F} = I l B = 3.5\\,\\text{A} \\cdot 0.080\\,\\text{m} \\cdot 0.12\\,\\text{T} \\approx {n:e1F:2}\\,\\text{mN}"},
+       {"h": "b) Only the component $B\\sin\\alpha$ acts"},
+       {"math": "\\qf{F} = I l B \\sin\\alpha", "main": true},
+       {"math": "\\qf{F} = 3.5\\,\\text{A} \\cdot 0.080\\,\\text{m} \\cdot 0.12\\,\\text{T} \\cdot \\sin 50^\\circ \\approx {n:e1G:2}\\,\\text{mN}"},
+       {"answer": "a) ${n:e1F:2}\\,\\text{mN}$, b) ${n:e1G:2}\\,\\text{mN}$"}
+     ],
+     "right": [{"fig": "kalvo/ex1s", "f": false}],
+     "notes": "Reasonableness: on the slanted wire the force must be smaller than on the perpendicular one."},
+
+    {"type": "kokeile", "id": "kulma", "title": "$I = 6.0\\,\\text{A}$: angle $90^\\circ \\to 30^\\circ \\to 0^\\circ$. How does the reading change?", "poster": "fy7-4/angle",
+     "notes": "Set Current to $6.0\\,\\text{A}$. Ask for a prediction, then adjust Angle $90^\\circ$ → $30^\\circ$ → $0^\\circ$. Finally change Magnet or Wire in the field."},
+
+    {"type": "muistiinpano", "id": "johtimet", "pen": true, "title": "Two parallel current-carrying wires", "cols": "c64",
+     "left": [
+       {"p": "Wire 2 is in the magnetic field of the long straight wire 1:", "f": false},
+       {"math": "B_1 = \\frac{\\mu_0 I_1}{2\\pi r}, \\qquad \\qf{F} = I_2 l B_1", "f": "j1"},
+       {"math": "\\qf{F} = \\frac{\\mu_0 I_1 I_2 l}{2\\pi r}", "main": true},
+       {"symbols": [["$r$", "distance between wires ($\\text{m}$)"], ["$l$", "parallel part ($\\text{m}$)"]]},
+       {"p": "Currents in the **same direction** attract each other, currents in **opposite directions** repel."}
+     ],
+     "right": [{"fig": "kalvo/wires", "f": false}],
+     "notes": "Direction in two steps: curled fingers give the field $B_1$, the outstretched hand the force. An equal and opposite force acts on wire 1 (Newton's third law). $\\mu_0 \\approx 4\\pi \\cdot 10^{-7}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$."},
+
+    {"type": "tilanne", "id": "moottori", "title": "DC motor",
+     "left": [{"fig": "kalvo/loop", "f": false}, {"p": "The opposite forces are not on the same line, so they **turn** the current loop."}],
+     "right": [{"fig": "kalvo/commutator"}, {"p": "The **commutator** reverses the current in the loop every half turn, so rotation continues in the same direction."}],
+     "notes": "Ask before the commutator: what happens when the loop is perpendicular to the field? Without a commutator the forces would start turning the loop back."},
+
+    {"type": "tilanne", "id": "kaiutin", "title": "Loudspeaker", "cols": "c64",
+     "left": [{"fig": "kalvo/speaker", "f": false}],
+     "right": [
+       {"p": "In the gap the field is **radial**, so the whole voice coil feels a force along its axis."},
+       {"p": "The amplifier's **alternating current** pushes the cone alternately forwards and backwards."},
+       {"p": "The cone vibrates and produces a sound wave."}
+     ],
+     "notes": "Ask: why would a uniform field not work? The forces on opposite sides of the coil would cancel."},
+
+    {"type": "esimerkki", "id": "esim2", "pen": false, "title": "A loudspeaker voice coil", "box": "Example 2", "cols": "c46",
+     "left": [
+       {"p": "A voice coil has $60$ turns of thin wire, and its radius is $1.3\\,\\text{cm}$. The flux density of the radial field in the gap is $0.95\\,\\text{T}$, and the field is perpendicular to the wire.", "f": false},
+       {"p": "How large is the force on the coil when the current is $1.5\\,\\text{A}$?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/coil", "f": false}]},
+
+    {"type": "ratkaisu", "id": "ratk2", "pen": false, "title": "Solution: loudspeaker voice coil", "box": "Solution 2", "cols": "c64",
+     "left": [
+       {"p": "$N = 60$, $\\ r = 1.3\\,\\text{cm} = 0.013\\,\\text{m}$, $\\ B = 0.95\\,\\text{T}$, $\\ I = 1.5\\,\\text{A}$", "f": false},
+       {"p": "Everywhere $\\alpha = 90^\\circ$, so the forces add. The length is $N$ circumferences."},
+       {"math": "\\qf{F} = I l B, \\quad l = N \\cdot 2\\pi r"},
+       {"math": "\\qf{F} = N \\cdot 2\\pi r \\cdot I B", "main": true},
+       {"math": "\\qf{F} = 60 \\cdot 2\\pi \\cdot 0.013\\,\\text{m} \\cdot 1.5\\,\\text{A} \\cdot 0.95\\,\\text{T} \\approx {n:ex-F:2}\\,\\text{N}"},
+       {"answer": "$\\qf{F} \\approx {n:ex-F:2}\\,\\text{N}$ along the axis of the coil"}
+     ],
+     "right": [{"fig": "kalvo/speaker", "f": false}],
+     "notes": "Reasonableness: the weight of a $10\\,\\text{g}$ cone is about $0.1\\,\\text{N}$. A large force is needed because the cone has to accelerate back and forth hundreds of times a second."}
+  ]
+}
