@@ -344,3 +344,17 @@ def lab():
 FIGURES = {"lab": lab, "title": title, "two-lines": two_lines_fit, "read": read_points, "extrapolation": extrapolation,
            "formula": formula, "far": how_far, "measured": whole_clean, "lines": lines_exact, "fan": fan, "interval": interval,
            "steps": steps, "thermometer": thermometer, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d}
+
+
+def _padded(draw, left, top, right, bottom):
+    """The same figure with a little more room at its edges, so that no label is cut off."""
+    def wider():
+        def box(m):
+            x, y, w, h = map(float, m.group(1).split())
+            return f'viewBox="{x - left:g} {y - top:g} {w + left + right:g} {h + top + bottom:g}"'
+        return re.sub(r'viewBox="([^"]*)"', box, draw(), count=1)
+    return wider
+
+
+for _name, _pad in (("extrapolation", (0, 0, 8, 0)), ("two-lines", (0, 0, 0, 8)), ("lines", (0, 0, 0, 10))):
+    FIGURES[_name] = _padded(FIGURES[_name], *_pad)
