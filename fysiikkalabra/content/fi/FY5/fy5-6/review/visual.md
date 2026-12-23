@@ -1,13 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 4c081d3d12c30a93
+CONTENT-HASH: 53c1e7dfff23d048
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] sim-390 — the Earth fills only about half the canvas width at 390 px; a slightly larger Earth radius on the narrow layout would enlarge the satellite and arrows (carried over from the previous report).
+- [Minor] "Kiertoaika ja radan säde", last sentence — gives $T = 23\,\text{h}\;56\,\text{min}$ and $35\,800\,\text{km}$ without naming the Earth satellite or the geostationary orbit; "Geostationaarinen rata" below then repeats both values and "kiertoaika määrää radan säteen" — open it with "Esimerkiksi Maata kiertävälle satelliitille, jonka kiertoaika on …" and keep the "määrää" conclusion in one place only.
+- [Minor] Paragraph above that subsection, "samasta yhtälöstä voidaan ratkaista myös keskuskappaleen massa $M$" — the displayed equation there, $T = \tfrac{2\pi r}{v}$, has no $M$, and the new subsection now says this properly with the formula — move the sentence and "Näin on määritetty …" after $M = \tfrac{4\pi^2 r^3}{\gamma T^2}$.
 
 ## Checked
-- delta (only inquiry.json changed: the wrong-answer value 30.8 → 31.6 in Koe 1's numeric question): opened fy5-6-stage-tutki-390-1 (simulation, controls, Koe 1 start) and fy5-6-stage-tutki-390-3 (data table, numeric answer row, hint and solution buttons, Johtopäätös). The changed value is a hidden mistake trigger; its feedback text is unchanged and uses LaTeX quantities with the case ending after the maths ($400\,\text{km}$, $6771\,\text{km}$). Layout, table, input and buttons are intact and nothing is clipped. Whether the value 31.6 matches the intended mistake is for science.
+- Delta: stage-selita-390-2, -3, -4 (new subsection, aligned block, the text around it); theory-1280-1, -2.
+- New formulas render, equals signs aligned, inline fractions and powers of ten legible, nothing clipped, layout intact.
+- contact-1: opening, simulation, figures 1 and 6–14 intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

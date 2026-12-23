@@ -1,20 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: be5c1757398a1984
+CONTENT-HASH: e3d62672d663f8e7
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fig-1 (crane, solutions a): at 390 px the labels $r_\text{v}$, $r_\text{p}$, $A$ are small beside the strokes; the figure is legible but at the lower limit. A slightly larger label size would help.
-- [Minor] solutions.md, Kaava blocks (fy5-s1 a, b, e): the first row $M = Fr,\ F = mg$ is centred apart from the $=$ column of the rows below, so the chain does not align at $=$; give the definitions their own line or align them.
-- [Minor] fig-5 (signal graph): the vertical axis has no ticks or unit (arbitrary signal); a short "(suht.)" or note in the caption would make the scale explicit.
-- [Minor] fy5-s1 c: several display formulas stand mid-sentence and are followed by a comma or full stop; an own line for each would read better.
-- [Minor] none.
+- [Minor] solutions.md, fy5-s1 d (Mallivastaus) and fy5-s2 d (Oletukset) — the list shows as raw lines starting with "-", not bullets — add a blank line before each list.
+- [Minor] fig-3 ($v^2$ against $1/r$) — only Amalthea, Io and Europa are named; the two points nearest the origin (Ganymedes, Kallisto) are not — name them or say so in the text.
+- [Minor] fig-5 (signal) — the vertical axis has tick marks but no numbers or unit — drop the ticks or mark the scale as arbitrary.
+- [Minor] for science: solutions.md, fy5-s1 c — "$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2$" uses two numbers with no stated origin — show where they come from.
 
 ## Checked
-- contact-1 (triage; the page opening, task 1, solutions a to e at 390 px) and top-1280, page-390-20 (task 2 solution, formulas, Järkevyys box).
-- fig-1 to fig-5 at 390 px: crane set-up, free-body pair (G, S red, a_n orange, x/y axes), v^2 against 1/r graph, T^2 against m graph (data points, fitted line, dashed extrapolation, marked points), signal graph.
-- Source text of the fi packet read for wording and notation; every number has its unit in LaTeX.
+- contact-1–5, 9, 10 (opening, tasks, all four tasks' solutions and rubrics, part of 1280 px) and fig-1–fig-5 at 390 px; stage-fy5-s1-390-6 full size.
+- Figures: crane, situation and free-body pair (forces red, $\overline{a}_\text{n}$ orange), both fitted graphs, signal. No KaTeX errors, no horizontal overflow at 390 or 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b89d7cdb2f91c1b7
+CONTENT-HASH: 8d93ac1f23ce0ecd
 
 ## Blocking
 
 ## Polish
-- content/fi/FY5/fy5-1/inquiry.json:321 — "Lauseke $Fd\cos\alpha$ vastaisi voiman varren suuntaista komponenttia" sounds as if the expression (a moment) were the component — for example "$F\cos\alpha$ on voiman varren suuntainen komponentti, joka ei kierrä mutteria" (carried over, not part of this diff).
+- inquiry.json:321 — "voiman varren suuntaista komponenttia" can be read as "along the voiman varsi" (the term for the perpendicular distance), while the avaimen varsi is meant — write "voiman komponenttia avaimen varren suunnassa, $F\cos\alpha$".
 
 ## Checked
-- Judged only the diff: one sentence in the simulation's Mallin oletukset.
-- The new wording is right and settles the earlier remark. Between 0° and 180° sin α > 0, so r = d sin α > 0 and the force turns the nut counterclockwise. At 0° and 180° the line of action passes through the axis, so r = 0 and M = 0.
-- It agrees with sim.js (r = d · sin α, M = F · r, the force turned counterclockwise from the handle), with the theory section and with the Tiivistelmä.
-- It agrees with the `calc` box beside it (r = d sin α, M = Fr).
+- Judged only the diff: one feedback sentence in Etsi virhe (inquiry.json:321).
+- Recomputed: d cos 30° = 0.346 m, Fd cos 30° = 17.3 Nm (the distractor's value), Fd sin 30° = 10.0 Nm (the correct moment).
+- The new sentence is right: Fd cos α uses F cos α, the force component along the handle. Its line of action passes through the axis, so it has no moment. The old wording called a moment a component; that is gone.
+- It agrees with r = d sin α in the correct option and in the other feedbacks. Exactly one option is still correct.
 - The hash was the same at the start and the end.

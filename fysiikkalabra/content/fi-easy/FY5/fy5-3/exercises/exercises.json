@@ -158,7 +158,7 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "Virhe: nopeudeksi on laskettu säde jaettuna ajalla, eli $2\\pi$ on unohtunut. Silloin $v \\approx 74\\,\\text{m/s}$. Yhdellä kierroksella kuljettu matka on kehä $2\\pi r$, ei säde."
+     "feedback": "Jos sait noin $460\\,\\text{m/s}$, lasku on oikein. Suuruusluokka on kuitenkin $10^{3}\\,\\text{m/s}$. Kerroin $4{,}6$ on yli $3$, joten pyöristetään ylöspäin seuraavaan kymmenen potenssiin. Jos sait noin $74\\,\\text{m/s}$, jaoit säteen ajalla ja $2\\pi$ unohtui. Yhdellä kierroksella kuljettu matka on kehä $2\\pi r$."
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",

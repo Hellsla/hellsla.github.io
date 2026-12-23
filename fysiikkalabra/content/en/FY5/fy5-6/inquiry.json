@@ -387,7 +387,7 @@
         {
           "text": "The altitude $h$ has been put in the formula, although the orbital radius is measured from the centre of the Earth: $r = R + h = 6791\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Correct. The gravitational force depends on the distance from the centre of the Earth, not from the surface. With the correct radius $r = 6.791 \\cdot 10^{6}\\,\\text{m}$ the speed is $7.66\\,\\text{km/s}$. The result $30.8\\,\\text{km/s}$ is almost four times the correct speed."
+          "feedback": "Correct. The gravitational force depends on the distance from the centre of the Earth, not from the surface. With the correct radius $r = 6.791 \\cdot 10^{6}\\,\\text{m}$ the speed is $7.66\\,\\text{km/s}$. The result $30.8\\,\\text{km/s}$ is about four times the correct speed."
         },
         {
           "text": "The mass of the station should also have been put in the formula.",

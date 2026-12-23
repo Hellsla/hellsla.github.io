@@ -328,4 +328,4 @@ $$\begin{aligned}\Delta v &= 2\pi\cdot 0{,}3333\,\tfrac{1}{\text{s}} \\ &\quad \
 
 **Vastaus:** $10^{3}\,\text{m/s}$.
 
-**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska nopeus on tasainen ja kaikki ympärillämme liikkuu mukana.
+**Järkevyys:** Eri oletuksilla ($r = 6357\ldots6378\,\text{km}$, $T = 86\,164\ldots86\,400\,\text{s}$) tulos on $462\ldots465\,\text{m/s}$ eli aina sama suuruusluokka. Nopeus on noin $1670\,\text{km/h}$, lentokonetta suurempi, mutta emme tunne sitä, koska vauhti on tasainen, nopeuden suunta kääntyy hyvin hitaasti ja kaikki ympärillämme liikkuu mukana.

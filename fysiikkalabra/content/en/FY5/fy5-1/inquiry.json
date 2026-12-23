@@ -318,7 +318,7 @@
         },
         {
           "text": "The lever arm is calculated with cosine, $d\\cos 30^\\circ \\approx 0.35\\,\\text{m}$, so $M \\approx 17\\,\\text{Nm}$.",
-          "feedback": "The angle is between the force and the extension of the arm, so in the right-angled triangle the lever arm is the side opposite the angle, $d\\sin\\alpha$. The expression $Fd\\cos\\alpha$ would correspond to the component along the arm, which does not rotate the nut. The correct moment is $10\\,\\text{Nm}$."
+          "feedback": "The angle is between the force and the extension of the arm, so in the right-angled triangle the lever arm is the side opposite the angle, $d\\sin\\alpha$. The expression $Fd\\cos\\alpha$ uses the component of the force along the arm, $F\\cos\\alpha$, which does not rotate the nut. The correct moment is $10\\,\\text{Nm}$."
         },
         {
           "text": "The force must be divided by the distance, so $M = \\tfrac{F}{d} = 125\\,\\text{Nm}$.",

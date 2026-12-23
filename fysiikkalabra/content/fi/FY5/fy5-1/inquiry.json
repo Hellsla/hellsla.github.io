@@ -318,7 +318,7 @@
         },
         {
           "text": "Varsi lasketaan kosinilla, $d\\cos 30^\\circ \\approx 0{,}35\\,\\text{m}$, joten $M \\approx 17\\,\\text{Nm}$.",
-          "feedback": "Kulma on voiman ja varren jatkeen välinen, joten varsi on suorakulmaisessa kolmiossa kulman vastainen kateetti $d\\sin\\alpha$. Lauseke $Fd\\cos\\alpha$ vastaisi voiman varren suuntaista komponenttia, joka ei kierrä mutteria. Oikea momentti on $10\\,\\text{Nm}$."
+          "feedback": "Kulma on voiman ja varren jatkeen välinen, joten varsi on suorakulmaisessa kolmiossa kulman vastainen kateetti $d\\sin\\alpha$. Lausekkeessa $Fd\\cos\\alpha$ on käytetty voiman varren suuntaista komponenttia $F\\cos\\alpha$, joka ei kierrä mutteria. Oikea momentti on $10\\,\\text{Nm}$."
         },
         {
           "text": "Voima pitää jakaa etäisyydellä, joten $M = \\tfrac{F}{d} = 125\\,\\text{Nm}$.",

@@ -1,15 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 5eaaa7b1d9de5db9
+CONTENT-HASH: b926307377b4e8df
 
 ## Blocking
-(none)
 
 ## Polish
-- The round 1 Polish items still stand and none was made worse: unused sliders and the wall caption stay visible in the slit and rope situations; ennuste-1 option 3 is a weak distractor; exit ticket question 2 repeats prediction 1; tarkistus-3 (the only Huygens check) is optional.
+- inquiry.json:69 — the feedback says the angle is the same at any wavelength, but Koe 1 locks the wavelength, so the experiment does not show it — add to the feedback or the Koe 1 intro an invitation to try another wavelength in the free simulation.
+- assets/sims/fy5/fy5-11/sim.js — sliders stay live where they do nothing (all three in the rope situations, angle of incidence in slit and obstacle), and the blue/green legend also shows with the rope — hide or disable them by situation.
+- inquiry.json:308 — the criterion on model values assesses something the prompt does not ask — drop it.
+- lesson.md:56 and :93 — the diffraction and the Huygens-proof paragraphs exceed about 120 words — split them.
 
 ## Checked
-- Delta only: two wording changes. The rest is as passed in round 1.
-- koe-3 intro: "strong far from the slit" states what the dashed θ lines mean. Near the slit the wave is spread over the whole opening, so the angle only makes sense at a distance. This makes the measurement clearer. The intro gives away no result, and the experiment can still refute prediction 3 (θ against slit width).
-- Ripple-tank caption: "weaker and fades towards the sides" states the model picture's limit more honestly and does not contradict the picture or the text. It also fits the "within θ the wave is strong" idea of koe-3. The alt text is unchanged and still gives the same data without the answer.
-- The two sentences agree with each other and do not disclose an answer before the student commits.
-- The wording is clear English with no wrong terms.
+- Path: wavelength retrieval, three predictions, three experiments, conclusion, theory, example, error item, transfer, checks; one lesson, slot goals met (interference is fy5-12).
+- No answer is disclosed before the student acts; theory and reflection answer the opening question.
+- Experiments can refute the predictions; feedback repairs the surface-angle, fixed-end and narrow-slit misconceptions.
+- Simulation moved (Finnish preview): free end returns +3,0 cm, wall with wavelets and obstacle readouts behave sensibly.
+- Figures are recognisable, beside their text and legible; worked example is staged in seven steps.
+- Checks and exit ticket use conceptual distractors and observable criteria.
+- English is parallel to the Finnish and reads cleanly.

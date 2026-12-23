@@ -387,7 +387,7 @@
         {
           "text": "Kaavaan on sijoitettu korkeus $h$. Radan säde mitataan kuitenkin Maan keskipisteestä: $r = R + h = 6791\\,\\text{km}$.",
           "correct": true,
-          "feedback": "Oikein. Gravitaatiovoima riippuu etäisyydestä Maan keskipisteeseen. Se ei riipu etäisyydestä maanpintaan. Oikealla säteellä $r = 6{,}791 \\cdot 10^{6}\\,\\text{m}$ nopeus on $7{,}66\\,\\text{km/s}$. Väärä tulos $30{,}8\\,\\text{km/s}$ on lähes neljä kertaa liian suuri."
+          "feedback": "Oikein. Gravitaatiovoima riippuu etäisyydestä Maan keskipisteeseen. Se ei riipu etäisyydestä maanpintaan. Oikealla säteellä $r = 6{,}791 \\cdot 10^{6}\\,\\text{m}$ nopeus on $7{,}66\\,\\text{km/s}$. Väärä tulos $30{,}8\\,\\text{km/s}$ on noin neljä kertaa liian suuri."
         },
         {
           "text": "Kaavaan olisi pitänyt sijoittaa myös aseman massa.",

@@ -158,7 +158,7 @@
    "choices": [
     {
      "text": "$10^{2}\\,\\text{m/s}$",
-     "feedback": "Error: the speed was calculated as the radius divided by the time, forgetting $2\\pi$: $v \\approx 74\\,\\text{m/s}$. The distance in one turn is the circumference $2\\pi r$, not the radius."
+     "feedback": "If you got about $460\\,\\text{m/s}$, the calculation is correct, but the order of magnitude is $10^{3}\\,\\text{m/s}$: the factor $4.6$ is above $3$, so it is rounded up to the next power of ten. If you got about $74\\,\\text{m/s}$, you divided the radius by the time and forgot $2\\pi$: the distance in one turn is the circumference $2\\pi r$."
     },
     {
      "text": "$10^{3}\\,\\text{m/s}$",
