@@ -1,17 +1,19 @@
-VERDICT: PASS
-CONTENT-HASH: 089ea515c7adfd26
+VERDICT: FAIL
+CONTENT-HASH: c61ee8616728117c
 
 ## Blocking
-None.
+1. **fy5-k6 e, fourth criterion (`error_sources`), A, assessment.** The tick reads "Nimesin tärkeimmät virhelähteet ja kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa". The task asks only how reliable the result is and what would improve it. Neither the detail nor the model answer names an error source or its direction, so a student who writes the model answer cannot honestly tick this point. Fix: replace the key with a task-specific text such as "Arvioin tuloksen luotettavuuden vertaamalla sitä lämpötilan mukaiseen arvoon ja epävarmuuteen ja kirjoitin yhden parannuksen".
+2. **fy5-k2 d, solution, principle, A, model.** "Kun kärki poikkeaa tasapainoasemasta, jousivoima on harmoninen voima" is wrong for a vertical spring. The sentence before it says $kx = mg$, so the spring force is not zero at equilibrium. The net force is the harmonic one, as chapter fy5-9 itself derives. Fix: "… jousivoiman ja painon summa on harmoninen voima: sen suuruus on verrannollinen poikkeamaan tasapainoasemasta".
 
 ## Polish
-- fy5-k6 a (precision): $t = 0{,}090\,\text{s}$ has two significant figures, but the Vastaus gives $333\,\text{m/s}$ and says nothing about rounding. The units_precision detail should also accept $3{,}3 \cdot 10^2\,\text{m/s}$, or the Vastaus should say why it keeps three figures (so that it can be compared with the line's value in d).
-- fy5-k3 d (causality, C): "ympyräradalla pysyminen vaatii suuremman nopeuden" tells the result but not the cause. One clause would give it: as the satellite sinks, gravity does more work on it than the drag takes away.
+- fy5-k1 d solution: "2,4 on lähempänä lukua 1 kuin lukua 10" gives the right answer, but fy1-1 defines the limit as a factor of about 3 (4,2 → next power). Say "Kerroin 2,4 on alle 3".
+- fy5-k4 c: the substitution shows $4\pi^2 / 4.02$, which is 9.82; 9.83 comes from the unrounded slope 4.0167. Write 9.82 or show the slope with one more figure.
+- fy5-k6 a: $t = 0.090$ s has two significant figures, the answer three. Accept $3.3 \cdot 10^2$ m/s or say why three are kept.
+- fy5-k1 h: say that the loudspeakers are identical (equal power); the faint sound depends on nearly equal amplitudes.
 
 ## Checked
-- I recomputed every number in my own script (scratchpad fy5koe.py) with independent models: moments about A for k2, and numpy least-squares fits for k4 and k6. Every value agrees with answers.py and the solutions: all of k2–k7, the k4 intercept and the radius of about $2{,}2\,\text{cm}$, and the k7 doses $150\,\%$ and $9{,}9\,\%$.
-- Osa 1: each of the ten items has exactly one correct option. The distractors are real student errors, and each Perustelu says why they are wrong. The captured figures match: C is $-\sin$; the Doppler curve B is high, falls through $f_0$ at $t = 0$, then stays low.
-- The two audit fixes hold. k4 b now says $T^2$ depends linearly on $l$ and is proportional to $L$; this matches d ($L = l + r$) and the formula in c's criterion. k3 c "nopeus Maan suhteen" agrees with the solution and the rubric.
-- Force diagrams: the board's FBD has four forces, the bolt force points down, the arrows are to scale and $N$ is the longest. The camera has gravity only, with $\overline{v}$ and $\overline{a}$ drawn as separate non-force arrows; there is no centrifugal force.
-- Model conditions are stated: small swing ($5^\circ$), point source, no reflections, a massless board in d, the echo modelled as a point source over $2d$, and the line through the origin justified. The k7 dose model and the 85/2006 values are stated as assumptions.
-- Rubric criteria ask only what the tasks give. The points add up (15 per Osa 2 task, 20 per Osa 3 task). Alternative methods are accepted. Everything is within FY5 scope.
+- k2–k7 recomputed with my own script: all agree with the solutions except the 9.82 above.
+- Osa 1: one correct option per item; distractor explanations right.
+- Values, `correct`, points and tolerances match across the languages (script); rubric points add up.
+- Figures (Finnish captures, shared code): graphs, force directions and scale right.
+- Model conditions stated; scope is FY5.

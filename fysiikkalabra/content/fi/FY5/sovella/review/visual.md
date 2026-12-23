@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: e3d62672d663f8e7
+CONTENT-HASH: d8632a8c4873b4fa
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, fy5-s1 d (Mallivastaus) and fy5-s2 d (Oletukset) — the list shows as raw lines starting with "-", not bullets — add a blank line before each list.
-- [Minor] fig-3 ($v^2$ against $1/r$) — only Amalthea, Io and Europa are named; the two points nearest the origin (Ganymedes, Kallisto) are not — name them or say so in the text.
-- [Minor] fig-5 (signal) — the vertical axis has tick marks but no numbers or unit — drop the ticks or mark the scale as arbitrary.
-- [Minor] for science: solutions.md, fy5-s1 c — "$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2$" uses two numbers with no stated origin — show where they come from.
+- [Minor] fig-1 (crane) — the right guy cable runs through the top of the label $m_\text{p}$ — move the label below or left of the cable.
+- [Minor] solutions.md, fy5-s1 d and fy5-s2 d — lists show as lines starting with "-", not bullets — add a blank line before each list.
+- [Minor] fig-3 — only Amalthea, Io and Europa are named; the two points nearest the origin are not — name Ganymedes and Kallisto or mention it in the text.
+- [Minor] fig-5 — the vertical axis has tick marks but no numbers — drop the ticks or state that the scale is arbitrary.
+- [Minor] for science: solutions.md, fy5-s1 c — "$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2$" uses numbers of unstated origin — show where they come from.
 
 ## Checked
-- contact-1–5, 9, 10 (opening, tasks, all four tasks' solutions and rubrics, part of 1280 px) and fig-1–fig-5 at 390 px; stage-fy5-s1-390-6 full size.
-- Figures: crane, situation and free-body pair (forces red, $\overline{a}_\text{n}$ orange), both fitted graphs, signal. No KaTeX errors, no horizontal overflow at 390 or 1280 px.
+- contact-1, contact-10, top-1280, fig-1–fig-5 at 390 px.
+- page-390 parts 13–47, joined side by side at full size (every task, rubric and model solution); parts 1–12 on contact-1 only.
+- No red KaTeX, clipping or overflow seen.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

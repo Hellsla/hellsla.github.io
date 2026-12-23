@@ -1,19 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 9c5d6475be87ece8
+CONTENT-HASH: 2d3727b91ea41d6e
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] solutions.md, fy5-s1 d (Mallivastaus) and fy5-s2 d (Oletukset) — the list shows as raw lines starting with "-", not bullets — add a blank line before each list.
-- [Minor] solutions.md, fy5-s4 c Järkevyys and fy5-s3 Hyväksytään myös — "Luvusta 250 Hz 2 % on 5 Hz" sets two quantities side by side, and the condition for the d points stands apart from its bullet — write "Kun luvusta $250\,\text{Hz}$ otetaan $2\,\%$, saadaan $5\,\text{Hz}$" and move the sentence "Opiskelijan pitää kertoa…" into the bullet.
-- [Minor] fig-3 ($v^2$ against $1/r$) — only Amalthea, Io and Europa are named; the two points nearest the origin (Ganymedes, Kallisto) are not — name them or say so in the text.
-- [Minor] fig-5 (signal) — the vertical axis has tick marks but no numbers or unit — drop the ticks or mark the scale as arbitrary.
-- [Minor] for science: solutions.md, fy5-s1 c — "$1200\,\text{kNm} : 392{,}4\,\text{m}^2/\text{s}^2$" uses two numbers with no stated origin — show where they come from.
+- [Minor] fig-1 (crane) — the right guy cable runs through the top of the label $m_\text{p}$ — move the label below or left of the cable.
+- [Minor] solutions.md, fy5-s1 d and fy5-s2 d — lists show as lines starting with "-", not bullets — add a blank line before each list.
+- [Minor] fy5-s4 d task — "työmelun ylemmän toiminta-arvon" is not explained for S2 readers — add "Toiminta-arvo on melutaso, jonka ylittyessä työpaikalla pitää toimia."
+- [Minor] fy5-s4 c Järkevyys — "Luvusta 250 Hz 2 % on 5 Hz" sets two quantities side by side — write "Kun luvusta $250\,\text{Hz}$ otetaan $2\,\%$, saadaan $5\,\text{Hz}$".
+- [Minor] fig-3 and fig-5 — two moons are unnamed in fig-3; fig-5 has vertical ticks without numbers — name the points; drop the ticks or call the scale arbitrary.
 
 ## Checked
-- Own Playwright captures of preview/fi-easy/FY5-sovella.html, all details open: 390 px sheets 0, 2, 3 (tasks, solutions, rubrics, s4 to e) and all five figures.
-- At 390 and 1280 px: no KaTeX errors, no horizontal overflow (measured). fi-easy wording judged from the rendered text.
+- Own Playwright captures of preview/fi-easy/FY5-sovella.html, all details open (the packet's screenshot command captures Finnish only).
+- 390 px: full page, fi-easy-sheet-01–08, and all five figures (fi-easy-figs).
+- 1280 px: thumbnail overview only. Measured at 390 and 1280: no KaTeX errors, no horizontal overflow.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

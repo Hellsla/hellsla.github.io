@@ -1,14 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: 1042381a8856746d
+VERDICT: FAIL
+CONTENT-HASH: 345d03e39be25851
 
 ## Blocking
-None.
+1. **fy5-k6 e, fourth criterion (`error_sources`), A, assessment.** The tick reads "Nimesin tärkeimmät virhelähteet. Kirjoitin jokaisesta, suurentaako tai pienentääkö se tulosta vai lisääkö se hajontaa". The task asks only how reliable the result is and what would improve it. Neither the detail nor the model answer names an error source or its direction, so a student who writes the model answer cannot honestly tick this point. Fix: replace the key with a task-specific text such as "Arvioin, kuinka luotettava tulos on. Vertasin sitä lämpötilan mukaiseen arvoon ja epävarmuuteen. Kirjoitin yhden parannuksen".
+2. **fy5-k2 d, solution, principle, A, model.** "Kun kärki poikkeaa tasapainoasemasta, jousivoima on harmoninen voima" is wrong for a vertical spring. The sentence before it says $kx = mg$, so the spring force is not zero at equilibrium. The net force is the harmonic one, as chapter fy5-9 itself derives. Fix: "… jousivoiman ja painon summa on harmoninen voima. Sen suuruus on verrannollinen poikkeamaan tasapainoasemasta".
 
 ## Polish
-- fy5-k1 d, solution: "Luku 2,4 on lähempänä lukua 1 kuin lukua 10. Siksi suuruusluokka on 10^-7 N" is true and gives the right answer, but it uses another criterion than the task now states. For a factor of 4 the two would disagree (4 is nearer to 1 than to 10, yet over 3). Suggested: "Kerroin 2,4 ei ole yli 3. Siksi suuruusluokka on 10^-7 N."
+- fy5-k1 d solution: the statement gives the rule "kerroin yli 3", but the solution uses another one ("lähempänä lukua 1 kuin lukua 10"). The answer is the same here, but not for a factor of 4. Say "Kerroin 2,4 ei ole yli 3".
+- fy5-k4 c: the substitution shows $4\pi^2 / 4.02$, which is 9.82; 9.83 comes from the unrounded slope 4.0167. Write 9.82 or show the slope with one more figure.
+- fy5-k6 a: $t = 0.090$ s has two significant figures, the answer three. Accept $3.3 \cdot 10^2$ m/s or say why three are kept.
+- fy5-k1 h: say that the loudspeakers are identical (equal power); the faint sound depends on nearly equal amplitudes.
+- fy5-k6 d: "niin pitkä, että kaiku vielä erottuu" loses the upper limit of the Finnish "niin pitkä kuin kaiku vielä erottuu". Say "mahdollisimman pitkä, mutta kaiun on vielä erotuttava".
 
 ## Checked
-- Delta review: only the changed definition of order of magnitude in fy5-k1 d was reviewed, with that part's options and solution. Against origin/main it is the only change in the exam. Everything else rests on the earlier PASS (hash 6205727bd15bf943) and was not re-judged.
-- The new rule (a power of ten; if the factor in front is over 3, take the next larger one) is correct: the logarithmic limit is √10 ≈ 3,16, so 3 is a suitable rounding.
-- The marked answer still follows: F = 6,674·10^-11 · 60 · 60 / 1,0² N = 2,40·10^-7 N. The factor 2,4 is not over 3, so the order of magnitude is 10^-7 N (option index 1).
-- The distractors stay wrong and match their explanations under the new rule: distance in centimetres 2,4·10^-11 N → 10^-11 N; masses in grams 0,24 N → 10^-1 N; the weight 60 · 9,81 N ≈ 590 N = 5,9·10^2 N → 10^3 N.
+- k2–k7 recomputed with my own script: all agree with the solutions except the 9.82 above.
+- Osa 1: one correct option per item; distractor explanations right.
+- Values, `correct`, points and tolerances match across the languages (script); rubric points add up.
+- Figures (Finnish captures, shared code): graphs, force directions and scale right.
+- Model conditions stated; scope is FY5.

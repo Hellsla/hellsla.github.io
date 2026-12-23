@@ -1,16 +1,20 @@
-VERDICT: PASS
-CONTENT-HASH: 1042381a8856746d
+VERDICT: FAIL
+CONTENT-HASH: 345d03e39be25851
 
 ## Blocking
+- [Critical] tasks.json fy5-k2 b, ensimmäisen rastin selite (c390-1, ruutu 12) — 390 px:n leveydellä kaava "$N \cdot 1{,}2\,\text{m} = G \cdot 2{,}0\,\text{m} + F_\text{h} \cdot 4{,}0\,\text{m}$" katkeaa oikeasta reunasta: näkyviin jää "$F_\text{h} \cdot 4{,}$" (mitattu 21 px yli) — opiskelija ei näe pisteytysehdon lukua ja yksikköä — jaa kahdeksi kaavaksi: "$N \cdot 1{,}2\,\text{m} = G \cdot 2{,}0\,\text{m}$ $+ F_\text{h} \cdot 4{,}0\,\text{m}$".
 
 ## Polish
-- [Minor] tasks.json k1 d): the rule says what to do when the coefficient is over 3 but leaves the other case implied. An optional addition for S2 readers: "Muuten valitse sama kymmenpotenssi."
+- [Minor] solutions.md (k2 a Periaate, k6 e) — luettelot näkyvät sivulla yhdysmerkillä alkavina riveinä eivätkä luettelona — korjaa merkintä tai kirjoita virkkeiksi.
+- [Minor] solutions.md k2 a — luettelon kohta "Pultti A." ei nimeä voimaa — "Pultti A: pultin voima."
+- [Minor] tasks.json k7 b — "korvan tason $91\,\text{dB}$" — "korvalle tulevan tason $91\,\text{dB}$".
+- [Minor] for science: k1 d — tehtävän pyöristysraja "yli 3" ja mallivastauksen perustelu "lähempänä lukua 1 kuin lukua 10" ovat eri säännöt.
 
 ## Checked
-- Delta review: only the changed order-of-magnitude sentence in k1 d) was reviewed. The rest of the exam was not re-reviewed; it rests on the previous fi-easy visual PASS, whose polish notes were not rechecked.
-- `git diff origin/main` for content/fi-easy/FY5/koe: the diff is that sentence.
-- Own captures of the k1 d) card from preview/fi-easy/FY5-koe.html at 390 and 1280 px: text wraps cleanly, no clipping or overflow, options and points intact, 0 KaTeX errors.
-- Finnish: short, natural sentences in one voice. The plain "3" (no unit) reads normally. The sentence sits well between the given values and the question; negative powers in the options render clearly.
+- screenshot.py ei kuvaa käännettyä koetta, joten tein omat kaappaukset sivusta preview/fi-easy/FY5-koe.html kaikki avattuna (scratchpad/cap/fi-easy).
+- 390 px: kaikki viisi koontiarkkia (55 ruutua), kuviot 1–8; 1280 px: vain ensimmäinen koontiarkki.
+- Leikkautumismittaus 360 ja 390 px:llä: yksi osuma (yllä). Ei KaTeX-virheitä eikä sivun ylivuotoa.
+- tasks.json ja solutions.md luettu kokonaan.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 3 · Finnish 4 · accessibility 3
