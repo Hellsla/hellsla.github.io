@@ -253,12 +253,13 @@ FIGURES = {"title": title, "gaps": gaps, "readings": readings, "across": across,
            "two-displays": two_displays, "small": small_reading, "big": big_range, "multimeter": multimeter, "wrong": wrong, "bands": bands, "limit": limit}
 
 
-def _room(figure, left=0, right=0):
-    """The same figure with a wider view box, so that no label is cut at its edge on a slide."""
-    def draw():
-        svg = figure()
-        x, y, w, h = map(float, re.search(r'viewBox="([^"]*)"', svg).group(1).split())
-        return re.sub(r'viewBox="[^"]*"', f'viewBox="{x - left:g} {y:g} {w + left + right:g} {h:g}"', svg, count=1)
-    return draw
 
-FIGURES["bands"] = _room(FIGURES["bands"], right=30)
+def _bands_room():
+    """The right-hand reading's box a little further in: on a slide the label is larger than its box."""
+    svg = _bands()
+    old = '<foreignObject x="492" y="63.5"'
+    assert old in svg
+    return svg.replace(old, '<foreignObject x="480" y="63.5"')
+
+
+FIGURES["bands"] = _bands_room
