@@ -672,7 +672,7 @@
    "title": "Go further (optional)",
    "items": [
     "Event card: at the start of the trip a fault removes $12\\,\\text{kWh}$ of the battery's $36\\,\\text{kWh}$. Calculate the new greatest average power and the new budget with a reserve. Does even the minimum fit? If not, name two things you could change, and what each costs. The model budget answers this too. NASA's account says that on Apollo 13 all systems that were not critical were switched off and the use of energy was cut to one fifth.",
-    "Find a plan that gives both the cabin heater and the radio more power than in your first plan. Which system gets less power to pay for it?",
+    "Find a plan that gives both the cabin heater and the radio more power than in your first plan. Which system gets less power to pay for it? If they already have all the spare power, say why no such plan exists.",
     "Write down one thing in your own project that has a limited battery or time, and one system you could never switch off."
    ],
    "lead": "If you finish early, choose one.",

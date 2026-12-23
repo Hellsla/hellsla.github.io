@@ -279,7 +279,7 @@
    "items": [
     "Essential · Read the safety rules, collect your prototype and tools, and write the test plan ($10\\,\\text{min}$).",
     "Essential · Run the test at least five times and fill the test record ($25\\,\\text{min}$).",
-    "Essential · Look at your failures, change one thing and test again ($10\\,\\text{min}$).",
+    "Essential · Look at your failures, change one thing and test again ($10\\,\\text{min}$). If your test takes more than about $25\\,\\text{min}$, write the update while you wait and do the second test in Lesson 12.",
     "Essential · Write the project update for your partner team ($10\\,\\text{min}$)."
    ],
    "lead": "Work · $55\\,\\text{min}$. Your task for this part: find out whether your prototype passes the test you wrote before you began.",

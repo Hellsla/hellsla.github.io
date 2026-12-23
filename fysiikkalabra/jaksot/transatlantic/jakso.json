@@ -1631,7 +1631,7 @@
           "items": [
             "A transparent box or container with a lid, as the greenhouse. A small plant or a pot of seeds is optional.",
             "A temperature sensor and a light sensor with a board that logs the readings, as in Lesson 5. With no board, one thermometer and a paper log sheet.",
-            "For the rule: a small fan and a driver for it (a small circuit, for example a transistor or motor-driver module, that lets the board switch the fan on and off; never connect a fan straight to a board pin, because it takes more current than the pin can give), or an LED as a stand-in that tests only the logic of your program (an LED cannot change the temperature). Ask your teacher to check the wiring before you connect power. Use batteries, a USB power bank or a computer port only, never mains electricity.",
+            "For the rule: a small fan and a driver for it (a ready-made transistor or motor-driver module that lets the board switch the fan on and off; never connect a fan straight to a board pin, because it takes more current than the pin can give), or an LED as a stand-in that tests only the logic of your program (an LED cannot change the temperature). Ask your teacher to check the wiring before you connect power. Use batteries, a USB power bank or a computer port only, never mains electricity.",
             "A place with daylight, for example a window sill, and a watch or timer.",
             "A source for the temperature range of the plant that you choose: a growing guide or a seed packet."
           ]
@@ -4618,7 +4618,7 @@
               "type": "teksti",
               "text": [
                 "A rule is a fixed instruction, such as “give everyone the same amount”. It is simple, and you can see why it gave its answer. A search method tries many allocations, scores each by a measure and keeps the best. It can find a good answer that a simple rule misses, but it only looks for what you tell it to, it may not find the best one, and it can look good on one measure and poor on another. A search that scores options is one idea used in AI; here it is a method you write yourself, not an AI tool.",
-                "These two simple rules are good at different things. Giving each user its demand in order, or what is left if that is less, wastes nothing, but the last users may get nothing. Equal shares are fair but can leave some of the resource unused, because a user cannot use more than it needs."
+                "Compare two simple rules. Each is good at a different thing. Giving each user its demand in order, or what is left if that is less, wastes nothing, but the last users may get nothing. Equal shares are fair but can leave some of the resource unused, because a user cannot use more than it needs."
               ]
             }
           ]
@@ -5092,7 +5092,7 @@
           "id": "compare",
           "title": "Comparing books across groups",
           "text": [
-            "At milestones III and IV (lessons 10 and 13), each reading group sends one speaker to a mixed group with readers of the other two books; the mixed group has about 8 minutes. The others listen to a mixed group and write down one difference between the books. The mixed group compares how each book treats the same questions: what fails, and who decides?",
+            "At milestones III and IV (lessons 10 and 13), each reading group sends one speaker to a mixed group with readers of the other two books; the mixed group has about 8 minutes. The mixed group compares how each book treats the same questions: what fails, and who decides? The others listen to a mixed group and write down one difference between the books.",
             "The three books also make a timeline: 1865 imagine, 1970 solve, 2011 innovate, and 2040 create, where you write your own science-based vision of the future.",
             "Use the same three questions in every mixed group: What fails? Who decides? What does the book get right, and what does it simplify? When you compare, say which statements are story, which are history and which are science (see “Fiction, history or science?”). Each speaker brings one example from their book; the group does not retell the plot."
           ]

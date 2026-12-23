@@ -142,7 +142,7 @@
         [
           "feasible",
           "possible with the time, equipment and skills you have",
-          "A test that fits in $40\\,\\text{min}$ is feasible."
+          "A test that fits in about $25\\,\\text{min}$ is feasible; up to $40\\,\\text{min}$ if you write the update while you wait."
         ]
       ],
       "open": false
@@ -282,7 +282,7 @@
       "id": "scope-2",
       "title": "Counting the example",
       "text": [
-        "The work part of lesson 8 is $55\\,\\text{min}$, and it also holds the test plan, one change with a new test and the update. The plan gives about $25\\,\\text{min}$ to running the test. A longer test, up to about $40\\,\\text{min}$, works only if you write the update while the cups cool and leave the second test for lesson 12. Example: three materials and three repeats are $9$ runs. With three cups at once that is $3$ rounds. A round is $10\\,\\text{min}$ of cooling and $3\\,\\text{min}$ to refill, so $t_\\text{round}=13\\,\\text{min}$ and the time is $3\\cdot 13\\,\\text{min}=39\\,\\text{min}$. That fits, but only just: the team writes the update while the cups cool.",
+        "The work part of lesson 8 is $55\\,\\text{min}$, and it also holds the test plan, one change with a new test and the update. The plan gives about $25\\,\\text{min}$ to running the test. A longer test, up to about $40\\,\\text{min}$, works only if you write the update while the cups cool and leave the second test for lesson 12, where you test only the changed version. Example: three materials and three repeats are $9$ runs. With three cups at once that is $3$ rounds. A round is $10\\,\\text{min}$ of cooling and $3\\,\\text{min}$ to refill, so $t_\\text{round}=13\\,\\text{min}$ and the time is $3\\cdot 13\\,\\text{min}=39\\,\\text{min}$. That fits, but only just: the team writes the update while the cups cool.",
         "Six materials, four thicknesses and five repeats are $120$ runs. That is $40$ rounds and $40\\cdot 13\\,\\text{min}=520\\,\\text{min}$. That does not fit. Your teacher tells you how many cups and thermometers or sensors your group has."
       ]
     },
@@ -437,7 +437,7 @@
       "rows": [
         [
           "A1 · Keep the habitat warm",
-          "How do material and thickness change how fast a warm container cools?",
+          "How does the material of the wall layer change how much a warm container cools?",
           "Compare two materials with a thermometer."
         ],
         [

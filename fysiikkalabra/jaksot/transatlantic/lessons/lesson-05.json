@@ -623,7 +623,7 @@
    "id": "challenge",
    "title": "Engineering challenge: pass the test",
    "text": [
-    "Your build is a prototype. Now it must pass a test that a person other than you could repeat. Find the test of your build in the table. For builds A and B, run it five times and record every try. For build C, one partner does it once and you compare every row. Then your partner causes one fault on purpose, with the power off, by pulling out one end of one wire, and you find it with the checklist. The aim is that you can show the system works and can fix it when it does not."
+    "Your build is a prototype. Now it must pass a test that a person other than you could repeat. Find the test of your build in the table. For builds A and B, run it five times and record every try. For build C, give your partner the table and the rule once and compare the decisions row by row. Then your partner causes one fault on purpose: in builds A and B by pulling out one end of one wire with the power off, in build C by changing one number in the sheet. You find the fault. The aim is that you can show the system works and can fix it when it does not."
    ]
   },
   {
@@ -662,7 +662,7 @@
    "items": [
     "Write the test and the pass criterion in your test log before you run it.",
     "Builds A and B: run the test five times (for B, one cover and one uncover is one run) and write what you got each time. Build C: compare your partner's decisions with yours, row by row.",
-    "Disconnect the power. Your partner pulls out one end of one wire and leaves it free, without telling you which one (or changes one number in the sheet). Your partner never moves a wire to another pin. Then connect the power, find the fault with the checklist and write what you checked, in order. Disconnect the power again before you put the wire back.",
+    "Builds A and B: disconnect the power. Your partner pulls out one end of one wire and leaves it free, where it touches no metal, without telling you which one. Your partner never moves a wire to another pin. Then connect the power, find the fault with the checklist and write what you checked, in order. Disconnect the power again before you put the wire back. Build C: your partner changes one number in the sheet without telling you which one. Find it and write what you checked, in order.",
     "Write one sentence with the frame “I changed … because … Now …”."
    ],
    "lead": "The test is short. Take your time with the log.",

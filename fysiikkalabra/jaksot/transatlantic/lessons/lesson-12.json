@@ -243,7 +243,7 @@
     "Essential · Read the safety rules, then read your test record and the partner feedback and list the weaknesses ($10\\,\\text{min}$).",
     "Essential · Choose one weakness, write the change and your prediction ($5\\,\\text{min}$).",
     "Essential · Make the change ($20\\,\\text{min}$).",
-    "Essential · Test version 2 in the same way, at least five tries ($15\\,\\text{min}$).",
+    "Essential · Test version 2 in the same way, at least five tries, or for a long cooling test as many as for version 1 ($15\\,\\text{min}$).",
     "Essential · Fill in the before-and-after table, decide whether the change helped and share it ($10\\,\\text{min}$)."
    ],
    "lead": "Work · $60\\,\\text{min}$. Your task for this part: find out whether version 2 is better than version 1, and show the evidence.",
@@ -366,7 +366,7 @@
    "id": "step3",
    "title": "Step 3 · Make version 2",
    "text": [
-    "Change only the thing that you chose. Take a photo and a note of version 1 first, so that you can see what changed. If the room, the battery or the water is not the same as in Lesson 8, test version 1 again too, in about five of your twenty minutes, so that both versions are tested in the same conditions. Write down what you changed, with a sketch or a picture of the object."
+    "Change only the thing that you chose. Take a photo and a note of version 1 first, so that you can see what changed. If the room, the battery or the water is not the same as in Lesson 8, test version 1 again too, in about five of your twenty minutes, so that both versions are tested in the same conditions. For a long cooling test, put one cup of version 1 beside the cups of version 2 instead. Write down what you changed, with a sketch or a picture of the object."
    ]
   },
   {
@@ -374,7 +374,7 @@
    "id": "step4",
    "title": "Step 4 · Test version 2 in the same way",
    "text": [
-    "Follow your test plan from Lesson 8: same tool, same things kept the same, and at least five tries (the same number as for version 1 or more). Use the same test record table, with a new page. Write each reading as soon as you have it and write every failure. Then find the mean and the range of version 2."
+    "Follow your test plan from Lesson 8: same tool, same things kept the same, and at least five tries (the same number as for version 1 or more; for a long cooling test, the same number as for version 1). Use the same test record table, with a new page. Write each reading as soon as you have it and write every failure. Then find the mean and the range of version 2."
    ]
   },
   {
@@ -395,7 +395,7 @@
     [
      "Readings with units",
      "From your Lesson 8 record, or from today's repeat of version 1 if you did one in Step 3",
-     "Your new test record, at least five tries"
+     "Your new test record from Step 4"
     ],
     [
      "Mean and range",
