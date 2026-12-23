@@ -181,8 +181,8 @@ def quake():
     f.rect(470, 90, 70, 40, ALUMINIUM, INK, 3, 6)
     f.tex(505, 56, r"\text{asema}", "middle", INK, 40)
     f.arrow(130, 255, 468, 135, INK, 5, 22)
-    f.line(132, 292, 488, 166, HEAT, 5, "16 10")
-    f.arrow(474, 171, 500, 140, HEAT, 5, 22)
+    f.line(132, 292, 478, 151, HEAT, 5, "16 10")
+    f.arrow(472, 153.4, 500, 142, HEAT, 5, 22)          # the head lies on the same straight line
     f.tex(260, 176, r"\text{P}", "middle", INK, 46)
     f.tex(340, 262, r"\text{S}", "middle", HEAT, 46)
     f.tex(90, 345, r"\text{järistys}", "middle", INK, 40, 200)

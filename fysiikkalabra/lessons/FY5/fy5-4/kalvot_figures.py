@@ -149,6 +149,23 @@ def box_fbd():
     return crop(svg, 110, 50, 420, 320)
 
 
+def car_fbd():
+    """The worked example's force diagram with the centre to the left, as in the example's situation picture."""
+    m, v, r = 1200.0, 15.0, 45.0
+    svg = _side("kal54-carf", "Auton voimakuvio takaa katsottuna. Kaarteen keskipiste on vasemmalla. Paino G alas, tien tukivoima N ylös "
+                "yhtä pitkänä ja kitkavoima vasemmalle kohti keskipistettä, noin puolet painon pituudesta. Kiihtyvyys a n vasemmalle. "
+                "Akselit: x vasemmalle kohti keskipistettä ja y ylös.", m, v * v / r)
+    f = Fig("kal54-carax", 420, "", size=34)
+    f.tex(96, 40, r"\text{kohti keskipistettä}", "start", MUTED, 30, 320)
+    ax, ay, L = 530, 362, 46
+    f.arrow(ax, ay, ax - L, ay, MUTED, 2, 10); f.arrow(ax, ay, ax, ay - L, MUTED, 2, 10)
+    f.tex(ax - L - 16, ay, "x", "middle", MUTED); f.tex(ax, ay - L - 14, "y", "middle", MUTED)
+    extra = f.svg()
+    inner = extra[extra.index(">", extra.index("<svg")) + 1:extra.rindex("</svg>")]
+    inner = re.sub(r"<title>.*?</title>|<desc>.*?</desc>", "", inner, flags=re.S)
+    return crop(svg.replace("</svg>", inner + "</svg>"), 80, 12, 490, 378)
+
+
 def wrong_fbd():
     svg = _side("kal54-wrongf", "Voimakuvio autosta takaa kaarteessa: paino G, tukivoima N, kitka kohti keskipistettä ja lisäksi erillinen "
                 "keskeisvoiman nuoli kohti keskipistettä.", 1000.0, 4.0, extra=True)
@@ -220,5 +237,5 @@ def kuvaaja():
     return crop(svg, 0, 0, 650, 360)
 
 
-FIGURES = {"kaarre": kaarre, "kuvaaja": kuvaaja, "title": title, "opt-radial": opt_radial, "opt-tangent": opt_tangent, "opt-wide": opt_wide, "opt-tight": opt_tight,
+FIGURES = {"car-fbd": car_fbd, "kaarre": kaarre, "kuvaaja": kuvaaja, "title": title, "opt-radial": opt_radial, "opt-tangent": opt_tangent, "opt-wide": opt_wide, "opt-tight": opt_tight,
            "bars": bars, "carousel": carousel, "box-fbd": box_fbd, "wrong-fbd": wrong_fbd, "car-curve": car_curve, "bump": bump, "bump-fbd": bump_fbd}
