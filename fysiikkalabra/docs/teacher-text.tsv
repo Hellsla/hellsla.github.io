@@ -858,3 +858,12 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy5-5	content/fi/FY5/fy5-5/lesson.md	8199f6800a1eeb91	3d35878010f14d28	docs/hyvaksynnat.md mainissa (#2018): B 863 (FY5:n pienet kuvakorjaukset teksteineen, fy5-17:n yksikkö); muu jo mainissa oleva teksti
 2026-12-23	en	fy5-5	content/en/FY5/fy5-5/lesson.md	390ff8f8e671ea2d	1d4f41691a376891	docs/hyvaksynnat.md mainissa (#2018): B 863 (FY5:n pienet kuvakorjaukset teksteineen, fy5-17:n yksikkö); muu jo mainissa oleva teksti
 2026-12-23	fi-easy	fy5-5	content/fi-easy/FY5/fy5-5/lesson.md	65d6a551d24386ba	2f8d0a5ffabf1f27	docs/hyvaksynnat.md mainissa (#2018): B 863 (FY5:n pienet kuvakorjaukset teksteineen, fy5-17:n yksikkö); muu jo mainissa oleva teksti
+2026-12-23	fi	fy5-6	content/fi/FY5/fy5-6/exercises/exercises.json	1c058fa3cb61f268	c8791719e378ac55	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
+2026-12-23	fi	fy5-6	content/fi/FY5/fy5-6/exercises/solutions.md	dd745e0af6a86e93	727d836d8aba5b06	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
+2026-12-23	en	fy5-6	content/en/FY5/fy5-6/exercises/exercises.json	754e297b77b50778	1bf0a8be709f6576	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
+2026-12-23	en	fy5-6	content/en/FY5/fy5-6/exercises/solutions.md	898f437e835c4ee3	d92ba852f6043917	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
+2026-12-23	fi-easy	fy5-6	content/fi-easy/FY5/fy5-6/exercises/exercises.json	b958fca1caf4c55e	d84f9ae0413eebea	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
+2026-12-23	fi-easy	fy5-6	content/fi-easy/FY5/fy5-6/exercises/solutions.md	9e287dcf09b0ca3b	ef55a905ab07615b	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
+2026-12-23	fi	fy5-12	content/fi/FY5/fy5-12/exercises/solutions.md	0b6cd79c500ac0ba	13fbe8f8389e92f0	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
+2026-12-23	en	fy5-12	content/en/FY5/fy5-12/exercises/solutions.md	30539b49e2225d2f	47cd7010792b39fe	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
+2026-12-23	fi-easy	fy5-12	content/fi-easy/FY5/fy5-12/exercises/solutions.md	2f9f25c98ae34bad	9b17813de42bb2fe	docs/hyvaksynnat.md mainissa (98b4087927): B 873 (laskutarkistuksen korjaukset)
