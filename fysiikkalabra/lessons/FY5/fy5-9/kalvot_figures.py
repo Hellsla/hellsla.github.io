@@ -187,11 +187,16 @@ def jousi():
         spring_h(f, 50, y, xb, 70, 56, 14, 12, 3)
         top = y - 56
         if kind:
-            f.arrow(xb, top - 22, xb - kind * 90, top - 22, FORCE, 7, 22)
-            f.arrow(xb, top - 58, xb - kind * 90, top - 58, ACCEL, 4, 16)
-            f.tex(xb - kind * 108, top - 20, r"\overline{F}", "middle", FORCE, 34)
-            f.tex(xb - kind * 108, top - 62, r"\overline{a}", "middle", ACCEL, 34)
-            f.tex(xb + 82, y - 28, r"v = 0", "middle", INK, 34, 160)
+            left = xb - 35                                  # the spring is fastened here: the force's point of application
+            f.arrow(left, y - 28, left - kind * 120, y - 28, FORCE, 7, 22)
+            f.circle(left, y - 28, 6, FORCE)
+            f.arrow(xb, top - 24, xb - kind * 90, top - 24, ACCEL, 4, 16)
+            f.tex(left - 126 if kind > 0 else left + 140, y - 72 if kind > 0 else y - 28, r"\overline{F}", "middle", FORCE, 34)
+            f.tex(xb - kind * 108, top - 28, r"\overline{a}", "middle", ACCEL, 34)
+            if kind > 0:
+                f.tex(xb + 82, y - 28, r"v = 0", "middle", INK, 34, 160)
+            else:
+                f.tex(xb, top - 58, r"v = 0", "middle", INK, 34, 160)
         else:
             f.arrow(xb, top - 22, xb - 120, top - 22, VELOCITY, 5, 18)
             f.tex(xb - 148, top - 24, r"\overline{v}", "middle", VELOCITY, 34)

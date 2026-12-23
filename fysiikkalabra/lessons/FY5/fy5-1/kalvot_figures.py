@@ -64,6 +64,31 @@ def _angle(al):
     return draw
 
 
+def door():
+    """The page's door figure (fy5-1/ovi) with F3 starting on the door: a force arrow's tail is on the body (teacher)."""
+    f = Fig("kal-door-view", 330, "Ovi ylhäältä katsottuna. Vasemmalla seinä ja sarana, josta ovi lähtee vaakasuorana lautana oikealle. "
+            "Kolme yhtä pitkää punaista voimanuolta, jokainen alkaa ovesta: F1 kahvan kohdalla kohtisuoraan ovea vastaan, F2 lähellä "
+            "saranaa samoin kohtisuoraan ja F3 oven päästä oven suuntaisesti kohti saranaa. Kaavakuva, ei mittakaavassa.")
+    f.rect(24, 200, 40, 110, RULE_LIGHT, INK, 2)
+    for k in range(5): f.line(26, 214 + k * 20, 62, 204 + k * 20, MUTED, 1.2)
+    f.tex(44, 182, r"\text{seinä}", "middle", MUTED)
+    hinge, D, L = (84, 250), 400, 92
+    f.path(f"M{n(hinge[0] + D)},{hinge[1]} A{D},{D} 0 0 0 {n(hinge[0] + D * math.cos(math.radians(24)))},{n(hinge[1] - D * math.sin(math.radians(24)))}",
+           "none", MUTED, 1.5, 'stroke-dasharray="7 6"')
+    f.rect(hinge[0], 242, D, 16, SAND, GRAIN, 2.5, rx=2)
+    page.dashed(f, hinge, (hinge[0] + D + 6, 250))
+    f.circle(hinge[0], hinge[1], 11, IRON, INK, 2.5)
+    f.tex(hinge[0] + 26, 290, r"\text{sarana}", "middle", MUTED)
+    f.rect(399, 258, 26, 12, IRON, INK, 2, rx=3)
+    f.tex(412, 290, r"\text{kahva}", "middle", MUTED)
+    page.force(f, (412, 242), (412, 242 - L)); f.tex(395, 156, r"\overline{F}_1", "end", FORCE)
+    page.force(f, (150, 242), (150, 242 - L)); f.tex(167, 156, r"\overline{F}_2", "start", FORCE)
+    end = hinge[0] + D - 1
+    page.force(f, (end, 250), (end - L, 250)); f.tex(end - 30, 220, r"\overline{F}_3", "middle", FORCE)
+    f.tex(300, 30, r"\text{ylhäältä katsottuna}", "middle", MUTED)
+    return f.svg()
+
+
 def door_arms():
     f = Fig("kal-door", 470, "Ovi ylhäältä: voiman F1 varsi r1 on pitkä, voiman F2 varsi r2 lyhyt ja oven suuntaisen voiman F3 vaikutussuora kulkee saranan kautta.", size=34)
     hx, y, D = 70, 190, 360
@@ -75,14 +100,14 @@ def door_arms():
     for x, name in ((x1, "1"), (x2, "2")):
         page.force(f, (x, y - 9), (x, y - 119), 7, 24)
         f.tex(x + 14, y - 100, r"\overline{F}_%s" % name, "start", FORCE, 40)
-    page.force(f, (hx + D + 120, y), (hx + D + 10, y), 7, 24)
-    f.tex(hx + D + 70, y - 34, r"\overline{F}_3", "middle", FORCE, 40)
+    page.force(f, (hx + D - 1, y), (hx + D - 111, y), 7, 24)   # the tail on the door's end
+    f.tex(hx + D - 65, y - 34, r"\overline{F}_3", "middle", FORCE, 40)
     def r1():
         dim(f, hx, x1, y + 140, "r_1")
     def r2():
         dim(f, hx, x2, y + 62, "r_2")
     def r3():
-        f.tex(hx + D + 80, y + 45, "r_3 = 0", "middle", INK, 40, 190)
+        f.tex(hx + D + 80, y, "r_3 = 0", "middle", INK, 40, 190)
     step(f, "r1", r1); step(f, "r2", r2); step(f, "r3", r3)
     return crop(f.svg(), 8, 55, 592, 340)
 
@@ -180,5 +205,5 @@ def two_wrenches():
     return crop(f.svg(), 40, 30, 450, 470)
 
 
-FIGURES = {"title": title, "al0": _angle(0), "al30": _angle(30), "al90": _angle(90), "al150": _angle(150), "door-arms": door_arms,
+FIGURES = {"title": title, "al0": _angle(0), "al30": _angle(30), "al90": _angle(90), "al150": _angle(150), "door": door, "door-arms": door_arms,
            "perp": perp, "nut": nut_situation, "seesaw": seesaw, "seesaw-forces": seesaw_forces, "two-wrenches": two_wrenches, "suunta": suunta}

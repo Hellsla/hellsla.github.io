@@ -23,8 +23,29 @@ def nowrap(svg):
 
 
 def suunta():
-    """The page's figure with more room between the word and the condition on the right, and no label broken in two."""
-    svg = page.suunta()
+    """The page's figure with more room between the word and the condition on the right, and no label broken in two.
+    Redrawn so that in the compressed case too the force starts on the cart (where the spring meets it)."""
+    xeq = 300
+    f = Fig("kal58-suunta", 390, "Kolme tilannetta allekkain: kun jousi on venynyt, jousen voima F kärryyn osoittaa vasemmalle; "
+            "lepopituudessa voimaa ei ole; kun jousi on puristunut, voima osoittaa oikealle kohti tasapainoasemaa.")
+    f.tex(xeq, 18, r"\text{tasapainoasema } x = 0", "middle")
+    f.line(xeq, 34, xeq, 372, MUTED, 1.5, "6 5")
+    for (y, d, word) in ((100, 70, r"\text{venytetty}"), (220, 0, r"\text{lepopituus}"), (340, -70, r"\text{puristettu}")):
+        page.wall(f, 44, y - 42, y + 36)
+        f.line(44, y + 36, 470, y + 36, INK, 2.5)
+        cx = xeq + d
+        page.spring(f, 44, cx - 45, y + 5, coils=9, amp=8)
+        page.cart(f, cx, y)
+        f.tex(585, y - 12, word, "end")
+        f.tex(585, y + 20, r"x > 0" if d > 0 else (r"x = 0" if d == 0 else r"x < 0"), "end", MUTED)
+        if d:
+            page.dim(f, xeq, cx, y - 46, "x")
+            f.arrow(cx - 45, y - 12, cx - 45 - d, y - 12, FORCE, 4, 18)      # tail where the spring meets the cart
+            f.circle(cx - 45, y - 12, 4, FORCE)
+            f.tex(cx - 45 - d - 18 if d > 0 else cx - 50, y - 32, r"\overline{F}", "end", FORCE)
+        else:
+            f.tex(cx - 60, y - 34, r"F = 0", "end", FORCE)
+    svg = f.svg()
     for word in ("venytetty", "lepopituus", "puristettu"):
         m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{%s\})' % word, svg)
         assert m, word
@@ -33,6 +54,32 @@ def suunta():
         m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*color:[^>]*>\$%s\$)' % re.escape(cond), svg)
         if m: svg = svg[:m.start(1)] + f"{float(m[1]) + 14:g}" + svg[m.end(1):]
     return nowrap(svg)
+
+
+def pari():
+    """The page's figure fy5-8/pari with both arrows starting on their own body: F_v at the spring's end, F in the hand."""
+    f = Fig("kal58-pari", 330, "Kaksi kuvaa allekkain. Ylhäällä käsi venyttää seinään kiinnitettyä jousta. Alhaalla jousi ja käsi on "
+            "piirretty erilleen: käden voima F v vaikuttaa jousen päähän oikealle ja jousen voima F käteen vasemmalle, yhtä suurina.")
+    page.wall(f, 44, 40, 130)
+    page.spring(f, 44, 330, 86, coils=11, amp=9)
+    f.circle(336, 86, 6, WHITE, INK, 2.5)
+    page.hand(f, 344, 86, -1)
+    f.tex(585, 86, r"\text{tilanne}", "end", MUTED)
+    f.line(20, 160, 580, 160, RULE, 2, "6 6")
+    y = 236
+    page.wall(f, 44, 196, 276)
+    page.spring(f, 44, 250, y, coils=9, amp=9)
+    f.circle(256, y, 6, WHITE, INK, 2.5)
+    f.arrow(256, y, 351, y, FORCE, 4, 18)
+    f.circle(256, y, 4, FORCE)
+    f.tex(307, y - 30, r"\overline{F}_\text{v}", "middle", FORCE)
+    f.tex(160, y + 54, r"\text{käsi vetää jousta}", "middle")
+    page.hand(f, 470, y, -1)
+    f.arrow(470, y, 375, y, FORCE, 4, 18)
+    f.circle(470, y, 4, FORCE)
+    f.tex(421, y - 30, r"\overline{F}", "middle", FORCE)
+    f.tex(470, y + 54, r"\text{jousi vetää kättä}", "middle")
+    return nowrap(f.svg())
 
 
 def slope(): return nowrap(page.kulmakerroin())
@@ -162,4 +209,4 @@ def pogo():
 
 
 FIGURES = {"title": title, "opt-up": opt_up, "opt-down": opt_down, "opt-v": opt_v, "opt-iv": opt_iv, "cart-held": cart_held,
-           "cart-fbd": cart_fbd, "suunta": suunta, "slope": slope, "area": area, "hidden-spring": hidden_spring, "fish": fish, "pogo": pogo}
+           "cart-fbd": cart_fbd, "suunta": suunta, "pari": pari, "slope": slope, "area": area, "hidden-spring": hidden_spring, "fish": fish, "pogo": pogo}
