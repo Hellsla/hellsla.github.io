@@ -46,7 +46,7 @@
      "right": [{"fig": "fy4-6/kitka", "f": false}],
      "notes": "From the graph: static friction grows with the pull; after the maximum static friction the friction drops and stays roughly constant."},
 
-    {"type": "pohdi", "id": "lava", "box": "Think about it", "title": "A truck accelerates. Which way does friction act on the box?", "cols": "c64",
+    {"type": "pohdi", "id": "lava", "box": "Think about it", "title": "A truck accelerates. In which direction does friction act on the box?", "cols": "c64",
      "left": [{"fig": "kalvo/truck", "f": false}, {"p": "The box does not slide on the truck bed. Air resistance is ignored.", "f": false}],
      "right": [{"fig": "kalvo/truck-fbd", "f": "k"}, {"p": "**Forward**, in the direction of motion. Friction does not always oppose motion.", "f": "k"}],
      "notes": "Follow-up: in walking, the foot pushes the ground backward, and the static friction of the ground pushes the foot forward."},

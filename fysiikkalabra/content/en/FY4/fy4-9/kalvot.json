@@ -111,7 +111,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "A football and a bowling ball have a momentum of $9.0\\,\\text{kg}\\cdot\\text{m/s}$.",
+     "p": "Both balls have a momentum of $9.0\\,\\text{kg}\\cdot\\text{m/s}$.",
      "f": false
     },
     {
@@ -402,7 +402,7 @@
      "p": "**No.** Momentum is a vector; the positive direction is towards the wall."
     },
     {
-     "math": "\\Delta p = m(-5.0\\,\\tfrac{\\text{m}}{\\text{s}}) - m(5.0\\,\\tfrac{\\text{m}}{\\text{s}}) = {n:virhe-oikea:2}\\,\\text{kg}\\cdot\\tfrac{\\text{m}}{\\text{s}}"
+     "math": "\\Delta p = 0.40\\,\\text{kg}\\cdot(-5.0 - 5.0)\\,\\tfrac{\\text{m}}{\\text{s}} = {n:virhe-oikea:2}\\,\\text{kg}\\cdot\\tfrac{\\text{m}}{\\text{s}}"
     }
    ],
    "right": [

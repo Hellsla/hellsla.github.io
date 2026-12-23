@@ -26,17 +26,17 @@
     {
      "options": [
       {
-       "fig": "fy4-5/opt-normal-equal"
+       "fig": "kalvo/opt-normal-equal"
       },
       {
-       "fig": "fy4-5/opt-normal-less",
+       "fig": "kalvo/opt-normal-less",
        "right": true
       },
       {
-       "fig": "fy4-5/opt-normal-more"
+       "fig": "kalvo/opt-normal-more"
       },
       {
-       "fig": "fy4-5/opt-normal-half"
+       "fig": "kalvo/opt-normal-half"
       }
      ],
      "crop": "0 60 300 255",
@@ -172,7 +172,7 @@
      "f": false
     }
    ],
-   "notes": "Ask for each box: which way does the normal force point? The ceiling pushes down."
+   "notes": "Ask: why does the normal force not always point up? Why is there no normal force on the lamp? The ceiling pushes the balloon down."
   },
   {
    "type": "tilanne",
@@ -212,17 +212,17 @@
     {
      "options": [
       {
-       "fig": "fy4-5/hissi-b"
+       "fig": "kalvo/hissi-b"
       },
       {
-       "fig": "fy4-5/hissi-c"
+       "fig": "kalvo/hissi-c"
       },
       {
-       "fig": "fy4-5/hissi-a",
+       "fig": "kalvo/hissi-a",
        "right": true
       },
       {
-       "fig": "fy4-5/hissi-d"
+       "fig": "kalvo/hissi-d"
       }
      ],
      "crop": "0 30 300 250",

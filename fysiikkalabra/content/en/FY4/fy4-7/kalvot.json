@@ -80,7 +80,8 @@
      "main": true
     },
     {
-     "p": "The sum stays the same when there is no friction or air resistance and the object is not pushed or pulled."
+     "p": "The sum stays the same when there is no friction or air resistance and the object is not pushed or pulled.",
+     "f": "summa"
     }
    ],
    "right": [
@@ -331,7 +332,8 @@
    ]
   },
   {
-   "type": "ratkaisu", "pen": true,
+   "type": "ratkaisu",
+   "pen": true,
    "id": "ratk",
    "title": "Solution: the snowboarder",
    "box": "Solution",

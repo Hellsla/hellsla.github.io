@@ -20,7 +20,7 @@
    "box": "Try it",
    "title": "Will the car stop in time?",
    "poster": "kalvo/start",
-   "notes": "Start. Ask: where does the braking begin? What does the area of the (t, v) graph tell?"
+   "notes": "First choose Ahead: obstacle 25 m. Start. Ask: where does the braking begin? What does the area of the (t, v) graph tell?"
   },
   {
    "type": "ennusta",

@@ -15,7 +15,7 @@
      ],
      "notes": "Everyone chooses and gives a reason before the reveal."},
 
-    {"type": "kokeile", "id": "karryt", "box": "Try it", "title": "Two carts and their graph", "poster": "kalvo/two-lines",
+    {"type": "kokeile", "id": "karryt", "box": "Try it", "title": "Two carts and their graph", "poster": "kalvo/two-start",
      "notes": "Check the prediction: case 1. Start and pause in between. Ask: how does the difference in the carts' velocities show in the graph? The velocities are not shown as numbers."},
 
     {"type": "muistiinpano", "id": "paikka", "box": "Notes", "title": "Position and displacement", "cols": "c46",

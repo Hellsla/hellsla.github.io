@@ -1,148 +1,453 @@
 {
-  "title": "Applied lesson: lift, parachute and sledding hill",
-  "calc": {"brake_N": "45.0*(9.81-1.40)", "brake_kg": "45.0*(9.81-1.40)/9.81", "chute_W": "80*9.81*100/1000"},
-  "slides": [
-    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · chapter 16", "fig": "kalvo/title",
-     "keys": ["First the **free-body diagram**", "**Equation of motion** $\\Sigma\\overline{F} = m\\overline{a}$", "**Work–energy principle**"],
-     "notes": "Review lesson: the same two tools in three situations. Ask: how do you know which one to use?"},
-
-    {"type": "ennusta", "id": "ennuste-pulkat", "box": "Predict", "title": "Which sled stops farther from the top?", "cols": "c46",
-     "left": [
-       {"p": "The sleds start from rest at the top of a hill. The slopes are straight, and the sled slides on both. The coefficient of friction is the same all the way, and air resistance and the bend at the foot are small. The distance is measured **horizontally**.", "f": false},
-       {"list": ["**A:** the one that went down the steep slope", "**B:** the one that went down the gentle slope", "**C:** equally far"], "f": false},
-       {"p": "**C:** both stop equally far away.", "f": "p"}
+ "title": "Applied lesson: lift, parachute and sledding hill",
+ "calc": {
+  "brake_N": "45.0*(9.81-1.40)",
+  "brake_kg": "45.0*(9.81-1.40)/9.81",
+  "chute_W": "80*9.81*100/1000"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY4 · chapter 16",
+   "fig": "kalvo/title",
+   "keys": [
+    "First the **free-body diagram**",
+    "**Equation of motion** $\\Sigma\\overline{F} = m\\overline{a}$",
+    "**Work–energy principle**"
+   ],
+   "notes": "Review lesson: the same two tools in three situations. Ask: how do you know which one to use?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-pulkat",
+   "box": "Predict",
+   "title": "Which sled stops farther from the top?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The sleds start from rest at the top of a hill. The slopes are straight, and the sled slides on both. The coefficient of friction is the same all the way, and air resistance and the bend at the foot are small. The distance is measured **horizontally**.",
+     "f": false
+    },
+    {
+     "list": [
+      "**A:** the one that went down the steep slope",
+      "**B:** the one that went down the gentle slope",
+      "**C:** equally far"
      ],
-     "right": [{"fig": "kalvo/hill", "f": false}],
-     "notes": "Everyone chooses and justifies the choice to a partner before the reveal. The justification is calculated later."},
-
-    {"type": "muistiinpano", "id": "tyokalut", "box": "Notes", "title": "First the free-body diagram, then the tool", "cols": "c64",
-     "left": [
-       {"p": "Choose the body and draw its **free-body diagram**.", "f": false},
-       {"p": "A force or acceleration at some moment: the **equation of motion**."},
-       {"math": "\\Sigma\\overline{F} = m\\overline{a}", "main": true, "f": "l"},
-       {"p": "The speed at a given point or the change in energy: the **work–energy principle**.", "f": "e"},
-       {"math": "E_{\\text{p}0} + E_{\\text{k}0} + W = E_\\text{p} + E_\\text{k}", "f": "e"},
-       {"p": "$W$ is the work done by forces other than the weight.", "f": "e"}
+     "f": false
+    },
+    {
+     "p": "**C:** both stop equally far away.",
+     "f": "p"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/hill",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and justifies the choice to a partner before the reveal. The justification is calculated later."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "tyokalut",
+   "box": "Notes",
+   "title": "First the free-body diagram, then the tool",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Choose the body and draw its **free-body diagram**.",
+     "f": false
+    },
+    {
+     "p": "A force or acceleration at some moment: the **equation of motion**."
+    },
+    {
+     "math": "\\Sigma\\overline{F} = m\\overline{a}",
+     "main": true,
+     "f": "l"
+    },
+    {
+     "p": "The speed at a given point or the change in energy: the **work–energy principle**.",
+     "f": "e"
+    },
+    {
+     "math": "E_{\\text{p}0} + E_{\\text{k}0} + W = E_\\text{p} + E_\\text{k}",
+     "f": "e"
+    },
+    {
+     "p": "$W$ is the work done by forces other than the weight.",
+     "f": "e"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/title",
+     "f": false
+    }
+   ],
+   "notes": "Index 0 is the initial situation. $E_\\text{k} = \\tfrac12 mv^2$ and $E_\\text{p} = mgh$."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-hissi",
+   "box": "Predict",
+   "title": "What does the scale show?",
+   "left": [
+    {
+     "p": "A lift moves **upwards at a steady speed** of $2.0\\,\\text{m/s}$. Compared with a lift standing still, the scale shows…",
+     "f": false
+    },
+    {
+     "list": [
+      "**A:** more",
+      "**B:** less",
+      "**C:** the same"
      ],
-     "right": [{"fig": "kalvo/title", "f": false}],
-     "notes": "Index 0 is the initial situation. $E_\\text{k} = \\tfrac12 mv^2$ and $E_\\text{p} = mgh$."},
-
-    {"type": "ennusta", "id": "ennuste-hissi", "box": "Predict", "title": "What does the scale show?",
-     "left": [
-       {"p": "A lift moves **upwards at a steady speed** of $2.0\\,\\text{m/s}$. Compared with a lift standing still, the scale shows…", "f": false},
-       {"list": ["**A:** more", "**B:** less", "**C:** the same"], "f": false},
-       {"p": "**C:** the speed is constant, so $\\qa{a} = 0$ and $\\qf{N} = mg$.", "f": "p"}
-     ],
-     "right": [{"fig": "kalvo/lift", "f": false}],
-     "notes": "Common mistake: the scale shows more because the lift moves up."},
-
-    {"type": "muistiinpano", "id": "hissi", "box": "Notes", "title": "In a lift a scale measures the normal force", "cols": "c64",
-     "left": [
-       {"p": "Only the weight and the normal force act on the person. The positive direction is **up**.", "f": false},
-       {"math": "\\qf{N} - mg = m\\qa{a}"},
-       {"math": "\\qf{N} = m(g + \\qa{a})", "main": true},
-       {"p": "The scale shows $\\qf{N}$ divided by $9.81\\,\\text{m/s}^2$."},
-       {"p": "The reading depends on the **acceleration**, not on the speed.", "f": "r"},
-       {"p": "$60.0\\,\\text{kg}$, $\\qa{a} = 1.0\\,\\text{m/s}^2$ upward: $\\qf{N} \\approx {n:yd-hissi-N:2}\\,\\text{N}$, reading ${n:yd-hissi-kg:2}\\,\\text{kg}$.", "f": "r"}
-     ],
-     "right": [{"fig": "kalvo/lift-fbd", "f": false}],
-     "notes": "In the free-body diagram N is longer than the weight, because the acceleration is upward."},
-
-    {"type": "tilanne", "id": "kolme-kiihtyvyytta", "box": "Situation", "title": "The same person, three accelerations",
-     "left": [
-       {"fig": "kalvo/lift-three", "f": false},
-       {"p": "**Acceleration up:** the lift starts upwards **or** slows down while going down.", "f": "y"},
-       {"p": "**Acceleration down:** the lift starts downwards **or** slows down while going up.", "f": "a"}
-     ],
-     "notes": "Theory slide. Ask before the reveal: in what kind of motion does the acceleration point up?"},
-
-    {"type": "pohdi", "id": "jarrutus", "title": "A lift moves up and slows down", "box": "Think about it",
-     "left": [
-       {"p": "A person's mass is $45.0\\,\\text{kg}$. The lift moves up and slows down: the magnitude of the acceleration is $1.40\\,\\text{m/s}^2$. What does the scale show?", "f": false},
-       {"p": "Upward positive: $\\qa{a} = -1.40\\,\\text{m/s}^2$.", "f": "r"},
-       {"math": "\\qf{N} = m(g + \\qa{a})"},
-       {"math": "\\qf{N} = 45.0\\,\\text{kg} \\cdot (9.81 - 1.40)\\,\\text{m/s}^2 \\approx {n:brake_N:3}\\,\\text{N}"},
-       {"answer": "The scale shows ${n:brake_kg:3}\\,\\text{kg}$."}
-     ],
-     "right": [{"fig": "kalvo/brake", "f": false}],
-     "notes": "Give 3 min to work alone. Reasonableness: the reading is smaller than the mass, because the acceleration is downward."},
-
-    {"type": "pohdi", "id": "varjo", "box": "Think about it", "title": "Is mechanical energy conserved at terminal velocity?", "cols": "c46",
-     "left": [
-       {"p": "A skydiver ($80\\,\\text{kg}$) descends $100\\,\\text{m}$ under a parachute at **terminal velocity**.", "f": false},
-       {"p": "$\\qa{a} = 0$, so $\\qf{F_\\text{d}} = mg$.", "f": "a"},
-       {"p": "**It is not conserved:** the kinetic energy does not change, but the potential energy decreases."},
-       {"math": "W_\\text{d} = -\\qf{F_\\text{d}} h = -mgh \\approx -{n:chute_W:2}\\,\\text{kJ}", "f": "w"},
-       {"p": "The energy is changed into motion of the air and finally into internal energy.", "f": "w"}
-     ],
-     "right": [{"fig": "kalvo/chute", "f": false}],
-     "notes": "Theory slide. Both tools: the force from the equation of motion, the change in energy from the work–energy principle."},
-
-    {"type": "muistiinpano", "id": "kitkatyo", "box": "Notes", "title": "Work done by sliding friction", "cols": "c46",
-     "left": [
-       {"p": "On the slope $\\qf{N} = mg\\cos\\alpha$, on the flat $\\qf{N} = mg$.", "f": false},
-       {"math": "W_\\mu = -\\mu m g x", "main": true},
-       {"p": "$x$ is the **horizontal** length of the distance travelled."},
-       {"p": "**Conditions:** straight surface, the same $\\mu$, only the weight and the normal force perpendicular to the surface (the sled is not pulled with a rope)."}
-     ],
-     "right": [{"fig": "kalvo/friction-work", "f": false}],
-     "notes": "Show: $\\mu mg\\cos\\alpha \\cdot L = \\mu mg x_1$, because $x_1 = L\\cos\\alpha$."},
-
-    {"type": "tilanne", "id": "yhta-kauas", "box": "Situation", "title": "Why do the sleds stop equally far away?", "cols": "c46",
-     "left": [
-       {"p": "From rest at the top, at height $h$, to the flat. Zero level on the flat:", "f": false},
-       {"math": "mgh - \\mu m g\\,(x_1 + x_2) = 0"},
-       {"math": "x_1 + x_2 = \\frac{h}{\\mu}", "main": true},
-       {"p": "The angle of inclination does not appear in the result."},
-       {"p": "**Model:** the same $\\mu$, air resistance and the bend at the foot are small, $\\tan\\alpha > \\mu$.", "f": false}
-     ],
-     "right": [{"fig": "kalvo/stops", "f": false}],
-     "notes": "Theory slide. Return to the prediction from the start. In a sharp bend a real sled stops a little earlier."},
-
-    {"type": "esimerkki", "id": "esim1", "title": "Speed of the sled at the foot of the slope", "box": "Example 1", "cols": "c46",
-     "left": [
-       {"p": "A child and a sled, together $32.0\\,\\text{kg}$, start from rest at the top of a straight slope.", "f": false},
-       {"p": "The slope is $25.0\\,\\text{m}$ long, the angle of inclination is $20.0^\\circ$ and the coefficient of sliding friction is $0.200$. Air resistance is ignored.", "f": false},
-       {"p": "How large is the speed of the sled at the foot of the slope?", "f": false}
-     ],
-     "right": [{"fig": "kalvo/scene", "f": false}],
-     "notes": "Give 7 min to work alone: free-body diagram, choice of tool, symbolic solution."},
-
-    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Solution: sled on a slope", "box": "Solution 1", "cols": "c64",
-     "left": [
-       {"h": "a) Free-body diagram: the normal force does no work"},
-       {"math": "\\qf{N} = mg\\cos\\alpha, \\quad \\qf{F_\\mu} = \\mu mg\\cos\\alpha"},
-       {"h": "b) Speed asked: work–energy principle, $h = L\\sin\\alpha$"},
-       {"math": "mgL\\sin\\alpha - \\mu mg\\cos\\alpha \\cdot L = \\tfrac12 m\\qv{v}^2"},
-       {"math": "\\qv{v} = \\sqrt{2gL(\\sin\\alpha - \\mu\\cos\\alpha)}", "main": true},
-       {"math": "\\qv{v} = \\sqrt{2 \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 25.0\\,\\text{m}\\,(\\sin 20.0^\\circ - 0.200\\cos 20.0^\\circ)}"},
-       {"answer": "$\\qv{v} \\approx {n:esim-v:3}\\,\\text{m/s}$"}
-     ],
-     "right": [{"fig": "kalvo/example-fbd", "f": false}],
-     "notes": "Reasonableness: without friction $\\sqrt{2gh} \\approx {n:esim-v-kitkaton:3}\\,\\text{m/s}$, so friction reduces the speed."},
-
-    {"type": "pohdi", "id": "massa", "box": "Think about it", "title": "Is a heavier sled faster at the foot?", "cols": "c64",
-     "left": [
-       {"fig": "kalvo/masses", "f": false}
-     ],
-     "right": [
-       {"p": "The same slope, the same $\\mu$, air resistance is ignored. Explain to a partner.", "f": false},
-       {"p": "**No.** $mgh$, the work done by friction and $\\tfrac12 mv^2$ are all proportional to the mass."},
-       {"p": "The mass cancels."}
-     ],
-     "notes": "Ask: does the friction force change? Yes, it doubles, but so does the weight."},
-
-    {"type": "pohdi", "id": "tyokalu", "box": "Think about it", "title": "Which tool: equation of motion or work–energy?", "cols": "c46",
-     "left": [{"fig": "kalvo/title", "f": false}],
-     "right": [
-       {"p": "**1.** The normal force of the floor when a lift accelerates", "f": false},
-       {"p": "**Equation of motion**", "f": "1"},
-       {"p": "**2.** The speed of a sled at the foot of a hill", "f": false},
-       {"p": "**Work–energy principle**", "f": "2"},
-       {"p": "**3.** The work done by air resistance in a parachute descent", "f": false},
-       {"p": "**Work–energy principle**", "f": "3"},
-       {"p": "Both start from the **free-body diagram**.", "f": "4"}
-     ],
-     "notes": "Exit: everyone tells a partner one situation and the tool that suits it. In item 3 a justification with the equation of motion is also accepted: $\\qf{F_\\text{d}} = mg$, so $W_\\text{d} = -\\qf{F_\\text{d}} h$."}
-  ]
+     "f": false
+    },
+    {
+     "p": "**C:** the speed is constant, so $\\qa{a} = 0$ and $\\qf{N} = mg$.",
+     "f": "p"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lift",
+     "f": false
+    }
+   ],
+   "notes": "Common mistake: the scale shows more because the lift moves up."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "hissi",
+   "box": "Notes",
+   "title": "In a lift a scale measures the normal force",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Only the weight and the normal force act on the person. The positive direction is **up**.",
+     "f": false
+    },
+    {
+     "math": "\\qf{N} - mg = m\\qa{a}"
+    },
+    {
+     "math": "\\qf{N} = m(g + \\qa{a})",
+     "main": true
+    },
+    {
+     "p": "The scale shows $\\qf{N}$ divided by $9.81\\,\\text{m/s}^2$."
+    },
+    {
+     "p": "The reading depends on the **acceleration**, not on the speed.",
+     "f": "r"
+    },
+    {
+     "p": "$60.0\\,\\text{kg}$, $\\qa{a} = 1.0\\,\\text{m/s}^2$ upward: $\\qf{N} \\approx {n:yd-hissi-N:2}\\,\\text{N}$, reading ${n:yd-hissi-kg:2}\\,\\text{kg}$.",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lift-fbd",
+     "f": false
+    }
+   ],
+   "notes": "In the free-body diagram N is longer than the weight, because the acceleration is upward."
+  },
+  {
+   "type": "tilanne",
+   "id": "kolme-kiihtyvyytta",
+   "box": "Situation",
+   "title": "The same person, three accelerations",
+   "left": [
+    {
+     "fig": "kalvo/lift-three",
+     "f": false
+    },
+    {
+     "p": "**Acceleration up:** the lift starts upwards **or** slows down while going down.",
+     "f": "y"
+    },
+    {
+     "p": "**Acceleration down:** the lift starts downwards **or** slows down while going up.",
+     "f": "a"
+    }
+   ],
+   "notes": "Theory slide. Ask before the reveal: in what kind of motion does the acceleration point up?"
+  },
+  {
+   "type": "pohdi",
+   "id": "jarrutus",
+   "title": "A lift moves up and slows down",
+   "box": "Think about it",
+   "left": [
+    {
+     "p": "A person's mass is $45.0\\,\\text{kg}$. The lift moves up and slows down: the magnitude of the acceleration is $1.40\\,\\text{m/s}^2$. What does the scale show?",
+     "f": false
+    },
+    {
+     "p": "Upward positive: $\\qa{a} = -1.40\\,\\text{m/s}^2$.",
+     "f": "r"
+    },
+    {
+     "math": "\\qf{N} = m(g + \\qa{a})"
+    },
+    {
+     "math": "\\qf{N} = 45.0\\,\\text{kg} \\cdot (9.81 - 1.40)\\,\\text{m/s}^2 \\approx {n:brake_N:3}\\,\\text{N}"
+    },
+    {
+     "answer": "The scale shows ${n:brake_kg:3}\\,\\text{kg}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/brake",
+     "f": false
+    }
+   ],
+   "notes": "Give 3 min to work alone. Reasonableness: the reading is smaller than the mass, because the acceleration is downward."
+  },
+  {
+   "type": "pohdi",
+   "id": "varjo",
+   "box": "Think about it",
+   "title": "Is mechanical energy conserved at terminal velocity?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A skydiver ($80\\,\\text{kg}$) descends $100\\,\\text{m}$ under a parachute at **terminal velocity**.",
+     "f": false
+    },
+    {
+     "p": "$\\qa{a} = 0$, so $\\qf{F_\\text{d}} = mg$.",
+     "f": "a"
+    },
+    {
+     "p": "**It is not conserved:** the kinetic energy does not change, but the potential energy decreases."
+    },
+    {
+     "math": "W_\\text{d} = -\\qf{F_\\text{d}} h = -mgh \\approx -{n:chute_W:2}\\,\\text{kJ}",
+     "f": "w"
+    },
+    {
+     "p": "The energy is changed into motion of the air and finally into internal energy.",
+     "f": "w"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chute",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Both tools: the force from the equation of motion, the change in energy from the work–energy principle."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kitkatyo",
+   "box": "Notes",
+   "title": "Work done by sliding friction",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "On the slope $\\qf{N} = mg\\cos\\alpha$, on the flat $\\qf{N} = mg$.",
+     "f": false
+    },
+    {
+     "math": "W_\\mu = -\\mu m g x",
+     "main": true
+    },
+    {
+     "p": "$x$ is the **horizontal** length of the distance travelled."
+    },
+    {
+     "p": "**Conditions:** straight surface, the same $\\mu$, only the weight and the normal force perpendicular to the surface (the sled is not pulled with a rope)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/friction-work",
+     "f": false
+    }
+   ],
+   "notes": "Show: $\\mu mg\\cos\\alpha \\cdot L = \\mu mg x_1$, because $x_1 = L\\cos\\alpha$."
+  },
+  {
+   "type": "tilanne",
+   "id": "yhta-kauas",
+   "box": "Situation",
+   "title": "Why do the sleds stop equally far away?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "From rest at the top, at height $h$, to the flat. Zero level on the flat:",
+     "f": false
+    },
+    {
+     "math": "mgh - \\mu m g\\,(x_1 + x_2) = 0"
+    },
+    {
+     "math": "x_1 + x_2 = \\frac{h}{\\mu}",
+     "main": true,
+     "f": "r"
+    },
+    {
+     "p": "The angle of inclination does not appear in the result."
+    },
+    {
+     "p": "**Model:** the same $\\mu$, air resistance and the bend at the foot are small, $\\tan\\alpha > \\mu$.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/stops",
+     "f": false
+    }
+   ],
+   "notes": "Theory slide. Return to the prediction from the start. In a sharp bend a real sled stops a little earlier."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Speed of the sled at the foot of the slope",
+   "box": "Example 1",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A child and a sled, together $32.0\\,\\text{kg}$, start from rest at the top of a straight slope.",
+     "f": false
+    },
+    {
+     "p": "The slope is $25.0\\,\\text{m}$ long, the angle of inclination is $20.0^\\circ$ and the coefficient of sliding friction is $0.200$. Air resistance is ignored.",
+     "f": false
+    },
+    {
+     "p": "How large is the speed of the sled at the foot of the slope?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/scene",
+     "f": false
+    }
+   ],
+   "notes": "Give 7 min to work alone: free-body diagram, choice of tool, symbolic solution."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: sled on a slope",
+   "box": "Solution 1",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "Free-body diagram: the normal force does no work"
+    },
+    {
+     "math": "\\qf{N} = mg\\cos\\alpha, \\quad \\qf{F_\\mu} = \\mu mg\\cos\\alpha"
+    },
+    {
+     "h": "Speed asked: work–energy principle, $h = L\\sin\\alpha$"
+    },
+    {
+     "math": "mgL\\sin\\alpha - \\mu mg\\cos\\alpha \\cdot L = \\tfrac12 m\\qv{v}^2"
+    },
+    {
+     "math": "\\qv{v} = \\sqrt{2gL(\\sin\\alpha - \\mu\\cos\\alpha)}",
+     "main": true
+    },
+    {
+     "math": "\\qv{v} = \\sqrt{2 \\cdot 9.81\\,\\tfrac{\\text{m}}{\\text{s}^2} \\cdot 25.0\\,\\text{m}\\,(\\sin 20.0^\\circ - 0.200\\cos 20.0^\\circ)}"
+    },
+    {
+     "answer": "$\\qv{v} \\approx {n:esim-v:3}\\,\\text{m/s}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example-fbd",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: without friction $\\sqrt{2gh} \\approx {n:esim-v-kitkaton:3}\\,\\text{m/s}$, so friction reduces the speed."
+  },
+  {
+   "type": "pohdi",
+   "id": "massa",
+   "box": "Think about it",
+   "title": "Is a heavier sled faster at the foot?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/masses",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The same slope, the same $\\mu$, air resistance is ignored. Explain to a partner.",
+     "f": false
+    },
+    {
+     "p": "**No.** $mgh$, the work done by friction and $\\tfrac12 mv^2$ are all proportional to the mass."
+    },
+    {
+     "p": "The mass cancels."
+    }
+   ],
+   "notes": "Ask: does the friction force change? Yes, it doubles, but so does the weight."
+  },
+  {
+   "type": "pohdi",
+   "id": "tyokalu",
+   "box": "Think about it",
+   "title": "Which tool: equation of motion or work–energy?",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/title",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**1.** The normal force of the floor when a lift accelerates",
+     "f": false
+    },
+    {
+     "p": "**Equation of motion**",
+     "f": "1"
+    },
+    {
+     "p": "**2.** The speed of a sled at the foot of a hill",
+     "f": false
+    },
+    {
+     "p": "**Work–energy principle**",
+     "f": "2"
+    },
+    {
+     "p": "**3.** The work done by air resistance in a parachute descent",
+     "f": false
+    },
+    {
+     "p": "**Work–energy principle**",
+     "f": "3"
+    },
+    {
+     "p": "Both start from the **free-body diagram**.",
+     "f": "4"
+    }
+   ],
+   "notes": "Exit: everyone tells a partner one situation and the tool that suits it. In item 3 a justification with the equation of motion is also accepted: $\\qf{F_\\text{d}} = mg$, so $W_\\text{d} = -\\qf{F_\\text{d}} h$."
+  }
+ ]
 }
