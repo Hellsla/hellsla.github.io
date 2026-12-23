@@ -1,0 +1,455 @@
+{
+ "title": "The electric car and the home electrical system",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 16",
+   "fig": "kalvo/title",
+   "keys": [
+    "Charging time and **efficiency**",
+    "One phase or three",
+    "Main fuse and an **own circuit**"
+   ],
+   "notes": "Ask first: who charges a car at home, and with what? Why should a car not be charged through an extension cord?"
+  },
+  {
+   "type": "tilanne",
+   "id": "ilta",
+   "title": "A winter evening at home",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The car is on the charging station, the $9.0\\,\\text{kW}$ sauna heater is warming up and water is boiling.",
+     "f": false
+    },
+    {
+     "p": "The neighbour charges his car **with an extension cord** from a socket in the garage."
+    },
+    {
+     "p": "**Is the electricity of a home enough for the sauna and charging at the same time?**"
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy6/ev-charging-socket.webp",
+     "alt": "An open charging flap at the front of a white car.",
+     "f": false
+    }
+   ],
+   "notes": "Note down the guesses. Return to them at the end."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "latausaika",
+   "title": "Battery, efficiency and charging time",
+   "left": [
+    {
+     "p": "Energy of the battery",
+     "f": false
+    },
+    {
+     "math": "W = UQ = 400\\,\\text{V} \\cdot 160\\,\\text{Ah} = 64\\,\\text{kWh}",
+     "f": false
+    },
+    {
+     "math": "\\eta = \\frac{W_\\text{battery}}{W_\\text{grid}} < 100\\,\\%",
+     "f": "e"
+    },
+    {
+     "p": "Constant power: $W_\\text{grid} = Pt$"
+    },
+    {
+     "math": "t = \\frac{W_\\text{battery}}{\\eta P}",
+     "main": true
+    },
+    {
+     "p": "The price is paid for the energy taken **from the grid**: $K = aW_\\text{grid}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/flow",
+     "f": "e"
+    }
+   ],
+   "notes": "The efficiency of home charging is typically about 80–95 %. The rest becomes internal energy of the charger, the cables and the battery."
+  },
+  {
+   "type": "tilanne",
+   "id": "kayra",
+   "title": "Power during charging",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A model, not a measurement: a $64\\,\\text{kWh}$ battery, charging starts at $20\\,\\%$.",
+     "f": false
+    },
+    {
+     "p": "In the steady part the shaded area is the energy $Pt$ taken from the grid."
+    },
+    {
+     "p": "After about $90\\,\\%$ the power decreases."
+    },
+    {
+     "p": "$t = \\dfrac{W_\\text{battery}}{\\eta P}$ fits the **steady part**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/curve",
+     "f": false
+    }
+   ],
+   "notes": "Ask: why does the power decrease at the end? The source voltage of the battery grows and the control circuit reduces the current (chapter Batteries and the charging circuit)."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-vaiheet",
+   "title": "One phase or three?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Both stations draw $16\\,\\text{A}$ from every phase they use. How fast does the three-phase one charge the same battery?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-a"
+      },
+      {
+       "fig": "kalvo/opt-b"
+      },
+      {
+       "fig": "kalvo/opt-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** about three times as fast: each phase transfers an equal power."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. The 400 V voltage between the phase conductors is not needed here: B is a typical mistake."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kolmivaihe",
+   "title": "One phase and three phases",
+   "left": [
+    {
+     "p": "Voltage between phase and neutral conductor: $U = 230\\,\\text{V}$",
+     "f": false
+    },
+    {
+     "math": "P = UI \\quad\\text{(one phase)}"
+    },
+    {
+     "math": "P = 3UI \\quad\\text{(three phases)}",
+     "main": true
+    },
+    {
+     "p": "$I$ = current of one phase conductor, the same in each."
+    },
+    {
+     "p": "$16\\,\\text{A}$: about $3.7\\,\\text{kW}$ or about $11\\,\\text{kW}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/three",
+     "f": false
+    }
+   ],
+   "notes": "A sauna heater and a charging station usually use all three phases, a kettle one. The current is obtained from the power: in one phase I = P : U. Assumption: current and voltage are in phase (power factor about 1)."
+  },
+  {
+   "type": "pohdi",
+   "id": "tavat",
+   "title": "Does $40\\,\\text{kWh}$ fit into one night?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$40\\,\\text{kWh}$ has to be stored in the battery. Efficiency: socket $85\\,\\%$, station $90\\,\\%$.",
+     "f": false
+    },
+    {
+     "p": "Guess first, then calculate.",
+     "f": false
+    },
+    {
+     "math": "t = \\frac{W_\\text{battery}}{\\eta P}",
+     "f": "s1"
+    },
+    {
+     "p": "Only with a **three-phase** station does the charging fit into a 10-hour night.",
+     "f": "s4"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/times",
+     "f": false
+    }
+   ],
+   "notes": "Reveal the bars one at a time. Socket: the charging cable usually limits the current to about 8 A, power about 1.8 kW. The 12 h of single-phase charging does not fit into a 10-hour night."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Overnight charging at home",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The energy of the battery is $64\\,\\text{kWh}$. It is charged from $20\\,\\%$ to $80\\,\\%$ with a three-phase station: $16\\,\\text{A}$ in each phase, $230\\,\\text{V}$, $\\eta = 90\\,\\%$, constant power.",
+     "f": false
+    },
+    {
+     "p": "**a)** How long does charging take?",
+     "f": false
+    },
+    {
+     "p": "**b)** How much does it cost when electricity including transmission costs $15\\,\\text{c/kWh}$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: overnight charging",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$W_\\text{battery} = 0.60 \\cdot 64\\,\\text{kWh} = 38.4\\,\\text{kWh}$",
+     "f": false
+    },
+    {
+     "p": "$P = 3UI = {n:ex-P:4}\\,\\text{kW}$",
+     "f": false
+    },
+    {
+     "h": "a) Losses: $\\eta P$ goes into the battery"
+    },
+    {
+     "math": "t = \\frac{W_\\text{battery}}{\\eta P} = \\frac{38.4\\,\\text{kWh}}{0.90 \\cdot {n:ex-P:4}\\,\\text{kW}} \\approx {n:ex-t:3}\\,\\text{h}"
+    },
+    {
+     "h": "b) Price of the energy taken from the grid"
+    },
+    {
+     "math": "K = \\frac{aW_\\text{battery}}{\\eta}"
+    },
+    {
+     "math": "K = \\frac{0.15\\,\\text{€/kWh} \\cdot 38.4\\,\\text{kWh}}{0.90} = {n:ex-K:3}\\,\\text{€}"
+    },
+    {
+     "answer": "about ${n:ex-t:2}\\,\\text{h}$ and ${n:ex-K:2}\\,\\text{€}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/battery",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: about 40 kWh at about 10 kW takes about 4 h. Without losses 3.5 h. 42.7 kWh is taken from the grid."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-sulake",
+   "title": "Heater, kettle and car at once",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "Main fuses $3 \\cdot 25\\,\\text{A}$. On: $9.0\\,\\text{kW}$ heater and $11\\,\\text{kW}$ station (3 phases), $2.0\\,\\text{kW}$ kettle (L1). What happens to the main fuses?",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/f-a"
+      },
+      {
+       "fig": "kalvo/f-b",
+       "right": true
+      },
+      {
+       "fig": "kalvo/f-c"
+      },
+      {
+       "fig": "kalvo/f-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** over $25\\,\\text{A}$ in every phase, so without load management a main fuse may blow."
+    }
+   ],
+   "notes": "Each circuit has its own fuse, but the currents of all circuits pass through the same main fuses."
+  },
+  {
+   "type": "tilanne",
+   "id": "vaiheet",
+   "title": "Currents phase by phase",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Heater $13.0\\,\\text{A}$ and station $16\\,\\text{A}$ in each phase, kettle $8.7\\,\\text{A}$ (L1).",
+     "f": false
+    },
+    {
+     "p": "L1: $37.7\\,\\text{A}$, L2 and L3: $29.0\\,\\text{A}$"
+    },
+    {
+     "p": "**Load management** reduces the charging current: with the heater on, about $12\\,\\text{A}$ is left for the car."
+    },
+    {
+     "p": "With the kettle, only about $3\\,\\text{A}$ is left in L1: charging is interrupted for a moment."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-16/vaiheet",
+     "f": false
+    }
+   ],
+   "notes": "At most about 3 · 230 V · 25 A ≈ 17 kW, and only if the load divides evenly. What decides is the current of each phase. A main fuse does not blow at once from a small overload."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ryhma",
+   "title": "A charging station: own circuit and RCD",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A **fuse** protects the cable. Its size is chosen by the cross-sectional area of the cable.",
+     "f": false
+    },
+    {
+     "p": "Charging is a long, large load: for hours the current is almost the rated current of the fuse. That is why the electrical installation standard requires that every charging point has its **own circuit**, sized for its current."
+    },
+    {
+     "p": "Its own **residual current device** cuts off the current if part of it leaks along another route and the difference is over $30\\,\\text{mA}$."
+    },
+    {
+     "p": "Outdoors the insulation of a cable can be damaged."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/home",
+     "f": false
+    }
+   ],
+   "notes": "The electrical installation standard SFS 6000-7-722 requires an own circuit and a residual current device. The enclosure of an outdoor station has an IP rating, for example IP54."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-teho",
+   "title": "The current doubles. What about the heating power?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "In the same cable the current rises from $5\\,\\text{A}$ to $10\\,\\text{A}$. The heating power $P = RI^2$ is",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/p-a"
+      },
+      {
+       "fig": "kalvo/p-b"
+      },
+      {
+       "fig": "kalvo/p-c",
+       "right": true
+      },
+      {
+       "fig": "kalvo/p-d"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** four times as great, because the power is proportional to the square of the current."
+    }
+   ],
+   "notes": "The current goes along the phase conductor and returns along the neutral conductor, so there is copper twice the length of the cable."
+  },
+  {
+   "type": "pohdi",
+   "id": "jatkojohto",
+   "title": "Why do an extension cord and a loose joint get hot?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A coiled $25\\,\\text{m}$ cord, $1.5\\,\\text{mm}^2$: $R \\approx 0.57\\,\\Omega$. Joint: $0.10\\,\\Omega$. Current $10\\,\\text{A}$.",
+     "f": false
+    },
+    {
+     "math": "P = RI^2",
+     "main": true
+    },
+    {
+     "p": "Reel: $57\\,\\text{W}$. Little heat is transferred from the reel to the surroundings: the insulation ages."
+    },
+    {
+     "p": "Joint: $10\\,\\text{W}$ in a spot the size of a pea."
+    },
+    {
+     "p": "That is why a **charging station** is recommended for regular charging, and an extension cord is not used."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/reel",
+     "f": false
+    }
+   ],
+   "notes": "Ask: which is more dangerous? A loose or oxidised joint is even more dangerous. The power is concentrated in a small spot, and charging lasts for hours."
+  },
+  {
+   "type": "pohdi",
+   "id": "suurempi",
+   "title": "The fuse blows often. Fit a larger one?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A friend suggests: “Let's just put in a bigger fuse.”",
+     "f": false
+    },
+    {
+     "p": "**No.** A fuse protects the cable: it cuts the current before the current heats the cable dangerously."
+    },
+    {
+     "p": "A larger fuse lets through a current that heats the cable more than it can stand, and the insulation can melt or catch fire."
+    },
+    {
+     "p": "The right solution is an **own circuit**, as for a charging station, or **taking turns** between the loads."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/fuse",
+     "f": false
+    }
+   ],
+   "notes": "Return to the opening question: why is the neighbour's extension cord not a good solution, although it works?"
+  }
+ ]
+}

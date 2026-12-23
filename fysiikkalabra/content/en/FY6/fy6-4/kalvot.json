@@ -1,0 +1,451 @@
+{
+ "title": "Resistors in series and in parallel",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 4",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Series connection**: same current $I$",
+    "**Parallel connection**: same voltage $U$",
+    "**Total resistance** $R$"
+   ],
+   "notes": "Reveal the currents one at a time. Ask which resistors are on the same route and which in different branches."
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Why do only the fairy lights go dark?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/fy6-4-hero.webp",
+     "alt": "A winter evening: the string of fairy lights in the window is dark, the floor lamp and the desk lamp are on.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "All the bulbs of an old string of fairy lights go out when one breaks.",
+     "f": false
+    },
+    {
+     "p": "At home the floor lamp stays on even when the desk lamp is switched off."
+    },
+    {
+     "p": "How does the way of connecting matter?"
+    }
+   ],
+   "notes": "Collect the students' explanations. We return to them on the slide where a component breaks."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "In series: how do current and voltage divide?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**A** Same current, larger voltage across resistor $R_1$.",
+     "f": false
+    },
+    {
+     "p": "**B** A larger current through $R_1$, because it is first.",
+     "f": false
+    },
+    {
+     "p": "**C** Same current, $3.0\\,\\text{V}$ across each.",
+     "f": false
+    },
+    {
+     "p": "**D** A larger current through $R_2$, because its resistance is smaller.",
+     "f": false
+    },
+    {
+     "answer": "**A.** Same current ${n:koe1-R2-50-ImA:2}\\,\\text{mA}$; $U_1 = {n:koe1-R2-50-U1:2}\\,\\text{V}$ and $U_2 = {n:koe1-R2-50-U2:2}\\,\\text{V}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/series-q",
+     "f": false
+    }
+   ],
+   "notes": "$R_1$ is first in the direction of the current. Everyone chooses and gives a reason before the reveal. Reason: no charge disappears, and with the same current $U = RI$."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "In series: change only the resistor R₂",
+   "poster": "kalvo/series-q",
+   "notes": "At the start in series, $6.0\\,\\text{V}$, $R_1 = 100\\,\\Omega$ and $R_2 = 50\\,\\Omega$. Change $R_2$: $100\\,\\Omega$ and $200\\,\\Omega$. Ask before each: is the current the same in both resistors, and what is the sum of the voltages?"
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "A second resistor in parallel. Battery current?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "With $R_1$ alone, $60\\,\\text{mA}$ leaves the ideal battery. $R_2 = 100\\,\\Omega$ is connected in parallel with it.",
+     "f": false
+    },
+    {
+     "p": "**A** $30\\,\\text{mA}$: more resistance is added.",
+     "f": false
+    },
+    {
+     "p": "**B** $60\\,\\text{mA}$: the current divides between the branches.",
+     "f": false
+    },
+    {
+     "p": "**C** $120\\,\\text{mA}$: each gets the same current as alone.",
+     "f": false
+    },
+    {
+     "answer": "**C.** $I = I_1 + I_2 = {n:koe2-R2-100-ImA:3}\\,\\text{mA}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/par-q",
+     "f": false
+    }
+   ],
+   "notes": "The battery voltage is across both resistors, so the branch current is $60\\,\\text{mA}$ in each. The total resistance is $50\\,\\Omega$."
+  },
+  {
+   "type": "kokeile",
+   "id": "sim-rinnan",
+   "title": "In parallel: does I₁ change when R₂ changes?",
+   "poster": "kalvo/par-q",
+   "notes": "Choose the connection in parallel and $R_2 = 100\\,\\Omega$. Then try $200\\,\\Omega$ and $50\\,\\Omega$. Follow $I_1$, $I$ and $R$. The next slide collects the model's values."
+  },
+  {
+   "type": "tilanne",
+   "id": "koe2",
+   "title": "In parallel: only R₂ changes",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/branches",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "$6.0\\,\\text{V}$ and $R_1 = 100\\,\\Omega$. The bars show $I_1$ and $I_2$ in milliamperes.",
+     "f": false
+    },
+    {
+     "p": "The branch current $I_1$ **does not change**."
+    },
+    {
+     "p": "The current leaving the battery is $I = I_1 + I_2$."
+    },
+    {
+     "p": "The total resistance is always smaller than the smaller of the resistors."
+    }
+   ],
+   "notes": "The model's values: $R = {n:koe2-R2-200-R:3}\\,\\Omega$, ${n:koe2-R2-100-R:3}\\,\\Omega$ and ${n:koe2-R2-50-R:3}\\,\\Omega$. Collect the results from the simulation on the previous slide."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kytkennat",
+   "title": "Series connection and parallel connection",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Series connection:** resistors one after the other, one route.",
+     "f": "s"
+    },
+    {
+     "p": "Same current $I$, the voltages add up:",
+     "f": "s"
+    },
+    {
+     "math": "U = U_1 + U_2",
+     "f": "s"
+    },
+    {
+     "p": "**Parallel connection:** separate branches between the same two points.",
+     "f": "r"
+    },
+    {
+     "p": "Same voltage $U$, the currents add up:",
+     "f": "r"
+    },
+    {
+     "math": "I = I_1 + I_2",
+     "f": "r"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/both",
+     "f": false
+    }
+   ],
+   "notes": "Ideal battery, the resistance of the wires is ignored."
+  },
+  {
+   "type": "pohdi",
+   "id": "katkos",
+   "title": "One resistor breaks. Where does current still flow?",
+   "left": [
+    {
+     "p": "**Series connection**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/broken-series",
+     "f": false
+    },
+    {
+     "p": "The current stops in the whole circuit. This is how an old **string of fairy lights** goes dark.",
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "p": "**Parallel connection**",
+     "f": false
+    },
+    {
+     "fig": "kalvo/broken-parallel",
+     "f": false
+    },
+    {
+     "p": "The current stops only in that branch. This is how the lamps in **homes** are connected.",
+     "f": "v"
+    }
+   ],
+   "notes": "The resistor stands for a lamp here. The lamps and sockets in homes are connected in parallel: each appliance gets the same mains voltage."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kokonais",
+   "title": "Total resistance",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Total resistance** $R$: the resistance of a single resistor from which the battery gives the same current, $U = RI$.",
+     "f": false
+    },
+    {
+     "p": "In series:"
+    },
+    {
+     "math": "R = R_1 + R_2 + R_3 + \\dots",
+     "main": true
+    },
+    {
+     "p": "In parallel:"
+    },
+    {
+     "math": "\\frac{1}{R} = \\frac{1}{R_1} + \\frac{1}{R_2} + \\frac{1}{R_3} + \\dots",
+     "main": true
+    },
+    {
+     "p": "Two in parallel: $R = \\dfrac{R_1 R_2}{R_1 + R_2}$"
+    },
+    {
+     "p": "The sum is $\\tfrac{1}{R}$: remember to invert."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/replace",
+     "f": false
+    }
+   ],
+   "notes": "Reason for series: $RI = R_1 I + R_2 I$. Parallel: $\\tfrac{U}{R} = \\tfrac{U}{R_1} + \\tfrac{U}{R_2}$. Two equal ones in parallel give half the resistance of one."
+  },
+  {
+   "type": "pohdi",
+   "id": "pienin",
+   "title": "Greater or smaller than 10 Ω?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Resistors of $10\\,\\Omega$ and $1000\\,\\Omega$ are connected in parallel.",
+     "f": false
+    },
+    {
+     "p": "Is the total resistance greater or smaller than $10\\,\\Omega$?",
+     "f": false
+    },
+    {
+     "answer": "**Smaller.** Every branch is a new path."
+    },
+    {
+     "p": "The $R$ of a parallel connection is always smaller than the smallest branch resistance."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/low-high",
+     "f": false
+    }
+   ],
+   "notes": "Calculated, about ${n:low:2}\\,\\Omega$."
+  },
+  {
+   "type": "tilanne",
+   "id": "kuvaaja",
+   "title": "Resistor R₂ changes, R₁ = 100 Ω",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**In series:** $R$ is always over $100\\,\\Omega$.",
+     "f": "a"
+    },
+    {
+     "p": "**In parallel:** $R$ is always smaller than either resistor.",
+     "f": "b"
+    },
+    {
+     "p": "When $R_2 = 100\\,\\Omega$: in series $200\\,\\Omega$, in parallel $50\\,\\Omega$.",
+     "f": "c"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-4/graph",
+     "f": false,
+     "crop": "20 0 580 352"
+    }
+   ],
+   "notes": "Ask first: which curve is the series connection, and why?"
+  },
+  {
+   "type": "muistiinpano",
+   "id": "seka",
+   "title": "Mixed connection: from the inside out",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**1.** Replace the parallel resistors $R_2$ and $R_3$ with a resistor $R_{23}$.",
+     "f": "1"
+    },
+    {
+     "p": "**2.** $R = R_1 + R_{23}$",
+     "f": "2"
+    },
+    {
+     "p": "**3.** Battery current $I = U : R$.",
+     "f": "3"
+    },
+    {
+     "p": "**4.** $U_1 = R_1 I$ and $U_{23} = R_{23} I$.",
+     "f": "4"
+    },
+    {
+     "p": "**5.** $I_2 = U_{23} : R_2$ and $I_3 = U_{23} : R_3$.",
+     "f": "5"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mixed-steps",
+     "f": false
+    }
+   ],
+   "notes": "Check: $I_2 + I_3 = I$ and $U_1 + U_{23} = U$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuluuko",
+   "title": "Through which resistor is the current larger?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Resistors of $10\\,\\Omega$ and $20\\,\\Omega$ are connected in series to a $6.0\\,\\text{V}$ battery.",
+     "f": false
+    },
+    {
+     "answer": "**They are equal:** ${n:virhek-I:2}\\,\\text{A}$ in each."
+    },
+    {
+     "p": "Current is not used up in a resistor. The electrical energy of the charges is transformed into internal energy, which is transferred to the surroundings as heat."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-series",
+     "f": false
+    }
+   ],
+   "notes": "Common misconception: the first resistor would get the most current."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "Mixed connection",
+   "left": [
+    {
+     "p": "Resistor $R_1 = 60\\,\\Omega$ is in series with two parallel resistors, $R_2 = 90\\,\\Omega$ and $R_3 = 45\\,\\Omega$. Battery $9.0\\,\\text{V}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large a current leaves the battery?",
+     "f": false
+    },
+    {
+     "p": "**b)** How large a current flows through resistor $R_2$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example",
+     "f": false
+    }
+   ],
+   "notes": "The battery is considered ideal, and the resistance of the wires is ignored. Let the students mark the parallel part first."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: mixed connection",
+   "left": [
+    {
+     "h": "a) First the parallel part, then the whole connection"
+    },
+    {
+     "math": "R_{23} = \\frac{R_2 R_3}{R_2 + R_3} = \\frac{90\\,\\Omega \\cdot 45\\,\\Omega}{135\\,\\Omega} = {n:ex-R23:2}\\,\\Omega"
+    },
+    {
+     "math": "I = \\frac{U}{R_1 + R_{23}} = \\frac{9.0\\,\\text{V}}{{n:ex-R:2}\\,\\Omega} = {n:ex-I:2}\\,\\text{A}",
+     "main": true
+    },
+    {
+     "h": "b) The voltage of the parallel part is the same across both branches"
+    },
+    {
+     "math": "U_{23} = R_{23} I = {n:ex-U23:2}\\,\\text{V}"
+    },
+    {
+     "math": "I_2 = \\frac{U_{23}}{R_2} = \\frac{{n:ex-U23:2}\\,\\text{V}}{90\\,\\Omega} = {n:ex-I2:2}\\,\\text{A}",
+     "main": true
+    },
+    {
+     "answer": "$I = {n:ex-I:2}\\,\\text{A}$ and $I_2 = {n:ex-I2:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example-i",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $I_3 = {n:ex-I3:2}\\,\\text{A}$ and $I_2 + I_3 = 0.10\\,\\text{A}$; $U_1 = {n:ex-U1:2}\\,\\text{V}$ and $U_1 + U_{23} = 9.0\\,\\text{V}$."
+  }
+ ],
+ "calc": {
+  "low": "10*1000/(10+1000)"
+ }
+}

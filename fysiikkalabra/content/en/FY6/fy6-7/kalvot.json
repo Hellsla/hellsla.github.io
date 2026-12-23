@@ -1,0 +1,487 @@
+{
+ "title": "Electrical energy at home",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 7",
+   "fig": "kalvo/title",
+   "keys": [
+    "Energy is **power times time**",
+    "**The kilowatt-hour** is a unit of energy",
+    "**Electricity bill** and ways to save"
+   ],
+   "notes": "Reveal the concepts one at a time. Ask what unit the electricity bill that comes home uses."
+  },
+  {
+   "type": "tilanne",
+   "id": "ilta",
+   "title": "A winter evening at home",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-7/hero",
+     "crop": "80 30 1070 505",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The sauna stove is heating, the kettle is boiling, the refrigerator is humming and the television is on.",
+     "f": false
+    },
+    {
+     "p": "An electricity bill usually shows no watts at all, but **kilowatt-hours** and their price."
+    },
+    {
+     "p": "**What decides how much a device adds to the electricity bill?**"
+    }
+   ],
+   "notes": "Collect answers on the board. Return to them at the end."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Which uses more electrical energy in a day?",
+   "left": [
+    {
+     "p": "Kettle: $2000\\,\\text{W}$, $12\\,\\text{min}$ in all. Refrigerator compressor: $100\\,\\text{W}$, $8\\,\\text{h}$ in all.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-kettle"
+      },
+      {
+       "fig": "kalvo/opt-fridge",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-equal"
+      },
+      {
+       "fig": "kalvo/opt-unknown"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** refrigerator $0.10\\,\\text{kW} \\cdot 8.0\\,\\text{h} = {n:day-fridge-kWh:2}\\,\\text{kWh}$, kettle $2.0\\,\\text{kW} \\cdot 0.20\\,\\text{h} = {n:day-kettle-kWh:2}\\,\\text{kWh}$."
+    }
+   ],
+   "notes": "A kettle, B refrigerator, C the same, D cannot be compared. Everyone chooses and justifies before the reveal. B is correct: the power is one twentieth, but the time of use forty times as long."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energia",
+   "title": "Power and electrical energy",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Power** tells how fast a device uses energy. **Energy** tells how much.",
+     "f": false
+    },
+    {
+     "p": "When the power stays constant:"
+    },
+    {
+     "math": "E = Pt",
+     "main": true,
+     "f": "e"
+    },
+    {
+     "symbols": [
+      [
+       "$E$",
+       "energy (J, kWh)"
+      ],
+      [
+       "$P$",
+       "power (W, kW)"
+      ],
+      [
+       "$t$",
+       "time (s, h)"
+      ]
+     ],
+     "f": "e"
+    },
+    {
+     "p": "Since $P = UI$, we get $E = UIt$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/area",
+     "crop": "20 30 540 394",
+     "f": "e"
+    }
+   ],
+   "notes": "Watts and seconds give joules, kilowatts and hours give kilowatt-hours."
+  },
+  {
+   "type": "tilanne",
+   "id": "pinta-ala",
+   "title": "Same energy, different power",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/power-time",
+     "crop": "0 20 600 450",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Kettle: $2.0\\,\\text{kW}$ for six minutes.",
+     "f": false
+    },
+    {
+     "p": "Television: $0.10\\,\\text{kW}$ for two hours.",
+     "f": false
+    },
+    {
+     "p": "The energy is the **area** between the graph and the time axis."
+    },
+    {
+     "p": "Each: ${n:kettle-6min-kWh:2}\\,\\text{kWh}$."
+    }
+   ],
+   "notes": "Ask before the last reveal: which area is larger? Calculate both."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kwh",
+   "title": "The kilowatt-hour is a unit of energy",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$1\\,\\text{kWh}$ is the energy that a device working at a power of $1\\,\\text{kW}$ uses in an hour.",
+     "f": false
+    },
+    {
+     "math": "1\\,\\text{kWh} = 1000\\,\\text{W} \\cdot 3600\\,\\text{s}",
+     "f": "m"
+    },
+    {
+     "math": "1\\,\\text{kWh} = 3.6\\,\\text{MJ}",
+     "main": true,
+     "f": "m"
+    },
+    {
+     "p": "Kilowatt **times** hour, not kilowatt per hour."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-7/kwh",
+     "crop": "20 20 570 334",
+     "f": false
+    }
+   ],
+   "notes": "Stop: how many kilowatt-hours is $10.8\\,\\text{MJ}$? Answer $3.0\\,\\text{kWh}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "virta",
+   "title": "How large a current does a kettle draw?",
+   "box": "Consider",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The power of a heating device is $P = UI$.",
+     "f": false
+    },
+    {
+     "math": "I = \\frac{P}{U} = \\frac{2000\\,\\text{W}}{230\\,\\text{V}} \\approx {n:kettle-I:2}\\,\\text{A}"
+    },
+    {
+     "p": "A phone charger draws only a fraction of an ampere."
+    },
+    {
+     "p": "The fuses of a home's circuits limit how many high-power devices can be on at the same time in one circuit."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/socket",
+     "crop": "40 40 550 360",
+     "f": false
+    }
+   ],
+   "notes": "Let students calculate before the reveal. $230\\,\\text{V}$ is the effective value of an alternating voltage. $P = UI$ works when the current and voltage are in phase, as in heating devices."
+  },
+  {
+   "type": "pohdi",
+   "id": "pieni",
+   "title": "Can a low-power device use a lot?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A sauna stove uses in one sauna session as much as a television does in $90$ hours.",
+     "f": false
+    },
+    {
+     "p": "A refrigerator runs around the clock."
+    },
+    {
+     "p": "In standby mode a power of $1\\,\\text{W}$ uses about ${n:standby-1W-year-kWh:1}\\,\\text{kWh}$ a year."
+    },
+    {
+     "p": "The most is used by devices in which **both power and time** are large: electric heating, a water heater and an electric sauna stove."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/sauna-tv",
+     "crop": "10 10 580 480",
+     "f": false
+    }
+   ],
+   "notes": "In heating devices electrical energy becomes internal energy of the resistor, which is transferred as heat to water, air or stones."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lasku",
+   "title": "Electricity bill",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "K = aE + K_\\text{base}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$K$",
+       "total (€)"
+      ],
+      [
+       "$a$",
+       "price (€/kWh)"
+      ],
+      [
+       "$E$",
+       "energy (kWh)"
+      ],
+      [
+       "$K_\\text{base}$",
+       "basic charges (€)"
+      ]
+     ],
+     "f": "k"
+    },
+    {
+     "p": "The price $a$ includes energy and transmission."
+    },
+    {
+     "p": "The energy of the period is the **difference of the readings** of the electricity meter."
+    },
+    {
+     "p": "$18\\,\\text{c/kWh} = 0.18\\,\\text{€/kWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/readings",
+     "crop": "5 10 590 400",
+     "f": false
+    }
+   ],
+   "notes": "Stress: the price is multiplied by the energy, the basic charges are added once."
+  },
+  {
+   "type": "tilanne",
+   "id": "mittari",
+   "title": "An electricity meter counts energy",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/electricity-meter.webp",
+     "alt": "An old black electricity meter on a wall: a number drum, the unit kWh and a spinning disc.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The number drum shows the reading in **kilowatt-hours**.",
+     "f": false
+    },
+    {
+     "p": "The disc spins the faster, the larger the **power** in use in the home."
+    },
+    {
+     "p": "Which one tells about power, which about energy?"
+    }
+   ],
+   "notes": "Answer: the speed of the disc tells about power, the reading of the number drum about energy."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Bathroom underfloor heating",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The power of the underfloor heating is $0.80\\,\\text{kW}$. The thermostat keeps it on for $6\\,\\text{h}\\ 15\\,\\text{min}$ a day on average.",
+     "f": false
+    },
+    {
+     "p": "**a)** How much electrical energy does the heating use in $30$ days?",
+     "f": false
+    },
+    {
+     "p": "**b)** How much does it cost when electricity costs $18\\,\\text{c/kWh}$ including transmission?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/floor",
+     "crop": "0 0 600 416",
+     "f": false
+    }
+   ],
+   "notes": "Let students convert the time into hours themselves before the solution."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: underfloor heating",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$t = 30 \\cdot 6.25\\,\\text{h} = {n:ex-t:4}\\,\\text{h}$"
+    },
+    {
+     "h": "a) Constant power: energy is power times time"
+    },
+    {
+     "math": "E = Pt = 0.80\\,\\text{kW} \\cdot {n:ex-t:4}\\,\\text{h} = {n:ex-E:3}\\,\\text{kWh}"
+    },
+    {
+     "h": "b) The price is multiplied by the energy"
+    },
+    {
+     "math": "K = aE = 0.18\\,\\tfrac{\\text{€}}{\\text{kWh}} \\cdot {n:ex-E:3}\\,\\text{kWh} = {n:ex-cost:2}\\,\\text{€}"
+    },
+    {
+     "answer": "$E \\approx {n:ex-E:2}\\,\\text{kWh}$ and $K \\approx {n:ex-cost:2}\\,\\text{€}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/floor",
+     "crop": "0 0 600 416",
+     "f": false
+    }
+   ],
+   "notes": "$15\\,\\text{min} = 0.25\\,\\text{h}$, not $0.15\\,\\text{h}$. Reasonableness: $5.0\\,\\text{kWh}$ a day, that is about $0.90\\,\\text{€}$, about $27\\,\\text{€}$ a month. The basic charges belong to the bill of the whole home."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Which saves the most energy in a year?",
+   "left": [
+    {
+     "p": "**A** standby off ($3\\,\\text{W}$, $21\\,\\text{h}$ a day), **B** kettle $10\\,\\text{min}$ less a day, **C** five $40\\,\\text{W}$ lamps to $5\\,\\text{W}$ LEDs ($3\\,\\text{h}$ a day), **D** sauna ($6\\,\\text{kW}$, $1.5\\,\\text{h}$) one time a week less.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/save-standby"
+      },
+      {
+       "fig": "kalvo/save-kettle"
+      },
+      {
+       "fig": "kalvo/save-led"
+      },
+      {
+       "fig": "kalvo/save-sauna",
+       "right": true
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**D.** Savings a year: A ${n:save-standby-kWh:2}$, B ${n:save-kettle-kWh:2}$, C ${n:save-led-kWh:2}$ and D ${n:save-sauna-kWh:3}\\,\\text{kWh}$."
+    }
+   ],
+   "notes": "Assumptions of the example data: standby 21 h a day, lamps 3.0 h a day, sauna stove 6.0 kW and 1.5 h, 52 weeks."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "Find the mistake",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A student calculates the energy of a kettle:",
+     "f": false
+    },
+    {
+     "math": "E = 2000\\,\\text{W} \\cdot 15\\,\\text{min} = 30\\,000\\,\\text{kWh}",
+     "f": false
+    },
+    {
+     "p": "What is wrong?",
+     "f": false
+    },
+    {
+     "p": "The units have not been converted:"
+    },
+    {
+     "math": "E = 2.0\\,\\text{kW} \\cdot 0.25\\,\\text{h} = {n:virhe-right:2}\\,\\text{kWh}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/kettle-time",
+     "crop": "20 40 550 370",
+     "f": false
+    }
+   ],
+   "notes": "The order of magnitude reveals the mistake: $30\\,000\\,\\text{kWh}$ is more than a detached house uses in a year."
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "To finish: two questions",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**1.** How many megajoules is $2.0\\,\\text{kWh}$?",
+     "f": false
+    },
+    {
+     "p": "**2.** A $10\\,\\text{W}$ lamp is on for $100\\,\\text{h}$ in all. How many kilowatt-hours does it use?",
+     "f": false
+    },
+    {
+     "p": "**1.** $2.0 \\cdot 3.6\\,\\text{MJ} = {n:exit-1:2}\\,\\text{MJ}$",
+     "f": "v1"
+    },
+    {
+     "p": "**2.** $0.010\\,\\text{kW} \\cdot 100\\,\\text{h} = {n:exit-2:2}\\,\\text{kWh}$",
+     "f": "v2"
+    },
+    {
+     "p": "Why does a bill show kilowatt-hours and not watts?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lamp-meter",
+     "crop": "20 40 550 320",
+     "f": false
+    }
+   ],
+   "notes": "Answers first in the notebook or to a partner. Answer to the last one: the bill charges for energy, which is power times time."
+  }
+ ]
+}

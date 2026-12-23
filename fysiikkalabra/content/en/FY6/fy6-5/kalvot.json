@@ -1,0 +1,466 @@
+{
+ "title": "Kirchhoff's laws and potential",
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 5",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Current law**: junction",
+    "**Potential** $V$",
+    "**Voltage law**: loop"
+   ],
+   "notes": "Reveal the currents one at a time. Ask what happens to the current of the main wire at the junction."
+  },
+  {
+   "type": "tilanne",
+   "id": "miksi",
+   "title": "Why can a bird sit on a high-voltage wire?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/fy6-5-hero.webp",
+     "alt": "Small birds sit in a row on the wire of a high-voltage line.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The wire is bare metal, and a current of hundreds of amperes flows in it.",
+     "f": false
+    },
+    {
+     "p": "Still the birds fly away unharmed."
+    },
+    {
+     "p": "What decides whether current flows through an object?"
+    }
+   ],
+   "notes": "Collect the explanations. Return to them on the bird slide."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "How does the current divide between branches?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**A** $0.30\\,\\text{A}$ into each.",
+     "f": false
+    },
+    {
+     "p": "**B** $0.15\\,\\text{A}$ into each.",
+     "f": false
+    },
+    {
+     "p": "**C** Sum $0.30\\,\\text{A}$, more into the $30\\,\\Omega$ branch.",
+     "f": false
+    },
+    {
+     "p": "**D** Sum $0.30\\,\\text{A}$, more into the $60\\,\\Omega$ branch.",
+     "f": false
+    },
+    {
+     "answer": "**C.** ${n:pred1-I2:2}\\,\\text{A}$ and ${n:pred1-I3:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/junction-q",
+     "f": false,
+     "crop": "0 0 600 330"
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. C is correct: no charge is created, and at the same voltage half the resistance gets twice the current."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "Experiment 1: change only $R_3$",
+   "poster": "fy6-5/circuit",
+   "notes": "$U = 9.0\\,\\text{V}$, $R_1 = 10\\,\\Omega$ and $R_2 = 30\\,\\Omega$ stay constant. Record $I_1$, $I_2$ and $I_3$ when $R_3$ is $30$, $60$ and $120\\,\\Omega$. The model's $I_1$: ${n:koe1-R3-30-I1:2}$, ${n:koe1-R3-60-I1:2}$ and ${n:koe1-R3-120-I1:2}\\,\\text{A}$; $I_2$: ${n:koe1-R3-30-I2:2}$, ${n:koe1-R3-60-I2:2}$ and ${n:koe1-R3-120-I2:2}\\,\\text{A}$; $I_3$: ${n:koe1-R3-30-I3:2}$, ${n:koe1-R3-60-I3:2}$ and ${n:koe1-R3-120-I3:2}\\,\\text{A}$. Each time $I_2 + I_3 = I_1$."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "virtalaki",
+   "title": "Kirchhoff's current law",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Junction**: a point where a wire divides into branches.",
+     "f": false
+    },
+    {
+     "p": "The sum of the currents arriving is equal to the sum of the currents leaving."
+    },
+    {
+     "math": "\\sum I_\\text{in} = \\sum I_\\text{out}",
+     "main": true
+    },
+    {
+     "p": "Two branches: $I_1 = I_2 + I_3$"
+    },
+    {
+     "p": "Reason: charge is neither created nor destroyed."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/junction",
+     "f": false,
+     "crop": "0 0 600 330"
+    }
+   ],
+   "notes": "Add orally: charge does not collect in the wires when the currents stay constant."
+  },
+  {
+   "type": "pohdi",
+   "id": "puolet",
+   "title": "Can the current be 0.50 A in both branches?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A current of $0.80\\,\\text{A}$ arrives at a junction and divides into two branches.",
+     "f": false
+    },
+    {
+     "answer": "**No.**"
+    },
+    {
+     "p": "The currents leaving are together $0.80\\,\\text{A}$, but $0.50\\,\\text{A} + 0.50\\,\\text{A} = 1.00\\,\\text{A}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/junction-080",
+     "f": false
+    }
+   ],
+   "notes": "Ask for a justification using the current law."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuluuko",
+   "title": "What does the second ammeter show?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A lamp and a resistor are connected in series to a battery.",
+     "f": false
+    },
+    {
+     "answer": "**$0.40\\,\\text{A}$**"
+    },
+    {
+     "p": "The lamp and the resistor do not use up current. In them the **potential** decreases, not the current."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/meters",
+     "f": false
+    }
+   ],
+   "notes": "Common misconception: the current would be smaller after the lamp. No charges disappear."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "How does the voltmeter reading change?",
+   "box": "Predict",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The red lead touches the points $A$–$F$.",
+     "f": false
+    },
+    {
+     "p": "**A** Decreases steadily along the wire.",
+     "f": false
+    },
+    {
+     "p": "**B** Changes only at the resistors.",
+     "f": false
+    },
+    {
+     "p": "**C** $9.0\\,\\text{V}$ at every point.",
+     "f": false
+    },
+    {
+     "p": "**D** Zero everywhere except at the positive terminal.",
+     "f": false
+    },
+    {
+     "answer": "**B.** At points of the same wire the reading is the same."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/circuit-q",
+     "f": false,
+     "crop": "0 30 580 374"
+    }
+   ],
+   "notes": "The black lead is on the wire of the negative terminal. B is correct: the resistance of the wire is so small that the potential does not change along it. The model readings are in the figure on the potential slide; the measuring point can be moved in the simulation on the experiment slide."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "potentiaali",
+   "title": "Potential and voltage",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Potential** $V$: the voltage of a point relative to a chosen zero point.",
+     "f": false
+    },
+    {
+     "p": "Voltage is a difference of potentials:"
+    },
+    {
+     "math": "U_{AB} = V_A - V_B",
+     "main": true
+    },
+    {
+     "p": "The resistance of a wire is negligibly small, so the potential is (approximately) the same everywhere in it."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/circuit",
+     "f": false,
+     "crop": "0 0 600 368"
+    }
+   ],
+   "notes": "The zero point is often chosen to be the negative terminal of the voltage source or the earth."
+  },
+  {
+   "type": "tilanne",
+   "id": "nollakohta",
+   "title": "The zero point moves to point B",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Potential can be compared with height.",
+     "f": false
+    },
+    {
+     "p": "Zero point $F$: potentials as above.",
+     "f": "f"
+    },
+    {
+     "p": "Zero point $B$: all decrease by $6.0\\,\\text{V}$.",
+     "f": "b"
+    },
+    {
+     "p": "**The voltages do not change**: $U_{AB} = {n:koe3-UAB:2}\\,\\text{V}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/zero",
+     "f": false
+    }
+   ],
+   "notes": "Ask before the reveal: what is the potential of $A$ when the zero point is $B$? The zero point can be changed in the simulation."
+  },
+  {
+   "type": "pohdi",
+   "id": "kuvaaja",
+   "title": "What do the rise, drop and flat part tell?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The loop is traversed: $F$, source, $A$, $R_1$, $B$, $R_2$, $E$, $F$.",
+     "f": false
+    },
+    {
+     "p": "**Rise:** the source."
+    },
+    {
+     "p": "**Drop:** a resistor, voltage $RI$."
+    },
+    {
+     "p": "**Horizontal:** a wire."
+    },
+    {
+     "p": "At the end we are at the same potential as at the start."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/potential-graph",
+     "f": false,
+     "crop": "30 0 580 345"
+    }
+   ],
+   "notes": "Let pairs interpret the graph before the reveals."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "jannitelaki",
+   "title": "Kirchhoff's voltage law",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Loop**: a closed path that returns to its starting point.",
+     "f": false
+    },
+    {
+     "math": "\\sum \\Delta V = 0",
+     "main": true
+    },
+    {
+     "p": "In the source (from negative to positive terminal): $\\Delta V = +U$"
+    },
+    {
+     "p": "In a resistor in the direction of the current: $\\Delta V = -RI$"
+    },
+    {
+     "p": "Against the current: $\\Delta V = +RI$"
+    },
+    {
+     "p": "In a wire: $\\Delta V = 0$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-5/potential-graph",
+     "f": false,
+     "crop": "30 0 580 345"
+    }
+   ],
+   "notes": "In a one-loop circuit with two resistors: $U = R_1 I + R_2 I$. In the model circuit $9.0\\,\\text{V} = 3.0\\,\\text{V} + 6.0\\,\\text{V}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "kaksi",
+   "title": "Which resistor has the larger voltage?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "In a one-loop circuit $R_1 = 20\\,\\Omega$ and $R_2 = 10\\,\\Omega$.",
+     "f": false
+    },
+    {
+     "p": "How many times larger is the voltage of $R_1$ than the voltage of $R_2$?",
+     "f": false
+    },
+    {
+     "answer": "**Twice** as large."
+    },
+    {
+     "p": "The same current $I$, so $U = RI$ is proportional to the resistance."
+    },
+    {
+     "math": "U = R_1 I + R_2 I"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-series",
+     "f": false
+    }
+   ],
+   "notes": "Apply the voltage law: the voltages together make the source voltage."
+  },
+  {
+   "type": "tilanne",
+   "id": "lintu",
+   "title": "A bird on a wire",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The bird is a **parallel branch** with the piece of wire between its feet.",
+     "f": false
+    },
+    {
+     "p": "The resistance of the piece is negligible, so the voltage is only millivolts."
+    },
+    {
+     "p": "A negligible current flows through the bird."
+    },
+    {
+     "p": "Danger would arise if the bird touched another wire or a pylon at the same time."
+    },
+    {
+     "p": "A person: a high-voltage line must not be approached, because an electric arc can form even without contact."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/bird",
+     "f": false
+    }
+   ],
+   "notes": "With the chapter's values ($4.0\\,\\text{cm}$, $400\\,\\text{A}$, $0.12\\,\\Omega$ per kilometre) the voltage is ${n:siirto:2}\\,\\text{mV}$."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A branching circuit",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Source $12\\,\\text{V}$, $R_1 = 20\\,\\Omega$ and from point $B$ in parallel $R_2 = 60\\,\\Omega$ and $R_3 = 30\\,\\Omega$. The negative terminal is the zero point.",
+     "f": false
+    },
+    {
+     "p": "**a)** What is the potential of point $B$?",
+     "f": false
+    },
+    {
+     "p": "**b)** How large is the current through the resistor $R_3$?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example",
+     "f": false
+    }
+   ],
+   "notes": "The same example is on the chapter page. Let students mark the currents in the figure first."
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: a branching circuit",
+   "left": [
+    {
+     "h": "a) Current $I_1$ and potential $V_B$"
+    },
+    {
+     "math": "\\frac{1}{R_{23}} = \\frac{1}{R_2} + \\frac{1}{R_3} \\;\\Rightarrow\\; R_{23} = {n:ex-R23:2}\\,\\Omega"
+    },
+    {
+     "math": "I_1 = \\frac{U}{R_1 + R_{23}} = \\frac{12\\,\\text{V}}{{n:ex-Rkok:2}\\,\\Omega} = {n:ex-I1:2}\\,\\text{A}"
+    },
+    {
+     "math": "V_B = U - R_1 I_1 = {n:ex-VB:2}\\,\\text{V}",
+     "main": true
+    },
+    {
+     "h": "b) The voltage of $R_3$ is $V_B$"
+    },
+    {
+     "math": "I_3 = \\frac{V_B}{R_3} = \\frac{{n:ex-VB:2}\\,\\text{V}}{30\\,\\Omega} = {n:ex-I3:2}\\,\\text{A}",
+     "main": true
+    },
+    {
+     "answer": "$V_B = {n:ex-VB:2}\\,\\text{V}$ and $I_3 = {n:ex-I3:2}\\,\\text{A}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/example-solved",
+     "f": false
+    }
+   ],
+   "notes": "Substitution: $V_B = 12\\,\\text{V} - 20\\,\\Omega \\cdot {n:ex-I1:2}\\,\\text{A}$. Reasonableness: $I_2 = {n:ex-I2:2}\\,\\text{A}$ and $I_2 + I_3 = {n:ex-check:2}\\,\\text{A} = I_1$. In the loop $12\\,\\text{V} - 6.0\\,\\text{V} - 6.0\\,\\text{V} = 0$.",
+   "cols": "c64"
+  }
+ ]
+}

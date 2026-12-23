@@ -1,0 +1,414 @@
+{
+ "title": "Electric power and resistor heating",
+ "calc": {
+  "ex_EkJ": "(12**2/15+12**2/30)*300/1000",
+  "ratio": "(230**2/900)/0.050"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 6",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Electric power** $P = UI$",
+    "**Joule's law** $P = RI^2$",
+    "Power in **series** and in **parallel**"
+   ],
+   "notes": "Reveal the concepts one at a time. Ask what students remember from the chapter Power."
+  },
+  {
+   "type": "pohdi",
+   "id": "herata",
+   "title": "Why does the wire glow but not the cord?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The resistance wires of a toaster glow red, but the cord stays cool. The **same current** flows through both.",
+     "f": false
+    },
+    {
+     "p": "What decides how much a part of a circuit heats up when a current flows through it?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy6/toaster-glowing.webp",
+     "alt": "A toaster seen from above: orange glowing heating wires.",
+     "f": false
+    }
+   ],
+   "notes": "Collect guesses on the board and do not answer yet. Return to the question on the last slide."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "sahkoteho",
+   "title": "Electric power",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Electric power** tells how many joules of electrical energy are transformed in a component per second.",
+     "f": false
+    },
+    {
+     "math": "P = UI",
+     "main": true
+    },
+    {
+     "p": "$1\\,\\text{W} = 1\\,\\text{J/s} = 1\\,\\text{V} \\cdot 1\\,\\text{A}$"
+    },
+    {
+     "p": "The electrical energy transformed in a time $t$:"
+    },
+    {
+     "math": "E = Pt",
+     "f": "e"
+    },
+    {
+     "symbols": [
+      [
+       "$P$",
+       "power (W)"
+      ],
+      [
+       "$U$",
+       "voltage (V)"
+      ],
+      [
+       "$I$",
+       "current (A)"
+      ],
+      [
+       "$E$",
+       "energy (J)"
+      ]
+     ],
+     "f": "e"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-6/energia",
+     "crop": "6 8 594 320",
+     "f": false
+    }
+   ],
+   "notes": "Voltage: joules per coulomb. Current: coulombs per second. The product is joules per second. The formula holds for any component."
+  },
+  {
+   "type": "pohdi",
+   "id": "kolme",
+   "title": "The current triples. How does the power change?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The resistance of a resistor stays the same, but the current through it triples.",
+     "f": false
+    },
+    {
+     "p": "Ohm's law: $U = RI$. Substitute it into the formula $P = UI$.",
+     "f": false
+    },
+    {
+     "math": "P = UI = RI \\cdot I = RI^2"
+    },
+    {
+     "answer": "The current is squared, so the power grows by a factor of $3^2 = 9$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/triple",
+     "f": false
+    }
+   ],
+   "notes": "Give pairs a minute. Many answer three times: then they forget that the voltage also triples."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "joule",
+   "title": "Joule's law",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "In a resistor electrical energy is transformed into **internal energy**, and the resistor warms up.",
+     "f": false
+    },
+    {
+     "math": "P = RI^2 = \\frac{U^2}{R}",
+     "main": true
+    },
+    {
+     "p": "$RI^2$: when the current is known (series connection)."
+    },
+    {
+     "p": "$\\dfrac{U^2}{R}$: when the voltage is known (parallel connection)."
+    },
+    {
+     "p": "Current doubled, $R$ the same: power becomes **four times** larger."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-6/graph",
+     "crop": "36 0 564 348",
+     "f": false
+    }
+   ],
+   "notes": "Reason: the electric field accelerates electrons, they collide with the ions of the metal and energy passes to the vibrations of the ions. The power marked on a device holds at the rated voltage; at a lower voltage the power of a resistive device is smaller."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste1",
+   "title": "Series: which one heats up faster?",
+   "left": [
+    {
+     "p": "Resistors of $4\\,\\Omega$ and $8\\,\\Omega$ are each in its own glass with the same amount of water at the same temperature. They are connected **in series** to a $12\\,\\text{V}$ source.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-4"
+      },
+      {
+       "fig": "kalvo/opt-8",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-same"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the current is the same, ${n:sarja-I:2}\\,\\text{A}$. Powers ${n:sarja-P1:2}\\,\\text{W}$ and ${n:sarja-P2:2}\\,\\text{W}$: the larger resistance gets the larger power."
+    }
+   ],
+   "notes": "Everyone chooses and justifies before the reveal. Those who chose C see correctly that the current is the same, but the voltages are different."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe1",
+   "title": "Series: follow the powers and temperatures",
+   "poster": "kalvo/series",
+   "notes": "Setup: in series, $U = 12\\,\\text{V}$, $R_1 = 4\\,\\Omega$, $R_2 = 8\\,\\Omega$. Press Start. Then change $R_2$ to $16\\,\\Omega$ and ask for a prediction first. The model ignores heat losses."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste2",
+   "title": "Parallel: which one heats up faster?",
+   "left": [
+    {
+     "p": "The same resistors of $4\\,\\Omega$ and $8\\,\\Omega$ in similar glasses of water are connected **in parallel** to the same $12\\,\\text{V}$ source.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-4",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-8"
+      },
+      {
+       "fig": "kalvo/opt-same"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**A:** the voltage is the same, $12\\,\\text{V}$. Powers ${n:rinnan-P1:2}\\,\\text{W}$ and ${n:rinnan-P2:2}\\,\\text{W}$: the smaller resistance gets the larger power."
+    }
+   ],
+   "notes": "Compare with prediction 1: the same order no longer holds."
+  },
+  {
+   "type": "kokeile",
+   "id": "koe2",
+   "title": "Parallel: choose the connection in parallel",
+   "poster": "kalvo/parallel",
+   "notes": "Change the connection to in parallel and press Start. Compare the power bars and temperatures with the series connection. The powers of the resistors add up to the power of the source."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "jako",
+   "title": "How power is shared",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**In series:** same current, $P = RI^2$. A **larger** resistance gets a larger power.",
+     "f": false
+    },
+    {
+     "p": "**In parallel:** same voltage, $P = \\dfrac{U^2}{R}$. A **smaller** resistance gets a larger power."
+    },
+    {
+     "p": "The powers of the resistors add up to the power of the source $UI$, because energy is conserved."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-6/jako",
+     "crop": "20 0 570 366",
+     "f": false
+    }
+   ],
+   "notes": "Series $4.0 + 8.0 = 12\\,\\text{W}$ and the source $12\\,\\text{V} \\cdot 1.0\\,\\text{A}$. Parallel $36 + 18 = 54\\,\\text{W}$."
+  },
+  {
+   "type": "pohdi",
+   "id": "virhe",
+   "title": "What went wrong?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Resistors of $4\\,\\Omega$ and $8\\,\\Omega$ are in series with a $12\\,\\text{V}$ source. A student calculates the power of the $8\\,\\Omega$ resistor:",
+     "f": false
+    },
+    {
+     "math": "P = \\frac{(12\\,\\text{V})^2}{8\\,\\Omega} = {n:virhe-wrong:2}\\,\\text{W}",
+     "f": false
+    },
+    {
+     "p": "Across the resistor there is only a part of the source voltage, $U_2 = {n:virhe-U2:2}\\,\\text{V}$."
+    },
+    {
+     "math": "P = \\frac{({n:virhe-U2:2}\\,\\text{V})^2}{8\\,\\Omega} = {n:virhe-right:2}\\,\\text{W}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/series-u",
+     "f": false
+    }
+   ],
+   "notes": "Rule: in the formula $U^2 : R$ you substitute the voltage of the very component whose power you are calculating."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "A car's auxiliary heater",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The heater resistors ${R_1 = 15\\,\\Omega}$ and ${R_2 = 30\\,\\Omega}$ are connected in parallel to a $12\\,\\text{V}$ battery.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large is the power of each resistor?",
+     "f": false
+    },
+    {
+     "p": "**b)** How much electrical energy is transformed into internal energy of the resistors in total in $5.0\\,\\text{min}$?",
+     "f": false
+    },
+    {
+     "p": "The resistances of the battery and the wires are ignored.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heater",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk1",
+   "title": "Solution: a car's auxiliary heater",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "a) Same voltage $U$, so $P = U^2 : R$"
+    },
+    {
+     "math": "P_1 = \\frac{U^2}{R_1} = \\frac{(12\\,\\text{V})^2}{15\\,\\Omega} = {n:ex-P1:2}\\,\\text{W}"
+    },
+    {
+     "math": "P_2 = \\frac{U^2}{R_2} = \\frac{(12\\,\\text{V})^2}{30\\,\\Omega} = {n:ex-P2:2}\\,\\text{W}"
+    },
+    {
+     "h": "b) Energy is total power times time"
+    },
+    {
+     "p": "$t = 5.0\\,\\text{min} = 300\\,\\text{s}$"
+    },
+    {
+     "math": "E = (P_1 + P_2)\\,t",
+     "main": true
+    },
+    {
+     "math": "E = {n:ex-P:3}\\,\\text{W} \\cdot 300\\,\\text{s} = 4320\\,\\text{J}"
+    },
+    {
+     "answer": "$P_1 = {n:ex-P1:2}\\,\\text{W}$, $P_2 = {n:ex-P2:2}\\,\\text{W}$ and $E \\approx {n:ex_EkJ:2}\\,\\text{kJ}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/heater-i",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: the current from the battery is $0.80\\,\\text{A} + 0.40\\,\\text{A} = 1.2\\,\\text{A}$, and $12\\,\\text{V} \\cdot 1.2\\,\\text{A} = 14.4\\,\\text{W}$ is the same as the powers together. Half the resistance gets twice the power."
+  },
+  {
+   "type": "tilanne",
+   "id": "tasaantuu",
+   "title": "Heating levels off",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-6/lampo",
+     "crop": "0 0 560 326",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The warmer the resistor is compared with its surroundings, the more heat is transferred from it to the surroundings per second."
+    },
+    {
+     "p": "The temperature levels off when heat is transferred to the surroundings as fast as electrical energy arrives."
+    },
+    {
+     "p": "That is why a resistor has a **maximum permitted power**, for example $0.25\\,\\text{W}$."
+    }
+   ],
+   "notes": "Ask first: why does the temperature not rise without limit? At a larger power the final temperature would rise so high that the resistor would be damaged."
+  },
+  {
+   "type": "tilanne",
+   "id": "paahdin",
+   "title": "The toaster and its cord",
+   "left": [
+    {
+     "p": "The power of the toaster is $900\\,\\text{W}$. The wire and the cord are in series.",
+     "f": false
+    },
+    {
+     "fig": "kalvo/cord",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Cord: $P = 0.050\\,\\Omega \\cdot (3.9\\,\\text{A})^2 \\approx {n:hook-cord-P:1}\\,\\text{W}$, over the whole length of the cord."
+    },
+    {
+     "p": "The power in the wire is **more than a thousand times** larger: $59\\,\\Omega : 0.050\\,\\Omega \\approx {n:ratio:2}$."
+    },
+    {
+     "p": "Same current, $P = RI^2$: a **large resistance** gets a large power. So the wire glows and the cord stays cool."
+    }
+   ],
+   "notes": "Return to the guesses of the second slide. Finally the chapter page's exit ticket: two quick questions."
+  }
+ ]
+}

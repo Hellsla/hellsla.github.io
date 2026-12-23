@@ -1,0 +1,457 @@
+{
+ "title": "Circuit, electric current and voltage",
+ "calc": {
+  "N21": "0.25*720/1.602e-19/1e21"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 1",
+   "fig": "kalvo/title",
+   "keys": [
+    "Closed **electric circuit**",
+    "Electric current $I$",
+    "Voltage $U$"
+   ],
+   "notes": "Ask: why does the lamp light at once, although the electrons move more slowly than a snail? We return to the answer during the lesson."
+  },
+  {
+   "type": "pohdi",
+   "id": "liikkuu",
+   "title": "What moves in the wires, and what is used up from the battery?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The lamp has been on for many evenings, and the batteries have gradually run down.",
+     "f": false
+    },
+    {
+     "p": "**Charge** moves in the wires: in a metal, free electrons."
+    },
+    {
+     "p": "What is used up from the battery is **energy**, not charge."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-1/piiri",
+     "f": false,
+     "crop": "0 0 600 340"
+    }
+   ],
+   "notes": "Collect guesses first and reveal only then. Figure: battery, switch, lamp and wires."
+  },
+  {
+   "type": "pohdi",
+   "id": "johteet",
+   "title": "Conductors and insulators",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "In a **conductor** charges are able to move, in an **insulator** they are not.",
+     "f": false
+    },
+    {
+     "p": "An electrician wears rubber gloves. Why does rubber protect against an electric current?",
+     "f": false
+    },
+    {
+     "p": "Rubber is an insulator: its charges are not able to move, so a current cannot pass through the glove."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-1/johdin",
+     "f": false,
+     "crop": "14 14 572 306"
+    }
+   ],
+   "notes": "Conductor: copper, aluminium and other metals. Insulator: plastic, rubber, glass and dry wood. The figure shows a copper conductor and a plastic insulating sheath."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "virtapiiri",
+   "title": "Electric circuit",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A lamp is lit only when it is part of a closed **electric circuit**.",
+     "f": false
+    },
+    {
+     "p": "A switch opens and closes the circuit."
+    },
+    {
+     "p": "**Conventional direction of current:** in the external circuit from the positive terminal to the negative terminal."
+    },
+    {
+     "p": "In a metal conductor the **electrons** move in the opposite direction."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-1/kaavio",
+     "f": false,
+     "crop": "68 0 522 320"
+    }
+   ],
+   "notes": "A circuit diagram shows which components are connected to each other, not what the devices look like. The conventional direction dates from the time before the electron was discovered."
+  },
+  {
+   "type": "tilanne",
+   "id": "merkit",
+   "title": "Symbols of a circuit diagram",
+   "left": [
+    {
+     "fig": "kalvo/symbols",
+     "f": false
+    }
+   ],
+   "notes": "Wires are drawn as straight horizontal and vertical lines. In a battery the long thin line is the positive terminal and the short thick line the negative terminal."
+  },
+  {
+   "type": "ennusta",
+   "id": "kaavio",
+   "title": "Which circuit diagram shows the circuit?",
+   "left": [
+    {
+     "p": "Two batteries in a row, a lamp and a closed switch.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/loop-open"
+      },
+      {
+       "fig": "kalvo/loop-resistor"
+      },
+      {
+       "fig": "kalvo/loop-right",
+       "right": true
+      },
+      {
+       "fig": "kalvo/loop-one"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** two battery cells, a lamp and a closed switch in the same loop."
+    }
+   ],
+   "notes": "A: the switch is open. B: there is a resistor in place of the lamp. D: only one battery. Give a reason against each wrong one."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Which charge is larger?",
+   "left": [
+    {
+     "p": "Point $A$ is before the lamp and point $B$ after it. We compare the charge that passes in $10\\,\\text{s}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/bars-more-a"
+      },
+      {
+       "fig": "kalvo/bars-equal",
+       "right": true
+      },
+      {
+       "fig": "kalvo/bars-zero"
+      },
+      {
+       "fig": "kalvo/bars-more-b"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** equal charges. Charge is not used up in the lamp; the same charge returns to the battery."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. We measure on the next slide."
+  },
+  {
+   "type": "kokeile",
+   "id": "mittaa",
+   "title": "Measure the charge at points A and B",
+   "poster": "fy6-1/kaavio",
+   "notes": "One lamp, switch closed. Press Measure with one, two and three batteries. The model's values: $Q_A = Q_B = {n:sim-Q-1-1:3}\\,\\text{C}$, ${n:sim-Q-2-1:3}\\,\\text{C}$ and ${n:sim-Q-3-1:3}\\,\\text{C}$. Finally, open the switch."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "virta",
+   "title": "Electric current",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Electric current** tells how large a charge passes through the cross-section of a conductor per unit time.",
+     "f": false
+    },
+    {
+     "math": "I = \\frac{Q}{t}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$I$",
+       "current ($\\text{A}$)"
+      ],
+      [
+       "$Q$",
+       "charge ($\\text{C}$)"
+      ],
+      [
+       "$t$",
+       "time ($\\text{s}$)"
+      ],
+      [
+       "",
+       "$1\\,\\text{A} = 1\\,\\text{C/s}$"
+      ]
+     ],
+     "f": false
+    },
+    {
+     "p": "**Current is not used up in the lamp:** the same current returns to the battery."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy6-1/virta",
+     "f": false,
+     "crop": "14 10 572 300"
+    }
+   ],
+   "notes": "When the current is known, the charge is $Q = It$. Ask: if the current doubles, how does the charge in the same time change? (It doubles.)"
+  },
+  {
+   "type": "pohdi",
+   "id": "heti",
+   "title": "Why does the lamp light at once?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "The electrons move along the wire typically less than a millimetre per second.",
+     "f": false
+    },
+    {
+     "p": "The wires **already** contain free electrons. They start to move everywhere in the circuit at practically the same time."
+    },
+    {
+     "p": "The disturbance propagates in the circuit very quickly but at a **finite** speed."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/spread",
+     "f": false
+    }
+   ],
+   "notes": "The electrons do not have to travel from the battery to the lamp before the lamp lights. In a circuit only a few metres long the delay is so small that the lamp appears to light at once."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "The lamp of a torch",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A current of $0.25\\,\\text{A}$ passes through a torch lamp, and the lamp is lit for $12\\,\\text{min}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How large a charge passes through the lamp?",
+     "f": false
+    },
+    {
+     "p": "**b)** How many electrons is that?",
+     "f": false
+    },
+    {
+     "p": "$e = 1.602 \\cdot 10^{-19}\\,\\text{C}$",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lamp-current",
+     "f": false
+    }
+   ],
+   "notes": "Ask first: what is known, what is asked, which unit must be converted?"
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: the lamp of a torch",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$I = 0.25\\,\\text{A}$, $\\ t = 12\\,\\text{min} = 12 \\cdot 60\\,\\text{s} = {n:ex-t:3}\\,\\text{s}$",
+     "f": false
+    },
+    {
+     "h": "a) Definition of current, the current stays the same"
+    },
+    {
+     "math": "I = \\frac{Q}{t} \\;\\Rightarrow\\; Q = It",
+     "main": true
+    },
+    {
+     "math": "Q = 0.25\\,\\text{A} \\cdot {n:ex-t:3}\\,\\text{s} = {n:ex-Q:3}\\,\\text{C}"
+    },
+    {
+     "h": "b) The magnitude of an electron's charge is $e$"
+    },
+    {
+     "math": "Q = Ne \\;\\Rightarrow\\; N = \\frac{Q}{e}"
+    },
+    {
+     "math": "N = \\frac{{n:ex-Q:3}\\,\\text{C}}{1.602 \\cdot 10^{-19}\\,\\text{C}} \\approx {n:N21:2} \\cdot 10^{21}"
+    },
+    {
+     "answer": "$Q = 1.8 \\cdot 10^{2}\\,\\text{C}$ and $N \\approx {n:N21:2} \\cdot 10^{21}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/lamp-current",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: every second a quarter of a coulomb passes through the lamp, and in $720\\,\\text{s}$ that is $180\\,\\text{C}$. The initial values have two significant figures."
+  },
+  {
+   "type": "kokeile",
+   "id": "toinen",
+   "title": "A second lamp in the same loop: what happens to the current?",
+   "poster": "fy6-1/kaavio",
+   "notes": "Prediction first. The model's values (identical lamps, constant resistance). Two batteries: with one lamp $Q_A = Q_B = {n:sim-Q-2-1:3}\\,\\text{C}$, with two ${n:sim-Q-2-2:3}\\,\\text{C}$ ($10\\,\\text{s}$). The current decreases equally in the whole loop, and both lamps shine more dimly."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "jannite",
+   "title": "Voltage",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Voltage** tells how much energy is transferred per unit of charge between two points.",
+     "f": false
+    },
+    {
+     "math": "U = \\frac{E}{Q}",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$U$",
+       "voltage ($\\text{V}$)"
+      ],
+      [
+       "$E$",
+       "energy ($\\text{J}$)"
+      ],
+      [
+       "$Q$",
+       "charge ($\\text{C}$)"
+      ],
+      [
+       "",
+       "$1\\,\\text{V} = 1\\,\\text{J/C}$"
+      ]
+     ],
+     "f": false
+    },
+    {
+     "p": "$1.5\\,\\text{V}$: every coulomb brings $1.5\\,\\text{J}$ of energy to the lamp (the resistance of the wires and the battery itself is ignored)."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/voltage",
+     "f": false
+    }
+   ],
+   "notes": "The resistance of the wires and the battery itself is ignored. A battery does not give charge to the circuit but energy."
+  },
+  {
+   "type": "pohdi",
+   "id": "paristot",
+   "title": "Which battery transfers more energy?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "A $1.5\\,\\text{V}$ and a $3.0\\,\\text{V}$ battery each move the same charge to a lamp.",
+     "f": false
+    },
+    {
+     "p": "How many times more?",
+     "f": false
+    },
+    {
+     "math": "E = UQ"
+    },
+    {
+     "p": "Same $Q$: the $3.0\\,\\text{V}$ battery transfers **twice** the energy."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/two-batteries",
+     "f": false
+    }
+   ],
+   "notes": "When the charge is the same, the energy is proportional to the voltage."
+  },
+  {
+   "type": "tilanne",
+   "id": "arvot",
+   "title": "Typical values",
+   "cols": "c64",
+   "left": [
+    {
+     "h": "Voltage",
+     "f": false
+    },
+    {
+     "list": [
+      "AA battery $1.5\\,\\text{V}$",
+      "phone battery $3.7\\,\\text{V}$",
+      "car battery $12\\,\\text{V}$"
+     ],
+     "f": false
+    },
+    {
+     "h": "Current",
+     "f": "v"
+    },
+    {
+     "list": [
+      "indicator LED $0.02\\,\\text{A}$",
+      "torch lamp $0.3\\,\\text{A}$",
+      "phone charger $2\\,\\text{A}$"
+     ],
+     "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/everyday",
+     "f": false
+    }
+   ],
+   "notes": "The values are orders of magnitude. Finally: what do voltage and current tell? Why does a lamp not use up current?"
+  }
+ ]
+}

@@ -1,0 +1,478 @@
+{
+ "title": "The capacitor and its energy",
+ "calc": {},
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY6 · chapter 13",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Capacitance** $C$",
+    "**Energy** of a capacitor $W$",
+    "**Dielectric strength** $E_\\text{max}$"
+   ],
+   "notes": "Reveal the field first, then the distance of the plates $d$. Review: the strength of a uniform field is $E = \\tfrac{U}{d}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "herata",
+   "title": "Why does a flash charge for seconds?",
+   "cols": "c64",
+   "left": [
+    {
+     "img": "pics/fy6/fy6-13-hero.webp",
+     "alt": "A camera on a tripod, its flash going off; two batteries beside it.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The flash of a camera needs a few seconds of charging time.",
+     "f": false
+    },
+    {
+     "p": "The flash itself lasts only about a **millisecond**.",
+     "f": false
+    },
+    {
+     "p": "**Where is the energy collected, and why does collecting it take so much longer?**"
+    }
+   ],
+   "notes": "Collect guesses on the board. Return to them in the example: the batteries can deliver only a small power."
+  },
+  {
+   "type": "tilanne",
+   "id": "rakenne",
+   "title": "Two conducting plates with an insulator between",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/structure",
+     "crop": "30 25 560 325",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The source moves electrons along the wires from one plate to the other."
+    },
+    {
+     "p": "The charges of the plates are $+Q$ and $-Q$."
+    },
+    {
+     "p": "The charges **do not pass through the insulator**."
+    },
+    {
+     "p": "Between the plates there is a uniform field, $E = \\dfrac{U}{d}$."
+    }
+   ],
+   "notes": "Electrons leave the plate connected to the positive terminal, and the same number of extra electrons arrives at the plate connected to the negative terminal."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kapasitanssi",
+   "title": "Capacitor and capacitance",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "A **capacitor** is two conducting bodies with an **insulator** between them.",
+     "f": false
+    },
+    {
+     "p": "The charge is directly proportional to the voltage."
+    },
+    {
+     "math": "C = \\frac{Q}{U}",
+     "main": true,
+     "f": "k"
+    },
+    {
+     "symbols": [
+      [
+       "$C$",
+       "capacitance ($\\text{F}$)"
+      ],
+      [
+       "$Q$",
+       "charge ($\\text{C}$)"
+      ],
+      [
+       "$U$",
+       "voltage ($\\text{V}$)"
+      ]
+     ],
+     "f": "k"
+    },
+    {
+     "p": "$1\\,\\text{F} = 1\\,\\tfrac{\\text{C}}{\\text{V}}$. $C$ does not depend on the voltage or on the charge."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/double",
+     "f": false
+    }
+   ],
+   "notes": "$Q$ is the magnitude of the charge of one plate. The total charge of a capacitor is zero. Ordinary capacitances are micro-, nano- or picofarads: $470\\,\\mu\\text{F} = 470 \\cdot 10^{-6}\\,\\text{F}$."
+  },
+  {
+   "type": "tilanne",
+   "id": "lataus",
+   "title": "Charging and discharging through a resistor",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-13/lataus",
+     "crop": "30 6 530 408",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "**Charging:** at the start the current is greatest, and it decreases to zero."
+    },
+    {
+     "p": "The voltage $U_C$ of the capacitor grows towards the voltage $U_0$ of the source."
+    },
+    {
+     "p": "**Discharging:** the current is greatest at the start and passes in the **opposite direction**."
+    },
+    {
+     "p": "Greater resistance: slower charging and discharging."
+    }
+   ],
+   "notes": "Ask before revealing: what is $U_C$ right at the start of charging? (Zero, the whole voltage of the source is across the resistor.) Current passes only in the wires, not through the insulator."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "levy",
+   "title": "The parallel-plate capacitor",
+   "cols": "c64",
+   "left": [
+    {
+     "math": "C = \\frac{\\varepsilon_0 \\varepsilon_\\text{r} A}{d}",
+     "main": true,
+     "f": false
+    },
+    {
+     "symbols": [
+      [
+       "$A$",
+       "area of a plate ($\\text{m}^2$)"
+      ],
+      [
+       "$d$",
+       "distance of the plates ($\\text{m}$)"
+      ],
+      [
+       "$\\varepsilon_0$",
+       "electric constant $8.854 \\cdot 10^{-12}\\,\\text{F/m}$"
+      ],
+      [
+       "$\\varepsilon_\\text{r}$",
+       "relative permittivity of the dielectric"
+      ]
+     ]
+    },
+    {
+     "p": "Large plates, a small distance and a dielectric **increase** the capacitance."
+    },
+    {
+     "p": "Holds when $d$ is small compared with the size of the plates and the dielectric fills the space between them."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/plates",
+     "f": false
+    }
+   ],
+   "notes": "Justify: larger plates have room for more charge at the same field. When the plates are closer, the same voltage produces a stronger field, which requires more charge."
+  },
+  {
+   "type": "tilanne",
+   "id": "eriste",
+   "title": "The dielectric becomes polarised",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "fy6-13/eriste",
+     "crop": "30 5 545 345",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "The electrons of the molecules shift slightly towards the positive plate."
+    },
+    {
+     "p": "The surface charges weaken the field."
+    },
+    {
+     "p": "With the same charge the voltage is smaller, so $C$ is **greater**."
+    },
+    {
+     "p": "$\\varepsilon_\\text{r}$: air $1.0$, Teflon $2.1$, paper $3.7$, glass $5.6$."
+    }
+   ],
+   "notes": "The values in the table are approximate. $\\varepsilon_\\text{r}$ tells how many times the dielectric multiplies the capacitance compared with vacuum."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-u",
+   "title": "The source is disconnected and the space between the plates is filled with glass. How does the voltage change?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "A capacitor with air between the plates is charged to a voltage of $1.0\\,\\text{kV}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/u-up"
+      },
+      {
+       "fig": "kalvo/u-down",
+       "right": true
+      },
+      {
+       "fig": "kalvo/u-same"
+      },
+      {
+       "fig": "kalvo/u-zero"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** the charge stays the same and the capacitance increases, so $U = \\tfrac{Q}{C}$ drops to about ${n:koe3-lasi-U:2}\\,\\text{kV}$."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. Next, check with the simulation."
+  },
+  {
+   "type": "kokeile",
+   "id": "simu",
+   "title": "Test: distance, area and dielectric",
+   "poster": "fy6-13/eriste",
+   "notes": "First with the source connected: change only the distance $d$, then the area $A$. Then test the prediction: $U_0 = 1.0\\,\\text{kV}$, air, disconnect the source and change the dielectric to glass: $Q$ stays, $U$ decreases. When connected, $U$ stays and $Q$ increases."
+  },
+  {
+   "type": "tilanne",
+   "id": "kytketty",
+   "title": "Source connected or disconnected?",
+   "cols": "c64",
+   "left": [
+    {
+     "fig": "kalvo/switch",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "A dielectric plate fills the space between the plates, and $C$ becomes $\\varepsilon_\\text{r}$ times as large.",
+     "f": false
+    },
+    {
+     "p": "**Connected:** $U$ the same, $Q$ increases, $W$ increases."
+    },
+    {
+     "p": "**Disconnected:** $Q$ the same, $U$ decreases, $W$ decreases."
+    }
+   ],
+   "notes": "The charge of a disconnected capacitor cannot change. The field pulls the dielectric plate between the plates and does work."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-w",
+   "title": "The voltage is doubled. How does the energy change?",
+   "box": "Predict",
+   "left": [
+    {
+     "p": "The voltage of the source of a connected capacitor is raised from $0.50\\,\\text{kV}$ to $1.0\\,\\text{kV}$.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/e-two"
+      },
+      {
+       "fig": "kalvo/e-same"
+      },
+      {
+       "fig": "kalvo/e-four",
+       "right": true
+      },
+      {
+       "fig": "kalvo/e-half"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**C:** both $Q$ and $U$ double: the energy ${n:koe1-U0.5-W:2}\\,\\mu\\text{J} \\to {n:koe1-U1.0-W:2}\\,\\mu\\text{J}$."
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason. The justification appears on the next slide."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "energia",
+   "title": "The energy of a capacitor",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "W = \\tfrac{1}{2} Q U = \\tfrac{1}{2} C U^2",
+     "main": true,
+     "f": false
+    },
+    {
+     "p": "$W$ is the energy ($\\text{J}$). It is in the **electric field** between the plates."
+    },
+    {
+     "p": "The average voltage in charging is $\\tfrac{U}{2}$: the area of the triangle."
+    },
+    {
+     "p": "When an empty capacitor is charged from a constant-voltage source through a resistor, the source delivers the energy $QU$, and **half** of it is stored in the capacitor."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "notes": "The other half becomes internal energy of the wires and resistors, which is transferred to the surroundings as heat. The half is the result of this charging model, not a general law. Substitute $Q = CU$."
+  },
+  {
+   "type": "tilanne",
+   "id": "lapilyonti",
+   "title": "Dielectric strength",
+   "cols": "c46",
+   "left": [
+    {
+     "fig": "kalvo/breakdown",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "p": "Too strong a field: the insulator starts to conduct and a spark discharges."
+    },
+    {
+     "math": "U_\\text{max} = E_\\text{max} d",
+     "main": true
+    },
+    {
+     "p": "$E_\\text{max}$: air $3\\,\\text{MV/m}$, paper $16\\,\\text{MV/m}$."
+    },
+    {
+     "p": "**A large capacitor can be dangerous even in a disconnected device.**"
+    }
+   ],
+   "notes": "Example: a layer of paper $0.010\\,\\text{mm}$ thick withstands about ${n:paper-Umax-V:3}\\,\\text{V}$. An opened device is not touched until the capacitors have been discharged."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim",
+   "title": "A camera flash unit",
+   "box": "Example",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "The capacitance of the capacitor of a flash unit is $150\\,\\mu\\text{F}$, and it is charged to a voltage of $300\\,\\text{V}$. The flash lasts $1.0\\,\\text{ms}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** How much energy is stored in the capacitor?",
+     "f": false
+    },
+    {
+     "p": "**b)** How large is the average power during the flash?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy6/fy6-13-hero.webp",
+     "alt": "A camera flash going off.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "pen": true,
+   "id": "ratk",
+   "title": "Solution: a camera flash unit",
+   "box": "Solution",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$C = 150 \\cdot 10^{-6}\\,\\text{F}$, $U = 300\\,\\text{V}$, $t = 1.0 \\cdot 10^{-3}\\,\\text{s}$",
+     "f": false
+    },
+    {
+     "h": "a) Energy from capacitance and voltage"
+    },
+    {
+     "math": "W = \\tfrac{1}{2} C U^2",
+     "main": true
+    },
+    {
+     "math": "W = \\tfrac{1}{2} \\cdot 150 \\cdot 10^{-6}\\,\\text{F} \\cdot (300\\,\\text{V})^2 = {n:ex-W:3}\\,\\text{J}"
+    },
+    {
+     "h": "b) The same energy is released in time $t$"
+    },
+    {
+     "math": "P = \\frac{W}{t} = \\frac{{n:ex-W:3}\\,\\text{J}}{1.0 \\cdot 10^{-3}\\,\\text{s}} = {n:ex-P:3}\\,\\text{W}"
+    },
+    {
+     "answer": "$W \\approx {n:ex-W:3}\\,\\text{J}$ and $P \\approx {n:ex-P-kW:2}\\,\\text{kW}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/energy",
+     "f": false
+    }
+   ],
+   "notes": "Reasonableness: $Q = CU = {n:ex-Q:2}\\,\\text{C}$ and $\\tfrac{1}{2} Q U$ gives the same. If the power in charging is about $2\\,\\text{W}$, charging takes at least ${n:ex-charge-2W:2}\\,\\text{s}$: the answer to the opening question."
+  },
+  {
+   "type": "pohdi",
+   "id": "varattu",
+   "title": "Is a charged capacitor electrically charged? Who is right?",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "**Aino:** yes, it is full of charge.",
+     "f": false
+    },
+    {
+     "p": "**Bea:** the total charge is zero, but there is energy in it.",
+     "f": false
+    },
+    {
+     "p": "**Cem:** current passes through it, so no charge stays in it.",
+     "f": false
+    },
+    {
+     "p": "**Bea.** The source only moves charge from one plate to the other: $+Q$ and $-Q$. Charge does not pass through the insulator.",
+     "f": "a"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/neutral",
+     "f": false
+    }
+   ],
+   "notes": "Everyone chooses and gives a reason before the reveal. Also ask: does $C$ grow when the voltage grows? (No.)"
+  }
+ ]
+}
