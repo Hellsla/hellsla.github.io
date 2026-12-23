@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 71200cecd1876e3e
+CONTENT-HASH: 084b999868939624
 
 ## Blocking
+None.
 
 ## Polish
+1. solutions.md, s2 d, and the answer in tasks.json: 4190 · 17 : (2.26 · 10^6) = 0.03152, which rounds to 0.032, not 0.031. The final answer (about 3 %) and the tolerance are unaffected. The same value is in the easy Finnish version.
+2. solutions.md, s3 c: the bracket is broken in "(part d) estimates the effect of warming)".
+3. solutions.md, s3 d: the conclusion ("The calculated time is a rough estimate...") has run into the last bullet, about temperature. It should be a paragraph of its own.
 
 ## Checked
-- The only change since the previous PASS is the list of values in the intro (4190 J/(kg·K), 2260 kJ/kg, 1000 kg/m³, 9.81 m/s²). They are the values the solutions and answers.py use, and they give away no model.
-- Every number recomputed in one script: s1 237 W, η 0.594, 118.7 W; s2 117.0 °C, 0.127 kg, 3.15 %; s3 248.15 kPa, 10.3 cm³, 14.7 l, 36.3 min, 89 min at the surface. Each matches.
-- s1: the start slope and the 40–60 min chord are the right parts of the graph, and the directions of the assumptions in e are right.
-- s2: total pressure under the valve, potatoes already warm, and only steam under the lid are stated in the task. The effect of r at 117 °C is stated correctly.
-- s3: bubble at water temperature, lungs at body temperature, equal temperatures in c stated in the task; d gives the 37 °C/6 °C effect (about 10 %) in the right direction.
-- Points equal their criteria: 15 + 15 + 15. Tolerances accept the rounded answers.
-- Safety wording follows the guardrails (never hold your breath; open the cooker only after the pressure has dropped).
-- s1 says its data comes from a model, and s2 that its values come from data books. The scope is FY3 only.
+- The only change since the version passed before is the reasonableness of s2 a: the temperature lies between the table values as the pressure lies relative to the two table pressures. Right: both are 40 % of the way.
+- One script recomputed every number again. s1: 237 W, 0.594, loss 118.7 W, balance about 60 K above the air. s2: 117.0 °C, 0.127 kg, 3.15 %, about 70 l of steam; with r at 117 °C 0.130 kg. s3: 248.15 kPa, 10.3 cm³, 14.7 l, 725 l, 36.3 min, 89 min at the surface, 37 °C/6 °C ratio 1.11.
+- Points equal their criteria (15 + 15 + 15). The assumptions the solutions use are stated in the tasks.
+- Safety wording follows the guardrails. The scope is FY3 only. The model-made data of s1 is declared.
 - The hash was the same at the start and the end.
