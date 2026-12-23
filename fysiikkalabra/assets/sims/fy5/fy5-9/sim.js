@@ -182,7 +182,7 @@ new p5((p) => {
     p.noFill(); p.stroke(...INKC); p.strokeWeight(2 * U); p.rect(left, ty - bh, bw, bh, 4 * U);
     const vm = per.vmax || 1, Lmax = 70 * U, top = ty - bh;
     const LF = -x / P_.A * Lmax, LV = v / vm * Lmax;                                                 // F and a ∝ −x, v relative to v_max
-    arrowRow(cx, top + 4 * U, LF, RED, 4 * U, '$\\overline{F}$');   // F starts in the block (teacher B 815)
+    arrowRow(cx, top - 14 * U, LF, RED, 4 * U, '$\\overline{F}$');
     arrowRow(cx, top - 38 * U, LF, ORANGE, 2.6 * U, '$\\overline{a}$');
     arrowRow(cx, top - 62 * U, LV, BLUE, 2.6 * U, '$\\overline{v}$');
   }

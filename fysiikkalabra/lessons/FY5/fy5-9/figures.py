@@ -50,8 +50,8 @@ def spring():
         if kind != "tasa":
             f.tex(xb, y + 26, name, "middle")
         if kind == "ääri":
-            f.arrow(xb, top - 1, xb - 92, top - 1, FORCE, 4, 16)
-            f.tex(xb - 100, top - 1, r"\overline{F}", "end", FORCE)
+            f.arrow(xb, top - 14, xb - 92, top - 14, FORCE, 4, 16)
+            f.tex(xb - 100, top - 14, r"\overline{F}", "end", FORCE)
             thin(f, xb, top - 44, xb - 92, top - 44, ACCEL)
             f.tex(xb - 100, top - 44, r"\overline{a}", "end", ACCEL)
             f.tex(xb + 34, y - 22, r"v = 0", "start")
@@ -60,8 +60,8 @@ def spring():
             f.tex(xb - 118, top - 14, r"\overline{v}", "end", VELOCITY)
             f.tex(xb + 34, y - 22, r"F = 0,\ a = 0", "start")
         else:
-            f.arrow(xb, top - 1, xb + 92, top - 1, FORCE, 4, 16)
-            f.tex(xb + 100, top - 1, r"\overline{F}", "start", FORCE)
+            f.arrow(xb, top - 14, xb + 92, top - 14, FORCE, 4, 16)
+            f.tex(xb + 100, top - 14, r"\overline{F}", "start", FORCE)
             thin(f, xb, top - 44, xb + 92, top - 44, ACCEL)
             f.tex(xb + 100, top - 44, r"\overline{a}", "start", ACCEL)
             f.tex(xb - 40, top - 14, r"v = 0", "end")
