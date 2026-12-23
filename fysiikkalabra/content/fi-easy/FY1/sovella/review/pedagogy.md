@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: cbfaa47f63e3946a
+CONTENT-HASH: ba50dc23ba762251
 
 ## Blocking
 None.
@@ -8,4 +8,8 @@ None.
 None.
 
 ## Checked
-Delta review of the fy1-s2 a point-3 wording fix in solutions.md. The wording now treats half the range as a simple, cautious uncertainty estimate for single readings and says the mean's own uncertainty is usually smaller (about 0,03 s for five repeats). The conclusion holds either way: the 0,03 s difference is not clearly larger than the uncertainty. This agrees with the task rubric (uncertainty detail, experiment criterion) and with the "Hyväksytään myös" note on the standard error of the mean. The figures check: means 2,37 s and 2,40 s, uncertainties 0,08 s and 0,07 s, and the intervals overlap. The reasonableness line ties the spread to hand-timing reaction time. Language is clear and suits a first course. Nothing else in the packet changed.
+- Delta edellisestä PASS-raportista: johdannon lause järkevyysarviosta ja fy1-s1 c:n ratkaisun sovitusluvut.
+- Lause on lyhyt ja selvä eikä paljasta mallia.
+- s1 c:n sovitusluvut (0,800 ja 0,799 m/s) vastaavat answers.py:tä ja a-kohtaa, jossa lattiapisteet alkavat hetkestä 0,4 s.
+- Tehtävät, rubriikit, kattavuus ja työmäärä ennallaan.
+- Deterministinen tarkistus OK; tiiviste alussa ja lopussa ba50dc23ba762251.
