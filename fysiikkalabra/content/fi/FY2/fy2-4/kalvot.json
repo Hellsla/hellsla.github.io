@@ -33,7 +33,8 @@
    "right": [
     {
      "fig": "fy2-4/hero",
-     "f": false
+     "f": false,
+     "crop": "170 40 420 540"
     }
    ]
   },
@@ -62,7 +63,8 @@
      "fig": "kalvo/lamp",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "pohdi",
@@ -171,7 +173,8 @@
      "f": false
     }
    ],
-   "cols": "c64"
+   "cols": "c64",
+   "pen": true
   },
   {
    "type": "muistiinpano",
@@ -206,7 +209,8 @@
      "f": false
     }
    ],
-   "cols": "c64"
+   "cols": "c64",
+   "pen": true
   },
   {
    "type": "tilanne",
@@ -273,7 +277,8 @@
      "fig": "kalvo/kettle",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -309,7 +314,8 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: $324 + 36 = 360\\,\\text{kJ}$."
+   "notes": "Järkevyys: $324 + 36 = 360\\,\\text{kJ}$.",
+   "pen": true
   },
   {
    "type": "esimerkki",
@@ -336,7 +342,8 @@
      "fig": "kalvo/drill",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -375,7 +382,8 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: otettu energia on suurempi kuin hyöty, häviöt viidesosa."
+   "notes": "Järkevyys: otettu energia on suurempi kuin hyöty, häviöt viidesosa.",
+   "pen": false
   },
   {
    "type": "muistiinpano",
@@ -399,7 +407,8 @@
      "f": false
     }
    ],
-   "cols": "c64"
+   "cols": "c64",
+   "pen": false
   }
  ]
 }

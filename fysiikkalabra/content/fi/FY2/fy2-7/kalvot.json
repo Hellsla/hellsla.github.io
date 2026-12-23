@@ -35,7 +35,8 @@
    "right": [
     {
      "fig": "fy2-7/hero",
-     "f": false
+     "f": false,
+     "crop": "640 180 560 420"
     }
    ]
   },
@@ -64,7 +65,8 @@
      "fig": "fy2-7/grid",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ennusta",
@@ -123,7 +125,8 @@
      "alt": "Muuntaja sähköasemalla.",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "tilanne",
@@ -173,7 +176,8 @@
      "fig": "fy2-7/district",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "muistiinpano",
@@ -206,7 +210,8 @@
      "f": false
     }
    ],
-   "notes": "Sähkön häviöosuudessa lähtevänä energiana käytetään sähkön kulutusta."
+   "notes": "Sähkön häviöosuudessa lähtevänä energiana käytetään sähkön kulutusta.",
+   "pen": true
   },
   {
    "type": "tilanne",
@@ -296,7 +301,8 @@
      "fig": "fy2-7/storage",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "esimerkki",
@@ -321,7 +327,8 @@
      "fig": "kalvo/heat",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -357,7 +364,8 @@
      "fig": "kalvo/heat-end",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "esimerkki",
@@ -382,7 +390,8 @@
      "fig": "kalvo/block",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -422,7 +431,8 @@
      "fig": "kalvo/block-end",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   }
  ]
 }

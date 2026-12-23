@@ -32,7 +32,8 @@
    "right": [
     {
      "fig": "fy2-8/hero",
-     "f": false
+     "f": false,
+     "crop": "0 20 580 540"
     }
    ]
   },
@@ -61,7 +62,8 @@
      "fig": "kalvo/greenhouse",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "ennusta",
@@ -129,7 +131,8 @@
      "alt": "Maailmankartta: vuoden 2025 lämpötilapoikkeama.",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "muistiinpano",
@@ -160,7 +163,8 @@
      "fig": "kalvo/burning",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ennusta",
@@ -224,7 +228,8 @@
      "fig": "fy2-8/hero",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "tilanne",
@@ -292,7 +297,8 @@
      "fig": "kalvo/mass-eq",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "pohdi",
@@ -341,7 +347,8 @@
      "fig": "kalvo/family",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -377,7 +384,8 @@
      "fig": "kalvo/family-end",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "esimerkki",
@@ -402,7 +410,8 @@
      "fig": "kalvo/hall",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -440,7 +449,8 @@
      "fig": "kalvo/hall-end",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   }
  ]
 }

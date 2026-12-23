@@ -80,7 +80,8 @@
      "f": false
     }
    ],
-   "notes": "Epätasaisella muuntumisella kaava antaa keskitehon."
+   "notes": "Epätasaisella muuntumisella kaava antaa keskitehon.",
+   "pen": true
   },
   {
    "type": "ennusta",
@@ -143,7 +144,8 @@
      "f": false
     }
    ],
-   "notes": "Vedenkeittimen suoralla energia kasvaa $40\\,\\text{kJ}$ ajassa $20\\,\\text{s}$."
+   "notes": "Vedenkeittimen suoralla energia kasvaa $40\\,\\text{kJ}$ ajassa $20\\,\\text{s}$.",
+   "pen": false
   },
   {
    "type": "muistiinpano",
@@ -178,7 +180,8 @@
      "f": false
     }
    ],
-   "cols": "c64"
+   "cols": "c64",
+   "pen": true
   },
   {
    "type": "muistiinpano",
@@ -206,7 +209,8 @@
      "f": false
     }
    ],
-   "cols": "c64"
+   "cols": "c64",
+   "pen": true
   },
   {
    "type": "tilanne",
@@ -254,7 +258,8 @@
      "fig": "kalvo/tv",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -290,7 +295,8 @@
      "f": false
     }
    ],
-   "cols": "c64"
+   "cols": "c64",
+   "pen": true
   },
   {
    "type": "esimerkki",
@@ -317,7 +323,8 @@
      "fig": "kalvo/coffee",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -353,7 +360,8 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: $900\\,\\text{W}$ noin neljä tuntia on vajaa $4\\,\\text{kWh}$."
+   "notes": "Järkevyys: $900\\,\\text{W}$ noin neljä tuntia on vajaa $4\\,\\text{kWh}$.",
+   "pen": false
   },
   {
    "type": "muistiinpano",
@@ -379,7 +387,8 @@
      "fig": "kalvo/compare"
     }
    ],
-   "cols": "c64"
+   "cols": "c64",
+   "pen": false
   }
  ]
 }

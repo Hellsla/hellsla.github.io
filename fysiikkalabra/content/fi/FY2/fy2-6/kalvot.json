@@ -37,7 +37,8 @@
    "right": [
     {
      "fig": "fy2-6/hero",
-     "f": false
+     "f": false,
+     "crop": "420 0 520 450"
     }
    ]
   },
@@ -63,7 +64,8 @@
      "fig": "fy2-6/plants",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "muistiinpano",
@@ -91,7 +93,8 @@
      "alt": "Tuulivoimaloita meren rannalla.",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "muistiinpano",
@@ -122,7 +125,8 @@
      "alt": "Olkiluodon ydinvoimalaitos.",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ennusta",
@@ -230,7 +234,8 @@
      "fig": "kalvo/area",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "muistiinpano",
@@ -264,7 +269,8 @@
      "fig": "kalvo/average",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "tilanne",
@@ -340,7 +346,8 @@
      "fig": "kalvo/turbine",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -380,7 +387,8 @@
      "fig": "kalvo/turbine-end",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "esimerkki",
@@ -405,7 +413,8 @@
      "fig": "kalvo/solar",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -444,7 +453,8 @@
      "fig": "kalvo/solar-end",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "pohdi",

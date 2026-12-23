@@ -34,7 +34,8 @@
    "right": [
     {
      "fig": "fy2-5/hero",
-     "f": false
+     "f": false,
+     "crop": "60 130 560 420"
     }
    ]
   },
@@ -64,7 +65,8 @@
      "alt": "Takassa palaa halkoja.",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ennusta",
@@ -142,7 +144,8 @@
      "f": false
     }
    ],
-   "notes": "Taulukon arvot ovat tehollisia, pyöristettyjä lämpöarvoja."
+   "notes": "Taulukon arvot ovat tehollisia, pyöristettyjä lämpöarvoja.",
+   "pen": true
   },
   {
    "type": "pohdi",
@@ -194,7 +197,8 @@
      "fig": "kalvo/label",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "muistiinpano",
@@ -218,7 +222,8 @@
      "f": false
     }
    ],
-   "cols": "c46"
+   "cols": "c46",
+   "pen": true
   },
   {
    "type": "esimerkki",
@@ -241,7 +246,8 @@
      "fig": "kalvo/mass",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -277,7 +283,8 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: yksi kilo puuta antaa noin $4\\,\\text{kWh}$."
+   "notes": "Järkevyys: yksi kilo puuta antaa noin $4\\,\\text{kWh}$.",
+   "pen": true
   },
   {
    "type": "esimerkki",
@@ -304,7 +311,8 @@
      "fig": "kalvo/chocolate",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -347,7 +355,8 @@
      "f": false
     }
    ],
-   "notes": "Elimistö ei saa kaikkea palamisessa vapautuvaa energiaa; vertailu on vain suuruusluokkaa."
+   "notes": "Elimistö ei saa kaikkea palamisessa vapautuvaa energiaa; vertailu on vain suuruusluokkaa.",
+   "pen": false
   },
   {
    "type": "pohdi",

@@ -65,7 +65,8 @@
      "fig": "kalvo/chain",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "ennusta",
@@ -120,7 +121,8 @@
      "alt": "Raketti nousee yöllä laukaisualustalta.",
      "f": false
     }
-   ]
+   ],
+   "pen": true
   },
   {
    "type": "muistiinpano",
@@ -155,7 +157,8 @@
     }
    ],
    "notes": "Väärä lasku: $1{,}5\\,\\text{MJ} + 300\\,\\text{kJ} = 301{,}5$. Etuliite on kerroin.",
-   "cols": "c46"
+   "cols": "c46",
+   "pen": true
   },
   {
    "type": "tilanne",
@@ -232,7 +235,8 @@
      "fig": "kalvo/banana",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -268,7 +272,8 @@
      "f": false
     }
    ],
-   "notes": "Tarkkuus: kymmenen kilojoulen tarkkuus. Järkevyys: $110 + 340 = 450\\,\\text{kJ}$, keho lämpenee pyöräillessä."
+   "notes": "Tarkkuus: kymmenen kilojoulen tarkkuus. Järkevyys: $110 + 340 = 450\\,\\text{kJ}$, keho lämpenee pyöräillessä.",
+   "pen": true
   },
   {
    "type": "esimerkki",
@@ -295,7 +300,8 @@
      "fig": "kalvo/stove",
      "f": false
     }
-   ]
+   ],
+   "pen": false
   },
   {
    "type": "ratkaisu",
@@ -331,7 +337,8 @@
      "f": false
     }
    ],
-   "notes": "Järkevyys: yli puolet kaasun energiasta menee ohi veden, mikä on tavallista avoliekillä."
+   "notes": "Järkevyys: yli puolet kaasun energiasta menee ohi veden, mikä on tavallista avoliekillä.",
+   "pen": false
   },
   {
    "type": "pohdi",
