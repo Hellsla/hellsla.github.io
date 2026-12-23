@@ -11,7 +11,7 @@
 ## fy6-16-L1-02
 **Annettu:** jännite $U = 230\,\text{V}$, latausvirta $I = 8{,}0\,\text{A}$
 **Kysytty:** verkosta otettu latausteho $P$ kilowatteina
-**Periaate:** Pistorasia käyttää yhtä vaihetta, joten teho on jännite kertaa virta. Niin lasketaan minkä tahansa yksivaiheisen laitteen teho. Verkkojännite $230\,\text{V}$ on vaihtojännitteen tehollinen arvo. Oletetaan, että latauslaitteen tehokerroin on likimain yksi. Silloin teho lasketaan samalla tavalla kuin tasajännitteellä.
+**Periaate:** Pistorasia käyttää yhtä vaihetta, joten teho on jännite kertaa virta. Niin lasketaan minkä tahansa yksivaiheisen laitteen teho. Verkkojännite $230\,\text{V}$ on vaihtojännitettä. Latauslaitteen teho lasketaan sillä samalla tavalla kuin tasajännitteellä.
 **Kaava:** $P = UI$
 **Muunnokset:** Tulos watteina muunnetaan kilowateiksi: $1\,\text{W} = 0{,}001\,\text{kW}$.
 **Sijoitus:** $P = 230\,\text{V} \cdot 8{,}0\,\text{A} = 1840\,\text{W} \approx 1{,}8\,\text{kW}$
@@ -231,7 +231,7 @@ eli $t \approx 11\,\text{h}$. Häviöt pidentävät latausta, joten kumpikin on 
 b) Bensiiniauto maksaa vuodessa noin $1{,}37 \cdot 10^{3}\,\text{€}$ enemmän.
 
 c) Julkisella latauksella $$\begin{aligned} K_\text{s} &= 0{,}45\,\text{€/kWh} \cdot 2602{,}7\,\text{kWh} \\ &= 1171{,}2\,\text{€} \end{aligned}$$. Se on edelleen pienempi kuin bensiiniauton $1760{,}5\,\text{€}$. Säästö pienenee arvoon $1760{,}5\,\text{€} - 1171{,}2\,\text{€} = 589{,}3\,\text{€}$ eli noin $780\,\text{€}$ pienemmäksi. Sähköauto on silti edullisempi, koska sen energiankulutus on pieni. Sen kustannus on noin kaksi kolmasosaa bensiiniauton kustannuksesta.
-**Järkevyys:** Arvio: $15\,000\,\text{km}$ on $150$ kertaa $100\,\text{km}$. Sähköauto maksaa noin $150 \cdot 2{,}7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ maksaa $17{,}8\,\text{kWh} \cdot 0{,}15\,\text{€/kWh} \approx 2{,}7\,\text{€}$). Bensiiniauto maksaa $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ maksaa $6{,}5\,\textsf{l} \cdot 1{,}85\,\text{€/}\textsf{l} \approx 12\,\text{€}$). Erotus on siis noin $1400\,\text{€}$. Verkosta otettu energia $17{,}8\,\text{kWh}$ sadalla kilometrillä on suurempi kuin akusta kulutettu $16{,}0\,\text{kWh}$. Niin pitääkin olla, koska latauksessa on häviöitä.
+**Järkevyys:** Arvio: $15\,000\,\text{km}$ on $150$ kertaa $100\,\text{km}$. Sähköauto maksaa noin $150 \cdot 2{,}7\,\text{€} \approx 400\,\text{€}$ ($100\,\text{km}$ maksaa $17{,}8\,\text{kWh} \cdot 0{,}15\,\text{€/kWh}$ $\approx 2{,}7\,\text{€}$). Bensiiniauto maksaa $150 \cdot 12\,\text{€} = 1800\,\text{€}$ ($100\,\text{km}$ maksaa $6{,}5\,\textsf{l} \cdot 1{,}85\,\text{€/}\textsf{l} \approx 12\,\text{€}$). Erotus on siis noin $1400\,\text{€}$. Verkosta otettu energia $17{,}8\,\text{kWh}$ sadalla kilometrillä on suurempi kuin akusta kulutettu $16{,}0\,\text{kWh}$. Niin pitääkin olla, koska latauksessa on häviöitä.
 
 ## fy6-16-L3-05
 **Annettu:** pääsulakkeet $3 \cdot 25\,\text{A}$, $U = 230\,\text{V}$, kuormat $6{,}0\,\text{kW}$, $3{,}3\,\text{kW}$, $1{,}8\,\text{kW}$ ja $0{,}90\,\text{kW}$ jaettuna tasan kolmelle vaiheelle, kaapeli $l = 30\,\text{m}$, $A = 2{,}5\,\text{mm}^2$, $\rho = 1{,}7 \cdot 10^{-8}\,\Omega\cdot\text{m}$

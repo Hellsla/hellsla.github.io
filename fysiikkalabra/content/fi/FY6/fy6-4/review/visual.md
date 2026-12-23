@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b15024ef54bdee8f
+CONTENT-HASH: a799aefb5814fae9
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] fy6-4-sim-390 — the "I = 40,0 mA" ammeter label is purple like the current dots, correct per convention; the soft wire shadow is faint but harmless — no change.
+- [Minor] lesson.md, paragraph above the R-graph — "jää aina pienemmäksi kuin kumpikaan vastuksista" compares a resistance with a resistor, the wording now corrected in Koe 2 — write "pienemmäksi kuin kummankaan vastuksen resistanssi".
 
 ## Checked
-- fy6-4-sim-390 and fy6-4-sim-1280: the new shading (bench vignette, wire shadow, lit current balls with white edge, shaded resistors and ammeter). Text and labels stay legible, the resistor fills still read as the heat colour, and the current dots stay distinct.
-- The rest of the page rests on the earlier pass and the packet's deterministic checks (all ok at 360, 390, 768 and 1280 px). The diff touches only sim.js.
+- fy6-4-theory-1280-2: "aina vähintään $100\,\Omega$" renders in LaTeX and reads naturally; paragraph, formula boxes and graph below are intact.
+- fy6-4-exp-koe-2-390-1: the revised question "pienemmän vastuksen resistanssi" wraps cleanly on the phone; initial-state box, circuit and controls unaffected.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

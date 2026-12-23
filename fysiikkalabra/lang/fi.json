@@ -1984,7 +1984,12 @@
       "sulake": "$\\text{sulake paloi}$",
       "com": "$\\text{COM}$",
       "vma": "$\\text{V}\\ \\text{mA}$",
-      "a10": "$10\\,\\text{A}$"
+      "a10": "$10\\,\\text{A}$",
+      "pos_ei": "ei kytketty",
+      "sama_johdin_rivi": "Molemmat mittapäät ovat samassa johtimessa. Niiden välillä ei ole jännitettä.",
+      "punainen_paa": "punainen mittapää",
+      "musta_paa": "musta mittapää",
+      "ei_kytketty_rivi": "Mittari ei ole kytketty piiriin"
     },
     "fy6-3": {
       "merkitse": "Merkitse piste",

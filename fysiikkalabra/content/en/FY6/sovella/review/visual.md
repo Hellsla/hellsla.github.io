@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 1d512ee12420595c
+CONTENT-HASH: 09da182113cf9568
 
 ## Blocking
 
 ## Polish
-- [Minor] fy6-s1 and fy6-s2 circuit figures: the current arrows are in the momentum purple `#7048e8`; name the implication to the teacher, no change asked.
-- [Minor] fy6-s2 figure: the lamp ratings are small muted grey type; raise to ink colour.
-- [Minor] fy6-s2: the task text could introduce $R_\text{k}$ once.
+- [Minor] solutions.md s1b Answer — only E is boxed and the next line starts "And R_int ≈ 1.2 Ω, …". Both values stay visible together, so this does not block — start with words: "The source voltage is $E \approx …$ and the internal resistance $R_\text{int} \approx …$. The results are given …".
+- [Minor] fy6-s1-graph — the line beyond the last point (0.6–0.77 A) is solid — dash the extrapolation.
+- [Minor] s2 text, figure and solutions — the subscript in R_k comes from Finnish "kaapeli", while R_int and R_par were translated — consider R_c.
+- [Minor] solutions.md s4a Answer — the text after the box starts "(14.85 J), …" — "More precisely 14.85 J. Three significant figures …".
 
 ## Checked
-- Round 4 delta: only the fy6-s4 rubric (tasks.json, criterion b/math) changed: `ΔE = 14.85 J − 7.99 J = 6.86 J` is now a two-row aligned block.
-- Rebuilt-preview (preview/, current; site/ was stale) rendered at 360 px with every box open, own Chrome capture of the rubric reveal (.crit-detail of fy6-s4 b): the block shows ΔE = 14.85 J − 7.99 J over = 6.86 J aligned at the equals sign, scrollWidth = clientWidth (276 px), formula right edge 308 px inside the card edge 319 px, page scrollWidth 360, no red KaTeX source. Opened fi and en captures; fi-easy measured identical.
-- Figures and the rest unchanged since my previous PASS.
+- own captures of preview/en/FY6-sovella.html, every box open: 390 px parts 1–45, all
+- 1280 px whole page, reduced (layout; the last part of the page is cut off in that overview)
+- fig-2 (graph; ΔI label now clear of the line), fig-3, fig-4 alone; fig-1 in the page
+- overlap, KaTeX-error and page-width probe at 390 and 1280 px: clean
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 4 · typography 4 · language 4 · accessibility 4

@@ -217,10 +217,6 @@ def sym_class2(f, cx, cy, s=1.0):
 def sym_class3(f, cx, cy, s=1.0):
     r = 50 * s
     f.path(f"M{n(cx)},{n(cy - r)} L{n(cx + r)},{n(cy)} L{n(cx)},{n(cy + r)} L{n(cx - r)},{n(cy)} Z", WHITE, INK, 4 * s)
-    for dx in (-10, 0, 10):
-        f.line(cx + dx * s, cy - 15 * s, cx + dx * s, cy + 15 * s, INK, 4 * s)
-    for dy in (-15, 15):
-        f.line(cx - 17 * s, cy + dy * s, cx + 17 * s, cy + dy * s, INK, 3 * s)
 
 
 def luokat():
@@ -248,6 +244,7 @@ def merkki(k):
               3: "Merkki: vinoneliö, jonka sisällä on roomalainen numero kolme."}
     f = Fig(f"fy615-merkki{k}", 200, labels[k], width=300)
     {1: sym_class1, 2: sym_class2, 3: sym_class3}[k](f, 150, 100, 1.5)
+    if k == 3: f.tex(150, 100, r"\text{III}", "middle", size=40, w=90)
     return f.svg()
 
 
