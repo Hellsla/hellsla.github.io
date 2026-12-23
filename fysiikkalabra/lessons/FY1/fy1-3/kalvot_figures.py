@@ -52,7 +52,7 @@ def range_():
 def ball():
     f = Fig("kal-ball", 420, "Kuula vierii kaltevaa kourua pitkin, ja sekuntikello mittaa ajan.", size=34)
     f.path("M30,110 L560,310 L560,340 L30,140 Z", ALUMINIUM, INK, 3)
-    f.circle(150, 122, 34, IRON, INK, 3); f.circle(140, 112, 9, WHITE)
+    f.circle(150, 117, 34, IRON, INK, 3); f.circle(140, 107, 9, WHITE)
     f.arrow(205, 100, 300, 136, MUTED, 4, 16)
     f.line(30, 140, 30, 340, INK, 4); f.line(10, 340, 590, 340, INK, 4)
     f.circle(470, 120, 70, WHITE, INK, 5); f.rect(455, 30, 30, 22, INK, None, 0, 5)
