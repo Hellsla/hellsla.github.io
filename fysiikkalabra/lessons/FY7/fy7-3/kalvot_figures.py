@@ -136,14 +136,14 @@ def _coil(solved):
     label = "Käämi sivulta: 600 kierrosta, pituus 15,0 senttimetriä ja virta 2,50 ampeeria."
     if solved: label += " Käämin sisällä magneettikenttä on akselin suuntainen ja osoittaa oikealle."
     f = Fig("kal-coil" + ("v" if solved else ""), 440, label, size=36)
-    x0, x1, yc, rr, turns = 90, 510, 200, 90, 14
+    x0, x1, yc, rr, turns = 90, 510, 200, 36, 28
     st = (x1 - x0) / turns
     f.rect(x0, yc - rr * 0.8, x1 - x0, rr * 1.6, GLASS, METAL_EDGE, 2)
     for i in range(turns):
         x = x0 + (i + 0.5) * st
         f.add(f'<line x1="{x + st * 0.3:.1f}" y1="{yc - rr}" x2="{x - st * 0.3:.1f}" y2="{yc + rr}" stroke="{COPPER}" stroke-width="3" stroke-opacity="0.4"/>')
     if solved:
-        f.arrow(x0 + 40, yc, x1 - 40, yc, FIELD, 8, 30)
+        f.arrow(x0 + 24, yc, x1 - 24, yc, FIELD, 6, 24)
     for i in range(turns):
         x = x0 + (i + 0.5) * st
         f.add(f'<line x1="{x - st * 0.3:.1f}" y1="{yc - rr}" x2="{x + st * 0.3:.1f}" y2="{yc + rr}" stroke="{COPPER}" stroke-width="6" stroke-linecap="round"/>')
@@ -151,14 +151,14 @@ def _coil(solved):
     f.path(f"M{x1 - st * 0.2:.1f},{yc + rr} V{yc + rr + 60} H{x1 + 60}", stroke=INK, w=3)
     f.arrow(x0 - 50, yc + rr + 60, x0 + 8, yc + rr + 60, CURRENT, 7, 26)
     f.tex((x0 + x1) / 2, yc + rr + 100, r"I = 2{,}50\,\text{A}", "middle", CURRENT, 36, 230)
-    yd = 80
+    yd = yc - rr - 34
     f.line(x0, yd, x1, yd, INK, 3)
     for x in (x0, x1): f.line(x, yd - 13, x, yd + 13, INK, 3)
     f.tex((x0 + x1) / 2, yd - 36, r"l = 15{,}0\,\text{cm}", "middle", INK, 36, 250)
     f.tex((x0 + x1) / 2, yc + rr + 32, r"N = 600", "middle", INK, 36, 200)
     if solved:
         f.tex(x1 + 44, yc, r"\overline{B}", "middle", FIELD, 46)
-    return crop(f.svg(), 20, 12, 560, 388)
+    return crop(f.svg(), 20, 56, 560, 310)
 
 
 def coil():
@@ -167,6 +167,37 @@ def coil():
 
 def coil_v():
     return _coil(True)
+
+
+def coil_field():
+    """A long coil cut lengthwise. Every line outside is the continuation of one inside, and the line that leaves nearer the
+    axis goes round farther out, so no two lines cross."""
+    f = Fig("kal-field", 360, "Pitkä käämi leikattuna: ylhäällä virta kohti katsojaa, alhaalla poispäin. Sisällä kenttä osoittaa "
+            "oikealle, ulkona viivat kiertävät oikeasta päästä (N) vasempaan (S) eivätkä leikkaa toisiaan.", size=26)
+    xl, xr = 140, 460
+    for s in (-1, 1):
+        for dy, out, a in ((42, 110, 50), (20, 150, 108)):
+            y, yo = 176 + s * dy, 176 + s * out
+            f.path(f"M{xl},{y} H{xr} C{xr + a},{y} {xr + a},{yo} 300,{yo} C{xl - a},{yo} {xl - a},{y} {xl},{y}", stroke=FIELD, w=3)
+            head(f, 320, y, 0, FIELD, 15)
+            head(f, 282, yo, math.pi, FIELD, 15)
+    f.line(96, 176, 504, 176, FIELD, 3)
+    head(f, 320, 176, 0, FIELD, 15)
+    for k in range(9):
+        x = 168 + k * 33
+        for y, mark in ((100, "dot"), (252, "cross")):
+            f.circle(x, y, 11, WHITE, CURRENT, 2.5)
+            if mark == "dot":
+                f.circle(x, y, 3.5, CURRENT)
+            else:
+                f.line(x - 6, y - 6, x + 6, y + 6, CURRENT, 2.5)
+                f.line(x - 6, y + 6, x + 6, y - 6, CURRENT, 2.5)
+    for x, letter, fill in ((542, "N", "#ffc9c9"), (58, "S", "#d0ebff")):
+        f.circle(x, 176, 24, fill, INK, 2.5)
+        f.tex(x, 176, r"\text{" + letter + "}", "middle", INK, 28, 50)
+    f.tex(548, 66, r"\overline{B}", "middle", FIELD, 34)
+    f.tex(300, 0, r"\odot \text{ kohti sinua, } \otimes \text{ poispäin}", "middle", INK, 26, 420)
+    return crop(f.svg(), 24, -20, 552, 352)
 
 
 def wire_graph():
@@ -213,5 +244,5 @@ def opt_out(): return _opt("out")
 def opt_same(): return _opt("same")
 
 
-FIGURES = {"wire-graph": wire_graph, "opt-ccw": opt_ccw, "opt-cw": opt_cw, "opt-out": opt_out, "opt-same": opt_same, "title": title, "dot-cross": dot_cross, "wire-down": wire_down, "wire-p": wire_p, "wire-p-v": wire_p_v,
+FIGURES = {"coil-field": coil_field, "wire-graph": wire_graph, "opt-ccw": opt_ccw, "opt-cw": opt_cw, "opt-out": opt_out, "opt-same": opt_same, "title": title, "dot-cross": dot_cross, "wire-down": wire_down, "wire-p": wire_p, "wire-p-v": wire_p_v,
            "coil": coil, "coil-v": coil_v}

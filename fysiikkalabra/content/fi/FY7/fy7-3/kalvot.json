@@ -88,11 +88,11 @@
        {"p": "Ulkona kenttä on kuin sauvamagneetin. Kenttäviivat tulevat ulos päästä **N**."},
        {"p": "Sormet virran suuntaan: peukalo osoittaa kohti pohjoisnapaa."}
      ],
-     "right": [{"fig": "fy7-3/coil-field", "crop": "55 0 490 360", "f": false}]},
+     "right": [{"fig": "kalvo/coil-field", "f": false}]},
 
     {"type": "muistiinpano", "id": "kaamikaava", "title": "Pitkän käämin magneettivuon tiheys", "cols": "c46", "pen": true,
      "left": [
-       {"p": "Käämin sisällä, kaukana päistä:", "f": false},
+       {"p": "Käämi paljon pidempi kuin paksu, sisällä vain ilmaa. Keskellä:", "f": false},
        {"math": "B = \\mu_0 \\frac{N I}{l}", "main": true},
        {"symbols": [["$N$", "kierrosten lukumäärä"], ["$I$", "virta ($\\text{A}$)"], ["$l$", "pituus ($\\text{m}$)"]]},
        {"p": "Ratkaisee **kierrostiheys** $N : l$, ei pelkkä kierrosten määrä."},
@@ -103,9 +103,10 @@
 
     {"type": "esimerkki", "id": "esim2", "title": "Koulun käämi", "box": "Esimerkki 2", "cols": "c46", "pen": false,
      "left": [
-       {"p": "Koulun käämissä on $600$ kierrosta, ja sen pituus on $15{,}0\\,\\text{cm}$. Virta on $2{,}50\\,\\text{A}$.", "f": false},
+       {"p": "Koulun käämi: $600$ kierrosta, pituus $15{,}0\\,\\text{cm}$, virta $2{,}50\\,\\text{A}$.", "f": false},
+       {"p": "Käämi on pitkä paksuuteensa verrattuna, ja sen sisällä on ilmaa.", "f": false},
        {"p": "**a)** Kuinka suuri on magneettivuon tiheys käämin keskellä?", "f": false},
-       {"p": "**b)** Kuinka moninkertainen se on Maan kenttään $50\\,\\mu\\text{T}$ verrattuna?", "f": false}
+       {"p": "**b)** Montako kertaa Maan kenttä $50\\,\\mu\\text{T}$ se on?", "f": false}
      ],
      "right": [{"fig": "kalvo/coil", "f": false}]},
 
