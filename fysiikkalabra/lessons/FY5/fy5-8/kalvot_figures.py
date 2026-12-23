@@ -24,29 +24,8 @@ def nowrap(svg):
 
 
 def suunta():
-    """The page's figure with more room between the word and the condition on the right, and no label broken in two.
-    Redrawn so that in the compressed case too the force starts on the cart (where the spring meets it)."""
-    xeq = 300
-    f = Fig("kal58-suunta", 390, "Kolme tilannetta allekkain: kun jousi on venynyt, jousen voima F kärryyn osoittaa vasemmalle; "
-            "lepopituudessa voimaa ei ole; kun jousi on puristunut, voima osoittaa oikealle kohti tasapainoasemaa.")
-    f.tex(xeq, 18, r"\text{tasapainoasema } x = 0", "middle")
-    f.line(xeq, 34, xeq, 372, MUTED, 1.5, "6 5")
-    for (y, d, word) in ((100, 70, r"\text{venytetty}"), (220, 0, r"\text{lepopituus}"), (340, -70, r"\text{puristettu}")):
-        page.wall(f, 44, y - 42, y + 36)
-        f.line(44, y + 36, 470, y + 36, INK, 2.5)
-        cx = xeq + d
-        page.spring(f, 44, cx - 45, y + 5, coils=9, amp=8)
-        page.cart(f, cx, y)
-        f.tex(585, y - 12, word, "end")
-        f.tex(585, y + 20, r"x > 0" if d > 0 else (r"x = 0" if d == 0 else r"x < 0"), "end", MUTED)
-        if d:
-            page.dim(f, xeq, cx, y - 46, "x")
-            f.arrow(cx - 45, y - 12, cx - 45 - d, y - 12, FORCE, 4, 18)      # tail where the spring meets the cart
-            f.circle(cx - 45, y - 12, 4, FORCE)
-            f.tex(cx - 45 - d - 18 if d > 0 else cx - 50, y - 32, r"\overline{F}", "end", FORCE)
-        else:
-            f.tex(cx - 60, y - 34, r"F = 0", "end", FORCE)
-    svg = f.svg()
+    """The page's figure with more room between the word and the condition on the right, and no label broken in two."""
+    svg = page.suunta()
     for word in ("venytetty", "lepopituus", "puristettu"):
         m = re.search(r'<foreignObject x="[\d.]+" y="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{%s\})' % re.escape(figlib.TEXTS.get(word, word)), svg)
         assert m, word
