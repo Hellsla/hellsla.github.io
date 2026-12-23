@@ -15,9 +15,12 @@ def crop(svg, x, y, w, h):
 
 def title():
     svg = page.hero()
-    # the box is nearly square: wall and floor are continued above and below the page's drawing, so it fills the box
-    pad = (f'<rect x="0" y="-60" width="1200" height="60" fill="{PAPER}"/><rect x="0" y="-60" width="1200" height="60" fill="#e9c98a" '
-           f'fill-opacity="0.35"/><rect x="0" y="600" width="1200" height="60" fill="{SAND_LIGHT}"/>')
+    # the box is nearly square: the floor is continued below the page's drawing, so it fills the box
+    pad = f'<rect x="0" y="600" width="1200" height="60" fill="{SAND_LIGHT}"/>'
+    wall = f'fill="{PAPER}"'
+    assert wall in svg
+    svg = svg.replace(wall, 'fill="none"')                                  # no pale wall behind the scene
+    svg = re.sub(r'<rect x="0" y="0" [^>]*fill="#e9c98a"[^>]*/>', "", svg)      # nor its warm tint
     svg = svg.replace("</svg>", pad + "</svg>")
     return crop(svg, 493, -38, 672, 690)
 
@@ -87,7 +90,7 @@ def cold_gas():
     f.rect(484, 70, 100, 80, IRON, INK, 3, 8)
     f.rect(484, 98, 10, 24, INK)
     f.tex(534, 42, r"\text{spektroskooppi}", "middle", w=220)
-    f.rect(100, 230, 400, 70, WHITE, INK, 3, 4)
+    f.rect(100, 230, 400, 70, "none", INK, 3, 4)
     f.tex(300, 265, r"\text{tummat viivat: missä?}", "middle", w=380)
     return crop(f.svg(), 20, 15, 640, 300)
 
@@ -184,3 +187,7 @@ def star():
 
 FIGURES = {"title": title, "sun-lines": sun_lines, "cold-gas": cold_gas, "two-levels": two_levels, "photon": photon, "scatter": scatter,
            "ex-levels": ex_levels, "ex-axis": ex_axis, "fluo": fluo, "star": star}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

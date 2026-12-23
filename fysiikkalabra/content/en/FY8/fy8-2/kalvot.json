@@ -97,7 +97,7 @@
     {
      "fig": "fy8-2/spectra",
      "f": false,
-     "crop": "8 0 584 388"
+     "crop": "-11 0 603 388"
     }
    ],
    "notes": "If you show a gas discharge tube: a gas discharge tube works at a high voltage and gets hot, so it is used as the teacher instructs and is not touched while it is on."

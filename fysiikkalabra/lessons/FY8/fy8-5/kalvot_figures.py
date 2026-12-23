@@ -161,3 +161,7 @@ def fan():
 
 FIGURES = {"title": title, "hook": hook, "boundary": boundary, "shells": shells, "transition-q": transition_q,
            "transition": transition, "carbon": carbon, "levels": levels, "fan": fan}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

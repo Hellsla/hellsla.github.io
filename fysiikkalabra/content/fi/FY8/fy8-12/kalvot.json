@@ -32,7 +32,7 @@
        {"p": "Ilmassa yksi ionipari vie keskimäärin energian $W \\approx 34\\,\\text{eV}$. Kun hiukkasen koko liike-energia $E$ siirtyy aineeseen, ioniparien määrä on", "f": "w"},
        {"math": "n_\\text{i} = \\frac{E}{W}", "f": "w"}
      ],
-     "right": [{"fig": "fy8-12/energia", "crop": "8 8 582 274", "f": false}]},
+     "right": [{"fig": "fy8-12/energia", "crop": "8 8 591 274", "f": false}]},
 
     {"type": "ennusta", "id": "ennuste", "title": "Mikä läpäisee $5\\,\\text{mm}$ alumiinia?", "box": "Ennusta",
      "left": [
@@ -52,7 +52,7 @@
        {"p": "$\\beta$: pysähtyy muutamaan millimetriin alumiinia."},
        {"p": "$\\gamma$: vaimenee lyijyssä ja betonissa, mutta sillä ei ole kantamaa."}
      ],
-     "right": [{"fig": "fy8-12/jaljet", "f": false}],
+     "right": [{"fig": "kalvo/tracks", "f": false}],
      "notes": "Alfahiukkanen on raskas ja kaksinkertaisesti varattu. Gammafotoni on neutraali: vasta sen irrottama nopea elektroni ionisoi ympäristöään."},
 
     {"type": "tilanne", "id": "sisalla", "title": "Alfasäteilijä iholla vai keuhkoissa?", "cols": "c46",
@@ -93,7 +93,7 @@
        {"p": "Käyvätkö samat arvot röntgensäteilylle?"},
        {"p": "Eivät: $d_{1/2}$ riippuu myös säteilyn **energiasta**."}
      ],
-     "right": [{"fig": "kalvo/bars", "f": false}]},
+     "right": [{"fig": "kalvo/bars", "crop": "0 0 608 440", "f": false}]},
 
     {"type": "esimerkki", "id": "esim", "title": "Suoja cesium-137-lähteelle", "box": "Esimerkki", "cols": "c46",
      "left": [

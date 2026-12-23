@@ -101,7 +101,7 @@
    "right": [
     {
      "fig": "fy8-12/energia",
-     "crop": "8 8 582 274",
+     "crop": "8 8 591 274",
      "f": false
     }
    ]
@@ -169,7 +169,7 @@
    ],
    "right": [
     {
-     "fig": "fy8-12/jaljet",
+     "fig": "kalvo/tracks", "crop": "0 0 611 380",
      "f": false
     }
    ],
@@ -196,7 +196,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/skin",
+     "fig": "kalvo/skin", "crop": "-204 0 804 470",
      "f": false
     }
    ],
@@ -306,7 +306,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/bars", "crop": "-45 0 645 440",
+     "fig": "kalvo/bars", "crop": "-45 0 653 440",
      "f": false
     }
    ]

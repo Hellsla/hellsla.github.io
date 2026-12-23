@@ -80,7 +80,7 @@ def _tracks(f, x, y, lengths, angles):
 
 def title():
     f = Fig("kal-title", 540, "Savuilmaisin halkileikattuna: kahden metallilevyn välisessä kammiossa pieni americiumnäyte lähettää alfahiukkasia ilmaan.", size=34)
-    f.path("M20,40 L580,40 L545,230 Q300,330 55,230 Z", WHITE, INK, 4)
+    f.path("M20,40 L580,40 L545,230 Q300,330 55,230 Z", "none", INK, 4)
     for x in (70, 110, 478, 518):
         f.rect(x, 100, 16, 90, RULE_LIGHT, INK, 2.5, 6)
     f.path("M165,70 L435,70 L475,410 L125,410 Z", GLASS, INK, 4)
@@ -224,3 +224,7 @@ def americium():
 FIGURES = {"title": title, "chamber": chamber, "u238": u238, "th234": th234, "birth": birth, "technetium": technetium,
            "cesium": cesium, "americium": americium,
            "isotopes": isotopes, "chart": chart, "decays": decays}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

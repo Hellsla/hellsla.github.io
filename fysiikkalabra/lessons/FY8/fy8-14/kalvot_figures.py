@@ -79,7 +79,7 @@ def pet_start():
 
 def _panel(f, ox, N):
     k, cx, cy, half = 8, ox + 170, 215, 20
-    f.rect(cx - half * k, cy - half * k, 2 * half * k, 2 * half * k, WHITE, INK, 2)
+    f.rect(cx - half * k, cy - half * k, 2 * half * k, 2 * half * k, "none", INK, 2)
     ellipse(f, cx, cy, 16 * k, 10.5 * k, HOT_LIGHT)
     for (x, y, ux, uy) in LA.pet_events(1, N):
         ts = []
@@ -228,7 +228,9 @@ def after():
 
 
 def title():
-    return crop(PAGE.hero(), 540, 100, 630, 445)
+    svg = crop(PAGE.hero(), 540, 100, 630, 445)
+    new = svg.replace('fill="#f6f1e6"', 'fill="none"').replace('fill="#eef5f9"', 'fill="none"', 1)                 # no pale wall behind the scene
+    return new
 
 
 def pet_ring():
@@ -266,3 +268,7 @@ def gauge():
 
 FIGURES = {"title": title, "pet-ring": pet_ring, "contrast": contrast, "gauge": gauge, "rontgen": rontgen, "opt-mid": lambda: _opt("mid"), "opt-det": lambda: _opt("det"), "opt-line": lambda: _opt("line"),
            "pet-start": pet_start, "lines": lines, "isotope": isotope, "tt": tt, "rays": rays, "beam": beam, "safety": safety, "after": after}
+
+
+# no white tags behind labels: the slide's own colour shows through
+FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}

@@ -77,7 +77,7 @@
        {"p": "An orbital holds at most two electrons, with opposite spins (Pauli principle).", "f": "b"},
        {"math": "N_\\text{max} = 2n^2", "f": "b"}
      ],
-     "right": [{"fig": "kalvo/levels", "f": false}],
+     "right": [{"fig": "kalvo/levels", "crop": "0 0 600 567", "f": false}],
      "notes": "Ask: how many electrons fit in the 3p subshell? (Three orbitals, at most 6.) For the shells 1–4: 2, 8, 18 and 32 electrons."},
 
     {"type": "tilanne", "id": "hiili", "title": "The six electrons of carbon",
