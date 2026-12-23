@@ -170,6 +170,7 @@
     },
     {
       "id": "koe-2",
+      "core": true,
       "stage": "tutki",
       "type": "experiment",
       "title": "Experiment 2: Voyager 2 on different days",
@@ -211,9 +212,9 @@
             "feedback": "The probe has no gauge that would report the distance from the Sun. The numbers in the table have been calculated with a formula from the initial data, so they are values of the model and not measurements."
           },
           {
-            "text": "The values were calculated from the initial data by assuming a constant speed. The real distance may differ slightly from them, because the precision of the calculated values is limited both by the initial data and by the assumption of constant speed.",
+            "text": "The values were calculated from the initial data by assuming that the speed of the probe stays constant.",
             "correct": true,
-            "feedback": "Correct. The signal travel time is calculated from the Sun, not from the Earth. For 15 February 2026 the model gives a distance from the Sun of $142.6\\,\\text{AU}$. In February 2026 JPL reported the probe's distance from the Earth as $143.05\\,\\text{AU}$. Over the year the Earth's distance from the probe differs from the Sun's by at most about $1\\,\\text{AU}$, so the model and the observation agree to within about $1\\,\\text{AU}$. This comparison does not allow a more precise check. Even so, the numbers of the model should not be given with more significant figures than the initial data has."
+            "feedback": "Correct. The signal travel time is calculated from the Sun, not from the Earth. For 15 February 2026 the model gives a distance from the Sun of $142.6\\,\\text{AU}$. In February 2026 JPL reported the probe's distance from the Earth as $143.05\\,\\text{AU}$. Over the year the Earth's distance from the probe differs from the Sun's by at most about $1\\,\\text{AU}$, so the model and the observation agree to within about $1\\,\\text{AU}$. This comparison does not allow a more precise check. Even so, the numbers of the model should not be given with more significant figures than the initial data has. The real distance may differ slightly from the calculated values, because their precision is limited both by the initial data and by the assumption of constant speed."
           },
           {
             "text": "The values were made up to illustrate, and they have no connection to real data.",

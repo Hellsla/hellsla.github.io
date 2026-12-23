@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 454ce7b2aaed25f0
+CONTENT-HASH: c818f91745cedb65
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] Kaava blocks — the Kaava box spans the full reading width while the Muunnokset and Sijoitus boxes shrink to their content, so the three boxes look slightly uneven; the equals signs align correctly in every row. Shared component, optional.
-- [Minor] Kaava blocks — the long chains (8 to 12 rows) are tall and rows sit tightly; fine at 1280 px, but no 360/390 px exercise captures were in the packet, so phone width is unverified here (check_layout at 360 and 390 px passes).
+- [Minor] pick-figures — the current arrow I is violet, close to the momentum colour (project colour convention, for the teacher).
+- [Minor] solutions.md 4-20, Periaate — a long single block on a phone; start a new paragraph at "Pystykomponentin aiheuttama vaakasuora voima".
 
 ## Checked
-- Delta: Kaava aligned blocks in solutions.md (one equation per row, aligned on =). Opened full-size 1280 px captures of opened solutions (lesson folder review/shots, current for this hash): fy7-4-open-exercises-L3-1280-4 (4-row block with cos 74°). KaTeX renders without errors, fractions, subscripts and units are legible, no clipping, overflow or red KaTeX, surrounding cards intact.
-- No phone-width exercise captures exist in the packet; not judged beyond the passing check_layout results.
-- Hash identical at start and end.
+- Own 390 px renders from preview/: all four L2-08 (4-16) option figures: same base drawing, only the force mark differs; B, I, F labels legible; arrow, dot, cross and F = 0 distinct without colour; no clipping.
+- Own 390 px render of the 4-20 solution with the changed Periaate: wraps cleanly, maths intact.
 
 ## Scores
-illustrations n/a · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 4 · accessibility 5

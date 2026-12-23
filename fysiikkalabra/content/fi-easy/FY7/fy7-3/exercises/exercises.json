@@ -168,7 +168,7 @@
         "data",
         "graph"
       ],
-      "text": "Opiskelija mittaa magneettikenttäanturilla käämin keskellä magneettivuon tiheyden $B$ eri virroilla $I$. Käämissä on $600$ kierrosta, ja sen pituus on $0{,}300\\,\\text{m}$. Aineisto on esimerkkiaineisto.\n\na) Piirrä mittauspisteistä kuvaaja $(I,\\,B)$ ja sovita pisteisiin suora. Määritä suoran kulmakerroin $A$.\n\nb) Laske kulmakertoimesta tyhjiön permeabiliteetin arvio $\\mu_0 = A l : N$. Anna se yksikössä $\\mu\\text{Vs/(Am)}$ eli $10^{-6}\\,\\text{Vs/(Am)}$.\n\nAnna vastauskenttään kohdan b) tulos.",
+      "text": "Opiskelija mittaa magneettikenttäanturilla käämin keskellä magneettivuon tiheyden $B$ eri virroilla $I$. Käämissä on $600$ kierrosta, ja sen pituus on $0{,}300\\,\\text{m}$. Aineisto on esimerkkiaineisto.\n\na) Piirrä mittauspisteistä kuvaaja $(I,\\,B)$ ja sovita pisteisiin suora. Määritä suoran kulmakerroin $k$.\n\nb) Laske kulmakertoimesta tyhjiön permeabiliteetin arvio $\\mu_0 = k l : N$. Anna se yksikössä $\\mu\\text{Vs/(Am)}$ eli $10^{-6}\\,\\text{Vs/(Am)}$.\n\nAnna vastauskenttään kohdan b) tulos.",
       "answer": 1.26,
       "unit": "µVs/(Am)",
       "tolerance": 0.04,

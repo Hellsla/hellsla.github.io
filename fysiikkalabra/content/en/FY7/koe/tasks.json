@@ -199,13 +199,13 @@
    "title": "Electron beam in a magnetic field",
    "source": "example",
    "source_note": "The measurement results have been made up as an example and are not the results of a real measurement.",
-   "text": "A student studied an electron beam in a vacuum tube. The electrons start from rest and are accelerated through a voltage $U$. They then enter a uniform magnetic field with flux density $B = 0.80\\,\\text{mT}$ and direction perpendicular to the velocity of the electrons.\n\nThe beam travels in a circular path, whose radius $r$ the student measured from the trace of the beam. The uncertainty of the radius measurement is $\\pm 1\\,\\text{mm}$, and the voltage is known accurately. The specific charge $e / m_\\text{e}$ of the electron is unknown to the student.\n\n| $U\\ (\\text{V})$ | $80$ | $120$ | $160$ | $200$ | $240$ |\n|---|---|---|---|---|---|\n| $r\\ (\\text{mm})$ | $38$ | $46$ | $54$ | $59$ | $66$ |",
+   "text": "A student studied an electron beam in a vacuum tube. The electrons start from rest and are accelerated through a voltage $U$. They then enter a uniform magnetic field with magnetic flux density $B = 0.80\\,\\text{mT}$ and direction perpendicular to the velocity of the electrons.\n\nThe beam travels in a circular path, whose radius $r$ the student measured from the trace of the beam. The uncertainty of the radius measurement is $\\pm 1\\,\\text{mm}$, and the voltage is known accurately. The specific charge $e / m_\\text{e}$ of the electron is unknown to the student.\n\n| $U\\ (\\text{V})$ | $80$ | $120$ | $160$ | $200$ | $240$ |\n|---|---|---|---|---|---|\n| $r\\ (\\text{mm})$ | $38$ | $46$ | $54$ | $59$ | $66$ |",
    "parts": [
     {
      "id": "a",
      "kind": "graph",
      "points": 5,
-     "text": "Calculate $r^2$ and draw the $(U, r^2)$ graph with error bars. Fit a line to the points.",
+     "text": "Calculate $r^2$ and draw the $(U, r^2)$ graph with error bars. The uncertainty of the square follows from the uncertainty of the radius: $\\Delta(r^2) \\approx 2r\\,\\Delta r$. Fit a line to the points.",
      "criteria": [
       {
        "text": "Calculates the squares correctly: $r^2 \\approx 1.44$, $2.12$, $2.92$, $3.48$ and $4.36 \\cdot 10^{-3}\\,\\text{m}^2$.",
@@ -318,7 +318,7 @@
    "title": "A sliding rod on rails",
    "source": "example",
    "source_note": "The situation and the values have been made up as an example.",
-   "text": "Two horizontal conducting rails are $0.30\\,\\text{m}$ apart, and a resistor with resistance $0.60\\,\\Omega$ is connected to their left end. On the rails there is a conducting rod that slides to the right without friction at a constant speed of $2.5\\,\\text{m/s}$ and stays perpendicular to the rails all the time. A uniform magnetic field with flux density $0.40\\,\\text{T}$ points perpendicularly into the plane of the paper. The resistances of the rails and the rod are negligibly small compared with the resistor.",
+   "text": "Two horizontal conducting rails are $0.30\\,\\text{m}$ apart, and a resistor with resistance $0.60\\,\\Omega$ is connected to their left end. On the rails there is a conducting rod that slides to the right without friction at a constant speed of $2.5\\,\\text{m/s}$ and stays perpendicular to the rails all the time. A uniform magnetic field with magnetic flux density $0.40\\,\\text{T}$ points perpendicularly into the plane of the paper. The resistances of the rails and the rod are negligibly small compared with the resistor.",
    "parts": [
     {
      "id": "a",
@@ -499,7 +499,7 @@
      "id": "b",
      "kind": "calc",
      "points": 3,
-     "text": "Calculate the flux density $B$ of the magnetic field.",
+     "text": "Calculate the magnetic flux density $B$ of the magnetic field.",
      "answer": {
       "value": 0.0516,
       "unit": "T",
@@ -981,7 +981,7 @@
       {
        "key": "uncertainty",
        "points": 1,
-       "detail": "Estimates the random uncertainty: the combination of the temperature $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) and the wavelength $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) is about $2$–$3\\,\\%$."
+       "detail": "Estimates the random uncertainty: the sum of the temperature $\\pm 50\\,\\text{K}$ ($\\approx 2\\,\\%$) and the wavelength $\\pm 15\\,\\text{nm}$ ($\\approx 1\\,\\%$) is about $3$–$3.5\\,\\%$."
       },
       {
        "key": "error_sources",
