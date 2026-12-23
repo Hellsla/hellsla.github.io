@@ -157,3 +157,35 @@ FIGURES = {"title": title, "six": six, "circuit": circuit, "energy": energy, "of
 
 # no white tags behind labels: the slide's own colour shows through
 FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
+
+
+# the page's figures with the English labels clear of the energy and intensity axes
+def _page():
+    spec = importlib.util.spec_from_file_location("page_figures_fy8_6", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod.FIGURES
+
+
+def _nudge(svg, contains, old, new):
+    return re.sub(r'<foreignObject\b(?:(?!</foreignObject>).)*</foreignObject>',
+                  lambda m: m[0].replace(old(m[0]), new(m[0]), 1) if contains in m[0] else m[0], svg, flags=re.S)
+
+
+def _bands():
+    """The energy axis 20 units further left, so the longer English band name does not reach it."""
+    svg = _page()["vyot"]()
+    for old, new in (('x1="26" y1="300" x2="26"', 'x1="6" y1="300" x2="6"'), ('M26,34 L32,47 L20,47', 'M6,34 L12,47 L0,47'),
+                     ('<foreignObject x="40" y="19.5"', '<foreignObject x="18" y="19.5"')):
+        assert old in svg, old
+        svg = svg.replace(old, new)
+    return svg
+
+
+def _spectra():
+    x = lambda s: re.search(r' x="([\d.-]+)"', s)[1]
+    return _nudge(_page()["spektrit"](), translate(r"\text{hehkulamppu}"), lambda s: f' x="{x(s)}"', lambda s: f' x="{float(x(s)) + 16}"')
+
+
+FIGURES["bands"] = _bands
+FIGURES["spectra"] = _spectra
+

@@ -33,7 +33,7 @@
        {"p": "Neutroni: $\\left(\\tfrac{2}{3} - \\tfrac{1}{3} - \\tfrac{1}{3}\\right)e = 0$"}
      ],
      "right": [{"fig": "kalvo/charges", "f": false}],
-     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Kaikki vaihtoehdot antavat protonille $+e$, mutta vain C antaa neutronille $0$."},
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Vaihtoehdot B, C ja D antavat protonille $+e$ (A antaa $+2e$), mutta vain C antaa neutronille $0$."},
 
     {"type": "tilanne", "id": "taulukko", "title": "Kvarkit ja leptonit", "cols": "c46",
      "left": [

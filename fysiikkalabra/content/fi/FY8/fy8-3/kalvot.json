@@ -76,7 +76,7 @@
      "p": "**B:** aallonpituus lyhenee, ja viivat tulevat yhä lähemmäs toisiaan."
     }
    ],
-   "notes": "Jokainen valitsee ja perustelee. Paljasta vasta simulaation jälkeen tai palaa tähän."
+   "notes": "Jokainen valitsee ja perustelee. Seuraava painallus näyttää vastauksen; tarkistetaan se sitten simulaatiolla."
   },
   {
    "type": "kokeile",
@@ -251,7 +251,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/red-done",
+     "fig": "kalvo/red",
      "f": false
     }
    ],
@@ -278,7 +278,7 @@
     }
    ],
    "cols": "c64",
-   "notes": "Jokainen ennustaa: tasolle $2$, tasojen väliin, ionisaatio vai ohi? Testataan seuraavaksi: paljasta vastaus vasta simulaation jälkeen."
+   "notes": "Jokainen ennustaa: tasolle $2$, tasojen väliin, ionisaatio vai ohi? Kerää ennusteet ennen kuin painat eteenpäin: seuraava painallus näyttää vastauksen. Tarkistetaan sitten simulaatiolla."
   },
   {
    "type": "kokeile",
