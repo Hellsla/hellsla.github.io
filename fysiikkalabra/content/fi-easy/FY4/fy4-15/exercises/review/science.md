@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 24b0740e94848305
-SCOPE: delta added-exercise from 775b15e10f821e0e base 59cea5741c08
+CONTENT-HASH: 5806c9dc13492b03
+
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Hash 24b0740e94848305 at the start and the end; only fy4-15-L2-11 judged (delta: added exercise).
-- Model: mass flow $\rho A v$, power $\tfrac12(\rho A v)v^2 = \tfrac12\rho A v^3$, which is the brief's $P_\text{tuuli}$ (the undisturbed-wind reference power). $A = 1\,\text{m}^2$ with the flow perpendicular is stated in Oletukset.
-- My recomputation: $v = 13.89\,\text{m/s}$, $P = 1728\,\text{W}$, so $10^{3}\,\text{W}$ (mantissa 1.7 < 3). The range 45…55 km/h gives $1.26\cdot10^{3}…2.30\cdot10^{3}\,\text{W}$; the head estimate gives $1.77\cdot10^{3}$. All match the text.
-- Distractors: $v^1$ gives 8.96 W ($10^{1}$), $v^2$ gives 124 N ($10^{2}$; correctly called a force) and km/h unconverted gives $8.06\cdot10^{4}\,\text{W}$ ($10^{5}$, $3.6^3 \approx 47$). Each is really wrong with correct feedback; exactly one choice is correct.
-- Reasons: one correct. The feedback on the other three is right in its physics and numbers.
-- The task text defines the order of magnitude as the nearest power of ten; the feedback's factor-3 rule agrees with that (6.2 and 1.7 are far from the boundary, and answers.py asserts this).
-- $\rho = 1{,}29\,\text{kg/m}^3$ (MAFY) is given in the task even though the brief uses about 1,25. This is consistent with L1-09 and does not change the decade. The efficiency 0,4…0,5 agrees with the brief's Tiivistelmä (alle 50 %).
-- answers.py asserts pass; its numbers match the translation (same numbers and powers of ten as the Finnish set).
-- Solution complete: Kysytty, Periaate, Oletukset, Muunnokset, Kaava, estimate, closer calculation, Vastaus, Järkevyys.
+- Delta only: the second option of L1-06 ("korkeammalta pudotessaan") and the Järkevyys line of L2-09.
+- L1-06: the option is still wrong, since the mass of water does not depend on the height it falls from, and its feedback still answers it. Exactly one option is correct. Recomputed power ratio for $h \to 2h$ at the same $Q$ and $\eta$: $2{,}0$.
+- L2-09: $0{,}511\,\text{MW} \cdot 120\,\text{h} = 61{,}32\,\text{MWh}$; the estimate $0{,}5 \cdot 100 = 50\,\text{MWh}$ is right.
+- L2-09, the new reason: $E = Pt$ with one power needs a constant power, which the steady wind of the task gives. This agrees with the Periaate line and with the Finnish solution.
+- L2-09, "keskinopeudesta luettu teho ei anna oikeaa energiaa": checked with the power curve. Half the time at $5\,\text{m/s}$ and half at $9\,\text{m/s}$ has the mean $7\,\text{m/s}$, but the mean power is $580\,\text{kW}$, not $511\,\text{kW}$.
+- answers.py runs; no number in the set changed.
+- Everything else stands on the previous PASS.
+- Hash 5806c9dc13492b03 at the start and the end.

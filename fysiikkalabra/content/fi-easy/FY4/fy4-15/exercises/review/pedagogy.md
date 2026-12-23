@@ -1,9 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 24b0740e94848305
+CONTENT-HASH: 5806c9dc13492b03
+
 ## Blocking
+None.
+
 ## Polish
-- None.
+- solutions.md fy4-15-L2-09 Järkevyys — "Energia on tehon ja ajan tulo vain siksi" can suggest that E = Pt fails altogether in a varying wind — "Yhtä tehon arvoa voi käyttää koko ajalle vain siksi, että tuuli on oletettu tasaiseksi."
+
 ## Checked
-- Diff: 10^2 feedback and reason feedback now say 125 N is a force (units: kg/m³·m²·m²/s² = N), not "newton of nothing"; correct and clear.
-- Järkevyys efficiency "0,4...0,5" is accurate and consistent with the Betz-limited claim.
-- Earlier polish (wording, pointer to efficiency) addressed; P = 1,7·10^3 W -> 10^3 unchanged.
+- Delta: the distractor now says "korkeammalta pudotessaan", which ties it to the situation; it stays one clear misconception (mass grows) and its feedback still repairs it.
+- L2-09 Järkevyys now says why the steady-wind assumption matters, in short sentences; it follows the solution and discloses nothing before the answer.
+- Answers, levels and task texts are unchanged.

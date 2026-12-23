@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2a1033eeb3c20f39
+CONTENT-HASH: 2d1c11fb002800a3
 
 ## Blocking
 
 ## Polish
 - solutions.md fy4-s1 c) — name the intermediate values g sin α and g cos α in Kaava (carried over).
-- solutions.md fy4-s3 e) — give 'Laskettu arvo on siis alaraja' its own sentence (carried over).
+- solutions.md fy4-s3 e) — give "Laskettu arvo on siis alaraja" its own sentence (carried over).
 
 ## Checked
-- - Delta since 5df19228de: one intro sentence gives g = 9,81 m/s^2. It names no model or formula and leaves the demand of the tasks unchanged.
-- - Tasks, rubrics, solutions and coverage rest on the previous PASS.
+- Delta: fy4-s1 c) Annettu has the missing comma between g = 9,81 m/s^2 and "a-kohdan kuvaaja", so the given data now read as separate items.
+- No change to tasks, rubrics, demand or workload; they were not re-judged.
