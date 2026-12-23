@@ -10,7 +10,7 @@
    "type": "title",
    "id": "otsikko",
    "eyebrow": "FY2 · luku 2",
-   "fig": "fy2-2/hero",
+   "fig": "kalvo/title",
    "keys": [
     "Energia **muuntuu** ketjussa vaiheesta toiseen",
     "Yksikkö **joule** ja etuliitteet",
@@ -185,7 +185,7 @@
    "id": "tikkaat",
    "title": "Energian suuruusluokat: kiipeä tikkailla",
    "poster": "kalvo/ladder",
-   "notes": "Etsi ensin päivän ruoka ja bensiinilitra: kuinka moninkertainen ero? Sitten tunnin auringonsäteily ja ihmiskunnan vuoden käyttö."
+   "notes": "Etsi ensin päivän ruoka ja bensiinilitra: kuinka moninkertainen ero?"
   },
   {
    "type": "ennusta",
@@ -219,7 +219,8 @@
      "fig": "kalvo/sun",
      "f": false
     }
-   ]
+   ],
+   "notes": "Simulaatiossa: vertaa tunnin auringonsäteilyä ja ihmiskunnan vuoden käyttöä."
   },
   {
    "type": "esimerkki",
@@ -267,7 +268,8 @@
      "main": true
     },
     {
-     "math": "E_\\text{lämpö} = 450\\,\\text{kJ} - 110\\,\\text{kJ} = {n:banana_heat:2}\\,\\text{kJ}"
+     "math": "E_\\text{lämpö} = 450\\,\\text{kJ} - 110\\,\\text{kJ} = {n:banana_heat:2}\\,\\text{kJ}",
+     "f": "v"
     },
     {
      "answer": "Lämpöenergiaksi muuttuu ${n:banana_heat:2}\\,\\text{kJ}$."
@@ -332,7 +334,8 @@
      "h": "b) Energia säilyy"
     },
     {
-     "math": "E_\\text{lämpö} = E_\\text{pullo} - E_\\text{vesi} = 11{,}0\\,\\text{MJ} - 4{,}4\\,\\text{MJ} = {n:heat:2}\\,\\text{MJ}"
+     "math": "E_\\text{lämpö} = E_\\text{pullo} - E_\\text{vesi} = 11{,}0\\,\\text{MJ} - 4{,}4\\,\\text{MJ} = {n:heat:2}\\,\\text{MJ}",
+     "f": "b"
     },
     {
      "answer": "a) ${n:cups:2}$ täyttä kupillista, b) ${n:heat:2}\\,\\text{MJ}$"
@@ -357,7 +360,8 @@
      "f": false
     },
     {
-     "p": "Ei ole. Se **muuttaa muotoa**, ja suuri osa päätyy lämpönä ympäristöön, josta sitä ei helposti saa takaisin."
+     "p": "Ei ole. Se **muuttaa muotoa**, ja suuri osa päätyy lämpönä ympäristöön, josta sitä ei helposti saa takaisin.",
+     "f": "v"
     },
     {
      "p": "Seuraavaksi: kuinka nopeasti energiaa käytetään, eli **teho**."

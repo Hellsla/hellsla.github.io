@@ -2,18 +2,20 @@
 import math
 from figlib import Fig, INK, MUTED, HOT, HEAT_LIGHT, COPPER, COLD
 
-def _split(fid, label, src, total, useful_name, useful, heat, part):
+def _split(fid, label, src, total, useful_name, useful, heat, part, later=()):
     """One energy stream splitting into a useful part and losses; the widths are to scale."""
     f = Fig(fid, 420, label, size=34)
     f.block_arrow(40, 210, 290, 210, COPPER, shaft=90, head=130, headlen=50)
     f.tex(40, 118, rf"\text{{{src}}}", "start", INK, 34, 260)
-    f.tex(40, 310, total, "start", INK, 34, 260)
+    if total: f.tex(40, 310, total, "start", INK, 34, 260)
     f.block_arrow(310, 185, 450, 80, HEAT_LIGHT, shaft=max(90 * part, 8), head=max(90 * part, 8) + 34, headlen=36)
     f.block_arrow(310, 235, 450, 340, HOT, shaft=max(90 * (1 - part), 8), head=max(90 * (1 - part), 8) + 34, headlen=36)
     f.tex(580, 40, rf"\text{{{useful_name}}}", "end", INK, 34, 320)
     f.tex(580, 130, useful, "end", INK, 34, 220)
-    f.tex(580, 270, heat, "end", HOT, 34, 220)
+    if heat: f.tex(580, 270, heat, "end", HOT, 34, 220)
     f.tex(580, 398, r"\text{häviöt}", "end", HOT, 34, 320)
+    for key, x, y, text, anchor, color in later:     # the solution's values, each with its step
+        f.add(f'<g class="f" data-f="{key}">'); f.tex(x, y, text, anchor, color, 34, 220); f.add("</g>")
     return f.svg()
 
 
@@ -24,7 +26,8 @@ def kettle():
 
 def kettle_end():
     return _split("kal24-k2", "Kaavakuva: vedenkeittimen otettu energia 360 kJ jakautuu veteen 324 kJ ja häviöihin 36 kJ.",
-                  "vedenkeitin", r"360\,\text{kJ}", "veteen", r"324\,\text{kJ}", r"36\,\text{kJ}", 0.900)
+                  "vedenkeitin", r"2{,}0\,\text{kW}", "veteen", r"90\,\%", "", 0.900,
+                  (("a", 40, 358, r"360\,\text{kJ}", "start", INK), ("b", 580, 178, r"324\,\text{kJ}", "end", INK), ("b", 580, 270, r"36\,\text{kJ}", "end", HOT)))
 
 
 def drill():
@@ -34,7 +37,8 @@ def drill():
 
 def drill_end():
     return _split("kal24-d2", "Kaavakuva: porakoneen moottori ottaa 120 kJ, antaa 96 kJ liikettä, ja häviöt ovat 24 kJ.",
-                  "sähkö", r"120\,\text{kJ}", "liike", r"96\,\text{kJ}", r"24\,\text{kJ}", 0.800)
+                  "sähkö", "", "liike", r"96\,\text{kJ}", "", 0.800,
+                  (("a", 40, 310, r"120\,\text{kJ}", "start", INK), ("b", 580, 270, r"24\,\text{kJ}", "end", HOT)))
 
 
 GREEN = "#2b8a3e"

@@ -14,7 +14,10 @@ def _days(fid, label, end):
     f.tex(350, 130, r"P = 900\,\text{W}", "start", INK, 36, 250)
     f.tex(350, 210, r"8{,}0\,\text{min/vrk}", "start", INK, 36, 250)
     f.tex(350, 290, r"30\,\text{vrk}", "start", INK, 36, 250)
-    if end: f.tex(190, 390, r"E = 3{,}6\,\text{kWh}", "middle", HOT, 38, 320)
+    if end:
+        f.add('<g class="f" data-f="a">')
+        f.tex(190, 390, r"E = 3{,}6\,\text{kWh}", "middle", HOT, 38, 320)
+        f.add("</g>")
     return f.svg()
 
 
