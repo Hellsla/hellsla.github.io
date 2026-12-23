@@ -213,7 +213,7 @@
           {
             "text": "$7.67\\,\\text{km/s}$",
             "correct": true,
-            "feedback": "The lowest altitude is about $396\\,\\text{km}$ and the highest $400\\,\\text{km}$, so the orbit is almost a circle."
+            "feedback": "The lowest altitude is about $396\\,\\text{km}$ and the highest $400\\,\\text{km}$, so the orbit is almost a circle. Calculation gives the same: $v = \\sqrt{\\dfrac{\\gamma M}{r}} = \\sqrt{\\dfrac{3.984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2}{6.771 \\cdot 10^{6}\\,\\text{m}}} \\approx 7.67\\,\\text{km/s}$, $r = R + h = 6771\\,\\text{km}$."
           },
           {
             "text": "$7.70\\,\\text{km/s}$",

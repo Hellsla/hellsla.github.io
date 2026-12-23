@@ -207,7 +207,7 @@
           {
             "text": "$7{,}67\\,\\text{km/s}$",
             "correct": true,
-            "feedback": "Alin korkeus on noin $396\\,\\text{km}$ ja ylin $400\\,\\text{km}$, joten rata on lähes ympyrä."
+            "feedback": "Alin korkeus on noin $396\\,\\text{km}$ ja ylin $400\\,\\text{km}$, joten rata on lähes ympyrä. Sama saadaan laskemalla: $v = \\sqrt{\\dfrac{\\gamma M}{r}} = \\sqrt{\\dfrac{3{,}984 \\cdot 10^{14}\\,\\text{m}^3/\\text{s}^2}{6{,}771 \\cdot 10^{6}\\,\\text{m}}} \\approx 7{,}67\\,\\text{km/s}$, $r = R + h = 6771\\,\\text{km}$."
           },
           {
             "text": "$7{,}70\\,\\text{km/s}$",
