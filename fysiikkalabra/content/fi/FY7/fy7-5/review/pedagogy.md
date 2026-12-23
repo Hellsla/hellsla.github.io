@@ -1,20 +1,23 @@
 VERDICT: PASS
-CONTENT-HASH: 81d30fbc3134fc15
+CONTENT-HASH: aa0d9e65b4251071
+
 ## Blocking
 (none)
+
 ## Polish
-- inquiry.json (ennuste-sisalla, option 3 feedback) — "yhtä paljon kenttää tulee käämin alueelle kuin sieltä lähtee" is vague and suggests field flowing; say "käämin läpi kulkeva vuo $BA$ pysyy samana, koska käämin pinta-ala ja kenttä eivät muutu".
-- exit-ticket.json q2 — "kasvaa, kääntyy tasaisesti kaartuen huippuunsa" is clumsy; write "Vuo kasvaa, kaartuu tasaisesti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
-- inquiry.json tarkistus-2 hint 1 — "Mikä tangon elektroneihin kohdistuu" lacks the noun; write "Mikä voima kohdistuu tangon elektroneihin...".
-- lesson.md "Kaava: Induktiolaki" — one long paragraph (average, instantaneous, units, sign, magnitude); split into two or three short ones.
-- Experiments: the sim computes the formula being predicted (model values); acceptable here because the e·Δt product is a real discovery step, but note it in the conclusion (already says "model values").
+- assets/sims/fy7/fy7-5/sim.js — in "liikuta itse" the slider "Käämin vauhti $v = 0{,}10\,\text{m/s}$" stays shown although the hand sets the speed; hide it or mark it "ei käytössä".
+- content/fi/FY7/fy7-5/inquiry.json:104 — two consecutive sentences begin "Kun liikutat käämiä itse"; write "Kun liikutat käämiä itse, jännite lasketaan vauhdistasi, joka on enintään $0{,}5\,\text{m/s}$."
+- content/fi/FY7/fy7-5/inquiry.json:67 — "yhtä paljon kenttää tulee käämin alueelle kuin sieltä lähtee" suggests a flowing field; write "Kentän sisällä käämin läpi kulkeva vuo $BA$ pysyy samana, koska kenttä ja pinta-ala eivät muutu."
+- content/fi/FY7/fy7-5/exit-ticket.json:7 — clumsy; write "Käämin läpi kulkeva magneettivuo kasvaa, kaartuu tasaisesti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
+- content/fi/FY7/fy7-5/inquiry.json:321 — "Mikä tangon elektroneihin kohdistuu" lacks the noun; write "Mikä voima kohdistuu tangon elektroneihin, kun tanko liikkuu kentässä, ja mihin elektronit siirtyvät?"
+
 ## Checked
-- Path: Faraday phenomenon, flux, law, moving rod; fits slot goals; self-induction not touched; prerequisites fy7-3 and charged-particle force reviewed in the optional retrieval.
-- Predictions 1 and 2 are refutable by koe-1 (min 2), wrong options carry real misconceptions (field itself makes voltage; motion suffices; shorter time lowers voltage); feedback repairs, names model values.
-- koe-1/koe-2 lock the other variables; e·Δt product leads to the law; conclusion criteria observable.
-- Worked example staged in seven steps, units conversion explicit; "Etsi virhe" and siirto have real mistake feedback.
-- Rod derivation direction checked (electron force down, E down): consistent with figure text.
-- Sim change (extra-*-jalkeen-* at 390 and 1280): gradient, edged crosses, coil shadow, glow on curves; legible, no clutter, colours still carry no meaning alone (labels B, v, axes).
-- Figures (faraday, flux, graph, rod) legible at 390; graph figure sits after the predictions, so no answer disclosure.
-- Finnish: terms match glossary, case after units correct; workload one lesson.
-- Phone: koe-1 capture shows locked slider marked "(vakio)", readout understandable.
+- Path: Faraday, flux, law, graph, moving rod; dynamo question answered; slot goals, no self-induction.
+- Both predictions are argued before evidence and refutable by Koe 1; wrong-option feedback names the misconception.
+- Koe 1 and 2 lock the other variables; $e\cdot\Delta t$ leads to the law; conclusion criteria observable.
+- Drag mode (opened at 390 and 1280): flux and voltage follow the hand, zero inside the field; Kirjaa stays disabled, so it cannot enter experiment tables.
+- Choosing drag mode after Alkutila at 1280 reverts to vakiovauhdilla; no dead end seen.
+- Worked example: seven stages, unit conversion explicit; transfer and error-spotting feedback repair mistakes.
+- Figures legible at 390 and beside their text at 1280.
+- Exit ticket tests flux and rate of change; check 2 distractors misconception-based.
+- Phone captures: nothing clipped; readout understandable.

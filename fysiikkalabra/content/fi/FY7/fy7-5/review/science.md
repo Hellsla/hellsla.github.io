@@ -1,19 +1,22 @@
-VERDICT: PASS
-CONTENT-HASH: 81d30fbc3134fc15
+VERDICT: FAIL
+CONTENT-HASH: aa0d9e65b4251071
 
 ## Blocking
+- assets/sims/fy7/fy7-5/sim.js:37, 44 — **A** — in "liikuta itse" the voltage uses a low-pass-filtered speed (0,15 s) but the flux uses the unfiltered position, so the graphs disagree. Mouse drag to x = 0,05 m, then held still (B = 0,20 T, N = 10): Φ stays at 1,00 mWb while e reads −48, −31, −20, −13, −8, −5 mV over about 0,35 s, a clear tail over a flat Φ(t). This contradicts the central claim (constant flux, zero voltage) and the goal of reading e from the slope of Φ(t). A full entry at 0,5 m/s gives ∫e dt = −13,7 mV·s, not −NΔΦ = −20 mV·s. The model box does not mention the filter. — Smooth the motion, not the voltage: move the coil at the smoothed speed (`hand.x += hand.v * dt`, clamped, settling at the target), or use the actual speed `step / dt`. Update the assertion expecting 38,6 mV (tests/sims/fy7-5.json:178). A sentence about the delay alone would leave the wrong graph.
 
 ## Polish
-- assets/sims/fy7/fy7-5/sim.js:896-900 — the new field tint is not uniform: it is deeper in a central band and towards the left and right edges, while the model is a uniform field with a sharp edge. The even crosses carry the meaning, but the deeper edges could be read as a stronger field there. — Keep the tint uniform, or faint enough to read as lighting.
-- exit-ticket.json item 2 (answer) — at the instant $t_1$ it calls the rate of change "$\Delta\Phi : \Delta t$". The lesson gives the instantaneous value as the tangent slope, $e(t) = -N\,\mathrm{d}\Phi/\mathrm{d}t$. — Write "tangentin kulmakerroin $\mathrm{d}\Phi/\mathrm{d}t$".
+- inquiry.json:94, ennuste-vauhti, third option — "jännite kasvaa arvosta −20,0 mV arvoon −40,0 mV": the signed value falls. — "jännitteen suuruus kasvaa".
+- sim.js:131 — in "liikuta itse" the slider still says "Käämin vauhti", though it only sets the arrow-key speed. — Say so in the howto.
+- inquiry.json:197, criterion 3 — at 0,15 m/s the recorded values give −30,0 · 0,67 = −20,1 mV·s. — "likimain sama".
+- lessons/FY7/fy7-5/lesson-answers.py:20 — v = 0,30 m/s is beyond the slider (0,20 m/s). — Use 0,05 and 0,15.
 
 ## Checked
-- The sim.js diff is drawing only (gradient, cross halo, coil shadow and wire shading, curve glow, dot halo, arrow edge). overlap, phiAt, eAt, finish, simState, the controls and the adapter are unchanged.
-- e_tulo is sampled at x = 0.05 m and e_sisalla at x = 0.15 m, both in the right phases. My recomputation of the captured state t = 3.29 s gives Φ = 0.42 mWb, as shown.
-- Before/after captures at 390 and 1280 px: the curves, steps, axis scales and green overlap shading match the model. The shadow and glow do not read as a second coil or a second curve.
-- I recomputed all 31 lesson-answers.py values in one script with my own formulas: they match, and the lesson and inquiry numbers match them.
-- The graph figure is to scale (32 px/mWb, 89.75 px/s, breakpoints at 0.5/1.5/2.5/3.5 s, ±20 mV).
-- Rod figure: qv×B for an electron points down, so the bottom end is negative, E points down and F_s points up.
-- koe-1 isolates v and koe-2 isolates N. The optional speeds give −30.0 mV/0.67 s and −10.0 mV/2.00 s (8 s fits the axis). The model answer's e·Δt = −20 mWb is right.
-- kertaus, both predictions, virhe and check-1 each have exactly one correct option, and every distractor's feedback is right.
-- Conditions are stated where used: Φ = BA (uniform field perpendicular to the loop), e = vBl (v, l and B mutually perpendicular), average versus instantaneous voltage. Scope is within FY7.
+- All lesson, inquiry and exit-ticket numbers recomputed: they match.
+- Constant-speed run: −NBlv, 0, +NBlv, l : v and Φ = Bl² are right in the code.
+- koe-1 isolates v, koe-2 isolates N; a locked control forces the constant-speed run.
+- Hand mode in steady motion reaches the right voltage and sign; at rest wholly inside, e = 0.
+- Graph figure is to scale (0,5/1,5/2,5/3,5 s, 2,0 mWb, ±20 mV).
+- Rod figure: the electron's magnetic force points down, lower end negative, E down, F_s up.
+- Flux figure: 5, 3 and 0 field lines through the loop.
+- Each choice item has exactly one correct option.
+- Conditions of Φ = BA and e = vBl, and average versus instantaneous voltage, are stated; scope is within FY7.

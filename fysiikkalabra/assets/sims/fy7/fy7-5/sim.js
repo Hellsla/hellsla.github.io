@@ -9,10 +9,10 @@
 // entering voltage e_tulo, its duration t_tulo = l/v and the voltage inside e_sisalla. The speed select scales only the
 // pace (dt · speed); every value is computed in simulated time. window.simAdvance(s) advances a run for the tests.
 // "Liike: liikuta itse" (work queue 58.10): the reader drags the coil (sim-embed.js flSimDrag) or steps it with the arrow keys. The
-// coil follows the pointer at no more than VMAX = 0,5 m/s (a key step is travelled at the slider's speed v), the flux is
-// computed from its place as before, and the voltage from its speed: e = −N B l v_k · s, where v_k is the coil's signed
-// speed smoothed with a 0,15 s low-pass filter and s = +1 while the leading side enters the field, 0 wholly inside or
-// outside, −1 while leaving (dΦ/dx of one turn is B l s). No difference of flux values is taken, so there is no noise.
+// coil follows the pointer eased (time constant 0,05 s) at no more than VMAX = 0,5 m/s (a key step is travelled at the
+// slider's speed v), the flux is computed from its place as before, and the voltage from the speed it really had in that
+// step: e = −N B l v_k · s with s = +1 while the leading side enters the field, 0 wholly inside or outside, −1 while
+// leaving (dΦ/dx of one turn is B l s). The motion is smoothed, not the voltage, so e is the slope of the Φ drawn.
 // The graphs then scroll over the last 8 s; the clock runs only while the coil is held or moving. Nothing of a hand run
 // is a result (e_tulo, t_tulo, e_sisalla stay null), and an experiment that locks a control gets the constant-speed run.
 // window.simMove(x, speed, s) moves the coil towards x (m) for the tests.
@@ -30,7 +30,7 @@ new p5((p) => {
   let G = WIDE, sk = 1, fh = 13, labels = [];
   let slV, slB, selN, selSpeed, lV, lB, btn, readout;
   let t = 0, running = false, done = false, res = null;
-  const VMAX = 0.5, TAU = 0.15, KEYSTEP = 0.01;                          // m/s, s, m
+  const VMAX = 0.5, TAU = 0.05, KEYSTEP = 0.01;                          // m/s, s, m
   let selLiike, hand = { x: X0, target: X0, lim: VMAX, v: 0, t: 0, held: false, hist: [] };
   const manual = () => !!selLiike && selLiike.value() === 'itse';
   const slope = (x) => (x > 0 && x < L ? 1 : x > D && x < D + L ? -1 : 0);          // d(overlap)/dx
@@ -39,9 +39,11 @@ new p5((p) => {
   const handActive = () => hand.held || Math.abs(hand.target - hand.x) > 1e-7 || Math.abs(hand.v) > 5e-4;
   function handStep(dt) {                                                 // one step of the hand-moved coil, in real time
     if (!handActive()) { hand.v = 0; return; }
-    const S = params(), want = hand.target - hand.x, step = Math.max(-hand.lim * dt, Math.min(hand.lim * dt, want));
+    // the motion is smoothed, not the voltage: v is what the coil really did in this step, so e is the slope of the Φ drawn
+    const S = params(), want = hand.target - hand.x, ease = Math.abs(want) < 1e-6 ? want : want * (1 - Math.exp(-dt / TAU));
+    const step = Math.max(-hand.lim * dt, Math.min(hand.lim * dt, ease));
     hand.x += step;
-    hand.v += (step / dt - hand.v) * (1 - Math.exp(-dt / TAU));
+    hand.v = step / dt;
     hand.t += dt;
     hand.hist.push([hand.t, S.B * L * overlap(hand.x) * 1e3, handE(S)]);
     while (hand.hist.length > 2 && hand.hist[1][0] < hand.t - TMAX) hand.hist.shift();
