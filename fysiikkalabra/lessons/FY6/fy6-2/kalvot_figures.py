@@ -251,3 +251,18 @@ def bands():
 FIGURES = {"title": title, "gaps": gaps, "readings": readings, "across": across, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d,
            "reversed": reversed_leads, "ammeter-across": ammeter_across, "volt-series": volt_series, "ranges": ranges,
            "two-displays": two_displays, "small": small_reading, "big": big_range, "multimeter": multimeter, "wrong": wrong, "bands": bands, "limit": limit}
+
+
+
+_bands = FIGURES["bands"]
+
+
+def _bands_room():
+    """The right-hand reading's box a little further in: on a slide the label is larger than its box."""
+    svg = _bands()
+    old = '<foreignObject x="492" y="63.5"'
+    assert old in svg
+    return svg.replace(old, '<foreignObject x="480" y="63.5"')
+
+
+FIGURES["bands"] = _bands_room
