@@ -41,6 +41,7 @@
     "reading_tips": "Book tips",
     "media_nav": "Listen & Watch",
     "booklets": "Booklets",
+    "materials": "Materials",
     "teacher_nav": "For teachers",
     "reading_loan": "Borrow from Lauri",
     "reading_language": "Language",
@@ -3574,7 +3575,7 @@
   },
   "kaavat": {
     "title": "Formula index",
-    "lead": "The formulas named in the chapters, by module, with the names of the MAFY tables. A link opens the chapter that presents the formula.",
+    "lead": "The formulas named in the chapters, by module, with the names used in the formula table book. A link opens the chapter that presents the formula.",
     "in": "In chapters:",
     "link": "Formula index: the formulas named in the chapters"
   },

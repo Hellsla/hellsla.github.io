@@ -92,8 +92,8 @@ header.top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items
 .brand-name{display:flex;flex-direction:column;font:800 1.14rem/1.1 var(--sans);letter-spacing:-.01em;color:var(--brand-green);overflow-wrap:break-word}
 .brand-name small{font:700 .68rem/1.3 var(--sans);letter-spacing:.16em;text-transform:uppercase;margin-top:2px}
 header.top nav{display:flex;align-items:center;gap:4px;flex:none;margin-left:auto}
-header.top nav>a,.lang-menu>summary,.nav-menu>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font:600 var(--fs-ui) var(--sans);color:var(--ink-2);text-decoration:none;border-radius:999px}
-header.top nav>a:hover,.lang-menu>summary:hover,.nav-menu>summary:hover{color:var(--ink);background:var(--bg-tint)}
+header.top nav>a,.lang-menu>summary,.nav-menu>summary,.nav-more>summary{display:inline-flex;align-items:center;min-height:44px;padding:0 12px;font:600 var(--fs-ui) var(--sans);color:var(--ink-2);text-decoration:none;border-radius:999px}
+header.top nav>a:hover,.lang-menu>summary:hover,.nav-menu>summary:hover,.nav-more>summary:hover{color:var(--ink);background:var(--bg-tint)}
 header.top nav>a:active,.lang-menu>summary:active{background:var(--line)}
 @media (max-width:29.99rem){.brand{gap:8px}.brand-mark{width:34px;height:34px}.brand-name small{letter-spacing:.06em;max-width:7.5rem}.lang-menu>summary{padding:0 6px;gap:.3rem}header.top{column-gap:8px}header.top nav{gap:2px}}   /* room for the menu button beside "Selkeä suomi" and under "Upper secondary physics" (two lines) at 360 px */
 /* Valikko (design audit 2026-11-10, P0-1): under 72rem (58rem until the Kuuntele ja katso link, 2026-11-17) the header's links no longer disappear one by one; they all give
@@ -101,7 +101,7 @@ header.top nav>a:active,.lang-menu>summary:active{background:var(--line)}
    of the header is reachable on a phone. From 72rem the links show and the button is gone. The limit was 52rem until
    Opettajalle joined the links (2026-11-11): the English header then needs 904 px to stay on one row. */
 .nav-menu{display:none;position:relative;margin:0}
-@media (max-width:71.99rem){header.top nav>a{display:none}.nav-menu{display:block}}
+@media (max-width:71.99rem){header.top nav>a,.nav-more{display:none}.nav-menu{display:block}}
 /* on a phone the word gives way to the three bars (the button keeps its name for a screen reader): "Selkeä suomi" and
    "English" beside the brand leave no room for it at 360 px */
 @media (max-width:29.99rem){.nav-menu-t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
@@ -110,8 +110,24 @@ header.top nav>a:active,.lang-menu>summary:active{background:var(--line)}
 /* Haku (work queue 86.2-86.3): the magnifier stays in the header at every width, beside the menu button; the field with
    its results (templates/haku.js) and the shortcuts on the front page and haku.html */
 header.top nav>a.nav-search{display:inline-flex;justify-content:center;width:44px;padding:0;color:var(--ink);border:1px solid var(--line);background:var(--surface)}
-.nav-search-item{display:none}
-@media (max-width:26.24rem){header.top nav>a.nav-search{display:none}.nav-search-item{display:list-item}}   /* no room beside the menu and "Selkeä suomi": the link is the menu's first row */
+/* Materiaalit (menu plan 2026-12-23): Kirjavinkit, Kuuntele ja katso and Vihkot are one entry. In the header's row of links
+   it is a small menu of its own (details.nav-more, the list as the language list); in the menu of a narrow screen it is
+   the third row, which opens the three under it (details.nav-sub). The magnifier is in the header at every width and
+   Haku is no row of the menu; Opettajalle and Sivustosta are in the footer. */
+.nav-more{position:relative;margin:0}
+/* at 360 px the magnifier, the menu button and a long language name ("Selkeä suomi", "English"; build.py marks it data-long)
+   leave no room for the word Ruukkilabra: the mark alone is the brand there (the link keeps its name), so the header stays one row */
+@media (max-width:26.24rem){header.top:has(.lang-current[data-long]) .brand-name{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}}
+.nav-more>summary,.nav-sub>summary{gap:.4rem;list-style:none;cursor:pointer}
+.nav-more>summary::-webkit-details-marker,.nav-sub>summary::-webkit-details-marker{display:none}
+.nav-more>summary::before,.nav-more[open]>summary::before,.nav-sub>summary::before,.nav-sub[open]>summary::before{content:none;display:none}
+.nav-more>summary::after,.nav-sub>summary::after{content:"";width:.45rem;height:.45rem;border-right:2px solid currentColor;border-bottom:2px solid currentColor;transform:translateY(-2px) rotate(45deg);flex:none}
+.nav-more[open]>summary::after,.nav-sub[open]>summary::after{transform:translateY(2px) rotate(-135deg)}
+.nav-more[open]>summary{color:var(--ink);background:var(--bg-tint)}
+.nav-sub{margin:0}
+.nav-sub>summary{display:flex;align-items:center;justify-content:space-between;min-height:44px;padding:0 .75rem;border-radius:8px;color:var(--ink);font:600 var(--fs-ui) var(--sans)}
+.nav-sub>summary:hover{background:var(--bg-tint);color:var(--accent-deep)}
+.nav-sub>ul{list-style:none;margin:0;padding:0 0 0 .75rem}
 .haku{margin:0 0 .6rem;max-width:44rem}
 .haku input{box-sizing:border-box;width:100%;min-height:48px;padding:.5rem 1rem;font:500 1.0625rem var(--sans);color:var(--ink);background:var(--surface);border:1px solid var(--line);border-radius:12px}
 .haku input:focus-visible{outline:2px solid var(--accent-deep);outline-offset:1px}

@@ -41,6 +41,7 @@
     "reading_tips": "Kirjavinkit",
     "media_nav": "Kuuntele ja katso",
     "booklets": "Vihkot",
+    "materials": "Materiaalit",
     "teacher_nav": "Opettajalle",
     "reading_loan": "Lainattavissa Laurilta",
     "reading_language": "Kieli",
@@ -3563,7 +3564,7 @@
   },
   "kaavat": {
     "title": "Kaavahakemisto",
-    "lead": "Luvuissa nimetyt kaavat opintojaksoittain, MAFY-taulukoiden nimillä. Linkki vie lukuun, jossa kaava esitetään.",
+    "lead": "Luvuissa nimetyt kaavat opintojaksoittain, taulukkokirjan nimillä. Linkki vie lukuun, jossa kaava esitetään.",
     "in": "Luvuissa:",
     "link": "Kaavahakemisto: luvuissa nimetyt kaavat"
   },
