@@ -36,16 +36,16 @@
    "notes": "Koevastaukseen kirjoitetaan aina, mistä luettiin ja mitä luettu arvo tarkoittaa."},
 
   {"type": "teoria", "id": "linearisointi", "title": "Linearisointi: valitse akselit", "cols": "c46",
-   "left": [{"p": "Kirjoita malli muotoon $y = kx + b$.", "f": false},
+   "left": [{"p": "Kirjoita malli muotoon $y = kx + b$. Levosta alkava, tasaisesti kiihtyvä liike:", "f": false},
      {"math": "s = \\tfrac{a}{2} \\cdot t^2", "main": true},
      {"p": "$(t^2, s)$-kuvaaja on suora, jonka kulmakerroin on $\\tfrac{a}{2}$, joten $a = 2k$."},
-     {"p": "Muita: $p = C \\cdot \\tfrac{1}{V}$ ja $m = \\rho V + m_0$."}],
+     {"p": "Muita: $p = C \\cdot \\tfrac{1}{V}$ (lämpötila ja kaasun määrä vakiot) ja $m = \\rho V + m_0$ ($m_0$ on astian massa)."}],
    "right": [{"fig": "kalvo/linearise", "f": false}]},
 
   {"type": "teoria", "id": "lukeminen", "title": "Tangentti ja pinta-ala", "cols": "c46",
    "left": [{"p": "**Tangentin kulmakerroin:** muutosnopeus yhdellä hetkellä, esim. $(t,s)$-kuvaajasta nopeus.", "f": false},
      {"p": "**Pinta-ala:** $(t,v)$-kuvaajasta matka, $(x,F)$-kuvaajasta työ."},
-     {"p": "Sovite pätee vain **mitatulla alueella**."}],
+     {"p": "Sovite on osoitettu päteväksi vain **mitatulla alueella**."}],
    "right": [{"fig": "kalvo/tangent", "f": false}]},
 
   {"type": "pohdi", "id": "virhe-pisteet", "title": "Virhe 1: kulmakerroin kahdesta mittauspisteestä", "cols": "c46",
@@ -54,7 +54,7 @@
      {"p": "Lue suoran kahdesta **kaukana** olevasta pisteestä: $\\Delta x$ ja $\\Delta y$ ovat suuria.", "f": "x"}],
    "right": [{"fig": "kalvo/slope-points", "f": false}]},
 
-  {"type": "pohdi", "id": "virhe-akselit", "title": "Virhe 2: mitä kuvaajasta puuttuu?", "cols": "c46",
+  {"type": "pohdi", "id": "virhe-akselit", "title": "Virhe 2: mikä kuvaajassa on vialla?", "cols": "c46",
    "left": [{"p": "Etsi kuvaajasta kaksi virhettä.", "f": false},
      {"p": "Pystyakselilta puuttuu **yksikkö**.", "f": "x"},
      {"p": "Aika-akselin **asteikko ei ole tasavälinen**: väli $3$–$10$ on yhtä pitkä kuin väli $1$–$2$.", "f": "x"}],
@@ -78,7 +78,7 @@
      {"math": "\\Delta t = \\frac{8{,}7\\,\\text{s} - 8{,}1\\,\\text{s}}{2} = {n:dt:1}\\,\\text{s}"},
      {"h": "b) Virtaama ja sen rajat"},
      {"math": "Q = \\frac{1{,}50\\,\\text{l}}{8{,}4\\,\\text{s}} \\approx {n:Q:3}\\,\\text{l/s}"},
-     {"math": "\\Delta Q = \\frac{Q_\\text{max} - Q_\\text{min}}{2} = \\tfrac{1}{2}\\left(\\frac{1{,}50\\,\\text{l}}{8{,}1\\,\\text{s}} - \\frac{1{,}50\\,\\text{l}}{8{,}7\\,\\text{s}}\\right) \\approx {n:dQ:1}\\,\\text{l/s}"},
+     {"math": "\\Delta Q = \\frac{Q_\\text{max} - Q_\\text{min}}{2}"}, {"math": "= \\tfrac{1}{2}\\left(\\frac{1{,}50\\,\\text{l}}{8{,}1\\,\\text{s}} - \\frac{1{,}50\\,\\text{l}}{8{,}7\\,\\text{s}}\\right) \\approx {n:dQ:1}\\,\\text{l/s}"},
      {"answer": "$t = (8{,}4 \\pm 0{,}3)\\,\\text{s}$ ja $Q = ({n:Q:3} \\pm {n:dQ:1})\\,\\text{l/s}$"}],
    "right": [{"fig": "kalvo/times", "f": false}],
    "notes": "Suurin virtaama saadaan lyhimmällä ajalla. Suhteellinen epävarmuus on noin 4 %."},
@@ -86,7 +86,7 @@
   {"type": "pohdi", "id": "ekstrapolointi", "title": "Kuinka pitkä lapsesta tulee?", "cols": "c46",
    "left": [{"p": "Keksitty aineisto: lapsen pituus kasvaa $5$–$10$ vuoden iässä tasaisesti $6\\,\\text{cm}$ vuodessa. Suoran mukaan $40$-vuotiaana hän olisi yli kolmimetrinen. Mikä meni vikaan?", "f": false},
      {"p": "**Ekstrapolointi:** malli on osoitettu päteväksi vain mitatulla alueella.", "f": "x"},
-     {"p": "Kasvu loppuu aikuisiässä, joten oletus tasaisesta kasvusta rikkoutuu.", "f": "x"}],
+     {"p": "Kasvu loppuu aikuisikään mennessä, joten oletus tasaisesta kasvusta rikkoutuu.", "f": "x"}],
    "right": [{"fig": "kalvo/growth", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",

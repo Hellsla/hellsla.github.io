@@ -82,8 +82,8 @@ def bars_in_out():
     f = Fig("kal-en-moottori", 420, "Energiavirtakuvio: moottoriin tulee energia W o. Siitä 600 J lähtee hyötyenergiana ja 200 J "
             "häviöinä.", size=34)
     f.path("M20,120 H250 V300 H20 Z", RULE_LIGHT, INK, 3)
-    f.path("M250,120 H480 V100 L580,177 L480,255 V235 H250 Z", GOOD_LIGHT, INK, 3)
-    f.path("M250,235 H330 Q370,235 370,280 V320 H390 L340,380 L290,320 H310 V300 H250 Z", HEAT_LIGHT, INK, 3)
+    f.path("M250,120 H480 V100 L580,187 L480,275 V255 H250 Z", GOOD_LIGHT, INK, 3)
+    f.path("M250,255 H325 Q370,255 370,300 V320 H390 L347.5,380 L305,320 H325 V300 H250 Z", HEAT_LIGHT, INK, 3)
     _t(f, 135, 210, r"W_\text{o}", INK, w=200, size=46)
     _t(f, 370, 176, r"600\,\text{J}", INK, w=220, size=42)
     _t(f, 370, 60, r"\text{hyöty}", GOOD, w=200)
@@ -149,8 +149,8 @@ def hydro_flow():
     f = Fig("kal-en-voimala2", 440, "Vesivoimalan energiavirtakuvio: veden potentiaalienergiasta vapautuu teho P o, josta P a saadaan "
             "sähkönä ja loput häviää.", size=34)
     f.path("M20,100 H250 V320 H20 Z", WATER_LIGHT, INK, 3)
-    f.path("M250,100 H470 V80 L580,185 L470,290 V270 H250 Z", GOOD_LIGHT, INK, 3)
-    f.path("M250,270 H320 Q360,270 360,315 V340 H380 L332,395 L285,340 H305 V320 H250 Z", HEAT_LIGHT, INK, 3)
+    f.path("M250,100 H470 V80 L580,190 L470,300 V280 H250 Z", GOOD_LIGHT, INK, 3)
+    f.path("M250,280 H320 Q360,280 360,320 V340 H380 L340,395 L300,340 H320 V320 H250 Z", HEAT_LIGHT, INK, 3)
     _t(f, 135, 185, r"P_\text{o}", INK, w=200, size=46)
     _t(f, 135, 245, r"\text{vesi}", MUTED, w=200)
     _t(f, 370, 185, r"P_\text{a}", INK, w=200, size=46)

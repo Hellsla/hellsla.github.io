@@ -62,14 +62,13 @@ def wagons():
     _t(f, 190, 62, r"1{,}6\,\text{m/s}", VELOCITY, w=260)
     _t(f, 485, 100, r"v = 0", INK, w=180)
     wagon(160, 420); wagon(312, 420)
-    f.arrow(260, 385, 370, 385, VELOCITY, 10, 30)
+    f.arrow(260, 385, 360, 385, VELOCITY, 10, 30)
     _t(f, 480, 340, r"0{,}80\,\text{m/s}", VELOCITY, w=260)
     return f.svg()
 
 
 def balls():
-    f = Fig("kal-sl-pallot", 560, "Kaksi samanmassaista palloa osuu lattiaan samalla nopeudella. Ylempi on kumipallo, joka kimpoaa "
-            "takaisin ylös samalla nopeudella. Alempi on muovailuvahapallo, joka jää lattiaan.", size=34)
+    f = Fig("kal-sl-pallot", 560, "Kaksi samanmassaista palloa osuu lattiaan samalla nopeudella. Vasemmalla on kumipallo, joka kimpoaa takaisin ylös yhtä suurella vauhdilla. Oikealla on vahapallo, joka jää lattiaan.", size=34)
     for x, name, fill in ((150, r"\text{kumipallo}", "#c92a2a"), (450, r"\text{vahapallo}", SAND)):
         f.line(x - 130, 470, x + 130, 470, INK, 5)
         _t(f, x, 40, name, INK, w=280)
@@ -115,7 +114,7 @@ def ramp_momentum():
     f = Fig("kal-sl-alamaki", 460, "Pallo vierii alamäkeä. Sen nopeus ja liikemäärä kasvavat koko ajan, koska paino ja tukivoima "
             "antavat sille impulssin.", size=34)
     f.path("M20,90 L580,400 H20 Z", SAND_LIGHT, INK, 3)
-    for x, L in ((100, 60), (270, 120), (430, 180)):
+    for x, L in ((100, 60), (270, 106), (430, 136)):
         y = 90 + (x - 20) * 310 / 560 - 32
         f.circle(x, y, 28, "#c92a2a", INK, 3)
         ux, uy = 0.875, 0.484
@@ -141,8 +140,8 @@ def speed():
 
 
 def rocket():
-    f = Fig("kal-sl-raketti", 420, "Avaruudessa raketti puhaltaa kaasua taaksepäin. Kaasun liikemäärä osoittaa vasemmalle ja raketin "
-            "liikemäärä oikealle.", size=34)
+    f = Fig("kal-sl-raketti", 420, "Avaruudessa raketti puhaltaa kaasua taaksepäin. Kaasun liikemäärän muutos osoittaa vasemmalle ja raketin "
+            "liikemäärän muutos oikealle.", size=34)
     f.rect(10, 10, 580, 400, "#24384d", None, 0, 18)
     for k in range(24):
         f.circle(30 + (k * 137) % 540, 30 + (k * 91) % 360, 2.5, WHITE)
@@ -154,8 +153,8 @@ def rocket():
     f.arrow(360, 90, 510, 90, "#b197fc", 14, 38)
     _t(f, 160, 340, r"\text{kaasu}", WHITE, w=200)
     _t(f, 430, 340, r"\text{raketti}", WHITE, w=200)
-    _t(f, 160, 45, r"-\overline{p}", "#d0bfff", w=100, size=40)
-    _t(f, 450, 45, r"\overline{p}", "#d0bfff", w=100, size=40)
+    _t(f, 160, 45, r"-\Delta\overline{p}", "#d0bfff", w=150, size=40)
+    _t(f, 450, 45, r"\Delta\overline{p}", "#d0bfff", w=150, size=40)
     f.add('</g>')
     return f.svg()
 

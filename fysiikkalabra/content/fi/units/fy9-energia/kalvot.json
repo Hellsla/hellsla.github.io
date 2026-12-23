@@ -13,7 +13,7 @@
    "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Teho ei yksin ratkaise; aika on mukana."},
 
   {"type": "muistiinpano", "id": "laki", "title": "Säilyminen, teho ja hyötysuhde", "cols": "c46",
-   "left": [{"p": "Energia **säilyy**: se muuttuu muodosta toiseen ja siirtyy, mutta ei synny eikä katoa.", "f": false},
+   "left": [{"p": "Energia **säilyy**: se muuttuu muodosta toiseen ja siirtyy, mutta ei synny eikä katoa. Eristetyssä systeemissä kokonaisenergia pysyy samana:", "f": false},
      {"math": "E_\\text{alussa} = E_\\text{lopussa}", "main": true},
      {"math": "P = \\frac{\\Delta E}{\\Delta t}"},
      {"math": "\\eta = \\frac{W_\\text{a}}{W_\\text{o}} = \\frac{P_\\text{a}}{P_\\text{o}}"},
@@ -23,7 +23,7 @@
 
   {"type": "muistiinpano", "id": "lahteet", "title": "Mistä energia tulee?", "cols": "c46",
    "left": [{"p": "**Palaminen:**", "f": false}, {"math": "Q = Hm", "main": true, "f": false},
-     {"p": "**Voiman työ** ja **tasainen nosto:**"}, {"math": "W = Fs, \\qquad W = mgh", "main": true},
+     {"p": "**Liikkeen suuntaisen vakiovoiman työ** ja **tasainen nosto:**"}, {"math": "W = Fs, \\qquad W = mgh", "main": true},
      {"p": "**Kilowattitunti** on energian yksikkö:"}, {"math": "1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}"}],
    "right": [{"fig": "kalvo/heating", "f": false}]},
 
@@ -74,8 +74,8 @@
 
   {"type": "pohdi", "id": "soveltava", "title": "Ovi auki: viileneekö keittiö?", "cols": "c46",
    "left": [{"p": "Kuumana päivänä joku jättää jääkaapin oven auki, jotta keittiö viilenisi. Mitä tapahtuu?", "f": false},
-     {"p": "**Keittiö lämpenee.** Jääkaappi siirtää lämpöä sisältään takaosaan, joka on samassa huoneessa.", "f": "x"},
-     {"p": "Lisäksi sen ottama **sähköenergia** päätyy keittiöön. Energia säilyy."}],
+     {"p": "**Keittiö lämpenee.** Jääkaappi ottaa lämpöä keittiöstä ja luovuttaa sen takaosastaan takaisin samaan huoneeseen. Tämä ei viilennä huonetta.", "f": "x"},
+     {"p": "Huonetta lämmittää jääkaapin ottama **sähköenergia**, joka päätyy lopulta keittiöön. Energia säilyy."}],
    "right": [{"fig": "kalvo/fridge", "f": false}],
    "notes": "Kysy vielä: miksi ilmalämpöpumppu voi viilentää huoneen? (Siinä lämpö siirretään ulos.)"},
 

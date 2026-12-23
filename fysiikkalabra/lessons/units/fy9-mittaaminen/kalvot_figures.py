@@ -46,8 +46,8 @@ def tunnista():
     return chart("kal-mi-tunnista", "Tunnistuskaavio: mitä tehtävä kertoo ja mitä käytetään.", [
         ("sama mittaus toistettu", r"$\bar{x} \pm \Delta x$"),
         ("pisteet suoralla, kysytään suuretta", r"$k = \Delta y : \Delta x$"),
-        ("pisteet kaarevalla, kysytään nopeutta", "tangentin kulmakerroin"),
-        (r"$(t,v)\text{- tai }(x,F)\text{-kuvaaja}$", "pinta-ala: matka tai työ"),
+        (r"$(t,s)\text{-pisteet kaarevalla: nopeus?}$", "tangentin kulmakerroin"),
+        (r"$(t,v)\text{: matka? }(x,F)\text{: työ?}$", "käyrän alle jäävä pinta-ala"),
         ("malli ei ole suora", r"$\text{linearisointi: } y = kx + b$")], lw=640)
 
 
@@ -92,11 +92,11 @@ def slope_points():
     ax.line([(0, 1.0), (7.6, 7.08)], INK, 5)
     for x, y in ((1, 2.1), (2, 2.3), (3, 3.7), (4, 3.9), (5, 5.3), (6, 5.5), (7, 6.8)): ax.point(x, y, COLD, 12)
     f.add(OPEN)
-    for x in (0.5, 7.3):
+    for x in (0.5, 6.5):
         f.circle(ax.X(x), ax.Y(1 + 0.8 * x), 17, "none", HEAT, 6)
-    f.line(ax.X(0.5), ax.Y(1.4), ax.X(7.3), ax.Y(1.4), HEAT, 4, "9 7"); f.line(ax.X(7.3), ax.Y(1.4), ax.X(7.3), ax.Y(6.84), HEAT, 4, "9 7")
+    f.line(ax.X(0.5), ax.Y(1.4), ax.X(6.5), ax.Y(1.4), HEAT, 4, "9 7"); f.line(ax.X(6.5), ax.Y(1.4), ax.X(6.5), ax.Y(6.2), HEAT, 4, "9 7")
     _t(f, ax.X(3.9), ax.Y(0.65), r"\Delta x", HEAT, w=100, size=40)
-    _t(f, ax.X(7.6), ax.Y(3.8), r"\Delta y", HEAT, "start", w=90, size=40)
+    _t(f, ax.X(6.8), ax.Y(3.0), r"\Delta y", HEAT, "start", w=90, size=40)
     f.add(CLOSE)
     return f.svg()
 
@@ -121,11 +121,11 @@ def ruler():
             "päästä. Asteikon ensimmäinen näkyvä merkki ei ole kappaleen alussa.", size=34)
     f.rect(70, 90, 440, 44, "#c7735f", INK, 3, 8)
     f.path("M70,180 L570,180 L570,280 L70,280 L86,255 L68,232 L88,205 Z", SAND_LIGHT, INK, 3)
-    for k in range(0, 25):
-        x = 110 + 18 * k
+    for k in range(3, 29):                       # the zero (x = 52) falls in the worn part
+        x = 52 + 18 * k
         f.line(x, 180, x, 214 if k % 5 == 0 else 200, INK, 2.5)
-    for k in (1, 2, 3, 4):
-        _t(f, 110 + 18 * 5 * k, 245, str(k), w=60)
+    for k in (1, 2, 3, 4, 5):
+        _t(f, 52 + 18 * 5 * k, 245, str(k), w=60)
     f.line(70, 60, 70, 180, MUTED, 2.5, "7 6"); f.line(510, 60, 510, 180, MUTED, 2.5, "7 6")
     f.add(OPEN)
     _t(f, 290, 340, r"\text{sama virhe joka kerta}", HEAT, w=520, size=38)
@@ -134,7 +134,7 @@ def ruler():
 
 
 def tap():
-    f = Fig("kal-mi-hana", 480, "Hana, josta vesi valuu litran mitta-astiaan. Astiaan kertyy 1,50 litraa, ja aika mitataan sekuntikellolla.", size=34)
+    f = Fig("kal-mi-hana", 480, "Hana, josta vesi valuu mitta-astiaan. Astiaan kertyy 1,50 litraa, ja aika mitataan sekuntikellolla.", size=34)
     f.path("M40,60 H220 Q260,60 260,100 V130 H220 V100 H40 Z", ALUMINIUM, INK, 4)
     f.rect(230, 130, 20, 190, WATER_LIGHT, None, 0)
     f.path("M160,200 V420 Q160,440 180,440 H300 Q320,440 320,420 V200", "none", INK, 5)
