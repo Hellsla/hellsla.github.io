@@ -335,7 +335,7 @@ Atomimassayksiköissä $m = 3{,}324 \cdot 10^{-26}\,\text{kg} : (1{,}661 \cdot 1
 Neonissa on myös isotooppi neon-22. Sen ionit osuisivat $27{,}4\,\text{cm}$:n päähän eli noin $2{,}5\,\text{cm}$ kauemmas, sillä samalla vauhdilla säde kasvaa massan mukana. Vauhti $3{,}00 \cdot 10^{5}\,\text{m/s}$ on noin $0{,}1\,\%$ valon nopeudesta. Siksi kaava $r = mv : (|q|B)$ pätee hyvin.
 
 ## Yleinen virhekäsitys
-Moni ajattelee, että magneettikenttä vetää varattua hiukkasta kentän suuntaan tai napaa kohti, kuten magneetti vetää rautanaulaa. Moni ajattelee myös, että kenttä kiihdyttää hiukkasta. Näin ei ole. Magneettinen voima on aina kohtisuorassa sekä nopeutta että kenttää vastaan. Siksi se ei tee työtä eikä muuta hiukkasen vauhtia. Se vain kääntää liikkeen suuntaa. Hiukkasen vauhtia voi kasvattaa vain sähkökenttä. Siksi kiihdyttimissä on sekä sähkökenttiä että magneetteja.
+Moni ajattelee, että magneettikenttä vetää varattua hiukkasta kentän suuntaan tai napaa kohti, kuten magneetti vetää rautanaulaa. Moni ajattelee myös, että kenttä kasvattaa hiukkasen vauhtia. Näin ei ole. Magneettinen voima on aina kohtisuorassa sekä nopeutta että kenttää vastaan. Siksi se ei tee työtä eikä muuta hiukkasen vauhtia. Se vain kääntää liikkeen suuntaa. Hiukkasen vauhtia voi kasvattaa vain sähkökenttä. Siksi kiihdyttimissä on sekä sähkökenttiä että magneetteja.
 
 Toinen virhe on unohtaa varauksen merkki. Oikean käden sääntö antaa voiman suunnan positiiviselle varaukselle. Negatiiviseen varaukseen voima vaikuttaa vastakkaiseen suuntaan. Elektroni lentää samalla vauhdilla samaan kenttään kuin protoni. Se kaartuu vastakkaiseen suuntaan. Sen radan säde on noin $1840$ kertaa pienempi, koska sen massa on niin paljon pienempi.
 

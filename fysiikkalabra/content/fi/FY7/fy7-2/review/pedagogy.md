@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a696e984e19def02
+CONTENT-HASH: 3e795718a9687d09
 
 ## Blocking
 - none
@@ -12,9 +12,8 @@ CONTENT-HASH: a696e984e19def02
 - inquiry.json:332 — a display block splits the sentence in the Etsi virhe feedback — NYT "volteissa, $$…$$, ja opiskelija" -> UUSI "volteissa ($2{,}0\,\text{kV} = 2000\,\text{V}$), ja opiskelija".
 
 ## Checked
-- Full lesson and inquiry: path from FY6 work and circular motion to the radius, selector and spectrometer; opening question answered.
-- Three predictions before evidence; koe 1 and koe 2 can refute them; controlled parameters locked.
-- Figures at 390 px legible and beside their text; four option figures distinguishable.
-- Cyclotron figure: clockwise spiral, growing radius, "q > 0" readable.
-- Simulation run at 390 px (both experiments): readout matches feedback (10,4 cm; 24 fN).
-- Worked example staged; exit ticket and checks sound.
+- Delta only: the diffs read in context; screenshots not needed (wording and one formula).
+- The misconception now says the field does not increase the speed, only turns it; no suggestion of zero acceleration.
+- Find-error feedback: 4.57 cm times the square root of 2 gives 6.46 cm, so the shown step is now exact.
+- Nothing new is disclosed early.
+- Hash identical at start and end.

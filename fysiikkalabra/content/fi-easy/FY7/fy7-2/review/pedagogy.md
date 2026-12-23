@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 97f3c343893e5739
+CONTENT-HASH: 82e27ba60cba53dd
 
 ## Blocking
 - none
@@ -12,8 +12,8 @@ CONTENT-HASH: 97f3c343893e5739
 - inquiry.json:332 — NYT "voltteina: $$…$$. Opiskelija" -> UUSI "voltteina ($2{,}0\,\text{kV} = 2000\,\text{V}$). Opiskelija".
 
 ## Checked
-- Full easy text: short sentences, terms explained at first use, same physics and numbers as fi.
-- Predictions, experiments, locked parameters and feedback match fi.
-- Easy-page figures, including the cyclotron, legible at 390 px.
-- Worked example staged; exit ticket sound.
-- The packet says check_lesson.py was not run for this language; layout not rechecked here.
+- Delta only: the diffs read in context; screenshots not needed (wording and one formula).
+- The misconception now says the field does not increase the speed, only turns it; no suggestion of zero acceleration.
+- Find-error feedback: 4.57 cm times the square root of 2 gives 6.46 cm, so the shown step is now exact.
+- Nothing new is disclosed early.
+- Hash identical at start and end.

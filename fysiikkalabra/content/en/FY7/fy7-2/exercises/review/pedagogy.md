@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: d33fd953f97c57de
+CONTENT-HASH: 48f095db05f44b4f
 
 ## Blocking
 - none
@@ -8,8 +8,9 @@ CONTENT-HASH: d33fd953f97c57de
 - none
 
 ## Checked
-- Delta only: $2\pi$ and $\tfrac{1}{2}$ in three numeric-mistake feedbacks are set as mathematics; the feedback script typesets strings containing `$`, and the meaning is unchanged.
-- Distractor feedback "$r \propto v$, and does not grow any faster than that" still names the misconception and repairs it; clearer than "not steeper".
-- solutions.md wording change (ion beam in the vacuum chamber) reads correctly and drops the unsupported "so" causation.
-- No screenshots needed: wording and math markup only.
-- Hash d33fd953f97c57de at start and end.
+- Delta only: the diff read in context; screenshots not needed (wording only).
+- The new wording says the magnetic force leaves the speed unchanged and turns the direction; it no longer suggests there is no acceleration.
+- Feedback still names the misconception and repairs it; nothing new is disclosed early.
+- Solutions L1-06 and the period task still explain the principle; other changes in the diff (math markup, small wording) read correctly.
+- No remaining "does not accelerate" wording about the magnetic force in the fy7-2 files (grep).
+- Hash identical at start and end.

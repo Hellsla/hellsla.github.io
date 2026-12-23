@@ -452,3 +452,8 @@ Magneettinen voima antaa normaalikiihtyvyyden; vain vauhti pysyy vakiona. Korjat
 - solutions.md:56: NYT "The field neither accelerates nor brakes the proton" -> UUSI "The field neither speeds up nor slows down the proton"
 
 Lisäksi L2-05: suomen solutions.md:134 perustelee "joten"-sanalla, että 210 eV:n energian vuoksi suihku kulkee törmäyksittä; englannista perustelu on jo poistettu.
+
+## B 983: tehty haarassa claude/fy7-voima (fi, en, fi-easy)
+
+fy7-2: inquiry.json:68 (sama sanamuoto, "ei jarruta eikä kiihdytä" -> "ei kasvata eikä pienennä vauhtia"), harjoitusten L2-07-palaute, solutions.md:54 ja :152 (en :56, :158), L2-05:n "joten" pois.
+Ei muutettu: fy7-4 exercises.json:69 (rajattu "kulkusuunnassa", oikein). Muita osumia FY7:n luvuissa, kokeessa ja rutiineissa ei ollut.
