@@ -113,7 +113,7 @@ def _wire_p(solved):
     if solved:
         f.tex(cx + 112, y - 26, "r", "middle", INK, 40)
     else:
-        f.tex(cx + 112, y + 28, r"r = 4{,}0\,\text{cm}", "middle", INK, 36, 210)
+        f.tex(cx + 122, y + 28, r"r = 4{,}0\,\text{cm}", "middle", INK, 36, 210)
     px = cx + r
     if solved:
         cross_in(f, px, y, 22, FIELD)
