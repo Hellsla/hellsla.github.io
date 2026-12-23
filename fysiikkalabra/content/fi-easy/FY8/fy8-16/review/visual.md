@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6e8d746c3da565a7
+CONTENT-HASH: f59e2d612fb8f167
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Batch delta review: changed passages captured at 390 px from the built fi-easy page (details and choices opened; scratchpad snip-les16-fi-easy); no KaTeX errors, page width 390.
-- fig-6…fig-10 and fig-12 captures at 390 px; aria-label of the binding-energy graph read.
+- Delta, own captures of the built fi-easy page at 390 and 1280 px: Pohjatiedot box; calcium-line transfer task with hints and solution (417,0 nm, 260 Mpc) and wrong-value feedback (c in m/s); year-conversion feedback (365,25, 390 px).
+- Binding-energy figure at 390 px.
+- No KaTeX errors, page width 390/1280.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
