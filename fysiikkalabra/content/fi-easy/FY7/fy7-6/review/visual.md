@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 558dfe0b3b57598e
+CONTENT-HASH: cb6c101e47f3301a
 
 ## Blocking
 
@@ -8,4 +8,9 @@ CONTENT-HASH: 558dfe0b3b57598e
 - [Minor] lesson.md, new subsection — "Tulos sopii voimaan" is unclear; write "Tulos sopii yhteen voiman suunnan kanssa".
 
 ## Checked
-batch delta review: fig-1…5-390, sim-390, own 390 px renders of the changed text and of the slit tube while falling (small loops, legible); no clipping or broken maths.
+- Delta since the last PASS only; unchanged text and figures rely on it.
+- Own 390 px renders of preview/fi-easy/fy7-6.html: the "Erinimiset navat" paragraph and the opened inquiry feedback "lähestyykö vai loittoneeko"; both correct.
+- No KaTeX errors, page width 390 px in these renders.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4
