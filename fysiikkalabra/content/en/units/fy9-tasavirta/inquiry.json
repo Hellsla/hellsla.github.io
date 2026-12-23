@@ -178,7 +178,7 @@
             "feedback": "You used the diameter as the radius, which made the cross-sectional area four times too large. The radius is $0.15\\,\\text{mm}$."
           },
           {
-            "value": 0.5203,
+            "value": 0.6114,
             "feedback": "You calculated the resistivity from a single point as the ratio $\\tfrac{R}{l}$, which includes the resistance of the measuring leads. Use the slope $\\tfrac{\\Delta R}{\\Delta l}$."
           }
         ],

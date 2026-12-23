@@ -458,7 +458,7 @@
             {
               "key": "units_precision",
               "points": 1,
-              "detail": "$\\mu_0 \\approx 1.27 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$; results $1.22$–$1.32 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ are accepted."
+              "detail": "$\\mu_0 \\approx 1.27 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$; results $1.22$–$1.31 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ are accepted."
             },
             {
               "key": "reasonableness",
@@ -688,7 +688,7 @@
           "hints": [
             "Where might the assumption in the group's calculation fail? When is the approximation $\\sin\\theta \\approx \\tan\\theta$ good?",
             "For each order compare the ratio $\\dfrac{x}{L}$ used by the group with $\\sin\\theta$ calculated from the tangent. Which order has the greater error, and why?",
-            "Check the third conclusion: what condition must hold for a third-order maximum to exist? With the wavelength of part a calculate $\\sin\\theta_3$ and the angle $\\theta_3$, and then the distance $x_3 = L\\tan\\theta_3$. Does the maximum fit on the wall, and is it bright?"
+            "Check the conclusion about the grating: what condition must hold for a third-order maximum to exist? With the wavelength of part a calculate $\\sin\\theta_3$ and the angle $\\theta_3$, and then the distance $x_3 = L\\tan\\theta_3$. Does the maximum fit on the wall, and is it bright?"
           ],
           "criteria": [
             {
@@ -960,7 +960,7 @@
           "text": "Read from the source the circumference of the LHC and how many turns the protons make per second. From these, calculate the speed of the protons and compare it with the speed of light. What can be concluded from the comparison and what cannot? Take into account the precision with which the figures of the source are given.",
           "hints": [
             "What information do you need to calculate the speed? Find it in the *Facts and figures* section of the CERN page.",
-            "The speed is $v = \\dfrac{s}{t}$. When the proton makes $N$ revolutions per second and the circumference is $\\ell$, the distance travelled in a second is $s = Nl$.",
+            "The speed is $v = \\dfrac{s}{t}$. When the proton makes $N$ revolutions per second and the circumference is $l$, the distance travelled in a second is $s = Nl$.",
             "Substitute the circumference in metres and the number of revolutions per second. Compare the speed with the speed of light with the quotient $\\dfrac{v}{c}$. How many significant figures do the numbers of the source have, and what can you conclude about the difference from that?"
           ],
           "answer": {

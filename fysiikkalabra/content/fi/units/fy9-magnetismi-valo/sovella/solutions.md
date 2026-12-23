@@ -471,7 +471,7 @@ $$, sama tulos. Kiihtyvyys on valtava, koska protonin massa on hyvin pieni ja vo
 ## fy9-magnetismi-valo-s7
 
 ### a)
-**Annettu:** aineistosta (CERN, tarkistettu 16.11.2026) LHC:n kehän pituus $\ell = 26\,659\,\text{m}$ ja kierrosten määrä $N = 11\,245$ ajassa $t = 1\,\text{s}$; valon nopeus $c = 2{,}99792458 \cdot 10^8\,\text{m/s}$
+**Annettu:** aineistosta (CERN, tarkistettu 16.11.2026) LHC:n kehän pituus $l = 26\,659\,\text{m}$ ja kierrosten määrä $N = 11\,245$ ajassa $t = 1\,\text{s}$; valon nopeus $c = 2{,}99792458 \cdot 10^8\,\text{m/s}$
 **Kysytty:** protonien vauhti $v$ ja sen vertailu valon nopeuteen
 **Periaate:** Kiihdytyksen jälkeen protonit kiertävät rengasta vakiovauhdilla, joten vauhti on kuljettu matka jaettuna siihen kuluneella ajalla (luku *Ympyrärata: jaksonaika ja ratanopeus*). Yhdellä kierroksella protoni kulkee kehän pituuden, joten sekunnissa se kulkee matkan $s = Nl$.
 **Kaava:** $v = \dfrac{s}{t} = \dfrac{Nl}{t}$
@@ -1312,7 +1312,7 @@ Potentiaalienergia ei katoa. Pyörrevirrat kulkevat kuparin resistanssin läpi, 
 
 Jos magneetti käännetään toisin päin, vuo muuttuu samalla nopeudella, vain kentän suunta on toinen. Induktiovirran kiertosuunta vaihtuu, mutta Lenzin lain mukaan sen kenttä vastustaa edelleen vuon muutosta, joten vastusvoima ja putoamisaika pysyvät samoina.
 
-Ennusteen voi testata mittaamalla putoamisajan rakoputkessa ja vertaamalla sitä ehjän putken aikaan.
+Ennusteen voi testata mittaamalla putoamisajan rakoputkessa ja vertaamalla sitä ehjän putken ja muoviputken aikoihin.
 
 ### Yleisiä virheitä
 - a-kohdassa putoamisaika lasketaan kaavalla $t = \sqrt{s/g}$ tai $t = s/g$.

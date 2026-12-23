@@ -60,8 +60,8 @@
 
 ### a)
 **Find:** why a constantan wire was chosen for the measurement and not a copper wire
-**Principle:** The resistance of a wire $R = \rho\,\tfrac{L}{A}$ is the greater, the greater the resistivity $\rho$ of the material. The resistance to be measured must be clearly greater than the contact resistance and the resolution of the meters.
-**Model answer:** The resistivity of constantan is about $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, about 30 times that of copper ($\approx 1.7\cdot 10^{-8}\,\Omega\cdot\text{m}$). A wire of the same thickness and $0.2$–$1.2\,\text{m}$ long therefore has a resistance of a few ohms when made of constantan, but only about $0.02$–$0.1\,\Omega$ when made of copper. The resistance of a copper wire would be lost in the contact resistance of the clips and leads and in the resolution of the meters. In addition, the resistivity of constantan changes very little with temperature, so the heating caused by the current does not change the readings. The resistivity of copper, in contrast, increases as the temperature rises.
+**Principle:** The resistance of a wire $R = \rho\,\tfrac{L}{A}$ is the greater, the greater the resistivity $\rho$ of the material. The resistance to be measured must stand out from the contact resistance and be clearly greater than the resolution of the meters.
+**Model answer:** The resistivity of constantan is about $5\cdot 10^{-7}\,\Omega\cdot\text{m}$, about 30 times that of copper ($\approx 1.7\cdot 10^{-8}\,\Omega\cdot\text{m}$). A wire of the same thickness and $0.2$–$1.2\,\text{m}$ long therefore has a resistance of about $0.5$–$3\,\Omega$ when made of constantan, but only about $0.02$–$0.1\,\Omega$ when made of copper. The resistance of a copper wire would be lost in the contact resistance of the clips and leads and in the resolution of the meters. In addition, the resistivity of constantan changes very little with temperature, so the heating caused by the current does not change the readings. The resistivity of copper, in contrast, increases as the temperature rises.
 
 ### b)
 **Find:** a graph whose points lie on a straight line, and a line fitted to it

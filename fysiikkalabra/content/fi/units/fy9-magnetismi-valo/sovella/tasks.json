@@ -458,7 +458,7 @@
       {
        "key": "units_precision",
        "points": 1,
-       "detail": "$\\mu_0 \\approx 1{,}27 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$; tulokset $1{,}22$–$1{,}32 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ hyväksytään."
+       "detail": "$\\mu_0 \\approx 1{,}27 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$; tulokset $1{,}22$–$1{,}31 \\cdot 10^{-6}\\,\\tfrac{\\text{Vs}}{\\text{Am}}$ hyväksytään."
       },
       {
        "key": "reasonableness",
@@ -688,7 +688,7 @@
      "hints": [
        "Missä ryhmän laskussa oletus voi pettää? Milloin approksimaatio $\\sin\\theta \\approx \\tan\\theta$ on hyvä?",
        "Vertaa ryhmän käyttämää suhdetta $\\dfrac{x}{L}$ tangentista laskettuun $\\sin\\theta$:aan kummallekin kertaluvulle. Kumman kertaluvun virhe on suurempi, ja miksi?",
-       "Tarkista kolmas johtopäätös: mikä ehto kolmannen kertaluvun maksimin olemassaololle pätee? Laske a-kohdan aallonpituudella $\\sin\\theta_3$ ja kulma $\\theta_3$, ja sen jälkeen etäisyys $x_3 = L\\tan\\theta_3$. Mahtuuko maksimi seinälle, ja onko se kirkas?"
+       "Tarkista hilaa koskeva johtopäätös: mikä ehto kolmannen kertaluvun maksimin olemassaololle pätee? Laske a-kohdan aallonpituudella $\\sin\\theta_3$ ja kulma $\\theta_3$, ja sen jälkeen etäisyys $x_3 = L\\tan\\theta_3$. Mahtuuko maksimi seinälle, ja onko se kirkas?"
      ],
      "criteria": [
       {
@@ -960,7 +960,7 @@
      "text": "Lue aineistosta LHC:n kehän pituus ja se, kuinka monta kierrosta protonit kiertävät sekunnissa. Laske näistä protonien vauhti ja vertaa sitä valon nopeuteen. Mitä vertailusta voi päätellä ja mitä ei? Ota huomioon, millä tarkkuudella aineiston luvut on annettu.",
      "hints": [
        "Mitä tietoja tarvitset vauhdin laskemiseen? Etsi ne CERNin sivun kohdasta *Facts and figures*.",
-       "Vauhti on $v = \\dfrac{s}{t}$. Kun protoni kiertää $N$ kierrosta sekunnissa ja kehän pituus on $\\ell$, kuljettu matka sekunnissa on $s = Nl$.",
+       "Vauhti on $v = \\dfrac{s}{t}$. Kun protoni kiertää $N$ kierrosta sekunnissa ja kehän pituus on $l$, kuljettu matka sekunnissa on $s = Nl$.",
        "Sijoita kehän pituus metreinä ja kierrosten määrä sekunnissa. Vertaa vauhtia valon nopeuteen osamäärällä $\\dfrac{v}{c}$. Kuinka monta merkitsevää numeroa aineiston luvuissa on, ja mitä sen perusteella voi päätellä erosta?"
      ],
      "answer": {

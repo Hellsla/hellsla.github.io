@@ -1027,7 +1027,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Kuinka suuri teho muuttuu rengossa keskimäärin sisäenergiaksi?",
+     "text": "Kuinka suuri teho muuttuu renkaassa keskimäärin sisäenergiaksi?",
      "answer": {
       "value": 1.06,
       "unit": "mW",
@@ -1060,7 +1060,7 @@
      "id": "d",
      "kind": "word",
      "points": 4,
-     "text": "Hetkellä, jolloin magneettivuon tiheys osoittaa ylöspäin ja kasvaa, rengasta katsotaan ylhäältä. Mihin suuntaan rengon virta kiertää ja miksi? Miksi virta ei estä vuota muuttumasta kokonaan, ja mistä renkaan sisäenergia on peräisin?",
+     "text": "Hetkellä, jolloin magneettivuon tiheys osoittaa ylöspäin ja kasvaa, rengasta katsotaan ylhäältä. Mihin suuntaan renkaan virta kiertää ja miksi? Miksi virta ei estä vuota muuttumasta kokonaan, ja mistä renkaan sisäenergia on peräisin?",
      "criteria": [
       {
        "text": "Lenzin laki: induktiovirran oma kenttä vastustaa vuon muutosta. Vuo ylöspäin kasvaa, joten renkaan oma kenttä osoittaa renkaan sisällä alaspäin.",

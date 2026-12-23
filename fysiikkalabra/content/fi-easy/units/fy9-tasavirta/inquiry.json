@@ -178,7 +178,7 @@
             "feedback": "Käytit halkaisijaa säteenä. Silloin poikkipinta-ala tuli nelinkertaiseksi. Säde on $0{,}15\\,\\text{mm}$."
           },
           {
-            "value": 0.5203,
+            "value": 0.6114,
             "feedback": "Laskit resistiivisyyden yhdestä pisteestä suhteena $\\tfrac{R}{l}$. Silloin mukana on myös mittausjohtojen resistanssi. Käytä kulmakerrointa $\\tfrac{\\Delta R}{\\Delta l}$."
           }
         ],

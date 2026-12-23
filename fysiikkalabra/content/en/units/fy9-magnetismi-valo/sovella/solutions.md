@@ -471,7 +471,7 @@ $$, the same result. The acceleration is enormous because the mass of the proton
 ## fy9-magnetismi-valo-s7
 
 ### a)
-**Given:** from the source (CERN, checked 16 Nov 2026) the circumference of the LHC $\ell = 26\,659\,\text{m}$ and the number of turns $N = 11\,245$ in the time $t = 1\,\text{s}$; the speed of light $c = 2.99792458 \cdot 10^8\,\text{m/s}$
+**Given:** from the source (CERN, checked 16 Nov 2026) the circumference of the LHC $l = 26\,659\,\text{m}$ and the number of turns $N = 11\,245$ in the time $t = 1\,\text{s}$; the speed of light $c = 2.99792458 \cdot 10^8\,\text{m/s}$
 **Find:** the speed $v$ of the protons and its comparison with the speed of light
 **Principle:** After the acceleration the protons go round the ring at constant speed, so the speed is the distance travelled divided by the time taken (chapter *Moving in a circle: period and speed*). In one turn a proton travels the circumference, so in one second it travels the distance $s = Nl$.
 **Formula:** $v = \dfrac{s}{t} = \dfrac{Nl}{t}$
@@ -1312,7 +1312,7 @@ Potential energy is not lost. The eddy currents flow through the resistance of t
 
 If the magnet is turned the other way round, the flux changes at the same rate, only the direction of the field is the other. The direction of circulation of the induced current changes, but by Lenz's law its field still opposes the change of the flux, so the drag force and the falling time stay the same.
 
-The prediction can be tested by measuring the falling time in the slit tube and comparing it with the time in the intact tube.
+The prediction can be tested by measuring the falling time in the slit tube and comparing it with the times in the intact tube and the plastic tube.
 
 ### Yleisiä virheitä
 - In part a the falling time is calculated with the formula $t = \sqrt{s/g}$ or $t = s/g$.

@@ -1027,7 +1027,7 @@
           "id": "c",
           "kind": "calc",
           "points": 4,
-          "text": "Kuinka suuri teho muuttuu rengossa keskimäärin sisäenergiaksi?",
+          "text": "Kuinka suuri teho muuttuu renkaassa keskimäärin sisäenergiaksi?",
           "answer": {
             "value": 1.06,
             "unit": "mW",

@@ -60,8 +60,8 @@
 
 ### a)
 **Kysytty:** miksi mittaukseen valittiin konstantaanilanka eikä kuparilanka
-**Periaate:** Langan resistanssi $R = \rho\,\tfrac{L}{A}$ on sitä suurempi, mitä suurempi on aineen resistiivisyys $\rho$. Mitattavan resistanssin pitää olla selvästi suurempi kuin kosketusresistanssi ja mittarien erotuskyky.
-**Mallivastaus:** Konstantaanin resistiivisyys on noin $5\cdot 10^{-7}\,\Omega\cdot\text{m}$. Se on noin 30 kertaa kuparin resistiivisyys ($\approx 1{,}7\cdot 10^{-8}\,\Omega\cdot\text{m}$). Samanpaksuisen $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on siksi konstantaanilla muutaman ohmin. Kuparilla se on vain noin $0{,}02$–$0{,}1\,\Omega$. Kuparilangan resistanssi hukkuisi pihtien ja johtojen kosketusresistanssiin sekä mittarien erotuskykyyn. Lisäksi konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän. Virran aiheuttama lämpeneminen ei siis muuta lukemia. Kuparilangan resistiivisyys sen sijaan kasvaa, kun lämpötila nousee.
+**Periaate:** Langan resistanssi $R = \rho\,\tfrac{L}{A}$ on sitä suurempi, mitä suurempi on aineen resistiivisyys $\rho$. Mitattavan resistanssin pitää erottua kosketusresistanssista ja olla selvästi suurempi kuin mittarien erotuskyky.
+**Mallivastaus:** Konstantaanin resistiivisyys on noin $5\cdot 10^{-7}\,\Omega\cdot\text{m}$. Se on noin 30 kertaa kuparin resistiivisyys ($\approx 1{,}7\cdot 10^{-8}\,\Omega\cdot\text{m}$). Samanpaksuisen $0{,}2$–$1{,}2\,\text{m}$ pitkän langan resistanssi on siksi konstantaanilla noin $0{,}5$–$3\,\Omega$. Kuparilla se on vain noin $0{,}02$–$0{,}1\,\Omega$. Kuparilangan resistanssi hukkuisi pihtien ja johtojen kosketusresistanssiin sekä mittarien erotuskykyyn. Lisäksi konstantaanin resistiivisyys muuttuu lämpötilan mukana hyvin vähän. Virran aiheuttama lämpeneminen ei siis muuta lukemia. Kuparilangan resistiivisyys sen sijaan kasvaa, kun lämpötila nousee.
 
 ### b)
 **Kysytty:** kuvaaja, jossa pisteet ovat suoralla, ja siihen sovitettu suora

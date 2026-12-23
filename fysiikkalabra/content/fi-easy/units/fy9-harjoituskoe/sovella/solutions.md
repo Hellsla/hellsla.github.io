@@ -162,7 +162,7 @@ $$ ja $\dfrac{\Delta L}{L_0} = \dfrac{-3{,}62 \cdot 10^{-4}\,\text{m}}{1{,}31\,\
 **Periaate:** Putken päät määräävät, missä seisovan aallon solmut ja kuvut ovat. Suljetussa päässä ilma ei pääse liikkumaan, joten siellä on solmu. Avoimessa päässä on kupu.
 **Mallivastaus:** Tulpatun pillin suljetussa päässä on solmu ja avoimessa päässä kupu. Siksi perusvärähtelyssä pillin pituus on vain neljäsosa aallonpituudesta: $\lambda_1 = 4L$. Perustaajuus on $f_1 = \tfrac{v}{4L} = \tfrac{343{,}2\,\text{m/s}}{4 \cdot 1{,}31\,\text{m}} \approx 65{,}5\,\text{Hz}$. Se on puolet avoimen pillin perustaajuudesta, joten sävel on oktaavin matalampi.
 
-Lisäksi tulpatussa pillissä voi syntyä vain perustaajuuden parittomia kerrannaisia $3f_1, 5f_1, \ldots$ ($197\,\text{Hz}$, $328\,\text{Hz}$, …). Syy on se, että suljetussa päässä täytyy aina olla solmu. Avoimessa pillissä syntyvät kaikki kerrannaiset. Siksi tulpatun pillin sointiväri eli äänen laatu on erilainen. Ääni on pehmeämpi ja kuulostaa ontommalta.
+Lisäksi tulpatussa pillissä voi syntyä vain perustaajuuden parittomia kerrannaisia $3f_1, 5f_1, \ldots$ ($196\,\text{Hz}$, $327\,\text{Hz}$, …). Syy on se, että suljetussa päässä täytyy aina olla solmu. Avoimessa pillissä syntyvät kaikki kerrannaiset. Siksi tulpatun pillin sointiväri eli äänen laatu on erilainen. Ääni on pehmeämpi ja kuulostaa ontommalta.
 
 ### Yleisiä virheitä
 - a-kohdassa avoimelle putkelle käytetään neljäsosa-aallonpituutta. Silloin taajuudeksi tulee $65{,}5\,\text{Hz}$.
