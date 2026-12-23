@@ -125,7 +125,7 @@ def u238():
     for dx, dy, p in ((0, 0, 1), (30, 0, 0), (0, 30, 0), (30, 30, 1)):
         f.circle(478 + dx, 102 + dy, 17, page.PROTON if p else page.NEUTRON, INK, 2)
     f.tex(495, 190, r"\alpha", "middle", ALPHA, 46, 60)
-    f.tex(200, 40, r"{}^{238}_{\phantom{1}92}\text{U}", "middle", INK, 42, 200)
+    f.tex(200, 26, r"{}^{238}_{\phantom{1}92}\text{U}", "middle", INK, 42, 200)
     f.tex(200, 395, r"92\ p^+,\ 146\ n", "middle", INK, 36, 300)
     f.tex(200, 438, r"\text{ennen hajoamista}", "middle", MUTED, 34, 340)
     return f.svg()
@@ -191,7 +191,7 @@ def cesium():
     f.arrow(215, 190, 280, 215, BETA, 4, 16)
     f.tex(300, 220, r"e^-,\ \bar{\nu}", "start", BETA, 40, 140)
     page.nucleus(f, 140, 325, 23, 29, r=10, seed=12)
-    f.tex(45, 325, r"\text{?}^{\ast}", "middle", INK, 46, 80)
+    f.tex(32, 325, r"\text{?}^{\ast}", "middle", INK, 46, 80)
     page.photon(f, 228, 325, 470, 325, GAMMA, 6, 13, 28)
     f.tex(350, 375, r"661{,}7\,\text{keV}", "middle", GAMMA, 40, 240)
     f.tex(400, 140, r"\text{kaavakuva}", "middle", MUTED, 34, 220)

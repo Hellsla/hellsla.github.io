@@ -9,8 +9,8 @@
  "Neutronien määrä sukupolven funktiona: N_{30} \\approx 3000": "Number of neutrons as a function of generation: N_{30} \\approx 3000",
  "Neutronien määrä sukupolven funktiona: N_{30} > 1\\,000\\,000": "Number of neutrons as a function of generation: N_{30} > 1\\,000\\,000",
  "Periaatekuva, ei mittakaavassa: vaaka, jossa lähtöaineiden puoli on hieman raskaampi kuin tuotteiden puoli.": "Schematic, not to scale: a balance on which the reactants' side is slightly heavier than the products' side.",
- "alku": "before",
- "loppu": "after",
+ "alku": "initial",
+ "loppu": "final",
  "kun energiaa vapautuu:": "when energy is released:",
  "Kaavakuva, ei mittakaavassa: deuteriumydin ja tritiumydin lähestyvät toisiaan suurella nopeudella, ja sähköiset voimat työntävät niitä poispäin toisistaan. Niistä syntyy helium-4-ydin ja vapaa neutroni, ja vapautuu energiaa 17,6 megaelektronivolttia.": "Schematic, not to scale: a deuterium nucleus and a tritium nucleus approach each other at high speed, and electric forces push them away from each other. A helium-4 nucleus and a free neutron are formed, and 17.6 megaelectronvolts of energy is released.",
  "Kaavakuva, ei mittakaavassa: ennen reaktiota neutroni ja uraani-235-ydin, reaktion jälkeen barium-141, krypton-92 ja kolme neutronia sekä vapautuva energia Q.": "Schematic, not to scale: before the reaction a neutron and a uranium-235 nucleus, after it barium-141, krypton-92 and three neutrons, and the released energy Q.",
@@ -18,6 +18,6 @@
  "Pylväskuva mittakaavassa: reaktorin lämpöteho on täydellä teholla 100 prosenttia, heti sammutuksen jälkeen noin 6 prosenttia ja tunnin kuluttua noin 1–2 prosenttia.": "Bar chart to scale: the reactor's thermal power is 100 per cent at full power, about 6 per cent immediately after shutdown and about 1–2 per cent after an hour.",
  "lämpöteho": "thermal power",
  "täysi teho": "full power",
- "heti": "at once",
+ "heti": "immediately",
  "sammutuksen jälkeen": "after shutdown"
 }

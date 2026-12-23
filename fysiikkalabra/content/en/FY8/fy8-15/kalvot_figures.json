@@ -16,7 +16,7 @@
  "ei mittakaavassa": "not to scale",
  "Kaavakuva, ei mittakaavassa: neutroni ja protoni. Klikkauksella näkyy, että neutroni on ylemmällä massatasolla ja voi hajota protoniksi, ja että protonia kevyempää baryonia ei ole.": "Schematic, not to scale: a neutron and a proton. A click shows that the neutron is on a higher mass level and can decay into a proton, and that there is no baryon lighter than the proton.",
  "viivat: baryonin massa (ei mittakaavassa)": "lines: baryon mass (not to scale)",
- "ei protonia kevyempää baryonia": "no baryon below the proton",
+ "ei protonia kevyempää baryonia": "no baryon lighter than the proton",
  "Kaavakuva, ei mittakaavassa: levossa oleva vapaa neutroni hajoaa protoniksi, elektroniksi ja elektronin antineutriinoksi.": "Schematic, not to scale: a free neutron at rest decays into a proton, an electron and an electron antineutrino.",
  "vapaa neutroni": "free neutron",
  "nuolet: suunnat": "arrows: directions",

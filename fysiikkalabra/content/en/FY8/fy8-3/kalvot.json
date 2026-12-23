@@ -269,7 +269,7 @@
    ],
    "right": [
     {
-     "p": "The atom is in the ground state. Exciting it to level $2$ needs $10.2\\,\\text{eV}$ and to level $3$ $12.1\\,\\text{eV}$. Freeing the electron needs $13.6\\,\\text{eV}$.",
+     "p": "The atom is in the ground state. Exciting it to level $2$ needs $10.2\\,\\text{eV}$, and exciting it to level $3$ needs $12.1\\,\\text{eV}$. Freeing the electron needs $13.6\\,\\text{eV}$.",
      "f": false
     },
     {

@@ -38,7 +38,7 @@
        {"math": "hf \\approx E_\\text{g}", "main": true},
        {"p": "The semiconductor material decides the colour."}
      ],
-     "right": [{"fig": "fy8-6/vyot", "crop": "-8 4 564 306", "f": false}],
+     "right": [{"fig": "kalvo/bands", "crop": "-8 4 564 306", "f": false}],
      "notes": "Energy gap: about $1.9\\,\\text{eV}$ in a red LED and about $2.6\\,\\text{eV}$ in a blue one."},
 
     {"type": "pohdi", "id": "vari", "title": "Can a red LED be made blue by increasing the voltage?",
@@ -112,7 +112,7 @@
        {"p": "**Laser diode:** a very narrow line, width about $1\\,\\text{nm}$."},
        {"p": "Never look into the beam of a laser diode."}
      ],
-     "right": [{"fig": "fy8-6/spektrit", "f": false}, {"p": "The figure is indicative: the peaks are scaled differently.", "f": false}]},
+     "right": [{"fig": "kalvo/spectra", "f": false}, {"p": "The figure is indicative: the peaks are scaled differently.", "f": false}]},
 
     {"type": "pohdi", "id": "lopuksi", "title": "Why does a blue LED need a higher voltage than a red one?",
      "left": [

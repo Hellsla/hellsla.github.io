@@ -14,10 +14,11 @@
  "Kaavakuva, ei mittakaavassa: kasvainta säteilytetään ensin yhdellä keilalla ja sitten viidellä keilalla eri suunnista.": "Schematic, not to scale: a tumour is irradiated first with one beam and then with five beams from different directions.",
  "Kaavakuva: röntgenhoitaja käynnistää kuvauksen suojaseinän takana, ja potilas seisoo ilmaisimen edessä.": "Schematic: a radiographer starts the imaging behind a protective wall, and the patient stands in front of the detector.",
  "potilas": "patient",
- "suojaseinä": "shield",
+ "suojaseinä": "protective wall",
  "hoitaja": "radiographer",
  "röntgensäteily": "X-radiation",
  "Kaksi potilasta kuvauksen aikaan: röntgenkuvattu potilas, josta ei tule säteilyä putken sammuttua, ja PET-potilas, jossa on merkkiaine ja josta tulee fotoneja.": "Two patients at the time of imaging: an X-rayed patient, who emits no radiation once the tube is switched off, and a PET patient, who has a tracer and emits photons.",
  "röntgenkuvattu": "X-rayed",
- "PET-potilas": "PET patient"
+ "PET-potilas": "PET patient",
+ "terve kudos": "healthy tissue"
 }

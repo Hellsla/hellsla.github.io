@@ -205,7 +205,7 @@ def decay_heat():
         f.rect(x, y0 - h, 110, h, col, INK, 2, 0)
         f.tex(x + 55, y0 - h - 30, lab, "middle", INK, 38, 180)
     f.tex(115, 378, r"\text{täysi teho}", "middle", INK, 30, 180)
-    f.tex(300, 378, r"\text{heti}", "middle", INK, 30, 120)
+    f.tex(300, 378, r"\text{heti}", "middle", INK, 30, 200)
     f.tex(485, 378, r"\text{1 h}", "middle", INK, 30, 100)
     f.tex(392, 418, r"\text{sammutuksen jälkeen}", "middle", MUTED, 30, 330)
     f.line(245, 398, 540, 398, MUTED, 2)

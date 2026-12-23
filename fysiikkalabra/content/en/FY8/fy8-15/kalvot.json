@@ -33,7 +33,7 @@
        {"p": "Neutron: $\\left(\\tfrac{2}{3} - \\tfrac{1}{3} - \\tfrac{1}{3}\\right)e = 0$"}
      ],
      "right": [{"fig": "kalvo/charges", "f": false}],
-     "notes": "Everyone chooses and gives a reason before the answer is revealed. All the options give the proton $+e$, but only C gives the neutron $0$."},
+     "notes": "Everyone chooses and gives a reason before the answer is revealed. Options B, C and D give the proton $+e$ (A gives $+2e$), but only C also gives the neutron $0$."},
 
     {"type": "tilanne", "id": "taulukko", "title": "Quarks and leptons", "cols": "c46",
      "left": [

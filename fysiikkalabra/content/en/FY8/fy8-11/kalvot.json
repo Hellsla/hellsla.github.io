@@ -412,7 +412,7 @@
      "p": "One gram of uranium-235 contains $2.56 \\cdot 10^{21}$ nuclei. If all of them undergo fission and each releases $200\\,\\text{MeV}$, the energy released is about ${n:miksi-E-GJ:2}\\,\\text{GJ}$."
     },
     {
-     "p": "Burning changes electron bonds (**eV**); a nuclear reaction releases **millions of eV**."
+     "p": "Burning changes electron bonds (**eV** per reaction); a nuclear reaction releases **millions of eV** per reaction."
     }
    ],
    "right": [

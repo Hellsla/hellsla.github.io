@@ -158,3 +158,29 @@ FIGURES = {"title": title, "six": six, "circuit": circuit, "energy": energy, "of
 
 # no white tags behind labels: the slide's own colour shows through
 FIGURES = {name: (lambda draw=draw: draw().replace("background:#ffffff;", "")) for name, draw in FIGURES.items()}
+
+
+# the page's figures with the English labels clear of the energy and intensity axes
+def _page():
+    spec = importlib.util.spec_from_file_location("page_figures_fy8_6", pathlib.Path(__file__).with_name("figures.py"))
+    mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+    return mod.FIGURES
+
+
+def _nudge(svg, contains, old, new):
+    return re.sub(r'<foreignObject\b(?:(?!</foreignObject>).)*</foreignObject>',
+                  lambda m: m[0].replace(old(m[0]), new(m[0]), 1) if contains in m[0] else m[0], svg, flags=re.S)
+
+
+def _bands():
+    return _nudge(_page()["vyot"](), translate(r"\text{johtavuusvyö}"), lambda s: "font-size:24px", lambda s: "font-size:19px")
+
+
+def _spectra():
+    x = lambda s: re.search(r' x="([\d.-]+)"', s)[1]
+    return _nudge(_page()["spektrit"](), translate(r"\text{hehkulamppu}"), lambda s: f' x="{x(s)}"', lambda s: f' x="{float(x(s)) + 16}"')
+
+
+FIGURES["bands"] = _bands
+FIGURES["spectra"] = _spectra
+

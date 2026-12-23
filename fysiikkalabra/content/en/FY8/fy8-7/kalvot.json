@@ -69,7 +69,7 @@
      "right": [
        {"p": "The medium has only two levels, and it is pumped with light whose photon energy is exactly $E_2 - E_1$.", "f": false},
        {"p": "How large a share of the atoms can be brought to the upper level?", "f": false},
-       {"p": "**At most half:** the same pump light makes atoms of the upper state emit just as likely as it excites atoms of the lower state.", "f": "b"}
+       {"p": "**At most half:** the same pump light is just as likely to make an upper-state atom emit as it is to excite a lower-state atom.", "f": "b"}
      ]},
 
     {"type": "tilanne", "id": "peilit", "title": "Mirrors make light into a beam", "cols": "c46",

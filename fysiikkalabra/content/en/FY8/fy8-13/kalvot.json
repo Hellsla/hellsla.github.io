@@ -45,7 +45,7 @@
        {"math": "H_\\text{E} = w_{\\text{T}1} H_{\\text{T}1} + w_{\\text{T}2} H_{\\text{T}2} + \\ldots", "main": true},
        {"p": "Unit: sievert, $\\text{Sv}$. $H_\\text{E}$ estimates an average person’s long-term cancer risk from small doses, not an individual’s."}
      ],
-     "right": [{"fig": "kalvo/weights", "f": false}, {"p": "$H_\\text{T}$ equivalent and $D_\\text{T}$ absorbed tissue dose, $H_\\text{E}$ effective dose, $w_\\text{T}$ weighting factor", "f": false}],
+     "right": [{"fig": "kalvo/weights", "f": false}, {"p": "$H_\\text{T}$ equivalent and $D_\\text{T}$ absorbed tissue dose, $H_\\text{E}$ effective dose, $w_\\text{T}$ tissue weighting factor", "f": false}],
      "notes": "The weighting factors are agreed rounded values (ICRP 2007). The tissue factors add up to 1."},
 
     {"type": "tilanne", "id": "radon", "title": "Radon: an invisible gas from the bedrock",
