@@ -186,8 +186,10 @@ def _skate(fid, label, end):
     f.tex(cx - W + 70, 40, r"E_\text{p} = 840\,\text{J}", "start", POT, 36, 300)
     f.tex(cx, bottom + 48, r"E_\text{k} = 0{,}72\,\text{kJ}", "middle", INK, 36, 300)
     if end:
+        f.add('<g class="f" data-f="v">')
         f.rect(cx - 190, 362, 30, 30, hatch, INK, 2.5)
         f.tex(cx - 140, 378, r"E_\text{lämpö} = 120\,\text{J}", "start", THM, 38, 340)
+        f.add("</g>")
     return f.svg()
 
 
@@ -211,8 +213,12 @@ def _throw(fid, label, end):
     f.tex(x + 45, 66, r"E_\text{p} = 11{,}2\,\text{J}", "start", POT, 34, 330)
     f.tex(x + 45, 396, r"E_\text{k} = 12{,}0\,\text{J}", "start", INK, 34, 330)
     if end:
+        f.add('<g class="f" data-f="a">')
         f.tex(x + 45, 120, r"E_\text{k} = 0\,\text{J}", "start", INK, 34, 260)
+        f.add("</g>")
+        f.add('<g class="f" data-f="b">')
         f.tex(x + 45, 172, r"E_\text{lämpö} = 0{,}8\,\text{J}", "start", THM, 36, 360)
+        f.add("</g>")
     return f.svg()
 
 

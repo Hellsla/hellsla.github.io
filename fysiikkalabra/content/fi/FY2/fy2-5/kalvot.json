@@ -267,7 +267,8 @@
      "main": true
     },
     {
-     "math": "E = 15\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 6{,}0\\,\\text{kg} = {n:e1:2}\\,\\text{MJ}"
+     "math": "E = 15\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 6{,}0\\,\\text{kg} = {n:e1:2}\\,\\text{MJ}",
+     "f": "a"
     },
     {
      "math": "E = {n:e1:2}\\,\\text{MJ} \\cdot \\frac{1\\,\\text{kWh}}{3{,}6\\,\\text{MJ}} = {n:e1k:2}\\,\\text{kWh}"

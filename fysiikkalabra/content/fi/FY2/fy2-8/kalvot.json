@@ -290,8 +290,7 @@
      "p": "Yksiköt: $m$ ($\\text{g}$), $e$ ($\\text{g/kWh}$), $E$ ($\\text{kWh}$)."
     },
     {
-     "p": "$\\text{kWh}$ supistuu, jäljelle jäävät grammat.",
-     "f": false
+     "p": "$\\text{kWh}$ supistuu, jäljelle jäävät grammat."
     },
     {
      "p": "$1\\,\\text{kWh} = 3{,}6\\,\\text{MJ}$"
@@ -311,8 +310,7 @@
    "title": "Onko olemassa parasta voimalaa?",
    "left": [
     {
-     "p": "Ei. Punnitaan ilmastovaikutus, maankäyttö, jäte, turvallisuus, hinta ja sähkön saatavuus.",
-     "f": false
+     "p": "Ei. Punnitaan ilmastovaikutus, maankäyttö, jäte, turvallisuus, hinta ja sähkön saatavuus."
     },
     {
      "p": "Aurinko ja tuuli: paljon pinta-alaa, sääriippuvuus."
@@ -378,7 +376,8 @@
      "math": "m = 490\\,\\tfrac{\\text{g}}{\\text{kWh}} \\cdot 4800\\,\\text{kWh}"
     },
     {
-     "math": "m = 2\\,352\\,000\\,\\text{g} \\approx {n:e1:2}\\,\\text{t}"
+     "math": "m = 2\\,352\\,000\\,\\text{g} \\approx {n:e1:2}\\,\\text{t}",
+     "f": "a"
     },
     {
      "answer": "noin ${n:e1:2}\\,\\text{t}$ ($\\text{CO}_2$-ekv.)"
@@ -437,7 +436,8 @@
      "main": true
     },
     {
-     "math": "\\Delta m = (230 - 24)\\,\\tfrac{\\text{g}}{\\text{kWh}} \\cdot 25\\,000\\,\\text{kWh} \\approx {n:d:2}\\,\\text{t}"
+     "math": "\\Delta m = (230 - 24)\\,\\tfrac{\\text{g}}{\\text{kWh}} \\cdot 25\\,000\\,\\text{kWh} \\approx {n:d:2}\\,\\text{t}",
+     "f": "a"
     },
     {
      "h": "b) Mitä luvusta puuttuu"

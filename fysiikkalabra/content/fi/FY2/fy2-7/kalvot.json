@@ -62,7 +62,7 @@
    ],
    "right": [
     {
-     "fig": "fy2-7/grid",
+     "fig": "kalvo/grid",
      "f": false
     }
    ]
@@ -250,8 +250,7 @@
    "title": "Katoaako häviöön mennyt energia?",
    "left": [
     {
-     "p": "Ei katoa.",
-     "f": false
+     "p": "Ei katoa."
     },
     {
      "p": "Johtimissa sähköenergiaa muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön."
@@ -347,10 +346,12 @@
      "main": true
     },
     {
-     "math": "E_\\text{perille} = 0{,}910 \\cdot 245\\,\\text{MWh} \\approx {n:pe:3}\\,\\text{MWh}"
+     "math": "E_\\text{perille} = 0{,}910 \\cdot 245\\,\\text{MWh} \\approx {n:pe:3}\\,\\text{MWh}",
+     "f": "a"
     },
     {
-     "math": "E_\\text{häviö} = E_\\text{lähtö} - E_\\text{perille} \\approx {n:ha:2}\\,\\text{MWh}"
+     "math": "E_\\text{häviö} = E_\\text{lähtö} - E_\\text{perille} \\approx {n:ha:2}\\,\\text{MWh}",
+     "f": "b"
     },
     {
      "answer": "perille ${n:pe:3}\\,\\text{MWh}$, häviö ${n:ha:2}\\,\\text{MWh}$"
@@ -411,13 +412,15 @@
     },
     {
      "math": "E_\\text{lähtö} = \\frac{E_\\text{perille}}{\\eta} = \\frac{410\\,\\text{MWh}}{0{,}880} \\approx {n:lh:3}\\,\\text{MWh}",
-     "main": true
+     "main": true,
+     "f": "a"
     },
     {
      "h": "b) Häviöteho"
     },
     {
-     "math": "P_\\text{häviö} = \\frac{E_\\text{lähtö} - E_\\text{perille}}{t} = \\frac{{n:hv:3}\\,\\text{MWh}}{168\\,\\text{h}} \\approx {n:pw:3}\\,\\text{MW}"
+     "math": "P_\\text{häviö} = \\frac{E_\\text{lähtö} - E_\\text{perille}}{t} = \\frac{{n:hv:3}\\,\\text{MWh}}{168\\,\\text{h}} \\approx {n:pw:3}\\,\\text{MW}",
+     "f": "b"
     },
     {
      "answer": "a) ${n:lh:3}\\,\\text{MWh}$, b) ${n:pw:3}\\,\\text{MW}$"

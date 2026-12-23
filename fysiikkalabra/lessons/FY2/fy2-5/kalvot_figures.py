@@ -7,10 +7,10 @@ def mass():
 
 
 def mass_end():
-    return _mass("kal25-m2", r"E = 90\,\text{MJ}")
+    return _mass("kal25-m2", r"E = 90\,\text{MJ}", "a")
 
 
-def _mass(fid, result):
+def _mass(fid, result, key=None):
     f = Fig(fid, 420, "Kaavakuva: takassa poltetaan 6,0 kg ilmakuivaa polttopuuta, jonka lämpöarvo on 15 MJ/kg.", size=34)
     for x, y in ((90, 260), (170, 260), (250, 260), (130, 192), (210, 192)):
         f.circle(x, y, 38, COPPER, INK, 3)
@@ -18,7 +18,9 @@ def _mass(fid, result):
         f.circle(x, y, 10, "none", INK, 1.5)
     f.tex(400, 130, r"m = 6{,}0\,\text{kg}", "start", INK, 34, 200)
     f.tex(400, 210, r"H = 15\,\tfrac{\text{MJ}}{\text{kg}}", "start", INK, 34, 200)
+    if key: f.add(f'<g class="f" data-f="{key}">')
     f.tex(360, 310, result, "start", HOT, 38, 240)
+    if key: f.add("</g>")
     return f.svg()
 
 

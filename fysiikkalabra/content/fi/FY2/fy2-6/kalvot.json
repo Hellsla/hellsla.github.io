@@ -377,7 +377,8 @@
      "math": "\\frac{P_\\text{ka}}{P_\\text{nim}} = \\frac{{n:pk:4}\\,\\text{kW}}{5000\\,\\text{kW}} = {n:os:2}"
     },
     {
-     "answer": "$P_\\text{ka} \\approx 1{,}6\\,\\text{MW}$, osuus $32\\,\\%$"
+     "answer": "$P_\\text{ka} \\approx 1{,}6\\,\\text{MW}$, osuus $32\\,\\%$",
+     "f": "v"
     }
    ],
    "right": [
@@ -431,7 +432,8 @@
     },
     {
      "math": "P_\\text{ka} = \\frac{E}{t} = \\frac{1{,}9 \\cdot 10^{3}\\,\\text{MWh}}{8760\\,\\text{h}} = {n:sk:3}\\,\\text{MW}",
-     "main": true
+     "main": true,
+     "f": "a"
     },
     {
      "math": "\\frac{P_\\text{ka}}{P_\\text{nim}} = \\frac{{n:sk:3}\\,\\text{MW}}{2{,}0\\,\\text{MW}} = {n:so:2}"

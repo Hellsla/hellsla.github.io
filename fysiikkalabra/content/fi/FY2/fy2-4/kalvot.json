@@ -33,8 +33,7 @@
    "right": [
     {
      "fig": "fy2-4/hero",
-     "f": false,
-     "crop": "170 40 420 540"
+     "f": false
     }
    ]
   },
@@ -302,14 +301,16 @@
      "p": "**Periaate:** energia säilyy, joten häviöt ovat otettu energia miinus hyöty."
     },
     {
-     "math": "E_\\text{o} = P_\\text{o}t = 2000\\,\\text{W} \\cdot 180\\,\\text{s} = 360\\,\\text{kJ}"
+     "math": "E_\\text{o} = P_\\text{o}t = 2000\\,\\text{W} \\cdot 180\\,\\text{s} = 360\\,\\text{kJ}",
+     "f": "a"
     },
     {
      "math": "E_\\text{h} = E_\\text{o} - \\eta E_\\text{o} = (1 - \\eta)E_\\text{o}",
      "main": true
     },
     {
-     "math": "E_\\text{h} = 0{,}10 \\cdot 360\\,\\text{kJ} = {n:kh:2}\\,\\text{kJ}"
+     "math": "E_\\text{h} = 0{,}10 \\cdot 360\\,\\text{kJ} = {n:kh:2}\\,\\text{kJ}",
+     "f": "b"
     },
     {
      "answer": "Häviöiksi muuttuu ${n:kh:2}\\,\\text{kJ}$."
@@ -371,13 +372,15 @@
      "main": true
     },
     {
-     "math": "E_\\text{o} = \\frac{96\\,\\text{kJ}}{0{,}80} = {n:eo:2}\\,\\text{kJ}"
+     "math": "E_\\text{o} = \\frac{96\\,\\text{kJ}}{0{,}80} = {n:eo:2}\\,\\text{kJ}",
+     "f": "a"
     },
     {
      "h": "b) Energia säilyy"
     },
     {
-     "math": "E_\\text{h} = E_\\text{o} - E_\\text{a} = {n:eo:2}\\,\\text{kJ} - 96\\,\\text{kJ} = {n:eh:2}\\,\\text{kJ}"
+     "math": "E_\\text{h} = E_\\text{o} - E_\\text{a} = {n:eo:2}\\,\\text{kJ} - 96\\,\\text{kJ} = {n:eh:2}\\,\\text{kJ}",
+     "f": "b"
     },
     {
      "answer": "a) ${n:eo:2}\\,\\text{kJ}$, b) ${n:eh:2}\\,\\text{kJ}$"
