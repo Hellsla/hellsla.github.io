@@ -165,7 +165,7 @@ def quake_pic():
     """Ground surface: the epicentre (star), a seismometer station, the distance d and the waves."""
     m = module("fy5-9")
     f = m.Fig("rutiini-jarjistys", 200, "Kuvaaja")
-    f.rect(60, 60, 340, 100, m.SAND, m.SAND_DARK, 2)
+    f.rect(30, 60, 370, 112, m.SAND, m.SAND_DARK, 2)
     x = 110
     pts = []
     for i in range(10):
