@@ -155,10 +155,10 @@ def esimerkki():
                   "Oikealla alhaalla riippuvan punnuksen voimakuvio: paino G2 alas ja lyhyempi jännitysvoima T2 ylös. Nuolet T1 ja T2 ovat yhtä pitkät.", 1.5, 0.60, 4.5)
 
 
-def _atwood(fid, label, m1, m2, S):
+def _atwood(fid, label, m1, m2, S, h=410):
     """Two bodies over a pulley (m1 < m2): the situation picture and the force diagram of each body."""
     a = (m2 - m1) * g / (m1 + m2); T = 2 * m1 * m2 * g / (m1 + m2)
-    f = Fig(fid, 410, label)
+    f = Fig(fid, h, label)
     f.tex(150, 22, r"\text{tilannekuva}", "middle", MUTED)
     atwood_scene(f, 0, 30, m1h=26 + 18 * m1, m2h=26 + 18 * m2)
     FBD(f, 1).motion(r"\overline{a}", (0, 1), (60, 236), 44, lab=(-22, -4))
@@ -189,7 +189,7 @@ def atwood():
                    "päässä on kevyempi kappale ja oikeassa raskaampi. Kevyemmän vieressä on oranssi nuoli ylös ja raskaamman vieressä yhtä pitkä oranssi nuoli alas: "
                    "kiihtyvyyden suuruus on sama. Oikealla ylhäällä kevyemmän kappaleen voimakuvio, kappale suorakulmiona: langan jännitysvoima T1 yläpinnasta ylös ja "
                    "paino G1 keskipisteestä alas, ja T1 on pidempi kuin G1. Oikealla alhaalla raskaamman kappaleen voimakuvio: T2 yläpinnasta ylös ja G2 keskipisteestä alas, ja "
-                   "G2 on pidempi kuin T2. Nuolet T1 ja T2 ovat yhtä pitkät.", 0.30, 0.60, 14.0)
+                   "G2 on pidempi kuin T2. Nuolet T1 ja T2 ovat yhtä pitkät.", 0.30, 0.60, 14.0, h=416)   # 6 px of room below the weight label G2 at 1280 px
 
 
 # ---------------------------------------------------------------- task figures
