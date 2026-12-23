@@ -57,7 +57,6 @@ def title():
     f.add('<g class="f" data-f="v">')
     page.vline(f, 360, 90, 220, sym=r"\overline{v}")
     f.add("</g>")
-    f.rect(228, 300, 344, 296, "#fffdf8", RULE, 2, 14)
     f.tex(400, 332, r"\text{voimakuvio}", "middle", MUTED, 30, 220)
     cx, cy, w, h, px = 390, 455, 100, 56, 100
     m = 80.0; G = m * g

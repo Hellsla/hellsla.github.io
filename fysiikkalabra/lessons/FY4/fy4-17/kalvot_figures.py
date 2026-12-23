@@ -70,12 +70,12 @@ def pressure():
     f.rect(220, 150, 160, 160, SAND, INK, 3)
     k = 0.5
     for x in (260, 300, 340):
-        f.arrow(x, 150 - k * (150 - surf), x, 148, FORCE, 6, 18)
-        f.arrow(x, 310 + k * (310 - surf), x, 312, FORCE, 6, 18)
+        f.arrow(x, 150 - k * (150 - surf), x, 150, FORCE, 6, 18)
+        f.arrow(x, 310 + k * (310 - surf), x, 310, FORCE, 6, 18)
     for y in (190, 270):
         L = k * (y - surf)
-        f.arrow(220 - L, y, 218, y, FORCE, 6, 18)
-        f.arrow(380 + L, y, 382, y, FORCE, 6, 18)
+        f.arrow(220 - L, y, 220, y, FORCE, 6, 18)
+        f.arrow(380 + L, y, 380, y, FORCE, 6, 18)
     return f.svg()
 
 
@@ -192,7 +192,7 @@ def balloon():
     d = FBD(f, 1.0, body=(cx, cy, 100, 60), a_dir=(0, 0))
     d.force("G", (0, -70), (cx, cy), "gravity", lab=(34, -8))
     d.force("F_noste", (0, 140), (cx - 26, cy + 30), "buoyancy", tex=FN, lab=(-10, 32), push=True)
-    d.force("N", (0, -70), (cx + 34, cy - 30), "normal", surface=0, outward=(0, -1), push=True, lab=(30, 0))
+    d.force("N", (0, -70), (cx + 34, cy - 30), "normal", surface=0, outward=(0, -1), lab=(24, -88))
     d.draw()
     return f.svg()
 

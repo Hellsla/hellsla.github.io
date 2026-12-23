@@ -91,7 +91,7 @@
 
     {"type": "pohdi", "id": "laiva", "title": "Miksi teräslaiva kelluu mutta teräskuula uppoaa?",
      "left": [
-       {"fig": "fy4-17/hero", "crop": "90 60 1060 480", "f": false},
+       {"fig": "fy4-17/hero", "crop": "90 68 1060 472", "f": false},
        {"p": "Laivan runko on **ontto**: laiva syrjäyttää valtavan määrän vettä."},
        {"p": "Keskitiheys (massa jaettuna rungon koko tilavuudella, ilma mukana) on pienempi kuin veden."}
      ],
