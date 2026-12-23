@@ -198,7 +198,7 @@ p &= 2 \cdot 1.0 \cdot 10^{20}\ \text{m}^{-3} \\
 
 ## Common misconception
 
-"A fusion plasma is hotter than the Sun's core, so it must produce more power than the Sun's core, and it must melt any wall." Both parts are wrong. The Sun's core produces only about $280\ \text{W}$ in each cubic metre, because its reactions are very slow; it shines so brightly because it is enormous. ITER's plasma is planned to produce about $500\ \text{MW}$ in $830\ \text{m}^3$, about $0.6\ \text{MW/m}^3$. A reactor *must* be hotter than the Sun, because it cannot wait billions of years and it has no gravity to hold a dense plasma.
+"A fusion plasma is hotter than the Sun's core, so it must produce more power than the Sun's core, and it must melt any wall." Both parts are wrong. In each cubic metre a fusion plasma does produce more: the Sun's core gives only about $280\ \text{W}$, because its reactions are very slow. But the Sun is enormous, so its total power is about $3.8 \cdot 10^{26}\ \text{W}$, far more than any reactor's. ITER's plasma is planned to produce about $500\ \text{MW}$ in $830\ \text{m}^3$, about $0.6\ \text{MW/m}^3$. A reactor *must* be hotter than the Sun, because it cannot wait billions of years and it has no gravity to hold a dense plasma.
 
 The plasma does not melt the wall because it is very thin and is kept away from the wall by magnetic fields. If the plasma touches the wall, the plasma cools at once. Its stored energy is still large enough to damage the wall surface when it is lost suddenly, so the plasma must be controlled carefully.
 

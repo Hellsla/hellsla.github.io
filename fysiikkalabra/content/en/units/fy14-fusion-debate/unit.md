@@ -150,7 +150,7 @@ When ITER was agreed in 2006, its construction was estimated at $5.9$ billion eu
 
 ### Card G: Gain is not electricity
 
-NIF's lasers needed about $300\ \text{MJ}$ of electricity to produce the $2.05\ \text{MJ}$ of laser light. ITER aims for $500\ \text{MW}$ of fusion heat from $50\ \text{MW}$ of heating, but it will use over $300\ \text{MW}$ of electricity and will not produce any. As of November 2026, no fusion device has delivered electricity to a grid.
+NIF's lasers needed about $300\ \text{MJ}$ of electricity to produce the $2.05\ \text{MJ}$ of laser light. ITER aims for $500\ \text{MW}$ of fusion heat from $50\ \text{MW}$ of heating, but the whole plant will draw from $110\ \text{MW}$ to $620\ \text{MW}$ of electricity and will not produce any. As of November 2026, no fusion device has delivered electricity to a grid.
 
 ### Card H: The climate clock
 

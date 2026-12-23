@@ -58,7 +58,7 @@ The Sun turns hydrogen into helium in three steps, called the **proton–proton 
   <foreignObject x="197.5" y="386.5" width="205" height="31" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:26px;color:#e8590c">$\text{total}\ Q = 26.7\ \text{MeV}$</div></foreignObject>
 </svg>
 
-1. Two protons fuse into a deuteron, $^{2}_{1}\text{H}$. One proton turns into a neutron, so a **positron** $\text{e}^+$ and a **neutrino** $\nu$ are emitted.
+1. Two protons fuse into a deuteron, $^{2}_{1}\text{H}$. One proton turns into a neutron, so a **positron** $\text{e}^+$ and a **neutrino** $\nu$ are emitted. The positron soon meets an electron and both turn into gamma rays; the $1.44\ \text{MeV}$ in the figure, and so the total of $26.7\ \text{MeV}$, include this energy.
 2. The deuteron captures another proton and becomes helium-3; a gamma-ray photon $\gamma$ carries off energy.
 3. Two helium-3 nuclei, each from steps 1 and 2, fuse into helium-4 and give back two protons.
 

@@ -236,8 +236,8 @@
    "title": "How fast are the beam atoms?",
    "prompt": "The neutral beam injectors of PLT accelerated particles to an energy of $40\\ \\text{keV}$. Calculate the speed of a deuterium atom with the kinetic energy $E_\\text{k} = 40\\ \\text{keV}$. The mass of a deuterium atom is $m = 3.344 \\cdot 10^{-27}\\ \\text{kg}$. Give the speed in units of $10^{6}\\ \\text{m/s}$: for example, type $4.2$ for $4.2 \\cdot 10^{6}\\ \\text{m/s}$.",
    "answer": 1.958,
-   "unit": "$\\cdot 10^{6}\\ \\text{m/s}$",
-   "tolerance": 0.02,
+   "unit": "${}\\cdot 10^{6}\\ \\text{m/s}$",
+   "tolerance": 0.03,
    "hints": [
     "Convert the energy to joules: $1\\ \\text{keV} = 1000 \\cdot 1.602 \\cdot 10^{-19}\\ \\text{J}$.",
     "Solve $E_\\text{k} = \\frac{1}{2} m v^2$ for $v$: $v = \\sqrt{2 E_\\text{k} / m}$.",

@@ -880,7 +880,7 @@
         "WEST's longest plasma: 38 min 42 s (2,322 s) on 10 December 2026; its previous best was 22 min 17 s on 12 February 2025",
         "World record for the energy injected into a tokamak plasma: 4.6 GJ (10 December 2026)"
       ],
-      "importance": "WEST is Tore Supra rebuilt with a tungsten divertor like ITER's. It tests how tungsten walls behave in very long plasmas. Its 2025 pulse of more than 22 minutes was the longest for any tokamak at the time.",
+      "importance": "WEST is Tore Supra rebuilt with a tungsten divertor like ITER's. It tests how tungsten walls behave in very long plasmas. Its 2025 pulse lasted more than 22 minutes, its longest at that time.",
       "sources": [
         {
           "title": "WEST (formerly Tore Supra) (Wikipedia)",
@@ -1231,7 +1231,7 @@
       "end": 2025,
       "achievements": [
         "Experiments began on 31 March 1998",
-        "Longest sustained runs of any magnetic fusion experiment (about 48–54 minutes at low density)",
+        "Very long plasmas: about 48–54 minutes at low density",
         "Over 200,000 discharges before the programme ended on 25 December 2025"
       ],
       "importance": "LHD was a large superconducting heliotron, a type of stellarator, and for many years the biggest stellarator in the world. It showed that stellarators can run plasmas for close to an hour. Its programme ended at Christmas 2025 after 27 years.",
