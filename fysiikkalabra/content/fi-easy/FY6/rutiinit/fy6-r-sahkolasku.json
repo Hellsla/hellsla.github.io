@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "nimi": "Sähkölaskun energia",
+ "variantit": {
+  "tunnit": {
+   "tilanne": "Laitteen teho on ${{P}}\\,\\text{kW}$. Se on päällä ${{t}}\\,\\text{h}$ joka vuorokausi.",
+   "kysymys": "Kuinka paljon sähköenergiaa laite käyttää $30$ vuorokaudessa?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $P={{P}}\\,\\text{kW}$, ${{t}}\\,\\text{h}$ vuorokaudessa ja $30$ vuorokautta. Kysytään: energia $E$.",
+    "**Idea.** Energia on teho kertaa aika.",
+    "**Kaava.** $E=Pt$, jossa $t$ on koko aika.",
+    "**Yksiköt.** Teho on kilowatteina ja aika tunteina, joten energia saadaan suoraan kilowattitunteina.",
+    "**Sijoita.** $E=30\\cdot {{P}}\\,\\text{kW}\\cdot {{t}}\\,\\text{h}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kWh}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Vastauksen yksikkö on kilowattitunti."
+   ],
+   "kuva_alt": "Kuvassa on lämpöpatteri, kello ja sähkömittari."
+  },
+  "minuutit": {
+   "tilanne": "Laitteen teho on ${{P}}\\,\\text{kW}$. Se on päällä ${{t}}\\,\\text{min}$ joka vuorokausi.",
+   "kysymys": "Kuinka paljon sähköenergiaa laite käyttää $30$ vuorokaudessa?",
+   "ratkaisu": [
+    "**Mitä tiedät ja mitä kysytään.** Tiedät: $P={{P}}\\,\\text{kW}$, ${{t}}\\,\\text{min}$ vuorokaudessa ja $30$ vuorokautta. Kysytään: energia $E$.",
+    "**Idea.** Energia on teho kertaa aika.",
+    "**Kaava.** $E=Pt$, jossa $t$ on koko aika.",
+    "**Yksiköt.** Aika muunnetaan tunneiksi: $1\\,\\text{h}=60\\,\\text{min}$.",
+    "**Sijoita.** $E=30\\cdot {{P}}\\,\\text{kW}\\cdot\\dfrac{ {{t}} }{60}\\,\\text{h}$",
+    "**Vastaus.** $E={{a}}\\,\\text{kWh}$. Vastauksessa on {{sn}} merkitsevää numeroa, kuten lähtöarvoissa.",
+    "**Tarkista.** Vastauksen yksikkö on kilowattitunti."
+   ],
+   "kuva_alt": "Kuvassa on lämpöpatteri, kello ja sähkömittari."
+  }
+ },
+ "virheet": {
+  "tunnit-vrk": "Tämä on vain yhden päivän energia. Kerro luvulla $30$.",
+  "minuutit-vrk": "Tämä on vain yhden päivän energia. Kerro luvulla $30$.",
+  "minuutit-min": "Muuta ensin minuutit tunneiksi."
+ }
+}
