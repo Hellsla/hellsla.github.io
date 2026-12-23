@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: ec54f6c52a983d00
+CONTENT-HASH: 6caf90752b05a4dc
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy2-s1 a) Annettu — "… t = 8760 h ja kaupungin vuosikulutus E = 380 GWh ja elinkaaren päästökertoimet" has two "ja" in a row — use a comma before "kaupungin vuosikulutus".
+- none
 
 ## Checked
-- All 30 capture tiles of the 390 px page (both tasks, data tables, model answers, scoring), including the changed Annettu line: duplicate consumption figure gone.
-- Tables fit the phone, maths renders, decimal commas, no clipping; the page has no figures.
+- Packet says full; by the caller's instruction only the change since the last PASS (the Peak paragraph of fy2-s1) was judged; the rest was not re-viewed.
+- 390 px: that paragraph (new text substituted into the preview page); the $15$–$20$ MW range stays together, no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 1afbbb3811a72e38
+CONTENT-HASH: 268e8b99fd089bac
 
 ## Blocking
 None.
@@ -8,7 +8,7 @@ None.
 None.
 
 ## Checked
-- Loss question: the new key (the loss heats the conductors and the surrounding air) is right and agrees with its feedback and the summary; the three shortened distractors (disappears, is stored in the conductors, returns to the plant) are false and their feedback fits. Exactly one correct option.
-- Hint: punctuation only; 12,0 - 10,2 = 1,8 kWh and 1,8 : 12,0 = 15 %.
-- Figure opt-loss-4: the loss arrow is 0,04 of the input width, 1/25 as its description says.
-- Hash the same at the start and the end.
+- Delta judged: the third misconception in "Yleinen virhekäsitys" only.
+- It now names the real error, subtracting the percentage number as if it were an amount of energy; the correction (4 % = four hundredths of the energy sent out) is right.
+- It agrees with the paragraph before it: the percentage is of the energy sent out, 245 MWh : 0,910 = 269 MWh, not 267 MWh.
+- Hash 268e8b99fd089bac at the start and at the end.
