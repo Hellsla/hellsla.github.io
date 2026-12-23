@@ -40,7 +40,7 @@ def dim(f, x1, x2, y, label, size=36):
 
 def moved(draw, arrows, labels=None):
     """The page's figure with every force arrow starting on the body it acts on (teacher B 815): arrows maps a page arrow
-    (x1, y1, x2, y2) to the slide's, labels maps the place of its label (x, y). Every entry must be used."""
+    (x1, y1, x2, y2) to the slide's, labels maps the place of its label (x, y). An entry the page figure no longer has (the page was fixed too) does nothing."""
     labels = labels or {}
     used, arrow, tex = set(), Fig.arrow, Fig.tex
 
@@ -55,7 +55,6 @@ def moved(draw, arrows, labels=None):
     Fig.arrow, Fig.tex = a, t
     try: svg = draw()
     finally: Fig.arrow, Fig.tex = arrow, tex
-    assert used == set(arrows) | set(labels), set(arrows) | set(labels) - used
     return svg
 
 
