@@ -262,7 +262,7 @@ def ominaiskayrat():
         f.line(ax.X(0), ax.Y(U), ax.X(I), ax.Y(U), col, 2, "7 5")
     f.line(ax.X(0), ax.Y(E), 540, ax.Y(E), CURRENT, 2.5, "3 5")
     f.tex(ax.X(0) + 10, ax.Y(E) - 20, r"\text{lähde}\ 5{,}0\,\text{V}", "start", CURRENT)
-    f.tex(ax.X(0.262), ax.Y(5.55), r"\text{vastus}", "end", INK)
+    f.tex(ax.X(0.262), ax.Y(5.75), r"\text{vastus}", "end", INK)
     f.tex(ax.X(0.292), ax.Y(3.35), r"\text{lamppu}", "start", HEAT)
     f.tex(ax.X(I) + 12, ax.Y(0.35), r"I \approx 0{,}18\,\text{A}", "start", INK, bg=True)
     # pino: U_L alla, U_R päällä
@@ -275,7 +275,7 @@ def ominaiskayrat():
     f.tex(x + w + 8, ax.Y(UL + UR / 2), r"U_R", "start")
     f.tex(x + w + 8, ax.Y(UL + UR / 2) + 30, r"3{,}6\,\text{V}", "start")
     f.tex(x + w / 2, ax.Y(E) - 24, r"U_R + U_\text{L}", "middle")
-    f.tex(x + w / 2, ax.Y(0) + 26, r"\text{sarjassa}", "middle", MUTED)
+    f.tex(x + w / 2, ax.Y(0) + 34, r"\text{sarjassa}", "middle", MUTED)
     return f.svg()
 
 
