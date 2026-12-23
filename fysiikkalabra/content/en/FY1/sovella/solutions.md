@@ -148,7 +148,7 @@ The rolling time of the steel ball ($110\,\text{g}$) was $(2.37 \pm 0.08)\,\text
 The result applies to solid balls of the same size on this ramp. To detect a smaller difference, more precise timing would be needed, for example light gates.
 
 ### Hyväksytään myös
-- The uncertainty can also be estimated in another justified way, for example with the standard error of the mean. The conclusion is the same: the difference is smaller than the uncertainty.
+- The uncertainty can also be estimated in another justified way, for example with the standard error of the mean. The conclusion is the same: the difference is not clearly larger than the uncertainty.
 - Any other valid weakness with its reason and fix is accepted even if it is not in the model list; four are enough.
 
 ### Yleisiä virheitä

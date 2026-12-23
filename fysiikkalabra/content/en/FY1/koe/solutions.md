@@ -10,7 +10,7 @@
 **Justification:** The seven base quantities of the SI system are length, mass, time, electric current, temperature, amount of substance and luminous intensity. Speed, density and area are derived quantities, defined using the base quantities: density, for example, using mass and volume, and volume in turn using length.
 
 ### d)
-**Justification:** The product $\rho V$ is a mass, so $\dfrac{m}{\rho V}$ is a number with no unit. The unit of the expression $\dfrac{m\,s}{\rho V t}$ is therefore the same as that of the quotient $\dfrac{s}{t}$, that is, $\text{m/s}$. The units of the others are $\dfrac{\rho V}{m\,t}$: $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$: $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ and $\dfrac{m\,t}{\rho V s}$: $\tfrac{\text{s}}{\text{m}}$.
+**Justification:** The product $\rho V$ is a mass, so $\dfrac{m}{\rho V}$ is a number with no unit. The unit of the expression $\dfrac{m\,s}{\rho V t}$ is therefore the same as that of the quotient $\dfrac{s}{t}$, that is, $\text{m/s}$. The units of the other expressions are: $\dfrac{\rho V}{m\,t}$ gives $\tfrac{1}{\text{s}}$, $\dfrac{\rho\,s}{m\,t}$ gives $\tfrac{1}{\text{m}^2 \cdot \text{s}}$ and $\dfrac{m\,t}{\rho V s}$ gives $\tfrac{\text{s}}{\text{m}}$.
 
 ### e)
 **Justification:** The prefix nano is $10^{-9}$, so $45\,\text{nm} = 45 \cdot 10^{-9}\,\text{m}$, that is, $4.5 \cdot 10^{-8}\,\text{m}$. The option $4.5 \cdot 10^{-5}\,\text{m}$ arises if nano is confused with micro ($10^{-6}$).
@@ -401,7 +401,7 @@ As the speed grows, air resistance grows, so the increase in the filter's speed 
 
 The stack is pressed flat in the same way every time, for example by placing a book on top, so that the air between the sheets does not change the result.
 
-Several numbers of sheets are measured, an $(N, d)$ graph is drawn, and the thickness of one sheet is determined from the slope of the line: an outlying measurement shows in the graph at once.
+Several numbers of sheets are measured, an $(N, d)$ graph is drawn, and the thickness of one sheet is determined from the slope of the line: an outlying measurement shows in the graph at once. Measuring the same stack several times is also accepted: an outlier shows when the results are compared.
 
 ### b)
 **Find:** the $(N, d)$ graph and a line fitted to it

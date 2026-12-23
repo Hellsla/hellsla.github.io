@@ -401,7 +401,7 @@ Nopeuden kasvaessa ilmanvastus kasvaa, joten suodattimen nopeuden kasvu hidastuu
 
 Pino puristetaan joka kerta samalla tavalla tasaiseksi, esimerkiksi painamalla sen päälle kirja. Näin arkkien väliin jäävä ilma ei muuta tulosta.
 
-Mitataan useita eri arkkimääriä, piirretään $(N, d)$-kuvaaja ja määritetään yhden arkin paksuus suoran kulmakertoimesta. Poikkeava mittaus näkyy silloin kuvaajassa heti.
+Mitataan useita eri arkkimääriä, piirretään $(N, d)$-kuvaaja ja määritetään yhden arkin paksuus suoran kulmakertoimesta. Poikkeava mittaus näkyy silloin kuvaajassa heti. Myös saman pinon mittaaminen useaan kertaan hyväksytään. Poikkeava tulos näkyy, kun tuloksia verrataan.
 
 ### b)
 **Kysytty:** $(N, d)$-kuvaaja ja siihen sovitettu suora

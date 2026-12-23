@@ -461,7 +461,7 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "Käytä tässä kohdassa vain opiskelijoiden $1$–$5$ tuloksia. Ilmoita yhden heilahduksen kesto $T$ epävarmuuksineen.",
+     "text": "Ilmoita yhden heilahduksen kesto $T$ epävarmuuksineen. Käytä tuloksia, joita pidät a-kohdan perusteella luotettavina.",
      "answer": [
       {
        "name": "T",
@@ -862,7 +862,7 @@
        "points": 1
       },
       {
-       "text": "Mitataan usealla arkkimäärällä ja määritetään paksuus kuvaajan kulmakertoimesta, jolloin poikkeava tulos näkyy.",
+       "text": "Mitataan usealla arkkimäärällä tai sama pino useaan kertaan, jolloin poikkeava tulos näkyy.",
        "tag": "experiment",
        "points": 1
       }
@@ -927,7 +927,7 @@
       {
        "key": "uncertainty",
        "points": 2,
-       "detail": "Annettu lukeman epävarmuus $1\\,\\text{mm}$ jaettuna $500$ arkilla on $2\\,\\mu\\text{m}$: $d = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "detail": "Annettu lukeman epävarmuus $1\\,\\text{mm}$ jaettuna $500$ arkilla on $2\\,\\mu\\text{m}$: $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
       }
      ]
     },
@@ -943,7 +943,7 @@
      },
      "criteria": [
       {
-       "text": "Yhden neliömetrin arkin tilavuus on $V = 1\\,\\text{m}^2 \\cdot d$.",
+       "text": "Yhden neliömetrin arkin tilavuus on $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },

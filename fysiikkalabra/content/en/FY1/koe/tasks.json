@@ -461,7 +461,7 @@
      "id": "b",
      "kind": "calc",
      "points": 6,
-     "text": "In this part, use only the results of students $1$–$5$. Give the duration $T$ of one swing with its uncertainty.",
+     "text": "Give the duration $T$ of one swing with its uncertainty. Use the results that you consider reliable on the basis of part a.",
      "answer": [
       {
        "name": "T",
@@ -862,7 +862,7 @@
        "points": 1
       },
       {
-       "text": "Measures several numbers of sheets and determines the thickness from the slope of a graph, so an outlier shows.",
+       "text": "Measures several numbers of sheets, or the same stack several times, so an outlier shows.",
        "tag": "experiment",
        "points": 1
       }
@@ -927,7 +927,7 @@
       {
        "key": "uncertainty",
        "points": 2,
-       "detail": "The given reading uncertainty $1\\,\\text{mm}$ divided by $500$ sheets is $2\\,\\mu\\text{m}$: $d = (102 \\pm 2)\\,\\mu\\text{m}$."
+       "detail": "The given reading uncertainty $1\\,\\text{mm}$ divided by $500$ sheets is $2\\,\\mu\\text{m}$: $d_1 = (102 \\pm 2)\\,\\mu\\text{m}$."
       }
      ]
     },
@@ -943,7 +943,7 @@
      },
      "criteria": [
       {
-       "text": "The volume of a sheet of one square metre is $V = 1\\,\\text{m}^2 \\cdot d$.",
+       "text": "The volume of a sheet of one square metre is $V = 1\\,\\text{m}^2 \\cdot d_1$.",
        "tag": "transfer",
        "points": 1
       },
