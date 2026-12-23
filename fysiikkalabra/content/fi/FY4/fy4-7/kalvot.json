@@ -156,7 +156,8 @@
      "f": false
     },
     {
-     "p": "Molemmat nousevat **yhtä korkealle**: $h = \\dfrac{v^2}{2g}$ ei riipu massasta."
+     "p": "Molemmat nousevat **yhtä korkealle**: $h = \\dfrac{v^2}{2g}$ ei riipu massasta.",
+     "f": "a"
     },
     {
      "p": "Raskaammalla kärryllä on silti **kaksinkertainen energia**."
@@ -230,7 +231,8 @@
      "f": false
     },
     {
-     "p": "**Nopeus on kaikilla sama.** Painovoima on **konservatiivinen voima**: energia riippuu vain korkeudesta, ei reitistä."
+     "p": "**Nopeus on kaikilla sama.** Painovoima on **konservatiivinen voima**: energia riippuu vain korkeudesta, ei reitistä.",
+     "f": "a"
     }
    ],
    "right": [
@@ -276,10 +278,12 @@
    ],
    "right": [
     {
-     "p": "Kirjan massa on $0{,}50\\,\\text{kg}$."
+     "p": "Kirjan massa on $0{,}50\\,\\text{kg}$.",
+     "f": false
     },
     {
-     "p": "$E_\\text{p}$:n arvo riippuu nollatasosta. Nollatason alapuolella se on **negatiivinen**."
+     "p": "$E_\\text{p}$:n arvo riippuu nollatasosta. Nollatason alapuolella se on **negatiivinen**.",
+     "f": "a"
     },
     {
      "p": "**Vain muutoksella $\\Delta E_\\text{p}$ on fysikaalista merkitystä.** Se on kummallakin valinnalla sama."

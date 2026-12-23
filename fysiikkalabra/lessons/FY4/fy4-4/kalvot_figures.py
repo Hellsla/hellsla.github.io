@@ -21,10 +21,10 @@ def _arrow(f, x1, y1, x2, y2, color, w=6, head=20):
 
 
 def title():
-    """Two identical timber trucks, the loaded one below; the net force, the mass and the acceleration appear one by one."""
+    """Two identical timber trucks, the loaded one below; the net force and the masses appear one by one. No acceleration:
+    a later slide asks for that prediction."""
     page = _page()
-    f = Fig("kal44-title", 600, "Kaksi samanlaista puutavara-autoa, ylempi tyhjä ja alempi lastattu. Kumpaankin vaikuttaa sama kokonaisvoima, "
-            "ja tyhjän auton kiihtyvyys on suurempi.", size=34)
+    f = Fig("kal44-title", 600, "Kaksi samanlaista puutavara-autoa, ylempi tyhjä ja alempi lastattu. Kumpaankin vaikuttaa sama kokonaisvoima.", size=34)
     for yg, loaded, pre in ((250, False, "kal44-e"), (530, True, "kal44-l")):
         f.add(f'<g transform="translate(40,{yg}) scale(0.66) translate(0,{-yg})">')
         page._truck(f, 500, yg, loaded, pre)
@@ -37,10 +37,6 @@ def title():
     f.add('</g><g class="f" data-f="m">')
     f.tex(150, 68, r"\text{pieni } m", "middle", INK, 36)
     f.tex(150, 348, r"\text{suuri } m", "middle", INK, 36)
-    f.add('</g><g class="f" data-f="a">')
-    for y, L in ((68, 190), (348, 76)):
-        f.line(290, y, 290 + L - 2, y, ACCEL, 6); open_head(f, 290 + L, y, 1, 0, ACCEL, 6, 22)
-        f.tex(290 + L + 30, y - 2, r"\overline{a}", "middle", ACCEL, 40)
     f.add('</g>')
     return f.svg()
 

@@ -10,5 +10,5 @@
  "(t,x)-kuvaaja koiran liikkeestä: paikka kasvaa 2 metristä 12 metriin ajassa 0–5 sekuntia, pysyy 12 metrissä hetkeen 8 sekuntia ja pienenee 4 metriin hetkeen 12 sekuntia.": "(t,x) graph of the dog's motion: the position increases from 2 metres to 12 metres between 0 and 5 seconds, stays at 12 metres until 8 seconds and decreases to 4 metres by 12 seconds.",
  "Ylhäällä laskeva paikan ja ajan kuvaaja. Alhaalla auto ajaa vaakasuoralla tiellä negatiiviseen suuntaan.": "At the top a falling position–time graph. At the bottom a car drives along a level road in the negative direction.",
  "(t,x)-kuvaaja hölkkääjän liikkeestä: suora paikasta 20 metriä hetkellä 0 paikkaan 120 metriä hetkellä 40 sekuntia.": "(t,x) graph of the jogger's motion: a straight line from the position 20 metres at time 0 to the position 120 metres at 40 seconds.",
- "(t,x)-kuvaaja: suora paikasta 20 metriä hetkellä 0 paikkaan 120 metriä hetkellä 40 sekuntia, katkoviivana paikkaan 170 metriä hetkellä 60 sekuntia.": "(t,x) graph: a straight line from the position 20 metres at time 0 to the position 120 metres at 40 seconds, continued as a dashed line to 170 metres at 60 seconds."
+ "(t,x)-kuvaaja: suora paikasta 20 metriä hetkellä 0 paikkaan 120 metriä hetkellä 40 sekuntia.": "(t,x) graph: a straight line from the position 20 metres at time 0 to the position 120 metres at time 40 seconds."
 }

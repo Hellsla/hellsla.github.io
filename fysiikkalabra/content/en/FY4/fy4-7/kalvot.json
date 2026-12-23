@@ -160,7 +160,8 @@
      "f": false
     },
     {
-     "p": "Both rise **equally high**: $h = \\dfrac{v^2}{2g}$ does not depend on the mass."
+     "p": "Both rise **equally high**: $h = \\dfrac{v^2}{2g}$ does not depend on the mass.",
+     "f": "a"
     },
     {
      "p": "Still, the heavier cart has **twice the energy**."
@@ -237,7 +238,8 @@
      "f": false
     },
     {
-     "p": "**The speed is the same for all.** Gravity is a **conservative force**: the energy depends only on height, not on the path."
+     "p": "**The speed is the same for all.** Gravity is a **conservative force**: the energy depends only on height, not on the path.",
+     "f": "a"
     }
    ],
    "right": [
@@ -285,10 +287,12 @@
    ],
    "right": [
     {
-     "p": "The mass of the book is $0.50\\,\\text{kg}$."
+     "p": "The mass of the book is $0.50\\,\\text{kg}$.",
+     "f": false
     },
     {
-     "p": "The value of $E_\\text{p}$ depends on the zero level. Below the zero level it is **negative**."
+     "p": "The value of $E_\\text{p}$ depends on the zero level. Below the zero level it is **negative**.",
+     "f": "a"
     },
     {
      "p": "**Only the change $\\Delta E_\\text{p}$ has physical significance.** It is the same with either choice."

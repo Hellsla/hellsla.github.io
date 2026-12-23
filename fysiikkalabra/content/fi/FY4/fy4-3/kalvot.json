@@ -6,9 +6,6 @@
      "keys": ["Voima on **vuorovaikutus**", "I laki: liike jatkuu ilman voimaa", "III laki: **voima ja vastavoima**"],
      "notes": "Kysy: miksi curlingkivi liukuu kymmeniä metrejä, vaikka kukaan ei enää työnnä sitä? Kerää arvaukset."},
 
-    {"type": "kokeile", "id": "laatikko", "title": "Käsi päästää irti. Mitä laatikolle tapahtuu?", "poster": "kalvo/box",
-     "notes": "Kysy ennuste joka pinnalle. Lähtönopeudella $3{,}0\\,\\text{m/s}$ liukumatkat: matto ${n:sim-s-matto:2}\\,\\text{m}$, puulattia ${n:puu_s:2}\\,\\text{m}$, jää ${n:sim-s-jaa:2}\\,\\text{m}$. Kitkaton pinta: vauhti ei muutu."},
-
     {"type": "ennusta", "id": "ennuste-kivi", "title": "Curlingkivi liukuu jäällä oikealle irrotuksen jälkeen. Mikä voimakuvio?", "box": "Ennusta",
      "left": [
        {"p": "Ilmanvastus on hyvin pieni ja jätetään huomiotta.", "f": false},
@@ -16,6 +13,9 @@
        {"p": "**C:** paino, tukivoima ja pieni kitka taaksepäin. Mikään ei työnnä kiveä eteenpäin."}
      ],
      "notes": "Jokainen valitsee ja perustelee parille ennen paljastusta. Kysy B:n valinneilta: mikä kappale työntäisi kiveä?"},
+
+    {"type": "kokeile", "id": "laatikko", "title": "Käsi päästää irti. Mitä laatikolle tapahtuu?", "poster": "kalvo/box",
+     "notes": "Kysy ennuste joka pinnalle. Lähtönopeudella $3{,}0\\,\\text{m/s}$ liukumatkat: matto ${n:sim-s-matto:2}\\,\\text{m}$, puulattia ${n:puu_s:2}\\,\\text{m}$, jää ${n:sim-s-jaa:2}\\,\\text{m}$. Kitkaton pinta: vauhti ei muutu."},
 
     {"type": "muistiinpano", "id": "voima", "title": "Voima on vuorovaikutus", "cols": "c46",
      "left": [
@@ -109,17 +109,17 @@
        {"math": "\\qf{F_\\text{v}} = 2 \\cdot 48\\,\\text{kN} = {n:ex-Fv-kN:2}\\,\\text{kN}"},
        {"answer": "Ilmanvastus on ${n:ex-Fv-kN:2}\\,\\text{kN}$, ja se osoittaa taaksepäin."}
      ],
-     "right": [{"fig": "kalvo/kone-fbd", "crop": "300 74 262 200", "f": false}],
+     "right": [{"fig": "kalvo/kone-fbd", "crop": "268 74 294 200", "f": false}],
      "notes": "Nopeuden arvoa ei tarvita: riittää, että se ei muutu. Pystysuunnassa nostovoima ja paino kumoavat toisensa."},
 
     {"type": "pohdi", "id": "astronautti", "title": "Astronautti työntää työkalupakin irti. Mitä sitten?",
-     "left": [{"fig": "kalvo/astro", "f": false}],
-     "right": [
+     "left": [
        {"p": "Kaukana taivaankappaleista, alussa levossa.", "f": false},
        {"p": "**Työnnön aikana:** astronautti ja pakki työntävät toisiaan yhtä suurilla voimilla (III laki)."},
        {"p": "**Työnnön jälkeen:** kumpikin jatkaa suoraan tasaisella nopeudella (I laki)."},
-       {"p": "Kevyempi pakki liikkuu **nopeammin**."}
+       {"p": "Kevyempi pakki liikkuu **nopeammin**.", "f": "v"}
      ],
+     "right": [{"fig": "kalvo/astro", "f": false}],
      "notes": "Kertaus: anna parin selittää molemmilla laeilla ennen paljastusta. Ehto: kaukana taivaankappaleista, alussa levossa (Maan kiertoradalla paino on merkittävä)."}
   ]
 }

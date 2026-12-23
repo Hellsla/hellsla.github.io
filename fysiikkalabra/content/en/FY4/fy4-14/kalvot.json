@@ -3,8 +3,8 @@
   "calc": {"ex-a-abs": "sqrt((85.0*9.81-2400)**2)/85.0"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY4 · chapter 14", "fig": "kalvo/title",
-     "keys": ["Air resistance $\\qf{\\overline{F}_\\text{v}}$ resists motion", "**Terminal velocity:** $F_\\text{v} = G$", "Equation of motion $\\overline{G} + \\overline{F}_\\text{v} = m\\overline{a}$"],
-     "notes": "Ask: why does the skydiver's speed stop increasing, even though the weight pulls down all the time? Reveal the arrows: velocity, weight, air resistance and acceleration."},
+     "keys": ["Air resistance $\\qf{\\overline{F}_\\text{v}}$ resists motion", "**Free-body diagram:** weight and air resistance", "Equation of motion $\\overline{G} + \\overline{F}_\\text{v} = m\\overline{a}$"],
+     "notes": "Ask: which forces act on the falling skydiver? Reveal the arrows: velocity, weight, air resistance and acceleration."},
 
     {"type": "ennusta", "id": "ennuste-nopeus", "box": "Predict", "title": "How does the speed change if the parachute is not opened?",
      "left": [

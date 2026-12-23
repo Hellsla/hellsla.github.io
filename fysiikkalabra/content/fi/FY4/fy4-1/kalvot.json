@@ -7,9 +7,6 @@
      "keys": ["Paikka $x$ ja siirtymä $\\Delta x$", "Nopeus $v$ ja sen etumerkki", "Suora $(t, x)$-kuvaajassa"],
      "notes": "Paljasta kuvaan ensin paikan muutos, sitten nopeus. Kysy: mitä kärrystä pitäisi mitata, että kuvaajan voi piirtää?"},
 
-    {"type": "kokeile", "id": "karryt", "title": "Kaksi kärryä ja niiden kuvaaja", "poster": "kalvo/two-lines",
-     "notes": "Tapaus 1. Käynnistä ja pysäytä välillä. Kysy: miten kärryjen nopeusero näkyy kuvaajassa? Nopeuksia ei näytetä lukuina."},
-
     {"type": "ennusta", "id": "ennuste", "title": "B on A:ta nopeampi. Millaiset ovat kuvaajat?", "box": "Ennusta",
      "left": [
        {"p": "Molemmat kärryt lähtevät yhtä aikaa kohdasta $x = 0$ ja ajavat tasaisesti positiiviseen suuntaan.", "f": false},
@@ -17,6 +14,9 @@
        {"p": "**B:** nopeamman kärryn paikka kasvaa nopeammin, joten sen suora on jyrkempi."}
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
+
+    {"type": "kokeile", "id": "karryt", "title": "Kaksi kärryä ja niiden kuvaaja", "poster": "kalvo/two-lines",
+     "notes": "Tarkista ennuste: tapaus 1. Käynnistä ja pysäytä välillä. Kysy: miten kärryjen nopeusero näkyy kuvaajassa? Nopeuksia ei näytetä lukuina."},
 
     {"type": "muistiinpano", "id": "paikka", "title": "Paikka ja siirtymä", "cols": "c46",
      "left": [
@@ -107,7 +107,7 @@
        {"math": "\\qv{v} = \\frac{120\\,\\text{m} - 20\\,\\text{m}}{40\\,\\text{s} - 0\\,\\text{s}} = {n:inq-example-v:2}\\,\\text{m/s}"},
        {"h": "b) Paikka hetkellä $60\\,\\text{s}$"},
        {"math": "x = x_1 + \\qv{v}\\,t \\quad (t_1 = 0)"},
-       {"math": "x = 20\\,\\text{m} + {n:inq-example-v:2}\\,\\text{m/s} \\cdot 60\\,\\text{s} = {n:inq-example-x60:3}\\,\\text{m}"},
+       {"math": "x = 20\\,\\text{m} + {n:inq-example-v:2}\\,\\text{m/s} \\cdot 60\\,\\text{s} = {n:inq-example-x60:3}\\,\\text{m}", "f": "x60"},
        {"answer": "$\\qv{v} = {n:inq-example-v:2}\\,\\text{m/s}$ ja $x = {n:inq-example-x60:3}\\,\\text{m}$"}
      ],
      "right": [{"fig": "kalvo/jogger-full", "f": false}],

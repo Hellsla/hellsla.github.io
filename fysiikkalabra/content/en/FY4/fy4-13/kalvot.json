@@ -160,7 +160,8 @@
      "p": "**They are not.** They belong to different interactions: string and cart, string and hanging mass."
     },
     {
-     "p": "The reaction $\\qf{\\overline{F}}$ to $\\qf{\\overline{T}_1}$ is the force with which **the cart pulls the string**."
+     "p": "The reaction $\\qf{\\overline{F}}$ to $\\qf{\\overline{T}_1}$ is the force with which **the cart pulls the string**.",
+     "f": "F"
     }
    ],
    "right": [

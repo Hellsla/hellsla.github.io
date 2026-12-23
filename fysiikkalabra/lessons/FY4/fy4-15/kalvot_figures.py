@@ -32,7 +32,12 @@ def vesivoimala():
 def ilmalierio():
     svg = _widen(page.ilmalierio(), "s = vt", 130, 0, 6)
     svg = _widen(svg, "m = \\rho A v t", 180)
-    return _widen(svg, "A = \\pi r^2", 150, -4)
+    svg = _widen(svg, "A = \\pi r^2", 150, -4)
+    # the air's mass is a step of its own, shown with the slide's m = ρAvt
+    text = figlib.TEXTS.get("m = \\rho A v t", "m = \\rho A v t")
+    mass = [m[0] for m in re.finditer(r"<foreignObject (?:(?!</foreignObject>).)*</foreignObject>", svg, re.S) if text in m[0]]
+    if len(mass) != 1: raise ValueError(f"ilmalierio: {len(mass)} mass labels")
+    return svg.replace(mass[0], f'<g class="f" data-f="m">{mass[0]}</g>')
 
 
 def title():
@@ -70,17 +75,20 @@ def vuoksi():
     low = 350
     for x0, h, name, P, ht in ((20, 7.8, "Tainionkoski", 62, r"7{,}8\,\text{m}"), (320, 24, "Imatra", 192, r"24\,\text{m}")):
         top = low - 10 * h
-        f.rect(x0, top, 90, low - top + 50, WATER_LIGHT)                                  # upper water
-        f.path(f"M{x0 + 90},{top - 14} H{x0 + 120} L{x0 + 155},{low + 50} H{x0 + 90} Z", ALUMINIUM, INK, 2.5)
         f.rect(x0 + 155, low, 105, 50, WATER_LIGHT)                                       # lower water
         f.line(x0, low + 50, x0 + 260, low + 50, INK, 2.5)
+        f.tex(x0 + 130, 30, rf"\text{{{name}}}", "middle", INK, 32, 240)
+        f.tex(x0 + 130, 438, rf"{P}\,\text{{MW}}", "middle", INK, 34, 180)
+        f.add('<g class="f" data-f="h">')                   # dam, water levels and head: the explanation
+        f.rect(x0, top, 90, low - top + 50, WATER_LIGHT)                                  # upper water
+        f.path(f"M{x0 + 90},{top - 14} H{x0 + 120} L{x0 + 155},{low + 50} H{x0 + 90} Z", ALUMINIUM, INK, 2.5)
+        f.line(x0, low + 50, x0 + 90, low + 50, INK, 2.5)
         f.line(x0 + 120, top, x0 + 225, top, MUTED, 2, "7 5")
         x = x0 + 205
         f.line(x, top, x, low, INK, 3)
         for y in (top, low): f.line(x - 12, y, x + 12, y, INK, 3)
         f.tex(x0 + 130, top - 40, ht, "start", INK, 32, 140)
-        f.tex(x0 + 130, 30, rf"\text{{{name}}}", "middle", INK, 32, 240)
-        f.tex(x0 + 130, 438, rf"{P}\,\text{{MW}}", "middle", INK, 34, 180)
+        f.add("</g>")
     return f.svg()
 
 

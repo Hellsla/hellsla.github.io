@@ -6,9 +6,6 @@
      "keys": ["Force is an **interaction**", "First law: motion continues without a force", "Third law: **action and reaction**"],
      "notes": "Ask: why does a curling stone slide tens of metres although nobody is pushing it any more? Collect guesses."},
 
-    {"type": "kokeile", "id": "laatikko", "box": "Try it", "title": "The hand lets go. What happens to the box?", "poster": "kalvo/box",
-     "notes": "Ask for a prediction for each surface. With the initial velocity $3.0\\,\\text{m/s}$ the sliding distances are: carpet ${n:sim-s-matto:2}\\,\\text{m}$, wooden floor ${n:puu_s:2}\\,\\text{m}$, ice ${n:sim-s-jaa:2}\\,\\text{m}$. Frictionless surface: the speed does not change."},
-
     {"type": "ennusta", "id": "ennuste-kivi", "title": "A curling stone slides to the right on ice after release. Which force diagram?", "box": "Predict",
      "left": [
        {"p": "Air resistance is very small and is ignored.", "f": false},
@@ -16,6 +13,9 @@
        {"p": "**C:** the weight, the normal force and a small friction force backwards. Nothing pushes the stone forwards."}
      ],
      "notes": "Everyone chooses and gives a reason to a partner before the reveal. Ask those who chose B: which body would push the stone?"},
+
+    {"type": "kokeile", "id": "laatikko", "box": "Try it", "title": "The hand lets go. What happens to the box?", "poster": "kalvo/box",
+     "notes": "Ask for a prediction for each surface. With the initial velocity $3.0\\,\\text{m/s}$ the sliding distances are: carpet ${n:sim-s-matto:2}\\,\\text{m}$, wooden floor ${n:puu_s:2}\\,\\text{m}$, ice ${n:sim-s-jaa:2}\\,\\text{m}$. Frictionless surface: the speed does not change."},
 
     {"type": "muistiinpano", "id": "voima", "box": "Notes", "title": "Force is an interaction", "cols": "c46",
      "left": [
@@ -109,17 +109,17 @@
        {"math": "\\qf{F_\\text{d}} = 2 \\cdot 48\\,\\text{kN} = {n:ex-Fv-kN:2}\\,\\text{kN}"},
        {"answer": "The air resistance is ${n:ex-Fv-kN:2}\\,\\text{kN}$, and it points backwards."}
      ],
-     "right": [{"fig": "kalvo/kone-fbd", "crop": "300 74 262 200", "f": false}],
+     "right": [{"fig": "kalvo/kone-fbd", "crop": "268 74 294 200", "f": false}],
      "notes": "The value of the velocity is not needed: it is enough that it does not change. In the vertical direction the lift and the weight cancel each other."},
 
     {"type": "pohdi", "id": "astronautti", "box": "Think about it", "title": "An astronaut pushes a toolbox away. What then?",
-     "left": [{"fig": "kalvo/astro", "f": false}],
-     "right": [
+     "left": [
        {"p": "Far from celestial bodies, at rest at first.", "f": false},
        {"p": "**During the push:** the astronaut and the toolbox push each other with equally large forces (third law)."},
        {"p": "**After the push:** each continues straight at constant velocity (first law)."},
-       {"p": "The lighter toolbox moves **faster**."}
+       {"p": "The lighter toolbox moves **faster**.", "f": "v"}
      ],
+     "right": [{"fig": "kalvo/astro", "f": false}],
      "notes": "Review: have pairs explain with both laws before the reveal. Condition: far from celestial bodies, at rest at first (in orbit around the Earth the weight is significant)."}
   ]
 }

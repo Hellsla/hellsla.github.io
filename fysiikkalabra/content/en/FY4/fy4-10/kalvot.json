@@ -95,7 +95,7 @@
    "box": "Try it",
    "title": "Test your predictions",
    "poster": "kalvo/poster",
-   "notes": "Run the hook-and-loop tape and the spring bumper with $m = 0.40\\,\\text{kg}$, $v_1 = 0.60\\,\\text{m/s}$, $v_2 = 0$. Read $p_\\text{tot}'$ and $E_\\text{k}'$. Then change the masses."
+   "notes": "Run the hook-and-loop tape and the spring bumper with $m = 0.40\\,\\text{kg}$, $v_1 = 0.60\\,\\text{m/s}$, $v_2 = 0$. Compare the bars before and now: $p_\\text{tot}$ and $E_\\text{k}$. Say the readings aloud: tape $0.240\\,\\text{kg·m/s}$ and $0.036\\,\\text{J}$, spring $0.240\\,\\text{kg·m/s}$ and $0.072\\,\\text{J}$. Then change the masses."
   },
   {
    "type": "tilanne",
@@ -256,14 +256,8 @@
    "id": "luistelijat",
    "title": "Explosion: skaters push each other away",
    "box": "Situation",
-   "cols": "c46",
+   "cols": "c64",
    "left": [
-    {
-     "fig": "kalvo/skaters",
-     "f": false
-    }
-   ],
-   "right": [
     {
      "p": "Skaters at rest ($m_1 = 80\\,\\text{kg}$, $m_2 = 50\\,\\text{kg}$) push each other. Immediately after the push $\\qv{v_2'} = 1.6\\,\\text{m/s}$. **The friction of the ice is neglected** during the push.",
      "f": false
@@ -285,6 +279,12 @@
     {
      "p": "To the left at $ {n:v_heavy:2}\\,\\text{m/s}$. The kinetic energy comes from energy of the muscles.",
      "f": "v"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/skaters",
+     "f": false
     }
    ],
    "notes": "A theory and application slide with no pen work. Ask before the reveal: which one glides faster?"

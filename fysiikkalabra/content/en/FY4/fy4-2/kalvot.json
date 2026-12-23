@@ -29,8 +29,8 @@
 
     {"type": "tilanne", "id": "etumerkki", "box": "Situation", "title": "Both carts have a negative acceleration", "cols": "c46",
      "left": [
-       {"p": "$\\qv{\\overline{v}}$ and $\\qa{\\overline{a}}$ in the same direction: the speed **increases**."},
-       {"p": "Opposite directions: the speed **decreases**."},
+       {"p": "$\\qv{\\overline{v}}$ and $\\qa{\\overline{a}}$ in the same direction: the speed **increases**.", "f": "kasvaa"},
+       {"p": "Opposite directions: the speed **decreases**.", "f": "pienenee"},
        {"p": "$\\qa{a} < 0$ does not always mean slowing down."}
      ],
      "right": [{"fig": "kalvo/signs", "f": false}],
@@ -39,8 +39,8 @@
     {"type": "tilanne", "id": "tvkuvaaja", "title": "What does the steepness of the $(t,v)$ line tell?", "box": "Graph",
      "left": [
        {"fig": "kalvo/tv-graph", "f": false},
-       {"p": "**Uniformly accelerated motion:** the acceleration is constant, the graph is a straight line."},
-       {"p": "The **slope** of the line is the acceleration $\\qa{a}$. A horizontal line: $\\qa{a} = 0$."}
+       {"p": "**Uniformly accelerated motion:** the acceleration is constant, the graph is a straight line.", "f": false},
+       {"p": "The **slope** of the line is the acceleration $\\qa{a}$. A horizontal line: $\\qa{a} = 0$.", "f": "a"}
      ]},
 
     {"type": "pohdi", "id": "tangentti", "box": "Think about it", "title": "A line passes through two points of a curve. What does its slope tell?", "cols": "c46",

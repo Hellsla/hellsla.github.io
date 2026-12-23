@@ -2,13 +2,13 @@
   "title": "Newton's second law",
   "calc": {"cart_a1": "3.0/0.50", "cart_a2": "3.0/1.0", "car_v": "54/3.6", "car_a": "54/3.6/3.0", "car_F": "1100*54/3.6/3.0/1000"},
   "slides": [
-    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · Chapter 4", "fig": "kalvo/title", "keys": ["**The net force** $\\Sigma\\overline{F}$ changes the velocity", "**Mass** $m$ resists the change", "**Acceleration** $\\qa{\\overline{a}}$ is in the direction of the net force"], "notes": "Ask first: why does a loaded truck set off more slowly, although the engine is the same? Reveal the arrows one at a time."},
+    {"type": "title", "id": "otsikko", "eyebrow": "FY4 · Chapter 4", "fig": "kalvo/title", "keys": ["**The net force** $\\Sigma\\overline{F}$ changes the velocity", "**Mass** $m$ resists the change", "**Acceleration** $\\qa{\\overline{a}}$ is in the direction of the net force"], "notes": "Ask first: which truck gets going faster when the net force is the same? Do not give the answer yet. Reveal the net force and the masses."},
 
     {"type": "kokeile", "id": "karry", "box": "Try it", "title": "A cart on a track: what changes the velocity?", "poster": "kalvo/cart", "notes": "First run with zero force: the cart at rest and in motion. Then add a force. What does the slope of the (t, v) graph tell?"},
 
     {"type": "ennusta", "id": "ennuste-massa", "title": "The mass doubles, the net force is the same", "box": "Predict", "left": [{"p": "The dashed line is the cart before the extra mass. Which blue line describes the heavier cart?", "f": false}, {"options": [{"fig": "kalvo/opt-double"}, {"fig": "kalvo/opt-same"}, {"fig": "kalvo/opt-half", "right": true}, {"fig": "kalvo/opt-const"}], "f": false}, {"p": "**C:** the acceleration is halved, so the line is half as steep."}], "notes": "Everyone chooses and gives a reason to a partner. We check with the simulation next."},
 
-    {"type": "kokeile", "id": "testaa", "box": "Try it", "title": "Test the prediction: same force, different mass", "poster": "kalvo/cart", "notes": "Run with the same $F$ for the masses 0.50 kg and 1.0 kg. Compare the slopes."},
+    {"type": "kokeile", "id": "testaa", "box": "Try it", "title": "Test the prediction: same force, different mass", "poster": "kalvo/cart", "notes": "Run with the same $F$, first with the mass 1.0 kg and then with 0.50 kg. After each run, write $a_x$ on the board, because the graph is cleared when the mass changes. Compare the slopes."},
 
     {"type": "muistiinpano", "id": "kokonaisvoima", "box": "Notes", "title": "The net force", "cols": "c46", "left": [{"p": "The **net force** $\\Sigma\\overline{F}$ is the **vector sum** of the forces acting on an object.", "f": false}, {"p": "If $\\Sigma\\overline{F} = \\overline{0}$, the velocity does not change."}, {"p": "If $\\Sigma\\overline{F} \\neq \\overline{0}$, the object speeds up, slows down or turns."}], "right": [{"fig": "kalvo/pulled", "f": false}], "notes": "Ask about the picture: which forces cancel each other? What is left over?"},
 

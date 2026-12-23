@@ -7,7 +7,7 @@
      "notes": "Reveal the weight first, then the buoyant force. Ask: which force keeps the cube at the surface?"},
 
     {"type": "kokeile", "id": "simu", "box": "Try it", "title": "Does the cube sink or float?", "poster": "fy4-17/ydin",
-     "notes": "Change the material and press Start. Ask before starting what will happen to the cube."},
+     "notes": "Use birch, pine and ice here. Ask before starting what will happen to the cube. You can show aluminium after slide 3."},
 
     {"type": "ennusta", "id": "ennuste", "box": "Predict", "title": "Aluminium is released under water. Which diagram?",
      "left": [
@@ -110,7 +110,7 @@
     {"type": "tilanne", "id": "lanka", "box": "Situation", "title": "A stone hanging on a string in water", "cols": "c46",
      "left": [
        {"p": "The stone is at rest completely under water.", "f": false},
-       {"math": "\\qf{T} + \\qf{F_\\text{buoyancy}} = \\qf{G}"},
+       {"math": "\\qf{T} + \\qf{F_\\text{buoyancy}} = \\qf{G}", "f": "fbd"},
        {"math": "\\qf{T} = \\qf{G} - \\qf{F_\\text{buoyancy}}"},
        {"p": "The string supports the stone with a force smaller than the weight: **a spring scale shows less** than in air."}
      ],
@@ -118,7 +118,7 @@
      "notes": "The buoyant force of air is left out. Ask them to draw the free-body diagram before the reveal."},
 
     {"type": "kokeile", "id": "simu2", "box": "Try it", "title": "Change the liquid: does steel float?", "poster": "fy4-17/ydin",
-     "notes": "Choose steel and try water and mercury. Ask for a prediction before starting and a justification using densities."},
+     "notes": "Choose steel and try water and mercury. Tell the densities: steel 7800, water 1000 and mercury 13 530 kg/m³. Ask for a prediction before starting and a justification using densities. In mercury about 58 % of the steel is under the surface."},
 
     {"type": "pohdi", "id": "kertaus", "box": "Think about it", "title": "Review: what is wrong with the claim?", "cols": "c64",
      "left": [

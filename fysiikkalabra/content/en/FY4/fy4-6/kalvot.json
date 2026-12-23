@@ -96,11 +96,11 @@
        {"math": "x\\text{:}\\ \\ mg\\sin\\alpha - \\mu N = ma, \\quad y\\text{:}\\ \\ N = mg\\cos\\alpha"},
        {"math": "\\qa{a} = g(\\sin\\alpha - \\mu\\cos\\alpha)", "main": true},
        {"math": "\\qa{a} = 9.81\\,\\text{m/s}^2\\,(\\sin 25^\\circ - 0.30\\cos 25^\\circ) \\approx {n:ex-a:3}\\,\\text{m/s}^2"},
-       {"math": "F_\\mu = \\mu mg\\cos\\alpha \\approx {n:ex-Fmu:3}\\,\\text{N}"},
+       {"math": "F_\\mu = \\mu N = 0.30 \\cdot 18\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot \\cos 25^\\circ \\approx {n:ex-Fmu:3}\\,\\text{N}"},
        {"answer": "$\\qa{a} \\approx {n:ex-a:2}\\,\\text{m/s}^2$ down the slope, $F_\\mu \\approx {n:ex-Fmu:2}\\,\\text{N}$"}
      ],
      "right": [{"fig": "kalvo/ex-fbd", "f": "a"}],
-     "notes": "Substitution: $F_\\mu = 0.30 \\cdot 18\\,\\text{kg} \\cdot 9.81\\,\\text{m/s}^2 \\cdot \\cos 25^\\circ$. Reasonableness: without friction $g\\sin 25^\\circ \\approx {n:ex-a-nofriction:2}\\,\\text{m/s}^2$, and $F_\\mu < G_x \\approx {n:ex-Gx:2}\\,\\text{N}$."},
+     "notes": "Reasonableness: without friction $g\\sin 25^\\circ \\approx {n:ex-a-nofriction:2}\\,\\text{m/s}^2$, and $F_\\mu < G_x \\approx {n:ex-Gx:2}\\,\\text{N}$."},
 
     {"type": "pohdi", "id": "liukuri", "box": "Think about it", "title": "Which accelerates more, a light or a heavy rider?", "cols": "c55",
      "left": [{"img": "pics/fy4/snow-sledding.webp", "alt": "A child slides down a snowy slope on a yellow sled.", "f": false}],

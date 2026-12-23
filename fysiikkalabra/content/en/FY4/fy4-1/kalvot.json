@@ -7,9 +7,6 @@
      "keys": ["Position $x$ and displacement $\\Delta x$", "Velocity $v$ and its sign", "A straight line in the $(t, x)$ graph"],
      "notes": "First reveal the change in position in the picture, then the velocity. Ask: what should be measured from the cart so that the graph can be drawn?"},
 
-    {"type": "kokeile", "id": "karryt", "box": "Try it", "title": "Two carts and their graph", "poster": "kalvo/two-lines",
-     "notes": "Case 1. Start and pause in between. Ask: how does the difference in the carts' velocities show in the graph? The velocities are not shown as numbers."},
-
     {"type": "ennusta", "id": "ennuste", "title": "B is faster than A. What are the graphs like?", "box": "Predict",
      "left": [
        {"p": "Both carts start at the same time from the position $x = 0$ and move uniformly in the positive direction.", "f": false},
@@ -17,6 +14,9 @@
        {"p": "**B:** the position of the faster cart increases faster, so its line is steeper."}
      ],
      "notes": "Everyone chooses and gives a reason before the reveal."},
+
+    {"type": "kokeile", "id": "karryt", "box": "Try it", "title": "Two carts and their graph", "poster": "kalvo/two-lines",
+     "notes": "Check the prediction: case 1. Start and pause in between. Ask: how does the difference in the carts' velocities show in the graph? The velocities are not shown as numbers."},
 
     {"type": "muistiinpano", "id": "paikka", "box": "Notes", "title": "Position and displacement", "cols": "c46",
      "left": [
@@ -107,7 +107,7 @@
        {"math": "\\qv{v} = \\frac{120\\,\\text{m} - 20\\,\\text{m}}{40\\,\\text{s} - 0\\,\\text{s}} = {n:inq-example-v:2}\\,\\text{m/s}"},
        {"h": "b) Position at the moment $60\\,\\text{s}$"},
        {"math": "x = x_1 + \\qv{v}\\,t \\quad (t_1 = 0)"},
-       {"math": "x = 20\\,\\text{m} + {n:inq-example-v:2}\\,\\text{m/s} \\cdot 60\\,\\text{s} = {n:inq-example-x60:3}\\,\\text{m}"},
+       {"math": "x = 20\\,\\text{m} + {n:inq-example-v:2}\\,\\text{m/s} \\cdot 60\\,\\text{s} = {n:inq-example-x60:3}\\,\\text{m}", "f": "x60"},
        {"answer": "$\\qv{v} = {n:inq-example-v:2}\\,\\text{m/s}$ and $x = {n:inq-example-x60:3}\\,\\text{m}$"}
      ],
      "right": [{"fig": "kalvo/jogger-full", "f": false}],

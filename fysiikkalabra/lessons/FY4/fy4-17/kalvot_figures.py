@@ -196,9 +196,9 @@ def balloon():
     f.line(300, 30, 300, 420, "#c9c2b2", 2, "6 6")
     cx, cy = 460, 220
     d = FBD(f, 1.0, body=(cx, cy, 100, 60), a_dir=(0, 0))
-    d.force("G", (0, -70), (cx, cy), "gravity", lab=(34, -8))
+    d.force("G", (0, -70), (cx, cy), "gravity", lab=(0, 26))
     d.force("F_noste", (0, 140), (cx - 26, cy + 30), "buoyancy", tex=FN, lab=(-10, 32), push=True)
-    d.force("N", (0, -70), (cx + 34, cy - 30), "normal", surface=0, outward=(0, -1), lab=(24, -88))
+    d.force("N", (0, -70), (cx + 34, cy - 30), "normal", surface=0, outward=(0, -1), lab=(38, -30))
     d.draw()
     return f.svg()
 
@@ -212,11 +212,14 @@ def hang():
     f.path("M118,268 Q112,250 140,246 Q176,240 188,266 Q196,300 168,310 Q126,318 112,296 Z", "#8d96a3", INK, 3)
     f.line(290, 20, 290, 430, "#c9c2b2", 2, "6 6")
     cx, cy = 450, 220
-    d = FBD(f, 1.0, body=(cx, cy, 100, 60), a_dir=(0, 0))
-    d.force("G", (0, -150), (cx, cy), "gravity", lab=(36, -8))
-    d.force("T", (0, 90), (cx + 24, cy - 30), "tension", rope=(0, 1), lab=(32, 0))
-    d.force("F_noste", (0, 60), (cx - 26, cy + 30), "buoyancy", tex=FN, lab=(-52, 12), push=True)
-    d.draw()
+    f.rect(cx - 50, cy - 30, 100, 60, "#f6f1e6", INK, 3)   # the empty body: the class draws the forces first
+    def forces():
+        d = FBD(f, 1.0, body=(cx, cy, 100, 60), a_dir=(0, 0))
+        d.force("G", (0, -150), (cx, cy), "gravity", lab=(36, -8))
+        d.force("T", (0, 90), (cx + 24, cy - 30), "tension", rope=(0, 1), lab=(32, 0))
+        d.force("F_noste", (0, 60), (cx - 26, cy + 30), "buoyancy", tex=FN, lab=(-52, 12), push=True)
+        d.draw()
+    step(f, "fbd", forces)
     return f.svg()
 
 

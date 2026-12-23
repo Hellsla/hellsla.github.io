@@ -315,7 +315,7 @@
      "math": "t = \\frac{\\qv{v} + \\sqrt{\\qv{v}^2 + 2\\,\\qa{a}\\, x_{0\\text{B}}}}{\\qa{a}}"
     },
     {
-     "math": "t = \\frac{6.0\\,\\text{m/s} + \\sqrt{{n:disc:3}\\,\\text{m}^2/\\text{s}^2}}{2.0\\,\\text{m/s}^2} = {n:inq-example-t:2}\\,\\text{s}"
+     "math": "t = \\frac{6.0\\,\\text{m/s} + \\sqrt{(36 + 64)\\,\\text{m}^2/\\text{s}^2}}{2.0\\,\\text{m/s}^2} = {n:inq-example-t:2}\\,\\text{s}"
     },
     {
      "h": "b) Substitute the time into the position of the car"
@@ -324,7 +324,8 @@
      "math": "x = \\tfrac12 \\cdot 2.0\\,\\text{m/s}^2 \\cdot ({n:inq-example-t:2}\\,\\text{s})^2 = {n:inq-example-x:2}\\,\\text{m}"
     },
     {
-     "answer": "$t = {n:inq-example-t:2}\\,\\text{s}$ and $x = {n:inq-example-x:2}\\,\\text{m}$"
+     "answer": "$t = {n:inq-example-t:2}\\,\\text{s}$ and $x = {n:inq-example-x:2}\\,\\text{m}$",
+     "f": "ans"
     }
    ],
    "right": [
@@ -368,7 +369,7 @@
      "f": false
     }
    ],
-   "notes": "Case 5 of the simulation. Ask: which one is ahead between these moments? When are the velocities equal?"
+   "notes": "Case 5 of the simulation. Ask: which one is ahead between these moments? When are the velocities equal? Ask for a sketch of the graph before the reveal."
   },
   {
    "type": "pohdi",
