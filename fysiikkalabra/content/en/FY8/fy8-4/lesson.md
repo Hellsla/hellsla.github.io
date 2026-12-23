@@ -94,6 +94,13 @@ photon momentum :: p = \frac{E}{c} = \frac{h}{\lambda}
 ```
 where $p$ is the momentum of the photon ($\text{kg}\cdot\text{m/s}$), $E = hf = \tfrac{hc}{\lambda}$ the energy of the photon ($\text{J}$), $c = 2.998 \cdot 10^8\,\text{m/s}$ the speed of light, $h = 6.626 \cdot 10^{-34}\,\text{J}\,\text{s}$ the Planck constant and $\lambda$ the wavelength ($\text{m}$). The unit works out: $\tfrac{\text{J}\,\text{s}}{\text{m}} = \tfrac{\text{kg}\cdot\text{m}^2/\text{s}^2 \cdot \text{s}}{\text{m}} = \text{kg}\cdot\text{m/s}$. The momentum of a photon of visible light is small: at the wavelength $500\,\text{nm}$ it is ${1.3 \cdot 10^{-27}\,\text{kg}\cdot\text{m/s}}$. The momentum of an X-ray photon of wavelength $0.0711\,\text{nm}$ is about $7000$ times as large, ${9.3 \cdot 10^{-24}\,\text{kg}\cdot\text{m/s}}$. A short wavelength thus means a large energy and a large momentum.
 
+### Light pushes on a surface
+Because a photon has momentum, light exerts a force on a surface it strikes. A force is the change of momentum per unit of time (chapter *Momentum and impulse*). If the power of the light striking the surface is $P$, the energy $P$ arrives at the surface every second, and with it the momentum $\tfrac{P}{c}$, since $p = \tfrac{E}{c}$ for every photon. A surface that absorbs the light takes up this momentum, so the force of the light is
+```latex
+F = \frac{P}{c}
+```
+where $F$ is the force the light exerts on the surface ($\text{N}$), $P$ the power of the light striking the surface ($\text{W}$) and $c$ the speed of light. When light falls perpendicularly on a mirror that reflects all of it, each photon goes straight back: its momentum changes from $p$ to $-p$, so the change is $2p$ and the force twice as large, $F = \tfrac{2P}{c}$. The force is small: a $1.0\,\text{W}$ laser beam pushes a black surface with a force of $\tfrac{1.0\,\text{W}}{2.998 \cdot 10^8\,\text{m/s}} \approx 3.3 \cdot 10^{-9}\,\text{N}$.
+
 ```pysahdy
 The wavelength of photon A is half the wavelength of photon B. Which has the greater momentum, and how many times greater?
 ---

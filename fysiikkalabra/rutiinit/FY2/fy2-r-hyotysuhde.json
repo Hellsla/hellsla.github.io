@@ -1,0 +1,495 @@
+{
+ "v": 1,
+ "id": "fy2-r-hyotysuhde",
+ "kurssi": "FY2",
+ "luvut": [
+  "fy2-4"
+ ],
+ "taito": "hyotysuhde",
+ "siemen": 20261227,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "eta-energia",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "ea": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "eo": {
+     "yksikko": "kJ",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori",
+     "alue": {
+      "ea": [
+       "40.0",
+       "450"
+      ],
+      "eo": [
+       "50.0",
+       "500"
+      ]
+     }
+    },
+    {
+     "id": "laturi",
+     "alue": {
+      "ea": [
+       "14.0",
+       "54.0"
+      ],
+      "eo": [
+       "20.0",
+       "60.0"
+      ]
+     }
+    },
+    {
+     "id": "keitin",
+     "alue": {
+      "ea": [
+       "350",
+       "405"
+      ],
+      "eo": [
+       "400",
+       "440"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "ea / eo",
+    "yksikko": "%",
+    "sn": [
+     "ea",
+     "eo"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 65.0",
+    "vastaus <= 92.0"
+   ],
+   "virheet": [
+    {
+     "id": "eta-kaanteinen",
+     "kaava": "eo / ea * 100"
+    },
+    {
+     "id": "eta-haviot",
+     "kaava": "(eo - ea) / eo * 100"
+    },
+    {
+     "id": "eta-suhdeluku",
+     "kaava": "ea / eo"
+    }
+   ]
+  },
+  {
+   "id": "eta-teho",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "pa": {
+     "yksikko": "W",
+     "sn": 3
+    },
+    "po": {
+     "yksikko": "W",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori",
+     "alue": {
+      "pa": [
+       "140",
+       "900"
+      ],
+      "po": [
+       "200",
+       "999"
+      ]
+     }
+    },
+    {
+     "id": "virtalahde",
+     "alue": {
+      "pa": [
+       "450",
+       "515"
+      ],
+      "po": [
+       "500",
+       "560"
+      ]
+     }
+    },
+    {
+     "id": "laturi",
+     "alue": {
+      "pa": [
+       "7.00",
+       "55.0"
+      ],
+      "po": [
+       "10.0",
+       "65.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "pa / po",
+    "yksikko": "%",
+    "sn": [
+     "pa",
+     "po"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus >= 65.0",
+    "vastaus <= 92.0"
+   ],
+   "virheet": [
+    {
+     "id": "teho-kaanteinen",
+     "kaava": "po / pa * 100"
+    },
+    {
+     "id": "teho-haviot",
+     "kaava": "(po - pa) / po * 100"
+    },
+    {
+     "id": "teho-suhdeluku",
+     "kaava": "pa / po"
+    }
+   ]
+  },
+  {
+   "id": "hyoty",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "eo": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "eta": {
+     "yksikko": "%",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori",
+     "alue": {
+      "eo": [
+       "100",
+       "900"
+      ],
+      "eta": [
+       "70.0",
+       "92.0"
+      ]
+     }
+    },
+    {
+     "id": "keitin",
+     "alue": {
+      "eo": [
+       "200",
+       "500"
+      ],
+      "eta": [
+       "80.0",
+       "92.0"
+      ]
+     }
+    },
+    {
+     "id": "ledi",
+     "alue": {
+      "eo": [
+       "20.0",
+       "99.9"
+      ],
+      "eta": [
+       "25.0",
+       "40.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "eta * eo",
+    "yksikko": "kJ",
+    "sn": [
+     "eo",
+     "eta"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "hyoty-ei-prosentti",
+     "kaava": "eta * eo"
+    },
+    {
+     "id": "hyoty-jaettu",
+     "kaava": "eo / eta * 100"
+    },
+    {
+     "id": "hyoty-haviot",
+     "kaava": "eo * (100 - eta) / 100"
+    }
+   ]
+  },
+  {
+   "id": "otettu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "ea": {
+     "yksikko": "kJ",
+     "sn": 3
+    },
+    "eta": {
+     "yksikko": "%",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "moottori",
+     "alue": {
+      "ea": [
+       "100",
+       "650"
+      ],
+      "eta": [
+       "70.0",
+       "92.0"
+      ]
+     }
+    },
+    {
+     "id": "keitin",
+     "alue": {
+      "ea": [
+       "200",
+       "450"
+      ],
+      "eta": [
+       "80.0",
+       "92.0"
+      ]
+     }
+    },
+    {
+     "id": "ledi",
+     "alue": {
+      "ea": [
+       "5.00",
+       "30.0"
+      ],
+      "eta": [
+       "25.0",
+       "40.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "ea / eta",
+    "yksikko": "kJ",
+    "sn": [
+     "ea",
+     "eta"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "otettu-kerrottu",
+     "kaava": "eta * ea / 100"
+    },
+    {
+     "id": "otettu-ei-prosentti",
+     "kaava": "ea / eta"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "eta-energia",
+   "syote": {
+    "ea": "360",
+    "eo": "500"
+   },
+   "vastaus": "72.0"
+  },
+  {
+   "variantti": "eta-energia",
+   "syote": {
+    "ea": "130",
+    "eo": "200"
+   },
+   "vastaus": "65.0"
+  },
+  {
+   "variantti": "eta-energia",
+   "syote": {
+    "ea": "460",
+    "eo": "500"
+   },
+   "vastaus": "92.0"
+  },
+  {
+   "variantti": "eta-energia",
+   "syote": {
+    "ea": "38.0",
+    "eo": "45.0"
+   },
+   "vastaus": "84.4"
+  },
+  {
+   "variantti": "eta-energia",
+   "syote": {
+    "ea": "250",
+    "eo": "300"
+   },
+   "vastaus": "83.3"
+  },
+  {
+   "variantti": "eta-teho",
+   "syote": {
+    "pa": "360",
+    "po": "500"
+   },
+   "vastaus": "72.0"
+  },
+  {
+   "variantti": "eta-teho",
+   "syote": {
+    "pa": "130",
+    "po": "200"
+   },
+   "vastaus": "65.0"
+  },
+  {
+   "variantti": "eta-teho",
+   "syote": {
+    "pa": "552",
+    "po": "600"
+   },
+   "vastaus": "92.0"
+  },
+  {
+   "variantti": "eta-teho",
+   "syote": {
+    "pa": "45.0",
+    "po": "65.0"
+   },
+   "vastaus": "69.2"
+  },
+  {
+   "variantti": "eta-teho",
+   "syote": {
+    "pa": "500",
+    "po": "600"
+   },
+   "vastaus": "83.3"
+  },
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "eo": "500",
+    "eta": "72.0"
+   },
+   "vastaus": "360"
+  },
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "eo": "300",
+    "eta": "85.0"
+   },
+   "vastaus": "255"
+  },
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "eo": "20.0",
+    "eta": "25.0"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "eo": "900",
+    "eta": "92.0"
+   },
+   "vastaus": "828"
+  },
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "eo": "45.5",
+    "eta": "33.3"
+   },
+   "vastaus": "15.2"
+  },
+  {
+   "variantti": "otettu",
+   "syote": {
+    "ea": "360",
+    "eta": "72.0"
+   },
+   "vastaus": "500"
+  },
+  {
+   "variantti": "otettu",
+   "syote": {
+    "ea": "5.00",
+    "eta": "25.0"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "otettu",
+   "syote": {
+    "ea": "650",
+    "eta": "70.0"
+   },
+   "vastaus": "929"
+  },
+  {
+   "variantti": "otettu",
+   "syote": {
+    "ea": "200",
+    "eta": "85.0"
+   },
+   "vastaus": "235"
+  },
+  {
+   "variantti": "otettu",
+   "syote": {
+    "ea": "17.5",
+    "eta": "33.3"
+   },
+   "vastaus": "52.6"
+  }
+ ]
+}

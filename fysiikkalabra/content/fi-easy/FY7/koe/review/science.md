@@ -1,30 +1,31 @@
 VERDICT: PASS
-CONTENT-HASH: 5959b8dfff6da518
+CONTENT-HASH: 18840f3bc3f94960
 
 ## Blocking
 None.
 
-The previous blocking error is corrected: fy7-k7, "Hyväksytään myös", first item now says that the slope of $(1/\lambda_\text{max}, T)$ is $b$. A fit of the task data through the origin gives 2,756·10⁻³ m·K. This agrees with $T = b \cdot \tfrac{1}{\lambda_\text{max}}$ and with the rubric of part a.
-
-The approved Finnish text (content/fi/FY7/koe/solutions.md) still has the wrong slope $\tfrac{1}{b}$. That is outside this verdict and needs the teacher's approval.
-
 ## Polish
-- k2 d, Periaate: the magnetic force is always perpendicular to both velocity and field. The condition "kun nopeus on kohtisuorassa kenttään" is not needed for that; it only makes $\sin\alpha = 1$.
-- k1 d, statement: "magneettivuon $\Phi$ muutos ajan funktiona näkyy kuvassa" can be read as if the graph showed $\Delta\Phi$. "Kuvassa on magneettivuo $\Phi$ ajan funktiona" is exact. The axis label is right.
-- k1 g, Perustelu: "$P_\text{h} = U^2/R$ koko jännitteelle" could say that the whole transmission voltage is wrongly taken to be across the line.
-- k3 d: "[saisi] vastus lämpöä" could be "vastuksen sisäenergia kasvaisi".
+- k2 d, Periaate: "kun nopeus on kohtisuorassa kenttään" attaches the condition to the wrong claim (carried over). The magnetic force is always perpendicular to both; v ⊥ B is what makes the path a circle.
+- k7 c, Hyväksytään myös: could accept uncertainties combined in quadrature (2.6 %); same conclusion.
+- k2 a: the task says Δ(r²) ≈ 2rΔr, the model answer writes "=". Use ≈ in both.
+- k1 d: "magneettivuon Φ muutos ajan funktiona näkyy kuvassa" can be read as a graph of ΔΦ; "Kuvassa on magneettivuo Φ ajan funktiona" is exact (carried over).
+- k3 d: "vastus [saisi] lämpöä" could be "vastuksen sisäenergia kasvaisi" (carried over).
 
 ## Checked
-- New own script from the task data; every answer in tasks.json is inside its tolerance, and solutions.md and answers.py agree:
-  - k1: 0,08 V; 73,7°; 0,12 m.
-  - k2: slope 1,797·10⁻⁵ m²/V, 1,74·10¹¹ C/kg; extreme slopes 1,690 and 1,859·10⁻⁵ from a slope scan, ±0,08·10¹¹ C/kg.
-  - k3: 0,30 V; 0,060 N; 0,15 W.
-  - k4: 40 Hz; 12,4 V; 0,0516 T; 2788 turns; 3,72 A.
-  - k5: 3,327, 3,347 and 3,321 µm; ±27, ±12 and ±6 nm; $k_\text{max}$ = 6; 73,4°.
-  - k6: 14,4 % and 0,48 %; 500 turns; 334 175 €/a; 8,98 a (9,67 a with transformer losses).
-  - k7: 2,758·10⁻³ m·K; 4,8 %; 2,6 %; 9,47 µm; 5269 K; 0,78 µm at 3695 K.
-- Rubric points sum to every part; tasks 20, 4 × 15 and 2 × 20 p.
-- Osa 1: exactly one correct option per item; distractors wrong, explanations right.
-- Lenz direction, energy argument, emissivity shift, polariser, thin film, scope: in order. Invented data is marked as invented.
-- Against the Finnish exam: same points, answers and correct options; the only number difference in the solutions is the k7 correction. Model graphs are identical apart from their text descriptions.
-- Hash 5959b8dfff6da518 at start and end.
+- Own script from the task data agrees with answers.py, tasks.json and solutions.md:
+  - k1: d 0.08 V; i 73.7°.
+  - k2: 1.739e11 C/kg; extreme slopes 1.690e-5 and 1.859e-5 m²/V, so ±0.084e11 C/kg.
+  - k3: 0.30 V, 0.50 A, 0.060 N, 0.15 W = I²R.
+  - k4: 40 Hz, 12.37 V, 0.0516 T, 2788 turns, 3.72 A.
+  - k5: 3.327, 3.347, 3.321 µm; ±27, 12, 6 nm; k = 6.
+  - k6: 1.728 MW (14.4 %), 57.1 kW (0.48 %); 500 turns; 334 175 €/a; 8.98 a (9.67 a with transformer losses).
+  - k7: b = 2.758e-3 m K, 4.8 % low; T against 1/λ gives slope b; 9.47 µm; 5269 K.
+- k7 c, new sum: 0.0346 at 2200 K and 0.0330 at 3000 K, so "3–3.5 %" and "3.5 %" are right. 4.8 % is still larger and all five products λT are low, so "probably systematic" stands. Solution and rubric agree.
+- k2 a, new hint Δ(r²) ≈ 2rΔr: right for Δr much smaller than r; matches rubric, solution and drawn bars.
+- Terms: magneettivuon tiheys, hilavakio and kuori are used throughout; no old form is left. The added explanation of hilavakio (distance between two adjacent slits) is right.
+- Against the Finnish exam: same points, correct options, answers, tolerances and criteria.
+- Rubric points sum to each part; criteria ask only what the task gives.
+- Osa 1: exactly one correct option per item, distractors wrong, explanations right.
+- Lenz direction, energy argument, emissivity shift, thin film and scope are in order.
+- Figures checked from source, not on a rendered page.
+- practice.py check: OK. Hash 18840f3bc3f94960 at start and end.

@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 91a4bb84a032d7ab
+CONTENT-HASH: 758c489bb579f75b
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- [Minor] pick-figures — the current arrow I is violet, close to the momentum colour (project colour convention, for the teacher).
 
 ## Checked
-- Delta (changed Formula/Kaava blocks, numbers/formulas): opened current full-size captures at 1280 px in the lesson folder review/shots: open-exercises-L3-1280-5. Formula blocks render as aligned display blocks, with equals signs in one column, readable fractions and subscripts, no clipping or overflow, no red KaTeX; the card, the Conversions block and the following Substitution blocks keep their layout. Not every capture was opened; the unopened ones show the same component with other formulas.
-- Hash identical at start and end.
+- Own 390 px renders from preview/: all four L2-08 (4-16) option figures: same base drawing, only the force mark differs; B, I, F labels legible; arrow, dot, cross and F = 0 distinct without colour; no clipping.
+- Own 390 px render of the 4-20 solution with the changed Periaate: wraps cleanly, maths intact.
 
 ## Scores
-illustrations n/a · typography 5 · Finnish (English) 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

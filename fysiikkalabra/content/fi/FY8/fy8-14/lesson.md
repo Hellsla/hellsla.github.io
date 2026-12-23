@@ -108,7 +108,7 @@ Lääkintätarvikkeet, kuten ruiskut ja leikkauskäsineet, **steriloidaan** valm
   <foreignObject x="127.5" y="301.5" width="345" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{paksumpi paperi: vähemmän läpi}$</div></foreignObject>
 </svg>
 
-Kodin **savuilmaisimessa** on noin $37\,\text{kBq}$ amerikium-241:tä, jonka alfasäteily ionisoi ilmaa pienessä kammiossa, jolloin kammion läpi kulkee heikko sähkövirta. Savuhiukkaset sitovat ioneja, virta pienenee ja hälytin soi. Amerikium-241:n puoliintumisaika on $432\,\text{a}$, joten kymmenessä vuodessa aktiivisuus pienenee vain noin $2\,\%$. **Radiohiiliajoitus** perustuu siihen, että ilmakehässä syntyy jatkuvasti hiili-14:ää ja elävä eliö pitää sen osuuden hiilestään samana. Kuoleman jälkeen hiili-14 hajoaa puoliintumisajalla $5700\,\text{a}$, joten jäljellä olevasta osuudesta voi laskea iän noin $50\,000$ vuoteen asti.
+Kodin **savuilmaisimessa** on noin $37\,\text{kBq}$ amerikium-241:tä, jonka alfasäteily ionisoi ilmaa pienessä kammiossa, jolloin kammion läpi kulkee heikko sähkövirta. Savuhiukkaset sitovat ioneja, virta pienenee ja hälytin soi. Amerikium-241:n puoliintumisaika on $433\,\text{a}$, joten kymmenessä vuodessa aktiivisuus pienenee vain noin $2\,\%$. **Radiohiiliajoitus** perustuu siihen, että ilmakehässä syntyy jatkuvasti hiili-14:ää ja elävä eliö pitää sen osuuden hiilestään samana. Kuoleman jälkeen hiili-14 hajoaa puoliintumisajalla $5700\,\text{a}$, joten jäljellä olevasta osuudesta voi laskea iän noin $50\,000$ vuoteen asti.
 
 <figure class="unit-photo"><img src="pics/fy8/linear-accelerator.webp" alt="Vaaleansininen hoitohuone: suuri valkoinen sädehoitolaite, jonka sädepää on hoitopöydän yläpuolella."><figcaption>Sädehoidon lineaarikiihdytin. Laite kiihdyttää elektroneja ja tuottaa niistä suurienergistä röntgensäteilyä. Sädepää kiertää potilaan ympäri, joten säteily osuu kasvaimeen monesta suunnasta ja terve kudos saa pienemmän annoksen.</figcaption></figure>
 
@@ -221,7 +221,7 @@ E_\gamma &= 8{,}187 \cdot 10^{-14} \\
 &= 5{,}11 \cdot 10^{5}\,\text{eV} \\
 &= 511\,\text{keV}
 \end{aligned}
-$$. Energia on noin $150\,000$-kertainen näkyvän valon fotoniin verrattuna, ja jokaisessa annihilaatiossa se on sama, joten PET-laite voi hylätä fotonit, joiden energia poikkeaa siitä selvästi, koska ne ovat sironneet matkalla.
+$$. Energia on noin $150\,000$–$300\,000$-kertainen näkyvän valon fotoniin verrattuna, ja jokaisessa annihilaatiossa se on sama, joten PET-laite voi hylätä fotonit, joiden energia poikkeaa siitä selvästi, koska ne ovat sironneet matkalla.
 
 ## Esimerkki
 
