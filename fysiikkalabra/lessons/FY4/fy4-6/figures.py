@@ -373,12 +373,51 @@ def opt_n_into():
                   "lankun pintaa kohti, pinnan sisään.", (_T[1], _T[0]))
 
 
-FIGURES = {"hero": hero, "kitka": kitka, "kuorma": kuorma, "kalteva-ydin": lambda: kalteva(40.0, "kalteva-ydin"), "kalteva": kalteva, "esimerkki": esimerkki,
+def rinne():
+    """Liukuva kappale 20°:n rinteessä, liukukitkakerroin 0,15."""
+    deg, mu, G = 20.0, 0.15, 150.0
+    c, s = math.cos(math.radians(deg)), math.sin(math.radians(deg))
+    N, Fm = G * c, mu * G * c
+    a_up, a_down = g * (s + mu * c), g * (s - mu * c)
+    assert a_down > 0
+    f = Fig("fy46-rinne", 390, "Sama kappale 20 asteen rinteessä kahdessa tilanteessa, voimat mittakaavassa (liukukitkakerroin 0,15). "
+            "Vasemmalla kappale liukuu ylös: kitka osoittaa alas rinnettä. Oikealla se liukuu alas: kitka osoittaa ylös rinnettä. "
+            "Paino ja tukivoima ovat kummassakin samat, ja kitka on yhtä suuri. Sininen nopeusnuoli näyttää liikkeen suunnan ja "
+            "oranssi kiihtyvyysnuoli osoittaa kummassakin alas rinnettä; ylös liu'ussa se on noin 2,4-kertainen.")
+    t = (c, s); nr = (-s, c)          # y ylös
+    f.line(300, 34, 300, 376, RULE, 1.5, "6 6")
+    for i, (ox, name, up) in enumerate(((0, "liukuu ylös", True), (300, "liukuu alas", False))):
+        f.tex(ox + 150, 22, r"\text{" + name + "}", "middle")
+        x0, y0 = ox + 20, 290
+        ground(f, x0, ox + 284, y0, deg)
+        run = 140; bx, by = x0 + run * c, y0 - run * s          # pohjan keskikohta
+        w, h = 90, 56
+        cx, cy = bx + nr[0] * h / 2, by - nr[1] * h / 2
+        d = FBD(f, 1.0, body=(cx, cy, w, h, deg), m=G / g, a_dir=(-c, -s))
+        d.force("G", (0, -G), (cx, cy), kind="gravity", lab=(20, 4))
+        d.force("N", (N * nr[0], N * nr[1]), (bx + t[0] * 18, by - t[1] * 18), kind="normal", surface=deg, lab=(-16, -10))
+        sgn = -1 if up else 1
+        corner = (bx + sgn * t[0] * w / 2, by - sgn * t[1] * w / 2)
+        d.force("F_mu", (sgn * Fm * c, sgn * Fm * s), corner, kind="friction", surface=deg, lab=(-6, 28) if up else (8, -24))
+        d.draw()
+        # nopeus ja kiihtyvyys kappaleen yläpuolella
+        vdir = 1 if up else -1
+        vx, vy = ox + 186, 62
+        L = 70
+        d.motion(r"\overline{v}", (vdir * c, vdir * s), (vx - vdir * c * L / 2, vy + vdir * s * L / 2), L)
+        La = (a_up if up else a_down) * 18.0
+        ax_, ay_ = ox + 256, 116
+        d.motion(r"\overline{a}", (-c, -s), (ax_ + c * La / 2, ay_ - s * La / 2), La, lab=(2, 24))
+    return f.svg()
+
+
+FIGURES = {"rinne": rinne, "hero": hero, "kitka": kitka, "kuorma": kuorma, "kalteva-ydin": lambda: kalteva(40.0, "kalteva-ydin"), "kalteva": kalteva, "esimerkki": esimerkki,
            "virhe": virhe, "valitse-a": valitse_a, "valitse-b": valitse_b, "valitse-c": valitse_c, "valitse-d": valitse_d,
            "malli-veto": malli_veto, "mittaus": mittaus,
            "opt-n-perp": opt_n_perp, "opt-n-up": opt_n_up, "opt-n-along": opt_n_along, "opt-n-into": opt_n_into}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "rinne": 'reveals: the direction of kinetic friction on a slope when sliding up and down (a theory figure)',
     "hero": "decorative",
     "kitka": "reveals: static friction growing with the pull up to mu0 N, then kinetic friction mu N (a theory graph)",
     "kuorma": "reveals: static friction pointing forward on a box on an accelerating truck bed (a theory figure)",

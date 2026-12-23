@@ -214,6 +214,9 @@ Kuvaajassa 2 leikkaus on hetkellä $8{,}0\,\text{s}$. Siinä sekoitetaan sama no
 **Periaate:** Tässä on kolme ajatusta. Ensimmäinen: autojen liikkeet kuvataan suhteessa toisiinsa. Kuorma-auto kulkee tasaisesti nopeudella $20\,\text{m/s}$. Henkilöauto aloittaa samasta nopeudesta, joten ero syntyy vain kiihtyvyydestä. Etenemisen ero on $\tfrac12\,a\,t^2$. Toinen: ohitus on valmis, kun etenemisen ero on yhtä suuri kuin etupään ja takapään väli.
 
 Se on kuorma-auton pituus ja henkilöauton pituus yhteensä. Kolmas: autot eivät ehdi kohdata, jos henkilöauton ja vastaantulevan kulkemat matkat ovat yhteensä enintään $d$.
+
+<svg data-fig="fy4-12/ohitus"></svg>
+
 **Kaava:** Kuorma-auto kulkee tasaisesti, $x_\text{k} = v_0\,t$. Henkilöauto kiihtyy samasta nopeudesta, $x_\text{h} = v_0\,t + \tfrac12\,a\,t^2$. Etenemisen ero on $x_\text{h} - x_\text{k} = \tfrac12\,a\,t^2$. Ohitus on valmis, kun ero on $s_\text{rel} = 10\,\text{m} + L_\text{k} + L_\text{h}$, joten $\tfrac12\,a\,t^2 = s_\text{rel}$ ja $t = \sqrt{\dfrac{2\,s_\text{rel}}{a}}$. Henkilöauton matka on $s_\text{h} = v_0\,t + \tfrac12\,a\,t^2$, vastaantulevan matka on $s_\text{v} = v_\text{v}\,t$ ja $d_\text{min} = s_\text{h} + s_\text{v}$. Loppunopeus on $v = v_0 + a\,t$.
 **Muunnokset:** $80\,\text{km/h} = 80 : 3{,}6\,\text{m/s} = 22{,}2\,\text{m/s}$. Muut suureet ovat SI-yksiköissä.
 **Sijoitus:** $s_\text{rel} = 10\,\text{m} + 12\,\text{m} + 5{,}0\,\text{m} = 27\,\text{m}$. Siis $t = \sqrt{\dfrac{2 \cdot 27\,\text{m}}{1{,}5\,\text{m/s}^2}} = \sqrt{36\,\text{s}^2} = 6{,}0\,\text{s}$.

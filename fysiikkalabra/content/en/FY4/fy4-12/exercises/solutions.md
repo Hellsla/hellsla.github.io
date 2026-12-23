@@ -232,6 +232,9 @@ Only in graph 3 does the line of the car start at $20\,\text{m/s}$, intersect th
 Second: the passing is complete when the difference of the advance is equal to the gap between the front and the rear, the length of the truck and the length of the car together.
 
 Third: the cars do not have time to meet if the distances travelled by the car and the oncoming car together are at most $d$.
+
+<svg data-fig="fy4-12/ohitus"></svg>
+
 **Formula:** The truck moves uniformly, $x_\text{T} = v_0\,t$, and the car accelerates from the same velocity, $x_\text{c} = v_0\,t + \tfrac12\,a\,t^2$. The difference of the advance is $x_\text{c} - x_\text{T} = \tfrac12\,a\,t^2$. The passing is complete when the difference is $s_\text{rel} = 10\,\text{m} + L_\text{T} + L_\text{c}$, so $\tfrac12\,a\,t^2 = s_\text{rel}$ and $t = \sqrt{\dfrac{2\,s_\text{rel}}{a}}$. The distance of the car is $s_\text{c} = v_0\,t + \tfrac12\,a\,t^2$, the distance of the oncoming car is $s_\text{o} = v_\text{o}\,t$ and $d_\text{min} = s_\text{c} + s_\text{o}$. The final velocity is $v = v_0 + a\,t$.
 **Conversions:** $80\,\text{km/h} = 80 : 3.6\,\text{m/s} = 22.2\,\text{m/s}$. The other quantities are in SI units.
 **Substitution:** $s_\text{rel} = 10\,\text{m} + 12\,\text{m} + 5.0\,\text{m} = 27\,\text{m}$. So $t = \sqrt{\dfrac{2 \cdot 27\,\text{m}}{1.5\,\text{m/s}^2}} = \sqrt{36\,\text{s}^2} = 6.0\,\text{s}$.
