@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: e7d492cb14a01a51
+CONTENT-HASH: 513e58632e4230b6
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-None. (Minor: the criterion mixes a chained aligned block with trailing prose; acceptable.)
+None.
 
 ## Checked
-- Changed criteria texts in packet-en.md: LaTeX for every number with unit, aligned blocks, decimal comma/point per language, wording parity across languages.
+- Changed lines of both delta commits for this unit and language (diff only; no chapter page re-inspected).
