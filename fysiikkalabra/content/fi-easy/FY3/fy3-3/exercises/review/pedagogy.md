@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1a68fec8b98d05e5
+CONTENT-HASH: 1f8c99ad862dfdb0
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+- exercises.json fy3-3-L1-05: sama pari (300 K ja 600 K) kuin juuri edellisessä L1-03:ssa, joka näin paljastaa vastauksen; vaihda esim. 27 °C → 177 °C (vastaus 1,5) ja päivitä ratkaisu ja answers.py.
+
 ## Checked
-- Delta: only the Kaava step of the model solutions changed. The packet diff shows the new Kaava lines run together; the files on disk hold them as aligned display blocks (one equation per row, equals signs aligned), so the diff is a flattening artifact and not a defect.
-- Every Kaava block starts from the basic equation or law and ends in the asked quantity solved in symbols before any substitution (CLAUDE.md read-through rule); the brackets and $ delimiters balance.
-- Steps after Kaava (Muunnokset, Sijoitus, Vastaus, Järkevyys) are unchanged and still follow from the new Kaava rows; the principle is still explained in Periaate.
-- Judged from the diff and the solutions file on disk; captures not opened. Hash unchanged at start and end.
+- Delta: L1-05 Vastaus-rivi alkaa lukuarvolla ja selittää sen suomeksi selvästi; merkitsevät numerot perusteltu.
+- Kuvakaappauksia ei avattu.

@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 20cdd746575dd971
-SCOPE: delta added-exercise from ccb612016d41f41b base 59cea5741c08
+CONTENT-HASH: 3436fa15eb42ee30
+
 ## Blocking
 (none)
+
 ## Polish
-- fy3-8-L2-11 — close to L1-09 (steel rail, same α) and L2-03; the novelty is the order-of-magnitude form and the 1 km length. Acceptable.
+- content/fi-easy/FY3/fy3-8/exercises/solutions.md:254 — the check still uses 10,4 m, shorter than the stated minimum length — use 10,42 m.
+
 ## Checked
-- L2-11: authentic (rail expansion), data given, question last; the mental estimate deliberately lands one power low and the solution says so, a good lesson in rounding error.
-- Distractors: ΔT dropped, 4 K, α power 10^-5, plus reasons (ΔT = 313 K, Δl = αΔT); numbers verified (0,012; 0,048; 4,8; 3,8 m).
-- Solution: principle, assumptions with ranges, conversion, symbolic formula, estimate, calculation 0,48 m, sanity check (1 cm per K).
-- Level 2 fits: unit conversion and a judgement on rounding.
-- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.
+- Delta: rail task L2-11 states the coefficient rule; 0.48 m gives 10^0 m in answer, feedback and solution.
+- The head estimate (4e1 K rounds to 1e2 K) now agrees with the exact result.
+- All four distractor powers and their feedback hold under the rule.
+- Judged from the diff and the exercise files; captures not opened.

@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: dc838db515bf75da
-SCOPE: delta added-exercise from 193be784ebdb32a8 base 7c23a78e2fbb
+CONTENT-HASH: 49d0d506cc5a8abc
 
 ## Blocking
 
 ## Polish
-- solutions.md:257 (fy3-4-L2-09) — the row substitutes $1{,}01\cdot10^{5}\,\text{Pa}$ but writes $F = 1013\,\text{N}$, which needs $101\,325\,\text{Pa}$; with the shown value it is $1010\,\text{N}$ — write $1{,}013\cdot10^{5}\,\text{Pa}$ or $F \approx 1010\,\text{N}$. The order of magnitude does not change.
+- solutions.md:257 (fy3-4-L2-09), carried over — the row substitutes 1,01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa; write 1,013·10⁵ Pa or F ≈ 1010 N. The order of magnitude does not change.
+- exercises.json:117 (fy3-4-L1-09) — the feedback and the solution now apply the "kerroin yli 3" rule, but the task text does not state it (fi-easy does) — add the same two sentences. The correct option is unambiguous without them.
 
 ## Checked
-- fy3-4-L2-09: the right law ($p = F/A$, so $F = pA$). A horizontal palm with pressure perpendicular to the surface fits the slot's scalar-force note. Inside FY3 "lämpötila, paine".
-- Recomputed: $101\,325\,\text{Pa}\cdot0{,}010\,\text{m}^2 = 1013\,\text{N}$, so $10^{3}\,\text{N}$. The extremes $665\ldots1365\,\text{N}$ stay in the same decade, as the Järkevyys says.
-- Distractors recomputed, each really wrong and its feedback right: $10^{-4}\,\text{m}^2$ gives $10\,\text{N}$, $1\,\text{m}^2$ gives $1{,}01\cdot10^{5}\,\text{N}$, $p/A$ gives $1{,}0\cdot10^{7}$ in Pa/m². Exactly one option and one reason are correct.
-- cm² → m² conversion right. The solution derives symbolically ($F = pA$) before substituting.
-- The cause stated in the Järkevyys is right: the air presses on the underside of the palm too, so the forces cancel.
-- MAFY's standard pressure is used. The "≈100 kg mass" comparison is right ($1013\,\text{N}/9{,}81\,\text{m/s}^2 \approx 103\,\text{kg}$).
-- answers.py: the asserts match my own decade function, with 3 as the boundary.
-- The hash was the same at the start and the end.
+- Delta review: fy3-4-L1-09 (feedback, Periaate, conclusion) and fy3-4-L2-09 (task text).
+- L1-09 recomputed: 1000 · 9,81 · 1000 = 9,81·10⁶ Pa, factor 9,81 > 3, so 10⁷ Pa. The distractors still fit: 100 m gives 9,8·10⁵ → 10⁶ Pa, 10 km gives 10⁸ Pa.
+- L2-09 recomputed: 101 325 Pa · 0,010 m² = 1013 N, factor 1,0 < 3, so 10³ N. Extremes 665 N (6,65 > 3) and 1365 N both give 10³ N under the new rule.
+- L2-09 distractors 10¹, 10⁵ and 10⁷ follow from the errors named; one correct option and one correct reason.
+- No "lähin kymmenpotenssi" wording is left in the set.
+- Hash the same at the start and the end.

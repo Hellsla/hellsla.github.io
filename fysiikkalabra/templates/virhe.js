@@ -26,12 +26,34 @@
     return null;
   };
 
+  // The misconception engine's browser half (work queue 86.8, B 409; the derivation is scripts/virhe_saannot.py, build time).
+  // window.flDiagnose(value, wrong, answer, tol, step) -> { id, need } | null. `wrong` is the page's data-wrong: [{id, v, n}], the
+  // numbers a known mistake would give, derived from the task's own answer expression. A diagnosis needs sufficient evidence:
+  // the value lies in the check's band of exactly one family (two families, or a value in none, is null: the general hint),
+  // and not near the answer itself. `need` is how many wrong attempts with the same id are needed before it is told (1 or 2).
+  // Pure: no page, no storage; never prints a number.
+  window.flDiagnose = (value, wrong, answer, tol, step) => {
+    const v = Number(value), a = Number(answer);
+    if (!Array.isArray(wrong) || !wrong.length || !Number.isFinite(v) || !Number.isFinite(a) || a === 0) return null;
+    const rel = Math.max(0.02, Number(tol) || 0), half = (Number(step) || 0) / 2;
+    if (Math.abs(v - a) <= Math.max(0.05 * Math.abs(a), half) * (1 + 1e-9)) return null;   // the answer's own "Lähellä" band
+    const hit = wrong.filter((w) => Number.isFinite(Number(w.v)) && Math.abs(v - w.v) <= Math.max(rel * Math.abs(w.v), half) * (1 + 1e-9));
+    const ids = [...new Set(hit.map((w) => w.id))];
+    if (ids.length !== 1) return null;
+    return { id: ids[0], need: Math.max(1, ...hit.map((w) => Number(w.n) || 1)) };
+  };
+
   // A typed number (teacher 2026-11-10, FY6 fixes): a decimal comma or point, spaces between digit groups (10 000),
   // a power of ten as 9,99e17, 9,99 · 10^17, 9,99×10^{17}, 9,99*10^-19 or 3,73 × 10⁻¹⁹ (teacher 2026-11-10, FY8), an optional "x =" before it and a unit
   // after it (3 Ω, 2,5 m/s). Anything else that is not one number, such as 2/3 or 2,5,3, is NaN and never another number.
   // read(s) -> { v, rest } (rest: what is written after the number, the unit) or null; flParse is its number, NaN when it is null.
+  const plain = (s) => String(s).trim().replace(/[\u00a0\u2009\u202f]/g, ' ').replace(/[−–]/g, '-');
   const read = (s) => {
-    let t = String(s).trim().replace(/[\u00a0\u2009\u202f]/g, ' ').replace(/[−–]/g, '-');
+    let t = plain(s);
+    // a unit that starts with "1/" (0,023 1/a, 5 1/s): split off before the digit groups are joined, or "5 1/s" reads as 51/s.
+    // Only a letter may follow the slash: "2 1/2" stays not a number.
+    const inv = t.match(/^(.*\d[.,]?)\s+(1\s*\/\s*\(?\s*[\p{L}°].*)$/u);
+    if (inv) { const head = read(inv[1]); return head && !head.rest ? { v: head.v, rest: inv[2] } : null; }
     t = t.replace(/^[^\d+\-.,=≈]*[=≈]\s*/, '').replace(/(\d)\s+(?=\d)/g, '$1');
     t = t.replace(/10\s*([⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+)/g, (m, e) => '10^' + [...e].map((c) => '⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)).map((i) => '+-0123456789'[i]).join(''));   // 10⁻¹⁹
     const m = t.match(/^([+-]?)()\s*10\s*\^\s*()(\{\s*[+-]?\d+\s*\}|[+-]?\d+)(.*)$/)   // 10^-3
@@ -44,6 +66,15 @@
     return { v: Number(`${m[1] === '-' ? '-' : ''}${mant}e${exp}`), rest };
   };
   window.flParse = (s) => { const r = read(s); return r ? r.v : NaN; };
+  // The task's own unit with a leading power of ten (10¹⁵ 1/s, · 10⁵ m/s), typed after the number: cut off, so the number is judged
+  // in the field's unit ("1,24 · 10⁸ m/s" in a field whose unit is · 10⁸ m/s is 1,24, not 1,24e8). Anything else is returned as it was.
+  const flat = (s) => plain(s).replace(/[⁺⁻]?[⁰¹²³⁴⁵⁶⁷⁸⁹]+/g, (e) => '^' + [...e].map((c) => '+-0123456789'['⁺⁻⁰¹²³⁴⁵⁶⁷⁸⁹'.indexOf(c)]).join(''));
+  const cutUnit = (text, unit) => {
+    const u = flat(unit).replace(/\s/g, '');
+    const pattern = [...u].map((c) => c.replace(/[.*+?^${}()|[\]\\\/]/, '\\$&')).join('\\s*');
+    const m = flat(text).match(new RegExp('^(.*\\d[.,]?)' + (u[0] === '·' ? '\\s*' : '\\s+') + pattern + '\\.?$'));
+    return m ? m[1] : text;
+  };
 
   // The unit written after a number (work queue 88.1b, B 416): window.flUnit(text) -> null when the text is not a unit this table
   // reads, else { kind, dim, f }: dim the exponents of m, kg, s, A, K, mol, cd, rad; f the factor to the SI unit; kind 'si', 'offset'
@@ -146,7 +177,7 @@
   // number itself (a mass number, an atomic number, a number of neutrons, the order of a maximum): only the answer is accepted,
   // no 2 % band, no half unit, no "Lähellä"; a wrong value gets the task's own feedback (data-mistakes) or the general rules.
   const judgeNumber = (v, ans, t, unit, st, exact) => {
-    if (exact) return Math.abs(v - ans) <= 1e-9 * Math.max(1, Math.abs(ans)) ? { value: v, state: 'ok', mistake: null } : { value: v, state: 'no', mistake: window.flMistake(v, ans, 0, unit, 0) };
+    if (exact) return Math.abs(v - ans) <= 1e-9 * (ans === 0 ? 1 : Math.abs(ans)) ? { value: v, state: 'ok', mistake: null } : { value: v, state: 'no', mistake: window.flMistake(v, ans, 0, unit, 0) };
     const a = Math.abs(ans), round = st / 2;
     const accept = ans === 0 ? Math.max(t, round) : Math.max(0.02 * a, t * a, round);
     const near = ans === 0 ? 2.5 * accept : Math.max(0.05 * a, 1.25 * accept);
@@ -166,7 +197,7 @@
   // Safety valve: a task whose own unit the table does not read (a count, a currency, a decibel, a leading power of ten), has no unit or is
   // an empty string is judged as before, whatever is written after the number; a wrong rejection is worse than a missed wrong unit.
   window.flJudge = (text, answer, tol, unit, step, exact) => {
-    const r = read(text), ans = Number(answer), t = Number(tol), st = Number(step) || 0;
+    const own = window.flUnit(unit), r = read(own && own.kind === 'power10' ? cutUnit(text, unit) : text), ans = Number(answer), t = Number(tol), st = Number(step) || 0;
     if (!r || !Number.isFinite(r.v) || !Number.isFinite(ans)) return null;
     const typed = r.rest.replace(/\.$/, '').trim();
     const tu = typed ? window.flUnit(unit) : null;

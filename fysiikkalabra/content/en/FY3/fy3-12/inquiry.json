@@ -15,7 +15,7 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "The Moon is on average as far from the Sun as the Earth, and the same amount of sunlight hits each square metre of its surface. However, the Moon has no atmosphere, and the mean temperature of its surface is well below freezing. The same difference can be seen on a small scale on Earth: on a clear winter night the frost gets harsher quickly, but on a cloudy night the temperature falls only a little.",
+      "text": "The Moon is on average as far from the Sun as the Earth, and the same amount of sunlight hits each square metre of its surface. However, the Moon has no atmosphere or oceans, and it rotates slowly. That is why its surface becomes very cold at night. On a clear winter night the frost gets harsher quickly, but on a cloudy night the temperature falls only a little.",
       "question": "The atmosphere does not produce energy itself. How can it still keep the ground warmer than it would be without it?"
     },
     {
@@ -79,11 +79,11 @@
       "prompt": "The carbon dioxide concentration of the atmosphere is raised to a higher value all at once and then kept constant. The power coming from the Sun does not change. What happens to the temperature of the Earth after that?",
       "choices": [
         {
-          "text": "Aino: The Earth warms only as long as the concentration increases. When the concentration stays constant, the warming stops immediately.",
+          "text": "Bea: The Earth warms only as long as the concentration increases. When the concentration stays constant, the warming stops immediately.",
           "feedback": "The temperature changes as long as the power coming in and the power going out differ, not as long as the concentration changes. In the second table of the Investigate stage the concentration is constant from the row \"just after\" onwards: check whether the extra power is then zero straight away."
         },
         {
-          "text": "Bea: At first less power leaves into space than comes in. The Earth warms until the power leaving is again equal.",
+          "text": "Aino: At first less power leaves into space than comes in. The Earth warms until the power leaving is again equal.",
           "correct": true,
           "feedback": "The second table of the Investigate stage tests this: follow how the power leaving into space and the extra power change as the Earth warms."
         },
@@ -209,7 +209,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Return to your predictions",
-      "prompt": "Compare your predictions with the two tables and the model of energy balance. Then return to the question at the start: how can the atmosphere keep the ground warmer, even though it does not produce energy itself? Why does the frost get less harsh on a cloudy night than on a clear one?",
+      "prompt": "Compare your predictions with the two tables and the model of energy balance. Then return to the question at the start: how can the atmosphere keep the ground warmer, even though it does not produce energy itself? Why does the frost not get as harsh on a cloudy night as on a clear one?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -236,17 +236,13 @@
           "feedback": "A temperature difference is the same in kelvins and in degrees Celsius, so the conversion is not needed. The error is in the sign of the outdoor temperature."
         },
         {
-          "text": "The outdoor temperature is $-10\\,{}^\\circ\\text{C}$, so $$\\begin{aligned} \\Delta T &= 20\\,{}^\\circ\\text{C} - (-10\\,{}^\\circ\\text{C}) \\\\ &= 30\\,\\text{K} \\end{aligned}$$ and $P = 45\\,\\text{W}$.",
+          "text": "The temperature difference has been calculated wrongly: the minus sign of the outdoor temperature was left out.",
           "correct": true,
           "feedback": "Correct. The freezing temperature is subtracted with its sign, so the difference is $30\\,\\text{K}$ and not $10\\,\\text{K}$. The power is $$\\begin{aligned} &1.0\\,\\tfrac{\\text{W}}{\\text{m}^2\\text{K}} \\cdot 1.5\\,\\text{m}^2 \\cdot 30\\,\\text{K} \\\\ &= 45\\,\\text{W} \\end{aligned}$$, three times the student's result."
         },
         {
           "text": "You should divide by the U-value, because a good insulator lets less heat through.",
           "feedback": "The U-value of a good insulator is small, so multiplying by it gives a small power, as it should. The U-value tells you how many watts pass through a square metre for a difference of one kelvin, so you multiply by it."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "Check the temperature difference. From $20\\,{}^\\circ\\text{C}$ indoors to $-10\\,{}^\\circ\\text{C}$ outdoors is more than 10 degrees: first 20 degrees down to zero and then another 10 degrees below freezing."
         }
       ],
       "optional": true

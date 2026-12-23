@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 00a825e2f438db3a
+CONTENT-HASH: cec2603fb3cc4f3e
 
 ## Blocking
-None.
+- none
 
 ## Polish
-- [Minor] Formula blocks (all chapters) — the aligned Formula rows put the left sides right-aligned at "=", so short and long left sides sit in a stepped column; this is readable and consistent with the other aligned blocks, no action needed.
+- [Minor] solutions.md:211 — two colons in one sentence ('this is not scatter but a breakdown of the model: the points do not lie on a line') — use ', so' or a full stop for the second.
+- [Minor] for science: solutions.md:211 — a difference of two pressure increases uses four readings, so its uncertainty may be larger than stated (up to about 2.0 kPa); the conclusion still holds.
 
 ## Checked
-- Delta: only the Formula step of the model solutions changed to aligned multi-row blocks (solutions.md).
-- 1280 px, solutions open: fy3-13-open-exercises-L3-1280-4 (the n = |theta_0 - theta_acc| / Delta theta formula block at the capture edge, and the extrapolation example above it).
-- Rows align at "=", fractions are in display style, subscripts and units upright, nothing clipped or overflowing, order principle then symbolic steps then asked quantity is kept, spacing to the Conversions block intact.
-- No 360/390 px capture of an opened solution; judged from 1280 px captures.
-- Hash run at start and end: unchanged.
+- Captures: L1-1280-7..8, L2-1 and the L2 and L3 tiles of the changed tasks.
+- Delta: model answer L2-07 (b) (solutions.md:211), 'only a fraction of a degree' (:281) and the 'which fits' comma (:313) render cleanly.
+- Hash re-run at start and end; unchanged.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English prose) 4 · accessibility 5

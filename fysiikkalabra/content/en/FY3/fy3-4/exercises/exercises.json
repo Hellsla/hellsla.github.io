@@ -134,7 +134,7 @@
         {
           "text": "$10^{7}\\,\\text{Pa}$",
           "correct": true,
-          "feedback": "Correct: $\\rho g h \\approx 1000 \\cdot 9.81 \\cdot 1000\\,\\text{Pa}$, that is, $\\rho g h \\approx 9.8 \\cdot 10^{6}\\,\\text{Pa}$. It is closest to the power of ten $10^{7}$."
+          "feedback": "Correct: $\\rho g h \\approx 1000 \\cdot 9.81 \\cdot 1000\\,\\text{Pa}$, that is, $\\rho g h \\approx 9.8 \\cdot 10^{6}\\,\\text{Pa}$. The factor $9.8$ is greater than $3$, so the order of magnitude is $10^{7}\\,\\text{Pa}$."
         },
         {
           "text": "$10^{8}\\,\\text{Pa}$",
@@ -323,7 +323,7 @@
     {
       "id": "fy3-4-L2-09",
       "level": 2,
-      "text": "The atmosphere presses on every surface with atmospheric pressure. A palm is held horizontally and its area is about $100\\,\\text{cm}^2$. Pressure is force divided by area, $p = F/A$. First estimate in your head the order of magnitude of the force with which the atmosphere presses on top of the palm. Order of magnitude means the nearest power of ten.",
+      "text": "The atmosphere presses on every surface with atmospheric pressure. A palm is held horizontally and its area is about $100\\,\\text{cm}^2$. Pressure is force divided by area, $p = F/A$. First estimate in your head the order of magnitude of the force with which the atmosphere presses on top of the palm. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.",
       "kind": [
         "model",
         "reasoning"

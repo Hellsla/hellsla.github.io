@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 00a825e2f438db3a
+CONTENT-HASH: cec2603fb3cc4f3e
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/en/FY3/fy3-13/exercises/solutions.md:210 — comparing two increases involves four readings (uncertainty up to 2.0 kPa, not 1.0), and the sentence has two colons — "The first and last increases differ by 2.6 kPa, more than the 2.0 kPa that the reading uncertainties could cause. So this is not scatter: the points do not lie on a line."
+
 ## Checked
-- All Formula steps (14 solutions) are now aligned rows (39 balanced blocks): line equation, the condition p = 0, the intermediate $k(\theta_0 - \theta_1) = -p_1$, then $\theta_0$; the extrapolation to absolute zero is derived, not announced.
-- The repeated chain is identical in every task that extrapolates, so a student meets one method throughout; the extra step before $\theta_0$ removes the sign jump students usually make.
-- Uncertainty step ($\Delta\theta_0$ from the steepest and shallowest lines) and the inverse use $\theta = \theta_1 + (p - p_1)/k$ are each derived in order.
-- The added sentence defining $p_a$ and $p_b$ names the symbols used in the rows.
-- Symbols match Given and Substitution; no number, unit or data changed; levels and counts unchanged.
+- Delta: the leak argument is now quantitative and its conclusion holds (2.6 kPa exceeds even 2.0 kPa).
+- The freezer extrapolation: "only a fraction of a degree" fits the short extension.
+- The colon fix in the absolute-zero Reasonableness is correct.

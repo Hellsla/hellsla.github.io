@@ -19,10 +19,32 @@
     {
       "id": "fy3-3-L1-03",
       "level": 1,
-      "text": "Nestemäisen typen kiehumispiste on $77{,}4\\,\\text{K}$. Mikä se on celsiusasteina?",
-      "answer": -196,
-      "unit": "°C",
-      "tolerance": 0.02
+      "text": "Kaasua lämmitetään suljetussa jäykässä astiassa. Lämpötila nousee $300\\,\\text{K}$:stä $600\\,\\text{K}$:iin. Mitä hiukkasten keskimääräiselle liike-energialle tapahtuu?",
+      "kind": [
+        "concept"
+      ],
+      "answer": "Se kaksinkertaistuu, koska se on verrannollinen kelvinlämpötilaan.",
+      "unit": "",
+      "tolerance": 0.02,
+      "choices": [
+        {
+          "text": "Se pysyy samana, koska hiukkasia on yhtä monta.",
+          "feedback": "Hiukkasten määrä pysyy samana, mutta niiden liike muuttuu. Kun kaasua lämmitetään, hiukkaset liikkuvat keskimäärin nopeammin. Siksi niiden keskimääräinen liike-energia kasvaa."
+        },
+        {
+          "text": "Se kaksinkertaistuu, koska se on verrannollinen kelvinlämpötilaan.",
+          "feedback": "Oikein. Harvan kaasun hiukkasten keskimääräinen liike-energia on suoraan verrannollinen kelvinlämpötilaan. $600\\,\\text{K}$ on kaksi kertaa $300\\,\\text{K}$.",
+          "correct": true
+        },
+        {
+          "text": "Se nelinkertaistuu, koska hiukkaset liikkuvat kaksi kertaa nopeammin.",
+          "feedback": "Hiukkasten nopeus ei kaksinkertaistu. Keskimääräinen liike-energia on verrannollinen kelvinlämpötilaan, ja se kaksinkertaistuu."
+        },
+        {
+          "text": "Sitä ei voi päätellä ilman painetta.",
+          "feedback": "Painetta ei tarvita. Harvan kaasun hiukkasten keskimääräinen liike-energia riippuu kelvinlämpötilasta."
+        }
+      ]
     },
     {
       "id": "fy3-3-L1-04",
@@ -35,9 +57,9 @@
     {
       "id": "fy3-3-L1-05",
       "level": 1,
-      "text": "Maailmankaikkeuden taustasäteilyn lämpötila on $2{,}7\\,\\text{K}$. Mikä se on celsiusasteina?",
-      "answer": -270,
-      "unit": "°C",
+      "text": "Kaasun lämpötila nousee $27\\,{}^\\circ\\text{C}$:sta $327\\,{}^\\circ\\text{C}$:seen. Kuinka moninkertaiseksi hiukkasten keskimääräinen liike-energia kasvaa?",
+      "answer": 2.0,
+      "unit": "",
       "tolerance": 0.02
     },
     {
@@ -113,7 +135,7 @@
     {
       "id": "fy3-3-L1-09",
       "level": 1,
-      "text": "Suljetun jäykän astian kaasun paine on suoraan verrannollinen kelvinlämpötilaan: $p = c\\,T$. Paine annetaan kilopascaleina ja lämpötila kelvineinä. Vakio $c$ on luku, jolla lämpötila kerrotaan, jotta saadaan paine.\n\nMikä on vakion $c$ yksikkö?",
+      "text": "Suljetun jäykän astian kaasun paine on suoraan verrannollinen kelvinlämpötilaan: $p = c\\,T$. Paine annetaan kilopascaleina ja lämpötila kelvineinä. Vakio $c$ on kerroin, jolla lämpötila kerrotaan, jotta saadaan paine.\n\nMikä on vakion $c$ yksikkö?",
       "kind": [
         "concept"
       ],

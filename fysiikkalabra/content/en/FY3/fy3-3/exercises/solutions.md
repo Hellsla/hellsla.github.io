@@ -21,16 +21,9 @@
 **Reasonableness:** The boiling point of water at normal pressure is $373\,\text{K}$, or $100\,{}^\circ\text{C}$, and $350\,\text{K}$ is $23\,\text{K}$ below it, so the estimate is $100 - 23 = 77\,{}^\circ\text{C}$. The result is also above zero, because $350\,\text{K} > 273\,\text{K}$. Check by converting back: $76.85 + 273.15 = 350$.
 
 ## fy3-3-L1-03
-**Given:** $T = 77.4\,\text{K}$
-**Find:** temperature in degrees Celsius, $\theta$
-**Principle:** The intervals of the Celsius and Kelvin scales are the same size, and the difference between the zero points is $273.15$. So $\theta$ is found by subtracting $273.15$ from the reading in kelvins. The formula also works when the result is negative.
-**Formula:** $$\begin{aligned} \tfrac{T}{\text{K}} &= \tfrac{\theta}{{}^\circ\text{C}} + 273.15 \\
-\tfrac{\theta}{{}^\circ\text{C}} &= \tfrac{T}{\text{K}} - 273.15
-\end{aligned}$$
-**Conversions:** The temperature in kelvins is converted to degrees Celsius with this formula; no other unit conversions are needed.
-**Substitution:** $\theta = (77.4 - 273.15)\,{}^\circ\text{C} = -195.75\,{}^\circ\text{C}$
-**Answer:** $-196\,{}^\circ\text{C}$, three significant figures like the value $77.4\,\text{K}$ (the exact constant $273.15$ does not limit the result; to one decimal place the result would be $-195.8\,{}^\circ\text{C}$).
-**Reasonableness:** Nitrogen is the main component of air and liquefies only at very low temperatures: the result is clearly below the freezing point of water, $0\,{}^\circ\text{C}$, but above absolute zero, $-273.15\,{}^\circ\text{C}$. Check by converting back: $$\begin{aligned} &-195.75 + 273.15 \\ &= 77.4\,\text{K} \end{aligned}$$. Estimate: $77 - 273 \approx -196$.
+**Find:** how the average kinetic energy of the gas particles changes when the temperature rises from $300\,\text{K}$ to $600\,\text{K}$.
+**Principle:** The average kinetic energy of the particles of a dilute gas is directly proportional to the kelvin temperature.
+**Model answer:** The average kinetic energy doubles, because the kelvin temperature doubles: $\dfrac{600\,\text{K}}{300\,\text{K}} = 2$. The number of particles or the pressure does not affect the conclusion. The speed of the particles does not double; the proportionality concerns the kinetic energy.
 
 ## fy3-3-L1-04
 **Given:** $\theta_1 = 20\,{}^\circ\text{C}$, $\theta_2 = 45\,{}^\circ\text{C}$
@@ -47,16 +40,14 @@
 **Reasonableness:** Check in kelvins: $T_1 = 293.15\,\text{K}$ and $T_2 = 318.15\,\text{K}$, so the difference is $318.15 - 293.15 = 25\,\text{K}$. The sign is positive, because the water warms up.
 
 ## fy3-3-L1-05
-**Given:** $T = 2.7\,\text{K}$
-**Find:** temperature in degrees Celsius, $\theta$
-**Principle:** The intervals of the Celsius and Kelvin scales are the same size, and the difference between the zero points is $273.15$, so $\theta$ is found by subtracting $273.15$ from the reading in kelvins. The reading in kelvins is small, so the result is negative.
-**Formula:** $$\begin{aligned} \tfrac{T}{\text{K}} &= \tfrac{\theta}{{}^\circ\text{C}} + 273.15 \\
-\tfrac{\theta}{{}^\circ\text{C}} &= \tfrac{T}{\text{K}} - 273.15
-\end{aligned}$$
-**Conversions:** The temperature in kelvins is converted to degrees Celsius with this formula; no other unit conversions are needed.
-**Substitution:** $\theta = (2.7 - 273.15)\,{}^\circ\text{C} = -270.45\,{}^\circ\text{C}$
-**Answer:** $-270\,{}^\circ\text{C}$, two significant figures like the value $2.7\,\text{K}$ (the exact constant $273.15$ does not limit the result; to one decimal place the result would be $-270.5\,{}^\circ\text{C}$).
-**Reasonableness:** The temperature is only $2.7\,\text{K}$ above absolute zero, so it must be only a little above $-273.15\,{}^\circ\text{C}$: $-273.15 + 2.7 = -270.45$. The result is not below absolute zero, as it must not be.
+**Given:** $\theta_1 = 27\,{}^\circ\text{C}$, $\theta_2 = 327\,{}^\circ\text{C}$
+**Find:** the factor by which the average kinetic energy of the particles increases, $E_2/E_1$
+**Principle:** The average kinetic energy of the particles of a dilute gas is directly proportional to the kelvin temperature. So the ratio is calculated in kelvins, not in degrees Celsius.
+**Formula:** $$\dfrac{E_2}{E_1} = \dfrac{T_2}{T_1}$$
+**Conversions:** $T_1 = (27 + 273.15)\,\text{K} = 300.15\,\text{K}$ and $T_2 = (327 + 273.15)\,\text{K} = 600.15\,\text{K}$
+**Substitution:** $\dfrac{E_2}{E_1} = \dfrac{600.15\,\text{K}}{300.15\,\text{K}} \approx 2.00$
+**Answer:** by a factor of $2.0$, two significant figures like the temperature $27\,{}^\circ\text{C}$.
+**Reasonableness:** The kelvin temperature roughly doubles ($300\,\text{K} \to 600\,\text{K}$). The ratio of the Celsius numbers $327/27 \approx 12$ would give a wrong result, because the zero of the Celsius scale is not absolute zero.
 
 ## fy3-3-L1-06
 **Find:** whether the gas in a sealed cylinder is a closed or an open system.

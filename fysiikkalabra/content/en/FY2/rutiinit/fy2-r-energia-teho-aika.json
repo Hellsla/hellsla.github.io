@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Energy from power and time",
+ "variantit": {
+  "koti": {
+   "tilanne": {
+    "kiuas": "An electric sauna stove runs at ${{P}}\\,\\text{kW}$ for ${{t}}\\,\\text{h}$.",
+    "lammitin": "An electric heater runs at ${{P}}\\,\\text{kW}$ for ${{t}}\\,\\text{h}$.",
+    "uuni": "An electric oven runs at ${{P}}\\,\\text{kW}$ for ${{t}}\\,\\text{h}$."
+   },
+   "kysymys": "How many kilowatt hours of electrical energy does it transform?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{kW}$, $t={{t}}\\,\\text{h}$. Asked: the energy $E$ in $\\text{kWh}$.",
+    "**Principle.** For a device running at constant power, the energy is power times time ($P=E/t$).",
+    "**Formula.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=P\\,t$",
+    "**Conversions.** None needed: with power in kilowatts and time in hours, the product is directly in kilowatt hours.",
+    "**Substitution.** $E={{P}}\\,\\text{kW}\\cdot{{t}}\\,\\text{h}$",
+    "**Answer.** $E={{a}}\\,\\text{kWh}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{kWh}:{{t}}\\,\\text{h}\\approx{{P}}\\,\\text{kW}$."
+   ]
+  },
+  "voimala": {
+   "tilanne": {
+    "tuuli": "A wind turbine produces electricity at a power of ${{P}}\\,\\text{MW}$ for ${{t}}\\,\\text{h}$.",
+    "vesi": "A hydroelectric power plant produces electricity at a power of ${{P}}\\,\\text{MW}$ for ${{t}}\\,\\text{h}$.",
+    "aurinko": "A solar power plant produces electricity at a power of ${{P}}\\,\\text{MW}$ for ${{t}}\\,\\text{h}$."
+   },
+   "kysymys": "How much electrical energy does it produce? Give the answer in megawatt hours.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{MW}$, $t={{t}}\\,\\text{h}$. Asked: the energy $E$ in $\\text{MWh}$.",
+    "**Principle.** For a device running at constant power, the energy is power times time ($P=E/t$).",
+    "**Formula.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ E=P\\,t$",
+    "**Conversions.** None needed: with power in megawatts and time in hours, the product is directly in megawatt hours.",
+    "**Substitution.** $E={{P}}\\,\\text{MW}\\cdot{{t}}\\,\\text{h}$",
+    "**Answer.** $E={{a}}\\,\\text{MWh}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{a}}\\,\\text{MWh}:{{t}}\\,\\text{h}\\approx{{P}}\\,\\text{MW}$."
+   ]
+  },
+  "aika": {
+   "tilanne": {
+    "kiuas": "An electric sauna stove runs at ${{P}}\\,\\text{kW}$. It transforms ${{E}}\\,\\text{kWh}$ of electrical energy.",
+    "lammitin": "An electric heater runs at ${{P}}\\,\\text{kW}$. It transforms ${{E}}\\,\\text{kWh}$ of electrical energy.",
+    "auto": "An electric car's battery is charged at ${{P}}\\,\\text{kW}$. ${{E}}\\,\\text{kWh}$ of energy goes into the battery."
+   },
+   "kysymys": "How many hours does it take?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $E={{E}}\\,\\text{kWh}$, $P={{P}}\\,\\text{kW}$. Asked: the time $t$ in $\\text{h}$.",
+    "**Principle.** For a device running at constant power, the energy is power times time ($P=E/t$).",
+    "**Formula.** $P=\\dfrac{E}{t}\\ \\Rightarrow\\ t=\\dfrac{E}{P}$",
+    "**Conversions.** None needed: $\\text{kWh}:\\text{kW}=\\text{h}$.",
+    "**Substitution.** $t=\\dfrac{ {{E}}\\,\\text{kWh} }{ {{P}}\\,\\text{kW} }$",
+    "**Answer.** $t={{a}}\\,\\text{h}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: ${{P}}\\,\\text{kW}\\cdot{{a}}\\,\\text{h}\\approx{{E}}\\,\\text{kWh}$."
+   ]
+  }
+ },
+ "virheet": {
+  "koti-jaettu": "Energy is not power divided by time. Solve the energy from $P=E/t$: multiply the power by the time.",
+  "koti-megajoulet": "The result is in megajoules. With power in kilowatts and time in hours, the product is directly in kilowatt hours: no factor of $3.6$ is needed.",
+  "voimala-jaettu": "Energy is not power divided by time. Solve the energy from $P=E/t$: multiply the power by the time.",
+  "voimala-sekunnit": "You converted the time to seconds, which gives megajoules. With power in megawatts and time in hours, the product is directly in megawatt hours.",
+  "kaytto-tulo": "The product of energy and power is not a time. Solve the time from $P=E/t$: divide the energy by the power.",
+  "kaytto-kaanteinen": "The division went the wrong way. Time is energy divided by power, not power divided by energy."
+ }
+}

@@ -69,14 +69,14 @@ $$
 **Järkevyys:** Yhden kilogramman massan paino on noin $10\,\text{N}$, joten $49\,\text{N}$ vastaa noin $5\,\text{kg}$:n massaa. Palautuslasku: $5{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 49{,}05\,\text{N} \approx 49\,\text{N}$.
 
 ## fy3-1-L2-02
-**Annettu:** $m = 60\,\text{g}$; taulukosta $g = 9{,}81\,\text{m/s}^2$ (Maa)
-**Kysytty:** paino $G$ newtoneina
-**Periaate:** Paino on suoraan verrannollinen massaan, $G = m g$. Muna on Maan pinnalla, joten käytetään Maan $g$:tä. Kaava vaatii massan kilogrammoina. Siksi gramma pitää muuntaa.
-**Kaava:** $G = m g$. Kysytty paino on jo yksin vasemmalla puolella.
-**Muunnokset:** $1\,\text{g} = 0{,}001\,\text{kg}$, joten $m = 60\,\text{g} = 0{,}060\,\text{kg}$. Näin tulos tulee newtoneina.
-**Sijoitus:** $G = 0{,}060\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 0{,}5886\,\text{N}$
-**Vastaus:** $0{,}59\,\text{N}$, kaksi merkitsevää numeroa kuten massassa $60\,\text{g}$.
-**Järkevyys:** Noin $100\,\text{g}$:n kappaleen paino on $1\,\text{N}$, joten $60\,\text{g}$:n paino on noin $0{,}6\,\text{N}$. Jos massaa ei olisi muunnettu, tulos olisi $60 \cdot 9{,}81 \approx 589$. Se on tuhat kertaa liian suuri. Muna ei voi painaa niin paljon.
+**Annettu:** $m = 60\,\text{g}$; $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$; taulukosta $g_\text{Maa} = 9{,}81\,\text{m/s}^2$
+**Kysytty:** kuinka monta kananmunaa $N$ painaa Kuussa yhtä paljon kuin yksi muna Maassa
+**Periaate:** Paino on $G = m g$. Munan massa on sama molemmissa paikoissa. Kuussa $g$ on pienempi. $N$ munan paino Kuussa on yhtä suuri kuin yhden munan paino Maassa.
+**Kaava:** $N m g_\text{Kuu} = m g_\text{Maa}$, joten massa supistuu ja $N = \dfrac{g_\text{Maa}}{g_\text{Kuu}}$
+**Muunnokset:** Ei tarvita: massa supistuu, ja molemmat kiihtyvyydet ovat samassa yksikössä.
+**Sijoitus:** $N = \dfrac{9{,}81\,\text{m/s}^2}{1{,}62\,\text{m/s}^2} \approx 6{,}06$
+**Vastaus:** $6{,}1$ kananmunaa, kaksi merkitsevää numeroa.
+**Järkevyys:** Kuussa paino on noin kuudesosa Maan painosta. Siksi munia tarvitaan noin kuusi. Tulos ei riipu munan massasta.
 
 ## fy3-1-L2-03
 **Annettu:** $m = 145\,\text{kg}$; taulukosta $g_\text{Maa} = 9{,}81\,\text{m/s}^2$ ja $g_\text{Kuu} = 1{,}62\,\text{m/s}^2$
@@ -152,7 +152,7 @@ $$
 **Muunnokset:** Lukema $26\,\text{kg}$ on vain asteikon luku, ei massa. Voima newtoneina on $G = 26\,\text{kg} \cdot 9{,}81\,\text{m/s}^2$. Muita muunnoksia ei tarvita.
 **Sijoitus:** $m = \dfrac{26\,\text{kg} \cdot 9{,}81\,\text{m/s}^2}{3{,}71\,\text{m/s}^2} = \dfrac{255{,}06\,\text{N}}{3{,}71\,\text{m/s}^2} = 68{,}75\,\text{kg}$
 **Vastaus:** $69\,\text{kg}$, kaksi merkitsevää numeroa kuten lukemassa $26\,\text{kg}$.
-**Järkevyys:** Marsissa $g$ on $\dfrac{3{,}71}{9{,}81} \approx 0{,}38$ Maan arvosta, Siksi lukema on vain noin $0{,}38$-kertainen massaan verrattuna. Massan pitää olla noin $\dfrac{26\,\text{kg}}{0{,}38} \approx 69\,\text{kg}$. Massa on siis selvästi suurempi kuin lukema. Palautuslasku: $69\,\text{kg} \cdot 3{,}71\,\text{m/s}^2 \approx 256\,\text{N}$ ja $\dfrac{256\,\text{N}}{9{,}81\,\text{m/s}^2} \approx 26\,\text{kg}$.
+**Järkevyys:** Marsissa $g$ on $\dfrac{3{,}71}{9{,}81} \approx 0{,}38$ Maan arvosta. Siksi lukema on vain noin $0{,}38$-kertainen massaan verrattuna. Massan pitää olla noin $\dfrac{26\,\text{kg}}{0{,}38} \approx 69\,\text{kg}$. Massa on siis selvästi suurempi kuin lukema. Palautuslasku: $69\,\text{kg} \cdot 3{,}71\,\text{m/s}^2 \approx 256\,\text{N}$ ja $\dfrac{256\,\text{N}}{9{,}81\,\text{m/s}^2} \approx 26\,\text{kg}$.
 
 ## fy3-1-L1-06
 **Kysytty:** miten astronautin massa ja paino muuttuvat, kun hän siirtyy Maasta Kuuhun.

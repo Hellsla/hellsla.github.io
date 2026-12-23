@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ca97d56eea315b06
+CONTENT-HASH: fd96b91b7f028d4a
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- exercises.json fy3-1-L2-02: vastaus 6,1 kananmunaa on epäluonteva lukumääränä; kysy "Kuinka monen kananmunan paino ... (likiarvo)" tai "Noin kuinka monta".
+
 ## Checked
-- Delta: only the note in the L3-04 Kaava row changed, from "(c: jousen vakio)" to "(c = x/F)". It now defines the spring constant by the calibration relation, so the student sees where c comes from.
-- The Kaava block still starts from x/m = c g_Maa, writes the same relation for X and solves g_X in symbols before substitution.
-- Periaate, Taulukon lukeminen and the later steps are unchanged and consistent with the note.
-- Judged from the diff and the solutions file on disk; captures not opened. Hash unchanged at start and end.
+- Delta: L2-02 uusi suhdetehtävä: taso 2, laskettu (9,81/1,62 = 6,06), ratkaisu vaiheittain, ei toista esimerkkiä.
+- Kuvakaappauksia ei avattu.

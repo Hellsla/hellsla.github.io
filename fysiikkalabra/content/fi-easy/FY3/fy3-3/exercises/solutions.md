@@ -21,16 +21,9 @@
 **Järkevyys:** Veden kiehumispiste normaalipaineessa on $373\,\text{K}$ eli $100\,{}^\circ\text{C}$. Lämpötila $350\,\text{K}$ on $23\,\text{K}$ sen alapuolella. Arvio on siis $100 - 23 = 77\,{}^\circ\text{C}$. Tulos on myös yli nollan, koska $350\,\text{K} > 273\,\text{K}$. Lasketaan vielä takaisin: $76{,}85 + 273{,}15 = 350$.
 
 ## fy3-3-L1-03
-**Annettu:** $T = 77{,}4\,\text{K}$
-**Kysytty:** lämpötila celsiusasteina, $\theta$
-**Periaate:** Celsius- ja kelvinasteikon välit ovat yhtä suuret. Nollakohtien ero on $273{,}15$. Siksi $\theta$ saadaan vähentämällä kelvinlukemasta $273{,}15$. Kaava pätee myös silloin, kun tulos on negatiivinen.
-**Kaava:** $$\begin{aligned} \tfrac{T}{\text{K}} &= \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15 \\
-\tfrac{\theta}{{}^\circ\text{C}} &= \tfrac{T}{\text{K}} - 273{,}15
-\end{aligned}$$
-**Muunnokset:** Kelvinlämpötila muutetaan celsiusasteiksi tämän kaavan avulla. Muita yksikkömuunnoksia ei tarvita.
-**Sijoitus:** $\theta = (77{,}4 - 273{,}15)\,{}^\circ\text{C} = -195{,}75\,{}^\circ\text{C}$
-**Vastaus:** $-196\,{}^\circ\text{C}$. Vastauksessa on kolme merkitsevää numeroa, kuten arvossa $77{,}4\,\text{K}$. Tarkka vakio $273{,}15$ ei rajoita tarkkuutta. Desimaalin tarkkuudella tulos olisi $-195{,}8\,{}^\circ\text{C}$.
-**Järkevyys:** Typpi on ilman pääainesosa. Se muuttuu nesteeksi vasta hyvin kylmässä. Tulos on selvästi alle veden jäätymispisteen $0\,{}^\circ\text{C}$. Se on kuitenkin yli absoluuttisen nollapisteen $-273{,}15\,{}^\circ\text{C}$. Lasketaan vielä takaisin: $$\begin{aligned} &-195{,}75 + 273{,}15 \\ &= 77{,}4\,\text{K} \end{aligned}$$. Arvio: $77 - 273 \approx -196$.
+**Kysytty:** miten kaasun hiukkasten keskimääräinen liike-energia muuttuu, kun lämpötila nousee $300\,\text{K}$:stä $600\,\text{K}$:iin.
+**Periaate:** Harvan kaasun hiukkasten keskimääräinen liike-energia on suoraan verrannollinen kelvinlämpötilaan.
+**Mallivastaus:** Keskimääräinen liike-energia kaksinkertaistuu, koska kelvinlämpötila kaksinkertaistuu: $\dfrac{600\,\text{K}}{300\,\text{K}} = 2$. Hiukkasten määrä tai paine ei vaikuta päätelmään. Hiukkasten nopeus ei kaksinkertaistu. Verrannollisuus koskee liike-energiaa.
 
 ## fy3-3-L1-04
 **Annettu:** $\theta_1 = 20\,{}^\circ\text{C}$, $\theta_2 = 45\,{}^\circ\text{C}$
@@ -47,16 +40,14 @@
 **Järkevyys:** Tarkistetaan kelvineinä: $T_1 = 293{,}15\,\text{K}$ ja $T_2 = 318{,}15\,\text{K}$. Ero on $318{,}15 - 293{,}15 = 25\,\text{K}$. Etumerkki on positiivinen, koska vesi lämpenee.
 
 ## fy3-3-L1-05
-**Annettu:** $T = 2{,}7\,\text{K}$
-**Kysytty:** lämpötila celsiusasteina, $\theta$
-**Periaate:** Celsius- ja kelvinasteikon välit ovat yhtä suuret. Nollakohtien ero on $273{,}15$. Siksi $\theta$ saadaan vähentämällä kelvinlukemasta $273{,}15$. Kelvinlukema on pieni, joten tulos on negatiivinen.
-**Kaava:** $$\begin{aligned} \tfrac{T}{\text{K}} &= \tfrac{\theta}{{}^\circ\text{C}} + 273{,}15 \\
-\tfrac{\theta}{{}^\circ\text{C}} &= \tfrac{T}{\text{K}} - 273{,}15
-\end{aligned}$$
-**Muunnokset:** Kelvinlämpötila muutetaan celsiusasteiksi tämän kaavan avulla. Muita yksikkömuunnoksia ei tarvita.
-**Sijoitus:** $\theta = (2{,}7 - 273{,}15)\,{}^\circ\text{C} = -270{,}45\,{}^\circ\text{C}$
-**Vastaus:** $-270\,{}^\circ\text{C}$. Vastauksessa on kaksi merkitsevää numeroa, kuten arvossa $2{,}7\,\text{K}$. Tarkka vakio $273{,}15$ ei rajoita tarkkuutta. Desimaalin tarkkuudella tulos olisi $-270{,}5\,{}^\circ\text{C}$.
-**Järkevyys:** Lämpötila on vain $2{,}7\,\text{K}$ absoluuttisen nollapisteen yläpuolella. Siksi sen täytyy olla vain vähän yli $-273{,}15\,{}^\circ\text{C}$: $-273{,}15 + 2{,}7 = -270{,}45$. Tulos ei ole alle absoluuttisen nollapisteen. Niin ei saakaan olla.
+**Annettu:** $\theta_1 = 27\,{}^\circ\text{C}$, $\theta_2 = 327\,{}^\circ\text{C}$
+**Kysytty:** kuinka moninkertaiseksi hiukkasten keskimääräinen liike-energia kasvaa, $E_2/E_1$
+**Periaate:** Harvan kaasun hiukkasten keskimääräinen liike-energia on suoraan verrannollinen kelvinlämpötilaan. Siksi suhde lasketaan kelvineinä, ei celsiusasteina.
+**Kaava:** $$\dfrac{E_2}{E_1} = \dfrac{T_2}{T_1}$$
+**Muunnokset:** $T_1 = (27 + 273{,}15)\,\text{K} = 300{,}15\,\text{K}$ ja $T_2 = (327 + 273{,}15)\,\text{K} = 600{,}15\,\text{K}$
+**Sijoitus:** $\dfrac{E_2}{E_1} = \dfrac{600{,}15\,\text{K}}{300{,}15\,\text{K}} \approx 2{,}00$
+**Vastaus:** $2{,}0$. Liike-energia kasvaa siis kaksinkertaiseksi. Vastauksessa on kaksi merkitsevää numeroa, kuten lämpötilassa $27\,{}^\circ\text{C}$.
+**Järkevyys:** Kelvinlämpötila noin kaksinkertaistuu ($300\,\text{K} \to 600\,\text{K}$). Celsiuslukujen suhde on $327/27 \approx 12$. Se antaisi väärän tuloksen, koska celsiusasteikon nolla ei ole absoluuttinen nollapiste.
 
 ## fy3-3-L1-06
 **Kysytty:** onko tiiviissä sylinterissä oleva kaasu suljettu vai avoin systeemi.

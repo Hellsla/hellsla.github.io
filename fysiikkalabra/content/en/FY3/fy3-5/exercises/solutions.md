@@ -39,14 +39,14 @@
 **Reasonableness:** Energy leaves the gas by two routes and none comes in, so the internal energy must decrease and the gas must cool. The decrease equals the sum of the transfers out: $180\,\text{J} + 320\,\text{J} = 500\,\text{J}$.
 
 ## fy3-5-L1-05
-**Given:** the system is the escaping air; $W = -85\,\text{J}$ (the air does work on the surroundings), $Q = +15\,\text{J}$ (heat is transferred into the air)
-**Find:** the change in internal energy of the air $\Delta U$ with its sign
-**Principle:** Energy is conserved, so the change in internal energy is the sum of the heat and work. The air expands and does work, so $W$ is negative. Only a little heat has time to be transferred from the surroundings, because the release is fast.
-**Formula:** $\Delta U = Q + W$, and the quantity to find $\Delta U$ is already on the left-hand side of the equation
-**Conversions:** None needed: both transfers are given in joules.
-**Substitution:** $\Delta U = 15\,\text{J} + (-85\,\text{J}) = -70\,\text{J}$
-**Answer:** $-70\,\text{J}$, in whole joules, because both transfers are given in whole joules.
-**Reasonableness:** The expansion work takes away more energy than the heat brings in ($85\,\text{J} > 15\,\text{J}$), so the internal energy must decrease and the air must cool. This is why the valve feels cold when air is let out.
+**Given:** the system is the escaping air; $W = -85\,\text{J}$ (the air does work on the surroundings), $\Delta U = -70\,\text{J}$ (the internal energy decreases)
+**Find:** the quantity of heat $Q$ transferred into the air, with its sign
+**Principle:** Energy is conserved, so the change in internal energy is the sum of the heat and work. The air expands and does work, so $W$ is negative. The internal energy decreases, so $\Delta U$ is also negative.
+**Formula:** $\Delta U = Q + W$, so $Q = \Delta U - W$
+**Conversions:** None needed: both energies are given in joules.
+**Substitution:** $Q = -70\,\text{J} - (-85\,\text{J}) = +15\,\text{J}$
+**Answer:** $+15\,\text{J}$, in whole joules, because both energies are given in whole joules.
+**Reasonableness:** The work takes $85\,\text{J}$ from the air, but the internal energy decreases by only $70\,\text{J}$. So the difference of $15\,\text{J}$ must come in as heat from the surroundings, and $Q$ is positive.
 
 ## fy3-5-L2-01
 **Given:** the system is the air; the force of the piston on the air is given as a function of distance in the graph, $\Delta U = +45\,\text{J}$

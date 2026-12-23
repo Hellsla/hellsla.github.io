@@ -1,20 +1,21 @@
 VERDICT: PASS
-CONTENT-HASH: 9aae0151da4954bd
+CONTENT-HASH: 2c0d171856777383
 
 ## Blocking
+(none)
 
 ## Polish
-- assets/sims/fy1/fy1-3/sim.js:1047 — `tx()` always writes a decimal comma (`{,}`). The English page therefore shows "2,18 s" and "−0,220 s" in the canvas and readout, while the lesson text uses "2.18 s" (seen in the 1280 px capture). The numbers are correct; this is a notation mismatch — take the decimal separator from the page language.
-- lesson.md:216 and the Summary (line 379) — "a cautious uncertainty estimate for the mean" is acceptable (C), because the text says the mean's own uncertainty is smaller. Keep the guardrail wording: half the range is a scatter estimate and is never called the uncertainty of the mean.
+- inquiry.json pred-1 option "The mean moves away..." feedback: "the difference of the mean from the true time became smaller as measurements were added" is true for n = 1, 5, 40 but not at every n (the fixed series gives |mean − T| 0.22, 0.085, 0.037, 0.095, 0.076 ... 0.111 at n = 7). Say "over the 40 repeats" or "at n = 1, 5 and 40".
+- inquiry.json siirto: 5.44 g is given with three figures, although the lesson's own rule says the uncertainty (scatter of the readings 0.2 g, i.e. about 0.04 g per coin) limits the figures; the answer is a model-task value, so only a remark is needed.
+- Lesson "Repeatability and accuracy": "accuracy" is defined by the mean's closeness to the true value; fine at this level (C), but the Finnish term (tarkkuus/oikeellisuus) should be the same one in the glossary entry once added.
+- Systematic error, gross error and measurement uncertainty are not yet in glossary.json (packet note); add them.
 
 ## Checked
-- One script recomputed all answers with the sim's own model and JS rounding. Hook readings 2.18/2.45/2.68/2.67/2.40 s = the first five sim readings. Exp-1: difference −0.22 s (n=1), +0.076 s (n=5), −0.0005 s (n=40); half the range 0.25/0.25/0.26 s, so "about 0.25 s" holds.
-- Exp-2: n=40 mean 2.6995 s, difference 0.2995 s → 0.30 ± 0.05 is right; mistakes 2.7 and 0 are distinct. Exp-3: half ranges 0.085 and 0.525 s, ratio 6.18 → 6.2; the mistake value 6 falls outside the 0.03 tolerance.
-- Each experiment locks the right parameters and varies only one. The measured keys (mean, puoli, vir) exist in simState, and all initial values can be set on the sliders.
-- Worked example: sum 19.09 s, mean 3.1817 s, Δt 0.12 s, ε 3.77 % → 3.8 %. The interval 3.06–3.30 s excludes only 3.31 s. Rounding follows the stated rule.
-- Gross-error item: including 4.31 s moves the mean up 0.19 s and raises the half range from 0.09 to 0.62 s. 3.07 s is 0.05 s below the next result. The outlier wording follows the guardrail.
-- Transfer: 5.44 g, and the mistake values 5.6, 27.2, 4.8 and 28 are right. check-2: 2.083 % (whole range 4.17 %). Exit ticket: 19.9 g, Δm 0.1 g, 1.99 %. Ice data: mean 1.5 °C, half range 0.1 °C, ratio 15. The pysähdy 4.4 ± 0.2 s is right.
-- Figures: error-types dots give a random mean of 2.41 s and a systematic mean of 2.59 s (+0.19 s), to scale as stated. The example plot's dots, mean line (3.182 s) and bar (3.06–3.30 s) are to scale.
-- Definitions (error with sign, positive uncertainty, resolution vs uncertainty, half scale division as a simple case, repeatability/accuracy) match the guardrails and the glossary.
-- Sim model t_i = T + Δt_sys + Δt_ran·g_i, with fixed G (sd 0.97) and 0.01 s rounding. It is labelled as model values, and the T known only to the model is stated. The ball animation draws only.
-- Exactly one correct option in every choice item, and each distractor's feedback is right. The model answers and the exit ticket agree with the theory.
+- Recomputed every sim number with the fixed series: n=1 diff −0.22 s; n=40 mean 2.3995 s (|diff| < 0.01), half-range 0.26 s (about 0.25); exp-2 mean at n=40 2.6995 s, diff 0.2995 s; exp-3 half-ranges 0.085 s and 0.525 s, ratio 6.18 = 6.2.
+- Hook values (2.18, 2.45, 2.68, 2.67, 2.40 s) match the sim's first readings.
+- Worked example: sum 19.09 s, mean 3.1817 s, Δt 0.12 s, ε 3.77 % = 3.8 %; interval 3.06–3.30 s covers five of six; rounding rule applied consistently.
+- Figures to scale: error-types dots give means 2.41 s and 2.59 s (shift 0.19 s); example-plot dots, mean and green bar match the data; range-half bar is mean ± half range.
+- Gross-error item: mean shift about 0.2 s with the outlier, Δt 0.09 s vs 0.62 s (sevenfold), other numbers right; exactly one correct option; the outlier rule follows the guardrail wording.
+- Thermometer data: mean 1.5 °C, half-range 0.1 °C, ratio 15 correct; coin task 5.44 g, mistakes 5.6, 27.2, 4.8, 28 correct; check-2 2.08 %; exit ticket 19.9 g and 1.99 % correct.
+- Experiments isolate the varied parameter (n, n, sat) with the others locked; sim adapter and simState keys (mean, puoli, vir) exist; sim states its model and that T is known only in the model.
+- Uncertainty vs error vs resolution kept apart; half-range is not called the uncertainty of the mean; systematic error not removed by repeating; scope within FY1 central contents.

@@ -1,15 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 1bcc3abff76007dc
-SCOPE: delta added-exercise from d5eedf037682347f base 59cea5741c08
+CONTENT-HASH: 071bec06fdaa1bd5
 
 ## Blocking
 None.
 
 ## Polish
-- [Minor] solutions.md fy3-6-L1-10 — the Tarkempi lasku chain ends in 17 564 kJ and the next sentence jumps to J — give the result in J too or say "eli 1,8·10^7 J" in the chain.
+- [Minor] exercises.json (tasks that gained a constant) — the data sentence now follows the question — move it before the question in a later edit.
+- [Minor] solutions.md:12 (and similar Annettu lines) — says "taulukosta c = 450" although the task now gives c — write "(annettu)".
 
 ## Checked
-- Delta: fy3-6-L1-10 (open-exercises-1280-9): aligned chain, units, Assumptions, Järkevyys. Layout fine.
+- Delta: added heat capacities in task texts; fy3-6-L3-05 "Pienet erot johtuvat mittausepävarmuudesta."
+- Captures (current for this hash): open-exercises-1280-1, L2-1280-4, L3-1280-9.
+- LaTeX units in the new sentences render, wrap cleanly, nothing clipped.
+- No 390 px capture of open solutions.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

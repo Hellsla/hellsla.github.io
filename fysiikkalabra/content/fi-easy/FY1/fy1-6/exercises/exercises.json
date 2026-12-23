@@ -121,10 +121,10 @@
     {
       "id": "fy1-6-L1-09",
       "level": 1,
-      "text": "Astronautti pudottaa vasaran Kuun pinnalla. Vasara on aluksi levossa. Ilmanvastusta ei ole. Etsi putoamiskiihtyvyys Kuun pinnalla MAFY-taulukosta (mafytaulukot.fi). MAFY-taulukko on koulun fysiikan taulukkokirja. Mikä on vasaran nopeus $3{,}0\\,\\text{s}$ pudotuksen alkamisesta?",
+      "text": "Astronautti pudottaa vasaran Kuun pinnalla. Vasara on aluksi levossa. Ilmanvastusta ei ole. Etsi putoamiskiihtyvyys Kuun pinnalla MAFY-taulukosta (mafytaulukot.fi). MAFY-taulukko on koulun fysiikan taulukkokirja. Kuinka monen sekunnin kuluttua vasaran nopeus on $4{,}0\\,\\text{m/s}$?",
       "lookup": "MAFY",
-      "answer": 4.866,
-      "unit": "m/s",
+      "answer": 2.466,
+      "unit": "s",
       "tolerance": 0.04,
       "hints": [
         "Arvo on MAFY-taulukossa kohdassa *Aurinkokunta*."
@@ -133,7 +133,7 @@
     {
       "id": "fy1-6-L1-10",
       "level": 1,
-      "text": "Kukkaruukku putoaa korkean talon parvekkeelta. Ruukku on aluksi levossa. Se osuu pihalaattoihin $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastusta ei oteta huomioon. Arvioi ensin päässä, mikä on ruukun nopeuden suuruusluokka laattoihin osuessa. Suuruusluokka tarkoittaa lähintä kymmenpotenssia.",
+      "text": "Kukkaruukku putoaa korkean talon parvekkeelta. Ruukku on aluksi levossa. Se osuu pihalaattoihin $2{,}0\\,\\text{s}$ myöhemmin. Ilmanvastusta ei oteta huomioon. Arvioi ensin päässä, mikä on ruukun nopeuden suuruusluokka laattoihin osuessa. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"
@@ -378,9 +378,9 @@
     {
       "id": "fy1-6-L3-01",
       "level": 3,
-      "text": "Tyhjiökammiossa pudotetaan yhtä aikaa levosta kaksi palloa. Pallojen massat ovat $0{,}50\\,\\text{kg}$ ja $4{,}0\\,\\text{kg}$. Pudotuksen alusta on kulunut $1{,}5\\,\\text{s}$. Kuinka monta kertaa suurempi on raskaamman pallon nopeus kuin kevyemmän pallon nopeus?",
-      "answer": 1.0,
-      "unit": "",
+      "text": "Tyhjiökammiossa pudotetaan levosta kaksi palloa. Pallojen massat ovat $0{,}50\\,\\text{kg}$ ja $4{,}0\\,\\text{kg}$. Raskaampi pallo päästetään irti $0{,}50\\,\\text{s}$ kevyemmän jälkeen. Kuinka paljon suurempi on kevyemmän pallon nopeus, kun raskaampi on pudonnut $1{,}5\\,\\text{s}$? Muuttuuko ero, kun pudotus jatkuu?",
+      "answer": 4.905,
+      "unit": "m/s",
       "tolerance": 0.02
     },
     {

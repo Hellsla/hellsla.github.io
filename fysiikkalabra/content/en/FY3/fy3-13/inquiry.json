@@ -138,7 +138,7 @@
         "tolerance": 0.02,
         "hints": [
           "What is the slope $k = \\Delta p / \\Delta\\theta$ of the line between points A and B?",
-          "The equation of the line is $p = p_0 + k\\theta$. Substitute the values of point A and solve $p_0$, the pressure at $0\\,{}^\\circ\\text{C}$. Zero pressure: $\\theta_0 = -p_0/k$.",
+          "The equation of the line is $p = p_0 + k\\theta$. Substitute the values of point A and solve for $p_0$, the pressure at $0\\,{}^\\circ\\text{C}$. Zero pressure: $\\theta_0 = -p_0/k$.",
           "$k = \\dfrac{(134.3 - 108.6)\\,\\text{kPa}}{(90.0 - 20.0)\\,{}^\\circ\\text{C}}$, and $$p_0 = 108.6\\,\\text{kPa} - k \\cdot 20.0\\,{}^\\circ\\text{C}$$."
         ],
         "mistakes": [
@@ -151,7 +151,7 @@
             "feedback": "The sign is missing. The temperature at zero pressure is negative in degrees Celsius, because the line continues below zero: $\\theta_0 = -p_0/k$."
           }
         ],
-        "solution": "**Given:** points read from the line $A = (20.0\\,{}^\\circ\\text{C};\\ 108.6\\,\\text{kPa})$ and $B = (90.0\\,{}^\\circ\\text{C};\\ 134.3\\,\\text{kPa})$\n\n**Find:** the temperature $\\theta_0$ in degrees Celsius at which the line gives a pressure of zero\n\n**Principle:** The flask is sealed and rigid, so the amount and volume of the gas stay constant and the pressure is a linear function of temperature, $p = p_0 + k\\theta$. So two points on the line are enough to determine the line, and the line can be extended (extrapolated) all the way to zero pressure.\n\n**Reading the graph:** Points A and B are read far apart from the best-fit line, because a long distance reduces the effect of a reading error on the slope. The pressure of a point is read from the vertical axis at its temperature: A at $\\theta = 20.0\\,{}^\\circ\\text{C}$ and B at $\\theta = 90.0\\,{}^\\circ\\text{C}$.\n\nThe readings are given in the problem, and the vertical axis of the picture starts at $95\\,\\text{kPa}$, so the zero point is not read from the picture.\n\n**Formula:** The slope, the pressure of the line at $0\\,{}^\\circ\\text{C}$ and the temperature at zero pressure:\n\n$$\\begin{aligned} k &= \\frac{p_B - p_A}{\\theta_B - \\theta_A} \\\\ p_0 &= p_A - k\\theta_A \\\\ \\theta_0 &= -\\frac{p_0}{k} \\end{aligned}$$\n\n**Conversions:** No conversions are needed: the pressures are in kilopascals, so the kPa cancels in the quotient $p_0/k$ and the result is in degrees Celsius. The temperature difference $90.0\\,{}^\\circ\\text{C} - 20.0\\,{}^\\circ\\text{C} = 70.0\\,{}^\\circ\\text{C}$ is the same in kelvins.\n\n**Substitution:** $k = \\dfrac{(134.3 - 108.6)\\,\\text{kPa}}{(90.0 - 20.0)\\,{}^\\circ\\text{C}} = \\dfrac{25.7\\,\\text{kPa}}{70.0\\,{}^\\circ\\text{C}} = 0.36714\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}$. Then $$\\begin{aligned} p_0 &= 108.6\\,\\text{kPa} \\\\ &- 0.36714\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}} \\cdot 20.0\\,{}^\\circ\\text{C} \\\\ &= 101.26\\,\\text{kPa} \\end{aligned}$$ and $\\theta_0 = -\\dfrac{101.26\\,\\text{kPa}}{0.36714\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = -275.8\\,{}^\\circ\\text{C}$.\n\n**Answer:** $-276\\,{}^\\circ\\text{C}$, three significant figures, because the pressure difference $25.7\\,\\text{kPa}$ and the temperature difference $70.0\\,{}^\\circ\\text{C}$ are known to three figures; finally the subtraction $20.0 - 296$ gives the result in whole degrees.\n\n**Reasonableness:** Estimate: the pressure rises by about $0.37\\,\\text{kPa}$ per degree, so $101\\,\\text{kPa}$ runs out after about $101/0.37 \\approx 270$ degrees. The result is close to $-273.15\\,{}^\\circ\\text{C}$, and the difference is small compared with the extrapolation distance of $270\\,{}^\\circ\\text{C}$. The dashed line in the picture meets zero pressure at the point that your result gives."
+        "solution": "**Given:** points read from the line $A = (20.0\\,{}^\\circ\\text{C};\\ 108.6\\,\\text{kPa})$ and $B = (90.0\\,{}^\\circ\\text{C};\\ 134.3\\,\\text{kPa})$\n\n**Find:** the temperature $\\theta_0$ in degrees Celsius at which the line gives a pressure of zero\n\n**Principle:** The flask is sealed and rigid, so the amount and volume of the gas stay constant and the pressure is a linear function of temperature, $p = p_0 + k\\theta$. So two points on the line are enough to determine the line, and the line can be extended (extrapolated) all the way to zero pressure.\n\n**Reading the graph:** Points A and B are read from the best-fit line far apart from each other, because a long distance reduces the effect of a reading error on the slope. The pressure of a point is read from the vertical axis at its temperature: A at $\\theta = 20.0\\,{}^\\circ\\text{C}$ and B at $\\theta = 90.0\\,{}^\\circ\\text{C}$.\n\nThe readings are given in the problem, and the vertical axis of the picture starts at $95\\,\\text{kPa}$, so the zero point is not read from the picture.\n\n**Formula:** The slope, the pressure of the line at $0\\,{}^\\circ\\text{C}$ and the temperature at zero pressure:\n\n$$\\begin{aligned} k &= \\frac{p_B - p_A}{\\theta_B - \\theta_A} \\\\ p_0 &= p_A - k\\theta_A \\\\ \\theta_0 &= -\\frac{p_0}{k} \\end{aligned}$$\n\n**Conversions:** No conversions are needed: the pressures are in kilopascals, so the kPa cancels in the quotient $p_0/k$ and the result is in degrees Celsius. The temperature difference $90.0\\,{}^\\circ\\text{C} - 20.0\\,{}^\\circ\\text{C} = 70.0\\,{}^\\circ\\text{C}$ is the same in kelvins.\n\n**Substitution:** $k = \\dfrac{(134.3 - 108.6)\\,\\text{kPa}}{(90.0 - 20.0)\\,{}^\\circ\\text{C}} = \\dfrac{25.7\\,\\text{kPa}}{70.0\\,{}^\\circ\\text{C}} = 0.36714\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}$. Then $$\\begin{aligned} p_0 &= 108.6\\,\\text{kPa} \\\\ &- 0.36714\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}} \\cdot 20.0\\,{}^\\circ\\text{C} \\\\ &= 101.26\\,\\text{kPa} \\end{aligned}$$ and $\\theta_0 = -\\dfrac{101.26\\,\\text{kPa}}{0.36714\\,\\tfrac{\\text{kPa}}{{}^\\circ\\text{C}}} = -275.8\\,{}^\\circ\\text{C}$.\n\n**Answer:** $-276\\,{}^\\circ\\text{C}$, three significant figures, because the pressure difference $25.7\\,\\text{kPa}$ and the temperature difference $70.0\\,{}^\\circ\\text{C}$ are known to three figures.\n\n**Reasonableness:** Estimate: the pressure rises by about $0.37\\,\\text{kPa}$ per degree, so $101\\,\\text{kPa}$ runs out after about $101/0.37 \\approx 270$ degrees. The result is close to $-273.15\\,{}^\\circ\\text{C}$, and the difference is small compared with the extrapolation distance of $270\\,{}^\\circ\\text{C}$. The dashed line in the picture meets zero pressure at the point that your result gives."
       },
       "source": "simulated",
       "source_note": "same example data as above"
@@ -266,9 +266,9 @@
       "prompt": "A student solves the temperature at zero pressure. They read the point $(40\\,{}^\\circ\\text{C};\\ 116\\,\\text{kPa})$ from the line, calculate the slope $0.367\\,\\text{kPa}/{}^\\circ\\text{C}$ and write: $$\\begin{aligned} \\theta_0 &= -\\dfrac{116\\,\\text{kPa}}{0.367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -316\\,{}^\\circ\\text{C} \\end{aligned}$$. Where is the error?",
       "choices": [
         {
-          "text": "In the formula $\\theta_0 = -p_0/k$ you must substitute the pressure at $0\\,{}^\\circ\\text{C}$, not the pressure of the point at $40\\,{}^\\circ\\text{C}$. The correct calculation is $$\\begin{aligned} \\theta_0 &= 40\\,{}^\\circ\\text{C} \\\\ &- \\dfrac{116\\,\\text{kPa}}{0.367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -276\\,{}^\\circ\\text{C} \\end{aligned}$$.",
+          "text": "In the formula $\\theta_0 = -p_0/k$ you must substitute the pressure at $0\\,{}^\\circ\\text{C}$, not the pressure of the point at $40\\,{}^\\circ\\text{C}$.",
           "correct": true,
-          "feedback": "Correct. The formula $\\theta_0 = -p_0/k$ assumes that the temperature of the point is $0\\,{}^\\circ\\text{C}$. When the point is elsewhere, the temperature $\\theta_1$ must be included: $\\theta_0 = \\theta_1 - p_1/k$."
+          "feedback": "Correct. The formula $\\theta_0 = -p_0/k$ assumes that the temperature of the point is $0\\,{}^\\circ\\text{C}$. When the point is elsewhere, the temperature $\\theta_1$ must be included: $\\theta_0 = \\theta_1 - p_1/k$. Here $$\\begin{aligned} \\theta_0 &= 40\\,{}^\\circ\\text{C} \\\\ &- \\dfrac{116\\,\\text{kPa}}{0.367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -276\\,{}^\\circ\\text{C} \\end{aligned}$$."
         },
         {
           "text": "The slope should be calculated in kelvins, so the number changes.",
@@ -296,7 +296,7 @@
       "tolerance": 0.02,
       "hints": [
         "First calculate the slope $k = \\Delta p/\\Delta\\theta$ between the two points.",
-        "Use the equation of the line $p = p_0 + k\\theta$ and solve $p_0$, the pressure at $0\\,{}^\\circ\\text{C}$. Then $\\theta_0 = -p_0/k$.",
+        "Use the equation of the line $p = p_0 + k\\theta$ and solve for $p_0$, the pressure at $0\\,{}^\\circ\\text{C}$. Then $\\theta_0 = -p_0/k$.",
         "$k = \\dfrac{26.0\\,\\text{kPa}}{60.0\\,{}^\\circ\\text{C}}$, $$\\begin{aligned} p_0 &= 133.0\\,\\text{kPa} \\\\ &- k \\cdot 30.0\\,{}^\\circ\\text{C} \\end{aligned}$$."
       ],
       "mistakes": [
@@ -326,21 +326,21 @@
       "prompt": "A group's result is $\\theta_0 = -276 \\pm 18\\,{}^\\circ\\text{C}$. What does $\\pm 18\\,{}^\\circ\\text{C}$ mean?",
       "choices": [
         {
-          "text": "The true zero point is probably in the interval $-294\\,{}^\\circ\\text{C}$ … $-258\\,{}^\\circ\\text{C}$, because the lines that fit the points meet zero pressure within this interval.",
+          "text": "The lines that fit the measurements meet zero pressure between $-294\\,{}^\\circ\\text{C}$ and $-258\\,{}^\\circ\\text{C}$.",
           "correct": true,
           "feedback": "Correct. The uncertainty tells you over how wide an interval the lines that fit the measurement data meet zero pressure. The accepted value $-273.15\\,{}^\\circ\\text{C}$ lies in the interval, so the result agrees with it."
         },
         {
-          "text": "Eighteen errors were made in the measurement.",
-          "feedback": "Uncertainty does not mean the number of errors. It describes the uncertainty attached to the result: here, over how wide an interval the lines that fit the measurements cross zero pressure."
+          "text": "Every measured temperature may be off by $18\\,{}^\\circ\\text{C}$.",
+          "feedback": "The temperatures and pressures were measured much more precisely. $18\\,{}^\\circ\\text{C}$ is the uncertainty of the extrapolated zero point: a small difference in the slope of the line grows over a long extension."
         },
         {
-          "text": "The pressure gauge showed $18\\,\\text{kPa}$ too much or too little at every point.",
-          "feedback": "The units show that this is not the case: the number 18 is the uncertainty of the temperature in degrees Celsius, not the uncertainty of the pressure in kilopascals."
+          "text": "The result differs from the true value $-273.15\\,{}^\\circ\\text{C}$ by exactly $18\\,{}^\\circ\\text{C}$.",
+          "feedback": "The difference is only about $3\\,{}^\\circ\\text{C}$. The uncertainty does not tell the difference from the true value, but the interval in which the fitting lines meet zero pressure."
         },
         {
-          "text": "The result is certainly correct, because the number 18 is small.",
-          "feedback": "Uncertainty does not guarantee that the result is correct. It only tells you the precision of the measurement; a systematic error, for example a poorly calibrated gauge, could shift the whole result."
+          "text": "The zero point is either $-294\\,{}^\\circ\\text{C}$ or $-258\\,{}^\\circ\\text{C}$, not between them.",
+          "feedback": "The extreme lines mark the limits of the interval. The best estimate is in the middle of it, and all values in the interval fit the measurements."
         }
       ]
     },

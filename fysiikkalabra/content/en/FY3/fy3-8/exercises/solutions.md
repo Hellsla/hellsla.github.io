@@ -248,8 +248,8 @@ l_0 &= \dfrac{\Delta l}{\alpha \Delta T}
 $$
 **Conversions:** $\Delta T = 100\,{}^\circ\text{C} - 20\,{}^\circ\text{C} = 80\,\text{K}$, the same in kelvins. The change in length $10\,\text{mm} = 0.010\,\text{m}$, so that $l_0$ comes out in metres.
 **Substitution:** a) $\Delta l = 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1.00\,\text{m} \cdot 80\,\text{K} = 0.00096\,\text{m} = 0.96\,\text{mm}$. c) The required change is $\Delta l = \dfrac{0.5\,\text{mm}}{0.050} = 10\,\text{mm} = 0.010\,\text{m}$, so
-$l_0 = \dfrac{0.010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10.4\,\text{m}$
-**Answer:** c) $l_0 \approx 10.4\,\text{m}$, three significant figures as calculated; the reading accuracy $0.5\,\text{mm}$ is a one-figure value, so in practice the length is about $10\,\text{m}$.
+$l_0 = \dfrac{0.010\,\text{m}}{12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 80\,\text{K}} = 10.42\,\text{m}$
+**Answer:** c) $l_0 \approx 10.42\,\text{m}$. The length is a lower limit, so it is rounded up: the tube must be at least $10.5\,\text{m}$ long.
 
 Model answer b): the change in part a), $0.96\,\text{mm}$, is only about twice the reading accuracy of the tape measure, $0.5\,\text{mm}$, so the measurement uncertainty could be over half of the result ($52\,\%$) and the coefficient $\alpha$ could not be obtained reliably.
 
@@ -301,7 +301,7 @@ $$
 **Conversions:** $V_0 = 1.00\,\text{cm}^3 = 1000\,\text{mm}^3$, so that the volumes and the area of the capillary are in the same unit, and $$\begin{aligned} \Delta T &= 30\,{}^\circ\text{C} - 10\,{}^\circ\text{C} \\ &= 20\,\text{K} \end{aligned}$$. The area of the capillary is $A = \pi \cdot (0.30\,\text{mm})^2 = 0.283\,\text{mm}^2$.
 **Substitution:** $$\begin{aligned} \Delta V_\text{ethanol} &= 1.1 \cdot 10^{-3}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 22.0\,\text{mm}^3 \end{aligned}$$ and $$\begin{aligned} \Delta V_\text{bulb} &= 3 \cdot 9.0 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \\ &\cdot 1000\,\text{mm}^3 \cdot 20\,\text{K} \\ &= 0.54\,\text{mm}^3 \end{aligned}$$. So
 $h = \dfrac{22.0\,\text{mm}^3 - 0.54\,\text{mm}^3}{0.283\,\text{mm}^2} = 75.9\,\text{mm}$
-**Answer:** a) $h \approx 75.9\,\text{mm}$, three significant figures as calculated; the coefficients $1.1 \cdot 10^{-3}$ and $9.0 \cdot 10^{-6}$ are values with 2–3 figures, so in practice the rise is about $76\,\text{mm}$.
+**Answer:** a) $h \approx 75.9\,\text{mm}$, three significant figures as calculated; the coefficients $1.1 \cdot 10^{-3}$ and $9.0 \cdot 10^{-6}$ are values with two figures, so in practice the rise is about $76\,\text{mm}$.
 
 Model answer b): without the expansion of the bulb the rise would be $\dfrac{22.0\,\text{mm}^3}{0.283\,\text{mm}^2} = 77.8\,\text{mm}$, that is $\dfrac{77.8\,\text{mm} - 75.9\,\text{mm}}{75.9\,\text{mm}} = 2.5\,\%$ greater. So the expansion of the bulb is a small but not negligible correction.
 
@@ -390,7 +390,7 @@ In part a) the uncertainty of the latest measurement, $\pm 4.0\,\text{mm}$, corr
 
 **Formula in symbols.** $\Delta l = \alpha l_0 \Delta T$.
 
-**Estimate in your head.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ and $\Delta T \approx 10^{1}\,\text{K}$ give $\Delta l \approx 10^{-5+3+1}\,\text{m} = 10^{-1}\,\text{m}$. Here the rounding causes a tenfold error, so the more exact calculation is needed.
+**Estimate in your head.** $\alpha \approx 10^{-5}\,\tfrac{1}{\text{K}}$, $l_0 = 10^{3}\,\text{m}$ and $\Delta T = 4\cdot10^{1}\,\text{K} \approx 10^{2}\,\text{K}$ give $\Delta l \approx 10^{-5+3+2}\,\text{m} = 10^{0}\,\text{m}$. The more exact calculation confirms the result.
 
 **More exact calculation.** $$\begin{aligned} \Delta l &= \alpha l_0 \Delta T \\ &= 12 \cdot 10^{-6}\,\tfrac{1}{\text{K}} \cdot 1000\,\text{m} \cdot 40\,\text{K} \\ &= 0.48\,\text{m} \end{aligned}$$, that is $4.8 \cdot 10^{-1}\,\text{m}$. The factor $4.8$ is over $3$, so the order of magnitude is $10^{0}\,\text{m}$.
 

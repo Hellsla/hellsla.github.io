@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 1044d5e0eb32dd28
+CONTENT-HASH: 2b16855839acf1c8
+
 ## Blocking
 (none)
+
 ## Polish
-(none)
+- content/en/FY3/fy3-3/exercises/exercises.json (fy3-3-L1-05) — 27 to 327 °C is the same 300 to 600 K doubling that L1-03 has just answered — use other temperatures, e.g. 27 to 177 °C (factor 1.5).
+
 ## Checked
-- Delta: only the Formula step of model solutions changed, plus paragraph splits in Principle/Model answer; no number, unit, answer or task text changed.
-- Formula rows now start from the basic equation and derive the asked quantity symbolically, one equation per row, as the house rule asks; the packet diff shows them flattened onto one line, the files hold aligned blocks.
-- Where the asked quantity is already alone, the row says so (no empty rearrangement step).
-- Each Formula row leads to the symbolic form that the Substitution step uses; nothing skipped.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- L1-03 concept question: distractors are named misconceptions, feedback repairs each.
+- L1-05 forces the kelvin conversion; solution warns against the Celsius ratio.
+- Kelvin conversion tasks remain at level 1; level counts hold.

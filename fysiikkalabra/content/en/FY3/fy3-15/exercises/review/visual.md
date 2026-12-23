@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7d50ade4747619cc
-SCOPE: delta added-exercise from af6e1c0f678902a1 base 7c23a78e2fbb
+CONTENT-HASH: 5579c8d593307563
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fy3-15-L2-10 — the heating value is a small stacked $\tfrac{\text{MJ}}{\text{kg}}$ in prose and feedback; a slash form $\text{MJ/kg}$ reads better inline and matches the rest of the set.
+- [Minor] solutions.md:275 fy3-15-L3-02 Reasonableness — a fraction inside an inline \tfrac renders very small (exponents and J/kg barely legible) — use \dfrac in the outer fraction, or write H as J/kg on one line.
+- [Minor] exercises.json:339 fy3-15-L3-02 — the line breaks right after "(", stranding the bracket — write "… in a year. Use $1\,\text{GWh} = 3.60 \cdot 10^{12}\,\text{J}$."
+- [Minor] solutions.md:328 fy3-15-L3-05 — heading "Reading the graph" although the data are a table — "Reading the table".
+- [Minor] exercises.json:278 fy3-15-L2-10 — "heating value", while the other tasks say "heat of combustion" — use one term.
 
 ## Checked
-- Delta: only the added exercise fy3-15-L2-10. Captures current for this hash (stamp.txt matches).
-- Opened at 1280 px with answers, feedback and solution open: fy3-15-open-exercises-L2-1280-11, fy3-15-open-exercises-L2-1280-12.
-- Question, options, reason options, feedback, solution blocks (asked, principle, assumptions, formula, estimate, calculation, answer, reasonableness) render as KaTeX, aligned rows, no clipping or overflow; units upright with thin space; the new exercise reads like its neighbours. No figure is shown by it.
-- No 390 px open-solution capture exists; layout at 360 px is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- All 30 open-exercises captures (L1 1–9, L2 1–12, L3 1–9), side by side.
+- The capture set has no opened solutions for core tasks 14-1, 6, 10, 15: photographed them from the built preview into the scratchpad (page not rebuilt, review/shots untouched).
+- stage-exercises-390-1..3, top-390, intro-1280, fig-1..5-390, theory-1280-1..3, example-390-1..3.
+- Chain-bars graph: axis, ticks and values readable; its English description gives the same values without the answer.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish (English prose) 4 · accessibility 4

@@ -1,10 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 814a194f6ce7e51d
+CONTENT-HASH: e73abcfe5ec18a1c
 
 ## Blocking
 
 ## Polish
-- [Minor] option-figure cards at 1280 px — when a card's feedback opens, the neighbouring card in the two-column grid stretches and leaves empty space — shared component, optional.
 
 ## Checked
-- batch delta review: figs 12-15 opened; new option figures read clearly at 390 px, palette and labels consistent, nothing clipped, new wrong-option text fluent.
+batch delta review: changed text read in the packet diff; figures 1-4 and 12-15 at 390, fig-row-1280, stage-herata-390 (new hook text), open-tarkista-1280-1..3 opened.

@@ -329,7 +329,7 @@ $$
 ## fy3-15-L2-10
 **Annettu:** sähköteho $P_\text{s} = 200\,\text{MW}$, hyötysuhde $\eta = 0{,}400$, lämpöarvo $H = 25\,\tfrac{\text{MJ}}{\text{kg}}$, aika $t = 1\,\text{vrk}$
 **Kysytty:** vuorokaudessa poltetun hiilen massan $m$ suuruusluokka
-**Periaate:** Hyötysuhde kertoo, kuinka suuri osa polttoaineen energiasta tulee sähkönä: $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$, ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää, joten tulos pyöristetään lähimpään kymmenpotenssiin.
+**Periaate:** Hyötysuhde kertoo, kuinka suuri osa polttoaineen energiasta tulee sähkönä: $\eta = P_\text{s}/P_\text{o}$. Polttoaineesta vapautuva energia on $E = Hm$, ja se on polttoaineteho kertaa aika, $E = P_\text{o}t$. Suuruusluokka riittää. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.
 **Mallivastaus:** Polttoaineteho:
 
 $P_\text{o} = \dfrac{P_\text{s}}{\eta}$
@@ -342,5 +342,5 @@ $m = \dfrac{P_\text{o}\,t}{H}$
 
 $$\begin{aligned} m &= \dfrac{5{,}00 \cdot 10^{8}\,\text{W} \cdot 86\,400\,\text{s}}{2{,}5 \cdot 10^{7}\,\tfrac{\text{J}}{\text{kg}}} \\ &= 1{,}728 \cdot 10^{6}\,\text{kg} = 1728\,\text{t} \end{aligned}$$
 
-Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$, joten suuruusluokka on $10^{3}\,\text{t}$. Kerroin $1{,}7$ on selvästi alle puolen välin, joten lähin kymmenpotenssi on $10^{3}\,\text{t}$. Muut vaihtoehdot syntyvät virheistä: $10^{2}\,\text{t}$, kun käytetään tuntia vuorokauden sijasta, $10^{4}\,\text{t}$, kun lämpöarvo luetaan kymmenesosaksi, ja $10^{6}\,\text{t}$, kun se luetaan tuhannesosaksi.
+Massa on noin $1{,}7 \cdot 10^{6}\,\text{kg} \approx 1700\,\text{t}$. Kerroin $1{,}7$ on alle $3$, joten suuruusluokka on $10^{3}\,\text{t}$. Muut vaihtoehdot syntyvät virheistä: $10^{2}\,\text{t}$, kun käytetään tuntia vuorokauden sijasta, $10^{4}\,\text{t}$, kun lämpöarvo luetaan kymmenesosaksi, ja $10^{6}\,\text{t}$, kun se luetaan tuhannesosaksi.
 **Järkevyys:** Karkea arvio: hiiltä kuluu $\tfrac{5 \cdot 10^{8}}{2{,}5 \cdot 10^{7}}\,\tfrac{\text{kg}}{\text{s}}$ eli $20\,\tfrac{\text{kg}}{\text{s}}$. Vuorokaudessa on noin $10^{5}\,\text{s}$, joten kulutus on noin $2 \cdot 10^{6}\,\text{kg}$, mikä vastaa tulosta. Se on noin $35$ junavaunullista ($50\,\text{t}$ vaunussa), uskottava määrä suurelle voimalaitokselle.

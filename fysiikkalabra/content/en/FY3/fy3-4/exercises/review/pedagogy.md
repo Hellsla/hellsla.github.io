@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 665c64711341df5f
-SCOPE: delta added-exercise from 6df7b6af9a2bf282 base 7c23a78e2fbb
+CONTENT-HASH: 8f7c1fc782ea1044
+
 ## Blocking
 (none)
+
 ## Polish
-- fy3-4-L2-09: the question sentence comes first and the definition of order of magnitude last; put the definition before and end with the question as its own sentence.
-- fy3-4-L2-09 is a single step p = F/A like L1-01 and the L2 level is mostly data and graphs; acceptable as the estimation task, but it sits at the easy end of Level 2.
+- content/en/FY3/fy3-4/exercises/exercises.json:117 — the L1-09 stem does not state the coefficient rule that its feedback uses — add the same sentence as in the L2-09 stem.
+
 ## Checked
-- Choices: each distractor is a real error (area unit, area taken as 1 m², F = p/A), feedback names it and the numbers check (10 N, 1.01e5 N, 1.0e7).
-- Reasons: four distinct reasonings, wrong ones are plausible; the 'air is light' one is answered with the pressure value.
-- Solution: unit conversion, symbolic formula, estimate, exact value, extremes and a physical sanity check (about 100 kg weight, forces cancel); a student can follow it.
-- Fits the slot (p = F/A, atmospheric pressure) and does not repeat the lesson example.
-- Delta: only the added exercise judged; the rest is as passed. Captures not opened (judged from the packet's JSON and solution).
+- Delta: order of magnitude now follows the coefficient rule; L1-09 (9.8e6 Pa, 10^7) and L2-09 (1.0e3 N, 10^3) are consistent in stem, feedback and solution.
+- All L1-09 and L2-09 distractor powers and feedback remain consistent with the rule; L2-09 range 665 to 1370 N gives the same power.
+- Changed sentences are clear; no answer is disclosed before the student acts.
+- Judged from the diff and the exercise files; captures not opened.

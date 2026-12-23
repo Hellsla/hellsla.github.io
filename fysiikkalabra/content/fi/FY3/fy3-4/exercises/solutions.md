@@ -207,7 +207,7 @@ c) Osille 2 ja 3 saadaan samalla tavalla $367{,}9\,\text{kN}$ ja $613{,}1\,\text
 ## fy3-4-L1-09
 **Annettu:** syvyys $h = 1{,}0\,\text{km}$, veden tiheys $\rho = 1000\,\text{kg/m}^3$ (vakio), $g = 9{,}81\,\text{m/s}^2$
 **Kysytty:** hydrostaattisen paineen $\rho g h$ suuruusluokka yksikössä $\text{Pa}$
-**Periaate:** Hydrostaattinen paine riippuu syvyydestä ja tiheydestä, $\Delta p = \rho g h$. Suuruusluokka on lähin kymmenpotenssi, joten riittää laskea paine karkeasti ja katsoa, mihin kymmenpotenssiin se on lähinnä.
+**Periaate:** Hydrostaattinen paine riippuu syvyydestä ja tiheydestä, $\Delta p = \rho g h$. Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi. Riittää siis laskea paine karkeasti.
 **Mallivastaus:** Muunnetaan syvyys metreiksi:
 
 $h = 1{,}0\,\text{km} = 1000\,\text{m}$
@@ -216,7 +216,7 @@ Lasketaan paine:
 
 $$\begin{aligned} \Delta p &= 1000\,\tfrac{\text{kg}}{\text{m}^3} \cdot 9{,}81\,\tfrac{\text{m}}{\text{s}^2} \cdot 1000\,\text{m} \\ &= 9{,}81 \cdot 10^{6}\,\text{Pa} \end{aligned}$$
 
-Luku $9{,}81 \cdot 10^{6}$ on lähempänä arvoa $10^{7}$ kuin arvoa $10^{6}$, joten suuruusluokka on $10^{7}\,\text{Pa}$. Vastaus $10^{5}\,\text{Pa}$ on ilmanpaineen suuruusluokka eikä ota syvyyttä huomioon. Vastaus $10^{6}\,\text{Pa}$ vastaa syvyyttä $100\,\text{m}$ ja vastaus $10^{8}\,\text{Pa}$ syvyyttä $10\,\text{km}$. Arvio: vedessä paine kasvaa noin $10\,\text{kPa}$ metriä kohti, joten $1000\,\text{m}$ antaa $10^{7}\,\text{Pa}$.
+Kerroin $9{,}81$ on yli $3$, joten suuruusluokka on $10^{7}\,\text{Pa}$. Vastaus $10^{5}\,\text{Pa}$ on ilmanpaineen suuruusluokka eikä ota syvyyttä huomioon. Vastaus $10^{6}\,\text{Pa}$ vastaa syvyyttä $100\,\text{m}$ ja vastaus $10^{8}\,\text{Pa}$ syvyyttä $10\,\text{km}$. Arvio: vedessä paine kasvaa noin $10\,\text{kPa}$ metriä kohti, joten $1000\,\text{m}$ antaa $10^{7}\,\text{Pa}$.
 
 ## fy3-4-L1-10
 **Annettu:** $h = 25{,}0\,\text{m}$, $p_0 = 101\,\text{kPa}$, $g = 9{,}81\,\text{m/s}^2$; taulukosta (MAFY-taulukko *Tiheyksiä: Nesteiden tiheyksiä*, merivesi) $\rho = 1{,}02 \cdot 10^{3}\,\text{kg/m}^3$
@@ -236,7 +236,7 @@ Luku $9{,}81 \cdot 10^{6}$ on lähempänä arvoa $10^{7}$ kuin arvoa $10^{6}$, j
 **Kaava:** $$\begin{aligned} p &= p_0 + \rho_\text{B} g h \\ k_\text{B} &= \rho_\text{B} g \\ \rho_\text{B} &= \dfrac{k_\text{B}}{g} \end{aligned}$$
 **Muunnokset:** $15\,\dfrac{\text{kPa}}{\text{m}} = 15\,000\,\dfrac{\text{Pa}}{\text{m}}$, ja $1\,\text{Pa} = 1\,\dfrac{\text{kg}}{\text{m} \cdot \text{s}^2}$, joten $\dfrac{\text{Pa/m}}{\text{m/s}^2}$ on $\text{kg/m}^3$.
 **Sijoitus:** $\rho_\text{B} = \dfrac{15\,000\,\text{Pa/m}}{9{,}81\,\text{m/s}^2} = 1529\,\text{kg/m}^3$
-**Vastaus:** $\rho_\text{B} \approx 1{,}5 \cdot 10^{3}\,\text{kg/m}^3$ eli $1500\,\text{kg/m}^3$, kaksi merkitsevää numeroa, koska kuvaajan arvot on luettu ruudukon viivoilta. Silmällä luettu arvo $1450$–$1600\,\text{kg/m}^3$ hyväksytään.
+**Vastaus:** $\rho_\text{B} \approx 1{,}5 \cdot 10^{3}\,\text{kg/m}^3$ eli $1500\,\text{kg/m}^3$, kaksi merkitsevää numeroa, koska kuvaajan arvot on luettu ruudukon viivoilta. Silmällä luettu arvo $1470$–$1590\,\text{kg/m}^3$ hyväksytään.
 **Järkevyys:** Nesteen A kulmakerroin on $10\,\text{kPa/m}$ ja sen tiheys $\dfrac{10\,000}{9{,}81} \approx 1020\,\text{kg/m}^3$ eli lähes veden. Neste B on jyrkempi, $1{,}5$-kertainen, joten sen tiheys on $1{,}5$-kertainen: noin $$\begin{aligned} &1{,}5 \cdot 1020\,\text{kg/m}^3 \\ &\approx 1530\,\text{kg/m}^3 \end{aligned}$$.
 
 ## fy3-4-L2-09

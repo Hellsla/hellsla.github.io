@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: d535df7513a07cfe
+CONTENT-HASH: ae63da3b3eceef70
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, 390 px — the micro-model particles are small and the new shading is subtle at this size; acceptable, optional larger radius.
+- [Minor] content/en/FY3/fy3-8/inquiry.json: "average distance" (choices, feedback) and "mean distance" (feedback, canvas) name one quantity. Say "mean (average) distance" once.
 
 ## Checked
-- delta (sim.js drawing only): opened sim-1280 and sim-390. Lit-sphere particles, shaded rod with fixed support, white plot card with soft shadow, line glow and point halo all render cleanly. Nothing clipped or overlapping, labels (KaTeX) legible, the graph's data line and point remain distinct, the dashed reference outlines survive. Readout and controls layout unchanged.
+- open-ennusta-1280-1 (swapped speaker names, four cards, no clipping), stage-sovella-390-1.
+- The optional "Find the error" card is collapsed in the captures: its shortened option and removed choice were judged from the diff, not seen rendered.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

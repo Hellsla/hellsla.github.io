@@ -8,7 +8,7 @@
   ],
   "prior": [
     "Suoraan verrannollisuus ja origon kautta kulkeva suora, esimerkiksi $s = vt$ (FY1)",
-    "Arkikokemus: painava ja kevyt esine, venyvä jousi tai kuminauha (arkitieto, ei edeltävää oppituntia)"
+    "Arkikokemus: painava ja kevyt esine, venyvä jousi tai kuminauha"
   ],
   "activities": [
     {
@@ -154,6 +154,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Koe 2: vain paikka muuttuu",
       "intro": "Testaa ennuste 2. Nyt massa on lukittu $10\\,\\text{kg}$:ksi, ja vain taivaankappale vaihtuu. Kirjaa massa, putoamiskiihtyvyys ja paino ainakin kahdessa paikassa, esimerkiksi Maassa ja Jupiterissa. Kokeile myös Kuuta.",
       "initial": {
@@ -202,7 +203,7 @@
         "exp-2"
       ],
       "prompt": "Laske taulukoidesi jokaiselta riviltä suhde $G/m$. Mitä huomaat? Kirjoita lyhyesti, miten paino riippui massasta ja mikä muuttui paikan vaihtuessa. Kirjoita myös, mitä voimamittari siis mittaa.",
-      "model": "Maassa suhde $G/m$ oli jokaisella massalla sama, $9{,}81\\,\\text{m/s}^2$. Paino on siis suoraan verrannollinen massaan, ja kerroin on putoamiskiihtyvyys $g$. Kun paikka vaihtui, massa pysyi $10\\,\\text{kg}$:na, mutta $G/m$ muuttui (esimerkiksi Kuussa $1{,}62\\,\\text{m/s}^2$ ja Jupiterissa $24{,}8\\,\\text{m/s}^2$). Siksi paino muuttui. Voimamittari mittaa voimaa eli kappaleen ja taivaankappaleen vuorovaikutusta. Se ei mittaa ainemäärää. Simulaatio laskee painon kaavasta $G = mg$, joten se havainnollistaa mallia. Kokeessa saman voi todeta punnuksilla kalibroidulla jousella.",
+      "model": "Maassa suhde $G/m$ oli jokaisella massalla sama, $9{,}81\\,\\text{m/s}^2$. Paino on siis suoraan verrannollinen massaan, ja kerroin on putoamiskiihtyvyys $g$. Kun paikka vaihtui, massa pysyi $10\\,\\text{kg}$:na, mutta $G/m$ muuttui (esimerkiksi Kuussa $1{,}62\\,\\text{m/s}^2$ ja Jupiterissa $24{,}8\\,\\text{m/s}^2$). Siksi paino muuttui. Voimamittari mittaa voimaa eli kappaleen ja taivaankappaleen vuorovaikutusta. Se ei mittaa massaa. Simulaatio laskee painon kaavasta $G = mg$, joten se havainnollistaa mallia. Kokeessa saman voi todeta punnuksilla kalibroidulla jousella.",
       "criteria": [
         "Laskin suhteen $G/m$ ja huomasin sen pysyvän samana samassa paikassa.",
         "Erotin massan (ei muutu) ja painon (muuttuu paikan mukana).",
@@ -278,9 +279,9 @@
       "prompt": "Opiskelija laskee $500\\,\\text{g}$:n jauhopussin painon Maassa näin: $$\\begin{aligned} G &= mg \\\\ &= 500 \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &= 4905\\,\\text{N} \\end{aligned}$$. Missä on virhe?",
       "choices": [
         {
-          "text": "Massa pitää muuttaa kilogrammoiksi: $$\\begin{aligned} G &= 0{,}500\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\\\ &\\approx 4{,}91\\,\\text{N} \\end{aligned}$$.",
+          "text": "Massa pitää muuttaa kilogrammoiksi.",
           "correct": true,
-          "feedback": "Oikein. Paino tulee newtoneina vain, kun massa on kilogrammoina, sillä $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. Järkevyystarkistus kertoo saman: puolen kilon pussin paino on noin $5\\,\\text{N}$, ei lähes $5000\\,\\text{N}$."
+          "feedback": "Oikein. Paino tulee newtoneina vain, kun massa on kilogrammoina, sillä $1\\,\\text{N} = 1\\,\\text{kg}\\cdot\\text{m/s}^2$. Järkevyystarkistus kertoo saman: puolen kilon pussin paino on noin $5\\,\\text{N}$, ei lähes $5000\\,\\text{N}$. Tässä $G = 0{,}500\\,\\text{kg} \\cdot 9{,}81\\,\\text{m/s}^2 \\approx 4{,}91\\,\\text{N}$."
         },
         {
           "text": "Paino pitäisi ilmoittaa kilogrammoina, eli vastaus on $500\\,\\text{g}$.",
@@ -289,10 +290,6 @@
         {
           "text": "Putoamiskiihtyvyyden pitäisi olla $1{,}62\\,\\text{m/s}^2$.",
           "feedback": "Arvo $1{,}62\\,\\text{m/s}^2$ koskee Kuuta. Jauhopussi punnitaan Maassa, joten $g = 9{,}81\\,\\text{m/s}^2$ on oikein. Virhe on massan yksikössä."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Tarkista suuruusluokka. Yhden kilogramman paino Maassa on noin $10\\,\\text{N}$, joten $500\\,\\text{g}$ ei voi painaa lähes $5000\\,\\text{N}$. Massa on sijoitettu grammoina, vaikka kaava vaatii kilogrammat."
         }
       ],
       "optional": true
@@ -410,7 +407,7 @@
           "feedback": "Jaoit painon Maan arvolla $9{,}81\\,\\text{m/s}^2$. Silloin sait massan, jonka paino olisi Maassa $440\\,\\text{N}$. Kysytty on tämän taivaankappaleen $g$: $g = G/m$."
         }
       ],
-      "solution": "**Annettu:** $(m, G)$-kuvaaja on origon kautta kulkeva suora, joka kulkee pisteen $(50\\,\\text{kg}, 440\\,\\text{N})$ kautta\n\n**Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Paino on suoraan verrannollinen massaan, $G = m g$. Siksi kuvaaja on origon kautta kulkeva suora. Suoran kulmakerroin $\\dfrac{G}{m}$ on sama kaikissa pisteissä. Se on juuri putoamiskiihtyvyys $g$.\n\n**Kuvaajan lukeminen:** Luetaan suoralta yksi piste, $m = 50\\,\\text{kg}$ ja $G = 440\\,\\text{N}$. Koska suora kulkee origon kautta, kulmakerroin on pisteen paino jaettuna sen massalla. Muita pisteitä ei tarvita, koska suhde on kaikkialla sama.\n\n**Kaava:** $G = m g$, joten\n\n$$g = \\frac{G}{m}$$\n\n**Muunnokset:** Muunnoksia ei tarvita: paino on newtoneina ja massa kilogrammoina, ja $1\\,\\text{N} = 1\\,\\text{kg} \\cdot \\text{m/s}^2$, joten $\\dfrac{\\text{N}}{\\text{kg}}$ on $\\text{m/s}^2$.\n\n**Sijoitus:** $g = \\dfrac{440\\,\\text{N}}{50\\,\\text{kg}} = 8{,}8\\,\\text{m/s}^2$\n\n**Vastaus:** $8{,}8\\,\\text{m/s}^2$, kaksi merkitsevää numeroa kuten massassa $50\\,\\text{kg}$ ja painossa $440\\,\\text{N}$.\n\n**Järkevyys:** Arvo on lähellä Maan arvoa $9{,}81\\,\\text{m/s}^2$, mutta se on hieman pienempi. Taivaankappale ei siis ole mikään taulukon taivaankappaleista. Palautuslasku: $50\\,\\text{kg} \\cdot 8{,}8\\,\\text{m/s}^2 = 440\\,\\text{N}$, joten piste on suoralla."
+      "solution": "**Annettu:** $(m, G)$-kuvaaja on origon kautta kulkeva suora, joka kulkee pisteen $(50\\,\\text{kg}, 440\\,\\text{N})$ kautta\n\n**Kysytty:** putoamiskiihtyvyys $g$ yksikössä $\\text{m/s}^2$\n\n**Periaate:** Paino on suoraan verrannollinen massaan, $G = m g$. Siksi kuvaaja on origon kautta kulkeva suora. Suoran kulmakerroin $\\dfrac{G}{m}$ on sama kaikissa pisteissä. Se on juuri putoamiskiihtyvyys $g$.\n\n**Kuvaajan lukeminen:** Luetaan suoralta yksi piste, $m = 50\\,\\text{kg}$ ja $G = 440\\,\\text{N}$. Koska suora kulkee origon kautta, kulmakerroin on pisteen paino jaettuna sen massalla. Muita pisteitä ei tarvita, koska suhde on kaikkialla sama.\n\n**Kaava:** $G = m g$, joten\n\n$$g = \\frac{G}{m}$$\n\n**Muunnokset:** Muunnoksia ei tarvita: paino on newtoneina ja massa kilogrammoina, ja $1\\,\\text{N} = 1\\,\\text{kg} \\cdot \\text{m/s}^2$, joten $\\dfrac{\\text{N}}{\\text{kg}}$ on $\\text{m/s}^2$.\n\n**Sijoitus:** $g = \\dfrac{440\\,\\text{N}}{50\\,\\text{kg}} = 8{,}8\\,\\text{m/s}^2$\n\n**Vastaus:** $8{,}8\\,\\text{m/s}^2$, kaksi merkitsevää numeroa, koska massassa $50\\,\\text{kg}$ niitä on kaksi.\n\n**Järkevyys:** Arvo on lähellä Maan arvoa $9{,}81\\,\\text{m/s}^2$, mutta se on hieman pienempi. Taivaankappale ei siis ole mikään taulukon taivaankappaleista. Palautuslasku: $50\\,\\text{kg} \\cdot 8{,}8\\,\\text{m/s}^2 = 440\\,\\text{N}$, joten piste on suoralla."
     },
     {
       "id": "check-3",
@@ -419,7 +416,7 @@
       "title": "4. Selitä ja siirrä",
       "prompt": "Selitä omin sanoin, miksi astronautti painaa Kuussa vain noin kuudesosan siitä, mitä hän painaa Maassa, vaikka hänestä ei ole kadonnut mitään. Käytä käsitteitä massa, paino ja vuorovaikutus. Käytä myös yksiköitä.",
       "criteria": [
-        "Sanon, että massa kertoo ainemäärän, on kilogrammoina ja pysyy samana Kuussa ja Maassa.",
+        "Sanon, että massa kertoo, kuinka paljon ainetta kappaleessa on, että sen yksikkö on kilogramma ja että se pysyy samana Kuussa ja Maassa.",
         "Sanon, että paino on voima, newtoneina, ja kertoo astronautin ja taivaankappaleen välisen vuorovaikutuksen voimakkuuden.",
         "Käytän kaavaa $G = mg$ ja sanon, että Kuun $g$ on noin kuudesosa Maan arvosta."
       ],

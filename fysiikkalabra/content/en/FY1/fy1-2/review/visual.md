@@ -1,17 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: c1dfc691275bab8e
+CONTENT-HASH: 4ca2f7457a813c43
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] sim canvas, Voyager 2 view (1280 px) — the four-ray glint star at the lower right (about x 770, y 397) is still fairly bright, though it is clear of the strip and the Voyager ring — if it ever reads as a body, dim glints a little more — optional.
+- [Minor] content/en/FY1/fy1-2/inquiry.json, simulation "How to use" (howto) — it offers the mouse wheel, but the wheel now moves the picture only after a click or Tab has focused it — a reader who only hovers will see the page scroll — write "with the mouse wheel (after clicking the picture)".
+- [Minor] Investigate, Voyager 2 model question, correct-answer feedback at 390 px — with the moved sentences it is one paragraph of about 150 words, a long green block — split it into the comparison with JPL and the point about precision and assumptions, or tighten the repeated remark on precision.
 
 ## Checked
-- Delta (sim.js only: the decimal sign now follows the page language, and the dimmed star band near the strip is 30 px instead of 20 px). Extra captures at 1280 px: Sun, Earth and Moon, Saturn, Voyager 2, light pulse. At 360 px: Saturn, Voyager 2. Also fy1-2-sim-t50-1280, which shows the sim in the page with its controls and readout.
-- English canvas labels now use the decimal point ("Earth, 3.7 px", "Moon, 1.0 px", "3.47 · 10^5 km"). They are consistent with the English prose and readout, and every canvas label is still LaTeX and legible.
-- The wider dim band keeps the stars near the strip plain. No star imitates the Moon, the Earth or a planet. The light pulse, the finder rings, the Sun's disc, Saturn's rings and the Voyager 2 pin are unchanged and clear at both widths.
-- The layout around the sim is intact, with nothing clipped. No lesson text changed, so typography and Finnish are unaffected.
+- Delta: the wheel focus gate in sim.js, the shortened correct option and its longer feedback, the figure alt text ("about 39 units"), the focus assertions in the test.
+- Captures: sim-1280, sim-390, sim-t50-1280, sim-t100-390, lab-1280, fig-2-390, stage-tutki-390-3, contact-2.
+- The opened feedback is not among the packet's captures: I rendered it from preview/en/fy1-2.html at 390 px and inspected it.
+- The simulation's picture, labels, controls and readout are intact, with nothing clipped. The option is clear and reads as well-formed English.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

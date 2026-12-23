@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 7930c68349d99fde
+CONTENT-HASH: a8e6b3a4cb23c85d
 
 ## Blocking
+(none)
 
 ## Polish
-- fy3-s3 a tolerance: 10 cm3 sits at the very edge (9.99); say in the solution that 10 is accepted, or use 0.04, so a correctly rounded answer never falls outside.
+- solutions.md fy3-s3 d) — "Kulutus 20 l/min mitataan kuitenkin keuhkoissa, jossa" -> "joissa".
+- solutions.md fy3-s3 b) Järkevyys — "paitsi lämpenemisen osuutta" -> "lukuun ottamatta lämpenemisen osuutta".
+- tasks.json fy3-s3 b) — kysymys on "miksi on vaarallista", mutta vastauskenttä odottaa litroja; lisää "Kuinka suureksi ilman tilavuus kasvaisi?".
+- docs/coverage/FY3.md — kokeellinen päättely (s1 e, 2 p) ja kuvaajan laatiminen (s1 a) jäävät ohuiksi; seuraavassa päivityksessä esim. s2 a:han oman kuvaajan piirtäminen arvosteltuna osana.
 
 ## Checked
-- The task order and tasks (solar collector, pressure cooker, diving) are unchanged: authentic situations, data to interpret, connected parts of rising demand, no model named in headings.
-- fy3-s3 d: the direction is now right. Tank air is at water temperature, consumption is measured at body temperature, so warming makes the same amount of air occupy about 10 % more, less tank air is used per minute and the time is longer; the descent and the rising consumption shorten it. The task asks for the direction of each assumption, so a mixed answer is fair.
-- fy3-s3 a: tolerance 0.03 relative around 10.3 cm3 (9.99–10.6) accepts the 2-significant-figure answer 10 cm3 and rejects using Celsius or omitting the temperature factor (about 9.9 and 9.7 only borderline for the first). The rubric awards no points for irrelevant things.
-- Solutions follow the seven steps, with the diagram-free principle explained; common mistakes are real ones (gauge pressure only, Celsius, water temperature in the lungs, surface pressure for the tank).
-- Workload fits a 2 op course; variety across the three tasks (graph analysis, table interpolation and energy, gas laws).
+- Kolme erilaista, aitoa tilannetta (keräin, painekattila, sukellus), useita yhdistyviä osia nousevalla vaatimustasolla.
+- Aineisto vaatii tulkintaa (tangentti, interpolointi, kokonaispaine); tehtävänannot eivät nimeä mallia tai kaavaa.
+- Arviointikriteerit ovat havaittavia ja tehtäväkohtaisia; ei pisteitä asiaan kuulumattomasta.
+- Ratkaisut seurattavissa vaihe vaiheelta; luvut vastaavat answers.py:tä; yleiset virheet todellisia.
+- Työmäärä (3 x 15 p) sopii moduulin päätökseen.
+- Kattavuusraportin kaksi "ohut näyttö" -kohtaa eivät ole puuttuvia osaamisia.

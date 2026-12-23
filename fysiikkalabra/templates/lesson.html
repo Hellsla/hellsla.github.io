@@ -22,7 +22,7 @@
 <div class="page lesson-page">
 <header class="top">
   <a class="brand" href="index.html" aria-label="{{t:site.home_aria}}"><img class="brand-mark" src="brand/ruukkilabra-symboli.svg" alt="" width="40" height="40"><span class="brand-name">{{t:site.name}}<small>{{t:site.subtitle}}</small></span></a>
-  <nav aria-label="{{t:site.main_menu}}"><a class="nav-modules" href="index.html#moduulit">{{t:site.modules}}</a><a class="nav-study" href="nain-opiskelet.html">{{t:site.study}}</a><a class="nav-reading" href="lukuvinkit.html">{{t:site.reading_tips}}</a><a class="nav-media" href="podcastit.html">{{t:site.media_nav}}</a><a class="nav-booklets" href="vihkot.html">{{t:site.booklets}}</a><details class="nav-menu"><summary><span class="nav-menu-t">{{t:site.menu}}</span></summary><ul class="nav-list"><li><a href="index.html#moduulit">{{t:site.modules}}</a></li><li><a href="nain-opiskelet.html">{{t:site.study}}</a></li><li><a href="lukuvinkit.html">{{t:site.reading_tips}}</a></li><li><a href="podcastit.html">{{t:site.media_nav}}</a></li><li><a href="vihkot.html">{{t:site.booklets}}</a></li><li><a href="tietoa.html">{{t:site.about}}</a></li></ul></details>{{languages}}</nav>
+  <nav aria-label="{{t:site.main_menu}}"><a class="nav-modules" href="index.html#moduulit">{{t:site.modules}}</a><a class="nav-study" href="nain-opiskelet.html">{{t:site.study}}</a><a class="nav-reading" href="lukuvinkit.html">{{t:site.reading_tips}}</a><a class="nav-media" href="podcastit.html">{{t:site.media_nav}}</a><a class="nav-booklets" href="vihkot.html">{{t:site.booklets}}</a><a class="nav-search" href="haku.html" aria-label="{{t:haku.title}}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/></svg></a><details class="nav-menu"><summary><span class="nav-menu-t">{{t:site.menu}}</span></summary><ul class="nav-list"><li class="nav-search-item"><a href="haku.html">{{t:haku.title}}</a></li><li><a href="index.html#moduulit">{{t:site.modules}}</a></li><li><a href="nain-opiskelet.html">{{t:site.study}}</a></li><li><a href="lukuvinkit.html">{{t:site.reading_tips}}</a></li><li><a href="podcastit.html">{{t:site.media_nav}}</a></li><li><a href="vihkot.html">{{t:site.booklets}}</a></li><li><a href="tietoa.html">{{t:site.about}}</a></li></ul></details>{{languages}}</nav>
 </header>
 <nav class="crumbs" aria-label="{{t:site.breadcrumb}}"><a href="index.html">{{t:site.name}}</a> › <a href="{{course}}.html">{{course}}</a> › {{title}}</nav>
 {{notice}}
@@ -30,7 +30,7 @@
 <main class="reading lesson" id="sisalto">
 {{main}}
 </main>
-<footer class="bottom"><span>{{t:site.footer}}</span><a href="{{course}}.html">{{back_to_course}}</a><a href="tietosuoja.html">{{t:site.privacy}}</a><span class="copyright">{{t:site.copyright}}</span><span class="rights">{{t:site.rights}}</span></footer>
+<footer class="bottom"><span>{{t:site.footer}}</span><a href="{{course}}.html">{{back_to_course}}</a><a href="tietosuoja.html">{{t:site.privacy}}</a><span class="privacy-line">{{t:site.privacy_footer}}</span><span class="copyright">{{t:site.copyright}}</span><span class="rights">{{t:site.rights}}</span></footer>
 </div>
 <script src="vendor/katex/katex.min.js"></script>
 <script>/* a calculation row with a KaTeX fraction (.mfrac) is marked .eq-frac here, so site.css spaces it without :has(.mfrac), which made every DOM change on a lesson page restyle the whole page (about 10 ms; a sim's live readout and labels change it every frame: fy3-10, fy7-7 and fy3-3 ran at 3–15 fps on a phone, 2026-11-12). Also: inline maths (NOTES §1; visual audit 2026-10-31): never broken after a multiplication dot ("1,7 ·" / "10⁻¹⁵ m": KaTeX allows a break after every operator, so the box after a dot is merged into the one before; and a short formula is not broken after "=" either ("Q =" / "cmΔT"): pieces are merged while the merged box stays at most 14 characters, so a long calculation still wraps at 360 px), and never parted from the punctuation around it (a formula without a break point is wrapped with a comma, full stop, colon or bracket next to it in one nowrap span; a longer one gets word joiners) */
@@ -48,5 +48,6 @@ d.addEventListener('toggle',function(){if(d.open)open(d);});d.flMathOpen=functio
 renderMathInElement(root,O);flGlueMath(root);};
 window.addEventListener('beforeprint',function(){document.querySelectorAll('details[data-fl-math="wait"]').forEach(function(d){d.flMathOpen();});});</script>
 <script src="vendor/katex/contrib/auto-render.min.js" onload="flMath(document.body)"></script>
-<script src="offline.js" defer></script><script src="virhe.js"></script><script src="lesson.js"></script><script src="readaloud.js"></script>{{scripts}}
+<script src="offline.js" defer></script>
+<script src="haku.js" defer></script><script src="virhe.js"></script><script src="lesson.js"></script><script src="readaloud.js"></script>{{scripts}}
 </body></html>

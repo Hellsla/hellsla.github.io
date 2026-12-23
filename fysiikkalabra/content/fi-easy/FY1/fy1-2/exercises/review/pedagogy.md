@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: cef270eb1f050028
+CONTENT-HASH: 30dd07858ad09afc
 
 ## Blocking
-- none
+None.
 
 ## Polish
-- exercises.json fy1-2-L2-09 text — same processor context (3,2 GHz) as L2-01; consider a different one (e.g. a 2,4 GHz wifi radio). The task now gives $1\,\text{Hz}=1/\text{s}$ but not $1\,\text{GHz}=10^{9}\,\text{Hz}$; acceptable if the lesson teaches the prefix, otherwise add it.
-- Reason 4 feedback "noin 2,5 kertaa Kuun etäisyys" is correct now; the reason is a nameable slip (frequency number used as cycle count).
-- Option 10^-4 feedback: "Yksikköä ei muuteta metreiksi" would read better as "Tulos jää kilometreiksi, mutta se luetaan metreinä."
+- None.
 
 ## Checked
-- Round 1 fixes verified: the options 10^-2 and 10^0 name the wrong giga (10^10, 10^8) and compute s = 9,4·10^-3 m and 0,94 m; 10^-4 names the km/m mix (9,4·10^-5 km).
-- R1: reference mantissa 9,4 outside 2,5…3,5; R2: 2,5…4,0 GHz gives 0,075…0,12 m, always 10^-1 m.
-- Reasons: s = cf refuted by units (m/s²); 94 mm correct; 9,6·10^8 m about 2,5 times the Moon distance.
-- Level 2: conversion, period 1/f, estimate; solution has the seven steps and symbolic s = c/f first.
-- Options and reasons short; fit 360 px.
-- Set (10 + 9 + 5) meets counts; skimmed, care on the new task.
+- Delta review of fy1-2-L3-04: the text now gives the units of L, g and m, which the dimension analysis needs; solution consistent (a = 1/2, b = -1/2, c = 0, 2,00 s).
+- Two new opt-in hints are graded (write the units, then compare exponents); the second gives c = 0 but leaves a, b and T to the student.
+- Finnish is clear; level 3 still justified (derivation and ratio).
+- figures.json text change: teacher-approved, not re-judged.

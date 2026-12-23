@@ -384,17 +384,13 @@
           "feedback": "The pressure was substituted correctly. When the volume is in cubic metres, the pressure is substituted in pascals, because $1\\,\\text{Pa}\\cdot\\text{m}^3 = 1\\,\\text{J}$ matches the unit of $R$. Kilopascals together with cubic metres would give a result wrong by a factor of a thousand. The error is elsewhere."
         },
         {
-          "text": "The temperature is in degrees Celsius. In kelvins $T = 293.15\\,\\text{K}$, and $n \\approx 0.083\\,\\text{mol}$.",
+          "text": "The temperature is in degrees Celsius.",
           "correct": true,
           "feedback": "Correct. In the equation of state the temperature is always in kelvins: $$\\begin{aligned} n &= 101\\,000\\,\\text{Pa} \\cdot 0.0020\\,\\text{m}^3 \\\\ &/ (8.31\\,\\tfrac{\\text{J}}{\\text{mol}\\cdot\\text{K}} \\cdot 293.15\\,\\text{K}) \\\\ &\\approx 0.083\\,\\text{mol} \\end{aligned}$$. Reasonableness check: a mole takes up about $24\\,\\textsf{l}$ at room temperature, so 2.0 litres contain about $0.08\\,\\text{mol}$."
         },
         {
           "text": "The volume should be substituted in litres, $2.0\\,\\textsf{l}$.",
           "feedback": "The cubic metre is correct: $2.0\\,\\textsf{l} = 0.0020\\,\\text{m}^3$. When the pressure is in pascals, the volume is substituted in cubic metres. Litres would fit only with kilopascals, because $1\\,\\text{kPa}\\cdot\\textsf{l} = 1\\,\\text{J}$. The error is elsewhere."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "Check the reasonableness: a mole of gas takes up about 24 litres at room temperature, so 2.0 litres cannot contain more than a mole. Look at the unit in which the temperature was substituted."
         }
       ],
       "optional": true

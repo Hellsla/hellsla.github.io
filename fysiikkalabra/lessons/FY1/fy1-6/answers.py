@@ -18,7 +18,7 @@ a["fy1-6-L2-02"] = (20 / 5.0) * 5.0 / (40 / 5.0)       # figure fy1-6/two-planet
 a["fy1-6-L2-03"] = 12.0 + g * 1.50                   # speed gain in 1,50 s is g Δt = 14,715 m/s: v₂ = 12,0 + 14,715 = 26,715 m/s -> 26,7 m/s
 a["fy1-6-L2-04"] = (29.3 - 9.7) / (3.0 - 1.0)        # g = Δv / Δt = (29,3 − 9,7) m/s / (3,0 − 1,0) s = 9,8 m/s²
 # Level 3: reasoning or an unfamiliar context
-a["fy1-6-L3-01"] = (g * 1.5) / (g * 1.5)             # vacuum: both bodies have v = g t, so the ratio is 1,0 whatever the masses 0,50 kg and 4,0 kg
+a["fy1-6-L3-01"] = g * 2.0 - g * 1.5                 # vacuum: heavier starts 0,50 s later; v_light = g · 2,0 s, v_heavy = g · 1,5 s, difference 4,905 m/s -> 4,9 m/s
 g_planet = 14.8 / 4.0                                # planet: g = v / t = 14,8 m/s / 4,0 s = 3,70 m/s²
 a["fy1-6-L3-02"] = 30.0 / g_planet                   # t = v / g = 30,0 m/s / 3,70 m/s² = 8,108 s -> 8,1 s
 a["fy1-6-L3-03"] = g * 3.00 - 25.0                   # in vacuum v = 29,43 m/s; measured 25,0 m/s; shortfall 4,43 m/s -> 4,4 m/s
@@ -38,7 +38,7 @@ a["fy1-6-L2-07"] = (v2 - v1) / (0.575 - 0.320)       # g = Δv / Δt = 2,505 / 0
 a["fy1-6-L3-04"] = (g * 0.40 - 1.49) / (g * 0.40) * 100   # filter paper at 0,40 s: model 3,924 m/s vs 1,49 m/s -> 62,0 %
 g5 = (24.5 - 4.9) / (2.65 - 0.65)                    # slope of the readings: 9,8 m/s² (the ratios v/t = 7,5; 8,9; 9,2 are too small because the clock started early)
 a["fy1-6-L3-05"] = 0.65 - 4.9 / g5                   # clock offset t0 = t − v/g = 0,65 s − 0,50 s = 0,15 s
-a["fy1-6-L1-09"] = 1.622 * 3.0                  # MAFY: Moon surface g = 1,622 m/s²; v = g t = 1,622 m/s² · 3,0 s = 4,866 m/s
+a["fy1-6-L1-09"] = 4.0 / 1.622                 # MAFY: Moon surface g = 1,622 m/s²; t = v / g = 4,0 m/s / 1,622 m/s² = 2,466 s -> 2,5 s
 # fy1-6-L1-10 (suuruusluokkatehtävä): viitearvio ja puolustettavat ääripäät (R1, R2)
 import math
 def mant(x): return x / 10 ** math.floor(math.log10(x))

@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a734d296f9991e3e
+CONTENT-HASH: f5a7644602e7ac9a
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- solutions.md fy3-14-L2-04, Substitution — "The expression in the square brackets is ..." refers to brackets that no longer exist now that $K$ is a row of the Formula step. Write "The quantity $K$ is ...".
-- solutions.md fy3-14-L2-04 and the ice-and-water tasks — $K$ and $N$ are auxiliary names with no introduction, and $K$ looks like the kelvin symbol. Add "where $K$ is a shorthand for ..." or use another letter (e.g. $X$).
+- content/en/FY3/fy3-14/exercises/solutions.md:291 — (fy3-14-L3-04) the last term is left as c m ΔT / m with the ice mass uncancelled — write it as c ΔT (c_ice times ΔT_ice).
+- content/en/FY3/fy3-14/exercises/solutions.md:176 — (fy3-14-L3-03, unchanged) the sentences naming the heat terms follow the finished derivation and end without a full stop — move them before the first block and punctuate.
+- content/en/FY3/fy3-14/exercises/exercises.json:339 — (fy3-14-L3-04, pre-existing) 331 from part a) is still within the accepted range for part c) — only a change of measurement data would separate them.
+
 ## Checked
-- The round 1 array numerators are gone: the long numerators are now named quantities ($K$, $N$) and the last row is a short fraction, so no bracket is split across rows.
-- $K = m_\text{w}(T_\text{w} - T) - m_\text{i}T$ and $s m_\text{i} = c_\text{w}K$ are algebraically right; the second task's $N$ includes $-c_\text{i}m_\text{i}\Delta T_\text{i}$ correctly.
-- In the ice-and-water task each balance term is on its own row ($Q_\text{released}$, $Q_\text{absorbed}$), then $N$ collects the known terms, then $T = N/(c_\text{i}(m_\text{i}+m_\text{w}))$.
-- Rows start from the basic balance, symbolic to the end; no number, unit or data changed.
-- Judged from the diff and solutions.md on disk; captures not opened.
+- Delta: the split formula rows are algebraically equivalent to the previous ones and follow step by step; words and values unchanged.
+- L3-04 tolerance 0.02 (as in main): 335 accepted, 373 (forgot the ice warming) rejected.
+- Captures not opened; layout checks at 360 px ok.

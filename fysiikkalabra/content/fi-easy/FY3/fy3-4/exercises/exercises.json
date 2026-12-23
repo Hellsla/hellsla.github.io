@@ -114,7 +114,7 @@
     {
       "id": "fy3-4-L1-09",
       "level": 1,
-      "text": "Tutkimussukellusvene laskeutuu mereen $1{,}0\\,\\text{km}$:n syvyyteen. Veden tiheys on $1000\\,\\text{kg/m}^3$. Oleta, että tiheys on vakio eli ei muutu syvyyden mukana.\n\nMikä seuraavista on suuruusluokaltaan lähinnä hydrostaattista painetta tässä syvyydessä? Suuruusluokka on kymmenpotenssi, joka on lähimpänä lukua.",
+      "text": "Tutkimussukellusvene laskeutuu mereen $1{,}0\\,\\text{km}$:n syvyyteen. Veden tiheys on $1000\\,\\text{kg/m}^3$. Oleta, että tiheys on vakio eli ei muutu syvyyden mukana.\n\nMikä seuraavista on suuruusluokaltaan lähinnä hydrostaattista painetta tässä syvyydessä? Suuruusluokka on kymmenpotenssi. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "concept",
         "reasoning"
@@ -134,7 +134,7 @@
         {
           "text": "$10^{7}\\,\\text{Pa}$",
           "correct": true,
-          "feedback": "Oikein: $\\rho g h \\approx 1000 \\cdot 9{,}81 \\cdot 1000\\,\\text{Pa}$, eli $\\rho g h \\approx 9{,}8 \\cdot 10^{6}\\,\\text{Pa}$. Se on lähinnä kymmenpotenssia $10^{7}$."
+          "feedback": "Oikein: $\\rho g h \\approx 1000 \\cdot 9{,}81 \\cdot 1000\\,\\text{Pa}$, eli $\\rho g h \\approx 9{,}8 \\cdot 10^{6}\\,\\text{Pa}$. Kerroin $9{,}8$ on yli $3$, joten suuruusluokka on $10^{7}\\,\\text{Pa}$."
         },
         {
           "text": "$10^{8}\\,\\text{Pa}$",
@@ -323,7 +323,7 @@
     {
       "id": "fy3-4-L2-09",
       "level": 2,
-      "text": "Ilmakehä painaa jokaista pintaa ilmanpaineella. Kämmen on vaakasuorassa, ja sen pinta-ala on noin $100\\,\\text{cm}^2$. Paine on voima jaettuna pinta-alalla, $p = F/A$. Arvioi ensin päässä, minkä suuruusluokan voimalla ilmakehä painaa kämmenen päältä. Suuruusluokka tarkoittaa lähintä kymmenpotenssia eli lukua $10$, $100$, $1000$ ja niin edelleen.",
+      "text": "Ilmakehä painaa jokaista pintaa ilmanpaineella. Kämmen on vaakasuorassa, ja sen pinta-ala on noin $100\\,\\text{cm}^2$. Paine on voima jaettuna pinta-alalla, $p = F/A$. Arvioi ensin päässä, minkä suuruusluokan voimalla ilmakehä painaa kämmenen päältä. Suuruusluokka on kymmenpotenssi eli luku $10$, $100$, $1000$ ja niin edelleen. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi.",
       "kind": [
         "model",
         "reasoning"

@@ -264,7 +264,7 @@
         "reasoning"
       ],
       "text": "A group is planning an experiment in which the temperature coefficient of the length of steel ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) is measured from a steel tube. At $20\\,{}^\\circ\\text{C}$ the tube is $1.00\\,\\text{m}$ long, and it is heated with steam to $100\\,{}^\\circ\\text{C}$. The group intends to measure the length with a tape measure whose reading accuracy is $0.5\\,\\text{mm}$.\n\na) Calculate how much the tube gets longer.\n\nb) Explain why the tape measure is not suitable for this measurement, and suggest an instrument with which a small change in length can be measured reliably.\n\nc) How long should the steel tube be so that the reading accuracy of the tape measure is at most $5.0\\,\\%$ of the change in length, when the change in temperature is the same? Give the answer in metres.\n\nThe answer field takes the result of part c).",
-      "answer": 10.4,
+      "answer": 10.5,
       "unit": "m",
       "tolerance": 0.03
     },
@@ -328,7 +328,7 @@
         "model",
         "reasoning"
       ],
-      "text": "A steel railway line is $1\\,\\text{km}$ long in all. The temperature difference between a frosty winter day and a hot summer day is about $40\\,\\text{K}$. The change in length is $\\Delta l = \\alpha l_0 \\Delta T$, and for steel $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. First estimate in your head the order of magnitude by which the line lengthens from winter to summer. The order of magnitude means the nearest power of ten.",
+      "text": "A steel railway line is $1\\,\\text{km}$ long in all. The temperature difference between a frosty winter day and a hot summer day is about $40\\,\\text{K}$. The change in length is $\\Delta l = \\alpha l_0 \\Delta T$, and for steel $\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$. First estimate in your head the order of magnitude by which the line lengthens from winter to summer. The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten.",
       "answer": "$10^{0}\\,\\text{m}$",
       "unit": "",
       "tolerance": 0.02,
@@ -364,7 +364,7 @@
         },
         {
           "text": "The change in length depends only on the material, $\\Delta l = \\alpha \\Delta T$, not on the length of the line.",
-          "feedback": "The unit gives it away: $\\tfrac{1}{\\text{K}} \\cdot \\text{K}$ is not a metre."
+          "feedback": "The unit gives it away: $\\tfrac{1}{\\text{K}} \\cdot \\text{K}$ is not a metre. A longer line lengthens more."
         },
         {
           "text": "The temperature difference is converted to kelvins by adding $273$: $\\Delta T = 313\\,\\text{K}$.",
@@ -406,7 +406,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Steel rails ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) that are $25.0\\,\\text{m}$ long are to be installed on a track. The table gives the temperature of the rail at the time of installation and the lowest and highest temperatures of the year (the sun heats the rail hotter than the air). Assume, as is usual with railway rails, that the change in the width of the gap is equal to the change in the length of one rail. The gap must not close in summer, and it must not exceed $30\\,\\text{mm}$ in winter.\n\na) Calculate the smallest installation gap at which the gap does not close.\n\nb) Calculate the greatest installation gap at which the gap does not exceed $30\\,\\text{mm}$ in winter.\n\nc) Justify with a calculation why an installation gap of $15\\,\\text{mm}$ is acceptable when installing at the temperature in the table but not when installing in a winter frost.\n\nThe answer field takes the result of part a) in millimetres.",
+      "text": "Steel rails ($\\alpha = 12 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) that are $25.0\\,\\text{m}$ long are to be installed on a track. The table gives the temperature of the rail at the time of installation and the lowest and highest temperatures of the year (the sun heats the rail hotter than the air). Assume, as is usual with railway rails, that the change in the width of the gap is equal to the change in the length of one rail. The gap must not close in summer, and it must not exceed $30\\,\\text{mm}$ in winter.\n\na) Calculate the smallest installation gap at which the gap does not close.\n\nb) Calculate the greatest installation gap at which the gap does not exceed $30\\,\\text{mm}$ in winter.\n\nc) Justify with a calculation why an installation gap of $15\\,\\text{mm}$ is acceptable when installing at the temperature in the table but not when installing in a winter frost.\n\nThe answer field takes the result of part a) in millimetres to one decimal place.",
       "answer": 13.2,
       "unit": "mm",
       "tolerance": 0.03,

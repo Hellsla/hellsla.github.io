@@ -1,12 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8b4adce2afe51ab5
-SCOPE: delta added-exercise from a14dcf70d249d4ff base 59cea5741c08
+CONTENT-HASH: 0748ed1b3ee565f3
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-- fy3-15-L2-10 — near copy of L2-03 (wood chips, 150 MW, same chain η = P_s/P_o, m = E/H); only the order-of-magnitude form is new. Consider different numbers or a different question (e.g. wagons per day).
+- fy3-15-L2-08 (unchanged): "order of magnitude" is used for the value 500 MW, which by the factor-3 rule has order 10^9 W; ask for the approximate thermal power instead.
+
 ## Checked
-- L2-10: question last, data given, choice plus reasoning; distractors are real errors (hour instead of day, H misread by 10 and 1000, hyötysuhde misplaced) and the numbers check (72 t, 17 000 t, 276 t, 691 t, 1728 t).
-- Solution: principle, P_o = P_s/η, E = P_o t, m = E/H, ranges, rail-wagon sanity check; the wording 'selvästi alle puolen välin' is loose but correct for 1,7.
-- Level 2 fits (three-step chain with day to seconds conversion).
-- Judged from the packet (added exercise, its solution, the set list); captures not opened. Hash unchanged at start and end.
+Delta: only the changed order-of-magnitude justifications (factor-3 rule, B 769) and the text they touch.
+- L2-10: feedback, the "always round up" reason and the solution's Principle and close now give one rule; 1.7 below 3 gives 10^3 t. The earlier Polish on two rules is fixed.
+- No answer is shown before the student commits.
