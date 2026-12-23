@@ -204,3 +204,19 @@ date	lang	id	file	before	after	source
 2026-12-22	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/inquiry.json	fc0bd93794d02a3d	6eff4670840027a0	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
 2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/lesson.md	2bd1b9feeaf9ba85	1a570ab1971bc577	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
 2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/exercises/solutions.md	3bec93777ac40788	a0067c2311a1ffaa	Koordinaattori 2026-12-22 opettajan yövaltuudella B 635, docs/hyvaksynnat.md B 662
+2026-12-23	fi	fy3-7	content/fi/FY3/fy3-7/lesson.md	06affd9b41aef3af	2523d658b8480615	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy3-7	content/en/FY3/fy3-7/figures.json	7c5248b1b50cbe71	b7cad3ae1dd9c167	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy3-7	content/en/FY3/fy3-7/lesson.md	c9efe09b4d19e2d9	215371917a6512b2	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy3-7	content/fi-easy/FY3/fy3-7/figures.json	e4e4b59ada2bb708	b8bfaab167c653f9	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy3-7	content/fi-easy/FY3/fy3-7/lesson.md	6640241a50972072	5c51ed7ae340546e	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi	fy3-11	content/fi/FY3/fy3-11/lesson.md	046dce48903355c5	e6042f7cf1e42fa8	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy3-11	content/en/FY3/fy3-11/lesson.md	b4497c88dff8f4eb	0c38936ce33423f1	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy3-11	content/fi-easy/FY3/fy3-11/lesson.md	8999240502ca3a21	0e15a7ef8d0c6ac8	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi	fy3-14	content/fi/FY3/fy3-14/lesson.md	36f752817070f2e3	950cf98792f83e4b	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy3-14	content/en/FY3/fy3-14/lesson.md	5accdf143b786dc5	0194fccaceb1463a	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy3-14	content/fi-easy/FY3/fy3-14/lesson.md	9f98d27561e7ef49	3d208bbfc1f0ca73	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi	fy3-12	content/fi/FY3/fy3-12/inquiry.json	11ac3fac356a9fee	c043acf91c09e147	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy3-12	content/en/FY3/fy3-12/figures.json	3372b546bd39f90b	69f93134951061e6	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy3-12	content/en/FY3/fy3-12/inquiry.json	04308b58ea8f9531	5229d6ce5d2af9a0	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy3-12	content/fi-easy/FY3/fy3-12/figures.json	f236ea254d867b29	e163d3525cf6db42	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy3-12	content/fi-easy/FY3/fy3-12/inquiry.json	cb46a21c14276933	b64f98f04c146e61	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
