@@ -275,6 +275,8 @@ def validate(folder, inquiry, lesson_md):
             if not isinstance(a.get("locked"), list): errs.append(f"{path}.locked: the parameters held constant (a list, may be empty)")
             elif isinstance(a.get("vary"), str) and a["vary"] in a["locked"]: errs.append(f"{path}.locked: the varied parameter cannot be locked")
             if not isinstance(a.get("measure"), list) or not a["measure"]: errs.append(f"{path}.measure: the simState keys to record")
+            for i, m in enumerate(a["measure"] if isinstance(a.get("measure"), list) else []):
+                if isinstance(m, dict) and "decimals" in m and (type(m["decimals"]) is not int or not 0 <= m["decimals"] <= 6): errs.append(f"{path}.measure[{i}].decimals: how many decimals the table shows (0–6)")
             if "min" in a and (not isinstance(a["min"], int) or a["min"] < 1): errs.append(f"{path}.min: measurements before the linked predictions are revealed")
             for key in ("units", "names"):
                 if key in a and (not isinstance(a[key], dict) or not all(isinstance(v, str) for v in a[key].values())): errs.append(f"{path}.{key}: {{param: text}}")
@@ -486,6 +488,16 @@ def answer_label(unit):
     return T("inquiry.answer_in", unit=unit) if unit.strip() else T("inquiry.answer")
 
 
+INPUTMODE = "decimal"   # the keyboard of a number field; render() sets it for the page
+
+
+def inputmode(inquiry):
+    """An iPhone's decimal pad has no minus sign. When some answer of the inquiry is negative, every number field of it opens
+    the full keyboard: the same for all, so that the keyboard does not give the sign away."""
+    nums = [x for a in inquiry["activities"] for x in (a, a.get("question")) if isinstance(x, dict) and isinstance(x.get("answer"), (int, float))]
+    return "text" if any(x["answer"] < 0 for x in nums) else "decimal"
+
+
 def numeric_html(a, md, aid):
     unit = esc(a.get("unit", ""))
     # a mistake's feedback may carry Markdown (a chapter link "[*…*](fy7-10.html)"): it goes to the page as HTML too
@@ -498,7 +510,7 @@ def numeric_html(a, md, aid):
     st = answers_shown.step(shown, a["answer"]) if shown else None    # one unit in the shown answer's last digit; the check allows half of it (lesson.js part 1)
     return (f'<div class="numeric">{task_text(inline(md, a["prompt"]), pid=f"{aid}-q")}{fig_of(a)}'
             f'<form class="check" data-answer="{a["answer"]}" data-tol="{a.get("tolerance", 0.02)}" data-unit="{unit}"' + (f' data-step="{st:g}"' if st else "") + (' data-exact="1"' if a.get("exact") else "") + f' data-mistakes=\'{mistakes}\' novalidate>'
-            f'<input type="text" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-label="{esc(answer_label(a.get("unit", "")))}" aria-describedby="{esc(aid)}-q" placeholder="?">'
+            f'<input type="text" inputmode="{INPUTMODE}" autocomplete="off" enterkeyhint="done" aria-label="{esc(answer_label(a.get("unit", "")))}" aria-describedby="{esc(aid)}-q" placeholder="?">'
             + (f'<span class="unit">{unit}</span>' if unit else "") + f'<button type="submit">{T("lesson.check")}</button><output aria-live="polite"></output></form>'
             f'{hints_html([md(mathlayout.display_chains(h)) for h in a.get("hints", [])])}{sol}</div>')
 
@@ -578,6 +590,8 @@ def experiment_html(a, md, lid):
     vary_plain = plain_label(names.get(a["vary"], a["vary"]) + (f" ({units[a['vary']]})" if units.get(a["vary"]) else ""))
     cols = "".join(f'<th data-plain="{esc(plain_label(l))}">{tex_name(l)}</th>' for l in labels)   # data-plain: the heading in the exported table
     measure = json.dumps([m["key"] if isinstance(m, dict) else m for m in a["measure"]])
+    places = {m["key"]: m["decimals"] for m in a["measure"] if isinstance(m, dict) and "decimals" in m}
+    places_attr = f" data-decimals='{esc(json.dumps(places))}'" if places else ""
     pr, predict, result = a.get("predict"), "", ""
     if pr:   # the numeric prediction (work queue 53.1; inquiry.js part 3d): asked before the first measurement, compared under the table
         pid, pu = f'{a["id"]}-pq', pr.get("unit", "")
@@ -585,7 +599,7 @@ def experiment_html(a, md, lid):
                    + (f' data-at=\'{esc(json.dumps(pr["at"]))}\'' if pr.get("at") else "") + (' data-hide="1"' if pr.get("hide") else "") + ' novalidate>'
                    f'<div class="exp-predict-q" id="{esc(pid)}">{md(pr["prompt"])}</div>'
                    f'<div class="exp-predict-row"><label for="{esc(pid)}-in">{T("inquiry.predict_label")}</label>'
-                   f'<input type="text" id="{esc(pid)}-in" inputmode="decimal" autocomplete="off" enterkeyhint="done" aria-describedby="{esc(pid)}" placeholder="?">'
+                   f'<input type="text" id="{esc(pid)}-in" inputmode="{INPUTMODE}" autocomplete="off" enterkeyhint="done" aria-describedby="{esc(pid)}" placeholder="?">'
                    + (f'<span class="unit">{esc(pu)}</span>' if pu else "") + f'<button type="submit">{T("inquiry.predict_commit")}</button></div>'
                    f'<output aria-live="polite"></output></form>')
         result = '<p class="exp-predict-result" role="status" aria-live="polite" hidden></p>'
@@ -595,7 +609,7 @@ def experiment_html(a, md, lid):
         export_btn = f'<button type="button" class="exp-export exp-icon" aria-label="{esc(T("inquiry.exp_csv"))}" title="{esc(T("inquiry.exp_csv"))}" disabled>{ICON_EXPORT}</button>'
         export_attr = f' data-export=\'{esc(json.dumps(a["export"], ensure_ascii=False))}\''
     return (f'<div class="experiment" data-initial=\'{esc(json.dumps(a["initial"]))}\' data-locked=\'{esc(json.dumps(a["locked"]))}\' '
-            f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\' data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
+            f'data-vary="{esc(a["vary"])}" data-vary-name="{nm(a["vary"])}" data-locked-names=\'{esc(json.dumps([_h.unescape(tex_name(names.get(k, k))) for k in a["locked"]], ensure_ascii=False))}\' data-measure=\'{esc(measure)}\'{places_attr} data-min="{a.get("min", 2)}"' + export_attr + (f' data-words=\'{esc(json.dumps(words, ensure_ascii=False))}\'' if words else "") + '>'
             f'<div class="intro">{md(a["intro"])}</div>'
             f'<dl class="exp-setup"><div><dt>{T("inquiry.setup").rstrip(":")}</dt><dd>{init}</dd></div>'
             f'<div><dt>{T("inquiry.locked").rstrip(":")}</dt><dd>{locked}</dd></div>'
@@ -954,6 +968,7 @@ def render(folder, inquiry, parts, md):
     when closed; a theory figure beside its paragraph (build.py fig_rows); each CARD_TYPES task as one .task-card that
     holds its heading, instructions, answers and feedback (the three levels of the page: stage, task, what is inside a
     task; teacher's brief 2026-10-27)."""
+    global INPUTMODE; INPUTMODE = inputmode(inquiry)
     lid = folder.name
     acts = inquiry["activities"]
     by_stage = {s: [] for s in STAGE_IDS}

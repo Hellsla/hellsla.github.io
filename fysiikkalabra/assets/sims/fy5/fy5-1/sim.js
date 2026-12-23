@@ -90,7 +90,7 @@ new p5((p) => {
   };
 
   function publish(m, labs) {
-    window.simState = { F: m.F, d: m.d, alpha: m.al, r: m.r, M: m.M, mutteri: m.nut, M0: m.M0, avautuu: m.opens ? 1 : 0, tulos,
+    window.simState = { F: m.F, d: m.d, alpha: m.al, r: m.r, M: m.M, mutteri: m.nut, M0: m.M0, avautuu: m.opens ? 1 : 0, tulos, pending: tulos === null ? ['tulos'] : [],
                         yrityksia: points.length, phi, varsi: cbArm.checked(), animating: !!anim, narrow, labels: labs };
   }
 

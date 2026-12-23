@@ -34,15 +34,18 @@
   const key = (id) => 'fl:' + (location.pathname.split('/').pop().replace(/^([\w-]+)$/, '$1.html')) + ':' + id;
   const store = { get(id) { try { return JSON.parse(localStorage.getItem(key(id))); } catch (e) { return null; } },
                   set(id, v) { try { localStorage.setItem(key(id), JSON.stringify(v)); } catch (e) { /* private mode, blocked storage */ } } };
-  const fi = (x) => {
+  // d: decimals of the experiment's own ("decimals" of a measured key), else three significant digits. A reading under a
+  // millionth is a calculation's rounding noise (3,91e−7 m/s after a collision), so it is written as 0.
+  const fi = (x, d) => {
     if (typeof x !== 'number' || !Number.isFinite(x)) return String(x);
-    const a = Math.abs(x), s = a >= 100 ? x.toFixed(0) : a >= 10 ? x.toFixed(1) : a >= 1 ? x.toFixed(2) : x.toPrecision(3);
+    if (Math.abs(x) < 1e-6) x = 0;
+    const a = Math.abs(x), s = d != null ? x.toFixed(d).replace(/^-(0(?:\.0+)?)$/, '$1') : a >= 100 ? x.toFixed(0) : a >= 10 ? x.toFixed(1) : a >= 1 ? x.toFixed(2) : x.toPrecision(3);
     return s.replace('.', (L10N.format || {}).decimal || ',').replace('-', '−');
   };
   // a value with its unit as maths (teacher 2026-10-28, "kaikki LaTeXilla"): 1,0 s -> $1{,}0\,\text{s}$
-  const fiTex = (x, u) => {
+  const fiTex = (x, u, d) => {
     if (typeof x !== 'number' || !Number.isFinite(x)) return String(x);
-    const n = fi(x).replace(/,/g, '{,}').replace('−', '-');
+    const n = fi(x, d).replace(/,/g, '{,}').replace('−', '-');
     return '$' + n + (u ? '\\,' + unitTex(u) : '') + '$';
   };
   const unitTex = (u) => (u === '%' ? '\\%' : '\\text{' + u.replace(/·/g, '}\\cdot\\text{') + '}');   // J/(kg·K): KaTeX has no · inside \text
@@ -55,9 +58,9 @@
   // every language (a Finnish spreadsheet reads them as numbers), TSV for the clipboard (Lataa CSV dropped, teacher 2026-11-04).
   const pageId = (location.pathname.split('/').pop() || 'index').replace(/\.html?$/, '');
   const attr = (t) => String(t).replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
-  const cell = (raw, shownAs) => {     // a measured value as a spreadsheet takes it: 1,25 and -0,500, a word as a word
+  const cell = (raw, shownAs, d) => {     // a measured value as a spreadsheet takes it: 1,25 and -0,500, a word as a word
     if (raw == null && shownAs == null) return '';
-    if (typeof raw === 'number') return fi(raw).replace('.', ',').replace('−', '-');
+    if (typeof raw === 'number') return fi(raw, d).replace('.', ',').replace('−', '-');
     if (/^-?\d+(?:\.\d+)?$/.test(String(raw))) return String(raw).replace('.', ',');   // a select's number ("0.5")
     return String(shownAs).replace(/\\text\{([^{}]*)\}/g, '$1').replace(/\{,\}/g, ',').replace(/\\[,;: ]/g, ' ').replace(/[${}]/g, '').trim();   // a name in words, maths unwrapped
   };
@@ -148,6 +151,7 @@
       if (reveal) {
         radios.forEach((r) => { r.disabled = true; });
         btn.hidden = true;
+        out.textContent = ''; delete out.dataset.state;                 // "Valitse ensin vaihtoehto." of an earlier press
         if ((measured[reveal] || 0) >= min) { show(i); if (pending) pending.hidden = true; }
         else if (pending) { pending.hidden = false; if (!silent) pending.focus?.(); }
       } else show(i);
@@ -341,6 +345,7 @@
       try { if (text) localStorage.setItem(skey, text); else localStorage.removeItem(skey); kept = text; } catch (e) { kept = undefined; /* private mode, blocked storage */ }
     };
     let rows = [], armed = false;
+    let places = {}; try { places = JSON.parse(ex.dataset.decimals || '{}'); } catch (e) { places = {}; }   // {key: decimals}
     // 3d. the numeric prediction (work queue 53.1, form.exp-predict): one number for one measured key, written and locked
     // before the first measurement. "Kirjaa mittaus" waits for it; the measurement made at the predicted setting (data-at,
     // else the first one) is compared with it under the table. Locked once, kept in localStorage like a committed choice;
@@ -357,7 +362,7 @@
       if (!P || !presult) return;
       const row = P.value === null ? null : rows.find((r) => typeof r[P.key] === 'number' && Number.isFinite(r[P.key]) && (!P.at || String(r.vary) === String(P.at[vary])));
       if (!row) { presult.hidden = true; presult.textContent = ''; delete presult.dataset.state; return; }
-      const shown = fi(row[P.key]), sNum = Number(shown.replace(dec, '.').replace('−', '-')), dp = Math.max(decimals(P.text), decimals(shown));
+      const shown = fi(row[P.key], places[P.key]), sNum = Number(shown.replace(dec, '.').replace('−', '-')), dp = Math.max(decimals(P.text), decimals(shown));
       const close = Math.abs(P.value - row[P.key]) <= Math.max(P.tol * Math.abs(row[P.key]), P.abs);
       presult.textContent = msg('predict_result', { p: numTex(P.text, P.unit), s: numTex(shown, P.unit), d: numTex(Math.abs(P.value - sNum).toFixed(dp).replace('.', dec), P.unit) }) + ' ' + msg(close ? 'predict_close' : 'predict_far');
       presult.dataset.state = close ? 'close' : 'far'; presult.hidden = false; typeset(presult);
@@ -382,11 +387,11 @@
     };
     whenAdapter((A) => {
       const unit = (k) => (A && A.params && A.params[k] && A.params[k].unit ? A.params[k].unit : '');
-      const td = (x, u, k, raw) => (x == null ? '<td data-plain="–" data-value="">–</td>'   // no value to measure (the ray does not leave the prism, fy7-11): a dash, never the word "null"
+      const td = (x, u, k, raw, d) => (x == null ? '<td data-plain="–" data-value="">–</td>'   // no value to measure (the ray does not leave the prism, fy7-11): a dash, never the word "null"
         : words[k] && String(x) in words[k] ? `<td data-plain="${attr(cell('', words[k][String(x)]))}" data-value="${attr(cell(x, words[k][String(x)]))}">${words[k][String(x)]}</td>`   // a select's value or a switch in words ("values" of the experiment)
-        : `<td data-plain="${fi(x)}${u ? ' ' + u : ''}" data-value="${attr(cell(raw === undefined ? x : raw, x))}">${fiTex(x, u)}</td>`);   // plain text for the notes, the bare number for the export
+        : `<td data-plain="${fi(x, d)}${u ? ' ' + u : ''}" data-value="${attr(cell(raw === undefined ? x : raw, x, d))}">${fiTex(x, u, d)}</td>`);   // plain text for the notes, the bare number for the export
       const shown = (x) => (typeof x === 'string' && !(words[vary] && x in words[vary]) && typeof window.__v === 'function' ? window.__v(x) : x);   // a body or material named in the page's language (sim "values")
-      const rowEl = (r) => { const tr = document.createElement('tr'); tr.innerHTML = td(shown(r.vary), unit(vary), vary, r.vary) + measure.map((k) => td(r[k], unit(k), k)).join(''); return tr; };
+      const rowEl = (r) => { const tr = document.createElement('tr'); tr.innerHTML = td(shown(r.vary), unit(vary), vary, r.vary) + measure.map((k) => td(r[k], unit(k), k, undefined, places[k])).join(''); return tr; };
       const changed = () => {
         if (copyBtn) copyBtn.disabled = !rows.length;
         if (csvBtn) csvBtn.disabled = !rows.length;
@@ -482,6 +487,9 @@
         if (!predicted()) { say(msg('predict_first')); return; }
         const S = A.get() || {};
         if (!(vary in S) || measure.some((k) => !(k in S))) { say(msg('exp_no_value')); return; }
+        // a measurement not made yet: the sim names the readings that wait for a run (simState.pending); a run's end result is
+        // null until the run has ended. In a sim without a run null is itself a result (fy7-11), and 0 always is.
+        if (measure.some((k) => (S.pending || []).includes(k) || (S[k] == null && 'running' in S && !S.done))) { say(msg('exp_no_value')); return; }
         if (P && !(typeof S[P.key] === 'number' && Number.isFinite(S[P.key]))) { say(msg('exp_no_value')); return; }   // the predicted reading does not exist yet (the run has not ended)
         const row = { vary: S[vary] };
         measure.forEach((k) => { row[k] = S[k]; });
