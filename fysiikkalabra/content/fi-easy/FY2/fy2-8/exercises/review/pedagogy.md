@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: bfd28f0c6d0b3ba4
+CONTENT-HASH: 42a77088bc789899
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:384 — 'tarvittaisiin kaikki vuodet, jotka sivu näyttää' — 'tarvittaisiin kaikkien sivulla näkyvien vuosien luvut.'
+- none
 
 ## Checked
-- Perustelut ovat nyt rinnakkaisia: jokainen kuvaa laskutoimituksen, joten oikea ei erotu.
-- Jokaisessa häiritsijässä on yksi virhe, ja palaute sopii siihen.
+- L2-11 Periaate: the doubled 'sama' is gone; it now says the energy is the same at all three moments, so only e changes the emission. Correct reasoning, nothing disclosed beyond the solution.

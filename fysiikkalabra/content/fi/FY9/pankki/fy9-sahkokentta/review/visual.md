@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ee1670c952bb84c5
+CONTENT-HASH: 62e845ff956f6783
 
 Kierros 1. Yksikkö fy9-sahkokentta, 28 tehtävää, fi, fi-easy ja en; sivua ei ole, joten arvioitiin lähdeteksti ja 15 viitattua kuvaa (13 eri kuvaa; renderöity `figcat.py render`, katsottu Chromella ilman sivuston CSS:ää ja KaTeXia, joten kaavioiden johdot ja LaTeX-nimiöt eivät näy oikein, ja ne arvioitiin kuvausten perusteella). Skriptillä kaikissa kolmessa kielessä: `$`-parit parilliset, ei ohjausmerkkejä, `\text` ehjä, ei paljaita yksiköitä, ei `×`, desimaalipilkku fi/fi-easy ja piste en. Luvut, vastaukset, oikeat vaihtoehdot ja virhearvot täsmäävät kolmen kielen välillä. Kuvien luvut täsmäävät kysymyksiin (p-3, p-6, p-8, p-11, p-14, p-18, p-22, p-23, p-24, p-25, p-26), eikä yksikään kuva paljasta vastausta.
 
@@ -19,3 +19,5 @@ Kierros 2. Tarkistettu diff `HEAD~1` kaikissa kolmessa kielessä ja skriptillä 
 Kierros 3. Diff HEAD~1 on vain p-19:n ratkaisun `\text{N·m}^2` -> `\text{N} \cdot \text{m}^2` (fi, fi-easy, en); mikään muu ei muuttunut. Kaikki 854 `$...$`-lauseketta kolmessa kielessä renderöityvät sivuston omalla KaTeXilla (strict, throwOnError) ilman virheitä. Blocking: ei ole; p-19:n Minor on korjattu.
 
 Scores: illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+
+Delta 2026-12-23 (S1/F1). Tarkistettu `git diff origin/main -- content`: vain fi p-24:n ratkaisun viimeinen virke. "Pudonneen johdon luota poistutaan pienin askelin tai tasajalkaa hyppien, jalat yhdessä" on kieliopillisesti ja välimerkeiltään kunnossa, ja "poistutaan" korjaa aiemman "lähestytään". Termit ovat luontevia, `$`-parit parilliset, $50\,\text{mA}$ oikein ladottu, JSON ehjä, eikä muutaman sanan lisäys tekstikappaleessa vaikuta asetteluun (kuvia, kaavoja ja asetteluelementtejä ei muutettu). Blocking: ei ole. Minor: "tasajalkaa" sisältää jo sen, että jalat ovat yhdessä; loppu voisi olla "pienin askelin jalat yhdessä tai tasajalkaa hyppien". Kuvakaappauksia ei otettu (pelkkä tekstimuutos, sivua ei rakennettu).

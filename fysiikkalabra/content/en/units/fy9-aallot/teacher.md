@@ -18,7 +18,7 @@ The Predict questions are a diagnostic test, not a grade. Each question matches 
 - Question 5: the sound level of two equally loud sources (chapter *Intensity and the decibel scale*).
 - Question 6: the Doppler effect from a passing source (chapter *Sound as a wave: pitch, timbre and the Doppler effect*).
 
-If more than a third of the group answers question 5 wrongly (a typical answer is $160\,\text{dB}$), show on the board that the intensities are added and that twice the intensity raises the level by only $10\,\text{dB} \cdot \lg 2 \approx 3\,\text{dB}$. The Apply multiple-choice question *Justified claim: two machines* returns to the same mistake. The mistakes in question 3 ("the frequency changes in water") are returned to in the Investigate task and in the answer to Reflect.
+If more than a third of the group answers question 5 wrongly (a typical answer is $160\,\text{dB}$), show on the board that the intensities are added and that twice the intensity raises the level by only $10\,\text{dB} \cdot \lg 2 \approx 3\,\text{dB}$. The Apply multiple-choice question *Justified claim: two machines* returns to the same mistake. The mistakes in question 3 ("the frequency changes in water") are returned to in the answer to Reflect.
 
 ## Pair work
 - Investigate: one partner studies the frequency series of tube A, the other that of tube B; they compare the ratios and calculate the speed of sound from each.

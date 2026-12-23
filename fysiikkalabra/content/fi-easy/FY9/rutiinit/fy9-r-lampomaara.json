@@ -1,0 +1,83 @@
+{
+ "v": 1,
+ "nimi": "Lämpömäärä ja lämpötilan muutos",
+ "variantit": {
+  "lampomaara-kj": {
+   "tilanne": {
+    "kupari": "Kuparikappaleen massa on ${{m}}\\,\\text{kg}$ ja sen lämpötila nousee ${{dT}}\\,\\text{K}$. Kuparin ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+    "alumiini": "Alumiinilevyn massa on ${{m}}\\,\\text{kg}$ ja sen lämpötila nousee ${{dT}}\\,\\text{K}$. Alumiinin ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+    "rauta": "Rautapadan massa on ${{m}}\\,\\text{kg}$ ja sen lämpötila nousee ${{dT}}\\,\\text{K}$. Raudan ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Laske kappaleeseen siirtyvä lämpömäärä yksikössä $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $c={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{kg}$, $\\Delta T={{dT}}\\,\\text{K}$. Kysytty: lämpömäärä $Q$ yksikössä $\\text{kJ}$.",
+    "**Periaate.** Kappaleeseen siirtyvä lämpömäärä on sitä suurempi, mitä suurempi massa on ja mitä enemmän lämpötila muuttuu. Ominaislämpökapasiteetti $c$ kertoo, paljonko lämpömäärää tarvitaan, kun yksi kilogramma lämpenee yhden kelvinin.",
+    "**Kaava.** $Q=cm\\Delta T$",
+    "**Muunnokset.** Ominaislämpökapasiteetti on yksikössä $\\text{J}/(\\text{kg}\\cdot\\text{K})$, joten tulos tulee jouleina. Vastaus kysytään kilojouleina: $1\\,\\text{kJ}=1000\\,\\text{J}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
+    "**Laskeminen.** $Q={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot{{m}}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}={{c}}\\cdot{{m}}\\cdot{{dT}}\\,\\text{J}=\\dfrac{ {{c}}\\cdot{{m}}\\cdot{{dT}} }{1000}\\,\\text{kJ}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{kJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: yhden kilogramman lämmittäminen yhdellä kelvinillä vaatii $ {{c}}\\,\\text{J}$. Kun massa ja lämpötilan muutos ovat ${{m}}\\,\\text{kg}$ ja ${{dT}}\\,\\text{K}$, lämpömäärä on tämän monikerta, ja kilojouleina luku on tuhannesosa joulejen luvusta."
+   ]
+  },
+  "lampomaara-vesi-g": {
+   "tilanne": {
+    "tee": "Kuumaan teehen käytetään vettä, jonka massa on ${{m}}\\,\\text{g}$. Veden lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "kylpy": "Pesuvadissa on vettä, jonka massa on ${{m}}\\,\\text{g}$. Vettä lämmitetään niin, että sen lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "keitto": "Kattilassa keitetään vettä, jonka massa on ${{m}}\\,\\text{g}$. Veden lämpötila nousee ${{dT}}\\,\\text{K}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Laske veteen siirtyvä lämpömäärä yksikössä $\\text{kJ}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{g}$, $\\Delta T={{dT}}\\,\\text{K}$. Kysytty: lämpömäärä $Q$ yksikössä $\\text{kJ}$.",
+    "**Periaate.** Kappaleeseen siirtyvä lämpömäärä on sitä suurempi, mitä suurempi massa on ja mitä enemmän lämpötila muuttuu. Ominaislämpökapasiteetti $c$ kertoo, paljonko lämpömäärää tarvitaan, kun yksi kilogramma lämpenee yhden kelvinin.",
+    "**Kaava.** $Q=cm\\Delta T$",
+    "**Muunnokset.** Kaavan massa pitää olla kilogrammoina, koska $c$ on yksikössä $\\text{kJ}/(\\text{kg}\\cdot\\text{K})$: $1\\,\\text{g}=\\dfrac{1}{1000}\\,\\text{kg}$, joten $m=\\dfrac{ {{m}} }{1000}\\,\\text{kg}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
+    "**Laskeminen.** $Q={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot\\dfrac{ {{m}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$",
+    "**Vastaus.** $Q={{a}}\\,\\text{kJ}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: vettä on alle kilogramma, ja yhden kilogramman lämmittäminen yhdellä kelvinillä vaatii $ {{c}}\\,\\text{kJ}$. Lämpömäärän pitää siis olla pienempi kuin $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot1\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}$."
+   ]
+  },
+  "lampomaara-dt": {
+   "tilanne": {
+    "kupari": "Kuparikappaleen massa on ${{m}}\\,\\text{kg}$. Siihen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$. Kuparin ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+    "alumiini": "Alumiinikattilan massa on ${{m}}\\,\\text{kg}$. Siihen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$. Alumiinin ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$.",
+    "rauta": "Valurautapannun massa on ${{m}}\\,\\text{kg}$. Siihen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$. Raudan ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Laske kappaleen lämpötilan muutos yksikössä $\\text{K}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{Q}}\\,\\text{kJ}$, $c={{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$, $m={{m}}\\,\\text{kg}$. Kysytty: lämpötilan muutos $\\Delta T$ yksikössä $\\text{K}$.",
+    "**Periaate.** Kappaleeseen siirtyvä lämpömäärä on sitä suurempi, mitä suurempi massa on ja mitä enemmän lämpötila muuttuu. Ominaislämpökapasiteetti $c$ kertoo, paljonko lämpömäärää tarvitaan, kun yksi kilogramma lämpenee yhden kelvinin.",
+    "**Kaava.** $Q=cm\\Delta T\\;\\Rightarrow\\;\\Delta T=\\dfrac{Q}{cm}$",
+    "**Muunnokset.** $c$ on jouleina, joten lämpömäärä muunnetaan jouleiksi: $1\\,\\text{kJ}=1000\\,\\text{J}$, joten $Q={{Q}}\\cdot1000\\,\\text{J}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
+    "**Laskeminen.** $\\Delta T=\\dfrac{ {{Q}}\\cdot1000\\,\\text{J} }{ {{c}}\\,\\dfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}\\cdot{{m}}\\,\\text{kg} }$",
+    "**Vastaus.** $\\Delta T={{a}}\\,\\text{K}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: kun $\\Delta T={{a}}\\,\\text{K}$, takaisin laskettu lämpömäärä $cm\\Delta T={{c}}\\cdot{{m}}\\cdot{{a}}\\,\\text{J}$ on noin ${{Q}}\\cdot1000\\,\\text{J}$. Lämpötila ei myöskään nouse tuhansia asteita, joten luku on uskottava."
+   ]
+  },
+  "lampomaara-m": {
+   "tilanne": {
+    "kahvi": "Kahvinkeittimessä vesi lämpenee ${{dT}}\\,\\text{K}$, ja siihen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "kattila": "Kattilassa vesi lämpenee ${{dT}}\\,\\text{K}$, ja siihen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$.",
+    "pesu": "Pesuvesi lämpenee ${{dT}}\\,\\text{K}$, ja siihen siirtyy lämpömäärä ${{Q}}\\,\\text{kJ}$. Veden ominaislämpökapasiteetti on $ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$."
+   },
+   "kysymys": "Laske veden massa yksikössä $\\text{g}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $Q={{Q}}\\,\\text{kJ}$, $c={{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}$, $\\Delta T={{dT}}\\,\\text{K}$. Kysytty: massa $m$ yksikössä $\\text{g}$.",
+    "**Periaate.** Kappaleeseen siirtyvä lämpömäärä on sitä suurempi, mitä suurempi massa on ja mitä enemmän lämpötila muuttuu. Ominaislämpökapasiteetti $c$ kertoo, paljonko lämpömäärää tarvitaan, kun yksi kilogramma lämpenee yhden kelvinin.",
+    "**Kaava.** $Q=cm\\Delta T\\;\\Rightarrow\\;m=\\dfrac{Q}{c\\Delta T}$",
+    "**Muunnokset.** Lämpömäärä ja $c$ ovat kilojouleina, joten ne supistuvat, ja massa tulee kilogrammoina. Vastaus kysytään grammoina: $1\\,\\text{kg}=1000\\,\\text{g}$. Lämpötilan muutos $\\Delta T$ on sama kelvineinä ja celsiusasteina.",
+    "**Laskeminen.** $m=\\dfrac{ {{Q}}\\,\\text{kJ} }{ {{c}}\\,\\dfrac{\\text{kJ}}{\\text{kg}\\cdot\\text{K}}\\cdot{{dT}}\\,\\text{K} }=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\,\\text{kg}=\\dfrac{ {{Q}} }{ {{c}}\\cdot{{dT}} }\\cdot1000\\,\\text{g}$",
+    "**Vastaus.** $m={{a}}\\,\\text{g}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: $ {{a}}\\,\\text{g}$ on alle kilogramma vettä, mikä sopii kotitalouden astiaan. Takaisin laskettuna $cm\\Delta T={{c}}\\,\\text{kJ}/(\\text{kg}\\cdot\\text{K})\\cdot\\dfrac{ {{a}} }{1000}\\,\\text{kg}\\cdot{{dT}}\\,\\text{K}\\approx{{Q}}\\,\\text{kJ}$."
+   ]
+  }
+ },
+ "virheet": {
+  "lampomaara-kj-ei-kilo": "Tulos on joulejen luku. $cm\\Delta T$ on jouleina, kun $c$ on yksikössä $\\text{J}/(\\text{kg}\\cdot\\text{K})$. Kilojouleiksi muutat jakamalla luvulla $1000$.",
+  "lampomaara-kj-kerroin-vaarin": "Kerroin $1000$ meni väärin päin. Joulet muutetaan kilojouleiksi jakamalla luvulla $1000$, ei kertomalla.",
+  "lampomaara-vesi-g-ei-kilo": "Massa on vielä grammoina. Kun $c$ on yksikössä $\\text{kJ}/(\\text{kg}\\cdot\\text{K})$, massa muutetaan kilogrammoiksi jakamalla luvulla $1000$.",
+  "lampomaara-vesi-g-kerroin-vaarin": "Kerroin $1000$ meni väärin päin. Grammat muutetaan kilogrammoiksi jakamalla luvulla $1000$, ei kertomalla.",
+  "lampomaara-dt-ei-kilo": "Lämpömäärä on vielä kilojouleina. Kun $c$ on yksikössä $\\text{J}/(\\text{kg}\\cdot\\text{K})$, lämpömäärä muutetaan jouleiksi kertomalla luvulla $1000$.",
+  "lampomaara-m-ei-grammoja": "Tulos on kilogrammoina. Vastaus kysytään grammoina, joten luku kerrotaan luvulla $1000$: $1\\,\\text{kg}=1000\\,\\text{g}$.",
+  "lampomaara-m-kaanteinen": "Suhde on väärin päin. Massa on lämpömäärä jaettuna tulolla $c\\Delta T$: $m=Q/(c\\Delta T)$."
+ }
+}

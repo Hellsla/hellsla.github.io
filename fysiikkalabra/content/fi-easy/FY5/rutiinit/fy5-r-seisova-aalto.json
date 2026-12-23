@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "nimi": "Seisova aalto kielessä",
+ "variantit": {
+  "kupua2": {
+   "tilanne": {
+    "*": "Kieli on kiinni molemmista päistä. Sen pituus on ${{L}}\\,\\text{m}$. Aalto etenee kielessä nopeudella ${{v}}\\,\\text{m/s}$. Kieli värähtelee kuten kuvassa."
+   },
+   "kysymys": "Mikä on värähtelyn taajuus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Kuvassa on kaksi kupua (leveää kohtaa). Yksi kupu on puoli aallonpituutta. Kielen päät pysyvät paikallaan.",
+    "**Kaava.** $L=2\\cdot\\dfrac{\\lambda}{2}$, $f=\\dfrac{v}{\\lambda}$, $f=\\dfrac{v}{L}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f=\\dfrac{ {{v}}\\,\\text{m/s} }{ {{L}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Taajuus on kaksinkertainen perustaajuuteen $v/(2L)$ verrattuna. Perustaajuus on matalin taajuus."
+   ],
+   "kuva_alt": "Kuvassa on kieli, jonka pituus on L. Siinä on kaksi kupua."
+  },
+  "kupua3": {
+   "tilanne": {
+    "*": "Kieli on kiinni molemmista päistä. Sen pituus on ${{L}}\\,\\text{m}$. Aalto etenee kielessä nopeudella ${{v}}\\,\\text{m/s}$. Kieli värähtelee kuten kuvassa."
+   },
+   "kysymys": "Mikä on värähtelyn taajuus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Kuvassa on kolme kupua (leveää kohtaa). Yksi kupu on puoli aallonpituutta. Kielen päät pysyvät paikallaan.",
+    "**Kaava.** $L=3\\cdot\\dfrac{\\lambda}{2}$, $f=\\dfrac{v}{\\lambda}$, $f=\\dfrac{3v}{2L}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f=\\dfrac{3\\cdot{{v}}\\,\\text{m/s} }{2\\cdot{{L}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Taajuus on kolminkertainen perustaajuuteen $v/(2L)$ verrattuna. Perustaajuus on matalin taajuus."
+   ],
+   "kuva_alt": "Kuvassa on kieli, jonka pituus on L. Siinä on kolme kupua."
+  },
+  "kupua4": {
+   "tilanne": {
+    "*": "Kieli on kiinni molemmista päistä. Sen pituus on ${{L}}\\,\\text{m}$. Aalto etenee kielessä nopeudella ${{v}}\\,\\text{m/s}$. Kieli värähtelee kuten kuvassa."
+   },
+   "kysymys": "Mikä on värähtelyn taajuus?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $L={{L}}\\,\\text{m}$, $v={{v}}\\,\\text{m/s}$. Kysytty: taajuus $f$",
+    "**Periaate.** Kuvassa on neljä kupua (leveää kohtaa). Yksi kupu on puoli aallonpituutta. Kielen päät pysyvät paikallaan.",
+    "**Kaava.** $L=4\\cdot\\dfrac{\\lambda}{2}$, $f=\\dfrac{v}{\\lambda}$, $f=\\dfrac{2v}{L}$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f=\\dfrac{2\\cdot{{v}}\\,\\text{m/s} }{ {{L}}\\,\\text{m} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Taajuus on nelinkertainen perustaajuuteen $v/(2L)$ verrattuna. Perustaajuus on matalin taajuus."
+   ],
+   "kuva_alt": "Kuvassa on kieli, jonka pituus on L. Siinä on neljä kupua."
+  }
+ },
+ "virheet": {
+  "perustaajuus": "Laskit matalimman taajuuden. Laske kuvasta, montako kupua kielessä on.",
+  "lambda": "Yksi kupu on vain puoli aallonpituutta."
+ }
+}

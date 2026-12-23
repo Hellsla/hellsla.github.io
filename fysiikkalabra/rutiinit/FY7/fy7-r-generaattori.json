@@ -1,0 +1,239 @@
+{
+ "v": 1,
+ "id": "fy7-r-generaattori",
+ "kurssi": "FY7",
+ "luvut": [
+  "fy7-7"
+ ],
+ "taito": "generaattorin-jannite",
+ "siemen": 20261708,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "huippu",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "B": {
+     "yksikko": "T",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    },
+    "f": {
+     "yksikko": "Hz",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "voimala",
+     "alue": {
+      "N": [
+       "101",
+       "499"
+      ],
+      "B": [
+       "0.0500",
+       "0.500"
+      ],
+      "A": [
+       "50.0",
+       "400"
+      ],
+      "f": [
+       "10.0",
+       "60.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N * B * A * 2 * 3.14159265358979 * f",
+    "yksikko": "V",
+    "sn": [
+     "N",
+     "B",
+     "A",
+     "f"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 400",
+    "vastaus > 2"
+   ],
+   "virheet": [
+    {
+     "id": "huippu-2pi",
+     "kaava": "N * B * A * f / 10000"
+    },
+    {
+     "id": "huippu-cm2",
+     "kaava": "N * B * A * 2 * 3.14159265358979 * f"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-7-generator.webp"
+  },
+  {
+   "id": "tehollinen",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "N": {
+     "yksikko": "m/m",
+     "sn": 3
+    },
+    "B": {
+     "yksikko": "T",
+     "sn": 3
+    },
+    "A": {
+     "yksikko": "cm^2",
+     "sn": 3
+    },
+    "f": {
+     "yksikko": "Hz",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "voimala",
+     "alue": {
+      "N": [
+       "101",
+       "499"
+      ],
+      "B": [
+       "0.0500",
+       "0.500"
+      ],
+      "A": [
+       "50.0",
+       "400"
+      ],
+      "f": [
+       "10.0",
+       "60.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "N * B * A * 2 * 3.14159265358979 * f / sqrt(2)",
+    "yksikko": "V",
+    "sn": [
+     "N",
+     "B",
+     "A",
+     "f"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "rajoitteet": [
+    "vastaus < 300",
+    "vastaus > 2"
+   ],
+   "virheet": [
+    {
+     "id": "tehollinen-huippu",
+     "kaava": "N * B * A * 2 * 3.14159265358979 * f / 10000"
+    },
+    {
+     "id": "tehollinen-kertaa",
+     "kaava": "N * B * A * 2 * 3.14159265358979 * f * sqrt(2) / 10000"
+    }
+   ],
+   "kuva": "pics/fy7/fy7-7-generator.webp"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "huippu",
+   "syote": {
+    "N": "374",
+    "B": "0.0648",
+    "A": "87.2",
+    "f": "47.9"
+   },
+   "vastaus": "63.6"
+  },
+  {
+   "variantti": "huippu",
+   "syote": {
+    "N": "104",
+    "B": "0.0846",
+    "A": "57.8",
+    "f": "11.5"
+   },
+   "vastaus": "3.67"
+  },
+  {
+   "variantti": "huippu",
+   "syote": {
+    "N": "410",
+    "B": "0.300",
+    "A": "101",
+    "f": "51.1"
+   },
+   "vastaus": "399"
+  },
+  {
+   "variantti": "huippu",
+   "syote": {
+    "N": "492",
+    "B": "0.0787",
+    "A": "60.2",
+    "f": "11.3"
+   },
+   "vastaus": "16.5"
+  },
+  {
+   "variantti": "tehollinen",
+   "syote": {
+    "N": "259",
+    "B": "0.252",
+    "A": "66.2",
+    "f": "25.3"
+   },
+   "vastaus": "48.6"
+  },
+  {
+   "variantti": "tehollinen",
+   "syote": {
+    "N": "121",
+    "B": "0.0534",
+    "A": "54.6",
+    "f": "17.1"
+   },
+   "vastaus": "2.68"
+  },
+  {
+   "variantti": "tehollinen",
+   "syote": {
+    "N": "409",
+    "B": "0.479",
+    "A": "58.3",
+    "f": "59.0"
+   },
+   "vastaus": "299"
+  },
+  {
+   "variantti": "tehollinen",
+   "syote": {
+    "N": "415",
+    "B": "0.0768",
+    "A": "143",
+    "f": "52.1"
+   },
+   "vastaus": "105"
+  }
+ ]
+}

@@ -278,7 +278,7 @@
     "**Annettu ja kysytty:** $v = 12\\,\\text{m/s}$ ja $r = 36\\,\\text{m}$. Kysytään $a_\\text{n}$.",
     "**Periaate:** Tasaisessa ympyräliikkeessä $a_\\text{n} = \\dfrac{v^2}{r}$. Kiihtyvyys osoittaa kohti radan keskipistettä.",
     "**Sijoitus:** $a_\\text{n} = \\dfrac{(12\\,\\text{m/s})^2}{36\\,\\text{m}} = 4{,}0\\,\\text{m/s}^2$.",
-    "**Järkevyys:** Tulos on noin kolmasosa putoamiskiihtyvyydestä. Se sopii melko jyrkkään kaarteeseen."
+    "**Järkevyys:** Tulos on noin $40\\,\\%$ putoamiskiihtyvyydestä. Se sopii melko jyrkkään kaarteeseen."
    ]
   },
   {

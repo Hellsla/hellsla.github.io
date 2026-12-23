@@ -1,0 +1,68 @@
+{
+ "v": 1,
+ "nimi": "Näytteen aktiivisuus",
+ "variantit": {
+  "akt-i131": {
+   "tilanne": {
+    "sairaala": "Sairaalan isotooppiosastolle toimitetussa näytteessä on ${{m}}\\,\\text{ng}$ jodi-131:tä. Puoliintumisaika on $T_{1/2}=8{,}02\\,\\text{d}$, moolimassa $M=131\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "kalibrointi": "Mittalaitteen kalibrointilähteessä on ${{m}}\\,\\text{ng}$ jodi-131:tä. Puoliintumisaika on $T_{1/2}=8{,}02\\,\\text{d}$, moolimassa $M=131\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "laboratorio": "Laboratorion näytteessä on ${{m}}\\,\\text{ng}$ jodi-131:tä. Puoliintumisaika on $T_{1/2}=8{,}02\\,\\text{d}$, moolimassa $M=131\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$."
+   },
+   "kysymys": "Mikä on näytteen aktiivisuus yksikössä $\\text{MBq}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{ng}$, $T_{1/2}$, $M$ ja $N_\\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
+    "**Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa, $A=\\lambda N$. Ydinten määrä $N$ saadaan massasta ja hajoamisvakio $\\lambda$ puoliintumisajasta.",
+    "**Kaava.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
+    "**Muunnokset.** $m={{m}}\\cdot10^{-9}\\,\\text{g}$ ja $T_{1/2}=8{,}02\\,\\text{d}\\cdot86\\,400\\,\\tfrac{\\text{s}}{\\text{d}}$. Lopuksi $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Sijoitus.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{8{,}02\\,\\text{d}\\cdot86\\,400\\,\\tfrac{\\text{s}}{\\text{d}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-9}\\,\\text{g}}{131\\,\\text{g/mol}}\\\\&\\quad\\cdot6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
+    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa, joten vastauksessa on kolme.",
+    "**Järkevyys.** Ytimiä $N=mN_\\text{A}/M$ on noin $10^{12}$–$10^{14}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden."
+   ]
+  },
+  "akt-f18": {
+   "tilanne": {
+    "pet": "PET-kuvausta varten mitatussa annoksessa on ${{m}}\\,\\text{pg}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\\,\\text{min}$, moolimassa $M=18{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "tutkimus": "Tutkimuslaboratorion näytteessä on ${{m}}\\,\\text{pg}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\\,\\text{min}$, moolimassa $M=18{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "elain": "Koe-eläimen PET-kuvaukseen mitatussa annoksessa on ${{m}}\\,\\text{pg}$ fluori-18:aa. Puoliintumisaika on $T_{1/2}=110\\,\\text{min}$, moolimassa $M=18{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$."
+   },
+   "kysymys": "Mikä on näytteen aktiivisuus yksikössä $\\text{MBq}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{pg}$, $T_{1/2}$, $M$ ja $N_\\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
+    "**Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa, $A=\\lambda N$. Ydinten määrä $N$ saadaan massasta ja hajoamisvakio $\\lambda$ puoliintumisajasta.",
+    "**Kaava.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
+    "**Muunnokset.** $m={{m}}\\cdot10^{-12}\\,\\text{g}$ ja $T_{1/2}=110\\,\\text{min}\\cdot60\\,\\tfrac{\\text{s}}{\\text{min}}$. Lopuksi $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Sijoitus.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{110\\,\\text{min}\\cdot60\\,\\tfrac{\\text{s}}{\\text{min}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-12}\\,\\text{g}}{18{,}0\\,\\text{g/mol}}\\\\&\\quad\\cdot6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
+    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa, joten vastauksessa on kolme.",
+    "**Järkevyys.** Ytimiä $N=mN_\\text{A}/M$ on noin $10^{10}$–$10^{13}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden."
+   ]
+  },
+  "akt-tc99m": {
+   "tilanne": {
+    "kuvaus": "Isotooppikuvauksen annoksessa on ${{m}}\\,\\text{ng}$ teknetium-99m:ää. Puoliintumisaika on $T_{1/2}=6{,}01\\,\\text{h}$, moolimassa $M=99{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "generaattori": "Teknetiumgeneraattorista otetussa näytteessä on ${{m}}\\,\\text{ng}$ teknetium-99m:ää. Puoliintumisaika on $T_{1/2}=6{,}01\\,\\text{h}$, moolimassa $M=99{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$.",
+    "laboratorio": "Laboratorion näytteessä on ${{m}}\\,\\text{ng}$ teknetium-99m:ää. Puoliintumisaika on $T_{1/2}=6{,}01\\,\\text{h}$, moolimassa $M=99{,}0\\,\\text{g/mol}$ ja Avogadron vakio $N_\\text{A}=6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}$."
+   },
+   "kysymys": "Mikä on näytteen aktiivisuus yksikössä $\\text{MBq}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{ng}$, $T_{1/2}$, $M$ ja $N_\\text{A}$. Kysytty: aktiivisuus $A$ yksikössä $\\text{MBq}$.",
+    "**Periaate.** Aktiivisuus on hajoamisten määrä sekunnissa, $A=\\lambda N$. Ydinten määrä $N$ saadaan massasta ja hajoamisvakio $\\lambda$ puoliintumisajasta.",
+    "**Kaava.** $\\begin{aligned}N&=\\dfrac{mN_\\text{A}}{M}\\\\[4pt]\\lambda&=\\dfrac{\\ln 2}{T_{1/2}}\\\\[4pt]A&=\\lambda N\\\\[4pt]&=\\dfrac{\\ln 2}{T_{1/2}}\\cdot\\dfrac{mN_\\text{A}}{M}\\end{aligned}$",
+    "**Muunnokset.** $m={{m}}\\cdot10^{-9}\\,\\text{g}$ ja $T_{1/2}=6{,}01\\,\\text{h}\\cdot3600\\,\\tfrac{\\text{s}}{\\text{h}}$. Lopuksi $1\\,\\text{MBq}=10^{6}\\,\\text{Bq}$.",
+    "**Sijoitus.** $\\begin{aligned}A&=\\dfrac{\\ln 2}{6{,}01\\,\\text{h}\\cdot3600\\,\\tfrac{\\text{s}}{\\text{h}}}\\\\&\\quad\\cdot\\dfrac{{{m}}\\cdot10^{-9}\\,\\text{g}}{99{,}0\\,\\text{g/mol}}\\\\&\\quad\\cdot6{,}022\\cdot10^{23}\\,\\text{mol}^{-1}\\end{aligned}$",
+    "**Vastaus.** $A={{a}}\\,\\text{MBq}$. Massassa, puoliintumisajassa ja moolimassassa on kolme merkitsevää numeroa, joten vastauksessa on kolme.",
+    "**Järkevyys.** Ytimiä $N=mN_\\text{A}/M$ on noin $10^{12}$–$10^{14}$, ja sekunnissa niistä hajoaa vain pieni osa. Lyhyempi puoliintumisaika antaisi samasta ydinmäärästä suuremman aktiivisuuden."
+   ]
+  }
+ },
+ "virheet": {
+  "akt-i131-ei-sek": "Puoliintumisaikaa ei ole muunnettu sekunneiksi. Becquerel on yksi hajoaminen sekunnissa, joten $T_{1/2}$ on annettava sekunteina.",
+  "akt-i131-ei-ln2": "Kertoimesta puuttuu $\\ln 2$. Hajoamisvakio on $\\lambda=\\ln 2/T_{1/2}$, ei $1/T_{1/2}$.",
+  "akt-i131-ei-ng": "Massa on käytetty grammoina muuntamatta. Muunna nanogrammat: $1\\,\\text{ng}=10^{-9}\\,\\text{g}$.",
+  "akt-f18-ei-sek": "Puoliintumisaikaa ei ole muunnettu sekunneiksi. Becquerel on yksi hajoaminen sekunnissa, joten $T_{1/2}$ on annettava sekunteina.",
+  "akt-f18-ei-ln2": "Kertoimesta puuttuu $\\ln 2$. Hajoamisvakio on $\\lambda=\\ln 2/T_{1/2}$, ei $1/T_{1/2}$.",
+  "akt-tc-ei-sek": "Puoliintumisaikaa ei ole muunnettu sekunneiksi. Becquerel on yksi hajoaminen sekunnissa, joten $T_{1/2}$ on annettava sekunteina.",
+  "akt-tc-ei-ln2": "Kertoimesta puuttuu $\\ln 2$. Hajoamisvakio on $\\lambda=\\ln 2/T_{1/2}$, ei $1/T_{1/2}$.",
+  "akt-tc-ei-ng": "Massa on käytetty grammoina muuntamatta. Muunna nanogrammat: $1\\,\\text{ng}=10^{-9}\\,\\text{g}$.",
+  "akt-f18-ei-pg": "Massa on käytetty grammoina muuntamatta. Muunna pikogrammat: $1\\,\\text{pg}=10^{-12}\\,\\text{g}$."
+ }
+}

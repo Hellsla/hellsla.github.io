@@ -1,0 +1,25 @@
+{
+ "v": 1,
+ "nimi": "Gravitaatiovoima",
+ "variantit": {
+  "pallot": {
+   "tilanne": {
+    "*": "Kahden lyijypallon massat ovat ${{m1}}\\,\\text{kg}$ ja ${{m2}}\\,\\text{kg}$. Pallojen keskipisteet ovat ${{r}}\\,\\text{cm}$ päässä toisistaan."
+   },
+   "kysymys": "Kuinka suurella voimalla pallot vetävät toisiaan (gravitaatiovoima)?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $r={{r}}\\,\\text{cm}$. Kysytty: gravitaatiovoima $F$",
+    "**Periaate.** Gravitaatiolaki: kappaleet vetävät toisiaan. Voima heikkenee etäisyyden neliössä. Etäisyys mitataan pallojen keskipisteistä.",
+    "**Kaava.** $F=\\gamma\\dfrac{m_1m_2}{r^2}$, $\\gamma=6{,}674\\cdot10^{-11}\\,\\text{N}\\cdot\\text{m}^2/\\text{kg}^2$",
+    "**Muunnokset.** Lopussa $1\\,\\text{nN}=10^{-9}\\,\\text{N}$. Muunna etäisyys metreiksi: $r={{r}}\\,\\text{cm}={{r}}\\cdot10^{-2}\\,\\text{m}$",
+    "**Laskeminen.** $F=6{,}674\\cdot10^{-11}\\,\\dfrac{\\text{N}\\cdot\\text{m}^2}{\\text{kg}^2}\\cdot\\dfrac{ {{m1}}\\,\\text{kg}\\cdot{{m2}}\\,\\text{kg} }{({{r}}\\cdot10^{-2}\\,\\text{m})^2}$",
+    "**Vastaus.** $F={{a}}\\,\\text{nN}$. Epätarkimmassa annetussa luvussa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Voima on hyvin pieni. Niin kuuluukin, kun kappaleet ovat tavallisen kokoisia."
+   ]
+  }
+ },
+ "virheet": {
+  "ei-neliota": "Etäisyys pitää korottaa toiseen potenssiin.",
+  "cm": "Muunna etäisyys metreiksi ennen laskemista."
+ }
+}

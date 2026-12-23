@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Perfectly inelastic collision",
+ "variantit": {
+  "tk-ms": {
+   "tilanne": {
+    "ratapiha": "In a rail yard, a goods wagon of mass ${{m1}}\\,\\text{t}$ moves at ${{v1}}\\,\\text{m/s}$ towards a stationary wagon of mass ${{m2}}\\,\\text{t}$. The wagons couple together.",
+    "satama": "On a harbour track, a goods wagon of mass ${{m1}}\\,\\text{t}$ moves at ${{v1}}\\,\\text{m/s}$ towards a stationary wagon of mass ${{m2}}\\,\\text{t}$. The wagons couple together.",
+    "tehdas": "On a factory siding, a goods wagon of mass ${{m1}}\\,\\text{t}$ moves at ${{v1}}\\,\\text{m/s}$ towards a stationary wagon of mass ${{m2}}\\,\\text{t}$. The wagons couple together."
+   },
+   "kysymys": "Calculate the common speed of the wagons after the collision.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{t}$, $m_2={{m2}}\\,\\text{t}$, $v_1={{v1}}\\,\\text{m/s}$. Asked: the common speed $u$.",
+    "**Principle.** The impulse of the external forces is negligible in the collision, so momentum is conserved. The bodies move together after the collision.",
+    "**Formula.** $m_1v_1=(m_1+m_2)\\,u$, so $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Conversions.** Not needed: the unit $\\text{t}$ cancels in the ratio of the masses.",
+    "**Substitution.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
+    "**Answer.** $u={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the common speed $u$ is smaller than $v_1$, because the same momentum is shared by a larger mass."
+   ],
+   "kuva_alt": "Two goods wagons on the same straight track. The left wagon is moving towards the right wagon, which is standing still."
+  },
+  "tk-kmh": {
+   "tilanne": {
+    "ratapiha": "In a rail yard, a goods wagon of mass ${{m1}}\\,\\text{t}$ moves at ${{v1}}\\,\\text{km/h}$ towards a stationary wagon of mass ${{m2}}\\,\\text{t}$. The wagons couple together.",
+    "satama": "On a harbour track, a goods wagon of mass ${{m1}}\\,\\text{t}$ moves at ${{v1}}\\,\\text{km/h}$ towards a stationary wagon of mass ${{m2}}\\,\\text{t}$. The wagons couple together.",
+    "tehdas": "On a factory siding, a goods wagon of mass ${{m1}}\\,\\text{t}$ moves at ${{v1}}\\,\\text{km/h}$ towards a stationary wagon of mass ${{m2}}\\,\\text{t}$. The wagons couple together."
+   },
+   "kysymys": "Calculate the common speed of the wagons after the collision in $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{t}$, $m_2={{m2}}\\,\\text{t}$, $v_1={{v1}}\\,\\text{km/h}$. Asked: the common speed $u$.",
+    "**Principle.** The impulse of the external forces is negligible in the collision, so momentum is conserved. The bodies move together after the collision.",
+    "**Formula.** $m_1v_1=(m_1+m_2)\\,u$, so $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Conversions.** Convert the speed to $\\text{m/s}$: $v_1=\\dfrac{ {{v1}} }{3.6}\\,\\text{m/s}$.",
+    "**Substitution.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot\\frac{ {{v1}} }{3.6}\\,\\text{m/s} }{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
+    "**Answer.** $u={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the common speed $u$ is smaller than $v_1$, because the same momentum is shared by a larger mass."
+   ],
+   "kuva_alt": "Two goods wagons on the same straight track. The left wagon is moving towards the right wagon, which is standing still."
+  },
+  "tk-kg": {
+   "tilanne": {
+    "luistelijat": "A skater of mass ${{m1}}\\,\\text{kg}$ glides at ${{v1}}\\,\\text{m/s}$ to a skater of mass ${{m2}}\\,\\text{kg}$ who is standing still. They hold on to each other.",
+    "vaunut": "In a class experiment, a cart of mass ${{m1}}\\,\\text{kg}$ moves along a track at ${{v1}}\\,\\text{m/s}$ towards a stationary cart of mass ${{m2}}\\,\\text{kg}$. The carts stick together.",
+    "pulkat": "A loaded sledge of mass ${{m1}}\\,\\text{kg}$ slides on level ice at ${{v1}}\\,\\text{m/s}$ into a stationary loaded sledge of mass ${{m2}}\\,\\text{kg}$. The sledges stick together."
+   },
+   "kysymys": "Calculate the common speed after the collision.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $v_1={{v1}}\\,\\text{m/s}$. Asked: the common speed $u$.",
+    "**Principle.** The impulse of the external forces is negligible in the collision, so momentum is conserved. The bodies move together after the collision.",
+    "**Formula.** $m_1v_1=(m_1+m_2)\\,u$, so $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Conversions.** Not needed: the masses are in kilograms and the speed in $\\text{m/s}$.",
+    "**Substitution.** $u=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg}}$",
+    "**Answer.** $u={{a}}\\,\\text{m/s}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Check: the common speed $u$ is smaller than $v_1$, because the same momentum is shared by a larger mass."
+   ]
+  }
+ },
+ "virheet": {
+  "tk-ms-vain-m2": "The mass of the moving body is missing from the denominator. After the collision both masses move together.",
+  "tk-ms-vaara-massa": "The wrong mass is in the numerator. Initially only the moving body has momentum.",
+  "tk-kmh-ei-ms": "The speed is still in $\\text{km/h}$. Convert it to $\\text{m/s}$ by dividing by $3.6$.",
+  "tk-kmh-vain-m2": "The mass of the moving body is missing from the denominator. After the collision both masses move together.",
+  "tk-kg-vain-m2": "The mass of the moving body is missing from the denominator. After the collision both masses move together.",
+  "tk-kg-vaara-massa": "The wrong mass is in the numerator. Initially only the moving body has momentum."
+ }
+}

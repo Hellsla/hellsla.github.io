@@ -555,7 +555,7 @@ Tässä $p$ on paine ($\text{Pa}$), $F$ on pintaa vastaan kohtisuora voima ($\te
 hydrostaattinen paine :: p = \rho g h
 ```
 
-Tässä $\rho$ on nesteen tiheys ($\text{kg/m}^3$) ja $g = 9{,}81\,\text{m/s}^2$. Hydrostaattinen paine on ylipaine. Se riippuu vain syvyydestä ja tiheydestä. Kokonaispaine syvyydellä $h$ on $p_0 + \rho g h$. Tässä $p_0$ on paine nesteen pinnalla. Se on yleensä ilmanpaine, noin $101\,\text{kPa}$. Astian muoto ei vaikuta siihen. Paineen aiheuttama voima on aina kohtisuorassa pintaa vastaan.
+Tässä $\rho$ on nesteen tiheys ($\text{kg/m}^3$) ja $g = 9{,}81\,\text{m/s}^2$. Hydrostaattinen paine on ylipaine. Se riippuu vain syvyydestä ja tiheydestä. Astian muoto ei vaikuta siihen. Kokonaispaine syvyydellä $h$ on $p_0 + \rho g h$. Tässä $p_0$ on paine nesteen pinnalla. Se on yleensä ilmanpaine, noin $101\,\text{kPa}$. Paineen aiheuttama voima on aina kohtisuorassa pintaa vastaan.
 
 ### Kaasun tila
 

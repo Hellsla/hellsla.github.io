@@ -99,7 +99,6 @@ N 1177,2
 T_1 296,2 0
 T_2 118,48 180
 F_mu 117,72 vasen
-erikseen
 a oikea
 ---
 pinta 0
@@ -107,7 +106,6 @@ G 784,8
 N 784,8
 T_2 118,48 0
 F_mu 78,48 vasen
-erikseen
 a oikea
 ```
 
@@ -319,7 +317,7 @@ Ellan lihasten voimat ovat hänen sisäisiä voimiaan. Ne eivät yksin voi muutt
 **Periaate:** Auton liikettä muuttavat vain ulkoiset voimat, jotka vaikuttavat autoon. Moottori on auton osa. Siksi sen voimat pyöriin ja koriin ovat sisäisiä voimia, jotka kumoavat toisensa (kolmas laki).
 **Mallivastaus:** Väite on vain osittain oikein. Moottori pyörittää etupyöriä. Moottori ei kuitenkaan voi yksin työntää koko autoa, koska se on auton sisällä. Pyörivä rengas pyrkii liukumaan taaksepäin tien pinnan suhteen. Tien lepokitka vastustaa tätä liukumista, ja siksi kitka osoittaa eteenpäin.
 
-Tämä tien voima vetäviin pyöriin on ulkoinen voima, joka kiihdyttää autoa. Siksi auto ei pääse liikkeelle peilijäällä, vaikka moottori kävisi täysillä. Pyörät vain sutivat eli pyörivät paikallaan, koska kitka ei riitä.
+Tämä tien voima vetäviin pyöriin on ulkoinen voima, joka kiihdyttää autoa. Siksi auto kiihtyy peilijäällä vain hitaasti, vaikka moottori kävisi täysillä. Tien renkaisiin kohdistama suurin mahdollinen kitkavoima on pieni. Jos moottori pyörittää pyöriä liian voimakkaasti, pyörät sutivat eli pyörivät paikallaan.
 
 ### c)
 **Kysytty:** kiihtyvän auton voimakuvio, kun ilmanvastus ja vierimisvastus otetaan huomioon
@@ -332,8 +330,8 @@ pinta 0
 G 100
 N 100
 F_mu 30 oikea
-F_r 6 vasen kitka
-F_v 10 vasen työntö @oikea
+F_r 6 vasen @vasen
+F_v 10 vasen
 a oikea
 v oikea
 ```

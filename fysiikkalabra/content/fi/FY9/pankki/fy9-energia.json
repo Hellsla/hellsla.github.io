@@ -431,7 +431,7 @@
       ],
       "min": 1,
       "review": [
-        "fy2-2"
+        "fy2-3"
       ],
       "nimi": "Kilowattitunnit megajouleiksi",
       "kysymys": "Sähkömittari näyttää, että kodinkone on käyttänyt sähköä $2{,}5\\,\\text{kWh}$. Muuta energia megajouleiksi.",
@@ -759,7 +759,7 @@
       "mistakes": [
         {
           "value": 0.03,
-          "feedback": "Tässä aikaa $15$ ei ole muutettu sekunneiksi ja tehoa watteiksi. Käytä $E = Pt$ yksiköissä $\\text{W}$ ja $\\text{s}$."
+          "feedback": "Tässä aikaa $15\\,\\text{min}$ ei ole muutettu sekunneiksi. Käytä $E = Pt$ yksiköissä $\\text{W}$ ja $\\text{s}$."
         },
         {
           "value": 0.5,
@@ -787,7 +787,7 @@
       ],
       "min": 2,
       "review": [
-        "fy2-2",
+        "fy2-3",
         "fy6-7"
       ],
       "nimi": "Jääkaapin vuorokausienergia",

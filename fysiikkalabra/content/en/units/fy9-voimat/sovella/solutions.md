@@ -99,7 +99,6 @@ N 1177,2
 T_1 296,2 0
 T_2 118,48 180
 F_mu 117,72 vasen
-erikseen
 a oikea
 ---
 pinta 0
@@ -107,7 +106,6 @@ G 784,8
 N 784,8
 T_2 118,48 0
 F_mu 78,48 vasen
-erikseen
 a oikea
 ```
 
@@ -319,7 +317,7 @@ Ella's muscles exert internal forces, and they alone cannot change the state of 
 **Principle:** The motion of the car is changed only by the external forces acting on the car. The engine is part of the car, so its forces on the wheels and the body are internal forces that cancel each other (third law).
 **Model answer:** The claim is only partly right. The engine turns the front wheels, but it cannot by itself push the whole car, because it is inside the car. The turning tyre tends to slide backwards relative to the road surface, and the static friction of the road opposes this sliding by pointing forwards.
 
-This force of the road on the driving wheels is the external force that accelerates the car. That is why a car cannot set off on glare ice even if the engine runs at full power: the wheels just spin, because the friction is not enough.
+This force of the road on the driving wheels is the external force that accelerates the car. That is why a car speeds up only slowly on glare ice even if the engine runs at full power: the greatest possible friction of the road is small, and if the engine turns the wheels too hard, they spin.
 
 ### c)
 **Find:** the free-body diagram of an accelerating car when air resistance and rolling resistance are taken into account
@@ -332,8 +330,8 @@ pinta 0
 G 100
 N 100
 F_mu 30 oikea
-F_r 6 vasen kitka
-F_v 10 vasen työntö @oikea
+F_r 6 vasen @vasen
+F_v 10 vasen
 a oikea
 v oikea
 ```

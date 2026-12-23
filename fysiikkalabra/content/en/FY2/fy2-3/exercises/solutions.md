@@ -291,7 +291,7 @@ $$.
 When the time is halved and the energy stays the same, the power doubles. The power is not halved, because the time is in the denominator and not a factor. It does not stay the same, because power describes the rate of the transformation and not the energy alone. It does not quadruple, because the time was halved only once.
 
 ## fy2-3-L1-09
-**Given:** power $P = 5.0\,\text{hp}$ and time $\Delta t = 30\,\text{min}$; from the table (MAFY table, unit conversions, power, horsepower) $1\,\text{hp} = 735.5\,\text{W}$ (metric horsepower)
+**Given:** power $P = 5.0\,\text{hv}$ and time $\Delta t = 30\,\text{min}$; from the table (MAFY table, unit conversions, power, horsepower) $1\,\text{hv} = 735.5\,\text{W}$ (metric horsepower)
 **Asked:** the mechanical energy $\Delta E$ the motor delivers, in megajoules
 **Principle:** Power tells how much energy is converted per second. When the power is steady, the energy converted is power times time. Power and time must first be converted to SI units, watts and seconds.
 **Formula:** $P = \dfrac{\Delta E}{\Delta t}$, so $\Delta E = P\,\Delta t$

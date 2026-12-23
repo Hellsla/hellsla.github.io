@@ -1,15 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ec54f6c52a983d00
+CONTENT-HASH: 6caf90752b05a4dc
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:4 (fy2-s1 a, Annettu) — kaksi 'ja'-sanaa peräkkäin — '..., vuoden pituus $t = 8760\,\text{h}$, kaupungin vuosikulutus $E = 380\,\text{GWh}$ ja elinkaaren päästökertoimet: ...'
-- tasks.json fy2-s1-a — one part asks for the turbine count, three emissions and two percentages; dense, though each has its own criterion.
+- none
 
 ## Checked
-- Change since the passed version: only the duplicated annual consumption in fy2-s1 a) Given is removed.
-- The earlier judgement stands: independent application, no formula named, rising demand, fair rubrics, real common mistakes, fitting workload, two different task types.
-- practice.py check FY2 OK for fi.
-- docs/coverage/FY2.md does not exist and is not in the packet, so coverage was not judged.
+- Changed place only (fy2-s1 solution, Peak): 60-65 MW supply and 15-20 MW shortfall follow from the 80 MW demand (wind between 0 and 4.5 MW); the student can follow it.
+- No change to tasks or rubric; the range fits the rubric's calm-evening reasoning. Coverage not rejudged.

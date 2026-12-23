@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "Täysin kimmoton törmäys",
+ "variantit": {
+  "tk-ms": {
+   "tilanne": {
+    "ratapiha": "Ratapihalla tavaravaunu, jonka massa on ${{m1}}\\,\\text{t}$, liikkuu nopeudella ${{v1}}\\,\\text{m/s}$ kohti paikallaan olevaa vaunua, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut kytkeytyvät yhteen.",
+    "satama": "Sataman raiteella tavaravaunu, jonka massa on ${{m1}}\\,\\text{t}$, liikkuu nopeudella ${{v1}}\\,\\text{m/s}$ kohti paikallaan olevaa vaunua, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut kytkeytyvät yhteen.",
+    "tehdas": "Tehtaan pistoraiteella tavaravaunu, jonka massa on ${{m1}}\\,\\text{t}$, liikkuu nopeudella ${{v1}}\\,\\text{m/s}$ kohti paikallaan olevaa vaunua, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut kytkeytyvät yhteen."
+   },
+   "kysymys": "Laske vaunujen yhteinen nopeus törmäyksen jälkeen.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{t}$, $m_2={{m2}}\\,\\text{t}$, $v_1={{v1}}\\,\\text{m/s}$. Kysytty: yhteinen nopeus $u$.",
+    "**Periaate.** Ulkoisten voimien impulssi on törmäyksessä merkityksettömän pieni, joten liikemäärä säilyy. Kappaleet liikkuvat törmäyksen jälkeen yhdessä.",
+    "**Kaava.** $m_1v_1=(m_1+m_2)\\,u$, josta $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Muunnokset.** Ei tarvita: massojen suhteessa yksikkö $\\text{t}$ supistuu pois.",
+    "**Sijoitus.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
+    "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$, koska sama liikemäärä jakautuu suuremmalle massalle."
+   ],
+   "kuva_alt": "Kaksi tavaravaunua samalla suoralla raiteella. Vasen vaunu liikkuu kohti oikeaa vaunua, joka seisoo paikallaan."
+  },
+  "tk-kmh": {
+   "tilanne": {
+    "ratapiha": "Ratapihalla tavaravaunu, jonka massa on ${{m1}}\\,\\text{t}$, liikkuu nopeudella ${{v1}}\\,\\text{km/h}$ kohti paikallaan olevaa vaunua, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut kytkeytyvät yhteen.",
+    "satama": "Sataman raiteella tavaravaunu, jonka massa on ${{m1}}\\,\\text{t}$, liikkuu nopeudella ${{v1}}\\,\\text{km/h}$ kohti paikallaan olevaa vaunua, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut kytkeytyvät yhteen.",
+    "tehdas": "Tehtaan pistoraiteella tavaravaunu, jonka massa on ${{m1}}\\,\\text{t}$, liikkuu nopeudella ${{v1}}\\,\\text{km/h}$ kohti paikallaan olevaa vaunua, jonka massa on ${{m2}}\\,\\text{t}$. Vaunut kytkeytyvät yhteen."
+   },
+   "kysymys": "Laske vaunujen yhteinen nopeus törmäyksen jälkeen yksikössä $\\text{m/s}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{t}$, $m_2={{m2}}\\,\\text{t}$, $v_1={{v1}}\\,\\text{km/h}$. Kysytty: yhteinen nopeus $u$.",
+    "**Periaate.** Ulkoisten voimien impulssi on törmäyksessä merkityksettömän pieni, joten liikemäärä säilyy. Kappaleet liikkuvat törmäyksen jälkeen yhdessä.",
+    "**Kaava.** $m_1v_1=(m_1+m_2)\\,u$, josta $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Muunnokset.** Nopeus muunnetaan yksikköön $\\text{m/s}$: $v_1=\\dfrac{ {{v1}} }{3{,}6}\\,\\text{m/s}$.",
+    "**Sijoitus.** $u=\\dfrac{{{m1}}\\,\\text{t}\\cdot\\frac{ {{v1}} }{3{,}6}\\,\\text{m/s} }{{{m1}}\\,\\text{t}+{{m2}}\\,\\text{t}}$",
+    "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$, koska sama liikemäärä jakautuu suuremmalle massalle."
+   ],
+   "kuva_alt": "Kaksi tavaravaunua samalla suoralla raiteella. Vasen vaunu liikkuu kohti oikeaa vaunua, joka seisoo paikallaan."
+  },
+  "tk-kg": {
+   "tilanne": {
+    "luistelijat": "Luistelija, jonka massa on ${{m1}}\\,\\text{kg}$, liukuu nopeudella ${{v1}}\\,\\text{m/s}$ paikallaan seisovan luistelijan luo. Tämän massa on ${{m2}}\\,\\text{kg}$. He tarttuvat toisiinsa.",
+    "vaunut": "Oppitunnin kokeessa vaunu, jonka massa on ${{m1}}\\,\\text{kg}$, liikkuu radalla nopeudella ${{v1}}\\,\\text{m/s}$ kohti paikallaan olevaa vaunua, jonka massa on ${{m2}}\\,\\text{kg}$. Vaunut tarttuvat yhteen.",
+    "pulkat": "Pulkka kuormineen, massa ${{m1}}\\,\\text{kg}$, liukuu tasaisella jäällä nopeudella ${{v1}}\\,\\text{m/s}$ paikallaan olevaan pulkkaan, jonka massa kuormineen on ${{m2}}\\,\\text{kg}$. Pulkat jäävät kiinni toisiinsa."
+   },
+   "kysymys": "Laske yhteinen nopeus törmäyksen jälkeen.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $v_1={{v1}}\\,\\text{m/s}$. Kysytty: yhteinen nopeus $u$.",
+    "**Periaate.** Ulkoisten voimien impulssi on törmäyksessä merkityksettömän pieni, joten liikemäärä säilyy. Kappaleet liikkuvat törmäyksen jälkeen yhdessä.",
+    "**Kaava.** $m_1v_1=(m_1+m_2)\\,u$, josta $u=\\dfrac{m_1v_1}{m_1+m_2}$",
+    "**Muunnokset.** Ei tarvita: massat ovat kilogrammoina ja nopeus yksikössä $\\text{m/s}$.",
+    "**Sijoitus.** $u=\\dfrac{{{m1}}\\,\\text{kg}\\cdot{{v1}}\\,\\text{m/s}}{{{m1}}\\,\\text{kg}+{{m2}}\\,\\text{kg}}$",
+    "**Vastaus.** $u={{a}}\\,\\text{m/s}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
+    "**Järkevyys.** Tarkistus: yhteinen nopeus $u$ on pienempi kuin $v_1$, koska sama liikemäärä jakautuu suuremmalle massalle."
+   ]
+  }
+ },
+ "virheet": {
+  "tk-ms-vain-m2": "Nimittäjästä puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat massat liikkuvat yhdessä.",
+  "tk-ms-vaara-massa": "Osoittajassa on väärä massa. Alkutilassa vain liikkuvalla kappaleella on liikemäärää.",
+  "tk-kmh-ei-ms": "Nopeus on vielä yksikössä $\\text{km/h}$. Muunna se yksikköön $\\text{m/s}$ jakamalla luvulla $3{,}6$.",
+  "tk-kmh-vain-m2": "Nimittäjästä puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat massat liikkuvat yhdessä.",
+  "tk-kg-vain-m2": "Nimittäjästä puuttuu liikkuvan kappaleen massa. Törmäyksen jälkeen molemmat massat liikkuvat yhdessä.",
+  "tk-kg-vaara-massa": "Osoittajassa on väärä massa. Alkutilassa vain liikkuvalla kappaleella on liikemäärää."
+ }
+}

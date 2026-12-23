@@ -18,245 +18,350 @@ Ei ole. Lämpö on energian siirtymistä lämpötilaeron vuoksi, joten sitä on 
 
 Kaikki tunnin tehtävät palautuvat energian säilymiseen. Aineeseen siirtyvä lämpö joko nostaa sen lämpötilaa tai muuttaa sen olomuotoa, ja lämpötilan noustessa aine myös laajenee. Eristetyssä systeemissä kuuman osan luovuttama lämpö on yhtä suuri kuin kylmän osan vastaanottama. Talon lämpötila pysyy vakiona, kun siihen tulee yhtä suuri teho kuin siitä lähtee.
 
-<svg data-fig="kartta" viewBox="0 0 358 1676" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. Lämpötila muuttuu, olomuoto ei: lämpeneminen, lämpömäärä on ominaislämpökapasiteetti kertaa massa kertaa lämpötilan muutos. Kuvassa kappaleeseen, massa m, tuodaan lämpöä Q ja lämpömittarin lämpötila nousee määrän delta T. Jää sulaa tai vesi jäätyy: sulamislämpö, lämpömäärä on ominaissulamislämpö kertaa massa. Kuvassa massan m jääpala sulaa vedeksi, kun siihen tuodaan lämpöä Q. Vesi kiehuu tai höyry tiivistyy: höyrystymislämpö, lämpömäärä on ominaishöyrystymislämpö kertaa massa. Kuvassa kattilassa oleva vesi kiehuu, kuplia nousee ja höyryä muodostuu, kun siihen tuodaan lämpöä Q. Eristetty astia, sekoitus: lämpötasapaino, luovutettu lämpömäärä on yhtä suuri kuin vastaanotettu. Kuvassa eristetyssä astiassa kuuma kappale luovuttaa lämpöä Q l kylmälle kappaleelle, joka vastaanottaa lämpöä Q v. Kappaleen pituus muuttuu: lämpölaajeneminen, pituus on alkuperäinen pituus kertaa yksi plus pituuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa tanko on aluksi pituudeltaan l nolla ja lämmetessään pidempi, pituudeltaan l, pituuden muutos on delta l. Nesteen tilavuus muuttuu: lämpölaajeneminen, tilavuus on alkuperäinen tilavuus kertaa yksi plus tilavuuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa nesteen pinta nousee tilavuudesta V nolla tilavuuteen V, kun lämpötila muuttuu määrän delta T. Lämpö johtuu seinän läpi: U-arvo, teho on U-arvo kertaa pinta-ala kertaa lämpötilaero. Kuvassa lämpöä virtaa teholla P seinän läpi, seinän pinta-ala on A ja seinän puolten lämpötilat ovat T yksi ja T kaksi." class="fig-cols1" style="max-width:100%;font-size:21px">
-  <rect x="8" y="8" width="342" height="72" rx="12" fill="#f1f4ed" stroke="#e3dccb" stroke-width="1" style="fill:color-mix(in srgb,var(--accent-soft,#ecf5ee) 55%,var(--bg,#f7f3ec));stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="14" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
-  <foreignObject x="9" y="52" width="340" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px">$\text{mitä aineelle tapahtuu?}$</div></foreignObject>
-  <rect x="8" y="94" width="342" height="200" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="106.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{lämpötila muuttuu, olomuoto ei}$</div></foreignObject>
-  <foreignObject x="22" y="140" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpeneminen}$</div></foreignObject>
-  <rect x="210" y="138" width="130" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="214" y="141" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
-  <g transform="translate(64,168) scale(1.6)">
-  <rect x="44" y="26" width="40" height="28" rx="3" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
-  <foreignObject x="60" y="33.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
-  <line x1="6" y1="40" x2="33" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M40,40 L32,43.5 L32,36.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="18" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
-  <rect x="108" y="10" width="8" height="42" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <circle cx="112" cy="56" r="7" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
-  <rect x="110" y="27" width="4" height="25" fill="#c92a2a"/>
-  <foreignObject x="126" y="25.5" width="20" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\Delta T$</div></foreignObject>
+<svg data-fig="kartta" viewBox="0 0 344 618" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. Lämpötila muuttuu, olomuoto ei: lämpeneminen, lämpömäärä on ominaislämpökapasiteetti kertaa massa kertaa lämpötilan muutos. Kuvassa kappaleeseen, massa m, tuodaan lämpöä Q ja lämpömittarin lämpötila nousee määrän delta T. Jää sulaa tai vesi jäätyy: sulamislämpö, lämpömäärä on ominaissulamislämpö kertaa massa. Kuvassa massan m jääpala sulaa vedeksi, kun siihen tuodaan lämpöä Q. Vesi kiehuu tai höyry tiivistyy: höyrystymislämpö, lämpömäärä on ominaishöyrystymislämpö kertaa massa. Kuvassa kattilassa oleva vesi kiehuu, kuplia nousee ja höyryä muodostuu, kun siihen tuodaan lämpöä Q. Eristetty astia, sekoitus: lämpötasapaino, luovutettu lämpömäärä on yhtä suuri kuin vastaanotettu. Kuvassa eristetyssä astiassa kuuma kappale luovuttaa lämpöä Q l kylmälle kappaleelle, joka vastaanottaa lämpöä Q v. Kappaleen pituus muuttuu: lämpölaajeneminen, pituus on alkuperäinen pituus kertaa yksi plus pituuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa tanko on aluksi pituudeltaan l nolla ja lämmetessään pidempi, pituudeltaan l, pituuden muutos on delta l. Nesteen tilavuus muuttuu: lämpölaajeneminen, tilavuus on alkuperäinen tilavuus kertaa yksi plus tilavuuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa nesteen pinta nousee tilavuudesta V nolla tilavuuteen V, kun lämpötila muuttuu määrän delta T. Lämpö johtuu seinän läpi: U-arvo, teho on U-arvo kertaa pinta-ala kertaa lämpötilaero. Kuvassa lämpöä virtaa teholla P seinän läpi, seinän pinta-ala on A ja seinän puolten lämpötilat ovat T yksi ja T kaksi." class="fig-rows1" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="336" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
+  <foreignObject x="4" y="27" width="336" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{mitä aineelle tapahtuu?}$</div></foreignObject>
+  <path d="M4,51.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,62)">
+  <rect x="18" y="24" width="24" height="22" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="23.5" y="28" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M1,35 L16,35" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M11.2,32.4 L16,35 L11.2,37.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1.5" y="17" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  <path d="M48.5,18 a3.5,3.5 0 0 1 7,0 V46 a6,6 0 1 1 -7,0 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M52,27 V50" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="52" cy="51" r="3" fill="#d76a10"/>
+  <foreignObject x="41" y="0" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta T$</div></foreignObject>
   </g>
-  <rect x="8" y="308" width="342" height="200" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="320.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{jää sulaa tai vesi jäätyy}$</div></foreignObject>
-  <foreignObject x="22" y="354" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sulamislämpö}$</div></foreignObject>
-  <rect x="240" y="352" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="244" y="355" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
-  <g transform="translate(64,382) scale(1.6)">
-  <rect x="16" y="24" width="30" height="30" rx="3" fill="#d0ebff" stroke="#1f2933" stroke-width="2"/>
-  <line x1="22" y1="32" x2="30" y2="28" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-  <line x1="52" y1="40" x2="69" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M76,40 L68,43.5 L68,36.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="60" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
-  <path d="M84,54 Q100,40 122,48 Q136,52 128,56 L88,58 Z" fill="#a5d8ff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
-  <foreignObject x="28" y="55.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <foreignObject x="78" y="56" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{lämpötila muuttuu, olomuoto ei}$</div></foreignObject>
+  <foreignObject x="78" y="81" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpeneminen}$</div></foreignObject>
+  <rect x="78" y="106" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="107.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
+  <path d="M4,135.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,140)">
+  <rect x="17" y="20" width="22" height="22" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M22,28 L28,24" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="21.5" y="26" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M1,31 L15,31" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M10.2,28.4 L15,31 L10.2,33.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1.5" y="13" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  <path d="M24,54 Q34,44 46,50 Q62,52 60,57 L28,58 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M43,34 L51,45" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M50.3,39.5 L51,45 L46.0,42.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <rect x="8" y="522" width="342" height="200" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="534.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{vesi kiehuu tai höyry tiivistyy}$</div></foreignObject>
-  <foreignObject x="22" y="568" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{höyrystymislämpö}$</div></foreignObject>
-  <rect x="240" y="566" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="244" y="569" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
-  <g transform="translate(64,596) scale(1.6)">
-  <path d="M30,26 L30,58 L96,58 L96,26" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="31" y="36" width="64" height="21" fill="#cfe5f5"/>
-  <line x1="30" y1="36" x2="96" y2="36" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="48" cy="48" r="2.5" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
-  <circle cx="62" cy="50" r="2.5" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
-  <circle cx="78" cy="46" r="2.5" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
-  <path d="M46,22 q-4,-5 0,-10 q4,-5 0,-10" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M64,22 q-4,-5 0,-10 q4,-5 0,-10" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M82,22 q-4,-5 0,-10 q4,-5 0,-10" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
-  <line x1="112" y1="64" x2="112" y2="45" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M112,38 L115.5,46 L108.5,46 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="124" y="45.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
+  <foreignObject x="78" y="148" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{jää sulaa tai vesi jäätyy}$</div></foreignObject>
+  <foreignObject x="78" y="173" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sulamislämpö}$</div></foreignObject>
+  <rect x="229" y="171" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="233" y="172.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
+  <path d="M4,207.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,218)">
+  <rect x="13" y="27" width="36" height="17" fill="#dfe6d5"/>
+  <path d="M13,27 H49" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,20 V45 H50 V20" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="38" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <circle cx="33" cy="34" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <circle cx="42" cy="39" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M21,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31,63 L31,47" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M28.4,51.8 L31,47 L33.6,51.8" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="35.5" y="48" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
   </g>
-  <rect x="8" y="736" width="342" height="230" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="748.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{eristetty astia, sekoitus}$</div></foreignObject>
-  <foreignObject x="22" y="782" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpötasapaino}$</div></foreignObject>
-  <rect x="22" y="808" width="250" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="26" y="811" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{luovutettu} = Q_\text{vastaanotettu}$</div></foreignObject>
-  <g transform="translate(64,840) scale(1.6)">
-  <rect x="26" y="4" width="92" height="50" rx="4" fill="none" stroke="#1f2933" stroke-width="3"/>
-  <rect x="32" y="10" width="80" height="38" rx="3" fill="none" stroke="#6b7480" stroke-width="1.5"/>
-  <rect x="40" y="18" width="24" height="24" rx="3" fill="#ffc9c9" stroke="#1f2933" stroke-width="2"/>
-  <rect x="80" y="18" width="24" height="24" rx="3" fill="#d0ebff" stroke="#1f2933" stroke-width="2"/>
-  <line x1="66" y1="30" x2="71" y2="30" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M78,30 L70,33.5 L70,26.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="45" y="59.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$Q_\text{l}$</div></foreignObject>
-  <foreignObject x="85" y="59.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$Q_\text{v}$</div></foreignObject>
+  <foreignObject x="78" y="212" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vesi kiehuu tai höyry tiivistyy}$</div></foreignObject>
+  <foreignObject x="78" y="237" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{höyrystymislämpö}$</div></foreignObject>
+  <rect x="78" y="262" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="263.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
+  <path d="M4,291.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,302)">
+  <rect x="2" y="8" width="60" height="38" rx="5" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="6" y="12" width="52" height="30" rx="3" fill="none" stroke="#7d9a86" stroke-width="1.2"/>
+  <rect x="9" y="19" width="16" height="16" rx="2" fill="#dfe6d5" stroke="#d76a10" stroke-width="2"/>
+  <rect x="39" y="19" width="16" height="16" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M27,27 L37,27" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.2,24.4 L37,27 L32.2,29.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="49" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_\text{l}$</div></foreignObject>
+  <foreignObject x="38" y="49" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_\text{v}$</div></foreignObject>
   </g>
-  <rect x="8" y="980" width="342" height="230" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="992.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kappaleen pituus muuttuu}$</div></foreignObject>
-  <foreignObject x="22" y="1026" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
-  <rect x="22" y="1052" width="190" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="26" y="1055" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
-  <g transform="translate(64,1084) scale(1.6)">
-  <rect x="14" y="18" width="70" height="10" rx="2" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="39.5" y="1.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$l_0$</div></foreignObject>
-  <rect x="14" y="42" width="78" height="10" rx="2" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <line x1="84" y1="20" x2="84" y2="50" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
-  <line x1="84" y1="58" x2="92" y2="58" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="81" y="61.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\Delta l$</div></foreignObject>
-  <foreignObject x="46" y="59.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$l$</div></foreignObject>
-  <rect x="120" y="10" width="8" height="36" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <circle cx="124" cy="50" r="7" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
-  <rect x="122" y="21" width="4" height="25" fill="#c92a2a"/>
+  <foreignObject x="78" y="296" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{eristetty astia, sekoitus}$</div></foreignObject>
+  <foreignObject x="78" y="321" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpötasapaino}$</div></foreignObject>
+  <rect x="78" y="346" width="250" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="347.5" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{luovutettu} = Q_\text{vastaanotettu}$</div></foreignObject>
+  <path d="M4,375.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,386)">
+  <rect x="4" y="17" width="42" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="17" y="1" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$l_0$</div></foreignObject>
+  <rect x="4" y="33" width="54" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="21" y="43" width="8" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$l$</div></foreignObject>
+  <path d="M46,19 V55" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <path d="M46,52 H58 M46,48.5 v7 M58,48.5 v7" fill="none" stroke="#d76a10" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="44" y="53" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta l$</div></foreignObject>
   </g>
-  <rect x="8" y="1224" width="342" height="230" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="1236.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{nesteen tilavuus muuttuu}$</div></foreignObject>
-  <foreignObject x="22" y="1270" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
-  <rect x="22" y="1296" width="190" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="26" y="1299" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
-  <g transform="translate(64,1328) scale(1.6)">
-  <circle cx="48" cy="50" r="14" fill="#cfe5f5" stroke="#1f2933" stroke-width="2.5"/>
-  <rect x="42" y="10" width="12" height="38" rx="2" fill="#cfe5f5" stroke="#1f2933" stroke-width="2.5"/>
-  <rect x="44" y="28" width="8" height="22" fill="#1971c2"/>
-  <line x1="56" y1="30" x2="70" y2="30" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
-  <line x1="56" y1="14" x2="70" y2="14" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="78" y="27.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$V_0$</div></foreignObject>
-  <foreignObject x="78" y="7.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$V$</div></foreignObject>
-  <rect x="114" y="10" width="8" height="36" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <circle cx="118" cy="50" r="7" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
-  <rect x="116" y="21" width="4" height="25" fill="#c92a2a"/>
-  <foreignObject x="130" y="29.5" width="20" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\Delta T$</div></foreignObject>
+  <foreignObject x="78" y="380" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kappaleen pituus muuttuu}$</div></foreignObject>
+  <foreignObject x="78" y="405" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
+  <rect x="78" y="430" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="431.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
+  <path d="M4,459.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,470)">
+  <path d="M16,8 H28 V34 a13,13 0 1 1 -12,0 Z" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M17.5,23 H26.5 V35.5 a11.5,11.5 0 1 1 -9,0 Z" fill="#dfe6d5" stroke-linejoin="round"/>
+  <path d="M17.5,23 H38" fill="none" stroke="#d76a10" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.5,34 H38" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="39" y="15" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V$</div></foreignObject>
+  <foreignObject x="37" y="29" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V_0$</div></foreignObject>
+  <foreignObject x="40" y="48" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta T$</div></foreignObject>
   </g>
-  <rect x="8" y="1468" width="342" height="200" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="1480.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{lämpö johtuu seinän läpi}$</div></foreignObject>
-  <foreignObject x="22" y="1514" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{U-arvo}$</div></foreignObject>
-  <rect x="200" y="1512" width="140" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="204" y="1515" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
-  <g transform="translate(64,1542) scale(1.6)">
-  <rect x="52" y="6" width="36" height="62" rx="1" fill="#dee2e6" stroke="#1f2933" stroke-width="2.5"/>
-  <foreignObject x="66" y="35.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$A$</div></foreignObject>
-  <line x1="8" y1="37" x2="43" y2="37" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M50,37 L42,40.5 L42,33.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="20" y="17.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$P$</div></foreignObject>
-  <line x1="90" y1="37" x2="125" y2="37" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M132,37 L124,40.5 L124,33.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="9" y="51.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$T_1$</div></foreignObject>
-  <foreignObject x="117" y="51.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$T_2$</div></foreignObject>
+  <foreignObject x="78" y="464" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nesteen tilavuus muuttuu}$</div></foreignObject>
+  <foreignObject x="78" y="489" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
+  <rect x="78" y="514" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="515.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
+  <path d="M4,543.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,548)">
+  <rect x="23" y="4" width="18" height="56" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="27" y="7" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
+  <path d="M2,32 L21,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16.2,29.4 L21,32 L16.2,34.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43,32 L62,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M57.2,29.4 L62,32 L57.2,34.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="13" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$P$</div></foreignObject>
+  <foreignObject x="2" y="43" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T_1$</div></foreignObject>
+  <foreignObject x="46" y="43" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T_2$</div></foreignObject>
   </g>
+  <foreignObject x="78" y="556" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{lämpö johtuu seinän läpi}$</div></foreignObject>
+  <foreignObject x="78" y="581" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{U-arvo}$</div></foreignObject>
+  <rect x="172" y="579" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="176" y="580.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
+  <path d="M4,615.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
-<svg data-fig="kartta-2" viewBox="0 0 716 1004" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin alla on tilannekuva. Lämpötila muuttuu, olomuoto ei: lämpeneminen, lämpömäärä on ominaislämpökapasiteetti kertaa massa kertaa lämpötilan muutos. Kuvassa kappaleeseen, massa m, tuodaan lämpöä Q ja lämpömittarin lämpötila nousee määrän delta T. Jää sulaa tai vesi jäätyy: sulamislämpö, lämpömäärä on ominaissulamislämpö kertaa massa. Kuvassa massan m jääpala sulaa vedeksi, kun siihen tuodaan lämpöä Q. Vesi kiehuu tai höyry tiivistyy: höyrystymislämpö, lämpömäärä on ominaishöyrystymislämpö kertaa massa. Kuvassa kattilassa oleva vesi kiehuu, kuplia nousee ja höyryä muodostuu, kun siihen tuodaan lämpöä Q. Eristetty astia, sekoitus: lämpötasapaino, luovutettu lämpömäärä on yhtä suuri kuin vastaanotettu. Kuvassa eristetyssä astiassa kuuma kappale luovuttaa lämpöä Q l kylmälle kappaleelle, joka vastaanottaa lämpöä Q v. Kappaleen pituus muuttuu: lämpölaajeneminen, pituus on alkuperäinen pituus kertaa yksi plus pituuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa tanko on aluksi pituudeltaan l nolla ja lämmetessään pidempi, pituudeltaan l, pituuden muutos on delta l. Nesteen tilavuus muuttuu: lämpölaajeneminen, tilavuus on alkuperäinen tilavuus kertaa yksi plus tilavuuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa nesteen pinta nousee tilavuudesta V nolla tilavuuteen V, kun lämpötila muuttuu määrän delta T. Lämpö johtuu seinän läpi: U-arvo, teho on U-arvo kertaa pinta-ala kertaa lämpötilaero. Kuvassa lämpöä virtaa teholla P seinän läpi, seinän pinta-ala on A ja seinän puolten lämpötilat ovat T yksi ja T kaksi." class="fig-cols2" style="max-width:100%;font-size:21px">
-  <rect x="8" y="8" width="700" height="72" rx="12" fill="#f1f4ed" stroke="#e3dccb" stroke-width="1" style="fill:color-mix(in srgb,var(--accent-soft,#ecf5ee) 55%,var(--bg,#f7f3ec));stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="193" y="21.5" width="330" height="25" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:21px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
-  <foreignObject x="188" y="52" width="340" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px">$\text{mitä aineelle tapahtuu?}$</div></foreignObject>
-  <rect x="8" y="94" width="342" height="200" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="106.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{lämpötila muuttuu, olomuoto ei}$</div></foreignObject>
-  <foreignObject x="22" y="140" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpeneminen}$</div></foreignObject>
-  <rect x="210" y="138" width="130" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="214" y="141" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
-  <g transform="translate(64,168) scale(1.6)">
-  <rect x="44" y="26" width="40" height="28" rx="3" fill="#f1dfb5" stroke="#a97a35" stroke-width="2"/>
-  <foreignObject x="60" y="33.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
-  <line x1="6" y1="40" x2="33" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M40,40 L32,43.5 L32,36.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="18" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
-  <rect x="108" y="10" width="8" height="42" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <circle cx="112" cy="56" r="7" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
-  <rect x="110" y="27" width="4" height="25" fill="#c92a2a"/>
-  <foreignObject x="126" y="25.5" width="20" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\Delta T$</div></foreignObject>
+<svg data-fig="kartta-2" viewBox="0 0 702 356" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. Lämpötila muuttuu, olomuoto ei: lämpeneminen, lämpömäärä on ominaislämpökapasiteetti kertaa massa kertaa lämpötilan muutos. Kuvassa kappaleeseen, massa m, tuodaan lämpöä Q ja lämpömittarin lämpötila nousee määrän delta T. Jää sulaa tai vesi jäätyy: sulamislämpö, lämpömäärä on ominaissulamislämpö kertaa massa. Kuvassa massan m jääpala sulaa vedeksi, kun siihen tuodaan lämpöä Q. Vesi kiehuu tai höyry tiivistyy: höyrystymislämpö, lämpömäärä on ominaishöyrystymislämpö kertaa massa. Kuvassa kattilassa oleva vesi kiehuu, kuplia nousee ja höyryä muodostuu, kun siihen tuodaan lämpöä Q. Eristetty astia, sekoitus: lämpötasapaino, luovutettu lämpömäärä on yhtä suuri kuin vastaanotettu. Kuvassa eristetyssä astiassa kuuma kappale luovuttaa lämpöä Q l kylmälle kappaleelle, joka vastaanottaa lämpöä Q v. Kappaleen pituus muuttuu: lämpölaajeneminen, pituus on alkuperäinen pituus kertaa yksi plus pituuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa tanko on aluksi pituudeltaan l nolla ja lämmetessään pidempi, pituudeltaan l, pituuden muutos on delta l. Nesteen tilavuus muuttuu: lämpölaajeneminen, tilavuus on alkuperäinen tilavuus kertaa yksi plus tilavuuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa nesteen pinta nousee tilavuudesta V nolla tilavuuteen V, kun lämpötila muuttuu määrän delta T. Lämpö johtuu seinän läpi: U-arvo, teho on U-arvo kertaa pinta-ala kertaa lämpötilaero. Kuvassa lämpöä virtaa teholla P seinän läpi, seinän pinta-ala on A ja seinän puolten lämpötilat ovat T yksi ja T kaksi." class="fig-rows2" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="223" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
+  <foreignObject x="233" y="4" width="465" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{mitä aineelle tapahtuu?}$</div></foreignObject>
+  <path d="M4,29.5 h694" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,40)">
+  <rect x="18" y="24" width="24" height="22" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="23.5" y="28" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M1,35 L16,35" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M11.2,32.4 L16,35 L11.2,37.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1.5" y="17" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  <path d="M48.5,18 a3.5,3.5 0 0 1 7,0 V46 a6,6 0 1 1 -7,0 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M52,27 V50" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="52" cy="51" r="3" fill="#d76a10"/>
+  <foreignObject x="41" y="0" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta T$</div></foreignObject>
   </g>
-  <rect x="366" y="94" width="342" height="200" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="380" y="106.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{jää sulaa tai vesi jäätyy}$</div></foreignObject>
-  <foreignObject x="380" y="140" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sulamislämpö}$</div></foreignObject>
-  <rect x="598" y="138" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="602" y="141" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
-  <g transform="translate(422,168) scale(1.6)">
-  <rect x="16" y="24" width="30" height="30" rx="3" fill="#d0ebff" stroke="#1f2933" stroke-width="2"/>
-  <line x1="22" y1="32" x2="30" y2="28" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
-  <line x1="52" y1="40" x2="69" y2="40" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M76,40 L68,43.5 L68,36.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="60" y="21.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
-  <path d="M84,54 Q100,40 122,48 Q136,52 128,56 L88,58 Z" fill="#a5d8ff" stroke="#1f2933" stroke-width="2" stroke-linejoin="round"/>
-  <foreignObject x="28" y="55.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$m$</div></foreignObject>
+  <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{lämpötila muuttuu, olomuoto ei}$</div></foreignObject>
+  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpeneminen}$</div></foreignObject>
+  <rect x="78" y="84" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="85.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
+  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,40)">
+  <rect x="17" y="20" width="22" height="22" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M22,28 L28,24" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="21.5" y="26" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M1,31 L15,31" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M10.2,28.4 L15,31 L10.2,33.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1.5" y="13" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  <path d="M24,54 Q34,44 46,50 Q62,52 60,57 L28,58 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M43,34 L51,45" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M50.3,39.5 L51,45 L46.0,42.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
   </g>
-  <rect x="8" y="308" width="342" height="230" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="320.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{vesi kiehuu tai höyry tiivistyy}$</div></foreignObject>
-  <foreignObject x="22" y="354" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{höyrystymislämpö}$</div></foreignObject>
-  <rect x="240" y="352" width="100" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="244" y="355" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
-  <g transform="translate(64,412) scale(1.6)">
-  <path d="M30,26 L30,58 L96,58 L96,26" fill="none" stroke="#1f2933" stroke-width="2.5" stroke-linejoin="round"/>
-  <rect x="31" y="36" width="64" height="21" fill="#cfe5f5"/>
-  <line x1="30" y1="36" x2="96" y2="36" stroke="#1971c2" stroke-width="2" stroke-linecap="butt"/>
-  <circle cx="48" cy="48" r="2.5" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
-  <circle cx="62" cy="50" r="2.5" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
-  <circle cx="78" cy="46" r="2.5" fill="#ffffff" stroke="#1971c2" stroke-width="1.5"/>
-  <path d="M46,22 q-4,-5 0,-10 q4,-5 0,-10" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M64,22 q-4,-5 0,-10 q4,-5 0,-10" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
-  <path d="M82,22 q-4,-5 0,-10 q4,-5 0,-10" fill="none" stroke="#6b7480" stroke-width="2" stroke-linejoin="round"/>
-  <line x1="112" y1="64" x2="112" y2="45" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M112,38 L115.5,46 L108.5,46 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="124" y="45.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px;color:#e8590c">$Q$</div></foreignObject>
+  <foreignObject x="436" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{jää sulaa tai vesi jäätyy}$</div></foreignObject>
+  <foreignObject x="436" y="73" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sulamislämpö}$</div></foreignObject>
+  <rect x="587" y="71" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="591" y="72.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
+  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,124)">
+  <rect x="13" y="27" width="36" height="17" fill="#dfe6d5"/>
+  <path d="M13,27 H49" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,20 V45 H50 V20" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="38" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <circle cx="33" cy="34" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <circle cx="42" cy="39" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M21,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31,63 L31,47" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M28.4,51.8 L31,47 L33.6,51.8" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="35.5" y="48" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
   </g>
-  <rect x="366" y="308" width="342" height="230" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="380" y="320.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{eristetty astia, sekoitus}$</div></foreignObject>
-  <foreignObject x="380" y="354" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpötasapaino}$</div></foreignObject>
-  <rect x="380" y="380" width="250" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="384" y="383" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{luovutettu} = Q_\text{vastaanotettu}$</div></foreignObject>
-  <g transform="translate(422,412) scale(1.6)">
-  <rect x="26" y="4" width="92" height="50" rx="4" fill="none" stroke="#1f2933" stroke-width="3"/>
-  <rect x="32" y="10" width="80" height="38" rx="3" fill="none" stroke="#6b7480" stroke-width="1.5"/>
-  <rect x="40" y="18" width="24" height="24" rx="3" fill="#ffc9c9" stroke="#1f2933" stroke-width="2"/>
-  <rect x="80" y="18" width="24" height="24" rx="3" fill="#d0ebff" stroke="#1f2933" stroke-width="2"/>
-  <line x1="66" y1="30" x2="71" y2="30" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M78,30 L70,33.5 L70,26.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="45" y="59.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$Q_\text{l}$</div></foreignObject>
-  <foreignObject x="85" y="59.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$Q_\text{v}$</div></foreignObject>
+  <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vesi kiehuu tai höyry tiivistyy}$</div></foreignObject>
+  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{höyrystymislämpö}$</div></foreignObject>
+  <rect x="78" y="168" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="169.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
+  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,124)">
+  <rect x="2" y="8" width="60" height="38" rx="5" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="6" y="12" width="52" height="30" rx="3" fill="none" stroke="#7d9a86" stroke-width="1.2"/>
+  <rect x="9" y="19" width="16" height="16" rx="2" fill="#dfe6d5" stroke="#d76a10" stroke-width="2"/>
+  <rect x="39" y="19" width="16" height="16" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M27,27 L37,27" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.2,24.4 L37,27 L32.2,29.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="49" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_\text{l}$</div></foreignObject>
+  <foreignObject x="38" y="49" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_\text{v}$</div></foreignObject>
   </g>
-  <rect x="8" y="552" width="342" height="230" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="564.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{kappaleen pituus muuttuu}$</div></foreignObject>
-  <foreignObject x="22" y="598" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
-  <rect x="22" y="624" width="190" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="26" y="627" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
-  <g transform="translate(64,656) scale(1.6)">
-  <rect x="14" y="18" width="70" height="10" rx="2" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <foreignObject x="39.5" y="1.5" width="19" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$l_0$</div></foreignObject>
-  <rect x="14" y="42" width="78" height="10" rx="2" fill="#adb5bd" stroke="#1f2933" stroke-width="2"/>
-  <line x1="84" y1="20" x2="84" y2="50" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
-  <line x1="84" y1="58" x2="92" y2="58" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="81" y="61.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$\Delta l$</div></foreignObject>
-  <foreignObject x="46" y="59.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$l$</div></foreignObject>
-  <rect x="120" y="10" width="8" height="36" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <circle cx="124" cy="50" r="7" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
-  <rect x="122" y="21" width="4" height="25" fill="#c92a2a"/>
+  <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{eristetty astia, sekoitus}$</div></foreignObject>
+  <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpötasapaino}$</div></foreignObject>
+  <rect x="436" y="168" width="250" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="169.5" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{luovutettu} = Q_\text{vastaanotettu}$</div></foreignObject>
+  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,208)">
+  <rect x="4" y="17" width="42" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="17" y="1" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$l_0$</div></foreignObject>
+  <rect x="4" y="33" width="54" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="21" y="43" width="8" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$l$</div></foreignObject>
+  <path d="M46,19 V55" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <path d="M46,52 H58 M46,48.5 v7 M58,48.5 v7" fill="none" stroke="#d76a10" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="44" y="53" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta l$</div></foreignObject>
   </g>
-  <rect x="366" y="552" width="342" height="230" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="380" y="564.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{nesteen tilavuus muuttuu}$</div></foreignObject>
-  <foreignObject x="380" y="598" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
-  <rect x="380" y="624" width="190" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="384" y="627" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
-  <g transform="translate(422,656) scale(1.6)">
-  <circle cx="48" cy="50" r="14" fill="#cfe5f5" stroke="#1f2933" stroke-width="2.5"/>
-  <rect x="42" y="10" width="12" height="38" rx="2" fill="#cfe5f5" stroke="#1f2933" stroke-width="2.5"/>
-  <rect x="44" y="28" width="8" height="22" fill="#1971c2"/>
-  <line x1="56" y1="30" x2="70" y2="30" stroke="#6b7480" stroke-width="1.2" stroke-linecap="butt" stroke-dasharray="3 3"/>
-  <line x1="56" y1="14" x2="70" y2="14" stroke="#1f2933" stroke-width="1.5" stroke-linecap="butt"/>
-  <foreignObject x="78" y="27.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$V_0$</div></foreignObject>
-  <foreignObject x="78" y="7.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$V$</div></foreignObject>
-  <rect x="114" y="10" width="8" height="36" rx="4" fill="#ffffff" stroke="#1f2933" stroke-width="2"/>
-  <circle cx="118" cy="50" r="7" fill="#c92a2a" stroke="#1f2933" stroke-width="2"/>
-  <rect x="116" y="21" width="4" height="25" fill="#c92a2a"/>
-  <foreignObject x="130" y="29.5" width="20" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:11px">$\Delta T$</div></foreignObject>
+  <foreignObject x="78" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kappaleen pituus muuttuu}$</div></foreignObject>
+  <foreignObject x="78" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
+  <rect x="78" y="252" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="253.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
+  <path d="M4,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,208)">
+  <path d="M16,8 H28 V34 a13,13 0 1 1 -12,0 Z" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M17.5,23 H26.5 V35.5 a11.5,11.5 0 1 1 -9,0 Z" fill="#dfe6d5" stroke-linejoin="round"/>
+  <path d="M17.5,23 H38" fill="none" stroke="#d76a10" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.5,34 H38" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="39" y="15" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V$</div></foreignObject>
+  <foreignObject x="37" y="29" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V_0$</div></foreignObject>
+  <foreignObject x="40" y="48" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta T$</div></foreignObject>
   </g>
-  <rect x="8" y="796" width="342" height="200" rx="10" fill="#ffffff" stroke="#e3dccb" stroke-width="1" style="fill:var(--surface,#fff);stroke:var(--line,#e3dccb)"/>
-  <foreignObject x="22" y="808.5" width="314" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\text{lämpö johtuu seinän läpi}$</div></foreignObject>
-  <foreignObject x="22" y="842" width="168" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{U-arvo}$</div></foreignObject>
-  <rect x="200" y="840" width="140" height="24" rx="8" fill="#1a4d2e" stroke="#1a4d2e" stroke-width="2"/>
-  <foreignObject x="204" y="843" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
-  <g transform="translate(64,870) scale(1.6)">
-  <rect x="52" y="6" width="36" height="62" rx="1" fill="#dee2e6" stroke="#1f2933" stroke-width="2.5"/>
-  <foreignObject x="66" y="35.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$A$</div></foreignObject>
-  <line x1="8" y1="37" x2="43" y2="37" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M50,37 L42,40.5 L42,33.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="20" y="17.5" width="8" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px;color:#e8590c">$P$</div></foreignObject>
-  <line x1="90" y1="37" x2="125" y2="37" stroke="#e8590c" stroke-width="2.5" stroke-linecap="butt"/>
-  <path d="M132,37 L124,40.5 L124,33.5 Z" fill="#e8590c" stroke-linejoin="round"/>
-  <foreignObject x="9" y="51.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$T_1$</div></foreignObject>
-  <foreignObject x="117" y="51.5" width="14" height="13" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:11px">$T_2$</div></foreignObject>
+  <foreignObject x="436" y="202" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nesteen tilavuus muuttuu}$</div></foreignObject>
+  <foreignObject x="436" y="227" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
+  <rect x="436" y="252" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="253.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
+  <path d="M362,281.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,286)">
+  <rect x="23" y="4" width="18" height="56" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="27" y="7" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
+  <path d="M2,32 L21,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16.2,29.4 L21,32 L16.2,34.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43,32 L62,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M57.2,29.4 L62,32 L57.2,34.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="13" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$P$</div></foreignObject>
+  <foreignObject x="2" y="43" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T_1$</div></foreignObject>
+  <foreignObject x="46" y="43" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T_2$</div></foreignObject>
   </g>
+  <foreignObject x="78" y="294" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{lämpö johtuu seinän läpi}$</div></foreignObject>
+  <foreignObject x="78" y="319" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{U-arvo}$</div></foreignObject>
+  <rect x="172" y="317" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="176" y="318.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
+  <path d="M4,353.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+</svg>
+<svg data-fig="kartta-3" viewBox="0 0 1060 272" role="img" aria-label="Tunnistuskaavio: mistä tunnistan, mitä lakia käytän? Kysy, mitä aineelle tapahtuu, ja katso, mikä tehtävän tunnusmerkki sopii. Jokaisen tunnusmerkin vieressä on tilannekuva. Lämpötila muuttuu, olomuoto ei: lämpeneminen, lämpömäärä on ominaislämpökapasiteetti kertaa massa kertaa lämpötilan muutos. Kuvassa kappaleeseen, massa m, tuodaan lämpöä Q ja lämpömittarin lämpötila nousee määrän delta T. Jää sulaa tai vesi jäätyy: sulamislämpö, lämpömäärä on ominaissulamislämpö kertaa massa. Kuvassa massan m jääpala sulaa vedeksi, kun siihen tuodaan lämpöä Q. Vesi kiehuu tai höyry tiivistyy: höyrystymislämpö, lämpömäärä on ominaishöyrystymislämpö kertaa massa. Kuvassa kattilassa oleva vesi kiehuu, kuplia nousee ja höyryä muodostuu, kun siihen tuodaan lämpöä Q. Eristetty astia, sekoitus: lämpötasapaino, luovutettu lämpömäärä on yhtä suuri kuin vastaanotettu. Kuvassa eristetyssä astiassa kuuma kappale luovuttaa lämpöä Q l kylmälle kappaleelle, joka vastaanottaa lämpöä Q v. Kappaleen pituus muuttuu: lämpölaajeneminen, pituus on alkuperäinen pituus kertaa yksi plus pituuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa tanko on aluksi pituudeltaan l nolla ja lämmetessään pidempi, pituudeltaan l, pituuden muutos on delta l. Nesteen tilavuus muuttuu: lämpölaajeneminen, tilavuus on alkuperäinen tilavuus kertaa yksi plus tilavuuden lämpötilakerroin kertaa lämpötilan muutos. Kuvassa nesteen pinta nousee tilavuudesta V nolla tilavuuteen V, kun lämpötila muuttuu määrän delta T. Lämpö johtuu seinän läpi: U-arvo, teho on U-arvo kertaa pinta-ala kertaa lämpötilaero. Kuvassa lämpöä virtaa teholla P seinän läpi, seinän pinta-ala on A ja seinän puolten lämpötilat ovat T yksi ja T kaksi." class="fig-rows3" style="max-width:100%;font-size:19px">
+  <foreignObject x="4" y="1.5" width="223" height="23" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:19px">$\textbf{mistä tunnistan lain?}$</div></foreignObject>
+  <foreignObject x="233" y="4" width="823" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\text{mitä aineelle tapahtuu?}$</div></foreignObject>
+  <path d="M4,29.5 h1052" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,40)">
+  <rect x="18" y="24" width="24" height="22" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="23.5" y="28" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M1,35 L16,35" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M11.2,32.4 L16,35 L11.2,37.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1.5" y="17" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  <path d="M48.5,18 a3.5,3.5 0 0 1 7,0 V46 a6,6 0 1 1 -7,0 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M52,27 V50" fill="none" stroke="#d76a10" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="52" cy="51" r="3" fill="#d76a10"/>
+  <foreignObject x="41" y="0" width="22" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta T$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{lämpötila muuttuu, olomuoto ei}$</div></foreignObject>
+  <foreignObject x="78" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpeneminen}$</div></foreignObject>
+  <rect x="78" y="84" width="130" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="85.5" width="122" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = cm\Delta T$</div></foreignObject>
+  <path d="M4,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,40)">
+  <rect x="17" y="20" width="22" height="22" rx="3" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M22,28 L28,24" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="21.5" y="26" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$m$</div></foreignObject>
+  <path d="M1,31 L15,31" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M10.2,28.4 L15,31 L10.2,33.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="1.5" y="13" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  <path d="M24,54 Q34,44 46,50 Q62,52 60,57 L28,58 Z" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M43,34 L51,45" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round"/>
+  <path d="M50.3,39.5 L51,45 L46.0,42.6" fill="none" stroke="#7d9a86" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <foreignObject x="436" y="48" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{jää sulaa tai vesi jäätyy}$</div></foreignObject>
+  <foreignObject x="436" y="73" width="143" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{sulamislämpö}$</div></foreignObject>
+  <rect x="587" y="71" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="591" y="72.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = sm$</div></foreignObject>
+  <path d="M362,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,40)">
+  <rect x="13" y="27" width="36" height="17" fill="#dfe6d5"/>
+  <path d="M13,27 H49" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M12,20 V45 H50 V20" fill="none" stroke="#1a4b2e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="22" cy="38" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <circle cx="33" cy="34" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <circle cx="42" cy="39" r="2.4" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.2"/>
+  <path d="M21,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M41,18 q-4,-4 0,-8 q4,-4 0,-8" fill="none" stroke="#7d9a86" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M31,63 L31,47" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M28.4,51.8 L31,47 L33.6,51.8" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="35.5" y="48" width="13" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="34" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{vesi kiehuu tai höyry tiivistyy}$</div></foreignObject>
+  <foreignObject x="794" y="59" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{höyrystymislämpö}$</div></foreignObject>
+  <rect x="794" y="84" width="100" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="85.5" width="92" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q = rm$</div></foreignObject>
+  <path d="M720,113.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,124)">
+  <rect x="2" y="8" width="60" height="38" rx="5" fill="none" stroke="#1a4b2e" stroke-width="1.5"/>
+  <rect x="6" y="12" width="52" height="30" rx="3" fill="none" stroke="#7d9a86" stroke-width="1.2"/>
+  <rect x="9" y="19" width="16" height="16" rx="2" fill="#dfe6d5" stroke="#d76a10" stroke-width="2"/>
+  <rect x="39" y="19" width="16" height="16" rx="2" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <path d="M27,27 L37,27" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M32.2,24.4 L37,27 L32.2,29.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="8" y="49" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_\text{l}$</div></foreignObject>
+  <foreignObject x="38" y="49" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$Q_\text{v}$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{eristetty astia, sekoitus}$</div></foreignObject>
+  <foreignObject x="78" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpötasapaino}$</div></foreignObject>
+  <rect x="78" y="168" width="250" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="82" y="169.5" width="242" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$Q_\text{luovutettu} = Q_\text{vastaanotettu}$</div></foreignObject>
+  <path d="M4,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(362,124)">
+  <rect x="4" y="17" width="42" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="17" y="1" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$l_0$</div></foreignObject>
+  <rect x="4" y="33" width="54" height="8" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="21" y="43" width="8" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$l$</div></foreignObject>
+  <path d="M46,19 V55" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <path d="M46,52 H58 M46,48.5 v7 M58,48.5 v7" fill="none" stroke="#d76a10" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="44" y="53" width="18" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta l$</div></foreignObject>
+  </g>
+  <foreignObject x="436" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{kappaleen pituus muuttuu}$</div></foreignObject>
+  <foreignObject x="436" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
+  <rect x="436" y="168" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="440" y="169.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$l = l_0(1 + \alpha\Delta T)$</div></foreignObject>
+  <path d="M362,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(720,124)">
+  <path d="M16,8 H28 V34 a13,13 0 1 1 -12,0 Z" fill="#ffffff" stroke="#1a4b2e" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M17.5,23 H26.5 V35.5 a11.5,11.5 0 1 1 -9,0 Z" fill="#dfe6d5" stroke-linejoin="round"/>
+  <path d="M17.5,23 H38" fill="none" stroke="#d76a10" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17.5,34 H38" fill="none" stroke="#7d9a86" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 2.5"/>
+  <foreignObject x="39" y="15" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V$</div></foreignObject>
+  <foreignObject x="37" y="29" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$V_0$</div></foreignObject>
+  <foreignObject x="40" y="48" width="20" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$\Delta T$</div></foreignObject>
+  </g>
+  <foreignObject x="794" y="118" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{nesteen tilavuus muuttuu}$</div></foreignObject>
+  <foreignObject x="794" y="143" width="262" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{lämpölaajeneminen}$</div></foreignObject>
+  <rect x="794" y="168" width="190" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="798" y="169.5" width="182" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$V = V_0(1 + \gamma\Delta T)$</div></foreignObject>
+  <path d="M720,197.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
+  <g transform="translate(4,202)">
+  <rect x="23" y="4" width="18" height="56" rx="1.5" fill="#dfe6d5" stroke="#1a4b2e" stroke-width="1.5"/>
+  <foreignObject x="27" y="7" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$A$</div></foreignObject>
+  <path d="M2,32 L21,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M16.2,29.4 L21,32 L16.2,34.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M43,32 L62,32" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round"/>
+  <path d="M57.2,29.4 L62,32 L57.2,34.6" fill="none" stroke="#d76a10" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <foreignObject x="48" y="13" width="10" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$P$</div></foreignObject>
+  <foreignObject x="2" y="43" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T_1$</div></foreignObject>
+  <foreignObject x="46" y="43" width="16" height="14" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:12px;color:#1a4b2e">$T_2$</div></foreignObject>
+  </g>
+  <foreignObject x="78" y="210" width="262" height="22" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:18px">$\text{lämpö johtuu seinän läpi}$</div></foreignObject>
+  <foreignObject x="78" y="235" width="86" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:17px;color:#6b7480">$\to\ \text{U-arvo}$</div></foreignObject>
+  <rect x="172" y="233" width="140" height="24" rx="7" fill="#1a4b2e"/>
+  <foreignObject x="176" y="234.5" width="132" height="20" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:17px;color:#ffffff">$P = UA\Delta T$</div></foreignObject>
+  <path d="M4,269.5 h336" fill="none" stroke="#e3dccb" stroke-width="1" style="stroke:var(--line,#e3dccb)"/>
 </svg>
 
 Kokeessa seuraa ensin energiaa: mistä se lähtee, mihin se menee ja muuttuuko olomuoto matkalla. Valitse kaava vasta sitten.

@@ -1,0 +1,67 @@
+{
+ "v": 1,
+ "nimi": "The transformer",
+ "variantit": {
+  "u2": {
+   "tilanne": {
+    "mokki": "Electricity reaches a summer cottage across the lake through a lake cable. The transformer in the small building next to the house is ideal. Its primary coil has ${{n1}}$ turns and its secondary coil ${{n2}}$ turns. The alternating voltage across the primary coil is ${{u1}}\\,\\text{kV}$.",
+    "talo": "Electricity reaches a house on the far shore of the lake through a lake cable. The transformer in the small building next to the house is ideal. Its primary coil has ${{n1}}$ turns and its secondary coil ${{n2}}$ turns. The alternating voltage across the primary coil is ${{u1}}\\,\\text{kV}$.",
+    "ranta": "Electricity reaches a red house by the lake through a lake cable. The transformer in the small building next to the house is ideal. Its primary coil has ${{n1}}$ turns and its secondary coil ${{n2}}$ turns. The alternating voltage across the primary coil is ${{u1}}\\,\\text{kV}$."
+   },
+   "kysymys": "Calculate the voltage across the secondary coil in $\\text{V}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U_1={{u1}}\\,\\text{kV}$, $N_1={{n1}}$, $N_2={{n2}}$. Asked: $U_2$ in $\\text{V}$.",
+    "**Principle.** In an ideal transformer the voltages are in the ratio of the numbers of turns: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}=\\dfrac{I_1}{I_2}$. A transformer works only on alternating voltage.",
+    "**Formula.** $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ U_2=U_1\\dfrac{N_2}{N_1}$",
+    "**Conversions.** The primary voltage is in kilovolts, but the answer is asked in volts: $1\\,\\text{kV}=1000\\,\\text{V}$, so $U_1={{u1}}\\cdot1000\\,\\text{V}$.",
+    "**Substitution.** $U_2={{u1}}\\cdot1000\\,\\text{V}\\cdot\\dfrac{ {{n2}} }{ {{n1}} }$",
+    "**Answer.** $U_2={{a}}\\,\\text{V}$. The given values have at least {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The secondary coil has far fewer turns than the primary, so the voltage drops to a few hundred volts, as in a household network."
+   ],
+   "kuva_alt": "A power line leads to a small transformer station, a cable runs along the bottom of a lake, and on the far shore there is another small transformer station next to a red house."
+  },
+  "i2": {
+   "tilanne": {
+    "halogeeni": "A halogen lamp gets alternating current from an ideal transformer. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$.",
+    "pienoisrata": "A model railway gets alternating current from an ideal transformer. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$.",
+    "ovikello": "A doorbell gets alternating current from an ideal transformer. The primary coil has ${{n1}}$ turns and the secondary coil ${{n2}}$ turns. The current in the primary coil is ${{i1}}\\,\\text{A}$."
+   },
+   "kysymys": "Calculate the current in the secondary coil in $\\text{A}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $I_1={{i1}}\\,\\text{A}$, $N_1={{n1}}$, $N_2={{n2}}$. Asked: $I_2$ in $\\text{A}$.",
+    "**Principle.** In an ideal transformer the power is conserved. The currents are in the inverse ratio of the numbers of turns: $\\dfrac{I_1}{I_2}=\\dfrac{N_2}{N_1}$.",
+    "**Formula.** $\\dfrac{I_1}{I_2}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ I_2=I_1\\dfrac{N_1}{N_2}$",
+    "**Conversions.** None needed: the current is in amperes and the numbers of turns have no unit.",
+    "**Substitution.** $I_2={{i1}}\\,\\text{A}\\cdot\\dfrac{ {{n1}} }{ {{n2}} }$",
+    "**Answer.** $I_2={{a}}\\,\\text{A}$. The given values have at least {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The secondary coil has fewer turns, so the voltage drops and the current rises: $I_2$ is larger than $I_1$."
+   ]
+  },
+  "u1": {
+   "tilanne": {
+    "mokki": "Electricity reaches a summer cottage across the lake through a lake cable. The transformer in the small building next to the house is ideal. Its primary coil has ${{n1}}$ turns and its secondary coil ${{n2}}$ turns. The alternating voltage across the secondary coil is ${{u2}}\\,\\text{V}$.",
+    "talo": "Electricity reaches a house on the far shore of the lake through a lake cable. The transformer in the small building next to the house is ideal. Its primary coil has ${{n1}}$ turns and its secondary coil ${{n2}}$ turns. The alternating voltage across the secondary coil is ${{u2}}\\,\\text{V}$.",
+    "ranta": "Electricity reaches a red house by the lake through a lake cable. The transformer in the small building next to the house is ideal. Its primary coil has ${{n1}}$ turns and its secondary coil ${{n2}}$ turns. The alternating voltage across the secondary coil is ${{u2}}\\,\\text{V}$."
+   },
+   "kysymys": "Calculate the voltage across the primary coil in $\\text{kV}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $U_2={{u2}}\\,\\text{V}$, $N_1={{n1}}$, $N_2={{n2}}$. Asked: $U_1$ in $\\text{kV}$.",
+    "**Principle.** In an ideal transformer the voltages are in the ratio of the numbers of turns: $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}=\\dfrac{I_1}{I_2}$. A transformer works only on alternating voltage.",
+    "**Formula.** $\\dfrac{U_2}{U_1}=\\dfrac{N_2}{N_1}\\ \\Rightarrow\\ U_1=U_2\\dfrac{N_1}{N_2}$",
+    "**Conversions.** The answer is asked in kilovolts: $1\\,\\text{kV}=1000\\,\\text{V}$, so $1\\,\\text{V}=0.001\\,\\text{kV}$.",
+    "**Substitution.** $U_1={{u2}}\\cdot0.001\\,\\text{kV}\\cdot\\dfrac{ {{n1}} }{ {{n2}} }$",
+    "**Answer.** $U_1={{a}}\\,\\text{kV}$. The given values have at least {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The primary coil has many more turns than the secondary, so the primary voltage is much higher. About $20\\,\\text{kV}$ is typical of a local distribution line."
+   ],
+   "kuva_alt": "A power line leads to a small transformer station, a cable runs along the bottom of a lake, and on the far shore there is another small transformer station next to a red house."
+  }
+ },
+ "virheet": {
+  "u2-ei-muunnosta": "The primary voltage is in kilovolts. Convert it to volts before you use it: $1\\,\\text{kV}=1000\\,\\text{V}$.",
+  "u2-kaanteinen": "The turns ratio is upside down. The voltages are in the ratio $U_2/U_1=N_2/N_1$, so the coil with fewer turns has the lower voltage.",
+  "i2-kaanteinen": "The ratio is upside down. The currents are in the inverse ratio of the turns: $I_1/I_2=N_2/N_1$.",
+  "i2-pelkka-suhde": "This is only the turns ratio. Multiply the primary current by the ratio.",
+  "u1-ei-muunnosta": "The result is still in volts. Convert it to kilovolts: $1\\,\\text{V}=0.001\\,\\text{kV}$.",
+  "u1-kaanteinen": "The turns ratio is upside down. The voltages are in the ratio $U_2/U_1=N_2/N_1$, so the coil with more turns has the higher voltage."
+ }
+}

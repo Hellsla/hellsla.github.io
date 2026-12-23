@@ -1,12 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 1afbbb3811a72e38
+CONTENT-HASH: 268e8b99fd089bac
 
 ## Blocking
 - none
 
 ## Polish
-- lesson.md:31 — 'kukin varausmäärä' on vaikea S2-lukijalle — 'Jännite kertoo, kuinka paljon energiaa varaus kuljettaa mukanaan.'
+- none
 
 ## Checked
-- Häviövaihtoehdot ovat lyhyitä ja rinnakkaisia; jokaisessa häiritsijässä on yksi virhekäsitys, ja palaute korjaa sen.
-- Vihjeen välimerkki on korjattu.
+- Third misconception: now states the real error (subtracting the percentage as if it were an amount of energy) and the following sentence repairs it; wording is clear and agrees with the previous paragraph.

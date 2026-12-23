@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: f07b3a1c43f43552
+CONTENT-HASH: 12b75ab7d25c00c1
 
 ## Blocking
 - none
 
 ## Polish
-- solutions.md:4 (fy2-s1 a, Annettu) — kaksi 'ja'-sanaa peräkkäin — '... $t = 8760\,\text{h}$ ja kaupungin vuosikulutus $E = 380\,\text{GWh}$. Lisäksi elinkaaren päästökertoimet: ...'
+- none
 
 ## Checked
-- Muutos viime hyväksynnän (c6e31a3) jälkeen: s1-tehtävän kysymys 'Kuinka monta prosenttia päästö on pienempi ... kuin kivihiilellä?' on selvempi ja vastaa samoja vastauskenttiä.
-- Aiempi arvio tehtävistä, arviointikriteereistä ja ratkaisuista pätee.
-- docs/coverage/FY2.md ei ole, eikä se ole paketissa; kattavuutta ei arvioitu.
+- Changed place only (fy2-s1 solution, Peak): 60-65 MW supply and 15-20 MW shortfall follow from the 80 MW demand (wind between 0 and 4.5 MW); the student can follow it.
+- No change to tasks or rubric; the range fits the rubric's calm-evening reasoning. Coverage not rejudged.

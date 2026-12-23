@@ -914,7 +914,7 @@
    "choices": [
     {
      "text": "Noin $0{,}9\\,\\text{MeV}$",
-     "feedback": "Tämä on sidosenergian kasvu yhtä nukleonia kohti. Reaktiossa on $240$ nukleonia, joten energia on jaettava niille kaikille."
+     "feedback": "Tämä on sidosenergian kasvu yhtä nukleonia kohti. Reaktiossa on $240$ nukleonia, joten kasvu on kerrottava nukleonien lukumäärällä."
     },
     {
      "text": "Noin $200\\,\\text{MeV}$",
