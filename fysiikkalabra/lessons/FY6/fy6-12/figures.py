@@ -82,9 +82,9 @@ def tasapotentiaali():
         f.tex(x0 - 14, y, fi(v) + r"\,\text{V}", "end", POT, w=86)
     f.tex(x0 - 14, top, r"200\,\text{V}", "end", POT, w=86)
     f.tex(x0 - 14, bot, r"0\,\text{V}", "end", POT, w=86)
-    for x in (230, 350, 430):
+    for x in (220, 320, 420):
         f.arrow(x, top + 12, x, bot - 14, FIELD, 2.5, 14)
-    f.tex(242, top + (bot - top) * 3 / 8, r"\overline{E}", "start", FIELD)
+    f.tex(232, top + (bot - top) * 3 / 8, r"\overline{E}", "start", FIELD)
     bracket(f, 500, bot - (bot - top) / 4, bot)
     f.tex(512, bot - (bot - top) / 8, r"1{,}0\,\text{cm}", "start", w=78)
     bracket(f, 500, top, top + (bot - top) / 4)

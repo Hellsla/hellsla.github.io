@@ -162,7 +162,8 @@ def kenttaviivat():
             "lähtee tasaisesti joka suuntaan kaksitoista vihreää suoraa kenttäviivaa nuolet ulospäin; viivat harvenevat "
             "kauempana varauksesta. Oikealla positiivinen ja yhtä suuri negatiivinen varaus vierekkäin. Kenttäviivat lähtevät "
             "positiivisesta varauksesta ja kaartuvat negatiiviseen varaukseen; viivat ovat tiheimmillään varausten "
-            "lähellä ja niiden välissä. Viivat eivät leikkaa toisiaan.")
+            "lähellä ja niiden välissä. Viivat eivät leikkaa toisiaan. Kuvan reunaan katkeavat viivat jatkuvat kuvan "
+            "ulkopuolella, ja negatiiviseen varaukseen tulee yhtä monta viivaa kuin positiivisesta lähtee.")
     f.line(250, 20, 250, 320, RULE, 2, "6 6")
     # a point charge
     cx, cy = 125, 165
@@ -189,13 +190,16 @@ def kenttaviivat():
         for _ in range(900):
             ex, ey = E(x, y); e = math.hypot(ex, ey)
             x, y = x + ex / e * 1.5, y + ey / e * 1.5
-            if math.hypot(x - qb[0], y - qb[1]) < 24 or not (262 < x < 588 and 26 < y < 290):
+            if math.hypot(x - qb[0], y - qb[1]) < 24 or not (272 < x < 588 and 40 < y < 290):
                 break
             pts.append((x, y))
-        pts = pts[::4] + [pts[-1]]
-        polyline(f, pts, FIELD, 2)
-        if len(pts) > 6:
-            head_on(f, pts, FIELD)
+        pts = pts[::2] + [pts[-1]]
+        # a line cut by the frame comes back to -Q: its mirror image about the middle, x = 430, run the other way
+        cut = math.hypot(x - qb[0], y - qb[1]) >= 24
+        for line in [pts] + ([[(qa[0] + qb[0] - px, py) for px, py in reversed(pts)]] if cut else []):
+            polyline(f, line, FIELD, 2)
+            if len(line) > 6:
+                head_on(f, line, FIELD)
     big_charge(f, *qa, 1, 22)
     big_charge(f, *qb, -1, 22)
     f.tex(430, 312, r"+Q \text{ ja } -Q", "middle", w=170)

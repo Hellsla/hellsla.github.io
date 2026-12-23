@@ -14,18 +14,18 @@ Paristossa kemialliset reaktiot erottavat varauksia toisistaan ja ylläpitävät
 <svg data-fig="model" viewBox="0 0 600 344" role="img" aria-label="Kytkentäkaavio, ei mittakaavassa: pariston malli. Katkoviivalla rajatun pariston sisällä on ideaalinen jännitelähde, jonka lähdejännite on E, ja sen kanssa sarjassa sisäinen resistanssi Rs. Pariston plusnapa on oikealla ylhäällä ja miinusnapa oikealla alhaalla. Navoista johtimet kulkevat ulkoiseen kuormitusvastukseen R. Napojen väliin on kytketty jännitemittari, joka mittaa napajännitteen U. Violetit nuolet näyttävät virran I: ulkoisessa piirissä plusnavalta kuorman kautta miinusnavalle ja pariston sisällä miinusnavalta plusnavalle." style="max-width:100%;font-size:24px">
   <rect x="30" y="58" width="192" height="256" rx="12" fill="#eef5f9" stroke="#6b7480" stroke-width="2" stroke-dasharray="8 6"/>
   <foreignObject x="71" y="17.5" width="110" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{paristo}$</div></foreignObject>
-  <polyline points="222,88 106,88 106,134" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <line x1="82" y1="134" x2="130" y2="134" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
-  <line x1="94" y1="148" x2="118" y2="148" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
-  <polyline points="106,148 106,196" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <rect x="94" y="196" width="24" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
-  <polyline points="106,256 106,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
-  <foreignObject x="62" y="113.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
-  <foreignObject x="62" y="141.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
-  <foreignObject x="140" y="126.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
-  <foreignObject x="128" y="211.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
-  <path d="M106,168 L98,188 L114,188 Z" fill="#7048e8" stroke-linejoin="round"/>
-  <foreignObject x="120" y="163.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
+  <polyline points="222,88 106,88 106,116" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <rect x="94" y="116" width="24" height="60" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
+  <polyline points="106,176 106,224" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="82" y1="224" x2="130" y2="224" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="94" y1="238" x2="118" y2="238" stroke="#1f2933" stroke-width="7" stroke-linecap="butt"/>
+  <polyline points="106,238 106,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <foreignObject x="62" y="203.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$+$</div></foreignObject>
+  <foreignObject x="62" y="231.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$-$</div></foreignObject>
+  <foreignObject x="140" y="216.5" width="30" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$E$</div></foreignObject>
+  <foreignObject x="128" y="131.5" width="44" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$R_\text{s}$</div></foreignObject>
+  <path d="M106,190 L98,210 L114,210 Z" fill="#7048e8" stroke-linejoin="round"/>
+  <foreignObject x="120" y="185.5" width="24" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#7048e8">$I$</div></foreignObject>
   <polyline points="222,88 530,88 530,284 222,284" fill="none" stroke="#1f2933" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="222" cy="88" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
   <circle cx="222" cy="284" r="7" fill="#ffffff" stroke="#1f2933" stroke-width="3"/>
