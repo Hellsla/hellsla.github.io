@@ -1,15 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 1bcc3abff76007dc
-SCOPE: delta added-exercise from d5eedf037682347f base 59cea5741c08
+CONTENT-HASH: 4e24d7fa02c2763f
 
 ## Blocking
-None.
 
 ## Polish
-- [Minor] solutions.md fy3-6-L1-10 — the Tarkempi lasku chain ends in 17 564 kJ and the next sentence jumps to J — give the result in J too or say "eli 1,8·10^7 J" in the chain.
+- none
 
 ## Checked
-- Delta: fy3-6-L1-10 (open-exercises-1280-9): aligned chain, units, Assumptions, Järkevyys. Layout fine.
+- Delta: fy3-6-L3-03 formula (fi-easy), captures fy3-6-open-exercises-L3-1280-3 and -4, current for this hash.
+- The reason (Q = cmΔT) now stands on its own row, clearly apart from ΔT; the previous Major finding is resolved.
+- Surrounding solution and card layout intact; KaTeX renders, no clipping.
+- No phone capture of the opened solution; 360/390 px rely on the packet's layout checks.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 4

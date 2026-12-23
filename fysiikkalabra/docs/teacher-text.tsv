@@ -64,6 +64,11 @@ date	lang	id	file	before	after	source
 2026-11-28	en	fy7-10	content/en/FY7/fy7-10/inquiry.json	f915b8d87a8e2dc2	6a7ccf658806c1e1	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-11-28	en	fy8-1	content/en/FY8/fy8-1/inquiry.json	07f2d55eca128af5	96b624499e36ccd4	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-11-28	en	fy5-2	content/en/FY5/fy5-2/exercises/exercises.json	05c14c53733cb691	9fa063c41e20c656	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-12	fi	fy7-10	content/fi/FY7/fy7-10/inquiry.json	0dc92f7a542804ce	68c5660ee04ec560	B 386 (teacher 2026-12-12 "hyväksyn", docs/hyvaksynnat.md)
+2026-12-12	en	fy7-10	content/en/FY7/fy7-10/figures.json	813e5e3e177a3c42	234f31cbe831677b	B 386 (teacher 2026-12-12 "hyväksyn", docs/hyvaksynnat.md)
+2026-12-12	en	fy7-10	content/en/FY7/fy7-10/inquiry.json	6a7ccf658806c1e1	71245fcfe0eac13b	B 386 (teacher 2026-12-12 "hyväksyn", docs/hyvaksynnat.md)
+2026-12-12	fi-easy	fy7-10	content/fi-easy/FY7/fy7-10/figures.json	fd934c14640a0f36	9d4c9119ff8d9c1d	B 386 (teacher 2026-12-12 "hyväksyn", docs/hyvaksynnat.md)
+2026-12-12	fi-easy	fy7-10	content/fi-easy/FY7/fy7-10/inquiry.json	2e537676993318fa	a84dd26789633312	B 386 (teacher 2026-12-12 "hyväksyn", docs/hyvaksynnat.md)
 2026-12-20	fi	fy8-14	content/fi/FY8/fy8-14/inquiry.json	8c32930193396022	326f50e30782c229	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md (kohdat 1-4 ja sim-spec 5)
 2026-12-20	fi	fy8-14	lessons/FY8/fy8-14/sim-spec.md	bc6612e91113bc43	ecf67525d6f4cbee	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md (kohdat 1-4 ja sim-spec 5)
 2026-12-20	en	fy8-14	content/en/FY8/fy8-14/inquiry.json	f6e9edf6f5299721	e005915b19b333e0	opettaja 2026-12-20 "Hyväksyn kaikki", B 510 hyvaksynnat.md (kohdat 1-4 ja sim-spec 5)
@@ -122,3 +127,195 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy3-5	content/fi-easy/FY3/fy3-5/inquiry.json	5ab2bd0a195f3a7c	1cd2a5b0115a981b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	fi-easy	fy3-7	content/fi-easy/FY3/fy3-7/exercises/exercises.json	77f08d0d0d01f1e8	4fa00e5bc627df55	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
 2026-12-23	fi-easy	fy3-7	content/fi-easy/FY3/fy3-7/exercises/solutions.md	4f20a9e86f6a797e	5ca5870023c939cd	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-22	fi	fy8-1	content/fi/FY8/fy8-1/exit-ticket.json	228f2aa53358e246	7b4ce859444797a5	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-1	content/fi/FY8/fy8-1/inquiry.json	52f496dd9844e931	7e34217b0f70f36f	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-1	content/fi/FY8/fy8-1/lesson.md	347073fe256be878	c2a2f9a2991c79b0	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-1	lessons/FY8/fy8-1/sim-spec.md	6bfefb4eea1bb979	588dd458c44baa92	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-1	content/fi/FY8/fy8-1/exercises/exercises.json	c2a24f64a431377d	545c586d29123b27	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-1	content/fi/FY8/fy8-1/exercises/solutions.md	17d39e4866864c22	e1b1d26848907fee	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-1	content/en/FY8/fy8-1/exit-ticket.json	2a8f18289f8e9344	c5a365a3fc78f93f	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-1	content/en/FY8/fy8-1/inquiry.json	96b624499e36ccd4	d56d526ea380e398	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-1	content/en/FY8/fy8-1/lesson.md	4fd5182b12c07a8e	f84fabf0f76f2f88	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-1	content/en/FY8/fy8-1/exercises/exercises.json	7691a0f743770ba8	8c45b26f2cd128e0	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-1	content/en/FY8/fy8-1/exercises/solutions.md	a0625aa1ba45e9cb	eb5519c4dc3e2dd0	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-1	content/en/FY8/fy8-1/figures.json	4d8eca401683a5d2	f8064c68b25ff099	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-1	content/fi-easy/FY8/fy8-1/exit-ticket.json	d034b3bde7f0774b	e4f16fc99fff517a	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-1	content/fi-easy/FY8/fy8-1/inquiry.json	4845e450a581d164	34bb6fa4058af5a3	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-1	content/fi-easy/FY8/fy8-1/lesson.md	db3fb87f56f57374	f7acc4508ad73be2	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-1	content/fi-easy/FY8/fy8-1/exercises/exercises.json	b7d9d86f54b44254	d3a84485cb5f3177	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-1	content/fi-easy/FY8/fy8-1/exercises/solutions.md	718dd9f50c3bb5a2	9edc3be84aaf4bc8	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-1	content/fi-easy/FY8/fy8-1/figures.json	ec020ba016ae4ba2	bf759a4e9962b07c	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-2	content/fi/FY8/fy8-2/inquiry.json	61db4d9856346a2a	5a2e9dbfef087763	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-2	content/fi/FY8/fy8-2/lesson.md	1fd0ca9c535f4cc1	685d3c737d6164cc	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-2	content/en/FY8/fy8-2/figures.json	c65ee520d696ba08	1f01ea8722eb4cb3	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-2	content/en/FY8/fy8-2/inquiry.json	54e2f2a2d2df9a87	1ceacc12cd6697e4	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-2	content/en/FY8/fy8-2/lesson.md	32aa8e7757d41e52	95abb293f46245f8	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-2	content/fi-easy/FY8/fy8-2/figures.json	2b10effc80d8e267	c0bb7c5b6f392438	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-2	content/fi-easy/FY8/fy8-2/inquiry.json	8fad2e492d850959	44524627927338fd	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-2	content/fi-easy/FY8/fy8-2/lesson.md	02e607667f0e62e4	7db707f6a1c64188	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-4	content/fi/FY8/fy8-4/lesson.md	9bcffd95e9508085	2a766ec998608ae4	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-4	content/fi/FY8/fy8-4/exercises/exercises.json	00243ce5f0092b97	9f17e28612900457	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-4	content/fi/FY8/fy8-4/exercises/solutions.md	eb9e74b9fefb9ca9	95d2f2ecc5e70f5c	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-4	content/en/FY8/fy8-4/lesson.md	853350a09c922c75	1ed28cf06d110962	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-4	content/en/FY8/fy8-4/exercises/exercises.json	edcf8ea415baa879	2624f5dcc819efc6	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-4	content/en/FY8/fy8-4/exercises/solutions.md	fcb23173a566aaf2	81fc21fab668edc5	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-4	content/fi-easy/FY8/fy8-4/lesson.md	257a6877b0262197	ee1c5dc25bbd40d0	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-4	content/fi-easy/FY8/fy8-4/exercises/exercises.json	9b534c3fdc959edc	e0c629d4778d467f	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-4	content/fi-easy/FY8/fy8-4/exercises/solutions.md	d3396d8f2ac5a6eb	cf0f074424a8d19e	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-5	content/fi/FY8/fy8-5/inquiry.json	1c6ab4e7dd924fad	65550fb35fa5feb1	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-5	content/fi/FY8/fy8-5/lesson.md	b41acff902cb7ca9	fab6fccd248d283a	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-5	content/en/FY8/fy8-5/inquiry.json	af09f22f377b8fdf	b988241f7771c8e2	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-5	content/en/FY8/fy8-5/lesson.md	a777590f4b44aa62	59454727b38a41ae	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-5	content/fi-easy/FY8/fy8-5/inquiry.json	093874eb268933dc	ff0ed0b196917621	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-5	content/fi-easy/FY8/fy8-5/lesson.md	f74fb95bef1ed34b	a7c37596ae854ef8	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-8	content/fi/FY8/fy8-8/inquiry.json	9fe35a8936587858	5150f89dff0b7776	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-8	content/fi/FY8/fy8-8/lesson.md	6c31e73a20d80a18	d4604364c4b5af59	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-8	content/fi/FY8/fy8-8/exercises/solutions.md	579f7a0fd94b8d11	8cc5937c213e1eaa	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-8	content/en/FY8/fy8-8/inquiry.json	1ce0c7edec3872a9	b863385866e091de	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-8	content/fi-easy/FY8/fy8-8/lesson.md	7ae78b44f7b9a0b8	444df21d1e29f538	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-8	content/fi-easy/FY8/fy8-8/exercises/solutions.md	61493d9892dedda0	783a7299c20d462c	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-10	content/fi/FY8/fy8-10/lesson.md	5b0267cc24ee2c37	c82ca9dc1c970068	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-10	content/fi/FY8/fy8-10/exercises/exercises.json	e62edea8949b8d7d	ec3c0058eccbf9ad	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-10	content/fi/FY8/fy8-10/exercises/solutions.md	8916a8d23ebd0add	421e3bbb743c09f9	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-10	content/en/FY8/fy8-10/lesson.md	ef5dbb8114e87ac9	7ad1cd1317fb3d1b	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-10	content/en/FY8/fy8-10/exercises/exercises.json	cd0dd29c991e0bc0	450abfd5eab028c7	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-10	content/en/FY8/fy8-10/exercises/solutions.md	1b37cce9ef8a6dd1	5646300dbcfddb18	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-10	content/fi-easy/FY8/fy8-10/lesson.md	3d49d484efc8b6cd	8ac2d7b485edb25d	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-10	content/fi-easy/FY8/fy8-10/exercises/exercises.json	7b2891659a26ccc1	08cb659e77c03d12	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-10	content/fi-easy/FY8/fy8-10/exercises/solutions.md	0d837fac173f3001	1643282fe801f383	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-11	content/fi/FY8/fy8-11/lesson.md	90063489b0977ba4	83f3899c7eb842fb	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-11	content/fi/FY8/fy8-11/exercises/solutions.md	79b4dc306153984b	bee828f9f9d08b2f	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-11	content/en/FY8/fy8-11/lesson.md	0261be1189248271	d00250471388d05c	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-11	content/en/FY8/fy8-11/exercises/solutions.md	03f0def208c7a33f	f2983afdb6c81430	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-11	content/en/FY8/fy8-9/figures.json	9631bf4641779969	e4ff21a840a32d3b	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-11	content/fi-easy/FY8/fy8-11/figures.json	d81039bd9fc30818	48fe3f02a8eaae99	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-11	content/fi-easy/FY8/fy8-11/lesson.md	12ccb4a61059a792	9ed616f9a44b98d6	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-11	content/fi-easy/FY8/fy8-11/exercises/solutions.md	463ac887afd7f957	9961c8ccddceaaf6	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-11	content/fi-easy/FY8/fy8-9/figures.json	a47106a2a31e0bed	82b0114b7cff982b	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-12	content/fi/FY8/fy8-12/lesson.md	7c52e0370d95cf80	c4cc35271c5a128c	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-12	content/en/FY8/fy8-12/lesson.md	e398a83345882b0f	87e68bd994fb36b5	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-12	content/fi-easy/FY8/fy8-12/lesson.md	c5316fc746da476b	5f430b58cf9064b5	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-13	content/fi/FY8/fy8-13/inquiry.json	635ac110e4ef7d77	8b3d8699f8d3f7f1	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-13	content/en/FY8/fy8-13/inquiry.json	9029fd670e3642cd	6470ea5b07959a5c	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-13	content/fi-easy/FY8/fy8-13/inquiry.json	6d1a1b525e4c71a2	bf410a170de1fe94	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-14	content/fi/FY8/fy8-14/lesson.md	1afa69a2c4b76344	396dd52fef880f6d	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-14	content/fi/FY8/fy8-14/exercises/exercises.json	8a01141587b5ef60	908e48c89d505ab1	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-14	content/fi/FY8/fy8-14/exercises/solutions.md	4593edb6b1713f8b	da133f5c4e5e183e	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-14	content/en/FY8/fy8-14/lesson.md	9e399c299662b8c0	971f62e04adb44d6	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-14	content/en/FY8/fy8-14/exercises/exercises.json	9a20553cbaa4deb3	d45f35c411e712f2	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-14	content/en/FY8/fy8-14/exercises/solutions.md	64fb671f70e5de2d	09ba78a360aa0475	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-14	content/fi-easy/FY8/fy8-14/lesson.md	68bbdeb1505abc4c	9bd62373c63c505a	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-14	content/fi-easy/FY8/fy8-14/exercises/exercises.json	0970e26eb4bc997c	6e4aa8a2d2d15c07	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-14	content/fi-easy/FY8/fy8-14/exercises/solutions.md	e0359942a892f134	1a389f73cbdce1c9	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-16	content/fi/FY8/fy8-16/inquiry.json	46edfb308f241f81	9777066d48d0d286	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-16	content/fi/FY8/fy8-16/lesson.md	0e4f3b24055b73d8	a9c0cb7b15b08de5	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-16	content/fi/FY8/fy8-16/exercises/exercises.json	303722c6ea267112	2bab51a6d8dbe545	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-16	content/fi/FY8/fy8-16/exercises/solutions.md	18810712303cc042	87eb314a3eb16af4	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-16	content/en/FY8/fy8-16/figures.json	a95b186ec4e65305	b03720d9c5ab35c7	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-16	content/en/FY8/fy8-16/inquiry.json	94ade39f3d59abf3	8d9e49397db4a525	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-16	content/en/FY8/fy8-16/lesson.md	82945f77f9be45dd	b2801aa4ba7350ec	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-16	content/en/FY8/fy8-16/exercises/exercises.json	8b3a468791f96e62	7b36a987e8b3129f	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	en	fy8-16	content/en/FY8/fy8-16/exercises/solutions.md	98e21ad26188fd15	7c3f50a6b0e1878f	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-16	content/fi-easy/FY8/fy8-16/figures.json	4f7389954df9284f	54bad520d10714c3	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-16	content/fi-easy/FY8/fy8-16/inquiry.json	4801565f072bfce3	e0ce18e947672c36	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-16	content/fi-easy/FY8/fy8-16/lesson.md	17090aec0d22ec01	770c1897d3a299cd	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-16	content/fi-easy/FY8/fy8-16/exercises/exercises.json	4dddefb8313ede0c	4640aa23ac5ba517	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-16	content/fi-easy/FY8/fy8-16/exercises/solutions.md	82a83ec9f45f250c	90d8688781858077	docs/hyvaksynnat.md mainissa (51cd20d2): B 557, B 591, B 603, B 605, B 609, B 612, B 624, B 638 (yövaltuus B 635)
+2026-12-22	fi	fy8-6	content/fi/FY8/fy8-6/inquiry.json	bc4e6ed1df057f0a	3ef9c24620152964	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi	fy8-6	content/fi/FY8/fy8-6/lesson.md	b5f064009ad89eeb	caa4cc6b8dd22e39	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi	fy8-6	content/fi/FY8/fy8-6/exercises/exercises.json	78a1bc2a472d2694	8aba3318be317d42	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi	fy8-6	content/fi/FY8/fy8-6/exercises/solutions.md	3da3e194e1ce688c	1451601ab05eb225	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/inquiry.json	6e9c1a59744fe795	74a1029ca85caef3	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/lesson.md	3ba2f348ac83f5ca	a87ef625a7266296	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/exercises/exercises.json	4da9c6aff5a25855	aac0eb38f5f09a94	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-6	content/fi-easy/FY8/fy8-6/exercises/solutions.md	b11e1ce1d59caeb6	00240693cd646c71	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi	fy8-9	content/fi/FY8/fy8-9/inquiry.json	897dc1651e3ba073	0882bf488c952f42	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi	fy8-9	content/fi/FY8/fy8-9/lesson.md	58944563b355f91b	8a1ddecd1c78d90d	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi	fy8-9	content/fi/FY8/fy8-9/exercises/exercises.json	c59e77ad60897477	aed094912df32474	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi	fy8-9	content/fi/FY8/fy8-9/exercises/solutions.md	34dc9d63c2b2d2c5	5d16610284eab8c4	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	en	fy8-9	content/en/FY8/fy8-9/inquiry.json	83769e2ecc50eff4	374b2d9ec2e23948	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	en	fy8-9	content/en/FY8/fy8-9/lesson.md	8d5767cd478d06a2	b7391f1cbaa1d6aa	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	en	fy8-9	content/en/FY8/fy8-9/exercises/exercises.json	d6fb6e2eadc43e83	924724f514b64986	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	en	fy8-9	content/en/FY8/fy8-9/exercises/solutions.md	9c126fa96d090169	3814506c51a964a4	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-9	content/fi-easy/FY8/fy8-9/inquiry.json	5e36df5e96211a43	7a040d4ccd996cb4	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-9	content/fi-easy/FY8/fy8-9/lesson.md	65acbfbdfc10de5f	a0624f03fc92bafd	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-9	content/fi-easy/FY8/fy8-9/exercises/exercises.json	fe92a2dbd6f0fe0e	3bf271a78105e98f	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi-easy	fy8-9	content/fi-easy/FY8/fy8-9/exercises/solutions.md	00936876c74b0a3a	068883ed254f30ee	docs/hyvaksynnat.md mainissa (b849ba30): B 557, B 603, B 605, B 612, B 624, B 638, B 666 (yövaltuus B 635)
+2026-12-22	fi	fy1-4	content/fi/FY1/fy1-4/exercises/solutions.md	7b65484676e03d0b	f408e81cb4655942	B 557 (docs/hyvaksynnat.md, KORJAUKSET.md), opettaja 2026-12-22: Hyväksyn
+2026-12-22	en	fy1-4	content/en/FY1/fy1-4/exercises/solutions.md	2542ecee5615372f	3621a66aca3acbcc	B 557 (docs/hyvaksynnat.md, KORJAUKSET.md), opettaja 2026-12-22: Hyväksyn
+2026-12-22	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/exercises/solutions.md	2269a20e59edcee3	ce11aa2c5c7b2990	B 557 (docs/hyvaksynnat.md, KORJAUKSET.md), opettaja 2026-12-22: Hyväksyn
+2026-12-22	fi	fy1-7	content/fi/FY1/fy1-7/inquiry.json	4fe0fb9c6bcb179e	79aa62948535f33d	B 557 (docs/hyvaksynnat.md, KORJAUKSET.md), opettaja 2026-12-22: Hyväksyn
+2026-12-22	en	fy1-7	content/en/FY1/fy1-7/inquiry.json	bbadcfe31aa9a0bc	6f4897f67956abe2	Koottu hyväksyntä B 2026-12-22 582, docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/inquiry.json	a65cd325fea1ee6c	8e73cef63eafc1e1	Koottu hyväksyntä B 2026-12-22 582, docs/hyvaksynnat.md
+2026-12-22	fi	fy1-4	content/fi/FY1/fy1-4/inquiry.json	88d1e4f355db70c6	b5047b9fddf6167e	Koottu hyväksyntä B 557, 582, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-4	content/fi/FY1/fy1-4/lesson.md	cf1915cd492a4c2e	b540940529fc4ec9	Koottu hyväksyntä B 557, 582, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-4	content/en/FY1/fy1-4/inquiry.json	f0d29f0d4618b791	2a29da8a1775ef35	Koottu hyväksyntä B 557, 582, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-4	content/en/FY1/fy1-4/lesson.md	cac98bef33f2056f	06f11ccbe752b7f4	Koottu hyväksyntä B 557, 582, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/inquiry.json	4094fec63e043156	ea4c9af6d2414179	Koottu hyväksyntä B 557, 582, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/lesson.md	8d0c24e2bbceacd4	7a3196dc26f8546e	Koottu hyväksyntä B 557, 582, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-5	content/fi/FY1/fy1-5/lesson.md	b52023b69596f7da	8cd090e512f1ef78	Koottu hyväksyntä B 557, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-5	content/en/FY1/fy1-5/lesson.md	17d75298c3fb37cf	2cd200d104aa5ab6	Koottu hyväksyntä B 557, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/lesson.md	3a2d982d33106b79	b0730a92d58e36f2	Koottu hyväksyntä B 557, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-8	content/fi/FY1/fy1-8/lesson.md	14e65817fe40c9fa	d2718e9f46bba4b2	Koottu hyväksyntä B 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-8	content/en/FY1/fy1-8/lesson.md	eee1188fe2797d0a	ba7743e5b3473b01	Koottu hyväksyntä B 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/lesson.md	973dcf4268ddc8f8	2ea6c1363d963e0c	Koottu hyväksyntä B 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-2	content/fi/FY1/fy1-2/inquiry.json	27ae7b7e6c3e5fd8	6e56b254d94fe0d3	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-2	content/fi/FY1/fy1-2/lesson.md	cfbb533ee93b706f	de3fcdc7cd8030ad	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-3	content/fi/FY1/fy1-3/inquiry.json	1f38a43a6622a149	d4c371c39456686b	Koottu hyväksyntä B 605, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-7	content/fi/FY1/fy1-7/lesson.md	bcff47fc1702a5ff	ce817590202193d5	Koottu hyväksyntä B 557, 582, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-2	content/fi/FY1/fy1-2/exercises/exercises.json	74e1ae2ca0a5c42a	10c29a4e25653a11	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-3	content/fi/FY1/fy1-3/exercises/exercises.json	b56773879809ad5b	233df461ae7fa046	Koottu hyväksyntä B 629 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-7	content/fi/FY1/fy1-7/exercises/exercises.json	889c3aaed4fa40ee	e3cca1142af46ebc	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-2	content/en/FY1/fy1-2/inquiry.json	f84bdf14f8df9ed4	9e237923cbaa10fd	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-2	content/en/FY1/fy1-2/lesson.md	74e77a44c79c6b30	ff113b53e78882e5	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-3	content/en/FY1/fy1-3/inquiry.json	707f0d0afa6d0d56	66586bcea8f77ee4	Koottu hyväksyntä B 605, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-7	content/en/FY1/fy1-7/lesson.md	2f118238defd4894	326fdc655d4239c6	Koottu hyväksyntä B 557, 582, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-2	content/en/FY1/fy1-2/exercises/exercises.json	151d49a18eceb5b4	5d0048e1dbd8cc1b	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-2	content/en/FY1/fy1-2/figures.json	62c6d288a38012e9	a11ecfd9e2ad14ea	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-3	content/en/FY1/fy1-3/exercises/exercises.json	505f2f8a27eb7884	1a262fd9ec9b4335	Koottu hyväksyntä B 629 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-7	content/en/FY1/fy1-7/exercises/exercises.json	e4834aeb22ec93ca	14da20dcc736e975	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/inquiry.json	e2d01a6b9935ddaa	9ccb0054832ecbf3	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/lesson.md	46af6cbcc03dbcca	5d924e0b4ef0b089	Koottu hyväksyntä B 609, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/inquiry.json	46c541a677e586e3	7190ad36756b9e6b	Koottu hyväksyntä B 605, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/lesson.md	e8b3b846e552bf41	2a8b550b8730cca1	Koottu hyväksyntä B 557, 582, 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/exercises.json	e9cdaaa8f4a46737	3a4bc134a8c02d48	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/figures.json	f68d2e1c547c767e	67af84c7b8fc9141	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/exercises.json	d27cdf7f05d46de5	12445d5cf7931651	Koottu hyväksyntä B 629 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/exercises.json	6789d5cf3aff9eba	63694bdde8ccfdb3	Koottu hyväksyntä B 624 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-6	content/fi/FY1/fy1-6/exercises/exercises.json	1b4bcdf4df53fd01	55c24bf1866dbbd3	Koottu hyväksyntä B 624, 663 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-6	content/fi/FY1/fy1-6/exercises/solutions.md	7fe2087e87da7540	952e98e8354425f0	Koottu hyväksyntä B 624, 663 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-6	content/en/FY1/fy1-6/exercises/exercises.json	303e0b7e5936ac4f	e7b4b4d431cf51fc	Koottu hyväksyntä B 624, 663 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-6	content/en/FY1/fy1-6/exercises/solutions.md	de43cf188f73e9eb	d5a42b9be5b68030	Koottu hyväksyntä B 624, 663 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	en	fy1-6	content/en/FY1/fy1-6/figures.json	8069724ada77ba2e	dfe4d78848e4dac7	Koottu hyväksyntä B 582 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/exercises.json	32a2063c0ebc34f9	fa54a5e0c806c321	Koottu hyväksyntä B 624, 663 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/solutions.md	083f0300e241d29c	db78e2ccfa071ccd	Koottu hyväksyntä B 624, 663 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/figures.json	5dc2017ffe8ead53	357af7a0b6134f3e	Koottu hyväksyntä B 582 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy1-5	content/fi/FY1/fy1-5/lesson.md	b52023b69596f7da	581bbded5fd662da	Koottu hyväksyntä B 557, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/lesson.md	3a2d982d33106b79	4ecdec737b0cab93	Koottu hyväksyntä B 557, 612 (2026-12-22), docs/hyvaksynnat.md
+2026-12-22	fi	fy7-1	content/fi/FY7/fy7-1/inquiry.json	8c353c03ab104d51	250e0fa00c27a772	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	fi	fy7-8	content/fi/FY7/fy7-8/inquiry.json	010d645d6107515f	0e9f1d515e643ddd	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	fi	fy7-15	content/fi/FY7/fy7-15/lesson.md	4d4ab7251e03af5c	e4d17cc99abd5b7e	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	fi	fy7-15	content/fi/FY7/fy7-15/exercises/solutions.md	ea4af7a733f351ca	b0becd2c1a5a8188	Koordinaattori 2026-12-22 opettajan yövaltuudella B 635, docs/hyvaksynnat.md B 662
+2026-12-22	en	fy7-1	content/en/FY7/fy7-1/inquiry.json	fbb670041f0a9099	2a0521832925b6cf	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	en	fy7-8	content/en/FY7/fy7-8/inquiry.json	ff225f5950faf1ca	3a257bf5d7f5bad1	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	en	fy7-15	content/en/FY7/fy7-15/lesson.md	a4bb56a75fe30cc4	79d069cd1601cb85	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	en	fy7-15	content/en/FY7/fy7-15/exercises/solutions.md	c5d58c0657e1dc24	0ee1fa32e63dd389	Koordinaattori 2026-12-22 opettajan yövaltuudella B 635, docs/hyvaksynnat.md B 662
+2026-12-22	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/inquiry.json	386f905c741c4550	e2ee87f5f5cacdb9	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	fi-easy	fy7-8	content/fi-easy/FY7/fy7-8/inquiry.json	fc0bd93794d02a3d	6eff4670840027a0	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/lesson.md	2bd1b9feeaf9ba85	1a570ab1971bc577	Opettaja 2026-12-22 "Hyväksyn kaikki", docs/hyvaksynnat.md B 632
+2026-12-22	fi-easy	fy7-15	content/fi-easy/FY7/fy7-15/exercises/solutions.md	3bec93777ac40788	a0067c2311a1ffaa	Koordinaattori 2026-12-22 opettajan yövaltuudella B 635, docs/hyvaksynnat.md B 662
+2026-12-23	fi	fy3-14	content/fi/FY3/fy3-14/inquiry.json	08bffa64cbf4e8be	49cc3a74d0a820b7	B 698
+2026-12-23	fi-easy	fy3-14	content/fi-easy/FY3/fy3-14/inquiry.json	90837d7d95d0caf5	4d24857bcf5ebbd3	B 698
+2026-12-23	en	fy3-14	content/en/FY3/fy3-14/inquiry.json	8218fc045bca4460	79abedab35ceb112	B 698
+2026-12-23	fi	fy3-6	content/fi/FY3/fy3-6/exercises/exercises.json	e011b3631cf136d8	18b3a12b49630b5f	B 719
+2026-12-23	fi-easy	fy3-6	content/fi-easy/FY3/fy3-6/exercises/exercises.json	9550fe5bc100f92f	edb094d93a0113b2	B 719
+2026-12-23	en	fy3-6	content/en/FY3/fy3-6/exercises/exercises.json	7fc0f2b95cc5774f	c6821e29aa09a511	B 719
+2026-12-23	fi	fy3-7	content/fi/FY3/fy3-7/exercises/exercises.json	9566ffa1eb678cfb	79267095175cde57	B 719
+2026-12-23	fi-easy	fy3-7	content/fi-easy/FY3/fy3-7/exercises/exercises.json	77f08d0d0d01f1e8	996c1d6ce9982c87	B 719
+2026-12-23	en	fy3-7	content/en/FY3/fy3-7/exercises/exercises.json	57fd0099b6fb6d24	b343c6f24f8d00ee	B 719
+2026-12-23	fi	fy3-14	content/fi/FY3/fy3-14/exercises/exercises.json	da5659e89a390e0b	324148d7e9e7fc3e	B 719
+2026-12-23	fi-easy	fy3-14	content/fi-easy/FY3/fy3-14/exercises/exercises.json	fd7865a29fd595e7	138fd54a0b88a8a2	B 719
+2026-12-23	en	fy3-14	content/en/FY3/fy3-14/exercises/exercises.json	0e8d84c66c5a1804	215b920577fa82af	B 719
+2026-12-23	fi	fy3-16	content/fi/FY3/fy3-16/exercises/exercises.json	c39f722e9a1ef71e	8678bd2ea78f5c7b	B 719
+2026-12-23	fi-easy	fy3-16	content/fi-easy/FY3/fy3-16/exercises/exercises.json	ff6b3acc698b9c72	890871e651d2b0a5	B 719
+2026-12-23	en	fy3-16	content/en/FY3/fy3-16/exercises/exercises.json	b7fabb6924071719	bc2250b604cfa62d	B 719

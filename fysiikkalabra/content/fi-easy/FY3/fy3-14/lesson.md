@@ -100,12 +100,12 @@ Jos $Q_\text{v} \ge Q_\text{j}$, kaikki jää sulaa. Silloin veden luovuttama l�
 \begin{aligned}
 &c_\text{v} m_\text{v} (T_\text{v} - T) \\
 &\quad = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j} \\
-&\qquad + c_\text{v} m_\text{j} T
+&\qquad + c_\text{v} m_\text{j} (T - 0\,{}^\circ\text{C})
 \end{aligned}
 ```
-Kaavassa vasen puoli on veden luovuttama lämpömäärä. Oikealla ovat jään lämpeneminen, jään sulaminen ja sulamisveden lämpeneminen. Ratkaistuna
+Kaavassa vasen puoli on veden luovuttama lämpömäärä. Oikealla ovat jään lämpeneminen, jään sulaminen ja sulamisveden lämpeneminen $0\,{}^\circ\text{C}$:sta lämpötilaan $T$. **Tässä luvussa $T$, $T_\text{v}$ ja $T_\text{j}$ ovat celsiuslämpötiloja.** Kelvinlämpötilaa ei saa sijoittaa. Sulamisvesi nimittäin lähtee nollasta celsiusasteesta, ei nollasta kelvinistä. Ratkaistuna
 ```latex
-T = \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}
+T = 0\,{}^\circ\text{C} + \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})}
 ```
 Rajatapauksessa $Q_\text{v} = Q_\text{j}$ kaava antaa $T = 0\,{}^\circ\text{C}$. Silloin kaikki jää on juuri sulanut. Sulamisvesi ei kuitenkaan lämpene.
 
@@ -207,7 +207,7 @@ Lopuksi sulamisvesi lämpenee lopputilan lämpötilaan. Siksi on ensin tarkistet
 &T = \frac{Q_\text{v} - Q_\text{j}}{c_\text{v} (m_\text{v} + m_\text{j})} \\
 &= \frac{25\,140\,\text{J} - 17\,540\,\text{J}}{4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}} \cdot 0{,}300\,\text{kg}} \\
 &= \frac{7600\,\text{J}}{1257\,\tfrac{\text{J}}{\text{K}}} \\
-&= 6{,}05\,{}^\circ\text{C}
+&= 0\,{}^\circ\text{C} + 6{,}05\,\text{K} = 6{,}05\,{}^\circ\text{C}
 \end{aligned}
 ```
 
@@ -233,6 +233,6 @@ Todellisuudessa kaiken jään sulattaminen vaatisi $33{,}4\,\text{kJ}$. Vesi voi
 ## Tiivistelmä
 - Eristetyssä astiassa veden luovuttama lämpömäärä on yhtä suuri kuin jään vastaanottama. Jää lämpenee ensin $0\,{}^\circ\text{C}$:seen ja sulaa sitten. Sulamisen aikana lämpötila ei muutu.
 - Vertaa ensin lämpömääriä $Q_\text{v} = c_\text{v} m_\text{v} \Delta T_\text{v}$ ja $Q_\text{j} = c_\text{j} m_\text{j} \Delta T_\text{j} + s m_\text{j}$. Jos $Q_\text{v} \ge Q_\text{j}$, kaikki jää sulaa ja $T = \tfrac{Q_\text{v} - Q_\text{j}}{c_\text{v}(m_\text{v} + m_\text{j})}$. Rajatapauksessa $Q_\text{v} = Q_\text{j}$ lämpötila on tasan $0\,{}^\circ\text{C}$.
-- Jos $Q_\text{v} < Q_\text{j}$, jäätä jää jäljelle ja lämpötila on $0\,{}^\circ\text{C}$. Sulaneen jään massa on $m_\text{s} = \tfrac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}$. Poikkeus: jos jää on niin kylmää, että kaikki vesi jäätyy, lämpötila on alle $0\,{}^\circ\text{C}$.
+- Jos $Q_\text{v} < Q_\text{j}$, jäätä jää jäljelle. Lämpötila on silloin $0\,{}^\circ\text{C}$. Jos lisäksi $Q_\text{v} \ge c_\text{j} m_\text{j} \Delta T_\text{j}$, sulaneen jään massa on $m_\text{s} = \tfrac{Q_\text{v} - c_\text{j} m_\text{j} \Delta T_\text{j}}{s}$. Muuten osa vedestä jäätyy. Poikkeus: jos jää on niin kylmää, että kaikki vesi jäätyy, lämpötila on alle $0\,{}^\circ\text{C}$.
 - Veden ominaissulamislämpö on $334\,\text{kJ/kg}$. Yhden kilogramman jään sulattaminen vaatii saman energian kuin kilogramman veden lämmittäminen lähes $80\,\text{K}$.
 - Lopputilan lämpötila ei ole alkulämpötilojen keskiarvo. Kun jää ja vesi ovat samassa astiassa tasapainossa normaalipaineessa (tavallisessa ilmanpaineessa), lämpötila on $0\,{}^\circ\text{C}$.

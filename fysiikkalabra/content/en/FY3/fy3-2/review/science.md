@@ -1,14 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 963273a6027383af
+CONTENT-HASH: 46572fe5c85e8d88
 
 ## Blocking
 
 ## Polish
-- Polish items from round 1 (crane caption "potential energy", the "within the accuracy of the measurement" wording, the sim-spec heat-into phrase, P readout precision) are not part of this delta. They stay optional.
+- inquiry.json:210 — johtopaatos asks only whether the results supported "prediction 2"; pred-1 is now core and its test, exp-1, is in the same table work — ask about predictions 1 and 2.
+- inquiry.json:265 — reflect restates the opening question as "why is carrying not work", but the opening now asks whether it is work — align the wording; the physics is right.
 
 ## Checked
-- Delta only: inquiry.json check-3 `model` now begins "When the lift rises at a constant speed, its lifting force is equal to the weight of the load". This states the condition under which F = G holds. It is the missing condition (B), now added, and is correct.
-- Consistency: the condition fits the rest of the model answer. "A lift that is twice as fast needs twice the power" (P = Fv with F = G) holds at constant speed. W = Gh still does not depend on time. It agrees with the theory's steady-lifting figure (F = G drawn as equal arrows) and with the criteria of check-3.
-- Scope: no E_k, Newton's laws or vectors are added. "Constant speed" is a stated condition, not FY4 dynamics.
-- No numbers, symbols or other activities changed. My round-1 recomputation still stands.
-- Hash checked at start and end (963273a6027383af, --lang en).
+- Opening question: asks without giving the answer and presupposes nothing false; Key idea answers both parts (muscles use energy; supporting force perpendicular to the displacement, W = 0), as do pred-3, check-c2 and the summary.
+- pred-1 (now core): 60 N · 10 m = 600 J, 60 N · 20 m = 1200 J; one correct option (as in every choice item); its reveal waits for exp-1, which is not optional.
+- exp-1 locks F and t and varies s; exp-2 (core) locks F and s and varies t. By the sim code W = 600 J at every t, P = 120 W at 5 s and 30 W at 20 s, as pred-2 and the model answer say.
+- Recomputed: weight 98.1 N; spring 4.0 J; check-1 ratio 3; check-c2 98.1, 589 and 490.5 J; check-2 180 J (mistakes 240, 120; mean 22.5 N); scooter 240 W; exit ticket 20 J; pause box 30 W.
+- Joule table: losses 0.8–1.0 %, labelled as invented values; Joule 1850 value 4.16 J/(g·°C) confirmed.
+- W = Fs, P = Fv and W = mgh carry their conditions; heat and internal energy follow the guardrails; scope is FY3.
+- Figures (Finnish captures viewed, texts and labels read in this version): F = G equal arrows, h measured bottom to bottom, spring graph to scale, motion arrows not drawn as forces.
+- Simulation: implements the constant-force model, its limits are stated, speed changes only the pace.
+- Hash the same at the start and the end.

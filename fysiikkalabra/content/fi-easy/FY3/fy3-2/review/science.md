@@ -1,23 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 73c6ba289a0737e7
+CONTENT-HASH: 3c9ec2c226ba01f6
 
 ## Blocking
 
 ## Polish
-- lessons/FY3/fy3-2/sim-spec.md:1 — "työ muuttuu lämmöksi" breaks the heat-into guardrail. Students never see this file, and the sim's `model` box says it correctly ("kasvattaa laatikon ja lattian sisäenergiaa") — change it to "muuttuu sisäenergiaksi, joka siirtyy lämpönä ympäristöön" so the spec and the model box agree.
-- lesson.md:145 (crane caption) — "Kuorman potentiaalienergia kasvaa" uses an FY4 term (E_p is FY4 in the scope notes). The theory says "Nostetun kappaleen energia kasvaa" — use the same words here.
-- lesson.md:105 — "siirtymän suuntainen osa eli komponentti" touches FY4 vector components. Every task only uses parallel or perpendicular forces, so this is a fair qualitative mention (C). Optional: drop "eli komponentti".
-- inquiry.json joule feedback — Joule's 1850 value of 772 ft·lbf/BTU is about 4,15–4,16 J/(g·°C). "noin 4,16 J" is fine; no change needed unless a source link is wanted.
+- inquiry.json:373 — check-c2, 590 J feedback: "Työ on voiman ja liikkeen suuntaisen matkan tulo" names the wrong direction (every path is along the motion, so read literally it would allow 98,1 N · 6,0 m); the next sentences give the right reason — write "voiman ja voiman suuntaisen matkan tulo", as the English version and pred-2 say.
+- inquiry.json:210 — johtopaatos asks only whether the results supported "ennustettasi 2"; pred-1 is now core and its test, exp-1, is in the same table work — ask about predictions 1 and 2.
+- inquiry.json:265 — reflect restates the opening question as "why is carrying not work", but the opening now asks whether it is work — align the wording; the physics is right.
 
 ## Checked
-- Recomputed in one script: retrieval G = 98 N; pred-1 600 → 1200 J; pred-2 120 → 30 W; pred-3 1,96 kJ distractor; siirto P = Fv = 240 W (mistakes 9,6 and 0,24 are what they say); check-1 ratio 3; check-c2 98 J (590 J and 490 J distractors as their feedback says); check-2 180 J (mistakes 240 and 120 J); exit 20 J; pysähdy 30 W. All match.
-- Worked example: solved symbolically first as the triangle area ½F_max s = 4,0 J, with the right sig-fig reason and a real check by mean force. The spring figure really is to scale (40 N at y = 99, 0,20 m at x = 394,5).
-- Conditions are stated where each formula is used: W = Fs for a constant force along the motion; the area under the (s,F) graph for a changing force; W = mgh for a lift at constant speed (F = G); P = Fv for steady motion with the force along it.
-- Causality: Joule's experiment is told as work raising internal energy, with heat as the other way to transfer energy. The heater's electrical energy becomes internal energy and goes to the stones and air as heat. Friction work raises the surfaces' internal energy. No student-facing "lämmöksi".
-- Joule table (marked simulated, invented values): ΔU/W is about 0,99 to 0,992 on every row, so the "same-direction loss to the surroundings" reading holds. The heat-as-substance distractor is wrong and its feedback explains why.
-- Carrying: pred-3 and check-c2 correctly give W = 0 for the perpendicular holding force. Cem's feedback states the conditions (constant speed, air resistance neglected).
-- Sim code: W = F·s and P = W/t. Speed changes only the pace (u advances by Δt·speed/t). The progress bar and the graph area grow linearly with u. The `model` box says it computes from the formulas and does not measure.
-- exp-1 (F and t locked, s varied) and exp-2 (F and s locked, t varied) each isolate one variable. Their example values fall inside the slider ranges, and `simState` gives W and P.
-- The conclusion's model answer calls the sim's numbers model values, not proof, and points to Joule's experiment as the measured evidence.
-- Scope is FY3: W = Fs, graphical integration and Joule's experiment. No cos α, no E_k, no work-energy theorem.
-- Hash taken at start and end: 73c6ba289a0737e7.
+- Opening question: asks without giving the answer and presupposes nothing false; Key idea answers both parts (muscles use energy; supporting force perpendicular to the displacement, W = 0), as do pred-3, check-c2 and the summary.
+- pred-1 (now core): 60 N · 10 m = 600 J, 60 N · 20 m = 1200 J; one correct option (as in every choice item); its reveal waits for exp-1, which is not optional.
+- exp-1 locks F and t and varies s; exp-2 (core) locks F and s and varies t. By the sim code W = 600 J at every t, P = 120 W at 5 s and 30 W at 20 s, as pred-2 and the model answer say.
+- Recomputed: weight 98.1 N; spring 4.0 J; check-1 ratio 3; check-c2 98.1, 589 and 490.5 J; check-2 180 J (mistakes 240, 120; mean 22.5 N); scooter 240 W; exit ticket 20 J; pause box 30 W.
+- Joule table: losses 0.8–1.0 %, labelled as invented values; Joule 1850 value 4.16 J/(g·°C) confirmed.
+- W = Fs, P = Fv and W = mgh carry their conditions; heat and internal energy follow the guardrails; scope is FY3.
+- Figures (Finnish captures viewed, texts and labels read in this version): F = G equal arrows, h measured bottom to bottom, spring graph to scale, motion arrows not drawn as forces.
+- Simulation: implements the constant-force model, its limits are stated, speed changes only the pace.
+- Hash the same at the start and the end.

@@ -1,9 +1,9 @@
 VERDICT: PASS
-CONTENT-HASH: 2c4efb7d3ab5342f
+CONTENT-HASH: ad5fe0860c9b1a57
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-batch delta review: layout figures and four option figures added to Tarkista 1 (teacher-approved; descriptions: constant 0 °C, rise towards outside temperature, fall below 0 °C, step to outside temperature) match the option texts and the correct option's feedback (rise slowing as the difference shrinks); texts unchanged; exactly one correct option.
+- batch delta review: 62,9 kJ available against 267 kJ needed, 0,19 kg melts, 0,61 kg left at 0 °C; one correct option; values list agrees with the course. Hash the same at the start and the end.

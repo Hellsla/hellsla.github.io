@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: 2c4efb7d3ab5342f
+CONTENT-HASH: ad5fe0860c9b1a57
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] fy3-16 fig-8..11 — graphs are schematic with no note saying so; the option text could mention it (optional).
+- [Minor] inquiry.json tehtavat — the added "Käytä näitä arvoja …" text never appears on the page (inquiry.py drops the exercises lead text); the values are given in the lesson — remove it, or place values where they render.
 
 ## Checked
-- batch delta review: opened fig-8..11, stage-tarkista-390-2, open-tarkista-1280-1: four T(t) graphs with equal axes, T_ulko and 0 °C marked, legible at 390 px.
+- batch delta review: fig-1..5, 8..11-390, fig-row-1280, stage-sovella-390, stage-exercises-390-1, open-tarkista-1280. The opened 'virhe' card is in no capture: its shortened choice and feedback were read from the diff.

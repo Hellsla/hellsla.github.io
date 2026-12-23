@@ -118,11 +118,11 @@
       },
       "choices": [
         {
-          "text": "Aino: The particles of steel themselves grow when they warm up, so they take up more space.",
+          "text": "Bea: The particles of steel themselves grow when they warm up, so they take up more space.",
           "feedback": "The micro model in the simulation assumes that the particles are the same size at all temperatures, and yet the lattice expands in the same proportion as the rod: only the average *distance* between the particles grows, not their size. Temperature describes the motion of the particles, not their size."
         },
         {
-          "text": "Bea: The particles vibrate more strongly, and because it is easier for them to move apart than to be squeezed closer, their average distance grows.",
+          "text": "Aino: The particles vibrate more strongly, and because it is easier for them to move apart than to be squeezed closer, their average distance grows.",
           "correct": true,
           "feedback": "This fits the model. In the micro model the vibration gets stronger as the temperature rises, and the gaps between the particles grow in the same proportion as the whole rod, $\\Delta l/l_0 = \\alpha \\Delta T$. The vibration increases the average distance only because a swing away is longer than a swing closer. The simulation does not show this asymmetry, because it draws the vibration as symmetric; the Theory summary explains it."
         },
@@ -311,7 +311,7 @@
       "prompt": "An aluminium ladder ($\\alpha = 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}}$) is $4.0\\,\\text{m}$ long. A student calculates how much it gets longer when the temperature rises from $10\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$:\n\n$\\Delta T = 30 + 273 = 303\\,\\text{K}$, so $$\\begin{aligned} \\Delta l &= 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\cdot 4.0\\,\\text{m} \\cdot 303\\,\\text{K} \\\\ &\\approx 0.028\\,\\text{m} \\\\ &= 28\\,\\text{mm} \\end{aligned}$$.\n\nWhere is the error?",
       "choices": [
         {
-          "text": "The formula needs the change in temperature, not the final temperature in kelvins: $$\\begin{aligned} \\Delta T &= 30\\,{}^\\circ\\text{C} - 10\\,{}^\\circ\\text{C} \\\\ &= 20\\,\\text{K} \\end{aligned}$$, and $\\Delta l \\approx 1.8\\,\\text{mm}$.",
+          "text": "The formula needs the change in temperature, not the final temperature in kelvins.",
           "correct": true,
           "feedback": "Correct. The student put the final temperature in kelvins in place of the change in temperature. The correct calculation is $$\\begin{aligned} \\Delta l &= 23 \\cdot 10^{-6}\\,\\tfrac{1}{\\text{K}} \\\\ &\\cdot 4.0\\,\\text{m} \\cdot 20\\,\\text{K} \\\\ &\\approx 1.8\\,\\text{mm} \\end{aligned}$$. Reasonableness check: $28\\,\\text{mm}$ would be $0.7\\,\\%$ of the length of the ladder, which is far too much for thermal expansion."
         },
@@ -322,10 +322,6 @@
         {
           "text": "The length must be substituted in millimetres so that the result comes out in millimetres.",
           "feedback": "A length substituted in metres gives the result in metres, and the conversion to millimetres has been done correctly. The error is in the change in temperature: the temperature rises by only $20\\,\\text{K}$."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "Check $\\Delta T$. The temperature rises from $10\\,{}^\\circ\\text{C}$ to $30\\,{}^\\circ\\text{C}$, that is, by $20\\,\\text{K}$, but the student substituted the final temperature in kelvins. The result $28\\,\\text{mm}$ is about fifteen times too large."
         }
       ],
       "optional": true

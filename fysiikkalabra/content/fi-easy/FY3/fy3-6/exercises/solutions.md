@@ -210,11 +210,9 @@ Rivi 2: $Q = c m \Delta T$ on oikein, koska levyn olomuoto ei muutu.
 
 Rivi 3: $450 \cdot 3{,}0 = 1350$ ja $1350 \cdot (-180) = -243\,000$, joten $Q = -243\,000\,\text{J}$ on oikein.
 
-Rivi 4 on väärin, koska negatiivinen lämpömäärä on mahdollinen: se kertoo, että levy luovuttaa energiaa.
+Rivi 4 on oikein. Negatiivinen lämpömäärä tarkoittaa, että levy luovuttaa energiaa. Levy luovuttaa siis ympäristöön $243\,\text{kJ}$.
 
-Oikein: levy luovuttaa ympäristöön $243\,\text{kJ}$.
-
-Tarkistus: levy jäähtyy, joten sen sisäenergia pienenee. Levy ei voi samalla vastaanottaa energiaa. Oikea vastaus on rivi 4.
+Tarkistus: levy jäähtyy, joten sen sisäenergia pienenee. Energiaa siirtyy levyltä ympäristöön. Laskussa ei ole virhettä.
 
 ## fy3-6-L3-01
 **Annettu:** vesi $m_\text{v} = 20\,\text{kg}$, $T_\text{v} = 10\,{}^\circ\text{C}$, tavoite $T = 40\,{}^\circ\text{C}$, $c_\text{v} = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; kivet $T_\text{k} = 300\,{}^\circ\text{C}$, $c_\text{k} = 800\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$; ei häviöitä eikä höyrystymistä
@@ -251,7 +249,8 @@ $$
 **Kysytty:** hiekan tilavuus $V_\text{h}$, johon varastoituu yhtä paljon energiaa kuin vesivarastoon
 **Periaate:** Kun varastoon siirtyy lämpömäärä $Q = c m \Delta T$, sen sisäenergia kasvaa saman verran. Jäähtyessään se luovuttaa saman energian. Kun $Q$ ja $\Delta T$ ovat samat, myös lämpökapasiteetit $c m$ ovat samat. Tilavuus saadaan massasta tiheyden avulla.
 **Kaava:** $$\begin{aligned} Q_\text{h} &= Q_\text{v} \\
-c_\text{h} m_\text{h} \Delta T &= c_\text{v} m_\text{v} \Delta T \qquad (Q = c m \Delta T) \\
+c_\text{h} m_\text{h} \Delta T &= c_\text{v} m_\text{v} \Delta T \\
+&{}\qquad (Q = c m \Delta T) \\
 m_\text{h} &= \dfrac{c_\text{v} m_\text{v}}{c_\text{h}} \\
 \rho_\text{h} &= \dfrac{m_\text{h}}{V_\text{h}} \\
 V_\text{h} &= \dfrac{m_\text{h}}{\rho_\text{h}}

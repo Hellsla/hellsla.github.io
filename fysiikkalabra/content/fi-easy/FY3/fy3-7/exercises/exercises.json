@@ -4,7 +4,7 @@
       "id": "fy3-7-L1-01",
       "level": 1,
       "core": true,
-      "text": "Mökkireissulla kylmälaukussa on $1{,}20\\,\\text{kg}$ jääpaloja, joiden lämpötila on $0\\,{}^\\circ\\text{C}$. Matkan aikana jääpalat sulavat kokonaan $0\\,{}^\\circ\\text{C}$:n lämpöiseksi vedeksi. Kuinka suuren lämpömäärän jää ottaa vastaan sulaessaan? Anna vastaus kilojouleina.",
+      "text": "Mökkireissulla kylmälaukussa on $1{,}20\\,\\text{kg}$ jääpaloja, joiden lämpötila on $0\\,{}^\\circ\\text{C}$. Matkan aikana jääpalat sulavat kokonaan $0\\,{}^\\circ\\text{C}$:n lämpöiseksi vedeksi. Kuinka suuren lämpömäärän jää ottaa vastaan sulaessaan? Anna vastaus kilojouleina. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 401,
       "unit": "kJ",
       "tolerance": 0.02
@@ -12,7 +12,7 @@
     {
       "id": "fy3-7-L1-02",
       "level": 1,
-      "text": "Mökillä keitetään perunoita ilman kantta. Keittämisen aikana kattilasta kiehuu pois $0{,}40\\,\\text{kg}$ vettä. Kuinka suuri lämpömäärä kuluu tämän vesimäärän höyrystämiseen? Anna vastaus megajouleina.",
+      "text": "Mökillä keitetään perunoita ilman kantta. Keittämisen aikana kattilasta kiehuu pois $0{,}40\\,\\text{kg}$ vettä. Kuinka suuri lämpömäärä kuluu tämän vesimäärän höyrystämiseen? Anna vastaus megajouleina. Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 0.9,
       "unit": "MJ",
       "tolerance": 0.02
@@ -20,7 +20,7 @@
     {
       "id": "fy3-7-L1-03",
       "level": 1,
-      "text": "Syksyn ensimmäisellä pakkasviikolla järven pintaan jäätyy $45\\,\\text{kg}$ vettä jokaista neliömetriä kohti. Vesi on $0\\,{}^\\circ\\text{C}$:n lämpöistä ja muuttuu $0\\,{}^\\circ\\text{C}$:n lämpöiseksi jääksi. Kuinka suuri lämpömäärä vapautuu jäätymisessä jokaista neliömetriä kohti? Anna vastaus megajouleina.",
+      "text": "Syksyn ensimmäisellä pakkasviikolla järven pintaan jäätyy $45\\,\\text{kg}$ vettä jokaista neliömetriä kohti. Vesi on $0\\,{}^\\circ\\text{C}$:n lämpöistä ja muuttuu $0\\,{}^\\circ\\text{C}$:n lämpöiseksi jääksi. Kuinka suuri lämpömäärä vapautuu jäätymisessä jokaista neliömetriä kohti? Anna vastaus megajouleina. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 15,
       "unit": "MJ",
       "tolerance": 0.02
@@ -28,7 +28,7 @@
     {
       "id": "fy3-7-L1-04",
       "level": 1,
-      "text": "Kahvilan espressokeittimen höyryputkesta puhalletaan $100\\,{}^\\circ\\text{C}$:n lämpöistä vesihöyryä maitokannuun. Maitoa vaahdotetaan, ja sen aikana $0{,}030\\,\\text{kg}$ höyryä tiivistyy maidossa $100\\,{}^\\circ\\text{C}$:n lämpöiseksi vedeksi. Kuinka suuren lämpömäärän höyry luovuttaa tiivistyessään? Anna vastaus kilojouleina.",
+      "text": "Kahvilan espressokeittimen höyryputkesta puhalletaan $100\\,{}^\\circ\\text{C}$:n lämpöistä vesihöyryä maitokannuun. Maitoa vaahdotetaan, ja sen aikana $0{,}030\\,\\text{kg}$ höyryä tiivistyy maidossa $100\\,{}^\\circ\\text{C}$:n lämpöiseksi vedeksi. Kuinka suuren lämpömäärän höyry luovuttaa tiivistyessään? Anna vastaus kilojouleina. Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 68,
       "unit": "kJ",
       "tolerance": 0.02
@@ -110,7 +110,7 @@
     {
       "id": "fy3-7-L1-08",
       "level": 1,
-      "text": "Mökin hella unohtuu päälle avoimen kattilan alle. Vesi kiehuu. Kiehumisen aikana veteen siirtyy yhteensä $1{,}36\\,\\text{MJ}$ energiaa. Kaikki energia kuluu veden höyrystämiseen. Kuinka monta kilogrammaa vettä kiehuu pois?",
+      "text": "Mökin hella unohtuu päälle avoimen kattilan alle. Vesi kiehuu. Kiehumisen aikana veteen siirtyy yhteensä $1{,}36\\,\\text{MJ}$ energiaa. Kaikki energia kuluu veden höyrystämiseen. Kuinka monta kilogrammaa vettä kiehuu pois? Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 0.602,
       "unit": "kg",
       "tolerance": 0.02
@@ -167,7 +167,7 @@
     {
       "id": "fy3-7-L2-01",
       "level": 2,
-      "text": "Mökin sähköhellan keittolevyn teho on $2{,}0\\,\\text{kW}$. Levyllä on kattila, jossa vesi kiehuu. Kattila unohtuu liedelle. Kuinka kauan kestää, ennen kuin kattilasta on kiehunut pois $0{,}50\\,\\text{kg}$ vettä? Oleta, että kaikki levyn energia siirtyy veteen. Anna vastaus minuutteina.",
+      "text": "Mökin sähköhellan keittolevyn teho on $2{,}0\\,\\text{kW}$. Levyllä on kattila, jossa vesi kiehuu. Kattila unohtuu liedelle. Kuinka kauan kestää, ennen kuin kattilasta on kiehunut pois $0{,}50\\,\\text{kg}$ vettä? Oleta, että kaikki levyn energia siirtyy veteen. Anna vastaus minuutteina. Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 9.4,
       "unit": "min",
       "tolerance": 0.02
@@ -176,7 +176,7 @@
       "id": "fy3-7-L2-02",
       "level": 2,
       "core": true,
-      "text": "Pakastimesta otetaan $750\\,\\text{g}$ jäätä, jonka lämpötila on $-18\\,{}^\\circ\\text{C}$. Kuinka suuri lämpömäärä tarvitaan, jotta jää lämpenee $0\\,{}^\\circ\\text{C}$:seen ja sulaa kokonaan $0\\,{}^\\circ\\text{C}$:n lämpöiseksi vedeksi? Jään ominaislämpökapasiteetti on $2100\\,\\text{J/(kg}\\cdot\\text{K)}$. Anna vastaus kilojouleina.",
+      "text": "Pakastimesta otetaan $750\\,\\text{g}$ jäätä, jonka lämpötila on $-18\\,{}^\\circ\\text{C}$. Kuinka suuri lämpömäärä tarvitaan, jotta jää lämpenee $0\\,{}^\\circ\\text{C}$:seen ja sulaa kokonaan $0\\,{}^\\circ\\text{C}$:n lämpöiseksi vedeksi? Jään ominaislämpökapasiteetti on $2100\\,\\text{J/(kg}\\cdot\\text{K)}$. Anna vastaus kilojouleina. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 280,
       "unit": "kJ",
       "tolerance": 0.02
@@ -184,7 +184,7 @@
     {
       "id": "fy3-7-L2-03",
       "level": 2,
-      "text": "Huhtikuussa järven jää on jo lämmennyt $0\\,{}^\\circ\\text{C}$:n lämpöiseksi. Aurinkoisena päivänä jää saa auringosta energiaa $12\\,\\text{MJ}$ jokaista neliömetriä kohti. Oleta, että kaikki tämä energia kuluu jään sulattamiseen. Kuinka monta kilogrammaa jäätä sulaa päivän aikana jokaisen neliömetrin alalta?",
+      "text": "Huhtikuussa järven jää on jo lämmennyt $0\\,{}^\\circ\\text{C}$:n lämpöiseksi. Aurinkoisena päivänä jää saa auringosta energiaa $12\\,\\text{MJ}$ jokaista neliömetriä kohti. Oleta, että kaikki tämä energia kuluu jään sulattamiseen. Kuinka monta kilogrammaa jäätä sulaa päivän aikana jokaisen neliömetrin alalta? Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 36,
       "unit": "kg",
       "tolerance": 0.02
@@ -192,7 +192,7 @@
     {
       "id": "fy3-7-L2-04",
       "level": 2,
-      "text": "Pastan keittämistä varten kattilaan laitetaan $2{,}0\\,\\text{kg}$ vettä, jonka lämpötila on $15\\,{}^\\circ\\text{C}$. Vesi lämmitetään kiehumispisteeseen eli $100\\,{}^\\circ\\text{C}$:seen. Sitä keitetään, kunnes kattilasta on höyrystynyt $0{,}10\\,\\text{kg}$ vettä. Kuinka suuri lämpömäärä veteen siirtyy kaikkiaan? Anna vastaus megajouleina.",
+      "text": "Pastan keittämistä varten kattilaan laitetaan $2{,}0\\,\\text{kg}$ vettä, jonka lämpötila on $15\\,{}^\\circ\\text{C}$. Vesi lämmitetään kiehumispisteeseen eli $100\\,{}^\\circ\\text{C}$:seen. Sitä keitetään, kunnes kattilasta on höyrystynyt $0{,}10\\,\\text{kg}$ vettä. Kuinka suuri lämpömäärä veteen siirtyy kaikkiaan? Anna vastaus megajouleina. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 0.94,
       "unit": "MJ",
       "tolerance": 0.02
@@ -261,7 +261,7 @@
       "kind": [
         "error"
       ],
-      "text": "Oppilas keittää vettä avoimessa kattilassa sähköhellalla. Vesi kiehuu. Oppilas kirjoittaa muistiin: ”Kun nostan hellan tehoa, kiehuva vesi lämpenee yli $100\\,{}^\\circ\\text{C}$:n, koska veteen siirtyy enemmän energiaa, ja siksi se höyrystyy nopeammin.”\n\na) Selitä, mikä oppilaan päättelyssä on virheellistä.\n\nb) Hellan teho on $3{,}0\\,\\text{kW}$. Kuinka monta kilogrammaa vettä kiehuu pois $5{,}0\\,\\text{min}$:ssa? Kaikki hellan energia siirtyy veteen.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
+      "text": "Oppilas keittää vettä avoimessa kattilassa sähköhellalla. Vesi kiehuu. Oppilas kirjoittaa muistiin: ”Kun nostan hellan tehoa, kiehuva vesi lämpenee yli $100\\,{}^\\circ\\text{C}$:n, koska veteen siirtyy enemmän energiaa, ja siksi se höyrystyy nopeammin.” Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\na) Selitä, mikä oppilaan päättelyssä on virheellistä.\n\nb) Hellan teho on $3{,}0\\,\\text{kW}$. Kuinka monta kilogrammaa vettä kiehuu pois $5{,}0\\,\\text{min}$:ssa? Kaikki hellan energia siirtyy veteen.\n\nKirjoita vastauslaatikkoon kohdan b) tulos.",
       "answer": 0.4,
       "unit": "kg",
       "tolerance": 0.02
@@ -361,7 +361,7 @@
     {
       "id": "fy3-7-L3-01",
       "level": 3,
-      "text": "Laiturilla juodaan mehua.\n\nLasissa on $0{,}35\\,\\text{kg}$ mehua, jonka lämpötila on $25\\,{}^\\circ\\text{C}$. Siihen pudotetaan $60\\,\\text{g}$ sulamassa olevia $0\\,{}^\\circ\\text{C}$:n lämpöisiä jääpaloja. Mehun ominaislämpökapasiteetti on sama kuin veden.\n\nMikä on juoman lämpötila, kun kaikki jää on sulanut ja lasin sisältö on lämpötasapainossa? Oleta, että lämpöä ei siirry lasiin eikä ilmaan. Perustele myös, miksi $60\\,\\text{g}$ $0\\,{}^\\circ\\text{C}$:n lämpöistä vettä ei jäähdyttäisi mehua yhtä paljon.",
+      "text": "Laiturilla juodaan mehua.\n\nLasissa on $0{,}35\\,\\text{kg}$ mehua, jonka lämpötila on $25\\,{}^\\circ\\text{C}$. Siihen pudotetaan $60\\,\\text{g}$ sulamassa olevia $0\\,{}^\\circ\\text{C}$:n lämpöisiä jääpaloja. Mehun ominaislämpökapasiteetti on sama kuin veden.\n\nMikä on juoman lämpötila, kun kaikki jää on sulanut ja lasin sisältö on lämpötasapainossa? Oleta, että lämpöä ei siirry lasiin eikä ilmaan. Perustele myös, miksi $60\\,\\text{g}$ $0\\,{}^\\circ\\text{C}$:n lämpöistä vettä ei jäähdyttäisi mehua yhtä paljon. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Jään ominaissulamislämpö on $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 9.7,
       "unit": "°C",
       "tolerance": 0.02
@@ -369,7 +369,7 @@
     {
       "id": "fy3-7-L3-02",
       "level": 3,
-      "text": "Saunassa heitetään kiukaalle löylyä: kauhallinen eli $0{,}25\\,\\text{kg}$ vettä, jonka lämpötila on $20\\,{}^\\circ\\text{C}$. Vesi lämpenee kuumilla kivillä $100\\,{}^\\circ\\text{C}$:seen ja höyrystyy kokonaan.\n\nKiukaassa on $30\\,\\text{kg}$ kiviä, joiden ominaislämpökapasiteetti on $800\\,\\text{J/(kg}\\cdot\\text{K)}$. Oleta, että kaikki veden tarvitsema energia tulee kivistä. Oleta myös, ettei kiuas lämmitä kiviä sillä välin.\n\nKuinka monta kelviniä kivien lämpötila laskee? Perustele, kumpi vaihe vie enemmän energiaa: veden lämpeneminen vai höyrystyminen.",
+      "text": "Saunassa heitetään kiukaalle löylyä: kauhallinen eli $0{,}25\\,\\text{kg}$ vettä, jonka lämpötila on $20\\,{}^\\circ\\text{C}$. Vesi lämpenee kuumilla kivillä $100\\,{}^\\circ\\text{C}$:seen ja höyrystyy kokonaan.\n\nKiukaassa on $30\\,\\text{kg}$ kiviä, joiden ominaislämpökapasiteetti on $800\\,\\text{J/(kg}\\cdot\\text{K)}$. Oleta, että kaikki veden tarvitsema energia tulee kivistä. Oleta myös, ettei kiuas lämmitä kiviä sillä välin.\n\nKuinka monta kelviniä kivien lämpötila laskee? Perustele, kumpi vaihe vie enemmän energiaa: veden lämpeneminen vai höyrystyminen. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.",
       "answer": 27,
       "unit": "K",
       "tolerance": 0.02
@@ -458,7 +458,7 @@
         "model",
         "reasoning"
       ],
-      "text": "Kahvilassa maitoa lämmitetään espressokeittimen höyryputkella. Kannussa on $0{,}300\\,\\text{kg}$ maitoa. Maidon lämpötila on $20{,}0\\,{}^\\circ\\text{C}$. Putkesta puhalletaan maitoon $100\\,{}^\\circ\\text{C}$:n lämpöistä vesihöyryä. Höyry tiivistyy vedeksi ja jäähtyy maidon loppulämpötilaan. Maitoa lämmitetään, kunnes sen lämpötila on $65{,}0\\,{}^\\circ\\text{C}$. Maidon ominaislämpökapasiteetti on sama kuin veden. Lämpöä ei siirry kannuun eikä ilmaan.\n\na) Laske, kuinka monta grammaa höyryä maitoon täytyy tiivistyä.\n\nb) Kuinka monta kilogrammaa $100\\,{}^\\circ\\text{C}$:n lämpöistä vettä pitäisi sekoittaa maitoon, jotta maito lämpenisi samoin $65{,}0\\,{}^\\circ\\text{C}$:seen? Käytä vertailua ja perustele, miksi $100\\,{}^\\circ\\text{C}$:n höyry polttaa ihoa pahemmin kuin yhtä kuuma vesi.\n\nKirjoita vastauslaatikkoon kohdan a) tulos yksikössä $\\text{g}$. Kohdan b) laskun ja perustelun voit tarkistaa mallivastauksesta.",
+      "text": "Kahvilassa maitoa lämmitetään espressokeittimen höyryputkella. Kannussa on $0{,}300\\,\\text{kg}$ maitoa. Maidon lämpötila on $20{,}0\\,{}^\\circ\\text{C}$. Putkesta puhalletaan maitoon $100\\,{}^\\circ\\text{C}$:n lämpöistä vesihöyryä. Höyry tiivistyy vedeksi ja jäähtyy maidon loppulämpötilaan. Maitoa lämmitetään, kunnes sen lämpötila on $65{,}0\\,{}^\\circ\\text{C}$. Maidon ominaislämpökapasiteetti on sama kuin veden. Lämpöä ei siirry kannuun eikä ilmaan. Veden ominaislämpökapasiteetti on $4190\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Veden ominaishöyrystymislämpö on $r = 2260\\,\\tfrac{\\text{kJ}}{\\text{kg}}$.\n\na) Laske, kuinka monta grammaa höyryä maitoon täytyy tiivistyä.\n\nb) Kuinka monta kilogrammaa $100\\,{}^\\circ\\text{C}$:n lämpöistä vettä pitäisi sekoittaa maitoon, jotta maito lämpenisi samoin $65{,}0\\,{}^\\circ\\text{C}$:seen? Käytä vertailua ja perustele, miksi $100\\,{}^\\circ\\text{C}$:n höyry polttaa ihoa pahemmin kuin yhtä kuuma vesi.\n\nKirjoita vastauslaatikkoon kohdan a) tulos yksikössä $\\text{g}$. Kohdan b) laskun ja perustelun voit tarkistaa mallivastauksesta.",
       "answer": 23.5,
       "unit": "g",
       "tolerance": 0.02

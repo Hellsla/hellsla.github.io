@@ -1,19 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3d28316f761b3f87
-SCOPE: delta added-exercise from 3c539493529e1ad9 base 7c23a78e2fbb
+CONTENT-HASH: 5002d11bc77bff9d
 
 ## Blocking
-- none
 
 ## Polish
 - none
 
 ## Checked
-- Delta: only the added exercise fy3-6-L1-10. Captures current for this hash (stamp.txt matches).
-- Opened at 1280 px with answers, feedback and solution open: fy3-6-open-exercises-1280-9.
-- Question, options, reason options, feedback, solution blocks (asked, principle, assumptions, formula, estimate, calculation, answer, reasonableness) render as KaTeX, aligned rows, no clipping or overflow; units upright with thin space; the new exercise reads like its neighbours. No figure is shown by it.
-- No 390 px open-solution capture exists; layout at 360 px is in the packet's deterministic scope.
-- Hash re-run at the end: unchanged.
+- Delta: fy3-6-L3-03 formula (en), captures fy3-6-open-exercises-L3-1280-3 and -4, current for this hash.
+- The reason (Q = cmΔT) now stands on its own row, clearly apart from ΔT; the previous Major finding is resolved.
+- Surrounding solution and card layout intact; KaTeX renders, no clipping.
+- No phone capture of the opened solution; 360/390 px rely on the packet's layout checks.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · Finnish 4 (English judged in its own language) · accessibility 4

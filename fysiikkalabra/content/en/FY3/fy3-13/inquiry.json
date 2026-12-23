@@ -266,9 +266,9 @@
       "prompt": "A student solves the temperature at zero pressure. They read the point $(40\\,{}^\\circ\\text{C};\\ 116\\,\\text{kPa})$ from the line, calculate the slope $0.367\\,\\text{kPa}/{}^\\circ\\text{C}$ and write: $$\\begin{aligned} \\theta_0 &= -\\dfrac{116\\,\\text{kPa}}{0.367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -316\\,{}^\\circ\\text{C} \\end{aligned}$$. Where is the error?",
       "choices": [
         {
-          "text": "In the formula $\\theta_0 = -p_0/k$ you must substitute the pressure at $0\\,{}^\\circ\\text{C}$, not the pressure of the point at $40\\,{}^\\circ\\text{C}$. The correct calculation is $$\\begin{aligned} \\theta_0 &= 40\\,{}^\\circ\\text{C} \\\\ &- \\dfrac{116\\,\\text{kPa}}{0.367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -276\\,{}^\\circ\\text{C} \\end{aligned}$$.",
+          "text": "In the formula $\\theta_0 = -p_0/k$ you must substitute the pressure at $0\\,{}^\\circ\\text{C}$, not the pressure of the point at $40\\,{}^\\circ\\text{C}$.",
           "correct": true,
-          "feedback": "Correct. The formula $\\theta_0 = -p_0/k$ assumes that the temperature of the point is $0\\,{}^\\circ\\text{C}$. When the point is elsewhere, the temperature $\\theta_1$ must be included: $\\theta_0 = \\theta_1 - p_1/k$."
+          "feedback": "Correct. The formula $\\theta_0 = -p_0/k$ assumes that the temperature of the point is $0\\,{}^\\circ\\text{C}$. When the point is elsewhere, the temperature $\\theta_1$ must be included: $\\theta_0 = \\theta_1 - p_1/k$. Here $$\\begin{aligned} \\theta_0 &= 40\\,{}^\\circ\\text{C} \\\\ &- \\dfrac{116\\,\\text{kPa}}{0.367\\,\\text{kPa}/{}^\\circ\\text{C}} \\\\ &\\approx -276\\,{}^\\circ\\text{C} \\end{aligned}$$."
         },
         {
           "text": "The slope should be calculated in kelvins, so the number changes.",
@@ -326,21 +326,21 @@
       "prompt": "A group's result is $\\theta_0 = -276 \\pm 18\\,{}^\\circ\\text{C}$. What does $\\pm 18\\,{}^\\circ\\text{C}$ mean?",
       "choices": [
         {
-          "text": "The true zero point is probably in the interval $-294\\,{}^\\circ\\text{C}$ … $-258\\,{}^\\circ\\text{C}$, because the lines that fit the points meet zero pressure within this interval.",
+          "text": "The lines that fit the measurements meet zero pressure between $-294\\,{}^\\circ\\text{C}$ and $-258\\,{}^\\circ\\text{C}$.",
           "correct": true,
           "feedback": "Correct. The uncertainty tells you over how wide an interval the lines that fit the measurement data meet zero pressure. The accepted value $-273.15\\,{}^\\circ\\text{C}$ lies in the interval, so the result agrees with it."
         },
         {
-          "text": "Eighteen errors were made in the measurement.",
-          "feedback": "Uncertainty does not mean the number of errors. It describes the uncertainty attached to the result: here, over how wide an interval the lines that fit the measurements cross zero pressure."
+          "text": "Every measured temperature may be off by $18\\,{}^\\circ\\text{C}$.",
+          "feedback": "The temperatures and pressures were measured much more precisely. $18\\,{}^\\circ\\text{C}$ is the uncertainty of the extrapolated zero point: a small difference in the slope of the line grows over a long extension."
         },
         {
-          "text": "The pressure gauge showed $18\\,\\text{kPa}$ too much or too little at every point.",
-          "feedback": "The units show that this is not the case: the number 18 is the uncertainty of the temperature in degrees Celsius, not the uncertainty of the pressure in kilopascals."
+          "text": "The result differs from the true value $-273.15\\,{}^\\circ\\text{C}$ by exactly $18\\,{}^\\circ\\text{C}$.",
+          "feedback": "The difference is only about $3\\,{}^\\circ\\text{C}$. The uncertainty does not tell the difference from the true value, but the interval in which the fitting lines meet zero pressure."
         },
         {
-          "text": "The result is certainly correct, because the number 18 is small.",
-          "feedback": "Uncertainty does not guarantee that the result is correct. It only tells you the precision of the measurement; a systematic error, for example a poorly calibrated gauge, could shift the whole result."
+          "text": "The zero point is either $-294\\,{}^\\circ\\text{C}$ or $-258\\,{}^\\circ\\text{C}$, not between them.",
+          "feedback": "The extreme lines mark the limits of the interval. The best estimate is in the middle of it, and all values in the interval fit the measurements."
         }
       ]
     },

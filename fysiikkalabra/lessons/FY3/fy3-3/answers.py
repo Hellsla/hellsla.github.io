@@ -4,9 +4,9 @@ C0 = 273.15                                   # T = theta + 273,15
 a = {}
 a["fy3-3-L1-01"] = round(21 + C0)             # 294,15 K -> 294 K
 a["fy3-3-L1-02"] = round(350 - C0)            # 76,85 °C -> 77 °C
-a["fy3-3-L1-03"] = round(77.4 - C0)           # -195,75 °C -> -196 °C
+# L1-03 is multiple choice (mean kinetic energy doubles with the kelvin temperature): no number
 a["fy3-3-L1-04"] = 45 - 20                    # dT = dtheta = 25 K
-a["fy3-3-L1-05"] = round(2.7 - C0, -1)        # -270,45 °C -> -270 °C
+a["fy3-3-L1-05"] = round((327 + C0) / (27 + C0), 1)   # 600,15 K / 300,15 K = 2,00 -> 2,0
 a["fy3-3-L2-01"] = round(288 + 45 - C0)       # T2 = 333 K -> 59,85 °C
 k = (123 - 90.0) / 100                        # slope 0,33 kPa/°C
 a["fy3-3-L2-02"] = round(90.0 + k * 35)       # 101,55 kPa

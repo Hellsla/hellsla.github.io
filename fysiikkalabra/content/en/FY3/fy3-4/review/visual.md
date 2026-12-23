@@ -1,18 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: e944c92f2b7c98b2
+CONTENT-HASH: f93ad982c48ddc0e
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] sim, extra-0m-1000-1280 — at h = 0 the gauge straddles the surface line and a short stray dash sits right of the tank at the 0 m level (the h bracket's top tick without the bracket) — hide the bracket stub when h = 0.
-- [Minor] sim, extra-20m-1240 — at the floor the side arrows overlap the tank's base line and plate; still readable, but a slightly higher gauge centre (gauge radius above the floor) would separate them.
+- [Minor] content/en/FY3/fy3-4/lesson.md, text under p = p0 + ρgh (theory-1280-3): the box is titled "Hydrostatic pressure" for p while the new sentence reserves that name for ρgh, and "The term ρgh is the hydrostatic pressure" repeats it; drop the repetition ("The term $\rho g h$ is also the gauge pressure ...") and start a new paragraph at "In the MAFY tables".
 
 ## Checked
-- Delta (only sim.js drawing code changed; controls, text and label positions untouched).
-- fy3-4-sim-390 and fy3-4-sim-1280 (initial state, 10 m in water): tank, gauge with red force arrows, h bracket, chart with the blue line, red marker with dashed guides, p0 reference and axis labels; the controls and readout below survive without clipping.
-- Extra captures opened: 20m-1240 (360 and 1280), 3m-720-ylipaine (390 and 1280), 0m-1000 (1280). The chart axis rescales correctly (400 kPa; the gauge-pressure axis without the constant term and with the title "gauge pressure ρgh"), the marker labels do not collide with the line or axes, and the quantities and units are on the axes. Force arrows are red and the line is blue, which fits the colour convention.
-- Labels are LaTeX-set with thin-space units. The scale marks of the tank match the depth axis.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+- batch delta review: theory-1280-1..3, open-ennusta-1280-1..2 (Aino/Bea swap), open-tarkista-1280-1..4, open-exit-1280, stage-sovella-390. The Find-the-error card (optional Example 2) is collapsed in every capture; its change was judged from the packet diff, not seen rendered.

@@ -121,10 +121,10 @@
     {
       "id": "fy1-6-L1-09",
       "level": 1,
-      "text": "An astronaut drops a hammer from rest on the surface of the Moon. There is no air resistance. Look up the free-fall acceleration on the surface of the Moon in the MAFY table (mafytaulukot.fi). What is the speed of the hammer $3.0\\,\\text{s}$ after the drop begins?",
+      "text": "An astronaut drops a hammer from rest on the surface of the Moon. There is no air resistance. Look up the free-fall acceleration on the surface of the Moon in the MAFY table (mafytaulukot.fi). After how many seconds is the speed of the hammer $4.0\\,\\text{m/s}$?",
       "lookup": "MAFY",
-      "answer": 4.866,
-      "unit": "m/s",
+      "answer": 2.466,
+      "unit": "s",
       "tolerance": 0.04,
       "hints": [
         "The value is found in the MAFY table under *Aurinkokunta* (the Solar System)."
@@ -378,9 +378,9 @@
     {
       "id": "fy1-6-L3-01",
       "level": 3,
-      "text": "In a vacuum chamber two balls with masses $0.50\\,\\text{kg}$ and $4.0\\,\\text{kg}$ are dropped from rest at the same time. How many times as large is the speed of the heavier ball as the speed of the lighter ball when $1.5\\,\\text{s}$ have passed since the start of the fall?",
-      "answer": 1.0,
-      "unit": "",
+      "text": "In a vacuum chamber two balls with masses $0.50\\,\\text{kg}$ and $4.0\\,\\text{kg}$ are dropped from rest. The heavier ball is released $0.50\\,\\text{s}$ after the lighter one. How much greater is the speed of the lighter ball when the heavier one has fallen for $1.5\\,\\text{s}$? Does the difference change as the fall continues?",
+      "answer": 4.905,
+      "unit": "m/s",
       "tolerance": 0.02
     },
     {

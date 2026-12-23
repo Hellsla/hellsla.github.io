@@ -30,7 +30,7 @@ A heat engine turns heat into work continuously, so it has to repeat its motion.
 
 <figure class="unit-photo"><img src="pics/fy3/steam-locomotive-wheel.webp" alt="Close-up of the large driving wheel of a red steam locomotive and the connecting rod attached to it."><figcaption>In a steam locomotive the expanding steam pushes a piston, and the connecting rod turns the piston's back-and-forth motion into the rotation of the wheels.</figcaption></figure>
 
-Experience shows that a heat engine cannot turn all the heat it receives into work; part of it must always be given up to a colder environment. This is the content of the second law of thermodynamics. The larger the temperature difference between the hot source and the cold environment compared with the temperature of the hot source (both in kelvins), the larger the share of the heat the engine can turn into work. Cyclic processes are not calculated in this course; the simulation only shows why the heat $Q_2$ cannot be avoided.
+Experience shows that a heat engine cannot turn all the heat it receives into work; part of it must always be given up to a colder environment. This is the content of the second law of thermodynamics. The larger the temperature difference between the hot source and the cold environment compared with the temperature of the hot source (both in kelvins), the larger the share of the heat the engine can turn into work. The theory of cyclic processes is not covered in this course; the simulation uses an example to show why the heat $Q_2$ cannot be avoided.
 
 <svg data-fig="heat-engine" viewBox="0 0 600 340" role="img" aria-label="The energy flows of a heat engine as arrows whose width shows the energy flow, that is, the power: from the hot source, whose temperature is T_1, the heat Q_1 enters the engine. The engine does work W, which is 40 per cent of Q_1, and gives up the rest, the heat Q_2, to the cold environment, whose temperature is T_2. The widths of the arrows are to scale: Q_1 is 60, W is 24 and Q_2 is 36 units, so the Q_1 arrow is as wide as the W and Q_2 arrows together." style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-11-heat-engine.webp" x="1.2" y="0" width="597" height="349.5" preserveAspectRatio="none"/>
@@ -139,9 +139,9 @@ Wood chip energy is fed into the boiler of a biopower plant at a power of $500\,
 
 <!-- vaihe -->
 
-**Given and find.** Fuel power $P_1 = 500\,\text{MW}$. When only electricity is produced, the electric power is $P_\text{e} = 190\,\text{MW}$; in combined production $P_\text{e} = 150\,\text{MW}$ and the district heating power is $P_\text{dh} = 290\,\text{MW}$.
+**Given and find.** Fuel power, that is, the input power $P_\text{o} = 500\,\text{MW}$. When only electricity is produced, the electric power is $P_\text{e} = 190\,\text{MW}$; in combined production $P_\text{e} = 150\,\text{MW}$ and the district heating power is $P_\text{dh} = 290\,\text{MW}$.
 
-The efficiencies $\eta$ and the power of the waste heat $P_2$ are asked for in both cases.
+The efficiencies $\eta$ and the power of the waste heat $P_\text{h}$ are asked for in both cases.
 
 <!-- vaihe -->
 
@@ -154,8 +154,8 @@ Energy is conserved, so the fuel power is divided into the useful power and the 
 **Rearranged formula.** Solve for the quantities asked for, with symbols before numbers:
 ```latex
 \begin{aligned}
-\eta &= \frac{P_\text{a}}{P_1} \\
-P_2 &= P_1 - P_\text{a}
+\eta &= \frac{P_\text{a}}{P_\text{o}} \\
+P_\text{h} &= P_\text{o} - P_\text{a}
 \end{aligned}
 ```
 The useful (output) power is $P_\text{a}$: for electricity alone $P_\text{a} = P_\text{e}$, and for combined production $P_\text{a} = P_\text{e} + P_\text{dh}$.
@@ -169,16 +169,16 @@ The useful (output) power is $P_\text{a}$: for electricity alone $P_\text{a} = P
 **Substitution.** For electricity alone and for combined production separately:
 ```latex
 \begin{aligned}
-\eta_1 &= \frac{P_\text{e}}{P_1} \\
+\eta_\text{e} &= \frac{P_\text{e}}{P_\text{o}} \\
 &= \frac{190\,\text{MW}}{500\,\text{MW}} \\
 &= 0.380 \\
-P_{2,1} &= P_1 - P_\text{e} \\
+P_\text{h} &= P_\text{o} - P_\text{e} \\
 &= 500\,\text{MW} - 190\,\text{MW} \\
 &= 310\,\text{MW} \\[6pt]
-\eta_2 &= \frac{P_\text{e} + P_\text{dh}}{P_1} \\
+\eta_\text{tot} &= \frac{P_\text{e} + P_\text{dh}}{P_\text{o}} \\
 &= \frac{150\,\text{MW} + 290\,\text{MW}}{500\,\text{MW}} \\
 &= 0.880 \\
-P_{2,2} &= P_1 - (P_\text{e} + P_\text{dh}) \\
+P_\text{h} &= P_\text{o} - (P_\text{e} + P_\text{dh}) \\
 &= 500\,\text{MW} - 440\,\text{MW} \\
 &= 60\,\text{MW}
 \end{aligned}
@@ -186,9 +186,9 @@ P_{2,2} &= P_1 - (P_\text{e} + P_\text{dh}) \\
 
 <!-- vaihe -->
 
-**Result.** With electricity production alone the efficiency is $\eta_1 = 0.380 = 38.0\,\%$ and $310\,\text{MW}$ of waste heat is transferred to the environment, most of it through the condenser to the sea.
+**Result.** With electricity production alone the efficiency is $\eta_\text{e} = 0.380 = 38.0\,\%$ and $310\,\text{MW}$ of waste heat is transferred to the environment, most of it through the condenser to the sea.
 
-In combined production the overall efficiency is $\eta_2 = 0.880 = 88.0\,\%$ and there is only $60\,\text{MW}$ of waste heat. The powers are given in whole megawatts, so the differences $310\,\text{MW}$ and $60\,\text{MW}$ are known to the nearest megawatt.
+In combined production the overall efficiency is $\eta_\text{tot} = 0.880 = 88.0\,\%$ and there is only $60\,\text{MW}$ of waste heat. The powers are given in whole megawatts, so the differences $310\,\text{MW}$ and $60\,\text{MW}$ are known to the nearest megawatt.
 
 The efficiencies are quotients, so they have as many figures as the least precise power: $190\,\text{MW}$, $150\,\text{MW}$, $290\,\text{MW}$ and $500\,\text{MW}$ all have three figures, so the efficiencies are given with three figures.
 

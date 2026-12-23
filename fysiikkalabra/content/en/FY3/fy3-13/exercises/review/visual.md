@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 00a825e2f438db3a
+CONTENT-HASH: 0bb3b01ca20f6cc5
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- [Minor] Formula blocks (all chapters) — the aligned Formula rows put the left sides right-aligned at "=", so short and long left sides sit in a stepped column; this is readable and consistent with the other aligned blocks, no action needed.
+- none
 
 ## Checked
-- Delta: only the Formula step of the model solutions changed to aligned multi-row blocks (solutions.md).
-- 1280 px, solutions open: fy3-13-open-exercises-L3-1280-4 (the n = |theta_0 - theta_acc| / Delta theta formula block at the capture edge, and the extrapolation example above it).
-- Rows align at "=", fractions are in display style, subscripts and units upright, nothing clipped or overflowing, order principle then symbolic steps then asked quantity is kept, spacing to the Conversions block intact.
-- No 360/390 px capture of an opened solution; judged from 1280 px captures.
-- Hash run at start and end: unchanged.
+- fy3-13-open-exercises-L3-1280-4 (full size: unit "times", task, Find, Principle); L3-1280-3 to -8 as a montage (model answer, Reasonableness).
+- L2-1280-1 to -4 montage (L2-01 Reasonableness). Nothing clipped.
+- Hash same at start and end.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

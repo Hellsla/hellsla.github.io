@@ -372,6 +372,11 @@
       "ordered": true
     },
     {
+      "type": "lokirivi",
+      "id": "log-row",
+      "text": "Partner contact: keep your introduction card with your two questions. Add the answers when you get them."
+    },
+    {
       "type": "teksti",
       "id": "brainstorm",
       "text": [
@@ -883,6 +888,7 @@
         "modes",
         "safety",
         "introduce",
+        "log-row",
         "brainstorm",
         "brainstorm-table",
         "editorial",

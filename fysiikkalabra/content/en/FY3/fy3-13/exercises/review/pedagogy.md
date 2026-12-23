@@ -1,12 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 00a825e2f438db3a
+CONTENT-HASH: 0bb3b01ca20f6cc5
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+- content/en/FY3/fy3-13/exercises/solutions.md (fy3-13-L3-03): an 11 °C thermometer zero error is implausibly large; say a school thermometer this far off would be faulty, or name an air leak first.
+
 ## Checked
-- All Formula steps (14 solutions) are now aligned rows (39 balanced blocks): line equation, the condition p = 0, the intermediate $k(\theta_0 - \theta_1) = -p_1$, then $\theta_0$; the extrapolation to absolute zero is derived, not announced.
-- The repeated chain is identical in every task that extrapolates, so a student meets one method throughout; the extra step before $\theta_0$ removes the sign jump students usually make.
-- Uncertainty step ($\Delta\theta_0$ from the steepest and shallowest lines) and the inverse use $\theta = \theta_1 + (p - p_1)/k$ are each derived in order.
-- The added sentence defining $p_a$ and $p_b$ names the symbols used in the rows.
-- Symbols match Given and Substitution; no number, unit or data changed; levels and counts unchanged.
+- Delta: the unit of L3-03 is now "times", matching the question and the Answer line.
+- Captures not opened.

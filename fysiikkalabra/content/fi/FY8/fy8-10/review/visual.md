@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 2e76d1a09c304143
+CONTENT-HASH: d1e97e7957375745
 
 ## Blocking
 
 ## Polish
-- [Minor] Simulation canvas, 390 px — the Δm label and the pan labels are small on the phone canvas; acceptable, scales with the canvas.
+- [Minor] sim-1280, left pan — the rim is cut flat at the canvas's left edge (not from this delta) — move the wide-layout balance a few px right.
 
 ## Checked
-- Delta (sim.js: shaded balance, spherical nucleons, ring glow, graph halo; decimal sign from the page language). Opened sim-390, sim-1280, lab-1280, exp-koe-2-390-1 (iron-56, 56 nucleons). Shading is subtle, outlines and the palette hold (protons red, neutrons grey), labels are LaTeX with decimal comma in Finnish, nothing clipped or overlapping, the graph marker and ring read clearly, layout intact at both widths. The opt-* figures are unchanged from the earlier pass.
+- Delta: balance pointer direction and the added rest-energy sentences.
+- fy8-10-sim-390 and sim-1280: with the left pan down the pointer (hanging below the pivot) swings right, as a rigid beam pointer should; labels, readout and graph unclipped, decimal sign right.
+- theory-1280-2 ("Massa ja energia" paragraph): new text reads naturally, symbols and 0.511 MeV set as LaTeX, figure beside it intact.
+- Captures match the current content hash (shots/stamp.txt). Other captures not opened; the diff does not touch them.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

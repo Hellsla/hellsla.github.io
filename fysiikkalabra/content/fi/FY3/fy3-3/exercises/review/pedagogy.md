@@ -1,11 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 1fa2d7945c0c3eaf
+CONTENT-HASH: 581890d6b8630a5b
+
 ## Blocking
-(none)
+None.
+
 ## Polish
-(none)
+- exercises.json fy3-3-L1-05: sama pari (300 K ja 600 K) kuin juuri edellisessä L1-03:ssa, joka näin paljastaa vastauksen; vaihda esim. 27 °C → 177 °C (vastaus 1,5) ja päivitä ratkaisu ja answers.py.
+
 ## Checked
-- Delta: only the Kaava step of the model solutions changed; read from solutions.md itself (the packet diff shows the aligned rows flattened). In fy3-3 the temperature-scale and pressure-ratio chains show the defining relation, then the solved form, then the celsius conversion.
-- Answers, Sijoitus and Muunnokset unchanged; Sijoitus substitutes into the last symbolic form.
-- Tasks whose asked quantity is already alone state so in one line; nothing skipped for a student who could not solve the task.
-- Judged from the solutions text; captures not opened.
+- Delta: L1-05 Vastaus-rivi alkaa lukuarvolla ja selittää sen suomeksi selvästi; merkitsevät numerot perusteltu.
+- Kuvakaappauksia ei avattu.

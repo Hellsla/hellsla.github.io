@@ -70,8 +70,7 @@
           "text": "The work becomes four times as large.",
           "feedback": "The model values show a doubling, not a fourfold increase. Four times the work would need both the force and the distance to double; now only the distance changed."
         }
-      ],
-      "optional": true
+      ]
     },
     {
       "id": "pred-2",
@@ -114,11 +113,11 @@
       "justify": true,
       "choices": [
         {
-          "text": "Aino: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2.0\\,\\text{kJ} \\end{aligned}$$, because the force acts over the whole distance.",
+          "text": "Bea: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2.0\\,\\text{kJ} \\end{aligned}$$, because the force acts over the whole distance.",
           "feedback": "The formula $W = Fs$ holds only when the force is in the direction of motion. The supporting force points up, but the backpack moves sideways. Come back to this in the Theory summary."
         },
         {
-          "text": "Bea: $W = 0$, because the force is perpendicular to the motion and no energy is transferred to the backpack.",
+          "text": "Aino: $W = 0$, because the force is perpendicular to the motion and no energy is transferred to the backpack.",
           "correct": true,
           "feedback": "Exactly: a force perpendicular to the motion does no work. Your muscles still use energy to maintain the force, but that is not work done on the backpack. The evidence is in the figure and the model in the Theory summary: work is calculated only from the force in the direction of motion, and the supporting force has none."
         },
@@ -169,6 +168,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Experiment 2: only the time changes",
       "intro": "Test prediction 2. Now the force and distance are constant and only the time changes. Record the work and power for at least two times, for example $5\\,\\text{s}$, $10\\,\\text{s}$ and $20\\,\\text{s}$. What happens to the work? And to the power?",
       "initial": {
@@ -290,17 +290,13 @@
           "feedback": "The joule is the unit of work, and $1\\,\\text{J} = 1\\,\\text{N}\\cdot\\text{m}$. The unit is correct; the error is elsewhere."
         },
         {
-          "text": "The force is not $40\\,\\text{N}$ over the whole distance. The work is the area of the triangle under the $(s, F)$ graph, $\\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0.20\\,\\text{m} = 4.0\\,\\text{J}$.",
+          "text": "The force is not $40\\,\\text{N}$ over the whole distance.",
           "correct": true,
-          "feedback": "Correct. $W = Fs$ holds for a constant force. When the force increases steadily from zero, the average force is half of the peak value, and the work is half of the student's result."
+          "feedback": "Correct. $W = Fs$ holds for a constant force. When the force increases steadily from zero, the average force is half of the peak value, and the work is half of the student's result. Here the work is the area of the triangle under the $(s, F)$ graph, $\\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0.20\\,\\text{m} = 4.0\\,\\text{J}$."
         },
         {
           "text": "The distance should be $20\\,\\text{m}$, not $0.20\\,\\text{m}$.",
           "feedback": "The spring was stretched $20\\,\\text{cm}$, and $20\\,\\text{cm} = 0.20\\,\\text{m}$. The unit conversion is correct."
-        },
-        {
-          "text": "There is no error in the calculation.",
-          "feedback": "The formula $W = Fs$ applies to a constant force. Here the force increases from zero to $40\\,\\text{N}$, so it is $40\\,\\text{N}$ only at the end of the distance."
         }
       ],
       "optional": true

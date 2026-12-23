@@ -70,8 +70,7 @@
           "text": "Työ nelinkertaistuu.",
           "feedback": "Mallin arvot näyttävät, että työ kaksinkertaistuu, ei nelinkertaistu. Nelinkertainen työ vaatisi, että sekä voima että matka kaksinkertaistuvat. Nyt vain matka muuttui."
         }
-      ],
-      "optional": true
+      ]
     },
     {
       "id": "pred-2",
@@ -114,11 +113,11 @@
       "justify": true,
       "choices": [
         {
-          "text": "Aino: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2{,}0\\,\\text{kJ} \\end{aligned}$$, koska voima vaikuttaa koko matkan.",
+          "text": "Bea: $$\\begin{aligned} W &= Fs \\\\ &= 98\\,\\text{N} \\cdot 20\\,\\text{m} \\\\ &\\approx 2{,}0\\,\\text{kJ} \\end{aligned}$$, koska voima vaikuttaa koko matkan.",
           "feedback": "Kaava $W = Fs$ pätee vain, kun voima on liikkeen suuntainen. Kannatteleva voima osoittaa ylös, mutta reppu liikkuu sivulle. Palaa tähän Teoriatiivistelmässä."
         },
         {
-          "text": "Bea: $W = 0$, koska voima on kohtisuorassa liikettä vastaan eikä reppuun siirry energiaa.",
+          "text": "Aino: $W = 0$, koska voima on kohtisuorassa liikettä vastaan eikä reppuun siirry energiaa.",
           "correct": true,
           "feedback": "Juuri näin. Liikettä vastaan kohtisuora voima ei tee työtä. Lihaksesi kuluttavat silti energiaa, kun ne pitävät voimaa yllä. Se ei kuitenkaan ole reppuun tehtyä työtä. Todiste on Teoriatiivistelmän kuvassa ja mallissa. Työ lasketaan vain liikkeen suuntaisesta voimasta. Kannattelevassa voimassa ei ole liikkeen suuntaista osaa."
         },
@@ -169,6 +168,7 @@
       "id": "exp-2",
       "stage": "tutki",
       "type": "experiment",
+      "core": true,
       "title": "Koe 2: vain aika muuttuu",
       "intro": "Testaa ennuste 2. Nyt voima ja matka ovat samoja, ja vain aika muuttuu. Kirjaa työ ja teho ainakin kahdella ajalla, esimerkiksi $5\\,\\text{s}$, $10\\,\\text{s}$ ja $20\\,\\text{s}$. Mitä työlle tapahtuu? Entä teholle?",
       "initial": {
@@ -290,17 +290,13 @@
           "feedback": "Joule on työn yksikkö, ja $1\\,\\text{J} = 1\\,\\text{N}\\cdot\\text{m}$. Yksikkö on oikein; virhe on muualla."
         },
         {
-          "text": "Voima ei ole $40\\,\\text{N}$ koko matkalla. Työ on $(s, F)$-kuvaajan kolmion pinta-ala, $\\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0{,}20\\,\\text{m} = 4{,}0\\,\\text{J}$.",
+          "text": "Voima ei ole $40\\,\\text{N}$ koko matkalla.",
           "correct": true,
-          "feedback": "Oikein. $W = Fs$ pätee vakiovoimalle. Tässä voima kasvaa tasaisesti nollasta. Silloin keskimääräinen voima on puolet huippuarvosta. Työ on siis puolet opiskelijan tuloksesta."
+          "feedback": "Oikein. $W = Fs$ pätee vakiovoimalle. Tässä voima kasvaa tasaisesti nollasta. Silloin keskimääräinen voima on puolet huippuarvosta. Työ on siis puolet opiskelijan tuloksesta. Tässä työ on $(s, F)$-kuvaajan kolmion pinta-ala, $\\tfrac{1}{2} \\cdot 40\\,\\text{N} \\cdot 0{,}20\\,\\text{m} = 4{,}0\\,\\text{J}$."
         },
         {
           "text": "Matkan pitäisi olla $20\\,\\text{m}$, ei $0{,}20\\,\\text{m}$.",
           "feedback": "Jousta venytettiin $20\\,\\text{cm}$, ja $20\\,\\text{cm} = 0{,}20\\,\\text{m}$. Yksikkömuunnos on oikein."
-        },
-        {
-          "text": "Laskussa ei ole virhettä.",
-          "feedback": "Kaava $W = Fs$ koskee vakiovoimaa. Tässä voima kasvaa nollasta $40\\,\\text{N}$:iin. Voima on siis $40\\,\\text{N}$ vain matkan lopussa."
         }
       ],
       "optional": true

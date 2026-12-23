@@ -36,8 +36,8 @@
     {
       "id": "fy3-5-L1-05",
       "level": 1,
-      "text": "Polkupyörän renkaasta päästetään ilmaa venttiilin kautta. Ulos purkautuva ilma laajenee ja tekee ympäristöön työn $85\\,\\text{J}$. Samalla siihen ehtii siirtyä ympäristöstä lämpömäärä $15\\,\\text{J}$. Kuinka paljon purkautuvan ilman sisäenergia muuttuu? Anna vastaus etumerkkeineen.",
-      "answer": -70,
+      "text": "Polkupyörän renkaasta päästetään ilmaa venttiilin kautta. Ulos purkautuva ilma laajenee ja tekee ympäristöön työn $85\\,\\text{J}$, ja sen sisäenergia pienenee $70\\,\\text{J}$. Kuinka suuri lämpömäärä ilmaan siirtyy? Anna vastaus etumerkkeineen.",
+      "answer": 15,
       "unit": "J",
       "tolerance": 0.02
     },

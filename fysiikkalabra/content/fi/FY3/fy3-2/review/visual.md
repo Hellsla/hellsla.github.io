@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ddcdf20a0e7b4612
+CONTENT-HASH: dd848c8ba6327930
 
 ## Blocking
 
 ## Polish
-- [Minor] sim canvas, F label at s = 10 m and "20,0" tick vs "s (m)" — the two earlier polish notes (dashed line through the F label; axis title nearly touching the tick label) are unchanged and not re-judged in this delta — as before.
+- [Minor] inquiry (stage-tutki-390-1/2) — Koe 2 carries the "Ydintehtävä" chip but Koe 1 does not, so Koe 1 can look less important — mark both alike if both belong to the core path.
+- [Minor] inquiry (stage-ennusta-390-1, stage-tutki-390-2) — core Koe 2 tests Ennuste 2, which sits under "Lisää ennusteita" — consider moving Ennuste 2 to the core path (for pedagogy).
 
 ## Checked
-- Delta is one sentence in inquiry.json (check-3 "Selitä ja siirrä", optional model answer): "Kun hissi nousee tasaisella nopeudella, …". The sentence is Finnish, fluent and adds the missing condition; the LaTeX ($W = Fs = Gh$, $P = W/t$, $1\,\text{W} = 1\,\text{J/s}$) is untouched.
-- Opened fy3-2-stage-herata-390 and fy3-2-open-tarkista-1280-2 to see the surrounding page: layout intact, the check-3 card is a closed optional box, no clipping.
-- The model answer itself is not shown open in any capture; judged from its source text only. Nothing else changed since the earlier PASS.
+- Delta: top-390, intro-1280 (new Miksi question: two clear sentences, no clipping, hero intact), stage-herata-390, stage-ennusta-390-1 (Ennuste 1 now outside the fold), stage-tutki-390-1 and -2 (Koe 2 chip and layout).
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

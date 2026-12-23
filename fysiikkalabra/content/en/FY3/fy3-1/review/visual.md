@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 2977bcbdb1f67183
+CONTENT-HASH: ddbb49a49b8af9ad
 
 ## Blocking
 
 ## Polish
-- [Minor] sim readout (en) — carried from the previous round: "G = mg = 2480.0 N" shows one decimal while the bar label reads 2480 N; harmless.
+- [Minor] content/en/FY3/fy3-1/lesson.md, Weight paragraph after G = mg (theory-1280-2): now well over 120 words and "The factor" has no clear referent; start a new paragraph there and write "The value of $g$ is the same number as ...".
 
 ## Checked
-- delta (inquiry.json only: one item removed from each of two criteria lists): stage-tutki-390-3, open-exit-1280, open-tarkista-1280-4 (self-assessment rows). Lists end cleanly after the removal, KaTeX renders, nothing clipped, layout intact. Figures and sim untouched by the diff.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: open-tarkista-1280-1..4, open-exit-1280, open-ennusta-1280, theory-1280-1..3, stage-sovella-390. The Find-the-error card (optional Example 2) is collapsed in every capture; its change was judged from the packet diff, not seen rendered.

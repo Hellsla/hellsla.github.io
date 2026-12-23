@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 963273a6027383af
+CONTENT-HASH: 46572fe5c85e8d88
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- inquiry.json:428 (transfer `model`) — "constant speed" is the right condition for F = G, but a student may not see why a constant speed makes the force equal to the weight (that is Newton's first law, which is FY4). Optional: add "(no acceleration, so the lifting force just balances the weight)" so the condition is not left as a bare phrase.
-- The earlier Polish items (potential energy in the crane caption, "component" in the Key idea, the length of the simulation lead, exp-1 and exp-2 that cannot refute their predictions, and the glossary entries for work, energy and power) are untouched by this diff and still stand.
+None.
 
 ## Checked
-- The diff is one clause in the transfer task's model answer, in an optional task. It adds the condition that the lift rises at a constant speed, which makes the F = G claim correct.
-- The change removes a hidden assumption and does not disclose an answer or add a term outside FY3 scope.
-- The rest of the lesson is unchanged and stays as I approved it.
+- Opening question asks why the shoulders tire and whether carrying is work, without giving the answer; theory answers both.
+- pred-1 is no longer optional: all three predictions are in the main path (first open, two in the "more predictions" box, the standard Ennusta layout).
+- pred-1 is refutable by core exp-1; exp-2, now core, isolates time for pred-2; the conclusion explain follows both.
+- pred-3 states that the simulation cannot test it and points to theory.
+- check-2 and check-3 are optional; two core checks remain, check-1 covering graph area.
+- Workload fits one lesson.

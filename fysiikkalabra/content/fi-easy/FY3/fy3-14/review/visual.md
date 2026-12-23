@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: def3cd965b352b50
+CONTENT-HASH: 0dc7d22c591c955e
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-- [Minor] sim canvas, ice cubes at 390 px — the floating cubes are now small and sit only slightly above the surface (FLOAT 0.08); their outline is faint against the water. A slightly stronger outline would help. Readable as is.
-- [Minor] sim canvas, tempColor — the new cream stop at 37,5 °C is not visible in the captures (all at 20 °C or 0 °C); not judged in a warm state, so it is a suggestion only.
+None.
 
 ## Checked
-- Delta: only sim.js drawing code changed (arrows, cube height, colour ramp). Opened sim-390, sim-t25-390, sim-t50-1280 and sim-t100-1280.
-- The orange heat arrows now stay inside the water and end under the cubes; they no longer poke above the surface or over the cubes. Cubes float with the surface just above them and melt away by t100.
-- Labels, readout, legend and bars are unchanged and LaTeX-set (units upright, thin space, decimal comma). Nothing clipped or overlapping at 390 or 1280 px. The page layout around the sim is intact.
-- Not opened: the rest of the lesson, which the diff does not touch. Warm-water colour states (the ramp change) have no capture.
+- theory-1280-3, stage-selita-390-4: layout around the summary intact, graph legible.
+- The summary stays collapsed in these captures: the changed bullet ($Q_\text{v} < Q_\text{j}$, $Q_\text{v} \ge c_\text{j} m_\text{j} \Delta T_\text{j}$, "Jos lisäksi") is judged from the diff; the two conditions are inline maths and read clearly. My earlier polish point is resolved.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

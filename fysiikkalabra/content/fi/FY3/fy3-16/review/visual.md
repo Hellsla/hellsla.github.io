@@ -1,10 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: d6968ca1a5bf1007
+CONTENT-HASH: 7216797fb64b705d
 
 ## Blocking
+None.
 
 ## Polish
-- [Minor] Option figures carry no visible caption; the correct option is told apart only by its text, which is right for a prediction and check task, so nothing to change.
+- [Minor] inquiry.json exercises `text` — the new default-values line is never shown (scripts/inquiry.py sets the exercises' lead to "", teacher 2026-11-04), so the change has no visible effect; the values remain in the theory and worked example — put them in the tasks that need them, or ask the teacher about showing the line.
 
 ## Checked
-- batch delta review: the new option figures at 390 px (all four per question) and the opened figure-layout question card; figures legible, consistent with the chapter palette, distinct from each other, nothing clipped.
+- batch delta review: fig-1…5 and 8…11-390, stage-sovella-390, stage-tarkista-390, stage-exercises-390-1; the changed "Etsi virhe" choice/feedback is collapsed in the captures and was judged from the diff.

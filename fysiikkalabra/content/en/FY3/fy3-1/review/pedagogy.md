@@ -1,13 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: 2977bcbdb1f67183
+CONTENT-HASH: ddbb49a49b8af9ad
 
 ## Blocking
-(none)
 
 ## Polish
-(none new; the polish items of round 1 stand)
+None.
 
 ## Checked
-- johtopaatos (explain): the removed criterion "I distinguished the values calculated by the simulation from measurements" is not asked by the prompt (ratio, weight versus mass, what a force meter measures). The three remaining criteria are observable and match the prompt. The model answer still names the simulation as a model (G = mg), so the model-value rule is kept.
-- check-3 (explain): the removed criterion "a force meter measures weight, not mass" is not asked by the prompt (why the astronaut weighs a sixth; mass, weight, interaction, units). The three remaining criteria cover exactly the concepts the prompt names.
-- Removing both criteria makes the self-assessment fairer and shorter; no answer is disclosed and no experiment, option or feedback was touched.
+- Delta: model text now says the force meter does not measure mass; matches the G/m observation.
+- Significant-figures reason in the graph solution is followable.
+- Experiment 2 `core: true`: the evidence for prediction 2 is in the core path, on a phone too; summary after exp-1/exp-2 stays consistent.

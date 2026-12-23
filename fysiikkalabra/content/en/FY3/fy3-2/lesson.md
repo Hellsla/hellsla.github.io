@@ -1,13 +1,13 @@
 # Work and energy
 
-> **Why** is carrying a heavy backpack along a level corridor not work in the physics sense, even though your shoulders get tired?
+> **Why** does a heavy backpack tire your shoulders when you walk along a level corridor? Is carrying it then work in the physics sense?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a student walks along a level school corridor with a heavy backpack on their back. The floor is horizontal, and a dashed arrow parallel to the floor shows the direction of travel. In the background there is a row of lockers and some windows." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy3/fy3-2-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
 </svg>
 
 ## Key idea
-In everyday language, work often means effort. In physics, work has a more precise meaning: a force does work when an object is displaced and the force has a component along the displacement.
+In everyday language, work often means effort. In physics, work has a more precise meaning: a force does work when an object is displaced and the force acts at least partly in the direction of the displacement.
 
 When you carry a backpack horizontally at a steady speed, your force supporting the backpack points upwards, but the backpack is displaced horizontally. The force is perpendicular to the displacement, so the mechanical work done by this force is zero. Your muscles still use energy to hold the backpack up.
 
@@ -29,7 +29,7 @@ No. The book does not move, so there is no displacement and no mechanical work i
   <foreignObject x="415" y="291.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$W = F\,s$</div></foreignObject>
 </svg>
 
-Work is a way of transferring energy. James Prescott Joule showed this in the 1840s by letting a falling weight turn a paddle wheel in water. The weight did work, and the water warmed by a measurable amount even though it was not heated: the work increased the internal energy of the water. In the experiments the warming of the water turned out to be proportional to the product of the weight and the falling distance, that is, the product of force and distance. This experimental result justifies the definition of work $W = Fs$ (formula below). The same warming can also be produced by heating, so work and heat are two ways of transferring energy, and both are measured in the same unit, the joule.
+Work is a way of transferring energy. James Prescott Joule showed this in the 1840s by letting a falling weight turn a paddle wheel in water. The weight did work, and the water warmed by a measurable amount even though it was not heated: the work increased the internal energy of the water. Internal energy is the energy of the particles of a substance; in the FY2 chapter *Forms of energy and conservation of energy* it was called thermal energy, and we return to it in the chapter *Internal energy, heat and conservation of energy*. In the experiments the warming of the water turned out to be proportional to the product of the weight and the falling distance, that is, the product of force and distance. This experimental result justifies the definition of work $W = Fs$ (formula below). The same warming can also be produced by heating, so work and heat are two ways of transferring energy, and both are measured in the same unit, the joule.
 
 ```pysahdy
 In Joule's experiment the water was not heated, but it got warmer. What caused this?

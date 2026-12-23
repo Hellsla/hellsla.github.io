@@ -1,18 +1,11 @@
 VERDICT: PASS
-CONTENT-HASH: b64b19c74c737ff7
-Round: 2
-Mode: delta
+CONTENT-HASH: 5665413fbcf4b9b9
 
 ## Blocking
 
 ## Polish
+- solutions.md (fy3-13-L3-03), Mallivastaus: "Jos se näyttää $0\,{}^\circ\text{C}$, syy on muualla" rules out only the zero error. A scale error could still show in boiling water. Write "Jos se näyttää jäävedessä $0\,{}^\circ\text{C}$ ja kiehuvassa vedessä $100\,{}^\circ\text{C}$, syy on muualla".
 
 ## Checked
-- Every changed Kaava starts from the line p = p1 + k(θ − θ1) (or p = p0 + kθ, T = θ + T0, p/T = vakio), sets p = 0 and solves θ0 = θ1 − p1/k step by step; every row algebraically right.
-- L1-01: θ0 = −p0/k = −272.2 °C; L2-01 and L2-06/L2-07/L2-09 the same two-point form, recomputed (L2-09 −272.7 °C).
-- L2-03: absolute pressure p = p_y + p_ilma added before the fit, as Periaate requires; recomputed 30 − 110/0.3667 = −270 °C.
-- L2-02, L3-01, L3-04: uncertainty as half the interval of the steepest and shallowest lines' zeros; wording "todennäköisesti" stays in Periaate.
-- L2-05: line through the centroid, θ0 = θ_ka − p_ka/k right.
-- L3-05: θ = θ1 + (p − p1)/k, Δθ = Δp/k right.
-- L3-02: p = p0 T/T0 in kelvins only, condition (thin gas, rigid closed vessel) stated.
-- Sijoitus and answers unchanged; hash identical at start and end.
+- L2-01: 80/0,310 = 258 °C per bar and 1,05 bar gives 271 °C, so the corrected sense check is right; θ0 = −256 °C.
+- L3-03: 11,15/6,00 = 1,858. A thermometer reading 11 °C too high at every temperature shifts the zero to −273 + 11 = −262 °C, and ice water would read 11 °C: the test fits the hypothesis. The ratio is no longer said to reveal the cause. The solution answers all three questions of the task. Hash the same at the start and the end.

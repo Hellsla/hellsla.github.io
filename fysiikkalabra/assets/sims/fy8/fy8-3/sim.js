@@ -19,7 +19,7 @@ new p5((p) => {
   const NARROW = { H: 1056, bx: 300, by: 208, r0: 20, dr: 34, ax: 110, eTop: 474, k: 90, gap0: 802, gap1: 814, y1: 842, l0: 125, l1: 400,
                    nx: 432, title: [118, 446], arrowX: 300, elX: 200, zy: 888, sy0: 906, sy1: 950, ty: 978, atY: 1034, panel: [0, 0, 600, 868] };
   const ZONES = [{ name: 'uv', a: 90, b: 130, x0: 20, x1: 130, ticks: [100] },
-                 { name: 'nakyva', a: 380, b: 700, x0: 150, x1: 450, ticks: [400, 500, 600, 700] },
+                 { name: 'nakyva', a: 380, b: 750, x0: 150, x1: 450, ticks: [400, 500, 600, 700] },
                  { name: 'ir', a: 1000, b: 1900, x0: 480, x1: 580, ticks: [1500] }];
   let G = WIDE, sk = 1, fh = 13, labels = [];
   let selMode, slNy, slNa, slE, selSpeed, btnGo, btnClear, lNy, lNa, lE, wrapNy, wrapE, readout;

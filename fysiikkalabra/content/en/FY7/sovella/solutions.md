@@ -66,7 +66,7 @@ The magnetic force at that speed is greater than the electric force, so the ion 
 
 *With varying energy.* A boron-10 ion passes through the selector if its speed is the same as that of the boron-11 ions, that is, $7.25 \cdot 10^{5}\,\text{m/s}$.
 
-Its kinetic energy is then $\tfrac{1}{2} m_{10} v^2$, while that of a boron-11 ion is $\tfrac{1}{2} m_{11} v^2$, so the ratio is $m_{10} : m_{11} = 1.6627 : 1.8281 \approx 0.91$. A boron-10 ion whose kinetic energy is about $9\,\%$ smaller than the full value therefore passes straight through. When the energy varies by as much as $10\,\%$, there are certain to be such ions.
+Its kinetic energy is then $\tfrac{1}{2} m_{10} v^2$, while that of a boron-11 ion is $\tfrac{1}{2} m_{11} v^2$, so the ratio is $m_{10} : m_{11} = 1.6627 : 1.8281$ $\approx 0.91$. A boron-10 ion whose kinetic energy is about $9\,\%$ smaller than the full value therefore passes straight through. When the energy varies by as much as $10\,\%$, there are certain to be such ions.
 
 *Conclusion.* The suggestion does not work. The selector selects speed, not mass, and when the energy varies, boron-10 ions also get through it. Only the analysing magnet separates ions travelling at the same speed according to their mass, because the radius of the path is then directly proportional to the mass.
 
@@ -208,7 +208,7 @@ $\approx 5.2\,\text{MW}$ is left for the mine.
 **Principle:** The power loss is $P_\text{h} = RI^2$. At a voltage of $20\,\text{kV}$ the current is always $300\,\text{A}$, so the only way to reduce the loss is to reduce the resistance. The resistance is inversely proportional to the cross-sectional area, and the mass of the conductors is directly proportional to their volume.
 **Model answer:** *Required thickness.* For the loss to be the same as in the $110\,\text{kV}$ line, the resistance must be $846\,\text{kW} : 28.0\,\text{kW} \approx 30$ times smaller. The cross-sectional area must therefore be $30.25 \cdot 150\,\text{mm}^2 \approx 4500\,\text{mm}^2$. The diameter of a solid round conductor would be $2\sqrt{4.5 \cdot 10^{-3}\,\text{m}^2 : \pi} \approx 7.6\,\text{cm}$.
 
-*Amount of aluminium.* The mass of the present conductors is $2700\,\text{kg/m}^3 \cdot 5.0 \cdot 10^{4}\,\text{m} \cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. The mass of the thick conductors would be $30$ times as much, about $610\,\text{t}$. The poles would have to carry all this.
+*Amount of aluminium.* The mass of the present conductors is $2700\,\text{kg/m}^3 \cdot 5.0 \cdot 10^{4}\,\text{m}$ $\cdot 150 \cdot 10^{-6}\,\text{m}^2 \approx 20\,\text{t}$. The mass of the thick conductors would be $30$ times as much, about $610\,\text{t}$. The poles would have to carry all this.
 
 *Why it pays to raise the voltage.* Raising the voltage reduces the current in the same ratio, and the loss depends on the square of the current: $5.5$ times the voltage reduces the loss by a factor of about $30$.
 
@@ -247,7 +247,7 @@ A current this large is possible only near the substation, where the resistance 
 - Part a can be calculated directly with the formula $P_\text{h} = \dfrac{R P^2}{U^2}$, and part b from the result of part a with the ratio $P_\text{h,110} = P_\text{h,20} \cdot (20 : 110)^2$.
 - In part c the voltage drop can be compared directly with the permitted deviation $0.10 \cdot 20\,\text{kV} = 2.0\,\text{kV}$.
 - In part d an estimate based on the cross-sectional area and the mass having to be about $30$ times as large is enough.
-- The short-circuit force of part e can be calculated from the force in normal operation using the square of the ratio of the currents: $0.012\,\text{N/m} \cdot (8000 : 300)^2 \approx 8.5\,\text{N/m}$.
+- The short-circuit force of part e can be calculated from the force in normal operation using the square of the ratio of the currents: $0.012\,\text{N/m} \cdot (8000 : 300)^2$ $\approx 8.5\,\text{N/m}$.
 
 ### Yleisiä virheitä
 - The length of the line is taken to be $25\,\text{km}$ although the circuit has two conductors, so the resistance and the losses are half of what they should be.
