@@ -2,6 +2,8 @@
 force diagrams (scripts/fbd.py): velocity blue, force red, acceleration orange; path and radius ink or muted."""
 import math
 import re
+import pathlib
+import importlib.util
 from figlib import Fig, INK, MUTED, WHITE, RULE, ICE, ICE_EDGE, IRON, METAL_EDGE, ALUMINIUM, SAND, SAND_LIGHT, GOOD_LIGHT, COLD_LIGHT, n
 from fbd import FBD, FORCE, VELOCITY, ACCEL
 
@@ -24,6 +26,19 @@ def step(f, key, draw):
 def crop(svg, x, y, w, h):
     """The same drawing with less empty paper around it, so it stands larger on the slide."""
     return re.sub(r'viewBox="[^"]*"', f'viewBox="{x} {y} {w} {h}"', svg, count=1)
+
+
+def two_radii():
+    """The page's figure with the letters A and B under the line instead of on it."""
+    spec = importlib.util.spec_from_file_location("fy53_page_figures", pathlib.Path(__file__).with_name("figures.py"))
+    page = importlib.util.module_from_spec(spec); spec.loader.exec_module(page)
+    svg = page.two_radii()
+    for name in "AB":
+        m = re.search(r'<foreignObject x="([\d.]+)" y="([\d.]+)" width="([\d.]+)"(?=(?:(?!</foreignObject>).)*\\text\{%s\})' % name, svg)
+        assert m, name
+        x, y, w = float(m[1]), float(m[2]), float(m[3])
+        svg = svg[:m.start()] + f'<foreignObject x="{x - 20:g}" y="{y + 20:g}" width="{m[3]}"' + svg[m.end():]
+    return svg
 
 
 def title():
@@ -49,7 +64,7 @@ def title():
         f.arrow(ox, oy, ox + 108 * inx, oy + 108 * iny, ACCEL, 6, 22)
         f.tex(ox + 108 * inx + 4, oy + 108 * iny + 34, r"\overline{a}", "middle", ACCEL, 46)
     step(f, "v", v); step(f, "F", F); step(f, "a", a)
-    return crop(f.svg(), 70, 22, 372, 400)
+    return crop(f.svg(), 55, -6, 390, 451)
 
 
 def _top_puck(f, cx, cy, R, deg, v_len=115):
@@ -155,7 +170,7 @@ def drum():
     f.line(cx - R, y, cx + R, y, INK, 2.5)
     for x in (cx - R, cx + R): f.line(x, y - 12, x, y + 12, INK, 2.5)
     f.tex(cx, y + 30, r"d = 46\,\text{cm}", "middle", INK, 30, 260)
-    return f.svg()
+    return crop(f.svg(), 104, 20, 392, 440)
 
 
 def drum_v():
@@ -190,5 +205,5 @@ def wheel():
     return f.svg()
 
 
-FIGURES = {"title": title, "puck": puck, "puck-fbd": puck_fbd, "car": car, "car-fbd": car_fbd, "sat": sat, "sat-fbd": sat_fbd,
+FIGURES = {"two-radii": two_radii, "title": title, "puck": puck, "puck-fbd": puck_fbd, "car": car, "car-fbd": car_fbd, "sat": sat, "sat-fbd": sat_fbd,
            "drum": drum, "drum-v": drum_v, "wheel": wheel}

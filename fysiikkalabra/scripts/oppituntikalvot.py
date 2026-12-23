@@ -159,14 +159,6 @@ def stack(blocks, figs):
     return "".join(out) + ("</div>" if open_step else "")
 
 
-def cover(s):
-    """The title's photograph (shown only by the style that uses it), with its licence."""
-    c = s.get("cover")
-    if not c: return ""
-    return (f'<figure class="cover"><img src="../{html.escape(c["img"])}" alt="{html.escape(c["alt"])}">'
-            f'<figcaption>{html.escape(c["credit"])}</figcaption></figure>')
-
-
 def slide(n, s, figs, deck):
     kind = s["type"]
     if kind not in KINDS: raise ValueError(f"slide {n}: unknown type {kind!r}")
@@ -179,7 +171,7 @@ def slide(n, s, figs, deck):
         keys = "".join(f"<li>{md(k)}</li>" for k in s["keys"])
         return (f'<section class="slide dark k-title" id="{sid}"><div class="title-grid"><div><p class="eyebrow">{md(s["eyebrow"])}</p>'
                 f'<h1>{md(deck["title"])}</h1><ul class="keys">{keys}</ul><p class="penline">{icon("pen", PEN_NAME)}<span>= {PEN_NAME.lower()}</span></p></div>'
-                f'<figure class="fig">{figs(s["fig"])}</figure>{cover(s)}</div>{notes}</section>')
+                f'<figure class="fig">{figs(s["fig"])}</figure></div>{notes}</section>')
     if kind == "kokeile":
         head = (f'<header class="kh"><span class="badge">{icon("kokeile")}{html.escape(name)}</span>' + (f"<h2>{md(s['title'])}</h2>" if s.get("title") else f'<h2 class="vh">Simulaatio</h2>') + "</header>")
         src = f'{deck["id"]}-sim.html'
@@ -220,6 +212,7 @@ def deck_html(deck, figs, lang):
 <script src="../vendor/katex/contrib/auto-render.min.js"></script>
 {KATEX_CONFIG}
 <script src="../esitykset/kalvot.js"></script>
+<script src="nimiot.js"></script>
 </body></html>
 """
 
@@ -300,7 +293,7 @@ def write(out, lesson=None, lang=i18n.SOURCE):
     paths = sources(lesson, lang)
     if not paths: return []
     dest.mkdir(parents=True, exist_ok=True)
-    for f in ("oppitunti.css", "simu.css", "simu.js"): shutil.copy(ASSETS / f, dest / f)
+    for f in ("oppitunti.css", "simu.css", "simu.js", "nimiot.js"): shutil.copy(ASSETS / f, dest / f)
     made, decks = [], []
     for p in paths:
         folder, deck = load(p, lang)

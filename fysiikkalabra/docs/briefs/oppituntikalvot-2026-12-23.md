@@ -3,8 +3,8 @@
 Opettajan toimeksianto (sanatarkasti): "Prepare to make this type of presentations for all lessons. Pen symbol, boxes
 etc. But keep distinct ruukkilab vibe style and colors. These are for my lessons."
 
-Tila: pohja ja pilotti fy5-3 (16 kalvoa, suomeksi). Ulkoasu odottaa opettajan valintaa (A tai B). Muita lukuja ei ole
-tehty. Opettaja hyväksyy ulkoasun ja tekstit ennen kuin mitään yhdistetään.
+Tila: pohja ja pilotti fy5-3 (16 kalvoa, suomeksi). Opettaja valitsi tyylin A "Vihko" (B 760); se on pohjassa. Muita
+lukuja ei ole tehty. Opettaja katsoo sarjan ja hyväksyy tekstit ennen kuin mitään yhdistetään.
 
 ## 1. Mitä tehtiin
 
@@ -15,7 +15,7 @@ tehty. Opettaja hyväksyy ulkoasun ja tekstit ennen kuin mitään yhdistetään.
 | Rakennusskripti | `scripts/oppituntikalvot.py` (`build.py` kutsuu sitä) |
 | Tyylit ja simulaatiosivu | `assets/shared/oppituntikalvot/` |
 | Testi | `scripts/test_oppituntikalvot.py` |
-| Kuvat | `docs/audits/2026-12-23-oppituntikalvot/` (kontaktiarkki, neljä kalvoa, `tyylit/` A ja B) |
+| Kuvat | `docs/audits/2026-12-23-oppituntikalvot/` (kaikki 16 kalvoa arkeilla `kalvot-1…3.png`, neljä kalvoa täysikokoisina) |
 
 Moottori on sivuston oma `esitykset/kalvot.js`: ei reveal.js:ää, ei ulkoisia kirjastoja eikä pyyntöjä. Kokeile: rakenna
 `python3 scripts/oppituntikalvot.py --write preview/kt` ja avaa `preview/kt/kalvot/index.html` paikallisen palvelimen
@@ -23,7 +23,7 @@ kautta.
 
 ## 2. Kalvotyypit
 
-Jokaisella laatikkotyypillä on oma väri, reunan tyyli, kuvake ja nimi, joten ne erottuvat ilman väriäkin.
+Jokaisella laatikkotyypillä on oma väri, kuvake ja nimi, joten ne erottuvat ilman väriäkin.
 
 | `type` | Nimi kalvolla | Kynä | Käyttö |
 | --- | --- | --- | --- |
@@ -36,7 +36,18 @@ Jokaisella laatikkotyypillä on oma väri, reunan tyyli, kuvake ja nimi, joten n
 | `tilanne` | Tilanne | ei | sama ilmiö eri tilanteessa, voimakuvio |
 | `kokeile` | Kokeile | ei | luvun simulaatio koko kalvolla, otsikolla tai ilman |
 
-Kynä tarkoittaa: kirjoita vihkoon (ruudunlukijan nimi "Kirjoita vihkoon").
+### Kynän sääntö
+
+Kynä tarkoittaa aina ja vain: **kirjoita vihkoon** (ruudunlukijan nimi "Kirjoita vihkoon"). Kynäkalvot ovat
+ruutupaperia, jossa on marginaaliviiva ja taite tekstin ja kuvan välissä. Muut kalvot (kysymys, keskustelu, tilanne,
+simulaatio) ovat sileitä ja ilman kynää. Tyyppiä ei vaihdeta ulkoasun takia: jos kalvo pitää kirjoittaa, se on
+`muistiinpano`, `esimerkki` tai `ratkaisu`.
+
+### Tyylin luokat (`assets/shared/oppituntikalvot/oppitunti.css`)
+
+Työntekijä ei kirjoita CSS:ää; luokat syntyvät lähteestä: `.slide.k-<tyyppi>` (kalvo), `.kbox` (arkki), `.bh`, `.badge`,
+`.pen` (otsikkorivi), `.cols` (`"cols": "c46"` tai `"c64"`), `.stack`, `.step`/`.sk` (vaiheet a, b), `.math.key`
+(pääkaava), `.sym`, `.ans` (vastaus), `.fig`, `.simbox`.
 
 ## 3. Lähdemuoto
 
@@ -48,6 +59,16 @@ pääkaavalle), `answer`, `symbols`, `list`, `fig`, `img`, `options`. Jokainen l
 - Luvut eivät ole käsin kirjoitettuja: `{n:avain:merkitsevät}` haetaan luvun `lesson-answers.py`- ja
   `answers.py`-laskuista tai `calc`-kentästä. Testi vertaa tehtävän vastausta `exercises.json`-arvoon.
 - Kuvat: `"fy5-3/nimi"` on luvun oma kuva (`figures.py`), `"kalvo/nimi"` vain kalvojen kuva.
+
+### Kuvien uudelleenkäyttö
+
+1. Käytä ensin luvun omaa kuvaa sellaisenaan. `"crop": "x y leveys korkeus"` rajaa tyhjän paperin pois.
+2. `nimiot.js` suurentaa kuvan nimiöt vähintään leipätekstin kokoisiksi; kuvaan ei kosketa.
+3. Jos nimiö osuu viivaan tai toiseen nimiöön, tee `kalvot_figures.py`:hyn kuva, joka kutsuu luvun kuvaa ja siirtää
+   vain sen nimiön (malli `two_radii`). Luvun `figures.py`:tä ei muuteta: se vanhentaisi katselmukset.
+4. Uusi kuva vain, kun tilannetta ei ole (malli: `puck`, `car`, `sat`, `drum`, `wheel`). Voimat erilliseen
+   voimakuvioon (`fbd.py`), vektorit `\overline`, värit sivun mukaan.
+5. Jätä rajaukseen sama vähintään 30 yksikön marginaali joka puolelle.
 - Kaavoissa `\qv \qa \qf` värittävät nopeuden, kiihtyvyyden ja voiman samoin kuin kuvissa.
 - Simulaatio latautuu vasta kalvolla. Page Down ja Page Up toimivat myös, kun kohdistus on simulaatiossa.
 
@@ -76,7 +97,7 @@ ratkaisut. Tätä varten ei ole tehty salasanaa eikä kirjautumista (kielletty).
 ## 6. Katselmointi
 
 1. `test_oppituntikalvot.py`: 12–17 kalvoa; numerot täytetty ja vastaukset samat kuin tehtävissä; 1920×1080:lla mikään
-   ei mene yli, leipäteksti vähintään 36 px ja kuvan nimiöt 28 px; 1920×1080 ja 1280×720 ilman päällekkäisyyksiä;
+   ei mene yli, leipäteksti vähintään 36 px ja kuvan nimiöt vähintään leipätekstin kokoisia; 1920×1080 ja 1280×720 ilman päällekkäisyyksiä;
    puhelimessa ei sivuttaisvieritystä; tulostus; simulaation näppäimet.
 2. Työntekijä katsoo jokaisen kalvon kuvana kaikki vaiheet näkyvissä (`--shots`).
 3. Fysiikan tarkastaja (science-reviewer) lukee kalvojen tekstit: uusi tilanne ja uusi selitys on uutta sisältöä, jota
@@ -94,10 +115,11 @@ ratkaisut. Tätä varten ei ole tehty salasanaa eikä kirjautumista (kielletty).
 | FY14 (yksiköt, englanniksi) | 29 |
 | Ahjo 1 ja Ahjo 2 | ei vielä: kurssit ovat suunnitteluvaiheessa |
 
-Aika on arvio tekoälytyöntekijälle, ei mitattu sarjassa: 15–25 minuuttia esitystä kohti. FY1 ja FY2 kahdella
-rinnakkaisella tekijällä noin 2–4 tuntia; 114 lukua noin 30–50 työtuntia.
+Työmäärä lukua kohti (arvio tekoälytyöntekijälle, ei mitattu sarjassa): 15–25 minuuttia, josta lähde ja kuvat noin
+kaksi kolmasosaa ja kalvojen katsominen ja korjaaminen loput. FY1 ja FY2 kahdella rinnakkaisella tekijällä noin 2–4
+tuntia; 114 lukua noin 30–50 työtuntia.
 
-Ennen FY1:tä (jaettu muutos, yksi tekijä): valittu tyyli kiinni pohjaan, tumma teema ja puhelin tarkistettuna.
+Ennen FY1:tä tämä haara (tyyli A, tumma teema ja puhelin tarkistettu) pitää olla yhdistetty.
 
 1. **Erä 1 (opettaja, B 757):** FY1 ja FY2, kaksi rinnakkaista tekijää, yksi kurssi kummallekin.
 2. Erä 2: kurssit sitä mukaa kuin opettaja niitä opettaa (ehdotus FY3, FY4, FY5).

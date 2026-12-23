@@ -3,7 +3,6 @@
   "calc": {"rum_r": "0.46/2", "wheel_r": "40/2", "wheel_T": "2*pi*40/2/0.35", "wheel_C": "2*pi*40/2"},
   "slides": [
     {"type": "title", "id": "otsikko", "eyebrow": "FY5 · luku 3", "fig": "kalvo/title",
-   "cover": {"img": "pics/fy5/playground-carousel.webp", "alt": "Punainen leikkipuiston karuselli.", "credit": "Kuva: Reda Kerbouche, CC BY-SA 4.0"},
      "keys": ["Nopeus radan **tangentin** suuntaan", "Kierrosaika $T$ ja pyörimistaajuus $f$", "Ratanopeus $v$"],
      "notes": "Paljasta nuolet yksi kerrallaan: nopeus, voima, kiihtyvyys. Kysy joka kerta ensin, mihin suuntaan nuoli osoittaa."},
 
@@ -62,7 +61,7 @@
        {"math": "\\qv{v} = \\frac{2\\pi r}{T} = 2\\pi r f", "main": true, "f": "f2"},
        {"symbols": [["$\\qv{v}$", "ratanopeus ($\\text{m/s}$)"], ["$r$", "radan säde ($\\text{m}$)"], ["$T$", "kierrosaika ($\\text{s}$)"], ["$f$", "pyörimistaajuus ($\\tfrac{1}{\\text{s}}$)"]], "f": "f2"}
      ],
-     "right": [{"fig": "fy5-3/two-radii", "crop": "74 30 494 322", "f": "f2"}]},
+     "right": [{"fig": "kalvo/two-radii", "crop": "74 30 494 336", "f": "f2"}]},
 
     {"type": "pohdi", "id": "reunalla", "title": "Eetu keskellä, Aino reunalla: kumman ratanopeus on suurempi?",
      "left": [

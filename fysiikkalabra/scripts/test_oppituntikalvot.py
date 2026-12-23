@@ -7,7 +7,7 @@ into a temporary folder and served from there.
 Static: every source renders; the answers the slides quote are the page's (lesson-answers.py, answers.py); noindex; no
 address outside the folder; no page of the site's sources and not the presentations' catalogue links a deck.
 Browser: at 1920x1080 (full screen: no bar, no padding) no console error, nothing outside its slide or scrolled, running
-text at least 36 px and figure labels at least 28 px; the simulation's frame is loaded only on its slide, and Page Down
+text at least 36 px and figure labels at least as large as the running text; the simulation's frame is loaded only on its slide, and Page Down
 from inside it moves the deck; at 390 px no sideways scroll of the page; printed, every step is shown."""
 import argparse, functools, http.server, pathlib, re, socketserver, sys, tempfile, threading
 
@@ -46,7 +46,7 @@ MEASURE = r"""() => {
   }
   for (const d of s.querySelectorAll('.sfig .fig-tex')) {
     const fo = d.closest('foreignObject'), svg = fo.closest('svg'), m = svg.getScreenCTM(); if (!m) continue;
-    const f = parseFloat(getComputedStyle(d).fontSize) * Math.hypot(m.a, m.b); if (f < 28) labels.push([Math.round(f), d.textContent.slice(0, 20)]);
+    const f = parseFloat(getComputedStyle(d).fontSize) * Math.hypot(m.a, m.b); const want = parseFloat(getComputedStyle(s).fontSize); if (f < want - 1) labels.push([Math.round(f), d.textContent.slice(0, 20)]);
   }
   for (const e of s.querySelectorAll('.stack, .kbox, .cols')) if (e.scrollHeight > e.clientHeight + 2) out.push('clipped ' + e.className);
   return { out: out.slice(0, 4), small: small.slice(0, 4), labels: labels.slice(0, 4) };
@@ -145,7 +145,7 @@ def browser(paths, shots):
                         m = pg.evaluate(MEASURE)
                         check(f"{lid} slide {k + 1}: nothing outside or clipped", not m["out"], m["out"])
                         check(f"{lid} slide {k + 1}: running text at least 36 px", not m["small"], m["small"])
-                        check(f"{lid} slide {k + 1}: figure labels at least 28 px", not m["labels"], m["labels"])
+                        check(f"{lid} slide {k + 1}: figure labels at least as large as the running text", not m["labels"], m["labels"])
                     if shots:
                         d = pathlib.Path(shots); d.mkdir(parents=True, exist_ok=True)
                         pg.screenshot(path=str(d / f"{lid}-{k + 1:02d}.png"))

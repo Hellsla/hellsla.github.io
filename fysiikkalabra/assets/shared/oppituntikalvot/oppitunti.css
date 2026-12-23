@@ -1,10 +1,10 @@
-/* Lesson slides (work queue 87.20): the named boxes and the sizes for a classroom. Loaded after esitykset/kalvot.css,
-   whose fonts, tokens (light and dark), engine and print rules this builds on. Each box has a colour, a border style,
-   an icon and a name of its own, so the kinds are told apart without colour. */
-:root{--muisti:var(--accent);--esim:var(--hot);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;
+/* Lesson slides (work queue 87.20): the sheets and the sizes for a classroom. Loaded after esitykset/kalvot.css, whose
+   fonts, tokens (light and dark), engine and print rules this builds on. Each kind of sheet has a name and an icon of its
+   own, so the kinds are told apart without colour; the pencil always and only means "write this down". */
+:root{--paper:#fffefa;--grid:rgba(36,90,122,.11);--tint:#e6f0e6;--fold:rgba(31,41,51,.18);--muisti:var(--accent);--esim:var(--hot);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;
  --q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}
-@media (prefers-color-scheme:dark){:root{--ratk:#6fd0c8;--tilanne:#b4bccb;--ennusta:#f0c56a;--kokeile:#8fc7ea;--q-v:#7cbcff;--q-f:#ff8a80;--q-a:#ffab70}}
-@media print{:root{--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;--q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}}
+@media (prefers-color-scheme:dark){:root{--paper:#20262b;--grid:rgba(143,199,234,.09);--tint:#26382c;--fold:rgba(255,255,255,.18);--ratk:#6fd0c8;--tilanne:#b4bccb;--ennusta:#f0c56a;--kokeile:#8fc7ea;--q-v:#7cbcff;--q-f:#ff8a80;--q-a:#ffab70}}
+@media print{:root{--paper:#fffefa;--grid:rgba(36,90,122,.11);--tint:#e6f0e6;--fold:rgba(31,41,51,.18);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;--q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}}
 .katex .qv{color:var(--q-v)}.katex .qa{color:var(--q-a)}.katex .qf{color:var(--q-f)}
 
 .js .stage{width:min(100cqw,100cqh*16/9)}
@@ -15,27 +15,39 @@
 .slide .katex-display{margin:.15em 0;text-align:left}.slide .katex-display>.katex{text-align:left}
 .ik{width:1.4em;height:1.4em;flex:none}
 
-/* ---------- the box ---------- */
-.kbox{--c:var(--muisti);flex:1;min-height:0;display:flex;flex-direction:column;gap:.5em;border:.2em solid var(--c);border-radius:.8em;background:var(--surface);padding:.45em .9em .6em;position:relative}
-.bh{display:flex;align-items:center;gap:.7em;min-height:2.2em;padding-right:2.6em}
-.bh h2{flex:1;min-width:0}
-.badge{display:inline-flex;align-items:center;gap:.35em;font:800 .74em/1 var(--sans);letter-spacing:.05em;text-transform:uppercase;color:var(--surface);background:var(--c,var(--kokeile));border-radius:.5em;padding:.45em .7em;flex:none}
-.pen{position:absolute;right:.45em;top:.3em;color:var(--c);line-height:0}.pen .ik{width:2em;height:2em}
-.k-muisti .kbox{--c:var(--muisti)}
-.k-esim .kbox{--c:var(--esim);border-style:solid;border-width:.2em .2em .2em .55em}
-.k-ratk .kbox{--c:var(--ratk);border-style:double;border-width:.42em}
-.k-tilanne .kbox{--c:var(--tilanne);border-width:.1em}
-.k-ennusta .kbox{--c:var(--ennusta);border-style:dashed}
-.cols{gap:1.2em;align-items:stretch}
-.kbox .cols>.stack{justify-content:center;gap:.4em}
-.kbox .stack.one{flex:1;justify-content:center}
-.slide p{margin:0 0 .3em;line-height:1.28}
-.h{font:700 .92em/1.2 var(--sans);color:var(--c);margin:.25em 0 0!important}
+/* ---------- the sheet ("Vihko", teacher B 760) ----------
+   Every slide with a box is one sheet. The sheets to be copied into the notebook (muistiinpano, esimerkki, ratkaisu;
+   the only ones with a pencil) are squared paper with a margin line and a fold between text and picture; the sheets to
+   be looked at or talked about are plain. */
+.kbox{--c:var(--muisti);flex:1;min-height:0;display:flex;flex-direction:column;gap:.55em;position:relative;
+ border-radius:.25em;padding:.55em 1em .7em;background-color:var(--paper);
+ box-shadow:0 .06em .15em rgba(31,41,51,.14),0 .25em .8em rgba(31,41,51,.08)}
+.k-muisti .kbox,.k-esim .kbox,.k-ratk .kbox{padding-left:3em;
+ background-image:linear-gradient(90deg,transparent 2.2em,var(--accent) 2.2em,var(--accent) 2.28em,transparent 2.28em),
+  linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+ background-size:100% 100%,1.15em 1.15em,1.15em 1.15em}
+.slide.k-muisti,.slide.k-esim,.slide.k-ratk,.slide.k-tilanne,.slide.k-ennusta{padding:.9em 1em}
+.k-muisti .kbox{--c:var(--muisti)}.k-esim .kbox{--c:var(--esim)}.k-ratk .kbox{--c:var(--ratk)}
+.k-tilanne .kbox{--c:var(--tilanne)}.k-ennusta .kbox{--c:var(--ennusta)}
+.bh{display:flex;align-items:center;gap:.7em;padding-right:3.6em}
+.bh h2{flex:1;min-width:0;font-size:1.6em}
+.badge{display:inline-flex;align-items:center;gap:.35em;font:800 .62em/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--c,var(--kokeile));flex:none}
+.pen{position:absolute;right:.6em;top:-.1em;color:var(--c);line-height:0}.pen .ik{width:3.4em;height:3.4em;transform:rotate(-6deg)}
+.cols{gap:1.6em;align-items:stretch}
+.kbox .cols>.stack{justify-content:flex-start;gap:.7em}
+.k-tilanne .cols>.stack,.k-ennusta .cols>.stack{justify-content:center}
+.kbox .cols>.stack.side{justify-content:center}
+.k-muisti .cols>.stack.side,.k-esim .cols>.stack.side,.k-ratk .cols>.stack.side{border-left:.07em solid var(--fold);padding-left:.4em}
+.kbox .stack.one{flex:1;justify-content:center;gap:.4em}
+.slide p{margin:0;line-height:1.3}
+.h{font:700 .92em/1.2 var(--sans);color:var(--c);margin:0!important}
 .math{margin:0}
-.sym{margin:.1em 0 0;display:grid;grid-template-columns:1fr 1fr;gap:0 .8em;font-size:.95em}
+.math.key{align-self:flex-start;background:var(--tint);padding:.15em .7em;border-radius:.3em}
+.math.key .katex{font-size:1.5em}.k-ratk .math.key .katex{font-size:1.25em}
+.sym{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 .8em;font-size:.925em}
 .sym div{display:flex;gap:.45em;align-items:baseline}.sym dt{font-weight:700}.sym dd{margin:0}
-.ans{margin-top:.2em;font-weight:700}.ans-l{font:800 .82em/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-right:.5em}
-.ul2{text-decoration:underline double var(--c);text-underline-offset:.28em;text-decoration-thickness:.07em}
+.ans{font-weight:700}.k-ratk .ans{background:var(--tint);border-radius:.3em;padding:.3em .7em .5em;align-self:flex-start;margin:0}
+.ans-l{font:800 .82em/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-right:.5em}
 .ul2 .katex{border-bottom:.14em double var(--c);padding-bottom:.08em}
 /* pictures sit on light paper whatever the theme: their labels are dark ink */
 .slide figure{margin:0}
@@ -58,8 +70,10 @@
 .slide:has(.stack.one>p.f.on) ol.opts>li[data-right]{border-color:var(--c,var(--ennusta));box-shadow:0 0 0 .22em var(--ennusta)}
 
 /* ---------- title ---------- */
-.k-title .title-grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,5fr);gap:1.2em;align-items:center}
-.k-title .fig{width:100%;height:100%;min-height:0;display:flex;align-items:center}
+.k-title h1{font-size:2.7em}
+.k-title .title-grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);gap:1.2em;align-items:center}
+.k-title .fig{width:100%;height:100%;min-height:0;display:flex;align-items:center;justify-content:center}
+.k-title .fig>.sfig{width:auto;max-width:100%}
 .k-title .keys{font-size:1.05em;margin:1em 0 .8em}
 .penline{display:flex;align-items:center;gap:.4em;font-weight:700;color:var(--accent)}
 
@@ -82,6 +96,9 @@
 @media (max-width:759px){
  .js .slide{font-size:17px}
  .opts{grid-template-columns:repeat(2,1fr)}
+ .k-muisti .kbox,.k-esim .kbox,.k-ratk .kbox{padding-left:2.9em}
+ .kbox .cols>.stack.side{border-left:0!important;padding-left:0!important}
+ .pen .ik{width:2.2em;height:2.2em}
  .k-title .title-grid,.cols{display:flex;flex-direction:column}
  .kbox .fig>.sfig,.k-title .sfig{height:auto}
  .kbox .fig{flex:none}
@@ -100,15 +117,31 @@
 @media (max-width:759px){
  .bh{flex-wrap:wrap}.bh h2{flex:1 0 100%}
 }
-.cover{display:none}
-.ul2{text-decoration:none}
 .step{position:relative;padding-left:1.7em;display:flex;flex-direction:column;gap:.3em}
 .step::before{content:"";position:absolute;left:.6em;top:1.5em;bottom:.1em;width:.09em;background:var(--c);opacity:.45}
 .sk{position:absolute;left:0;top:0;width:1.35em;height:1.35em;border-radius:50%;background:var(--c);color:var(--surface);font:800 .9em/1.5em var(--sans);text-align:center}
 .step .h{margin:0!important}
 .js .f{transition:opacity .2s ease}
 @media (prefers-reduced-motion:reduce){.js .f{transition:none}}
-/* the notebook note has the most lines: less air between them */
-.k-muisti .kbox{gap:.25em}.k-muisti .cols>.stack{gap:.15em}.k-muisti .slide p,.k-muisti p{margin:0;line-height:1.24}.k-muisti .bh{min-height:1.7em}
-.k-muisti .sym{margin:0}
-.k-muisti .cols{font-size:.965em}.k-muisti .math .katex{font-size:1.05em}
+.k-muisti .kbox{gap:.3em;padding-bottom:.4em}.k-muisti .cols>.stack{gap:.4em}.k-muisti .slide p,.k-muisti p{line-height:1.24}.k-muisti .math .katex{font-size:1.05em}.k-muisti .math.key .katex{font-size:1.38em}
+/* little text: larger, so it is read from the back and the sheet is not half empty */
+.k-esim .cols>.stack:not(.side){font-size:1.14em;gap:1.1em;padding-top:.4em}
+.k-ratk .cols>.stack:not(.side){gap:.45em}
+.k-muisti .cols.c46>.stack:not(.side){gap:1em;padding-top:.3em}
+.kbox .fig>.sfig{background:transparent}
+@media (prefers-color-scheme:dark){.kbox .fig>.sfig{background:#fffdf8}}
+@media print{.kbox .fig>.sfig{background:transparent}}
+.bare .kh .badge{background:var(--paper);padding:.45em .6em;border-radius:.4em}
+.bare .kh{left:1em;top:.8em}
+@media (prefers-reduced-motion:reduce){.js .slide .f,.js .slide .f.on{transition:none}}
+/* the pencil has its corner to itself */
+.k-muisti .cols>.stack.side,.k-esim .cols>.stack.side,.k-ratk .cols>.stack.side{padding-top:1.4em}
+/* a phone: the sheet is as tall as what is on it, and nothing is wider than it */
+@media (max-width:759px){
+ .kbox{flex:none}
+ .math.key{align-self:stretch;padding:.15em .3em}
+ .math.key .katex,.k-ratk .math.key .katex,.k-muisti .math.key .katex{font-size:1.02em}
+ .kbox .fig{min-height:auto}
+ .kbox .cols>.stack.side{padding-top:0}
+ .k-esim .cols>.stack:not(.side){font-size:1em}
+}
