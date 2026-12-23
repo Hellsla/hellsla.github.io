@@ -1,0 +1,297 @@
+{
+ "v": 1,
+ "id": "fy9-r-tasainen-kentta",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-sahkokentta"
+ ],
+ "taito": "tasainen-sahkokentta",
+ "siemen": 20261506,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "tk-jannite",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "e": {
+     "yksikko": "kV/m",
+     "sn": 3
+    },
+    "d": {
+     "yksikko": "mm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "levyt",
+     "alue": {
+      "e": [
+       "10.0",
+       "90.0"
+      ],
+      "d": [
+       "2.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "kondensaattori",
+     "alue": {
+      "e": [
+       "10.0",
+       "90.0"
+      ],
+      "d": [
+       "2.00",
+       "9.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "e * d",
+    "yksikko": "V",
+    "sn": [
+     "e",
+     "d"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "tk-jako",
+     "kaava": "e / d"
+    },
+    {
+     "id": "tk-etuliite",
+     "kaava": "e * d * 1000"
+    }
+   ]
+  },
+  {
+   "id": "tk-kentta",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "d": {
+     "yksikko": "mm",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "levyt",
+     "alue": {
+      "u": [
+       "100",
+       "900"
+      ],
+      "d": [
+       "2.00",
+       "9.00"
+      ]
+     }
+    },
+    {
+     "id": "kondensaattori",
+     "alue": {
+      "u": [
+       "100",
+       "900"
+      ],
+      "d": [
+       "2.00",
+       "9.00"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u / d",
+    "yksikko": "kV/m",
+    "sn": [
+     "u",
+     "d"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "tk-tulo",
+     "kaava": "u * d"
+    },
+    {
+     "id": "tk-kaant",
+     "kaava": "d / u"
+    }
+   ]
+  },
+  {
+   "id": "tk-etaisyys",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u": {
+     "yksikko": "V",
+     "sn": 3
+    },
+    "e": {
+     "yksikko": "kV/m",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "levyt",
+     "alue": {
+      "u": [
+       "100",
+       "900"
+      ],
+      "e": [
+       "20.0",
+       "90.0"
+      ]
+     }
+    },
+    {
+     "id": "kondensaattori",
+     "alue": {
+      "u": [
+       "100",
+       "900"
+      ],
+      "e": [
+       "20.0",
+       "90.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u / e",
+    "yksikko": "mm",
+    "sn": [
+     "u",
+     "e"
+    ],
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "tk-tulo2",
+     "kaava": "u * e"
+    },
+    {
+     "id": "tk-kaant2",
+     "kaava": "e / u"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "tk-jannite",
+   "syote": {
+    "e": "50.0",
+    "d": "4.00"
+   },
+   "vastaus": "200"
+  },
+  {
+   "variantti": "tk-jannite",
+   "syote": {
+    "e": "10.0",
+    "d": "2.00"
+   },
+   "vastaus": "20.0"
+  },
+  {
+   "variantti": "tk-jannite",
+   "syote": {
+    "e": "90.0",
+    "d": "9.00"
+   },
+   "vastaus": "810"
+  },
+  {
+   "variantti": "tk-jannite",
+   "syote": {
+    "e": "36.5",
+    "d": "3.70"
+   },
+   "vastaus": "135"
+  },
+  {
+   "variantti": "tk-kentta",
+   "syote": {
+    "u": "200",
+    "d": "4.00"
+   },
+   "vastaus": "50.0"
+  },
+  {
+   "variantti": "tk-kentta",
+   "syote": {
+    "u": "100",
+    "d": "9.00"
+   },
+   "vastaus": "11.1"
+  },
+  {
+   "variantti": "tk-kentta",
+   "syote": {
+    "u": "900",
+    "d": "2.00"
+   },
+   "vastaus": "450"
+  },
+  {
+   "variantti": "tk-kentta",
+   "syote": {
+    "u": "480",
+    "d": "3.20"
+   },
+   "vastaus": "150"
+  },
+  {
+   "variantti": "tk-etaisyys",
+   "syote": {
+    "u": "200",
+    "e": "50.0"
+   },
+   "vastaus": "4.00"
+  },
+  {
+   "variantti": "tk-etaisyys",
+   "syote": {
+    "u": "100",
+    "e": "90.0"
+   },
+   "vastaus": "1.11"
+  },
+  {
+   "variantti": "tk-etaisyys",
+   "syote": {
+    "u": "900",
+    "e": "20.0"
+   },
+   "vastaus": "45.0"
+  },
+  {
+   "variantti": "tk-etaisyys",
+   "syote": {
+    "u": "450",
+    "e": "36.0"
+   },
+   "vastaus": "12.5"
+  }
+ ]
+}

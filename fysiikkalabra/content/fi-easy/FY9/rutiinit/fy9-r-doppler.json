@@ -1,0 +1,62 @@
+{
+ "v": 1,
+ "nimi": "Dopplerin ilmiö",
+ "variantit": {
+  "dp-lahestyy": {
+   "tilanne": {
+    "ambulanssi": "Ambulanssin sireenin taajuus on ${{f0}}\\,\\text{Hz}$. Ambulanssi tulee kohti kuuntelijaa, joka seisoo paikallaan, nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "juna": "Juna viheltää. Vihellyksen taajuus on ${{f0}}\\,\\text{Hz}$. Juna tulee kohti kuuntelijaa, joka seisoo tasoristeyksessä, nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske kuultu taajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{L}={{vl}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Kysytty: kuultu taajuus $f$.",
+    "**Periaate.** Äänilähde liikkuu kohti kuuntelijaa. Lähteen edessä aallot ovat tiheämmässä.",
+    "**Kaava.** $f=f_0\\,\\dfrac{v}{v-v_\\text{L}}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s}-{{vl}}\\,\\text{m/s} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: ${{a}}\\,\\text{Hz}>{{f0}}\\,\\text{Hz}$. Kun äänilähde tulee lähemmäs, aallot tiivistyvät ja ääni kuulostaa korkeammalta."
+   ]
+  },
+  "dp-loittonee": {
+   "tilanne": {
+    "ambulanssi": "Ambulanssin sireenin taajuus on ${{f0}}\\,\\text{Hz}$. Ambulanssi menee poispäin kuuntelijasta, joka seisoo paikallaan, nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "juna": "Juna viheltää. Vihellyksen taajuus on ${{f0}}\\,\\text{Hz}$. Juna menee poispäin kuuntelijasta, joka seisoo tasoristeyksessä, nopeudella ${{vl}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske kuultu taajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{L}={{vl}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Kysytty: kuultu taajuus $f$.",
+    "**Periaate.** Äänilähde liikkuu poispäin kuuntelijasta. Lähteen takana aallot ovat harvemmassa.",
+    "**Kaava.** $f=f_0\\,\\dfrac{v}{v+v_\\text{L}}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s}+{{vl}}\\,\\text{m/s} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: ${{a}}\\,\\text{Hz}<{{f0}}\\,\\text{Hz}$. Kun äänilähde menee poispäin, aallot harvenevat ja ääni kuulostaa matalammalta."
+   ]
+  },
+  "dp-havaitsija": {
+   "tilanne": {
+    "auto": "Sireeni on paikallaan. Sen taajuus on ${{f0}}\\,\\text{Hz}$. Autoilija ajaa kohti sireeniä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$.",
+    "mopo": "Tehtaan pillin taajuus on ${{f0}}\\,\\text{Hz}$. Mopoilija ajaa kohti pilliä nopeudella ${{vh}}\\,\\text{m/s}$. Äänen nopeus on ${{v}}\\,\\text{m/s}$."
+   },
+   "kysymys": "Laske kuultu taajuus.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $f_0={{f0}}\\,\\text{Hz}$, $v_\\text{H}={{vh}}\\,\\text{m/s}$, $v={{v}}\\,\\text{m/s}$. Kysytty: kuultu taajuus $f$.",
+    "**Periaate.** Kuuntelija liikkuu kohti äänilähdettä. Siksi hän kohtaa sekunnissa enemmän aaltoja.",
+    "**Kaava.** $f=f_0\\,\\dfrac{v+v_\\text{H}}{v}$",
+    "**Muunnokset.** Ei tarvita: yksiköt sopivat jo yhteen.",
+    "**Laskeminen.** $f={{f0}}\\,\\text{Hz}\\cdot\\dfrac{ {{v}}\\,\\text{m/s}+{{vh}}\\,\\text{m/s} }{ {{v}}\\,\\text{m/s} }$",
+    "**Vastaus.** $f={{a}}\\,\\text{Hz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Tarkistus: ${{a}}\\,\\text{Hz}>{{f0}}\\,\\text{Hz}$. Lähemmäs tuleva kuuntelija kuulee korkeamman äänen."
+   ]
+  }
+ },
+ "virheet": {
+  "dp-merkki-l": "Merkki on väärin. Kun lähde tulee lähemmäs, jakajassa on $v-v_\\text{L}$. Silloin taajuus kasvaa.",
+  "dp-osoittaja-l": "Jaettavassa on äänen nopeus, ei lähteen nopeus.",
+  "dp-merkki-p": "Merkki on väärin. Kun lähde menee poispäin, jakajassa on $v+v_\\text{L}$. Silloin taajuus pienenee.",
+  "dp-osoittaja-p": "Jaettavassa on äänen nopeus, ei lähteen nopeus.",
+  "dp-merkki-h": "Merkki on väärin. Kun kuuntelija tulee lähemmäs, jaettavassa on $v+v_\\text{H}$.",
+  "dp-osoittaja-h": "Jaettavassa on äänen nopeus ja kuuntelijan nopeus yhteensä, ei pelkkä kuuntelijan nopeus."
+ }
+}

@@ -1,0 +1,88 @@
+{
+ "v": 1,
+ "nimi": "Säteilyannos",
+ "variantit": {
+  "d": {
+   "tilanne": {
+    "keuhkot": "Keuhkojen massa on ${{m}}\\,\\text{kg}$. Keuhkoihin absorboituu eli imeytyy säteilystä energia ${{E}}\\,\\text{mJ}$.",
+    "maksa": "Maksan massa on ${{m}}\\,\\text{kg}$. Maksaan absorboituu eli imeytyy säteilystä energia ${{E}}\\,\\text{mJ}$.",
+    "aivot": "Aivojen massa on ${{m}}\\,\\text{kg}$. Aivoihin absorboituu eli imeytyy säteilystä energia ${{E}}\\,\\text{mJ}$."
+   },
+   "kysymys": "Kuinka suuri on absorboitunut annos yksikössä $\\text{mGy}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$. Kysytty: absorboitunut annos $D$.",
+    "**Periaate.** Absorboitunut annos kertoo, kuinka paljon energiaa imeytyy yhtä kilogrammaa kohti. Siksi energia jaetaan massalla.",
+    "**Kaava.** $D=\\dfrac{E}{m}$",
+    "**Muunnokset.** Energia on millijouleina ja massa kilogrammoina. Siksi jakolasku antaa tuloksen suoraan milligrayna: $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$.",
+    "**Laskeminen.** $D=\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
+    "**Vastaus.** $D={{a}}\\,\\text{mGy}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Onko järkevä?** Tarkistus: tulo $Dm$ antaa energian takaisin: ${{a}}\\,\\text{mGy}\\cdot{{m}}\\,\\text{kg}\\approx{{E}}\\,\\text{mJ}$."
+   ]
+  },
+  "ht": {
+   "tilanne": {
+    "keuhkot": "Ihminen hengittää radonia. Keuhkojen massa on ${{m}}\\,\\text{kg}$. Keuhkoihin absorboituu eli imeytyy alfasäteilystä energia ${{E}}\\,\\text{mJ}$. Alfasäteilyn painotuskerroin on $w_\\text{R}={{wr}}$.",
+    "luuydin": "Ihmisen elimistöön on joutunut alfasäteilyä lähettävää ainetta. Punaisen luuytimen massa on ${{m}}\\,\\text{kg}$. Luuytimeen absorboituu eli imeytyy energia ${{E}}\\,\\text{mJ}$. Alfasäteilyn painotuskerroin on $w_\\text{R}={{wr}}$.",
+    "mahalaukku": "Ihminen on niellyt alfasäteilyä lähettävää ainetta. Mahalaukun seinämän massa on ${{m}}\\,\\text{kg}$. Seinämään absorboituu eli imeytyy energia ${{E}}\\,\\text{mJ}$. Alfasäteilyn painotuskerroin on $w_\\text{R}={{wr}}$."
+   },
+   "kysymys": "Kuinka suuri on kudoksen ekvivalenttiannos yksikössä $\\text{mSv}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$, $w_\\text{R}={{wr}}$. Kysytty: ekvivalenttiannos $H_\\text{T}$.",
+    "**Periaate.** Ensin lasketaan absorboitunut annos. Ekvivalenttiannos kertoo myös, miten haitallinen säteilylaji on. Sen kertoo painotuskerroin $w_\\text{R}$.",
+    "**Kaava.** $H_\\text{T}=w_\\text{R}D=w_\\text{R}\\dfrac{E}{m}$",
+    "**Muunnokset.** Koska $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ ja $w_\\text{R}$ on luku ilman yksikköä, tulos tulee yksikössä $\\text{mSv}$.",
+    "**Laskeminen.** $H_\\text{T}={{wr}}\\cdot\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
+    "**Vastaus.** $H_\\text{T}={{a}}\\,\\text{mSv}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Onko järkevä?** Alfasäteily on keholle haitallisempaa kuin gammasäteily. Siksi ekvivalenttiannoksen lukuarvo on $w_\\text{R}={{wr}}$ kertaa suurempi kuin absorboituneen annoksen lukuarvo."
+   ]
+  },
+  "he": {
+   "tilanne": {
+    "keuhkot": "Ihminen hengittää radonia. Keuhkojen massa on ${{m}}\\,\\text{kg}$. Keuhkoihin absorboituu eli imeytyy alfasäteilystä energia ${{E}}\\,\\text{mJ}$. Alfasäteilyn painotuskerroin on $w_\\text{R}={{wr}}$. Kudoksen painotuskerroin on $w_\\text{T}={{wt}}$. Muut kudokset eivät saa säteilyä.",
+    "luuydin": "Ihmisen elimistöön on joutunut alfasäteilyä lähettävää ainetta. Punaisen luuytimen massa on ${{m}}\\,\\text{kg}$. Luuytimeen absorboituu eli imeytyy energia ${{E}}\\,\\text{mJ}$. Alfasäteilyn painotuskerroin on $w_\\text{R}={{wr}}$. Kudoksen painotuskerroin on $w_\\text{T}={{wt}}$. Muut kudokset eivät saa säteilyä.",
+    "mahalaukku": "Ihminen on niellyt alfasäteilyä lähettävää ainetta. Mahalaukun seinämän massa on ${{m}}\\,\\text{kg}$. Seinämään absorboituu eli imeytyy energia ${{E}}\\,\\text{mJ}$. Alfasäteilyn painotuskerroin on $w_\\text{R}={{wr}}$. Kudoksen painotuskerroin on $w_\\text{T}={{wt}}$. Muut kudokset eivät saa säteilyä."
+   },
+   "kysymys": "Kuinka suuri on efektiivinen annos yksikössä $\\text{mSv}$?",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $E={{E}}\\,\\text{mJ}$, $m={{m}}\\,\\text{kg}$, $w_\\text{R}={{wr}}$, $w_\\text{T}={{wt}}$. Kysytty: efektiivinen annos $H_\\text{E}$.",
+    "**Periaate.** Efektiivinen annos huomioi myös, kuinka herkkä kudos on. Vain yksi kudos saa säteilyä. Siksi summassa on vain yksi termi.",
+    "**Kaava.** $H_\\text{E}=w_\\text{T}H_\\text{T}=w_\\text{T}w_\\text{R}\\dfrac{E}{m}$",
+    "**Muunnokset.** Koska $1\\,\\tfrac{\\text{mJ}}{\\text{kg}}=1\\,\\text{mGy}$ ja kertoimet ovat lukuja ilman yksikköä, tulos tulee yksikössä $\\text{mSv}$.",
+    "**Laskeminen.** $H_\\text{E}={{wt}}\\cdot{{wr}}\\cdot\\dfrac{ {{E}}\\,\\text{mJ} }{ {{m}}\\,\\text{kg} }$",
+    "**Vastaus.** $H_\\text{E}={{a}}\\,\\text{mSv}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa. Siksi vastauksessa on {{sn}} merkitsevää numeroa.",
+    "**Onko järkevä?** Efektiivinen annos on pienempi kuin kudoksen ekvivalenttiannos, koska $w_\\text{T}={{wt}}<1$."
+   ]
+  },
+  "kuva": {
+   "tilanne": {
+    "seina5": "Työntekijä huoltaa laitetta. Hän on betoniseinän takana. Seinän paksuus on $5{,}0\\,\\text{cm}$. Kuvaaja näyttää annosnopeuden, kun betonin paksuus muuttuu. Työntekijä on seinän takana ${{t}}\\,\\text{h}$.",
+    "seina10": "Säteilylähteen ja valvomon välissä on betoniseinä. Työntekijä on valvomossa. Seinän paksuus on $10\\,\\text{cm}$. Kuvaaja näyttää annosnopeuden, kun betonin paksuus muuttuu. Työntekijä on seinän takana ${{t}}\\,\\text{h}$.",
+    "seina15": "Työntekijä on varastossa. Säteilylähde on betoniseinän toisella puolella. Seinän paksuus on $15\\,\\text{cm}$. Kuvaaja näyttää annosnopeuden, kun betonin paksuus muuttuu. Työntekijä on seinän takana ${{t}}\\,\\text{h}$."
+   },
+   "kysymys": "Kuinka suuren annoksen työntekijä saa yksikössä $\\mu\\text{Sv}$?",
+   "kuva_alt": "Kuvaaja näyttää annosnopeuden, kun betonin paksuus muuttuu. Vaaka-akselilla on paksuus senttimetreinä. Pystyakselilla on annosnopeus mikrosieverteinä tunnissa. Käyrä laskee ja loivenee. Käyrä kulkee näiden ruudukon pisteiden kautta: (0; 80), (5; 40), (10; 20), (15; 10) ja (20; 5).",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $t={{t}}\\,\\text{h}$ ja seinän paksuus. Kysytty: annos $H$.",
+    "**Periaate.** Annosnopeus ei muutu. Siksi annos on annosnopeus kertaa aika. Lue annosnopeus kuvasta seinän paksuuden kohdalta: $\\dot{H}={{r}}\\,\\mu\\text{Sv/h}$.",
+    "**Kaava.** $H=\\dot{H}t$",
+    "**Muunnokset.** Muunnoksia ei tarvita. Annosnopeus on yksikössä $\\mu\\text{Sv/h}$ ja aika on tunteina.",
+    "**Laskeminen.** $H={{r}}\\,\\mu\\text{Sv/h}\\cdot{{t}}\\,\\text{h}$",
+    "**Vastaus.** $H={{a}}\\,\\mu\\text{Sv}$. Ajassa on kolme merkitsevää numeroa, joten myös vastauksessa on kolme. Kuvasta luettu arvo on täsmälleen ruudukon viivalla.",
+    "**Onko järkevä?** Ilman seinää annosnopeus olisi $80\\,\\mu\\text{Sv/h}$. Siksi annos seinän takana on pienempi."
+   ]
+  }
+ },
+ "virheet": {
+  "d-kerrottu": "Olet kertonut energian massalla. Absorboitunut annos saadaan jakamalla energia massalla: $D=\\dfrac{E}{m}$.",
+  "d-kaannetty": "Jakolasku on väärin päin. Energia jaetaan massalla: $D=\\dfrac{E}{m}$.",
+  "ht-ilman-wr": "Painotuskerroin puuttuu, joten tulos on absorboitunut annos. Ekvivalenttiannos on $H_\\text{T}=w_\\text{R}D$.",
+  "ht-jaettu-wr": "Olet jakanut painotuskertoimella. Haitallisempi säteily suurentaa annosta, joten kerrotaan: $H_\\text{T}=w_\\text{R}D$.",
+  "ht-ilman-massaa": "Energiaa ei ole jaettu massalla. Laske ensin $D=\\dfrac{E}{m}$ ja sitten $H_\\text{T}=w_\\text{R}D$.",
+  "he-ilman-wr": "Säteilyn painotuskerroin $w_\\text{R}$ puuttuu. Laske ensin $H_\\text{T}=w_\\text{R}D$ ja sitten $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
+  "he-ilman-wt": "Kudoksen painotuskerroin $w_\\text{T}$ puuttuu, joten tulos on ekvivalenttiannos. Efektiivinen annos on $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
+  "he-jaettu-wt": "Olet jakanut kudoksen painotuskertoimella. Kerroin on alle yksi, ja sillä kerrotaan: $H_\\text{E}=w_\\text{T}H_\\text{T}$.",
+  "he-ilman-massaa": "Energiaa ei ole jaettu massalla. Annos on aina energia yhtä kilogrammaa kohti: $D=\\dfrac{E}{m}$.",
+  "kuva-ilman-suojaa": "Luit annosnopeuden kohdasta, jossa betonia ei ole. Lue arvo kuvasta seinän paksuuden kohdalta.",
+  "kuva-jaettu": "Olet jakanut annosnopeuden ajalla. Annos kasvaa, kun aika kasvaa: $H=\\dot{H}t$."
+ }
+}

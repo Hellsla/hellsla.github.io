@@ -1,0 +1,64 @@
+{
+ "v": 1,
+ "nimi": "Power loss in a transmission line",
+ "variantit": {
+  "virta": {
+   "tilanne": {
+    "linja": "A power station sends the power ${{P}}\\,\\text{MW}$ into a transmission line at the voltage ${{U}}\\,\\text{kV}$."
+   },
+   "kysymys": "How large is the current in the line?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{MW}$, $U={{U}}\\,\\text{kV}$. Asked: the current $I$.",
+    "**Principle.** Electric power is the product of voltage and current.",
+    "**Formula.** $P=UI\\;\\Rightarrow\\; I=\\dfrac{P}{U}$",
+    "**Conversions.** $1\\,\\text{MW}=10^{6}\\,\\text{W}$ and $1\\,\\text{kV}=1000\\,\\text{V}$.",
+    "**Substitution.** $I=\\dfrac{ {{P}}\\cdot10^{6}\\,\\text{W}}{ {{U}}\\cdot1000\\,\\text{V}}$",
+    "**Answer.** $I={{a}}\\,\\text{A}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The high voltage keeps the current small although the power is large."
+   ],
+   "kuva_alt": "Electricity transmission: from the power station through a transformer along a high-voltage line to substations and to a home."
+  },
+  "havio": {
+   "tilanne": {
+    "linja": "A power station sends the power ${{P}}\\,\\text{MW}$ at the voltage ${{U}}\\,\\text{kV}$. The total resistance of the conductors (there and back) is ${{R}}\\,\\Omega$."
+   },
+   "kysymys": "How large is the power loss in the line? Answer in $\\text{kW}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $P={{P}}\\,\\text{MW}$, $U={{U}}\\,\\text{kV}$, $R={{R}}\\,\\Omega$. Asked: the power loss $P_\\text{h}$.",
+    "**Principle.** In the line electrical energy changes into internal energy, which is transferred to the surroundings as heat. The lost power depends on the square of the current.",
+    "**Formula.** $I=\\dfrac{P}{U}$ and $P_\\text{h}=RI^2=R\\left(\\dfrac{P}{U}\\right)^2$",
+    "**Conversions.** $1\\,\\text{MW}=10^{6}\\,\\text{W}$ and $1\\,\\text{kV}=1000\\,\\text{V}$. The result is converted to kilowatts.",
+    "**Substitution.** $P_\\text{h}={{R}}\\,\\Omega\\cdot\\left(\\dfrac{ {{P}}\\cdot10^{6}\\,\\text{W}}{ {{U}}\\cdot1000\\,\\text{V}}\\right)^2$",
+    "**Answer.** $P_\\text{h}={{a}}\\,\\text{kW}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The loss is only a small part of the transmitted power."
+   ],
+   "kuva_alt": "Electricity transmission: from the power station through a transformer along a high-voltage line to substations and to a home."
+  },
+  "kaksinkertainen": {
+   "tilanne": {
+    "linja": "The same power is transmitted along the same line at twice the voltage."
+   },
+   "kysymys": "How does the power loss in the line change?",
+   "vaihtoehdot": {
+    "neljasosa": "It drops to a quarter.",
+    "puolet": "It is halved.",
+    "nelja": "It becomes four times as large."
+   },
+   "ratkaisu": [
+    "**Given and asked.** Given: the same power and line, twice the voltage. Asked: the change in the lost power.",
+    "**Principle.** The lost power is $P_\\text{h}=RI^2$, and the current is $I=P/U$.",
+    "**Formula.** $P_\\text{h}=R\\left(\\dfrac{P}{U}\\right)^2$",
+    "**Conversions.** Not needed.",
+    "**Substitution.** When $U$ is doubled, $I$ is halved and $I^2$ is a quarter.",
+    "**Answer.** The lost power drops to a quarter.",
+    "**Reasonableness.** This is why electricity is sent over long distances at high voltage."
+   ],
+   "kuva_alt": "Electricity transmission: from the power station through a transformer along a high-voltage line to substations and to a home."
+  }
+ },
+ "virheet": {
+  "virta-etuliite": "Check the prefixes: mega is a million and kilo a thousand.",
+  "havio-UR": "The transmission voltage is not the voltage drop along the line. Calculate the current first and then $RI^2$.",
+  "havio-nelio": "The current must be squared in the power loss."
+ }
+}

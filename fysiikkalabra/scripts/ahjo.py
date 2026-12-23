@@ -205,6 +205,31 @@ def texts_of(x):
         for v in x: yield from texts_of(v)
 
 
+def _table_shape(c):
+    t = c.get("assessment", {}).get("criteria")
+    return (len(t.get("head", [])), len(t.get("rows", []))) if t else None
+
+
+def check_extras(name, d):
+    """Error lines for the optional parts of a plan (teacher approved the Ahjo plans, B 611): a lesson's "predict" and
+    "decide" lines, shown in the first level, and the assessment's "criteria" table. A course without them is as before."""
+    errs = []; u = d.get("ui", {})
+    for c in d.get("courses", []):
+        for i, l in enumerate(c.get("lessons", []), 1):
+            for key in ("predict", "decide"):
+                if key not in l: continue
+                if not (isinstance(l[key], str) and l[key].strip()): errs.append(f"{name}: {c['code']} lesson {i}: {key} is one line of text")
+                if not l.get("levels"): errs.append(f"{name}: {c['code']} lesson {i}: {key} belongs to a lesson with levels")
+                if not u.get(f"lesson_{key}"): errs.append(f"{name}: {c['code']} lesson {i}: {key} needs the ui label lesson_{key}")
+        a = c.get("assessment", {})
+        if "criteria" not in a: continue
+        t = a["criteria"]; head = t.get("head", []) if isinstance(t, dict) else []
+        if not (isinstance(t, dict) and t.get("caption") and len(head) >= 2 and all(head) and t.get("rows")
+                and all(isinstance(r, list) and len(r) == len(head) and all(r) for r in t["rows"])):
+            errs.append(f"{name}: {c['code']}: the criteria table has a caption, a head and rows as long as the head")
+    return errs
+
+
 def validate(lessons, investigations, guides, planned_codes, local_codes, modules):
     """Error lines for ahjo.json and its translations: known categories, icons and statuses, refs that exist, course
     codes that exist (a module, a local course or a planned one: no new courses here), unique ids, no equipment the
@@ -217,7 +242,7 @@ def validate(lessons, investigations, guides, planned_codes, local_codes, module
     src = load()
     shape = lambda d: ([c["code"] for c in d["courses"]], [c["id"] for c in d["categories"]],
                        [r.get("ref") or r.get("id") or "safety" for r in d["resources"]], [g["id"] for g in d["equipment"]],
-                       [len(g["items"]) for g in d["equipment"]], [(len(c.get("goals", [])), len(c.get("lessons", [])), [(l.get("guides", []), bool(l.get("milestone")), bool(l.get("start")), sorted(l.get("levels", {})), bool(l.get("output_plus")), bool(l.get("final"))) for l in c.get("lessons", [])], len(c.get("deepening", [])), (c["start"]["minutes"], len(c["start"]["materials"]), len(c["start"]["steps"])) if c.get("start") else None, len(c["final"]["options"]) if c.get("final") else None, [x["minutes"] for x in c["snacks"]["items"]] if c.get("snacks") else None, bool(c.get("flex")), [len(x["lessons"]) for x in c.get("units", [])], [(len(l.get("needs", [])), l.get("safety"), bool(l.get("safety_note")), bool(l.get("peer")), l.get("starters", []), bool(l.get("goal")), bool(l.get("wait")), l.get("status"), len(l.get("diary", [])), bool(l.get("teacher"))) for l in c.get("lessons", [])], bool(c.get("pitch")), len(c.get("assessment", {}).get("items", [])), len(d["ui"].get("license_check", []))) for c in d["courses"]], [s["id"] for s in d["safety"]], [(f["id"], f["file"]) for f in d.get("starters", [])], [l["course"] for l in d["links"]], sorted(d["ui"]),
+                       [len(g["items"]) for g in d["equipment"]], [(len(c.get("goals", [])), len(c.get("lessons", [])), [(l.get("guides", []), bool(l.get("milestone")), bool(l.get("start")), sorted(l.get("levels", {})), bool(l.get("output_plus")), bool(l.get("final"))) for l in c.get("lessons", [])], len(c.get("deepening", [])), (c["start"]["minutes"], len(c["start"]["materials"]), len(c["start"]["steps"])) if c.get("start") else None, len(c["final"]["options"]) if c.get("final") else None, [x["minutes"] for x in c["snacks"]["items"]] if c.get("snacks") else None, bool(c.get("flex")), [len(x["lessons"]) for x in c.get("units", [])], [(len(l.get("needs", [])), l.get("safety"), bool(l.get("safety_note")), bool(l.get("peer")), l.get("starters", []), bool(l.get("goal")), bool(l.get("wait")), l.get("status"), len(l.get("diary", [])), bool(l.get("teacher")), bool(l.get("predict")), bool(l.get("decide"))) for l in c.get("lessons", [])], bool(c.get("pitch")), len(c.get("assessment", {}).get("items", [])), _table_shape(c), len(d["ui"].get("license_check", []))) for c in d["courses"]], [s["id"] for s in d["safety"]], [(f["id"], f["file"]) for f in d.get("starters", [])], [l["course"] for l in d["links"]], sorted(d["ui"]),
                        [(p["id"], p.get("art"), p["status"], p["level"], p["lessons"], p["courses"], [i["url"] for i in p.get("inspiration", [])], len(p.get("steps", [])), p.get("need"), len(p["skills"]), len(p["materials"]), len(p["subjects"])) for p in d.get("projects", [])],
                        [(x["id"], x["minutes"], x["lesson"], bool(x.get("induction")), len(x["subjects"]), len(x["materials"]), sorted(x["levels"]), x.get("guide")) for x in d.get("challenges", [])])
     files = [SOURCE] + jaksot.translations(JAKSO)
@@ -232,6 +257,7 @@ def validate(lessons, investigations, guides, planned_codes, local_codes, module
             try:
                 if shape(d) != shape(src): errs.append(f"{name}: its ids, items or ui keys differ from ahjo.json")
             except (KeyError, TypeError) as e: errs.append(f"{name}: {e}")
+        errs += check_extras(name, d)
         bad = sorted({m.group(0) for t in texts_of(d) for m in [FORBIDDEN.search(t)] if m})
         if bad: errs.append(f"{name}: names equipment that is not coming to Ahjo ({', '.join(bad)})")
         cats = [c["id"] for c in d["categories"]]
@@ -462,7 +488,8 @@ def lesson_body(d, c, i, planned, local, ref):
     u = d["ui"]; l = c["lessons"][i - 1]
     title, _, _ = course_info(c["code"], planned, local)
     hands = bool(l.get("levels")); part = {"u": u, "l": l}; page = {"d": d, "c": c, "i": i, "title": title}
-    main = [{"type": "ahjo-nyt", "title": u["lesson_start"] if hands else u["lesson_task"], "text": l["start"] if hands else l["example"], "d": d, "c": c, "i": i, "ref": ref},
+    main = [{"type": "ahjo-ennuste", **part} if l.get("predict") else None,
+            {"type": "ahjo-nyt", "title": u["lesson_start"] if hands else u["lesson_task"], "text": l["start"] if hands else l["example"], "d": d, "c": c, "i": i, "ref": ref},
             {"type": "ahjo-tasot", **part} if hands else None,
             {"type": "ahjo-odottaessa", **part} if l.get("wait") else None,
             {"type": "ahjo-valmista", **part},

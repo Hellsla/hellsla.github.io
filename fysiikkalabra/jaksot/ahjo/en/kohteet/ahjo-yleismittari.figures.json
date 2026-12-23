@@ -1,0 +1,9 @@
+{
+ "Kaksi kytkentäkaaviota samasta piiristä: paristokotelo, 330 ohmin vastus ja LED samassa silmukassa. Vasemmalla jännitemittari V on kytketty paristokotelon rinnalle: punainen johto paristokotelon plusnapaan ja musta miinusnapaan. Oikealla virtamittari mA on kytketty silmukkaan sarjaan pariston plusnavan ja vastuksen väliin: punainen johto pariston puolelle ja musta vastuksen puolelle.": "Two circuit diagrams of the same circuit: a battery holder, a 330-ohm resistor and an LED in one loop. On the left the voltmeter V is connected in parallel with the battery holder: the red lead to the holder's plus terminal and the black one to its minus terminal. On the right the ammeter mA is connected in series in the loop between the battery's plus terminal and the resistor: the red lead on the battery's side and the black one on the resistor's side.",
+ "V": "V",
+ "mA": "mA",
+ "punainen": "red",
+ "musta": "black",
+ "jännite: rinnan": "voltage: in parallel",
+ "virta: sarjaan": "current: in series"
+}

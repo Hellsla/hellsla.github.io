@@ -1,0 +1,30 @@
+{
+ "v": 1,
+ "nimi": "Impulssi ja keskimääräinen voima",
+ "variantit": {
+  "voima": {
+   "tilanne": {
+    "jalkapallo": "Jalkapallon massa on ${{m}}\\,\\text{kg}$. Se osuu seinään vaakasuunnassa nopeudella ${{v1}}\\,\\text{m/s}$. Pallo kimpoaa eli ponnahtaa suoraan takaisin nopeudella ${{v2}}\\,\\text{m/s}$. Pallo koskettaa seinää ajan ${{dt}}\\,\\text{s}$.",
+    "kasipallo": "Pelaaja heittää käsipallon seinään. Pallon massa on ${{m}}\\,\\text{kg}$. Pallo osuu seinään vaakasuunnassa nopeudella ${{v1}}\\,\\text{m/s}$. Se palaa vastakkaiseen suuntaan nopeudella ${{v2}}\\,\\text{m/s}$. Kosketusaika (aika, jonka pallo koskettaa seinää) on ${{dt}}\\,\\text{s}$.",
+    "koripallo": "Koripallon massa on ${{m}}\\,\\text{kg}$. Se syötetään eli heitetään vaakasuunnassa seinään nopeudella ${{v1}}\\,\\text{m/s}$. Pallo kimpoaa eli ponnahtaa suoraan takaisin nopeudella ${{v2}}\\,\\text{m/s}$. Se koskettaa seinää ajan ${{dt}}\\,\\text{s}$.",
+    "kumipallo": "Kumipallon massa on ${{m}}\\,\\text{kg}$. Se osuu seinään vaakasuunnassa nopeudella ${{v1}}\\,\\text{m/s}$. Pallo kimpoaa eli ponnahtaa takaisin nopeudella ${{v2}}\\,\\text{m/s}$. Törmäys kestää ${{dt}}\\,\\text{s}$."
+   },
+   "kysymys": "Kuinka suuren keskimääräisen voiman seinä kohdistaa palloon? Anna vastaus yksikössä $\\text{N}$.",
+   "kuva_alt": "Pallo ennen seinään osumista ja sen jälkeen. Ensin pallo liikkuu kohti seinää, sitten poispäin. Nuoli p on lyhyempi kuin nuoli p₀.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, nopeus seinää kohti $v_1={{v1}}\\,\\text{m/s}$, nopeus seinästä poispäin $v_2={{v2}}\\,\\text{m/s}$, $\\Delta t={{dt}}\\,\\text{s}$. Kysytty: keskimääräinen voima $F$.",
+    "**Periaate.** Impulssiperiaatteen mukaan seinän voiman impulssi (voima kertaa aika) on yhtä suuri kuin pallon liikemäärän muutos. Valitaan positiiviseksi suunta seinästä poispäin. Silloin pallon nopeus muuttuu arvosta $-v_1$ arvoon $+v_2$.",
+    "**Kaava.** $F\\Delta t=mv_2-(-mv_1)$, joten $F=\\dfrac{m(v_1+v_2)}{\\Delta t}$",
+    "**Muunnokset.** Ei tarvita: kaikki arvot ovat SI-yksiköissä.",
+    "**Laskeminen.** $F=\\dfrac{ {{m}}\\,\\text{kg}\\cdot({{v1}}+{{v2}})\\,\\text{m/s} }{ {{dt}}\\,\\text{s} }$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$, suunta seinästä poispäin. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovaa numeroa), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Impulssi vastaa liikemäärän muutosta: ${{a}}\\,\\text{N}\\cdot{{dt}}\\,\\text{s}\\approx{{m}}\\,\\text{kg}\\cdot({{v1}}+{{v2}})\\,\\text{m/s}$."
+   ]
+  }
+ },
+ "virheet": {
+  "vahennetty": "Nopeudet on vähennetty toisistaan. Liikkeen suunta vaihtuu, joten nopeuksilla on vastakkaiset etumerkit ja liikemäärän muutoksen suuruus on $m(v_1+v_2)$.",
+  "vain-tulonopeus": "Kimpoaminen puuttuu. Pallo ei vain pysähdy: seinän täytyy antaa sille myös liikemäärä $mv_2$ poispäin seinästä.",
+  "ei-aikaa": "Tämä on liikemäärän muutos (impulssi), ei voima. Keskimääräinen voima on $F=\\Delta p/\\Delta t$."
+ }
+}

@@ -1,24 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 5494cd46a6974451
+CONTENT-HASH: c0742f307515678e
 
-Delta review of the changed tasks under B 312; the rest not re-judged.
-
-## Blocking
-None.
-
-## Polish
-None. Symbols are used consistently in the changed criteria: m, V, ρ, T, t_10, V_0, n, p each keep one meaning (m_punnus and m_weight are the same quantity in fi and en).
-
-## Checked
-All [NEW/CHANGED] criteria texts in the fi packet: LaTeX for numbers with units, thin spaces, decimal comma or point, formulas, cross-language wording.
-
-## Layout re-review (B 312, formulas moved into aligned blocks, no change to numbers or physics)
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- Display block ends with a comma or full stop at line start of the following text; acceptable, same pattern as other units' sovella aligned blocks.
+None.
 
 ## Checked
-Diff only (solutions.md 1 block, tasks.json 2 blocks): aligned blocks well-formed, `\\` row breaks, units upright with `\,`, numbers identical, sentence continues correctly after the block, the three languages consistent.
+- Changed lines of both delta commits for this unit and language (diff only; no chapter page re-inspected).

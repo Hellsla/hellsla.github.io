@@ -1,0 +1,359 @@
+{
+ "v": 1,
+ "id": "fy9-r-puoliintumisaika",
+ "kurssi": "FY9",
+ "luvut": [
+  "fy9-moderni"
+ ],
+ "taito": "puoliintumisaika",
+ "siemen": 20261491,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "neljasosa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "T": {
+     "yksikko": "d",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "varasto",
+     "alue": {
+      "T": [
+       "5.00",
+       "30.0"
+      ]
+     }
+    },
+    {
+     "id": "tutkimus",
+     "alue": {
+      "T": [
+       "10.0",
+       "90.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "2 * T",
+    "yksikko": "d",
+    "sn": "T",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "neljasosa-nimittaja",
+     "kaava": "4 * T"
+    },
+    {
+     "id": "neljasosa-jaettu",
+     "kaava": "T / 2"
+    },
+    {
+     "id": "neljasosa-yksi-liikaa",
+     "kaava": "3 * T"
+    }
+   ]
+  },
+  {
+   "id": "kahdeksasosa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "T": {
+     "yksikko": "h",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "sairaala",
+     "alue": {
+      "T": [
+       "2.00",
+       "15.0"
+      ]
+     }
+    },
+    {
+     "id": "naytteenotto",
+     "alue": {
+      "T": [
+       "1.50",
+       "30.0"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "3 * T",
+    "yksikko": "h",
+    "sn": "T",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kahdeksasosa-nimittaja",
+     "kaava": "8 * T"
+    },
+    {
+     "id": "kahdeksasosa-jaettu",
+     "kaava": "T / 3"
+    },
+    {
+     "id": "kahdeksasosa-yksi-liikaa",
+     "kaava": "4 * T"
+    }
+   ]
+  },
+  {
+   "id": "kuudestoistaosa",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "T": {
+     "yksikko": "min",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "kuvantaminen",
+     "alue": {
+      "T": [
+       "60.0",
+       "150"
+      ]
+     }
+    },
+    {
+     "id": "laboratorio",
+     "alue": {
+      "T": [
+       "20.0",
+       "99.9"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "4 * T",
+    "yksikko": "min",
+    "sn": "T",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "kuudestoistaosa-nimittaja",
+     "kaava": "16 * T"
+    },
+    {
+     "id": "kuudestoistaosa-jaettu",
+     "kaava": "T / 4"
+    },
+    {
+     "id": "kuudestoistaosa-yksi-liikaa",
+     "kaava": "5 * T"
+    }
+   ]
+  },
+  {
+   "id": "puoliintumisaika",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "t": {
+     "yksikko": "d",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "varasto",
+     "alue": {
+      "t": [
+       "15.0",
+       "90.0"
+      ]
+     }
+    },
+    {
+     "id": "tutkimus",
+     "alue": {
+      "t": [
+       "30.0",
+       "240"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "t / 3",
+    "yksikko": "d",
+    "sn": "t",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "t-kerrottu",
+     "kaava": "3 * t"
+    },
+    {
+     "id": "t-nimittaja",
+     "kaava": "t / 8"
+    },
+    {
+     "id": "t-yksi-liikaa",
+     "kaava": "t / 4"
+    }
+   ]
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "T": "8.02"
+   },
+   "vastaus": "16.0"
+  },
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "T": "5.00"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "T": "90.0"
+   },
+   "vastaus": "180"
+  },
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "T": "50.3"
+   },
+   "vastaus": "101"
+  },
+  {
+   "variantti": "neljasosa",
+   "syote": {
+    "T": "12.5"
+   },
+   "vastaus": "25.0"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "T": "6.01"
+   },
+   "vastaus": "18.0"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "T": "1.50"
+   },
+   "vastaus": "4.50"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "T": "30.0"
+   },
+   "vastaus": "90.0"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "T": "3.34"
+   },
+   "vastaus": "10.0"
+  },
+  {
+   "variantti": "kahdeksasosa",
+   "syote": {
+    "T": "13.2"
+   },
+   "vastaus": "39.6"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "T": "68.0"
+   },
+   "vastaus": "272"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "T": "20.0"
+   },
+   "vastaus": "80.0"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "T": "150"
+   },
+   "vastaus": "600"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "T": "25.2"
+   },
+   "vastaus": "101"
+  },
+  {
+   "variantti": "kuudestoistaosa",
+   "syote": {
+    "T": "110"
+   },
+   "vastaus": "440"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "t": "24.0"
+   },
+   "vastaus": "8.00"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "t": "15.0"
+   },
+   "vastaus": "5.00"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "t": "240"
+   },
+   "vastaus": "80.0"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "t": "100"
+   },
+   "vastaus": "33.3"
+  },
+  {
+   "variantti": "puoliintumisaika",
+   "syote": {
+    "t": "50.0"
+   },
+   "vastaus": "16.7"
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+/* Lesson slides (work queue 87.20): the sheets and the sizes for a classroom. Loaded after esitykset/kalvot.css, whose
+   fonts, tokens (light and dark), engine and print rules this builds on. Each kind of sheet has a name and an icon of its
+   own, so the kinds are told apart without colour; the pencil always and only means "write this down". */
+:root{--paper:#fffefa;--grid:rgba(36,90,122,.11);--tint:#e6f0e6;--fold:rgba(31,41,51,.18);--muisti:var(--accent);--esim:var(--hot);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;
+ --q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}
+@media (prefers-color-scheme:dark){:root{--paper:#20262b;--grid:rgba(143,199,234,.09);--tint:#26382c;--fold:rgba(255,255,255,.18);--ratk:#6fd0c8;--tilanne:#b4bccb;--ennusta:#f0c56a;--kokeile:#8fc7ea;--q-v:#7cbcff;--q-f:#ff8a80;--q-a:#ffab70}}
+@media print{:root{--paper:#fffefa;--grid:rgba(36,90,122,.11);--tint:#e6f0e6;--fold:rgba(31,41,51,.18);--ratk:#135e5a;--tilanne:#4b5563;--ennusta:#7a5200;--kokeile:#245a7a;--q-v:#1971c2;--q-f:#c92a2a;--q-a:#c2440a}}
+.katex .qv{color:var(--q-v)}.katex .qa{color:var(--q-a)}.katex .qf{color:var(--q-f)}
+
+.js .stage{width:min(100cqw,100cqh*16/9)}
+.js .slide{font-size:2.05cqw;padding:1em 1.2em .9em}
+.slide h1{font-size:2.35em}
+.slide h2{font-size:1.45em;margin:0}
+.slide .katex{font-size:1.1em}
+.slide .katex-display{margin:.15em 0;text-align:left}.slide .katex-display>.katex{text-align:left}
+.ik{width:1.4em;height:1.4em;flex:none}
+
+/* ---------- the sheet ("Vihko", teacher B 760) ----------
+   Every slide with a box is one sheet. The sheets to be copied into the notebook (muistiinpano, esimerkki, ratkaisu;
+   the only ones with a pencil) are squared paper with a margin line and a fold between text and picture; the sheets to
+   be looked at or talked about are plain. */
+.kbox{--c:var(--muisti);flex:1;min-height:0;display:flex;flex-direction:column;gap:.55em;position:relative;
+ border-radius:.25em;padding:.55em 1em .7em;background-color:var(--paper);
+ box-shadow:0 .06em .15em rgba(31,41,51,.14),0 .25em .8em rgba(31,41,51,.08)}
+.haspen .kbox{padding-left:3em;
+ background-image:linear-gradient(90deg,transparent 2.2em,var(--accent) 2.2em,var(--accent) 2.28em,transparent 2.28em),
+  linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);
+ background-size:100% 100%,1.15em 1.15em,1.15em 1.15em}
+.slide.k-muisti,.slide.k-esim,.slide.k-ratk,.slide.k-tilanne,.slide.k-ennusta{padding:.9em 1em}
+.k-muisti .kbox{--c:var(--muisti)}.k-esim .kbox{--c:var(--esim)}.k-ratk .kbox{--c:var(--ratk)}
+.k-tilanne .kbox{--c:var(--tilanne)}.k-ennusta .kbox{--c:var(--ennusta)}
+.bh{display:flex;align-items:center;gap:.7em;padding-right:3.6em}
+.bh h2{flex:1;min-width:0;font-size:1.6em}
+.badge{display:inline-flex;align-items:center;gap:.35em;font:800 .62em/1 var(--sans);letter-spacing:.06em;text-transform:uppercase;color:var(--c,var(--kokeile));flex:none}
+.pen{position:absolute;right:.6em;top:-.1em;color:var(--c);line-height:0}.pen .ik{width:3.4em;height:3.4em;transform:rotate(-6deg)}
+.cols{gap:1.6em;align-items:stretch}
+.kbox .cols>.stack{justify-content:flex-start;gap:.7em}   /* the two columns start on the same line */
+.k-muisti .cols>.stack.side,.k-esim .cols>.stack.side,.k-ratk .cols>.stack.side{border-left:.07em solid var(--fold);padding-left:.4em}
+.kbox .stack.one{flex:1;justify-content:center;gap:.4em}
+.slide p{margin:0;line-height:1.3}
+.h{font:700 .92em/1.2 var(--sans);color:var(--c);margin:0!important}
+.math{margin:0}
+.math.key{align-self:flex-start;background:var(--tint);padding:.15em .7em;border-radius:.3em}
+.math.key .katex{font-size:1.5em}.k-ratk .math.key .katex{font-size:1.25em}
+.sym{margin:0;display:grid;grid-template-columns:1fr 1fr;gap:0 .8em;font-size:.925em}
+.sym div{display:flex;gap:.45em;align-items:baseline}.sym dt{font-weight:700}.sym dd{margin:0}
+.ans{font-weight:700}.k-ratk .ans{background:var(--tint);border-radius:.3em;padding:.3em .7em .5em;align-self:flex-start;margin:0}
+.ans-l{font:800 .82em/1 var(--sans);letter-spacing:.08em;text-transform:uppercase;color:var(--c);margin-right:.5em}
+.ul2 .katex{border-bottom:.14em double var(--c);padding-bottom:.08em}
+/* pictures sit on light paper whatever the theme: their labels are dark ink */
+.slide figure{margin:0}
+.kbox .fig{flex:1 1 0;min-height:0;display:flex;align-items:center;justify-content:center}
+.kbox .fig>.sfig,.k-title .sfig{width:100%;height:100%;max-height:100%;background:#fffdf8;border-radius:.5em}
+.sfig text{font-family:var(--sans)}
+.sfig .fig-tex{color:#1f2933}
+.sfig g.f{transform:none}
+.photo img{max-width:100%;max-height:100%;border-radius:.6em;object-fit:cover;width:100%;height:100%}
+
+/* ---------- the four options of a prediction ---------- */
+.opts{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:.6em;flex:1;min-height:0}
+.slide .opts li{position:relative;margin:0;padding:0;border:.12em solid var(--line);border-radius:.6em;background:#fffdf8;display:flex;align-items:center;justify-content:center}
+.slide ol.opts>li::before{display:none}
+.opts .sfig{width:100%;height:auto;max-height:100%}
+.opt-k{position:absolute;left:.4em;top:.2em;font:800 1.15em/1 var(--sans);color:#1f2933}
+.has-opts .kbox>.stack.one{justify-content:flex-start;gap:.5em}
+.has-opts .kbox>.stack.one>.opts{flex:1 1 0;max-height:60%}
+.slide ol.opts>li[data-right]{transition:box-shadow .3s}
+.slide:has(.stack>p.f.on) ol.opts>li[data-right]{border-color:var(--c,var(--ennusta));box-shadow:0 0 0 .22em var(--ennusta)}
+
+/* ---------- title ---------- */
+.k-title h1{font-size:2.7em}
+.k-title .title-grid{flex:1;min-height:0;display:grid;grid-template-columns:minmax(0,45fr) minmax(0,55fr);gap:1.2em;align-items:center}
+.k-title .fig{width:100%;height:100%;min-height:0;display:flex;align-items:center;justify-content:center}
+.k-title .fig{container-type:size}
+.k-title .fig>.sfig{width:min(100cqw,100cqh * var(--ar,1));height:min(100cqh,100cqw / var(--ar,1));max-width:none;max-height:none;flex:none}
+.k-title .keys{font-size:1.05em;margin:1em 0 .8em}
+.penline{display:flex;align-items:center;gap:.4em;font-weight:700;color:var(--accent)}
+
+/* ---------- simulation slides ---------- */
+.k-kokeile{--c:var(--kokeile)}
+.slide.k-kokeile{padding:.5em .6em}
+.kh{display:flex;align-items:center;gap:.6em;margin:0 0 .3em}
+.kh h2{font-size:1.2em}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.bare .kh{position:absolute;z-index:2;left:.6em;top:.5em;margin:0}
+.simbox{flex:1;min-height:0;position:relative;border:.16em solid var(--kokeile);border-radius:.6em;overflow:hidden;background:#fff}
+.simbox iframe{position:absolute;inset:0;width:100%;height:100%;border:0;pointer-events:auto!important;background:transparent}
+.poster-fig{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:1em}
+.poster-fig .sfig{width:auto;height:100%;max-width:100%}
+.simbox iframe[src]{background:#fff}
+
+/* ---------- reading mode, phone and paper ---------- */
+.kv-read .slide .kbox .fig>.sfig,.kv-read .sfig{height:auto}
+.kv-read .simbox{aspect-ratio:16/9;flex:none}
+@media (max-width:759px){
+ .js .slide{font-size:17px}
+ .opts{grid-template-columns:repeat(2,1fr)}
+ .haspen .kbox{padding-left:2.9em}
+ .kbox .cols>.stack.side{border-left:0!important;padding-left:0!important}
+ .pen .ik{width:2.2em;height:2.2em}
+ .k-title .title-grid,.cols{display:flex;flex-direction:column}
+ .kbox .fig>.sfig,.k-title .sfig{height:auto}
+ .kbox .fig{flex:none}
+ .simbox{min-height:70vh}
+ .sym{grid-template-columns:1fr}
+}
+@media print{
+ .js .slide,.slide{font-size:2.05cqw}
+ .simbox iframe{display:none}
+ .poster-fig::after{content:"Simulaatio: kokeile näytöllä";position:absolute;bottom:.5em;font:600 .7em var(--sans);color:#474c5b}
+ .slide:has(.opts) ol.opts>li[data-right]{box-shadow:0 0 0 .22em var(--ennusta)}
+}
+
+.notes{display:none}
+.nw{white-space:nowrap}
+@media (max-width:759px){
+ .bh{flex-wrap:wrap}.bh h2{flex:1 0 100%}
+}
+.step{position:relative;padding-left:1.7em;display:flex;flex-direction:column;gap:.3em}
+.step::before{content:"";position:absolute;left:.6em;top:1.5em;bottom:.1em;width:.09em;background:var(--c);opacity:.45}
+.sk{position:absolute;left:0;top:0;width:1.35em;height:1.35em;border-radius:50%;background:var(--c);color:var(--surface);font:800 .9em/1.5em var(--sans);text-align:center}
+.step .h{margin:0!important}
+.js .f{transition:opacity .2s ease}
+@media (prefers-reduced-motion:reduce){.js .f{transition:none}}
+.k-muisti .kbox{gap:.3em;padding-bottom:.4em}.k-muisti .cols>.stack{gap:.4em}.k-muisti .slide p,.k-muisti p{line-height:1.24}.k-muisti .math .katex{font-size:1.05em}.k-muisti .math.key .katex{font-size:1.38em}
+/* little text: larger, so it is read from the back and the sheet is not half empty */
+.k-esim .cols>.stack:not(.side){font-size:1.14em;gap:1.1em;padding-top:.4em}
+.k-ratk .cols>.stack:not(.side){gap:.45em}
+.k-muisti .cols.c46>.stack:not(.side){gap:1em;padding-top:.3em}
+.kbox .fig>.sfig{background:transparent}
+@media (prefers-color-scheme:dark){.kbox .fig>.sfig{background:#fffdf8}}
+@media print{.kbox .fig>.sfig{background:transparent}}
+.bare .kh .badge{background:var(--paper);padding:.45em .6em;border-radius:.4em}
+.bare .kh{left:1em;top:.8em}
+@media (prefers-reduced-motion:reduce){.js .slide .f,.js .slide .f.on{transition:none}}
+/* the pencil has its corner to itself */
+.haspen .cols>.stack.side{padding-top:1.4em}
+/* a phone: the sheet is as tall as what is on it, and nothing is wider than it */
+@media (max-width:759px){
+ .kbox{flex:none}
+ .math.key{align-self:stretch;padding:.15em .3em}
+ .math.key .katex,.k-ratk .math.key .katex,.k-muisti .math.key .katex{font-size:1.02em}
+ .kbox .fig{min-height:auto}
+ .kbox .cols>.stack.side{padding-top:0}
+ .k-esim .cols>.stack:not(.side){font-size:1em}
+}
+/* the four options: the drawing fills its card, the paths are heavy enough for the back row */
+.opts.thick .sfig path,.opts.thick .sfig line{stroke-width:5}.opts.thick .sfig circle{stroke-width:4}
+.has-opts .kbox>.stack.one>.opts{max-height:66%}
+.opts .sfig{height:100%;max-height:100%}
+/* a situation: two large pictures, the sentence right under the force diagram */
+.k-tilanne .cols>.stack{gap:.6em;min-height:0}
+.k-tilanne .cols>.stack.side>.fig{flex:0 1 auto}
+.k-tilanne .cols>.stack.side>.fig>.sfig{height:auto}
+/* text options: a card each, two by two */
+.opts.text{grid-template-columns:repeat(2,1fr);grid-auto-rows:1fr}
+.slide .opts.text li{justify-content:flex-start;padding:.5em .8em .5em 2.6em;color:#1f2933;min-height:3em}
+.opts.text .opt-k{top:50%;transform:translateY(-50%);left:.7em}
+.opt-t{font-size:1.15em;line-height:1.3}
+/* a sheet with no picture: the text starts under the heading and grows to fill the sheet (nimiot.js sets --grow) */
+.kbox.nofig .cols>.stack,.kbox.nofig>.stack.one{justify-content:flex-start;font-size:calc(1em * var(--grow,1))}
+@media (max-width:759px){.kbox.nofig .cols>.stack,.kbox.nofig>.stack.one{font-size:1em}.opts.text{grid-template-columns:1fr}
+ .k-title .fig{container-type:normal}.k-title .fig>.sfig{width:100%;height:auto}}
+.sym.long{grid-template-columns:1fr}
+/* KaTeX's own stretchy pieces (a square root's bar) are not pictures to be scaled */
+.slide .fig .katex svg{max-width:none;height:inherit}
+.k-title h1{overflow-wrap:normal}
+/* the untitled simulation: its badge has a strip of its own, not the top of the picture */
+.bare .simbox iframe{top:1.9em;height:calc(100% - 1.9em)}
+.bare .kh{top:.55em}
+.slide h1,.slide h2{text-wrap:balance}
+.sym dd{text-wrap:pretty}
+.kbox .fig.photo,.kbox .fig:has(>.credit){flex-direction:column}
+.kbox .fig.photo>img{flex:1 1 0;min-height:0;height:auto}
+.fig>.credit,.fig>figcaption{font:400 max(15px,.45em)/1.3 var(--sans);color:var(--tilanne);margin:.2em 0 0;text-align:right;align-self:stretch;flex:none}
+.kbox .fig:has(>.credit)>.sfig{flex:1 1 0;min-height:0}
+/* an example or its solution with much room left grows a little (nimiot.js) */
+.slide .kbox.grow .cols>.stack:not(.side){font-size:calc(1em * var(--grow,1))}
+@media (max-width:759px){.slide .kbox.grow .cols>.stack:not(.side){font-size:1em}.kbox .fig.photo>img{flex:none}}
+/* as many columns as there are cards, when there are fewer than the usual four */
+@media (min-width:760px){
+ .slide .opts:has(>li:nth-child(3):last-child){grid-template-columns:repeat(3,1fr)}
+ /* wider cards must not grow taller than their row */
+ .slide .opts:not(.text){grid-auto-rows:minmax(0,1fr)}
+ .slide .opts:not(.text)>li{min-height:0;min-width:0}
+ .slide .opts:not(.text):has(>li:nth-child(2):last-child){grid-template-columns:repeat(2,1fr)}
+}

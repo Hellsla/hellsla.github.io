@@ -1,8 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2e999059e0e3ca7e
+CONTENT-HASH: dc0b3102ef6a4144
+
+Delta review of the loppuluku corrections (FY9 part 1); the rest not re-judged.
 
 ## Blocking
 None.
 
 ## Polish
-- unit.md: the paragraph above the energy chain still says 198 MW while the figure now shows 198.5 MW (198,5). Write "about 198 MW" ("noin 198 MW") so the student does not think they are two different quantities.
+None.
+
+## Checked
+The unit page for the change under this item: s4 a model answer.

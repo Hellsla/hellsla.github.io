@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Noste",
+ "variantit": {
+  "no-f": {
+   "tilanne": {
+    "vesi": "Kappaleen tilavuus on ${{vk}}\\,\\text{dm}^{3}$. Se on kokonaan veden alla. Veden tiheys on ${{rho}}\\,\\text{kg/m}^{3}$.",
+    "etanoli": "Kappaleen tilavuus on ${{vk}}\\,\\text{dm}^{3}$. Se on kokonaan etanolissa. Etanolin tiheys on ${{rho}}\\,\\text{kg/m}^{3}$."
+   },
+   "kysymys": "Laske noste (nesteen ylöspäin työntävä voima).",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $V={{vk}}\\,\\text{dm}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: noste $F_\\text{n}$.",
+    "**Periaate.** Noste on yhtä suuri kuin kappaleen syrjäyttämän nesteen paino.",
+    "**Kaava.** $F_\\text{n}=\\rho Vg$",
+    "**Muunnokset.** $1\\,\\text{dm}^{3}=0{,}001\\,\\text{m}^{3}$.",
+    "**Laskeminen.** $F_\\text{n}={{rho}}\\cdot{{vk}}\\cdot0{,}001\\cdot{{g}}\\,\\text{N}$",
+    "**Vastaus.** $F_\\text{n}={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Yhden kuutiodesimetrin noste vedessä on noin $10\\,\\text{N}$, joten tulos on järkevä."
+   ],
+   "kuva_alt": "Kappale nesteessä narun varassa. Noste F n ylös, paino G alas ja narun voima F ylös. Nesteen tiheys on rho ja tilavuus V."
+  },
+  "no-v": {
+   "tilanne": {
+    "vesi": "Kappale on kokonaan veden alla. Siihen vaikuttaa noste ${{F}}\\,\\text{N}$. Veden tiheys on ${{rho}}\\,\\text{kg/m}^{3}$.",
+    "etanoli": "Kappale on kokonaan etanolissa. Siihen vaikuttaa noste ${{F}}\\,\\text{N}$. Etanolin tiheys on ${{rho}}\\,\\text{kg/m}^{3}$."
+   },
+   "kysymys": "Laske kappaleen tilavuus yksikössä $\\text{dm}^{3}$.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $F_\\text{n}={{F}}\\,\\text{N}$, $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: tilavuus $V$.",
+    "**Periaate.** Upotettu kappale työntää nestettä tieltään tilavuutensa verran. Noste on tämän nesteen paino.",
+    "**Kaava.** $F_\\text{n}=\\rho Vg\\;\\Rightarrow\\;V=\\dfrac{F_\\text{n}}{\\rho g}$",
+    "**Muunnokset.** $1\\,\\text{m}^{3}=1000\\,\\text{dm}^{3}$.",
+    "**Laskeminen.** $V=\\dfrac{ {{F}} }{ {{rho}}\\cdot{{g}} }\\cdot1000\\,\\text{dm}^{3}$",
+    "**Vastaus.** $V={{a}}\\,\\text{dm}^{3}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Vedessä noin $10\\,\\text{N}$ noste vastaa yhtä kuutiodesimetriä, joten tulos on järkevä."
+   ],
+   "kuva_alt": "Kappale nesteessä narun varassa. Noste F n ylös, paino G alas ja narun voima F ylös. Nesteen tiheys on rho ja tilavuus V."
+  },
+  "no-vaaka": {
+   "tilanne": {
+    "vesi": "Kappaleen massa on ${{m}}\\,\\text{kg}$ ja tilavuus ${{vk}}\\,\\text{dm}^{3}$. Se roikkuu jousivaa'assa kokonaan veden alla. Veden tiheys on ${{rho}}\\,\\text{kg/m}^{3}$.",
+    "etanoli": "Kappaleen massa on ${{m}}\\,\\text{kg}$ ja tilavuus ${{vk}}\\,\\text{dm}^{3}$. Se roikkuu jousivaa'assa kokonaan etanolissa. Etanolin tiheys on ${{rho}}\\,\\text{kg/m}^{3}$."
+   },
+   "kysymys": "Laske voima, jonka jousivaaka näyttää.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Annettu: $m={{m}}\\,\\text{kg}$, $V={{vk}}\\,\\text{dm}^{3}$, $\\rho={{rho}}\\,\\text{kg/m}^{3}$, $g={{g}}\\,\\text{m/s}^{2}$. Kysytty: vaa'an voima $F$.",
+    "**Periaate.** Kappale on paikallaan. Siksi vaa'an voima ja noste yhdessä ovat yhtä suuret kuin paino.",
+    "**Kaava.** $F+F_\\text{n}=G\\;\\Rightarrow\\;F=mg-\\rho Vg$",
+    "**Muunnokset.** $1\\,\\text{dm}^{3}=0{,}001\\,\\text{m}^{3}$.",
+    "**Laskeminen.** $F=({{m}}-{{rho}}\\cdot{{vk}}\\cdot0{,}001)\\cdot{{g}}\\,\\text{N}$",
+    "**Vastaus.** $F={{a}}\\,\\text{N}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
+    "**Onko järkevä?** Lukema on pienempi kuin paino $mg$, koska noste kannattaa osan."
+   ],
+   "kuva_alt": "Kappale nesteessä narun varassa. Noste F n ylös, paino G alas ja narun voima F ylös. Nesteen tiheys on rho ja tilavuus V."
+  }
+ },
+ "virheet": {
+  "no-f-ei-muunnosta": "Muunna tilavuus: $1\\,\\text{dm}^{3}=0{,}001\\,\\text{m}^{3}$.",
+  "no-f-ei-g": "Tämä on nesteen massa. Kerro vielä luvulla $g$.",
+  "no-v-ei-muunnosta": "Tulos on kuutiometreinä. Muunna: $1\\,\\text{m}^{3}=1000\\,\\text{dm}^{3}$.",
+  "no-v-ei-g": "Jaa myös luvulla $g$: $V=F_\\text{n}/(\\rho g)$.",
+  "no-vaaka-ei-nostetta": "Tämä on vain paino. Noste pienentää vaa'an lukemaa: $F=mg-\\rho Vg$.",
+  "no-vaaka-vain-noste": "Tämä on noste. Vaa'an voima on paino miinus noste."
+ }
+}
