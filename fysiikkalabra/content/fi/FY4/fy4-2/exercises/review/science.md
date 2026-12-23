@@ -13,4 +13,4 @@ CONTENT-HASH: fdfc0ed93afdf0a3
 - Recomputed from the task table with unrounded velocities: 5.00; 3.61; 2.92; 2.36 m/s², which round to the values shown.
 - The same script: interval distances 10.0; 27.2; 40.3; 50.8 m, sum 128.3 m = the answer; the tolerance is unchanged.
 - Captures opened: none (the row's layout belongs to the visual review).
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the judgement above stands; nothing was judged again.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.

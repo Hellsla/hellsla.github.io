@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: f6668d295dcde763
+CONTENT-HASH: d8279d583ff8716a
 
 ## Blocking
+(none)
 
 ## Polish
-- [Minor] exercises.json 12-18, feedback 0,8155 — "Käytit vain toista nopeutta" can read as "only the other speed" — "Käytit vain yhtä nopeutta".
+(none)
 
 ## Checked
-- Own 390 px captures of the built fi-easy page: cards 12-18 and 12-19 (changed statement) with solutions open.
-- All 7 new mistake values entered and checked: each shows its own feedback inside the card; no KaTeX errors, page width 390 px.
+- Delta: own 390 px element capture of task 12-10 from the built preview: task card with the new sentences, options, solution open (factor 9,9, 10^1 m/s agrees).
+- Solution text and formulas render, no KaTeX errors, nothing past the card; page width 390 px.
+- Only this changed card was opened; 1280 px and the rest of the set were not re-captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

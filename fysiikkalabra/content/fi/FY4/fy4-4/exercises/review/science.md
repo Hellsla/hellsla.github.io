@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9d6548b6e014f9e0
+CONTENT-HASH: 04130725f75d8bcb
 
 ## Blocking
 
 ## Polish
-- exercises.json:354 (L2-10, reason $F=mg$) — “noin $26$ kertaa”: the ratio is $26{,}5$ — “noin $27$” (carried over).
+- (carried) exercises.json:354 (L2-10, reason F = mg): the weight is said to be about 26 times the force, but the ratio is 26.5 (3.924·10⁶ / 1.481·10⁵). — Write 27.
+- exercises.json, L2-10 text: the rule stands only in the solution, while the fi-easy task states it. — Add it to the task (optional; the options are whole powers of ten).
 
 ## Checked
-- Delta only: the diff was judged in the current file, with task, figure data and solution.
-- L1-10 recomputed: $m=3.0/6.0=0.50$ kg; mistakes $1$ (cart B), $2$ ($a/\Sigma F$), $18$ ($\Sigma F\cdot a$) match their feedbacks.
-- L2-09 recomputed: $2.4/0.50=4.8$ m/s²; mistake $2.4$ is both cart B's acceleration and the force itself, and the feedback covers both; $1.2=2.4\cdot0.50$ is the inverted law.
-- No mistake value lies inside the band of the right answer or of another mistake.
-- The new feedback and the merged fixes agree: same data, answers, tolerances and units in task, solution and answers.py (it runs).
-- Hash 9d6548b6e014f9e0 at start and end.
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the judgement above stands; nothing was judged again.
+- Delta only: the Principle of L2-10 in solutions.md.
+- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
+- L2-10 recomputed: 1.48·10⁵ N → 10⁵ N; at 50 and 70 s the same. Wrong options 148, 1.48·10⁴ and 5.33·10⁵ N go to 10², 10⁴ and 10⁶ by the same rule.
+- No answer, unit or tolerance changed; one right option remains.
+- Captures opened: none (a text change).
+- Hash the same at the start and the end.

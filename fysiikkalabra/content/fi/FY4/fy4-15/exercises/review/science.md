@@ -14,3 +14,4 @@ CONTENT-HASH: b99d568ac0d1d6f3
 - Cubic model (12/9)³ = 2.37 differs because the curve bends towards rated power 1650 kW.
 - Mistakes 61320, 2.555, 511, 2.37, 1.333, 0.6213, 620 match their feedback and lie outside the tolerances.
 - Hash b99d568ac0d1d6f3 at start and end.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.

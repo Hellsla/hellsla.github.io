@@ -13,3 +13,4 @@ CONTENT-HASH: 45da74e2510eb2a3
 - L2-08 figure ex-laatikot viewed as drawn by figures.py: masses, coefficients, the 30 N push and the 30° slope equal the task.
 - L2-08 recomputed: B 30 N, C 44 N, A 59 N, D 123 N. D stays at rest, since 123 N is under the maximum 149 N; B too, 30 N under 196 N.
 - Hash the same at the start and the end.
+- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the previous judgement stands; the items above are carried, not judged again.

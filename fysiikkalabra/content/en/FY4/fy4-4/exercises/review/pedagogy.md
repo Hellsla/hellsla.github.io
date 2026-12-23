@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 55634e03818643f3
+CONTENT-HASH: a230fb5950eedede
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- exercises.json (fy4-4-L2-10) — the order-of-magnitude rule appears only in the solution, so the student sees it afterwards — add before the question: "The order of magnitude is a power of ten. If the factor in front of the power of ten is greater than $3$, choose the next larger power of ten."
 
 ## Checked
-- New feedback, L1-10 (1, 2, 18) and L2-09 (2.4, 1.2): values match plausible errors against the figure; no answer disclosed.
-- Translated feedback matches the Finnish meaning; language is correct and plain.
-- Text-only change; captures not opened.
+- Diff: the reworded rule in the solution matches the factor 1.5, the feedback ("below 3") and the answer 10^5 N.
+- The factor is far from the boundary, so no student is misled by the convention.
+- The English matches the Finnish; text-only change, captures not opened.

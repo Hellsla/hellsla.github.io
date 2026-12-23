@@ -1,14 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: f6668d295dcde763
+CONTENT-HASH: d8279d583ff8716a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: mistake hints of L2-08 and L2-09 and the direction of friction in L2-09.
-- Friction "opposite to the motion" is right; the old "against the slope" could be read as the wrong direction. Constant magnitude is stated, so W = −Fs holds.
-- L2-08 recomputed with m = 0.50 kg from the graph: (9.0 − 4.0)/(0.50·9.81) = 1.02 m → 1.0 m.
-- L2-08 mistakes: 1.835 = 9.0/(mg), the turning height; 0.8155 = 4.0/(mg), one speed; 0.2039 = (6.0 − 4.0)²/(2g); 0.5097 = 5.0/g, mass left out. Each hint names that error.
-- L2-09 recomputed: (40 − 25)/6.0 = 2.5 N. Mistakes 40/6.0 = 6.667, 25/6.0 = 4.167 and 15 (the energy in J) match their hints.
-- No mistake value lies in the band of the answer or of another mistake; no answer, unit or tolerance changed.
+- Delta only: the order-of-magnitude sentence in the task.
+- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
+- L1-10 recomputed: √(2·9.81·5.0) = 9.90 m/s → 10¹ m/s; at 4.5 and 5.5 m the same. Wrong options 2.24, 49.1 and 4.9·10³ go to 10⁰, 10² and 10⁴ by the same rule.
+- No answer, unit or tolerance changed; one right option remains.
+- Captures opened: none (a text change).
+- Hash the same at the start and the end.

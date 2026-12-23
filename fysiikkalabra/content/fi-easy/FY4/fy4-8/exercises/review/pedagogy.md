@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: f6668d295dcde763
+CONTENT-HASH: d8279d583ff8716a
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- exercises.json (fy4-8-L1-10) — suuruusluokan sääntö on kysymyksen jälkeen, joten kysymys ei ole viimeisenä — siirrä kaksi sääntölausetta ennen virkettä "Arvioi ensin päässä, ...".
 
 ## Checked
-- Delta review: new mistake feedback on L2-08 and L2-09 recomputed: 1.835 m (stopping height), 0.8155 m (one speed), 0.2039 m (speed difference), 0.5097 (energy difference divided by g, mass omitted); 6.667 N, 4.167 N and 15 J for the sled.
-- Each message names one recognisable error and does not give the answer (1.0 m; 2.5 N).
-- L2-09 wording 'friction of constant magnitude opposite to the motion' is more precise than 'against the slope'.
+- Diff: the new rule (factor above 3 goes to the next power of ten) matches the factor 9.9, the answer 10^1 m/s, its feedback and the solution.
+- The rule gives the convention without disclosing the answer.
+- Finnish and reading level are fine; text-only change, captures not opened.

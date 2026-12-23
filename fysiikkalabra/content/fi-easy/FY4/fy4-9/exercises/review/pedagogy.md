@@ -1,13 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: a7efb439220284b7
+CONTENT-HASH: 834a330331d0d7ae
 
 ## Blocking
 None.
 
 ## Polish
-- content/fi-easy/FY4/fy4-9/exercises/exercises.json:392 — 2.5 m/s can be the full rectangle without the initial speed; the feedback does not say the rectangle is too large. — Add that the sloped ends are triangles, not full rectangles.
+- exercises.json (fy4-9-L2-10) — suuruusluokan sääntö on kysymyksen jälkeen, joten kysymys ei ole viimeisenä — siirrä kaksi sääntölausetta ennen virkettä "Arvioi ensin päässä, ...".
+- exercises.json (fy4-9-L1-09) — "suuruusluokaltaan" tarkoittaa tässä arvoa 400 N, mutta L2-10:ssä kymmenpotenssia — "Kuinka suuri on suunnilleen keskimääräinen voima, ...?"
+- exercises.json:392 — 2,5 m/s voi syntyä koko suorakulmiosta ilman alkunopeutta, eikä palaute sano suorakulmion olevan liian suuri — lisää, että vinot päät ovat kolmioita.
 
 ## Checked
-- New feedback, L2-08 (900, 5.4, 5400) and L3-01 (2, 3.5, 2.25, 2.5, 48): values reproduce the errors; answer not disclosed.
-- Translated feedback matches the Finnish meaning; language is correct and plain.
-- Text-only change; captures not opened.
+- Diff: the new rule in L2-10 matches the factor 6.2, the answer 10^4 N, its feedback and the solution.
+- The added plain-language figure description gives the same information and no answer.
+- Finnish and reading level are fine; text-only change, captures not opened.

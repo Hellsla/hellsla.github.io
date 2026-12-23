@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6610c876ba81111b
+CONTENT-HASH: b7153e2f740a2d74
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 8-10 — the sentence "Suuruusluokka on lähin kymmenpotenssi." was removed, so the term is not explained for an S2 reader before answering — e.g. "Suuruusluokka on kymmenpotenssi, esimerkiksi $10^{2}$ tai $10^{3}$."
+(none)
 
 ## Checked
-- Delta: own 390 px captures from preview of 8-10 (correct option and feedback), 8-16, 8-18 (ex-laatikot figure) and 8-22, solutions open; no KaTeX errors, width 390 px.
+- Delta: own 390 px element capture of task 8-10 from the built preview: task card with the new sentences, options, solution open (factor 4,9, 10^3 N agrees); the earlier note on the missing definition is resolved.
+- Solution text and formulas render, no KaTeX errors, nothing past the card; page width 390 px.
+- Only this changed card was opened; 1280 px and the rest of the set were not re-captured.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

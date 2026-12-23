@@ -1,16 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 6610c876ba81111b
+CONTENT-HASH: b7153e2f740a2d74
 
 ## Blocking
 
 ## Polish
-- solutions.md:410 (L1-10) — (carried over) the symbol $F_{\max}$ — the lesson uses $F_{\mu0}$ for the largest static friction.
+- (carried) solutions.md:410 (L1-10): the symbol $F_{\max}$ is used; the lesson uses $F_{\mu0}$ for the largest static friction.
 
 ## Checked
-- Delta only.
-- L1-10: 490 N = 4.9·10² N and 4.9 > 3, so the order of magnitude is 10³ N. The feedback now says why, and agrees with the solution (closes the earlier note on "hundreds of newtons").
-- L2-06: μ = 2.167/7.36 = 0.294; the answer 0.29 is unchanged.
-- L2-08 figure ex-laatikot viewed as drawn by figures.py: masses, coefficients, the 30 N push and the 30° slope equal the task.
-- L2-08 recomputed: B 30 N, C 44 N, A 59 N, D 123 N. D stays at rest, since 123 N is under the maximum 149 N; B too, 30 N under 196 N.
-- The dropped sentence on the nearest power of ten is not in the fi and en tasks either; the solution gives the rule. The Moon task's reworded sentence changes no physics.
+- Delta only: the order-of-magnitude sentence in the task.
+- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
+- L1-10 recomputed: 0.5·100·9.81 = 490 N = 4.9·10² → 10³ N; at μ₀ = 0.4 and 0.6 the same. Wrong options 13.7, 50 and 4.81·10³ go to 10¹, 10² and 10⁴ by the same rule.
+- No answer, unit or tolerance changed; one right option remains.
+- Captures opened: none (a text change).
 - Hash the same at the start and the end.

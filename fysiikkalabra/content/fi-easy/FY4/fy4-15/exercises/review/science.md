@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ec885587c3a32c18
+CONTENT-HASH: 592567cb78ddc80a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: L2-09 and L2-10 keys, tolerances, solutions; answers.py agrees.
-- L2-09: 0.51 MW times 120 h = 61.2, answer 61 MWh; reading 511 kW gives 61.32 and is accepted (5 %).
-- L2-10: 1640/1020 = 1.608, answer 1.6; 1637/1017 = 1.610 is accepted.
-- Two significant figures suit a graph reading; the reason given is right.
-- Cubic model (12/9)³ = 2.37 differs because the curve bends towards rated power 1650 kW.
-- Mistakes 61320, 2.555, 511, 2.37, 1.333, 0.6213, 620 match their feedback and lie outside the tolerances.
-- Hash ec885587c3a32c18 at start and end.
+- Delta only: the order-of-magnitude sentence in the task.
+- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
+- L2-11 recomputed: ½·1.29·13.89³ = 1.73·10³ W → 10³ W; at 45 and 55 km/h the same. Wrong options 8.96, 124 and 8.06·10⁴ go to 10¹, 10² and 10⁵ by the same rule.
+- No answer, unit or tolerance changed; one right option remains.
+- Captures opened: none (a text change).
+- Hash the same at the start and the end.

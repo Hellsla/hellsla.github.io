@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: a7efb439220284b7
+CONTENT-HASH: 834a330331d0d7ae
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: the diff was judged in the current file, with task, figure data and solution.
-- L2-08 recomputed: $I=5.4$ N·s, mean force $450$ N; mistakes $900$, $5.4$ and $5400$ (area in N·ms) match their feedbacks.
-- L3-01 recomputed: $I=48$ N·s, $v=3.0$ m/s; mistakes $2$ ($v_0$ left out), $3.5$ (rectangle), $2.25$ (triangle) and $48$ (impulse) match.
-- L3-01 mistake $2.5$ has two sources, $60/24$ (rectangle without $v_0$) and $1.0+36/24$ (plateau only); the two-part feedback serves both and is true in both.
-- L2-07 and L3-04: trapezoid rule and strips $0.055$ and $0.185$ N·s are right.
-- L2-10 (landing) recomputed: $p=310$ kg·m/s, $6.2\cdot10^{3}$ N, range $4.6$–$8.5\cdot10^{3}$ N; choices $62$, $620$, $6.2\cdot10^{4}$ N; floor force at $0.5$ s $1.31$ kN. The task and the model use the net force throughout.
-- No mistake value lies inside the band of the right answer or of another mistake.
-- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
-- Hash a7efb439220284b7 at start and end.
+- Delta only: the order-of-magnitude sentence in the task and the text changes in solutions.md, read from git.
+- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
+- L2-10 recomputed: 70·4.43/0.05 = 6.20·10³ N → 10⁴ N; range 4.6–8.5·10³ N the same. Wrong options 62, 620 and 6.2·10⁴ N go to 10², 10³ and 10⁵ by the same rule.
+- solutions.md L2-10: the added assumption (net force = sum of the floor's support force and the weight) is right as a vector sum and fits the 1.3 kN floor force given for 0.5 s.
+- solutions.md L3-05: only a full stop was added; v₁ = −4.905 m/s, v₂ = 3.924 m/s and N = 447 N recomputed.
+- figures.json: a new alt text of the high-jump illustration; it states no quantity and no wrong physics.
+- No answer, unit or tolerance changed; one right option remains.
+- Captures opened: none (a text change).
+- Hash the same at the start and the end.

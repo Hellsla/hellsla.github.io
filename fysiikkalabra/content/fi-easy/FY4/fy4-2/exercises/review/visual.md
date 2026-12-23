@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9f78bd55686d5f42
+CONTENT-HASH: 61e5bce8c210f727
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] 2-22 Substitution a) — the three fraction rows are tight (a denominator almost meets the next numerator at 390 px), though they no longer overlap — add a little row space (\\[6pt]) when next edited.
-- [Minor] 2-22 Sijoitus — "(laskettu pyöristämättömillä nopeuksilla)." starts a line alone after the display blocks — move it before them.
+(none)
 
 ## Checked
-- Own 390 px capture of the built 2-22 (solution open): the accelerations are in display blocks, no overlap, nothing past the card.
-- fy4-2-open-exercises-L3-1280-6.
+- Delta: own 390 px element capture of task 2-10 from the built preview: task card with the new two-sentence definition, options, solution open (factor 8,8, 10^3 m agrees with the rule).
+- Solution text and formulas render, no KaTeX errors, nothing past the card; page width 390 px.
+- Only this changed card was opened; 1280 px and the rest of the set were not re-captured.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

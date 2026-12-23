@@ -1,18 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 8076f03920ca20da
+CONTENT-HASH: 577784e032939fca
 
 ## Blocking
 
 ## Polish
-- exercises.json:354 (L2-10, reason $F=mg$) — “noin $26$ kertaa”: the ratio is $26{,}5$ — “noin $27$”.
+- (carried) exercises.json:354 (L2-10, reason F = mg): the weight is said to be about 26 times the force, but the ratio is 26.5 (3.924·10⁶ / 1.481·10⁵). — Write 27.
 
 ## Checked
-- Delta only: the diff was judged in the current file, with task, figure data and solution.
-- L1-10 recomputed: $m=3.0/6.0=0.50$ kg; mistakes $1$ (cart B), $2$ ($a/\Sigma F$), $18$ ($\Sigma F\cdot a$) match their feedbacks.
-- L2-09 recomputed: $2.4/0.50=4.8$ m/s²; mistake $2.4$ is both cart B's acceleration and the force itself, and the feedback covers both; $1.2=2.4\cdot0.50$ is the inverted law.
-- L2-08 with the error on line 2: $45+9.0=54$ N and $3.0$ m/s² are the student's, $36$ N and $2.0$ m/s² the right values; only line 2 is wrong, and choices, feedback and solution agree.
-- L2-10 (train) recomputed: $1.48\cdot10^{5}$ N, range $1.27$–$1.78\cdot10^{5}$ N; wrong choices $148$, $1.48\cdot10^{4}$, $5.3\cdot10^{5}$ N round to their powers; one right choice and one right reason.
-- No mistake value lies inside the band of the right answer or of another mistake.
-- Answers, tolerances, units and mistake values equal the Finnish set; the feedback says the same physics.
-- Hash 8076f03920ca20da at start and end.
-- Review of 2026-12-23: the packet's diff is empty and the hash is unchanged, so the judgement above stands; nothing was judged again.
+- Delta only: the order-of-magnitude sentence in the task and in the solution's Principle.
+- The new definition (a power of ten; a factor over 3 goes to the next larger power) agrees with the solution and the feedback of the right option.
+- L2-10 recomputed: 1.48·10⁵ N → 10⁵ N; at 50 and 70 s the same. Wrong options 148, 1.48·10⁴ and 5.33·10⁵ N go to 10², 10⁴ and 10⁶ by the same rule.
+- No answer, unit or tolerance changed; one right option remains.
+- Captures opened: none (a text change).
+- Hash the same at the start and the end.
