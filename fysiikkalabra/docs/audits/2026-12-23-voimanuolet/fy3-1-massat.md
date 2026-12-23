@@ -23,4 +23,4 @@ Kalvot ovat haaroissa claude/oppituntikalvot-fy3 ja -en (ei vielä tässä haara
 
 ## Tarkistus
 
-test_sims fy3-1: 31 väitettä läpi. Katselmoinnit: pedagogiikka ja ulkoasu PASS fi, en, fi-easy; tiede PASS en ja fi-easy, fi kesken.
+test_sims fy3-1: 31 väitettä läpi. Katselmoinnit: pedagogiikka ja ulkoasu PASS fi, en, fi-easy; tiede PASS fi, en, fi-easy.
