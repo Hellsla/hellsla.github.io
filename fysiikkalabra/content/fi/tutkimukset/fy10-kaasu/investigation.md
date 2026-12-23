@@ -130,7 +130,7 @@ Päätä itse tilavuudet, lämpötilat ja mittauspisteiden määrä, mutta mieti
 - **Ruiskun alkutilavuus.** Aseta mäntä haluamaasi alkutilavuuteen ennen kuin liität ruiskun anturiin, jolloin paine on aluksi ilmanpaine. Jos kaasu puristetaan puoleen tilavuudesta, paine kaksinkertaistuu suunnilleen: varmista, että suurin paine jää anturin sallitun alueen alapuolelle.
 - **Lämpötila ruiskussa.** Puristaminen lämmittää ilmaa hetkeksi. Muuta tilavuutta rauhallisesti ja odota, että lukema asettuu. Pidä kiinni männän päästä, ei ruiskun säiliöstä, jotta käden lämpö ei lämmitä ilmaa.
 - **Vuoto.** Miten huomaat, jos ilmaa pääsee vuotamaan? Voit palata mittaussarjan lopuksi alkutilavuuteen ja verrata painetta alkuarvoon.
-- **Lasiastia.** Upota astia hauteeseen niin syvälle kuin mahdollista ja pidä letku lyhyenä, jotta mahdollisimman suuri osa kaasusta on hauteen lämpötilassa. Sekoita haudetta ja odota, että sekä lämpötila- että painelukema ovat asettuneet.
+- **Lasiastia.** Upota astia hauteeseen niin syvälle kuin mahdollista ja pidä letku lyhyenä, jotta mahdollisimman suuri osa kaasusta on hauteen lämpötilassa. Ilmaa täynnä oleva astia kelluu, joten kiinnitä se kaulastaan statiivin kouraan. Sekoita haudetta ja odota, että sekä lämpötila- että painelukema ovat asettuneet.
 - **Lämpötila-alue.** Jäävesi, huoneenlämpöinen vesi ja kuuma vesi antavat laajan alueen. Välilämpötiloja saat sekoittamalla kylmää ja kuumaa vettä.
 :::
 
@@ -169,7 +169,7 @@ Kirjoita kummankin sovitetun suoran yhtälö ja vastaa:
 ::: tuki OO
 **Akselit.** Ruiskusarjassa valitse pystyakselille paine $p$ ja vaaka-akselille $\dfrac{1}{V}$. Kulmakerroin on tulo $pV$, jonka yksikkö on $\text{kPa} \cdot \text{ml}$, ja $1\,\text{kPa} \cdot \text{ml} = 1\,\text{mJ}$. Laske lisäksi tulo $pV$ jokaiselle mittaukselle: pysyykö se vakiona, vai muuttuuko se järjestelmällisesti tilavuuden mukana?
 
-Lasiastiasarjassa valitse pystyakselille paine $p$ ja vaaka-akselille kelvinlämpötila $T$, ja aloita vaaka-akseli nollasta, jotta näet, osuuko suoran jatke origoon. Saman voi tutkia celsiusasteikolla jatkamalla suoraa nollapaineeseen. Tapa on esitetty luvussa [[apua:fy3-13|Absoluuttisen nollapisteen määrittäminen]].
+Lasiastiasarjassa valitse pystyakselille paine $p$ ja vaaka-akselille kelvinlämpötila $T$, ja aloita vaaka-akseli nollasta, jotta näet, osuuko suoran jatke origoon. Saman voi tutkia celsiusasteikolla jatkamalla suoraa nollapaineeseen. [[apua:fy3-13|Absoluuttisen nollapisteen määrittäminen]]
 
 **Jos ruiskusarjan suora ei kulje origon kautta.** Syitä on kaksi tavallista, ja ne erottaa toisistaan vakiotermin etumerkistä.
 
@@ -224,7 +224,7 @@ Kirjoita työstä työselostus FY10:n työselostuspohjalla ja käy läpi sen kai
 
 Kumpikin mittaussarja tutki vain kahta tilanmuuttujaa kerrallaan. Ideaalikaasun mallissa kaikki kolme yhdistyvät: kun kaasun määrä pysyy samana, suure $\dfrac{pV}{T}$ on vakio, joka on tilanyhtälön mukaan $nR$.
 
-Tee ruiskusarja uudelleen toisessa lämpötilassa, esimerkiksi niin, että ruiskun ilmaa sisältävä osa on lämpimässä vesihauteessa ja paineanturi pysyy kuivana. Vertaa kahden lämpötilan suorien kulmakertoimia: mitä mallin mukaan pitäisi tapahtua, ja tapahtuiko niin? Laske suure $\dfrac{pV}{T}$ kummankin sarjan mittauksille. Pysyykö se samana epävarmuuksien rajoissa? Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Mikä mittausjärjestelyssäsi rajoittaa sitä, kuinka hyvin voit testata yhdistettyä mallia?
+Tee ruiskusarja uudelleen toisessa lämpötilassa, esimerkiksi niin, että ruiskun ilmaa sisältävä osa on lämpimässä vesihauteessa ja paineanturi pysyy kuivana. Vertaa kahden lämpötilan suorien kulmakertoimia: mitä mallin mukaan pitäisi tapahtua, ja tapahtuiko niin? Laske suure $\dfrac{pV}{T}$ kummankin ruiskusarjan mittauksille. Pysyykö se samana epävarmuuksien rajoissa? Päällekkäiset epävarmuusvälit tarkoittavat, että tulokset ovat sopusoinnussa, eivät sitä, että ne on todistettu samoiksi. Mikä mittausjärjestelyssäsi rajoittaa sitä, kuinka hyvin voit testata yhdistettyä mallia?
 
 ::: tuki OO
 **Vihjeitä.** Mallin mukaan ruiskusarjan kulmakerroin on $pV = nRT$, joten se on suoraan verrannollinen kelvinlämpötilaan, kun kaasun määrä on sama. Jos täytät ruiskun uudelleen eri lämpötilassa, kaasun määrä voi muuttua. Jos käytät samaa ilmaa, liitä ruisku anturiin ennen lämmittämistä ja tarkista, ettei mikään vuoda. Anna ilman lämmetä hauteen lämpötilaan ennen ensimmäistä lukemaa. Letkussa ja anturissa oleva ilma ei ole hauteessa, joten pidä letku lyhyenä. Suhteen $\dfrac{pV}{T}$ suhteellinen epävarmuus on paineen, tilavuuden ja lämpötilan suhteellisten epävarmuuksien summa. Kun tunnet suureen $nR$, voit laskea myös ruiskuun suljetun ilman ainemäärän $n$, kun $R = 8{,}31\,\tfrac{\text{J}}{\text{mol} \cdot \text{K}}$.
