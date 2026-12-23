@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 952044414f4ce9e3
+CONTENT-HASH: 0bb1f00c2b501591
 
 ## Blocking
 
 ## Polish
-- [Minor] content/en/FY3/fy3-1/lesson.md:99 (carried, unchanged) — "The factor is the same number" has no clear referent in a long paragraph — start a new paragraph: "The value of $g$ is the same number as ...".
+
 
 ## Checked
-- Delta, own captures of the built preview: #virhe at 360, 390 and 1280 px, before and after answering with the correct choice.
-- Feedback's two-row aligned display renders, aligned at = and ≈, inside its card; no clipping, no horizontal overflow, no raw TeX.
-- Changed picture fy3-1-scene: scene figure at 390 px; both panels intact and legible, nothing clipped.
+- Captures at the earlier version of this delta: exp-exp-1-390-1, lab-1280, stage-tutki-390-1 (new experiment sentence, G arrow, ruler, bars unclipped).
+- After the 70 N to 20 N edit: own 390 px Playwright capture of the opened How-to block in preview/en.
+- Delta only; packet text predates this last edit, compared with git diff.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

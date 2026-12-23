@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b9f480672db9f251
+CONTENT-HASH: 356d639fdb5aeebf
 
 ## Blocking
+None.
 
 ## Polish
+None.
 
 ## Checked
-- Delta: the tolerance of fy3-16-L3-05 (0.03 to 0.02) and its comment in answers.py.
-- Recomputed: 54 000 kg · (4190·12 + 334 000 + 2100·5.0) J/kg / 36 000 s = 592.2 kW.
-- 2 % of 590 kW accepts 578–602 kW, so both the rounded 590 and the unrounded 592 kW pass.
-- All 21 numeric answers agree with answers.py within tolerance. Hash the same at the start and the end.
+- L1-09 Principle: the removed clause was a non sequitur (the hob as the source is not a reason for conservation); the remaining reason for Q = rm is complete and right.
+- L1-09 recomputed: 2260 kJ/kg · 0.30 kg = 678 kJ, given as 680 kJ; the ratio to warming from 0 to 100 °C is 5.4 ("more than five times").
+- No other line of L1-09 refers to the removed clause; the other tasks that state conservation use it in their energy balance.
+- The hash was the same at the start and the end.

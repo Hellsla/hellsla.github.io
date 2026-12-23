@@ -424,7 +424,7 @@ $s = \dfrac{126\,300\,\text{J}}{0{,}400\,\text{kg}} \approx 316\,000\,\tfrac{\te
 
 - Sulamisen aikana $0\,{}^\circ\text{C}$:n seos sai lämpöä myös $21\,{}^\circ\text{C}$:n huoneilmasta. Sulamiseen kului siis enemmän energiaa kuin $P\,\Delta t$, joten sulaminen loppui aiemmin ja tulos jää liian pieneksi.
 - Lämpenemisvaiheessa osa vastuksen energiasta lämmitti astiaa ja vastusta. Lisäksi yli $21\,{}^\circ\text{C}$:n vesi luovutti lämpöä huoneeseen. Vesi lämpeni siksi hitaammin kuin vastuksen teho edellyttäisi, ja kulmakertoimesta saatu teho on todellista pienempi.
-- Jos murskatussa jäässä oli sulamisvettä, jäätä oli vähemmän kuin punnittiin, ja tulos jää liian pieneksi. Koska virhelähteet vaikuttavat samaan suuntaan, ne sopivat havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Tulosta parantaisivat esimerkiksi astian kansi, jään kuivaaminen ennen punnitusta ja mittaus, jossa lämpötila vaihtelee yhtä paljon huoneen lämpötilan ala- ja yläpuolella.
+- Jos murskatussa jäässä oli sulamisvettä, jäätä oli vähemmän kuin punnittiin, ja tulos jää liian pieneksi. Koska virhelähteet vaikuttavat samaan suuntaan, ne sopivat havaittuun eroon. Mittaus on hyvä määritys muutaman prosentin tarkkuudella. Tulosta parantaisivat esimerkiksi astian kansi, astian parempi eristäminen ja jään kuivaaminen ennen punnitusta.
 
 ### Yleisiä virheitä
 - Kohdassa c käytetään vain jään tai vain alkuperäisen veden massaa, vaikka lämpenemisvaiheessa lämpenee koko $0{,}500\,\text{kg}$ vettä.

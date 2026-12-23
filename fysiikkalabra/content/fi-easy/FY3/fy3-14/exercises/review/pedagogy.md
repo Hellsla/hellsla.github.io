@@ -1,13 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: c1bf63e12f9d67a3
+CONTENT-HASH: 9446195e2a02ac55
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- Delta (fy3-14-L3-05): the further split rows are algebraically equivalent to the previous ones; the continuation row starts with a multiplication dot and follows clearly.
-- Words and values unchanged; narrower rows help phone reading.
-- Captures not opened (formula line breaks only).
+- Delta: every changed principle line names insulation and conservation of energy, and the following sentences still give the heat balance or the comparison a student needs.
+- Task data, levels and answers unchanged; captures not opened (wording only).

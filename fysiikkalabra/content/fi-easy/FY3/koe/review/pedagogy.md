@@ -1,21 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 4a2d1e2b71a82d1e
+CONTENT-HASH: 300c4b8e0221adf3
 
 ## Blocking
-None.
+None. The previous item (fy3-k6 e) is fixed: the impossible temperature-symmetry suggestion is gone from the conclusion criterion and the model answer, replaced by better insulation of the container. A thicker or better-insulated polystyrene container, like a lid or drying the ice, is a workable improvement that reduces the heat leak from the room.
 
 ## Polish
-- content/fi-easy/FY3/koe/tasks.json fy3-k5 c — by coincidence rho g h and p1 - rho g h are both 325 kPa, so a student who only computes the hydrostatic pressure gets the answer box right — use h = 30,0 m (and recompute the solution).
-- content/fi-easy/FY3/koe/tasks.json fy3-k6 d — tolerance 0.06 accepts the table value 333 kJ/kg, which part e prints — use 0.05.
-- content/fi-easy/FY3/koe/solutions.md fy3-k7 b and e Kaava — Q_1, Q_P and Q_iv appear without being named in words; name them once.
-- content/fi-easy/FY3/koe/tasks.json fy3-k7 e — "Kun kevyttä polttoöljyä palaa" is clumsy — "Kun kevyttä polttoöljyä poltetaan".
+- tasks.json and solutions.md fy3-k7 e: "pahimmassakin tapauksessa" overclaims. At a 35 % plant the pump emits about 324 kg, more than the oil boiler's 296 kg; say "with these figures".
+- tasks.json fy3-k5 c: rho g h and p1 - rho g h both round to 325 kPa, so the answer box accepts a student who stops at the hydrostatic pressure; h = 30,0 m would avoid it.
+- tasks.json fy3-k6 d: tolerance 0.09 accepts the data-book 333 kJ/kg printed in part e; 0.05 would not.
+- solutions.md fy3-k6 e: the conclusion and improvements sit inside the third error-source bullet; give them their own paragraph.
+- solutions.md fy3-k7 b: Q_P and Q_iv are not named in words; name them once.
 
 ## Checked
-- Structure: 10 x 2 p, 2 of 4 tasks of 15 p, 1 of 2 of 20 p; part points and rubric points sum correctly.
-- Tasks connect several chapters and rise in demand; prompts name no formula in the demanding parts.
-- Osa 1 distractors are real errors; each Perustelu explains the tempting wrong option.
-- Source data suffice (constants, tables, figure descriptions); invented data are marked.
-- Rubrics are specific and score reasoning; common mistakes are real.
-- Solutions are followable; variety: data/graph, gas, heat and efficiency, pipe, experiment, societal judgement.
-- Plain Finnish is readable; workload fits 120 minutes.
-- Page captures were not available; judged from the packet.
+- Read in full in this language: every text field of tasks.json (through a flattened dump: intro, sections, ten choice items, k2-k7 with rubrics) and all of solutions.md (with SVG drawing code reduced to the descriptions and labels).
+- git diff against HEAD for tasks.json and solutions.md: only the k6 e improvement wording changed.
+- Osa 1 distractors are real errors; Osa 2 and Osa 3 rise in demand, give the needed data and end in interpretation or evaluation; workload fits 120 minutes.
+- Not read: answers.py and figures.py source (packet shows answers.py output only). No captures or rendered page opened.

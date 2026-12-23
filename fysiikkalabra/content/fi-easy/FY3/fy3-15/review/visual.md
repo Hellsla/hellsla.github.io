@@ -1,11 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 78203f3f1e46374a
+CONTENT-HASH: 99b30cf17da74042
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- batch delta review: fig-1..5-390, fig-row-1280, stage-sovella-390, open-tarkista-1280. The opened 'virhe' card is in no capture: its shortened choice and feedback were read from the diff.
+- intro-1280, stage-herata-390, stage-ennusta-390-1/2, open-tarkista-1280-*, stage-tutki-390-*: new learning goal fits.
+- The changed model answer stays hidden until answered: judged from the diff.
+- Delta review; hash run at start and end, unchanged.
+
+## Scores
+illustrations 5 · typography 5 · Finnish 5 · accessibility 5

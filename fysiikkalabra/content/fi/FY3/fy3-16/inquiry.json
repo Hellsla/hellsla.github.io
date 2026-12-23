@@ -16,8 +16,8 @@
       "id": "hook",
       "stage": "herata",
       "type": "hook",
-      "text": "Retkellä kylmälaukussa on jääpussi ja juomapulloja. Ulkona on helle, ja laukun seinät päästävät sisään vähän lämpöä koko ajan. Muutaman tunnin ajan juomat ovat jääkylmiä. Sitten jäästä ei ole enää jäljellä muuta kuin vettä, ja parin tunnin kuluttua juomat eivät ole enää kylmiä.",
-      "question": "Alussa seinän läpi tulee koko ajan sama teho. Miksi juomat pysyvät kylminä tuntikausia mutta lämpenevät sitten nopeasti?"
+      "text": "Retkellä kylmälaukussa on jääpussi ja juomapulloja. Ulkona on helle, ja laukun seinät päästävät sisään vähän lämpöä koko ajan.",
+      "question": "Mihin seinien läpi tuleva energia kuluu, ja miten se näkyy laukun lämpötilassa?"
     },
     {
       "id": "pr-teho",
@@ -116,7 +116,7 @@
         "mistakes": [
           {
             "value": 92.5,
-            "feedback": "Tämä on teho kertaa tunnit, $25 \\cdot 3{,}7$. Energia saadaan watteina ja sekunteina, joten tunnit on muutettava sekunneiksi kertomalla luvulla 3600, ja joulet muutetaan kilojouleiksi."
+            "feedback": "Tämä on teho kertaa tunnit, $25 \\cdot 3{,}7$. Energia saadaan jouleina, kun watit kerrotaan sekunneilla, joten tunnit on muutettava sekunneiksi kertomalla luvulla 3600, ja joulet muutetaan kilojouleiksi."
           },
           {
             "value": 5.55,
@@ -217,7 +217,7 @@
       "stage": "selita",
       "type": "reflect",
       "title": "Palaa ennusteisiisi",
-      "prompt": "Vertaa ennusteitasi kuvaajaan ja taulukoihin. Palaa sitten alun kysymykseen: miksi juomat pysyvät kylminä tuntikausia mutta lämpenevät sitten nopeasti, vaikka seinän läpi tulee alussa koko ajan sama teho? Missä vaiheessa energia kuluu olomuodon muutokseen ja missä lämpötilan nostamiseen? Ennusteessa 2 taulukko ei vain vahvista oikeaa vastausta vaan hylkää myös houkuttelevan mallin \"aika lyhenee yhtä monta prosenttia kuin ero kasvaa\": mitä tulolle $Pt$ tapahtuu, ja miksi aika on kääntäen verrannollinen tehoon?",
+      "prompt": "Vertaa ennusteitasi kuvaajaan ja taulukoihin. Palaa sitten alun kysymykseen: mihin seinien läpi tuleva energia kuluu, ja miten se näkyy laukun lämpötilassa? Missä vaiheessa energia kuluu olomuodon muutokseen ja missä lämpötilan nostamiseen? Ennusteessa 2 taulukko ei vain vahvista oikeaa vastausta vaan hylkää myös houkuttelevan mallin \"aika lyhenee yhtä monta prosenttia kuin ero kasvaa\": mitä tulolle $Pt$ tapahtuu, ja miksi aika on kääntäen verrannollinen tehoon?",
       "predictions": [
         "pred-1",
         "pred-2"
@@ -350,26 +350,26 @@
       "stage": "tarkista",
       "type": "numeric",
       "title": "3. Kaksi energian kohdetta",
-      "prompt": "Pakastimesta otettu $0{,}60\\,\\text{kg}$:n jääpussi on $-10\\,{}^\\circ\\text{C}$:ssa. Kuinka paljon energiaa tarvitaan, jotta jää lämpenee $0\\,{}^\\circ\\text{C}$:seen ja sulaa kokonaan vedeksi, jonka lämpötila on $0\\,{}^\\circ\\text{C}$? Jään ominaislämpökapasiteetti on $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Vastaa kilojouleina.",
-      "answer": 210,
+      "prompt": "Pakastimesta otettu $0{,}60\\,\\text{kg}$:n jääpussi on $-18\\,{}^\\circ\\text{C}$:ssa. Kuinka paljon energiaa tarvitaan, jotta jää lämpenee $0\\,{}^\\circ\\text{C}$:seen ja sulaa kokonaan vedeksi, jonka lämpötila on $0\\,{}^\\circ\\text{C}$? Jään ominaislämpökapasiteetti on $2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$. Vastaa kilojouleina.",
+      "answer": 223,
       "unit": "kJ",
       "tolerance": 0.02,
       "hints": [
         "Energialla on kaksi kohdetta, jotka tulevat peräkkäin: lämpeneminen ja sulaminen.",
         "Lämpeneminen on $Q_1 = cm\\Delta T$ ja sulaminen $Q_2 = sm$ ($s = 334\\,\\text{kJ/kg}$). Kokonaisenergia on $Q_1 + Q_2$.",
-        "$Q_1 = 2100 \\cdot 0{,}60 \\cdot 10\\,\\text{J} = 12{,}6\\,\\text{kJ}$ ja $Q_2 = 334 \\cdot 0{,}60\\,\\text{kJ} \\approx 200\\,\\text{kJ}$."
+        "$Q_1 = 2100 \\cdot 0{,}60 \\cdot 18\\,\\text{J} = 22{,}7\\,\\text{kJ}$ ja $Q_2 = 334 \\cdot 0{,}60\\,\\text{kJ} \\approx 200\\,\\text{kJ}$."
       ],
       "mistakes": [
         {
           "value": 200,
-          "feedback": "Laskit vain sulamisen. Jää on aluksi $-10\\,{}^\\circ\\text{C}$:ssa, ja sen täytyy ensin lämmetä $0\\,{}^\\circ\\text{C}$:seen, mikä vie energiaa $cm\\Delta T$."
+          "feedback": "Laskit vain sulamisen. Jää on aluksi $-18\\,{}^\\circ\\text{C}$:ssa, ja sen täytyy ensin lämmetä $0\\,{}^\\circ\\text{C}$:seen, mikä vie energiaa $cm\\Delta T$."
         },
         {
-          "value": 12.6,
+          "value": 22.7,
           "feedback": "Laskit vain jään lämpenemisen. Sen jälkeen jää vielä sulaa, ja sulaminen vaatii paljon enemmän energiaa: $sm$."
         }
       ],
-      "solution": "**Annettu:** jää $m = 0{,}60\\,\\text{kg}$, $T_\\text{alku} = -10\\,{}^\\circ\\text{C}$, loppu vesi $0\\,{}^\\circ\\text{C}$; $c_\\text{jää} = 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$; taulukosta $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Kysytty:** jään lämmittämiseen ja sulattamiseen tarvittava energia $Q$ kilojouleina\n\n**Periaate:** Energialla on kaksi peräkkäistä kohdetta. Ensin jää lämpenee $-10\\,{}^\\circ\\text{C}$:sta sulamispisteeseen $0\\,{}^\\circ\\text{C}$ ($c\\,m\\,\\Delta T$), ja vasta sitten se sulaa $0\\,{}^\\circ\\text{C}$:ssa, jolloin lämpötila ei muutu ($s\\,m$). Kokonaisenergia on näiden summa.\n\n**Kaava:** $Q = Q_1 + Q_2 = c_\\text{jää}\\,m\\,\\Delta T + s\\,m$\n\n**Muunnokset:** $\\Delta T = 0\\,{}^\\circ\\text{C} - (-10\\,{}^\\circ\\text{C}) = 10\\,\\text{K}$, sama kelvineinä. $s = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ ja lopuksi $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:** $$\\begin{aligned} Q &= 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}60\\,\\text{kg} \\cdot 10\\,\\text{K} \\\\ &+ 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0{,}60\\,\\text{kg} \\\\ &= 12\\,600\\,\\text{J} + 200\\,400\\,\\text{J} \\\\ &= 213\\,000\\,\\text{J} \\\\ &= 213\\,\\text{kJ} \\end{aligned}$$\n\n**Vastaus:** $210\\,\\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}60\\,\\text{kg}$.\n\n**Järkevyys:** Sulaminen vie $\\tfrac{200{,}4}{213} \\approx 94\\,\\%$ energiasta, koska $s$ on paljon suurempi kuin $c\\,\\Delta T = 21\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Arvio: $0{,}6 \\cdot 350\\,\\text{kJ} \\approx 210\\,\\text{kJ}$. Pelkkä sulaminen antaisi $200\\,\\text{kJ}$ ja pelkkä lämpeneminen $12{,}6\\,\\text{kJ}$, joten kumpikin yksin on liian pieni."
+      "solution": "**Annettu:** jää $m = 0{,}60\\,\\text{kg}$, $T_\\text{alku} = -18\\,{}^\\circ\\text{C}$, loppu vesi $0\\,{}^\\circ\\text{C}$; $c_\\text{jää} = 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}}$; taulukosta $s = 334\\,\\tfrac{\\text{kJ}}{\\text{kg}}$\n\n**Kysytty:** jään lämmittämiseen ja sulattamiseen tarvittava energia $Q$ kilojouleina\n\n**Periaate:** Energialla on kaksi peräkkäistä kohdetta. Ensin jää lämpenee $-18\\,{}^\\circ\\text{C}$:sta sulamispisteeseen $0\\,{}^\\circ\\text{C}$ ($c\\,m\\,\\Delta T$), ja vasta sitten se sulaa $0\\,{}^\\circ\\text{C}$:ssa, jolloin lämpötila ei muutu ($s\\,m$). Kokonaisenergia on näiden summa.\n\n**Kaava:** $Q = Q_1 + Q_2 = c_\\text{jää}\\,m\\,\\Delta T + s\\,m$\n\n**Muunnokset:** $\\Delta T = 0\\,{}^\\circ\\text{C} - (-18\\,{}^\\circ\\text{C}) = 18\\,\\text{K}$, sama kelvineinä. $s = 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}}$ ja lopuksi $1\\,\\text{kJ} = 1000\\,\\text{J}$.\n\n**Sijoitus:** $$\\begin{aligned} Q &= 2100\\,\\tfrac{\\text{J}}{\\text{kg}\\cdot\\text{K}} \\cdot 0{,}60\\,\\text{kg} \\cdot 18\\,\\text{K} \\\\ &+ 334\\,000\\,\\tfrac{\\text{J}}{\\text{kg}} \\cdot 0{,}60\\,\\text{kg} \\\\ &= 22\\,680\\,\\text{J} + 200\\,400\\,\\text{J} \\\\ &= 223\\,080\\,\\text{J} \\\\ &\\approx 223\\,\\text{kJ} \\end{aligned}$$\n\n**Vastaus:** $220\\,\\text{kJ}$, kaksi merkitsevää numeroa kuten massassa $0{,}60\\,\\text{kg}$.\n\n**Järkevyys:** Sulaminen vie $\\tfrac{200{,}4}{223} \\approx 90\\,\\%$ energiasta, koska $s$ on paljon suurempi kuin $c\\,\\Delta T \\approx 38\\,\\tfrac{\\text{kJ}}{\\text{kg}}$. Arvio: $0{,}6 \\cdot 370\\,\\text{kJ} \\approx 220\\,\\text{kJ}$. Pelkkä sulaminen antaisi $200\\,\\text{kJ}$ ja pelkkä lämpeneminen $22{,}7\\,\\text{kJ}$, joten kumpikin yksin on liian pieni."
     },
     {
       "id": "check-3",

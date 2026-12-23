@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: b35c237ad1799d23
+CONTENT-HASH: dddee7e133db666d
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Full review. Recomputed: n(He) 0,2075 mol (4,82, 3,32); R 8,30 (121,7, 8302, 0,0083); N = 50; balloon 2645 ≈ 2640 kg (9870, 2,64); check-2 3,0 (2,25, 1,69); example 0,2073 mol and 0,83 g; exit 0,601 mol.
-- pV = nRT carries its conditions (ideal gas, kelvins); the simulation's limits as a two-dimensional model are stated.
-- Figures viewed: equal n for equal p, V, T; 2N, 2T and V/2 each give 2p. Simulation run for 40 s in six states: measured/predicted pressure 1,05/1, 2,00/2, 1,97/2, 1,00/1, 3,03/3, 2,03/2, so the measured pressure follows NT/V within its scatter.
-- While the average settles, pMeasured is absent and a row is refused; after settling a row is recorded. No false pressure can enter the table.
-- Experiment 1 locks T = 300 K and V, experiment 2 T = 600 K and V, so N alone varies.
-- test_sims passes.
+- Delta review: the diff, read in the context of lesson.md (text of all sections). inquiry.json, exit-ticket.json and the simulation were not reopened: the diff does not touch them.
+- Changed sentence: "yksiköineen" to "yksikköineen", a spelling fix; the substitution under it is unchanged and right.
+- Hero picture opened: two balloons of equal size, the helium one against the ceiling with its string hanging, the air one resting on the floor. Agrees with the opening question, the aria-label and the theory.
+- Recomputed: m/M 0,2075, 0,2064, 0,2076 and 0,2068 mol, mean 0,2071 mol; R = 8,32 ≈ 8,3 J/(mol·K); example n = 0,2073 ≈ 0,21 mol, m = 0,829 ≈ 0,83 g. All as printed.
 - Hash the same at the start and the end.

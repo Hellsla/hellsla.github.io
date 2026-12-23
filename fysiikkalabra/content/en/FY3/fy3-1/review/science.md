@@ -1,17 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 248b885cecfb55d6
+CONTENT-HASH: 0bb1f00c2b501591
 
 ## Blocking
 None.
 
 ## Polish
-1. The chart title in the simulation still reads "Same mass, weight in different places", so it states part of what the removed note gave away before the prediction. The physics is right.
+- inquiry.json:107 — "a force meter measures it regardless of what is under the meter" holds when the meter is held still — add that (repeated from the previous report).
 
 ## Checked
-- Weights recomputed: 1177.2 N and 445.2 N; 98.1, 294 and 248 N; 72.7 N; mistake values 19.4, 118 and 7.41.
-- Free-fall acceleration from the graph 8.8 m/s² (mistakes 0.114 and 44.9); spring extension 4.5 cm; exit ticket 130 N and 780 N.
-- Both graphs are to scale by their coordinates.
-- Experiments: one varies the mass with the body fixed, the other the body with the mass fixed; simState gives the measured keys.
-- Simulation run on the English page: G = 98.1 N at 10 kg on Earth, bars 16.2, 37.1, 98.1 and 248 N; the body menu is in English with unchanged values; no page errors; the readout no longer says that the mass is the same.
-- The regenerated packet differs from the first version in one prerequisite line only (a bracket removed); no physics is affected.
-- Limit: figure captures were not viewed.
+- Delta review: read the packet, the changed `howto` and exp-1 `intro` with their neighbours, the formula section and most of sim.js. The rest of the lesson was not reread, and its unchanged exercises and checks were not recomputed.
+- The lesson was edited during this review: the packet's version said 70 N in `howto`, which was wrong; the version judged here says 20 N. That number is the only difference between the two (git diff), so the review was redone for it alone.
+- "Below 20 N not to scale" is right: only the 3 px floor (sim.js:112) breaks the proportion, at 3 · 750 N/110 = 20.5 N. Drawn lengths in the browser: 16.2 N → 3.00 px (floor), 22.3 N → 3.26 px, 37.1 N → 5.44 px, 98.1 N → 14.39 px, 744 N → 109.12 px; from 22.3 N up all 0.1467 px/N.
+- Simulation run on the built Finnish page (its sim.js is identical to the lesson's; the languages share it) at 12 settings, 1–30 kg on all four bodies: G = mg right at all of them.
+- "The bar height does not change": true; bars stay 14.4, 32.9, 87.0 and 220 px at every mass, because the scale is m · 24.8 m/s².
+- "Read the weight above the bar": each bar has its value above it (98.1 N at 10 kg on Earth in the capture).
+- exp-1 still locks the body, varies the mass and records G; 10, 20 and 30 kg lie on the slider.
+- Force meter figure's new alt text (G on the left, 2G on the right, twice as long) agrees with the figure.
+- Hash the same before and after writing this final version.

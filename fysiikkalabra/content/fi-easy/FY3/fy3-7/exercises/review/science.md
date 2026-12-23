@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: c3e81eb50e13e7d3
+CONTENT-HASH: 3bfedce3d4f7eae0
 
 ## Blocking
 None.
@@ -8,8 +8,11 @@ None.
 None.
 
 ## Checked
-- Delta: constants added to the texts (s = 334 kJ/kg, r = 2260 kJ/kg, c = 4190 J/(kg·K)), and approved text and drawings.
-- Recomputed with exactly these: 401 kJ, 0.904 MJ, 15.0 MJ, 67.8 kJ, 0.602 kg, 9.42 min, 279 kJ, 35.9 kg, 0.938 MJ, 0.398 kg, 9.68 °C, 27.0 K and 23.5 g. All are inside the tolerances.
-- No added constant gives away the quantity asked for.
-- The option graphs of L1-06 were judged from their code: exactly one shows a constant temperature during melting.
-- The hash was the same at the start and the end.
+- Delta review: read the diff and the changed solutions in their context, not the whole set again.
+- The three changed principles (hotplate, juice and ice, milk and steam) now give the absence of losses as the reason why the heat given out equals the heat received, or why Pt = rm; none makes conservation depend on it.
+- Recomputed for those tasks: 9.42 min; 36 662.5 J against 20 040 J and 9.68 °C; 23.5 g and 0.386 kg.
+- Cooling rate: the rows are now in °C and the rate in K/min: 7.6 K : 2 min = 3.8 K/min, 4.2 : 3.8 = 1.1 min, duration 27.7 min.
+- Melting curve: the line starts at (0 kJ; −16 °C), so "on the vertical axis at 0 kJ" is right; c = 20 kJ / (0.60 kg · 16 K) = 2083 J/(kg·K).
+- L2-08: the new sentence is right: the order is tea 84 kJ, ice 167 kJ, pan 201 kJ, boiling water 226 kJ, so warming and changes of state alternate.
+- Solutions searched for "energy is conserved" (energia säilyy): the one place left states it without a condition.
+- Hash the same at the start and the end.

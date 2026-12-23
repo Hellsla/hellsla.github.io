@@ -1,12 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: c15b926a6e158e7d
+CONTENT-HASH: 423dab7b6462dbbf
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] theory-390, Ydinajatus, first paragraph — the recap and the apparatus description run together as one long paragraph — add a paragraph break before "Suljettu jäykkä astia".
-- [Minor] lesson.md, new closing paragraph — "arvion absoluuttiselle nollapisteelle" is unidiomatic — "arvion absoluuttisesta nollapisteestä".
+- [Minor] inquiry.json — "ääriviiva" means an outline ("Kelpaako suora ääriviivaksi?", "kaksi ääriviivaa"; unchanged text) — use "äärisuora" or "jyrkin ja loivin suora".
+- [Minor] stage-tutki-390-3, "Kuinka tarkka tulos on?" figure (unchanged) — the enlarge button covers "suora" in the label "jyrkin suora"; "jyrkin" and the paragraph still identify the line — move the label left.
 
 ## Checked
-- batch delta review: fig-1..4, 6..8-390, fig-row-1280, stage-selita-390, stage-sovella-390, open-tarkista-1280 (new choices wrap cleanly). The opened 'virhe' card is in no capture: its shortened choice and feedback were read from the diff.
+- Delta: top-390, intro-1280, stage-herata-390, stage-selita-390-1, fig-1-390, fig-row-1280, stage-tutki-390-1..4.
+- The changed worked solution and s1/s2 aria-label were read from the diff.
+- Contact sheets were not opened.
+
+## Scores
+illustrations 4 · typography 5 · Finnish 4 · accessibility 4

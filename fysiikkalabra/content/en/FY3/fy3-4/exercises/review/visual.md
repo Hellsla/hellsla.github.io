@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: bd8f060baa444898
+CONTENT-HASH: d0ba1c7f31edd84a
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
+
 
 ## Checked
-- open-exercises-L2-1280-6, -7, -8: manometer drawing and solution (5-17), 5-18 graph.
-- English labels fit; nothing clipped.
-- The reworded wrong-option feedback is not open in any capture; judged from the diff.
+- open-exercises-L2-1280 parts (scaled montage): vessel table with swapped volumes renders and matches the solution text (2.4 l : 0.8 l = 3).
+- figures.json translation change not traced to a particular capture.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 5

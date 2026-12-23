@@ -380,7 +380,7 @@ The real cooling power needed is greater than the calculated one, because additi
 ## fy3-16-L1-09
 **Given:** mass of the water $m = 0.30\,\text{kg}$, temperature $100\,{}^\circ\text{C}$; from the table (MAFY table, changes of state, water) $r = 2260\,\text{kJ/kg}$
 **Find:** the heat $Q$ taken by the vaporisation, in kilojoules
-**Principle:** The water is already at the boiling point, so its temperature does not change and all the heat goes into the change of state. The specific latent heat of vaporisation $r$ tells how much heat is needed to vaporise one kilogram. The heat is taken from the hob, so energy is conserved.
+**Principle:** The water is already at the boiling point, so its temperature does not change and all the heat goes into the change of state. The specific latent heat of vaporisation $r$ tells how much heat is needed to vaporise one kilogram. The heat is taken from the hob.
 **Formula:** $Q = rm$
 **Conversions:** Not needed: $r$ is in $\text{kJ/kg}$ and the mass in kilograms, so the result comes out directly in kilojoules.
 **Substitution:** $Q = 2260\,\dfrac{\text{kJ}}{\text{kg}} \cdot 0.30\,\text{kg} = 678\,\text{kJ}$
@@ -402,7 +402,7 @@ $$
 **Conversions:** A change in temperature is equal in degrees Celsius and in kelvins, $\Delta T = 40\,\text{K}$. Power in $\text{W}$ times time in $\text{s}$ is in joules, so no other conversions are needed.
 **Substitution:** $c = \dfrac{400\,\text{W} \cdot 180\,\text{s}}{2.0\,\text{kg} \cdot 40\,\text{K}} = \dfrac{72\,000\,\text{J}}{80\,\text{kg}\cdot\text{K}} = 900\,\dfrac{\text{J}}{\text{kg}\cdot\text{K}}$
 **Answer:** $c \approx 900\,\text{J/(kg}\cdot\text{K)}$, two significant figures as in the mass $2.0\,\text{kg}$.
-**Reasonableness:** The value is typical of a metal and equals the specific heat capacity of aluminium, $900\,\text{J/(kg}\cdot\text{K)}$. It is much smaller than that of water, $4190\,\text{J/(kg}\cdot\text{K)}$, as it is for metals. The assumption of no losses makes the true value slightly smaller.
+**Reasonableness:** The value is typical of a metal and equals the specific heat capacity of aluminium, $900\,\text{J/(kg}\cdot\text{K)}$. It is much smaller than that of water, $4190\,\text{J/(kg}\cdot\text{K)}$, as it is for metals. Because losses are neglected, the true value is slightly smaller than the calculated one.
 
 ## fy3-16-L2-10
 **Given:** mass of the ice $m = 0.60\,\text{kg}$, initial temperature $-16\,{}^\circ\text{C}$, transferred power $P = 25\,\text{W}$; reading from the graph, melting all the ice needs an energy $Q$

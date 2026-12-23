@@ -4,7 +4,7 @@
   "learn": [
     "calculate the efficiency of an energy production chain as the product of the efficiencies of its steps.",
     "identify the biggest energy loss of a condensing power plant.",
-    "explain why the overall efficiency rises in combined heat and power production but less electricity is produced."
+    "compare combined heat and power production with electricity production alone using electric power and overall efficiency."
   ],
   "prior": [
     "Efficiency $\\eta = W/Q_1$ and the energy balance of a heat engine $Q_1 = W + Q_2$ (chapter Work done by a gas and the heat engine)",

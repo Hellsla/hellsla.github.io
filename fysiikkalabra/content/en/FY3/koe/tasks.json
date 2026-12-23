@@ -1,5 +1,5 @@
 {
- "intro": "The exam covers the whole module: force as a measure of interaction and work, the thermodynamic system and temperature, pressure and hydrostatic pressure, internal energy and heat, the warming of matter and changes of state, thermal expansion, gas processes and the equation of state of an ideal gas, heat engines and energy production, and heat transfer and climate change. The constants and material values that the tasks need are given in them. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps.",
+ "intro": "The exam covers the whole module: force as a measure of interaction and work, the thermodynamic system and temperature, pressure and hydrostatic pressure, internal energy and heat, the warming of matter and changes of state, thermal expansion, gas processes and the equation of state of an ideal gas, heat engines and energy production, and heat transfer and climate change. The constants and material values that the tasks need are given in them. In the marking the same error costs points only once: if you carry on correctly from a wrong intermediate result, you get the points for the later steps. In calculation tasks, also briefly assess whether the result is reasonable.",
  "minutes": 120,
  "max_points": 70,
  "sections": [
@@ -81,7 +81,7 @@
      "id": "d",
      "kind": "choice",
      "points": 2,
-     "text": "At what depth below the surface of a lake is the hydrostatic pressure caused by the water equal to the normal atmospheric pressure of $101\\,\\text{kPa}$?",
+     "text": "At what depth below the surface of a lake is the hydrostatic pressure caused by the water equal to the normal atmospheric pressure of $101\\,\\text{kPa}$? ($\\rho = 1000\\,\\text{kg/m}^3$, $g = 9.81\\,\\text{m/s}^2$)",
      "options": [
       "at a depth of about $1\\,\\text{m}$",
       "at a depth of about $10\\,\\text{m}$",
@@ -853,7 +853,7 @@
      "answer": {
       "value": 316,
       "unit": "kJ/kg",
-      "tolerance": 0.06
+      "tolerance": 0.09
      },
      "criteria": [
       {
@@ -897,7 +897,7 @@
       {
        "key": "conclusion",
        "points": 1,
-       "detail": "The sources of error make the result smaller in the same direction, which fits the observed difference. The measurement is a good determination to within a few per cent; it would be improved by, for example, a lid on the container, an initial temperature the same amount below and above room temperature, or drying the ice."
+       "detail": "The sources of error make the result smaller in the same direction, which fits the observed difference. The measurement is a good determination to within a few per cent; it would be improved by, for example, a lid on the container, better insulation of the container or drying the ice."
       }
      ]
     }

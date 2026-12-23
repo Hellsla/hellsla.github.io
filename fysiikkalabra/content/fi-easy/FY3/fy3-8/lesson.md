@@ -138,7 +138,7 @@ Kysytään kannen pituuden muutosta $\Delta l$ koko vuoden aikana.
 
 <!-- vaihe -->
 
-**Sijoitus.** Sijoitetaan arvot yksiköineen:
+**Sijoitus.** Sijoitetaan arvot yksikköineen:
 ```latex
 \begin{aligned}
 \Delta l &= \alpha l_0 \Delta T \\

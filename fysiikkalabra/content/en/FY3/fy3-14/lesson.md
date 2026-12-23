@@ -61,7 +61,7 @@ where $c_\text{w}$ is the specific heat capacity of water and $c_\text{i}$ that 
   <foreignObject x="290" y="5.5" width="306" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{water } 0.30\,\text{kg},\ 20\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="290" y="41.5" width="306" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\text{ice } 0.10\,\text{kg},\ {-10}\,{}^\circ\text{C}$</div></foreignObject>
   <foreignObject x="472" y="135.5" width="128" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{ice left over}$</div></foreignObject>
-  <foreignObject x="356" y="155.5" width="90" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$s\,m_\text{i}$</div></foreignObject>
+  <foreignObject x="260" y="235.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$s\,m_\text{i}$</div></foreignObject>
   <foreignObject x="472" y="295" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{warming}$</div></foreignObject>
   <foreignObject x="130" y="145.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$25.1\,\text{kJ}$</div></foreignObject>
   <foreignObject x="330" y="83.5" width="140" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$35.5\,\text{kJ}$</div></foreignObject>
@@ -212,7 +212,7 @@ A calorimeter contains $0.250\,\text{kg}$ of water at a temperature of $24.0\,{}
 
 <!-- vaihe -->
 
-**Principle.** Energy is conserved, because the calorimeter takes in no heat and no heat escapes to the surroundings: the quantity of heat given out by the water is equal to the quantity of heat taken in by the ice. The ice first warms to $0\,{}^\circ\text{C}$, then melts at a constant temperature, and finally the meltwater warms to the final temperature. So we must first check whether the heat given out by the water is enough to warm and melt all the ice. If it is, the ice melts completely and the final temperature is not below $0\,{}^\circ\text{C}$.
+**Principle.** The calorimeter takes in no heat and no heat escapes to the surroundings, so by conservation of energy the heat given out by the water equals the heat taken in by the ice. The ice first warms to $0\,{}^\circ\text{C}$, then melts at a constant temperature, and finally the meltwater warms to the final temperature. So we must first check whether the heat given out by the water is enough to warm and melt all the ice. If it is, the ice melts completely and the final temperature is not below $0\,{}^\circ\text{C}$.
 
 <!-- vaihe -->
 

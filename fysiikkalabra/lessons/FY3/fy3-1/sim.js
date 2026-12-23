@@ -2,15 +2,15 @@
 // Physics: weight G = m g, with g the acceleration of free fall (m/s²) on the chosen body.
 // Mass is the same everywhere; only the weight changes. The spring stretch and the weight arrow are proportional
 // to G, and the bar heights are proportional to G at the current mass. The spring and the arrow use one fixed scale whose full value is the
-// largest possible weight (100 kg on Jupiter, 2480 N), so they visibly change with the mass slider and with
+// 750 N, just above the largest possible weight (30 kg on Jupiter, 744 N), so they visibly change with the mass slider and with
 // the chosen body. The bar chart is scaled to the current mass (full height = m · 24,8 m/s², the Jupiter bar),
 // so the four bars always compare the bodies at a readable size; the scale is printed above the chart.
 // The stretch and the arrow in simState are the pure proportional values (stretch = G / G_FULL * maxLen,
 // arrow = G / G_FULL * ARROW_FULL, no offset); the drawing adds a fixed rest length to the spring, a 2 px
 // minimum bar height and a 3 px minimum arrow length, only so that the smallest weights stay visible. The bar chart compares the weight of the same mass on all four bodies.
-// Picture: a lab stand on the surface of the chosen body, a steel spring with a newton ruler (N, labelled every 500 N, ticks every 100 N) beside it and a red pointer
+// Picture: a lab stand on the surface of the chosen body, a steel spring with a newton ruler (N, labelled every 100 N, ticks every 25 N) beside it and a red pointer
 // that reads the weight, a steel weight (grey: the mass, same everywhere) and a red weight arrow. Red always means the weight G
-// (arrow, pointer, bars); each body has its own colour (ground, planet discs under the bars). When m or the body changes,
+// (arrow, bars); each body has its own colour (ground, planet discs under the bars). When m or the body changes,
 // the spring settles to its new stretch with a short damped oscillation (drawing only; simState holds the rest values).
 // Depth (work queue 91, drawing only): a distant horizon in the body's colour, lit surface details, the bar chart on a white card,
 // soft shadows under the stand, the ruler and the weight (the weight's shadow tightens as it comes nearer the surface), shading on
@@ -24,12 +24,12 @@ new p5((p) => {
     { c: [168, 72, 42], l: [238, 150, 100], gr: [178, 92, 58], dk: [130, 58, 36] },
     { c: [32, 96, 168], l: [130, 190, 238], gr: [92, 140, 70], dk: [62, 106, 48] },
     { c: [168, 112, 58], l: [244, 214, 160], gr: [206, 160, 104], dk: [160, 108, 64] }];
-  const RED = [200, 40, 40];                                   // the weight G: arrow, pointer and bars
+  const RED = [200, 40, 40];                                   // the weight G: arrow and bars
   const SPRING = { x: 124, top: 40, maxLen: 190 };             // spring scale on the left
   const BARS = { x: 270, y: 60, w: 300, h: 250 };              // bar chart on the right
   const RULER = { x: 24, w: 46 }, GROUND = 372, REST = 40;     // newton ruler beside the spring, surface level, unloaded spring length
   const G_MAX = 24.8;                                          // largest g
-  const G_FULL = 100 * G_MAX;                                  // full scale: 100 kg on Jupiter = 2480 N
+  const G_FULL = 750;                                          // full scale of the meter and the arrow (N); largest weight 30 kg on Jupiter = 744 N
   const ARROW_FULL = 110;                                      // arrow length (px) at full scale; fits the canvas below the block
   const still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   let sM, lM, sel, lSel, readout, shown = null, vel = 0, k = 1;
@@ -45,7 +45,7 @@ new p5((p) => {
     sel.selected('Maa');
     const l2 = p.createElement('label').parent(controls);
     lM = p.createSpan('').parent(l2);
-    sM = p.createSlider(1, 100, 10, 1).parent(l2);             // massa m (kg)
+    sM = p.createSlider(1, 30, 10, 1).parent(l2);             // massa m (kg)
     p.textFont('Arial');
     if (window.defineSimAdapter) window.defineSimAdapter({
       params: { m: { input: sM.elt, unit: 'kg' }, body: { input: sel.elt, unit: '' } },
@@ -82,7 +82,7 @@ new p5((p) => {
     const yS = SPRING.top + REST + disp;                       // lower end of the spring
     // steel weight: the mass, the same on every body (grey), size grows a little with m
     p.textSize(ts(11)); p.textStyle(p.BOLD);
-    const bs = Math.max(36 + 40 * Math.sqrt(m / 100), p.textWidth(`$${m}\\,\\text{kg}$`) + 16), bh = bs * 0.8, e = bs * 0.12;
+    const bs = Math.max(36 + 40 * Math.sqrt(m / 30), p.textWidth(`$${m}\\,\\text{kg}$`) + 16), bh = bs * 0.8, e = bs * 0.12;
     const by = yS + 8, bx = SPRING.x - bs / 2;
     p.textStyle(p.NORMAL);
     p.background(250);
@@ -109,12 +109,12 @@ new p5((p) => {
     p.textStyle(p.NORMAL);
 
     // weight arrow: length proportional to G (3 px floor only for the smallest weights), red like every weight in the picture
-    const ax = SPRING.x + bs / 2 + 12, a0 = by + 6, aLen = Math.max(3, arrow), hl = Math.min(14, aLen), hw = Math.max(3, hl / 2);
+    const ax = bx + bs - 9, a0 = by + 8, aLen = Math.max(3, arrow), hl = Math.min(14, aLen), hw = Math.max(7, hl / 2);
     p.drawingContext.shadowColor = 'rgba(0,0,0,0.25)'; p.drawingContext.shadowBlur = 4;
-    p.fill(...RED); p.noStroke(); p.rect(ax - 2.5, a0, 5, aLen - hl);
+    p.fill(...RED); p.noStroke(); p.rect(ax - 2.5, a0, 5, aLen - hl);      // G starts at the weight (teacher B 815)
     p.triangle(ax, a0 + aLen, ax - hw, a0 + aLen - hl, ax + hw, a0 + aLen - hl);
     p.drawingContext.shadowBlur = 0;
-    p.textAlign(p.LEFT, p.CENTER); p.textSize(ts(12)); p.textStyle(p.BOLD); p.text('$G$', ax + 7, a0 + aLen / 2); p.textStyle(p.NORMAL);
+    p.textAlign(p.LEFT, p.CENTER); p.textSize(ts(12)); p.textStyle(p.BOLD); p.text('$G$', ax + 16, a0 + aLen / 2); p.textStyle(p.NORMAL);
 
     drawChart(idx, m, bars, chartFull);
     drawLegend(idx);
@@ -202,16 +202,15 @@ new p5((p) => {
     p.rect(RULER.x, 34, RULER.w, 252, 3);
     c.shadowColor = 'rgba(0,0,0,0)'; c.shadowBlur = 0; c.shadowOffsetX = 0; c.shadowOffsetY = 0;
     p.noStroke(); p.fill(255, 255, 255, 200); p.rect(RULER.x + 1.5, 35.5, 2, 249, 1);            // light on the ruler's left edge
-    p.textSize(ts(9)); p.textAlign(p.RIGHT, p.CENTER);                // numbers right-aligned before the ticks, 2500 fits the ruler
-    for (let F = 0; F <= 2500; F += 100) {
-      const y = y0 + SPRING.maxLen * F / G_FULL, major = F % 500 === 0;
+    p.textSize(ts(9)); p.textAlign(p.RIGHT, p.CENTER);                // numbers right-aligned before the ticks, 750 fits the ruler
+    for (let F = 0; F <= G_FULL; F += 25) {
+      const y = y0 + SPRING.maxLen * F / G_FULL, major = F % 100 === 0;
       p.stroke(60); p.strokeWeight(major ? 1.5 : 1); p.line(x1 - (major ? 10 : 5), y, x1, y);
       if (major) { p.noStroke(); p.fill(40); p.text(`$${F}$`, x1 - 12, y); }
     }
     p.noStroke(); p.fill(40); p.text('$\\text{N}$', x1 - 12, y0 - 1.5 * ts(10));
     c.shadowColor = 'rgba(0,0,0,0.3)'; c.shadowBlur = 3; c.shadowOffsetY = 1;
-    p.stroke(...RED); p.strokeWeight(2); p.line(x1 + 6, yS, SPRING.x - 14, yS);   // pointer at the spring end reads the weight
-    p.noStroke(); p.fill(...RED); p.triangle(x1 + 1, yS, x1 + 9, yS - 5, x1 + 9, yS + 5);
+    p.stroke(31, 41, 51); p.strokeWeight(2); p.line(x1, yS, SPRING.x - 14, yS);     // pointer at the spring end reads the weight: a dark line, no head (it is not a force)
     c.shadowColor = 'rgba(0,0,0,0)'; c.shadowBlur = 0; c.shadowOffsetY = 0;
   }
 

@@ -4,7 +4,7 @@
   "learn": [
     "laskemaan energiantuotannon ketjun hyötysuhteen vaiheiden hyötysuhteiden tulona.",
     "tunnistamaan lauhdevoimalaitoksen suurimman energiahäviön.",
-    "selittämään, miksi yhteistuotannossa kokonaishyötysuhde nousee mutta sähköä saadaan vähemmän."
+    "vertaamaan yhteistuotantoa ja pelkkää sähköntuotantoa sähkötehon ja kokonaishyötysuhteen avulla."
   ],
   "prior": [
     "Hyötysuhde $\\eta = W/Q_1$ ja lämpövoimakoneen energiatase $Q_1 = W + Q_2$ (luku Kaasun tekemä työ ja lämpövoimakone)",

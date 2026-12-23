@@ -1,14 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: ad4d2c0641b050a1
+CONTENT-HASH: 69fc1947d057b221
 
 ## Blocking
 
 ## Polish
-- [Minor] inquiry.json, check 3, feedback for "Noin $590\,\text{J}$" — "voima on kohtisuorassa liikettä vastaan" reads stiffly — "voima on kohtisuorassa liikesuuntaa vastaan".
 
 ## Checked
-- Delta: fy3-2-sim-390, sim-t100-390 (Vedä runs, area fills), lab-1280, open-tarkista-1280-1.
-- The changed wrong-choice feedback is not opened in the captures: judged from source.
+- Delta: example-390-1, example-390-2 ("yksikköineen" correct; aligned Sijoitus intact).
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

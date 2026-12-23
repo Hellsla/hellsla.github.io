@@ -158,7 +158,7 @@ The power is not the same either, because power tells how fast the work is done:
 ## fy3-2-L2-05
 **Given:** from the table, the force $F$ at $s = 0.0\,\text{m}$, $1.0\,\text{m}$, $2.0\,\text{m}$, $3.0\,\text{m}$ and $4.0\,\text{m}$: $18.0\,\text{N}$, $17.2\,\text{N}$, $15.1\,\text{N}$, $11.0\,\text{N}$ and $6.0\,\text{N}$; the force is in the direction of motion
 **Find:** the work $W$ done by the force in joules over the distance $0\ldots 4.0\,\text{m}$
-**Principle:** The force changes along the way, so the work is the area under the $(s,F)$ graph. For each one-metre part the area is a trapezium whose height is the average of the force at the ends of the part, and the parts are added together.
+**Principle:** The force changes along the way, so the work is the area under the $(s,F)$ graph. For each one-metre part the area is that of a trapezium: the width of the part times the average of the forces at its ends, and the parts are added together.
 **Reading the graph:** The points of the table are thought of as joined by straight segments in the $(s,F)$ coordinate system.
 
 At the ends of the part $0\ldots 1.0\,\text{m}$ the force is $18.0\,\text{N}$ and $17.2\,\text{N}$, of the part $1.0\ldots 2.0\,\text{m}$ $17.2\,\text{N}$ and $15.1\,\text{N}$, of the part $2.0\ldots 3.0\,\text{m}$ $15.1\,\text{N}$ and $11.0\,\text{N}$, and of the part $3.0\ldots 4.0\,\text{m}$ $11.0\,\text{N}$ and $6.0\,\text{N}$. The width of each part is $\Delta s = 1.0\,\text{m}$.

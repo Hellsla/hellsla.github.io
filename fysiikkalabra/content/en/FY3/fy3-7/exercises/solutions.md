@@ -55,7 +55,7 @@ $$
 ## fy3-7-L2-01
 **Given:** $P = 2.0\,\text{kW}$, mass vaporised from boiling water $m = 0.50\,\text{kg}$, all the energy from the hotplate goes into the water; from the table $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the time $t$ in minutes
-**Principle:** The water is already boiling, so its temperature does not rise and all the energy $Pt$ from the hotplate is used for vaporisation, $Q = rm$. Energy is conserved when there are no losses, so $Pt = rm$.
+**Principle:** The water is already boiling, so its temperature does not rise and all the energy $Pt$ from the hotplate is used for vaporisation, $Q = rm$. There are no losses, so $Pt = rm$.
 **Formula:** $$\begin{aligned} E &= Pt \\
 Q &= rm \\
 E &= Q \\
@@ -137,7 +137,7 @@ Estimate: vaporisation needs a lot even for a small mass because $r$ is large, a
 ## fy3-7-L3-01
 **Given:** juice (the $c$ of water) $m_1 = 0.35\,\text{kg}$, $T_1 = 25\,{}^\circ\text{C}$; ice $m_2 = 60\,\text{g}$, $T_0 = 0\,{}^\circ\text{C}$; no heat losses; from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $s = 334\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** the final temperature $T$ when all the ice has melted
-**Principle:** Energy is conserved when no heat passes to the glass or the air: the quantity of heat the juice gives out equals the quantity used to melt the ice and warm the meltwater. The ice melts completely if the juice has enough energy: cooling to $0\,{}^\circ\text{C}$ it would give out $36\,662.5\,\text{J}$, but melting needs only $20\,040\,\text{J}$.
+**Principle:** No heat passes to the glass or the air, so the quantity of heat the juice gives out equals the quantity used to melt the ice and warm the meltwater. The ice melts completely if the juice has enough energy: cooling to $0\,{}^\circ\text{C}$ it would give out $36\,662.5\,\text{J}$, but melting needs only $20\,040\,\text{J}$.
 **Formula:** $$\begin{aligned} Q_\text{out} &= Q_\text{received} \\
 Q_\text{out} &= cm_1(T_1 - T) \\
 Q_\text{received} &= sm_2 + cm_2(T - T_0) \\
@@ -310,7 +310,7 @@ $$\begin{aligned}
 
 Solidification begins at about $3.2\,\text{min}$: the plateau is reached along the cooling line of the liquid, about $0.8\,\text{K} : 3.27\,\tfrac{\text{K}}{\text{min}} = 0.24\,\text{min}$ after the row $3\,\text{min}$.
 
-Solidification ends at about $30.9\,\text{min}$: the rows of the solid, $32\,\text{min}$ and $34\,\text{min}$, give a cooling rate of $$\begin{aligned} &(65.0\,\text{K} - 57.4\,\text{K}) : 2\,\text{min} \\ &= 3.8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$, so from the plateau temperature $69.2\,{}^\circ\text{C}$ to the temperature $65.0\,{}^\circ\text{C}$ of the row $32\,\text{min}$ takes $4.2\,\text{K} : 3.8\,\tfrac{\text{K}}{\text{min}} = 1.1\,\text{min}$.
+Solidification ends at about $30.9\,\text{min}$: the rows of the solid, $32\,\text{min}$ and $34\,\text{min}$, give a cooling rate of $$\begin{aligned} &(65.0\,{}^\circ\text{C} - 57.4\,{}^\circ\text{C}) : 2\,\text{min} \\ &= 3.8\,\tfrac{\text{K}}{\text{min}} \end{aligned}$$, so from the plateau temperature $69.2\,{}^\circ\text{C}$ to the temperature $65.0\,{}^\circ\text{C}$ of the row $32\,\text{min}$ takes $4.2\,\text{K} : 3.8\,\tfrac{\text{K}}{\text{min}} = 1.1\,\text{min}$.
 
 The duration of solidification is about $$\begin{aligned} &30.9\,\text{min} - 3.2\,\text{min} \\ &= 27.7\,\text{min} \end{aligned}$$.
 **Formula:** $$\begin{aligned} Q_\text{liquid} &= cm\Delta T \\
@@ -349,7 +349,7 @@ Comparison: if the same energy $19.9\,\text{kJ}$ cooled the liquid, the temperat
 ## fy3-7-L3-05
 **Given:** milk $M = 0.300\,\text{kg}$, $T_0 = 20.0\,{}^\circ\text{C}$, final temperature $T = 65.0\,{}^\circ\text{C}$; steam at $100\,{}^\circ\text{C}$; no heat losses; from the table $c = 4190\,\tfrac{\text{J}}{\text{kg}\cdot\text{K}}$ and $r = 2260\,\tfrac{\text{kJ}}{\text{kg}}$
 **Find:** a) the mass $m_\text{s}$ of steam that condenses, in grams; b) for comparison: the mass of water at $100\,{}^\circ\text{C}$ needed
-**Principle:** Energy is conserved when there are no losses: the energy absorbed by the milk equals the energy given out by the steam. The steam gives out energy in two stages: as it condenses into water at $100\,{}^\circ\text{C}$ ($Q = rm_\text{s}$) and then as the condensed water cools from $100\,{}^\circ\text{C}$ to the final temperature ($Q = cm_\text{s}\Delta T$).
+**Principle:** There are no losses, so the energy absorbed by the milk equals the energy given out by the steam. The steam gives out energy in two stages: as it condenses into water at $100\,{}^\circ\text{C}$ ($Q = rm_\text{s}$) and then as the condensed water cools from $100\,{}^\circ\text{C}$ to the final temperature ($Q = cm_\text{s}\Delta T$).
 **Formula:** $$\begin{aligned} Q_\text{out} &= Q_\text{received} \\
 Q_\text{received} &= cM(T - T_0) \\
 Q_\text{out} &= rm_\text{s} \\
@@ -418,7 +418,7 @@ Steam that hits the skin condenses on the surface of the skin and gives this lar
 **Given:** mass of the ice $m = 0.60\,\text{kg}$; the initial temperature of the ice $-16\,{}^\circ\text{C}$; the $(Q,T)$ graph
 **Find:** the specific heat capacity of ice, $c$
 **Principle:** When ice warms without melting, the quantity of heat transferred is $Q = cm\Delta T$, so $c = \dfrac{Q}{m\Delta T}$. In the first part of the graph the ice warms; the horizontal part is melting.
-**Reading the graph:** The first part ends at the grid intersection $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$, which gives $Q = 20\,\text{kJ}$ (the start is at the origin, $0\,\text{kJ}$). The initial temperature $-16\,{}^\circ\text{C}$ is given in the task, so $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
+**Reading the graph:** The first part ends at the grid intersection $(20\,\text{kJ};\ 0\,{}^\circ\text{C})$, which gives $Q = 20\,\text{kJ}$ (the start is on the vertical axis, at $0\,\text{kJ}$). The initial temperature $-16\,{}^\circ\text{C}$ is given in the task, so $\Delta T = 0\,{}^\circ\text{C} - (-16\,{}^\circ\text{C}) = 16\,\text{K}$.
 **Formula:** $$\begin{aligned} Q &= cm\Delta T \\
 c &= \dfrac{Q}{m\Delta T}
 \end{aligned}

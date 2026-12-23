@@ -125,7 +125,7 @@ def iso_processes():
             "vakiopainoinen kappale, joten kaasun lämmetessä lämpötilasta T₁ lämpötilaan T₂ mäntä nousee ja tilavuus "
             "kasvaa V₁:stä V₂:een; hiukkasten nopeusnuolet ovat pidempiä. Oikealla isokoorinen: jäykän, suljetun "
             "astian tilavuus V pysyy samana, ja kaasun lämmetessä paineenmittarin viisari kääntyy suuremman paineen "
-            "p₂ kohdalle.")
+            "p₂ kohdalle. Lämpö Q tulee kaasuun ulkopuolelta: oranssi nuoli lämmitettävän (T₁) astian alla osoittaa astian pohjaan.")
     base, wall_top = 340, 110
     f.tex(150, 26, r"\text{isobaarinen}", "middle")
     f.tex(450, 26, r"\text{isokoorinen}", "middle")
@@ -148,10 +148,11 @@ def iso_processes():
         f.rect(x + 3, top - 12, w - 6, 12, ALUMINIUM, INK, 2)
         f.rect(x + 15, top - 40, w - 30, 28, IRON, INK, 2.5, 3)
         f.tex(x + w / 2, top - 26, r"m", "middle", WHITE)
-        f.tex(x + w / 2, base + 24, tn + r"\text{, }" + vn, "middle")
+        f.tex(x + w / 2, base + (56 if vn == "V_1" else 24), tn + r"\text{, }" + vn, "middle")
     f.line(33, base - 90 - 12, 260, base - 90 - 12, MUTED, 1.5, "6 5")
-    f.block_arrow(128, 290, 164, 290, HEAT, 14, 26, 16)
-    f.tex(146, 318, r"Q", "middle")
+    f.arrow(138, 290, 166, 290, MUTED, 2.5, 11)
+    f.block_arrow(83, 382, 83, 342, HEAT, 14, 26, 16)
+    f.tex(114, 363, r"Q", "middle")
     # isochoric: vessel with a pressure gauge on a fixed lid
     for x, length, gas, col, ang, pn, tn in ((345, 12, COLD_LIGHT, COLD, -35, "p_1", "T_1"), (465, 22, HOT_LIGHT, HOT, 25, "p_2", "T_2")):
         w, h = 90, 135
@@ -168,9 +169,10 @@ def iso_processes():
         c, s = math.sin(math.radians(ang)), -math.cos(math.radians(ang))
         f.arrow(cx, cy, cx + c * (r - 8), cy + s * (r - 8), HOT, 2.5, 10)
         f.circle(cx, cy, 3.5, INK)
-        f.tex(x + w / 2, base + 24, tn + r"\text{, }" + pn, "middle")
-    f.block_arrow(438, 290, 462, 290, HEAT, 14, 26, 14)
-    f.tex(450, 318, r"Q", "middle")
+        f.tex(x + w / 2, base + (56 if pn == "p_1" else 24), tn + r"\text{, }" + pn, "middle")
+    f.arrow(438, 290, 462, 290, MUTED, 2.5, 11)
+    f.block_arrow(383, 382, 383, 342, HEAT, 14, 26, 16)
+    f.tex(414, 363, r"Q", "middle")
     return f.svg()
 
 

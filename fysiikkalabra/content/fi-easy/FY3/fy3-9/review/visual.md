@@ -1,11 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 323aa3c26990492b
+CONTENT-HASH: 3ae58b2d72a5d9dc
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] inquiry.json virhe — the card with the shortened choice is not captured opened; no defect seen in source — none needed.
+- [Minor] inquiry.json, Koe 1 ja 2 — "Painike Tallenna mittaus lisää vain pisteen simulaation kuvaajaan", but it also adds a row to the simulation's own table — write "lisää mittauksen vain simulaation omaan taulukkoon ja kuvaajaan".
 
 ## Checked
-- batch delta review: sim-390, fig-1..5-390, fig-row-1280, open-tarkista-1280, stage-herata/ennusta/sovella-390. The opened 'virhe' card is in no capture: its shortened choice and feedback were read from the diff.
+- Delta: exp-exp-1-390-1, -2, exp-exp-2-390-1, -2, sim-390, fig-1..5-390, theory-1280-1, -2.
+- Button names Kirjaa and Tallenna mittaus match the captures; sim.js table code searched for the latter.
+- Contact sheets were not opened.
+
+## Scores
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5
