@@ -254,6 +254,9 @@ FIGURES = {"title": title, "gaps": gaps, "readings": readings, "across": across,
 
 
 
+_bands = FIGURES["bands"]
+
+
 def _bands_room():
     """The right-hand reading's box a little further in: on a slide the label is larger than its box."""
     svg = _bands()
