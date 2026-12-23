@@ -168,7 +168,7 @@
     },
     {
      "text": "$10^{16}$",
-     "feedback": "Tämä vastaa virtaa $1{,}0\\,\\text{mA}$: silloin $Q = 0{,}0010\\,\\text{C}$ ja $N = Q : e = 6{,}2\\cdot10^{15}$. Virta on kuitenkin kymmenen milliampeeria, $10\\,\\text{mA} = 0{,}010\\,\\text{A}$, ei $0{,}0010\\,\\text{A}$."
+     "feedback": "Jos sait $N = 6{,}2\\cdot10^{16}$, lasku on oikein, mutta kerroin $6{,}2$ on yli $3$, joten suuruusluokka on $10^{17}$. Jos sait $6{,}2\\cdot10^{15}$, käytit virtaa $1{,}0\\,\\text{mA}$: virta on $10\\,\\text{mA} = 0{,}010\\,\\text{A}$."
     },
     {
      "text": "$10^{17}$",

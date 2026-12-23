@@ -134,12 +134,12 @@ The order of the components in the loop could also be different, because the cur
 **Find:** which statement about the conventional direction of current and the movement of electrons is correct
 **Principle:** The direction of current was agreed before electrons were known: in the external circuit the current flows from the positive terminal to the negative terminal. The charge of the electron is negative, so the electrons move in the circuit in the opposite direction, from the negative terminal to the positive terminal.
 
-Current is not used up in the lamp, because the charge circulates in a closed circuit, and the electrons move slowly everywhere in the circuit at the same time.
+Current is not used up in the lamp, because the charge circulates in a closed circuit, and the electrons move slowly, almost simultaneously everywhere in the circuit.
 **Model answer:** The correct statement is the one according to which the conventional direction of current is from the positive terminal to the negative terminal and the electrons move in the opposite direction.
 
 The statement that the electrons move in the same direction as the conventional current is wrong, because the charge of the electron is negative. The statement that current is used up in the lamp is wrong, because the same charge returns from the lamp to the battery and the current is equally large on both sides of the lamp.
 
-The statement that the lamp lights up only after the electrons have arrived at the speed of light is wrong, because the wire is already full of free electrons that move everywhere at the same time, and they do not travel at the speed of light.
+The statement that the lamp lights up only after the electrons have arrived at the speed of light is wrong, because the wire is already full of free electrons that move everywhere almost simultaneously, and they do not travel at the speed of light.
 
 ## fy6-1-L1-07
 **Find:** what happens in a circuit in which the switch is open
@@ -218,7 +218,7 @@ The estimate is $E_{\text{estimate}} = 4.0\,\text{V}\cdot 3.35\,\text{Ah} = 13.4
 Their number is $n v \cdot 1\,\text{s}$. From this we get the speed. The time needed to move a distance is the distance divided by the speed.
 **Formula:** $$\begin{aligned} I &= \dfrac{Ne}{t} \\ \dfrac{N}{t} &= \dfrac{I}{e} \\ \dfrac{N}{t} &= n v \\ v &= \dfrac{I}{n e} \\ t &= \dfrac{s}{v} \end{aligned}$$
 **Conversions:** The speed is first calculated in $\text{m/s}$ and converted: $1\,\text{m/s} = 1000\,\text{mm/s}$. Time from seconds to hours: $1\,\text{h} = 3600\,\text{s}$.
-**Substitution:** In a second $\dfrac{N}{t} = \dfrac{0.40\,\text{A}}{1.602 \cdot 10^{-19}\,\text{C}} = 2.50 \cdot 10^{18}\,\text{1/s}$ electrons pass, so $v = \dfrac{2.50 \cdot 10^{18}\,\text{1/s}}{1.3 \cdot 10^{23}\,\text{1/m}} = 1.92 \cdot 10^{-5}\,\text{m/s} = 1.92 \cdot 10^{-2}\,\text{mm/s}$. The time is $t = \dfrac{1.0\,\text{m}}{1.92 \cdot 10^{-5}\,\text{m/s}} = 5.2 \cdot 10^{4}\,\text{s} = \dfrac{5.2 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} = 14.5\,\text{h}$.
+**Substitution:** In a second $\dfrac{N}{t} = \dfrac{0.40\,\text{A}}{1.602 \cdot 10^{-19}\,\text{C}} = 2.50 \cdot 10^{18}\,\text{1/s}$ electrons pass, so $v = \dfrac{2.50 \cdot 10^{18}\,\text{1/s}}{1.3 \cdot 10^{23}\,\text{1/m}} = 1.92 \cdot 10^{-5}\,\text{m/s} = 1.92 \cdot 10^{-2}\,\text{mm/s}$. The time is $t = \dfrac{1.0\,\text{m}}{1.92 \cdot 10^{-5}\,\text{m/s}} = 5.21 \cdot 10^{4}\,\text{s} = \dfrac{5.21 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} = 14.5\,\text{h}$.
 **Answer:** a) $0.019\,\text{mm/s}$, two significant figures like the current $0.40\,\text{A}$ and the density of the electrons. b) Moving a distance of $1.0\,\text{m}$ takes about $14\,\text{h}$. c) The lamp lights up almost immediately, because the wire is already full of free electrons. The change caused by switching propagates through the circuit very quickly but at a finite speed, so the electrons start to move throughout the circuit almost immediately. Energy is transferred to the lamp although each electron advances slowly, because the electrons of the filament of the lamp itself start to move and the lamp does not wait for the electrons of the battery.
 **Reasonableness:** The speed $0.019\,\text{mm/s}$ means about $$\begin{aligned} &0.019\,\text{mm/s}\cdot 3600\,\text{s} \\ &\approx 69\,\text{mm} \end{aligned}$$ in an hour, so a metre takes about $14\,\text{h}$ as calculated. The $2.5 \cdot 10^{18}$ electrons passing in a second are a negligibly small part of the $1.3 \cdot 10^{23}$ electrons of the wire per metre, which fits slow advance.
 

@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8bc437a6bc72e9
+CONTENT-HASH: 890f2ffcdce07c5e
 
 ## Blocking
+- none
 
 ## Polish
-- [Minor] fig 3 and fig 4 at 390 px: the grey labels are about 10 px; enlarge or darken them.
-- [Minor] fig 2: the broken vertical axis (starts at 3,6 V) is explained in prose only; add a short note or an axis-break mark.
-- [Minor] fy6-s1 task text: the situation paragraph is over the 120-word guideline; split it, question last.
+- [Minor] solutions.md s1b Vastaus — only E is boxed and the next line starts "Ja R_s ≈ 1,2 Ω, …" — start with words: "Lähdejännite on … ja sisäinen resistanssi …".
+- [Minor] solutions.md s4a Vastaus — the text after the box starts "(14,85 J), …" — "Tarkemmin 14,85 J. Kolme merkitsevää numeroa, koska …".
+- [Minor] fy6-s1-graph — the line beyond the last point (0,6–0,77 A) is solid — dash it like the extrapolation to the U axis.
+- [Minor] solutions.md s4c Vastaus — "kuten keston 1,0 ms tarkkuus" is awkward — "kuten kestossa 1,0 ms".
+- [Minor] solutions.md s3, Yleisiä virheitä — straight quotes "häviävän", "hukkuvan" — use Finnish ”häviävän”, ”hukkuvan”.
 
 ## Checked
-- Round 3 delta: only fy6-s4 solution changed (ΔE = 14,85 J − 7,99 J = 6,86 J is now a two-row aligned block).
-- Rebuilt and rendered the page at 360 px with every box open (own Chrome capture, sol-fi): the Sijoitus block shows "ΔE = 14,85 J − 7,99 J" and "= 6,86 J." with the equals signs aligned, inside its card, left edge 51 px and right edge 309 px of 360. Page scrollWidth 360, no clipping.
-- Opened stage-fy6-s4-390-8 and -9 (task rubric rows with the s4 numbers) and the 360 px solution capture; KaTeX renders without red source.
-- Figures and the rest unchanged since my previous PASS.
+- FY6-sovella-fig-1 to fig-4-390: circuits, graph and field figure legible, consistent, nothing clipped.
+- FY6-sovella-page-390 parts 1–44 (side by side): tasks, model answers, common mistakes and rubrics.
+- contact-9 and contact-10: 1280 px layout.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

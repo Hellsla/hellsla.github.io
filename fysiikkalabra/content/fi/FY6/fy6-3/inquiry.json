@@ -479,7 +479,7 @@
         "Perustelen, miksi pitkän johtimen resistanssin pitää pysyä pienenä: muuten johtoon jää suurempi osa jännitteestä ja laitteelle vähemmän.",
         "Mainitsen, että kuparin resistiivisyys on pieni, joten se on hyvä johdinaine."
       ],
-      "model": "Johtimen resistanssi on $R = \\rho l : A$. Pitkässä jatkojohdossa johdinta on enemmän, joten saman paksuisen johtimen resistanssi olisi suurempi: kaksi kertaa pidempi johdin, kaksinkertainen resistanssi. Johtimen resistanssin pitää pysyä pienenä, jotta jännitettä jää laitteelle eikä johtoon: samalla virralla jännitehäviö $U = RI$ johdossa on sitä suurempi, mitä suurempi johdon resistanssi on. Kun poikkipinta-alaa kasvatetaan samassa suhteessa kuin pituutta, resistanssi pysyy ennallaan. Johtimet tehdään kuparista, koska sen resistiivisyys $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$ on metallien pienimpiä.",
+      "model": "Johtimen resistanssi on $R = \\rho l : A$. Pitkässä jatkojohdossa johdinta on enemmän, joten saman paksuisen johtimen resistanssi olisi suurempi: kaksi kertaa pidemmällä johtimella on kaksinkertainen resistanssi. Johtimen resistanssin pitää pysyä pienenä, jotta jännitettä jää laitteelle eikä johtoon: samalla virralla jännitehäviö $U = RI$ johdossa on sitä suurempi, mitä suurempi johdon resistanssi on. Kun poikkipinta-alaa kasvatetaan samassa suhteessa kuin pituutta, resistanssi pysyy ennallaan. Johtimet tehdään kuparista, koska sen resistiivisyys $1{,}7 \\cdot 10^{-8}\\,\\Omega\\cdot\\text{m}$ on metallien pienimpiä.",
       "optional": true
     },
     {

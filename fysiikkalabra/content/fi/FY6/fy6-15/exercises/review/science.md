@@ -1,19 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: a80bd7242720ff5e
-SCOPE: delta md-paragraphs,numbers,typography from 46bbe628c686170c base 5b3ca4f
+CONTENT-HASH: 5b1b42c72a396f14
 
 ## Blocking
 
 ## Polish
-- exercises.json (fy6-15-L2-09 a) — the task still asks "mitä vaaroja se nimeää", which only the notice can answer; the solution handles it ("Aineisto nimeää vaarat; fysiikan perusteella…"). Unchanged from the last round, not blocking.
+- solutions.md, L3-04 Vastaus — the answer to a), k ≈ 0,30 K/W, is no longer in the Vastaus step, only in the graph reading. — Add "a) k ≈ 0,30 K/W" before the current.
+- exercises.json, L2-09 a) — (carried) "mitä vaaroja se nimeää" can be answered only from the notice itself.
 
 ## Checked
-- Group-current Kaava steps (L1 P_max, P_lisä, pair task): now start from $P_k = UI_k$ and the parallel sum $I = I_1 + I_2 + \dots$, then $I \le I_\text{s}$ → $P_\text{max} = UI_\text{s}$; the same law and symbols as the lesson's Kaava ($I_k = P_k : U$, $I_\text{s}$). The equality $I_1 + I_2 + I_\text{lisä} = I_\text{s}$ is the right boundary for the largest added power.
-- Extension cable: $P = UI$ → $I = P/U$ → $P_\text{j} = RI^2$; recomputed 8,696 A and 22,68 W.
-- Ratio task: $P_2/P_1 = RI_2^2 / RI_1^2 = I_2^2/I_1^2$, R cancels correctly; 4,84 recomputed.
-- Body current and RCD task: series derivation from $U_\text{keho} = R_\text{keho}I$, $U_\text{k} = R_\text{k}I$, $U = U_\text{keho} + U_\text{k}$ is correct (same current through series parts); 2,3 mA, $R_\text{e}$ limit 6167 Ω and weekly currents 0,26 / 1,89 / 5,54 / 17,0 / 41,8 mA recomputed.
-- Step voltage: $U = V_1 - V_2$, $U = RI$ → $I = (V_1 - V_2)/R$ = 50 mA recomputed from the figure model 1200 V·m / r.
-- L3-04: $P = RI^2$, $\Delta T = kP$ → $I_\text{max} = \sqrt{\Delta T_\text{max}/(kR)}$; k = 0,2974 K/W and 20,50 A recomputed.
-- Every new Kaava chain starts from a basic law and is solved symbolically before substitution; substitutions and answers unchanged.
-- Paragraph splits in L2-09 a), c), d), the step-voltage check and L3-05's answer: the wording, numbers and claims are unchanged.
-- Hash read at start and end: unchanged.
+- Delta only: L1's principle, the fuse and body-current principle, L2-09 and L3-04.
+- L3-04 recomputed: least-squares k = 0,2974 K/W, so the fitted line passes (100 W; 29,7 K). I_max = 20,503 A; the rise is 49,99 K at 20,5 A and 52,5 K at 21 A, so 20,5 A is on the safe side and 21 A was not.
+- With k rounded to 0,30 K/W the current is 20,4 A, inside the 5 % tolerance.
+- c) 30 K at 16 A, 74 K at 25 A. "Sopii tälle johdolle" rests on 16 A < 20,5 A and is more careful than the old claim.
+- Fuse rating "kymmenen ampeerin suuruusluokkaa" fits 10 A and 16 A; 16 A is about 140 times the 115 mA body current, so "satoja kertoja" is right as an order.
+- L2-09: the task now gives P = UI as its model instead of the power factor, which the course does not teach; the solution uses the same. 800 W : 230 V = 3,48 A.
+- "Vaihtojännitettä" without the effective value matches the lesson's own wording.
+- answers.py gives 20,503 and 3,478, as in exercises.json.
+- Content hash the same at the start and the end.

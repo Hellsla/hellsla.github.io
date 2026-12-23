@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0361693443bfaaba
+CONTENT-HASH: 8f91916bf4fbb77a
 
 ## Blocking
-(ei mitään)
+- none
 
 ## Polish
-- [Minor] sim 390 px — jännitemittarin teksti $U = 1{,}455\,\text{V}$ osuu pariston katkoviivakehyksen oikeaan reunaan (valkoinen taustalaatta pitää sen luettavana) — siirrä tekstiä hieman oikealle, jos koodia muutetaan uudelleen.
+- [Minor] lesson.md, "Napajännite pienenee" — for science: "E joulea", "R_s I joulea", "U joulea" put a unit after symbols of voltages (V); consider "energian, jonka lukuarvo joulessa on sama kuin E:n voltteina" or "energian E · 1 C".
 
 ## Checked
-- sim-390, sim-1280 (alkutila), ennen-jälkeen-kuva 360/390/1280 px, kolme tilaa (uusi paristo, rinnan, sarjaan kytkin auki).
-- Delta: vain sim.js (tausta, varjot, pallot, hehku). Asettelu säilyi: ei leikkautumista, kuvaaja ja piiri luettavia, akselit, yksiköt ja LaTeX-tunnisteet ennallaan, violetti virta ja sininen jännite erottuvat.
+- Delta (the energy-per-coulomb sentences): the paragraph captured at 390 px from the current preview. It wraps cleanly, LaTeX renders, Finnish is fluent.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 5 · typography 4 · Finnish 5 · accessibility 5

@@ -126,14 +126,14 @@ Komponenttien järjestys silmukassa voi olla toinenkin, koska virta on sama silm
 
 ## fy6-1-L1-06
 **Kysytty:** mikä väite sovitusta virran suunnasta ja elektronien liikkeestä on oikein
-**Periaate:** Virran suunta sovittiin ennen kuin elektronit tunnettiin: ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan. Elektronin varaus on negatiivinen, joten elektronit liikkuvat piirissä vastakkaiseen suuntaan, miinusnavasta plusnapaan. Virta ei kulu lampussa, koska varaus kiertää suljetussa piirissä, ja elektronit liikkuvat hitaasti kaikkialla piirissä yhtä aikaa.
+**Periaate:** Virran suunta sovittiin ennen kuin elektronit tunnettiin: ulkoisessa piirissä virta kulkee plusnavasta miinusnapaan. Elektronin varaus on negatiivinen, joten elektronit liikkuvat piirissä vastakkaiseen suuntaan, miinusnavasta plusnapaan. Virta ei kulu lampussa, koska varaus kiertää suljetussa piirissä, ja elektronit liikkuvat hitaasti lähes samanaikaisesti kaikkialla piirissä.
 **Mallivastaus:** Oikea väite on se, jonka mukaan sovittu virran suunta on plusnavasta miinusnapaan ja elektronit liikkuvat vastakkaiseen suuntaan.
 
 Väite, jonka mukaan elektronit liikkuvat samaan suuntaan kuin sovittu virta, on väärin, koska elektronin varaus on negatiivinen.
 
 Väite, jonka mukaan virta kuluu lampussa loppuun, on väärin, koska sama varaus palaa lampusta paristoon ja virta on lampun molemmin puolin yhtä suuri.
 
-Väite, jonka mukaan lamppu syttyy vasta elektronien saavuttua perille valon nopeudella, on väärin, koska johto on valmiiksi täynnä vapaita elektroneja, jotka liikkuvat kaikkialla yhtä aikaa, eivätkä ne kulje valon nopeudella.
+Väite, jonka mukaan lamppu syttyy vasta elektronien saavuttua perille valon nopeudella, on väärin, koska johto on valmiiksi täynnä vapaita elektroneja, jotka liikkuvat kaikkialla lähes samanaikaisesti, eivätkä ne kulje valon nopeudella.
 
 ## fy6-1-L1-07
 **Kysytty:** mitä tapahtuu piirissä, jossa kytkin on avoin
@@ -200,7 +200,7 @@ c) Keskiarvojen ero on $0{,}004\,\text{A}$, mikä on pienempi kuin mittarin reso
 **Periaate:** Virta kertoo, kuinka suuri varaus kulkee poikkileikkauksen läpi sekunnissa, ja varaus on elektronien lukumäärä kertaa $e$. Kun elektronit liikkuvat nopeudella $v$, sekunnissa poikkileikkauksen läpi kulkevat johdon matkalla $v \cdot 1\,\text{s}$ olevat elektronit. Niiden lukumäärä on $n v \cdot 1\,\text{s}$. Tästä saadaan nopeus. Matkan kulkemiseen kuluva aika on matka jaettuna nopeudella.
 **Kaava:** $$\begin{aligned} I &= \dfrac{Ne}{t} \\ \dfrac{N}{t} &= \dfrac{I}{e} \\ \dfrac{N}{t} &= n v \\ v &= \dfrac{I}{n e} \\ t &= \dfrac{s}{v} \end{aligned}$$
 **Muunnokset:** Nopeus lasketaan ensin yksikössä $\text{m/s}$ ja muutetaan: $1\,\text{m/s} = 1000\,\text{mm/s}$. Aika sekunneista tunneiksi: $1\,\text{h} = 3600\,\text{s}$.
-**Sijoitus:** Sekunnissa kulkee $\dfrac{N}{t} = \dfrac{0{,}40\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 2{,}50 \cdot 10^{18}\,\text{1/s}$ elektronia, joten $v = \dfrac{2{,}50 \cdot 10^{18}\,\text{1/s}}{1{,}3 \cdot 10^{23}\,\text{1/m}} = 1{,}92 \cdot 10^{-5}\,\text{m/s} = 1{,}92 \cdot 10^{-2}\,\text{mm/s}$. Aika on $t = \dfrac{1{,}0\,\text{m}}{1{,}92 \cdot 10^{-5}\,\text{m/s}} = 5{,}2 \cdot 10^{4}\,\text{s} = \dfrac{5{,}2 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} = 14{,}5\,\text{h}$.
+**Sijoitus:** Sekunnissa kulkee $\dfrac{N}{t} = \dfrac{0{,}40\,\text{A}}{1{,}602 \cdot 10^{-19}\,\text{C}} = 2{,}50 \cdot 10^{18}\,\text{1/s}$ elektronia, joten $v = \dfrac{2{,}50 \cdot 10^{18}\,\text{1/s}}{1{,}3 \cdot 10^{23}\,\text{1/m}} = 1{,}92 \cdot 10^{-5}\,\text{m/s} = 1{,}92 \cdot 10^{-2}\,\text{mm/s}$. Aika on $t = \dfrac{1{,}0\,\text{m}}{1{,}92 \cdot 10^{-5}\,\text{m/s}} = 5{,}21 \cdot 10^{4}\,\text{s} = \dfrac{5{,}21 \cdot 10^{4}\,\text{s}}{3600\,\text{s/h}} = 14{,}5\,\text{h}$.
 **Vastaus:** a) $0{,}019\,\text{mm/s}$, kaksi merkitsevää numeroa kuten virrassa $0{,}40\,\text{A}$ ja elektronien tiheydessä. b) Matkan $1{,}0\,\text{m}$ kulkemiseen kuluu noin $14\,\text{h}$. c) Lamppu syttyy lähes heti, koska johto on valmiiksi täynnä vapaita elektroneja. Kytkentämuutos etenee piirissä hyvin nopeasti mutta rajallisella nopeudella, joten elektronit lähtevät liikkeelle koko piirissä lähes heti. Energiaa siirtyy lamppuun, vaikka kukin elektroni etenee hitaasti, koska lampun oman hehkulangan elektronit alkavat liikkua eikä lamppu odota pariston elektroneja.
 **Järkevyys:** Nopeus $0{,}019\,\text{mm/s}$ tarkoittaa noin $$\begin{aligned} &0{,}019\,\text{mm/s}\cdot 3600\,\text{s} \\ &\approx 69\,\text{mm} \end{aligned}$$ tunnissa, joten metriin kuluu noin $14\,\text{h}$ kuten laskettiin. Sekunnissa kulkeva $2{,}5 \cdot 10^{18}$ elektronia on mitättömän pieni osa johdon $1{,}3 \cdot 10^{23}$ elektronista metriä kohti, mikä sopii hitaaseen etenemiseen. Virta $0{,}40\,\text{A}$ tarkoittaa joka sekunti varausta $0{,}40\,\text{C}$, joka vastaa noin $2{,}5 \cdot 10^{18}$ elektronia.
 

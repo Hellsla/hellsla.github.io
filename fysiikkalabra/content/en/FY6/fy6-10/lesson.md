@@ -1,6 +1,6 @@
 # Electric charge and Coulomb's law
 
-> **Why** does a balloon rubbed on a wool sweater stick to a wall, although the wall has no electric charge?
+> **Why** does a balloon rubbed on a wool sweater stick to a wall, although the wall is not charged?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Illustration: a pale wall in a room, with a blue balloon staying stuck to the wall without tape, its string hanging down. On the left a plastic comb lies on a table, and small bits of paper rise from the table towards it." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -46,12 +46,12 @@ An object can be charged in three ways.
 
 - **Rubbing.** Two different materials are rubbed against each other, and electrons move from the material that holds them more weakly to the other material. The objects become equally charged with opposite signs.
 - **Contact.** A charged object touches a conductor, and some of the charge moves to the conductor. Two identical metal spheres share their common charge equally in contact: if the charges are first $+12\,\text{nC}$ and $0\,\text{nC}$, the charge of each is $+6\,\text{nC}$ after the contact.
-- **Induction.** A charged object is brought near a conductor without touching it. The free electrons of the conductor move, so a charge of opposite sign appears on the near side of the conductor and a charge of the same sign on the far side. The total charge of the conductor does not change. However, if the conductor is connected to the ground for a moment with a wire, some electrons move to the ground or from the ground to the conductor, and the conductor is left charged.
+- **Induction.** A charged object is brought near a conductor without touching it. The free electrons of the conductor move, so a charge of opposite sign appears on the near side of the conductor and a charge of the same sign on the far side. The total charge of the conductor does not change. However, if the conductor is connected to the ground for a moment with a wire, some electrons move to the ground or from the ground to the conductor. When the wire is removed first and the charged object is taken away only after that, the conductor is left charged.
 
 ### Why a charged object attracts a neutral object
 Induction explains why a charged object also attracts a neutral object. The charge of opposite sign on a metal sphere is nearer to the charged rod than the charge of the same sign. The electric force weakens as the distance grows, so the attraction is greater than the repulsion, and the sphere is drawn towards the rod.
 
-In an insulator the electrons cannot move from one object to another, but the charges in each molecule shift slightly: the molecule becomes **polarised**. Next to a negatively charged balloon, the positive ends of the molecules in the wall turn towards the balloon. The wall stays neutral, but the positive ends nearby attract the balloon more than the negative ends farther away repel it. That is why the balloon stays on the wall and the comb lifts bits of paper.
+In an insulator the electrons cannot move freely from one place to another, but the charges in each molecule shift slightly: the molecule becomes **polarised**. Next to a negatively charged balloon, the positive ends of the molecules in the wall turn towards the balloon. The wall stays neutral, but the positive ends nearby attract the balloon more than the negative ends farther away repel it. That is why the balloon stays on the wall and the comb lifts bits of paper.
 
 <svg data-fig="influenssi" viewBox="0 0 600 360" role="img" aria-label="Schematic figure, not to scale, two panels. On the left a conductor: a negatively charged plastic rod is on the left of a metal sphere at the end of an insulating rod. The free electrons of the sphere have moved farther from the rod, so the surface of the sphere facing the rod has three positive charges and the opposite surface three negative charges; the sphere as a whole is neutral. A red force arrow points from the sphere towards the rod. On the right an insulator: a negatively charged balloon next to a wall. The charges in the molecules of the wall have shifted slightly so that the positive end of each molecule is towards the balloon. A red force arrow points from the balloon towards the wall." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-influenssi.webp" x="1.2" y="1.2" width="597" height="368.2" preserveAspectRatio="none"/>

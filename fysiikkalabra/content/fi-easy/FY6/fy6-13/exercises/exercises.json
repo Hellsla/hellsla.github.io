@@ -168,7 +168,7 @@
     {
       "id": "fy6-13-L1-11",
       "level": 1,
-      "text": "Kameran salamavalossa on kondensaattori, jonka kapasitanssi on noin $100\\,\\mu\\text{F}$. Se ladataan noin $300\\,\\text{V}$:n jännitteeseen. Arvioi ensin päässä, kuinka suuri energia kondensaattoriin varastoituu. Valitse sopiva suuruusluokka. Jos luvun kerroin on alle $3$, suuruusluokka pyöristyy alaspäin, muuten ylöspäin (esimerkiksi $4{,}5$ antaa $10^{1}$).",
+      "text": "Kameran salamavalossa on kondensaattori, jonka kapasitanssi on noin $100\\,\\mu\\text{F}$. Se ladataan noin $300\\,\\text{V}$:n jännitteeseen. Arvioi ensin päässä, kuinka suuri energia kondensaattoriin varastoituu. Valitse sopiva suuruusluokka. Jos luvun kerroin on alle $3$, suuruusluokka pyöristyy alaspäin, muuten ylöspäin.",
       "kind": [
         "model",
         "reasoning"
@@ -183,7 +183,7 @@
         },
         {
           "text": "$10^{0}\\,\\text{J}$",
-          "feedback": "Virhe: $100\\,\\mu\\text{F}$ muunnettiin väärin, $10^{-5}\\,\\text{F}$ eikä $10^{-4}\\,\\text{F}$. Se on kymmenen kertaa liian pieni. Silloin $W = \\tfrac{1}{2} \\cdot 10^{-5}\\,\\text{F} \\cdot (300\\,\\text{V})^2$ eli $0{,}45\\,\\text{J}$. Muista, että $1\\,\\mu\\text{F} = 10^{-6}\\,\\text{F}$. Siksi $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
+          "feedback": "Jos sait $4{,}5\\,\\text{J}$, lasku on oikein. Kerroin $4{,}5$ on kuitenkin yli $3$, joten suuruusluokka on $10^{1}\\,\\text{J}$. Jos sait $0{,}45\\,\\text{J}$, muunsit kapasitanssin väärin: $100\\,\\mu\\text{F} = 10^{-4}\\,\\text{F}$."
         },
         {
           "text": "$10^{1}\\,\\text{J}$",

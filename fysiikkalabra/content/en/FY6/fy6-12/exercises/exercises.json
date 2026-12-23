@@ -56,7 +56,7 @@
       "choices": [
         {
           "text": "The potential energy of both charges decreases, because the electric field does positive work on both charges during the displacement.",
-          "feedback": "The field does the work $q(V_A - V_B)$, and its sign depends on the sign of the charge. In the direction of the field a force in the opposite direction acts on the negative charge, so the field does negative work on it and its potential energy increases."
+          "feedback": "The field does the work $q(V_A - V_B)$, and its sign depends on the sign of the charge. The force on the negative charge points opposite to the field, so when the charge moves in the direction of the field, the field does negative work on it and its potential energy increases."
         },
         {
           "text": "The potential energy of the positive charge increases and that of the negative charge decreases, because the potential increases in the direction of the field and $E_\\text{p} = qV$.",

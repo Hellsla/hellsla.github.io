@@ -1,17 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8bc437a6bc72e9
+CONTENT-HASH: 890f2ffcdce07c5e
 
 ## Blocking
-None.
+(none)
 
 ## Polish
-- fy6-s2 b: the criterion says "17 W" while the stored answer is 16,7 W; state once which to give.
-- fy6-s4 a: the answer is 14,85 J (about 14,9 J); the rubric detail could say so.
-- fy6-s4 rubric: check that punctuation after the aligned blocks does not sit alone on a line.
+- docs/coverage/FY6.md — building a graph from data rests on fy6-s1 a alone (reported as thin) — acceptable for now; a second data-to-graph part would close it.
+- fy6-s3 a (solution and rubric) — ”(c-kohta)” tells the student what c is about — drop the pointer, keep the sentence.
+- fy6-s1 (task text and d solution) — the drift-velocity aside serves no part and lengthens a long stem — shorten or remove.
+- fy6-s2 d — neither solution nor rubric says outright that the protection is inadequate — ”Suojaus ei ole riittävä.”
 
 ## Checked
-- Round 4 change: the fy6-s4 rubric step ΔE = 14,85 J - 7,99 J = 6,86 J is now a two-row aligned block; numbers unchanged (14,85 J, 7,99 J, 6,86 J, 46,2 %). Nothing else differs from the PASS of round 3.
-- Independent application: four tasks differ in situation and competency, each with four connected parts of rising demand. No heading or prompt names the model or formula.
-- Source material is interpreted; rubrics are specific and observable; solutions show symbolic work before numbers; common mistakes are real.
-- Workload fits a 2 op module-end set; variety and course-goal coverage are good. Coverage gaps not re-opened.
-- Hash verified: 2d8bc437a6bc72e9.
+- Changes since the previous PASS: fy6-s2 d now states why the fuse may not protect at once, and ”Niin kauan kuin sulake ei ole palanut” replaces the misleading conditional; fy6-s3 ”lähtee levosta” fixed.
+- Four unfamiliar, authentic situations with source material, connected parts of rising demand; no heading or prompt names the model or formula.
+- Rubrics specific and observable; solutions symbolic first; common mistakes real; workload fits a module-end set.
+- Coverage report generated: no missing competency; one thin item (above).

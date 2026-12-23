@@ -167,7 +167,7 @@ A longer wire does not give the current more room either: the room for the curre
 The line does not have to pass through any single point.
 **Reading the graph:** The current $I$ is on the horizontal axis and the voltage $U$ on the vertical axis. The fitted line runs from the origin through the middle of the points.
 
-The line is drawn on paper or with a graphing program; your own drawing is checked by comparing its reading with this one. A point far from the others is read from the line: when $I = 50.0\,\text{mA}$, the line is at $U = 7.5\,\text{V}$.
+The line is drawn on paper or with a graphing program; your own drawing is checked by comparing its reading with this one. A point far from the origin is read from the line: when $I = 50.0\,\text{mA}$, the line is at $U = 7.5\,\text{V}$.
 
 The farther the reading point is from the origin, the smaller the share of the reading error in the slope.
 **Formula:** $R = \dfrac{\Delta U}{\Delta I}$, that is, the slope of the line; the uncertainty $\Delta R \approx \dfrac{R_{\text{max}} - R_{\text{min}}}{2}$, where $R_{\text{max}}$ and $R_{\text{min}}$ are the largest and smallest $U : I$ of the individual points

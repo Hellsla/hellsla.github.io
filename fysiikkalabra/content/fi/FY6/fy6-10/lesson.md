@@ -1,6 +1,6 @@
 # Sähkövaraus ja Coulombin laki
 
-> **Miksi** villapaitaan hierottu ilmapallo jää kiinni seinään, vaikka seinässä ei ole sähkövarausta?
+> **Miksi** villapaitaan hierottu ilmapallo jää kiinni seinään, vaikka seinä ei ole varautunut?
 
 <svg data-fig="hero" viewBox="0 0 1200 600" role="img" aria-label="Kuvitus: huoneen vaalea seinä, jossa sininen ilmapallo pysyy kiinni seinässä ilman teippiä, ja sen naru roikkuu alas. Vasemmalla pöydällä on muovikampa, jota kohti pienet paperisilpun palat nousevat pöydältä." class="fig-hero" style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-hero.webp" x="0" y="0" width="1200" height="600" preserveAspectRatio="none"/>
@@ -46,12 +46,12 @@ Kappale voidaan varata kolmella tavalla.
 
 - **Hankaus.** Kaksi eri ainetta hangataan toisiaan vasten, ja elektroneja siirtyy aineesta, joka pitää niistä heikommin kiinni, toiseen aineeseen. Kappaleet varautuvat yhtä suuresti ja vastakkaismerkkisesti.
 - **Kosketus.** Varattu kappale koskettaa johdetta, ja osa varauksesta siirtyy johteeseen. Kaksi samanlaista metallipalloa jakaa kosketuksessa yhteisen varauksensa tasan: jos varaukset ovat ensin $+12\,\text{nC}$ ja $0\,\text{nC}$, kummankin varaus on kosketuksen jälkeen $+6\,\text{nC}$.
-- **Influenssi.** Varattu kappale tuodaan johteen lähelle koskematta siihen. Johteen vapaat elektronit siirtyvät, joten johteen lähipuolelle syntyy vastakkaismerkkinen ja kaukaiselle puolelle samanmerkkinen varaus. Johteen kokonaisvaraus ei muutu. Jos johde kuitenkin yhdistetään hetkeksi maahan johtimella, osa elektroneista siirtyy maahan tai maasta johteeseen, ja johde jää varatuksi.
+- **Influenssi.** Varattu kappale tuodaan johteen lähelle koskematta siihen. Johteen vapaat elektronit siirtyvät, joten johteen lähipuolelle syntyy vastakkaismerkkinen ja kaukaiselle puolelle samanmerkkinen varaus. Johteen kokonaisvaraus ei muutu. Jos johde kuitenkin yhdistetään hetkeksi maahan johtimella, osa elektroneista siirtyy maahan tai maasta johteeseen. Kun johdin irrotetaan ensin ja varattu kappale viedään pois vasta sen jälkeen, johde jää varatuksi.
 
 ### Miksi varattu kappale vetää neutraalia kappaletta
 Influenssi selittää, miksi varattu kappale vetää puoleensa myös neutraalia kappaletta. Metallipallon vastakkaismerkkinen varaus on lähempänä varattua sauvaa kuin samanmerkkinen varaus. Sähköinen voima heikkenee etäisyyden kasvaessa, joten vetovoima on suurempi kuin hylkimisvoima, ja pallo vetäytyy sauvaa kohti.
 
-Eristeessä elektronit eivät pääse liikkumaan kappaleesta toiseen, mutta jokaisen molekyylin varaukset siirtyvät hieman: molekyyli **polarisoituu**. Negatiivisesti varatun ilmapallon vieressä seinän molekyylien positiiviset päät kääntyvät palloa kohti. Seinä pysyy neutraalina, mutta lähellä olevat positiiviset päät vetävät palloa enemmän kuin kauempana olevat negatiiviset päät hylkivät sitä. Siksi ilmapallo pysyy seinässä ja kampa nostaa paperisilppua.
+Eristeessä elektronit eivät pääse liikkumaan vapaasti paikasta toiseen, mutta jokaisen molekyylin varaukset siirtyvät hieman: molekyyli **polarisoituu**. Negatiivisesti varatun ilmapallon vieressä seinän molekyylien positiiviset päät kääntyvät palloa kohti. Seinä pysyy neutraalina, mutta lähellä olevat positiiviset päät vetävät palloa enemmän kuin kauempana olevat negatiiviset päät hylkivät sitä. Siksi ilmapallo pysyy seinässä ja kampa nostaa paperisilppua.
 
 <svg data-fig="influenssi" viewBox="0 0 600 360" role="img" aria-label="Kaavakuva, ei mittakaavassa, kaksi paneelia. Vasemmalla johde: negatiivisesti varattu muovisauva on eristetangon päässä olevan metallipallon vasemmalla puolella. Pallon vapaat elektronit ovat siirtyneet kauemmas sauvasta, joten pallon sauvan puoleisella pinnalla on kolme positiivista ja vastakkaisella pinnalla kolme negatiivista varausta; pallo on kokonaisuutena neutraali. Punainen voimanuoli osoittaa pallosta sauvaa kohti. Oikealla eriste: negatiivisesti varattu ilmapallo seinän vieressä. Seinän molekyylien varaukset ovat siirtyneet hieman niin, että jokaisen molekyylin positiivinen pää on palloa kohti. Punainen voimanuoli osoittaa ilmapallosta seinää kohti." style="max-width:100%;font-size:24px">
   <image href="pics/fy6/fy6-10-influenssi.webp" x="1.2" y="1.2" width="597" height="368.2" preserveAspectRatio="none"/>

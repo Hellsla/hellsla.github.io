@@ -248,7 +248,7 @@ def bird(f, x, y, sc=1.0, flip=False):
 
 def hero():
     f = H.hero("fy65-hero", "Kuvitus: suurjännitelinja peltomaiseman yllä kesäpäivänä. Kahden ristikkopylvään välissä riippuu "
-               "johtimet, ja yhdellä johtimella istuu rivissä neljä pikkulintua. Taustalla on metsän reuna ja "
+               "johtimia, ja yhdellä johtimella istuu rivissä neljä pikkulintua. Taustalla on metsän reuna ja "
                "kumpuileva pelto.")
     H.sky(f, "fy65h")
     H.sun(f, "fy65h", 1020, 110, 50)

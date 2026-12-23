@@ -41,7 +41,7 @@
 ## fy6-14-L1-05
 **Annettu:** vihreän LEDin ominaiskäyrä, virta $I = 10\,\text{mA}$
 **Kysytty:** LEDin teho $P_\text{D}$ milliwatteina
-**Periaate:** Ominaiskäyrä kertoo, mikä jännite LEDin yli on kullakin virralla. Teho on jännite kertaa virta. Siksi tarvitaan se jännite, joka vastaa virtaa $10\,\text{mA}$ vastaava jännite.
+**Periaate:** Ominaiskäyrä kertoo, mikä jännite LEDin yli on kullakin virralla. Teho on jännite kertaa virta. Siksi tarvitaan se jännite, joka vastaa virtaa $10\,\text{mA}$.
 **Kuvaajan lukeminen:** Mennään pystyakselin kohdasta $10\,\text{mA}$ vaakasuoraan käyrälle. Käyrä leikkaa $10\,\text{mA}$:n ruudukkoviivan pystysuoralla ruudukkoviivalla, joka on $2{,}0\,\text{V}$:n kohdasta yhden $0{,}2\,\text{V}$:n ruudun oikealla, joten $U_\text{D} = 2{,}2\,\text{V}$.
 **Kaava:** $P_\text{D} = U_\text{D} I$
 **Muunnokset:** $I = 10\,\text{mA} = 0{,}010\,\text{A}$

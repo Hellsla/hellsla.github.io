@@ -1,15 +1,22 @@
 VERDICT: PASS
-CONTENT-HASH: 2d8bc437a6bc72e9
+CONTENT-HASH: 890f2ffcdce07c5e
 
 ## Blocking
-None.
 
 ## Polish
-None new. The earlier polish items are unchanged and remain optional.
+- solutions.md fy6-s2 d, Vastaus: "ei välttämättä polta sulaketta pitkään aikaan" and the new "ei välttämättä suojaa kaapelia heti" say nearly the same thing one after the other. Join them.
+- solutions.md fy6-s2 d, Kysytty: the lamps' voltage is missing, although the task asks for it.
+- tasks.json fy6-s3 source_note: say that the 5,0 m/s of part c is also made up for the task.
+- solutions.md fy6-s1, Yleisiä virheitä: "R_s laskee U : I" should be "R_s lasketaan jakolaskulla U : I".
 
 ## Checked
-- Delta since my round-3 PASS (commit f85fea8bc0): only tasks.json, fy6-s4 b rubric criterion `calculation` detail. The inline `ΔE = 14,85 J − 7,99 J = 6,86 J` is now a two-row aligned block (`ΔE &= 14,85 J − 7,99 J` then `&= 6,86 J`). The numbers, units and criterion points are unchanged. No other task, solutions.md or answers.py line changed (git show, git diff HEAD).
-- Recomputed with my own formulas: E₁ = ½·330 µF·(300 V)² = 14,85 J, E₂ = ½·330 µF·(220 V)² = 7,986 J, ΔE = 6,864 J (46,2 %). These agree with the rubric, the solution and answers.py.
-- Both aligned rows are correct equalities, and the criterion still asks only what the task and the solution show.
-- The physics, scope, significant figures and point totals are as judged before, so the earlier verdict holds.
-- practice.py check: OK. Hash 2d8bc437a6bc72e9 at start and end.
+- Changes since the last pass: two sentences in s2 d and "lähtee levosta" in s3. All are right.
+- s2 d: 4,29 A : 3,15 A = 1,36 ≈ 1,4, so the fuse may carry the overcurrent for a long time. The answer now says how far the protection works, and it agrees with the rubric.
+- s2 d: the cable takes 0,80 Ω · (4,3 A)² ≈ 15 W until the fuse blows. The old condition "jos sulaketta ei olisi" was misleading; this Polish item is resolved.
+- Recomputed every answer in my own script: all agree with tasks.json, solutions.md and answers.py.
+- s1: fit −1,194 V/A and 4,598 V, largest deviation 0,02 V; 2,0 W; 13 %; ±0,08 Ω; 0,06 Ω. s2: 2,5 A; 16,7 W; 18,7 W without B; 8,6 V with C.
+- s3: 1,8·10⁻⁷ N; 13,4 m/s; 14 %; 3,2·10⁻⁹ N. s4: 14,85 J; 6,86 J; 46,2 %; 26,4 A; 0,30 A.
+- Criterion points add up in every part (60 in all), and each criterion asks only what the task gives and asks.
+- Scope, heat wording, capacitor safety, assumptions, rounding reasons and accepted methods are right.
+- figures.py and answers.py have not changed since the last pass.
+- Content hash the same at the start and the end.
