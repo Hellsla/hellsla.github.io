@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 3cac6ecaeaff693c
+CONTENT-HASH: 1babdd22d82df30f
 
 ## Blocking
 
 ## Polish
-- exercises.json fy7-4-L1-02 (mistake 0.3) — "virta tai nopeus" mentions a velocity, but the task has only a current-carrying wire — write "johdin".
-- exercises.json fy7-4-L1-07 (mistake 0.15) — "ei pienene etäisyyden neliössä" is loose — write "ei ole kääntäen verrannollinen etäisyyden neliöön".
+- exercises.json fy7-4-L1-07 (mistake 0.15) — carried over from the previous report, not in this diff: "ei pienene etäisyyden neliössä" is loose — write "ei ole kääntäen verrannollinen etäisyyden neliöön".
 
 ## Checked
-- Delta review: only the diff was judged; the rest stands as approved earlier. Hash identical at start and end.
-- Every new `mistakes` value recomputed from the task text with my own formulas, beside the correct answer: all 19 agree, each arises from the error its feedback names, and none falls in the accepted range.
-- L2-02: read from the graph (5,0 A; 1,50 g), $B = 0{,}0736\,\text{T}$; without $g$ 0,0075 T.
-- L3-03: the horizontal component gives 1,81 kA; the vertical component 0,520 kA and the whole field 0,500 kA. The shared feedback fits both.
-- L3-05: $I^2 = 2943\,\text{A}^2$, $I = 54{,}2\,\text{A}$; without π 30,6 A.
-- L3-02: opposite currents repel, so the sign is negative; the feedback asks for the sign only.
-- lessons/FY7/fy7-4/answers.py runs with its asserts passing.
+- Delta review: only the three changed feedback lines were judged; the rest stands as approved earlier. Answers, mistake values, units and tolerances are unchanged by the diff.
+- L1-02: "missä kulmassa virta on kenttään nähden" matches the angle $\alpha$ of the lesson's $F = IlB\sin\alpha$; the velocity is gone. Recomputed 0,193 N; without the angle 0,30 N.
+- L2-01: recomputed 3,20 mN; without $\pi$ 10,05 mN, so the feedback names the right error.
+- L3-05: recomputed 54,2 A; without $\pi$ 30,61 A, so the feedback names the right error.
+- All three mistake values lie outside the accepted range of the right answer.
+- The LaTeX form of π changes no meaning.
+- Hash identical at the start and the end.

@@ -1,18 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8bcd95a9eddc44f5
+CONTENT-HASH: de2345c8dcbb1900
 
 ## Blocking
 
 ## Polish
-- exercises.json (fy7-4-L1-02) — the feedback says "virta tai nopeus", but the task has only a current — "missä kulmassa virta on kenttään nähden".
-- The polish items of the previous report (L3-03 supports, L1-04 alternating current, L3-01 thread tension) are not in this diff and were not rechecked.
 
 ## Checked
-- Fourteen tasks: every `mistakes` value recomputed from the task text with my own script: each is what the named error gives, none lies inside the tolerance of the right answer, and each feedback names the right cause.
-- L3-03: 1,81 kA; $\sin 74^\circ$ gives 0,520 kA and the whole field 0,500 kA; the feedback points to the horizontal component.
-- L3-02: +266,7 N is the right size with the wrong sign for repulsion, as the task defines the sign.
-- L3-05: $I^2 = 2943$ A², so the value without the square root; the value without $\pi$ is 30,6 A.
-- L2-05: 0,0851 T from the five rows; without $g$ 0,00867.
-- L1-08: 0,0940 N against the proportional guess 0,100 N, outside the 2 % tolerance.
-- No answer, unit or tolerance changed. The solutions carry no diff in the packet (approved by the teacher) and were not judged.
-- Delta review; hash identical at the start and the end.
+- Delta review: only the seven changed feedback lines were judged; the rest stands as approved earlier. Answers, mistake values, units and tolerances are unchanged by the diff.
+- L1-02: "missä kulmassa virta on kenttään nähden" matches the angle $\alpha$ of the lesson's $F = IlB\sin\alpha$; the velocity is gone. Recomputed 0,193 N; without the angle 0,30 N.
+- L2-01: recomputed 3,20 mN; without $\pi$ 10,05 mN. L3-05: recomputed 54,2 A; without $\pi$ 30,61 A. The feedback names the right error in both.
+- L2-02: 0,0736 T; without $g$ 0,0075 (file 0,007543, from the rounded answer; harmless).
+- L2-05: 0,0851 T; without $g$ 0,00868 (file 0,008665, from the rounded answer; harmless).
+- L2-06: 0,0406 T; without $g$ 0,00413. L3-01: 2,35 A; without $g$ 0,24.
+- The symbol $g$ is the acceleration due to gravity, as the feedback says; it cannot be read as grams now that it is set in LaTeX.
+- All seven mistake values lie outside the accepted range of the right answer.
+- Hash identical at the start and the end.
