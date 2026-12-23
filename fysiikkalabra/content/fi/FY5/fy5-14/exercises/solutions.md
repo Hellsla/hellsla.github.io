@@ -114,6 +114,9 @@ Väite 5 on tosi. Ohitushetkellä taajuus laskee. Loittonevan auton takana aallo
 **Periaate:** Huojuntataajuus on taajuuksien erotuksen itseisarvo, joten pelkästä huojunnasta kielen taajuus voi olla joko $440\,\text{Hz} - 4\,\text{Hz}$ tai $440\,\text{Hz} + 4\,\text{Hz}$. Kiristäminen kasvattaa aallon nopeutta kielessä ja nostaa siksi kielen taajuutta. Koska huojunta nopeutui eli erotus kasvoi, nouseva taajuus loittoni viritysäänestä: kieli oli jo valmiiksi viritysääntä korkeammalla.
 
 Jos kieli olisi ollut $436\,\text{Hz}$, kiristäminen olisi vienyt sitä kohti $440\,\text{Hz}$:ä ja huojunta olisi hidastunut.
+
+<svg data-fig="fy5-14/huojunta"></svg>
+
 **Kaava:** $f_\text{H} = |f - f_0|$, ja kun $f > f_0$, $f = f_0 + f_\text{H}$
 **Muunnokset:** Ei tarvita: kaikki taajuudet ovat hertseinä.
 **Sijoitus:** $f = 440\,\text{Hz} + 4\,\text{Hz} = 444\,\text{Hz}$

@@ -120,6 +120,9 @@ Statement 5 is true. At the moment of passing, the frequency drops. Behind a car
 **Principle:** The beat frequency is the absolute value of the frequency difference, so from the beats alone the frequency of the string could be either $440\,\text{Hz} - 4\,\text{Hz}$ or $440\,\text{Hz} + 4\,\text{Hz}$. Tightening increases the speed of the wave in the string and therefore raises the frequency of the string.
 
 Because the beats sped up, that is, the difference grew, the rising frequency moved away from the reference note: the string was already higher than the reference note. If the string had been $436\,\text{Hz}$, tightening would have taken it towards $440\,\text{Hz}$ and the beats would have slowed down.
+
+<svg data-fig="fy5-14/huojunta"></svg>
+
 **Formula:** $f_\text{H} = |f - f_0|$, and when $f > f_0$, $f = f_0 + f_\text{H}$
 **Conversions:** None needed: all the frequencies are in hertz.
 **Substitution:** $f = 440\,\text{Hz} + 4\,\text{Hz} = 444\,\text{Hz}$

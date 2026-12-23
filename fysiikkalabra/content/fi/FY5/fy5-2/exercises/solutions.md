@@ -222,6 +222,11 @@ Seinä on sileä, joten seinän voima on kohtisuora seinää vastaan eikä sein�
 Momenttipisteeksi valitaan tikkaiden alapää, jolloin $N$ ja $f$ jäävät pois. Liukumisen rajalla kitka on suurimmillaan, $f = \mu_0 N$.
 
 Tikkaiden suuntaisesta matkasta $s$ saadaan painon varreksi vaakasuunnassa $s\cos\alpha$ ja seinän voiman varreksi pystysuunnassa $L\sin\alpha$.
+
+Kuvassa on b-kohdan tilanne: tikkaat ovat liukumisen rajalla. a-kohdassa henkilön paino alkaa tikkaiden keskeltä, ja kitka ja seinän tukivoima ovat lyhyemmät.
+
+<svg data-fig="fy5-2/tikkaat"></svg>
+
 **Kaava:** $$\begin{aligned} \Sigma F_y &= 0 \\ N &= G_\text{t} + G_\text{h} \\ \Sigma F_x &= 0 \\ N_\text{s} &= f = \mu_0 N \\ \Sigma M &= 0 \\ N_\text{s} L \sin\alpha &= G_\text{t}\,\tfrac{L}{2}\cos\alpha \\ &\quad + G_\text{h}\, s \cos\alpha \\ s &= \dfrac{N_\text{s} L \sin\alpha - G_\text{t}\,\tfrac{L}{2}\cos\alpha}{G_\text{h}\cos\alpha} \end{aligned}$$
 **Muunnokset:** Ei tarvita: massat ovat kilogrammoina ja pituudet metreinä. Painot ovat $G_\text{t} = 12{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 117{,}7\,\text{N}$ ja $G_\text{h} = 75{,}0\,\text{kg} \cdot 9{,}81\,\text{m/s}^2 = 735{,}8\,\text{N}$ sekä $\sin 65{,}0^\circ = 0{,}9063$ ja $\cos 65{,}0^\circ = 0{,}4226$.
 **Sijoitus:** Pystysuunnassa $N = 117{,}7\,\text{N} + 735{,}8\,\text{N} = 853{,}5\,\text{N}$. Rajalla $N_\text{s} = f = \mu_0 N = 0{,}40 \cdot 853{,}5\,\text{N} = 341{,}4\,\text{N}$. Momentit ovat $$\begin{aligned} N_\text{s} L \sin\alpha &= 341{,}4\,\text{N} \cdot 5{,}00\,\text{m} \\ &\quad \cdot 0{,}9063 \\ &= 1547\,\text{Nm} \end{aligned}$$ ja $$\begin{aligned} G_\text{t}\,\tfrac{L}{2}\cos\alpha &= 117{,}7\,\text{N} \cdot 2{,}50\,\text{m} \\ &\quad \cdot 0{,}4226 \\ &= 124{,}4\,\text{Nm} \end{aligned}$$. Nimittäjä on $G_\text{h}\cos\alpha = 735{,}8\,\text{N} \cdot 0{,}4226 = 310{,}9\,\text{N}$. Siis $s = \dfrac{1547\,\text{Nm} - 124{,}4\,\text{Nm}}{310{,}9\,\text{N}} = 4{,}575\,\text{m}$

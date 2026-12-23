@@ -97,6 +97,11 @@ The pulses approach each other, each at the speed $v$, so the distance between t
 **Principle:** It is quiet in destructive interference, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. One side of a triangle is shorter than the sum of the other two, so in the triangle formed by the listener and the loudspeakers $s_1 < s_2 + d$, that is, the path difference is always smaller than the distance $d$ between the loudspeakers; it approaches $d$ only very far to the side.
 
 As the listener moves away from the perpendicular bisector to either side, the path difference grows from zero towards $d$, so every destructive path difference smaller than $d$ occurs once on each side.
+
+In the figure the path is $4.0\,\text{m}$ in front of the loudspeakers; the number of quiet points does not depend on the distance.
+
+<svg data-fig="fy5-12/matkaero"></svg>
+
 **Formula:** $\lambda = \dfrac{v}{f}$ and the condition $\left(n + \tfrac{1}{2}\right)\lambda < d$; when there are $k$ numbers $n$ that meet the condition, $N = 2k$
 **Conversions:** None needed: the speed is in $\text{m/s}$ and the frequency in hertz, so the wavelength comes out in metres like $d$.
 **Substitution:** $\lambda = \dfrac{340\,\text{m/s}}{340\,\text{Hz}} = 1.0\,\text{m}$; the destructive path differences are $0.5\,\text{m}$, $1.5\,\text{m}$, $2.5\,\text{m}$, $3.5\,\text{m}$, …, of which $n = 0, 1, 2$ meet the condition $\Delta s < 3.0\,\text{m}$, that is, $k = 3$; $N = 2 \cdot 3 = 6$

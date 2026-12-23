@@ -91,6 +91,11 @@ Se saapuu harja harjan kanssa. Heikentävissä pisteissä se on vielä puoli jak
 **Periaate:** Hiljaista on heikentävässä interferenssissä, $\Delta s = \left(n + \tfrac{1}{2}\right)\lambda$. Kolmion yksi sivu on lyhyempi kuin kahden muun sivun summa. Kuulijan ja kaiuttimien muodostamassa kolmiossa on siis $s_1 < s_2 + d$. Matkaero on aina pienempi kuin kaiuttimien väli $d$.
 
 Se lähestyy arvoa $d$ vasta hyvin kaukana sivulla. Kun kuulija etääntyy keskinormaalilta kummalle puolelle tahansa, matkaero kasvaa nollasta kohti arvoa $d$. Jokainen heikentävä matkaero, joka on pienempi kuin $d$, esiintyy siis kerran kummallakin puolella.
+
+Kuvassa polku on $4{,}0\,\text{m}$ kaiuttimien edessä. Hiljaisten kohtien lukumäärä ei riipu etäisyydestä.
+
+<svg data-fig="fy5-12/matkaero"></svg>
+
 **Kaava:** $\lambda = \dfrac{v}{f}$ ja ehto $\left(n + \tfrac{1}{2}\right)\lambda < d$. Kun ehdon täyttäviä lukuja $n$ on $k$ kappaletta, $N = 2k$.
 **Muunnokset:** Ei tarvita. Nopeus on yksikössä $\text{m/s}$ ja taajuus hertseinä, joten aallonpituus saadaan metreinä kuten $d$.
 **Sijoitus:** $\lambda = \dfrac{340\,\text{m/s}}{340\,\text{Hz}} = 1{,}0\,\text{m}$. Heikentävät matkaerot ovat $0{,}5\,\text{m}$, $1{,}5\,\text{m}$, $2{,}5\,\text{m}$, $3{,}5\,\text{m}$, … Niistä ehdon $\Delta s < 3{,}0\,\text{m}$ täyttävät $n = 0, 1, 2$ eli $k = 3$. Siis $N = 2 \cdot 3 = 6$

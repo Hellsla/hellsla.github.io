@@ -261,9 +261,38 @@ def speaker_grid():
     return f.svg()
 
 
-FIGURES = {"hero": hero, "pulssit": pulses, "kuvio": pattern, "matkaero": path_difference, "ehdot": conditions, "fourier": fourier, "ruudukko-tehtava": speaker_grid}
+from figlib import HOT
+
+
+def matkaero():
+    """fy5-12-L3-01: d = 3,0 m, λ = 1,0 m; polun etäisyys 4,0 m on kuvan oma oletus (vastaus ei riipu siitä)."""
+    d, lam, D = 3.0, 340 / 340, 4.0
+    ds = lambda x: abs(math.hypot(x + d / 2, D) - math.hypot(x - d / 2, D))
+    xs = [math.sqrt((h / 2) ** 2 * (1 + D * D / ((d / 2) ** 2 - (h / 2) ** 2))) for h in (0.5, 1.5, 2.5)]
+    assert all(abs(ds(x) - h) < 1e-9 for x, h in zip(xs, (0.5, 1.5, 2.5))) and xs[-1] < 10
+    f = Fig("fy512-matkaero", 390, "Kuvaaja mittakaavassa: matkaero Δs metreinä kuulijan paikan x funktiona, kun x on mitattu "
+            "keskinormaalilta polkua pitkin ja polku on 4,0 m kaiuttimien edessä. Käyrä on V-muotoinen: nolla kohdassa x = 0 ja "
+            "nousee kummallakin puolella loiveten kohti kaiuttimien väliä 3,0 m, jota se ei saavuta. Vaakaviivat ovat matkaeroilla "
+            "0,5 m, 1,5 m ja 2,5 m. Käyrä leikkaa kunkin kahdesti, yhteensä kuusi hiljaista kohtaa.")
+    ax = Axes(f, (84, 310), (486, 60), x=(-10, 10), y=(0, 3.5), xticks=[-10, -5, 0, 5, 10], yticks=[1, 2, 3],
+              xlabel=r"x\ (\text{m})", ylabel=r"\Delta s\ (\text{m})", grid=False, origin_label=False,
+              xfmt=lambda v: str(int(v)).replace("-", "−") if False else str(int(v)))
+    f.line(ax.X(-10), ax.Y(3), ax.X(10), ax.Y(3), INK, 2, "3 5")
+    f.tex(ax.X(-4), ax.Y(3) - 20, r"d = 3{,}0\,\text{m}", "middle")
+    for h, lab in ((0.5, r"\tfrac{1}{2}\lambda"), (1.5, r"\tfrac{3}{2}\lambda"), (2.5, r"\tfrac{5}{2}\lambda")):
+        f.line(ax.X(-10), ax.Y(h), ax.X(10), ax.Y(h), MUTED, 1.5, "8 6")
+        f.tex(ax.X(10) + 30, ax.Y(h), lab, "middle", MUTED)
+    ax.curve(ds, -10, 10, COLD, 3.5, steps=400)
+    for x, h in zip(xs, (0.5, 1.5, 2.5)):
+        for sx in (-x, x): ax.point(sx, h, HOT, 7)
+    f.tex(300, 368, r"\text{punaiset pisteet: hiljaiset kohdat}", "middle", HOT)
+    return f.svg()
+
+
+FIGURES = {"matkaero": matkaero, "hero": hero, "pulssit": pulses, "kuvio": pattern, "matkaero": path_difference, "ehdot": conditions, "fourier": fourier, "ruudukko-tehtava": speaker_grid}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "matkaero": 'reveals: the six quiet points of the solution of task fy5-12-L3-01',
     "pulssit": "reveals: pulses add while they overlap and pass through each other unchanged",
     "kuvio": "reveals: antinodal lines at Δs = 0 and λ, nodal lines at λ/2 and 3λ/2 for d = 2λ",
     "matkaero": "safe: geometry of s1, s2 and Δs = s1 − s2 without numbers",

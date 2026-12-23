@@ -581,12 +581,75 @@ def ex_purkki():
     return f.svg()
 
 
-FIGURES = {"opt-equal": opt_support_equal, "opt-moved": opt_support_moved, "opt-far": opt_support_far, "opt-both": opt_support_both,
+def arc(f, x, y, r, a0, a1, color=INK):
+    p = lambda a: (x + r * math.cos(math.radians(a)), y - r * math.sin(math.radians(a)))
+    (x0, y0), (x1, y1) = p(a0), p(a1)
+    f.path(f"M{n(x0)},{n(y0)} A{r},{r} 0 0 0 {n(x1)},{n(y1)}", "none", color, 2)
+
+def tikkaat():
+    """fy5-2-L3-04 liukumisen rajalla: L = 5,00 m, 12,0 kg, 65°, henkilö 75,0 kg, μ0 = 0,40."""
+    L, mt, mh, al, mu = 5.0, 12.0, 75.0, math.radians(65), 0.40
+    Gt, Gh = mt * g, mh * g
+    N = Gt + Gh; fr = mu * N; Ns = fr
+    s = (Ns * L * math.sin(al) - Gt * L / 2 * math.cos(al)) / (Gh * math.cos(al))
+    assert abs(s - 4.575) < 0.001
+    k = 0.30                                 # kuvayksikköä / N
+    px = 84.0                                # kuvayksikköä / m
+    f = Fig("fy52-tikkaat", 580, "Seinää vasten nojaavien tikkaiden voimakuvio liukumisen rajalla, voimat mittakaavassa. Tikkaat "
+            "ovat 65 asteen kulmassa lattiaan. Alapäässä lattian tukivoima N osoittaa ylös ja lepokitka vaakasuoraan kohti seinää. "
+            "Yläpäässä seinän tukivoima N_s osoittaa vaakasuoraan seinästä poispäin ja on yhtä pitkä kuin kitka. Tikkaiden paino "
+            "G_t osoittaa alas tikkaiden keskeltä ja henkilön paino G_h alas kohdasta, joka on matkan s = 4,58 m päässä "
+            "alapäästä. Alla momenttipisteen O eli alapään suhteen varret: s kertaa cos α henkilön painolle ja L kertaa sin α "
+            "seinän voimalle.", width=430, size=20)
+    foot = (150.0, 440.0)
+    u = (math.cos(al), math.sin(al))
+    P = lambda d: (foot[0] + u[0] * d * px, foot[1] - u[1] * d * px)
+    top = P(L); mid = P(L / 2); man = P(s)
+    ground(f, 40, top[0], foot[1])
+    # seinä
+    wx = top[0] + 9 * math.sin(al)
+    f.line(wx, 40, wx, foot[1], INK, 3)
+    y = 48
+    while y < foot[1] - 8: f.line(wx, y + 10, wx + 12, y, MUTED, 1.5); y += 16
+    cx, cy = mid
+    d = FBD(f, k, body=(cx, cy, L * px, 18, 65), m=mt + mh, a=(0, 0), draw_body=True)
+    d.force("G_t", (0, -Gt), mid, kind="gravity", tex=r"\overline{G}_\text{t}", lab=(24, 6))
+    d.force("G_h", (0, -Gh), man, kind="other", tex=r"\overline{G}_\text{h}", lab=(-28, -70))
+    d.force("N", (0, N), foot, kind="normal", surface=0, tex=r"\overline{N}", lab=(-22, 8))
+    d.force("F_mu", (fr, 0), foot, kind="friction", surface=0, tex=r"\overline{F}_{\mu}", lab=(24, -20))
+    d.force("N_s", (-Ns, 0), top, kind="normal", surface=90, outward=(-1, 0), tex=r"\overline{N}_\text{s}", lab=(26, -22))
+    d.draw()
+    f.circle(foot[0], foot[1], 6, WHITE, INK, 2.5); f.tex(foot[0] - 24, foot[1] + 20, "O", "middle")
+    arc(f, foot[0], foot[1], 40, 0, 65)
+    f.tex(foot[0] + 52 * math.cos(al / 2) + 6, foot[1] - 52 * math.sin(al / 2) - 4, r"\alpha", "start")
+    # s tikkaiden suuntaisesti
+    off = (-u[1] * 40, -u[0] * 40)
+    a0 = (foot[0] + off[0], foot[1] + off[1]); a1 = (man[0] + off[0], man[1] + off[1])
+    f.line(a0[0], a0[1], a1[0], a1[1], MUTED, 2)
+    for p in (a0, a1): f.line(p[0] - u[1] * 8, p[1] - u[0] * 8, p[0] + u[1] * 8, p[1] + u[0] * 8, MUTED, 2)
+    f.tex((a0[0] + a1[0]) / 2 - 20, (a0[1] + a1[1]) / 2 - 8, "s", "end")
+    # varret
+    def dim(x1, x2, y, lab):
+        f.line(x1, y, x2, y, INK, 2)
+        for x in (x1, x2): f.line(x, y - 8, x, y + 8, INK, 2)
+        f.tex((x1 + x2) / 2, y + 22, lab, "middle")
+    f.line(man[0], man[1], man[0], 500, MUTED, 1.5, "6 5"); f.line(foot[0], foot[1] + 8, foot[0], 500, MUTED, 1.5, "6 5")
+    dim(foot[0], man[0], 500, r"s\cos\alpha")
+    vx = 36
+    f.line(vx, top[1], top[0] - Ns * k - 4, top[1], MUTED, 1.5, "6 5")
+    f.line(vx, top[1], vx, foot[1], INK, 2)
+    for yy in (top[1], foot[1]): f.line(vx - 8, yy, vx + 8, yy, INK, 2)
+    f.tex(vx + 12, (top[1] + foot[1]) / 2 - 40, r"L\sin\alpha", "start")
+    return f.svg()
+
+
+FIGURES = {"tikkaat": tikkaat, "opt-equal": opt_support_equal, "opt-moved": opt_support_moved, "opt-far": opt_support_far, "opt-both": opt_support_both,
            "hero": hero, "pari": couple, "kaatuu": tipping, "lankku": kaava_plank, "komponentit": components, "hirsi": log_fbd,
            "virhe": error_plank, "lauta": board_scene, "lauta-voimat": board_fbd, "keinu-voimat": seesaw_fbd,
            "hylly": shelf, "kyltti": sign, "ex-sorkkarauta": ex_sorkkarauta, "ex-lankku": ex_lankku, "ex-purkki": ex_purkki}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "tikkaat": 'reveals: the force diagram and distances of the solution of task fy5-2-L3-04 (ladder at the limit of slipping)',
     "ex-sorkkarauta": "safe: situation picture of task fy5-2-L1-01 (distances and the hand's 80 N); no force on the nail or at the pivot",
     "ex-lankku": "safe: situation picture of task fy5-2-L2-01 (lengths, support positions, mass); no forces",
     "ex-purkki": "safe: situation picture of task fy5-2-L2-08 (lengths, weights as labels); no forces",

@@ -373,11 +373,46 @@ def pick_f_higher():
     return _pick_f("fy514-pick-higher", _F_BASE + "Kuultu taajuus on koko ajan vakio ja suurempi kuin f0: käyrä on vaakasuora f0:n yläpuolella.", lambda t: 1.2)
 
 
-FIGURES = {"pick-rise": pick_f_rise, "pick-same": pick_f_same, "pick-lower": pick_f_lower, "pick-higher": pick_f_higher,
+def huojunta():
+    """fy5-14-L3-02: viritysääni 440 Hz, huojunta 4 Hz; kiristys nostaa taajuutta 2 Hz."""
+    f0, fH, df = 440, 4, 2
+    lo, hi = f0 - fH, f0 + fH
+    assert abs(lo + df - f0) == 2 and abs(hi + df - f0) == 6
+    f = Fig("fy514-huojunta", 340, "Taajuusakseli 434 hertsistä 448 hertsiin. Viritysääni on 440 Hz. Kielen taajuus voi olla joko "
+            "436 Hz tai 444 Hz, koska kummankin ero viritysääneen on 4 Hz. Kiristäminen nostaa taajuutta 2 Hz. Taajuudesta 436 Hz "
+            "kieli siirtyy 438 hertsiin ja ero pienenee 2 hertsiin, joten huojunta hidastuu. Taajuudesta 444 Hz kieli siirtyy 446 "
+            "hertsiin ja ero kasvaa 6 hertsiin, joten huojunta nopeutuu, kuten havaittiin.")
+    X = lambda v: 40 + (v - 434) * 37.0
+    y = 200
+    f.arrow(20, y, 586, y, INK, 2.5, 14)
+    for v in range(434, 449):
+        f.line(X(v), y - (8 if v % 2 == 0 else 5), X(v), y + (8 if v % 2 == 0 else 5), INK, 2)
+        if v in (436, 440, 444): f.tex(X(v), y + 28, str(v), "middle")
+    f.tex(586, y + 58, r"f\ (\text{Hz})", "end")
+    f.line(X(f0), 80, X(f0), y, INK, 3, "7 5")
+    f.tex(X(f0), 24, r"\text{viritysääni}", "middle")
+    f.tex(X(f0), 56, r"440\,\text{Hz}", "middle")
+    for v, col, good in ((lo, MUTED, False), (hi, COLD, True)):
+        f.circle(X(v), y, 9, col, WHITE, 2)
+        f.circle(X(v + df), y, 9, WHITE, col, 3)
+        f.arrow(X(v), y - 28, X(v + df), y - 28, col, 4, 16)
+        f.tex((X(v) + X(v + df)) / 2, y - 56, r"\text{kiristys}", "middle", col)
+    def br(a, b, yy, lab, col):
+        f.line(X(a), yy, X(b), yy, col, 2)
+        for v in (a, b): f.line(X(v), yy - 8, X(v), yy + 8, col, 2)
+        f.tex((X(a) + X(b)) / 2, yy + 22, lab, "middle", col)
+    br(438, 440, 260, r"2\,\text{Hz}", MUTED); br(440, 446, 260, r"6\,\text{Hz}", COLD)
+    f.tex(X(437), 316, r"\text{hidastuu}", "middle", MUTED)
+    f.tex(X(443), 316, r"\text{nopeutuu: havainto}", "middle", COLD)
+    return f.svg()
+
+
+FIGURES = {"huojunta": huojunta, "pick-rise": pick_f_rise, "pick-same": pick_f_same, "pick-lower": pick_f_lower, "pick-higher": pick_f_higher,
            "hero": hero, "pitkittainen": longitudinal, "alueet": ranges, "sointi": timbre, "huojunta": beats,
            "doppler": doppler, "spektri-tehtava": spectrum_task, "huojunta-tehtava": beats_task}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
+    "huojunta": 'reveals: the solution of task fy5-14-L3-02 (the frequencies 436/444 Hz and which one it is)',
     "pick-rise": "safe: one option of task fy5-14-L1-07 (heard frequency rising), no verdict",
     "pick-same": "safe: one option of task fy5-14-L1-07 (heard frequency equal to f0), no verdict",
     "pick-lower": "safe: one option of task fy5-14-L1-07 (constant, lower than f0), no verdict",
