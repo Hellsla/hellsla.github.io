@@ -1,8 +1,6 @@
 """Figures only the lesson slides use (scripts/oppituntikalvot.py, "kalvo/<name>"). Colours as in the page's figures and
 force diagrams (scripts/fbd.py): velocity blue, force red, acceleration orange; water and materials as in figures.py."""
 import re
-import pathlib
-import importlib.util
 import figlib
 from figlib import Fig, INK, MUTED, WHITE, SAND, GRAIN, GLASS, COLD, WATER, WATER_LIGHT, ALUMINIUM, IRON, ICE, METAL_EDGE, n
 from fbd import FBD, FORCE
@@ -10,24 +8,6 @@ import herolib as H
 from herolib import grad
 
 FN = r"\overline{F}_\text{noste}"
-# every force starts on the body (teacher, B 815): the buoyancy at the lower face, pointing up
-_spec = importlib.util.spec_from_file_location("fy417_page_figures", pathlib.Path(__file__).with_name("figures.py"))
-page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
-
-
-class _OnBody(FBD):
-    """A page figure's buoyancy drawn as a push from below starts at the lower face instead; labelled below its tail."""
-    def force(self, sym, vec, at, kind="other", push=False, lab=None, **kw):
-        L = abs(vec[1]) * self.s
-        if push: lab = (-28, L + 22)
-        return super().force(sym, vec, at, kind, lab=lab, **kw)
-
-
-def ydin():
-    """The page's Ydinajatus figure (the simulation slides' poster) with the slide's force rules."""
-    page.FBD = _OnBody
-    try: return page.ydin()
-    finally: page.FBD = FBD
 
 
 def place(fi, other):
@@ -66,7 +46,7 @@ def title():
     def draw(sym):
         d = FBD(f, 1.0, body=(cx, cy, 120, 80), a_dir=None, wrong="one force at a time (a reveal step)", draw_body=False)
         if sym == "G": d.force("G", (0, -150), (cx, cy), "gravity", lab=(36, -8))
-        else: d.force("F_noste", (0, 150), (cx - 32, cy + 40), "buoyancy", tex=FN, lab=place((-30, 178), (0, -24)))
+        else: d.force("F_noste", (0, 150), (cx - 32, cy + 40), "buoyancy", tex=FN, lab=(-10, 34), push=True)
         d.draw()
     f.rect(cx - 60, cy - 40, 120, 80, "#f6f1e6", INK, 3)
     step(f, "G", lambda: draw("G")); step(f, "F", lambda: draw("F"))
@@ -77,7 +57,7 @@ def _opt(name, desc, Fn, wrong):
     f = Fig(f"kal-opt-{name}", 340, desc, width=300, size=34)
     d = FBD(f, 1.0, body=(140, 130, 100, 60), a_dir=None, wrong=wrong)
     d.force("G", (0, -100), (140, 130), "gravity", lab=(34, -6))
-    if Fn: d.force("F_noste", (0, Fn), (110, 160), "buoyancy", tex=FN, lab=place((-36, Fn + 24), (-44, Fn + 24)))
+    if Fn: d.force("F_noste", (0, Fn), (110, 160), "buoyancy", tex=FN, lab=(-12, 34), push=True)
     d.draw()
     return f.svg()
 
@@ -93,15 +73,15 @@ def pressure():
     f = Fig("kal-press", 460, "Kokonaan veden alla oleva kuutio: veden painevoimat ovat sitä suurempia, mitä syvemmällä pinta on. Sivuvoimat kumoavat toisensa.", size=32)
     surf = 50
     tank(f, 40, 20, 520, 420, surf, "kal-p-w")
-    f.rect(180, 130, 240, 200, SAND, INK, 3)
-    k = 0.35                                        # each arrow starts on the face the water presses on and points into the cube
-    for x in (270, 300, 330):
-        f.arrow(x, 130, x, 130 + k * (130 - surf), FORCE, 6, 18)
-        f.arrow(x, 330, x, 330 - k * (330 - surf), FORCE, 6, 18)
-    for y in (180, 250):
+    f.rect(220, 150, 160, 160, SAND, INK, 3)
+    k = 0.5
+    for x in (260, 300, 340):
+        f.arrow(x, 150 - k * (150 - surf), x, 150, FORCE, 6, 18)
+        f.arrow(x, 310 + k * (310 - surf), x, 310, FORCE, 6, 18)
+    for y in (190, 270):
         L = k * (y - surf)
-        f.arrow(180, y, 180 + L, y, FORCE, 6, 18)
-        f.arrow(420, y, 420 - L, y, FORCE, 6, 18)
+        f.arrow(220 - L, y, 220, y, FORCE, 6, 18)
+        f.arrow(380 + L, y, 380, y, FORCE, 6, 18)
     return f.svg()
 
 
@@ -119,7 +99,7 @@ def lump():
         Gn = 162 if ox == 0 else 60
         d = FBD(f, 1.0, body=(cx, cy, 80, 46), a_dir=(0, -1) if ox == 0 else (0, 0))
         d.force("G", (0, -Gn), (cx, cy), "gravity", lab=(32, -6))
-        d.force("F_noste", (0, 60), (cx - 26, cy + 23), "buoyancy", tex=FN, lab=place((-36, 88), (0, -24)))
+        d.force("F_noste", (0, 60), (cx - 26, cy + 23), "buoyancy", tex=FN, lab=(-28, 30), push=True)
         d.draw()
     f.line(300, 20, 300, 490, "#c9c2b2", 2, "6 6")
     return f.svg()
@@ -140,7 +120,7 @@ def depth():
             d = FBD(f, 1.0, body=(cx, 200, 70, 44), a_dir=(0, 0))
             d.force("G", (0, -110), (cx, 200), "gravity", lab=(34, -8))
             d.force("T", (0, 70), (cx + 18, 178), "tension", rope=(0, 1), lab=(28, 0))
-            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=place((-42, 60), (-52, 60)))
+            d.force("F_noste", (0, 40), (cx - 20, 222), "buoyancy", tex=FN, lab=(-48, 16), push=True)
             d.draw()
         step(f, "eq", arrows)
     return f.svg()
@@ -161,7 +141,7 @@ def states():
             wood(f, ox + 75, by if ox == 400 else 60, 50)
         d = FBD(f, 1.0, body=(ox + 100, 300, 70, 44), a_dir=(0, -1) if ox == 0 else (0, 0) if ox == 200 else (0, 1))
         d.force("G", (0, -Gn), (ox + 100, 300), "gravity", lab=(38, -6))
-        d.force("F_noste", (0, Fn), (ox + 78, 322), "buoyancy", tex=FN, lab=place((-32, Fn + 26), (0, -24 if Fn > 50 else -46)))
+        d.force("F_noste", (0, Fn), (ox + 78, 322), "buoyancy", tex=FN, lab=(-36 if ox == 0 else -24, 24), push=True)
         d.draw()
         f.tex(ox + 100, 512, rel, "middle", INK, place(30, 26), 190)
     f.line(200, 40, 200, 520, "#c9c2b2", 2, "6 6"); f.line(400, 40, 400, 530, "#c9c2b2", 2, "6 6")
@@ -179,7 +159,7 @@ def floating():
     f.tex(420, 218, r"V_\text{syrj}", "middle", MUTED, 34, 90)
     d = FBD(f, 1.0, body=(530, 190, 90, 56), a_dir=(0, 0))
     d.force("G", (0, -110), (530, 190), "gravity", lab=(32, -8))
-    d.force("F_noste", (0, 110), (504, 218), "buoyancy", tex=FN, lab=place((-64, -2), (0, -24)))
+    d.force("F_noste", (0, 110), (504, 218), "buoyancy", tex=FN, lab=(-14, 34), push=True)
     d.draw()
     return crop(f.svg(), 14, 20, 570, 380)
 
@@ -200,7 +180,7 @@ def cube_fbd():
     f = Fig("kal-cubef", 360, "Voimakuvio: paino G alas ja noste F noste ylös, yhtä pitkinä.", size=36)
     d = FBD(f, 1.0, body=(300, 160, 130, 70), a_dir=(0, 0))
     d.force("G", (0, -100), (300, 160), "gravity", lab=(36, -8))
-    d.force("F_noste", (0, 100), (262, 195), "buoyancy", tex=FN, lab=place((-30, 128), (0, -24)))
+    d.force("F_noste", (0, 100), (262, 195), "buoyancy", tex=FN, lab=(-24, 34), push=True)
     d.draw()
     return crop(f.svg(), 140, 50, 320, 300)
 
@@ -217,7 +197,7 @@ def balloon():
     cx, cy = 460, 220
     d = FBD(f, 1.0, body=(cx, cy, 100, 60), a_dir=(0, 0))
     d.force("G", (0, -70), (cx, cy), "gravity", lab=(34, -8))
-    d.force("F_noste", (0, 140), (cx - 26, cy + 30), "buoyancy", tex=FN, lab=place((-34, 166), (0, -24)))
+    d.force("F_noste", (0, 140), (cx - 26, cy + 30), "buoyancy", tex=FN, lab=(-10, 32), push=True)
     d.force("N", (0, -70), (cx + 34, cy - 30), "normal", surface=0, outward=(0, -1), lab=(24, -88))
     d.draw()
     return f.svg()
@@ -235,10 +215,10 @@ def hang():
     d = FBD(f, 1.0, body=(cx, cy, 100, 60), a_dir=(0, 0))
     d.force("G", (0, -150), (cx, cy), "gravity", lab=(36, -8))
     d.force("T", (0, 90), (cx + 24, cy - 30), "tension", rope=(0, 1), lab=(32, 0))
-    d.force("F_noste", (0, 60), (cx - 26, cy + 30), "buoyancy", tex=FN, lab=place((-42, 82), (-56, 82)))
+    d.force("F_noste", (0, 60), (cx - 26, cy + 30), "buoyancy", tex=FN, lab=(-52, 12), push=True)
     d.draw()
     return f.svg()
 
 
-FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "pressure": pressure, "ydin": ydin,
+FIGURES = {"title": title, "opt-a": opt_a, "opt-b": opt_b, "opt-c": opt_c, "opt-d": opt_d, "pressure": pressure,
            "lump": lump, "states": states, "depth": depth, "floating": floating, "cube": cube, "cube-fbd": cube_fbd, "balloon": balloon, "hang": hang}

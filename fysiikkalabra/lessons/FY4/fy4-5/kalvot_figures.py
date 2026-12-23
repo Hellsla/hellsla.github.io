@@ -145,7 +145,7 @@ def push_fbd():
     d = FBD(f, 1.35, body=(cx, cy, w, h), a_dir=(1, 0))
     d.force("G", (0, -G), (cx, cy), "gravity", lab=(30, -8))
     d.force("N", (0, G + F * math.sin(al)), (cx + 40, cy + h / 2), "normal", surface=0, lab=(32, 8))
-    d.force("F", (F * math.cos(al), -F * math.sin(al)), (cx - w / 2, cy - h / 2), "applied", lab=(-94, -70))   # the tail on the contact point (B 815)
+    d.force("F", (F * math.cos(al), -F * math.sin(al)), (cx - w / 2, cy - h / 2), "applied", push=True, lab=(-22, -10))
     d.draw()
     return crop(f.svg(), 140, 30, 300, 350)
 
@@ -253,12 +253,11 @@ def three():
         Fy = F * math.sin(al) * (1 if kind == "pull" else -1)
         d = FBD(f, 1.0, body=(cx, cy, w, h), a_dir=(0, 0) if kind == "rest" else (1, 0))
         d.force("G", (0, -G), (cx, cy), "gravity", lab=(30, -8))
-        nx = 40 if kind == "push" else -40     # on a push the handle's arrow takes the left half of the body
-        d.force("N", (0, G - Fy), (cx + nx, cy + h / 2), "normal", surface=0, lab=(28, -2) if kind == "push" else (-28, 28))
+        d.force("N", (0, G - Fy), (cx - 40, cy + h / 2), "normal", surface=0, lab=(-28, -2) if kind == "push" else (-28, 28))
         if kind == "pull":
             d.force("T", (F * math.cos(al), F * math.sin(al)), (cx + w / 2, cy - h / 2), "tension", rope=(math.cos(al), math.sin(al)), lab=(20, -10))
         if kind == "push":
-            d.force("F", (F * math.cos(al), -F * math.sin(al)), (cx - w / 2, cy - h / 2), "applied", lab=(-66, -50))
+            d.force("F", (F * math.cos(al), -F * math.sin(al)), (cx - w / 2, cy - h / 2), "applied", push=True, lab=(-20, -10))
 
         def draw(d=d, x=x, rel=rel):
             d.draw()

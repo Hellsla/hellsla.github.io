@@ -78,7 +78,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/tilanne",
+     "fig": "kalvo/tilanne", "crop": "4 0 600 420",
      "f": false
     }
    ],
@@ -138,7 +138,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/types",
+     "fig": "kalvo/types", "crop": "30 27 480 400",
      "f": false
     }
    ],

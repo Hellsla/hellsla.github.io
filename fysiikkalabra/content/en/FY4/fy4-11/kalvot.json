@@ -170,7 +170,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/brake-fbd"
+     "fig": "kalvo/brake-fbd", "crop": "60 42 440 370"
     },
     {
      "p": "When braking as hard as the grip allows:",

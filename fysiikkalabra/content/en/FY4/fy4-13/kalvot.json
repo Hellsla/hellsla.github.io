@@ -194,7 +194,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/rest-fall",
+     "fig": "kalvo/rest-fall", "crop": "3 0 500 380",
      "f": false
     }
    ]

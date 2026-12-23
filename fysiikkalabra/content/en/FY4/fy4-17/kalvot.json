@@ -54,7 +54,7 @@
        {"p": "$\\qf{F_\\text{buoyancy}} > \\qf{G}$: a body completely under water **rises**."},
        {"p": "$\\qf{F_\\text{buoyancy}} = \\qf{G}$: a body at rest **floats** partly submerged."}
      ],
-     "right": [{"fig": "kalvo/states", "f": false}],
+     "right": [{"fig": "kalvo/states", "crop": "-15 0 600 540", "f": false}],
      "notes": "The buoyant force on a rising body decreases as it sticks out above the surface, until it equals the weight. The pictures of the sinking and the rising body are from a moment when the resistance of the water is small."},
 
     {"type": "tilanne", "id": "kelluva", "box": "Situation", "title": "How large a part is under water?", "cols": "c46",
@@ -91,7 +91,7 @@
 
     {"type": "pohdi", "id": "laiva", "box": "Think about it", "title": "Why does a steel ship float but a steel ball sink?",
      "left": [
-       {"fig": "fy4-17/hero", "crop": "90 60 1060 480", "f": false},
+       {"fig": "fy4-17/hero", "crop": "90 68 1060 472", "f": false},
        {"p": "The hull of the ship is **hollow**: the ship displaces a huge amount of water."},
        {"p": "The mean density (mass divided by the whole volume of the hull, air included) is smaller than that of water."}
      ],

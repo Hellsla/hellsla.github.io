@@ -194,7 +194,7 @@
    ],
    "right": [
     {
-     "fig": "kalvo/push-fbd"
+     "fig": "kalvo/push-fbd", "crop": "135 30 300 350"
     }
    ],
    "notes": "Compare with pulling: the same magnitude of force, a different direction. Before the free-body diagram, ask which forces will appear."
