@@ -122,8 +122,8 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 **Kysytty:** nopein kulkuneuvo ja sen nopeus $v$ yksikössä $\text{m/s}$
 **Periaate:** Lukuarvoja voi verrata vasta, kun ne on ilmoitettu samassa yksikössä. Siksi kaikki nopeudet muunnetaan yksikköön $\text{m/s}$, ja suurin valitaan. Taulukon suurin lukuarvo $66{,}0$ ei kerro mitään, koska se on eri yksikössä kuin muut.
 **Kaava:** $$\begin{aligned} 1\,\text{solmu} &= 1{,}852\,\text{km/h} \\ 1\,\text{km/h} &= \dfrac{1000\,\text{m}}{3600\,\text{s}} \\ v &= n\cdot 1{,}852\,\text{km/h} \\ &= n\cdot 1{,}852\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} \end{aligned}$$ Tässä $n$ on solmujen määrä.
-**Muunnokset:** Pikalaiva $$\begin{aligned} &38{,}0\cdot1{,}852\,\text{km/h} \\ &= 70{,}38\,\text{km/h} \end{aligned}$$, kalastusvene $$\begin{aligned} &12{,}0\cdot1{,}852\,\text{km/h} \\ &= 22{,}22\,\text{km/h} \end{aligned}$$. Pyöräilijä on jo yksikössä $\text{m/s}$.
-**Sijoitus:** pikalaiva $70{,}38\,\text{km/h} = 70{,}38\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 19{,}55\,\text{m/s}$; juna $66{,}0\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 18{,}33\,\text{m/s}$; kalastusvene $22{,}22\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 6{,}17\,\text{m/s}$; pyöräilijä $9{,}0\,\text{m/s}$. Nopeusjärjestys on pikalaiva, juna, pyöräilijä, kalastusvene.
+**Muunnokset:** Pikalaiva $$\begin{aligned} &38{,}0\cdot1{,}852\,\text{km/h} \\ &= 70{,}376\,\text{km/h} \end{aligned}$$, kalastusvene $$\begin{aligned} &12{,}0\cdot1{,}852\,\text{km/h} \\ &= 22{,}22\,\text{km/h} \end{aligned}$$. Pyöräilijä on jo yksikössä $\text{m/s}$.
+**Sijoitus:** pikalaiva $70{,}376\,\text{km/h} = 70{,}376\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 19{,}549\,\text{m/s}$; juna $66{,}0\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 18{,}33\,\text{m/s}$; kalastusvene $22{,}22\cdot\dfrac{1000\,\text{m}}{3600\,\text{s}} = 6{,}17\,\text{m/s}$; pyöräilijä $9{,}0\,\text{m/s}$. Nopeusjärjestys on pikalaiva, juna, pyöräilijä, kalastusvene.
 **Vastaus:** nopein on pikalaiva, $19{,}5\,\text{m/s}$, kolme merkitsevää numeroa kuten lähtöarvossa $38{,}0$ solmua. Muunnoskerroin $1{,}852$ on tarkka.
 **Järkevyys:** Pikalaiva kulkee tunnissa $70\,\text{km}$ ja juna $66\,\text{km}$, joten laiva on vähän nopeampi. Pyöräilijän $9{,}0\,\text{m/s}$ on noin $32\,\text{km/h}$, mikä on alle kummankin.
 
@@ -222,7 +222,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
 **Kaava:** $$\begin{aligned} s &= c\,t \\ t &= \dfrac{s}{c} \end{aligned}$$
 **Muunnokset:** Nopeus on yksikössä $\text{m/s}$, joten matka muutetaan metreiksi: $s = 384\,400\,\text{km} = 384\,400\cdot10^{3}\,\text{m} = 3{,}844\cdot10^{8}\,\text{m}$.
 **Sijoitus:** $t = \dfrac{3{,}844\cdot10^{8}\,\text{m}}{2{,}998\cdot10^{8}\,\text{m/s}} = 1{,}282\,\text{s} \approx 1{,}28\,\text{s}$
-**Vastaus:** $t \approx 1{,}28\,\text{s}$ kolmella merkitsevällä numerolla. Kuun etäisyys MAFY-taulukossa (Aurinkokunta) on keskiarvo keskipisteestä keskipisteeseen. Signaalin matka ei ole tarkalleen se, joten kolme merkitsevää numeroa riittää. Vastaus hyväksytään, kun se on enintään noin $\pm 4\,\%$ oikeasta arvosta.
+**Vastaus:** $t \approx 1{,}28\,\text{s}$ kolmella merkitsevällä numerolla. Kuun etäisyys MAFY-taulukossa (Aurinkokunta) on keskiarvo keskipisteestä keskipisteeseen. Signaalin matka ei ole tarkalleen se, joten kolme merkitsevää numeroa riittää. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
 **Järkevyys:** Valo kulkee noin $3\cdot10^{8}\,\text{m}$ sekunnissa. Kuun etäisyys on noin $4\cdot10^{8}\,\text{m}$. Siksi kulkuaika on vähän yli sekunnin. Tulos sopii siihen.
 
 ## fy1-2-L2-08
@@ -296,4 +296,4 @@ $$\begin{aligned}
 
 **Vastaus:** $10^{-1}\,\text{m}$.
 
-**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain noin kymmenen senttimetriä. Siksi kellosignaalin nopeuden raja alkaa näkyä jo piirilevyn mitoissa.
+**Järkevyys:** Eri oletuksilla ($f = 2{,}5\ldots4{,}0\,\text{GHz}$) matka on $0{,}075\ldots0{,}12\,\text{m}$ eli aina sama suuruusluokka. Tulos on järkevä: jaksoja on miljardeja sekunnissa, joten yhden jakson aikana valo ehtii kulkea vain noin kymmenen senttimetriä. Se on samaa kokoluokkaa kuin piirilevyn mitat. Siksi alkaa näkyä, että kellosignaalin nopeudella on raja.

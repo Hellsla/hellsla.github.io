@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 89856d94e4cbda12
+CONTENT-HASH: 0d9116749dfdb6c5
 
 ## Blocking
 - none
 
 ## Polish
-- [Minor] fy1-4-open-exercises-L3-1280-7 (4-23) — the first line of the text still runs under the expand icon ("…time t. Plot"); shared component, not a per-lesson fix.
-- [Minor] fy1-4-open-exercises-L2-1280-10 — the table caption wraps into four lines in the narrow table; shared component.
+- [Minor] exercise 4-6 option thumbnails (fy1-4-open-exercises-1280-5) — tick numbers and axis labels are very small in the two-column grid; acceptable as option sketches, enlarge if the figures are next revised.
 
 ## Checked
-- Delta: exercises.json (4-23 wording about the two edge lines) and solutions.md (4-23 Principle and Reasonableness, 4-18 model answer c).
-- Opened fy1-4-open-exercises-L3-1280-7.png (4-23 task text, table, answer, solution start) and -8.png (Principle, Reading the graph, Formula, Substitution), L2-1280-10.png (4-18 task and table) and L2-1280-11.png (4-18 model answer c with 13.4 °C and 0.1 °C).
-- New wording is clear and has all numbers and units as LaTeX; the sentence "lines are drawn along the edges of the band and need not pass through any data point" is unambiguous and matches the Principle. Aligned blocks, the Answer box and the units are set correctly. No clipping or overflow. No figures changed.
-- The long Reasonableness paragraph of 4-23 sits below the captures I opened; it was judged from the diff text (all values in LaTeX with units).
+- Delta: 4-16 task text and 4-22 solution wording (linear range exceeded; may stretch permanently).
+- fy1-4-open-exercises-L2-1280-6 (4-16 new wording, table, answer), L3-1280-6 (4-22 solution), 1280-1 and 1280-5 (4-2; 4-6 option figures), contact-6 and contact-7 for levels 2 and 3 layout.
+- New wording is clear and idiomatic; numbers and units in LaTeX; option figures legible enough and distinct; no clipping or overflow.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+illustrations 4 · typography 5 · Finnish 5 · accessibility 4

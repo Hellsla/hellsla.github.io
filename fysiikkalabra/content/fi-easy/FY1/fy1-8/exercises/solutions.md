@@ -106,7 +106,7 @@
 **Muunnokset:** Lämpötilan lasku celsiusasteina on yhtä suuri kuin kelvineinä, joten $1\,{}^\circ\text{C}$:n muutos on $1\,\text{K}$ eikä muunnosta tarvita.
 **Sijoitus:** $r_1 = \dfrac{80{,}0\,{}^\circ\text{C} - 68{,}0\,{}^\circ\text{C}}{5{,}0\,\text{min}} = \dfrac{12{,}0\,\text{K}}{5{,}0\,\text{min}} = 2{,}4\,\text{K/min}$ ja $r_2 = \dfrac{52{,}0\,{}^\circ\text{C} - 47{,}0\,{}^\circ\text{C}}{5{,}0\,\text{min}} = \dfrac{5{,}0\,\text{K}}{5{,}0\,\text{min}} = 1{,}0\,\text{K/min}$, joten $r_1 - r_2 = 2{,}4\,\text{K/min} - 1{,}0\,\text{K/min} = 1{,}4\,\text{K/min}$
 **Vastaus:** $1{,}4\,\text{K/min}$, kaksi merkitsevää numeroa. Aikavälit $5{,}0\,\text{min}$ ja viimeisen jakson lasku $5{,}0\,\text{K}$ on annettu kahdella merkitsevällä numerolla.
-**Järkevyys:** Ensimmäinen laskunopeus on yli kaksinkertainen viimeiseen verrattuna. Tämä ero ei voi johtua pelkästä lukeman epävarmuudesta. Lukemien tarkkuuden perusteella se on noin $0{,}1\,\text{K}$. Hypoteesi tasaisesta laskusta ei siis päde. Lämpötila laskee sitä hitaammin, mitä lähempänä huoneen lämpötilaa vesi on.
+**Järkevyys:** Ensimmäinen laskunopeus on yli kaksinkertainen viimeiseen verrattuna. Tämä ero ei voi johtua pelkästä lukeman epävarmuudesta. Lukemien tarkkuuden perusteella lukeman epävarmuus on noin $0{,}1\,\text{K}$. Hypoteesi tasaisesta laskusta ei siis päde. Lämpötila laskee sitä hitaammin, mitä lähempänä huoneen lämpötilaa vesi on.
 
 ## fy1-8-L3-03
 **Annettu:** kokonaisaika $60\,\text{min}$, valmistelu $12\,\text{min}$, matkoja $N = 6$, yksi toisto $2{,}0\,\text{min}$
@@ -126,7 +126,7 @@
 ## fy1-8-L1-07
 **Kysytty:** mikä esitetyistä kysymyksistä on hyvä tutkimuskysymys.
 **Periaate:** Hyvä tutkimuskysymys on täsmällinen, ja siihen voi vastata mittaamalla. Siinä on yksi muutettava suure ja yksi mitattava suure. Koe pitää voida tehdä käytettävissä olevilla välineillä.
-**Mallivastaus:** Hyvä kysymys on ”Miten heilurin langan pituus vaikuttaa heilahdusajan pituuteen?” Langan pituutta voi muuttaa, heilahdusajan voi mitata ja muut tekijät voi pitää samoina. Kysymykset ”Millainen heiluri on?” ja ”Miksi heiluri ylipäätään heiluu?” ovat yhdelle kokeelle liian epämääräisiä tai laajoja. Kysymys ”Onko heiluri kiva?” ei koske mitattavaa suuretta.
+**Mallivastaus:** Hyvä kysymys on ”Miten heilurin langan pituus vaikuttaa heilahdusaikaan?” Langan pituutta voi muuttaa, heilahdusajan voi mitata ja muut tekijät voi pitää samoina. Kysymykset ”Millainen heiluri on ja mistä osista se on tehty?” ja ”Miksi heiluri ylipäätään heiluu edestakaisin?” ovat yhdelle kokeelle liian epämääräisiä tai laajoja. Kysymys ”Onko heiluri kiva?” ei koske mitattavaa suuretta.
 
 ## fy1-8-L1-08
 **Kysytty:** mikä lause kuuluu raportin tuloksiin eikä pohdintaan tai johtopäätökseen.

@@ -26,7 +26,7 @@
 **Conversions:** The distance is in metres and the time in seconds, so the result comes out directly in $\text{m/s}$.
 **Substitution:** $v = \dfrac{1.50\,\text{m}}{3.6\,\text{s}} = 0.4167\,\text{m/s}$
 **Answer:** $0.42\,\text{m/s}$, two significant figures like the time $3.6\,\text{s}$.
-**Reasonableness:** The result is of the order of an ordinary toy car, less than a third of walking pace ($1.4\,\text{m/s}$). Rough check: $0.4\,\text{m/s} \cdot 3.6\,\text{s} \approx 1.4\,\text{m}$, which is close to the distance $1.5\,\text{m}$.
+**Reasonableness:** The result is of the order of the speed of an ordinary toy car, less than a third of walking pace ($1.4\,\text{m/s}$). Rough check: $0.4\,\text{m/s} \cdot 3.6\,\text{s} \approx 1.4\,\text{m}$, which is close to the distance $1.5\,\text{m}$.
 
 ## fy1-8-L1-04
 **Given:** five measurements $24.1\,\text{cm}$, $24.4\,\text{cm}$, $24.0\,\text{cm}$, $24.3\,\text{cm}$ and $24.2\,\text{cm}$
@@ -128,9 +128,9 @@ The amount of water and the size of the sugar cube are controlled, that is, they
 ## fy1-8-L1-07
 **Find:** which of the questions presented is a good research question.
 **Principle:** A good research question is precise and can be answered by measuring. It names one variable that is changed and one quantity that is measured, and the experiment can be done with the equipment available.
-**Model answer:** A good question is “How does the length of the pendulum string affect the length of the period?” The length of the string can be changed, the period can be measured, and the other factors can be kept the same.
+**Model answer:** A good question is “How does the length of the pendulum string affect the period?” The length of the string can be changed, the period can be measured, and the other factors can be kept the same.
 
-The questions “What is a pendulum like?” and “Why does a pendulum swing at all?” are too vague or too broad for one experiment.
+The questions “What is a pendulum like and what parts is it made of?” and “Why does a pendulum swing back and forth at all?” are too vague or too broad for one experiment.
 
 The question “Is a pendulum nice?” does not concern a measurable quantity.
 

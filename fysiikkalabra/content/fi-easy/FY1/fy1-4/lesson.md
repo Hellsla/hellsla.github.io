@@ -233,7 +233,7 @@ Lineaarinen malli on fysikaalinen malli. Se on mittauksiin perustuva yksinkertai
 
 Vakiotermi voi olla nolla. Silloin suora kulkee origon eli pisteen $(0;\ 0)$ kautta ja suureet ovat suoraan verrannolliset: kaksinkertainen $x$ antaa kaksinkertaisen $y$:n.
 
-Mittaukset tukevat mallia vain mitatulla alueella. Sen ulkopuolelta mittaukset eivät kerro mitään. Mitattujen pisteiden väliltä voi arvioida arvoja mallin avulla. Sitä kutsutaan interpoloinniksi.
+Mittaukset tukevat mallia vain mitatulla alueella. Mitattujen pisteiden väliltä voi arvioida arvoja mallin avulla. Sitä kutsutaan interpoloinniksi.
 
 Suoraa voi jatkaa mitatun alueen ulkopuolelle. Sitä kutsutaan ekstrapoloinniksi. Silloin oletetaan, että riippuvuus pysyy samanlaisena. Tulos on vain arvio.
 

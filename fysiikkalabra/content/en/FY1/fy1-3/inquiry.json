@@ -35,7 +35,7 @@
         },
         {
           "text": "The ball rolls exactly $2.40\\,\\text{s}$ and not a bit more.",
-          "feedback": "A measurement result does not give an exact value. The number of significant figures tells how far you can trust the result, not that the true value is exactly that."
+          "feedback": "A measurement result does not give an exact value. Here the significant figures tell that the stopwatch shows hundredths. They do not tell how close the result is to the true value: the uncertainty of a hand-timed result is much larger than a hundredth."
         },
         {
           "text": "The zero tells that the stopwatch has been set correctly.",
@@ -159,9 +159,9 @@
         "prompt": "What does the table show as $n$ grows?",
         "choices": [
           {
-            "text": "The difference of the mean from the true time becomes smaller, but half of the range stays at about $0.25\\,\\text{s}$.",
+            "text": "The difference of the mean from the true time becomes smaller, but half of the range settles at about $0.25\\,\\text{s}$.",
             "correct": true,
-            "feedback": "Correct. In the row $n = 1$ the mean is a single result and the difference from the true time is $-0.22\\,\\text{s}$, in the row $n = 40$ the difference is less than $0.01\\,\\text{s}$. Half of the range stays at about $0.25\\,\\text{s}$, because the individual measurements still fluctuate. In the row $n = 1$ half of the range is zero, because there is only one result."
+            "feedback": "Correct. In the row $n = 1$ the mean is a single result and the difference from the true time is $-0.22\\,\\text{s}$, in the row $n = 40$ the difference is less than $0.01\\,\\text{s}$. Half of the range settles at about $0.25\\,\\text{s}$, because the individual measurements still fluctuate. In the row $n = 1$ half of the range is zero, because there is only one result."
           },
           {
             "text": "Both the difference of the mean and half of the range become smaller towards zero.",
@@ -381,12 +381,12 @@
           "feedback": "The mean damps random error, but the result $4.31\\,\\text{s}$ differs from the others by more than a second, while the others are within $0.2\\,\\text{s}$ of each other. It is probably a gross error, and if it were included, it would move the mean about $0.2\\,\\text{s}$ up."
         },
         {
-          "text": "Check the result $4.31\\,\\text{s}$ and measure again if necessary. The result is left out only if there is a clear reason for it, for example a stopwatch stopped late, and leaving it out is justified and recorded.",
+          "text": "Check the result $4.31\\,\\text{s}$ and reject it only if there is a clear reason for it.",
           "correct": true,
           "feedback": "Correct. The result $4.31\\,\\text{s}$ differs from the others by more than a second, so it is probably a gross error, for example a stopwatch stopped late or a wrongly recorded reading. If the check reveals a gross error, the result is left out, the reason is recorded and a new measurement is made in its place. Merely differing from the others is not yet a reason to remove a result."
         },
         {
-          "text": "Leave out the largest and smallest results, $4.31\\,\\text{s}$ and $3.07\\,\\text{s}$, because the extremes are always wrong.",
+          "text": "Always leave out the largest and smallest results, because they are wrong.",
           "feedback": "The extremes are not automatically wrong: $3.07\\,\\text{s}$ is only $0.05\\,\\text{s}$ smaller than the next result, and it belongs to the ordinary scatter. A result that clearly differs, here $4.31\\,\\text{s}$, is checked, and it is left out only if the cause of the error is found."
         },
         {
@@ -404,12 +404,12 @@
       "prompt": "A student's ruler has a worn zero end, so all readings are about $0.4\\,\\text{cm}$ too large. She measures the length of a glass tube ten times and calculates the mean. She reasons: ten measurements cancel the errors, so the result is certainly correct. Where is the mistake?",
       "choices": [
         {
-          "text": "The mean only damps random error. A worn zero end is a systematic error, which is in every reading and so also in the mean.",
+          "text": "The mean only damps random error. A worn zero end is a systematic error.",
           "correct": true,
           "feedback": "Correct. A systematic error does not vary from one measurement to the next, so the mean does not damp it. It is noticed by comparing with a known length and corrected by subtracting."
         },
         {
-          "text": "There should be a hundred measurements and not ten, and then the error would cancel.",
+          "text": "There should be a hundred measurements and not ten, and then the worn zero end would cancel.",
           "feedback": "Adding repeats does not help, because the error is in the same direction in every reading. In experiment 2 the 40 measurements of the model did not remove the systematic error $0.30\\,\\text{s}$."
         },
         {
@@ -470,9 +470,9 @@
       "prompt": "The same quantity is measured ten times with an instrument. All readings are very close to each other, but all are clearly larger than the known reference value. What can you conclude?",
       "choices": [
         {
-          "text": "Repeatability is good, but the measurement has a systematic error, so the result is not accurate.",
+          "text": "Repeatability is good, but the measurement has a systematic error.",
           "correct": true,
-          "feedback": "Correct. Readings close to each other mean a small random error. The fact that all are on the same side of the reference value reveals a systematic error."
+          "feedback": "Correct. Readings close to each other mean a small random error. The fact that all are on the same side of the reference value reveals a systematic error. So the result is not accurate."
         },
         {
           "text": "Random error is large, because the results differ from the reference value.",
@@ -483,7 +483,7 @@
           "feedback": "Repeating tells only about repeatability. A reliable measurement must also be accurate, and here all readings are off in the same way."
         },
         {
-          "text": "A systematic error disappears when the mean of the results is calculated.",
+          "text": "A systematic error disappears when the mean of the results is taken.",
           "feedback": "The mean damps random error, because the deviations cancel each other. A systematic error is in the same direction in every result, so it stays in the mean."
         }
       ]
@@ -496,7 +496,7 @@
       "prompt": "A student times the rolling of a ball by hand with a stopwatch that shows hundredths of a second. The stopwatch stops at a reading of $2.47\\,\\text{s}$. What is the most reasonable estimate of the uncertainty of this single time?",
       "choices": [
         {
-          "text": "Of the order of tenths of a second, for example about $0.2\\,\\text{s}$, because the stopwatch is started and stopped by hand.",
+          "text": "About $0.2\\,\\text{s}$, because the stopwatch is started and stopped by hand.",
           "correct": true,
           "feedback": "Correct. The smallest step of the display, $0.01\\,\\text{s}$, is the resolution of the stopwatch, but the total uncertainty of a measurement is also affected by the method of measurement. Reaction time varies in starting and stopping, so the uncertainty of a time taken by hand is of the order of tenths of a second. By repeating the measurement you can estimate the scatter with half of the range."
         },
@@ -509,7 +509,7 @@
           "feedback": "Half of the smallest scale division is a simple estimate of the uncertainty of a reading when a value is read from a scale. However, the total uncertainty of a measurement is also affected by the method of measurement and other sources of error. Here the reading is easy to record, but a stopwatch started and stopped by hand brings, because of reaction time, an uncertainty of tenths of a second."
         },
         {
-          "text": "There is no uncertainty, because a digital display does not require interpreting a scale.",
+          "text": "There is no uncertainty, because a digital display does not need to be interpreted.",
           "feedback": "A digital display removes the interpreting of a scale, but not the uncertainty of the method of measurement. Every measurement result has an uncertainty. In a time taken by hand it is caused above all by reaction time, which varies from one measurement to the next."
         }
       ]

@@ -236,6 +236,11 @@ The value of the slope is the middle of the range and the uncertainty is half th
 
 The estimate is simple and does not guarantee that the true value is within the range.
 **Reading the graph:** The plotted points rise roughly along a line. Between the times $1.0\,\text{s}$ and $6.0\,\text{s}$ the steeper line rises $3.45\,\text{m} - 0.55\,\text{m} = 2.90\,\text{m}$ and the gentler line over the same interval $3.05\,\text{m} - 0.95\,\text{m} = 2.10\,\text{m}$. The slope read from a line fitted by eye through the middle of the set of points is about $0.5\,\tfrac{\text{m}}{\text{s}}$.
+
+The figure shows the measurement points and three lines that you can compare your own drawing with.
+
+<svg data-fig="fy1-4/three-lines"></svg>
+
 **Formula:** $$\begin{aligned} k_\text{max} &= \dfrac{\Delta s_\text{max}}{\Delta t} \\ k_\text{min} &= \dfrac{\Delta s_\text{min}}{\Delta t} \\ k &= \dfrac{k_\text{max} + k_\text{min}}{2} \\ \Delta k &= \dfrac{k_\text{max} - k_\text{min}}{2} \\ \varepsilon_k &= \dfrac{\Delta k}{k} \cdot 100\,\% \end{aligned}$$
 **Conversions:** None needed: the slopes come out in $\text{m/s}$, and the percentage is a ratio without a unit multiplied by $100$.
 **Substitution:** $k_\text{max} = \dfrac{2.90\,\text{m}}{5.0\,\text{s}} = 0.58\,\tfrac{\text{m}}{\text{s}}$ and $k_\text{min} = \dfrac{2.10\,\text{m}}{5.0\,\text{s}} = 0.42\,\tfrac{\text{m}}{\text{s}}$. The mean is $k = \dfrac{0.58 + 0.42}{2}\,\tfrac{\text{m}}{\text{s}} = 0.50\,\tfrac{\text{m}}{\text{s}}$ and $\Delta k = \dfrac{0.58 - 0.42}{2}\,\tfrac{\text{m}}{\text{s}} = 0.080\,\tfrac{\text{m}}{\text{s}}$, so $\dfrac{\Delta k}{k} \cdot 100\,\% = \dfrac{0.080}{0.50} \cdot 100\,\% = 16\,\%$

@@ -87,9 +87,9 @@ A **systematic error** is almost the same in direction and size in every measure
   <foreignObject x="520" y="339.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
   <foreignObject x="74.5" y="239.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px;color:#2b8a3e">$\text{true value}$</div></foreignObject>
   <foreignObject x="351.5" y="239.5" width="58" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{mean}$</div></foreignObject>
-  <line x1="205.5" y1="288" x2="328.5" y2="288" stroke="#c92a2a" stroke-width="3.25" stroke-linecap="butt"/>
-  <path d="M340.5,288 L323.5,295.5 L328.5,288 L323.5,280.5 Z" fill="#c92a2a" stroke-linejoin="round"/>
-  <foreignObject x="238" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#c92a2a">$\Delta t_\text{sys}$</div></foreignObject>
+  <line x1="205.5" y1="288" x2="328.5" y2="288" stroke="#1f2933" stroke-width="3.25" stroke-linecap="butt"/>
+  <path d="M340.5,288 L323.5,295.5 L328.5,288 L323.5,280.5 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <foreignObject x="238" y="255.5" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\Delta t_\text{sys}$</div></foreignObject>
   <line x1="24" y1="206" x2="576" y2="206" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
 </svg>
 
@@ -161,6 +161,50 @@ The error estimate is half the range: $\Delta t = \frac{4.6\,\text{s} - 4.2\,\te
 ```
 
 Half of the range is a simple estimate of the scatter of the results, not a general method for finding the measurement uncertainty. It does not reveal a systematic error, which shifts all results in the same direction. If all the results are the same, no scatter shows, but the uncertainty is still not zero: then the reading uncertainty is estimated, as below.
+
+### Comparing two results
+Two measurement results are compared using their uncertainty intervals. If the intervals $x_1 \pm \Delta x_1$ and $x_2 \pm \Delta x_2$ overlap, the measurements do not show a difference: the results agree with each other. If the intervals do not overlap, the difference is larger than the uncertainty estimates explain. For example, $3.18\,\text{s} \pm 0.12\,\text{s}$ and $3.35\,\text{s} \pm 0.10\,\text{s}$ agree, because the intervals $3.06$–$3.30\,\text{s}$ and $3.25$–$3.45\,\text{s}$ partly overlap.
+
+<svg data-fig="compare-intervals" data-style="house" viewBox="0 0 600 370" role="img" aria-label="Schematic drawn to scale: two pairs of horizontal uncertainty bars on the same time axis from 3.0 seconds to 3.5 seconds. The upper bars 3.18 s ± 0.12 s and 3.35 s ± 0.10 s partly overlap, so the results agree. There is a gap between the lower bars, so the difference is larger than the uncertainty estimates explain." style="max-width:100%;font-size:24px">
+  <foreignObject x="14" y="7.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{they agree}$</div></foreignObject>
+  <rect x="280" y="62" width="48" height="82" fill="#b2f2bb"/>
+  <foreignObject x="128" y="37.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px;color:#1971c2">$3.18\,\text{s} \pm 0.12\,\text{s}$</div></foreignObject>
+  <line x1="97.5" y1="80" x2="328" y2="80" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="97.5" y1="70" x2="97.5" y2="90" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="328" y1="70" x2="328" y2="90" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="213" cy="80" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="280" y1="126" x2="472" y2="126" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="280" y1="116" x2="280" y2="136" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="472" y1="116" x2="472" y2="136" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="376" cy="126" r="7" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <foreignObject x="291" y="141.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.35\,\text{s} \pm 0.10\,\text{s}$</div></foreignObject>
+  <line x1="24" y1="180" x2="576" y2="180" stroke="#6b7480" stroke-width="1.25" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <foreignObject x="14" y="189.5" width="320" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{the difference is larger than}$</div></foreignObject>
+  <foreignObject x="14" y="217.5" width="382" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\text{the uncertainty estimates explain}$</div></foreignObject>
+  <line x1="78.5" y1="262" x2="193.5" y2="262" stroke="#1971c2" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="78.5" y1="252" x2="78.5" y2="272" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="193.5" y1="252" x2="193.5" y2="272" stroke="#1971c2" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="136" cy="262" r="7" fill="#1971c2" stroke="#ffffff" stroke-width="2"/>
+  <line x1="318.5" y1="292" x2="453" y2="292" stroke="#1f2933" stroke-width="4" stroke-linecap="butt"/>
+  <line x1="318.5" y1="282" x2="318.5" y2="302" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <line x1="453" y1="282" x2="453" y2="302" stroke="#1f2933" stroke-width="3" stroke-linecap="butt"/>
+  <circle cx="385.5" cy="292" r="7" fill="#1f2933" stroke="#ffffff" stroke-width="2"/>
+  <line x1="28" y1="322" x2="532" y2="322" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <path d="M540,322 L528.5,327 L532,322 L528.5,317 Z" fill="#1f2933" stroke-linejoin="round"/>
+  <line x1="40" y1="322" x2="40" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="17.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.0$</div></foreignObject>
+  <line x1="136" y1="322" x2="136" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="113.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.1$</div></foreignObject>
+  <line x1="232" y1="322" x2="232" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="209.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.2$</div></foreignObject>
+  <line x1="328" y1="322" x2="328" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="305.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.3$</div></foreignObject>
+  <line x1="424" y1="322" x2="424" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="401.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.4$</div></foreignObject>
+  <line x1="520" y1="322" x2="520" y2="329" stroke="#1f2933" stroke-width="1.75" stroke-linecap="butt"/>
+  <foreignObject x="497.5" y="333.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$3.5$</div></foreignObject>
+  <foreignObject x="546" y="307.5" width="62" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$t\ (\text{s})$</div></foreignObject>
+</svg>
 
 ### Rounding
 The error estimate is rounded to one significant figure, or to two if the first figure is 1. The result is rounded to the same decimal place: $3.18\,\text{s} \pm 0.12\,\text{s}$ and not $3.1817\,\text{s} \pm 0.12\,\text{s}$. This way the result has no figures that cannot be trusted because of the uncertainty.
@@ -291,3 +335,4 @@ Many people think that a precise instrument or many repeats guarantee a correct 
 - A systematic error shifts all results in the same direction, and repeating does not remove it. It is noticed with a reference value and corrected: $x = x_\text{reading} - \Delta x_\text{sys}$.
 - Repeatability tells about random error and accuracy about systematic error. A reliable measurement is both repeatable and accurate.
 - The result is stated in the form $\bar{x} \pm \Delta x$ with its unit. The error estimate is rounded to one significant figure (two if the first figure is 1), and the result to the same decimal place.
+- Two measurement results are compared using their uncertainty intervals: if the intervals overlap, the measurements do not show a difference.

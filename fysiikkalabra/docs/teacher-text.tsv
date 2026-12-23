@@ -600,6 +600,35 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy6-1	content/fi-easy/FY6/fy6-1/figures.json	7e8231e861d64de3	6211a6282b341583	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: koordinaattori hyväksyi 2026-12-23
 2026-12-23	en	fy6-8	content/en/FY6/fy6-8/figures.json	923cd8630619e925	7c6eab6546acca9c	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: hyväksytyn kuvan tekstit, koordinaattori hyväksyi 2026-12-23
 2026-12-23	fi-easy	fy6-8	content/fi-easy/FY6/fy6-8/figures.json	3d30f3c7b3d1aa63	d66c4cb8394cf957	B 784 (docs/hyvaksynnat.md mainissa), valtuus B 782: hyväksytyn kuvan tekstit, koordinaattori hyväksyi 2026-12-23
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/exercises/solutions.md	7bc3fc74a00c5d7a	6aeb0d5397b48a51	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/inquiry.json	05e68e665bd697db	3eb392bc073763be	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-2	content/en/FY1/fy1-2/exercises/solutions.md	afb6050d5b573008	d165281987c129b8	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/exercises/exercises.json	1d3ee512cd858deb	0eb8ce14d44bf03d	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-5	content/en/FY1/fy1-5/exercises/solutions.md	4213472b141a3881	0e77916ff098d0ff	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-5	content/en/FY1/fy1-5/inquiry.json	06215a5942da9eca	014522c68fd4c5d2	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-5	content/en/FY1/fy1-5/lesson.md	2cd200d104aa5ab6	3fdcddd0fa9eafd2	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-7	content/en/FY1/fy1-7/exercises/solutions.md	6ae082cb98e2a952	14b2c3db0a1ffdc2	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-8	content/en/FY1/fy1-8/exercises/exercises.json	e2254d52545a6174	95d6a9479f2025d0	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-8	content/en/FY1/fy1-8/exercises/solutions.md	56da292db23dd337	fe593e19acc41cc7	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-8	content/en/FY1/fy1-8/exit-ticket.json	c882e7fbd15ea7ff	a9d2d6cb9c686b77	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-8	content/en/FY1/fy1-8/lesson.md	ba7743e5b3473b01	64de7e063cfde252	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	a7cf0fbbe429ef9c	33a8c15a42fea121	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	65a9900ab331ca05	0ad588f729799f36	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/lesson.md	a2ce005cc4cea7a7	5d248cd4863bcb9c	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/solutions.md	775a60672781aba3	07befa1f2d2755df	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/lesson.md	7a3196dc26f8546e	b973fd66a05d4c02	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/exercises/solutions.md	b7a0b7dc7fd18d72	cf99ebaf2419a286	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/lesson.md	4ecdec737b0cab93	28f70c43bad41a43	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/inquiry.json	b8f4718838b1820b	d342b33974fc8c88	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/lesson.md	3874dcf4789eb6f0	50fdcfedc76cd611	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/solutions.md	8947a5f142250a22	3267b29e3ef6e305	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/inquiry.json	8e73cef63eafc1e1	37c5f3eca49f0862	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/exercises.json	40d6c10cb8751311	135cee30a2075b41	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/solutions.md	4757655cc89be367	880b4c8c1116e853	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/inquiry.json	9fc5f0d0ee8d55e0	b159d2a7405c7cc5	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/lesson.md	2ea6c1363d963e0c	3d54ba17106d42ab	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi	fy1-5	content/fi/FY1/fy1-5/exercises/solutions.md	e93823133b663d81	cd92b4c37b36e55f	Koottu hyväksyntä B 2026-12-23 705, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-8	content/fi/FY1/fy1-8/inquiry.json	2405fbe31b4dd887	f1b697aa263c1fb0	Koottu hyväksyntä B 2026-12-23 705, docs/hyvaksynnat.md
 2026-12-23	fi	fy2-2	content/fi/FY2/fy2-2/exercises/solutions.md	625647063759c3b3	e1f85b90e7f21e4e	Koottu hyväksyntä B 2026-12-23 705, docs/hyvaksynnat.md
 2026-12-23	fi	fy2-5	content/fi/FY2/fy2-5/inquiry.json	04b44cdda6832d1a	5fc27ba567061dc4	Koottu hyväksyntä B 2026-12-23 705, docs/hyvaksynnat.md
 2026-12-23	fi	fy2-5	content/fi/FY2/fy2-5/exercises/exercises.json	7592548723bf840f	20f3581221c0e1df	Koottu hyväksyntä B 2026-12-23 705, docs/hyvaksynnat.md
@@ -1580,3 +1609,102 @@ date	lang	id	file	before	after	source
 2026-12-23	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/lesson.md	c95b6a98ab58fa6c	b9ea42e1f62204a4	B 861, docs/hyvaksynnat.md (opettaja 23.12.2026)
 2026-12-23	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/exercises/exercises.json	0d5f7176cb1be3fa	d65268ff2f2665a0	B 861, docs/hyvaksynnat.md (opettaja 23.12.2026)
 2026-12-23	fi-easy	fy7-1	content/fi-easy/FY7/fy7-1/exercises/solutions.md	dc306e518e4937a0	8303d3dece8d92ba	B 861, docs/hyvaksynnat.md (opettaja 23.12.2026)
+2026-12-23	fi	fy1-1	content/fi/FY1/fy1-1/lesson.md	3ae930417edba515	b91714c08e99e935	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/lesson.md	5c962dbba57a9a0c	7046f775f5189470	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/lesson.md	5d248cd4863bcb9c	edfd1e223d3e46c0	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi	fy1-2	content/fi/FY1/fy1-2/lesson.md	c935655b59a2a6ee	c43bc75340a22797	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy1-2	content/en/FY1/fy1-2/lesson.md	30dd05dab159a9ed	5b91d0e6d3769f37	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/lesson.md	8db9e357db68cd5b	2e2ef26925a9afd4	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi	fy1-4	content/fi/FY1/fy1-4/exercises/solutions.md	f408e81cb4655942	0c0958bdd0981491	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/exercises/solutions.md	3621a66aca3acbcc	7227c0ce1a3ecd31	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/figures.json	e91143bf69eb2670	398dda017e39bb91	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/exercises/solutions.md	ce11aa2c5c7b2990	4a6c699ab594f2c8	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/figures.json	a549f7e62a9a60af	56322e0577fb9903	Opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781: kuvat ja suomenkieliset johdantolauseet; en ja fi-easy A1)
+2026-12-23	fi	fy1-4	content/fi/FY1/fy1-4/exercises/exercises.json	a1ed2fadabc541d0	68bc6d85b4828f0f	Yhdistelmärivi: pohjasta viimeistelijän headiin (aa4a4fe4) muutokset on jo hyväksytty tai siirretty ja sivu oli siinä reviewed; päälle vain teoriakuva: opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781; en ja fi-easy A1)
+2026-12-23	fi	fy1-4	content/fi/FY1/fy1-4/exercises/solutions.md	7b65484676e03d0b	0c0958bdd0981491	Yhdistelmärivi: pohjasta viimeistelijän headiin (aa4a4fe4) muutokset on jo hyväksytty tai siirretty ja sivu oli siinä reviewed; päälle vain teoriakuva: opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781; en ja fi-easy A1)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/exercises/exercises.json	7f73c08952aae4d2	56bf19b183cc0024	Yhdistelmärivi: pohjasta viimeistelijän headiin (aa4a4fe4) muutokset on jo hyväksytty tai siirretty ja sivu oli siinä reviewed; päälle vain teoriakuva: opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781; en ja fi-easy A1)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/exercises/solutions.md	2269a20e59edcee3	4a6c699ab594f2c8	Yhdistelmärivi: pohjasta viimeistelijän headiin (aa4a4fe4) muutokset on jo hyväksytty tai siirretty ja sivu oli siinä reviewed; päälle vain teoriakuva: opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781; en ja fi-easy A1)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/figures.json	0247b7bcc241e4cc	56322e0577fb9903	Yhdistelmärivi: pohjasta viimeistelijän headiin (aa4a4fe4) muutokset on jo hyväksytty tai siirretty ja sivu oli siinä reviewed; päälle vain teoriakuva: opettaja 23.12.2026 "Hyväksyn" (docs/hyvaksynnat.md B 781; en ja fi-easy A1)
+2026-12-23	fi	fy1-1	content/fi/FY1/fy1-1/inquiry.json	ca9a464c08d9560a	3dd342feaa28755b	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-3	content/fi/FY1/fy1-3/inquiry.json	d4c371c39456686b	f1a804e0dec170c6	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-3	content/fi/FY1/fy1-3/lesson.md	c973023d2bd94774	c30785bcfc894441	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/inquiry.json	05e68e665bd697db	04f91c39aef1c50e	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/inquiry.json	66586bcea8f77ee4	d2542cf9b6c360c7	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/lesson.md	ada56564d4c0fec2	1d14faec02e79411	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/inquiry.json	a677d7d205f4c824	f8c486c73415cff0	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/lesson.md	a2ce005cc4cea7a7	edfd1e223d3e46c0	Pysyvä hyväksyntä A1 ja Koottu hyväksyntä B 2026-12-23 781, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/inquiry.json	7190ad36756b9e6b	fb7407700588cc53	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/lesson.md	40e062f24bb610fe	6455c009de60d47a	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi	fy1-1	content/fi/FY1/fy1-1/exercises/solutions.md	ce0d25870d1f33b8	5a633a86b91fd875	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/exercises/solutions.md	899333016ae9220e	69a228e24f9b6ea7	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/figures.json	6ce50b86d7e67b39	774c6778b1e81745	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	en	fy1-3	content/en/FY1/fy1-3/figures.json	9dfe4f4b0043568c	4604d7def662239f	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	7a5c83207fcb4af7	686f9c616ffa9346	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	a0730d979e9de44e	4e357118ac5e0b06	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/figures.json	98ad985b71832ee9	e90723b9080bbef3	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/solutions.md	e047bbda6cb65b30	c60578c05c5953f6	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/figures.json	1d1dccc3f297473b	993e46ac4453add7	Koottu hyväksyntä B 2026-12-23 690, 694, 699, 700, 714, 729, 769, 833, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/inquiry.json	a677d7d205f4c824	226fc75bffa67f80	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	7a5c83207fcb4af7	6256788722fc7cab	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	a0730d979e9de44e	dd92f9f1a56749a0	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/inquiry.json	5ed07525140f2bf7	874e99c6a039a6ca	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/lesson.md	5d924e0b4ef0b089	dc624a8f5e454174	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/exercises.json	9bd82caeca204750	49f7e3c8ca8c7d07	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/solutions.md	96295d79493ec6f7	dbd46281a04abfac	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/figures.json	67af84c7b8fc9141	9da0e0382bf96909	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/lesson.md	40e062f24bb610fe	948bb705f4500fe2	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/solutions.md	e047bbda6cb65b30	a4c71ba7663e03ea	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/inquiry.json	ea4c9af6d2414179	3ab2aab32f4aaaf2	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/exercises/solutions.md	ce11aa2c5c7b2990	6d2a309a4b87a5ee	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/figures.json	4efd02e623203d61	2e423078cc15726c	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/inquiry.json	a68cb0bd21467508	3f7aff83e4c3c0c9	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/lesson.md	4ecdec737b0cab93	db27e41b6faad0d7	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/exercises/exercises.json	083df361be962437	7094eebf80c1dcc5	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/exercises/solutions.md	b7a0b7dc7fd18d72	a100216f34cb35a0	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/inquiry.json	b8f4718838b1820b	ee065ff453e7cc4a	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/exercises.json	62ff73c87f46fa59	f89b1e4708d2d0fe	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/solutions.md	db78e2ccfa071ccd	1ae908969e20408e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/inquiry.json	8e73cef63eafc1e1	45723134be47927e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/lesson.md	2a8b550b8730cca1	fc7448fd575420e8	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/exercises.json	f829170c73f4d22e	c3009078a809b04b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/solutions.md	8947a5f142250a22	d33f338bdddedc73	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/inquiry.json	9fc5f0d0ee8d55e0	1dab4d60c7028624	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/lesson.md	2ea6c1363d963e0c	3e68d0e3d6cab682	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/meta.json	26feacec359d556d	6649fdc93d25b961	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/exercises.json	40d6c10cb8751311	baaf480254a1797b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/solutions.md	4757655cc89be367	2622b4cb5f5d3dea	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/inquiry.json	f8c486c73415cff0	226fc75bffa67f80	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	686f9c616ffa9346	6256788722fc7cab	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	4e357118ac5e0b06	dd92f9f1a56749a0	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/lesson.md	2e2ef26925a9afd4	dc624a8f5e454174	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/solutions.md	46679cb6745ba314	dbd46281a04abfac	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-3	content/fi-easy/FY1/fy1-3/exercises/solutions.md	c60578c05c5953f6	a4c71ba7663e03ea	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/inquiry.json	e712bcff99f7e8be	3f7aff83e4c3c0c9	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/lesson.md	17fc387180b847f9	db27e41b6faad0d7	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-5	content/fi-easy/FY1/fy1-5/exercises/solutions.md	cf99ebaf2419a286	a100216f34cb35a0	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/exercises.json	05b041a7b75481c8	f89b1e4708d2d0fe	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/solutions.md	026a2e855abdc591	1ae908969e20408e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/inquiry.json	c1a733364f7cf8fb	45723134be47927e	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-7	content/fi-easy/FY1/fy1-7/exercises/solutions.md	3267b29e3ef6e305	d33f338bdddedc73	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/lesson.md	3d54ba17106d42ab	3e68d0e3d6cab682	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-8	content/fi-easy/FY1/fy1-8/exercises/exercises.json	c48c448005537033	baaf480254a1797b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-4	content/fi-easy/FY1/fy1-4/exercises/solutions.md	4a6c699ab594f2c8	6d2a309a4b87a5ee	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/inquiry.json	2a29da8a1775ef35	fd7effe03103ab46	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-2	content/en/FY1/fy1-2/exercises/solutions.md	afb6050d5b573008	05cd013e1bce723b	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-2	content/en/FY1/fy1-2/figures.json	a11ecfd9e2ad14ea	e0a012e032a27bed	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/lesson.md	8db9e357db68cd5b	dc624a8f5e454174	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/inquiry.json	e2d01a6b9935ddaa	874e99c6a039a6ca	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/lesson.md	46af6cbcc03dbcca	dc624a8f5e454174	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-4	content/en/FY1/fy1-4/inquiry.json	f0d29f0d4618b791	fd7effe03103ab46	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	a7cf0fbbe429ef9c	686f9c616ffa9346	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	65a9900ab331ca05	4e357118ac5e0b06	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	33a8c15a42fea121	686f9c616ffa9346	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	d2838f12eec3e050	4e357118ac5e0b06	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	6f1b608dc6b6610c	4e357118ac5e0b06	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/exercises.json	3a4bc134a8c02d48	9bd82caeca204750	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/exercises.json	e8e5a56738d9676b	05b041a7b75481c8	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	en	fy1-1	content/en/FY1/fy1-1/exercises/solutions.md	3763b205b0379a33	69a228e24f9b6ea7	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/exercises.json	33a8c15a42fea121	6256788722fc7cab	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-1	content/fi-easy/FY1/fy1-1/exercises/solutions.md	6f1b608dc6b6610c	dd92f9f1a56749a0	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-2	content/fi-easy/FY1/fy1-2/exercises/exercises.json	3a4bc134a8c02d48	49f7e3c8ca8c7d07	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
+2026-12-23	fi-easy	fy1-6	content/fi-easy/FY1/fy1-6/exercises/exercises.json	e8e5a56738d9676b	f89b1e4708d2d0fe	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28)
