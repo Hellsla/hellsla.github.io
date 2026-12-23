@@ -23,7 +23,7 @@
    "cols": "c64",
    "left": [
     {
-     "fig": "fy6-15/hero",
+     "fig": "kalvo/hero",
      "f": false
     }
    ],
@@ -415,7 +415,7 @@
    "cols": "c46",
    "left": [
     {
-     "fig": "fy6-15/hero",
+     "fig": "kalvo/hero",
      "f": false,
      "crop": "0 60 320 340"
     }

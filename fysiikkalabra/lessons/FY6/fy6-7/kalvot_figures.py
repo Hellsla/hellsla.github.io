@@ -7,6 +7,13 @@ import importlib.util
 from figlib import Fig, Axes, fi, INK, MUTED, WHITE, ALUMINIUM, METAL_EDGE, IRON, HEAT, HEAT_LIGHT, HOT, COLD_LIGHT, COLD, \
     GOOD_LIGHT, SAND, SAND_LIGHT, PAPER, n
 
+def nobg(svg):
+    """The figure without the wall or paper painted behind it: the slide's own colour shows (teacher B 825)."""
+    svg, k = re.subn(r'<rect x="0" y="(?:0|-\d+)" width="(?:600|1200)" height="(?:[2-9]\d\d|1[5-9]\d|\d{4})"[^>]*/>', "", svg)
+    assert k, "no background found"
+    return svg
+
+
 
 def _page():
     spec = importlib.util.spec_from_file_location("fy67_page_figures", pathlib.Path(__file__).with_name("figures.py"))
@@ -75,10 +82,10 @@ def title():
     page = _page()
     f = Fig("kal67-title", 520, "Sähkömittari keskellä, ja siihen on liitetty vedenkeitin, jääkaappi, televisio ja sähkökiuas.")
     f.rect(0, 0, 600, 520, PAPER, None, 0, 18)
-    for x, y in ((120, 120), (480, 120), (120, 400), (480, 400)):
+    for x, y in ((120, 226), (480, 226), (120, 290), (480, 290)):   # from the disc's edge: the disc shows the slide
         _cord(f, [(x, y), (x, 260), (300, 260)])
     for x, y in ((120, 118), (480, 118), (120, 398), (480, 398)):
-        f.circle(x, y, 108, WHITE, METAL_EDGE, 2)
+        f.circle(x, y, 108, "none", METAL_EDGE, 2)
     kettle(f, 120, 112, 0.95)
     fridge(f, 480, 118, 0.85)
     tv(f, 120, 392, 1.0)
@@ -268,3 +275,6 @@ FIGURES = {"title": title, "opt-kettle": opt_kettle, "opt-fridge": opt_fridge, "
            "save-standby": save_standby, "save-kettle": save_kettle, "save-led": save_led, "save-sauna": save_sauna,
            "area": area, "power-time": power_time, "socket": socket, "sauna-tv": sauna_tv, "readings": readings, "floor": floor,
            "kettle-time": kettle_time, "lamp-meter": lamp_meter}
+
+_title = FIGURES["title"]
+FIGURES["title"] = lambda: nobg(_title())

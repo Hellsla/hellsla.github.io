@@ -9,6 +9,13 @@ _spec = importlib.util.spec_from_file_location("fy614_page_figures", pathlib.Pat
 page = importlib.util.module_from_spec(_spec); _spec.loader.exec_module(page)
 CUR = page.CUR
 
+def nobg(svg):
+    """The figure without the wall or paper painted behind it: the slide's own colour shows (teacher B 825)."""
+    svg, k = re.subn(r'<rect x="0" y="(?:0|-\d+)" width="(?:600|1200)" height="(?:[2-9]\d\d|1[5-9]\d|\d{4})"[^>]*/>', "", svg)
+    assert k, "no background found"
+    return svg
+
+
 
 def step(f, key, draw):
     """Draw inside a group that appears as one step of the slide."""
@@ -194,3 +201,6 @@ def title():
 
 
 FIGURES["title"] = title
+
+_title = FIGURES["title"]
+FIGURES["title"] = lambda: nobg(_title())
