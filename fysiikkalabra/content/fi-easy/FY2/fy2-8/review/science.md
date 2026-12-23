@@ -1,19 +1,23 @@
-VERDICT: PASS
-CONTENT-HASH: a6f939ae2ee379a7
+VERDICT: FAIL
+CONTENT-HASH: c38cd4de03c27507
 
 ## Blocking
-None.
+- inquiry.json:383 — A: after "Päästöt syntyvät valmistuksesta, kuljetuksista, rakentamisesta ja purkamisesta." comes "Mitään ei polteta." Fuel is burned in those stages (a lorry burns diesel); only the turbine burns nothing, and the text already says so two sentences earlier — delete "Mitään ei polteta."
 
 ## Polish
-- templates/inquiry.js (shared; not this lesson's file) — only the same level twice in a row is refused, so 420, 280, 420, 560 also opens the question without the 0 ppm row it compares with — count different values of the varied quantity.
+- lesson.md:111 — "Polttoaine on kaivettava tai kerättävä ja kuljetettava." leaves out drilling, which line 124 now names for gas — "Polttoaine on hankittava ja kuljetettava.".
+- templates/inquiry.js (shared; carried over, not rechecked) — 420, 280, 420, 560 also opens the question without the 0 ppm row — count different values of the varied quantity.
 
 ## Checked
-- Delta: koe-1 "min" and the "reveal" of ennuste-1 both 3 → 4 (inquiry.json:76, :150); no other inquiry change.
-- The experiment has four levels (0, 280, 420, 560 ppm), and its instructions already ask for every one, so 4 is reachable and matches the text.
-- On the built page, recording 420, 280, 560, 0: question and prediction feedback stay closed after 1–3 rows and both open at the 4th.
-- Measured values were 16, 14, 17 and -18 °C, in agreement with the feedback (about -18 °C without the gases, warming towards about +16 °C at 420 ppm).
-- The question compares with and without greenhouse gases; with all four levels recorded the 0 ppm evidence is in the table.
-- Also in lesson.md since the passed version: the CO2 graph (teacher-approved). Its points read from the coordinates agree within 1 ppm with the Mauna Loa annual means as I remember them (317 in 1960, 414 in 2020; source page not opened); the axis start and the 280 ppm line are stated.
-- lesson.md also gained "ja vaihtelu" in the definition of climate (mean and variability): correct.
-- Not re-reviewed: the unchanged rest of the lesson. No captures existed.
-- Hash the same at the start and the end.
+Re-read now (B 936), in this language:
+- lesson.md:107–136 and the activities perustele and tarkistus-1 of inquiry.json, whole.
+- Greenhouse effect: the escape of the ground's thermal radiation into space slows down: right.
+- Coal is mined, natural gas is extracted by drilling: right.
+- The emission sources of wind power are right, but the leftover sentence after them is not (Blocking).
+- Model answer recomputed: 1200 t, 49 000 t, ratio 41.
+- Word search (radiation, slowing, mining, drilling, burning, life cycle) over the lesson and exercise files; the sentences found were read. None says that radiation itself slows down or that wind power's emissions come only from building.
+
+Carried over from the earlier reports, not redone:
+- koe-1 and ennuste-1 open after four recorded levels; model values -18, 14, 16 and 17 °C agree with the feedback.
+- The CO2 graph's points were compared with the Mauna Loa means from memory, without opening the source.
+- The previous report was itself a delta; the rest of the lesson rests on reviews before it and was not read now.
