@@ -1,16 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 92193234d8d38ff4
+CONTENT-HASH: 34ca395bf24e85f3
 
 ## Blocking
-(none)
+- none
 
 ## Polish
-(none)
+- none
 
 ## Checked
-- Delta: the changed sentences in exercises.json / solutions.md (git diff HEAD), read from source: fluent, factor-3 rule stated consistently, maths well formed.
-- Capture opened: fy3-4-L1-09 (en) at 390 px, feedback and solution open, with the new text; no clipping, overflow or KaTeX errors.
-- The rest of the set was not reviewed again.
+- Captures: L2-1280-4..11, L3-1.
+- Delta: accepted range '1470 and 1590' (solutions.md:261) renders cleanly.
+- Hash re-run at start and end; unchanged.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish (English prose) 5 · accessibility 5

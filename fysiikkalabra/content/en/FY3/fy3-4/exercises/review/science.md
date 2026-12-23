@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 92193234d8d38ff4
+CONTENT-HASH: 8f7c1fc782ea1044
 
 ## Blocking
 
 ## Polish
-- solutions.md:279 (fy3-4-L2-09) — the row substitutes $1.01\cdot10^{5}\,\text{Pa}$ but writes $F = 1013\,\text{N}$; the shown value gives $1010\,\text{N}$ — write $1.013\cdot10^{5}\,\text{Pa}$ or $F \approx 1010\,\text{N}$. The order of magnitude does not change.
+- solutions.md:279 (fy3-4-L2-09) — the row substitutes 1.01·10⁵ Pa but writes F = 1013 N, which needs 101 325 Pa — write 1.013·10⁵ Pa or F ≈ 1010 N. The order of magnitude does not change.
+- exercises.json:117 (fy3-4-L1-09) — the feedback and the solution now apply the "factor greater than 3" rule, but the task text does not state it — add the same two sentences as in L2-09. The correct option is unambiguous without them.
 
 ## Checked
-- Delta: only the reason in fy3-4-L1-09 changed (feedback of the correct option and the solution's conclusion; closeness → factor greater than 3); this resolves the earlier Polish item. The rest was not reviewed again.
-- Recomputed: 1000 · 9.81 · 1000 = 9.81·10^6 Pa, 9.81 > 3 → 10^7 Pa = the correct option.
-- Feedback (9.8) and solution (9.81) now give the same reason as the Principle.
-- Other options in the solution: 100 m → 9.81·10^5 → 10^6 Pa, 10 km → 9.81·10^7 → 10^8 Pa; both right.
-- answers.py exits without error. The hash was the same at the start and the end.
+- Delta review: fy3-4-L1-09 (feedback, Principle, conclusion) and fy3-4-L2-09 (task text).
+- L1-09 recomputed: 1000 · 9.81 · 1000 = 9.81·10⁶ Pa, factor 9.81 > 3, so 10⁷ Pa; the distractor depths 100 m and 10 km still fit.
+- L2-09 recomputed: 101 325 Pa · 0.010 m² = 1013 N, so 10³ N; extremes 665 N and 1365 N give 10³ N under the new rule.
+- L2-09 distractors 10¹, 10⁵ and 10⁷ follow from the errors named; one correct option and one correct reason.
+- The rule says the same as the Finnish one. Hash the same at the start and the end.

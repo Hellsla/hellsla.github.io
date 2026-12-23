@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 0a3abd9524ed8c95
+CONTENT-HASH: 9d47dc43ceaa93fd
 
 ## Blocking
-(none)
 
 ## Polish
-(none)
 
 ## Checked
-- Delta: the changed sentences in exercises.json / solutions.md (git diff HEAD), read from source: fluent, factor-3 rule stated consistently, maths well formed.
-- Capture opened: fy3-4-L1-09 (fi) at 390 px, feedback and solution open, with the new text; no clipping, overflow or KaTeX errors.
-- The rest of the set was not reviewed again.
+- Delta review (accepted reading range 1470–1590 in the Vastaus of fy3-4-L2-08); captures current for this hash.
+- Opened: fy3-4-open-exercises-L2-1280-9 (Sijoitus, boxed answer, changed sentence, Järkevyys, following task 5-19).
+- The range renders with decimal and unit set correctly, nothing clipped, card layout intact. 390 px relies on the packet's layout checks.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4

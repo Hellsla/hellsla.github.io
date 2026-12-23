@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d4a3843f23181385
+CONTENT-HASH: 5bd7e8e06877e01d
 
 ## Blocking
-- none
 
 ## Polish
-- [Minor] fy3-8-L2-11 task — "Suuruusluokka on kymmenpotenssi" is bare before the threshold rule; clearer: "Ilmoita suuruusluokka kymmenpotenssina. Jos kerroin kymmenpotenssin edessä on yli $3$, valitse seuraava suurempi kymmenpotenssi."
-- [Minor] fy3-8-L2-11 Tarkempi lasku (not changed here) — the aligned block ends with a comma and the sentence continues below; end with a full stop and start "Se on …".
+- [Minor] for science: solutions.md:277 (L3-04 Vastaus) — the task now asks one decimal (13,2 mm), but the answer adds "alaraja pyöristetään ylöspäin: vähintään 14 mm", which a student can read as a second answer — keep one, or say explicitly that 14 mm is the two-figure installation value.
 
 ## Checked
-- Delta: fy3-8-L2-11 (task 10-20), the new definition sentences in the task and the "mental estimate" paragraph of the solution; diff read for this language.
-- Own Playwright captures of li#fy3-8-L2-11 from the built preview, answer and solution opened, 390 and 1280 px: task, both choice sets, whole solution. No .katex-error, no clipping or overflow; the sticky bar crossing the options is a capture artefact.
-- No figure in this exercise. Layout at 360 px reported as passed by the caller.
+- Delta review (L2-07 c answer 10,5 m, L3-04 precision instruction, L3-05 "kahden numeron arvoja"); captures current for this hash.
+- Opened: fy3-8-open-exercises-L2-1280-9 and L3-1280-7 at full size; montage of L2-1280-9 to -13 and L3-1280-6 to -10.
+- Changed lines render with decimal comma and upright units, aligned blocks intact, nothing clipped. 390 px relies on the packet's layout checks.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 4 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4
