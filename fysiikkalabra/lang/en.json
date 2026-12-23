@@ -2399,7 +2399,7 @@
       "huippu_uv": "in the ultraviolet region",
       "huippu_nakyva": "in the region of visible light",
       "huippu_ir": "in the infrared region",
-      "alle": "under $0{,}01\\,\\%$",
+      "alle": "under $0.01\\,\\%$",
       "v0": "no visible glow",
       "v1": "dark red",
       "v2": "red",
