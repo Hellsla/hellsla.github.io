@@ -91,7 +91,7 @@ $$, $v = 2{,}998 \cdot 10^{5}\,\text{km/s} \cdot 0{,}02362 = 7080\,\text{km/s}$ 
 **Muunnokset:** Aallonpituus pysyy nanometreinä, joten muunnoksia ei tarvita.
 **Sijoitus:** $\lambda = 486{,}1\,\text{nm} \cdot (1 + 0{,}02362) = 497{,}58\,\text{nm}$
 **Vastaus:** $\lambda \approx 497{,}6\,\text{nm}$. Vastauksessa on neljä merkitsevää numeroa kuten laboratorioarvossa. Siirtymä $z$ tunnetaan kolmen numeron tarkkuudella, mutta se muuttaa vain viimeisiä numeroita.
-**Järkevyys:** Siirtymä $11{,}5\,\text{nm}$ on pienempi kuin punaisen viivan $15{,}5\,\text{nm}$. Syy on se, että lyhyempi aallonpituus venyy samassa suhteessa vähemmän nanometrejä. Laskettu laboratorioarvo $13{,}6\,\text{eV}\left(\tfrac{1}{4} - \tfrac{1}{16}\right)$ antaa $486{,}3\,\text{nm}$. Tasot ja syaani viiva sopivat siis yhteen.
+**Järkevyys:** Siirtymä $11{,}5\,\text{nm}$ on pienempi kuin punaisen viivan $15{,}5\,\text{nm}$. Syy on se, että lyhyempi aallonpituus venyy samassa suhteessa vähemmän nanometrejä. Energiaerosta $13{,}6\,\text{eV}\left(\tfrac{1}{4} - \tfrac{1}{16}\right)$ laskettu aallonpituus on $486{,}3\,\text{nm}$. Tasot ja syaani viiva sopivat siis yhteen.
 
 ### d)
 **Kysytty:** miksi vedyn viivat näkyvät galaksin spektrissä tummina
@@ -592,7 +592,7 @@ $$
 **Oletukset:** Malli ei ota sirontaa huomioon. Seinästä ja ympäristöstä sironnut säteily antaa lisäannoksen, joten todellinen annosnopeus on laskettua suurempi. Tulos on liian pieni myös, jos lähde vaihdetaan vahvempaan tai oleskeluaika pitenee. Siksi oikea seinä kannattaa tehdä tulosta paksummaksi, esimerkiksi $25\,\text{cm}$ tai enemmän.
 
 ### Yleisiä virheitä
-- a-kohdassa suhteesta ei oteta logaritmia vaan lasketaan pelkkä osamäärä: $\mu = 4 / 10\,\text{cm} = 0{,}40\,\text{1/cm}$. Toinen virhe on kääntää suhde ylösalaisin. Silloin $\mu$ tulee negatiiviseksi.
+- a-kohdassa suhteesta ei oteta logaritmia vaan lasketaan pelkkä osamäärä: $\mu = \dfrac{4}{10\,\text{cm}} = 0{,}40\,\text{1/cm}$. Toinen virhe on kääntää suhde ylösalaisin. Silloin $\mu$ tulee negatiiviseksi.
 - b-kohdassa annosnopeus lasketaan lineaarisesti: $80\,\mu\text{Sv/h} - 18 \cdot 3{,}0\,\mu\text{Sv/h}$. Tai $e$:n eksponentin etumerkki unohdetaan.
 - c-kohdassa annosnopeus kerrotaan vain yhden työpäivän ajalla $1{,}5\,\text{h}$. Tai $\mu\text{Sv}$ ja $\text{mSv}$ sekoitetaan: $6{,}6 \cdot 330 = 2178\,\text{mSv}$.
 - d-kohdassa vuosiraja $1{,}0\,\text{mSv}$ käytetään annosnopeutena $1{,}0\,\mu\text{Sv/h}$. Silloin paksuudeksi tulee $31{,}6\,\text{cm}$. Se on väärä arvo kuvaajan ulkopuolella.
@@ -600,7 +600,7 @@ $$
 ### Hyväksytään myös
 - a-kohdassa kaksi muuta kaukana toisistaan olevaa kuvaajan pistettä antaa saman tuloksen. Esimerkiksi $(0\,\text{cm};\ 80\,\mu\text{Sv/h})$ ja $(15\,\text{cm};\ 10\,\mu\text{Sv/h})$ antavat $$
 \begin{aligned}
-\mu &= \ln 8 / 15\,\text{cm} \\
+\mu &= \dfrac{\ln 8}{15\,\text{cm}} \\
 &= 0{,}139\,\text{1/cm}
 \end{aligned}
 $$.

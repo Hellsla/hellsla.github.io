@@ -2362,7 +2362,7 @@
           "id": "a",
           "kind": "calc",
           "points": 3,
-          "text": "Kuinka monta kierrosta toisiokäämissä on? Oleta, että muuntaja on ihanteellinen jännitteiden suhteen.",
+          "text": "Kuinka monta kierrosta toisiokäämissä on? Oleta, että muuntaja on ideaalinen jännitteiden suhteen.",
           "hints": [
             "Mikä suure muuntajassa on kierrosten suhteen mukainen?",
             "Muuntajan jännitteiden suhde on sama kuin kierroslukujen suhde: $\\dfrac{U_2}{U_1} = \\dfrac{N_2}{N_1}$."

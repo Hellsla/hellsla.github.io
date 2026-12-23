@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: d3dec36e8e17ae63
-Delta review of the merge (23.12.2026): only the combination of the two branches was judged; the rest is not re-judged.
+CONTENT-HASH: 5a9fadec88faa789
+
+Delta-katselmointi 2026-12-23 (muutokset 0bdb018c → yhdistetty versio); muuta sisältöä ei arvioitu uudelleen.
 
 ## Blocking
-None.
 
 ## Polish
-None.
 
 ## Checked
-- 360 px captures: teoriatiivistelma (chart and battery circuit with E and R_s, wires unbroken) and s2 (t = 1.387 h in solution and marking), s3, s4; E/R_s notation consistent between figures, text and tasks.
+- Delta 0bdb018c: piiri-kuva (assets-kuva; sarjapiiri yhtenäinen, laput selviä) ja s2 b:n aikarivi 1,387 h; haku vanhasta 1,39 h:sta.
+- preview/-sivut olivat vanhentuneet, joten HEADin SVG:t ja muuttuneet tekstirivit upotettiin sivupohjaan ja renderöitiin 390 ja 1280 px:llä; lopullista rivitystä (mathlayout, check_layout) ei tarkistettu.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4

@@ -340,7 +340,7 @@ At the smallest distances, on the other hand, the uncertainty of the thickness o
 
 ### Hyväksytään myös
 - In part b the graph of $C$ as a function of the quantity $\tfrac{1}{d}$ in the unit $\tfrac{1}{\text{m}}$; the slope is then in the unit $\text{pF}\cdot\text{m}$.
-- In part c the fit given by a calculator or a spreadsheet, about $354\,\text{pF}\cdot\text{mm}$, and $\varepsilon_0 \approx 8.8 \cdot 10^{-12}\,\text{F/m}$.
+- In part c the fit given by a calculator or a spreadsheet, about $353.7\,\text{pF}\cdot\text{mm}$, and $\varepsilon_0 \approx 8.8 \cdot 10^{-12}\,\text{F/m}$.
 
 ## fy9-sahkokentta-s4
 
