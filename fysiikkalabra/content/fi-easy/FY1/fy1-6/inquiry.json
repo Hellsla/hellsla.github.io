@@ -524,7 +524,7 @@
       "mistakes": [
         {
           "value": 11.0,
-          "feedback": "Jaoit suoraan luvulla $108$ etkä muuntanut nopeutta yksikköön $\\text{m/s}$. Putoamiskiihtyvyys $g$ on yksikössä $\\text{m/s}^2$. Nopeuden pitää siis olla yksikössä $\\text{m/s}$."
+          "feedback": "Jaoit luvun $108$ suoraan luvulla $g$ etkä muuntanut nopeutta yksikköön $\\text{m/s}$. Putoamiskiihtyvyys $g$ on yksikössä $\\text{m/s}^2$. Nopeuden pitää siis olla yksikössä $\\text{m/s}$."
         },
         {
           "value": 30,

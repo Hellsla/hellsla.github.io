@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7a5a15d057f47722
+CONTENT-HASH: 188dcf28a4d7c9aa
 
 ## Blocking
 
@@ -7,8 +7,8 @@ CONTENT-HASH: 7a5a15d057f47722
 - none
 
 ## Checked
-- Hash moved during the review (merge B 835): only the teacher-approved error-types figure colour changed; the verdict holds.
-- Delta only: the new feedback on "täsmälleen 2,40 s" in the Kertaa merkitsevät numerot item (inquiry.json:38).
-- It repairs the misconception: the figures show what the stopwatch displays, not how close the reading is to the true value.
-- It matches the correct option's feedback (inquiry.json:30) and prepares the later uncertainty sections without answering the opening question or the predictions.
-- Finnish is clear and glossary-consistent ("epävarmuus", "merkitsevät numerot").
+- Delta only: siirto (zero reading 1,8 g), check-2 data and tolerance, exp-3 mistake feedback, small text fixes.
+- Siirto: 5,24 g follows step by step; the mistake values 5,6, 26,2, 3,8 and 28 each match one recognisable error.
+- Check-2: the shown answer 2,1 % is inside the relative 2 % tolerance; the mistake values match the new data.
+- Exp-3: the new feedback names the inverted ratio and repairs it without giving the number.
+- No answer is disclosed before the student acts; workload and learning path unchanged.

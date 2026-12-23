@@ -1,16 +1,19 @@
 VERDICT: PASS
-CONTENT-HASH: 162a472934ccc50a
+CONTENT-HASH: 0ff5326565cc46ac
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json, pred-1, feedback of "The mean moves away…" (repeated) — "became smaller as measurements were added" holds for n = 1, 5, 40, not at every n — write "was smaller at n = 5 and n = 40 than at n = 1".
+- inquiry.json:69 (repeated) — “became smaller as measurements were added” holds for n = 1, 5, 40, not at every n — write “was smaller at n = 5 and n = 40 than at n = 1”.
 
 ## Checked
-- Delta review: the changed feedback in inquiry.json (line 38) and the compare-intervals figure in lesson.md.
-- The feedback separates the resolution of the display from the uncertainty of hand timing; it agrees with the other options' feedback, the theory on resolution and the check where 0.01 s is a wrong option.
-- It says the same as the Finnish feedback; the task still has one correct option.
-- compare-intervals: label "the uncertainty estimates explain" matches the theory; axis label 3.0 is at the right place; the lower bar's coordinates give 3.04–3.16 s.
-- error-types: a merge during the review changed the hash (packet 063032725c12cb6d); its only lesson change is the Δt_sys arrow and label from red to dark ink. Position, length and direction (true value to mean) are unchanged and no text calls the arrow red.
-- Review redone for that change; hash the same after it.
+- Delta review: the text changes were read from the branch's git diff against origin/main (the packet hides them); every changed number was recomputed from the task text in one script.
+- siirto: (28,0 − 1,8) g / 5 = 5,24 g; listed mistakes 5,6, 26,2 and 3,8 match their feedbacks, and all lie outside the 2 % tolerance. Prompt, hint, feedback and solution all use 1,8 g.
+- check-2: mean 24,00 s / 5 = 4,80 s, half-range 0,10 s, ratio 2,083 %; shown 2,1 % (two figures, as in 0,10 s) is inside the 2 % tolerance. Mistakes 4,2 and 0,1 are right.
+- exp-3: the inverted ratio 0,085 / 0,525 = 0,162 is a real mistake value for the answer 6,2, and its feedback is right.
+- virhe: exactly one correct option; its feedback still requires a found cause, a recorded reason and a new measurement (guardrail on outliers).
+- Shortened options of the zero-point task, the repeatability check and the digital-display check: one correct option each, and every changed distractor is still wrong for the reason given.
+- compare-intervals: bar ends in the SVG match 3,06–3,30, 3,25–3,45, 3,04–3,16 and 3,29–3,43 s on its axis; theory and summary say overlap does not show a difference.
+- The zero-scale figure uses its own numbers (48,7 g − 1,2 g = 47,5 g), so no conflict with 1,8 g.
+- Hash the same at the start and the end.
