@@ -2,16 +2,20 @@ VERDICT: PASS
 CONTENT-HASH: 88c2d3d8f024f5e2
 
 ## Blocking
-None.
+(ei mitään)
 
 ## Polish
-None.
+- [Minor] sovella/solutions.md:537 (s8 b, Periaate) — kielioppivirhe "malli voidaan käyttää suoraan" — NYT "joten malli voidaan käyttää suoraan." UUSI "joten mallia voidaan käyttää suoraan."
+- [Minor] sovella/solutions.md:549 (s8 b, Järkevyys) — sijamuoto — NYT "Se on kuvaajalla kohdissa $15\,\text{cm}$ (…) ja $20\,\text{cm}$ (…) välissä" UUSI "Se on kuvaajalla kohtien $15\,\text{cm}$ (…) ja $20\,\text{cm}$ (…) välissä".
+- [Minor] sovella/solutions.md:603 ja 595 (s8, Hyväksytään myös / Yleisiä virheitä) — "ln 8 / 15 cm" voi lukea logaritmiksi osamäärästä 8/15 — $\mu = \dfrac{\ln 8}{15\,\text{cm}}$; samoin $\mu = \dfrac{4}{10\,\text{cm}}$.
+- [Minor] sovella/solutions.md:94 (s2 c, Järkevyys) — energian lauseke "antaa" aallonpituuden — NYT "Laskettu laboratorioarvo $13{,}6\,\text{eV}(\ldots)$ antaa $486{,}3\,\text{nm}$" UUSI "Energiaerosta $13{,}6\,\text{eV}(\ldots)$ laskettu aallonpituus on $486{,}3\,\text{nm}$".
+- [Minor] sovella/tasks.json:106 (s1 c, pisteytys) — "$A m$" näyttää yhdeltä suureelta ja poikkeaa ratkaisun merkinnästä — $A_m \cdot m$ ja $H = A_m \cdot m \cdot k_\text{annos}$.
 
 ## Checked
-- Delta 7ab19d66..f4a2cd24. Kieli fi; vertailtu muuttuneet rivit fi-lähteeseen.
-- Tekstit: taustasäteilyvertailu $50$–$300$, cesiumtehtävän järkevyystarkistus (2400:n puolikas 1200), aallonpituusväli $365$–$505$ nm.
-- Muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
-- Kolmas delta 0b27a439..10354317 (tiivis asettelu, korvaa aiemman kaaviotarkastuksen): kartta (350 px), kartta-2 (702 px) ja kartta-3 (1000 px) renderöity tällä kielellä KaTeXilla ja avattu, koko sivua ei rakennettu; main-haaran tuoma asettelu: nimiöt luettavia, ei päällekkäisyyksiä tai leikkautumista (jakson muut tekstit ennestään katselmoidut). Nimiöiden bbox-tarkistus (päällekkäisyys, ylitys) tyhjä; `units.py figures --check` ajan tasalla; kolmen asettelun aria-label on sama ja vastaa kuvaa.
+- Full review. Koosteet: kuvat-390-1, kuvat-1280-1/2 (kaikki kuvat ja kaaviot), teoria-390-01/03/04, tehtavat-390-01/04; contact-1–4.
+- Koosteiden loput sivut olivat tyhjiä, joten avasin s2–s9 ratkaisut itse 390 px:llä valmiista preview-sivusta (scratchpad): s3, s5, s6 ensimmäiset neljä palstaa, s7 ja s8 keskiosa, s9 alku, s2/s3/s7 tehtävänannot. Ylivuotoa ei havaittu.
+- En avannut: s2- ja s4-ratkaisujen kaappauksia (teksti luettu paketista/lähteestä osin), contact-5/6, yksittäisiä 1280 px:n stage-kaappauksia, fi-easy- ja en-versioita.
+- Kaikkia tehtävien vihjeitä ja pisteytysrivejä en lukenut sana sanalta.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 4 · Finnish 4 · accessibility 5

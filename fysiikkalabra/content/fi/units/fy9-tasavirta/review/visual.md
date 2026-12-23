@@ -1,19 +1,22 @@
-VERDICT: PASS
+VERDICT: FAIL
 CONTENT-HASH: e7b838dcffcf14e9
 
 ## Blocking
-None.
+- [Major] inquiry.json (prior; vedenkeitin vihje ja ratkaisu), exit-ticket (kWh-vastaus), sovella s6 b, d (tasks.json ja solutions.md) — energia on $E$, vaikka teoria sanoo: "Energialle käytetään kirjainta $W$, koska $E$ tarkoittaa lähdejännitettä" — sama kirjain tarkoittaa sivulla kahta suuretta. Korjaus: $E \to W$ kaikissa energian kohdissa. Esim. NYT "Sähköteho on $P = UI$ ja energia $E = Pt$", UUSI "... energia $W = Pt$"; "$K = aW$", "$P = \dfrac{W}{t}$", "$W = cm\Delta T$", "lämpöhäviö $W = 1{,}6\,\text{kWh}$".
 
 ## Polish
-None.
+- [Minor] unit.md "Paristo ja akku": johdon jälkeen irrallinen toistettu kortti $I = \Delta Q/\Delta t$ ja "missä $Q$ on ...". Ilman korttia: "Akun kapasiteetti $Q$ ($\text{Ah}$ tai $\text{C}$) on varaus, jonka akku antaa: $Q = It$."
+- [Minor] solutions.md "Yleisiä virheitä": suorat lainausmerkit "jakautuu", "käyrä kaartuu" → ”jakautuu”, ”käyrä kaartuu”.
+- [Minor] pisteytyslista: "Perustelee kytkennän" ja "Kirjoitin …" samassa listassa; yhtenäistä persoona.
+- [Minor] s8:n kytkentäkaavio: liitospiste myös kahdessa pelkässä kulmassa (30 Ω:n haaran vasen kulma, 60 Ω:n haaran oikea yläkulma). Piste vain haarautumiskohtiin.
+- [Minor] s8 a, Sijoitus: kaavalaatikot päättyvät irrallisiin puolipisteisiin ("$= 20\,\Omega;$"). Puolipisteet pois.
 
 ## Checked
-- Delta 7ab19d66..f4a2cd24. Kieli fi; vertailtu muuttuneet rivit fi-lähteeseen.
-- Ennen/jälkeen-kuva T1 avattu (fi) ja uusi kaavio renderöity 350 px:n leveydellä tällä kielellä KaTeXilla: silmukka- ja sisäisen resistanssin korteissa $E$ ja $R_\text{s}$ mahtuvat, ei päällekkäisyyksiä tai leikkautumista, nuolenkärjet ja viivat ehjät. `units.py figures --check`: ajan tasalla. aria-label vastaa kuvaa.
-- Tekstit: virhearvo 0,6114 (ei näkyvää tekstiä), ”runsaan sadan watin teho” ja vihjeen ”jaettuna lähdeteholla”. Vanhaa merkintää $\varepsilon$ tai $r$ ei jäänyt jaksoon.
-- Muut muutokset katselmoitu lähdetekstistä (sivua ei rakennettu eikä niistä otettu kuvakaappauksia); merkinnät, desimaalierotin, oikeinkirjoitus ja JSON kunnossa.
-- Toinen delta f4a2cd24..0b27a439, vain lähdetekstistä (ei renderöintiä): virhearvo 0,5203 palautettu 0,6114:n rinnalle; palaute, desimaalierotin, $-merkinnät ja JSON kunnossa. Aiemmin kirjattu kaavion tarkastus koskee edelleen samaa kuvaa (unit.md ei muuttunut).
-- Kolmas delta 0b27a439..10354317 (tiivis asettelu, korvaa aiemman kaaviotarkastuksen): kartta (350 px), kartta-2 (702 px) ja kartta-3 (1000 px) renderöity tällä kielellä KaTeXilla ja avattu, koko sivua ei rakennettu; silmukan $E$ sekä sisäisen resistanssin kortin $R_\text{s}$, $E$, $R$ ja $I$ erottuvat, ei päällekkäisyyksiä. Nimiöiden bbox-tarkistus (päällekkäisyys, ylitys) tyhjä; `units.py figures --check` ajan tasalla; kolmen asettelun aria-label on sama ja vastaa kuvaa.
+- full review. kuvat-390-1, kuvat-1280-1 ja -2 (kaikki kuvat ja kaaviot).
+- teoria-390-01, -03…-12; tehtavat-390-02, -03, -04, -05, -08, -11, -15, -17, -20, -23, -26, -29 (s1–s8, s3:n ja s5:n taulukot, kaavaketjut).
+- contact-1…4; stage-tarkista-390-1. Tehtävien ratkaisut luettu myös paketista.
+- En katsonut: teoria-390-02, -13…39, muita tehtavat-koosteita, muita 1280 px:n kaappauksia kuin contact-4.
+- Ei leikkautumista, vaakaylivuotoa eikä rikkinäistä KaTeXia nähdyssä.
 
 ## Scores
-illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+illustrations 5 · typography 3 · Finnish 4 · accessibility 5
