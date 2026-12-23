@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: fa1f285b084b4bb4
+CONTENT-HASH: 547badc34b1f5975
 
 ## Blocking
 None.
@@ -8,6 +8,8 @@ None.
 None.
 
 ## Checked
-- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
-- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
-- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.
+- Reviewed only the changes since the last passed set.
+- L3-03 task-lamps: shows the initial circuit with the given values and 0 V; no potential, current or "after" state is given. It helps the student locate the junction and the series/parallel structure already stated in the text.
+- L3-04: points P, Q renamed M, N consistently in task and solution.
+- English figure text and description checked from the render source (labels translated); same drawing as the Finnish capture, which was viewed.
+- Unchanged tasks and solutions not reread; the earlier PASS stands for them.

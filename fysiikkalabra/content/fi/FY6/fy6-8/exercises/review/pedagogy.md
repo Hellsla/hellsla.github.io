@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 7061f581c7ba65d3
+CONTENT-HASH: 72b985ef45f9b8ef
 
 ## Blocking
 None.
@@ -8,9 +8,7 @@ None.
 None.
 
 ## Checked
-- Commit 91f30cc2 only: 16 hints in 9 tasks; other packet differences belong to the base pull request and were not reviewed.
-- Each hint value traces to a plausible student slip that the hint addresses.
-- No hint states the answer; each points to a quantity, unit, step or relation to check.
-- No hint value is close to the accepted answer or collides with a different hint.
-- Finnish is understandable for upper secondary students.
-- Graph hints (L2-09: 0,22 and 0,028) are U : I at the line ends.
+- Reviewed only the changes since the last passed set.
+- L3-02 task-cells: shows the reversed cell and the internal resistances, both stated in the text; the student still decides the sign of the source voltage, sums the resistances and computes. No result given.
+- Figure viewed in the Finnish captures: uncluttered and readable; meaning does not rely on colour; description carries the same data without the answer.
+- Unchanged tasks and solutions not reread; the earlier PASS stands for them.

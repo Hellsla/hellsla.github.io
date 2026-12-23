@@ -398,9 +398,22 @@ def lataus_kuvaaja():
     return f.svg()
 
 
+# --- task figures (teacher B 725): only the given situation ---
+def task_switch():
+    f = Fig("fy61-task-switch", 280, "Kytkentäkaavio: paristo, avoin kytkin ja lamppu yhdessä silmukassa. Kytkimen vipu on irti.")
+    wire(f, [(150, 126), (150, 60), (262, 60)]); wire(f, [(338, 60), (450, 60), (450, 220), (150, 220), (150, 144)])
+    f.line(124, 126, 176, 126, INK, 3); f.line(137, 144, 163, 144, INK, 7)
+    switch(f, 262, 338, 60)
+    lamp(f, 450, 140, 22)
+    f.tex(114, 135, r"\text{paristo}", "end", w=110)
+    f.tex(300, 100, r"\text{kytkin}", "middle", w=100)
+    f.tex(486, 140, r"\text{lamppu}", "start", w=110)
+    return f.svg()
+
+
 FIGURES = {"hero": hero, "piiri": piiri, "johdin": johdin, "symbolit": symbolit, "kaavio": kaavio, "virta": virta, "jannite": jannite,
            "virta-kuvaaja": virta_kuvaaja, "kaavio-malli": kaavio_malli, "virhe-kaavio": virhe_kaavio, "lataus-kuvaaja": lataus_kuvaaja,
-           "valinta-a": valinta_a, "valinta-b": valinta_b, "valinta-c": valinta_c}
+           "valinta-a": valinta_a, "valinta-b": valinta_b, "valinta-c": valinta_c, "task-switch": task_switch}
 # What each figure would give away if put into a task (scripts/figcat.py; the catalog's "reuse"): safe | reveals: … | decorative
 REUSE = {
     "hero": "decorative",

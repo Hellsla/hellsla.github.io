@@ -73,10 +73,10 @@
    ]
   },
   {
-   "id": "fy6-1-L1-07",
+   "id": "fy6-1-L1-07", "figure": "fy6-1/task-switch",
    "level": 1,
    "core": true,
-   "text": "Kuvittele kytkentäkaavio, jossa paristo, kytkin ja lamppu on piirretty yhteen silmukkaan. Kytkin on piirretty avoimeksi eli vipu on irti. Mitä piirissä tapahtuu?",
+   "text": "Kytkentäkaaviossa paristo, kytkin ja lamppu ovat yhdessä silmukassa. Kytkin on piirretty avoimeksi eli vipu on irti. Mitä piirissä tapahtuu?",
    "kind": [
     "concept"
    ],

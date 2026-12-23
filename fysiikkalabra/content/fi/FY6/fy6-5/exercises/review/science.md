@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 2894a644f4b090cc
+CONTENT-HASH: 8ead52ac2ddde5bd
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta only: points P and Q renamed M and N in L3-04, so that P is only power.
-- No old point name is left in L3-04 or its solution. The P in the voltage-divider task is that task's own point.
-- Recomputed: I₂ = 630 : 2100 = 0,30 A, I₁ = 0,20 A, I₃ = 0,10 A; sources 3,3 W = resistors 3,3 W.
-- Signs and current directions still agree with the plus terminals on M's side.
+- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
+- New figure task-lamps (L3-03), seen rendered: 12 V source, 20 Ω from the plus terminal to the junction, two 60 Ω lamps in parallel back to the minus terminal, which is marked 0 V. It shows the circuit before a lamp is removed, with no unknown potential or current given away. The render was made before the 12 V label moved 12 units right; that move was checked in the code. Its description says the same.
+- L3-03 recomputed with the junction law: 7,2 V with two lamps, 9,0 V with one, change +1,8 V. The task's hint value 9 is the new potential, as its feedback says.
+- One script recomputed all 18 numeric answers (the values read from the graph and figures taken from answers.py); exercises.json and answers.py agree. L3-04: 0,20, 0,30 and 0,10 A, 3,3 W on both sides.
 - Content hash the same at the start and the end.

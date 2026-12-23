@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 51295d6b7ab37ae7
+CONTENT-HASH: 8cbb1f071bdd685d
 
 ## Blocking
 None.
@@ -8,6 +8,7 @@ None.
 None.
 
 ## Checked
-- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
-- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
-- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.
+- Reviewed only the changes since the last passed set.
+- L3-02 task-cells: shows the reversed cell and the internal resistances, both stated in the text; the student still decides the sign of the source voltage, sums the resistances and computes. No result given.
+- English figure text and description checked from the render source (labels translated); same drawing as the Finnish capture, which was viewed.
+- Unchanged tasks and solutions not reread; the earlier PASS stands for them.

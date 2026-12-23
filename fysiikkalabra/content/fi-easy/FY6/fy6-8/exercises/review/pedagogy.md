@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 52e99f400984065c
+CONTENT-HASH: 1588f8b883d24999
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
-- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
-- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
-- Hash unchanged at start and end.
+- Reviewed only the changes since the last passed set.
+- L3-02 task-cells: shows the reversed cell and the internal resistances, both stated in the text; the student still decides the sign of the source voltage, sums the resistances and computes. No result given.
+- Selkeä suomi figure text and description checked from the render source; same drawing as the Finnish capture, which was viewed.
+- ex-graph-car task sentence rewording: clearer.
+- Unchanged tasks and solutions not reread; the earlier PASS stands for them.

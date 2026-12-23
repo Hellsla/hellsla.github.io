@@ -1,17 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: 66cbf9bb521d16b8
-SCOPE: delta md-paragraphs,numbers,reflow,teacher-figure,typography from f2d06e99ef2be864 base e238aa9
+CONTENT-HASH: df21081793f56084
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:185 (L3-05 Kaava) — $t$ stands for two different times in one aligned block: the time in $I = \dfrac{Ne}{t}$ (one second) and the travel time $t = \dfrac{s}{v}$ — name the travel time differently, e.g. $t_\text{matka} = \dfrac{s}{v}$.
-- exercises/solutions.md:147 (L2-05 Kaava) — the old version said what $I_\text{väli}$ is in the Kaava line; now only the Periaate says it. Fine as it is; the earlier Polish items (L1-01 $P = UI$ comparison, L2-06 b) wording, L3-05 $14{,}5\,\text{h}$ rounding) still stand.
+- content/fi-easy/FY6/fy6-1/exercises/solutions.md, L3-05 b) — the line divides by the shown 1,92·10⁻⁵ m/s (gives 5,208·10⁴ s) but prints 5,2065·10⁴ s from the unrounded speed — write the speed as 1,9207·10⁻⁵ m/s in that fraction.
 
 ## Checked
-- Delta only: every Kaava step now an aligned block that starts from the definition ($I = \dfrac{Q}{t}$, $U = \dfrac{E}{Q}$, $Q = Ne$) and then solves for the unknown; each rearrangement is algebraically right and ends in the form the Sijoitus row uses.
-- L3-04 Kaava now starts from $U = \dfrac{E}{Q}$ and $Q = It$ before $E_k = U_k I_k t$: consistent with its Periaate. L2-08 starts from $U = \dfrac{E}{Q}$, then $Q = I_0 t_1 + \tfrac{1}{2} I_0 t_2$ (rectangle plus triangle): right.
-- Recomputed in one script all 16 answers (20 C, 1800 J, 30 s, 108 C, 9,99·10¹⁷, 39,96 kJ, 11 C, 8,0 h, 1,2, 9,36·10¹⁹, 22,8 C, 140 J, 12,5 Wh, 1,92·10⁻² mm/s …): all agree with answers.py; no number in the diff changed.
-- Model answers L1-05, L1-06, L1-07, L2-06, L2-07 only split into paragraphs; wording and physics identical.
-- kaavio-malli picture: teacher-approved figure, generator unchanged; still matches the model answer (cells plus up, current from + along the top).
-- Hash identical at start and end.
+- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
+- New figure task-switch (L1-07), seen rendered: battery, open switch and lamp in one loop, the only gap is the switch. It shows only the given situation: no current, no lit lamp. Its description says the same.
+- The reworded first sentence keeps the situation; exactly one option is right, and the feedback (current zero everywhere) agrees with the figure.
+- One script recomputed all 16 numeric answers with my own formulas; exercises.json and answers.py agree. L3-05 b): 14,46 h.
+- Also changed since this report's last PASS: the wrong-answer hints and L3-05 b); values and feedback are right.
+- figures.json was completed during the review: the new figure's translated description were read and match the Finnish. The hash is of that version, read again at the end.

@@ -73,10 +73,10 @@
       ]
     },
     {
-      "id": "fy6-1-L1-07",
+      "id": "fy6-1-L1-07", "figure": "fy6-1/task-switch",
       "level": 1,
       "core": true,
-      "text": "Imagine a circuit diagram in which a battery, a switch and a lamp are drawn in one loop. The switch is drawn open, that is, the lever is lifted off the contact. What happens in the circuit?",
+      "text": "In the circuit diagram, a battery, a switch and a lamp are in one loop. The switch is drawn open, that is, the lever is lifted off the contact. What happens in the circuit?",
       "kind": [
         "concept"
       ],

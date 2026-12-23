@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: b24420ef68d159b3
+CONTENT-HASH: df21081793f56084
 
 ## Blocking
-(none)
+None.
 
 ## Polish
-(none)
+None.
 
 ## Checked
-- Reviewed only commit 91f30cc2 (wrong-answer hints, `mistakes`) against the fi-easy task and the standard fi hint of the same task.
-- Each new hint keeps the meaning of the fi hint, points to the error in plain language and does not state the answer.
-- Other differences in the packet diff belong to the base pull request, reviewed by another session: not judged or reported; no screenshots for them.
-- Hash unchanged at start and end.
+- Reviewed only the changes since the last passed set.
+- L1-07 task-switch: shows only the stated situation (open switch) and labels the three symbols; no conclusion about current or lamp is given away. It makes the reworded stem ("In the circuit diagram") true.
+- L1-07 reworded first sentence: clear, question still last.
+- Selkeä suomi figure text and description checked from the render source; same drawing as the Finnish capture, which was viewed.
+- L1-10 feedback, L2-05 and järkevyys wording, solution value 14,46 h: clearer and consistent.
+- Unchanged tasks and solutions not reread; the earlier PASS stands for them.

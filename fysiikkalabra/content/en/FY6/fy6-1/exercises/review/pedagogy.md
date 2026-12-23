@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 6e1052311bcee2e5
+CONTENT-HASH: a5f83fe1c662d9b6
 
 ## Blocking
 None.
 
 ## Polish
-None.
+- content/en/FY6/fy6-1/exercises/exercises.json:196 — "or the power in watts" does not belong to a charge task — "The time seems to be in minutes. Which unit must it be in when the current is in amperes?"
 
 ## Checked
-- Scope: only commit 91f30cc2 (wrong-answer hints in exercises.json).
-- Every new or changed wrong-answer hint read against its task, trigger value and the Finnish hint: points to the error without stating the answer, plain English, same meaning.
-- Other differences in the packet's diff belong to the base pull request (reviewed by another session): not judged, no captures taken.
+- Reviewed only the changes since the last passed set.
+- L1-07 task-switch: shows only the stated situation (open switch) and labels the three symbols; no conclusion about current or lamp is given away. It makes the reworded stem ("In the circuit diagram") true.
+- L1-07 reworded first sentence: clear, question still last.
+- English figure text and description checked from the render source (labels translated); same drawing as the Finnish capture, which was viewed.
+- L1-10 feedback for 10^16 and solution value 5.2065·10^4 s = 14.46 h: repair the error, consistent.
+- Unchanged tasks and solutions not reread; the earlier PASS stands for them.

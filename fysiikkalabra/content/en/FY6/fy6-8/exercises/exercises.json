@@ -390,7 +390,7 @@
       ]
     },
     {
-      "id": "fy6-8-L3-02",
+      "id": "fy6-8-L3-02", "figure": "fy6-8/task-cells",
       "level": 3,
       "text": "Three batteries are put into a torch in series, but one of them is put in the wrong way round by mistake. The source voltage of each battery is $1.5\\,\\text{V}$ and its internal resistance $0.25\\,\\Omega$. The resistance of the lamp is $4.0\\,\\Omega$, and it is assumed to stay constant. What current flows through the lamp?",
       "answer": 0.315789,

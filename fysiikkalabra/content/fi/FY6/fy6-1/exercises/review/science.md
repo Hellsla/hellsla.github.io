@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7b1056b4d66fe982
+CONTENT-HASH: 43f64c0bd1372b4e
 
 ## Blocking
 
 ## Polish
-- content/fi/FY6/fy6-1/exercises/solutions.md:203 — L3-05 b): the line divides 1,0 m by the shown 1,92·10⁻⁵ m/s, which gives 5,208·10⁴ s, but prints 5,2065·10⁴ s (from the unrounded speed) — write the speed as 1{,}9207 \cdot 10^{-5} in that fraction.
+- content/fi/FY6/fy6-1/exercises/solutions.md, L3-05 b) — the line divides by the shown 1,92·10⁻⁵ m/s (gives 5,208·10⁴ s) but prints 5,2065·10⁴ s from the unrounded speed — write the speed as 1,9207·10⁻⁵ m/s in that fraction.
 
 ## Checked
-- Delta only: the time in L3-05 b).
-- Recomputed: v = 1,92068·10⁻⁵ m/s, t = 52 065 s = 14,46 h; the answer about 14 h now follows from the last intermediate value.
-- The key 0,0192 mm/s is unchanged and right.
+- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
+- New figure task-switch (L1-07), seen rendered: battery, open switch and lamp in one loop, the only gap is the switch. It shows only the given situation: no current, no lit lamp. Its description says the same.
+- The reworded first sentence keeps the situation; exactly one option is right, and the feedback (current zero everywhere) agrees with the figure.
+- One script recomputed all 16 numeric answers with my own formulas; exercises.json and answers.py agree. L3-05 b): 14,46 h.
 - Content hash the same at the start and the end.

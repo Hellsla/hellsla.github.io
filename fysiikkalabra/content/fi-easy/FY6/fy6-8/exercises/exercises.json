@@ -390,7 +390,7 @@
       ]
     },
     {
-      "id": "fy6-8-L3-02",
+      "id": "fy6-8-L3-02", "figure": "fy6-8/task-cells",
       "level": 3,
       "text": "Taskulamppuun asetetaan kolme paristoa sarjaan, mutta yksi niistä tulee vahingossa väärin päin. Kunkin pariston lähdejännite on $1{,}5\\,\\text{V}$ ja sisäinen resistanssi $0{,}25\\,\\Omega$. Lampun resistanssi on $4{,}0\\,\\Omega$, ja sen oletetaan pysyvän vakiona. Kuinka suuri virta kulkee lampun läpi?",
       "answer": 0.315789,

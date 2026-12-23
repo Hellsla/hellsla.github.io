@@ -1,15 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: fa1f285b084b4bb4
+CONTENT-HASH: 547badc34b1f5975
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Hash fa1f285b084b4bb4 at start and end.
-- Scope: only the `mistakes` hints of commit 91f30cc2 with the current corrections. Other differences in the packet belong to the base pull request, which another session reviews; not judged here.
-- One script: all 12 hint values, their tasks, order, answers and tolerances are the same as in the Finnish set, and so are the numbers in those task texts. The Finnish science review recomputed the values (PASS on its current hash); not recomputed again here.
-- No hint value lies inside the accepted answer range.
-- Each feedback read beside the Finnish one and this set's own task text: physics, units and terms are true and equivalent.
-- Potential hints keep the direction and zero point of the Finnish: L2-07 crosses R₁ from the plus terminal, L3-01 crosses R₂ and R₃ to the minus terminal.
-- L2-02: 4 V is the voltage of the 200 Ω resistor; the wire's potential is measured across the 400 Ω one.
+- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
+- New figure task-lamps (L3-03), seen rendered: 12 V source, 20 Ω from the plus terminal to the junction, two 60 Ω lamps in parallel back to the minus terminal, which is marked 0 V. It shows the circuit before a lamp is removed, with no unknown potential or current given away. The render was made before the 12 V label moved 12 units right; that move was checked in the code. Its description says the same.
+- L3-03 recomputed with the junction law: 7,2 V with two lamps, 9,0 V with one, change +1,8 V. The task's hint value 9 is the new potential, as its feedback says.
+- One script recomputed all 18 numeric answers (the values read from the graph and figures taken from answers.py); exercises.json and answers.py agree. L3-04: 0,20, 0,30 and 0,10 A, 3,3 W on both sides.
+- Also changed: points P and Q are now M and N in L3-04, in the task and the solution; signs and directions unchanged.
+- figures.json was completed during the review: the new figure's translated description were read and match the Finnish. The hash is of that version, read again at the end.

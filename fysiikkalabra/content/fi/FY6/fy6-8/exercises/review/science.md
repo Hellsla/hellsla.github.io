@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 7061f581c7ba65d3
+CONTENT-HASH: 72b985ef45f9b8ef
 
 ## Blocking
 
 ## Polish
+- lessons/FY6/fy6-8/answers.py, L2-06 — its data rows (0,40, 0,60 and 0,80 A) are not the task's table rows (0,30, 0,50 and 0,70 A); the task's own table gives 0,396 A, so the answer 0,4 A stands — copy the task's table.
 
 ## Checked
-- Judged: only the wrong-answer hints (`mistakes`) of commit 91f30cc2. The diff's other changes come from the base pull request, are reviewed there and were not judged here.
-- One script recomputed each answer and each hint value from the task data and figure points; all agree with the error the feedback describes.
-- L1-01: 0,2 V and 1,78 V. L1-04: series sum 1,35 Ω. L1-08: 1,31 : 0,50 = 2,62 and 1,50 : 0,50 = 3 (load and whole circuit).
-- L2-01: 21,5 and 4,625 Ω are the two loads. L2-03: 4,5² : 3,0 = 6,75 W without the internal resistance; EI = 4,5 W is the battery's power.
-- L2-04: 1,25 A without internal resistance, 1,111 A with only one. L2-09 (graph): 11 : 50 = 0,22 and 7 : 250 = 0,028.
-- L3-01: lamp current 1,5 A. L3-02: all cells the same way 0,9474 A, no internal resistance 0,375 A.
-- The page's own check (templates/virhe.js) with each task's real tolerance and step, plus the matching rule copied from inquiry.js: every hint fires on its value, and none fires on the answer or on the edges of its accepted range.
-- Hash the same at the start and at the end.
+- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
+- New figure task-cells (L3-02), seen rendered: three cells in series, each with its internal resistance, the middle one reversed (long plate and + on its left), lamp 4,0 Ω in the same loop. It shows only given data; no net voltage or current. Its description says the same.
+- L3-02 recomputed from the figure: (1,5 − 1,5 + 1,5) V : (4,0 + 3 · 0,25) Ω = 0,316 A. Hints: 0,947 A (none reversed) and 0,375 A (no internal resistance) are right.
+- One script recomputed all 18 numeric answers from the task tables (the values read from the graphs taken from answers.py); exercises.json and answers.py agree.
+- Re-checked after the last edit: in the Finnish description of task-cells "on oikealle" became "osoittaa oikealle"; the drawing is unchanged and the cell directions are right. The hash is of this version.

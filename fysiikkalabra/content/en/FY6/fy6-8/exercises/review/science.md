@@ -1,19 +1,17 @@
 VERDICT: PASS
-CONTENT-HASH: 8c9f1e66f8a4dcab
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography,wording from a65b3da0c07dac65 base b5600a6
+CONTENT-HASH: 8cbb1f071bdd685d
 
 ## Blocking
-- none
 
 ## Polish
-- none
+- lessons/FY6/fy6-8/answers.py, L2-06 — its data rows (0,40, 0,60 and 0,80 A) are not the task's table rows (0,30, 0,50 and 0,70 A); the task's own table gives 0,396 A, so the answer 0,4 A stands — copy the task's table.
 
 ## Checked
-- Every new Formula block starts from the terminal-voltage law U = E − R_sI or the loop (voltage) law E − R_sI − RI = 0 and derives the asked form; each row is a correct equation.
-- Short circuit: 0 = E − R_sI_k → I_k = E/R_s; correct.
-- n identical cells in parallel: 1/R_s = n/R_s1 → R_s1/n; two in parallel with I = I1 + I1 → I1 = I/2 (current law); correct for identical cells.
-- Series cells: E = 2E1, R_s = 2R_s1; one reversed: E = E1, R_s = 3R_s1; correct.
-- Two-point fits: subtracting the two U equations gives R_s = (U1 − U2)/(I2 − I1); ΔU = −R_sΔI; the battery-crossing task U_A = U_B → I = (E_A − E_B)/(R_A − R_B); wire task slope −(R_s + R_j); all correct.
-- Recomputed: R_A 0.50 Ω, R_B 0.22 Ω, crossing ≈ 0.39 A ≈ 0.4 A, 3.91 V with wires, aged-battery powers 0.47/0.53/0.47/0.34 W; numbers in the diff unchanged.
-- Paragraph splits in Principle, Model answer and Reasonableness change no physics or reasoning order.
-- Content hash checked at start and end.
+- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
+- New figure task-cells (L3-02), seen rendered: three cells in series, each with its internal resistance, the middle one reversed (long plate and + on its left), lamp 4,0 Ω in the same loop. It shows only given data; no net voltage or current. Its description says the same.
+- L3-02 recomputed from the figure: (1,5 − 1,5 + 1,5) V : (4,0 + 3 · 0,25) Ω = 0,316 A. Hints: 0,947 A (none reversed) and 0,375 A (no internal resistance) are right.
+- One script recomputed all 18 numeric answers from the task tables (the values read from the graphs taken from answers.py); exercises.json and answers.py agree.
+- Also changed since this report's last PASS: the wrong-answer hints; values and feedback are right.
+- figures.json was completed during the review: the new figure's translated description and the label "jokainen" were read and match the Finnish. The hash is of that version, read again at the end.
+- Re-checked after the last edit: the task-cells description now says "a source voltage of 1.5 V", the task's own term; its values and cell directions are unchanged and right.
+- Re-checked after the last edit: in the Finnish description of task-cells "on oikealle" became "osoittaa oikealle", and the key in figures.json matches it; the drawing is unchanged and the cell directions are right. The hash is of this version.

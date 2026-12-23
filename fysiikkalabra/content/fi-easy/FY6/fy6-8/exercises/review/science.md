@@ -1,18 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d3918dbf39dfd275
-SCOPE: delta caption-label,md-paragraphs,numbers,reflow,typography from 8a4aaa9b86ce5839 base b5600a6
+CONTENT-HASH: 1588f8b883d24999
 
 ## Blocking
-- none
 
 ## Polish
-- solutions.md fy6-8-L3-05 Annettu — still says "(esimerkkiaineisto)" although the same marker was taken out of the captions; harmless for physics.
+- lessons/FY6/fy6-8/answers.py, L2-06 — its data rows (0,40, 0,60 and 0,80 A) are not the task's table rows (0,30, 0,50 and 0,70 A); the task's own table gives 0,396 A, so the answer 0,4 A stands — copy the task's table.
 
 ## Checked
-- Rewritten Kaava blocks start from $U = E - R_\text{s} I$ or the loop equation $E - R_\text{s} I - RI = 0$ (Kirchhoff, a prerequisite) and derive $I_\text{k} = E : R_\text{s}$, $I = E : (R + R_\text{s})$ and the two-point slope; every row is algebraically right.
-- Battery groups: series $E = 2E_1$, $R_\text{s} = 2R_{\text{s}1}$; parallel $1 : R_\text{s} = n : R_{\text{s}1}$ with $E = E_1$ and $I_1 = I : 2$; reversed cell $E = E_1 + E_1 - E_1$ with $R_\text{s} = 3R_{\text{s}1}$. All match the brief.
-- L3-05: wire resistance in the slope, $U = E - (R_\text{s} + R_\text{j})I$, then $R_\text{s} = 1{,}10 - 0{,}30 = 0{,}80\,\Omega$, $I_\text{k} = 6{,}11\,\text{V} : 0{,}80\,\Omega = 7{,}6\,\text{A}$ at the battery's terminals. Correct.
-- L2-06: the crossing current from $U_\text{A} = U_\text{B}$ is $0{,}11\,\text{V} : 0{,}28\,\Omega = 0{,}39\,\text{A}$ (answer 0,4, tolerance 0,13). Correct.
-- Recomputed in one script (my formulas vs answers.py vs exercises.json): 32,5 A; 0,15 Ω; 1,0 Ω; 5,5 V; 3,0 W; 1,0 A; 0,75 A; 0,316 A; 1,6 V; 0,38 Ω; 0,56 Ω; 7,6 A; 0,020 Ω. All agree within tolerance.
-- Paragraph splits (L1-06/L2-07 model answers, L3-04 check) change no claim; the slope-to-$R_\text{s}$ reasoning and "the power maximum is flat" are right.
-- Content hash checked at start and end: unchanged.
+- Judged: the changes since the previous PASS, in the context of their tasks; the unchanged solutions were not read again line by line.
+- New figure task-cells (L3-02), seen rendered: three cells in series, each with its internal resistance, the middle one reversed (long plate and + on its left), lamp 4,0 Ω in the same loop. It shows only given data; no net voltage or current. Its description says the same.
+- L3-02 recomputed from the figure: (1,5 − 1,5 + 1,5) V : (4,0 + 3 · 0,25) Ω = 0,316 A. Hints: 0,947 A (none reversed) and 0,375 A (no internal resistance) are right.
+- One script recomputed all 18 numeric answers from the task tables (the values read from the graphs taken from answers.py); exercises.json and answers.py agree.
+- Also changed since this report's last PASS: the wrong-answer hints; values and feedback are right.
+- figures.json was completed during the review: the new figure's translated description and the label "jokainen" were read and match the Finnish. The hash is of that version, read again at the end.
+- Re-checked after the last edit: in the Finnish description of task-cells "on oikealle" became "osoittaa oikealle", and the key in figures.json matches it; the drawing is unchanged and the cell directions are right. The hash is of this version.
