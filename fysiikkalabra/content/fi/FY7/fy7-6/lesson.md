@@ -39,11 +39,20 @@ Magneetin S-napaa työnnetään kohti kuparirengasta. Millainen on renkaan magne
 Renkaan magneetin puoleinen sivu on S-napa. Renkaan läpi kulkeva vuo kasvaa, ja induktiovirran kenttä vastustaa kasvua, joten rengas hylkii magneettia.
 ```
 
+### Induktiovirran suunta kolmessa vaiheessa
+Kun lähellä ei ole magneettia, jonka napoihin voisi verrata, virran suunta päätellään vuosta. Esimerkkinä on luvun *Sähkömagneettinen induktio* tanko, joka liukuu kiskoilla oikealle. Kiskojen vasemmat päät on yhdistetty vastuksella, ja magneettikenttä osoittaa paperiin sisään.
+
+1. **Vuo ja sen muutos.** Kiskojen, vastuksen ja tangon rajaaman silmukan läpi kulkee vuo paperiin sisään. Silmukan pinta-ala kasvaa, joten vuo kasvaa.
+2. **Induktiovirran kentän suunta.** Lenzin lain mukaan induktiovirran kenttä vastustaa kasvua, joten se osoittaa silmukan sisällä paperista ulos.
+3. **Virran suunta.** Luvun *Virtajohtimen ja käämin magneettikenttä* oikean käden sääntö: kun peukalo osoittaa silmukan sisällä kentän suuntaan eli paperista ulos, koukistetut sormet kiertävät virran suuntaan. Virta kiertää silmukassa vastapäivään, eli tangossa se kulkee ylöspäin.
+
+Tulos sopii voimaan: ylöspäin kulkevaan virtaan kohdistuu paperiin sisään osoittavassa kentässä voima vasemmalle (luku *Voima virtajohtimeen: sähkömoottori ja kaiutin*), siis liikettä vastaan. Jos vuo pienenisi, induktiovirran kenttä osoittaisi samaan suuntaan kuin alkuperäinen kenttä, ja virta kiertäisi toiseen suuntaan.
+
 ### Lenzin laki on energian säilymistä
 Miksi induktiovirta ei voisi auttaa muutosta? Jos lähestyvä magneetti vetäisi rengasta puoleensa, magneetti kiihtyisi kohti rengasta, vuo muuttuisi yhä nopeammin, induktiovirta kasvaisi ja veto voimistuisi. Magneetin liike-energia ja renkaan sähköenergia kasvaisivat ilman, että kukaan tekisi työtä: syntyisi ikiliikkuja, joka tuottaa energiaa tyhjästä. Energian säilyminen estää tämän. Siksi magneettia on liikutettava voimalla, joka tekee työtä renkaan vastustavaa voimaa vastaan, ja juuri tämä työ muuttuu induktiovirran sähköenergiaksi. Virta lämmittää johdinta, joten energia päätyy lopulta johtimen sisäenergiaksi.
 
 ### Pyörrevirrat
-Induktiovirta ei tarvitse erillistä johdinsilmukkaa. Kun magneettivuo muuttuu umpinaisessa metallikappaleessa, kuten levyssä tai putken seinässä, metalliin syntyy suljettuja virtasilmukoita, **pyörrevirtoja**. Kupariputkessa putoavan magneetin alapuolella putken seinän läpi kulkeva vuo kasvaa ja yläpuolella pienenee. Lenzin lain mukaan alapuolinen pyörrevirta hylkii magneettia ja yläpuolinen vetää sitä, joten molemmat jarruttavat putoamista. Pyörrevirrat ovat sitä suurempia, mitä nopeammin magneetti liikkuu, joten myös jarruttava voima kasvaa vauhdin mukana. Kun jarruttava voima on kasvanut yhtä suureksi kuin magneetin paino, kokonaisvoima on nolla, ja magneetti putoaa tasaisella vauhdilla. Muoviputkessa ei synny virtoja, koska muovi ei johda sähköä, eikä kupariputki jarruta magnetoimatonta teräskappaletta, koska sen liike ei muuta putken läpi kulkevaa vuota.
+Induktiovirta ei tarvitse erillistä johdinsilmukkaa. Kun magneettivuo muuttuu umpinaisessa metallikappaleessa, kuten levyssä tai putken seinässä, metalliin syntyy suljettuja virtasilmukoita, **pyörrevirtoja**. Kupariputkessa putoavan magneetin alapuolella putken poikkileikkauksen läpi kulkeva vuo kasvaa ja yläpuolella pienenee. Lenzin lain mukaan alapuolinen pyörrevirta hylkii magneettia ja yläpuolinen vetää sitä, joten molemmat jarruttavat putoamista. Pyörrevirrat ovat sitä suurempia, mitä nopeammin magneetti liikkuu, joten myös jarruttava voima kasvaa vauhdin mukana. Kun jarruttava voima on kasvanut yhtä suureksi kuin magneetin paino, kokonaisvoima on nolla, ja magneetti putoaa tasaisella vauhdilla. Muoviputkessa ei synny virtoja, koska muovi ei johda sähköä, eikä kupariputki jarruta magnetoimatonta teräskappaletta, koska sen liike ei muuta putken läpi kulkevaa vuota.
 
 <svg data-fig="tube" viewBox="0 0 600 380" role="img" aria-label="Periaatekuva, ei mittakaavassa. Vasemmalla pystysuora kupariputki pituussuunnassa leikattuna, ja sen sisällä putoava magneetti, jonka N-napa on alaspäin. Magneetin alapuolella putken seinässä kiertää pyörrevirta, joka kulkee oikeassa seinässä paperiin päin ja vasemmassa paperista ulos; sen kenttä osoittaa ylöspäin, kohti magneettia. Magneetin yläpuolella pyörrevirta kiertää vastakkaiseen suuntaan, ja sen kenttä osoittaa alaspäin. Magneettiin vaikuttavat alaspäin paino ja ylöspäin yhtä pitkä jarruttava voima, ja sen nopeus osoittaa alaspäin. Oikealla alempi pyörrevirtarengas ylhäältä katsottuna: virta kiertää vastapäivään, ja kenttä osoittaa renkaan keskellä kohti katsojaa eli ylöspäin." style="max-width:100%;font-size:24px">
   <image href="pics/fy7/fy7-6-tube.webp" x="0" y="0" width="600" height="388.8" preserveAspectRatio="none"/>
@@ -91,7 +100,7 @@ käämiin indusoituva jännite :: e_\text{ka} = -N \frac{\Delta \Phi}{\Delta t}
 ```
 missä $e_\text{ka}$ on keskimääräinen induktiojännite (V) aikavälillä $\Delta t$, $N$ silmukan kierrosten lukumäärä, $\Delta\Phi$ magneettivuon muutos (Wb) ja $\Delta t$ muutokseen kulunut aika (s). Kun vuo muuttuu tasaisesti, jännite on vakio, ja merkitään lyhyesti $e$. Miinusmerkki kertoo, että induktiovirran kenttä vastustaa vuon muutosta. Suuruus lasketaan ilman merkkiä, ja suunta päätellään Lenzin laista.
 
-Energian säilyminen kertoo, mihin putoavan magneetin energia menee. Kun magneetti putoaa korkeuden $h$, sen potentiaalienergia pienenee määrän $mgh$. Osa muuttuu liike-energiaksi ja loput pyörrevirtojen kautta putken sisäenergiaksi $Q$:
+Energian säilyminen kertoo, mihin putoavan magneetin energia menee. Kun magneetti putoaa korkeuden $h$, sen potentiaalienergia pienenee määrän $mgh$. Osa muuttuu liike-energiaksi ja loput pyörrevirtojen kautta putken sisäenergiaksi $Q$ (ilmanvastus jätetään huomiotta):
 ```latex
 \begin{aligned}
 &mgh = \tfrac{1}{2} m v^2 + Q \\

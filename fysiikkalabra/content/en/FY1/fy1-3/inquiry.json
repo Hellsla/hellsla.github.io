@@ -34,7 +34,7 @@
           "feedback": "As numbers the values are the same, but as measurement results they are not: $2.4\\,\\text{s}$ says that the reading was taken in tenths, and $2.40\\,\\text{s}$ that the stopwatch shows hundredths. So the trailing zero must not be left out. Even so, the precision of the reading is not a hundredth when the time is taken by hand."
         },
         {
-          "text": "The ball rolls exactly 2.40 seconds and not a bit more.",
+          "text": "The ball rolls exactly $2.40\\,\\text{s}$ and not a bit more.",
           "feedback": "A measurement result does not give an exact value. The number of significant figures tells how far you can trust the result, not that the true value is exactly that."
         },
         {
@@ -159,9 +159,9 @@
         "prompt": "What does the table show as $n$ grows?",
         "choices": [
           {
-            "text": "The difference of the mean from the true time becomes smaller, but half of the range does not go towards zero but settles at about $0.25\\,\\text{s}$ (in the row $n = 1$ it is zero, because there is only one result).",
+            "text": "The difference of the mean from the true time becomes smaller, but half of the range stays at about $0.25\\,\\text{s}$.",
             "correct": true,
-            "feedback": "Correct. In the row $n = 1$ the mean is a single result and the difference from the true time is $-0.22\\,\\text{s}$, in the row $n = 40$ the difference is less than $0.01\\,\\text{s}$. Half of the range stays at about $0.25\\,\\text{s}$, because the individual measurements still fluctuate."
+            "feedback": "Correct. In the row $n = 1$ the mean is a single result and the difference from the true time is $-0.22\\,\\text{s}$, in the row $n = 40$ the difference is less than $0.01\\,\\text{s}$. Half of the range stays at about $0.25\\,\\text{s}$, because the individual measurements still fluctuate. In the row $n = 1$ half of the range is zero, because there is only one result."
           },
           {
             "text": "Both the difference of the mean and half of the range become smaller towards zero.",
@@ -219,7 +219,7 @@
         "hints": [
           "A measurement error is the difference between the result and the true value. Here the result is the mean.",
           "The difference is $\\bar{t} - T$, where $\\bar{t}$ is the mean of the row $n = 40$.",
-          "If the mean is $2.70\\,\\text{s}$, the difference is $2.70\\,\\text{s} - 2.40\\,\\text{s}$."
+          "Subtract the true time $2.40\\,\\text{s}$ from the mean in the row $n = 40$ of your table."
         ],
         "mistakes": [
           {
@@ -280,7 +280,7 @@
         "hints": [
           "Read from the table half of the range for both values of random error.",
           "The ratio is obtained by dividing half of the range for the larger random error by half of the range for the smaller random error.",
-          "From the rows $\\dfrac{0.525\\,\\text{s}}{0.085\\,\\text{s}}$."
+          "Divide half of the range in the row $0.30\\,\\text{s}$ by half of the range in the row $0.05\\,\\text{s}$. Both numbers are in your own table."
         ],
         "mistakes": [
           {

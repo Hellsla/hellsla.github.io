@@ -238,19 +238,23 @@
       "choices": [
         {
           "text": "The wire swings to the right, towards the south pole.",
+          "figure": "fy7-4/pick-oikea",
           "feedback": "Here the wire moves along the field lines towards the other pole, as if the magnet pulled it. The force on a current-carrying wire is, however, perpendicular to the field, not along it."
         },
         {
           "text": "The wire swings towards the viewer.",
+          "figure": "fy7-4/pick-katsoja",
           "correct": true,
           "feedback": "Correct. Next choose the reason that explains your answer."
         },
         {
           "text": "The wire swings away from the viewer.",
+          "figure": "fy7-4/pick-pois",
           "feedback": "The direction has been turned the wrong way round. The right-hand rule is applied to the direction of the current, which is the direction of motion of a positive charge, so it is not reversed because of the electrons."
         },
         {
           "text": "The wire does not swing at all.",
+          "figure": "fy7-4/pick-nolla",
           "feedback": "Copper is not ferromagnetic, so the magnet does not pull a wire with no current. When there is a current in the wire, the field exerts a force on the moving charges and through them on the wire."
         }
       ],
