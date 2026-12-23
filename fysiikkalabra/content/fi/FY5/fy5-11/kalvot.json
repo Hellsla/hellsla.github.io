@@ -1,0 +1,430 @@
+{
+ "title": "Aalto kohtaa esteen tai raon",
+ "calc": {
+  "huyg_r": "0.30*2.0",
+  "h_lam": "8.0/0.16",
+  "h_s": "15/(8.0/0.16)"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY5 · luku 11",
+   "fig": "kalvo/title",
+   "keys": [
+    "**Heijastuslaki** $\\beta = \\alpha$",
+    "**Huygensin periaate**",
+    "**Diffraktio** eli taipuminen"
+   ],
+   "notes": "Kysy: aallonmurtajassa on vain kapea aukko. Miksi aallot keinuttavat veneitä myös sataman nurkissa? Palataan tähän lopussa."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "rintama",
+   "title": "Aaltorintama ja säde",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Aaltorintama** yhdistää aallon samassa vaiheessa olevat kohdat, esimerkiksi yhden harjan."
+    },
+    {
+     "p": "**Säde** näyttää etenemissuunnan. Se on **kohtisuorassa** rintamaa vastaan."
+    },
+    {
+     "p": "Harjojen väli on aallonpituus $\\lambda$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy5-11/rintamat",
+     "f": false
+    }
+   ],
+   "notes": "Pudota ajatuksissa kivi veteen: mihin säteet osoittavat? Lähteestä poispäin, joka kohdassa kohtisuoraan rintamaa vastaan."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Pulssi osuu seinään sidottuun päähän. Millainen pulssi palaa?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "Köyden pää on sidottu tiukasti seinään. Lähetät **ylöspäin** suuntautuvan pulssin.",
+     "f": false
+    },
+    {
+     "options": [
+      {
+       "fig": "kalvo/opt-up"
+      },
+      {
+       "fig": "kalvo/opt-down",
+       "right": true
+      },
+      {
+       "fig": "kalvo/opt-none"
+      },
+      {
+       "fig": "kalvo/opt-small"
+      }
+     ],
+     "f": false
+    },
+    {
+     "p": "**B:** pulssi palaa **kääntyneenä**. Seinä vetää köyttä alaspäin, kun pulssi vetää kiinnitystä ylöspäin."
+    }
+   ],
+   "notes": "Jokainen valitsee ja perustelee ennen paljastusta. Testaa sitten simulaatiolla."
+  },
+  {
+   "type": "kokeile",
+   "id": "koysi",
+   "title": "Köyden pulssi: kiinteä ja vapaa pää",
+   "poster": "kalvo/rope-start",
+   "notes": "Paina Käynnistä kiinteällä päällä. Vaihda Tilanne: köysi, vapaa pää. Kysy ennen käynnistystä, kääntyykö pulssi nyt."
+  },
+  {
+   "type": "muistiinpano",
+   "pen": false,
+   "id": "paat",
+   "title": "Heijastuminen köyden päästä",
+   "left": [
+    {
+     "p": "**Kiinteä pää** ei liiku: pulssi heijastuu **kääntyneenä**."
+    },
+    {
+     "p": "**Vapaa pää** heilahtaa mukana: pulssi **ei käänny**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/rope-ends",
+     "f": false
+    }
+   ],
+   "cols": "c46",
+   "notes": "Vapaa pää: rengas liukuu kitkatta tankoa pitkin, eikä mikään vedä sitä alas."
+  },
+  {
+   "type": "muistiinpano",
+   "pen": false,
+   "id": "huygens",
+   "title": "Huygensin periaate",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Aaltorintaman **jokainen piste** on pienen ympyräaallon, **alkeisaallon**, lähde."
+    },
+    {
+     "p": "Uusi aaltorintama **sivuaa** kaikkia alkeisaaltoja."
+    },
+    {
+     "p": "Aalto $0{,}30\\,\\text{m/s}$, aika $2{,}0\\,\\text{s}$: alkeisaallon säde?"
+    },
+    {
+     "math": "r = vt = 0{,}30\\,\\text{m/s} \\cdot 2{,}0\\,\\text{s} = {n:huyg_r:2}\\,\\text{m}"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/huygens-front",
+     "f": false
+    }
+   ],
+   "notes": "Huygens esitti periaatteen 1600-luvulla. Avoimessa vedessä sivuaja on suora, joten tasoaalto jatkaa suoraan."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "heijastuslaki",
+   "title": "Heijastuslaki",
+   "cols": "c46",
+   "left": [
+    {
+     "math": "\\beta = \\alpha",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$\\alpha$",
+       "tulokulma"
+      ],
+      [
+       "$\\beta$",
+       "heijastuskulma"
+      ]
+     ]
+    },
+    {
+     "p": "Kulmat mitataan pinnan **normaalista**, ei pinnasta."
+    },
+    {
+     "p": "Tuleva säde, heijastunut säde ja normaali ovat samassa tasossa. Säteet ovat normaalin eri puolilla."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/law",
+     "f": false
+    }
+   ],
+   "notes": "Yleisin virhe: kulma mitataan pinnasta. Piirrä aina ensin normaali osumakohtaan."
+  },
+  {
+   "type": "muistiinpano",
+   "pen": false,
+   "id": "miksi",
+   "title": "Miksi kulmat ovat yhtä suuret?",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Rintaman pää $A$ osuu seinään ensin ja lähettää alkeisaallon."
+    },
+    {
+     "p": "Kun $B$ ehtii kohtaan $C$, $A$:n alkeisaalto on edennyt **saman matkan**, koska nopeus on sama."
+    },
+    {
+     "p": "Uusi rintama $CD$ sivuaa alkeisaaltoja."
+    },
+    {
+     "p": "Kolmiot $ABC$ ja $CDA$ ovat yhtenevät, joten $\\beta = \\alpha$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/huygens-why",
+     "f": false
+    }
+   ],
+   "notes": "Yhteinen sivu AC, BC = AD ja suora kulma kohdissa B ja D. Rintaman ja seinän välinen kulma = säteen ja normaalin välinen kulma."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Aallot aallonmurtajaan",
+   "box": "Esimerkki 1",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Aaltorintamat muodostavat aallonmurtajan seinän kanssa $50^\\circ$:n kulman.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on tulokulma ja heijastuskulma?",
+     "f": false
+    },
+    {
+     "p": "**b)** Mikä kulma heijastuneiden aaltojen etenemissuunnan ja seinän väliin jää?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/breakwater",
+     "f": false
+    }
+   ],
+   "notes": "Anna piirtää ensin säde ja normaali."
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "pen": true,
+   "title": "Ratkaisu: aallot aallonmurtajaan",
+   "box": "Ratkaisu 1",
+   "cols": "c46",
+   "left": [
+    {
+     "h": "a) Säde ⟂ rintama, normaali ⟂ seinä"
+    },
+    {
+     "p": "Kun kumpaakin suoraa käännetään $90^\\circ$, kulma ei muutu:"
+    },
+    {
+     "math": "\\alpha = {n:esim-alpha:2}^\\circ"
+    },
+    {
+     "math": "\\beta = \\alpha = {n:esim-beta:2}^\\circ",
+     "main": true
+    },
+    {
+     "h": "b) Normaali on kohtisuorassa seinää vastaan"
+    },
+    {
+     "math": "\\gamma = 90^\\circ - \\beta = 90^\\circ - {n:esim-beta:2}^\\circ = {n:esim-pinta:2}^\\circ"
+    },
+    {
+     "answer": "Kulmat ${n:esim-alpha:2}^\\circ$ ja ${n:esim-beta:2}^\\circ$, seinään nähden ${n:esim-pinta:2}^\\circ$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/breakwater-sol",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: jos rintamat olisivat seinän suuntaiset, aallot palaisivat samaa reittiä. Lisäksi α + γ = 90°."
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste-rako",
+   "title": "Rakoa kavennetaan. Miten aalto raon takana muuttuu?",
+   "box": "Ennusta",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$\\lambda = 2{,}0\\,\\text{cm}$. Rako kapenee $8{,}0\\,\\text{cm}$:stä $1{,}0\\,\\text{cm}$:iin.",
+     "f": false
+    },
+    {
+     "p": "**A** Aalto jatkaa kapeana suorana kaistana.",
+     "f": false
+    },
+    {
+     "p": "**B** Aalto leviää laajemmalle alueelle.",
+     "f": false
+    },
+    {
+     "p": "**C** Suunnat eivät muutu, vain aallon määrä.",
+     "f": false
+    },
+    {
+     "p": "**B:** mitä kapeampi rako, sitä enemmän aalto leviää."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/gap-setup",
+     "f": false
+    }
+   ],
+   "notes": "Käsiäänestys A, B tai C ja perustelu Huygensin periaatteella ennen paljastusta."
+  },
+  {
+   "type": "kokeile",
+   "id": "rako",
+   "title": "Valitse Tilanne: aallot ja rako. Kavenna rakoa.",
+   "poster": "kalvo/gap-setup",
+   "notes": "Pidä λ = 2,0 cm ja säädä b: 8,0 → 4,0 → 2,0 → 1,0 cm. Seuraa leviämiskulmaa θ. Näytä alkeisaallot. Sama sim: Tilanne aallot ja seinä näyttää β = α."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "diffraktio",
+   "title": "Diffraktio",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Diffraktio**: aalto taipuu raon tai esteen **taakse**."
+    },
+    {
+     "p": "Voimakasta, kun raon tai esteen leveys $b$ on suunnilleen $\\lambda$ tai pienempi."
+    },
+    {
+     "p": "$b$ monta $\\lambda$:aa: lähes suora, kaartuu vain reunoilta."
+    },
+    {
+     "p": "$b < \\lambda$: puoliympyrä koko alueelle."
+    },
+    {
+     "p": "Aallonpituutta kapeampi este ei juuri jätä varjoa. Paljon leveämmän taakse jää suojaisa alue."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/diffraction",
+     "f": false
+    }
+   ],
+   "notes": "Diffraktiota on jokaisessa raossa, mutta se näkyy selvästi vasta, kun b on aallonpituuden suuruusluokkaa. Kysy: meren aaltojen λ = 20 m, paalu 0,50 m. Jääkö paalun taakse tyven? Ei. Puheääni (λ noin 1 m) taipuu ovesta käytävään."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Sataman aukko",
+   "box": "Esimerkki 2",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "Aallot etenevät nopeudella $8{,}0\\,\\text{m/s}$, ja niiden taajuus on $0{,}16\\,\\text{Hz}$. Aallonmurtajan aukko on $15\\,\\text{m}$ leveä.",
+     "f": false
+    },
+    {
+     "p": "**a)** Mikä on aallonpituus?",
+     "f": false
+    },
+    {
+     "p": "**b)** Leviävätkö aallot paljon aukon takana?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/harbour",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "pen": false,
+   "title": "Ratkaisu: sataman aukko",
+   "box": "Ratkaisu 2",
+   "cols": "c46",
+   "left": [
+    {
+     "h": "a) Aaltoliikkeen perusyhtälö"
+    },
+    {
+     "math": "v = f\\lambda \\;\\Rightarrow\\; \\lambda = \\frac{v}{f}",
+     "main": true
+    },
+    {
+     "math": "\\lambda = \\frac{8{,}0\\,\\text{m/s}}{0{,}16\\,\\text{Hz}} = {n:h_lam:2}\\,\\text{m}"
+    },
+    {
+     "h": "b) Verrataan aukkoa aallonpituuteen"
+    },
+    {
+     "math": "\\frac{b}{\\lambda} = \\frac{15\\,\\text{m}}{{n:h_lam:2}\\,\\text{m}} = {n:h_s:2}"
+    },
+    {
+     "answer": "$\\lambda = {n:h_lam:2}\\,\\text{m}$. Koska $b < \\lambda$, aallot leviävät koko altaaseen."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/harbour-sol",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: aukko on alle kolmasosa aallonpituudesta, joten se toimii kuin yksi alkeisaallon lähde. Kaavakuva ei ole mittakaavassa."
+  },
+  {
+   "type": "pohdi",
+   "id": "satama",
+   "title": "Miksi aallot ylettyvät sataman nurkkiin?",
+   "left": [
+    {
+     "p": "Mitä aallonpituudesta ja aukon leveydestä pitää tietää?",
+     "f": false
+    },
+    {
+     "p": "Aukon kohdan rintama lähettää **alkeisaaltoja** myös sivuille. Aalto **taipuu** paljon, kun $b$ on enintään $\\lambda$:n suuruusluokkaa."
+    },
+    {
+     "p": "Aallonmurtajan seinästä aallot **heijastuvat** takaisin: $\\beta = \\alpha$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy5-11/hero",
+     "f": false,
+     "crop": "200 20 800 580"
+    }
+   ],
+   "cols": "c46",
+   "notes": "Yhteenveto: rintama ja säde, heijastuslaki, pulssi köyden päästä, Huygens, diffraktio."
+  }
+ ]
+}
