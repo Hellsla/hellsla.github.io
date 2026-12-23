@@ -49,14 +49,14 @@ Oletetaan, että kappale on tarkastelun alussa ($t = 0$) paikassa $s_0$. Kappale
 ```latex
 s = s_0 + v t
 ```
-missä $s$ on paikka ($\text{m}$) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka ($\text{m}$), $v$ nopeus ($\text{m/s}$) ja $t$ aika alusta ($\text{s}$). Kappaleen kulkema matka on $\Delta s = s - s_0 = vt$. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan. Siksi nopeus on positiivinen.
+missä $s$ on paikka ($\text{m}$) valitusta nollakohdasta mitattuna, $s_0$ alkupaikka ($\text{m}$), $v$ nopeus ($\text{m/s}$) ja $t$ aika alusta ($\text{s}$). Paikan muutos on $\Delta s = s - s_0 = vt$. Kun $v > 0$, se on myös kappaleen kulkema matka. Tämän luvun esimerkeissä kappale liikkuu positiiviseen suuntaan. Siksi nopeus on positiivinen. Esimerkki: kärry on alussa kohdassa $s_0 = 6{,}0\,\text{m}$. Se liikkuu nopeudella $2{,}0\,\text{m/s}$. Hetkellä $4{,}0\,\text{s}$ se on paikassa $s = 6{,}0\,\text{m} + 2{,}0\,\text{m/s}\cdot 4{,}0\,\text{s} = 14\,\text{m}$.
 
 ### Nopeus kuvaajasta
-$(t, s)$-kuvaaja on suora. Suoran kulmakerroin on nopeus. Tasaisessa liikkeessä nopeus on sama kuin keskivauhti:
+$(t, s)$-kuvaaja on suora. Suoran kulmakerroin on nopeus. Tasaisessa liikkeessä keskivauhti on nopeuden suuruus:
 ```kaavat
 keskivauhti :: v = \frac{\Delta s}{\Delta t}
 ```
-missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ sen aikaväli (s). Suora leikkaa $s$-akselin alkupaikan $s_0$ kohdalla. Jos $s_0 = 0$, paikka on suoraan verrannollinen aikaan: $s = vt$. Jos $s_0 \neq 0$, suora on yhtä jyrkkä kuin samalla nopeudella origosta alkava suora. Se on kuitenkin siirtynyt ylös tai alas. Silloin vain matka $\Delta s$ on suoraan verrannollinen aikaan. Paikka $s$ ei ole.
+missä $\Delta s$ on paikan muutos (m) ja $\Delta t$ sen aikaväli (s). Kaavan nimi MAFY-taulukoissa on keskivauhti. Siellä $s$ on kuljettu matka. Tässä luvussa $s$ on paikka. Siksi $\Delta s$ voi olla myös negatiivinen. Sama osamäärä antaa silloin nopeuden etumerkkeineen. Vauhti on sen itseisarvo. Tasaisessa liikkeessä keskivauhti on $|\Delta s| : \Delta t$. Osamäärän $\Delta s : \Delta t$ etumerkki kertoo suunnan. Suora leikkaa $s$-akselin alkupaikan $s_0$ kohdalla. Jos $s_0 = 0$, paikka on suoraan verrannollinen aikaan: $s = vt$. Jos $s_0 \neq 0$, suora on yhtä jyrkkä kuin samalla nopeudella origosta alkava suora. Se on kuitenkin siirtynyt ylös tai alas. Silloin vain matka $\Delta s$ on suoraan verrannollinen aikaan. Paikka $s$ ei ole.
 
 <svg data-fig="graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja on mittakaavassa. Siinä on kaksi tasaista liikettä, joiden nopeus on 3 m/s. Liikkeet näkyvät (t, s)-koordinaatistossa suorina. Alempi suora kulkee origon kautta, eli alkupaikka on 0. Ylempi suora alkaa paikasta s₀ = 5 m. Suorat ovat yhdensuuntaiset. Alemmalle suoralle on piirretty kulmakolmio. Ajassa 2 s paikka kasvaa 6 m. Siksi kulmakerroin on 3 m/s. Se on nopeus." style="max-width:100%;font-size:24px">
   <line x1="165" y1="300" x2="165" y2="60" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -134,7 +134,7 @@ Kysytään etäisyyttä $s$ Auringosta.
 
 <!-- vaihe -->
 
-**Periaate.** Nopeus oletetaan vakioksi. Silloin luotain liikkuu tasaisesti ja paikka noudattaa lineaarista mallia. Tulos on mallin arvo, ei mittaus. Auringon vetovoima hidastaa luotainta hieman. Vuosina 2018–2026 nopeus pienenee vain noin $0{,}1\,\text{km/s}$, joten sen voi tässä jättää huomiotta.
+**Periaate.** Nopeus oletetaan vakioksi. Silloin luotain liikkuu tasaisesti ja paikka noudattaa lineaarista mallia. Tulos on mallin arvo, ei mittaus. Auringon vetovoima hidastaa luotainta hieman. Vuosina 2018–2026 nopeus pienenee noin $0{,}1\,\text{km/s}$. Siksi todellinen etäisyys on vajaat $0{,}1\,\text{AU}$ pienempi kuin mallin arvo.
 
 <!-- vaihe -->
 
@@ -145,7 +145,7 @@ s = s_0 + v t
 
 <!-- vaihe -->
 
-**Yksikkömuunnokset.** Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$ (vrk eli vuorokausi). Siksi nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit muunnetaan vuorokausiksi. Sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$. Silloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit muunnetaan tähtitieteellisiksi yksiköiksi. Sijoitetaan $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$. Silloin $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
+**Yksikkömuunnokset.** Yhtälön kaikkien termien on oltava samassa yksikössä. Alkupaikka on tähtitieteellisinä yksikköinä. Aika on vuorokausina. Siksi nopeuskin tarvitaan yksikössä AU/vrk. Aika on valmiiksi vuorokausina, $t = 2922\,\text{vrk}$ (vrk eli vuorokausi). Siksi nopeus muunnetaan yksikköön AU/vrk kahdessa vaiheessa. Ensin sekunnit muunnetaan vuorokausiksi. Sijoitetaan $1\,\text{vrk} = 86\,400\,\text{s}$. Silloin $v = 15{,}341\,\tfrac{\text{km}}{\text{s}} \cdot 86\,400\,\tfrac{\text{s}}{\text{vrk}} = 1\,325\,462\,\tfrac{\text{km}}{\text{vrk}}$. Sitten kilometrit muunnetaan tähtitieteellisiksi yksiköiksi. Sijoitetaan $1\,\text{AU} = 149\,597\,870{,}7\,\text{km}$. Silloin $v = \dfrac{1\,325\,462\,\text{km/vrk}}{149\,597\,870{,}7\,\text{km/AU}} = 0{,}0088602\,\tfrac{\text{AU}}{\text{vrk}}$.
 
 <!-- vaihe -->
 
@@ -180,7 +180,7 @@ Moni ajattelee, että tasaisessa liikkeessä paikka kaksinkertaistuu, kun aika k
 
 ## Tiivistelmä
 - Tasaisessa liikkeessä nopeus on vakio. Kappale kulkee yhtä pitkissä ajoissa yhtä pitkät matkat: $s = s_0 + vt$.
-- Kuljettu matka $\Delta s = vt$ on suoraan verrannollinen aikaan. Paikka $s$ on verrannollinen aikaan vain, kun $s_0 = 0$.
+- Kun $v > 0$, kuljettu matka $\Delta s = vt$ on suoraan verrannollinen aikaan. Paikka $s$ on verrannollinen aikaan vain, kun $s_0 = 0$.
 - $(t, s)$-kuvaaja on suora. Suoran kulmakerroin $\Delta s : \Delta t$ on nopeus. Suoran ja $s$-akselin leikkauskohta on alkupaikka $s_0$.
 - Muunna yksiköt ennen laskemista sijoittamalla, esimerkiksi $1\,\text{km} = 1000\,\text{m}$ ja $1\,\text{h} = 3600\,\text{s}$.
 - Tasainen liike on lineaarinen malli. Sen antamat arvot ovat mallin arvoja. Niitä voi verrata mittauksiin, kuten Voyager 2 -luotaimen etäisyyttä.
