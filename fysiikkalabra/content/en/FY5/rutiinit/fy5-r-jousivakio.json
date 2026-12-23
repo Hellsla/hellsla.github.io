@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "nimi": "Spring constant from the extension",
+ "variantit": {
+  "punnus": {
+   "tilanne": {
+    "*": "A mass of ${{m}}\\,\\text{kg}$ is hung on a spring. The spring stretches by ${{dl}}\\,\\text{cm}$ from its unstretched length."
+   },
+   "kysymys": "What is the spring constant?",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{kg}$, $\\Delta l={{dl}}\\,\\text{cm}$, $g=9.81\\,\\text{m/s}^2$. Asked: the spring constant $k$",
+    "**Principle.** The mass is at rest, so the spring force equals the weight.",
+    "**Formula.** $k\\Delta l=mg$, $k=\\dfrac{mg}{\\Delta l}$",
+    "**Conversions.** The extension to metres: $1\\,\\text{cm}=10^{-2}\\,\\text{m}$",
+    "**Substitution.** $k=\\dfrac{ {{m}}\\,\\text{kg}\\cdot9.81\\,\\text{m/s}^2 }{ {{dl}}\\cdot10^{-2}\\,\\text{m} }$",
+    "**Answer.** $k={{a}}\\,\\text{N/m}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Is it reasonable?** A stiff spring stretches little, so its spring constant is large."
+   ],
+   "kuva_alt": "Two springs hang from a support. One carries the mass m and is longer by Δl."
+  }
+ },
+ "virheet": {
+  "massa": "The spring force equals the weight $mg$, not the mass.",
+  "cm": "Convert the extension from centimetres to metres."
+ }
+}
