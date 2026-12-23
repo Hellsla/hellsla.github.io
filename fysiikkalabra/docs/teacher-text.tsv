@@ -655,3 +655,6 @@ date	lang	id	file	before	after	source
 2026-12-23	fi	fy2-5	content/fi/FY2/fy2-5/inquiry.json	e4d701a59d39fb61	e91717c695adf07a	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
 2026-12-23	en	fy2-5	content/en/FY2/fy2-5/inquiry.json	7bfbef7d8f580911	e445425d848222ba	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
 2026-12-23	fi-easy	fy2-5	content/fi-easy/FY2/fy2-5/inquiry.json	380d67661a631eb8	827f750b8801e0cd	Koottu hyväksyntä B 2026-12-23 766, docs/hyvaksynnat.md
+2026-12-23	fi	fy6-10	content/fi/FY6/fy6-10/inquiry.json	ba4111d9d563b11d	62eeedee30278011	B 828, docs/hyvaksynnat.md
+2026-12-23	en	fy6-10	content/en/FY6/fy6-10/inquiry.json	5de3690fe4c25329	6dfee2567fffabb3	B 828, docs/hyvaksynnat.md
+2026-12-23	fi-easy	fy6-10	content/fi-easy/FY6/fy6-10/inquiry.json	54a73d330c362050	b7650e4af2e2a7d7	Pysyvä hyväksyntä A1, docs/hyvaksynnat.md (opettaja 2026-11-28); suomenkielinen B 828
