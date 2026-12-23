@@ -128,8 +128,8 @@ def circuit_q():
     wire and a red probe lead, no potentials written."""
     f = new("fy65-circuit-q", 404, "Kytkentäkaavio, ei mittakaavassa: jännitelähde 9,0 V, sen plusnavalta vastus R1 = 10 ohmia ja "
             "sen jälkeen kaksi rinnakkaista vastusta R2 = 30 ohmia ja R3 = 60 ohmia, jotka palaavat lähteen miinusnapaan. "
-            "Johtimiin on merkitty pisteet A–F: A heti plusnavan jälkeen, B ja C vastuksen R1 jälkeen, D ja E vastusten "
-            "R2 ja R3 alapuolella ja F miinusnavan johtimessa. Jännitemittarin musta johto on kiinni miinusnavan johtimessa, "
+            "Johtimiin on merkitty pisteet A–F: A heti plusnavan jälkeen, B ja C vastuksen R1 jälkeen, D vastuksen R3 ja "
+            "E vastuksen R2 alapuolella ja F miinusnavan johtimessa. Jännitemittarin musta johto on kiinni miinusnavan johtimessa, "
             "ja punainen johto on vapaa kosketettavaksi eri kohtiin. Potentiaaleja ei ole merkitty.")
     sim_circuit(f, pots=False)
     my, bx, rx = 366, 330, 430

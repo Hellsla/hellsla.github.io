@@ -82,8 +82,8 @@ def hankaus():
         wpts = [(x0 + 190, 116), (x0 + 226, 116), (x0 + 262, 116), (x0 + 190, 152), (x0 + 226, 152), (x0 + 262, 152),
                 (x0 + 208, 188), (x0 + 244, 188)]
         if after:
-            charges(f, bpts[:11], "+-+-+--+---")
-            charges(f, wpts[:5], "+-+++")
+            charges(f, bpts[:11], "+-+-+-+----")
+            charges(f, [wpts[i] for i in (0, 1, 2, 4, 6)], "+-+++")          # the plus charges stay where they were
             f.arrow(x0 + 240, 300, x0 + 96, 300, COLD, 3.5, 16)
             f.tex(x0 + 150, 330, r"\text{elektroneja}", "middle", COLD)
             f.tex(bx, 258, r"Q = -3e", "middle")
@@ -178,7 +178,7 @@ def kentta():
         f.tex(tx + 32 if sign > 0 else tx - 32, cy - 22, r"\overline{F}", "middle", FORCE)
         f.tex(cx, 296, r"+Q" if sign > 0 else r"-Q", "middle")
     f.tex(12, 26, r"\text{kenttäviiva}", "start", MUTED)
-    f.line(84, 40, 104, 70, MUTED, 1.5); f.circle(104, 70, 3.5, MUTED)
+    f.line(84, 40, 120, 62, MUTED, 1.5); f.circle(120, 62, 3.5, MUTED)
     return f.svg()
 
 

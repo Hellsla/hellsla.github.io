@@ -56,9 +56,15 @@ def plate_model(d, L=0.20, N=40):
 
 
 def plate_lines(E, d, count, L=0.20, xlim=0.15, ylim=0.085, ds=0.0006):
-    out = []
-    for i in range(count):
-        x, y = -L / 2 + (i + 0.5) * L / count, d / 2 - 1e-4
+    """count lines, half on each side of the middle, with the same flux between neighbours in the plane y = 0: the density
+    of the lines is then the field strength there. Each is traced from the middle to the lower plate and mirrored up."""
+    out = []; step, h = 0.0166, 1e-4                                       # step: the spacing at the middle, in metres
+    x, flux, starts = 0.0, 0.0, []
+    while len(starts) < count // 2:
+        flux += abs(E(x + h / 2, 0.0)[1]) * h; x += h
+        if flux >= (len(starts) + 0.5) * step * abs(E(0.0, 0.0)[1]): starts.append(x)
+    for x0 in [-x for x in reversed(starts)] + starts:
+        x, y = x0, 0.0
         pts = [(x, y)]
         for k in range(1500):
             ex, ey = E(x, y); e = math.hypot(ex, ey)
@@ -68,10 +74,13 @@ def plate_lines(E, d, count, L=0.20, xlim=0.15, ylim=0.085, ds=0.0006):
             if abs(x) > xlim or abs(y) > ylim:
                 break
             if y <= -d / 2 and abs(x) <= L / 2 + 0.002:
-                pts.append((x, -d / 2)); break
-            if k % 3 == 2:
+                pts = [p for p in pts if p[1] > -d / 2 + 0.002]         # beside the strips of the model the field is grainy
+                (xa, ya), (xb, yb) = pts[-2], pts[-1]
+                xe = xb + (xb - xa) * (yb + d / 2) / max(ya - yb, 1e-6)      # straight on to the plate, never past its end
+                pts.append((max(-L / 2 + 0.001, min(L / 2 - 0.001, xe)), -d / 2)); break
+            if k % 6 == 5:
                 pts.append((x, y))
-        out.append(pts)
+        out.append([(px, -py) for px, py in reversed(pts[1:])] + pts)
     return out
 
 
@@ -124,7 +133,7 @@ def field_between(f, cx, cy, sc, d, count, ylim=0.085):
     E = plate_model(d)
     for pts in plate_lines(E, d, count, ylim=ylim):
         P = [(cx + x * sc, cy - y * sc) for x, y in pts]
-        polyline(f, P, FIELD, 2)
+        f.path("M" + " L".join(f"{x:.2f},{y:.2f}" for x, y in P), stroke=FIELD, w=2, extra='stroke-linejoin="round"')
         if len(P) > 4:
             head_on(f, P, FIELD)
 
@@ -221,7 +230,7 @@ def levyt(points=False):
                 "viivat kaartuvat ulospäin ja harvenevat. Levyjen välissä on kaksi samanlaista positiivista palloa eri kohdissa, "
                 "ja kumpaankin kohdistuu yhtä suuri punainen voimanuoli F alaspäin, kentän suuntaan.")
     cx, cy, sc, d = 300, 172, 2000, 0.06
-    field_between(f, cx, cy, sc, d, 12, ylim=0.08)
+    field_between(f, cx, cy, sc, d, 14, ylim=0.08)
     top, bot = cy - d / 2 * sc, cy + d / 2 * sc
     plate(f, 100, 500, top, 1)
     plate(f, 100, 500, bot, -1)
@@ -236,7 +245,7 @@ def levyt(points=False):
             charge(f, x, y, 1)
             f.arrow(x, y + 13, x, y + 54, FORCE, 4, 15)
             f.tex(x + 12, y + 38, r"\overline{F}", "start", FORCE, w=40, bg=True)
-        f.tex(540, cy, r"\overline{E}", "start", FIELD, w=40)
+        f.tex(556, cy, r"\overline{E}", "start", FIELD, w=40)
     return f.svg()
 
 

@@ -303,11 +303,11 @@ OPT_SHAPES = {
     "flat": ("tasaisesti vaakasuoralla suoralla, napajännite ei muutu virran kasvaessa",
              lambda i: 1.5),
     "line-down": ("tasaisesti laskevalla suoralla, napajännite pienenee saman verran jokaista virran lisäampeeria kohti",
-                  lambda i: 1.5 - 0.3 * i),
+                  lambda i: 1.6 - 0.2 * i),
     "rise": ("nousevalla suoralla, napajännite kasvaa virran kasvaessa",
              lambda i: 1.0 + 0.2 * i),
     "cliff": ("käyrällä, joka laskee ensin hitaasti ja sitten yhä jyrkemmin, ja pisteet päättyvät äkkiä suurimman virran kohdalla",
-              lambda i: 1.5 - 0.1 * i - 0.06 * i ** 4),
+              lambda i: 1.6 - 0.1 * i - 0.06 * i ** 4),
 }
 
 
