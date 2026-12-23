@@ -14,6 +14,12 @@ Drawing on demand (2026-11-05, templates/sim-embed.js STATIC): a listed sim must
 nothing happens, show after every control change what one more forced redraw would show (no stale picture or state), and
 reach the same simState and readouts as the old continuous loop (?simloop=1) over the same control changes; a sim not
 listed keeps its loop. The cache of label widths stays within its bound and gives the same width after an eviction.
+Drag handles (work queue 58.1, templates/sim-embed.js flSimDrag): a sim that has them is checked at 390 px with a touch
+screen and at 1280 px with a mouse: every handle is at least 40 px across, lies on the canvas, can be focused and has a name
+for a screen reader; an arrow key on a focused handle changes the sim and does not scroll the page; a drag with the mouse and
+with a finger changes the sim (and leaves no stale picture); a finger that swipes the canvas beside the handles scrolls the page;
+and a handle that writes sliders writes none that an experiment has locked. A sim whose handles show only in one of its
+modes names the way there in tests/sims/<id>.json: an entry {"handles": "<JS run before the handle checks>"} with no "expr".
 One line per sim; details only on failure.
 A slow machine (2026-11-10, after main's CI failed on a slow runner): every sim advances by Math.min(p.deltaTime, 100)
 a frame, so when a frame takes over 100 ms simulated time falls behind the wall clock, and an assertion that waits
@@ -153,6 +159,92 @@ def on_demand(b, page_file, lid, translated):
     return (not bad, f"on demand: idle {r['idleDraws']} frames/s, {len(cs)} changes and a drag" + ("" if translated or bad else " = continuous loop"), bad)
 
 
+HANDLES_JS = """() => {
+  const cv = document.querySelector('#sim-root canvas'), R = cv.getBoundingClientRect();
+  return [...document.querySelectorAll('#sim-root .sim-handle')].filter((e) => !e.hidden).map((e) => { const r = e.getBoundingClientRect();
+    const by = (e.getAttribute('aria-labelledby') || '').split(/\\s+/).filter(Boolean).map((i) => (document.getElementById(i) || {}).textContent || '').join(' ');
+    return {id: e.dataset.handle, x: r.left + r.width / 2, y: r.top + r.height / 2, w: r.width, h: r.height, tab: e.tabIndex, role: e.getAttribute('role'),
+            name: (e.getAttribute('aria-label') || by).trim(), locked: e.getAttribute('aria-disabled') === 'true', sliders: e.hasAttribute('aria-valuemin'),
+            inside: r.left + r.width / 2 >= R.left && r.left + r.width / 2 <= R.right && r.top + r.height / 2 >= R.top && r.top + r.height / 2 <= R.bottom,
+            canvas: [R.left, R.top, R.width, R.height]}; });
+}"""
+SIG_JS = "(() => { const S = Object.assign({}, window.simState); delete S.labels; return JSON.stringify(S) + '|' + [...document.querySelectorAll('#sim-root .sim-handle')].map((e) => e.hidden ? '' : e.style.left + ',' + e.style.top + ',' + e.getAttribute('aria-valuetext')).join(';'); })()"
+INPUTS_JS = "JSON.stringify([...document.querySelectorAll('#sim-root input[type=range], #sim-root select')].map((e) => e.value))"
+
+
+def handles(b, page_file, static, prep=None):
+    """Returns (ok, note, bad) for the drag handles of flSimDrag (docstring above); a sim without handles passes with no note."""
+    bad, n = [], 0
+    for w, touch in ((390, True), (1280, False)):
+        ctx = b.new_context(viewport={"width": w, "height": 844 if touch else 900}, has_touch=touch)
+        page = ctx.new_page(); page.goto(page_file.as_uri())
+        page.evaluate("document.getElementById('sim') && document.getElementById('sim').scrollIntoView()"); ready(page); page.wait_for_timeout(300)
+        if prep: page.evaluate(prep); page.wait_for_timeout(300)
+        H = page.evaluate(HANDLES_JS)
+        if not H: ctx.close(); continue
+        n = len(H)
+        centre = lambda: page.evaluate("document.querySelector('#sim-root canvas').scrollIntoView({block: 'center'})")
+        handle = lambda i: page.evaluate(HANDLES_JS)[i]
+        cdp = ctx.new_cdp_session(page) if touch else None
+        def finger(pts):
+            for i, (x, y) in enumerate(pts):
+                cdp.send("Input.dispatchTouchEvent", {"type": "touchStart" if i == 0 else "touchMove", "touchPoints": [{"x": x, "y": y}]}); page.wait_for_timeout(30)
+            cdp.send("Input.dispatchTouchEvent", {"type": "touchEnd", "touchPoints": []}); page.wait_for_timeout(350)
+        for i, h0 in enumerate(H):
+            tag = f"{w} px handle {h0['id']}"
+            if h0["w"] < 39.5 or h0["h"] < 39.5: bad.append(f"{tag}: target {h0['w']:.0f}x{h0['h']:.0f} px, under 40 px")
+            if not h0["inside"]: bad.append(f"{tag}: its centre is outside the canvas")
+            if h0["tab"] != 0 or not h0["role"]: bad.append(f"{tag}: not focusable or without a role")
+            if not h0["name"]: bad.append(f"{tag}: no name for a screen reader")
+            if h0["locked"]: continue
+            # arrow keys: the sim changes, the page does not scroll
+            centre(); y0 = page.evaluate("window.scrollY"); s0 = page.evaluate(SIG_JS)
+            page.evaluate("(i) => [...document.querySelectorAll('#sim-root .sim-handle')].filter((e) => !e.hidden)[i].focus({preventScroll: true})", i)
+            moved = False
+            for key in ("ArrowUp", "ArrowRight", "ArrowDown", "ArrowLeft", "ArrowLeft", "ArrowDown"):
+                page.keyboard.press(key); page.wait_for_timeout(60); moved = moved or page.evaluate(SIG_JS) != s0
+            if not moved: bad.append(f"{tag}: the arrow keys change nothing")
+            if abs(page.evaluate("window.scrollY") - y0) > 1: bad.append(f"{tag}: an arrow key on the focused handle scrolls the page")
+            ring = page.evaluate("(i) => { const e = [...document.querySelectorAll('#sim-root .sim-handle')].filter((e) => !e.hidden)[i]; const c = getComputedStyle(e); return e.matches(':focus-visible') && c.outlineStyle !== 'none' && parseFloat(c.outlineWidth) >= 2; }", i)
+            if not ring: bad.append(f"{tag}: no visible focus ring after a key")
+            # a drag: with the mouse at 1280 px, with a finger at 390 px; towards the middle of the canvas
+            centre(); h = handle(i); s0 = page.evaluate(SIG_JS); y0 = page.evaluate("window.scrollY")
+            cx, cy = h["canvas"][0] + h["canvas"][2] / 2, h["canvas"][1] + h["canvas"][3] / 2
+            dx, dy = (22 if h["x"] < cx else -22), (64 if h["y"] < cy else -64)   # mostly vertical: the direction a finger scrolls the page in
+            path = [(h["x"] + dx * k / 8, h["y"] + dy * k / 8) for k in range(9)]
+            if touch: finger(path)
+            else:
+                page.mouse.move(*path[0]); page.mouse.down()
+                for q in path[1:]: page.mouse.move(*q); page.wait_for_timeout(16)
+                page.mouse.up(); page.wait_for_timeout(350)
+            if page.evaluate(SIG_JS) == s0: bad.append(f"{tag}: a drag with {'a finger' if touch else 'the mouse'} changes nothing")
+            if abs(page.evaluate("window.scrollY") - y0) > 1: bad.append(f"{tag}: the page scrolls while the handle is dragged")
+            if static and not page.evaluate("(() => { const s = () => JSON.stringify(window.simState) + '|' + window.simText('#sim-root'); const a = s(); window.flSimRedraw(); window.flSimRedraw(); return a === s(); })()"):
+                bad.append(f"{tag}: stale after a drag of the handle: a redraw changes simState or the readout")
+            # a handle that writes sliders leaves a locked one alone (pointer and keys)
+            if h0["sliders"] and page.evaluate("!!(window.simAdapter && window.simAdapter.capabilities.lock)"):
+                page.evaluate("Object.keys(window.simAdapter.params).forEach((k) => window.simAdapter.lock(k, true))"); page.wait_for_timeout(120)
+                centre(); h = handle(i); v0 = page.evaluate(INPUTS_JS)
+                if not h["locked"]: bad.append(f"{tag}: not marked disabled when its sliders are locked")
+                page.mouse.move(h["x"], h["y"]); page.mouse.down(); page.mouse.move(h["x"] + dx, h["y"] + dy, steps=6); page.mouse.up()
+                page.evaluate("(i) => [...document.querySelectorAll('#sim-root .sim-handle')].filter((e) => !e.hidden)[i].focus({preventScroll: true})", i)
+                for key in ("ArrowUp", "ArrowLeft"): page.keyboard.press(key)
+                page.wait_for_timeout(120)
+                if page.evaluate(INPUTS_JS) != v0: bad.append(f"{tag}: a locked slider changes when the handle is dragged or moved with the keys")
+                page.evaluate("Object.keys(window.simAdapter.params).forEach((k) => window.simAdapter.lock(k, false))"); page.wait_for_timeout(120)
+        if touch:   # a finger on the canvas beside the handles scrolls the page
+            page.evaluate("document.querySelector('#sim-root canvas').scrollIntoView({block: 'center'})"); page.wait_for_timeout(100)
+            H = page.evaluate(HANDLES_JS); cx0, cy0, cw, ch = H[0]["canvas"]
+            spots = [(cx0 + cw * fx, cy0 + ch * fy) for fy in (0.5, 0.3, 0.7, 0.15, 0.85) for fx in (0.5, 0.2, 0.8)]
+            free = [q for q in spots if all(abs(q[0] - h["x"]) > h["w"] / 2 + 12 or abs(q[1] - h["y"]) > h["h"] / 2 + 12 for h in H)]
+            if free:
+                y0 = page.evaluate("window.scrollY"); x, y = free[0]
+                finger([(x, y - 14 * k) for k in range(9)])
+                if abs(page.evaluate("window.scrollY") - y0) < 20: bad.append(f"{w} px: a finger swiping the canvas beside the handles does not scroll the page")
+        ctx.close()
+    return (not bad, f"{n} drag handle{'s' if n != 1 else ''}: keys, mouse, touch, scroll, lock" if n else "", bad)
+
+
 PAGE_JS = """(() => {
   // late frames: a gap of over 100 ms between two frames, more than a sim's Math.min(p.deltaTime, 100) counts
   window.flLate = 0; let last = performance.now();
@@ -223,6 +315,8 @@ with sync_playwright() as pw:
         state = page.evaluate("window.simState")
         tests = ROOT / "tests/sims" / f"{lid}.json"
         checks = json.loads(tests.read_text()) if tests.exists() else []
+        prep = next((c["handles"] for c in checks if "handles" in c), None)   # the way to a mode that has drag handles (language-neutral JS)
+        checks = [c for c in checks if "expr" in c]
         translated = page_file.parent != OUT
         if translated: checks = []   # the assertions name controls, options and readouts in Finnish words and build on each
                                      # other's state: they run on the Finnish page; the same sim code is loaded and swept here
@@ -239,7 +333,9 @@ with sync_playwright() as pw:
         sweep_ok, sweep_note, sweep_bad = sweep(b, page_file) if state is not None else (True, "", [])
         dem_ok, dem_note, dem_bad = on_demand(b, page_file, lid, translated) if state is not None else (True, "", [])
         sweep_note += f", {dem_note}" if dem_note else ""; sweep_bad += dem_bad
-        ok = not errors and state is not None and not bad and sweep_ok and dem_ok
+        han_ok, han_note, han_bad = handles(b, page_file, "on demand" in dem_note, prep) if state is not None else (True, "", [])
+        sweep_note += f", {han_note}" if han_note else ""; sweep_bad += han_bad
+        ok = not errors and state is not None and not bad and sweep_ok and dem_ok and han_ok
         fails += not ok
         print("PASS" if ok else "FAIL", f"{OUT.name}/{page_file.relative_to(OUT).with_suffix('').as_posix()}", "no simState (p5 not loaded?)" if state is None else ("assertions on the Finnish page" if translated else f"{len(checks)} assertions") + f", {sweep_note}")
         for line in errors[:3] + bad + sweep_bad: print("     " + line)

@@ -1,17 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 86654cab0d0ebaf1
+CONTENT-HASH: 1021bd9c62ef1aa5
 
 ## Blocking
 (none)
 
 ## Polish
-(none)
+- [Minor] content/fi-easy/FY6/fy6-2/lesson.md, "Mittari vaikuttaa piiriin" — "Sen yksikkö on ohmi" follows "…osa vastustaa sähkövirtaa", so an S2 student can take ohm as the unit of the current or of the component — "Resistanssin yksikkö on ohmi ($\Omega$)".
 
 ## Checked
-- Delta review. The diff changes only how the sim passes the readings (ImA, UV) to the experiment tables: the display's own decimals and the page's decimal sign. It changes no drawing and no lesson text.
-- Opened fy6-2-sim-390.png and fy6-2-sim-1280.png (the former only as part of fy6-2-lab-1280.png). Canvas, multimeter, readout and controls are unchanged, readable and unclipped.
-- Opened fy6-2-lab-1280.png and fy6-2-exp-koe-1-390-2.png. The experiment cards, buttons and the empty "Simulaation lukemat" tables lay out correctly. The captures show no recorded table rows, so I could not see the new cell formatting rendered. It is plain text with a decimal comma, which matches the readout (97,8 mA), and I found no risk to the layout.
-- Did not open the lesson figures or the stage captures. The diff touches no lesson.md text or figure.
+- Delta: the added unit sentence in the first paragraph of "Mittari vaikuttaa piiriin".
+- Stored captures missing for this language; own captures of the existing preview/fi-easy page (no rebuild; it contains the new sentence) at 360, 390 and 1280 px, opened in all three.
+- $\Omega$ and the MΩ equation render, no clipping or horizontal overflow; the unit is given before $10\,\text{M}\Omega$; the wrong-connections figure still sits beside its paragraph at 1280 px.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 4 · accessibility 4

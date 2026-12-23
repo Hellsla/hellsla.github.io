@@ -1,13 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 9077b8a3fdc44e8a
+CONTENT-HASH: cc2306df64cd8e4b
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] sim.js diff — the change only affects the plain-text values written to the experiment tables (decimal sign and digits as the display shows them); I did not open the table captures at full size.
+- [Minor] content/fi/FY6/fy6-2/lesson.md, "Mittari vaikuttaa piiriin" — after "…kuinka voimakkaasti se vastustaa sähkövirtaa. Sen yksikkö on ohmi", "Sen" can be read as the component or the current — "Resistanssin yksikkö on ohmi ($\Omega$)".
 
 ## Checked
-- Delta (sim.js table values, test assertions): fy6-2-sim-390 (wires, lamp, meter, readout, selectors, no clipping; decimal comma and units in LaTeX).
+- Delta: the added unit sentence in the first paragraph of "Mittari vaikuttaa piiriin".
+- Current captures opened: theory-1280-1, theory-1280-2, stage-selita-390-1, stage-selita-390-2.
+- $\Omega$ and the MΩ equation render in KaTeX, thousands grouped with thin spaces, unbroken at 390 px; the unit is given before $10\,\text{M}\Omega$; layout and the figures beside the text are intact.
+
 ## Scores
 illustrations 5 · typography 5 · Finnish 4 · accessibility 4

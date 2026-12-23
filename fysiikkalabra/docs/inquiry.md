@@ -149,6 +149,38 @@ and marks its label "(vakio)"), `reset()`, `pause()`, `resume()`. A sim that pas
 adapter does not declare shows its setup and a note instead of the buttons; a sim without an adapter still
 offers free exploration.
 
+### Dragging in the picture (`flSimDrag`, work queue 58.1)
+
+A sim whose picture has something the reader moves registers its handles once in `setup()`, after the canvas exists:
+
+```js
+if (window.flSimDrag) window.flSimDrag(cv, {
+  handles: () => [{ id: 'kompassi', x: cx, y: cy, r: 24 }],          // sketch coordinates (600 wide), read after every frame
+  params: { r: slR.elt, phi: slP.elt }, wrap: { phi: true },           // slider mode: the sliders stay the truth
+  toParams: (x, y) => ({ r: …, phi: … }),                              // pointer position -> slider values (clamped and snapped by the helper)
+  keys: { ArrowUp: { r: 1 }, ArrowDown: { r: -1 }, ArrowLeft: { phi: 1 }, ArrowRight: { phi: -1 } },   // steps of the slider per key (Shift: five)
+});
+```
+
+`sim-embed.js` puts a focusable element (`.sim-handle`, `role="slider"`) over the canvas at each handle, at least 40 px
+across, and keeps it there as the picture changes. The pointer (mouse, touch, pen) and the arrow keys act on that element:
+only the handle takes the touch, so the page scrolls from everywhere else on the canvas; a focused handle shows the focus
+ring; a screen reader reads its name (`label`, a text the sim has already, or the labels of its sliders) and its value
+(`value`, or the sliders' values).
+
+- **Slider mode** (`params`, `toParams`, `keys`): every move is written to the inputs and announced with `input` and
+  `change`, so experiments, the adapter, the tests and the readout see it as a slider move. An input an experiment has
+  locked is never written (a drag used to bypass the lock: BUG 1 of the 2026-12-05 audit), and a handle whose inputs
+  are all locked is `aria-disabled`.
+- **Callback mode** (`onDrag(x, y, handle, phase, event)` with phase `start`, `move`, `end`; `onKey(dx, dy, handle,
+  event)`): for a handle with no slider behind it (the tip of a force arrow, a probe, a body moved by hand). The sim
+  keeps the state itself and shows it in `window.simState`; a value that cannot be repeated is not recorded by an experiment.
+- A handle may carry its own `params`, `toParams`, `keys`, `wrap`, `onDrag`, `onKey`, `label`, `value` and `disabled`;
+  the ones of the spec are the defaults. A handle that is left out of `handles()` is hidden.
+
+The pilot is fy7-1 (the compass); the sims named in work queue 58 follow. `test_sims.py` checks every handle (size, name,
+keys, mouse, touch, scrolling beside it, locks) at 390 and 1280 px.
+
 ## Migrating a lesson
 
 1. Read `meta.json` goals and prerequisites and the curriculum slot; write `contribution`, `learn` (2–3 goals, NOTES.md §8) and `prior`.

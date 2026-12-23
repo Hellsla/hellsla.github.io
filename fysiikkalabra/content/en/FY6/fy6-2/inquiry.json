@@ -112,8 +112,8 @@
       "id": "simulaatio",
       "stage": "tutki",
       "type": "sim",
-      "text": "Choose the places of the test leads and the position of the selector. Follow the reading of the display and the lamp.",
-      "howto": "*Meter connection* chooses where the test leads are touched: in series into either gap of the upper wire, or in parallel with the lamp, the resistor or the battery. *Selector* chooses the quantity and the measuring range like the rotary switch of a real multimeter; on the current range $10\\,\\text{A}$ the red lead moves to its own jack. *Batteries* changes the number of batteries. The display shows the reading with the resolution of the range, or OL when the value is over the range. The purple arrows show the direction of the current from the positive terminal of the battery to the negative terminal when current flows in the circuit.",
+      "text": "Connect the meter and choose the position of the selector. Follow the reading of the display and the lamp.",
+      "howto": "Drag the red and the black probe onto the circuit, or choose the place in *Meter connection*: in series into either gap of the upper wire, or in parallel with the lamp, the resistor or the battery. *Selector* chooses the quantity and the measuring range like the rotary switch of a real multimeter; on the current range $10\\,\\text{A}$ the red lead moves to its own jack. *Batteries* changes the number of batteries. The display shows the reading with the resolution of the range, or OL when the value is over the range. The purple arrows show the direction of the current from the positive terminal of the battery to the negative terminal when current flows in the circuit. If the probes are the wrong way round, the reading is negative.",
       "model": "The batteries are ideal: the voltage of each is $1.5\\,\\text{V}$ regardless of the current. The resistance of the lamp is constant $15\\,\\Omega$ in the model, although the resistance of a real filament lamp increases as it warms up, and the resistance of the resistor is $30\\,\\Omega$. The resistance of the meter itself is $10\\,\\text{M}\\Omega$ on the voltage ranges, $1.0\\,\\Omega$ on the range $200\\,\\text{mA}$ and $0.010\\,\\Omega$ on the range $10\\,\\text{A}$. When a larger current than the range can show passes through the meter, the fuse blows and the meter is disconnected from the circuit; in the model a new fuse is in place as soon as the connection or the selector is changed. The readings are values calculated by the model, not measurements.",
       "calc": "The model solves the current and the voltages of the circuit by means of the resistances, as in the chapter *Resistance and Ohm's law*, and the meter is in the circuit as one component with its own resistance. That is why on the range $200\\,\\text{mA}$ the current is $97.8\\,\\text{mA}$ and not $100\\,\\text{mA}$: the resistance of the meter itself decreases the current slightly, whereas on the range $10\\,\\text{A}$ the difference does not show. The reading of the display is rounded to the resolution of the range: $0.001\\,\\text{V}$, $0.01\\,\\text{V}$, $0.1\\,\\text{mA}$ or $0.01\\,\\text{A}$. In the model the lamp is lit when its power is at least $4\\,\\text{mW}$."
     },
@@ -144,7 +144,8 @@
           "sarja2": "in series between the lamp and the resistor",
           "lamppu": "in parallel with the lamp",
           "vastus": "in parallel with the resistor",
-          "paristo": "in parallel with the battery"
+          "paristo": "in parallel with the battery",
+          "ei": "not connected"
         },
         "alue": {
           "V2": "voltage, range $2\\,\\text{V}$",
@@ -211,7 +212,8 @@
           "sarja2": "in series between the lamp and the resistor",
           "lamppu": "in parallel with the lamp",
           "vastus": "in parallel with the resistor",
-          "paristo": "in parallel with the battery"
+          "paristo": "in parallel with the battery",
+          "ei": "not connected"
         },
         "alue": {
           "V2": "voltage, range $2\\,\\text{V}$",
@@ -278,7 +280,8 @@
           "sarja2": "in series between the lamp and the resistor",
           "lamppu": "in parallel with the lamp",
           "vastus": "in parallel with the resistor",
-          "paristo": "in parallel with the battery"
+          "paristo": "in parallel with the battery",
+          "ei": "not connected"
         },
         "alue": {
           "V2": "voltage, range $2\\,\\text{V}$",
