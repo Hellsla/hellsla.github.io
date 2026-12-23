@@ -9,7 +9,7 @@
 <path d="M300 180H335M325 170l10 10-10 10" stroke-width="3"/>
 <rect x="345" y="120" width="100" height="70" rx="4" fill="var(--surface,#fff)"/>
 <path d="M345 143H445M345 166H445M395 120V190" stroke-width="2"/>
-<path d="M360 250L385 232L405 242L425 214" stroke-width="4"/>
-<path d="M425 214L440 206" stroke-width="4" stroke-dasharray="3 8"/>
+<path d="M395 194V214M387 206l8 8 8-8" stroke-width="3"/>
+<path d="M340 254L362 236L380 244M408 238L428 220L448 226" stroke-width="4"/>
 </g>
 </svg>
