@@ -85,14 +85,14 @@ def kwh():
 
 
 def powers():
-    f = Fig("kal23-powers", 640, "Vaakapylväät: tyypillisiä tehoja LED-lampusta 8 W sähkökiukaaseen 8 kW. Pienimmät pylväät on piirretty näkyvään vähimmäisleveyteen.", size=36, width=760)
+    f = Fig("kal23-powers", 640, "Vaakapylväät: tyypillisiä tehoja LED-lampusta 8 W sähkökiukaaseen 8 kW. Pienimmät pylväät on piirretty näkyvään vähimmäisleveyteen.", size=36, width=800)
     for i, (name, val, lab) in enumerate((("LED-lamppu", 8, r"8\,\text{W}"), ("kannettava", 50, r"50\,\text{W}"), ("televisio", 80, r"80\,\text{W}"),
             ("jääkaappi", 100, r"100\,\text{W}"), ("hiustenkuivain", 1800, r"1800\,\text{W}"), ("vedenkeitin", 2000, r"2000\,\text{W}"), ("sähkökiuas", 8000, r"8\,\text{kW}"))):
         y = 30 + 88 * i
         w = max(val * 0.045, 4)
-        f.tex(250, y + 22, rf"\text{{{name}}}", "end", INK, 36, 250)
-        f.rect(265, y, w, 44, HEAT_LIGHT, INK, 2.5)
-        f.tex(280 + w, y + 22, lab, "start", INK, 36, 190)
+        f.tex(290, y + 22, rf"\text{{{name}}}", "end", INK, 36, 290)
+        f.rect(305, y, w, 44, HEAT_LIGHT, INK, 2.5)
+        f.tex(320 + w, y + 22, lab, "start", INK, 36, 190)
     return f.svg()
 
 
