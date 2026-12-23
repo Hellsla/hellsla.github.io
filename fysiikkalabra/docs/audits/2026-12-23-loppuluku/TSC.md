@@ -733,10 +733,10 @@ Järjestys: virheet, epäselvät, pienet, epävarmat; luokan sisällä oppitunni
 
 ### Koonti
 
-- Jokainen NYT-lainaus verrattiin ohjelmallisesti lähdetiedostoon.
+- NYT-lainaukset verrattiin ohjelmallisesti lähdetiedostoihin; kuvien polut ja sarkainrivi tarkistettiin käsin.
 - Kaikki 73 SVG-kuvaa katsottiin renderöityinä, kaavatekstit KaTeXilla. Oppituntien 1–16 kuvien tekstit mahtuvat, paitsi kohdassa 75.
 - Ehdotetut kuvakorjaukset A2, A3, B1, C2 ja C2-kortti renderöitiin kokeeksi, ja ne toimivat (C2-kortin nuolenkärki on siirrettävä). B2-kuvan korjausta ei piirretty.
-- Valokuvat (12 suurta webp-tiedostoa ja 3 aikajanan kuvaa) katsottiin; kurssisivujen valokuvien alt-tekstit vastaavat kuvia, paitsi Pale Blue Dot -suurennoksessa (kohta 92).
+- Valokuvat (10 kurssisivujen webp-kuvaa ja 3 aikajanan kuvaa) katsottiin; kurssisivujen valokuvien alt-tekstit vastaavat kuvia, paitsi Pale Blue Dot -suurennoksessa (kohta 92).
 - Kaikki 33 TSC-sivua avattiin selaimessa 360 ja 1280 px:n leveydellä laatikot auki: ei sivuttaisvieritystä, KaTeX-virheitä, näkyviä raakakoodeja, JavaScript-virheitä eikä rikkinäisiä sisäisiä linkkejä. Kohdat 5 ja 75 näkyvät myös valmiilla sivulla (390 px).
 - Lämpösimulaation malli laskettiin uudelleen: kaikki neljä materiaalia kolmessa ympäristössä, 10 mm. Esimerkin luvut täsmäävät (τ = 212 min, P = 1,58 W).
 
