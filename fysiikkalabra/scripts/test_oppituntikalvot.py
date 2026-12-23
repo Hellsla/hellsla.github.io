@@ -99,6 +99,7 @@ def main():
         browser(paths, a.shots, template=False)
         return report()
     check("there is at least one deck", paths)
+    english()
     linked = [f.relative_to(ROOT).as_posix() for d in ("templates", "content", "assets/shared/esitykset") for f in (ROOT / d).rglob("*")
               if f.suffix in (".html", ".js", ".md") and f.is_file() and "vendor" not in f.parts and re.search(r"""["'(/]kalvot/[a-z]+\d*-\d+""", f.read_text(errors="ignore"))]
     check("no page or the presentations' catalogue links a deck", not linked, linked[:3])
@@ -123,6 +124,32 @@ def pencils(lid, deck):
     check(f"{lid}: at most 5 pencils and at most a third of the slides", sum(pen) <= min(5, len(pen) // 3), sum(pen))
     check(f"{lid}: never a pencil on three slides in a row", not any(all(pen[i:i + 3]) for i in range(len(pen) - 2)))
     check(f"{lid}: at most one solution has a pencil", sum(p for p, s in zip(pen, deck["slides"]) if s["type"] == "ratkaisu") <= 1)
+
+
+# Finnish words that no English sentence has
+FINNISH = re.compile(r"(?<![\w-])(ja|että|kun|joka|mikä|kuinka|miksi|sekä|vastaus|kirjoita|vihkoon|ratkaisu|esimerkki|kumpi|ovat|sama|suurempi|nopeus|voima|aika|massa|simulaatio)(?![\w-])", re.I)
+
+
+def english():
+    """The English decks: the same slides and pencils as the Finnish ones, every figure word translated, no Finnish left."""
+    fi = {p.parent.relative_to(ok.ROOT / "content/fi").as_posix(): p for p in ok.sources(lang="fi")}
+    en = {p.parent.relative_to(ok.ROOT / "content/en").as_posix(): p for p in ok.sources(lang="en")}
+    check("every English deck has its Finnish one", not set(en) - set(fi), sorted(set(en) - set(fi)))
+    started = {k.split("/")[0] for k in en}
+    lacking = sorted(k for k in set(fi) - set(en) if k.split("/")[0] in started)
+    check("a course with English decks has every chapter in English", not lacking, lacking)
+    for key in sorted(set(en) & set(fi)):
+        (_, a), (folder, b) = ok.load(fi[key], "fi"), ok.load(en[key], "en")
+        shape = lambda d: [(s.get("id"), s["type"], s.get("pen", ok.KINDS[s["type"]][2])) for s in d["slides"]]
+        check(f"{key} en: the same slides and pencils as in Finnish", shape(a) == shape(b), [x for x in zip(shape(a), shape(b)) if x[0] != x[1]][:3] or (len(shape(a)), len(shape(b))))
+        missing = []
+        page = ok.render(en[key], "en", missing)[f"{folder.name}-en.html"]
+        check(f"{key} en: every word of the figures is translated (kalvot_figures.json)", not missing, missing[:8])
+        seen = re.sub(r"<(script|style)\b.*?</\1>", " ", page, flags=re.S)
+        seen = " ".join(re.findall(r'(?:alt|aria-label|title)="([^"]*)"', seen)) + " " + re.sub(r"<[^>]+>", " ", seen)
+        left = sorted({m.group(1) for m in FINNISH.finditer(seen)})
+        check(f"{key} en: no Finnish on the slides", not left, left)
+        check(f"{key} en: says it is English", '<html lang="en"' in page)
 
 
 def unlisted():
@@ -191,6 +218,15 @@ def sim_ready(pg):
     except Exception: return False
     pg.wait_for_timeout(700)
     return True
+
+
+# a label that runs past its picture's edge is cut off (a translated word is often longer)
+CUT = r"""() => { const out = [];
+  for (const s of document.querySelectorAll('.slide.cur svg.sfig')) { const r = s.getBoundingClientRect(); if (!r.width) continue;
+    for (const k of s.querySelectorAll('foreignObject .katex-html')) { const b = k.getBoundingClientRect();
+      if (b.width && (b.left < r.left - 3 || b.right > r.right + 3 || b.top < r.top - 3 || b.bottom > r.bottom + 3)) out.push(k.textContent.trim().slice(0, 30)); } }
+  return out.slice(0, 3);
+}"""
 
 
 # no white sheet behind a picture (teacher 2026-12-23, B 825): a white or nearly white shape that covers most of the
@@ -292,8 +328,8 @@ def browser(paths, shots, template=True):
         srv = Server(("127.0.0.1", 0), functools.partial(Quiet, directory=tmp)); threading.Thread(target=srv.serve_forever, daemon=True).start()
         with sync_playwright() as pw:
             b = _browser.launch(pw)
-            for p in paths:
-                lid = p.parent.name; url = f"http://127.0.0.1:{srv.server_address[1]}/kalvot/{lid}.html"
+            for p, lang in [(p, l) for l in ok.LANGS for p in (paths if l == "fi" else [q for q in ok.sources(lang=l) if q.parent.name in {r.parent.name for r in paths}])]:
+                lid = p.parent.name + ok.suffix(lang); url = f"http://127.0.0.1:{srv.server_address[1]}/kalvot/{lid}.html"
                 errors = []
                 pg = b.new_page(viewport={"width": 1920, "height": 1080}, reduced_motion="reduce")
                 pg.on("pageerror", lambda e: errors.append(str(e))); pg.on("console", lambda m: m.type == "error" and errors.append(m.text))
@@ -316,6 +352,8 @@ def browser(paths, shots, template=True):
                         if k == 0:
                             bad = pg.evaluate("() => { const s = document.querySelector('.slide.cur .fig > .sfig'); if (!s) return 0; const r = s.getBoundingClientRect(), v = s.viewBox.baseVal; return Math.abs(r.width / r.height - v.width / v.height) > .03 ? [r.width, r.height, v.width, v.height] : 0; }")
                             check(f"{lid}: the title's picture box is the shape of the picture (no empty bands)", not bad, bad)
+                        cut = pg.evaluate(CUT)
+                        check(f"{lid} slide {k + 1}: no label cut off at its picture's edge", not cut, cut)
                         white = pg.evaluate(WHITEBG)
                         check(f"{lid} slide {k + 1}: no white background behind a picture", not white, white)
                         empty = pg.evaluate(EMPTY)
