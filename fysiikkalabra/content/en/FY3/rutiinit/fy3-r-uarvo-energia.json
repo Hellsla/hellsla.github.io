@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Energy through a structure",
+ "variantit": {
+  "vuorokausi": {
+   "tilanne": {
+    "seina": "The U-value of an outer wall is $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ and its area is $A={{ala}}\\,\\text{m}^2$. It is ${{ts}}\\,{}^\\circ\\text{C}$ inside and $-{{tu}}\\,{}^\\circ\\text{C}$ outside for a whole day.",
+    "ikkuna": "The U-value of a window is $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ and its area is $A={{ala}}\\,\\text{m}^2$. It is ${{ts}}\\,{}^\\circ\\text{C}$ inside and $-{{tu}}\\,{}^\\circ\\text{C}$ outside for a whole day.",
+    "ovi": "The U-value of an outer door is $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ and its area is $A={{ala}}\\,\\text{m}^2$. It is ${{ts}}\\,{}^\\circ\\text{C}$ inside and $-{{tu}}\\,{}^\\circ\\text{C}$ outside for a whole day.",
+    "katto": "The U-value of a roof structure is $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ and its area is $A={{ala}}\\,\\text{m}^2$. It is ${{ts}}\\,{}^\\circ\\text{C}$ inside and $-{{tu}}\\,{}^\\circ\\text{C}$ outside for a whole day."
+   },
+   "kysymys": "How much energy is transferred out through the structure in one day? Give the answer in kilowatt hours.",
+   "ratkaisu": [
+    "**Given and asked.** Asked: the energy $E$. Given: $U$, $A={{ala}}\\,\\text{m}^2$, the temperatures and the time $\\Delta t=24\\,\\text{h}$.",
+    "**Principle.** The U-value gives the heat power, and energy is power times time.",
+    "**Equation.** $P=UA\\Delta T$ and $E=P\\Delta t$, so $E=UA\\Delta T\\Delta t$",
+    "**Conversions.** The temperature difference is $\\Delta T=({{ts}}+{{tu}})\\,\\text{K}$",
+    "**Substitution.** $E={{u}}\\cdot {{ala}}\\cdot({{ts}}+{{tu}})\\cdot 24\\,\\text{Wh}$",
+    "**Answer.** $E\\approx {{a}}\\,\\text{kWh}$ (three significant figures).",
+    "**Check.** The larger the U-value, area and temperature difference, the more energy is lost."
+   ]
+  }
+ },
+ "virheet": {
+  "erotus": "It is below zero outside, so the temperature difference is the sum of the two numbers.",
+  "ilman-alaa": "The area is missing. The U-value is power per square metre and degree."
+ }
+}

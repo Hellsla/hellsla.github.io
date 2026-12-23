@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Energia rakenteen läpi",
+ "variantit": {
+  "vuorokausi": {
+   "tilanne": {
+    "seina": "Talon ulkoseinän U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja pinta-ala $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona koko vuorokauden $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "ikkuna": "Ikkunan U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja pinta-ala $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona koko vuorokauden $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "ovi": "Ulko-oven U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja pinta-ala $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona koko vuorokauden $-{{tu}}\\,{}^\\circ\\text{C}$.",
+    "katto": "Talon yläpohjan U-arvo on $U={{u}}\\,\\text{W/(m}^2\\cdot\\text{K)}$ ja pinta-ala $A={{ala}}\\,\\text{m}^2$. Sisällä on ${{ts}}\\,{}^\\circ\\text{C}$ ja ulkona koko vuorokauden $-{{tu}}\\,{}^\\circ\\text{C}$."
+   },
+   "kysymys": "Kuinka paljon energiaa siirtyy rakenteen läpi ulos vuorokaudessa? Anna vastaus kilowattitunteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytty: energia $E$. Annettu: $U$, $A={{ala}}\\,\\text{m}^2$, lämpötilat ja aika $\\Delta t=24\\,\\text{h}$.",
+    "**Periaate.** U-arvosta saadaan lämpöteho, ja energia on teho kertaa aika.",
+    "**Kaava.** $P=UA\\Delta T$ ja $E=P\\Delta t$, joten $E=UA\\Delta T\\Delta t$",
+    "**Muunnokset.** Lämpötilaero on $\\Delta T=({{ts}}+{{tu}})\\,\\text{K}$",
+    "**Sijoitus.** $E={{u}}\\cdot {{ala}}\\cdot({{ts}}+{{tu}})\\cdot 24\\,\\text{Wh}$",
+    "**Vastaus.** $E\\approx {{a}}\\,\\text{kWh}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Mitä suurempi U-arvo, ala ja lämpötilaero, sitä enemmän energiaa kuluu."
+   ]
+  }
+ },
+ "virheet": {
+  "erotus": "Ulkona on pakkasta, joten lämpötilaero on lämpötilojen lukuarvojen summa.",
+  "ilman-alaa": "Pinta-ala puuttuu. U-arvo on teho neliömetriä ja astetta kohti."
+ }
+}

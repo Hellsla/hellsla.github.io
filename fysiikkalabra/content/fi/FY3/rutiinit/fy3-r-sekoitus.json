@@ -1,0 +1,28 @@
+{
+ "v": 1,
+ "nimi": "Loppulämpötila sekoituksessa",
+ "variantit": {
+  "loppu": {
+   "tilanne": {
+    "al": "Alumiinikappale, jonka massa on $m_1={{m1}}\\,\\text{kg}$ ja lämpötila ${{t1}}\\,{}^\\circ\\text{C}$, upotetaan veteen. Veden massa on $m_2={{m2}}\\,\\text{kg}$ ja lämpötila ${{t2}}\\,{}^\\circ\\text{C}$. Lämpöhäviöitä ei oteta huomioon.",
+    "fe": "Rautakappale, jonka massa on $m_1={{m1}}\\,\\text{kg}$ ja lämpötila ${{t1}}\\,{}^\\circ\\text{C}$, upotetaan veteen. Veden massa on $m_2={{m2}}\\,\\text{kg}$ ja lämpötila ${{t2}}\\,{}^\\circ\\text{C}$. Lämpöhäviöitä ei oteta huomioon.",
+    "cu": "Kuparikappale, jonka massa on $m_1={{m1}}\\,\\text{kg}$ ja lämpötila ${{t1}}\\,{}^\\circ\\text{C}$, upotetaan veteen. Veden massa on $m_2={{m2}}\\,\\text{kg}$ ja lämpötila ${{t2}}\\,{}^\\circ\\text{C}$. Lämpöhäviöitä ei oteta huomioon."
+   },
+   "kysymys": "Mikä on loppulämpötila? Lue ominaislämpökapasiteetit kuvasta. Anna vastaus celsiusasteina.",
+   "ratkaisu": [
+    "**Annettu ja kysytty.** Kysytty: loppulämpötila $t$. Annettu: $m_1={{m1}}\\,\\text{kg}$, $m_2={{m2}}\\,\\text{kg}$, $t_1={{t1}}\\,{}^\\circ\\text{C}$, $t_2={{t2}}\\,{}^\\circ\\text{C}$. Kuvasta $c_1={{c}}\\,\\text{J/(kg}\\cdot\\text{K)}$ ja veden $c_2={{cw}}\\,\\text{J/(kg}\\cdot\\text{K)}$.",
+    "**Periaate.** Kappaleen luovuttama lämpö siirtyy veteen: luovutettu lämpö on yhtä suuri kuin vastaanotettu.",
+    "**Kaava.** $Q_1=Q_2$, eli $c_1m_1(t_1-t)=c_2m_2(t-t_2)$. Siitä $t=\\dfrac{c_1m_1t_1+c_2m_2t_2}{c_1m_1+c_2m_2}$",
+    "**Muunnokset.** Ei muunnoksia: yhtälössä on vain lämpötilojen eroja, joten celsiusasteet käyvät.",
+    "**Sijoitus.** $t=\\dfrac{{{c}}\\cdot {{m1}}\\cdot {{t1}}+{{cw}}\\cdot {{m2}}\\cdot {{t2}}}{{{c}}\\cdot {{m1}}+{{cw}}\\cdot {{m2}}}\\,{}^\\circ\\text{C}$",
+    "**Vastaus.** $t\\approx {{a}}\\,{}^\\circ\\text{C}$ (kolme merkitsevää numeroa).",
+    "**Järkevyys.** Loppulämpötila on alkulämpötilojen välissä ja lähempänä veden lämpötilaa, koska veden ominaislämpökapasiteetti on suuri."
+   ],
+   "kuva_alt": "Pylväskaavio ominaislämpökapasiteeteista yksikössä J/(kg·K): vesi 4190, jää 2100, alumiini 900, hiekka 800, rauta 450 ja kupari 385."
+  }
+ },
+ "virheet": {
+  "keskiarvo": "Laskit lämpötilojen keskiarvon. Vettä ja metallia on eri määrät, ja niiden ominaislämpökapasiteetit ovat eri suuret.",
+  "massat": "Painotit lämpötiloja vain massoilla. Myös ominaislämpökapasiteetti vaikuttaa."
+ }
+}
