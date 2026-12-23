@@ -117,3 +117,11 @@ FIGURES = {"title": title, "limits": limits, "cord": cord, "esim": esim, "ratk":
 _title = FIGURES["title"]
 FIGURES["title"] = lambda: nobg(_title())
 FIGURES["hero"] = lambda: nobg(P.hero())
+
+
+def _merkki(k):
+    """The page's protection class symbol without its white inside: the card's own colour shows (teacher B 825)."""
+    return lambda: re.sub(r'fill="#fff(?:fff)?"', 'fill="none"', P.FIGURES[f"merkki-{k}"]())
+
+
+FIGURES.update({f"merkki-{k}": _merkki(k) for k in (1, 2, 3)})
