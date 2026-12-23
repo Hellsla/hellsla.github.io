@@ -101,7 +101,7 @@
 
     {"type": "esimerkki", "id": "esim2", "title": "Kuitu rakennusten välillä", "box": "Esimerkki 2", "cols": "c46", "pen": false,
      "left": [
-       {"p": "Kahden rakennuksen välinen valokuitu on $18\\,\\text{km}$ pitkä. Ytimen taitekerroin on $1{,}48$.", "f": false},
+       {"p": "Kahden rakennuksen välinen valokuitu on $18{,}0\\,\\text{km}$ pitkä. Ytimen taitekerroin on $1{,}48$.", "f": false},
        {"p": "**a)** Mikä on valon nopeus kuidussa?", "f": false},
        {"p": "**b)** Kauanko akselin suuntaisesti kulkeva pulssi on matkalla?", "f": false}
      ],
@@ -117,13 +117,13 @@
        {"answer": "$v \\approx {n:v2:3} \\cdot 10^8\\,\\text{m/s}$ ja $t \\approx {n:t2:3}\\,\\mu\\text{s}$"}
      ],
      "right": [{"fig": "kalvo/link", "f": false}],
-     "notes": "Järkevyys: valo kulkee lasissa noin $200\\,\\text{km}$ millisekunnissa, joten $18\\,\\text{km}$:iin kuluu alle $0{,}1$ millisekuntia."},
+     "notes": "Järkevyys: valo kulkee lasissa noin $200\\,\\text{km}$ millisekunnissa, joten $18{,}0\\,\\text{km}$:iin kuluu alle $0{,}1$ millisekuntia."},
 
     {"type": "tilanne", "id": "timantti", "title": "Miksi timantti säihkyy?", "cols": "c46",
      "left": [
        {"p": "Sama hionta, sama säde, eri aine.", "f": false},
        {"p": "**Timantti** ($n = 2{,}42$): pieni rajakulma. Valo kokonaisheijastuu ja palaa ylös."},
-       {"p": "**Lasi** ($n = 1{,}50$): $38^\\circ < \\alpha_\\text{r}$. Suurin osa valosta taittuu ulos alapuolelta."}
+       {"p": "**Lasi** ($n = 1{,}50$): tulokulma $38^\\circ < \\alpha_\\text{r}$. Suurin osa valosta taittuu ulos alapuolelta."}
      ],
      "right": [{"fig": "kalvo/diamond", "f": false}]},
 

@@ -31,7 +31,7 @@ def title():
     f.rect(-460, -150, 920, 300, IRON, INK, 3)
     f.rect(-460, -124, 920, 248, GLASS, INK, 2)
     f.rect(-460, -64, 920, 128, COLD_LIGHT, INK, 2)
-    pts, x, y = [(-460, 0)], -385, 64
+    pts, x, y = [(-460, 13.5)], -385, 64
     while x < 460:
         pts.append((x, y)); x += 190; y = -y
     last = pts[-1]
@@ -171,7 +171,7 @@ def fibre():
     f.rect(8, 80, 584, 270, IRON, INK, 3, 8)
     f.rect(8, 108, 584, 214, GLASS, INK, 2)
     f.rect(8, 170, 584, 90, COLD_LIGHT, INK, 2)
-    pts = [(8, 215), (70, 260), (190, 170), (310, 260), (430, 170), (550, 260), (592, 228.5)]
+    pts = [(8, 213.5), (70, 260), (190, 170), (310, 260), (430, 170), (550, 260), (592, 228.5)]
     ray(f, pts, w=6, arrow_at=[1, 2, 3, 4])
     f.tex(130, 36, r"\text{kuori } n_2", "middle", INK, 38, 220)
     f.line(130, 62, 130, 140, MUTED, 2)
@@ -179,7 +179,8 @@ def fibre():
     f.line(490, 62, 490, 200, MUTED, 2)
     f.tex(300, 425, r"\text{suojapäällyste}", "middle", INK, 38, 360)
     f.line(300, 340, 300, 398, MUTED, 2)
-    return view(f.svg(), "0 0 600 460")
+    f.tex(300, 485, r"\text{(ei mittakaavassa)}", "middle", MUTED, 34, 420)
+    return view(f.svg(), "0 0 600 515")
 
 
 def _panel(f, y0, label, leaks, clad):
@@ -188,7 +189,7 @@ def _panel(f, y0, label, leaks, clad):
     yc = y0 + 128; wt, wb = yc - W / 2, yc + W / 2
     f.rect(8, y0, 384, H, WHITE, RULE, 2)
     if clad:
-        f.rect(xe, wt - 40, xr - xe - 1, W + 80, "#e9e4d8")
+        f.rect(xe, y0 + 1, xr - xe - 1, H - 2, "#e9e4d8")
     f.rect(xe, wt, xr - xe - 1, W, COLD_LIGHT)
     for x1_, y1_, x2_, y2_ in ((xe, wt, xr - 1, wt), (xe, wb, xr - 1, wb), (xe, wt, xe, wb)):
         f.line(x1_, y1_, x2_, y2_, INK, 3)
@@ -234,17 +235,17 @@ def pulse():
 
 
 def link():
-    f = Fig("kal-link", 420, "Kahden rakennuksen välillä kulkee 18 kilometrin valokuitu, jonka ytimen taitekerroin on 1,48.", size=44)
+    f = Fig("kal-link", 420, "Kahden rakennuksen välillä kulkee 18,0 kilometrin pituinen valokuitu, jonka ytimen taitekerroin on 1,48.", size=44)
     for x, h in ((20, 180), (460, 220)):
         f.rect(x, 300 - h, 120, h, HEAT_LIGHT, INK, 3)
         for j in range(3):
             for i in range(2): f.rect(x + 20 + 52 * i, 300 - h + 20 + 48 * j, 28, 26, WHITE, INK, 2)
-    f.path("M140,270 C230,350 370,190 460,270", "none", IRON, 14)
-    f.path("M140,270 C230,350 370,190 460,270", "none", RAY, 4)
+    f.line(140, 270, 460, 270, IRON, 14)
+    f.line(140, 270, 460, 270, RAY, 4)
     f.line(8, 300, 592, 300, INK, 3)
-    for x in (80, 520): f.line(x, 325, x, 355, INK, 3)
-    f.line(80, 340, 520, 340, INK, 3)
-    f.tex(300, 388, r"s = 18\,\text{km}", "middle", INK, 46, 300)
+    for x in (140, 460): f.line(x, 325, x, 355, INK, 3)
+    f.line(140, 340, 460, 340, INK, 3)
+    f.tex(300, 388, r"s = 18{,}0\,\text{km}", "middle", INK, 46, 300)
     f.tex(300, 150, r"n = 1{,}48", "middle", INK, 46, 280)
     return view(f.svg(), "0 70 600 350")
 
