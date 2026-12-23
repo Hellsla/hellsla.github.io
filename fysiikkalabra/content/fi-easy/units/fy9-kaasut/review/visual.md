@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: d77cf5032cec3a7c
+CONTENT-HASH: 83aea44594ca9914
 
-Delta review of s5 b model answer, the moved sentence on vessel shape; the rest not re-judged.
+Delta review (23.12.2026) of the s5 b model answer, warm air: the last relation is now two inline formulas, breaking before ≈; the rest not re-judged.
+
 ## Blocking
 None.
+
 ## Polish
-- [Minor] sovella/solutions.md line 388 (s5 b, warm air; s5b-*-360) — the last relation $3{,}28\,\text{g} : 0{,}1232\,\text{mol} \approx 27\,\text{g/mol}$ is auto-shrunk on a phone (legible) — break it: 'Tulos olisi $3{,}28\,\text{g} : 0{,}1232\,\text{mol}$. Se on noin $27\,\text{g/mol}$.'
-- [Minor] outside this delta, shared template (muoto-easy-360) — in the formula boxes the descender of the italic p in $p = \rho g h$ and $pV = nRT$ is clipped at the left edge — give the box's formula a little left padding (site CSS, separate shared change).
+- [Minor] carried over, not re-checked; outside this delta, shared template (muoto-easy-360) — in the formula boxes the descender of the italic p in $p = \rho g h$ and $pV = nRT$ is clipped at the left edge — give the box's formula a little left padding (site CSS, separate shared change).
+
 ## Checked
-- s5b-easy-360, muoto-easy-360: values and units legible, no overflow.
+- s5b-fi-easy-360, -390, -1280: formula fully visible at full size, nothing clipped; breaks before ≈ at 360/390 px, one line at 1280 px.
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
