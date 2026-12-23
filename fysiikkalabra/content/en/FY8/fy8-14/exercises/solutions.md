@@ -67,7 +67,7 @@
 **Reasonableness:** The energy is very small: it would warm the tumour by only about $0.0005\,\text{K}$. The effect is based on the energy arriving as ionisations that break DNA, not on warming.
 
 ## fy8-14-L1-05
-**Given:** initial activity $A_0 = 37\,\text{kBq}$, half-life of americium-241 $T_{1/2} = 432\,\text{a}$, time $t = 100\,\text{a}$
+**Given:** initial activity $A_0 = 37\,\text{kBq}$, half-life of americium-241 $T_{1/2} = 433\,\text{a}$, time $t = 100\,\text{a}$
 
 **Asked:** the activity $A$ in kilobecquerels
 
@@ -77,7 +77,7 @@
 
 **Conversions:** Not needed: the time and the half-life are both in years.
 
-**Substitution:** $A = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{100\,\text{a} / 432\,\text{a}} = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{0.23148} = 37\,\text{kBq} \cdot 0.85176 = 31.52\,\text{kBq}$
+**Substitution:** $A = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{100\,\text{a} / 433\,\text{a}} = 37\,\text{kBq} \cdot \left(\tfrac{1}{2}\right)^{0.23095} = 37\,\text{kBq} \cdot 0.85208 = 31.53\,\text{kBq}$
 
 **Answer:** $32\,\text{kBq}$, two significant figures like the activity $37\,\text{kBq}$.
 

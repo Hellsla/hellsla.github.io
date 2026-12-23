@@ -248,7 +248,7 @@
    "type": "explain",
    "title": "Compare: the Sun and a fusion reactor",
    "prompt": "Discuss with a partner, then write three or four sentences of your own that answers the opening question: why must a fusion reactor on Earth be hotter than the centre of the Sun? Compare the fuel, the density, how the plasma is held and for how long. Also say what \"hotter than the Sun\" does *not* mean.",
-   "model": "The main difference between the Sun and a reactor is how the fuel is held. The Sun's gravity holds a huge, dense core, $150\\ \\text{g/cm}^3$, for billions of years, so it can use the very slow proton–proton reaction. A reactor cannot do this: its magnetic fields hold only a thin plasma, about a million times thinner than air, and that plasma keeps its energy only for seconds or less. So it must use the fastest reaction, deuterium–tritium, and make the nuclei so fast that many of them tunnel through the Coulomb barrier in that short time. That needs about $150$ million kelvin, ten times the temperature of the Sun's core. \"Hotter than the Sun\" refers only to the temperature: the Sun's core has a far higher density and pressure.",
+   "model": "The main difference between the Sun and a reactor is how the fuel is held. The Sun's gravity holds a huge, dense core, $150\\ \\text{g/cm}^3$, for billions of years, so it can use the very slow proton–proton reaction. A reactor cannot do this: its magnetic fields hold only a thin plasma, and that plasma keeps its energy only for seconds or less. Each cubic metre of the plasma contains about 250 000 times fewer nuclei than a cubic metre of air contains molecules. So it must use the fastest reaction, deuterium–tritium, and make the nuclei so fast that many of them tunnel through the Coulomb barrier in that short time. That needs about $150$ million kelvin, ten times the temperature of the Sun's core. \"Hotter than the Sun\" refers only to the temperature: the Sun's core has a far higher density and pressure.",
    "criteria": [
     "The answer compares the fuels: slow proton–proton fusion in the Sun, fast D–T fusion in a reactor.",
     "The answer compares the density and the confinement: gravity for billions of years against magnetic fields for a short time.",
@@ -367,7 +367,7 @@
     {
      "text": "Only the temperature is higher; the Sun's core is far denser.",
      "correct": true,
-     "feedback": "Right. The reactor plasma is about a million times thinner than air, while the Sun's core is $150\\ \\text{g/cm}^3$. The high temperature makes up for the low density and the short time."
+     "feedback": "Right. Each cubic metre of the reactor plasma contains about 250 000 times fewer nuclei than a cubic metre of air contains molecules, while the Sun's core is $150\\ \\text{g/cm}^3$. The high temperature makes up for the low density and the short time."
     },
     {
      "text": "The plasma will be cooler; the Sun's core is $150$ million kelvin.",
