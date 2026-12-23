@@ -241,7 +241,7 @@ When $N = 50$, the difference between the side bands $6$ and $7$ ($\pm 2.5$) and
 \begin{aligned}
 3 + 6 + 3 + 22 + 5 + 7 + 4 &= 50
 \end{aligned}
-$$. The share of the middle band stays at about half of all hits ($44\,\%$, $49.6\,\%$, $47.5\,\%$), but it fluctuates the most with a small $N$. If photons travelled like bullets, about as many hits would land on the dark bands as on the bright side bands, and no dark stripes would form. Now only about $4\,\%$ of the hits land on the dark bands (for example $\tfrac{208}{5000} = 4.2\,\%$).
+$$. The share of the middle band stays at about half of all hits ($44\,\%$, $49.6\,\%$, $47.5\,\%$), but it fluctuates the most with a small $N$. If photons travelled like bullets, about as many hits would land on the dark bands as on the bright side bands, and no dark stripes would form. Now only about $4\,\%$ of the hits land on each dark band (for example $\tfrac{208}{5000} = 4.2\,\%$), about $16\,\%$ on the four together.
 
 ## fy8-4-L2-06
 **Given:** wavelength of the incident radiation $\lambda = 71.10\,\text{pm}$ and wavelengths $\lambda'$ of the scattered radiation at the angles $\theta = 30\,{}^\circ$, $60\,{}^\circ$, $90\,{}^\circ$, $120\,{}^\circ$ and $150\,{}^\circ$ (table)
@@ -463,7 +463,7 @@ E &\approx \dfrac{1240\,\text{eV}\,\text{nm}}{0.0711\,\text{nm}} \\
 \dfrac{E}{m_\text{e}c^2} &\approx \dfrac{17.4\,\text{keV}}{511\,\text{keV}} \\
 &\approx 0.034
 \end{aligned}
-$$ The energy of the photon is only about three per cent of the rest energy, so the electron receives only a small part of the energy in the collision: in the Compton effect the wavelength then grows by only a few per cent, as in the scattering experiment where the wavelength $0.0711\,\text{nm}$ grew to $0.0735\,\text{nm}$, about $3.4\,\%$. A photon of visible light has an energy a thousand times smaller still.
+$$ The energy of the photon is only about three per cent of the rest energy, so the electron receives only a small part of the energy in the collision: in the Compton effect the wavelength then grows by only a few per cent, as in the scattering experiment where the wavelength $0.0711\,\text{nm}$ grew to $0.0735\,\text{nm}$, about $3.4\,\%$. A photon of visible light has an energy thousands of times smaller still.
 
 ## fy8-4-L2-09
 **Given:** energy levels read from the figure $E_3 = -3.0\,\text{eV}$ and $E_1 = -8.0\,\text{eV}$; $c = 2.998 \cdot 10^8\,\text{m/s}$, $1\,\text{eV} = 1.602 \cdot 10^{-19}\,\text{J}$
@@ -517,4 +517,4 @@ p &= \dfrac{h}{\lambda} \\
 
 **Answer:** $10^{-27}\,\text{kg m/s}$. Reasoning: $p = h/\lambda$.
 
-**Reasonableness:** With wavelengths of $500\ldots600\,\text{nm}$ the momentum is $1.1\ldots1.3\cdot10^{-27}\,\text{kg m/s}$, always the same order of magnitude, $10^{-27}\,\text{kg m/s}$. Comparison: a $2\,\text{mg}$ mosquito at $1\,\text{m/s}$ has a momentum of $2\cdot10^{-6}\,\text{kg m/s}$, so the photon has about $10^{-21}$ of that. That is why the momentum of light shows only in single events such as the Compton effect.
+**Reasonableness:** With wavelengths of $500\ldots600\,\text{nm}$ the momentum is $1.1\ldots1.3\cdot10^{-27}\,\text{kg m/s}$, always the same order of magnitude, $10^{-27}\,\text{kg m/s}$. Comparison: a $2\,\text{mg}$ mosquito at $1\,\text{m/s}$ has a momentum of $2\cdot10^{-6}\,\text{kg m/s}$, so the photon has about $10^{-21}$ of that. That is why the momentum of one photon goes unnoticed in everyday life. The push of light shows only with very many photons and a sensitive measurement.

@@ -62,6 +62,8 @@ Näytteen **aktiivisuus** $A$ on siinä tapahtuvien hajoamisten määrä aikayks
 
 ## Kaava: Hajoamislaki
 
+Kolme tunnusta tarkoittaa tässä luvussa muuta kuin luvussa *Atomiydin ja radioaktiivinen hajoaminen*. Siellä $A$ oli massaluku, $N$ neutroniluku ja $\lambda$ aallonpituus. Hajoamislaissa $A$ on aktiivisuus, $N$ hajoamattomien ytimien määrä ja $\lambda$ hajoamisvakio. Yksikkö kertoo, kummasta on kyse: aktiivisuus on becquereleinä ja hajoamisvakio yksikössä $\tfrac{1}{\text{s}}$, aallonpituus metreinä.
+
 ### Puoliintumisaika lain muodossa
 Jos näytteessä on alussa $N_0$ hajoamatonta ydintä, jokainen puoliintumisaika kertoo määrän luvulla $\tfrac{1}{2}$. Ajan $t$ kuluttua hajoamattomia ytimiä on
 ```latex
@@ -69,7 +71,7 @@ N = N_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
 missä $N$ on hajoamattomien ytimien määrä hetkellä $t$, $N_0$ niiden määrä hetkellä $t = 0$ ja $T_{1/2}$ puoliintumisaika. Eksponentti $\tfrac{t}{T_{1/2}}$ kertoo, kuinka monta puoliintumisaikaa on kulunut, eikä sen tarvitse olla kokonaisluku. Ajalla $t$ ja puoliintumisajalla on oltava sama yksikkö. Laki kuvaa suuren ydinjoukon käyttäytymistä: pienessä joukossa todellinen $N$ poikkeaa siitä satunnaisesti.
 
-<svg data-fig="kuvaaja" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: hajoamattomien ytimien määrä N ajan funktiona. Vaaka-akselilla aika puoliintumisaikoina nollasta viiteen, pystyakselilla N, asteikko nollasta alkumäärään N nolla neljäsosin. Käyrä alkaa arvosta N nolla ja laskee yhä loivemmin. Katkoviivat näyttävät, että yhden puoliintumisajan kohdalla jäljellä on puolet, kahden kohdalla neljäsosa ja kolmen kohdalla kahdeksasosa alkumäärästä. Käyrä ei koskaan saavuta nollaa." style="max-width:100%;font-size:24px">
+<svg data-fig="kuvaaja" viewBox="0 0 600 380" role="img" aria-label="Kuvaaja mittakaavassa: hajoamattomien ytimien määrä N ajan funktiona. Vaaka-akselilla aika puoliintumisaikoina nollasta viiteen, pystyakselilla N, merkittyinä neljäsosa, puolet ja alkumäärä N nolla. Käyrä alkaa arvosta N nolla ja laskee yhä loivemmin. Katkoviivat näyttävät, että yhden puoliintumisajan kohdalla jäljellä on puolet, kahden kohdalla neljäsosa ja kolmen kohdalla kahdeksasosa alkumäärästä. Käyrä ei koskaan saavuta nollaa." style="max-width:100%;font-size:24px">
   <line x1="178" y1="312" x2="178" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="256.5" y1="312" x2="256.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="334.5" y1="312" x2="334.5" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -77,7 +79,6 @@ missä $N$ on hajoamattomien ytimien määrä hetkellä $t$, $N_0$ niiden määr
   <line x1="491" y1="312" x2="491" y2="58" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="100" y1="253" x2="530" y2="253" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="100" y1="194.5" x2="530" y2="194.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
-  <line x1="100" y1="135.5" x2="530" y2="135.5" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="100" y1="77" x2="530" y2="77" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="99" y1="312" x2="544" y2="312" stroke="#1f2933" stroke-width="2.5" stroke-linecap="butt"/>
   <path d="M556,312 L543,318 L543,306 Z" fill="#1f2933" stroke-linejoin="round"/>
@@ -97,8 +98,6 @@ missä $N$ on hajoamattomien ytimien määrä hetkellä $t$, $N_0$ niiden määr
   <foreignObject x="43" y="238.5" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{4}N_0$</div></foreignObject>
   <line x1="93" y1="194.5" x2="100" y2="194.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="43" y="180" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{1}{2}N_0$</div></foreignObject>
-  <line x1="93" y1="135.5" x2="100" y2="135.5" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
-  <foreignObject x="43" y="121" width="45" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$\tfrac{3}{4}N_0$</div></foreignObject>
   <line x1="93" y1="77" x2="100" y2="77" stroke="#1f2933" stroke-width="2" stroke-linecap="butt"/>
   <foreignObject x="55" y="62.5" width="33" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$N_0$</div></foreignObject>
   <foreignObject x="70" y="317.5" width="20" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-end;height:100%;font-size:24px">$0$</div></foreignObject>
@@ -128,6 +127,8 @@ missä $A$ on aktiivisuus ($\text{Bq}$), $\lambda$ hajoamisvakio ($\tfrac{1}{\te
 ```kaavat
 hajoamislaki :: N = N_0 e^{-\lambda t}
 ```
+Luku $e \approx 2{,}718$ on luonnollisen logaritmin kantaluku (laskimessa $e^x$); se ei ole tässä alkeisvaraus. Kumpikin muoto on sama laki: koska $\tfrac{1}{2} = e^{-\ln 2}$, on $\left(\tfrac{1}{2}\right)^{t/T_{1/2}} = e^{-\ln 2 \cdot t/T_{1/2}}$, ja tämä on $e^{-\lambda t}$, kun $\lambda = \tfrac{\ln 2}{T_{1/2}}$.
+
 Puoliintumisajan kohdalla $N = \tfrac{1}{2}N_0$, joten $e^{-\lambda T_{1/2}} = \tfrac{1}{2}$ eli $\lambda T_{1/2} = \ln 2$. Hajoamisvakio ja puoliintumisaika liittyvät siis toisiinsa yhtälöllä
 ```kaavat
 hajoamisvakio :: \lambda = \frac{\ln 2}{T_{1/2}}
@@ -137,6 +138,8 @@ missä $\ln 2 \approx 0{,}693$. Esimerkiksi teknetium-$99\text{m}$:lle $\lambda 
 A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}
 ```
 missä $A_0$ on aktiivisuus hetkellä $t = 0$. Samoin pienenee hajoamattoman aineen massa, koska se on verrannollinen ytimien määrään.
+
+Jos näytteestä tunnetaan massa eikä ytimien määrää, $N$ lasketaan ainemäärän kautta: $N = \tfrac{m}{M} N_\text{A}$, missä $m$ on isotoopin massa, $M$ sen moolimassa ja $N_\text{A} = 6{,}022 \cdot 10^{23}\,\tfrac{1}{\text{mol}}$ Avogadron vakio. Esimerkiksi $1{,}0\,\text{g}$:ssa koboltti-60:tä on $\tfrac{1{,}0\,\text{g}}{60\,\text{g/mol}} \cdot 6{,}022 \cdot 10^{23}\,\tfrac{1}{\text{mol}} \approx 1{,}0 \cdot 10^{22}$ ydintä.
 
 ### Aika hajoamislaista
 Jos tiedetään, kuinka suuri osa ytimistä on jäljellä, ja halutaan kulunut aika, eksponentti $t/T_{1/2}$ täytyy saada pois potenssista. Se onnistuu ottamalla yhtälön molemmilta puolilta luonnollinen logaritmi $\ln$, koska $\ln(a^b) = b\ln a$. Lähtökohtana on $N = N_0 \left(\tfrac{1}{2}\right)^{t/T_{1/2}}$, joka jaetaan ensin luvulla $N_0$:
@@ -155,6 +158,12 @@ Aineen B puoliintumisaika on kaksinkertainen aineen A puoliintumisaikaan verratt
 Aineen A hajoamisvakio on kaksinkertainen, koska $\lambda = \tfrac{\ln 2}{T_{1/2}}$ on kääntäen verrannollinen puoliintumisaikaan.
 ```
 
+```pysahdy
+Jodi-131-kapselin aktiivisuus on alussa $550\,\text{MBq}$, ja puoliintumisaika on $8{,}02\,\text{d}$. Kuinka pian aktiivisuus on $100\,\text{MBq}$?
+---
+$t = T_{1/2}\,\tfrac{\ln(A_0/A)}{\ln 2} = 8{,}02\,\text{d} \cdot \tfrac{\ln 5{,}50}{\ln 2} \approx 8{,}02\,\text{d} \cdot 2{,}46 \approx 19{,}7\,\text{d}$. Aikaa kuluu noin kaksi ja puoli puoliintumisaikaa, mikä sopii siihen, että jäljellä on vajaa viidesosa.
+```
+
 ### Eksponenttifunktion sovitus mittausaineistoon
 Puoliintumisaika määritetään mittaamalla näytteen pulssimäärää tasaisin väliajoin. Todellisissa mittaussarjoissa mittauspisteet eivät yleensä sijaitse täsmälleen mallin käyrällä hajoamisen satunnaisuuden ja mittausepävarmuuden vuoksi. Siksi pisteisiin sovitetaan malli
 ```latex
@@ -162,7 +171,7 @@ y = A\,e^{-Ct} + B
 ```
 missä $y$ on pulssimäärä mittausjaksossa, $C$ hajoamisvakio $\lambda$ ja $B$ taustasäteilyn pulssimäärä samassa jaksossa. Ohjelman kerroin $A$ on pulssimäärä hetkellä $t = 0$ ilman taustaa, ei aktiivisuus. Puoliintumisaika saadaan sovituksen kertoimesta: $T_{1/2} = \tfrac{\ln 2}{C}$.
 
-Graphical Analysis Prossa sovitus tehdään näin:
+Graphical Analysis Pro -ohjelmassa sovitus tehdään näin:
 
 1. Valitse aloitusikkunasta **Manuaalinen syöttö** ja kirjoita taulukkoon aika (s) ja pulssimäärä.
 2. Avaa kuvaajatyökalujen valikko kuvaajan vasemman alakulman kuvakkeesta ja valitse **Käyrän sovitus**.

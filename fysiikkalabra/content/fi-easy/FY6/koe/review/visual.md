@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 90022d3c133db139
+CONTENT-HASH: dca457f510cc5a3a
 
 ## Blocking
 (none)
@@ -18,3 +18,4 @@ CONTENT-HASH: 90022d3c133db139
 
 ## Scores
 illustrations 4 · typography 4 · Finnish 4 · accessibility 4
+- Delta (B 536) from 90022d3c133db139; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.

@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a8cd92824eb0a28b
+CONTENT-HASH: fba83b8dd91c400c
 
 ## Blocking
 
@@ -21,3 +21,4 @@ CONTENT-HASH: a8cd92824eb0a28b
 
 ## Scores
 illustrations 5 · typography 4 · Finnish (English prose) 4 · accessibility 4
+- Delta (B 536) from a8cd92824eb0a28b; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.

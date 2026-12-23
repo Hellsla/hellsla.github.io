@@ -56,7 +56,7 @@
    "id": "concepts",
    "title": "Key concepts",
    "items": [
-    "A pitch shows who needs your solution, that it works and what it costs. It has five parts.",
+    "A pitch shows who needs your solution, that it works and what it costs. It has eight parts.",
     "Evidence is a reading with a unit. A guess is a guess, and you say so.",
     "A failed demo that you explain is also evidence.",
     "Answer a question with evidence, or say “we do not know yet” and how you would find out.",
@@ -132,25 +132,78 @@
   {
    "type": "teksti",
    "id": "pitch-parts",
-   "title": "A pitch has five parts",
+   "title": "A pitch has eight parts",
    "text": [
-    "Figure 2 shows a pitch plan of $230\\,\\text{s}$, which is $3\\,\\text{min}$ $50\\,\\text{s}$. Part 1 is the user and the problem. Part 2 is the solution, with your demo. Part 3 is the evidence: your readings with units and your change from Lesson 12. Part 4 is the cost and the benefit from your Innovation Canvas (Lesson 11). Part 5 is the next step and the title of your magazine article. Choose one sentence that you want the audience to remember, say it in parts 1 and 5, and write it in your notebook. In the room your pitch has at most $4\\,\\text{min}$, so the plan has $10\\,\\text{s}$ to spare. Your teacher may allow up to $5\\,\\text{min}$ in a room with fewer teams."
+    "The table below gives the eight parts of the pitch and Figure 2 shows their times: $30\\,\\text{s}$ each, $240\\,\\text{s}=4\\,\\text{min}$ in all. Choose one sentence that you want the audience to remember, say it in parts 1 and 8, and write it in your notebook. In the room your pitch has at most $4\\,\\text{min}$, so the plan has no time to spare: practise with a timer and cut words if you run over. Your teacher may allow up to $5\\,\\text{min}$ in a room with fewer teams. You may move seconds from one part to another, for example to the demo, if the total stays within the limit."
    ]
+  },
+  {
+   "type": "taulukko",
+   "id": "pitch-table",
+   "title": "The eight parts",
+   "head": [
+    "Part",
+    "What you say",
+    "Where you find it"
+   ],
+   "rows": [
+    [
+     "1. The problem",
+     "Who has a problem, and what it is",
+     "Innovation Canvas (Lesson 11): Problem"
+    ],
+    [
+     "2. The science",
+     "The physics idea that your solution uses, in two or three sentences",
+     "Your article (Lesson 13)"
+    ],
+    [
+     "3. Our prototype",
+     "What you built or simulated, with your demo",
+     "Your prototype or simulation"
+    ],
+    [
+     "4. What we measured",
+     "Readings with units; what is measured and what is a guess",
+     "Your test record and graph"
+    ],
+    [
+     "5. What we improved",
+     "One change and what it did, or did not do",
+     "Before-and-after table (Lesson 12)"
+    ],
+    [
+     "6. Who needs it",
+     "The user and the benefit",
+     "Canvas: User and Solution"
+    ],
+    [
+     "7. Costs and limitations",
+     "What it costs and what your test cannot show",
+     "Canvas: Costs and resources, Limitations"
+    ],
+    [
+     "8. Our next step",
+     "The next thing to test, and the title of your magazine article",
+     "Canvas: Next step"
+    ]
+   ],
+   "caption": "The eight parts of the pitch, what you say in each and where you find it"
   },
   {
    "type": "kuva",
    "id": "fig-pitch",
    "file": "l16-pitch-plan.svg",
    "size": "medium",
-   "alt": "A time axis from 0 to 5 minutes. A bar of five coloured parts, numbered 1 to 5, starts at 0 and ends at 3 minutes 50 seconds, inside a dashed band marked allowed end 3 to 5 minutes. Part 1 user and problem 40 seconds, part 2 solution and demo 60 seconds, part 3 evidence 60 seconds, part 4 cost and benefit 40 seconds, part 5 next step 30 seconds. The total is 230 seconds.",
-   "caption": "Figure 2. A pitch plan drawn to scale: five parts, $230\\,\\text{s}$ in all, ending inside the allowed range of $3\\,\\text{min}$ to $5\\,\\text{min}$ (in a room with four teams the limit is $4\\,\\text{min}$). The times are an example, not a rule for every team. The drawing was made for this course."
+   "alt": "A time axis from 0 to 5 minutes. A bar of eight equal parts of 30 seconds, numbered 1 to 8, starts at 0 and ends at 4 minutes, inside a dashed band marked allowed end 3 to 5 minutes. Part 1 the problem, part 2 the science, part 3 our prototype, part 4 what we measured, part 5 what we improved, part 6 who needs it, part 7 costs and limitations, part 8 our next step. The total is 240 seconds.",
+   "caption": "Figure 2. A pitch plan drawn to scale: eight parts of $30\\,\\text{s}$, $240\\,\\text{s}$ in all, ending inside the allowed range of $3\\,\\text{min}$ to $5\\,\\text{min}$ (in a room with four teams the limit is $4\\,\\text{min}$). The times are an example, not a rule for every team. The drawing was made for this course."
   },
   {
    "type": "teksti",
    "id": "demo",
    "title": "Demo, evidence and answers",
    "text": [
-    "Run the demo once before your turn and keep it inside part 2. Take a backup, a picture or a recording of one good test run. If the demo fails, say what you think happened and show the backup. In part 3 give the mean and the range with units, and say which statements are measured and which are guesses. Never say “faster” without numbers."
+    "Run the demo once before your turn and keep it inside part 3. Take a backup, a picture or a recording of one good test run. If the demo fails, say what you think happened and show the backup. In part 4 give the mean and the range with units, and say which statements are measured and which are guesses. Never say “faster” without numbers."
    ]
   },
   {
@@ -193,7 +246,7 @@
   {
    "type": "taulukko",
    "id": "modes",
-   "title": "Three ways to hold the Summit",
+   "title": "Four ways to hold the Summit",
    "lead": "The Summit is a chance to hear scientific questions that you did not expect. Choose the way with your teacher; the learning goal does not change.",
    "caption": "In every way you present, discuss, ask, give feedback and then think about what collaboration did for your work.",
    "head": [
@@ -215,7 +268,12 @@
     [
      "C · Local, no partner school",
      "Pitch to another room or class in your school, which acts as the international audience. They ask questions and give written feedback.",
-     "An audience that is not your own team. You practice answering questions about work they did not see."
+     "An audience that is not your own team. You practise answering questions about work they did not see."
+    ],
+    [
+     "D · Parallel rooms or gallery walk",
+     "For large groups or several international groups: rooms run at the same time, or half of the teams stand at stations while the others walk round, then they swap. Each half has $14\\,\\text{min}$: two visits of $7\\,\\text{min}$.",
+     "A closer look at the prototype and questions in a small group. Every team presents and every student hears other teams."
     ]
    ]
   },
@@ -266,7 +324,7 @@
     "Essential · Summit round: pitch and questions in your room. Time: $28\\,\\text{min}$.",
     "Essential · Write your feedback for a partner team. Time: $8\\,\\text{min}$.",
     "Recommended · Browse the magazine and write one question. Time: $6\\,\\text{min}$.",
-    "Recommended · Answer the careers questions. Time: $8\\,\\text{min}$."
+    "Recommended · Answer the careers questions and join the closing round. Time: $8\\,\\text{min}$."
    ],
    "lead": "Work · $55\\,\\text{min}$. Your task for this part: show what your team made, with evidence, and learn from the other teams.",
    "ordered": true,
@@ -312,8 +370,13 @@
    "id": "step2",
    "title": "Step 2 · The Summit round",
    "text": [
-    "Time: $28\\,\\text{min}$. Your teacher makes rooms so that every team gets $7\\,\\text{min}$: a pitch of $4\\,\\text{min}$, questions for $2\\,\\text{min}$ and $1\\,\\text{min}$ to change over. A room of four teams takes $28\\,\\text{min}$. When it is not your turn, you are the audience and you fill in the listener card below. On the recorded route, you record your pitch in these $28\\,\\text{min}$ (at most two takes, each at most $4\\,\\text{min}$ of the object and the screen) and send it as your teacher says. In the time that is left you watch a recording of a partner team in steps of about a minute and fill in the card."
+    "Time: $28\\,\\text{min}$. Your teacher makes rooms so that every team gets $7\\,\\text{min}$: a pitch of $4\\,\\text{min}$, questions for $2\\,\\text{min}$ and $1\\,\\text{min}$ to change over. A room of four teams takes $28\\,\\text{min}$, so a group of about $30$ students (about eight teams) needs two rooms at the same time, or a gallery walk. When it is not your turn, you are the audience and you fill in the listener card below. On the recorded route, you record your pitch in these $28\\,\\text{min}$ (at most two takes, each at most $4\\,\\text{min}$ of the object and the screen) and send it as your teacher says. In the time that is left you watch a recording of a partner team in steps of about a minute and fill in the card."
    ]
+  },
+  {
+   "type": "lokirivi",
+   "id": "log-row",
+   "text": "When you get a question about your work, note it and your answer for your final entry."
   },
   {
    "type": "taulukko",
@@ -348,8 +411,24 @@
    "id": "step3",
    "title": "Step 3 · Write your feedback",
    "text": [
-    "Time: $8\\,\\text{min}$. Choose one partner team: the team that you heard, or the team that your teacher names. Write three sentences with the frame: one thing that was clear, one claim you would like to see evidence for and one question. Read your sentences once for kindness: could a person use them to improve? Your teacher sends the feedback through the school's channel. The page sends nothing."
+    "Time: $8\\,\\text{min}$. Choose one partner team: the team that you heard, or the team that your teacher names. Write three sentences with the frame: one thing that was clear, one claim you would like to see evidence for and one question. Read your sentences once for kindness: could a person use them to improve? Your teacher sends the feedback through the school's channel. The page sends nothing.",
+    "Your three sentences do three jobs: they say whether the idea was understandable, they look at the evidence and they help the team to improve."
    ]
+  },
+  {
+   "type": "lista",
+   "id": "recognitions",
+   "title": "Recognitions (optional)",
+   "lead": "If your class wants to, name what teams did well in the closing round (Step 5). This is not a competition: there are no ranks or points, it is not part of any grade, every team can get one, and one title can go to more than one team. Say what you saw that earns it.",
+   "items": [
+    "Best Use of Scientific Evidence",
+    "Most Creative Solution",
+    "Best Engineering Improvement",
+    "Most Promising Application",
+    "Best International Collaboration (with a partner school, or between teams in your own school)",
+    "Best Science Communication"
+   ],
+   "open": false
   },
   {
    "type": "teksti",
@@ -364,7 +443,7 @@
    "id": "step5",
    "title": "Step 5 · Careers: one page of questions",
    "text": [
-    "Time: $8\\,\\text{min}$. This is one page of questions, not a lecture. Answer in your notebook, alone first for $4\\,\\text{min}$, then in pairs for $4\\,\\text{min}$. The page does not say which job or study is right for you."
+    "Time: $8\\,\\text{min}$. This is one page of questions, not a lecture. Answer in your notebook, alone first for $4\\,\\text{min}$, then in pairs for $2\\,\\text{min}$. In the last $2\\,\\text{min}$ everybody comes together for a closing round: each room or group says one thing that it learned from another team, and recognitions are named if you use them. The page does not say which job or study is right for you."
    ]
   },
   {
@@ -466,7 +545,7 @@
    "id": "ex1",
    "title": "Exercise 1 · Level 1",
    "text": [
-    "A team plans its pitch: user and problem $40\\,\\text{s}$, solution and demo $60\\,\\text{s}$, evidence $60\\,\\text{s}$, cost and benefit $40\\,\\text{s}$, next step $30\\,\\text{s}$. (a) How long is the pitch in all? (b) Is the end between $3\\,\\text{min}$ and $5\\,\\text{min}$? (c) Lesson 11 used about $120$ words in $60\\,\\text{s}$ as a rule of thumb. How many words fit in the $40\\,\\text{s}$ of part 1?"
+    "A team plans its pitch: eight parts of $30\\,\\text{s}$ each, as in Figure 2. (a) How long is the pitch in all? (b) Is the end between $3\\,\\text{min}$ and $5\\,\\text{min}$, and does it fit a room limit of $4\\,\\text{min}$? (c) Lesson 11 used about $120$ words in $60\\,\\text{s}$ as a rule of thumb. How many words fit in the $30\\,\\text{s}$ of one part?"
    ],
    "lead": "All six exercises are optional practice after class. Write your work in your notebook, symbols first and then numbers with units. Open a solution only after you have tried."
   },
@@ -478,19 +557,19 @@
     {
      "type": "teksti",
      "text": [
-      "Given: five parts in seconds. Asked: the total, whether it is in the range, and the words in $40\\,\\text{s}$ at $120$ words per $60\\,\\text{s}$ (a rule of thumb of this course, not a measured value).",
-      "Principle: add the times; compare with the limits $180\\,\\text{s}$ and $300\\,\\text{s}$; the number of words is the rate times the time.",
+      "Given: eight parts of $30\\,\\text{s}$. Asked: the total, whether it is in the range and the room limit, and the words in $30\\,\\text{s}$ at $120$ words per $60\\,\\text{s}$ (a rule of thumb of this course, not a measured value).",
+      "Principle: multiply the number of parts by the time of one part; compare with the limits $180\\,\\text{s}$, $240\\,\\text{s}$ and $300\\,\\text{s}$; the number of words is the rate times the time.",
       "(a) The total time:"
      ]
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}t&=t_1+t_2+t_3+t_4+t_5\\\\&=40\\,\\text{s}+60\\,\\text{s}+60\\,\\text{s}+40\\,\\text{s}+30\\,\\text{s}\\\\&=230\\,\\text{s}=3\\,\\text{min}\\,50\\,\\text{s}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}t&=8\\cdot30\\,\\text{s}\\\\&=240\\,\\text{s}=4\\,\\text{min}\\end{aligned}$$"
     },
     {
      "type": "teksti",
      "text": [
-      "(b) Yes: $180\\,\\text{s}<230\\,\\text{s}<300\\,\\text{s}$, with $70\\,\\text{s}$ to spare."
+      "(b) Yes: $180\\,\\text{s}<240\\,\\text{s}<300\\,\\text{s}$. It also fits the room limit of $4\\,\\text{min}=240\\,\\text{s}$ exactly, with no time to spare."
      ]
     },
     {
@@ -501,12 +580,12 @@
     },
     {
      "type": "kappale",
-     "text": "$$\\begin{aligned}N&=\\frac{120\\ \\text{words}}{60\\,\\text{s}}\\cdot40\\,\\text{s}\\\\&=80\\ \\text{words}\\end{aligned}$$"
+     "text": "$$\\begin{aligned}N&=\\frac{120\\ \\text{words}}{60\\,\\text{s}}\\cdot30\\,\\text{s}\\\\&=60\\ \\text{words}\\end{aligned}$$"
     },
     {
      "type": "teksti",
      "text": [
-      "Answer: (a) $230\\,\\text{s}$; (b) yes; (c) about $80$ words. Check: $2$ words per second for $40\\,\\text{s}$ is $80$ words, and a short part needs a short text."
+      "Answer: (a) $240\\,\\text{s}$; (b) yes, and it just fits the room limit; (c) about $60$ words. Check: $2$ words per second for $30\\,\\text{s}$ is $60$ words, and a short part needs a short text."
      ]
     }
    ]
@@ -674,7 +753,7 @@
    "title": "Wrap-up: final Mission Log entry",
    "items": [
     "What did we show at the Summit, and what was our best evidence? Two sentences, with a number and a unit.",
-    "What did we learn about our own work from the questions and the feedback? One or two sentences.",
+    "What did we learn about our own work from the questions and the feedback, and what did we learn from another team? Two sentences.",
     "What skill of the course will I keep using, and what is my next step? Two sentences."
    ],
    "lead": "Time: $5\\,\\text{min}$, then the self-check ($2\\,\\text{min}$) and the check yourself ($3\\,\\text{min}$). Write your entry in your notebook. Keep it with your documents. Nothing on this page saves or sends what you write.",
@@ -816,6 +895,7 @@
    "blocks": [
     "vocabulary",
     "pitch-parts",
+    "pitch-table",
     "fig-pitch",
     "demo",
     "questions",
@@ -833,8 +913,10 @@
     "safety",
     "step1",
     "step2",
+    "log-row",
     "listener",
     "step3",
+    "recognitions",
     "step4",
     "step5",
     "careers",

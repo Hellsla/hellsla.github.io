@@ -76,7 +76,7 @@ v = g\,t
 
 missä $v$ on nopeus alaspäin ($\text{m/s}$), $g = 9{,}81\,\text{m/s}^2$ on putoamiskiihtyvyys ja $t$ on aika pudotuksen alusta ($\text{s}$). Kaava on lineaarinen malli $v = kt$, jossa kulmakerroin $k$ on $g$. Kaava pätee, kun ilmanvastusta ei ole.
 
-<svg data-fig="vt-graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="(t,v)-kuvaaja mittakaavassa: vapaasti putoavan kappaleen nopeus on suora, joka alkaa origosta. Pisteet ovat 9,81 m/s hetkellä 1,0 s, 19,6 m/s hetkellä 2,0 s, 29,4 m/s hetkellä 3,0 s ja 39,2 m/s hetkellä 4,0 s. Hetkien 1,0 s ja 3,0 s välillä aika kasvaa 2,0 s. Nopeus kasvaa 19,6 m/s. Suoran kulmakerroin on siis 9,81 m/s². Se on putoamiskiihtyvyys g." style="max-width:100%;font-size:24px">
+<svg data-fig="vt-graph" data-style="house" viewBox="0 0 600 360" role="img" aria-label="(t,v)-kuvaaja mittakaavassa: vapaasti putoavan kappaleen nopeus on suora, joka alkaa origosta. Pisteet ovat 9,81 m/s hetkellä 1,0 s, 19,6 m/s hetkellä 2,0 s, 29,4 m/s hetkellä 3,0 s ja 39,2 m/s hetkellä 4,0 s. Hetkien 1,0 s ja 3,0 s välillä aika kasvaa 2,0 s. Nopeus kasvaa 19,6 m/s. Suoran kulmakerroin on siis noin 9,8 m/s². Se on putoamiskiihtyvyys g." style="max-width:100%;font-size:24px">
   <line x1="184.5" y1="304" x2="184.5" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="277.5" y1="304" x2="277.5" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
   <line x1="370" y1="304" x2="370" y2="70" stroke="#e7e2d7" stroke-width="1" stroke-linecap="butt"/>
@@ -120,7 +120,7 @@ missä $v$ on nopeus alaspäin ($\text{m/s}$), $g = 9{,}81\,\text{m/s}^2$ on put
   <foreignObject x="382" y="185" width="145" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\Delta v = 19{,}6\,\text{m/s}$</div></foreignObject>
   <foreignObject x="477.5" y="106" width="70" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px;color:#1971c2">$v = g\,t$</div></foreignObject>
   <foreignObject x="120" y="78" width="245" height="58" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$g = \dfrac{\Delta v}{\Delta t} = \dfrac{19{,}6\,\text{m/s}}{2{,}0\,\text{s}}$</div></foreignObject>
-  <foreignObject x="146" y="148.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$= 9{,}81\,\text{m/s}^2$</div></foreignObject>
+  <foreignObject x="146" y="148.5" width="120" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:flex-start;height:100%;font-size:24px">$\approx 9{,}8\,\text{m/s}^2$</div></foreignObject>
 </svg>
 
 Putoavan kappaleen $(t, v)$-kuvaaja on siis origon kautta kulkeva nouseva suora. Suoran kulmakerroin $\tfrac{\Delta v}{\Delta t}$ on putoamiskiihtyvyys. Voit siis lukea $g$:n kuvaajasta kahdesta pisteestä, jotka ovat kaukana toisistaan. Kiihtyvyys on vakio, joten mille tahansa aikavälille pätee $\Delta v = g\,\Delta t$. Alaspäin liikkuvan kappaleen nopeus kasvaa sekunnissa $9{,}81\,\text{m/s}$ myös silloin, kun kappale ei lähtenyt levosta.

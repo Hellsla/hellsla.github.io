@@ -173,7 +173,7 @@ Väite, että kenttä olisi yhtä voimakas, olisi totta vain, jos viivat olisiva
 **Järkevyys:** Tarkistus: $$\begin{aligned} &3000\,\text{V} : 0{,}0075\,\text{m} \\ &= 4{,}0 \cdot 10^{5}\,\text{V/m} \end{aligned}$$, joka on annettu kenttä. Voimakas kenttä saadaan siis pienellä jännitteellä vain, kun levyt ovat lähellä toisiaan: etäisyys on alle senttimetri.
 
 ## fy6-11-L2-05
-**Annettu:** esimerkkiaineisto: testivaraus $q = 5{,}0\,\text{nC}$ ja voimat $F$ etäisyyksillä $d = 2{,}0\,\text{cm}$, $3{,}0\,\text{cm}$, $4{,}0\,\text{cm}$, $5{,}0\,\text{cm}$, $6{,}0\,\text{cm}$ ja $8{,}0\,\text{cm}$; jännite pidetään vakiona
+**Annettu:** Esimerkkiaineisto: testivaraus $q = 5{,}0\,\text{nC}$ ja voimat $F$ etäisyyksillä $d = 2{,}0\,\text{cm}$, $3{,}0\,\text{cm}$, $4{,}0\,\text{cm}$, $5{,}0\,\text{cm}$, $6{,}0\,\text{cm}$ ja $8{,}0\,\text{cm}$; jännite pidetään vakiona
 **Kysytty:** a) $E$ jokaisella etäisyydellä, b) tulo $E \cdot d$ ja sen keskiarvo, c) mitä tulos osoittaa; vastauslaatikkoon keskiarvo voltteina
 **Periaate:** Testivarauksen mittaama kenttä on $E = F : q$. Jos $E = U : d$ ja $U$ on vakio, tulon $E \cdot d$ pitää olla kaikilla etäisyyksillä sama ja yhtä suuri kuin jännite. Mittauksessa tulot vaihtelevat hieman satunnaisvaihtelun takia.
 **Kaava:** $E = \dfrac{F}{q}$ ja $U = E \cdot d$
@@ -193,7 +193,7 @@ Väite, että kenttä olisi yhtä voimakas, olisi totta vain, jos viivat olisiva
 **Järkevyys:** Opiskelijan voima $0{,}48\,\text{mN}$ on nelinkertainen oikeaan nähden, koska hän jakoi jännitteen nelinkertaa lyhyemmällä matkalla ($6{,}0\,\text{cm} : 1{,}5\,\text{cm} = 4$). Oikea voima on sama kaikkialla levyjen välissä, myös pallon ollessa levyn vieressä.
 
 ## fy6-11-L2-07
-**Annettu:** esimerkkiaineisto: levyjen etäisyys $d = 2{,}0\,\text{cm}$, jännite $U = 600\,\text{V}$, testivaraus $q = 2{,}0\,\text{nC}$, voimat $F = 60{,}2$; $59{,}8$; $59{,}5$; $59{,}0$; $58{,}0$ ja $33{,}0\,\mu\text{N}$ etäisyyksillä $x = 0$; $2{,}0$; $4{,}0$; $6{,}0$; $8{,}0$ ja $10{,}0\,\text{cm}$ keskikohdasta
+**Annettu:** Esimerkkiaineisto: levyjen etäisyys $d = 2{,}0\,\text{cm}$, jännite $U = 600\,\text{V}$, testivaraus $q = 2{,}0\,\text{nC}$, voimat $F = 60{,}2$; $59{,}8$; $59{,}5$; $59{,}0$; $58{,}0$ ja $33{,}0\,\mu\text{N}$ etäisyyksillä $x = 0$; $2{,}0$; $4{,}0$; $6{,}0$; $8{,}0$ ja $10{,}0\,\text{cm}$ keskikohdasta
 **Kysytty:** a) $E$ jokaisessa pisteessä, b) homogeeniset pisteet (poikkeama alle $3\,\%$), c) niiden $E$:n keskiarvo ja vertaus arvoon $U : d$
 **Periaate:** Testivarauksen kokema voima on $F = qE$, joten $E = F : q$ kertoo kentän kussakin pisteessä. Kenttä on homogeeninen alueella, jossa $E$ on vakio. Levyjen reunoilla ja ulkopuolella kenttä heikkenee, joten homogeenisuus täytyy tarkistaa mittaamalla eri kohdissa.
 **Kaava:** $E = \dfrac{F}{q}$, poikkeama $= \dfrac{E_0 - E}{E_0}$ ja vertailuarvo $E = \dfrac{U}{d}$
@@ -234,7 +234,7 @@ Kuviossa D paino puuttuu, vaikka se on noin puolet sähköisestä voimasta.
 Elektronin paino voidaan jättää huomiotta, mutta pölyhiukkasen ei.
 
 ## fy6-11-L3-04
-**Annettu:** esimerkkiaineisto: levyjen etäisyys $d = 8{,}0\,\text{mm}$, positiivinen levy ylempänä, $g = 9{,}81\,\text{m/s}^2$; pisaroiden massat $3{,}8$; $4{,}6$; $3{,}2$; $5{,}1$ ja $4{,}2 \cdot 10^{-15}\,\text{kg}$ sekä leijumisjännitteet $931\,\text{V}$, $746\,\text{V}$, $1580\,\text{V}$, $627\,\text{V}$ ja $683\,\text{V}$
+**Annettu:** Esimerkkiaineisto: levyjen etäisyys $d = 8{,}0\,\text{mm}$, positiivinen levy ylempänä, $g = 9{,}81\,\text{m/s}^2$; pisaroiden massat $3{,}8$; $4{,}6$; $3{,}2$; $5{,}1$ ja $4{,}2 \cdot 10^{-15}\,\text{kg}$ sekä leijumisjännitteet $931\,\text{V}$, $746\,\text{V}$, $1580\,\text{V}$, $627\,\text{V}$ ja $683\,\text{V}$
 **Kysytty:** a) pisaroiden varaukset ja merkki, b) alkeisvarausten lukumäärät ja alkeisvarauksen arvio, c) vertaus kirjallisuusarvoon, d) ilmanpuhdistimen toiminta; vastauslaatikkoon alkeisvarauksen arvio coulombeina
 **Periaate:** Leijuva pisara on levossa, joten sähköinen voima $qE$ ja paino $mg$ ovat yhtä suuret. Levyjen välinen kenttä on homogeeninen, $E = U : d$. Siis $qU : d = mg$. Kaikki varaukset ovat saman askeleen kokonaislukukertoja. Pienimmän varauksen oletetaan olevan yksi askel, jos muiden suhteet siihen ovat kokonaislukuja.
 **Kaava:** $$\begin{aligned} F &= G \\ qE &= mg \\ E &= \dfrac{U}{d} \\ q &= \dfrac{mgd}{U} \end{aligned}$$

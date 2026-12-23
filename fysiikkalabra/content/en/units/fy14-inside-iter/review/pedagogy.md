@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: b501361005d1dd83
+CONTENT-HASH: 2cebd03595221588
 
 ## Blocking
 None.
 
 ## Polish
-- The new Q sentence is clear and guards against a real confusion (Q = 17.6 MeV per reaction versus Q = ratio of powers). It names the chapter as the earlier use, which a student who skipped it cannot check; the sentence explains itself, so this is fine. Could say "an earlier chapter" if wanted.
-- Prior lines 1 and 3 (D-T energy split; why seven Members) still cite chapters without "go further". The 17.6 and 3.5 MeV are restated in the unit text, so independence holds; line 3 depends on the chapter only if the unit does not explain it, which was not part of this diff.
+None.
 
 ## Checked
-- Diff: Q sentence (ratio of two powers of the whole plasma versus energy of one reaction) is accurate and understandable at FY1-FY2 level.
-- Reworded magnetic prior line is self-contained (force on moving charges, hence a field can hold a plasma); chapter is optional.
+- Diff against origin/main: reflection line in check-explain only. Answerable from the chapter (tritium breeding, long operation, materials, cost); clear English. It asks for a different requirement from the one in the answer above, so it is not a repeat.
+- Delta review since f811d9ee: "your notes" became "your notebook" in the reflection line of one Tarkista prompt. The word is natural in context and matches the task; no new finding. No captures needed.
+- Delta f811d9ee..HEAD (inquiry.json, unit.md, unit.json, teacher.md, iter.json): the "about 80 % cooling water and cryogenics" share and "mostly for cooling water and cryogenics" are removed in all places. The power-demand figures, the feedback and the comparison with 170 MW still make the point; the model answer still names cooling, cryogenics and pumps as costs, without a share. No activity depended on the share; nothing disclosed early. English clear.
+- Delta 42feddc1..HEAD: the magnets are 'at about -269 °C' in the opening text; correct and clear, nothing disclosed.

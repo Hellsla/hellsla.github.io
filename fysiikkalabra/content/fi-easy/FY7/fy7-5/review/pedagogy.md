@@ -1,18 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 91d684009e24aaae
+CONTENT-HASH: 2b474d91810c3150
+
 ## Blocking
 (none)
+
 ## Polish
-- inquiry.json (ennuste-sisalla, option 3 feedback) — "käämin alueelle tulee yhtä paljon kenttää kuin sieltä lähtee" is vague; write "käämin läpi kulkeva vuo $BA$ pysyy samana, koska pinta-ala ja kenttä eivät muutu".
-- inquiry.json tarkistus-2 hint 1 — "Mikä kohdistuu tangon elektroneihin" lacks the noun; write "Mikä voima kohdistuu tangon elektroneihin?".
-- exit-ticket.json q2 — "Se kääntyy tasaisesti kaartuen huippuunsa" is odd for easy Finnish; write "Se kaartuu tasaisesti huippuunsa hetkellä $t_1$ ja alkaa sitten pienentyä."
-- lesson.md — the "Kaava" section still carries a long term-heavy paragraph on average, instantaneous value, sign and magnitude; for the easy version split it into short sentences or bullets (the second paragraph already was).
+- lang/fi-easy.json `sims.fy7-5.selite` — at 18 words the legend is folded into "Mallin oletukset ja selitys", beside the separate "Mallin oletukset" box — shorten to "Ristit: kenttä paperiin päin. Nuoli: nopeus. Tummempi vihreä: vuo."
+- inquiry.json `ennuste-sisalla`, `simulaatio` — "magneettivuo" is used before Teoria explains it, and only the correct option names it — add to the sim lead: "Magneettivuo $\Phi$ kertoo, kuinka paljon magneettikenttää kulkee käämin läpi."
+- inquiry.json `tarkistus-2` — the page shows "Laskutehtävä: Laske: liikkuva tanko"; title "2. Liikkuva tanko". Hint 1: "Mikä voima kohdistuu tangon elektroneihin, kun tanko liikkuu kentässä?"
+- inquiry.json `ennuste-sisalla` feedback — "käämin alueelle tulee yhtä paljon kenttää kuin sieltä lähtee" is vague — "Käämin läpi kulkeva vuo pysyy samana, koska kenttä ja kentässä oleva pinta-ala eivät muutu."
+- exit-ticket.json q2 — "Se kääntyy tasaisesti kaartuen huippuunsa" — "Vuo kasvaa, saavuttaa suurimman arvonsa hetkellä $t_1$ ja alkaa sitten pienentyä. Kuvaaja on huipussa pyöreä."
+
 ## Checked
-- fi-easy text read line by line (hook, retrieval, predictions, sim texts, experiments, conclusion, reflect, errors, transfer, checks, exit): short sentences, same physics and numbers as fi, terms per glossary.
-- Predictions refutable by koe-1 (min 2); misconception feedback repairs, not only restates.
-- Locked and varied parameters right; e·Δt step guided by the intro.
-- Example in seven stages; hint ladders and mistake feedback in siirto and tarkistus-2 concrete.
-- Sim drawing change: captures at 390 and 1280 px show clear graphs, field crosses legible, no new clutter; koe-1 capture at 390 px shows "(vakio)" on locked slider.
-- Figures legible at 390; graph figure comes after the predictions.
-- Workload one lesson; slot goals only.
-- Note: packet says check_lesson.py "has not been run"; I did not repeat deterministic checks.
+- Selkeä suomi lesson, inquiry and exit ticket read: same path, physics and numbers as the Finnish.
+- Both predictions can be refuted by Koe 1; feedback repairs the misconception.
+- Experiments lock the other variables.
+- Worked example staged in seven steps.
+- Figures, graphs and the redrawn simulation legible at 390 px.
+- Workload fits one lesson.

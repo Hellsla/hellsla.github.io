@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: a8cd92824eb0a28b
+CONTENT-HASH: fba83b8dd91c400c
 
 ## Blocking
 None.
@@ -22,3 +22,4 @@ None.
 - Rubrics are observable, with propagated errors allowed. Solutions follow the 7-step form, symbols first, with real "Common mistakes". The numbers match answers.py (k2 0.189 A and 2.6 V, k3 13.5 and 0.8 mA, k4 40.2 km/s, k5 255 s, k6 25 nC, k7 97.7 A and 6400 A).
 - The English is clear and consistent with the course terms.
 - Hash checked at the start and at the end: a8cd92824eb0a28b.
+- Delta (B 536) from a8cd92824eb0a28b; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.

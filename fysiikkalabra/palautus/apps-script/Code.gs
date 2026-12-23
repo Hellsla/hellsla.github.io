@@ -814,7 +814,7 @@ function rlClass_(m) {
         if (numeric && v.numbers[t.id] !== undefined) {
           var j = judge(v.numbers[t.id], numeric.answer, numeric.tol, numeric.unit, numeric.step, numeric.exact);
           num.answered++;
-          if (!j) num.unread++;
+          if (!j || j.state === 'hint') num.unread++;
           else if (j.state === 'ok') num.ok++;
           else if (j.state === 'close') num.close++;
           else { num.wrong++; if (j.mistake && num.mistakes[j.mistake] !== undefined) num.mistakes[j.mistake]++; }

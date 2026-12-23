@@ -34,7 +34,7 @@
           "feedback": "Lukuina arvot ovat samat, mutta mittaustuloksina eivät. Tulos $2{,}4\\,\\text{s}$ kertoo, että lukema on luettu kymmenesosina. Tulos $2{,}40\\,\\text{s}$ kertoo, että kello näyttää sadasosat. Loppunollaa ei siis saa jättää pois. Lukeman tarkkuus ei silti ole sadasosa, kun aika otetaan käsin."
         },
         {
-          "text": "Kuula vierii täsmälleen 2,40 sekuntia eikä yhtään enempää.",
+          "text": "Kuula vierii täsmälleen $2{,}40\\,\\text{s}$ eikä yhtään enempää.",
           "feedback": "Mittaustulos ei kerro täsmällistä arvoa. Merkitsevien numeroiden määrä kertoo, mihin asti tulokseen voi luottaa. Se ei kerro, että oikea arvo olisi juuri tuo."
         },
         {
@@ -159,9 +159,9 @@
         "prompt": "Mitä taulukko osoittaa, kun $n$ kasvaa?",
         "choices": [
           {
-            "text": "Keskiarvon ero oikeaan aikaan pienenee. Vaihteluvälin puolikas ei pienene kohti nollaa vaan asettuu noin $0{,}25\\,\\text{s}$:iin. Rivillä $n = 1$ se on nolla, koska tuloksia on vain yksi.",
+            "text": "Keskiarvon ero oikeaan aikaan pienenee. Vaihteluvälin puolikas pysyy noin $0{,}25\\,\\text{s}$:ssa.",
             "correct": true,
-            "feedback": "Oikein. Rivillä $n = 1$ keskiarvo on yksittäinen tulos, ja ero oikeaan on $-0{,}22\\,\\text{s}$. Rivillä $n = 40$ ero on alle $0{,}01\\,\\text{s}$. Vaihteluvälin puolikas pysyy noin $0{,}25\\,\\text{s}$:ssa, koska yksittäiset mittaukset heittelevät yhä."
+            "feedback": "Oikein. Rivillä $n = 1$ keskiarvo on yksittäinen tulos, ja ero oikeaan on $-0{,}22\\,\\text{s}$. Rivillä $n = 40$ ero on alle $0{,}01\\,\\text{s}$. Vaihteluvälin puolikas pysyy noin $0{,}25\\,\\text{s}$:ssa, koska yksittäiset mittaukset heittelevät yhä. Rivillä $n = 1$ se on nolla, koska tuloksia on vain yksi."
           },
           {
             "text": "Sekä keskiarvon ero että vaihteluvälin puolikas pienenevät kohti nollaa.",
@@ -219,7 +219,7 @@
         "hints": [
           "Mittausvirhe on tuloksen ja oikean arvon erotus. Tässä tulos on keskiarvo.",
           "Erotus on $\\bar{t} - T$, missä $\\bar{t}$ on rivin $n = 40$ keskiarvo.",
-          "Jos keskiarvo on $2{,}70\\,\\text{s}$, erotus on $2{,}70\\,\\text{s} - 2{,}40\\,\\text{s}$."
+          "Vähennä taulukkosi rivin $n = 40$ keskiarvosta oikea aika $2{,}40\\,\\text{s}$."
         ],
         "mistakes": [
           {
@@ -280,7 +280,7 @@
         "hints": [
           "Lue taulukosta vaihteluvälin puolikas kummallakin satunnaisvirheen arvolla.",
           "Ota vaihteluvälin puolikas, joka saatiin suuremmalla satunnaisvirheellä. Jaa se puolikkaalla, joka saatiin pienemmällä satunnaisvirheellä.",
-          "Riveiltä $\\dfrac{0{,}525\\,\\text{s}}{0{,}085\\,\\text{s}}$."
+          "Jaa rivin $0{,}30\\,\\text{s}$ vaihteluvälin puolikas rivin $0{,}05\\,\\text{s}$ puolikkaalla. Molemmat luvut ovat omassa taulukossasi."
         ],
         "mistakes": [
           {

@@ -296,7 +296,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Names a source of error and deduces its direction correctly (a source with the wrong direction earns at most 1 p): the points are below the model $\\tfrac{hf}{e}$ (the line crosses the vertical axis at about $-0.1\\,\\text{V}$). For example, the spectrum of an LED is wide and the band gap is smaller than the photon energy at the peak; the effect on the slope must be justified, since an error that changes with the colour can change the slope as well."
+       "detail": "Names a source of error and deduces its direction correctly (a source with the wrong direction earns at most 1 p): the points are below the model $\\tfrac{hf}{e}$ (the line crosses the vertical axis at about $-0.1\\,\\text{V}$). For example, the spectrum of an LED is wide and the energy gap is smaller than the photon energy at the peak; the effect on the slope must be justified, since an error that changes with the colour can change the slope as well."
       }
      ]
     }
@@ -724,7 +724,7 @@
    "id": "fy8-k6",
    "title": "A lead shield for a gamma source",
    "source": "example",
-   "source_note": "The measurement results and the dose rate of the source have been made up as an example; the annual dose limit for the public is $1\\,\\text{mSv}$ (Radiation Act 859/2018).",
+   "source_note": "The measurement results and the dose rate of the source have been made up as an example; the annual dose limit for the public is $1\\,\\text{mSv}$ (Government Decree 1034/2018, section 14).",
    "text": "A research laboratory installs a gamma source in a basement room. In the next room, $3.0\\,\\text{m}$ from the source, employees stay $2000\\,\\text{h}$ a year; their annual dose from the source must not exceed the dose limit for the public, $1\\,\\text{mSv}$. The dose rate of the source without a shield is $160\\,\\mu\\text{Sv/h}$ at a distance of $1.0\\,\\text{m}$. A lead plate is to be placed in front of the source. To measure the effect of lead, lead plates of different thicknesses were placed between the source and a Geiger counter, and the counter measured the pulse rate $R$, each measurement lasting $100\\,\\text{s}$. The background pulse rate, $0.8\\,\\text{s}^{-1}$, was also measured without the source, likewise for $100\\,\\text{s}$. The measurements:\n\n| $d\\ (\\text{mm})$ | $0$ | $3$ | $6$ | $9$ | $12$ | $18$ | $24$ |\n|---|---|---|---|---|---|---|---|\n| $R\\ (\\text{s}^{-1})$ | $120.9$ | $85.7$ | $61.3$ | $43.2$ | $31.4$ | $16.0$ | $8.7$ |",
    "parts": [
     {
@@ -790,7 +790,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Use the graph to determine the attenuation coefficient and the half-value thickness of lead.",
+     "text": "Use the graph to determine the attenuation coefficient $\\mu$ and the half-value thickness of lead. The attenuation coefficient $\\mu$ is the constant of the attenuation law written for the net pulse rate (chapter *Ionising radiation and the body*).",
      "answer": [
       {
        "name": "mu",
@@ -846,7 +846,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$\\dot{H} = \\dot{H}_0 e^{-\\mu d}$, from which $d = \\tfrac{1}{\\mu}\\ln\\tfrac{\\dot{H}_0}{\\dot{H}}$."
+       "detail": "$\\dot{H} = \\tfrac{\\dot{H}_0}{9} e^{-\\mu d}$, from which $d = \\tfrac{1}{\\mu}\\ln\\tfrac{\\dot{H}_0/9}{\\dot{H}}$."
       },
       {
        "key": "calculation",
@@ -1048,7 +1048,7 @@
      "id": "e",
      "kind": "word",
      "points": 4,
-     "text": "Instead of fluorine-18 the hospital could use carbon-11, whose half-life is $20.4\\,\\text{min}$. Estimate which tracer is better suited when the cyclotron is three hours away. Justify with a calculation using the transport ($3.0\\,\\text{h}$) and the whole production–injection time ($4.5\\,\\text{h}$).",
+     "text": "Instead of fluorine-18 the hospital could use carbon-11, whose half-life is $20.4\\,\\text{min}$. Estimate which tracer is better suited when the cyclotron is three hours away. Justify with a calculation using the transport ($3.0\\,\\text{h}$) and the whole production–injection time ($4.5\\,\\text{h}$). Also state one assumption you make.",
      "criteria": [
       {
        "text": "Compares the fraction remaining after $3.0\\,\\text{h}$: fluorine-18 about $0.32$, carbon-11 about $0.002$ ($0.5^{180/20.4}$).",

@@ -1,7 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: 828f14b73a8d0998
-SCOPE: delta (Stop and think boxes only, git diff origin/main)
+CONTENT-HASH: 8a40c16d69a40b5e
 
-1. Blocking: none
-   All boxes otherwise render cleanly: no overflow at 390 or 1280 px, answer opens inside the box, math renders (no raw $ or \n), consistent look and spacing.
-2. Checked: preview/en/fy14-plasma.html, every Stop and think box with all details open, clipped context captures at 390 px and 1280 px (page overflow test, no overflow). Built with scripts/screenshot.py (review/shots/ contact sheets generated).
+## Blocking
+- none
+
+## Polish
+- none
+
+## Checked
+- Delta since the previous PASS: one word in the last task's prompt, "your notes" to "your notebook" (git diff, confirmed as the only content change).
+- Capture opened: stage-tarkista-390-3 (taken before the word change, so it shows the position and layout, not the new word).
+- The new word renders from plain text with no layout effect; unchanged content not re-judged.
+
+## Scores
+illustrations 4 (not re-judged) · typography 5 · English 4 · accessibility 4

@@ -1,5 +1,6 @@
 VERDICT: PASS
-CONTENT-HASH: a428fc6abaefe6a4
+CONTENT-HASH: 5d7c13396d5778dd
+SCOPE: delta numbers,teacher-figure from a428fc6abaefe6a4 base 9a71a93
 
 ## Blocking
 
@@ -21,3 +22,4 @@ CONTENT-HASH: a428fc6abaefe6a4
 - Misconception-based distractors: `tarkistus-1` and `siirto` (37.5, 25, 50, 750). The explain criteria are observable and match the prompts.
 - The exit ticket tests the core ideas: gray against sievert, and the three protections.
 - The Finnish wording and the exercise set were not judged (the lesson is the English edition; the exercises are reviewed apart).
+- Delta (B 536) from a428fc6abaefe6a4; earlier checks stand. Dose-limit source now Government Decree 1034/2018, sections 13 and 14: one inline citation, no layout effect.

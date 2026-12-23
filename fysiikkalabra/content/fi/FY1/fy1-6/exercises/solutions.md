@@ -91,14 +91,14 @@
 **Järkevyys:** Tulos on lähellä taulukkoarvoa $9{,}81\,\text{m/s}^2$. Laskemalla ensimmäisestä mittauksesta pelkällä jakolaskulla $\dfrac{9{,}7\,\text{m/s}}{1{,}0\,\text{s}} = 9{,}7\,\text{m/s}^2$ ja toisesta $\dfrac{29{,}3\,\text{m/s}}{3{,}0\,\text{s}} = 9{,}8\,\text{m/s}^2$ saadaan lähes sama, joten mittaukset sopivat suoraan origon kautta.
 
 ## fy1-6-L3-01
-**Annettu:** kaksi palloa tyhjiössä, massat $m_1 = 0{,}50\,\text{kg}$ ja $m_2 = 4{,}0\,\text{kg}$, molemmat lähtevät levosta, $t = 1{,}5\,\text{s}$
-**Kysytty:** nopeuksien suhde $\dfrac{v_2}{v_1}$ (ei yksikköä)
-**Periaate:** Tyhjiössä ei ole ilmanvastusta, joten kumpikin pallo on vapaassa pudotuksessa. Putoamiskiihtyvyys $g$ on kaikille kappaleille sama massasta riippumatta, joten kummankin nopeus on $g\,t$.
-**Kaava:** $$\begin{aligned} v_1 &= g\,t \\ v_2 &= g\,t \\ \dfrac{v_2}{v_1} &= \dfrac{g\,t}{g\,t} \\ &= 1 \end{aligned}$$
+**Annettu:** kaksi palloa tyhjiössä, massat $0{,}50\,\text{kg}$ ja $4{,}0\,\text{kg}$, molemmat lähtevät levosta; raskaampi lähtee $0{,}50\,\text{s}$ kevyemmän jälkeen ja on pudonnut $t_2 = 1{,}5\,\text{s}$
+**Kysytty:** nopeuksien ero $\Delta v = v_1 - v_2$ yksikössä $\text{m/s}$ (kevyempi $v_1$, raskaampi $v_2$) ja se, muuttuuko ero
+**Periaate:** Tyhjiössä ei ole ilmanvastusta, joten kumpikin pallo on vapaassa pudotuksessa. Putoamiskiihtyvyys $g$ on massasta riippumaton, joten kummankin nopeus on $g$ kertaa pallon oma putoamisaika. Kevyempi pallo on pudonnut $0{,}50\,\text{s}$ kauemmin: $t_1 = 2{,}0\,\text{s}$.
+**Kaava:** $$\begin{aligned} \Delta v &= v_1 - v_2 \\ &= g\,t_1 - g\,t_2 \\ &= g\,(t_1 - t_2) \end{aligned}$$
 **Muunnokset:** Ajat ovat sekunteina, ja massoja ei tarvita laskussa. Muunnoksia ei tarvita.
-**Sijoitus:** $v_1 = v_2 = 9{,}81\,\text{m/s}^2 \cdot 1{,}5\,\text{s} = 14{,}715\,\text{m/s}$, joten $\dfrac{v_2}{v_1} = \dfrac{14{,}715\,\text{m/s}}{14{,}715\,\text{m/s}} = 1{,}0$
-**Vastaus:** $1{,}0$ eli nopeudet ovat yhtä suuret. Suhde on tarkalleen yksi, koska kummankin pallon nopeus on $g\,t$ eikä massa esiinny kaavassa. Siksi tulos ei riipu ajan $1{,}5\,\text{s}$ tarkkuudesta.
-**Järkevyys:** Jos raskaampi putoaisi nopeammin, massan pitäisi näkyä kaavassa, mutta kaavassa $v = g\,t$ ei ole massaa. Tämä vastaa Kuussa tehtyä vasara–höyhen-koetta, jossa kappaleet osuivat maahan yhtä aikaa.
+**Sijoitus:** $v_1 = 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} = 19{,}62\,\text{m/s}$ ja $v_2 = 9{,}81\,\text{m/s}^2 \cdot 1{,}5\,\text{s} = 14{,}715\,\text{m/s}$, joten $\Delta v = 4{,}905\,\text{m/s}$
+**Vastaus:** $4{,}9\,\text{m/s}$, kaksi merkitsevää numeroa. Ero ei muutu pudotuksen jatkuessa: $t_1 - t_2$ on aina $0{,}50\,\text{s}$, joten $\Delta v = g \cdot 0{,}50\,\text{s}$.
+**Järkevyys:** Kumpikin nopeus kasvaa joka sekunti yhtä paljon, joten ero säilyy sellaisena, joka se oli raskaamman lähtiessä: $9{,}81\,\text{m/s}^2 \cdot 0{,}50\,\text{s} \approx 4{,}9\,\text{m/s}$. Massa ei esiinny kaavassa.
 
 ## fy1-6-L3-02
 **Annettu:** planeetalla ei ole ilmakehää, kivi lähtee levosta, $v_1 = 14{,}8\,\text{m/s}$ hetkellä $t_1 = 4{,}0\,\text{s}$, haluttu nopeus $v_2 = 30{,}0\,\text{m/s}$
@@ -209,14 +209,14 @@ $$\begin{aligned} \text{vaje} &= \dfrac{2{,}434\,\text{m/s}}{3{,}924\,\text{m/s}
 **Mallivastaus:** Kevyemmän pallon nopeus on sama kuin raskaamman eli $19{,}6\,\text{m/s}$, koska $$\begin{aligned} v &= g\,t \\ &= 9{,}81\,\text{m/s}^2 \cdot 2{,}0\,\text{s} \\ &= 19{,}62\,\text{m/s} \end{aligned}$$ ei sisällä massaa. Perustelu on, että $g$ on sama kaikille kappaleille ilman ilmanvastusta. Putoamiskiihtyvyys $g$ on koetulos: kokeissa se on sama kaikille kappaleille, kun ilmanvastusta ei ole, eikä massaa tarvita laskussa. Tulos on sama kuin tehtävässä annettu raskaamman pallon nopeus $19{,}6\,\text{m/s}$.
 
 ## fy1-6-L1-09
-**Annettu:** aika $t = 3{,}0\,\text{s}$, alkunopeus $0$; taulukosta (MAFY-taulukko, Aurinkokunta, Kuu) putoamiskiihtyvyys $g = 1{,}622\,\text{m/s}^2$
-**Kysytty:** nopeus $v$ yksikössä $\text{m/s}$
+**Annettu:** nopeus $v = 4{,}0\,\text{m/s}$, alkunopeus $0$; taulukosta (MAFY-taulukko, Aurinkokunta, Kuu) putoamiskiihtyvyys $g = 1{,}622\,\text{m/s}^2$
+**Kysytty:** aika $t$ yksikössä $\text{s}$
 **Periaate:** Ilmanvastusta ei ole, joten vasara on vapaassa pudotuksessa ja lähtee levosta. Silloin nopeus kasvaa tasaisesti ja $v = gt$.
-**Kaava:** $$\begin{aligned} g &= \dfrac{\Delta v}{\Delta t} \\ &= \dfrac{v}{t} \\ v &= g\,t \end{aligned}$$
+**Kaava:** $$\begin{aligned} v &= g\,t \\ t &= \dfrac{v}{g} \end{aligned}$$
 **Muunnokset:** Kaikki suureet ovat SI-yksiköissä, joten muunnoksia ei tarvita.
-**Sijoitus:** $v = 1{,}622\,\tfrac{\text{m}}{\text{s}^2} \cdot 3{,}0\,\text{s} = 4{,}866\,\tfrac{\text{m}}{\text{s}}$
-**Vastaus:** $4{,}9\,\text{m/s}$, kaksi merkitsevää numeroa kuten ajassa $3{,}0\,\text{s}$. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
-**Järkevyys:** Maassa nopeus olisi $$\begin{aligned} &9{,}81\,\text{m/s}^2 \cdot 3{,}0\,\text{s} \\ &= 29{,}4\,\text{m/s} \end{aligned}$$. Kuun putoamiskiihtyvyys on noin kuudesosa Maan arvosta, joten myös nopeus on noin kuudesosa: $29{,}4\,\text{m/s} : 6 \approx 4{,}9\,\text{m/s}$.
+**Sijoitus:** $t = \dfrac{4{,}0\,\text{m/s}}{1{,}622\,\text{m/s}^2} = 2{,}466\,\text{s}$
+**Vastaus:** $2{,}5\,\text{s}$, kaksi merkitsevää numeroa kuten nopeudessa $4{,}0\,\text{m/s}$. Vastaus hyväksytään noin $\pm 4\,\%$ tarkkuudella.
+**Järkevyys:** Kuussa nopeus kasvaa joka sekunti noin $1{,}6\,\text{m/s}$, joten $2{,}5$ sekunnissa se on noin $4\,\text{m/s}$.
 
 ## fy1-6-L1-10
 **Kysytty:** ruukun osumisnopeuden $v$ suuruusluokka.

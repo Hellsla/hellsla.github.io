@@ -38,7 +38,7 @@
      "id": "a",
      "kind": "choice",
      "points": 2,
-     "text": "Metallilevyyn osuu monokromaattista ultraviolettivaloa, ja valosähköinen ilmiö tapahtuu. Valon taajuus pysyy samana, mutta sen intensiteetti kaksinkertaistetaan. Miten irtoavien elektronien suurin liike-energia ja irtoavien elektronien lukumäärä aikayksikössä muuttuvat?",
+     "text": "Metallilevyyn osuu yksiväristä ultraviolettivaloa, ja valosähköinen ilmiö tapahtuu. Valon taajuus pysyy samana, mutta sen intensiteetti kaksinkertaistetaan. Miten irtoavien elektronien suurin liike-energia ja irtoavien elektronien lukumäärä aikayksikössä muuttuvat?",
      "options": [
       "Suurin liike-energia kaksinkertaistuu, ja elektronien lukumäärä pysyy samana.",
       "Suurin liike-energia pysyy samana, ja elektronien lukumäärä kaksinkertaistuu.",
@@ -296,7 +296,7 @@
       {
        "key": "error_sources",
        "points": 2,
-       "detail": "Nimeää virhelähteen ja päättelee sen suunnan oikein (väärän suunnan lähde ansaitsee enintään 1 p): pisteet ovat mallin $\\tfrac{hf}{e}$ alapuolella (suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:ssa). Esimerkiksi LEDin spektri on leveä ja kaistaväli on huipun fotonin energiaa pienempi; vaikutus kulmakertoimeen on perusteltava, sillä värin mukaan muuttuva virhe voi muuttaa myös kulmakerrointa."
+       "detail": "Nimeää virhelähteen ja päättelee sen suunnan oikein (väärän suunnan lähde ansaitsee enintään 1 p): pisteet ovat mallin $\\tfrac{hf}{e}$ alapuolella (suora leikkaa pystyakselin noin $-0{,}1\\,\\text{V}$:ssa). Esimerkiksi LEDin spektri on leveä ja energia-aukko on huipun fotonin energiaa pienempi; vaikutus kulmakertoimeen on perusteltava, sillä värin mukaan muuttuva virhe voi muuttaa myös kulmakerrointa."
       }
      ]
     }
@@ -724,7 +724,7 @@
    "id": "fy8-k6",
    "title": "Lyijysuoja gammalähteelle",
    "source": "example",
-   "source_note": "Mittaustulokset ja lähteen annosnopeus on laadittu esimerkiksi; väestön vuosiannosraja on $1\\,\\text{mSv}$ (säteilylaki 859/2018).",
+   "source_note": "Mittaustulokset ja lähteen annosnopeus on laadittu esimerkiksi; väestön vuosiannosraja on $1\\,\\text{mSv}$ (valtioneuvoston asetus 1034/2018, 14 §).",
    "text": "Tutkimuslaboratorio asentaa gammalähteen kellarihuoneeseen. Viereisessä huoneessa, $3{,}0\\,\\text{m}$ lähteestä, oleskelee työntekijöitä $2000\\,\\text{h}$ vuodessa; heidän vuosiannoksensa lähteestä ei saa ylittää väestön annosrajaa $1\\,\\text{mSv}$. Lähteen annosnopeus ilman suojaa on $160\\,\\mu\\text{Sv/h}$ etäisyydellä $1{,}0\\,\\text{m}$. Lähteen eteen aiotaan laittaa lyijylevy. Lyijyn vaikutuksen mittaamiseksi lähteen ja Geiger-mittarin väliin asetettiin eripaksuisia lyijylevyjä, ja mittari laski pulssinopeuden $R$, kun jokainen mittaus kesti $100\\,\\text{s}$. Ilman lähdettä mitattiin myös taustapulssinopeus, $0{,}8\\,\\text{s}^{-1}$, samoin $100\\,\\text{s}$:n ajan. Mittaukset:\n\n| $d\\ (\\text{mm})$ | $0$ | $3$ | $6$ | $9$ | $12$ | $18$ | $24$ |\n|---|---|---|---|---|---|---|---|\n| $R\\ (\\text{s}^{-1})$ | $120{,}9$ | $85{,}7$ | $61{,}3$ | $43{,}2$ | $31{,}4$ | $16{,}0$ | $8{,}7$ |",
    "parts": [
     {
@@ -790,7 +790,7 @@
      "id": "c",
      "kind": "calc",
      "points": 4,
-     "text": "Määritä kuvaajan avulla lyijyn vaimennuskerroin ja puoliintumispaksuus.",
+     "text": "Määritä kuvaajan avulla lyijyn vaimennuskerroin $\\mu$ ja puoliintumispaksuus. Vaimennuskerroin $\\mu$ on heikennyslain vakio, kun laki kirjoitetaan nettopulssinopeudelle (luku *Ionisoiva säteily ja elimistö*).",
      "answer": [
       {
        "name": "mu",
@@ -846,7 +846,7 @@
       {
        "key": "equation",
        "points": 1,
-       "detail": "$\\dot{H} = \\dot{H}_0 e^{-\\mu d}$, josta $d = \\tfrac{1}{\\mu}\\ln\\tfrac{\\dot{H}_0}{\\dot{H}}$."
+       "detail": "$\\dot{H} = \\tfrac{\\dot{H}_0}{9} e^{-\\mu d}$, josta $d = \\tfrac{1}{\\mu}\\ln\\tfrac{\\dot{H}_0/9}{\\dot{H}}$."
       },
       {
        "key": "calculation",
@@ -1048,7 +1048,7 @@
      "id": "e",
      "kind": "word",
      "points": 4,
-     "text": "Sairaala voisi käyttää fluori-18:n sijasta hiili-11:tä, jonka puoliintumisaika on $20{,}4\\,\\text{min}$. Arvioi, kumpi merkkiaine soveltuu paremmin, kun syklotroni on kolmen tunnin matkan päässä. Perustele laskulla kuljetuksen ($3{,}0\\,\\text{h}$) ja koko valmistus–injektio-ajan ($4{,}5\\,\\text{h}$) avulla.",
+     "text": "Sairaala voisi käyttää fluori-18:n sijasta hiili-11:tä, jonka puoliintumisaika on $20{,}4\\,\\text{min}$. Arvioi, kumpi merkkiaine soveltuu paremmin, kun syklotroni on kolmen tunnin matkan päässä. Perustele laskulla kuljetuksen ($3{,}0\\,\\text{h}$) ja koko valmistus–injektio-ajan ($4{,}5\\,\\text{h}$) avulla. Mainitse myös yksi oletus, jonka teet.",
      "criteria": [
       {
        "text": "Vertaa jäljelle jäävää osuutta $3{,}0\\,\\text{h}$:n kuluttua: fluori-18 noin $0{,}32$, hiili-11 noin $0{,}002$ ($0{,}5^{180/20{,}4}$).",

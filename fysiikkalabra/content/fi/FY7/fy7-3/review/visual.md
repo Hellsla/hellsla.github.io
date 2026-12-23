@@ -1,15 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b895649f34a1e6fe
+CONTENT-HASH: 769e1a0f63924cc4
 
 ## Blocking
-(none)
 
 ## Polish
-- [Minor] sim, N = 400 kierrosta, l = 10 cm (extra-fy7-3-jalkeen-I3-N400-l10) — kelan kierrokset, virtamerkit ja sisäkenttäviivat ovat tiheässä, joten kuva on puuroinen 390 px:llä (sama kuin ennen muutosta) — harkitse tiheimmän kierrosmäärän piirtämistä harvempana.
+- [Minor] fig-14…17 (opt-wire) — needles drawn as rectangle plus triangle, unlike the diamond needles of the theory figure and fy7-1; use one needle shape.
+- [Minor] example step 3 — the second row is a bare B / B_Earth with nothing it equals; acceptable after its lead sentence, a named ratio would be clearer.
+- [Minor] fig-2…5 — the axis title has a tinted box, visible on the white figure; drop the background.
 
 ## Checked
-- Delta (sim.js drawing only): opened extra jalkeen alku-390, I0-390, I3-N400-l10-390 and -1280, vasemmalle-l40-390, koko-fi-1280; ennen alku-390 for comparison; fy7-3-sim-t100-390.
-- Compared: new shading and highlights on coil, rod, poles and sensor are restrained. Field lines, N/S poles, current marks, sensor and graph (axes, ticks, units, marker) are unchanged in meaning and position. Field lines green, current violet. Labels are LaTeX and legible; nothing clipped or overlapping. The page layout survived (controls, legend and readout intact at 390 and 1280 px).
+batch delta review: fig-2…6, fig-14…17-390; stage-ennusta-390, stage-tarkista-390, example-390, stage-selita-390-3…5 (en, fi-easy: -4, -5), sim-390 (fi, en); open-ennusta/tarkista-1280 (fi). Slope symbol k consistent, needle directions match texts, nothing clipped.
 
 ## Scores
-illustrations 4 · typography 5 · Finnish 5 · accessibility 5
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

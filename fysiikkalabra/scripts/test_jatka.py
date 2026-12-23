@@ -48,12 +48,12 @@ with sync_playwright() as pw:
     for name in ("index.html", f"{COURSE}.html", f"{OPEN}.html", "en/index.html"):
         if not (SITE / name).exists(): continue
         pg = b.new_page(viewport={"width": 390, "height": 844}); pg.goto((SITE / name).as_uri())
-        shown = pg.evaluate("[...document.querySelectorAll('header.top nav > a')].filter(a => a.offsetParent).length")
+        shown = pg.evaluate("[...document.querySelectorAll('header.top nav > a:not(.nav-search)')].filter(a => a.offsetParent).length")
         expect(f"{name} at 390 px: no loose header links, one menu button", shown == 0 and pg.is_visible(".nav-menu > summary") and pg.evaluate("(() => { const r = document.querySelector('.nav-menu > summary').getBoundingClientRect(); return r.width >= 44 && r.height >= 44 && document.querySelector('.nav-menu-t').textContent.trim().length > 2; })()"), shown)
         pg.click(".nav-menu > summary")
         links = pg.evaluate("[...document.querySelectorAll('.nav-menu[open] .nav-list a')].filter(a => a.offsetParent && a.getBoundingClientRect().height >= 44).map(a => a.getAttribute('href'))")
-        want = ["index.html#moduulit", "nain-opiskelet.html", "lukuvinkit.html", "podcastit.html", "vihkot.html", "tyokalut.html", "tietoa.html"]   # Opettajalle joined the menu 2026-11-11 (audit finding 15)
-        expect(f"{name} at 390 px: the menu opens Moduulit, Näin opiskelet, Kirjavinkit, Kuuntele ja katso, Vihkot, Opettajalle, Sivustosta (44 px rows)", [l.split("/")[-1] for l in links] == want, links)
+        want = ["haku.html", "index.html#moduulit", "nain-opiskelet.html", "lukuvinkit.html", "podcastit.html", "vihkot.html", "tyokalut.html", "tietoa.html"]   # Opettajalle joined the menu 2026-11-11 (audit finding 15)
+        expect(f"{name} at 390 px: the menu opens Haku, Moduulit, Näin opiskelet, Kirjavinkit, Kuuntele ja katso, Vihkot, Opettajalle, Sivustosta (44 px rows)", [l.split("/")[-1] for l in links] == want, links)
         over = pg.evaluate("document.documentElement.scrollWidth > innerWidth")
         expect(f"{name} at 390 px: the open menu causes no sideways scroll", not over)
         pg.reload(); pg.wait_for_timeout(100)

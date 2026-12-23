@@ -1,19 +1,18 @@
 VERDICT: PASS
-CONTENT-HASH: 1d82b49cd028e3dd
+CONTENT-HASH: 50a288e6ff425022
 
-1. Blocking: none
-2. Polish:
-- `hook-discuss` is now optional and oral, but its prompt still says "Write two or three sentences"; align it ("Say two or three sentences").
-- `fuel-data` (energy per kg of JET fuel, ratio to petrol) is the same calculation as the worked example's reasonableness step and part of Stage 5, so a student does one method three times (fuel-data, example, tritium task). Acceptable in a 75 min plan; if time is short, keep the table and ask for the ratio only orally.
-- The `fuel-data` table shows 0.21 mg in Tutki, before the prediction feedback opens. This is fine, since commitment comes first and the prediction is only revealed after `theory-main`.
-- In the sort task the two "typical example" items (no date) deliberately break the "date in brackets" pattern. The intro sentence says so, which is good. Consider marking them visibly (italic) for a phone reader.
+## Blocking
+None.
 
-3. Checked: (full review, unit text and inquiry read from the packet)
-- Learning path and prerequisites: the Q review and the two predictions (fuel mass, waste) come before the evidence. The `fuel-data` and `waste-data` evidence tasks refute or confirm the predictions. Misconception-based distractors are good: 1000x unit slip, "fusion makes no waste", and neutron "held in the plasma".
-- The revised sorting task now tests the real skill (do not trust tense; ask who says it and whether it can be checked), with repairing feedback per item. The three sources (result, plan, claim) are distinct and the signals are observable. The explain criteria match what is asked.
-- Key idea splits timing from conditional usefulness: clear and tied to the 2030 and 2050 milestones in the opening text.
-- Worked example staged in 7 steps. The atomic-mass remark in Principle is correct and brief. The tritium task, with hints and a mistake value, matches the example's level.
-- Workload: the teacher timing (75 min, optional writing and the French corner) is realistic. Pair work is oral, with sentence starters and word banks for language support.
-- Check 1–3 are concept and calculation questions with distractors from real misconceptions. Check 4 has five observable criteria.
-- Accessibility: tables are used for data, and colour is not the only cue.
-- Not seen: page captures and the Sovella task set (the packet's `tasks.json` is absent, so no Sovella judgement was made). The packet gives no figure bodies. Hash unchanged at end.
+## Polish
+- The synthesis has no self-check. Suggested addition: "Check: does your answer give one physics reason, one engineering reason and one thing that is only planned?"
+- Say where to write it, so it does not go into the headline answer: "In your notes, answer the question of the course in about five sentences".
+
+## Checked
+- Delta f811d9ee..HEAD (inquiry.json, unit.md, unit.json): Q-distractor feedback now cites WEST's December 2026 pulse of more than 38 min (2322 s), "per atom" in the energy comparisons, "extremely hot" for the plasma. Each feedback still addresses its own error; the sorting item with 1337 s is dated and still a correct result. No answer disclosed early, no change to the activities or the workload. English clear.
+- The fy14 data files in the diff are not referenced by this unit's text or activities.
+- The two Polish items were carried over from the previous review.
+- Delta review: "your notes" is now "your notebook" in the reflection line of one Tarkista prompt (inquiry.json only since the last report). Natural in context, task and workload unchanged; no captures needed.
+- Delta 42feddc1..HEAD: the worked example's intermediate value is now 3.375e14; the steps, ratio and answer are otherwise unchanged and can be followed.
+- Delta cd2200dd: the worked example now carries 3.3747e14 J/kg through both steps, matching the answer 3.37e14; the earlier rounding Polish is resolved.
+- Delta 622ebf2e: 'from unrounded values' in the worked example's substitution step explains why the shown rounded inputs may give a slightly different last digit; steps and answer unchanged.

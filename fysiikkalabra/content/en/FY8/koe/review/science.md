@@ -1,25 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: b2b13b9ecb30b69c
+CONTENT-HASH: f1727a0d2bdc7d13
 
 ## Blocking
-None.
 
 ## Polish
-- fy8-k6 d, Hyväksytään myös: "$29\text{–}33\,\text{mm}$". At $29\,\text{mm}$ the model gives $1.3\,\text{mSv}$ a year, and the key's band ($31.4 \pm 6\,\%$) starts at $29.5\,\text{mm}$. Suggest $30\text{–}33\,\text{mm}$, "when it follows from the student's own $\mu$".
-- fy8-k6 d, equation criterion: $\dot{H}_0$ there means the unshielded rate at $3.0\,\text{m}$, but in the solution it is the rate at $1.0\,\text{m}$, and the $3.0\,\text{m}$ rate is $\dot{H}_0/9$. Use $\dot{H}_\text{without}$ in the criterion.
-- fy8-k7 e, assumptions criterion: 1 p is given for naming an assumption, but the task does not ask for one. Add "State one assumption."
-- fy8-k5 b: the levels are those of a hydrogen atom, while ordinary cold hydrogen gas is molecular. "Cold atomic hydrogen gas" would be exact.
-- figures.json, alt text of fy8-k3-graph: "calculated number of decays" should be "number of pulses counted".
-- The first four apply to the Finnish and fi-easy versions too.
+- tasks.json:639 and solutions.md:383 (k5 b) — "absorbs only a photon whose energy is exactly the difference of two levels" stands beside part c, where a 6.2 eV photon ionises the atom. It is true for the photons of part b (below 13.6 eV) — add "unless the photon ionises the atom".
+- solutions.md (k6 b, c) — R is the measured rate in the task table and the net rate in the solution. The solution says so; a separate symbol for the net rate would be clearer.
 
 ## Checked
-- Full independent review. The hash was b2b13b9ecb30b69c at the start and at the end.
-- One script with my own formulas recomputed the numbers of k1–k7 from the task data; all agree with the solutions and answers.py. The k2 extreme lines came from a slope scan: $h = 6.18$–$7.37 \cdot 10^{-34}\,\text{J}\,\text{s}$.
-- Previous blocking item (k6 d, row 4) is fixed: $e^{\mu d} = (\dot{H}_0/9)/\dot{H}$ follows from row 3 and leads to row 5.
-- k6 d: $d = 31.4\,\text{mm}$. The annual dose is $1.05\,\text{mSv}$ at $31\,\text{mm}$ and $0.94\,\text{mSv}$ at $32\,\text{mm}$, so rounding up is right. The task criteria and k6 e agree with $32\,\text{mm}$.
-- k5 b: the new Answer (exact match, smallest $10.2\,\text{eV}$) is right and agrees with the Principle and the criteria.
-- k1: exactly one correct option in each item; the distractor explanations and their numbers are right.
-- Rubric points add up in every part; totals are 20, 15, 15, 15, 15, 20 and 20 p.
-- Definitions, models and their conditions, causality, scope, units, significant figures and accepted methods were judged. Invented data is marked as an example.
-- Figures: the three SVGs in solutions.md were rendered without LaTeX typesetting. Points, error bars, lines and readings match the data. fy8-k1-stop was judged from figures.py.
-- Not checked: the built English page, and the legal source of the $1\,\text{mSv}$ limit.
+- Tasks, criteria and solutions read; the Given, Formula and Conversion lines were compared with the Finnish ones by script (numbers), not read. `practice.py check` passes.
+- Delta from 86d5ab7f3cab838c: only the sentence in k6 c changed; the other checks below stand from that version. μ is now the constant of the attenuation law written for the net pulse rate. The condition is right and agrees with parts a and b, the solution and fy8-12; the printed formula no longer gives away part b.
+- k6 c recomputed: net rates give μ = 0.1137 mm⁻¹ and d½ = 6.10 mm; gross rates would give 0.110, listed as a common mistake.
+- k1 recomputed: 5.4, 2.7 V, 2.32 eV, 20 h, 5·10⁷; every distractor is wrong and its explanation right.
+- k2: h = 6.8·10⁻³⁴ J·s; own search of the extreme lines through all error bars 7.37 and 6.18, so ±0.6; intercept −0.11 V.
+- k3: T½ 3.2 min, λ 0.22 min⁻¹, 31 pulses, 3.5 %. k4: 28.3 and 7.07 MeV, 17.59 MeV, 3.37·10¹⁴ J/kg, about 10⁷.
+- k5: 656 nm, 122 nm, 2.8 eV. k6: 31.4 mm, rounded up to 32 mm; 3.9 %.
+- k7: 0.32, 1.54 GBq, 511 keV, 2.43 pm, 5.3 mSv, 0.90; carbon-11 0.0022 and 2.7 TBq.
+- Accepted alternatives are correct physics; scope stays within FY8 and earlier courses.
+- Numbers, points and keys are the same as in the Finnish version (script comparison).

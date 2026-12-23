@@ -1,0 +1,270 @@
+{
+ "v": 1,
+ "id": "fy2-r-energiavirta",
+ "kurssi": "FY2",
+ "luvut": [
+  "fy2-4"
+ ],
+ "taito": "energiavirtakuvio",
+ "siemen": 20261228,
+ "n": 300,
+ "varianttia": [
+  {
+   "id": "hyoty",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "e": {
+     "yksikko": "J",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "leluauto",
+     "alue": {
+      "e": [
+       "120",
+       "500"
+      ]
+     }
+    },
+    {
+     "id": "tuuletin",
+     "alue": {
+      "e": [
+       "200",
+       "999"
+      ]
+     }
+    },
+    {
+     "id": "pumppu",
+     "alue": {
+      "e": [
+       "150",
+       "800"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "e*2/8",
+    "yksikko": "J",
+    "sn": "e",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "hyoty-haviot",
+     "kaava": "e*6/8"
+    },
+    {
+     "id": "hyoty-havioiden-suhde",
+     "kaava": "e*2/6"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-energiavirta.png"
+  },
+  {
+   "id": "havio",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "e": {
+     "yksikko": "J",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "leluauto",
+     "alue": {
+      "e": [
+       "120",
+       "500"
+      ]
+     }
+    },
+    {
+     "id": "tuuletin",
+     "alue": {
+      "e": [
+       "200",
+       "999"
+      ]
+     }
+    },
+    {
+     "id": "pumppu",
+     "alue": {
+      "e": [
+       "150",
+       "800"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "e*6/8",
+    "yksikko": "J",
+    "sn": "e",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "havio-hyoty",
+     "kaava": "e*2/8"
+    },
+    {
+     "id": "havio-jaettu",
+     "kaava": "e*8/6"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-energiavirta.png"
+  },
+  {
+   "id": "otto",
+   "tyyppi": "numero",
+   "paino": 1,
+   "muuttujat": {
+    "u": {
+     "yksikko": "J",
+     "sn": 3
+    }
+   },
+   "kontekstit": [
+    {
+     "id": "leluauto",
+     "alue": {
+      "u": [
+       "30.0",
+       "125"
+      ]
+     }
+    },
+    {
+     "id": "tuuletin",
+     "alue": {
+      "u": [
+       "50.0",
+       "249"
+      ]
+     }
+    },
+    {
+     "id": "pumppu",
+     "alue": {
+      "u": [
+       "37.5",
+       "200"
+      ]
+     }
+    }
+   ],
+   "vastaus": {
+    "kaava": "u*8/2",
+    "yksikko": "J",
+    "sn": "u",
+    "tarkistus": "tavallinen"
+   },
+   "virheet": [
+    {
+     "id": "otto-kerrottu",
+     "kaava": "u*2/8"
+    },
+    {
+     "id": "otto-vain-haviot",
+     "kaava": "u*6/2"
+    }
+   ],
+   "kuva": "pics/fy2/rutiini-energiavirta.png"
+  }
+ ],
+ "testit": [
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "e": "120"
+   },
+   "vastaus": "30.0"
+  },
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "e": "362"
+   },
+   "vastaus": "90.5"
+  },
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "e": "999"
+   },
+   "vastaus": "250"
+  },
+  {
+   "variantti": "hyoty",
+   "syote": {
+    "e": "447"
+   },
+   "vastaus": "112"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "e": "120"
+   },
+   "vastaus": "90.0"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "e": "500"
+   },
+   "vastaus": "375"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "e": "999"
+   },
+   "vastaus": "749"
+  },
+  {
+   "variantti": "havio",
+   "syote": {
+    "e": "447"
+   },
+   "vastaus": "335"
+  },
+  {
+   "variantti": "otto",
+   "syote": {
+    "u": "30.0"
+   },
+   "vastaus": "120"
+  },
+  {
+   "variantti": "otto",
+   "syote": {
+    "u": "90.5"
+   },
+   "vastaus": "362"
+  },
+  {
+   "variantti": "otto",
+   "syote": {
+    "u": "125"
+   },
+   "vastaus": "500"
+  },
+  {
+   "variantti": "otto",
+   "syote": {
+    "u": "249"
+   },
+   "vastaus": "996"
+  }
+ ]
+}

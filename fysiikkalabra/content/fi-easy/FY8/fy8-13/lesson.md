@@ -88,7 +88,7 @@ Ulkoiselta säteilylähteeltä suojaudutaan kolmella tavalla. **Aika:** annos ka
 
 Sisäisiltä säteilylähteiltä suojaudutaan toisin. Sisäisiä lähteitä ovat esimerkiksi radonin hajoamistuotteet ja ravinnon radioaktiiviset aineet. Niiltä suojaudutaan estämällä aineiden pääsy elimistöön. Radon poistetaan sisäilmasta. Ruoaksi ei käytetä suuria määriä esimerkiksi sieniä, jotka keräävät paljon cesium-137:ää.
 
-Annosrajat rajoittavat säteilyn käyttöä. Säteilytyötä tekevän efektiivinen annos saa olla enintään $20\,\text{mSv}$ vuodessa. Väestön annos säteilyn käytöstä saa olla enintään $1\,\text{mSv}$ vuodessa (säteilylaki 859/2018). Väestön raja ei koske luonnon säteilyä eikä potilaan omia lääketieteellisiä tutkimuksia. Niiden hyöty arvioidaan erikseen.
+Annosrajat rajoittavat säteilyn käyttöä. Säteilytyötä tekevän efektiivinen annos saa olla enintään $20\,\text{mSv}$ vuodessa. Väestön annos säteilyn käytöstä saa olla enintään $1\,\text{mSv}$ vuodessa (valtioneuvoston asetus 1034/2018, 13 ja 14 §). Väestön raja ei koske luonnon säteilyä eikä potilaan omia lääketieteellisiä tutkimuksia. Niiden hyöty arvioidaan erikseen.
 
 ## Kaava: Absorboitunut ja efektiivinen annos
 

@@ -608,7 +608,7 @@ Akuston jännite on noin $51\,\text{V}$ ja täyteen ladattuna noin $58\,\text{V}
 
 Sähköiskun riski riippuu muun muassa kosketusolosuhteista, kuten ihon kosteudesta, ja virran reitistä kehon läpi.
 
-Lisäksi akustoon on varastoitunut noin $10\,\text{kWh}$ energiaa. Jo yksi oikosulkeva työkalu tai koru voi vapauttaa sen valokaarena ja lämpönä.
+Lisäksi akustoon on varastoitunut noin $10\,\text{kWh}$ energiaa. Jo yksi oikosulkeva työkalu tai koru voi vapauttaa suuren osan siitä valokaarena ja lämpönä.
 
 Siksi akuston paljaita johtavia osia ei käsitellä ilman asianmukaisia suojauksia ja osaamista. Akustoon liittyvissä töissä noudatetaan valmistajan ohjeita ja sähköturvallisuusmenettelyjä.
 **Järkevyys:** Arvio on yläraja, koska jakoavaimen ja liitoskohtien resistanssi pienentää virtaa. Jos mukana olisi kaapelin $4{,}0\,\text{m}\Omega$, virta olisi silti noin $4\,\text{kA}$.

@@ -1,12 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 78036c61f2dcfb14
+CONTENT-HASH: 7893f2cef22234f0
 
 ## Blocking
-- none
+(none)
 
 ## Polish
-- solutions.md fy7-15-L1-10 Kaava — I = I0·(I/I0) is a tautology — write I = I0 cos²θ first, then I/I0 = cos²θ read from the graph, then I = I0·(I/I0).
+(none)
 
 ## Checked
-- Kaava step of every solution: basic law first, derived form, symbolic simplification, then Sijoitus (diff and current solutions.md); aligned blocks render one equation per row (packet diff shows them flattened).
-- Language checked: fi-easy. Hash 78036c61f2dcfb14 at start; unchanged at end.
+- No fi-easy packet existed; delta judged from git diff against origin/main: only the Periaate of solutions.md fy7-15-L1-06 changed; water is no longer called an insulator.
+- The principle still explains the chain (horizontal glare, vertical transmission axis) and matches the model answer.
+- Language fi-easy: nothing to correct in the changed sentence. Levels, tasks, answers and figures unchanged.
+- Other solutions that mention insulators (Brewster tasks, glass) remain correct.

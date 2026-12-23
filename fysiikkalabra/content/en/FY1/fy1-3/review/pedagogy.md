@@ -1,24 +1,24 @@
 VERDICT: PASS
-CONTENT-HASH: 9aae0151da4954bd
+CONTENT-HASH: 2c0d171856777383
 
 ## Blocking
 (none)
 
 ## Polish
-- inquiry.json "simulaatio" `text` (capture fy1-3-sim-390.png) — the visible lead under the boxes is about 50 words; CLAUDE.md "Lesson page" 4 allows at most 30 — cut it to the picture and the controls, for example "The ball rolls, the hand stopwatch gives a reading each time. Choose the repeats and the two errors."
-- sim readout and axis (fy1-3-sim-390.png, fy1-3-lab-1280.png) — the English page shows decimal commas ("2,18 s", "0,15 s") although English text uses a decimal point, and the experiment card mixes "0.15 s" with them — take the sim's number format from the language.
-- lesson.md "Key idea" first paragraph — about 130 words and holds four ideas (definition, result, error, uncertainty) — split after "unit, for example 2.43 s" and put the uncertainty sentences in their own paragraph.
-- lesson.md "Common misconception" — the third misconception (mixed units) is not met in any activity — drop it or add a short unit-mixing item among the exercises.
-- inquiry.json "data" (thermometer) — the student classifies the error before the theory defines "systematic error" and "repeatability"; pred-2 defines the first in passing, but the second is only in the theory — one clause ("tight group = good repeatability") in the question stem would help.
+- inquiry.json `simulaatio.text` — the visible lead is about 48 words, over the 30-word limit of CLAUDE.md "Lesson page" 4, and the #2–#5 captures show it as a block under the closed boxes — cut it to one sentence ("Press Start and watch the readings pile up; compare the mean with the true time.") and leave the rest to Käyttöohje.
+- lesson.md "Key idea" first paragraph (about 140 words) and "Common misconception" (about 150 words, three misconceptions in one paragraph) — over the 120-word rule — split the misconception paragraph into three short ones, and put the definition of uncertainty in its own paragraph.
+- inquiry.json `pred-2` — the prompt states the stopwatch shows 0.30 s too much, so "above the true time" is almost given away; only the wrong option "repeating removes it" is a live misconception — ask for the direction without the sign (a stopwatch "wrong by a constant amount, not stated") or add an option that mixes up the two kinds of error.
+- inquiry.json `exp-3` (optional) — the tolerance 0.03 on 6.2 is tight for a ratio read from three-figure table values — widen it to 0.2 and keep the "6" mistake feedback.
+- inquiry.json `pr-numerot` — the correct option's feedback already says "in this chapter you learn to estimate it", which hints at the lesson's answer; it is harmless but could stay silent until after the experiments.
 
 ## Checked
-- Path: hook, retrieval on significant figures through the same stopwatch, two predictions, two experiments (a third optional), data, conclusion; the opening question is answered in the reflect item and the conclusion. Slot goals covered. The rounding and relative-uncertainty content is somewhat more than the slot needs but is worked and tested.
-- Predictions can be refuted: exp-1 (mean vs range) and exp-2 (+0.30 s offset) show the predicted contrast; distractors are real misconceptions (errors pile up, scatter shrinks, repeating removes bias); feedback names the evidence and repairs.
-- Variable control: n varied with the errors locked in exp-1 and exp-2; the error size varied with n locked in exp-3.
-- The simulation emerges from random readings with a model note and "model values" wording; the true time T is shown honestly as known only to the model.
-- Gross-error item: the interval figures (0.09 to 0.62 s, mean shift 0.2 s) are correct, and it teaches "check, do not discard".
-- Worked example is staged in seven steps, with a reasonableness check that admits the 3.31 s result falls outside the estimate.
-- Figures (error types, zero scale, example plot) are legible at 390 px; the error-types figure puts both axes on the same scale, uses colour with a label, and its alt text gives the data without the answer.
-- The resolution vs uncertainty check (check-c2) has misconception-based distractors with repairing feedback; the explain criteria are observable.
-- The exit ticket tests the core idea (systematic vs random error, the mean, relative uncertainty).
-- Phone: controls, readout and boxes are usable at 390 px; the 1280 px layout puts the sim beside the experiments with nothing clipped. English wording is clear.
+- Learning path: the hook asks how to get a reliable result and how to notice a shared stopwatch error. Experiments 1 and 2, the thermometer data and the reflect item answer both. The content stays inside the slot's goals (gross, random and systematic error, repeatability).
+- Predictions come before the evidence. Experiment 1 can refute all three wrong options, in particular "the scatter disappears" (half of the range stays at about 0.25 s). Experiment 2 can refute "repeating removes it". Each option's feedback repairs its own misconception.
+- Variable control is clean (the other parameters are locked, n or the random error varied). The sim's numbers are called model values, the true time T is labelled as known only to the model, and the sim does more than compute a formula: the mean emerges from the series. Not rechecked, because the packet shows the exp-1 and exp-3 tables.
+- The simulation captures (390 and 1280 px) are readable and nothing is clipped. The lab layout at 1280 px puts the sim beside the experiments. The readout and the key values are visible without opening a box.
+- Figures (hero, error-types, range-half, zero-scale, example-plot) are legible at 390 px and sit after the paragraphs they explain. The error-types figure does not disclose a task answer.
+- The worked example has seven stages with one step each and a complete solution. I checked the arithmetic: sum 19.09 s, mean 3.18 s, ±0.12 s, 3.8 %, five of the six results inside the interval.
+- "Gross error" (karkea), the siirto coin task and check-2: the numbers are correct (the 4.31 s series gives 0.09 s against 0.62 s). The mistake feedback is real and specific. Check-c2 separates resolution from uncertainty with misconception distractors.
+- Exit ticket: three questions on the core idea (zero correction, why the mean helps, relative uncertainty). The answers are complete.
+- The Tarkista explain criteria are observable and match the prompt. Workload is about one lesson (exp-3, the error-finding item and the third check are optional).
+- Not judged: Finnish (this is the English version) and the exercise set (reviewed apart).

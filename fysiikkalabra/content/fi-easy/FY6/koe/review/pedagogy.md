@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 90022d3c133db139
+CONTENT-HASH: dca457f510cc5a3a
 
 ## Blocking
 None. The exam is usable for S2 readers: statements are mostly one idea per sentence, situation first and question last, most hard words glossed with "eli" at first use, and the tasks keep the approved structure (Osa 1/2/3, rubric, solutions).
@@ -14,3 +14,4 @@ None. The exam is usable for S2 readers: statements are mostly one idea per sent
 
 ## Checked
 Delta re-review. The three changed sentences read well for S2 learners: k7-c "muuttuu sisäenergiaksi" is simpler and still correct (the earlier "eli lämmöksi" is gone and "sisäenergia" is already used in the course); the k7-d suojajänniteraja gloss is one clear sentence with a plain qualifier ("ei yleensä aiheuta vaarallista sähköiskua kuivissa oloissa"); the k6-e definition of pallosymmetrinen ("joka suunnassa samalla tavalla keskipisteestä katsottuna") is concrete and understandable. The packet was regenerated; the earlier full-review judgements (structure, rubric, solutions, workload, variety) are unchanged, and I found no other change in the packet. Hash at the end: 90022d3c133db139.
+- Delta (B 536) from 90022d3c133db139; earlier checks stand. Short inline text only: wording consistent with rubric and solutions, no layout effect.
