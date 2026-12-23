@@ -133,6 +133,18 @@ def vuorovaikutus():
     return crop(f.svg(), 10, 0, 580, 346)
 
 
+def tarra():
+    """The page's figure "tarra" with the lower velocity arrow and its label a little higher: the fraction clears the glider."""
+    svg = page.tarra()
+    def lift(m):
+        return f'<g transform="translate(0,-10)">{m[0]}</g>'
+    y = 318 - 66
+    svg, k1 = re.subn(rf'<line [^>]*y1="{y}" [^>]*/>\s*<path d="M{n(200 + 0.30 * 220)},{y} [^>]*/>', lift, svg)
+    svg, k2 = re.subn(r'<foreignObject (?:(?!</foreignObject>).)*tfrac(?:(?!</foreignObject>).)*</foreignObject>', lift, svg, flags=re.S)
+    assert k1 == 1 and k2 == 1
+    return svg
+
+
 def tyypit():
     svg = widen(page.tyypit(), 1.7)
     return svg
@@ -269,4 +281,4 @@ def head_on():
 
 FIGURES = {"title": title, "before-tarra": before_tarra, "poster": poster, "signs": signs,
            "cars": cars, "opt-together": opt_together, "opt-stop": opt_stop, "opt-back": opt_back, "opt-apart": opt_apart,
-           "vuorovaikutus": vuorovaikutus, "tyypit": tyypit, "skaters": skaters, "wagons": wagons, "wagons-after": wagons_after, "head-on": head_on}
+           "vuorovaikutus": vuorovaikutus, "tarra": tarra, "tyypit": tyypit, "skaters": skaters, "wagons": wagons, "wagons-after": wagons_after, "head-on": head_on}

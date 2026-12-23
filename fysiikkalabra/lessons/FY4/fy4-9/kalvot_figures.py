@@ -106,8 +106,8 @@ def balls():
 
 def push():
     """A 2,0 kg cart pushed by 4,0 N for 0,50 s: v0 = 1,0 m/s before, v = 2,0 m/s after (arrows 110 px per 1 m/s)."""
-    f = Fig("kal49-push", 430, "Kärryä, jonka massa on 2,0 kilogrammaa, työnnetään 0,50 sekuntia: ennen työntöä nopeus on 1,0 ja jälkeen 2,0 metriä sekunnissa. Jälkimmäinen nopeusnuoli on kaksi kertaa niin pitkä.", size=34)
-    for y, v, lab, name in ((170, 1.0, r"v_0 = 1{,}0\,\text{m/s}", r"\text{ennen}"), (370, 2.0, r"v = 2{,}0\,\text{m/s}", r"\text{jälkeen}")):
+    f = Fig("kal49-push", 430, "Kärryä, jonka massa on 2,0 kilogrammaa, työnnetään 0,50 sekuntia: nopeus ennen työntöä on v0 ja sen jälkeen v. Jälkimmäinen nopeusnuoli on pidempi.", size=34)
+    for y, v, lab, name in ((170, 1.0, r"v_0", r"\text{ennen}"), (370, 2.0, r"v", r"\text{jälkeen}")):
         track(f, y)
         cart(f, 60, y, 140, 66)
         f.tex(130, y - 114, name, "middle")
@@ -142,7 +142,7 @@ def _ball(f, x, y):
 
 def tennis():
     """Before and after the hit: speeds 25 m/s toward the racket, 35 m/s away (6 px per m/s); + is the way it leaves."""
-    f = Fig("kal49-tennis", 520, "Tennispallo ennen lyöntiä liikkuu kohti mailaa nopeudella 25 metriä sekunnissa ja lyönnin jälkeen päinvastaiseen suuntaan 35 metriä sekunnissa. Positiivinen suunta on lähtösuunta, oikealle.", size=38)
+    f = Fig("kal49-tennis", 520, "Tennispallo ennen lyöntiä liikkuu kohti mailaa nopeudella 25 metriä sekunnissa ja lyönnin jälkeen päinvastaiseen suuntaan 35 metriä sekunnissa.", size=38)
     f.tex(10, 30, r"\text{ennen}", "start", INK, 38, 160)
     f.tex(10, 250, r"\text{jälkeen}", "start", INK, 38, 190)
     _racket(f, 70, 130)
@@ -153,8 +153,7 @@ def tennis():
     _ball(f, 150, 360)
     f.arrow(186, 360, 186 + 35 * 6, 360, VELOCITY, 8, 26)
     f.tex(290, 306, r"35\,\text{m/s}", "middle", VELOCITY, 40, 190)
-    f.arrow(160, 476, 330, 476, INK, 3, 16); f.tex(344, 476, "+x", "start", INK, 38, 70)
-    return crop(f.svg(), 0, 0, 440, 510)
+    return crop(f.svg(), 0, 0, 440, 430)
 
 
 def tennis_solution():

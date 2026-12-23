@@ -57,7 +57,7 @@ def _opt(name, desc, Fn, wrong):
     f = Fig(f"kal-opt-{name}", 340, desc, width=300, size=34)
     d = FBD(f, 1.0, body=(140, 130, 100, 60), a_dir=None, wrong=wrong)
     d.force("G", (0, -100), (140, 130), "gravity", lab=(34, -6))
-    if Fn: d.force("F_noste", (0, Fn), (110, 160), "buoyancy", tex=FN, lab=place((-12, 34), (-14, 66 if Fn < 60 else 34)), push=True)
+    if Fn: d.force("F_noste", (0, Fn), (110, 160), "buoyancy", tex=FN, lab=place((-12, 34), (-24, 34) if Fn == 37 else (-14, 34)), push=True)
     d.draw()
     return f.svg()
 

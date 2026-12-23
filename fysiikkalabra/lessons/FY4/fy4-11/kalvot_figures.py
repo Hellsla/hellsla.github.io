@@ -106,7 +106,7 @@ def start():
 
 
 def speeds():
-    f = Fig("kal411-speeds", 540, "Kaksi autoa samanlaisella tiellä alkaa jarruttaa samasta kohdasta: toisen nopeus on "
+    f = Fig("kal411-speeds", 556, "Kaksi autoa samanlaisella tiellä alkaa jarruttaa samasta kohdasta: toisen nopeus on "
             "50 kilometriä tunnissa, toisen 100 kilometriä tunnissa. Jarrutusmatkoja ei näytetä.", size=36)
     for y, v, length in ((170, 50, 110), (440, 100, 220)):
         road(f, y)
@@ -205,7 +205,7 @@ def tyres():
             "renkailla: reaktiomatka on sama, jarrutusmatka puolittuu.", size=40)
     x0, sr, sj = 20, 250, 300
     def row(y, name, brake):
-        f.tex(x0, y - 45, name, "start", INK, 38, 460)
+        f.tex(x0 + 12, y - 45, name, "start", INK, 38, 460)
         f.rect(x0, y, sr, 66, GOOD, INK, 2.5)
         f.tex(x0 + sr / 2, y + 33, r"s_\text{r}", "middle", WHITE, 42)
         if brake:

@@ -15,7 +15,7 @@
      ],
      "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
 
-    {"type": "kokeile", "id": "karryt", "title": "Kaksi kärryä ja niiden kuvaaja", "poster": "kalvo/two-lines",
+    {"type": "kokeile", "id": "karryt", "title": "Kaksi kärryä ja niiden kuvaaja", "poster": "kalvo/two-start",
      "notes": "Tarkista ennuste: tapaus 1. Käynnistä ja pysäytä välillä. Kysy: miten kärryjen nopeusero näkyy kuvaajassa? Nopeuksia ei näytetä lukuina."},
 
     {"type": "muistiinpano", "id": "paikka", "title": "Paikka ja siirtymä", "cols": "c46",

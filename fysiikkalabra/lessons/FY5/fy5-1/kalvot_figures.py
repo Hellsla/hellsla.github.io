@@ -183,6 +183,13 @@ def suunta():
     return svg
 
 
+def kulma():
+    """The page's figure fy5-1/kulma without its formula: the slide's own text reveals r = d sin α as a later step."""
+    svg, k = re.subn(r"<foreignObject (?:(?!</foreignObject>).)*?d(?:\\,)?\\sin(?:(?!</foreignObject>).)*</foreignObject>", "", page.FIGURES["kulma"](), flags=re.S)
+    assert k == 1, k
+    return svg
+
+
 def two_wrenches():
     f = Fig("kal-two", 520, "Lyhyt ja pitkä kiintoavain mutterissa; kummankin päähän on piirretty voimanuoli F, ja alla on mittajana.", size=36)
     for y, L, tag in ((160, 170, r"r"), (390, 340, r"2r")):
@@ -196,7 +203,7 @@ def two_wrenches():
 
 
 FIGURES = {"title": title, "title-still": lambda: title(still=True), "al0": _angle(0), "al30": _angle(30), "al90": _angle(90), "al150": _angle(150), "door": door, "door-arms": door_arms,
-           "perp": perp, "nut": nut_situation, "seesaw": seesaw, "seesaw-forces": seesaw_forces, "two-wrenches": two_wrenches, "suunta": suunta}
+           "perp": perp, "nut": nut_situation, "seesaw": seesaw, "seesaw-forces": seesaw_forces, "two-wrenches": two_wrenches, "suunta": suunta, "kulma": kulma}
 
 
 def _pad(draw, l=0, t=0, r=0, b=0):

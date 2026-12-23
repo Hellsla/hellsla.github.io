@@ -45,8 +45,11 @@ def _page(name):
     tex = Fig.tex
 
     def wide(self, x, y, text, anchor="middle", *args, **kw):
-        if text.startswith(r"\Delta s") and not args:
+        if text.startswith(r"\Delta s") and not args:       # each label centred on the top end of its own line
             kw["w"] = 220
+            x, anchor = x - (8 if x < 380 else 6), "middle"
+        elif y == 22 and not args:                           # "solmuviiva" ends at its dashed line, clear of Δs = 0
+            anchor = "end"
         return tex(self, x, y, text, anchor, *args, **kw)
     Fig.tex = wide
     try:

@@ -31,7 +31,7 @@
        {"p": "Kitkaton pöytä, ei ilmanvastusta. Lanka vetää **kumpaakin** kappaletta itseään kohti.", "f": false},
        {"fig": "fy4-13/tilanne", "crop": "8 4 582 334", "f": false}
      ],
-     "notes": "Kysy: mitkä voimat vaikuttavat kärryyn? Entä punnukseen? Miksi punnuksen paino ei ole kärryn kuviossa?"},
+     "notes": "Ennen kalvon avaamista: mitkä voimat vaikuttavat kärryyn, entä punnukseen? Kalvolla: miksi punnuksen paino ei ole kärryn kuviossa?"},
 
     {"type": "muistiinpano", "id": "yhtalot", "title": "Liikeyhtälöt: kärry ja punnus", "cols": "c46",
      "left": [

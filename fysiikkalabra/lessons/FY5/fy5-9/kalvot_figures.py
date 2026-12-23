@@ -171,7 +171,7 @@ def ex_spring():
 def tall():
     f = Fig("kal9-tall", 520, "Porraskäytävän katosta riippuva 12 metriä pitkä heiluri. Ei mittakaavassa: heilahdus on piirretty suureksi.", size=38)
     f.rect(60, 20, 34, 480, SAND_LIGHT, INK, 2)
-    for k in range(4):
+    for k in range(3):
         y = 140 + 120 * k
         f.rect(94, y, 90, 12, SAND_DARK, INK, 2)
     f.line(40, 500, 480, 500, INK, 4)
