@@ -31,7 +31,7 @@ PALETTE = {"#1f2933", "#6b7480", "#c9c2b2", "#e3dccb", "#ffffff", "#eef5f9", "#2
 
 
 # the bold first word of a chapter's opening question, in the three languages (teacher 2026-12-23: "Mikä määrää, …")
-OPENING = r"\*\*(?:Miksi|Mikä|Why|What)\*\*"
+OPENING = r"\*\*(?:Miksi|Mikä|Miten|Why|What|How)\*\*"
 
 
 class Lint:
