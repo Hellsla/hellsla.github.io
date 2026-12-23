@@ -1,0 +1,443 @@
+diff --git a/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json b/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
+index 19d09ce1d2..d8a5cffef0 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY1/fy1-1/exercises/exercises.json
+@@ -98,7 +98,7 @@
+     {
+       "id": "fy1-1-L1-09",
+       "level": 1,
+-      "text": "Assume an eclipse in which the Moon just barely covers the Sun completely. The Sun and the Moon then look approximately equally large in the sky. The distance of the Moon from the Earth is $3.84\\cdot10^{8}\\,\\text{m}$, the diameter of the Moon is $3.47\\cdot10^{6}\\,\\text{m}$ and the diameter of the Sun is $1.39\\cdot10^{9}\\,\\text{m}$.\n\nAn object looks equally large when its distance is as many times the distance of the Moon as its diameter is times the diameter of the Moon. Which value is a reasonable estimate for the distance of the Earth from the Sun?",
++      "text": "Assume an eclipse in which the Moon just barely covers the Sun completely. The Sun and the Moon then look approximately equally large in the sky. The distance of the Moon from the Earth is $3.84\\cdot10^{8}\\,\\text{m}$, the diameter of the Moon is $3.47\\cdot10^{6}\\,\\text{m}$ and the diameter of the Sun is $1.39\\cdot10^{9}\\,\\text{m}$.\n\nAn object looks as large as the Moon when its distance is as many times the Moon's distance as its diameter is times the Moon's diameter. Which value is a reasonable estimate for the distance of the Earth from the Sun?",
+       "figure": "fy1-1/eclipse",
+       "kind": [
+         "concept",
+@@ -119,7 +119,7 @@
+         },
+         {
+           "text": "About $1.5\\cdot10^{8}\\,\\text{m}$",
+-          "feedback": "This is less than half the distance of the Moon, so the Sun would be closer than the Moon and would look a thousand times larger than the Moon. If you remember the number $150$ million, it is the distance in kilometres; in metres it is $1.5\\cdot10^{11}$."
++          "feedback": "This is less than half the distance of the Moon, so the Sun would be closer than the Moon. That is impossible: the distance is smaller than the radius of the Sun, which is about $7\\cdot10^{8}\\,\\text{m}$. If you remember the number $150$ million, it is the distance in kilometres; in metres it is $1.5\\cdot10^{11}$."
+         },
+         {
+           "text": "About $1.5\\cdot10^{13}\\,\\text{m}$",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-1/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-1/exercises/solutions.md
+index 825a6a1471..780fcb8c40 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-1/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-1/exercises/solutions.md
+@@ -226,7 +226,7 @@ So the model and the observation agree as closely as the comparison allows, and
+ ## fy1-1-L1-09
+ **Given:** distance of the Moon $3.84\cdot10^{8}\,\text{m}$, diameter of the Moon $3.47\cdot10^{6}\,\text{m}$, diameter of the Sun $1.39\cdot10^{9}\,\text{m}$; in an eclipse the Sun and the Moon look equally large.
+ **Find:** the distance of the Earth from the Sun $d_\text{S}$, chosen from four options that differ in order of magnitude.
+-**Principle:** An object looks equally large when its distance is as many times the distance of the Moon as its diameter is times the diameter of the Moon. In the eclipse assumed in the task the Sun and the Moon look approximately equally large, so the ratio of the distances is approximately the same as the ratio of the diameters.
++**Principle:** An object looks as large as the Moon when its distance is as many times the Moon's distance as its diameter is times the Moon's diameter. In the eclipse assumed in the task the Sun and the Moon look approximately equally large, so the ratio of the distances is approximately the same as the ratio of the diameters.
+ **Model answer:** The ratio of the diameters is $\dfrac{1.39\cdot10^{9}\,\text{m}}{3.47\cdot10^{6}\,\text{m}}\approx400$, so $$\begin{aligned} d_\text{S}&\approx400\cdot3.84\cdot10^{8}\,\text{m} \\ &\approx1.5\cdot10^{11}\,\text{m} \end{aligned}$$. This is the correct answer.
+ 
+ The value $1.5\cdot10^{8}\,\text{m}$ is less than half the distance of the Moon, so the Sun would be closer than the Moon. The value $1.5\cdot10^{9}\,\text{m}$ is only about $4$ times the distance of the Moon, and the value $1.5\cdot10^{13}\,\text{m}$ about $39\,000$ times; neither matches the factor $400$.
+diff --git a/fysiikkalabra/content/en/FY1/fy1-2/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-2/exercises/solutions.md
+index 0201a820da..dfb5243004 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-2/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-2/exercises/solutions.md
+@@ -227,7 +227,7 @@ Units do not give the coefficient: for small swings $T = 2\pi\sqrt{\dfrac{L}{g}}
+ **Conversions:** In place of the kilowatt-hour we write $1000\,\text{W}\cdot3600\,\text{s}$, that is $1\,\text{kWh} = 3.6\,\text{MJ}$. $E_\text{A} = 0.65\cdot1000\,\text{W}\cdot3600\,\text{s} = 2.34\cdot10^{6}\,\text{J}$, $E_\text{B} = 2.20\cdot10^{6}\,\text{J}$ and $P_\text{B} = 0.100\cdot1000\,\text{W} = 100\,\text{W}$. Seconds are converted to hours, $1\,\text{h} = 3600\,\text{s}$.
+ **Substitution:** $t_\text{A} = \dfrac{2.34\cdot10^{6}\,\text{J}}{85.0\,\text{W}} = 2.753\cdot10^{4}\,\text{s} = 7.647\,\text{h}$ and $t_\text{B} = \dfrac{2.20\cdot10^{6}\,\text{J}}{100\,\text{W}} = 2.20\cdot10^{4}\,\text{s} = 6.111\,\text{h}$. The difference is $7.647\,\text{h} - 6.111\,\text{h} = 1.54\,\text{h} \approx 1.5\,\text{h}$
+ **Answer:** power bank A runs longer, about $1.5\,\text{h}$, two significant figures like the energy $0.65\,\text{kWh}$. The energy of power bank B is only $0.61\,\text{kWh}$, and its power is greater. So the claim is not correct.
+-**Reasonableness:** The energy of power bank A, $650\,\text{Wh}$, divided by an estimate of $90\,\text{W}$ for the power $85\,\text{W}$ gives about $7\,\text{h}$. The energy of power bank B is $2.2:3.6 = 0.61\,\text{kWh}$, and $610\,\text{Wh} : 100\,\text{W}$ is about $6\,\text{h}$.
++**Reasonableness:** The energy of power bank A, $650\,\text{Wh}$, divided by the power $90\,\text{W}$ (the power $85\,\text{W}$ rounded) gives about $7\,\text{h}$. The energy of power bank B is $2.2:3.6 = 0.61\,\text{kWh}$, and $610\,\text{Wh} : 100\,\text{W}$ is about $6\,\text{h}$.
+ 
+ ## fy1-2-L1-10
+ **Given:** from the table (MAFY table, Aurinkokunta) the mean distance of the Moon from the Earth $s = 384\,400\,\text{km}$; the speed of light $c = 2.998\cdot10^{8}\,\text{m/s}$
+diff --git a/fysiikkalabra/content/en/FY1/fy1-3/exercises/exercises.json b/fysiikkalabra/content/en/FY1/fy1-3/exercises/exercises.json
+index ce9635a5a3..e5dce32658 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-3/exercises/exercises.json
++++ b/fysiikkalabra/content/en/FY1/fy1-3/exercises/exercises.json
+@@ -448,7 +448,7 @@
+     {
+       "id": "fy1-3-L3-06",
+       "level": 3,
+-      "text": "Source material: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (read 16 November 2026)\n\nDid neutrinos travel faster than light? In 2011 the OPERA experiment reported measurements by which neutrinos sent from CERN to Gran Sasso in Italy seemed to travel faster than light. CERN's page has the original press release and, above it, the later updates.\n\nAccording to the press release, the neutrinos seemed to travel the distance of $730\\,\\text{km}$ slightly faster than light. The distance was known to about $20\\,\\text{cm}$ and the travel time to better than $10\\,\\text{ns}$. In 2012 a connector of a fibre optic cable in the timing system was found to be poorly attached, and in new measurements the speed of the neutrinos did not exceed the speed of light.\n\na) What did the researchers measure, and how accurately did they state the distance and the time? Why was the result surprising?\n\nb) Calculate how long light takes to travel $730\\,\\text{km}$ in a vacuum. How large is a deviation of $60\\,\\text{ns}$ relative to the travel time, as a percentage? How far does light travel in $60\\,\\text{ns}$?\n\nc) What was later found in the measuring system, and what did the other experiments measure? Was the error in the original result a random error or a systematic error? Justify.\n\nd) Explain with an example why a single deviating measurement is not enough to overturn a widely tested physical theory.\n\nEnter in the answer box the relative deviation of part b) as a percentage.",
++      "text": "Source material: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (read 16 November 2026)\n\nDid neutrinos travel faster than light? In 2011 the OPERA experiment reported measurements by which neutrinos sent from CERN to Gran Sasso in Italy seemed to travel faster than light. CERN's page has the original press release and, above it, the later updates.\n\nAccording to the press release, the neutrinos seemed to travel the distance of $730\\,\\text{km}$ slightly faster than light. The distance was known to about $20\\,\\text{cm}$ and the travel time to better than $10\\,\\text{ns}$. In 2012 a connector of a fibre optic cable in the timing system was found to be poorly attached, and in new measurements the speed of the neutrinos did not exceed the speed of light.\n\na) What did the researchers measure, and how accurately did they state the distance and the time? Why was the result surprising?\n\nb) Calculate how long light takes to travel $730\\,\\text{km}$ in a vacuum. The neutrinos seemed to arrive $60\\,\\text{ns}$ earlier than light. How large is this deviation relative to the travel time, as a percentage? How far does light travel in $60\\,\\text{ns}$?\n\nc) What was later found in the measuring system, and what did the other experiments measure? Was the error in the original result a random error or a systematic error? Justify.\n\nd) Explain with an example why a single deviating measurement is not enough to overturn a widely tested physical theory.\n\nEnter in the answer box the relative deviation of part b) as a percentage.",
+       "kind": [
+         "data",
+         "error",
+diff --git a/fysiikkalabra/content/en/FY1/fy1-3/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-3/exercises/solutions.md
+index 4d01949b0f..6fa0824bdb 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-3/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-3/exercises/solutions.md
+@@ -106,7 +106,7 @@ The readings vary slightly because of random error, so the error is estimated as
+ 
+ **Find:** the share of the systematic error $\Delta t_\text{sys}$ (reading − true time) in the true time, $\varepsilon_\text{sys}$ as a percentage, with its sign
+ 
+-**Principle:** The delays are the same in every measurement, so they are systematic. A stopwatch that starts late lags behind and the reading is too short, and a stopwatch that stops late shows too much. So the delays act in opposite directions. The true time is obtained by subtracting the error from the reading, and the relative share is compared with the true time.
++**Principle:** The delays are the same in every measurement, so they are systematic. A stopwatch that starts late lags behind and the reading is too short, and a stopwatch that stops late shows too much. So the delays act in opposite directions. The true time is obtained by subtracting the error from the reading, and the relative share is calculated by dividing the error by the true time.
+ 
+ **Formula:** $$\begin{aligned} t_\text{reading} &= t_\text{true} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{reading} - t_\text{true} = \tau_2 - \tau_1 \\ t_\text{true} &= t_\text{reading} - \Delta t_\text{sys} \\ \varepsilon_\text{sys} &= \dfrac{\Delta t_\text{sys}}{t_\text{true}} \cdot 100\,\% \end{aligned}$$
+ 
+diff --git a/fysiikkalabra/content/en/FY1/fy1-4/lesson.md b/fysiikkalabra/content/en/FY1/fy1-4/lesson.md
+index 55ac3db874..6efc0e0795 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-4/lesson.md
++++ b/fysiikkalabra/content/en/FY1/fy1-4/lesson.md
+@@ -238,7 +238,7 @@ The measurements support the model only in the range that was measured, so estim
+ If the points curve systematically around the line, for example the points at the ends are above the line and the points in the middle below it, the linear model does not fit.
+ 
+ ```pysahdy
+-The voltage $U$ was measured for the load $x$ in the range $x = 2\ldots 10$. Which result for the voltage $U$ is more reliable, the one at $x = 6$ or the one at $x = 30$?
++The voltage $U$ was measured for the load $x$ in the range $x = 2\ldots 10$, and a straight line was fitted to the points. Which result for the voltage $U$ is more reliable, the one at $x = 6$ or the one at $x = 30$?
+ ---
+ The one at $x = 6$. It lies within the measured range (interpolation). At $x = 30$ the line is extended beyond that range (extrapolation), so the result is only an estimate.
+ ```
+diff --git a/fysiikkalabra/content/en/FY1/fy1-5/inquiry.json b/fysiikkalabra/content/en/FY1/fy1-5/inquiry.json
+index 9a8ced510c..104f4dd2cc 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-5/inquiry.json
++++ b/fysiikkalabra/content/en/FY1/fy1-5/inquiry.json
+@@ -263,7 +263,7 @@
+           },
+           {
+             "text": "The quotient $s : t$ is roughly the same in every row, so position is proportional to time and the speed is about $0.6\\,\\text{m/s}$.",
+-            "feedback": "The quotient is not the same: it decreases steadily from $0.90\\,\\text{m/s}$ to $0.56\\,\\text{m/s}$. This is not random scatter but follows from the initial position $s_0 \\approx 0.4\\,\\text{m}$."
++            "feedback": "The quotient is not the same: it decreases from $0.90\\,\\text{m/s}$ to $0.56\\,\\text{m/s}$. This is not random scatter but follows from the initial position $s_0 \\approx 0.4\\,\\text{m}$."
+           }
+         ]
+       }
+diff --git a/fysiikkalabra/content/en/FY1/fy1-7/exercises/solutions.md b/fysiikkalabra/content/en/FY1/fy1-7/exercises/solutions.md
+index 1472cbcad0..7b86497b1f 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-7/exercises/solutions.md
++++ b/fysiikkalabra/content/en/FY1/fy1-7/exercises/solutions.md
+@@ -100,7 +100,7 @@ An answer is accepted if it deviates from the correct value by at most $3\,\%$.
+ **Formula:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
+ **Conversions:** Not needed: the densities are in the same unit and the mass $m$ cancels.
+ **Substitution:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3.32$
+-**Model answer b):** Only the copper object has to be hollow. If both objects were solid and the same size, the copper object would be about $3.3$ times as massive as the aluminium object, because the density of copper is greater. For the masses to be equal, the copper object must have a cavity with no substance in it, so that its volume of substance is smaller than the volume seen from the outer dimensions. The aluminium object can be solid. If both are hollow, the cavity of the copper object must still be relatively larger.
++**Model answer b):** Only the copper object has to be hollow. If both objects were solid and the same size, the mass of the copper object would be about $3.3$ times the mass of the aluminium object, because the density of copper is greater. For the masses to be equal, the copper object must have a cavity with no substance in it, so that its volume of substance is smaller than the volume seen from the outer dimensions. The aluminium object can be solid. If both are hollow, the cavity of the copper object must still be relatively larger.
+ 
+ **Answer:** $3.32$ times, three significant figures, because the densities in the table are given to three significant figures ($8.96\,\text{g/cm}^3$ and $2.70\,\text{g/cm}^3$).
+ **Reasonableness:** Aluminium is less dense, so a greater volume of it is needed to get the same mass. Multiplying by whole numbers, $3 \cdot 2700 = 8100$ and $4 \cdot 2700 = 10\,800$, so the ratio $8960 : 2700$ is between three and four, closer to three, like $3.32$.
+diff --git a/fysiikkalabra/content/en/FY1/fy1-8/lesson.md b/fysiikkalabra/content/en/FY1/fy1-8/lesson.md
+index 181ca30204..b8de200b02 100644
+--- a/fysiikkalabra/content/en/FY1/fy1-8/lesson.md
++++ b/fysiikkalabra/content/en/FY1/fy1-8/lesson.md
+@@ -64,7 +64,7 @@ Choose the measuring range so that the quantity being measured is clearly larger
+ ### Lab record
+ A **lab record** is a log made during the experiment, not from memory afterwards. It contains the research question, the date, the equipment and its accuracy, the controlled variables, the measurements as a table with units, and observations, for example "the car veered sideways".
+ 
+-Record the readings as they are, so that the record stays objective and is not shaped by your own expectations. Do not quietly delete or correct a measurement that looks odd: mark it and write down what happened. A short example:
++Record the readings as they are, so that the record stays objective and is not shaped by your own expectations. Do not delete or correct an odd measurement without saying so: mark it and write down what happened. A short example:
+ 
+ | $s\ (\text{m})$ | $t_1\ (\text{s})$ | $t_2\ (\text{s})$ | $t_3\ (\text{s})$ | note |
+ |---|---|---|---|---|
+diff --git a/fysiikkalabra/content/en/FY1/rutiinit/fy1-r-yksikot.json b/fysiikkalabra/content/en/FY1/rutiinit/fy1-r-yksikot.json
+index b8f13c9699..4a112a70e9 100644
+--- a/fysiikkalabra/content/en/FY1/rutiinit/fy1-r-yksikot.json
++++ b/fysiikkalabra/content/en/FY1/rutiinit/fy1-r-yksikot.json
+@@ -118,7 +118,7 @@
+     "cm2-m2-vaarin-pain-ei-nelioity": "The conversion went the wrong way and the factor is not squared. The unit $\\text{m}^{2}$ is bigger, so the number should get smaller, and for an area the factor is squared: $1\\,\\text{cm}^{2}=(0.01\\,\\text{m})^{2}$.",
+     "gcm3-kgm3-ei-muunnosta": "The answer has the same number as the task. Convert the density from $\\text{g/cm}^{3}$ to $\\text{kg/m}^{3}$.",
+     "gcm3-kgm3-vain-tilavuus": "The volume was converted but the mass was not: a gram is a thousandth of a kilogram. Convert the mass too: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+-    "gcm3-kgm3-lineaarinen": "The volume factor is cubed: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, not $10^{-2}\\,\\text{m}^{3}$. Remember to convert the mass too: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
++    "gcm3-kgm3-lineaarinen": "The volume factor has to be cubed: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, not $10^{-2}\\,\\text{m}^{3}$. Remember to convert the mass too: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+     "min-s-ei-muunnosta": "The answer has the same number as the task. Convert the time from minutes to seconds.",
+     "min-s-kerrottu-100": "A minute does not have $100$ seconds but $60$: $1\\,\\text{min}=60\\,\\text{s}$.",
+     "cm3-l-ei-muunnosta": "The answer has the same number as the task. Convert the volume from $\\text{cm}^{3}$ to litres.",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
+index 56332c8846..22de843e3f 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/exercises.json
+@@ -98,7 +98,7 @@
+     {
+       "id": "fy1-1-L1-09",
+       "level": 1,
+-      "text": "Oletetaan pimennys, jossa Kuu peittää Auringon juuri ja juuri kokonaan. Silloin Aurinko ja Kuu näyttävät taivaalla suunnilleen yhtä suurilta. Kuun etäisyys Maasta on $3{,}84\\cdot10^{8}\\,\\text{m}$. Kuun halkaisija on $3{,}47\\cdot10^{6}\\,\\text{m}$ ja Auringon halkaisija $1{,}39\\cdot10^{9}\\,\\text{m}$.\n\nKohde näyttää yhtä suurelta, kun sen etäisyys on yhtä monta kertaa Kuun etäisyys kuin sen halkaisija on Kuun halkaisija. Mikä arvo on järkevä arvio Maan etäisyydelle Auringosta?",
++      "text": "Oletetaan pimennys, jossa Kuu peittää Auringon juuri ja juuri kokonaan. Silloin Aurinko ja Kuu näyttävät taivaalla suunnilleen yhtä suurilta. Kuun etäisyys Maasta on $3{,}84\\cdot10^{8}\\,\\text{m}$. Kuun halkaisija on $3{,}47\\cdot10^{6}\\,\\text{m}$ ja Auringon halkaisija $1{,}39\\cdot10^{9}\\,\\text{m}$.\n\nKohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Mikä arvo on järkevä arvio Maan etäisyydelle Auringosta?",
+       "figure": "fy1-1/eclipse",
+       "kind": [
+         "concept",
+@@ -119,7 +119,7 @@
+         },
+         {
+           "text": "Noin $1{,}5\\cdot10^{8}\\,\\text{m}$",
+-          "feedback": "Tämä on alle puolet Kuun etäisyydestä. Silloin Aurinko olisi Kuuta lähempänä ja näyttäisi tuhat kertaa Kuuta suuremmalta. Jos muistat luvun $150$ miljoonaa, se on etäisyys kilometreinä. Metreinä se on $1{,}5\\cdot10^{11}$."
++          "feedback": "Tämä on alle puolet Kuun etäisyydestä. Silloin Aurinko olisi Kuuta lähempänä. Se on mahdotonta: etäisyys on pienempi kuin Auringon säde, joka on noin $7\\cdot10^{8}\\,\\text{m}$. Jos muistat luvun $150$ miljoonaa, se on etäisyys kilometreinä. Metreinä se on $1{,}5\\cdot10^{11}$."
+         },
+         {
+           "text": "Noin $1{,}5\\cdot10^{13}\\,\\text{m}$",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/solutions.md
+index 9a093ed128..216cfcebd2 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-1/exercises/solutions.md
+@@ -212,7 +212,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
+ ## fy1-1-L1-09
+ **Annettu:** Kuun etäisyys $3{,}84\cdot10^{8}\,\text{m}$, Kuun halkaisija $3{,}47\cdot10^{6}\,\text{m}$, Auringon halkaisija $1{,}39\cdot10^{9}\,\text{m}$. Pimennyksessä Aurinko ja Kuu näyttävät yhtä suurilta.
+ **Kysytty:** Maan etäisyys Auringosta $d_\text{A}$. Se valitaan neljästä vaihtoehdosta, joiden suuruusluokka on eri.
+-**Periaate:** Kohde näyttää yhtä suurelta, kun sen etäisyys on yhtä monta kertaa Kuun etäisyys kuin sen halkaisija on Kuun halkaisija. Tehtävässä oletetaan pimennys, jossa Aurinko ja Kuu näyttävät suunnilleen yhtä suurilta. Siksi etäisyyksien suhde on suunnilleen sama kuin halkaisijoiden suhde.
++**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Tehtävässä oletetaan pimennys, jossa Aurinko ja Kuu näyttävät suunnilleen yhtä suurilta. Siksi etäisyyksien suhde on suunnilleen sama kuin halkaisijoiden suhde.
+ **Mallivastaus:** Halkaisijoiden suhde on $\dfrac{1{,}39\cdot10^{9}\,\text{m}}{3{,}47\cdot10^{6}\,\text{m}}\approx400$. Siksi $$\begin{aligned} d_\text{A}&\approx400\cdot3{,}84\cdot10^{8}\,\text{m} \\ &\approx1{,}5\cdot10^{11}\,\text{m} \end{aligned}$$. Se on oikea vastaus. Arvo $1{,}5\cdot10^{8}\,\text{m}$ on alle puolet Kuun etäisyydestä, joten Aurinko olisi Kuuta lähempänä. Arvo $1{,}5\cdot10^{9}\,\text{m}$ on vain noin $4$ kertaa Kuun etäisyys. Arvo $1{,}5\cdot10^{13}\,\text{m}$ on noin $39\,000$ kertaa Kuun etäisyys. Kumpikaan ei vastaa kerrointa $400$.
+ **Järkevyys:** Valo kulkee matkan $1{,}5\cdot10^{11}\,\text{m} : 3{,}0\cdot10^{8}\,\text{m/s} = 5{,}0\cdot10^{2}\,\text{s}$ eli noin $8\,\text{min}$. Se on Auringon valon tunnettu kulkuaika.
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/solutions.md
+index 973f9891b4..81e6c8bf83 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-2/exercises/solutions.md
+@@ -213,7 +213,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$. Se on kiihtyvyyde
+ **Muunnokset:** Kilowattitunnin paikalle kirjoitetaan $1000\,\text{W}\cdot3600\,\text{s}$, eli $1\,\text{kWh} = 3{,}6\,\text{MJ}$. $E_\text{A} = 0{,}65\cdot1000\,\text{W}\cdot3600\,\text{s} = 2{,}34\cdot10^{6}\,\text{J}$, $E_\text{B} = 2{,}20\cdot10^{6}\,\text{J}$ ja $P_\text{B} = 0{,}100\cdot1000\,\text{W} = 100\,\text{W}$. Sekunnit muunnetaan tunneiksi, $1\,\text{h} = 3600\,\text{s}$.
+ **Sijoitus:** $t_\text{A} = \dfrac{2{,}34\cdot10^{6}\,\text{J}}{85{,}0\,\text{W}} = 2{,}753\cdot10^{4}\,\text{s} = 7{,}647\,\text{h}$ ja $t_\text{B} = \dfrac{2{,}20\cdot10^{6}\,\text{J}}{100\,\text{W}} = 2{,}20\cdot10^{4}\,\text{s} = 6{,}111\,\text{h}$. Erotus $7{,}647\,\text{h} - 6{,}111\,\text{h} = 1{,}54\,\text{h} \approx 1{,}5\,\text{h}$
+ **Vastaus:** virtalähde A toimii kauemmin, noin $1{,}5\,\text{h}$, kaksi merkitsevää numeroa kuten energiassa $0{,}65\,\text{kWh}$. Virtalähteen B energia on vain $0{,}61\,\text{kWh}$, ja sen teho on suurempi. Väite ei siis ole oikein.
+-**Järkevyys:** Virtalähteen A energia $650\,\text{Wh}$ jaettuna tehon $85\,\text{W}$ arviolla $90\,\text{W}$ antaa noin $7\,\text{h}$. Virtalähteen B energia on $2{,}2:3{,}6 = 0{,}61\,\text{kWh}$, ja $610\,\text{Wh} : 100\,\text{W}$ on noin $6\,\text{h}$.
++**Järkevyys:** Virtalähteen A energia $650\,\text{Wh}$ jaettuna teholla $90\,\text{W}$ (tehon $85\,\text{W}$ pyöristetty arvo) antaa noin $7\,\text{h}$. Virtalähteen B energia on $2{,}2:3{,}6 = 0{,}61\,\text{kWh}$, ja $610\,\text{Wh} : 100\,\text{W}$ on noin $6\,\text{h}$.
+ 
+ ## fy1-2-L1-10
+ **Annettu:** taulukosta (MAFY-taulukko, Aurinkokunta) Kuun keskietäisyys Maasta $s = 384\,400\,\text{km}$; valon nopeus $c = 2{,}998\cdot10^{8}\,\text{m/s}$
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/exercises.json b/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/exercises.json
+index 0ca383866f..960fbd0fdc 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/exercises.json
+@@ -448,7 +448,7 @@
+     {
+       "id": "fy1-3-L3-06",
+       "level": 3,
+-      "text": "Aineisto: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (luettu 16. marraskuuta 2026)\n\nKulkivatko neutriinot valoa nopeammin? Neutriino on hyvin pieni hiukkanen. CERN on eurooppalainen tutkimuskeskus. Vuonna 2011 OPERA-kokeen tutkijat kertoivat mittauksista. CERNistä lähetettiin neutriinoja Italiaan Gran Sasson laboratorioon. Mittausten mukaan neutriinot näyttivät kulkevan valoa nopeammin. CERNin sivulla on ensin myöhemmät päivitykset. Alkuperäinen tiedote on sivulla niiden alapuolella.\n\nTiedotteen mukaan neutriinot näyttivät kulkevan $730\\,\\text{km}$:n matkan hieman valoa nopeammin. Matka tunnettiin noin $20\\,\\text{cm}$:n tarkkuudella. Kulkuaika tunnettiin alle $10\\,\\text{ns}$:n tarkkuudella. Vuonna 2012 huomattiin, että ajanmittauksen valokuitukaapelin liitin oli huonosti kiinni. Uusissa mittauksissa neutriinojen nopeus ei ylittänyt valon nopeutta.\n\na) Mitä tutkijat mittasivat? Kuinka tarkasti he ilmoittivat matkan ja ajan? Miksi tulos oli yllättävä?\n\nb) Laske, kuinka kauan valolta kuluu $730\\,\\text{km}$:n matkaan tyhjiössä. Kuinka suuri on $60\\,\\text{ns}$:n poikkeaman suhteellinen osuus kulkuajasta prosentteina? Kuinka pitkän matkan valo kulkee $60\\,\\text{ns}$:ssa?\n\nc) Mitä mittauslaitteistosta löydettiin myöhemmin? Mitä muut kokeet mittasivat? Oliko alkuperäisen tuloksen virhe satunnaisvirhe vai systemaattinen virhe? Perustele.\n\nd) Fysiikan teoriaa on usein testattu monissa kokeissa. Selitä esimerkin avulla, miksi yksi poikkeava mittaustulos ei riitä osoittamaan, että tällainen teoria on väärä.\n\nVastauskenttään tulee kohdan b) suhteellinen poikkeama prosentteina.",
++      "text": "Aineisto: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (luettu 16. marraskuuta 2026)\n\nKulkivatko neutriinot valoa nopeammin? Neutriino on hyvin pieni hiukkanen. CERN on eurooppalainen tutkimuskeskus. Vuonna 2011 OPERA-kokeen tutkijat kertoivat mittauksista. CERNistä lähetettiin neutriinoja Italiaan Gran Sasson laboratorioon. Mittausten mukaan neutriinot näyttivät kulkevan valoa nopeammin. CERNin sivulla on ensin myöhemmät päivitykset. Alkuperäinen tiedote on sivulla niiden alapuolella.\n\nTiedotteen mukaan neutriinot näyttivät kulkevan $730\\,\\text{km}$:n matkan hieman valoa nopeammin. Matka tunnettiin noin $20\\,\\text{cm}$:n tarkkuudella. Kulkuaika tunnettiin alle $10\\,\\text{ns}$:n tarkkuudella. Vuonna 2012 huomattiin, että ajanmittauksen valokuitukaapelin liitin oli huonosti kiinni. Uusissa mittauksissa neutriinojen nopeus ei ylittänyt valon nopeutta.\n\na) Mitä tutkijat mittasivat? Kuinka tarkasti he ilmoittivat matkan ja ajan? Miksi tulos oli yllättävä?\n\nb) Laske, kuinka kauan valolta kuluu $730\\,\\text{km}$:n matkaan tyhjiössä. Neutriinot näyttivät saapuvan $60\\,\\text{ns}$ aikaisemmin kuin valo. Kuinka suuri on tämän poikkeaman suhteellinen osuus kulkuajasta prosentteina? Kuinka pitkän matkan valo kulkee $60\\,\\text{ns}$:ssa?\n\nc) Mitä mittauslaitteistosta löydettiin myöhemmin? Mitä muut kokeet mittasivat? Oliko alkuperäisen tuloksen virhe satunnaisvirhe vai systemaattinen virhe? Perustele.\n\nd) Fysiikan teoriaa on usein testattu monissa kokeissa. Selitä esimerkin avulla, miksi yksi poikkeava mittaustulos ei riitä osoittamaan, että tällainen teoria on väärä.\n\nVastauskenttään tulee kohdan b) suhteellinen poikkeama prosentteina.",
+       "kind": [
+         "data",
+         "error",
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/solutions.md
+index de134a7986..1cd1f24fe4 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-3/exercises/solutions.md
+@@ -94,7 +94,7 @@
+ 
+ **Kysytty:** systemaattisen virheen $\Delta t_\text{sys}$ (lukema − oikea aika) suhteellinen osuus oikeasta ajasta $\varepsilon_\text{sys}$ prosentteina, etumerkkeineen
+ 
+-**Periaate:** Viiveet ovat joka mittauksessa samat, joten ne ovat systemaattisia. Myöhään käynnistyvä kello jää jälkeen, ja lukema on liian lyhyt. Myöhään pysäytettävä kello näyttää liikaa. Viiveet vaikuttavat siis vastakkaisiin suuntiin. Oikea aika saadaan vähentämällä virhe lukemasta. Suhteellinen osuus verrataan oikeaan aikaan.
++**Periaate:** Viiveet ovat joka mittauksessa samat, joten ne ovat systemaattisia. Myöhään käynnistyvä kello jää jälkeen, ja lukema on liian lyhyt. Myöhään pysäytettävä kello näyttää liikaa. Viiveet vaikuttavat siis vastakkaisiin suuntiin. Oikea aika saadaan vähentämällä virhe lukemasta. Suhteellinen osuus lasketaan jakamalla virhe oikealla ajalla.
+ 
+ **Kaava:** $$\begin{aligned} t_\text{lukema} &= t_\text{oikea} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{lukema} - t_\text{oikea} = \tau_2 - \tau_1 \\ t_\text{oikea} &= t_\text{lukema} - \Delta t_\text{sys} \\ \varepsilon_\text{sys} &= \dfrac{\Delta t_\text{sys}}{t_\text{oikea}} \cdot 100\,\% \end{aligned}$$
+ 
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-4/lesson.md b/fysiikkalabra/content/fi-easy/FY1/fy1-4/lesson.md
+index 0bc8e4c014..41f1ff9d0a 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-4/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-4/lesson.md
+@@ -240,7 +240,7 @@ Suoraa voi jatkaa mitatun alueen ulkopuolelle. Sitä kutsutaan ekstrapoloinniksi
+ Pisteet voivat kaareutua eli taipua käyräksi suoran ympärillä. Ne poikkeavat suorasta systemaattisesti eli aina samalla tavalla. Esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella. Silloin lineaarinen malli ei sovi.
+ 
+ ```pysahdy
+-Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$. Kummassa arvossa jännitteen $U$ tulos on luotettavampi: kun $x = 6$ vai kun $x = 30$?
++Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$, ja pisteisiin sovitettiin suora. Kummassa arvossa jännitteen $U$ tulos on luotettavampi: kun $x = 6$ vai kun $x = 30$?
+ ---
+ Kun $x = 6$. Se on mitatulla alueella (interpolointi). Kohdassa $x = 30$ suoraa jatketaan mitatun alueen ulkopuolelle (ekstrapolointi). Silloin tulos on vain arvio.
+ ```
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-5/inquiry.json b/fysiikkalabra/content/fi-easy/FY1/fy1-5/inquiry.json
+index a277181cf2..431488cd10 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-5/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-5/inquiry.json
+@@ -263,7 +263,7 @@
+           },
+           {
+             "text": "Osamäärä $s : t$ on suunnilleen sama joka rivillä. Paikka on verrannollinen aikaan, ja nopeus on noin $0{,}6\\,\\text{m/s}$.",
+-            "feedback": "Osamäärä ei ole sama. Se pienenee tasaisesti $0{,}90\\,\\text{m/s}$:sta $0{,}56\\,\\text{m/s}$:iin. Tämä ei ole satunnaista hajontaa. Se seuraa alkupaikasta $s_0 \\approx 0{,}4\\,\\text{m}$."
++            "feedback": "Osamäärä ei ole sama. Se pienenee $0{,}90\\,\\text{m/s}$:sta $0{,}56\\,\\text{m/s}$:iin. Tämä ei ole satunnaista hajontaa. Se seuraa alkupaikasta $s_0 \\approx 0{,}4\\,\\text{m}$."
+           }
+         ]
+       }
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-6/inquiry.json b/fysiikkalabra/content/fi-easy/FY1/fy1-6/inquiry.json
+index 79970324d5..f84de7bdf2 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-6/inquiry.json
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-6/inquiry.json
+@@ -354,7 +354,7 @@
+         "Sanon, että tyhjiössä nopeus kasvaa joka sekunti saman verran, noin $9{,}81\\,\\text{m/s}$, ja nimeän tämän putoamiskiihtyvyydeksi $g$.",
+         "Sanon taulukon luvuilla, että tyhjiössä eri massaisten pallojen nopeudet ovat samat.",
+         "Sanon, että ilmassa nopeus jää pienemmäksi kuin $g\\,t$ ja että ero on suurempi kevyellä pallolla.",
+-        "Sanon, että luvut ovat simulaation mallin arvoja, en mittauksia."
++        "Sanon, että luvut ovat simulaation mallin arvoja, eivät mittauksia."
+       ],
+       "model": "Simulaation mallin arvojen mukaan nopeus kasvaa tyhjiössä joka sekunti saman verran. Hetkillä $1{,}0\\,\\text{s}$, $2{,}0\\,\\text{s}$ ja $3{,}0\\,\\text{s}$ nopeus oli noin $9{,}8\\,\\text{m/s}$, $19{,}6\\,\\text{m/s}$ ja $29{,}4\\,\\text{m/s}$. Nopeuden kasvu sekunnissa on siis vakio, $g = 9{,}81\\,\\text{m/s}^2$, ja nopeus on $v = g\\,t$. Mallissa pallon massa ei vaikuttanut. Kun pallon B massa vaihtui, sen nopeus oli joka rivillä sama kuin pallon A nopeus. Ilmassa nopeus jäi pienemmäksi kuin $g\\,t$. Hetkellä $4{,}0\\,\\text{s}$ kevyen pallon ($0{,}1\\,\\text{kg}$) nopeus oli vain noin $10{,}5\\,\\text{m/s}$. Raskaan pallon ($10\\,\\text{kg}$) nopeus oli noin $37{,}5\\,\\text{m/s}$, ja kaavan arvo on $39{,}2\\,\\text{m/s}$. Pallot olivat samankokoiset. Siksi ero tulee ilmanvastuksesta: se hidastaa sitä enemmän, mitä pienempi massa on. Massa vaikuttaa vain siksi, että ilma on mukana. Kokeiden 1 ja 2 luvut ovat simulaation mallin arvoja. Ne toistavat kaavan $v = g\\,t$ eivätkä todista sitä. Ilman vaikutus näkyy vasta kokeessa 3."
+     },
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/solutions.md b/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/solutions.md
+index abb553172d..218acfa601 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-7/exercises/solutions.md
+@@ -96,7 +96,7 @@
+ **Kaava:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
+ **Muunnokset:** Ei tarvita. Tiheydet ovat samassa yksikössä. Massa $m$ supistuu pois.
+ **Sijoitus:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3{,}32$
+-**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappale olisi noin $3{,}3$ kertaa niin massiivinen kuin alumiinikappale, koska kuparin tiheys on suurempi. Massat ovat kuitenkin yhtä suuret. Siksi kuparikappaleessa on oltava onkalo eli tyhjä kohta, jossa ei ole ainetta. Silloin kuparin tilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
++**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappaleen massa olisi noin $3{,}3$ kertaa alumiinikappaleen massa, koska kuparin tiheys on suurempi. Massat ovat kuitenkin yhtä suuret. Siksi kuparikappaleessa on oltava onkalo eli tyhjä kohta, jossa ei ole ainetta. Silloin kuparin tilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
+ 
+ **Vastaus:** $3{,}32$ kertaa. Vastauksessa on kolme merkitsevää numeroa. Taulukon tiheydet on annettu kolmen merkitsevän numeron tarkkuudella ($8{,}96\,\text{g/cm}^3$ ja $2{,}70\,\text{g/cm}^3$).
+ **Järkevyys:** Alumiinin tiheys on pienempi. Siksi alumiinia tarvitaan suurempi tilavuus, jotta massa on sama. Kerro luku $2700$ kokonaisluvuilla $3$ ja $4$: $3 \cdot 2700 = 8100$ ja $4 \cdot 2700 = 10\,800$. Suhde $8960 : 2700$ on siis kolmen ja neljän välissä ja lähempänä kolmea. Tulos $3{,}32$ sopii tähän.
+diff --git a/fysiikkalabra/content/fi-easy/FY1/fy1-8/lesson.md b/fysiikkalabra/content/fi-easy/FY1/fy1-8/lesson.md
+index c5ca6f9366..c58f0923c4 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/fy1-8/lesson.md
++++ b/fysiikkalabra/content/fi-easy/FY1/fy1-8/lesson.md
+@@ -79,7 +79,7 @@ Valitse mittausalue niin, että mitattava suure on selvästi suurempi kuin mitta
+ - mittaukset taulukkona yksiköineen
+ - havainnot, esimerkiksi "auto kääntyi sivuun".
+ 
+-Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu omien odotusten mukaiseksi. Älä poista tai korjaa hiljaa mittausta, joka näyttää oudolta. Merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
++Kirjaa lukemat sellaisenaan. Silloin kirjaus pysyy objektiivisena eli ei muutu omien odotusten mukaiseksi. Älä poista tai korjaa outoa mittausta kertomatta siitä. Merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
+ 
+ | $s\ (\text{m})$ | $t_1\ (\text{s})$ | $t_2\ (\text{s})$ | $t_3\ (\text{s})$ | huomio |
+ |---|---|---|---|---|
+diff --git a/fysiikkalabra/content/fi-easy/FY1/rutiinit/fy1-r-yksikot.json b/fysiikkalabra/content/fi-easy/FY1/rutiinit/fy1-r-yksikot.json
+index 26f2d88bc1..561e4b7932 100644
+--- a/fysiikkalabra/content/fi-easy/FY1/rutiinit/fy1-r-yksikot.json
++++ b/fysiikkalabra/content/fi-easy/FY1/rutiinit/fy1-r-yksikot.json
+@@ -118,7 +118,7 @@
+     "cm2-m2-vaarin-pain-ei-nelioity": "Muunnos meni väärään suuntaan, ja kerroin on neliöimättä. Yksikkö $\\text{m}^{2}$ on suurempi, joten luvun pitää pienentyä, ja pinta-alassa kerroin neliöidään: $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}$.",
+     "gcm3-kgm3-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna tiheys yksiköstä $\\text{g/cm}^{3}$ yksikköön $\\text{kg/m}^{3}$.",
+     "gcm3-kgm3-vain-tilavuus": "Tilavuus on muutettu, mutta massaa ei: gramma on tuhannesosa kilogrammasta. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+-    "gcm3-kgm3-lineaarinen": "Tilavuuden muunnoskerroin on kuutioitu: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, ei $10^{-2}\\,\\text{m}^{3}$. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
++    "gcm3-kgm3-lineaarinen": "Tilavuuden muunnoskerroin pitää kuutioida: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, ei $10^{-2}\\,\\text{m}^{3}$. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+     "min-s-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna aika minuuteista sekunneiksi.",
+     "min-s-kerrottu-100": "Minuutissa ei ole $100$ vaan $60$ sekuntia: $1\\,\\text{min}=60\\,\\text{s}$.",
+     "cm3-l-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna tilavuus yksiköstä $\\text{cm}^{3}$ litroiksi.",
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-1/exercises/exercises.json b/fysiikkalabra/content/fi/FY1/fy1-1/exercises/exercises.json
+index 9f6f9acbd3..9c1669b54e 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-1/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-1/exercises/exercises.json
+@@ -98,7 +98,7 @@
+     {
+       "id": "fy1-1-L1-09",
+       "level": 1,
+-      "text": "Oletetaan pimennystilanne, jossa Kuu peittää Auringon juuri ja juuri kokonaan. Aurinko ja Kuu näyttävät silloin taivaalla likimain yhtä suurilta. Kuun etäisyys Maasta on $3{,}84\\cdot10^{8}\\,\\text{m}$, Kuun halkaisija $3{,}47\\cdot10^{6}\\,\\text{m}$ ja Auringon halkaisija $1{,}39\\cdot10^{9}\\,\\text{m}$.\n\nKohde näyttää yhtä suurelta, kun sen etäisyys on yhtä monta kertaa Kuun etäisyys kuin sen halkaisija on Kuun halkaisija. Mikä arvo on järkevä arvio Maan etäisyydelle Auringosta?",
++      "text": "Oletetaan pimennystilanne, jossa Kuu peittää Auringon juuri ja juuri kokonaan. Aurinko ja Kuu näyttävät silloin taivaalla likimain yhtä suurilta. Kuun etäisyys Maasta on $3{,}84\\cdot10^{8}\\,\\text{m}$, Kuun halkaisija $3{,}47\\cdot10^{6}\\,\\text{m}$ ja Auringon halkaisija $1{,}39\\cdot10^{9}\\,\\text{m}$.\n\nKohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Mikä arvo on järkevä arvio Maan etäisyydelle Auringosta?",
+       "figure": "fy1-1/eclipse",
+       "kind": [
+         "concept",
+@@ -119,7 +119,7 @@
+         },
+         {
+           "text": "Noin $1{,}5\\cdot10^{8}\\,\\text{m}$",
+-          "feedback": "Tämä on alle puolet Kuun etäisyydestä, joten Aurinko olisi Kuuta lähempänä ja näyttäisi tuhat kertaa Kuuta suuremmalta. Jos muistat luvun $150$ miljoonaa, se on etäisyys kilometreinä; metreinä se on $1{,}5\\cdot10^{11}$."
++          "feedback": "Tämä on alle puolet Kuun etäisyydestä, joten Aurinko olisi Kuuta lähempänä. Se on mahdotonta: etäisyys on pienempi kuin Auringon säde, joka on noin $7\\cdot10^{8}\\,\\text{m}$. Jos muistat luvun $150$ miljoonaa, se on etäisyys kilometreinä; metreinä se on $1{,}5\\cdot10^{11}$."
+         },
+         {
+           "text": "Noin $1{,}5\\cdot10^{13}\\,\\text{m}$",
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-1/exercises/solutions.md b/fysiikkalabra/content/fi/FY1/fy1-1/exercises/solutions.md
+index c16e318927..ca7f4f8778 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-1/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY1/fy1-1/exercises/solutions.md
+@@ -212,7 +212,7 @@ Malli ja havainto sopivat siis yhteen niin tarkasti kuin vertailu sallii, ja hav
+ ## fy1-1-L1-09
+ **Annettu:** Kuun etäisyys $3{,}84\cdot10^{8}\,\text{m}$, Kuun halkaisija $3{,}47\cdot10^{6}\,\text{m}$, Auringon halkaisija $1{,}39\cdot10^{9}\,\text{m}$; pimennyksessä Aurinko ja Kuu näyttävät yhtä suurilta.
+ **Kysytty:** Maan etäisyys Auringosta $d_\text{A}$, valittuna neljästä suuruusluokaltaan eri vaihtoehdosta.
+-**Periaate:** Kohde näyttää yhtä suurelta, kun sen etäisyys on yhtä monta kertaa Kuun etäisyys kuin sen halkaisija on Kuun halkaisija. Tehtävän oletuksen mukaisessa pimennystilanteessa Aurinko ja Kuu näyttävät likimain yhtä suurilta, joten etäisyyksien suhde on likimain sama kuin halkaisijoiden suhde.
++**Periaate:** Kohde näyttää yhtä suurelta kuin Kuu, kun se on yhtä monta kertaa Kuuta kauempana kuin se on Kuuta leveämpi. Tehtävän oletuksen mukaisessa pimennystilanteessa Aurinko ja Kuu näyttävät likimain yhtä suurilta, joten etäisyyksien suhde on likimain sama kuin halkaisijoiden suhde.
+ **Mallivastaus:** Halkaisijoiden suhde on $\dfrac{1{,}39\cdot10^{9}\,\text{m}}{3{,}47\cdot10^{6}\,\text{m}}\approx400$, joten $$\begin{aligned} d_\text{A}&\approx400\cdot3{,}84\cdot10^{8}\,\text{m} \\ &\approx1{,}5\cdot10^{11}\,\text{m} \end{aligned}$$. Se on oikea vastaus. Arvo $1{,}5\cdot10^{8}\,\text{m}$ on alle puolet Kuun etäisyydestä, joten Aurinko olisi Kuuta lähempänä. Arvo $1{,}5\cdot10^{9}\,\text{m}$ on vain noin $4$ kertaa Kuun etäisyys, ja arvo $1{,}5\cdot10^{13}\,\text{m}$ noin $39\,000$ kertaa; kumpikaan ei vastaa kerrointa $400$.
+ **Järkevyys:** Valo kulkee matkan $1{,}5\cdot10^{11}\,\text{m} : 3{,}0\cdot10^{8}\,\text{m/s} = 5{,}0\cdot10^{2}\,\text{s}$ eli noin $8\,\text{min}$, mikä on Auringon valon tunnettu kulkuaika.
+ 
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-2/exercises/solutions.md b/fysiikkalabra/content/fi/FY1/fy1-2/exercises/solutions.md
+index b2b349a594..b12d329b11 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-2/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY1/fy1-2/exercises/solutions.md
+@@ -213,7 +213,7 @@ Neliöity aika nimittäjässä antaa yksikön $\text{km/h}^2$, joka on kiihtyvyy
+ **Muunnokset:** Kilowattitunnin paikalle kirjoitetaan $1000\,\text{W}\cdot3600\,\text{s}$, eli $1\,\text{kWh} = 3{,}6\,\text{MJ}$. $E_\text{A} = 0{,}65\cdot1000\,\text{W}\cdot3600\,\text{s} = 2{,}34\cdot10^{6}\,\text{J}$, $E_\text{B} = 2{,}20\cdot10^{6}\,\text{J}$ ja $P_\text{B} = 0{,}100\cdot1000\,\text{W} = 100\,\text{W}$. Sekunnit muunnetaan tunneiksi, $1\,\text{h} = 3600\,\text{s}$.
+ **Sijoitus:** $t_\text{A} = \dfrac{2{,}34\cdot10^{6}\,\text{J}}{85{,}0\,\text{W}} = 2{,}753\cdot10^{4}\,\text{s} = 7{,}647\,\text{h}$ ja $t_\text{B} = \dfrac{2{,}20\cdot10^{6}\,\text{J}}{100\,\text{W}} = 2{,}20\cdot10^{4}\,\text{s} = 6{,}111\,\text{h}$. Erotus $7{,}647\,\text{h} - 6{,}111\,\text{h} = 1{,}54\,\text{h} \approx 1{,}5\,\text{h}$
+ **Vastaus:** virtalähde A toimii kauemmin, noin $1{,}5\,\text{h}$, kaksi merkitsevää numeroa kuten energiassa $0{,}65\,\text{kWh}$. Virtalähteen B energia on vain $0{,}61\,\text{kWh}$, ja sen teho on suurempi. Väite ei siis ole oikein.
+-**Järkevyys:** Virtalähteen A energia $650\,\text{Wh}$ jaettuna tehon $85\,\text{W}$ arviolla $90\,\text{W}$ antaa noin $7\,\text{h}$. Virtalähteen B energia on $2{,}2:3{,}6 = 0{,}61\,\text{kWh}$, ja $610\,\text{Wh} : 100\,\text{W}$ on noin $6\,\text{h}$.
++**Järkevyys:** Virtalähteen A energia $650\,\text{Wh}$ jaettuna teholla $90\,\text{W}$ (tehon $85\,\text{W}$ pyöristetty arvo) antaa noin $7\,\text{h}$. Virtalähteen B energia on $2{,}2:3{,}6 = 0{,}61\,\text{kWh}$, ja $610\,\text{Wh} : 100\,\text{W}$ on noin $6\,\text{h}$.
+ 
+ ## fy1-2-L1-10
+ **Annettu:** taulukosta (MAFY-taulukko, Aurinkokunta) Kuun keskietäisyys Maasta $s = 384\,400\,\text{km}$; valon nopeus $c = 2{,}998\cdot10^{8}\,\text{m/s}$
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-3/exercises/exercises.json b/fysiikkalabra/content/fi/FY1/fy1-3/exercises/exercises.json
+index 8e0cb61b74..3e1ec77f80 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-3/exercises/exercises.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-3/exercises/exercises.json
+@@ -448,7 +448,7 @@
+     {
+       "id": "fy1-3-L3-06",
+       "level": 3,
+-      "text": "Aineisto: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (luettu 16. marraskuuta 2026)\n\nKulkivatko neutriinot valoa nopeammin? Vuonna 2011 OPERA-koe raportoi mittauksista, joiden perusteella CERNistä Italian Gran Sassoon lähetetyt neutriinot näyttivät kulkevan valoa nopeammin. CERNin sivulla on alkuperäinen tiedote ja sen yläpuolella myöhemmät päivitykset.\n\nTiedotteen mukaan neutriinot näyttivät kulkevan $730\\,\\text{km}$:n matkan hieman valoa nopeammin. Matka tunnettiin noin $20\\,\\text{cm}$:n ja kulkuaika alle $10\\,\\text{ns}$:n tarkkuudella. Vuonna 2012 ajanmittauksen valokuitukaapelin liitin todettiin huonosti kiinnitetyksi, ja uusissa mittauksissa neutriinojen nopeus ei ylittänyt valon nopeutta.\n\na) Mitä tutkijat mittasivat, ja kuinka tarkasti he ilmoittivat matkan ja ajan? Miksi tulos oli yllättävä?\n\nb) Laske, kuinka kauan valolta kuluu $730\\,\\text{km}$:n matkaan tyhjiössä. Kuinka suuri on $60\\,\\text{ns}$:n poikkeaman suhteellinen osuus kulkuajasta prosentteina? Kuinka pitkän matkan valo kulkee $60\\,\\text{ns}$:ssa?\n\nc) Mitä mittausjärjestelmästä myöhemmin havaittiin, ja mitä muut kokeet mittasivat? Oliko alkuperäisen tuloksen virhe satunnaisvirhe vai systemaattinen virhe? Perustele.\n\nd) Selitä esimerkin avulla, miksi yksittäinen poikkeava mittaustulos ei riitä kumoamaan laajasti testattua fysikaalista teoriaa.\n\nVastauskenttään tulee kohdan b) suhteellinen poikkeama prosentteina.",
++      "text": "Aineisto: <a href=\"https://home.cern/opera-experiment-reports-anomaly-in-flight-time-of-neutrinos-from-cern-to-gran-sasso/\" target=\"_blank\" rel=\"noopener\">CERN – OPERA experiment reports anomaly in flight time of neutrinos from CERN to Gran Sasso</a> (luettu 16. marraskuuta 2026)\n\nKulkivatko neutriinot valoa nopeammin? Vuonna 2011 OPERA-koe raportoi mittauksista, joiden perusteella CERNistä Italian Gran Sassoon lähetetyt neutriinot näyttivät kulkevan valoa nopeammin. CERNin sivulla on alkuperäinen tiedote ja sen yläpuolella myöhemmät päivitykset.\n\nTiedotteen mukaan neutriinot näyttivät kulkevan $730\\,\\text{km}$:n matkan hieman valoa nopeammin. Matka tunnettiin noin $20\\,\\text{cm}$:n ja kulkuaika alle $10\\,\\text{ns}$:n tarkkuudella. Vuonna 2012 ajanmittauksen valokuitukaapelin liitin todettiin huonosti kiinnitetyksi, ja uusissa mittauksissa neutriinojen nopeus ei ylittänyt valon nopeutta.\n\na) Mitä tutkijat mittasivat, ja kuinka tarkasti he ilmoittivat matkan ja ajan? Miksi tulos oli yllättävä?\n\nb) Laske, kuinka kauan valolta kuluu $730\\,\\text{km}$:n matkaan tyhjiössä. Neutriinot näyttivät saapuvan $60\\,\\text{ns}$ aikaisemmin kuin valo. Kuinka suuri on tämän poikkeaman suhteellinen osuus kulkuajasta prosentteina? Kuinka pitkän matkan valo kulkee $60\\,\\text{ns}$:ssa?\n\nc) Mitä mittausjärjestelmästä myöhemmin havaittiin, ja mitä muut kokeet mittasivat? Oliko alkuperäisen tuloksen virhe satunnaisvirhe vai systemaattinen virhe? Perustele.\n\nd) Selitä esimerkin avulla, miksi yksittäinen poikkeava mittaustulos ei riitä kumoamaan laajasti testattua fysikaalista teoriaa.\n\nVastauskenttään tulee kohdan b) suhteellinen poikkeama prosentteina.",
+       "kind": [
+         "data",
+         "error",
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-3/exercises/solutions.md b/fysiikkalabra/content/fi/FY1/fy1-3/exercises/solutions.md
+index a23c8e1116..090d0aa2ed 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-3/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY1/fy1-3/exercises/solutions.md
+@@ -94,7 +94,7 @@
+ 
+ **Kysytty:** systemaattisen virheen $\Delta t_\text{sys}$ (lukema − oikea aika) suhteellinen osuus oikeasta ajasta $\varepsilon_\text{sys}$ prosentteina, etumerkkeineen
+ 
+-**Periaate:** Viiveet ovat joka mittauksessa samat, joten ne ovat systemaattisia. Myöhään käynnistyvä kello jää jälkeen ja lukema on liian lyhyt, ja myöhään pysäytettävä kello näyttää liikaa. Viiveet vaikuttavat siis vastakkaisiin suuntiin. Oikea aika saadaan lukemasta vähentämällä virhe, ja suhteellinen osuus verrataan oikeaan aikaan.
++**Periaate:** Viiveet ovat joka mittauksessa samat, joten ne ovat systemaattisia. Myöhään käynnistyvä kello jää jälkeen ja lukema on liian lyhyt, ja myöhään pysäytettävä kello näyttää liikaa. Viiveet vaikuttavat siis vastakkaisiin suuntiin. Oikea aika saadaan lukemasta vähentämällä virhe, ja suhteellinen osuus lasketaan jakamalla virhe oikealla ajalla.
+ 
+ **Kaava:** $$\begin{aligned} t_\text{lukema} &= t_\text{oikea} - \tau_1 + \tau_2 \\ \Delta t_\text{sys} &= t_\text{lukema} - t_\text{oikea} = \tau_2 - \tau_1 \\ t_\text{oikea} &= t_\text{lukema} - \Delta t_\text{sys} \\ \varepsilon_\text{sys} &= \dfrac{\Delta t_\text{sys}}{t_\text{oikea}} \cdot 100\,\% \end{aligned}$$
+ 
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-4/lesson.md b/fysiikkalabra/content/fi/FY1/fy1-4/lesson.md
+index 4dd65b2df7..fd91ee0cb0 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-4/lesson.md
++++ b/fysiikkalabra/content/fi/FY1/fy1-4/lesson.md
+@@ -238,7 +238,7 @@ Mittaukset tukevat mallia vain mitatulla alueella, joten arvon arvioiminen mitat
+ Jos pisteet kaareutuvat systemaattisesti suoran ympärillä, esimerkiksi päiden pisteet ovat suoran yläpuolella ja keskikohdan pisteet sen alapuolella, lineaarinen malli ei sovi.
+ 
+ ```pysahdy
+-Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$. Kummassa arvossa jännitteen $U$ tulos on luotettavampi, kun $x = 6$ vai kun $x = 30$?
++Jännite $U$ mitattiin kuormituksen $x$ arvoilla $x = 2\ldots 10$, ja pisteisiin sovitettiin suora. Kummassa arvossa jännitteen $U$ tulos on luotettavampi, kun $x = 6$ vai kun $x = 30$?
+ ---
+ Kun $x = 6$. Se on mitatulla alueella (interpolointi). Kohdassa $x = 30$ suoraa jatketaan alueen ulkopuolelle (ekstrapolointi), ja tulos on vain arvio.
+ ```
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-5/inquiry.json b/fysiikkalabra/content/fi/FY1/fy1-5/inquiry.json
+index 34b7091613..2a6dfc00f0 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-5/inquiry.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-5/inquiry.json
+@@ -263,7 +263,7 @@
+           },
+           {
+             "text": "Osamäärä $s : t$ on suunnilleen sama joka rivillä, joten paikka on verrannollinen aikaan ja nopeus on noin $0{,}6\\,\\text{m/s}$.",
+-            "feedback": "Osamäärä ei ole sama: se pienenee tasaisesti $0{,}90\\,\\text{m/s}$:sta $0{,}56\\,\\text{m/s}$:iin. Tämä ei ole satunnaista hajontaa vaan seuraa alkupaikasta $s_0 \\approx 0{,}4\\,\\text{m}$."
++            "feedback": "Osamäärä ei ole sama: se pienenee $0{,}90\\,\\text{m/s}$:sta $0{,}56\\,\\text{m/s}$:iin. Tämä ei ole satunnaista hajontaa vaan seuraa alkupaikasta $s_0 \\approx 0{,}4\\,\\text{m}$."
+           }
+         ]
+       }
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-6/inquiry.json b/fysiikkalabra/content/fi/FY1/fy1-6/inquiry.json
+index 0b81edddc1..998bf4129f 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-6/inquiry.json
++++ b/fysiikkalabra/content/fi/FY1/fy1-6/inquiry.json
+@@ -354,7 +354,7 @@
+         "Sanon, että tyhjiössä nopeus kasvaa joka sekunti saman verran, noin $9{,}81\\,\\text{m/s}$, ja nimeän tämän putoamiskiihtyvyydeksi $g$.",
+         "Sanon taulukon luvuilla, että tyhjiössä eri massaisten pallojen nopeudet ovat samat.",
+         "Sanon, että ilmassa nopeus jää pienemmäksi kuin $g\\,t$ ja että ero on suurempi kevyellä pallolla.",
+-        "Sanon, että luvut ovat simulaation mallin arvoja, en mittauksia."
++        "Sanon, että luvut ovat simulaation mallin arvoja, eivät mittauksia."
+       ],
+       "model": "Simulaation mallin arvojen mukaan nopeus kasvaa tyhjiössä joka sekunti saman verran: hetkillä $1{,}0\\,\\text{s}$, $2{,}0\\,\\text{s}$ ja $3{,}0\\,\\text{s}$ nopeus oli noin $9{,}8\\,\\text{m/s}$, $19{,}6\\,\\text{m/s}$ ja $29{,}4\\,\\text{m/s}$. Nopeuden kasvu sekunnissa on siis vakio, $g = 9{,}81\\,\\text{m/s}^2$, ja nopeus on $v = g\\,t$. Mallissa pallon massa ei vaikuttanut: kun pallon B massa vaihtui, sen nopeus oli joka rivillä sama kuin pallon A nopeus. Ilmassa nopeus jäi pienemmäksi kuin $g\\,t$: hetkellä $4{,}0\\,\\text{s}$ kevyen pallon ($0{,}1\\,\\text{kg}$) nopeus oli vain noin $10{,}5\\,\\text{m/s}$, kun taas raskaan ($10\\,\\text{kg}$) noin $37{,}5\\,\\text{m/s}$ ja kaavan arvo $39{,}2\\,\\text{m/s}$. Pallot olivat samankokoiset, joten ero tulee ilmanvastuksesta: se hidastaa sitä enemmän, mitä pienempi massa on, ja massa vaikuttaa vain siksi, että ilma on mukana. Kokeiden 1 ja 2 luvut ovat simulaation mallin arvoja, ja ne toistavat kaavan $v = g\\,t$ eivätkä todista sitä; ilman vaikutus näkyy vasta kokeessa 3."
+     },
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-7/exercises/solutions.md b/fysiikkalabra/content/fi/FY1/fy1-7/exercises/solutions.md
+index f6fbafae06..eaf2a1c5f1 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-7/exercises/solutions.md
++++ b/fysiikkalabra/content/fi/FY1/fy1-7/exercises/solutions.md
+@@ -96,7 +96,7 @@
+ **Kaava:** $$\begin{aligned} m &= \rho_\text{Al} V_\text{Al} \\ m &= \rho_\text{Cu} V_\text{Cu} \\ \rho_\text{Al} V_\text{Al} &= \rho_\text{Cu} V_\text{Cu} \\ \dfrac{V_\text{Al}}{V_\text{Cu}} &= \dfrac{\rho_\text{Cu}}{\rho_\text{Al}} \end{aligned}$$
+ **Muunnokset:** Ei tarvita: tiheydet ovat samassa yksikössä ja massa $m$ supistuu pois.
+ **Sijoitus:** $\dfrac{V_\text{Al}}{V_\text{Cu}} = \dfrac{8960\,\tfrac{\text{kg}}{\text{m}^3}}{2700\,\tfrac{\text{kg}}{\text{m}^3}} = 3{,}32$
+-**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappale olisi noin $3{,}3$ kertaa niin massiivinen kuin alumiinikappale, koska kuparin tiheys on suurempi. Massojen ollessa yhtä suuret kuparikappaleessa on oltava onkalo, jossa ei ole ainetta, jolloin sen ainetilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
++**Mallivastaus b):** Vain kuparikappaleen täytyy olla ontto. Jos kappaleet olisivat umpinaisia ja samankokoisia, kuparikappaleen massa olisi noin $3{,}3$ kertaa alumiinikappaleen massa, koska kuparin tiheys on suurempi. Massojen ollessa yhtä suuret kuparikappaleessa on oltava onkalo, jossa ei ole ainetta, jolloin sen ainetilavuus on pienempi kuin ulkomitoista näkyvä tilavuus. Alumiinikappale voi olla umpinainen. Jos kumpikin on ontto, kuparikappaleen onkalon täytyy silti olla suhteellisesti suurempi.
+ 
+ **Vastaus:** $3{,}32$ kertaa, kolme merkitsevää numeroa, koska taulukon tiheydet on annettu kolmen merkitsevän numeron tarkkuudella ($8{,}96\,\text{g/cm}^3$ ja $2{,}70\,\text{g/cm}^3$).
+ **Järkevyys:** Alumiinin tiheys on pienempi, joten saman massan saamiseksi sitä tarvitaan suurempi tilavuus. Kokonaisluvuilla kerrottuna $3 \cdot 2700 = 8100$ ja $4 \cdot 2700 = 10\,800$, joten suhde $8960 : 2700$ on kolmen ja neljän välissä, lähempänä kolmea, kuten $3{,}32$.
+diff --git a/fysiikkalabra/content/fi/FY1/fy1-8/lesson.md b/fysiikkalabra/content/fi/FY1/fy1-8/lesson.md
+index 324af08665..6828d11e8c 100644
+--- a/fysiikkalabra/content/fi/FY1/fy1-8/lesson.md
++++ b/fysiikkalabra/content/fi/FY1/fy1-8/lesson.md
+@@ -64,7 +64,7 @@ Valitse mittausalue niin, että mitattava suure on selvästi suurempi kuin mitta
+ ### Mittauspöytäkirja
+ **Mittauspöytäkirja** on kirjaus, joka tehdään kokeen aikana, ei muistista jälkikäteen. Siihen kirjataan tutkimuskysymys, päivämäärä, välineet ja niiden tarkkuus, vakioidut asiat, mittaukset taulukkona yksiköineen sekä havainnot, esimerkiksi "auto kääntyi sivuun".
+ 
+-Kirjaa lukemat sellaisenaan, jotta kirjaus pysyy objektiivisena eikä muutu omien odotusten mukaiseksi. Älä poista tai korjaa hiljaa mittausta, joka näyttää oudolta: merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
++Kirjaa lukemat sellaisenaan, jotta kirjaus pysyy objektiivisena eikä muutu omien odotusten mukaiseksi. Älä poista tai korjaa outoa mittausta kertomatta siitä: merkitse se ja kirjaa, mitä silloin tapahtui. Lyhyt esimerkki:
+ 
+ | $s\ (\text{m})$ | $t_1\ (\text{s})$ | $t_2\ (\text{s})$ | $t_3\ (\text{s})$ | huomio |
+ |---|---|---|---|---|
+diff --git a/fysiikkalabra/content/fi/FY1/rutiinit/fy1-r-yksikot.json b/fysiikkalabra/content/fi/FY1/rutiinit/fy1-r-yksikot.json
+index f07614a8bb..c38a0d0282 100644
+--- a/fysiikkalabra/content/fi/FY1/rutiinit/fy1-r-yksikot.json
++++ b/fysiikkalabra/content/fi/FY1/rutiinit/fy1-r-yksikot.json
+@@ -118,7 +118,7 @@
+     "cm2-m2-vaarin-pain-ei-nelioity": "Muunnos meni väärään suuntaan, ja kerroin on neliöimättä. Yksikkö $\\text{m}^{2}$ on suurempi, joten luvun pitää pienentyä, ja pinta-alassa kerroin neliöidään: $1\\,\\text{cm}^{2}=(0{,}01\\,\\text{m})^{2}$.",
+     "gcm3-kgm3-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna tiheys yksiköstä $\\text{g/cm}^{3}$ yksikköön $\\text{kg/m}^{3}$.",
+     "gcm3-kgm3-vain-tilavuus": "Tilavuus on muutettu, mutta massaa ei: gramma on tuhannesosa kilogrammasta. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+-    "gcm3-kgm3-lineaarinen": "Tilavuuden muunnoskerroin on kuutioitu: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, ei $10^{-2}\\,\\text{m}^{3}$. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
++    "gcm3-kgm3-lineaarinen": "Tilavuuden muunnoskerroin pitää kuutioida: $1\\,\\text{cm}^{3}=(10^{-2}\\,\\text{m})^{3}=10^{-6}\\,\\text{m}^{3}$, ei $10^{-2}\\,\\text{m}^{3}$. Muunna myös massa: $1\\,\\text{g}=10^{-3}\\,\\text{kg}$.",
+     "min-s-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna aika minuuteista sekunneiksi.",
+     "min-s-kerrottu-100": "Minuutissa ei ole $100$ vaan $60$ sekuntia: $1\\,\\text{min}=60\\,\\text{s}$.",
+     "cm3-l-ei-muunnosta": "Vastauksessa on sama luku kuin tehtävässä. Muunna tilavuus yksiköstä $\\text{cm}^{3}$ litroiksi.",
