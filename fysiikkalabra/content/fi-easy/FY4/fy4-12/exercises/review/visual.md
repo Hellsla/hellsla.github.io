@@ -8,8 +8,8 @@ CONTENT-HASH: 9ddd9b8c92d95201
 (none)
 
 ## Checked
-- Changed spots at 390 px: the start-time sentence, question b), the overtaking answer and the cyclist answer (wording and layout good).
-- Own captures from the current preview/ build; 1280 px not captured.
+- The diff is empty and the hash equals the version passed earlier.
+- One 390 px capture from preview/fi-easy (task 3 with hints and the start of its solution): layout and maths intact. No KaTeX errors or horizontal overflow. Other tasks not reopened; 1280 px not captured.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5

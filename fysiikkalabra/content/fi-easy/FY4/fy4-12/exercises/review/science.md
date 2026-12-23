@@ -1,13 +1,19 @@
-VERDICT: PASS
+VERDICT: FAIL
 CONTENT-HASH: 9ddd9b8c92d95201
 
 ## Blocking
+- exercises.json:65 (L1-06, feedback of the second option) — B: "Paikat eivät silloin ole samat" says that the positions are never equal when the velocities are. They may be: the correct option of the same task says "paikat voivat olla eri" — "Paikat voivat silti olla eri."
+- solutions.md:174 (L2-07) — B: "B lähtee samasta paikasta hitaampana, joten A on koko ajan edellä" and "Kun B on nopeampi, välimatka pienenee" hold only until B catches up. With the task's own data 12,0·t = ½·2,0·t² gives t = 12 s; after that B is ahead and the distance grows. A slower start does not make A stay ahead: the lesson teaches the opposite (the overtaking at t = 2v/a). The table ends at 10 s, but the text does not say that it speaks only of that time — e.g. "Taulukon aikana (0–10 s) A on edellä. B lähtee samasta paikasta hitaampana, eikä se ole vielä hetkellä 10 s saavuttanut A:ta (A 120 m, B 100 m)."
 
 ## Polish
-- (carried over, not re-examined) L3-04: the margin 33 m is computed from the unrounded 267 m, while the answer now says 270 m; one word could say so (optional).
+- solutions.md:29 (L1-03) — "Kiihtyvässä liikkeessä keskinopeus on puolet loppunopeudesta" holds for uniform acceleration from rest, as here (C) — add "levosta tasaisesti".
+- solutions.md:231 (L3-05) — "Lopuksi auton nopeus verrataan" — "auton nopeutta verrataan".
 
 ## Checked
-- L3-05: t is now counted from t = 0 at the stop line everywhere (statement, part b, answer), so the bicycle's passing and the car's passing cannot be mixed up. The car starts at 1.5 s, as in the solution.
-- Recomputed: t = 8.74 s, x = 52.5 m, car 14.5 m/s = 52 km/h (with 5.975 m/s: 8.72 s, 52.1 m, 14.4 m/s). The answer 52 m and 8.7 s stand.
-- L3-04: t = 6.0 s, 147 m + 120 m = 267 m, margin 33 m; closing speed at the end 29 + 20 = 49 m/s, 33 : 49 = 0.67 s. The new sentence says rightly that the gap between the car and the oncoming car shrinks at 49 m/s.
-- Only the delta was judged; the rest stands on the previous PASS. Hash the same at the start and the end.
+- The packet's diff is empty and the hash is the one passed before. Both findings are in unchanged text that my earlier reports missed.
+- All 18 numeric answers recomputed with own formulas; all agree with exercises.json and answers.py.
+- Task numbers compared with the English set by script: the same. L3-04: 6.0 s, 267 m, 0.67 s; L3-05: 8.74 s, 52.5 m, 14.5 m/s.
+- Read: all task texts, options, feedback, and the principles, answers, model answers and reasonableness checks of the solutions; the other solution lines only by comparing numbers.
+- Figures judged from their descriptions and code, not looked at as pictures.
+- The packet's exercise brief is empty (the lesson sections were not extracted).
+- Hash the same at the start and the end.

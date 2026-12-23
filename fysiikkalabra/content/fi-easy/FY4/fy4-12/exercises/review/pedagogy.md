@@ -5,9 +5,8 @@ CONTENT-HASH: 9ddd9b8c92d95201
 None.
 
 ## Polish
-- content/fi-easy/FY4/fy4-12/exercises/solutions.md, fy4-12-L3-04 — carried over: the answer is about 270 m but the margin is 33 m (from the unrounded 267 m) — say so.
+- content/fi-easy/FY4/fy4-12/exercises/solutions.md:224 — carried over (L3-04): answer about 270 m, margin 33 m from the unrounded 267 m — write "(300 m − 267 m)".
 
 ## Checked
-- Diff (L3-05): time counted from t = 0; question and answer agree.
-- Diff (L3-04): the margin sentence now explains the 0,7 s through the closing speed; easier to follow.
-- Delta review judged on the changed lines; the rest rests on the earlier PASS.
+- The packet's diff is empty and the content hash equals the one of the earlier PASS.
+- No files of the set were reread beyond the packet; the judgement rests on the earlier PASS.
