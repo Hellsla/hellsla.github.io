@@ -23,6 +23,8 @@ new p5((p) => {
   const GX = (t) => G.x0 + t / T * (G.x1 - G.x0), GY = (v) => G.y0 - v / 40 * (G.y0 - G.y1);
 
   const restart = () => { tau = 0; tmax = 0; running = false; sl.value(0); };
+  let stop = null;                                                          // an investigation's locked clock: Pudota replays the fall up to it, not past it
+  const end = () => (stop === null ? T : stop);
   const toTime = (t) => { tau = Math.min(T, Math.max(0, Number(t))); tmax = Math.max(tmax, tau); };
 
   p.setup = () => {
@@ -32,7 +34,7 @@ new p5((p) => {
     btn = p.createButton(__('pudota')).parent(controls);
     btn.elt.addEventListener('click', () => {
       if (running) { running = false; return; }
-      if (tau >= T) { tau = 0; tmax = 0; }                                 // replay from the start
+      if (tau >= end()) { tau = 0; tmax = 0; }                             // replay from the start
       running = true;
     });
     const bR = p.createButton(__('alusta')).parent(controls); bR.elt.addEventListener('click', restart);
@@ -46,7 +48,7 @@ new p5((p) => {
     const lv = p.createElement('label').parent(controls); p.createSpan(__('nopeus_toisto')).parent(lv); selSp = p.createSelect().parent(lv);
     for (const [txt, v] of [[__('hidas'), 0.5], [__('normaali'), 1], [__('nopea'), 2]]) selSp.option(txt, v);
     selSp.selected('1');                                                  // pace only; every quantity follows simulated time
-    const scrub = () => { running = false; toTime(sl.value()); };         // the student drags the clock: playback stops
+    const scrub = () => { running = false; stop = sl.elt.disabled ? Number(sl.value()) : null; toTime(sl.value()); };         // the student drags the clock: playback stops
     sl.elt.addEventListener('input', scrub); sl.elt.addEventListener('change', scrub);
     p.textFont('Arial');
     restart();
@@ -60,7 +62,8 @@ new p5((p) => {
 
   p.draw = () => {
     const sp = Number(selSp.value()), air = selEnv.value() === '1', mA = Number(slA.value()), mB = Number(slB.value());
-    if (running) { toTime(tau + Math.min(p.deltaTime, 100) / 1000 * sp); sl.value(tau); if (tau >= T) running = false; }
+    if (!sl.elt.disabled) stop = null; else if (stop === null) stop = Number(sl.value());
+    if (running) { toTime(Math.min(end(), tau + Math.min(p.deltaTime, 100) / 1000 * sp)); sl.value(Math.floor(tau * 2) / 2); if (tau >= end()) running = false; }
     const vA = speed(mA, tau, air), vB = speed(mB, tau, air), yA = fallen(mA, tau, air), yB = fallen(mB, tau, air);
     const qA = tau > 0 ? vA / tau : null, qB = tau > 0 ? vB / tau : null;      // v/t: the speed gained per second (starting from rest)
     lSl.html(__('hetki', { tau: tx(tau, 1) }));
