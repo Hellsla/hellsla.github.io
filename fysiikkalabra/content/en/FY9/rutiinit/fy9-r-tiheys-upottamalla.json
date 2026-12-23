@@ -1,0 +1,65 @@
+{
+ "v": 1,
+ "nimi": "Density by immersion",
+ "variantit": {
+  "tu-rho": {
+   "tilanne": {
+    "avain": "The mass of a metal block is ${{m}}\\,\\text{g}$. A measuring cylinder holds ${{v1}}\\,\\text{mL}$ of water, and when the block is immersed the level rises to ${{v2}}\\,\\text{mL}$.",
+    "mutteri": "The mass of a metal part is ${{m}}\\,\\text{g}$. A measuring cylinder holds ${{v1}}\\,\\text{mL}$ of water, and when the part is immersed the level rises to ${{v2}}\\,\\text{mL}$."
+   },
+   "kysymys": "Calculate the density of the object in $\\text{g/cm}^{3}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{g}$, $V_1={{v1}}\\,\\text{mL}$, $V_2={{v2}}\\,\\text{mL}$. Asked: the density $\\rho$.",
+    "**Principle.** An immersed object displaces its own volume of liquid, so the volume is found from the rise of the level.",
+    "**Formula.** $V=V_2-V_1$ and $\\rho=\\dfrac{m}{V}$",
+    "**Conversions.** $1\\,\\text{mL}=1\\,\\text{cm}^{3}$, so the number for the volume stays the same.",
+    "**Substitution.** $\\rho=\\dfrac{ {{m}}\\,\\text{g} }{ ({{v2}}-{{v1}})\\,\\text{cm}^{3} }$",
+    "**Answer.** $\\rho={{a}}\\,\\text{g/cm}^{3}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The density of a metal is usually a few grams per cubic centimetre, so the result is plausible."
+   ],
+   "kuva_alt": "Two measuring cylinders: the liquid level is V sub 1 before the object is immersed and V sub 2 after."
+  },
+  "tu-m": {
+   "tilanne": {
+    "avain": "The density of a metal block is ${{rho}}\\,\\text{g/cm}^{3}$. When it is immersed in a measuring cylinder, the water level rises from ${{v1}}\\,\\text{mL}$ to ${{v2}}\\,\\text{mL}$.",
+    "mutteri": "The density of a metal part is ${{rho}}\\,\\text{g/cm}^{3}$. When it is immersed in a measuring cylinder, the water level rises from ${{v1}}\\,\\text{mL}$ to ${{v2}}\\,\\text{mL}$."
+   },
+   "kysymys": "Calculate the mass of the object in $\\text{g}$.",
+   "ratkaisu": [
+    "**Given and asked.** Given: $\\rho={{rho}}\\,\\text{g/cm}^{3}$, $V_1={{v1}}\\,\\text{mL}$, $V_2={{v2}}\\,\\text{mL}$. Asked: the mass $m$.",
+    "**Principle.** The volume of the object is the rise of the water level, and the mass follows from the density and the volume.",
+    "**Formula.** $\\rho=\\dfrac{m}{V}\\;\\Rightarrow\\;m=\\rho(V_2-V_1)$",
+    "**Conversions.** $1\\,\\text{mL}=1\\,\\text{cm}^{3}$.",
+    "**Substitution.** $m={{rho}}\\,\\text{g/cm}^{3}\\cdot({{v2}}-{{v1}})\\,\\text{cm}^{3}$",
+    "**Answer.** $m={{a}}\\,\\text{g}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** Mass is density times volume, and a small metal object weighs from a few grams to a few hundred grams."
+   ],
+   "kuva_alt": "Two measuring cylinders: the liquid level is V sub 1 before the object is immersed and V sub 2 after."
+  },
+  "tu-v2": {
+   "tilanne": {
+    "avain": "The mass of a metal block is ${{m}}\\,\\text{g}$ and its density is ${{rho}}\\,\\text{g/cm}^{3}$. A measuring cylinder first holds ${{v1}}\\,\\text{mL}$ of water.",
+    "mutteri": "The mass of a metal part is ${{m}}\\,\\text{g}$ and its density is ${{rho}}\\,\\text{g/cm}^{3}$. A measuring cylinder first holds ${{v1}}\\,\\text{mL}$ of water."
+   },
+   "kysymys": "Calculate the reading to which the water level rises when the object is immersed (in $\\text{mL}$).",
+   "ratkaisu": [
+    "**Given and asked.** Given: $m={{m}}\\,\\text{g}$, $\\rho={{rho}}\\,\\text{g/cm}^{3}$, $V_1={{v1}}\\,\\text{mL}$. Asked: the new reading $V_2$.",
+    "**Principle.** An immersed object raises the level by its own volume.",
+    "**Formula.** $V=\\dfrac{m}{\\rho}$, so $V_2=V_1+\\dfrac{m}{\\rho}$",
+    "**Conversions.** $\\dfrac{\\text{g}}{\\text{g/cm}^{3}}=\\text{cm}^{3}=\\text{mL}$.",
+    "**Substitution.** $V_2={{v1}}\\,\\text{mL}+\\dfrac{ {{m}} }{ {{rho}} }\\,\\text{mL}$",
+    "**Answer.** $V_2={{a}}\\,\\text{mL}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
+    "**Reasonableness.** The new reading is larger than the original ${{v1}}\\,\\text{mL}$."
+   ],
+   "kuva_alt": "Two measuring cylinders: the liquid level is V sub 1 before the object is immersed and V sub 2 after."
+  }
+ },
+ "virheet": {
+  "tu-rho-ei-erotusta": "You divided by the whole reading $V_2$. The volume of the object is only the rise of the level, $V_2-V_1$.",
+  "tu-rho-summa": "You added the readings. The volume is the difference of the readings, $V_2-V_1$.",
+  "tu-m-ei-erotusta": "You used the whole reading $V_2$. The volume of the object is only the rise, $V_2-V_1$.",
+  "tu-m-summa": "You added the readings. The volume is $V_2-V_1$.",
+  "tu-v2-ei-alkutilavuutta": "The result is only the volume of the object. Add it to the original reading $V_1$.",
+  "tu-v2-kertolasku": "You multiplied the mass by the density. The volume is $V=m/\\rho$."
+ }
+}
