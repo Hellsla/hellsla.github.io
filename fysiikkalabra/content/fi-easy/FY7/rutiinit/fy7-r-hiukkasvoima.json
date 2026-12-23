@@ -31,7 +31,7 @@
     "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Voimaan vaikuttaa vain nopeuden osa, joka on kohtisuorassa kenttää vastaan (90 asteen kulmassa).",
     "**Kaava.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; v=\\dfrac{F}{|q|B\\sin\\alpha}$",
     "**Muunnokset.** Ei tarvita. Arvot ovat SI-yksiköissä.",
-    "**Laskeminen.** $v=\\dfrac{ {{F}}\\,\\text{N}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}\\cdot\\sin {{al}}^\\circ}$",
+    "**Laskeminen.** $v=\\dfrac{ {{F}}\\,\\text{N}}{qB\\cdot\\sin {{al}}^\\circ}$. Tässä $qB={{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}$.",
     "**Vastaus.** $v={{a}}\\,\\text{m/s}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Nopeus on selvästi pienempi kuin valon nopeus."
    ]
@@ -48,7 +48,7 @@
     "**Periaate.** Magneettinen voima vaikuttaa vain liikkuvaan varaukseen. Voimaan vaikuttaa vain nopeuden osa, joka on kohtisuorassa kenttää vastaan (90 asteen kulmassa).",
     "**Kaava.** $F=|q|vB\\sin\\alpha\\;\\Rightarrow\\; B=\\dfrac{F}{|q|v\\sin\\alpha}$",
     "**Muunnokset.** Ei tarvita. Arvot ovat SI-yksiköissä.",
-    "**Laskeminen.** $B=\\dfrac{ {{F}}\\,\\text{N}}{ {{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}\\cdot\\sin {{al}}^\\circ}$",
+    "**Laskeminen.** $B=\\dfrac{ {{F}}\\,\\text{N}}{qv\\cdot\\sin {{al}}^\\circ}$. Tässä $qv={{q}}\\,\\text{C}\\cdot{{v}}\\,\\text{m/s}$.",
     "**Vastaus.** $B={{a}}\\,\\text{T}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Sähkömagneetti tai vahva magneetti saa aikaan tällaisen kentän."
    ]

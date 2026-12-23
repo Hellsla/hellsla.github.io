@@ -9,14 +9,14 @@
    "kysymys": "Kuinka paksu on ohuin tällainen kalvo? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{nm}$, $n={{n}}$. Kysytty: kalvon paksuus $d$.",
-    "**Periaate.** Valo kääntyy heijastuksessa kalvon molemmilla pinnoilla. Käännökset kumoavat toisensa. Heijastus heikkenee, kun $2nd=(k+\\tfrac12)\\lambda$. Ohuimmalla kalvolla $k=0$.",
+    "**Periaate.** Kalvon molemmilla pinnoilla heijastuvan aallon vaihe muuttuu puoli aallonpituutta. Muutokset kumoavat toisensa. Heijastus heikkenee, kun $2nd=(k+\\tfrac12)\\lambda$. Ohuimmalla kalvolla $k=0$.",
     "**Kaava.** $2nd=\\tfrac12\\lambda\\;\\Rightarrow\\; d=\\dfrac{\\lambda}{4n}$",
     "**Muunnokset.** Ei tarvita. Pituudet ovat nanometreinä, ja tulos on myös nanometreinä.",
     "**Laskeminen.** $d=\\dfrac{ {{lam}}\\,\\text{nm}}{4\\cdot{{n}}}$",
     "**Vastaus.** $d={{a}}\\,\\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Paksuus on noin neljäsosa aallonpituudesta kalvossa. Se on noin sata nanometriä."
    ],
-   "kuva_alt": "Ohut kalvo sivulta. Säde osuu yläpintaan, ja osa heijastuu. Loput menee kalvoon, heijastuu alapinnasta ja palaa ylös. Heikko säde jatkaa alas. Nuoli näyttää kalvon paksuuden. Säteet on piirretty vinoon, jotta ne näkyvät erikseen."
+   "kuva_alt": "Kuva sivulta. Ylhäällä on ilmaa, keskellä ohut kalvo ja alhaalla lasi. Säde osuu kalvoon, ja osa heijastuu. Loput menee kalvoon. Lasin pinnalla osa heijastuu takaisin ylös ja osa menee lasiin. Nuoli d näyttää kalvon paksuuden. Säteet on piirretty vinoon, jotta ne näkyvät erikseen."
   },
   "aallonpituus": {
    "tilanne": {
@@ -25,14 +25,14 @@
    "kysymys": "Mille aallonpituudelle kalvo on tehty? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\text{nm}$, $n={{n}}$. Kysytty: aallonpituus $\\lambda$.",
-    "**Periaate.** Valo kääntyy heijastuksessa kalvon molemmilla pinnoilla. Käännökset kumoavat toisensa. Heijastus heikkenee, kun $2nd=(k+\\tfrac12)\\lambda$. Ohuimmalla kalvolla $k=0$.",
+    "**Periaate.** Kalvon molemmilla pinnoilla heijastuvan aallon vaihe muuttuu puoli aallonpituutta. Muutokset kumoavat toisensa. Heijastus heikkenee, kun $2nd=(k+\\tfrac12)\\lambda$. Ohuimmalla kalvolla $k=0$.",
     "**Kaava.** $2nd=\\tfrac12\\lambda\\;\\Rightarrow\\;\\lambda=4nd$",
     "**Muunnokset.** Ei tarvita. Pituudet ovat nanometreinä, ja tulos on myös nanometreinä.",
     "**Laskeminen.** $\\lambda=4\\cdot{{n}}\\cdot{{d}}\\,\\text{nm}$",
     "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Aallonpituus on näkyvää valoa, noin $400$–$700\\,\\text{nm}$."
    ],
-   "kuva_alt": "Ohut kalvo sivulta. Säde osuu yläpintaan, ja osa heijastuu. Loput menee kalvoon, heijastuu alapinnasta ja palaa ylös. Heikko säde jatkaa alas. Nuoli näyttää kalvon paksuuden. Säteet on piirretty vinoon, jotta ne näkyvät erikseen."
+   "kuva_alt": "Kuva sivulta. Ylhäällä on ilmaa, keskellä ohut kalvo ja alhaalla lasi. Säde osuu kalvoon, ja osa heijastuu. Loput menee kalvoon. Lasin pinnalla osa heijastuu takaisin ylös ja osa menee lasiin. Nuoli d näyttää kalvon paksuuden. Säteet on piirretty vinoon, jotta ne näkyvät erikseen."
   }
  },
  "virheet": {

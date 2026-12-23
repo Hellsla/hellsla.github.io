@@ -56,8 +56,7 @@
      "id": "analysaattori-sin",
      "kaava": "i0 * sin(al) * sin(al)"
     }
-   ],
-   "kuva": "pics/fy7/fy7-15-sheets.webp"
+   ]
   },
   {
    "id": "kulma",
@@ -111,8 +110,7 @@
      "id": "kulma-sin",
      "kaava": "arcsin(sqrt(I / i0))"
     }
-   ],
-   "kuva": "pics/fy7/fy7-15-sheets.webp"
+   ]
   },
   {
    "id": "kaksi",

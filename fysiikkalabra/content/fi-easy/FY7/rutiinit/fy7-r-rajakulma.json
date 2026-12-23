@@ -15,7 +15,7 @@
     "**Muunnokset.** Ei tarvita. Taitekertoimella ei ole yksikköä.",
     "**Laskeminen.** $\\alpha_\\text{r}=\\arcsin\\dfrac{ {{n2}}}{ {{n1}}}$",
     "**Vastaus.** $\\alpha_\\text{r}={{a}}^\\circ$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Rajakulma on olemassa, koska $n_1>n_2$. Jos taitekertoimien ero on suuri, rajakulma on pieni."
+    "**Onko järkevä?** Rajakulma on olemassa, koska $n_1>n_2$. Kun suhde $n_2/n_1$ on pieni, rajakulma on pieni."
    ],
    "kuva_alt": "Sinisen aineen pohjalla on lamppu. Siitä lähtee kolme sädettä ylöspäin. Yksi säde taittuu ulos, yksi kulkee pitkin pintaa ja yksi heijastuu takaisin. Katkoviivat ovat pinnan normaaleja."
   },

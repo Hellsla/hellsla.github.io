@@ -20,7 +20,7 @@
   },
   "kentta": {
    "tilanne": {
-    "*": "The magnetic flux through a loop of area ${{A}}\\,\\text{cm}^2$ is ${{P}}\\,\\text{mWb}$. The field makes an angle of ${{al}}^\\circ$ with the normal of the loop's plane."
+    "*": "The magnetic flux through a loop of area ${{A}}\\,\\text{cm}^2$ is ${{P}}\\,\\text{mWb}$ in a uniform magnetic field. The field makes an angle of ${{al}}^\\circ$ with the normal of the loop's plane."
    },
    "kysymys": "How large is the magnetic flux density?",
    "ratkaisu": [

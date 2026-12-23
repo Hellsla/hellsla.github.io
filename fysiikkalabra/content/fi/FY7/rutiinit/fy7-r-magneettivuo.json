@@ -20,7 +20,7 @@
   },
   "kentta": {
    "tilanne": {
-    "*": "Johdinsilmukan pinta-ala on ${{A}}\\,\\text{cm}^2$, ja magneettivuo sen läpi on ${{P}}\\,\\text{mWb}$. Kenttä on kulmassa ${{al}}^\\circ$ silmukan tason normaaliin nähden."
+    "*": "Johdinsilmukan pinta-ala on ${{A}}\\,\\text{cm}^2$, ja magneettivuo sen läpi on ${{P}}\\,\\text{mWb}$ tasaisessa magneettikentässä. Kenttä on kulmassa ${{al}}^\\circ$ silmukan tason normaaliin nähden."
    },
    "kysymys": "Kuinka suuri on magneettivuon tiheys?",
    "ratkaisu": [

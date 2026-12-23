@@ -20,7 +20,7 @@
   },
   "kentta": {
    "tilanne": {
-    "*": "Silmukan pinta-ala on ${{A}}\\,\\text{cm}^2$. Magneettivuo silmukan läpi on ${{P}}\\,\\text{mWb}$. Kentän ja silmukan normaalin välinen kulma on ${{al}}^\\circ$. Normaali on viiva, joka on kohtisuorassa silmukan tasoa vastaan."
+    "*": "Silmukan pinta-ala on ${{A}}\\,\\text{cm}^2$. Silmukka on tasaisessa magneettikentässä. Magneettivuo silmukan läpi on ${{P}}\\,\\text{mWb}$. Kentän ja silmukan normaalin välinen kulma on ${{al}}^\\circ$. Normaali on viiva, joka on kohtisuorassa silmukan tasoa vastaan."
    },
    "kysymys": "Kuinka suuri on magneettivuon tiheys?",
    "ratkaisu": [
@@ -36,7 +36,7 @@
   },
   "kulma": {
    "tilanne": {
-    "*": "Silmukan pinta-ala on ${{A}}\\,\\text{cm}^2$. Magneettivuo sen läpi on ${{P}}\\,\\text{mWb}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
+    "*": "Silmukan pinta-ala on ${{A}}\\,\\text{cm}^2$. Silmukka on tasaisessa magneettikentässä. Magneettivuo sen läpi on ${{P}}\\,\\text{mWb}$. Magneettivuon tiheys on ${{B}}\\,\\text{T}$."
    },
    "kysymys": "Kuinka suuri on kentän ja silmukan normaalin välinen kulma? Vastaa asteina.",
    "ratkaisu": [

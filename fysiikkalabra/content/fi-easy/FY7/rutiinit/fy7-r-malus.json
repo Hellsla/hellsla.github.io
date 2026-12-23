@@ -15,8 +15,7 @@
     "**Laskeminen.** $I={{i0}}\\,\\text{W/m}^2\\cdot\\cos^2 {{al}}^\\circ$",
     "**Vastaus.** $I={{a}}\\,\\text{W/m}^2$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Läpi tullut valo on heikompaa kuin tuleva."
-   ],
-   "kuva_alt": "Kaksi paria pyöreitä kalvoja, jotka ovat osin päällekkäin. Vasemmalla molemmissa on pystyviivat, ja yhteinen alue on vähän tummempi. Oikealla toisessa on pystyviivat ja toisessa vaakaviivat, ja yhteinen alue on melkein musta."
+   ]
   },
   "kulma": {
    "tilanne": {
@@ -31,12 +30,11 @@
     "**Laskeminen.** $\\cos\\theta=\\sqrt{\\dfrac{ {{I}}\\,\\text{W/m}^2}{ {{i0}}\\,\\text{W/m}^2}}$",
     "**Vastaus.** $\\theta={{a}}^\\circ$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
     "**Onko järkevä?** Mitä vähemmän valoa pääsee läpi, sitä suurempi kulma on."
-   ],
-   "kuva_alt": "Kaksi paria pyöreitä kalvoja, jotka ovat osin päällekkäin. Vasemmalla molemmissa on pystyviivat, ja yhteinen alue on vähän tummempi. Oikealla toisessa on pystyviivat ja toisessa vaakaviivat, ja yhteinen alue on melkein musta."
+   ]
   },
   "kaksi": {
    "tilanne": {
-    "*": "Polarisoimaton valo kulkee kahden polarisaattorin läpi. Valon intensiteetti on ${{i0}}\\,\\text{W/m}^2$. Läpäisysuuntien välinen kulma on ${{al}}^\\circ$."
+    "*": "Polarisoimaton valo kulkee kahden ihanteellisen polarisaattorin läpi. Valon intensiteetti on ${{i0}}\\,\\text{W/m}^2$. Läpäisysuuntien välinen kulma on ${{al}}^\\circ$."
    },
    "kysymys": "Kuinka suuri on intensiteetti toisen polarisaattorin jälkeen?",
    "ratkaisu": [

@@ -15,7 +15,7 @@
     "**Conversions.** None needed: a refractive index has no unit.",
     "**Substitution.** $\\alpha_\\text{r}=\\arcsin\\dfrac{ {{n2}}}{ {{n1}}}$",
     "**Answer.** $\\alpha_\\text{r}={{a}}^\\circ$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The critical angle exists because $n_1>n_2$. The larger the difference of the indices, the smaller the critical angle."
+    "**Reasonableness.** The critical angle exists because $n_1>n_2$. The smaller the ratio $n_2/n_1$, the smaller the critical angle."
    ],
    "kuva_alt": "A lamp at the bottom of a blue material sends three rays towards its surface. The steepest ray refracts upwards, the middle one runs along the surface and the flattest is totally reflected back down. The dashed lines are normals of the surface."
   },

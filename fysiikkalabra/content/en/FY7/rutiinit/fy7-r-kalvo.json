@@ -9,14 +9,14 @@
    "kysymys": "How thick is the thinnest such coating? Answer in $\\text{nm}$.",
    "ratkaisu": [
     "**Given and asked.** Given: $\\lambda={{lam}}\\,\\text{nm}$, $n={{n}}$. Asked: the thickness $d$ of the film.",
-    "**Principle.** The light reflected from both surfaces of the film is inverted, so the two inversions cancel. Destructive interference needs $2nd=(k+\\tfrac12)\\lambda$, and the thinnest film has $k=0$.",
+    "**Principle.** The light reflected from both surfaces of the film has its phase reversed, so the two reversals cancel. Destructive interference needs $2nd=(k+\\tfrac12)\\lambda$, and the thinnest film has $k=0$.",
     "**Formula.** $2nd=\\tfrac12\\lambda\\;\\Rightarrow\\; d=\\dfrac{\\lambda}{4n}$",
     "**Conversions.** None needed: the lengths are in nanometres, and so is the result.",
     "**Substitution.** $d=\\dfrac{ {{lam}}\\,\\text{nm}}{4\\cdot{{n}}}$",
     "**Answer.** $d={{a}}\\,\\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The thickness is about a quarter of the wavelength in the film, roughly one hundred nanometres."
    ],
-   "kuva_alt": "A thin film in cross-section. A ray hits the top surface and part of it is reflected. The rest enters the film, reflects from the bottom surface and leaves upwards through the top. A faint ray continues down through the bottom surface. A double arrow shows the thickness. The rays are drawn slanted so that they can be told apart."
+   "kuva_alt": "Cross-section: air at the top, a thin coating below it and glass at the bottom. A ray hits the top of the coating and part of it is reflected. The rest enters the coating. At the glass surface part is reflected back up into the air and part continues into the glass. A double arrow d shows the thickness of the coating. The rays are drawn slanted so that they can be told apart."
   },
   "aallonpituus": {
    "tilanne": {
@@ -25,14 +25,14 @@
    "kysymys": "For which wavelength is the coating designed? Answer in $\\text{nm}$.",
    "ratkaisu": [
     "**Given and asked.** Given: $d={{d}}\\,\\text{nm}$, $n={{n}}$. Asked: the wavelength $\\lambda$.",
-    "**Principle.** The light reflected from both surfaces of the film is inverted, so the two inversions cancel. Destructive interference needs $2nd=(k+\\tfrac12)\\lambda$, and the thinnest film has $k=0$.",
+    "**Principle.** The light reflected from both surfaces of the film has its phase reversed, so the two reversals cancel. Destructive interference needs $2nd=(k+\\tfrac12)\\lambda$, and the thinnest film has $k=0$.",
     "**Formula.** $2nd=\\tfrac12\\lambda\\;\\Rightarrow\\;\\lambda=4nd$",
     "**Conversions.** None needed: the lengths are in nanometres, and so is the result.",
     "**Substitution.** $\\lambda=4\\cdot{{n}}\\cdot{{d}}\\,\\text{nm}$",
     "**Answer.** $\\lambda={{a}}\\,\\text{nm}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
     "**Reasonableness.** The wavelength is in the visible range, about $400$–$700\\,\\text{nm}$."
    ],
-   "kuva_alt": "A thin film in cross-section. A ray hits the top surface and part of it is reflected. The rest enters the film, reflects from the bottom surface and leaves upwards through the top. A faint ray continues down through the bottom surface. A double arrow shows the thickness. The rays are drawn slanted so that they can be told apart."
+   "kuva_alt": "Cross-section: air at the top, a thin coating below it and glass at the bottom. A ray hits the top of the coating and part of it is reflected. The rest enters the coating. At the glass surface part is reflected back up into the air and part continues into the glass. A double arrow d shows the thickness of the coating. The rays are drawn slanted so that they can be told apart."
   }
  },
  "virheet": {

@@ -16,7 +16,7 @@
     "**Muunnokset.** $1\\,\\text{ns}=10^{-9}\\,\\text{s}$. Tulos muunnetaan nanosekunneiksi.",
     "**Laskeminen.** $T=\\dfrac{2\\pi\\cdot{{m}}\\,\\text{kg}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}$",
     "**Vastaus.** $T={{a}}\\,\\text{ns}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Kierrosaika ei riipu vauhdista. Nopeampi hiukkanen kiertää isompaa ympyrää samassa ajassa."
+    "**Onko järkevä?** Kierrosaika ei riipu vauhdista. Nopeampi hiukkanen kiertää isompaa ympyrää samassa ajassa. Näin on, kun vauhti on paljon pienempi kuin valon nopeus."
    ]
   },
   "taajuus": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** $1\\,\\text{MHz}=10^{6}\\,\\text{Hz}$. Tulos muunnetaan megahertseiksi.",
     "**Laskeminen.** $f=\\dfrac{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}{2\\pi\\cdot{{m}}\\,\\text{kg}}$",
     "**Vastaus.** $f={{a}}\\,\\text{MHz}$. Annetuissa luvuissa on {{sn}} merkitsevää numeroa (tarkkuutta kertovia numeroita), joten vastauksessa on {{sn}}.",
-    "**Onko järkevä?** Taajuus ei riipu vauhdista. Syklotroni (hiukkaskiihdytin) käyttää tätä: sen jännite vaihtaa suuntaa aina samalla taajuudella."
+    "**Onko järkevä?** Taajuus ei riipu vauhdista. Syklotroni (hiukkaskiihdytin) käyttää tätä: sen jännite vaihtaa suuntaa aina samalla taajuudella. Näin on, kun vauhti on paljon pienempi kuin valon nopeus."
    ]
   }
  },

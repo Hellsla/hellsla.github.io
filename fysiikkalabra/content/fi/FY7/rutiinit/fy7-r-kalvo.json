@@ -9,14 +9,14 @@
    "kysymys": "Kuinka paksu on ohuin tällainen pinnoite? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $\\lambda={{lam}}\\,\\text{nm}$, $n={{n}}$. Kysytty: kalvon paksuus $d$.",
-    "**Periaate.** Kalvon molemmista pinnoista heijastuva valo kääntyy, joten käännökset kumoavat toisensa. Heikentävä ehto on $2nd=(k+\\tfrac12)\\lambda$, ja ohuimmalle kalvolle $k=0$.",
+    "**Periaate.** Kalvon molemmista pinnoista heijastuva valo kääntää vaihettaan puoli aallonpituutta, joten muutokset kumoavat toisensa. Heikentävä ehto on $2nd=(k+\\tfrac12)\\lambda$, ja ohuimmalle kalvolle $k=0$.",
     "**Kaava.** $2nd=\\tfrac12\\lambda\\;\\Rightarrow\\; d=\\dfrac{\\lambda}{4n}$",
     "**Muunnokset.** Ei tarvita: pituudet ovat nanometreinä, ja tulos on myös nanometreinä.",
     "**Sijoitus.** $d=\\dfrac{ {{lam}}\\,\\text{nm}}{4\\cdot{{n}}}$",
     "**Vastaus.** $d={{a}}\\,\\text{nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Paksuus on noin neljäsosa aallonpituudesta kalvossa, eli noin sata nanometriä."
    ],
-   "kuva_alt": "Ohut kalvo poikkileikkauksena. Valonsäde osuu yläpintaan, ja osa heijastuu. Loput kulkee kalvoon, heijastuu alapinnasta ja palaa yläpinnan läpi ylös. Heikko säde jatkaa alapinnan läpi alas. Kaksipäinen nuoli näyttää kalvon paksuuden. Säteet on piirretty vinoon, jotta ne erottuvat."
+   "kuva_alt": "Poikkileikkaus: ylinnä ilma, sen alla ohut pinnoite ja alimpana lasi. Valonsäde osuu pinnoitteen yläpintaan, ja osa heijastuu. Loput kulkee pinnoitteeseen. Lasin pinnalla osa heijastuu takaisin ylös ilmaan ja osa jatkaa lasiin. Kaksipäinen nuoli d näyttää pinnoitteen paksuuden. Säteet on piirretty vinoon, jotta ne erottuvat."
   },
   "aallonpituus": {
    "tilanne": {
@@ -25,14 +25,14 @@
    "kysymys": "Mille aallonpituudelle pinnoite on mitoitettu? Vastaa yksikössä $\\text{nm}$.",
    "ratkaisu": [
     "**Annettu ja kysytty.** Annettu: $d={{d}}\\,\\text{nm}$, $n={{n}}$. Kysytty: aallonpituus $\\lambda$.",
-    "**Periaate.** Kalvon molemmista pinnoista heijastuva valo kääntyy, joten käännökset kumoavat toisensa. Heikentävä ehto on $2nd=(k+\\tfrac12)\\lambda$, ja ohuimmalle kalvolle $k=0$.",
+    "**Periaate.** Kalvon molemmista pinnoista heijastuva valo kääntää vaihettaan puoli aallonpituutta, joten muutokset kumoavat toisensa. Heikentävä ehto on $2nd=(k+\\tfrac12)\\lambda$, ja ohuimmalle kalvolle $k=0$.",
     "**Kaava.** $2nd=\\tfrac12\\lambda\\;\\Rightarrow\\;\\lambda=4nd$",
     "**Muunnokset.** Ei tarvita: pituudet ovat nanometreinä, ja tulos on myös nanometreinä.",
     "**Sijoitus.** $\\lambda=4\\cdot{{n}}\\cdot{{d}}\\,\\text{nm}$",
     "**Vastaus.** $\\lambda={{a}}\\,\\text{nm}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Aallonpituus on näkyvän valon alueella, noin $400$–$700\\,\\text{nm}$."
    ],
-   "kuva_alt": "Ohut kalvo poikkileikkauksena. Valonsäde osuu yläpintaan, ja osa heijastuu. Loput kulkee kalvoon, heijastuu alapinnasta ja palaa yläpinnan läpi ylös. Heikko säde jatkaa alapinnan läpi alas. Kaksipäinen nuoli näyttää kalvon paksuuden. Säteet on piirretty vinoon, jotta ne erottuvat."
+   "kuva_alt": "Poikkileikkaus: ylinnä ilma, sen alla ohut pinnoite ja alimpana lasi. Valonsäde osuu pinnoitteen yläpintaan, ja osa heijastuu. Loput kulkee pinnoitteeseen. Lasin pinnalla osa heijastuu takaisin ylös ilmaan ja osa jatkaa lasiin. Kaksipäinen nuoli d näyttää pinnoitteen paksuuden. Säteet on piirretty vinoon, jotta ne erottuvat."
   }
  },
  "virheet": {

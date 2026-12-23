@@ -16,7 +16,7 @@
     "**Muunnokset.** $1\\,\\text{ns}=10^{-9}\\,\\text{s}$. Tulos muunnetaan nanosekunneiksi.",
     "**Sijoitus.** $T=\\dfrac{2\\pi\\cdot{{m}}\\,\\text{kg}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}$",
     "**Vastaus.** $T={{a}}\\,\\text{ns}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Kierrosaika ei riipu vauhdista: nopeampi hiukkanen kulkee isompaa ympyrää samassa ajassa."
+    "**Järkevyys.** Kierrosaika ei riipu vauhdista: nopeampi hiukkanen kulkee isompaa ympyrää samassa ajassa. Tämä pätee, kun vauhti on paljon pienempi kuin valon nopeus."
    ]
   },
   "taajuus": {
@@ -33,7 +33,7 @@
     "**Muunnokset.** $1\\,\\text{MHz}=10^{6}\\,\\text{Hz}$. Tulos muunnetaan megahertseiksi.",
     "**Sijoitus.** $f=\\dfrac{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}{2\\pi\\cdot{{m}}\\,\\text{kg}}$",
     "**Vastaus.** $f={{a}}\\,\\text{MHz}$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Taajuus ei riipu vauhdista. Tätä käytetään syklotronissa, jossa kiihdytysjännite vaihtaa suuntaa vakiotaajuudella."
+    "**Järkevyys.** Taajuus ei riipu vauhdista. Tätä käytetään syklotronissa, jossa kiihdytysjännite vaihtaa suuntaa vakiotaajuudella. Tämä pätee, kun vauhti on paljon pienempi kuin valon nopeus."
    ]
   }
  },

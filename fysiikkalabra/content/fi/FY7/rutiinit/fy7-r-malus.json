@@ -15,8 +15,7 @@
     "**Sijoitus.** $I={{i0}}\\,\\text{W/m}^2\\cdot\\cos^2 {{al}}^\\circ$",
     "**Vastaus.** $I={{a}}\\,\\text{W/m}^2$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Läpi tullut intensiteetti on pienempi kuin tuleva."
-   ],
-   "kuva_alt": "Kaksi paria päällekkäisiä pyöreitä kalvoja, joissa on suoria viivoja. Vasemmassa parissa molempien viivat ovat pystysuoria ja yhteinen alue on hieman tummempi. Oikeassa parissa toisen viivat ovat pystysuoria ja toisen vaakasuoria, ja yhteinen alue on lähes musta."
+   ]
   },
   "kulma": {
    "tilanne": {
@@ -31,8 +30,7 @@
     "**Sijoitus.** $\\cos\\theta=\\sqrt{\\dfrac{ {{I}}\\,\\text{W/m}^2}{ {{i0}}\\,\\text{W/m}^2}}$",
     "**Vastaus.** $\\theta={{a}}^\\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
     "**Järkevyys.** Mitä pienempi osa valosta pääsee läpi, sitä suurempi kulma on."
-   ],
-   "kuva_alt": "Kaksi paria päällekkäisiä pyöreitä kalvoja, joissa on suoria viivoja. Vasemmassa parissa molempien viivat ovat pystysuoria ja yhteinen alue on hieman tummempi. Oikeassa parissa toisen viivat ovat pystysuoria ja toisen vaakasuoria, ja yhteinen alue on lähes musta."
+   ]
   },
   "kaksi": {
    "tilanne": {

@@ -16,7 +16,7 @@
     "**Conversions.** $1\\,\\text{ns}=10^{-9}\\,\\text{s}$. The result is converted to nanoseconds.",
     "**Substitution.** $T=\\dfrac{2\\pi\\cdot{{m}}\\,\\text{kg}}{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}$",
     "**Answer.** $T={{a}}\\,\\text{ns}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The period does not depend on the speed: a faster particle moves on a larger circle in the same time."
+    "**Reasonableness.** The period does not depend on the speed: a faster particle moves on a larger circle in the same time. This holds when the speed is much smaller than the speed of light."
    ]
   },
   "taajuus": {
@@ -33,7 +33,7 @@
     "**Conversions.** $1\\,\\text{MHz}=10^{6}\\,\\text{Hz}$. The result is converted to megahertz.",
     "**Substitution.** $f=\\dfrac{ {{q}}\\,\\text{C}\\cdot{{B}}\\,\\text{T}}{2\\pi\\cdot{{m}}\\,\\text{kg}}$",
     "**Answer.** $f={{a}}\\,\\text{MHz}$. The given values have {{sn}} significant figures, so the answer has {{sn}}.",
-    "**Reasonableness.** The frequency does not depend on the speed. The cyclotron uses this: its accelerating voltage changes direction at a constant frequency."
+    "**Reasonableness.** The frequency does not depend on the speed. The cyclotron uses this: its accelerating voltage changes direction at a constant frequency. This holds when the speed is much smaller than the speed of light."
    ]
   }
  },

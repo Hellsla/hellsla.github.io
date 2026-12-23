@@ -15,7 +15,7 @@
     "**Muunnokset.** Ei tarvita: taitekerroin on yksikötön.",
     "**Sijoitus.** $\\alpha_\\text{r}=\\arcsin\\dfrac{ {{n2}}}{ {{n1}}}$",
     "**Vastaus.** $\\alpha_\\text{r}={{a}}^\\circ$. Annetuissa arvoissa on {{sn}} merkitsevää numeroa, joten vastauksessa on {{sn}}.",
-    "**Järkevyys.** Rajakulma on olemassa, koska $n_1>n_2$. Mitä suurempi taitekertoimien ero, sitä pienempi rajakulma."
+    "**Järkevyys.** Rajakulma on olemassa, koska $n_1>n_2$. Mitä pienempi suhde $n_2/n_1$ on, sitä pienempi on rajakulma."
    ],
    "kuva_alt": "Sinisen aineen pohjalla on lamppu, josta lähtee kolme sädettä kohti aineen yläpintaa. Jyrkin säde taittuu ylös, keskimmäinen jatkaa pitkin pintaa ja loivin heijastuu kokonaan takaisin alas. Katkoviivat ovat pinnan normaaleja."
   },
