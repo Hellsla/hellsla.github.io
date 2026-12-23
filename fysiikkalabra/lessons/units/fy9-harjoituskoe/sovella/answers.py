@@ -137,7 +137,7 @@ extra["s8"] = dict(F_v_mN=[round(f * 1000, 2) for f in F_v], v2=[round(x, 3) for
 z = [0.5, 1.0, 1.5, 2.0, 2.5, 3.0]          # km
 T_z = [15.4, 23.3, 32.5, 41.3, 49.2, 58.0]  # °C
 k_z, b_z = fit(z, T_z)
-z1, z2 = 0.0, 3.0
+z1, z2 = 0.75, 2.75
 y1, y2 = b_z + k_z * z1, b_z + k_z * z2
 k_read_z = (y2 - y1) / (z2 - z1)            # b, °C/km
 T6 = b_z + k_z * 6.0                        # c
@@ -153,7 +153,7 @@ t10 = [4.37, 5.86, 7.13, 8.19, 9.03, 9.90]         # s
 T_s = [t / 10 for t in t10]
 T2 = [t ** 2 for t in T_s]
 k_T, b_T = fit(m_s, T2)                            # s^2/kg, s^2
-xa, xb = 0.0, 0.600
+xa, xb = 0.150, 0.550
 ya, yb = b_T + k_T * xa, b_T + k_T * xb
 k_read_T = (yb - ya) / (xb - xa)
 k_spring = 4 * math.pi ** 2 / k_read_T             # b
