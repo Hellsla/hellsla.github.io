@@ -385,7 +385,7 @@
       "unit": "µm",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 0.9777, "feedback": "Tarkista etäisyys $x$. Annettu väli on maksimista toiseen reiän yli."}
+        {"value": 0.9777, "feedback": "Tarkista etäisyys $x$. Annettu väli on maksimista toiseen maksimiin reiän yli."}
       ]
     },
     {
