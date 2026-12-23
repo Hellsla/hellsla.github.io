@@ -6,7 +6,7 @@ CONTENT-HASH: 2fba302e3aa9a524
 ## Polish
 
 ## Checked
-- Delta: the 34 new `mistakes` values in 20 tasks, the tolerance of L1-10, and the wording of L1-01 and L2-08. Every answer in those tasks was recomputed from the task text with own formulas and agrees.
+- Delta: the 33 new `mistakes` values in 20 tasks, the tolerance of L1-10, and the wording of L1-01 and L2-08. Every answer in those tasks was recomputed from the task text with own formulas and agrees.
 - Malus mistakes (cosine not squared, sin² for cos², first polariser's halving left out): every value is what the named error gives, e.g. L1-03 27,36 and 70,64; L2-01 528,1 and 344,7; L3-01 150 and 173,2 W/m².
 - Brewster mistakes (inverted ratio or angle from the surface; critical-angle formula): the two causes named together both give 90° − α_B; asin(n₁ : n₂) gives 42,16°, 24,41°, 43,23°, 47,33° and, from water, 48,75°.
 - Inverse tasks: L2-02 75,52° and 30°, L2-06 66,42°, L2-03 0,8434 (sin 57,5°) and 1,186 (1 : sin 57,5°) follow from the named errors; L2-04 56,31° is the angle of incidence.

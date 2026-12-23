@@ -42,43 +42,12 @@
       "optional": true
     },
     {
-      "id": "ennuste-yksi",
-      "stage": "ennusta",
-      "type": "choice",
-      "title": "Prediction 1: one film",
-      "prompt": "The light of a lamp is unpolarised. It passes through one polarising film. What share of the intensity of the light passes through the film, and does it depend on the position the film is turned to?",
-      "justify": true,
-      "reveal": {
-        "after": "koe-kalvo",
-        "min": 3
-      },
-      "choices": [
-        {
-          "text": "About half, whatever position the film is turned to.",
-          "correct": true,
-          "feedback": "The values of the model support this: after the first film the intensity is $I_1 = 50.0\\,\\%$ on every row. In unpolarised light all directions of oscillation are equally common, so on average half falls on the transmission axis of the film. You can try in the simulation that turning $\\text{P}_1$ does not change the reading $I_1$."
-        },
-        {
-          "text": "Almost all of it, because the film is transparent plastic.",
-          "feedback": "The values of the model refute this: after the first film the intensity is only $I_1 = 50.0\\,\\%$. The film absorbs the oscillation perpendicular to the transmission axis, and in unpolarised light half of the intensity falls on that direction."
-        },
-        {
-          "text": "Half when the transmission axis of the film is vertical, but less in other positions.",
-          "feedback": "The amount is right, but the position makes no difference. In unpolarised light no direction is special, so in every position $50.0\\,\\%$ passes through. Try turning $\\text{P}_1$ in the simulation: $I_1$ does not change."
-        },
-        {
-          "text": "Hardly any, because the light of a lamp has no light that oscillates in one direction.",
-          "feedback": "The values of the model refute this: after the first film the intensity is $I_1 = 50.0\\,\\%$. Every oscillation has a component along the transmission axis of the film, and that component passes through, so on average half of the light passes through."
-        }
-      ]
-    },
-    {
       "id": "ennuste-kierto",
       "stage": "ennusta",
       "type": "choice",
       "layout": "figures",
-      "title": "Prediction 2: the second film",
-      "prompt": "After the first film a second film, an analyser, is placed in the path of the light, with its transmission axis at first the same as that of the first. The analyser is turned gradually through $90^\\circ$. How does the intensity of the light passing through the analyser change?",
+      "title": "Prediction 1: two films",
+      "prompt": "The unpolarised light of a lamp passes through two polarising films. The transmission axis of the second film, the analyser, is at first the same as that of the first. The analyser is turned gradually through $90^\\circ$. How does the intensity of the light passing through the analyser change?",
       "justify": true,
       "reveal": {
         "after": "koe-1",
@@ -105,6 +74,37 @@
           "text": "It drops to a half as soon as the film is turned, and then stays the same.",
           "figure": "fy7-15/opt-kierto-step",
           "feedback": "The values of the model refute this: the intensity changes continuously with the angle, from $37.5\\,\\%$ at $30^\\circ$ to zero at $90^\\circ$. The halving happens only in the first film, where unpolarised light arrives."
+        }
+      ]
+    },
+    {
+      "id": "ennuste-yksi",
+      "stage": "ennusta",
+      "type": "choice",
+      "title": "Prediction 2: one film",
+      "prompt": "The light of a lamp is unpolarised. It passes through one polarising film. What share of the intensity of the light passes through the film, and does it depend on the position the film is turned to?",
+      "justify": true,
+      "reveal": {
+        "after": "koe-kalvo",
+        "min": 3
+      },
+      "choices": [
+        {
+          "text": "About half, whatever position the film is turned to.",
+          "correct": true,
+          "feedback": "The values of the model support this: after the first film the intensity is $I_1 = 50.0\\,\\%$ on every row. In unpolarised light all directions of oscillation are equally common, so on average half falls on the transmission axis of the film. You can try in the simulation that turning $\\text{P}_1$ does not change the reading $I_1$."
+        },
+        {
+          "text": "Almost all of it, because the film is transparent plastic.",
+          "feedback": "The values of the model refute this: after the first film the intensity is only $I_1 = 50.0\\,\\%$. The film absorbs the oscillation perpendicular to the transmission axis, and in unpolarised light half of the intensity falls on that direction."
+        },
+        {
+          "text": "Half when the transmission axis of the film is vertical, but less in other positions.",
+          "feedback": "The amount is right, but the position makes no difference. In unpolarised light no direction is special, so in every position $50.0\\,\\%$ passes through. Try turning $\\text{P}_1$ in the simulation: $I_1$ does not change."
+        },
+        {
+          "text": "Hardly any, because the light of a lamp has no light that oscillates in one direction.",
+          "feedback": "The values of the model refute this: after the first film the intensity is $I_1 = 50.0\\,\\%$. Every oscillation has a component along the transmission axis of the film, and that component passes through, so on average half of the light passes through."
         }
       ]
     },
@@ -145,55 +145,11 @@
       "calc": "The first polariser lets through half of the intensity of the unpolarised light:\n\n$$I_1 = \\tfrac{1}{2} I_0$$\n\nEach following polariser obeys Malus's law $I = I_\\text{prev} \\cos^2\\theta$, where $I_\\text{prev}$ is the intensity of the previous stage and $\\theta$ is the angle between the transmission axes of the previous and the present polariser. With three polarisers $I_2 = I_1 \\cos^2(\\theta_2 - \\theta_1)$ and $I_3 = I_2 \\cos^2(\\theta_3 - \\theta_2)$; with two, $I_3 = I_1 \\cos^2(\\theta_3 - \\theta_1)$. The amplitude of the electric field is drawn proportional to the square root of the intensity, because the intensity is proportional to the square of the amplitude."
     },
     {
-      "id": "koe-kalvo",
-      "stage": "tutki",
-      "type": "experiment",
-      "title": "Experiment 1: the orientation of the film",
-      "intro": "Test prediction 1. Change only the angle $\\theta_1$ of the first film. Record the angles $0^\\circ$, $45^\\circ$ and $90^\\circ$ and watch the reading $I_1$.",
-      "initial": {
-        "n": 2,
-        "theta1": 0,
-        "theta2": 45,
-        "theta3": 0
-      },
-      "locked": [
-        "n",
-        "theta2",
-        "theta3"
-      ],
-      "vary": "theta1",
-      "names": {
-        "n": "polarisers",
-        "theta1": "polariser angle θ_1",
-        "theta2": "middle angle θ_2",
-        "theta3": "analyser angle θ_3"
-      },
-      "units": {
-        "n": "",
-        "theta1": "°",
-        "theta2": "°",
-        "theta3": "°"
-      },
-      "values": {
-        "n": {
-          "2": "two",
-          "3": "three"
-        }
-      },
-      "measure": [
-        {
-          "key": "i1",
-          "label": "I_1 (%)"
-        }
-      ],
-      "min": 3
-    },
-    {
       "id": "koe-1",
       "stage": "tutki",
       "type": "experiment",
-      "title": "Experiment 2: the angle of the analyser",
-      "intro": "Test prediction 2. There are two polarisers, and the transmission axis of the first is vertical, $\\theta_1 = 0^\\circ$; change only the angle $\\theta_3$ of the analyser. Record at least the angles $0^\\circ$, $30^\\circ$, $60^\\circ$ and $90^\\circ$, and if you like also $15^\\circ$, $45^\\circ$ and $75^\\circ$. On every row compare the reading $I_3$ with the reading $I_1$.",
+      "title": "Experiment 1: the angle of the analyser",
+      "intro": "Test prediction 1. There are two polarisers, and the transmission axis of the first is vertical, $\\theta_1 = 0^\\circ$; change only the angle $\\theta_3$ of the analyser. Record at least the angles $0^\\circ$, $30^\\circ$, $60^\\circ$ and $90^\\circ$, and if you like also $15^\\circ$, $45^\\circ$ and $75^\\circ$. On every row compare the reading $I_3$ with the reading $I_1$.",
       "initial": {
         "n": 2,
         "theta1": 0,
@@ -231,6 +187,50 @@
         {
           "key": "i3",
           "label": "I_3 (%)"
+        }
+      ],
+      "min": 3
+    },
+    {
+      "id": "koe-kalvo",
+      "stage": "tutki",
+      "type": "experiment",
+      "title": "Experiment 2: the orientation of the film",
+      "intro": "Test prediction 2. Change only the angle $\\theta_1$ of the first film. Record the angles $0^\\circ$, $45^\\circ$ and $90^\\circ$ and watch the reading $I_1$.",
+      "initial": {
+        "n": 2,
+        "theta1": 0,
+        "theta2": 45,
+        "theta3": 0
+      },
+      "locked": [
+        "n",
+        "theta2",
+        "theta3"
+      ],
+      "vary": "theta1",
+      "names": {
+        "n": "polarisers",
+        "theta1": "polariser angle θ_1",
+        "theta2": "middle angle θ_2",
+        "theta3": "analyser angle θ_3"
+      },
+      "units": {
+        "n": "",
+        "theta1": "°",
+        "theta2": "°",
+        "theta3": "°"
+      },
+      "values": {
+        "n": {
+          "2": "two",
+          "3": "three"
+        }
+      },
+      "measure": [
+        {
+          "key": "i1",
+          "label": "I_1 (%)"
         }
       ],
       "min": 3
@@ -350,8 +350,8 @@
       "id": "malus-koe",
       "stage": "selita",
       "type": "numeric",
-      "title": "Extension: Experiment 2 with Malus's law",
-      "prompt": "Return to your table from Experiment 2. What percentage of the intensity $I_0$ of the light of the lamp passes through the analyser when $\\theta_3 = 30^\\circ$? Calculate the result with Malus's law and compare it with the reading of the simulation.",
+      "title": "Extension: Experiment 1 with Malus's law",
+      "prompt": "Return to your table from Experiment 1. What percentage of the intensity $I_0$ of the light of the lamp passes through the analyser when $\\theta_3 = 30^\\circ$? Calculate the result with Malus's law and compare it with the reading of the simulation.",
       "answer": 37.5,
       "unit": "%",
       "tolerance": 0.02,
@@ -417,8 +417,8 @@
       "title": "Return to your predictions",
       "prompt": "Compare your predictions with the theory and with the values of the model in the experiment. Then return to the opening question: why do polarised glasses put out the sparkle of the lake but ordinary dark glasses do not, and why does the sparkle return when the angler tilts their head?",
       "predictions": [
-        "ennuste-yksi",
         "ennuste-kierto",
+        "ennuste-yksi",
         "ennuste-kolme"
       ],
       "optional": true
@@ -550,12 +550,12 @@
       "type": "explain",
       "title": "2. Explain: is the lens polarised?",
       "prompt": "A shop assistant wants to check whether a pair of sunglasses is polarised. They look at a white wall lit by unpolarised light through the lens being tested and, behind it, a lens that is certainly polarised, and then turn one of the lenses. What do they see if the tested lens is polarised, and what if it is only dark? What fraction of the intensity of the light coming from the wall passes through two ideal polarised lenses when the angle between their transmission axes is $60^\\circ$?",
-      "model": "If the tested lens is polarised, the lenses act as a polariser and an analyser: the brightness changes as one is turned, and when the transmission axes are perpendicular, the wall looks almost black. If the lens is only dark, it dims the light equally in every position, so the brightness does not change when it is turned. The first ideal polariser lets through half of the unpolarised light, and according to Malus's law the second lets through the fraction $\\cos^2 60^\\circ = 0.25$ of that. In total $\\tfrac12 \\cdot 0.25 = 0.125 = 12.5\\,\\%$ gets through.",
+      "model": "If the tested lens is polarised, the lenses act as a polariser and an analyser: the brightness changes as one is turned, and when the transmission axes are perpendicular, the wall looks almost black. If the lens is only dark, it dims the light equally in every position, so the brightness does not change when it is turned. The situation is the same as in Experiment 1: the first ideal polariser lets through half of the unpolarised light, and according to the table, at an angle of $60^\\circ$ the light passing through the analyser is $12.5\\,\\%$ of the original intensity.",
       "criteria": [
         "I say that the brightness seen through two polarised lenses changes as one is turned and is smallest when the transmission axes are perpendicular.",
         "I say that a lens that is only dark does not change the brightness when it is turned.",
         "I say that the first polariser lets through half of the unpolarised light.",
-        "I calculate with Malus's law that $12.5\\,\\%$ gets through."
+        "I read from the table of Experiment 1 that at an angle of $60^\\circ$ $12.5\\,\\%$ gets through."
       ],
       "core": true
     },
