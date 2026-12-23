@@ -1,16 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: ef4ec6636fa301c8
+CONTENT-HASH: 381254eaabf7c7d1
 
 ## Blocking
 
 ## Polish
 
-- solutions.md (L2-01, last paragraph) — "In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate. In the data sets of this chapter the difference is about 0.1 V." repeats the phrase. Fix: "In the data sets of this chapter the measured threshold voltage is slightly smaller than this estimate, by about 0.1 V."
 
 ## Checked
 
-- Delta only: L2-06 now asks the student to justify with the definition of the threshold voltage, not the closeness to the accepted value, and part c) says the deviation measures the size of the error, not which method is right. This repairs the "closer is correct" misconception and adds no new jump.
-- L1-04 solution: "red edge of visible light, about 1.8 eV" is more precise than "red light" and consistent with the infrared conclusion.
-- L1 answer-line rewording: 520 nm (calculated 516.9 nm) with two significant figures, like the frequency read from the graph. This is a consistent justification of the figures and the green-LED conclusion is unchanged.
-- The solutions keep the seven-step structure (principle, formula, conversion, substitution, reasonableness). The figures.json change adds only description translations.
-- The earlier PASS findings (levels, no repeat of the worked example) are unaffected.
+- Delta only. L2-07 answer is now about 0.06 eV, with the reason: figures are lost in a difference of nearly equal energies; the range 0.059 to 0.066 eV for 0.5 nm in each wavelength is correct.
+- Tolerance 0.05 with the shown answer 0.06 eV accepts both 0.06 and 0.0625.
+- The substitution keeps the unrounded 0.0625 eV, so the rounding can be followed; the explanation of why an LED is not monochromatic is intact.
+- The repeated phrase in L2-01 (previous Polish) is fixed.

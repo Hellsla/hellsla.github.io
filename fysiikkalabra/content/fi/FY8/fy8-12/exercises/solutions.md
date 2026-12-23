@@ -298,7 +298,7 @@ R &= R_\text{kok} - R_\text{t} \\
 
 **Sijoitus:** $R = \dfrac{1215}{0{,}75\,\text{min}} - 90\,\text{min}^{-1} = 1620\,\text{min}^{-1} - 90\,\text{min}^{-1} = 1530\,\text{min}^{-1}$
 
-**Vastaus:** $1530\,\text{min}^{-1}$, kolme merkitsevää numeroa kuten pulssimäärässä $1215$ ja taustassa $90$.
+**Vastaus:** $1530\,\text{min}^{-1}$, kolme merkitsevää numeroa. Useampaa ei voi ilmoittaa, koska pulssimäärän satunnaisvaihtelu, noin $\sqrt{1215} \approx 35$ pulssia eli noin $50\,\text{min}^{-1}$, näkyy jo kolmannessa numerossa.
 
 **Järkevyys:** Kokonaispulssitaajuus $1620\,\text{min}^{-1}$ on noin $27\,\tfrac{1}{\text{s}}$, ja tausta $90\,\text{min}^{-1}$ on vain noin $1{,}5\,\tfrac{1}{\text{s}}$. Tausta on siis pieni osa kokonaisluvusta, ja lähteen osuus $1530$ on hieman kokonaisluvun $1620$ alapuolella.
 

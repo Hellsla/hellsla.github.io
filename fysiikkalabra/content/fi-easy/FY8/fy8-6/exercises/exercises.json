@@ -241,7 +241,7 @@
       ],
       "answer": 0.0625,
       "unit": "eV",
-      "tolerance": 0.03,
+      "tolerance": 0.05,
       "data": {
         "caption": "Punaisen LEDin spektri",
         "columns": [

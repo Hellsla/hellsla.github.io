@@ -1,18 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 6559f6723de456c3
-SCOPE: delta numbers,reflow,typography from 81b5cf5d2daaa058 base 4b05399
+CONTENT-HASH: d3ee1af09f79b345
 
 ## Blocking
 
 ## Polish
-- exercises/solutions.md:76 (L1-05 Kaava) — "$E = hf$, josta:" is followed by $f = \tfrac{c}{\lambda}$, which does not follow from $E = hf$ alone but from the wave equation $c = \lambda f$. Fix: "$E = hf$ ja $c = \lambda f$, joten:" (the same wording as fy8-15).
-- exercises/solutions.md:470 (L3 activity task Kaava) — "$R = \ldots$, josta:" leads into $T = (\tfrac{1}{2})^{d/d_{1/2}}$, which is a separate law and is not derived from $R$. Fix: "…, ja seinän läpäisevä osuus on:" or "ja".
+- solutions.md:301 — this Level 1 solution uses sqrt(N) as the random variation of a count without saying so; the rule is first stated in the text of a Level 2 task — say once that the variation of a count N is about sqrt(N) (teacher-approved text, so only with the teacher).
 
 ## Checked
-- Hash 6559f6723de456c3 (`reviews.py hash fy8-12 --exercises --lang fi-easy`) at the start and the end.
-- The packet's diff view joins the rows of each aligned block into one line. I judged the file on disk: every new Kaava block is a separate aligned row per equation, so the joined chains such as "$f = \tfrac{c}{\lambda} E = \ldots$" are an artefact of the packet only.
-- `git diff origin/main`: only solutions.md changed, and every removed line is a `**Kaava:**` line. Givens, Muunnokset, Sijoitus, answers, answers.py and tolerances are unchanged.
-- Every new block starts from the basic law (vaimenemislaki, $E = hf$, $N_\text{netto} = N - N_\text{t}$, $R_\text{kok} = N/t$) and ends with the same solved form as before.
-- I checked each derived form numerically: $d_{1/2} = d\ln 2 / \ln\tfrac{N_0-N_\text{t}}{N-N_\text{t}}$ puts the value back into the law exactly. So do $d = d_{1/2}\ln(1:p)/\ln 2$, $d = d_{1/2}\ln\tfrac{R_0-R_\text{t}}{R_\text{t}}/\ln 2$ (with $(\tfrac12)^{d/d_{1/2}} = R_\text{t}/(R_0-R_\text{t})$) and the two-barrier product of the fractions.
-- The equal-attenuation condition $(\tfrac12)^{d_\text{b}/d_{1/2,\text{b}}} = (\tfrac12)^{d_\text{Pb}/d_{1/2,\text{Pb}}}$ gives the right equality of exponents.
-- The activity chain $A = R/(T\eta)$ keeps the stated assumption of one photon per decay.
+- Hash d3ee1af09f79b345 at the start and the end. Only the diff since the passed version was judged.
+- L1-07 recomputed: 1215 / 0.75 min - 90 = 1530 per minute. sqrt(1215) = 34.9 pulses, divided by 0.75 min = 46.5, so "about 35" and "about 50 per minute" are right.
+- A variation of about 50 per minute shows in the third figure (the tens) of 1530, so no more than three figures is justified; the old reason (90 has two figures) is gone.
+- Tolerance 0.02 accepts 1499-1561 per minute, so 1530 and 1500 pass; 1620 (background not subtracted) and 1125 (background and time not converted) do not.
+- The principle now says gamma radiation attenuates exponentially, which is right ("evenly" was not). The ion-pair wording changes no number.

@@ -398,7 +398,7 @@ $$
 
 **Substitution:** $hc = 1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}$, so $\dfrac{hc}{\lambda_1} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{620 \cdot 10^{-9}\,\text{m}} = 3.2040 \cdot 10^{-19}\,\text{J} = 2.0000\,\text{eV}$ and $\dfrac{hc}{\lambda_2} = \dfrac{1.9865 \cdot 10^{-25}\,\text{J}\,\text{m}}{640 \cdot 10^{-9}\,\text{m}} = 3.1039 \cdot 10^{-19}\,\text{J} = 1.9375\,\text{eV}$, so $\Delta E = 2.0000\,\text{eV} - 1.9375\,\text{eV} = 0.0625\,\text{eV}$
 
-**Answer:** $\Delta E = 0.0625\,\text{eV}$, three significant figures like the wavelengths. An LED is not monochromatic because the energies of its photons vary: the intensity is at least half of the maximum when the energy of a photon is between $1.94\,\text{eV}$ and $2.00\,\text{eV}$, and these photons make up the main part of the spectrum.
+**Answer:** $\Delta E \approx 0.06\,\text{eV}$. Significant figures are lost in the difference of two nearly equal energies: an uncertainty of $0.5\,\text{nm}$ in the wavelengths gives a difference of $0.059\ldots0.066\,\text{eV}$. An LED is not monochromatic because the energies of its photons vary: the intensity is at least half of the maximum when the energy of a photon is between $1.94\,\text{eV}$ and $2.00\,\text{eV}$, and these photons make up the main part of the spectrum.
 
 The energy of a photon at the peak is about $1.97\,\text{eV}$. The energy gap is a property of the material, but the electrons and holes in the bands are at slightly different energies because of thermal motion, so the energies of the photons are distributed over a narrow interval around the energy gap.
 
