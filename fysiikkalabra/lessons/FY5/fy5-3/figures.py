@@ -162,7 +162,7 @@ def dv():
 
 
 def two_radii():
-    f = Fig("fy53-rad", 380, "Kaavakuva ylhäältä: kaksi kohtaa A ja B ovat samalla säteellä pyörivässä karusellissa, A etäisyydellä "
+    f = Fig("fy53-rad", 380, "Kaavakuva ylhäältä: kaksi kohtaa A ja B ovat pyörivässä karusellissa samalla keskipisteestä lähtevällä suoralla, A etäisyydellä "
             "r ja B etäisyydellä 2r keskipisteestä. Samassa ajassa kumpikin kiertyy yhtä suuren osan kierroksesta, mutta B:n "
             "kulkema kaari on kaksi kertaa niin pitkä, ja B:n sininen nopeusvektori on kaksi kertaa niin pitkä kuin A:n. "
             "Mittasuhteet ovat oikeat.")

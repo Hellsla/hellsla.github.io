@@ -243,8 +243,9 @@ def pinta_ala():
         f.line(X(a), Y(b), X(c), Y(d), MUTED, 1.5, "6 5")
     ax.line([(0, 0), (2.2, 2.2)], INK, 3)
     f.tex(X(0.68), Y(0.3), r"E_\text{p}", "middle", INK)
-    f.tex(X(2.0) + 14, Y(0.55), r"4E_\text{p}", "start", HEAT)
-    f.path(f"M{n(X(2) + 6)},{n(Y(0) - 2)} h6 V{n(Y(2) + 2)} h-6", stroke=HEAT, w=2)
+    f.path(f"M{n(X(0))},{n(Y(0))} L{n(X(2))},{n(Y(0))} V{n(Y(2))} Z", stroke=HEAT, w=3)          # the large triangle, whose area 4E_p is
+    f.line(X(2.0) + 12, Y(0.55), X(4 / 3), Y(2 / 3), HEAT, 1.5); f.circle(X(4 / 3), Y(2 / 3), 4, HEAT)
+    f.tex(X(2.0) + 16, Y(0.55), r"4E_\text{p}", "start", HEAT)
     f.tex(X(1.15), Y(2.15), r"F_\text{v} = kx", "end")
     return f.svg()
 
@@ -263,12 +264,12 @@ def esimerkki():
     pts = [(130, 52)] + [(130 + (9 if i % 2 else -9), 58 + i * 7) for i in range(14)] + [(130, 160)]
     f.path("M" + " L".join(f"{n(x)},{n(y)}" for x, y in pts), stroke=INK, w=2)
     for yy in range(70, 166, 16): f.line(148, yy, 154, yy, MUTED, 1.5)
-    f.line(130, 168, 130, 186, INK, 2.5)
+    f.line(130, 160, 130, 186, INK, 2.5)                          # from the end of the spring, through the case
     f.path("M130,186 q8,0 8,8 q0,8 -8,8", stroke=INK, w=2.5)
     f.path("M72,250 Q130,196 190,250 Q130,300 72,250 Z", grad(f, "fy58-fish", WATER_LIGHT, WATER), INK, 2.5)
     f.path("M190,250 L224,226 L220,274 Z", WATER, INK, 2.5)
     f.circle(92, 244, 4, INK)
-    f.path("M130,202 L130,212", stroke=INK, w=2)
+    f.path("M130,202 L130,224", stroke=INK, w=2)
     f.line(270, 30, 270, 320, RULE, 2, "6 6")
     # the force diagram
     bx, by, w, h = 430, 180, 120, 60
@@ -287,8 +288,8 @@ def virhe():
     """Find the error: a block hanging at rest from a spring; the student drew the block's pull on the spring (F_2) on the
     block's own diagram."""
     f = Fig("fy58-virhe", 330, "Opiskelijan piirtämä voimakuvio jousesta levossa riippuvasta kappaleesta, kappale suorakulmiona. "
-            "Keskipisteestä nuoli G suoraan alas. Yläpinnan keskeltä nuoli F 1 suoraan ylös, yhtä pitkänä kuin G. Yläpinnan "
-            "yläpuolelta vähän sivummalta nuoli F 2 suoraan alas yläpintaan asti, yhtä pitkänä kuin G.")
+            "Keskipisteestä nuoli G suoraan alas. Yläpinnasta keskikohdan vasemmalta puolelta nuoli F 1 suoraan ylös, yhtä pitkänä kuin G. Yläpinnan "
+            "yläpuolelta keskikohdan oikealta puolelta nuoli F 2 suoraan alas yläpintaan asti, yhtä pitkänä kuin G.")
     bx, by, w, h = 300, 190, 130, 64
     d = FBD(f, 1.0, body=(bx, by, w, h), wrong="F_2 is the block's pull on the spring (the Newton III partner of the spring's "
             "force F_1): it acts on the spring, not on the block, and with it the forces do not cancel although the block is at rest")
@@ -307,15 +308,15 @@ def malli_laatikko():
             "tukivoima N alapinnasta ylös yhtä pitkänä. Jousen voima F oikean sivun keskeltä vaakasuoraan oikealle ja "
             "liukukitka F μ alapinnan vasemmasta kulmasta vasemmalle, yhtä pitkinä, noin kolmasosa painon pituudesta. "
             "Erillään sininen nopeusnuoli v oikealle. Nurkassa akselit x oikealle ja y ylös.")
-    bx, by, w, h = 300, 170, 140, 70
+    bx, by, w, h = 300, 170, 140, 79
     ground(f, 120, 500, by + h / 2)
     d = FBD(f, 110 / G, body=(bx, by, w, h), m=m, a=(0, 0))
     d.force("G", (0, -G), (bx, by), "gravity", lab=(26, -4))
-    d.force("N", (0, G), (bx - 30, by + h / 2), "normal", surface=0, lab=(-28, 8))
+    d.force("N", (0, G), (bx + 12.1, by + h / 2), "normal", surface=0, lab=(-28, 8))   # ahead of the centre: balances the moment of the friction, 18 · 39,5 = 58,86 · 12,1
     d.force("F", (Fmu, 0), (bx + w / 2, by), "spring", lab=(10, -22))
     d.force("F_mu", (-Fmu, 0), (bx - w / 2, by + h / 2), "friction", surface=0, lab=(-8, 22))
     d.draw()
-    d.motion(r"\overline{v}", (1, 0), (bx + 10, by - 70), 70)
+    d.motion(r"\overline{v}", (1, 0), (bx + 50, by - 70), 70)
     ax_, ay_, L = 52, 306, 44
     f.arrow(ax_, ay_, ax_ + L, ay_, MUTED, 2, 10); f.arrow(ax_, ay_, ax_, ay_ - L, MUTED, 2, 10)
     f.tex(ax_ + L + 14, ay_, "x", "middle", MUTED); f.tex(ax_, ay_ - L - 14, "y", "middle", MUTED)

@@ -230,7 +230,7 @@ $$. Tarkistus: P-aallon kulkuaika on $134{,}4\,\text{km} : 6{,}0\,\text{km/s} = 
 **Kaava:** $$\begin{aligned} v &= \dfrac{s}{t} \\ s &= vt \\ s &= 2d \\ d &= \dfrac{s}{2} \\ &= \dfrac{vt}{2} \end{aligned}$$
 **Muunnokset:** $90\,\mu\text{s} = 90 \cdot 10^{-6}\,\text{s}$; lopuksi $1\,\text{m} = 100\,\text{cm}$.
 **Sijoitus:** $d = \dfrac{1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s}}{2} = 0{,}0693\,\text{m} = 6{,}93\,\text{cm}$
-**Vastaus:** $6{,}93\,\text{cm}$, kolme merkitsevää numeroa kuten nopeudessa $1540\,\text{m/s}$.
+**Vastaus:** $6{,}9\,\text{cm}$, kaksi merkitsevää numeroa, koska kaiun hetki luetaan kuvaajasta noin $1\,\mu\text{s}$:n tarkkuudella.
 **Järkevyys:** Kaiun kulkema matka on $$\begin{aligned} &1540\,\text{m/s} \cdot 90 \cdot 10^{-6}\,\text{s} \\ &= 13{,}9\,\text{cm} \end{aligned}$$, josta puolet on $6{,}9\,\text{cm}$. Reisiluun pinta noin seitsemän senttimetrin syvyydessä on järkevä, ja se on syvemmällä kuin kaikuja A ja B vastaavat rajapinnat.
 
 ## fy5-17-L2-10

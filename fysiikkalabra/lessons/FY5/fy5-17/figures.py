@@ -209,7 +209,7 @@ def a_scan():
     ax = Axes(f, (96, 286), (470, 60), x=(0, 110), y=(0, 1.0), xticks=list(range(5, 111, 5)), yticks=[0.25, 0.5, 0.75, 1.0],
               xlabel=r"t\ (\mu\text{s})", ylabel=r"\text{kaiun voimakkuus}", xfmt=lambda v: fi(v) if v % 20 == 0 else "",
               yfmt=lambda v: "", origin_label=True)
-    peaks = [(1.0, 1.0, 0.9), (20, 0.40, 0.9), (50, 0.26, 0.9), (90, 0.82, 0.9)]
+    peaks = [(0.0, 1.0, 0.9), (20, 0.40, 0.9), (50, 0.26, 0.9), (90, 0.82, 0.9)]
     amp = lambda t: min(0.98, sum(h * math.exp(-((t - t0) / s) ** 2) for t0, h, s in peaks))
     ax.line([(k * 0.1, amp(k * 0.1)) for k in range(0, 1101)], INK, 3)
     for t0, h, _ in peaks[1:]:

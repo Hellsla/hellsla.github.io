@@ -59,7 +59,7 @@ The distance from the Earth's centre, that is the radius of the Earth, about $63
 
 The distance is squared in the formula. When the distance doubles, the force falls to a quarter, and when the distance triples, to a ninth. When one mass doubles, the force doubles too. The gravitational force decreases quickly as the distance grows, but it never becomes exactly zero. The graph shows the force when the mass of each body is $10\,\text{t}$.
 
-<svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Graph, to scale: on the horizontal axis the distance r between the centres of the bodies in metres from zero to ten, on the vertical axis the gravitational force F in micronewtons from zero to 1800, when the mass of each body is 10 tonnes. The points of the falling curve are r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; r = 8 m, F = 104 µN and r = 10 m, F = 66.7 µN. Dashed lines show that when the distance doubles from two to four metres, the force falls to a quarter." style="max-width:100%;font-size:24px">
+<svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Graph, to scale: on the horizontal axis the distance r between the centres of the bodies in metres from zero to ten, on the vertical axis the gravitational force F in micronewtons from zero to 1800, when the mass of each body is 10 tonnes. The points of the falling curve are r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; r = 8 m, F about 100 µN and r = 10 m, F = 66.7 µN. Dashed lines show that when the distance doubles from two to four metres, the force falls to a quarter." style="max-width:100%;font-size:24px">
   <line x1="173" y1="306" x2="173" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="249.5" y1="306" x2="249.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="326.5" y1="306" x2="326.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -110,7 +110,7 @@ The distance is squared in the formula. When the distance doubles, the force fal
 ```pysahdy
 According to the graph the force is $417\,\mu\text{N}$ when the distance is $4\,\text{m}$. What is it when the distance is $8\,\text{m}$?
 ---
-The distance doubles, so the force falls to a quarter: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. The graph shows the same value.
+The distance doubles, so the force falls to a quarter: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. From the graph you can read about $100\,\mu\text{N}$.
 ```
 
 ## Weight and the gravitational field {Painovoima ja gravitaatiokenttä}
@@ -164,7 +164,7 @@ The acceleration due to gravity measured on the Earth's surface varies between $
 ## Gravitation in the universe {Gravitaatio maailmankaikkeudessa}
 Gravitation is the weakest of the fundamental interactions, but on large scales it is decisive. Electric forces are much stronger, but positive and negative charges cancel each other's effects, so large bodies are nearly electrically neutral. Gravitation, on the other hand, is always attractive: every mass adds to the pull, and nothing cancels it. In addition, the effect of gravitation reaches far, because $\tfrac{1}{r^2}$ becomes smaller but never becomes zero.
 
-<svg data-fig="rakenteet" viewBox="0 0 600 330" role="img" aria-label="Diagram in three stages from left to right, not to scale. First an almost uniform cloud of gas and dust with a slightly denser place. Then the denser places have grown, and arrows show the surrounding matter flowing towards them. Finally a star has formed in the densest place, with a flat disc and small planets orbiting it. Arrows between the stages show the passing of time." style="max-width:100%;font-size:24px">
+<svg data-fig="rakenteet" viewBox="0 0 600 330" role="img" aria-label="Diagram in three stages from left to right, not to scale. First an almost uniform cloud of gas with a slightly denser place. Then the denser places have grown, and arrows show the surrounding matter flowing towards them. Finally a star has formed in the densest place, with a flat disc and small planets orbiting it. Arrows between the stages show the passing of time." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-5-rakenteet.webp" x="0" y="1.2" width="600" height="340" preserveAspectRatio="none"/>
   <foreignObject x="46" y="275.5" width="108" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{gas cloud}$</div></foreignObject>
   <foreignObject x="215" y="275.5" width="170" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{condensations}$</div></foreignObject>

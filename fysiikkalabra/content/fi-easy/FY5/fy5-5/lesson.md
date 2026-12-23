@@ -59,7 +59,7 @@ Etäisyys Maan keskipisteestä eli Maan säde, noin $6378\,\text{km}$. Etäisyys
 
 Etäisyys on kaavassa toisessa potenssissa. Kun etäisyys kaksinkertaistuu, voima pienenee neljäsosaan. Kun etäisyys kolminkertaistuu, voima pienenee yhdeksäsosaan. Kun taas toinen massa kaksinkertaistuu, myös voima kaksinkertaistuu. Gravitaatiovoima pienenee nopeasti etäisyyden kasvaessa, mutta se ei koskaan muutu tarkalleen nollaksi. Kuvaaja näyttää voiman, kun kummankin kappaleen massa on $10\,\text{t}$.
 
-<svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: vaaka-akselilla on kappaleiden keskipisteiden etäisyys r metreinä nollasta kymmeneen. Pystyakselilla on gravitaatiovoima F mikronewtoneina nollasta 1800:aan. Kummankin kappaleen massa on 10 tonnia. Laskevan käyrän pisteet ovat r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; r = 8 m, F = 104 µN ja r = 10 m, F = 66,7 µN. Katkoviivat näyttävät, että kun etäisyys kaksinkertaistuu kahdesta neljään metriin, voima pienenee neljäsosaan." style="max-width:100%;font-size:24px">
+<svg data-fig="kuvaaja" viewBox="0 0 600 360" role="img" aria-label="Kuvaaja mittakaavassa: vaaka-akselilla on kappaleiden keskipisteiden etäisyys r metreinä nollasta kymmeneen. Pystyakselilla on gravitaatiovoima F mikronewtoneina nollasta 1800:aan. Kummankin kappaleen massa on 10 tonnia. Laskevan käyrän pisteet ovat r = 2 m, F = 1670 µN; r = 4 m, F = 417 µN; r = 6 m, F = 185 µN; r = 8 m, F noin 100 µN ja r = 10 m, F = 66,7 µN. Katkoviivat näyttävät, että kun etäisyys kaksinkertaistuu kahdesta neljään metriin, voima pienenee neljäsosaan." style="max-width:100%;font-size:24px">
   <line x1="173" y1="306" x2="173" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="249.5" y1="306" x2="249.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
   <line x1="326.5" y1="306" x2="326.5" y2="72" stroke="#e3dccb" stroke-width="1.5" stroke-linecap="butt"/>
@@ -110,7 +110,7 @@ Etäisyys on kaavassa toisessa potenssissa. Kun etäisyys kaksinkertaistuu, voim
 ```pysahdy
 Kuvaajan mukaan voima on $417\,\mu\text{N}$, kun etäisyys on $4\,\text{m}$. Mikä se on, kun etäisyys on $8\,\text{m}$?
 ---
-Etäisyys kaksinkertaistuu, joten voima pienenee neljäsosaan: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. Sama arvo näkyy kuvaajassa.
+Etäisyys kaksinkertaistuu, joten voima pienenee neljäsosaan: $417\,\mu\text{N} : 4 \approx 104\,\mu\text{N}$. Kuvaajasta luetaan noin $100\,\mu\text{N}$.
 ```
 
 ## Painovoima ja gravitaatiokenttä
@@ -164,7 +164,7 @@ Maan pinnalla mitattu putoamiskiihtyvyys vaihtelee välillä $9{,}78\text{–}9{
 ## Gravitaatio maailmankaikkeudessa
 Gravitaatio on perusvuorovaikutuksista heikoin, mutta suurissa mittakaavoissa se on ratkaiseva. Sähköiset voimat ovat paljon voimakkaampia. Positiiviset ja negatiiviset varaukset kuitenkin kumoavat toistensa vaikutukset, joten suuret kappaleet ovat lähes sähköisesti neutraaleja. Gravitaatio taas on aina vetävä. Jokainen massa lisää vetoa, eikä mikään kumoa sitä. Lisäksi gravitaation vaikutus ulottuu kauas, koska $\tfrac{1}{r^2}$ pienenee mutta ei koskaan muutu nollaksi.
 
-<svg data-fig="rakenteet" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva kolmessa vaiheessa vasemmalta oikealle, ei mittakaavassa. Ensin on lähes tasainen kaasu- ja pölypilvi, jossa on hieman tiheämpi kohta. Sitten tiheämmät kohdat ovat kasvaneet. Nuolet näyttävät, että ympäröivä aine virtaa niitä kohti. Lopuksi tiheimpään kohtaan on syntynyt tähti. Sen ympärillä kiertää litteä kiekko ja pieniä planeettoja. Vaiheiden välillä on nuolet, jotka kuvaavat aikaa." style="max-width:100%;font-size:24px">
+<svg data-fig="rakenteet" viewBox="0 0 600 330" role="img" aria-label="Kaavakuva kolmessa vaiheessa vasemmalta oikealle, ei mittakaavassa. Ensin on lähes tasainen kaasupilvi, jossa on hieman tiheämpi kohta. Sitten tiheämmät kohdat ovat kasvaneet. Nuolet näyttävät, että ympäröivä aine virtaa niitä kohti. Lopuksi tiheimpään kohtaan on syntynyt tähti. Sen ympärillä kiertää litteä kiekko ja pieniä planeettoja. Vaiheiden välillä on nuolet, jotka kuvaavat aikaa." style="max-width:100%;font-size:24px">
   <image href="pics/fy5/fy5-5-rakenteet.webp" x="0" y="1.2" width="600" height="340" preserveAspectRatio="none"/>
   <foreignObject x="33.5" y="275.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{kaasupilvi}$</div></foreignObject>
   <foreignObject x="233.5" y="275.5" width="133" height="29" overflow="visible"><div xmlns="http://www.w3.org/1999/xhtml" class="fig-tex" style="display:flex;align-items:center;justify-content:center;height:100%;font-size:24px">$\text{tihentymiä}$</div></foreignObject>

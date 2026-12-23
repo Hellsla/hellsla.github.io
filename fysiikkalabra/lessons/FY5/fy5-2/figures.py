@@ -363,8 +363,8 @@ def components():
     f.rect(hx, hy - 8, L, 16, SAND_LIGHT, GRAIN, 2.5, 3)
     tx, ty = ex - 150 * ca, hy - 150 * sa
     f.line(tx, ty, ex, ty, MUTED, 1.5, "5 4"); f.line(tx, ty, tx, hy, MUTED, 1.5, "5 4")
-    dashed_arrow(f, ex, hy - 8, ex, ty, FORCE)                            # the component across the rod
-    dashed_arrow(f, ex - 6, hy - 14, tx + 2, hy - 14, FORCE)              # the component along the rod
+    dashed_arrow(f, ex, hy, ex, ty, FORCE)                                # the component across the rod
+    dashed_arrow(f, ex, hy, tx, hy, FORCE)                                # the component along the rod: its line goes through the hinge
     f.arrow(ex, hy, tx, ty, FORCE, 4, 18)
     f.circle(hx, hy, 7, WHITE, INK, 2.5)
     f.path(f"M{n(ex - 66)},{n(hy)} A66,66 0 0 1 {n(ex - 66 * ca)},{n(hy - 66 * sa)}", stroke=INK, w=1.5)

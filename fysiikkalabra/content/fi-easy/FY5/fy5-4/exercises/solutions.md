@@ -112,7 +112,7 @@ akselit 0
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien lepokitka. Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Lepokitka on enintään $\mu_0 N$. Suurimmalla nopeudella kitka on suurimmillaan.
 **Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös.
 
-Se on yhtä pitkä kuin paino. Täysin kehittynyt lepokitka eli lähtökitka (lepokitkan suurin arvo) $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on kymmenesosa painon pituudesta. Kiihtyvyys piirretään erikseen kohti keskipistettä.
+Se on yhtä pitkä kuin paino. Täysin kehittynyt lepokitka eli lähtökitka (lepokitkan suurin arvo) $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on suuruudeltaan kymmenesosa painosta. Kuvassa vaakasuunnalla on oma mittakaava. Kiihtyvyys piirretään erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
@@ -150,7 +150,7 @@ akselit 0
 **Annettu:** mitoitusnopeus $v = 80\,\text{km/h}$, sivuttainen kitka enintään $0{,}25\,mg$, tie vaakasuora; $g = 9{,}81\,\text{m/s}^2$; ilmanvastus ja vierimisvastus jätetään huomiotta
 **Kysytty:** pienin kaarteen säde $r$ yksikössä $\text{m}$
 **Periaate:** Kaarteessa ainoa vaakasuora voima autoon on tien kitka. Newtonin toisen lain mukaan sen on oltava $m\tfrac{v^2}{r}$ kohti keskipistettä. Mitä pienempi säde, sitä suurempi kitka tarvitaan. Pienin sallittu säde saadaan siis silloin, kun kitka on suurin sallittu.
-**Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on yhtä pitkä kuin paino. Kitka $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on neljäsosa painon pituudesta. Kiihtyvyys piirretään erikseen kohti keskipistettä.
+**Voimakuvio:** Auto piirretään takaa katsottuna suorakulmioksi. Kaarteen keskipiste on oikealla, $x$-akseli osoittaa kohti keskipistettä ja $y$-akseli ylös. Paino $\overline{G}$ alkaa keskipisteestä ja osoittaa alas. Tukivoima $\overline{N}$ alkaa alapinnasta ja osoittaa ylös. Se on yhtä pitkä kuin paino. Kitka $\overline{F}_\mu$ alkaa alapinnan kulmasta ja osoittaa kohti keskipistettä. Se on suuruudeltaan neljäsosa painosta. Kuvassa vaakasuunnalla on oma mittakaava. Kiihtyvyys piirretään erikseen kohti keskipistettä.
 ```voimakuvio
 pinta 0
 G 100
