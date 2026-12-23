@@ -2653,7 +2653,7 @@
               "points": 1
             },
             {
-              "text": "Perustelee, että ilman suljettua reittiä virta ei voi kiertää renkaan ympäri. Siksi pyörrevirrat ovat heikkoja ja vastusvoima on pieni.",
+              "text": "Perustelee, että rako estää virtaa kiertämästä koko putken ympäri. Virta pääsee silti sulkeutumaan raon reunoja pitkin magneetin ylä- ja alapuolella. Siksi vastusvoima pienenee vain jonkin verran.",
               "tag": "concept",
               "points": 1
             },

@@ -1,10 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 41986d3b04e94744
-
-Kierros 2 (delta). Muutetut kohdat p-12, p-18 ja p-28 tarkistettu fi, en ja fi-easy: LaTeX (`\,\%`, `1 \cdot 10 \cdot 10`, `1{,}5\,\text{kW}`), desimaalipilkku/piste ja pyöristyslause ovat kunnossa ja kolme kieltä vastaavat toisiaan. JSON jäsentyy. Kuvaosuus 11/28 (39 %), yli 25 %.
+CONTENT-HASH: ffa276af44fdeeb8
 
 ## Blocking
-(ei mitään)
+None.
 
 ## Polish
-(ei mitään)
+None.
+
+## Checked
+- Word diff of p-1 (fi): the sentence is now correct and clear. Text only, not screenshotted.
+
+## Scores
+illustrations 4 · typography 4 · Finnish 4 · accessibility 4

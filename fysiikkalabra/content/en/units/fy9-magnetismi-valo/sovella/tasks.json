@@ -2653,7 +2653,7 @@
               "points": 1
             },
             {
-              "text": "Justifies that without a closed path the current cannot circulate around the ring, so the eddy currents are weak and the drag force is small.",
+              "text": "Justifies that the slit stops the current from circulating all the way around the tube, but the current closes above and below the magnet along the edges of the slit, so the drag force decreases only somewhat.",
               "tag": "concept",
               "points": 1
             },
