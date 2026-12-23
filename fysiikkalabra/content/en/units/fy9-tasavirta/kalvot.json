@@ -92,7 +92,7 @@
    "right": [{"fig": "kalvo/mokki", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Summary", "cols": "c46",
-   "left": [{"list": ["First work out the **circuit**.", "**Series:** same current. **Parallel:** same voltage.", "Current is not used up, energy is converted.", "$P = UI$ always holds.", "The terminal voltage falls when the current grows."]}],
+   "left": [{"list": ["First work out the **circuit**.", "**Series:** same current. **Parallel:** same voltage.", "Current is not used up, energy is converted.", "$P = UI$ always holds.", "The terminal voltage of a battery falls when more current is drawn from it."]}],
    "right": [{"fig": "kalvo/kytkennat", "f": false}]}
  ]
 }

@@ -4,12 +4,10 @@
  "puoliintumisaika, aktiivisuus": "half-life, activity",
  "ydinreaktion massat annettu": "masses of a nuclear reaction",
  "annos kudoksessa": "dose in tissue",
- "suojan paksuus": "thickness of a shield",
  "etäisyys pistelähteestä": "distance from a point source",
  "kirkas punainen": "bright red",
  "himmeä UV": "dim UV",
  "sinkkilevy": "zinc plate",
- "ionisaatio": "ionisation",
  "kasvivalo": "grow light",
  "röntgen": "X-ray",
  "fuusio": "fusion",
@@ -25,5 +23,8 @@
  "Fotonien energiat logaritmisella asteikolla ja veden ionisaatioenergia 12,6 elektronivolttia: kasvivalon ja röntgensäteilyn fotonit.": "Photon energies on a logarithmic scale and the ionisation energy of water, 12.6 electronvolts: photons of a grow light and of X-rays.",
  "Sidosenergia nukleonia kohti massaluvun funktiona: käyrä nousee jyrkästi, on suurimmillaan lähellä rautaa ja laskee loivasti. Nuolet: fuusio kevyistä ytimistä ja fissio raskaista ytimistä kohti huippua.": "Binding energy per nucleon against mass number: the curve rises steeply, peaks near iron and falls gently. Arrows: fusion of light nuclei and fission of heavy nuclei towards the peak.",
  "y": "u",
- "a": "l"
+ "a": "l",
+ "gammasäteilyn suojan paksuus": "thickness of gamma shielding",
+ "veden ionisaatio": "ionisation of water",
+ "fotonin energia (log)": "photon energy (log)"
 }

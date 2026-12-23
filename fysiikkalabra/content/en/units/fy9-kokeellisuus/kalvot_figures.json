@@ -4,7 +4,6 @@
  "toistetut mittaukset": "repeated measurements",
  "lineaarinen malli": "linear model",
  "suora ja sen kulmakerroin": "a line and its slope",
- "suora ei kulje origon kautta": "line misses the origin",
  "systemaattinen virhe": "systematic error",
  "pieni tai lyhyt mitattava": "small or short quantity",
  "mittaa suurempi, esim. 10 jaksoa": "measure more, e.g. 10 periods",
@@ -20,8 +19,9 @@
  "Sekuntikello näyttää ajan 2,47 sekuntia.": "A stopwatch shows 2.47 seconds.",
  "Mittauspisteitä ja niihin sovitettu suora. Vastauksessa merkitään suoralta kaksi kaukana toisistaan olevaa pistettä.": "Data points with a fitted line. The answer marks two points on the line that are far apart.",
  "Lukusuora, jolla on tulos 9,7 ja vertailuarvo 9,81 metriä sekunnissa toiseen; vastauksessa piirretään epävarmuusväli.": "A number line with the result 9.7 and the reference value 9.81 metres per second squared; the answer draws the uncertainty interval.",
- "Heiluri: ohuen langan päässä punnus, langan pituus L, punnus heilahtaa pienessä kulmassa.": "Pendulum: a bob on a thin string of length L, swinging through a small angle.",
  "Viisi mitattua aikaa lukusuoralla, keskiarvo ja virhearvio.": "Five measured times on a number line, with the mean and the error estimate.",
  "Teline, josta riippuu jousi ja punnus, ja jousen vieressä pystysuora viivain.": "A stand with a spring and a mass hanging from it, and a vertical ruler beside the spring.",
- "Massan kuvaaja tilavuuden funktiona: suora, joka leikkaa pystyakselin kohdassa 85 grammaa.": "Graph of mass against volume: a line meeting the vertical axis at 85 grams."
+ "Massan kuvaaja tilavuuden funktiona: suora, joka leikkaa pystyakselin kohdassa 85 grammaa.": "Graph of mass against volume: a line meeting the vertical axis at 85 grams.",
+ "pitäisi kulkea origosta, ei kulje": "should pass the origin, does not",
+ "Heiluri: ohuen langan päässä punnus, pituus L ripustuspisteestä punnuksen keskipisteeseen, punnus heilahtaa pienessä kulmassa.": "Pendulum: a bob on a thin string, length L from the pivot to the centre of the bob, swinging through a small angle."
 }

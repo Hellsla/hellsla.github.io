@@ -31,7 +31,7 @@ def tunnista():
         ("puoliintumisaika, aktiivisuus", r"$A = A_0 \left(\frac{1}{2}\right)^{t/T_{1/2}}$"),
         ("ydinreaktion massat annettu", r"$E = \Delta m\,c^2$"),
         ("annos kudoksessa", r"$D = \frac{E}{m},\ \ H = w_\text{R}D$"),
-        ("suojan paksuus", r"$I = I_0 e^{-\mu x}$"),
+        ("gammasäteilyn suojan paksuus", r"$I = I_0 e^{-\mu x}$"),
         ("etäisyys pistelähteestä", r"$\dot{H}_2 = \dot{H}_1 \left(\frac{r_1}{r_2}\right)^2$")], lw=560)
 
 
@@ -61,18 +61,18 @@ def zinc():
 
 def levels():
     f = Fig("kal-mo-tasot", 440, "Vetyatomin energiatasot yksi, kaksi ja kolme, ja siirtymässä tasolta kolme tasolle kaksi lähtevä fotoni.", size=38)
-    for y, n, e in ((60, "3", r"-1{,}51\,\text{eV}"), (160, "2", r"-3{,}40\,\text{eV}"), (390, "1", r"-13{,}6\,\text{eV}")):
+    for y, n, e in ((60, "3", r"-1{,}51\,\text{eV}"), (112, "2", r"-3{,}40\,\text{eV}"), (390, "1", r"-13{,}6\,\text{eV}")):
         f.line(110, y, 330, y, INK, 5)
         f.tex(94, y, "n = " + n, "end", INK, 34, 150)
         f.tex(350, y, e, "start", INK, 34, 190)
-    f.arrow(180, 66, 180, 154, RED, 8, 26)
-    _wave(f, 230, 185, 515, 290, RED, 5)
-    f.tex(545, 320, r"hf", "middle", RED, 44, 90)
+    f.arrow(180, 64, 180, 108, RED, 8, 26)
+    _wave(f, 230, 130, 515, 260, RED, 5)
+    f.tex(545, 290, r"hf", "middle", RED, 44, 90)
     return f.svg()
 
 
 def _decay(f, t_max, label_y, y_ticks, x_ticks, xlabel, ylabel, fn, ymax):
-    ax = Axes(f, (100, 360), (570, 50), x=(0, t_max), y=(0, ymax), xticks=x_ticks, yticks=y_ticks,
+    ax = Axes(f, (100, 360), (460, 50), x=(0, t_max), y=(0, ymax), xticks=x_ticks, yticks=y_ticks,
               xlabel=xlabel, ylabel=ylabel, grid=False, arrow_room=28)
     ax.curve(fn, 0, t_max * 0.96, RAD, 7)
     return ax
@@ -145,7 +145,8 @@ def scale():
     f.arrow(40, 230, 590, 230, INK, 5, 22)
     f.line(X(12.6), 60, X(12.6), 255, MUTED, 4, "12 8")
     f.tex(X(12.6), 34, r"12{,}6\,\text{eV}", "middle", INK, 36, 200)
-    f.tex(X(12.6), 385, r"\text{ionisaatio}", "middle", INK, 34, 210)
+    f.tex(X(12.6) + 14, 80, r"\text{veden ionisaatio}", "start", INK, 34, 300)
+    f.tex(315, 390, r"\text{fotonin energia (log)}", "middle", INK, 36, 420)
     f.add('<g class="f" data-f="x">')
     for e, col in ((1.9, RED), (60000, VIOLET)):
         f.circle(X(e), 230, 16, col, INK, 3)
@@ -159,7 +160,7 @@ def scale():
 
 def binding():
     f = Fig("kal-mo-sidos", 440, "Sidosenergia nukleonia kohti massaluvun funktiona: käyrä nousee jyrkästi, on suurimmillaan lähellä rautaa ja laskee loivasti. Nuolet: fuusio kevyistä ytimistä ja fissio raskaista ytimistä kohti huippua.", size=36)
-    ax = Axes(f, (80, 370), (570, 50), x=(0, 250), y=(0, 10), xticks=[56, 235], yticks=[8], xlabel=r"A", ylabel=r"E_\text{B}/A\ (\text{MeV})",
+    ax = Axes(f, (80, 370), (520, 50), x=(0, 250), y=(0, 10), xticks=[56, 235], yticks=[8], xlabel=r"A", ylabel=r"E_\text{B}/A\ (\text{MeV})",
               grid=False, arrow_room=28)
     pts = [(2, 1.1), (4, 7.1), (8, 7.1), (12, 7.7), (16, 8.0), (30, 8.5), (56, 8.8), (90, 8.7), (140, 8.3), (200, 7.9), (235, 7.6)]
     ax.line(pts, INK, 6)

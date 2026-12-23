@@ -28,7 +28,7 @@ def tunnista():
         ("suunnittele koe", "kuusi kysymystä"),
         ("toistetut mittaukset", r"$\bar{x} \pm \Delta x,\ \ \Delta x = \frac{x_\text{max} - x_\text{min}}{2}$"),
         ("lineaarinen malli", "suora ja sen kulmakerroin"),
-        ("suora ei kulje origon kautta", "systemaattinen virhe"),
+        ("pitäisi kulkea origosta, ei kulje", "systemaattinen virhe"),
         ("pieni tai lyhyt mitattava", "mittaa suurempi, esim. 10 jaksoa"),
         ("vertaa hypoteesiin", r"$\text{onko arvo välillä } \bar{x} \pm \Delta x?$"),
         ("arvioi luotettavuus", "lähde, laji, suunta, suuruus")], lw=520)
@@ -93,11 +93,12 @@ def interval():
 
 
 def pendulum():
-    f = Fig("kal-ko-heiluri", 440, "Heiluri: ohuen langan päässä punnus, langan pituus L, punnus heilahtaa pienessä kulmassa.", size=40)
+    f = Fig("kal-ko-heiluri", 440, "Heiluri: ohuen langan päässä punnus, pituus L ripustuspisteestä punnuksen keskipisteeseen, punnus heilahtaa pienessä kulmassa.", size=40)
     f.rect(150, 30, 300, 26, ALUMINIUM, INK, 4, 4)
     f.line(300, 56, 300, 340, MUTED, 3, "10 8")
-    f.line(300, 56, 362, 332, INK, 4)
     f.circle(366, 350, 30, COPPER, INK, 4)
+    f.line(300, 56, 366, 350, INK, 4)
+    f.circle(366, 350, 6, INK, None, 0)
     f.path("M234,352 Q300,372 362,352", "none", MUTED, 3)
     f.tex(355, 190, r"L", "start", INK, 46, 60)
     f.tex(300, 415, r"L = 0{,}505\,\text{m}", "middle", INK, 40, 400)

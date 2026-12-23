@@ -92,7 +92,7 @@
    "right": [{"fig": "kalvo/mokki", "f": false}]},
 
   {"type": "teoria", "id": "kooste", "title": "Kooste", "cols": "c46",
-   "left": [{"list": ["Selvitä ensin **kytkentä**.", "**Sarjassa** sama virta, **rinnan** sama jännite.", "Virta ei kulu, energia muuttuu.", "$P = UI$ pätee aina.", "Napajännite laskee, kun virta kasvaa."]}],
+   "left": [{"list": ["Selvitä ensin **kytkentä**.", "**Sarjassa** sama virta, **rinnan** sama jännite.", "Virta ei kulu, energia muuttuu.", "$P = UI$ pätee aina.", "Pariston napajännite laskee, kun siitä otetaan enemmän virtaa."]}],
    "right": [{"fig": "kalvo/kytkennat", "f": false}]}
  ]
 }

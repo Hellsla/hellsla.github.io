@@ -128,7 +128,7 @@
      "p": "A **systematic error** shifts all results in the same direction."
     },
     {
-     "p": "It is revealed by comparing with a known value, or by the intercept of the graph."
+     "p": "It is revealed by comparing with a known value, or from the graph: the line misses the origin although the model says it should pass through it."
     }
    ],
    "right": [
@@ -189,7 +189,7 @@
      "f": "x"
     },
     {
-     "p": "Then every measurement affects the result.",
+     "p": "All measurements affect the fitted line, and over a long interval the reading error is relatively small.",
      "f": "x"
     }
    ],
@@ -233,7 +233,7 @@
    "cols": "c46",
    "left": [
     {
-     "p": "The time of ten swings of a pendulum is measured five times: $14.21\\,\\text{s}$, $14.35\\,\\text{s}$, $14.28\\,\\text{s}$, $14.19\\,\\text{s}$ and $14.32\\,\\text{s}$.",
+     "p": "The time of ten full swings of a pendulum is measured five times: $14.21\\,\\text{s}$, $14.35\\,\\text{s}$, $14.28\\,\\text{s}$, $14.19\\,\\text{s}$ and $14.32\\,\\text{s}$.",
      "f": false
     },
     {
@@ -241,7 +241,7 @@
      "f": false
     },
     {
-     "p": "**b)** The length of the string is $0.505\\,\\text{m}$. Calculate the acceleration of free fall.",
+     "p": "**b)** From the pivot to the centre of the bob is $0.505\\,\\text{m}$; the swing is small. Find $g$.",
      "f": false
     }
    ],
@@ -300,7 +300,7 @@
      "f": false
     },
     {
-     "p": "**Missing:** several masses and repeats, the measuring instrument and the constants.",
+     "p": "**Missing:** several masses and repeats, the measuring instrument and what is kept constant.",
      "f": "x"
     },
     {

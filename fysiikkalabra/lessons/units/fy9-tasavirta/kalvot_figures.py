@@ -122,7 +122,7 @@ def lamp_curve():
     f = Fig("kal-ts-lamppu", 460, "Hehkulampun ja vastuksen virta jännitteen funktiona: vastuksella suora, lampulla kaartuva käyrä.", size=40)
     ax = Axes(f, (100, 380), (510, 40), x=(0, 6.6), y=(0, 6.6), xticks=[], yticks=[], xlabel=r"U", ylabel=r"I", grid=False, arrow_room=28)
     ax.line([(0, 0), (6, 3.6)], MUTED, 7)
-    ax.curve(lambda u: 2.4 * u ** 0.5, 0, 6, COLD, 7)
+    ax.curve(lambda u: 3.0 * u / (1 + 0.35 * u), 0, 6, COLD, 7)
     f.tex(ax.X(2.5), ax.Y(5.4), r"\text{lamppu}", "end", COLD, 40, 190)
     f.tex(ax.X(4.2), ax.Y(1.3), r"\text{vastus}", "start", MUTED, 40, 170)
     return f.svg()

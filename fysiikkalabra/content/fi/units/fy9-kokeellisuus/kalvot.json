@@ -25,7 +25,7 @@
   {"type": "teoria", "id": "virheet", "title": "Kaksi virhelajia", "cols": "c46",
    "left": [{"p": "**Satunnaisvirhe** näkyy tulosten hajontana. Keskiarvossa sen vaikutus vaimenee.", "f": false},
      {"p": "**Systemaattinen virhe** siirtää kaikkia tuloksia samaan suuntaan."},
-     {"p": "Se paljastuu vertaamalla tunnettuun arvoon tai kuvaajan leikkauskohdasta."}],
+     {"p": "Se paljastuu vertaamalla tunnettuun arvoon tai kuvaajasta: suora ei kulje origon kautta, vaikka mallin mukaan sen pitäisi."}],
    "right": [{"fig": "kalvo/target", "f": false}]},
 
   {"type": "teoria", "id": "tunnista", "title": "Mistä tunnistan, mitä tarvitsen?",
@@ -41,7 +41,7 @@
   {"type": "pohdi", "id": "virhe-kulmakerroin", "title": "Virhe 2: kulmakerroin vierekkäisistä pisteistä", "cols": "c46",
    "left": [{"p": "Mistä pisteistä suoran kulmakerroin kannattaa lukea?", "f": false},
      {"p": "**Kahdesta sovitetun suoran pisteestä**, jotka ovat kaukana toisistaan.", "f": "x"},
-     {"p": "Silloin kaikki mittaukset vaikuttavat tulokseen.", "f": "x"}],
+     {"p": "Sovitettuun suoraan vaikuttavat kaikki mittaukset, ja pitkällä välillä lukemavirhe on suhteessa pieni.", "f": "x"}],
    "right": [{"fig": "kalvo/slope", "f": false}]},
 
   {"type": "pohdi", "id": "virhe-johtopaatos", "title": "Virhe 3: mittaus ei todista", "cols": "c46",
@@ -53,7 +53,7 @@
   {"type": "esimerkki", "id": "esim", "title": "Heilurin jaksonaika", "cols": "c46",
    "left": [{"p": "Heilurin kymmenen heilahduksen aika mitataan viisi kertaa: $14{,}21\\,\\text{s}$, $14{,}35\\,\\text{s}$, $14{,}28\\,\\text{s}$, $14{,}19\\,\\text{s}$ ja $14{,}32\\,\\text{s}$.", "f": false},
      {"p": "**a)** Ilmoita kymmenen heilahduksen aika virhearvioineen ja suhteellinen epävarmuus.", "f": false},
-     {"p": "**b)** Langan pituus on $0{,}505\\,\\text{m}$. Laske putoamiskiihtyvyys.", "f": false}],
+     {"p": "**b)** Pituus ripustuspisteestä punnuksen keskelle on $0{,}505\\,\\text{m}$ ja heilahduskulma pieni. Laske $g$.", "f": false}],
    "right": [{"fig": "kalvo/pendulum", "f": false}]},
 
   {"type": "ratkaisu", "id": "ratk", "pen": true, "title": "Ratkaisu: heilurin jaksonaika", "cols": "c64",
@@ -69,7 +69,7 @@
 
   {"type": "pohdi", "id": "suunnittele", "title": "Mitä tästä suunnitelmasta puuttuu?", "cols": "c46",
    "left": [{"p": "”Ripustan jouseen punnuksen, mittaan venymän ja lasken jousivakion voiman ja venymän osamääränä.”", "f": false},
-     {"p": "**Puuttuu:** useita massoja ja toistot, mittausväline ja vakiot.", "f": "x"},
+     {"p": "**Puuttuu:** useita massoja ja toistot, mittausväline ja vakiona pidettävät suureet.", "f": "x"},
      {"p": "Tulos kannattaa määrittää $(x, F)$-kuvaajan **kulmakertoimesta** ja nimetä virhelähteet.", "f": "x"}],
    "right": [{"fig": "kalvo/spring", "f": false}]},
 

@@ -44,7 +44,7 @@
      "f": false
     },
     {
-     "p": "**C.** Yksi fotoni luovuttaa energiansa yhdelle elektronille, ja fotonin energian $hf$ määrää taajuus."
+     "p": "**C.** Yksi fotoni luovuttaa energiansa yhdelle elektronille, ja fotonin energian $hf$ määrää taajuus. UV-fotonille $hf > W$ (sinkki: $W \\approx 4{,}3\\,\\text{eV}$, eli $\\lambda < 290\\,\\text{nm}$)."
     }
    ],
    "right": [
@@ -126,7 +126,7 @@
     },
     {
      "math": "I = I_0 e^{-\\mu x}"
-    },
+    }, {"p": "Vaimenemislaki koskee gamma- ja röntgensäteilyä."},
     {
      "p": "Suojaudu **ajalla**, **etäisyydellä** ja **suojalla**."
     }
@@ -202,7 +202,7 @@
   {
    "type": "pohdi",
    "id": "virhe-etaisyys",
-   "title": "Virhe 3: etäisyys ei puolita annosnopeutta",
+   "title": "Virhe 3: kaksinkertainen etäisyys ei puolita annosnopeutta",
    "cols": "c46",
    "left": [
     {
@@ -298,7 +298,7 @@
      "f": false
     },
     {
-     "p": "**Röntgen.** Suurempi teho tuo vain enemmän samanlaisia fotoneja, eikä yksikään punainen fotoni irrota elektronia.",
+     "p": "**Röntgen.** Suurempi teho tuo vain enemmän samanlaisia fotoneja, eikä yksikään punainen fotoni irrota elektronia molekyylistä.",
      "f": "x"
     },
     {

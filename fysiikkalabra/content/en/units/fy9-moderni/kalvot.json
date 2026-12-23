@@ -44,7 +44,7 @@
      "f": false
     },
     {
-     "p": "**C.** One photon gives its energy to one electron, and the photon energy $hf$ is set by the frequency."
+     "p": "**C.** One photon gives its energy to one electron, and the photon energy $hf$ is set by the frequency. For this UV, $hf > W$ (zinc: $W \\approx 4.3\\,\\text{eV}$, so $\\lambda < 290\\,\\text{nm}$)."
     }
    ],
    "right": [
@@ -126,7 +126,7 @@
     },
     {
      "math": "I = I_0 e^{-\\mu x}"
-    },
+    }, {"p": "The attenuation law applies to gamma rays and X-rays."},
     {
      "p": "Protect yourself with **time**, **distance** and **shielding**."
     }
@@ -202,7 +202,7 @@
   {
    "type": "pohdi",
    "id": "virhe-etaisyys",
-   "title": "Mistake 3: distance does not halve the dose rate",
+   "title": "Mistake 3: doubling the distance does not halve the dose rate",
    "cols": "c46",
    "left": [
     {
@@ -298,7 +298,7 @@
      "f": false
     },
     {
-     "p": "**The X-ray.** More power only brings more of the same photons, and no red photon can release an electron.",
+     "p": "**The X-ray.** More power only brings more of the same photons, and no red photon can release an electron from a molecule.",
      "f": "x"
     },
     {
