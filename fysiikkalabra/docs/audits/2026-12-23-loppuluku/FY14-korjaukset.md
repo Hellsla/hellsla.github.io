@@ -262,3 +262,24 @@ Opettaja hyväksyi 23.12.2026 kaksi vaihtotekstiä ruudunlukijalle (rivi B 890):
 
 `plasma-ionisation`: yksi elektroni on lähellä protonia (protoni kohtaan x = 545); `confinement-icf`: säteille nuolenkärjet; `confinement-pinch`: ylempi B-merkki lähemmäs kentän merkkejä.
 
+## D. Neljän yksikön täysi luku
+
+Muut katselmoinnit lukivat vain muuttuneet kohdat. Tiede ja pedagogia lukivat kokonaan yksiköt *plasma*, *confinement-concepts*, *fusion-reactions* ja *tokamak-stellarator*. Neljä korjausta, jotka koordinaattori hyväksyi valtuutuksella B 910 (rivit B 940 ja B 942):
+
+1. *plasma*, lajittelutehtävä. NYT: "Is the matter described a plasma, or mostly neutral atoms and molecules?", vaihtoehto "mostly neutral". UUSI: "Is the matter described a plasma or not?", vaihtoehto "not a plasma". Syy: neonvalon kaasu on plasmaa, vaikka se on enimmäkseen neutraalia.
+2. *confinement-concepts*, NIF-energiakuva: palkit 2,05 MJ ja 3,15 MJ ovat nyt mittakaavassa; ennen ne olivat yhtä pitkiä (`fy14-kuvaluonnokset/confinement-energy.png`).
+3. *plasma*, opettajan ohje: arviointi vastaa tehtävää "Judge a headline", ei enää vanhaa tehtävää "explain to a friend".
+4. *plasma*, tehtävän 4 mallivastaus. NYT: "times fewer particles than in air". UUSI: "times fewer ions than air has molecules".
+
+### Pieniä ehdotuksia, ei toteutettu
+
+- *fusion-reactions*, hiilitehtävä: "about 10^7 kg" ja "three significant figures" ovat ristiriidassa; ehdotus "about 1.04 · 10^7 kg".
+- *fusion-reactions*, vallikuva: merkintä "strong force" on kuopan ulkopuolella, ja kaksi merkintää katkaisee käyrän.
+- *fusion-reactions*, tarkistus 1: "same momentum" → "momenta equal in size".
+- *confinement-concepts*, tarkistus 3: oikea vaihtoehto erottuu aikamuodosta.
+- *confinement-concepts*: "ignition" selitetään vasta käytön jälkeen.
+- *tokamak-stellarator*: Wendelstein 7-X:n ennätys mainitaan vasta yhteenvedossa.
+- Teoriaosat ovat 730–1040 sanaa; ohje on noin 500.
+
+Loput ehdotukset ovat yksiköiden `review/`-raporteissa.
+
