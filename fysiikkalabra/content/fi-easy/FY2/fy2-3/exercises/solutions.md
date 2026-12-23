@@ -291,7 +291,7 @@ $$.
 Kun aika puolittuu ja energia pysyy samana, teho kasvaa kaksinkertaiseksi. Teho ei puolitu, koska aika on jakajana eikä kertoimena. Teho ei myöskään pysy samana, koska teho kertoo muuntumisen vauhdin eikä vain energiaa. Teho ei nelinkertaistu, koska aika puolittui vain yhden kerran.
 
 ## fy2-3-L1-09
-**Annettu:** teho $P = 5{,}0\,\text{hp}$ ja aika $\Delta t = 30\,\text{min}$. Taulukosta (MAFY-taulukko, yksikkömuunnoksia, teho, hevosvoima): $1\,\text{hp} = 735{,}5\,\text{W}$ (metrinen hevosvoima)
+**Annettu:** teho $P = 5{,}0\,\text{hv}$ ja aika $\Delta t = 30\,\text{min}$. Taulukosta (MAFY-taulukko, yksikkömuunnoksia, teho, hevosvoima): $1\,\text{hv} = 735{,}5\,\text{W}$ (metrinen hevosvoima)
 **Kysytty:** moottorin tuottama mekaaninen energia $\Delta E$ megajouleina
 **Periaate:** Teho kertoo, kuinka paljon energiaa muuntuu sekunnissa. Kun teho on tasainen, energia on teho kerrottuna ajalla. Muuta ensin teho watteiksi ja aika sekunneiksi.
 **Kaava:** $P = \dfrac{\Delta E}{\Delta t}$, josta $\Delta E = P\,\Delta t$
