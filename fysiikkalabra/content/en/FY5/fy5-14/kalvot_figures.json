@@ -1,0 +1,18 @@
+{
+ "Kaiuttimesta leviää ääniaaltoja kuulijalle, ja alla on äänen spektri: kolme piikkiä.": "Sound waves spread from a loudspeaker to a listener, and below is the spectrum of the sound: three peaks.",
+ "Ääni kulkee iskukohdasta seinään, heijastuu ja palaa takaisin: matka on kaksi kertaa etäisyys d.": "The sound travels from the point of impact to a wall, is reflected and comes back: the distance is twice the separation d.",
+ "ääni": "sound",
+ "kaiku": "echo",
+ "Vene lähettää kaikuluotaimella ultraäänen pohjaan, ja kaiku palaa veneeseen. Syvyys d.": "A boat sends ultrasound to the bottom with an echo sounder, and the echo returns to the boat. Depth d.",
+ "Äänen spektri: piikit taajuuksilla 250, 500 ja 750 hertsiä.": "Spectrum of a sound: peaks at the frequencies 250, 500 and 750 hertz.",
+ "voimakkuus": "strength",
+ "Vaihtoehto: rintamat ovat samankeskisiä ympyröitä kaiuttimen ympärillä.": "Option: the wavefronts are concentric circles around the loudspeaker.",
+ "Vaihtoehto: rintamat ovat tiheässä kaiuttimen edessä ja harvassa sen takana.": "Option: the wavefronts are close together in front of the loudspeaker and far apart behind it.",
+ "Vaihtoehto: rintamat ovat tiheässä kaiuttimen takana ja harvassa sen edessä.": "Option: the wavefronts are close together behind the loudspeaker and far apart in front of it.",
+ "Vaihtoehto: rintamat ovat samankeskisiä ja tasaisesti tiheämmässä joka suuntaan.": "Option: the wavefronts are concentric and evenly closer together in every direction.",
+ "Juna lähestyy laiturilla seisovaa matkustajaa nopeudella 108 kilometriä tunnissa; äänimerkin taajuus 311 hertsiä.": "A train approaches a passenger standing on a platform at 108 kilometres per hour; the frequency of the horn is 311 hertz.",
+ "km/h": "km/h",
+ "Ylhäällä juna lähestyy matkustajaa, alhaalla juna on ohittanut matkustajan ja loittonee.": "Top: the train approaches the passenger. Bottom: the train has passed the passenger and is moving away.",
+ "lähestyy: ": "approaching: ",
+ "loittonee: ": "moving away: "
+}

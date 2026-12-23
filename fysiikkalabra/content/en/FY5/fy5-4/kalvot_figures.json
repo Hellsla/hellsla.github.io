@@ -1,0 +1,19 @@
+{
+ "Auto ympyräradalla ylhäältä: nopeus on radan tangentin suuntainen ja normaalikiihtyvyys osoittaa keskipisteeseen.": "A car on a circular track from above: the velocity is along the tangent of the path and the normal acceleration points to the centre.",
+ "Vaihtoehto: auto liukuu säteen suuntaisesti ulos kaarteesta.": "Option: the car slides out of the bend along the radius.",
+ "Vaihtoehto: auto jatkaa suoraan radan tangentin suuntaan.": "Option: the car goes straight on along the tangent of the path.",
+ "Vaihtoehto: auto kaartaa yhä mutta loivemmin kuin tie.": "Option: the car still turns but more gently than the road.",
+ "Vaihtoehto: auto kaartaa jyrkemmin kuin tie, sisäkaarteeseen.": "Option: the car turns more sharply than the road, to the inside of the bend.",
+ "Pylväät: 1500 kilogramman auto tarvitsee säteellä 50 metriä nopeudella 10 metriä sekunnissa kitkan 3,0 kilonewtonia ja nopeudella 20 metriä sekunnissa 12 kilonewtonia. Kuivan asfaltin suurin kitka on 11,8 kilonewtonia.": "Columns: on a radius of 50 metres a 1500-kilogram car needs 3.0 kilonewtons of friction at 10 metres per second and 12 kilonewtons at 20 metres per second. The maximum friction on dry asphalt is 11.8 kilonewtons.",
+ "kN": "kN",
+ "suurin kitka": "max friction",
+ "Tilannekuva ylhäältä: karusellin lattialla seisova laatikko kiertää vastapäivään, ja nopeus on radan tangentin suuntainen.": "View from above: a box standing on the floor of a carousel circles anticlockwise, and its velocity is along the tangent of the path.",
+ "Voimakuvio sivulta: laatikko suorakulmiona. Paino G keskipisteestä alas, lattian tukivoima N alapinnasta ylös yhtä pitkänä ja lepokitka vasemmalle kohti karusellin keskipistettä.": "Free-body diagram from the side: the box as a rectangle. The weight G downwards from the centre, the normal force N of the floor upwards from the bottom face, equally long, and static friction to the left, towards the centre of the carousel.",
+ "Voimakuvio autosta takaa kaarteessa: paino G, tukivoima N, kitka kohti keskipistettä ja lisäksi erillinen keskeisvoiman nuoli kohti keskipistettä.": "Free-body diagram of a car from behind in a bend: weight G, normal force N, friction towards the centre and in addition a separate arrow of a centripetal force towards the centre.",
+ "keskeis": "centripetal",
+ "Tilannekuva ylhäältä: auto ajaa vasemmalle kaartuvassa kaarteessa, jonka säde on 45 metriä, nopeudella 54 kilometriä tunnissa.": "View from above: a car drives in a left-hand bend of radius 45 metres at 54 kilometres per hour.",
+ "km/h": "km/h",
+ "Auton voimakuvio takaa katsottuna. Kaarteen keskipiste on vasemmalla. Paino G alas, tien tukivoima N ylös yhtä pitkänä ja kitkavoima vasemmalle kohti keskipistettä, noin puolet painon pituudesta. Kiihtyvyys a n vasemmalle. Akselit: x vasemmalle kohti keskipistettä ja y ylös.": "Free-body diagram of the car seen from behind. The centre of the bend is on the left. The weight G downwards, the normal force N of the road upwards, equally long, and the friction force to the left towards the centre, about half as long as the weight. The acceleration a n to the left. Axes: x to the left towards the centre and y upwards.",
+ "Tilannekuva sivulta: auto ajaa nyppylän huipun yli nopeudella 14 metriä sekunnissa; nyppylän kaaren säde on 40 metriä.": "View from the side: a car drives over the top of a hill at 14 metres per second; the radius of the arc of the hill is 40 metres.",
+ "Voimakuvio: auto suorakulmiona. Paino G keskipisteestä alas ja tien tukivoima N alapinnasta ylös, noin puolet painosta. Oranssi kiihtyvyys osoittaa alas.": "Free-body diagram: the car as a rectangle. The weight G downwards from the centre and the normal force N of the road upwards from the bottom face, about half of the weight. The orange acceleration points downwards."
+}
