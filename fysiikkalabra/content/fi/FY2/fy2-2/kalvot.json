@@ -3,7 +3,7 @@
  "calc": {
   "banana_heat": "0.45*1000-110",
   "cups": "4.4*1000/84",
-  "heat": "11-4.4"
+  "heat": "11.0-4.4"
  },
  "slides": [
   {
@@ -69,7 +69,7 @@
   {
    "type": "ennusta",
    "id": "ennuste",
-   "title": "Kumpi sisältää enemmän energiaa: litra bensiiniä vai päivän ruoka?",
+   "title": "Kumpi sisältää enemmän kemiallista energiaa: litra bensiiniä vai päivän ruoka?",
    "box": "Ennusta",
    "left": [
     {
@@ -104,7 +104,7 @@
      "p": "$1\\,\\text{J}$ on pieni energia: noin $0{,}1\\,\\text{kg}$:n omenan nostaminen metrin verran."
     },
     {
-     "p": "Kemiallisesta energiasta raketin polttoaine muuntuu liike-energiaksi, lämpöenergiaksi, valoksi ja ääneksi."
+     "p": "Raketin polttoaineen kemiallinen energia muuttuu raketin liike-energiaksi, lämpöenergiaksi, valoksi ja ääneksi."
     }
    ],
    "right": [
@@ -177,7 +177,7 @@
      "p": "Jokainen pieni väli on **kymmenkertainen**."
     },
     {
-     "p": "Bensiinilitra $32\\,\\text{MJ}$ ja päivän ruoka $10\\,\\text{MJ}$: suhde noin $3$."
+     "p": "Bensiinilitra (ei kuvassa) $32\\,\\text{MJ}$ ja päivän ruoka $10\\,\\text{MJ}$: suhde noin $3$."
     }
    ]
   },
@@ -275,7 +275,7 @@
    "cols": "c64",
    "left": [
     {
-     "p": "Retkikeittimen kaasupullossa on energiaa $11\\,\\text{MJ}$. Siitä siirtyy veteen $4{,}4\\,\\text{MJ}$ ja loppu lämmittää ympäristöä. Yhden kupillisen kuumentamiseen tarvitaan $84\\,\\text{kJ}$.",
+     "p": "Retkikeittimen kaasupullossa on energiaa $11{,}0\\,\\text{MJ}$. Siitä siirtyy veteen $4{,}4\\,\\text{MJ}$ ja loppu lämmittää ympäristöä. Yhden kupillisen kuumentamiseen tarvitaan $84\\,\\text{kJ}$.",
      "f": false
     },
     {
@@ -316,10 +316,10 @@
      "h": "b) Energia säilyy"
     },
     {
-     "math": "E_\\text{lämpö} = E_\\text{pullo} - E_\\text{vesi} = 11\\,\\text{MJ} - 4{,}4\\,\\text{MJ} \\approx {n:heat:2}\\,\\text{MJ}"
+     "math": "E_\\text{lämpö} = E_\\text{pullo} - E_\\text{vesi} = 11{,}0\\,\\text{MJ} - 4{,}4\\,\\text{MJ} = {n:heat:2}\\,\\text{MJ}"
     },
     {
-     "answer": "a) noin ${n:cups:2}$ kupillista, b) noin ${n:heat:2}\\,\\text{MJ}$"
+     "answer": "a) ${n:cups:2}$ täyttä kupillista, b) ${n:heat:2}\\,\\text{MJ}$"
     }
    ],
    "right": [

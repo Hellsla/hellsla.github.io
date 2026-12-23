@@ -16,7 +16,7 @@
    "fig": "fy2-3/hero",
    "keys": [
     "**Teho** kertoo, kuinka nopeasti energiaa muuntuu",
-    "$P = \\dfrac{\\Delta E}{\\Delta t}$ ja $E = P\\,t$",
+    "$P = \\dfrac{\\Delta E}{\\Delta t}$, ja tasaisella teholla $E = P\\,t$",
     "**Kilowattitunti** on energian yksikkö"
    ]
   },
@@ -62,7 +62,7 @@
       ],
       [
        "$\\Delta E$",
-       "muuntunut energia ($\\text{J}$)"
+       "muuntunut tai siirtynyt energia ($\\text{J}$)"
       ],
       [
        "$\\Delta t$",
@@ -207,7 +207,7 @@
      "f": false
     },
     {
-     "p": "jääkaappi $100\\,\\text{W}$",
+     "p": "jääkaappi (kompressori käy) $100\\,\\text{W}$",
      "f": false
     },
     {
@@ -328,7 +328,7 @@
      "f": false
     },
     {
-     "h": "a) Energia on teho kertaa aika"
+     "h": "a) Tasaisella teholla energia on teho kertaa aika"
     },
     {
      "math": "E = P\\,t = 0{,}900\\,\\text{kW} \\cdot {n:c_t:2}\\,\\text{h} = {n:c_E:2}\\,\\text{kWh}",
@@ -355,7 +355,7 @@
   {
    "type": "muistiinpano",
    "id": "virhe",
-   "title": "Suuri teho ei tarkoita suurta kulutusta",
+   "title": "Suuri teho ei aina tarkoita suurta kulutusta",
    "left": [
     {
      "p": "Hiustenkuivain ($1800\\,\\text{W}$) käy $5\\,\\text{min}$: $0{,}15\\,\\text{kWh}$.",

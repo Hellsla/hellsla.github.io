@@ -1,0 +1,354 @@
+{
+ "title": "Polttoaineet ja lämpöarvo",
+ "calc": {
+  "e1": "15*6.0",
+  "e1k": "15*6.0/3.6",
+  "e2": "22*0.150",
+  "m2": "22*0.150/15"
+ },
+ "slides": [
+  {
+   "type": "title",
+   "id": "otsikko",
+   "eyebrow": "FY2 · luku 5",
+   "fig": "fy2-5/hero",
+   "keys": [
+    "Polttoaineen **kemiallinen energia**",
+    "**Lämpöarvo** $H$: energiaa kilogrammaa kohti",
+    "$E = Hm$"
+   ]
+  },
+  {
+   "type": "pohdi",
+   "id": "miksi",
+   "title": "Miksi bensiinikilosta ja puukilosta saa eri määrän energiaa?",
+   "left": [
+    {
+     "p": "Huoltoasemalla tankataan bensiiniä, takassa poltetaan puuta, suklaalevyssä lukee energiaa.",
+     "f": false
+    },
+    {
+     "p": "Mikä niissä on yhteistä?"
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-5/hero",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "kemia",
+   "title": "Polttoaineen energia",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Kemiallinen energia** on varastoituna atomien ja molekyylien väliseen rakenteeseen.",
+     "f": false
+    },
+    {
+     "p": "Palaessa rakenne muuttuu ja energiaa vapautuu lämpönä ja valona."
+    },
+    {
+     "p": "Energiaa ei synny: se **muuntuu**."
+    },
+    {
+     "p": "Ydinpolttoaine ei pala: sen energia on ydinenergiaa."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/fireplace-wood-burning.webp",
+     "alt": "Takassa palaa halkoja.",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ennusta",
+   "id": "ennuste",
+   "title": "Kilo bensiiniä vai kilo puuta: kummasta vapautuu enemmän?",
+   "box": "Ennusta",
+   "left": [
+    {
+     "p": "**A:** yhtä paljon, koska massa on sama",
+     "f": false
+    },
+    {
+     "p": "**B:** puusta, koska se palaa kauemmin",
+     "f": false
+    },
+    {
+     "p": "**C:** bensiinistä noin kolme kertaa enemmän",
+     "f": false
+    },
+    {
+     "p": "**D:** bensiinistä noin sata kertaa enemmän",
+     "f": false
+    },
+    {
+     "p": "**Oikea on C:** bensiini noin $43\\,\\text{MJ/kg}$, ilmakuiva puu noin $15\\,\\text{MJ/kg}$."
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "lampoarvo",
+   "title": "Lämpöarvo",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "**Lämpöarvo** $H$ on palaessa vapautuva energia yhtä kilogrammaa kohti.",
+     "f": false
+    },
+    {
+     "math": "E = Hm",
+     "main": true
+    },
+    {
+     "symbols": [
+      [
+       "$E$",
+       "energia"
+      ],
+      [
+       "$H$",
+       "lämpöarvo"
+      ],
+      [
+       "$m$",
+       "massa"
+      ]
+     ]
+    },
+    {
+     "p": "Yksiköt $\\text{MJ}$, $\\text{MJ/kg}$ ja $\\text{kg}$."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-5/lampoarvot",
+     "f": false
+    }
+   ],
+   "notes": "Taulukon arvot ovat tehollisia, pyöristettyjä lämpöarvoja."
+  },
+  {
+   "type": "pohdi",
+   "id": "kosteus",
+   "title": "Miksi märkä puu lämmittää huonommin?",
+   "left": [
+    {
+     "p": "Kaksi puukiloa: toinen kuivaa, toinen märkää.",
+     "f": false
+    },
+    {
+     "p": "Märän massasta osa on vettä, joka ei pala."
+    },
+    {
+     "p": "Lisäksi osa vapautuvasta energiasta kuluu veden höyrystämiseen."
+    }
+   ],
+   "right": [
+    {
+     "img": "pics/fy2/garzweiler-excavator.webp",
+     "alt": "Kauhapyöräkaivinkone avolouhoksella.",
+     "f": false
+    }
+   ],
+   "notes": "Kuvassa louhitaan ruskohiiltä, joka on kosteaa ja jonka lämpöarvo on pieni."
+  },
+  {
+   "type": "muistiinpano",
+   "id": "ruoka",
+   "title": "Ruoan energiasisältö",
+   "cols": "c46",
+   "left": [
+    {
+     "p": "$2200\\,\\text{kJ}$ per $100\\,\\text{g}$ on sama kuin $e = 22\\,\\text{MJ/kg}$.",
+     "f": false
+    },
+    {
+     "p": "Laskutapa on sama: $E = em$."
+    },
+    {
+     "p": "Merkintä kuvaa **elimistön hyödynnettävissä olevaa** energiaa, lämpöarvo **palamisessa vapautuvaa**."
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/label",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "muistiinpano",
+   "id": "hyoty",
+   "title": "Vapautunut energia ei ole hyötyä",
+   "left": [
+    {
+     "p": "Kattilassa, takassa ja moottorissa osa energiasta menee hukkaan.",
+     "f": false
+    },
+    {
+     "p": "Hyödyn osuus lasketaan **hyötysuhteella**."
+    },
+    {
+     "p": "Lämpöarvo ei ole lämpötila."
+    }
+   ]
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim1",
+   "title": "Puuta takkaan",
+   "box": "Esimerkki 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Takassa poltetaan $6{,}0\\,\\text{kg}$ ilmakuivaa polttopuuta, jonka lämpöarvo on $15\\,\\text{MJ/kg}$.",
+     "f": false
+    },
+    {
+     "p": "Kuinka paljon energiaa vapautuu? Anna vastaus megajouleina ja kilowattitunteina.",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mass",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk1",
+   "title": "Ratkaisu: puuta takkaan",
+   "box": "Ratkaisu 1",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$m = 6{,}0\\,\\text{kg}$, $\\ H = 15\\,\\text{MJ/kg}$",
+     "f": false
+    },
+    {
+     "p": "**Periaate:** lämpöarvo on energia kilogrammaa kohti."
+    },
+    {
+     "math": "E = Hm",
+     "main": true
+    },
+    {
+     "math": "E = 15\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 6{,}0\\,\\text{kg} = {n:e1:2}\\,\\text{MJ}"
+    },
+    {
+     "math": "E = {n:e1:2}\\,\\text{MJ} \\cdot \\frac{1\\,\\text{kWh}}{3{,}6\\,\\text{MJ}} = {n:e1k:2}\\,\\text{kWh}"
+    },
+    {
+     "answer": "${n:e1:2}\\,\\text{MJ} = {n:e1k:2}\\,\\text{kWh}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/mass-end",
+     "f": false
+    }
+   ],
+   "notes": "Järkevyys: yksi kilo puuta antaa noin $4\\,\\text{kWh}$."
+  },
+  {
+   "type": "esimerkki",
+   "id": "esim2",
+   "title": "Suklaata vai puuta?",
+   "box": "Esimerkki 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "Retkellä syöt $150\\,\\text{g}$ maitosuklaata, jonka energiasisältö on $22\\,\\text{MJ/kg}$.",
+     "f": false
+    },
+    {
+     "p": "**a)** Kuinka paljon energiaa suklaa sisältää?",
+     "f": false
+    },
+    {
+     "p": "**b)** Kuinka suuresta määrästä ilmakuivaa puuta ($15\\,\\text{MJ/kg}$) vapautuu yhtä paljon?",
+     "f": false
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chocolate",
+     "f": false
+    }
+   ]
+  },
+  {
+   "type": "ratkaisu",
+   "id": "ratk2",
+   "title": "Ratkaisu: suklaata vai puuta",
+   "box": "Ratkaisu 2",
+   "cols": "c64",
+   "left": [
+    {
+     "p": "$m_1 = 150\\,\\text{g} = 0{,}150\\,\\text{kg}$",
+     "f": false
+    },
+    {
+     "p": "$e = 22\\,\\text{MJ/kg}$, $\\ H = 15\\,\\text{MJ/kg}$",
+     "f": false
+    },
+    {
+     "h": "a) Energia massasta"
+    },
+    {
+     "math": "E = em_1 = 22\\,\\tfrac{\\text{MJ}}{\\text{kg}} \\cdot 0{,}150\\,\\text{kg} = {n:e2:2}\\,\\text{MJ}",
+     "main": true
+    },
+    {
+     "h": "b) Massa energiasta"
+    },
+    {
+     "math": "m_2 = \\frac{E}{H} = \\frac{{n:e2:2}\\,\\text{MJ}}{15\\,\\text{MJ/kg}} = {n:m2:2}\\,\\text{kg}"
+    },
+    {
+     "answer": "a) ${n:e2:2}\\,\\text{MJ}$, b) ${n:m2:2}\\,\\text{kg}$"
+    }
+   ],
+   "right": [
+    {
+     "fig": "kalvo/chocolate",
+     "f": false
+    }
+   ],
+   "notes": "Elimistö ei saa kaikkea palamisessa vapautuvaa energiaa; vertailu on vain suuruusluokkaa."
+  },
+  {
+   "type": "pohdi",
+   "id": "loppu",
+   "title": "Mihin poltetun puun energia menee takasta?",
+   "left": [
+    {
+     "p": "Puusta vapautuu $E = Hm$.",
+     "f": false
+    },
+    {
+     "p": "Osa lämmittää huonetta, osa lähtee savukaasujen mukana."
+    },
+    {
+     "p": "Seuraavaksi: millä energiaa tuotetaan yhteiskunnassa."
+    }
+   ],
+   "right": [
+    {
+     "fig": "fy2-5/energia",
+     "f": false
+    }
+   ]
+  }
+ ]
+}
