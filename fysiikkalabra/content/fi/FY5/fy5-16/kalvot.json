@@ -1,0 +1,145 @@
+{
+  "title": "Melu, akustiikka ja äänentoisto",
+  "calc": {"t115": "8*3600/2**10", "P": "0.01*50"},
+  "slides": [
+    {"type": "title", "id": "otsikko", "eyebrow": "FY5 · luku 16", "fig": "kalvo/title",
+     "keys": ["**Melu** ja päivän annos", "**Jälkikaiunta** ja tilan akustiikka", "**Kaiutin** ja mikrofoni"],
+     "notes": "Herättely: festivaalikeikan jälkeen korvat soivat, mutta kipua ei tuntunut. Mikä ratkaisee, kuinka paljon melua korva kestää?"},
+
+    {"type": "ennusta", "id": "ennuste-taso", "title": "Missä ajassa sama annos kertyy tasolla 94 dB?", "box": "Ennusta",
+     "left": [
+       {"p": "Tasolla $85\\,\\text{dB}$ aikaa on $8\\,\\text{h}$. Kuinka pitkään suunnilleen kestää, että tasolla $94\\,\\text{dB}$ korvaan kertyy sama äänienergia?", "f": false},
+       {"options": [{"fig": "kalvo/clock-7"}, {"fig": "kalvo/clock-4"}, {"fig": "kalvo/clock-1", "right": true}, {"fig": "kalvo/clock-15"}], "f": false},
+       {"p": "**C:** $9\\,\\text{dB}$ on kolme $3\\,\\text{dB}$:n askelta. Intensiteetti on $8$-kertainen, joten aika on kahdeksasosa."}
+     ],
+     "notes": "Jokainen valitsee ja perustelee ennen paljastusta."},
+
+    {"type": "muistiinpano", "id": "melu", "title": "Melu ja annos", "cols": "c46",
+     "left": [
+       {"p": "**Melu** on ääntä, jota ei haluta kuulla tai joka on haitallista.", "f": false},
+       {"p": "Kuulolle haitallinen annos riippuu äänen **tasosta** ja **ajasta**."},
+       {"p": "Ratkaisevaa on, kuinka paljon ääni tuo korvaan energiaa koko altistuksen aikana."},
+       {"p": "Mieltymys ei vaikuta: kova musiikki rasittaa kuuloa kuten koneen ääni."}
+     ],
+     "right": [{"fig": "fy5-16/scale", "crop": "40 0 525 372", "f": false}]},
+
+    {"type": "pohdi", "id": "karvasolut", "title": "Kipua ei tunnu. Onko kuulo turvassa?", "cols": "c46",
+     "left": [
+       {"p": "Konsertissa ääni on kova, mutta korviin ei satu.", "f": false},
+       {"p": "**Ei ole.** Kipu alkaa vasta noin $120\\,\\text{dB}$:n tasolla."},
+       {"p": "Voimakas ääni vaurioittaa simpukan **aistinkarvasoluja**, eivätkä ne uusiudu."},
+       {"p": "Toistuva rasitus heikentää kuuloa pysyvästi ja voi aiheuttaa **tinnituksen**."}
+     ],
+     "right": [{"fig": "kalvo/haircells", "f": false}],
+     "notes": "Korvien soiminen ja kuulon lamaantuminen keikan jälkeen ovat merkkejä rasituksesta, vaikka ne menevät usein ohi."},
+
+    {"type": "muistiinpano", "id": "vertailuaika", "title": "Vertailuaika", "cols": "c46",
+     "left": [
+       {"math": "t_\\text{v} = \\frac{t_0}{2^{\\,n}}, \\quad n = \\frac{L - L_0}{3\\,\\text{dB}}", "main": true, "f": false},
+       {"symbols": [["$L$", "melutaso korvalla"], ["$L_0$", "$85\\,\\text{dB}$"], ["$t_0$", "$8\\,\\text{h}$"]]},
+       {"p": "Jokainen $3\\,\\text{dB}$:n nousu **puolittaa** ajan."},
+       {"p": "Vertailuaika ei ole turvallinen eikä sallittu aika."}
+     ],
+     "right": [{"fig": "fy5-16/exposure", "f": false}],
+     "notes": "Intensiteetin kaksinkertaistuminen nostaa tasoa tarkalleen noin $3{,}01\\,\\text{dB}$, joten $3\\,\\text{dB}$ on käytännön laskusääntö. A-painotus: mittari painottaa taajuuksia suunnilleen kuten korva."},
+
+    {"type": "pohdi", "id": "tasolla115", "title": "Kuinka nopeasti annos täyttyy tasolla 115 dB?", "cols": "c46",
+     "left": [
+       {"p": "Arvioi ensin: tunti, minuutteja vai sekunteja?", "f": false},
+       {"math": "n = \\frac{115\\,\\text{dB} - 85\\,\\text{dB}}{3\\,\\text{dB}} = 10"},
+       {"math": "t_\\text{v} = \\frac{8\\,\\text{h}}{2^{10}} \\approx {n:t115:2}\\,\\text{s}"},
+       {"p": "Alle puoli minuuttia, eikä kipu vielä varoita."}
+     ],
+     "right": [{"fig": "kalvo/loud", "f": false}]},
+
+    {"type": "muistiinpano", "pen": false, "id": "laki", "title": "Työmelu laissa (asetus 85/2006)", "cols": "c46",
+     "left": [
+       {"p": "$80\\,\\text{dB(A)}$: suojaimet saataville, tietoa ja koulutusta.", "f": false},
+       {"p": "$85\\,\\text{dB(A)}$: suojaimia **on käytettävä**, ja melua vähennetään suunnitelmallisesti."},
+       {"p": "$87\\,\\text{dB(A)}$: raja-arvoa korvalla, suojaimet huomioon ottaen, ei saa ylittää."},
+       {"p": "Toiminta-arvot **eivät ole turvarajoja**."}
+     ],
+     "right": [{"fig": "kalvo/limits", "f": false}],
+     "notes": "Arvot ovat päivittäisiä (kahdeksan tunnin) altistuksia. Toiminta-arvoihin verrataan altistusta ilman suojaimia. Huippuarvoille on omat C-painotetut rajat. Konserteille ja kuulokkeille laki ei aseta samoja rajoja."},
+
+    {"type": "esimerkki", "id": "esim1", "title": "Rumpalin harjoitukset", "box": "Esimerkki", "cols": "c46",
+     "left": [
+       {"p": "Rumpali harjoittelee $2{,}0\\,\\text{h}$ päivässä, ja melutaso hänen korvallaan on $100\\,\\text{dB}$.", "f": false},
+       {"p": "Kuinka paljon kuulonsuojainten on vähintään vaimennettava, jotta annos ei ylitä ylempää toiminta-arvoa vastaavaa annosta?", "f": false}
+     ],
+     "right": [{"fig": "kalvo/drummer", "f": false}]},
+
+    {"type": "ratkaisu", "pen": true, "id": "ratk1", "title": "Ratkaisu: rumpalin suojaimet", "box": "Ratkaisu", "cols": "c64",
+     "left": [
+       {"p": "Etsitään taso $L_\\text{v}$, jolla vertailuaika on $2{,}0\\,\\text{h}$.", "f": false},
+       {"math": "2^{\\,n} = \\frac{t_0}{t} = \\frac{8\\,\\text{h}}{2{,}0\\,\\text{h}} = 4 \\;\\Rightarrow\\; n = 2"},
+       {"math": "L_\\text{v} = 85\\,\\text{dB} + 2 \\cdot 3\\,\\text{dB} = {n:esim-Lsall:2}\\,\\text{dB}"},
+       {"math": "\\Delta L = 100\\,\\text{dB} - {n:esim-Lsall:2}\\,\\text{dB} = {n:esim-vaimennus:1}\\,\\text{dB}", "main": true},
+       {"answer": "vähintään ${n:esim-vaimennus:1}\\,\\text{dB}$"}
+     ],
+     "right": [{"fig": "kalvo/drummer", "f": false}],
+     "notes": "Järkevyys: ilman suojaimia vertailuaika olisi $15\\,\\text{min}$, joten kaksi tuntia on kahdeksankertainen annos eli $9\\,\\text{dB}$. Tavalliset suojaimet vaimentavat $20$–$30\\,\\text{dB}$."},
+
+    {"type": "muistiinpano", "id": "torjunta", "title": "Melun torjunta", "cols": "c46",
+     "left": [
+       {"p": "**Lähde:** hiljaisempi kone, huolto, kotelointi. Tehokkain, koska suojaa kaikkia.", "f": false},
+       {"p": "**Kulkutie:** etäisyys ja este. Ääni taipuu esteen yli, matala ääni enemmän."},
+       {"p": "**Korva:** kuulonsuojaimet koko altistuksen ajan."}
+     ],
+     "right": [{"fig": "fy5-16/control", "f": false}],
+     "notes": "Tasolla $100\\,\\text{dB}$ päivän annos kertyy noin $15$ minuutissa, joten suojaimen riisuminen hetkeksi vie suuren osan hyödystä."},
+
+    {"type": "muistiinpano", "pen": false, "id": "huone", "title": "Ääni huoneessa", "cols": "c46",
+     "left": [
+       {"p": "Kuulijalle tulee **suora** ääni ja **heijastunut** ääni.", "f": false},
+       {"p": "Kovat ja sileät pinnat heijastavat ääntä."},
+       {"p": "Pehmeät ja huokoiset pinnat vaimentavat: värähtely muuttuu materiaalin sisäenergiaksi."},
+       {"p": "Kaikuvassa tilassa taso pienenee etäisyyden kasvaessa vähemmän kuin ulkona."}
+     ],
+     "right": [{"fig": "fy5-16/room", "crop": "28 8 544 304", "f": false}]},
+
+    {"type": "muistiinpano", "pen": false, "id": "jalkikaiunta", "title": "Jälkikaiunta", "cols": "c46",
+     "left": [
+       {"p": "**Jälkikaiunta-aika** $T$ on aika, jossa äänitaso laskee $60\\,\\text{dB}$ lähteen vaiettua.", "f": false},
+       {"p": "Pitkä $T$ sotkee puheen tavut, ja ihmiset korottavat ääntään."},
+       {"p": "Luokassa tavoitellaan noin puolta sekuntia, konserttisalissa noin kahta sekuntia."},
+       {"p": "Vaimentavat levyt lyhentävät aikaa."}
+     ],
+     "right": [{"fig": "kalvo/decay", "f": false}]},
+
+    {"type": "ennusta", "id": "ennuste-vastamelu", "title": "Miten vastamelu hiljentää huminan?", "box": "Ennusta",
+     "left": [
+       {"p": "Kuulokkeissa on mikrofoni ja pieni kaiutin. Mikä selitys on fysikaalisesti oikea? **A** soittavat peittävää ääntä, **B** tuottavat vastakkaisessa vaiheessa olevan aallon, **C** vaimentavat vain kuvuilla.", "f": false},
+       {"options": [{"fig": "kalvo/anc-mask"}, {"fig": "kalvo/anc-phase", "right": true}, {"fig": "kalvo/anc-cups"}], "f": false},
+       {"p": "**B:** aallot kumoavat toisensa suurelta osin (heikentävä interferenssi)."}
+     ]},
+
+    {"type": "muistiinpano", "pen": false, "id": "vastamelu", "title": "Vastamelu", "cols": "c46",
+     "left": [
+       {"p": "Mikrofoni kuulee melun, ja kaiutin toistaa signaalin **vastakkaisessa vaiheessa**.", "f": false},
+       {"p": "Toimii parhaiten **tasaiselle ja matalalle** huminalle."},
+       {"p": "Korkeilla taajuuksilla pienikin ajoitusvirhe pilaa kumoutumisen."},
+       {"p": "Vastamelukuulokkeet eivät korvaa kuulonsuojaimia kovassa melussa."}
+     ],
+     "right": [{"fig": "fy5-16/anc", "f": false}]},
+
+    {"type": "muistiinpano", "pen": false, "id": "kaiutin", "title": "Kaiutin ja mikrofoni", "cols": "c46",
+     "left": [
+       {"p": "**Kaiutin:** vaihtovirta kulkee kelassa, magneetti kohdistaa siihen vaihtuvan voiman, ja kartio värähtelee.", "f": false},
+       {"p": "**Mikrofoni** (dynaaminen): ääni liikuttaa kalvoa ja kelaa, ja syntyy vaihtojännite."},
+       {"p": "Kaiutin: sähkö → liike → ääni. Mikrofoni: ääni → liike → sähkö."},
+       {"p": "Hyötysuhde noin $1\\,\\%$: $50\\,\\text{W}$:n sähköteho tuottaa noin ${n:P:1}\\,\\text{W}$:n äänitehon. Suurin osa sähköenergiasta muuttuu kelan sisäenergiaksi."}
+     ],
+     "right": [{"fig": "kalvo/transducers", "f": false}]},
+
+    {"type": "pohdi", "id": "tottuminen", "title": "\"Korva tottuu meluun.\" Pitääkö väite paikkansa?", "cols": "c46",
+     "left": [
+       {"p": "Kaveri sanoo, ettei tasainen melu enää häiritse häntä.", "f": false},
+       {"p": "**Ei pidä.** Aivot oppivat suodattamaan tasaista ääntä."},
+       {"p": "Karvasolujen rasitus ei vähene, ja vauriot kertyvät huomaamatta."},
+       {"p": "Suojaudu ajoissa: korvatulpat, etäisyys, tauot."}
+     ],
+     "right": [{"fig": "fy5-16/hero", "f": false}],
+     "notes": "Lopuksi: mitä keinoja keikalla voisi käyttää kuulon suojaamiseen?"}
+  ]
+}
