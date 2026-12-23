@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: 07f5c892e75710f9
+CONTENT-HASH: 98e4ab8771124528
 
 ## Blocking
 (none)
@@ -8,8 +8,8 @@ CONTENT-HASH: 07f5c892e75710f9
 (none)
 
 ## Checked
-- Changed spots at 390 px: ramp feedback, the frictionless-cart paragraph, the potential-energy glossary explanation and the bow question with 'pallo'.
-- Own captures from the current preview/ build; 1280 px not captured.
+- Delta: opening-question feedback, 60 km/h transfer task (hints, solution, mistake feedback).
+- Own 390 px captures of the opening feedback, the whole transfer card and the split mistake feedback: the unit and period show in full, nothing clipped, no overflow or KaTeX errors.
 
 ## Scores
 illustrations 5 · typography 5 · Finnish 5 · accessibility 5
