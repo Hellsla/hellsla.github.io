@@ -198,7 +198,7 @@ It is greatest when the crank is horizontal ($r = d$) and zero when the crank is
 **Answer:** $61.9\,\text{Nm}$, three significant figures like the distance $0.175\,\text{m}$. The moment is greatest, $87.5\,\text{Nm}$, when the crank is horizontal pointing forwards, and zero when the crank points straight down or up.
 **Reasonableness:** The result lies between the moment of a horizontal crank, $87.5\,\text{Nm}$, and zero, as it should.
 
-The formula $r = d\sin\alpha$ gives the same: the angle between the force and the extension of the crank is $45^\circ$, and $\sin 45^\circ = \cos 45^\circ$. This is why a cyclist presses the pedal hardest when the crank is horizontal at the front, that is, pointing in the direction of travel.
+The formula $r = d\sin\alpha$ gives the same: the angle between the force and the extension of the crank is $45^\circ$, and $\sin 45^\circ = \cos 45^\circ$. This is why the same vertical force gives the greatest moment when the crank is horizontal at the front, that is, pointing in the direction of travel.
 
 ## fy5-1-L3-02
 **Given:** adult's force $F_1 = 50\,\text{N}$ and lever arm $r_1 = 0.40\,\text{m}$, child's force $F_2 = 20\,\text{N}$; both push perpendicular to the gate

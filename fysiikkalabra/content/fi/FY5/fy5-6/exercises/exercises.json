@@ -157,7 +157,7 @@
         },
         {
           "text": "$10^{20}\\,\\text{N}$",
-          "feedback": "Oikein: pyöristetyillä arvoilla $F = \\gamma\\dfrac{Mm}{r^2}$ on noin $2 \\cdot 10^{20}\\,\\text{N}$, eli sata triljoonaa newtonia.",
+          "feedback": "Oikein: pyöristetyillä arvoilla $F = \\gamma\\dfrac{Mm}{r^2}$ on noin $2 \\cdot 10^{20}\\,\\text{N}$, eli kaksisataa triljoonaa newtonia.",
           "correct": true
         },
         {

@@ -1,15 +1,20 @@
 VERDICT: PASS
-CONTENT-HASH: 561b8056eab150c6
+CONTENT-HASH: ccc431f79b4206b7
+
 ## Blocking
-- none
+
 ## Polish
-- assets/sims/fy5/fy5-10/sim.js:978-980 — dyMax/dxMax are the largest |y| over drawn frames, so the reading depends on the frame step (60 fps: 4.99 cm; capped 100 ms step: 4.76 cm, which shows as 4.8 against the feedback's 5.0 cm) — optionally also evaluate y at the peak times τ = (k + 1/4)/f that fall inside the step, or clamp the step smaller for the maximum.
-- inquiry.json:450 (simulaatio.model) — the Tension menu also acts on the coil spring, but the sentence speaks only of the rope ("mass per unit length of the rope … depends only on the tension"); optionally add that for the spring the menu stands for a more or less stretched spring. C-level; no experiment varies tension with the spring.
+- inquiry.json:296 — "So a wave carries energy, not matter" lacks the condition that the Finnish model answer and the theory state — add "as in the ideal wave model".
+- inquiry.json:122 — the box explains the speed for the rope only, but the tension menu also sets the spring's speed (C; no experiment varies it) — add that the spring uses the same two model speeds.
+
 ## Checked
-- One script recomputed every number from the task text: kertaus 2.0 Hz; quick checks 2.0 Hz, 2.0 m/s; worked example 2.4 m/s → 0.80 m (symbolic λ = s/(ft), real T·v check); misconception and ennuste-2 2.0 → 1.0 m at 2.0 m/s; virhe f = 2.0 Hz; siirto 4.0 s, mistakes 25 and 9; tarkistus-1 1.5 → 0.75 m; tarkistus-2 2.7 m/s, mistakes 1.35, 0.833, 5.4; exit λ/3. All match.
-- Sim implements y = A sin(2πf(t − x/v)) behind the front, pulse = half period (crest λ/2); crest marks at x = vt − λ(k+¼), compressions at vt − kλ, compression shading where −ds/dx > 0: all correct. Model, limits (no reflection, no damping, enlarged transverse displacement, model values) stated.
-- Experiments: koe-1 locks source/tension/f, varies wave type; switching fires input/change (sim-embed.js fire), so restart zeroes dyMax/dxMax per row: transverse 5.0/0, longitudinal 0/5.0, xFront 6.0 m at 3 s. koe-2 λ = 4.0, 2.0, 1.0 m, fλ = 2.0; the 0.5 Hz remark (two crests only at times in a 4.6 m picture) is right. koe-3 λ 2.0 / 1.0 m. simState holds every measured key.
-- Predictions: exactly one correct option each; every distractor's feedback names the right physics and the model values.
-- Figures: graphs (λ = 1.0 m, T = 0.50 s, A = 4 cm) agree with their pixel scales; birth figure shows the right rope shape at T/4…T (front at λ/4…λ, source phase right); valokuva crests at 0.5, 2.0, 3.5 m; option arrows at P match their texts.
-- Theory: definitions (wave, λ, transverse/longitudinal) match the glossary; speed set by medium (tension and mass per length), frequency by source, dispersion and tsunami caveats, ideal model carries energy not matter with Stokes-drift remark; frequency kept across a boundary. Scope: mechanical waves only, no light, no ω.
-- Conclusion model answer, criteria, tarkistus-3 and exit ticket say the same as the theory.
+- Every number recomputed in one script with my own formulas and compared with lesson-answers.py: kertaus 2.0 Hz; quick check 2.0 m/s; example 2.4 m/s and 0.80 m; ennuste 2 λ 2.0 → 1.0 m; siirto 4.0 s (mistakes 25, 9); tarkistus-1 1.5 → 0.75 m; tarkistus-2 2.7 m/s (mistakes 1.35, 0.833, 5.4); exit ticket λ/3. All agree.
+- The simulation was run on this language's preview page (no errors): rope 5.0/0.0 cm, spring 0.0/5.0 cm, λ = 4.00, 2.00 and 1.00 m at 0.5, 1 and 2 Hz with v = 2.0 m/s, low tension v = 1.0 m/s and λ = 1.00 m, pulse length 1.00 m.
+- sim.js: y = A sin(2πf(t − x/v)) behind the front, 0 ahead of it; the λ marks sit on crests and on compressions; the shading sign (−dy/dx > 0) is right; the largest strain, 0.79, lets no coils cross.
+- Experiments: each locks all but its varied key, a change resets the maxima, and simState holds every measured key.
+- Figures viewed: birth (front moves λ/4 per T/4, source phase right; the alt text now correctly says the rope is at rest ahead of the front), types, graphs (λ = 1.0 m, T = 0.50 s, A = 4 cm), valokuva (crests 0.5, 2.0, 3.5 m), the four option figures.
+- Conditions stated in the theory: ideal model and net transport, small amplitude, dispersion, tsunami, frequency kept at a boundary.
+- Each choice item has exactly one correct option; every distractor's feedback names the real error.
+- Example and numeric solutions: symbols first, rounding justified, the T·v and 10·T checks are real.
+- Scope: mechanical waves only; no light, no ω; reflection left to the next chapter.
+- The English text was read in full; the hash is the same at start and end.

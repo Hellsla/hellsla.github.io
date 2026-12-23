@@ -1,15 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: 230780a5ad8778eb
+CONTENT-HASH: c24efa7647528e01
 
 ## Blocking
 
 ## Polish
-- [Minor] fy5-9-sim-1280 — the fullscreen button covers the right end of the counter "n = 0" at the top right of the graph panel (also before the change) — move the counter left or make room for the button.
+- [Minor] lesson.md, "Kaavan voi perustella" — "ympyrää, jonka säde on $A$, kierrosajalla $T$," reads as a loose insert — "Kun kappale kiertää tasaisesti $A$-säteistä ympyrää kierrosajalla $T$, sen ratanopeus on …".
 
 ## Checked
-- Delta (simulation code, comments): fy5-9-sim-1280, fy5-9-sim-t50-390, and the before/after sheet docs/audits/2026-12-19-sim-grafiikka-fy5/fy5-9-ennen-jalkeen.png (360/390/1280 px, spring and pendulum states).
-- The after state keeps the colours (force red, velocity blue, acceleration orange), LaTeX labels, axes with units, the energy bar, and the period marker T. The layout survived at every width.
-- I did not reopen the figures and text sections: the diff does not change them and the previous report covers them.
-
-## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 4
+- batch delta review: theory-1280-1..2, stage-selita-390-1..6, sim-390, listed fig-1..5, fig-9, fig-row-1280; new derivations fit at 390 and 1280 px, the cosine-curve explanation matches fig-3.

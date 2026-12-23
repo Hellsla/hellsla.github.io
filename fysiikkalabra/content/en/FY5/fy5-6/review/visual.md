@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bfd2b75276935490
+CONTENT-HASH: 1621158e230d7804
 
 ## Blocking
+- none
 
 ## Polish
+- [Minor] Example 2 prompt — $\gamma M$ is split by hand into three inline formulas, so a row starts with a bare "$\cdot 5.97\ldots$" with no indent; legible, but one aligned block or one chain would set it better.
+- [Minor] for science: same chain — the first factor $6.674\cdot10^{-11}$ has no unit.
 
 ## Checked
-- Delta: only inquiry.json changed (the value of one wrong-answer feedback in the numeric question, 30.8 to 31.6). It changes no displayed text, figure or formula layout; the feedback text and its LaTeX are unchanged.
-- Opened fy5-6-stage-ennusta-390-2.png to confirm the inquiry stage layout, the maths rendering and the orbit figure survived at 390 px: no clipping, units upright, figure legible, velocity blue.
-- Source diff read: the new value is consistent with the feedback text (the altitude used in place of r), no presentation issue.
+- Delta rendered at 390 px from the current preview: Example 2 prompt and options, and the opened correct-choice feedback ("about four times the correct speed"); maths renders, wording natural, nothing clipped.
+- Contact sheet contact-1 (downscaled): opening, simulation and figures intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 4 · language 5 · accessibility 4

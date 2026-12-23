@@ -1,5 +1,5 @@
 VERDICT: PASS
-CONTENT-HASH: ebb6f29dc41c825b
+CONTENT-HASH: ff9c896f12041282
 
 ## Blocking
 - none
@@ -8,8 +8,8 @@ CONTENT-HASH: ebb6f29dc41c825b
 - none
 
 ## Checked
-- Delta (sim.js: hand finger lines drawn again in ink; inquiry.json task "mittaus" solution, Järkevyys sentence): opened fy5-8-sim-1280 and fy5-8-sim-390. The finger lines now show on the hand; the shading, gradients and graph panel from round 1 are intact; labels, ticks, readout and controls are legible; nothing clipped.
-- The changed sentence "…sen suhteellinen mittausepävarmuus on suurin." is fluent Finnish, and its maths is unchanged. Formula typography in the solution is untouched.
+- Delta ("välisen kolmion pinta-ala. Kolmion kanta on ..."), rendered at 390 px from the current preview with the formula box and the $(x, F_\text{v})$ figure: clear short sentences; figure legible, nothing clipped.
+- Contact sheet contact-1 (downscaled): layout of the lesson intact.
 
 ## Scores
-illustrations 5 · typography 5 · Finnish 5 · accessibility 5
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
