@@ -157,7 +157,7 @@ The order is deduced from the slope: with $k = 0$ we get $n = \tfrac{1}{4} \cdot
 **Formula:** $$\begin{aligned} a &= \frac{\Delta\lambda}{\Delta d} \\ \lambda &= \frac{2n}{k + \frac{1}{2}}\,d \\ a &= \frac{2n}{k + \frac{1}{2}} \\ k = 0:\ a &= 4n \\ n &= \frac{a}{4} \end{aligned}$$
 **Conversions:** Not needed: the thickness and the wavelength are both in nanometres, and the slope has no unit.
 **Substitution:** $a = \dfrac{692\,\text{nm} - 482\,\text{nm}}{130\,\text{nm} - 90\,\text{nm}} = \dfrac{210\,\text{nm}}{40\,\text{nm}} = 5.25$. With $k = 1$ we would get $n = 0.75 \cdot 5.25 = 3.9$, which is far from the refractive index of soapy water. With $k = 0$ we get $n = \dfrac{5.25}{4} = 1.31$.
-**Answer:** $1.3$, two significant figures, because the line is fitted by eye. A fit by eye varies, so about $1.26$–$1.37$ is a good answer.
+**Answer:** $1.3$, two significant figures, because the line is fitted by eye. A fit by eye varies, so about $1.27$–$1.36$ is a good answer.
 **Reasonableness:** The order is $k = 0$, because only it gives a refractive index that suits soapy water. Check: in the row $d = 110\,\text{nm}$ the formula $\lambda = 4nd$ gives $4 \cdot 1.3 \cdot 110\,\text{nm} = 572\,\text{nm}$, and the table has $584\,\text{nm}$; the difference is less than $3\,\%$. All the wavelengths are in the visible range $400$–$700\,\text{nm}$, as they should be.
 
 ## fy7-14-L2-06
@@ -304,7 +304,7 @@ The point $(0;\ 0.05\,\text{mm})$ is where the fitted line crosses the vertical 
 **Formula:** $$\begin{aligned} \Delta x &= \frac{x_2 - x_1}{k_2 - k_1} \\ 2d &= k\lambda \\ \Delta d &= \frac{\lambda}{2} \\ D &= \frac{L}{\Delta x} \cdot \Delta d \\ &= \frac{L}{\Delta x} \cdot \frac{\lambda}{2} \end{aligned}$$
 **Conversions:** $\dfrac{\lambda}{2} = \dfrac{589\,\text{nm}}{2} = 294.5\,\text{nm} = 0.2945\,\mu\text{m}$, because $1\,\mu\text{m} = 1000\,\text{nm}$. The distances $L$ and $\Delta x$ are both in millimetres, so their ratio has no unit.
 **Substitution:** $\Delta x = \dfrac{15.2\,\text{mm} - 0.05\,\text{mm}}{8 - 0} = 1.894\,\text{mm}$. The thickness increases by $294.5\,\text{nm}$ from one fringe to the next. Over the distance $L$ there are $\dfrac{80\,\text{mm}}{1.894\,\text{mm}} = 42.24$ fringes, so $D = 42.24 \cdot 0.2945\,\mu\text{m} = 12.44\,\mu\text{m} \approx 12\,\mu\text{m}$.
-**Answer:** $12\,\mu\text{m}$, two significant figures, because the distance $L = 80\,\text{mm}$ is given with two digits and the line is fitted by eye. A fit by eye varies, so about $11.9$–$12.9\,\mu\text{m}$ is a good answer.
+**Answer:** $12\,\mu\text{m}$, two significant figures, because the distance $L = 80\,\text{mm}$ is given with two digits and the line is fitted by eye. A fit by eye varies, so about $12.0$–$12.9\,\mu\text{m}$ is a good answer.
 **Reasonableness:** Check at the eighth fringe: the thickness of the air layer is $8 \cdot 294.5\,\text{nm} = 2.36\,\mu\text{m}$, and $\dfrac{2.36\,\mu\text{m}}{12.44\,\mu\text{m}} = 0.19 = \dfrac{15.2\,\text{mm}}{80\,\text{mm}}$, so the thickness of the wedge increases directly with the distance. The thickness of the foil is of the order of ten micrometres, like thin aluminium foil.
 
 ## fy7-14-L3-06
