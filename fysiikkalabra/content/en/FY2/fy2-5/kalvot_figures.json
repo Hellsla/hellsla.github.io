@@ -2,11 +2,11 @@
  "Pylväät: bensiinin lämpöarvo noin 43 MJ/kg ja ilmakuivan puun noin 15 MJ/kg.": "Bars: the heat of combustion of petrol is about 43 MJ/kg and that of air-dry wood about 15 MJ/kg.",
  "puu": "wood",
  "Ravintoarvomerkintä: 2200 kJ sadassa grammassa on 22 MJ/kg.": "Nutrition label: 2200 kJ per hundred grams is 22 MJ/kg.",
- "g kohti": "per g",
  "Kaavakuva: takassa poltettavan puun energiasta osa lämmittää huonetta ja osa menee savun mukana hukkaan.": "Diagram: part of the energy of wood burned in a fireplace warms the room and part is wasted with the smoke.",
  "hyöty": "useful",
  "hukka": "waste",
  "takka": "fireplace",
  "Kaavakuva: takassa poltetaan 6,0 kg ilmakuivaa polttopuuta, jonka lämpöarvo on 15 MJ/kg.": "Diagram: 6.0 kg of air-dry firewood with a heat of combustion of 15 MJ/kg is burned in a fireplace.",
- "Kaavakuva: 150 g maitosuklaata, energiasisältö 22 MJ/kg; kuinka suuri puun massa vastaa sitä.": "Diagram: 150 g of milk chocolate with an energy content of 22 MJ/kg; what mass of wood corresponds to it."
+ "Kaavakuva: 150 g maitosuklaata, energiasisältö 22 MJ/kg; kuinka suuri puun massa vastaa sitä.": "Diagram: 150 g of milk chocolate with an energy content of 22 MJ/kg; what mass of wood corresponds to it.",
+ "100 g kohti": "per 100 g"
 }

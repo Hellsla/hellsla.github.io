@@ -140,7 +140,8 @@
    "right": [
     {
      "fig": "fy2-5/lampoarvot",
-     "f": false
+     "f": false,
+     "crop": "-40 0 680 372"
     }
    ],
    "notes": "The values in the table are rounded net heats of combustion.",
