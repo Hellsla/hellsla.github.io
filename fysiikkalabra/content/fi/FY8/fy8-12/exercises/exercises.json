@@ -9,7 +9,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 81.1, "feedback": "Tämä on pysähtyvä osa. Kumpaa kysyttiin?"}
+        {"value": 81.1, "feedback": "Tämä on säteestä poistuva osa. Kumpaa kysyttiin?"}
       ]
     },
     {
@@ -39,7 +39,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 92.33, "feedback": "Tämä on veteen jäävä osa. Kumpaa kysyttiin?"}
+        {"value": 92.33, "feedback": "Tämä on säteestä poistuva osa. Kumpaa kysyttiin?"}
       ]
     },
     {

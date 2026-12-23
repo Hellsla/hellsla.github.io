@@ -9,7 +9,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 81.1, "feedback": "This is the part that is stopped. Which one was asked?"}
+        {"value": 81.1, "feedback": "This is the part removed from the beam. Which one was asked?"}
       ]
     },
     {
@@ -39,7 +39,7 @@
       "unit": "%",
       "tolerance": 0.02,
       "mistakes": [
-        {"value": 92.33, "feedback": "This is the part stopped in the water. Which one was asked?"}
+        {"value": 92.33, "feedback": "This is the part removed from the beam. Which one was asked?"}
       ]
     },
     {
