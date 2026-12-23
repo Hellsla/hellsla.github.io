@@ -1,10 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 6174be4a2f5ab0b7
+CONTENT-HASH: 18c8869929ad0571
 
 ## Blocking
 
 ## Polish
-- exercises/exercises.json:107, 118 and 145 — the exercises still say "kitkakerroin" and a = μg for the same braking — use lepokitkakerroin μ_0 there too, when the set is next edited.
+- inquiry.json:31 (and the three feedbacks) — the data have two significant figures, but 300 N reads as three by the house rule — could be written $3{,}0 \cdot 10^2\,\text{N}$.
 
 ## Checked
-- batch delta review: braking at the limit of grip without sliding is maximum static friction, F_μ0 = μ_0 N, so a = μ_0 g; agrees with the ABS paragraph, the summary and the guardrail terms; 9,0/9,81 = 0,92. Recomputed the changed comments: stopping distance from 100 km/h 70,6 m, impact speed from 60 km/h with 25 m 40,7 km/h.
+- Delta review: only the packet and its diff were read, not the rest of the lesson. The files the packet marks "text change approved by the teacher" were not opened.
+- New recall item: the wall stops the ball, so |Δp| = 3.0 kg·m/s and F = |Δp|/Δt = 3.0/0.010 = 300 N; the unit kg·m/s² = N is right. "Average force" and "stops" are stated, so the model's condition is there.
+- Exactly one option is correct. 0.030 N is the product 3.0 · 0.010 and 3.0 N is the bare momentum change; both feedbacks name that mistake correctly.
+- The item agrees with the impulse law in the prerequisite list and stays inside FY4's scope.
