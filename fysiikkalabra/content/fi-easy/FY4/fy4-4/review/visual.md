@@ -1,14 +1,16 @@
 VERDICT: PASS
-CONTENT-HASH: bcfe5989acba68bf
+CONTENT-HASH: a5292b80ed2fca65
 
 ## Blocking
 (none)
 
 ## Polish
-- [Minor] experiment 3 readout table at 390 px (stage-tutki-390-3, untouched) — the unit header breaks to "(m/s" / "²)" — make the unit maths ($\text{m/s}^2$) or keep the header from wrapping inside it.
+(none)
 
 ## Checked
-- contact-2 (stages, theory with the changed stop-and-think question, examples). The folded answer was judged from the diff. Layout intact.
+- Delta (simulation arrows): own canvas captures at 390 and 1280 px, 3 N and 0,50 kg, end of run to the right (moving start) and to the left (from rest): v and a arrows keep their length near the edge, labels at the tail, nothing clipped or overlapping.
+- contact-1 (opening, simulation initial state, figures, example 1): layout intact.
+- Other captures not opened.
 
 ## Scores
-illustrations 5 · typography 4 · Finnish 5 · accessibility 4
+illustrations 5 · typography 5 · Finnish 5 · accessibility 4
