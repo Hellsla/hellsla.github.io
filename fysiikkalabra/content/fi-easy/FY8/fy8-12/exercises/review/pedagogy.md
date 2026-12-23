@@ -1,11 +1,10 @@
 VERDICT: PASS
-CONTENT-HASH: e9d74f6fc2e19547
+CONTENT-HASH: 83111ab5d5668def
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta: feedback of fy8-12-L2-02, mistake 31,22, now reads "sitä säteilyä, joka pääsi ensimmäisen esteen läpi"; this closes the earlier polish note.
-- The new sentence is correct and clear Selkeä suomi, names the error and discloses no value.
-- figures.json change is teacher-approved figures; not rejudged.
+- Delta: tolerances of fy8-12-L3-04 and L3-05 narrowed to 2 %; the worked values stay inside the ranges.
+- figures.json (teacher-approved): read the new plain-Finnish descriptions; the description of the unknown-material graph gives the same data (800, grid 2 mm and 50) without the half-thickness.

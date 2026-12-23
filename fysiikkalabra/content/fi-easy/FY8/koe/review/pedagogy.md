@@ -1,15 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 14419401961fa91b
+CONTENT-HASH: f56bf6e35ec278fb
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi-easy/FY8/koe/solutions.md:199 (fy8-k2 d) — the accepted remark names no error source, yet it earns the tick "Nimesin virhelähteen ..." although the task asks to name one — say how the remark satisfies the tick, or also ask for a named source.
+- content/fi-easy/FY8/koe/solutions.md:297 (fy8-k2 d) — the accepted remark names no error source, yet it earns the tick for naming one, although the task asks to name one — also ask for a named source, or say how the remark satisfies the tick.
 
 ## Checked
-- Delta since commit c7c9d1e001 (tasks.json, solutions.md); earlier findings on unchanged text stand.
-- k3 d now asks to compare the deviations with $\sqrt{N}$, as a short sentence of its own; its tick already required it.
-- k4 d's tick accepts the binding-energy argument; k7 a says which nuclei the fraction refers to; k3's measuring times match the table.
-- The intro's short sentence tells the student to assess reasonableness in calculation tasks.
-- k2 c: accepted range and tolerance 0.33 now agree closely; k5 a shows $6{,}56 \cdot 10^{-7}\,\text{m}$.
+- Delta since commit 217cd7d84b (git diff): a solution figure for fy8-k2 c and its entry in figures.json; tasks.json unchanged, so earlier findings stand.
+- The figure shows the steepest and shallowest lines inside the error bars and their intercepts, and supports the accepted remark in d.
+- Rendered from the built fi-easy page: legible, word labels beside the colours.
+- It is in the solution only, so it discloses nothing before the student answers.

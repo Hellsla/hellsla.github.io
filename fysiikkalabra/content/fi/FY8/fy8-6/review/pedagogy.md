@@ -1,13 +1,14 @@
 VERDICT: PASS
-CONTENT-HASH: 28bb4735856e4975
+CONTENT-HASH: 1ef5f890f0cc72ae
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Read: delta packet, lesson.md (whole), inquiry.json, exit-ticket.json. No page captures (packet lists none); figures read only as source.
-- Worked example: 1,602·10^-19 C · 1,22 V : 3,00·10^14 Hz = 6,5148·10^-34 J s, so Tulos 6,51·10^-34 J s is right and follows directly from the Sijoitus row (6,52 came from double rounding).
-- Deviation (6,5148 − 6,626) : 6,626 = −1,7 %, consistent with Järkevyys; the unrounded intermediate lets a student reproduce it.
-- Stage structure and the three-figure justification are unchanged.
-- No other 6,52 or 6,515 in the lesson, inquiry or exit ticket.
+- Full packet read: hook, retrieval, two predictions, two experiments, conclusion, six-LED data task, theory, example, error item, transfer and checks follow one path; nothing answers the opening question before the student commits.
+- Each prediction can be refuted by the model readings; each option has its own feedback.
+- Band diagram, spectra, $(U,I)$ and fit figures and the four option graphs viewed at 390 px: legible, distinct, placed with their text.
+- Simulation at 390 px: circuit, meters, graph and readout understandable.
+- The check figure fy8-6/ryhma is needed; the grid points used by the solution can be read.
+- Worked example staged; values agree with the figures (slope, $-0{,}05\,\text{V}$ intercept).

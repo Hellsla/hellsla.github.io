@@ -1,14 +1,15 @@
 VERDICT: PASS
-CONTENT-HASH: b944a3a8d6af1ada
+CONTENT-HASH: cf4dd39c54706019
 
 ## Blocking
 
 ## Polish
-- content/fi/FY8/fy8-11/lesson.md:304 — the values 1174, 783 and 1784 MeV appear without their origin — "Sama saadaan sidosenergioista (sidosenergia nukleonia kohti kertaa massaluku): tuotteiden $1174\,\text{MeV} + 783\,\text{MeV}$ miinus uraanin $1784\,\text{MeV}$ on noin $173\,\text{MeV}$."
+- content/fi/FY8/fy8-11/lesson.md:304 — the binding energies 1174, 783 and 1784 MeV are named but their source is not (the example gives only masses). — Add "(taulukkoarvot)" or "(sidosenergia nukleonia kohti kertaa massaluku)".
 
 ## Checked
-- Delta: the reasonableness step of the worked example; figure picture changes are teacher-approved.
-- 1174 + 783 − 1784 = 173 MeV, matching the mass-difference result and the figure fy8-11 massat.
-- The values agree with the binding-energy graph per nucleon (Ba-141 8,3, Kr-92 8,5, U-235 7,6).
-- The new check is a more direct independent route than the old 210 MeV estimate; free neutrons are accounted for.
-- Finnish of the changed sentences.
+- Full packet read: hook, two predictions with their experiments, conclusion, theory, example, error item, debate task, checks and exit ticket follow one path on the slot's goals.
+- Both predictions can be refuted by the model readings; each option has its own feedback.
+- Theory figures (binding energy, fission, fusion, chain, scales, reactor, repository) viewed at 390 px: legible, colour supported by labels.
+- The graph task figure is needed; the grid allows the reading within the tolerance.
+- Simulation at 390 px: core, graph, controls and readout understandable.
+- Worked example staged, one step per stage.

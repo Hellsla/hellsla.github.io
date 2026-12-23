@@ -1,13 +1,13 @@
 VERDICT: PASS
-CONTENT-HASH: 8b4bf13169a53fc5
+CONTENT-HASH: 13cb975a164ec2c9
 
 ## Blocking
-None.
 
 ## Polish
-- content/fi-easy/FY8/fy8-12/meta.json:48 — "puolet jäljellä olevista hajoaa" does not say what halves; for S2 readers: "Puoliintumisajassa puolet jäljellä olevista ytimistä hajoaa".
 
 ## Checked
-- W paragraph split in two (360, 1280 px): each has one idea; "Tämä 34 eV" makes the referent clear.
-- Geiger-Müller figure (360, 1280 px): new picture and moved "lanka (+)" label legible, nothing clipped or overlapping.
-- Pohjatiedot box (360 px, opened): five short rows, relevant to the lesson, opening question not given away.
+- Judged as the change since the last figure review (git diff of lesson.md and inquiry.json): the new three-interaction figure with its sentence, the GM-tube labels and the hero description.
+- The new figure is shared with the Finnish version and was viewed there at 390 px: legible, particles labelled.
+- Its description is in short plain sentences and matches the table above it.
+- The hero description no longer tells which shield stops which radiation before the prediction.
+- Unchanged text was not reread.

@@ -1,10 +1,12 @@
 VERDICT: PASS
-CONTENT-HASH: b8041ad2f45087fe
+CONTENT-HASH: 87bddeb416e06c0a
 
 ## Blocking
 
 ## Polish
 
 ## Checked
-- Delta review of the changed text (last commit, end-of-course corrections).
-- Reasonableness checks: the power is stated as about 1e-14 W (very weak, no unsupported claim about the eye), and the lower bound of the momentum triangle is corrected to 0.046e-23, so the comparison can be followed.
+- Read the full diff since the last PASS (task text, new common-mistake feedback, solution wording, momentum-triangle figure); unchanged tasks were not reread.
+- New mistake feedback in L2-01, L2-03, L3-03 and L3-04 names each error and asks a guiding question without giving the answer.
+- The momentum triangle added to the L3-05 solution matches the text and was viewed in the Finnish build.
+- The corrected lower bound 0,046 makes the reasonableness check followable.
