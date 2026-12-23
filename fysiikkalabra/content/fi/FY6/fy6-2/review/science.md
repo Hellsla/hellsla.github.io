@@ -1,8 +1,7 @@
-VERDICT: FAIL
-CONTENT-HASH: 3ae45e922d19b8c4
+VERDICT: PASS
+CONTENT-HASH: aa654f67d8e181f2
 
 ## Blocking
-- lesson.md:82 (photo caption) — **B**, unstated condition: "Kun mittapäät asetetaan piirin kahteen kohtaan, mittari … mittaa sen jännitettä" holds only with the selector on a voltage range. On a current range the same contact is the short circuit the chapter warns about just above (and the fault in exercise L3-03). — Fix: "Kun valitsin on jännitealueella ja mittapäät asetetaan piirin kahteen kohtaan, …".
 
 ## Polish
 - lesson.md:208 — "Pienempi alue ei voi olla epätarkempi, kun … prosenttiosa on sama" also needs the same digit count n (stated in "Miksi pienin sopiva alue") — add "ja numeroiden määrä".
@@ -12,12 +11,11 @@ CONTENT-HASH: 3ae45e922d19b8c4
 - assets/sims/fy6/fy6-2/sim.js:156 — `ImA` shows 0,10 A on the 10 A range as "100" mA, finer than the display's resolution. No experiment uses that range today.
 
 ## Checked
-- All numbers of the example, siirto, tarkistus-2, virhe and exit ticket, with their mistake values, recomputed in one script: agree.
-- Simulation run in Chromium: 6 connections × 4 ranges with 3 cells and with 1 cell. Readings, OL, fuse and lamp state match my circuit solution (97,8 mA; 1,50, 3,00 and 4,50 V; 136,4 mA; fuse across resistor and battery on 200 mA).
-- Dragged probes: reversed probes give −3,00 V and −97,8 mA; both on one wire give 0 and the right message; equal-potential points give the same reading. No page errors.
-- The changed assertions in tests/sims/fy6-2.json: the option list gained "ei"; the added ones describe correct physics.
-- Model box: ideal cells, constant lamp resistance, meter resistances, fuse and lamp threshold stated.
-- koe-1 and koe-2 isolate the connection; simState gives the measured keys.
+- Round 1's blocking item is fixed: the photo caption (lesson.md:82) now states the voltage range; the condition is also in the en and fi-easy captions, with the same physics.
+- The caption agrees with the theory: parallel connection, voltage between the two points, no claim about current ranges.
+- Commits since round 1 checked: only the caption changed in the lesson; the simulation and inquiry.json did not.
+- Numbers of the simulation, example, siirto, tarkistus-2, virhe and exit ticket recomputed again with my own formulas: agree with lesson-answers.py.
+- Simulation code re-read: circuit solution, fuse, OL and polarity right; the 1280 px capture shows 97,8 mA in series, as computed. The browser run of all connections and ranges, and of dragged probes, is from round 1 (code unchanged).
 - Each choice item has exactly one correct option; feedback physics is right.
-- Figures: meter connections, current directions and battery polarity right; error-bands to scale.
+- koe-1 and koe-2 isolate the connection; model limits stated in the model box.
 - Virheraja kept apart from total uncertainty; scope inside FY6.
