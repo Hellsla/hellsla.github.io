@@ -19,6 +19,12 @@ JS = r"""() => {
     r({doc: document.documentElement.scrollWidth, win: innerWidth, boxRight: box.right, kRight: kr.right, wide: k.classList.contains('kx-wide')});
   }, 700));
 }"""
+# 76.5-G: a formula box that scrolls sideways gets a tab stop, and only while it scrolls
+KEYS = r"""() => {
+  const p = document.createElement('p'); document.querySelector('main').prepend(p);
+  const draw = (tex) => { p.textContent = '\\(' + tex + '\\)'; renderMathInElement(p, {delimiters: [{left: '\\(', right: '\\)', display: false}]}); window.flFitMath(); return p.querySelector('.katex').getAttribute('tabindex'); };
+  return [draw('x_1+x_2+x_3+x_4+x_5+x_6+x_7+x_8+x_9+x_{10}+x_{11}+x_{12}+x_{13}+x_{14}+x_{15}+x_{16}+x_{17}+x_{18}'), (window.flFitMath(), p.querySelector('.katex').getAttribute('tabindex')), draw('x=1')];
+}"""
 bad = []
 with sync_playwright() as p:
     b = launch(p)
@@ -29,5 +35,10 @@ with sync_playwright() as p:
         ok = r["doc"] <= r["win"] and r["kRight"] <= r["boxRight"] + 1
         print(("ok   " if ok else "FAIL ") + f"{w} px: page {r['doc']}/{r['win']}, formula right {r['kRight']:.0f}, hint box right {r['boxRight']:.0f}, scrolls on its own line: {r['wide']}")
         if not ok: bad.append(w)
+        if w < 500:
+            k = pg.evaluate(KEYS)
+            good = k == ["0", "0", None]
+            print(("ok   " if good else "FAIL ") + f"{w} px: tab stop on a scrolling formula, kept, none on a short one: {k}")
+            if not good: bad.append(w)
     b.close()
 sys.exit(1 if bad else 0)
